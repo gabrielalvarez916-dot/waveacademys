@@ -87,6 +87,9 @@
   // =================== ARTE III y IV (voz, teatro y audiovisual) ===================
   function linea(g, d, color, largo) { return w.el('path', { d: d, fill: 'none', stroke: color, 'stroke-width': 10, 'stroke-linecap': 'round', 'stroke-linejoin': 'round', 'stroke-dasharray': largo, 'stroke-dashoffset': largo }, g); }
 
+  function camara(p) { w.el('rect', { x: -85, y: -45, width: 130, height: 90, rx: 14, fill: '#CFD8DC' }, p); w.el('path', { d: 'M45 -22 L100 -48 L100 48 L45 22 Z', fill: '#90A4AE' }, p); w.el('circle', { cx: -48, cy: -72, r: 30, fill: '#90A4AE' }, p); w.el('circle', { cx: 16, cy: -72, r: 30, fill: '#90A4AE' }, p); w.el('circle', { cx: -55, cy: -14, r: 9, fill: '#FF7966' }, p); }
+  function actor(p) { w.el('path', { d: 'M-34 -80 L-60 0 M34 -80 L60 0', stroke: '#CFD8DC', 'stroke-width': 26, 'stroke-linecap': 'round', fill: 'none' }, p); w.el('path', { d: 'M-62 -220 Q0 -250 62 -220 L40 -75 L-40 -75 Z', fill: '#7E57C2' }, p); w.el('circle', { cx: 0, cy: -290, r: 62, fill: '#FFCCBC' }, p); w.el('path', { d: 'M-62 -296 Q-50 -372 12 -356 Q66 -346 62 -296 Q20 -330 -62 -296 Z', fill: '#5D4037' }, p); w.el('circle', { cx: -22, cy: -290, r: 7, fill: '#17292B' }, p); w.el('circle', { cx: 22, cy: -290, r: 7, fill: '#17292B' }, p); w.el('path', { d: 'M-20 -265 q20 15 40 0', stroke: '#17292B', 'stroke-width': 5, fill: 'none' }, p); }
+
   // onda_voz: {titulo} — 3 pasos: volumen, tono, velocidad (tres ondas que se dibujan)
   T.onda_voz = { n: function () { return 3; }, armar: function (g, tl, B, d) {
     var ti = w.titulo(g, d.titulo || 'LA VOZ SE MANEJA');
@@ -99,7 +102,7 @@
   // curva_drama: {titulo, hitos: ['Inicio','Conflicto','Clímax','Desenlace']} — un paso por hito: la montaña de tensión
   T.curva_drama = { n: function (d) { return d.hitos.length; }, armar: function (g, tl, B, d) {
     var ti = w.titulo(g, d.titulo || 'LA CURVA DRAMÁTICA'), n = d.hitos.length, cima = Math.max(1, n - 2);
-    var P = d.hitos.map(function (h, i) { return [300 + i * 1320 / (n - 1), i <= cima ? 850 - i * 470 / cima : 760]; });
+    var P = d.hitos.map(function (h, i) { return [300 + i * 1320 / (n - 1), i <= cima ? 880 - i * 420 / cima : 800]; });
     var T2 = P.map(function (q, i) { return i ? linea(g, 'M' + P[i - 1][0] + ' ' + P[i - 1][1] + ' L' + q[0] + ' ' + q[1], C.coral, 1800) : null; });
     var H2 = d.hitos.map(function (h, i) { var p = w.pieza(g, P[i][0], P[i][1]); w.el('circle', { r: i === cima ? 34 : 22, fill: i === cima ? C.sol : C.aqua }, p); w.txt(p, 0, -66, h, 42, C.txt, { 'font-weight': 900 }); return p; });
     H2.forEach(function (p, i) { B(i); if (!i) w.IN(tl, ti, 0); else tl.to(T2[i], { attr: { 'stroke-dashoffset': 0 }, duration: .7, ease: 'power1.inOut' }, '>'); w.IN(tl, p, i ? '>' : '<.2', { scale: .2, y: 0, ease: 'back.out(2.5)' }); if (i === cima) ahora(tl, function () { if (window.SFX) SFX.play('ding'); }); });
@@ -116,12 +119,12 @@
   // zoom_planos: {titulo} — 4 pasos: la cámara va de plano general a plano medio, primer plano y detalle
   T.zoom_planos = { n: function () { return 4; }, armar: function (g, tl, B, d) {
     var ti = w.titulo(g, d.titulo || 'DEL PLANO GENERAL AL DETALLE');
-    var sv = w.el('svg', { x: 360, y: 300, width: 1200, height: 600, viewBox: '0 0 800 400', preserveAspectRatio: 'xMidYMid slice' }, g);
+    var sv = w.el('svg', { x: 400, y: 360, width: 1120, height: 560, viewBox: '0 0 800 400', preserveAspectRatio: 'xMidYMid slice' }, g);
     var R = function (a) { return w.el('rect', a, sv); }, Ci = function (a) { return w.el('circle', a, sv); };
     R({ x: 0, y: 0, width: 800, height: 400, fill: '#1A237E' }); Ci({ cx: 690, cy: 70, r: 34, fill: '#FFF9C4' }); R({ x: 0, y: 320, width: 800, height: 80, fill: '#37474F' }); [60, 150, 560, 650].forEach(function (x, i) { R({ x: x, y: 150 + (i % 2) * 40, width: 80, height: 170 - (i % 2) * 40, fill: '#283593' }); R({ x: x + 22, y: 190 + (i % 2) * 40, width: 24, height: 30, fill: '#FFD54F' }); });
     w.el('path', { d: 'M400 190 L400 260 M400 205 L372 245 M400 205 L432 232 M400 260 L382 330 M400 260 L418 330', fill: 'none', stroke: '#FF8A65', 'stroke-width': 14, 'stroke-linecap': 'round' }, sv);
     Ci({ cx: 400, cy: 168, r: 24, fill: '#FFCCBC' }); Ci({ cx: 391, cy: 165, r: 3.4, fill: '#212121' }); Ci({ cx: 409, cy: 165, r: 3.4, fill: '#212121' }); w.el('path', { d: 'M391 178 q9 6 18 0', fill: 'none', stroke: '#212121', 'stroke-width': 2 }, sv); R({ x: 430, y: 224, width: 18, height: 12, rx: 2, fill: '#FFEE58' }); w.el('path', { d: 'M430 224 l9 7 l9 -7', fill: 'none', stroke: '#212121', 'stroke-width': 1 }, sv);
-    w.el('rect', { x: 360, y: 300, width: 1200, height: 600, fill: 'none', stroke: C.txt, 'stroke-width': 12, rx: 8 }, g);
+    w.el('rect', { x: 400, y: 360, width: 1120, height: 560, fill: 'none', stroke: C.txt, 'stroke-width': 12, rx: 8 }, g);
     var V = [['PLANO GENERAL', '0 0 800 400'], ['PLANO MEDIO', '280 130 240 120'], ['PRIMER PLANO', '350 137 100 50'], ['PLANO DETALLE', '418 218 42 21']];
     var L = V.map(function (v) { var p = w.pieza(g, 960, 970); w.txt(p, 0, 0, v[0], 56, C.sol, { 'font-weight': 900 }); return p; });
     V.forEach(function (v, i) { B(i); if (!i) { w.IN(tl, ti, 0); w.IN(tl, L[0], '<.2'); } else { w.OUT(tl, L[i - 1], 0); tl.to(sv, { attr: { viewBox: v[1] }, duration: 1.2, ease: 'power2.inOut' }, '<'); w.IN(tl, L[i], '<.4'); } });
@@ -130,19 +133,19 @@
   // camara_angulo: {titulo} — 3 pasos: la cámara se mueve: normal, picado, contrapicado
   T.camara_angulo = { n: function () { return 3; }, armar: function (g, tl, B, d) {
     var ti = w.titulo(g, d.titulo || 'DÓNDE SE PARA LA CÁMARA'); w.el('rect', { x: 220, y: 900, width: 1480, height: 16, rx: 8, fill: C.suave }, g);
-    var act = w.pieza(g, 1400, 900); w.emoji(act, 0, -190, '🧑‍🎤', 330);
-    var ojo = [1400, 640], Y = [640, 320, 870], rayo = w.el('line', { x1: 600, y1: 640, x2: ojo[0] - 190, y2: ojo[1], stroke: C.coral, 'stroke-width': 8, 'stroke-dasharray': '24 18' }, g);
-    var cam = w.pieza(g, 500, 640); w.emoji(cam, 0, 0, '🎥', 170);
+    var act = w.pieza(g, 1400, 900); actor(act);
+    var ojo = [1400, 610], Y = [640, 320, 870], rayo = w.el('line', { x1: 600, y1: 640, x2: ojo[0] - 190, y2: ojo[1], stroke: C.coral, 'stroke-width': 8, 'stroke-dasharray': '24 18' }, g);
+    var cam = w.pieza(g, 500, 640); camara(cam);
     var L = ['ÁNGULO NORMAL', 'PICADO · desde arriba', 'CONTRAPICADO · desde abajo'].map(function (s) { var p = w.pieza(g, 960, 1000); w.txt(p, 0, 0, s, 52, C.sol, { 'font-weight': 900 }); return p; });
     L.forEach(function (p, i) { B(i); if (!i) { w.IN(tl, ti, 0); w.IN(tl, act, '<.1', { y: 20 }); w.IN(tl, cam, '<.2', { x: -100, y: 0 }); tl.from(rayo, { opacity: 0, duration: .3 }, '<'); } else { w.OUT(tl, L[i - 1], 0); tl.to(cam.parentNode, { attr: { transform: 'translate(500 ' + Y[i] + ')' }, duration: 1.1, ease: 'power2.inOut' }, '<'); tl.to(rayo, { attr: { y1: Y[i] }, duration: 1.1, ease: 'power2.inOut' }, '<'); } w.IN(tl, p, '<.3'); });
   } };
 
   // tres_puntos: {titulo} — 3 pasos: se encienden la luz principal, la de relleno y el contraluz (planta del set)
   T.tres_puntos = { n: function () { return 3; }, armar: function (g, tl, B, d) {
-    var ti = w.titulo(g, d.titulo || 'TRES LUCES, VISTAS DESDE ARRIBA'), suj = w.pieza(g, 960, 600); w.emoji(suj, 0, 0, '🧍', 190); var cam = w.pieza(g, 960, 930); w.emoji(cam, 0, 0, '🎥', 110);
-    var F = [['PRINCIPAL', 470, 840, '#FFD54F', .6], ['RELLENO', 1450, 840, '#90CAF9', .35], ['CONTRALUZ', 1330, 350, '#FFAB91', .55]];
-    F.forEach(function (f, i) { var dx = 960 - f[1], dy = 600 - f[2], m = Math.sqrt(dx * dx + dy * dy), nx = -dy / m * 110, ny = dx / m * 110;
-      var haz = w.el('polygon', { points: f[1] + ',' + f[2] + ' ' + (960 + nx) + ',' + (600 + ny) + ' ' + (960 - nx) + ',' + (600 - ny), fill: f[3], opacity: 0 }, g); var p = w.pieza(g, f[1], f[2]); w.emoji(p, 0, 0, '💡', 110); w.txt(p, 0, 100, f[0], 40, f[3], { 'font-weight': 900 });
+    var ti = w.titulo(g, d.titulo || 'TRES LUCES, VISTAS DESDE ARRIBA'), suj = w.pieza(g, 960, 640); w.el('ellipse', { rx: 105, ry: 52, fill: '#7E57C2' }, suj); w.el('circle', { r: 48, fill: '#5D4037' }, suj); w.el('ellipse', { cx: 0, cy: 46, rx: 14, ry: 10, fill: '#FFCCBC' }, suj); var cam = w.pieza(g, 960, 940); var gc = w.el('g', { transform: 'rotate(-90)' }, cam); camara(gc);
+    var F = [['PRINCIPAL', 470, 840, '#FFD54F', .6], ['RELLENO', 1450, 840, '#90CAF9', .35], ['CONTRALUZ', 1380, 450, '#FFAB91', .55]];
+    F.forEach(function (f, i) { var dx = 960 - f[1], dy = 640 - f[2], m = Math.sqrt(dx * dx + dy * dy), nx = -dy / m * 110, ny = dx / m * 110;
+      var haz = w.el('polygon', { points: f[1] + ',' + f[2] + ' ' + (960 + nx) + ',' + (640 + ny) + ' ' + (960 - nx) + ',' + (640 - ny), fill: f[3], opacity: 0 }, g); g.insertBefore(haz, suj.parentNode); var p = w.pieza(g, f[1], f[2]); w.emoji(p, 0, 0, '💡', 110); w.txt(p, 0, 100, f[0], 40, f[3], { 'font-weight': 900 });
       B(i); if (!i) { w.IN(tl, ti, 0); w.IN(tl, suj, '<.1', { scale: .6, y: 0 }); w.IN(tl, cam, '<.1'); } w.IN(tl, p, '>', { scale: 0, y: 0 }); tl.to(haz, { opacity: f[4], duration: .7 }, '<.2'); });
   } };
   // =================== ARTE V y VI (diseño y debate) ===================
@@ -151,17 +154,18 @@
   function turnar(tl, R, i) { if (i) w.OUT(tl, R[i - 1], 0); w.IN(tl, R[i], i ? '<.2' : '<.2'); }
 
   // tipo_cambia: {titulo, palabra} — 3 pasos: la misma palabra con serif, sin serif y decorativa
+  (function () { if (document.getElementById('wave-fuentes-arte')) return; var st = document.createElement('style'); st.id = 'wave-fuentes-arte'; var u = 'https://cdn.jsdelivr.net/npm/@fontsource/'; st.textContent = '@font-face{font-family:WaveManuscrita;font-weight:700;src:url(' + u + 'dancing-script@5/files/dancing-script-latin-700-normal.woff2) format("woff2")}@font-face{font-family:WaveDecorativa;src:url(' + u + 'bungee@5/files/bungee-latin-400-normal.woff2) format("woff2")}'; document.head.appendChild(st); })();
   T.tipo_cambia = { n: function () { return 3; }, armar: function (g, tl, B, d) {
-    var ti = w.titulo(g, d.titulo || 'LA LETRA TAMBIÉN HABLA'), F = [['Georgia, serif', 'CON SERIF'], ['Arial, sans-serif', 'SIN SERIF'], ['Impact, fantasy', 'DECORATIVA']];
+    var ti = w.titulo(g, d.titulo || 'LA LETRA TAMBIÉN HABLA'), F = [['Georgia, serif', 'CON SERIF'], ['Arial, sans-serif', 'SIN SERIF'], ['WaveDecorativa, fantasy', 'DECORATIVA']];
     var P = F.map(function (f) { var p = w.pieza(g, 960, 600); var t = w.txt(p, 0, 60, d.palabra || 'Abecedario', 200, C.txt); t.setAttribute('font-family', f[0]); t.style.fontFamily = f[0]; return p; }), R = rotulos(g, F.map(function (f) { return f[1]; }), 900);
     P.forEach(function (p, i) { B(i); if (!i) w.IN(tl, ti, 0); else w.OUT(tl, P[i - 1], 0); w.IN(tl, p, '<.2', { scale: .7, y: 0 }); turnar(tl, R, i); });
   } };
 
   // grilla_arma: {titulo} — 4 pasos: columnas, título, imagen y dato, texto
   T.grilla_arma = { n: function () { return 4; }, armar: function (g, tl, B, d) {
-    var ti = w.titulo(g, d.titulo || 'LA GRILLA ORDENA'); caja2(g, 460, 290, 1000, 640, '#f4f7f6');
-    var col = w.pieza(g, 0, 0); for (var i = 0; i < 4; i++) w.el('rect', { x: 500 + i * 235, y: 310, width: 215, height: 600, fill: '#E91E63', opacity: .16 }, col);
-    var a = w.pieza(g, 0, 0); caja2(a, 500, 340, 920, 120, '#C2552E'); var b = w.pieza(g, 0, 0); caja2(b, 500, 490, 685, 280, '#4DB6AC'); caja2(b, 1205, 490, 215, 130, '#FFD54F'); var c = w.pieza(g, 0, 0); [800, 840, 880].forEach(function (y) { caja2(c, 500, y, 920, 18, '#90A4AE'); });
+    var ti = w.titulo(g, d.titulo || 'LA GRILLA ORDENA'); var hoja = w.el('g', { transform: 'translate(0 75)' }, g); caja2(hoja, 460, 290, 1000, 640, '#f4f7f6');
+    var col = w.pieza(hoja, 0, 0); for (var i = 0; i < 4; i++) w.el('rect', { x: 500 + i * 235, y: 310, width: 215, height: 600, fill: '#E91E63', opacity: .16 }, col);
+    var a = w.pieza(hoja, 0, 0); caja2(a, 500, 340, 920, 120, '#C2552E'); var b = w.pieza(hoja, 0, 0); caja2(b, 500, 490, 685, 280, '#4DB6AC'); caja2(b, 1205, 490, 215, 130, '#FFD54F'); var c = w.pieza(hoja, 0, 0); [800, 840, 880].forEach(function (y) { caja2(c, 500, y, 920, 18, '#90A4AE'); });
     [col, a, b, c].forEach(function (p, i) { B(i); if (!i) w.IN(tl, ti, 0); w.IN(tl, p, i ? 0 : '<.2', { y: 40 }); }); tl.to(col, { opacity: .15, duration: .5 }, '>');
   } };
 
@@ -173,24 +177,24 @@
 
   // turnos_debate: {titulo, turnos: [{lado: 'favor'|'contra', txt}]} (2 a 6) — un paso por turno
   T.turnos_debate = { n: function (d) { return d.turnos.length; }, armar: function (g, tl, B, d) {
-    var ti = w.titulo(g, d.titulo || 'EL ORDEN DE LOS TURNOS'), paso = 640 / d.turnos.length;
-    w.el('line', { x1: 960, y1: 290, x2: 960, y2: 950, stroke: C.suave, 'stroke-width': 6 }, g);
-    d.turnos.forEach(function (t, i) { var fav = t.lado === 'favor', p = w.pieza(g, fav ? 560 : 1360, 300 + i * paso + paso / 2); caja2(p, -340, -paso / 2 + 8, 680, paso - 16, fav ? C.aqua : C.coral); w.txt(p, 0, 14, (i + 1) + '. ' + t.txt, 38, '#0b1f21', { 'font-weight': 900 }); B(i); if (!i) w.IN(tl, ti, 0); w.IN(tl, p, i ? 0 : '<.2', { x: fav ? -200 : 200, y: 0 }); });
+    var ti = w.titulo(g, d.titulo || 'EL ORDEN DE LOS TURNOS'), paso = 600 / d.turnos.length;
+    w.el('line', { x1: 960, y1: 370, x2: 960, y2: 990, stroke: C.suave, 'stroke-width': 6 }, g);
+    d.turnos.forEach(function (t, i) { var fav = t.lado === 'favor', p = w.pieza(g, fav ? 560 : 1360, 375 + i * paso + paso / 2); caja2(p, -340, -paso / 2 + 8, 680, paso - 16, fav ? C.aqua : C.coral); w.txt(p, 0, 14, (i + 1) + '. ' + t.txt, 38, '#0b1f21', { 'font-weight': 900 }); B(i); if (!i) w.IN(tl, ti, 0); w.IN(tl, p, i ? 0 : '<.2', { x: fav ? -200 : 200, y: 0 }); });
   } };
 
   // refuta_pasos: {titulo, afirmacion, prueba, razonamiento} — 3 pasos: tres bloques que se apilan
   T.refuta_pasos = { n: function () { return 3; }, armar: function (g, tl, B, d) {
     var ti = w.titulo(g, d.titulo || 'CÓMO REFUTAR'), F = [['AFIRMACIÓN', d.afirmacion || 'No estamos de acuerdo', C.coral], ['PRUEBA', d.prueba || 'Esto muestran los datos', C.sol], ['RAZONAMIENTO', d.razonamiento || 'Por eso se sigue que…', C.aqua]];
-    F.forEach(function (f, i) { var p = w.pieza(g, 960, 820 - i * 220); caja2(p, -620, -95, 1240, 190, f[2]); w.txt(p, 0, -20, f[0], 40, '#0b1f21', { 'font-weight': 900 }); w.txt(p, 0, 48, f[1], 44, '#0b1f21'); B(i); if (!i) w.IN(tl, ti, 0); w.IN(tl, p, i ? 0 : '<.2', { y: -260, ease: 'bounce.out' }); });
+    F.forEach(function (f, i) { var p = w.pieza(g, 960, 870 - i * 205); caja2(p, -620, -90, 1240, 180, f[2]); w.txt(p, 0, -20, f[0], 40, '#0b1f21', { 'font-weight': 900 }); w.txt(p, 0, 48, f[1], 44, '#0b1f21'); B(i); if (!i) w.IN(tl, ti, 0); w.IN(tl, p, i ? 0 : '<.2', { y: -260, ease: 'bounce.out' }); });
   } };
 
   // ganar_ganar: {titulo, a, b, acuerdo} — 3 pasos: dos posiciones chocan, aparecen los intereses, se encuentra el acuerdo
   T.ganar_ganar = { n: function () { return 3; }, armar: function (g, tl, B, d) {
     var ti = w.titulo(g, d.titulo || 'DE LA POSICIÓN AL ACUERDO');
-    var A1 = w.pieza(g, 640, 560); w.el('circle', { r: 220, fill: C.coral, opacity: .85 }, A1); w.txt(A1, -40, 14, d.a || 'Interés A', 42, '#0b1f21', { 'font-weight': 900 }); var B1 = w.pieza(g, 1280, 560); w.el('circle', { r: 220, fill: C.aqua, opacity: .85 }, B1); w.txt(B1, 40, 14, d.b || 'Interés B', 42, '#0b1f21', { 'font-weight': 900 });
-    var R = rotulos(g, ['DOS POSICIONES', '¿PARA QUÉ LO QUIERE CADA UNA?', d.acuerdo || 'UN ACUERDO PARA LAS DOS'], 900);
+    var A1 = w.pieza(g, 640, 630); w.el('circle', { r: 200, fill: C.coral, opacity: .85 }, A1); w.txt(A1, -40, 14, d.a || 'Interés A', 42, '#0b1f21', { 'font-weight': 900 }); var B1 = w.pieza(g, 1280, 630); w.el('circle', { r: 200, fill: C.aqua, opacity: .85 }, B1); w.txt(B1, 40, 14, d.b || 'Interés B', 42, '#0b1f21', { 'font-weight': 900 });
+    var R = rotulos(g, ['DOS POSICIONES', '¿PARA QUÉ LO QUIERE CADA UNA?', d.acuerdo || 'UN ACUERDO PARA LAS DOS'], 940);
     B(0); w.IN(tl, ti, 0); w.IN(tl, A1, '<.1', { x: -200, y: 0 }); w.IN(tl, B1, '<', { x: 200, y: 0 }); turnar(tl, R, 0);
     B(1); tl.to([A1, B1], { scale: 1.08, duration: .4, yoyo: true, repeat: 1, transformOrigin: '50% 50%' }, '>'); turnar(tl, R, 1);
-    B(2); tl.to(A1.parentNode, { attr: { transform: 'translate(820 560)' }, duration: 1, ease: 'power2.inOut' }, '>'); tl.to(B1.parentNode, { attr: { transform: 'translate(1100 560)' }, duration: 1, ease: 'power2.inOut' }, '<'); turnar(tl, R, 2); ahora(tl, function () { if (window.SFX) SFX.play('ding'); });
+    B(2); tl.to(A1.parentNode, { attr: { transform: 'translate(820 630)' }, duration: 1, ease: 'power2.inOut' }, '>'); tl.to(B1.parentNode, { attr: { transform: 'translate(1100 630)' }, duration: 1, ease: 'power2.inOut' }, '<'); turnar(tl, R, 2); ahora(tl, function () { if (window.SFX) SFX.play('ding'); });
   } };
 })();
