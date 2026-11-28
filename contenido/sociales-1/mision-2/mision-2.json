@@ -1,1 +1,2230 @@
-{"subject_id": "a5f9b6fc-7f3b-4743-977d-da7f4f3a37bb", "tema": 2, "practica": "Práctica general: la Tierra y el espacio geográfico", "examen_titulo": "Nivel jefe: la Tierra y el espacio geográfico", "niveles": {"1": {"objetivo": "Vas a explicar el día, la noche y las estaciones con los movimientos de la Tierra.", "vas_a_ver": ["Rotación", "Traslación", "El eje inclinado", "Las estaciones"], "secciones": [{"etapa": 1, "titulo": "Dos movimientos", "bloques": [{"tipo": "tabla", "titulo": "Movimientos de la Tierra", "columnas": ["Movimiento", "Qué es", "Duración", "Consecuencia"], "filas": [["Rotación", "Gira sobre su eje", "24 horas", "Día y noche"], ["Traslación", "Gira alrededor del Sol", "365 días y casi 6 horas", "Estaciones (con el eje inclinado) y año bisiesto"]], "iguales": true}]}, {"etapa": 1, "titulo": "Las estaciones", "bloques": [{"tipo": "parrafo", "texto": "El eje de la Tierra está <b>inclinado unos 23,5°</b>. Mientras la Tierra se traslada, cada hemisferio recibe los rayos del Sol más directos en distintos momentos: por eso hay estaciones, y son <b>opuestas</b> en el norte y en el sur."}, {"tipo": "imagen", "imagen_tipo": "diagrama", "titulo": "Las estaciones en el hemisferio sur", "texto": "La Tierra en cuatro momentos de su órbita.", "imagen_descripcion": "El Sol en el centro y la Tierra en cuatro posiciones con las fechas de inicio de cada estación en el sur.", "imagen_fuente": "Dibujo propio (matplotlib).", "png_base64": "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"}]}, {"etapa": 2, "titulo": "Un error muy común", "bloques": [{"tipo": "parrafo", "texto": "En verano la Tierra <b>no</b> está más cerca del Sol. Si la causa fuera la distancia, sería verano en todo el planeta al mismo tiempo; en cambio, cuando en Argentina es verano, en España es invierno."}]}], "ejemplo_completo": {"titulo": "explicar", "planteo": "¿Por qué en Navidad hace calor en Argentina y frío en Europa?", "pasos": ["Navidad es a fin de año.", "En esa época el hemisferio sur recibe los rayos más directos del Sol.", "Por eso es verano en Argentina e invierno en Europa, en el hemisferio norte.", "La causa es la inclinación del eje, no la distancia al Sol."]}, "ejemplo_incompleto": {"titulo": "completar", "planteo": "Completá.", "pasos": ["El día y la noche se producen por la ___ .", "Una vuelta completa alrededor del Sol dura unos ___ días."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Explicá con tus palabras por qué un año bisiesto tiene un día más."}, "tip": {"titulo": "Opuestas", "texto": "Siempre que te pregunten por la estación del otro hemisferio, pensá en la opuesta: verano ↔ invierno, otoño ↔ primavera."}, "ojo": ["Creer que el verano se debe a la cercanía al Sol.", "Confundir rotación con traslación."], "resumen": [{"titulo": "Rotación", "texto": "24 h: día y noche."}, {"titulo": "Traslación", "texto": "Un año."}, {"titulo": "Eje", "texto": "Inclinado: estaciones."}, {"titulo": "Hemisferios", "texto": "Estaciones opuestas."}], "glosario": [{"palabra": "Eje terrestre", "significado": "Línea imaginaria sobre la que gira la Tierra."}, {"palabra": "Hemisferio", "significado": "Mitad de la Tierra."}, {"palabra": "Año bisiesto", "significado": "Año de 366 días, cada cuatro años."}], "carpeta": ["¿Qué movimiento produce el día y la noche?", "¿Qué estación empieza en el hemisferio sur hacia el 21 de diciembre?", "Cuando en Argentina es invierno, ¿qué estación es en España?", "¿Las estaciones se deben a la distancia al Sol? Respondé sí o no."], "respuestas_carpeta": [["rotacion", "rotación", "la rotación"], ["verano", "el verano"], ["verano", "el verano"], ["no"]], "soluciones": {"incompleto": "Rotación. 365.", "solo": "Porque cada año sobran casi 6 horas; en cuatro años suman un día.", "carpeta": ["La rotación.", "El verano.", "Verano.", "No."]}}, "2": {"objetivo": "Vas a ubicar lugares en el planeta con latitud y longitud.", "vas_a_ver": ["Paralelos y meridianos", "Latitud y longitud", "Los hemisferios", "Coordenadas de un lugar"], "secciones": [{"etapa": 1, "titulo": "La red de coordenadas", "bloques": [{"tipo": "imagen", "imagen_tipo": "diagrama", "titulo": "Paralelos y meridianos", "texto": "El Ecuador y Greenwich son las líneas cero.", "imagen_descripcion": "Globo con paralelos, meridianos, el Ecuador, el meridiano de Greenwich y Buenos Aires marcado.", "imagen_fuente": "Dibujo propio (matplotlib).", "png_base64": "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"}, {"tipo": "tabla", "titulo": "Las líneas", "columnas": ["Línea", "Recorrido", "Línea cero"], "filas": [["Paralelo", "De este a oeste", "Ecuador"], ["Meridiano", "De polo a polo", "Greenwich"]], "iguales": true}]}, {"etapa": 1, "titulo": "Latitud y longitud", "bloques": [{"tipo": "tabla", "titulo": "Coordenadas", "columnas": ["Coordenada", "Distancia a…", "Valores"], "filas": [["Latitud", "El Ecuador", "0° a 90°, norte (N) o sur (S)"], ["Longitud", "El meridiano de Greenwich", "0° a 180°, este (E) u oeste (O)"]], "iguales": true}]}, {"etapa": 2, "titulo": "Coordenadas de un lugar", "bloques": [{"tipo": "ejemplo", "titulo": "Buenos Aires", "texto": "¿Dónde está?", "items": ["Está al sur del Ecuador: latitud sur.", "Está al oeste de Greenwich: longitud oeste.", "Coordenadas aproximadas: 34° S, 58° O.", "En el GPS aparecen con signo menos: −34, −58."]}]}], "ejemplo_completo": {"titulo": "leer coordenadas", "planteo": "Un lugar tiene 0° de latitud y 78° O de longitud. ¿Qué podés decir?", "pasos": ["Latitud 0°: está sobre el Ecuador.", "Longitud oeste: está en el hemisferio oeste, como América.", "Es Quito, la capital de Ecuador."]}, "ejemplo_incompleto": {"titulo": "completar", "planteo": "Completá.", "pasos": ["El paralelo 0° se llama ___ .", "Argentina está en los hemisferios sur y ___ ."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Buscá en un mapa o en un celular las coordenadas de tu ciudad y escribilas con N/S y E/O."}, "tip": {"titulo": "Primero la latitud", "texto": "Las coordenadas se dicen en orden: primero latitud (N o S), después longitud (E u O)."}, "ojo": ["Dar coordenadas sin N, S, E u O.", "Confundir paralelos con meridianos."], "resumen": [{"titulo": "Ecuador", "texto": "Latitud 0°."}, {"titulo": "Greenwich", "texto": "Longitud 0°."}, {"titulo": "Latitud", "texto": "Norte o sur."}, {"titulo": "Longitud", "texto": "Este u oeste."}], "glosario": [{"palabra": "Paralelo", "significado": "Línea imaginaria de este a oeste."}, {"palabra": "Meridiano", "significado": "Línea imaginaria de polo a polo."}, {"palabra": "Coordenadas", "significado": "Latitud y longitud de un punto."}], "carpeta": ["¿Cómo se llama el paralelo 0°?", "¿Cómo se llama el meridiano 0°?", "Argentina está en el hemisferio norte o sur?", "¿Qué coordenada indica la distancia al Ecuador: latitud o longitud?"], "respuestas_carpeta": [["ecuador", "el ecuador"], ["greenwich", "meridiano de greenwich", "el meridiano de greenwich"], ["sur"], ["latitud", "la latitud"]], "soluciones": {"incompleto": "Ecuador. Oeste.", "solo": "Respuesta personal con N/S y E/O.", "carpeta": ["Ecuador.", "Meridiano de Greenwich.", "Sur.", "Latitud."]}}, "3": {"objetivo": "Vas a calcular la hora en otros lugares del mundo usando los husos horarios.", "vas_a_ver": ["Qué es un huso horario", "Al este y al oeste", "Calcular la hora", "La línea de cambio de fecha"], "secciones": [{"etapa": 1, "titulo": "Los husos horarios", "bloques": [{"tipo": "definicion", "titulo": "Huso horario", "texto": "Cada una de las 24 franjas de 15° de longitud en las que se divide la Tierra, con la misma hora."}, {"tipo": "parrafo", "texto": "360° ÷ 24 horas = 15° por hora. Hacia el <b>este</b> la hora se adelanta; hacia el <b>oeste</b>, se atrasa. Argentina está en el huso <b>UTC −3</b>."}]}, {"etapa": 1, "titulo": "Calcular", "bloques": [{"tipo": "tabla", "titulo": "Si en Buenos Aires son las 12", "columnas": ["Ciudad", "Huso", "Hora"], "filas": [["Buenos Aires", "UTC −3", "12 h"], ["Londres", "UTC 0", "15 h"], ["Madrid", "UTC +1", "16 h"], ["Tokio", "UTC +9", "0 h del día siguiente"], ["Los Ángeles", "UTC −8", "7 h"]], "iguales": true}, {"tipo": "parrafo", "texto": "Algunos países usan horario de verano y adelantan una hora parte del año; en los ejemplos no se tiene en cuenta."}]}, {"etapa": 2, "titulo": "Cambio de fecha", "bloques": [{"tipo": "parrafo", "texto": "Sobre el meridiano 180° está la <b>línea internacional de cambio de fecha</b>: al cruzarla hacia el oeste se suma un día, y hacia el este se resta."}]}], "ejemplo_completo": {"titulo": "calcular", "planteo": "En Buenos Aires (UTC −3) son las 20. ¿Qué hora es en Madrid (UTC +1)?", "pasos": ["Diferencia de husos: de −3 a +1 hay 4.", "Madrid está al este: se suman 4 horas.", "20 + 4 = 24: medianoche, ya del día siguiente."]}, "ejemplo_incompleto": {"titulo": "completar", "planteo": "Completá.", "pasos": ["Cada huso horario mide ___ grados.", "Hacia el oeste, la hora se ___ ."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Elegí un país que te interese, averiguá su huso y calculá qué hora es allá cuando en Argentina son las 18."}, "tip": {"titulo": "Contá los husos", "texto": "Restá los números de los husos: la diferencia es la cantidad de horas. Al este se suman; al oeste se restan."}, "ojo": ["Restar cuando el lugar está al este.", "Olvidar que puede cambiar el día."], "resumen": [{"titulo": "24 husos", "texto": "De 15° cada uno."}, {"titulo": "Al este", "texto": "Se adelanta."}, {"titulo": "Al oeste", "texto": "Se atrasa."}, {"titulo": "Argentina", "texto": "UTC −3."}], "glosario": [{"palabra": "Huso horario", "significado": "Franja de la Tierra con la misma hora."}, {"palabra": "UTC", "significado": "Hora de referencia mundial."}, {"palabra": "Línea de cambio de fecha", "significado": "Meridiano 180°, donde cambia el día."}], "carpeta": ["¿En cuántos husos horarios se divide la Tierra?", "¿Cuántos grados mide cada huso?", "En Buenos Aires son las 10. ¿Qué hora es en Londres (UTC 0)? Respondé solo el número.", "Hacia el este, la hora ¿se adelanta o se atrasa?"], "respuestas_carpeta": [["24"], ["15", "15°"], ["13", "13 h", "13hs"], ["se adelanta", "adelanta"]], "soluciones": {"incompleto": "15. Atrasa.", "solo": "Respuesta personal.", "carpeta": ["24.", "15°.", "13.", "Se adelanta."]}}, "4": {"objetivo": "Vas a comparar el globo y el planisferio, reconocer los elementos de un mapa y usar la escala.", "vas_a_ver": ["Globo y planisferio", "Elementos de un mapa", "La escala", "Tipos de mapas"], "secciones": [{"etapa": 1, "titulo": "Globo y planisferio", "bloques": [{"tipo": "tabla", "titulo": "Comparación", "columnas": ["", "Globo", "Planisferio"], "filas": [["Forma", "Esférica, real", "Plana"], ["Tamaños", "Reales", "Deformados"], ["Se ve", "Una parte a la vez", "Todo el planeta"]], "iguales": true}, {"tipo": "parrafo", "texto": "En el planisferio más usado, las zonas cercanas a los polos se agrandan: Groenlandia parece tan grande como África, pero África es unas 14 veces más grande."}]}, {"etapa": 1, "titulo": "Elementos de un mapa", "bloques": [{"tipo": "tabla", "titulo": "Elementos", "columnas": ["Elemento", "Para qué sirve"], "filas": [["Título", "Dice qué muestra el mapa"], ["Referencias", "Explican colores y símbolos"], ["Escala", "Indica cuánto se achicó la realidad"], ["Orientación", "Marca el norte (rosa de los vientos)"]], "iguales": true}]}, {"etapa": 2, "titulo": "La escala y los tipos", "bloques": [{"tipo": "ejemplo", "titulo": "Escala 1:100.000", "texto": "Dos ciudades están a 8 cm en el mapa.", "items": ["1 cm del mapa = 100.000 cm reales = 1 km.", "8 cm = 8 km."]}, {"tipo": "tabla", "titulo": "Tipos de mapas", "columnas": ["Tipo", "Muestra"], "filas": [["Físico", "Relieve, ríos, montañas"], ["Político", "Países, provincias, capitales"], ["Temático", "Un tema: lluvias, población, cultivos"]], "iguales": true}]}], "ejemplo_completo": {"titulo": "usar la escala", "planteo": "Escala 1:50.000. Dos puntos están a 6 cm. ¿Distancia real?", "pasos": ["1 cm = 50.000 cm = 500 m.", "6 × 500 m = 3000 m.", "Distancia real: 3 km."]}, "ejemplo_incompleto": {"titulo": "completar", "planteo": "Completá.", "pasos": ["Un mapa que muestra países y capitales es ___ .", "El elemento que explica los símbolos son las ___ ."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Dibujá en tu carpeta un mapa simple de tu barrio con título, referencias, orientación y una escala aproximada."}, "tip": {"titulo": "Antes de leer, mirá", "texto": "Título, referencias y escala: con esas tres cosas ya sabés qué estás mirando."}, "ojo": ["Creer que el planisferio muestra los tamaños reales.", "Leer un mapa sin mirar las referencias."], "resumen": [{"titulo": "Globo", "texto": "Real pero parcial."}, {"titulo": "Planisferio", "texto": "Completo pero deformado."}, {"titulo": "Elementos", "texto": "Título, referencias, escala, norte."}, {"titulo": "Escala", "texto": "1 cm = distancia real."}], "glosario": [{"palabra": "Planisferio", "significado": "Mapa plano de todo el planeta."}, {"palabra": "Escala", "significado": "Relación entre el mapa y la realidad."}, {"palabra": "Referencias", "significado": "Explicación de los símbolos de un mapa."}], "carpeta": ["Escala 1:100.000: si dos pueblos están a 5 cm en el mapa, ¿a cuántos km están? Respondé solo el número.", "¿Qué tipo de mapa muestra montañas y ríos?", "¿Qué elemento del mapa indica dónde está el norte?", "¿Qué es más grande en la realidad: África o Groenlandia?"], "respuestas_carpeta": [["5", "5 km"], ["fisico", "físico", "un mapa físico", "el físico"], ["orientacion", "orientación", "la orientación", "rosa de los vientos", "la rosa de los vientos"], ["africa", "áfrica"]], "soluciones": {"incompleto": "Político. Referencias.", "solo": "Respuesta personal.", "carpeta": ["5.", "Físico.", "La orientación (rosa de los vientos).", "África."]}}}, "act": {"1": [{"t": "matching", "p": "Uní cada movimiento con lo que produce.", "o": {"izquierda": ["Rotación", "Traslación + eje inclinado", "Las casi 6 horas que sobran por año"], "derecha": ["Día y noche", "Estaciones", "Año bisiesto"]}, "r": {"pares": {"Rotación": "Día y noche", "Traslación + eje inclinado": "Estaciones", "Las casi 6 horas que sobran por año": "Año bisiesto"}}, "e": "Cada movimiento tiene su consecuencia."}, {"t": "multiple_choice", "p": "¿Por qué cuando en Argentina es verano en Europa es invierno?", "o": ["Por la inclinación del eje terrestre", "Porque Argentina está más cerca del Sol", "Porque la Tierra gira más rápido en el sur", "Porque en Europa hay más nubes"], "r": {"correcta": "Por la inclinación del eje terrestre"}, "e": "Cada hemisferio recibe los rayos directos en distinto momento."}], "2": [{"t": "classify", "p": "¿Latitud o longitud?", "o": {"elementos": ["34° S", "58° O", "0° (Ecuador)", "0° (Greenwich)"], "categorias": ["Latitud", "Longitud"]}, "r": {"categorias": {"34° S": "Latitud", "58° O": "Longitud", "0° (Ecuador)": "Latitud", "0° (Greenwich)": "Longitud"}}, "e": "N/S es latitud; E/O es longitud."}, {"t": "multiple_choice", "p": "Un lugar está a 0° de latitud. ¿Dónde está?", "o": ["Sobre el Ecuador", "En el polo sur", "Sobre Greenwich", "En Argentina"], "r": {"correcta": "Sobre el Ecuador"}, "e": "El Ecuador es la latitud cero."}], "3": [{"t": "numeric", "p": "En Buenos Aires (UTC −3) son las {h}. ¿Qué hora es en Madrid (UTC +1)? (Si pasa de 24, restá 24)", "o": {"vars": {"h": {"min": 6, "max": 22}}}, "r": {"formula": "(h+4)%24"}, "e": "Madrid está 4 husos al este: se suman 4 horas."}, {"t": "multiple_choice", "p": "¿Cuántos grados de longitud mide cada huso horario?", "o": ["15°", "24°", "30°", "10°"], "r": {"correcta": "15°"}, "e": "360° ÷ 24."}], "4": [{"t": "numeric", "p": "Escala 1:100.000. Dos ciudades están a {c} cm en el mapa. ¿Cuántos km hay en la realidad?", "o": {"vars": {"c": {"min": 2, "max": 15}}}, "r": {"formula": "c"}, "e": "Cada centímetro es un kilómetro."}, {"t": "matching", "p": "Uní cada mapa con su tipo.", "o": {"izquierda": ["Montañas y ríos", "Países y capitales", "Lluvias del año"], "derecha": ["Físico", "Político", "Temático"]}, "r": {"pares": {"Montañas y ríos": "Físico", "Países y capitales": "Político", "Lluvias del año": "Temático"}}, "e": "Cada tipo muestra algo distinto."}], "5": [{"t": "multiple_choice", "p": "Relámpago. El día y la noche se producen por la…", "o": ["Rotación", "Traslación", "Inclinación"], "r": {"correcta": "Rotación"}, "e": "Gira sobre su eje.", "tiempo": 20}, {"t": "multiple_choice", "p": "Relámpago. El meridiano 0° es…", "o": ["Greenwich", "El Ecuador", "El trópico"], "r": {"correcta": "Greenwich"}, "e": "Divide este y oeste.", "tiempo": 20}, {"t": "multiple_choice", "p": "Relámpago. Argentina está en el huso…", "o": ["UTC −3", "UTC 0", "UTC +3"], "r": {"correcta": "UTC −3"}, "e": "Tres horas menos que Londres.", "tiempo": 20}, {"t": "multiple_choice", "p": "Relámpago. Un mapa de lluvias es…", "o": ["Temático", "Político", "Físico"], "r": {"correcta": "Temático"}, "e": "Un solo tema.", "tiempo": 20}]}, "examen": [[1, {"t": "multiple_choice", "p": "¿Qué causa las estaciones del año?", "o": ["La inclinación del eje y la traslación", "La distancia al Sol", "La rotación", "La Luna"], "r": {"correcta": "La inclinación del eje y la traslación"}, "e": "Cada hemisferio recibe rayos directos en distinto momento."}], [1, {"t": "multiple_choice", "p": "¿Cuánto dura la rotación?", "o": ["Unas 24 horas", "365 días", "Un mes", "Una semana"], "r": {"correcta": "Unas 24 horas"}, "e": "Produce el día y la noche."}], [1, {"t": "true_false", "p": "Cuando en Argentina es verano, en el hemisferio norte también es verano.", "o": ["Verdadero", "Falso"], "r": {"correcta": "Falso"}, "e": "Las estaciones son opuestas."}], [2, {"t": "multiple_choice", "p": "Buenos Aires está aproximadamente en…", "o": ["34° S, 58° O", "34° N, 58° E", "0°, 0°", "58° S, 34° O"], "r": {"correcta": "34° S, 58° O"}, "e": "Hemisferios sur y oeste."}], [2, {"t": "multiple_choice", "p": "Los meridianos van…", "o": ["De polo a polo", "De este a oeste", "Solo por el Ecuador", "En espiral"], "r": {"correcta": "De polo a polo"}, "e": "Los paralelos van de este a oeste."}], [2, {"t": "true_false", "p": "La latitud indica la distancia al meridiano de Greenwich.", "o": ["Verdadero", "Falso"], "r": {"correcta": "Falso"}, "e": "Indica la distancia al Ecuador."}], [3, {"t": "numeric", "p": "En Buenos Aires (UTC −3) son las 9. ¿Qué hora es en Londres (UTC 0)?", "o": {}, "r": {"acepta": [12]}, "e": "Se suman 3 horas."}], [3, {"t": "multiple_choice", "p": "Hacia el oeste, la hora…", "o": ["Se atrasa", "Se adelanta", "No cambia", "Cambia de día siempre"], "r": {"correcta": "Se atrasa"}, "e": "Una hora menos por huso."}], [3, {"t": "multiple_choice", "p": "¿Qué pasa al cruzar el meridiano 180°?", "o": ["Cambia la fecha", "Cambia la estación", "Se invierten los hemisferios", "Nada"], "r": {"correcta": "Cambia la fecha"}, "e": "Es la línea internacional de cambio de fecha."}], [4, {"t": "multiple_choice", "p": "¿Por qué Groenlandia parece enorme en muchos planisferios?", "o": ["Porque el planisferio deforma cerca de los polos", "Porque es el país más grande", "Porque está mal dibujado a propósito", "Porque está en el Ecuador"], "r": {"correcta": "Porque el planisferio deforma cerca de los polos"}, "e": "África es unas 14 veces más grande."}], [4, {"t": "numeric", "p": "Escala 1:100.000. Dos puntos a 7 cm en el mapa. ¿Cuántos km reales?", "o": {}, "r": {"acepta": [7]}, "e": "1 cm = 1 km."}], [4, {"t": "multiple_choice", "p": "¿Qué elemento del mapa explica qué significa cada color?", "o": ["Las referencias", "El título", "La escala", "La orientación"], "r": {"correcta": "Las referencias"}, "e": "Sin ellas no se puede leer el mapa."}], [4, {"t": "true_false", "p": "Un mapa político muestra países, provincias y capitales.", "o": ["Verdadero", "Falso"], "r": {"correcta": "Verdadero"}, "e": "Muestra divisiones políticas."}]]}
+{
+ "subject_id": "a5f9b6fc-7f3b-4743-977d-da7f4f3a37bb",
+ "tema": 2,
+ "practica": "Práctica general: la Tierra y el espacio geográfico",
+ "examen_titulo": "Nivel jefe: la Tierra y el espacio geográfico",
+ "niveles": {
+  "1": {
+   "objetivo": "Vas a explicar el día, la noche y las estaciones con los movimientos de la Tierra.",
+   "vas_a_ver": [
+    "Rotación",
+    "Traslación",
+    "El eje inclinado",
+    "Las estaciones"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Dos movimientos",
+     "bloques": [
+      {
+       "tipo": "tabla",
+       "titulo": "Movimientos de la Tierra",
+       "columnas": [
+        "Movimiento",
+        "Qué es",
+        "Duración",
+        "Consecuencia"
+       ],
+       "filas": [
+        [
+         "Rotación",
+         "Gira sobre su eje",
+         "24 horas",
+         "Día y noche"
+        ],
+        [
+         "Traslación",
+         "Gira alrededor del Sol",
+         "365 días y casi 6 horas",
+         "Estaciones (con el eje inclinado) y año bisiesto"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Las estaciones",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "El eje de la Tierra está <b>inclinado unos 23,5°</b>. Mientras la Tierra se traslada, cada hemisferio recibe los rayos del Sol más directos en distintos momentos: por eso hay estaciones, y son <b>opuestas</b> en el norte y en el sur."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "diagrama",
+       "titulo": "Las estaciones en el hemisferio sur",
+       "texto": "La Tierra en cuatro momentos de su órbita.",
+       "imagen_descripcion": "El Sol en el centro y la Tierra en cuatro posiciones con las fechas de inicio de cada estación en el sur.",
+       "imagen_fuente": "Dibujo propio (matplotlib).",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Un error muy común",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "En verano la Tierra <b>no</b> está más cerca del Sol. Si la causa fuera la distancia, sería verano en todo el planeta al mismo tiempo; en cambio, cuando en Argentina es verano, en España es invierno."
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "explicar",
+    "planteo": "¿Por qué en Navidad hace calor en Argentina y frío en Europa?",
+    "pasos": [
+     "Navidad es a fin de año.",
+     "En esa época el hemisferio sur recibe los rayos más directos del Sol.",
+     "Por eso es verano en Argentina e invierno en Europa, en el hemisferio norte.",
+     "La causa es la inclinación del eje, no la distancia al Sol."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "completar",
+    "planteo": "Completá.",
+    "pasos": [
+     "El día y la noche se producen por la ___ .",
+     "Una vuelta completa alrededor del Sol dura unos ___ días."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Explicá con tus palabras por qué un año bisiesto tiene un día más."
+   },
+   "tip": {
+    "titulo": "Opuestas",
+    "texto": "Siempre que te pregunten por la estación del otro hemisferio, pensá en la opuesta: verano ↔ invierno, otoño ↔ primavera."
+   },
+   "ojo": [
+    "Creer que el verano se debe a la cercanía al Sol.",
+    "Confundir rotación con traslación."
+   ],
+   "resumen": [
+    {
+     "titulo": "Rotación",
+     "texto": "24 h: día y noche."
+    },
+    {
+     "titulo": "Traslación",
+     "texto": "Un año."
+    },
+    {
+     "titulo": "Eje",
+     "texto": "Inclinado: estaciones."
+    },
+    {
+     "titulo": "Hemisferios",
+     "texto": "Estaciones opuestas."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Eje terrestre",
+     "significado": "Línea imaginaria sobre la que gira la Tierra."
+    },
+    {
+     "palabra": "Hemisferio",
+     "significado": "Mitad de la Tierra."
+    },
+    {
+     "palabra": "Año bisiesto",
+     "significado": "Año de 366 días, cada cuatro años."
+    }
+   ],
+   "carpeta": [
+    "En una ciudad se hace de día y, horas después, de noche. ¿Qué movimiento de la Tierra lo produce?",
+    "La Tierra completa una vuelta alrededor del Sol en aproximadamente un año. ¿Cómo se llama ese movimiento?",
+    "En el hemisferio norte comienza el verano. ¿Qué estación comienza al mismo tiempo en el hemisferio sur?",
+    "Un compañero dice que hay estaciones porque cambia mucho la distancia al Sol. ¿Qué característica del eje terrestre es clave para explicarlas?"
+   ],
+   "respuestas_carpeta": [
+    [
+     "rotacion",
+     "rotación",
+     "la rotación"
+    ],
+    [
+     "traslacion",
+     "traslación",
+     "la traslación"
+    ],
+    [
+     "invierno",
+     "el invierno"
+    ],
+    [
+     "inclinacion",
+     "inclinación",
+     "su inclinación",
+     "que está inclinado",
+     "inclinado"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "Rotación. 365.",
+    "solo": "Porque cada año sobran casi 6 horas; en cuatro años suman un día.",
+    "carpeta": [
+     "La rotación.",
+     "La traslación.",
+     "El invierno.",
+     "Su inclinación."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "La Tierra se mueve",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Dos movimientos a la vez",
+          "cols": [
+           "Movimiento",
+           "Cómo es",
+           "Qué produce"
+          ],
+          "filas": [
+           [
+            "Rotación",
+            "gira sobre su eje",
+            "el día y la noche"
+           ],
+           [
+            "Traslación",
+            "recorre su órbita alrededor del Sol",
+            "el paso del año"
+           ]
+          ],
+          "inicio": "La Tierra realiza <b>dos movimientos al mismo tiempo</b>.",
+          "cierre": "Cada movimiento tiene su duración y sus efectos."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada dato con lo que corresponde.",
+        "items": [
+         {
+          "pares": [
+           [
+            "Dura cerca de 24 horas",
+            "Rotación"
+           ],
+           [
+            "Dura cerca de 365 días",
+            "Traslación"
+           ],
+           [
+            "Línea imaginaria sobre la que gira el planeta",
+            "Eje terrestre"
+           ],
+           [
+            "Año de 366 días",
+            "Año bisiesto"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Rotación",
+        "texto": "Es el giro que realiza la Tierra sobre su propio eje y que se completa aproximadamente en un día."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Como el Sol ilumina una mitad del planeta por vez, al girar vamos pasando de la zona iluminada a la oscura. La traslación es el recorrido alrededor del Sol y tarda unos 365 días y casi 6 horas. Esas horas sobrantes se compensan con los años bisiestos."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Rotación: día y noche.",
+         "Traslación: el año."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Por qué hay estaciones",
+      "ejemplo": {
+       "motor": "tierra_luna",
+       "p": {
+        "modo": "estaciones"
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_x",
+       "p": {
+        "consigna": "Completá sobre las estaciones.",
+        "items": [
+         {
+          "texto": "Cuando en el hemisferio sur es verano, en el norte es [[invierno/verano/primavera]]. La causa principal es la [[inclinación del eje/distancia a la Luna/velocidad de rotación]] junto con la traslación."
+         },
+         {
+          "texto": "Cuando el hemisferio sur recibe los rayos más directos, sus días son más [[largos/cortos]] y allí es [[verano/invierno/otoño]]."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Inclinación del eje",
+        "texto": "Es la posición ladeada, de unos 23,5 grados, que mantiene el eje de la Tierra mientras recorre su órbita."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Por esa inclinación, durante una parte del año un hemisferio recibe los rayos solares de manera más directa y tiene días más largos. Meses después ocurre lo mismo con el otro. Por eso las estaciones son opuestas entre el norte y el sur."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "El eje está inclinado.",
+         "Estaciones opuestas."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Un error muy común",
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "Ideas a revisar",
+        "items": [
+         {
+          "nombre": "¿Hace calor por estar más cerca?",
+          "texto": "{{En enero hace calor en el sur y frío en el norte.|<b>Pista</b>: en el mismo momento pasan cosas opuestas.}} {{Si mandara la distancia, todo el planeta tendría verano a la vez.|<b>Razonamiento</b>: eso no ocurre.}} {{Lo decisivo es cómo llegan los rayos a cada hemisferio.|<b>Explicación</b>: depende de la inclinación.}}",
+          "cierre": "Las estaciones no se explican por la cercanía al Sol."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí la mejor explicación.",
+        "items": [
+         {
+          "cons": "Mientras en Argentina es invierno, en España es verano. ¿Qué lo explica?",
+          "ops": [
+           "La inclinación del eje hace que cada hemisferio reciba los rayos distinto",
+           "España está pegada al Sol",
+           "La Tierra deja de rotar en un hemisferio"
+          ],
+          "ayuda": "Pensá en el eje."
+         },
+         {
+          "cons": "En una ciudad es de noche. ¿Por qué?",
+          "ops": [
+           "La rotación la dejó del lado que no mira al Sol",
+           "El Sol se apagó por unas horas",
+           "La traslación se detuvo"
+          ],
+          "ayuda": "Es el giro diario."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Hemisferio",
+        "texto": "Es cada una de las dos mitades en que se puede dividir el planeta mediante una línea imaginaria."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "El Ecuador separa el hemisferio norte del sur. Para comprobar una explicación conviene ver si sirve para todos los casos: la idea de que el verano llega por la cercanía al Sol falla, porque no logra explicar que los dos hemisferios vivan estaciones contrarias."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Norte y sur.",
+         "La explicación debe servir siempre."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Traslación",
+      "definicion": "Es el movimiento de la Tierra alrededor del Sol, que se completa en cerca de un año.",
+      "ejemplo": "una vuelta anual"
+     },
+     {
+      "concepto": "Año bisiesto",
+      "definicion": "Es el que tiene un día más para compensar las horas que sobran cada año.",
+      "ejemplo": "febrero con 29 días"
+     },
+     {
+      "concepto": "Eje terrestre",
+      "definicion": "Es la línea imaginaria que atraviesa el planeta y sobre la cual este gira.",
+      "ejemplo": "inclinado unos 23,5°"
+     },
+     {
+      "concepto": "Órbita",
+      "definicion": "Es el camino que describe un astro al moverse alrededor de otro en el espacio.",
+      "ejemplo": "el recorrido alrededor del Sol"
+     }
+    ]
+   },
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
+   ]
+  },
+  "2": {
+   "objetivo": "Vas a ubicar lugares en el planeta con latitud y longitud.",
+   "vas_a_ver": [
+    "Paralelos y meridianos",
+    "Latitud y longitud",
+    "Los hemisferios",
+    "Coordenadas de un lugar"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "La red de coordenadas",
+     "bloques": [
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "diagrama",
+       "titulo": "Paralelos y meridianos",
+       "texto": "El Ecuador y Greenwich son las líneas cero.",
+       "imagen_descripcion": "Globo con paralelos, meridianos, el Ecuador, el meridiano de Greenwich y Buenos Aires marcado.",
+       "imagen_fuente": "Dibujo propio (matplotlib).",
+       "png_base64": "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"
+      },
+      {
+       "tipo": "tabla",
+       "titulo": "Las líneas",
+       "columnas": [
+        "Línea",
+        "Recorrido",
+        "Línea cero"
+       ],
+       "filas": [
+        [
+         "Paralelo",
+         "De este a oeste",
+         "Ecuador"
+        ],
+        [
+         "Meridiano",
+         "De polo a polo",
+         "Greenwich"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Latitud y longitud",
+     "bloques": [
+      {
+       "tipo": "tabla",
+       "titulo": "Coordenadas",
+       "columnas": [
+        "Coordenada",
+        "Distancia a…",
+        "Valores"
+       ],
+       "filas": [
+        [
+         "Latitud",
+         "El Ecuador",
+         "0° a 90°, norte (N) o sur (S)"
+        ],
+        [
+         "Longitud",
+         "El meridiano de Greenwich",
+         "0° a 180°, este (E) u oeste (O)"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Coordenadas de un lugar",
+     "bloques": [
+      {
+       "tipo": "ejemplo",
+       "titulo": "Buenos Aires",
+       "texto": "¿Dónde está?",
+       "items": [
+        "Está al sur del Ecuador: latitud sur.",
+        "Está al oeste de Greenwich: longitud oeste.",
+        "Coordenadas aproximadas: 34° S, 58° O.",
+        "En el GPS aparecen con signo menos: −34, −58."
+       ]
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "leer coordenadas",
+    "planteo": "Un lugar tiene 0° de latitud y 78° O de longitud. ¿Qué podés decir?",
+    "pasos": [
+     "Latitud 0°: está sobre el Ecuador.",
+     "Longitud oeste: está en el hemisferio oeste, como América.",
+     "Es Quito, la capital de Ecuador."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "completar",
+    "planteo": "Completá.",
+    "pasos": [
+     "El paralelo 0° se llama ___ .",
+     "Argentina está en los hemisferios sur y ___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Buscá en un mapa o en un celular las coordenadas de tu ciudad y escribilas con N/S y E/O."
+   },
+   "tip": {
+    "titulo": "Primero la latitud",
+    "texto": "Las coordenadas se dicen en orden: primero latitud (N o S), después longitud (E u O)."
+   },
+   "ojo": [
+    "Dar coordenadas sin N, S, E u O.",
+    "Confundir paralelos con meridianos."
+   ],
+   "resumen": [
+    {
+     "titulo": "Ecuador",
+     "texto": "Latitud 0°."
+    },
+    {
+     "titulo": "Greenwich",
+     "texto": "Longitud 0°."
+    },
+    {
+     "titulo": "Latitud",
+     "texto": "Norte o sur."
+    },
+    {
+     "titulo": "Longitud",
+     "texto": "Este u oeste."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Paralelo",
+     "significado": "Línea imaginaria de este a oeste."
+    },
+    {
+     "palabra": "Meridiano",
+     "significado": "Línea imaginaria de polo a polo."
+    },
+    {
+     "palabra": "Coordenadas",
+     "significado": "Latitud y longitud de un punto."
+    }
+   ],
+   "carpeta": [
+    "Un punto se encuentra exactamente sobre la línea de latitud cero grados. ¿Cómo se llama esa línea?",
+    "Un barco informa que está a 30 grados al oeste de Greenwich. ¿Está informando su latitud o su longitud?",
+    "Un mapa muestra una línea imaginaria que une el polo norte con el polo sur. ¿Qué tipo de línea es?",
+    "Un compañero escribió las coordenadas de Buenos Aires como 34° N, 58° O. ¿Qué letra tiene que usar en la latitud?"
+   ],
+   "respuestas_carpeta": [
+    [
+     "ecuador",
+     "el ecuador"
+    ],
+    [
+     "longitud",
+     "su longitud"
+    ],
+    [
+     "meridiano",
+     "un meridiano"
+    ],
+    [
+     "s",
+     "sur"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "Ecuador. Oeste.",
+    "solo": "Respuesta personal con N/S y E/O.",
+    "carpeta": [
+     "El Ecuador.",
+     "La longitud.",
+     "Un meridiano.",
+     "S."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "La red de líneas imaginarias",
+      "ejemplo": {
+       "motor": "capas",
+       "p": {
+        "items": [
+         {
+          "nombre": "Cuatro líneas clave",
+          "texto": "En un globo vemos {{círculos que van de este a oeste|paralelos|Indican posiciones al <b>norte o al sur</b>.}}, con {{el que divide los hemisferios norte y sur|Ecuador|Es el paralelo de <b>0°</b>.}}, y {{semicírculos que van de polo a polo|meridianos|Indican posiciones al <b>este o al oeste</b>.}}, con {{el que se toma como punto de partida|Greenwich|Es el meridiano de <b>0°</b>.}}.",
+          "cierre": "Paralelos y meridianos se cruzan y forman una red."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿La descripción es de un paralelo o de un meridiano?",
+        "cajas": [
+         "Paralelo",
+         "Meridiano"
+        ],
+        "cuantos": 6,
+        "items": [
+         [
+          "Va de este a oeste",
+          0
+         ],
+         [
+          "El Ecuador es el principal",
+          0
+         ],
+         [
+          "Sirve para medir la latitud",
+          0
+         ],
+         [
+          "Va de polo a polo",
+          1
+         ],
+         [
+          "El de Greenwich es el principal",
+          1
+         ],
+         [
+          "Sirve para medir la longitud",
+          1
+         ]
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Red de coordenadas",
+        "texto": "Es el conjunto de líneas imaginarias que se cruzan sobre el planeta y permiten indicar dónde está un lugar."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Esas líneas no se ven en el terreno: son una convención que se dibuja en globos y mapas. Los paralelos son círculos que se achican hacia los polos. Los meridianos, en cambio, tienen todos el mismo largo y se juntan en el polo norte y en el polo sur."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Son imaginarias.",
+         "Se cruzan entre sí."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Latitud y longitud",
+      "ejemplo": {
+       "motor": "coordenadas",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "coordenadas_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Latitud y longitud",
+        "texto": "La latitud mide la distancia en grados al Ecuador y la longitud mide la distancia en grados a Greenwich."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La latitud va de 0 a 90 grados y se indica como norte o sur. La longitud llega hasta 180 grados y se indica como este u oeste. Sin esas letras el dato queda incompleto, porque el mismo número puede corresponder a lugares muy alejados entre sí."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Latitud: norte o sur.",
+         "Longitud: este u oeste."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Leer coordenadas",
+      "ejemplo": {
+       "motor": "transformar",
+       "p": {
+        "rotulo": "Ubicar",
+        "items": [
+         {
+          "nombre": "Un punto en 12° S, 77° O",
+          "antes": "Tenemos las coordenadas 12° S, 77° O.",
+          "pasos": [
+           {
+            "v": "12° S: {{al sur del Ecuador}}.",
+            "txt": "Es la latitud."
+           },
+           {
+            "v": "77° O: {{al oeste de Greenwich}}.",
+            "txt": "Es la longitud."
+           },
+           {
+            "v": "El cruce está cerca de {{Lima}}.",
+            "txt": "Las dos líneas señalan el lugar."
+           },
+           {
+            "v": "En un GPS se escribe {{−12, −77}}.",
+            "txt": "El signo menos indica sur y oeste."
+           }
+          ],
+          "cierre": "Primero la latitud y después la longitud."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí las coordenadas que corresponden a cada descripción.",
+        "items": [
+         {
+          "cons": "Un lugar al norte del Ecuador y al este de Greenwich.",
+          "ops": [
+           "40° N, 30° E",
+           "40° S, 30° E",
+           "40° N, 30° O"
+          ],
+          "ayuda": "N y E."
+         },
+         {
+          "cons": "Un lugar al sur del Ecuador y al este de Greenwich.",
+          "ops": [
+           "20° S, 45° E",
+           "20° N, 45° E",
+           "20° S, 45° O"
+          ],
+          "ayuda": "S y E."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Coordenadas geográficas",
+        "texto": "Son el par de datos, latitud y longitud, que señala la posición de un punto sobre la superficie terrestre."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Se leen siempre las dos: la primera dice a qué altura está el lugar respecto del Ecuador y la segunda hacia qué lado de Greenwich queda. Los teléfonos y navegadores usan este mismo sistema, muchas veces con decimales y con signos en lugar de letras."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Se usan las dos.",
+         "El GPS usa signos."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Ecuador",
+      "definicion": "Es el paralelo de cero grados que separa el hemisferio norte del hemisferio sur.",
+      "ejemplo": "latitud 0°"
+     },
+     {
+      "concepto": "Greenwich",
+      "definicion": "Es el meridiano de cero grados que se toma como referencia para medir la longitud.",
+      "ejemplo": "longitud 0°"
+     },
+     {
+      "concepto": "Paralelo",
+      "definicion": "Es una línea imaginaria que rodea la Tierra de este a oeste, igual que el Ecuador.",
+      "ejemplo": "un círculo hacia los lados"
+     },
+     {
+      "concepto": "Meridiano",
+      "definicion": "Es una línea imaginaria que une los dos polos pasando por la superficie terrestre.",
+      "ejemplo": "de polo a polo"
+     }
+    ]
+   },
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "aplicar",
+    "error"
+   ]
+  },
+  "3": {
+   "objetivo": "Vas a calcular la hora en otros lugares del mundo usando los husos horarios.",
+   "vas_a_ver": [
+    "Qué es un huso horario",
+    "Al este y al oeste",
+    "Calcular la hora",
+    "La línea de cambio de fecha"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Los husos horarios",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Huso horario",
+       "texto": "Cada una de las 24 franjas de 15° de longitud en las que se divide la Tierra, con la misma hora."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "360° ÷ 24 horas = 15° por hora. Hacia el <b>este</b> la hora se adelanta; hacia el <b>oeste</b>, se atrasa. Argentina está en el huso <b>UTC −3</b>."
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Calcular",
+     "bloques": [
+      {
+       "tipo": "tabla",
+       "titulo": "Si en Buenos Aires son las 12",
+       "columnas": [
+        "Ciudad",
+        "Huso",
+        "Hora"
+       ],
+       "filas": [
+        [
+         "Buenos Aires",
+         "UTC −3",
+         "12 h"
+        ],
+        [
+         "Londres",
+         "UTC 0",
+         "15 h"
+        ],
+        [
+         "Madrid",
+         "UTC +1",
+         "16 h"
+        ],
+        [
+         "Tokio",
+         "UTC +9",
+         "0 h del día siguiente"
+        ],
+        [
+         "Los Ángeles",
+         "UTC −8",
+         "7 h"
+        ]
+       ],
+       "iguales": true
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Algunos países usan horario de verano y adelantan una hora parte del año; en los ejemplos no se tiene en cuenta."
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Cambio de fecha",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Sobre el meridiano 180° está la <b>línea internacional de cambio de fecha</b>: al cruzarla hacia el oeste se suma un día, y hacia el este se resta."
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "calcular",
+    "planteo": "En Buenos Aires (UTC −3) son las 20. ¿Qué hora es en Madrid (UTC +1)?",
+    "pasos": [
+     "Diferencia de husos: de −3 a +1 hay 4.",
+     "Madrid está al este: se suman 4 horas.",
+     "20 + 4 = 24: medianoche, ya del día siguiente."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "completar",
+    "planteo": "Completá.",
+    "pasos": [
+     "Cada huso horario mide ___ grados.",
+     "Hacia el oeste, la hora se ___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Elegí un país que te interese, averiguá su huso y calculá qué hora es allá cuando en Argentina son las 18."
+   },
+   "tip": {
+    "titulo": "Contá los husos",
+    "texto": "Restá los números de los husos: la diferencia es la cantidad de horas. Al este se suman; al oeste se restan."
+   },
+   "ojo": [
+    "Restar cuando el lugar está al este.",
+    "Olvidar que puede cambiar el día."
+   ],
+   "resumen": [
+    {
+     "titulo": "24 husos",
+     "texto": "De 15° cada uno."
+    },
+    {
+     "titulo": "Al este",
+     "texto": "Se adelanta."
+    },
+    {
+     "titulo": "Al oeste",
+     "texto": "Se atrasa."
+    },
+    {
+     "titulo": "Argentina",
+     "texto": "UTC −3."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Huso horario",
+     "significado": "Franja de la Tierra con la misma hora."
+    },
+    {
+     "palabra": "UTC",
+     "significado": "Hora de referencia mundial."
+    },
+    {
+     "palabra": "Línea de cambio de fecha",
+     "significado": "Meridiano 180°, donde cambia el día."
+    }
+   ],
+   "carpeta": [
+    "En Buenos Aires (UTC −3) son las 16. ¿Qué hora es en Londres (UTC 0)? Respondé solo el número.",
+    "En Madrid (UTC +1) son las 15. ¿Qué hora es en Buenos Aires (UTC −3)? Respondé solo el número.",
+    "Un viajero cruza la línea de cambio de fecha hacia el este un día sábado. ¿Qué día pasa a ser?",
+    "Un compañero dice que cada huso horario abarca 24 grados de longitud. ¿Cuántos grados abarca en realidad?"
+   ],
+   "respuestas_carpeta": [
+    [
+     "19",
+     "19 h",
+     "19:00"
+    ],
+    [
+     "11",
+     "11 h",
+     "11:00"
+    ],
+    [
+     "viernes",
+     "el viernes"
+    ],
+    [
+     "15",
+     "15 grados",
+     "15°",
+     "quince"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "15. Atrasa.",
+    "solo": "Respuesta personal.",
+    "carpeta": [
+     "Las 19.",
+     "Las 11.",
+     "Viernes.",
+     "15 grados."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Las franjas horarias",
+      "ejemplo": {
+       "motor": "husos",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "husos_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Huso horario",
+        "texto": "Es cada una de las franjas de quince grados de longitud en que se divide el planeta para ordenar la hora."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Como la Tierra da una vuelta de 360 grados en 24 horas, a cada hora le corresponden 15 grados. En la práctica, los límites suelen seguir fronteras de países y algunos usan diferencias de media hora, por eso los mapas de husos no muestran franjas perfectamente rectas."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "15° equivalen a una hora.",
+         "Los límites siguen fronteras."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Calcular la hora",
+      "ejemplo": {
+       "motor": "transformar",
+       "p": {
+        "rotulo": "Hora",
+        "items": [
+         {
+          "nombre": "De Buenos Aires a Madrid",
+          "antes": "En Buenos Aires (UTC −3) son las 9. Queremos la hora de Madrid (UTC +1).",
+          "pasos": [
+           {
+            "v": "De −3 a +1 hay {{4 horas}}.",
+            "txt": "Calculamos la diferencia entre husos."
+           },
+           {
+            "v": "Madrid está {{al este}}.",
+            "txt": "Allí es más tarde."
+           },
+           {
+            "v": "9 + 4 = {{13}}",
+            "txt": "Sumamos la diferencia."
+           },
+           {
+            "v": "En Madrid son las {{13 h}}.",
+            "txt": "No consideramos el horario de verano."
+           }
+          ],
+          "cierre": "Hacia el este se suma y hacia el oeste se resta."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_x",
+       "p": {
+        "consigna": "Cuando en Buenos Aires (UTC −3) son las 10, completá.",
+        "items": [
+         {
+          "texto": "En Londres (UTC 0) son las [[13/7/10]] y en Los Ángeles (UTC −8) son las [[5/15/10]]."
+         },
+         {
+          "texto": "En Madrid (UTC +1) son las [[14/6/11]] y en Tokio (UTC +9) son las [[22/10/16]]."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "UTC",
+        "texto": "Es la referencia horaria internacional a partir de la cual se indica cuántas horas se suman o restan."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Para comparar dos ciudades primero calculamos cuántas horas separan sus husos. Si el destino queda más al este según esos valores, sumamos, y si queda más al oeste, restamos. Cuando el resultado pasa de las 24 o queda debajo de cero, cambia también el día."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Primero la diferencia.",
+         "Después sumar o restar."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Cuando cambia la fecha",
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "Viaje y calendario",
+        "items": [
+         {
+          "nombre": "Cruzar cerca del meridiano 180°",
+          "texto": "{{Un barco avanza hacia el oeste y cruza la línea.|Su calendario <b>suma un día</b>.}} {{Otro avanza hacia el este y la cruza.|Su calendario <b>resta un día</b>.}} {{La línea no es completamente recta.|Se desvía para <b>no dividir algunos países o islas</b>.}}",
+          "cierre": "La línea de cambio de fecha ordena el calendario del planeta."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí qué pasa en cada caso.",
+        "items": [
+         {
+          "cons": "Un avión cruza la línea de cambio de fecha viajando hacia el oeste un lunes.",
+          "ops": [
+           "Pasa a ser martes",
+           "Pasa a ser domingo",
+           "Cambia el año siempre"
+          ],
+          "ayuda": "Hacia el oeste se suma un día."
+         },
+         {
+          "cons": "Un barco la cruza hacia el este un viernes.",
+          "ops": [
+           "Pasa a ser jueves",
+           "Pasa a ser sábado",
+           "No cambia nunca la fecha"
+          ],
+          "ayuda": "Hacia el este se resta."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Línea de cambio de fecha",
+        "texto": "Es la línea imaginaria, trazada cerca del meridiano de 180 grados, donde se pasa de un día a otro."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Está del lado opuesto a Greenwich. Quien la cruza hacia el oeste adelanta el calendario un día y quien la cruza hacia el este lo atrasa. No hay que confundir ese cambio con el cálculo de las horas, donde ir hacia el este significa sumar."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Cerca de los 180°.",
+         "Cambia el día."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Hacia el este",
+      "definicion": "En el cálculo de husos, ir en esa dirección significa que la hora es más tarde.",
+      "ejemplo": "sumar horas"
+     },
+     {
+      "concepto": "Hacia el oeste",
+      "definicion": "En el cálculo de husos, ir en esa dirección significa que la hora es más temprano.",
+      "ejemplo": "restar horas"
+     },
+     {
+      "concepto": "Horario de verano",
+      "definicion": "Es el adelanto del reloj que algunos países aplican durante una parte del año.",
+      "ejemplo": "una hora más"
+     },
+     {
+      "concepto": "Quince grados",
+      "definicion": "Es la porción de longitud que la Tierra gira, aproximadamente, en el transcurso de una hora.",
+      "ejemplo": "360 dividido 24"
+     }
+    ]
+   },
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
+   ]
+  },
+  "4": {
+   "objetivo": "Vas a comparar el globo y el planisferio, reconocer los elementos de un mapa y usar la escala.",
+   "vas_a_ver": [
+    "Globo y planisferio",
+    "Elementos de un mapa",
+    "La escala",
+    "Tipos de mapas"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Globo y planisferio",
+     "bloques": [
+      {
+       "tipo": "tabla",
+       "titulo": "Comparación",
+       "columnas": [
+        "",
+        "Globo",
+        "Planisferio"
+       ],
+       "filas": [
+        [
+         "Forma",
+         "Esférica, real",
+         "Plana"
+        ],
+        [
+         "Tamaños",
+         "Reales",
+         "Deformados"
+        ],
+        [
+         "Se ve",
+         "Una parte a la vez",
+         "Todo el planeta"
+        ]
+       ],
+       "iguales": true
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "En el planisferio más usado, las zonas cercanas a los polos se agrandan: Groenlandia parece tan grande como África, pero África es unas 14 veces más grande."
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Elementos de un mapa",
+     "bloques": [
+      {
+       "tipo": "tabla",
+       "titulo": "Elementos",
+       "columnas": [
+        "Elemento",
+        "Para qué sirve"
+       ],
+       "filas": [
+        [
+         "Título",
+         "Dice qué muestra el mapa"
+        ],
+        [
+         "Referencias",
+         "Explican colores y símbolos"
+        ],
+        [
+         "Escala",
+         "Indica cuánto se achicó la realidad"
+        ],
+        [
+         "Orientación",
+         "Marca el norte (rosa de los vientos)"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "La escala y los tipos",
+     "bloques": [
+      {
+       "tipo": "ejemplo",
+       "titulo": "Escala 1:100.000",
+       "texto": "Dos ciudades están a 8 cm en el mapa.",
+       "items": [
+        "1 cm del mapa = 100.000 cm reales = 1 km.",
+        "8 cm = 8 km."
+       ]
+      },
+      {
+       "tipo": "tabla",
+       "titulo": "Tipos de mapas",
+       "columnas": [
+        "Tipo",
+        "Muestra"
+       ],
+       "filas": [
+        [
+         "Físico",
+         "Relieve, ríos, montañas"
+        ],
+        [
+         "Político",
+         "Países, provincias, capitales"
+        ],
+        [
+         "Temático",
+         "Un tema: lluvias, población, cultivos"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "usar la escala",
+    "planteo": "Escala 1:50.000. Dos puntos están a 6 cm. ¿Distancia real?",
+    "pasos": [
+     "1 cm = 50.000 cm = 500 m.",
+     "6 × 500 m = 3000 m.",
+     "Distancia real: 3 km."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "completar",
+    "planteo": "Completá.",
+    "pasos": [
+     "Un mapa que muestra países y capitales es ___ .",
+     "El elemento que explica los símbolos son las ___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Dibujá en tu carpeta un mapa simple de tu barrio con título, referencias, orientación y una escala aproximada."
+   },
+   "tip": {
+    "titulo": "Antes de leer, mirá",
+    "texto": "Título, referencias y escala: con esas tres cosas ya sabés qué estás mirando."
+   },
+   "ojo": [
+    "Creer que el planisferio muestra los tamaños reales.",
+    "Leer un mapa sin mirar las referencias."
+   ],
+   "resumen": [
+    {
+     "titulo": "Globo",
+     "texto": "Real pero parcial."
+    },
+    {
+     "titulo": "Planisferio",
+     "texto": "Completo pero deformado."
+    },
+    {
+     "titulo": "Elementos",
+     "texto": "Título, referencias, escala, norte."
+    },
+    {
+     "titulo": "Escala",
+     "texto": "1 cm = distancia real."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Planisferio",
+     "significado": "Mapa plano de todo el planeta."
+    },
+    {
+     "palabra": "Escala",
+     "significado": "Relación entre el mapa y la realidad."
+    },
+    {
+     "palabra": "Referencias",
+     "significado": "Explicación de los símbolos de un mapa."
+    }
+   ],
+   "carpeta": [
+    "En un mapa a escala 1 : 100.000 un camino recto mide 9 cm. ¿Cuántos kilómetros representa? Respondé el número.",
+    "Una guía necesita ver el relieve, las montañas y los ríos de una zona. ¿Qué tipo de mapa le conviene?",
+    "En un mapa aparecen puntos rojos y no se sabe qué representan. ¿Qué elemento del mapa hay que consultar?",
+    "Un compañero afirma que el planisferio conserva todos los tamaños reales. ¿Qué forma tiene la representación que los conserva mejor: globo o planisferio?"
+   ],
+   "respuestas_carpeta": [
+    [
+     "9",
+     "9 km"
+    ],
+    [
+     "fisico",
+     "físico",
+     "mapa físico",
+     "mapa fisico"
+    ],
+    [
+     "referencias",
+     "las referencias",
+     "leyenda",
+     "la leyenda"
+    ],
+    [
+     "globo",
+     "el globo",
+     "globo terraqueo",
+     "globo terráqueo"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "Político. Referencias.",
+    "solo": "Respuesta personal.",
+    "carpeta": [
+     "9 km.",
+     "Físico.",
+     "Las referencias.",
+     "El globo."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Globo o planisferio",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Ventajas y límites",
+          "cols": [
+           "Representación",
+           "Ventaja",
+           "Límite"
+          ],
+          "filas": [
+           [
+            "Globo",
+            "conserva mejor formas y tamaños",
+            "no se ve todo a la vez"
+           ],
+           [
+            "Planisferio",
+            "muestra todo junto",
+            "deforma al aplanar"
+           ]
+          ],
+          "inicio": "Las dos representan <b>el mismo planeta</b>.",
+          "cierre": "Se elige según lo que se quiere observar."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿La característica es del globo terráqueo o del planisferio?",
+        "cajas": [
+         "Globo",
+         "Planisferio"
+        ],
+        "cuantos": 6,
+        "items": [
+         [
+          "Tiene forma casi esférica",
+          0
+         ],
+         [
+          "Hay que girarlo para ver el otro lado",
+          0
+         ],
+         [
+          "Conserva mejor la proporción entre continentes",
+          0
+         ],
+         [
+          "Es una representación plana",
+          1
+         ],
+         [
+          "Permite ver todos los continentes a la vez",
+          1
+         ],
+         [
+          "Puede agrandar mucho las zonas polares",
+          1
+         ]
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Proyección",
+        "texto": "Es el procedimiento que se usa para trasladar la superficie curva de la Tierra a un mapa plano."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "No se puede aplanar una esfera sin estirar o cortar alguna parte, así que todo planisferio deforma algo: tamaños, formas o distancias. En uno de los más difundidos, Groenlandia aparece comparable con África, aunque en la realidad África es unas catorce veces más grande."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Aplanar deforma.",
+         "Hay distintas proyecciones."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Elementos y tipos de mapas",
+      "ejemplo": {
+       "motor": "oracion",
+       "p": {
+        "items": [
+         {
+          "nombre": "Leer un mapa de lluvias",
+          "partes": [
+           [
+            "Lluvias anuales en la provincia",
+            "Título",
+            "Dice <b>qué muestra</b>."
+           ],
+           [
+            "Los azules más oscuros indican más lluvia",
+            "Referencias",
+            "Explican <b>colores y símbolos</b>."
+           ],
+           [
+            "1 : 1.000.000",
+            "Escala",
+            "Indica <b>cuánto se redujo</b> la realidad."
+           ],
+           [
+            "Una flecha que señala el norte",
+            "Orientación",
+            "Ayuda a <b>ubicar las direcciones</b>."
+           ]
+          ],
+          "cierre": "Antes de sacar conclusiones, miramos los elementos del mapa."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada necesidad con el mapa que conviene.",
+        "items": [
+         {
+          "pares": [
+           [
+            "Ver montañas y ríos",
+            "Físico"
+           ],
+           [
+            "Ver provincias y capitales",
+            "Político"
+           ],
+           [
+            "Ver cuánta gente vive en cada zona",
+            "Temático"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Referencias",
+        "texto": "Son el cuadro que explica qué significan los colores, las líneas y los símbolos usados en un mapa."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Junto con el título, la escala y la orientación, permiten interpretar correctamente la información. Según lo que representan hay mapas físicos, que muestran relieve y aguas, políticos, con límites y capitales, y temáticos, dedicados a un asunto particular como las lluvias."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Leer las referencias.",
+         "Cada mapa tiene un propósito."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Usar la escala",
+      "ejemplo": {
+       "motor": "escala_mapa",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "escala_mapa_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Escala",
+        "texto": "Es la relación entre una medida tomada en el mapa y la medida que le corresponde en la realidad."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Si dice 1 : 100.000, cada centímetro dibujado representa 100.000 centímetros reales, que equivalen a un kilómetro. Para saber una distancia se mide con la regla y se multiplica. Esa medida es en línea recta, así que un camino con curvas puede ser más largo."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Medir y multiplicar.",
+         "Cuidar las unidades."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Planisferio",
+      "definicion": "Es el mapa que representa toda la superficie del planeta sobre una hoja plana.",
+      "ejemplo": "el mapamundi del aula"
+     },
+     {
+      "concepto": "Mapa temático",
+      "definicion": "Es el que se dedica a mostrar cómo se distribuye un asunto determinado en un territorio.",
+      "ejemplo": "mapa de lluvias"
+     },
+     {
+      "concepto": "Mapa político",
+      "definicion": "Es el que muestra los límites entre países o provincias y sus ciudades principales.",
+      "ejemplo": "provincias y capitales"
+     },
+     {
+      "concepto": "Rosa de los vientos",
+      "definicion": "Es el dibujo que indica los puntos cardinales para orientar la lectura del mapa.",
+      "ejemplo": "señala el norte"
+     }
+    ]
+   },
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
+   ]
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "matching",
+    "p": "Uní cada observación con lo que la explica.",
+    "o": {
+     "izquierda": [
+      "Amanece y después anochece",
+      "Cambian las estaciones durante el año",
+      "Cada cuatro años suele haber un 29 de febrero"
+     ],
+     "derecha": [
+      "las horas que sobran de la traslación",
+      "traslación con el eje inclinado",
+      "rotación"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Amanece y después anochece": "rotación",
+      "Cambian las estaciones durante el año": "traslación con el eje inclinado",
+      "Cada cuatro años suele haber un 29 de febrero": "las horas que sobran de la traslación"
+     }
+    },
+    "e": "Mirá qué movimiento interviene.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "Vale dice que en enero hace calor en Argentina porque toda la Tierra está más cerca del Sol. ¿Qué dato muestra el error?",
+    "o": [
+     "En enero es invierno en el hemisferio norte",
+     "En enero no hay rotación",
+     "En enero no hay días"
+    ],
+    "r": {
+     "correcta": "En enero es invierno en el hemisferio norte"
+    },
+    "e": "Los hemisferios tienen estaciones opuestas.",
+    "n": "error"
+   },
+   {
+    "t": "true_false",
+    "p": "Si en una ciudad del hemisferio sur empieza el invierno, en una del hemisferio norte empieza el verano.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Verdadero"
+    },
+    "e": "Las estaciones son opuestas.",
+    "n": "aplicar"
+   },
+   {
+    "t": "keywords",
+    "p": "Explicá por qué en un mismo momento es de día en un lugar y de noche en otro.",
+    "o": {
+     "ayuda": "Pensá qué ilumina el Sol y cómo se mueve la Tierra."
+    },
+    "r": {
+     "grupos": [
+      [
+       "mitad",
+       "lado",
+       "cara",
+       "parte"
+      ],
+      [
+       "rota",
+       "gira",
+       "esfer",
+       "redond",
+       "ilumina"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "El Sol ilumina una mitad y la Tierra rota.",
+    "n": "analizar"
+   }
+  ],
+  "2": [
+   {
+    "t": "classify",
+    "p": "Clasificá cada dato.",
+    "o": {
+     "elementos": [
+      "12° S",
+      "70° O",
+      "45° N",
+      "135° E"
+     ],
+     "categorias": [
+      "Latitud",
+      "Longitud"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "45° N": "Latitud",
+      "12° S": "Latitud",
+      "70° O": "Longitud",
+      "135° E": "Longitud"
+     }
+    },
+    "e": "Las letras dan la pista.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "Un punto está en 10° S, 60° O. Elegí las DOS afirmaciones correctas.",
+    "o": [
+     "Está al este de Greenwich",
+     "Está al oeste de Greenwich",
+     "Está al norte del Ecuador",
+     "Está al sur del Ecuador"
+    ],
+    "r": {
+     "correctas": [
+      "Está al sur del Ecuador",
+      "Está al oeste de Greenwich"
+     ]
+    },
+    "e": "S es sur y O es oeste.",
+    "n": "analizar"
+   },
+   {
+    "t": "ordering",
+    "p": "Ordená estos lugares desde el más cercano al Ecuador hasta el más lejano, mirando su latitud.",
+    "o": [
+     "B: 20° N",
+     "D: 70° N",
+     "A: 5° S",
+     "C: 45° S"
+    ],
+    "r": {
+     "orden": [
+      "A: 5° S",
+      "B: 20° N",
+      "C: 45° S",
+      "D: 70° N"
+     ]
+    },
+    "e": "Importa el número de grados, sea norte o sur.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "Un apunte tiene un error. Tocalo.",
+    "o": {
+     "segmentos": [
+      "La latitud se mide desde el Ecuador.",
+      "La longitud se mide desde Greenwich.",
+      "La latitud se indica como este u oeste."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "La latitud es norte o sur.",
+    "n": "analizar"
+   }
+  ],
+  "3": [
+   {
+    "t": "numeric",
+    "p": "En Buenos Aires (UTC −3) son las 14. ¿Qué hora es en Londres (UTC 0)? Respondé solo la hora.",
+    "o": {},
+    "r": {
+     "acepta": [
+      17
+     ]
+    },
+    "e": "Hay 3 horas hacia el este.",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "En Londres (UTC 0) son las 20. ¿Qué hora es en Nueva York (UTC −5), sin horario de verano? Respondé solo la hora.",
+    "o": {},
+    "r": {
+     "acepta": [
+      15
+     ]
+    },
+    "e": "20 menos 5.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "En Buenos Aires (UTC −3) son las 18 del martes. ¿Qué momento es en Tokio (UTC +9)?",
+    "o": [
+     "Las 6 del miércoles",
+     "Las 6 del martes",
+     "Las 12 del miércoles"
+    ],
+    "r": {
+     "correcta": "Las 6 del miércoles"
+    },
+    "e": "Se suman 12 horas y cambia el día.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "A cada hora de diferencia le corresponden aproximadamente ___ grados de longitud.",
+    "r": {
+     "huecos": [
+      [
+       "15",
+       "quince"
+      ]
+     ]
+    },
+    "e": "360 dividido 24.",
+    "n": "aplicar"
+   }
+  ],
+  "4": [
+   {
+    "t": "numeric",
+    "p": "En un mapa a escala 1 : 100.000 dos pueblos están a 6 cm. ¿Cuántos kilómetros los separan en línea recta?",
+    "o": {},
+    "r": {
+     "acepta": [
+      6
+     ]
+    },
+    "e": "Cada centímetro es 1 km.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "Uní cada elemento del mapa con lo que permite saber.",
+    "o": {
+     "izquierda": [
+      "Título",
+      "Referencias",
+      "Escala",
+      "Orientación"
+     ],
+     "derecha": [
+      "hacia dónde está el norte",
+      "cuánto se redujo la realidad",
+      "qué significa cada símbolo",
+      "qué se representa"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Título": "qué se representa",
+      "Referencias": "qué significa cada símbolo",
+      "Escala": "cuánto se redujo la realidad",
+      "Orientación": "hacia dónde está el norte"
+     }
+    },
+    "e": "Cada elemento tiene su función.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "Un alumno compara Groenlandia y África en un planisferio y concluye que miden casi lo mismo. ¿Qué le responderías?",
+    "o": [
+     "Ese planisferio agranda las zonas cercanas a los polos",
+     "Tiene razón, porque los mapas no deforman",
+     "Groenlandia es mucho más grande que África"
+    ],
+    "r": {
+     "correcta": "Ese planisferio agranda las zonas cercanas a los polos"
+    },
+    "e": "Toda proyección deforma algo.",
+    "n": "error"
+   },
+   {
+    "t": "keywords",
+    "p": "Querés saber dónde llueve más en tu provincia. ¿Qué tipo de mapa usarías y qué parte mirarías para entender los colores?",
+    "o": {
+     "ayuda": "Tipo de mapa y elemento."
+    },
+    "r": {
+     "grupos": [
+      [
+       "tematic",
+       "temátic",
+       "lluvia"
+      ],
+      [
+       "referencia",
+       "leyenda"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "Un mapa temático y sus referencias.",
+    "n": "analizar"
+   }
+  ],
+  "5": [
+   {
+    "t": "odd_one_out",
+    "p": "Tres se relacionan con ubicar lugares y uno no. ¿Cuál es el intruso?",
+    "o": [
+     "La latitud",
+     "La longitud",
+     "El meridiano de Greenwich",
+     "El año bisiesto"
+    ],
+    "r": {
+     "correcta": "El año bisiesto"
+    },
+    "e": "Tiene que ver con el calendario.",
+    "n": "analizar"
+   },
+   {
+    "t": "matching",
+    "p": "Repaso: uní cada pista con su concepto.",
+    "o": {
+     "izquierda": [
+      "Giro diario",
+      "Distancia en grados al Ecuador",
+      "Franja de 15 grados",
+      "Cuánto se achicó la realidad"
+     ],
+     "derecha": [
+      "escala",
+      "huso horario",
+      "latitud",
+      "rotación"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Giro diario": "rotación",
+      "Distancia en grados al Ecuador": "latitud",
+      "Franja de 15 grados": "huso horario",
+      "Cuánto se achicó la realidad": "escala"
+     }
+    },
+    "e": "Son temas de toda la misión.",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "En un mapa a escala 1 : 1.000.000 hay 3 cm entre dos ciudades. ¿Cuántos kilómetros son en línea recta?",
+    "o": {},
+    "r": {
+     "acepta": [
+      30
+     ]
+    },
+    "e": "Cada centímetro son 10 km.",
+    "n": "aplicar"
+   },
+   {
+    "t": "true_false",
+    "p": "Al viajar hacia el este según los husos, la hora indicada suele ser más temprana.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "Hacia el este es más tarde.",
+    "n": "aplicar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "¿Qué movimiento de la Tierra produce la sucesión del día y la noche?",
+    "o": [
+     "La rotación",
+     "La traslación",
+     "El movimiento de la Luna"
+    ],
+    "r": {
+     "correcta": "La rotación"
+    },
+    "e": "Es el giro sobre su eje.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "multi_select",
+    "p": "Elegí los DOS factores que juntos explican las estaciones.",
+    "o": [
+     "La hora del reloj",
+     "La inclinación del eje",
+     "La fase de la Luna",
+     "La traslación"
+    ],
+    "r": {
+     "correctas": [
+      "La inclinación del eje",
+      "La traslación"
+     ]
+    },
+    "e": "Cambian la forma en que llegan los rayos.",
+    "n": "analizar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "fill_blank",
+    "p": "La Tierra tarda cerca de 365 días y casi 6 horas en completar su movimiento de ___.",
+    "r": {
+     "huecos": [
+      [
+       "traslación",
+       "traslacion"
+      ]
+     ]
+    },
+    "e": "Es la vuelta al Sol.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "matching",
+    "p": "Uní cada línea o medida con su definición.",
+    "o": {
+     "izquierda": [
+      "Ecuador",
+      "Greenwich",
+      "Latitud",
+      "Longitud"
+     ],
+     "derecha": [
+      "distancia en grados a Greenwich",
+      "distancia en grados al Ecuador",
+      "meridiano de 0°",
+      "paralelo de 0°"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Ecuador": "paralelo de 0°",
+      "Greenwich": "meridiano de 0°",
+      "Latitud": "distancia en grados al Ecuador",
+      "Longitud": "distancia en grados a Greenwich"
+     }
+    },
+    "e": "Las dos referencias.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "¿Cuáles son las coordenadas de un punto al norte del Ecuador y al oeste de Greenwich?",
+    "o": [
+     "25° N, 80° O",
+     "25° S, 80° O",
+     "25° N, 80° E"
+    ],
+    "r": {
+     "correcta": "25° N, 80° O"
+    },
+    "e": "Norte y oeste.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "true_false",
+    "p": "Para ubicar un punto con precisión alcanza con indicar solamente su latitud.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "También se necesita la longitud.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "numeric",
+    "p": "En Buenos Aires (UTC −3) son las 8. ¿Qué hora es en Madrid (UTC +1)? Respondé solo la hora.",
+    "o": {},
+    "r": {
+     "acepta": [
+      12
+     ]
+    },
+    "e": "Se suman 4 horas.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "numeric",
+    "p": "En Buenos Aires (UTC −3) son las 11. ¿Qué hora es en Los Ángeles (UTC −8)? Respondé solo la hora.",
+    "o": {},
+    "r": {
+     "acepta": [
+      6
+     ]
+    },
+    "e": "Se restan 5 horas.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "Al cruzar la línea de cambio de fecha hacia el oeste, ¿qué ocurre?",
+    "o": [
+     "Se suma un día",
+     "Se resta un día",
+     "Se resta un mes"
+    ],
+    "r": {
+     "correcta": "Se suma un día"
+    },
+    "e": "Hacia el oeste se adelanta el calendario.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "classify",
+    "p": "¿Qué tipo de mapa es cada uno?",
+    "o": {
+     "elementos": [
+      "Muestra la cantidad de lluvia",
+      "Muestra países y capitales",
+      "Muestra sierras y ríos"
+     ],
+     "categorias": [
+      "Físico",
+      "Político",
+      "Temático"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Muestra sierras y ríos": "Físico",
+      "Muestra países y capitales": "Político",
+      "Muestra la cantidad de lluvia": "Temático"
+     }
+    },
+    "e": "Mirá qué representa.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "numeric",
+    "p": "En un mapa a escala 1 : 500.000 hay 4 cm entre dos puntos. ¿Cuántos kilómetros son?",
+    "o": {},
+    "r": {
+     "acepta": [
+      20
+     ]
+    },
+    "e": "Cada centímetro son 5 km.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "¿Qué ventaja tiene un planisferio frente a un globo?",
+    "o": [
+     "Permite ver toda la superficie a la vez",
+     "No deforma nada",
+     "Tiene la forma real del planeta"
+    ],
+    "r": {
+     "correcta": "Permite ver toda la superficie a la vez"
+    },
+    "e": "Aunque deforma.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "keywords",
+    "p": "¿Por qué un planisferio no puede mostrar la Tierra sin deformaciones?",
+    "o": {
+     "ayuda": "Compará su forma con la del planeta."
+    },
+    "r": {
+     "grupos": [
+      [
+       "plan",
+       "aplan"
+      ],
+      [
+       "esfer",
+       "redond",
+       "curv",
+       "estir"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "Porque pasa una superficie curva a un plano.",
+    "n": "analizar"
+   }
+  ]
+ ],
+ "actualizar_preguntas": true
+}
