@@ -1181,7 +1181,9 @@
           for (var mm = der.length - 1; mm > 0; mm--) { sm = (sm * 1103515245 + 12345) >>> 0; var rr = sm % (mm + 1), tm = der[mm]; der[mm] = der[rr]; der[rr] = tm; }
         }
         return enun + '<small class="mt-ayuda">Elegí la pareja de cada elemento.</small><div class="mt-pares">' + listaOp(o.izquierda).map(function (x, k) {
-          return '<div class="mt-par"><span>' + esc(x) + '</span>' + selectDe(i, k, der) + '</div>';
+          // cada lista desplegable tiene su propio orden: así la posición de una opción nunca copia el orden de la columna izquierda
+          var propias = /\[\[memorama\]\]/.test(pr(q)) ? der : mezclaFija({ id: String(q.id || pr(q)) + '#' + k }, listaOp(o.derecha));
+          return '<div class="mt-par"><span>' + esc(x) + '</span>' + selectDe(i, k, propias) + '</div>';
         }).join('') + '</div>';
       }
       if (t === 'classify' && o && listaOp(o.elementos).length && listaOp(o.categorias).length) {
