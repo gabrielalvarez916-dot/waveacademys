@@ -19,7 +19,11 @@
      [[simbolo_proceso:d]]        multiple_choice (Operación, Transporte, Inspección, Demora, Almacenamiento) · símbolo o, t, i, d, a
      [[planta:linea]]             multiple_choice (formas de organización) · mira la planta (proyecto, intermitente, lotes, linea, continua)
      [[gantt:cortar,0,3|unir,3,2]] multiple_choice o short_answer · diagrama de tiempo: nombre, inicio, duración (hasta 6 tareas)
-     [[bloques_proceso:tostar|m:pan|e:electricidad|i:perilla>m:tostada|e:calor]] multiple_choice o multi_select · diagrama de bloques; antes de > entran y después salen (m materia, e energía, i información); sin rótulo de colores */
+     [[bloques_proceso:tostar|m:pan|e:electricidad|i:perilla>m:tostada|e:calor]] multiple_choice o multi_select · diagrama de bloques; antes de > entran y después salen (m materia, e energía, i información); sin rótulo de colores
+   Dibujo técnico:
+     [[vistas:31/11,superior]]    multiple_choice (A, B, C) · pieza de cubos (filas de atrás hacia adelante, cada cifra es una altura de 0 a 3) y vista pedida (frente, superior, lateral): toca el dibujo.
+                                  La correcta es SIEMPRE la letra que da la 3.ª parte: [[vistas:31/11,frente,B]] → la respuesta es B
+     [[pieza_cubos:321/111]]      multiple_choice o short_answer · solo la perspectiva (p. ej. contar cubos) */
 (function () {
   'use strict';
   var A = {}, NOMBRE = {};
@@ -73,6 +77,14 @@
   reg('gantt', '📊', 'Leé el diagrama de tiempo', function (blk, arg) { var t = T(), L = String(arg || '').split('|').map(function (x) { var q = x.split(','); return [esc(String(q[0] || '').trim()), +q[1], +q[2]]; }); if (!t || L.length < 2 || L.length > 6 || L.some(function (q) { return !q[0] || !(q[1] >= 0) || !(q[2] > 0); })) return; var tot = Math.max.apply(null, L.map(function (q) { return q[1] + q[2]; })) + 1; mirar(blk, t.gantt(L, tot), 'Cada barra muestra cuándo se hace la tarea.'); });
   reg('bloques_proceso', '🔲', 'Leé el diagrama de bloques', function (blk, arg) { var t = T(), q = String(arg || '').split('>'); if (!t || q.length !== 2) return; var a = q[0].split('|'), nom = esc(a.shift().trim()); function lado(L) { return L.filter(Boolean).map(function (x) { var i = x.indexOf(':'); return [x.slice(0, i).trim(), esc(x.slice(i + 1).trim())]; }).filter(function (x) { return 'mei'.indexOf(x[0]) >= 0 && x[0].length === 1; }).slice(0, 3); }
     var E = lado(a), Sa = lado(q[1].split('|')); if (!nom || !E.length || !Sa.length) return; mirar(blk, t.bloque(nom, E, Sa, 9, true).replace(/stroke="#(6D4C41|E65100|1565C0)"/g, 'stroke="#253638"').replace(/ stroke-dasharray="[^"]*"/g, '').replace(/fill="#(6D4C41|E65100|1565C0)"/g, 'fill="#253638"'), 'Izquierda: lo que entra. Derecha: lo que sale.'); });
+
+  // ---------- dibujo técnico ----------
+  function filas(t) { var L = String(t || '').trim().split('/'); return L.length >= 1 && L.length <= 3 && L.every(function (f) { return /^[0-3]{1,3}$/.test(f); }) && /[1-3]/.test(t) ? L : null; }
+  reg('vistas', '📐', 'Elegí la vista', function (blk, arg) { var t = T(), q = String(arg || '').split(','), P = filas(q[0]), v = norm(q[1]), letra = String(q[2] || 'A').trim().toUpperCase(), k = 'ABC'.indexOf(letra); if (!t || !P || ['frente', 'superior', 'lateral'].indexOf(v) < 0 || k < 0) return; var N = H().nat, L = t.preguntaVista(P, v); if (L.length < 3) return;
+    // orden estable (no cambia al volver a dibujar): las dos incorrectas se ordenan por su forma y la correcta va en la letra pedida
+    var malas = L.slice(1).sort(function (a, b) { return JSON.stringify(a) < JSON.stringify(b) ? -1 : 1; }); var o = malas.slice(0, 2); o.splice(k, 0, L[0]);
+    tocarLetra(blk, t.iso(P, { flechas: 1 }) + '<div class="atc-marcos">' + o.map(function (G, i) { var l = 'ABC'.charAt(i); return '<button type="button" data-l="' + l + '">' + t.soloVista(G) + '<b>' + l + '</b></button>'; }).join('') + '</div>', 'Tocá el dibujo que corresponde.'); });
+  reg('pieza_cubos', '🧊', 'Mirá la pieza', function (blk, arg) { var t = T(), P = filas(arg); if (!t || !P) return; mirar(blk, t.iso(P), 'Pieza armada con cubos iguales.'); });
 
   // ---------- motor del banco ----------
   var RE = null;
