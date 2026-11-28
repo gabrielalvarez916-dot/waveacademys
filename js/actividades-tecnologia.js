@@ -12,7 +12,14 @@
      [[armazon:cuadrado,diagonal,cuadrado]] multiple_choice (A, B, C, D) · 2 a 4 marcos (cuadrado, diagonal, triangulo): toca el que pide el enunciado
      [[conformado:extrusion]]     multiple_choice (nombres de operaciones) · mira y mueve la operación (cortar, limar, perforar, tornear, doblar, modelar, extrusion, termoformado, forja, tejer)
      [[vuelco:50,128,26]]         multiple_choice (Vuelve a su lugar, Se cae) · caja de base, alto e inclinación en grados (el dibujo no dice qué pasa)
-     [[puente_papel:1]]           multiple_choice o short_answer · hoja como puente: 0 plana, 1 plegada, 2 en tubos (se ve sin monedas encima) */
+     [[puente_papel:1]]           multiple_choice o short_answer · hoja como puente: 0 plana, 1 plegada, 2 en tubos (se ve sin monedas encima)
+   Procesos y producción:
+     [[red_tareas:2,5,3,1]]       multiple_choice o short_answer · red A → B y C → D con esas duraciones en días (pedir duración mínima, ruta crítica o margen)
+     [[linea:4,9,5]]              multiple_choice (A, B, C…) · 2 a 4 puestos en línea con sus minutos: toca el puesto que pide el enunciado (p. ej. el cuello de botella)
+     [[simbolo_proceso:d]]        multiple_choice (Operación, Transporte, Inspección, Demora, Almacenamiento) · símbolo o, t, i, d, a
+     [[planta:linea]]             multiple_choice (formas de organización) · mira la planta (proyecto, intermitente, lotes, linea, continua)
+     [[gantt:cortar,0,3|unir,3,2]] multiple_choice o short_answer · diagrama de tiempo: nombre, inicio, duración (hasta 6 tareas)
+     [[bloques_proceso:tostar|m:pan|e:electricidad|i:perilla>m:tostada|e:calor]] multiple_choice o multi_select · diagrama de bloques; antes de > entran y después salen (m materia, e energía, i información); sin rótulo de colores */
 (function () {
   'use strict';
   var A = {}, NOMBRE = {};
@@ -57,6 +64,15 @@
   reg('conformado', '🛠️', '¿Qué operación es?', function (blk, arg) { var t = T(), k = norm(arg); if (!t || !t.formar(k)) return; var f = function (a) { return t.formar(k, a).replace(/<text[^>]*>[^<]*<\/text>/g, ''); }; mirar(blk, t.anim(f, k === 'tejer' ? 700 : 110), 'Miralo y tocá Mover.'); });
   reg('vuelco', '⚖️', '¿Vuelve o se cae?', function (blk, arg) { var t = T(), q = String(arg || '').split(',').map(Number); if (!t || q.length !== 3 || q.some(function (x) { return !(x > 0); })) return; mirar(blk, t.inclinada(q[0], q[1], q[2], true), 'El punto rojo es el centro de gravedad. La soltamos así.'); });
   reg('puente_papel', '🌉', 'El puente de papel', function (blk, arg) { var t = T(), k = +arg; if (!t || !(k >= 0 && k <= 2)) return; mirar(blk, t.puente(k, 0), 'Mirá la forma de la hoja.'); });
+
+  // ---------- procesos y producción ----------
+  reg('red_tareas', '🕸️', 'Leé la red de tareas', function (blk, arg) { var t = T(), q = String(arg || '').split(',').map(Number); if (!t || q.length !== 4 || q.some(function (x) { return !(x >= 1); })) return; mirar(blk, t.red({ A: q[0], B: q[1], C: q[2], D: q[3] }), 'B y C esperan a A. D espera a B y a C.'); });
+  reg('linea', '🏭', 'La línea de producción', function (blk, arg) { var t = T(), L = String(arg || '').split(',').map(Number); if (!t || L.length < 2 || L.length > 4 || L.some(function (x) { return !(x > 0); })) return; tocarLetra(blk, t.lineaProd(L, true), 'Tocá un puesto en el dibujo.'); });
+  reg('simbolo_proceso', '🔣', 'Reconocé el símbolo', function (blk, arg) { var t = T(), k = norm(arg); if (!t || 'otida'.indexOf(k) < 0 || k.length !== 1) return; mirar(blk, t.simbolo(k).replace('<svg ', '<svg style="max-width:150px" '), 'Símbolo de un diagrama de proceso.'); });
+  reg('planta', '🏗️', '¿Cómo está organizada?', function (blk, arg) { var t = T(), k = norm(arg); if (!t || ['proyecto', 'intermitente', 'lotes', 'linea', 'continua'].indexOf(k) < 0) return; mirar(blk, t.planta(k, 1), 'Mirá cómo se mueven las cosas.'); });
+  reg('gantt', '📊', 'Leé el diagrama de tiempo', function (blk, arg) { var t = T(), L = String(arg || '').split('|').map(function (x) { var q = x.split(','); return [esc(String(q[0] || '').trim()), +q[1], +q[2]]; }); if (!t || L.length < 2 || L.length > 6 || L.some(function (q) { return !q[0] || !(q[1] >= 0) || !(q[2] > 0); })) return; var tot = Math.max.apply(null, L.map(function (q) { return q[1] + q[2]; })) + 1; mirar(blk, t.gantt(L, tot), 'Cada barra muestra cuándo se hace la tarea.'); });
+  reg('bloques_proceso', '🔲', 'Leé el diagrama de bloques', function (blk, arg) { var t = T(), q = String(arg || '').split('>'); if (!t || q.length !== 2) return; var a = q[0].split('|'), nom = esc(a.shift().trim()); function lado(L) { return L.filter(Boolean).map(function (x) { var i = x.indexOf(':'); return [x.slice(0, i).trim(), esc(x.slice(i + 1).trim())]; }).filter(function (x) { return 'mei'.indexOf(x[0]) >= 0 && x[0].length === 1; }).slice(0, 3); }
+    var E = lado(a), Sa = lado(q[1].split('|')); if (!nom || !E.length || !Sa.length) return; mirar(blk, t.bloque(nom, E, Sa, 9, true).replace(/stroke="#(6D4C41|E65100|1565C0)"/g, 'stroke="#253638"').replace(/ stroke-dasharray="[^"]*"/g, '').replace(/fill="#(6D4C41|E65100|1565C0)"/g, 'fill="#253638"'), 'Izquierda: lo que entra. Derecha: lo que sale.'); });
 
   // ---------- motor del banco ----------
   var RE = null;
