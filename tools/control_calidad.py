@@ -42,6 +42,25 @@ ABSOLUTOS = re.compile(r'^\W*(nada|nunca|ninguno|ninguna|siempre|solo en .+|nadi
 
 def norm(s): return re.sub(r'\s+', ' ', re.sub(r'[^\wñáéíóúü%° ]', ' ', str(s).lower())).strip()
 
+def variedad_actividades(M, nivel):
+    """En cada grupo de actividades (cada nivel y las generales): un mínimo de tipos distintos y ningún tipo repetido de más."""
+    minimo, tope = (2, 3) if nivel == 'primeros' else (3, 2)
+    probs = []
+    for k, l in sorted((M.get('act') or {}).items(), key=lambda x: str(x[0])):
+        ts = [q.get('t') for q in (l or []) if isinstance(q, dict)]
+        if len(ts) < 2: continue
+        donde = 'actividades generales' if str(k) == '5' else f'actividades del nivel {k}'
+        pide = min(minimo, len(ts))
+        if len(set(ts)) < pide: probs.append(f'variedad · {donde}: {len(set(ts))} tipo(s) de actividad distintos en {len(ts)}; el mínimo es {pide}')
+        top = max(set(ts), key=ts.count)
+        if ts.count(top) > tope: probs.append(f'variedad · {donde}: «{top}» se repite {ts.count(top)} veces (máximo {tope})')
+    return probs
+
+def actividades_pendientes():
+    ruta = os.path.join(AQUI, 'variedad_actividades_pendientes.txt')
+    if not os.path.exists(ruta): return set()
+    return {l.strip() for l in open(ruta, encoding='utf-8') if l.strip() and not l.startswith('#')}
+
 def existentes():
     ruta = os.path.join(AQUI, 'calidad_existentes.txt')
     if not os.path.exists(ruta): return set()
@@ -374,6 +393,9 @@ def revisar(ruta, forzar=False):
             top = max(c, key=c.get)
             if c[top] > V[0] * len(ts): err.append(f'variedad: «{top}» es {c[top]} de {len(ts)} preguntas (más del {int(V[0] * 100)} %); usá otros tipos (ordenar, unir, clasificar, completar, tocá el texto, fichas, numérica, palabras clave, crucigrama, sopa…)')
             if len(c) < V[1]: err.append(f'variedad: solo {len(c)} tipos de pregunta distintos; el mínimo es {V[1]}')
+    # TODAS LAS ACTIVIDADES VARÍAN (regla del 28/11/2026): cada grupo (cada nivel y las generales). Las ya hechas solo reciben aviso.
+    pendiente = os.path.relpath(os.path.abspath(ruta), os.path.dirname(AQUI)).replace('\\', '/') in actividades_pendientes()
+    for aviso in variedad_actividades(M, nivel): (avi if pendiente else err).append(aviso)
     # PROFUNDIDAD Y NO REPETICIÓN (mismo control, solo misiones nuevas)
     if forzar or os.path.relpath(os.path.abspath(ruta), os.path.dirname(AQUI)).replace('\\', '/') not in existentes():
         try: revisar_profundidad(ruta, M, nivel, err, avi, forzar=True)

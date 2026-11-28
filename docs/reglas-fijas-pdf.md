@@ -93,6 +93,8 @@ Opcionales (un borrador viejo sin ellos se dibuja como antes):
 
 **Variedad de tipos de pregunta (desde 23/11/2026, misiones nuevas):** en cada misión, contando actividades de los niveles 1 a 4 y el examen, ningún tipo puede pasar del 40 % en Nivel Avanzado (50 % en Medio, 60 % en 1.º a 3.º) y tiene que haber al menos 5 tipos distintos (4 en Medio, 3 en 1.º a 3.º). Lo controla `tools/control_calidad.py` y frena la carga si no se cumple. Variar entre: opción múltiple, V/F, completar, ordenar, unir, clasificar, tabla, numérica, tocá el texto, fichas, palabras clave, rotular, crucigrama, sopa de letras y escape room (ver docs/tipos-de-pregunta.md).
 
+**Todas las actividades varían (desde 28/11/2026):** en cada grupo (cada nivel y las actividades generales) tiene que haber al menos 3 tipos distintos y ninguno más de 2 veces (1.º a 3.º: al menos 2 tipos y ninguno más de 3). Frena la carga. Las misiones ya hechas (tools/variedad_actividades_pendientes.txt) solo reciben aviso.
+
 
 Regla del 22/11/2026. La controla sola la máquina con `tools/control_calidad.py`, en los workflows de Avanzado y Medio, ANTES de cargar: si una misión no cumple, no se carga nada y el log dice qué arreglar. Las misiones que ya estaban cargadas (`tools/calidad_existentes.txt`) no se revisan ni se tocan.
 
