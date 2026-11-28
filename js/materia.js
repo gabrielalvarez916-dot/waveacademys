@@ -1133,6 +1133,14 @@
 
     var NUEVOS = ['fill_blank', 'ordering', 'matching', 'classify', 'table_fill', 'multi_select', 'solve_complete', 'odd_one_out', 'numeric', 'tap_text', 'tokens', 'keywords', 'label_image'];
     function listaOp(o) { return Array.isArray(o) ? o.map(String) : []; }
+    // Mezcla fija por pregunta (28/11/2026): las opciones nunca se muestran en el orden guardado, así la respuesta no se adivina por la posición.
+    function mezclaFija(q, lista) {
+      var l = lista.slice(), sem = 0;
+      String(q.id || pr(q)).split('').forEach(function (ch) { sem = (sem * 31 + ch.charCodeAt(0)) >>> 0; });
+      for (var i = l.length - 1; i > 0; i--) { sem = (Math.imul(sem, 1103515245) + 12345) >>> 0; var j = (sem >>> 16) % (i + 1), t = l[i]; l[i] = l[j]; l[j] = t; }
+      if (l.length > 1 && l.every(function (x, k) { return x === lista[k]; })) l.push(l.shift());
+      return l;
+    }
     function selectDe(i, k, opciones) {
       return '<select class="mt-sel" data-w="' + i + '" data-k="' + k + '"><option value="">Elegí…</option>' +
         opciones.map(function (x) { return '<option value="' + esc(x) + '">' + esc(x) + '</option>'; }).join('') + '</select>';
@@ -1151,18 +1159,18 @@
       }
       var enun = '<p>' + esc(pr(q)) + '</p>';
       if (t === 'multi_select' && listaOp(o).length) {
-        return enun + '<small class="mt-ayuda">Marcá todas las que sean correctas.</small><div class="mt-ops multi">' + listaOp(o).map(function (x) {
+        return enun + '<small class="mt-ayuda">Marcá todas las que sean correctas.</small><div class="mt-ops multi">' + mezclaFija(q, listaOp(o)).map(function (x) {
           return '<label class="mt-op"><input type="checkbox"' + w + ' value="' + esc(x) + '"><b class="mt-op-l" aria-hidden="true">✔</b><span>' + esc(x) + '</span></label>';
         }).join('') + '</div>';
       }
       if (t === 'odd_one_out' && listaOp(o).length) {
-        return enun + '<div class="mt-ops">' + listaOp(o).map(function (x, j) {
+        return enun + '<div class="mt-ops">' + mezclaFija(q, listaOp(o)).map(function (x, j) {
           return '<label class="mt-op"><input type="radio" name="q' + i + '" value="' + esc(x) + '"><b class="mt-op-l" aria-hidden="true">' + String.fromCharCode(65 + j) + '</b><span>' + esc(x) + '</span></label>';
         }).join('') + '</div>';
       }
       if (t === 'ordering' && listaOp(o).length) {
         return enun + '<small class="mt-ayuda">Usá las flechas para poner los elementos en orden.</small><ol class="mt-orden"' + w + '>' +
-          listaOp(o).map(function (x) {
+          mezclaFija(q, listaOp(o)).map(function (x) {
             return '<li data-v="' + esc(x) + '"><span class="mt-orden-t">' + esc(x) + '</span><span class="mt-orden-b"><button type="button" class="mt-flecha" data-mov="up" aria-label="Subir">▲</button><button type="button" class="mt-flecha" data-mov="down" aria-label="Bajar">▼</button></span></li>';
           }).join('') + '</ol>';
       }
@@ -1177,8 +1185,12 @@
         }).join('') + '</div>';
       }
       if (t === 'classify' && o && listaOp(o.elementos).length && listaOp(o.categorias).length) {
-        return enun + '<small class="mt-ayuda">Elegí la categoría de cada elemento.</small><div class="mt-pares">' + listaOp(o.elementos).map(function (x, k) {
-          return '<div class="mt-par"><span>' + esc(x) + '</span>' + selectDe(i, k, listaOp(o.categorias)) + '</div>';
+        return enun + '<small class="mt-ayuda">Elegí la categoría de cada elemento.</small><div class="mt-pares">' + (function () {
+          // data-k guarda la posición original (con ella se lee la respuesta); solo cambia el orden en pantalla. Los esquemas usan el orden guardado.
+          var filas = listaOp(o.elementos).map(function (x, k) { return [x, k]; });
+          return /\[\[esquema/.test(pr(q)) ? filas : mezclaFija(q, filas);
+        })().map(function (f) {
+          return '<div class="mt-par"><span>' + esc(f[0]) + '</span>' + selectDe(i, f[1], listaOp(o.categorias)) + '</div>';
         }).join('') + '</div>';
       }
       if (t === 'table_fill' && o && listaOp(o.columnas).length && Array.isArray(o.filas) && o.filas.length) {
