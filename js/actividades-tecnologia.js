@@ -7,7 +7,12 @@
      [[pieza:batidor,tra,acc,sos,act]] multiple_choice (A, B, C, D) · toca la parte en el dibujo (batidor, rallador, sacapuntas); el orden de las siglas decide qué letra es cada parte
      [[torno:20]]                 multiple_choice o short_answer · torno con balde de 20 kg, eje de 5 cm y manivela de N cm (el dibujo no dice la fuerza)
      [[fuente_motor:agua]]        multiple_choice (nombres de la fuente) · mira qué mueve la máquina (persona, animal, agua, viento, combustible, electrica)
-     [[tiempo_motor:3]]           multiple_choice (Admisión, Compresión, Explosión, Escape) · reconoce el tiempo del motor de 4 tiempos (1 a 4) */
+     [[tiempo_motor:3]]           multiple_choice (Admisión, Compresión, Explosión, Escape) · reconoce el tiempo del motor de 4 tiempos (1 a 4)
+   Materiales y estructuras:
+     [[armazon:cuadrado,diagonal,cuadrado]] multiple_choice (A, B, C, D) · 2 a 4 marcos (cuadrado, diagonal, triangulo): toca el que pide el enunciado
+     [[conformado:extrusion]]     multiple_choice (nombres de operaciones) · mira y mueve la operación (cortar, limar, perforar, tornear, doblar, modelar, extrusion, termoformado, forja, tejer)
+     [[vuelco:50,128,26]]         multiple_choice (Vuelve a su lugar, Se cae) · caja de base, alto e inclinación en grados (el dibujo no dice qué pasa)
+     [[puente_papel:1]]           multiple_choice o short_answer · hoja como puente: 0 plana, 1 plegada, 2 en tubos (se ve sin monedas encima) */
 (function () {
   'use strict';
   var A = {}, NOMBRE = {};
@@ -46,6 +51,13 @@
   reg('fuente_motor', '💨', '¿Qué lo mueve?', function (blk, arg) { var t = T(), s = t && t.fuente(norm(arg), 30); if (!s) return; mirar(blk, t.anim(function (a) { return t.fuente(norm(arg), a); }, 30), 'Miralo y tocá Mover.'); });
   reg('tiempo_motor', '🔥', 'El tiempo del motor', function (blk, arg) { var t = T(), k = +arg - 1; if (!t || !(k >= 0 && k <= 3)) return; mirar(blk, t.cilindro(k, true), 'Mirá el pistón, las válvulas y la flecha.'); });
 
+  // ---------- materiales y estructuras ----------
+  reg('armazon', '📐', 'Tocá el armazón', function (blk, arg) { var t = T(), L = String(arg || '').split(',').map(norm); if (!t || L.length < 2 || L.length > 4 || L.some(function (x) { return ['cuadrado', 'diagonal', 'triangulo'].indexOf(x) < 0; })) return; var N = H().nat;
+    tocarLetra(blk, '<div class="atc-marcos">' + L.map(function (k, i) { var l = String.fromCharCode(65 + i); return '<button type="button" data-l="' + l + '">' + N.S(160, 170, '<g transform="translate(0 -30)">' + t.suelo().replace('width="340"', 'width="140"') + t.marco(k, 0, 28, 104) + '</g>') + '<b>' + l + '</b></button>'; }).join('') + '</div>', 'Las uniones pueden girar. Tocá un armazón.'); });
+  reg('conformado', '🛠️', '¿Qué operación es?', function (blk, arg) { var t = T(), k = norm(arg); if (!t || !t.formar(k)) return; var f = function (a) { return t.formar(k, a).replace(/<text[^>]*>[^<]*<\/text>/g, ''); }; mirar(blk, t.anim(f, k === 'tejer' ? 700 : 110), 'Miralo y tocá Mover.'); });
+  reg('vuelco', '⚖️', '¿Vuelve o se cae?', function (blk, arg) { var t = T(), q = String(arg || '').split(',').map(Number); if (!t || q.length !== 3 || q.some(function (x) { return !(x > 0); })) return; mirar(blk, t.inclinada(q[0], q[1], q[2], true), 'El punto rojo es el centro de gravedad. La soltamos así.'); });
+  reg('puente_papel', '🌉', 'El puente de papel', function (blk, arg) { var t = T(), k = +arg; if (!t || !(k >= 0 && k <= 2)) return; mirar(blk, t.puente(k, 0), 'Mirá la forma de la hoja.'); });
+
   // ---------- motor del banco ----------
   var RE = null;
   function re() { return RE || (RE = new RegExp('\\[\\[(' + Object.keys(A).join('|') + ')(?::([^\\]]*))?\\]\\]\\s*', 'g')); }
@@ -56,7 +68,7 @@
       try { A[m[1]](blk, m[2]); } catch (e) { if (window.console) console.warn('Actividad de Tecnología', m[1], e); } });
   }
   var css = document.createElement('style');
-  css.textContent = '.atc{text-align:center}.atc-vista svg{width:100%;max-width:440px}.atc-probar:disabled{opacity:.4;cursor:default}';
+  css.textContent = '.atc-marcos{display:grid;grid-template-columns:1fr 1fr;gap:8px}.atc-marcos button{border:3px solid #E3ECEA;border-radius:14px;background:#fff;font:inherit;font-weight:900;cursor:pointer;padding:6px}.atc-marcos button.nat-sel{border-color:#C2552E;background:#FFF3C4}.atc{text-align:center}.atc-vista svg{width:100%;max-width:440px}.atc-probar:disabled{opacity:.4;cursor:default}';
   document.head.appendChild(css);
   var pend = false;
   function prog() { if (pend) return; pend = true; requestAnimationFrame(function () { pend = false; try { recorrer(); } catch (e) {} }); }
