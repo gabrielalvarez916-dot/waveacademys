@@ -41,7 +41,13 @@
      [[ruedas:1,0.4]]             robot con las flechas de cada rueda (1, 0.4, 0, -1)
      [[seguidor:1,0]]             sensores del seguidor de línea (izq, der: 1 = ve negro)
      [[robot_grilla:0,3,N|3,0|1,1;2,2]]  short_answer, respuesta: llego · salida columna,fila,rumbo (N S E O) | meta | paredes.
-                                  Grilla de 5×4 (columnas 0-4, filas 0-3). El alumno arma el programa y toca Probar; vale cualquier camino que llegue. */
+                                  Grilla de 5×4 (columnas 0-4, filas 0-3). El alumno arma el programa y toca Probar; vale cualquier camino que llegue.
+   Programación. En el código: las líneas se separan con ~, cada punto inicial es un nivel de sangría y los corchetes se escriben {{ y }}:
+     [[codigo:x = 3~if x > 2:~.print("sí")]]   muestra el código (multiple_choice o short_answer: qué muestra)
+     [[error_codigo:línea A~línea B~línea C]]   multiple_choice (A, B, C…): tocar la línea que tiene el error
+     [[ordenar_codigo:línea 1~línea 2~línea 3]] short_answer, respuesta: ordenado · se escriben EN EL ORDEN CORRECTO y se muestran mezcladas (3 a 8 líneas)
+     [[casillas:3,8,12,17]]                    lista de valores con sus posiciones
+     [[grafico_barras:lun=4,mar=7,mié=2]]      gráfico de barras sin números sobre las barras: agregar ",valores" para mostrarlos */
 (function () {
   'use strict';
   var A = {}, NOMBRE = {};
@@ -155,6 +161,21 @@
     pintar(x0, y0, r0, -1); });
   reg('ultrasonido', '📡', 'Calculá la distancia', function (blk, arg) { var t = T(), d = Number(arg); if (!t || !(d > 0 && d <= 400)) return; mirar(blk, t.ultra(d, 2), 'El sonido va hasta el objeto y vuelve.'); });
 
+  // ---------- programación ----------
+  function lineas(arg) { return String(arg || '').replace(/\{\{/g, '[').replace(/\}\}/g, ']').split('~').filter(function (l) { return l.trim(); }).map(function (l) { var n = /^\.*/.exec(l.replace(/^\s+/, ''))[0].length; return new Array(n + 1).join('    ') + l.replace(/^\s*\.*/, ''); }); }
+  reg('codigo', '💻', 'Leé el código', function (blk, arg) { var t = T(), L = lineas(arg); if (!t || !L.length) return; mirar(blk, t.codigo(L, -1), 'Seguí el programa línea por línea.'); });
+  reg('error_codigo', '🐞', 'Encontrá el error', function (blk, arg) { var L = lineas(arg); if (L.length < 2 || L.length > 6) return; tocarLetra(blk, '<div class="atc-cod">' + L.map(function (l, i) { var x = 'ABCDEF'.charAt(i); return '<button type="button" data-l="' + x + '"><b>' + x + '</b><code>' + esc(l) + '</code></button>'; }).join('') + '</div>', 'Tocá la línea que tiene el error.'); });
+  reg('ordenar_codigo', '🧩', 'Ordená el programa', function (blk, arg) { var inp = blk.querySelector('input.mt-txt'), L = lineas(arg); if (!inp || L.length < 3 || L.length > 8) return; (inp.closest('.nu-fila') || inp).classList.add('an-oculto'); var w = caja('Tocá las líneas en orden. Para sacar una, tocala en tu programa.'); despues(blk, w); var z = mk('div', 'atc-circ'); w.appendChild(z);
+    // mezcla estable: orden alfabético invertido; si queda igual al correcto, se rota
+    var orden = L.map(function (_, i) { return i; }).sort(function (a, b) { return L[a].trim() < L[b].trim() ? 1 : -1; }); if (orden.every(function (v, i) { return v === i; })) orden.push(orden.shift()); var puestas = [];
+    function btn(i, a) { return '<button type="button" ' + a + '="' + i + '" data-toca="1"><code>' + esc(L[i]) + '</code></button>'; }
+    function pintar() { z.innerHTML = '<div class="atc-cod">' + orden.filter(function (i) { return puestas.indexOf(i) < 0; }).map(function (i) { return btn(i, 'data-p'); }).join('') + '</div><p class="atc-msg">Tu programa:</p><div class="atc-cod mio">' + (puestas.length ? puestas.map(function (i) { return btn(i, 'data-s'); }).join('') : '<em>todavía vacío</em>') + '</div>'; }
+    z.addEventListener('click', function (e) { var a = e.target.closest('[data-p]'), b = e.target.closest('[data-s]'); if (a) puestas.push(+a.getAttribute('data-p')); else if (b) puestas.splice(puestas.indexOf(+b.getAttribute('data-s')), 1); else return; pintar(); var lleno = puestas.length === L.length; setVal(inp, lleno ? (puestas.every(function (v, i) { return L[v] === L[i]; }) ? 'ordenado' : 'desordenado') : ''); sonar('click'); }); pintar(); });
+  reg('casillas', '🔢', 'Mirá la lista', function (blk, arg) { var t = T(), V = String(arg || '').split(',').map(function (x) { return x.trim(); }).filter(Boolean); if (!t || V.length < 2 || V.length > 9) return; mirar(blk, t.cajitas(V.map(esc)), 'Cada valor tiene una posición.'); });
+  reg('grafico_barras', '📊', 'Leé el gráfico', function (blk, arg) { var t = T(), q = String(arg || '').split(',').map(function (x) { return x.trim(); }), ver = norm(q[q.length - 1]) === 'valores'; if (ver) q.pop(); var D = q.map(function (x) { var i = x.indexOf('='); return [esc(x.slice(0, i)), Number(x.slice(i + 1))]; }); if (!t || D.length < 2 || D.length > 7 || D.some(function (d) { return !d[0] || !(d[1] >= 0); }) || !D.some(function (d) { return d[1] > 0; })) return;
+    var max = Math.max.apply(null, D.map(function (d) { return d[1]; })), N = H().nat, w = 300 / D.length, sv = ''; for (var k = 0; k <= 4; k++) { var val = max * k / 4; if (val === Math.round(val)) sv += N.ln(40, 170 - 130 * k / 4, 346, 170 - 130 * k / 4, '#CFD8DC', 1) + N.tx(34, 174 - 130 * k / 4, val, { a: 'end', s: 10, w: 700 }); }
+    var barras = t.barras(D.map(function (d) { return d[0]; }), D.map(function (d) { return d[1]; }), !ver); mirar(blk, barras.replace('<line', sv + '<line'), 'Compará la altura de las barras.'); });
+
   // ---------- motor del banco ----------
   var RE = null;
   function re() { return RE || (RE = new RegExp('\\[\\[(' + Object.keys(A).join('|') + ')(?::([^\\]]*))?\\]\\]\\s*', 'g')); }
@@ -165,7 +186,7 @@
       try { A[m[1]](blk, m[2]); } catch (e) { if (window.console) console.warn('Actividad de Tecnología', m[1], e); } });
   }
   var css = document.createElement('style');
-  css.textContent = '.atc-marcos{display:grid;grid-template-columns:1fr 1fr;gap:8px}.atc-marcos button{border:3px solid #E3ECEA;border-radius:14px;background:#fff;font:inherit;font-weight:900;cursor:pointer;padding:6px}.atc-marcos button.nat-sel{border-color:#C2552E;background:#FFF3C4}.atc{text-align:center}.atc-vista svg{width:100%;max-width:440px}.atc-probar:disabled{opacity:.4;cursor:default}.atc-bots{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin:6px 0}.atc-msg{font-weight:800}.wvp .atc+*.an-oculto,.wvp input.an-oculto,.wvp .nu-fila.an-oculto{display:none!important}.atc-prog{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;list-style-position:inside;padding:0;margin:4px 0;min-height:1.6em}.atc-prog li{background:#E0F2F1;border-radius:8px;padding:2px 8px;font-weight:700}.atc-prog li.on{background:#FFD54F}';
+  css.textContent = '.atc-marcos{display:grid;grid-template-columns:1fr 1fr;gap:8px}.atc-marcos button{border:3px solid #E3ECEA;border-radius:14px;background:#fff;font:inherit;font-weight:900;cursor:pointer;padding:6px}.atc-marcos button.nat-sel{border-color:#C2552E;background:#FFF3C4}.atc{text-align:center}.atc-vista svg{width:100%;max-width:440px}.atc-probar:disabled{opacity:.4;cursor:default}.atc-bots{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin:6px 0}.atc-msg{font-weight:800}.wvp .atc+*.an-oculto,.wvp input.an-oculto,.wvp .nu-fila.an-oculto{display:none!important}.atc-prog{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;list-style-position:inside;padding:0;margin:4px 0;min-height:1.6em}.atc-prog li{background:#E0F2F1;border-radius:8px;padding:2px 8px;font-weight:700}.atc-prog li.on{background:#FFD54F}.atc-cod{display:flex;flex-direction:column;gap:5px;max-width:440px;margin:0 auto}.atc-cod button{display:flex;gap:10px;align-items:center;text-align:left;background:#1F2D30;color:#E8F5F3;border:3px solid #1F2D30;border-radius:10px;padding:7px 10px;cursor:pointer;font:inherit}.atc-cod code{font:600 13px ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap}.atc-cod button.nat-sel{border-color:#FFCA28;background:#37474F}.atc-cod.mio{border:2px dashed #9dbdb9;border-radius:12px;padding:6px;min-height:2.4em}';
   document.head.appendChild(css);
   var pend = false;
   function prog() { if (pend) return; pend = true; requestAnimationFrame(function () { pend = false; try { recorrer(); } catch (e) {} }); }
