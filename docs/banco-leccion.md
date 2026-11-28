@@ -409,3 +409,124 @@ Dibujos propios. Cada uno con su práctica (`_x`). La columna «Lecciones» dice
 | `lettering` | guías, esqueleto, grosor y adorno | V: 3.4 | — |
 | `ilustracion` | un mismo dibujo en cinco estilos | V: 5.1 | — |
 | `retoque_imagen` | recorte, brillo, contraste, fondo y resolución | V: 5.3 | — |
+
+## Tecnología · Avanzado I–VI y Medio 1–4 (js/leccion-banco-tec-*.js) — 28/11/2026
+54 ejemplos con dibujos propios, cada uno con su práctica (`_x`). Las ayudas comunes (`H.nat.tec`) están en `leccion-banco-tec-mecanismos.js`, que se carga primero. Los datos, marcas y mensajes son inventados; la seguridad informática se enseña solo en forma defensiva.
+
+Clasificación por título de las 360 lecciones: 78 reutilizan un ejemplo que ya existía, 64 pueden usar una plantilla de texto (pendientes) y 218 necesitaban ejemplo nuevo (la tabla). Los ejemplos **todavía no están asignados** a las lecciones.
+
+Código de lección: A = Avanzado Tecnología I–VI, M = Medio Tecnología 1–4; después, tema.lección. Varios motores tienen un selector con modos (`p.modo`).
+
+| Motor(es) | Lecciones para las que se pensó |
+|---|---|
+| `proceso_diseno` | A1 1.1, A1 1.2, A1 1.4, M1 1.1, M1 1.4 |
+| `vistas_dibujo` | A1 1.3, M1 6.3, M2 8.1, M3 5.4 |
+| `flujos_bloques`, `operaciones_proceso` | A1 2.1, A1 2.3, A1 2.4, M3 1.4, M4 1.2, M4 5.3 |
+| `dar_forma`, `energia_procesos` | A1 3.1, A1 3.2, M2 1.1, M2 1.2, M2 1.3, M2 1.4, M3 2.1, M3 2.2, M3 2.3 |
+| `biotecnologia` | A1 4.1, A1 4.2, A1 4.3 |
+| `comunicacion_distancia` | A1 6.1, A1 6.2, A1 6.3, A1 6.4 |
+| `python_basico`, `python_control` | A1 7.1, A1 7.2, A1 7.3, A1 7.4, A3 2.1, A3 2.2, A3 2.3, A3 2.4, A3 3.1, A3 3.2, A3 3.3, A3 3.4, A3 4.1, A4 1.3, M4 7.1, M4 7.2, M4 7.3, M4 7.4 |
+| `sistemas_control` | A1 8.2, A1 8.3, A2 4.1, A2 4.2, A2 4.3 |
+| `flujos_bloques` | A2 1.1, A2 1.4, A2 7.4 |
+| `organizacion_produccion` | A2 2.1, A2 2.2, A2 2.3, M3 4.1, M3 4.2, M3 4.3, M3 5.1, M3 5.2, M4 4.3 |
+| `ruta_critica` | A2 3.1, A2 3.2, A2 3.3, M4 4.1, M4 4.2, M4 4.4 |
+| `info_digital` | A2 5.1, A2 5.3, A3 9.1, A4 8.1 |
+| `info_digital`, `comunicacion_distancia`, `redes_datos` | A2 6.1, A2 6.2, A2 6.3, M3 9.1, M3 9.2, M3 9.3 |
+| `cifrado_claves` | A2 6.4 |
+| `robots` | A2 7.1, M4 8.1 |
+| `sensores_lectura` | A2 7.2, A4 3.1, A4 3.2, A4 3.3, A4 3.4 |
+| `electromecanico` | A2 8.1, A2 8.3, A2 8.4 |
+| `pensamiento_computacional` | A3 1.1, A3 1.2, A3 1.3, A3 1.4 |
+| `python_colecciones` | A3 4.2, A3 4.3, A3 4.4 |
+| `datos_codigo` | A3 5.1, A3 5.2, A3 5.3, A3 5.4 |
+| `circuito_basico` | A3 6.2, A3 6.3, A3 6.4 |
+| `placa_programable` | A3 7.1, A3 7.2, A3 7.3, A3 7.4 |
+| `seguridad_diaria`, `ciberseguridad` | A3 8.1, A3 8.2, A3 8.3, A3 8.4, A5 8.1, A5 8.2, A5 8.3, A5 8.4 |
+| `imagen_vectorial` | A3 9.4 |
+| `buenas_practicas` | A4 1.2 |
+| `algoritmos_datos` | A4 2.1, A4 2.2, A4 2.3, A4 2.4 |
+| `actuadores_tipos` | A4 4.1, A4 4.2, A4 4.3, A4 4.4 |
+| `robot_movil` | A4 5.1, A4 5.2, A4 5.3, A4 5.4 |
+| `internet_cosas`, `ciudad_inteligente` | A4 6.1, A4 6.2, A4 6.3, A4 6.4, A4 7.1, A4 7.2, A4 7.3, A4 7.4 |
+| `paginas_web` | A4 9.1, A4 9.2, A4 9.3, A4 9.4 |
+| `aprendizaje_ia`, `datos_modelo` | A5 1.1, A5 1.2, A5 1.3, A5 1.4, A5 2.1, A5 2.2, A5 2.3, A5 2.4, A5 5.2 |
+| `ia_generativa` | A5 3.1, A5 3.2, A5 3.3, A5 3.4 |
+| `verificar_contenido` | A5 9.1, A5 9.2, A5 9.3, A5 9.4 |
+| `economia_plataformas` | A6 1.1, A6 1.2, A6 1.3 |
+| `comercio_linea` | A6 2.1, A6 2.2, A6 2.3 |
+| `marketing_datos` | A6 3.3, A6 3.4 |
+| `cadena_bloques` | A6 5.3 |
+| `realidad_inmersiva` | A6 8.1 |
+| `artefacto_partes` | M1 5.2, M2 5.1, M2 5.2, M2 5.4, M2 6.1, M2 6.3, M2 7.2 |
+| `instructivos` | M1 6.1, M1 6.2 |
+| `archivos_carpetas` | M1 7.4 |
+| `programa_bloques` | M1 8.3, M1 8.4, M1 9.2, M1 9.3 |
+| `estructuras` | M2 2.4, M2 8.4, M3 3.1, M3 3.2, M3 3.3, M3 3.4 |
+| `transmitir_movimiento`, `manivela_rueda` | M2 4.4, M2 6.4, M3 8.1, M3 8.2, M3 8.3, M3 8.4 |
+| `fuentes_movimiento`, `motores_tipos` | M2 7.1, M3 6.1, M3 6.2, M3 6.3, M3 6.4, M4 2.1, M4 2.2, M4 2.3, M4 2.4 |
+| `almacenar_transportar` | M3 1.1, M3 1.2, M3 1.3, M4 1.1, M4 1.3, M4 9.2 |
+| `quien_controla` | M3 7.1, M3 7.4, M4 6.1, M4 6.2 |
+| `quien_controla`, `sistemas_control` | M4 5.4 |
+
+### Actividades generales (js/actividades-tecnologia.js)
+El marcador va al principio de la consigna. Los argumentos no pueden llevar `]` (en código: `{{ }}` para corchetes, `~` para salto de línea, puntos iniciales para sangría).
+
+```
+     [[mecanismo:biela]]          multiple_choice (Biela y manivela, Cigüeñal, Leva y seguidor, Piñón y cremallera) · mira el mecanismo y lo mueve (biela, ciguenal, leva, cremallera)
+     [[engranajes:20,10,16]]      multiple_choice o short_answer · tren de engranajes (dientes de A, B, C…; de 2 a 4); el alumno puede ponerlo a girar con "Probar" recién después de elegir
+     [[pieza:batidor,tra,acc,sos,act]] multiple_choice (A, B, C, D) · toca la parte en el dibujo (batidor, rallador, sacapuntas); el orden de las siglas decide qué letra es cada parte
+     [[torno:20]]                 multiple_choice o short_answer · torno con balde de 20 kg, eje de 5 cm y manivela de N cm (el dibujo no dice la fuerza)
+     [[fuente_motor:agua]]        multiple_choice (nombres de la fuente) · mira qué mueve la máquina (persona, animal, agua, viento, combustible, electrica)
+     [[tiempo_motor:3]]           multiple_choice (Admisión, Compresión, Explosión, Escape) · reconoce el tiempo del motor de 4 tiempos (1 a 4)
+   Materiales y estructuras:
+     [[armazon:cuadrado,diagonal,cuadrado]] multiple_choice (A, B, C, D) · 2 a 4 marcos (cuadrado, diagonal, triangulo): toca el que pide el enunciado
+     [[conformado:extrusion]]     multiple_choice (nombres de operaciones) · mira y mueve la operación (cortar, limar, perforar, tornear, doblar, modelar, extrusion, termoformado, forja, tejer)
+     [[vuelco:50,128,26]]         multiple_choice (Vuelve a su lugar, Se cae) · caja de base, alto e inclinación en grados (el dibujo no dice qué pasa)
+     [[puente_papel:1]]           multiple_choice o short_answer · hoja como puente: 0 plana, 1 plegada, 2 en tubos (se ve sin monedas encima)
+   Procesos y producción:
+     [[red_tareas:2,5,3,1]]       multiple_choice o short_answer · red A → B y C → D con esas duraciones en días (pedir duración mínima, ruta crítica o margen)
+     [[linea:4,9,5]]              multiple_choice (A, B, C…) · 2 a 4 puestos en línea con sus minutos: toca el puesto que pide el enunciado (p. ej. el cuello de botella)
+     [[simbolo_proceso:d]]        multiple_choice (Operación, Transporte, Inspección, Demora, Almacenamiento) · símbolo o, t, i, d, a
+     [[planta:linea]]             multiple_choice (formas de organización) · mira la planta (proyecto, intermitente, lotes, linea, continua)
+     [[gantt:cortar,0,3|unir,3,2]] multiple_choice o short_answer · diagrama de tiempo: nombre, inicio, duración (hasta 6 tareas)
+     [[bloques_proceso:tostar|m:pan|e:electricidad|i:perilla>m:tostada|e:calor]] multiple_choice o multi_select · diagrama de bloques; antes de > entran y después salen (m materia, e energía, i información); sin rótulo de colores
+   Dibujo técnico:
+     [[vistas:31/11,superior]]    multiple_choice (A, B, C) · pieza de cubos (filas de atrás hacia adelante, cada cifra es una altura de 0 a 3) y vista pedida (frente, superior, lateral): toca el dibujo.
+                                  La correcta es SIEMPRE la letra que da la 3.ª parte: [[vistas:31/11,frente,B]] → la respuesta es B
+     [[pieza_cubos:321/111]]      multiple_choice o short_answer · solo la perspectiva (p. ej. contar cubos)
+   Control (todas: solo muestran; se corrige con multiple_choice o short_answer):
+     [[lazo:abierto|cerrado]]     diagrama de bloques (con o sin sensor)
+     [[senal:discreta|analogica]] gráfico de la señal, sin rótulo
+     [[rele:cerrada|abierta]]     relé con la llave en esa posición (la lámpara no se muestra encendida)
+     [[termostato:15,20]]         temperatura y límite (no dice si la estufa se enciende)
+     [[tarjeta:3]]                tarjeta perforada con la columna 1 a 6 marcada (no dice qué se mueve)
+     [[brazo_robot:3]]            brazo con 2 a 4 articulaciones marcadas y botón Mover
+   Electrónica y robots:
+     [[protoboard:a3,e3]]         dos puntos en la protoboard (filas a-j, columnas 1-10): multiple_choice (¿conectados?)
+     [[serie_led:cerrado|abierto]] circuito pila-pulsador-resistencia-LED sin mostrar si enciende
+     [[armar_circuito:pulsador]]  short_answer, respuesta: enciende · el alumno une los bornes y toca Probar ("pulsador" es opcional)
+     [[puente_h:der|izq]]         puente H con dos interruptores cerrados (sin la flecha de giro)
+     [[servo:135]]                ángulo del brazo (0, 45, 90, 135, 180)
+     [[ultrasonido:68]]           esquema de ida y vuelta, sin la distancia (el tiempo va en la consigna)
+     [[ruedas:1,0.4]]             robot con las flechas de cada rueda (1, 0.4, 0, -1)
+     [[seguidor:1,0]]             sensores del seguidor de línea (izq, der: 1 = ve negro)
+     [[robot_grilla:0,3,N|3,0|1,1;2,2]]  short_answer, respuesta: llego · salida columna,fila,rumbo (N S E O) | meta | paredes.
+                                  Grilla de 5×4 (columnas 0-4, filas 0-3). El alumno arma el programa y toca Probar; vale cualquier camino que llegue.
+   Programación. En el código: las líneas se separan con ~, cada punto inicial es un nivel de sangría y los corchetes se escriben {{ y }}:
+     [[codigo:x = 3~if x > 2:~.print("sí")]]   muestra el código (multiple_choice o short_answer: qué muestra)
+     [[error_codigo:línea A~línea B~línea C]]   multiple_choice (A, B, C…): tocar la línea que tiene el error
+     [[ordenar_codigo:línea 1~línea 2~línea 3]] short_answer, respuesta: ordenado · se escriben EN EL ORDEN CORRECTO y se muestran mezcladas (3 a 8 líneas)
+     [[casillas:3,8,12,17]]                    lista de valores con sus posiciones
+     [[grafico_barras:lun=4,mar=7,mié=2]]      gráfico de barras sin números sobre las barras: agregar ",valores" para mostrarlos
+   Información y seguridad:
+     [[morse:SOL]]                 palabra en Morse + tabla (letras A E I L M N O S T U) · short_answer: la palabra
+     [[binario:13]]                8 bits ya puestos (0 a 255) · short_answer o multiple_choice: qué número es
+     [[armar_bits:13]]             short_answer, respuesta: el mismo número · el alumno prende bits hasta formarlo (el número va también en la consigna)
+     [[cesar:3]]                   las dos filas del alfabeto corrido (1 a 25)
+     [[pixeles:0110/1001/0110]]    imagen de píxeles (1 negro, 0 blanco)
+     [[riesgo:3,2]]                matriz de riesgo con la estrella (probabilidad 1-3, impacto 1-3)
+     [[matriz_modelo:18,2,5,75]]   aciertos y errores de un filtro (era spam: bien, mal · era normal: mal, bien)
+     [[embudo:1000,200,50,10]]     etapas: vieron, entraron, agregaron, compraron (2 a 4 números que no suben)
+     [[cadena:sana|cambiada]]      tres bloques con sus huellas, sin rótulo
+     [[engano:premio|cuenta|paquete|viral]]  short_answer, respuesta: detectado · mensaje inventado: el alumno marca SOLO las señales de alerta
+```
