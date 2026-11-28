@@ -23,7 +23,14 @@
    Dibujo técnico:
      [[vistas:31/11,superior]]    multiple_choice (A, B, C) · pieza de cubos (filas de atrás hacia adelante, cada cifra es una altura de 0 a 3) y vista pedida (frente, superior, lateral): toca el dibujo.
                                   La correcta es SIEMPRE la letra que da la 3.ª parte: [[vistas:31/11,frente,B]] → la respuesta es B
-     [[pieza_cubos:321/111]]      multiple_choice o short_answer · solo la perspectiva (p. ej. contar cubos) */
+     [[pieza_cubos:321/111]]      multiple_choice o short_answer · solo la perspectiva (p. ej. contar cubos)
+   Control (todas: solo muestran; se corrige con multiple_choice o short_answer):
+     [[lazo:abierto|cerrado]]     diagrama de bloques (con o sin sensor)
+     [[senal:discreta|analogica]] gráfico de la señal, sin rótulo
+     [[rele:cerrada|abierta]]     relé con la llave en esa posición (la lámpara no se muestra encendida)
+     [[termostato:15,20]]         temperatura y límite (no dice si la estufa se enciende)
+     [[tarjeta:3]]                tarjeta perforada con la columna 1 a 6 marcada (no dice qué se mueve)
+     [[brazo_robot:3]]            brazo con 2 a 4 articulaciones marcadas y botón Mover */
 (function () {
   'use strict';
   var A = {}, NOMBRE = {};
@@ -85,6 +92,15 @@
     var malas = L.slice(1).sort(function (a, b) { return JSON.stringify(a) < JSON.stringify(b) ? -1 : 1; }); var o = malas.slice(0, 2); o.splice(k, 0, L[0]);
     tocarLetra(blk, t.iso(P, { flechas: 1 }) + '<div class="atc-marcos">' + o.map(function (G, i) { var l = 'ABC'.charAt(i); return '<button type="button" data-l="' + l + '">' + t.soloVista(G) + '<b>' + l + '</b></button>'; }).join('') + '</div>', 'Tocá el dibujo que corresponde.'); });
   reg('pieza_cubos', '🧊', 'Mirá la pieza', function (blk, arg) { var t = T(), P = filas(arg); if (!t || !P) return; mirar(blk, t.iso(P), 'Pieza armada con cubos iguales.'); });
+
+  // ---------- control ----------
+  function sinRespuesta(h) { return h.replace(/#A33F1D/g, '#546E7A').replace(/#FFAB91|#C62828|#A5D6A7|#FFF176/g, '#ECEFF1').replace(/>estufa (ENCENDIDA|apagada)</, '>estufa ¿?<').replace(/ [▲—]</g, '<').replace(/<path d="M268,46 l0,-0[^>]*>/, ''); }
+  reg('lazo', '🔁', 'Mirá el sistema de control', function (blk, arg) { var t = T(), v = norm(arg); if (!t || ['abierto', 'cerrado'].indexOf(v) < 0) return; mirar(blk, v === 'cerrado' ? t.lazo(true).replace('realimentación: la medición vuelve', '') : t.lazo(false), 'Seguí las flechas.'); });
+  reg('senal', '📈', 'Mirá la señal', function (blk, arg) { var t = T(), v = norm(arg); if (!t || ['discreta', 'analogica'].indexOf(v) < 0) return; mirar(blk, t.senal(v === 'analogica', true), 'Fijate cómo cambia con el tiempo.'); });
+  reg('rele', '🧲', 'Mirá el relé', function (blk, arg) { var t = T(), v = norm(arg); if (!t || ['cerrada', 'abierta'].indexOf(v) < 0) return; mirar(blk, sinRespuesta(t.rele(v === 'cerrada', true)), 'La llave es la de la izquierda.'); });
+  reg('termostato', '🌡️', 'Mirá el control de temperatura', function (blk, arg) { var t = T(), q = String(arg || '').split(',').map(Number); if (!t || q.length !== 2 || !(q[0] >= 0 && q[0] <= 32 && q[1] >= 5 && q[1] <= 30)) return; mirar(blk, sinRespuesta(t.termo(q[0], q[1])), 'La estufa se enciende si la temperatura es menor que el límite.'); });
+  reg('tarjeta', '🎟️', 'Leé la tarjeta perforada', function (blk, arg) { var t = T(), c = parseInt(arg, 10); if (!t || !(c >= 1 && c <= 6)) return; mirar(blk, sinRespuesta(t.tarjeta(c - 1)), 'Agujero oscuro = se mueve esa pieza.'); });
+  reg('brazo_robot', '🦾', 'Mirá el brazo robot', function (blk, arg) { var t = T(), n = parseInt(arg, 10); if (!t || !(n >= 2 && n <= 4)) return; mirar(blk, H().nat.tec.anim(function (a) { return t.brazo(n, a, 1); }, 30), 'Cada punto rojo es una articulación que se mueve sola.'); });
 
   // ---------- motor del banco ----------
   var RE = null;
