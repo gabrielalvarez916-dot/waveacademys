@@ -72,7 +72,10 @@
   var ORA = [['EL GATO', 'DUERME', 'EN LA CAMA', '😺'], ['MI MAMÁ', 'COCINA', 'UNA SOPA', '🍲'], ['LOS CHICOS', 'JUEGAN', 'EN EL PATIO', '⚽'], ['LA ABEJA', 'VUELA', 'SOBRE LA FLOR', '🐝'], ['MI PERRO', 'COME', 'SU COMIDA', '🐶'], ['EL SOL', 'BRILLA', 'EN EL CIELO', '☀️'], ['LA NENA', 'LEE', 'UN CUENTO', '📖'], ['EL PEZ', 'NADA', 'EN EL AGUA', '🐟']];
   var SIGNOS = [['¿', 'DÓNDE ESTÁ MI LÁPIZ', '?', 'PREGUNTA', '❓'], ['¡', 'QUÉ LINDO DÍA', '!', 'EXCLAMACIÓN', '😃'], ['¿', 'QUIERES JUGAR', '?', 'PREGUNTA', '❓'], ['¡', 'CUIDADO CON EL ESCALÓN', '!', 'EXCLAMACIÓN', '⚠️'], ['¿', 'CÓMO TE LLAMAS', '?', 'PREGUNTA', '❓'], ['¡', 'GANAMOS EL PARTIDO', '!', 'EXCLAMACIÓN', '🏆']];
   function cap(t) { return t.charAt(0) + t.slice(1).toLowerCase(); }
+  // El banco de secundaria (leccion-banco2.js) tiene otro «oracion» que recibe p.items: si viene contenido propio, se usa ese.
+  var ORACION_PROPIA = M.oracion;
   M.oracion = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    if (p && p.items && ORACION_PROPIA) return ORACION_PROPIA.render(el, p);
     if (p.modo === 'signos') { escena(el, sel('s', 'Oración', SIGNOS.map(function (s, i) { return [i, s[1]]; }), 0), function (o) { var s = SIGNOS[+(o.s || 0)] || SIGNOS[0];
         return [{ vis: '<p class="md-big">' + s[1] + '</p>', txt: 'ESTA ORACIÓN, ¿CUENTA ALGO, PREGUNTA O EXPRESA UNA EMOCIÓN FUERTE?' }, { vis: '<p class="md-big">' + s[4] + ' ' + s[1] + '</p>', txt: 'ES UNA <b>' + s[3] + '</b>.' }, { vis: '<p class="md-big"><u>' + s[0] + '</u>' + s[1] + '<u>' + s[2] + '</u></p>', txt: s[3] === 'PREGUNTA' ? 'LAS PREGUNTAS LLEVAN SIGNOS DE PREGUNTA: UNO <b>AL PRINCIPIO</b> (¿) Y OTRO <b>AL FINAL</b> (?).' : 'LAS EXCLAMACIONES LLEVAN SIGNOS DE EXCLAMACIÓN: UNO <b>AL PRINCIPIO</b> (¡) Y OTRO <b>AL FINAL</b> (!).' }]; }); return; }
     escena(el, sel('s', 'Oración', ORA.map(function (s, i) { return [i, s.slice(0, 3).join(' ')]; }), 0), function (o) { var s = ORA[+(o.s || 0)] || ORA[0], pal = s.slice(0, 3).join(' ').split(' '), mz = mezclar(pal.slice()), P = [];

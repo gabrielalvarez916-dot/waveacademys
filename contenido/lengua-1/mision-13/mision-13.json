@@ -196,7 +196,260 @@
     "aplicar",
     "analizar",
     "error"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Un hecho se puede comprobar",
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "Caso",
+        "items": [
+         {
+          "nombre": "La pileta",
+          "texto": "{{La pileta del club mide 25 metros.|Es un <b>hecho</b>: se puede medir con una cinta.}} {{Es la más linda de la ciudad.|Es una <b>opinión</b>: cada persona puede pensar distinto.}}",
+          "inicio": "Probamos cada oración con la misma pregunta: ¿cómo lo comprobaría?",
+          "cierre": "La primera se verifica; la segunda se defiende con razones."
+         },
+         {
+          "nombre": "La película",
+          "texto": "{{La película dura una hora y cuarenta.|Un <b>hecho</b>: alcanza con mirar el reloj.}} {{El final decepciona a cualquiera.|Una <b>opinión</b>: otra persona puede haberlo disfrutado.}}",
+          "cierre": "Que algo suene muy seguro no lo convierte en hecho."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿Se puede comprobar o es un punto de vista?",
+        "cajas": [
+         "Hecho",
+         "Opinión"
+        ],
+        "cuantos": 6,
+        "items": [
+         [
+          "El kiosco de la escuela cierra al mediodía.",
+          0
+         ],
+         [
+          "El puente tiene tres arcos de piedra.",
+          0
+         ],
+         [
+          "Mi equipo entrena dos veces por semana.",
+          0
+         ],
+         [
+          "La biblioteca presta hasta dos libros por persona.",
+          0
+         ],
+         [
+          "Los gatos son mejores mascotas que los perros.",
+          1
+         ],
+         [
+          "El uniforme nuevo queda horrible.",
+          1
+         ],
+         [
+          "La matemática es la materia más entretenida.",
+          1
+         ],
+         [
+          "Esa plaza debería tener juegos más divertidos.",
+          1
+         ]
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Hecho y opinión",
+        "texto": "Un hecho es algo que cualquiera puede verificar; una opinión expresa lo que alguien piensa, siente o valora."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Para distinguirlos conviene preguntarse cómo se podría comprobar la oración: midiendo, contando, observando o consultando una fuente confiable. Un hecho puede resultar falso al revisarlo, pero igual se puede revisar."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Hecho: admite una prueba que otros pueden repetir.",
+         "Opinión: se sostiene con razones, no con mediciones."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Las marcas que delatan una opinión",
+      "ejemplo": {
+       "motor": "capas",
+       "p": {
+        "items": [
+         {
+          "nombre": "El festival",
+          "texto": "{{Me parece que|verbo de opinión|Un <b>verbo de opinión</b> anuncia que habla alguien con su punto de vista.}} el festival de este año fue {{maravilloso|adjetivo que valora|Un <b>adjetivo que valora</b>: califica según el gusto de quien habla.}} y que {{absolutamente nadie|exageración|Una <b>exageración</b>: afirma algo total que es difícil de sostener.}} quería volver a su casa.",
+          "inicio": "Buscamos las palabras que muestran la mirada de quien escribe.",
+          "cierre": "Sin esas marcas quedaría solo lo que se puede comprobar: hubo un festival."
+         },
+         {
+          "nombre": "La cancha",
+          "texto": "{{Creo que|verbo de opinión|Anuncia una postura personal.}} arreglar la cancha es {{urgente|adjetivo que valora|Otra persona podría considerar que puede esperar.}} porque {{siempre, sin excepción,|exageración|Habría que comprobar que pasa todas las veces.}} termina inundada."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "marcar_x",
+       "p": {
+        "consigna": "Tocá las palabras que muestran la opinión de quien habla.",
+        "items": [
+         {
+          "cons": "Comentario sobre un recital.",
+          "texto": "[[Considero|1]] [[que|0]] [[el|0]] [[recital|0]] [[del|0]] [[sábado|0]] [[fue|0]] [[espectacular.|1]]"
+         },
+         {
+          "cons": "Comentario sobre el transporte.",
+          "texto": "[[El|0]] [[colectivo|0]] [[pasa|0]] [[cada|0]] [[hora,|0]] [[algo|0]] [[vergonzoso.|1]]"
+         },
+         {
+          "cons": "Comentario sobre una comida.",
+          "texto": "[[Pienso|1]] [[que|0]] [[las|0]] [[empanadas|0]] [[del|0]] [[puesto|0]] [[son|0]] [[riquísimas.|1]]"
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Marcas de subjetividad",
+        "texto": "Las marcas de subjetividad son palabras que dejan ver la mirada, el gusto o el juicio de la persona que habla."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Aparecen como verbos que anuncian una postura, adjetivos que califican o palabras que exageran. Encontrarlas ayuda a leer con atención, aunque una opinión también puede escribirse sin ninguna de ellas."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Verbos de opinión: creo, considero, me parece.",
+         "Adjetivos que valoran: injusto, brillante, vergonzoso.",
+         "Exageraciones: siempre, jamás, absolutamente nadie."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Cuando una oración mezcla las dos cosas",
+      "ejemplo": {
+       "motor": "transformar",
+       "p": {
+        "rotulo": "Oración",
+        "items": [
+         {
+          "nombre": "El mural",
+          "antes": "El increíble mural, pintado por alumnos de tercero, ocupa toda la pared del patio.",
+          "pasos": [
+           {
+            "v": "{{El mural fue pintado por alumnos de tercero.}}",
+            "txt": "Primer hecho: se puede confirmar preguntando quién lo pintó."
+           },
+           {
+            "v": "El mural fue pintado por alumnos de tercero. {{Ocupa toda la pared del patio.}}",
+            "txt": "Segundo hecho: basta con ir a mirarlo."
+           },
+           {
+            "v": "Hechos: lo pintaron alumnos de tercero y ocupa la pared. {{Opinión: el mural es increíble.}}",
+            "txt": "Lo que valora queda aparte."
+           }
+          ],
+          "cierre": "Separar las partes permite saber qué verificar y qué discutir."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí la parte de la oración que corresponde.",
+        "items": [
+         {
+          "cons": "«La aburrida reunión empezó a las siete.» ¿Cuál es la parte de opinión?",
+          "ops": [
+           "que fue aburrida",
+           "que hubo una reunión",
+           "que empezó a las siete"
+          ],
+          "ayuda": "Buscá la palabra que valora."
+         },
+         {
+          "cons": "«El club, que tiene dos canchas, organiza torneos geniales.» ¿Cuál es un hecho?",
+          "ops": [
+           "que el club tiene dos canchas",
+           "que los torneos son geniales",
+           "que conviene anotarse ya"
+          ],
+          "ayuda": "Elegí lo que se puede contar o ver."
+         },
+         {
+          "cons": "«Mi hermana, que cumplió quince, tiene un gusto musical espantoso.» ¿Qué se puede discutir con razones?",
+          "ops": [
+           "que su gusto es espantoso",
+           "que cumplió quince",
+           "que es mi hermana"
+          ],
+          "ayuda": "Lo discutible depende de quién lo mire."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Oraciones mezcladas",
+        "texto": "Muchas oraciones juntan información comprobable con una valoración, y conviene separar las dos partes antes de aceptarlas."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Cuando la valoración viaja pegada a un dato verdadero, el lector puede aceptar todo junto sin darse cuenta. Pasa muy seguido en las publicidades, en las redes sociales y en las conversaciones de todos los días."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Primero se extrae lo que se puede verificar.",
+         "Después se identifica lo que alguien valora."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Hecho",
+      "definicion": "Es algo que se puede verificar midiendo, observando o consultando una fuente.",
+      "ejemplo": "La pileta mide 25 metros"
+     },
+     {
+      "concepto": "Opinión",
+      "definicion": "Expresa lo que una persona piensa, siente o valora sobre un tema.",
+      "ejemplo": "La pileta es la más linda"
+     },
+     {
+      "concepto": "Marca de subjetividad",
+      "definicion": "Es una palabra que deja ver el juicio o el gusto de quien habla.",
+      "ejemplo": "me parece, maravilloso, jamás"
+     },
+     {
+      "concepto": "Oración mezclada",
+      "definicion": "Junta en la misma frase información comprobable y una valoración personal.",
+      "ejemplo": "El increíble mural ocupa la pared"
+     }
+    ]
+   }
   },
   "2": {
    "objetivo": "Vas a armar una opinión con tesis y argumentos de distintos tipos.",
@@ -402,7 +655,234 @@
     "analizar",
     "aplicar",
     "error"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Premisas y conclusión",
+      "ejemplo": {
+       "motor": "argumento",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "argumento_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Argumento",
+        "texto": "Un argumento es un grupo de oraciones en el que algunas dan razones para que se acepte otra."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Las razones se llaman premisas y la idea que se quiere demostrar se llama conclusión. En un texto de opinión, esa idea central recibe el nombre de tesis. No siempre aparece al final del texto."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Premisa: razón que sirve de apoyo.",
+         "Conclusión: lo que se quiere demostrar.",
+         "Los conectores como «porque» ayudan a encontrarlas."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Distintos tipos de apoyo",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Huerta escolar",
+          "raiz": "Tesis: la escuela debería tener una huerta",
+          "ramas": [
+           [
+            "Ejemplo",
+            [
+             "en la escuela del barrio vecino ya cosechan lechuga"
+            ],
+            "Un <b>ejemplo</b> muestra un caso concreto."
+           ],
+           [
+            "Dato",
+            [
+             "en la encuesta del curso, 19 de 26 quieren participar"
+            ],
+            "Un <b>dato</b> aporta cantidades que se pueden revisar."
+           ],
+           [
+            "Autoridad",
+            [
+             "una ingeniera agrónoma lo recomienda para aprender ciencias"
+            ],
+            "La <b>autoridad</b> es alguien que sabe del tema."
+           ],
+           [
+            "Causa y efecto",
+            [
+             "si cuidamos plantas, entendemos mejor cómo crecen"
+            ],
+            "La <b>causa y efecto</b> explica qué se consigue y por qué."
+           ]
+          ],
+          "cierre": "Combinar apoyos distintos hace más fuerte la tesis."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Tesis: «Conviene ir a la escuela en bicicleta». Uní cada apoyo con su tipo.",
+        "items": [
+         {
+          "pares": [
+           [
+            "Ejemplo",
+            "mi vecina va pedaleando y llega puntual"
+           ],
+           [
+            "Dato",
+            "de mi casa son 2 kilómetros, unos diez minutos"
+           ],
+           [
+            "Autoridad",
+            "la médica del centro de salud aconseja moverse a diario"
+           ],
+           [
+            "Causa y efecto",
+            "si pedaleamos más, hacemos ejercicio sin buscar otro horario"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Tipos de argumentos",
+        "texto": "Los argumentos se distinguen por la clase de apoyo que usan para sostener la misma idea principal."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "No todos pesan igual en cualquier situación. Un caso personal muestra cómo es algo, pero no alcanza para hablar de todos. Una cifra necesita decir de dónde salió, y un especialista debe saber de ese tema."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Ejemplo y dato: muestran casos y cantidades.",
+         "Autoridad: recurre a quien conoce el tema.",
+         "Causa y efecto: explica una consecuencia."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "El párrafo argumentativo",
+      "ejemplo": {
+       "motor": "oracion",
+       "p": {
+        "items": [
+         {
+          "nombre": "La merienda",
+          "partes": [
+           [
+            "La escuela debería ofrecer fruta en los recreos.",
+            "Tesis",
+            "La <b>tesis</b> dice qué se defiende."
+           ],
+           [
+            "Porque comer algo liviano ayuda a llegar con energía a la última hora.",
+            "Argumento",
+            "El <b>argumento</b> da la razón."
+           ],
+           [
+            "Por ejemplo, el día de la feria saludable nos costó menos concentrarnos.",
+            "Ejemplo",
+            "El <b>ejemplo</b> acerca la razón a un caso."
+           ],
+           [
+            "Por eso vale la pena sumar fruta al kiosco.",
+            "Cierre",
+            "El <b>cierre</b> retoma la tesis con otras palabras."
+           ]
+          ],
+          "cierre": "Cada oración cumple una función distinta."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Armá el párrafo: tesis, argumento, ejemplo y cierre.",
+        "items": [
+         {
+          "lista": [
+           "El patio necesita un sector con sombra.",
+           "Porque al mediodía el sol vuelve difícil quedarse afuera.",
+           "Por ejemplo, la semana pasada varios pasaron el recreo en el pasillo.",
+           "Por eso conviene plantar árboles o poner un techo."
+          ]
+         },
+         {
+          "lista": [
+           "Sería bueno que el curso tuviera una cartelera propia.",
+           "Porque así los avisos no se pierden entre mensajes.",
+           "Por ejemplo, el cambio de horario de gimnasia no lo vimos varios.",
+           "En conclusión, una cartelera nos ayudaría a organizarnos."
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Párrafo argumentativo",
+        "texto": "Un párrafo argumentativo presenta una tesis, la apoya con razones y casos, y termina retomando la idea principal."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Los conectores muestran qué función cumple cada oración y guían a quien lee. El cierre no copia la tesis palabra por palabra: la vuelve a decir y puede sumar una propuesta."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Argumento: porque, ya que, además.",
+         "Ejemplo: por ejemplo, es el caso de.",
+         "Cierre: por eso, en conclusión."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Premisa",
+      "definicion": "Es una razón que se presenta para que el lector acepte la conclusión.",
+      "ejemplo": "porque al mediodía no hay sombra"
+     },
+     {
+      "concepto": "Tesis",
+      "definicion": "Es la idea principal que la persona quiere defender en su texto argumentativo.",
+      "ejemplo": "El patio necesita sombra"
+     },
+     {
+      "concepto": "Argumento de autoridad",
+      "definicion": "Se apoya en lo que afirma alguien que conoce bien ese tema.",
+      "ejemplo": "una médica aconseja moverse a diario"
+     },
+     {
+      "concepto": "Cierre",
+      "definicion": "Retoma la tesis con otras palabras y puede agregar una propuesta concreta.",
+      "ejemplo": "Por eso conviene poner un techo"
+     }
+    ]
+   }
   },
   "3": {
    "objetivo": "Vas a escribir una carta de lectores con tesis, argumentos, cierre y datos del remitente.",
@@ -595,7 +1075,308 @@
     "error",
     "analizar",
     "aplicar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Una carta que lee mucha gente",
+      "ejemplo": {
+       "motor": "formato",
+       "p": {
+        "items": [
+         {
+          "tipo": "una carta de lectores",
+          "partes": [
+           [
+            "Título",
+            "Una senda segura frente a la escuela",
+            "text-align:center;font-weight:700",
+            "El <b>título</b> adelanta el tema en pocas palabras."
+           ],
+           [
+            "Saludo",
+            "Señora directora del diario:",
+            "",
+            "Se saluda a quien dirige el medio, aunque el mensaje es para todos los lectores."
+           ],
+           [
+            "Motivo y tesis",
+            "Escribo porque cruzar la avenida a la salida es peligroso y hace falta una senda peatonal.",
+            "",
+            "En las primeras líneas se entiende <b>de qué habla</b> y <b>qué opina</b>."
+           ],
+           [
+            "Argumentos",
+            "Salimos más de cien chicos a la misma hora y los autos no tienen dónde frenar.",
+            "",
+            "Las <b>razones</b> se apoyan en lo que otros pueden comprobar."
+           ],
+           [
+            "Pedido",
+            "Les pido a las autoridades que la pinten antes de que empiecen las lluvias.",
+            "",
+            "El <b>cierre</b> propone algo concreto."
+           ],
+           [
+            "Firma",
+            "Julián Pereyra, vecino de Luján",
+            "text-align:right",
+            "La <b>firma con la localidad</b> muestra quién se hace cargo."
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Decidí qué conviene en una carta de lectores.",
+        "items": [
+         {
+          "cons": "Querés responder una nota que salió en el diario. ¿Qué conviene decir al empezar?",
+          "ops": [
+           "A qué nota respondés y qué pensás de ella",
+           "Cómo estás y qué hiciste esta semana",
+           "Todos los datos que juntaste, sin explicar para qué"
+          ],
+          "ayuda": "El lector necesita ubicarse enseguida."
+         },
+         {
+          "cons": "¿Para quién se escribe, en el fondo, una carta de lectores?",
+          "ops": [
+           "Para las personas que leen ese medio",
+           "Solo para un amigo cercano",
+           "Para guardarla sin que nadie la vea"
+          ],
+          "ayuda": "Se publica para que muchos la lean."
+         },
+         {
+          "cons": "¿Qué título orienta mejor al lector?",
+          "ops": [
+           "Faltan cestos en la costanera",
+           "Algo que quería contarles",
+           "Carta número dos"
+          ],
+          "ayuda": "El título tiene que adelantar el tema."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Carta de lectores",
+        "texto": "La carta de lectores es un texto breve y público en el que alguien opina sobre un tema o responde una nota."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Comparte partes con otras cartas formales, pero cambia el destinatario real: la lee la comunidad. Por eso explica el problema para quien no lo conoce y lleva un título que lo anuncia."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Se publica en un diario, una revista o un sitio.",
+         "Presenta pronto el tema y la postura.",
+         "Va firmada con nombre y localidad."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Del enojo al reclamo con razones",
+      "ejemplo": {
+       "motor": "transformar",
+       "p": {
+        "rotulo": "Borrador",
+        "items": [
+         {
+          "nombre": "La plaza",
+          "antes": "¡Es una VERGÜENZA cómo está la plaza! A nadie del municipio le importa nada.",
+          "pasos": [
+           {
+            "v": "{{En la plaza San Martín hay dos hamacas rotas desde hace un mes.}} A nadie del municipio le importa nada.",
+            "txt": "El grito se cambia por el problema concreto: qué, dónde y desde cuándo."
+           },
+           {
+            "v": "En la plaza San Martín hay dos hamacas rotas desde hace un mes. {{Los chicos igual intentan usarlas y pueden lastimarse.}}",
+            "txt": "La acusación general se reemplaza por una razón."
+           },
+           {
+            "v": "En la plaza San Martín hay dos hamacas rotas desde hace un mes. Los chicos igual intentan usarlas y pueden lastimarse. {{Pido que las reparen o que las retiren mientras tanto.}}",
+            "txt": "Se cierra con un pedido que se puede cumplir."
+           }
+          ],
+          "cierre": "La carta sigue siendo firme, pero ahora se puede tomar en serio."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "marcar_x",
+       "p": {
+        "consigna": "Tocá las expresiones que habría que cambiar antes de publicar.",
+        "items": [
+         {
+          "cons": "Borrador sobre los residuos.",
+          "texto": "[[En mi cuadra falta un contenedor.|0]] [[Los encargados son unos vagos.|1]] [[La basura queda en la vereda.|0]] [[¡¡Hagan algo, che!!|1]]"
+         },
+         {
+          "cons": "Borrador sobre el alumbrado.",
+          "texto": "[[Hay tres luces apagadas en mi calle.|0]] [[De noche cuesta ver los pozos.|0]] [[Se nota que no sirven para nada.|1]] [[Solicito que las revisen.|0]]"
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Reclamo con razones",
+        "texto": "Un reclamo con razones describe el problema, explica por qué importa y pide una solución posible sin insultar a nadie."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "El enojo puede ser el motivo para escribir, pero los insultos hacen que el lector discuta el tono y olvide el problema. Los datos de lugar y tiempo vuelven creíble el pedido."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Se describe: qué pasa, dónde y desde cuándo.",
+         "Se explica a quiénes afecta y cómo.",
+         "Se pide algo concreto y posible."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Revisar antes de enviar",
+      "ejemplo": {
+       "motor": "revision",
+       "p": {
+        "items": [
+         {
+          "nombre": "El borrador",
+          "borrador": "Señor director: los horarios de la pileta municipal están mal. Deberían cambiarlos. Gracias.",
+          "criterios": [
+           [
+            "La postura se entiende al comienzo",
+            true,
+            "dice que los horarios están mal"
+           ],
+           [
+            "Explica cuál es el problema",
+            false,
+            "no dice qué horarios ni por qué"
+           ],
+           [
+            "Tiene al menos dos argumentos",
+            false,
+            "no da ninguna razón"
+           ],
+           [
+            "El tono es respetuoso",
+            true,
+            "no insulta"
+           ],
+           [
+            "Está firmada con localidad",
+            false,
+            "falta quién la envía"
+           ]
+          ],
+          "final": "Señor director: la pileta municipal abre solo de mañana y quienes vamos a la escuela en ese turno no podemos ir. Además, a la tarde hace más calor. Pido que sumen un horario después de las cinco. Abril Medina, Junín."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "Revisión de una carta: ¿está lista o hay que corregir?",
+        "cajas": [
+         "Está bien",
+         "Hay que corregir"
+        ],
+        "cuantos": 6,
+        "items": [
+         [
+          "La tesis aparece en las primeras líneas.",
+          0
+         ],
+         [
+          "Hay dos razones distintas.",
+          0
+         ],
+         [
+          "Termina con un pedido posible.",
+          0
+         ],
+         [
+          "El medio pide 150 palabras y tiene 140.",
+          0
+         ],
+         [
+          "No se sabe quién la escribe.",
+          1
+         ],
+         [
+          "Repite tres veces la misma razón.",
+          1
+         ],
+         [
+          "Usa abreviaturas de chat.",
+          1
+         ],
+         [
+          "El medio pide 150 palabras y tiene 400.",
+          1
+         ]
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Revisión de la carta",
+        "texto": "Revisar es releer el borrador con una lista de criterios para corregir lo que falta antes de enviarlo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Los medios suelen poner un límite de extensión y pueden recortar o descartar lo que lo supera. Leer la carta en voz alta ayuda a notar frases confusas y razones repetidas."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Contenido: postura clara y razones distintas.",
+         "Forma: extensión pedida, firma y tono respetuoso."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Carta de lectores",
+      "definicion": "Es un texto breve que se publica para opinar ante la comunidad que lee.",
+      "ejemplo": "un reclamo por la senda peatonal"
+     },
+     {
+      "concepto": "Título",
+      "definicion": "Adelanta en pocas palabras el tema para que el lector se ubique enseguida.",
+      "ejemplo": "Faltan cestos en la costanera"
+     },
+     {
+      "concepto": "Pedido concreto",
+      "definicion": "Es una propuesta que las personas responsables podrían llevar a la práctica.",
+      "ejemplo": "sumar un horario de tarde"
+     },
+     {
+      "concepto": "Extensión",
+      "definicion": "Es el largo permitido por el medio, que puede recortar lo que se pase.",
+      "ejemplo": "hasta 150 palabras"
+     }
+    ]
+   }
   },
   "4": {
    "objetivo": "Vas a responder a otra opinión reconociendo lo valioso, discrepando con razones y proponiendo una alternativa.",
@@ -798,20 +1579,661 @@
     "error",
     "aplicar",
     "analizar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Los pasos de una buena respuesta",
+      "ejemplo": {
+       "motor": "oracion",
+       "p": {
+        "items": [
+         {
+          "nombre": "La tarea del finde",
+          "partes": [
+           [
+            "Tenés razón en que descansar el fin de semana es importante.",
+            "Reconozco",
+            "Primero se <b>reconoce</b> algo valioso de la otra idea."
+           ],
+           [
+            "Sin embargo, no creo que haya que eliminar toda la tarea.",
+            "Discrepo",
+            "Después se dice con claridad el <b>desacuerdo</b>."
+           ],
+           [
+            "Porque leer un rato ayuda a no perder el hilo de lo trabajado.",
+            "Argumento",
+            "El desacuerdo se <b>justifica</b>."
+           ],
+           [
+            "Una alternativa es dejar solo una lectura corta.",
+            "Propongo",
+            "La <b>propuesta</b> abre una salida."
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "armar_x",
+       "p": {
+        "consigna": "Armá la respuesta en orden. Sobra una ficha.",
+        "items": [
+         {
+          "cons": "Opinión recibida: «El recreo largo es una pérdida de tiempo».",
+          "piezas": [
+           "Es cierto que el tiempo de clase es valioso.",
+           "Pero no coincido con esa conclusión,",
+           "porque después de descansar cuesta menos prestar atención.",
+           "Se podría probar un mes y comparar."
+          ],
+          "extra": [
+           "Qué idea tan tonta la tuya."
+          ]
+         },
+         {
+          "cons": "Opinión recibida: «No hacen falta libros, está todo en internet».",
+          "piezas": [
+           "Es verdad que en internet se encuentra mucho.",
+           "Aun así, no alcanza con eso,",
+           "porque no todo lo publicado está revisado.",
+           "Conviene combinar libros y sitios confiables."
+          ],
+          "extra": [
+           "Se ve que nunca leíste nada."
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Responder una opinión",
+        "texto": "Responder una opinión es dialogar con ella: reconocer lo valioso, explicar el desacuerdo con razones y proponer algo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Empezar reconociendo muestra que se escuchó de verdad y vuelve más fácil que la otra persona atienda el desacuerdo. No hace falta reconocer algo con lo que no se está de acuerdo: se elige lo que sí es válido."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Reconocer, discrepar, argumentar y proponer.",
+         "Se discute la idea, nunca a quien la dice."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Encontrar la falla de una razón",
+      "ejemplo": {
+       "motor": "falacias",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "falacias_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Falacia",
+        "texto": "Una falacia es un razonamiento que parece convincente, pero tiene una trampa y por eso no prueba lo que afirma."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Para contraargumentar hay que mirar si la razón del otro sostiene su conclusión. Puede apoyarse en muy pocos casos, deformar lo que alguien dijo o atacar a la persona en lugar de la idea."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Preguntá: ¿esta razón prueba lo que dice?",
+         "Nombrar la falla no alcanza: hay que explicarla."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "El conector que anuncia el desacuerdo",
+      "ejemplo": {
+       "motor": "conectores",
+       "p": {
+        "items": [
+         {
+          "relacion": "oposición",
+          "a": "Los videojuegos entretienen;",
+          "b": "quitan horas de sueño si no hay un límite.",
+          "ok": [
+           "sin embargo,",
+           "pero"
+          ],
+          "mal": [
+           "por eso"
+          ],
+          "porque_mal": "«Por eso» diría que quitan sueño porque entretienen y borraría el contraste."
+         },
+         {
+          "relacion": "concesión",
+          "a": "",
+          "b": "la idea suena práctica, deja afuera a quienes no tienen celular.",
+          "ok": [
+           "Aunque",
+           "Si bien"
+          ],
+          "mal": [
+           "Porque"
+          ],
+          "porque_mal": "«Porque» presenta una causa y la frase queda sin sentido."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_x",
+       "p": {
+        "consigna": "Elegí el conector que cumple la función pedida.",
+        "items": [
+         {
+          "texto": "[[Es cierto que/Por ejemplo,/Es decir,]] el comedor es chico, pero se puede organizar por turnos.",
+          "ayuda": "Hace falta reconocer algo del otro."
+         },
+         {
+          "texto": "Entiendo tu preocupación; [[no obstante,/por lo tanto,/además,]] la prueba duraría solo una semana.",
+          "ayuda": "Hace falta marcar oposición."
+         },
+         {
+          "texto": "Los dos horarios tienen problemas. [[Una alternativa es/Sin embargo,/Porque]] probar un horario intermedio.",
+          "ayuda": "Hace falta proponer."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Conectores para discrepar",
+        "texto": "Los conectores de oposición y de concesión muestran cómo se relaciona la respuesta con la idea que se está discutiendo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La oposición pone dos ideas una frente a la otra. La concesión admite un obstáculo o un punto del otro, pero mantiene la propia postura. Elegir mal el conector puede decir lo contrario de lo que se quería."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Oposición: pero, sin embargo, no obstante.",
+         "Concesión: aunque, si bien.",
+         "Propuesta: por eso, una alternativa es."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Reconocer",
+      "definicion": "Es admitir con honestidad algo válido de la idea que se va a discutir.",
+      "ejemplo": "Es cierto que cuesta organizarlo"
+     },
+     {
+      "concepto": "Contraargumento",
+      "definicion": "Es una razón que muestra por qué el argumento de otra persona no alcanza.",
+      "ejemplo": "dos casos no prueban nada general"
+     },
+     {
+      "concepto": "Falacia",
+      "definicion": "Es un razonamiento con una trampa que no demuestra lo que afirma.",
+      "ejemplo": "atacar a la persona"
+     },
+     {
+      "concepto": "Concesión",
+      "definicion": "Admite un obstáculo o un punto ajeno sin abandonar la propia postura.",
+      "ejemplo": "Aunque suena práctico, deja afuera a varios"
+     }
+    ]
+   }
   }
  },
  "act": {
   "1": [
    {
     "t": "classify",
-    "p": "¿Hecho u opinión?",
+    "p": "Leé el aviso de la feria y separá lo que se puede comprobar de lo que es un punto de vista.",
     "o": {
      "elementos": [
-      "El colegio abre a las 8",
-      "El colegio es aburrido",
-      "Hay 40 alumnos",
-      "La clase es genial"
+      "La feria dura tres días",
+      "Ningún paseo del barrio es más divertido",
+      "Hay doce puestos de artesanos",
+      "Los puestos de este año son preciosos"
+     ],
+     "categorias": [
+      "Se puede comprobar",
+      "Es un punto de vista"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "La feria dura tres días": "Se puede comprobar",
+      "Hay doce puestos de artesanos": "Se puede comprobar",
+      "Los puestos de este año son preciosos": "Es un punto de vista",
+      "Ningún paseo del barrio es más divertido": "Es un punto de vista"
+     }
+    },
+    "e": "Preguntate cómo se podría verificar cada oración.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "Tocá las palabras que muestran el juicio de quien escribió esta reseña.",
+    "o": {
+     "segmentos": [
+      "La",
+      "serie",
+      "tiene",
+      "ocho",
+      "capítulos",
+      "fascinantes",
+      "y",
+      "un",
+      "final",
+      "decepcionante."
+     ],
+     "modo": "palabras"
+    },
+    "r": {
+     "tocar": [
+      5,
+      9
+     ]
+    },
+    "e": "«Fascinantes» y «decepcionante» valoran; la cantidad de capítulos se puede contar.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "En el grupo del curso, Nadia escribe: «Está comprobado: el equipo azul es el mejor, porque todos lo alientan». ¿Qué le responderías?",
+    "o": [
+     "Es una opinión: que muchos alienten no comprueba que sea el mejor",
+     "Es un hecho, porque ella escribió que está comprobado",
+     "Es un hecho, porque muchas personas piensan lo mismo"
+    ],
+    "r": {
+     "correcta": "Es una opinión: que muchos alienten no comprueba que sea el mejor"
+    },
+    "e": "Decir que algo está comprobado no lo comprueba.",
+    "n": "error"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "«El moderno gimnasio de la escuela, inaugurado el año pasado, tiene dos vestuarios.» ¿Qué palabra de la oración agrega una valoración?",
+    "o": [
+     "moderno",
+     "inaugurado",
+     "vestuarios"
+    ],
+    "r": {
+     "correcta": "moderno"
+    },
+    "e": "La fecha y los vestuarios se verifican; «moderno» califica.",
+    "n": "analizar"
+   }
+  ],
+  "2": [
+   {
+    "t": "classify",
+    "p": "[[argumento]] «Hay que ventilar el aula en cada recreo, porque el aire encerrado da sueño y además circulan menos los resfríos.» Armá el esquema.",
+    "o": {
+     "elementos": [
+      "Con ventilación circulan menos los resfríos",
+      "Hay que ventilar el aula en cada recreo",
+      "El aire encerrado da sueño"
+     ],
+     "categorias": [
+      "Premisa",
+      "Conclusión"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Hay que ventilar el aula en cada recreo": "Conclusión",
+      "El aire encerrado da sueño": "Premisa",
+      "Con ventilación circulan menos los resfríos": "Premisa"
+     }
+    },
+    "e": "La conclusión es lo que se quiere lograr; las premisas la apoyan.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "Para pedir una biblioteca de aula, Bruno dice: «Una bibliotecaria con muchos años de experiencia explicó que tener libros a mano invita a leer». ¿Qué apoyo usa?",
+    "o": [
+     "Autoridad",
+     "Ejemplo personal",
+     "Causa y efecto con cifras"
+    ],
+    "r": {
+     "correcta": "Autoridad"
+    },
+    "e": "Recurre a alguien que conoce el tema.",
+    "n": "aplicar"
+   },
+   {
+    "t": "ordering",
+    "p": "Ordená el párrafo para que quede: tesis, argumento, ejemplo y cierre.",
+    "o": [
+     "El club debería abrir la cancha los domingos.",
+     "Porque muchos chicos solo tienen libre ese día.",
+     "Por eso conviene probar con un horario de mañana.",
+     "Por ejemplo, en mi cuadra tres entrenan a escondidas en la vereda."
+    ],
+    "r": {
+     "orden": [
+      "El club debería abrir la cancha los domingos.",
+      "Porque muchos chicos solo tienen libre ese día.",
+      "Por ejemplo, en mi cuadra tres entrenan a escondidas en la vereda.",
+      "Por eso conviene probar con un horario de mañana."
+     ]
+    },
+    "e": "Los conectores muestran la función de cada oración.",
+    "n": "aplicar"
+   },
+   {
+    "t": "keywords",
+    "p": "Tesis: «El curso debería tener plantas en el aula». Escribí un argumento que empiece con «porque» y agregá un ejemplo.",
+    "o": {
+     "ayuda": "Una razón con «porque» y un caso que empiece con «por ejemplo»."
+    },
+    "r": {
+     "grupos": [
+      [
+       "porque",
+       "ya que"
+      ],
+      [
+       "por ejemplo",
+       "como cuando",
+       "como pasa",
+       "es el caso"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "La razón explica por qué conviene y el ejemplo la acerca a un caso concreto.",
+    "n": "aplicar"
+   }
+  ],
+  "3": [
+   {
+    "t": "ordering",
+    "p": "Vas a armar una carta de lectores sobre una parada de colectivo sin techo. Ordená sus partes.",
+    "o": [
+     "Pido que incluyan la obra en el plan de este año.",
+     "Señor director:",
+     "Escribo porque la parada de la calle Mitre no protege de la lluvia y hay que techarla.",
+     "Rocío Campos, Azul",
+     "Una parada que necesita techo",
+     "Allí esperan jubilados y estudiantes, a veces más de veinte minutos."
+    ],
+    "r": {
+     "orden": [
+      "Una parada que necesita techo",
+      "Señor director:",
+      "Escribo porque la parada de la calle Mitre no protege de la lluvia y hay que techarla.",
+      "Allí esperan jubilados y estudiantes, a veces más de veinte minutos.",
+      "Pido que incluyan la obra en el plan de este año.",
+      "Rocío Campos, Azul"
+     ]
+    },
+    "e": "Título, saludo, tesis, argumento, pedido y firma.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "Una vecina quiere que su carta sobre los ruidos nocturnos sea tomada en serio. ¿Qué comienzo conviene?",
+    "o": [
+     "Escribo porque en mi cuadra hay música muy fuerte después de medianoche",
+     "Estoy harta de la gente maleducada que no deja dormir a nadie en esta ciudad",
+     "Hola, quería contarles un montón de cosas que me pasaron últimamente"
+    ],
+    "r": {
+     "correcta": "Escribo porque en mi cuadra hay música muy fuerte después de medianoche"
+    },
+    "e": "Presenta el problema concreto y sin insultos.",
+    "n": "analizar"
+   },
+   {
+    "t": "multi_select",
+    "p": "«Señor director: la ciclovía está llena de pozos hace dos meses. Los que la usan son más inteligentes que los automovilistas.» Elegí las DOS correcciones que hacen falta.",
+    "o": [
+     "Borrar el saludo a la dirección del medio",
+     "Sacar el tiempo que llevan los pozos",
+     "Reemplazar la burla a los automovilistas por una razón",
+     "Agregar un pedido concreto y la firma"
+    ],
+    "r": {
+     "correctas": [
+      "Reemplazar la burla a los automovilistas por una razón",
+      "Agregar un pedido concreto y la firma"
+     ]
+    },
+    "e": "El tiempo transcurrido y el saludo están bien.",
+    "n": "error"
+   },
+   {
+    "t": "short_answer",
+    "p": "Un diario acepta cartas de hasta 150 palabras. La de Ivo tiene 230. ¿Cuántas palabras, como mínimo, tiene que sacar? Escribí el número.",
+    "r": {
+     "acepta": [
+      "80",
+      "ochenta"
+     ]
+    },
+    "e": "230 menos 150 son 80.",
+    "n": "aplicar"
+   }
+  ],
+  "4": [
+   {
+    "t": "matching",
+    "p": "Respuesta a «Los perros no tendrían que entrar a ninguna plaza». Uní cada parte con su función.",
+    "o": {
+     "izquierda": [
+      "Es cierto que algunos dueños no limpian",
+      "Aun así, prohibirlos me parece exagerado",
+      "porque la mayoría de los paseos no molesta a nadie",
+      "Se podría reservar un sector para ellos"
+     ],
+     "derecha": [
+      "Propongo",
+      "Argumento",
+      "Discrepo",
+      "Reconozco"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Es cierto que algunos dueños no limpian": "Reconozco",
+      "Aun así, prohibirlos me parece exagerado": "Discrepo",
+      "porque la mayoría de los paseos no molesta a nadie": "Argumento",
+      "Se podría reservar un sector para ellos": "Propongo"
+     }
+    },
+    "e": "Cada parte cumple un paso de la respuesta.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[falacia]] —Pienso que deberíamos empezar el proyecto antes. —¿Y desde cuándo opinás vos, que siempre llegás tarde? ¿Qué falla tiene la respuesta?",
+    "o": [
+     "Ataque a la persona",
+     "Generalización apresurada",
+     "Falso dilema"
+    ],
+    "r": {
+     "correcta": "Ataque a la persona"
+    },
+    "e": "No discute la propuesta: ataca a quien la hizo.",
+    "n": "error"
+   },
+   {
+    "t": "fill_blank",
+    "p": "Completá con «aunque» o «porque»: «___ el plan parece caro, a la larga ahorra, ___ evita arreglos repetidos».",
+    "r": {
+     "huecos": [
+      [
+       "Aunque",
+       "aunque"
+      ],
+      [
+       "porque"
+      ]
+     ]
+    },
+    "e": "Primero se admite un obstáculo y después se da la causa.",
+    "n": "aplicar"
+   },
+   {
+    "t": "keywords",
+    "p": "Alguien dice: «Hay que sacar los bancos de la plaza porque a veces los ensucian». Escribí una respuesta: reconocé algo, discrepá y proponé.",
+    "o": {
+     "ayuda": "Usá «es cierto que», «sin embargo» y una alternativa."
+    },
+    "r": {
+     "grupos": [
+      [
+       "es cierto",
+       "tenés razón",
+       "tienes razón",
+       "entiendo que"
+      ],
+      [
+       "sin embargo",
+       "pero",
+       "no obstante",
+       "aun así"
+      ],
+      [
+       "propongo",
+       "una alternativa",
+       "se podría",
+       "podríamos",
+       "convendría"
+      ]
+     ],
+     "minimo": 3
+    },
+    "e": "Ejemplo: Es cierto que se ensucian; sin embargo, mucha gente los usa. Se podría sumar un cesto al lado.",
+    "n": "aplicar"
+   }
+  ],
+  "5": [
+   {
+    "t": "tap_text",
+    "p": "Detective: en esta carta hay frases que no deberían publicarse. Tocalas.",
+    "o": {
+     "segmentos": [
+      "El semáforo de la esquina no funciona hace diez días.",
+      "Los responsables son unos inservibles.",
+      "Dos veces vi frenadas muy bruscas.",
+      "Ojalá les pase a ellos.",
+      "Pido que lo reparen esta semana."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1,
+      3
+     ]
+    },
+    "e": "El insulto y el deseo de daño no son razones.",
+    "n": "error"
+   },
+   {
+    "t": "matching",
+    "p": "Uní cada frase de un debate sobre el comedor con lo que hace.",
+    "o": {
+     "izquierda": [
+      "Según la lista de inscriptos, almuerzan 90 chicos",
+      "El comedor es el lugar más aburrido",
+      "Por eso propongo dos turnos",
+      "Es verdad que dos turnos exigen organización"
+     ],
+     "derecha": [
+      "Reconoce una dificultad",
+      "Cierra con una propuesta",
+      "Da una opinión sin razones",
+      "Aporta un dato"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Según la lista de inscriptos, almuerzan 90 chicos": "Aporta un dato",
+      "El comedor es el lugar más aburrido": "Da una opinión sin razones",
+      "Por eso propongo dos turnos": "Cierra con una propuesta",
+      "Es verdad que dos turnos exigen organización": "Reconoce una dificultad"
+     }
+    },
+    "e": "Mirá qué aporta cada frase al diálogo.",
+    "n": "analizar"
+   },
+   {
+    "t": "classify",
+    "p": "[[balanza]] ¿Hay que poner música en los recreos? Ubicá cada argumento.",
+    "o": {
+     "elementos": [
+      "Puede volver más agradable el descanso",
+      "Con volumen alto cuesta escuchar a los demás",
+      "Daría lugar a que cada curso comparta sus gustos",
+      "Quienes quieren leer tendrían menos silencio"
+     ],
+     "categorias": [
+      "A favor",
+      "En contra"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Puede volver más agradable el descanso": "A favor",
+      "Daría lugar a que cada curso comparta sus gustos": "A favor",
+      "Quienes quieren leer tendrían menos silencio": "En contra",
+      "Con volumen alto cuesta escuchar a los demás": "En contra"
+     }
+    },
+    "e": "Pensá qué postura apoya cada razón.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "«Probé una sola vez la merienda del kiosco y no me gustó: todo lo que venden es feo.» ¿Cuál es el problema de este razonamiento?",
+    "o": [
+     "Saca una regla general de un solo caso",
+     "Ataca a la persona que atiende el kiosco",
+     "Presenta únicamente dos opciones posibles"
+    ],
+    "r": {
+     "correcta": "Saca una regla general de un solo caso"
+    },
+    "e": "Un caso no alcanza para hablar de todo.",
+    "n": "error"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "classify",
+    "p": "En un folleto turístico aparecen estas frases. Separalas.",
+    "o": {
+     "elementos": [
+      "Tiene las salas más hermosas de la región",
+      "La entrada para estudiantes es gratuita",
+      "Es una visita inolvidable",
+      "El museo abre de martes a domingo"
      ],
      "categorias": [
       "Hecho",
@@ -820,423 +2242,285 @@
     },
     "r": {
      "categorias": {
-      "El colegio abre a las 8": "Hecho",
-      "El colegio es aburrido": "Opinión",
-      "Hay 40 alumnos": "Hecho",
-      "La clase es genial": "Opinión"
+      "El museo abre de martes a domingo": "Hecho",
+      "La entrada para estudiantes es gratuita": "Hecho",
+      "Es una visita inolvidable": "Opinión",
+      "Tiene las salas más hermosas de la región": "Opinión"
      }
     },
-    "e": "Los hechos se comprueban."
-   },
+    "e": "Lo comprobable es hecho.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
    {
-    "t": "multi_select",
-    "p": "¿Qué marcas delatan una opinión?",
+    "t": "multiple_choice",
+    "p": "«Considero que la obra de teatro fue brillante y que duró una hora.» ¿Qué parte se puede comprobar?",
     "o": [
-     "creo que",
-     "injusto",
-     "hay 40 alumnos",
-     "siempre"
+     "La duración de la obra",
+     "Que la obra fue brillante",
+     "Lo que considera quien habla sobre la actuación"
     ],
     "r": {
-     "correctas": [
-      "creo que",
-      "injusto",
-      "siempre"
-     ]
+     "correcta": "La duración de la obra"
     },
-    "e": "Hay 40 alumnos es un dato."
+    "e": "La duración se mide.",
+    "n": "aplicar"
    }
   ],
-  "2": [
-   {
-    "t": "matching",
-    "p": "Uní cada tipo de argumento con su ejemplo.",
-    "o": {
-     "izquierda": [
-      "Ejemplo",
-      "Dato",
-      "Autoridad",
-      "Causa y efecto"
-     ],
-     "derecha": [
-      "En mi curso",
-      "El 80 % lo usa",
-      "Una docente lo recomienda",
-      "Si lo usamos bien, aprendemos más"
-     ]
-    },
-    "r": {
-     "pares": {
-      "Ejemplo": "En mi curso",
-      "Dato": "El 80 % lo usa",
-      "Autoridad": "Una docente lo recomienda",
-      "Causa y efecto": "Si lo usamos bien, aprendemos más"
-     }
-    },
-    "e": "Cada tipo apoya la tesis de otra forma."
-   },
-   {
-    "t": "fill_blank",
-    "p": "La idea principal que se defiende es la ___ .",
-    "o": [],
-    "r": {
-     "huecos": [
-      [
-       "tesis"
-      ]
-     ]
-    },
-    "e": "La tesis."
-   }
-  ],
-  "3": [
-   {
-    "t": "keywords",
-    "p": "Escribí una carta de lectores de unas 100 palabras sobre un tema que te importe, con título, saludo, tesis, dos argumentos, cierre y firma.",
-    "o": {
-     "ayuda": "Tono respetuoso, tesis clara en la primera frase y dos argumentos distintos."
-    },
-    "r": "Carta de lectores con título, saludo formal (Señor director:), tesis clara, dos argumentos de tipos distintos con un ejemplo, cierre y firma con nombre y localidad; tono respetuoso.",
-    "e": "Se evalúa estructura, argumentos y tono."
-   },
-   {
-    "t": "ordering",
-    "p": "Ordená las partes de la carta.",
-    "o": [
-     "Argumentos",
-     "Título",
-     "Firma",
-     "Tesis",
-     "Saludo",
-     "Cierre"
-    ],
-    "r": {
-     "orden": [
-      "Título",
-      "Saludo",
-      "Tesis",
-      "Argumentos",
-      "Cierre",
-      "Firma"
-     ]
-    },
-    "e": "De arriba hacia abajo."
-   }
-  ],
-  "4": [
+  [
+   1,
    {
     "t": "tap_text",
-    "p": "Tocá el conector que introduce una oposición: «Es cierto que distraen; sin embargo, pueden ayudar».",
+    "p": "Tocá las dos palabras que exageran en este reclamo de un alumno.",
     "o": {
      "segmentos": [
-      "Es",
-      "cierto",
-      "que",
-      "distraen;",
-      "sin",
-      "embargo,",
-      "pueden",
-      "ayudar"
+      "Siempre",
+      "llueve",
+      "cuando",
+      "hay",
+      "gimnasia",
+      "y",
+      "jamás",
+      "usamos",
+      "el",
+      "patio."
      ],
      "modo": "palabras"
     },
     "r": {
      "tocar": [
-      4,
-      5
+      0,
+      6
      ]
     },
-    "e": "Sin embargo opone ideas."
-   },
+    "e": "«Siempre» y «jamás» afirman algo total, difícil de sostener.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "«Si guardamos las pilas usadas en una caja, no terminan mezcladas con la basura.» ¿Qué tipo de apoyo es para la campaña de reciclado?",
+    "o": [
+     "Causa y efecto",
+     "Autoridad",
+     "Dato con cifras"
+    ],
+    "r": {
+     "correcta": "Causa y efecto"
+    },
+    "e": "Explica qué se logra con una acción.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "ordering",
+    "p": "Ordená el párrafo sobre las duchas del club: tesis, argumento, ejemplo y cierre.",
+    "o": [
+     "Por ejemplo, el sábado solo funcionaba una.",
+     "Porque después de entrenar muchos no pueden usarlas.",
+     "El club tendría que arreglar las duchas.",
+     "En conclusión, el arreglo no puede seguir esperando."
+    ],
+    "r": {
+     "orden": [
+      "El club tendría que arreglar las duchas.",
+      "Porque después de entrenar muchos no pueden usarlas.",
+      "Por ejemplo, el sábado solo funcionaba una.",
+      "En conclusión, el arreglo no puede seguir esperando."
+     ]
+    },
+    "e": "La tesis abre y el cierre la retoma.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "Martina escribe: «Mi tesis es que según una encuesta el 60 % del curso camina hasta la escuela». ¿Qué confundió?",
+    "o": [
+     "Presentó un dato como si fuera la idea que defiende",
+     "Usó una cifra, y las cifras no sirven para argumentar",
+     "Puso la tesis sin escribir antes el nombre del encuestado"
+    ],
+    "r": {
+     "correcta": "Presentó un dato como si fuera la idea que defiende"
+    },
+    "e": "El dato apoya una tesis, pero no la reemplaza.",
+    "n": "error"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multi_select",
+    "p": "Un lector quiere responder una nota sobre el arbolado. Elegí las DOS cosas que conviene incluir al comienzo de su carta.",
+    "o": [
+     "Qué opina sobre el tema",
+     "Un insulto al periodista",
+     "A qué nota responde",
+     "La lista de sus pasatiempos"
+    ],
+    "r": {
+     "correctas": [
+      "A qué nota responde",
+      "Qué opina sobre el tema"
+     ]
+    },
+    "e": "Así el público se ubica y conoce la postura.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "«Pido que arreglen todo lo que está mal en la ciudad.» ¿Por qué este cierre de carta es flojo?",
+    "o": [
+     "El pedido es tan amplio que no se puede cumplir",
+     "Una carta de lectores nunca debe pedir nada",
+     "Le faltan signos de exclamación para convencer"
+    ],
+    "r": {
+     "correcta": "El pedido es tan amplio que no se puede cumplir"
+    },
+    "e": "Conviene pedir algo concreto y posible.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
    {
     "t": "keywords",
-    "p": "Respondé a esta opinión: «Hay que prohibir los celulares en la escuela». Reconocé algo, discrepá con una razón y proponé una alternativa.",
+    "p": "Reescribí con tono respetuoso y con datos concretos: «¡La vereda de la escuela es un desastre y a nadie le importa!»",
     "o": {
-     "ayuda": "Usá sin embargo, porque y una propuesta."
+     "ayuda": "Decí qué pasa y dónde, y pedí una solución."
     },
-    "r": "Respuesta que reconoce algo valioso, discrepa con una razón (contraargumento) y propone una alternativa, en tono respetuoso y con conectores.",
-    "e": "Se evalúa respeto, razones y propuesta."
-   }
-  ],
-  "5": [
-   {
-    "t": "multiple_choice",
-    "p": "Relámpago. Lo que se puede comprobar es un…",
-    "o": [
-     "Hecho",
-     "Deseo",
-     "Título"
-    ],
     "r": {
-     "correcta": "Hecho"
-    },
-    "e": "Se verifica.",
-    "tiempo": 20
-   },
-   {
-    "t": "true_false",
-    "p": "Relámpago. La tesis es la idea que se defiende.",
-    "o": [
-     "Verdadero",
-     "Falso"
-    ],
-    "r": {
-     "correcta": "Verdadero"
-    },
-    "e": "Principal.",
-    "tiempo": 20
-   },
-   {
-    "t": "multiple_choice",
-    "p": "Relámpago. «Sin embargo» introduce…",
-    "o": [
-     "Una oposición",
-     "Una suma",
-     "Un saludo"
-    ],
-    "r": {
-     "correcta": "Una oposición"
-    },
-    "e": "Contrasta ideas.",
-    "tiempo": 20
-   },
-   {
-    "t": "true_false",
-    "p": "Relámpago. Al discrepar se ataca a la persona.",
-    "o": [
-     "Verdadero",
-     "Falso"
-    ],
-    "r": {
-     "correcta": "Falso"
-    },
-    "e": "Se critica la idea.",
-    "tiempo": 20
-   }
-  ]
- },
- "examen": [
-  [
-   1,
-   {
-    "t": "multiple_choice",
-    "p": "«El colegio abre a las 8» es…",
-    "o": [
-     "Un hecho",
-     "Una opinión",
-     "Una tesis",
-     "Un deseo"
-    ],
-    "r": {
-     "correcta": "Un hecho"
-    },
-    "e": "Se puede comprobar."
-   }
-  ],
-  [
-   1,
-   {
-    "t": "multi_select",
-    "p": "Marcas de opinión:",
-    "o": [
-     "Creo que",
-     "Adjetivos valorativos",
-     "Fechas exactas",
-     "Siempre y nunca"
-    ],
-    "r": {
-     "correctas": [
-      "Creo que",
-      "Adjetivos valorativos",
-      "Siempre y nunca"
-     ]
-    },
-    "e": "Las fechas exactas son datos."
-   }
-  ],
-  [
-   1,
-   {
-    "t": "true_false",
-    "p": "Una opinión se prueba con una medición.",
-    "o": [
-     "Verdadero",
-     "Falso"
-    ],
-    "r": {
-     "correcta": "Falso"
-    },
-    "e": "Se argumenta."
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "La idea principal que se defiende es…",
-    "o": [
-     "La tesis",
-     "El saludo",
-     "La firma",
-     "El título"
-    ],
-    "r": {
-     "correcta": "La tesis"
-    },
-    "e": "Se apoya con argumentos."
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "Un argumento que usa un número de una encuesta es de…",
-    "o": [
-     "Dato",
-     "Ejemplo",
-     "Autoridad",
-     "Causa"
-    ],
-    "r": {
-     "correcta": "Dato"
-    },
-    "e": "Cifras."
-   }
-  ],
-  [
-   2,
-   {
-    "t": "fill_blank",
-    "p": "Para dar un ejemplo uso el conector «por ___ ».",
-    "o": [],
-    "r": {
-     "huecos": [
+     "grupos": [
       [
-       "ejemplo"
+       "vereda"
+      ],
+      [
+       "rot*",
+       "pozo*",
+       "baldosa*",
+       "desnivel*",
+       "levantada*",
+       "daño*",
+       "mal estado"
+      ],
+      [
+       "pido",
+       "solicito",
+       "arregl*",
+       "repar*",
+       "sería necesario",
+       "conviene"
       ]
-     ]
+     ],
+     "minimo": 3
     },
-    "e": "Por ejemplo."
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "Una carta de lectores se envía a…",
-    "o": [
-     "Un diario o revista",
-     "Un amigo",
-     "Un banco",
-     "Un médico"
-    ],
-    "r": {
-     "correcta": "Un diario o revista"
-    },
-    "e": "Para opinar públicamente."
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multi_select",
-    "p": "Partes de una carta de lectores:",
-    "o": [
-     "Título",
-     "Tesis",
-     "Argumentos",
-     "Receta"
-    ],
-    "r": {
-     "correctas": [
-      "Título",
-      "Tesis",
-      "Argumentos"
-     ]
-    },
-    "e": "La receta no es parte."
-   }
-  ],
-  [
-   3,
-   {
-    "t": "true_false",
-    "p": "Una carta de lectores usa un tono respetuoso.",
-    "o": [
-     "Verdadero",
-     "Falso"
-    ],
-    "r": {
-     "correcta": "Verdadero"
-    },
-    "e": "Sin insultos."
+    "e": "Ejemplo: La vereda frente a la escuela tiene baldosas rotas. Pido que la reparen.",
+    "n": "aplicar"
    }
   ],
   [
    4,
    {
     "t": "multiple_choice",
-    "p": "Un contraargumento es…",
+    "p": "Sofi dice: «O usamos solo pantallas en clase o seguimos en el siglo pasado». ¿Cómo conviene contraargumentar?",
     "o": [
-     "Una razón que se opone a otra",
-     "Un saludo",
-     "Una firma",
-     "Un hecho"
+     "Mostrar que hay otras opciones, como combinar pantallas y libros",
+     "Responder que ella no entiende nada de tecnología",
+     "Repetir más fuerte que las pantallas no gustan"
     ],
     "r": {
-     "correcta": "Una razón que se opone a otra"
+     "correcta": "Mostrar que hay otras opciones, como combinar pantallas y libros"
     },
-    "e": "Muestra una falla."
+    "e": "La razón presenta solo dos salidas cuando hay más.",
+    "n": "analizar"
    }
   ],
   [
    4,
    {
-    "t": "multiple_choice",
-    "p": "Al discrepar se critica…",
+    "t": "ordering",
+    "p": "Ordená la respuesta a «Habría que suspender las salidas educativas».",
     "o": [
-     "La idea",
-     "A la persona",
-     "Su ropa",
-     "Nada"
+     "Porque ver las cosas de cerca ayuda a comprenderlas.",
+     "Una alternativa es hacer una por trimestre.",
+     "Sin embargo, suspenderlas me parece un error.",
+     "Es verdad que organizarlas lleva trabajo."
     ],
     "r": {
-     "correcta": "La idea"
+     "orden": [
+      "Es verdad que organizarlas lleva trabajo.",
+      "Sin embargo, suspenderlas me parece un error.",
+      "Porque ver las cosas de cerca ayuda a comprenderlas.",
+      "Una alternativa es hacer una por trimestre."
+     ]
     },
-    "e": "Con respeto."
+    "e": "Reconocer, discrepar, argumentar y proponer.",
+    "n": "aplicar"
    }
   ],
   [
    4,
    {
     "t": "fill_blank",
-    "p": "«Sin embargo» es un conector de ___ .",
-    "o": [],
+    "p": "Completá con «sin embargo» o «por eso»: «Entiendo que el taller es largo; ___, enseña mucho. ___ propongo dividirlo en dos encuentros».",
     "r": {
      "huecos": [
       [
-       "oposicion",
-       "oposición"
+       "sin embargo",
+       "Sin embargo"
+      ],
+      [
+       "Por eso",
+       "por eso"
       ]
      ]
     },
-    "e": "Contrasta."
+    "e": "Primero se marca oposición y después se presenta la propuesta.",
+    "n": "aplicar"
    }
   ],
   [
    4,
    {
-    "t": "true_false",
-    "p": "Conviene reconocer algo valioso de la otra opinión.",
-    "o": [
-     "Verdadero",
-     "Falso"
-    ],
-    "r": {
-     "correcta": "Verdadero"
+    "t": "classify",
+    "p": "Respuestas a «El taller de radio no sirve». ¿Discuten la idea o atacan a la persona?",
+    "o": {
+     "elementos": [
+      "¿Probaste mirar lo que produjeron los grupos?",
+      "Lo decís porque nunca te sale nada",
+      "En el taller practiqué cómo hablar con claridad",
+      "Con tu voz, mejor no opines de radio"
+     ],
+     "categorias": [
+      "Discute la idea",
+      "Ataca a la persona"
+     ]
     },
-    "e": "Da respeto y fuerza."
+    "r": {
+     "categorias": {
+      "En el taller practiqué cómo hablar con claridad": "Discute la idea",
+      "¿Probaste mirar lo que produjeron los grupos?": "Discute la idea",
+      "Lo decís porque nunca te sale nada": "Ataca a la persona",
+      "Con tu voz, mejor no opines de radio": "Ataca a la persona"
+     }
+    },
+    "e": "Mirá si habla del tema o de quien opina.",
+    "n": "analizar"
    }
   ]
- ]
+ ],
+ "actualizar_preguntas": true
 }

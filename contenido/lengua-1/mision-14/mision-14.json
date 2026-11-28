@@ -204,7 +204,274 @@
     "aplicar",
     "error",
     "analizar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Del tema enorme al tema posible",
+      "ejemplo": {
+       "motor": "transformar",
+       "p": {
+        "rotulo": "Tema",
+        "items": [
+         {
+          "nombre": "Los animales",
+          "antes": "Voy a hablar de los animales.",
+          "pasos": [
+           {
+            "v": "Voy a hablar de {{los animales de la Patagonia}}.",
+            "txt": "Se elige una zona: ya no entra cualquier animal."
+           },
+           {
+            "v": "Voy a hablar de {{las aves marinas}} de la Patagonia.",
+            "txt": "Después se elige un grupo."
+           },
+           {
+            "v": "Voy a explicar {{cómo cría a sus pichones el pingüino de Magallanes}}.",
+            "txt": "Ahora hay una pregunta concreta que se puede responder en pocos minutos."
+           }
+          ],
+          "cierre": "Un tema acotado permite explicar bien en lugar de nombrar de todo."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí el tema que mejor se puede exponer en cinco minutos.",
+        "items": [
+         {
+          "cons": "Área: el deporte.",
+          "ops": [
+           "Cómo se cuentan los puntos en el vóley",
+           "Todos los deportes del mundo",
+           "El deporte"
+          ],
+          "ayuda": "Tiene que entrar completo en el tiempo."
+         },
+         {
+          "cons": "Área: el agua.",
+          "ops": [
+           "Cómo se potabiliza el agua en mi ciudad",
+           "El agua en el planeta",
+           "Los ríos, mares, lagos y lluvias"
+          ],
+          "ayuda": "Elegí el recorte más preciso."
+         },
+         {
+          "cons": "Área: la música.",
+          "ops": [
+           "Cómo suena y cómo se toca un bombo legüero",
+           "La historia de toda la música",
+           "Los instrumentos"
+          ],
+          "ayuda": "Un solo objeto se explica mejor."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Recorte del tema",
+        "texto": "Recortar un tema es elegir una parte precisa que se pueda explicar bien con el tiempo y la información disponibles."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Antes de buscar información conviene escribir la pregunta que la exposición va a responder. Esa pregunta sirve de filtro: lo que ayuda a contestarla se queda y lo demás se deja afuera."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Se achica por lugar, grupo o aspecto.",
+         "La pregunta guía ayuda a seleccionar."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Un recorrido con principio y final",
+      "ejemplo": {
+       "motor": "formato",
+       "p": {
+        "items": [
+         {
+          "tipo": "una exposición oral breve",
+          "partes": [
+           [
+            "Apertura",
+            "«¿Sabían que el pingüino papá también cuida el huevo?»",
+            "",
+            "Una <b>pregunta</b> o un caso curioso atrae la atención."
+           ],
+           [
+            "Presentación",
+            "«Soy Teo y voy a explicar cómo crían a sus pichones.»",
+            "",
+            "Se anuncia <b>quién habla y de qué</b>."
+           ],
+           [
+            "Desarrollo",
+            "1) El nido. 2) El cuidado del huevo. 3) La alimentación del pichón.",
+            "",
+            "Pocas ideas, en un <b>orden</b> que se puede seguir."
+           ],
+           [
+            "Cierre",
+            "«En resumen, criar es un trabajo de dos. ¿Alguna pregunta?»",
+            "",
+            "Se <b>retoma lo principal</b> y se abre a preguntas."
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená los momentos de esta exposición.",
+        "items": [
+         {
+          "lista": [
+           "«¿Alguna vez miraron de cerca un panal?»",
+           "«Hoy voy a contar cómo se organizan las abejas.»",
+           "«Primero, la reina; después, las obreras; por último, los zánganos.»",
+           "«Para terminar: cada grupo cumple una tarea. ¿Preguntas?»"
+          ]
+         },
+         {
+          "lista": [
+           "«Levante la mano quien haya visto un eclipse.»",
+           "«Les voy a explicar por qué ocurre un eclipse de Luna.»",
+           "«La Tierra queda entre el Sol y la Luna y le hace sombra.»",
+           "«En síntesis: lo que vemos es la sombra de nuestro planeta.»"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Estructura de la exposición",
+        "texto": "Una exposición oral se organiza con una apertura que presenta el tema, un desarrollo ordenado y un cierre que lo retoma."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "El público no puede volver atrás como al leer una página. Por eso ayudan las señales que anuncian el recorrido, como decir cuántas partes habrá y avisar cuando se pasa a la siguiente."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Apertura: atraer y anunciar el tema.",
+         "Desarrollo: pocas ideas en orden.",
+         "Cierre: resumir y abrir preguntas."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "El ensayo antes del día",
+      "ejemplo": {
+       "motor": "revision",
+       "p": {
+        "items": [
+         {
+          "nombre": "El ensayo de Mia",
+          "borrador": "Ensayo grabado: dura 9 minutos (tenía 5) · lee las diapositivas, que tienen párrafos enteros · habla con volumen claro · mira casi siempre la pantalla.",
+          "criterios": [
+           [
+            "Respeta el tiempo",
+            false,
+            "se pasa cuatro minutos"
+           ],
+           [
+            "Las diapositivas tienen pocas palabras",
+            false,
+            "hay párrafos enteros"
+           ],
+           [
+            "Se la escucha bien",
+            true,
+            "el volumen es claro"
+           ],
+           [
+            "Se dirige al público",
+            false,
+            "mira la pantalla y lee"
+           ]
+          ],
+          "final": "Nuevo ensayo: 5 minutos · diapositivas con una imagen y tres palabras · fichas en la mano para recordar el orden · se dirige a quienes escuchan."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_x",
+       "p": {
+        "consigna": "Elegí la solución para cada problema que apareció en el ensayo.",
+        "items": [
+         {
+          "texto": "La exposición se pasó de tiempo: conviene [[recortar ideas/hablar mucho más rápido/sacar el cierre]].",
+          "ayuda": "Se tiene que seguir entendiendo."
+         },
+         {
+          "texto": "La idea principal pasó inadvertida: puedo [[hacer una pausa antes de decirla/decirla en voz muy baja/esconderla en una lista larga]].",
+          "ayuda": "La voz sirve para destacar."
+         },
+         {
+          "texto": "Me olvido del orden: me sirve [[una ficha con palabras clave/escribir todo en la diapositiva/improvisar sin ninguna guía]].",
+          "ayuda": "El apoyo recuerda, no se lee."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Ensayo",
+        "texto": "Ensayar es practicar la exposición completa, en voz alta y con reloj, para detectar y corregir problemas antes del día."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Grabarse o practicar frente a alguien permite notar lo que desde adentro no se ve. Las diapositivas y las fichas son apoyos: recuerdan el orden y muestran imágenes, pero no se leen de corrido."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Se controla el tiempo con reloj.",
+         "La voz cambia para destacar lo importante.",
+         "Cada persona se dirige al público de la forma que le resulte cómoda."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Recorte",
+      "definicion": "Es elegir una parte precisa del tema que se pueda explicar bien.",
+      "ejemplo": "cómo se potabiliza el agua local"
+     },
+     {
+      "concepto": "Apertura",
+      "definicion": "Es el comienzo que atrae la atención y anuncia de qué se va a hablar.",
+      "ejemplo": "una pregunta curiosa al público"
+     },
+     {
+      "concepto": "Apoyo",
+      "definicion": "Es un material que acompaña la explicación sin reemplazar a quien habla.",
+      "ejemplo": "una imagen con tres palabras"
+     },
+     {
+      "concepto": "Ensayo",
+      "definicion": "Es practicar la exposición completa con reloj para corregirla a tiempo.",
+      "ejemplo": "grabarse y volver a mirar"
+     }
+    ]
+   }
   },
   "2": {
    "objetivo": "Vas a escuchar con atención y tomar notas útiles con palabras clave, abreviaturas y esquemas.",
@@ -412,7 +679,219 @@
     "error",
     "aplicar",
     "analizar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Escuchar para entender",
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "Respuesta",
+        "items": [
+         {
+          "nombre": "El proyecto",
+          "texto": "Vale cuenta: «Mi maqueta se rompió». {{«A mí una vez se me rompió todo, escuchá.»|Cambia de protagonista: <b>no escucha</b> lo de Vale.}} {{«O sea que lo que armaste se dañó antes de entregarlo.»|<b>Parafrasea</b>: comprueba que entendió.}} {{«¿Qué parte se rompió?»|<b>Pregunta</b> para comprender mejor.}}",
+          "inicio": "Comparamos tres respuestas posibles.",
+          "cierre": "Parafrasear y preguntar muestran que se está siguiendo el relato."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "escucha_activa_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Escucha activa",
+        "texto": "La escucha activa consiste en prestar atención para comprender, y en comprobar con respeto que se entendió lo que otra persona dijo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Cada persona atiende de maneras diferentes: algunas miran a quien habla y otras se concentran mejor mirando sus notas. Lo que importa es no interrumpir y responder a lo que realmente se dijo."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Esperar el turno antes de responder.",
+         "Decir con otras palabras lo entendido.",
+         "Preguntar lo que quedó poco claro."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Quedarse con las palabras clave",
+      "ejemplo": {
+       "motor": "capas",
+       "p": {
+        "items": [
+         {
+          "nombre": "La charla del museo",
+          "texto": "{{Bueno, como les venía diciendo,|relleno|El <b>relleno</b> no aporta información.}} {{el fuerte se construyó en 1779|idea clave|Una <b>idea clave</b>: qué pasó y cuándo.}} {{y la verdad es que a mí siempre me emociona contarlo,|comentario|Un <b>comentario</b> personal de quien habla.}} {{para proteger a los pobladores.|idea clave|Otra idea clave: para qué.}}",
+          "borrado": "idea clave",
+          "cierre": "Nota: «Fuerte, 1779: proteger pobladores»."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "marcar_x",
+       "p": {
+        "consigna": "Tocá solo lo que conviene anotar.",
+        "items": [
+         {
+          "cons": "Escuchás una explicación sobre las ballenas.",
+          "texto": "[[A ver, chicos,|0]] [[la ballena franca llega a la Península Valdés|1]] [[como les decía recién,|0]] [[para tener a sus crías.|1]]"
+         },
+         {
+          "cons": "Escuchás un aviso de la preceptora.",
+          "texto": "[[Les cuento una cosita:|0]] [[la reunión pasa al jueves|1]] [[y ojalá estén contentos,|0]] [[en el aula 4.|1]]"
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Palabras clave",
+        "texto": "Las palabras clave son las que guardan lo esencial de lo escuchado y permiten reconstruir después la explicación completa."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Quien intenta escribir todo se queda atrás y deja de escuchar. Conviene esperar a que termine la idea y anotar nombres, cifras, causas y relaciones, sin las repeticiones ni los comentarios de paso."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Anotar: nombres, cifras, causas y avisos.",
+         "Dejar afuera: rellenos y repeticiones."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Notas que se entienden después",
+      "ejemplo": {
+       "motor": "transformar",
+       "p": {
+        "rotulo": "Apunte",
+        "items": [
+         {
+          "nombre": "El suelo",
+          "antes": "Cuando se cortan muchos árboles, el suelo queda sin protección y entonces la lluvia se lleva la tierra fértil.",
+          "pasos": [
+           {
+            "v": "{{muchos árboles cortados, suelo sin protección, lluvia se lleva tierra fértil}}",
+            "txt": "Quedan las palabras que llevan la información."
+           },
+           {
+            "v": "tala {{→}} suelo sin protección {{→}} lluvia arrastra tierra fértil",
+            "txt": "Las flechas muestran qué provoca qué."
+           },
+           {
+            "v": "{{EROSIÓN:}} tala → suelo sin protección → lluvia arrastra tierra fértil",
+            "txt": "Un título permite encontrar la nota más tarde."
+           }
+          ],
+          "cierre": "Después de la charla se releen y se completa lo que quedó a medias."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada marca de los apuntes con su significado.",
+        "items": [
+         {
+          "pares": [
+           [
+            "→",
+            "provoca o lleva a"
+           ],
+           [
+            "≠",
+            "es distinto de"
+           ],
+           [
+            "+",
+            "además se suma"
+           ],
+           [
+            "?",
+            "duda para preguntar"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "=",
+            "significa lo mismo"
+           ],
+           [
+            "p. ej.",
+            "viene un caso"
+           ],
+           [
+            "↑",
+            "aumenta"
+           ],
+           [
+            "!",
+            "muy importante"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Apuntes con símbolos",
+        "texto": "Los símbolos y las abreviaturas ahorran tiempo al anotar, siempre que quien escribe pueda interpretarlos después sin dudas."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Conviene usar pocas marcas y siempre con el mismo significado. El repaso se hace pronto, cuando todavía se recuerda lo escuchado: se completan huecos, se subraya lo principal y se anotan las dudas."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Usar un sistema corto y constante.",
+         "Repasar pronto y resumir en dos líneas."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Paráfrasis",
+      "definicion": "Es decir con palabras propias lo escuchado para comprobar que se entendió.",
+      "ejemplo": "O sea que se dañó tu maqueta"
+     },
+     {
+      "concepto": "Pregunta abierta",
+      "definicion": "Es la que invita a explicar más y no se responde con sí o no.",
+      "ejemplo": "Qué pasó antes de eso"
+     },
+     {
+      "concepto": "Palabra clave",
+      "definicion": "Es una palabra que guarda lo esencial y ayuda a reconstruir la explicación.",
+      "ejemplo": "fuerte, pobladores, protección"
+     },
+     {
+      "concepto": "Repaso de notas",
+      "definicion": "Es releer pronto los apuntes para completarlos y marcar las dudas pendientes.",
+      "ejemplo": "subrayar y resumir en dos líneas"
+     }
+    ]
+   }
   },
   "3": {
    "objetivo": "Vas a participar en un debate con turnos, argumentos y respeto.",
@@ -618,7 +1097,164 @@
     "error",
     "analizar",
     "analizar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Qué es debatir y quién hace qué",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Un debate de curso",
+          "raiz": "Debate: ¿conviene tener huerta en la escuela?",
+          "ramas": [
+           [
+            "Moderación",
+            [
+             "abre, da la palabra y cuida el tiempo"
+            ],
+            "Quien <b>modera</b> no toma partido."
+           ],
+           [
+            "Equipo a favor",
+            [
+             "defiende que conviene"
+            ],
+            "Presenta razones para el <b>sí</b>."
+           ],
+           [
+            "Equipo en contra",
+            [
+             "sostiene que no conviene"
+            ],
+            "Presenta razones para el <b>no</b>."
+           ],
+           [
+            "Público",
+            [
+             "escucha y pregunta al final"
+            ],
+            "También <b>participa</b>, en su momento."
+           ]
+          ],
+          "cierre": "Cada rol tiene una tarea y todos respetan las mismas reglas."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "moderar_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Debate",
+        "texto": "Un debate es un intercambio organizado en el que se defienden posturas distintas sobre un tema, con razones, turnos y reglas."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "A veces a cada persona le toca defender una postura que no es la suya. Eso obliga a buscar razones del otro lado y a entender por qué alguien puede pensar distinto."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Las reglas se acuerdan antes de empezar.",
+         "Quien modera es imparcial."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Pesar los argumentos y respetar turnos",
+      "ejemplo": {
+       "motor": "balanza_argumentos",
+       "p": {
+        "debate": "celulares"
+       }
+      },
+      "ejercicio": {
+       "motor": "balanza_argumentos_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Peso de un argumento",
+        "texto": "El peso de un argumento depende de lo bien fundamentado que esté y de cuánto se relacione con la pregunta que se discute."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "No gana quien suma más frases ni quien habla más fuerte. Mientras habla la otra parte, conviene anotar sus razones para responderlas cuando llegue el propio turno, sin interrumpir."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Una razón fundamentada pesa más que muchas flojas.",
+         "El turno se pide y se respeta.",
+         "Anotar ayuda a no interrumpir."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Refutar sin atacar",
+      "ejemplo": {
+       "motor": "falacias",
+       "p": {
+        "f": 1
+       }
+      },
+      "ejercicio": {
+       "motor": "refutacion_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Refutación",
+        "texto": "Refutar es responder a un argumento ajeno mostrando con respeto por qué no alcanza para sostener lo que afirma."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Primero se resume con honestidad lo que dijo la otra parte. Después se presenta la afirmación propia, se la apoya con una prueba y se explica cómo esa prueba responde al argumento. Deformar esa idea o burlarse de ella son trampas que no la refutan."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Retomar la idea tal como fue dicha.",
+         "Afirmar, probar y explicar.",
+         "Discutir ideas y cuidar a las personas."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Moderación",
+      "definicion": "Es la tarea de ordenar el debate sin tomar partido por ningún equipo.",
+      "ejemplo": "avisar que quedan treinta segundos"
+     },
+     {
+      "concepto": "Postura",
+      "definicion": "Es la respuesta que cada equipo defiende frente a la pregunta del debate.",
+      "ejemplo": "sí conviene tener huerta"
+     },
+     {
+      "concepto": "Refutación",
+      "definicion": "Es mostrar con razones por qué un argumento de la otra parte no alcanza.",
+      "ejemplo": "ese caso no prueba lo general"
+     },
+     {
+      "concepto": "Turno",
+      "definicion": "Es el momento acordado en que una persona puede hablar sin ser interrumpida.",
+      "ejemplo": "dos minutos por equipo"
+     }
+    ]
+   }
   },
   "4": {
    "objetivo": "Vas a evaluar un debate con una grilla de criterios y dar una devolución respetuosa.",
@@ -823,211 +1459,689 @@
     "error",
     "analizar",
     "aplicar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Criterios que se pueden observar",
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "Criterio",
+        "items": [
+         {
+          "nombre": "Para evaluar un debate",
+          "texto": "{{«Estuvo lindo.»|<b>No sirve</b> como criterio: no dice qué mirar.}} {{«Cada postura se apoyó con al menos dos razones.»|<b>Observable</b>: las razones se pueden contar.}} {{«Me cayó bien el equipo.»|Habla de las <b>personas</b>, no del trabajo.}} {{«Respondió a lo que dijo la otra parte.»|<b>Observable</b>: se puede señalar el momento.}}",
+          "cierre": "Un buen criterio permite que dos personas miren lo mismo."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿Sirve como criterio para la grilla?",
+        "cajas": [
+         "Se puede observar",
+         "No sirve así"
+        ],
+        "cuantos": 6,
+        "items": [
+         [
+          "Cumplió el tiempo asignado",
+          0
+         ],
+         [
+          "Esperó su turno para hablar",
+          0
+         ],
+         [
+          "Explicó cuál era su postura",
+          0
+         ],
+         [
+          "Respondió un argumento de la otra parte",
+          0
+         ],
+         [
+          "Tiene buena onda",
+          1
+         ],
+         [
+          "Me gustó más que el otro",
+          1
+         ],
+         [
+          "Es inteligente",
+          1
+         ],
+         [
+          "Estuvo más o menos",
+          1
+         ]
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Criterio de evaluación",
+        "texto": "Un criterio de evaluación es un aspecto concreto del trabajo que se puede observar y que se conoce antes de empezar."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Los criterios se acuerdan de antemano para que quienes debaten sepan qué se va a mirar. Hablan de lo que se hizo, como el respeto de los turnos o el uso de razones, y no del carácter de nadie."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Se refieren a acciones que se pueden señalar.",
+         "Se comparten antes del debate."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Usar la grilla",
+      "ejemplo": {
+       "motor": "revision",
+       "p": {
+        "items": [
+         {
+          "nombre": "Equipo verde",
+          "borrador": "Registro del debate: dijo su postura al empezar · dio una sola razón, sin ejemplos · interrumpió tres veces · respondió a un argumento del otro equipo · terminó a tiempo.",
+          "criterios": [
+           [
+            "Claridad de la postura",
+            true,
+            "la dijo al comienzo"
+           ],
+           [
+            "Al menos dos razones",
+            false,
+            "dio una sola"
+           ],
+           [
+            "Respeto de los turnos",
+            false,
+            "interrumpió tres veces"
+           ],
+           [
+            "Respuesta a la otra parte",
+            true,
+            "retomó un argumento"
+           ],
+           [
+            "Tiempo",
+            true,
+            "terminó a horario"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Usá la grilla: elegí la anotación que corresponde.",
+        "items": [
+         {
+          "cons": "Ana dijo su postura recién en el último minuto. Criterio: «anuncia la postura al comenzar».",
+          "ops": [
+           "En proceso, porque la dijo al final",
+           "Logrado, porque en algún momento la dijo",
+           "Sin marcar, porque habló con seguridad"
+          ],
+          "ayuda": "Se mira exactamente lo que pide el criterio."
+         },
+         {
+          "cons": "Leo es muy simpático, pero interrumpió varias veces. Criterio: «respeta los turnos».",
+          "ops": [
+           "En proceso, porque interrumpió",
+           "Logrado, porque cae bien",
+           "Logrado, porque sus ideas eran buenas"
+          ],
+          "ayuda": "La simpatía no es parte del criterio."
+         },
+         {
+          "cons": "Nico habló bajo, pero dio dos razones con ejemplos. Criterio: «apoya con dos razones».",
+          "ops": [
+           "Logrado, porque dio las dos razones",
+           "En proceso, porque habló bajo",
+           "En proceso, porque fue breve"
+          ],
+          "ayuda": "El volumen se evalúa en otro criterio, si lo hay."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Grilla de evaluación",
+        "texto": "Una grilla es una tabla que reúne los criterios acordados y permite registrar en cada uno cuánto se logró."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Mientras se escucha, se anota lo que pasó en el casillero que corresponde. Cada criterio se mira por separado: un buen desempeño en uno no compensa ni borra lo que falta en otro."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Un casillero por cada criterio.",
+         "Se registra lo observado, no la simpatía."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Devolver y evaluarse",
+      "ejemplo": {
+       "motor": "oracion",
+       "p": {
+        "items": [
+         {
+          "nombre": "Para Dani",
+          "partes": [
+           [
+            "Explicaste tu postura desde el comienzo.",
+            "Acierto",
+            "Un <b>acierto</b> concreto."
+           ],
+           [
+            "Además, esperaste cada turno aun cuando no estabas de acuerdo.",
+            "Acierto",
+            "Otro acierto que se pudo observar."
+           ],
+           [
+            "La próxima, podrías sumar un ejemplo a tu segunda razón.",
+            "Mejora",
+            "Una <b>sola mejora</b>, posible y precisa."
+           ]
+          ],
+          "cierre": "Dos aciertos y una mejora orientan sin desanimar."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "armar_x",
+       "p": {
+        "consigna": "Armá una devolución útil: dos aciertos y una mejora. Sobra una ficha.",
+        "items": [
+         {
+          "cons": "Devolución para Sam, después del debate.",
+          "piezas": [
+           "Tus dos razones se entendieron bien.",
+           "También escuchaste sin interrumpir.",
+           "Podrías mirar el reloj para llegar a cerrar tu idea."
+          ],
+          "extra": [
+           "Igual, hablás de una manera rara."
+          ]
+         },
+         {
+          "cons": "Devolución para Cata, después del debate.",
+          "piezas": [
+           "Respondiste justo al argumento del otro equipo.",
+           "Además, usaste un ejemplo cercano.",
+           "La próxima, probá decir tu postura al comenzar."
+          ],
+          "extra": [
+           "Estuvo todo mal, empezá de nuevo."
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Devolución",
+        "texto": "Una devolución es un comentario respetuoso que señala aciertos concretos y propone una mejora posible sobre lo que se observó."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La autoevaluación usa los mismos criterios sobre el propio trabajo. Sirve para elegir un objetivo claro para la próxima vez, como llevar anotada una segunda razón o controlar mejor el tiempo."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Dos aciertos con ejemplos.",
+         "Una mejora que se pueda practicar.",
+         "Un objetivo propio para la próxima."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Criterio observable",
+      "definicion": "Es un aspecto que se puede señalar en lo que la persona hizo.",
+      "ejemplo": "esperó su turno para hablar"
+     },
+     {
+      "concepto": "Grilla",
+      "definicion": "Es una tabla donde se registra cuánto se logró cada criterio acordado.",
+      "ejemplo": "logrado o en proceso"
+     },
+     {
+      "concepto": "Devolución",
+      "definicion": "Es un comentario que marca aciertos concretos y una mejora que se puede practicar.",
+      "ejemplo": "sumar un ejemplo la próxima"
+     },
+     {
+      "concepto": "Autoevaluación",
+      "definicion": "Es revisar el propio trabajo con los mismos criterios para fijar un objetivo.",
+      "ejemplo": "esta vez voy a cuidar el tiempo"
+     }
+    ]
+   }
   }
  },
  "act": {
   "1": [
    {
     "t": "ordering",
-    "p": "Ordená las partes de una exposición.",
+    "p": "Ordená estos temas del más amplio al más acotado.",
     "o": [
-     "Cierre",
-     "Inicio",
-     "Desarrollo"
+     "Qué frutas se venden en el kiosco y cuánto cuestan",
+     "Las meriendas del kiosco de la escuela",
+     "La alimentación",
+     "Los alimentos que consumimos en la escuela"
     ],
     "r": {
      "orden": [
-      "Inicio",
-      "Desarrollo",
-      "Cierre"
+      "La alimentación",
+      "Los alimentos que consumimos en la escuela",
+      "Las meriendas del kiosco de la escuela",
+      "Qué frutas se venden en el kiosco y cuánto cuestan"
      ]
     },
-    "e": "De la presentación al cierre."
+    "e": "Cada paso agrega un límite al tema.",
+    "n": "aplicar"
    },
    {
     "t": "multi_select",
-    "p": "¿Qué conviene hacer al exponer?",
+    "p": "Bruno expone sobre los murciélagos. Elegí las DOS frases que sirven para su cierre.",
     "o": [
-     "Mirar al público",
-     "Ensayar con reloj",
-     "Leer todo de un papel",
-     "Usar pocas palabras en los carteles"
+     "«¿Quieren preguntar algo?»",
+     "«Pasemos ahora a la segunda parte.»",
+     "«Hoy voy a hablarles de los murciélagos.»",
+     "«En resumen, ayudan a controlar insectos.»"
     ],
     "r": {
      "correctas": [
-      "Mirar al público",
-      "Ensayar con reloj",
-      "Usar pocas palabras en los carteles"
+      "«En resumen, ayudan a controlar insectos.»",
+      "«¿Quieren preguntar algo?»"
      ]
     },
-    "e": "No se lee todo."
+    "e": "El cierre resume y abre preguntas.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "Lara copió en cada diapositiva todo lo que va a decir, así no se olvida de nada. ¿Qué cambio le conviene hacer?",
+    "o": [
+     "Dejar pocas palabras en pantalla y usar fichas como ayuda",
+     "Achicar la letra para que entre todavía más texto",
+     "Leer más rápido lo que dice cada diapositiva"
+    ],
+    "r": {
+     "correcta": "Dejar pocas palabras en pantalla y usar fichas como ayuda"
+    },
+    "e": "La pantalla apoya; no reemplaza a quien habla.",
+    "n": "error"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "En el ensayo, Gael nota que todo suena igual y sus compañeros no distinguen cuál es la idea principal. ¿Qué puede probar?",
+    "o": [
+     "Hacer una pausa y bajar la velocidad al decirla",
+     "Decir toda la exposición lo más rápido posible",
+     "Sacar la idea principal para ahorrar tiempo"
+    ],
+    "r": {
+     "correcta": "Hacer una pausa y bajar la velocidad al decirla"
+    },
+    "e": "La pausa y el ritmo destacan lo importante.",
+    "n": "analizar"
    }
   ],
   "2": [
    {
     "t": "classify",
-    "p": "¿Qué se anota?",
+    "p": "Mientras Ema cuenta un problema, sus compañeros reaccionan. Clasificá cada reacción.",
     "o": {
      "elementos": [
-      "Fechas",
-      "Palabras clave",
-      "Chistes del docente",
-      "Números importantes"
+      "«Entonces te preocupa no llegar a tiempo, ¿es así?»",
+      "Contar un problema propio mientras ella habla",
+      "Esperar a que termine antes de opinar",
+      "Decirle que no es para tanto y cambiar de tema"
      ],
      "categorias": [
-      "Se anota",
-      "No hace falta"
+      "Es escucha activa",
+      "No es escucha activa"
      ]
     },
     "r": {
      "categorias": {
-      "Fechas": "Se anota",
-      "Palabras clave": "Se anota",
-      "Chistes del docente": "No hace falta",
-      "Números importantes": "Se anota"
+      "«Entonces te preocupa no llegar a tiempo, ¿es así?»": "Es escucha activa",
+      "Esperar a que termine antes de opinar": "Es escucha activa",
+      "Contar un problema propio mientras ella habla": "No es escucha activa",
+      "Decirle que no es para tanto y cambiar de tema": "No es escucha activa"
      }
     },
-    "e": "Se anota lo esencial."
+    "e": "Mirá si la reacción busca comprender.",
+    "n": "aplicar"
    },
    {
-    "t": "fill_blank",
-    "p": "Escuchar con atención y sin interrumpir es la escucha ___ .",
-    "o": [],
+    "t": "short_answer",
+    "p": "En una charla dicen: «Las abejas llevan polen de flor en flor y gracias a eso muchas plantas dan frutos». Completá la nota escribiendo la palabra que falta: «abejas llevan polen → plantas dan ___».",
     "r": {
-     "huecos": [
-      [
-       "activa"
-      ]
+     "acepta": [
+      "frutos",
+      "fruto"
      ]
     },
-    "e": "Activa."
+    "e": "La nota guarda la consecuencia.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "Tobi anotó durante una charla: «x → y !». A la noche no entiende nada. ¿Qué falló en su forma de tomar notas?",
+    "o": [
+     "Usó marcas sin palabras que indiquen de qué hablaba",
+     "Usó una flecha, y las flechas no sirven para anotar",
+     "No copió cada oración completa tal como la escuchó"
+    ],
+    "r": {
+     "correcta": "Usó marcas sin palabras que indiquen de qué hablaba"
+    },
+    "e": "Los símbolos acompañan a las palabras clave, no las reemplazan.",
+    "n": "error"
+   },
+   {
+    "t": "ordering",
+    "p": "Terminó la charla sobre reciclado. Ordená lo que conviene hacer con los apuntes.",
+    "o": [
+     "Subrayar las ideas principales",
+     "Releerlos pronto y completar lo que quedó a medias",
+     "Escribir un resumen breve con lo subrayado",
+     "Anotar al final las dudas para preguntarlas"
+    ],
+    "r": {
+     "orden": [
+      "Releerlos pronto y completar lo que quedó a medias",
+      "Subrayar las ideas principales",
+      "Escribir un resumen breve con lo subrayado",
+      "Anotar al final las dudas para preguntarlas"
+     ]
+    },
+    "e": "Primero se completa, después se selecciona y se resume.",
+    "n": "aplicar"
    }
   ],
   "3": [
    {
     "t": "matching",
-    "p": "Uní cada rol con su función.",
+    "p": "En el debate sobre las mochilas con rueditas, uní cada intervención con quien la dice.",
     "o": {
      "izquierda": [
-      "Moderador",
-      "Equipo a favor",
-      "Equipo en contra",
-      "Público"
+      "«Les quedan veinte segundos.»",
+      "«Convienen porque alivian la espalda.»",
+      "«No convienen porque en las escaleras molestan.»",
+      "«Una pregunta: ¿qué pasa si la escuela no tiene rampa?»"
      ],
      "derecha": [
-      "Da la palabra",
-      "Defiende la tesis",
-      "Cuestiona con razones",
-      "Escucha y pregunta"
+      "Público",
+      "Equipo en contra",
+      "Equipo a favor",
+      "Moderación"
      ]
     },
     "r": {
      "pares": {
-      "Moderador": "Da la palabra",
-      "Equipo a favor": "Defiende la tesis",
-      "Equipo en contra": "Cuestiona con razones",
-      "Público": "Escucha y pregunta"
+      "«Les quedan veinte segundos.»": "Moderación",
+      "«Convienen porque alivian la espalda.»": "Equipo a favor",
+      "«No convienen porque en las escaleras molestan.»": "Equipo en contra",
+      "«Una pregunta: ¿qué pasa si la escuela no tiene rampa?»": "Público"
      }
     },
-    "e": "Cada rol cumple una función."
+    "e": "Cada rol interviene de una manera distinta.",
+    "n": "aplicar"
    },
    {
-    "t": "true_false",
-    "p": "En un debate se puede interrumpir cuando se quiere.",
+    "t": "multiple_choice",
+    "p": "Quien modera dice: «El equipo a favor tiene razón, así que sigamos con otro tema». ¿Cuál es el error?",
     "o": [
-     "Verdadero",
-     "Falso"
+     "Toma partido, y su tarea es mantenerse imparcial",
+     "Habla, y quien modera no puede decir nada",
+     "Debería haber dado la razón al otro equipo"
     ],
     "r": {
-     "correcta": "Falso"
+     "correcta": "Toma partido, y su tarea es mantenerse imparcial"
     },
-    "e": "Se respetan los turnos."
+    "e": "Quien modera ordena el debate sin juzgar quién tiene razón.",
+    "n": "error"
+   },
+   {
+    "t": "ordering",
+    "p": "Armá una refutación en orden: retomar, afirmar, probar y explicar.",
+    "o": [
+     "«Si tantos se anotan, no se puede decir que no le interesa a nadie.»",
+     "«No estamos de acuerdo: hay interés.»",
+     "«En la lista de este mes se anotaron 22 chicos.»",
+     "«Dijeron que el taller de ajedrez no le interesa a nadie.»"
+    ],
+    "r": {
+     "orden": [
+      "«Dijeron que el taller de ajedrez no le interesa a nadie.»",
+      "«No estamos de acuerdo: hay interés.»",
+      "«En la lista de este mes se anotaron 22 chicos.»",
+      "«Si tantos se anotan, no se puede decir que no le interesa a nadie.»"
+     ]
+    },
+    "e": "La explicación une la prueba con la afirmación.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "El otro equipo dijo: «Queremos una hora más de plástica». Uní cada respuesta con lo que hace.",
+    "o": {
+     "izquierda": [
+      "«Entonces quieren que nadie aprenda a sumar.»",
+      "«Ustedes piden eso porque son vagos.»",
+      "«Piden sumar una hora de plástica.»",
+      "«En el horario actual no queda ningún módulo libre.»"
+     ],
+     "derecha": [
+      "Responde con una razón comprobable",
+      "Retoma con honestidad",
+      "Ataca a las personas",
+      "Deforma el pedido"
+     ]
+    },
+    "r": {
+     "pares": {
+      "«Entonces quieren que nadie aprenda a sumar.»": "Deforma el pedido",
+      "«Ustedes piden eso porque son vagos.»": "Ataca a las personas",
+      "«Piden sumar una hora de plástica.»": "Retoma con honestidad",
+      "«En el horario actual no queda ningún módulo libre.»": "Responde con una razón comprobable"
+     }
+    },
+    "e": "Solo las dos últimas sirven para refutar.",
+    "n": "analizar"
    }
   ],
   "4": [
    {
-    "t": "keywords",
-    "p": "Escribí una devolución para un compañero que expuso un tema: dos cosas que salieron bien y una para mejorar, con un ejemplo concreto.",
-    "o": {
-     "ayuda": "Dos aciertos, una mejora y un ejemplo; tono respetuoso."
-    },
-    "r": "Devolución con dos aciertos concretos, una sugerencia de mejora con ejemplo y tono respetuoso, centrada en la tarea y no en la persona.",
-    "e": "Se evalúa ejemplos, respeto y claridad."
-   },
-   {
     "t": "multi_select",
-    "p": "¿Qué criterios puede tener una grilla de debate?",
+    "p": "Tu curso arma la grilla para el próximo debate. Elegí los TRES criterios que se pueden observar.",
     "o": [
-     "Claridad",
-     "Argumentos",
-     "Respeto",
-     "Color de ropa"
+     "Apoya sus ideas con razones",
+     "Presenta su postura al comenzar",
+     "Habla como a mí me gusta",
+     "Es una persona copada",
+     "Escucha sin interrumpir"
     ],
     "r": {
      "correctas": [
-      "Claridad",
-      "Argumentos",
-      "Respeto"
+      "Presenta su postura al comenzar",
+      "Escucha sin interrumpir",
+      "Apoya sus ideas con razones"
      ]
     },
-    "e": "El color de ropa no es un criterio."
+    "e": "Los criterios señalan acciones concretas.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "En la grilla de un equipo quedó «Logrado» en todo, aunque nunca respondió a la otra parte. La evaluadora explica que son sus amigos. ¿Qué corresponde hacer?",
+    "o": [
+     "Marcar cada criterio según lo que el equipo hizo",
+     "Dejar todo igual para que nadie se ofenda",
+     "Borrar el criterio que el equipo no cumplió"
+    ],
+    "r": {
+     "correcta": "Marcar cada criterio según lo que el equipo hizo"
+    },
+    "e": "La grilla registra lo observado.",
+    "n": "error"
+   },
+   {
+    "t": "tokens",
+    "p": "[[oracion:Acierto,Otro acierto,Mejora]] Armá una devolución en este orden: lo primero que salió bien, otra cosa que salió bien y una mejora. Sobra una ficha.",
+    "o": {
+     "fichas": [
+      "«Además, respetaste el tiempo.»",
+      "«No servís para debatir.»",
+      "«Tu postura quedó clara.»",
+      "«Podrías sumar un ejemplo.»"
+     ]
+    },
+    "r": {
+     "soluciones": [
+      [
+       "«Tu postura quedó clara.»",
+       "«Además, respetaste el tiempo.»",
+       "«Podrías sumar un ejemplo.»"
+      ]
+     ]
+    },
+    "e": "La ficha que ataca a la persona queda afuera.",
+    "n": "aplicar"
+   },
+   {
+    "t": "keywords",
+    "p": "En tu autoevaluación ves que diste una sola razón y que interrumpiste dos veces. Escribí un objetivo concreto para el próximo debate.",
+    "o": {
+     "ayuda": "Decí qué vas a hacer con las razones o con los turnos."
+    },
+    "r": {
+     "grupos": [
+      [
+       "razón",
+       "razones",
+       "argumento*"
+      ],
+      [
+       "turno*",
+       "interrump*",
+       "esperar",
+       "anotar",
+       "preparar"
+      ]
+     ],
+     "minimo": 1
+    },
+    "e": "Ejemplo: Voy a preparar dos razones y anotar mis ideas para no interrumpir.",
+    "n": "aplicar"
    }
   ],
   "5": [
    {
-    "t": "multiple_choice",
-    "p": "Relámpago. La última parte de una exposición es el…",
-    "o": [
-     "Cierre",
-     "Saludo",
-     "Desarrollo"
-    ],
-    "r": {
-     "correcta": "Cierre"
+    "t": "classify",
+    "p": "Después del debate sobre el recreo, ubicá cada comentario.",
+    "o": {
+     "elementos": [
+      "«Se nota que no te da la cabeza.»",
+      "«Tu ejemplo del patio hizo clara la idea.»",
+      "«Podrías esperar a que terminen antes de responder.»",
+      "«Estuvo bien y punto.»"
+     ],
+     "categorias": [
+      "Devolución útil",
+      "No ayuda"
+     ]
     },
-    "e": "Resume.",
-    "tiempo": 20
+    "r": {
+     "categorias": {
+      "«Tu ejemplo del patio hizo clara la idea.»": "Devolución útil",
+      "«Podrías esperar a que terminen antes de responder.»": "Devolución útil",
+      "«Estuvo bien y punto.»": "No ayuda",
+      "«Se nota que no te da la cabeza.»": "No ayuda"
+     }
+    },
+    "e": "Una devolución útil es concreta y respetuosa.",
+    "n": "analizar"
    },
    {
-    "t": "true_false",
-    "p": "Relámpago. Se anota todo textual al tomar notas.",
-    "o": [
-     "Verdadero",
-     "Falso"
-    ],
+    "t": "fill_blank",
+    "p": "Completá con «moderación» o «público»: «La ___ da la palabra por orden. El ___ hace sus preguntas cuando llega su momento».",
     "r": {
-     "correcta": "Falso"
+     "huecos": [
+      [
+       "moderación",
+       "moderacion"
+      ],
+      [
+       "público",
+       "publico"
+      ]
+     ]
     },
-    "e": "Solo lo esencial.",
-    "tiempo": 20
+    "e": "Cada rol tiene su momento y su tarea.",
+    "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "Relámpago. Quien coordina el debate es el…",
+    "t": "ordering",
+    "p": "Es el día de la exposición sobre los glaciares. Ordená lo que dice Julia.",
     "o": [
-     "Moderador",
-     "Público",
-     "Rival"
+     "«Primero cae nieve que no llega a derretirse.»",
+     "«Voy a explicar cómo se forma un glaciar.»",
+     "«Después, con el peso, esa nieve se convierte en hielo.»",
+     "«En resumen: nieve acumulada que con el tiempo se vuelve hielo.»",
+     "«¿Quién vio alguna vez hielo flotando en un lago?»"
     ],
     "r": {
-     "correcta": "Moderador"
+     "orden": [
+      "«¿Quién vio alguna vez hielo flotando en un lago?»",
+      "«Voy a explicar cómo se forma un glaciar.»",
+      "«Primero cae nieve que no llega a derretirse.»",
+      "«Después, con el peso, esa nieve se convierte en hielo.»",
+      "«En resumen: nieve acumulada que con el tiempo se vuelve hielo.»"
+     ]
     },
-    "e": "Da la palabra.",
-    "tiempo": 20
+    "e": "Apertura, presentación, desarrollo y cierre.",
+    "n": "aplicar"
    },
    {
-    "t": "true_false",
-    "p": "Relámpago. Una devolución lleva ejemplos concretos.",
+    "t": "odd_one_out",
+    "p": "Tres de estas acciones ayudan a seguir una charla y una no. ¿Cuál no ayuda?",
     "o": [
-     "Verdadero",
-     "Falso"
+     "Anotar las palabras clave",
+     "Marcar con un signo una duda",
+     "Pensar la respuesta mientras la otra persona todavía habla, sin atenderla",
+     "Preguntar al final lo que no quedó claro"
     ],
     "r": {
-     "correcta": "Verdadero"
+     "correcta": "Pensar la respuesta mientras la otra persona todavía habla, sin atenderla"
     },
-    "e": "Así sirve.",
-    "tiempo": 20
+    "e": "Quien solo prepara su respuesta deja de escuchar.",
+    "n": "analizar"
    }
   ]
  },
@@ -1036,220 +2150,293 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "Las partes de una exposición son…",
+    "p": "Tenés cuatro minutos para hablar sobre «el reciclado». ¿Qué recorte conviene?",
     "o": [
-     "Inicio, desarrollo y cierre",
-     "Solo desarrollo",
-     "Título y firma",
-     "Pregunta y respuesta"
+     "Cómo separar los residuos en el aula",
+     "La contaminación en todo el planeta",
+     "El reciclado, desde el pasado hasta el futuro"
     ],
     "r": {
-     "correcta": "Inicio, desarrollo y cierre"
+     "correcta": "Cómo separar los residuos en el aula"
     },
-    "e": "Un orden previo."
+    "e": "Es un tema que entra en el tiempo.",
+    "n": "aplicar"
    }
   ],
   [
    1,
    {
-    "t": "multi_select",
-    "p": "Consejos para exponer:",
+    "t": "ordering",
+    "p": "Ordená el comienzo y el final de una exposición sobre el mate.",
     "o": [
-     "Mirar al público",
-     "Ensayar",
-     "Leer todo",
-     "Cuidar la voz"
+     "«¿Cuántos tomaron mate esta semana?»",
+     "«En síntesis, son pocos pasos con mucho detalle. ¿Preguntas?»",
+     "«Les voy a explicar cómo se prepara.»",
+     "«Se coloca la yerba, se agrega agua caliente y se ceba.»"
     ],
     "r": {
-     "correctas": [
-      "Mirar al público",
-      "Ensayar",
-      "Cuidar la voz"
+     "orden": [
+      "«¿Cuántos tomaron mate esta semana?»",
+      "«Les voy a explicar cómo se prepara.»",
+      "«Se coloca la yerba, se agrega agua caliente y se ceba.»",
+      "«En síntesis, son pocos pasos con mucho detalle. ¿Preguntas?»"
      ]
     },
-    "e": "No se lee todo."
+    "e": "Apertura, anuncio, desarrollo y cierre.",
+    "n": "aplicar"
    }
   ],
   [
    1,
    {
-    "t": "true_false",
-    "p": "Los apoyos visuales se leen palabra por palabra.",
+    "t": "multiple_choice",
+    "p": "Iara ensaya y tarda ocho minutos. Tiene cinco. Propone decir lo mismo mucho más rápido. ¿Qué le falla a su plan?",
     "o": [
-     "Verdadero",
-     "Falso"
+     "Se le va a entender menos: conviene recortar ideas",
+     "Nada, porque lo único que importa es decir todo",
+     "Debería hablar todavía más rápido y sin pausas"
     ],
     "r": {
-     "correcta": "Falso"
+     "correcta": "Se le va a entender menos: conviene recortar ideas"
     },
-    "e": "Se explican."
+    "e": "Es mejor decir menos y que se entienda.",
+    "n": "error"
    }
   ],
   [
    2,
    {
     "t": "multiple_choice",
-    "p": "Escuchar con atención y sin interrumpir es…",
+    "p": "Un compañero dice: «No quiero exponer, me van a mirar todos». ¿Qué respuesta parafrasea lo que dijo?",
     "o": [
-     "Escucha activa",
-     "Escucha pasiva",
-     "Ruido",
-     "Dictado"
+     "«Te preocupa quedar en el centro de las miradas.»",
+     "«A mí me encanta exponer, es facilísimo.»",
+     "«No pienses en eso y hablemos de otra cosa.»"
     ],
     "r": {
-     "correcta": "Escucha activa"
+     "correcta": "«Te preocupa quedar en el centro de las miradas.»"
     },
-    "e": "Se busca entender."
+    "e": "Dice con otras palabras lo escuchado.",
+    "n": "aplicar"
    }
   ],
   [
    2,
    {
-    "t": "fill_blank",
-    "p": "En las notas se anotan palabras ___ .",
-    "o": [],
+    "t": "tap_text",
+    "p": "Escuchás: «Bueno, a ver, el taller empieza el martes, como les dije, en la biblioteca». Tocá las dos partes que conviene anotar.",
+    "o": {
+     "segmentos": [
+      "Bueno, a ver,",
+      "el taller empieza el martes,",
+      "como les dije,",
+      "en la biblioteca."
+     ],
+     "modo": "palabras"
+    },
     "r": {
-     "huecos": [
-      [
-       "clave"
-      ]
+     "tocar": [
+      1,
+      3
      ]
     },
-    "e": "Lo esencial."
+    "e": "Quedan el cuándo y el dónde.",
+    "n": "analizar"
    }
   ],
   [
    2,
    {
-    "t": "true_false",
-    "p": "Conviene repasar las notas después de clase.",
-    "o": [
-     "Verdadero",
-     "Falso"
-    ],
-    "r": {
-     "correcta": "Verdadero"
+    "t": "matching",
+    "p": "En tus apuntes sobre el clima usaste marcas. Uní cada nota con su lectura.",
+    "o": {
+     "izquierda": [
+      "lluvia ↑",
+      "clima ≠ tiempo",
+      "calor → evaporación",
+      "nubes ?"
+     ],
+     "derecha": [
+      "tengo una duda para preguntar",
+      "una cosa provoca la otra",
+      "no son lo mismo",
+      "llueve más"
+     ]
     },
-    "e": "Ayuda a recordar."
+    "r": {
+     "pares": {
+      "lluvia ↑": "llueve más",
+      "clima ≠ tiempo": "no son lo mismo",
+      "calor → evaporación": "una cosa provoca la otra",
+      "nubes ?": "tengo una duda para preguntar"
+     }
+    },
+    "e": "Cada marca conserva un significado.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "classify",
+    "p": "En un debate sobre las tareas grupales, ¿cada acción respeta las reglas?",
+    "o": {
+     "elementos": [
+      "Anota una razón ajena para responderla después",
+      "Se burla de la forma de hablar de otra persona",
+      "Pide la palabra y espera",
+      "Habla encima de quien tiene el turno"
+     ],
+     "categorias": [
+      "Respeta las reglas",
+      "No las respeta"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Pide la palabra y espera": "Respeta las reglas",
+      "Anota una razón ajena para responderla después": "Respeta las reglas",
+      "Habla encima de quien tiene el turno": "No las respeta",
+      "Se burla de la forma de hablar de otra persona": "No las respeta"
+     }
+    },
+    "e": "Las reglas cuidan los turnos y a las personas.",
+    "n": "aplicar"
    }
   ],
   [
    3,
    {
     "t": "multiple_choice",
-    "p": "El moderador…",
+    "p": "«Nosotros dijimos cinco cosas y ustedes dos, así que ganamos.» Dos de las cinco no tienen relación con el tema. ¿Qué corresponde pensar?",
     "o": [
-     "Da la palabra y cuida el tiempo",
-     "Defiende siempre la tesis",
-     "Interrumpe",
-     "Aplaude"
+     "Importa lo fundamentadas y pertinentes que son las razones",
+     "Siempre gana el equipo que dice más frases",
+     "Gana quien haya hablado con la voz más fuerte"
     ],
     "r": {
-     "correcta": "Da la palabra y cuida el tiempo"
+     "correcta": "Importa lo fundamentadas y pertinentes que son las razones"
     },
-    "e": "Coordina."
+    "e": "La cantidad sola no prueba nada.",
+    "n": "analizar"
    }
   ],
   [
    3,
    {
-    "t": "multi_select",
-    "p": "Reglas de un debate:",
+    "t": "keywords",
+    "p": "La otra parte afirma: «Nadie usa la huerta». Tu curso la riega todos los viernes. Escribí una refutación: retomá la idea y respondela con esa prueba.",
+    "o": {
+     "ayuda": "Empezá con «Dijeron que…» y usá lo que hace tu curso."
+    },
+    "r": {
+     "grupos": [
+      [
+       "dijeron",
+       "dijiste",
+       "plantearon",
+       "afirmaron",
+       "sostienen",
+       "sostuvieron"
+      ],
+      [
+       "viernes",
+       "regamos",
+       "riega",
+       "curso"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "Ejemplo: Dijeron que nadie la usa, pero nuestro curso la riega todos los viernes.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "Una grilla tiene este criterio: «Es genial». ¿Por qué conviene reemplazarlo?",
     "o": [
-     "Pedir la palabra",
-     "No interrumpir",
-     "Criticar la idea",
-     "Gritar"
+     "No indica qué acción hay que observar",
+     "Es demasiado corto para entrar en una tabla",
+     "Solo se pueden usar criterios sobre el tiempo"
+    ],
+    "r": {
+     "correcta": "No indica qué acción hay que observar"
+    },
+    "e": "Dos personas podrían entender cosas distintas.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multi_select",
+    "p": "Camila dio su postura con claridad y dos razones, pero se pasó tres minutos. Elegí las DOS marcas correctas.",
+    "o": [
+     "Tiempo: en proceso",
+     "Tiempo: logrado",
+     "Claridad de la postura: logrado",
+     "Razones: en proceso"
     ],
     "r": {
      "correctas": [
-      "Pedir la palabra",
-      "No interrumpir",
-      "Criticar la idea"
+      "Claridad de la postura: logrado",
+      "Tiempo: en proceso"
      ]
     },
-    "e": "Gritar no."
+    "e": "Cada criterio se mira por separado.",
+    "n": "analizar"
    }
   ],
   [
-   3,
+   4,
    {
-    "t": "true_false",
-    "p": "Se critica a la persona y no a la idea.",
-    "o": [
-     "Verdadero",
-     "Falso"
-    ],
-    "r": {
-     "correcta": "Falso"
+    "t": "classify",
+    "p": "Devoluciones para Ian. Clasificá cada frase.",
+    "o": {
+     "elementos": [
+      "«Usaste un ejemplo que se entendió enseguida.»",
+      "«Podrías decir tu postura antes.»",
+      "«Sos un desastre hablando.»",
+      "«Esperaste tus turnos.»"
+     ],
+     "categorias": [
+      "Señala un acierto",
+      "Propone una mejora",
+      "Ataca a la persona"
+     ]
     },
-    "e": "Se critica la idea."
+    "r": {
+     "categorias": {
+      "«Usaste un ejemplo que se entendió enseguida.»": "Señala un acierto",
+      "«Podrías decir tu postura antes.»": "Propone una mejora",
+      "«Sos un desastre hablando.»": "Ataca a la persona",
+      "«Esperaste tus turnos.»": "Señala un acierto"
+     }
+    },
+    "e": "La devolución habla de acciones.",
+    "n": "aplicar"
    }
   ],
   [
    4,
    {
     "t": "multiple_choice",
-    "p": "Una grilla sirve para…",
+    "p": "Después de debatir, Noa escribe en su autoevaluación: «La próxima me va a salir mejor». ¿Qué le falta?",
     "o": [
-     "Ordenar criterios de evaluación",
-     "Dibujar",
-     "Copiar",
-     "Dictar"
+     "Un objetivo concreto que pueda practicar",
+     "Comparar su trabajo con el de la persona que mejor habló",
+     "Una felicitación para sentirse con más ánimo"
     ],
     "r": {
-     "correcta": "Ordenar criterios de evaluación"
+     "correcta": "Un objetivo concreto que pueda practicar"
     },
-    "e": "Es un cuadro."
-   }
-  ],
-  [
-   4,
-   {
-    "t": "fill_blank",
-    "p": "Una devolución útil lleva dos aciertos y una ___ .",
-    "o": [],
-    "r": {
-     "huecos": [
-      [
-       "mejora"
-      ]
-     ]
-    },
-    "e": "Con ejemplos."
-   }
-  ],
-  [
-   4,
-   {
-    "t": "multiple_choice",
-    "p": "Evaluar el propio trabajo es la…",
-    "o": [
-     "Autoevaluación",
-     "Exposición",
-     "Refutación",
-     "Moderación"
-    ],
-    "r": {
-     "correcta": "Autoevaluación"
-    },
-    "e": "Se hace al final."
-   }
-  ],
-  [
-   4,
-   {
-    "t": "true_false",
-    "p": "Una devolución sin ejemplos es igual de útil.",
-    "o": [
-     "Verdadero",
-     "Falso"
-    ],
-    "r": {
-     "correcta": "Falso"
-    },
-    "e": "Los ejemplos ayudan."
+    "e": "Tiene que decir qué va a hacer distinto.",
+    "n": "error"
    }
   ]
- ]
+ ],
+ "actualizar_preguntas": true
 }

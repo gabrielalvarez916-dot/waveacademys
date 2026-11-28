@@ -189,7 +189,296 @@
     "aplicar",
     "analizar",
     "error"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "De oraciones sueltas a un texto",
+      "ejemplo": {
+       "motor": "transformar",
+       "p": {
+        "rotulo": "Texto",
+        "items": [
+         {
+          "nombre": "La excursión",
+          "antes": "Queríamos ir a la reserva. Amaneció nublado. Salimos igual. Vimos muchas aves.",
+          "pasos": [
+           {
+            "v": "Queríamos ir a la reserva. Amaneció nublado, {{pero}} salimos igual. Vimos muchas aves.",
+            "txt": "«Pero» muestra que el cielo era un obstáculo."
+           },
+           {
+            "v": "Queríamos ir a la reserva. Amaneció nublado, pero salimos igual {{y, además,}} vimos muchas aves.",
+            "txt": "«Además» suma algo que salió bien."
+           },
+           {
+            "v": "Queríamos ir a la reserva. Amaneció nublado, pero salimos igual y, además, vimos muchas aves. {{Por eso}} pensamos en volver.",
+            "txt": "«Por eso» presenta el resultado."
+           }
+          ],
+          "cierre": "Las mismas ideas ahora se leen como un relato unido."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "¿Cuál de las versiones está mejor enlazada?",
+        "items": [
+         {
+          "cons": "Ideas: tenía sueño, terminé el trabajo.",
+          "ops": [
+           "Tenía sueño; sin embargo, terminé el trabajo.",
+           "Tenía sueño; por eso terminé el trabajo.",
+           "Tenía sueño; por ejemplo, terminé el trabajo."
+          ],
+          "ayuda": "El sueño era un obstáculo."
+         },
+         {
+          "cons": "Ideas: se cortó internet, mandé el archivo más tarde.",
+          "ops": [
+           "Se cortó internet, así que mandé el archivo más tarde.",
+           "Se cortó internet, aunque mandé el archivo más tarde.",
+           "Se cortó internet, o sea, mandé el archivo más tarde."
+          ],
+          "ayuda": "Una cosa es resultado de la otra."
+         },
+         {
+          "cons": "Ideas: el taller es gratis, entrega materiales.",
+          "ops": [
+           "El taller es gratis y, además, entrega materiales.",
+           "El taller es gratis, pero entrega materiales.",
+           "El taller es gratis porque entrega materiales."
+          ],
+          "ayuda": "Son dos ventajas que se suman."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Cohesión",
+        "texto": "La cohesión es la red de recursos que enlaza las oraciones y los párrafos para que un texto se lea como una unidad."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Los conectores son uno de esos recursos, junto con la puntuación y las palabras que remiten a algo ya dicho. Un texto sin enlaces obliga al lector a adivinar qué tiene que ver cada oración con la anterior."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Une oraciones y párrafos entre sí.",
+         "Muestra cómo se relacionan las ideas."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Qué relación une dos ideas",
+      "ejemplo": {
+       "motor": "conectores",
+       "p": {
+        "items": [
+         {
+          "relacion": "causa",
+          "a": "Regamos las plantas temprano",
+          "b": "a esa hora se evapora menos agua.",
+          "ok": [
+           "porque",
+           "ya que"
+          ],
+          "mal": [
+           "por lo tanto"
+          ],
+          "porque_mal": "«Por lo tanto» invierte la relación entre la razón y el resultado."
+         },
+         {
+          "relacion": "consecuencia",
+          "a": "El puente estaba en reparación;",
+          "b": "tomamos otro camino.",
+          "ok": [
+           "por eso",
+           "así que"
+          ],
+          "mal": [
+           "en cambio"
+          ],
+          "porque_mal": "«En cambio» compara dos cosas distintas y acá hay un resultado."
+         },
+         {
+          "relacion": "tiempo",
+          "a": "Mezclamos la harina con los huevos;",
+          "b": "agregamos la leche.",
+          "ok": [
+           "luego",
+           "después"
+          ],
+          "mal": [
+           "sin embargo"
+          ],
+          "porque_mal": "«Sin embargo» anuncia una oposición que no existe."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "relacion_x",
+       "p": {
+        "relaciones": [
+         "adición",
+         "causa",
+         "consecuencia",
+         "oposición"
+        ],
+        "items": [
+         {
+          "a": "No encontré las llaves",
+          "b": "las había dejado en otra campera.",
+          "relacion": "causa",
+          "ok": [
+           "porque"
+          ],
+          "mal": [
+           "por eso",
+           "aunque"
+          ]
+         },
+         {
+          "a": "Estudiaron en grupo;",
+          "b": "se repartieron los temas con facilidad.",
+          "relacion": "consecuencia",
+          "ok": [
+           "por lo tanto"
+          ],
+          "mal": [
+           "sin embargo",
+           "porque"
+          ]
+         },
+         {
+          "a": "El libro es largo;",
+          "b": "se lee muy rápido.",
+          "relacion": "oposición",
+          "ok": [
+           "sin embargo"
+          ],
+          "mal": [
+           "por lo tanto",
+           "además"
+          ]
+         },
+         {
+          "a": "La plaza tiene juegos nuevos;",
+          "b": "sumaron bancos con sombra.",
+          "relacion": "adición",
+          "ok": [
+           "además"
+          ],
+          "mal": [
+           "en cambio",
+           "porque"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Relaciones entre ideas",
+        "texto": "Antes de elegir un conector hay que descubrir la relación entre las ideas: suma, causa, consecuencia, oposición o tiempo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La causa y la consecuencia hablan del mismo vínculo mirado desde lados opuestos. Para no confundirlas, ayuda preguntar cuál de las dos cosas pasó primero y provocó la otra."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Causa: porque, ya que, como.",
+         "Consecuencia: por eso, así que.",
+         "Tiempo: primero, luego, finalmente."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Ni de menos ni de más",
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "Versión",
+        "items": [
+         {
+          "nombre": "El acto",
+          "texto": "{{Ensayamos y entonces llegó el acto y entonces cantamos y entonces aplaudieron.|<b>Abuso</b>: el mismo enlace repetido cansa y no precisa nada.}} {{Ensayamos. Acto. Cantamos. Aplausos.|<b>Faltan enlaces</b>: parece una lista.}} {{Ensayamos mucho. Cuando llegó el acto, cantamos tranquilos y al final aplaudieron.|<b>Equilibrada</b>: enlaces variados donde hacen falta.}}",
+          "inicio": "Tres maneras de contar lo mismo.",
+          "cierre": "No todas las oraciones necesitan un conector."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_x",
+       "p": {
+        "consigna": "Elegí conectores variados y precisos.",
+        "items": [
+         {
+          "texto": "Primero lavamos los frascos. [[Luego/Sin embargo/Porque]] los dejamos secar. [[Por último/En cambio/Ya que]] les pegamos las etiquetas.",
+          "ayuda": "Es una secuencia de pasos."
+         },
+         {
+          "texto": "La función fue corta; [[no obstante,/por lo tanto,/es decir,]] nos encantó. [[Además,/En cambio,/Porque]] conocimos a los actores.",
+          "ayuda": "Primero hay contraste y después se suma algo."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Uso medido",
+        "texto": "Un buen uso de los conectores combina variedad y medida: aparecen donde aclaran una relación que sin ellos se perdería."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Repetir siempre el mismo enlace empobrece el texto y puede confundir. A veces alcanza con un punto, porque la relación entre las dos oraciones se entiende sola y el texto queda más liviano."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Variar según la relación.",
+         "Sacar los que no aportan."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Cohesión",
+      "definicion": "Es el enlace entre las partes de un texto para que se lea unido.",
+      "ejemplo": "conectores, referencias y puntuación"
+     },
+     {
+      "concepto": "Causa",
+      "definicion": "Es la razón que explica por qué ocurre aquello que se está contando.",
+      "ejemplo": "porque se evapora menos"
+     },
+     {
+      "concepto": "Consecuencia",
+      "definicion": "Es el resultado que se produce a partir de algo que ya pasó.",
+      "ejemplo": "así que tomamos otro camino"
+     },
+     {
+      "concepto": "Secuencia",
+      "definicion": "Es el orden temporal de los hechos, señalado con enlaces como luego o después.",
+      "ejemplo": "primero, luego, por último"
+     }
+    ]
+   }
   },
   "2": {
    "objetivo": "Vas a evitar repeticiones con pronombres, sinónimos y otros recursos de referencia.",
@@ -379,7 +668,281 @@
     "aplicar",
     "analizar",
     "error"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Pronombres que señalan hacia atrás",
+      "ejemplo": {
+       "motor": "capas",
+       "p": {
+        "items": [
+         {
+          "nombre": "La bicicleta",
+          "texto": "{{Mi primo|primer referente|Una persona aparece nombrada por primera vez.}} encontró {{una bicicleta vieja|segundo referente|Aparece algo nuevo, también nombrado.}} y {{la|pronombre del segundo|«La» remite a la bicicleta: evita repetirla.}} arregló. Después {{él|pronombre del primero|«Él» remite a mi primo.}} salió a probarla.",
+          "inicio": "Seguimos a quién o a qué se refiere cada palabra.",
+          "cierre": "Cada pronombre tiene que llevar a un solo referente claro."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "marcar_x",
+       "p": {
+        "consigna": "Tocá las palabras que remiten a algo ya nombrado.",
+        "items": [
+         {
+          "cons": "La maqueta.",
+          "texto": "[[Armamos|0]] [[una|0]] [[maqueta|0]] [[y|0]] [[la|1]] [[llevamos|0]] [[a|0]] [[la|0]] [[feria.|0]] [[Allí|1]] [[ganó|0]] [[un|0]] [[premio.|0]]"
+         },
+         {
+          "cons": "Las vecinas.",
+          "texto": "[[Ana|0]] [[y|0]] [[Luz|0]] [[viven|0]] [[enfrente.|0]] [[Ellas|1]] [[cuidan|0]] [[mi|0]] [[gato|0]] [[y|0]] [[lo|1]] [[alimentan.|0]]"
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Referencia con pronombres",
+        "texto": "Un pronombre puede ocupar el lugar de un nombre ya mencionado y remitir a él sin necesidad de repetirlo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La palabra a la que apunta se llama referente. Los pronombres personales, como «él» o «ellas», señalan personas, y otros, como «lo» o «la», acompañan al verbo. Algunas palabras de lugar, como «allí», también remiten."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Referente: aquello a lo que se remite.",
+         "El género y el número ayudan a encontrarlo."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Nombrar de otra manera",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "El hornero",
+          "raiz": "Primera mención: el hornero",
+          "ramas": [
+           [
+            "Sinónimo o nombre popular",
+            [
+             "el alonsito"
+            ],
+            "Otro nombre para <b>lo mismo</b>."
+           ],
+           [
+            "Palabra general",
+            [
+             "el ave"
+            ],
+            "Un <b>hiperónimo</b> nombra la clase que lo incluye."
+           ],
+           [
+            "Descripción",
+            [
+             "el constructor de nidos de barro"
+            ],
+            "Una frase que lo <b>describe</b> y suma información."
+           ]
+          ],
+          "cierre": "Las tres opciones evitan repetir, pero tienen que reconocerse como el mismo ser."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada palabra con la palabra general que la incluye.",
+        "items": [
+         {
+          "pares": [
+           [
+            "rosa",
+            "flor"
+           ],
+           [
+            "martillo",
+            "herramienta"
+           ],
+           [
+            "guitarra",
+            "instrumento"
+           ],
+           [
+            "canoa",
+            "embarcación"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "manzana",
+            "fruta"
+           ],
+           [
+            "silla",
+            "mueble"
+           ],
+           [
+            "trompo",
+            "juguete"
+           ],
+           [
+            "sauce",
+            "árbol"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Sinónimos y palabras generales",
+        "texto": "Para no repetir un nombre se puede usar un sinónimo, una palabra más general o una descripción que se reconozca fácilmente."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La palabra general, o hiperónimo, incluye a la más específica: toda guitarra es un instrumento, pero no todo instrumento es una guitarra. Por eso se usa para volver a nombrar algo ya presentado."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Sinónimo: significado parecido.",
+         "Hiperónimo: palabra que incluye a otra.",
+         "Descripción: aporta un rasgo."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Omitir sin confundir",
+      "ejemplo": {
+       "motor": "transformar",
+       "p": {
+        "rotulo": "Frase",
+        "items": [
+         {
+          "nombre": "La huerta",
+          "antes": "Vera sembró rúcula y Vera regó la rúcula. Su amiga ayudó a su hermana y ella cosechó.",
+          "pasos": [
+           {
+            "v": "Vera sembró rúcula {{y la regó}}. Su amiga ayudó a su hermana y ella cosechó.",
+            "txt": "No hace falta repetir «Vera»: se sobreentiende. Eso es una <b>elipsis</b>."
+           },
+           {
+            "v": "Vera sembró rúcula y la regó. Su amiga ayudó a su hermana y {{¿ella?}} cosechó.",
+            "txt": "«Ella» puede ser la amiga o la hermana: hay <b>ambigüedad</b>."
+           },
+           {
+            "v": "Vera sembró rúcula y la regó. Su amiga ayudó a su hermana y {{la hermana}} cosechó.",
+            "txt": "Cuando hay dos opciones, conviene volver a nombrar."
+           }
+          ],
+          "cierre": "Se omite lo que se entiende y se aclara lo que puede confundir."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿La frase se entiende o es ambigua?",
+        "cajas": [
+         "Se entiende",
+         "Es ambigua"
+        ],
+        "cuantos": 6,
+        "items": [
+         [
+          "Pablo llegó, saludó y se sentó.",
+          0
+         ],
+         [
+          "Yo traje los vasos; Meli, los platos.",
+          0
+         ],
+         [
+          "La perra encontró su pelota y la mordió.",
+          0
+         ],
+         [
+          "Mi tío cocinó y después lavó todo.",
+          0
+         ],
+         [
+          "Lucía le avisó a Carla que había ganado.",
+          1
+         ],
+         [
+          "El profesor habló con el alumno en su aula.",
+          1
+         ],
+         [
+          "Mateo y Fran jugaron hasta que él se cansó.",
+          1
+         ],
+         [
+          "Rita vio a su vecina cuando salía.",
+          1
+         ]
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Elipsis y ambigüedad",
+        "texto": "La elipsis omite algo que el lector puede recuperar; la ambigüedad aparece cuando una expresión admite más de una interpretación."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Quien escribe sabe a quién se refiere, pero quien lee solo tiene el texto. Para detectar el problema, conviene preguntarse si el pronombre o la omisión podrían llevar a dos personas o cosas distintas."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Elipsis: se entiende por el contexto.",
+         "Ambigüedad: se resuelve nombrando o reordenando."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Referente",
+      "definicion": "Es la persona o cosa a la que remite una palabra del texto.",
+      "ejemplo": "la bicicleta en «la arregló»"
+     },
+     {
+      "concepto": "Hiperónimo",
+      "definicion": "Es una palabra general que incluye dentro de su significado a otras específicas.",
+      "ejemplo": "ave incluye a hornero"
+     },
+     {
+      "concepto": "Elipsis",
+      "definicion": "Es la omisión de algo que el lector puede entender por el contexto.",
+      "ejemplo": "llegó, saludó y se sentó"
+     },
+     {
+      "concepto": "Ambigüedad",
+      "definicion": "Es la posibilidad de entender una misma expresión de dos maneras distintas.",
+      "ejemplo": "avisó a Carla que había ganado"
+     }
+    ]
+   }
   },
   "3": {
    "objetivo": "Vas a usar la coma, el punto y los párrafos para organizar las ideas.",
@@ -588,7 +1151,245 @@
     "aplicar",
     "analizar",
     "error"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "La coma cambia la lectura",
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "Uso",
+        "items": [
+         {
+          "nombre": "Cuatro usos",
+          "texto": "{{En la mochila llevo cuaderno, cartuchera y botella.|<b>Enumeración</b>: la coma separa los elementos; antes de «y» no va.}} {{No obstante, preferimos quedarnos.|Después de un <b>conector</b> que abre la oración.}} {{La directora, que llegó recién, saludó a todos.|Encierra una <b>aclaración</b> que se puede sacar.}} {{Bianca, cerrá la ventana.|Separa el <b>vocativo</b>: la persona a la que se le habla.}}",
+          "cierre": "Cada coma cumple una tarea que se puede explicar."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "puntuar_x",
+       "p": {
+        "consigna": "Tocá entre las palabras para poner las comas que faltan.",
+        "signos": [
+         "",
+         ","
+        ],
+        "items": [
+         {
+          "texto": "Compramos tiza[[,]] cartulina[[,]] pegamento y cinta.",
+          "ayuda": "Es una enumeración."
+         },
+         {
+          "texto": "Sin embargo[[,]] nadie quiso irse temprano.",
+          "ayuda": "Hay un conector al comienzo."
+         },
+         {
+          "texto": "Tomás[[,]] alcanzame ese mapa.",
+          "ayuda": "Le hablan a alguien por su nombre."
+         },
+         {
+          "texto": "El museo[[,]] que está frente a la plaza[[,]] abre hoy.",
+          "ayuda": "Hay una aclaración en el medio."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Usos de la coma",
+        "texto": "La coma separa partes dentro de una oración: elementos de una lista, aclaraciones, vocativos y algunos conectores."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "No se pone coma solo porque al hablar se toma aire. Tampoco va entre el sujeto y el verbo cuando están seguidos: en «Los chicos del taller pintaron la pared» no hay ninguna."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Enumeración y vocativo.",
+         "Aclaración entre dos comas.",
+         "Conector inicial seguido de coma."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Dos puntos y punto y coma",
+      "ejemplo": {
+       "motor": "oracion",
+       "p": {
+        "items": [
+         {
+          "nombre": "Anuncio",
+          "partes": [
+           [
+            "Para el campamento necesitamos tres cosas:",
+            "Anuncia con dos puntos",
+            "Los <b>dos puntos</b> avisan que viene la lista."
+           ],
+           [
+            "linterna, abrigo y bolsa de dormir.",
+            "Lo anunciado",
+            "Acá aparece lo que se había prometido."
+           ]
+          ],
+          "cierre": "Lo que sigue explica o completa lo anterior."
+         },
+         {
+          "nombre": "Grupos",
+          "partes": [
+           [
+            "El equipo rojo trajo bebidas, vasos y hielo;",
+            "Primer grupo",
+            "El primer grupo ya tiene <b>comas adentro</b>."
+           ],
+           [
+            "el equipo azul, manteles y servilletas.",
+            "Segundo grupo",
+            "El <b>punto y coma</b> separa los grupos sin mezclarlos."
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí la versión bien puntuada.",
+        "items": [
+         {
+          "cons": "Antes de una lista anunciada.",
+          "ops": [
+           "Visitamos tres lugares: el puerto, el faro y la feria.",
+           "Visitamos tres lugares; el puerto, el faro y la feria.",
+           "Visitamos: tres lugares, el puerto el faro y la feria."
+          ],
+          "ayuda": "La lista se anuncia."
+         },
+         {
+          "cons": "Dos grupos que ya tienen comas.",
+          "ops": [
+           "Leo pintó las sillas, las mesas y el banco; Sol, los marcos.",
+           "Leo pintó las sillas, las mesas y el banco, Sol los marcos.",
+           "Leo pintó: las sillas, las mesas y el banco: Sol, los marcos."
+          ],
+          "ayuda": "Hace falta separar dos grupos."
+         },
+         {
+          "cons": "Antes de copiar palabras textuales.",
+          "ops": [
+           "El cartel decía: «Cuidemos el agua».",
+           "El cartel decía; «Cuidemos el agua».",
+           "El cartel: decía «Cuidemos el agua»."
+          ],
+          "ayuda": "La cita se introduce con un signo."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Dos puntos y punto y coma",
+        "texto": "Los dos puntos anuncian una lista, una cita o una explicación; el punto y coma separa partes relacionadas y más extensas."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "El punto y coma marca una separación mayor que la coma y menor que el punto. Es útil cuando los grupos que hay que distinguir ya tienen comas en su interior."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Dos puntos: algo está por llegar.",
+         "Punto y coma: ordena grupos complejos."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Un párrafo, una idea principal",
+      "ejemplo": {
+       "motor": "capas",
+       "p": {
+        "items": [
+         {
+          "nombre": "La biblioteca",
+          "texto": "{{La biblioteca del barrio cambió mucho.|idea central|Anuncia de qué trata el párrafo.}} {{Pintaron las salas y agregaron mesas.|desarrollo|Desarrolla el cambio con un detalle.}} {{También sumaron un rincón de lectura.|desarrollo|Otro detalle sobre lo mismo.}} {{Mi perro aprendió a dar la pata.|fuera de tema|Esta oración habla de otra cosa: no va en este párrafo.}}",
+          "inicio": "Miramos si todas las oraciones hablan de lo mismo.",
+          "cierre": "La oración ajena se saca o pasa a otro texto."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "puntuar_x",
+       "p": {
+        "consigna": "Tocá para marcar con punto el final de cada oración.",
+        "signos": [
+         "",
+         "."
+        ],
+        "items": [
+         {
+          "texto": "El taller empieza temprano[[.]] Cada uno lleva su delantal[[.]] Los materiales están en el aula[[.]]",
+          "ayuda": "Después de cada punto empieza una oración con mayúscula."
+         },
+         {
+          "texto": "La función terminó tarde[[.]] El público aplaudió de pie[[.]] Después salimos al patio[[.]]",
+          "ayuda": "Mirá dónde hay una mayúscula."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Párrafo y puntos",
+        "texto": "Un párrafo reúne oraciones que desarrollan una misma idea principal y se separa de otro con un punto y aparte."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "El punto y seguido separa oraciones dentro del mismo párrafo. El punto y aparte avisa que cambia la idea que se desarrolla, y el punto final cierra el texto completo."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Punto y seguido: sigue la misma idea.",
+         "Punto y aparte: cambia la idea.",
+         "Punto final: termina el texto."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Vocativo",
+      "definicion": "Es el nombre o la expresión con que se llama a quien escucha.",
+      "ejemplo": "Bianca, cerrá la ventana"
+     },
+     {
+      "concepto": "Dos puntos",
+      "definicion": "Son el signo que anuncia una lista, una cita o una explicación.",
+      "ejemplo": "necesitamos tres cosas: linterna y abrigo"
+     },
+     {
+      "concepto": "Punto y coma",
+      "definicion": "Es el signo que separa grupos relacionados que suelen tener comas adentro.",
+      "ejemplo": "uno trajo vasos y hielo; otro, manteles"
+     },
+     {
+      "concepto": "Punto y aparte",
+      "definicion": "Es el punto que cierra un párrafo cuando cambia la idea principal.",
+      "ejemplo": "se pasa a otro renglón"
+     }
+    ]
+   }
   },
   "4": {
    "objetivo": "Vas a revisar la cohesión de un texto y reescribirlo mejorando conectores, referencias y puntuación.",
@@ -773,66 +1574,796 @@
     "aplicar",
     "analizar",
     "aplicar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Revisar de a una cosa por vez",
+      "ejemplo": {
+       "motor": "revision",
+       "p": {
+        "items": [
+         {
+          "nombre": "La feria",
+          "borrador": "La feria de ciencias fue el viernes la feria tuvo doce puestos la feria cerró a la tarde. Además llovió.",
+          "criterios": [
+           [
+            "Las oraciones están separadas",
+            false,
+            "faltan puntos"
+           ],
+           [
+            "No hay repeticiones innecesarias",
+            false,
+            "«la feria» aparece tres veces"
+           ],
+           [
+            "Los conectores expresan la relación correcta",
+            false,
+            "«además» no explica qué tiene que ver la lluvia"
+           ],
+           [
+            "Se entiende el tema",
+            true,
+            "habla de la feria de ciencias"
+           ]
+          ],
+          "final": "La feria de ciencias fue el viernes. Tuvo doce puestos y cerró a la tarde, aunque llovió."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená las pasadas de una revisión.",
+        "items": [
+         {
+          "lista": [
+           "Leer todo el texto para ver si se entiende",
+           "Revisar si los conectores dicen la relación correcta",
+           "Buscar repeticiones y referencias confusas",
+           "Corregir la puntuación",
+           "Releer en voz alta la versión final"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Revisión por pasadas",
+        "texto": "Revisar por pasadas es releer el texto varias veces, mirando en cada lectura un solo aspecto de la cohesión."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Cuando se busca todo a la vez, la atención se reparte y algunos errores pasan sin verse. La primera lectura mira el sentido general, las siguientes se concentran en un aspecto y la última comprueba el resultado."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Un aspecto en cada lectura.",
+         "Una relectura final de todo el texto."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Reescribir las repeticiones",
+      "ejemplo": {
+       "motor": "transformar",
+       "p": {
+        "rotulo": "Borrador",
+        "items": [
+         {
+          "nombre": "El delfín",
+          "antes": "El delfín nada en grupo. El delfín respira aire. El delfín se comunica con sonidos.",
+          "pasos": [
+           {
+            "v": "El delfín nada en grupo. {{Este mamífero}} respira aire. El delfín se comunica con sonidos.",
+            "txt": "Una <b>palabra general</b> reemplaza la segunda mención y agrega información."
+           },
+           {
+            "v": "El delfín nada en grupo. Este mamífero respira aire {{y se comunica}} con sonidos.",
+            "txt": "La <b>elipsis</b> evita la tercera mención."
+           },
+           {
+            "v": "El delfín nada en grupo. Este mamífero respira aire y, {{además,}} se comunica con sonidos.",
+            "txt": "Un conector muestra que se suma otro rasgo."
+           }
+          ],
+          "cierre": "Después de cada cambio se comprueba que siga claro de quién se habla."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "armar_x",
+       "p": {
+        "consigna": "Armá la versión sin repeticiones. Sobra una ficha.",
+        "items": [
+         {
+          "cons": "Original: «El volcán estaba dormido. El volcán despertó. El volcán lanzó cenizas.»",
+          "piezas": [
+           "El volcán estaba dormido,",
+           "pero un día despertó",
+           "y lanzó cenizas."
+          ],
+          "extra": [
+           "y el volcán, entonces el volcán,"
+          ]
+         },
+         {
+          "cons": "Original: «Compré semillas. Planté las semillas. Regué las semillas.»",
+          "piezas": [
+           "Compré semillas,",
+           "las planté",
+           "y después las regué."
+          ],
+          "extra": [
+           "planté ellas semillas semillas"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Reescritura",
+        "texto": "Reescribir es cambiar la forma de un texto para que sea más claro sin modificar la información que quería transmitir."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "No todas las repeticiones están mal: a veces repetir evita una confusión o destaca una idea. Se reemplazan las que cansan, siempre que el lector siga sabiendo de qué se habla."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Combinar pronombres, generales y elipsis.",
+         "Comprobar que no aparezca ambigüedad."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Comparar antes y después",
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "Cambio",
+        "items": [
+         {
+          "nombre": "Qué mejoró",
+          "texto": "{{Antes: «Sofi vino. Sofi comió. Sofi se fue.»|El borrador <b>repite</b> y no enlaza.}} {{Después: «Sofi vino, comió y se fue.»|La versión nueva <b>une y omite</b> sin perder información.}} {{Otra: «Ella vino con ella y se fue.»|Esta <b>empeora</b>: no se sabe quién es cada «ella».}}",
+          "cierre": "Un cambio sirve si el texto queda más claro, no solo más corto."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "marcar_x",
+       "p": {
+        "consigna": "Tocá las partes que todavía conviene mejorar.",
+        "items": [
+         {
+          "cons": "Versión corregida sobre un paseo.",
+          "texto": "[[Fuimos al río el sábado.|0]] [[Llevamos mate y facturas.|0]] [[Entonces y entonces nadamos.|1]] [[Al atardecer volvimos.|0]] [[Él le dijo que se lo diera.|1]]"
+         },
+         {
+          "cons": "Versión corregida sobre una receta.",
+          "texto": "[[Primero pelamos las papas.|0]] [[Las papas, las papas se cortan.|1]] [[Luego las hervimos.|0]] [[Estaban crudas, por eso ya estaban listas.|1]]"
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Comparar versiones",
+        "texto": "Comparar el borrador con la versión nueva permite comprobar si cada cambio aclaró el texto o si creó un problema distinto."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Ayuda que otra persona lea la versión final y cuente con sus palabras lo que entendió. Si su explicación no coincide con lo que se quiso decir, todavía hay algo para ajustar."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Verificar que no se perdió información.",
+         "Verificar que no surgió una confusión."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Pasada de revisión",
+      "definicion": "Es una lectura del texto en la que se controla un solo aspecto.",
+      "ejemplo": "ahora miro solo las repeticiones"
+     },
+     {
+      "concepto": "Repetición útil",
+      "definicion": "Es la que conviene conservar porque evita que el lector se confunda.",
+      "ejemplo": "volver a nombrar entre dos personas"
+     },
+     {
+      "concepto": "Reescritura",
+      "definicion": "Es cambiar la forma de un texto para que la información se entienda mejor.",
+      "ejemplo": "vino, comió y se fue"
+     },
+     {
+      "concepto": "Lector de prueba",
+      "definicion": "Es alguien que lee la versión final y cuenta con sus palabras lo comprendido.",
+      "ejemplo": "una compañera resume el texto"
+     }
+    ]
+   }
   }
  },
  "act": {
   "1": [
    {
-    "t": "fill_blank",
-    "p": "Los conectores como «sin embargo» expresan ___ .",
-    "o": [],
+    "t": "multiple_choice",
+    "p": "«Practicó penales toda la semana; ___, el sábado atajó dos.» ¿Qué conector muestra que lo segundo es resultado de lo primero?",
+    "o": [
+     "por eso",
+     "sin embargo",
+     "por ejemplo"
+    ],
     "r": {
-     "huecos": [
-      [
-       "oposicion",
-       "oposición"
-      ]
-     ]
+     "correcta": "por eso"
     },
-    "e": "Oponen ideas."
+    "e": "Atajar es consecuencia de practicar.",
+    "n": "aplicar"
    },
    {
     "t": "classify",
-    "p": "¿Qué función cumple?",
+    "p": "Para un instructivo y una opinión, ubicá cada conector según la relación que marca.",
     "o": {
      "elementos": [
-      "además",
-      "por eso",
-      "pero",
-      "porque"
+      "no obstante",
+      "asimismo",
+      "puesto que",
+      "así que"
      ],
      "categorias": [
-      "Adición",
-      "Consecuencia",
+      "Suma",
       "Oposición",
-      "Causa"
+      "Causa",
+      "Consecuencia"
      ]
     },
     "r": {
      "categorias": {
-      "además": "Adición",
-      "por eso": "Consecuencia",
-      "pero": "Oposición",
-      "porque": "Causa"
+      "asimismo": "Suma",
+      "no obstante": "Oposición",
+      "puesto que": "Causa",
+      "así que": "Consecuencia"
      }
     },
-    "e": "Cada conector, su relación."
+    "e": "Probá cada uno entre dos oraciones.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "Nacho escribió: «Me abrigué mucho, porque dejé de tener frío». ¿Qué error cometió?",
+    "o": [
+     "Invirtió la relación: dejar de tener frío es el resultado",
+     "Usó un conector de suma donde iba uno de orden",
+     "No hay error, porque causa y resultado son lo mismo"
+    ],
+    "r": {
+     "correcta": "Invirtió la relación: dejar de tener frío es el resultado"
+    },
+    "e": "Corresponde «por eso dejé de tener frío».",
+    "n": "error"
+   },
+   {
+    "t": "ordering",
+    "p": "Estos son los pasos de un experimento y están mezclados. Ordenalos guiándote por los conectores.",
+    "o": [
+     "Después, le agregamos una cucharada de sal.",
+     "Por último, anotamos lo observado.",
+     "Para empezar, llenamos un vaso con agua.",
+     "Luego, revolvimos hasta que dejó de verse."
+    ],
+    "r": {
+     "orden": [
+      "Para empezar, llenamos un vaso con agua.",
+      "Después, le agregamos una cucharada de sal.",
+      "Luego, revolvimos hasta que dejó de verse.",
+      "Por último, anotamos lo observado."
+     ]
+    },
+    "e": "Los conectores de tiempo muestran la secuencia.",
+    "n": "aplicar"
    }
   ],
   "2": [
    {
+    "t": "matching",
+    "p": "«Julia le prestó a Omar una novela. Él la leyó en el tren y allí se olvidó el señalador.» Uní cada palabra con su referente.",
+    "o": {
+     "izquierda": [
+      "Él",
+      "la",
+      "allí"
+     ],
+     "derecha": [
+      "el tren",
+      "la novela",
+      "Omar"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Él": "Omar",
+      "la": "la novela",
+      "allí": "el tren"
+     }
+    },
+    "e": "El género y el sentido ayudan a encontrar cada referente.",
+    "n": "analizar"
+   },
+   {
+    "t": "short_answer",
+    "p": "«En el acuario vimos un pulpo. El ___ cambiaba de color.» Escribí la palabra general que se usa para no repetir «pulpo»: ¿animal, mueble o planta?",
+    "r": {
+     "acepta": [
+      "animal"
+     ]
+    },
+    "e": "Animal incluye a pulpo.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "«Mara llamó a Celeste cuando estaba en el club.» ¿Cómo conviene reescribirlo si quien estaba en el club era Celeste?",
+    "o": [
+     "Mara llamó a Celeste, que estaba en el club.",
+     "Mara la llamó cuando estaba en el club.",
+     "Cuando estaba en el club, ella la llamó."
+    ],
+    "r": {
+     "correcta": "Mara llamó a Celeste, que estaba en el club."
+    },
+    "e": "La aclaración queda pegada a Celeste y no admite otra lectura.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "Rafa quiso evitar repeticiones y escribió: «Mi perro y mi loro viven conmigo. Él habla todo el día». Se refería al loro. ¿Qué falla?",
+    "o": [
+     "«Él» puede remitir a cualquiera de los dos animales",
+     "Los pronombres no se pueden usar para animales",
+     "Debería haber omitido también el verbo hablar"
+    ],
+    "r": {
+     "correcta": "«Él» puede remitir a cualquiera de los dos animales"
+    },
+    "e": "Conviene volver a nombrar: «El loro habla todo el día».",
+    "n": "error"
+   }
+  ],
+  "3": [
+   {
+    "t": "multi_select",
+    "p": "Elegí las DOS oraciones que usan bien la coma.",
+    "o": [
+     "Los alumnos de primero, armaron el mural.",
+     "Pintamos la pared y, después lavamos.",
+     "Valen, guardá las acuarelas.",
+     "Trajimos pinceles, hojas y témperas."
+    ],
+    "r": {
+     "correctas": [
+      "Valen, guardá las acuarelas.",
+      "Trajimos pinceles, hojas y témperas."
+     ]
+    },
+    "e": "Hay un vocativo y una enumeración. No se separa el sujeto del verbo.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "Completá con «dos puntos» o «punto y aparte»: «Antes de una lista que se anuncia van ___. Al cambiar de idea principal se usa ___».",
+    "r": {
+     "huecos": [
+      [
+       "dos puntos",
+       "los dos puntos"
+      ],
+      [
+       "punto y aparte",
+       "el punto y aparte"
+      ]
+     ]
+    },
+    "e": "Uno anuncia y el otro separa párrafos.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "«Mi abuela que vive en el campo cocina dulces.» Si tengo una sola abuela y quiero sumar dónde vive como aclaración, ¿cómo se escribe?",
+    "o": [
+     "Mi abuela, que vive en el campo, cocina dulces.",
+     "Mi abuela que vive, en el campo cocina dulces.",
+     "Mi abuela que vive en el campo, cocina dulces."
+    ],
+    "r": {
+     "correcta": "Mi abuela, que vive en el campo, cocina dulces."
+    },
+    "e": "La aclaración va entre dos comas.",
+    "n": "analizar"
+   },
+   {
+    "t": "keywords",
+    "p": "Tenés estas oraciones: «Para la muestra falta lo siguiente. Faltan marcos. Faltan ganchos. Falta cinta.» Reunilas en una sola oración con dos puntos.",
+    "o": {
+     "ayuda": "Anunciá con dos puntos y enumerá."
+    },
+    "r": {
+     "grupos": [
+      [
+       ":"
+      ],
+      [
+       "marcos"
+      ],
+      [
+       "ganchos"
+      ],
+      [
+       "cinta"
+      ]
+     ],
+     "minimo": 4
+    },
+    "e": "Ejemplo: Para la muestra falta lo siguiente: marcos, ganchos y cinta.",
+    "n": "aplicar"
+   }
+  ],
+  "4": [
+   {
+    "t": "ordering",
+    "p": "Vas a revisar tu crónica del torneo. Ordená el trabajo.",
+    "o": [
+     "Pedir a alguien que la lea y la cuente",
+     "Mirar solo las repeticiones y los referentes",
+     "Leerla entera para comprobar que se entiende",
+     "Mirar solo los conectores",
+     "Mirar solo los signos"
+    ],
+    "r": {
+     "orden": [
+      "Leerla entera para comprobar que se entiende",
+      "Mirar solo los conectores",
+      "Mirar solo las repeticiones y los referentes",
+      "Mirar solo los signos",
+      "Pedir a alguien que la lea y la cuente"
+     ]
+    },
+    "e": "Un aspecto por vez y una prueba final.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "«El robot juntó las pelotas. El robot las ordenó. El robot se apagó.» ¿Qué reescritura queda clara y sin repeticiones?",
+    "o": [
+     "El robot juntó las pelotas, las ordenó y se apagó.",
+     "El robot juntó las pelotas y el robot, el robot se apagó.",
+     "Juntó, ordenó y apagó, y eso las pelotas."
+    ],
+    "r": {
+     "correcta": "El robot juntó las pelotas, las ordenó y se apagó."
+    },
+    "e": "Combina referencia y elipsis sin perder información.",
+    "n": "analizar"
+   },
+   {
+    "t": "multi_select",
+    "p": "Para acortar su texto, Ciro cambió «La actriz saludó a la directora y la actriz se fue» por «Ella saludó a ella y se fue». Elegí las DOS observaciones correctas.",
+    "o": [
+     "Había que repetir «actriz» tres veces",
+     "Quedó mejor porque tiene menos palabras",
+     "No se sabe quién es cada «ella»",
+     "Alcanza con «La actriz saludó a la directora y se fue»"
+    ],
+    "r": {
+     "correctas": [
+      "No se sabe quién es cada «ella»",
+      "Alcanza con «La actriz saludó a la directora y se fue»"
+     ]
+    },
+    "e": "Acortar no sirve si confunde.",
+    "n": "error"
+   },
+   {
+    "t": "keywords",
+    "p": "Reescribí para que se entienda la relación y no se repita «el puente»: «El puente es viejo. Cerraron el puente.»",
+    "o": {
+     "ayuda": "Uní con un conector y usá un pronombre u omisión."
+    },
+    "r": {
+     "grupos": [
+      [
+       "por eso",
+       "así que",
+       "porque",
+       "como",
+       "por lo tanto",
+       "entonces"
+      ],
+      [
+       "lo cerraron",
+       "lo han cerrado",
+       "fue cerrado",
+       "está cerrado",
+       "cerrado"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "Ejemplo: El puente es viejo, por eso lo cerraron.",
+    "n": "aplicar"
+   }
+  ],
+  "5": [
+   {
     "t": "tap_text",
-    "p": "Tocá el pronombre que reemplaza a Sofía: «Sofía llegó tarde y ella se disculpó».",
+    "p": "Detective de la cohesión: tocá las dos oraciones que rompen este texto.",
     "o": {
      "segmentos": [
-      "Sofía",
-      "llegó",
-      "tarde",
-      "y",
+      "El sábado limpiamos la plaza.",
+      "Primero juntamos los papeles.",
+      "En cambio los papeles papeles estaban.",
+      "Después pintamos dos bancos.",
+      "La capital de Francia es París.",
+      "Al final, el lugar quedó renovado."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2,
+      4
+     ]
+    },
+    "e": "Una no se entiende y la otra cambia de tema.",
+    "n": "error"
+   },
+   {
+    "t": "tokens",
+    "p": "[[oracion:Aclaración inicial,Idea principal,Consecuencia]] Armá una oración clara sobre el partido. Sobra una ficha.",
+    "o": {
+     "fichas": [
+      "jugamos el partido",
+      "sin embargo porque,",
+      "Aunque hacía frío,",
+      "y por eso entramos en calor."
+     ]
+    },
+    "r": {
+     "soluciones": [
+      [
+       "Aunque hacía frío,",
+       "jugamos el partido",
+       "y por eso entramos en calor."
+      ]
+     ]
+    },
+    "e": "La concesión abre y la consecuencia cierra.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "En un cuento hay varias maneras de no repetir «la tortuga». Clasificalas.",
+    "o": {
+     "elementos": [
       "ella",
-      "se",
-      "disculpó"
+      "el reptil",
+      "la lenta viajera del caparazón",
+      "el animal"
+     ],
+     "categorias": [
+      "Pronombre",
+      "Palabra general",
+      "Descripción"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "ella": "Pronombre",
+      "el reptil": "Palabra general",
+      "la lenta viajera del caparazón": "Descripción",
+      "el animal": "Palabra general"
+     }
+    },
+    "e": "Mirá cómo remite cada expresión.",
+    "n": "analizar"
+   },
+   {
+    "t": "short_answer",
+    "p": "«Leímos el cuento, ___ nos gustó mucho el final.» Falta un conector de suma de una sola palabra, que empieza con «a». Escribilo.",
+    "r": {
+     "acepta": [
+      "además",
+      "ademas"
+     ]
+    },
+    "e": "«Además» suma una idea.",
+    "n": "aplicar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "fill_blank",
+    "p": "Completá con «porque» o «por eso»: «No pudimos acampar ___ el suelo estaba inundado; ___ volvimos temprano».",
+    "r": {
+     "huecos": [
+      [
+       "porque"
+      ],
+      [
+       "por eso"
+      ]
+     ]
+    },
+    "e": "Primero va la causa y después el resultado.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "matching",
+    "p": "Uní cada par de ideas con la relación que hay entre ellas.",
+    "o": {
+     "izquierda": [
+      "Hacía calor / abrimos las ventanas",
+      "Es chico / entran todos",
+      "Canta / toca el teclado",
+      "Se lavó las manos / se sentó a comer"
+     ],
+     "derecha": [
+      "orden en el tiempo",
+      "suma",
+      "oposición",
+      "consecuencia"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Hacía calor / abrimos las ventanas": "consecuencia",
+      "Es chico / entran todos": "oposición",
+      "Canta / toca el teclado": "suma",
+      "Se lavó las manos / se sentó a comer": "orden en el tiempo"
+     }
+    },
+    "e": "Pensá cómo se vinculan las dos ideas.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "«Llegamos y entonces comimos y entonces jugamos y entonces volvimos.» ¿Qué mejora conviene?",
+    "o": [
+     "Variar los enlaces y sacar los que no aportan",
+     "Agregar «entonces» también al comienzo",
+     "Quitar todos los verbos para acortar"
+    ],
+    "r": {
+     "correcta": "Variar los enlaces y sacar los que no aportan"
+    },
+    "e": "La repetición cansa y no precisa la relación.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "short_answer",
+    "p": "«Mi vecino adoptó una gata y la bautizó Nube.» ¿A qué sustantivo remite «la»?",
+    "r": {
+     "acepta": [
+      "gata",
+      "a la gata",
+      "la gata",
+      "una gata"
+     ]
+    },
+    "e": "«La» remite a la gata.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "classify",
+    "p": "¿Qué recurso evita repetir en cada caso?",
+    "o": {
+     "elementos": [
+      "Yo ordené los libros; Teo, las carpetas",
+      "Trajo un violín y afinó el instrumento",
+      "Corrió hasta la esquina y frenó",
+      "Busqué mi campera y la encontré"
+     ],
+     "categorias": [
+      "Elipsis",
+      "Pronombre",
+      "Palabra general"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Yo ordené los libros; Teo, las carpetas": "Elipsis",
+      "Busqué mi campera y la encontré": "Pronombre",
+      "Trajo un violín y afinó el instrumento": "Palabra general",
+      "Corrió hasta la esquina y frenó": "Elipsis"
+     }
+    },
+    "e": "Mirá si se omite, se reemplaza o se generaliza.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "«El entrenador habló con el arquero porque estaba preocupado.» ¿Cuál es el problema?",
+    "o": [
+     "No se sabe cuál de los dos estaba preocupado",
+     "Falta repetir la palabra «habló»",
+     "No se puede usar «porque» en una oración"
+    ],
+    "r": {
+     "correcta": "No se sabe cuál de los dos estaba preocupado"
+    },
+    "e": "Hay que aclarar quién sentía preocupación.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "¿Qué oración está bien puntuada?",
+    "o": [
+     "Por último, guardamos las sillas.",
+     "Por, último guardamos las sillas.",
+     "Por último guardamos, las sillas."
+    ],
+    "r": {
+     "correcta": "Por último, guardamos las sillas."
+    },
+    "e": "La coma sigue al conector inicial.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "tap_text",
+    "p": "Delfi puso una coma que no corresponde. Tocá la palabra que la tiene pegada de más.",
+    "o": {
+     "segmentos": [
+      "Ayer,",
+      "las",
+      "chicas",
+      "del",
+      "coro,",
+      "cantaron",
+      "en",
+      "la",
+      "plaza."
      ],
      "modo": "palabras"
     },
@@ -841,602 +2372,122 @@
       4
      ]
     },
-    "e": "Ella remite a Sofía."
-   },
-   {
-    "t": "matching",
-    "p": "Uní cada recurso con su ejemplo.",
-    "o": {
-     "izquierda": [
-      "Pronombre",
-      "Sinónimo",
-      "Palabra general",
-      "Elipsis"
-     ],
-     "derecha": [
-      "Lo leí",
-      "Hogar por casa",
-      "El animal por el perro",
-      "Llegó y saludó"
-     ]
-    },
-    "r": {
-     "pares": {
-      "Pronombre": "Lo leí",
-      "Sinónimo": "Hogar por casa",
-      "Palabra general": "El animal por el perro",
-      "Elipsis": "Llegó y saludó"
-     }
-    },
-    "e": "Recursos para no repetir."
+    "e": "No va coma entre el sujeto y el verbo.",
+    "n": "error"
    }
   ],
-  "3": [
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "«Mi curso preparó afiches, folletos y carteles; el otro, la radio abierta.» ¿Para qué está el punto y coma?",
+    "o": [
+     "Para separar dos grupos que no conviene mezclar",
+     "Para anunciar una cita textual que viene después",
+     "Para cerrar el texto antes de otro párrafo"
+    ],
+    "r": {
+     "correcta": "Para separar dos grupos que no conviene mezclar"
+    },
+    "e": "El primer grupo ya tiene comas.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multi_select",
+    "p": "Un texto habla primero de cómo es un faro y después de la vida de quien lo cuida. Elegí las DOS decisiones adecuadas.",
+    "o": [
+     "Poner punto final antes del segundo tema",
+     "Empezar el segundo párrafo anunciando de quién va a hablar",
+     "Unir todo con comas en una sola oración",
+     "Hacer punto y aparte al pasar al segundo tema"
+    ],
+    "r": {
+     "correctas": [
+      "Hacer punto y aparte al pasar al segundo tema",
+      "Empezar el segundo párrafo anunciando de quién va a hablar"
+     ]
+    },
+    "e": "Cambia la idea principal, así que cambia el párrafo.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
    {
     "t": "ordering",
-    "p": "Ordená de menor a mayor la pausa que marcan.",
+    "p": "Ordená la revisión de un informe.",
     "o": [
-     "Punto y aparte",
-     "Coma",
-     "Punto y seguido"
+     "Ajustar comas y puntos",
+     "Reemplazar las repeticiones que cansan",
+     "Leer para ver si el sentido general se entiende",
+     "Corregir la relación que marca cada conector",
+     "Releer completa la versión nueva"
     ],
     "r": {
      "orden": [
-      "Coma",
-      "Punto y seguido",
-      "Punto y aparte"
+      "Leer para ver si el sentido general se entiende",
+      "Corregir la relación que marca cada conector",
+      "Reemplazar las repeticiones que cansan",
+      "Ajustar comas y puntos",
+      "Releer completa la versión nueva"
      ]
     },
-    "e": "Coma, punto y seguido, punto y aparte."
-   },
-   {
-    "t": "multi_select",
-    "p": "¿Dónde va coma?",
-    "o": [
-     "Después de «sin embargo»",
-     "Entre las frutas de una enumeración",
-     "Entre el sujeto y el verbo",
-     "Antes de una aclaración"
-    ],
-    "r": {
-     "correctas": [
-      "Después de «sin embargo»",
-      "Entre las frutas de una enumeración",
-      "Antes de una aclaración"
-     ]
-    },
-    "e": "No se separa el sujeto del verbo."
+    "e": "Se revisa un aspecto por vez.",
+    "n": "aplicar"
    }
   ],
-  "4": [
+  [
+   4,
    {
     "t": "keywords",
-    "p": "Reescribí este texto mejorando la cohesión: «Fui al parque. Fui con mi hermano. Mi hermano llevó la pelota. Jugamos. Nos cansamos».",
+    "p": "Mejorá este texto: «Nico perdió el colectivo. Nico llegó tarde.» Usá un conector y no repitas el nombre.",
     "o": {
-     "ayuda": "Usá conectores, pronombres o elipsis y buena puntuación."
+     "ayuda": "Uní las dos ideas mostrando la relación."
     },
-    "r": "Texto reescrito con conectores, pronombres o elipsis para evitar repeticiones, puntuación correcta y un párrafo coherente.",
-    "e": "Se evalúa cohesión y puntuación."
-   },
-   {
-    "t": "tap_text",
-    "p": "Tocá el conector de consecuencia: «Estudié mucho; por eso aprobé».",
-    "o": {
-     "segmentos": [
-      "Estudié",
-      "mucho;",
-      "por",
-      "eso",
-      "aprobé"
+    "r": {
+     "grupos": [
+      [
+       "por eso",
+       "así que",
+       "porque",
+       "como",
+       "por lo tanto",
+       "entonces"
+      ],
+      [
+       "perdió",
+       "perder"
+      ],
+      [
+       "tarde"
+      ]
      ],
-     "modo": "palabras"
+     "minimo": 3
     },
-    "r": {
-     "tocar": [
-      2,
-      3
-     ]
-    },
-    "e": "Por eso expresa consecuencia."
-   }
-  ],
-  "5": [
-   {
-    "t": "multiple_choice",
-    "p": "Relámpago. «Sin embargo» expresa…",
-    "o": [
-     "Oposición",
-     "Causa",
-     "Orden"
-    ],
-    "r": {
-     "correcta": "Oposición"
-    },
-    "e": "Contrasta.",
-    "tiempo": 20
-   },
-   {
-    "t": "true_false",
-    "p": "Relámpago. Repetir una palabra sin necesidad mejora el texto.",
-    "o": [
-     "Verdadero",
-     "Falso"
-    ],
-    "r": {
-     "correcta": "Falso"
-    },
-    "e": "Cansa al lector.",
-    "tiempo": 20
-   },
-   {
-    "t": "multiple_choice",
-    "p": "Relámpago. El punto y aparte cierra un…",
-    "o": [
-     "Párrafo",
-     "Verso",
-     "Título"
-    ],
-    "r": {
-     "correcta": "Párrafo"
-    },
-    "e": "Nueva idea.",
-    "tiempo": 20
-   },
-   {
-    "t": "true_false",
-    "p": "Relámpago. Un párrafo desarrolla una idea principal.",
-    "o": [
-     "Verdadero",
-     "Falso"
-    ],
-    "r": {
-     "correcta": "Verdadero"
-    },
-    "e": "Una idea por párrafo.",
-    "tiempo": 20
-   }
-  ]
- },
- "examen": [
-  [
-   1,
-   {
-    "t": "multiple_choice",
-    "p": "La cohesión es…",
-    "o": [
-     "Lo que enlaza las partes de un texto",
-     "Un tipo de letra",
-     "Una rima",
-     "Un resumen"
-    ],
-    "r": {
-     "correcta": "Lo que enlaza las partes de un texto"
-    },
-    "e": "Hace que fluya."
-   }
-  ],
-  [
-   1,
-   {
-    "t": "multiple_choice",
-    "p": "«Por eso» expresa…",
-    "o": [
-     "Consecuencia",
-     "Oposición",
-     "Causa",
-     "Orden"
-    ],
-    "r": {
-     "correcta": "Consecuencia"
-    },
-    "e": "Resultado."
-   }
-  ],
-  [
-   1,
-   {
-    "t": "true_false",
-    "p": "Hace falta un conector en cada oración.",
-    "o": [
-     "Verdadero",
-     "Falso"
-    ],
-    "r": {
-     "correcta": "Falso"
-    },
-    "e": "Solo donde la relación no es obvia."
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "¿Qué evita repetir un sustantivo?",
-    "o": [
-     "Un pronombre",
-     "Un título",
-     "Una firma",
-     "Una tilde"
-    ],
-    "r": {
-     "correcta": "Un pronombre"
-    },
-    "e": "Reemplaza al sustantivo."
-   }
-  ],
-  [
-   2,
-   {
-    "t": "fill_blank",
-    "p": "«Hogar» por «casa» es un ___ .",
-    "o": [],
-    "r": {
-     "huecos": [
-      [
-       "sinonimo",
-       "sinónimo"
-      ]
-     ]
-    },
-    "e": "Significado parecido."
-   }
-  ],
-  [
-   2,
-   {
-    "t": "true_false",
-    "p": "La elipsis omite una palabra que se entiende.",
-    "o": [
-     "Verdadero",
-     "Falso"
-    ],
-    "r": {
-     "correcta": "Verdadero"
-    },
-    "e": "Por contexto."
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "El signo que cierra un párrafo es…",
-    "o": [
-     "Punto y aparte",
-     "Coma",
-     "Dos puntos",
-     "Punto y coma"
-    ],
-    "r": {
-     "correcta": "Punto y aparte"
-    },
-    "e": "Nueva idea."
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multi_select",
-    "p": "Usos de la coma:",
-    "o": [
-     "Enumerar",
-     "Después de un conector",
-     "Separar sujeto y verbo",
-     "Aclarar"
-    ],
-    "r": {
-     "correctas": [
-      "Enumerar",
-      "Después de un conector",
-      "Aclarar"
-     ]
-    },
-    "e": "No se separa sujeto y verbo."
-   }
-  ],
-  [
-   3,
-   {
-    "t": "true_false",
-    "p": "Un párrafo desarrolla muchas ideas distintas.",
-    "o": [
-     "Verdadero",
-     "Falso"
-    ],
-    "r": {
-     "correcta": "Falso"
-    },
-    "e": "Una idea principal."
+    "e": "Ejemplo: Nico perdió el colectivo, por eso llegó tarde.",
+    "n": "aplicar"
    }
   ],
   [
    4,
    {
     "t": "multiple_choice",
-    "p": "Para revisar la cohesión conviene…",
+    "p": "Al revisar, Zoe borró todas las veces que decía «Ana» y ahora no se entiende si habla de Ana o de su tía. ¿Qué debe hacer?",
     "o": [
-     "Una pasada por vez",
-     "Todo a la vez",
-     "No leer",
-     "Cambiar el título"
+     "Volver a nombrar donde hace falta para evitar la confusión",
+     "Dejarlo así, porque toda repetición está mal",
+     "Agregar muchos pronombres iguales en cada oración"
     ],
     "r": {
-     "correcta": "Una pasada por vez"
+     "correcta": "Volver a nombrar donde hace falta para evitar la confusión"
     },
-    "e": "Con un objetivo cada vez."
-   }
-  ],
-  [
-   4,
-   {
-    "t": "multi_select",
-    "p": "Se revisa:",
-    "o": [
-     "Conectores",
-     "Repeticiones",
-     "Párrafos",
-     "Color del papel"
-    ],
-    "r": {
-     "correctas": [
-      "Conectores",
-      "Repeticiones",
-      "Párrafos"
-     ]
-    },
-    "e": "El papel no cuenta."
-   }
-  ],
-  [
-   4,
-   {
-    "t": "fill_blank",
-    "p": "Los recursos que evitan repetir son los pronombres y los ___ .",
-    "o": [],
-    "r": {
-     "huecos": [
-      [
-       "sinonimos",
-       "sinónimos"
-      ]
-     ]
-    },
-    "e": "Y la elipsis."
-   }
-  ],
-  [
-   4,
-   {
-    "t": "true_false",
-    "p": "Al reescribir se puede cambiar el sentido del texto.",
-    "o": [
-     "Verdadero",
-     "Falso"
-    ],
-    "r": {
-     "correcta": "Falso"
-    },
-    "e": "Se mejora la forma."
+    "e": "Algunas repeticiones ayudan.",
+    "n": "error"
    }
   ]
  ],
- "mudado": [
-  {
-   "de": "Lengua 1 · misión 1 · nivel 3 · pantalla «Oración y párrafo»",
-   "para": "cohesión",
-   "nota": "oración y párrafo; puntos",
-   "tema": {
-    "titulo": "Oración y párrafo",
-    "ejemplo": {
-     "motor": "marcar",
-     "p": {
-      "rotulo": "Párrafo",
-      "items": [
-       {
-        "nombre": "La tormenta",
-        "texto": "{{El|Mayúscula: empieza una oración.}} cielo se puso negro de golpe{{.|Punto seguido: termina una oración y la idea sigue.}} En diez minutos se cortó la luz en todo el barrio{{.|Punto y aparte: se cierra la idea del párrafo.}}",
-        "cierre": "Un párrafo = varias oraciones sobre una misma idea."
-       },
-       {
-        "nombre": "El recreo",
-        "texto": "{{En|Mayúscula al empezar.}} el recreo jugamos al quemado{{.|Punto seguido.}} {{Siempre|Después del punto, mayúscula otra vez.}} gana el equipo de Lautaro{{.|Punto y aparte: terminó el párrafo.}}",
-        "cierre": "Cada oración tiene sentido completo."
-       }
-      ]
-     }
-    },
-    "ejercicio": {
-     "motor": "puntuar_x",
-     "p": {
-      "consigna": "Tocá entre las palabras para poner el punto donde termina cada oración.",
-      "signos": [
-       "",
-       "."
-      ],
-      "items": [
-       {
-        "texto": "Mi hermano tiene un loro verde[[.]] El loro repite todo lo que oye[[.]]"
-       },
-       {
-        "texto": "Ayer fuimos al río[[.]] El agua estaba helada[[.]] Igual nos metimos[[.]]"
-       },
-       {
-        "texto": "La biblioteca abre temprano[[.]] Los martes hay lectura de cuentos[[.]]"
-       }
-      ]
-     }
-    },
-    "explicacion": [
-     {
-      "tipo": "definicion",
-      "titulo": "Oración y párrafo",
-      "texto": "La oración es un conjunto de palabras con sentido completo, que empieza con mayúscula y termina en punto; el párrafo agrupa oraciones sobre una misma idea."
-     },
-     {
-      "tipo": "parrafo",
-      "texto": "El punto seguido separa oraciones que siguen hablando de lo mismo. El punto y aparte avisa que esa idea terminó y que el texto cambia de tema, por eso conviene empezar el párrafo nuevo con sangría."
-     },
-     {
-      "tipo": "lista",
-      "items": [
-       "Mayúscula al empezar cada oración.",
-       "Punto seguido: la idea continúa.",
-       "Punto y aparte: empieza otra idea."
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "de": "Lengua 1 · misión 1 · nivel 3 · pantalla «Conectores: unir ideas»",
-   "para": "cohesión",
-   "nota": "conectores de adición, oposición, causa y consecuencia",
-   "tema": {
-    "titulo": "Conectores: unir ideas",
-    "ejemplo": {
-     "motor": "conectores",
-     "p": {
-      "items": [
-       {
-        "relacion": "adición",
-        "a": "Juego al vóley",
-        "b": "voy a clases de guitarra",
-        "ok": [
-         "y",
-         "además"
-        ],
-        "mal": [
-         "porque"
-        ],
-        "porque_mal": "No hay ninguna causa entre las dos cosas."
-       },
-       {
-        "relacion": "oposición",
-        "a": "Me encanta leer",
-        "b": "este libro no lo pude terminar",
-        "ok": [
-         "pero",
-         "sin embargo"
-        ],
-        "mal": [
-         "por eso"
-        ],
-        "porque_mal": "Haría pensar que no terminarlo es consecuencia de que te guste leer."
-       },
-       {
-        "relacion": "causa",
-        "a": "Llegué tarde",
-        "b": "se rompió el colectivo",
-        "ok": [
-         "porque",
-         "ya que"
-        ],
-        "mal": [
-         "pero"
-        ],
-        "porque_mal": "Las ideas no se oponen: una explica la otra."
-       },
-       {
-        "relacion": "consecuencia",
-        "a": "Ensayamos todos los días",
-        "b": "la obra salió perfecta",
-        "ok": [
-         "por eso",
-         "entonces"
-        ],
-        "mal": [
-         "aunque"
-        ],
-        "porque_mal": "El buen resultado no se opone al ensayo: es su efecto."
-       }
-      ]
-     }
-    },
-    "ejercicio": {
-     "motor": "relacion_x",
-     "p": {
-      "relaciones": [
-       "adición",
-       "oposición",
-       "causa",
-       "consecuencia"
-      ],
-      "items": [
-       {
-        "a": "Estudié toda la semana",
-        "b": "la prueba me salió muy bien",
-        "relacion": "consecuencia",
-        "ok": [
-         "por eso",
-         "entonces"
-        ],
-        "mal": [
-         "pero",
-         "porque"
-        ]
-       },
-       {
-        "a": "El perro ladró toda la noche",
-        "b": "había un gato en el techo",
-        "relacion": "causa",
-        "ok": [
-         "porque",
-         "ya que"
-        ],
-        "mal": [
-         "por eso",
-         "además"
-        ]
-       },
-       {
-        "a": "Hacía mucho frío",
-        "b": "salimos a andar en bici",
-        "relacion": "oposición",
-        "ok": [
-         "pero",
-         "sin embargo"
-        ],
-        "mal": [
-         "porque",
-         "entonces"
-        ]
-       },
-       {
-        "a": "La casa tiene patio",
-        "b": "tiene una huerta al fondo",
-        "relacion": "adición",
-        "ok": [
-         "y",
-         "además"
-        ],
-        "mal": [
-         "pero",
-         "porque"
-        ]
-       }
-      ]
-     }
-    },
-    "explicacion": [
-     {
-      "tipo": "definicion",
-      "titulo": "Conector",
-      "texto": "Un conector es una palabra o expresión que une ideas y muestra qué relación hay entre ellas: suma, oposición, causa o consecuencia."
-     },
-     {
-      "tipo": "parrafo",
-      "texto": "Elegir mal el conector cambia el sentido del texto. Antes de escribirlo hay que preguntarse cómo se relacionan las dos ideas: si una explica la otra, si se oponen o si simplemente se agregan."
-     },
-     {
-      "tipo": "lista",
-      "items": [
-       "Sumar: y, también, además.",
-       "Oponer: pero, sin embargo. Causa: porque, ya que.",
-       "Consecuencia: por eso, entonces."
-      ]
-     }
-    ]
-   }
-  }
- ]
+ "actualizar_preguntas": true
 }
