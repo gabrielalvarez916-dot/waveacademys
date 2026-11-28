@@ -30,7 +30,18 @@
      [[rele:cerrada|abierta]]     relé con la llave en esa posición (la lámpara no se muestra encendida)
      [[termostato:15,20]]         temperatura y límite (no dice si la estufa se enciende)
      [[tarjeta:3]]                tarjeta perforada con la columna 1 a 6 marcada (no dice qué se mueve)
-     [[brazo_robot:3]]            brazo con 2 a 4 articulaciones marcadas y botón Mover */
+     [[brazo_robot:3]]            brazo con 2 a 4 articulaciones marcadas y botón Mover
+   Electrónica y robots:
+     [[protoboard:a3,e3]]         dos puntos en la protoboard (filas a-j, columnas 1-10): multiple_choice (¿conectados?)
+     [[serie_led:cerrado|abierto]] circuito pila-pulsador-resistencia-LED sin mostrar si enciende
+     [[armar_circuito:pulsador]]  short_answer, respuesta: enciende · el alumno une los bornes y toca Probar ("pulsador" es opcional)
+     [[puente_h:der|izq]]         puente H con dos interruptores cerrados (sin la flecha de giro)
+     [[servo:135]]                ángulo del brazo (0, 45, 90, 135, 180)
+     [[ultrasonido:68]]           esquema de ida y vuelta, sin la distancia (el tiempo va en la consigna)
+     [[ruedas:1,0.4]]             robot con las flechas de cada rueda (1, 0.4, 0, -1)
+     [[seguidor:1,0]]             sensores del seguidor de línea (izq, der: 1 = ve negro)
+     [[robot_grilla:0,3,N|3,0|1,1;2,2]]  short_answer, respuesta: llego · salida columna,fila,rumbo (N S E O) | meta | paredes.
+                                  Grilla de 5×4 (columnas 0-4, filas 0-3). El alumno arma el programa y toca Probar; vale cualquier camino que llegue. */
 (function () {
   'use strict';
   var A = {}, NOMBRE = {};
@@ -102,6 +113,48 @@
   reg('tarjeta', '🎟️', 'Leé la tarjeta perforada', function (blk, arg) { var t = T(), c = parseInt(arg, 10); if (!t || !(c >= 1 && c <= 6)) return; mirar(blk, sinRespuesta(t.tarjeta(c - 1)), 'Agujero oscuro = se mueve esa pieza.'); });
   reg('brazo_robot', '🦾', 'Mirá el brazo robot', function (blk, arg) { var t = T(), n = parseInt(arg, 10); if (!t || !(n >= 2 && n <= 4)) return; mirar(blk, H().nat.tec.anim(function (a) { return t.brazo(n, a, 1); }, 30), 'Cada punto rojo es una articulación que se mueve sola.'); });
 
+  // ---------- electrónica y robots ----------
+  reg('protoboard', '🔌', '¿Están conectados?', function (blk, arg) { var t = T(), q = String(arg || '').split(',').map(norm); if (!t || q.length !== 2 || q.some(function (x) { return !/^[a-j]([1-9]|10)$/.test(x); })) return; mirar(blk, t.proto(q), 'Mirá los dos puntos de color.'); });
+  reg('serie_led', '💡', 'Mirá el circuito', function (blk, arg) { var t = T(), v = norm(arg); if (!t || ['cerrado', 'abierto'].indexOf(v) < 0) return; mirar(blk, t.serie({ cerrado: v === 'cerrado', mudo: 1, apagado: 1 }), 'Seguí el camino desde las pilas.'); });
+  reg('puente_h', '🔀', 'Leé el puente H', function (blk, arg) { var t = T(), v = norm(arg); if (!t || ['der', 'izq'].indexOf(v) < 0) return; mirar(blk, t.puenteH(v, 1).replace(/ ✔/g, ''), 'Los interruptores derechos están cerrados.'); });
+  reg('servo', '🎚️', 'Leé el ángulo', function (blk, arg) { var t = T(), a = Number(arg); if (!t || [0, 45, 90, 135, 180].indexOf(a) < 0) return; mirar(blk, t.servo(a), 'Mirá el brazo del servo.'); });
+  reg('ruedas', '🛞', '¿Hacia dónde va?', function (blk, arg) { var t = T(), q = String(arg || '').split(',').map(Number); if (!t || q.length !== 2 || q.some(function (x) { return !(x >= -1 && x <= 1); })) return; mirar(blk, t.ruedas(q[0], q[1]), 'Las flechas muestran cómo gira cada rueda. El frente es hacia arriba.'); });
+  reg('seguidor', '〰️', 'El seguidor de línea', function (blk, arg) { var t = T(), q = String(arg || '').split(',').map(Number); if (!t || q.length !== 2 || (q[0] && q[1])) return; mirar(blk, t.linea(!!q[0], !!q[1]), 'Mirá qué ve cada sensor.'); });
+
+  // armar un circuito en serie: se tocan dos bornes para poner un cable; "Probar" revisa que quede UN solo camino
+  reg('armar_circuito', '🔋', 'Armá el circuito', function (blk, arg) { var inp = blk.querySelector('input.mt-txt'); if (!inp) return; var conP = norm(arg) === 'pulsador';
+    var P = [{ id: 'pila', n: 'pilas', e: '🔋', b: ['+', '−'] }, { id: 'res', n: 'resistencia', e: '〰️', b: ['a', 'b'] }, { id: 'led', n: 'LED', e: '💡', b: ['+', '−'] }]; if (conP) P.splice(1, 0, { id: 'pul', n: 'pulsador', e: '🔘', b: ['a', 'b'] });
+    var cab = [], sel = null; (inp.closest('.nu-fila') || inp).classList.add('an-oculto'); var w = caja('Para poner un cable, tocá un borne y después otro. Tiene que quedar un solo camino. El LED tiene polaridad: su + va hacia el + de las pilas.'); despues(blk, w); var z = mk('div', 'atc-circ'); w.appendChild(z);
+    var POS = conP ? { pila: [60, 130], pul: [180, 44], res: [300, 130], led: [180, 214] } : { pila: [60, 130], res: [180, 44], led: [300, 130] };
+    function pos(k) { var q = k.split(':'), p = POS[q[0]], vert = q[0] === 'pila' || (conP ? q[0] === 'res' : q[0] === 'led'), i = +q[1]; return vert ? [p[0], p[1] + (i ? 40 : -40)] : [p[0] + (i ? 46 : -46) * (conP && q[0] === 'led' ? -1 : 1), p[1]]; }
+    function pintar(msg, ok) { var s = ''; cab.forEach(function (c, i) { var a = pos(c[0]), b = pos(c[1]); s += '<g data-x="' + i + '"><line x1="' + a[0] + '" y1="' + a[1] + '" x2="' + b[0] + '" y2="' + b[1] + '" stroke="#C2552E" stroke-width="5" stroke-linecap="round"/></g>'; });
+      P.forEach(function (c) { var p = POS[c.id]; s += '<rect x="' + (p[0] - 34) + '" y="' + (p[1] - 24) + '" width="68" height="48" rx="9" fill="' + (ok && c.id === 'led' ? '#FFF176' : '#E0F2F1') + '" stroke="#253638" stroke-width="2"/><text x="' + p[0] + '" y="' + (p[1] - 1) + '" text-anchor="middle" font-size="18">' + c.e + '</text><text x="' + p[0] + '" y="' + (p[1] + 17) + '" text-anchor="middle" font-size="11" font-weight="800">' + c.n + '</text>';
+        c.b.forEach(function (n, i) { var k = c.id + ':' + i, q = pos(k); s += '<g data-b="' + k + '" data-toca="1" style="cursor:pointer"><circle cx="' + q[0] + '" cy="' + q[1] + '" r="13" fill="' + (sel === k ? '#FFCA28' : '#fff') + '" stroke="#087E83" stroke-width="3"/><text x="' + q[0] + '" y="' + (q[1] + 4) + '" text-anchor="middle" font-size="13" font-weight="900">' + (n === 'a' || n === 'b' ? '' : n) + '</text></g>'; }); });
+      z.innerHTML = '<svg viewBox="0 0 360 260" style="width:100%;max-width:440px;touch-action:manipulation">' + s + '</svg><p class="atc-bots"><button type="button" class="an-btn" data-a="probar">▶ Probar</button> <button type="button" class="an-btn" data-a="borrar">↺ Sacar los cables</button></p>' + (msg ? '<p class="atc-msg">' + msg + '</p>' : ''); }
+    function revisar() { var n = {}; cab.forEach(function (c) { (n[c[0]] = n[c[0]] || []).push(c[1]); (n[c[1]] = n[c[1]] || []).push(c[0]); });
+      var todos = []; P.forEach(function (c) { todos.push(c.id + ':0', c.id + ':1'); }); if (cab.length < P.length || todos.some(function (k) { return !n[k]; })) return [false, 'Quedó algún borne sin cable: el camino está abierto.']; if (todos.some(function (k) { return n[k].length !== 1; })) return [false, 'Hay un borne con dos cables. Tiene que ser un solo camino.'];
+      // recorrido desde el + de las pilas, atravesando cada pieza
+      var k = 'pila:0', visto = {}, entraLed = null, pasos = 0; while (pasos++ < 10) { var d = n[k][0], q = d.split(':'); if (q[0] === 'pila') break; if (visto[q[0]]) break; visto[q[0]] = 1; if (q[0] === 'led') entraLed = q[1]; k = q[0] + ':' + (1 - +q[1]); }
+      var cuantos = Object.keys(visto).length; if (cuantos !== P.length - 1 || n[k][0] !== 'pila:1') return [false, n[k][0] === 'pila:1' ? 'La corriente puede volver a las pilas sin pasar por todas las piezas.' : 'Ese camino no vuelve al otro borne de las pilas.']; if (entraLed !== '0') return [false, 'El camino está completo, pero el LED quedó al revés.']; return [true, '¡El LED enciende!']; }
+    z.addEventListener('click', function (e) { var b = e.target.closest('[data-b]'), a = e.target.closest('[data-a]'), x = e.target.closest('[data-x]');
+      if (b) { var k = b.getAttribute('data-b'); if (!sel) sel = k; else if (sel === k) sel = null; else if (sel.split(':')[0] === k.split(':')[0]) sel = k; else { cab.push([sel, k]); sel = null; sonar('click'); } setVal(inp, ''); pintar(); }
+      else if (x) { cab.splice(+x.getAttribute('data-x'), 1); setVal(inp, ''); pintar('Sacaste un cable.'); }
+      else if (a) { if (a.getAttribute('data-a') === 'borrar') { cab = []; sel = null; setVal(inp, ''); pintar(); } else { var r = revisar(); setVal(inp, r[0] ? 'enciende' : 'no enciende'); sonar(r[0] ? 'bien' : 'click'); pintar(r[1], r[0]); } } });
+    pintar(); });
+
+  // robot en la grilla: el alumno arma el programa
+  reg('robot_grilla', '🤖', 'Programá el robot', function (blk, arg) { var inp = blk.querySelector('input.mt-txt'), q = String(arg || '').split('|'); if (!inp || q.length < 2) return; var ini = q[0].split(','), meta = q[1].split(',').map(Number), R = ['N', 'E', 'S', 'O'], r0 = R.indexOf(String(ini[2] || '').trim().toUpperCase()), muros = String(q[2] || '').split(';').filter(Boolean).map(function (x) { return x.split(',').map(Number).join(','); });
+    var x0 = +ini[0], y0 = +ini[1]; function dentro(x, y) { return x >= 0 && x < 5 && y >= 0 && y < 4; } if (r0 < 0 || !dentro(x0, y0) || !dentro(meta[0], meta[1])) return;
+    var prog = [], corre = false, TXT = { A: '⬆️ avanzar', I: '↺ girar a la izquierda', D: '↻ girar a la derecha' }; (inp.closest('.nu-fila') || inp).classList.add('an-oculto'); var w = caja('Tocá las órdenes para armar el programa y llevá al robot hasta la bandera. Después tocá Probar.'); despues(blk, w); var z = mk('div', 'atc-circ'); w.appendChild(z);
+    function pintar(x, y, r, paso, msg) { var s = ''; for (var j = 0; j < 4; j++) for (var i = 0; i < 5; i++) s += '<rect x="' + (i * 60 + 2) + '" y="' + (j * 60 + 2) + '" width="58" height="58" rx="6" fill="' + (muros.indexOf(i + ',' + j) >= 0 ? '#8D6E63' : '#F1F8F7') + '" stroke="#9dbdb9" stroke-width="2"/>';
+      s += '<text x="' + (meta[0] * 60 + 31) + '" y="' + (meta[1] * 60 + 44) + '" text-anchor="middle" font-size="34">🏁</text><g transform="translate(' + (x * 60 + 31) + ' ' + (y * 60 + 31) + ') rotate(' + r * 90 + ')"><circle r="21" fill="#FFCA28" stroke="#253638" stroke-width="2.5"/><path d="M-10,2 L0,-14 L10,2 Z" fill="#253638"/><circle cx="-7" cy="9" r="3.5" fill="#253638"/><circle cx="7" cy="9" r="3.5" fill="#253638"/></g>';
+      z.innerHTML = '<svg viewBox="0 0 302 242" style="width:100%;max-width:360px">' + s + '</svg><p class="atc-bots">' + ['A', 'I', 'D'].map(function (k) { return '<button type="button" class="an-btn" data-c="' + k + '" data-toca="1">' + TXT[k] + '</button>'; }).join(' ') + '</p><ol class="atc-prog">' + prog.map(function (k, i) { return '<li' + (i === paso ? ' class="on"' : '') + '>' + TXT[k] + '</li>'; }).join('') + '</ol><p class="atc-bots"><button type="button" class="an-btn" data-a="probar"' + (prog.length ? '' : ' disabled') + '>▶ Probar</button> <button type="button" class="an-btn" data-a="atras">⌫ Borrar la última</button> <button type="button" class="an-btn" data-a="borrar">↺ Empezar de nuevo</button></p>' + (msg ? '<p class="atc-msg">' + msg + '</p>' : ''); }
+    function probar() { corre = true; var x = x0, y = y0, r = r0, i = 0; function fin(ok, msg) { corre = false; setVal(inp, ok ? 'llego' : 'no llego'); sonar(ok ? 'bien' : 'click'); pintar(x, y, r, -1, msg); }
+      function paso() { if (!w.isConnected) return; if (i >= prog.length) return fin(x === meta[0] && y === meta[1], x === meta[0] && y === meta[1] ? '¡Llegó a la bandera!' : 'El programa terminó antes de la bandera.'); var k = prog[i]; if (k === 'I') r = (r + 3) % 4; else if (k === 'D') r = (r + 1) % 4; else { var nx = x + [0, 1, 0, -1][r], ny = y + [-1, 0, 1, 0][r]; if (!dentro(nx, ny) || muros.indexOf(nx + ',' + ny) >= 0) { pintar(x, y, r, i); return fin(false, 'En la orden ' + (i + 1) + ' chocó. Revisá esa parte.'); } x = nx; y = ny; } pintar(x, y, r, i); i++; setTimeout(paso, 380); } paso(); }
+    z.addEventListener('click', function (e) { if (corre) return; var c = e.target.closest('[data-c]'), a = e.target.closest('[data-a]'); if (c) { if (prog.length < 20) prog.push(c.getAttribute('data-c')); setVal(inp, ''); pintar(x0, y0, r0, -1); } else if (a) { var k = a.getAttribute('data-a'); if (k === 'probar') { if (prog.length) probar(); return; } if (k === 'atras') prog.pop(); else prog = []; setVal(inp, ''); pintar(x0, y0, r0, -1); } });
+    pintar(x0, y0, r0, -1); });
+  reg('ultrasonido', '📡', 'Calculá la distancia', function (blk, arg) { var t = T(), d = Number(arg); if (!t || !(d > 0 && d <= 400)) return; mirar(blk, t.ultra(d, 2), 'El sonido va hasta el objeto y vuelve.'); });
+
   // ---------- motor del banco ----------
   var RE = null;
   function re() { return RE || (RE = new RegExp('\\[\\[(' + Object.keys(A).join('|') + ')(?::([^\\]]*))?\\]\\]\\s*', 'g')); }
@@ -112,7 +165,7 @@
       try { A[m[1]](blk, m[2]); } catch (e) { if (window.console) console.warn('Actividad de Tecnología', m[1], e); } });
   }
   var css = document.createElement('style');
-  css.textContent = '.atc-marcos{display:grid;grid-template-columns:1fr 1fr;gap:8px}.atc-marcos button{border:3px solid #E3ECEA;border-radius:14px;background:#fff;font:inherit;font-weight:900;cursor:pointer;padding:6px}.atc-marcos button.nat-sel{border-color:#C2552E;background:#FFF3C4}.atc{text-align:center}.atc-vista svg{width:100%;max-width:440px}.atc-probar:disabled{opacity:.4;cursor:default}';
+  css.textContent = '.atc-marcos{display:grid;grid-template-columns:1fr 1fr;gap:8px}.atc-marcos button{border:3px solid #E3ECEA;border-radius:14px;background:#fff;font:inherit;font-weight:900;cursor:pointer;padding:6px}.atc-marcos button.nat-sel{border-color:#C2552E;background:#FFF3C4}.atc{text-align:center}.atc-vista svg{width:100%;max-width:440px}.atc-probar:disabled{opacity:.4;cursor:default}.atc-bots{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin:6px 0}.atc-msg{font-weight:800}.wvp .atc+*.an-oculto,.wvp input.an-oculto,.wvp .nu-fila.an-oculto{display:none!important}.atc-prog{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;list-style-position:inside;padding:0;margin:4px 0;min-height:1.6em}.atc-prog li{background:#E0F2F1;border-radius:8px;padding:2px 8px;font-weight:700}.atc-prog li.on{background:#FFD54F}';
   document.head.appendChild(css);
   var pend = false;
   function prog() { if (pend) return; pend = true; requestAnimationFrame(function () { pend = false; try { recorrer(); } catch (e) {} }); }
