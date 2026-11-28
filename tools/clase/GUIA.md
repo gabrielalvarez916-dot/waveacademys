@@ -143,6 +143,12 @@ Una lección = **un archivo** `tools/clase/lecciones/<slug>.json`. Al subirlo a 
 | zoom_planos | 4 | titulo? — **AUDIOVISUAL**: la cámara va de plano general a medio, primer plano y detalle |
 | camara_angulo | 3 | titulo? — **AUDIOVISUAL**: la cámara se mueve: normal, picado y contrapicado |
 | tres_puntos | 3 | titulo? — **AUDIOVISUAL**: se encienden luz principal, relleno y contraluz |
+| tipo_cambia | 3 | titulo?, palabra? — **DISEÑO**: la misma palabra con serif, sin serif y decorativa |
+| grilla_arma | 4 | titulo? — **DISEÑO**: columnas, título, imagen y texto se ordenan |
+| contraste_texto | 3 | titulo?, palabra? — **DISEÑO**: una palabra pasa de no verse a leerse bien |
+| turnos_debate | turnos | titulo?, turnos:[{lado:'favor'\|'contra', txt}] (2-6) — **DEBATE**: los turnos entran por cada lado |
+| refuta_pasos | 3 | titulo?, afirmacion, prueba, razonamiento — **DEBATE**: tres bloques que se apilan |
+| ganar_ganar | 3 | titulo?, a, b, acuerdo (textos cortos) — **DEBATE**: de dos posiciones a un acuerdo |
 
 Ejemplo completo: `lecciones/leccion-mat1-m1-n1.json`. Todas las plantillas en uso: `pruebas/prueba-banco.json` (`python tools/clase/armar.py prueba-banco`).
 

@@ -362,3 +362,29 @@ Dibujos propios. Cada uno con su práctica (`_x`).
 | `tipos_documental` | modos de documental | — |
 | `narrativa_interactiva` | decisiones ramificadas, mecánicas y relato | — |
 | `analisis_av` | cómo analizar una secuencia | — |
+
+## Arte V · diseño (js/leccion-banco-diseno.js) — 28/11/2026
+Dibujos propios. Cada uno con su práctica (`_x`).
+
+| Motor | Qué muestra | Parámetros (`p`) |
+|---|---|---|
+| `tipografia` | familias, interletrado y jerarquía | — |
+| `grilla_jerarquia` | retícula y orden de lectura | — |
+| `contraste_acceso` | contraste calculado según WCAG | — |
+| `identidad_visual` | versiones de una marca inventada | — |
+| `wireframe` | zonas de una pantalla | — |
+| `infografia` | partes y proceso de una infografía | — |
+| `pictogramas` | pictogramas y señalética | — |
+| `packaging` | del plano al envase | — |
+
+## Arte VI · debate y comunicación (argumento y falacias: bancos de Sociales) (js/leccion-banco-debate.js) — 28/11/2026
+Dibujos propios. Cada uno con su práctica (`_x`).
+
+| Motor | Qué muestra | Parámetros (`p`) |
+|---|---|---|
+| `estructura_debate` | turnos y tiempos de un formato de ejemplo | — |
+| `refutacion` | retomar, afirmación, prueba, razonamiento | — |
+| `moderar` | tareas de quien modera | — |
+| `negociacion` | posiciones, intereses y acuerdo | — |
+| `comunicacion_crisis` | mensaje clave y respuesta en crisis | — |
+| `comunicar_ciencia` | divulgar con claridad y rigor | — |

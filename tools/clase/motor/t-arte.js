@@ -1,5 +1,5 @@
 /* PLANTILLAS DE ARTE para las clases animadas (dibujos propios de las clases, distintos de los de la lección).
-   mezcla, circulo, perspectiva, luz, ritmo, teclado, onda_voz, curva_drama, niveles_cuerpo, zoom_planos, camara_angulo, tres_puntos. Pasos = frases de voz (ver tools/clase/revisar_pasos.py y GUIA.md). */
+   mezcla, circulo, perspectiva, luz, ritmo, teclado, onda_voz, curva_drama, niveles_cuerpo, zoom_planos, camara_angulo, tres_puntos, tipo_cambia, grilla_arma, contraste_texto, turnos_debate, refuta_pasos, ganar_ganar. Pasos = frases de voz (ver tools/clase/revisar_pasos.py y GUIA.md). */
 (function () {
   var w = W, C = w.C;
   // sonido propio (notas del teclado y golpes del ritmo), bajito para no tapar la voz
@@ -144,5 +144,53 @@
     F.forEach(function (f, i) { var dx = 960 - f[1], dy = 600 - f[2], m = Math.sqrt(dx * dx + dy * dy), nx = -dy / m * 110, ny = dx / m * 110;
       var haz = w.el('polygon', { points: f[1] + ',' + f[2] + ' ' + (960 + nx) + ',' + (600 + ny) + ' ' + (960 - nx) + ',' + (600 - ny), fill: f[3], opacity: 0 }, g); var p = w.pieza(g, f[1], f[2]); w.emoji(p, 0, 0, '💡', 110); w.txt(p, 0, 100, f[0], 40, f[3], { 'font-weight': 900 });
       B(i); if (!i) { w.IN(tl, ti, 0); w.IN(tl, suj, '<.1', { scale: .6, y: 0 }); w.IN(tl, cam, '<.1'); } w.IN(tl, p, '>', { scale: 0, y: 0 }); tl.to(haz, { opacity: f[4], duration: .7 }, '<.2'); });
+  } };
+  // =================== ARTE V y VI (diseño y debate) ===================
+  function caja2(p, x, y, an, al, fill) { return w.el('rect', { x: x, y: y, width: an, height: al, rx: 18, fill: fill }, p); }
+  function rotulos(g, L, y) { return L.map(function (s) { var p = w.pieza(g, 960, y); w.txt(p, 0, 0, s, 50, C.sol, { 'font-weight': 900 }); return p; }); }
+  function turnar(tl, R, i) { if (i) w.OUT(tl, R[i - 1], 0); w.IN(tl, R[i], i ? '<.2' : '<.2'); }
+
+  // tipo_cambia: {titulo, palabra} — 3 pasos: la misma palabra con serif, sin serif y decorativa
+  T.tipo_cambia = { n: function () { return 3; }, armar: function (g, tl, B, d) {
+    var ti = w.titulo(g, d.titulo || 'LA LETRA TAMBIÉN HABLA'), F = [['Georgia, serif', 'CON SERIF'], ['Arial, sans-serif', 'SIN SERIF'], ['Impact, fantasy', 'DECORATIVA']];
+    var P = F.map(function (f) { var p = w.pieza(g, 960, 600); var t = w.txt(p, 0, 60, d.palabra || 'Abecedario', 200, C.txt); t.setAttribute('font-family', f[0]); t.style.fontFamily = f[0]; return p; }), R = rotulos(g, F.map(function (f) { return f[1]; }), 900);
+    P.forEach(function (p, i) { B(i); if (!i) w.IN(tl, ti, 0); else w.OUT(tl, P[i - 1], 0); w.IN(tl, p, '<.2', { scale: .7, y: 0 }); turnar(tl, R, i); });
+  } };
+
+  // grilla_arma: {titulo} — 4 pasos: columnas, título, imagen y dato, texto
+  T.grilla_arma = { n: function () { return 4; }, armar: function (g, tl, B, d) {
+    var ti = w.titulo(g, d.titulo || 'LA GRILLA ORDENA'); caja2(g, 460, 290, 1000, 640, '#f4f7f6');
+    var col = w.pieza(g, 0, 0); for (var i = 0; i < 4; i++) w.el('rect', { x: 500 + i * 235, y: 310, width: 215, height: 600, fill: '#E91E63', opacity: .16 }, col);
+    var a = w.pieza(g, 0, 0); caja2(a, 500, 340, 920, 120, '#C2552E'); var b = w.pieza(g, 0, 0); caja2(b, 500, 490, 685, 280, '#4DB6AC'); caja2(b, 1205, 490, 215, 130, '#FFD54F'); var c = w.pieza(g, 0, 0); [800, 840, 880].forEach(function (y) { caja2(c, 500, y, 920, 18, '#90A4AE'); });
+    [col, a, b, c].forEach(function (p, i) { B(i); if (!i) w.IN(tl, ti, 0); w.IN(tl, p, i ? 0 : '<.2', { y: 40 }); }); tl.to(col, { opacity: .15, duration: .5 }, '>');
+  } };
+
+  // contraste_texto: {titulo, palabra} — 3 pasos: casi no se ve, mejora, se lee bien
+  T.contraste_texto = { n: function () { return 3; }, armar: function (g, tl, B, d) {
+    var ti = w.titulo(g, d.titulo || 'SIN CONTRASTE NO SE LEE'), fondo = w.pieza(g, 0, 0); caja2(fondo, 360, 380, 1200, 380, '#ECEFF1'); var letra = w.pieza(g, 960, 600), tt = w.txt(letra, 0, 40, d.palabra || 'INSCRIPCIÓN', 140, '#CFD8DC', { 'font-weight': 900 }); var R = rotulos(g, ['CASI NO SE VE', 'TODAVÍA CUESTA', 'SE LEE BIEN'], 880);
+    ['#CFD8DC', '#90A4AE', '#17292B'].forEach(function (col, i) { B(i); if (!i) { w.IN(tl, ti, 0); w.IN(tl, fondo, '<.1'); w.IN(tl, letra, '<.2'); } else tl.to(tt, { attr: { fill: col }, duration: .8 }, '>'); turnar(tl, R, i); });
+  } };
+
+  // turnos_debate: {titulo, turnos: [{lado: 'favor'|'contra', txt}]} (2 a 6) — un paso por turno
+  T.turnos_debate = { n: function (d) { return d.turnos.length; }, armar: function (g, tl, B, d) {
+    var ti = w.titulo(g, d.titulo || 'EL ORDEN DE LOS TURNOS'), paso = 640 / d.turnos.length;
+    w.el('line', { x1: 960, y1: 290, x2: 960, y2: 950, stroke: C.suave, 'stroke-width': 6 }, g);
+    d.turnos.forEach(function (t, i) { var fav = t.lado === 'favor', p = w.pieza(g, fav ? 560 : 1360, 300 + i * paso + paso / 2); caja2(p, -340, -paso / 2 + 8, 680, paso - 16, fav ? C.aqua : C.coral); w.txt(p, 0, 14, (i + 1) + '. ' + t.txt, 38, '#0b1f21', { 'font-weight': 900 }); B(i); if (!i) w.IN(tl, ti, 0); w.IN(tl, p, i ? 0 : '<.2', { x: fav ? -200 : 200, y: 0 }); });
+  } };
+
+  // refuta_pasos: {titulo, afirmacion, prueba, razonamiento} — 3 pasos: tres bloques que se apilan
+  T.refuta_pasos = { n: function () { return 3; }, armar: function (g, tl, B, d) {
+    var ti = w.titulo(g, d.titulo || 'CÓMO REFUTAR'), F = [['AFIRMACIÓN', d.afirmacion || 'No estamos de acuerdo', C.coral], ['PRUEBA', d.prueba || 'Esto muestran los datos', C.sol], ['RAZONAMIENTO', d.razonamiento || 'Por eso se sigue que…', C.aqua]];
+    F.forEach(function (f, i) { var p = w.pieza(g, 960, 820 - i * 220); caja2(p, -620, -95, 1240, 190, f[2]); w.txt(p, 0, -20, f[0], 40, '#0b1f21', { 'font-weight': 900 }); w.txt(p, 0, 48, f[1], 44, '#0b1f21'); B(i); if (!i) w.IN(tl, ti, 0); w.IN(tl, p, i ? 0 : '<.2', { y: -260, ease: 'bounce.out' }); });
+  } };
+
+  // ganar_ganar: {titulo, a, b, acuerdo} — 3 pasos: dos posiciones chocan, aparecen los intereses, se encuentra el acuerdo
+  T.ganar_ganar = { n: function () { return 3; }, armar: function (g, tl, B, d) {
+    var ti = w.titulo(g, d.titulo || 'DE LA POSICIÓN AL ACUERDO');
+    var A1 = w.pieza(g, 640, 560); w.el('circle', { r: 220, fill: C.coral, opacity: .85 }, A1); w.txt(A1, -40, 14, d.a || 'Interés A', 42, '#0b1f21', { 'font-weight': 900 }); var B1 = w.pieza(g, 1280, 560); w.el('circle', { r: 220, fill: C.aqua, opacity: .85 }, B1); w.txt(B1, 40, 14, d.b || 'Interés B', 42, '#0b1f21', { 'font-weight': 900 });
+    var R = rotulos(g, ['DOS POSICIONES', '¿PARA QUÉ LO QUIERE CADA UNA?', d.acuerdo || 'UN ACUERDO PARA LAS DOS'], 900);
+    B(0); w.IN(tl, ti, 0); w.IN(tl, A1, '<.1', { x: -200, y: 0 }); w.IN(tl, B1, '<', { x: 200, y: 0 }); turnar(tl, R, 0);
+    B(1); tl.to([A1, B1], { scale: 1.08, duration: .4, yoyo: true, repeat: 1, transformOrigin: '50% 50%' }, '>'); turnar(tl, R, 1);
+    B(2); tl.to(A1.parentNode, { attr: { transform: 'translate(820 560)' }, duration: 1, ease: 'power2.inOut' }, '>'); tl.to(B1.parentNode, { attr: { transform: 'translate(1100 560)' }, duration: 1, ease: 'power2.inOut' }, '<'); turnar(tl, R, 2); ahora(tl, function () { if (window.SFX) SFX.play('ding'); });
   } };
 })();

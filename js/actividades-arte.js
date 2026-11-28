@@ -14,11 +14,18 @@
      [[plano:primer]]             multiple_choice (nombres de planos)        · mira el encuadre (general, entero, americano, medio, primer, detalle)
      [[angulo:picado]]            multiple_choice (Ángulo normal, Picado, Contrapicado) · mira dónde está la cámara (normal, picado, contrapicado)
      [[storyboard:texto|texto|…]] short_answer (acepta las letras en orden, ej. "B A D C") · las viñetas se rotulan A, B, C… como se escriben; las toca en orden
-     [[luz3:principal,contraluz]] multi_select (Principal, Relleno, Contraluz) · enciende las luces hasta igualar la foto */
+     [[luz3:principal,contraluz]] multi_select (Principal, Relleno, Contraluz) · enciende las luces hasta igualar la foto
+     [[tipoletra:serif]]          multiple_choice (Con serif, Sin serif, Manuscrita, Decorativa) · mira la letra (serif, sans, script, display)
+     [[contraste_color]]          multiple_choice (opciones "#FFFFFF sobre #1A4D8F") · cada opción se ve como texto de muestra
+     [[wire]]                     multiple_choice (Encabezado, Buscador, Imagen principal, Lista, Botón principal, Barra de navegación) · toca la zona
+     [[infografia:texto|texto|…]] short_answer (letras en orden)          · toca las partes en orden
+     [[refutar:afirmación|prueba|?]] multiple_choice (la pieza que falta, marcada con ?) · ve la cadena armada
+     [[turnos:3]]                 multiple_choice ("En contra: apertura"…) · formato de ejemplo con el turno N (1 a 6) tapado
+     [[negociar:texto|texto|…]]   short_answer (letras en orden)          · toca las etapas en orden */
 (function () {
   'use strict';
-  var RE = /\[\[(mezclar|paleta|fuga|tercios|dictado|melodia|forma|gesto|curva|nivel|plano|angulo|storyboard|luz3)(?::([^\]]*))?\]\]\s*/g;
-  var NOMBRE = { gesto: ['🎭', 'Leé el gesto'], curva: ['📈', 'Marcá en la curva'], nivel: ['🧍', 'El cuerpo en escena'], plano: ['🎬', 'Reconocé el plano'], angulo: ['🎥', 'Reconocé el ángulo'], storyboard: ['🖼️', 'Ordená el storyboard'], luz3: ['💡', 'Encendé las luces'], mezclar: ['🎨', 'Mezclá el color'], paleta: ['🌈', 'Armá la paleta'], fuga: ['📐', 'Encontrá el punto de fuga'], tercios: ['🖼️', 'Componé con los tercios'], dictado: ['🥁', 'Dictado rítmico'], melodia: ['🎹', 'Tocá la melodía'], forma: ['🔁', '¿Qué forma tiene?'] };
+  var RE = /\[\[(mezclar|paleta|fuga|tercios|dictado|melodia|forma|gesto|curva|nivel|plano|angulo|storyboard|luz3|tipoletra|contraste_color|wire|infografia|refutar|turnos|negociar)(?::([^\]]*))?\]\]\s*/g;
+  var NOMBRE = { tipoletra: ['🔤', 'Clasificá la letra'], contraste_color: ['👓', 'Elegí lo que se lee'], wire: ['📱', 'Ubicá en el wireframe'], infografia: ['📊', 'Armá la infografía'], refutar: ['🧱', 'Completá la refutación'], turnos: ['⏱️', 'El turno que falta'], negociar: ['🤝', 'Ordená la negociación'], gesto: ['🎭', 'Leé el gesto'], curva: ['📈', 'Marcá en la curva'], nivel: ['🧍', 'El cuerpo en escena'], plano: ['🎬', 'Reconocé el plano'], angulo: ['🎥', 'Reconocé el ángulo'], storyboard: ['🖼️', 'Ordená el storyboard'], luz3: ['💡', 'Encendé las luces'], mezclar: ['🎨', 'Mezclá el color'], paleta: ['🌈', 'Armá la paleta'], fuga: ['📐', 'Encontrá el punto de fuga'], tercios: ['🖼️', 'Componé con los tercios'], dictado: ['🥁', 'Dictado rítmico'], melodia: ['🎹', 'Tocá la melodía'], forma: ['🔁', '¿Qué forma tiene?'] };
   var A = {};
   function H() { return window.WaveLeccionBanco && WaveLeccionBanco._h; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -96,7 +103,7 @@
     despues(blk, w); };
   A.plano = function (blk, arg) { var h = H(), V = h && h.nat && h.nat.audiovisual; if (!V) return; var i = V.PLANOS.map(function (p) { return p[0]; }).indexOf(norm(arg)); if (i < 0) return; mirar(blk, V.encuadre(i), 'Mirá cuánto entra en el cuadro.'); };
   A.angulo = function (blk, arg) { var h = H(), V = h && h.nat && h.nat.audiovisual; if (!V) return; var i = ['normal', 'picado', 'contrapicado'].indexOf(norm(arg)); if (i < 0) return; mirar(blk, V.lateral(i), 'Mirá desde dónde filma la cámara.'); };
-  A.storyboard = function (blk, arg) { var inp = blk.querySelector('input.mt-txt'), L = String(arg || '').split('|').map(function (t) { return t.trim(); }).filter(Boolean); if (!inp || L.length < 2) return; var orden = [], w = caja('Tocá las viñetas en el orden de la historia.'); inp.classList.add('an-oculto');
+  A.storyboard = function (blk, arg, ayuda) { var inp = blk.querySelector('input.mt-txt'), L = String(arg || '').split('|').map(function (t) { return t.trim(); }).filter(Boolean); if (!inp || L.length < 2) return; var orden = [], w = caja(ayuda || 'Tocá las viñetas en el orden de la historia.'); inp.classList.add('an-oculto');
     w.innerHTML += '<div class="aar-story">' + L.map(function (t, i) { return '<button type="button" class="aar-vin" data-i="' + i + '"><b>' + String.fromCharCode(65 + i) + '</b>' + esc(t) + '<em></em></button>'; }).join('') + '</div><div class="aar-bots"><button type="button" class="an-btn" data-x="1">↺ Borrar</button></div>';
     function pintar() { [].forEach.call(w.querySelectorAll('.aar-vin'), function (b) { var k = orden.indexOf(+b.getAttribute('data-i')); b.classList.toggle('on', k >= 0); b.querySelector('em').textContent = k >= 0 ? (k + 1) + '.º' : ''; }); setVal(inp, orden.map(function (i) { return String.fromCharCode(65 + i); }).join(' ')); }
     w.addEventListener('click', function (e) { var b = e.target.closest('[data-i],[data-x]'); if (!b) return; if (b.hasAttribute('data-x')) orden = []; else { var i = +b.getAttribute('data-i'); if (orden.indexOf(i) < 0) orden.push(i); } pintar(); });
@@ -108,6 +115,19 @@
     function pintar() { w.querySelector('.aar-mia').innerHTML = V.tresPuntos(on); [].forEach.call(w.querySelectorAll('[data-l]'), function (b) { b.classList.toggle('on', !!on[+b.getAttribute('data-l')]); }); }
     w.addEventListener('click', function (e) { var b = e.target.closest('[data-l]'); if (!b) return; var i = +b.getAttribute('data-l'); on[i] = on[i] ? 0 : 1; cb.forEach(function (c) { if (norm(textoOp(c)).indexOf(N3[i]) >= 0) { c.checked = !!on[i]; fire(c); } }); pintar(); });
     despues(blk, w); pintar(); };
+
+  // ---------- ARTE V y VI ----------
+  A.tipoletra = function (blk, arg) { var h = H(), D = h && h.nat && h.nat.diseno, k = norm(arg); if (!D || !D.FAM[k]) return; mirar(blk, D.letra(k, 'Aprender a mirar', 'font-size:38px'), 'Mirá la forma de las letras.'); };
+  A.contraste_color = function (blk) { var h = H(), D = h && h.nat && h.nat.diseno, rs = radios(blk); if (!D || !rs.length) return; var cols = rs.map(function (r) { return textoOp(r).match(/#[0-9a-fA-F]{6}/g); }); if (cols.some(function (c) { return !c || c.length < 2; })) return; var w = caja('Tocá la muestra que elegís.'); ocultarOps(rs);
+    w.innerHTML += '<div class="aar-mezclas">' + cols.map(function (c, i) { return '<button type="button" class="aar-mz" data-i="' + i + '">' + D.muestra(c[0], c[1], 'Inscripción abierta') + '</button>'; }).join('') + '</div>';
+    w.addEventListener('click', function (e) { var b = e.target.closest('[data-i]'); if (b) elegirRadio(rs, rs[+b.getAttribute('data-i')], w, '.aar-mz'); }); despues(blk, w); };
+  A.wire = function (blk) { var h = H(), D = h && h.nat && h.nat.diseno, rs = radios(blk); if (!D || !rs.length) return; var w = caja('Tocá la zona de la pantalla.'); ocultarOps(rs); w.innerHTML += '<div class="aar-vista">' + D.wire(6, true) + '</div>';
+    w.addEventListener('click', function (e) { var g = e.target.closest('[data-t]'); if (!g) return; var nom = norm(D.ZON[+g.getAttribute('data-t')][0]), r = rs.filter(function (x) { return norm(textoOp(x)) === nom; })[0]; [].forEach.call(w.querySelectorAll('[data-t]'), function (x) { x.classList.toggle('on', x === g); }); if (r) { r.checked = true; fire(r); } else rs.forEach(function (x) { if (x.checked) { x.checked = false; fire(x); } }); sonar('bien'); });
+    despues(blk, w); };
+  A.infografia = function (blk, arg) { A.storyboard(blk, arg, 'Tocá las partes en el orden en que las armarías.'); };
+  A.negociar = function (blk, arg) { A.storyboard(blk, arg, 'Tocá las etapas en orden.'); };
+  A.refutar = function (blk, arg) { var L = String(arg || '').split('|'), T3 = ['📌 Afirmación', '🔎 Prueba', '🧠 Razonamiento']; if (L.length !== 3) return; mirar(blk, '<div class="aar-cadena">' + L.map(function (t, i) { var falta = t.trim() === '?'; return '<div class="' + (falta ? 'falta' : '') + '"><b>' + T3[i] + '</b>' + (falta ? '¿…?' : esc(t.trim())) + '</div>'; }).join('') + '</div>', 'Mirá la cadena y elegí la pieza que falta.'); };
+  A.turnos = function (blk, arg) { var h = H(), D = h && h.nat && h.nat.debate, k = +arg - 1; if (!D || !D.TUR[k]) return; mirar(blk, '<div class="aar-cadena">' + D.TUR.map(function (t, i) { return '<div class="' + (i === k ? 'falta' : '') + '"><b>Turno ' + (i + 1) + '</b>' + (i === k ? '¿…?' : esc(t[0] + ': ' + t[1])) + '</div>'; }).join('') + '</div>', 'Formato de ejemplo: ¿qué turno falta?'); };
 
   function quitar(root) { var tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), nn, L = []; while ((nn = tw.nextNode())) if (nn.nodeValue.indexOf('[[') >= 0) L.push(nn); L.forEach(function (x) { RE.lastIndex = 0; x.nodeValue = x.nodeValue.replace(RE, ''); }); RE.lastIndex = 0; }
   function recorrer() {
@@ -123,6 +143,7 @@
     '.aar-fo{display:flex;gap:4px;padding:8px;border:3px solid #E3ECEA;border-radius:14px;background:#fff;cursor:pointer}.aar-fo span{width:38px;height:38px;border-radius:8px;color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center}'].join('');
   document.head.appendChild(css);
   css.textContent += '.aar-vista svg{width:100%;max-width:340px}.aar-vista [data-t].on circle{fill:#FFE082}.aar-story{display:grid;grid-template-columns:1fr 1fr;gap:8px}.aar-vin{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px;border:3px solid #E3ECEA;border-radius:14px;background:#fff;font:inherit;cursor:pointer}.aar-vin.on,.aar-fig.on{border-color:#C2552E;background:#FFF3C4}.aar-luces{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.aar-luces figure{margin:0;width:240px;max-width:48%}.aar-luces svg{width:100%}';
+  css.textContent += '.aar-cadena{display:flex;flex-direction:column;gap:6px;max-width:420px;margin:0 auto}.aar-cadena>div{display:flex;flex-direction:column;padding:8px 12px;border-radius:12px;background:#E0F2F1}.aar-cadena>.falta{background:#FFF3C4;border:3px dashed #C2552E}';
   var pend = false;
   function prog() { if (pend) return; pend = true; requestAnimationFrame(function () { pend = false; try { recorrer(); } catch (e) {} }); }
   function iniciar() { new MutationObserver(prog).observe(document.body, { childList: true, subtree: true }); prog(); }

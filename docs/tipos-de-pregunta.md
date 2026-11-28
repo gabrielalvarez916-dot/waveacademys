@@ -199,4 +199,11 @@ Solo actividades de nivel y generales, nunca examen. Usan los dibujos y sonidos 
 [[angulo:picado]]             multiple_choice (3 ángulos)                 · mira la posición de la cámara
 [[storyboard:t1|t2|t3|t4]]    short_answer (letras en orden)              · toca las viñetas en orden
 [[luz3:principal,contraluz]]  multi_select (Principal, Relleno, Contraluz) · enciende las luces hasta igualar la foto
+[[tipoletra:serif]]           multiple_choice (4 familias)               · mira la letra
+[[contraste_color]]           multiple_choice ("#FFFFFF sobre #1A4D8F")   · elige la muestra legible
+[[wire]]                      multiple_choice (zonas de la pantalla)      · toca la zona
+[[infografia:t1|t2|t3]]       short_answer (letras en orden)              · toca las partes en orden
+[[refutar:af|prueba|?]]       multiple_choice (pieza que falta)           · cadena de refutación
+[[turnos:3]]                  multiple_choice (turno que falta)           · formato de ejemplo
+[[negociar:t1|t2|t3]]         short_answer (letras en orden)              · toca las etapas en orden
 ```
