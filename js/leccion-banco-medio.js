@@ -30,7 +30,11 @@
   function empieza(w, l) { var b = base(w); if (l === 'C' && /^CH/.test(b)) return false; if (l === 'L' && /^LL/.test(b)) return false; return b.indexOf(l) === 0 && !(l === 'Ñ'); }
   function tiene(w, l) { var b = base(w); return l === 'Ñ' ? b.indexOf('Ñ') > 0 : b.slice(1).indexOf(l) >= 0 && !(l === 'C' && b.slice(1).indexOf('CH') >= 0 && b.slice(1).replace(/CH/g, '').indexOf('C') < 0) && !(l === 'L' && b.slice(1).replace(/LL/g, '').indexOf('L') < 0); }
   function marcar(w, l) { var b = base(w), out = '', i = 0; while (i < w.length) { if (b.substr(i, l.length) === l && !(l === 'C' && b[i + 1] === 'H') && !(l === 'L' && (b[i + 1] === 'L' || b[i - 1] === 'L') && l.length === 1)) { out += '<u>' + w.substr(i, l.length) + '</u>'; i += l.length; } else { out += w[i]; i++; } } return out; }
-  M.letras = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var L = p.letras && p.letras.length ? p.letras : LETRAS;
+  // Hay otro «letras» en el banco de Avanzado: si el contenido es de ese, se usa ese.
+  var LETRAS_NUMEROS = M.letras;
+  M.letras = { tipo: 'ejemplo', pasos: true, render: function (el, p, api) {
+    if (p && p.modo && LETRAS_NUMEROS) return LETRAS_NUMEROS.render(el, p, api);
+    var L = p.letras && p.letras.length ? p.letras : LETRAS;
     escena(el, sel('l', 'Letra', L.map(function (l) { return [l, l]; }), L[0]), function (o) { var l = o.l || L[0], ini = PAL.filter(function (q) { return empieza(q[0], l); }), med = PAL.filter(function (q) { return tiene(q[0], l); }).slice(0, 3), P = [], lw = l.length > 1 ? l[0] + l.slice(1).toLowerCase() : l;
       P.push({ vis: '<div class="md-letra"><b>' + l + '</b><b>' + l.toLowerCase() + '</b><b class="md-cur">' + lw + ' ' + l.toLowerCase() + '</b></div>', txt: 'ESTA ES LA <b>' + l + '</b>. LA ESCRIBIMOS GRANDE (MAYÚSCULA) Y CHICA (MINÚSCULA).' });
       if (ini.length) P.push({ vis: fila(ini.slice(0, 3).map(function (q) { return ficha(q[1], marcar(q[0], l)); }).join('')), txt: 'ESTAS PALABRAS <b>EMPIEZAN</b> CON ' + l + '. DECILAS EN VOZ ALTA Y ESCUCHÁ EL SONIDO DEL PRINCIPIO.' });
@@ -54,7 +58,11 @@
       P.push({ vis: '<div class="md-sil">' + sl.map(function (x) { return '<span class="on">' + x + '</span>'; }).join('') + '</div><p class="md-big">' + sl.length + ' 👏</p>', txt: sl.join('') + ' TIENE <b>' + sl.length + (sl.length === 1 ? ' SÍLABA' : ' SÍLABAS') + '</b>: CADA GOLPE DE VOZ ES UNA SÍLABA.' });
       return P; });
   } };
-  M.silabas_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, modo = p.modo || 'contar';
+  // Hay otro «silabas_x» en el banco de Avanzado: si el contenido es de ese, se usa ese.
+  var SILABAS_PROPIA = M.silabas_x;
+  M.silabas_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    if (p && p.items && SILABAS_PROPIA) return SILABAS_PROPIA.render(el, p, api);
+    var u = {}, modo = p.modo || 'contar';
     if (modo === 'armar') { ordenar(el, api, function () { var s = SIL.filter(function (x) { return x[0].indexOf('-') > 0; }), w = s[N.rot(s.length, u)]; return { cons: 'ARMÁ LA PALABRA: TOCÁ LAS SÍLABAS EN ORDEN.', html: '<div class="md-emo">' + w[1] + '</div>', items: w[0].split('-'), bien: '¡MUY BIEN! ' + w[0].replace(/-/g, '') + '.' }; }); return; }
     elegir(el, api, function () { var w = SIL[N.rot(SIL.length, u)], n = w[0].split('-').length; return { cons: '¿CUÁNTAS SÍLABAS TIENE? APLAUDÍ AL DECIRLA.', html: '<div class="md-emo">' + w[1] + '</div><p class="md-big">' + w[0].replace(/-/g, '') + '</p>', ops: ['1', '2', '3', '4'], ok: String(n), ayuda: 'DECILA DESPACIO: ' + w[0].replace(/-/g, ' - ') + '.', bien: '¡SÍ! ' + w[0] + ': ' + n + ' 👏' }; });
   } };
