@@ -388,3 +388,24 @@ Dibujos propios. Cada uno con su práctica (`_x`).
 | `negociacion` | posiciones, intereses y acuerdo | — |
 | `comunicacion_crisis` | mensaje clave y respuesta en crisis | — |
 | `comunicar_ciencia` | divulgar con claridad y rigor | — |
+
+## Arte · lecciones que no tenían recurso — 28/11/2026
+Dibujos propios. Cada uno con su práctica (`_x`). La columna «Lecciones» dice para cuáles se pensó (materia: tema.lección).
+
+| Motor | Qué muestra | Lecciones | Parámetros (`p`) |
+|---|---|---|---|
+| `elementos_visuales` | punto, línea, plano, forma, figura y fondo | I: 1.2, 1.3 | — |
+| `color_emocion` | el mismo paisaje con cuatro paletas | I: 3.3 | — |
+| `tecnicas_mixtas` | frotage, collage y capas | I: 4.2, 4.4 | selector en pantalla |
+| `serigrafia` | impresión con plantilla | I: 7.3 | — |
+| `arte_accion` | arte efímero, land art, performance, body art | I: 8.2, 8.4 | selector en pantalla |
+| `mapa_escucha` | partitura dibujada, con sonido | II: 1.3 | — |
+| `ostinato` | percusión corporal por capas y clave de son 3-2 | II: 2.2, 2.3 | selector en pantalla |
+| `varias_voces` | unísono, canon, dos y tres voces, con sonido | II: 3.2, 3.4, 6.2 | selector en pantalla |
+| `diccion` | boca en las vocales y puntos de articulación | III: 1.3 | selector en pantalla |
+| `danza` | calidades del movimiento, coreografía, grupo, danzas y sentido (general: no describe una danza regional concreta) | III: 8.1–8.4 | selector en pantalla |
+| `direccion_arte` | ambientación, vestuario y maquillaje | IV: 8.1 | — |
+| `historia_diseno` | seis momentos con afiches de muestra | V: 1.2 | — |
+| `lettering` | guías, esqueleto, grosor y adorno | V: 3.4 | — |
+| `ilustracion` | un mismo dibujo en cinco estilos | V: 5.1 | — |
+| `retoque_imagen` | recorte, brillo, contraste, fondo y resolución | V: 5.3 | — |
