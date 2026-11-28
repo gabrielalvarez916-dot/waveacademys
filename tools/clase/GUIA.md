@@ -137,6 +137,12 @@ Una lección = **un archivo** `tools/clase/lecciones/<slug>.json`. Al subirlo a 
 | luz | 4 | titulo? — **ARTE**: esfera plana → luz → brillo y sombra propia → sombra proyectada (la luz se mueve) |
 | ritmo | 1 + figuras | titulo?, compas (2, 3 o 4), figuras:[4, 2, 1, .5] (redonda, blanca, negra, corchea) — **MÚSICA**: pentagrama y pulso que suenan; cada figura aparece y suena |
 | teclado | 1 + notas | titulo?, notas:[60, 64, 67] (60 = Do central), acorde? — **MÚSICA**: cada tecla se ilumina y suena; con acorde, al final suenan juntas |
+| onda_voz | 3 | titulo? — **TEATRO**: volumen, tono y velocidad como tres ondas que se dibujan |
+| curva_drama | hitos | titulo?, hitos:['Inicio','Conflicto','Clímax','Desenlace'] (3-5; el anteúltimo es la cima) — **TEATRO**: la tensión sube y baja |
+| niveles_cuerpo | 3 | titulo? — **TEATRO**: siluetas en nivel alto, medio y bajo |
+| zoom_planos | 4 | titulo? — **AUDIOVISUAL**: la cámara va de plano general a medio, primer plano y detalle |
+| camara_angulo | 3 | titulo? — **AUDIOVISUAL**: la cámara se mueve: normal, picado y contrapicado |
+| tres_puntos | 3 | titulo? — **AUDIOVISUAL**: se encienden luz principal, relleno y contraluz |
 
 Ejemplo completo: `lecciones/leccion-mat1-m1-n1.json`. Todas las plantillas en uso: `pruebas/prueba-banco.json` (`python tools/clase/armar.py prueba-banco`).
 

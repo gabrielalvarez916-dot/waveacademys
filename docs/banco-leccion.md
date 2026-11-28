@@ -332,3 +332,33 @@ Con sonido real (▶). Cada uno con su práctica (`_x`).
 | `registros_voz` | soprano a bajo en una franja de notas | — |
 | `musica_imagen` | la misma escena con tres músicas: cambia el sentido (leitmotiv) | — |
 | `industria` | de la autoría al público: derechos de autor | — |
+
+## Arte III · voz, teatro y cuerpo (js/leccion-banco-escena.js) — 28/11/2026
+Dibujos propios. Cada uno con su práctica (`_x`).
+
+| Motor | Qué muestra | Parámetros (`p`) |
+|---|---|---|
+| `voz_onda` | volumen, tono y velocidad con onda y voz del navegador | — |
+| `curva_dramatica` | inicio, conflicto, desarrollo, clímax y desenlace | — |
+| `espacio_cuerpo` | niveles y ubicación en el escenario | — |
+| `improvisacion` | la regla «sí, y…» y el bloqueo | — |
+| `no_verbal` | gesto y postura (la lectura depende del contexto) | — |
+| `escucha_activa` | atender, parafrasear, preguntar abierto, validar | — |
+| `respiracion` | respiración con exhalación larga y enfoque | — |
+| `personaje_objetivo` | objetivo, obstáculo y acciones | — |
+| `formatos_orales` | podcast, stand-up, slam, entrevista, discurso | — |
+
+## Arte IV · audiovisual y cine (js/leccion-banco-audiovisual.js) — 28/11/2026
+Dibujos propios. Cada uno con su práctica (`_x`).
+
+| Motor | Qué muestra | Parámetros (`p`) |
+|---|---|---|
+| `planos_cine` | la misma escena en seis planos | — |
+| `angulos_camara` | normal, picado y contrapicado | — |
+| `montaje_raccord` | tomas, raccord y elipsis | — |
+| `storyboard` | del guion a las viñetas | — |
+| `luz_tres_puntos` | principal, relleno y contraluz | — |
+| `generos_av` | convenciones de género | — |
+| `tipos_documental` | modos de documental | — |
+| `narrativa_interactiva` | decisiones ramificadas, mecánicas y relato | — |
+| `analisis_av` | cómo analizar una secuencia | — |

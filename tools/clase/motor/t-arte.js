@@ -1,5 +1,5 @@
 /* PLANTILLAS DE ARTE para las clases animadas (dibujos propios de las clases, distintos de los de la lección).
-   mezcla, circulo, perspectiva, luz, ritmo, teclado. Pasos = frases de voz (ver tools/clase/revisar_pasos.py y GUIA.md). */
+   mezcla, circulo, perspectiva, luz, ritmo, teclado, onda_voz, curva_drama, niveles_cuerpo, zoom_planos, camara_angulo, tres_puntos. Pasos = frases de voz (ver tools/clase/revisar_pasos.py y GUIA.md). */
 (function () {
   var w = W, C = w.C;
   // sonido propio (notas del teclado y golpes del ritmo), bajito para no tapar la voz
@@ -83,5 +83,66 @@
     var L = d.notas.map(function (n, k) { var p = w.pieza(g, (K[n].px != null ? K[n].px + 64 : K[n - 1].px + 132), y - 60); w.txt(p, 0, 0, NOM[n % 12], 46, C.sol, { 'font-weight': 900 }); return p; });
     B(0); if (ti) w.IN(tl, ti, 0); w.IN(tl, tec, ti ? '<.1' : 0, { y: 40 });
     d.notas.forEach(function (n, k) { B(k + 1); tl.to(K[n], { attr: { fill: neg.indexOf(n % 12) >= 0 ? C.coral : C.sol }, duration: .25 }, '>'); w.IN(tl, L[k], '<', { scale: 0, y: 0 }); ahora(tl, function () { AU.nota(n, .7); if (d.acorde && k === d.notas.length - 1) setTimeout(function () { d.notas.forEach(function (x2) { AU.nota(x2, 1.4); }); }, 700); }); });
+  } };
+  // =================== ARTE III y IV (voz, teatro y audiovisual) ===================
+  function linea(g, d, color, largo) { return w.el('path', { d: d, fill: 'none', stroke: color, 'stroke-width': 10, 'stroke-linecap': 'round', 'stroke-linejoin': 'round', 'stroke-dasharray': largo, 'stroke-dashoffset': largo }, g); }
+
+  // onda_voz: {titulo} — 3 pasos: volumen, tono, velocidad (tres ondas que se dibujan)
+  T.onda_voz = { n: function () { return 3; }, armar: function (g, tl, B, d) {
+    var ti = w.titulo(g, d.titulo || 'LA VOZ SE MANEJA');
+    var F = [['VOLUMEN', function (x) { return (12 + x / 14) * Math.sin(x / 22); }], ['TONO', function (x) { return 55 * Math.sin(x / (x < 550 ? 40 : 14)); }], ['VELOCIDAD', function (x) { return 55 * Math.sin(x / 26) * Math.abs(Math.sin(x / (x < 550 ? 150 : 55))); }]];
+    B(0); w.IN(tl, ti, 0);
+    F.forEach(function (f, i) { var y = 400 + i * 220, p = ''; for (var x = 0; x <= 1100; x += 4) p += (x ? 'L' : 'M') + (600 + x) + ' ' + (y - f[1](x)).toFixed(1); var lab = w.pieza(g, 360, y); w.txt(lab, 0, 0, f[0], 52, [C.sol, C.coral, C.aqua][i], { 'font-weight': 900 }); var on = linea(g, p, [C.sol, C.coral, C.aqua][i], 9000);
+      if (i) B(i); w.IN(tl, lab, i ? 0 : '<.2', { x: -80, y: 0 }); tl.to(on, { attr: { 'stroke-dashoffset': 0 }, duration: 1.8, ease: 'none' }, '<'); });
+  } };
+
+  // curva_drama: {titulo, hitos: ['Inicio','Conflicto','Clímax','Desenlace']} — un paso por hito: la montaña de tensión
+  T.curva_drama = { n: function (d) { return d.hitos.length; }, armar: function (g, tl, B, d) {
+    var ti = w.titulo(g, d.titulo || 'LA CURVA DRAMÁTICA'), n = d.hitos.length, cima = Math.max(1, n - 2);
+    var P = d.hitos.map(function (h, i) { return [300 + i * 1320 / (n - 1), i <= cima ? 850 - i * 470 / cima : 760]; });
+    var T2 = P.map(function (q, i) { return i ? linea(g, 'M' + P[i - 1][0] + ' ' + P[i - 1][1] + ' L' + q[0] + ' ' + q[1], C.coral, 1800) : null; });
+    var H2 = d.hitos.map(function (h, i) { var p = w.pieza(g, P[i][0], P[i][1]); w.el('circle', { r: i === cima ? 34 : 22, fill: i === cima ? C.sol : C.aqua }, p); w.txt(p, 0, -66, h, 42, C.txt, { 'font-weight': 900 }); return p; });
+    H2.forEach(function (p, i) { B(i); if (!i) w.IN(tl, ti, 0); else tl.to(T2[i], { attr: { 'stroke-dashoffset': 0 }, duration: .7, ease: 'power1.inOut' }, '>'); w.IN(tl, p, i ? '>' : '<.2', { scale: .2, y: 0, ease: 'back.out(2.5)' }); if (i === cima) ahora(tl, function () { if (window.SFX) SFX.play('ding'); }); });
+  } };
+
+  // niveles_cuerpo: {titulo} — 3 pasos: nivel alto, medio y bajo (siluetas)
+  T.niveles_cuerpo = { n: function () { return 3; }, armar: function (g, tl, B, d) {
+    var ti = w.titulo(g, d.titulo || 'TRES NIVELES EN ESCENA'); w.el('rect', { x: 220, y: 860, width: 1480, height: 18, rx: 9, fill: C.suave }, g);
+    var F = [['ALTO', 480, 'M0 -330 L0 -170 M0 -285 L-80 -380 M0 -285 L80 -380 M0 -170 L-60 0 M0 -170 L60 0', -390], ['MEDIO', 960, 'M0 -210 L0 -90 M0 -170 L-80 -110 M0 -170 L80 -110 M0 -90 L90 -90 L90 0', -270], ['BAJO', 1440, 'M-100 -40 L90 -30 M-50 -38 L-90 0 M90 -30 L180 -10', -50]];
+    F.forEach(function (f, i) { var p = w.pieza(g, f[1], 855); w.el('path', { d: f[2], fill: 'none', stroke: [C.sol, C.aqua, C.coral][i], 'stroke-width': 34, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }, p); w.el('circle', { cx: i === 2 ? -160 : 0, cy: f[3], r: 52, fill: [C.sol, C.aqua, C.coral][i] }, p); w.txt(p, 0, 80, f[0], 50, C.txt, { 'font-weight': 900 });
+      B(i); if (!i) w.IN(tl, ti, 0); w.IN(tl, p, i ? 0 : '<.2', { y: -80 }); });
+  } };
+
+  // zoom_planos: {titulo} — 4 pasos: la cámara va de plano general a plano medio, primer plano y detalle
+  T.zoom_planos = { n: function () { return 4; }, armar: function (g, tl, B, d) {
+    var ti = w.titulo(g, d.titulo || 'DEL PLANO GENERAL AL DETALLE');
+    var sv = w.el('svg', { x: 360, y: 300, width: 1200, height: 600, viewBox: '0 0 800 400', preserveAspectRatio: 'xMidYMid slice' }, g);
+    var R = function (a) { return w.el('rect', a, sv); }, Ci = function (a) { return w.el('circle', a, sv); };
+    R({ x: 0, y: 0, width: 800, height: 400, fill: '#1A237E' }); Ci({ cx: 690, cy: 70, r: 34, fill: '#FFF9C4' }); R({ x: 0, y: 320, width: 800, height: 80, fill: '#37474F' }); [60, 150, 560, 650].forEach(function (x, i) { R({ x: x, y: 150 + (i % 2) * 40, width: 80, height: 170 - (i % 2) * 40, fill: '#283593' }); R({ x: x + 22, y: 190 + (i % 2) * 40, width: 24, height: 30, fill: '#FFD54F' }); });
+    w.el('path', { d: 'M400 190 L400 260 M400 205 L372 245 M400 205 L432 232 M400 260 L382 330 M400 260 L418 330', fill: 'none', stroke: '#FF8A65', 'stroke-width': 14, 'stroke-linecap': 'round' }, sv);
+    Ci({ cx: 400, cy: 168, r: 24, fill: '#FFCCBC' }); Ci({ cx: 391, cy: 165, r: 3.4, fill: '#212121' }); Ci({ cx: 409, cy: 165, r: 3.4, fill: '#212121' }); w.el('path', { d: 'M391 178 q9 6 18 0', fill: 'none', stroke: '#212121', 'stroke-width': 2 }, sv); R({ x: 430, y: 224, width: 18, height: 12, rx: 2, fill: '#FFEE58' }); w.el('path', { d: 'M430 224 l9 7 l9 -7', fill: 'none', stroke: '#212121', 'stroke-width': 1 }, sv);
+    w.el('rect', { x: 360, y: 300, width: 1200, height: 600, fill: 'none', stroke: C.txt, 'stroke-width': 12, rx: 8 }, g);
+    var V = [['PLANO GENERAL', '0 0 800 400'], ['PLANO MEDIO', '280 130 240 120'], ['PRIMER PLANO', '350 137 100 50'], ['PLANO DETALLE', '418 218 42 21']];
+    var L = V.map(function (v) { var p = w.pieza(g, 960, 970); w.txt(p, 0, 0, v[0], 56, C.sol, { 'font-weight': 900 }); return p; });
+    V.forEach(function (v, i) { B(i); if (!i) { w.IN(tl, ti, 0); w.IN(tl, L[0], '<.2'); } else { w.OUT(tl, L[i - 1], 0); tl.to(sv, { attr: { viewBox: v[1] }, duration: 1.2, ease: 'power2.inOut' }, '<'); w.IN(tl, L[i], '<.4'); } });
+  } };
+
+  // camara_angulo: {titulo} — 3 pasos: la cámara se mueve: normal, picado, contrapicado
+  T.camara_angulo = { n: function () { return 3; }, armar: function (g, tl, B, d) {
+    var ti = w.titulo(g, d.titulo || 'DÓNDE SE PARA LA CÁMARA'); w.el('rect', { x: 220, y: 900, width: 1480, height: 16, rx: 8, fill: C.suave }, g);
+    var act = w.pieza(g, 1400, 900); w.emoji(act, 0, -190, '🧑‍🎤', 330);
+    var ojo = [1400, 640], Y = [640, 320, 870], rayo = w.el('line', { x1: 600, y1: 640, x2: ojo[0] - 190, y2: ojo[1], stroke: C.coral, 'stroke-width': 8, 'stroke-dasharray': '24 18' }, g);
+    var cam = w.pieza(g, 500, 640); w.emoji(cam, 0, 0, '🎥', 170);
+    var L = ['ÁNGULO NORMAL', 'PICADO · desde arriba', 'CONTRAPICADO · desde abajo'].map(function (s) { var p = w.pieza(g, 960, 1000); w.txt(p, 0, 0, s, 52, C.sol, { 'font-weight': 900 }); return p; });
+    L.forEach(function (p, i) { B(i); if (!i) { w.IN(tl, ti, 0); w.IN(tl, act, '<.1', { y: 20 }); w.IN(tl, cam, '<.2', { x: -100, y: 0 }); tl.from(rayo, { opacity: 0, duration: .3 }, '<'); } else { w.OUT(tl, L[i - 1], 0); tl.to(cam.parentNode, { attr: { transform: 'translate(500 ' + Y[i] + ')' }, duration: 1.1, ease: 'power2.inOut' }, '<'); tl.to(rayo, { attr: { y1: Y[i] }, duration: 1.1, ease: 'power2.inOut' }, '<'); } w.IN(tl, p, '<.3'); });
+  } };
+
+  // tres_puntos: {titulo} — 3 pasos: se encienden la luz principal, la de relleno y el contraluz (planta del set)
+  T.tres_puntos = { n: function () { return 3; }, armar: function (g, tl, B, d) {
+    var ti = w.titulo(g, d.titulo || 'TRES LUCES, VISTAS DESDE ARRIBA'), suj = w.pieza(g, 960, 600); w.emoji(suj, 0, 0, '🧍', 190); var cam = w.pieza(g, 960, 930); w.emoji(cam, 0, 0, '🎥', 110);
+    var F = [['PRINCIPAL', 470, 840, '#FFD54F', .6], ['RELLENO', 1450, 840, '#90CAF9', .35], ['CONTRALUZ', 1330, 350, '#FFAB91', .55]];
+    F.forEach(function (f, i) { var dx = 960 - f[1], dy = 600 - f[2], m = Math.sqrt(dx * dx + dy * dy), nx = -dy / m * 110, ny = dx / m * 110;
+      var haz = w.el('polygon', { points: f[1] + ',' + f[2] + ' ' + (960 + nx) + ',' + (600 + ny) + ' ' + (960 - nx) + ',' + (600 - ny), fill: f[3], opacity: 0 }, g); var p = w.pieza(g, f[1], f[2]); w.emoji(p, 0, 0, '💡', 110); w.txt(p, 0, 100, f[0], 40, f[3], { 'font-weight': 900 });
+      B(i); if (!i) { w.IN(tl, ti, 0); w.IN(tl, suj, '<.1', { scale: .6, y: 0 }); w.IN(tl, cam, '<.1'); } w.IN(tl, p, '>', { scale: 0, y: 0 }); tl.to(haz, { opacity: f[4], duration: .7 }, '<.2'); });
   } };
 })();

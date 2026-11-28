@@ -19,7 +19,8 @@ N = {'gancho': lambda d: 3, 'historia': lambda d: len(d['lineas']) + 1, 'chat': 
      'escala': lambda d: len(d['items']), 'dilema': lambda d: 3, 'quiz4': lambda d: 3, 'transforma': lambda d: len(d['pasos']),
      'datoloco': lambda d: 2, 'ranking': lambda d: 1 + len(d['items']), 'escape': lambda d: 2 + len(d['candados']),
      'vof': lambda d: 3, 'versus': lambda d: 4, 'jefe': lambda d: 2 + len(d['preguntas']), 'historieta': lambda d: len(d['vinetas']),
-     'mezcla': lambda d: 3, 'circulo': lambda d: 3, 'perspectiva': lambda d: 4, 'luz': lambda d: 4, 'ritmo': lambda d: 1 + len(d['figuras']), 'teclado': lambda d: 1 + len(d['notas'])}
+     'mezcla': lambda d: 3, 'circulo': lambda d: 3, 'perspectiva': lambda d: 4, 'luz': lambda d: 4, 'ritmo': lambda d: 1 + len(d['figuras']), 'teclado': lambda d: 1 + len(d['notas']),
+     'onda_voz': lambda d: 3, 'curva_drama': lambda d: len(d['hitos']), 'niveles_cuerpo': lambda d: 3, 'zoom_planos': lambda d: 4, 'camara_angulo': lambda d: 3, 'tres_puntos': lambda d: 3}
 def revisar(slug):
     p = os.path.join(AQUI, 'lecciones', slug + '.json'); out = []
     for k, e in enumerate(json.load(open(p, encoding='utf-8'))['escenas']):

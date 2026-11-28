@@ -192,4 +192,11 @@ Solo actividades de nivel y generales, nunca examen. Usan los dibujos y sonidos 
 [[dictado:1,0.5,0.5,2]]       short_answer (acepta: "negra corchea corchea blanca") · escucha el ritmo y lo arma con figuras
 [[melodia:60,62,64,60]]       short_answer (acepta: "Do Re Mi Do")         · escucha la melodía y la toca en el teclado
 [[forma:ABA]]                 multiple_choice (AB, ABA, ABACA…)           · escucha la obra y elige la forma en bloques de colores
+[[gesto:alegria]]             multiple_choice (emociones)                · mira la figura
+[[curva]]                     multiple_choice (A a E)                     · toca el punto de la curva dramática
+[[nivel:alto]]                multiple_choice (Alto, Medio, Bajo)         · cuerpo en el escenario
+[[plano:primer]]              multiple_choice (planos)                    · mira el encuadre
+[[angulo:picado]]             multiple_choice (3 ángulos)                 · mira la posición de la cámara
+[[storyboard:t1|t2|t3|t4]]    short_answer (letras en orden)              · toca las viñetas en orden
+[[luz3:principal,contraluz]]  multi_select (Principal, Relleno, Contraluz) · enciende las luces hasta igualar la foto
 ```

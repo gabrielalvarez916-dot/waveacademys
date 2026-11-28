@@ -7,11 +7,18 @@
      [[tercios]]                   multiple_choice (A, B, C, D)                · toca el punto fuerte para ubicar al protagonista
      [[dictado:1,0.5,0.5,2]]       short_answer (acepta: "negra corchea corchea blanca") · escucha el ritmo y lo arma con figuras
      [[melodia:60,62,64,60]]       short_answer (acepta: "Do Re Mi Do")         · escucha la melodía y la toca en el teclado
-     [[forma:ABA]]                 multiple_choice (AB, ABA, ABACA…)           · escucha la obra y elige la forma en bloques de colores */
+     [[forma:ABA]]                 multiple_choice (AB, ABA, ABACA…)           · escucha la obra y elige la forma en bloques de colores
+     [[gesto:alegria]]            multiple_choice (nombres de emociones)     · mira la figura (alegria, tristeza, enojo, sorpresa, miedo, seguridad)
+     [[curva]]                    multiple_choice (A, B, C, D, E)            · toca el punto de la curva dramática
+     [[nivel:alto]]               multiple_choice (Alto, Medio, Bajo)        · mira el cuerpo en el escenario (alto, medio, bajo)
+     [[plano:primer]]             multiple_choice (nombres de planos)        · mira el encuadre (general, entero, americano, medio, primer, detalle)
+     [[angulo:picado]]            multiple_choice (Ángulo normal, Picado, Contrapicado) · mira dónde está la cámara (normal, picado, contrapicado)
+     [[storyboard:texto|texto|…]] short_answer (acepta las letras en orden, ej. "B A D C") · las viñetas se rotulan A, B, C… como se escriben; las toca en orden
+     [[luz3:principal,contraluz]] multi_select (Principal, Relleno, Contraluz) · enciende las luces hasta igualar la foto */
 (function () {
   'use strict';
-  var RE = /\[\[(mezclar|paleta|fuga|tercios|dictado|melodia|forma)(?::([^\]]*))?\]\]\s*/g;
-  var NOMBRE = { mezclar: ['🎨', 'Mezclá el color'], paleta: ['🌈', 'Armá la paleta'], fuga: ['📐', 'Encontrá el punto de fuga'], tercios: ['🖼️', 'Componé con los tercios'], dictado: ['🥁', 'Dictado rítmico'], melodia: ['🎹', 'Tocá la melodía'], forma: ['🔁', '¿Qué forma tiene?'] };
+  var RE = /\[\[(mezclar|paleta|fuga|tercios|dictado|melodia|forma|gesto|curva|nivel|plano|angulo|storyboard|luz3)(?::([^\]]*))?\]\]\s*/g;
+  var NOMBRE = { gesto: ['🎭', 'Leé el gesto'], curva: ['📈', 'Marcá en la curva'], nivel: ['🧍', 'El cuerpo en escena'], plano: ['🎬', 'Reconocé el plano'], angulo: ['🎥', 'Reconocé el ángulo'], storyboard: ['🖼️', 'Ordená el storyboard'], luz3: ['💡', 'Encendé las luces'], mezclar: ['🎨', 'Mezclá el color'], paleta: ['🌈', 'Armá la paleta'], fuga: ['📐', 'Encontrá el punto de fuga'], tercios: ['🖼️', 'Componé con los tercios'], dictado: ['🥁', 'Dictado rítmico'], melodia: ['🎹', 'Tocá la melodía'], forma: ['🔁', '¿Qué forma tiene?'] };
   var A = {};
   function H() { return window.WaveLeccionBanco && WaveLeccionBanco._h; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -80,6 +87,28 @@
     w.addEventListener('click', function (e) { if (e.target.closest('[data-o]')) { var t = 0; f.split('').forEach(function (l) { MOT[l].forEach(function (n) { m.tono(m.frec(n[0]), t, n[1] * .34); t += n[1] * .38; }); t += .25; }); return; } var b = e.target.closest('[data-i]'); if (b) elegirRadio(rs, rs[+b.getAttribute('data-i')], w, '.aar-fo'); });
     despues(blk, w); };
 
+  // ---------- ARTE III y IV ----------
+  function mirar(blk, html, ayuda) { var w = caja(ayuda); w.innerHTML += '<div class="aar-vista">' + html + '</div>'; despues(blk, w); return w; }
+  A.gesto = function (blk, arg) { var h = H(), E = h && h.nat && h.nat.escena; if (!E) return; var k = String(arg || '').trim(); if (!E.GESTOS[k]) return; mirar(blk, h.nat.S(240, 160, E.figura(k, 120, 38)), 'Mirá la cara y la postura.'); };
+  A.nivel = function (blk, arg) { var h = H(), E = h && h.nat && h.nat.escena; if (!E) return; var k = ['alto', 'medio', 'bajo'].indexOf(norm(arg)); if (k < 0) return; mirar(blk, E.tablado(k, 1), 'Mirá a qué altura está el cuerpo.'); };
+  A.curva = function (blk) { var h = H(), E = h && h.nat && h.nat.escena, rs = radios(blk); if (!E || !rs.length) return; var w = caja('Tocá el punto de la curva.'); ocultarOps(rs); w.innerHTML += '<div class="aar-vista">' + E.curva(4, true) + '</div>';
+    w.addEventListener('click', function (e) { var g = e.target.closest('[data-t]'); if (!g) return; var letra = String.fromCharCode(65 + +g.getAttribute('data-t')); var r = rs.filter(function (x) { return textoOp(x).toUpperCase() === letra; })[0]; if (!r) return; r.checked = true; fire(r); [].forEach.call(w.querySelectorAll('[data-t]'), function (x) { x.classList.toggle('on', x === g); }); sonar('bien'); });
+    despues(blk, w); };
+  A.plano = function (blk, arg) { var h = H(), V = h && h.nat && h.nat.audiovisual; if (!V) return; var i = V.PLANOS.map(function (p) { return p[0]; }).indexOf(norm(arg)); if (i < 0) return; mirar(blk, V.encuadre(i), 'Mirá cuánto entra en el cuadro.'); };
+  A.angulo = function (blk, arg) { var h = H(), V = h && h.nat && h.nat.audiovisual; if (!V) return; var i = ['normal', 'picado', 'contrapicado'].indexOf(norm(arg)); if (i < 0) return; mirar(blk, V.lateral(i), 'Mirá desde dónde filma la cámara.'); };
+  A.storyboard = function (blk, arg) { var inp = blk.querySelector('input.mt-txt'), L = String(arg || '').split('|').map(function (t) { return t.trim(); }).filter(Boolean); if (!inp || L.length < 2) return; var orden = [], w = caja('Tocá las viñetas en el orden de la historia.'); inp.classList.add('an-oculto');
+    w.innerHTML += '<div class="aar-story">' + L.map(function (t, i) { return '<button type="button" class="aar-vin" data-i="' + i + '"><b>' + String.fromCharCode(65 + i) + '</b>' + esc(t) + '<em></em></button>'; }).join('') + '</div><div class="aar-bots"><button type="button" class="an-btn" data-x="1">↺ Borrar</button></div>';
+    function pintar() { [].forEach.call(w.querySelectorAll('.aar-vin'), function (b) { var k = orden.indexOf(+b.getAttribute('data-i')); b.classList.toggle('on', k >= 0); b.querySelector('em').textContent = k >= 0 ? (k + 1) + '.º' : ''; }); setVal(inp, orden.map(function (i) { return String.fromCharCode(65 + i); }).join(' ')); }
+    w.addEventListener('click', function (e) { var b = e.target.closest('[data-i],[data-x]'); if (!b) return; if (b.hasAttribute('data-x')) orden = []; else { var i = +b.getAttribute('data-i'); if (orden.indexOf(i) < 0) orden.push(i); } pintar(); });
+    despues(blk, w); };
+  A.luz3 = function (blk, arg) { var h = H(), V = h && h.nat && h.nat.audiovisual, cb = [].slice.call(blk.querySelectorAll('.mt-op input[type=checkbox]')); if (!V || !cb.length) return; var N3 = ['principal', 'relleno', 'contraluz'], pedido = norm(arg).split(',').map(function (t) { return t.trim(); }), meta = N3.map(function (n) { return pedido.indexOf(n) >= 0 ? 1 : 0; }), on = [0, 0, 0], w = caja('Encendé y apagá las luces hasta que tu escena quede igual a la foto.');
+    cb.forEach(function (c) { var op = c.closest('.mt-op'); if (op) op.classList.add('an-oculto'); });
+    function sinRotulos(s) { return s.replace(/💡|⚫/g, '').replace(/>(Principal|Relleno|Contraluz)</g, '><'); }
+    w.innerHTML += '<div class="aar-luces"><figure>' + sinRotulos(V.tresPuntos(meta)) + '<figcaption>La foto</figcaption></figure><figure><div class="aar-mia"></div><figcaption>Tu escena</figcaption></figure></div><div class="aar-bots">' + N3.map(function (n, i) { return '<button type="button" class="aar-fig" data-l="' + i + '">💡 ' + n.charAt(0).toUpperCase() + n.slice(1) + '</button>'; }).join('') + '</div>';
+    function pintar() { w.querySelector('.aar-mia').innerHTML = V.tresPuntos(on); [].forEach.call(w.querySelectorAll('[data-l]'), function (b) { b.classList.toggle('on', !!on[+b.getAttribute('data-l')]); }); }
+    w.addEventListener('click', function (e) { var b = e.target.closest('[data-l]'); if (!b) return; var i = +b.getAttribute('data-l'); on[i] = on[i] ? 0 : 1; cb.forEach(function (c) { if (norm(textoOp(c)).indexOf(N3[i]) >= 0) { c.checked = !!on[i]; fire(c); } }); pintar(); });
+    despues(blk, w); pintar(); };
+
   function quitar(root) { var tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), nn, L = []; while ((nn = tw.nextNode())) if (nn.nodeValue.indexOf('[[') >= 0) L.push(nn); L.forEach(function (x) { RE.lastIndex = 0; x.nodeValue = x.nodeValue.replace(RE, ''); }); RE.lastIndex = 0; }
   function recorrer() {
     [].forEach.call(document.querySelectorAll('.wvp.act .mt-preg:not([data-aar])'), function (blk) { var m = new RegExp(RE.source).exec(blk.textContent || ''); if (!m) return; blk.setAttribute('data-aar', '1');
@@ -93,6 +122,7 @@
     '.aar-teclado{display:flex;justify-content:center;margin:8px 0;position:relative}.aar-tec{width:38px;height:120px;border:2px solid #253638;border-radius:0 0 8px 8px;background:#fff;font:inherit;font-size:.7rem;font-weight:800;display:flex;align-items:flex-end;justify-content:center;padding-bottom:6px;cursor:pointer}.aar-tec.neg{width:26px;height:76px;margin:0 -13px;z-index:2;background:#263238}.aar-tec:active{background:#FFE082}',
     '.aar-fo{display:flex;gap:4px;padding:8px;border:3px solid #E3ECEA;border-radius:14px;background:#fff;cursor:pointer}.aar-fo span{width:38px;height:38px;border-radius:8px;color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center}'].join('');
   document.head.appendChild(css);
+  css.textContent += '.aar-vista svg{width:100%;max-width:340px}.aar-vista [data-t].on circle{fill:#FFE082}.aar-story{display:grid;grid-template-columns:1fr 1fr;gap:8px}.aar-vin{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px;border:3px solid #E3ECEA;border-radius:14px;background:#fff;font:inherit;cursor:pointer}.aar-vin.on,.aar-fig.on{border-color:#C2552E;background:#FFF3C4}.aar-luces{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.aar-luces figure{margin:0;width:240px;max-width:48%}.aar-luces svg{width:100%}';
   var pend = false;
   function prog() { if (pend) return; pend = true; requestAnimationFrame(function () { pend = false; try { recorrer(); } catch (e) {} }); }
   function iniciar() { new MutationObserver(prog).observe(document.body, { childList: true, subtree: true }); prog(); }
