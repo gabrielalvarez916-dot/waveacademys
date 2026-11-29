@@ -589,3 +589,26 @@ html.ap-sin-anim .dm-op.on, html.ap-sin-anim .dm-chip.on { animation: none; }
 @keyframes actPop { 50% { transform: scale(1.04); } }
 .wvp.act .mt-ops.vf { grid-template-columns: 1fr 1fr; }
 .ap-sin-anim .wvp.act .mt-preg, .ap-sin-anim .wvp.act .mt-op { animation: none; }
+
+
+/* Carpeta física: hoja blanca compartida por todas las materias */
+.cp-hoja { width: min(100%, 760px); margin: 18px auto 8px; padding: clamp(18px, 4vw, 34px); box-sizing: border-box; background: #fff; color: #263238; border: 1px solid #e4e7e8; border-radius: 5px; box-shadow: 0 5px 18px rgba(20,35,40,.10); text-align: left; }
+.cp-hoja-cab { display:flex; justify-content:space-between; align-items:center; gap:12px; padding-bottom:12px; border-bottom:2px solid #263238; color:#52636a; font-size:.68rem; letter-spacing:.08em; font-weight:800; }
+.cp-hoja-cab b { color:#087e83; font-size:.78rem; }
+.cp-hoja-aviso { margin:16px 0 22px; padding:11px 13px; background:#eef7f6; border-left:4px solid #087e83; color:#28545a; font-size:.9rem; line-height:1.45; }
+.cp-hoja-seccion { margin:22px 0; }
+.cp-hoja-seccion > small,.cp-sol-cab > span { display:block; margin-bottom:8px; color:#087e83; font-size:.7rem; font-weight:900; letter-spacing:.08em; }
+.cp-hoja-seccion h2 { margin:0; color:#202d32; font-size:1.55rem; line-height:1.25; }
+.cp-hoja-seccion h3,.cp-sol-cab h3 { margin:0 0 8px; color:#263238; font-size:1.12rem; }
+.cp-hoja-seccion p,.cp-sol-cab p { margin:6px 0 10px; color:#5c696e; font-size:.9rem; line-height:1.5; }
+.cp-renglones { margin-top:12px; }
+.cp-renglones i { display:block; height:25px; border-bottom:1px solid #dfe5e7; }
+.cp-ejercicios ol,.cp-soluciones ol { margin:12px 0 0; padding-left:27px; }
+.cp-ejercicios li,.cp-soluciones li { padding:0 0 13px 5px; margin-bottom:10px; border-bottom:1px solid #edf0f1; color:#263238; line-height:1.55; }
+.cp-ejercicios li::marker,.cp-soluciones li::marker { color:#087e83; font-weight:800; }
+.cp-hoja-pie { padding-top:13px; border-top:1px solid #e5e9ea; color:#78858a; font-size:.78rem; font-style:italic; }
+.cp-estado-listo { margin:12px auto; color:#16845b; font-size:.9rem; font-weight:700; }
+.cp-soluciones { width:min(100%,760px); box-sizing:border-box; margin:16px auto; padding:20px clamp(18px,4vw,30px); background:#f5faf8; border:1px solid #cfe5da; border-radius:8px; text-align:left; }
+.cp-sol-cab { margin-bottom:12px; }
+.cp-sol-cab > span { color:#16845b; }
+@media (max-width:520px) { .cp-hoja { margin:12px auto; padding:17px 15px; } .cp-hoja-cab { font-size:.58rem; } .cp-hoja-seccion h2 { font-size:1.3rem; } }
