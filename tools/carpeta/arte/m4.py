@@ -32,10 +32,10 @@ def a2():
     s = ''
     nombres = ['corteza', 'tela', 'hoja', 'malla']
     for i, n in enumerate(nombres):
-        x = 6 + i * 44
-        dentro = [rayitas(x, 6, x + 36, 40, 40, 8, 90, 15), trama(x, 6, x + 40, 46, 5, 0) + trama(x, 6, x + 40, 46, 5, 90), L(x, 46, x + 40, 6) + trama(x, 6, x + 40, 46, 7, 20), escamas(x, 6, x + 40, 46, 10)][i]
-        s += R(x, 6, 38, 38, '#fff', INK, 1) + clip(f'm{i}', f'M{x} 6h38v38h-38Z', dentro) + T(x + 19, 56, n, 9, b=False)
-    return s
+        x, y = 14, 10 + i * 56
+        dentro = [rayitas(x, y, x + 36, y + 34, 40, 8, 90, 15), trama(x, y, x + 40, y + 40, 5, 0) + trama(x, y, x + 40, y + 40, 5, 90), L(x, y + 40, x + 40, y) + trama(x, y, x + 40, y + 40, 7, 20), escamas(x, y, x + 40, y + 40, 10)][i]
+        s += R(x, y, 38, 38, '#fff', INK, 1) + clip(f'm{i}', f'M{x} {y}h38v38h-38Z', dentro) + T(x + 19, y + 49, n, 9, b=False)
+    return ayuda(s)
 def a3():
     return (P(CUERPO, '#c9a06c') + clip('cu', CUERPO, rayitas(115, 50, 285, 258, 320, 10, 90, 20, '#6b4a2a')) + P(CABEZA, '#e6cfa6') + clip('ca', CABEZA, rayitas(134, 68, 266, 142, 90, 8, 100, 60, '#a07c50')) + ojos())
 def a4():
@@ -82,7 +82,7 @@ def b4():
     return (P(C3, '#d8c39a') + clip('k3', C3, trama(0, 186, 400, 300, 9, 35, '#a07c50') + trama(0, 186, 400, 300, 9, 145, '#a07c50')) + P(LAGO, '#9fc3dd') + clip('kl', LAGO, ondas(90, 236, 330, 282, 8, '#2f4a6b')))
 def b5():
     return (C(322, 52, 26, '#f0b03c') + L(66, 262, 66, 196, '#5c3d24', 6) + E(66, 184, 22, 34, '#3d6b48') + clip('ar', 'M44 184a22 34 0 1 0 44 0a22 34 0 1 0 -44 0', escamas(42, 150, 92, 222, 11, '#bcd3b8')) +
-            rayitas(262, 262, 380, 292, 90, 16, 270, 18, '#3d6b48', 1.8, 9) + ''.join(P(f'M{x} {y}q8 -8 16 0q8 -8 16 0', w=1.6) for x, y in ((118, 54), (162, 38))))
+            rayitas(310, 282, 392, 297, 60, 16, 270, 18, '#3d6b48', 1.8, 9) + ''.join(P(f'M{x} {y}q8 -8 16 0q8 -8 16 0', w=1.6) for x, y in ((118, 54), (162, 38))))
 
 OBRAS['2'] = dict(
     titulo='Paisaje en collage', capas=[b1, b2, b3, b4, b5],
@@ -107,9 +107,9 @@ def c1():
 c1.a_color = True
 def c2():
     s = ''
-    for i, (n, d) in enumerate((('témpera', R(22, 28, 36, 30, '#fff', INK, 1)), ('fibra', R(70, 28, 36, 30, KRAFT, INK, 1) + L(74, 52, 102, 34, w=4)), ('lápiz', R(118, 28, 36, 30, KRAFT, INK, 1) + trama(122, 32, 150, 54, 4, 40, '#6b6b6b', .7)), ('recorte', R(166, 28, 36, 30, '#7fa3b8', INK, 1)))):
+    for i, (n, d) in enumerate((('témpera', R(22, 28, 36, 30, '#fff', INK, 1)), ('fibra', R(70, 28, 36, 30, KRAFT, INK, 1) + L(74, 52, 102, 34, w=4)), ('lápiz', R(118, 28, 36, 30, KRAFT, INK, 1) + clip('lp', 'M120 30h32v26h-32Z', trama(122, 32, 150, 54, 4, 40, '#6b6b6b', .7))), ('recorte', R(166, 28, 36, 30, '#7fa3b8', INK, 1)))):
         s += d + T(40 + i * 48, 70, n, 9, b=False)
-    return s + L(14, 258, 392, 256) + ''.join(R(x, y, a, b) for x, y, a, b in EDIF)
+    return ayuda(s) + L(14, 258, 392, 256) + ''.join(R(x, y, a, b) for x, y, a, b in EDIF)
 def c3():
     cols = ['#f1ead9', '#c4553d', '#2f5f6f', '#f1ead9', '#d99a3c']
     return ''.join(R(x, y, a, b, c) for (x, y, a, b), c in zip(EDIF, cols)) + poli([(30, 132), (63, 102), (96, 132)], '#3a2c2a') + poli([(160, 152), (199, 120), (238, 152)], '#3a2c2a') + poli([(15, 258), (392, 256), (393, 286), (16, 291)], '#57504a')
@@ -122,10 +122,9 @@ def c4():
         s += R(x + a // 2 - 8, y + b - 24, 16, 24, '#6b4226')
     return s + clip('lad', 'M94 96h66v162H94Z', escamas(94, 98, 164, 250, 12, '#8a3524', .8)) + clip('mad', 'M296 140h70v118h-70Z', trama(296, 140, 366, 258, 8, 90, '#a8701f'))
 def c5():
-    cables = P('M20 86Q150 132 392 70', w=1.2) + P('M20 100Q170 150 392 88', w=1.2)
-    arbol = L(228, 270, 228, 236, '#3a2c2a', 4) + C(228, 226, 18, '#5f8a55')
-    return cables + arbol + ''.join(R(x, 272, 26, 5, '#f1ead9', 'none', 0) for x in range(40, 380, 64)) + C(340, 54, 20, '#f1ead9')
-
+    cables = P('M12 62Q150 100 389 48', w=1.2) + P('M12 74Q170 114 389 62', w=1.2)
+    arbol = L(377, 272, 377, 238, '#3a2c2a', 4) + C(377, 228, 12, '#5f8a55')
+    return cables + arbol + ''.join(R(x, 272, 26, 5, '#f1ead9', 'none', 0) for x in range(40, 340, 64)) + C(60, 34, 18, '#f1ead9')
 OBRAS['3'] = dict(
     titulo='Mi barrio sobre cartón', capas=[c1, c2, c3, c4, c5],
     que='Una obra de un barrio pintada y armada sobre cartón reciclado.',
@@ -146,19 +145,19 @@ PERFIL = 'M150 286V236Q108 214 104 160Q100 76 180 50Q262 34 280 104L282 132L304 
 def d1():
     return P(PERFIL, PAPEL) + R(20, 20, 360, 262)
 def d2():
-    return guia('M112 112Q190 84 280 118M104 168Q200 140 296 168M122 214Q200 200 276 214') + ''.join(T(34, y, t, 11, b=False, a='start') for y, t in ((70, 'capa 1: lo que pienso'), (130, 'capa 2: mis lugares'), (196, 'capa 3: lo que hago')))
+    return guia('M112 112Q190 84 280 118M104 168Q200 140 296 168M122 214Q200 200 276 214') + ayuda(''.join(T(x, y, t, 12, b=False) for x, y, t in ((192, 92, 'lo que pienso'), (200, 142, 'mis lugares'), (200, 192, 'lo que hago'))))
 def d3():
-    return R(20, 20, 360, 262, '#e9ddc4') + puntos(24, 24, 376, 278, 260, None, '#c4a878', 1.1, 12) + trama(20, 20, 380, 282, 34, 20, '#d5c29c', 2) + P(PERFIL, '#fff')
+    return R(20, 20, 360, 262, '#e9ddc4') + puntos(24, 24, 376, 278, 260, None, '#c4a878', 1.1, 12) + clip('marco', 'M20 20H380V282H20Z', trama(20, 20, 380, 282, 34, 20, '#d5c29c', 2)) + P(PERFIL, '#fff')
 def d4():
     dentro = (R(100, 40, 220, 76, '#2f4a6b', 'none', 0) + puntos(100, 40, 310, 114, 90, None, '#f7efc9', 1.3, 6) +
               P('M96 118Q190 84 300 122V170Q200 140 96 168Z', '#8fae7a', w=1) + poli([(140, 150), (140, 128), (158, 114), (176, 128), (176, 148)], '#e6c26a', w=1) + poli([(196, 142), (196, 112), (222, 112), (222, 142)], '#c4553d', w=1) +
               P('M96 168Q200 140 306 170V216Q200 200 96 214Z', '#d99a3c', w=1) + escamas(100, 170, 306, 212, 14, '#8a5a1f', 1) + P('M96 214Q200 200 306 216V290H96Z', '#6f4f6f', w=1) + ondas(100, 224, 300, 286, 12, '#e9ddc4'))
     return clip('pf', PERFIL, dentro) + P(PERFIL, 'none', w=2.4)
 def d5():
-    nota = C(342, 214, 9, INK) + L(350, 214, 350, 170, w=3) + P('M350 170q16 4 14 20', w=3)
-    hilo = P('M268 96C310 70 330 110 356 76', s='#c4452f', w=2.5)
-    return P(PERFIL, 'none', w=5) + hilo + C(356, 74, 6, '#c4452f') + nota + E(332, 122, 20, 11, '#8fae7a', g=-30) + L(314, 132, 350, 112, w=1.2) + R(34, 240, 84, 28, '#fff') + T(76, 259, 'SOY ESTO', 13)
-
+    nota = C(338, 214, 9, INK) + L(346, 214, 346, 170, w=3) + P('M346 170q16 4 14 20', w=3)
+    lapiz = poli([(318, 94), (328, 102), (362, 62), (352, 54)], '#e6c26a', w=1.4) + poli([(318, 94), (328, 102), (312, 112)], '#e9dcc0', w=1.4) + poli([(352, 54), (362, 62), (368, 55), (358, 47)], '#c4553d', w=1.4)
+    hojita = P('M316 150Q332 122 366 124Q356 154 316 150Z', '#8fae7a') + L(310, 156, 354, 131, w=1.4)
+    return P(PERFIL, 'none', w=5) + lapiz + hojita + nota + R(30, 240, 84, 28, '#fff') + T(72, 259, 'SOY ESTO', 13)
 OBRAS['4'] = dict(
     titulo='Autorretrato de perfil en capas', capas=[d1, d2, d3, d4, d5],
     que='Una obra de técnica mixta: tu perfil, lleno de capas que hablan de vos.',

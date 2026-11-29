@@ -15,13 +15,11 @@ def a3():
             P('M282 213l-8 4M354 199l9 -4', w=3) + puntos(284, 192, 348, 228, 60, semilla=2, r=.8) +
             L(101, 190, 159, 190, w=2) + L(102, 200, 158, 200, w=2) + P('M104 138q3 40 8 76', s='#c8c6c1', w=5))
 def a4():
-    return (R(2, 229, 396, 69, '#d9d5cd', 'none', 0) + L(20, 228, 380, 228, w=2) +
-            clip('s1', 'M150 228Q200 214 226 230Q190 246 140 238Z', trama(130, 205, 240, 250, 5, 30)) +
-            clip('s2', 'M262 226Q300 214 316 232Q280 246 250 236Z', trama(240, 205, 330, 250, 5, 30)) +
-            clip('s3', 'M346 222Q378 214 392 232Q362 244 330 234Z', trama(325, 205, 396, 250, 5, 30)) +
-            clip('v1', TAZA, trama(142, 120, 175, 245, 5, 75)) + clip('v2', 'M238 162a34 34 0 0 1 0 68q30 -34 0 -68Z', trama(238, 160, 275, 232, 5, 60)) +
-            P(TAZA, 'none', w=2.6) + C(238, 196, 34, 'none', w=2.6))
-
+    def sombra(n, cx, cy, rx):
+        return clip(n, f'M{cx-rx} {cy}a{rx} 7 0 1 0 {2*rx} 0a{rx} 7 0 1 0 {-2*rx} 0Z', trama(cx - rx, cy - 8, cx + rx, cy + 8, 4, 30))
+    return (R(2, 229, 396, 69, '#d9d5cd', 'none', 0) + L(20, 228, 380, 228, w=2) + sombra('s1', 180, 236, 28) + sombra('s2', 264, 236, 30) + sombra('s3', 348, 233, 30) +
+            clip('v1', 'M146 139Q156 137 167 132L160 227Q153 232 144 235Z', trama(140, 125, 175, 245, 5, 75)) +
+            clip('v2', 'M246 163a34 34 0 0 1 0 66q22 -32 0 -66Z', trama(238, 160, 280, 232, 5, 60)) + P('M92 128L100 228Q130 242 160 228L168 128', 'none', w=2.6) + C(238, 196, 34, 'none', w=2.6))
 OBRAS['1'] = dict(
     titulo='Bodegón: una taza y dos frutas', capas=[a1, a2, a3, a4],
     que='Un dibujo de tres objetos reales apoyados sobre una mesa, hecho mirándolos.',
@@ -74,12 +72,13 @@ OBRAS['2'] = dict(
 
 # ---------- 1.3 Atardecer con siluetas (figura y fondo) ----------
 TRONCO = 'M72 300L84 214Q86 190 66 170L40 150L48 146L84 166L86 120L96 122L96 172Q112 150 140 142L144 150Q112 166 104 194L108 300Z'
-COPA = [(46, 132, 34), (92, 98, 40), (140, 128, 32)]
+COPA = ('M40 160C18 162 8 136 28 124C16 102 36 82 56 90C56 64 88 52 104 68C122 56 150 72 144 92C168 94 178 122 160 134C176 152 154 172 136 160'
+        'C126 174 104 168 100 156C90 170 70 170 64 156C58 168 46 168 40 160Z')
 LOMA = 'M0 262Q110 232 220 258T400 250V300H0Z'
 def ave(x, y, e=1):
     return P(f'M{x-18*e} {y}q{9*e} {-12*e} {18*e} 0q{9*e} {-12*e} {18*e} 0q{-9*e} {-5*e} {-18*e} {6*e}q{-9*e} {-11*e} {-18*e} {-6*e}Z', INK, w=1)
 def figuras(relleno):
-    return P(TRONCO, relleno) + ''.join(C(x, y, r, relleno) for x, y, r in COPA) + P(LOMA, relleno)
+    return P(TRONCO, relleno) + P(COPA, relleno) + P(LOMA, relleno)
 def c1():
     return figuras(PAPEL) + C(268, 190, 46) + ave(230, 80) + ave(290, 56, .8) + ave(330, 96, .6)
 def c2():
@@ -87,10 +86,11 @@ def c2():
 def c3():
     return figuras(INK) + ave(230, 80) + ave(290, 56, .8) + ave(330, 96, .6)
 def c4():
-    huecos = ''.join(P(f'M{x} {y}q7 -9 15 -2q-5 11 -15 2Z', '#c25a6a', 'none', 0) for x, y in ((30, 120), (62, 140), (78, 84), (110, 96), (96, 116), (130, 118), (152, 138)))
-    casa = P('M296 253V224L318 206L340 224V251Z', INK) + R(310, 230, 15, 13, '#f7c95c', 'none', 0) + L(317, 230, 317, 243, INK, 1.5) + L(310, 236, 325, 236, INK, 1.5)
-    return huecos + casa
-
+    huecos = ''.join(P(d, '#c25a6a', 'none', 0) for d in ('M48 118q8 -14 22 -10q-4 12 -22 10Z', 'M104 84q14 -6 22 6q-12 6 -22 -6Z', 'M128 124q14 -4 20 8q-14 8 -20 -8Z', 'M70 138q10 -10 20 -2q-8 12 -20 2Z'))
+    ramas = P('M92 170Q70 130 44 112M92 150Q112 110 120 78M104 160Q130 140 156 130M90 160Q82 130 66 128', s=INK, w=3)
+    hojas = ''.join(E(x, y, 7, 3, INK, 'none', 0, g) for x, y, g in ((24, 112, -30), (50, 80, -55), (88, 56, -15), (126, 58, 25), (158, 86, 45), (176, 130, 10), (150, 170, 40), (26, 160, 30)))
+    casa = P('M296 276V246L318 228L340 246V274Z', INK) + R(310, 250, 15, 13, '#f7c95c', 'none', 0) + L(317, 250, 317, 263, INK, 1.5) + L(310, 256, 325, 256, INK, 1.5)
+    return huecos + ramas + hojas + casa
 OBRAS['3'] = dict(
     titulo='Atardecer en siluetas', capas=[c1, c2, c3, c4],
     que='Una escena de atardecer donde las figuras negras se recortan sobre un fondo de color.',
@@ -107,8 +107,11 @@ OBRAS['3'] = dict(
 
 # ---------- 1.4 Una imagen que cuenta algo ----------
 def silla(f):
-    return (R(168, 112, 12, 148, f) + R(228, 112, 12, 100, f) + R(180, 122, 48, 14, f) + R(180, 150, 48, 14, f) + poli([(168, 204), (258, 204), (276, 224), (184, 224)], f) +
-            R(184, 224, 11, 52, f) + R(264, 224, 11, 48, f) + R(244, 204, 8, 44, f))
+    patas_atras = R(190, 194, 8, 54, f) + R(252, 194, 8, 54, f)
+    patas_frente = R(168, 218, 10, 48, f) + R(228, 218, 10, 48, f)
+    respaldo = R(190, 110, 8, 84, f) + R(252, 110, 8, 84, f) + R(198, 120, 54, 13, f) + R(198, 148, 54, 13, f)
+    asiento = poli([(168, 212), (190, 194), (260, 194), (238, 212)], f) + poli([(238, 212), (260, 194), (260, 200), (238, 220)], f) + R(168, 212, 70, 8, f)
+    return patas_atras + patas_frente + asiento + respaldo
 def mochila(f):
     return P('M96 276Q86 220 112 204Q140 192 150 222L154 276Z', f) + P('M112 206q6 -20 22 -6') + R(104, 240, 40, 26, f, r=6)
 def d1():

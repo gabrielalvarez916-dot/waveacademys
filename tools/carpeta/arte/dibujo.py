@@ -1,5 +1,5 @@
 # Piezas para dibujar los pasos de las producciones de Arte (SVG liviano). En el paso 1 todo sale como boceto a lápiz.
-import base64, math, random
+import base64, math, random, re
 INK, PAPEL, ACC = '#1d1d24', '#f6f3ec', '#e2682f'
 W, H = 400, 300
 BOCETO = [False]
@@ -36,10 +36,13 @@ def poli(pts, f='none', s=INK, w=2):
     return P('M' + 'L'.join(f'{x:g} {y:g}' for x, y in pts) + 'Z', f, s, w)
 
 
+def ayuda(s):
+    """Guías y muestras de trabajo: se ven en los pasos, pero no en la obra terminada."""
+    return f'<!--a-->{s}<!--/a-->'
+
+
 def guia(d):
-    return f'<path d="{d}" fill="none" stroke="#7d93b5" stroke-width="1.2" stroke-dasharray="6 5"/>'
-
-
+    return ayuda(f'<path d="{d}" fill="none" stroke="#7d93b5" stroke-width="1.2" stroke-dasharray="6 5"/>')
 def T(x, y, t, n=14, c=INK, b=True, a='middle'):
     peso = ' font-weight="bold"' if b else ''
     return f'<text x="{x}" y="{y}" font-family="sans-serif" font-size="{n}" text-anchor="{a}" fill="{c}"{peso}>{t}</text>'
@@ -92,6 +95,8 @@ def lienzo(capas, hasta, fondo=PAPEL):
         BOCETO[0] = False
     else:
         cuerpo = ''.join(c() for c in capas[:hasta])
+    if hasta == len(capas):
+        cuerpo = re.sub(r'<!--a-->.*?<!--/a-->', '', cuerpo, flags=re.S)
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="800" height="600">'
            f'<rect width="{W}" height="{H}" fill="{fondo}"/>{cuerpo}'
            f'<rect x="1" y="1" width="{W-2}" height="{H-2}" fill="none" stroke="#555" stroke-width="2"/></svg>')

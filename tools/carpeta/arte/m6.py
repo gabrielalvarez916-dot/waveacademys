@@ -11,19 +11,18 @@ CUENCO = 'M104 130Q108 232 160 244H240Q292 232 296 130Z'
 def a1():
     return L(2, 236, 398, 236) + C(200, 184, 54, PAPEL) + P('M60 96Q80 60 118 70') + P('M118 70l-14 -8M118 70l-10 11')
 def a2():
-    return mesa() + C(200, 182, 56, BARRO) + E(200, 150, 22, 11, BARRO2) + P('M190 52Q182 100 192 146Q204 158 214 146Q214 104 226 62', '#e9c09a') + P('M120 168q-20 14 -2 34M280 168q20 14 2 34', s='#7d93b5', w=3)
+    return mesa() + C(200, 182, 56, BARRO) + E(200, 150, 22, 11, BARRO2) + P('M250 20Q214 62 194 104Q182 132 188 148Q198 164 212 152Q220 138 216 120Q232 102 262 96L306 40Z', '#e9c09a') + P('M196 140q8 -8 17 -1', w=1.4) + P('M120 168q-20 14 -2 34M280 168q20 14 2 34', s='#7d93b5', w=3)
 def a3():
     return R(2, 2, 396, 234, PAPEL, 'none', 0) + mesa() + P(CUENCO, BARRO) + E(200, 130, 96, 28, BARRO3) + E(200, 132, 74, 19, BARRO2)
 def a4():
     return (R(158, 244, 84, 10, BARRO2, r=4) + E(200, 130, 96, 28, 'none', INK, 2.4) + guia('M92 130H318') + ''.join(E(x, y, 5, 9, BARRO3, BARRO2, 1, g=25) for x, y in ((130, 176), (140, 200), (270, 180))) +
-            R(318, 150, 20, 60, '#bfdcea') + T(328, 228, 'agua', 10, b=False))
+            ayuda(R(318, 150, 20, 60, '#bfdcea') + T(328, 228, 'agua', 10, b=False)))
 def a5():
     ramas = ''.join(P(f'M{x} 214Q{x+2} 186 {x} 162M{x} 200q-12 -4 -16 -16M{x} 190q12 -4 16 -16M{x} 176q-10 -4 -12 -14', s='#6f3a22', w=2.4) for x in (152, 200, 248))
-    return P(CUENCO, BARRO) + R(158, 244, 84, 10, BARRO2, r=4) + E(200, 130, 96, 28, BARRO3) + E(200, 132, 74, 19, BARRO2) + ramas + puntos(112, 220, 288, 234, 60, None, '#6f3a22', 1.6, 2)
+    return P(CUENCO, BARRO) + R(158, 244, 84, 10, BARRO2, r=4) + E(200, 130, 96, 28, BARRO3) + E(200, 132, 74, 19, BARRO2) + ramas + clip('pu', CUENCO, puntos(112, 218, 288, 236, 70, None, '#6f3a22', 1.6, 2))
 def a6():
-    return (R(312, 144, 34, 90, PAPEL, 'none', 0) + L(60, 130, 340, 130, PAPEL, 3) + clip('cu6', CUENCO, R(96, 220, 210, 30, '#2f5f6f', 'none', 0) + ondas(100, 154, 300, 156, 10, '#f1ead9', 2.4, 20)) + E(200, 132, 74, 19, '#2f5f6f') + E(200, 130, 96, 28, 'none', '#f1ead9', 3) + P(CUENCO, 'none', w=2.4) +
-            C(188, 126, 9, '#e6c26a') + C(214, 134, 7, '#c4553d') + T(200, 282, 'seco, pintado y firmado en la base', 11, b=False))
-
+    return (clip('cu6', CUENCO, R(96, 224, 210, 30, '#2f5f6f', 'none', 0) + ondas(100, 174, 300, 176, 10, '#f1ead9', 2.4, 20)) + E(200, 132, 74, 19, '#2f5f6f') + E(200, 130, 85, 23, 'none', '#f1ead9', 3) +
+            P('M104 130Q108 232 160 244H240Q292 232 296 130', 'none', w=2.4) + R(158, 244, 84, 10, BARRO2, r=4) + T(200, 282, 'seco, pintado y firmado en la base', 11, b=False))
 OBRAS['1'] = dict(
     titulo='Un cuenco modelado a mano', capas=[a1, a2, a3, a4, a5, a6],
     que='Un cuenco de verdad, modelado con tus manos, decorado y terminado.',
@@ -57,9 +56,9 @@ def b4():
     return R(158, 258, 40, 12, CART, r=4) + R(202, 258, 40, 12, CART, r=4) + guia('M200 40V280') + P('M160 134L112 152L100 112L116 106L124 138L160 120Z', TUBO) + P('M240 134L290 176L276 188L240 160Z', TUBO)
 def b5():
     return (C(186, 86, 9, TAPA) + C(214, 86, 9, '#2f6f8c') + C(186, 86, 3, INK) + C(214, 86, 3, INK) + L(182, 102, 218, 102, w=3) + L(200, 66, 200, 46, w=3) + C(200, 42, 6, TAPA) +
-            C(108, 108, 14, '#e6c26a') + P('M100 96q8 -14 16 0', w=2) + R(176, 136, 48, 36, '#f1ead9') + C(188, 154, 6, TAPA) + L(200, 148, 218, 148) + L(200, 160, 214, 160))
+            P('M96 120Q102 116 102 106Q103 94 110 94Q117 94 118 106Q118 116 124 120Z', '#e6c26a') + C(110, 124, 4, INK) + C(110, 91, 3, INK) + C(284, 182, 8, TUBO) + R(176, 136, 48, 36, '#f1ead9') + C(188, 154, 6, TAPA) + L(200, 148, 218, 148) + L(200, 160, 214, 160))
 def b6():
-    return (R(2, 271, 396, 27, '#8a6a4a', 'none', 0) + P('M78 96q-10 14 0 28M62 86q-18 24 0 48', s='#c4551f', w=3) + clip('rb', 'M160 120h80v88h-80Z', trama(158, 176, 242, 210, 9, 45, '#8a6538', 1.4)) + R(280, 232, 106, 30, '#fff') + T(333, 251, 'EL QUE AVISA', 12))
+    return (R(2, 271, 396, 27, '#8a6a4a', 'none', 0) + P('M78 96q-10 14 0 28M62 86q-18 24 0 48', s='#c4551f', w=3) + clip('rb', 'M161 178h78v29h-78Z', trama(158, 176, 242, 210, 9, 45, '#8a6538', 1.4)) + R(280, 232, 106, 30, '#fff') + T(333, 251, 'EL QUE AVISA', 12))
 
 OBRAS['2'] = dict(
     titulo='Un personaje con material reciclado', capas=[b1, b2, b3, b4, b5, b6],
@@ -89,16 +88,16 @@ def c2():
     return (R(2, 2, 396, 296, PAPEL, 'none', 0) + L(2, 250, 398, 250) + P(FRASCO) + tapa_f(PAPEL) + tarj(14, 30, 'sirve para', 'guardar comida') + tarj(14, 112, 'se parece a', 'una vitrina') + tarj(282, 70, 'podría guardar', 'un lugar'))
 def c3():
     bases = R(2, 2, 396, 296, PAPEL, 'none', 0) + mesa() + P(FRASCO, '#e7f1f2')
-    boceto = R(280, 40, 104, 96, '#fff', INK, 1.2) + R(308, 56, 48, 66, 'none', INK, 1, 6) + C(332, 80, 9, 'none', INK, 1) + L(312, 108, 352, 108, w=1) + T(332, 152, 'boceto', 10, b=False)
+    boceto = ayuda(R(280, 40, 104, 96, '#fff', INK, 1.2) + R(318, 48, 28, 8, 'none', INK, 1) + R(307, 57, 50, 68, 'none', INK, 1, 6) + P('M311 114q21 -8 42 0', w=1) + poli([(315, 112), (315, 101), (322, 94), (329, 101), (329, 112)], w=1) + L(342, 112, 342, 94, w=1) + C(342, 88, 8, 'none', INK, 1) + C(321, 72, 4, 'none', INK, 1) + L(321, 60, 321, 68, w=1) + T(332, 152, 'boceto', 10, b=False))
     return bases + R(150, 58, 100, 20, '#b9b4aa', r=5) + boceto
 def c4():
-    return (E(200, 232, 58, 12, '#8a6a4a') + P('M142 232Q142 216 160 214Q200 204 240 214Q258 216 258 232Z', '#6f8f52') + C(178, 206, 9, '#8b898c') + C(228, 210, 6, '#8b898c'))
+    return (E(200, 232, 58, 12, '#8a6a4a') + P('M142 232Q142 216 160 214Q200 204 240 214Q258 216 258 232Z', '#6f8f52') + C(151, 222, 6, '#8b898c') + C(237, 213, 6, '#8b898c'))
 def c5():
     arbol = L(210, 212, 210, 164, '#6b4226', 4) + C(210, 154, 18, '#3d6b48') + C(198, 168, 10, '#4f7a58')
     casa = poli([(162, 212), (162, 188), (176, 174), (190, 188), (190, 212)], '#e6c26a') + R(171, 196, 10, 16, '#6b4226', w=1)
-    return arbol + casa + C(226, 116, 11, '#f7efc9') + L(226, 84, 226, 105, w=1) + puntos(146, 96, 254, 160, 40, None, '#7fa3c8', 1.4, 7)
+    return arbol + casa + C(226, 116, 11, '#f7efc9') + L(226, 84, 226, 105, w=1) + puntos(146, 94, 254, 168, 34, lambda x, y: 0 if math.hypot(x - 210, y - 154) < 24 or math.hypot(x - 226, y - 116) < 16 or (158 < x < 194 and y > 168) else 1, '#7fa3c8', 1.4, 7)
 def c6():
-    return (R(277, 37, 112, 122, PAPEL, 'none', 0) + P(FRASCO, 'none', w=2.6) + P('M148 104V220', s='#ffffff', w=5) + tapa_f('#2f4a6b') + R(118, 248, 164, 18, '#6b4a32', r=3) + R(282, 196, 108, 44, '#fff') + T(336, 214, 'El patio de', 12) + T(336, 231, 'mi infancia', 12))
+    return (P(FRASCO, 'none', w=2.6) + P('M148 104V220', s='#ffffff', w=5) + tapa_f('#2f4a6b') + R(118, 248, 164, 18, '#6b4a32', r=3) + R(282, 196, 108, 44, '#fff') + T(336, 214, 'El patio de', 12) + T(336, 231, 'mi infancia', 12))
 
 OBRAS['3'] = dict(
     titulo='Un objeto que cambia de sentido', capas=[c1, c2, c3, c4, c5, c6],
@@ -148,7 +147,7 @@ def d5():
     return s
 def d6():
     return (L(150, 168, 150, 192) + L(138, 180, 162, 180) + ''.join(L(a, b, c, d, '#6f2a1c', 1.2) for a, b, c, d in ((172, 87, 214, 134), (190, 81, 232, 128), (208, 75, 250, 122))) +
-            R(86, 248, 214, 14, '#6f8f52', r=3) + L(92, 248, 92, 214, '#6b4226', 4) + C(92, 202, 17, '#3d6b48') + R(284, 220, 8, 28, '#8a6538') + R(274, 212, 28, 18, '#f1ead9'))
+            R(86, 248, 214, 14, '#6f8f52', r=3) + L(92, 248, 92, 214, '#6b4226', 4) + C(92, 202, 17, '#3d6b48') + ''.join(P(f'M{x} 249q4 -15 11 -6q6 -13 13 0q7 -7 9 6Z', '#3d6b48', w=1.2) for x in (210, 262)))
 
 OBRAS['4'] = dict(
     titulo='Una casa que nace de un plano', capas=[d1, d2, d3, d4, d5, d6],

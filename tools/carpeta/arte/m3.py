@@ -18,14 +18,15 @@ def a2():
     for i, (u, v, r) in enumerate(((AMA, AZU, '#4f9a4a'), (AMA, ROJ, '#ee8a2c'), (AZU, ROJ, '#74418f'))):
         y = 10 + i * 22
         s += C(22, y + 8, 8, u, INK, 1) + T(37, y + 13, '+', 13) + C(52, y + 8, 8, v, INK, 1) + T(68, y + 13, '=', 13) + C(86, y + 8, 8, r, INK, 1)
-    return s
+    return ayuda(s)
 def a3():
-    return R(2, 80, 396, 20, '#cfe4f4', 'none', 0) + muestras(['#2f5fb0', '#6f92cc', '#a9c0e2', '#cfe4f4'], 12, 250, 26) + T(308, 54, 'azul + blanco', 11, b=False)
+    cielo = P('M2 74H398V113L330 150L240 78L150 148L80 96L2 169Z', '#cfe4f4', 'none', 0)
+    return cielo + P('M0 170L80 96L150 148L240 78L330 150L400 112', 'none') + ayuda(muestras(['#2f5fb0', '#6f92cc', '#a9c0e2', '#cfe4f4'], 12, 250, 26) + T(308, 54, 'azul + blanco', 11, b=False))
 def a4():
-    return (R(2, 78, 396, 100, '#cfe4f4', 'none', 0) + P(SIERRA, '#8d86ad') + P(VALLE, '#8fbf86') + P(CAMPO, '#4f9a4a') + P(CASA, '#ee8a2c') +
+    return (R(2, 74, 396, 104, '#cfe4f4', 'none', 0) + P(SIERRA, '#8d86ad') + P(VALLE, '#8fbf86') + P(CAMPO, '#4f9a4a') + P(CASA, '#ee8a2c') +
             poli([(258, 206), (290, 180), (322, 206)], '#a4402f') + R(282, 214, 16, 22, '#74418f') + L(96, 262, 96, 282, '#6b4226', 6) + C(96, 236, 26, '#2f6e3a'))
 def a5():
-    return (clip('sp', SIERRA, trama(0, 60, 400, 180, 12, 65, '#6d6690', 1.6)) + P(VALLE, '#8fbf86') + clip('vv', VALLE, trama(0, 170, 400, 240, 11, 10, '#79ab70', 1.6)) + P(CAMPO, '#4f9a4a') +
+    return (R(2, 2, 396, 73, '#cfe4f4', 'none', 0) + clip('sp', SIERRA, trama(0, 60, 400, 180, 12, 65, '#6d6690', 1.6)) + P(VALLE, '#8fbf86') + clip('vv', VALLE, trama(0, 170, 400, 240, 11, 10, '#79ab70', 1.6)) + P(CAMPO, '#4f9a4a') +
             clip('cp', CAMPO, ondas(0, 240, 400, 298, 11, '#a9d160', 2.2, 22)) + P('M190 300Q250 264 278 237L298 237Q286 272 262 300Z', '#e8c98f', w=1.2) + P(CASA, '#ee8a2c') +
             poli([(258, 206), (290, 180), (322, 206)], '#a4402f') + R(282, 214, 16, 22, '#74418f') + L(96, 262, 96, 282, '#6b4226', 6) + C(96, 236, 26, '#2f6e3a') + C(86, 226, 13, '#5fa653', 'none', 0) + C(342, 100, 22, '#f7d33c', w=1.4))
 
@@ -50,15 +51,18 @@ def planta(col, hoja2):
     s = ''
     for x, y, g in ((158, 136, -42), (242, 130, 42), (172, 96, -18), (228, 92, 18), (200, 76, 0)):
         s += E(x, y, 17, 44, col, g=g)
-    return s + L(200, 190, 200, 96, hoja2, 3) + poli([(158, 188), (242, 188), (230, 234), (170, 234)], col)
+    s += L(200, 190, 200, 96, hoja2, 3) + poli([(158, 188), (242, 188), (230, 234), (170, 234)], col)
+    return f'<g transform="translate(36 41.8) scale(.82)">{s}</g>'
 def b1():
     return R(40, 12, 320, 44) + planta(PAPEL, INK) + R(40, 246, 320, 42)
 def b2():
-    return (muestras([NAR, AZ2], 96, 20, 30) + T(54, 142, 'par elegido', 11, b=False) + guia('M200 8V292M40 66H360M40 238H360'))
+    return (ayuda(muestras([NAR, AZ2], 96, 20, 30) + T(54, 142, 'par elegido', 11, b=False)) + guia('M200 8V292M40 66H360M40 238H360'))
 def b3():
-    return R(2, 2, 396, 296, AZ2, 'none', 0)
+    lineas = ''.join(f'<ellipse cx="{x}" cy="{y}" rx="17" ry="44" transform="rotate({g} {x} {y})" fill="none" stroke="#a9c3e4" stroke-width="1.6"/>' for x, y, g in ((158, 136, -42), (242, 130, 42), (172, 96, -18), (228, 92, 18), (200, 76, 0)))
+    lineas += '<path d="M158 188H242L230 234H170Z" fill="none" stroke="#a9c3e4" stroke-width="1.6"/>'
+    return R(2, 2, 396, 296, AZ2, 'none', 0) + ayuda(f'<g transform="translate(36 41.8) scale(.82)">{lineas}</g>' + R(40, 12, 320, 46, 'none', '#a9c3e4', 1.4) + R(40, 246, 320, 40, 'none', '#a9c3e4', 1.4))
 def b4():
-    return planta(NAR, AZ2) + C(200, 134, 92, 'none', NAR, 1.5)
+    return C(200, 152, 86, 'none', NAR, 2) + planta(NAR, AZ2)
 def b5():
     return (R(40, 12, 320, 46, PAPEL, 'none', 0) + T(200, 45, 'FERIA DE PLANTAS', 25, AZ2) + R(40, 246, 320, 40, NAR, 'none', 0) + T(200, 264, 'Sábado · 10 a 17 h', 14, INK) +
             T(200, 280, 'Patio de la escuela · Entrada libre', 11, INK, False))
@@ -81,23 +85,24 @@ OBRAS['2'] = dict(
 # ---------- 3.3 Una habitación, una emoción ----------
 def cuarto(pared, piso, mueble, tela, luz):
     s = poli([(2, 2), (112, 44), (112, 206), (2, 298)], pared) + poli([(112, 44), (398, 44), (398, 206), (112, 206)], pared) + poli([(2, 298), (112, 206), (398, 206), (398, 298)], piso)
-    s += poli([(2, 2), (398, 2), (398, 44), (112, 44)], pared) + R(256, 72, 92, 82, luz) + L(302, 72, 302, 154) + L(256, 112, 348, 112)
-    s += R(136, 190, 138, 40, mueble) + R(136, 166, 18, 64, mueble) + R(154, 184, 120, 20, tela) + R(158, 172, 36, 14, '#ffffff' if pared != PAPEL else PAPEL, r=5)
-    s += R(300, 196, 44, 44, mueble) + P('M322 196V170') + poli([(308, 170), (336, 170), (330, 154), (314, 154)], luz)
+    s += poli([(2, 2), (398, 2), (398, 44), (112, 44)], pared) + R(196, 66, 92, 76, luz) + L(242, 66, 242, 142) + L(196, 104, 288, 104)
+    s += R(146, 226, 8, 14, mueble) + R(266, 226, 8, 14, mueble) + R(136, 194, 142, 34, mueble) + R(136, 166, 16, 62, mueble) + R(152, 184, 126, 20, tela) + R(156, 172, 36, 14, '#ffffff' if pared != PAPEL else PAPEL, r=5)
+    s += R(316, 200, 46, 38, mueble) + L(316, 218, 362, 218) + C(339, 209, 2, INK) + P('M339 200V176', w=3) + poli([(324, 178), (354, 178), (347, 158), (331, 158)], luz)
     return s + poli([(28, 90), (80, 108), (80, 168), (28, 160)], tela)
 def c1():
     return cuarto(PAPEL, PAPEL, PAPEL, PAPEL, PAPEL)
 def c2():
-    return (muestras(['#2f4a6b', '#4f6f8f', '#8aa3b8', '#f2c46b'], 8, 132, 22) + T(186, 42, 'paleta: calma', 11, b=False))
+    return (ayuda(muestras(['#2f4a6b', '#4f6f8f', '#8aa3b8', '#f2c46b'], 8, 132, 22) + T(186, 41, 'paleta: calma', 11, b=False)))
 def c3():
     return cuarto('#4f6f8f', '#2f4a6b', '#2c3f55', '#8aa3b8', '#8aa3b8')
 def c4():
-    return (R(256, 72, 92, 82, '#f2c46b') + L(302, 72, 302, 154) + L(256, 112, 348, 112) + poli([(308, 170), (336, 170), (330, 154), (314, 154)], '#f2c46b') +
-            poli([(256, 206), (348, 206), (300, 296), (176, 296)], '#6f86a0', 'none', 0) + C(322, 178, 5, '#fff1c2', 'none', 0))
+    return (R(196, 66, 92, 76, '#f2c46b') + L(242, 66, 242, 142) + L(196, 104, 288, 104) + poli([(324, 178), (354, 178), (347, 158), (331, 158)], '#f2c46b') +
+            poli([(196, 244), (288, 244), (262, 297), (148, 297)], '#6f86a0', 'none', 0) + C(339, 183, 5, '#fff1c2', 'none', 0))
 def c5():
-    return (clip('k', 'M112 206H398V298H2Z', trama(0, 200, 400, 300, 14, 0, '#22344a', 1)) + R(136, 230, 138, 8, '#1c2a3c', 'none', 0) + R(300, 240, 44, 6, '#1c2a3c', 'none', 0) +
-            C(284, 92, 10, '#fff1c2', 'none', 0) + L(154, 194, 274, 194, '#4f6f8f', 2) + P('M196 262q14 -8 30 0q-14 9 -30 0Z', '#2c3f55', w=1.2) + R(14, 262, 104, 24, PAPEL) + T(66, 279, 'Calma', 15))
-
+    tablas = ''.join(L(112 - (y - 206) * 1.2, y, 398, y, '#22344a', 1) for y in (254, 272, 286))
+    alfombra = E(150, 268, 54, 12, '#8aa3b8', INK, 1.4)
+    return (tablas + alfombra + E(207, 242, 74, 4, '#1c2a3c', 'none', 0) + E(339, 241, 28, 3, '#1c2a3c', 'none', 0) +
+            C(264, 84, 10, '#fff1c2', 'none', 0) + L(156, 196, 276, 196, '#4f6f8f', 2) + R(14, 262, 76, 24, PAPEL) + T(52, 279, 'Calma', 15))
 OBRAS['3'] = dict(
     titulo='Una habitación que se siente', capas=[c1, c2, c3, c4, c5],
     que='La pintura de una habitación que transmita una emoción con su color.',
@@ -119,17 +124,17 @@ BALLENA = 'M70 172C96 108 214 96 268 150Q292 172 312 146Q322 126 348 122Q340 140
 def d1():
     return R(86, 18, 228, 44, r=6) + P(BALLENA, PAPEL) + C(116, 170, 5) + ondas(2, 240, 398, 292, 18, '#555', 1.2, 36)
 def d2():
-    return (muestras([DOM, SEG, APO, ACE], 8, 6, 17) + guia('M133 0V300M266 0V300M0 100H400M0 200H400'))
+    return (ayuda(muestras([DOM, SEG, APO, ACE], 8, 6, 17)) + guia('M133 0V300M266 0V300M0 100H400M0 200H400'))
 def d3():
-    return R(2, 2, 396, 296, DOM, 'none', 0) + ''.join(R(2, 236 + i * 21, 396, 22, c, 'none', 0) for i, c in enumerate([SEG, '#3d877f', '#2b746e']))
+    boceto = f'<path d="{BALLENA}" fill="none" stroke="{APO}" stroke-width="1.6"/><rect x="86" y="18" width="228" height="44" rx="6" fill="none" stroke="{APO}" stroke-width="1.6"/>'
+    return R(2, 2, 396, 296, DOM, 'none', 0) + ''.join(R(2, 236 + i * 21, 396, 22, c, 'none', 0) for i, c in enumerate([SEG, '#3d877f', '#2b746e'])) + ayuda(boceto)
 def d4():
     return (P(BALLENA, APO) + clip('bz', BALLENA, P('M60 188Q180 176 300 196L300 240H60Z', SEG, 'none', 0) + ''.join(P(f'M{x} 190Q{x+16} 214 {x+40} 226', 'none', DOM, 1.5) for x in range(100, 240, 18))) +
             P(BALLENA, 'none', w=2.4) + C(116, 170, 5, INK) + P('M84 188q22 8 44 4'))
 def d5():
-    chorro = ''.join(C(x, y, r, ACE, 'none', 0) for x, y, r in ((150, 96, 5), (138, 84, 6), (164, 82, 6), (126, 94, 4), (176, 96, 4)))
-    return (chorro + ondas(8, 246, 392, 290, 20, APO, 2, 40) + puntos(8, 70, 392, 230, 90, lambda x, y: 0 if 60 < x < 385 and 100 < y < 232 else 1, APO, 1.2, 8) +
+    chorro = P('M150 128Q150 100 150 96M150 100Q138 76 116 84M150 100Q162 76 184 84M150 98Q148 78 150 72', 'none', APO, 4) + ''.join(E(x, y, 4, 7, ACE, 'none', 0, g) for x, y, g in ((110, 90, 40), (190, 90, -40), (150, 68, 0)))
+    return (chorro + ondas(8, 246, 392, 290, 20, APO, 2, 40) + puntos(8, 70, 392, 230, 60, lambda x, y: 0 if 60 < x < 385 and 62 < y < 232 else 1, APO, 1.2, 8) +
             R(86, 18, 228, 44, PAPEL, 'none', 0, 6) + T(200, 49, 'BITÁCORA', 28, DOM) + C(106, 40, 6, ACE, 'none', 0) + C(294, 40, 6, ACE, 'none', 0))
-
 OBRAS['4'] = dict(
     titulo='La tapa de tu cuaderno', capas=[d1, d2, d3, d4, d5],
     que='El diseño de una tapa para tu cuaderno o carpeta, lista para usar.',
