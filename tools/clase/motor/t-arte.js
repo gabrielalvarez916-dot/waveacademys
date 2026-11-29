@@ -197,4 +197,84 @@
     B(1); tl.to([A1, B1], { scale: 1.08, duration: .4, yoyo: true, repeat: 1, transformOrigin: '50% 50%' }, '>'); turnar(tl, R, 1);
     B(2); tl.to(A1.parentNode, { attr: { transform: 'translate(820 630)' }, duration: 1, ease: 'power2.inOut' }, '>'); tl.to(B1.parentNode, { attr: { transform: 'translate(1100 630)' }, duration: 1, ease: 'power2.inOut' }, '<'); turnar(tl, R, 2); ahora(tl, function () { if (window.SFX) SFX.play('ding'); });
   } };
+  // =================== ARTE I (mirada, elementos visuales y dibujo de observación) ===================
+  // Ayuda: cada paso es una capa dibujada; «reemplaza» saca la capa anterior (si no, se van sumando). Cada paso lleva su rótulo.
+  function porCapas(g, tl, B, titulo, rot, capas, reemplaza) {
+    var ti = w.titulo(g, titulo), R = rotulos(g, rot, 915);
+    var P = capas.map(function (f) { var p = w.pieza(g, 0, 0), dentro = w.el('g', { transform: 'translate(0,-30)' }, p); f(dentro); return p; });
+    P.forEach(function (p, i) { B(i); if (!i) w.IN(tl, ti, 0); else if (reemplaza) w.OUT(tl, P[i - 1], 0); w.IN(tl, p, i ? '>' : '<.2', { scale: 1, y: 0 }); turnar(tl, R, i); });
+  }
+  function rc(p, x, y, an, al, fill, extra) { return w.el('rect', Object.assign({ x: x, y: y, width: an, height: al, rx: 8, fill: fill }, extra || {}), p); }
+  function ov(p, x, y, r, fill, extra) { return w.el('circle', Object.assign({ cx: x, cy: y, r: r, fill: fill }, extra || {}), p); }
+  function tr(p, d, color, ancho, fill) { return w.el('path', { d: d, fill: fill || 'none', stroke: color || 'none', 'stroke-width': ancho || 0, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }, p); }
+  var HOJA = '#F7F3EA', TINTA = '#263238';
+  function hojaC(p, x, an) { rc(p, x || 360, 360, an || 1200, 530, HOJA, { rx: 22 }); }
+
+  // mirada: {titulo} — 3 pasos: el mismo cuadro visto de pasada, con lupa en los detalles y con una opinión fundamentada
+  function mural(p) { rc(p, 360, 360, 1200, 530, '#B8860B'); rc(p, 392, 388, 1136, 474, '#5D4037'); rc(p, 420, 400, 1080, 450, '#FFE0B2'); ov(p, 1300, 500, 70, '#FF8A65'); tr(p, 'M420 760 Q640 610 860 740 T1500 700 L1500 850 L420 850 Z', null, 0, '#4DB6AC'); tr(p, 'M640 760 L640 560 M640 640 L570 580 M640 610 L705 545', '#5D4037', 22); [[570, 560], [650, 520], [720, 550]].forEach(function (q) { ov(p, q[0], q[1], 55, '#7CB342'); }); tr(p, 'M1000 560 q35 -35 70 0 q35 -35 70 0', TINTA, 8); }
+  T.mirada = { n: function () { return 3; }, armar: function (g, tl, B, d) { porCapas(g, tl, B, d.titulo || 'EL MISMO CUADRO, TRES MIRADAS', ['VER: de pasada', 'OBSERVAR: buscar detalles', 'APRECIAR: explicar por qué'], [
+    function (p) { mural(p); },
+    function (p) { [[645, 545, 105], [1070, 548, 90], [1300, 500, 95]].forEach(function (q) { ov(p, q[0], q[1], q[2], 'none', { stroke: '#C2185B', 'stroke-width': 10, 'stroke-dasharray': '22 14' }); }); w.emoji(p, 1420, 760, '🔍', 120); },
+    function (p) { rc(p, 560, 770, 800, 100, '#ffffff', { rx: 20, stroke: TINTA, 'stroke-width': 5 }); w.txt(p, 960, 822, '«Da calma por sus curvas suaves»', 40, TINTA, { 'font-weight': 800 }); }]); } };
+
+  // elementos: {titulo} — 4 pasos: un punto, muchos puntos, el punto que se mueve (línea) y la línea cerrada (plano)
+  T.elementos = { n: function () { return 4; }, armar: function (g, tl, B, d) { porCapas(g, tl, B, d.titulo || 'DEL PUNTO AL PLANO', ['UN PUNTO', 'MUCHOS PUNTOS', 'UNA LÍNEA', 'UN PLANO'], [
+    function (p) { hojaC(p); ov(p, 960, 625, 26, TINTA); },
+    function (p) { hojaC(p); for (var i = 0; i < 420; i++) { var x = 380 + (i * 137) % 1160, y = 380 + (i * 89) % 490, dd = Math.hypot(x - 960, y - 625); if (dd < 190 || i % 6 === 0) ov(p, x, y, dd < 190 ? 11 : 5, TINTA); } },
+    function (p) { hojaC(p); for (var i = 0; i < 7; i++) ov(p, 470 + i * 70, 720 - Math.sin(i / 2) * 130, 6 + i * 1.5, '#78909C'); tr(p, 'M470 720 C660 480 860 520 1000 640 S1320 760 1450 500', TINTA, 14); ov(p, 1450, 500, 28, '#C2552E'); },
+    function (p) { hojaC(p); tr(p, 'M600 480 L1260 430 L1360 790 L660 820 Z', TINTA, 10, '#FFB74D'); }], true); } };
+
+  // lineas_sienten: {titulo} — 5 pasos: horizontal, vertical, diagonal, curva y quebrada, cada una dentro de una escena
+  T.lineas_sienten = { n: function () { return 5; }, armar: function (g, tl, B, d) { porCapas(g, tl, B, d.titulo || 'CADA LÍNEA PROVOCA ALGO', ['HORIZONTAL · calma', 'VERTICAL · firmeza', 'DIAGONAL · movimiento', 'CURVA · fluidez', 'QUEBRADA · inquietud'], [
+    function (p) { hojaC(p); [560, 650, 740].forEach(function (y) { tr(p, 'M470 ' + y + ' L1450 ' + y, '#1E88E5', 16); }); w.emoji(p, 960, 490, '🛌', 100); },
+    function (p) { hojaC(p); [760, 900, 1040, 1180].forEach(function (x) { tr(p, 'M' + x + ' 840 L' + x + ' 420', '#00695C', 18); }); },
+    function (p) { hojaC(p); [0, 1, 2, 3].forEach(function (k) { tr(p, 'M' + (520 + k * 190) + ' 840 L' + (840 + k * 190) + ' 420', '#C2552E', 18); }); w.emoji(p, 1330, 760, '🛝', 110); },
+    function (p) { hojaC(p); [560, 680, 790].forEach(function (y) { tr(p, 'M440 ' + y + ' q130 -120 260 0 t260 0 t260 0 t260 0', '#7E57C2', 16); }); },
+    function (p) { hojaC(p); [560, 700].forEach(function (y) { tr(p, 'M440 ' + (y + 80) + ' L560 ' + (y - 90) + ' L660 ' + (y + 40) + ' L790 ' + (y - 120) + ' L900 ' + (y + 70) + ' L1050 ' + (y - 80) + ' L1160 ' + (y + 40) + ' L1300 ' + (y - 100) + ' L1480 ' + (y + 70), '#D81B60', 16); }); }], true); } };
+
+  // figura_fondo: {titulo} — 3 pasos: un pez casi igual al agua, con contraste, y la figura y el espacio que la rodea
+  function pezC(p, col, borde) { tr(p, 'M700 625 C800 480 1060 480 1170 600 L1300 510 L1300 740 L1170 650 C1060 770 800 770 700 625 Z', borde, borde ? 8 : 0, col); ov(p, 810, 590, 20, borde || '#7FB8D8'); }
+  T.figura_fondo = { n: function () { return 3; }, armar: function (g, tl, B, d) { porCapas(g, tl, B, d.titulo || 'FIGURA Y FONDO', ['SE CONFUNDEN', 'CON CONTRASTE SE DESTACA', 'FIGURA Y ESPACIO QUE LA RODEA'], [
+    function (p) { rc(p, 360, 360, 1200, 530, '#81D4FA'); pezC(p, '#8ED8FA'); },
+    function (p) { rc(p, 360, 360, 1200, 530, '#0D47A1'); pezC(p, '#FFCA28'); },
+    function (p) { rc(p, 360, 360, 1200, 530, '#0D47A1'); pezC(p, '#FFCA28'); w.txt(p, 1000, 625, 'FIGURA (positivo)', 38, TINTA, { 'font-weight': 900 }); w.txt(p, 960, 420, 'FONDO (negativo)', 38, '#ffffff', { 'font-weight': 900 }); rc(p, 390, 390, 1140, 470, 'none', { stroke: '#ffffff', 'stroke-width': 6, 'stroke-dasharray': '20 16' }); }], true); } };
+
+  // obra_lectura: {titulo} — 4 pasos sobre una obra propia: describir, analizar (tercios), interpretar y valorar
+  function puente(p) { rc(p, 360, 360, 760, 530, '#B3E5FC'); rc(p, 360, 640, 760, 250, '#2E7D32'); tr(p, 'M360 760 C560 700 880 840 1120 740 L1120 890 L360 890 Z', null, 0, '#1E88E5'); tr(p, 'M470 760 Q740 540 1010 760', '#C62828', 34); [560, 650, 740, 830, 920].forEach(function (x, i) { tr(p, 'M' + x + ' ' + [690, 658, 648, 658, 690][i] + ' l0 60', '#C62828', 12); }); ov(p, 520, 470, 48, '#FFF59D'); }
+  function ficha(p, cab, lineas) { rc(p, 1160, 430, 560, 390, '#ffffff', { rx: 24 }); w.txt(p, 1440, 490, cab, 46, '#C2552E', { 'font-weight': 900 }); lineas.forEach(function (l, i) { w.txt(p, 1440, 580 + i * 72, l, 36, TINTA); }); }
+  T.obra_lectura = { n: function () { return 4; }, armar: function (g, tl, B, d) { var ti = w.titulo(g, d.titulo || 'LEEMOS UNA PINTURA'), base = w.pieza(g, 0, 0); puente(base);
+    var F = [['DESCRIBIR', ['un puente rojo', 'un río azul', 'un sol claro']], ['ANALIZAR', ['curvas suaves', 'rojo sobre verde', 'puente al centro']], ['INTERPRETAR', ['un paso tranquilo', 'de una orilla', 'a la otra']], ['VALORAR', ['funciona: el rojo', 'guía la mirada', 'hacia el puente']]];
+    var P = F.map(function (f) { var p = w.pieza(g, 0, 0); ficha(p, f[0], f[1]); return p; });
+    P.forEach(function (p, i) { B(i); if (!i) { w.IN(tl, ti, 0); w.IN(tl, base, '<.1', { scale: 1, y: 0 }); } else w.OUT(tl, P[i - 1], 0); w.IN(tl, p, '<.3', { x: 60, y: 0, scale: 1 }); }); } };
+
+  // encaje: {titulo} — 4 pasos: un mate dibujado de lo general a lo particular
+  function guias(p, op) { var e = { stroke: '#78909C', 'stroke-width': 5, 'stroke-dasharray': '16 12', opacity: op }; rc(p, 760, 400, 420, 470, 'none', e); }
+  var CUERPO = 'M810 590 C770 700 800 860 940 862 C1080 860 1110 700 1070 590 Z', BOMB = 'M960 590 L1120 430 L1165 430';
+  T.encaje = { n: function () { return 4; }, armar: function (g, tl, B, d) { porCapas(g, tl, B, d.titulo || 'UN MATE EN CUATRO PASOS', ['ENCAJAR', 'ESTRUCTURA', 'CONTORNO', 'DETALLE'], [
+    function (p) { hojaC(p); guias(p, 1); },
+    function (p) { hojaC(p); guias(p, .35); ov(p, 940, 725, 135, 'none', { stroke: '#546E7A', 'stroke-width': 6 }); w.el('ellipse', { cx: 940, cy: 590, rx: 130, ry: 34, fill: 'none', stroke: '#546E7A', 'stroke-width': 6 }, p); tr(p, BOMB, '#546E7A', 6); },
+    function (p) { hojaC(p); tr(p, CUERPO, TINTA, 12); w.el('ellipse', { cx: 940, cy: 590, rx: 130, ry: 34, fill: 'none', stroke: TINTA, 'stroke-width': 10 }, p); tr(p, BOMB, TINTA, 16); },
+    function (p) { hojaC(p); tr(p, CUERPO, TINTA, 12, '#A1673F'); w.el('ellipse', { cx: 940, cy: 590, rx: 130, ry: 34, fill: '#6D8B3C', stroke: TINTA, 'stroke-width': 10 }, p); tr(p, BOMB, '#90A4AE', 18); tr(p, 'M822 660 Q940 700 1058 660', '#FFE0B2', 8); tr(p, 'M850 700 q-12 70 30 118', '#D7A77E', 18); }], true); } };
+
+  // lapiz_mide: {titulo} — 3 pasos: elegir una unidad en un farol y ver cuántas veces entra
+  T.lapiz_mide = { n: function () { return 3; }, armar: function (g, tl, B, d) { porCapas(g, tl, B, d.titulo || 'MEDIR CON EL LÁPIZ', ['ELEGÍS UNA UNIDAD', 'CONTÁS CUÁNTAS VECES ENTRA', 'PASÁS LA PROPORCIÓN A LA HOJA'], [
+    function (p) { tr(p, 'M650 860 L650 400', '#CFD8DC', 22); tr(p, 'M590 400 L710 400 L690 515 L610 515 Z', TINTA, 6, '#FFD54F'); tr(p, 'M780 400 L780 515 M755 400 L805 400 M755 515 L805 515', C.coral, 10); tr(p, 'M815 520 L815 390', '#F9A825', 24); w.txt(p, 900, 458, '1 unidad', 40, C.txt, { 'font-weight': 900 }); },
+    function (p) { [1, 2, 3].forEach(function (k) { var y = 400 + k * 115; tr(p, 'M780 ' + y + ' L780 ' + (y + 115) + ' M755 ' + (y + 115) + ' L805 ' + (y + 115), C.coral, 10); w.txt(p, 850, y + 58, String(k + 1), 40, C.sol, { 'font-weight': 900 }); }); },
+    function (p) { rc(p, 1120, 390, 380, 490, HOJA); tr(p, 'M1310 840 L1310 440', TINTA, 10); tr(p, 'M1270 440 L1350 440 L1338 540 L1282 540 Z', TINTA, 6, '#FFD54F'); [0, 1, 2, 3, 4].forEach(function (k) { tr(p, 'M1410 ' + (440 + k * 100) + ' L1450 ' + (440 + k * 100), C.coral, 8); }); w.txt(p, 1310, 865, 'la misma cuenta: 4', 30, TINTA, { 'font-weight': 800 }); }]); } };
+
+  // rostro_guias: {titulo} — 3 pasos: óvalo y ejes, ojos a la mitad, nariz y boca
+  T.rostro_guias = { n: function () { return 3; }, armar: function (g, tl, B, d) { var gu = { stroke: C.coral, 'stroke-width': 5, 'stroke-dasharray': '18 12' };
+    porCapas(g, tl, B, d.titulo || 'GUÍAS PARA UN ROSTRO', ['ÓVALO Y EJES', 'OJOS EN LA MITAD', 'NARIZ Y BOCA, MÁS ABAJO'], [
+    function (p) { w.el('ellipse', { cx: 960, cy: 630, rx: 190, ry: 255, fill: '#D7A77E', stroke: TINTA, 'stroke-width': 8 }, p); w.el('line', Object.assign({ x1: 960, y1: 360, x2: 960, y2: 900 }, gu), p); w.el('line', Object.assign({ x1: 700, y1: 630, x2: 1220, y2: 630 }, gu), p); },
+    function (p) { [885, 1035].forEach(function (x) { w.el('ellipse', { cx: x, cy: 630, rx: 38, ry: 20, fill: '#ffffff', stroke: TINTA, 'stroke-width': 5 }, p); ov(p, x, 630, 13, '#4E342E'); }); w.txt(p, 1380, 630, 'mitad de la cabeza', 36, C.txt, { 'font-weight': 900 }); w.txt(p, 560, 630, 'entre ellos, otro ojo', 34, C.sol, { 'font-weight': 900 }); },
+    function (p) { tr(p, 'M960 640 L938 748 L976 748', TINTA, 7); tr(p, 'M902 804 Q960 836 1018 804', TINTA, 9); w.el('line', Object.assign({ x1: 760, y1: 757, x2: 1160, y2: 757 }, gu), p); w.txt(p, 1320, 757, 'punta de la nariz', 34, C.txt, { 'font-weight': 900 }); }]); } };
+
+  // bocetos_tiempo: {titulo} — 3 pasos: un cactus como gesto, como contorno ciego y con valores
+  function maceta(p, x, fill) { tr(p, 'M' + (x - 80) + ' 750 L' + (x + 80) + ' 750 L' + (x + 55) + ' 850 L' + (x - 55) + ' 850 Z', TINTA, 6, fill); }
+  T.bocetos_tiempo = { n: function () { return 3; }, armar: function (g, tl, B, d) { var ti = w.titulo(g, d.titulo || 'UN CACTUS, TRES BOCETOS');
+    var F = [['GESTO · 30 segundos', function (p, x) { tr(p, 'M' + x + ' 755 Q' + (x - 12) + ' 600 ' + (x + 6) + ' 470 M' + x + ' 650 Q' + (x - 90) + ' 650 ' + (x - 82) + ' 560 M' + x + ' 610 Q' + (x + 92) + ' 612 ' + (x + 84) + ' 520 M' + (x - 70) + ' 758 L' + (x + 72) + ' 752 M' + (x - 60) + ' 760 L' + (x - 40) + ' 845 L' + (x + 52) + ' 840', TINTA, 6); }],
+      ['CONTORNO CIEGO · 1 minuto', function (p, x) { tr(p, 'M' + (x - 30) + ' 762 C' + (x - 62) + ' 700 ' + (x - 20) + ' 668 ' + (x - 44) + ' 648 C' + (x - 130) + ' 662 ' + (x - 100) + ' 540 ' + (x - 66) + ' 566 C' + (x - 80) + ' 640 ' + (x - 20) + ' 590 ' + (x - 28) + ' 556 C' + (x - 60) + ' 440 ' + (x + 70) + ' 430 ' + (x + 40) + ' 560 C' + (x + 52) + ' 610 ' + (x + 108) + ' 560 ' + (x + 96) + ' 500 C' + (x + 150) + ' 520 ' + (x + 120) + ' 650 ' + (x + 52) + ' 628 C' + (x + 20) + ' 690 ' + (x + 74) + ' 735 ' + (x + 20) + ' 770 L' + (x + 96) + ' 742 C' + (x + 40) + ' 800 ' + (x + 90) + ' 862 ' + (x - 10) + ' 836 C' + (x - 90) + ' 866 ' + (x - 40) + ' 790 ' + (x - 100) + ' 770 Z', TINTA, 6); }],
+      ['CON VALORES · 5 minutos', function (p, x) { tr(p, 'M' + x + ' 750 L' + x + ' 500', '#43A047', 74); tr(p, 'M' + x + ' 655 L' + (x - 78) + ' 650 L' + (x - 78) + ' 570', '#43A047', 40); tr(p, 'M' + x + ' 612 L' + (x + 80) + ' 608 L' + (x + 80) + ' 530', '#43A047', 40); tr(p, 'M' + (x + 20) + ' 740 L' + (x + 20) + ' 505', '#1B5E20', 22); tr(p, 'M' + (x - 22) + ' 735 L' + (x - 22) + ' 515', '#A5D6A7', 8); maceta(p, x, '#BF6B45'); tr(p, 'M' + (x + 22) + ' 760 L' + (x + 62) + ' 760 L' + (x + 42) + ' 840 L' + (x + 18) + ' 840 Z', null, 0, '#8D4A30'); w.el('ellipse', { cx: x + 40, cy: 862, rx: 110, ry: 16, fill: 'rgba(0,0,0,.3)' }, p); }]];
+    var P = F.map(function (f, i) { var p = w.pieza(g, 0, 0), x = 520 + i * 440; rc(p, x - 190, 380, 380, 520, HOJA, { rx: 20 }); f[1](w.el('g', { transform: 'translate(0,-32)' }, p), x); return p; }), R = rotulos(g, F.map(function (f) { return f[0]; }), 915);
+    P.forEach(function (p, i) { B(i); if (!i) w.IN(tl, ti, 0); w.IN(tl, p, i ? 0 : '<.2', { y: 60, scale: 1 }); turnar(tl, R, i); }); } };
 })();

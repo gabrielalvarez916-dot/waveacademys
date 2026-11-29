@@ -6,112 +6,86 @@
  "sub": "Arte y Comunicación I · Misión 1 · Nivel 2",
  "escenas": [
   {
-   "t": "noticia",
-   "cinta": "ARTE",
-   "titular": "Un punto, una línea, un plano",
-   "bajada": "Con tres elementos se arma una imagen",
-   "emoji": "✏️",
-   "titulo": "PUNTO, LÍNEA",
-   "sub": "y plano",
+   "t": "historia",
    "voz": [
-    "Noticia: con tres elementos se arma una imagen.",
-    "Un punto, una línea y un plano.",
-    "Hoy: *punto, línea y plano*."
-   ]
+    "Bruno dibujó una montaña rusa, pero el carrito parecía estar quieto.",
+    "No le faltaba color: le faltaba elegir bien sus líneas.",
+    "Hoy conocés el *punto*, la *línea* y el *plano*."
+   ],
+   "personaje": {
+    "nombre": "Bruno",
+    "emoji": "🧑‍🎨"
+   },
+   "lugar": "🎢",
+   "lineas": [
+    "Dibujó una montaña rusa",
+    "Pero parecía quieta"
+   ],
+   "titulo": "PUNTO, LÍNEA Y PLANO",
+   "sub": "el alfabeto de las imágenes"
+  },
+  {
+   "t": "elementos",
+   "voz": [
+    "Un solo *punto* en la hoja ya atrapa toda tu mirada.",
+    "Muchos puntos juntos arman zonas oscuras y hasta una forma redonda.",
+    "Si el punto se mueve, su recorrido deja marcada una *línea*.",
+    "Y cuando la línea se cierra, aparece una superficie: el *plano*."
+   ],
+   "titulo": "DEL PUNTO AL PLANO"
   },
   {
    "t": "definicion",
-   "palabra": "Punto",
-   "texto": "Marca mínima que atrae la mirada",
-   "emoji": "⚫",
    "voz": [
-    "El *punto* es la marca mínima.",
-    "Atrae la mirada."
-   ]
+    "La *línea* es el recorrido de un punto que se mueve.",
+    "Puede unir, separar o llevar tu mirada hacia un lugar."
+   ],
+   "palabra": "Línea",
+   "texto": "El recorrido de un punto en movimiento",
+   "emoji": "〰️"
+  },
+  {
+   "t": "lineas_sienten",
+   "voz": [
+    "La *horizontal*, como alguien acostado, suele transmitir calma y descanso.",
+    "La *vertical*, como las columnas de un edificio, suele transmitir firmeza y altura.",
+    "La *diagonal*, como un tobogán, suele dar sensación de movimiento.",
+    "La *curva*, como unas lomas suaves, suele sentirse fluida y amable.",
+    "Y la *quebrada*, como una sierra con picos, suele dar inquietud."
+   ],
+   "titulo": "CADA LÍNEA PROVOCA ALGO"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "El *plano* es una superficie con dos dimensiones: ancho y alto.",
+    "Puede tener un color, una textura o una zona de luz."
+   ],
+   "palabra": "Plano",
+   "texto": "Superficie con ancho y alto",
+   "emoji": "🟧"
   },
   {
    "t": "flujo",
-   "titulo": "DEL PUNTO AL PLANO",
+   "voz": [
+    "¿Cómo logra profundidad una hoja que es completamente plana?",
+    "Dibujás un plano grande y después otro que lo tapa un poco.",
+    "El que tapa parece estar *adelante*: así nace la profundidad."
+   ],
+   "titulo": "SUPERPONER PLANOS",
    "items": [
     {
-     "txt": "Punto",
-     "emoji": "⚫"
+     "txt": "Un plano",
+     "emoji": "🟦"
     },
     {
-     "txt": "Línea",
-     "emoji": "📏"
+     "txt": "Otro lo tapa",
+     "emoji": "🟩"
     },
     {
-     "txt": "Plano",
-     "emoji": "🟪"
+     "txt": "Profundidad",
+     "emoji": "🏞️"
     }
-   ],
-   "voz": [
-    "Mirá cómo crece.",
-    "Un *punto* que se mueve deja una *línea*.",
-    "Y la línea, al cerrarse, forma un *plano*."
-   ]
-  },
-  {
-   "t": "tabla",
-   "titulo": "TIPOS DE LÍNEA",
-   "columnas": [
-    "Línea",
-    "Transmite"
-   ],
-   "filas": [
-    [
-     "Horizontal",
-     "Calma"
-    ],
-    [
-     "Vertical",
-     "Firmeza"
-    ],
-    [
-     "Diagonal",
-     "Movimiento"
-    ],
-    [
-     "Curva",
-     "Suavidad"
-    ]
-   ],
-   "voz": [
-    "Tipos de línea.",
-    "La *horizontal*: calma.",
-    "La *vertical*: firmeza.",
-    "La *diagonal*: movimiento.",
-    "Y la *curva*: suavidad."
-   ]
-  },
-  {
-   "t": "matriz",
-   "titulo": "TRES ELEMENTOS",
-   "celdas": [
-    {
-     "cab": "PUNTO",
-     "txt": "Marca mínima"
-    },
-    {
-     "cab": "LÍNEA",
-     "txt": "Recorrido de un punto"
-    },
-    {
-     "cab": "PLANO",
-     "txt": "Superficie de dos dimensiones"
-    },
-    {
-     "cab": "JUNTOS",
-     "txt": "Forman imágenes"
-    }
-   ],
-   "voz": [
-    "Los tres elementos.",
-    "El *punto*: marca mínima.",
-    "La *línea*: recorrido de un punto.",
-    "El *plano*: superficie de dos dimensiones.",
-    "Y *juntos* forman imágenes."
    ]
   },
   {
@@ -138,67 +112,106 @@
     }
    ],
    "voz": [
-    "Mirá los tres elementos juntos.",
-    "Los *puntos*: marcas mínimas.",
-    "Las *líneas*: recorridos que guían.",
-    "Y los *planos*: superficies que se superponen."
+    "Mirá los tres elementos juntos en un mismo dibujo.",
+    "Los *puntos* son marcas pequeñas que concentran la atención.",
+    "Las *líneas* son recorridos que van guiando tu mirada.",
+    "Y los *planos* son superficies que se pueden superponer."
    ]
   },
   {
    "t": "pasos",
-   "titulo": "ANALIZAR",
+   "voz": [
+    "Resolvamos un caso: un paisaje tiene un faro, el mar, una gaviota y cielo.",
+    "El faro es una línea *vertical*, por eso se ve firme y alto.",
+    "El borde del mar es una línea *horizontal*, que suele dar calma.",
+    "La gaviota, muy pequeña a lo lejos, funciona como un *punto* de atención.",
+    "Y el cielo liso es un gran *plano* que organiza el espacio."
+   ],
+   "titulo": "ANALIZAR UN PAISAJE CON FARO",
    "items": [
     {
-     "txt": "La diagonal es una línea: marca dirección y movimiento.",
+     "txt": "El faro es una vertical: se ve firme.",
      "emoji": "1️⃣"
     },
     {
-     "txt": "La casita pequeña funciona como un punto de atención.",
+     "txt": "El borde del mar es horizontal: da calma.",
      "emoji": "2️⃣"
     },
     {
-     "txt": "El campo que la rodea es un plano que organiza el espacio.",
+     "txt": "Una gaviota lejana funciona como punto.",
      "emoji": "3️⃣"
+    },
+    {
+     "txt": "El cielo liso es un gran plano.",
+     "emoji": "4️⃣"
     }
-   ],
-   "voz": [
-    "Resolvamos un caso: Una imagen tiene un camino diagonal que baja hacia una casita pequeña, rodeada de campo. ¿Qué elementos hay y qué transmiten?",
-    "La diagonal es una línea: marca dirección y movimiento.",
-    "La casita pequeña funciona como un punto de atención.",
-    "El campo que la rodea es un plano que organiza el espacio."
    ]
   },
   {
-   "t": "consejo",
-   "texto": "Dibujá cada elemento por separado antes de combinarlos: así se entiende qué aporta cada uno.",
-   "emoji": "💡",
+   "t": "unir",
    "voz": [
-    "Un consejo: Dibujá cada elemento por separado antes de combinarlos: así se entiende qué aporta cada uno."
+    "Ahora unamos cada recurso con lo que suele lograr.",
+    "La línea diagonal se une con la sensación de *movimiento*.",
+    "El punto aislado se une con *atraer la mirada*.",
+    "Y los planos superpuestos se unen con *crear profundidad*."
+   ],
+   "titulo": "RECURSO Y EFECTO",
+   "pares": [
+    [
+     "Diagonal",
+     "Movimiento"
+    ],
+    [
+     "Punto aislado",
+     "Atrae la mirada"
+    ],
+    [
+     "Planos superpuestos",
+     "Profundidad"
+    ]
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos errores para evitar con estos elementos.",
+    "Pensar que una línea transmite *siempre* lo mismo: son solo tendencias.",
+    "Y creer que un plano tiene tres medidas, cuando tiene ancho y alto."
+   ],
+   "items": [
+    {
+     "mal": "Cada línea transmite siempre lo mismo",
+     "bien": "Son tendencias, no reglas fijas"
+    },
+    {
+     "mal": "Un plano tiene tres dimensiones",
+     "bien": "Tiene ancho y alto"
+    }
    ]
   },
   {
    "t": "pregunta",
-   "pregunta": "¿Qué transmite la línea diagonal?",
-   "opciones": [
-    "Movimiento",
-    "Calma",
-    "Firmeza"
-   ],
-   "correcta": 0,
    "voz": [
-    "Te toca: la línea diagonal.",
-    "¿Movimiento, calma o firmeza?",
-    "*Movimiento*."
-   ]
+    "Te toca: querés que una laguna al amanecer transmita mucha calma.",
+    "¿Predominan las horizontales, las quebradas o las diagonales cruzadas?",
+    "Convienen las *horizontales*, porque suelen sentirse quietas y tranquilas."
+   ],
+   "pregunta": "Querés que una laguna al amanecer transmita calma. ¿Qué líneas predominan?",
+   "opciones": [
+    "Horizontales",
+    "Quebradas",
+    "Diagonales cruzadas"
+   ],
+   "correcta": 0
   },
   {
    "t": "resumen",
    "voz": [
-    "Repasemos.",
-    "El *punto* atrae la mirada.",
-    "La *línea* guía y marca dirección.",
-    "El *plano* organiza el espacio.",
-    "Y los tres *se combinan*.",
+    "Repasemos los tres elementos básicos.",
+    "El *punto* es la marca más simple y llama la atención.",
+    "La *línea* es un recorrido que guía y expresa sensaciones.",
+    "El *plano* es una superficie que organiza el espacio.",
+    "Y combinando los tres se pueden armar imágenes completas.",
     "¡Clase terminada! Ahora, *a practicar*."
    ],
    "items": [
@@ -208,15 +221,15 @@
     ],
     [
      "LÍNEA",
-     "guía"
+     "recorre y guía"
     ],
     [
      "PLANO",
-     "organiza"
+     "ancho y alto"
     ],
     [
      "JUNTOS",
-     "forman imágenes"
+     "arman imágenes"
     ]
    ],
    "fin": {

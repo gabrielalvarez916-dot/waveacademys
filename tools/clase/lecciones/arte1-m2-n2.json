@@ -7,20 +7,26 @@
  "escenas": [
   {
    "t": "noticia",
+   "voz": [
+    "Noticia: un círculo plano puede convertirse en una esfera.",
+    "Solo hacen falta zonas claras y oscuras bien ubicadas.",
+    "Hoy: *luz y sombra para dar volumen*."
+   ],
    "cinta": "DIBUJO",
-   "titular": "Un círculo plano",
-   "bajada": "Se vuelve una esfera",
+   "titular": "Un círculo gana cuerpo",
+   "bajada": "Con luz y sombra",
    "emoji": "⚪",
    "titulo": "LUZ Y SOMBRA",
-   "sub": "claroscuro y volumen",
-   "voz": [
-    "Noticia: un círculo plano se vuelve una esfera.",
-    "Con luz y sombra.",
-    "Hoy: *luz y sombra, claroscuro y volumen*."
-   ]
+   "sub": "claroscuro y volumen"
   },
   {
    "t": "causas",
+   "voz": [
+    "Todo empieza al ubicar de dónde llega la *luz*.",
+    "De esa decisión depende cuáles son las zonas más claras.",
+    "También depende dónde queda la sombra sobre el objeto.",
+    "Y hacia qué lado cae la sombra sobre el piso."
+   ],
    "causa": {
     "txt": "Fuente de luz",
     "emoji": "💡"
@@ -31,19 +37,35 @@
      "emoji": "⚪"
     },
     {
-     "txt": "Sombras",
+     "txt": "Sombra en el objeto",
+     "emoji": "🌗"
+    },
+    {
+     "txt": "Sombra en el piso",
      "emoji": "⬛"
     }
-   ],
-   "voz": [
-    "Todo empieza en la *fuente de luz*.",
-    "De ella salen las *zonas claras*.",
-    "Y también las *sombras*."
    ]
   },
   {
+   "t": "luz",
+   "voz": [
+    "Con un solo gris parejo, la esfera parece un círculo plano.",
+    "Ahora ponemos una lámpara: desde ahí se ordena todo el sombreado.",
+    "Del lado de la luz aparece lo claro; del otro, la sombra propia.",
+    "En el piso cae la sombra proyectada, que cambia si se mueve la lámpara."
+   ],
+   "titulo": "DE CÍRCULO A ESFERA"
+  },
+  {
    "t": "matriz",
-   "titulo": "ZONAS",
+   "voz": [
+    "En un objeto iluminado podés buscar cuatro zonas distintas.",
+    "La *luz* es la zona más clara, la que mira a la lámpara.",
+    "La *sombra propia* oscurece la cara que queda de espaldas a la lámpara.",
+    "La *sombra proyectada* queda sobre otra superficie, como una mesa.",
+    "Y la *luz reflejada* es una claridad suave dentro de lo oscuro."
+   ],
+   "titulo": "CUATRO ZONAS",
    "celdas": [
     {
      "cab": "LUZ",
@@ -54,66 +76,13 @@
      "txt": "En el objeto"
     },
     {
-     "cab": "SOMBRA PROYECTADA",
-     "txt": "Sobre el piso"
+     "cab": "PROYECTADA",
+     "txt": "Sobre otra superficie"
     },
     {
-     "cab": "LUZ REFLEJADA",
-     "txt": "Brillo en la sombra"
+     "cab": "REFLEJADA",
+     "txt": "Claridad en la sombra"
     }
-   ],
-   "voz": [
-    "Las zonas de un objeto iluminado.",
-    "La *luz*: la más clara.",
-    "La *sombra propia*: en el objeto.",
-    "La *proyectada*: sobre el piso.",
-    "Y la *luz reflejada*."
-   ]
-  },
-  {
-   "t": "definicion",
-   "palabra": "Claroscuro",
-   "texto": "Contraste de claro y oscuro",
-   "emoji": "🌗",
-   "voz": [
-    "El *claroscuro* es el contraste entre claro y oscuro.",
-    "Da sensación de volumen."
-   ]
-  },
-  {
-   "t": "clasificar",
-   "cajas": [
-    {
-     "cab": "EN EL OBJETO",
-     "emoji": "⚪"
-    },
-    {
-     "cab": "SOBRE EL PISO",
-     "emoji": "⬛"
-    }
-   ],
-   "fichas": [
-    {
-     "txt": "Sombra propia",
-     "caja": 0
-    },
-    {
-     "txt": "Sombra proyectada",
-     "caja": 1
-    },
-    {
-     "txt": "Luz reflejada",
-     "caja": 0
-    },
-    {
-     "txt": "Mancha al lado",
-     "caja": 1
-    }
-   ],
-   "voz": [
-    "¿En el objeto o sobre el piso?",
-    "*Sombra propia* y *luz reflejada*: en el objeto.",
-    "*Sombra proyectada*: sobre el piso."
    ]
   },
   {
@@ -145,109 +114,167 @@
     }
    ],
    "voz": [
-    "Mirá una esfera iluminada.",
-    "La *luz* llega desde arriba.",
-    "La *sombra propia* está del lado opuesto.",
-    "La *sombra proyectada* cae sobre el piso.",
-    "Y la *luz reflejada* aclara el borde de la sombra."
+    "Buscá ahora esas zonas en este dibujo de una esfera.",
+    "La *luz* llega desde arriba y aclara esa parte.",
+    "La *sombra propia* queda del lado opuesto a la luz.",
+    "La *sombra proyectada* aparece apoyada sobre el piso.",
+    "Y la *luz reflejada* aclara un poco el borde en sombra."
+   ]
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Se llama *claroscuro* al juego entre partes iluminadas y partes oscuras.",
+    "Con pasajes suaves, un dibujo chato empieza a verse con cuerpo."
+   ],
+   "palabra": "Claroscuro",
+   "texto": "Juego de partes claras y oscuras que sugiere volumen",
+   "emoji": "🌗"
+  },
+  {
+   "t": "escala",
+   "voz": [
+    "El lápiz puede dar muchos tonos, que se llaman *valores*.",
+    "Una pasada muy suave deja un gris claro, casi transparente.",
+    "Con otra capa y algo más de presión aparece un gris medio.",
+    "Y sumando varias capas llegás a un valor bien oscuro."
+   ],
+   "titulo": "VALORES DEL LÁPIZ",
+   "items": [
+    {
+     "txt": "Papel",
+     "emoji": "⬜",
+     "valor": 1
+    },
+    {
+     "txt": "Gris claro",
+     "emoji": "🌫️",
+     "valor": 2
+    },
+    {
+     "txt": "Gris medio",
+     "emoji": "◽",
+     "valor": 3
+    },
+    {
+     "txt": "Oscuro",
+     "emoji": "⬛",
+     "valor": 4
+    }
    ]
   },
   {
    "t": "pasos",
-   "titulo": "SOMBREAR",
+   "voz": [
+    "Resolvamos un caso: hay que darle volumen al dibujo de una lata.",
+    "Primero decidís que la luz llega desde la *derecha* y no la cambiás.",
+    "Dejás muy clara la franja de la lata que mira hacia esa luz.",
+    "Después oscurecés en capas, de a poco, a medida que avanzás hacia la izquierda.",
+    "Y dibujás sobre la mesa la sombra proyectada, también hacia la izquierda."
+   ],
+   "titulo": "SOMBREAR UNA LATA",
    "items": [
     {
-     "txt": "Decidir que la luz viene de arriba a la izquierda.",
+     "txt": "Decidir que la luz llega desde la derecha.",
      "emoji": "1️⃣"
     },
     {
-     "txt": "La zona más clara va arriba a la izquierda.",
+     "txt": "Dejar clara la parte derecha.",
      "emoji": "2️⃣"
     },
     {
-     "txt": "La sombra propia va abajo a la derecha.",
+     "txt": "Oscurecer en capas hacia la izquierda.",
      "emoji": "3️⃣"
     },
     {
-     "txt": "La sombra proyectada cae del lado opuesto a la luz.",
+     "txt": "Apoyar la sombra en la mesa, hacia la izquierda.",
      "emoji": "4️⃣"
     }
-   ],
-   "voz": [
-    "Resolvamos un caso: Vas a sombrear una esfera. ¿Cómo se ubican la luz y las sombras?",
-    "Decidir que la luz viene de arriba a la izquierda.",
-    "La zona más clara va arriba a la izquierda.",
-    "La sombra propia va abajo a la derecha.",
-    "La sombra proyectada cae del lado opuesto a la luz."
    ]
   },
   {
-   "t": "consejo",
-   "texto": "Elegí una única fuente de luz y no la cambies durante el dibujo.",
-   "emoji": "💡",
+   "t": "prediccion",
    "voz": [
-    "Un consejo: Elegí una única fuente de luz y no la cambies durante el dibujo."
+    "Si la lámpara pasa de la izquierda a la derecha, ¿qué hace la sombra?",
+    "Elegí: ¿queda en el mismo lugar o cambia de lado?",
+    "*Cambia de lado*, porque siempre cae en dirección contraria a la luz."
+   ],
+   "pregunta": "Si la lámpara cambia de lado, la sombra…",
+   "a": {
+    "txt": "No se mueve",
+    "emoji": "📌"
+   },
+   "b": {
+    "txt": "Cambia de lado",
+    "emoji": "🔄"
+   },
+   "correcta": "b",
+   "resultado": "Va al lado contrario de la luz"
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores frecuentes cuando se sombrea un dibujo.",
+    "Poner una *luz distinta* en cada objeto confunde toda la escena.",
+    "*Oscurecer de golpe* no deja corregir: conviene sumar capas de a poco.",
+    "Y la sombra proyectada nunca va hacia la lámpara, sino al otro lado."
+   ],
+   "items": [
+    {
+     "mal": "Usar una luz distinta en cada objeto",
+     "bien": "Una sola fuente en la escena"
+    },
+    {
+     "mal": "Oscurecer todo de golpe",
+     "bien": "Sumar capas de a poco"
+    },
+    {
+     "mal": "Sombra hacia la lámpara",
+     "bien": "Hacia el lado contrario"
+    }
    ]
   },
   {
    "t": "pregunta",
-   "pregunta": "La sombra proyectada cae…",
+   "voz": [
+    "Te toca: la luz llega desde arriba y desde la derecha.",
+    "¿La sombra propia va abajo a la izquierda, arriba o en el centro?",
+    "Va *abajo a la izquierda*, del lado que no recibe la luz."
+   ],
+   "pregunta": "La luz llega desde arriba a la derecha. ¿Dónde va la sombra propia?",
    "opciones": [
-    "Opuesta a la luz",
-    "Hacia la luz",
-    "Siempre arriba"
+    "Abajo a la izquierda",
+    "Arriba a la derecha",
+    "En el centro de la luz"
    ],
-   "correcta": 0,
-   "voz": [
-    "Te toca: la sombra proyectada.",
-    "¿Opuesta a la luz, hacia la luz o arriba?",
-    "*Opuesta a la luz*."
-   ]
-  },
-  {
-   "t": "errores",
-   "items": [
-    {
-     "mal": "Cambiar la luz a mitad del dibujo",
-     "bien": "Mantener una sola luz"
-    },
-    {
-     "mal": "Sombra del lado de la luz",
-     "bien": "Del lado opuesto"
-    }
-   ],
-   "voz": [
-    "Errores típicos.",
-    "*Cambiar la luz* a mitad del dibujo.",
-    "Y poner la sombra *del lado de la luz*."
-   ]
+   "correcta": 0
   },
   {
    "t": "resumen",
    "voz": [
-    "Repasemos.",
-    "Primero se elige la *luz*.",
-    "Hay sombra *propia* y *proyectada*.",
-    "El *claroscuro* da volumen.",
-    "Y se oscurece *en capas*.",
+    "Repasemos cómo se logra el volumen.",
+    "Primero elegís *una* fuente de luz y la mantenés.",
+    "Distinguís la sombra *propia* de la sombra *proyectada*.",
+    "Armás distintos *valores* sumando capas de a poco.",
+    "Y el *claroscuro* hace que la forma parezca tener cuerpo.",
     "¡Clase terminada! Ahora, *a practicar*."
    ],
    "items": [
     [
      "LUZ",
-     "una sola fuente"
+     "elegir una fuente"
     ],
     [
      "SOMBRAS",
      "propia y proyectada"
     ],
     [
-     "CLAROSCURO",
-     "da volumen"
-    ],
-    [
      "VALORES",
      "en capas"
+    ],
+    [
+     "CLAROSCURO",
+     "da volumen"
     ]
    ],
    "fin": {

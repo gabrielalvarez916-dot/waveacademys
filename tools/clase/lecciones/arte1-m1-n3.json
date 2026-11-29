@@ -7,61 +7,47 @@
  "escenas": [
   {
    "t": "reto",
-   "texto": "¿Cómo se llama la zona que rodea a la figura?",
+   "voz": [
+    "Desafío: ¿cómo se llama el espacio vacío que rodea a una figura?",
+    "Se llama espacio *negativo*, y vas a aprender a mirarlo.",
+    "Hoy: *forma, figura y fondo*."
+   ],
+   "texto": "¿Cómo se llama el espacio vacío que rodea a una figura?",
    "segundos": 6,
-   "respuesta": "Fondo",
+   "respuesta": "Espacio negativo",
    "emoji": "🖼️",
    "titulo": "FORMA, FIGURA",
-   "sub": "y fondo",
-   "voz": [
-    "Desafío: ¿cómo se llama la zona que rodea a la figura? Seis segundos.",
-    "Fondo.",
-    "Hoy: *forma, figura y fondo*."
-   ]
+   "sub": "y fondo"
   },
   {
    "t": "venn",
+   "voz": [
+    "No es lo mismo hablar de forma que hablar de figura.",
+    "La *forma* es el contorno, represente algo o no represente nada.",
+    "La *figura* es una forma en la que reconocés algo concreto.",
+    "Y las dos tienen un *borde* que las separa de lo que rodea."
+   ],
    "a": "FORMA",
    "b": "FIGURA",
    "itemsA": [
-    "Contorno de algo",
-    "No hace falta que represente algo"
+    "Es el contorno",
+    "Puede no representar nada"
    ],
    "itemsB": [
     "Se reconoce",
-    "Una casa o un árbol"
+    "Un pez, una silla"
    ],
    "ambos": [
-    "Tienen un borde"
-   ],
-   "voz": [
-    "Forma y figura.",
-    "La *forma* es el contorno de algo.",
-    "La *figura* es una forma reconocible.",
-    "Y las dos tienen un *borde*."
-   ]
-  },
-  {
-   "t": "comparar",
-   "a": {
-    "cab": "FIGURA",
-    "texto": "Lo que se destaca",
-    "emoji": "⬛"
-   },
-   "b": {
-    "cab": "FONDO",
-    "texto": "Lo que la rodea",
-    "emoji": "🟨"
-   },
-   "signo": "+",
-   "voz": [
-    "Siempre van juntos.",
-    "La *figura* es lo que se destaca.",
-    "El *fondo* es lo que la rodea."
+    "Tienen borde"
    ]
   },
   {
    "t": "clasificar",
+   "voz": [
+    "Según su contorno, muchas formas se pueden separar en dos grupos.",
+    "El *rectángulo* y el *triángulo* son geométricos, regulares y medibles.",
+    "Una *piedra* o un *charco* tienen formas orgánicas, irregulares como las naturales."
+   ],
    "cajas": [
     {
      "cab": "GEOMÉTRICA",
@@ -69,32 +55,46 @@
     },
     {
      "cab": "ORGÁNICA",
-     "emoji": "🍃"
+     "emoji": "🪨"
     }
    ],
    "fichas": [
     {
-     "txt": "Círculo",
+     "txt": "Rectángulo",
      "caja": 0
     },
     {
-     "txt": "Hoja",
+     "txt": "Piedra",
      "caja": 1
     },
     {
-     "txt": "Cuadrado",
+     "txt": "Triángulo",
      "caja": 0
     },
     {
-     "txt": "Nube",
+     "txt": "Charco",
      "caja": 1
     }
-   ],
-   "voz": [
-    "¿Geométrica u orgánica?",
-    "*Círculo* y *cuadrado*: geométricas.",
-    "*Hoja* y *nube*: orgánicas."
    ]
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "También hay formas *abstractas*, que se inventan sin copiar nada.",
+    "No representan un objeto real, pero igual comunican sensaciones."
+   ],
+   "palabra": "Abstracta",
+   "texto": "Forma inventada que no representa un objeto real",
+   "emoji": "🌀"
+  },
+  {
+   "t": "figura_fondo",
+   "voz": [
+    "Este pez celeste sobre agua celeste casi no se puede distinguir.",
+    "Con un fondo azul oscuro y un pez amarillo, aparece enseguida.",
+    "El lugar del pez es el espacio *positivo*; lo que rodea, el *negativo*."
+   ],
+   "titulo": "FIGURA Y FONDO"
   },
   {
    "t": "imagen",
@@ -115,96 +115,124 @@
     }
    ],
    "voz": [
-    "Mirá este famoso dibujo.",
-    "Si ves el *vaso*, la figura es el vaso.",
-    "Si ves los *rostros*, el vaso pasa a ser el fondo."
+    "Ahora mirá este famoso dibujo, que engaña a la vista.",
+    "Si ves el *vaso*, la figura es el vaso y el resto queda atrás.",
+    "Si ves los *rostros*, el vaso pasa a ser parte del fondo."
    ]
   },
   {
-   "t": "definicion",
-   "palabra": "Forma",
-   "texto": "Aspecto exterior de algo: su contorno, sin importar qué represente.",
-   "emoji": "📘",
+   "t": "comparar",
    "voz": [
-    "Veamos *Forma*.",
-    "Aspecto exterior de algo: su contorno, sin importar qué represente."
-   ]
-  },
-  {
-   "t": "definicion",
-   "palabra": "Figura",
-   "texto": "Forma que reconocemos como algo concreto, por ejemplo una casa o un árbol.",
-   "emoji": "📘",
-   "voz": [
-    "Veamos *Figura*.",
-    "Forma que reconocemos como algo concreto, por ejemplo una casa o un árbol."
-   ]
+    "Compará dónde se ve mejor un gato negro que duerme.",
+    "Un gato negro sobre una manta negra casi desaparece de la vista.",
+    "Sobre una manta clara, el *contraste* hace que se vea enseguida."
+   ],
+   "a": {
+    "cab": "MANTA NEGRA",
+    "texto": "El gato se pierde",
+    "emoji": "⬛"
+   },
+   "b": {
+    "cab": "MANTA CLARA",
+    "texto": "El gato se destaca",
+    "emoji": "⬜"
+   },
+   "signo": "vs"
   },
   {
    "t": "pasos",
-   "titulo": "SEPARAR",
+   "voz": [
+    "Resolvamos un caso: en un afiche, un pájaro tiene que verse desde lejos.",
+    "Primero decidís que el pájaro es la *figura* principal de la imagen.",
+    "Después elegís un cielo oscuro, que va a funcionar como *fondo*.",
+    "Pintás el pájaro de un color claro para lograr un buen contraste.",
+    "Y dejás espacio libre alrededor, así nada compite con él."
+   ],
+   "titulo": "DESTACAR UN PÁJARO EN UN AFICHE",
    "items": [
     {
-     "txt": "La silueta negra es la figura.",
+     "txt": "El pájaro es la figura.",
      "emoji": "1️⃣"
     },
     {
-     "txt": "El cielo amarillo es el fondo.",
+     "txt": "Un cielo oscuro será el fondo.",
      "emoji": "2️⃣"
     },
     {
-     "txt": "El contraste de color hace que la figura se destaque.",
+     "txt": "Se pinta el pájaro de un color claro.",
      "emoji": "3️⃣"
+    },
+    {
+     "txt": "Se deja aire libre a su alrededor.",
+     "emoji": "4️⃣"
     }
-   ],
-   "voz": [
-    "Resolvamos un caso: En un afiche hay una silueta negra sobre un cielo amarillo. ¿Qué es la figura y qué es el fondo?",
-    "La silueta negra es la figura.",
-    "El cielo amarillo es el fondo.",
-    "El contraste de color hace que la figura se destaque."
    ]
   },
   {
-   "t": "pregunta",
-   "pregunta": "El espacio vacío que rodea a la figura es el espacio…",
-   "opciones": [
-    "Negativo",
-    "Positivo",
-    "Lleno"
-   ],
-   "correcta": 0,
+   "t": "prediccion",
    "voz": [
-    "Te toca: el espacio vacío que rodea a la figura.",
-    "¿Negativo, positivo o lleno?",
-    "El espacio *negativo*."
-   ]
+    "¿Qué pasa si agrandás el hueco libre alrededor de un solo objeto?",
+    "Elegí: ¿el objeto se pierde o llama todavía más la atención?",
+    "Suele *llamar más la atención*, porque no tiene con qué competir."
+   ],
+   "pregunta": "Más aire alrededor de un objeto…",
+   "a": {
+    "txt": "Se pierde",
+    "emoji": "🌫️"
+   },
+   "b": {
+    "txt": "Llama más la atención",
+    "emoji": "👀"
+   },
+   "correcta": "b",
+   "resultado": "Sin competencia, se destaca"
   },
   {
    "t": "errores",
+   "voz": [
+    "Cuidado con estos tres errores al armar una imagen.",
+    "Creer que el *fondo no importa*, cuando hace destacar a la figura.",
+    "Llamar figura a *cualquier* forma, aunque no reconozcas nada en ella.",
+    "Y no mirar los huecos, que ayudan mucho a dibujar los contornos."
+   ],
    "items": [
     {
      "mal": "El fondo no importa",
      "bien": "Hace destacar la figura"
     },
     {
-     "mal": "Forma y figura son iguales",
-     "bien": "La figura se reconoce"
+     "mal": "Toda forma es una figura",
+     "bien": "Figura es lo que se reconoce"
+    },
+    {
+     "mal": "El hueco no se mira",
+     "bien": "El espacio negativo ayuda a dibujar"
     }
-   ],
-   "voz": [
-    "Errores típicos.",
-    "Creer que el *fondo no importa*.",
-    "Y confundir *forma* con *figura*."
    ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Te toca: mirá una tijera y fijate en los huecos de los dedos.",
+    "¿Son espacio negativo, espacio positivo o son la figura?",
+    "Son *espacio negativo*, porque son vacíos que quedan entre las partes."
+   ],
+   "pregunta": "Al mirar una tijera, ¿qué son los huecos donde van los dedos?",
+   "opciones": [
+    "Espacio negativo",
+    "Espacio positivo",
+    "La figura"
+   ],
+   "correcta": 0
   },
   {
    "t": "resumen",
    "voz": [
-    "Repasemos.",
-    "La *forma* es el contorno.",
-    "La *figura* es reconocible.",
-    "El *fondo* la hace destacar.",
-    "Y el espacio *negativo* también cuenta.",
+    "Repasemos antes de pasar a practicar.",
+    "La *forma* es el contorno: geométrica, orgánica o abstracta.",
+    "La *figura* es una forma en la que reconocés algo.",
+    "El *fondo* rodea a la figura y la ayuda a destacarse.",
+    "Y el espacio *negativo* es el vacío que también se mira.",
     "¡Clase terminada! Ahora, *a practicar*."
    ],
    "items": [
@@ -214,7 +242,7 @@
     ],
     [
      "FIGURA",
-     "reconocible"
+     "se reconoce"
     ],
     [
      "FONDO",
@@ -222,7 +250,7 @@
     ],
     [
      "NEGATIVO",
-     "espacio vacío"
+     "el vacío"
     ]
    ],
    "fin": {

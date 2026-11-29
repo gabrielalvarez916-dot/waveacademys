@@ -1,1 +1,262 @@
-{"slug": "arte1-m2-n4", "step_id": "c2ef1d7e-08f0-4b00-bf2f-af17d03809ed", "materia": "Arte y Comunicación I", "titulo": "El cuaderno de artista: bocetar a diario", "sub": "Arte y Comunicación I · Misión 2 · Nivel 4", "escenas": [{"t": "noticia", "cinta": "CUADERNO", "titular": "Diez minutos por día", "bajada": "Mejoran más que una vez por semana", "emoji": "📓", "titulo": "EL CUADERNO", "sub": "de artista", "voz": ["Noticia: diez minutos por día mejoran más que una vez por semana.", "Con un cuaderno.", "Hoy: *el cuaderno de artista*."]}, {"t": "definicion", "palabra": "Boceto", "texto": "Dibujo rápido sin terminar", "emoji": "✏️", "voz": ["Un *boceto* es un dibujo rápido y sin terminar.", "Capta una idea o un momento."]}, {"t": "barras", "titulo": "TIEMPO DE CADA EJERCICIO", "unidad": "min", "items": [{"txt": "Gesto", "valor": 0.5}, {"txt": "Contorno ciego", "valor": 1}, {"txt": "Con valores", "valor": 5}], "voz": ["Ejercicios cortos.", "El *gesto*: treinta segundos.", "El *contorno ciego*: un minuto.", "Y el boceto *con valores*: cinco minutos."]}, {"t": "definicion", "palabra": "Contorno ciego", "texto": "Dibujar sin mirar la hoja", "emoji": "🙈", "voz": ["El *contorno ciego* se dibuja sin mirar la hoja.", "Entrena la observación."]}, {"t": "balanza", "izq": {"cab": "AYUDA", "items": ["Dibujar a diario", "Fechar páginas"]}, "der": {"cab": "NO AYUDA", "items": ["Querer perfección"]}, "gana": "izq", "voz": ["¿Qué ayuda al cuaderno?", "*Dibujar a diario* y *fechar páginas* ayudan.", "*Querer perfección* no ayuda."]}, {"t": "pregunta", "pregunta": "Un boceto…", "opciones": ["No busca ser perfecto", "Debe ser perfecto", "No se fecha"], "correcta": 0, "voz": ["Te toca: un boceto.", "¿No busca ser perfecto, debe ser perfecto o no se fecha?", "*No busca ser perfecto*."]}, {"t": "resumen", "voz": ["Repasemos.", "El *boceto* es rápido.", "El *cuaderno* sirve para practicar.", "Los ejercicios son *cortos*.", "Y la *constancia* mejora.", "¡Clase terminada! Ahora, *a practicar*."], "items": [["BOCETO", "rápido"], ["CUADERNO", "practicar y registrar"], ["TIEMPO", "ejercicios cortos"], ["HÁBITO", "cada día"]], "fin": {"titulo": "¡CLASE TERMINADA!", "sub": "Ahora, a practicar 🚀"}}]}
+{
+ "slug": "arte1-m2-n4",
+ "step_id": "c2ef1d7e-08f0-4b00-bf2f-af17d03809ed",
+ "materia": "Arte y Comunicación I",
+ "titulo": "El cuaderno de artista: bocetar a diario",
+ "sub": "Arte y Comunicación I · Misión 2 · Nivel 4",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Te escribe Dami: vio algo en la calle y no quiere olvidarlo.",
+    "Le proponés que lo dibuje rápido en su cuaderno.",
+    "Pero él cree que no sirve si no le queda perfecto.",
+    "Hoy: *el boceto y el cuaderno de artista*."
+   ],
+   "contacto": {
+    "nombre": "Dami",
+    "emoji": "🧑"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "Vi una bici rarísima 🚲"
+    },
+    {
+     "yo": true,
+     "txt": "¡Bocetala en el cuaderno!"
+    },
+    {
+     "yo": false,
+     "txt": "Es que no me va a salir perfecta"
+    }
+   ],
+   "titulo": "EL CUADERNO",
+   "sub": "de artista"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Un *boceto* es un dibujo rápido y sin terminar que capta una idea.",
+    "Sirve para registrar y probar, así que puede tener líneas de más."
+   ],
+   "palabra": "Boceto",
+   "texto": "Dibujo rápido y sin terminar que capta una idea",
+   "emoji": "✏️"
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "Un boceto y un trabajo terminado no buscan lo mismo.",
+    "El *boceto* explora: tiene pruebas, tachaduras y notas al margen.",
+    "El *trabajo terminado* se corrige y se limpia para presentarlo."
+   ],
+   "a": {
+    "cab": "BOCETO",
+    "texto": "Prueba y registra",
+    "emoji": "📝"
+   },
+   "b": {
+    "cab": "TERMINADO",
+    "texto": "Se corrige y se presenta",
+    "emoji": "🖼️"
+   },
+   "signo": "vs"
+  },
+  {
+   "t": "ciclo",
+   "voz": [
+    "El cuaderno de artista es un espacio personal para trabajar.",
+    "Ahí *practicás* dibujando las cosas que tenés a mano todos los días.",
+    "*Registrás* ideas, colores y detalles que no querés olvidar.",
+    "*Experimentás* con materiales y técnicas que todavía no conocés.",
+    "Y *revisás* las páginas anteriores para ver cuánto cambiaste."
+   ],
+   "titulo": "EL CUADERNO SIRVE PARA…",
+   "items": [
+    "Practicar",
+    "Registrar",
+    "Experimentar",
+    "Revisar"
+   ]
+  },
+  {
+   "t": "bocetos_tiempo",
+   "voz": [
+    "El *gesto*, de treinta segundos, capta la forma general con pocas líneas.",
+    "En el *contorno ciego*, de un minuto, seguís el borde sin mirar la hoja.",
+    "En el boceto *con valores*, de cinco minutos, sumás luces y sombras."
+   ],
+   "titulo": "UN CACTUS, TRES BOCETOS"
+  },
+  {
+   "t": "barras",
+   "voz": [
+    "Cada ejercicio tiene su tiempo, y eso cambia lo que podés lograr.",
+    "El *gesto* dura apenas medio minuto, es el más veloz.",
+    "El *contorno ciego* dura un minuto entero de atención.",
+    "Y el boceto *con valores* pide unos cinco minutos."
+   ],
+   "titulo": "MINUTOS POR EJERCICIO",
+   "unidad": "min",
+   "items": [
+    {
+     "txt": "Gesto",
+     "valor": 0.5
+    },
+    {
+     "txt": "Contorno ciego",
+     "valor": 1
+    },
+    {
+     "txt": "Con valores",
+     "valor": 5
+    }
+   ]
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "En el *contorno ciego* los ojos siguen el modelo y no miran la hoja.",
+    "El resultado sale torcido, y está bien: entrena tu atención."
+   ],
+   "palabra": "Contorno ciego",
+   "texto": "Dibujar el borde sin mirar la hoja",
+   "emoji": "🙈"
+  },
+  {
+   "t": "flujo",
+   "voz": [
+    "Armemos una rutina corta para un día cualquiera.",
+    "Primero hacés dos gestos rápidos de algo que se mueva.",
+    "Después, un contorno ciego de un objeto que tengas cerca.",
+    "Luego, un boceto con valores, y al final anotás la *fecha*."
+   ],
+   "titulo": "RUTINA DE DIEZ MINUTOS",
+   "items": [
+    {
+     "txt": "Dos gestos",
+     "emoji": "⚡"
+    },
+    {
+     "txt": "Contorno ciego",
+     "emoji": "🙈"
+    },
+    {
+     "txt": "Con valores",
+     "emoji": "🌗"
+    },
+    {
+     "txt": "Poner la fecha",
+     "emoji": "📅"
+    }
+   ]
+  },
+  {
+   "t": "balanza",
+   "voz": [
+    "¿Qué conviene más para progresar dibujando con tu cuaderno?",
+    "De un lado, practicar un rato seguido y guardar las páginas con fecha.",
+    "Del otro, dibujar casi nunca y romper lo que no sale bien: pesa menos."
+   ],
+   "izq": {
+    "cab": "AYUDA",
+    "items": [
+     "Un rato cada día",
+     "Fechar y guardar"
+    ]
+   },
+   "der": {
+    "cab": "FRENA",
+    "items": [
+     "Casi no dibujar",
+     "Romper hojas"
+    ]
+   },
+   "gana": "izq"
+  },
+  {
+   "t": "vof",
+   "voz": [
+    "¿Verdadero o falso? Un boceto con errores no sirve para nada.",
+    "Pensalo un momento antes de responder.",
+    "*Falso*. Muestra lo que probaste y te ayuda a mejorar el siguiente."
+   ],
+   "afirmacion": "Un boceto con errores no sirve",
+   "emoji": "📝",
+   "verdadero": false,
+   "explicacion": "Los intentos enseñan"
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores que frenan el progreso con el cuaderno.",
+    "Esperar que cada boceto salga *perfecto*, cuando es para probar.",
+    "*No poner la fecha*, que es lo que te deja comparar después.",
+    "Y dibujar solo *de vez en cuando*, en lugar de sostener un hábito."
+   ],
+   "items": [
+    {
+     "mal": "Esperar que salga perfecto",
+     "bien": "El boceto es para probar"
+    },
+    {
+     "mal": "No poner fecha",
+     "bien": "La fecha deja comparar"
+    },
+    {
+     "mal": "Dibujar muy de vez en cuando",
+     "bien": "Mejor un rato seguido"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Te toca: querés recordar los colores de un atardecer que estás viendo.",
+    "¿Hacés un boceto con notas, esperás o guardás todo en la memoria?",
+    "Conviene un *boceto con notas de color*, hecho en ese mismo momento."
+   ],
+   "pregunta": "Querés recordar los colores de un atardecer. ¿Qué hacés en el cuaderno?",
+   "opciones": [
+    "Un boceto con notas de color",
+    "Esperar a pintarlo perfecto",
+    "Guardarlo solo en la memoria"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos para cerrar la misión.",
+    "Un *boceto* es rápido y sirve para probar ideas.",
+    "El *cuaderno* junta práctica, registros y experimentos.",
+    "Cada ejercicio tiene su *tiempo* y entrena algo distinto.",
+    "Y la *constancia* es lo que más ayuda a progresar.",
+    "¡Clase terminada! Ahora, *a practicar*."
+   ],
+   "items": [
+    [
+     "BOCETO",
+     "rápido y de prueba"
+    ],
+    [
+     "CUADERNO",
+     "practicar y registrar"
+    ],
+    [
+     "TIEMPOS",
+     "30 s, 1 min, 5 min"
+    ],
+    [
+     "HÁBITO",
+     "con constancia"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

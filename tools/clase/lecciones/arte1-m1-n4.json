@@ -7,20 +7,26 @@
  "escenas": [
   {
    "t": "noticia",
+   "voz": [
+    "Noticia: una pintura se puede leer, aunque no tenga ni una palabra.",
+    "Para hacerlo hay un recorrido de cuatro pasos en orden.",
+    "Hoy: *leer una obra paso a paso*."
+   ],
    "cinta": "ARTE",
-   "titular": "Una obra se puede leer",
+   "titular": "Las imágenes también se leen",
    "bajada": "En cuatro pasos",
    "emoji": "🖼️",
    "titulo": "LEER UNA OBRA",
-   "sub": "paso a paso",
-   "voz": [
-    "Noticia: una obra se puede leer.",
-    "En cuatro pasos.",
-    "Hoy: *leer una obra paso a paso*."
-   ]
+   "sub": "paso a paso"
   },
   {
    "t": "linea",
+   "voz": [
+    "Primero *describís*: contás lo que se ve, sin dar tu opinión.",
+    "Segundo, *analizás*: estudiás cómo está hecha la obra.",
+    "Tercero, *interpretás*: proponés qué puede significar o transmitir.",
+    "Y cuarto, *valorás*: das tu opinión y la explicás con razones."
+   ],
    "titulo": "LOS CUATRO PASOS",
    "eventos": [
     {
@@ -41,29 +47,40 @@
     {
      "fecha": "4",
      "txt": "Valorar",
-     "emoji": "⭐"
+     "emoji": "⚖️"
     }
-   ],
-   "voz": [
-    "Cuatro pasos, en orden. Primero *describir*.",
-    "Después *analizar*.",
-    "Luego *interpretar*.",
-    "Y por último *valorar*."
    ]
   },
   {
    "t": "definicion",
+   "voz": [
+    "*Describir* es decir qué se ve en la obra, sin opinar.",
+    "Cualquier persona tiene que poder comprobarlo con solo mirar."
+   ],
    "palabra": "Describir",
    "texto": "Decir qué se ve, sin opinar",
-   "emoji": "📝",
+   "emoji": "📝"
+  },
+  {
+   "t": "obra_lectura",
    "voz": [
-    "*Describir* es decir qué se ve.",
-    "Sin opinar."
-   ]
+    "Describimos: hay un puente rojo, un río azul y un sol claro.",
+    "Analizamos: tiene curvas suaves y el rojo resalta sobre el verde.",
+    "Interpretamos: puede sugerir un paso tranquilo de una orilla a otra.",
+    "Valoramos: funciona, porque el rojo guía la mirada hacia el puente."
+   ],
+   "titulo": "LEEMOS UNA PINTURA"
   },
   {
    "t": "bloques",
-   "titulo": "QUÉ ANALIZAR",
+   "voz": [
+    "Cuando analizás, podés hacerte preguntas sobre cuatro aspectos.",
+    "Los *elementos*: qué puntos, líneas, planos y formas aparecen.",
+    "El *color*: cuáles predominan y qué contrastes se forman.",
+    "La *composición*: cómo están ordenadas las cosas dentro del cuadro.",
+    "Y la *técnica*: con qué materiales y de qué modo se hizo."
+   ],
+   "titulo": "QUÉ SE ANALIZA",
    "items": [
     {
      "cab": "ELEMENTOS",
@@ -81,129 +98,109 @@
      "cab": "TÉCNICA",
      "txt": "¿Con qué se hizo?"
     }
-   ],
-   "voz": [
-    "Qué se analiza.",
-    "Los *elementos*.",
-    "El *color*.",
-    "La *composición*.",
-    "Y la *técnica*."
    ]
   },
   {
-   "t": "clasificar",
-   "cajas": [
-    {
-     "cab": "DESCRIBIR",
-     "emoji": "📝"
-    },
-    {
-     "cab": "INTERPRETAR",
-     "emoji": "💭"
-    }
-   ],
-   "fichas": [
-    {
-     "txt": "Hay un puente rojo",
-     "caja": 0
-    },
-    {
-     "txt": "Une dos orillas",
-     "caja": 1
-    },
-    {
-     "txt": "Hay un río",
-     "caja": 0
-    },
-    {
-     "txt": "Transmite calma",
-     "caja": 1
-    }
-   ],
+   "t": "corrige",
    "voz": [
-    "¿Describir o interpretar?",
-    "*Hay un puente rojo* y *hay un río*: describir.",
-    "*Une dos orillas* y *transmite calma*: interpretar."
+    "Vamos a corregir dos frases que escribió un visitante de un museo.",
+    "*Es hermoso* no describe; mejor decir que hay un puente sobre un río.",
+    "*Significa paz porque sí* no alcanza; hay que señalar las curvas suaves."
+   ],
+   "titulo": "MEJORAMOS LA LECTURA",
+   "cambios": [
+    {
+     "antes": "«Es hermoso»",
+     "despues": "«Hay un puente sobre un río»",
+     "motivo": "describir no es opinar"
+    },
+    {
+     "antes": "«Significa paz porque sí»",
+     "despues": "«Sugiere paz por sus curvas»",
+     "motivo": "interpretar pide evidencia"
+    }
    ]
   },
   {
-   "t": "pasos",
-   "titulo": "LEER",
+   "t": "contrarreloj",
+   "voz": [
+    "Ronda rápida: decidí si cada frase describe o interpreta.",
+    "La primera: hay un paraguas cerrado. Pensá antes de que termine el tiempo.",
+    "La segunda: da la impresión de que acaba de llover.",
+    "La tercera: el piso está hecho de baldosas grises."
+   ],
+   "titulo": "¿DESCRIBE O INTERPRETA?",
+   "segundos": 5,
    "items": [
     {
-     "txt": "Describir: hay una persona pequeña y un campo muy grande.",
-     "emoji": "1️⃣"
+     "p": "Hay un paraguas cerrado",
+     "r": "Describe"
     },
     {
-     "txt": "Analizar: los colores fríos y el espacio vacío dominan la imagen.",
-     "emoji": "2️⃣"
+     "p": "Da la impresión de que llovió",
+     "r": "Interpreta"
     },
     {
-     "txt": "Interpretar: puede transmitir soledad o calma.",
-     "emoji": "3️⃣"
-    },
-    {
-     "txt": "Valorar: logra emoción por el contraste entre la figura y el espacio.",
-     "emoji": "4️⃣"
+     "p": "El piso es de baldosas grises",
+     "r": "Describe"
     }
-   ],
-   "voz": [
-    "Resolvamos un caso: Una obra muestra una figura pequeña en un campo amplio, con colores fríos. ¿Cómo la leemos?",
-    "Describir: hay una persona pequeña y un campo muy grande.",
-    "Analizar: los colores fríos y el espacio vacío dominan la imagen.",
-    "Interpretar: puede transmitir soledad o calma.",
-    "Valorar: logra emoción por el contraste entre la figura y el espacio."
    ]
   },
   {
    "t": "consejo",
-   "texto": "No saltes a interpretar: primero describí todo lo que ves.",
-   "emoji": "💡",
    "voz": [
-    "Un consejo: No saltes a interpretar: primero describí todo lo que ves."
+    "Un consejo: antes de interpretar, anotá cinco cosas que se vean en la obra."
+   ],
+   "titulo": "ANTES DE OPINAR",
+   "texto": "Anotá cinco cosas que se vean antes de interpretar",
+   "emoji": "💡"
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Estos tres errores aparecen mucho cuando se lee una obra.",
+    "*Opinar antes de mirar*: primero hay que describir con calma.",
+    "Creer que hay *una sola* lectura válida: valen las que muestran evidencia.",
+    "Y pensar que *valorar* es decir si te gusta, sin dar razones."
+   ],
+   "items": [
+    {
+     "mal": "Opinar antes de mirar",
+     "bien": "Primero describir"
+    },
+    {
+     "mal": "Hay una sola respuesta válida",
+     "bien": "Valen lecturas con evidencia"
+    },
+    {
+     "mal": "Valorar es decir si gusta",
+     "bien": "Es opinar con razones"
+    }
    ]
   },
   {
    "t": "pregunta",
-   "pregunta": "El primer paso para leer una obra es…",
+   "voz": [
+    "Te toca: alguien dice que la figura pequeña sugiere soledad.",
+    "¿Está interpretando, está describiendo o no hace ningún paso?",
+    "Está *interpretando*: propone un sentido y se apoya en lo que ve."
+   ],
+   "pregunta": "«La figura sola y pequeña sugiere soledad». ¿Qué paso es?",
    "opciones": [
+    "Interpretar",
     "Describir",
-    "Valorar",
-    "Interpretar"
+    "Ninguno"
    ],
-   "correcta": 0,
-   "voz": [
-    "Te toca: el primer paso.",
-    "¿Describir, valorar o interpretar?",
-    "*Describir*."
-   ]
-  },
-  {
-   "t": "errores",
-   "items": [
-    {
-     "mal": "Interpretar sin mirar",
-     "bien": "Primero describir"
-    },
-    {
-     "mal": "Decir solo me gusta",
-     "bien": "Explicar por qué"
-    }
-   ],
-   "voz": [
-    "Errores típicos.",
-    "*Interpretar* sin mirar bien.",
-    "Y decir solo *me gusta*."
-   ]
+   "correcta": 0
   },
   {
    "t": "resumen",
    "voz": [
-    "Repasemos.",
-    "Se *describe* lo que se ve.",
-    "Se *analiza* cómo está hecha.",
-    "Se *interpreta* qué significa.",
-    "Y se *valora* con razones.",
+    "Repasemos el recorrido completo, en su orden.",
+    "Primero *describís* lo que se ve, sin opinar.",
+    "Después *analizás* cómo está construida la obra.",
+    "Luego *interpretás* lo que sugiere, mostrando evidencias.",
+    "Y al final *valorás*, explicando bien tus razones.",
     "¡Clase terminada! Ahora, *a practicar*."
    ],
    "items": [
@@ -217,7 +214,7 @@
     ],
     [
      "INTERPRETAR",
-     "qué significa"
+     "qué sugiere"
     ],
     [
      "VALORAR",

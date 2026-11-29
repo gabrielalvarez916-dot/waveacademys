@@ -131,6 +131,15 @@ Una lección = **un archivo** `tools/clase/lecciones/<slug>.json`. Al subirlo a 
 | versus | 4 | titulo?, a:{txt, emoji, datos:[…] (1-3)}, b:{…}, gana:'a'\|'b'\|'empate', veredicto — **este o ese**: cara a cara con VS, datos de cada lado y corona al ganador |
 | jefe | 2 + preguntas | jefe:{nombre, emoji}, preguntas:[{p, r}] (2-4) — **jefe final** con barra de vida: cada respuesta le saca vida (ideal antes del resumen) |
 | historieta | vinetas | titulo?, vinetas:[{emojis:[…] (1-3), txt, quien?}] (2-4) — **historieta**: viñetas con globos de diálogo |
+| mirada | 3 | titulo? — **ARTE**: un cuadro propio visto de pasada, con los detalles marcados y con una opinión fundamentada |
+| elementos | 4 | titulo? — **ARTE**: un punto, muchos puntos, la línea y el plano |
+| lineas_sienten | 5 | titulo? — **ARTE**: horizontal, vertical, diagonal, curva y quebrada, cada una en una escena |
+| figura_fondo | 3 | titulo? — **ARTE**: sin contraste, con contraste, figura y espacio que la rodea |
+| obra_lectura | 4 | titulo? — **ARTE**: una pintura propia (puente) se describe, se analiza, se interpreta y se valora |
+| encaje | 4 | titulo? — **ARTE**: un mate: encaje, estructura, contorno y detalle |
+| lapiz_mide | 3 | titulo? — **ARTE**: elegir una unidad, contar cuántas veces entra y pasarlo a la hoja (farol) |
+| rostro_guias | 3 | titulo? — **ARTE**: óvalo y ejes, ojos en la mitad, nariz y boca |
+| bocetos_tiempo | 3 | titulo? — **ARTE**: un cactus como gesto, contorno ciego y con valores |
 | mezcla | 3 | titulo?, a:{color, nombre}, b:{color, nombre}, resultado:{color, nombre} — **ARTE**: dos colores que se juntan y se mezclan |
 | circulo | 3 | titulo? — **ARTE**: el círculo cromático se arma: primarios, secundarios y terciarios, y gira |
 | perspectiva | 4 | titulo?, fuga: 1 \| 2 — **ARTE**: horizonte, punto(s) de fuga, líneas de fuga y el volumen que aparece |

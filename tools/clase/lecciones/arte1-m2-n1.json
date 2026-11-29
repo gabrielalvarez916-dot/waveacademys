@@ -7,179 +7,209 @@
  "escenas": [
   {
    "t": "reto",
-   "texto": "¿Cómo se llama el dibujo hecho mirando un objeto real?",
-   "segundos": 6,
-   "respuesta": "Dibujo de observación",
-   "emoji": "✏️",
-   "titulo": "DIBUJAR LO QUE VEMOS",
-   "sub": "del contorno al detalle",
    "voz": [
-    "Desafío: ¿cómo se llama el dibujo hecho mirando un objeto real? Seis segundos.",
-    "Dibujo de observación.",
-    "Hoy: *del contorno al detalle*."
-   ]
+    "Desafío: dibujá en tu mente un sol. ¿Te salió con rayitos?",
+    "Es un *símbolo* guardado en tu memoria, no algo que estés mirando.",
+    "Hoy: *el dibujo de observación*."
+   ],
+   "texto": "¿Tu sol imaginado es un círculo con rayitos?",
+   "segundos": 6,
+   "respuesta": "Es un símbolo de memoria",
+   "emoji": "☀️",
+   "titulo": "DIBUJAR LO QUE VEMOS",
+   "sub": "de lo general al detalle"
   },
   {
    "t": "definicion",
+   "voz": [
+    "El *dibujo de observación* se hace mirando un objeto real y presente.",
+    "Intentás representar lo que se ve, y no lo que imaginás."
+   ],
    "palabra": "Dibujo de observación",
    "texto": "Dibujar mirando un objeto real",
-   "emoji": "👁️",
-   "voz": [
-    "El *dibujo de observación* se hace mirando un objeto real.",
-    "Se dibuja lo que se ve, no lo que se imagina."
-   ]
+   "emoji": "👁️"
   },
   {
-   "t": "flujo",
-   "titulo": "LOS CUATRO PASOS",
-   "items": [
-    {
-     "txt": "Encajar",
-     "emoji": "📦"
-    },
-    {
-     "txt": "Estructura",
-     "emoji": "🧱"
-    },
-    {
-     "txt": "Contorno",
-     "emoji": "✒️"
-    },
-    {
-     "txt": "Detalle",
-     "emoji": "🔎"
-    }
-   ],
+   "t": "comparar",
    "voz": [
-    "Cuatro pasos, de lo general a lo particular. *Encajar*: el tamaño total.",
-    "*Estructura*: formas simples.",
-    "*Contorno*: el borde.",
-    "Y *detalle*: texturas."
-   ]
+    "Fijate en la diferencia entre dibujar de memoria y observar.",
+    "De *memoria*, repetís la misma flor de siempre, con pétalos iguales.",
+    "*Observando*, descubrís que un pétalo está doblado y otro es más corto."
+   ],
+   "a": {
+    "cab": "DE MEMORIA",
+    "texto": "La flor de siempre",
+    "emoji": "🌼"
+   },
+   "b": {
+    "cab": "OBSERVANDO",
+    "texto": "Esta flor, con sus diferencias",
+    "emoji": "🔍"
+   },
+   "signo": "vs"
+  },
+  {
+   "t": "encaje",
+   "voz": [
+    "*Encajar*: con trazos muy suaves marcás cuánto ocupa el mate entero.",
+    "*Estructura*: adentro armás formas simples, un círculo, un óvalo y la bombilla.",
+    "*Contorno*: mirando el mate, afinás los bordes con líneas más firmes.",
+    "*Detalle*: al final sumás la yerba, el brillo y las marcas pequeñas."
+   ],
+   "titulo": "UN MATE EN CUATRO PASOS"
   },
   {
    "t": "definicion",
-   "palabra": "Lápiz extendido",
-   "texto": "Para comparar medidas",
-   "emoji": "📏",
    "voz": [
-    "Con el *lápiz extendido* se comparan medidas.",
-    "Así se controla la proporción."
-   ]
+    "El *contorno* es la línea que marca el borde de lo que dibujás.",
+    "Si variás su grosor, el dibujo puede ganar sensación de volumen."
+   ],
+   "palabra": "Contorno",
+   "texto": "La línea que marca el borde del objeto",
+   "emoji": "✒️"
   },
   {
-   "t": "antesdespues",
-   "antes": {
-    "cab": "ENCAJAR",
-    "emoji": "🪶",
-    "texto": "Trazo suave, se corrige"
-   },
-   "despues": {
-    "cab": "CONTORNO",
-    "emoji": "✒️",
-    "texto": "Trazo firme, queda"
-   },
+   "t": "lapiz_mide",
    "voz": [
-    "El trazo cambia. Al *encajar*, es suave y se corrige.",
-    "Al hacer el *contorno*, es firme y queda."
+    "Estirás el brazo y usás el lápiz: la pantalla del farol es tu *unidad*.",
+    "Después contás: la altura completa equivale a *cuatro* de esas pantallas.",
+    "En la hoja respetás la misma cuenta, aunque el dibujo sea más chico."
+   ],
+   "titulo": "MEDIR CON EL LÁPIZ"
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "Tres controles te ayudan a no deformar lo que estás dibujando.",
+    "El *brazo estirado* mantiene siempre la misma distancia entre ojo y lápiz.",
+    "Un *ojo cerrado* evita que veas el lápiz en dos lugares distintos.",
+    "El *pulgar* marca sobre el lápiz el tamaño de la unidad elegida."
+   ],
+   "titulo": "PARA MEDIR BIEN",
+   "columnas": [
+    "Gesto",
+    "Para qué"
+   ],
+   "filas": [
+    [
+     "Brazo estirado",
+     "Misma distancia"
+    ],
+    [
+     "Un ojo cerrado",
+     "Una sola imagen"
+    ],
+    [
+     "Pulgar en el lápiz",
+     "Marcar la unidad"
+    ]
    ]
   },
   {
    "t": "pasos",
-   "titulo": "DIBUJAR",
+   "voz": [
+    "Resolvamos un caso: querés dibujar una regadera que está sobre el piso.",
+    "Primero la encajás en un rectángulo suave que incluya pico y asa.",
+    "Adentro armás un cilindro para el cuerpo, un tubo inclinado y un arco.",
+    "Medís con el lápiz y comparás el largo del pico con el cuerpo.",
+    "Y recién entonces afinás el contorno y agregás los detalles."
+   ],
+   "titulo": "DIBUJAR UNA REGADERA",
    "items": [
     {
-     "txt": "Encajar: un rectángulo suave que cubre toda la taza.",
+     "txt": "Encajar: un rectángulo suave que incluya el pico y el asa.",
      "emoji": "1️⃣"
     },
     {
-     "txt": "Estructura: un cilindro y un óvalo arriba para la boca.",
+     "txt": "Estructura: un cilindro, un tubo inclinado y un arco.",
      "emoji": "2️⃣"
     },
     {
-     "txt": "Contorno: afinar el borde y agregar el asa.",
+     "txt": "Medir: el pico entra una vez en el ancho del cuerpo.",
      "emoji": "3️⃣"
     },
     {
-     "txt": "Detalle: marcar el brillo y las manchas.",
+     "txt": "Contorno y detalles al final.",
      "emoji": "4️⃣"
     }
-   ],
-   "voz": [
-    "Resolvamos un caso: Vas a dibujar una taza. ¿Cómo se aplican los cuatro pasos?",
-    "Encajar: un rectángulo suave que cubre toda la taza.",
-    "Estructura: un cilindro y un óvalo arriba para la boca.",
-    "Contorno: afinar el borde y agregar el asa.",
-    "Detalle: marcar el brillo y las manchas."
    ]
   },
   {
-   "t": "consejo",
-   "texto": "Dibujá lo que ves y no lo que creés que es: mirá más tiempo el objeto que la hoja.",
-   "emoji": "💡",
+   "t": "vof",
    "voz": [
-    "Un consejo: Dibujá lo que ves y no lo que creés que es: mirá más tiempo el objeto que la hoja."
+    "¿Verdadero o falso? Conviene mirar más la hoja que el objeto.",
+    "Pensalo un momento antes de responder.",
+    "*Falso*. Hay que mirar muchas veces el objeto, para no volver al símbolo."
+   ],
+   "afirmacion": "Conviene mirar más la hoja que el objeto",
+   "emoji": "👀",
+   "verdadero": false,
+   "explicacion": "El objeto es la fuente"
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores que arruinan un dibujo de observación.",
+    "*Empezar por un detalle*: primero hay que ubicar el conjunto.",
+    "*Apretar fuerte* desde el comienzo: al encajar, los trazos van suaves.",
+    "Y dibujar el *símbolo* que recordás, en lugar de mirar el objeto."
+   ],
+   "items": [
+    {
+     "mal": "Empezar por un detalle",
+     "bien": "Empezar por el conjunto"
+    },
+    {
+     "mal": "Apretar fuerte desde el inicio",
+     "bien": "Trazos suaves al encajar"
+    },
+    {
+     "mal": "Dibujar el símbolo",
+     "bien": "Mirar el objeto"
+    }
    ]
   },
   {
    "t": "pregunta",
-   "pregunta": "El primer paso del dibujo de observación es…",
+   "voz": [
+    "Te toca: vas a dibujar una plancha que tenés adelante.",
+    "¿Primero la encajás entera, dibujás el cable o la sombreás?",
+    "Primero *encajás* su tamaño total, con trazos suaves y livianos."
+   ],
+   "pregunta": "Vas a dibujar una plancha. ¿Qué hacés primero?",
    "opciones": [
-    "Encajar",
-    "Detallar",
-    "Pintar"
+    "Encajar su tamaño total",
+    "Dibujar el cable",
+    "Sombrear"
    ],
-   "correcta": 0,
-   "voz": [
-    "Te toca: el primer paso.",
-    "¿Encajar, detallar o pintar?",
-    "*Encajar*."
-   ]
-  },
-  {
-   "t": "errores",
-   "items": [
-    {
-     "mal": "Empezar por el detalle",
-     "bien": "Empezar por el encaje"
-    },
-    {
-     "mal": "Dibujar de memoria",
-     "bien": "Mirar el objeto"
-    }
-   ],
-   "voz": [
-    "Errores típicos.",
-    "Empezar por el *detalle*.",
-    "Y dibujar *de memoria*."
-   ]
+   "correcta": 0
   },
   {
    "t": "resumen",
    "voz": [
-    "Repasemos.",
-    "Se dibuja *mirando*.",
-    "Se va de lo *general* a lo particular.",
-    "Se mide con el *lápiz extendido*.",
-    "Y el trazo empieza *suave*.",
+    "Repasemos cómo se dibuja lo que se ve.",
+    "*Observar* es mirar muchas veces el objeto real.",
+    "Se empieza *encajando* el conjunto con trazos suaves.",
+    "Se *mide* comparando cada parte con una unidad.",
+    "Y los *detalles* quedan siempre para el final.",
     "¡Clase terminada! Ahora, *a practicar*."
    ],
    "items": [
     [
      "OBSERVAR",
-     "dibujar mirando"
+     "mirar el objeto"
     ],
     [
-     "PASOS",
-     "encajar a detalle"
+     "ENCAJAR",
+     "el conjunto"
     ],
     [
      "MEDIR",
-     "lápiz extendido"
+     "con una unidad"
     ],
     [
-     "TRAZO",
-     "suave al inicio"
+     "DETALLE",
+     "al final"
     ]
    ],
    "fin": {
