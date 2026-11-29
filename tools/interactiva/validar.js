@@ -141,9 +141,14 @@ function leccion(ruta, M, n, L, donde) {
 // · En la misión (niveles 1 a 4): ninguna herramienta en más de la cuarta parte de las pantallas (mínimo 2) y al menos una herramienta
 //   distinta cada 3 pantallas. Se cumple siempre con herramientas que correspondan al tema: si el banco no tiene otra, se agrega al banco.
 const MULTI_MODO = ['primeros', 'cuerpo', 'planta', 'oracion', 'tiempo', 'engranajes', 'numero_genero'];
-function herramienta(o) { if (!o || !o.motor) return null; const b = String(o.motor).replace(/_x$/, ''); const p = o.p || {}; return MULTI_MODO.includes(b) ? b + ':' + (p.modo || p.que || '') : b; }
+// 29/11/2026 (Gabriel): los motores que son solo TEXTO en pantalla cuentan como UNA sola herramienta («texto»), así no se pasa el control
+// rotando entre ellos y se usan los motores creados en el banco. «oracion» es análisis sintáctico: es herramienta propia solo en Lengua.
+const SOLO_TEXTO = ['esquema', 'marcar', 'transformar', 'capas', 'versiones', 'pasoapaso'];
+let ES_LENGUA = false;
+function herramienta(o) { if (!o || !o.motor) return null; const b = String(o.motor).replace(/_x$/, ''); const p = o.p || {}; if (SOLO_TEXTO.includes(b) || (b === 'oracion' && !ES_LENGUA)) return 'texto'; return MULTI_MODO.includes(b) ? b + ':' + (p.modo || p.que || '') : b; }
 const VAR_PENDIENTES = new Set((() => { try { return fs.readFileSync(path.join(__dirname, '..', 'variedad_pendientes.txt'), 'utf8').split('\n').map(x => x.trim()).filter(x => x && !x.startsWith('#')); } catch (e) { return []; } })());
 function variedad(M, ruta) {
+  ES_LENGUA = /(^|\/)lengua/.test(String(ruta).replace(/\\/g, '/'));
   // Las misiones que ya estaban hechas antes de este control (tools/variedad_pendientes.txt) solo reciben AVISO hasta que se rehagan.
   const viejo = VAR_PENDIENTES.has(String(ruta).replace(/\\/g, '/').replace(/^\.\//, ''));
   const mal = viejo ? (d, m) => console.log('  ⚠', d, '·', m, '(pendiente de rehacer)') : malV;

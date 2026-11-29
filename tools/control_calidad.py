@@ -42,6 +42,50 @@ ABSOLUTOS = re.compile(r'^\W*(nada|nunca|ninguno|ninguna|siempre|solo en .+|nadi
 
 def norm(s): return re.sub(r'\s+', ' ', re.sub(r'[^\wñáéíóúü%° ]', ' ', str(s).lower())).strip()
 
+# 29/11/2026 (Gabriel): las actividades usan las pantallas interactivas creadas en los bancos (js/actividades-*.js, juegos-act.js).
+# marca -> tipos de pregunta con los que funciona (None = cualquiera). Una marca puesta en un tipo que no corresponde NO cuenta.
+# «problema» no cuenta: solo resalta datos de un texto.
+def _marcas():
+    t = {'multiple_choice': 'comparar clave osmosis piramide falacia escuchar pares mezclar fuga tercios forma gesto curva nivel plano angulo tipoletra contraste_color wire refutar turnos',
+         'matching': 'causas rotular mezclas luna fuente cuenca memorama',
+         'classify': 'red ph experimento plato arbol poderes sectores balanza placas argumento constitucion periodos bioma',
+         'ordering': 'etapas linea recorrido cronologia ley sociedad',
+         'numeric': 'piezas repartir recta geoplano densidad instrumento escala husos mercado carrito climograma silabas',
+         'fill_blank': 'secuencia funcion balancear dhondt crucigrama',
+         'short_answer': 'molecula adn arn tabla coordenadas armar repetir trabalenguas dictado melodia storyboard infografia negociar audio hablar',
+         'multi_select': 'circuito sistema dcl chequeo sopa paleta luz3', 'tap_text': 'error', 'tokens': 'oracion', 'label_image': 'arrastrar', 'table_fill': 'comparativa'}
+    m = {n: {tipo} for tipo, nombres in t.items() for n in nombres.split()}
+    m['esquema'] = {'matching', 'classify'}
+    for n in 'dialogo describir entrevista dilema'.split(): m[n] = {'open', 'keywords', 'short_answer'}
+    m['capas'] = {'open', 'keywords'}
+    for n in 'punnett atomo ohm pista graficar simulador escape'.split(): m[n] = None
+    # bancos que se agreguen después: toda marca documentada al principio de js/actividades-tecnologia.js vale con cualquier tipo
+    ruta = os.path.join(AQUI, '..', 'js', 'actividades-tecnologia.js')
+    if os.path.exists(ruta):
+        cab = open(ruta, encoding='utf-8').read().split('*/')[0]
+        for n in re.findall(r'\[\[([a-z0-9_]+)', cab): m.setdefault(n, None)
+    return m
+MARCAS = _marcas()
+
+def marcas_validas(q):
+    return {n for n in re.findall(r'\[\[([a-z0-9_]+)', str(q.get('p', ''))) if n in MARCAS and (MARCAS[n] is None or q.get('t') in MARCAS[n])}
+
+def variedad_interactiva(M):
+    """Cada grupo (niveles y generales): 2 de cada 4 con pantalla interactiva distinta. En la misión, la misma no va más de 3 veces."""
+    probs, total = [], {}
+    for k, l in sorted((M.get('act') or {}).items(), key=lambda x: str(x[0])):
+        qs = [q for q in (l or []) if isinstance(q, dict)]
+        if len(qs) < 2: continue
+        donde = 'actividades generales' if str(k) == '5' else f'actividades del nivel {k}'
+        usadas = [sorted(marcas_validas(q)) for q in qs]
+        con = [u[0] for u in usadas if u]
+        pide = len(qs) // 2
+        if len(set(con)) < pide: probs.append(f'variedad · {donde}: {len(set(con))} actividad(es) interactivas distintas del banco en {len(qs)}; el mínimo es {pide} (ver docs/tipos-de-pregunta.md)')
+        for n in con: total[n] = total.get(n, 0) + 1
+    for n, c in sorted(total.items()):
+        if c > 3: probs.append(f'variedad · misión: la actividad interactiva [[{n}]] se repite {c} veces (máximo 3)')
+    return probs
+
 def variedad_actividades(M, nivel):
     """En cada grupo de actividades (cada nivel y las generales): un mínimo de tipos distintos y ningún tipo repetido de más."""
     minimo, tope = (2, 3) if nivel == 'primeros' else (3, 2)
@@ -395,7 +439,7 @@ def revisar(ruta, forzar=False):
             if len(c) < V[1]: err.append(f'variedad: solo {len(c)} tipos de pregunta distintos; el mínimo es {V[1]}')
     # TODAS LAS ACTIVIDADES VARÍAN (regla del 28/11/2026): cada grupo (cada nivel y las generales). Las ya hechas solo reciben aviso.
     pendiente = os.path.relpath(os.path.abspath(ruta), os.path.dirname(AQUI)).replace('\\', '/') in actividades_pendientes()
-    for aviso in variedad_actividades(M, nivel): (avi if pendiente else err).append(aviso)
+    for aviso in variedad_actividades(M, nivel) + variedad_interactiva(M): (avi if pendiente else err).append(aviso)
     # PROFUNDIDAD Y NO REPETICIÓN (mismo control, solo misiones nuevas)
     if forzar or os.path.relpath(os.path.abspath(ruta), os.path.dirname(AQUI)).replace('\\', '/') not in existentes():
         try: revisar_profundidad(ruta, M, nivel, err, avi, forzar=True)

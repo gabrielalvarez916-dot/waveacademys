@@ -76,3 +76,9 @@ El banco tiene muchas herramientas y hay que usarlas. `validar.js` lo controla, 
 - Siempre con herramientas que correspondan al tema. Si el banco no tiene otra forma de mostrar ese tema, se agrega al banco (nunca se fuerza una que no corresponde).
 - Antes de elegir, correr `python3 tools/interactiva/uso-banco.py <materia>`: muestra lo más repetido y lo que nunca se usó.
 - Las misiones hechas antes de este control están en `tools/variedad_pendientes.txt` (solo avisan). Cuando se rehace una, se saca de la lista.
+
+## Usar lo creado en los bancos (29/11/2026, obligatorio)
+- **Ejemplos y prácticas de la lección** (se cuentan por separado): `esquema`, `marcar`, `transformar`, `capas`, `versiones`, `pasoapaso` y, fuera de Lengua, `oracion` son solo texto y cuentan como **una sola herramienta**. Entre todas: nunca en dos pantallas seguidas, hasta 2 por lección y hasta la cuarta parte de la misión (3 de 12). El resto usa los motores del banco que correspondan al tema.
+- **Actividades de nivel y generales:** en cada grupo de 4, al menos 2 con pantalla interactiva distinta de los bancos (marcas de docs/tipos-de-pregunta.md, con su tipo de pregunta). La misma marca, hasta 3 veces en la misión. `[[problema]]` no cuenta. El examen no lleva marcas.
+- Si ningún motor o actividad del banco sirve para un tema, se avisa antes de crear uno; nunca se fuerza uno que no corresponde.
+
