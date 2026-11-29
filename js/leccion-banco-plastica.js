@@ -188,4 +188,13 @@
     ['¿Qué problema tiene?', 'Está pixelada', ['Está muy oscura', 'No tiene color'], function () { return foto({ pixel: 1, w: 280 }); }],
     ['¿Qué problema tiene?', 'Está muy oscura', ['Está pixelada', 'Le falta el fondo'], function () { return foto({ f: 'brightness(35%)', w: 280 }); }],
     ['¿Qué problema tiene?', 'Está demasiado clara y se pierden detalles', ['Está pixelada', 'Está recortada'], function () { return foto({ f: 'brightness(175%)', w: 280 }); }]]);
+  // ---------- claroscuro sin lámpara: la escala de valores aplicada a una caja ----------
+  function caja3(a, b, c) { return pa('M120,62 L210,32 L292,62 L202,96 Z', a, C.osc, 2) + pa('M120,62 L202,96 L202,172 L120,134 Z', b, C.osc, 2) + pa('M202,96 L292,62 L292,134 L202,172 Z', c, C.osc, 2); }
+  function tiras(m) { return [['#F5F5F5', 'claro'], ['#BDBDBD', 'medio'], ['#616161', 'oscuro']].map(function (v, i) { return rc(18, 40 + i * 50, 56, 36, i <= m ? v[0] : '#fff', C.osc, 4) + tx(46, 90 + i * 50, v[1], { a: 'middle', s: 10, w: 800 }); }).join(''); }
+  ej('claroscuro_caja', function (el) { escena(el, '', function () { var P = '#FFFDF7';
+    return [{ vis: hoja(caja3(P, P, P)), txt: 'Esta caja está hecha solo con <b>líneas</b>. Se entiende la forma, pero las tres caras pesan lo mismo.' },
+      { vis: hoja(tiras(2) + caja3(P, P, P)), txt: 'Antes de sombrear preparamos tres <b>valores</b> con el mismo lápiz: claro, medio y oscuro.' },
+      { vis: hoja(tiras(2) + caja3('#BDBDBD', '#BDBDBD', '#BDBDBD')), txt: 'Con <b>un solo valor</b> en las tres caras, la caja se ve aplastada.' },
+      { vis: hoja(tiras(2) + caja3('#F5F5F5', '#BDBDBD', '#616161')), txt: 'Con <b>un valor distinto en cada cara</b> aparece el volumen: eso es trabajar el <b>claroscuro</b>.' }]; }); });
+  M.claroscuro_caja = { tipo: 'ejemplo', pasos: true, render: M.claroscuro_caja.render };
 })();
