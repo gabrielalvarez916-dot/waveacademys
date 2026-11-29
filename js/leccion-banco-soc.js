@@ -122,15 +122,23 @@
   function barrasT(tn, tm, h) { var mx = Math.max(tn, tm, 1), s = ''; [['Natalidad', tn, C.verde], ['Mortalidad', tm, C.rosa]].forEach(function (q, i) { if (i >= h) return; var w = q[1] / mx * 300; s += tx(100, 32 + i * 34, q[0], { a: 'end', s: 11, w: 800 }) + rc(108, 18 + i * 34, w, 20, q[2], null, 5) + tx(114 + w, 33 + i * 34, fmt(Math.round(q[1] * 10) / 10) + ' ‰', { s: 11, w: 900 }); });
     if (h >= 3) s += tx(235, 100, (tn - tm >= 0 ? '+' : '') + fmt(Math.round((tn - tm) * 10) / 10) + ' ‰ por año', { a: 'middle', s: 14, w: 900, c: tn >= tm ? C.verde : C.rosa }); return S(470, 110, s); }
   M.indicadores = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
-    escena(el, ctrl('pob', 'Habitantes (miles)', 10, 2000, 10, 400) + ctrl('sup', 'Superficie (km²)', 100, 50000, 100, 8000) + ctrl('nac', 'Nacimientos en un año', 100, 40000, 100, 6000) + ctrl('def', 'Defunciones en un año', 100, 40000, 100, 3200), function (o) { var pob = (o.pob || 400) * 1000, sup = o.sup || 8000, d = pob / sup, tn = o.nac / pob * 1000, tm = o.def / pob * 1000, cn = tn - tm;
+    var md = (p || {}).modo || '';
+    escena(el, ctrl('pob', 'Habitantes (miles)', 10, 2000, 10, 400) + (md === 'tasas' ? '' : ctrl('sup', 'Superficie (km²)', 100, 50000, 100, 8000)) + (md === 'densidad' ? '' : ctrl('nac', 'Nacimientos en un año', 100, 40000, 100, 6000) + ctrl('def', 'Defunciones en un año', 100, 40000, 100, 3200)), function (o) { o.nac = o.nac || 6000; o.def = o.def || 3200; var pob = (o.pob || 400) * 1000, sup = o.sup || 8000, d = pob / sup, tn = o.nac / pob * 1000, tm = o.def / pob * 1000, cn = tn - tm;
       var cuad = ''; for (var i = 0; i < 25; i++) cuad += rc(150 + (i % 5) * 34, 10 + Math.floor(i / 5) * 34, 32, 32, '#F1F8E9', C.gris, 3) + em(166 + (i % 5) * 34, 26 + Math.floor(i / 5) * 34, '🧍', Math.min(20, 6 + d / 10));
-      return [{ vis: S(470, 185, cuad) + nota('Densidad = ' + fmt(pob) + ' hab ÷ ' + fmt(sup) + ' km² ≈ ' + fmt(Math.round(d * 10) / 10) + ' hab/km²'), txt: 'La <b>densidad de población</b> dice cuántas personas viven, en promedio, en cada km². Cada cuadrado es 1 km².' },
+      var PA = [{ vis: S(470, 185, cuad) + nota('Densidad = ' + fmt(pob) + ' hab ÷ ' + fmt(sup) + ' km² ≈ ' + fmt(Math.round(d * 10) / 10) + ' hab/km²'), txt: 'La <b>densidad de población</b> dice cuántas personas viven, en promedio, en cada km². Cada cuadrado es 1 km².' },
         { vis: barrasT(tn, tm, 1) + nota('Natalidad = ' + fmt(o.nac) + ' ÷ ' + fmt(pob) + ' × 1000 ≈ ' + fmt(Math.round(tn * 10) / 10) + ' ‰'), txt: 'La <b>tasa de natalidad</b> cuenta los nacimientos de un año por cada 1.000 habitantes (‰ = por mil).' },
         { vis: barrasT(tn, tm, 2) + nota('Mortalidad = ' + fmt(o.def) + ' ÷ ' + fmt(pob) + ' × 1000 ≈ ' + fmt(Math.round(tm * 10) / 10) + ' ‰'), txt: 'La <b>tasa de mortalidad</b>: las defunciones por cada 1.000 habitantes.' },
-        { vis: barrasT(tn, tm, 3) + nota('Crecimiento natural = ' + fmt(Math.round(tn * 10) / 10) + ' − ' + fmt(Math.round(tm * 10) / 10) + ' = ' + fmt(Math.round(cn * 10) / 10) + ' ‰'), txt: cn > 0 ? 'Nacen más de los que mueren: la población <b>crece</b> (sin contar las migraciones).' : cn < 0 ? 'Mueren más de los que nacen: la población <b>disminuye</b>, salvo que lleguen migrantes.' : 'Nacen tantos como mueren: la población se mantiene.' }]; });
+        { vis: barrasT(tn, tm, 3) + nota('Crecimiento natural = ' + fmt(Math.round(tn * 10) / 10) + ' − ' + fmt(Math.round(tm * 10) / 10) + ' = ' + fmt(Math.round(cn * 10) / 10) + ' ‰'), txt: cn > 0 ? 'Nacen más de los que mueren: la población <b>crece</b> (sin contar las migraciones).' : cn < 0 ? 'Mueren más de los que nacen: la población <b>disminuye</b>, salvo que lleguen migrantes.' : 'Nacen tantos como mueren: la población se mantiene.' }];
+      if (md === 'densidad') return [PA[0], { vis: PA[0].vis, txt: 'Es un <b>promedio</b>: la gente no se reparte igual en cada cuadrado. Cambiá los números y compará.' }];
+      return md === 'tasas' ? PA.slice(1) : PA; });
   } };
   M.indicadores_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = { v: -1 };
-    respuesta(el, api, function () { if (rot(2, u)) { var sup = pick([200, 500, 1000, 2500]), d = pick([4, 10, 25, 40, 120]); return { cons: 'Una provincia tiene <b>' + fmt(sup * d) + ' habitantes</b> y <b>' + fmt(sup) + ' km²</b>. ¿Cuál es su densidad?', campos: [{ lab: 'Densidad', v: d, un: 'hab/km²' }], ayuda: 'Densidad = habitantes ÷ km².', bien: '¡Bien! ' + d + ' hab/km².' }; }
+    var md = (p || {}).modo || '';
+    respuesta(el, api, function () { var k = md === 'densidad' ? 1 : md === 'tasas' ? 0 : rot(2, u);
+      if (md === 'tasas') { var q = rot(3, u), pb = pick([10000, 50000, 200000]), tn = pick([14, 18, 20, 25]), tm = pick([6, 7, 9, 11]);
+        if (q === 1) return { cons: 'En una ciudad de <b>' + fmt(pb) + '</b> habitantes hubo <b>' + fmt(pb * tm / 1000) + '</b> defunciones en un año. ¿Cuál es la tasa de mortalidad (por mil)?', campos: [{ lab: 'Mortalidad', v: tm, un: '‰' }], ayuda: 'Defunciones ÷ habitantes × 1000.', bien: '¡Bien! ' + tm + ' ‰.' };
+        if (q === 2) return { cons: 'La natalidad es <b>' + tn + ' ‰</b> y la mortalidad, <b>' + tm + ' ‰</b>. ¿Cuál es el crecimiento natural (por mil)?', campos: [{ lab: 'Crecimiento', v: tn - tm, un: '‰' }], ayuda: 'Natalidad − mortalidad.', bien: '¡Bien! ' + (tn - tm) + ' ‰.' }; }
+      if (k) { var sup = pick([200, 500, 1000, 2500]), d = pick([4, 10, 25, 40, 120]); return { cons: 'Una provincia tiene <b>' + fmt(sup * d) + ' habitantes</b> y <b>' + fmt(sup) + ' km²</b>. ¿Cuál es su densidad?', campos: [{ lab: 'Densidad', v: d, un: 'hab/km²' }], ayuda: 'Densidad = habitantes ÷ km².', bien: '¡Bien! ' + d + ' hab/km².' }; }
       var pob = pick([10000, 50000, 200000]), t = pick([8, 12, 15, 20, 25]); return { cons: 'En una ciudad de <b>' + fmt(pob) + '</b> habitantes nacieron <b>' + fmt(pob * t / 1000) + '</b> bebés en un año. ¿Cuál es la tasa de natalidad (por mil)?', campos: [{ lab: 'Natalidad', v: t, un: '‰' }], ayuda: 'Nacimientos ÷ habitantes × 1000.', bien: '¡Bien! ' + t + ' ‰.' }; });
   } };
 
@@ -201,7 +209,7 @@
 
   // 11) DESIGUALDAD: el reparto del ingreso por quintiles
   var QUI = [['Un país más igualitario', [10, 15, 19, 24, 32]], ['Un país muy desigual', [4, 8, 13, 21, 54]]];
-  function quint(Q, h) { var s = ''; Q.forEach(function (v, i) { if (i >= h) return; var x = 30 + i * 88; s += em(x + 40, 40, '🧍', 20) + tx(x + 40, 66, (i + 1) + '.º quinto', { a: 'middle', s: 10, w: 800 }) + rc(x + 10, 200 - v * 2.4, 60, v * 2.4, i === 4 ? C.coral : C.teal, null, 6) + tx(x + 40, 194 - v * 2.4, v + ' %', { a: 'middle', s: 13, w: 900 }); }); return S(470, 210, s); }
+  function quint(Q, h) { var s = ''; Q.forEach(function (v, i) { if (i >= h) return; var x = 30 + i * 88; s += em(x + 40, 40, '🧍', 20) + tx(x + 40, 66, (i + 1) + '.º quinto', { a: 'middle', s: 10, w: 800 }) + rc(x + 10, 200 - v * 2.1, 60, v * 2.1, i === 4 ? C.coral : C.teal, null, 6) + tx(x + 40, 194 - v * 2.1, v + ' %', { a: 'middle', s: 13, w: 900 }); }); return S(470, 210, s); }
   M.desigualdad = { tipo: 'ejemplo', pasos: true, render: function (el) {
     escena(el, sel('i', 'Caso', QUI.map(function (q, i) { return [i, q[0]]; }), 1), function (o) { var Q = QUI[+(o.i || 0)][1];
       return [{ vis: quint(Q, 0), txt: 'Ordenamos a toda la población de menor a mayor ingreso y la partimos en <b>5 grupos iguales</b> (quintiles), cada uno con el 20 % de las personas.' },
@@ -307,13 +315,15 @@
     if (h >= 2) ex.forEach(function (f, i) { s += txw(85, 170 + i * 34, '⬅ ' + f[0], { a: 'middle', s: 9.5, w: 800, c: C.rosa }, 26); });
     if (h >= 3) at.forEach(function (f, i) { s += txw(385, 170 + i * 34, f[0] + ' ➡', { a: 'middle', s: 9.5, w: 800, c: C.verde }, 26); });
     return S(470, 240, s); }
-  M.migraciones = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
-    escena(el, sel('i', 'Caso', Object.keys(MIG).map(function (k) { return [k, MIG[k][0]]; }), p.caso || 'europea'), function (o) { var m = MIG[o.i || 'europea'];
+  M.migraciones = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var D = MIG; if (p.items && p.items.length) { D = {}; p.items.forEach(function (c, i) { D['c' + i] = c; }); }
+    var k0 = D[p.caso] ? p.caso : Object.keys(D)[0];
+    escena(el, sel('i', 'Caso', Object.keys(D).map(function (k) { return [k, D[k][0]]; }), k0), function (o) { var m = D[o.i || k0] || D[k0];
       return [{ vis: migDib(m, 0), txt: '<b>' + m[0] + '</b>. Toda migración tiene un lugar de <b>origen</b> y uno de <b>destino</b>.' }, { vis: migDib(m, 1), txt: 'Las personas se trasladan para vivir en otro lugar: emigran desde el origen e inmigran en el destino.' },
         { vis: migDib(m, 2), txt: '<b>Factores de expulsión</b>: lo que empuja a irse del origen.' }, { vis: migDib(m, 3), txt: '<b>Factores de atracción</b>: lo que hace elegir el destino.' }]; });
   } };
   M.migraciones_x = { tipo: 'ejercicio', render: function (el, p, api) {
-    cajas(el, api, function () { var it = []; Object.keys(MIG).forEach(function (k) { MIG[k][3].forEach(function (f) { it.push(f); }); }); it = mezclar(it).slice(0, 6); return { tit: '¿Factor de expulsión (empuja a irse) o de atracción (atrae al destino)?', cajas: ['Expulsión', 'Atracción'], items: it.map(function (f, i) { return { v: 'm' + i, t: f[0], c: f[1] === 'exp' ? 0 : 1 }; }) }; }); otro(el);
+    var D = MIG; if (p && p.items && p.items.length) { D = {}; p.items.forEach(function (c, i) { D['c' + i] = c; }); }
+    cajas(el, api, function () { var it = []; Object.keys(D).forEach(function (k) { D[k][3].forEach(function (f) { it.push(f); }); }); it = mezclar(it).slice(0, 6); return { tit: '¿Factor de expulsión (empuja a irse) o de atracción (atrae al destino)?', cajas: ['Expulsión', 'Atracción'], items: it.map(function (f, i) { return { v: 'm' + i, t: f[0], c: f[1] === 'exp' ? 0 : 1 }; }) }; }); otro(el);
   } };
 
   // 19) BALANZA DE ARGUMENTOS

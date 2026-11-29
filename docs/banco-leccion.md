@@ -542,3 +542,12 @@ Cada uno con paso a paso; los que tienen `_x` suman práctica.
 - `factores_clima`, `cordillera`, `recurso_natural`, `consecuencias_clima`, `acuerdos_clima` (solo ejemplo).
 - `reparto_agua` / `reparto_agua_x` (agua disponible y necesaria), `acuifero` / `acuifero_x`.
 - `amplitud_x`: práctica de amplitud térmica (restar la mínima a la máxima).
+
+## Sociales I · población, campo y ciudad (js/leccion-banco-soc2.js) — 29/11/2026
+
+- `tipos_migracion` / `tipos_migracion_x`: interna y externa, emigrante e inmigrante.
+- `zonas_ciudad` / `zonas_ciudad_x`: zonas y usos del suelo.
+- `redes_ciudad` / `redes_ciudad_x`: redes de servicios y un barrio al que no llegan.
+- `idh`: salud, educación e ingreso en un número de 0 a 1 (solo ejemplo).
+- `indicadores` / `_x` aceptan `modo`: densidad o tasas. `migraciones` / `_x` aceptan `items` (casos propios).
+- `ciudad_inteligente` y `comercio_linea` aceptan `fijo: true` (muestran solo el caso de `modo`).

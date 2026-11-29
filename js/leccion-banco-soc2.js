@@ -511,6 +511,51 @@
     v.forEach(function (t, j) { var x = 40 + j * 70; s += rc(x, 160 - t * 4, 40, t * 4, C.teal) + tx(x + 20, 153 - t * 4, t, { a: 'middle', s: 12, w: 900 }) + tx(x + 20, 178, 'mes ' + (j + 1), { a: 'middle', s: 10 }); });
     return { cons: '¿Cuál es la <b>amplitud térmica</b> de estos meses?', html: S(470, 190, s), campos: [{ lab: 'Amplitud:', v: am, un: '°C' }], ayuda: 'Restá la temperatura más baja a la más alta.', bien: '¡Bien! La más alta menos la más baja da ' + am + ' °C.' }; }); otro(el); } };
 
+  // 29/11/2026 · Población, campo y ciudad (no había nada que mostrara estas ideas)
+  var D_tmig = conPartes(function (k) {
+    return rc(0, 0, 470, 250, '#E3F2FD') + pol('10,40 250,25 275,215 20,225', '#C5E1A5', C.osc) + pol('250,25 460,40 450,220 275,215', '#FFE0B2', C.osc) + tx(30, 60, 'País Valmar', { s: 11, w: 900 }) + tx(440, 62, 'País Sierra Clara', { a: 'end', s: 11, w: 900 }) +
+      em(65, 175, '🏡', 28) + em(165, 105, '🏙️', 32) + em(390, 130, '🏙️', 32) + res(fl(75, 150, 145, 115, C.coral, 5), k, 0) + res(fl(192, 105, 362, 122, '#1E88E5', 5), k, 1) + res(em(218, 135, '🧳', 24), k, 2) + res(em(325, 150, '🧳', 24), k, 3); }, [
+    ['Migración interna', 'la persona se muda dentro de su mismo país', 90, 95, 'la mudanza dentro del mismo país'],
+    ['Migración externa', 'la persona se muda de un país a otro', 280, 85, 'la mudanza de un país a otro'],
+    ['Emigrante', 'para el país del que sale, esa persona emigra', 190, 175, 'cómo la llama el país del que sale'],
+    ['Inmigrante', 'para el país al que llega, la misma persona inmigra', 360, 185, 'cómo la llama el país al que llega']], 'Seguimos mudanzas en dos países inventados.', 'Un mismo viaje se nombra distinto según desde dónde se mire.');
+  M.tipos_migracion = { tipo: 'ejemplo', pasos: true, render: D_tmig.ej };
+  M.tipos_migracion_x = { tipo: 'ejercicio', render: D_tmig.ex };
+
+  var D_zonas = conPartes(function (k) {
+    var b = rc(0, 0, 470, 250, '#EFEBE9') + ln(0, 125, 470, 125, '#B0BEC5', 8) + ln(235, 0, 235, 250, '#B0BEC5', 8);
+    return b + res(rc(185, 80, 100, 90, '#B39DDB', null, 8) + em(210, 105, '🏢', 26) + em(258, 105, '🏦', 26) + em(235, 148, '🛍️', 22), k, 0) +
+      res(rc(70, 60, 108, 130, '#FFCC80', null, 8) + em(98, 90, '🏠', 24) + em(145, 90, '🏠', 24) + em(98, 165, '🏠', 24) + em(145, 165, '🏘️', 24), k, 1) +
+      res(rc(300, 140, 105, 90, '#CFD8DC', null, 8) + em(328, 170, '🏭', 28) + em(378, 205, '📦', 22), k, 2) +
+      res(em(25, 30, '🏚️', 20) + em(440, 30, '🏠', 20) + em(28, 225, '🏠', 20) + em(445, 95, '🌾', 22) + rc(6, 6, 458, 238, 'none', '#8D6E63', 14, ' stroke-dasharray="7 5" stroke-width="3"'), k, 3) +
+      res(rc(300, 25, 100, 80, '#AED581', null, 8) + em(325, 58, '🌳', 28) + em(375, 75, '🌳', 24), k, 4); }, [
+    ['Centro', 'junta comercios, oficinas, bancos y edificios de gobierno', 235, 66, 'la zona de comercios, oficinas y trámites'],
+    ['Zona residencial', 'se usa sobre todo para vivir', 124, 126, 'la zona que se usa sobre todo para vivir'],
+    ['Zona industrial', 'reúne fábricas y depósitos, cerca de las vías de transporte', 352, 130, 'la zona de fábricas y depósitos'],
+    ['Periferia', 'es el borde de la ciudad, por donde suele seguir creciendo', 90, 222, 'el borde por donde la ciudad sigue creciendo'],
+    ['Espacio verde', 'plazas y parques para descansar y encontrarse', 350, 20, 'el lugar de plazas y parques']], 'Miramos desde arriba una ciudad inventada. En cada zona, ¿para qué se usa el suelo?', 'Cada zona se reconoce por el uso del suelo. En las ciudades reales los usos también se mezclan.');
+  M.zonas_ciudad = { tipo: 'ejemplo', pasos: true, render: D_zonas.ej };
+  M.zonas_ciudad_x = { tipo: 'ejercicio', render: D_zonas.ex };
+
+  var D_redes = conPartes(function (k) {
+    var b = rc(0, 0, 470, 250, '#E3F2FD') + rc(0, 150, 470, 100, '#BCAAA4') + ln(355, 20, 355, 245, C.osc, 2, ' stroke-dasharray="6 5"') + em(80, 125, '🏠', 34) + em(170, 125, '🏫', 34) + em(260, 125, '🏘️', 34) + em(415, 125, '🏚️', 34) + tx(415, 90, 'barrio nuevo', { a: 'middle', s: 10.5, w: 900 });
+    return b + res(ln(20, 180, 340, 180, '#1E88E5', 7), k, 0) + res(ln(20, 210, 340, 210, '#6D4C41', 7), k, 1) + res(ln(30, 70, 340, 70, '#F9A825', 3) + em(30, 90, '💡', 20), k, 2) + res(em(120, 150, '🚌', 30), k, 3) + res(em(310, 42, '📡', 28), k, 4); }, [
+    ['Agua potable', 'llega por cañerías hasta cada casa', 215, 180, 'la red que trae agua segura'],
+    ['Cloacas', 'sacan el agua usada por otras cañerías', 215, 212, 'la red que se lleva el agua usada'],
+    ['Electricidad', 'viaja por cables', 210, 62, 'la red que viaja por cables y da luz'],
+    ['Transporte', 'conecta los barrios entre sí', 120, 100, 'lo que permite ir de un barrio a otro'],
+    ['Comunicaciones', 'antenas y cables dan teléfono e internet', 222, 30, 'lo que da teléfono e internet']], 'Cortamos una ciudad inventada para ver sus redes.', 'En este ejemplo el barrio nuevo quedó fuera de las redes: la ciudad creció antes de que llegaran.');
+  M.redes_ciudad = { tipo: 'ejemplo', pasos: true, render: D_redes.ej };
+  M.redes_ciudad_x = { tipo: 'ejercicio', render: D_redes.ex };
+
+  function idhDib(n) { var s = rc(0, 0, 470, 240, '#F5F9F8', C.gris, 8), D = [['❤️', 'Salud', 'esperanza de vida'], ['📚', 'Educación', 'años de estudio'], ['💵', 'Ingreso', 'por habitante']];
+    D.forEach(function (d, j) { var x = 20 + j * 150; s += rc(x, 15, 130, 100, j < n ? '#fff' : '#ECEFF1', j < n ? C.teal : C.gris, 12) + (j < n ? em(x + 65, 48, d[0], 28) + tx(x + 65, 82, d[1], { a: 'middle', s: 13, w: 900 }) + tx(x + 65, 100, d[2], { a: 'middle', s: 10 }) : tx(x + 65, 76, '?', { a: 'middle', s: 30, w: 900, c: C.gris })); if (n > 3) s += fl(x + 65, 118, 235, 152, C.teal, 3); });
+    if (n > 3) s += tx(235, 170, 'IDH', { a: 'middle', s: 15, w: 900, c: C.coral });
+    if (n > 4) { s += rc(60, 188, 350, 14, '#CFD8DC', null, 7) + rc(60, 188, 280, 14, C.teal, null, 7) + tx(60, 222, '0', { a: 'middle', s: 12, w: 900 }) + tx(410, 222, '1', { a: 'middle', s: 12, w: 900 }) + tx(340, 222, 'ejemplo: 0,80', { a: 'middle', s: 11, w: 900, c: C.coral }); }
+    return S(470, 240, s); }
+  M.idh = { tipo: 'ejemplo', pasos: true, render: function (el) { escena(el, '', function () { var T = ['Una parte es la <b>salud</b>: se mide con la esperanza de vida al nacer.', 'Otra es la <b>educación</b>: se miran los años de estudio.', 'La tercera es el <b>ingreso</b> por habitante.', 'Las tres se combinan en un solo número: el <b>Índice de Desarrollo Humano</b>.', 'El resultado va de <b>0 a 1</b>: cuanto más cerca de 1, mayor es el desarrollo humano.'];
+    return [{ vis: idhDib(0), txt: '¿Alcanza con saber cuánto dinero hay? El IDH mira <b>tres</b> cosas.' }].concat(T.map(function (t, j) { return { vis: idhDib(j + 1), txt: t }; })); }); } };
+
   var css = document.createElement('style');
   css.textContent = ['.soc2-per{display:flex;flex-direction:column;gap:6px}.soc2-per-h{display:grid;grid-template-columns:1fr 1fr;gap:90px;text-align:center}.soc2-per-h b{padding:6px;border-radius:10px;background:#087E83;color:#fff;font-size:.85rem}.soc2-per-f{display:grid;grid-template-columns:1fr 84px 1fr;gap:6px;align-items:center;opacity:.6}.soc2-per-f.on{opacity:1}.soc2-per-f span{padding:6px 8px;border-radius:10px;background:#F5F9F8;font-size:.85rem}.soc2-per-f i{font-style:normal;text-align:center;font-size:1.3rem;display:flex;flex-direction:column}.soc2-per-f small{font-size:.7rem;font-weight:800}.soc2-per-f em{font-style:normal;font-size:.65rem;font-weight:900;border-radius:6px;padding:1px 3px}.soc2-per-f em.c{background:#FFE0B2;color:#C2552E}.soc2-per-f em.p{background:#D7F0E9;color:#066A6E}',
     '.soc2-chat{position:relative;max-width:440px;margin:0 auto;padding:10px;border-radius:16px;background:#ECEFF1}.soc2-chat p{max-width:78%;margin:6px 0;padding:8px 12px;border-radius:14px;background:#fff}.soc2-chat p.der{margin-left:auto;background:#D7F0E9}.soc2-sello{display:inline-block;margin-top:6px;padding:4px 10px;border:3px solid #C2552E;border-radius:8px;color:#C2552E;font-weight:900;transform:rotate(-4deg);background:#fff}',
