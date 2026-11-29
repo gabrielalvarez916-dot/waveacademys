@@ -27,7 +27,7 @@ for ruta in sys.argv[1:]:
     for k, N in (M.get('niveles') or {}).items():
         cons = [str(c if isinstance(c, str) else (c or {}).get('consigna', '')) for c in (N.get('carpeta') or [])]
         if not cons: continue
-        niv[k] = {'carpeta': cons, 'carpeta_neutro': [str(x) for x in convertir(cons)], 'respuestas_carpeta': N.get('respuestas_carpeta') or [],
+        niv[k] = {'carpeta': cons, 'carpeta_neutro': [str(x) for x in convertir([str(c if isinstance(c, str) else (c or {}).get('consigna', '')) for c in N['carpeta_neutro']] if len(N.get('carpeta_neutro') or []) == len(cons) else cons)], 'respuestas_carpeta': N.get('respuestas_carpeta') or [],
                   'soluciones': {'carpeta': (N.get('soluciones') or {}).get('carpeta') or []}}
     if not niv: continue
     p = {'subject_id': M.get('subject_id'), 'tema': M.get('tema'), 'niveles': niv}
