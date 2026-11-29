@@ -2,6 +2,7 @@
  "subject_id": "eee219b3-9188-4e94-be06-223054ed5a57",
  "tema": 6,
  "estilo": "primeros",
+ "actualizar_preguntas": true,
  "practica": "Práctica general: cuentos que ya conocemos",
  "examen_titulo": "Nivel jefe: cuentos que ya conocemos",
  "niveles": {
@@ -160,7 +161,262 @@
     "recordar",
     "recordar",
     "aplicar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LA TAPA Y EL TÍTULO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EL TÍTULO ES EL NOMBRE DEL CUENTO: VA EN LA TAPA, ARRIBA Y CON LETRAS GRANDES."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LEYENDO EL TÍTULO SABEMOS QUÉ CUENTO VAMOS A LEER."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "formato",
+       "p": {
+        "items": [
+         {
+          "tipo": "RICITOS DE ORO",
+          "partes": [
+           [
+            "TÍTULO",
+            "RICITOS DE ORO",
+            "font-size:1.6em;font-weight:900",
+            "ARRIBA Y GRANDE VA EL TÍTULO: RICITOS DE ORO."
+           ],
+           [
+            "DIBUJO",
+            "🐻🐻🐻👧",
+            "font-size:2.2em",
+            "EL DIBUJO DE LA TAPA MUESTRA A LOS PERSONAJES."
+           ],
+           [
+            "DE DÓNDE VIENE",
+            "CUENTO TRADICIONAL",
+            "",
+            "ABAJO, MÁS CHIQUITO, DICE QUIÉN LO ESCRIBIÓ O DE DÓNDE VIENE EL CUENTO."
+           ]
+          ]
+         },
+         {
+          "tipo": "EL GATO CON BOTAS",
+          "partes": [
+           [
+            "TÍTULO",
+            "EL GATO CON BOTAS",
+            "font-size:1.6em;font-weight:900",
+            "ARRIBA Y GRANDE VA EL TÍTULO: EL GATO CON BOTAS."
+           ],
+           [
+            "DIBUJO",
+            "🐱👢",
+            "font-size:2.2em",
+            "EL DIBUJO DE LA TAPA MUESTRA A LOS PERSONAJES."
+           ],
+           [
+            "DE DÓNDE VIENE",
+            "CHARLES PERRAULT",
+            "",
+            "ABAJO, MÁS CHIQUITO, DICE QUIÉN LO ESCRIBIÓ O DE DÓNDE VIENE EL CUENTO."
+           ]
+          ]
+         },
+         {
+          "tipo": "BLANCANIEVES",
+          "partes": [
+           [
+            "TÍTULO",
+            "BLANCANIEVES",
+            "font-size:1.6em;font-weight:900",
+            "ARRIBA Y GRANDE VA EL TÍTULO: BLANCANIEVES."
+           ],
+           [
+            "DIBUJO",
+            "👸🍎",
+            "font-size:2.2em",
+            "EL DIBUJO DE LA TAPA MUESTRA A LOS PERSONAJES."
+           ],
+           [
+            "DE DÓNDE VIENE",
+            "HERMANOS GRIMM",
+            "",
+            "ABAJO, MÁS CHIQUITO, DICE QUIÉN LO ESCRIBIÓ O DE DÓNDE VIENE EL CUENTO."
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "UNÍ CADA TÍTULO CON EL DIBUJO DE SU TAPA.",
+        "items": [
+         {
+          "pares": [
+           [
+            "RICITOS DE ORO",
+            "🐻👧"
+           ],
+           [
+            "EL GATO CON BOTAS",
+            "🐱👢"
+           ],
+           [
+            "LOS TRES CHANCHITOS",
+            "🐷🐷🐷"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "EL PATITO FEO",
+            "🦢"
+           ],
+           [
+            "BLANCANIEVES",
+            "👸🍎"
+           ],
+           [
+            "PINOCHO",
+            "🤥"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "CAPERUCITA ROJA",
+            "👧🐺"
+           ],
+           [
+            "LA CENICIENTA",
+            "👠"
+           ],
+           [
+            "PULGARCITO",
+            "👣"
+           ]
+          ]
+         }
+        ]
+       }
+      }
+     },
+     {
+      "titulo": "EL TÍTULO DA PISTAS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LAS PALABRAS DEL TÍTULO NOS DICEN DE QUIÉN O DE QUÉ SE TRATA EL CUENTO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "MUCHAS VECES NOMBRAN AL PERSONAJE: EL PATITO, EL GATO, LOS CHANCHITOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "TÍTULOS",
+        "items": [
+         {
+          "nombre": "EL PATITO FEO",
+          "inicio": "LEEMOS EL TÍTULO PALABRA POR PALABRA.",
+          "texto": "{{EL PATITO|NOS DICE QUIÉN ES EL PERSONAJE: UN PATITO.}} {{FEO|NOS DICE CÓMO LO VEÍAN LOS DEMÁS.}}",
+          "cierre": "ES UN CUENTO SOBRE UN PATITO QUE TODOS VEÍAN DISTINTO.",
+          "cierre_txt": "EL TÍTULO NOS DIO PISTAS."
+         },
+         {
+          "nombre": "LOS TRES CHANCHITOS",
+          "inicio": "LEEMOS EL TÍTULO PALABRA POR PALABRA.",
+          "texto": "{{LOS TRES|NOS DICE CUÁNTOS SON: TRES.}} {{CHANCHITOS|NOS DICE QUIÉNES SON.}}",
+          "cierre": "ES UN CUENTO DE TRES CHANCHITOS.",
+          "cierre_txt": "EL TÍTULO NOS DIO PISTAS."
+         },
+         {
+          "nombre": "EL GATO CON BOTAS",
+          "inicio": "LEEMOS EL TÍTULO PALABRA POR PALABRA.",
+          "texto": "{{EL GATO|QUIÉN ES EL PERSONAJE.}} {{CON BOTAS|QUÉ TIENE DE ESPECIAL ESE GATO.}}",
+          "cierre": "ES UN CUENTO DE UN GATO QUE USA BOTAS.",
+          "cierre_txt": "EL TÍTULO NOS DIO PISTAS."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "LEÉ LA PISTA Y ELEGÍ EL TÍTULO DEL CUENTO.",
+        "items": [
+         {
+          "cons": "UNA NENA ENTRA A LA CASA DE TRES OSOS.",
+          "ops": [
+           "RICITOS DE ORO",
+           "EL PATITO FEO",
+           "PINOCHO"
+          ],
+          "bien": "¡SÍ! RICITOS DE ORO.",
+          "ayuda": "PENSÁ: ¿QUÉ TÍTULO NOMBRA A ESA NENA?"
+         },
+         {
+          "cons": "UN MUÑECO DE MADERA QUE QUIERE SER UN NENE DE VERDAD.",
+          "ops": [
+           "PINOCHO",
+           "BLANCANIEVES",
+           "EL GATO CON BOTAS"
+          ],
+          "bien": "¡SÍ! PINOCHO.",
+          "ayuda": "PENSÁ EN EL MUÑECO DE MADERA."
+         },
+         {
+          "cons": "TRES HERMANOS HACEN SUS CASAS Y LLEGA EL LOBO.",
+          "ops": [
+           "LOS TRES CHANCHITOS",
+           "CAPERUCITA ROJA",
+           "RICITOS DE ORO"
+          ],
+          "bien": "¡SÍ! LOS TRES CHANCHITOS.",
+          "ayuda": "¿QUÉ TÍTULO DICE TRES?"
+         },
+         {
+          "cons": "UNA NENA LLEVA UNA CANASTA A LA CASA DE SU ABUELA.",
+          "ops": [
+           "CAPERUCITA ROJA",
+           "LA CENICIENTA",
+           "EL PATITO FEO"
+          ],
+          "bien": "¡SÍ! CAPERUCITA ROJA.",
+          "ayuda": "PENSÁ EN LA NENA DE CAPA ROJA."
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "EL TÍTULO",
+      "definicion": "ES EL NOMBRE DEL CUENTO Y VA ARRIBA EN LA TAPA, CON LETRAS GRANDES.",
+      "ejemplo": "RICITOS DE ORO"
+     },
+     {
+      "concepto": "LAS PISTAS DEL TÍTULO",
+      "definicion": "LAS PALABRAS DEL TÍTULO NOS DICEN DE QUIÉN SE TRATA EL CUENTO.",
+      "ejemplo": "EL GATO CON BOTAS: UN GATO"
+     }
+    ]
+   }
   },
   "2": {
    "estilo": "primeros",
@@ -315,7 +571,119 @@
     "aplicar",
     "aplicar",
     "aplicar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "PRINCIPIO, PROBLEMA Y FINAL",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UN CUENTO TIENE UN PRINCIPIO, UN PROBLEMA Y UN FINAL, SIEMPRE EN ESE ORDEN."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "AL PRINCIPIO CONOCEMOS A LOS PERSONAJES; EN EL MEDIO PASA ALGO; AL FINAL SE RESUELVE."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "cuento",
+       "p": {
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "cuento_x",
+       "p": {
+        "may": true
+       }
+      }
+     },
+     {
+      "titulo": "PRIMERO, DESPUÉS Y AL FINAL",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA CONTAR UN CUENTO EN ORDEN USAMOS PRIMERO, DESPUÉS Y AL FINAL."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "TRUCO: PREGUNTATE QUÉ PASÓ PRIMERO Y QUÉ PASÓ DESPUÉS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "CUENTO",
+        "items": [
+         {
+          "nombre": "LOS TRES CHANCHITOS",
+          "inicio": "LEEMOS UN CUENTO CORTITO.",
+          "texto": "{{PRIMERO|ACÁ EMPIEZA: ES EL PRINCIPIO.}}, LOS CHANCHITOS HACEN SUS CASAS. {{DESPUÉS|ACÁ VIENE EL PROBLEMA.}}, EL LOBO SOPLA Y TIRA DOS CASAS. {{AL FINAL|ACÁ TERMINA.}}, LA CASA DE LADRILLOS AGUANTA.",
+          "cierre": "PRIMERO, DESPUÉS Y AL FINAL ORDENAN EL CUENTO.",
+          "cierre_txt": "ESAS PALABRAS NOS AYUDAN A CONTAR EN ORDEN."
+         },
+         {
+          "nombre": "RICITOS DE ORO",
+          "inicio": "LEEMOS OTRO CUENTO CORTITO.",
+          "texto": "{{PRIMERO|EL PRINCIPIO.}}, RICITOS ENTRA A LA CASA DE LOS OSOS. {{DESPUÉS|EL PROBLEMA.}}, SE COME LA SOPA Y SE DUERME. {{AL FINAL|CÓMO TERMINA.}}, LOS OSOS VUELVEN Y ELLA SALE CORRIENDO.",
+          "cierre": "PRIMERO, DESPUÉS Y AL FINAL ORDENAN EL CUENTO.",
+          "cierre_txt": "ESAS PALABRAS NOS AYUDAN A CONTAR EN ORDEN."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "ORDENÁ LO QUE PASA EN EL CUENTO: TOCÁ LAS TARJETAS EN ORDEN.",
+        "items": [
+         {
+          "lista": [
+           "🥚 NACE UN PATITO DISTINTO.",
+           "😢 LOS DEMÁS SE BURLAN DE ÉL.",
+           "🦢 CRECE Y ES UN CISNE HERMOSO."
+          ],
+          "bien": "¡MUY BIEN! ES EL PATITO FEO."
+         },
+         {
+          "lista": [
+           "🏠 RICITOS ENTRA A LA CASA DE LOS OSOS.",
+           "🛏️ SE DUERME EN UNA CAMITA.",
+           "🐻 LOS OSOS LA DESPIERTAN Y ELLA SE ESCAPA."
+          ],
+          "bien": "¡MUY BIEN! ES RICITOS DE ORO."
+         },
+         {
+          "lista": [
+           "🐷 LOS CHANCHITOS HACEN SUS CASAS.",
+           "🐺 EL LOBO SOPLA Y TIRA DOS.",
+           "🧱 LA CASA DE LADRILLOS AGUANTA."
+          ],
+          "bien": "¡MUY BIEN! SON LOS TRES CHANCHITOS."
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LAS PARTES DEL CUENTO",
+      "definicion": "UN CUENTO TIENE PRINCIPIO, PROBLEMA Y FINAL, EN ESE ORDEN.",
+      "ejemplo": "NACE EL PATITO, SE BURLAN, ES CISNE"
+     },
+     {
+      "concepto": "PALABRAS PARA ORDENAR",
+      "definicion": "PRIMERO, DESPUÉS Y AL FINAL NOS AYUDAN A CONTAR EN ORDEN.",
+      "ejemplo": "PRIMERO HACEN LAS CASAS"
+     }
+    ]
+   }
   },
   "3": {
    "estilo": "primeros",
@@ -466,7 +834,173 @@
     "aplicar",
     "aplicar",
     "recordar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LOS PERSONAJES",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LOS PERSONAJES SON LOS QUE HACEN COSAS EN EL CUENTO: PERSONAS O ANIMALES."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "CADA CUENTO TIENE LOS SUYOS: EN RICITOS DE ORO ESTÁN LA NENA Y LOS TRES OSOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "cuento",
+       "p": {
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿ES UN PERSONAJE DE CAPERUCITA ROJA O DE OTRO CUENTO?",
+        "cajas": [
+         "DE CAPERUCITA ROJA",
+         "DE OTRO CUENTO"
+        ],
+        "cuantos": 5,
+        "items": [
+         [
+          "🐺 EL LOBO",
+          0
+         ],
+         [
+          "👵 LA ABUELA",
+          0
+         ],
+         [
+          "🪓 EL CAZADOR",
+          0
+         ],
+         [
+          "🐻 LOS TRES OSOS",
+          1
+         ],
+         [
+          "🤥 PINOCHO",
+          1
+         ],
+         [
+          "🦢 EL PATITO",
+          1
+         ],
+         [
+          "🐱 EL GATO CON BOTAS",
+          1
+         ]
+        ]
+       }
+      }
+     },
+     {
+      "titulo": "ESCRIBIR SU NOMBRE",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA ESCRIBIR EL NOMBRE DE UN PERSONAJE, LO DECIMOS DESPACIO, SÍLABA POR SÍLABA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "ESCRIBIMOS CADA SÍLABA EN ORDEN Y DESPUÉS LEEMOS TODO EL NOMBRE."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "silabas",
+       "p": {
+        "palabras": [
+         "GATO",
+         "PATO",
+         "RATÓN",
+         "PERRO"
+        ],
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "armar_x",
+       "p": {
+        "consigna": "ARMÁ EL NOMBRE DEL PERSONAJE: TOCÁ LAS SÍLABAS EN ORDEN.",
+        "items": [
+         {
+          "cons": "🐺 EL ANIMAL QUE SOPLA LAS CASAS.",
+          "piezas": [
+           "LO",
+           "BO"
+          ],
+          "junto": true,
+          "bien": "¡SÍ! LO-BO.",
+          "ayuda": "DECÍ LOBO DESPACIO."
+         },
+         {
+          "cons": "🪓 EL QUE SALVA A CAPERUCITA.",
+          "piezas": [
+           "CA",
+           "ZA",
+           "DOR"
+          ],
+          "junto": true,
+          "bien": "¡SÍ! CA-ZA-DOR.",
+          "ayuda": "DECÍ CAZADOR DESPACIO."
+         },
+         {
+          "cons": "👵 LA QUE ESTÁ EN LA CAMA.",
+          "piezas": [
+           "A",
+           "BUE",
+           "LA"
+          ],
+          "junto": true,
+          "bien": "¡SÍ! A-BUE-LA.",
+          "ayuda": "DECÍ ABUELA DESPACIO."
+         },
+         {
+          "cons": "🦢 EL QUE NACIÓ DISTINTO.",
+          "piezas": [
+           "PA",
+           "TI",
+           "TO"
+          ],
+          "junto": true,
+          "bien": "¡SÍ! PA-TI-TO.",
+          "ayuda": "DECÍ PATITO DESPACIO."
+         },
+         {
+          "cons": "🐱 EL QUE USA BOTAS.",
+          "piezas": [
+           "GA",
+           "TO"
+          ],
+          "junto": true,
+          "bien": "¡SÍ! GA-TO.",
+          "ayuda": "DECÍ GATO DESPACIO."
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LOS PERSONAJES",
+      "definicion": "SON LAS PERSONAS O LOS ANIMALES QUE HACEN COSAS EN EL CUENTO.",
+      "ejemplo": "EL LOBO Y LA ABUELA"
+     },
+     {
+      "concepto": "ESCRIBIR UN NOMBRE",
+      "definicion": "LO DECIMOS DESPACIO Y ESCRIBIMOS CADA SÍLABA EN ORDEN.",
+      "ejemplo": "CA, ZA, DOR: CAZADOR"
+     }
+    ]
+   }
   },
   "4": {
    "estilo": "primeros",
@@ -619,180 +1153,507 @@
     "recordar",
     "recordar",
     "aplicar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LEER CON EMOCIÓN",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CUANDO UNA FRASE TIENE ¡ !, LA LEEMOS CON EMOCIÓN: CON FUERZA, ALEGRÍA O SUSTO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "SI TIENE ¿ ?, ES UNA PREGUNTA Y LA LEEMOS PREGUNTANDO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "oracion",
+       "p": {
+        "modo": "signos",
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "oracion_x",
+       "p": {
+        "modo": "signos",
+        "may": true
+       }
+      }
+     },
+     {
+      "titulo": "¿QUIÉN LO DICE?",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EN LOS CUENTOS, LOS PERSONAJES HABLAN Y DICEN FRASES QUE RECORDAMOS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "PARA LEERLAS BIEN, PENSAMOS QUIÉN LO DICE Y CÓMO SE SIENTE."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "formato",
+       "p": {
+        "items": [
+         {
+          "tipo": "LO QUE DICE EL LOBO",
+          "partes": [
+           [
+            "QUIÉN HABLA",
+            "🐺 EL LOBO",
+            "font-weight:900",
+            "PRIMERO VEMOS QUIÉN HABLA: EL LOBO."
+           ],
+           [
+            "QUÉ DICE",
+            "¡SOPLARÉ Y SOPLARÉ, Y LA CASA TIRARÉ!",
+            "font-size:1.2em",
+            "DESPUÉS LEEMOS LO QUE DICE."
+           ],
+           [
+            "CÓMO LO DICE",
+            "CON FUERZA Y ENOJADO: TIENE ¡ !",
+            "",
+            "LOS SIGNOS ¡ ! NOS DICEN QUE LO LEEMOS CON FUERZA."
+           ]
+          ]
+         },
+         {
+          "tipo": "LO QUE DICE EL OSITO",
+          "partes": [
+           [
+            "QUIÉN HABLA",
+            "🐻 EL OSITO",
+            "font-weight:900",
+            "PRIMERO VEMOS QUIÉN HABLA: EL OSITO."
+           ],
+           [
+            "QUÉ DICE",
+            "¿QUIÉN SE COMIÓ MI SOPA?",
+            "font-size:1.2em",
+            "DESPUÉS LEEMOS LO QUE DICE."
+           ],
+           [
+            "CÓMO LO DICE",
+            "PREGUNTANDO, MUY SORPRENDIDO: TIENE ¿ ?",
+            "",
+            "LOS SIGNOS ¿ ? NOS DICEN QUE ES UNA PREGUNTA."
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "UNÍ CADA FRASE CON EL PERSONAJE QUE LA DICE.",
+        "items": [
+         {
+          "pares": [
+           [
+            "¡SOPLARÉ Y SOPLARÉ!",
+            "🐺 EL LOBO"
+           ],
+           [
+            "¿QUIÉN SE COMIÓ MI SOPA?",
+            "🐻 EL OSITO"
+           ],
+           [
+            "¡ESPEJITO, ESPEJITO!",
+            "👑 LA REINA"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "¡QUÉ OREJAS TAN GRANDES!",
+            "👧 CAPERUCITA"
+           ],
+           [
+            "¡NO SOY FEO, SOY UN CISNE!",
+            "🦢 EL PATITO"
+           ],
+           [
+            "¡QUIERO SER UN NENE DE VERDAD!",
+            "🤥 PINOCHO"
+           ]
+          ]
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LEER CON EMOCIÓN",
+      "definicion": "SI UNA FRASE TIENE ¡ !, LA LEEMOS CON FUERZA O CON ALEGRÍA.",
+      "ejemplo": "¡SOPLARÉ Y SOPLARÉ!"
+     },
+     {
+      "concepto": "QUIÉN LO DICE",
+      "definicion": "PARA LEER UNA FRASE DEL CUENTO PENSAMOS QUÉ PERSONAJE HABLA.",
+      "ejemplo": "EL OSITO: ¿QUIÉN SE COMIÓ MI SOPA?"
+     }
+    ]
+   }
   }
  },
  "act": {
   "1": [
    {
     "t": "multiple_choice",
-    "p": "¿DÓNDE ESTÁ EL TÍTULO DE UN CUENTO?",
+    "p": "[[escuchar:PINOCHO]] ESCUCHÁ EL TÍTULO Y TOCÁ LA TAPA QUE CORRESPONDE.",
     "o": [
-     "EN LA TAPA",
-     "AL FINAL",
-     "EN NINGÚN LADO"
+     "🤥 PINOCHO",
+     "🐱 EL GATO CON BOTAS",
+     "🦢 EL PATITO FEO"
     ],
     "r": {
-     "correcta": "EN LA TAPA"
+     "correcta": "🤥 PINOCHO"
     },
-    "e": "CON LETRAS GRANDES."
+    "e": "PI-NO-CHO: EL MUÑECO DE MADERA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "[[sopa]] ENCONTRÁ EN LA SOPA PERSONAJES QUE APARECEN EN LOS TÍTULOS: LOBO, OSOS, GATO Y PATITO.",
+    "o": [
+     "LOBO",
+     "OSOS",
+     "GATO",
+     "PATITO"
+    ],
+    "r": {
+     "correctas": [
+      "LOBO",
+      "OSOS",
+      "GATO",
+      "PATITO"
+     ]
+    },
+    "e": "SON PERSONAJES DE CUENTOS CONOCIDOS.",
+    "n": "recordar"
    },
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ TÍTULO TIENE UN LOBO Y UNA NENA?",
+    "p": "LA SEÑO MUESTRA UNA TAPA CON TRES OSOS Y UNA NENA DE PELO AMARILLO. ¿QUÉ TÍTULO TIENE?",
     "o": [
+     "RICITOS DE ORO",
      "CAPERUCITA ROJA",
-     "EL PATITO FEO",
-     "LOS TRES CHANCHITOS"
+     "BLANCANIEVES"
     ],
     "r": {
-     "correcta": "CAPERUCITA ROJA"
+     "correcta": "RICITOS DE ORO"
     },
-    "e": "CAPERUCITA SE ENCUENTRA AL LOBO."
+    "e": "LA NENA DE LOS TRES OSOS ES RICITOS DE ORO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE EL TÍTULO ESTÁ ABAJO DE TODO Y CHIQUITO. ¿DÓNDE ESTÁ DE VERDAD?",
+    "o": [
+     "ARRIBA, CON LETRAS GRANDES",
+     "EN LA ÚLTIMA PÁGINA",
+     "ADENTRO DEL DIBUJO"
+    ],
+    "r": {
+     "correcta": "ARRIBA, CON LETRAS GRANDES"
+    },
+    "e": "EL TÍTULO VA ARRIBA Y GRANDE EN LA TAPA.",
+    "n": "error"
    }
   ],
   "2": [
    {
     "t": "ordering",
-    "p": "ORDENÁ EL CUENTO.",
+    "p": "[[etapas]] ORDENÁ LO QUE PASA EN CAPERUCITA ROJA.",
     "o": [
-     "EL CAZADOR LAS SALVA",
-     "SALE DE SU CASA",
-     "SE ENCUENTRA AL LOBO"
+     "EL LOBO LLEGA A LO DE LA ABUELA",
+     "CAPERUCITA SALE DE SU CASA",
+     "EL CAZADOR LAS SALVA"
     ],
     "r": {
      "orden": [
-      "SALE DE SU CASA",
-      "SE ENCUENTRA AL LOBO",
+      "CAPERUCITA SALE DE SU CASA",
+      "EL LOBO LLEGA A LO DE LA ABUELA",
       "EL CAZADOR LAS SALVA"
      ]
     },
-    "e": "PRINCIPIO, MEDIO Y FINAL."
+    "e": "PRINCIPIO, PROBLEMA Y FINAL.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿ES DEL PRINCIPIO O DEL FINAL DEL CUENTO DE LOS TRES CHANCHITOS?",
+    "o": {
+     "elementos": [
+      "HACEN SUS CASAS",
+      "LA CASA DE LADRILLOS AGUANTA",
+      "SALEN DE LA CASA DE SU MAMÁ",
+      "EL LOBO SE VA"
+     ],
+     "categorias": [
+      "PRINCIPIO",
+      "FINAL"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "HACEN SUS CASAS": "PRINCIPIO",
+      "LA CASA DE LADRILLOS AGUANTA": "FINAL",
+      "SALEN DE LA CASA DE SU MAMÁ": "PRINCIPIO",
+      "EL LOBO SE VA": "FINAL"
+     }
+    },
+    "e": "AL PRINCIPIO SALEN Y HACEN LAS CASAS; AL FINAL LA DE LADRILLOS AGUANTA Y EL LOBO SE VA.",
+    "n": "analizar"
    },
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ PASA AL FINAL DE CAPERUCITA?",
+    "p": "EN EL PATITO FEO, ¿QUÉ PASA AL FINAL?",
     "o": [
-     "EL CAZADOR LAS SALVA",
-     "SALE DE SU CASA"
+     "EL PATITO ES UN CISNE HERMOSO",
+     "NACE EL PATITO",
+     "SE BURLAN DE ÉL"
     ],
     "r": {
-     "correcta": "EL CAZADOR LAS SALVA"
+     "correcta": "EL PATITO ES UN CISNE HERMOSO"
     },
-    "e": "ASÍ TERMINA."
+    "e": "AL FINAL DESCUBRE QUE ES UN CISNE.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "SOFI CONTÓ RICITOS DE ORO EMPEZANDO POR EL FINAL: «LOS OSOS LA DESPIERTAN». ¿QUÉ TENÍA QUE CONTAR PRIMERO?",
+    "o": [
+     "QUE RICITOS ENTRA A LA CASA",
+     "QUE SE ESCAPA",
+     "QUE LOS OSOS VUELVEN"
+    ],
+    "r": {
+     "correcta": "QUE RICITOS ENTRA A LA CASA"
+    },
+    "e": "PRIMERO, RICITOS ENTRA A LA CASA DE LOS OSOS.",
+    "n": "error"
    }
   ],
   "3": [
    {
-    "t": "multiple_choice",
-    "p": "¿QUIÉN ES UN PERSONAJE DE CAPERUCITA?",
-    "o": [
-     "EL LOBO",
-     "EL PATITO",
-     "EL CHANCHITO"
-    ],
-    "r": {
-     "correcta": "EL LOBO"
-    },
-    "e": "EL LOBO ESTÁ EN EL CUENTO."
-   },
-   {
     "t": "short_answer",
-    "p": "¿QUÉ LETRA FALTA? LO_O",
+    "p": "[[armar:LOBO:🐺]] ARMÁ EL NOMBRE DE ESTE PERSONAJE CON LAS LETRAS MEZCLADAS.",
     "o": {},
     "r": {
      "acepta": [
-      "B",
-      "b",
-      "B"
+      "LOBO",
+      "lobo",
+      "Lobo"
      ]
     },
-    "e": "LO-BO."
+    "e": "LO-BO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA PERSONAJE CON SU CUENTO.",
+    "o": {
+     "izquierda": [
+      "EL CAZADOR",
+      "LOS TRES OSOS",
+      "LA REINA"
+     ],
+     "derecha": [
+      "CAPERUCITA ROJA",
+      "RICITOS DE ORO",
+      "BLANCANIEVES"
+     ]
+    },
+    "r": {
+     "pares": {
+      "EL CAZADOR": "CAPERUCITA ROJA",
+      "LOS TRES OSOS": "RICITOS DE ORO",
+      "LA REINA": "BLANCANIEVES"
+     }
+    },
+    "e": "EL CAZADOR EN CAPERUCITA, LOS OSOS EN RICITOS, LA REINA EN BLANCANIEVES.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ LA SÍLABA QUE FALTA EN EL NOMBRE DE ESTE PERSONAJE 👵: A___LA",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "BUE",
+       "bue"
+      ]
+     ]
+    },
+    "e": "A-BUE-LA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "¿QUIÉNES SON PERSONAJES DE LOS TRES CHANCHITOS? TOCÁ TODOS.",
+    "o": [
+     "LOS CHANCHITOS",
+     "EL LOBO",
+     "EL CAZADOR",
+     "PINOCHO"
+    ],
+    "r": {
+     "correctas": [
+      "LOS CHANCHITOS",
+      "EL LOBO"
+     ]
+    },
+    "e": "EN ESE CUENTO ESTÁN LOS CHANCHITOS Y EL LOBO.",
+    "n": "aplicar"
    }
   ],
   "4": [
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ DICE CAPERUCITA?",
+    "p": "[[comparar]] DOS CHICOS ESCRIBIERON LO QUE DICE EL LOBO. ¿QUIÉN USÓ BIEN LOS SIGNOS?",
     "o": [
-     "¡QUÉ OJOS TAN GRANDES!",
-     "¡HOLA, PATITO!",
-     "¡A COMER!"
+     "¡SOPLARÉ Y SOPLARÉ!",
+     "SOPLARÉ Y SOPLARÉ!"
     ],
     "r": {
-     "correcta": "¡QUÉ OJOS TAN GRANDES!"
+     "correcta": "¡SOPLARÉ Y SOPLARÉ!"
     },
-    "e": "ES LA FRASE DEL CUENTO."
+    "e": "LOS SIGNOS VAN DE A DOS: UNO AL PRINCIPIO Y OTRO AL FINAL.",
+    "n": "analizar"
    },
    {
     "t": "multiple_choice",
-    "p": "LOS SIGNOS ¡ ! NOS DICEN QUE LEAMOS…",
+    "p": "[[escuchar:ESPEJITO]] ESCUCHÁ LA PALABRA DE LA FRASE FAMOSA Y TOCÁ QUIÉN LA DICE.",
     "o": [
-     "CON EMOCIÓN",
-     "EN SILENCIO",
-     "AL REVÉS"
+     "👑 LA REINA",
+     "🐺 EL LOBO",
+     "🐻 EL OSITO"
     ],
     "r": {
-     "correcta": "CON EMOCIÓN"
+     "correcta": "👑 LA REINA"
     },
-    "e": "ES UNA EXCLAMACIÓN."
+    "e": "LA REINA DE BLANCANIEVES LE HABLA AL ESPEJITO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ LOS SIGNOS QUE FALTAN: ___QUIÉN SE COMIÓ MI SOPA___",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "¿"
+      ],
+      [
+       "?"
+      ]
+     ]
+    },
+    "e": "ES UNA PREGUNTA: ¿ AL PRINCIPIO Y ? AL FINAL.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "SI UNA FRASE DICE ¡CORRAN, QUE VIENE EL LOBO!, ¿CÓMO LA LEEMOS?",
+    "o": [
+     "CON FUERZA Y SUSTO",
+     "BAJITO Y CON SUEÑO",
+     "PREGUNTANDO"
+    ],
+    "r": {
+     "correcta": "CON FUERZA Y SUSTO"
+    },
+    "e": "LOS SIGNOS ¡ ! Y EL SUSTO DEL CUENTO PIDEN FUERZA.",
+    "n": "aplicar"
    }
   ],
   "5": [
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CUÁNTOS CHANCHITOS HAY?",
+    "p": "[[escape]] ¿QUÉ CUENTO TIENE UN MUÑECO DE MADERA?",
     "o": [
-     "3",
-     "2",
-     "5"
+     "PINOCHO",
+     "EL PATITO FEO",
+     "RICITOS DE ORO"
     ],
     "r": {
-     "correcta": "3"
+     "correcta": "PINOCHO"
     },
-    "e": "LOS TRES CHANCHITOS.",
-    "tiempo": 30
+    "e": "PINOCHO ES EL MUÑECO DE MADERA.",
+    "n": "recordar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿QUÉ VA PRIMERO?",
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ LO QUE PASA EN EL PATITO FEO.",
     "o": [
-     "EL PRINCIPIO",
-     "EL FINAL"
+     "CRECE Y ES UN CISNE",
+     "NACE UN PATITO DISTINTO",
+     "LOS DEMÁS SE BURLAN"
     ],
     "r": {
-     "correcta": "EL PRINCIPIO"
+     "orden": [
+      "NACE UN PATITO DISTINTO",
+      "LOS DEMÁS SE BURLAN",
+      "CRECE Y ES UN CISNE"
+     ]
     },
-    "e": "PRINCIPIO, MEDIO Y FINAL.",
-    "tiempo": 30
+    "e": "PRINCIPIO, PROBLEMA Y FINAL.",
+    "n": "aplicar"
    },
    {
     "t": "short_answer",
-    "p": "RELÁMPAGO. ¿QUÉ LETRA FALTA? _OBO",
+    "p": "[[armar:OSO:🐻]] ARMÁ EL NOMBRE DE ESTE PERSONAJE DE RICITOS DE ORO.",
     "o": {},
     "r": {
      "acepta": [
-      "L",
-      "l",
-      "L"
+      "OSO",
+      "oso",
+      "Oso"
      ]
     },
-    "e": "LOBO.",
-    "tiempo": 30
+    "e": "O-SO.",
+    "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿PARA QUÉ TIENE OJOS GRANDES EL LOBO?",
-    "o": [
-     "PARA VERTE MEJOR",
-     "PARA COMER",
-     "PARA DORMIR"
-    ],
-    "r": {
-     "correcta": "PARA VERTE MEJOR"
+    "t": "classify",
+    "p": "[[esquema]] ¿LA FRASE ES UNA PREGUNTA O TIENE EMOCIÓN?",
+    "o": {
+     "elementos": [
+      "¿QUIÉN DUERME EN MI CAMA?",
+      "¡QUÉ DIENTES TAN GRANDES!",
+      "¿DÓNDE ESTÁ MI SILLA?",
+      "¡SOPLARÉ Y SOPLARÉ!"
+     ],
+     "categorias": [
+      "PREGUNTA ¿ ?",
+      "EMOCIÓN ¡ !"
+     ]
     },
-    "e": "ASÍ CONTESTA EL LOBO.",
-    "tiempo": 30
+    "r": {
+     "categorias": {
+      "¿QUIÉN DUERME EN MI CAMA?": "PREGUNTA ¿ ?",
+      "¡QUÉ DIENTES TAN GRANDES!": "EMOCIÓN ¡ !",
+      "¿DÓNDE ESTÁ MI SILLA?": "PREGUNTA ¿ ?",
+      "¡SOPLARÉ Y SOPLARÉ!": "EMOCIÓN ¡ !"
+     }
+    },
+    "e": "LAS QUE TIENEN ¿ ? PREGUNTAN; LAS QUE TIENEN ¡ ! TIENEN EMOCIÓN.",
+    "n": "aplicar"
    }
   ]
  },
@@ -801,209 +1662,232 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "EL TÍTULO ES…",
+    "p": "¿DÓNDE VA EL TÍTULO DE UN CUENTO?",
     "o": [
-     "EL NOMBRE DEL CUENTO",
-     "UN PERSONAJE",
-     "EL FINAL"
+     "ARRIBA EN LA TAPA, GRANDE",
+     "EN LA ÚLTIMA HOJA",
+     "EN EL DIBUJO"
     ],
     "r": {
-     "correcta": "EL NOMBRE DEL CUENTO"
+     "correcta": "ARRIBA EN LA TAPA, GRANDE"
     },
-    "e": "ESTÁ EN LA TAPA."
+    "e": "EL TÍTULO VA ARRIBA Y GRANDE.",
+    "n": "recordar"
    }
   ],
   [
    1,
    {
     "t": "multiple_choice",
-    "p": "¿CÓMO ES EL PATITO DEL TÍTULO?",
+    "p": "UNA TAPA TIENE UN GATO CON BOTAS ROJAS. ¿QUÉ TÍTULO TENDRÁ?",
     "o": [
-     "FEO",
-     "ROJO",
-     "GRANDE"
+     "EL GATO CON BOTAS",
+     "LOS TRES CHANCHITOS",
+     "PINOCHO"
     ],
     "r": {
-     "correcta": "FEO"
+     "correcta": "EL GATO CON BOTAS"
     },
-    "e": "EL PATITO FEO."
+    "e": "EL TÍTULO NOMBRA AL PERSONAJE.",
+    "n": "aplicar"
    }
   ],
   [
    1,
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ COLOR DICE EL TÍTULO DE CAPERUCITA?",
-    "o": [
-     "ROJA",
-     "AZUL",
-     "VERDE"
-    ],
-    "r": {
-     "correcta": "ROJA"
+    "t": "matching",
+    "p": "UNÍ CADA TÍTULO CON SU PERSONAJE.",
+    "o": {
+     "izquierda": [
+      "CAPERUCITA ROJA",
+      "RICITOS DE ORO",
+      "PINOCHO"
+     ],
+     "derecha": [
+      "LA NENA DE CAPA ROJA",
+      "LA NENA Y LOS TRES OSOS",
+      "EL MUÑECO DE MADERA"
+     ]
     },
-    "e": "CAPERUCITA ROJA."
+    "r": {
+     "pares": {
+      "CAPERUCITA ROJA": "LA NENA DE CAPA ROJA",
+      "RICITOS DE ORO": "LA NENA Y LOS TRES OSOS",
+      "PINOCHO": "EL MUÑECO DE MADERA"
+     }
+    },
+    "e": "CADA TÍTULO NOMBRA A SU PERSONAJE.",
+    "n": "aplicar"
    }
   ],
   [
    2,
    {
     "t": "ordering",
-    "p": "ORDENÁ.",
+    "p": "ORDENÁ LO QUE PASA EN LOS TRES CHANCHITOS.",
     "o": [
-     "EL LOBO CORRE",
-     "SALE DE SU CASA",
-     "EL CAZADOR LAS SALVA"
+     "EL LOBO SOPLA",
+     "HACEN SUS CASAS",
+     "LA CASA DE LADRILLOS AGUANTA"
     ],
     "r": {
      "orden": [
-      "SALE DE SU CASA",
-      "EL LOBO CORRE",
-      "EL CAZADOR LAS SALVA"
+      "HACEN SUS CASAS",
+      "EL LOBO SOPLA",
+      "LA CASA DE LADRILLOS AGUANTA"
      ]
     },
-    "e": "PRINCIPIO, MEDIO Y FINAL."
+    "e": "PRINCIPIO, PROBLEMA Y FINAL.",
+    "n": "aplicar"
    }
   ],
   [
    2,
    {
     "t": "multiple_choice",
-    "p": "¿CÓMO EMPIEZA CAPERUCITA?",
+    "p": "EN CAPERUCITA ROJA, ¿QUÉ PASA AL PRINCIPIO?",
     "o": [
-     "SALE DE SU CASA",
-     "EL CAZADOR LAS SALVA"
+     "CAPERUCITA SALE DE SU CASA",
+     "EL CAZADOR LAS SALVA",
+     "EL LOBO SE ESCONDE EN LA CAMA"
     ],
     "r": {
-     "correcta": "SALE DE SU CASA"
+     "correcta": "CAPERUCITA SALE DE SU CASA"
     },
-    "e": "ES EL PRINCIPIO."
+    "e": "AL PRINCIPIO SALE DE SU CASA CON LA CANASTA.",
+    "n": "aplicar"
    }
   ],
   [
    2,
    {
     "t": "multiple_choice",
-    "p": "TODO CUENTO TIENE PRINCIPIO, MEDIO Y…",
+    "p": "ANA DICE QUE EL FINAL DE UN CUENTO ES CUANDO APARECE EL PROBLEMA. ¿QUÉ PASA AL FINAL?",
     "o": [
-     "FINAL",
-     "TAPA",
-     "TÍTULO"
+     "EL PROBLEMA SE RESUELVE",
+     "APARECE EL PROBLEMA",
+     "CONOCEMOS A LOS PERSONAJES"
     ],
     "r": {
-     "correcta": "FINAL"
+     "correcta": "EL PROBLEMA SE RESUELVE"
     },
-    "e": "CÓMO TERMINA."
+    "e": "EL PROBLEMA VA EN EL MEDIO; AL FINAL SE RESUELVE.",
+    "n": "error"
    }
   ],
   [
    3,
    {
-    "t": "multiple_choice",
-    "p": "UN PERSONAJE ES…",
+    "t": "multi_select",
+    "p": "¿QUIÉNES SON PERSONAJES DE CAPERUCITA ROJA?",
     "o": [
-     "QUIEN HACE COSAS EN EL CUENTO",
-     "EL TÍTULO",
-     "LA TAPA"
+     "EL LOBO",
+     "LA ABUELA",
+     "LOS TRES OSOS",
+     "PINOCHO"
     ],
     "r": {
-     "correcta": "QUIEN HACE COSAS EN EL CUENTO"
+     "correctas": [
+      "EL LOBO",
+      "LA ABUELA"
+     ]
     },
-    "e": "COMO EL LOBO."
+    "e": "EN CAPERUCITA ESTÁN EL LOBO Y LA ABUELA.",
+    "n": "aplicar"
    }
   ],
   [
    3,
    {
     "t": "short_answer",
-    "p": "¿QUÉ LETRA FALTA? A_UELA",
+    "p": "ESCRIBÍ EL NOMBRE DEL ANIMAL QUE SOPLA LAS CASAS DE LOS CHANCHITOS.",
     "o": {},
     "r": {
      "acepta": [
-      "B",
-      "b",
-      "B"
+      "LOBO",
+      "lobo",
+      "Lobo",
+      "EL LOBO",
+      "el lobo"
      ]
     },
-    "e": "A-BUE-LA."
+    "e": "LO-BO.",
+    "n": "aplicar"
    }
   ],
   [
    3,
    {
-    "t": "multiple_choice",
-    "p": "¿QUIÉN SALVA A CAPERUCITA?",
+    "t": "ordering",
+    "p": "ORDENÁ LAS SÍLABAS PARA ESCRIBIR UN PERSONAJE DE CAPERUCITA.",
     "o": [
-     "EL CAZADOR",
-     "EL LOBO",
-     "EL PATITO"
+     "DOR",
+     "CA",
+     "ZA"
     ],
     "r": {
-     "correcta": "EL CAZADOR"
+     "orden": [
+      "CA",
+      "ZA",
+      "DOR"
+     ]
     },
-    "e": "AL FINAL."
+    "e": "CA-ZA-DOR.",
+    "n": "aplicar"
    }
   ],
   [
    4,
    {
     "t": "multiple_choice",
-    "p": "¿QUIÉN DICE ¡PARA VERTE MEJOR!?",
+    "p": "¿QUIÉN DICE «¡SOPLARÉ Y SOPLARÉ!»?",
     "o": [
      "EL LOBO",
-     "LA ABUELA",
+     "EL OSITO",
      "CAPERUCITA"
     ],
     "r": {
      "correcta": "EL LOBO"
     },
-    "e": "LE CONTESTA A CAPERUCITA."
+    "e": "LO DICE EL LOBO DE LOS TRES CHANCHITOS.",
+    "n": "recordar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ LOS SIGNOS: ___QUÉ BOCA TAN GRANDE___",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "¡"
+      ],
+      [
+       "!"
+      ]
+     ]
+    },
+    "e": "TIENE EMOCIÓN: ¡ AL PRINCIPIO Y ! AL FINAL.",
+    "n": "aplicar"
    }
   ],
   [
    4,
    {
     "t": "multiple_choice",
-    "p": "¿DÓNDE VA EL SIGNO ¡?",
+    "p": "TOMI LEYÓ «¡CUIDADO CON EL LOBO!» MUY BAJITO Y SIN GANAS. ¿CÓMO TENÍA QUE LEERLO?",
     "o": [
-     "AL PRINCIPIO",
-     "AL FINAL"
+     "CON FUERZA, COMO UN AVISO",
+     "PREGUNTANDO",
+     "CANTANDO"
     ],
     "r": {
-     "correcta": "AL PRINCIPIO"
+     "correcta": "CON FUERZA, COMO UN AVISO"
     },
-    "e": "¡ AL PRINCIPIO Y ! AL FINAL."
-   }
-  ],
-  [
-   4,
-   {
-    "t": "multiple_choice",
-    "p": "¿CUÁNTAS PALABRAS TIENE: ¡QUÉ OJOS TAN GRANDES!?",
-    "o": [
-     "4",
-     "3",
-     "5"
-    ],
-    "r": {
-     "correcta": "4"
-    },
-    "e": "QUÉ · OJOS · TAN · GRANDES."
-   }
-  ],
-  [
-   4,
-   {
-    "t": "multiple_choice",
-    "p": "UNA FRASE CON ¡ ! SE LEE…",
-    "o": [
-     "CON EMOCIÓN",
-     "MUY BAJITO"
-    ],
-    "r": {
-     "correcta": "CON EMOCIÓN"
-    },
-    "e": "ES UNA EXCLAMACIÓN."
+    "e": "LOS SIGNOS ¡ ! PIDEN LEER CON EMOCIÓN.",
+    "n": "error"
    }
   ]
  ]

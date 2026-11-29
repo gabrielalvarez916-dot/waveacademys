@@ -2,6 +2,7 @@
  "subject_id": "eee219b3-9188-4e94-be06-223054ed5a57",
  "tema": 5,
  "estilo": "primeros",
+ "actualizar_preguntas": true,
  "practica": "Práctica general: letras T, N y D",
  "examen_titulo": "Nivel jefe: letras T, N y D",
  "niveles": {
@@ -154,7 +155,129 @@
     "recordar",
     "recordar",
     "aplicar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LA T",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA T ES UNA LETRA NUEVA: SUENA CORTITO, COMO EL TIC TAC DEL RELOJ."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA PUNTA DE LA LENGUA TOCA ATRÁS DE LOS DIENTES Y SE SUELTA.",
+         "LA ESCUCHAMOS AL PRINCIPIO DE TORTUGA Y EN EL MEDIO DE PATO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "letras",
+       "p": {
+        "letras": [
+         "T"
+        ],
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "letras_x",
+       "p": {
+        "letras": [
+         "T"
+        ],
+        "modo": "dibujo",
+        "may": true
+       }
+      }
+     },
+     {
+      "titulo": "TA, TE, TI, TO, TU",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA T SE JUNTA CON CADA VOCAL Y FORMA UNA SÍLABA: TA, TE, TI, TO, TU."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "SE LEEN DE UN SOLO GOLPE, SIN CORTAR.",
+         "UNA PALABRA PUEDE TENER VARIAS: TO-MA-TE TIENE TO Y TE."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "SÍLABAS",
+        "items": [
+         {
+          "nombre": "TA, TE, TI, TO, TU",
+          "inicio": "JUNTAMOS LA T CON CADA VOCAL.",
+          "texto": "{{TA|T Y A: TA.}} · {{TE|T Y E: TE.}} · {{TI|T Y I: TI.}} · {{TO|T Y O: TO.}} · {{TU|T Y U: TU.}}",
+          "cierre": "TA, TE, TI, TO, TU.",
+          "cierre_txt": "CADA UNA SE LEE DE UN GOLPE."
+         },
+         {
+          "nombre": "EN PALABRAS",
+          "inicio": "BUSCAMOS SÍLABAS CON T EN PALABRAS.",
+          "texto": "{{TA|TA DE TAZA.}}ZA · PA{{TO|TO AL FINAL DE PATO.}} · {{TI|TI DE TIJERA.}}JERA",
+          "cierre": "LA T PUEDE ESTAR AL PRINCIPIO O EN EL MEDIO.",
+          "cierre_txt": "LAS SÍLABAS CON T APARECEN EN MUCHAS PALABRAS."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_x",
+       "p": {
+        "consigna": "MIRÁ EL DIBUJO Y ELEGÍ LA SÍLABA QUE FALTA.",
+        "items": [
+         {
+          "texto": "☕ [[TA/TO/TI]]ZA",
+          "bien": "¡SÍ! TA-ZA.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO."
+         },
+         {
+          "texto": "🦆 PA[[TO/TA/TE]]",
+          "bien": "¡SÍ! PA-TO.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO."
+         },
+         {
+          "texto": "🍅 [[TO/TA/TU]]MATE",
+          "bien": "¡SÍ! TO-MA-TE.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO."
+         },
+         {
+          "texto": "🐢 [[TOR/TAR/TUR]]TUGA",
+          "bien": "¡SÍ! TOR-TU-GA.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO."
+         },
+         {
+          "texto": "👢 BO[[TA/TO/TE]]",
+          "bien": "¡SÍ! BO-TA.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO."
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LA T",
+      "definicion": "ES LA LETRA QUE SUENA CORTITO, CON LA LENGUA ATRÁS DE LOS DIENTES.",
+      "ejemplo": "T DE TAZA"
+     },
+     {
+      "concepto": "SÍLABAS CON T",
+      "definicion": "LA T CON CADA VOCAL FORMA TA, TE, TI, TO, TU.",
+      "ejemplo": "PA-TO TERMINA CON TO"
+     }
+    ]
+   }
   },
   "2": {
    "estilo": "primeros",
@@ -309,7 +432,182 @@
     "recordar",
     "recordar",
     "aplicar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LA N Y LA D",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA N SUENA NNN POR LA NARIZ; LA D SUENA SUAVE, CON LA LENGUA EN LOS DIENTES."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "TAPATE LA NARIZ Y DECÍ NNN: ¡CASI NO SALE! ASÍ SABÉS QUE ES LA N."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "letras",
+       "p": {
+        "letras": [
+         "N",
+         "D"
+        ],
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "DECÍ CADA PALABRA. ¿EMPIEZA CON NNN O CON D?",
+        "cajas": [
+         "EMPIEZA CON N",
+         "EMPIEZA CON D"
+        ],
+        "cuantos": 6,
+        "items": [
+         [
+          "🪺 NIDO",
+          0
+         ],
+         [
+          "☁️ NUBE",
+          0
+         ],
+         [
+          "👃 NARIZ",
+          0
+         ],
+         [
+          "🎲 DADO",
+          1
+         ],
+         [
+          "☝️ DEDO",
+          1
+         ],
+         [
+          "🐬 DELFÍN",
+          1
+         ],
+         [
+          "🦖 DINOSAURIO",
+          1
+         ]
+        ]
+       }
+      }
+     },
+     {
+      "titulo": "NA, DA Y SUS AMIGAS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA N Y LA D TAMBIÉN SE JUNTAN CON LAS VOCALES: NA, NE, NI, NO, NU Y DA, DE, DI, DO, DU."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "NI-DO TIENE UNA DE CADA UNA: PRIMERO NI Y DESPUÉS DO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "SÍLABAS",
+        "items": [
+         {
+          "nombre": "CON N",
+          "inicio": "JUNTAMOS LA N CON LAS VOCALES.",
+          "texto": "{{NA|N Y A: NA.}} · {{NE|N Y E: NE.}} · {{NI|N Y I: NI.}} · {{NO|N Y O: NO.}} · {{NU|N Y U: NU.}}",
+          "cierre": "NA, NE, NI, NO, NU.",
+          "cierre_txt": "SE LEEN DE UN GOLPE."
+         },
+         {
+          "nombre": "CON D",
+          "inicio": "AHORA LA D CON LAS VOCALES.",
+          "texto": "{{DA|D Y A: DA.}} · {{DE|D Y E: DE.}} · {{DI|D Y I: DI.}} · {{DO|D Y O: DO.}} · {{DU|D Y U: DU.}}",
+          "cierre": "DA, DE, DI, DO, DU.",
+          "cierre_txt": "SE LEEN DE UN GOLPE."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "UNÍ CADA SÍLABA CON EL DIBUJO QUE EMPIEZA ASÍ.",
+        "items": [
+         {
+          "pares": [
+           [
+            "NI",
+            "🪺 NIDO"
+           ],
+           [
+            "DA",
+            "🎲 DADO"
+           ],
+           [
+            "NU",
+            "☁️ NUBE"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "DE",
+            "☝️ DEDO"
+           ],
+           [
+            "NA",
+            "👃 NARIZ"
+           ],
+           [
+            "DI",
+            "🦖 DINOSAURIO"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "DO",
+            "🍩 DONA"
+           ],
+           [
+            "NU",
+            "☁️ NUBE"
+           ],
+           [
+            "DE",
+            "🐬 DELFÍN"
+           ]
+          ]
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LA N",
+      "definicion": "ES LA LETRA QUE SUENA NNN, CON EL AIRE POR LA NARIZ.",
+      "ejemplo": "N DE NIDO"
+     },
+     {
+      "concepto": "LA D",
+      "definicion": "ES LA LETRA QUE SUENA SUAVE, CON LA LENGUA EN LOS DIENTES.",
+      "ejemplo": "D DE DEDO"
+     }
+    ]
+   }
   },
   "3": {
    "estilo": "primeros",
@@ -464,7 +762,136 @@
     "aplicar",
     "aplicar",
     "recordar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "PALABRAS DE LA HUERTA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CON T, N Y D LEEMOS MUCHAS PALABRAS NUEVAS, SÍLABA POR SÍLABA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA PRIMERA VEZ LEEMOS DESPACIO; LA SEGUNDA, MÁS RÁPIDO Y TODO JUNTO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "silabas",
+       "p": {
+        "palabras": [
+         "TOMATE",
+         "NUBE",
+         "LUNA",
+         "HELADO",
+         "PATO"
+        ],
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "JUNTÁ LAS SÍLABAS Y ELEGÍ LA PALABRA QUE SE FORMA.",
+        "items": [
+         {
+          "cons": "<b>NI + DO</b>",
+          "ops": [
+           "NIDO",
+           "DONI",
+           "NADO"
+          ],
+          "bien": "¡SÍ! NI-DO: NIDO 🪺.",
+          "ayuda": "LEÉ PRIMERO NI Y DESPUÉS DO."
+         },
+         {
+          "cons": "<b>DA + DO</b>",
+          "ops": [
+           "DADO",
+           "DEDO",
+           "DODA"
+          ],
+          "bien": "¡SÍ! DA-DO: DADO 🎲.",
+          "ayuda": "LEÉ PRIMERO DA Y DESPUÉS DO."
+         },
+         {
+          "cons": "<b>TO + DO</b>",
+          "ops": [
+           "TODO",
+           "DOTO",
+           "TOTO"
+          ],
+          "bien": "¡SÍ! TO-DO: TODO.",
+          "ayuda": "LEÉ PRIMERO TO Y DESPUÉS DO."
+         },
+         {
+          "cons": "<b>MO + NO</b>",
+          "ops": [
+           "MONO",
+           "NOMO",
+           "MOTO"
+          ],
+          "bien": "¡SÍ! MO-NO: MONO 🐒.",
+          "ayuda": "LEÉ PRIMERO MO Y DESPUÉS NO."
+         },
+         {
+          "cons": "<b>NU + DO</b>",
+          "ops": [
+           "NUDO",
+           "DUNO",
+           "NUBE"
+          ],
+          "bien": "¡SÍ! NU-DO: NUDO 🪢.",
+          "ayuda": "LEÉ PRIMERO NU Y DESPUÉS DO."
+         }
+        ]
+       }
+      }
+     },
+     {
+      "titulo": "LEER UNA ORACIÓN",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UNA ORACIÓN JUNTA PALABRAS QUE CUENTAN ALGO: QUIÉN ES Y QUÉ HACE."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LEEMOS UNA PALABRA POR VEZ Y DESPUÉS TODA LA ORACIÓN, SIN APURARNOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "oracion",
+       "p": {
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "oracion_x",
+       "p": {
+        "may": true
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LEER DOS VECES",
+      "definicion": "PRIMERO LEEMOS DESPACIO Y DESPUÉS MÁS RÁPIDO, TODO JUNTO.",
+      "ejemplo": "NI… DO → NIDO"
+     },
+     {
+      "concepto": "LA ORACIÓN",
+      "definicion": "CUENTA QUIÉN ES Y QUÉ HACE, CON PALABRAS SEPARADAS POR ESPACIOS.",
+      "ejemplo": "EL PATO NADA."
+     }
+    ]
+   }
   },
   "4": {
    "estilo": "primeros",
@@ -619,207 +1046,177 @@
     "aplicar",
     "aplicar",
     "aplicar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "ESCRIBIR CON T, N Y D",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA ESCRIBIR, DECIMOS LA PALABRA DESPACIO Y PONEMOS UNA LETRA POR CADA SONIDO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "AL TERMINAR, LEEMOS LO QUE ESCRIBIMOS PARA VER SI ESTÁ COMPLETO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "armar_palabra",
+       "p": {
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "armar_palabra_x",
+       "p": {
+        "may": true
+       }
+      }
+     },
+     {
+      "titulo": "¿T O D?",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA T Y LA D SE PARECEN, PERO LA T SUENA MÁS FUERTE Y LA D MÁS SUAVE."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "DECÍ LA PALABRA DESPACIO Y ESCUCHÁ: PA-TO TIENE T; DA-DO TIENE D."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "silabas",
+       "p": {
+        "palabras": [
+         "ZAPATO",
+         "HELADO",
+         "TORTUGA",
+         "PATO"
+        ],
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_x",
+       "p": {
+        "consigna": "DECÍ LA PALABRA DESPACIO. ¿VA CON T O CON D?",
+        "items": [
+         {
+          "texto": "🎲 DA[[DO/TO]]",
+          "bien": "¡SÍ! DA-DO.",
+          "ayuda": "¿SUENA FUERTE COMO TO O SUAVE COMO DO?"
+         },
+         {
+          "texto": "☝️ DE[[DO/TO]]",
+          "bien": "¡SÍ! DE-DO.",
+          "ayuda": "¿SUENA FUERTE COMO TO O SUAVE COMO DO?"
+         },
+         {
+          "texto": "🦆 PA[[TO/DO]]",
+          "bien": "¡SÍ! PA-TO.",
+          "ayuda": "¿SUENA FUERTE COMO TO O SUAVE COMO DO?"
+         },
+         {
+          "texto": "☕ [[TA/DA]]ZA",
+          "bien": "¡SÍ! TA-ZA.",
+          "ayuda": "¿SUENA FUERTE COMO TA O SUAVE COMO DA?"
+         },
+         {
+          "texto": "🍦 HELA[[DO/TO]]",
+          "bien": "¡SÍ! HE-LA-DO.",
+          "ayuda": "¿SUENA FUERTE COMO TO O SUAVE COMO DO?"
+         },
+         {
+          "texto": "👢 BO[[TA/DA]]",
+          "bien": "¡SÍ! BO-TA.",
+          "ayuda": "¿SUENA FUERTE COMO TA O SUAVE COMO DA?"
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "ESCRIBIR",
+      "definicion": "ES PONER UNA LETRA POR CADA SONIDO, EN ORDEN, Y DESPUÉS LEER.",
+      "ejemplo": "NNN-I-D-O: NIDO"
+     },
+     {
+      "concepto": "T O D",
+      "definicion": "LA T SUENA FUERTE Y CORTITO; LA D SUENA MÁS SUAVE.",
+      "ejemplo": "PATO CON T, DADO CON D"
+     }
+    ]
+   }
   }
  },
  "act": {
   "1": [
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA EMPIEZA CON T?",
+    "p": "[[escuchar:TAZA]] ESCUCHÁ LA PALABRA Y TOCÁ EL DIBUJO QUE CORRESPONDE.",
     "o": [
-     "TAPA",
-     "DADO",
-     "NIDO"
+     "☕ TAZA",
+     "🦆 PATO",
+     "☁️ NUBE"
     ],
     "r": {
-     "correcta": "TAPA"
+     "correcta": "☕ TAZA"
     },
-    "e": "T DE TAPA."
+    "e": "TA-ZA: EMPIEZA CON T.",
+    "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "¿CÓMO SE LEE T CON O?",
-    "o": [
-     "TO",
-     "OT",
-     "DO"
-    ],
-    "r": {
-     "correcta": "TO"
+    "t": "classify",
+    "p": "[[esquema]] DECÍ CADA PALABRA: ¿LA T ESTÁ AL PRINCIPIO O EN EL MEDIO?",
+    "o": {
+     "elementos": [
+      "TAZA",
+      "PATO",
+      "TOMATE",
+      "BOTA"
+     ],
+     "categorias": [
+      "AL PRINCIPIO",
+      "EN EL MEDIO"
+     ]
     },
-    "e": "T Y O: TO."
-   }
-  ],
-  "2": [
-   {
-    "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA EMPIEZA CON N?",
-    "o": [
-     "NUDO",
-     "DEDO",
-     "TELA"
-    ],
     "r": {
-     "correcta": "NUDO"
+     "categorias": {
+      "TAZA": "AL PRINCIPIO",
+      "PATO": "EN EL MEDIO",
+      "TOMATE": "AL PRINCIPIO",
+      "BOTA": "EN EL MEDIO"
+     }
     },
-    "e": "N DE NUDO."
+    "e": "TAZA Y TOMATE EMPIEZAN CON T; EN PATO Y BOTA ESTÁ EN EL MEDIO.",
+    "n": "analizar"
    },
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA EMPIEZA CON D?",
-    "o": [
-     "MANO",
-     "DAMA",
-     "LUNA"
-    ],
-    "r": {
-     "correcta": "DAMA"
-    },
-    "e": "D DE DAMA."
-   }
-  ],
-  "3": [
-   {
-    "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA FORMAN LU Y NA?",
-    "o": [
-     "LUNA",
-     "NALU",
-     "LANA"
-    ],
-    "r": {
-     "correcta": "LUNA"
-    },
-    "e": "LU-NA."
-   },
-   {
-    "t": "multiple_choice",
-    "p": "¿CUÁNTAS PALABRAS TIENE: EL PATO TOMA SOPA?",
-    "o": [
-     "4",
-     "3",
-     "5"
-    ],
-    "r": {
-     "correcta": "4"
-    },
-    "e": "EL · PATO · TOMA · SOPA."
-   }
-  ],
-  "4": [
-   {
-    "t": "short_answer",
-    "p": "¿QUÉ LETRA FALTA? DE_O",
+    "t": "fill_blank",
+    "p": "COMPLETÁ LA FILA DE SÍLABAS CON T: TA, TE, ___, TO, TU",
     "o": {},
     "r": {
-     "acepta": [
-      "D",
-      "d",
-      "D"
+     "huecos": [
+      [
+       "TI",
+       "ti"
+      ]
      ]
     },
-    "e": "DEDO."
-   },
-   {
-    "t": "ordering",
-    "p": "ORDENÁ LAS SÍLABAS DE TOMATE.",
-    "o": [
-     "TE",
-     "TO",
-     "MA"
-    ],
-    "r": {
-     "orden": [
-      "TO",
-      "MA",
-      "TE"
-     ]
-    },
-    "e": "TO-MA-TE."
-   }
-  ],
-  "5": [
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CUÁL ES LA N?",
-    "o": [
-     "N",
-     "M",
-     "D"
-    ],
-    "r": {
-     "correcta": "N"
-    },
-    "e": "N DE NIDO.",
-    "tiempo": 30
+    "e": "TA, TE, TI, TO, TU.",
+    "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿QUÉ PALABRA ES? DA-DO",
-    "o": [
-     "DADO",
-     "TODO",
-     "NADA"
-    ],
-    "r": {
-     "correcta": "DADO"
-    },
-    "e": "DA-DO.",
-    "tiempo": 30
-   },
-   {
-    "t": "short_answer",
-    "p": "RELÁMPAGO. ¿QUÉ LETRA FALTA? PA_O",
-    "o": {},
-    "r": {
-     "acepta": [
-      "T",
-      "t",
-      "T"
-     ]
-    },
-    "e": "PATO.",
-    "tiempo": 30
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CUÁL ES UNA SÍLABA CON D?",
-    "o": [
-     "DI",
-     "TI",
-     "NI"
-    ],
-    "r": {
-     "correcta": "DI"
-    },
-    "e": "D E I.",
-    "tiempo": 30
-   }
-  ]
- },
- "examen": [
-  [
-   1,
-   {
-    "t": "multiple_choice",
-    "p": "¿CON QUÉ LETRA EMPIEZA TELA?",
-    "o": [
-     "T",
-     "D",
-     "N"
-    ],
-    "r": {
-     "correcta": "T"
-    },
-    "e": "T DE TELA."
-   }
-  ],
-  [
-   1,
-   {
-    "t": "multiple_choice",
-    "p": "¿CUÁNTAS T TIENE TOMATE?",
+    "p": "TOMI DICE QUE TOMATE TIENE UNA SOLA SÍLABA CON T. ¿CUÁNTAS TIENE?",
     "o": [
      "2",
      "1",
@@ -828,185 +1225,516 @@
     "r": {
      "correcta": "2"
     },
-    "e": "TO-MA-TE."
+    "e": "TO-MA-TE: TO Y TE, DOS SÍLABAS CON T.",
+    "n": "error"
+   }
+  ],
+  "2": [
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA SÍLABA CON LA PALABRA QUE EMPIEZA ASÍ.",
+    "o": {
+     "izquierda": [
+      "NI",
+      "DA",
+      "NU"
+     ],
+     "derecha": [
+      "🪺 NIDO",
+      "🎲 DADO",
+      "☁️ NUBE"
+     ]
+    },
+    "r": {
+     "pares": {
+      "NI": "🪺 NIDO",
+      "DA": "🎲 DADO",
+      "NU": "☁️ NUBE"
+     }
+    },
+    "e": "NI DE NIDO, DA DE DADO, NU DE NUBE.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] DOS CHICOS LEYERON LA PALABRA DEL DIBUJO ☝️. ¿QUIÉN LA LEYÓ BIEN?",
+    "o": [
+     "DEDO",
+     "TETO"
+    ],
+    "r": {
+     "correcta": "DEDO"
+    },
+    "e": "DE-DO SE DICE SUAVE, CON D.",
+    "n": "analizar"
+   },
+   {
+    "t": "classify",
+    "p": "DECÍ CADA PALABRA Y UBICALA SEGÚN SU PRIMER SONIDO.",
+    "o": {
+     "elementos": [
+      "NARIZ",
+      "DEDO",
+      "NUBE",
+      "DADO"
+     ],
+     "categorias": [
+      "CON N",
+      "CON D"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "NARIZ": "CON N",
+      "DEDO": "CON D",
+      "NUBE": "CON N",
+      "DADO": "CON D"
+     }
+    },
+    "e": "NARIZ Y NUBE CON N; DEDO Y DADO CON D.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "LUCÍA DICE QUE NIDO EMPIEZA CON D. ¿CON QUÉ SONIDO EMPIEZA?",
+    "o": [
+     "NNN",
+     "D",
+     "MMM"
+    ],
+    "r": {
+     "correcta": "NNN"
+    },
+    "e": "NI-DO: EMPIEZA CON N Y TERMINA CON DO.",
+    "n": "error"
+   }
+  ],
+  "3": [
+   {
+    "t": "numeric",
+    "p": "[[silabas:TOMATE:🍅]] DECÍ TOMATE DESPACIO Y APLAUDÍ UNA VEZ POR SÍLABA. ¿CUÁNTAS TIENE?",
+    "o": {},
+    "r": {
+     "acepta": [
+      3
+     ]
+    },
+    "e": "TO-MA-TE: 3 SÍLABAS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tokens",
+    "p": "[[oracion:QUIÉN,QUÉ HACE,QUÉ]] ARMÁ UNA ORACIÓN CON LAS FICHAS: QUIÉN, QUÉ HACE Y QUÉ COSA.",
+    "o": {
+     "fichas": [
+      "SOPA",
+      "EL PATO",
+      "TOMA"
+     ]
+    },
+    "r": {
+     "soluciones": [
+      [
+       "EL PATO",
+       "TOMA",
+       "SOPA"
+      ]
+     ]
+    },
+    "e": "EL PATO TOMA SOPA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "SI JUNTÁS NU Y BE, ¿QUÉ PALABRA SE FORMA?",
+    "o": [
+     "NUBE",
+     "BENU",
+     "NUDO"
+    ],
+    "r": {
+     "correcta": "NUBE"
+    },
+    "e": "NU-BE: NUBE.",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "¿CUÁNTAS PALABRAS TIENE ESTA ORACIÓN: LA NENA TOMA TÉ?",
+    "o": {},
+    "r": {
+     "acepta": [
+      4
+     ]
+    },
+    "e": "LA / NENA / TOMA / TÉ: 4 PALABRAS.",
+    "n": "aplicar"
+   }
+  ],
+  "4": [
+   {
+    "t": "short_answer",
+    "p": "[[armar:NIDO:🪺]] ARMÁ LA PALABRA DEL DIBUJO CON LAS LETRAS MEZCLADAS.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "NIDO",
+      "nido",
+      "Nido"
+     ]
+    },
+    "e": "NI-DO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:1,0,h,4;0,1,v,4;5,0,h,4]] COMPLETÁ EL CRUCIGRAMA CON EL NOMBRE DE CADA DIBUJO. 1) 🎲 ___ 2) 🦆 ___ 3) ☁️ ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "DADO",
+       "dado"
+      ],
+      [
+       "PATO",
+       "pato"
+      ],
+      [
+       "NUBE",
+       "nube"
+      ]
+     ]
+    },
+    "e": "DADO, PATO Y NUBE.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "¿QUÉ SÍLABA FALTA EN EL NOMBRE DEL DIBUJO ☝️? DE___",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "DO",
+       "do"
+      ]
+     ]
+    },
+    "e": "DE-DO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "SOFI QUISO ESCRIBIR DADO Y ESCRIBIÓ DATO. ¿QUÉ SE CONFUNDIÓ?",
+    "o": [
+     "PUSO T EN VEZ DE D",
+     "PUSO A EN VEZ DE O",
+     "NO SE CONFUNDIÓ"
+    ],
+    "r": {
+     "correcta": "PUSO T EN VEZ DE D"
+    },
+    "e": "DA-DO SUENA SUAVE: VA CON D.",
+    "n": "error"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] ¿QUÉ PALABRA EMPIEZA CON EL MISMO SONIDO QUE TOMATE?",
+    "o": [
+     "TAZA",
+     "DEDO",
+     "NUBE"
+    ],
+    "r": {
+     "correcta": "TAZA"
+    },
+    "e": "TOMATE Y TAZA EMPIEZAN CON T.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[escuchar:DADO]] ESCUCHÁ LA PALABRA Y TOCÁ SU DIBUJO.",
+    "o": [
+     "🎲 DADO",
+     "☝️ DEDO",
+     "🪺 NIDO"
+    ],
+    "r": {
+     "correcta": "🎲 DADO"
+    },
+    "e": "DA-DO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "short_answer",
+    "p": "[[armar:BOTA:👢]] ARMÁ LA PALABRA DEL DIBUJO.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "BOTA",
+      "bota",
+      "Bota"
+     ]
+    },
+    "e": "BO-TA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿LA SÍLABA TIENE T, N O D? UBICALA.",
+    "o": {
+     "elementos": [
+      "TU",
+      "NE",
+      "DI",
+      "TA",
+      "NO",
+      "DE"
+     ],
+     "categorias": [
+      "CON T",
+      "CON N",
+      "CON D"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "TU": "CON T",
+      "NE": "CON N",
+      "DI": "CON D",
+      "TA": "CON T",
+      "NO": "CON N",
+      "DE": "CON D"
+     }
+    },
+    "e": "TU Y TA CON T; NE Y NO CON N; DI Y DE CON D.",
+    "n": "aplicar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "¿CUÁL DE ESTAS PALABRAS EMPIEZA CON T?",
+    "o": [
+     "TORTUGA",
+     "DEDO",
+     "NUBE"
+    ],
+    "r": {
+     "correcta": "TORTUGA"
+    },
+    "e": "TOR-TU-GA EMPIEZA CON T.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ: ___, TE, TI, TO, TU",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "TA",
+       "ta"
+      ]
+     ]
+    },
+    "e": "TA, TE, TI, TO, TU.",
+    "n": "aplicar"
    }
   ],
   [
    1,
    {
     "t": "multiple_choice",
-    "p": "¿CÓMO SE LEE T CON U?",
+    "p": "PEDRO DICE QUE EN PATO NO HAY NINGUNA T. ¿DÓNDE ESTÁ LA T?",
     "o": [
-     "TU",
-     "UT",
-     "DU"
+     "EN LA SÍLABA TO",
+     "EN LA SÍLABA PA",
+     "NO TIENE"
     ],
     "r": {
-     "correcta": "TU"
+     "correcta": "EN LA SÍLABA TO"
     },
-    "e": "T Y U: TU."
+    "e": "PA-TO: LA T ESTÁ EN TO.",
+    "n": "error"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "classify",
+    "p": "UBICÁ CADA PALABRA SEGÚN SU PRIMER SONIDO.",
+    "o": {
+     "elementos": [
+      "NIDO",
+      "DADO",
+      "NUBE",
+      "DEDO"
+     ],
+     "categorias": [
+      "CON N",
+      "CON D"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "NIDO": "CON N",
+      "DADO": "CON D",
+      "NUBE": "CON N",
+      "DEDO": "CON D"
+     }
+    },
+    "e": "NIDO Y NUBE CON N; DADO Y DEDO CON D.",
+    "n": "aplicar"
    }
   ],
   [
    2,
    {
     "t": "multiple_choice",
-    "p": "¿CON QUÉ LETRA EMPIEZA NENE?",
+    "p": "¿CÓMO SE LEEN JUNTAS LA D Y LA I?",
     "o": [
-     "N",
-     "M",
-     "D"
+     "DI",
+     "ID",
+     "NI"
     ],
     "r": {
-     "correcta": "N"
+     "correcta": "DI"
     },
-    "e": "N DE NENE."
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "¿CON QUÉ LETRA EMPIEZA DEDO?",
-    "o": [
-     "D",
-     "T",
-     "N"
-    ],
-    "r": {
-     "correcta": "D"
-    },
-    "e": "D DE DEDO."
+    "e": "D Y I: DI.",
+    "n": "aplicar"
    }
   ],
   [
    2,
    {
     "t": "short_answer",
-    "p": "ESCRIBÍ D CON A.",
+    "p": "ESCRIBÍ LA SÍLABA QUE SE FORMA CON LA N Y LA O.",
     "o": {},
     "r": {
      "acepta": [
-      "DA",
-      "da",
-      "Da"
+      "NO",
+      "no"
      ]
     },
-    "e": "D Y A: DA."
+    "e": "N Y O: NO.",
+    "n": "aplicar"
    }
   ],
   [
    3,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA DICE NI-DO?",
+    "p": "SI JUNTÁS DA Y DO, ¿QUÉ PALABRA SE FORMA?",
     "o": [
-     "NIDO",
-     "DINO",
-     "NUDO"
+     "DADO",
+     "DEDO",
+     "TODO"
     ],
     "r": {
-     "correcta": "NIDO"
+     "correcta": "DADO"
     },
-    "e": "NI-DO."
+    "e": "DA-DO: DADO.",
+    "n": "aplicar"
    }
   ],
   [
    3,
-   {
-    "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA FORMAN MO Y TO?",
-    "o": [
-     "MOTO",
-     "TOMO",
-     "MONO"
-    ],
-    "r": {
-     "correcta": "MOTO"
-    },
-    "e": "MO-TO."
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "EN: EL PATO TOMA SOPA, ¿QUÉ TOMA EL PATO?",
-    "o": [
-     "SOPA",
-     "TÉ",
-     "AGUA"
-    ],
-    "r": {
-     "correcta": "SOPA"
-    },
-    "e": "LO DICE LA ORACIÓN."
-   }
-  ],
-  [
-   4,
-   {
-    "t": "short_answer",
-    "p": "¿QUÉ LETRA FALTA? MA_O",
-    "o": {},
-    "r": {
-     "acepta": [
-      "N",
-      "n",
-      "N"
-     ]
-    },
-    "e": "MANO."
-   }
-  ],
-  [
-   4,
-   {
-    "t": "short_answer",
-    "p": "¿QUÉ LETRA FALTA? _APA",
-    "o": {},
-    "r": {
-     "acepta": [
-      "T",
-      "t",
-      "T"
-     ]
-    },
-    "e": "TAPA."
-   }
-  ],
-  [
-   4,
    {
     "t": "ordering",
-    "p": "ORDENÁ LAS SÍLABAS DE DADO.",
+    "p": "ORDENÁ LAS PALABRAS PARA ARMAR LA ORACIÓN.",
     "o": [
-     "DO",
-     "DA"
+     "SOPA",
+     "PATO",
+     "EL",
+     "TOMA"
     ],
     "r": {
      "orden": [
-      "DA",
-      "DO"
+      "EL",
+      "PATO",
+      "TOMA",
+      "SOPA"
      ]
     },
-    "e": "DA-DO."
+    "e": "EL PATO TOMA SOPA.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "numeric",
+    "p": "¿CUÁNTAS SÍLABAS TIENE TORTUGA? DECILA DESPACIO.",
+    "o": {},
+    "r": {
+     "acepta": [
+      3
+     ]
+    },
+    "e": "TOR-TU-GA: 3.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ LA LETRA QUE FALTA: NI___O (DONDE VIVEN LOS POLLITOS)",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "D",
+       "d"
+      ]
+     ]
+    },
+    "e": "NIDO.",
+    "n": "aplicar"
    }
   ],
   [
    4,
    {
     "t": "multiple_choice",
-    "p": "¿CÓMO SE ESCRIBE BIEN?",
+    "p": "MATI ESCRIBIÓ PADO PARA DECIR PATO. ¿QUÉ LETRA TENÍA QUE PONER?",
     "o": [
-     "NIDO",
-     "NITO",
-     "MIDO"
+     "T",
+     "D",
+     "N"
     ],
     "r": {
-     "correcta": "NIDO"
+     "correcta": "T"
     },
-    "e": "NI-DO."
+    "e": "PA-TO SUENA FUERTE: VA CON T.",
+    "n": "error"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "short_answer",
+    "p": "ESCRIBÍ LA PALABRA QUE SE FORMA CON TO Y DO.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "TODO",
+      "todo",
+      "Todo"
+     ]
+    },
+    "e": "TO-DO: TODO.",
+    "n": "aplicar"
    }
   ]
  ]
