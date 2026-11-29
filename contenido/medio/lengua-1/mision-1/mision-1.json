@@ -2,6 +2,7 @@
  "subject_id": "eee219b3-9188-4e94-be06-223054ed5a57",
  "tema": 1,
  "estilo": "primeros",
+ "actualizar_preguntas": true,
  "practica": "Práctica general: mi nombre y los nombres del grado",
  "examen_titulo": "Nivel jefe: mi nombre y los nombres del grado",
  "niveles": {
@@ -158,7 +159,194 @@
     "recordar",
     "aplicar",
     "recordar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LEER UN CARTEL",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UN NOMBRE SE ESCRIBE CON LETRAS PUESTAS EN UN ORDEN QUE NO CAMBIA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "PARA LEERLO, DECIMOS EL SONIDO DE CADA LETRA, DE IZQUIERDA A DERECHA.",
+         "SI CAMBIA UNA SOLA LETRA, CAMBIA EL NOMBRE: LEO NO ES LEA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "armar_palabra",
+       "p": {
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "LEÉ LAS PISTAS Y TOCÁ EL CARTEL QUE CORRESPONDE.",
+        "items": [
+         {
+          "cons": "EMPIEZA CON <b>LLL</b> Y TERMINA CON <b>O</b>. ¿QUÉ CARTEL ES?",
+          "ops": [
+           "LEO",
+           "LEA",
+           "TEO"
+          ],
+          "bien": "¡SÍ! LLL-E-O: LEO.",
+          "ayuda": "MIRÁ LA PRIMERA Y LA ÚLTIMA LETRA DE CADA CARTEL."
+         },
+         {
+          "cons": "EMPIEZA CON <b>MMM</b> Y TERMINA CON <b>A</b>. ¿QUÉ CARTEL ES?",
+          "ops": [
+           "MÍA",
+           "LÍA",
+           "MAX"
+          ],
+          "bien": "¡SÍ! MMM-Í-A: MÍA.",
+          "ayuda": "MIRÁ LA PRIMERA Y LA ÚLTIMA LETRA DE CADA CARTEL."
+         },
+         {
+          "cons": "EMPIEZA CON <b>T</b> Y TERMINA CON <b>A</b>. ¿QUÉ CARTEL ES?",
+          "ops": [
+           "TINA",
+           "TEO",
+           "NINA"
+          ],
+          "bien": "¡SÍ! T-I-NNN-A: TINA.",
+          "ayuda": "MIRÁ LA PRIMERA Y LA ÚLTIMA LETRA DE CADA CARTEL."
+         },
+         {
+          "cons": "EMPIEZA CON <b>SSS</b> Y TERMINA CON <b>LLL</b>. ¿QUÉ CARTEL ES?",
+          "ops": [
+           "SOL",
+           "SOFI",
+           "GIL"
+          ],
+          "bien": "¡SÍ! SSS-O-LLL: SOL.",
+          "ayuda": "MIRÁ LA PRIMERA Y LA ÚLTIMA LETRA DE CADA CARTEL."
+         },
+         {
+          "cons": "EMPIEZA CON <b>A</b> Y TERMINA CON <b>A</b>. ¿QUÉ CARTEL ES?",
+          "ops": [
+           "ALMA",
+           "ABRIL",
+           "IVÁN"
+          ],
+          "bien": "¡SÍ! A-LLL-MMM-A: ALMA.",
+          "ayuda": "MIRÁ LA PRIMERA Y LA ÚLTIMA LETRA DE CADA CARTEL."
+         }
+        ]
+       }
+      }
+     },
+     {
+      "titulo": "LARGOS Y CORTOS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UN NOMBRE ES LARGO SI TIENE MUCHAS LETRAS Y CORTO SI TIENE POCAS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "PARA SABERLO, CONTAMOS LAS LETRAS CON EL DEDO, UNA POR UNA.",
+         "OJO: UN NOMBRE LARGO NO ES DE LA PERSONA MÁS ALTA NI DE LA MÁS GRANDE."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "CARTELES",
+        "items": [
+         {
+          "nombre": "PAZ, VALENTINA Y JOAQUÍN",
+          "inicio": "MIRAMOS TRES CARTELES DEL GRADO.",
+          "texto": "{{PAZ|PAZ: CONTAMOS 1, 2, 3. TIENE 3 LETRAS: ES CORTO.}} · {{VALENTINA|VALENTINA TIENE 9 LETRAS: ES LARGO.}} · {{JOAQUÍN|JOAQUÍN TIENE 7 LETRAS: TAMBIÉN ES LARGO.}}",
+          "cierre": "EL MÁS CORTO ES PAZ. EL MÁS LARGO ES VALENTINA.",
+          "cierre_txt": "CONTANDO LAS LETRAS SABEMOS CUÁL ES MÁS LARGO."
+         },
+         {
+          "nombre": "LUZ, CAMILA Y EMILIANO",
+          "inicio": "MIRAMOS OTROS TRES CARTELES.",
+          "texto": "{{LUZ|LUZ TIENE 3 LETRAS: ES CORTO.}} · {{CAMILA|CAMILA TIENE 6 LETRAS.}} · {{EMILIANO|EMILIANO TIENE 8 LETRAS: ES EL MÁS LARGO.}}",
+          "cierre": "DEL MÁS CORTO AL MÁS LARGO: LUZ, CAMILA, EMILIANO.",
+          "cierre_txt": "CONTANDO LAS LETRAS LOS PODEMOS ORDENAR."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "CONTÁ LAS LETRAS Y PONÉ CADA NOMBRE EN SU CAJA.",
+        "cajas": [
+         "CORTO: 3 O 4 LETRAS",
+         "LARGO: 7 LETRAS O MÁS"
+        ],
+        "cuantos": 5,
+        "items": [
+         [
+          "LUZ",
+          0
+         ],
+         [
+          "IVÁN",
+          0
+         ],
+         [
+          "NOÉ",
+          0
+         ],
+         [
+          "ROMA",
+          0
+         ],
+         [
+          "MAIA",
+          0
+         ],
+         [
+          "FLORENCIA",
+          1
+         ],
+         [
+          "SEBASTIÁN",
+          1
+         ],
+         [
+          "AGUSTÍN",
+          1
+         ],
+         [
+          "GUADALUPE",
+          1
+         ],
+         [
+          "CONSTANZA",
+          1
+         ]
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LEER UN NOMBRE",
+      "definicion": "ES DECIR EL SONIDO DE CADA LETRA EN ORDEN, DE IZQUIERDA A DERECHA.",
+      "ejemplo": "LLL-E-O: LEO"
+     },
+     {
+      "concepto": "LARGO O CORTO",
+      "definicion": "DEPENDE DE CUÁNTAS LETRAS TIENE EL NOMBRE, NO DE LA PERSONA.",
+      "ejemplo": "PAZ TIENE 3 LETRAS Y VALENTINA, 9"
+     }
+    ]
+   }
   },
   "2": {
    "estilo": "primeros",
@@ -311,7 +499,118 @@
     "aplicar",
     "aplicar",
     "aplicar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "RECORDAR LAS LETRAS EN ORDEN",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA ESCRIBIR SIN MIRAR, RECORDAMOS QUÉ LETRAS LLEVA EL NOMBRE Y EN QUÉ ORDEN VAN."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "PRIMERO VA LA LETRA DEL PRINCIPIO; DESPUÉS, UNA POR UNA, HASTA LA ÚLTIMA.",
+         "AL TERMINAR, COMPARAMOS CON EL CARTEL Y CORREGIMOS SI HACE FALTA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "armar_palabra",
+       "p": {
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "armar_palabra_x",
+       "p": {
+        "may": true
+       }
+      }
+     },
+     {
+      "titulo": "DECIRLO DESPACIO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "SI DECIMOS UN NOMBRE DESPACIO, ESCUCHAMOS CADA PARTE Y NO NOS SALTEAMOS LETRAS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "CADA GOLPE DE VOZ TRAE SUS LETRAS: FE-DE TIENE F, E, D, E.",
+         "SI FALTA UNA LETRA, EL NOMBRE SUENA DISTINTO Y NO SE ENTIENDE."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "silabas",
+       "p": {
+        "palabras": [
+         "MANO",
+         "CASA",
+         "PATO",
+         "TOMATE",
+         "PELOTA"
+        ],
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_x",
+       "p": {
+        "consigna": "DECÍ EL NOMBRE DESPACIO Y ELEGÍ LA LETRA QUE FALTA.",
+        "items": [
+         {
+          "texto": "FE[[D/L/T]]E",
+          "bien": "¡SÍ! FE-DE.",
+          "ayuda": "PROBÁ CADA LETRA Y DECILO EN VOZ ALTA."
+         },
+         {
+          "texto": "PA[[B/D/T]]LO",
+          "bien": "¡SÍ! PA-BLO.",
+          "ayuda": "PROBÁ CADA LETRA Y DECILO EN VOZ ALTA."
+         },
+         {
+          "texto": "LU[[C/S/P]]AS",
+          "bien": "¡SÍ! LU-CAS.",
+          "ayuda": "PROBÁ CADA LETRA Y DECILO EN VOZ ALTA."
+         },
+         {
+          "texto": "BE[[N/M/L]]JA",
+          "bien": "¡SÍ! BEN-JA.",
+          "ayuda": "PROBÁ CADA LETRA Y DECILO EN VOZ ALTA."
+         },
+         {
+          "texto": "MI[[L/R/N]]A",
+          "bien": "¡SÍ! MI-LA.",
+          "ayuda": "PROBÁ CADA LETRA Y DECILO EN VOZ ALTA."
+         },
+         {
+          "texto": "TO[[B/D/M]]ÍAS",
+          "bien": "¡SÍ! TO-BÍ-AS.",
+          "ayuda": "PROBÁ CADA LETRA Y DECILO EN VOZ ALTA."
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "ESCRIBIR SIN MIRAR",
+      "definicion": "ES RECORDAR LAS LETRAS DEL NOMBRE Y PONERLAS EN EL MISMO ORDEN DEL CARTEL.",
+      "ejemplo": "B-E-N-J-A: BENJA"
+     },
+     {
+      "concepto": "DECIR DESPACIO",
+      "definicion": "NOS AYUDA A ESCUCHAR CADA PARTE Y A NO OLVIDARNOS NINGUNA LETRA.",
+      "ejemplo": "PA… BLO: PABLO"
+     }
+    ]
+   }
   },
   "3": {
    "estilo": "primeros",
@@ -468,7 +767,160 @@
     "recordar",
     "recordar",
     "aplicar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LA PRIMERA LETRA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA PRIMERA LETRA ES LA QUE ESTÁ AL PRINCIPIO DEL NOMBRE, A LA IZQUIERDA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA ESCUCHAMOS EN EL PRIMER SONIDO: SSS, COMO EN SOL.",
+         "OJO: LA ÚLTIMA LETRA ESTÁ DEL OTRO LADO, AL FINAL."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "letras",
+       "p": {
+        "letras": [
+         "S",
+         "M",
+         "L",
+         "T",
+         "P"
+        ],
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "letras_x",
+       "p": {
+        "letras": [
+         "S",
+         "M",
+         "L",
+         "T",
+         "P"
+        ],
+        "modo": "inicial",
+        "may": true
+       }
+      }
+     },
+     {
+      "titulo": "EMPIEZAN IGUAL",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "DOS NOMBRES EMPIEZAN IGUAL CUANDO TIENEN LA MISMA PRIMERA LETRA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "ASÍ LOS JUNTAMOS EN GRUPOS: LOS DE MMM, LOS DE FFF, LOS DE RRR.",
+         "NO IMPORTA SI SON LARGOS O CORTOS, NI CÓMO TERMINAN."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "NOMBRES",
+        "items": [
+         {
+          "nombre": "MORA, PILAR Y MÁXIMO",
+          "inicio": "¿QUÉ NOMBRES EMPIEZAN IGUAL?",
+          "texto": "{{M|MORA EMPIEZA CON MMM.}}ORA · {{P|PILAR EMPIEZA CON P: ES DE OTRO GRUPO.}}ILAR · {{M|MÁXIMO TAMBIÉN EMPIEZA CON MMM.}}ÁXIMO",
+          "cierre": "MORA Y MÁXIMO VAN JUNTOS: LOS DOS EMPIEZAN CON M.",
+          "cierre_txt": "MIRANDO LA PRIMERA LETRA ARMAMOS LOS GRUPOS."
+         },
+         {
+          "nombre": "FACU, ROCÍO Y FLOR",
+          "inicio": "¿QUÉ NOMBRES EMPIEZAN IGUAL?",
+          "texto": "{{F|FACU EMPIEZA CON FFF.}}ACU · {{R|ROCÍO EMPIEZA CON RRR: ES DE OTRO GRUPO.}}OCÍO · {{F|FLOR TAMBIÉN EMPIEZA CON FFF.}}LOR",
+          "cierre": "FACU Y FLOR VAN JUNTOS: LOS DOS EMPIEZAN CON F.",
+          "cierre_txt": "MIRANDO LA PRIMERA LETRA ARMAMOS LOS GRUPOS."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "UNÍ CADA NOMBRE CON OTRO QUE EMPIECE IGUAL: TOCÁ UNO Y DESPUÉS EL OTRO.",
+        "items": [
+         {
+          "pares": [
+           [
+            "MORA",
+            "MÁXIMO"
+           ],
+           [
+            "FACU",
+            "FLOR"
+           ],
+           [
+            "ROCÍO",
+            "RAMIRO"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "PILAR",
+            "PEDRO"
+           ],
+           [
+            "NICO",
+            "NAHUEL"
+           ],
+           [
+            "DALMA",
+            "DANTE"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "TOBÍAS",
+            "TANIA"
+           ],
+           [
+            "LOLA",
+            "LAUTARO"
+           ],
+           [
+            "BRUNO",
+            "BELÉN"
+           ]
+          ]
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LA PRIMERA LETRA",
+      "definicion": "ES LA QUE VA AL PRINCIPIO DEL NOMBRE Y SE ESCUCHA EN EL PRIMER SONIDO.",
+      "ejemplo": "PILAR EMPIEZA CON P"
+     },
+     {
+      "concepto": "EMPIEZAN IGUAL",
+      "definicion": "DOS NOMBRES EMPIEZAN IGUAL SI TIENEN LA MISMA PRIMERA LETRA.",
+      "ejemplo": "FACU Y FLOR EMPIEZAN CON F"
+     }
+    ]
+   }
   },
   "4": {
    "estilo": "primeros",
@@ -622,187 +1074,480 @@
     "recordar",
     "recordar",
     "aplicar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LA LISTA EN ORDEN",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EN LA LISTA DEL GRADO, LOS NOMBRES VAN UNO ABAJO DEL OTRO, EN EL ORDEN DEL ABECEDARIO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "PRIMERO LOS QUE EMPIEZAN CON A, DESPUÉS CON B, DESPUÉS CON C, Y ASÍ.",
+         "CADA NOMBRE TIENE UN NÚMERO QUE DICE SU LUGAR EN LA LISTA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "abecedario",
+       "p": {
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "abecedario_x",
+       "p": {
+        "may": true
+       }
+      }
+     },
+     {
+      "titulo": "BUSCAR EN LA LISTA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA ENCONTRAR UN NOMBRE EN LA LISTA, BUSCAMOS SU PRIMERA LETRA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "MIRAMOS SOLO EL PRINCIPIO DE CADA RENGLÓN, DE ARRIBA HACIA ABAJO.",
+         "CUANDO LO ENCONTRAMOS, LEEMOS EL NÚMERO QUE TIENE ADELANTE."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "letras",
+       "p": {
+        "letras": [
+         "B",
+         "D",
+         "F",
+         "R",
+         "N"
+        ],
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "MIRÁ LA LISTA DEL GRADO Y RESPONDÉ.",
+        "items": [
+         {
+          "cons": "<b>LISTA:</b><br>1. ABRIL<br>2. DANTE<br>3. JUANA<br>4. NICO<br>5. RAMIRO<br>¿QUÉ NÚMERO TIENE NICO?",
+          "ops": [
+           "4",
+           "3",
+           "5"
+          ],
+          "bien": "¡SÍ! NICO, CON NNN, ES EL 4.",
+          "ayuda": "BUSCÁ EL RENGLÓN QUE EMPIEZA CON NNN."
+         },
+         {
+          "cons": "<b>LISTA:</b><br>1. BELÉN<br>2. CATA<br>3. FELIPE<br>4. LOLA<br>5. TOBÍAS<br>¿QUÉ NÚMERO TIENE FELIPE?",
+          "ops": [
+           "3",
+           "2",
+           "4"
+          ],
+          "bien": "¡SÍ! FELIPE, CON FFF, ES EL 3.",
+          "ayuda": "BUSCÁ EL RENGLÓN QUE EMPIEZA CON FFF."
+         },
+         {
+          "cons": "<b>LISTA:</b><br>1. ALMA<br>2. BRUNO<br>3. EMA<br>4. MORA<br>5. SOL<br>¿QUIÉN TIENE EL NÚMERO 4?",
+          "ops": [
+           "MORA",
+           "EMA",
+           "SOL"
+          ],
+          "bien": "¡SÍ! EL 4 ES MORA.",
+          "ayuda": "BUSCÁ EL NÚMERO 4 Y LEÉ EL NOMBRE DE AL LADO."
+         },
+         {
+          "cons": "<b>LISTA:</b><br>1. DALMA<br>2. IVÁN<br>3. PAZ<br>4. ROCÍO<br>5. VALENTINA<br>¿QUÉ NÚMERO TIENE ROCÍO?",
+          "ops": [
+           "4",
+           "1",
+           "5"
+          ],
+          "bien": "¡SÍ! ROCÍO, CON RRR, ES EL 4.",
+          "ayuda": "BUSCÁ EL RENGLÓN QUE EMPIEZA CON RRR."
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LA LISTA DEL GRADO",
+      "definicion": "TIENE LOS NOMBRES UNO ABAJO DEL OTRO, EN EL ORDEN DEL ABECEDARIO.",
+      "ejemplo": "1. ABRIL, 2. DANTE, 3. JUANA"
+     },
+     {
+      "concepto": "EL NÚMERO DE LA LISTA",
+      "definicion": "DICE EN QUÉ LUGAR ESTÁ CADA NOMBRE DE LA LISTA.",
+      "ejemplo": "EN ESA LISTA, NICO TIENE EL NÚMERO 4"
+     }
+    ]
+   }
   }
  },
  "act": {
   "1": [
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ NOMBRE ES MÁS LARGO?",
+    "p": "[[escuchar:LEO]] ESCUCHÁ EL NOMBRE Y TOCÁ EL CARTEL QUE LO DICE.",
     "o": [
-     "ANA",
-     "MARTINA",
-     "TOMI"
+     "LEO",
+     "LEA",
+     "TEO"
     ],
     "r": {
-     "correcta": "MARTINA"
+     "correcta": "LEO"
     },
-    "e": "MARTINA TIENE 7 LETRAS."
+    "e": "LLL-E-O: LEO. LEA TERMINA CON A Y TEO EMPIEZA CON T.",
+    "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "¿CUÁNTAS LETRAS TIENE SOFI?",
+    "t": "classify",
+    "p": "[[esquema]] CONTÁ LAS LETRAS DE CADA CARTEL Y PONELO EN SU GRUPO.",
+    "o": {
+     "elementos": [
+      "PAZ",
+      "SANTINO",
+      "IVÁN",
+      "GUADALUPE"
+     ],
+     "categorias": [
+      "CORTO",
+      "LARGO"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "PAZ": "CORTO",
+      "SANTINO": "LARGO",
+      "IVÁN": "CORTO",
+      "GUADALUPE": "LARGO"
+     }
+    },
+    "e": "PAZ (3) E IVÁN (4) SON CORTOS; SANTINO (7) Y GUADALUPE (9) SON LARGOS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "ordering",
+    "p": "ORDENÁ LOS CARTELES DEL NOMBRE MÁS CORTO AL MÁS LARGO.",
     "o": [
-     "3",
-     "4",
-     "5"
+     "CAMILA",
+     "LUZ",
+     "FLORENCIA",
+     "TOMÁS"
     ],
     "r": {
-     "correcta": "4"
+     "orden": [
+      "LUZ",
+      "TOMÁS",
+      "CAMILA",
+      "FLORENCIA"
+     ]
     },
-    "e": "S, O, F, I."
+    "e": "LUZ 3, TOMÁS 5, CAMILA 6 Y FLORENCIA 9 LETRAS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "EL CARTEL DE LA MESA DE SANTINO SE CAYÓ. ¿CUÁNTAS LETRAS TIENE SU NOMBRE? CONTALAS CON EL DEDO.",
+    "o": {},
+    "r": {
+     "acepta": [
+      7
+     ]
+    },
+    "e": "S-A-N-T-I-N-O: 7 LETRAS.",
+    "n": "aplicar"
    }
   ],
   "2": [
    {
-    "t": "ordering",
-    "p": "ORDENÁ LAS LETRAS DE TOMI.",
-    "o": [
-     "M",
-     "T",
-     "I",
-     "O"
-    ],
+    "t": "short_answer",
+    "p": "[[armar:CAMILA]] ARMÁ EL NOMBRE CAMILA: TOCÁ LAS LETRAS EN EL ORDEN DEL CARTEL.",
+    "o": {},
     "r": {
-     "orden": [
-      "T",
-      "O",
-      "M",
-      "I"
+     "acepta": [
+      "CAMILA",
+      "camila",
+      "Camila"
      ]
     },
-    "e": "T, O, M, I."
+    "e": "C-A-M-I-L-A.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] JUANA COPIÓ SU NOMBRE TRES VECES SIN MIRAR. TOCÁ LA VEZ QUE TIENE UN ERROR.",
+    "o": {
+     "segmentos": [
+      "1. JUANA",
+      "2. JUNAA",
+      "3. JUANA"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "EN LA SEGUNDA CAMBIÓ EL ORDEN: PUSO LA N ANTES DE LA A.",
+    "n": "error"
+   },
+   {
+    "t": "fill_blank",
+    "p": "RAMIRO SE OLVIDÓ UNA LETRA AL ESCRIBIR SU NOMBRE. COMPLETALA: RA___IRO",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "M",
+       "m"
+      ]
+     ]
+    },
+    "e": "RA-MI-RO: FALTABA LA M.",
+    "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ LETRA FALTA? MA_EO",
+    "p": "[[comparar]] TRES CHICOS ESCRIBIERON PILAR SIN MIRAR EL CARTEL. ¿QUIÉN LO ESCRIBIÓ BIEN?",
     "o": [
-     "T",
-     "S",
-     "R"
+     "PILAR",
+     "PIRAL",
+     "PILRA"
     ],
     "r": {
-     "correcta": "T"
+     "correcta": "PILAR"
     },
-    "e": "M, A, T, E, O."
+    "e": "P-I-LLL-A-RRR: LAS LETRAS VAN EN ESE ORDEN.",
+    "n": "analizar"
    }
   ],
   "3": [
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ NOMBRE EMPIEZA IGUAL QUE SOFI?",
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA NOMBRE CON OTRO QUE EMPIECE CON LA MISMA LETRA.",
+    "o": {
+     "izquierda": [
+      "NAHUEL",
+      "DALMA",
+      "LOLA"
+     ],
+     "derecha": [
+      "NICO",
+      "DANTE",
+      "LAUTARO"
+     ]
+    },
+    "r": {
+     "pares": {
+      "NAHUEL": "NICO",
+      "DALMA": "DANTE",
+      "LOLA": "LAUTARO"
+     }
+    },
+    "e": "NAHUEL Y NICO CON N; DALMA Y DANTE CON D; LOLA Y LAUTARO CON L.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "[[sopa]] ENCONTRÁ EN LA SOPA DE LETRAS TRES NOMBRES QUE EMPIEZAN CON MMM: MORA, MILO Y MAXI.",
     "o": [
-     "SANTI",
-     "TOMI",
-     "ANA"
+     "MORA",
+     "MILO",
+     "MAXI"
     ],
     "r": {
-     "correcta": "SANTI"
+     "correctas": [
+      "MORA",
+      "MILO",
+      "MAXI"
+     ]
     },
-    "e": "LOS DOS EMPIEZAN CON S."
+    "e": "LOS TRES EMPIEZAN CON M.",
+    "n": "recordar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "TOBI DICE QUE TOBÍAS Y MATÍAS EMPIEZAN IGUAL PORQUE TERMINAN IGUAL. ¿QUÉ NOMBRE EMPIEZA IGUAL QUE TOBÍAS?",
+    "o": [
+     "TANIA",
+     "MATÍAS",
+     "ELÍAS"
+    ],
+    "r": {
+     "correcta": "TANIA"
+    },
+    "e": "SE MIRA LA PRIMERA LETRA: TOBÍAS Y TANIA EMPIEZAN CON T.",
+    "n": "error"
    },
    {
     "t": "short_answer",
-    "p": "¿CON QUÉ LETRA EMPIEZA MATEO?",
+    "p": "NAHUEL Y NICO EMPIEZAN CON LA MISMA LETRA. ¿CUÁL ES? ESCRIBILA.",
     "o": {},
     "r": {
      "acepta": [
-      "M",
-      "m"
+      "N",
+      "n"
      ]
     },
-    "e": "MATEO EMPIEZA CON M."
+    "e": "NNN-AHUEL Y NNN-ICO: LA N.",
+    "n": "aplicar"
    }
   ],
   "4": [
    {
     "t": "multiple_choice",
-    "p": "EN UNA LISTA, LOS NOMBRES VAN…",
+    "p": "[[escuchar:DANTE]] ESCUCHÁ EL NOMBRE Y TOCALO EN LA LISTA DEL GRADO.",
     "o": [
-     "UNO ABAJO DEL OTRO",
-     "TODOS JUNTOS",
-     "AL REVÉS"
+     "DANTE",
+     "DALMA",
+     "BRUNO"
     ],
     "r": {
-     "correcta": "UNO ABAJO DEL OTRO"
+     "correcta": "DANTE"
     },
-    "e": "UN NOMBRE POR RENGLÓN."
+    "e": "D-A-NNN-T-E: DANTE.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] COMPLETÁ LAS LETRAS QUE FALTAN, EN EL ORDEN DEL ABECEDARIO: A → B → ___ → D → ___",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "C",
+       "c"
+      ],
+      [
+       "E",
+       "e"
+      ]
+     ]
+    },
+    "e": "A, B, C, D, E.",
+    "n": "aplicar"
    },
    {
     "t": "ordering",
-    "p": "ORDENÁ COMO EN LA LISTA: SOFI, ANA, MATEO.",
+    "p": "ORDENÁ ESTOS NOMBRES COMO EN LA LISTA DEL GRADO, POR SU PRIMERA LETRA.",
     "o": [
-     "SOFI",
-     "ANA",
-     "MATEO"
+     "RAMIRO",
+     "ABRIL",
+     "FELIPE",
+     "CATA"
     ],
     "r": {
      "orden": [
-      "ANA",
-      "MATEO",
-      "SOFI"
+      "ABRIL",
+      "CATA",
+      "FELIPE",
+      "RAMIRO"
      ]
     },
-    "e": "A, M, S."
+    "e": "A, C, F Y R: ABRIL, CATA, FELIPE Y RAMIRO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "EN LA LISTA DICE: 1. ABRIL, 2. BRUNO, 3. CATA, 4. DANTE, 5. EMA. ¿QUÉ NÚMERO TIENE DANTE?",
+    "o": {},
+    "r": {
+     "acepta": [
+      4
+     ]
+    },
+    "e": "DANTE ESTÁ EN EL RENGLÓN 4.",
+    "n": "aplicar"
    }
   ],
   "5": [
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CON QUÉ LETRA EMPIEZA ANA?",
+    "p": "[[escape]] ¿QUÉ NOMBRE ES EL MÁS LARGO: LUZ, ROMÁN O GUADALUPE? CONTÁ LAS LETRAS.",
     "o": [
-     "A",
-     "N",
-     "M"
+     "GUADALUPE",
+     "ROMÁN",
+     "LUZ"
     ],
     "r": {
-     "correcta": "A"
+     "correcta": "GUADALUPE"
     },
-    "e": "ANA EMPIEZA CON A.",
-    "tiempo": 30
+    "e": "LUZ 3, ROMÁN 5 Y GUADALUPE 9.",
+    "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CUÁL EMPIEZA CON L?",
-    "o": [
-     "LUCÍA",
-     "BRUNO",
-     "TOMI"
-    ],
+    "t": "short_answer",
+    "p": "[[armar:NICO]] ARMÁ EL NOMBRE NICO CON LAS LETRAS MEZCLADAS.",
+    "o": {},
     "r": {
-     "correcta": "LUCÍA"
+     "acepta": [
+      "NICO",
+      "nico",
+      "Nico"
+     ]
     },
-    "e": "L DE LUCÍA.",
-    "tiempo": 30
+    "e": "N-I-C-O.",
+    "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CUÁNTAS LETRAS TIENE ANA?",
-    "o": [
-     "2",
-     "3",
-     "4"
-    ],
-    "r": {
-     "correcta": "3"
+    "t": "classify",
+    "p": "[[esquema]] ¿CON QUÉ LETRA EMPIEZA CADA NOMBRE? UBICALO EN SU GRUPO.",
+    "o": {
+     "elementos": [
+      "SOL",
+      "TEO",
+      "SIMÓN",
+      "TANIA"
+     ],
+     "categorias": [
+      "CON S",
+      "CON T"
+     ]
     },
-    "e": "A, N, A.",
-    "tiempo": 30
+    "r": {
+     "categorias": {
+      "SOL": "CON S",
+      "TEO": "CON T",
+      "SIMÓN": "CON S",
+      "TANIA": "CON T"
+     }
+    },
+    "e": "SOL Y SIMÓN CON S; TEO Y TANIA CON T.",
+    "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿QUÉ LETRA FALTA? TO_I",
+    "t": "ordering",
+    "p": "ORDENÁ COMO EN LA LISTA DEL GRADO: TOMI, ELENA Y BRUNO.",
     "o": [
-     "M",
-     "S",
-     "A"
+     "TOMI",
+     "ELENA",
+     "BRUNO"
     ],
     "r": {
-     "correcta": "M"
+     "orden": [
+      "BRUNO",
+      "ELENA",
+      "TOMI"
+     ]
     },
-    "e": "T, O, M, I.",
-    "tiempo": 30
+    "e": "B, E Y T: BRUNO, ELENA Y TOMI.",
+    "n": "aplicar"
    }
   ]
  },
@@ -811,215 +1556,220 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ NOMBRE ES MÁS CORTO?",
+    "p": "¿QUÉ CARTEL TIENE EL NOMBRE MÁS CORTO: PAZ, NICOLÁS O MARTINA?",
     "o": [
-     "ANA",
-     "MATEO",
+     "PAZ",
+     "NICOLÁS",
      "MARTINA"
     ],
     "r": {
-     "correcta": "ANA"
+     "correcta": "PAZ"
     },
-    "e": "ANA TIENE 3 LETRAS."
+    "e": "PAZ TIENE 3 LETRAS.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "numeric",
+    "p": "¿CUÁNTAS LETRAS TIENE EL NOMBRE AGUSTÍN? CONTALAS UNA POR UNA.",
+    "o": {},
+    "r": {
+     "acepta": [
+      7
+     ]
+    },
+    "e": "A-G-U-S-T-Í-N: 7.",
+    "n": "aplicar"
    }
   ],
   [
    1,
    {
     "t": "multiple_choice",
-    "p": "¿CUÁNTAS LETRAS TIENE BRUNO?",
+    "p": "ALGUIEN DICE QUE EL NOMBRE DE LA SEÑO ES EL MÁS LARGO PORQUE ELLA ES GRANDE. ¿DE QUÉ DEPENDE EL LARGO DE UN NOMBRE?",
     "o": [
-     "4",
-     "5",
-     "6"
+     "DE CUÁNTAS LETRAS TIENE",
+     "DE LA EDAD DE LA PERSONA",
+     "DE LO ALTA QUE ES"
     ],
     "r": {
-     "correcta": "5"
+     "correcta": "DE CUÁNTAS LETRAS TIENE"
     },
-    "e": "B, R, U, N, O."
-   }
-  ],
-  [
-   1,
-   {
-    "t": "multiple_choice",
-    "p": "LOS NOMBRES EMPIEZAN CON…",
-    "o": [
-     "MAYÚSCULA",
-     "UN NÚMERO",
-     "UN PUNTO"
-    ],
-    "r": {
-     "correcta": "MAYÚSCULA"
-    },
-    "e": "LA PRIMERA LETRA ES MAYÚSCULA."
+    "e": "SE CUENTAN LAS LETRAS, NO LOS AÑOS.",
+    "n": "error"
    }
   ],
   [
    2,
    {
     "t": "ordering",
-    "p": "ORDENÁ LAS LETRAS DE ANA.",
+    "p": "ORDENÁ LAS LETRAS PARA ESCRIBIR EL NOMBRE EMA.",
     "o": [
-     "N",
+     "M",
      "A",
-     "A"
+     "E"
     ],
     "r": {
      "orden": [
-      "A",
-      "N",
+      "E",
+      "M",
       "A"
      ]
     },
-    "e": "A, N, A."
+    "e": "E-MMM-A.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "fill_blank",
+    "p": "A LUCAS LE FALTA UNA LETRA: LU___AS. COMPLETALA.",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "C",
+       "c"
+      ]
+     ]
+    },
+    "e": "LU-CAS.",
+    "n": "aplicar"
    }
   ],
   [
    2,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ LETRA FALTA? S_FI",
+    "p": "DESPUÉS DE ESCRIBIR TU NOMBRE SIN MIRAR, ¿QUÉ CONVIENE HACER?",
     "o": [
-     "O",
-     "A",
-     "U"
+     "COMPARARLO CON EL CARTEL",
+     "TIRAR EL CARTEL",
+     "BORRARLO SIN LEERLO"
     ],
     "r": {
-     "correcta": "O"
+     "correcta": "COMPARARLO CON EL CARTEL"
     },
-    "e": "S, O, F, I."
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "DESPUÉS DE ESCRIBIR SIN MIRAR, HAY QUE…",
-    "o": [
-     "COMPARAR CON EL CARTEL",
-     "BORRAR TODO",
-     "NADA"
-    ],
-    "r": {
-     "correcta": "COMPARAR CON EL CARTEL"
-    },
-    "e": "ASÍ VEMOS SI ESTÁ BIEN."
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "¿QUÉ NOMBRE EMPIEZA IGUAL QUE MATEO?",
-    "o": [
-     "MARTINA",
-     "TOMI",
-     "SOFI"
-    ],
-    "r": {
-     "correcta": "MARTINA"
-    },
-    "e": "LOS DOS EMPIEZAN CON M."
+    "e": "ASÍ VEMOS SI LAS LETRAS ESTÁN EN ORDEN.",
+    "n": "recordar"
    }
   ],
   [
    3,
    {
     "t": "short_answer",
-    "p": "¿CON QUÉ LETRA EMPIEZA LUCÍA?",
+    "p": "¿CON QUÉ LETRA EMPIEZA EL NOMBRE ROCÍO? ESCRIBILA.",
     "o": {},
     "r": {
      "acepta": [
-      "L",
-      "l"
+      "R",
+      "r"
      ]
     },
-    "e": "LUCÍA EMPIEZA CON L."
+    "e": "RRR-OCÍO: LA R.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "classify",
+    "p": "JUNTÁ LOS NOMBRES QUE EMPIEZAN IGUAL.",
+    "o": {
+     "elementos": [
+      "MORA",
+      "FACU",
+      "MILO",
+      "FLOR"
+     ],
+     "categorias": [
+      "CON M",
+      "CON F"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "MORA": "CON M",
+      "FACU": "CON F",
+      "MILO": "CON M",
+      "FLOR": "CON F"
+     }
+    },
+    "e": "MORA Y MILO CON M; FACU Y FLOR CON F.",
+    "n": "aplicar"
    }
   ],
   [
    3,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ NOMBRES EMPIEZAN IGUAL?",
+    "p": "PEDRO DICE QUE ANDRÉS Y TOMÁS EMPIEZAN IGUAL PORQUE LOS DOS TERMINAN CON S. ¿QUÉ NOMBRE EMPIEZA IGUAL QUE ANDRÉS?",
     "o": [
-     "ANA Y ALMA",
-     "ANA Y TOMI",
-     "SOFI Y BRUNO"
+     "ALMA",
+     "TOMÁS",
+     "INÉS"
     ],
     "r": {
-     "correcta": "ANA Y ALMA"
+     "correcta": "ALMA"
     },
-    "e": "LOS DOS EMPIEZAN CON A."
-   }
-  ],
-  [
-   4,
-   {
-    "t": "multiple_choice",
-    "p": "EN LA LISTA, ¿QUÉ NOMBRE VA PRIMERO?",
-    "o": [
-     "ANA",
-     "TOMI",
-     "SOFI"
-    ],
-    "r": {
-     "correcta": "ANA"
-    },
-    "e": "LA A VA PRIMERO."
-   }
-  ],
-  [
-   4,
-   {
-    "t": "multiple_choice",
-    "p": "¿PARA QUÉ SIRVE EL NÚMERO DE LA LISTA?",
-    "o": [
-     "DICE EL LUGAR",
-     "DICE LA EDAD",
-     "PARA SUMAR"
-    ],
-    "r": {
-     "correcta": "DICE EL LUGAR"
-    },
-    "e": "CADA NOMBRE TIENE SU LUGAR."
+    "e": "ANDRÉS Y ALMA EMPIEZAN CON A.",
+    "n": "error"
    }
   ],
   [
    4,
    {
     "t": "ordering",
-    "p": "ORDENÁ COMO EN LA LISTA: TOMI, BRUNO, LUCÍA.",
+    "p": "ORDENÁ COMO EN LA LISTA DEL GRADO: SOL, DANTE, BELÉN.",
     "o": [
-     "TOMI",
-     "BRUNO",
-     "LUCÍA"
+     "SOL",
+     "DANTE",
+     "BELÉN"
     ],
     "r": {
      "orden": [
-      "BRUNO",
-      "LUCÍA",
-      "TOMI"
+      "BELÉN",
+      "DANTE",
+      "SOL"
      ]
     },
-    "e": "B, L, T."
+    "e": "B, D Y S.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "numeric",
+    "p": "EN LA LISTA DICE: 1. ALMA, 2. FELIPE, 3. JUANA, 4. MORA. ¿QUÉ NÚMERO TIENE JUANA?",
+    "o": {},
+    "r": {
+     "acepta": [
+      3
+     ]
+    },
+    "e": "JUANA ESTÁ EN EL RENGLÓN 3.",
+    "n": "aplicar"
    }
   ],
   [
    4,
    {
     "t": "multiple_choice",
-    "p": "¿CUÁNTOS NOMBRES VAN EN CADA RENGLÓN?",
+    "p": "PARA BUSCAR RÁPIDO A NICO EN LA LISTA, ¿QUÉ MIRAMOS?",
     "o": [
-     "UNO",
-     "DOS",
-     "TODOS"
+     "LA PRIMERA LETRA DE CADA NOMBRE",
+     "LA ÚLTIMA LETRA",
+     "LOS NOMBRES LARGOS"
     ],
     "r": {
-     "correcta": "UNO"
+     "correcta": "LA PRIMERA LETRA DE CADA NOMBRE"
     },
-    "e": "UNO ABAJO DEL OTRO."
+    "e": "BUSCAMOS EL RENGLÓN QUE EMPIEZA CON N.",
+    "n": "recordar"
    }
   ]
  ]

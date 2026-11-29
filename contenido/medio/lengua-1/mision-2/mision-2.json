@@ -2,6 +2,7 @@
  "subject_id": "eee219b3-9188-4e94-be06-223054ed5a57",
  "tema": 2,
  "estilo": "primeros",
+ "actualizar_preguntas": true,
  "practica": "Práctica general: las vocales",
  "examen_titulo": "Nivel jefe: las vocales",
  "niveles": {
@@ -155,7 +156,169 @@
     "recordar",
     "recordar",
     "aplicar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LAS CINCO VOCALES",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LAS VOCALES SON CINCO LETRAS: A, E, I, O, U."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "SE DICEN CON LA BOCA ABIERTA Y SUENAN SOLAS, SIN AYUDA.",
+         "LAS PODEMOS ESCRIBIR GRANDES O CHICAS: A Y a."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "letras",
+       "p": {
+        "letras": [
+         "A",
+         "E",
+         "I",
+         "O",
+         "U"
+        ],
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "letras_x",
+       "p": {
+        "letras": [
+         "A",
+         "E",
+         "I",
+         "O",
+         "U"
+        ],
+        "modo": "inicial",
+        "may": true
+       }
+      }
+     },
+     {
+      "titulo": "¿ES VOCAL O NO?",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UNA LETRA ES VOCAL SOLO SI ES A, E, I, O O U."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA M, LA S, LA T Y MUCHAS MÁS NO SON VOCALES.",
+         "TRUCO: SI LA DECÍS CON LA BOCA BIEN ABIERTA Y SUENA SOLA, ES VOCAL."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "LETRAS",
+        "items": [
+         {
+          "nombre": "A, M, E, S, O, T",
+          "inicio": "MIRAMOS ESTAS LETRAS. ¿CUÁLES SON VOCALES?",
+          "texto": "{{A|LA A ES VOCAL.}} M {{E|LA E ES VOCAL.}} S {{O|LA O ES VOCAL.}} T",
+          "cierre": "VOCALES: A, E Y O. LA M, LA S Y LA T NO SON VOCALES.",
+          "cierre_txt": "SEPARAMOS LAS VOCALES DE LAS OTRAS LETRAS."
+         },
+         {
+          "nombre": "P, I, L, U, N",
+          "inicio": "MIRAMOS OTRAS LETRAS. ¿CUÁLES SON VOCALES?",
+          "texto": "P {{I|LA I ES VOCAL.}} L {{U|LA U ES VOCAL.}} N",
+          "cierre": "VOCALES: I Y U. LA P, LA L Y LA N NO SON VOCALES.",
+          "cierre_txt": "SEPARAMOS LAS VOCALES DE LAS OTRAS LETRAS."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿ES VOCAL O NO? PONÉ CADA LETRA EN SU CAJA.",
+        "cajas": [
+         "VOCAL",
+         "NO ES VOCAL"
+        ],
+        "cuantos": 6,
+        "items": [
+         [
+          "A",
+          0
+         ],
+         [
+          "E",
+          0
+         ],
+         [
+          "I",
+          0
+         ],
+         [
+          "O",
+          0
+         ],
+         [
+          "U",
+          0
+         ],
+         [
+          "M",
+          1
+         ],
+         [
+          "S",
+          1
+         ],
+         [
+          "T",
+          1
+         ],
+         [
+          "P",
+          1
+         ],
+         [
+          "L",
+          1
+         ],
+         [
+          "N",
+          1
+         ],
+         [
+          "F",
+          1
+         ],
+         [
+          "D",
+          1
+         ]
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LAS VOCALES",
+      "definicion": "SON CINCO LETRAS QUE SUENAN SOLAS: A, E, I, O, U.",
+      "ejemplo": "A DE ABEJA, U DE UVA"
+     },
+     {
+      "concepto": "OTRAS LETRAS",
+      "definicion": "TODAS LAS LETRAS QUE NO SON A, E, I, O, U NO SON VOCALES.",
+      "ejemplo": "LA M Y LA S NO SON VOCALES"
+     }
+    ]
+   }
   },
   "2": {
    "estilo": "primeros",
@@ -306,7 +469,171 @@
     "aplicar",
     "aplicar",
     "recordar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "VOCALES EN LOS NOMBRES",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "TODOS LOS NOMBRES TIENEN VOCALES; LAS ENCONTRAMOS MIRANDO LETRA POR LETRA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EMPEZAMOS POR LA PRIMERA LETRA Y PREGUNTAMOS: ¿ES VOCAL?",
+         "SI LO ES, LA MARCAMOS Y SEGUIMOS CON LA LETRA QUE VIENE."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "NOMBRES",
+        "items": [
+         {
+          "nombre": "NAHUEL",
+          "inicio": "BUSCAMOS LAS VOCALES DE NAHUEL, LETRA POR LETRA.",
+          "texto": "N{{A|LA A ES VOCAL.}}H{{U|LA U ES VOCAL.}}{{E|LA E TAMBIÉN.}}L",
+          "cierre": "NAHUEL TIENE TRES VOCALES: A, U Y E.",
+          "cierre_txt": "MIRANDO LETRA POR LETRA NO SE ESCAPA NINGUNA."
+         },
+         {
+          "nombre": "ELENA",
+          "inicio": "BUSCAMOS LAS VOCALES DE ELENA, LETRA POR LETRA.",
+          "texto": "{{E|EMPIEZA CON UNA VOCAL: LA E.}}L{{E|OTRA E.}}N{{A|Y TERMINA CON LA A.}}",
+          "cierre": "ELENA TIENE TRES VOCALES: E, E Y A.",
+          "cierre_txt": "MIRANDO LETRA POR LETRA NO SE ESCAPA NINGUNA."
+         },
+         {
+          "nombre": "DALMA",
+          "inicio": "BUSCAMOS LAS VOCALES DE DALMA, LETRA POR LETRA.",
+          "texto": "D{{A|LA A ES VOCAL.}}LM{{A|OTRA VEZ LA A.}}",
+          "cierre": "DALMA TIENE DOS VOCALES: A Y A.",
+          "cierre_txt": "MIRANDO LETRA POR LETRA NO SE ESCAPA NINGUNA."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "marcar_x",
+       "p": {
+        "consigna": "TOCÁ TODAS LAS VOCALES DEL NOMBRE.",
+        "items": [
+         {
+          "texto": "[[P|0]][[E|1]][[D|0]][[R|0]][[O|1]]"
+         },
+         {
+          "texto": "[[L|0]][[O|1]][[L|0]][[A|1]]"
+         },
+         {
+          "texto": "[[R|0]][[E|1]][[N|0]][[A|1]][[T|0]][[A|1]]"
+         },
+         {
+          "texto": "[[B|0]][[A|1]][[U|1]][[T|0]][[I|1]]"
+         },
+         {
+          "texto": "[[F|0]][[E|1]][[L|0]][[I|1]][[P|0]][[E|1]]"
+         }
+        ]
+       }
+      }
+     },
+     {
+      "titulo": "VOCALES QUE SE REPITEN",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UNA MISMA VOCAL PUEDE APARECER DOS O MÁS VECES EN UNA PALABRA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "CUANDO CONTAMOS VOCALES, CONTAMOS TODAS, AUNQUE SE REPITAN.",
+         "MIRÁ OSO: TIENE DOS VOCALES, LA O Y OTRA O."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "armar_palabra",
+       "p": {
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "CONTÁ LAS VOCALES. ¡TAMBIÉN LAS QUE SE REPITEN!",
+        "items": [
+         {
+          "cons": "¿CUÁNTAS VOCALES TIENE <b>COCO</b> 🥥?",
+          "ops": [
+           "2",
+           "1",
+           "4"
+          ],
+          "bien": "¡SÍ! O Y O: 2.",
+          "ayuda": "MIRÁ LETRA POR LETRA: C-O-C-O."
+         },
+         {
+          "cons": "¿CUÁNTAS VOCALES TIENE <b>PELOTA</b> ⚽?",
+          "ops": [
+           "3",
+           "2",
+           "6"
+          ],
+          "bien": "¡SÍ! E, O Y A: 3.",
+          "ayuda": "MIRÁ LETRA POR LETRA: P-E-L-O-T-A."
+         },
+         {
+          "cons": "¿CUÁNTAS VOCALES TIENE <b>BANANA</b> 🍌?",
+          "ops": [
+           "3",
+           "1",
+           "2"
+          ],
+          "bien": "¡SÍ! A, A Y A: 3.",
+          "ayuda": "LA A SE REPITE: CONTALAS TODAS."
+         },
+         {
+          "cons": "¿CUÁNTAS VOCALES TIENE <b>ABEJA</b> 🐝?",
+          "ops": [
+           "3",
+           "2",
+           "5"
+          ],
+          "bien": "¡SÍ! A, E Y A: 3.",
+          "ayuda": "MIRÁ LETRA POR LETRA: A-B-E-J-A."
+         },
+         {
+          "cons": "¿CUÁNTAS VOCALES TIENE <b>NUBE</b> ☁️?",
+          "ops": [
+           "2",
+           "1",
+           "4"
+          ],
+          "bien": "¡SÍ! U Y E: 2.",
+          "ayuda": "MIRÁ LETRA POR LETRA: N-U-B-E."
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "BUSCAR VOCALES",
+      "definicion": "MIRAMOS EL NOMBRE LETRA POR LETRA Y MARCAMOS CADA VOCAL.",
+      "ejemplo": "NAHUEL: A, U, E"
+     },
+     {
+      "concepto": "VOCALES REPETIDAS",
+      "definicion": "UNA VOCAL SE PUEDE REPETIR, Y AL CONTAR SE CUENTAN TODAS.",
+      "ejemplo": "BANANA TIENE 3 VOCALES"
+     }
+    ]
+   }
   },
   "3": {
    "estilo": "primeros",
@@ -454,7 +781,195 @@
     "recordar",
     "aplicar",
     "recordar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "EN CUALQUIER LUGAR",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UNA VOCAL SE PUEDE ESCONDER EN CUALQUIER PARTE DE LA PALABRA: ADELANTE, ADENTRO O ATRÁS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "PARA ESCUCHARLAS, DECIMOS LA PALABRA DESPACIO.",
+         "UVA EMPIEZA CON U; EN LUNA, LA U ESTÁ EN EL MEDIO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "letras",
+       "p": {
+        "letras": [
+         "U",
+         "O",
+         "E",
+         "A",
+         "I"
+        ],
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "UNÍ CADA PALABRA CON SUS VOCALES: TOCÁ UNA Y DESPUÉS LA OTRA.",
+        "items": [
+         {
+          "pares": [
+           [
+            "🌙 LUNA",
+            "U - A"
+           ],
+           [
+            "🐱 GATO",
+            "A - O"
+           ],
+           [
+            "☁️ NUBE",
+            "U - E"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "🏠 CASA",
+            "A - A"
+           ],
+           [
+            "🐶 PERRO",
+            "E - O"
+           ],
+           [
+            "🪑 SILLA",
+            "I - A"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "🦆 PATO",
+            "A - O"
+           ],
+           [
+            "🕯️ VELA",
+            "E - A"
+           ],
+           [
+            "🐟 PEZ",
+            "E"
+           ]
+          ]
+         }
+        ]
+       }
+      }
+     },
+     {
+      "titulo": "SIN VOCALES NO HAY PALABRA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "TODAS LAS PALABRAS TIENEN VOCALES: SIN ELLAS NO SE PUEDEN LEER."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "CADA GOLPE DE VOZ LLEVA POR LO MENOS UNA VOCAL: CA-SA.",
+         "LAS OTRAS LETRAS SE JUNTAN CON LAS VOCALES PARA SONAR."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "silabas",
+       "p": {
+        "palabras": [
+         "MANO",
+         "CASA",
+         "LUNA",
+         "GATO",
+         "PELOTA"
+        ],
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "¿CUÁL SE PUEDE LEER? FIJATE SI TIENE VOCALES.",
+        "items": [
+         {
+          "cons": "¿CUÁL ES UNA PALABRA?",
+          "ops": [
+           "MAR",
+           "MRR",
+           "PRT"
+          ],
+          "bien": "¡SÍ! MAR TIENE LA A.",
+          "ayuda": "BUSCÁ LA QUE TIENE UNA VOCAL."
+         },
+         {
+          "cons": "¿CUÁL ES UNA PALABRA?",
+          "ops": [
+           "TREN",
+           "TRN",
+           "TRRN"
+          ],
+          "bien": "¡SÍ! TREN TIENE LA E.",
+          "ayuda": "BUSCÁ LA QUE TIENE UNA VOCAL."
+         },
+         {
+          "cons": "¿CUÁL ES UNA PALABRA?",
+          "ops": [
+           "FLOR",
+           "FLR",
+           "FFR"
+          ],
+          "bien": "¡SÍ! FLOR TIENE LA O.",
+          "ayuda": "BUSCÁ LA QUE TIENE UNA VOCAL."
+         },
+         {
+          "cons": "¿CUÁL ES UNA PALABRA?",
+          "ops": [
+           "PAN",
+           "PNN",
+           "PTN"
+          ],
+          "bien": "¡SÍ! PAN TIENE LA A.",
+          "ayuda": "BUSCÁ LA QUE TIENE UNA VOCAL."
+         },
+         {
+          "cons": "¿CUÁL ES UNA PALABRA?",
+          "ops": [
+           "LUZ",
+           "LZZ",
+           "LSZ"
+          ],
+          "bien": "¡SÍ! LUZ TIENE LA U.",
+          "ayuda": "BUSCÁ LA QUE TIENE UNA VOCAL."
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "DÓNDE ESTÁN",
+      "definicion": "LAS VOCALES PUEDEN IR AL PRINCIPIO, EN EL MEDIO O AL FINAL DE LA PALABRA.",
+      "ejemplo": "UVA, LUNA, CASA"
+     },
+     {
+      "concepto": "SIEMPRE HAY VOCALES",
+      "definicion": "TODAS LAS PALABRAS TIENEN VOCALES, Y CADA GOLPE DE VOZ LLEVA UNA.",
+      "ejemplo": "PA-TO: A Y O"
+     }
+    ]
+   }
   },
   "4": {
    "estilo": "primeros",
@@ -606,165 +1121,328 @@
     "aplicar",
     "aplicar",
     "aplicar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "COMPLETAR CON VOCALES",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "SI A UNA PALABRA LE FALTA UNA VOCAL, QUEDA UN HUECO Y NO SE ENTIENDE."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "PROBAMOS CADA VOCAL EN EL HUECO Y LEEMOS EN VOZ ALTA.",
+         "LA QUE FORMA UNA PALABRA QUE CONOCEMOS ES LA QUE VA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "armar_palabra",
+       "p": {
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_x",
+       "p": {
+        "consigna": "ELEGÍ LA VOCAL QUE FALTA EN EL HUECO.",
+        "items": [
+         {
+          "texto": "🐸 S[[A/E/O]]PO",
+          "bien": "¡SÍ! SAPO.",
+          "ayuda": "PROBÁ CADA VOCAL Y DECILA EN VOZ ALTA."
+         },
+         {
+          "texto": "☁️ N[[U/A/I]]BE",
+          "bien": "¡SÍ! NUBE.",
+          "ayuda": "PROBÁ CADA VOCAL Y DECILA EN VOZ ALTA."
+         },
+         {
+          "texto": "🐻 OS[[O/I/U]]",
+          "bien": "¡SÍ! OSO.",
+          "ayuda": "PROBÁ CADA VOCAL Y DECILA EN VOZ ALTA."
+         },
+         {
+          "texto": "🐄 V[[A/O/E]]CA",
+          "bien": "¡SÍ! VACA.",
+          "ayuda": "PROBÁ CADA VOCAL Y DECILA EN VOZ ALTA."
+         },
+         {
+          "texto": "🍃 H[[O/A/U]]JA",
+          "bien": "¡SÍ! HOJA.",
+          "ayuda": "PROBÁ CADA VOCAL Y DECILA EN VOZ ALTA."
+         },
+         {
+          "texto": "🍇 [[U/O/A]]VA",
+          "bien": "¡SÍ! UVA.",
+          "ayuda": "PROBÁ CADA VOCAL Y DECILA EN VOZ ALTA."
+         },
+         {
+          "texto": "🕯️ V[[E/A/I]]LA",
+          "bien": "¡SÍ! VELA.",
+          "ayuda": "PROBÁ CADA VOCAL Y DECILA EN VOZ ALTA."
+         }
+        ]
+       }
+      }
+     },
+     {
+      "titulo": "LEER LA PALABRA ENTERA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CON LAS VOCALES EN SU LUGAR, LEEMOS LA PALABRA ENTERA, GOLPE POR GOLPE."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "SI ALGO NO SUENA BIEN, REVISAMOS SI FALTA UNA VOCAL.",
+         "AL ESCRIBIR, NOMBRAMOS CADA LETRA EN ORDEN PARA NO OLVIDAR NINGUNA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "silabas",
+       "p": {
+        "palabras": [
+         "TOMATE",
+         "MARIPOSA",
+         "NUBE",
+         "PIÑA",
+         "JIRAFA"
+        ],
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "armar_palabra_x",
+       "p": {
+        "may": true
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "UN HUECO",
+      "definicion": "ES EL LUGAR DE UNA LETRA QUE FALTA, Y LO COMPLETAMOS PROBANDO VOCALES.",
+      "ejemplo": "S_PO → SAPO"
+     },
+     {
+      "concepto": "LEER ENTERA",
+      "definicion": "CON TODAS SUS VOCALES, LA PALABRA SE LEE GOLPE POR GOLPE.",
+      "ejemplo": "MA, RI, PO, SA: MARIPOSA"
+     }
+    ]
+   }
   }
  },
  "act": {
   "1": [
    {
     "t": "multiple_choice",
-    "p": "¿CUÁL ES UNA VOCAL?",
+    "p": "[[escuchar:ISLA]] ESCUCHÁ LA PALABRA Y TOCÁ EL DIBUJO QUE LE CORRESPONDE.",
     "o": [
-     "A",
-     "M",
-     "S"
+     "🏝️ ISLA",
+     "🐘 ELEFANTE",
+     "🦄 UNICORNIO"
     ],
     "r": {
-     "correcta": "A"
+     "correcta": "🏝️ ISLA"
     },
-    "e": "LAS VOCALES SON A, E, I, O, U."
+    "e": "I-SSS-LLL-A: ISLA EMPIEZA CON LA VOCAL I.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "[[sopa]] ENCONTRÁ EN LA SOPA CUATRO PALABRAS QUE EMPIEZAN CON VOCAL: OSO, UVA, ISLA Y ABEJA.",
+    "o": [
+     "OSO",
+     "UVA",
+     "ISLA",
+     "ABEJA"
+    ],
+    "r": {
+     "correctas": [
+      "OSO",
+      "UVA",
+      "ISLA",
+      "ABEJA"
+     ]
+    },
+    "e": "O, U, I Y A SON VOCALES.",
+    "n": "recordar"
+   },
+   {
+    "t": "classify",
+    "p": "¿ES VOCAL O NO? UBICÁ CADA LETRA EN SU GRUPO.",
+    "o": {
+     "elementos": [
+      "E",
+      "M",
+      "U",
+      "S",
+      "O",
+      "T"
+     ],
+     "categorias": [
+      "VOCAL",
+      "NO ES VOCAL"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "E": "VOCAL",
+      "M": "NO ES VOCAL",
+      "U": "VOCAL",
+      "S": "NO ES VOCAL",
+      "O": "VOCAL",
+      "T": "NO ES VOCAL"
+     }
+    },
+    "e": "LAS VOCALES SON A, E, I, O, U.",
+    "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "¿CON QUÉ VOCAL EMPIEZA OSO?",
+    "p": "LUCAS DICE QUE LA M ES UNA VOCAL PORQUE ESTÁ EN MAMÁ. ¿CUÁL DE ESTAS LETRAS SÍ ES VOCAL?",
     "o": [
-     "O",
-     "U",
-     "A"
+     "I",
+     "M",
+     "P"
     ],
     "r": {
-     "correcta": "O"
+     "correcta": "I"
     },
-    "e": "O-SO."
+    "e": "LA M NO ES VOCAL: EN MAMÁ, LAS VOCALES SON LAS A.",
+    "n": "error"
    }
   ],
   "2": [
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ VOCALES TIENE SOFI?",
+    "p": "[[comparar]] DOS CHICOS BUSCARON LAS VOCALES DE RENATA. ¿QUIÉN LAS ENCONTRÓ TODAS?",
     "o": [
-     "O Y I",
-     "O Y A",
-     "U Y A"
+     "E, A, A",
+     "E, A"
     ],
     "r": {
-     "correcta": "O Y I"
+     "correcta": "E, A, A"
     },
-    "e": "S-O-F-I: LA O Y LA I."
+    "e": "R-E-N-A-T-A: LA A SE REPITE, SON E, A Y A.",
+    "n": "analizar"
    },
    {
-    "t": "short_answer",
-    "p": "¿CUÁNTAS VOCALES TIENE ANA?",
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA NOMBRE CON SUS VOCALES.",
+    "o": {
+     "izquierda": [
+      "ANA",
+      "TEO",
+      "LUZ"
+     ],
+     "derecha": [
+      "A Y A",
+      "E Y O",
+      "U"
+     ]
+    },
+    "r": {
+     "pares": {
+      "ANA": "A Y A",
+      "TEO": "E Y O",
+      "LUZ": "U"
+     }
+    },
+    "e": "ANA: A Y A; TEO: E Y O; LUZ: U.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "TOCÁ TODAS LAS VOCALES DEL NOMBRE PALOMA.",
+    "o": {
+     "segmentos": [
+      "P",
+      "A",
+      "L",
+      "O",
+      "M",
+      "A"
+     ],
+     "modo": "palabras"
+    },
+    "r": {
+     "tocar": [
+      1,
+      3,
+      5
+     ]
+    },
+    "e": "P-A-L-O-M-A: A, O Y A.",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "¿CUÁNTAS VOCALES TIENE EL NOMBRE BAUTISTA? CONTÁ TAMBIÉN LAS QUE SE REPITEN.",
     "o": {},
     "r": {
      "acepta": [
-      "2",
-      "dos",
-      "DOS"
+      4
      ]
     },
-    "e": "A Y A: 2."
+    "e": "B-A-U-T-I-S-T-A: A, U, I Y A. SON 4.",
+    "n": "aplicar"
    }
   ],
   "3": [
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA TIENE LA U?",
-    "o": [
-     "LUNA",
-     "MESA",
-     "PATO"
-    ],
-    "r": {
-     "correcta": "LUNA"
-    },
-    "e": "L-U-N-A."
-   },
-   {
-    "t": "multiple_choice",
-    "p": "¿CON QUÉ VOCAL TERMINA PELOTA?",
-    "o": [
-     "A",
-     "O",
-     "E"
-    ],
-    "r": {
-     "correcta": "A"
-    },
-    "e": "PE-LO-TA."
-   }
-  ],
-  "4": [
-   {
-    "t": "short_answer",
-    "p": "¿QUÉ VOCAL FALTA? _VA",
+    "t": "numeric",
+    "p": "[[silabas:PELOTA:⚽]] DECÍ PELOTA DESPACIO Y APLAUDÍ: CADA GOLPE LLEVA UNA VOCAL. ¿CUÁNTOS GOLPES TIENE?",
     "o": {},
     "r": {
      "acepta": [
-      "U",
-      "u"
+      3
      ]
     },
-    "e": "UVA."
+    "e": "PE-LO-TA: 3 GOLPES, CON E, O Y A.",
+    "n": "aplicar"
    },
    {
-    "t": "short_answer",
-    "p": "¿QUÉ VOCAL FALTA? M_SA",
-    "o": {},
-    "r": {
-     "acepta": [
-      "E",
-      "e"
+    "t": "classify",
+    "p": "[[esquema]] DECÍ CADA PALABRA DESPACIO Y UBICALA SEGÚN SU VOCAL.",
+    "o": {
+     "elementos": [
+      "CASA",
+      "OSO",
+      "MAPA",
+      "GLOBO",
+      "RANA",
+      "LORO"
+     ],
+     "categorias": [
+      "TIENE A",
+      "TIENE O"
      ]
     },
-    "e": "MESA."
-   }
-  ],
-  "5": [
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CUÁNTAS VOCALES HAY?",
-    "o": [
-     "3",
-     "5",
-     "10"
-    ],
     "r": {
-     "correcta": "5"
+     "categorias": {
+      "CASA": "TIENE A",
+      "OSO": "TIENE O",
+      "MAPA": "TIENE A",
+      "GLOBO": "TIENE O",
+      "RANA": "TIENE A",
+      "LORO": "TIENE O"
+     }
     },
-    "e": "A, E, I, O, U.",
-    "tiempo": 30
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CUÁL NO ES VOCAL?",
-    "o": [
-     "T",
-     "I",
-     "O"
-    ],
-    "r": {
-     "correcta": "T"
-    },
-    "e": "LA T NO ES VOCAL.",
-    "tiempo": 30
-   },
-   {
-    "t": "short_answer",
-    "p": "RELÁMPAGO. ¿QUÉ VOCAL FALTA? _SLA",
-    "o": {},
-    "r": {
-     "acepta": [
-      "I",
-      "i"
-     ]
-    },
-    "e": "ISLA.",
-    "tiempo": 30
+    "e": "CASA, MAPA Y RANA TIENEN A; OSO, GLOBO Y LORO TIENEN O.",
+    "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CON QUÉ VOCAL EMPIEZA ESTRELLA?",
+    "p": "TOMI DICE QUE LA PALABRA TREN NO TIENE NINGUNA VOCAL. ¿QUÉ VOCAL TIENE?",
     "o": [
      "E",
      "A",
@@ -773,8 +1451,179 @@
     "r": {
      "correcta": "E"
     },
-    "e": "E-STRE-LLA.",
-    "tiempo": 30
+    "e": "T-RRR-E-NNN: TIENE LA E. TODAS LAS PALABRAS TIENEN VOCALES.",
+    "n": "error"
+   },
+   {
+    "t": "multi_select",
+    "p": "DECÍ CADA PALABRA DESPACIO Y TOCÁ LAS QUE TIENEN LA U.",
+    "o": [
+     "LUNA",
+     "UVA",
+     "MESA",
+     "NUBE",
+     "SOL"
+    ],
+    "r": {
+     "correctas": [
+      "LUNA",
+      "UVA",
+      "NUBE"
+     ]
+    },
+    "e": "LUNA, UVA Y NUBE TIENEN U; MESA Y SOL, NO.",
+    "n": "aplicar"
+   }
+  ],
+  "4": [
+   {
+    "t": "short_answer",
+    "p": "[[armar:ABEJA:🐝]] ARMÁ LA PALABRA DEL DIBUJO. ¡NO TE OLVIDES DE LAS VOCALES!",
+    "o": {},
+    "r": {
+     "acepta": [
+      "ABEJA",
+      "abeja",
+      "Abeja"
+     ]
+    },
+    "e": "A-B-E-J-A.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:3,0,h,4;5,0,h,3;0,3,v,4]] COMPLETÁ EL CRUCIGRAMA CON EL NOMBRE DE CADA DIBUJO. 1) 🌙 ___ 2) 🐻 ___ 3) 🪑 ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "LUNA",
+       "luna"
+      ],
+      [
+       "OSO",
+       "oso"
+      ],
+      [
+       "MESA",
+       "mesa"
+      ]
+     ]
+    },
+    "e": "LUNA, OSO Y MESA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ LAS VOCALES QUE FALTAN EN TOMATE 🍅: T___M___T___",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "O",
+       "o"
+      ],
+      [
+       "A",
+       "a"
+      ],
+      [
+       "E",
+       "e"
+      ]
+     ]
+    },
+    "e": "T-O-M-A-T-E.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "SOFI ESCRIBIÓ PLT PARA DECIR PELOTA. ¿QUÉ LE FALTÓ ESCRIBIR?",
+    "o": [
+     "LAS VOCALES",
+     "LA P",
+     "UN PUNTO"
+    ],
+    "r": {
+     "correcta": "LAS VOCALES"
+    },
+    "e": "PELOTA LLEVA E, O Y A.",
+    "n": "error"
+   }
+  ],
+  "5": [
+   {
+    "t": "fill_blank",
+    "p": "[[escape]] COMPLETÁ LA VOCAL QUE FALTA EN LA PALABRA DEL DIBUJO 🌙: L___NA",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "U",
+       "u"
+      ]
+     ]
+    },
+    "e": "LUNA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[escuchar:UVA]] ESCUCHÁ LA PALABRA Y TOCÁ SU DIBUJO.",
+    "o": [
+     "🍇 UVA",
+     "🐻 OSO",
+     "🏝️ ISLA"
+    ],
+    "r": {
+     "correcta": "🍇 UVA"
+    },
+    "e": "U-V-A: UVA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "short_answer",
+    "p": "[[armar:OVEJA:🐑]] ARMÁ LA PALABRA DEL DIBUJO CON LAS LETRAS MEZCLADAS.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "OVEJA",
+      "oveja",
+      "Oveja"
+     ]
+    },
+    "e": "O-V-E-J-A.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿LA PALABRA EMPIEZA CON VOCAL O NO? UBICALA EN SU GRUPO.",
+    "o": {
+     "elementos": [
+      "ISLA",
+      "MANO",
+      "UVA",
+      "PATO",
+      "ÁRBOL",
+      "SOL"
+     ],
+     "categorias": [
+      "EMPIEZA CON VOCAL",
+      "NO EMPIEZA CON VOCAL"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "ISLA": "EMPIEZA CON VOCAL",
+      "MANO": "NO EMPIEZA CON VOCAL",
+      "UVA": "EMPIEZA CON VOCAL",
+      "PATO": "NO EMPIEZA CON VOCAL",
+      "ÁRBOL": "EMPIEZA CON VOCAL",
+      "SOL": "NO EMPIEZA CON VOCAL"
+     }
+    },
+    "e": "ISLA, UVA Y ÁRBOL EMPIEZAN CON VOCAL.",
+    "n": "aplicar"
    }
   ]
  },
@@ -783,208 +1632,232 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "¿CUÁNTAS VOCALES HAY?",
+    "p": "¿CUÁL DE ESTAS LETRAS ES UNA VOCAL?",
+    "o": [
+     "E",
+     "R",
+     "S"
+    ],
+    "r": {
+     "correcta": "E"
+    },
+    "e": "LAS VOCALES SON A, E, I, O, U.",
+    "n": "recordar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "classify",
+    "p": "UBICÁ CADA LETRA: ¿ES VOCAL O NO?",
+    "o": {
+     "elementos": [
+      "A",
+      "L",
+      "I",
+      "N"
+     ],
+     "categorias": [
+      "VOCAL",
+      "NO ES VOCAL"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "A": "VOCAL",
+      "L": "NO ES VOCAL",
+      "I": "VOCAL",
+      "N": "NO ES VOCAL"
+     }
+    },
+    "e": "LA A Y LA I SON VOCALES; LA L Y LA N, NO.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "ALGUIEN DICE QUE HAY SIETE VOCALES: A, E, I, O, U, M Y S. ¿CUÁNTAS HAY DE VERDAD?",
     "o": [
      "5",
-     "4",
-     "6"
+     "7",
+     "3"
     ],
     "r": {
      "correcta": "5"
     },
-    "e": "A, E, I, O, U."
-   }
-  ],
-  [
-   1,
-   {
-    "t": "multiple_choice",
-    "p": "¿CUÁL ES UNA VOCAL?",
-    "o": [
-     "U",
-     "P",
-     "L"
-    ],
-    "r": {
-     "correcta": "U"
-    },
-    "e": "LA U ES VOCAL."
-   }
-  ],
-  [
-   1,
-   {
-    "t": "multiple_choice",
-    "p": "¿CON QUÉ VOCAL EMPIEZA ISLA?",
-    "o": [
-     "I",
-     "E",
-     "A"
-    ],
-    "r": {
-     "correcta": "I"
-    },
-    "e": "I-SLA."
+    "e": "SON CINCO: A, E, I, O, U.",
+    "n": "error"
    }
   ],
   [
    2,
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ VOCALES TIENE TOMI?",
-    "o": [
-     "O Y I",
-     "A Y E",
-     "U"
-    ],
-    "r": {
-     "correcta": "O Y I"
+    "t": "tap_text",
+    "p": "TOCÁ LAS VOCALES DEL NOMBRE SIMÓN.",
+    "o": {
+     "segmentos": [
+      "S",
+      "I",
+      "M",
+      "Ó",
+      "N"
+     ],
+     "modo": "palabras"
     },
-    "e": "T-O-M-I."
+    "r": {
+     "tocar": [
+      1,
+      3
+     ]
+    },
+    "e": "S-I-M-Ó-N: I Y O.",
+    "n": "aplicar"
    }
   ],
   [
    2,
    {
-    "t": "short_answer",
-    "p": "¿CUÁNTAS VOCALES TIENE MATEO?",
+    "t": "numeric",
+    "p": "¿CUÁNTAS VOCALES TIENE EL NOMBRE CAROLINA? CONTALAS TODAS, AUNQUE SE REPITAN.",
     "o": {},
     "r": {
      "acepta": [
-      "3",
-      "tres",
-      "TRES"
+      4
      ]
     },
-    "e": "A, E, O."
+    "e": "A, O, I Y A: 4.",
+    "n": "aplicar"
    }
   ],
   [
    2,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ VOCAL SE REPITE EN ANA?",
+    "p": "JUAN DICE QUE ANA TIENE UNA SOLA VOCAL. ¿CUÁNTAS TIENE?",
     "o": [
-     "A",
-     "N",
-     "E"
+     "2",
+     "1",
+     "3"
     ],
     "r": {
-     "correcta": "A"
+     "correcta": "2"
     },
-    "e": "A-N-A."
+    "e": "A-N-A: LA A SE REPITE, SON 2.",
+    "n": "error"
    }
   ],
   [
    3,
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA TIENE LA O?",
+    "t": "multi_select",
+    "p": "¿QUÉ PALABRAS TIENEN LA O? DECILAS DESPACIO.",
     "o": [
-     "GLOBO",
+     "SOL",
+     "PATO",
      "MESA",
      "LUNA"
     ],
     "r": {
-     "correcta": "GLOBO"
+     "correctas": [
+      "SOL",
+      "PATO"
+     ]
     },
-    "e": "G-L-O-B-O."
+    "e": "SOL Y PATO TIENEN O.",
+    "n": "aplicar"
    }
   ],
   [
    3,
    {
     "t": "multiple_choice",
-    "p": "¿CON QUÉ VOCAL TERMINA VASO?",
+    "p": "¿CUÁL DE ESTAS SE PUEDE LEER PORQUE TIENE VOCALES?",
     "o": [
-     "O",
-     "A",
-     "E"
+     "SAL",
+     "SLL",
+     "STL"
     ],
     "r": {
-     "correcta": "O"
+     "correcta": "SAL"
     },
-    "e": "VA-SO."
+    "e": "SAL TIENE LA A.",
+    "n": "aplicar"
    }
   ],
   [
    3,
    {
     "t": "multiple_choice",
-    "p": "¿HAY PALABRAS SIN VOCALES?",
+    "p": "¿CON QUÉ VOCAL TERMINA LA PALABRA NUBE?",
     "o": [
-     "NO",
-     "SÍ"
-    ],
-    "r": {
-     "correcta": "NO"
-    },
-    "e": "TODAS TIENEN VOCALES."
-   }
-  ],
-  [
-   4,
-   {
-    "t": "short_answer",
-    "p": "¿QUÉ VOCAL FALTA? _SO",
-    "o": {},
-    "r": {
-     "acepta": [
-      "O",
-      "o"
-     ]
-    },
-    "e": "OSO."
-   }
-  ],
-  [
-   4,
-   {
-    "t": "short_answer",
-    "p": "¿QUÉ VOCAL FALTA? L_NA",
-    "o": {},
-    "r": {
-     "acepta": [
-      "U",
-      "u"
-     ]
-    },
-    "e": "LUNA."
-   }
-  ],
-  [
-   4,
-   {
-    "t": "short_answer",
-    "p": "¿QUÉ VOCAL FALTA? CAS_",
-    "o": {},
-    "r": {
-     "acepta": [
-      "A",
-      "a"
-     ]
-    },
-    "e": "CASA."
-   }
-  ],
-  [
-   4,
-   {
-    "t": "ordering",
-    "p": "ORDENÁ LAS LETRAS DE UVA.",
-    "o": [
-     "A",
+     "E",
      "U",
-     "V"
+     "A"
     ],
     "r": {
-     "orden": [
-      "U",
-      "V",
-      "A"
+     "correcta": "E"
+    },
+    "e": "NU-BE: TERMINA CON E.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ LA VOCAL QUE FALTA: M___SA",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "E",
+       "e"
+      ]
      ]
     },
-    "e": "U-V-A."
+    "e": "MESA.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ LAS VOCALES QUE FALTAN: G___T___",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "A",
+       "a"
+      ],
+      [
+       "O",
+       "o"
+      ]
+     ]
+    },
+    "e": "GATO.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "MATI ESCRIBIÓ CS PARA DECIR CASA. ¿QUÉ LE FALTA?",
+    "o": [
+     "LAS DOS A",
+     "UNA S",
+     "UNA C"
+    ],
+    "r": {
+     "correcta": "LAS DOS A"
+    },
+    "e": "CASA LLEVA A Y A.",
+    "n": "error"
    }
   ]
  ]
