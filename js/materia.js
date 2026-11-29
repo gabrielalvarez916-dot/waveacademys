@@ -581,12 +581,32 @@
 
   function consigna(x) { return typeof x === 'string' ? x : (x && (x.consigna || x.texto)) || ''; }
 
+  // Hoja de carpeta común a todas las materias: el trabajo se realiza en papel, no en Wave.
+  function hojaCarpetaHtml(f) {
+    var p = D.pasos[f.l.id] || {}, pdf = p.pdf || {}, items = pdf.carpeta || [];
+    return '<section class="cp-hoja">' +
+      '<div class="cp-hoja-cab"><span>WAVE ACADEMY · TRABAJO EN PAPEL</span><b>MI CARPETA</b></div>' +
+      '<div class="cp-hoja-aviso">Esta actividad se hace en tu carpeta física. No escribas las respuestas en esta pantalla.</div>' +
+      '<section class="cp-hoja-seccion cp-titulo"><small>1 · TÍTULO</small><h2>' + esc(f.l.titulo || 'Actividad') + '</h2><p>Copiá el título en una hoja de tu carpeta.</p></section>' +
+      '<section class="cp-hoja-seccion cp-importante"><small>2 · IDEAS IMPORTANTES</small><h3>¿Qué tenés que recordar?</h3><p>Antes de resolver, anotá en tu carpeta las definiciones, explicaciones, reglas, fórmulas o datos importantes que aprendiste en esta lección. Podés volver a consultar la clase y el material de estudio.</p><div class="cp-renglones" aria-hidden="true"><i></i><i></i><i></i></div></section>' +
+      '<section class="cp-hoja-seccion cp-ejercicios"><small>3 · ACTIVIDADES</small><h3>Resolvé en tu carpeta</h3><p>Copiá o resolvé cada consigna en papel. Mostrá los procedimientos cuando corresponda.</p><ol>' +
+      items.map(function (x) { return '<li>' + esc(consigna(x)) + '</li>'; }).join('') +
+      '</ol></section><div class="cp-hoja-pie">Revisá tus procedimientos antes de consultar las soluciones.</div>' +
+      '</section><div class="cp-soluciones" data-cp-soluciones hidden></div>';
+  }
+
   function pantallaPaso(k, f, esGen, n, total, yaHecho) {
     var u = PASO_UI[k], l = f.l, p = D.pasos[l.id] || {};
     var titulo = u.titulo, sub = u.sub, icono = u.icono;
+    if (yaHecho && k === 'carpeta') {
+      return '<div class="rc-cuerpo"><small class="rc-kick">PASO ' + n + ' DE ' + total + '</small>' +
+        hojaCarpetaHtml(f) +
+        '<div class="cp-estado-listo">✓ Ya trabajaste esta actividad en tu carpeta.</div>' +
+        '<div class="rc-pie"><button type="button" class="rc-btn" style="--k:' + u.color + '" data-rc="soluciones">VER SOLUCIONES</button></div></div>';
+    }
     if (yaHecho) { // repaso de un paso terminado: se puede volver a ver, sin rehacer la entrega
-      var hechoTxt = k === 'carpeta' ? 'Ya entregaste tu carpeta ✓ Podés volver a mirar el PDF.' : 'Ya hiciste este paso ✓ Podés volver a verlo cuando quieras.';
-      var conLi = !!(D.interactiva && D.interactiva[l.id]), kk = k === 'carpeta' ? (conLi ? 'leccion' : 'pdf') : k, bt = k === 'carpeta' ? (conLi ? 'VER LA LECCIÓN' : 'VER EL PDF') : u.boton.replace('EMPEZAR', 'VOLVER A HACERLAS');
+      var hechoTxt = 'Ya hiciste este paso ✓ Podés volver a verlo cuando quieras.';
+      var kk = k, bt = u.boton.replace('EMPEZAR', 'VOLVER A HACERLAS');
       return '<div class="rc-cuerpo"><span class="rc-disco" style="--k:#1FB57A">' + ico('check', 56, 3) + '</span>' +
         '<small class="rc-kick">PASO ' + n + ' DE ' + total + '</small><h1>' + esc(titulo) + '</h1><p class="rc-sub">' + esc(hechoTxt) + '</p>' +
         '<div class="rc-pie"><button type="button" class="rc-btn" style="--k:' + u.color + '" data-rc="abrir" data-k="' + kk + '">' + bt + '</button></div></div>';
@@ -599,10 +619,7 @@
       }).join('') + '</div>';
     }
     if (k === 'carpeta') {
-      extra = '<div class="ap-barra-cuest"><button type="button" class="ap-tg" data-cp-tg="1" aria-pressed="false">Ver de a una</button></div><div class="rl-top" data-cp-top style="display:none"><span class="rl-cont"></span></div><div class="rc-items">' + p.pdf.carpeta.map(function (x, i) {
-        return '<label class="rc-item"><span class="mt-preg-n">' + (i + 1) + '</span><span class="rc-item-c"><span class="rc-consigna">' + esc(consigna(x)) +
-          '</span><input type="text" class="rc-in" data-i="' + i + '" maxlength="120" autocomplete="off" placeholder="Tu respuesta"></span></label>';
-      }).join('') + '</div><div class="rc-nav" data-cp-nav style="display:none"><button type="button" class="rc-btn" data-cp-n="-1">‹ Anterior</button><button type="button" class="rc-btn" data-cp-n="1">Siguiente ›</button></div>';
+      extra = hojaCarpetaHtml(f);
     }
     return '<div class="rc-cuerpo"><span class="rc-disco" style="--k:' + u.color + '">' + ico(icono, 56, 2.2) + '</span>' +
       '<small class="rc-kick">PASO ' + n + ' DE ' + total + '</small>' + faltan(n, total) + '<h1>' + esc(titulo) + '</h1><p class="rc-sub">' + esc(sub) + '</p>' + extra +
@@ -825,63 +842,24 @@
     WaveVisor.abrirVideo({ titulo: 'Video · ' + lec.titulo, alTerminar: function () { marcar(paso); }, lista: lista });
   }
 
-  // Carpeta: "Ver de a una" (opcional, lo activa el alumno acá mismo)
-  function carpetaVer(n) {
-    var it = vista.querySelectorAll('.rc-item'), tot = it.length, tg = vista.querySelector('[data-cp-tg]');
-    if (!tot || !tg) return;
-    var una = !!(window.WaveApoyos && WaveApoyos.get('deAUna'));
-    n = Math.max(0, Math.min(tot - 1, n)); vista._cp = n;
-    tg.setAttribute('aria-pressed', una ? 'true' : 'false');
-    [].forEach.call(it, function (e, k) { e.style.display = (!una || k === n) ? '' : 'none'; });
-    var top = vista.querySelector('[data-cp-top]'), nav = vista.querySelector('[data-cp-nav]'), pie = vista.querySelector('.rc-pie');
-    if (top) { top.style.display = una ? '' : 'none'; top.querySelector('.rl-cont').textContent = 'Consigna ' + (n + 1) + ' de ' + tot; }
-    if (nav) {
-      nav.style.display = una ? 'flex' : 'none'; nav.style.marginTop = una ? 'auto' : '';
-      nav.querySelector('[data-cp-n="-1"]').style.visibility = n ? '' : 'hidden';
-      nav.querySelector('[data-cp-n="1"]').style.display = n < tot - 1 ? '' : 'none';
-    }
-    if (pie) pie.style.display = (!una || n === tot - 1) ? '' : 'none';
-  }
-  new MutationObserver(function () {
-    if (vista && vista.querySelector('[data-cp-tg]') && !vista.querySelector('[data-cp-tg]')._ok) { vista.querySelector('[data-cp-tg]')._ok = 1; carpetaVer(0); }
-  }).observe(document.documentElement, { childList: true, subtree: true });
-
-  // Entrega de la carpeta: se corrige acá, sin IA. Se aprueba con hasta 1 mal; al aprobar se muestran las soluciones.
-  async function entregarCarpeta(btn) {
+  // El alumno confirma que terminó el trabajo en papel. Wave registra el paso y recién entonces muestra las soluciones.
+  async function mostrarSolucionesCarpeta(btn, completar) {
     var f = buscarLeccion(hojaAbierta), paso = f && (D.pasos[f.l.id] || {}).pdf;
     if (!paso) return;
-    if (D.prueba) { D.carpeta[paso.id] = true; delete verPaso[f.l.id]; await revisarLeccion(f.l.id); return refrescar(); } // cuenta de prueba: pasa sin responder
-    var inputs = Array.prototype.slice.call(vista.querySelectorAll('.rc-in'));
-    var resp = inputs.map(function (x) { return x.value.trim(); });
-    if (resp.some(function (x) { return !x; })) { toast('Completá todas las respuestas antes de entregar.', true); return; }
     btn.disabled = true;
-    var r = await sb.rpc('entregar_carpeta', { p_step: paso.id, p_respuestas: resp });
+    var r = await sb.rpc(completar ? 'completar_carpeta' : 'ver_soluciones_carpeta', { p_step: paso.id });
     btn.disabled = false;
-    if (r.error) { toast(r.error.message || 'No pudimos entregar. Probá de nuevo.', true); return; }
-    var d = r.data;
-    inputs.forEach(function (x, i) {
-      var fila = x.closest('.rc-item');
-      fila.classList.toggle('ok', !!d.items[i]); fila.classList.toggle('no', !d.items[i]);
-      if (d.items[i]) x.readOnly = true;
-    });
-    var aviso = vista.querySelector('.rc-aviso');
-    if (aviso) aviso.remove();
-    if (!d.todas) {
-      var mal = d.items.map(function (o, i) { return o ? null : i + 1; }).filter(Boolean);
-      var m = document.createElement('div');
-      m.className = 'rc-aviso no';
-      m.textContent = (mal.length === 1 ? 'La consigna ' + mal[0] + ' no coincide' : 'Las consignas ' + mal.join(' y ') + ' no coinciden') + '. Volvé a tu carpeta, revisá el procedimiento y probá de nuevo.';
-      vista.querySelector('.rc-pie').before(m);
-      return;
-    }
+    if (r.error) { toast(r.error.message || 'No pudimos mostrar las soluciones. Probá de nuevo.', true); return; }
     D.carpeta[paso.id] = true;
-    var sols = (d.soluciones || []).map(function (s, i) { return s ? '<li><b>' + (i + 1) + '.</b> ' + esc(s) + '</li>' : ''; }).join('');
-    var ok = document.createElement('div');
-    ok.className = 'rc-aviso ok';
-    var titOk = d.errores ? '¡Aprobada! Tuviste una sola mal: mirá su solución abajo.' : '¡Todas correctas!';
-    ok.innerHTML = '<b>' + titOk + '</b>' + (sols ? '<ul class="rc-sols">' + sols + '</ul>' : '');
-    vista.querySelector('.rc-pie').before(ok);
-    btn.textContent = 'CONTINUAR'; btn.setAttribute('data-rc', 'continuar');
+    var zona = vista.querySelector('[data-cp-soluciones]');
+    if (zona) {
+      zona.hidden = false;
+      zona.innerHTML = '<div class="cp-sol-cab"><span>4 · COMPARÁ TU TRABAJO</span><h3>Soluciones</h3><p>Compará estas respuestas con lo que resolviste en tu carpeta. Si algo no coincide, revisá el procedimiento.</p></div><ol>' +
+        (r.data.soluciones || []).map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ol>';
+    }
+    btn.textContent = 'CONTINUAR';
+    btn.setAttribute('data-rc', 'continuar');
+    btn.disabled = false;
   }
 
   async function descargar(i) {
@@ -1661,7 +1639,8 @@
       if (rc) {
         var a = rc.getAttribute('data-rc');
         if (a === 'abrir') return abrirPaso(rc.getAttribute('data-k'));
-        if (a === 'entregar') return entregarCarpeta(rc);
+        if (a === 'entregar') return mostrarSolucionesCarpeta(rc, true);
+        if (a === 'soluciones') return mostrarSolucionesCarpeta(rc, false);
         if (a === 'continuar') return refrescar();
       }
       var vp = ev.target.closest('[data-ver]');
