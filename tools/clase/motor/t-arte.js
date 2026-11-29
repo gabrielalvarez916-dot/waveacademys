@@ -132,11 +132,11 @@
 
   // camara_angulo: {titulo} — 3 pasos: la cámara se mueve: normal, picado, contrapicado
   T.camara_angulo = { n: function () { return 3; }, armar: function (g, tl, B, d) {
-    var ti = w.titulo(g, d.titulo || 'DÓNDE SE PARA LA CÁMARA'); w.el('rect', { x: 220, y: 900, width: 1480, height: 16, rx: 8, fill: C.suave }, g);
-    var act = w.pieza(g, 1400, 900); actor(act);
-    var ojo = [1400, 610], Y = [640, 320, 870], rayo = w.el('line', { x1: 600, y1: 640, x2: ojo[0] - 190, y2: ojo[1], stroke: C.coral, 'stroke-width': 8, 'stroke-dasharray': '24 18' }, g);
-    var cam = w.pieza(g, 500, 640); camara(cam);
-    var L = ['ÁNGULO NORMAL', 'PICADO · desde arriba', 'CONTRAPICADO · desde abajo'].map(function (s) { var p = w.pieza(g, 960, 1000); w.txt(p, 0, 0, s, 52, C.sol, { 'font-weight': 900 }); return p; });
+    var ti = w.titulo(g, d.titulo || 'DÓNDE SE PARA LA CÁMARA'); var esc = w.el('g', { transform: 'translate(0 -60)' }, g); w.el('rect', { x: 220, y: 900, width: 1480, height: 16, rx: 8, fill: C.suave }, esc);
+    var act = w.pieza(esc, 1400, 900); actor(act);
+    var ojo = [1400, 610], Y = [640, 320, 870], rayo = w.el('line', { x1: 600, y1: 640, x2: ojo[0] - 190, y2: ojo[1], stroke: C.coral, 'stroke-width': 8, 'stroke-dasharray': '24 18' }, esc);
+    var cam = w.pieza(esc, 500, 640); camara(cam);
+    var L = ['ÁNGULO NORMAL', 'PICADO · desde arriba', 'CONTRAPICADO · desde abajo'].map(function (s) { var p = w.pieza(g, 960, 915); w.txt(p, 0, 0, s, 52, C.sol, { 'font-weight': 900 }); return p; });
     L.forEach(function (p, i) { B(i); if (!i) { w.IN(tl, ti, 0); w.IN(tl, act, '<.1', { y: 20 }); w.IN(tl, cam, '<.2', { x: -100, y: 0 }); tl.from(rayo, { opacity: 0, duration: .3 }, '<'); } else { w.OUT(tl, L[i - 1], 0); tl.to(cam.parentNode, { attr: { transform: 'translate(500 ' + Y[i] + ')' }, duration: 1.1, ease: 'power2.inOut' }, '<'); tl.to(rayo, { attr: { y1: Y[i] }, duration: 1.1, ease: 'power2.inOut' }, '<'); } w.IN(tl, p, '<.3'); });
   } };
 
