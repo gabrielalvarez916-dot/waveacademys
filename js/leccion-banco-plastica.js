@@ -58,6 +58,73 @@
     { vis: montes(3), txt: 'Con tres planos <b>superpuestos</b> la hoja, que es plana, da sensación de <b>profundidad</b>.' }]; }); });
   M.planos_profundidad = { tipo: 'ejemplo', pasos: true, render: M.planos_profundidad.render };
 
+  // ---------- tonos: aclarar y oscurecer un mismo color ----------
+  var TONOS = ['#E3F2FD', '#90CAF9', '#1E88E5', '#1565C0', '#0B2F66'], TNOM = ['muy claro', 'claro', 'de partida', 'oscuro', 'muy oscuro'];
+  function tonos(on) { var s = ''; TONOS.forEach(function (c, i) { if (on.indexOf(i) < 0) return; s += rc(14 + i * 64, 60, 56, 80, c, C.osc, 8) + tx(42 + i * 64, 160, TNOM[i], { a: 'middle', s: 9.5, w: 800 }); }); return S(340, 180, s); }
+  ej('escala_tonos', function (el) { escena(el, '', function () { return [
+    { vis: tonos([2]), txt: 'Partimos de un solo color: este <b>azul</b>.' },
+    { vis: tonos([1, 2]), txt: 'Si le agregamos un poco de <b>blanco</b>, se aclara. Sigue siendo azul.' },
+    { vis: tonos([0, 1, 2]), txt: 'Con más blanco obtenemos un celeste muy suave.' },
+    { vis: tonos([0, 1, 2, 3]), txt: 'Para <b>oscurecer</b> se suma, de a muy poco, un color más oscuro o el complementario.' },
+    { vis: tonos([0, 1, 2, 3, 4]), txt: 'Cada versión es un <b>tono</b>: el mismo color, más claro o más oscuro.' }]; }); });
+  M.escala_tonos = { tipo: 'ejemplo', pasos: true, render: M.escala_tonos.render };
+
+  // ---------- paleta en una obra: dominante, apoyos y acento ----------
+  function afiche(n) { var s = rc(4, 4, 332, 206, '#FFFFFF', C.osc, 6);
+    if (n >= 1) s += rc(8, 8, 324, 198, '#1565C0', null, 4);
+    if (n >= 2) s += pa('M8,206 L8,150 Q90,105 175,150 T332,140 L332,206 Z', '#26A69A') + pa('M8,206 L8,180 Q110,150 220,184 T332,176 L332,206 Z', '#B2DFDB');
+    if (n >= 3) s += ci(246, 62, 24, '#FFB300');
+    return S(340, 214, s); }
+  function reparto(n) { var L = [['#1565C0', 'dominante', 58], ['#26A69A', 'apoyo', 20], ['#B2DFDB', 'apoyo', 14], ['#FFB300', 'acento', 8]], ver = n >= 3 ? 4 : n >= 2 ? 3 : n >= 1 ? 1 : 4;
+    return '<div style="display:flex;width:100%;margin:8px auto;max-width:340px;border:1px solid #607D8B;border-radius:6px;overflow:hidden">' + L.slice(0, ver).map(function (q) { return '<span style="width:' + q[2] + '%;height:26px;background:' + q[0] + '"></span>'; }).join('') + '</div>' + '<p class="nat-card">' + (n === 0 ? 'Cuatro colores elegidos' : L.slice(0, ver).map(function (q) { return q[1]; }).filter(function (v, i, a) { return a.indexOf(v) === i; }).join(' · ')) + '</p>'; }
+  ej('paleta_obra', function (el) { escena(el, '', function () { return [
+    { vis: reparto(0), txt: 'Antes de pintar elegimos <b>pocos colores</b>: esa es la paleta de este paisaje.' },
+    { vis: afiche(1) + reparto(1), txt: 'El <b>dominante</b> es el que ocupa más lugar: acá, el azul.' },
+    { vis: afiche(2) + reparto(2), txt: 'Los <b>apoyos</b> acompañan al principal sin taparlo: dos verdes.' },
+    { vis: afiche(3) + reparto(3), txt: 'El <b>acento</b> aparece muy poco y por eso resalta: el sol anaranjado.' }]; }); });
+  M.paleta_obra = { tipo: 'ejemplo', pasos: true, render: M.paleta_obra.render };
+  prDibujo('paleta_obra', [
+    ['En este paisaje, ¿cuál es el color dominante?', 'El azul', ['El anaranjado', 'El verde claro'], function () { return afiche(3); }],
+    ['En este paisaje, ¿cuál es el color de acento?', 'El anaranjado', ['El azul', 'El verde'], function () { return afiche(3); }],
+    ['Querés que un detalle chico resalte. ¿Qué papel le das a su color?', 'Acento', ['Dominante']],
+    ['Un color cubre más de la mitad de la obra. ¿Qué papel cumple?', 'Dominante', ['Acento', 'Apoyo']]]);
+
+  // ---------- soportes: el mismo trazo sobre distintas superficies ----------
+  function sop(k) { var f = ['#FFFFFF', '#FAF6EC', '#C8A27A', '#F1EBDD', '#B98652'][k], s = rc(40, 12, 260, 160, f, C.osc, k === 2 ? 2 : 6), i;
+    if (k === 1) for (i = 0; i < 420; i++) s += ci(46 + (i * 37) % 248, 18 + (i * 61) % 148, 1.1, 'rgba(121,85,72,.28)');
+    if (k === 2) { for (i = 0; i < 20; i++) s += ln(48 + i * 13, 172, 48 + i * 13, 186, '#8D6E63', 3); s += rc(40, 186, 260, 6, '#A9825C', C.osc, 1); }
+    if (k === 3) { for (i = 1; i < 32; i++) s += ln(40 + i * 8, 13, 40 + i * 8, 171, 'rgba(121,85,72,.22)', 1); for (i = 1; i < 20; i++) s += ln(41, 12 + i * 8, 299, 12 + i * 8, 'rgba(121,85,72,.22)', 1); }
+    if (k === 4) for (i = 0; i < 9; i++) s += pa('M42,' + (24 + i * 17) + ' q60,' + ((i % 3) * 8 - 8) + ' 128,0 t128,' + ((i % 2) * 6 - 3), null, 'rgba(78,52,46,.5)', 2);
+    s += pa('M75,120 q45,-80 95,-30 t95,-10', null, '#1565C0', 11, k === 1 || k === 3 ? ' stroke-dasharray="9 2"' : '');
+    return S(340, 200, s); }
+  var SOP = [['Papel liso', 'el trazo sale parejo y limpio'], ['Papel con grano', 'sus pequeños relieves cortan un poco el trazo'], ['Cartón', 'es rígido y aguanta cosas pegadas encima'], ['Lienzo (tela)', 'la trama del tejido se nota en la pintura'], ['Madera', 'es firme y sus vetas quedan a la vista']];
+  ej('soportes', function (el) { escena(el, '', function () { return SOP.map(function (q, k) { return { vis: sop(k) + '<p class="nat-card"><b>' + q[0] + '</b></p>', txt: (k === 0 ? 'La <b>pintura azul</b> es el material; la hoja es el <b>soporte</b>. En ' : 'Mismo material sobre otro soporte: en ') + q[0].toLowerCase() + ', ' + q[1] + '.' }; }); }); });
+  M.soportes = { tipo: 'ejemplo', pasos: true, render: M.soportes.render };
+  prDibujo('soportes', [
+    ['¿Qué soporte es?', 'Madera', ['Papel liso', 'Lienzo (tela)'], function () { return sop(4); }],
+    ['¿Qué soporte es?', 'Lienzo (tela)', ['Cartón', 'Madera'], function () { return sop(3); }],
+    ['¿Qué soporte es?', 'Cartón', ['Papel liso', 'Madera'], function () { return sop(2); }],
+    ['En una pintura con acrílico sobre madera, ¿cuál es el soporte?', 'La madera', ['El acrílico']],
+    ['En un dibujo con tinta sobre tela, ¿cuál es el material?', 'La tinta', ['La tela']]]);
+
+  // ---------- armonía de texturas ----------
+  function trama(t, x, y, w, h) { var s = rc(x, y, w, h, '#FFF3E0', C.osc, 0), i, j;
+    if (t === 0) for (j = y + 8; j < y + h - 4; j += 11) for (i = x + 8; i < x + w - 4; i += 11) s += ci(i, j, 2.2, '#6D4C41');
+    if (t === 1) for (j = y + 7; j < y + h - 2; j += 8) s += ln(x + 3, j, x + w - 3, j, '#00695C', 2);
+    if (t === 2) for (j = y + 12; j < y + h - 4; j += 14) for (i = x + 4; i < x + w - 16; i += 16) s += pa('M' + i + ',' + j + ' q4,-8 8,0 t8,0', null, '#1565C0', 2);
+    if (t === 3) for (i = x + 8; i < x + w - 6; i += 9) s += ln(i - 5, y + h - 4, i + 5, y + 4, '#AD1457', 2);
+    return s; }
+  function mesa(m) { var s = '';
+    if (m === 0) [0, 1, 2, 3, 2, 3, 0, 1, 3, 0, 1, 2].forEach(function (t, k) { s += trama(t, 20 + (k % 4) * 75, 12 + Math.floor(k / 4) * 60, 75, 60); });
+    if (m >= 1) s += trama(0, 20, 12, 300, 180) + trama(1, 205, 120, 95, 55);
+    if (m >= 2) s += rc(40, 30, 130, 80, '#FFF3E0', C.osc, 0);
+    return S(340, 204, s); }
+  ej('armonia_texturas', function (el) { escena(el, '', function () { return [
+    { vis: mesa(0), txt: 'Cuatro texturas repartidas por igual: todas <b>compiten</b> y la mirada no sabe dónde parar.' },
+    { vis: mesa(1), txt: 'Ahora una <b>domina</b> (los puntos) y otra acompaña en una zona chica (las rayas).' },
+    { vis: mesa(2), txt: 'Sumamos una <b>zona lisa</b>: la mirada descansa y las texturas se notan más.' }]; }); });
+  M.armonia_texturas = { tipo: 'ejemplo', pasos: true, render: M.armonia_texturas.render };
+
   // ---------- tres maneras de bocetar el mismo objeto (una taza) ----------
   function taza(k, x) { var s = rc(x, 8, 140, 170, '#FFFDF7', C.osc, 6);
     if (k === 0) s += g('translate(' + x + ' 0)', pa('M45,55 q-8,50 6,92 M96,52 q10,46 -4,96 M40,58 q30,-16 62,-4 M48,148 q24,14 46,0 M98,70 q36,4 2,48 M52,60 q20,10 48,-4', null, C.osc, 1.6));
@@ -95,11 +162,12 @@
     if (k >= 4) s += pa('M95,128 L95,82 M95,100 L72,78 M95,94 L120,70 M95,82 L84,62 M95,82 L110,58', null, '#212121', 3) + pa('M180,48 q10,-10 20,0 q10,-10 20,0', null, '#212121', 2.5);
     return hoja(s); }
   function collage() { return hoja(pa('M40,60 L150,40 L160,150 L55,165 Z', '#EF9A9A') + g('rotate(8 200 100)', rc(140, 55, 130, 90, '#ECEFF1', C.gris, 0) + [0, 1, 2, 3, 4, 5].map(function (i) { return ln(150, 70 + i * 12, 258, 70 + i * 12, '#90A4AE', 3); }).join('')) + pa('M200,130 L300,110 L290,190 L215,185 Z', '#81C784') + ci(110, 130, 38, '#FFD54F', C.osc)); }
-  ej('tecnicas_mixtas', function (el) { escena(el, sel('t', 'Qué vemos', [['frotage', 'Frotage'], ['collage', 'Collage y ensamblaje'], ['mixta', 'Técnica mixta, por capas']], 'frotage'), function (o) { var t = o.t || 'frotage';
+  ej('tecnicas_mixtas', function (el, p) { var md = (p && p.modo) || ''; escena(el, md ? '' : sel('t', 'Qué vemos', [['frotage', 'Frotage'], ['collage', 'Collage y ensamblaje'], ['mixta', 'Técnica mixta, por capas']], 'frotage'), function (o) { var t = md || o.t || 'frotage';
     if (t === 'frotage') return [{ vis: frot(0), txt: '<b>Frotage</b>: se parte de una superficie con relieve, como una hoja de árbol con las nervaduras hacia arriba.' }, { vis: frot(1), txt: 'Se apoya un <b>papel fino</b> encima y se sujeta para que no se mueva.' }, { vis: frot(2), txt: 'Se frota con el lápiz de costado: la <b>textura aparece</b> en el papel.' }];
     if (t === 'collage') return [{ vis: collage(), txt: '<b>Collage</b>: se arma una imagen <b>pegando</b> recortes de papeles, telas o fotos, que se superponen.' }, { vis: collage() + nota('Cuando se unen objetos con volumen (tapas, maderas, cajas), se llama <b>ensamblaje</b>.'), txt: 'El collage suele ser plano; el <b>ensamblaje</b> sale hacia el espacio.' }];
     var V = ['La hoja en blanco: el <b>soporte</b>. Para técnicas con agua conviene un papel grueso.', 'Capa 1: dibujamos con <b>crayón de cera</b>.', 'Capa 2: pasamos <b>acuarela</b>. La cera rechaza el agua y el dibujo sigue visible.', 'Capa 3: con la pintura <b>seca</b>, pegamos recortes.', 'Capa 4: los detalles finos van al final, con <b>tinta o marcador</b>. Mezclar varias técnicas es <b>técnica mixta</b>.'];
     return V.map(function (v, k) { return { vis: mixta(k), txt: v }; }); }); });
+  M.tecnicas_mixtas = { tipo: 'ejemplo', pasos: true, render: M.tecnicas_mixtas.render };
   prDibujo('tecnicas_mixtas', [
     ['¿Con qué técnica se hizo?', 'Frotage', ['Collage', 'Ensamblaje'], function () { return frot(2); }],
     ['¿Con qué técnica se hizo?', 'Collage', ['Frotage', 'Acuarela sola'], collage],
@@ -197,4 +265,78 @@
       { vis: hoja(tiras(2) + caja3('#BDBDBD', '#BDBDBD', '#BDBDBD')), txt: 'Con <b>un solo valor</b> en las tres caras, la caja se ve aplastada.' },
       { vis: hoja(tiras(2) + caja3('#F5F5F5', '#BDBDBD', '#616161')), txt: 'Con <b>un valor distinto en cada cara</b> aparece el volumen: eso es trabajar el <b>claroscuro</b>.' }]; }); });
   M.claroscuro_caja = { tipo: 'ejemplo', pasos: true, render: M.claroscuro_caja.render };
+  // ---------- M3 y M4 de Arte I: cada concepto con su propio dibujo ----------
+  function pasos(nombre, L) { ej(nombre, function (el) { escena(el, '', L); }); }
+  // temperatura: dos cabañas (cálida adelante, fría al fondo)
+  function cabana(x, y, k, pared, techo) { return g('translate(' + x + ' ' + y + ') scale(' + k + ')', rc(0, 40, 90, 66, pared, C.osc, 2) + pa('M-10,42 L45,0 L100,42 Z', techo, C.osc, 2) + rc(36, 68, 22, 38, techo, C.osc, 1)); }
+  pasos('temperatura_color', function () { var F = '#E3F2FD'; return [
+    { vis: hoja(cabana(40, 60, 1.1, '#FB8C00', '#C62828')), txt: 'Esta cabaña usa <b>rojo, naranja y amarillo</b>: son colores <b>cálidos</b>, que suelen sentirse enérgicos.' },
+    { vis: hoja(cabana(40, 60, 1.1, '#FB8C00', '#C62828') + cabana(210, 60, 1.1, '#42A5F5', '#283593')), txt: 'La otra, con <b>azules</b>, usa colores <b>fríos</b>: suelen dar calma. Los verdes y violetas también entran en este grupo.' },
+    { vis: hoja(rc(10, 10, 320, 110, F, null, 0) + cabana(200, 36, .65, '#90CAF9', '#5C6BC0') + cabana(44, 78, 1.15, '#FB8C00', '#C62828'), 340, 214), txt: 'Juntas en un paisaje, la cálida parece <b>acercarse</b> y la fría <b>alejarse</b>. Así el color ayuda a dar profundidad.' }]; });
+  // complementarios: el mismo círculo sobre un vecino y sobre su opuesto
+  function par(fondo, figura, x, pie) { return rc(x, 25, 140, 130, fondo, C.osc, 8) + ci(x + 70, 90, 38, figura) + tx(x + 70, 178, pie, { a: 'middle', s: 11, w: 800 }); }
+  pasos('complementarios', function () { return [
+    { vis: hoja(par('#FB8C00', '#E53935', 20, 'rojo sobre naranja')), txt: 'Un círculo <b>rojo</b> sobre naranja, un color parecido: se distingue poco.' },
+    { vis: hoja(par('#FB8C00', '#E53935', 20, 'rojo sobre naranja') + par('#2E7D32', '#E53935', 180, 'rojo sobre verde')), txt: 'El mismo rojo sobre <b>verde</b>, su opuesto en el círculo cromático, se ve mucho más intenso.' },
+    { vis: fila([[hoja(par('#1565C0', '#FB8C00', 100, ''), 340, 180), 'azul y naranja'], [hoja(par('#6A1B9A', '#FDD835', 100, ''), 340, 180), 'violeta y amarillo']]), txt: 'Hay otros pares <b>complementarios</b>: azul con naranja y violeta con amarillo.' }]; });
+  // armonías: la misma flor pintada de tres maneras
+  function flor(fondo, petalo, centro, hojaC) { var s = rc(8, 8, 100, 140, fondo, C.osc, 6), i; s += pa('M58,80 L58,142', null, hojaC, 5) + pa('M58,122 q22,-26 36,-8 q-14,20 -36,8', hojaC);
+    for (i = 0; i < 6; i++) { var a = i * Math.PI / 3; s += ci(N.r1(58 + 21 * Math.cos(a)), N.r1(66 + 21 * Math.sin(a)), 15, petalo); } return S(116, 156, s + ci(58, 66, 13, centro)); }
+  var ARM = [[function () { return flor('#FFF8E1', '#FB8C00', '#FDD835', '#E64A19'); }, 'análoga'], [function () { return flor('#6A1B9A', '#FDD835', '#7B1FA2', '#C0CA33'); }, 'complementaria'], [function () { return flor('#E3F2FD', '#1E88E5', '#0D47A1', '#64B5F6'); }, 'monocromática']];
+  pasos('armonia_flor', function () { var F = function (n) { return fila(ARM.slice(0, n).map(function (a) { return [a[0](), a[1]]; })); }; return [
+    { vis: F(1), txt: 'Armonía <b>análoga</b>: colores vecinos del círculo, como amarillo y naranjas. La flor se ve unida.' },
+    { vis: F(2), txt: 'Armonía <b>complementaria</b>: colores opuestos, como violeta y amarillo. El contraste es fuerte.' },
+    { vis: F(3), txt: 'Armonía <b>monocromática</b>: un solo color con tonos claros y oscuros.' }]; });
+  // hoja de pruebas: probar, mirar y cambiar una sola cosa
+  function prueba(cols, anchos, marca) { var x = 30, s = tx(170, 30, 'HOJA DE PRUEBAS', { a: 'middle', s: 12, w: 900 }); cols.forEach(function (c, i) { s += rc(x, 55, anchos[i], 90, c, C.osc, 3); x += anchos[i]; }); return hoja(s + (marca ? tx(170, 180, marca, { a: 'middle', s: 12, w: 800 }) : '')); }
+  pasos('hoja_pruebas', function () { return [
+    { vis: prueba(['#1565C0', '#26A69A', '#E53935'], [93, 93, 94], 'primera prueba: partes iguales'), txt: 'Antes de pintar la obra, se ponen los colores <b>juntos</b> en una hoja aparte.' },
+    { vis: prueba(['#1565C0', '#26A69A', '#E53935'], [93, 93, 94], 'el rojo compite con todo'), txt: 'Se mira el conjunto: ¿hay algún color que <b>moleste</b> o tape a los demás?' },
+    { vis: prueba(['#1565C0', '#26A69A', '#E53935'], [170, 90, 20], 'cambió solo la cantidad de rojo'), txt: 'Se <b>cambia una sola cosa</b>, en este caso la cantidad de rojo, y se vuelve a mirar.' },
+    { vis: prueba(['#1565C0', '#26A69A', '#FFB300'], [170, 90, 20], 'ahora cambió solo ese color'), txt: 'Si todavía no funciona, se prueba <b>otro color</b>. Así se sabe qué cambio produjo la mejora.' }]; });
+  // táctil y visual: un ladrillo con relieve y su dibujo plano
+  function muro(relieve) { var s = '', r, c; for (r = 0; r < 4; r++) for (c = 0; c < 3; c++) { var x = c * 44 + (r % 2) * 22, y = r * 24; if (relieve) s += rc(x + 4, y + 5, 40, 20, '#5D4037', null, 2); s += rc(x, y, 40, 20, '#BF6B45', C.osc, 2); } return s; }
+  function lado(corte) { return pa(corte ? 'M10,40 h30 v-12 h30 v12 h14 v-12 h30 v12 h30' : 'M10,40 L144,40', null, C.osc, 4) + tx(77, 66, corte ? 'de costado: sube y baja' : 'de costado: plano', { a: 'middle', s: 10, w: 800 }); }
+  pasos('tactil_visual', function () { var A = g('translate(14 26)', muro(true)) + tx(86, 144, 'pared real', { a: 'middle', s: 12, w: 900 }), B2 = g('translate(186 26)', muro(false)) + tx(258, 144, 'dibujo en papel', { a: 'middle', s: 12, w: 900 }); return [
+    { vis: hoja(A), txt: 'En una pared real, los ladrillos <b>sobresalen</b>: al pasar la mano se sienten. Es textura <b>táctil</b>.' },
+    { vis: hoja(A + B2), txt: 'En el dibujo se ven ladrillos parecidos, pero la hoja es lisa. Es textura <b>visual</b>.' },
+    { vis: hoja(A + B2 + g('translate(10 140)', lado(true)) + g('translate(180 140)', lado(false)), 340, 220), txt: 'Mirando <b>de costado</b> se nota la diferencia: una tiene relieve y la otra solo lo representa.' }]; });
+  // textura dibujada sobre figuras
+  function figs(n) { var s = '', i, j;
+    s += pa('M20,100 C40,55 110,55 130,95 L160,70 L160,135 L130,108 C110,150 40,150 20,100 Z', '#E1F5FE', C.osc, 2) + ci(45, 92, 4, C.osc);
+    s += rc(190, 40, 50, 140, '#EFE0D0', C.osc, 4) + pa('M262,170 L275,110 L305,92 L326,130 L318,170 Z', '#ECEFF1', C.osc, 2);
+    if (n >= 1) for (j = 0; j < 3; j++) for (i = 0; i < 5; i++) s += pa('M' + (58 + i * 14 + (j % 2) * 7) + ',' + (84 + j * 14) + ' q12,7 0,14', null, '#01579B', 1.8);
+    if (n >= 2) for (i = 0; i < 6; i++) s += pa('M' + (196 + i * 8) + ',46 q' + (i % 2 ? 6 : -6) + ',32 0,64 t0,64', null, '#5D4037', 1.8);
+    if (n >= 3) for (i = 0; i < 55; i++) s += ci(274 + (i * 17) % 44, 114 + (i * 29) % 52, 1.7, '#455A64');
+    return hoja(s); }
+  pasos('textura_dibujada', function () { return [
+    { vis: figs(0), txt: 'Tres figuras solo con contorno: un pez, un tronco y una piedra se ven igual de <b>lisos</b>.' },
+    { vis: figs(1), txt: 'En el pez, repetimos <b>curvas cortas</b> una al lado de otra y aparecen escamas.' },
+    { vis: figs(2), txt: 'En el tronco, <b>líneas largas e irregulares</b> sugieren la corteza.' },
+    { vis: figs(3), txt: 'En la piedra, muchos <b>puntos</b> dan sensación de superficie granulada.' }]; });
+  // reciclado: del descarte a la obra
+  var TAP = ['#E53935', '#1E88E5', '#FDD835', '#43A047'];
+  function sueltas() { var s = ''; for (var i = 0; i < 12; i++) s += ci(40 + (i * 53) % 120, 55 + (i * 37) % 110, 13, TAP[i % 4], C.osc); return s; }
+  function pezTapas() { var s = '', P = [[0, 0], [1, -1], [1, 0], [1, 1], [2, -1], [2, 0], [2, 1], [3, 0], [4, -1], [4, 0], [4, 1]]; P.forEach(function (q, i) { s += ci(195 + q[0] * 27, 105 + q[1] * 29, 13, TAP[i === 0 ? 3 : q[0] % 3], C.osc); }); return s + ci(195, 101, 3, '#fff'); }
+  pasos('reciclado', function () { return [
+    { vis: hoja(sueltas()), txt: 'Juntamos <b>tapitas</b> usadas, limpias y secas. Antes de tirarlas pueden ser material.' },
+    { vis: hoja(sueltas() + [0, 1, 2, 3].map(function (c) { return ci(205 + c * 34, 105, 15, TAP[c], C.osc); }).join('')), txt: 'Las <b>separamos por color</b> y tamaño para ver con qué contamos.' },
+    { vis: hoja(pezTapas()), txt: 'Las <b>acomodamos sin pegar</b> hasta que la forma funcione, como este pez.' },
+    { vis: hoja(rc(165, 40, 160, 130, '#C8A27A', C.osc, 6) + pezTapas()), txt: 'Recién entonces se <b>pegan</b> sobre un soporte firme, como un cartón.' }]; });
+  M.color_emocion = { tipo: 'ejemplo', pasos: true, render: M.color_emocion.render };
+  M.temperatura_color = { tipo: 'ejemplo', pasos: true, render: M.temperatura_color.render };
+  M.complementarios = { tipo: 'ejemplo', pasos: true, render: M.complementarios.render };
+  M.armonia_flor = { tipo: 'ejemplo', pasos: true, render: M.armonia_flor.render };
+  M.hoja_pruebas = { tipo: 'ejemplo', pasos: true, render: M.hoja_pruebas.render };
+  M.tactil_visual = { tipo: 'ejemplo', pasos: true, render: M.tactil_visual.render };
+  M.textura_dibujada = { tipo: 'ejemplo', pasos: true, render: M.textura_dibujada.render };
+  M.reciclado = { tipo: 'ejemplo', pasos: true, render: M.reciclado.render };
+  // intención: el mismo cartel de biblioteca, de un color que contradice el mensaje a uno que lo acompaña
+  function cartel(f, l, pie) { return hoja(rc(70, 18, 200, 140, f, C.osc, 10) + pa('M120,70 Q145,56 170,70 Q195,56 220,70 L220,112 Q195,98 170,112 Q145,98 120,112 Z', '#FFFFFF', C.osc, 2) + pa('M170,70 L170,112', null, C.osc, 2) + tx(170, 143, 'BIBLIOTECA', { a: 'middle', s: 17, w: 900, c: l }) + tx(170, 188, pie, { a: 'middle', s: 12, w: 800 })); }
+  pasos('intencion_cartel', function () { return [
+    { vis: cartel('#ECEFF1', '#263238', 'mensaje: «vení a leer tranquilo»'), txt: 'Primero se escribe el <b>mensaje</b>: este cartel tiene que invitar a leer con calma. Todavía no tiene color.' },
+    { vis: cartel('#E53935', '#FFF176', 'prueba 1: rojo y amarillo'), txt: 'Probamos rojo y amarillo intensos. Llaman la atención, pero <b>contradicen</b> la calma que buscamos.' },
+    { vis: cartel('#B2DFDB', '#0D47A1', 'prueba 2: verde suave y azul'), txt: 'Un verde suave con letras azules <b>acompaña</b> mejor el mensaje y se sigue leyendo.' },
+    { vis: cartel('#B2DFDB', '#0D47A1', '¿qué le transmite a otra persona?'), txt: 'Por último se le muestra a otra persona para <b>comprobar</b> si entiende lo que quisimos decir.' }]; });
+  M.intencion_cartel = { tipo: 'ejemplo', pasos: true, render: M.intencion_cartel.render };
 })();
