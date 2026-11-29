@@ -27,9 +27,9 @@
     return S(470, 195, s); }
   M.linea_historica = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var L0 = p.items ? p.items.map(function (e) { return [e.t, e.a, e.e || '📌']; }) : LINEAS[p.linea || 'america'] || LINEAS.america;
     escena(el, '', function () { var L = L0.slice().sort(function (a, b) { return a[1] - b[1]; }), P = [{ vis: linea(L, 0), txt: 'Una <b>línea de tiempo</b> ordena los hechos de izquierda a derecha, de lo más antiguo a lo más reciente, con una escala pareja.' }];
-      L.forEach(function (e, j) { P.push({ vis: linea(L, j + 1), txt: '<b>' + e[0] + '</b>: año ' + anio(e[1]) + ', siglo <b>' + siglo(e[1]) + '</b>.' }); });
+      L.forEach(function (e, j) { P.push({ vis: linea(L, j + 1), txt: '<b>' + e[0] + '</b>: año ' + anio(e[1]) + (p.siglos === false ? '.' : ', siglo <b>' + siglo(e[1]) + '</b>.') }); });
       var a = 0, b = L.length - 1; P.push({ vis: linea(L, L.length, a, b), txt: 'Entre «' + L[a][0].toLowerCase() + '» y «' + L[b][0].toLowerCase() + '» pasaron <b>' + fmt(entre(L[a][1], L[b][1])) + ' años</b>' + (L[a][1] < 0 && L[b][1] > 0 ? ' (sumamos los dos y restamos 1, porque no existe el año 0).' : ' (restamos el más antiguo al más reciente).') });
-      P.push({ vis: linea(L, L.length) + card('Siglo = año ÷ 100, redondeando hacia arriba: 1810 → 18,1 → siglo <b>XIX</b>. Los años 1801 a 1900 son el siglo XIX.'), txt: 'Para saber el siglo, dividimos el año por 100 y redondeamos hacia arriba. Se escribe con números romanos.' });
+      if (p.siglos !== false) P.push({ vis: linea(L, L.length) + card('Siglo = año ÷ 100, redondeando hacia arriba: 1810 → 18,1 → siglo <b>XIX</b>. Los años 1801 a 1900 son el siglo XIX.'), txt: 'Para saber el siglo, dividimos el año por 100 y redondeamos hacia arriba. Se escribe con números romanos.' });
       return P; });
   } };
   M.linea_historica_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = { v: -1 };

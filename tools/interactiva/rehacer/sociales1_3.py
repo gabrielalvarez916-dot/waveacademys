@@ -9,7 +9,7 @@ RAIZ = os.path.join(os.path.dirname(__file__), '..', '..', '..')
 def NUM(p, v, e, n='aplicar'): return {"t": "numeric", "p": p, "o": {}, "r": {"acepta": [v]}, "e": e, "n": n}
 def SH(p, ac, e, n='aplicar'): return {"t": "short_answer", "p": p, "o": {}, "r": {"acepta": ac}, "e": e, "n": n}
 def X(motor, consigna, items, **k): return m(motor, consigna=consigna, items=items, **k)
-def LH(items): return m('linea_historica', items=[{'t': t, 'a': a, 'e': e} for t, a, e in items])
+def LH(items): return m('linea_historica', siglos=False, items=[{'t': t, 'a': a, 'e': e} for t, a, e in items])
 ESTADO = {'Atlántico': 'en el Atlántico', 'Índico': 'en el Índico', 'Pacífico': 'en el Pacífico', 'Glacial Ártico': 'en el Ártico', 'Ciudad de salida': 'en la ciudad de salida', 'Control de salida': 'en el primer control', 'El límite': 'sobre la línea del límite', 'Control de ingreso': 'en el segundo control', 'Ciudad de llegada': 'en la ciudad de llegada', 'Negociación': 'texto en discusión', 'Firma': 'texto firmado', 'Aprobación interna': 'texto aprobado en el país', 'Ratificación': 'acuerdo ratificado', 'Aplicación': 'acuerdo en vigencia', 'Río original': 'río libre', 'Obra': 'río en obra', 'Embalse': 'agua embalsada', 'Nuevos usos': 'ambiente transformado', 'Base: 24 grados': '24 grados', '1000 m más: 18 grados': '18 grados', '2000 m más: 12 grados': '12 grados', '3000 m más: 6 grados': '6 grados', '4000 m más: 0 grados': '0 grados', 'Pastizal': 'pastizal natural', 'Ganadería': 'campo ganadero', 'Agricultura': 'campo sembrado', 'Ciudades y puertos': 'región transformada'}
 def REC(nombre, ficha, est): return m('recorrido', items=[{'nombre': nombre, 'ficha': ficha, 'est': [list(x) + [ESTADO[x[0]]] for x in est]}])
 
@@ -20,7 +20,7 @@ L = {
    ('Continente', 'Es una gran extensión de tierra emergida que se distingue de otras por su ubicación, sus límites naturales y su historia.'),
    'En un planisferio los continentes se ubican usando referencias como el Ecuador y el meridiano de Greenwich. Con esas dos líneas podemos decir si un lugar está al norte o al sur, y al este o al oeste, aunque nunca hayamos estado allí.',
    ['Ecuador: norte y sur.', 'Greenwich: este y oeste.']),
- T('Los océanos conectan', REC('Una vuelta por los océanos', '⛵', [['Atlántico', '🌊', 'separa América de Europa y África'], ['Índico', '🐠', 'baña África, Asia y Oceanía'], ['Pacífico', '🐋', 'es el más extenso y llega hasta América'], ['Glacial Ártico', '🧊', 'rodea la zona del polo norte']]),
+ T('Los océanos conectan', m('oceanos'),
    X('unir_x', 'Uní cada océano con una pista.', [{'pares': [['Pacífico', 'El de mayor superficie'], ['Atlántico', 'Entre América y África'], ['Índico', 'Al sur de Asia'], ['Glacial Ártico', 'Alrededor del polo norte']]}]),
    ('Océano', 'Es una enorme masa de agua salada que separa continentes y que se comunica con las demás masas oceánicas.'),
    'Aunque tengan nombres distintos, las aguas oceánicas están conectadas entre sí. Por eso los barcos pueden unir puertos muy lejanos, y gran parte de las mercaderías que se intercambian entre países viaja por mar durante varias semanas.',
@@ -41,7 +41,7 @@ L = {
    ('Cambio político', 'Es una transformación en los Estados, sus gobiernos o sus límites que modifica la forma en que se dibuja el mapa.'),
    'Durante el siglo veinte y lo que va del actual hubo muchas transformaciones: algunos Estados se dividieron, otros se unieron y numerosas colonias alcanzaron la independencia. Por eso conviene mirar siempre de qué año es el mapa que usamos.',
    ['Mirá la fecha del mapa.', 'Los límites pueden cambiar.']),
- T('Por qué cambia', m('esquema', items=[{'nombre': 'Cuatro caminos de cambio', 'cols': ['Causa', 'Qué ocurre', 'Caso'], 'filas': [['Independencia', 'un pueblo deja de depender de otro', 'Ghana'], ['Unión', 'dos Estados forman uno', 'Alemania'], ['División', 'un Estado se separa en varios', 'Checoslovaquia'], ['Votación', 'la población decide', 'Sudán del Sur']], 'cierre': 'Un mismo cambio puede combinar varias causas.'}]),
+ T('Por qué cambia', m('cambios_mapa'),
    X('clasificar_x', '¿El caso es una unión o una división de Estados?', [['Alemania en 1990', 0], ['Yemen en 1990', 0], ['Tanzania, formada en 1964', 0], ['Checoslovaquia en 1993', 1], ['Sudán en 2011', 1], ['La Unión Soviética en 1991', 1]], cajas=['Unión', 'División'], cuantos=6),
    ('Independencia', 'Es el proceso por el cual un territorio deja de depender de otro Estado y empieza a gobernarse por sí mismo.'),
    'Las fronteras también pueden cambiar después de una guerra o de un acuerdo negociado entre gobiernos. En cada caso conviene preguntar quiénes participaron, qué buscaban y cómo afectó la decisión a las personas que vivían en ese lugar.',
@@ -57,7 +57,7 @@ L = {
    R('Plebiscito', 'Es una votación en la que la población responde sobre una decisión muy importante.', 'Sudán del Sur en 2011'),
    R('Límite natural', 'Es el que sigue un elemento del relieve o un curso de agua.', 'un río entre dos países')]},
 '3': {'temas': [
- T('Bloques regionales', m('esquema', items=[{'nombre': 'Cuatro bloques', 'raiz': 'Bloques regionales', 'ramas': [['Mercosur', ['América del Sur'], 'Facilita el <b>comercio</b> entre sus miembros.'], ['Unión Europea', ['Europa'], 'Muchos de sus miembros usan el <b>euro</b>.'], ['T-MEC', ['América del Norte'], 'Reúne a <b>tres países</b>.'], ['ASEAN', ['Sudeste de Asia'], 'Promueve la <b>cooperación regional</b>.']], 'cierre': 'Cada bloque tiene reglas y alcances propios.'}]),
+ T('Bloques regionales', m('bloques_mapa'),
    X('unir_x', 'Uní cada bloque con su región.', [{'pares': [['Mercosur', 'América del Sur'], ['Unión Europea', 'Europa'], ['T-MEC', 'América del Norte'], ['ASEAN', 'Sudeste asiático']]}]),
    ('Bloque regional', 'Es un grupo de países que acuerdan cooperar y reducir trabas, en especial para comerciar entre ellos.'),
    'Pertenecer a un bloque puede facilitar la venta de productos, los viajes o los estudios, pero también obliga a negociar decisiones con otros. Cada acuerdo es diferente, así que no todos llegan al mismo grado de integración ni comparten una moneda.',
@@ -78,11 +78,15 @@ L = {
    R('Cooperación', 'Es el trabajo conjunto entre países para resolver un problema que les interesa.', 'compartir datos de salud'),
    R('Estado miembro', 'Es un país que forma parte de una organización y asume sus compromisos.', 'Chile en la ONU')]},
 '4': {'temas': [
- T('Soberanía y territorio', m('capas', items=[{'nombre': 'Las partes de un territorio', 'texto': 'El territorio de un Estado incluye {{el suelo y lo que hay debajo|Terrestre|Es la parte <b>más visible</b> del territorio.}}, {{una franja de mar junto a la costa|Marítimo|Solo la tienen los Estados <b>con costa</b>.}} y {{el aire que está encima|Aéreo|Por eso los aviones necesitan <b>permiso</b>.}}.'}]),
+ T('Soberanía y territorio', m('territorio'),
    X('clasificar_x', '¿A qué parte del territorio corresponde?', [['Un yacimiento bajo el suelo', 0], ['Una montaña', 0], ['La ruta de un avión sobre una ciudad', 1], ['El espacio por donde vuela un dron', 1], ['Las aguas cercanas a la costa', 2], ['Una bahía junto al puerto', 2]], cajas=['Terrestre', 'Aéreo', 'Marítimo'], cuantos=6),
    ('Soberanía', 'Es el poder que tiene un Estado para tomar decisiones y hacer cumplir sus leyes dentro de su territorio.'),
    'Ese poder alcanza a la superficie, al subsuelo, a una parte del mar y al espacio aéreo. Aun así, los Estados firman tratados y aceptan reglas internacionales, de modo que ejercer la soberanía no significa actuar sin ningún compromiso con los demás.',
-   ['Mar territorial: hasta 12 millas.', 'Recursos: hasta 200 millas.']),
+   ['Suelo, mar y aire.', 'También hay compromisos.']),
+ T('Las zonas del mar', m('zonas_mar'), m('zonas_mar_x'),
+   ('Zona económica exclusiva', 'Es la franja marina, de hasta doscientas millas desde la costa, donde un Estado tiene derechos sobre los recursos.'),
+   'La convención de las Naciones Unidas sobre el derecho del mar ordena estas franjas. En el mar territorial el Estado ejerce soberanía, aunque los barcos extranjeros pueden pasar pacíficamente, y más afuera sus derechos se concentran en explorar y aprovechar recursos.',
+   ['Hasta 12 millas: mar territorial.', 'Hasta 200: recursos.']),
  T('Territorios en disputa', LH([('El Reino Unido ocupa las islas Malvinas', 1833, '🏝️'), ('Se firma el Tratado Antártico', 1959, '🐧'), ('Se firma la convención sobre el derecho del mar', 1982, '🌊'), ('Nueva Constitución argentina', 1994, '📘')]),
    X('elegir_x', 'Elegí la respuesta correcta.', [{'cons': '¿Qué establece el Tratado Antártico sobre los reclamos de soberanía?', 'ops': ['Quedan en suspenso mientras rige', 'Se resolvieron todos', 'Se repartió el continente entre todos'], 'ayuda': 'No se resolvieron ni se anularon.'}, {'cons': 'Dos Estados reclaman el mismo territorio. ¿Cuál es un camino pacífico?', 'ops': ['Negociar por vía diplomática', 'Ocupar por la fuerza', 'Borrar el otro país del mapa'], 'ayuda': 'Pensá en el diálogo.'}]),
    ('Disputa territorial', 'Es un desacuerdo entre Estados sobre cuál de ellos tiene derecho a ejercer soberanía en un lugar determinado.'),
@@ -96,7 +100,7 @@ L = {
    R('Plataforma continental', 'Es la prolongación del continente por debajo del mar, con recursos en su suelo.', 'petróleo bajo el fondo marino')]},
 }
 # Versión para otros países: se cambia lo que habla desde la Argentina.
-t = L['4']['temas'][1]
+t = L['4']['temas'][2]
 t['neutro'] = {'ejemplo': LH([('Se firma el Tratado Antártico', 1959, '🐧'), ('Se firma la convención sobre el derecho del mar', 1982, '🌊'), ('La Corte Internacional resuelve el caso de la península de Bakassi', 2002, '⚖️'), ('La Corte Internacional fija el límite marítimo entre Perú y Chile', 2014, '🗺️')])}
 for b in t['explicacion']:
     if b['tipo'] == 'parrafo': b['neutro'] = {'texto': 'Algunos desacuerdos se resuelven en la Corte Internacional de Justicia, como el límite marítimo entre Perú y Chile, y otros siguen abiertos durante muchos años. En la Antártida varios países presentaron reclamos, pero el tratado dedica el continente a la paz y a la investigación científica.'}

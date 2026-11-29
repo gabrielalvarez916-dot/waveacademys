@@ -242,6 +242,88 @@
   } };
 
   N.soc2 = { climo: climo, CLI: CLI, placas: placas, PLA: PLA, cuenca: cuenca, CUE: CUE, BIO: BIO, paisaje: paisaje, FAL: FAL, CN: CN, argDib: argDib };
+  // =====================================================================================
+  // DIBUJOS CON PARTES: el ejemplo las muestra de a una y la práctica pide tocarlas
+  // =====================================================================================
+  function pol(pts, f, borde, w) { return '<polygon points="' + pts + '" fill="' + f + '" stroke="' + (borde || '#fff') + '" stroke-width="' + (w || 1.5) + '" stroke-linejoin="round"/>'; }
+  function conPartes(dibujo, partes, intro, cierre) { // partes: [nombre, explicación, x, y, consigna de práctica]
+    function marcas(k, tap) { var s = ''; partes.forEach(function (q, j) { if (tap) s += '<g data-t="' + j + '" class="nat-tap">' + ci(q[2], q[3], 12, '#fff', C.osc) + tx(q[2], q[3] + 4, j + 1, { a: 'middle', s: 11, w: 900 }) + '</g>';
+      else if (j <= k) { var an = q[0].length * 6.4 + 14, x = Math.max(an / 2 + 3, Math.min(467 - an / 2, q[2])); s += rc(x - an / 2, q[3] - 11, an, 21, j === k ? '#FFF3C4' : '#fff', j === k ? C.coral : C.teal, 8) + tx(x, q[3] + 4, q[0], { a: 'middle', s: 11, w: 900 }); } }); return s; }
+    var ej = function (el) { escena(el, '', function () { var P = [{ vis: S(470, 250, dibujo(-1)), txt: intro }];
+      partes.forEach(function (q, k) { P.push({ vis: S(470, 250, dibujo(k) + marcas(k)), txt: '<b>' + q[0] + '</b>: ' + q[1] + '.' }); });
+      P.push({ vis: S(470, 250, dibujo(-1) + marcas(partes.length)), txt: cierre }); return P; }); };
+    var ex = function (el, p, api) { var u = {}; tocar(el, api, function () { var k = rot(partes.length, u);
+      return { cons: 'Tocá el número que corresponde: <b>' + partes[k][4] + '</b>.', svg: S(470, 250, dibujo(-1) + marcas(-1, true)), ok: k, ayuda: 'Mirá en qué parte del dibujo ocurre.', bien: '¡Bien! Es ' + partes[k][0] + '.' }; }); };
+    return { ej: ej, ex: ex };
+  }
+  function res(d, k, j) { return '<g opacity="' + (k < 0 || k === j ? 1 : 0.35) + '">' + d + '</g>'; }
+
+  var D_esferas = conPartes(function (k) {
+    return res(rc(0, 0, 470, 160, '#D6ECFA') + em(150, 40, '☁️', 34) + em(300, 32, '☁️', 26), k, 2) +
+      res(pol('0,250 0,150 70,150 130,70 190,150 260,170 290,250', '#A1887F') + pol('113,93 130,70 148,93 138,90 130,98 122,90', '#fff'), k, 0) +
+      res(rc(272, 170, 198, 80, '#64B5F6') + em(430, 222, '🐟', 24), k, 1) +
+      res(em(45, 178, '🌳', 34) + em(205, 185, '🌲', 32) + em(240, 215, '🦊', 26) + em(330, 195, '🐋', 30), k, 3); },
+    [['Litósfera', 'la capa sólida: rocas, montañas y suelo', 125, 225, 'la capa sólida de rocas y suelo'], ['Hidrósfera', 'toda el agua: mares, ríos, lagos y hielos', 390, 188, 'el conjunto del agua del planeta'], ['Atmósfera', 'la capa de gases que rodea al planeta', 395, 60, 'la capa de gases'], ['Biósfera', 'los seres vivos y los lugares donde viven', 235, 148, 'el conjunto de los seres vivos']],
+    'Miremos un paisaje: en él se ven las <b>cuatro esferas</b> de la Tierra.', 'Las cuatro están <b>conectadas</b>: el agua, el aire y el suelo sostienen la vida.');
+  M.esferas = { tipo: 'ejemplo', pasos: true, render: D_esferas.ej };
+  M.esferas_x = { tipo: 'ejercicio', render: D_esferas.ex };
+
+  var D_territorio = conPartes(function (k) {
+    return res(rc(0, 0, 470, 100, '#D6ECFA') + em(250, 38, '✈️', 32), k, 2) +
+      res(rc(0, 100, 270, 150, '#BCAAA4') + rc(0, 100, 270, 16, '#8BC34A') + em(60, 90, '🏠', 28) + em(180, 88, '🌳', 30) + em(120, 205, '⛏️', 28), k, 0) +
+      res(rc(270, 108, 200, 82, '#64B5F6') + em(380, 108, '🚢', 30), k, 1) + rc(270, 190, 200, 60, '#D7CCC8') + ln(444, 4, 444, 246, C.osc, 2, ' stroke-dasharray="7 5"') + tx(440, 238, 'límite', { a: 'end', s: 10, w: 800 }); },
+    [['Terrestre', 'la superficie y también el subsuelo, con sus minerales', 100, 150, 'el suelo y el subsuelo'], ['Marítimo', 'una franja de mar junto a la costa; solo la tienen los Estados con costa', 350, 155, 'la franja de mar junto a la costa'], ['Aéreo', 'el aire que está sobre la tierra y sobre sus aguas', 150, 40, 'el aire por donde pasan los aviones']],
+    'Un corte del <b>territorio de un Estado</b>: no es solo el suelo que pisamos.', 'En las tres partes el Estado ejerce su <b>soberanía</b>.');
+  M.territorio = { tipo: 'ejemplo', pasos: true, render: D_territorio.ej };
+  M.territorio_x = { tipo: 'ejercicio', render: D_territorio.ex };
+
+  var D_zonas_mar = conPartes(function (k) {
+    var s = rc(0, 0, 470, 250, '#EAF6FB') + pol('0,250 0,70 55,70 70,100 200,135 245,215 470,235 470,250', '#BCAAA4') + pol('55,100 470,100 470,232 245,212 200,132 70,100', '#90CAF9', '#90CAF9') + em(28, 52, '🏙️', 30) + em(150, 94, '🚢', 22) + em(330, 94, '🎣', 22);
+    var T = [[70, 130, '12'], [130, 185, '24'], [70, 385, '200 millas']];
+    T.forEach(function (t, j) { var y = [26, 26, 52][j]; s += res(ln(t[0], y, t[1], y, [C.coral, C.lila, C.teal][j], 5) + ln(t[1], y - 6, t[1], 232, [C.coral, C.lila, C.teal][j], 1.5, ' stroke-dasharray="5 4"') + tx(t[1] + 3, y - 8, t[2], { s: 10, w: 900 }), k, j); });
+    return s + tx(70, 18, 'costa: 0', { s: 10, w: 800 }) + tx(430, 170, 'alta mar →', { a: 'end', s: 10, w: 800 }) + tx(135, 175, 'fondo del mar', { a: 'middle', s: 9 }); },
+    [['Mar territorial', 'hasta 12 millas desde la costa; el Estado ejerce soberanía y los barcos extranjeros pueden pasar pacíficamente', 100, 118, 'la franja de hasta 12 millas'], ['Zona contigua', 'hasta 24 millas; el Estado puede hacer ciertos controles, como los de aduana', 158, 70, 'la franja de controles, de 12 a 24 millas'], ['Zona económica exclusiva', 'hasta 200 millas; el Estado aprovecha los recursos', 285, 148, 'donde se aprovechan recursos hasta las 200 millas'], ['Alta mar', 'más allá de las 200 millas; ningún Estado es su dueño', 428, 130, 'las aguas que no pertenecen a ningún Estado'], ['Plataforma continental', 'la prolongación del continente por debajo del mar, con recursos en su suelo y subsuelo', 120, 210, 'la prolongación del continente bajo el mar']],
+    'Vemos el mar <b>de costado</b>, desde la costa hacia adentro. Una milla marina son unos 1852 metros.', 'Cuanto más lejos de la costa, <b>menos derechos</b> tiene el Estado.');
+  M.zonas_mar = { tipo: 'ejemplo', pasos: true, render: D_zonas_mar.ej };
+  M.zonas_mar_x = { tipo: 'ejercicio', render: D_zonas_mar.ex };
+
+  // Planisferio esquemático
+  var CONT = [['América del Norte', '20,40 70,22 140,30 150,55 118,75 108,100 90,108 70,85 45,75'], ['América del Sur', '112,118 140,112 168,135 155,165 135,205 125,215 118,175 105,140'], ['Europa', '215,45 235,28 275,32 272,62 245,70 220,68'], ['África', '212,82 250,78 280,95 290,125 265,150 250,190 235,155 228,125 205,108'], ['Asia', '280,30 350,18 440,35 430,70 395,88 385,115 362,100 345,125 328,92 292,92 275,62'], ['Oceanía', '385,158 425,150 445,172 420,192 388,182']];
+  function planisferio(marcado, color) { var s = rc(0, 0, 470, 250, '#CFE8F6') + rc(10, 232, 450, 14, '#fff', C.gris, 6) + tx(235, 243, 'Antártida', { a: 'middle', s: 9, w: 800 });
+    CONT.forEach(function (c, j) { s += pol(c[1], marcado && marcado.indexOf(j) >= 0 ? color : '#D9E4C3', '#7A8F6A'); }); return s + tx(466, 12, 'esquema', { a: 'end', s: 9 }); }
+  var D_oceanos = conPartes(function () { return planisferio(); },
+    [['Pacífico', 'el más extenso; está entre América, Asia y Oceanía', 45, 150, 'el océano de mayor superficie'], ['Atlántico', 'separa América de Europa y África', 185, 100, 'el océano entre América y África'], ['Índico', 'baña África, el sur de Asia y Oceanía', 335, 165, 'el océano que está al sur de Asia'], ['Glacial Ártico', 'rodea la zona del polo norte', 180, 14, 'el océano del polo norte'], ['Glacial Antártico', 'rodea la Antártida', 300, 218, 'el océano que rodea la Antártida']],
+    'Un <b>planisferio</b>: lo celeste es agua. Vamos a nombrar los océanos.', 'Las aguas oceánicas están <b>conectadas</b> entre sí.');
+  M.oceanos = { tipo: 'ejemplo', pasos: true, render: D_oceanos.ej };
+  M.oceanos_x = { tipo: 'ejercicio', render: D_oceanos.ex };
+
+  var BLOQ = [['Mercosur', [[112, 150], 'América del Sur; sus miembros fundadores son Argentina, Brasil, Paraguay y Uruguay', 'reúne a países de América del Sur', ['125,148 163,138 155,165 135,200 128,170']]], ['T-MEC', [[85, 55], 'un acuerdo entre Canadá, Estados Unidos y México', 'reúne a tres países de América del Norte', [CONT[0][1]]]], ['Unión Europea', [[245, 48], 'reúne a países de Europa; muchos usan el euro', 'reúne a países europeos', [CONT[2][1]]]], ['ASEAN', [[372, 126], 'reúne a países del sudeste de Asia', 'es el bloque del sudeste de Asia', ['345,98 362,100 385,115 372,126 345,125', '372,138 405,138 400,148 375,147']]]];
+  var D_bloques_mapa = conPartes(function (k) { var s = planisferio(), col = ['#F2A541', '#B39DDB', '#64B5F6', '#EF8A80']; BLOQ.forEach(function (b, j) { s += res(b[1][3].map(function (z) { return pol(z, col[j], '#555'); }).join(''), k, j); }); return s; },
+    BLOQ.map(function (b) { return [b[0], b[1][1], b[1][0][0], b[1][0][1], 'el bloque que ' + b[1][2]]; }),
+    'Sobre el planisferio vamos a ubicar cuatro <b>bloques regionales</b>. Las zonas pintadas son aproximadas.', 'Cada bloque tiene sus <b>propias reglas</b>; no todos se integran igual.');
+  M.bloques_mapa = { tipo: 'ejemplo', pasos: true, render: D_bloques_mapa.ej };
+  M.bloques_mapa_x = { tipo: 'ejercicio', render: D_bloques_mapa.ex };
+
+  // Cómo cambia un mapa: antes y después
+  function pais(pts, col) { return pol(pts, col, C.osc, 2); }
+  function lado(x, d, rot_) { return '<g transform="translate(' + x + ',40)">' + d + '</g>' + tx(x + 80, 28, rot_, { a: 'middle', s: 13, w: 900 }); }
+  var CAMB = [['Independencia', pais('10,30 80,10 90,70 20,90', '#EF8A80') + pais('90,90 150,80 160,150 95,160', '#EF8A80') + fl(60, 80, 105, 105, C.osc, 2), pais('10,30 80,10 90,70 20,90', '#EF8A80') + pais('90,90 150,80 160,150 95,160', '#81C784') + em(125, 120, '🚩', 28), 'un territorio que dependía de otro Estado pasa a gobernarse solo', 'Ghana, en 1957'],
+    ['Unión', pais('10,30 78,30 70,150 10,140', '#64B5F6') + pais('86,30 150,40 150,145 78,150', '#F2A541'), pais('10,30 82,30 150,40 150,145 74,150 10,140', '#81C784') + em(80, 95, '🤝', 30), 'dos Estados pasan a formar uno solo', 'Alemania, en 1990'],
+    ['División', pais('10,30 82,30 150,40 150,145 74,150 10,140', '#B39DDB'), pais('8,30 72,30 64,150 8,140', '#64B5F6') + pais('94,32 156,40 156,145 86,150', '#F2A541') + em(80, 95, '✂️', 26), 'un Estado se separa en varios', 'Checoslovaquia, en 1993'],
+    ['Votación', pais('10,30 150,30 150,150 10,150', '#B39DDB') + em(80, 90, '🗳️', 44), pais('10,30 150,30 150,86 10,86', '#B39DDB') + pais('10,96 150,96 150,150 10,150', '#81C784') + em(80, 125, '🚩', 28), 'la población vota y decide separarse', 'Sudán del Sur, en 2011']];
+  function dibCamb(c, fase) { return rc(0, 0, 470, 220, '#F5F9F8', C.gris, 8) + lado(25, c[1], 'Antes') + fl(205, 120, 262, 120, C.coral, 5) + (fase ? lado(280, c[2], 'Después') : tx(360, 130, '?', { a: 'middle', s: 40, w: 900, c: C.coral })); }
+  M.cambios_mapa = { tipo: 'ejemplo', pasos: true, render: function (el) { escena(el, '', function () { var P = [{ vis: S(470, 220, dibCamb(CAMB[0], 0)), txt: 'Comparamos el mapa <b>antes</b> y <b>después</b> para descubrir qué cambió.' }];
+    CAMB.forEach(function (c) { P.push({ vis: S(470, 220, dibCamb(c, 1)), txt: '<b>' + c[0] + '</b>: ' + c[3] + '. Caso: ' + c[4] + '.' }); }); return P; }); } };
+  M.cambios_mapa_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}; elegir(el, api, function () { var c = CAMB[rot(CAMB.length, u)]; return { cons: 'Mirá el antes y el después. ¿Qué cambio muestra?', html: S(470, 220, dibCamb(c, 1)), ops: mezclar(CAMB.map(function (x) { return x[0]; })), ok: c[0], bien: '¡Bien! ' + c[0] + '.' }; }); otro(el); } };
+
+  // Subir una montaña: la temperatura baja con la altura
+  function monte(base, k) { var s = rc(0, 0, 470, 230, '#D6ECFA') + pol('60,215 235,22 410,215', '#8D9E76') + pol('199,62 235,22 271,62 252,56 235,68 218,56', '#fff') + rc(0, 215, 470, 15, '#7CB342');
+    for (var j = 0; j <= 4; j++) { var y = 205 - j * 42, on = k >= j; s += ln(55, y, 415, y, on ? C.coral : '#90A4AE', on && k === j ? 3 : 1, ' stroke-dasharray="5 4"') + tx(8, y + 4, j * 1000 + ' m', { s: 11, w: 800 }) + tx(462, y + 4, on ? (base - 6 * j) + ' °C' : '', { a: 'end', s: 13, w: 900, c: C.coral }); if (on && k === j) s += em(235, y - 4, '🥾', 24); }
+    return s; }
+  M.altura_temp = { tipo: 'ejemplo', pasos: true, render: function (el) { escena(el, '', function () { var P = [{ vis: S(470, 230, monte(24, -1)), txt: 'Subimos una montaña. Como regla aproximada, el aire se enfría unos <b>6 °C cada 1000 metros</b>.' }];
+    [0, 1, 2, 3, 4].forEach(function (j) { P.push({ vis: S(470, 230, monte(24, j)), txt: 'A <b>' + j * 1000 + ' m</b>: ' + (24 - 6 * j) + ' °C' + (j ? ' (6 menos que 1000 m más abajo).' : ', en la base.') }); }); return P; }); } };
+  M.altura_temp_x = { tipo: 'ejercicio', render: function (el, p, api) { respuesta(el, api, function () { var base = R(18, 32), j = R(1, 4); return { cons: 'En la base hay <b>' + base + ' °C</b> y la temperatura baja 6 °C cada 1000 m. ¿Cuántos grados habrá a <b>' + j * 1000 + ' m</b>?', html: S(470, 230, monte(base, 0)), campos: [{ lab: 'Temperatura:', v: base - 6 * j, un: '°C' }], ayuda: 'Restá 6 por cada 1000 m.', bien: '¡Bien! ' + (base - 6 * j) + ' °C.' }; }); } };
+
   var css = document.createElement('style');
   css.textContent = ['.soc2-per{display:flex;flex-direction:column;gap:6px}.soc2-per-h{display:grid;grid-template-columns:1fr 1fr;gap:90px;text-align:center}.soc2-per-h b{padding:6px;border-radius:10px;background:#087E83;color:#fff;font-size:.85rem}.soc2-per-f{display:grid;grid-template-columns:1fr 84px 1fr;gap:6px;align-items:center;opacity:.6}.soc2-per-f.on{opacity:1}.soc2-per-f span{padding:6px 8px;border-radius:10px;background:#F5F9F8;font-size:.85rem}.soc2-per-f i{font-style:normal;text-align:center;font-size:1.3rem;display:flex;flex-direction:column}.soc2-per-f small{font-size:.7rem;font-weight:800}.soc2-per-f em{font-style:normal;font-size:.65rem;font-weight:900;border-radius:6px;padding:1px 3px}.soc2-per-f em.c{background:#FFE0B2;color:#C2552E}.soc2-per-f em.p{background:#D7F0E9;color:#066A6E}',
     '.soc2-chat{position:relative;max-width:440px;margin:0 auto;padding:10px;border-radius:16px;background:#ECEFF1}.soc2-chat p{max-width:78%;margin:6px 0;padding:8px 12px;border-radius:14px;background:#fff}.soc2-chat p.der{margin-left:auto;background:#D7F0E9}.soc2-sello{display:inline-block;margin-top:6px;padding:4px 10px;border:3px solid #C2552E;border-radius:8px;color:#C2552E;font-weight:900;transform:rotate(-4deg);background:#fff}',

@@ -15,7 +15,7 @@ def REC(nombre, ficha, est): return m('recorrido', items=[{'nombre': nombre, 'fi
 
 L = {
 '1': {'temas': [
- T('Las cuatro esferas', m('esquema', items=[{'nombre': 'Las partes del planeta', 'raiz': 'La Tierra', 'ramas': [['Litósfera', ['rocas y suelo'], 'Es la capa <b>sólida</b>.'], ['Hidrósfera', ['agua'], 'Incluye el agua <b>líquida, sólida y en vapor</b>.'], ['Atmósfera', ['aire'], 'Es la capa de <b>gases</b>.'], ['Biósfera', ['seres vivos'], 'Es donde hay <b>vida</b>.']], 'cierre': 'Las cuatro se relacionan todo el tiempo.'}]),
+ T('Las cuatro esferas', m('esferas'),
    X('clasificar_x', '¿A qué esfera pertenece cada elemento?', [['Una montaña', 0], ['El suelo de un campo', 0], ['Un glaciar', 1], ['Un lago', 1], ['El oxígeno del aire', 2], ['La capa de ozono', 2], ['Un bosque con sus animales', 3], ['Las bacterias', 3]], cajas=['Litósfera', 'Hidrósfera', 'Atmósfera', 'Biósfera'], cuantos=6),
    ('Biósfera', 'Es el conjunto de los seres vivos y de los lugares del planeta donde la vida puede desarrollarse.'),
    'Para estudiar la Tierra conviene separarla en partes, aunque en la realidad funcionan juntas. Una planta tiene raíces en el suelo, absorbe agua, toma gases del aire y forma parte de los seres vivos, así que conecta las cuatro esferas a la vez.',
@@ -40,7 +40,7 @@ L = {
    ('Clima', 'Es el conjunto de condiciones de la atmósfera que se repiten en un lugar a lo largo de muchos años.'),
    'El estado del tiempo describe lo que ocurre en un momento y puede cambiar en pocas horas. Para describir un clima, en cambio, los especialistas reúnen mediciones durante unos treinta años y buscan las regularidades de la temperatura y de las lluvias.',
    ['Tiempo: un momento.', 'Clima: muchos años.']),
- T('Factores del clima', REC('Subimos una montaña', '🥾', [['Base: 24°', '🌳', 'abajo, a poca altura, hace más calor'], ['1 km: 18°', '🌲', 'el aire se enfría unos seis grados'], ['2 km: 12°', '🌿', 'la vegetación empieza a cambiar'], ['3 km: 6°', '🪨', 'quedan pocas plantas'], ['4 km: 0°', '🏔️', 'puede haber nieve y hielo']]),
+ T('Factores del clima', m('altura_temp'),
    X('unir_x', 'Uní cada caso con el factor que lo explica.', [{'pares': [['La cima de una montaña es más fría que su base', 'altura'], ['Cerca del Ecuador hace más calor que cerca de los polos', 'latitud'], ['Una ciudad costera tiene temperaturas más suaves', 'cercanía al mar'], ['Una corriente fría baja la temperatura de la costa', 'corrientes marinas']]}]),
    ('Factor del clima', 'Es una característica de un lugar que influye en sus temperaturas, sus lluvias o sus vientos.'),
    'La latitud cambia la forma en que llegan los rayos del Sol, y la altura hace que el aire se enfríe a medida que subimos. También influyen la distancia al mar, los vientos y las corrientes, por eso dos lugares alineados en el mapa pueden ser muy distintos.',

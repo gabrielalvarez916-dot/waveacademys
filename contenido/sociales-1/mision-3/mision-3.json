@@ -253,41 +253,8 @@
      {
       "titulo": "Los océanos conectan",
       "ejemplo": {
-       "motor": "recorrido",
-       "p": {
-        "items": [
-         {
-          "nombre": "Una vuelta por los océanos",
-          "ficha": "⛵",
-          "est": [
-           [
-            "Atlántico",
-            "🌊",
-            "separa América de Europa y África",
-            "en el Atlántico"
-           ],
-           [
-            "Índico",
-            "🐠",
-            "baña África, Asia y Oceanía",
-            "en el Índico"
-           ],
-           [
-            "Pacífico",
-            "🐋",
-            "es el más extenso y llega hasta América",
-            "en el Pacífico"
-           ],
-           [
-            "Glacial Ártico",
-            "🧊",
-            "rodea la zona del polo norte",
-            "en el Ártico"
-           ]
-          ]
-         }
-        ]
-       }
+       "motor": "oceanos",
+       "p": {}
       },
       "ejercicio": {
        "motor": "unir_x",
@@ -678,6 +645,7 @@
       "ejemplo": {
        "motor": "linea_historica",
        "p": {
+        "siglos": false,
         "items": [
          {
           "t": "Se crean las Naciones Unidas",
@@ -745,42 +713,8 @@
      {
       "titulo": "Por qué cambia",
       "ejemplo": {
-       "motor": "esquema",
-       "p": {
-        "items": [
-         {
-          "nombre": "Cuatro caminos de cambio",
-          "cols": [
-           "Causa",
-           "Qué ocurre",
-           "Caso"
-          ],
-          "filas": [
-           [
-            "Independencia",
-            "un pueblo deja de depender de otro",
-            "Ghana"
-           ],
-           [
-            "Unión",
-            "dos Estados forman uno",
-            "Alemania"
-           ],
-           [
-            "División",
-            "un Estado se separa en varios",
-            "Checoslovaquia"
-           ],
-           [
-            "Votación",
-            "la población decide",
-            "Sudán del Sur"
-           ]
-          ],
-          "cierre": "Un mismo cambio puede combinar varias causas."
-         }
-        ]
-       }
+       "motor": "cambios_mapa",
+       "p": {}
       },
       "ejercicio": {
        "motor": "clasificar_x",
@@ -1152,46 +1086,8 @@
      {
       "titulo": "Bloques regionales",
       "ejemplo": {
-       "motor": "esquema",
-       "p": {
-        "items": [
-         {
-          "nombre": "Cuatro bloques",
-          "raiz": "Bloques regionales",
-          "ramas": [
-           [
-            "Mercosur",
-            [
-             "América del Sur"
-            ],
-            "Facilita el <b>comercio</b> entre sus miembros."
-           ],
-           [
-            "Unión Europea",
-            [
-             "Europa"
-            ],
-            "Muchos de sus miembros usan el <b>euro</b>."
-           ],
-           [
-            "T-MEC",
-            [
-             "América del Norte"
-            ],
-            "Reúne a <b>tres países</b>."
-           ],
-           [
-            "ASEAN",
-            [
-             "Sudeste de Asia"
-            ],
-            "Promueve la <b>cooperación regional</b>."
-           ]
-          ],
-          "cierre": "Cada bloque tiene reglas y alcances propios."
-         }
-        ]
-       }
+       "motor": "bloques_mapa",
+       "p": {}
       },
       "ejercicio": {
        "motor": "unir_x",
@@ -1245,6 +1141,7 @@
       "ejemplo": {
        "motor": "linea_historica",
        "p": {
+        "siglos": false,
         "items": [
          {
           "t": "ONU y UNESCO",
@@ -1636,15 +1533,8 @@
      {
       "titulo": "Soberanía y territorio",
       "ejemplo": {
-       "motor": "capas",
-       "p": {
-        "items": [
-         {
-          "nombre": "Las partes de un territorio",
-          "texto": "El territorio de un Estado incluye {{el suelo y lo que hay debajo|Terrestre|Es la parte <b>más visible</b> del territorio.}}, {{una franja de mar junto a la costa|Marítimo|Solo la tienen los Estados <b>con costa</b>.}} y {{el aire que está encima|Aéreo|Por eso los aviones necesitan <b>permiso</b>.}}."
-         }
-        ]
-       }
+       "motor": "territorio",
+       "p": {}
       },
       "ejercicio": {
        "motor": "clasificar_x",
@@ -1697,8 +1587,37 @@
        {
         "tipo": "lista",
         "items": [
-         "Mar territorial: hasta 12 millas.",
-         "Recursos: hasta 200 millas."
+         "Suelo, mar y aire.",
+         "También hay compromisos."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Las zonas del mar",
+      "ejemplo": {
+       "motor": "zonas_mar",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "zonas_mar_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Zona económica exclusiva",
+        "texto": "Es la franja marina, de hasta doscientas millas desde la costa, donde un Estado tiene derechos sobre los recursos."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La convención de las Naciones Unidas sobre el derecho del mar ordena estas franjas. En el mar territorial el Estado ejerce soberanía, aunque los barcos extranjeros pueden pasar pacíficamente, y más afuera sus derechos se concentran en explorar y aprovechar recursos."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Hasta 12 millas: mar territorial.",
+         "Hasta 200: recursos."
         ]
        }
       ]
@@ -1708,6 +1627,7 @@
       "ejemplo": {
        "motor": "linea_historica",
        "p": {
+        "siglos": false,
         "items": [
          {
           "t": "El Reino Unido ocupa las islas Malvinas",
@@ -1783,6 +1703,7 @@
        "ejemplo": {
         "motor": "linea_historica",
         "p": {
+         "siglos": false,
          "items": [
           {
            "t": "Se firma el Tratado Antártico",

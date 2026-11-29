@@ -214,46 +214,8 @@
      {
       "titulo": "Las cuatro esferas",
       "ejemplo": {
-       "motor": "esquema",
-       "p": {
-        "items": [
-         {
-          "nombre": "Las partes del planeta",
-          "raiz": "La Tierra",
-          "ramas": [
-           [
-            "Litósfera",
-            [
-             "rocas y suelo"
-            ],
-            "Es la capa <b>sólida</b>."
-           ],
-           [
-            "Hidrósfera",
-            [
-             "agua"
-            ],
-            "Incluye el agua <b>líquida, sólida y en vapor</b>."
-           ],
-           [
-            "Atmósfera",
-            [
-             "aire"
-            ],
-            "Es la capa de <b>gases</b>."
-           ],
-           [
-            "Biósfera",
-            [
-             "seres vivos"
-            ],
-            "Es donde hay <b>vida</b>."
-           ]
-          ],
-          "cierre": "Las cuatro se relacionan todo el tiempo."
-         }
-        ]
-       }
+       "motor": "esferas",
+       "p": {}
       },
       "ejercicio": {
        "motor": "clasificar_x",
@@ -802,47 +764,8 @@
      {
       "titulo": "Factores del clima",
       "ejemplo": {
-       "motor": "recorrido",
-       "p": {
-        "items": [
-         {
-          "nombre": "Subimos una montaña",
-          "ficha": "🥾",
-          "est": [
-           [
-            "Base: 24°",
-            "🌳",
-            "abajo, a poca altura, hace más calor",
-            "24 grados"
-           ],
-           [
-            "1 km: 18°",
-            "🌲",
-            "el aire se enfría unos seis grados",
-            "18 grados"
-           ],
-           [
-            "2 km: 12°",
-            "🌿",
-            "la vegetación empieza a cambiar",
-            "12 grados"
-           ],
-           [
-            "3 km: 6°",
-            "🪨",
-            "quedan pocas plantas",
-            "6 grados"
-           ],
-           [
-            "4 km: 0°",
-            "🏔️",
-            "puede haber nieve y hielo",
-            "0 grados"
-           ]
-          ]
-         }
-        ]
-       }
+       "motor": "altura_temp",
+       "p": {}
       },
       "ejercicio": {
        "motor": "unir_x",
