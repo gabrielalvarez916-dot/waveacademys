@@ -178,7 +178,7 @@
       "carpeta": [
         "Dos investigadores comparan el ADN de tres aves para agruparlas. ¿Qué tipo de parentesco quieren averiguar?",
         "Un lince y un gato comparten la familia Felidae. ¿Qué categoría está justo por encima de la familia?",
-        "Una bióloga quiere nombrar el grupo más específico, el de animales que dejan descendencia fértil. ¿Qué categoría es?",
+        "Un caballo y un burro pueden tener una cría, la mula, pero la mula normalmente no puede reproducirse. ¿Qué conclusión se puede sacar sobre sus especies?",
         "Dos animales pertenecen a la misma familia, pero a géneros diferentes. ¿Qué se puede afirmar sobre su parentesco y qué no se puede concluir?"
       ],
       "respuestas_carpeta": [
@@ -191,10 +191,7 @@
           "orden",
           "el orden"
         ],
-        [
-          "especie",
-          "la especie"
-        ],
+        [],
         [
           "estan emparentados pero no pertenecen al mismo genero",
           "están emparentados, pero no son del mismo género",
@@ -207,7 +204,7 @@
         "carpeta": [
           "El parentesco evolutivo.",
           "El orden.",
-          "La especie.",
+          "Son especies distintas: para ser de la misma especie deben poder dejar descendencia fértil, y la mula normalmente no lo es.",
           "Comparten una categoría de clasificación y tienen parentesco evolutivo, pero no pertenecen al mismo género. Tampoco se puede afirmar que sean de la misma especie."
         ]
       },
@@ -447,7 +444,7 @@
       "carpeta_nivel": [
         "aplicar",
         "aplicar",
-        "aplicar",
+        "analizar",
         "error"
       ]
     },
@@ -599,8 +596,8 @@
       "carpeta": [
         "Un organismo unicelular no tiene núcleo y obtiene nutrientes absorbiendo sustancias del medio. ¿Qué dato permite descartar que sea un protista del modelo de cinco reinos?",
         "El moho que aparece en un pan viejo absorbe su alimento y tiene quitina. ¿De qué reino es?",
-        "Una ameba de un charco tiene una sola célula con núcleo y cambia de forma. ¿En qué reino se la ubica?",
-        "Un compañero puso un musgo en el reino Fungi, pero el musgo hace fotosíntesis. ¿Cuál es su reino correcto?"
+        "Un compañero puso un musgo en el reino Fungi, pero el musgo hace fotosíntesis. ¿Cuál es su reino correcto?",
+        "Una ameba de un charco está formada por una sola célula con núcleo y se alimenta de partículas. ¿Por qué se la ubica entre los protistas y no entre las bacterias?"
       ],
       "respuestas_carpeta": [
         [
@@ -615,16 +612,12 @@
           "de los hongos"
         ],
         [
-          "protista",
-          "protistas",
-          "reino protista"
-        ],
-        [
           "plantae",
           "plantas",
           "vegetal",
           "reino plantae"
-        ]
+        ],
+        []
       ],
       "soluciones": {
         "incompleto": "Monera. Autótrofos.",
@@ -632,8 +625,8 @@
         "carpeta": [
           "La ausencia de núcleo: en el modelo de cinco reinos, los organismos del reino Monera son procariotas; los protistas son eucariotas.",
           "Fungi.",
-          "Protista.",
-          "Plantae."
+          "Plantae.",
+          "Porque su célula tiene núcleo, así que es eucariota. En el modelo de cinco reinos las bacterias son procariotas y están en el reino Monera."
         ]
       },
       "leccion": {
@@ -873,8 +866,8 @@
       "carpeta_nivel": [
         "aplicar",
         "aplicar",
-        "aplicar",
-        "error"
+        "error",
+        "analizar"
       ]
     },
     "3": {
@@ -1027,7 +1020,7 @@
       "carpeta": [
         "En el nombre científico Equus caballus, que nombra al caballo, ¿qué palabra indica el género?",
         "Una alumna debe anotar el nombre de la abeja y escribió «apis mellifera». ¿Cómo debe escribir la primera palabra?",
-        "El lobo se llama Canis lupus y el coyote Canis latrans. ¿Qué categoría comparten, según sus nombres?",
+        "El lobo se llama Canis lupus y el coyote Canis latrans. Comparalos por sus nombres y explicá qué se puede concluir sobre su clasificación.",
         "Un investigador viaja a otro país y necesita que sus colegas identifiquen sin confusiones una especie, aunque allí tenga otro nombre común. ¿Qué ventaja del nombre científico resuelve ese problema?"
       ],
       "respuestas_carpeta": [
@@ -1039,12 +1032,7 @@
           "con mayúscula",
           "con mayuscula"
         ],
-        [
-          "genero",
-          "género",
-          "el género",
-          "el genero"
-        ],
+        [],
         [
           "es universal y evita confusiones entre nombres comunes",
           "es universal",
@@ -1057,7 +1045,7 @@
         "carpeta": [
           "Equus.",
           "Apis, con mayúscula.",
-          "El género.",
+          "Comparten la primera palabra, así que son del mismo género, Canis. La segunda es distinta, por lo que se los reconoce como especies diferentes.",
           "El nombre científico es universal: permite identificar la misma especie aunque los nombres comunes cambien según la región o el idioma."
         ]
       },
@@ -1460,9 +1448,9 @@
       ],
       "carpeta": [
         "Clave: ¿tiene plumas? Sí: ave. No: pez. Observás un animal con plumas que no vuela. ¿Qué grupo indica la clave?",
-        "Una clave pregunta si el animal tiene seis patas y, si es así, dice insecto. ¿Qué grupo asignás a una hormiga?",
-        "Armás una clave con un caracol y un grillo. ¿Qué parte del cuerpo del caracol, que el grillo no tiene, podés preguntar?",
-        "Un compañero armó una clave con la pregunta «¿es lindo?». Una buena pregunta debe basarse en un rasgo que se pueda ___."
+        "Una clave pregunta primero si el animal tiene seis patas. Ana observa una araña, que tiene ocho. ¿Qué puede concluir y por qué no alcanza para identificarla?",
+        "Un compañero armó una clave con la pregunta «¿es lindo?». Una buena pregunta debe basarse en un rasgo que se pueda ___.",
+        "Para separar un caracol de un grillo, Tomi propone preguntar si el animal es lindo y Mara si tiene concha. ¿Cuál sirve para una clave y por qué?"
       ],
       "respuestas_carpeta": [
         [
@@ -1470,32 +1458,23 @@
           "aves",
           "un ave"
         ],
-        [
-          "insecto",
-          "insectos",
-          "un insecto"
-        ],
-        [
-          "concha",
-          "la concha",
-          "caparazon",
-          "caparazón"
-        ],
+        [],
         [
           "observar",
           "ver",
           "contar",
           "observar o contar"
-        ]
+        ],
+        []
       ],
       "soluciones": {
         "incompleto": "Dos. Observables.",
         "solo": "Respuesta personal: preguntas como \"¿tiene punta?\" o \"¿borra?\" que dividen el grupo en dos.",
         "carpeta": [
           "Ave.",
-          "Insecto.",
-          "La concha.",
-          "Observar."
+          "Puede concluir que no entra en el grupo de seis patas, el de los insectos. Para saber qué es, la clave necesita otra pregunta sobre un rasgo observable.",
+          "Observar.",
+          "Sirve la de Mara, porque la concha se puede observar y cualquiera obtiene la misma respuesta. Que algo sea lindo depende de cada persona."
         ]
       },
       "leccion": {
@@ -1712,9 +1691,9 @@
       },
       "carpeta_nivel": [
         "aplicar",
-        "aplicar",
-        "aplicar",
-        "error"
+        "analizar",
+        "error",
+        "analizar"
       ]
     }
   },

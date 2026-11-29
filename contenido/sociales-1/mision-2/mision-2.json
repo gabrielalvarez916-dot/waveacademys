@@ -138,9 +138,9 @@
       ],
       "carpeta": [
         "En una ciudad se hace de día y, horas después, de noche. ¿Qué movimiento de la Tierra lo produce?",
-        "La Tierra completa una vuelta alrededor del Sol en aproximadamente un año. ¿Cómo se llama ese movimiento?",
-        "En junio, una localidad del hemisferio sur tiene días más cortos y noches más largas que en diciembre. ¿Cómo se relaciona esto con la inclinación del eje terrestre durante la traslación?",
-        "Un compañero dice que hay estaciones porque cambia mucho la distancia al Sol. ¿Qué característica del eje terrestre es clave para explicarlas?"
+        "Un compañero cree que el día y la noche se producen porque la Tierra tarda un año en girar alrededor del Sol. ¿Qué confunde y cómo se explica?",
+        "Un compañero dice que hay estaciones porque cambia mucho la distancia al Sol. ¿Qué característica del eje terrestre es clave para explicarlas?",
+        "En junio, una localidad del hemisferio sur tiene días más cortos y noches más largas que en diciembre. ¿Cómo se relaciona esto con la inclinación del eje terrestre durante la traslación?"
       ],
       "respuestas_carpeta": [
         [
@@ -148,22 +148,18 @@
           "rotación",
           "la rotación"
         ],
-        [
-          "traslacion",
-          "traslación",
-          "la traslación"
-        ],
-        [
-          "en junio el hemisferio sur queda inclinado lejos del sol y recibe menos horas de luz",
-          "el hemisferio sur queda inclinado alejandose del sol",
-          "recibe los rayos solares mas inclinados y menos horas de luz"
-        ],
+        [],
         [
           "inclinacion",
           "inclinación",
           "su inclinación",
           "que está inclinado",
           "inclinado"
+        ],
+        [
+          "en junio el hemisferio sur queda inclinado lejos del sol y recibe menos horas de luz",
+          "el hemisferio sur queda inclinado alejandose del sol",
+          "recibe los rayos solares mas inclinados y menos horas de luz"
         ]
       ],
       "soluciones": {
@@ -171,9 +167,9 @@
         "solo": "Porque cada año sobran casi 6 horas; en cuatro años suman un día.",
         "carpeta": [
           "La rotación.",
-          "La traslación.",
-          "Durante esa parte de la traslación, el hemisferio sur queda inclinado en dirección opuesta al Sol. Recibe menos horas de luz y comienza el invierno.",
-          "Su inclinación."
+          "Confunde traslación con rotación. El día y la noche se deben a que la Tierra gira sobre su eje en unas 24 horas y cambia el lado iluminado.",
+          "Su inclinación.",
+          "Durante esa parte de la traslación, el hemisferio sur queda inclinado en dirección opuesta al Sol. Recibe menos horas de luz y comienza el invierno."
         ]
       },
       "leccion": {
@@ -383,9 +379,9 @@
       },
       "carpeta_nivel": [
         "aplicar",
-        "aplicar",
         "analizar",
-        "error"
+        "error",
+        "analizar"
       ]
     },
     "2": {
@@ -543,37 +539,31 @@
       ],
       "carpeta": [
         "Un punto se encuentra exactamente sobre la línea de latitud cero grados. ¿Cómo se llama esa línea?",
-        "Un barco informa que está a 30 grados al oeste de Greenwich. ¿Está informando su latitud o su longitud?",
-        "Un mapa muestra una línea imaginaria que une el polo norte con el polo sur. ¿Qué tipo de línea es?",
-        "Un barco informa que se encuentra en 20° S y 45° O. ¿En qué hemisferio está y hacia qué lado del meridiano de Greenwich se ubica?"
+        "Dos barcos informan 30° de longitud: uno al oeste y otro al este de Greenwich. ¿Qué diferencia hay entre sus posiciones y qué dato falta para ubicarlos?",
+        "Un barco informa que se encuentra en 20° S y 45° O. ¿En qué hemisferio está y hacia qué lado del meridiano de Greenwich se ubica?",
+        "Dos ciudades están sobre la misma línea que une el polo norte con el sur, pero lejos entre sí. ¿Qué coordenada comparten y por qué la otra cambia?"
       ],
       "respuestas_carpeta": [
         [
           "ecuador",
           "el ecuador"
         ],
-        [
-          "longitud",
-          "su longitud"
-        ],
-        [
-          "meridiano",
-          "un meridiano"
-        ],
+        [],
         [
           "hemisferio sur y al oeste de greenwich",
           "sur y oeste",
           "hemisferio austral y occidental"
-        ]
+        ],
+        []
       ],
       "soluciones": {
         "incompleto": "Ecuador. Oeste.",
         "solo": "Respuesta personal con N/S y E/O.",
         "carpeta": [
           "El Ecuador.",
-          "La longitud.",
-          "Un meridiano.",
-          "Está en el hemisferio sur y al oeste del meridiano de Greenwich."
+          "Están en lados opuestos del meridiano de Greenwich. Falta la latitud de cada uno, porque la longitud sola indica un meridiano entero y no un punto.",
+          "Está en el hemisferio sur y al oeste del meridiano de Greenwich.",
+          "Comparten la longitud porque están sobre el mismo meridiano. La latitud cambia porque cada una está a distinta distancia del ecuador."
         ]
       },
       "leccion": {
@@ -781,9 +771,9 @@
       },
       "carpeta_nivel": [
         "aplicar",
-        "aplicar",
-        "aplicar",
-        "error"
+        "analizar",
+        "error",
+        "analizar"
       ]
     },
     "3": {
@@ -931,9 +921,9 @@
       ],
       "carpeta": [
         "En Buenos Aires son las 22:00 del lunes y una ciudad ubicada en UTC +2 tiene cinco horas más. ¿Qué hora y qué día son allí?",
-        "En Madrid (UTC +1) son las 15. ¿Qué hora es en Buenos Aires (UTC −3)? Respondé solo el número.",
-        "Un viajero cruza la línea de cambio de fecha hacia el este un día sábado. ¿Qué día pasa a ser?",
-        "Un compañero dice que cada huso horario abarca 24 grados de longitud. ¿Cuántos grados abarca en realidad?"
+        "En Madrid, que usa UTC +1, son las 15. En Buenos Aires, UTC −3, son las 11. ¿Cómo se explica esa diferencia a partir de los husos horarios?",
+        "Un compañero dice que cada huso horario abarca 24 grados de longitud. ¿Cuántos grados abarca en realidad?",
+        "Un viajero cruza un sábado la línea de cambio de fecha hacia el este y su calendario pasa a viernes. ¿Por qué tiene que cambiar el día?"
       ],
       "respuestas_carpeta": [
         [
@@ -942,30 +932,23 @@
           "3:00 martes",
           "martes a las 3"
         ],
-        [
-          "11",
-          "11 h",
-          "11:00"
-        ],
-        [
-          "viernes",
-          "el viernes"
-        ],
+        [],
         [
           "15",
           "15 grados",
           "15°",
           "quince"
-        ]
+        ],
+        []
       ],
       "soluciones": {
         "incompleto": "15. Atrasa.",
         "solo": "Respuesta personal.",
         "carpeta": [
           "Son las 03:00 del martes: 22:00 + 5 horas = 03:00 del día siguiente.",
-          "Las 11.",
-          "Viernes.",
-          "15 grados."
+          "Entre +1 y −3 hay cuatro horas. Madrid está más al este, así que su hora está adelantada respecto de la de Buenos Aires.",
+          "15 grados.",
+          "Porque a cada lado de esa línea rige una fecha distinta. Hacia el este se resta un día para que el calendario coincida con el del lugar."
         ]
       },
       "leccion": {
@@ -1151,9 +1134,9 @@
       },
       "carpeta_nivel": [
         "aplicar",
-        "aplicar",
         "analizar",
-        "error"
+        "error",
+        "analizar"
       ]
     },
     "4": {
@@ -1336,22 +1319,13 @@
         }
       ],
       "carpeta": [
-        "En un mapa a escala 1 : 100.000 un camino recto mide 9 cm. ¿Cuántos kilómetros representa? Respondé el número.",
-        "Una guía necesita ver el relieve, las montañas y los ríos de una zona. ¿Qué tipo de mapa le conviene?",
+        "Un camino mide 9 cm en un mapa a escala 1 : 100.000 y 18 cm en otro a 1 : 50.000. Compará las distancias reales y explicá el resultado.",
         "En un mapa, 1 cm representa 25 km. Dos localidades están separadas por 4,5 cm en línea recta. ¿Qué distancia real las separa?",
-        "Un compañero afirma que el planisferio conserva todos los tamaños reales. ¿Qué forma tiene la representación que los conserva mejor: globo o planisferio?"
+        "Un compañero afirma que el planisferio conserva todos los tamaños reales. ¿Qué forma tiene la representación que los conserva mejor: globo o planisferio?",
+        "Una guía quiere saber dónde hay montañas y ríos, y tiene solo un mapa con provincias, límites y capitales. ¿Por qué necesita otro y qué le permitiría ver?"
       ],
       "respuestas_carpeta": [
-        [
-          "9",
-          "9 km"
-        ],
-        [
-          "fisico",
-          "físico",
-          "mapa físico",
-          "mapa fisico"
-        ],
+        [],
         [
           "112,5 km",
           "112.5 km",
@@ -1362,16 +1336,17 @@
           "el globo",
           "globo terraqueo",
           "globo terráqueo"
-        ]
+        ],
+        []
       ],
       "soluciones": {
         "incompleto": "Político. Referencias.",
         "solo": "Respuesta personal.",
         "carpeta": [
-          "9 km.",
-          "Físico.",
+          "En los dos son 9 km. El segundo mapa tiene una escala mayor: reduce menos la realidad, por eso el mismo camino se dibuja más largo.",
           "112,5 km. Se multiplica 4,5 × 25.",
-          "El globo."
+          "El globo.",
+          "Ese es un mapa político, que muestra la organización del territorio. Necesita uno físico, que representa el relieve y los ríos con colores y símbolos."
         ]
       },
       "leccion": {
@@ -1595,10 +1570,10 @@
         ]
       },
       "carpeta_nivel": [
-        "aplicar",
-        "aplicar",
         "analizar",
-        "error"
+        "analizar",
+        "error",
+        "analizar"
       ]
     }
   },
