@@ -1,2223 +1,2274 @@
 {
- "subject_id": "825b1d79-1ef4-47ee-999d-6b5bbc1080da",
- "tema": 5,
- "practica": "Práctica general: componer el espacio",
- "examen_titulo": "Nivel jefe: componer el espacio",
- "niveles": {
-  "1": {
-   "objetivo": "Vas a organizar los elementos de una imagen con equilibrio, ritmo y puntos de interés.",
-   "vas_a_ver": [
-    "Qué es componer",
-    "Equilibrio",
-    "Ritmo",
-    "Puntos de interés"
-   ],
-   "secciones": [
-    {
-     "etapa": 1,
-     "titulo": "Qué es componer",
-     "bloques": [
-      {
-       "tipo": "definicion",
-       "titulo": "Composición",
-       "texto": "Forma en que se organizan los elementos dentro del espacio de una obra."
-      },
-      {
-       "tipo": "parrafo",
-       "texto": "Una buena composición guía la mirada y ayuda a que se entienda lo que se quiere mostrar."
-      }
-     ]
-    },
-    {
-     "etapa": 1,
-     "titulo": "Equilibrio",
-     "bloques": [
-      {
-       "tipo": "tabla",
-       "titulo": "Tipos de equilibrio",
-       "columnas": [
-        "Tipo",
-        "Cómo es"
-       ],
-       "filas": [
-        [
-         "Simétrico",
-         "Los elementos se repiten parejos a ambos lados de un eje"
-        ],
-        [
-         "Asimétrico",
-         "Los elementos son distintos, pero se compensan por peso y color"
-        ]
-       ],
-       "iguales": true
-      },
-      {
-       "tipo": "imagen",
-       "imagen_tipo": "diagrama",
-       "titulo": "Tres formas de componer",
-       "texto": "Simétrica, asimétrica y regla de tercios.",
-       "imagen_descripcion": "Tres cuadros: en el primero dos círculos iguales a ambos lados de un eje; en el segundo un círculo grande y uno pequeño de otro color que se compensan; en el tercero una cuadrícula de tercios con un círculo en una intersección y un rectángulo abajo a la izquierda.",
-       "imagen_fuente": "Dibujo propio (matplotlib).",
-       "png_base64": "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"
-      }
-     ]
-    },
-    {
-     "etapa": 2,
-     "titulo": "Ritmo",
-     "bloques": [
-      {
-       "tipo": "definicion",
-       "titulo": "Ritmo",
-       "texto": "Repetición de elementos que crea movimiento en la obra."
-      },
-      {
-       "tipo": "parrafo",
-       "texto": "El ritmo puede ser regular, si el elemento se repite igual, o variado, si cambia de tamaño, color o distancia."
-      }
-     ]
-    },
-    {
-     "etapa": 2,
-     "titulo": "Puntos de interés",
-     "bloques": [
-      {
-       "tipo": "parrafo",
-       "texto": "El punto de interés es la zona que más atrae la mirada. Se destaca con contraste, tamaño, color o ubicándolo en las intersecciones de la regla de tercios."
-      },
-      {
-       "tipo": "importante",
-       "titulo": "Un solo protagonista",
-       "texto": "Conviene que haya un punto de interés principal."
-      }
-     ]
-    }
-   ],
-   "ejemplo_completo": {
-    "titulo": "componer",
-    "planteo": "Vas a componer una imagen con una casa y un árbol. ¿Cómo lo hacés?",
-    "pasos": [
-     "Dividir la hoja en tercios con líneas suaves.",
-     "Poner la casa en una intersección.",
-     "Colocar el árbol del otro lado para compensar.",
-     "Repetir ventanas para crear ritmo."
-    ]
-   },
-   "ejemplo_incompleto": {
-    "titulo": "completar",
-    "planteo": "Completá.",
-    "pasos": [
-     "La forma de organizar los elementos en el espacio de una obra es la ___ .",
-     "La repetición de elementos que crea movimiento es el ___ ."
-    ]
-   },
-   "ejemplo_solo": {
-    "titulo": "tu turno",
-    "planteo": "Hacé tres composiciones chicas con las mismas formas: una simétrica, una asimétrica y una con regla de tercios. Anotá cuál te gustó más."
-   },
-   "tip": {
-    "titulo": "Mirá el conjunto",
-    "texto": "Antes de dibujar un detalle, mirá cómo queda el conjunto en la hoja."
-   },
-   "ojo": [
-    "Poner todos los elementos en el centro.",
-    "Querer destacar todo al mismo tiempo."
-   ],
-   "resumen": [
-    {
-     "titulo": "Composición",
-     "texto": "Organiza el espacio."
-    },
-    {
-     "titulo": "Equilibrio",
-     "texto": "Simétrico o asimétrico."
-    },
-    {
-     "titulo": "Ritmo",
-     "texto": "Repetición."
-    },
-    {
-     "titulo": "Interés",
-     "texto": "Punto que atrae."
-    }
-   ],
-   "glosario": [
-    {
-     "palabra": "Composición",
-     "significado": "Organización de los elementos."
-    },
-    {
-     "palabra": "Simetría",
-     "significado": "Partes iguales a ambos lados."
-    },
-    {
-     "palabra": "Ritmo",
-     "significado": "Repetición que da movimiento."
-    },
-    {
-     "palabra": "Contraste",
-     "significado": "Diferencia que destaca."
-    }
-   ],
-   "carpeta": [
-    "Lara dibuja una puerta con dos macetas iguales, una a cada lado. ¿El equilibrio es simétrico o asimétrico?",
-    "Una reja tiene barrotes iguales y separados por la misma distancia. ¿Su ritmo es regular o variado?",
-    "Entre veinte botones negros hay uno solo amarillo. ¿Cuál se mira primero: el amarillo o uno negro?",
-    "Gael dice que una composición con una forma grande y dos chicas distintas es simétrica. ¿Cómo se llama en realidad su equilibrio?"
-   ],
-   "respuestas_carpeta": [
-    [
-     "simetrico",
-     "simétrico",
-     "es simetrico",
-     "es simétrico"
-    ],
-    [
-     "regular",
-     "es regular",
-     "ritmo regular"
-    ],
-    [
-     "el amarillo",
-     "amarillo",
-     "el boton amarillo",
-     "el botón amarillo"
-    ],
-    [
-     "asimetrico",
-     "asimétrico",
-     "equilibrio asimetrico",
-     "equilibrio asimétrico"
-    ]
-   ],
-   "soluciones": {
-    "incompleto": "Composición. Ritmo.",
-    "solo": "Hice tres cuadros con una casa y un árbol: simétrico con ambos al centro, asimétrico con la casa grande y el árbol chico, y uno con la casa en un tercio. Me gustó el de tercios.",
-    "carpeta": [
-     "Simétrico.",
-     "Regular.",
-     "El amarillo.",
-     "Asimétrico."
-    ]
-   },
-   "leccion": {
-    "temas": [
-     {
-      "titulo": "Componer y equilibrar",
-      "ejemplo": {
-       "motor": "composicion",
-       "p": {
-        "modo": "asimetrico"
-       }
-      },
-      "ejercicio": {
-       "motor": "composicion_x",
-       "p": {}
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Composición",
-        "texto": "Es la manera en que se organizan todos los elementos de una obra dentro del espacio que tiene."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "Componer es decidir dónde va cada cosa, qué tamaño tiene y cuánto aire queda alrededor. El equilibrio puede ser simétrico, cuando los dos lados se repiten, o asimétrico, cuando son distintos pero se compensan. Un tamaño, un color intenso o la distancia al centro cambian cuánto pesa algo a la vista."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Simétrico: lados parejos.",
-         "Asimétrico: distintos que se compensan."
-        ]
-       }
-      ]
-     },
-     {
-      "titulo": "Crear ritmo",
-      "ejemplo": {
-       "motor": "ritmo_visual",
-       "p": {}
-      },
-      "ejercicio": {
-       "motor": "clasificar_x",
-       "p": {
-        "consigna": "¿El ritmo de cada ejemplo es regular o variado?",
-        "items": [
-         [
-          "Columnas iguales a la misma distancia",
-          0
-         ],
-         [
-          "Baldosas idénticas una tras otra",
-          0
-         ],
-         [
-          "Barrotes parejos de una reja",
-          0
-         ],
-         [
-          "Olas cada vez más grandes",
-          1
-         ],
-         [
-          "Ventanas de distintos tamaños y colores",
-          1
-         ],
-         [
-          "Círculos que se amontonan y se separan",
-          1
-         ]
-        ],
-        "cajas": [
-         "Regular",
-         "Variado"
-        ],
-        "cuantos": 6
-       }
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Ritmo visual",
-        "texto": "Es la sensación de movimiento que aparece cuando uno o varios elementos se repiten dentro de una imagen."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "Lo reconocemos en una fila de árboles, en las ventanas de un edificio o en las rayas de una tela. Cuando todo se repite igual, el recorrido de la mirada es parejo. Si cambian el tamaño, el color o la separación, aparecen acentos y pausas, y la imagen suele sentirse más movida."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Repetir genera movimiento.",
-         "Variar suma acentos."
-        ]
-       }
-      ]
-     },
-     {
-      "titulo": "Dónde mira primero",
-      "ejemplo": {
-       "motor": "foco_interes",
-       "p": {}
-      },
-      "ejercicio": {
-       "motor": "elegir_x",
-       "p": {
-        "consigna": "Elegí la respuesta correcta.",
-        "items": [
-         {
-          "cons": "En un campo verde hay una sola casa roja. ¿Por qué la miramos primero?",
-          "ops": [
-           "Porque contrasta con el resto",
-           "Porque es de ladrillo",
-           "Porque tiene techo"
-          ],
-          "ayuda": "Pensá en la diferencia de color."
-         },
-         {
-          "cons": "Querés destacar una figura sin cambiar su color. ¿Qué podés probar?",
-          "ops": [
-           "Hacerla más grande que las demás",
-           "Hacerlas todas idénticas",
-           "Taparla con otra"
-          ],
-          "ayuda": "Hay otras maneras de diferenciar."
-         },
-         {
-          "cons": "En un afiche gritan cinco cosas a la vez. ¿Qué suele pasar?",
-          "ops": [
-           "La mirada no sabe por dónde empezar",
-           "Se entiende mucho más rápido",
-           "Todas se ven principales"
-          ],
-          "ayuda": "Si todo compite, nada manda."
-         }
-        ]
-       }
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Punto de interés",
-        "texto": "Es la zona de una imagen que atrae primero la mirada y desde donde se empieza a recorrer lo demás."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "Se puede lograr con una diferencia de color, de tamaño o de forma, y también con el lugar. Si dividís el cuadro en tres franjas horizontales y tres verticales, los cruces de esas líneas suelen ser buenos lugares. Es una guía para probar, no una obligación."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Lo distinto llama.",
-         "Los cruces de tercios ayudan."
-        ]
-       }
-      ]
-     }
-    ],
-    "recuerda": [
-     {
-      "concepto": "Equilibrio",
-      "definicion": "Es el reparto de los pesos visuales que hace que una imagen no parezca caerse hacia un lado.",
-      "ejemplo": "una figura grande y varias chicas"
-     },
-     {
-      "concepto": "Simetría",
-      "definicion": "Es lo que ocurre cuando las dos mitades de una imagen se repiten como en un espejo.",
-      "ejemplo": "las alas de una mariposa"
-     },
-     {
-      "concepto": "Repetición",
-      "definicion": "Es volver a usar un elemento varias veces dentro de la misma obra.",
-      "ejemplo": "una fila de faroles"
-     },
-     {
-      "concepto": "Contraste",
-      "definicion": "Es una diferencia marcada entre elementos que hace que alguno se destaque del resto.",
-      "ejemplo": "un punto claro en fondo oscuro"
-     }
-    ]
-   },
-   "carpeta_nivel": [
-    "aplicar",
-    "aplicar",
-    "analizar",
-    "error"
-   ]
-  },
-  "2": {
-   "objetivo": "Vas a elegir planos, encuadres y puntos de vista para mostrar una escena.",
-   "vas_a_ver": [
-    "Los planos",
-    "Encuadre",
-    "Punto de vista",
-    "Elegir con intención"
-   ],
-   "secciones": [
-    {
-     "etapa": 1,
-     "titulo": "Los planos",
-     "bloques": [
-      {
-       "tipo": "imagen",
-       "imagen_tipo": "diagrama",
-       "titulo": "Planos de una imagen",
-       "texto": "Plano general, plano medio y primer plano.",
-       "imagen_descripcion": "Tres cuadros con la misma figura: en el plano general se ve pequeña y rodeada de espacio; en el plano medio se ve de la cintura para arriba; en el primer plano ocupa casi todo el cuadro.",
-       "imagen_fuente": "Dibujo propio (matplotlib).",
-       "png_base64": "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"
-      },
-      {
-       "tipo": "tabla",
-       "titulo": "Los planos más usados",
-       "columnas": [
-        "Plano",
-        "Qué muestra"
-       ],
-       "filas": [
-        [
-         "General",
-         "Todo el lugar y la figura chica"
-        ],
-        [
-         "Medio",
-         "La figura de la cintura para arriba"
-        ],
-        [
-         "Primer plano",
-         "El detalle, como el rostro"
-        ]
-       ],
-       "iguales": true
-      }
-     ]
-    },
-    {
-     "etapa": 1,
-     "titulo": "Encuadre",
-     "bloques": [
-      {
-       "tipo": "definicion",
-       "titulo": "Encuadre",
-       "texto": "Recorte de la escena que decidimos mostrar."
-      },
-      {
-       "tipo": "parrafo",
-       "texto": "Lo que queda fuera del encuadre no se ve. Encuadrar es elegir qué entra y qué se deja afuera."
-      }
-     ]
-    },
-    {
-     "etapa": 2,
-     "titulo": "Punto de vista",
-     "bloques": [
-      {
-       "tipo": "tabla",
-       "titulo": "Desde dónde se mira",
-       "columnas": [
-        "Punto de vista",
-        "Efecto"
-       ],
-       "filas": [
-        [
-         "A la altura de los ojos",
-         "Natural, cercano"
-        ],
-        [
-         "Picado, desde arriba",
-         "El objeto parece chico o débil"
-        ],
-        [
-         "Contrapicado, desde abajo",
-         "El objeto parece grande e imponente"
-        ]
-       ],
-       "iguales": true
-      }
-     ]
-    },
-    {
-     "etapa": 2,
-     "titulo": "Elegir con intención",
-     "bloques": [
-      {
-       "tipo": "parrafo",
-       "texto": "Un mismo objeto cambia de significado según el plano y el punto de vista. Por eso conviene preguntarse qué se quiere transmitir antes de elegir."
-      },
-      {
-       "tipo": "importante",
-       "titulo": "Probar varios",
-       "texto": "Hacer bocetos del mismo tema desde varios puntos de vista ayuda a decidir."
-      }
-     ]
-    }
-   ],
-   "ejemplo_completo": {
-    "titulo": "encuadrar",
-    "planteo": "Querés mostrar un árbol enorme. ¿Qué plano y punto de vista elegís?",
-    "pasos": [
-     "Punto de vista contrapicado, desde abajo.",
-     "Plano general para que se vea completo.",
-     "Dejar poco cielo para sentir su altura.",
-     "Probar un boceto desde arriba para comparar."
-    ]
-   },
-   "ejemplo_incompleto": {
-    "titulo": "completar",
-    "planteo": "Completá.",
-    "pasos": [
-     "El recorte de la escena que decidimos mostrar es el ___ .",
-     "Mirar desde abajo hacia arriba es un punto de vista ___ ."
-    ]
-   },
-   "ejemplo_solo": {
-    "titulo": "tu turno",
-    "planteo": "Elegí un objeto y hacé tres bocetos: plano general, primer plano y desde un punto de vista picado. Escribí qué cambia."
-   },
-   "tip": {
-    "titulo": "Decidí qué entra",
-    "texto": "Antes de dibujar, decidí qué entra en el cuadro y qué se queda afuera."
-   },
-   "ojo": [
-    "Mostrar siempre todo con el mismo plano.",
-    "Creer que el punto de vista no cambia el mensaje."
-   ],
-   "resumen": [
-    {
-     "titulo": "Planos",
-     "texto": "General, medio y primer plano."
-    },
-    {
-     "titulo": "Encuadre",
-     "texto": "Qué se muestra."
-    },
-    {
-     "titulo": "Picado",
-     "texto": "Desde arriba."
-    },
-    {
-     "titulo": "Contrapicado",
-     "texto": "Desde abajo."
-    }
-   ],
-   "glosario": [
-    {
-     "palabra": "Plano",
-     "significado": "Distancia a la que se ve el objeto."
-    },
-    {
-     "palabra": "Encuadre",
-     "significado": "Recorte de la escena."
-    },
-    {
-     "palabra": "Picado",
-     "significado": "Visto desde arriba."
-    },
-    {
-     "palabra": "Contrapicado",
-     "significado": "Visto desde abajo."
-    }
-   ],
-   "carpeta": [
-    "Emma quiere que en su foto se vea toda la cancha con los equipos. ¿Usa un plano general o un primer plano?",
-    "Dante se sube a un banco y dibuja a su gato desde arriba. ¿Es picado o contrapicado?",
-    "En una historieta, la viñeta muestra solamente un reloj en una muñeca. ¿Es un plano detalle o un plano general?",
-    "Mirando desde el piso hacia lo alto de un mástil, Cata escribió «picado». ¿Cuál es el término correcto?"
-   ],
-   "respuestas_carpeta": [
-    [
-     "plano general",
-     "general",
-     "un plano general"
-    ],
-    [
-     "picado",
-     "es picado"
-    ],
-    [
-     "plano detalle",
-     "detalle",
-     "un plano detalle"
-    ],
-    [
-     "contrapicado",
-     "es contrapicado"
-    ]
-   ],
-   "soluciones": {
-    "incompleto": "Encuadre. Contrapicado.",
-    "solo": "Elegí una lámpara. En plano general se ve chica, en primer plano se ve el detalle de la pantalla y desde arriba parece aplastada.",
-    "carpeta": [
-     "Un plano general.",
-     "Picado.",
-     "Un plano detalle.",
-     "Contrapicado."
-    ]
-   },
-   "leccion": {
-    "temas": [
-     {
-      "titulo": "Los planos",
-      "ejemplo": {
-       "motor": "planos_cine",
-       "p": {}
-      },
-      "ejercicio": {
-       "motor": "planos_cine_x",
-       "p": {}
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Plano",
-        "texto": "Es la porción de una escena que entra en la imagen según lo cerca o lejos que se muestra lo importante."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "El plano general muestra el lugar completo y sirve para ubicarnos. El plano medio corta a la persona cerca de la cintura y acerca sus gestos. El primer plano muestra sobre todo la cara, y el detalle se queda con una parte muy chica. También se usan el entero y el americano."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Lejos: dónde pasa.",
-         "Cerca: qué siente."
-        ]
-       }
-      ]
-     },
-     {
-      "titulo": "Encuadrar es elegir",
-      "ejemplo": {
-       "motor": "encuadre_ventana",
-       "p": {}
-      },
-      "ejercicio": {
-       "motor": "unir_x",
-       "p": {
-        "consigna": "Uní cada intención con el encuadre que conviene.",
-        "items": [
-         {
-          "pares": [
-           [
-            "Mostrar que la plaza está vacía",
-            "abarcar todo el lugar"
-           ],
-           [
-            "Contar que alguien perdió un botón",
-            "acercarse a la campera"
-           ],
-           [
-            "Esconder una sorpresa un rato más",
-            "dejarla fuera del recorte"
-           ],
-           [
-            "Mostrar a dos personas que charlan",
-            "recortar alrededor de ellas"
-           ]
+  "subject_id": "825b1d79-1ef4-47ee-999d-6b5bbc1080da",
+  "tema": 5,
+  "practica": "Práctica general: componer el espacio",
+  "examen_titulo": "Nivel jefe: componer el espacio",
+  "niveles": {
+    "1": {
+      "objetivo": "Vas a organizar los elementos de una imagen con equilibrio, ritmo y puntos de interés.",
+      "vas_a_ver": [
+        "Qué es componer",
+        "Equilibrio",
+        "Ritmo",
+        "Puntos de interés"
+      ],
+      "secciones": [
+        {
+          "etapa": 1,
+          "titulo": "Qué es componer",
+          "bloques": [
+            {
+              "tipo": "definicion",
+              "titulo": "Composición",
+              "texto": "Forma en que se organizan los elementos dentro del espacio de una obra."
+            },
+            {
+              "tipo": "parrafo",
+              "texto": "Una buena composición guía la mirada y ayuda a que se entienda lo que se quiere mostrar."
+            }
           ]
-         }
+        },
+        {
+          "etapa": 1,
+          "titulo": "Equilibrio",
+          "bloques": [
+            {
+              "tipo": "tabla",
+              "titulo": "Tipos de equilibrio",
+              "columnas": [
+                "Tipo",
+                "Cómo es"
+              ],
+              "filas": [
+                [
+                  "Simétrico",
+                  "Los elementos se repiten parejos a ambos lados de un eje"
+                ],
+                [
+                  "Asimétrico",
+                  "Los elementos son distintos, pero se compensan por peso y color"
+                ]
+              ],
+              "iguales": true
+            },
+            {
+              "tipo": "imagen",
+              "imagen_tipo": "diagrama",
+              "titulo": "Tres formas de componer",
+              "texto": "Simétrica, asimétrica y regla de tercios.",
+              "imagen_descripcion": "Tres cuadros: en el primero dos círculos iguales a ambos lados de un eje; en el segundo un círculo grande y uno pequeño de otro color que se compensan; en el tercero una cuadrícula de tercios con un círculo en una intersección y un rectángulo abajo a la izquierda.",
+              "imagen_fuente": "Dibujo propio (matplotlib).",
+              "png_base64": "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"
+            }
+          ]
+        },
+        {
+          "etapa": 2,
+          "titulo": "Ritmo",
+          "bloques": [
+            {
+              "tipo": "definicion",
+              "titulo": "Ritmo",
+              "texto": "Repetición de elementos que crea movimiento en la obra."
+            },
+            {
+              "tipo": "parrafo",
+              "texto": "El ritmo puede ser regular, si el elemento se repite igual, o variado, si cambia de tamaño, color o distancia."
+            }
+          ]
+        },
+        {
+          "etapa": 2,
+          "titulo": "Puntos de interés",
+          "bloques": [
+            {
+              "tipo": "parrafo",
+              "texto": "El punto de interés es la zona que más atrae la mirada. Se destaca con contraste, tamaño, color o ubicándolo en las intersecciones de la regla de tercios."
+            },
+            {
+              "tipo": "importante",
+              "titulo": "Un solo protagonista",
+              "texto": "Conviene que haya un punto de interés principal."
+            }
+          ]
+        }
+      ],
+      "ejemplo_completo": {
+        "titulo": "componer",
+        "planteo": "Vas a componer una imagen con una casa y un árbol. ¿Cómo lo hacés?",
+        "pasos": [
+          "Dividir la hoja en tercios con líneas suaves.",
+          "Poner la casa en una intersección.",
+          "Colocar el árbol del otro lado para compensar.",
+          "Repetir ventanas para crear ritmo."
         ]
-       }
       },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Encuadre",
-        "texto": "Es el recorte que elegimos de una escena, decidiendo qué queda adentro de la imagen y qué queda afuera."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "Antes de dibujar o sacar una foto podés armar una ventanita con las manos o con un cartón recortado. Al moverla, la misma escena cuenta cosas diferentes. Lo que dejás afuera no se ve, así que quien mira solo puede entender a partir de lo que elegiste mostrar."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Se elige qué entra.",
-         "Lo de afuera no se ve."
+      "ejemplo_incompleto": {
+        "titulo": "completar",
+        "planteo": "Completá.",
+        "pasos": [
+          "La forma de organizar los elementos en el espacio de una obra es la ___ .",
+          "La repetición de elementos que crea movimiento es el ___ ."
         ]
-       }
-      ]
-     },
-     {
-      "titulo": "El punto de vista",
-      "ejemplo": {
-       "motor": "angulos_camara",
-       "p": {}
       },
-      "ejercicio": {
-       "motor": "angulos_camara_x",
-       "p": {}
+      "ejemplo_solo": {
+        "titulo": "tu turno",
+        "planteo": "Hacé tres composiciones chicas con las mismas formas: una simétrica, una asimétrica y una con regla de tercios. Anotá cuál te gustó más."
       },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Punto de vista",
-        "texto": "Es el lugar desde el que se mira una escena y que cambia la forma en que vemos sus elementos."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "A la altura de los ojos la mirada suele sentirse cercana. En picado se mira desde arriba, y la persona puede verse pequeña. En contrapicado se mira desde abajo, y puede parecer enorme. Esos efectos no son automáticos: también influyen la expresión, la luz y la historia que se cuenta."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Picado: desde arriba.",
-         "Contrapicado: desde abajo."
-        ]
-       }
-      ]
-     }
-    ],
-    "recuerda": [
-     {
-      "concepto": "Plano general",
-      "definicion": "Es el que abarca el lugar completo para que se entienda dónde sucede la escena.",
-      "ejemplo": "todo un patio con chicos"
-     },
-     {
-      "concepto": "Primer plano",
-      "definicion": "Es el que se acerca tanto que la cara ocupa casi toda la imagen.",
-      "ejemplo": "un rostro sorprendido"
-     },
-     {
-      "concepto": "Picado",
-      "definicion": "Es la vista que se toma desde un lugar más alto que aquello que se mira.",
-      "ejemplo": "una mesa vista desde una escalera"
-     },
-     {
-      "concepto": "Contrapicado",
-      "definicion": "Es la vista que se toma desde un lugar más bajo que aquello que se mira.",
-      "ejemplo": "un edificio desde la vereda"
-     }
-    ]
-   },
-   "carpeta_nivel": [
-    "aplicar",
-    "aplicar",
-    "analizar",
-    "error"
-   ]
-  },
-  "3": {
-   "objetivo": "Vas a reconocer y representar espacios interiores, exteriores, públicos y privados.",
-   "vas_a_ver": [
-    "Interior y exterior",
-    "Público y privado",
-    "Representar el lugar",
-    "Atmósfera"
-   ],
-   "secciones": [
-    {
-     "etapa": 1,
-     "titulo": "Interior y exterior",
-     "bloques": [
-      {
-       "tipo": "tabla",
-       "titulo": "Dos tipos de espacio",
-       "columnas": [
-        "Espacio",
-        "Ejemplos"
-       ],
-       "filas": [
+      "tip": {
+        "titulo": "Mirá el conjunto",
+        "texto": "Antes de dibujar un detalle, mirá cómo queda el conjunto en la hoja."
+      },
+      "ojo": [
+        "Poner todos los elementos en el centro.",
+        "Querer destacar todo al mismo tiempo."
+      ],
+      "resumen": [
+        {
+          "titulo": "Composición",
+          "texto": "Organiza el espacio."
+        },
+        {
+          "titulo": "Equilibrio",
+          "texto": "Simétrico o asimétrico."
+        },
+        {
+          "titulo": "Ritmo",
+          "texto": "Repetición."
+        },
+        {
+          "titulo": "Interés",
+          "texto": "Punto que atrae."
+        }
+      ],
+      "glosario": [
+        {
+          "palabra": "Composición",
+          "significado": "Organización de los elementos."
+        },
+        {
+          "palabra": "Simetría",
+          "significado": "Partes iguales a ambos lados."
+        },
+        {
+          "palabra": "Ritmo",
+          "significado": "Repetición que da movimiento."
+        },
+        {
+          "palabra": "Contraste",
+          "significado": "Diferencia que destaca."
+        }
+      ],
+      "carpeta": [
+        "Entre veinte botones negros hay uno solo amarillo. ¿Cuál se mira primero: el amarillo o uno negro?",
+        "Gael dice que una composición con una forma grande y dos chicas distintas es simétrica. ¿Cómo se llama en realidad su equilibrio?",
+        {
+          "tipo": "produccion",
+          "titulo": "Composición con equilibrio y ritmo",
+          "que_vas_a_crear": "Diseñá una imagen con equilibrio simétrico o asimétrico, repetición y un punto de interés.",
+          "consigna": "Diseñá una imagen con equilibrio simétrico o asimétrico, repetición y un punto de interés.",
+          "ejemplo_data_uri": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22400%22%20height%3D%22230%22%20viewBox%3D%220%200%20400%20230%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%3E%3Cstop%20stop-color%3D%22%23fff3cf%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%2330283b%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22230%22%20rx%3D%2212%22%20fill%3D%22%23fbf9fd%22%2F%3E%3Crect%20x%3D%2230%22%20y%3D%2232%22%20width%3D%22340%22%20height%3D%22140%22%20rx%3D%228%22%20fill%3D%22%23f1edf7%22%2F%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%22100%22%20r%3D%2213%22%20fill%3D%22%23e8913a%22%2F%3E%3Cline%20x1%3D%22115%22%20y1%3D%22145%22%20x2%3D%22205%22%20y2%3D%2255%22%20stroke%3D%22%236a3fa0%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Cline%20x1%3D%22205%22%20y1%3D%2255%22%20x2%3D%22290%22%20y2%3D%22145%22%20stroke%3D%22%233aa6a0%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Crect%20x%3D%22245%22%20y%3D%2255%22%20width%3D%2290%22%20height%3D%2285%22%20rx%3D%228%22%20fill%3D%22%23e7c96d%22%2F%3E%3Ctext%20x%3D%2290%22%20y%3D%22195%22%20font-family%3D%22Arial%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%232b2340%22%20text-anchor%3D%22middle%22%3EEquilibrio%3C%2Ftext%3E%3Ctext%20x%3D%22205%22%20y%3D%22195%22%20font-family%3D%22Arial%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%232b2340%22%20text-anchor%3D%22middle%22%3ERitmo%3C%2Ftext%3E%3Ctext%20x%3D%22290%22%20y%3D%22195%22%20font-family%3D%22Arial%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%232b2340%22%20text-anchor%3D%22middle%22%3EFoco%3C%2Ftext%3E%3Ctext%20x%3D%22200%22%20y%3D%22218%22%20font-family%3D%22Arial%22%20font-size%3D%2210%22%20text-anchor%3D%22middle%22%20fill%3D%22%23786b87%22%3EEJEMPLO%20ORIENTATIVO%20%C2%B7%20NO%20COPIAR%20LITERALMENTE%3C%2Ftext%3E%3C%2Fsvg%3E",
+          "ejemplo_alt": "Guía visual: Equilibrio, Ritmo, Foco",
+          "ejemplo_pie": "Ejemplo orientativo. Observá la técnica y la organización; tu producción debe tener decisiones propias.",
+          "pasos": [
+            "Elegí un tema",
+            "distribuí formas",
+            "decidí el equilibrio",
+            "repetí un elemento",
+            "introducí una diferencia como foco."
+          ],
+          "materiales": [
+            "Hoja",
+            "lápiz y colores"
+          ],
+          "detalle": "¿Qué elemento atrae primero la mirada y por qué?"
+        }
+      ],
+      "respuestas_carpeta": [
         [
-         "Interior",
-         "Una habitación, un aula, un museo"
+          "el amarillo",
+          "amarillo",
+          "el boton amarillo",
+          "el botón amarillo"
         ],
         [
-         "Exterior",
-         "Una plaza, una calle, un patio"
+          "asimetrico",
+          "asimétrico",
+          "equilibrio asimetrico",
+          "equilibrio asimétrico"
+        ],
+        [
+          "producción personal",
+          "produccion personal",
+          "trabajo propio"
         ]
-       ],
-       "iguales": true
-      }
-     ]
+      ],
+      "soluciones": {
+        "incompleto": "Composición. Ritmo.",
+        "solo": "Hice tres cuadros con una casa y un árbol: simétrico con ambos al centro, asimétrico con la casa grande y el árbol chico, y uno con la casa en un tercio. Me gustó el de tercios.",
+        "carpeta": [
+          "El amarillo.",
+          "Asimétrico.",
+          "No hay una única solución. Revisá que tu producción aplique la técnica, tenga decisiones visuales intencionales y esté terminada y segura."
+        ]
+      },
+      "leccion": {
+        "temas": [
+          {
+            "titulo": "Componer y equilibrar",
+            "ejemplo": {
+              "motor": "composicion",
+              "p": {
+                "modo": "asimetrico"
+              }
+            },
+            "ejercicio": {
+              "motor": "composicion_x",
+              "p": {}
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Composición",
+                "texto": "Es la manera en que se organizan todos los elementos de una obra dentro del espacio que tiene."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "Componer es decidir dónde va cada cosa, qué tamaño tiene y cuánto aire queda alrededor. El equilibrio puede ser simétrico, cuando los dos lados se repiten, o asimétrico, cuando son distintos pero se compensan. Un tamaño, un color intenso o la distancia al centro cambian cuánto pesa algo a la vista."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Simétrico: lados parejos.",
+                  "Asimétrico: distintos que se compensan."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "Crear ritmo",
+            "ejemplo": {
+              "motor": "ritmo_visual",
+              "p": {}
+            },
+            "ejercicio": {
+              "motor": "clasificar_x",
+              "p": {
+                "consigna": "¿El ritmo de cada ejemplo es regular o variado?",
+                "items": [
+                  [
+                    "Columnas iguales a la misma distancia",
+                    0
+                  ],
+                  [
+                    "Baldosas idénticas una tras otra",
+                    0
+                  ],
+                  [
+                    "Barrotes parejos de una reja",
+                    0
+                  ],
+                  [
+                    "Olas cada vez más grandes",
+                    1
+                  ],
+                  [
+                    "Ventanas de distintos tamaños y colores",
+                    1
+                  ],
+                  [
+                    "Círculos que se amontonan y se separan",
+                    1
+                  ]
+                ],
+                "cajas": [
+                  "Regular",
+                  "Variado"
+                ],
+                "cuantos": 6
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Ritmo visual",
+                "texto": "Es la sensación de movimiento que aparece cuando uno o varios elementos se repiten dentro de una imagen."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "Lo reconocemos en una fila de árboles, en las ventanas de un edificio o en las rayas de una tela. Cuando todo se repite igual, el recorrido de la mirada es parejo. Si cambian el tamaño, el color o la separación, aparecen acentos y pausas, y la imagen suele sentirse más movida."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Repetir genera movimiento.",
+                  "Variar suma acentos."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "Dónde mira primero",
+            "ejemplo": {
+              "motor": "foco_interes",
+              "p": {}
+            },
+            "ejercicio": {
+              "motor": "elegir_x",
+              "p": {
+                "consigna": "Elegí la respuesta correcta.",
+                "items": [
+                  {
+                    "cons": "En un campo verde hay una sola casa roja. ¿Por qué la miramos primero?",
+                    "ops": [
+                      "Porque contrasta con el resto",
+                      "Porque es de ladrillo",
+                      "Porque tiene techo"
+                    ],
+                    "ayuda": "Pensá en la diferencia de color."
+                  },
+                  {
+                    "cons": "Querés destacar una figura sin cambiar su color. ¿Qué podés probar?",
+                    "ops": [
+                      "Hacerla más grande que las demás",
+                      "Hacerlas todas idénticas",
+                      "Taparla con otra"
+                    ],
+                    "ayuda": "Hay otras maneras de diferenciar."
+                  },
+                  {
+                    "cons": "En un afiche gritan cinco cosas a la vez. ¿Qué suele pasar?",
+                    "ops": [
+                      "La mirada no sabe por dónde empezar",
+                      "Se entiende mucho más rápido",
+                      "Todas se ven principales"
+                    ],
+                    "ayuda": "Si todo compite, nada manda."
+                  }
+                ]
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Punto de interés",
+                "texto": "Es la zona de una imagen que atrae primero la mirada y desde donde se empieza a recorrer lo demás."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "Se puede lograr con una diferencia de color, de tamaño o de forma, y también con el lugar. Si dividís el cuadro en tres franjas horizontales y tres verticales, los cruces de esas líneas suelen ser buenos lugares. Es una guía para probar, no una obligación."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Lo distinto llama.",
+                  "Los cruces de tercios ayudan."
+                ]
+              }
+            ]
+          }
+        ],
+        "recuerda": [
+          {
+            "concepto": "Equilibrio",
+            "definicion": "Es el reparto de los pesos visuales que hace que una imagen no parezca caerse hacia un lado.",
+            "ejemplo": "una figura grande y varias chicas"
+          },
+          {
+            "concepto": "Simetría",
+            "definicion": "Es lo que ocurre cuando las dos mitades de una imagen se repiten como en un espejo.",
+            "ejemplo": "las alas de una mariposa"
+          },
+          {
+            "concepto": "Repetición",
+            "definicion": "Es volver a usar un elemento varias veces dentro de la misma obra.",
+            "ejemplo": "una fila de faroles"
+          },
+          {
+            "concepto": "Contraste",
+            "definicion": "Es una diferencia marcada entre elementos que hace que alguno se destaque del resto.",
+            "ejemplo": "un punto claro en fondo oscuro"
+          }
+        ]
+      },
+      "carpeta_nivel": [
+        "analizar",
+        "error",
+        "aplicar"
+      ]
     },
-    {
-     "etapa": 1,
-     "titulo": "Público y privado",
-     "bloques": [
+    "2": {
+      "objetivo": "Vas a elegir planos, encuadres y puntos de vista para mostrar una escena.",
+      "vas_a_ver": [
+        "Los planos",
+        "Encuadre",
+        "Punto de vista",
+        "Elegir con intención"
+      ],
+      "secciones": [
+        {
+          "etapa": 1,
+          "titulo": "Los planos",
+          "bloques": [
+            {
+              "tipo": "imagen",
+              "imagen_tipo": "diagrama",
+              "titulo": "Planos de una imagen",
+              "texto": "Plano general, plano medio y primer plano.",
+              "imagen_descripcion": "Tres cuadros con la misma figura: en el plano general se ve pequeña y rodeada de espacio; en el plano medio se ve de la cintura para arriba; en el primer plano ocupa casi todo el cuadro.",
+              "imagen_fuente": "Dibujo propio (matplotlib).",
+              "png_base64": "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"
+            },
+            {
+              "tipo": "tabla",
+              "titulo": "Los planos más usados",
+              "columnas": [
+                "Plano",
+                "Qué muestra"
+              ],
+              "filas": [
+                [
+                  "General",
+                  "Todo el lugar y la figura chica"
+                ],
+                [
+                  "Medio",
+                  "La figura de la cintura para arriba"
+                ],
+                [
+                  "Primer plano",
+                  "El detalle, como el rostro"
+                ]
+              ],
+              "iguales": true
+            }
+          ]
+        },
+        {
+          "etapa": 1,
+          "titulo": "Encuadre",
+          "bloques": [
+            {
+              "tipo": "definicion",
+              "titulo": "Encuadre",
+              "texto": "Recorte de la escena que decidimos mostrar."
+            },
+            {
+              "tipo": "parrafo",
+              "texto": "Lo que queda fuera del encuadre no se ve. Encuadrar es elegir qué entra y qué se deja afuera."
+            }
+          ]
+        },
+        {
+          "etapa": 2,
+          "titulo": "Punto de vista",
+          "bloques": [
+            {
+              "tipo": "tabla",
+              "titulo": "Desde dónde se mira",
+              "columnas": [
+                "Punto de vista",
+                "Efecto"
+              ],
+              "filas": [
+                [
+                  "A la altura de los ojos",
+                  "Natural, cercano"
+                ],
+                [
+                  "Picado, desde arriba",
+                  "El objeto parece chico o débil"
+                ],
+                [
+                  "Contrapicado, desde abajo",
+                  "El objeto parece grande e imponente"
+                ]
+              ],
+              "iguales": true
+            }
+          ]
+        },
+        {
+          "etapa": 2,
+          "titulo": "Elegir con intención",
+          "bloques": [
+            {
+              "tipo": "parrafo",
+              "texto": "Un mismo objeto cambia de significado según el plano y el punto de vista. Por eso conviene preguntarse qué se quiere transmitir antes de elegir."
+            },
+            {
+              "tipo": "importante",
+              "titulo": "Probar varios",
+              "texto": "Hacer bocetos del mismo tema desde varios puntos de vista ayuda a decidir."
+            }
+          ]
+        }
+      ],
+      "ejemplo_completo": {
+        "titulo": "encuadrar",
+        "planteo": "Querés mostrar un árbol enorme. ¿Qué plano y punto de vista elegís?",
+        "pasos": [
+          "Punto de vista contrapicado, desde abajo.",
+          "Plano general para que se vea completo.",
+          "Dejar poco cielo para sentir su altura.",
+          "Probar un boceto desde arriba para comparar."
+        ]
+      },
+      "ejemplo_incompleto": {
+        "titulo": "completar",
+        "planteo": "Completá.",
+        "pasos": [
+          "El recorte de la escena que decidimos mostrar es el ___ .",
+          "Mirar desde abajo hacia arriba es un punto de vista ___ ."
+        ]
+      },
+      "ejemplo_solo": {
+        "titulo": "tu turno",
+        "planteo": "Elegí un objeto y hacé tres bocetos: plano general, primer plano y desde un punto de vista picado. Escribí qué cambia."
+      },
+      "tip": {
+        "titulo": "Decidí qué entra",
+        "texto": "Antes de dibujar, decidí qué entra en el cuadro y qué se queda afuera."
+      },
+      "ojo": [
+        "Mostrar siempre todo con el mismo plano.",
+        "Creer que el punto de vista no cambia el mensaje."
+      ],
+      "resumen": [
+        {
+          "titulo": "Planos",
+          "texto": "General, medio y primer plano."
+        },
+        {
+          "titulo": "Encuadre",
+          "texto": "Qué se muestra."
+        },
+        {
+          "titulo": "Picado",
+          "texto": "Desde arriba."
+        },
+        {
+          "titulo": "Contrapicado",
+          "texto": "Desde abajo."
+        }
+      ],
+      "glosario": [
+        {
+          "palabra": "Plano",
+          "significado": "Distancia a la que se ve el objeto."
+        },
+        {
+          "palabra": "Encuadre",
+          "significado": "Recorte de la escena."
+        },
+        {
+          "palabra": "Picado",
+          "significado": "Visto desde arriba."
+        },
+        {
+          "palabra": "Contrapicado",
+          "significado": "Visto desde abajo."
+        }
+      ],
+      "carpeta": [
+        "En una historieta, la viñeta muestra solamente un reloj en una muñeca. ¿Es un plano detalle o un plano general?",
+        "Mirando desde el piso hacia lo alto de un mástil, Cata escribió «picado». ¿Cuál es el término correcto?",
+        {
+          "tipo": "produccion",
+          "titulo": "Una escena, tres encuadres",
+          "que_vas_a_crear": "Dibujá la misma escena en tres recuadros: plano general, plano medio y plano detalle.",
+          "consigna": "Dibujá la misma escena en tres recuadros: plano general, plano medio y plano detalle.",
+          "ejemplo_data_uri": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22400%22%20height%3D%22230%22%20viewBox%3D%220%200%20400%20230%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%3E%3Cstop%20stop-color%3D%22%23fff3cf%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%2330283b%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22230%22%20rx%3D%2212%22%20fill%3D%22%23fbf9fd%22%2F%3E%3Cline%20x1%3D%2225%22%20y1%3D%2290%22%20x2%3D%22375%22%20y2%3D%2290%22%20stroke%3D%22%236a3fa0%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%2290%22%20r%3D%226%22%20fill%3D%22%23e8913a%22%2F%3E%3Cline%20x1%3D%2245%22%20y1%3D%22180%22%20x2%3D%22200%22%20y2%3D%2290%22%20stroke%3D%22%233aa6a0%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Cline%20x1%3D%22355%22%20y1%3D%22180%22%20x2%3D%22200%22%20y2%3D%2290%22%20stroke%3D%22%233aa6a0%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Crect%20x%3D%2255%22%20y%3D%22115%22%20width%3D%2265%22%20height%3D%2260%22%20rx%3D%228%22%20fill%3D%22%23e7dff2%22%2F%3E%3Crect%20x%3D%22280%22%20y%3D%22135%22%20width%3D%2245%22%20height%3D%2240%22%20rx%3D%228%22%20fill%3D%22%23dcefeb%22%2F%3E%3Ctext%20x%3D%22200%22%20y%3D%2228%22%20font-family%3D%22Arial%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%232b2340%22%20text-anchor%3D%22middle%22%3EGeneral%3C%2Ftext%3E%3Ctext%20x%3D%22200%22%20y%3D%22215%22%20font-family%3D%22Arial%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%232b2340%22%20text-anchor%3D%22middle%22%3EMedio%3C%2Ftext%3E%3Ctext%20x%3D%22200%22%20y%3D%22218%22%20font-family%3D%22Arial%22%20font-size%3D%2210%22%20text-anchor%3D%22middle%22%20fill%3D%22%23786b87%22%3EEJEMPLO%20ORIENTATIVO%20%C2%B7%20NO%20COPIAR%20LITERALMENTE%3C%2Ftext%3E%3C%2Fsvg%3E",
+          "ejemplo_alt": "Guía visual: General, Medio, Detalle",
+          "ejemplo_pie": "Ejemplo orientativo. Observá la técnica y la organización; tu producción debe tener decisiones propias.",
+          "pasos": [
+            "Elegí una escena",
+            "dibujá el entorno completo",
+            "acercá el segundo encuadre",
+            "elegí un detalle para el tercero",
+            "compará lo que queda afuera."
+          ],
+          "materiales": [
+            "Hoja",
+            "lápiz y regla"
+          ],
+          "detalle": "¿Qué encuadre cuenta mejor lo que querías mostrar?"
+        }
+      ],
+      "respuestas_carpeta": [
+        [
+          "plano detalle",
+          "detalle",
+          "un plano detalle"
+        ],
+        [
+          "contrapicado",
+          "es contrapicado"
+        ],
+        [
+          "producción personal",
+          "produccion personal",
+          "trabajo propio"
+        ]
+      ],
+      "soluciones": {
+        "incompleto": "Encuadre. Contrapicado.",
+        "solo": "Elegí una lámpara. En plano general se ve chica, en primer plano se ve el detalle de la pantalla y desde arriba parece aplastada.",
+        "carpeta": [
+          "Un plano detalle.",
+          "Contrapicado.",
+          "No hay una única solución. Revisá que tu producción aplique la técnica, tenga decisiones visuales intencionales y esté terminada y segura."
+        ]
+      },
+      "leccion": {
+        "temas": [
+          {
+            "titulo": "Los planos",
+            "ejemplo": {
+              "motor": "planos_cine",
+              "p": {}
+            },
+            "ejercicio": {
+              "motor": "planos_cine_x",
+              "p": {}
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Plano",
+                "texto": "Es la porción de una escena que entra en la imagen según lo cerca o lejos que se muestra lo importante."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "El plano general muestra el lugar completo y sirve para ubicarnos. El plano medio corta a la persona cerca de la cintura y acerca sus gestos. El primer plano muestra sobre todo la cara, y el detalle se queda con una parte muy chica. También se usan el entero y el americano."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Lejos: dónde pasa.",
+                  "Cerca: qué siente."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "Encuadrar es elegir",
+            "ejemplo": {
+              "motor": "encuadre_ventana",
+              "p": {}
+            },
+            "ejercicio": {
+              "motor": "unir_x",
+              "p": {
+                "consigna": "Uní cada intención con el encuadre que conviene.",
+                "items": [
+                  {
+                    "pares": [
+                      [
+                        "Mostrar que la plaza está vacía",
+                        "abarcar todo el lugar"
+                      ],
+                      [
+                        "Contar que alguien perdió un botón",
+                        "acercarse a la campera"
+                      ],
+                      [
+                        "Esconder una sorpresa un rato más",
+                        "dejarla fuera del recorte"
+                      ],
+                      [
+                        "Mostrar a dos personas que charlan",
+                        "recortar alrededor de ellas"
+                      ]
+                    ]
+                  }
+                ]
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Encuadre",
+                "texto": "Es el recorte que elegimos de una escena, decidiendo qué queda adentro de la imagen y qué queda afuera."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "Antes de dibujar o sacar una foto podés armar una ventanita con las manos o con un cartón recortado. Al moverla, la misma escena cuenta cosas diferentes. Lo que dejás afuera no se ve, así que quien mira solo puede entender a partir de lo que elegiste mostrar."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Se elige qué entra.",
+                  "Lo de afuera no se ve."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "El punto de vista",
+            "ejemplo": {
+              "motor": "angulos_camara",
+              "p": {}
+            },
+            "ejercicio": {
+              "motor": "angulos_camara_x",
+              "p": {}
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Punto de vista",
+                "texto": "Es el lugar desde el que se mira una escena y que cambia la forma en que vemos sus elementos."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "A la altura de los ojos la mirada suele sentirse cercana. En picado se mira desde arriba, y la persona puede verse pequeña. En contrapicado se mira desde abajo, y puede parecer enorme. Esos efectos no son automáticos: también influyen la expresión, la luz y la historia que se cuenta."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Picado: desde arriba.",
+                  "Contrapicado: desde abajo."
+                ]
+              }
+            ]
+          }
+        ],
+        "recuerda": [
+          {
+            "concepto": "Plano general",
+            "definicion": "Es el que abarca el lugar completo para que se entienda dónde sucede la escena.",
+            "ejemplo": "todo un patio con chicos"
+          },
+          {
+            "concepto": "Primer plano",
+            "definicion": "Es el que se acerca tanto que la cara ocupa casi toda la imagen.",
+            "ejemplo": "un rostro sorprendido"
+          },
+          {
+            "concepto": "Picado",
+            "definicion": "Es la vista que se toma desde un lugar más alto que aquello que se mira.",
+            "ejemplo": "una mesa vista desde una escalera"
+          },
+          {
+            "concepto": "Contrapicado",
+            "definicion": "Es la vista que se toma desde un lugar más bajo que aquello que se mira.",
+            "ejemplo": "un edificio desde la vereda"
+          }
+        ]
+      },
+      "carpeta_nivel": [
+        "analizar",
+        "error",
+        "aplicar"
+      ]
+    },
+    "3": {
+      "objetivo": "Vas a reconocer y representar espacios interiores, exteriores, públicos y privados.",
+      "vas_a_ver": [
+        "Interior y exterior",
+        "Público y privado",
+        "Representar el lugar",
+        "Atmósfera"
+      ],
+      "secciones": [
+        {
+          "etapa": 1,
+          "titulo": "Interior y exterior",
+          "bloques": [
+            {
+              "tipo": "tabla",
+              "titulo": "Dos tipos de espacio",
+              "columnas": [
+                "Espacio",
+                "Ejemplos"
+              ],
+              "filas": [
+                [
+                  "Interior",
+                  "Una habitación, un aula, un museo"
+                ],
+                [
+                  "Exterior",
+                  "Una plaza, una calle, un patio"
+                ]
+              ],
+              "iguales": true
+            }
+          ]
+        },
+        {
+          "etapa": 1,
+          "titulo": "Público y privado",
+          "bloques": [
+            {
+              "tipo": "definicion",
+              "titulo": "Espacio público",
+              "texto": "Lugar abierto a todas las personas, como una plaza o una biblioteca."
+            },
+            {
+              "tipo": "definicion",
+              "titulo": "Espacio privado",
+              "texto": "Lugar de uso reservado, como una casa o un jardín propio."
+            }
+          ]
+        },
+        {
+          "etapa": 2,
+          "titulo": "Representar el lugar",
+          "bloques": [
+            {
+              "tipo": "parrafo",
+              "texto": "Para representar un espacio se eligen sus elementos más importantes y su escala: un interior suele mostrar paredes y muebles, y un exterior, cielo, suelo y construcciones."
+            },
+            {
+              "tipo": "importante",
+              "titulo": "Mirar el espacio",
+              "texto": "Observar un lugar real antes de dibujarlo ayuda a captar su carácter."
+            }
+          ]
+        },
+        {
+          "etapa": 2,
+          "titulo": "Atmósfera",
+          "bloques": [
+            {
+              "tipo": "parrafo",
+              "texto": "Los colores, la luz y los objetos crean la atmósfera de un espacio. Una luz cálida y pocos objetos pueden dar sensación de calma, mientras que muchos objetos y colores fuertes dan sensación de movimiento."
+            }
+          ]
+        }
+      ],
+      "ejemplo_completo": {
+        "titulo": "espacio",
+        "planteo": "Querés dibujar tu cuarto como un espacio íntimo. ¿Qué decidís?",
+        "pasos": [
+          "Es un espacio interior y privado.",
+          "Mostrar los muebles más importantes.",
+          "Usar luz cálida y colores suaves.",
+          "Agregar objetos personales que cuenten quién lo usa."
+        ]
+      },
+      "ejemplo_incompleto": {
+        "titulo": "completar",
+        "planteo": "Completá.",
+        "pasos": [
+          "Un lugar abierto a todas las personas es un espacio ___ .",
+          "Los colores y la luz crean la ___ de un espacio."
+        ]
+      },
+      "ejemplo_solo": {
+        "titulo": "tu turno",
+        "planteo": "Dibujá dos espacios de tu barrio, uno interior y uno exterior, y escribí si son públicos o privados."
+      },
+      "tip": {
+        "titulo": "Un espacio con carácter",
+        "texto": "Pensá qué sensación querés que tenga el espacio antes de elegir los colores."
+      },
+      "ojo": [
+        "Creer que un espacio exterior siempre es público.",
+        "Dibujar todos los objetos sin elegir los importantes."
+      ],
+      "resumen": [
+        {
+          "titulo": "Interior",
+          "texto": "Dentro de un lugar cubierto."
+        },
+        {
+          "titulo": "Exterior",
+          "texto": "Al aire libre."
+        },
+        {
+          "titulo": "Público",
+          "texto": "Abierto a todos."
+        },
+        {
+          "titulo": "Privado",
+          "texto": "De uso reservado."
+        }
+      ],
+      "glosario": [
+        {
+          "palabra": "Interior",
+          "significado": "Espacio cubierto."
+        },
+        {
+          "palabra": "Exterior",
+          "significado": "Espacio al aire libre."
+        },
+        {
+          "palabra": "Público",
+          "significado": "De todas las personas."
+        },
+        {
+          "palabra": "Atmósfera",
+          "significado": "Sensación de un lugar."
+        }
+      ],
+      "carpeta": [
+        "Para que su dibujo de un hospital se sienta calmo, Noa duda entre luz suave y luces que encandilan. ¿Cuál conviene probar?",
+        "Iara afirma que el jardín de su abuela es público porque no tiene techo. ¿Cómo es en realidad: público o privado?",
+        {
+          "tipo": "produccion",
+          "titulo": "Un espacio con atmósfera",
+          "que_vas_a_crear": "Representá un espacio interior o exterior, público o privado, y usá luz y distribución para transmitir una atmósfera.",
+          "consigna": "Representá un espacio interior o exterior, público o privado, y usá luz y distribución para transmitir una atmósfera.",
+          "ejemplo_data_uri": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22400%22%20height%3D%22230%22%20viewBox%3D%220%200%20400%20230%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%3E%3Cstop%20stop-color%3D%22%23fff3cf%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%2330283b%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22230%22%20rx%3D%2212%22%20fill%3D%22%23fbf9fd%22%2F%3E%3Cline%20x1%3D%2225%22%20y1%3D%2290%22%20x2%3D%22375%22%20y2%3D%2290%22%20stroke%3D%22%236a3fa0%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%2290%22%20r%3D%226%22%20fill%3D%22%23e8913a%22%2F%3E%3Cline%20x1%3D%2245%22%20y1%3D%22180%22%20x2%3D%22200%22%20y2%3D%2290%22%20stroke%3D%22%233aa6a0%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Cline%20x1%3D%22355%22%20y1%3D%22180%22%20x2%3D%22200%22%20y2%3D%2290%22%20stroke%3D%22%233aa6a0%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Crect%20x%3D%2255%22%20y%3D%22115%22%20width%3D%2265%22%20height%3D%2260%22%20rx%3D%228%22%20fill%3D%22%23e7dff2%22%2F%3E%3Crect%20x%3D%22280%22%20y%3D%22135%22%20width%3D%2245%22%20height%3D%2240%22%20rx%3D%228%22%20fill%3D%22%23dcefeb%22%2F%3E%3Ctext%20x%3D%22200%22%20y%3D%2228%22%20font-family%3D%22Arial%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%232b2340%22%20text-anchor%3D%22middle%22%3ETipo%20de%20espacio%3C%2Ftext%3E%3Ctext%20x%3D%22200%22%20y%3D%22215%22%20font-family%3D%22Arial%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%232b2340%22%20text-anchor%3D%22middle%22%3EDistribuci%C3%B3n%3C%2Ftext%3E%3Ctext%20x%3D%22200%22%20y%3D%22218%22%20font-family%3D%22Arial%22%20font-size%3D%2210%22%20text-anchor%3D%22middle%22%20fill%3D%22%23786b87%22%3EEJEMPLO%20ORIENTATIVO%20%C2%B7%20NO%20COPIAR%20LITERALMENTE%3C%2Ftext%3E%3C%2Fsvg%3E",
+          "ejemplo_alt": "Guía visual: Tipo de espacio, Distribución, Atmósfera",
+          "ejemplo_pie": "Ejemplo orientativo. Observá la técnica y la organización; tu producción debe tener decisiones propias.",
+          "pasos": [
+            "Elegí el lugar",
+            "definí su tipo",
+            "dibujá límites y objetos",
+            "organizá el espacio",
+            "agregá luz, sombra y detalles."
+          ],
+          "materiales": [
+            "Hoja",
+            "lápiz y colores"
+          ],
+          "detalle": "¿Qué elemento hace que el espacio se sienta como lo imaginaste?"
+        }
+      ],
+      "respuestas_carpeta": [
+        [
+          "luz suave",
+          "la luz suave",
+          "suave"
+        ],
+        [
+          "privado",
+          "es privado"
+        ],
+        [
+          "producción personal",
+          "produccion personal",
+          "trabajo propio"
+        ]
+      ],
+      "soluciones": {
+        "incompleto": "Público. Atmósfera.",
+        "solo": "Dibujé mi aula, un espacio interior y público, y la plaza, exterior y pública. En el aula puse pupitres y en la plaza, árboles y bancos.",
+        "carpeta": [
+          "La luz suave.",
+          "Privado.",
+          "No hay una única solución. Revisá que tu producción aplique la técnica, tenga decisiones visuales intencionales y esté terminada y segura."
+        ]
+      },
+      "leccion": {
+        "temas": [
+          {
+            "titulo": "Tipos de espacios",
+            "ejemplo": {
+              "motor": "esquema",
+              "p": {
+                "items": [
+                  {
+                    "nombre": "Lugares conocidos, dos preguntas",
+                    "cols": [
+                      "Lugar",
+                      "¿Interior o exterior?",
+                      "¿Público o privado?"
+                    ],
+                    "filas": [
+                      [
+                        "Una plaza",
+                        "exterior",
+                        "público"
+                      ],
+                      [
+                        "Una biblioteca del barrio",
+                        "interior",
+                        "público"
+                      ],
+                      [
+                        "El jardín de una casa",
+                        "exterior",
+                        "privado"
+                      ],
+                      [
+                        "Un dormitorio",
+                        "interior",
+                        "privado"
+                      ]
+                    ],
+                    "cierre": "Son dos preguntas distintas: una no responde la otra."
+                  }
+                ]
+              }
+            },
+            "ejercicio": {
+              "motor": "clasificar_x",
+              "p": {
+                "consigna": "¿Cada lugar es interior o exterior?",
+                "items": [
+                  [
+                    "Una cocina",
+                    0
+                  ],
+                  [
+                    "La sala de un museo",
+                    0
+                  ],
+                  [
+                    "Un pasillo de escuela",
+                    0
+                  ],
+                  [
+                    "Una vereda",
+                    1
+                  ],
+                  [
+                    "Un patio sin techo",
+                    1
+                  ],
+                  [
+                    "Una playa",
+                    1
+                  ]
+                ],
+                "cajas": [
+                  "Interior",
+                  "Exterior"
+                ],
+                "cuantos": 6
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Espacio público",
+                "texto": "Es un lugar pensado para el uso de la comunidad, donde pueden estar distintas personas respetando sus reglas."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "Un espacio privado, en cambio, está reservado a quienes viven en él o tienen permiso para entrar. Por otro lado, decimos que un lugar es interior cuando está dentro de una construcción, y exterior cuando está al aire libre. Por eso un patio puede ser exterior y privado a la vez."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Interior o exterior: dónde está.",
+                  "Público o privado: quién lo usa."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "Dibujar un lugar",
+            "ejemplo": {
+              "motor": "lugar_representar",
+              "p": {}
+            },
+            "ejercicio": {
+              "motor": "ordenar_x",
+              "p": {
+                "consigna": "Vas a dibujar el patio de la escuela. Ordená cómo hacerlo.",
+                "items": [
+                  {
+                    "lista": [
+                      "Observar el lugar y elegir desde dónde mirarlo",
+                      "Marcar el piso y los límites del patio",
+                      "Ubicar lo grande cuidando los tamaños",
+                      "Sumar detalles que cuenten cómo se usa"
+                    ]
+                  }
+                ]
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Escala",
+                "texto": "Es la relación entre los tamaños de las cosas representadas, para que unas se vean coherentes con las otras."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "Para representar un lugar no hace falta copiar todo. Conviene elegir lo que lo identifica y cuidar los tamaños entre sí: una puerta tiene que verse más alta que una silla. Además, lo que está cerca suele dibujarse más grande que lo que está lejos, aunque en la realidad midan lo mismo."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Elegí lo que identifica.",
+                  "Cerca se ve más grande."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "La atmósfera",
+            "ejemplo": {
+              "motor": "atmosfera",
+              "p": {}
+            },
+            "ejercicio": {
+              "motor": "elegir_x",
+              "p": {
+                "consigna": "Elegí la respuesta correcta.",
+                "items": [
+                  {
+                    "cons": "Querés que un dormitorio se sienta tranquilo. ¿Qué probás?",
+                    "ops": [
+                      "Luz suave y pocos objetos",
+                      "Muchos colores que compiten",
+                      "Luces que parpadean"
+                    ],
+                    "ayuda": "Pensá qué ayuda a descansar."
+                  },
+                  {
+                    "cons": "Dos dibujos muestran la misma calle y se sienten distintos. ¿Qué pudo cambiar?",
+                    "ops": [
+                      "La luz, los colores y lo que pasa",
+                      "El nombre de la calle",
+                      "El tamaño de la hoja nada más"
+                    ],
+                    "ayuda": "Mirá qué crea el clima."
+                  },
+                  {
+                    "cons": "Alguien siente miedo y otra persona calma ante tu paisaje nocturno. ¿Qué es cierto?",
+                    "ops": [
+                      "Cada una puede explicar qué vio",
+                      "Una de las dos miró mal",
+                      "El dibujo no transmite nada"
+                    ],
+                    "ayuda": "Las sensaciones pueden variar."
+                  }
+                ]
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Atmósfera",
+                "texto": "Es la sensación general que produce un lugar representado a partir de su luz, sus colores y lo que contiene."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "Un mismo sitio puede parecer tranquilo, alegre o misterioso. Cambian la cantidad de luz, de dónde viene, los colores que dominan, cuántas personas u objetos hay y cuánto espacio queda libre. Estas decisiones orientan lo que se siente, aunque cada persona puede vivirlo de una manera algo diferente."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Luz y color crean clima.",
+                  "Vacío y lleno también cuentan."
+                ]
+              }
+            ]
+          }
+        ],
+        "recuerda": [
+          {
+            "concepto": "Interior",
+            "definicion": "Es el espacio que está dentro de una construcción, rodeado por paredes y casi siempre techado.",
+            "ejemplo": "un aula"
+          },
+          {
+            "concepto": "Exterior",
+            "definicion": "Es el espacio que está al aire libre, fuera de las paredes de una construcción.",
+            "ejemplo": "una cancha descubierta"
+          },
+          {
+            "concepto": "Privado",
+            "definicion": "Es el lugar que usan solo ciertas personas o aquellas a quienes se les permite entrar.",
+            "ejemplo": "el living de una familia"
+          },
+          {
+            "concepto": "Detalle",
+            "definicion": "Es una parte pequeña que suma información sobre un lugar o sobre quienes lo usan.",
+            "ejemplo": "una mochila colgada"
+          }
+        ]
+      },
+      "carpeta_nivel": [
+        "analizar",
+        "error",
+        "aplicar"
+      ]
+    },
+    "4": {
+      "objetivo": "Vas a pasar de la representación plana al volumen y a representar el espacio en tres dimensiones.",
+      "vas_a_ver": [
+        "Dos y tres dimensiones",
+        "Planta y vista",
+        "Maqueta",
+        "Probar y ajustar"
+      ],
+      "secciones": [
+        {
+          "etapa": 1,
+          "titulo": "Dos y tres dimensiones",
+          "bloques": [
+            {
+              "tipo": "definicion",
+              "titulo": "Bidimensional",
+              "texto": "Obra o figura que tiene alto y ancho, como un dibujo sobre una hoja."
+            },
+            {
+              "tipo": "definicion",
+              "titulo": "Tridimensional",
+              "texto": "Obra o figura que tiene alto, ancho y profundidad, como una escultura."
+            }
+          ]
+        },
+        {
+          "etapa": 1,
+          "titulo": "Planta y vista",
+          "bloques": [
+            {
+              "tipo": "tabla",
+              "titulo": "Representar un espacio",
+              "columnas": [
+                "Representación",
+                "Qué muestra"
+              ],
+              "filas": [
+                [
+                  "Planta",
+                  "El espacio visto desde arriba"
+                ],
+                [
+                  "Vista frontal",
+                  "El espacio visto de frente"
+                ],
+                [
+                  "Maqueta",
+                  "El espacio en volumen y a escala"
+                ]
+              ],
+              "iguales": true
+            }
+          ]
+        },
+        {
+          "etapa": 2,
+          "titulo": "Maqueta",
+          "bloques": [
+            {
+              "tipo": "parrafo",
+              "texto": "Una maqueta es un modelo en tres dimensiones de un espacio. Se arma con cartón, papel, plastilina u objetos pequeños, manteniendo las proporciones."
+            },
+            {
+              "tipo": "importante",
+              "titulo": "Escala",
+              "texto": "Todas las partes deben usar la misma escala para que la maqueta se vea creíble."
+            }
+          ]
+        },
+        {
+          "etapa": 2,
+          "titulo": "Probar y ajustar",
+          "bloques": [
+            {
+              "tipo": "parrafo",
+              "texto": "Al pasar del plano a la maqueta se descubren problemas que en el dibujo no se veían. Conviene probar, mirar desde varios lados y ajustar."
+            }
+          ]
+        }
+      ],
+      "ejemplo_completo": {
+        "titulo": "maqueta",
+        "planteo": "Vas a hacer la maqueta de tu aula. ¿Cómo lo hacés?",
+        "pasos": [
+          "Dibujar la planta del aula.",
+          "Cortar cartones con la medida de cada pared.",
+          "Armar los muebles con cajitas pequeñas.",
+          "Mirar desde varios lados y ajustar."
+        ]
+      },
+      "ejemplo_incompleto": {
+        "titulo": "completar",
+        "planteo": "Completá.",
+        "pasos": [
+          "Una obra con alto y ancho es ___ .",
+          "Un modelo en tres dimensiones de un espacio es una ___ ."
+        ]
+      },
+      "ejemplo_solo": {
+        "titulo": "tu turno",
+        "planteo": "Dibujá la planta de un cuarto y armá una maqueta sencilla con cartón. Anotá qué ajustes tuviste que hacer."
+      },
+      "tip": {
+        "titulo": "Misma escala",
+        "texto": "Medí todo con la misma regla: así las partes de la maqueta se ven proporcionadas."
+      },
+      "ojo": [
+        "Armar la maqueta sin hacer antes la planta.",
+        "Usar escalas distintas para cada parte."
+      ],
+      "resumen": [
+        {
+          "titulo": "2D",
+          "texto": "Alto y ancho."
+        },
+        {
+          "titulo": "3D",
+          "texto": "Alto, ancho y profundidad."
+        },
+        {
+          "titulo": "Planta",
+          "texto": "Vista desde arriba."
+        },
+        {
+          "titulo": "Maqueta",
+          "texto": "Modelo en volumen."
+        }
+      ],
+      "glosario": [
+        {
+          "palabra": "Bidimensional",
+          "significado": "Con alto y ancho."
+        },
+        {
+          "palabra": "Tridimensional",
+          "significado": "Con profundidad."
+        },
+        {
+          "palabra": "Planta",
+          "significado": "Vista desde arriba."
+        },
+        {
+          "palabra": "Maqueta",
+          "significado": "Modelo en volumen."
+        }
+      ],
+      "carpeta": [
+        "Al armar su maqueta, Sol descubre que un ropero de cartón tapa la puerta. Todavía no lo pegó. ¿Le conviene moverlo o pegarlo así?",
+        "Pipo hizo las sillas de su maqueta enormes y las mesas diminutas, cada una con medidas al azar. ¿Qué le faltó respetar?",
+        {
+          "tipo": "produccion",
+          "titulo": "Maqueta de un espacio",
+          "que_vas_a_crear": "Planificá y construí una maqueta pequeña con planta, paredes y objetos. Mantené una escala coherente.",
+          "consigna": "Planificá y construí una maqueta pequeña con planta, paredes y objetos. Mantené una escala coherente.",
+          "ejemplo_data_uri": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22400%22%20height%3D%22230%22%20viewBox%3D%220%200%20400%20230%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%3E%3Cstop%20stop-color%3D%22%23fff3cf%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%2330283b%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22230%22%20rx%3D%2212%22%20fill%3D%22%23fbf9fd%22%2F%3E%3Cline%20x1%3D%2225%22%20y1%3D%2290%22%20x2%3D%22375%22%20y2%3D%2290%22%20stroke%3D%22%236a3fa0%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%2290%22%20r%3D%226%22%20fill%3D%22%23e8913a%22%2F%3E%3Cline%20x1%3D%2245%22%20y1%3D%22180%22%20x2%3D%22200%22%20y2%3D%2290%22%20stroke%3D%22%233aa6a0%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Cline%20x1%3D%22355%22%20y1%3D%22180%22%20x2%3D%22200%22%20y2%3D%2290%22%20stroke%3D%22%233aa6a0%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Crect%20x%3D%2255%22%20y%3D%22115%22%20width%3D%2265%22%20height%3D%2260%22%20rx%3D%228%22%20fill%3D%22%23e7dff2%22%2F%3E%3Crect%20x%3D%22280%22%20y%3D%22135%22%20width%3D%2245%22%20height%3D%2240%22%20rx%3D%228%22%20fill%3D%22%23dcefeb%22%2F%3E%3Ctext%20x%3D%22200%22%20y%3D%2228%22%20font-family%3D%22Arial%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%232b2340%22%20text-anchor%3D%22middle%22%3EPlanta%3C%2Ftext%3E%3Ctext%20x%3D%22200%22%20y%3D%22215%22%20font-family%3D%22Arial%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%232b2340%22%20text-anchor%3D%22middle%22%3EEscala%3C%2Ftext%3E%3Ctext%20x%3D%22200%22%20y%3D%22218%22%20font-family%3D%22Arial%22%20font-size%3D%2210%22%20text-anchor%3D%22middle%22%20fill%3D%22%23786b87%22%3EEJEMPLO%20ORIENTATIVO%20%C2%B7%20NO%20COPIAR%20LITERALMENTE%3C%2Ftext%3E%3C%2Fsvg%3E",
+          "ejemplo_alt": "Guía visual: Planta, Escala, Vista frontal",
+          "ejemplo_pie": "Ejemplo orientativo. Observá la técnica y la organización; tu producción debe tener decisiones propias.",
+          "pasos": [
+            "Dibujá la planta",
+            "elegí una escala",
+            "construí paredes y muebles",
+            "probá posiciones sin pegar",
+            "fijá las piezas y dibujá una vista frontal."
+          ],
+          "materiales": [
+            "Cartón fino",
+            "papel",
+            "regla",
+            "tijera y pegamento"
+          ],
+          "detalle": "¿Qué problema descubriste al probar antes de pegar?"
+        }
+      ],
+      "respuestas_carpeta": [
+        [
+          "moverlo",
+          "mover",
+          "moverlo antes de pegar"
+        ],
+        [
+          "la escala",
+          "escala",
+          "la misma escala",
+          "una sola escala"
+        ],
+        [
+          "producción personal",
+          "produccion personal",
+          "trabajo propio"
+        ]
+      ],
+      "soluciones": {
+        "incompleto": "Tridimensional. Maqueta.",
+        "solo": "Dibujé la planta de mi cuarto y armé una maqueta con cartón. Me di cuenta de que la cama tapaba la puerta y la moví.",
+        "carpeta": [
+          "Moverlo.",
+          "La escala.",
+          "No hay una única solución. Revisá que tu producción aplique la técnica, tenga decisiones visuales intencionales y esté terminada y segura."
+        ]
+      },
+      "leccion": {
+        "temas": [
+          {
+            "titulo": "De lo plano al volumen",
+            "ejemplo": {
+              "motor": "dos_tres_d",
+              "p": {}
+            },
+            "ejercicio": {
+              "motor": "clasificar_x",
+              "p": {
+                "consigna": "¿Cada cosa es bidimensional o tridimensional?",
+                "items": [
+                  [
+                    "Un dibujo en una hoja",
+                    0
+                  ],
+                  [
+                    "Una foto impresa",
+                    0
+                  ],
+                  [
+                    "Un afiche pegado",
+                    0
+                  ],
+                  [
+                    "Una maceta",
+                    1
+                  ],
+                  [
+                    "Una figura de plastilina",
+                    1
+                  ],
+                  [
+                    "Una silla",
+                    1
+                  ]
+                ],
+                "cajas": [
+                  "Bidimensional",
+                  "Tridimensional"
+                ],
+                "cuantos": 6
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Tridimensional",
+                "texto": "Es aquello que tiene alto, ancho y profundidad reales, por lo que ocupa un volumen en el espacio."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "Una pintura o un dibujo son bidimensionales porque su superficie tiene alto y ancho. Pueden dar una gran sensación de profundidad usando líneas, sombras y tamaños, pero siguen siendo planos. En cambio, a una escultura o a una caja la podés rodear y descubrir partes que desde adelante no veías."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Plano: alto y ancho.",
+                  "Volumen: suma profundidad."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "Planta y vista",
+            "ejemplo": {
+              "motor": "planta_vista",
+              "p": {}
+            },
+            "ejercicio": {
+              "motor": "unir_x",
+              "p": {
+                "consigna": "Uní cada pregunta sobre un aula con el dibujo o modelo que mejor la responde.",
+                "items": [
+                  {
+                    "pares": [
+                      [
+                        "¿Cómo están distribuidos los bancos?",
+                        "la planta"
+                      ],
+                      [
+                        "¿A qué altura está el pizarrón?",
+                        "la vista frontal"
+                      ],
+                      [
+                        "¿Cómo se ve al rodearla en pequeño?",
+                        "la maqueta"
+                      ]
+                    ]
+                  }
+                ]
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Planta",
+                "texto": "Es la representación de un espacio mirado desde arriba, que muestra cómo se distribuye todo sobre el piso."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "La vista frontal muestra lo que se ve al mirar de frente y deja claras las alturas y las aberturas de una pared. Ninguna de las dos cuenta todo por sí sola, así que suelen usarse juntas. Con ellas podés planear dónde va cada mueble antes de construir algo en volumen."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Planta: distribución.",
+                  "Vista frontal: alturas."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "Construir y ajustar",
+            "ejemplo": {
+              "motor": "recorrido",
+              "p": {
+                "items": [
+                  {
+                    "nombre": "La maqueta de un rincón de lectura",
+                    "ficha": "📦",
+                    "est": [
+                      [
+                        "Planear",
+                        "📝",
+                        "dibujar la planta y anotar las medidas",
+                        "un plan"
+                      ],
+                      [
+                        "Elegir escala",
+                        "📏",
+                        "decidir que cada paso real será un centímetro",
+                        "tamaños coherentes"
+                      ],
+                      [
+                        "Armar",
+                        "✂️",
+                        "levantar paredes y muebles con cartón sin fijarlos",
+                        "un primer modelo"
+                      ],
+                      [
+                        "Probar",
+                        "👀",
+                        "mirar desde varios lados y mover lo que estorba",
+                        "una maqueta ajustada"
+                      ]
+                    ]
+                  }
+                ]
+              }
+            },
+            "ejercicio": {
+              "motor": "ordenar_x",
+              "p": {
+                "consigna": "Vas a hacer la maqueta de una plaza. Ordená el trabajo.",
+                "items": [
+                  {
+                    "lista": [
+                      "Dibujar la planta con medidas",
+                      "Decidir la escala",
+                      "Armar las piezas sin pegarlas del todo",
+                      "Probar la distribución y recién después fijar"
+                    ]
+                  }
+                ]
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Maqueta",
+                "texto": "Es un modelo en volumen, casi siempre más chico, que permite ver y probar cómo será un espacio u objeto."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "Para que se entienda, todas sus partes tienen que respetar la misma escala: si achicás las paredes, también hay que achicar los muebles en la misma proporción. Armarla antes de fijar todo permite descubrir problemas, como una puerta tapada, y corregirlos cuando todavía es fácil hacerlo."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Una sola escala.",
+                  "Probar antes de fijar."
+                ]
+              }
+            ]
+          }
+        ],
+        "recuerda": [
+          {
+            "concepto": "Profundidad",
+            "definicion": "Es la medida que va de adelante hacia atrás y que distingue a un cuerpo de una figura plana.",
+            "ejemplo": "el fondo de un cajón"
+          },
+          {
+            "concepto": "Vista frontal",
+            "definicion": "Es el dibujo que muestra algo mirado de frente, con sus anchos y sus alturas.",
+            "ejemplo": "una pared con su puerta"
+          },
+          {
+            "concepto": "Proporción",
+            "definicion": "Es la relación de tamaño que guardan entre sí las partes de una representación.",
+            "ejemplo": "una puerta más alta que la mesa"
+          },
+          {
+            "concepto": "Prueba",
+            "definicion": "Es un ensayo que se hace antes de terminar para ver si algo funciona.",
+            "ejemplo": "mover un mueble de cartón"
+          }
+        ]
+      },
+      "carpeta_nivel": [
+        "analizar",
+        "error",
+        "aplicar"
+      ]
+    }
+  },
+  "act": {
+    "1": [
       {
-       "tipo": "definicion",
-       "titulo": "Espacio público",
-       "texto": "Lugar abierto a todas las personas, como una plaza o una biblioteca."
+        "t": "multiple_choice",
+        "p": "[[tercios]] Vas a dibujar un faro y querés ubicarlo en un punto fuerte de los tercios. ¿Cuál elegís?",
+        "o": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "r": {
+          "correcta": "B"
+        },
+        "e": "Los puntos fuertes son los cruces de las líneas.",
+        "n": "aplicar"
       },
       {
-       "tipo": "definicion",
-       "titulo": "Espacio privado",
-       "texto": "Lugar de uso reservado, como una casa o un jardín propio."
-      }
-     ]
-    },
-    {
-     "etapa": 2,
-     "titulo": "Representar el lugar",
-     "bloques": [
-      {
-       "tipo": "parrafo",
-       "texto": "Para representar un espacio se eligen sus elementos más importantes y su escala: un interior suele mostrar paredes y muebles, y un exterior, cielo, suelo y construcciones."
+        "t": "classify",
+        "p": "[[balanza]] ¿Conviene poner la figura principal justo en el centro? Pesá cada argumento.",
+        "o": {
+          "elementos": [
+            "Se ve enseguida",
+            "Puede partir el cuadro en dos mitades iguales",
+            "Puede transmitir orden y calma",
+            "La imagen puede sentirse muy quieta"
+          ],
+          "categorias": [
+            "A favor",
+            "En contra"
+          ]
+        },
+        "r": {
+          "categorias": {
+            "Se ve enseguida": "A favor",
+            "Puede transmitir orden y calma": "A favor",
+            "La imagen puede sentirse muy quieta": "En contra",
+            "Puede partir el cuadro en dos mitades iguales": "En contra"
+          }
+        },
+        "e": "Depende de lo que quieras lograr.",
+        "n": "analizar"
       },
       {
-       "tipo": "importante",
-       "titulo": "Mirar el espacio",
-       "texto": "Observar un lugar real antes de dibujarlo ayuda a captar su carácter."
-      }
-     ]
-    },
-    {
-     "etapa": 2,
-     "titulo": "Atmósfera",
-     "bloques": [
+        "t": "tap_text",
+        "p": "[[error]] Tiziano describió su collage. Tocá la frase equivocada.",
+        "o": {
+          "segmentos": [
+            "Puse una figura grande a la izquierda.",
+            "A la derecha sumé tres chicas para compensar.",
+            "Como los lados no son iguales, es una composición simétrica.",
+            "Dejé aire alrededor de las figuras."
+          ],
+          "modo": "lineas"
+        },
+        "r": {
+          "tocar": [
+            2
+          ]
+        },
+        "e": "Si los lados son distintos, es asimétrica.",
+        "n": "error"
+      },
       {
-       "tipo": "parrafo",
-       "texto": "Los colores, la luz y los objetos crean la atmósfera de un espacio. Una luz cálida y pocos objetos pueden dar sensación de calma, mientras que muchos objetos y colores fuertes dan sensación de movimiento."
+        "t": "matching",
+        "p": "[[memorama]] Uní cada imagen con lo que se destaca en ella.",
+        "o": {
+          "izquierda": [
+            "Un pez rojo entre peces grises",
+            "Un globo enorme entre globos chicos",
+            "Una estrella entre muchos círculos",
+            "Faroles iguales en fila"
+          ],
+          "derecha": [
+            "contraste de color",
+            "contraste de tamaño",
+            "contraste de forma",
+            "ritmo regular"
+          ]
+        },
+        "r": {
+          "pares": {
+            "Un pez rojo entre peces grises": "contraste de color",
+            "Un globo enorme entre globos chicos": "contraste de tamaño",
+            "Una estrella entre muchos círculos": "contraste de forma",
+            "Faroles iguales en fila": "ritmo regular"
+          }
+        },
+        "e": "Mirá qué cambia o qué se repite.",
+        "n": "aplicar"
       }
-     ]
-    }
-   ],
-   "ejemplo_completo": {
-    "titulo": "espacio",
-    "planteo": "Querés dibujar tu cuarto como un espacio íntimo. ¿Qué decidís?",
-    "pasos": [
-     "Es un espacio interior y privado.",
-     "Mostrar los muebles más importantes.",
-     "Usar luz cálida y colores suaves.",
-     "Agregar objetos personales que cuenten quién lo usa."
-    ]
-   },
-   "ejemplo_incompleto": {
-    "titulo": "completar",
-    "planteo": "Completá.",
-    "pasos": [
-     "Un lugar abierto a todas las personas es un espacio ___ .",
-     "Los colores y la luz crean la ___ de un espacio."
-    ]
-   },
-   "ejemplo_solo": {
-    "titulo": "tu turno",
-    "planteo": "Dibujá dos espacios de tu barrio, uno interior y uno exterior, y escribí si son públicos o privados."
-   },
-   "tip": {
-    "titulo": "Un espacio con carácter",
-    "texto": "Pensá qué sensación querés que tenga el espacio antes de elegir los colores."
-   },
-   "ojo": [
-    "Creer que un espacio exterior siempre es público.",
-    "Dibujar todos los objetos sin elegir los importantes."
-   ],
-   "resumen": [
-    {
-     "titulo": "Interior",
-     "texto": "Dentro de un lugar cubierto."
-    },
-    {
-     "titulo": "Exterior",
-     "texto": "Al aire libre."
-    },
-    {
-     "titulo": "Público",
-     "texto": "Abierto a todos."
-    },
-    {
-     "titulo": "Privado",
-     "texto": "De uso reservado."
-    }
-   ],
-   "glosario": [
-    {
-     "palabra": "Interior",
-     "significado": "Espacio cubierto."
-    },
-    {
-     "palabra": "Exterior",
-     "significado": "Espacio al aire libre."
-    },
-    {
-     "palabra": "Público",
-     "significado": "De todas las personas."
-    },
-    {
-     "palabra": "Atmósfera",
-     "significado": "Sensación de un lugar."
-    }
-   ],
-   "carpeta": [
-    "El balcón de un departamento está al aire libre. ¿Es un espacio interior o exterior?",
-    "En la plaza de un pueblo pueden estar vecinos y visitantes. ¿Es un espacio público o privado?",
-    "Para que su dibujo de un hospital se sienta calmo, Noa duda entre luz suave y luces que encandilan. ¿Cuál conviene probar?",
-    "Iara afirma que el jardín de su abuela es público porque no tiene techo. ¿Cómo es en realidad: público o privado?"
-   ],
-   "respuestas_carpeta": [
-    [
-     "exterior",
-     "es exterior"
     ],
-    [
-     "publico",
-     "público",
-     "es publico",
-     "es público"
+    "2": [
+      {
+        "t": "multiple_choice",
+        "p": "[[plano:medio]] ¿Qué plano muestra el recuadro?",
+        "o": [
+          "Plano medio",
+          "Plano general",
+          "Primer plano"
+        ],
+        "r": {
+          "correcta": "Plano medio"
+        },
+        "e": "Corta a la persona cerca de la cintura.",
+        "n": "aplicar"
+      },
+      {
+        "t": "multiple_choice",
+        "p": "[[angulo:contrapicado]] ¿Desde qué ángulo mira la cámara?",
+        "o": [
+          "Contrapicado",
+          "Picado",
+          "Ángulo normal"
+        ],
+        "r": {
+          "correcta": "Contrapicado"
+        },
+        "e": "La cámara está abajo y apunta hacia arriba.",
+        "n": "aplicar"
+      },
+      {
+        "t": "matching",
+        "p": "[[causas]] Uní cada decisión con lo que suele permitir.",
+        "o": {
+          "izquierda": [
+            "Abrir el encuadre",
+            "Acercarse a la cara",
+            "Dejar algo afuera",
+            "Mostrar solo una mano"
+          ],
+          "derecha": [
+            "dar importancia a un gesto",
+            "guardar información",
+            "notar la emoción",
+            "ubicar el lugar"
+          ]
+        },
+        "r": {
+          "pares": {
+            "Abrir el encuadre": "ubicar el lugar",
+            "Acercarse a la cara": "notar la emoción",
+            "Dejar algo afuera": "guardar información",
+            "Mostrar solo una mano": "dar importancia a un gesto"
+          }
+        },
+        "e": "Cada recorte cambia lo que se entiende.",
+        "n": "aplicar"
+      },
+      {
+        "t": "classify",
+        "p": "[[balanza]] Para presentar un lugar nuevo en una historieta, ¿conviene empezar con un primerísimo detalle? Pesá cada argumento.",
+        "o": {
+          "elementos": [
+            "No se sabe dónde pasa",
+            "Genera intriga",
+            "Despierta curiosidad por ver más",
+            "Puede confundir lo que se ve"
+          ],
+          "categorias": [
+            "A favor",
+            "En contra"
+          ]
+        },
+        "r": {
+          "categorias": {
+            "Genera intriga": "A favor",
+            "Despierta curiosidad por ver más": "A favor",
+            "No se sabe dónde pasa": "En contra",
+            "Puede confundir lo que se ve": "En contra"
+          }
+        },
+        "e": "La intención decide qué conviene.",
+        "n": "analizar"
+      }
     ],
-    [
-     "luz suave",
-     "la luz suave",
-     "suave"
+    "3": [
+      {
+        "t": "classify",
+        "p": "[[esquema]] Completá el esquema: ¿público o privado?",
+        "o": {
+          "elementos": [
+            "El patio de una casa",
+            "La vereda",
+            "Tu dormitorio",
+            "La plaza del barrio"
+          ],
+          "categorias": [
+            "Público",
+            "Privado"
+          ]
+        },
+        "r": {
+          "categorias": {
+            "La plaza del barrio": "Público",
+            "La vereda": "Público",
+            "Tu dormitorio": "Privado",
+            "El patio de una casa": "Privado"
+          }
+        },
+        "e": "Pensá quiénes pueden usarlo.",
+        "n": "aplicar"
+      },
+      {
+        "t": "multi_select",
+        "p": "[[chequeo]] «Todo lugar al aire libre es público, así que puedo entrar a cualquier jardín».",
+        "o": [
+          "Confunde exterior con público",
+          "Habla de un jardín",
+          "Usa la palabra «puedo»",
+          "No tiene en cuenta que hay exteriores privados"
+        ],
+        "r": {
+          "correctas": [
+            "Confunde exterior con público",
+            "No tiene en cuenta que hay exteriores privados"
+          ]
+        },
+        "e": "Un jardín puede ser exterior y privado.",
+        "n": "analizar"
+      },
+      {
+        "t": "ordering",
+        "p": "[[etapas]] Ordená cómo dibujar tu aula.",
+        "o": [
+          "Agregar los detalles",
+          "Ubicar los muebles grandes",
+          "Observar y elegir desde dónde mirar",
+          "Marcar paredes y piso"
+        ],
+        "r": {
+          "orden": [
+            "Observar y elegir desde dónde mirar",
+            "Marcar paredes y piso",
+            "Ubicar los muebles grandes",
+            "Agregar los detalles"
+          ]
+        },
+        "e": "De lo general a lo particular.",
+        "n": "aplicar"
+      },
+      {
+        "t": "multiple_choice",
+        "p": "Querés que el dibujo de una feria transmita movimiento. ¿Qué decisión acompaña mejor?",
+        "o": [
+          "Muchos puestos, gente y colores vivos",
+          "Una sola silla en un piso gris",
+          "Todo pintado de un celeste muy pálido"
+        ],
+        "r": {
+          "correcta": "Muchos puestos, gente y colores vivos"
+        },
+        "e": "La cantidad y el color suman actividad.",
+        "n": "analizar"
+      }
     ],
-    [
-     "privado",
-     "es privado"
-    ]
-   ],
-   "soluciones": {
-    "incompleto": "Público. Atmósfera.",
-    "solo": "Dibujé mi aula, un espacio interior y público, y la plaza, exterior y pública. En el aula puse pupitres y en la plaza, árboles y bancos.",
-    "carpeta": [
-     "Exterior.",
-     "Público.",
-     "La luz suave.",
-     "Privado."
-    ]
-   },
-   "leccion": {
-    "temas": [
-     {
-      "titulo": "Tipos de espacios",
-      "ejemplo": {
-       "motor": "esquema",
-       "p": {
-        "items": [
-         {
-          "nombre": "Lugares conocidos, dos preguntas",
-          "cols": [
-           "Lugar",
-           "¿Interior o exterior?",
-           "¿Público o privado?"
+    "4": [
+      {
+        "t": "multiple_choice",
+        "p": "[[vistas:31/11,superior,B]] Esta pieza está armada con cubos. ¿Qué dibujo muestra su vista superior, como en una planta?",
+        "o": [
+          "A",
+          "B",
+          "C"
+        ],
+        "r": {
+          "correcta": "B"
+        },
+        "e": "Desde arriba se ven los lugares ocupados del piso.",
+        "n": "aplicar"
+      },
+      {
+        "t": "numeric",
+        "p": "[[pieza_cubos:321/111]] ¿Cuántos cubos hacen falta para armar esta pieza?",
+        "o": {},
+        "r": {
+          "acepta": [
+            9
+          ]
+        },
+        "e": "3 + 2 + 1 + 1 + 1 + 1 = 9.",
+        "n": "aplicar"
+      },
+      {
+        "t": "tap_text",
+        "p": "[[error]] Zoe contó cómo hizo su maqueta. Tocá la frase equivocada.",
+        "o": {
+          "segmentos": [
+            "Primero dibujé la planta.",
+            "Usé una escala para las paredes y otra distinta para los muebles.",
+            "Probé las piezas antes de pegarlas.",
+            "La miré desde varios lados."
+          ],
+          "modo": "lineas"
+        },
+        "r": {
+          "tocar": [
+            1
+          ]
+        },
+        "e": "Todas las partes usan la misma escala.",
+        "n": "error"
+      },
+      {
+        "t": "matching",
+        "p": "[[causas]] Uní cada acción con lo que permite.",
+        "o": {
+          "izquierda": [
+            "Dibujar la planta",
+            "Usar una sola escala",
+            "No pegar enseguida",
+            "Rodear la maqueta"
+          ],
+          "derecha": [
+            "detectar problemas ocultos",
+            "poder cambiar de lugar",
+            "que los tamaños coincidan",
+            "planear la distribución"
+          ]
+        },
+        "r": {
+          "pares": {
+            "Dibujar la planta": "planear la distribución",
+            "Usar una sola escala": "que los tamaños coincidan",
+            "No pegar enseguida": "poder cambiar de lugar",
+            "Rodear la maqueta": "detectar problemas ocultos"
+          }
+        },
+        "e": "Cada paso tiene un para qué.",
+        "n": "aplicar"
+      }
+    ],
+    "5": [
+      {
+        "t": "ordering",
+        "p": "[[etapas]] Vas a ilustrar una escena de un cuento. Ordená las decisiones.",
+        "o": [
+          "Elegir el plano y el punto de vista",
+          "Bocetar la composición",
+          "Definir qué querés contar",
+          "Terminar el dibujo"
+        ],
+        "r": {
+          "orden": [
+            "Definir qué querés contar",
+            "Elegir el plano y el punto de vista",
+            "Bocetar la composición",
+            "Terminar el dibujo"
+          ]
+        },
+        "e": "De la idea al dibujo final.",
+        "n": "aplicar"
+      },
+      {
+        "t": "multiple_choice",
+        "p": "[[plano:general]] ¿Qué plano muestra el recuadro?",
+        "o": [
+          "Plano general",
+          "Plano medio",
+          "Plano detalle"
+        ],
+        "r": {
+          "correcta": "Plano general"
+        },
+        "e": "Se ve el lugar completo.",
+        "n": "aplicar"
+      },
+      {
+        "t": "table_fill",
+        "p": "[[comparativa]] Escribí INTERIOR o EXTERIOR.",
+        "o": {
+          "columnas": [
+            "Lugar",
+            "Tipo"
           ],
           "filas": [
-           [
-            "Una plaza",
-            "exterior",
-            "público"
-           ],
-           [
-            "Una biblioteca del barrio",
-            "interior",
-            "público"
-           ],
-           [
-            "El jardín de una casa",
-            "exterior",
-            "privado"
-           ],
-           [
-            "Un dormitorio",
-            "interior",
-            "privado"
-           ]
-          ],
-          "cierre": "Son dos preguntas distintas: una no responde la otra."
-         }
-        ]
-       }
-      },
-      "ejercicio": {
-       "motor": "clasificar_x",
-       "p": {
-        "consigna": "¿Cada lugar es interior o exterior?",
-        "items": [
-         [
-          "Una cocina",
-          0
-         ],
-         [
-          "La sala de un museo",
-          0
-         ],
-         [
-          "Un pasillo de escuela",
-          0
-         ],
-         [
-          "Una vereda",
-          1
-         ],
-         [
-          "Un patio sin techo",
-          1
-         ],
-         [
-          "Una playa",
-          1
-         ]
-        ],
-        "cajas": [
-         "Interior",
-         "Exterior"
-        ],
-        "cuantos": 6
-       }
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Espacio público",
-        "texto": "Es un lugar pensado para el uso de la comunidad, donde pueden estar distintas personas respetando sus reglas."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "Un espacio privado, en cambio, está reservado a quienes viven en él o tienen permiso para entrar. Por otro lado, decimos que un lugar es interior cuando está dentro de una construcción, y exterior cuando está al aire libre. Por eso un patio puede ser exterior y privado a la vez."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Interior o exterior: dónde está.",
-         "Público o privado: quién lo usa."
-        ]
-       }
-      ]
-     },
-     {
-      "titulo": "Dibujar un lugar",
-      "ejemplo": {
-       "motor": "lugar_representar",
-       "p": {}
-      },
-      "ejercicio": {
-       "motor": "ordenar_x",
-       "p": {
-        "consigna": "Vas a dibujar el patio de la escuela. Ordená cómo hacerlo.",
-        "items": [
-         {
-          "lista": [
-           "Observar el lugar y elegir desde dónde mirarlo",
-           "Marcar el piso y los límites del patio",
-           "Ubicar lo grande cuidando los tamaños",
-           "Sumar detalles que cuenten cómo se usa"
+            [
+              "Un comedor",
+              ""
+            ],
+            [
+              "Una calle",
+              ""
+            ]
           ]
-         }
-        ]
-       }
+        },
+        "r": {
+          "celdas": {
+            "1|Tipo": [
+              "interior"
+            ],
+            "2|Tipo": [
+              "exterior"
+            ]
+          }
+        },
+        "e": "Depende de si está dentro de una construcción.",
+        "n": "aplicar"
       },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Escala",
-        "texto": "Es la relación entre los tamaños de las cosas representadas, para que unas se vean coherentes con las otras."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "Para representar un lugar no hace falta copiar todo. Conviene elegir lo que lo identifica y cuidar los tamaños entre sí: una puerta tiene que verse más alta que una silla. Además, lo que está cerca suele dibujarse más grande que lo que está lejos, aunque en la realidad midan lo mismo."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Elegí lo que identifica.",
-         "Cerca se ve más grande."
-        ]
-       }
-      ]
-     },
-     {
-      "titulo": "La atmósfera",
-      "ejemplo": {
-       "motor": "atmosfera",
-       "p": {}
-      },
-      "ejercicio": {
-       "motor": "elegir_x",
-       "p": {
-        "consigna": "Elegí la respuesta correcta.",
-        "items": [
-         {
-          "cons": "Querés que un dormitorio se sienta tranquilo. ¿Qué probás?",
-          "ops": [
-           "Luz suave y pocos objetos",
-           "Muchos colores que compiten",
-           "Luces que parpadean"
-          ],
-          "ayuda": "Pensá qué ayuda a descansar."
-         },
-         {
-          "cons": "Dos dibujos muestran la misma calle y se sienten distintos. ¿Qué pudo cambiar?",
-          "ops": [
-           "La luz, los colores y lo que pasa",
-           "El nombre de la calle",
-           "El tamaño de la hoja nada más"
-          ],
-          "ayuda": "Mirá qué crea el clima."
-         },
-         {
-          "cons": "Alguien siente miedo y otra persona calma ante tu paisaje nocturno. ¿Qué es cierto?",
-          "ops": [
-           "Cada una puede explicar qué vio",
-           "Una de las dos miró mal",
-           "El dibujo no transmite nada"
-          ],
-          "ayuda": "Las sensaciones pueden variar."
-         }
-        ]
-       }
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Atmósfera",
-        "texto": "Es la sensación general que produce un lugar representado a partir de su luz, sus colores y lo que contiene."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "Un mismo sitio puede parecer tranquilo, alegre o misterioso. Cambian la cantidad de luz, de dónde viene, los colores que dominan, cuántas personas u objetos hay y cuánto espacio queda libre. Estas decisiones orientan lo que se siente, aunque cada persona puede vivirlo de una manera algo diferente."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Luz y color crean clima.",
-         "Vacío y lleno también cuentan."
-        ]
-       }
-      ]
-     }
-    ],
-    "recuerda": [
-     {
-      "concepto": "Interior",
-      "definicion": "Es el espacio que está dentro de una construcción, rodeado por paredes y casi siempre techado.",
-      "ejemplo": "un aula"
-     },
-     {
-      "concepto": "Exterior",
-      "definicion": "Es el espacio que está al aire libre, fuera de las paredes de una construcción.",
-      "ejemplo": "una cancha descubierta"
-     },
-     {
-      "concepto": "Privado",
-      "definicion": "Es el lugar que usan solo ciertas personas o aquellas a quienes se les permite entrar.",
-      "ejemplo": "el living de una familia"
-     },
-     {
-      "concepto": "Detalle",
-      "definicion": "Es una parte pequeña que suma información sobre un lugar o sobre quienes lo usan.",
-      "ejemplo": "una mochila colgada"
-     }
+      {
+        "t": "multiple_choice",
+        "p": "En tu dibujo la puerta quedó más baja que una silla. ¿Qué conviene revisar?",
+        "o": [
+          "La escala entre los objetos",
+          "El título de la obra",
+          "El color del piso"
+        ],
+        "r": {
+          "correcta": "La escala entre los objetos"
+        },
+        "e": "Los tamaños tienen que ser coherentes.",
+        "n": "analizar"
+      }
     ]
-   },
-   "carpeta_nivel": [
-    "aplicar",
-    "aplicar",
-    "analizar",
-    "error"
-   ]
   },
-  "4": {
-   "objetivo": "Vas a pasar de la representación plana al volumen y a representar el espacio en tres dimensiones.",
-   "vas_a_ver": [
-    "Dos y tres dimensiones",
-    "Planta y vista",
-    "Maqueta",
-    "Probar y ajustar"
-   ],
-   "secciones": [
-    {
-     "etapa": 1,
-     "titulo": "Dos y tres dimensiones",
-     "bloques": [
-      {
-       "tipo": "definicion",
-       "titulo": "Bidimensional",
-       "texto": "Obra o figura que tiene alto y ancho, como un dibujo sobre una hoja."
-      },
-      {
-       "tipo": "definicion",
-       "titulo": "Tridimensional",
-       "texto": "Obra o figura que tiene alto, ancho y profundidad, como una escultura."
-      }
-     ]
-    },
-    {
-     "etapa": 1,
-     "titulo": "Planta y vista",
-     "bloques": [
-      {
-       "tipo": "tabla",
-       "titulo": "Representar un espacio",
-       "columnas": [
-        "Representación",
-        "Qué muestra"
-       ],
-       "filas": [
-        [
-         "Planta",
-         "El espacio visto desde arriba"
-        ],
-        [
-         "Vista frontal",
-         "El espacio visto de frente"
-        ],
-        [
-         "Maqueta",
-         "El espacio en volumen y a escala"
-        ]
-       ],
-       "iguales": true
-      }
-     ]
-    },
-    {
-     "etapa": 2,
-     "titulo": "Maqueta",
-     "bloques": [
-      {
-       "tipo": "parrafo",
-       "texto": "Una maqueta es un modelo en tres dimensiones de un espacio. Se arma con cartón, papel, plastilina u objetos pequeños, manteniendo las proporciones."
-      },
-      {
-       "tipo": "importante",
-       "titulo": "Escala",
-       "texto": "Todas las partes deben usar la misma escala para que la maqueta se vea creíble."
-      }
-     ]
-    },
-    {
-     "etapa": 2,
-     "titulo": "Probar y ajustar",
-     "bloques": [
-      {
-       "tipo": "parrafo",
-       "texto": "Al pasar del plano a la maqueta se descubren problemas que en el dibujo no se veían. Conviene probar, mirar desde varios lados y ajustar."
-      }
-     ]
-    }
-   ],
-   "ejemplo_completo": {
-    "titulo": "maqueta",
-    "planteo": "Vas a hacer la maqueta de tu aula. ¿Cómo lo hacés?",
-    "pasos": [
-     "Dibujar la planta del aula.",
-     "Cortar cartones con la medida de cada pared.",
-     "Armar los muebles con cajitas pequeñas.",
-     "Mirar desde varios lados y ajustar."
-    ]
-   },
-   "ejemplo_incompleto": {
-    "titulo": "completar",
-    "planteo": "Completá.",
-    "pasos": [
-     "Una obra con alto y ancho es ___ .",
-     "Un modelo en tres dimensiones de un espacio es una ___ ."
-    ]
-   },
-   "ejemplo_solo": {
-    "titulo": "tu turno",
-    "planteo": "Dibujá la planta de un cuarto y armá una maqueta sencilla con cartón. Anotá qué ajustes tuviste que hacer."
-   },
-   "tip": {
-    "titulo": "Misma escala",
-    "texto": "Medí todo con la misma regla: así las partes de la maqueta se ven proporcionadas."
-   },
-   "ojo": [
-    "Armar la maqueta sin hacer antes la planta.",
-    "Usar escalas distintas para cada parte."
-   ],
-   "resumen": [
-    {
-     "titulo": "2D",
-     "texto": "Alto y ancho."
-    },
-    {
-     "titulo": "3D",
-     "texto": "Alto, ancho y profundidad."
-    },
-    {
-     "titulo": "Planta",
-     "texto": "Vista desde arriba."
-    },
-    {
-     "titulo": "Maqueta",
-     "texto": "Modelo en volumen."
-    }
-   ],
-   "glosario": [
-    {
-     "palabra": "Bidimensional",
-     "significado": "Con alto y ancho."
-    },
-    {
-     "palabra": "Tridimensional",
-     "significado": "Con profundidad."
-    },
-    {
-     "palabra": "Planta",
-     "significado": "Vista desde arriba."
-    },
-    {
-     "palabra": "Maqueta",
-     "significado": "Modelo en volumen."
-    }
-   ],
-   "carpeta": [
-    "Una escultura de un pájaro se puede rodear. ¿Es bidimensional o tridimensional?",
-    "Ulises quiere mostrar la altura de las ventanas de una pared. ¿Dibuja la planta o la vista frontal?",
-    "Al armar su maqueta, Sol descubre que un ropero de cartón tapa la puerta. Todavía no lo pegó. ¿Le conviene moverlo o pegarlo así?",
-    "Pipo hizo las sillas de su maqueta enormes y las mesas diminutas, cada una con medidas al azar. ¿Qué le faltó respetar?"
-   ],
-   "respuestas_carpeta": [
+  "examen": [
     [
-     "tridimensional",
-     "es tridimensional"
+      1,
+      {
+        "t": "multiple_choice",
+        "p": "Un dibujo tiene un árbol grande a un lado y tres arbustos al otro, y no parece caerse. ¿Qué equilibrio tiene?",
+        "o": [
+          "Asimétrico",
+          "Simétrico",
+          "Ninguno"
+        ],
+        "r": {
+          "correcta": "Asimétrico"
+        },
+        "e": "Cosas distintas que se compensan.",
+        "n": "aplicar"
+      }
     ],
     [
-     "vista frontal",
-     "la vista frontal",
-     "frontal"
-    ],
-    [
-     "moverlo",
-     "mover",
-     "moverlo antes de pegar"
-    ],
-    [
-     "la escala",
-     "escala",
-     "la misma escala",
-     "una sola escala"
-    ]
-   ],
-   "soluciones": {
-    "incompleto": "Tridimensional. Maqueta.",
-    "solo": "Dibujé la planta de mi cuarto y armé una maqueta con cartón. Me di cuenta de que la cama tapaba la puerta y la moví.",
-    "carpeta": [
-     "Tridimensional.",
-     "La vista frontal.",
-     "Moverlo.",
-     "La escala."
-    ]
-   },
-   "leccion": {
-    "temas": [
-     {
-      "titulo": "De lo plano al volumen",
-      "ejemplo": {
-       "motor": "dos_tres_d",
-       "p": {}
-      },
-      "ejercicio": {
-       "motor": "clasificar_x",
-       "p": {
-        "consigna": "¿Cada cosa es bidimensional o tridimensional?",
-        "items": [
-         [
-          "Un dibujo en una hoja",
-          0
-         ],
-         [
-          "Una foto impresa",
-          0
-         ],
-         [
-          "Un afiche pegado",
-          0
-         ],
-         [
-          "Una maceta",
-          1
-         ],
-         [
-          "Una figura de plastilina",
-          1
-         ],
-         [
-          "Una silla",
-          1
-         ]
-        ],
-        "cajas": [
-         "Bidimensional",
-         "Tridimensional"
-        ],
-        "cuantos": 6
-       }
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Tridimensional",
-        "texto": "Es aquello que tiene alto, ancho y profundidad reales, por lo que ocupa un volumen en el espacio."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "Una pintura o un dibujo son bidimensionales porque su superficie tiene alto y ancho. Pueden dar una gran sensación de profundidad usando líneas, sombras y tamaños, pero siguen siendo planos. En cambio, a una escultura o a una caja la podés rodear y descubrir partes que desde adelante no veías."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Plano: alto y ancho.",
-         "Volumen: suma profundidad."
-        ]
-       }
-      ]
-     },
-     {
-      "titulo": "Planta y vista",
-      "ejemplo": {
-       "motor": "planta_vista",
-       "p": {}
-      },
-      "ejercicio": {
-       "motor": "unir_x",
-       "p": {
-        "consigna": "Uní cada pregunta sobre un aula con el dibujo o modelo que mejor la responde.",
-        "items": [
-         {
-          "pares": [
-           [
-            "¿Cómo están distribuidos los bancos?",
-            "la planta"
-           ],
-           [
-            "¿A qué altura está el pizarrón?",
-            "la vista frontal"
-           ],
-           [
-            "¿Cómo se ve al rodearla en pequeño?",
-            "la maqueta"
-           ]
+      1,
+      {
+        "t": "classify",
+        "p": "Clasificá cada guarda según su ritmo.",
+        "o": {
+          "elementos": [
+            "Rayas de anchos distintos",
+            "Triángulos idénticos",
+            "Puntos a igual distancia",
+            "Rombos que crecen"
+          ],
+          "categorias": [
+            "Regular",
+            "Variado"
           ]
-         }
-        ]
-       }
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Planta",
-        "texto": "Es la representación de un espacio mirado desde arriba, que muestra cómo se distribuye todo sobre el piso."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "La vista frontal muestra lo que se ve al mirar de frente y deja claras las alturas y las aberturas de una pared. Ninguna de las dos cuenta todo por sí sola, así que suelen usarse juntas. Con ellas podés planear dónde va cada mueble antes de construir algo en volumen."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Planta: distribución.",
-         "Vista frontal: alturas."
-        ]
-       }
-      ]
-     },
-     {
-      "titulo": "Construir y ajustar",
-      "ejemplo": {
-       "motor": "recorrido",
-       "p": {
-        "items": [
-         {
-          "nombre": "La maqueta de un rincón de lectura",
-          "ficha": "📦",
-          "est": [
-           [
-            "Planear",
-            "📝",
-            "dibujar la planta y anotar las medidas",
-            "un plan"
-           ],
-           [
-            "Elegir escala",
-            "📏",
-            "decidir que cada paso real será un centímetro",
-            "tamaños coherentes"
-           ],
-           [
-            "Armar",
-            "✂️",
-            "levantar paredes y muebles con cartón sin fijarlos",
-            "un primer modelo"
-           ],
-           [
-            "Probar",
-            "👀",
-            "mirar desde varios lados y mover lo que estorba",
-            "una maqueta ajustada"
-           ]
-          ]
-         }
-        ]
-       }
-      },
-      "ejercicio": {
-       "motor": "ordenar_x",
-       "p": {
-        "consigna": "Vas a hacer la maqueta de una plaza. Ordená el trabajo.",
-        "items": [
-         {
-          "lista": [
-           "Dibujar la planta con medidas",
-           "Decidir la escala",
-           "Armar las piezas sin pegarlas del todo",
-           "Probar la distribución y recién después fijar"
-          ]
-         }
-        ]
-       }
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Maqueta",
-        "texto": "Es un modelo en volumen, casi siempre más chico, que permite ver y probar cómo será un espacio u objeto."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "Para que se entienda, todas sus partes tienen que respetar la misma escala: si achicás las paredes, también hay que achicar los muebles en la misma proporción. Armarla antes de fijar todo permite descubrir problemas, como una puerta tapada, y corregirlos cuando todavía es fácil hacerlo."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Una sola escala.",
-         "Probar antes de fijar."
-        ]
-       }
-      ]
-     }
+        },
+        "r": {
+          "categorias": {
+            "Triángulos idénticos": "Regular",
+            "Puntos a igual distancia": "Regular",
+            "Rombos que crecen": "Variado",
+            "Rayas de anchos distintos": "Variado"
+          }
+        },
+        "e": "Fijate si algo cambia.",
+        "n": "aplicar"
+      }
     ],
-    "recuerda": [
-     {
-      "concepto": "Profundidad",
-      "definicion": "Es la medida que va de adelante hacia atrás y que distingue a un cuerpo de una figura plana.",
-      "ejemplo": "el fondo de un cajón"
-     },
-     {
-      "concepto": "Vista frontal",
-      "definicion": "Es el dibujo que muestra algo mirado de frente, con sus anchos y sus alturas.",
-      "ejemplo": "una pared con su puerta"
-     },
-     {
-      "concepto": "Proporción",
-      "definicion": "Es la relación de tamaño que guardan entre sí las partes de una representación.",
-      "ejemplo": "una puerta más alta que la mesa"
-     },
-     {
-      "concepto": "Prueba",
-      "definicion": "Es un ensayo que se hace antes de terminar para ver si algo funciona.",
-      "ejemplo": "mover un mueble de cartón"
-     }
+    [
+      1,
+      {
+        "t": "true_false",
+        "p": "Para que haya un punto de interés, todos los elementos tienen que ser igual de llamativos.",
+        "o": [
+          "Verdadero",
+          "Falso"
+        ],
+        "r": {
+          "correcta": "Falso"
+        },
+        "e": "Alguno tiene que diferenciarse.",
+        "n": "error"
+      }
+    ],
+    [
+      2,
+      {
+        "t": "fill_blank",
+        "p": "El recorte que elegimos de una escena se llama ___.",
+        "r": {
+          "huecos": [
+            [
+              "encuadre",
+              "el encuadre"
+            ]
+          ]
+        },
+        "e": "Decide qué se ve.",
+        "n": "aplicar"
+      }
+    ],
+    [
+      2,
+      {
+        "t": "multiple_choice",
+        "p": "Una foto muestra solo los ojos llorosos de un personaje. ¿Qué logra ese acercamiento?",
+        "o": [
+          "Dar importancia a su emoción",
+          "Mostrar dónde está",
+          "Mostrar a todo el grupo"
+        ],
+        "r": {
+          "correcta": "Dar importancia a su emoción"
+        },
+        "e": "Lo cercano concentra la atención.",
+        "n": "aplicar"
+      }
+    ],
+    [
+      2,
+      {
+        "t": "ordering",
+        "p": "Ordená del más abierto al más cercano.",
+        "o": [
+          "Plano entero",
+          "Plano general",
+          "Plano medio",
+          "Primer plano"
+        ],
+        "r": {
+          "orden": [
+            "Plano general",
+            "Plano entero",
+            "Plano medio",
+            "Primer plano"
+          ]
+        },
+        "e": "Cada uno se acerca más.",
+        "n": "aplicar"
+      }
+    ],
+    [
+      3,
+      {
+        "t": "multiple_choice",
+        "p": "Una biblioteca barrial tiene techo y puede entrar la comunidad. ¿Cómo es ese espacio?",
+        "o": [
+          "Interior y público",
+          "Exterior y público",
+          "Interior y privado"
+        ],
+        "r": {
+          "correcta": "Interior y público"
+        },
+        "e": "Son dos preguntas distintas.",
+        "n": "aplicar"
+      }
+    ],
+    [
+      3,
+      {
+        "t": "multi_select",
+        "p": "Elegí las DOS decisiones que cambian la atmósfera de un lugar dibujado.",
+        "o": [
+          "El nombre de quien dibuja",
+          "Los colores",
+          "La marca del lápiz",
+          "La luz"
+        ],
+        "r": {
+          "correctas": [
+            "La luz",
+            "Los colores"
+          ]
+        },
+        "e": "El clima se arma con lo que se ve.",
+        "n": "analizar"
+      }
+    ],
+    [
+      3,
+      {
+        "t": "multiple_choice",
+        "p": "En un dibujo, un banco cercano se ve más chico que otro igual que está al fondo. ¿Qué conviene corregir?",
+        "o": [
+          "Agrandar el de adelante",
+          "Agrandar el del fondo",
+          "Borrar el piso"
+        ],
+        "r": {
+          "correcta": "Agrandar el de adelante"
+        },
+        "e": "Lo cercano suele verse más grande.",
+        "n": "analizar"
+      }
+    ],
+    [
+      4,
+      {
+        "t": "multiple_choice",
+        "p": "Tenés que mostrar cómo están ubicados los muebles de un salón. ¿Qué dibujo conviene?",
+        "o": [
+          "Una planta",
+          "Una vista frontal",
+          "Un primer plano"
+        ],
+        "r": {
+          "correcta": "Una planta"
+        },
+        "e": "Desde arriba se ve la distribución.",
+        "n": "aplicar"
+      }
+    ],
+    [
+      4,
+      {
+        "t": "true_false",
+        "p": "Un dibujo con mucha sensación de profundidad pasa a ser una obra tridimensional.",
+        "o": [
+          "Verdadero",
+          "Falso"
+        ],
+        "r": {
+          "correcta": "Falso"
+        },
+        "e": "La profundidad es aparente: la hoja sigue siendo plana.",
+        "n": "error"
+      }
+    ],
+    [
+      4,
+      {
+        "t": "ordering",
+        "p": "Ordená cómo hacer una maqueta.",
+        "o": [
+          "Elegir la escala",
+          "Probar, ajustar y pegar",
+          "Armar sin fijar",
+          "Dibujar la planta"
+        ],
+        "r": {
+          "orden": [
+            "Dibujar la planta",
+            "Elegir la escala",
+            "Armar sin fijar",
+            "Probar, ajustar y pegar"
+          ]
+        },
+        "e": "Primero se planea y al final se fija.",
+        "n": "aplicar"
+      }
+    ],
+    [
+      4,
+      {
+        "t": "multi_select",
+        "p": "Elegí las DOS cosas que ayudan a que una maqueta se vea coherente.",
+        "o": [
+          "Medir antes de cortar",
+          "Cambiar de escala en cada mueble",
+          "Usar una sola escala",
+          "Cortar a ojo todas las piezas"
+        ],
+        "r": {
+          "correctas": [
+            "Usar una sola escala",
+            "Medir antes de cortar"
+          ]
+        },
+        "e": "La proporción se cuida midiendo.",
+        "n": "analizar"
+      }
     ]
-   },
-   "carpeta_nivel": [
-    "aplicar",
-    "aplicar",
-    "analizar",
-    "error"
-   ]
-  }
- },
- "act": {
-  "1": [
-   {
-    "t": "multiple_choice",
-    "p": "[[tercios]] Vas a dibujar un faro y querés ubicarlo en un punto fuerte de los tercios. ¿Cuál elegís?",
-    "o": [
-     "A",
-     "B",
-     "C",
-     "D"
-    ],
-    "r": {
-     "correcta": "B"
-    },
-    "e": "Los puntos fuertes son los cruces de las líneas.",
-    "n": "aplicar"
-   },
-   {
-    "t": "classify",
-    "p": "[[balanza]] ¿Conviene poner la figura principal justo en el centro? Pesá cada argumento.",
-    "o": {
-     "elementos": [
-      "Se ve enseguida",
-      "Puede partir el cuadro en dos mitades iguales",
-      "Puede transmitir orden y calma",
-      "La imagen puede sentirse muy quieta"
-     ],
-     "categorias": [
-      "A favor",
-      "En contra"
-     ]
-    },
-    "r": {
-     "categorias": {
-      "Se ve enseguida": "A favor",
-      "Puede transmitir orden y calma": "A favor",
-      "La imagen puede sentirse muy quieta": "En contra",
-      "Puede partir el cuadro en dos mitades iguales": "En contra"
-     }
-    },
-    "e": "Depende de lo que quieras lograr.",
-    "n": "analizar"
-   },
-   {
-    "t": "tap_text",
-    "p": "[[error]] Tiziano describió su collage. Tocá la frase equivocada.",
-    "o": {
-     "segmentos": [
-      "Puse una figura grande a la izquierda.",
-      "A la derecha sumé tres chicas para compensar.",
-      "Como los lados no son iguales, es una composición simétrica.",
-      "Dejé aire alrededor de las figuras."
-     ],
-     "modo": "lineas"
-    },
-    "r": {
-     "tocar": [
-      2
-     ]
-    },
-    "e": "Si los lados son distintos, es asimétrica.",
-    "n": "error"
-   },
-   {
-    "t": "matching",
-    "p": "[[memorama]] Uní cada imagen con lo que se destaca en ella.",
-    "o": {
-     "izquierda": [
-      "Un pez rojo entre peces grises",
-      "Un globo enorme entre globos chicos",
-      "Una estrella entre muchos círculos",
-      "Faroles iguales en fila"
-     ],
-     "derecha": [
-      "contraste de color",
-      "contraste de tamaño",
-      "contraste de forma",
-      "ritmo regular"
-     ]
-    },
-    "r": {
-     "pares": {
-      "Un pez rojo entre peces grises": "contraste de color",
-      "Un globo enorme entre globos chicos": "contraste de tamaño",
-      "Una estrella entre muchos círculos": "contraste de forma",
-      "Faroles iguales en fila": "ritmo regular"
-     }
-    },
-    "e": "Mirá qué cambia o qué se repite.",
-    "n": "aplicar"
-   }
   ],
-  "2": [
-   {
-    "t": "multiple_choice",
-    "p": "[[plano:medio]] ¿Qué plano muestra el recuadro?",
-    "o": [
-     "Plano medio",
-     "Plano general",
-     "Primer plano"
-    ],
-    "r": {
-     "correcta": "Plano medio"
-    },
-    "e": "Corta a la persona cerca de la cintura.",
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "[[angulo:contrapicado]] ¿Desde qué ángulo mira la cámara?",
-    "o": [
-     "Contrapicado",
-     "Picado",
-     "Ángulo normal"
-    ],
-    "r": {
-     "correcta": "Contrapicado"
-    },
-    "e": "La cámara está abajo y apunta hacia arriba.",
-    "n": "aplicar"
-   },
-   {
-    "t": "matching",
-    "p": "[[causas]] Uní cada decisión con lo que suele permitir.",
-    "o": {
-     "izquierda": [
-      "Abrir el encuadre",
-      "Acercarse a la cara",
-      "Dejar algo afuera",
-      "Mostrar solo una mano"
-     ],
-     "derecha": [
-      "dar importancia a un gesto",
-      "guardar información",
-      "notar la emoción",
-      "ubicar el lugar"
-     ]
-    },
-    "r": {
-     "pares": {
-      "Abrir el encuadre": "ubicar el lugar",
-      "Acercarse a la cara": "notar la emoción",
-      "Dejar algo afuera": "guardar información",
-      "Mostrar solo una mano": "dar importancia a un gesto"
-     }
-    },
-    "e": "Cada recorte cambia lo que se entiende.",
-    "n": "aplicar"
-   },
-   {
-    "t": "classify",
-    "p": "[[balanza]] Para presentar un lugar nuevo en una historieta, ¿conviene empezar con un primerísimo detalle? Pesá cada argumento.",
-    "o": {
-     "elementos": [
-      "No se sabe dónde pasa",
-      "Genera intriga",
-      "Despierta curiosidad por ver más",
-      "Puede confundir lo que se ve"
-     ],
-     "categorias": [
-      "A favor",
-      "En contra"
-     ]
-    },
-    "r": {
-     "categorias": {
-      "Genera intriga": "A favor",
-      "Despierta curiosidad por ver más": "A favor",
-      "No se sabe dónde pasa": "En contra",
-      "Puede confundir lo que se ve": "En contra"
-     }
-    },
-    "e": "La intención decide qué conviene.",
-    "n": "analizar"
-   }
-  ],
-  "3": [
-   {
-    "t": "classify",
-    "p": "[[esquema]] Completá el esquema: ¿público o privado?",
-    "o": {
-     "elementos": [
-      "El patio de una casa",
-      "La vereda",
-      "Tu dormitorio",
-      "La plaza del barrio"
-     ],
-     "categorias": [
-      "Público",
-      "Privado"
-     ]
-    },
-    "r": {
-     "categorias": {
-      "La plaza del barrio": "Público",
-      "La vereda": "Público",
-      "Tu dormitorio": "Privado",
-      "El patio de una casa": "Privado"
-     }
-    },
-    "e": "Pensá quiénes pueden usarlo.",
-    "n": "aplicar"
-   },
-   {
-    "t": "multi_select",
-    "p": "[[chequeo]] «Todo lugar al aire libre es público, así que puedo entrar a cualquier jardín».",
-    "o": [
-     "Confunde exterior con público",
-     "Habla de un jardín",
-     "Usa la palabra «puedo»",
-     "No tiene en cuenta que hay exteriores privados"
-    ],
-    "r": {
-     "correctas": [
-      "Confunde exterior con público",
-      "No tiene en cuenta que hay exteriores privados"
-     ]
-    },
-    "e": "Un jardín puede ser exterior y privado.",
-    "n": "analizar"
-   },
-   {
-    "t": "ordering",
-    "p": "[[etapas]] Ordená cómo dibujar tu aula.",
-    "o": [
-     "Agregar los detalles",
-     "Ubicar los muebles grandes",
-     "Observar y elegir desde dónde mirar",
-     "Marcar paredes y piso"
-    ],
-    "r": {
-     "orden": [
-      "Observar y elegir desde dónde mirar",
-      "Marcar paredes y piso",
-      "Ubicar los muebles grandes",
-      "Agregar los detalles"
-     ]
-    },
-    "e": "De lo general a lo particular.",
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "Querés que el dibujo de una feria transmita movimiento. ¿Qué decisión acompaña mejor?",
-    "o": [
-     "Muchos puestos, gente y colores vivos",
-     "Una sola silla en un piso gris",
-     "Todo pintado de un celeste muy pálido"
-    ],
-    "r": {
-     "correcta": "Muchos puestos, gente y colores vivos"
-    },
-    "e": "La cantidad y el color suman actividad.",
-    "n": "analizar"
-   }
-  ],
-  "4": [
-   {
-    "t": "multiple_choice",
-    "p": "[[vistas:31/11,superior,B]] Esta pieza está armada con cubos. ¿Qué dibujo muestra su vista superior, como en una planta?",
-    "o": [
-     "A",
-     "B",
-     "C"
-    ],
-    "r": {
-     "correcta": "B"
-    },
-    "e": "Desde arriba se ven los lugares ocupados del piso.",
-    "n": "aplicar"
-   },
-   {
-    "t": "numeric",
-    "p": "[[pieza_cubos:321/111]] ¿Cuántos cubos hacen falta para armar esta pieza?",
-    "o": {},
-    "r": {
-     "acepta": [
-      9
-     ]
-    },
-    "e": "3 + 2 + 1 + 1 + 1 + 1 = 9.",
-    "n": "aplicar"
-   },
-   {
-    "t": "tap_text",
-    "p": "[[error]] Zoe contó cómo hizo su maqueta. Tocá la frase equivocada.",
-    "o": {
-     "segmentos": [
-      "Primero dibujé la planta.",
-      "Usé una escala para las paredes y otra distinta para los muebles.",
-      "Probé las piezas antes de pegarlas.",
-      "La miré desde varios lados."
-     ],
-     "modo": "lineas"
-    },
-    "r": {
-     "tocar": [
-      1
-     ]
-    },
-    "e": "Todas las partes usan la misma escala.",
-    "n": "error"
-   },
-   {
-    "t": "matching",
-    "p": "[[causas]] Uní cada acción con lo que permite.",
-    "o": {
-     "izquierda": [
-      "Dibujar la planta",
-      "Usar una sola escala",
-      "No pegar enseguida",
-      "Rodear la maqueta"
-     ],
-     "derecha": [
-      "detectar problemas ocultos",
-      "poder cambiar de lugar",
-      "que los tamaños coincidan",
-      "planear la distribución"
-     ]
-    },
-    "r": {
-     "pares": {
-      "Dibujar la planta": "planear la distribución",
-      "Usar una sola escala": "que los tamaños coincidan",
-      "No pegar enseguida": "poder cambiar de lugar",
-      "Rodear la maqueta": "detectar problemas ocultos"
-     }
-    },
-    "e": "Cada paso tiene un para qué.",
-    "n": "aplicar"
-   }
-  ],
-  "5": [
-   {
-    "t": "ordering",
-    "p": "[[etapas]] Vas a ilustrar una escena de un cuento. Ordená las decisiones.",
-    "o": [
-     "Elegir el plano y el punto de vista",
-     "Bocetar la composición",
-     "Definir qué querés contar",
-     "Terminar el dibujo"
-    ],
-    "r": {
-     "orden": [
-      "Definir qué querés contar",
-      "Elegir el plano y el punto de vista",
-      "Bocetar la composición",
-      "Terminar el dibujo"
-     ]
-    },
-    "e": "De la idea al dibujo final.",
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "[[plano:general]] ¿Qué plano muestra el recuadro?",
-    "o": [
-     "Plano general",
-     "Plano medio",
-     "Plano detalle"
-    ],
-    "r": {
-     "correcta": "Plano general"
-    },
-    "e": "Se ve el lugar completo.",
-    "n": "aplicar"
-   },
-   {
-    "t": "table_fill",
-    "p": "[[comparativa]] Escribí INTERIOR o EXTERIOR.",
-    "o": {
-     "columnas": [
-      "Lugar",
-      "Tipo"
-     ],
-     "filas": [
-      [
-       "Un comedor",
-       ""
-      ],
-      [
-       "Una calle",
-       ""
-      ]
-     ]
-    },
-    "r": {
-     "celdas": {
-      "1|Tipo": [
-       "interior"
-      ],
-      "2|Tipo": [
-       "exterior"
-      ]
-     }
-    },
-    "e": "Depende de si está dentro de una construcción.",
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "En tu dibujo la puerta quedó más baja que una silla. ¿Qué conviene revisar?",
-    "o": [
-     "La escala entre los objetos",
-     "El título de la obra",
-     "El color del piso"
-    ],
-    "r": {
-     "correcta": "La escala entre los objetos"
-    },
-    "e": "Los tamaños tienen que ser coherentes.",
-    "n": "analizar"
-   }
-  ]
- },
- "examen": [
-  [
-   1,
-   {
-    "t": "multiple_choice",
-    "p": "Un dibujo tiene un árbol grande a un lado y tres arbustos al otro, y no parece caerse. ¿Qué equilibrio tiene?",
-    "o": [
-     "Asimétrico",
-     "Simétrico",
-     "Ninguno"
-    ],
-    "r": {
-     "correcta": "Asimétrico"
-    },
-    "e": "Cosas distintas que se compensan.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "classify",
-    "p": "Clasificá cada guarda según su ritmo.",
-    "o": {
-     "elementos": [
-      "Rayas de anchos distintos",
-      "Triángulos idénticos",
-      "Puntos a igual distancia",
-      "Rombos que crecen"
-     ],
-     "categorias": [
-      "Regular",
-      "Variado"
-     ]
-    },
-    "r": {
-     "categorias": {
-      "Triángulos idénticos": "Regular",
-      "Puntos a igual distancia": "Regular",
-      "Rombos que crecen": "Variado",
-      "Rayas de anchos distintos": "Variado"
-     }
-    },
-    "e": "Fijate si algo cambia.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "true_false",
-    "p": "Para que haya un punto de interés, todos los elementos tienen que ser igual de llamativos.",
-    "o": [
-     "Verdadero",
-     "Falso"
-    ],
-    "r": {
-     "correcta": "Falso"
-    },
-    "e": "Alguno tiene que diferenciarse.",
-    "n": "error"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "fill_blank",
-    "p": "El recorte que elegimos de una escena se llama ___.",
-    "r": {
-     "huecos": [
-      [
-       "encuadre",
-       "el encuadre"
-      ]
-     ]
-    },
-    "e": "Decide qué se ve.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "Una foto muestra solo los ojos llorosos de un personaje. ¿Qué logra ese acercamiento?",
-    "o": [
-     "Dar importancia a su emoción",
-     "Mostrar dónde está",
-     "Mostrar a todo el grupo"
-    ],
-    "r": {
-     "correcta": "Dar importancia a su emoción"
-    },
-    "e": "Lo cercano concentra la atención.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "ordering",
-    "p": "Ordená del más abierto al más cercano.",
-    "o": [
-     "Plano entero",
-     "Plano general",
-     "Plano medio",
-     "Primer plano"
-    ],
-    "r": {
-     "orden": [
-      "Plano general",
-      "Plano entero",
-      "Plano medio",
-      "Primer plano"
-     ]
-    },
-    "e": "Cada uno se acerca más.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "Una biblioteca barrial tiene techo y puede entrar la comunidad. ¿Cómo es ese espacio?",
-    "o": [
-     "Interior y público",
-     "Exterior y público",
-     "Interior y privado"
-    ],
-    "r": {
-     "correcta": "Interior y público"
-    },
-    "e": "Son dos preguntas distintas.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multi_select",
-    "p": "Elegí las DOS decisiones que cambian la atmósfera de un lugar dibujado.",
-    "o": [
-     "El nombre de quien dibuja",
-     "Los colores",
-     "La marca del lápiz",
-     "La luz"
-    ],
-    "r": {
-     "correctas": [
-      "La luz",
-      "Los colores"
-     ]
-    },
-    "e": "El clima se arma con lo que se ve.",
-    "n": "analizar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "En un dibujo, un banco cercano se ve más chico que otro igual que está al fondo. ¿Qué conviene corregir?",
-    "o": [
-     "Agrandar el de adelante",
-     "Agrandar el del fondo",
-     "Borrar el piso"
-    ],
-    "r": {
-     "correcta": "Agrandar el de adelante"
-    },
-    "e": "Lo cercano suele verse más grande.",
-    "n": "analizar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "multiple_choice",
-    "p": "Tenés que mostrar cómo están ubicados los muebles de un salón. ¿Qué dibujo conviene?",
-    "o": [
-     "Una planta",
-     "Una vista frontal",
-     "Un primer plano"
-    ],
-    "r": {
-     "correcta": "Una planta"
-    },
-    "e": "Desde arriba se ve la distribución.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "true_false",
-    "p": "Un dibujo con mucha sensación de profundidad pasa a ser una obra tridimensional.",
-    "o": [
-     "Verdadero",
-     "Falso"
-    ],
-    "r": {
-     "correcta": "Falso"
-    },
-    "e": "La profundidad es aparente: la hoja sigue siendo plana.",
-    "n": "error"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "ordering",
-    "p": "Ordená cómo hacer una maqueta.",
-    "o": [
-     "Elegir la escala",
-     "Probar, ajustar y pegar",
-     "Armar sin fijar",
-     "Dibujar la planta"
-    ],
-    "r": {
-     "orden": [
-      "Dibujar la planta",
-      "Elegir la escala",
-      "Armar sin fijar",
-      "Probar, ajustar y pegar"
-     ]
-    },
-    "e": "Primero se planea y al final se fija.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "multi_select",
-    "p": "Elegí las DOS cosas que ayudan a que una maqueta se vea coherente.",
-    "o": [
-     "Medir antes de cortar",
-     "Cambiar de escala en cada mueble",
-     "Usar una sola escala",
-     "Cortar a ojo todas las piezas"
-    ],
-    "r": {
-     "correctas": [
-      "Usar una sola escala",
-      "Medir antes de cortar"
-     ]
-    },
-    "e": "La proporción se cuida midiendo.",
-    "n": "analizar"
-   }
-  ]
- ],
- "actualizar_preguntas": true
+  "actualizar_preguntas": true
 }
