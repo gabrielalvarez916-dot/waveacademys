@@ -6,145 +6,248 @@
  "sub": "Arte y Comunicación I · Misión 3 · Nivel 3",
  "escenas": [
   {
-   "t": "reto",
-   "texto": "¿Qué emoción suele transmitir el azul suave?",
-   "segundos": 6,
-   "respuesta": "Calma",
-   "emoji": "💙",
-   "titulo": "EL COLOR",
-   "sub": "y las emociones",
+   "t": "chat",
    "voz": [
-    "Desafío: ¿qué emoción suele transmitir el azul suave? Seis segundos.",
-    "Calma.",
-    "Hoy: *el color y las emociones*."
-   ]
+    "Te escribe Fede: pintó su habitación y no logra descansar ahí.",
+    "Le preguntás qué colores usó para las paredes y el techo.",
+    "Cuenta que eligió un rojo muy fuerte en todos lados.",
+    "Hoy: *el color, las emociones y la cultura*."
+   ],
+   "contacto": {
+    "nombre": "Fede",
+    "emoji": "🧑"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "No puedo descansar en mi pieza 😵"
+    },
+    {
+     "yo": true,
+     "txt": "¿De qué color la pintaste?"
+    },
+    {
+     "yo": false,
+     "txt": "Toda de rojo fuerte"
+    }
+   ],
+   "titulo": "COLOR Y EMOCIÓN",
+   "sub": "no siempre es igual"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Una *asociación* es unir un color con una sensación, un recuerdo o una idea.",
+    "Se arma con la experiencia, así que puede cambiar entre personas."
+   ],
+   "palabra": "Asociación",
+   "texto": "Unir un color con una sensación o idea",
+   "emoji": "💭"
   },
   {
    "t": "bloques",
-   "titulo": "COLOR Y EMOCIÓN",
+   "voz": [
+    "Algunas asociaciones aparecen seguido, aunque no sirven como regla.",
+    "El *rojo* a menudo se vincula con energía o con peligro.",
+    "El *azul* muchas veces sugiere calma, y otras veces tristeza.",
+    "El *amarillo* suele relacionarse con alegría o con un aviso.",
+    "Y el *verde* con frecuencia hace pensar en la naturaleza."
+   ],
+   "titulo": "ASOCIACIONES FRECUENTES",
    "items": [
     {
      "cab": "ROJO",
-     "txt": "Energía, pasión, peligro"
+     "txt": "Energía, peligro"
     },
     {
      "cab": "AZUL",
-     "txt": "Calma, confianza, tristeza"
+     "txt": "Calma, tristeza"
     },
     {
      "cab": "AMARILLO",
-     "txt": "Alegría, atención"
+     "txt": "Alegría, aviso"
     },
     {
      "cab": "VERDE",
-     "txt": "Naturaleza, esperanza"
+     "txt": "Naturaleza"
     }
-   ],
+   ]
+  },
+  {
+   "t": "venn",
    "voz": [
-    "Algunas asociaciones habituales.",
-    "El *rojo*: energía o peligro.",
-    "El *azul*: calma o tristeza.",
-    "El *amarillo*: alegría.",
-    "Y el *verde*: naturaleza."
+    "Conviene separar lo que se ve de lo que se asocia.",
+    "Lo que *se ve* lo puede comprobar cualquiera que mire la imagen.",
+    "Lo que *se asocia* depende de la historia de cada persona.",
+    "Y las *dos* cosas aportan cuando contás lo que muestra una obra."
+   ],
+   "a": "SE VE",
+   "b": "SE ASOCIA",
+   "itemsA": [
+    "Un cielo gris",
+    "Se puede señalar"
+   ],
+   "itemsB": [
+    "«Me da nostalgia»",
+    "Puede variar"
+   ],
+   "ambos": [
+    "Ayudan a leer"
    ]
   },
   {
    "t": "definicion",
-   "palabra": "Valor simbólico",
-   "texto": "Lo que un color representa",
-   "emoji": "🏳️",
    "voz": [
-    "El *valor simbólico* es lo que un color representa.",
-    "Lo da la comunidad."
+    "El *valor simbólico* es el sentido que una comunidad le da a un color.",
+    "Va más allá de cómo se ve y se aprende al convivir con otros."
+   ],
+   "palabra": "Valor simbólico",
+   "texto": "Sentido que una comunidad le da a un color",
+   "emoji": "🏳️"
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "Mirá cómo un mismo verde cambia según el lugar donde aparece.",
+    "En un *semáforo* suele indicar que podés avanzar.",
+    "En un *cine*, un cartel verde suele señalar el camino de salida.",
+    "En una *etiqueta* de reciclaje suele hablar del cuidado ambiental."
+   ],
+   "titulo": "EL VERDE SEGÚN EL LUGAR",
+   "columnas": [
+    "Dónde aparece",
+    "Qué suele indicar"
+   ],
+   "filas": [
+    [
+     "Semáforo",
+     "Avanzar"
+    ],
+    [
+     "Salida de un cine",
+     "Camino de salida"
+    ],
+    [
+     "Etiqueta de reciclaje",
+     "Cuidado ambiental"
+    ]
    ]
   },
   {
-   "t": "flujo",
-   "titulo": "DE LA EMOCIÓN A LA OBRA",
+   "t": "pizarra",
+   "voz": [
+    "Resolvamos el caso: primero Fede escribe qué quiere sentir, mucho descanso.",
+    "Después propone tonos *celestes* y verdes bien suaves para empezar.",
+    "Pinta una parte chica de la pared antes de cambiar todo.",
+    "Y la mira de día y de noche antes de decidir."
+   ],
+   "titulo": "LA PIEZA DE FEDE",
+   "lineas": [
+    {
+     "txt": "1. Quiero sentir: descanso",
+     "color": "sol"
+    },
+    {
+     "txt": "2. Celestes y verdes suaves"
+    },
+    {
+     "txt": "3. Probar una parte chica"
+    },
+    {
+     "txt": "4. Mirar de día y de noche",
+     "marca": "subraya"
+    }
+   ]
+  },
+  {
+   "t": "contrarreloj",
+   "voz": [
+    "Ronda rápida: decidí si cada frase describe o asocia.",
+    "La primera: la silla es violeta. Pensá antes de que termine el tiempo.",
+    "La segunda: ese marrón me hace acordar a mi abuela.",
+    "La tercera: la remera tiene rayas blancas."
+   ],
+   "titulo": "¿SE VE O SE ASOCIA?",
+   "segundos": 5,
    "items": [
     {
-     "txt": "Emoción",
-     "emoji": "💭"
+     "p": "La silla es violeta",
+     "r": "Se ve"
     },
     {
-     "txt": "Colores",
-     "emoji": "🎨"
+     "p": "Ese marrón me recuerda a mi abuela",
+     "r": "Se asocia"
     },
     {
-     "txt": "Intención",
-     "emoji": "🎯"
-    },
-    {
-     "txt": "Obra",
-     "emoji": "🖼️"
+     "p": "La remera tiene rayas blancas",
+     "r": "Se ve"
     }
-   ],
-   "voz": [
-    "Un camino para pintar con sentido. Primero, la *emoción*.",
-    "Después, los *colores* que la expresan.",
-    "Con *intención*.",
-    "Y al final, la *obra*."
-   ]
-  },
-  {
-   "t": "pregunta",
-   "pregunta": "Un color significa lo mismo en…",
-   "opciones": [
-    "Ninguna cultura única",
-    "Todas las culturas",
-    "Solo Argentina"
-   ],
-   "correcta": 0,
-   "voz": [
-    "Te toca: significados.",
-    "¿Ninguna cultura única, todas o solo Argentina?",
-    "El significado *cambia* según la cultura."
    ]
   },
   {
    "t": "errores",
+   "voz": [
+    "Ojo con tres errores muy comunes.",
+    "Creer que un color significa *siempre* lo mismo en cualquier situación.",
+    "Suponer que *tu sensación* la van a compartir todas las personas.",
+    "Y *elegir colores* sin haber pensado qué mensaje querés dar."
+   ],
    "items": [
     {
-     "mal": "Suponer que significa lo mismo",
-     "bien": "Preguntar de dónde viene"
+     "mal": "Un color significa siempre lo mismo",
+     "bien": "Depende del contexto"
     },
     {
-     "mal": "Elegir sin pensar",
-     "bien": "Elegir con intención"
+     "mal": "Mi sensación vale para todos",
+     "bien": "Cada persona puede variar"
+    },
+    {
+     "mal": "Elegir sin pensar el mensaje",
+     "bien": "Definir la intención"
     }
-   ],
-   "voz": [
-    "Errores típicos.",
-    "Creer que significa *lo mismo en todas partes*.",
-    "Y elegir colores *sin pensar*."
    ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Te toca: vas a usar un color simbólico en un trabajo para otro país.",
+    "¿Averiguás qué significa allí, suponés que es igual o elegís al azar?",
+    "Conviene *averiguar* primero, porque el significado puede ser distinto."
+   ],
+   "pregunta": "Vas a usar un color simbólico en otro país. ¿Qué hacés primero?",
+   "opciones": [
+    "Averiguar qué significa allí",
+    "Suponer que significa igual",
+    "Elegir al azar"
+   ],
+   "correcta": 0
   },
   {
    "t": "resumen",
    "voz": [
-    "Repasemos.",
-    "Los colores transmiten *emociones*.",
-    "Tienen *valor simbólico*.",
-    "Cambia según la *cultura*.",
-    "Y se elige *con intención*.",
+    "Repasemos las ideas de esta clase.",
+    "Las *asociaciones* con un color pueden cambiar entre personas.",
+    "El valor *simbólico* lo construye cada comunidad.",
+    "El *contexto* ayuda a entender qué comunica un color.",
+    "Y tu *intención* guía cuáles te conviene elegir.",
     "¡Clase terminada! Ahora, *a practicar*."
    ],
    "items": [
     [
-     "EMOCIÓN",
-     "el color transmite"
+     "ASOCIACIÓN",
+     "puede variar"
     ],
     [
      "SÍMBOLO",
-     "lo da la comunidad"
+     "lo da un grupo"
     ],
     [
-     "CULTURA",
-     "cambia significados"
+     "CONTEXTO",
+     "orienta"
     ],
     [
      "INTENCIÓN",
-     "con propósito"
+     "guía la elección"
     ]
    ],
    "fin": {

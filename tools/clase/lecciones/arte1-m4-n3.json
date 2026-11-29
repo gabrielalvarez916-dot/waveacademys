@@ -6,198 +6,259 @@
  "sub": "Arte y Comunicación I · Misión 4 · Nivel 3",
  "escenas": [
   {
-   "t": "noticia",
-   "cinta": "SOPORTE",
-   "titular": "Una obra sobre madera",
-   "bajada": "Con las vetas a la vista",
-   "emoji": "🪵",
-   "titulo": "MATERIALES",
-   "sub": "y soportes",
+   "t": "historia",
    "voz": [
-    "Noticia: una obra sobre madera.",
-    "Deja las vetas a la vista.",
-    "Hoy: *materiales y soportes*."
-   ]
+    "Mateo pintó con mucha agua sobre una hoja muy finita.",
+    "Al secarse, el papel quedó ondulado y se abrió en una parte.",
+    "Hoy: *soportes y materiales*."
+   ],
+   "personaje": {
+    "nombre": "Mateo",
+    "emoji": "🧑"
+   },
+   "lugar": "💧",
+   "lineas": [
+    "Mucha agua, hoja fina",
+    "Y el papel se arruinó"
+   ],
+   "titulo": "MATERIALES",
+   "sub": "y soportes"
   },
   {
    "t": "definicion",
-   "palabra": "Soporte",
-   "texto": "Superficie de la obra",
-   "emoji": "🖼️",
    "voz": [
-    "El *soporte* es la superficie de la obra.",
-    "Puede ser papel, tela, madera o pared."
+    "El *soporte* es la superficie sobre la que se realiza una obra.",
+    "Recibe los materiales y también influye en cómo se ven."
+   ],
+   "palabra": "Soporte",
+   "texto": "Superficie sobre la que se realiza una obra",
+   "emoji": "🪵"
+  },
+  {
+   "t": "corrige",
+   "voz": [
+    "Corrijamos dos frases que mezclan estas dos ideas.",
+    "La témpera no es soporte: es *material*, porque es lo que se aplica.",
+    "Y en un mural la pared es el *soporte*, porque recibe la pintura."
+   ],
+   "titulo": "¿SOPORTE O MATERIAL?",
+   "cambios": [
+    {
+     "antes": "«La témpera es el soporte»",
+     "despues": "«La témpera es el material»",
+     "motivo": "es lo que se aplica"
+    },
+    {
+     "antes": "«La pared es el material»",
+     "despues": "«La pared es el soporte»",
+     "motivo": "es lo que recibe"
+    }
    ]
   },
   {
    "t": "tabla",
-   "titulo": "PAPELES",
+   "voz": [
+    "Cada soporte tiene rasgos propios que conviene conocer antes de empezar.",
+    "El *papel* puede ser liso o tener un pequeño grano.",
+    "El *cartón* suele ser más rígido y grueso que una hoja.",
+    "El *lienzo* es una tela, y su trama puede notarse.",
+    "Y la *madera* es firme y muestra dibujos naturales llamados vetas."
+   ],
+   "titulo": "CUATRO SOPORTES",
    "columnas": [
     "Soporte",
-    "Sirve para"
+    "Algo que lo distingue"
    ],
    "filas": [
     [
-     "Papel liso",
-     "Lápiz"
-    ],
-    [
-     "Papel con grano",
-     "Acuarela"
+     "Papel",
+     "Hay lisos y con grano"
     ],
     [
      "Cartón",
-     "Collage"
+     "Más rígido y grueso"
+    ],
+    [
+     "Lienzo",
+     "Tiene trama de tela"
+    ],
+    [
+     "Madera",
+     "Firme y con vetas"
     ]
-   ],
-   "voz": [
-    "Tres soportes comunes.",
-    "El *papel liso*: lápiz.",
-    "El *papel con grano*: acuarela.",
-    "Y el *cartón*: collage."
-   ]
-  },
-  {
-   "t": "antesdespues",
-   "antes": {
-    "cab": "PAPEL FINO",
-    "emoji": "😬",
-    "texto": "La acuarela lo rompe"
-   },
-   "despues": {
-    "cab": "PAPEL CON GRANO",
-    "emoji": "😊",
-    "texto": "Aguanta el agua"
-   },
-   "voz": [
-    "Elegir bien el soporte. Con *papel fino*, la acuarela lo rompe.",
-    "Con *papel con grano*, aguanta el agua."
    ]
   },
   {
    "t": "flujo",
-   "titulo": "RECICLAR",
+   "voz": [
+    "Primero pensás qué material vas a aplicar o pegar encima.",
+    "Después calculás cuánto *peso* va a tener que sostener.",
+    "También pensás cuánta *agua* va a recibir durante el trabajo.",
+    "Y hacés una *prueba* en un trozo antes de decidir."
+   ],
+   "titulo": "ANTES DE ELEGIR",
    "items": [
     {
-     "txt": "Tapitas",
-     "emoji": "🔘"
+     "txt": "Qué voy a aplicar",
+     "emoji": "🖌️"
     },
     {
-     "txt": "Se limpian",
-     "emoji": "🧼"
+     "txt": "Cuánto pesa",
+     "emoji": "⚖️"
     },
     {
-     "txt": "Se pegan",
-     "emoji": "🧴"
+     "txt": "Cuánta agua",
+     "emoji": "💧"
     },
     {
-     "txt": "Mosaico",
-     "emoji": "🖼️"
+     "txt": "Hacer una prueba",
+     "emoji": "🧪"
     }
-   ],
-   "voz": [
-    "Un ejemplo de *reciclado*. Las *tapitas*.",
-    "Se *limpian*.",
-    "Se *pegan*.",
-    "Y forman un *mosaico*."
    ]
   },
   {
-   "t": "pasos",
-   "titulo": "ELEGIR",
+   "t": "ciclo",
+   "voz": [
+    "Resolvamos un caso: querés pegar tuercas de metal para armar un robot.",
+    "Primero las sostenés juntas en la mano y notás que pesan bastante.",
+    "Elegís un *cartón grueso* o una tabla, y descartás la hoja fina.",
+    "Pegás solamente unas pocas tuercas, a modo de prueba.",
+    "Y levantás el soporte: si se dobla o se suelta algo, cambiás."
+   ],
+   "titulo": "UN ROBOT CON TUERCAS",
    "items": [
+    "Pesar con la mano",
+    "Elegir un soporte",
+    "Pegar una prueba",
+    "Levantar y mirar"
+   ]
+  },
+  {
+   "t": "antesdespues",
+   "voz": [
+    "Sobre algunos soportes la pintura no se adhiere bien y se saltea.",
+    "Con una capa de *base* adecuada puede recibirla de manera más pareja."
+   ],
+   "antes": {
+    "cab": "SIN BASE",
+    "emoji": "🩹",
+    "texto": "La pintura se saltea"
+   },
+   "despues": {
+    "cab": "CON BASE",
+    "emoji": "✅",
+    "texto": "Se adhiere mejor"
+   }
+  },
+  {
+   "t": "clasificar",
+   "voz": [
+    "También se puede trabajar con materiales que ya tuvieron otro uso.",
+    "Las *chapitas* y los botones sueltos aportan formas redondas y brillo.",
+    "Los *retazos* de jean y las bolsas de papel aportan superficies."
+   ],
+   "cajas": [
     {
-     "txt": "Soporte firme: un cartón grueso.",
-     "emoji": "1️⃣"
+     "cab": "DAN FORMA",
+     "emoji": "⭕"
     },
     {
-     "txt": "Materiales con volumen: tapitas y telas.",
-     "emoji": "2️⃣"
-    },
-    {
-     "txt": "Pegamento fuerte.",
-     "emoji": "3️⃣"
-    },
-    {
-     "txt": "Una capa de pintura para unir los colores.",
-     "emoji": "4️⃣"
+     "cab": "DAN SUPERFICIE",
+     "emoji": "🧵"
     }
    ],
-   "voz": [
-    "Resolvamos un caso: Querés hacer una obra con mucho relieve. ¿Qué elegís?",
-    "Soporte firme: un cartón grueso.",
-    "Materiales con volumen: tapitas y telas.",
-    "Pegamento fuerte.",
-    "Una capa de pintura para unir los colores."
+   "fichas": [
+    {
+     "txt": "Chapitas",
+     "caja": 0
+    },
+    {
+     "txt": "Retazo de jean",
+     "caja": 1
+    },
+    {
+     "txt": "Botones",
+     "caja": 0
+    },
+    {
+     "txt": "Bolsa de papel",
+     "caja": 1
+    }
    ]
   },
   {
    "t": "consejo",
-   "texto": "Pensá primero en el soporte y después en los materiales: se eligen juntos.",
-   "emoji": "💡",
    "voz": [
-    "Un consejo: Pensá primero en el soporte y después en los materiales: se eligen juntos."
+    "Un consejo: revisá que cada descarte esté limpio, seco y sin filos."
+   ],
+   "titulo": "CON LOS DESCARTES",
+   "texto": "Revisá que estén limpios, secos y sin filos",
+   "emoji": "💡"
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores que se pueden evitar fácilmente.",
+    "*Dejar el soporte* para el final complica todo el trabajo posterior.",
+    "Pegar cosas pesadas sobre una *hoja fina* hace que se doble.",
+    "Y usar descartes *sucios* o filosos puede lastimar a alguien."
+   ],
+   "items": [
+    {
+     "mal": "Elegir el soporte al final",
+     "bien": "Pensarlo al comienzo"
+    },
+    {
+     "mal": "Pegar algo pesado en hoja fina",
+     "bien": "Usar un soporte firme"
+    },
+    {
+     "mal": "Usar descartes sucios o filosos",
+     "bien": "Limpiar y revisar"
+    }
    ]
   },
   {
    "t": "pregunta",
-   "pregunta": "El soporte es…",
+   "voz": [
+    "Te toca: decorás con marcador la tapa de una caja de zapatos.",
+    "¿El soporte es la tapa, es la tinta o es el marcador?",
+    "El soporte es la *tapa*, porque es la superficie que recibe la tinta."
+   ],
+   "pregunta": "Decorás la tapa de una caja. ¿Cuál es el soporte?",
    "opciones": [
-    "La superficie de la obra",
-    "El pincel",
-    "El color"
+    "La tapa",
+    "La tinta",
+    "El marcador"
    ],
-   "correcta": 0,
-   "voz": [
-    "Te toca: el soporte.",
-    "¿La superficie de la obra, el pincel o el color?",
-    "*La superficie de la obra*."
-   ]
-  },
-  {
-   "t": "errores",
-   "items": [
-    {
-     "mal": "Acuarela en papel fino",
-     "bien": "Papel con grano"
-    },
-    {
-     "mal": "Tirar lo reutilizable",
-     "bien": "Reciclar"
-    }
-   ],
-   "voz": [
-    "Errores típicos.",
-    "Pintar *acuarela* en papel muy fino.",
-    "Y *tirar* lo reutilizable."
-   ]
+   "correcta": 0
   },
   {
    "t": "resumen",
    "voz": [
-    "Repasemos.",
-    "El *soporte* es la superficie.",
-    "El *material* es lo que se usa.",
-    "Se eligen *juntos*.",
-    "Y el *reciclado* da segunda vida.",
+    "Repasemos lo más importante.",
+    "El *soporte* es la superficie que recibe la obra.",
+    "El *material* es lo que aplicás o agregás encima.",
+    "Para *elegir* pensás en el peso y en el agua.",
+    "Y lo que *reutilices* tiene que estar limpio y seguro.",
     "¡Clase terminada! Ahora, *a practicar*."
    ],
    "items": [
     [
      "SOPORTE",
-     "superficie"
+     "recibe"
     ],
     [
      "MATERIAL",
-     "lo que se usa"
+     "se aplica"
     ],
     [
-     "JUNTOS",
-     "se eligen a la vez"
+     "ELEGIR",
+     "peso y agua"
     ],
     [
-     "RECICLAR",
-     "segunda vida"
+     "REUTILIZAR",
+     "limpio y seguro"
     ]
    ],
    "fin": {

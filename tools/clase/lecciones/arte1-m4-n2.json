@@ -7,165 +7,217 @@
  "escenas": [
   {
    "t": "reto",
-   "texto": "¿Cómo se llama la técnica de copiar un relieve frotando un crayón?",
-   "segundos": 6,
-   "respuesta": "Frotage",
-   "emoji": "🖍️",
-   "titulo": "FROTAGE",
-   "sub": "collage y ensamblaje",
    "voz": [
-    "Desafío: ¿cómo se llama la técnica de copiar un relieve frotando un crayón? Seis segundos.",
-    "Frotage.",
+    "Desafío: ¿se puede copiar el dibujo de una medalla sin mirarla?",
+    "Sí: frotando un lápiz sobre un papel puesto arriba.",
     "Hoy: *frotage, collage y ensamblaje*."
-   ]
+   ],
+   "texto": "¿Podés copiar una medalla sin dibujarla mirando?",
+   "segundos": 6,
+   "respuesta": "Sí, con frotage",
+   "emoji": "🏅",
+   "titulo": "TRES TÉCNICAS",
+   "sub": "copiar, pegar y unir"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "El *frotage* registra un relieve al frotar sobre un papel apoyado encima.",
+    "Lo que sobresale queda más marcado que las partes hundidas."
+   ],
+   "palabra": "Frotage",
+   "texto": "Registrar un relieve frotando sobre un papel",
+   "emoji": "✏️"
+  },
+  {
+   "t": "frotado_moneda",
+   "voz": [
+    "Partimos de una medalla con una estrella que sobresale de su cara.",
+    "Apoyamos un papel fino encima y lo sujetamos con la otra mano.",
+    "Al pasar el lápiz de costado, la estrella *aparece* sobre el papel."
+   ],
+   "titulo": "FROTAGE DE UNA MEDALLA"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "El *collage* se arma pegando fragmentos de papeles, telas o fotos.",
+    "Los trozos juntos forman una imagen nueva sobre un soporte."
+   ],
+   "palabra": "Collage",
+   "texto": "Obra hecha pegando fragmentos de materiales",
+   "emoji": "✂️"
   },
   {
    "t": "pasos",
-   "titulo": "FROTAGE",
+   "voz": [
+    "Resolvamos un caso: vas a representar una pecera con la técnica del collage.",
+    "Primero juntás papeles azules para el agua y otros bien coloridos.",
+    "Después recortás los peces, las algas y algunas burbujas redondas.",
+    "Movés las piezas sin pegarlas hasta que la composición te convenza.",
+    "Y pegás *primero* el agua del fondo, y encima los peces."
+   ],
+   "titulo": "UNA PECERA EN COLLAGE",
    "items": [
     {
-     "txt": "Poner el papel",
-     "emoji": "📄"
+     "txt": "Juntar papeles azules y de colores.",
+     "emoji": "1️⃣"
     },
     {
-     "txt": "Inclinar el crayón",
-     "emoji": "🖍️"
+     "txt": "Recortar peces, algas y burbujas.",
+     "emoji": "2️⃣"
     },
     {
-     "txt": "Frotar suave",
-     "emoji": "✋"
+     "txt": "Probar ubicaciones sin pegar.",
+     "emoji": "3️⃣"
     },
     {
-     "txt": "Ver el relieve",
-     "emoji": "👀"
+     "txt": "Pegar primero el agua y luego los peces.",
+     "emoji": "4️⃣"
     }
-   ],
+   ]
+  },
+  {
+   "t": "definicion",
    "voz": [
-    "Los pasos del *frotage*.",
-    "Primero, el *papel* sobre el relieve.",
-    "Después, el *crayón* inclinado.",
-    "Se frota *suave*.",
-    "Y aparece el *relieve*."
+    "El *ensamblaje* es una obra con volumen que se arma uniendo objetos.",
+    "Ocupa un lugar en el espacio y se puede mirar desde varios lados."
+   ],
+   "palabra": "Ensamblaje",
+   "texto": "Obra con volumen hecha uniendo objetos",
+   "emoji": "🔩"
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "La unión se elige según el peso y la forma de cada pieza.",
+    "El *pegamento* suele servir cuando las piezas son bastante livianas.",
+    "El *alambre* permite atar y sostener partes que se mueven.",
+    "En un *encastre*, una pieza entra y queda trabada en otra.",
+    "Y siempre se hace la *prueba* de que la obra aguante."
+   ],
+   "titulo": "PARA UNIR PIEZAS",
+   "celdas": [
+    {
+     "cab": "PEGAMENTO",
+     "txt": "Piezas livianas"
+    },
+    {
+     "cab": "ALAMBRE",
+     "txt": "Atar y sostener"
+    },
+    {
+     "cab": "ENCASTRE",
+     "txt": "Una entra en otra"
+    },
+    {
+     "cab": "LA PRUEBA",
+     "txt": "Que aguante"
+    }
    ]
   },
   {
    "t": "comparar",
+   "voz": [
+    "Compará dos técnicas que a veces se confunden entre sí.",
+    "El *collage* suele quedarse sobre una superficie casi plana.",
+    "El *ensamblaje* crece hacia afuera y ocupa un volumen en el espacio."
+   ],
    "a": {
     "cab": "COLLAGE",
-    "texto": "Pega materiales en una superficie",
-    "emoji": "✂️"
+    "texto": "Casi siempre plano",
+    "emoji": "🗞️"
    },
    "b": {
     "cab": "ENSAMBLAJE",
-    "texto": "Une objetos en volumen",
-    "emoji": "🧩"
+    "texto": "Tiene volumen",
+    "emoji": "🗿"
    },
-   "signo": "vs",
-   "voz": [
-    "Dos técnicas distintas.",
-    "El *collage* pega materiales en una superficie.",
-    "El *ensamblaje* une objetos en volumen."
-   ]
+   "signo": "vs"
   },
   {
-   "t": "dato",
-   "numero": "3",
-   "antes": "dimensiones",
-   "despues": "en el ensamblaje",
-   "texto": "El ensamblaje tiene alto, ancho y profundidad",
-   "emoji": "🧩",
+   "t": "prediccion",
    "voz": [
-    "Un dato.",
-    "El ensamblaje tiene *tres dimensiones*."
-   ]
+    "¿Qué pasa si el papel se corre mientras estás frotando el relieve?",
+    "Elegí: ¿sale una marca movida o una copia mucho más nítida?",
+    "Sale *movida*, porque el relieve se registra en dos lugares distintos."
+   ],
+   "pregunta": "Si el papel se corre mientras frotás, ¿qué pasa?",
+   "a": {
+    "txt": "Sale una marca doble o movida",
+    "emoji": "〰️"
+   },
+   "b": {
+    "txt": "Sale más nítida",
+    "emoji": "🔎"
+   },
+   "correcta": "a",
+   "resultado": "La imagen se desdibuja"
   },
   {
-   "t": "definicion",
-   "palabra": "Frotage",
-   "texto": "Técnica que consiste en frotar un lápiz o un crayón sobre un papel apoyado en una superficie con relieve, para copiar su textura.",
-   "emoji": "📘",
+   "t": "errores",
    "voz": [
-    "Veamos *Frotage*.",
-    "Técnica que consiste en frotar un lápiz o un crayón sobre un papel apoyado en una superficie con relieve, para copiar su textura."
-   ]
-  },
-  {
-   "t": "definicion",
-   "palabra": "Collage",
-   "texto": "Obra hecha pegando sobre una superficie distintos materiales, como papeles, telas o fotos.",
-   "emoji": "📘",
-   "voz": [
-    "Veamos *Collage*.",
-    "Obra hecha pegando sobre una superficie distintos materiales, como papeles, telas o fotos."
-   ]
-  },
-  {
-   "t": "consejo",
-   "texto": "Probá una técnica por vez para ver qué aporta cada una.",
-   "emoji": "💡",
-   "voz": [
-    "Un consejo: Probá una técnica por vez para ver qué aporta cada una."
+    "Cuidado con tres errores al trabajar estas técnicas.",
+    "Frotar con la *punta* puede romper el papel: usá el lápiz de costado.",
+    "*Pegar sin probar* no deja cambiar la ubicación de las piezas.",
+    "Y las *uniones flojas* hacen que un ensamblaje se desarme enseguida."
+   ],
+   "items": [
+    {
+     "mal": "Apretar con la punta del lápiz",
+     "bien": "Usarlo de costado"
+    },
+    {
+     "mal": "Pegar sin probar antes",
+     "bien": "Acomodar primero"
+    },
+    {
+     "mal": "Uniones flojas",
+     "bien": "Reforzar y comprobar"
+    }
    ]
   },
   {
    "t": "pregunta",
-   "pregunta": "El ensamblaje es una obra…",
+   "voz": [
+    "Te toca: armás un insecto con volumen usando broches y alambre.",
+    "¿Usás ensamblaje, usás frotage o hacés un collage plano?",
+    "Usás *ensamblaje*, porque unís objetos y la obra tiene volumen."
+   ],
+   "pregunta": "Armás un insecto con broches y alambre. ¿Qué técnica usás?",
    "opciones": [
-    "En tres dimensiones",
-    "Solo plana",
-    "Solo de papel"
+    "Ensamblaje",
+    "Frotage",
+    "Collage plano"
    ],
-   "correcta": 0,
-   "voz": [
-    "Te toca: el ensamblaje.",
-    "¿En tres dimensiones, solo plana o solo de papel?",
-    "*En tres dimensiones*."
-   ]
-  },
-  {
-   "t": "errores",
-   "items": [
-    {
-     "mal": "Mover el papel al frotar",
-     "bien": "Mantenerlo quieto"
-    },
-    {
-     "mal": "Mucho pegamento",
-     "bien": "Poco y parejo"
-    }
-   ],
-   "voz": [
-    "Errores típicos.",
-    "*Mover el papel* al frotar.",
-    "Y usar *mucho pegamento*."
-   ]
+   "correcta": 0
   },
   {
    "t": "resumen",
    "voz": [
-    "Repasemos.",
-    "El *frotage* copia relieves.",
-    "El *collage* pega materiales.",
-    "El *ensamblaje* tiene volumen.",
-    "Y se pueden *combinar*.",
+    "Repasemos las tres técnicas.",
+    "El *frotage* registra un relieve al frotar sobre papel.",
+    "El *collage* compone una imagen pegando distintos fragmentos.",
+    "El *ensamblaje* une objetos y arma una obra con volumen.",
+    "Y conviene *probar* antes de fijar las piezas.",
     "¡Clase terminada! Ahora, *a practicar*."
    ],
    "items": [
     [
      "FROTAGE",
-     "copia texturas"
+     "copia relieves"
     ],
     [
      "COLLAGE",
-     "pega materiales"
+     "pega fragmentos"
     ],
     [
      "ENSAMBLAJE",
-     "tres dimensiones"
+     "une en volumen"
     ],
     [
-     "COMBINAR",
-     "según el resultado"
+     "PROBAR",
+     "antes de fijar"
     ]
    ],
    "fin": {

@@ -6,62 +6,76 @@
  "sub": "Arte y Comunicación I · Misión 3 · Nivel 4",
  "escenas": [
   {
-   "t": "noticia",
-   "cinta": "PALETA",
-   "titular": "Cinco colores alcanzan",
-   "bajada": "Para pintar casi todo",
-   "emoji": "🎨",
-   "titulo": "LA PALETA",
-   "sub": "propia",
+   "t": "historia",
    "voz": [
-    "Noticia: cinco colores alcanzan.",
-    "Alcanzan para pintar casi cualquier cosa.",
-    "Hoy: *una paleta propia*."
-   ]
+    "Juli armó un fanzine y usó todos sus marcadores en la tapa.",
+    "Quedó tan cargada que nadie lograba leer el título principal.",
+    "Hoy: *armar una paleta con propósito*."
+   ],
+   "personaje": {
+    "nombre": "Juli",
+    "emoji": "🧑‍🎨"
+   },
+   "lugar": "📓",
+   "lineas": [
+    "Usó todos los marcadores",
+    "Y el título se perdió"
+   ],
+   "titulo": "UNA PALETA PROPIA",
+   "sub": "pocos colores, bien elegidos"
   },
   {
    "t": "definicion",
-   "palabra": "Paleta",
-   "texto": "Colores elegidos para una obra",
-   "emoji": "🎨",
    "voz": [
-    "Una *paleta* es un conjunto limitado de colores.",
-    "Se eligen para una obra."
-   ]
+    "Una *paleta* es un grupo reducido de colores elegidos para una obra.",
+    "Tener pocos ayuda a que todas las partes parezcan relacionadas."
+   ],
+   "palabra": "Paleta",
+   "texto": "Grupo reducido de colores elegidos para una obra",
+   "emoji": "🎨"
   },
   {
-   "t": "pasos",
-   "titulo": "PASOS",
-   "items": [
+   "t": "linea",
+   "voz": [
+    "Primero pensás el *propósito*: qué querés que sienta quien mire.",
+    "Segundo, elegís el color *dominante*, que va a ocupar más lugar.",
+    "Tercero, sumás uno o dos *apoyos* que lo acompañen.",
+    "Cuarto, reservás un *acento* para una zona muy chica."
+   ],
+   "titulo": "ORDEN PARA ARMARLA",
+   "eventos": [
     {
+     "fecha": "1",
      "txt": "Propósito",
      "emoji": "🎯"
     },
     {
+     "fecha": "2",
      "txt": "Dominante",
-     "emoji": "🟧"
-    },
-    {
-     "txt": "Apoyos",
      "emoji": "🟪"
     },
     {
+     "fecha": "3",
+     "txt": "Apoyos",
+     "emoji": "🤝"
+    },
+    {
+     "fecha": "4",
      "txt": "Acento",
      "emoji": "✨"
     }
-   ],
-   "voz": [
-    "Cuatro pasos.",
-    "El *propósito*.",
-    "El *dominante*.",
-    "Los *apoyos*.",
-    "Y el *acento*."
    ]
   },
   {
    "t": "barras",
-   "titulo": "CUÁNTO DE CADA COLOR",
-   "unidad": "%",
+   "voz": [
+    "Estas cantidades sirven como orientación, y podés cambiarlas según tu idea.",
+    "El *dominante* ocupa cerca de sesenta de cada cien partes.",
+    "Los *apoyos* juntos suman alrededor de treinta partes.",
+    "Y el *acento* se queda con unas diez, no mucho más."
+   ],
+   "titulo": "REPARTO ORIENTATIVO",
+   "unidad": "partes",
    "items": [
     {
      "txt": "Dominante",
@@ -75,72 +89,192 @@
      "txt": "Acento",
      "valor": 10
     }
-   ],
-   "voz": [
-    "Las proporciones.",
-    "El *dominante*: sesenta por ciento.",
-    "Los *apoyos*: treinta.",
-    "Y el *acento*: diez por ciento."
    ]
   },
   {
-   "t": "antesdespues",
-   "antes": {
-    "cab": "SIN PRUEBA",
-    "emoji": "😬",
-    "texto": "Se arruina la obra final"
-   },
-   "despues": {
-    "cab": "CON PRUEBA",
-    "emoji": "😊",
-    "texto": "Se ajusta en una hoja aparte"
-   },
+   "t": "unir",
    "voz": [
-    "Antes de pintar, *probá*. Sin prueba, se *arruina* la obra.",
-    "Con prueba, se *ajusta* en una hoja aparte."
+    "Cada color de la paleta cumple una tarea diferente.",
+    "El *dominante* marca el clima general de la obra.",
+    "El *apoyo* suma variedad sin quitarle el primer lugar.",
+    "Y el *acento* atrae la mirada hacia un punto concreto."
+   ],
+   "titulo": "QUÉ HACE CADA COLOR",
+   "pares": [
+    [
+     "Dominante",
+     "Marca el clima"
+    ],
+    [
+     "Apoyo",
+     "Suma variedad"
+    ],
+    [
+     "Acento",
+     "Atrae la mirada"
+    ]
+   ]
+  },
+  {
+   "t": "pasos",
+   "voz": [
+    "Resolvamos el caso: Juli quiere rehacer la tapa de su fanzine.",
+    "Su propósito es que la tapa tenga un clima *nocturno*.",
+    "Elige un azul oscuro para que domine casi toda la superficie.",
+    "Como apoyos suma un violeta y un gris azulado, sin exagerar.",
+    "Y deja el *amarillo* solamente para el título, que ahora se lee."
+   ],
+   "titulo": "LA TAPA DEL FANZINE DE JULI",
+   "items": [
+    {
+     "txt": "Propósito: que parezca nocturno.",
+     "emoji": "1️⃣"
+    },
+    {
+     "txt": "Dominante: azul oscuro.",
+     "emoji": "2️⃣"
+    },
+    {
+     "txt": "Apoyos: violeta y gris azulado.",
+     "emoji": "3️⃣"
+    },
+    {
+     "txt": "Acento: amarillo solo en el título.",
+     "emoji": "4️⃣"
+    }
+   ]
+  },
+  {
+   "t": "flujo",
+   "voz": [
+    "Pintás muestras en una hoja aparte, una pegada a la otra.",
+    "Mirás el conjunto y buscás si algo molesta o se pierde.",
+    "Cambiás *una sola cosa*, así sabés qué produjo la diferencia.",
+    "Y anotás las mezclas para poder repetirlas más tarde."
+   ],
+   "titulo": "PROBAR ANTES DE PINTAR",
+   "items": [
+    {
+     "txt": "Hoja aparte",
+     "emoji": "📄"
+    },
+    {
+     "txt": "Mirar el conjunto",
+     "emoji": "👀"
+    },
+    {
+     "txt": "Cambiar una cosa",
+     "emoji": "🔧"
+    },
+    {
+     "txt": "Anotar",
+     "emoji": "📝"
+    }
+   ]
+  },
+  {
+   "t": "balanza",
+   "voz": [
+    "¿Qué conviene más para que una tapa se vea ordenada?",
+    "De un lado, pocos colores con papeles claros pesa bastante más.",
+    "Del otro, usar todo con igual fuerza hace que nada se destaque."
+   ],
+   "izq": {
+    "cab": "ORDENA",
+    "items": [
+     "Pocos colores",
+     "Papeles claros"
+    ]
+   },
+   "der": {
+    "cab": "CONFUNDE",
+    "items": [
+     "Todo fuerte",
+     "Sin ensayo"
+    ]
+   },
+   "gana": "izq"
+  },
+  {
+   "t": "quiz4",
+   "voz": [
+    "Quiz: un cartel tiene cien partes, sesenta dominantes y treinta de apoyo.",
+    "Pensá cuántas partes quedan para el acento.",
+    "Quedan *diez* partes, porque sesenta más treinta son noventa."
+   ],
+   "pregunta": "100 partes: 60 dominante y 30 apoyo. ¿Acento?",
+   "opciones": [
+    "10",
+    "30",
+    "40",
+    "90"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores que desarman una paleta.",
+    "*Elegir colores* antes de saber qué querés transmitir con la obra.",
+    "Poner el *acento* en todas partes, así deja de llamar la atención.",
+    "Y *pintar sin probar* antes la combinación en una hoja aparte."
+   ],
+   "items": [
+    {
+     "mal": "Elegir antes de tener un propósito",
+     "bien": "Primero la intención"
+    },
+    {
+     "mal": "Acento por todas partes",
+     "bien": "Solo en poco lugar"
+    },
+    {
+     "mal": "Pintar sin probar",
+     "bien": "Ensayar en otra hoja"
+    }
    ]
   },
   {
    "t": "pregunta",
-   "pregunta": "Antes de pintar la obra final conviene…",
-   "opciones": [
-    "Probar en una hoja",
-    "Usar todos los colores",
-    "Pintar sin pensar"
-   ],
-   "correcta": 0,
    "voz": [
-    "Te toca: antes de pintar.",
-    "¿Probar en una hoja, usar todos los colores o pintar sin pensar?",
-    "*Probar en una hoja*."
-   ]
+    "Te toca: querés que el nombre de tu banda resalte en un parche.",
+    "¿Usás el acento, el mismo color del fondo o todos juntos?",
+    "Conviene el *acento*, porque es distinto del resto y aparece poco."
+   ],
+   "pregunta": "Querés que el nombre de tu banda resalte. ¿Qué color usás ahí?",
+   "opciones": [
+    "El acento",
+    "El mismo del fondo",
+    "Todos juntos"
+   ],
+   "correcta": 0
   },
   {
    "t": "resumen",
    "voz": [
-    "Repasemos.",
-    "La *paleta* es limitada.",
-    "Se arma con *propósito*.",
-    "Se *prueba* antes.",
-    "Y se respetan las *proporciones*.",
+    "Repasemos para cerrar la misión.",
+    "El *propósito* se define antes de elegir cualquier color.",
+    "Hay un dominante, algunos apoyos y un *acento*.",
+    "El *ensayo* se hace en una hoja aparte antes de pintar.",
+    "Y conviene probar *un cambio* por vez.",
     "¡Clase terminada! Ahora, *a practicar*."
    ],
    "items": [
     [
-     "PALETA",
-     "pocos colores"
+     "PROPÓSITO",
+     "primero"
     ],
     [
-     "PASOS",
-     "propósito a acento"
+     "REPARTO",
+     "tres papeles"
     ],
     [
-     "PRUEBA",
-     "hoja aparte"
+     "ENSAYO",
+     "antes de pintar"
     ],
     [
-     "PROPORCIÓN",
-     "dominante grande"
+     "UN CAMBIO",
+     "por vez"
     ]
    ],
    "fin": {

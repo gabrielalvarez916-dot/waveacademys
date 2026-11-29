@@ -7,70 +7,67 @@
  "escenas": [
   {
    "t": "noticia",
-   "cinta": "TEXTURA",
-   "titular": "Una hoja de papel",
-   "bajada": "Puede ser rugosa o lisa",
-   "emoji": "📄",
-   "titulo": "TEXTURAS",
-   "sub": "visuales y táctiles",
    "voz": [
-    "Noticia: una hoja de papel puede ser rugosa o lisa.",
-    "Todo depende de su textura.",
-    "Hoy: *texturas visuales y táctiles*."
-   ]
+    "Noticia: podés sentir una superficie antes de llegar a tocarla.",
+    "Tus ojos recuerdan cómo se sienten muchas de las cosas.",
+    "Hoy: *texturas táctiles y visuales*."
+   ],
+   "cinta": "ARTE",
+   "titular": "La vista también toca",
+   "bajada": "O eso parece",
+   "emoji": "✋",
+   "titulo": "TEXTURAS",
+   "sub": "lo que se toca y se ve"
   },
   {
    "t": "definicion",
-   "palabra": "Textura",
-   "texto": "Aspecto de una superficie",
-   "emoji": "🧶",
    "voz": [
-    "La *textura* es el aspecto de una superficie.",
-    "Puede ser lisa, rugosa, suave o áspera."
-   ]
+    "La *textura* es la cualidad de una superficie, como lo liso o lo rugoso.",
+    "La reconocemos con las manos y muchas veces también con la mirada."
+   ],
+   "palabra": "Textura",
+   "texto": "Cualidad de una superficie que se toca o se ve",
+   "emoji": "🧶"
   },
   {
-   "t": "venn",
-   "a": "TÁCTIL",
-   "b": "VISUAL",
-   "itemsA": [
-    "Se toca",
-    "Lana"
-   ],
-   "itemsB": [
-    "Se ve",
-    "Dibujo de lana"
-   ],
-   "ambos": [
-    "Es textura"
-   ],
+   "t": "comparar",
    "voz": [
-    "Dos tipos de textura.",
-    "La *táctil*: se toca.",
-    "La *visual*: se ve.",
-    "Y las dos son *textura*."
-   ]
+    "Distinguimos dos maneras en que una textura puede aparecer.",
+    "La *táctil* tiene un relieve real que tus dedos pueden sentir.",
+    "La *visual* parece tenerlo, aunque la superficie sea completamente plana."
+   ],
+   "a": {
+    "cab": "TÁCTIL",
+    "texto": "Tiene relieve real",
+    "emoji": "✋"
+   },
+   "b": {
+    "cab": "VISUAL",
+    "texto": "Lo aparenta",
+    "emoji": "👁️"
+   },
+   "signo": "vs"
   },
   {
    "t": "zoom",
+   "voz": [
+    "Mirá un pulóver. Desde lejos parece de un color liso y parejo.",
+    "Si te acercás, empezás a distinguir las filas del tejido.",
+    "Y muy de cerca aparecen los hilos, cruzados y con pelitos."
+   ],
    "niveles": [
     {
-     "emoji": "🌳",
-     "txt": "Un tronco"
+     "emoji": "🧥",
+     "txt": "De lejos: liso"
     },
     {
-     "emoji": "🪵",
-     "txt": "Su corteza"
+     "emoji": "🧶",
+     "txt": "Cerca: filas"
     },
     {
      "emoji": "🔍",
-     "txt": "Sus relieves"
+     "txt": "Muy cerca: hilos"
     }
-   ],
-   "voz": [
-    "Mirá de cerca. Un *tronco*.",
-    "Su *corteza*.",
-    "Y sus *relieves*."
    ]
   },
   {
@@ -97,108 +94,150 @@
     }
    ],
    "voz": [
-    "Mirá seis texturas visuales.",
+    "Mirá estas texturas dibujadas: todas son *visuales*.",
     "La *rugosa*, hecha con trazos cortos.",
     "La *punteada*, hecha con puntos.",
     "Y la *ondulada*, con líneas curvas."
    ]
   },
   {
-   "t": "pasos",
-   "titulo": "DESCRIBIR",
-   "items": [
-    {
-     "txt": "Papel arrugado: rugoso, con relieves.",
-     "emoji": "1️⃣"
-    },
-    {
-     "txt": "Vidrio: liso y frío.",
-     "emoji": "2️⃣"
-    },
-    {
-     "txt": "Cada una se puede dibujar con líneas distintas.",
-     "emoji": "3️⃣"
-    },
-    {
-     "txt": "Una transmite aspereza y la otra transparencia.",
-     "emoji": "4️⃣"
-    }
-   ],
+   "t": "unir",
    "voz": [
-    "Resolvamos un caso: Tenés una hoja de papel arrugada y una de vidrio. ¿Cómo describís sus texturas?",
-    "Papel arrugado: rugoso, con relieves.",
-    "Vidrio: liso y frío.",
-    "Cada una se puede dibujar con líneas distintas.",
-    "Una transmite aspereza y la otra transparencia."
+    "Para describir una superficie sirven palabras bien precisas.",
+    "Un *vidrio* de ventana se puede describir como pulido.",
+    "Una *esponja* es porosa, porque está llena de agujeritos.",
+    "Y un *cepillo* resulta pinchudo cuando apoyás la mano."
+   ],
+   "titulo": "PALABRAS PARA DESCRIBIR",
+   "pares": [
+    [
+     "Vidrio",
+     "Pulido"
+    ],
+    [
+     "Esponja",
+     "Porosa"
+    ],
+    [
+     "Cepillo",
+     "Pinchudo"
+    ]
    ]
   },
   {
-   "t": "consejo",
-   "texto": "Acercate al objeto: las texturas se descubren cuando mirás con atención.",
-   "emoji": "💡",
+   "t": "pasos",
    "voz": [
-    "Un consejo: Acercate al objeto: las texturas se descubren cuando mirás con atención."
+    "Resolvamos un caso: querés dibujar la cáscara de un ananá en papel liso.",
+    "Primero lo mirás de cerca para descubrir qué forma se repite.",
+    "Trazás líneas diagonales que se cruzan y van armando *rombos*.",
+    "En el centro de cada rombo sumás una puntita pequeña.",
+    "Y cambiás un poco el tamaño y la presión para que parezca real."
+   ],
+   "titulo": "DIBUJAR LA CÁSCARA DE UN ANANÁ",
+   "items": [
+    {
+     "txt": "Mirar de cerca el ananá.",
+     "emoji": "1️⃣"
+    },
+    {
+     "txt": "Trazar rombos cruzando diagonales.",
+     "emoji": "2️⃣"
+    },
+    {
+     "txt": "Sumar una puntita en cada rombo.",
+     "emoji": "3️⃣"
+    },
+    {
+     "txt": "Variar el tamaño y la presión.",
+     "emoji": "4️⃣"
+    }
+   ]
+  },
+  {
+   "t": "vof",
+   "voz": [
+    "¿Verdadero o falso? Un dibujo con mucha textura siempre raspa al tocarlo.",
+    "Pensalo un momento antes de responder.",
+    "*Falso*. Puede ser totalmente plano y solamente aparentar ese relieve."
+   ],
+   "afirmacion": "Un dibujo con textura siempre raspa",
+   "emoji": "🖍️",
+   "verdadero": false,
+   "explicacion": "Puede ser plano y solo aparentarla"
+  },
+  {
+   "t": "consejo",
+   "voz": [
+    "Un consejo: tocá y mirá el objeto antes de elegir las marcas."
+   ],
+   "titulo": "ANTES DE DIBUJAR",
+   "texto": "Tocá y mirá el objeto antes de elegir las marcas",
+   "emoji": "💡"
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores para evitar con las texturas.",
+    "*Confundir* la textura con el color, cuando habla de la superficie.",
+    "Creer que todo lo que *parece* rugoso tiene relieve de verdad.",
+    "Y dibujar marcas *idénticas*, sin variar su tamaño ni su presión."
+   ],
+   "items": [
+    {
+     "mal": "Confundir textura con color",
+     "bien": "Es la superficie"
+    },
+    {
+     "mal": "Creer que todo lo visual tiene relieve",
+     "bien": "Puede ser plano"
+    },
+    {
+     "mal": "Repetir marcas idénticas",
+     "bien": "Variar tamaño y presión"
+    }
    ]
   },
   {
    "t": "pregunta",
-   "pregunta": "La textura visual…",
+   "voz": [
+    "Te toca: una foto muestra arena, impresa en un papel liso.",
+    "¿La textura es visual, es táctil con granos o no hay ninguna?",
+    "Es *visual*: la arena se ve, pero el papel no tiene granos."
+   ],
+   "pregunta": "Una foto muestra arena y el papel es liso. ¿Qué textura tiene?",
    "opciones": [
-    "Se ve sin tocar",
-    "Solo se toca",
-    "No existe"
+    "Visual",
+    "Táctil con granos",
+    "Ninguna"
    ],
-   "correcta": 0,
-   "voz": [
-    "Te toca: la textura visual.",
-    "¿Se ve sin tocar, solo se toca o no existe?",
-    "*Se ve sin tocar*."
-   ]
-  },
-  {
-   "t": "errores",
-   "items": [
-    {
-     "mal": "Una sola línea para todo",
-     "bien": "Líneas distintas"
-    },
-    {
-     "mal": "Creer que solo se toca",
-     "bien": "También se ve"
-    }
-   ],
-   "voz": [
-    "Errores típicos.",
-    "Usar *una sola línea* para todas las texturas.",
-    "Y creer que la textura *solo se toca*."
-   ]
+   "correcta": 0
   },
   {
    "t": "resumen",
    "voz": [
-    "Repasemos.",
-    "La *textura* es el aspecto de la superficie.",
-    "Hay *táctil* y *visual*.",
-    "Se puede *dibujar*.",
-    "Y también transmite *ideas*.",
+    "Repasemos antes de pasar a practicar.",
+    "La *textura* es una cualidad de las superficies.",
+    "La *táctil* tiene un relieve que se puede sentir.",
+    "La *visual* lo aparenta sobre una superficie que puede ser lisa.",
+    "Y para dibujarla repetís *marcas* con variaciones.",
     "¡Clase terminada! Ahora, *a practicar*."
    ],
    "items": [
     [
      "TEXTURA",
-     "aspecto de la superficie"
+     "la superficie"
     ],
     [
      "TÁCTIL",
-     "se toca"
+     "relieve real"
     ],
     [
      "VISUAL",
-     "se ve"
+     "lo aparenta"
     ],
     [
-     "MENSAJE",
-     "sugiere ideas"
+     "MARCAS",
+     "se repiten"
     ]
    ],
    "fin": {

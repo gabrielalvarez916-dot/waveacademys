@@ -6,27 +6,58 @@
  "sub": "Arte y Comunicación I · Misión 4 · Nivel 4",
  "escenas": [
   {
-   "t": "reto",
-   "texto": "¿Cómo se llama la obra que combina varias técnicas?",
-   "segundos": 6,
-   "respuesta": "Técnica mixta",
-   "emoji": "🎨",
-   "titulo": "TÉCNICA MIXTA",
-   "sub": "combinar para crear",
+   "t": "chat",
    "voz": [
-    "Desafío: ¿cómo se llama la obra que combina varias técnicas? Seis segundos.",
-    "Técnica mixta.",
-    "Hoy: *combinar técnicas*."
-   ]
+    "Te escribe Cami: quiere hacer una obra que muestre la lluvia.",
+    "Le preguntás si piensa usar solamente un lápiz negro.",
+    "Responde que quiere pintura, hilos y recortes, todo junto.",
+    "Hoy: *dibujar y pintar con técnica mixta*."
+   ],
+   "contacto": {
+    "nombre": "Cami",
+    "emoji": "🙋"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "Quiero hacer una obra de lluvia 🌧️"
+    },
+    {
+     "yo": true,
+     "txt": "¿Solo con lápiz?"
+    },
+    {
+     "yo": false,
+     "txt": "No: pintura, hilos y recortes"
+    }
+   ],
+   "titulo": "TÉCNICA MIXTA",
+   "sub": "sumar sin amontonar"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "La *técnica mixta* combina distintas técnicas o materiales en una misma obra.",
+    "Podés sumar color, textura y volumen según lo que pida tu idea."
+   ],
+   "palabra": "Técnica mixta",
+   "texto": "Combinar técnicas o materiales en una obra",
+   "emoji": "🧩"
   },
   {
    "t": "linea",
-   "titulo": "ORDEN DE TRABAJO",
+   "voz": [
+    "Primero resolvés el *fondo*, que ocupa las zonas más grandes.",
+    "Después sumás las *texturas* y esperás a que se sequen.",
+    "Más adelante dibujás las *formas* que tienen que verse arriba.",
+    "Y al final agregás los *detalles* pequeños."
+   ],
+   "titulo": "UNA GUÍA POR CAPAS",
    "eventos": [
     {
      "fecha": "1",
      "txt": "Fondo",
-     "emoji": "🎨"
+     "emoji": "🟦"
     },
     {
      "fecha": "2",
@@ -35,90 +66,195 @@
     },
     {
      "fecha": "3",
-     "txt": "Dibujo",
-     "emoji": "✏️"
+     "txt": "Formas",
+     "emoji": "✒️"
     },
     {
      "fecha": "4",
      "txt": "Detalles",
      "emoji": "✨"
     }
+   ]
+  },
+  {
+   "t": "pasos",
+   "voz": [
+    "Resolvamos el caso: armemos paso a paso la obra de lluvia de Cami.",
+    "Primero pinta todo el cielo con una acuarela de tono gris.",
+    "Después espera hasta que el papel esté *completamente* seco.",
+    "Luego pega hilos plateados, inclinados, para sugerir las gotas que caen.",
+    "Y al final dibuja con tinta unos paraguas en la parte baja."
    ],
-   "voz": [
-    "Las capas de una técnica mixta. Primero, el *fondo*.",
-    "Después, las *texturas*.",
-    "Luego, el *dibujo*.",
-    "Y al final, los *detalles*."
-   ]
-  },
-  {
-   "t": "balanza",
-   "izq": {
-    "cab": "MUCHAS TEXTURAS",
-    "items": [
-     "Obra cargada"
-    ]
-   },
-   "der": {
-    "cab": "UNA DOMINA",
-    "items": [
-     "Obra clara"
-    ]
-   },
-   "gana": "der",
-   "voz": [
-    "El *equilibrio* de texturas.",
-    "Muchas texturas cargan la obra.",
-    "Con una dominante, la obra se ve *clara*."
-   ]
-  },
-  {
-   "t": "bloques",
-   "titulo": "AL TERMINAR",
+   "titulo": "LA LLUVIA DE CAMI",
    "items": [
     {
-     "cab": "IDEA",
-     "txt": "¿Se entiende?"
+     "txt": "Pintar un cielo gris con acuarela.",
+     "emoji": "1️⃣"
     },
     {
-     "cab": "EQUILIBRIO",
-     "txt": "¿Está parejo?"
+     "txt": "Esperar que seque por completo.",
+     "emoji": "2️⃣"
     },
     {
-     "cab": "SECADO",
-     "txt": "¿Se secó todo?"
+     "txt": "Pegar hilos plateados como gotas.",
+     "emoji": "3️⃣"
+    },
+    {
+     "txt": "Dibujar paraguas con tinta.",
+     "emoji": "4️⃣"
     }
-   ],
+   ]
+  },
+  {
+   "t": "prediccion",
    "voz": [
-    "Qué revisar al terminar.",
-    "La *idea*.",
-    "El *equilibrio*.",
-    "Y el *secado*."
+    "¿Qué pasa si pegás los hilos mientras la acuarela sigue mojada?",
+    "Elegí: ¿queda todo firme o puede mancharse y despegarse?",
+    "Puede *mancharse* o despegarse, así que conviene esperar el secado."
+   ],
+   "pregunta": "Si pegás sobre la acuarela todavía mojada…",
+   "a": {
+    "txt": "Queda firme y prolijo",
+    "emoji": "✅"
+   },
+   "b": {
+    "txt": "Puede mancharse o despegarse",
+    "emoji": "⚠️"
+   },
+   "correcta": "b",
+   "resultado": "Conviene esperar el secado"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "El *equilibrio* es repartir los elementos sin que una zona pese demasiado.",
+    "No exige copiar un lado en el otro: se puede compensar."
+   ],
+   "palabra": "Equilibrio",
+   "texto": "Reparto de elementos sin que una zona pese demasiado",
+   "emoji": "⚖️"
+  },
+  {
+   "t": "causas",
+   "voz": [
+    "¿Para qué sirve dejar una parte de la obra sin ninguna textura?",
+    "En ese lugar la mirada puede *descansar* un momento.",
+    "Por contraste, las superficies con relieve se notan mucho más.",
+    "Y suele ser más fácil entender cuál es la idea principal."
+   ],
+   "causa": {
+    "txt": "Una zona lisa",
+    "emoji": "⬜"
+   },
+   "items": [
+    {
+     "txt": "La mirada descansa",
+     "emoji": "😌"
+    },
+    {
+     "txt": "Lo rugoso resalta",
+     "emoji": "🧱"
+    },
+    {
+     "txt": "La idea se entiende",
+     "emoji": "💡"
+    }
+   ]
+  },
+  {
+   "t": "dilema",
+   "voz": [
+    "Cami tiene que decidir qué hacer con el último espacio libre de su obra.",
+    "Si lo llena con más recortes, las gotas dejan de distinguirse.",
+    "Si lo deja tranquilo, la lluvia se entiende y la mirada descansa."
+   ],
+   "situacion": "Queda un espacio libre en la obra",
+   "emoji": "🌧️",
+   "a": {
+    "txt": "Llenarlo de recortes",
+    "consecuencia": "Las gotas se pierden",
+    "emoji": "🗞️"
+   },
+   "b": {
+    "txt": "Dejarlo tranquilo",
+    "consecuencia": "La lluvia se entiende",
+    "emoji": "☁️"
+   }
+  },
+  {
+   "t": "flujo",
+   "voz": [
+    "Primero la apoyás y la mirás desde unos pasos más atrás.",
+    "Después comprobás con cuidado que nada esté flojo o despegado.",
+    "También esperás hasta que no quede ninguna parte *húmeda*.",
+    "Y le preguntás a otra persona qué entiende al verla."
+   ],
+   "titulo": "ANTES DE ENTREGAR",
+   "items": [
+    {
+     "txt": "Alejarse",
+     "emoji": "🚶"
+    },
+    {
+     "txt": "Tocar uniones",
+     "emoji": "🤏"
+    },
+    {
+     "txt": "Ver el secado",
+     "emoji": "⏳"
+    },
+    {
+     "txt": "Pedir otra mirada",
+     "emoji": "👥"
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores que complican una obra mixta.",
+    "*Sumar materiales* sin una idea clara termina amontonando todo.",
+    "*Apurar el secado* puede manchar o despegar lo que ya hiciste.",
+    "Y *llenar cada rincón* no deja que nada se destaque."
+   ],
+   "items": [
+    {
+     "mal": "Agregar de todo sin una idea",
+     "bien": "Cada material con un porqué"
+    },
+    {
+     "mal": "No respetar el secado",
+     "bien": "Esperar entre capas"
+    },
+    {
+     "mal": "Llenar cada rincón",
+     "bien": "Dejar zonas tranquilas"
+    }
    ]
   },
   {
    "t": "pregunta",
-   "pregunta": "Para destacar las texturas conviene…",
-   "opciones": [
-    "Dejar una zona lisa",
-    "Llenar todo",
-    "No pensar"
-   ],
-   "correcta": 0,
    "voz": [
-    "Te toca: destacar texturas.",
-    "¿Dejar una zona lisa, llenar todo o no pensar?",
-    "*Dejar una zona lisa*."
-   ]
+    "Te toca: querés que unas líneas negras se vean arriba de todo.",
+    "¿Las hacés al final, antes del fondo o debajo de un recorte?",
+    "Conviene hacerlas *al final*, cuando las capas de abajo están secas."
+   ],
+   "pregunta": "Querés líneas negras visibles arriba de todo. ¿Cuándo las hacés?",
+   "opciones": [
+    "Al final, con todo seco",
+    "Antes del fondo",
+    "Debajo de un recorte"
+   ],
+   "correcta": 0
   },
   {
    "t": "resumen",
    "voz": [
-    "Repasemos.",
-    "La *técnica mixta* combina.",
-    "Se trabaja por *capas*.",
-    "Una textura *domina*.",
-    "Y se *revisa* al terminar.",
+    "Repasemos para cerrar la misión.",
+    "La técnica *mixta* combina técnicas o materiales distintos.",
+    "Las *capas* necesitan su tiempo de secado entre una y otra.",
+    "El *equilibrio* se logra sin amontonar todo en un lugar.",
+    "Y conviene *revisar* con calma antes de entregar.",
     "¡Clase terminada! Ahora, *a practicar*."
    ],
    "items": [
@@ -128,15 +264,15 @@
     ],
     [
      "CAPAS",
-     "fondo a detalles"
+     "con secado"
     ],
     [
      "EQUILIBRIO",
-     "una domina"
+     "sin amontonar"
     ],
     [
      "REVISAR",
-     "idea y secado"
+     "antes de entregar"
     ]
    ],
    "fin": {
