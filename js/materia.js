@@ -592,6 +592,26 @@
 
   function consigna(x) { return typeof x === 'string' ? x : (x && (x.consigna || x.texto)) || ''; }
 
+  function actividadCarpetaHtml(x, i) {
+    if (!x || typeof x !== 'object' || x.tipo !== 'produccion') {
+      return '<li>' + esc(consigna(x)) + '</li>';
+    }
+    var imagen = x.ejemplo_png_base64
+      ? '<figure class="cp-produccion-ejemplo"><img src="data:image/png;base64,' + x.ejemplo_png_base64 + '" alt="' + esc(x.ejemplo_alt || 'Ejemplo visual de la técnica') + '"><figcaption>' + esc(x.ejemplo_pie || 'Ejemplo orientativo: observá la técnica, no lo copies literalmente.') + '</figcaption></figure>'
+      : '';
+    var pasos = Array.isArray(x.pasos) ? x.pasos : [];
+    var materiales = Array.isArray(x.materiales) ? x.materiales : [];
+    return '<li class="cp-produccion"><div class="cp-produccion-etq">PRODUCCIÓN ARTÍSTICA</div>' +
+      '<h4>' + esc(x.titulo || 'Tu producción') + '</h4>' +
+      '<section><b>Qué vas a crear</b><p>' + esc(x.que_vas_a_crear || consigna(x)) + '</p></section>' +
+      (imagen ? '<section><b>Mirá el ejemplo</b>' + imagen + '</section>' : '') +
+      (pasos.length ? '<section><b>Cómo hacerlo</b><ol>' + pasos.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ol></section>' : '') +
+      (materiales.length ? '<section><b>Materiales</b><p>' + materiales.map(esc).join(' · ') + '</p></section>' : '') +
+      '<section class="cp-produccion-consigna"><b>Tu producción</b><p>' + esc(x.consigna || 'Realizá tu trabajo en una hoja de dibujo.') + '</p></section>' +
+      (x.detalle ? '<section class="cp-produccion-detalle"><b>Un detalle para pensar</b><p>' + esc(x.detalle) + '</p></section>' : '') +
+      '</li>';
+  }
+
   // Hoja de carpeta común a todas las materias: el trabajo se realiza en papel, no en Wave.
   function hojaCarpetaHtml(f) {
     var p = D.pasos[f.l.id] || {}, pdf = p.pdf || {}, items = pdf.carpeta || [];
@@ -601,7 +621,7 @@
       '<section class="cp-hoja-seccion cp-titulo"><small>1 · TÍTULO</small><h2>' + esc(f.l.titulo || 'Actividad') + '</h2><p>Copiá el título en una hoja de tu carpeta.</p></section>' +
       '<section class="cp-hoja-seccion cp-importante"><small>2 · IDEAS IMPORTANTES</small><h3>¿Qué tenés que recordar?</h3><p>Antes de resolver, anotá en tu carpeta las definiciones, explicaciones, reglas, fórmulas o datos importantes que aprendiste en esta lección. Podés volver a consultar la clase y el material de estudio.</p><div class="cp-renglones" aria-hidden="true"><i></i><i></i><i></i></div></section>' +
       '<section class="cp-hoja-seccion cp-ejercicios"><small>3 · ACTIVIDADES</small><h3>Resolvé en tu carpeta</h3><p>Copiá o resolvé cada consigna en papel. Mostrá los procedimientos cuando corresponda.</p><ol>' +
-      items.map(function (x) { return '<li>' + esc(consigna(x)) + '</li>'; }).join('') +
+      items.map(actividadCarpetaHtml).join('') +
       '</ol></section><div class="cp-hoja-pie">Revisá tus procedimientos antes de consultar las soluciones.</div>' +
       '</section><div class="cp-soluciones" data-cp-soluciones hidden></div>';
   }
