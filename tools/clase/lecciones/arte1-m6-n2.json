@@ -1,1 +1,214 @@
-{"slug": "arte1-m6-n2", "step_id": "9385be43-90f4-4278-a7b4-92c945c94d10", "materia": "Arte y Comunicación I", "titulo": "Construir con ensamblajes y materiales reutilizados", "sub": "Arte y Comunicación I · Misión 6 · Nivel 2", "escenas": [{"t": "reto", "texto": "¿Cómo se llama la obra que une partes u objetos distintos?", "segundos": 6, "respuesta": "Ensamblaje", "emoji": "🧩", "titulo": "ENSAMBLAJES", "sub": "y materiales reutilizados", "voz": ["Desafío: ¿cómo se llama la obra que une partes u objetos distintos? Seis segundos.", "Ensamblaje.", "Hoy: *ensamblajes y materiales reutilizados*."]}, {"t": "definicion", "palabra": "Ensamblaje", "texto": "Obra que une partes distintas", "emoji": "🧩", "voz": ["Un *ensamblaje* une partes u objetos distintos.", "Cada pieza aporta algo."]}, {"t": "matriz", "titulo": "CÓMO UNIR", "celdas": [{"cab": "PEGAR", "txt": "Con cola vinílica"}, {"cab": "ATAR", "txt": "Con hilo o alambre"}, {"cab": "ENCASTRAR", "txt": "Con cortes que calzan"}, {"cab": "CLAVAR", "txt": "Solo con ayuda adulta"}], "voz": ["Cuatro formas de unir.", "*Pegar*: con cola vinílica.", "*Atar*: con hilo o alambre.", "*Encastrar*: con cortes que calzan.", "Y *clavar*, solo con ayuda adulta."]}, {"t": "causas", "causa": {"txt": "Reutilizar", "emoji": "♻️"}, "items": [{"txt": "Menos residuos", "emoji": "🗑️"}, {"txt": "Ideas nuevas", "emoji": "💡"}], "voz": ["Reutilizar tiene *efectos*.", "Hay *menos residuos*.", "Y salen *ideas nuevas*."]}, {"t": "pregunta", "pregunta": "Unir con cortes que calzan es…", "opciones": ["Encastrar", "Pegar", "Clavar"], "correcta": 0, "voz": ["Te toca: unir con cortes.", "¿Encastrar, pegar o clavar?", "*Encastrar*."]}, {"t": "errores", "items": [{"mal": "Filos peligrosos", "bien": "Materiales seguros"}, {"mal": "Pegar sin probar", "bien": "Probar antes"}], "voz": ["Errores típicos.", "Usar materiales con *filos peligrosos*.", "Y *pegar sin probar* la composición."]}, {"t": "resumen", "voz": ["Repasemos.", "Un *ensamblaje* une partes.", "Se puede *pegar, atar o encastrar*.", "*Reutilizar* reduce residuos.", "Y el *mensaje* importa.", "¡Clase terminada! Ahora, *a practicar*."], "items": [["ENSAMBLAJE", "une partes"], ["UNIR", "pegar, atar, encastrar"], ["REUTILIZAR", "menos residuos"], ["MENSAJE", "con intención"]], "fin": {"titulo": "¡CLASE TERMINADA!", "sub": "Ahora, a practicar 🚀"}}]}
+{
+ "slug": "arte1-m6-n2",
+ "step_id": "9385be43-90f4-4278-a7b4-92c945c94d10",
+ "materia": "Arte y Comunicación I",
+ "titulo": "Construir con ensamblajes y materiales reutilizados",
+ "sub": "Arte y Comunicación I · Misión 6 · Nivel 2",
+ "escenas": [
+  {
+   "t": "noticia",
+   "voz": [
+    "Noticia: con cosas que iban a la basura se arman esculturas.",
+    "El secreto está en elegirlas bien y lograr que no se desarmen.",
+    "Hoy: *ensamblajes y materiales reutilizados*."
+   ],
+   "cinta": "TALLER",
+   "titular": "Del tacho a la obra",
+   "bajada": "Descartes con otra vida",
+   "emoji": "♻️",
+   "titulo": "CONSTRUIR",
+   "sub": "unir lo que ya existe"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "El *ensamblaje* es una obra con volumen que une objetos o partes.",
+    "Cada pieza llega con una forma, un color y una historia propios."
+   ],
+   "palabra": "Ensamblaje",
+   "texto": "Obra con volumen hecha uniendo objetos o partes",
+   "emoji": "🔩"
+  },
+  {
+   "t": "movil_arma",
+   "voz": [
+    "Primero se arma una estructura liviana que cuelga desde un solo punto.",
+    "Después se atan piezas distintas, cada una con su propio hilo.",
+    "Y se mueven o suman pesos hasta que no se incline."
+   ],
+   "titulo": "UN MÓVIL CON DESCARTES"
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "Al elegir cómo unir, pensá si la pieza tiene que moverse.",
+    "En una *unión fija* las dos partes quedan quietas entre sí.",
+    "En una *unión móvil*, como un lazo de hilo, una parte puede girar."
+   ],
+   "a": {
+    "cab": "UNIÓN FIJA",
+    "texto": "Las piezas no se mueven",
+    "emoji": "🧱"
+   },
+   "b": {
+    "cab": "UNIÓN MÓVIL",
+    "texto": "Las piezas pueden girar",
+    "emoji": "🌀"
+   },
+   "signo": "vs"
+  },
+  {
+   "t": "dilema",
+   "voz": [
+    "Una tapa pesada se despega aunque ya usaste bastante cola.",
+    "Si ponés mucha más cola, tarda en secar y puede caerse.",
+    "Si sumás un atado con alambre, la unión queda más firme."
+   ],
+   "situacion": "Una tapa pesada no se sostiene con cola",
+   "emoji": "🧴",
+   "a": {
+    "txt": "Poner mucha más cola",
+    "consecuencia": "Tarda y puede caerse",
+    "emoji": "💧"
+   },
+   "b": {
+    "txt": "Sumar un atado",
+    "consecuencia": "Queda más firme",
+    "emoji": "🧵"
+   }
+  },
+  {
+   "t": "pasos",
+   "voz": [
+    "Resolvamos una medusa colgante hecha con materiales que ya existían.",
+    "La idea es hablar del *plástico* que termina en el mar.",
+    "Juntamos un colador viejo y varias bolsas limpias y secas.",
+    "Atamos tiras de bolsa en los agujeros, como si fueran tentáculos.",
+    "Y la colgamos para revisar que cada *nudo* aguante bien."
+   ],
+   "titulo": "UNA MEDUSA PARA COLGAR",
+   "items": [
+    {
+     "txt": "Idea: mostrar plástico en el mar.",
+     "emoji": "1️⃣"
+    },
+    {
+     "txt": "Juntar un colador y bolsas limpias.",
+     "emoji": "2️⃣"
+    },
+    {
+     "txt": "Atar tiras a los agujeros.",
+     "emoji": "3️⃣"
+    },
+    {
+     "txt": "Colgar y revisar cada nudo.",
+     "emoji": "4️⃣"
+    }
+   ]
+  },
+  {
+   "t": "unir",
+   "voz": [
+    "Unamos cada par de materiales con una unión que les sirva.",
+    "A *dos corchos* los puede unir un palillo que entra en ambos.",
+    "Una *lata* se sujeta bien dando vueltas con alambre.",
+    "Y a *dos cartulinas* les alcanza con poca cola bien extendida."
+   ],
+   "titulo": "MATERIAL Y UNIÓN POSIBLE",
+   "pares": [
+    [
+     "Dos corchos",
+     "Un palillo que atraviesa"
+    ],
+    [
+     "Lata y alambre",
+     "Un atado"
+    ],
+    [
+     "Dos cartulinas",
+     "Cola en poca cantidad"
+    ]
+   ]
+  },
+  {
+   "t": "consejo",
+   "voz": [
+    "Un consejo: lavá, secá y revisá cada material antes de empezar."
+   ],
+   "titulo": "ANTES DE EMPEZAR",
+   "texto": "Lavá, secá y revisá que ningún material tenga filo ni restos peligrosos",
+   "emoji": "💡"
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores que le quitan fuerza a un ensamblaje.",
+    "*Juntar sin una idea* puede dejar un montón difícil de entender.",
+    "*Fijar enseguida* te impide descubrir una posición mejor.",
+    "Y si *no revisás* las uniones, la obra se puede desarmar."
+   ],
+   "items": [
+    {
+     "mal": "Juntar cosas sin una idea",
+     "bien": "Elegir con intención"
+    },
+    {
+     "mal": "Fijar todo enseguida",
+     "bien": "Probar posiciones"
+    },
+    {
+     "mal": "No revisar las uniones",
+     "bien": "Mover con cuidado"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Te toca: querés que tu obra hable del consumo de bebidas.",
+    "¿Te ayudan más los envases, las hojas secas o las piedras?",
+    "Ayudan los *envases y tapas*, porque traen esa historia con ellos."
+   ],
+   "pregunta": "Querés hablar del consumo de bebidas. ¿Qué materiales ayudan más?",
+   "opciones": [
+    "Envases y tapas limpias",
+    "Hojas secas",
+    "Piedras lisas"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos las ideas de esta clase.",
+    "El *ensamblaje* une partes que ya existían.",
+    "La *unión* se elige según el peso y el movimiento.",
+    "La *seguridad* se revisa en cada material.",
+    "Y el *mensaje* gana fuerza si elegís con intención.",
+    "¡Clase terminada! Ahora, *a practicar*."
+   ],
+   "items": [
+    [
+     "ENSAMBLAJE",
+     "une partes"
+    ],
+    [
+     "UNIÓN",
+     "según la pieza"
+    ],
+    [
+     "SEGURIDAD",
+     "siempre"
+    ],
+    [
+     "MENSAJE",
+     "con intención"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

@@ -6,199 +6,223 @@
  "sub": "Arte y Comunicación I · Misión 5 · Nivel 2",
  "escenas": [
   {
-   "t": "noticia",
-   "cinta": "ENCUADRE",
-   "titular": "El mismo objeto",
-   "bajada": "Cambia según el plano",
-   "emoji": "🎥",
-   "titulo": "PLANOS Y ENCUADRES",
-   "sub": "puntos de vista",
+   "t": "historia",
    "voz": [
-    "Noticia: el mismo objeto cambia según el plano.",
-    "Y según desde dónde se mire.",
+    "Rami dibuja una historieta sobre una carrera de caracoles.",
+    "Hizo seis viñetas iguales y la carrera parece muy aburrida.",
     "Hoy: *planos, encuadres y puntos de vista*."
-   ]
-  },
-  {
-   "t": "zoom",
-   "niveles": [
-    {
-     "emoji": "🏞️",
-     "txt": "Plano general: todo el lugar"
-    },
-    {
-     "emoji": "🧍",
-     "txt": "Plano medio: de la cintura"
-    },
-    {
-     "emoji": "👁️",
-     "txt": "Primer plano: el detalle"
-    }
    ],
-   "voz": [
-    "Tres planos, cada vez más cerca. El *plano general* muestra todo el lugar.",
-    "El *plano medio*, de la cintura para arriba.",
-    "Y el *primer plano*, el detalle."
-   ]
-  },
-  {
-   "t": "comparar",
-   "a": {
-    "cab": "PICADO",
-    "texto": "Desde arriba: el objeto parece chico",
-    "emoji": "⬇️"
+   "personaje": {
+    "nombre": "Rami",
+    "emoji": "🧑‍🎨"
    },
-   "b": {
-    "cab": "CONTRAPICADO",
-    "texto": "Desde abajo: parece grande",
-    "emoji": "⬆️"
-   },
-   "signo": "vs",
-   "voz": [
-    "Dos puntos de vista.",
-    "El *picado* mira desde arriba.",
-    "El *contrapicado* mira desde abajo."
-   ]
-  },
-  {
-   "t": "imagen",
-   "src": "data:image/png;base64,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",
-   "ancho": 715,
-   "alto": 308,
-   "titulo": "PLANOS DE UNA IMAGEN",
-   "marcas": [
-    {
-     "x": 0.165,
-     "y": 0.7,
-     "txt": "Plano general"
-    },
-    {
-     "x": 0.5,
-     "y": 0.5,
-     "txt": "Plano medio"
-    },
-    {
-     "x": 0.83,
-     "y": 0.5,
-     "txt": "Primer plano"
-    }
+   "lugar": "🐌",
+   "lineas": [
+    "Dibuja una carrera de caracoles",
+    "Todas las viñetas se ven igual"
    ],
-   "voz": [
-    "Mirá la misma figura en tres planos.",
-    "En el *plano general* se ve chica.",
-    "En el *plano medio* se ve de la cintura.",
-    "Y en el *primer plano* ocupa casi todo el cuadro."
-   ]
-  },
-  {
-   "t": "quiz4",
-   "pregunta": "El recorte de la escena que mostramos es el…",
-   "opciones": [
-    "Ritmo",
-    "Encuadre",
-    "Contorno"
-   ],
-   "correcta": 1,
-   "voz": [
-    "Te toca: el recorte de la escena.",
-    "¿ritmo, encuadre, o contorno?",
-    "El *encuadre*."
-   ]
-  },
-  {
-   "t": "corrige",
-   "titulo": "ERRORES TÍPICOS",
-   "cambios": [
-    {
-     "antes": "Mismo plano siempre",
-     "despues": "Probar varios planos",
-     "motivo": ""
-    },
-    {
-     "antes": "El punto de vista no importa",
-     "despues": "Cambia el mensaje",
-     "motivo": ""
-    }
-   ],
-   "voz": [
-    "Errores típicos.",
-    "Usar *siempre el mismo plano*.",
-    "Y creer que el *punto de vista* no importa."
-   ]
+   "titulo": "PLANOS Y MIRADAS",
+   "sub": "elegir desde dónde contar"
   },
   {
    "t": "definicion",
-   "palabra": "Encuadre",
-   "texto": "Recorte de la escena que decidimos mostrar.",
-   "emoji": "📘",
    "voz": [
-    "Veamos *Encuadre*.",
-    "Recorte de la escena que decidimos mostrar."
+    "El *encuadre* es el recorte de la escena que entra en la imagen.",
+    "Al elegirlo decidís qué puede ver quien mira y qué no."
+   ],
+   "palabra": "Encuadre",
+   "texto": "Recorte de la escena que entra en la imagen",
+   "emoji": "🖼️"
+  },
+  {
+   "t": "zoom_planos",
+   "voz": [
+    "El plano *general* muestra el lugar y a quien está en él.",
+    "El plano *medio* se acerca y deja ver mejor los gestos.",
+    "El *primer plano* se concentra en la cara y su expresión.",
+    "Y el *detalle* se queda con una parte muy pequeña."
+   ],
+   "titulo": "LA CÁMARA SE ACERCA"
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "Cada distancia suele ser útil para contar algo distinto.",
+    "El *general* sirve para ubicar dónde está pasando la historia.",
+    "El *medio* acompaña bien una charla entre personajes.",
+    "Y el *primer plano* pone toda la atención en una emoción."
+   ],
+   "titulo": "PARA QUÉ SIRVE CADA PLANO",
+   "columnas": [
+    "Plano",
+    "Suele servir para"
+   ],
+   "filas": [
+    [
+     "General",
+     "Ubicar el lugar"
+    ],
+    [
+     "Medio",
+     "Seguir una charla"
+    ],
+    [
+     "Primer plano",
+     "Mostrar una emoción"
+    ]
    ]
+  },
+  {
+   "t": "camara_angulo",
+   "voz": [
+    "A la altura de los ojos, la mirada se siente de igual a igual.",
+    "En *picado* se mira desde arriba, y el personaje parece más chico.",
+    "En *contrapicado* se mira desde abajo, y parece más grande."
+   ],
+   "titulo": "DESDE DÓNDE SE MIRA"
   },
   {
    "t": "pasos",
-   "titulo": "ENCUADRAR",
+   "voz": [
+    "Resolvamos la historieta de Rami eligiendo una viñeta por vez.",
+    "Primero un plano *general* para que se conozca toda la pista.",
+    "Después un *detalle* de una antena que se estira hacia la meta.",
+    "Luego un *contrapicado* para que el puntero parezca un gigante.",
+    "Y un *primer plano* de la cara sorprendida del que viene segundo."
+   ],
+   "titulo": "LA LLEGADA DE LOS CARACOLES",
    "items": [
     {
-     "txt": "Punto de vista contrapicado, desde abajo.",
+     "txt": "General: se ve toda la pista.",
      "emoji": "1️⃣"
     },
     {
-     "txt": "Plano general para que se vea completo.",
+     "txt": "Detalle: una antena que se estira.",
      "emoji": "2️⃣"
     },
     {
-     "txt": "Dejar poco cielo para sentir su altura.",
+     "txt": "Contrapicado: el que va ganando.",
      "emoji": "3️⃣"
     },
     {
-     "txt": "Probar un boceto desde arriba para comparar.",
+     "txt": "Primer plano: la cara del segundo.",
      "emoji": "4️⃣"
     }
-   ],
-   "voz": [
-    "Resolvamos un caso: Querés mostrar un árbol enorme. ¿Qué plano y punto de vista elegís?",
-    "Punto de vista contrapicado, desde abajo.",
-    "Plano general para que se vea completo.",
-    "Dejar poco cielo para sentir su altura.",
-    "Probar un boceto desde arriba para comparar."
    ]
   },
   {
-   "t": "consejo",
-   "texto": "Antes de dibujar, decidí qué entra en el cuadro y qué se queda afuera.",
-   "emoji": "💡",
+   "t": "unir",
    "voz": [
-    "Un consejo: Antes de dibujar, decidí qué entra en el cuadro y qué se queda afuera."
+    "Unamos cada intención con una decisión que ayude a lograrla.",
+    "Para *presentar un desierto* conviene abrir con un plano general.",
+    "Para *mostrar una lágrima* conviene un plano detalle.",
+    "Y para que alguien se vea *diminuto* podés usar un picado."
+   ],
+   "titulo": "INTENCIÓN Y DECISIÓN",
+   "pares": [
+    [
+     "Presentar un desierto",
+     "Plano general"
+    ],
+    [
+     "Mostrar una lágrima",
+     "Plano detalle"
+    ],
+    [
+     "Que alguien se vea diminuto",
+     "Picado"
+    ]
    ]
+  },
+  {
+   "t": "contrarreloj",
+   "voz": [
+    "Ronda rápida: decidí qué ángulo se usa en cada situación.",
+    "Uno: mirás un hormiguero estando parado justo a su lado.",
+    "Dos: mirás una torre muy alta parado junto a la puerta.",
+    "Tres: dibujás la pileta mirando desde lo alto del trampolín."
+   ],
+   "titulo": "¿PICADO O CONTRAPICADO?",
+   "segundos": 5,
+   "items": [
+    {
+     "p": "Miro un hormiguero parado a su lado",
+     "r": "Picado"
+    },
+    {
+     "p": "Miro una torre desde su puerta",
+     "r": "Contrapicado"
+    },
+    {
+     "p": "Dibujo la pileta desde el trampolín",
+     "r": "Picado"
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores frecuentes al elegir cómo mostrar una escena.",
+    "*Repetir el mismo plano* vuelve la historia pareja y sin sorpresas.",
+    "*Cortar lo importante* sin querer hace que no se entienda.",
+    "Y el *ángulo no decide solo*: también pesan el gesto y la luz."
+   ],
+   "items": [
+    {
+     "mal": "Usar siempre el mismo plano",
+     "bien": "Variar según lo que contás"
+    },
+    {
+     "mal": "Cortar sin querer lo importante",
+     "bien": "Revisar el recorte"
+    },
+    {
+     "mal": "Creer que el ángulo decide solo",
+     "bien": "Suma con gesto y luz"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Te toca: querés que se note el miedo en los ojos.",
+    "¿Probás un primer plano, un plano general o uno entero?",
+    "Conviene el *primer plano*, porque acerca la cara y la mirada."
+   ],
+   "pregunta": "Querés que se note el miedo en los ojos de un personaje. ¿Qué plano probás?",
+   "opciones": [
+    "Primer plano",
+    "Plano general",
+    "Plano entero"
+   ],
+   "correcta": 0
   },
   {
    "t": "resumen",
    "voz": [
-    "Repasemos.",
-    "Hay planos *general, medio y primer plano*.",
-    "El *encuadre* elige qué entra.",
-    "El punto de vista puede ser *picado o contrapicado*.",
-    "Y todo cambia el *mensaje*.",
+    "Repasemos las ideas de esta clase.",
+    "El *encuadre* elige qué entra en la imagen.",
+    "Los *planos* cambian la distancia a lo que mostrás.",
+    "Los *ángulos* cambian la altura desde donde mirás.",
+    "Y tu *intención* guía cada una de esas elecciones.",
     "¡Clase terminada! Ahora, *a practicar*."
    ],
    "items": [
     [
-     "PLANOS",
-     "tres distancias"
-    ],
-    [
      "ENCUADRE",
-     "qué entra"
+     "elige"
     ],
     [
-     "PUNTO DE VISTA",
-     "arriba o abajo"
+     "PLANOS",
+     "la distancia"
     ],
     [
-     "MENSAJE",
-     "cambia con la elección"
+     "ÁNGULOS",
+     "la altura"
+    ],
+    [
+     "INTENCIÓN",
+     "guía"
     ]
    ],
    "fin": {

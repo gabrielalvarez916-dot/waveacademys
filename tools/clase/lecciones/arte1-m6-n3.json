@@ -1,1 +1,225 @@
-{"slug": "arte1-m6-n3", "step_id": "d7fac365-692a-4a07-83cd-a8d063da77e9", "materia": "Arte y Comunicación I", "titulo": "Arte con objetos cotidianos", "sub": "Arte y Comunicación I · Misión 6 · Nivel 3", "escenas": [{"t": "noticia", "cinta": "ARTE", "titular": "Una cuchara en un marco", "bajada": "Y ya parece escultura", "emoji": "🥄", "titulo": "OBJETOS COTIDIANOS", "sub": "convertidos en arte", "voz": ["Noticia: una cuchara en un marco parece una escultura.", "Cambia el contexto.", "Hoy: *objetos cotidianos convertidos en arte*."]}, {"t": "definicion", "palabra": "Objeto encontrado", "texto": "Cotidiano presentado como obra", "emoji": "🥄", "voz": ["Un *objeto encontrado* es un objeto cotidiano.", "Elegido y presentado como obra."]}, {"t": "venn", "a": "OBJETO", "b": "OBRA", "itemsA": ["Se usa todos los días", "Tiene una función"], "itemsB": ["Tiene un título", "Se muestra con intención"], "ambos": ["Una cuchara en un marco"], "voz": ["Objeto y obra.", "El *objeto* tiene una función.", "La *obra* tiene título e intención.", "Y un objeto elegido puede ser *las dos cosas*."]}, {"t": "bloques", "titulo": "TRANSFORMAR UN OBJETO", "items": [{"cab": "DESCONTEXTUALIZAR", "txt": "Sacarlo de su lugar"}, {"cab": "COMBINAR", "txt": "Unirlo con otro"}, {"cab": "MODIFICAR", "txt": "Pintar o cubrir"}], "voz": ["Tres maneras de transformarlo.", "*Descontextualizar*: sacarlo de su lugar.", "*Combinar*: unirlo con otro.", "Y *modificar*: pintarlo o cubrirlo."]}, {"t": "pregunta", "pregunta": "Sacar un objeto de su lugar habitual es…", "opciones": ["Descontextualizar", "Amasar", "Plegar"], "correcta": 0, "voz": ["Te toca: sacar un objeto de su lugar.", "¿Descontextualizar, amasar o plegar?", "*Descontextualizar*."]}, {"t": "errores", "items": [{"mal": "Un objeto cotidiano no es arte", "bien": "Puede serlo"}, {"mal": "Sin título ni base", "bien": "Mostrarlo con intención"}], "voz": ["Errores típicos.", "Creer que un objeto cotidiano *no puede ser arte*.", "Y mostrarlo *sin título* ni base."]}, {"t": "resumen", "voz": ["Repasemos.", "El *objeto encontrado* es cotidiano y elegido.", "Se elige por *forma y uso*.", "Se transforma de *tres maneras*.", "Y el *título* cuenta.", "¡Clase terminada! Ahora, *a practicar*."], "items": [["ENCONTRADO", "cotidiano y elegido"], ["ELEGIR", "forma y uso"], ["TRANSFORMAR", "tres maneras"], ["TÍTULO", "orienta la lectura"]], "fin": {"titulo": "¡CLASE TERMINADA!", "sub": "Ahora, a practicar 🚀"}}]}
+{
+ "slug": "arte1-m6-n3",
+ "step_id": "d7fac365-692a-4a07-83cd-a8d063da77e9",
+ "materia": "Arte y Comunicación I",
+ "titulo": "Arte con objetos cotidianos",
+ "sub": "Arte y Comunicación I · Misión 6 · Nivel 3",
+ "escenas": [
+  {
+   "t": "historia",
+   "voz": [
+    "Ciro encontró en un cajón unos anteojos viejos sin vidrios.",
+    "Ya no sirven para ver, pero le da pena tirarlos.",
+    "Hoy: *arte con objetos cotidianos*."
+   ],
+   "personaje": {
+    "nombre": "Ciro",
+    "emoji": "🧑"
+   },
+   "lugar": "👓",
+   "lineas": [
+    "Encontró anteojos sin vidrios",
+    "Y no quiere tirarlos"
+   ],
+   "titulo": "OBJETOS QUE HABLAN",
+   "sub": "arte con lo cotidiano"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "*Descontextualizar* es sacar un objeto de su lugar o función habitual.",
+    "Fuera de su sitio de siempre, lo miramos con más atención."
+   ],
+   "palabra": "Descontextualizar",
+   "texto": "Sacar un objeto de su lugar o función habitual",
+   "emoji": "📦"
+  },
+  {
+   "t": "cuchara_marco",
+   "voz": [
+    "En la olla, este cucharón es una herramienta para servir comida.",
+    "Solo y sin su cocina, empezamos a notar su forma.",
+    "Enmarcado y con el título Luna, invita a imaginar otra cosa."
+   ],
+   "titulo": "EL MISMO CUCHARÓN"
+  },
+  {
+   "t": "corrige",
+   "voz": [
+    "Ajustemos dos ideas que suelen aparecer sobre estas obras.",
+    "Quien no fabricó el objeto igual *decide* al elegirlo y presentarlo.",
+    "Y el *título* no es un adorno: puede orientar la mirada."
+   ],
+   "titulo": "DOS IDEAS PARA AJUSTAR",
+   "cambios": [
+    {
+     "antes": "«Si no lo fabricaste, no decidiste nada»",
+     "despues": "«Elegir y presentar son decisiones»",
+     "motivo": "también es trabajo"
+    },
+    {
+     "antes": "«El título es un adorno»",
+     "despues": "«El título orienta la mirada»",
+     "motivo": "cambia la lectura"
+    }
+   ]
+  },
+  {
+   "t": "flujo",
+   "voz": [
+    "Primero te preguntás qué *forma* tiene el objeto que elegiste.",
+    "Después pensás qué *historia* trae de su uso anterior.",
+    "Luego imaginás a qué otra cosa te *recuerda* esa forma.",
+    "Y confirmás que sea tuyo, o pedís *permiso* antes."
+   ],
+   "titulo": "PREGUNTAS PARA ELEGIR",
+   "items": [
+    {
+     "txt": "¿Qué forma tiene?",
+     "emoji": "🔷"
+    },
+    {
+     "txt": "¿Qué historia trae?",
+     "emoji": "📖"
+    },
+    {
+     "txt": "¿A qué me recuerda?",
+     "emoji": "💭"
+    },
+    {
+     "txt": "¿Es mío o pido permiso?",
+     "emoji": "🙋"
+    }
+   ]
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "Al mostrar una obra hay decisiones que cambian la experiencia.",
+    "La *base* sostiene la pieza y la separa de lo demás.",
+    "La *luz* puede marcar su volumen y sus sombras.",
+    "Un *fondo* tranquilo evita distracciones alrededor.",
+    "Y el *título* suma una pista para interpretarla."
+   ],
+   "titulo": "CUATRO DECISIONES AL MOSTRAR",
+   "celdas": [
+    {
+     "cab": "BASE",
+     "txt": "Sostiene y separa"
+    },
+    {
+     "cab": "LUZ",
+     "txt": "Marca el volumen"
+    },
+    {
+     "cab": "FONDO",
+     "txt": "Evita distracciones"
+    },
+    {
+     "cab": "TÍTULO",
+     "txt": "Suma una pista"
+    }
+   ]
+  },
+  {
+   "t": "ciclo",
+   "voz": [
+    "Resolvamos qué puede hacer Ciro con sus anteojos sin vidrios.",
+    "Primero *observa* que los dos aros parecen pequeñas ventanas.",
+    "Decide *combinarlos* y coloca una foto vieja detrás de cada aro.",
+    "Los *monta* parados sobre un libro cerrado que sirve de base.",
+    "Y los *titula* «Lo que vi», para abrir preguntas sobre los recuerdos."
+   ],
+   "titulo": "LOS ANTEOJOS DE CIRO",
+   "items": [
+    "Observar su forma",
+    "Combinar con dos fotos",
+    "Montar sobre un libro",
+    "Titular"
+   ]
+  },
+  {
+   "t": "vof",
+   "voz": [
+    "¿Verdadero o falso? Todos van a interpretar igual la misma pieza.",
+    "Pensalo un momento antes de responder.",
+    "*Falso*. Cada persona mira desde su experiencia y puede ver otra cosa."
+   ],
+   "afirmacion": "Todas las personas van a interpretar igual una misma pieza",
+   "emoji": "🗣️",
+   "verdadero": false,
+   "explicacion": "Cada una mira desde su experiencia"
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores al trabajar con objetos de todos los días.",
+    "*Usar algo ajeno* sin avisar puede arruinar algo muy valioso.",
+    "*Amontonar* la pieza hace que el público no sepa qué mirar.",
+    "Y un título que *explica todo* deja poco para pensar."
+   ],
+   "items": [
+    {
+     "mal": "Usar algo ajeno sin avisar",
+     "bien": "Pedir permiso"
+    },
+    {
+     "mal": "Amontonarlo con otras cosas",
+     "bien": "Darle su espacio"
+    },
+    {
+     "mal": "Explicar todo en el título",
+     "bien": "Dejar una pregunta"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Te toca: colgás una llave inglesa sola en una pared de muestra.",
+    "¿La descontextualizaste, la modelaste o hiciste su desarrollo plano?",
+    "La *descontextualizaste*: salió del taller y ahora se mira distinto."
+   ],
+   "pregunta": "Colgás una llave inglesa sola en una pared de muestra. ¿Qué hiciste?",
+   "opciones": [
+    "Descontextualizarla",
+    "Modelarla",
+    "Hacer su desarrollo"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos antes de practicar.",
+    "*Elegir* un objeto ya es una decisión artística.",
+    "Se puede *transformar* por varios caminos.",
+    "El *montaje* también comunica algo.",
+    "Y el *permiso* va antes de tocar lo ajeno.",
+    "¡Clase terminada! Ahora, *a practicar*."
+   ],
+   "items": [
+    [
+     "ELEGIR",
+     "es decidir"
+    ],
+    [
+     "TRANSFORMAR",
+     "varios caminos"
+    ],
+    [
+     "MONTAJE",
+     "también habla"
+    ],
+    [
+     "PERMISO",
+     "antes"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

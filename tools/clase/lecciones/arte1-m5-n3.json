@@ -7,151 +7,262 @@
  "escenas": [
   {
    "t": "chat",
+   "voz": [
+    "Te escribe Lupe: tiene que dibujar una sala de espera.",
+    "Le preguntás cómo quiere que se sienta quien mire su dibujo.",
+    "Responde que quiere un lugar que no ponga nervioso a nadie.",
+    "Hoy: *espacios para mirar y su atmósfera*."
+   ],
    "contacto": {
-    "nombre": "Lu",
-    "emoji": "👧"
+    "nombre": "Lupe",
+    "emoji": "👩"
    },
    "mensajes": [
     {
      "yo": false,
-     "txt": "¿Dibujaste la plaza?"
+     "txt": "Tengo que dibujar la sala de espera 😴"
     },
     {
      "yo": true,
-     "txt": "Sí, un espacio exterior y público"
+     "txt": "¿Cómo querés que se sienta?"
     },
     {
      "yo": false,
-     "txt": "¿Y tu cuarto? ¿Interior y privado?"
+     "txt": "Que no dé nervios"
     }
    ],
-   "titulo": "ESPACIOS",
-   "sub": "para mirar",
+   "titulo": "LUGARES",
+   "sub": "espacios y atmósferas"
+  },
+  {
+   "t": "definicion",
    "voz": [
-    "Un chat sobre espacios.",
-    "Lu pregunta si dibujaste la plaza.",
-    "Respondés que es exterior y público.",
-    "Y ella pregunta por tu cuarto: interior y privado."
+    "La *atmósfera* es la sensación general que produce un lugar representado.",
+    "Se construye con la luz, los colores y lo que hay adentro."
+   ],
+   "palabra": "Atmósfera",
+   "texto": "Sensación general que produce un lugar representado",
+   "emoji": "🌫️"
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "Cruzando dos preguntas aparecen cuatro tipos de lugares.",
+    "Un *museo* es interior y está pensado para la comunidad.",
+    "Un *parque* es exterior y lo comparte mucha gente.",
+    "El *baño de una casa* es interior y de uso privado.",
+    "Y una *terraza propia* está al aire libre, pero es privada."
+   ],
+   "titulo": "DOS PREGUNTAS, CUATRO CASOS",
+   "celdas": [
+    {
+     "cab": "INTERIOR PÚBLICO",
+     "txt": "Un museo"
+    },
+    {
+     "cab": "EXTERIOR PÚBLICO",
+     "txt": "Un parque"
+    },
+    {
+     "cab": "INTERIOR PRIVADO",
+     "txt": "Un baño de casa"
+    },
+    {
+     "cab": "EXTERIOR PRIVADO",
+     "txt": "Una terraza propia"
+    }
+   ]
+  },
+  {
+   "t": "clasificar",
+   "voz": [
+    "Probemos con la primera pregunta: dónde está cada lugar.",
+    "El *ascensor* y el *camarín* quedan dentro de una construcción.",
+    "El *muelle* y el *sendero* de montaña quedan al aire libre."
+   ],
+   "cajas": [
+    {
+     "cab": "INTERIOR",
+     "emoji": "🏠"
+    },
+    {
+     "cab": "EXTERIOR",
+     "emoji": "🌤️"
+    }
+   ],
+   "fichas": [
+    {
+     "txt": "Ascensor",
+     "caja": 0
+    },
+    {
+     "txt": "Muelle",
+     "caja": 1
+    },
+    {
+     "txt": "Camarín",
+     "caja": 0
+    },
+    {
+     "txt": "Sendero",
+     "caja": 1
+    }
+   ]
+  },
+  {
+   "t": "tres_puntos",
+   "voz": [
+    "Una luz principal desde un costado marca volúmenes y sombras fuertes.",
+    "Si sumás una de relleno, las sombras se vuelven más suaves.",
+    "Y una luz desde atrás separa la figura de su fondo."
+   ],
+   "titulo": "LA LUZ CONSTRUYE EL CLIMA"
+  },
+  {
+   "t": "antesdespues",
+   "voz": [
+    "En la versión tensa hay luz muy fuerte y sillas amontonadas.",
+    "En la versión calma hay luz suave, espacio libre y una planta."
+   ],
+   "antes": {
+    "cab": "SALA TENSA",
+    "emoji": "😬",
+    "texto": "Luz fuerte, sillas amontonadas"
+   },
+   "despues": {
+    "cab": "SALA CALMA",
+    "emoji": "😌",
+    "texto": "Luz suave, aire y una planta"
+   }
+  },
+  {
+   "t": "flujo",
+   "voz": [
+    "Primero *observás* el lugar y elegís desde dónde mirarlo.",
+    "Después elegís las cosas que permiten *reconocerlo* enseguida.",
+    "Luego cuidás la *escala* entre una cosa y otra.",
+    "Y al final sumás *detalles* que cuenten quiénes lo usan."
+   ],
+   "titulo": "PARA REPRESENTARLO",
+   "items": [
+    {
+     "txt": "Observar",
+     "emoji": "👀"
+    },
+    {
+     "txt": "Elegir lo que identifica",
+     "emoji": "🎯"
+    },
+    {
+     "txt": "Cuidar la escala",
+     "emoji": "📏"
+    },
+    {
+     "txt": "Sumar detalles",
+     "emoji": "✨"
+    }
    ]
   },
   {
    "t": "pizarra",
+   "voz": [
+    "Resolvamos la sala de Lupe: es interior y de uso público.",
+    "Dibujamos pocas sillas, con bastante aire entre una y otra.",
+    "Hacemos entrar una luz suave por una ventana lateral.",
+    "Y sumamos una pecera, un detalle que invita a esperar tranquilo."
+   ],
+   "titulo": "LA SALA DE LUPE",
    "lineas": [
     {
-     "txt": "Espacio público",
-     "color": "sol",
-     "marca": "subraya"
+     "txt": "1. Interior y público"
     },
     {
-     "txt": "Abierto a todas las personas"
+     "txt": "2. Sillas con aire entre sí"
+    },
+    {
+     "txt": "3. Luz suave de una ventana"
+    },
+    {
+     "txt": "4. Una pecera como detalle"
     }
-   ],
-   "voz": [
-    "Un *espacio público* está abierto a todas las personas.",
-    "Por ejemplo, una plaza."
    ]
   },
   {
-   "t": "venn",
-   "a": "PÚBLICO",
-   "b": "PRIVADO",
-   "itemsA": [
-    "Una plaza",
-    "Una biblioteca"
-   ],
-   "itemsB": [
-    "Una casa",
-    "Un jardín propio"
-   ],
-   "ambos": [
-    "Se pueden dibujar"
-   ],
+   "t": "errores",
    "voz": [
-    "Dos tipos de espacio.",
-    "El *público*: una plaza o una biblioteca.",
-    "El *privado*: una casa o un jardín propio.",
-    "Y los dos se pueden *dibujar*."
+    "Tres errores al trabajar con lugares.",
+    "Creer que lo *abierto es público* mezcla dos preguntas distintas.",
+    "*Dibujar todo* esconde lo que hace reconocible al lugar.",
+    "Y elegir *colores al azar* puede contradecir el clima buscado."
+   ],
+   "items": [
+    {
+     "mal": "Creer que abierto significa público",
+     "bien": "Pensar quiénes pueden usarlo"
+    },
+    {
+     "mal": "Dibujar todo lo que hay",
+     "bien": "Elegir lo que identifica"
+    },
+    {
+     "mal": "Decidir colores al azar",
+     "bien": "Pensar el clima buscado"
+    }
    ]
   },
   {
-   "t": "antesdespues",
-   "antes": {
-    "cab": "INTERIOR",
-    "emoji": "🏠",
-    "texto": "Una habitación o un aula"
-   },
-   "despues": {
-    "cab": "EXTERIOR",
-    "emoji": "🌳",
-    "texto": "Una plaza o una calle"
-   },
+   "t": "vof",
    "voz": [
-    "Dos formas de espacio. El *interior* es cubierto.",
-    "El *exterior* es al aire libre."
-   ]
+    "¿Verdadero o falso? Todos sienten lo mismo ante un lugar dibujado.",
+    "Pensalo un momento antes de responder.",
+    "*Falso*. La experiencia de cada persona puede cambiar lo que siente."
+   ],
+   "afirmacion": "Todas las personas sienten lo mismo ante un lugar dibujado",
+   "emoji": "🤔",
+   "verdadero": false,
+   "explicacion": "La experiencia cambia la lectura"
   },
   {
-   "t": "quiz4",
-   "pregunta": "Un lugar abierto a todos es un espacio…",
+   "t": "pregunta",
+   "voz": [
+    "Te toca: una azotea que usan solamente los vecinos del edificio.",
+    "¿Es exterior privada, interior privada o exterior pública?",
+    "Es *exterior y privada*: al aire libre y de uso reservado."
+   ],
+   "pregunta": "La azotea de un edificio, solo para sus vecinos, ¿cómo es?",
    "opciones": [
-    "Público",
-    "Privado",
-    "Oculto"
+    "Exterior y privada",
+    "Interior y privada",
+    "Exterior y pública"
    ],
-   "correcta": 0,
-   "voz": [
-    "Te toca: lugar abierto a todos.",
-    "¿Público, privado u oculto?",
-    "*Público*."
-   ]
-  },
-  {
-   "t": "corrige",
-   "titulo": "ERRORES TÍPICOS",
-   "cambios": [
-    {
-     "antes": "Todo exterior es público",
-     "despues": "Un patio propio es privado",
-     "motivo": ""
-    },
-    {
-     "antes": "Dibujar todos los objetos",
-     "despues": "Elegir los importantes",
-     "motivo": ""
-    }
-   ],
-   "voz": [
-    "Errores típicos.",
-    "Creer que *todo exterior es público*.",
-    "Y dibujar *todos los objetos*."
-   ]
+   "correcta": 0
   },
   {
    "t": "resumen",
    "voz": [
-    "Repasemos.",
-    "Hay espacios *interiores y exteriores*.",
-    "Y *públicos y privados*.",
-    "Se eligen los *elementos importantes*.",
-    "Y la *atmósfera* cuenta.",
+    "Repasemos antes de practicar.",
+    "Para ubicar un lugar hacés *dos preguntas* distintas.",
+    "La *escala* mantiene coherentes los tamaños.",
+    "Los *detalles* cuentan quiénes usan ese espacio.",
+    "Y la *atmósfera* se construye con luz, color y objetos.",
     "¡Clase terminada! Ahora, *a practicar*."
    ],
    "items": [
     [
-     "INTERIOR",
-     "cubierto"
+     "UBICACIÓN",
+     "dos preguntas"
     ],
     [
-     "EXTERIOR",
-     "aire libre"
+     "ESCALA",
+     "coherencia"
     ],
     [
-     "PÚBLICO",
-     "para todos"
+     "DETALLES",
+     "cuentan"
     ],
     [
      "ATMÓSFERA",
-     "luz y color"
+     "se construye"
     ]
    ],
    "fin": {

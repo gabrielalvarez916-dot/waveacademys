@@ -119,14 +119,14 @@
   // zoom_planos: {titulo} — 4 pasos: la cámara va de plano general a plano medio, primer plano y detalle
   T.zoom_planos = { n: function () { return 4; }, armar: function (g, tl, B, d) {
     var ti = w.titulo(g, d.titulo || 'DEL PLANO GENERAL AL DETALLE');
-    var sv = w.el('svg', { x: 400, y: 360, width: 1120, height: 560, viewBox: '0 0 800 400', preserveAspectRatio: 'xMidYMid slice' }, g);
+    var sv = w.el('svg', { x: 400, y: 345, width: 1120, height: 500, viewBox: '0 0 800 400', preserveAspectRatio: 'xMidYMid slice' }, g);
     var R = function (a) { return w.el('rect', a, sv); }, Ci = function (a) { return w.el('circle', a, sv); };
     R({ x: 0, y: 0, width: 800, height: 400, fill: '#1A237E' }); Ci({ cx: 690, cy: 70, r: 34, fill: '#FFF9C4' }); R({ x: 0, y: 320, width: 800, height: 80, fill: '#37474F' }); [60, 150, 560, 650].forEach(function (x, i) { R({ x: x, y: 150 + (i % 2) * 40, width: 80, height: 170 - (i % 2) * 40, fill: '#283593' }); R({ x: x + 22, y: 190 + (i % 2) * 40, width: 24, height: 30, fill: '#FFD54F' }); });
     w.el('path', { d: 'M400 190 L400 260 M400 205 L372 245 M400 205 L432 232 M400 260 L382 330 M400 260 L418 330', fill: 'none', stroke: '#FF8A65', 'stroke-width': 14, 'stroke-linecap': 'round' }, sv);
     Ci({ cx: 400, cy: 168, r: 24, fill: '#FFCCBC' }); Ci({ cx: 391, cy: 165, r: 3.4, fill: '#212121' }); Ci({ cx: 409, cy: 165, r: 3.4, fill: '#212121' }); w.el('path', { d: 'M391 178 q9 6 18 0', fill: 'none', stroke: '#212121', 'stroke-width': 2 }, sv); R({ x: 430, y: 224, width: 18, height: 12, rx: 2, fill: '#FFEE58' }); w.el('path', { d: 'M430 224 l9 7 l9 -7', fill: 'none', stroke: '#212121', 'stroke-width': 1 }, sv);
-    w.el('rect', { x: 400, y: 360, width: 1120, height: 560, fill: 'none', stroke: C.txt, 'stroke-width': 12, rx: 8 }, g);
+    w.el('rect', { x: 400, y: 345, width: 1120, height: 500, fill: 'none', stroke: C.txt, 'stroke-width': 12, rx: 8 }, g);
     var V = [['PLANO GENERAL', '0 0 800 400'], ['PLANO MEDIO', '280 130 240 120'], ['PRIMER PLANO', '350 137 100 50'], ['PLANO DETALLE', '418 218 42 21']];
-    var L = V.map(function (v) { var p = w.pieza(g, 960, 970); w.txt(p, 0, 0, v[0], 56, C.sol, { 'font-weight': 900 }); return p; });
+    var L = V.map(function (v) { var p = w.pieza(g, 960, 905); w.txt(p, 0, 0, v[0], 56, C.sol, { 'font-weight': 900 }); return p; });
     V.forEach(function (v, i) { B(i); if (!i) { w.IN(tl, ti, 0); w.IN(tl, L[0], '<.2'); } else { w.OUT(tl, L[i - 1], 0); tl.to(sv, { attr: { viewBox: v[1] }, duration: 1.2, ease: 'power2.inOut' }, '<'); w.IN(tl, L[i], '<.4'); } });
   } };
 
@@ -143,7 +143,7 @@
   // tres_puntos: {titulo} — 3 pasos: se encienden la luz principal, la de relleno y el contraluz (planta del set)
   T.tres_puntos = { n: function () { return 3; }, armar: function (g, tl, B, d) {
     var ti = w.titulo(g, d.titulo || 'TRES LUCES, VISTAS DESDE ARRIBA'), suj = w.pieza(g, 960, 640); w.el('ellipse', { rx: 105, ry: 52, fill: '#7E57C2' }, suj); w.el('circle', { r: 48, fill: '#5D4037' }, suj); w.el('ellipse', { cx: 0, cy: 46, rx: 14, ry: 10, fill: '#FFCCBC' }, suj); var cam = w.pieza(g, 960, 940); var gc = w.el('g', { transform: 'rotate(-90)' }, cam); camara(gc);
-    var F = [['PRINCIPAL', 470, 840, '#FFD54F', .6], ['RELLENO', 1450, 840, '#90CAF9', .35], ['CONTRALUZ', 1380, 450, '#FFAB91', .55]];
+    var F = [['PRINCIPAL', 470, 790, '#FFD54F', .6], ['RELLENO', 1450, 790, '#90CAF9', .35], ['CONTRALUZ', 1380, 450, '#FFAB91', .55]];
     F.forEach(function (f, i) { var dx = 960 - f[1], dy = 640 - f[2], m = Math.sqrt(dx * dx + dy * dy), nx = -dy / m * 110, ny = dx / m * 110;
       var haz = w.el('polygon', { points: f[1] + ',' + f[2] + ' ' + (960 + nx) + ',' + (640 + ny) + ' ' + (960 - nx) + ',' + (640 - ny), fill: f[3], opacity: 0 }, g); g.insertBefore(haz, suj.parentNode); var p = w.pieza(g, f[1], f[2]); w.emoji(p, 0, 0, '💡', 110); w.txt(p, 0, 100, f[0], 40, f[3], { 'font-weight': 900 });
       B(i); if (!i) { w.IN(tl, ti, 0); w.IN(tl, suj, '<.1', { scale: .6, y: 0 }); w.IN(tl, cam, '<.1'); } w.IN(tl, p, '>', { scale: 0, y: 0 }); tl.to(haz, { opacity: f[4], duration: .7 }, '<.2'); });
@@ -290,4 +290,28 @@
     function (p) { ov(p, 972, 642, 200, '#5D4037'); ov(p, 960, 630, 200, '#D4A93C', { stroke: TINTA, 'stroke-width': 6 }); ov(p, 960, 630, 160, 'none', { stroke: '#8D6E1F', 'stroke-width': 12 }); tr(p, estrella(105), '#8D6E1F', 8, '#F2CE62'); },
     function (p) { rc(p, 620, 390, 680, 480, 'rgba(247,243,234,.92)', { stroke: '#90A4AE', 'stroke-width': 5 }); w.emoji(p, 1380, 630, '📄', 110); },
     function (p) { for (var i = 0; i < 40; i++) tr(p, 'M' + (735 + i * 11) + ' ' + (435 + (i % 3) * 8) + ' l-34 375', 'rgba(55,71,79,.25)', 8); ov(p, 960, 630, 200, 'none', { stroke: '#37474F', 'stroke-width': 11 }); ov(p, 960, 630, 160, 'none', { stroke: '#37474F', 'stroke-width': 9 }); tr(p, estrella(105), '#263238', 14); }]); } };
+  // bola_forma: {titulo} — 3 pasos: una bola de masa, se ahueca y le salen cuello y asa (modelar es sumar, quitar y correr)
+  T.bola_forma = { n: function () { return 3; }, armar: function (g, tl, B, d) { porCapas(g, tl, B, d.titulo || 'DE LA BOLA A LA FORMA', ['UNA BOLA PAREJA', 'SE CORRE Y SE AHUECA', 'SE SUMAN PARTES'], [
+    function (p) { rc(p, 360, 390, 380, 480, HOJA, { rx: 22 }); ov(p, 550, 670, 130, '#C97B4F', { stroke: TINTA, 'stroke-width': 6 }); },
+    function (p) { rc(p, 770, 390, 380, 480, HOJA, { rx: 22 }); tr(p, 'M830 610 Q840 800 960 800 Q1080 800 1090 610 Z', TINTA, 6, '#C97B4F'); tr(p, 'M830 610 Q960 560 1090 610 Q960 660 830 610 Z', TINTA, 6, '#8D4F32'); },
+    function (p) { rc(p, 1180, 390, 380, 480, HOJA, { rx: 22 }); tr(p, 'M1300 800 Q1210 720 1285 620 Q1335 570 1320 500 L1420 500 Q1405 570 1455 620 Q1530 720 1440 800 Z', TINTA, 6, '#C97B4F'); tr(p, 'M1458 640 Q1545 620 1505 700 Q1490 735 1470 735', '#A65D38', 26); tr(p, 'M1318 500 Q1370 478 1422 500', TINTA, 6); }]); } };
+
+  // movil_arma: {titulo} — 3 pasos: una percha, hilos y piezas que cuelgan hasta equilibrarse
+  T.movil_arma = { n: function () { return 3; }, armar: function (g, tl, B, d) { porCapas(g, tl, B, d.titulo || 'UN MÓVIL CON DESCARTES', ['UNA ESTRUCTURA', 'PIEZAS QUE SE ATAN', 'SE BUSCA EL EQUILIBRIO'], [
+    function (p) { rc(p, 520, 370, 880, 520, HOJA, { rx: 22 }); tr(p, 'M960 390 V450', TINTA, 6); tr(p, 'M640 500 L960 450 L1280 500', '#8D6E63', 18); },
+    function (p) { [[680, 495, 660], [860, 467, 750], [1100, 475, 620]].forEach(function (q) { tr(p, 'M' + q[0] + ' ' + q[1] + ' V' + q[2], TINTA, 4); }); ov(p, 680, 700, 46, '#E53935', { stroke: TINTA, 'stroke-width': 5 }); rc(p, 815, 750, 90, 90, '#1E88E5', { stroke: TINTA, 'stroke-width': 5, rx: 12 }); tr(p, 'M1100 620 l55 95 h-110 Z', TINTA, 5, '#FDD835'); },
+    function (p) { tr(p, 'M1260 497 V700', TINTA, 4); ov(p, 1260, 745, 46, '#43A047', { stroke: TINTA, 'stroke-width': 5 }); tr(p, 'M560 850 H1360', '#00897B', 5); }]); } };
+
+  // cuchara_marco: {titulo} — 3 pasos: un cucharón en la olla, solo sobre un fondo y enmarcado con título
+  T.cuchara_marco = { n: function () { return 3; }, armar: function (g, tl, B, d) { function cuch(p, x, y) { tr(p, 'M' + x + ' ' + y + ' v230', '#90A4AE', 28); ov(p, x, y + 275, 62, '#B0BEC5', { stroke: TINTA, 'stroke-width': 6 }); ov(p, x, y - 8, 20, 'none', { stroke: '#90A4AE', 'stroke-width': 12 }); }
+    porCapas(g, tl, B, d.titulo || 'EL MISMO CUCHARÓN', ['EN SU USO DE SIEMPRE', 'SOLO, SIN SU COCINA', 'PRESENTADO COMO OBRA'], [
+    function (p) { rc(p, 360, 390, 380, 480, HOJA, { rx: 22 }); cuch(p, 550, 430); tr(p, 'M430 660 H670 L650 840 H450 Z', TINTA, 6, '#EF5350'); },
+    function (p) { rc(p, 770, 390, 380, 480, HOJA, { rx: 22 }); cuch(p, 960, 450); },
+    function (p) { rc(p, 1180, 390, 380, 480, HOJA, { rx: 22 }); rc(p, 1235, 415, 270, 375, '#1A237E', { stroke: '#C9A227', 'stroke-width': 18, rx: 6 }); cuch(p, 1370, 450); rc(p, 1270, 815, 200, 36, '#CFD8DC', { stroke: TINTA, 'stroke-width': 3, rx: 6 }); w.txt(p, 1370, 842, '«Luna»', 28, TINTA, { 'font-weight': 900 }); }]); } };
+
+  // cubo_arma: {titulo} — 3 pasos: el desarrollo en cruz, se pliega y queda el cubo
+  T.cubo_arma = { n: function () { return 3; }, armar: function (g, tl, B, d) { porCapas(g, tl, B, d.titulo || 'UN CUBO QUE SE PLIEGA', ['EL DESARROLLO PLANO', 'SE LEVANTAN LAS CARAS', 'EL CUERPO CERRADO'], [
+    function (p) { rc(p, 360, 390, 380, 480, HOJA, { rx: 22 }); [[1, 0], [0, 1], [1, 1], [2, 1], [1, 2], [1, 3]].forEach(function (q) { rc(p, 415 + q[0] * 90, 440 + q[1] * 90, 90, 90, '#FFCC80', { stroke: TINTA, 'stroke-width': 4, rx: 2 }); }); },
+    function (p) { rc(p, 770, 390, 380, 480, HOJA, { rx: 22 }); tr(p, 'M885 640 H1035 V790 H885 Z', TINTA, 5, '#FFB74D'); tr(p, 'M885 640 L815 570 V720 L885 790 Z', TINTA, 5, '#FFCC80'); tr(p, 'M1035 640 L1105 570 V720 L1035 790 Z', TINTA, 5, '#FFA726'); tr(p, 'M885 640 L925 520 H1075 L1035 640 Z', TINTA, 5, '#FFE0B2'); },
+    function (p) { rc(p, 1180, 390, 380, 480, HOJA, { rx: 22 }); tr(p, 'M1260 580 H1430 V750 H1260 Z', TINTA, 6, '#FFB74D'); tr(p, 'M1260 580 L1320 520 H1490 L1430 580 Z', TINTA, 6, '#FFE0B2'); tr(p, 'M1430 580 L1490 520 V690 L1430 750 Z', TINTA, 6, '#FB8C00'); }]); } };
 })();

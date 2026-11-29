@@ -1,1 +1,225 @@
-{"slug": "arte1-m6-n1", "step_id": "7c3a5809-046c-470a-a79f-4168cfee8fcf", "materia": "Arte y Comunicación I", "titulo": "Modelar con arcilla y masa", "sub": "Arte y Comunicación I · Misión 6 · Nivel 1", "escenas": [{"t": "noticia", "cinta": "ESCULTURA", "titular": "Una bola de masa", "bajada": "Se vuelve un cuenco", "emoji": "🏺", "titulo": "MODELAR", "sub": "con arcilla y masa", "voz": ["Noticia: una bola de masa se vuelve un cuenco.", "Con las manos y mucha paciencia.", "Hoy: *modelar con arcilla y masa*."]}, {"t": "definicion", "palabra": "Modelado", "texto": "Dar forma a una materia blanda", "emoji": "🏺", "voz": ["El *modelado* da forma a una materia blanda.", "Se puede agregar y quitar material."]}, {"t": "flujo", "titulo": "PREPARAR Y MODELAR", "items": [{"txt": "Amasar", "emoji": "✋"}, {"txt": "Armar la bola", "emoji": "⚪"}, {"txt": "Modelar", "emoji": "🏺"}, {"txt": "Secar lento", "emoji": "⏳"}], "voz": ["Un camino de cuatro pasos. Primero, *amasar*.", "Después, armar una *bola*.", "Luego, *modelar*.", "Y por último, *secar lento*."]}, {"t": "antesdespues", "antes": {"cab": "SIN AMASAR", "emoji": "💥", "texto": "Quedan burbujas y se rompe"}, "despues": {"cab": "AMASADA", "emoji": "✅", "texto": "Queda firme y pareja"}, "voz": ["La diferencia se nota. Sin amasar, quedan *burbujas* y se rompe.", "Amasada, queda *firme y pareja*."]}, {"t": "pregunta", "pregunta": "¿Para qué se amasa la masa?", "opciones": ["Para sacar el aire", "Para mojarla", "Para pintarla"], "correcta": 0, "voz": ["Te toca: amasar.", "¿Para sacar el aire, para mojarla o para pintarla?", "Para *sacar el aire*."]}, {"t": "errores", "items": [{"mal": "Burbujas de aire", "bien": "Amasar bien"}, {"mal": "Sol fuerte de golpe", "bien": "Secado lento"}], "voz": ["Errores típicos.", "Dejar *burbujas de aire*.", "Y secar al *sol fuerte* de golpe."]}, {"t": "resumen", "voz": ["Repasemos.", "El *modelado* da forma a la materia.", "Se *amasa* primero.", "Hay tres técnicas: *pellizcado, rollitos y placas*.", "Y el secado es *lento*.", "¡Clase terminada! Ahora, *a practicar*."], "items": [["MODELADO", "dar forma"], ["AMASAR", "sacar el aire"], ["TÉCNICAS", "tres básicas"], ["SECADO", "lento"]], "fin": {"titulo": "¡CLASE TERMINADA!", "sub": "Ahora, a practicar 🚀"}}]}
+{
+ "slug": "arte1-m6-n1",
+ "step_id": "7c3a5809-046c-470a-a79f-4168cfee8fcf",
+ "materia": "Arte y Comunicación I",
+ "titulo": "Modelar con arcilla y masa",
+ "sub": "Arte y Comunicación I · Misión 6 · Nivel 1",
+ "escenas": [
+  {
+   "t": "reto",
+   "voz": [
+    "Desafío: tenés una bola de masa y ninguna herramienta.",
+    "¿Podés convertirla en una pieza con hueco, cuello y asa?",
+    "Hoy: *modelar con arcilla y masa*."
+   ],
+   "texto": "¿Solo con las manos se arma una jarra?",
+   "segundos": 6,
+   "respuesta": "Sí, modelando",
+   "emoji": "🤲",
+   "titulo": "MODELAR",
+   "sub": "dar forma en volumen"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "El *modelado* da forma a una materia blanda con manos o herramientas.",
+    "Mientras está húmeda, la materia permite probar y corregir bastante."
+   ],
+   "palabra": "Modelado",
+   "texto": "Dar forma a una materia blanda con manos o herramientas",
+   "emoji": "🏺"
+  },
+  {
+   "t": "bola_forma",
+   "voz": [
+    "Todo empieza con una bola pareja, bien amasada sobre la mesa.",
+    "Con el pulgar se corre la masa y se abre un hueco.",
+    "Después se estira un cuello y se suma un asa bien unida."
+   ],
+   "titulo": "DE LA BOLA A LA FORMA"
+  },
+  {
+   "t": "causas",
+   "voz": [
+    "¿Por qué conviene amasar bien antes de empezar una pieza?",
+    "La masa queda mucho más *pareja* en todas sus partes.",
+    "Se escapa buena parte del *aire* que estaba atrapado adentro.",
+    "Y resulta bastante más cómoda para darle forma."
+   ],
+   "causa": {
+    "txt": "Amasar antes",
+    "emoji": "👐"
+   },
+   "items": [
+    {
+     "txt": "Masa más pareja",
+     "emoji": "⚪"
+    },
+    {
+     "txt": "Menos aire atrapado",
+     "emoji": "🫧"
+    },
+    {
+     "txt": "Mejor para modelar",
+     "emoji": "✅"
+    }
+   ]
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "Hay tres técnicas básicas que podés combinar entre sí.",
+    "En el *pellizcado* adelgazás las paredes apretando con los dedos.",
+    "Con *rollitos* levantás la forma apilando tiras en vueltas.",
+    "Y con *placas* unís láminas de un grosor parecido."
+   ],
+   "titulo": "TRES TÉCNICAS",
+   "columnas": [
+    "Técnica",
+    "Cómo se hace"
+   ],
+   "filas": [
+    [
+     "Pellizcado",
+     "Apretar con los dedos"
+    ],
+    [
+     "Rollitos",
+     "Apilar tiras"
+    ],
+    [
+     "Placas",
+     "Unir láminas"
+    ]
+   ]
+  },
+  {
+   "t": "ciclo",
+   "voz": [
+    "Resolvamos una tortuga de arcilla, paso por paso.",
+    "Primero *amasamos* un buen rato hasta que quede bien pareja.",
+    "Pellizcamos una media bola hueca para formar el *caparazón*.",
+    "Marcamos, humedecemos y alisamos para *unir* patas y cabeza.",
+    "Y la dejamos *secar despacio*, a la sombra y cubierta floja."
+   ],
+   "titulo": "UNA TORTUGA DE ARCILLA",
+   "items": [
+    "Amasar",
+    "Dar forma al caparazón",
+    "Unir patas y cabeza",
+    "Secar despacio"
+   ]
+  },
+  {
+   "t": "corrige",
+   "voz": [
+    "Corrijamos dos consejos que pueden arruinar una pieza.",
+    "*Apoyar las patas* no alcanza: hay que marcar, humedecer y alisar.",
+    "Y *secar con calor fuerte* es riesgoso: mejor lejos de la estufa."
+   ],
+   "titulo": "CORREGIMOS DOS FRASES",
+   "cambios": [
+    {
+     "antes": "«Pegá las patas apoyándolas»",
+     "despues": "«Marcá, humedecé y alisá»",
+     "motivo": "la unión se trabaja"
+    },
+    {
+     "antes": "«Secala sobre la estufa»",
+     "despues": "«Secala lejos del calor»",
+     "motivo": "evita grietas"
+    }
+   ]
+  },
+  {
+   "t": "prediccion",
+   "voz": [
+    "¿Qué pasa si una pared es gruesa y la otra muy finita?",
+    "Elegí: ¿pueden aparecer grietas o las dos secan igual?",
+    "Pueden aparecer *grietas*, porque secan y se encogen a ritmos distintos."
+   ],
+   "pregunta": "Una pared muy gruesa y otra muy finita secan juntas…",
+   "a": {
+    "txt": "Pueden aparecer grietas",
+    "emoji": "⚡"
+   },
+   "b": {
+    "txt": "Secan igual de rápido",
+    "emoji": "⏱️"
+   },
+   "correcta": "a",
+   "resultado": "Se encogen distinto"
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores muy comunes al modelar.",
+    "*Empezar sin amasar* deja la masa despareja y con aire.",
+    "*Apoyar partes* sin trabajar la unión hace que se separen.",
+    "Y *apurar el secado* puede abrir rajaduras en la pieza."
+   ],
+   "items": [
+    {
+     "mal": "Empezar sin amasar",
+     "bien": "Amasar primero"
+    },
+    {
+     "mal": "Apoyar las partes sin unir",
+     "bien": "Trabajar la unión"
+    },
+    {
+     "mal": "Apurar el secado",
+     "bien": "Esperar a la sombra"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Te toca: querés un florero alto que crezca vuelta tras vuelta.",
+    "¿Usás rollitos, solamente pellizcado o la técnica del frotage?",
+    "Convienen los *rollitos*, porque permiten ganar altura de a poco."
+   ],
+   "pregunta": "Querés un florero alto levantando vueltas. ¿Qué técnica usás?",
+   "opciones": [
+    "Rollitos",
+    "Pellizcado solo",
+    "Frotage"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos antes de practicar.",
+    "Se *modela* una materia mientras está blanda.",
+    "Hay *tres* técnicas que podés combinar.",
+    "Las *uniones* se trabajan para que no se separen.",
+    "Y el *secado* necesita tiempo.",
+    "¡Clase terminada! Ahora, *a practicar*."
+   ],
+   "items": [
+    [
+     "MODELAR",
+     "materia blanda"
+    ],
+    [
+     "TÉCNICAS",
+     "tres"
+    ],
+    [
+     "UNIONES",
+     "bien trabajadas"
+    ],
+    [
+     "SECADO",
+     "sin apuro"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

@@ -87,4 +87,6 @@
   var css = document.createElement('style');
   css.textContent = '.av-cuadro{aspect-ratio:5/3;width:100%;max-width:360px;border:6px solid #263238;border-radius:6px;display:block;margin:0 auto}.av-tira{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;background:#263238;padding:10px;border-radius:10px}.av-tira>div{background:#fff;border-radius:8px;padding:6px;width:132px;display:flex;flex-direction:column;align-items:center}.av-tira>div.mal{outline:3px solid #E53935}.av-tira svg{width:120px}.av-story{display:grid;grid-template-columns:1fr 1fr;gap:8px}.av-story figure{margin:0}.av-story figcaption{font-size:.75rem;text-align:center}.av-ico{font-size:3.4rem;text-align:center}';
   document.head.appendChild(css);
+  M.planos_cine = { tipo: 'ejemplo', pasos: true, render: M.planos_cine.render };
+  M.angulos_camara = { tipo: 'ejemplo', pasos: true, render: M.angulos_camara.render };
 })();

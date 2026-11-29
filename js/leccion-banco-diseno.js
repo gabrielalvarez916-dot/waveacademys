@@ -84,4 +84,5 @@
   var css = document.createElement('style');
   css.textContent = '.dis-aviso p{margin:6px auto;max-width:300px;padding:10px 14px;border-radius:10px;font-weight:800}.dis-aviso .no{border:3px solid #C62828;color:#8E0000;background:#FFEBEE}.dis-aviso .si{border:3px solid #2E7D32;color:#1B5E20;background:#E8F5E9}.dis-letra{text-align:center;line-height:1.2;color:#253638;padding:6px}.dis-con{padding:22px 16px;border-radius:12px;border:2px solid #CFD8DC;font-size:1.15rem;text-align:center;max-width:360px;margin:0 auto}';
   document.head.appendChild(css);
+  M.packaging = { tipo: 'ejemplo', pasos: true, render: M.packaging.render };
 })();

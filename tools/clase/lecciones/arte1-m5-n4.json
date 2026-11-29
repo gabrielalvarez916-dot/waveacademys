@@ -6,120 +6,223 @@
  "sub": "Arte y Comunicación I · Misión 5 · Nivel 4",
  "escenas": [
   {
-   "t": "reto",
-   "texto": "¿Cómo se llama la obra que tiene alto, ancho y profundidad?",
-   "segundos": 6,
-   "respuesta": "Tridimensional",
-   "emoji": "📦",
-   "titulo": "DEL PLANO AL VOLUMEN",
-   "sub": "representar el espacio",
+   "t": "noticia",
    "voz": [
-    "Desafío: ¿cómo se llama la obra que tiene alto, ancho y profundidad? Seis segundos.",
-    "Tridimensional.",
+    "Noticia: una hoja plana puede parecer que tiene mucha profundidad.",
+    "Pero ningún dedo puede entrar en ese espacio dibujado.",
     "Hoy: *del plano al volumen*."
-   ]
-  },
-  {
-   "t": "datoloco",
-   "texto": "Alto, ancho y profundidad",
-   "emoji": "📦",
-   "numero": 3,
-   "voz": [
-    "Un dato clave.",
-    "Una maqueta tiene *tres dimensiones*."
-   ]
-  },
-  {
-   "t": "linea",
-   "titulo": "DEL PLANO A LA MAQUETA",
-   "eventos": [
-    {
-     "fecha": "1",
-     "txt": "Planta",
-     "emoji": "📐"
-    },
-    {
-     "fecha": "2",
-     "txt": "Medidas",
-     "emoji": "📏"
-    },
-    {
-     "fecha": "3",
-     "txt": "Maqueta",
-     "emoji": "🏠"
-    }
    ],
+   "cinta": "ESPACIO",
+   "titular": "Parece hondo y es plano",
+   "bajada": "La hoja engaña al ojo",
+   "emoji": "📄",
+   "titulo": "DEL PLANO AL VOLUMEN",
+   "sub": "dos y tres dimensiones"
+  },
+  {
+   "t": "definicion",
    "voz": [
-    "Del plano al volumen. Primero, la *planta*.",
-    "Después, las *medidas*.",
-    "Y por último, la *maqueta*."
+    "Lo *bidimensional* tiene alto y ancho, como la superficie de una hoja.",
+    "Puede aparentar profundidad con líneas, sombras y cambios de tamaño."
+   ],
+   "palabra": "Bidimensional",
+   "texto": "Que tiene alto y ancho, como una superficie",
+   "emoji": "⬜"
+  },
+  {
+   "t": "perspectiva",
+   "voz": [
+    "Empezamos trazando una línea de horizonte sobre la hoja.",
+    "Marcamos dos puntos de fuga, uno hacia cada costado.",
+    "Las líneas de las caras viajan hacia esos dos puntos.",
+    "Y aparece un volumen que parece salir del papel."
+   ],
+   "titulo": "PROFUNDIDAD DIBUJADA",
+   "fuga": 2
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "Compará estas dos maneras de mostrar un mismo espacio.",
+    "En un *dibujo* la profundidad se aparenta sobre una superficie plana.",
+    "En una *maqueta* hay profundidad real y la podés rodear."
+   ],
+   "a": {
+    "cab": "DIBUJO",
+    "texto": "La profundidad se aparenta",
+    "emoji": "✏️"
+   },
+   "b": {
+    "cab": "MAQUETA",
+    "texto": "La profundidad es real",
+    "emoji": "🧱"
+   },
+   "signo": "vs"
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "Antes de construir conviene saber qué aporta cada representación.",
+    "La *planta*, mirada desde arriba, muestra cómo se distribuye todo.",
+    "La *vista frontal* deja ver las alturas de una pared.",
+    "Y la *maqueta* permite mirar el volumen desde varios lados."
+   ],
+   "titulo": "TRES MANERAS DE REPRESENTAR",
+   "columnas": [
+    "Representación",
+    "Muestra mejor"
+   ],
+   "filas": [
+    [
+     "Planta",
+     "La distribución"
+    ],
+    [
+     "Vista frontal",
+     "Las alturas"
+    ],
+    [
+     "Maqueta",
+     "El volumen"
+    ]
    ]
   },
   {
    "t": "pasos",
-   "titulo": "PARA ARMARLA",
+   "voz": [
+    "Resolvamos la maqueta de un pequeño teatro para sombras.",
+    "Primero dibujamos la *planta* y anotamos todas las medidas.",
+    "Elegimos que un centímetro represente diez centímetros del teatro real.",
+    "Armamos las paredes con cartón, todavía sin pegarlas del todo.",
+    "Y probamos con una linterna si la luz llega a la pantalla."
+   ],
+   "titulo": "UN TEATRO DE SOMBRAS",
    "items": [
     {
-     "txt": "Cartón",
-     "emoji": "📦"
+     "txt": "Dibujar su planta con medidas.",
+     "emoji": "1️⃣"
     },
     {
-     "txt": "Pegamento",
-     "emoji": "🧴"
+     "txt": "Usar un centímetro por cada diez.",
+     "emoji": "2️⃣"
     },
     {
-     "txt": "Regla",
-     "emoji": "📏"
+     "txt": "Armar con cartón sin pegar.",
+     "emoji": "3️⃣"
+    },
+    {
+     "txt": "Probar si la luz pasa bien.",
+     "emoji": "4️⃣"
     }
-   ],
+   ]
+  },
+  {
+   "t": "barras",
    "voz": [
-    "Lo que necesitás.",
-    "*Cartón*.",
-    "*Pegamento*.",
-    "Y una *regla*."
+    "Con esa escala, cada medida real se divide entre diez.",
+    "Un ancho de doscientos centímetros pasa a medir *veinte*.",
+    "Un alto de ciento cincuenta centímetros pasa a medir *quince*."
+   ],
+   "titulo": "MEDIDAS EN LA MAQUETA",
+   "unidad": "cm",
+   "items": [
+    {
+     "txt": "Ancho",
+     "valor": 20
+    },
+    {
+     "txt": "Alto",
+     "valor": 15
+    }
+   ]
+  },
+  {
+   "t": "balanza",
+   "voz": [
+    "¿Qué conviene antes de fijar las piezas de una maqueta?",
+    "Si *probás antes*, cambiar algo de lugar resulta fácil.",
+    "Si *pegás enseguida*, corregir cuesta y la pieza se puede romper."
+   ],
+   "izq": {
+    "cab": "PROBAR ANTES",
+    "items": [
+     "Se corrige fácil",
+     "Ves fallas"
+    ]
+   },
+   "der": {
+    "cab": "PEGAR YA",
+    "items": [
+     "Cuesta cambiar",
+     "Se rompe"
+    ]
+   },
+   "gana": "izq"
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores que complican el paso al volumen.",
+    "*Mezclar escalas* hace que las piezas no parezcan del mismo lugar.",
+    "Un *volumen dibujado* es una apariencia: la hoja sigue plana.",
+    "Y mirar *solo de frente* esconde problemas de los costados."
+   ],
+   "items": [
+    {
+     "mal": "Mezclar dos escalas",
+     "bien": "Usar una sola"
+    },
+    {
+     "mal": "Llamar volumen a lo dibujado",
+     "bien": "Es una apariencia"
+    },
+    {
+     "mal": "Mirar solo de frente",
+     "bien": "Rodear la maqueta"
+    }
    ]
   },
   {
    "t": "pregunta",
-   "pregunta": "Una maqueta es un modelo…",
-   "opciones": [
-    "Tridimensional",
-    "Solo plano",
-    "Solo escrito"
-   ],
-   "correcta": 0,
    "voz": [
-    "Te toca: la maqueta.",
-    "¿Tridimensional, solo plano o solo escrito?",
-    "*Tridimensional*."
-   ]
+    "Te toca: la escala es un centímetro por cada diez reales.",
+    "¿Cuánto mide en la maqueta una pared de noventa centímetros?",
+    "Mide *nueve* centímetros, porque noventa dividido diez es nueve."
+   ],
+   "pregunta": "Con un centímetro por cada diez, una pared de 90 cm, ¿cuánto mide?",
+   "opciones": [
+    "9 cm",
+    "90 cm",
+    "19 cm"
+   ],
+   "correcta": 0
   },
   {
    "t": "resumen",
    "voz": [
-    "Repasemos.",
-    "Lo *bidimensional* tiene alto y ancho.",
-    "Lo *tridimensional*, también profundidad.",
-    "La *planta* se ve desde arriba.",
-    "Y la *maqueta* se arma a escala.",
+    "Repasemos para cerrar la misión.",
+    "Lo *plano* tiene solamente alto y ancho.",
+    "El *volumen* suma una profundidad que es real.",
+    "La *planta* ayuda a pensar cómo se distribuye todo.",
+    "Y la maqueta usa *una sola* escala.",
     "¡Clase terminada! Ahora, *a practicar*."
    ],
    "items": [
     [
-     "2D",
+     "PLANO",
      "alto y ancho"
     ],
     [
-     "3D",
-     "con profundidad"
+     "VOLUMEN",
+     "suma profundidad"
     ],
     [
      "PLANTA",
-     "desde arriba"
+     "distribuye"
     ],
     [
-     "MAQUETA",
-     "a escala"
+     "ESCALA",
+     "una sola"
     ]
    ],
    "fin": {

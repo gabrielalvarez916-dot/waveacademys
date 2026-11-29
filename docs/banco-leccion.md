@@ -566,3 +566,7 @@ Cada uno con paso a paso; los que tienen `_x` suman práctica.
 ## Arte I, misiones 3 y 4
 
 En una misión, cada ejemplo usa un dibujo distinto: no se parte un mismo dibujo en dos pantallas. Ejemplos nuevos (js/leccion-banco-plastica.js): escala_tonos, temperatura_color, complementarios, armonia_flor, intencion_cartel, paleta_obra, hoja_pruebas, tactil_visual, textura_dibujada, soportes, reciclado, armonia_texturas (paleta_obra y soportes con práctica _x).
+
+## Arte I, misiones 5 y 6
+
+Ejemplos nuevos (js/leccion-banco-plastica.js): ritmo_visual, foco_interes, encuadre_ventana, lugar_representar, atmosfera, dos_tres_d, planta_vista, tecnicas_masa, ensamblar_objetos, unir_piezas, mensaje_pez, objeto_obra, transformar_objeto, mostrar_obra, armar_portalapices, volumenes_basicos. Cada uno con su propio dibujo.

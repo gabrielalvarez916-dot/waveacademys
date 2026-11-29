@@ -131,6 +131,10 @@ Una lección = **un archivo** `tools/clase/lecciones/<slug>.json`. Al subirlo a 
 | versus | 4 | titulo?, a:{txt, emoji, datos:[…] (1-3)}, b:{…}, gana:'a'\|'b'\|'empate', veredicto — **este o ese**: cara a cara con VS, datos de cada lado y corona al ganador |
 | jefe | 2 + preguntas | jefe:{nombre, emoji}, preguntas:[{p, r}] (2-4) — **jefe final** con barra de vida: cada respuesta le saca vida (ideal antes del resumen) |
 | historieta | vinetas | titulo?, vinetas:[{emojis:[…] (1-3), txt, quien?}] (2-4) — **historieta**: viñetas con globos de diálogo |
+| bola_forma | 3 | titulo? — **ARTE**: bola de masa que se ahueca y suma partes |
+| movil_arma | 3 | titulo? — **ARTE**: móvil: estructura, piezas atadas y equilibrio |
+| cuchara_marco | 3 | titulo? — **ARTE**: un cucharón en uso, solo y presentado como obra |
+| cubo_arma | 3 | titulo? — **ARTE**: desarrollo en cruz que se pliega en cubo |
 | armonia_paraguas | 3 | titulo? — **ARTE**: paraguas con armonía análoga, complementaria y monocromática |
 | frotado_moneda | 3 | titulo? — **ARTE**: frotage de una medalla: relieve, papel encima y frotado |
 | mirada | 3 | titulo? — **ARTE**: un cuadro propio visto de pasada, con los detalles marcados y con una opinión fundamentada |
