@@ -557,3 +557,8 @@ Cada uno con paso a paso; los que tienen `_x` suman práctica.
 - Nuevos (js/leccion-banco-soc2.js): `poblamiento` / `poblamiento_x` (expansión del Homo sapiens en un planisferio) y `centros_neoliticos` / `centros_neoliticos_x` (cuatro centros de domesticación).
 - `periodos` / `_x`, `balanza_argumentos` / `_x` aceptan `items` (casos propios). `causas` acepta `items` (solo el ejemplo; su `_x` sigue con los procesos fijos: usar `clasificar_x`). Nombre del proceso corto (hasta 22 letras) para que entre en el recuadro; el mismo cuidado con el nombre de un `ciclo`.
 - `[[cronologia]]` es para años (1810): con textos del tipo «hace unos 300.000 años» corta las fechas; usar un ordenar común.
+
+## Arte I, misiones 1 y 2 — 29/11/2026
+- Nuevos (js/leccion-banco-plastica.js), con dibujos propios: `planos_profundidad` (de la línea cerrada al plano y la superposición) y `bocetos` (la misma taza en gesto, contorno ciego y con valores). Su práctica va con una genérica del banco.
+- `p.parte` muestra solo lo de esa pantalla: `elementos_visuales` (punto_linea, forma, figura), `luz_sombra` (fuente, valores), `leer_obra` (describir, interpretar).
+- OJO: validar.js busca las clases animadas de Arte con el prefijo `art1` y los archivos se llaman `arte1-…`, así que NO las compara. En estas dos misiones la comparación se hizo aparte (dentro del máximo).

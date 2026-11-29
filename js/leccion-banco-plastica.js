@@ -22,14 +22,20 @@
   function copa(modo) { var cara = 'M0,0 L96,0 C112,30 96,50 118,76 C132,92 128,98 112,100 C128,112 112,118 122,126 C108,136 112,150 128,162 C120,178 98,172 92,184 L92,200 L0,200 Z';
     var fondo = modo === 2 ? '#C2552E' : '#FFF8E1', c = modo === 2 ? '#FFF8E1' : '#263238';
     return hoja(rc(20, 5, 300, 200, fondo, null, 0) + g('translate(20 5)', pa(cara, c)) + g('translate(320 5) scale(-1 1)', pa(cara, c))); }
-  ej('elementos_visuales', function (el) { escena(el, '', function () { return [
+  ej('elementos_visuales', function (el, p) { escena(el, '', function () { var T = [
     { vis: hoja(ci(170, 105, 9, C.osc)), txt: 'El <b>punto</b> es la marca más simple. Solo en la hoja, llama la mirada.' },
     { vis: hoja(puntos()), txt: 'Muchos puntos juntos forman zonas, volumen y figuras: donde se amontonan, aparece un círculo.' },
     { vis: hoja(LINEAS), txt: 'La <b>línea</b> es el recorrido de un punto. La recta se ve firme, la curva suave y la quebrada, inquieta.' },
     { vis: hoja(PLANOS), txt: 'Cuando la línea se cierra y encierra una superficie, aparece un <b>plano</b>: tiene ancho y alto.' },
     { vis: hoja(FORMAS), txt: 'La <b>forma</b> puede ser <b>geométrica</b> (regular, medible) u <b>orgánica</b> (irregular, como en la naturaleza).' },
     { vis: copa(1), txt: '<b>Figura y fondo</b>: la <b>figura</b> es lo que vemos adelante y el <b>fondo</b>, lo que queda atrás. ¿Ves una copa clara?' },
-    { vis: copa(2), txt: 'Si mirás los costados, son <b>dos caras</b> frente a frente. La figura y el fondo pueden cambiar de lugar.' }]; }); });
+    { vis: copa(2), txt: 'Si mirás los costados, son <b>dos caras</b> frente a frente. La figura y el fondo pueden cambiar de lugar.' }];
+    // p.parte muestra solo lo que explica esa pantalla
+    var parte = p && p.parte; if (parte === 'punto_linea') return T.slice(0, 3);
+    if (parte === 'forma') return [{ vis: hoja(pa('M60,150 L170,40 L280,150', null, C.osc, 4)), txt: 'Una línea que sigue su camino y todavía queda <b>abierta</b>.' }, { vis: hoja(pa('M60,150 L170,40 L280,150 Z', null, C.osc, 4)), txt: 'Al cerrarse aparece un contorno: ya vemos una <b>forma</b>.' }, T[4], { vis: hoja(rc(120, 100, 100, 80, '#90CAF9', C.osc, 0) + pa('M105,100 L170,45 L235,100 Z', '#EF9A9A', C.osc, 2) + rc(155, 135, 30, 45, '#8D6E63', C.osc, 0)), txt: 'Cuando en las formas reconocemos algo concreto, como esta casa, hablamos de <b>figura</b>.' }];
+    if (parte === 'figura') return [T[5], T[6], { vis: copa(1), txt: 'Si la figura es la copa, su lugar es el <b>espacio positivo</b> y lo que la rodea es el <b>espacio negativo</b>.' }];
+    return T; }); });
+  M.elementos_visuales = { tipo: 'ejemplo', pasos: true, render: M.elementos_visuales.render };
   prDibujo('elementos_visuales', [
     ['¿Qué tipo de línea es?', 'Quebrada', ['Recta', 'Curva'], function () { return hoja(pa('M30,150 L85,60 L140,150 L195,60 L250,150 L305,60', null, C.coral, 5)); }],
     ['¿Qué tipo de línea es?', 'Curva', ['Recta', 'Quebrada'], function () { return hoja(pa('M30,105 q35,-70 70,0 t70,0 t70,0 t70,0', null, C.teal, 5)); }],
@@ -37,6 +43,30 @@
     ['¿La forma es geométrica u orgánica?', 'Geométrica', ['Orgánica'], function () { return hoja(pa('M170,30 L250,90 L220,180 L120,180 L90,90 Z', '#90CAF9', C.osc, 2)); }],
     ['En esta imagen, ¿cuál es la figura?', 'El círculo', ['La superficie oscura'], function () { return hoja(rc(20, 20, 300, 170, '#37474F', null, 0) + ci(170, 105, 45, '#FFE082')); }],
     ['¿Qué elemento forma esta imagen?', 'Puntos', ['Planos', 'Líneas quebradas'], function () { return hoja(puntos()); }]]);
+
+  // ---------- planos: de la línea cerrada a la profundidad ----------
+  function montes(n) { var s = rc(4, 4, 332, 202, '#E3F2FD', C.osc, 6);
+    if (n >= 1) s += pa('M5,120 L90,55 L175,115 L250,65 L335,125 L335,205 L5,205 Z', '#B0BEC5', C.osc, 1.5);
+    if (n >= 2) s += pa('M5,155 L120,95 L230,160 L335,120 L335,205 L5,205 Z', '#66BB6A', C.osc, 1.5);
+    if (n >= 3) s += pa('M5,190 L70,150 L190,195 L335,165 L335,205 L5,205 Z', '#2E7D32', C.osc, 1.5);
+    return S(340, 210, s); }
+  ej('planos_profundidad', function (el) { escena(el, '', function () { return [
+    { vis: hoja(pa('M70,60 L260,50 L280,160 L90,170 Z', null, C.osc, 4)), txt: 'Una línea que se <b>cierra</b> deja adentro una superficie.' },
+    { vis: hoja(pa('M70,60 L260,50 L280,160 L90,170 Z', '#FFB74D', C.osc, 2)), txt: 'Esa superficie es un <b>plano</b>: tiene ancho y alto. Puede llevar color, textura o luz.' },
+    { vis: montes(1), txt: 'Armamos un paisaje con planos. El primero queda <b>al fondo</b>.' },
+    { vis: montes(2), txt: 'Otro plano lo <b>tapa en parte</b>: ya parece estar más cerca.' },
+    { vis: montes(3), txt: 'Con tres planos <b>superpuestos</b> la hoja, que es plana, da sensación de <b>profundidad</b>.' }]; }); });
+  M.planos_profundidad = { tipo: 'ejemplo', pasos: true, render: M.planos_profundidad.render };
+
+  // ---------- tres maneras de bocetar el mismo objeto (una taza) ----------
+  function taza(k, x) { var s = rc(x, 8, 140, 170, '#FFFDF7', C.osc, 6);
+    if (k === 0) s += g('translate(' + x + ' 0)', pa('M45,55 q-8,50 6,92 M96,52 q10,46 -4,96 M40,58 q30,-16 62,-4 M48,148 q24,14 46,0 M98,70 q36,4 2,48 M52,60 q20,10 48,-4', null, C.osc, 1.6));
+    if (k === 1) s += g('translate(' + x + ' 0)', pa('M42,60 C60,44 88,52 104,58 C108,90 94,92 100,74 C140,70 128,120 96,112 C104,140 92,160 70,150 C40,166 52,120 44,104 C30,80 56,72 50,66 C62,72 80,68 90,52', null, C.osc, 2));
+    if (k === 2) s += g('translate(' + x + ' 0)', '<ellipse cx="78" cy="154" rx="44" ry="8" fill="#B0BEC5"/>' + pa('M44,60 L50,142 Q72,160 94,142 L100,60 Z', '#CFD8DC', C.osc, 2) + pa('M80,66 L78,152 Q90,150 94,142 L99,62 Z', '#78909C') + '<ellipse cx="72" cy="60" rx="28" ry="9" fill="#ECEFF1" stroke="' + C.osc + '" stroke-width="2"/>' + pa('M99,74 q32,4 -3,44', null, C.osc, 6));
+    return s; }
+  var BOC = [['Gesto', '30 segundos', 'pocas líneas sueltas para captar la forma general y la postura'], ['Contorno ciego', '1 minuto', 'se sigue el borde con los ojos, sin mirar la hoja: queda torcido y está bien'], ['Boceto con valores', '5 minutos', 'se suman luces y sombras con distintos grises']];
+  ej('bocetos', function (el) { escena(el, '', function () { return BOC.map(function (b, k) { return { vis: S(340, 210, taza(k, 100) + tx(170, 200, b[0] + ' · ' + b[1], { a: 'middle', s: 13, w: 900 })), txt: '<b>' + b[0] + '</b> (' + b[1] + '): ' + b[2] + '.' }; }).concat([{ vis: S(470, 210, [0, 1, 2].map(function (k) { return taza(k, 10 + k * 155) + tx(80 + k * 155, 198, BOC[k][1], { a: 'middle', s: 12, w: 900 }); }).join('')), txt: 'Es la <b>misma taza</b>. Según el tiempo y el objetivo, cada boceto registra cosas distintas.' }]); }); });
+  M.bocetos = { tipo: 'ejemplo', pasos: true, render: M.bocetos.render };
 
   // ---------- 2) color y emociones ----------
   var PAL = [['Cálida e intensa', ['#FFCA28', '#FB8C00', '#E53935', '#6D1B1B', '#FFF176'], 'energía, calor, urgencia'], ['Fría y oscura', ['#37474F', '#283593', '#1A237E', '#0D1B2A', '#90A4AE'], 'misterio, soledad, frío'], ['Pastel y clara', ['#E1F5FE', '#C8E6C9', '#F8BBD0', '#B39DDB', '#FFF9C4'], 'calma, ternura, suavidad'], ['Apagada y gris', ['#CFD8DC', '#A1887F', '#8D8D83', '#5D5A52', '#BCAAA4'], 'nostalgia, cansancio, quietud']];
