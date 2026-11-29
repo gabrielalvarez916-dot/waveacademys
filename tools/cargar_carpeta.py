@@ -25,9 +25,24 @@ for ruta in sys.argv[1:]:
         error = True; print(ruta, ': la carpeta NO se carga:'); [print('   ', m) for m in malos]; continue
     niv = {}
     for k, N in (M.get('niveles') or {}).items():
-        cons = [str(c if isinstance(c, str) else (c or {}).get('consigna', '')) for c in (N.get('carpeta') or [])]
+        cons = []
+        cons_neutro = []
+        for item in (N.get('carpeta') or []):
+            if isinstance(item, dict):
+                obj = dict(item)
+                obj['consigna'] = str(obj.get('consigna') or obj.get('texto') or '')
+                cons.append(obj)
+                obj_n = dict(obj)
+                obj_n['consigna'] = convertir([obj['consigna']])[0]
+                cons_neutro.append(obj_n)
+            else:
+                texto = str(item)
+                cons.append(texto)
+                cons_neutro.append(convertir([texto])[0])
         if not cons: continue
-        niv[k] = {'carpeta': cons, 'carpeta_neutro': [str(x) for x in convertir([str(c if isinstance(c, str) else (c or {}).get('consigna', '')) for c in N['carpeta_neutro']] if len(N.get('carpeta_neutro') or []) == len(cons) else cons)], 'respuestas_carpeta': N.get('respuestas_carpeta') or [],
+        niv[k] = {'carpeta': cons,
+                  'carpeta_neutro': cons_neutro,
+                  'respuestas_carpeta': N.get('respuestas_carpeta') or [],
                   'soluciones': {'carpeta': (N.get('soluciones') or {}).get('carpeta') or []}}
     if not niv: continue
     p = {'subject_id': M.get('subject_id'), 'tema': M.get('tema'), 'niveles': niv}
