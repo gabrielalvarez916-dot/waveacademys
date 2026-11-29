@@ -101,9 +101,20 @@
     var sid = est.data.id;
     var neutro = !!est.data.pais && est.data.pais !== 'Argentina'; // alumnos de otros países: clases y PDF en español neutro
 
-    var mat = await sb.from('subjects').select('id, name, color, intro_video_uid, intro_clase').eq('id', materiaId).maybeSingle();
+    var mat = await sb.from('subjects').select('id, name, color, grade_id, intro_video_uid, intro_clase').eq('id', materiaId).maybeSingle();
     if (mat.error) throw mat.error;
     if (!mat.data) throw new Error('No encontramos esta materia.');
+    // La carpeta física con este formato se habilita únicamente en Nivel Avanzado.
+    var esAvanzado = false;
+    if (mat.data.grade_id) {
+      var gradoNivel = await sb.from('grades').select('level_id').eq('id', mat.data.grade_id).maybeSingle();
+      if (gradoNivel.error) throw gradoNivel.error;
+      if (gradoNivel.data && gradoNivel.data.level_id) {
+        var nivelMateria = await sb.from('levels').select('name').eq('id', gradoNivel.data.level_id).maybeSingle();
+        if (nivelMateria.error) throw nivelMateria.error;
+        esAvanzado = !!(nivelMateria.data && nivelMateria.data.name === 'Nivel Avanzado');
+      }
+    }
     var iw = await sb.from('app_settings').select('value').eq('key', 'intro_wave').maybeSingle();
     var introWave = iw.data && iw.data.value && iw.data.value.uid ? iw.data.value : null;
 
@@ -214,7 +225,7 @@
     var susOk = !acc.error && acc.data === true;
 
     return {
-      neutro: neutro,
+      neutro: neutro, esAvanzado: esAvanzado,
       adaptaciones: adaptaciones, interactiva: interactiva, sid: sid, prueba: CUENTAS_PRUEBA.indexOf(sid) >= 0, introWave: introWave, materia: mat.data, temas: temas, pasos: porLeccion, carpeta: carpeta, progreso: progreso, repaso: repaso, hechas: hechas, examen: examen, juegos: juegos, juegoMejor: juegoMejor, saltos: saltos, desafio: desafio,
       sinAcceso: !susOk || (temas.some(function (t) { return t.lecciones.length; }) && !pasos.data.length)
     };
@@ -236,7 +247,7 @@
     if (p.pdf && D.interactiva && D.interactiva[l.id]) r.push('leccion'); // lección interactiva en lugar del PDF
     else if (p.pdf && p.pdf.tiene) r.push('pdf');
     // Paso a paso como paso del nivel: oculto (lo reemplaza la lección interactiva). Las filas step_by_step siguen en Supabase por si se quiere volver. // Paso a paso (solo en las lecciones que tienen ese paso en Supabase): después del PDF y antes de la carpeta
-    if (p.pdf && p.pdf.tiene && p.pdf.carpeta.length) r.push('carpeta');
+    if (D.esAvanzado && p.pdf && p.pdf.tiene && p.pdf.carpeta.length) r.push('carpeta');
     if (p.final && p.final.tiene) r.push('final');
     return r;
   }
