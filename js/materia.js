@@ -596,8 +596,9 @@
     if (!x || typeof x !== 'object' || x.tipo !== 'produccion') {
       return '<li>' + esc(consigna(x)) + '</li>';
     }
-    var imagen = x.ejemplo_png_base64
-      ? '<figure class="cp-produccion-ejemplo"><img src="data:image/png;base64,' + x.ejemplo_png_base64 + '" alt="' + esc(x.ejemplo_alt || 'Ejemplo visual de la técnica') + '"><figcaption>' + esc(x.ejemplo_pie || 'Ejemplo orientativo: observá la técnica, no lo copies literalmente.') + '</figcaption></figure>'
+    var srcImagen = x.ejemplo_data_uri || (x.ejemplo_png_base64 ? 'data:image/png;base64,' + x.ejemplo_png_base64 : '');
+    var imagen = srcImagen
+      ? '<figure class="cp-produccion-ejemplo"><img src="' + esc(srcImagen) + '" alt="' + esc(x.ejemplo_alt || 'Ejemplo visual de la técnica') + '"><figcaption>' + esc(x.ejemplo_pie || 'Ejemplo orientativo: observá la técnica, no lo copies literalmente.') + '</figcaption></figure>'
       : '';
     var pasos = Array.isArray(x.pasos) ? x.pasos : [];
     var materiales = Array.isArray(x.materiales) ? x.materiales : [];
