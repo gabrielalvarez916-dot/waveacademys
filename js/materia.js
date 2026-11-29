@@ -592,10 +592,31 @@
 
   function consigna(x) { return typeof x === 'string' ? x : (x && (x.consigna || x.texto)) || ''; }
 
+  // Producción de Arte guiada: cada paso trae su dibujo y el último muestra cómo puede quedar.
+  function produccionGuiadaHtml(x) {
+    var pasos = x.pasos, fin = pasos[pasos.length - 1];
+    function lista(v, clase) { return '<ul' + (clase ? ' class="' + clase + '"' : '') + '>' + (v || []).map(function (m) { return '<li>' + esc(m) + '</li>'; }).join('') + '</ul>'; }
+    function bloque(t, cuerpo, clase) { return '<section' + (clase ? ' class="' + clase + '"' : '') + '><b>' + t + '</b>' + cuerpo + '</section>'; }
+    return '<li class="cp-produccion"><div class="cp-produccion-etq">PRODUCCIÓN ARTÍSTICA</div>' +
+      '<h4>' + esc(x.titulo || 'Tu producción') + '</h4>' +
+      bloque('Qué vas a crear', '<p>' + esc(x.que_vas_a_crear || consigna(x)) + '</p>') +
+      bloque('Así puede quedar', '<figure class="cp-produccion-ejemplo"><img src="' + esc(fin.imagen) + '" alt="' + esc(x.ejemplo_alt || 'Ejemplo terminado') + '"><figcaption>' + esc(x.ejemplo_pie || '') + '</figcaption></figure>') +
+      bloque('Lo nuevo en este trabajo', '<p>' + esc(x.desafio || '') + '</p>', 'cp-produccion-consigna') +
+      bloque('Materiales', '<p>' + (x.materiales || []).map(esc).join(' · ') + '</p>') +
+      bloque('Paso a paso', '<div class="cp-pasos">' + pasos.map(function (p, i) {
+        return '<figure class="cp-paso"><img src="' + esc(p.imagen) + '" alt="' + esc('Dibujo del paso ' + (i + 1) + ': ' + p.titulo) + '" loading="lazy"><figcaption><strong>' + (i + 1) + ' · ' + esc(p.titulo) + '</strong>' + esc(p.texto) + '</figcaption></figure>';
+      }).join('') + '</div>') +
+      bloque('Tu producción', '<p>' + esc(x.consigna) + '</p><p>' + esc(x.tu_version || '') + '</p>', 'cp-produccion-consigna') +
+      bloque('Revisá antes de entregar', lista(x.revisa, 'cp-revisa')) +
+      (x.detalle ? bloque('Un detalle para pensar', '<p>' + esc(x.detalle) + '</p>', 'cp-produccion-detalle') : '') +
+      '</li>';
+  }
+
   function actividadCarpetaHtml(x, i) {
     if (!x || typeof x !== 'object' || x.tipo !== 'produccion') {
       return '<li>' + esc(consigna(x)) + '</li>';
     }
+    if (Array.isArray(x.pasos) && x.pasos[0] && typeof x.pasos[0] === 'object') return produccionGuiadaHtml(x);
     var srcImagen = x.ejemplo_data_uri || (x.ejemplo_png_base64 ? 'data:image/png;base64,' + x.ejemplo_png_base64 : '');
     var imagen = srcImagen
       ? '<figure class="cp-produccion-ejemplo"><img src="' + esc(srcImagen) + '" alt="' + esc(x.ejemplo_alt || 'Ejemplo visual de la técnica') + '"><figcaption>' + esc(x.ejemplo_pie || 'Ejemplo orientativo: observá la técnica, no lo copies literalmente.') + '</figcaption></figure>'

@@ -386,14 +386,57 @@ def razonamiento_carpeta(ruta, M, nivel):
                        'no se resuelve con sí o no ni completando una palabra, y su solución explica el porqué (10 palabras o más)')
     return out
 
-# 29/11/2026 (Gabriel): carpeta de Arte (Avanzado): en cada nivel, dos preguntas y, al final, una producción que el alumno hace en la hoja.
-PRODUCCION_CAMPOS = ('titulo', 'que_vas_a_crear', 'consigna', 'ejemplo_alt', 'ejemplo_pie', 'detalle')
+# 29/11/2026 (Gabriel): carpeta de Arte (Avanzado): en cada nivel, dos preguntas y, al final, una producción guiada en la que el
+# alumno termina una obra concreta (no un ejercicio suelto de técnica). Cada paso tiene su dibujo, ningún dibujo se repite
+# y la dificultad sube un poco lección a lección.
+PRODUCCION_CAMPOS = ('titulo', 'que_vas_a_crear', 'consigna', 'desafio', 'tu_version', 'ejemplo_alt', 'ejemplo_pie', 'detalle')
+PRODUCCION_PASOS = (4, 6)
+
+
+def _dibujo(ref):
+    """Contenido de la imagen de un paso (archivo del repo o data:), o None si no está."""
+    ref = str(ref or '')
+    if ref.startswith('data:image/'):
+        return ref.encode()
+    if ref.startswith('/assets/'):
+        f = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ref.split('?')[0].lstrip('/'))
+        if os.path.isfile(f):
+            with open(f, 'rb') as h:
+                return h.read()
+    return None
+
+
+def _producciones(M):
+    for k, N in sorted((M.get('niveles') or {}).items(), key=lambda x: int(x[0])):
+        cons = N.get('carpeta') or []
+        if cons and isinstance(cons[-1], dict) and cons[-1].get('tipo') == 'produccion':
+            yield k, cons[-1]
+
 
 def produccion_carpeta(ruta, M, nivel):
     u = ubicar(ruta)
     if nivel != 'avanzado' or not u or u['familia'] != 'arte': return []
     out = []
-    for k, N in sorted((M.get('niveles') or {}).items()):
+    # Lo que ya está en las otras misiones de la materia: para no repetir obras ni dibujos y seguir la dificultad.
+    titulos, dibujos, previas = set(), set(), []
+    raiz = os.path.dirname(os.path.dirname(os.path.abspath(ruta)))
+    yo = int(u['mision'])
+    for d in os.listdir(raiz):
+        m = re.fullmatch(r'mision-(\d+)', d)
+        f = os.path.join(raiz, d, d + '.json')
+        if not m or int(m.group(1)) == yo or not os.path.isfile(f): continue
+        with open(f, encoding='utf-8') as h:
+            otras = list(_producciones(json.load(h)))
+        for k, x in otras:
+            titulos.add(str(x.get('titulo') or '').strip().lower())
+            for p in x.get('pasos') or []:
+                if isinstance(p, dict) and _dibujo(p.get('imagen')): dibujos.add(_dibujo(p.get('imagen')))
+            if int(m.group(1)) < yo: previas.append((int(m.group(1)), int(k), x))
+    antes = max(previas, key=lambda v: v[:2])[2] if previas else {}
+    dificultad = antes.get('dificultad') if isinstance(antes.get('dificultad'), int) else 0
+    cant = len(antes.get('pasos') or [])
+    desafios = set()
+    for k, N in sorted((M.get('niveles') or {}).items(), key=lambda x: int(x[0])):
         cons = N.get('carpeta') or []
         if not cons: continue
         es = [isinstance(c, dict) and c.get('tipo') == 'produccion' for c in cons]
@@ -401,9 +444,35 @@ def produccion_carpeta(ruta, M, nivel):
             out.append(f'nivel {k} · carpeta: en Arte van dos preguntas y, al final, una producción ("tipo": "produccion")'); continue
         x = cons[-1]
         falta = [c for c in PRODUCCION_CAMPOS if not str(x.get(c) or '').strip()]
-        if not (str(x.get('ejemplo_data_uri') or '').startswith('data:image/') or x.get('ejemplo_png_base64')): falta.append('imagen de ejemplo (ejemplo_data_uri)')
-        if len([p for p in x.get('pasos') or [] if str(p).strip()]) < 3: falta.append('pasos (3 o más)')
         if not [m for m in x.get('materiales') or [] if str(m).strip()]: falta.append('materiales')
+        if len([r for r in x.get('revisa') or [] if str(r).strip()]) < 3: falta.append('lista para revisar (revisa, 3 o más)')
+        pasos = x.get('pasos') or []
+        if not (PRODUCCION_PASOS[0] <= len(pasos) <= PRODUCCION_PASOS[1]) or not all(isinstance(p, dict) for p in pasos):
+            falta.append(f'pasos guiados (de {PRODUCCION_PASOS[0]} a {PRODUCCION_PASOS[1]}, cada uno con titulo, texto e imagen)')
+        else:
+            for i, p in enumerate(pasos, 1):
+                img = _dibujo(p.get('imagen'))
+                if not str(p.get('titulo') or '').strip() or len(str(p.get('texto') or '').split()) < 15:
+                    falta.append(f'paso {i}: título y explicación de 15 palabras o más')
+                if img is None:
+                    falta.append(f'paso {i}: su dibujo')
+                elif img in dibujos:
+                    falta.append(f'paso {i}: dibujo propio (ese ya está en otro paso u otra producción)')
+                else:
+                    dibujos.add(img)
+        titulo = str(x.get('titulo') or '').strip().lower()
+        if titulo in titulos: falta.append('una obra distinta (el título ya se usó)')
+        titulos.add(titulo)
+        desafio = str(x.get('desafio') or '').strip().lower()
+        if desafio and desafio in desafios: falta.append('un desafío nuevo (se repite el de otra lección)')
+        desafios.add(desafio)
+        d = x.get('dificultad')
+        if not isinstance(d, int) or d <= dificultad:
+            falta.append(f'"dificultad" mayor que la de la lección anterior (más de {dificultad})')
+        else:
+            dificultad = d
+        if len(pasos) < cant: falta.append(f'no tener menos pasos que la lección anterior ({cant})')
+        cant = max(cant, len(pasos))
         if falta: out.append(f'nivel {k} · carpeta: a la producción le falta: ' + ', '.join(falta))
     return out
 

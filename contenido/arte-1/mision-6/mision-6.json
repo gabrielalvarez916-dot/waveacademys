@@ -173,26 +173,62 @@
         "Para apurarse, Juana deja su cuenco húmedo al rayo del sol. ¿Dónde convenía dejarlo: a la sombra o al sol?",
         {
           "tipo": "produccion",
-          "titulo": "Dibujo de una pieza modelada",
-          "que_vas_a_crear": "Vas a diseñar en una hoja un cuenco modelado, mostrando su volumen y señalando cómo se construyen sus paredes.",
-          "consigna": "Vas a diseñar en una hoja un cuenco modelado, mostrando su volumen y señalando cómo se construyen sus paredes.",
-          "ejemplo_data_uri": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22400%22%20height%3D%22230%22%20viewBox%3D%220%200%20400%20230%22%3E%3Crect%20width%3D%22400%22%20height%3D%22230%22%20rx%3D%2212%22%20fill%3D%22%23fbf9fd%22%2F%3E%3Cellipse%20cx%3D%22185%22%20cy%3D%22100%22%20rx%3D%2285%22%20ry%3D%2224%22%20fill%3D%22%23e7c7a6%22%20stroke%3D%22%232b2340%22%20stroke-width%3D%222%22%2F%3E%3Cline%20x1%3D%22100%22%20y1%3D%22100%22%20x2%3D%22125%22%20y2%3D%22155%22%20stroke%3D%22%23e8913a%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%2F%3E%3Cline%20x1%3D%22270%22%20y1%3D%22100%22%20x2%3D%22245%22%20y2%3D%22155%22%20stroke%3D%22%23e8913a%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%2F%3E%3Cellipse%20cx%3D%22185%22%20cy%3D%22155%22%20rx%3D%2260%22%20ry%3D%2216%22%20fill%3D%22%23c18b5a%22%20stroke%3D%22%232b2340%22%20stroke-width%3D%222%22%2F%3E%3Cline%20x1%3D%22100%22%20y1%3D%22100%22%20x2%3D%22125%22%20y2%3D%22155%22%20stroke%3D%22%232b2340%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%2F%3E%3Cline%20x1%3D%22270%22%20y1%3D%22100%22%20x2%3D%22245%22%20y2%3D%22155%22%20stroke%3D%22%232b2340%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22185%22%20y%3D%2245%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%232b2340%22%3EBORDE%20PAREJO%3C%2Ftext%3E%3Ctext%20x%3D%22185%22%20y%3D%22195%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%232b2340%22%3EVISTA%20EN%20PERSPECTIVA%3C%2Ftext%3E%3Ctext%20x%3D%22200%22%20y%3D%22225%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20fill%3D%22%23786b87%22%3EEJEMPLO%20ORIENTATIVO%20%C2%B7%20NO%20COPIAR%20LITERALMENTE%3C%2Ftext%3E%3C%2Fsvg%3E",
-          "ejemplo_alt": "Guía visual: Dibujo de una pieza modelada",
-          "ejemplo_pie": "Ejemplo de referencia para entender la técnica. No lo copies literalmente.",
-          "pasos": [
-            "Dibujá primero la forma general del cuenco en perspectiva.",
-            "Marcá el borde y la abertura con una elipse.",
-            "Mostrá con líneas suaves cómo se levantan las paredes desde la base.",
-            "Agregá sombras para que se entienda el volumen.",
-            "Señalá en el dibujo dónde se usaría el pellizcado y dónde iría un detalle de rollitos."
-          ],
+          "dificultad": 21,
+          "titulo": "Un cuenco modelado a mano",
+          "que_vas_a_crear": "Un cuenco de verdad, modelado con tus manos, decorado y terminado.",
+          "consigna": "Modelá un cuenco pequeño con técnica de pellizco y decoralo con relieve o incisiones.",
+          "desafio": "Trabajar en volumen con material real: controlar el grosor, la forma desde todos los lados y el secado.",
           "materiales": [
-            "Hoja de dibujo",
-            "Lápiz",
-            "Goma",
-            "Lápices de color o grafito"
+            "Arcilla de secado al aire, cerámica en frío o masa de sal",
+            "un vasito con agua",
+            "palillo y cuchara",
+            "una tabla o plástico para apoyar",
+            "témpera o acrílico para el final"
           ],
-          "detalle": "¿El dibujo permite reconocer la abertura, la base y el grosor de las paredes?"
+          "pasos": [
+            {
+              "titulo": "La bola",
+              "texto": "Amasá el material hasta que no tenga grietas ni aire. Formá una bola que entre en tu mano, haciéndola girar sobre la palma.",
+              "imagen": "/assets/producciones/arte-1/m6-1-paso1.svg?v=d3b9dd75"
+            },
+            {
+              "titulo": "El hueco",
+              "texto": "Sostené la bola y hundí el pulgar en el centro, sin llegar al fondo. Dejá abajo un grosor parecido al de un dedo meñique.",
+              "imagen": "/assets/producciones/arte-1/m6-1-paso2.svg?v=f147fa06"
+            },
+            {
+              "titulo": "Las paredes",
+              "texto": "Pellizcá entre el pulgar y los otros dedos, girando de a poco. Subí desde abajo hacia el borde para que la pared quede pareja.",
+              "imagen": "/assets/producciones/arte-1/m6-1-paso3.svg?v=0375e46e"
+            },
+            {
+              "titulo": "Base y borde",
+              "texto": "Apoyá el cuenco para aplanar la base o sumale un anillo bien unido. Emparejá el borde mirando de arriba y de costado. Cerrá las grietas con el dedo apenas húmedo.",
+              "imagen": "/assets/producciones/arte-1/m6-1-paso4.svg?v=0da4385b"
+            },
+            {
+              "titulo": "Relieve e incisiones",
+              "texto": "Marcá un dibujo que rodee la pieza con un palillo, o pegá formas chicas raspando y humedeciendo las dos partes antes de unirlas.",
+              "imagen": "/assets/producciones/arte-1/m6-1-paso5.svg?v=278314fd"
+            },
+            {
+              "titulo": "Secado y terminación",
+              "texto": "Dejá secar los días que indique tu material, lejos del sol fuerte. Después pintalo y firmá la base. No lo uses para comer ni para guardar agua.",
+              "imagen": "/assets/producciones/arte-1/m6-1-paso6.svg?v=d1eb1055"
+            }
+          ],
+          "tu_version": "Elegí la forma (alto, ancho o con borde ondulado), el uso para objetos secos y tu decoración.",
+          "revisa": [
+            "Se sostiene parado y no se balancea.",
+            "La pared tiene un grosor parejo.",
+            "No quedaron grietas abiertas.",
+            "La decoración rodea o acompaña la forma.",
+            "Está bien seco antes de pintar.",
+            "La forma y la decoración son tuyas."
+          ],
+          "detalle": "¿Qué hiciste cuando apareció una grieta o la pared quedó despareja?",
+          "ejemplo_alt": "Ejemplo terminado: Un cuenco modelado a mano",
+          "ejemplo_pie": "Es un ejemplo para entender el proceso: tu obra lleva tus propias decisiones."
         }
       ],
       "respuestas_carpeta": [
@@ -220,7 +256,7 @@
         "carpeta": [
           "Grietas.",
           "A la sombra.",
-          "No hay una única solución. Revisá que tu producción aplique la técnica, tenga decisiones visuales intencionales y esté terminada y segura."
+          "No hay una única solución. Revisá tu obra con la lista «Revisá antes de entregar»."
         ]
       },
       "leccion": {
@@ -561,26 +597,62 @@
         "Nahuel pegó en su obra un pedazo de vidrio roto porque brilla, y alguien puede cortarse. ¿Qué tiene que hacer con ese vidrio: sacarlo o dejarlo?",
         {
           "tipo": "produccion",
-          "titulo": "Diseño de una escultura ensamblada",
-          "que_vas_a_crear": "Vas a diseñar en una hoja una escultura hecha con materiales reutilizados, mostrando sus piezas y cómo se unen.",
-          "consigna": "Vas a diseñar en una hoja una escultura hecha con materiales reutilizados, mostrando sus piezas y cómo se unen.",
-          "ejemplo_data_uri": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22400%22%20height%3D%22230%22%20viewBox%3D%220%200%20400%20230%22%3E%3Crect%20width%3D%22400%22%20height%3D%22230%22%20rx%3D%2212%22%20fill%3D%22%23fbf9fd%22%2F%3E%3Crect%20x%3D%2245%22%20y%3D%2290%22%20width%3D%2270%22%20height%3D%2265%22%20rx%3D%225%22%20fill%3D%22%236a3fa0%22%20stroke%3D%22%232b2340%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22190%22%20cy%3D%22105%22%20r%3D%2234%22%20fill%3D%22%23e8913a%22%20stroke%3D%22%232b2340%22%20stroke-width%3D%222%22%2F%3E%3Crect%20x%3D%22275%22%20y%3D%2275%22%20width%3D%2275%22%20height%3D%2290%22%20rx%3D%225%22%20fill%3D%22%233aa6a0%22%20stroke%3D%22%232b2340%22%20stroke-width%3D%222%22%2F%3E%3Cline%20x1%3D%22115%22%20y1%3D%22120%22%20x2%3D%22155%22%20y2%3D%22105%22%20stroke%3D%22%232b2340%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%2F%3E%3Cline%20x1%3D%22224%22%20y1%3D%22105%22%20x2%3D%22275%22%20y2%3D%22115%22%20stroke%3D%22%232b2340%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%2280%22%20y%3D%22180%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%232b2340%22%3ECART%C3%93N%3C%2Ftext%3E%3Ctext%20x%3D%22190%22%20y%3D%22180%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%232b2340%22%3ETAPA%3C%2Ftext%3E%3Ctext%20x%3D%22312%22%20y%3D%22180%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%232b2340%22%3ETUBO%3C%2Ftext%3E%3Ctext%20x%3D%22200%22%20y%3D%22225%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20fill%3D%22%23786b87%22%3EEJEMPLO%20ORIENTATIVO%20%C2%B7%20NO%20COPIAR%20LITERALMENTE%3C%2Ftext%3E%3C%2Fsvg%3E",
-          "ejemplo_alt": "Guía visual: Diseño de una escultura ensamblada",
-          "ejemplo_pie": "Ejemplo de referencia para entender la técnica. No lo copies literalmente.",
-          "pasos": [
-            "Elegí una idea: animal, vehículo o figura abstracta.",
-            "Dibujá la escultura desde un punto de vista que permita ver sus partes.",
-            "Usá formas simples para representar cada material.",
-            "Señalá con líneas dónde se atan, encastran o pegan las piezas.",
-            "Agregá una pequeña vista lateral para mostrar el volumen."
-          ],
+          "dificultad": 22,
+          "titulo": "Un personaje con material reciclado",
+          "que_vas_a_crear": "Una escultura de un personaje armada con objetos reutilizados que transmita una idea.",
+          "consigna": "Ensamblá con material reutilizado un personaje que se sostenga solo y comunique una idea con su postura y sus detalles.",
+          "desafio": "Resolver uniones y equilibrio: la obra tiene que mantenerse firme y verse bien desde todos los lados.",
           "materiales": [
-            "Hoja de dibujo",
-            "Lápiz y goma",
-            "Regla opcional",
-            "Lápices de color"
+            "Cajas, tubos, tapas y envases limpios y secos",
+            "cinta de papel y pegamento fuerte",
+            "tijera",
+            "cordón o alambre blando",
+            "témpera o acrílico"
           ],
-          "detalle": "¿Se entiende qué piezas forman la escultura y qué unión mantiene cada una en su lugar?"
+          "pasos": [
+            {
+              "titulo": "La idea y el boceto",
+              "texto": "Pensá qué querés transmitir y qué personaje lo haría. Dibujalo de frente y de costado, marcando por dónde se apoya.",
+              "imagen": "/assets/producciones/arte-1/m6-2-paso1.svg?v=ec22d912"
+            },
+            {
+              "titulo": "Elegir las piezas",
+              "texto": "Juntá materiales limpios y probá cuál sirve para cada parte por su forma. Descartá los que estén rotos, sucios o con filo.",
+              "imagen": "/assets/producciones/arte-1/m6-2-paso2.svg?v=0b8039c1"
+            },
+            {
+              "titulo": "La estructura",
+              "texto": "Uní primero cuerpo, cabeza y piernas. Usá solapas, encastres o cinta antes del pegamento para probar. Para cortes difíciles pedí ayuda a un adulto.",
+              "imagen": "/assets/producciones/arte-1/m6-2-paso3.svg?v=b4df2353"
+            },
+            {
+              "titulo": "Equilibrio y brazos",
+              "texto": "Agregá pies anchos y los brazos en una posición que diga algo. Si se cae, mové el peso o agrandá la base. Giralo y miralo desde atrás.",
+              "imagen": "/assets/producciones/arte-1/m6-2-paso4.svg?v=f70baa9a"
+            },
+            {
+              "titulo": "Rasgos y detalles",
+              "texto": "Usá tapas y objetos chicos para cara y accesorios que refuercen la idea. Cada agregado tiene que tener una razón.",
+              "imagen": "/assets/producciones/arte-1/m6-2-paso5.svg?v=8d172b98"
+            },
+            {
+              "titulo": "Terminación y presentación",
+              "texto": "Decidí qué material queda a la vista y qué se pinta. Revisá todas las uniones, ponelo sobre una base y escribí su nombre.",
+              "imagen": "/assets/producciones/arte-1/m6-2-paso6.svg?v=0212c57f"
+            }
+          ],
+          "tu_version": "Inventá tu personaje: un animal, un guardián, un músico o un ser imaginario, según tu idea y tus materiales.",
+          "revisa": [
+            "Se sostiene solo.",
+            "Las uniones aguantan un movimiento suave.",
+            "Está resuelto de frente, costado y atrás.",
+            "Se aprovecha la forma de los objetos.",
+            "La postura y los detalles comunican la idea.",
+            "No tiene partes filosas ni sucias."
+          ],
+          "detalle": "¿Qué unión te dio más trabajo y cómo la resolviste?",
+          "ejemplo_alt": "Ejemplo terminado: Un personaje con material reciclado",
+          "ejemplo_pie": "Es un ejemplo para entender el proceso: tu obra lleva tus propias decisiones."
         }
       ],
       "respuestas_carpeta": [
@@ -607,7 +679,7 @@
         "carpeta": [
           "Reforzar la unión.",
           "Sacarlo.",
-          "No hay una única solución. Revisá que tu producción aplique la técnica, tenga decisiones visuales intencionales y esté terminada y segura."
+          "No hay una única solución. Revisá tu obra con la lista «Revisá antes de entregar»."
         ]
       },
       "leccion": {
@@ -982,25 +1054,62 @@
         "Pedro quiere transformar el sombrero de su tía sin avisarle. ¿Qué tiene que hacer antes de tocarlo?",
         {
           "tipo": "produccion",
-          "titulo": "Antes y después de un objeto",
-          "que_vas_a_crear": "Vas a crear una lámina que muestre cómo cambia la lectura de un objeto cotidiano cuando se transforma o se presenta de otra manera.",
-          "consigna": "Vas a crear una lámina que muestre cómo cambia la lectura de un objeto cotidiano cuando se transforma o se presenta de otra manera.",
-          "ejemplo_data_uri": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22400%22%20height%3D%22230%22%20viewBox%3D%220%200%20400%20230%22%3E%3Crect%20width%3D%22400%22%20height%3D%22230%22%20rx%3D%2212%22%20fill%3D%22%23fbf9fd%22%2F%3E%3Crect%20x%3D%2225%22%20y%3D%2250%22%20width%3D%22150%22%20height%3D%22110%22%20rx%3D%225%22%20fill%3D%22%23ece7f2%22%20stroke%3D%22%232b2340%22%20stroke-width%3D%222%22%2F%3E%3Crect%20x%3D%22225%22%20y%3D%2250%22%20width%3D%22150%22%20height%3D%22110%22%20rx%3D%225%22%20fill%3D%22%23e3f1ed%22%20stroke%3D%22%232b2340%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%22105%22%20r%3D%2234%22%20fill%3D%22%23d5b38a%22%20stroke%3D%22%232b2340%22%20stroke-width%3D%222%22%2F%3E%3Cline%20x1%3D%2280%22%20y1%3D%22145%22%20x2%3D%22120%22%20y2%3D%22145%22%20stroke%3D%22%232b2340%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%2F%3E%3Crect%20x%3D%22275%22%20y%3D%2280%22%20width%3D%2250%22%20height%3D%2255%22%20rx%3D%225%22%20fill%3D%22%23e8913a%22%20stroke%3D%22%232b2340%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%22145%22%20r%3D%2218%22%20fill%3D%22%236a3fa0%22%20stroke%3D%22%232b2340%22%20stroke-width%3D%222%22%2F%3E%3Cline%20x1%3D%22175%22%20y1%3D%22105%22%20x2%3D%22225%22%20y2%3D%22105%22%20stroke%3D%22%233aa6a0%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22100%22%20y%3D%22185%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%232b2340%22%3EANTES%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22185%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%232b2340%22%3EDESPU%C3%89S%3C%2Ftext%3E%3Ctext%20x%3D%22200%22%20y%3D%22225%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20fill%3D%22%23786b87%22%3EEJEMPLO%20ORIENTATIVO%20%C2%B7%20NO%20COPIAR%20LITERALMENTE%3C%2Ftext%3E%3C%2Fsvg%3E",
-          "ejemplo_alt": "Guía visual: Antes y después de un objeto",
-          "ejemplo_pie": "Ejemplo de referencia para entender la técnica. No lo copies literalmente.",
-          "pasos": [
-            "Elegí un objeto cotidiano que puedas dibujar.",
-            "En el primer recuadro, representalo en su uso habitual.",
-            "En el segundo, dibujá una transformación o una presentación inesperada.",
-            "Agregá un título que ayude a mirar el objeto de otra manera.",
-            "Anotá qué cambió: su forma, su uso o su contexto."
-          ],
+          "dificultad": 23,
+          "titulo": "Un objeto que cambia de sentido",
+          "que_vas_a_crear": "Un objeto cotidiano transformado en una obra que haga pensar otra cosa.",
+          "consigna": "Elegí un objeto de uso diario e intervenilo para darle un sentido nuevo.",
+          "desafio": "Partir de un concepto: cada cambio tiene que empujar al objeto hacia el nuevo sentido.",
           "materiales": [
-            "Hoja de dibujo",
-            "Lápiz y goma",
-            "Lápices de color o fibras"
+            "Un objeto en desuso que puedas intervenir (con permiso)",
+            "materiales chicos para sumar",
+            "pegamento y cinta",
+            "témpera o acrílico",
+            "cartulina para la ficha"
           ],
-          "detalle": "¿Qué decisión hace que el objeto deje de parecer algo cotidiano y empiece a leerse como obra?"
+          "pasos": [
+            {
+              "titulo": "El objeto",
+              "texto": "Elegí un objeto que ya no se use y pedí permiso para intervenirlo. Evitá vidrio rajado, cosas eléctricas o con restos. Limpialo y dibujalo como está.",
+              "imagen": "/assets/producciones/arte-1/m6-3-paso1.svg?v=d07be172"
+            },
+            {
+              "titulo": "El cambio de sentido",
+              "texto": "Escribí para qué sirve, a qué se parece y qué más podría significar. Elegí una idea nueva que quieras que otra persona descubra.",
+              "imagen": "/assets/producciones/arte-1/m6-3-paso2.svg?v=72d3b12f"
+            },
+            {
+              "titulo": "Plan y preparación",
+              "texto": "Bocetá cómo va a quedar y qué conservás para que todavía se reconozca. Sacá la etiqueta, prepará la superficie y probá los materiales.",
+              "imagen": "/assets/producciones/arte-1/m6-3-paso3.svg?v=af51e9e0"
+            },
+            {
+              "titulo": "La primera intervención",
+              "texto": "Hacé el cambio principal, el que más transforme el sentido. En el ejemplo se arma un suelo dentro del frasco.",
+              "imagen": "/assets/producciones/arte-1/m6-3-paso4.svg?v=58af21bf"
+            },
+            {
+              "titulo": "Los elementos que hablan",
+              "texto": "Sumá pocos elementos relacionados con tu idea. Ubicá el más importante donde primero se mire y sacá lo que sobre.",
+              "imagen": "/assets/producciones/arte-1/m6-3-paso5.svg?v=6271ea42"
+            },
+            {
+              "titulo": "La exhibición",
+              "texto": "Decidí sobre qué base se muestra, a qué altura y con qué luz. Escribí una ficha con el título, tu nombre y los materiales.",
+              "imagen": "/assets/producciones/arte-1/m6-3-paso6.svg?v=d8f969d0"
+            }
+          ],
+          "tu_version": "Tu objeto puede ser un zapato, un reloj, una valija, una taza u otro. Tu idea y tus cambios tienen que ser propios.",
+          "revisa": [
+            "Todavía se reconoce el objeto original.",
+            "Su sentido cambió.",
+            "Cada elemento agregado ayuda a la idea.",
+            "Está firme y se puede exhibir.",
+            "La forma de mostrarlo está decidida.",
+            "El título abre ideas sin explicar todo."
+          ],
+          "detalle": "Mostralo sin explicar nada: ¿qué interpretó la otra persona?",
+          "ejemplo_alt": "Ejemplo terminado: Un objeto que cambia de sentido",
+          "ejemplo_pie": "Es un ejemplo para entender el proceso: tu obra lleva tus propias decisiones."
         }
       ],
       "respuestas_carpeta": [
@@ -1028,7 +1137,7 @@
         "carpeta": [
           "Una base.",
           "Pedir permiso.",
-          "No hay una única solución. Revisá que tu producción aplique la técnica, tenga decisiones visuales intencionales y esté terminada y segura."
+          "No hay una única solución. Revisá tu obra con la lista «Revisá antes de entregar»."
         ]
       },
       "leccion": {
@@ -1386,26 +1495,62 @@
         "Al cortar, Amparo le sacó todas las pestañas a su desarrollo y no tiene dónde poner cola. ¿Cómo se llaman esas pestañas?",
         {
           "tipo": "produccion",
-          "titulo": "Diseño de un desarrollo plano",
-          "que_vas_a_crear": "Vas a dibujar en una hoja el patrón abierto de un cubo o prisma, con sus caras, líneas de pliegue y solapas.",
-          "consigna": "Vas a dibujar en una hoja el patrón abierto de un cubo o prisma, con sus caras, líneas de pliegue y solapas.",
-          "ejemplo_data_uri": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22400%22%20height%3D%22230%22%20viewBox%3D%220%200%20400%20230%22%3E%3Crect%20width%3D%22400%22%20height%3D%22230%22%20rx%3D%2212%22%20fill%3D%22%23fbf9fd%22%2F%3E%3Cg%20stroke%3D%22%232b2340%22%20stroke-width%3D%222%22%3E%3Crect%20x%3D%22145%22%20y%3D%2265%22%20width%3D%2255%22%20height%3D%2255%22%20fill%3D%22%236a3fa0%22%2F%3E%3Crect%20x%3D%2290%22%20y%3D%2265%22%20width%3D%2255%22%20height%3D%2255%22%20fill%3D%22%233aa6a0%22%2F%3E%3Crect%20x%3D%22200%22%20y%3D%2265%22%20width%3D%2255%22%20height%3D%2255%22%20fill%3D%22%23e8913a%22%2F%3E%3Crect%20x%3D%22145%22%20y%3D%2210%22%20width%3D%2255%22%20height%3D%2255%22%20fill%3D%22%23e7c96d%22%2F%3E%3Crect%20x%3D%22145%22%20y%3D%22120%22%20width%3D%2255%22%20height%3D%2255%22%20fill%3D%22%23d8eee9%22%2F%3E%3Crect%20x%3D%22145%22%20y%3D%22175%22%20width%3D%2255%22%20height%3D%2230%22%20fill%3D%22%23f0d7bd%22%2F%3E%3C%2Fg%3E%3Cg%20font-family%3D%22Arial%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%232b2340%22%20text-anchor%3D%22middle%22%3E%3Ctext%20x%3D%22172%22%20y%3D%22215%22%3ESOLAPAS%3C%2Ftext%3E%3Ctext%20x%3D%22172%22%20y%3D%2295%22%20fill%3D%22white%22%3ECARA%3C%2Ftext%3E%3Ctext%20x%3D%22172%22%20y%3D%22225%22%20font-size%3D%229%22%20fill%3D%22%23786b87%22%3EEJEMPLO%20ORIENTATIVO%20%C2%B7%20NO%20COPIAR%20LITERALMENTE%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E",
-          "ejemplo_alt": "Guía visual: caras unidas, pliegues y solapas de un cubo",
-          "ejemplo_pie": "Ejemplo de referencia para entender cómo se distribuyen las caras. No lo copies literalmente.",
-          "pasos": [
-            "Elegí un cubo o prisma sencillo.",
-            "Dibujá las caras unidas como una plantilla abierta.",
-            "Agregá solapas en los bordes que se van a pegar.",
-            "Marcá los pliegues con línea discontinua y los cortes con línea continua.",
-            "Escribí qué caras se unirán al cerrar el volumen."
-          ],
+          "dificultad": 24,
+          "titulo": "Una casa que nace de un plano",
+          "que_vas_a_crear": "Una casa en tres dimensiones construida a partir de un molde plano diseñado por vos.",
+          "consigna": "Diseñá el desarrollo plano de una casa con medidas y pestañas, decoralo, plegalo, armalo y ubicalo en su entorno.",
+          "desafio": "Anticipar el volumen: medir y decorar en plano pensando dónde va a quedar cada cosa ya armada.",
           "materiales": [
-            "Hoja de dibujo o cartulina fina",
-            "Lápiz",
-            "Regla",
-            "Goma"
+            "Cartulina firme",
+            "regla, escuadra y lápiz",
+            "tijera y pegamento",
+            "un palito sin punta o birome sin tinta para marcar pliegues",
+            "fibras, témpera o papeles"
           ],
-          "detalle": "¿Tu patrón tiene todas las caras necesarias y solapas suficientes para cerrar el volumen?"
+          "pasos": [
+            {
+              "titulo": "Las caras",
+              "texto": "Dibujá en fila cuatro paredes del mismo alto. Sumá la base, dos triángulos para los frentes del techo y dos rectángulos para la tapa. Primero hacé una prueba chica en papel.",
+              "imagen": "/assets/producciones/arte-1/m6-4-paso1.svg?v=a55baf9e"
+            },
+            {
+              "titulo": "Medidas y pestañas",
+              "texto": "Pasá el molde a la cartulina con regla y escuadra. Los lados que se van a juntar tienen que medir lo mismo. Agregá pestañas de 1 cm y comprobá que cada unión tenga una.",
+              "imagen": "/assets/producciones/arte-1/m6-4-paso2.svg?v=418a7d7b"
+            },
+            {
+              "titulo": "Color y aberturas",
+              "texto": "Pintá y dibujá las puertas y ventanas con el molde todavía plano. Pensá qué lado queda arriba. Marcá los pliegues presionando sobre la regla.",
+              "imagen": "/assets/producciones/arte-1/m6-4-paso3.svg?v=03a37d1e"
+            },
+            {
+              "titulo": "Detalles en plano",
+              "texto": "Agregá tejas, marcos, plantas o carteles. Dejá secar y no pongas pegamento ni pintura gruesa sobre las pestañas.",
+              "imagen": "/assets/producciones/arte-1/m6-4-paso4.svg?v=d00dc2fd"
+            },
+            {
+              "titulo": "Recortar, plegar y pegar",
+              "texto": "Recortá por el contorno, plegá todo antes de pegar y uní de a una pestaña, sosteniendo unos segundos. Si algo no cierra, revisá las medidas.",
+              "imagen": "/assets/producciones/arte-1/m6-4-paso5.svg?v=e456970d"
+            },
+            {
+              "titulo": "El entorno",
+              "texto": "Pegá la casa sobre una base y sumá pocos elementos que muestren dónde está. Revisá las uniones y firmá abajo.",
+              "imagen": "/assets/producciones/arte-1/m6-4-paso6.svg?v=f58f44a2"
+            }
+          ],
+          "tu_version": "Diseñá tu casa, un local, una torre o un refugio, con tus medidas, tus aberturas y tu entorno.",
+          "revisa": [
+            "Los lados que se unen miden lo mismo.",
+            "Cierra sin deformarse.",
+            "Los dibujos quedaron derechos al armar.",
+            "Los pliegues están marcados y prolijos.",
+            "El entorno acompaña sin tapar.",
+            "El diseño es propio."
+          ],
+          "detalle": "¿Qué cambiarías del molde si tuvieras que armarla otra vez?",
+          "ejemplo_alt": "Ejemplo terminado: Una casa que nace de un plano",
+          "ejemplo_pie": "Es un ejemplo para entender el proceso: tu obra lleva tus propias decisiones."
         }
       ],
       "respuestas_carpeta": [
@@ -1432,7 +1577,7 @@
         "carpeta": [
           "Marcarlos antes.",
           "Solapas.",
-          "No hay una única solución. Revisá que el patrón incluya todas las caras, marque los pliegues y tenga solapas suficientes para unirlas."
+          "No hay una única solución. Revisá tu obra con la lista «Revisá antes de entregar»."
         ]
       },
       "leccion": {

@@ -32,9 +32,7 @@ for ruta in sys.argv[1:]:
                 obj = dict(item)
                 obj['consigna'] = str(obj.get('consigna') or obj.get('texto') or '')
                 cons.append(obj)
-                obj_n = dict(obj)
-                obj_n['consigna'] = convertir([obj['consigna']])[0]
-                cons_neutro.append(obj_n)
+                cons_neutro.append(convertir(obj))  # toda la producción en neutro (las imágenes data: no se tocan)
             else:
                 texto = str(item)
                 cons.append(texto)

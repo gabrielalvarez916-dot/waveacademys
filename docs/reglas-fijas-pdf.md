@@ -188,21 +188,15 @@ Por qué: las clases y los PDF se estaban acortando y las preguntas volviéndose
 
 ### Carpeta de Arte (Avanzado · 29/11/2026)
 
-En cada nivel, tres consignas en este orden: **dos preguntas** y **una producción** que el alumno hace en la hoja. Lo controla `tools/control_calidad.py` (`produccion_carpeta`).
+Cada nivel lleva dos preguntas y, al final, una producción (`"tipo": "produccion"`).
 
-La producción es un objeto con: `"tipo": "produccion"`, `titulo`, `que_vas_a_crear`, `consigna`, `ejemplo_data_uri` (imagen guía en SVG o PNG), `ejemplo_alt`, `ejemplo_pie` (aclara que es de referencia y no se copia), `pasos` (3 o más), `materiales` y `detalle` (una pregunta para que el alumno revise su trabajo). La producción tiene que salir del tema de ese nivel y la imagen guía tiene que mostrar esa técnica; mirarla en pantalla antes de subir. En `soluciones.carpeta` va con qué criterios se revisa (no hay una única solución). Modelo: `contenido/arte-1/mision-1` a `mision-6`.
+**La producción termina en una obra concreta** (un paisaje, un afiche, una historieta, un cuenco, una maqueta…). Dibujar puntos, líneas o muestras sueltas sin crear algo no vale: la técnica de la lección es la herramienta para hacer la obra. Es para secundaria: ni infantil ni un proyecto de diseño enorme. La referencia aprobada es «Un paisaje en profundidad».
 
-La carpeta no se corrige.
-
-### Carpeta de Inglés (Avanzado · 29/11/2026)
-
-El inglés no se aprende como el castellano: el nivel sale de **lo que ya se enseñó en las lecciones**, no de lo que se supone que el alumno sabe. En cada nivel, tres actividades de tipos distintos (`carpeta_tipo`, paralela a `carpeta`). Lo controla `tools/control_calidad.py` (`ingles_carpeta`).
-
-1. `leer` (leer para resolver): un texto muy corto y reconocible (perfil, horario, invitación, chat, menú) que sirve para **hacer algo** (elegir, invitar, ayudar). Formato, separado por líneas en blanco: para qué se lee · el texto en inglés entre « » · qué hay que resolver. Ayuda para las palabras nuevas. En 1.º y 2.º se responde en castellano.
-2. Practicar la lengua, rotando: `relacionar`, `armar`, `completar` (con sentido, según el contexto) o `corregir`. No se repite en dos niveles seguidos y en la misión hay al menos 3 distintos. Las opciones van mezcladas.
-3. 1.º a 4.º: `transformar` (escribir cambiando los datos de un modelo; en 3.º y 4.º, textos más largos y menos ayuda). 5.º y 6.º: `producir` (producción propia, con situación y propósito).
-
-La solución de la tercera lleva un ejemplo posible y una lista para revisarse («Revisá: …»). La carpeta no se corrige. Modelo: `contenido/ingles-1/mision-1` a `mision-8` (`tools/carpeta/ingles1.py`).
+- Campos: `titulo`, `que_vas_a_crear`, `consigna`, `desafio` (lo nuevo de este trabajo), `materiales`, `pasos`, `tu_version` (qué decide el alumno), `revisa` (3 o más), `detalle`, `ejemplo_alt`, `ejemplo_pie`, `dificultad`.
+- `pasos`: de 4 a 6, cada uno con `titulo`, `texto` (cómo se hace, 15 palabras o más) e `imagen` que muestra cómo va avanzando esa misma obra. El último dibujo es el resultado. Ningún dibujo ni obra se repite en la materia.
+- **La dificultad sube un poco lección a lección, no es siempre la misma:** cada una suma una exigencia nueva (`desafio`), `dificultad` es mayor que la anterior y la cantidad de pasos no baja. Se empieza con 4 pasos y el ejemplo de cerca; más adelante hay más pasos y más decisiones propias. En modelado, ensamblado y volumen se construye el objeto de verdad.
+- El control no puede juzgar si una obra es realmente más difícil ni si está bien dibujada: eso se revisa mirando las producciones en orden.
+- Los dibujos van como archivos en `assets/producciones/` (así la materia no se vuelve pesada). Los de Arte I salen de `tools/carpeta/arte_producciones.py`.
 
 ## Carpeta de Lengua (Avanzado · 29/11/2026)
 

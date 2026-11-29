@@ -629,3 +629,12 @@ html.ap-sin-anim .dm-op.on, html.ap-sin-anim .dm-chip.on { animation: none; }
 .cp-produccion-detalle { padding-top:7px; border-top:1px dashed #d8d1e2; }
 /* consignas y soluciones de carpeta con texto en varias líneas */
 .cp-ejercicios li:not(.cp-produccion), .cp-soluciones li { white-space: pre-line; }
+.cp-pasos { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:14px; margin-top:8px; }
+.cp-paso { margin:0; border-top:3px solid #8060a8; padding-top:8px; break-inside:avoid; }
+.cp-paso img { display:block; width:100%; height:auto; }
+.cp-paso figcaption { margin-top:6px; font-size:.86rem; line-height:1.5; }
+.cp-paso figcaption strong { display:block; margin-bottom:3px; color:#49336b; }
+.cp-produccion ul.cp-revisa { list-style:none; margin:6px 0 0; padding:0; }
+.cp-produccion ul.cp-revisa li { padding:3px 0 3px 22px; margin:0; border:0; position:relative; }
+.cp-produccion ul.cp-revisa li::before { content:"☐"; position:absolute; left:0; }
+@media (max-width:620px) { .cp-pasos { grid-template-columns:1fr; } }
