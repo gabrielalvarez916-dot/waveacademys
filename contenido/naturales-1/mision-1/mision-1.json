@@ -1,2665 +1,2670 @@
 {
- "subject_id": "9fa85d7b-ee7a-4853-8486-a69f9b539c12",
- "tema": 1,
- "practica": "Práctica general: ciencia y método",
- "examen_titulo": "Nivel jefe: ciencia y método",
- "niveles": {
-  "1": {
-   "objetivo": "Vas a poder observar con atención, distinguir preguntas investigables y escribir una hipótesis que se pueda poner a prueba.",
-   "vas_a_ver": [
-    "Qué es observar en ciencia",
-    "Preguntas investigables",
-    "Qué es una hipótesis",
-    "Cómo escribirla: si… entonces…",
-    "El camino de la investigación"
-   ],
-   "secciones": [
-    {
-     "etapa": 1,
-     "titulo": "Observar",
-     "bloques": [
-      {
-       "tipo": "definicion",
-       "titulo": "Observar",
-       "texto": "En ciencia, <b>observar</b> es mirar con atención los detalles y <b>registrarlos</b>: qué cambió, cuánto, dónde y en cuánto tiempo."
-      },
-      {
-       "tipo": "ejemplo",
-       "titulo": "Dos cubitos de hielo",
-       "texto": "Uno al sol y otro a la sombra.",
-       "items": [
-        "Observación pobre: \"el del sol se derritió rápido\".",
-        "Observación científica: \"al sol tardó 6 minutos; a la sombra, 15\".",
-        "La segunda tiene datos que se pueden comparar."
-       ]
-      }
-     ]
-    },
-    {
-     "etapa": 1,
-     "titulo": "Preguntas investigables",
-     "bloques": [
-      {
-       "tipo": "definicion",
-       "titulo": "Pregunta investigable",
-       "texto": "Es una pregunta que se puede responder <b>observando o haciendo un experimento</b>. Las preguntas de gusto u opinión no son investigables."
-      },
-      {
-       "tipo": "tabla",
-       "titulo": "¿Se puede investigar?",
-       "columnas": [
-        "Pregunta",
-        "¿Investigable?"
-       ],
-       "filas": [
-        [
-         "¿El hielo se derrite más rápido al sol?",
-         "Sí"
-        ],
-        [
-         "¿Cuánto tarda en derretirse un cubito?",
-         "Sí"
-        ],
-        [
-         "¿El hielo es lindo?",
-         "No: es un gusto"
-        ]
-       ],
-       "iguales": true
-      }
-     ]
-    },
-    {
-     "etapa": 2,
-     "titulo": "La hipótesis",
-     "bloques": [
-      {
-       "tipo": "parrafo",
-       "texto": "Una <b>hipótesis</b> es una <b>posible respuesta</b> a la pregunta investigable, que se puede poner a prueba. Se suele escribir con la forma <b>si…, entonces…</b>"
-      },
-      {
-       "tipo": "ejemplo",
-       "titulo": "La hipótesis del hielo",
-       "texto": "Pregunta: ¿el calor influye en cuánto tarda en derretirse el hielo?",
-       "items": [
-        "Hipótesis: si el hielo recibe más calor, entonces se derrite más rápido.",
-        "Prueba: un cubito bajo una lámpara y otro sin lámpara.",
-        "Si el de la lámpara se derrite antes, la hipótesis se confirma."
-       ]
-      }
-     ]
-    },
-    {
-     "etapa": 2,
-     "titulo": "El camino de la investigación",
-     "bloques": [
-      {
-       "tipo": "parrafo",
-       "texto": "Observar → preguntar → proponer una hipótesis → experimentar → concluir. Si la hipótesis no se confirma, no es un fracaso: también se aprende y se propone otra."
-      },
-      {
-       "tipo": "imagen",
-       "imagen_tipo": "diagrama",
-       "titulo": "El camino de la investigación",
-       "texto": "Cada paso lleva al siguiente.",
-       "imagen_descripcion": "Cinco recuadros unidos por flechas: observar, preguntar, hipótesis, experimentar y concluir.",
-       "imagen_fuente": "Dibujo propio (matplotlib).",
-       "png_base64": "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"
-      }
-     ]
-    }
-   ],
-   "ejemplo_completo": {
-    "titulo": "el pan",
-    "planteo": "Un pan guardado en un lugar húmedo se llenó de hongos antes que otro guardado en un lugar seco. Escribí una pregunta investigable y una hipótesis.",
-    "pasos": [
-     "Observación: el pan del lugar húmedo tuvo hongos antes.",
-     "Pregunta investigable: ¿la humedad influye en cuánto tardan en aparecer los hongos?",
-     "Hipótesis: si el pan está en un lugar más húmedo, entonces le aparecen hongos más rápido.",
-     "Se podría probar con dos panes iguales, uno en un lugar húmedo y otro en uno seco."
-    ]
-   },
-   "ejemplo_incompleto": {
-    "titulo": "la planta",
-    "planteo": "Completá los espacios.",
-    "pasos": [
-     "Pregunta: ¿la luz influye en el crecimiento de una planta? Es una pregunta ___ .",
-     "Hipótesis: si la planta recibe más luz, ___ crece más."
-    ]
-   },
-   "ejemplo_solo": {
-    "titulo": "el azúcar",
-    "planteo": "Escribí una hipótesis para la pregunta: ¿el azúcar se disuelve más rápido en agua caliente que en agua fría?"
-   },
-   "tip": {
-    "titulo": "Si… entonces…",
-    "texto": "Si tu hipótesis no tiene la forma si… entonces…, probá reescribirla así: te ayuda a ver qué tenés que cambiar y qué tenés que medir."
-   },
-   "ojo": [
-    "Escribir la hipótesis como pregunta: tiene que ser una respuesta posible.",
-    "Confundir una hipótesis con una opinión: la hipótesis se puede comprobar."
-   ],
-   "resumen": [
-    {
-     "titulo": "Observar",
-     "texto": "Mirar con atención y registrar datos."
-    },
-    {
-     "titulo": "Pregunta investigable",
-     "texto": "Se responde observando o experimentando."
-    },
-    {
-     "titulo": "Hipótesis",
-     "texto": "Posible respuesta: si…, entonces…"
-    },
-    {
-     "titulo": "Camino",
-     "texto": "Observar, preguntar, hipótesis, experimentar, concluir."
-    }
-   ],
-   "glosario": [
-    {
-     "palabra": "Observar",
-     "significado": "Mirar con atención y anotar los detalles."
-    },
-    {
-     "palabra": "Registro",
-     "significado": "Lo que se anota de lo observado."
-    },
-    {
-     "palabra": "Investigable",
-     "significado": "Que se puede averiguar con observaciones o experimentos."
-    },
-    {
-     "palabra": "Hipótesis",
-     "significado": "Posible respuesta que se pone a prueba."
-    },
-    {
-     "palabra": "Experimento",
-     "significado": "Prueba preparada para comprobar una hipótesis."
-    }
-   ],
-   "carpeta": [
-    "Rita pregunta: «¿Es más linda la flor roja o la flor blanca?». No se puede investigar: ¿de qué depende la respuesta? Completá: del ___ de cada persona.",
-    "Bruno quiere saber cuántos minutos tarda en secarse una media colgada al sol. ¿Qué instrumento le permite medirlo?",
-    "Completá la hipótesis de Ana con la palabra que falta: «Si el pan queda al aire, ___ se pondrá duro antes».",
-    "Un compañero escribió como hipótesis: «¿La sombra conserva mejor el hielo?». ¿Eso es una pregunta o una hipótesis?"
-   ],
-   "respuestas_carpeta": [
-    [
-     "gusto",
-     "el gusto"
-    ],
-    [
-     "reloj",
-     "cronometro",
-     "cronómetro",
-     "un reloj",
-     "un cronómetro"
-    ],
-    [
-     "entonces"
-    ],
-    [
-     "pregunta",
-     "una pregunta"
-    ]
-   ],
-   "soluciones": {
-    "incompleto": "Investigable. Entonces.",
-    "solo": "Si el agua está más caliente, entonces el azúcar se disuelve más rápido.",
-    "carpeta": [
-     "Del gusto: es una opinión.",
-     "Un reloj o cronómetro.",
-     "Entonces.",
-     "Es una pregunta: la hipótesis sería una respuesta posible."
-    ]
-   },
-   "leccion": {
-    "temas": [
-     {
-      "titulo": "Observar con datos",
-      "ejemplo": {
-       "motor": "marcar",
-       "p": {
-        "rotulo": "Caso",
-        "items": [
-         {
-          "nombre": "La maceta",
-          "texto": "{{La planta está medio fea.|Es una impresión: <b>no dice qué cambió</b> ni cuánto.}} {{El lunes tenía 6 hojas verdes y el viernes, 4 verdes y 2 amarillas.|Es una <b>observación científica</b>: tiene cantidades y fechas.}}",
-          "inicio": "Comparamos dos maneras de contar lo que se ve.",
-          "cierre": "La segunda se puede comparar con la próxima medición."
-         },
-         {
-          "nombre": "El charco",
-          "texto": "{{El charco se secó enseguida.|«Enseguida» puede significar cosas distintas para cada persona.}} {{Medía 40 cm de ancho a las 10 y desapareció a las 13.|Tiene <b>medida y horario</b>: otra persona puede revisarlo.}}",
-          "cierre": "Anotar números evita discusiones sobre lo que pasó."
-         }
-        ]
-       }
-      },
-      "ejercicio": {
-       "motor": "elegir_x",
-       "p": {
-        "consigna": "Elegí la anotación que sirve como observación científica.",
-        "items": [
-         {
-          "cons": "Sobre una vela encendida.",
-          "ops": [
-           "A los 15 minutos la vela medía 2 cm menos",
-           "La vela se gastó bastante",
-           "La llama es muy linda"
-          ],
-          "ayuda": "Buscá la que tiene medida y tiempo."
-         },
-         {
-          "cons": "Sobre un pan guardado en una bolsa.",
-          "ops": [
-           "Al cuarto día había tres manchas verdes",
-           "El pan quedó asqueroso",
-           "El pan se arruinó pronto"
-          ],
-          "ayuda": "Elegí la que otra persona podría revisar."
-         }
-        ]
-       }
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Observar",
-        "texto": "En ciencia, observar es mirar con atención los detalles de algo y dejar registrado lo que se ve."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "Una buena observación dice qué cambió, cuánto cambió, dónde pasó y en cuánto tiempo. Las palabras como «mucho», «poco» o «rápido» no alcanzan, porque cada persona las entiende a su manera y después no se pueden comparar."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Anotá cantidades con su unidad.",
-         "Anotá cuándo y dónde miraste.",
-         "Separá lo que ves de lo que te gusta."
-        ]
-       }
-      ]
-     },
-     {
-      "titulo": "La pregunta que se puede investigar",
-      "ejemplo": {
-       "motor": "transformar",
-       "p": {
-        "rotulo": "Pregunta",
-        "items": [
-         {
-          "nombre": "Las plantas",
-          "antes": "¿Cuál es la planta más linda?",
-          "pasos": [
-           {
-            "v": "¿Qué planta {{crece más}}?",
-            "txt": "Cambiamos el gusto por algo que se puede <b>medir</b>."
-           },
-           {
-            "v": "¿Qué planta crece más {{en quince días}}?",
-            "txt": "Agregamos en cuánto tiempo vamos a mirar."
-           },
-           {
-            "v": "¿{{La cantidad de agua}} influye en cuánto crece un poroto en quince días?",
-            "txt": "Nombramos qué vamos a probar."
-           }
-          ],
-          "cierre": "Ahora se puede responder haciendo un experimento."
-         }
-        ]
-       }
-      },
-      "ejercicio": {
-       "motor": "clasificar_x",
-       "p": {
-        "consigna": "¿Se puede responder observando o experimentando?",
-        "cajas": [
-         "Se puede investigar",
-         "Es un gusto u opinión"
-        ],
-        "cuantos": 6,
-        "items": [
-         [
-          "¿La ropa oscura se calienta más al sol?",
-          0
-         ],
-         [
-          "¿Cuánto tarda en secarse una remera a la sombra?",
-          0
-         ],
-         [
-          "¿Una pelota inflada rebota más alto?",
-          0
-         ],
-         [
-          "¿Las semillas germinan sin luz?",
-          0
-         ],
-         [
-          "¿Qué estación del año es la mejor?",
-          1
-         ],
-         [
-          "¿Los caracoles son simpáticos?",
-          1
-         ],
-         [
-          "¿Qué color queda más elegante?",
-          1
-         ],
-         [
-          "¿Es aburrido mirar las estrellas?",
-          1
-         ]
-        ]
-       }
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Pregunta investigable",
-        "texto": "Es una pregunta que se puede responder juntando datos, ya sea con observaciones o con un experimento."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "Las preguntas sobre gustos u opiniones no tienen una medición que las resuelva. Muchas veces una pregunta de ese tipo se puede transformar: se cambia la palabra que valora por algo que se pueda contar o medir."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Se puede medir, contar u observar.",
-         "Dice qué se quiere averiguar."
-        ]
-       }
-      ]
-     },
-     {
-      "titulo": "La hipótesis",
-      "ejemplo": {
-       "motor": "oracion",
-       "p": {
-        "items": [
-         {
-          "nombre": "La pelota",
-          "partes": [
-           [
-            "Si la pelota tiene más aire,",
-            "Lo que se cambia",
-            "La primera parte dice <b>qué vamos a modificar</b>."
-           ],
-           [
-            "entonces rebotará más alto,",
-            "Lo que esperamos",
-            "La segunda anuncia el <b>resultado posible</b>."
-           ],
-           [
-            "porque estará más firme al chocar con el piso.",
-            "La razón",
-            "La razón explica <b>por qué</b> pensamos eso."
-           ]
-          ],
-          "cierre": "La hipótesis todavía no está comprobada: hay que ponerla a prueba."
-         }
-        ]
-       }
-      },
-      "ejercicio": {
-       "motor": "ordenar_x",
-       "p": {
-        "consigna": "Ordená los pasos de la investigación.",
-        "items": [
-         {
-          "lista": [
-           "Observo que la ropa se seca distinto",
-           "Me pregunto si el viento influye",
-           "Propongo que con viento se secará antes",
-           "Cuelgo dos trapos iguales y mido el tiempo",
-           "Comparo los tiempos y concluyo"
+  "subject_id": "9fa85d7b-ee7a-4853-8486-a69f9b539c12",
+  "tema": 1,
+  "practica": "Práctica general: ciencia y método",
+  "examen_titulo": "Nivel jefe: ciencia y método",
+  "niveles": {
+    "1": {
+      "objetivo": "Vas a poder observar con atención, distinguir preguntas investigables y escribir una hipótesis que se pueda poner a prueba.",
+      "vas_a_ver": [
+        "Qué es observar en ciencia",
+        "Preguntas investigables",
+        "Qué es una hipótesis",
+        "Cómo escribirla: si… entonces…",
+        "El camino de la investigación"
+      ],
+      "secciones": [
+        {
+          "etapa": 1,
+          "titulo": "Observar",
+          "bloques": [
+            {
+              "tipo": "definicion",
+              "titulo": "Observar",
+              "texto": "En ciencia, <b>observar</b> es mirar con atención los detalles y <b>registrarlos</b>: qué cambió, cuánto, dónde y en cuánto tiempo."
+            },
+            {
+              "tipo": "ejemplo",
+              "titulo": "Dos cubitos de hielo",
+              "texto": "Uno al sol y otro a la sombra.",
+              "items": [
+                "Observación pobre: \"el del sol se derritió rápido\".",
+                "Observación científica: \"al sol tardó 6 minutos; a la sombra, 15\".",
+                "La segunda tiene datos que se pueden comparar."
+              ]
+            }
           ]
-         }
+        },
+        {
+          "etapa": 1,
+          "titulo": "Preguntas investigables",
+          "bloques": [
+            {
+              "tipo": "definicion",
+              "titulo": "Pregunta investigable",
+              "texto": "Es una pregunta que se puede responder <b>observando o haciendo un experimento</b>. Las preguntas de gusto u opinión no son investigables."
+            },
+            {
+              "tipo": "tabla",
+              "titulo": "¿Se puede investigar?",
+              "columnas": [
+                "Pregunta",
+                "¿Investigable?"
+              ],
+              "filas": [
+                [
+                  "¿El hielo se derrite más rápido al sol?",
+                  "Sí"
+                ],
+                [
+                  "¿Cuánto tarda en derretirse un cubito?",
+                  "Sí"
+                ],
+                [
+                  "¿El hielo es lindo?",
+                  "No: es un gusto"
+                ]
+              ],
+              "iguales": true
+            }
+          ]
+        },
+        {
+          "etapa": 2,
+          "titulo": "La hipótesis",
+          "bloques": [
+            {
+              "tipo": "parrafo",
+              "texto": "Una <b>hipótesis</b> es una <b>posible respuesta</b> a la pregunta investigable, que se puede poner a prueba. Se suele escribir con la forma <b>si…, entonces…</b>"
+            },
+            {
+              "tipo": "ejemplo",
+              "titulo": "La hipótesis del hielo",
+              "texto": "Pregunta: ¿el calor influye en cuánto tarda en derretirse el hielo?",
+              "items": [
+                "Hipótesis: si el hielo recibe más calor, entonces se derrite más rápido.",
+                "Prueba: un cubito bajo una lámpara y otro sin lámpara.",
+                "Si el de la lámpara se derrite antes, la hipótesis se confirma."
+              ]
+            }
+          ]
+        },
+        {
+          "etapa": 2,
+          "titulo": "El camino de la investigación",
+          "bloques": [
+            {
+              "tipo": "parrafo",
+              "texto": "Observar → preguntar → proponer una hipótesis → experimentar → concluir. Si la hipótesis no se confirma, no es un fracaso: también se aprende y se propone otra."
+            },
+            {
+              "tipo": "imagen",
+              "imagen_tipo": "diagrama",
+              "titulo": "El camino de la investigación",
+              "texto": "Cada paso lleva al siguiente.",
+              "imagen_descripcion": "Cinco recuadros unidos por flechas: observar, preguntar, hipótesis, experimentar y concluir.",
+              "imagen_fuente": "Dibujo propio (matplotlib).",
+              "png_base64": "iVBORw0KGgoAAAANSUhEUgAAAsAAAACdBAMAAABIjtPcAAAAMFBMVEX////1+PjY8OrK4t3O09S708+1zMmvx8Okzc2guLaOpqRoj48ve3pJYGIvRkkkOz8Vo+z/AAAJ2UlEQVR42u2dfXAU5R3Hv8/eHheMTTcnKC8qe2eocdB61WJhEutBSZuXooEKqPEldkSYqsNZX0gIkCNDCik6XBBGvYsQOzpALjRxgCGXvcoySn25oDeVTsnA4NIZCALKakGS3Mv2j8sl95Kgdwkzsf19/tnndvf57bOffV52L/vkAIIgCIIgCIIgCIIgCIIgCIIgCIIgCIIgCIIgCIIgCIIgCIIgCIIg/r9hA6lfpR+lQ+1LjLOkHSO0f5TFGBEhMfBa+lijQe5LP8aF0RZjRISAo0Z8ZeFj0jv86cXQ1Q6kA6vSLMiMglEXY0SExAr2taYXTx8TL+RO88QyCkZdjBERQl3EFYYEk2ASTJBgEkyCCRJMgkkwQYJJMEGCSTAJJkgwCSbBBAkmwSSYFJBgEkyQYBJMggkSTIJJ8KjEYI+m6mzxW5anEW3dyBdQtyZlwWV/8wi4/oNhHLOjQ6ofdskbWgGv49pFiL5z3hi3Wf9k6dB5vR0dHbbk1RkLhfROyHVsc/IxHJGYD6UqOKNGzNkHlkpRbkr4nJ1tLh4y/9Wdg66+JjEDEwAmfnUsWqxMFY8cHtgcPC4nixD7C5CdPcgxAscHebv/jfj3VLmfJe9SN5sV2YaYgBH6MlXBC8I7WsandKV1Ow8mrNm+krOnWEs8nkGPeXFuX+LSLfEbtIJkWXXu6PSMfy1Z0pgcLFTw3eWY5Epq87p5Z6vU3w2xf/eMVAWXn6qqZHawDR4BD3rbgCLpFUze21AnAZIjw+ux6KWZ78e1VhgSDJ/brohVuxssE717gTLfTI9eshgkwVXr3aN7R7cHG3yvoGp3Q9xsFd2ghifvy5DyfDYwl8+WUW5ohctnh0Hy2XjJapB88fVKZK6+kMe83q8lh0GySuuleqDKV4+q3Q2/kARpndde5rMiw9uGDGmiz55pmWY3eH02SJVtACCgJNFwBpbusI1Hhtcj6KQZUj2Yy2cHULIHVe+M9fBS0cEUBDNxPwKKCN38nEb9WnGq3bDZXGTlfjIrbLbxZmWLmFPPmdfGumBzVRg+TAijCFzuLN0eU67NUGOsEWEWYIb5OlNutshMmfO5IoHLnRWz/3Q/dO2DGOZEZqoxLkHJbONSJnJC5mzuQbxo4pYys/CiiVsSu+9UBczV3zNr/5jDi7JxurlEGPt7rhhc7ixmBneX6YEa4xrsFae2wvSWcRETOOFPJuMSmOeYAFzzU6DkzQQlQT8+fgN7TTlvwrzYXIhJs41lAIwmcGbOzMzPG1MQzEMFFAFss3wzr/38r8L4YM4JG9iOnaqo1+qnvGW7DrgqdhbE5OUCwMe3SGZRwZyns+6U5/Ha8/+Ors5/mj19TzBPODOD2cCcSv/+V71qAbj43vD6jg4RANiFaj2e7crnb27sLt3UlceXWg/nKwCsh/NPxDaB7VaAVQAA8iQJqw01p4BJecx2f+CubxyAUwEwebV+n3ytQdxszwW71MpflA/bsvb8kgcmrwCw848ApiUMKRrQs8EgvrUtF8jdygs1vflc7BCbuSIFwRwUAAJCG5dxYM+9YJsVvsNvQqjK77dwIW3OmtsZsLMlJkek3omxQYokQUagjgvdJI8zBluqo+uPtEFQoZ6caYSAQJ06yJS9mIsUHagea2Z3it7TrFTRVPHTaaoFE24uBBBd9PdUAydlNJvQw1n3A57TisV61uIX0VunAjiyCysbGRd+7zgDXlrNNGhYbLMwoG1X/8nEEzk1Llz9sg6QXobF4ulqih1i21pSEByEBYCKMDSuV33oI4tlTFOpDhrQOP6OIMo6HgcQN4AfOw8Acb1hjumsA0FY9U12nVXD+YGhSQUAg/fvAIKxQ8V5FYASV5JTCxcqkTwhzIGsqQIAsbhJELaNb64H0LeI0vO5CuBS3yC3FEE5yw6oUCBOarIKfcdTAFUBxzX9hQPkMABgZscmACoAbDyfUDIAftZnS2MC1BAgqKiMHWL9qQxyIdUSaeBAOFTy7rh6BNzuXQDwCV96lK85uzVpHC0EtLVxB2l/tRAAlKDb3axE6qfABgwunNKkDjK+HyyPX3foUH9Bj8MSuXFUj7rdytvNXxcD6Fv0X7wFfuDUPdFBDszCWQEBIpSjbnfCTV3Y7W7u/7A22BBNvv04EEy4MQhzQKYHAItcBKhCfOtN7S7Cn4sMQYYOd0C/bLF8jRyqaNkIACHO4ue1wuRHCD202vjus/MlFQD8WsXGZj+PZ6HBqhvYbD1ZmRREwMFlgxeT2Th4IY6BAga1u+KcY9EH+ZwA9C1i2/Kpe2MG/yzZBohMUNSxFYcc8c5Qserj/mFHXOeIiZHoFyHOgU03hjmBi1R4qCLzlQIKD8v3nog4QPUBHxd03MB5xvXyCyCee9ewfvp/ngHQwwkOsNoJSTl6zm8ZfFJZkH9tKl/ISdkIqSW3Riuarl6dUJZ06fePWTZUOR+8LXxeLgqGHXePscsP190fnJuZF1aBxZFFTNGXP9qXypOw5Ue91V5gmlOQO/avL8iLeyDo5dpO5u2LpG9ZhoK7+7d8cq4wqYkqv73V9FmvukPf13fIj/7ZKD+DT3kpnRp8UjEK+4DAOGFX94mFU1q/PbFgigMANCVL7VEeuDEph1YwxKS97gMFU1q6ZfN+aDKXGa0P7Ncb9XYlcd8XhvSrHbYewUp+Xic+4eZt4O8POqrHz/8CwMbIYoB/Rv3CaDaL5Ue/5C04MDvY+sU3C7LiH3xC26Za2yLJbfwNcmF+/5ZvC5NL8DAzBctDLVNFT+TzS9z8MyoQgKk1jRqs/Wbt2ZfR+/r2p+worul2oLimSza4AKzIh1ZWvbq816lcNm7YKQNovwBt6dpuB56wfnwvXgzUPYn2TjR91P1U3snmLsNHly5c/pGqfSLQ3tnbAPzBXoeuqtsrcdE1trus/DW87/pxJXPK6m1ZlYPnbQJwwPB6t0vARXcbAsVr2tT2Cwg41fbOgBNnXKgNZa7UORFw4aD7w331VU/A6RmyKF0Ple5UURu6ahVzNgad/ktl5RVo7+wpK3JeCDqDThnf9e8M+MBzrel9JaM/Misa/r4d0wb9Pqx+6SNVuZcN8sgLVw8dY+xnOd+nIEPEOPSe7fufzECMEREyRA0eaVhBR/Zh+j74ytG9FcceG0Z+7fPhHP0rFaPj3xlcQWprh3eBCoaTu4D+okFdBEGCSTAJJkgwCSZIMAkmwQQJJsEkmCDBJJggwSSYBBMkmASTYIIEk2ASTJBg/JB/qGS6Pr0Yutj0gjQLYhl9MUZECP2WEf2W0f9KFxEaxjty/bNfDqYfJDTaYoyIEIIgCIIgCIIgCIIgCIIgCIIgCIIgCIIgCIIgCIIgCIIgCIIgCIIgCOLK8l+2eJAaUgOzzQAAAABJRU5ErkJggg=="
+            }
+          ]
+        }
+      ],
+      "ejemplo_completo": {
+        "titulo": "el pan",
+        "planteo": "Un pan guardado en un lugar húmedo se llenó de hongos antes que otro guardado en un lugar seco. Escribí una pregunta investigable y una hipótesis.",
+        "pasos": [
+          "Observación: el pan del lugar húmedo tuvo hongos antes.",
+          "Pregunta investigable: ¿la humedad influye en cuánto tardan en aparecer los hongos?",
+          "Hipótesis: si el pan está en un lugar más húmedo, entonces le aparecen hongos más rápido.",
+          "Se podría probar con dos panes iguales, uno en un lugar húmedo y otro en uno seco."
         ]
-       }
       },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Hipótesis",
-        "texto": "Es una respuesta posible a la pregunta investigable, escrita de manera que se pueda poner a prueba."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "Suele escribirse con la forma «si…, entonces…», porque así queda claro qué se va a cambiar y qué se espera ver. Si los datos no la confirman, el trabajo sirvió igual: ahora sabemos que conviene proponer otra respuesta."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "No es una pregunta: es una respuesta posible.",
-         "Tiene que poder comprobarse."
+      "ejemplo_incompleto": {
+        "titulo": "la planta",
+        "planteo": "Completá los espacios.",
+        "pasos": [
+          "Pregunta: ¿la luz influye en el crecimiento de una planta? Es una pregunta ___ .",
+          "Hipótesis: si la planta recibe más luz, ___ crece más."
         ]
-       }
+      },
+      "ejemplo_solo": {
+        "titulo": "el azúcar",
+        "planteo": "Escribí una hipótesis para la pregunta: ¿el azúcar se disuelve más rápido en agua caliente que en agua fría?"
+      },
+      "tip": {
+        "titulo": "Si… entonces…",
+        "texto": "Si tu hipótesis no tiene la forma si… entonces…, probá reescribirla así: te ayuda a ver qué tenés que cambiar y qué tenés que medir."
+      },
+      "ojo": [
+        "Escribir la hipótesis como pregunta: tiene que ser una respuesta posible.",
+        "Confundir una hipótesis con una opinión: la hipótesis se puede comprobar."
+      ],
+      "resumen": [
+        {
+          "titulo": "Observar",
+          "texto": "Mirar con atención y registrar datos."
+        },
+        {
+          "titulo": "Pregunta investigable",
+          "texto": "Se responde observando o experimentando."
+        },
+        {
+          "titulo": "Hipótesis",
+          "texto": "Posible respuesta: si…, entonces…"
+        },
+        {
+          "titulo": "Camino",
+          "texto": "Observar, preguntar, hipótesis, experimentar, concluir."
+        }
+      ],
+      "glosario": [
+        {
+          "palabra": "Observar",
+          "significado": "Mirar con atención y anotar los detalles."
+        },
+        {
+          "palabra": "Registro",
+          "significado": "Lo que se anota de lo observado."
+        },
+        {
+          "palabra": "Investigable",
+          "significado": "Que se puede averiguar con observaciones o experimentos."
+        },
+        {
+          "palabra": "Hipótesis",
+          "significado": "Posible respuesta que se pone a prueba."
+        },
+        {
+          "palabra": "Experimento",
+          "significado": "Prueba preparada para comprobar una hipótesis."
+        }
+      ],
+      "carpeta": [
+        "Rita pregunta: «¿Es más linda la flor roja o la flor blanca?». No se puede investigar: ¿de qué depende la respuesta? Completá: del ___ de cada persona.",
+        "Bruno quiere saber cuántos minutos tarda en secarse una media colgada al sol. ¿Qué instrumento le permite medirlo?",
+        "Una hipótesis dice: «Si el pan queda en un lugar húmedo, entonces aparecen hongos antes». ¿Qué condición se modifica y qué resultado se observa?",
+        "Un compañero escribió como hipótesis: «¿La sombra conserva mejor el hielo?». ¿Eso es una pregunta o una hipótesis?"
+      ],
+      "respuestas_carpeta": [
+        [
+          "gusto",
+          "el gusto"
+        ],
+        [
+          "reloj",
+          "cronometro",
+          "cronómetro",
+          "un reloj",
+          "un cronómetro"
+        ],
+        [
+          "la humedad y el tiempo que tardan en aparecer los hongos",
+          "humedad; tiempo de aparición de hongos",
+          "se modifica la humedad y se observa cuándo aparecen hongos"
+        ],
+        [
+          "pregunta",
+          "una pregunta"
+        ]
+      ],
+      "soluciones": {
+        "incompleto": "Investigable. Entonces.",
+        "solo": "Si el agua está más caliente, entonces el azúcar se disuelve más rápido.",
+        "carpeta": [
+          "Del gusto: es una opinión.",
+          "Un reloj o cronómetro.",
+          "Se modifica la humedad y se observa cuánto tiempo tardan en aparecer los hongos.",
+          "Es una pregunta: la hipótesis sería una respuesta posible."
+        ]
+      },
+      "leccion": {
+        "temas": [
+          {
+            "titulo": "Observar con datos",
+            "ejemplo": {
+              "motor": "marcar",
+              "p": {
+                "rotulo": "Caso",
+                "items": [
+                  {
+                    "nombre": "La maceta",
+                    "texto": "{{La planta está medio fea.|Es una impresión: <b>no dice qué cambió</b> ni cuánto.}} {{El lunes tenía 6 hojas verdes y el viernes, 4 verdes y 2 amarillas.|Es una <b>observación científica</b>: tiene cantidades y fechas.}}",
+                    "inicio": "Comparamos dos maneras de contar lo que se ve.",
+                    "cierre": "La segunda se puede comparar con la próxima medición."
+                  },
+                  {
+                    "nombre": "El charco",
+                    "texto": "{{El charco se secó enseguida.|«Enseguida» puede significar cosas distintas para cada persona.}} {{Medía 40 cm de ancho a las 10 y desapareció a las 13.|Tiene <b>medida y horario</b>: otra persona puede revisarlo.}}",
+                    "cierre": "Anotar números evita discusiones sobre lo que pasó."
+                  }
+                ]
+              }
+            },
+            "ejercicio": {
+              "motor": "elegir_x",
+              "p": {
+                "consigna": "Elegí la anotación que sirve como observación científica.",
+                "items": [
+                  {
+                    "cons": "Sobre una vela encendida.",
+                    "ops": [
+                      "A los 15 minutos la vela medía 2 cm menos",
+                      "La vela se gastó bastante",
+                      "La llama es muy linda"
+                    ],
+                    "ayuda": "Buscá la que tiene medida y tiempo."
+                  },
+                  {
+                    "cons": "Sobre un pan guardado en una bolsa.",
+                    "ops": [
+                      "Al cuarto día había tres manchas verdes",
+                      "El pan quedó asqueroso",
+                      "El pan se arruinó pronto"
+                    ],
+                    "ayuda": "Elegí la que otra persona podría revisar."
+                  }
+                ]
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Observar",
+                "texto": "En ciencia, observar es mirar con atención los detalles de algo y dejar registrado lo que se ve."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "Una buena observación dice qué cambió, cuánto cambió, dónde pasó y en cuánto tiempo. Las palabras como «mucho», «poco» o «rápido» no alcanzan, porque cada persona las entiende a su manera y después no se pueden comparar."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Anotá cantidades con su unidad.",
+                  "Anotá cuándo y dónde miraste.",
+                  "Separá lo que ves de lo que te gusta."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "La pregunta que se puede investigar",
+            "ejemplo": {
+              "motor": "transformar",
+              "p": {
+                "rotulo": "Pregunta",
+                "items": [
+                  {
+                    "nombre": "Las plantas",
+                    "antes": "¿Cuál es la planta más linda?",
+                    "pasos": [
+                      {
+                        "v": "¿Qué planta {{crece más}}?",
+                        "txt": "Cambiamos el gusto por algo que se puede <b>medir</b>."
+                      },
+                      {
+                        "v": "¿Qué planta crece más {{en quince días}}?",
+                        "txt": "Agregamos en cuánto tiempo vamos a mirar."
+                      },
+                      {
+                        "v": "¿{{La cantidad de agua}} influye en cuánto crece un poroto en quince días?",
+                        "txt": "Nombramos qué vamos a probar."
+                      }
+                    ],
+                    "cierre": "Ahora se puede responder haciendo un experimento."
+                  }
+                ]
+              }
+            },
+            "ejercicio": {
+              "motor": "clasificar_x",
+              "p": {
+                "consigna": "¿Se puede responder observando o experimentando?",
+                "cajas": [
+                  "Se puede investigar",
+                  "Es un gusto u opinión"
+                ],
+                "cuantos": 6,
+                "items": [
+                  [
+                    "¿La ropa oscura se calienta más al sol?",
+                    0
+                  ],
+                  [
+                    "¿Cuánto tarda en secarse una remera a la sombra?",
+                    0
+                  ],
+                  [
+                    "¿Una pelota inflada rebota más alto?",
+                    0
+                  ],
+                  [
+                    "¿Las semillas germinan sin luz?",
+                    0
+                  ],
+                  [
+                    "¿Qué estación del año es la mejor?",
+                    1
+                  ],
+                  [
+                    "¿Los caracoles son simpáticos?",
+                    1
+                  ],
+                  [
+                    "¿Qué color queda más elegante?",
+                    1
+                  ],
+                  [
+                    "¿Es aburrido mirar las estrellas?",
+                    1
+                  ]
+                ]
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Pregunta investigable",
+                "texto": "Es una pregunta que se puede responder juntando datos, ya sea con observaciones o con un experimento."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "Las preguntas sobre gustos u opiniones no tienen una medición que las resuelva. Muchas veces una pregunta de ese tipo se puede transformar: se cambia la palabra que valora por algo que se pueda contar o medir."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Se puede medir, contar u observar.",
+                  "Dice qué se quiere averiguar."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "La hipótesis",
+            "ejemplo": {
+              "motor": "oracion",
+              "p": {
+                "items": [
+                  {
+                    "nombre": "La pelota",
+                    "partes": [
+                      [
+                        "Si la pelota tiene más aire,",
+                        "Lo que se cambia",
+                        "La primera parte dice <b>qué vamos a modificar</b>."
+                      ],
+                      [
+                        "entonces rebotará más alto,",
+                        "Lo que esperamos",
+                        "La segunda anuncia el <b>resultado posible</b>."
+                      ],
+                      [
+                        "porque estará más firme al chocar con el piso.",
+                        "La razón",
+                        "La razón explica <b>por qué</b> pensamos eso."
+                      ]
+                    ],
+                    "cierre": "La hipótesis todavía no está comprobada: hay que ponerla a prueba."
+                  }
+                ]
+              }
+            },
+            "ejercicio": {
+              "motor": "ordenar_x",
+              "p": {
+                "consigna": "Ordená los pasos de la investigación.",
+                "items": [
+                  {
+                    "lista": [
+                      "Observo que la ropa se seca distinto",
+                      "Me pregunto si el viento influye",
+                      "Propongo que con viento se secará antes",
+                      "Cuelgo dos trapos iguales y mido el tiempo",
+                      "Comparo los tiempos y concluyo"
+                    ]
+                  }
+                ]
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Hipótesis",
+                "texto": "Es una respuesta posible a la pregunta investigable, escrita de manera que se pueda poner a prueba."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "Suele escribirse con la forma «si…, entonces…», porque así queda claro qué se va a cambiar y qué se espera ver. Si los datos no la confirman, el trabajo sirvió igual: ahora sabemos que conviene proponer otra respuesta."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "No es una pregunta: es una respuesta posible.",
+                  "Tiene que poder comprobarse."
+                ]
+              }
+            ]
+          }
+        ],
+        "recuerda": [
+          {
+            "concepto": "Observar",
+            "definicion": "Es mirar con atención y registrar los detalles de lo que pasa.",
+            "ejemplo": "4 hojas verdes y 2 amarillas"
+          },
+          {
+            "concepto": "Pregunta investigable",
+            "definicion": "Es la que se puede responder juntando datos con observaciones o experimentos.",
+            "ejemplo": "¿El viento seca más rápido?"
+          },
+          {
+            "concepto": "Hipótesis",
+            "definicion": "Es una respuesta posible a la pregunta que se puede poner a prueba.",
+            "ejemplo": "Si hay viento, entonces seca antes"
+          },
+          {
+            "concepto": "Camino de la investigación",
+            "definicion": "Observar, preguntar, proponer una hipótesis, experimentar y concluir.",
+            "ejemplo": "de la ropa tendida a la conclusión"
+          }
+        ]
+      },
+      "carpeta_nivel": [
+        "aplicar",
+        "aplicar",
+        "analizar",
+        "error"
       ]
-     }
-    ],
-    "recuerda": [
-     {
-      "concepto": "Observar",
-      "definicion": "Es mirar con atención y registrar los detalles de lo que pasa.",
-      "ejemplo": "4 hojas verdes y 2 amarillas"
-     },
-     {
-      "concepto": "Pregunta investigable",
-      "definicion": "Es la que se puede responder juntando datos con observaciones o experimentos.",
-      "ejemplo": "¿El viento seca más rápido?"
-     },
-     {
-      "concepto": "Hipótesis",
-      "definicion": "Es una respuesta posible a la pregunta que se puede poner a prueba.",
-      "ejemplo": "Si hay viento, entonces seca antes"
-     },
-     {
-      "concepto": "Camino de la investigación",
-      "definicion": "Observar, preguntar, proponer una hipótesis, experimentar y concluir.",
-      "ejemplo": "de la ropa tendida a la conclusión"
-     }
-    ]
-   },
-   "carpeta_nivel": [
-    "aplicar",
-    "aplicar",
-    "analizar",
-    "error"
-   ]
+    },
+    "2": {
+      "objetivo": "Vas a poder identificar las variables de un experimento y diseñar uno en el que cambie una sola cosa.",
+      "vas_a_ver": [
+        "Qué es una variable",
+        "Variable independiente y dependiente",
+        "Variables controladas",
+        "Grupo control",
+        "Experimentos bien y mal diseñados"
+      ],
+      "secciones": [
+        {
+          "etapa": 1,
+          "titulo": "Variables",
+          "bloques": [
+            {
+              "tipo": "definicion",
+              "titulo": "Variable",
+              "texto": "Una <b>variable</b> es algo que <b>puede cambiar</b> en un experimento: la luz, el agua, la temperatura, el tiempo."
+            },
+            {
+              "tipo": "parrafo",
+              "texto": "En un experimento con plantas y luz, son variables la cantidad de luz, el agua de riego, el tipo de tierra y lo que crece la planta."
+            }
+          ]
+        },
+        {
+          "etapa": 1,
+          "titulo": "Independiente y dependiente",
+          "bloques": [
+            {
+              "tipo": "definicion",
+              "titulo": "Dos tipos",
+              "texto": "La <b>variable independiente</b> es la que se <b>cambia a propósito</b>. La <b>variable dependiente</b> es la que se <b>mide</b> para ver el efecto."
+            },
+            {
+              "tipo": "tabla",
+              "titulo": "Experimento: ¿la luz influye en el crecimiento?",
+              "columnas": [
+                "Variable",
+                "Cuál es",
+                "Qué se hace"
+              ],
+              "filas": [
+                [
+                  "Independiente",
+                  "La luz",
+                  "Una planta con luz y otra sin"
+                ],
+                [
+                  "Dependiente",
+                  "El crecimiento",
+                  "Se mide la altura"
+                ],
+                [
+                  "Controladas",
+                  "Agua, tierra, maceta",
+                  "Se dejan iguales"
+                ]
+              ],
+              "iguales": true
+            }
+          ]
+        },
+        {
+          "etapa": 2,
+          "titulo": "Variables controladas y grupo control",
+          "bloques": [
+            {
+              "tipo": "parrafo",
+              "texto": "Las <b>variables controladas</b> se dejan <b>iguales</b> en todo el experimento, para que solo influya la independiente. El <b>grupo control</b> es el que no recibe el cambio y sirve para comparar."
+            },
+            {
+              "tipo": "ejemplo",
+              "titulo": "Cubitos en agua",
+              "texto": "¿El hielo se derrite más rápido en agua tibia?",
+              "items": [
+                "Independiente: la temperatura del agua.",
+                "Dependiente: el tiempo que tarda el cubito.",
+                "Controladas: mismo vaso, misma cantidad de agua, cubitos del mismo tamaño.",
+                "Grupo control: el cubito en agua fría."
+              ]
+            }
+          ]
+        },
+        {
+          "etapa": 2,
+          "titulo": "Una sola variable por vez",
+          "bloques": [
+            {
+              "tipo": "parrafo",
+              "texto": "Si se cambian dos cosas a la vez (la luz y el agua), no se puede saber cuál produjo el efecto. Por eso, en un buen experimento <b>cambia una sola variable</b>."
+            }
+          ]
+        }
+      ],
+      "ejemplo_completo": {
+        "titulo": "el pan y la humedad",
+        "planteo": "Se quiere saber si la humedad influye en la aparición de hongos en el pan. Identificá las variables.",
+        "pasos": [
+          "Independiente: la humedad (un pan en lugar húmedo y otro en lugar seco).",
+          "Dependiente: los días que tardan en aparecer los hongos.",
+          "Controladas: el mismo tipo de pan, el mismo tamaño y la misma temperatura.",
+          "Grupo control: el pan del lugar seco."
+        ]
+      },
+      "ejemplo_incompleto": {
+        "titulo": "el azúcar",
+        "planteo": "¿El azúcar se disuelve más rápido en agua caliente? Completá los espacios.",
+        "pasos": [
+          "Variable independiente: la ___ del agua.",
+          "Variable dependiente: el ___ que tarda en disolverse."
+        ]
+      },
+      "ejemplo_solo": {
+        "titulo": "la pelota",
+        "planteo": "¿La altura desde la que cae una pelota influye en cuánto rebota? Nombrá la variable independiente y la dependiente."
+      },
+      "tip": {
+        "titulo": "Preguntate qué cambio y qué mido",
+        "texto": "La que cambiás vos es la independiente; la que medís para ver qué pasó es la dependiente. Todo lo demás, igual."
+      },
+      "ojo": [
+        "Cambiar más de una variable a la vez.",
+        "Olvidar el grupo control: sin comparación no hay conclusión."
+      ],
+      "resumen": [
+        {
+          "titulo": "Independiente",
+          "texto": "La que se cambia."
+        },
+        {
+          "titulo": "Dependiente",
+          "texto": "La que se mide."
+        },
+        {
+          "titulo": "Controladas",
+          "texto": "Las que se dejan iguales."
+        },
+        {
+          "titulo": "Grupo control",
+          "texto": "Sin el cambio, para comparar."
+        }
+      ],
+      "glosario": [
+        {
+          "palabra": "Variable",
+          "significado": "Algo que puede cambiar en un experimento."
+        },
+        {
+          "palabra": "Independiente",
+          "significado": "Variable que se cambia a propósito."
+        },
+        {
+          "palabra": "Dependiente",
+          "significado": "Variable que se mide."
+        },
+        {
+          "palabra": "Controlada",
+          "significado": "Variable que se deja igual."
+        },
+        {
+          "palabra": "Grupo control",
+          "significado": "El que no recibe el cambio."
+        }
+      ],
+      "carpeta": [
+        "Leo prueba si la temperatura del agua cambia cuánto tarda en disolverse una pastilla. ¿Qué variable cambia a propósito?",
+        "Mía suelta una pelota desde distintas alturas y mide cuánto rebota. ¿El rebote es la variable independiente o la dependiente?",
+        "Para saber si el viento seca más rápido, Teo cuelga dos trapos. ¿Los trapos tienen que ser iguales o distintos?",
+        "Se comparan dos plantas para saber si la luz influye en su crecimiento. Una recibe más luz que la otra. Nombrá dos condiciones que deberían mantenerse iguales para que la comparación sea válida."
+      ],
+      "respuestas_carpeta": [
+        [
+          "temperatura",
+          "la temperatura",
+          "temperatura del agua",
+          "la temperatura del agua"
+        ],
+        [
+          "dependiente",
+          "la dependiente",
+          "variable dependiente"
+        ],
+        [
+          "igual",
+          "iguales"
+        ],
+        [
+          "agua y tierra",
+          "la cantidad de agua y el tipo de tierra",
+          "maceta y agua",
+          "tipo de planta y cantidad de agua"
+        ]
+      ],
+      "soluciones": {
+        "incompleto": "Temperatura. Tiempo.",
+        "solo": "Independiente: la altura desde la que cae. Dependiente: cuánto rebota.",
+        "carpeta": [
+          "La temperatura del agua.",
+          "La dependiente: es lo que se mide.",
+          "Iguales: es una variable controlada.",
+          "Por ejemplo, la cantidad de agua y el tipo de tierra. También deben ser iguales la especie, el tamaño de la maceta y otras condiciones: solo debe variar la luz."
+        ]
+      },
+      "leccion": {
+        "temas": [
+          {
+            "titulo": "Lo que se cambia y lo que se mide",
+            "ejemplo": {
+              "motor": "experimento",
+              "p": {
+                "items": [
+                  {
+                    "nombre": "¿La sal hace que el hielo se derrita más rápido?",
+                    "hip": "Si le ponemos sal a un cubito, entonces se derrite en menos tiempo.",
+                    "ind": "la sal",
+                    "dep": "el tiempo en derretirse",
+                    "ctl": "cubitos iguales, mismo plato y mismo lugar",
+                    "a": [
+                      "🧂🧊",
+                      "con sal",
+                      9
+                    ],
+                    "b": [
+                      "🧊",
+                      "sin sal",
+                      16
+                    ],
+                    "u": "min",
+                    "conc": "La hipótesis se confirma: con sal el cubito tardó menos."
+                  }
+                ]
+              }
+            },
+            "ejercicio": {
+              "motor": "experimento_x",
+              "p": {
+                "items": [
+                  {
+                    "nombre": "¿El tipo de papel influye en cuánta agua absorbe?",
+                    "hip": "Si el papel es de cocina, entonces absorbe más que el de cuaderno.",
+                    "ind": "el tipo de papel",
+                    "dep": "el agua absorbida",
+                    "ctl": "tiras del mismo tamaño y mismo tiempo en el agua",
+                    "a": [
+                      "🧻💧",
+                      "papel de cocina",
+                      12
+                    ],
+                    "b": [
+                      "📄💧",
+                      "hoja de cuaderno",
+                      3
+                    ],
+                    "u": "ml",
+                    "conc": "Se confirma: el papel de cocina absorbió mucha más agua."
+                  }
+                ]
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Variable",
+                "texto": "Una variable es cualquier cosa que puede cambiar en un experimento, como la temperatura, el agua o el tiempo."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "La variable independiente es la que la persona cambia a propósito para probar su idea. La variable dependiente es la que después mide para ver qué efecto produjo ese cambio. Conviene tener claras las dos antes de empezar la prueba."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Independiente: la que cambio.",
+                  "Dependiente: la que mido."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "Las variables que quedan iguales",
+            "ejemplo": {
+              "motor": "esquema",
+              "p": {
+                "items": [
+                  {
+                    "nombre": "Velas y frascos",
+                    "raiz": "¿El tamaño del frasco influye en cuánto dura una vela?",
+                    "ramas": [
+                      [
+                        "Se cambia",
+                        [
+                          "el tamaño del frasco que la tapa"
+                        ],
+                        "Es la <b>variable independiente</b>."
+                      ],
+                      [
+                        "Se mide",
+                        [
+                          "los segundos que dura la llama"
+                        ],
+                        "Es la <b>variable dependiente</b>."
+                      ],
+                      [
+                        "Queda igual",
+                        [
+                          "el tipo de vela",
+                          "el largo de la mecha",
+                          "el momento de taparla"
+                        ],
+                        "Son las <b>variables controladas</b>."
+                      ]
+                    ],
+                    "cierre": "Si algo más cambiara, no sabríamos qué causó la diferencia."
+                  }
+                ]
+              }
+            },
+            "ejercicio": {
+              "motor": "marcar_x",
+              "p": {
+                "consigna": "Tocá lo que tiene que quedar IGUAL en los dos casos.",
+                "items": [
+                  {
+                    "cons": "¿La temperatura del agua influye en cuánto tarda en teñirse con una gota de colorante?",
+                    "texto": "[[cantidad de agua|1]] [[temperatura del agua|0]] [[tipo de vaso|1]] [[tiempo que tarda en teñirse|0]] [[cantidad de colorante|1]]"
+                  },
+                  {
+                    "cons": "¿La altura de la rampa influye en la distancia que recorre un autito?",
+                    "texto": "[[el autito|1]] [[altura de la rampa|0]] [[el tipo de piso|1]] [[distancia recorrida|0]] [[la forma de soltarlo|1]]"
+                  }
+                ]
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Variables controladas",
+                "texto": "Son las condiciones que se mantienen iguales en todas las pruebas para que no mezclen sus efectos."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "El grupo control es el montaje que no recibe el cambio que se quiere estudiar. Sirve como punto de comparación: gracias a él podemos saber si el resultado se debe al cambio o si habría pasado de todos modos."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Controladas: iguales en todos los montajes.",
+                  "Grupo control: sin el cambio, para comparar."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "Una sola variable por vez",
+            "ejemplo": {
+              "motor": "capas",
+              "p": {
+                "items": [
+                  {
+                    "nombre": "Un experimento mal armado",
+                    "texto": "Para probar un abono, Ema pone una planta {{con abono|lo que quería probar|Este es el único cambio que debería haber.}}, {{al sol|otro cambio|La luz también es distinta y puede modificar el resultado.}} y {{con el doble de agua|otro cambio|El riego es una tercera diferencia.}}; la otra queda sin abono, a la sombra y con poca agua.",
+                    "inicio": "Marcamos todas las diferencias entre las dos plantas.",
+                    "cierre": "Con tres cambios juntos no se sabe qué hizo crecer a la planta."
+                  }
+                ]
+              }
+            },
+            "ejercicio": {
+              "motor": "elegir_x",
+              "p": {
+                "consigna": "Elegí cómo corregir el experimento.",
+                "items": [
+                  {
+                    "cons": "Teo compara dos jabones: uno con agua caliente y el otro con agua fría.",
+                    "ops": [
+                      "Usar agua a la misma temperatura con los dos jabones",
+                      "Cambiar también la cantidad de agua",
+                      "Probar un solo jabón y no comparar"
+                    ],
+                    "ayuda": "Solo tiene que cambiar el jabón."
+                  },
+                  {
+                    "cons": "Lola prueba si la luz influye, pero usa dos plantas de especies distintas.",
+                    "ops": [
+                      "Usar dos plantas de la misma especie y tamaño",
+                      "Regar más a la que no tiene luz",
+                      "Cambiar además las macetas"
+                    ],
+                    "ayuda": "Todo debe ser igual menos la luz."
+                  }
+                ]
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Experimento controlado",
+                "texto": "Es una prueba en la que se cambia una sola variable y las demás condiciones se mantienen iguales."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "Cuando cambian dos cosas al mismo tiempo, cualquiera de ellas pudo producir el resultado y ya no hay forma de separarlas. Por eso, si queremos estudiar dos factores, hacemos dos experimentos distintos, uno para cada factor."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Un cambio por experimento.",
+                  "Lo demás, siempre igual."
+                ]
+              }
+            ]
+          }
+        ],
+        "recuerda": [
+          {
+            "concepto": "Variable independiente",
+            "definicion": "Es la que se cambia a propósito en el experimento.",
+            "ejemplo": "la cantidad de sal"
+          },
+          {
+            "concepto": "Variable dependiente",
+            "definicion": "Es la que se mide para ver el efecto del cambio.",
+            "ejemplo": "los minutos en derretirse"
+          },
+          {
+            "concepto": "Variable controlada",
+            "definicion": "Es la que se mantiene igual en todos los montajes.",
+            "ejemplo": "el tamaño de los cubitos"
+          },
+          {
+            "concepto": "Grupo control",
+            "definicion": "Es el montaje sin el cambio, que se usa para comparar.",
+            "ejemplo": "el cubito sin sal"
+          }
+        ]
+      },
+      "carpeta_nivel": [
+        "aplicar",
+        "analizar",
+        "aplicar",
+        "error"
+      ]
+    },
+    "3": {
+      "objetivo": "Vas a poder registrar datos de un experimento en una tabla con unidades y representarlos en un gráfico.",
+      "vas_a_ver": [
+        "Registrar en el momento",
+        "La tabla de datos",
+        "Las unidades",
+        "El gráfico",
+        "Leer un gráfico"
+      ],
+      "secciones": [
+        {
+          "etapa": 1,
+          "titulo": "Registrar los datos",
+          "bloques": [
+            {
+              "tipo": "definicion",
+              "titulo": "Registro",
+              "texto": "Registrar es <b>anotar cada medición en el momento</b>, con su <b>unidad</b>. Lo que no se anota, se olvida o se recuerda mal."
+            },
+            {
+              "tipo": "parrafo",
+              "texto": "Para estudiar cómo se enfría un té, se mide la temperatura con un termómetro cada 5 minutos y se anota enseguida."
+            }
+          ]
+        },
+        {
+          "etapa": 1,
+          "titulo": "La tabla de datos",
+          "bloques": [
+            {
+              "tipo": "definicion",
+              "titulo": "Tabla",
+              "texto": "Ordena las mediciones en columnas. Cada columna lleva su <b>nombre</b> y su <b>unidad</b> en el encabezado."
+            },
+            {
+              "tipo": "tabla",
+              "titulo": "Temperatura del té",
+              "columnas": [
+                "Tiempo (min)",
+                "Temperatura (°C)"
+              ],
+              "filas": [
+                [
+                  "0",
+                  "80"
+                ],
+                [
+                  "10",
+                  "60"
+                ],
+                [
+                  "20",
+                  "47"
+                ],
+                [
+                  "30",
+                  "38"
+                ]
+              ],
+              "iguales": true
+            }
+          ]
+        },
+        {
+          "etapa": 2,
+          "titulo": "El gráfico",
+          "bloques": [
+            {
+              "tipo": "parrafo",
+              "texto": "Un gráfico muestra de un vistazo <b>cómo cambia</b> una variable. Lleva <b>título</b>, <b>ejes con nombre y unidad</b> y una <b>escala pareja</b>. Para datos que cambian con el tiempo se usa un gráfico de líneas."
+            },
+            {
+              "tipo": "imagen",
+              "imagen_tipo": "diagrama",
+              "titulo": "Cómo se enfría el té",
+              "texto": "La línea baja rápido al principio y cada vez más despacio.",
+              "imagen_descripcion": "Gráfico de líneas de la temperatura del té, de 80 °C a 38 °C en 30 minutos.",
+              "imagen_fuente": "Dibujo propio (matplotlib).",
+              "png_base64": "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"
+            }
+          ]
+        },
+        {
+          "etapa": 2,
+          "titulo": "Leer el gráfico",
+          "bloques": [
+            {
+              "tipo": "parrafo",
+              "texto": "En el gráfico del té se ve algo que en la tabla cuesta ver: en los primeros 10 minutos bajó 20 grados y en los últimos 10, solo 9. El té se enfría <b>cada vez más despacio</b>."
+            }
+          ]
+        }
+      ],
+      "ejemplo_completo": {
+        "titulo": "la planta",
+        "planteo": "Una planta midió 2 cm el día 1, 5 cm el día 4, 8 cm el día 7 y 11 cm el día 10. Armá la tabla y describí cómo creció.",
+        "pasos": [
+          "Columnas: Día y Altura (cm).",
+          "Filas: 1 y 2; 4 y 5; 7 y 8; 10 y 11.",
+          "Cada 3 días creció 3 cm.",
+          "Creció de forma pareja: el gráfico sería una línea recta que sube."
+        ]
+      },
+      "ejemplo_incompleto": {
+        "titulo": "la tabla",
+        "planteo": "Completá los espacios.",
+        "pasos": [
+          "El encabezado de la columna de tiempo lleva su unidad: Tiempo ( ___ ).",
+          "Entre el minuto 0 (80 °C) y el 10 (60 °C), el té bajó ___ °C."
+        ]
+      },
+      "ejemplo_solo": {
+        "titulo": "el hielo",
+        "planteo": "Un cubito pesaba 20 g a los 0 minutos, 14 g a los 5 y 8 g a los 10. ¿Cuántos gramos perdió cada 5 minutos?"
+      },
+      "tip": {
+        "titulo": "Unidad siempre",
+        "texto": "Un número sin unidad no dice nada: 60 puede ser grados, minutos o centímetros. Escribí siempre la unidad."
+      },
+      "ojo": [
+        "Anotar los datos sin unidades.",
+        "Hacer un gráfico con escala despareja o sin nombre en los ejes."
+      ],
+      "resumen": [
+        {
+          "titulo": "Registrar",
+          "texto": "En el momento y con unidad."
+        },
+        {
+          "titulo": "Tabla",
+          "texto": "Columnas con nombre y unidad."
+        },
+        {
+          "titulo": "Gráfico",
+          "texto": "Título, ejes y escala pareja."
+        },
+        {
+          "titulo": "Leer",
+          "texto": "Ver cómo cambia la variable."
+        }
+      ],
+      "glosario": [
+        {
+          "palabra": "Medición",
+          "significado": "Valor que se obtiene al medir."
+        },
+        {
+          "palabra": "Unidad",
+          "significado": "Lo que acompaña al número: °C, min, cm."
+        },
+        {
+          "palabra": "Eje",
+          "significado": "Cada una de las líneas del gráfico donde van los valores."
+        },
+        {
+          "palabra": "Escala",
+          "significado": "Cómo se numeran los ejes."
+        },
+        {
+          "palabra": "Gráfico de líneas",
+          "significado": "Muestra cómo algo cambia en el tiempo."
+        }
+      ],
+      "carpeta": [
+        "Una sopa estaba a 65 °C en el minuto 5 y a 48 °C en el minuto 15. ¿Cuántos grados bajó? Respondé solo el número.",
+        "Zoe midió la temperatura del patio cada hora y quiere ver cómo fue cambiando. ¿Qué tipo de gráfico le conviene?",
+        "Un brote medía 4 cm el lunes y 9 cm el viernes. ¿Cuántos centímetros creció? Respondé solo el número.",
+        "Un compañero anotó en su carpeta solamente «agua del vaso: 47». ¿Qué le falta a esa medición?"
+      ],
+      "respuestas_carpeta": [
+        [
+          "17",
+          "17 °C",
+          "17°C"
+        ],
+        [
+          "lineas",
+          "líneas",
+          "de lineas",
+          "de líneas",
+          "gráfico de líneas"
+        ],
+        [
+          "5",
+          "5cm",
+          "5 cm"
+        ],
+        [
+          "unidad",
+          "la unidad"
+        ]
+      ],
+      "soluciones": {
+        "incompleto": "min. 20.",
+        "solo": "6 g cada 5 minutos: 20 − 14 = 6 y 14 − 8 = 6.",
+        "carpeta": [
+          "17 °C: 65 − 48.",
+          "De líneas.",
+          "5 cm: 9 − 4.",
+          "La unidad, por ejemplo °C o ml."
+        ]
+      },
+      "leccion": {
+        "temas": [
+          {
+            "titulo": "Registrar cada medición",
+            "ejemplo": {
+              "motor": "capas",
+              "p": {
+                "items": [
+                  {
+                    "nombre": "Una anotación completa",
+                    "texto": "{{Martes, 11:20|cuándo|Permite saber el <b>momento</b> de la medición.}} — {{vaso 2, junto a la ventana|dónde|Indica de <b>qué montaje</b> es el dato.}} — {{temperatura del agua|qué se midió|Nombra la <b>magnitud</b>.}}: {{23 °C|valor y unidad|El número va siempre con su <b>unidad</b>.}}",
+                    "cierre": "Con esos cuatro datos, otra persona entiende la medición."
+                  }
+                ]
+              }
+            },
+            "ejercicio": {
+              "motor": "completar_x",
+              "p": {
+                "consigna": "Completá cada registro con la unidad que corresponde.",
+                "items": [
+                  {
+                    "texto": "Altura del brote: 7 [[cm/°C/g]]. Agua del riego: 50 [[ml/min/cm]]."
+                  },
+                  {
+                    "texto": "Temperatura del patio: 19 [[°C/ml/cm]]. Tiempo de secado: 35 [[min/g/°C]]."
+                  },
+                  {
+                    "texto": "Masa de la piedra: 120 [[g/min/ml]]. Largo de la sombra: 85 [[cm/g/°C]]."
+                  }
+                ]
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Registro",
+                "texto": "Registrar es anotar cada medición en el mismo momento en que se hace, junto con su unidad."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "Lo que no se anota enseguida se olvida o se recuerda mal. Un número solo tampoco sirve, porque doce puede significar centímetros, minutos o gramos. Conviene sumar la fecha, la hora y el montaje al que pertenece."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Anotar en el momento.",
+                  "Poner siempre la unidad."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "La tabla ordena los datos",
+            "ejemplo": {
+              "motor": "esquema",
+              "p": {
+                "items": [
+                  {
+                    "nombre": "Riego de un brote",
+                    "cols": [
+                      "Día",
+                      "Agua (ml)",
+                      "Altura (cm)"
+                    ],
+                    "filas": [
+                      [
+                        "1",
+                        "30",
+                        "2"
+                      ],
+                      [
+                        "4",
+                        "30",
+                        "4"
+                      ],
+                      [
+                        "7",
+                        "30",
+                        "7"
+                      ]
+                    ],
+                    "inicio": "Cada columna lleva su <b>nombre y unidad</b> en el encabezado.",
+                    "cierre": "La unidad se escribe una vez arriba y vale para toda la columna."
+                  }
+                ]
+              }
+            },
+            "ejercicio": {
+              "motor": "unir_x",
+              "p": {
+                "consigna": "Uní cada dato con la columna donde va.",
+                "items": [
+                  {
+                    "pares": [
+                      [
+                        "Día de la medición",
+                        "12"
+                      ],
+                      [
+                        "Temperatura (°C)",
+                        "24,5"
+                      ],
+                      [
+                        "Agua (ml)",
+                        "150 mililitros de riego"
+                      ],
+                      [
+                        "Altura (cm)",
+                        "el tallo llegó a 9 centímetros"
+                      ]
+                    ]
+                  }
+                ]
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Tabla de datos",
+                "texto": "Es un cuadro que ordena las mediciones en filas y columnas para leerlas y compararlas con facilidad."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "En el encabezado de cada columna se escribe qué se midió y en qué unidad. Así los casilleros quedan limpios, solo con números, y se puede recorrer una columna de arriba hacia abajo para ver cómo fue cambiando ese valor."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Encabezado: nombre y unidad.",
+                  "Cada fila es una medición."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "El gráfico muestra el cambio",
+            "ejemplo": {
+              "motor": "grafico",
+              "p": {
+                "items": [
+                  {
+                    "nombre": "Un chocolate caliente que se enfría",
+                    "x": "tiempo (min)",
+                    "y": "temperatura (°C)",
+                    "series": [
+                      {
+                        "n": "chocolate",
+                        "pts": [
+                          [
+                            0,
+                            70
+                          ],
+                          [
+                            5,
+                            55
+                          ],
+                          [
+                            10,
+                            45
+                          ],
+                          [
+                            15,
+                            38
+                          ],
+                          [
+                            20,
+                            33
+                          ]
+                        ]
+                      }
+                    ],
+                    "marcas": [
+                      [
+                        5,
+                        55,
+                        "baja rápido"
+                      ],
+                      [
+                        20,
+                        33,
+                        "termina en 33 °C"
+                      ]
+                    ],
+                    "cierre": "Al principio baja rápido y después cada vez más despacio."
+                  },
+                  {
+                    "nombre": "Un brote de poroto",
+                    "x": "días",
+                    "y": "altura (cm)",
+                    "series": [
+                      {
+                        "n": "brote",
+                        "pts": [
+                          [
+                            0,
+                            0
+                          ],
+                          [
+                            3,
+                            2
+                          ],
+                          [
+                            6,
+                            5
+                          ],
+                          [
+                            9,
+                            9
+                          ],
+                          [
+                            12,
+                            12
+                          ]
+                        ]
+                      }
+                    ],
+                    "marcas": [
+                      [
+                        12,
+                        12,
+                        "llega a 12 cm"
+                      ]
+                    ],
+                    "cierre": "La altura aumenta en cada medición, aunque no siempre lo mismo."
+                  }
+                ]
+              }
+            },
+            "ejercicio": {
+              "motor": "grafico_x",
+              "p": {
+                "items": [
+                  {
+                    "nombre": "Un chocolate caliente que se enfría",
+                    "x": "tiempo (min)",
+                    "y": "temperatura (°C)",
+                    "series": [
+                      {
+                        "n": "chocolate",
+                        "pts": [
+                          [
+                            0,
+                            70
+                          ],
+                          [
+                            5,
+                            55
+                          ],
+                          [
+                            10,
+                            45
+                          ],
+                          [
+                            15,
+                            38
+                          ],
+                          [
+                            20,
+                            33
+                          ]
+                        ]
+                      }
+                    ],
+                    "marcas": [
+                      [
+                        5,
+                        55,
+                        "baja rápido"
+                      ],
+                      [
+                        20,
+                        33,
+                        "termina en 33 °C"
+                      ]
+                    ],
+                    "cierre": "Al principio baja rápido y después cada vez más despacio."
+                  },
+                  {
+                    "nombre": "Un brote de poroto",
+                    "x": "días",
+                    "y": "altura (cm)",
+                    "series": [
+                      {
+                        "n": "brote",
+                        "pts": [
+                          [
+                            0,
+                            0
+                          ],
+                          [
+                            3,
+                            2
+                          ],
+                          [
+                            6,
+                            5
+                          ],
+                          [
+                            9,
+                            9
+                          ],
+                          [
+                            12,
+                            12
+                          ]
+                        ]
+                      }
+                    ],
+                    "marcas": [
+                      [
+                        12,
+                        12,
+                        "llega a 12 cm"
+                      ]
+                    ],
+                    "cierre": "La altura aumenta en cada medición, aunque no siempre lo mismo."
+                  }
+                ]
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Gráfico de líneas",
+                "texto": "Es un dibujo que une puntos de datos para mostrar cómo cambia una variable a lo largo del tiempo."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "Para que se entienda necesita un título, los dos ejes con nombre y unidad, y una escala pareja, es decir, saltos del mismo tamaño. Muestra de un vistazo cosas que en una tabla cuestan más: dónde sube, dónde baja y con qué rapidez."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Título y ejes con unidades.",
+                  "Escala con saltos iguales."
+                ]
+              }
+            ]
+          }
+        ],
+        "recuerda": [
+          {
+            "concepto": "Registro",
+            "definicion": "Es la anotación de cada medición en el momento, con su unidad.",
+            "ejemplo": "11:20, agua a 23 °C"
+          },
+          {
+            "concepto": "Tabla",
+            "definicion": "Es un cuadro que ordena las mediciones en columnas con nombre y unidad.",
+            "ejemplo": "Día | Altura (cm)"
+          },
+          {
+            "concepto": "Gráfico de líneas",
+            "definicion": "Une puntos para mostrar cómo cambia algo con el tiempo.",
+            "ejemplo": "una bebida que se enfría"
+          },
+          {
+            "concepto": "Escala pareja",
+            "definicion": "Es la que usa saltos del mismo tamaño en cada eje.",
+            "ejemplo": "0, 5, 10, 15"
+          }
+        ]
+      },
+      "carpeta_nivel": [
+        "aplicar",
+        "aplicar",
+        "aplicar",
+        "error"
+      ]
+    },
+    "4": {
+      "objetivo": "Vas a poder escribir un informe de laboratorio completo, con una conclusión que use los datos.",
+      "vas_a_ver": [
+        "Para qué sirve un informe",
+        "Las partes del informe",
+        "El procedimiento como receta",
+        "Resultados y conclusión",
+        "Cuando la hipótesis no se confirma"
+      ],
+      "secciones": [
+        {
+          "etapa": 1,
+          "titulo": "Para qué sirve",
+          "bloques": [
+            {
+              "tipo": "definicion",
+              "titulo": "Informe de laboratorio",
+              "texto": "Es un texto que cuenta un experimento para que otra persona lo <b>entienda</b> y lo pueda <b>repetir</b> igual."
+            },
+            {
+              "tipo": "parrafo",
+              "texto": "Los científicos comparten sus informes para que otros revisen si llegaron al mismo resultado."
+            }
+          ]
+        },
+        {
+          "etapa": 1,
+          "titulo": "Las partes",
+          "bloques": [
+            {
+              "tipo": "tabla",
+              "titulo": "Partes del informe",
+              "columnas": [
+                "Parte",
+                "Qué tiene"
+              ],
+              "filas": [
+                [
+                  "Título",
+                  "De qué trata"
+                ],
+                [
+                  "Pregunta",
+                  "Lo que se quiere averiguar"
+                ],
+                [
+                  "Hipótesis",
+                  "La posible respuesta"
+                ],
+                [
+                  "Materiales",
+                  "Todo lo que se usó"
+                ],
+                [
+                  "Procedimiento",
+                  "Los pasos, numerados"
+                ],
+                [
+                  "Resultados",
+                  "Los datos: tabla y gráfico"
+                ],
+                [
+                  "Conclusión",
+                  "La respuesta a la pregunta"
+                ]
+              ],
+              "iguales": true,
+              "texto": "Las tres primeras se escriben antes de experimentar."
+            }
+          ]
+        },
+        {
+          "etapa": 2,
+          "titulo": "Procedimiento y resultados",
+          "bloques": [
+            {
+              "tipo": "parrafo",
+              "texto": "El <b>procedimiento</b> se escribe como una receta, con pasos numerados y medidas: \"1) Poner 200 ml de agua en cada vaso…\". En los <b>resultados</b> van solo los datos, sin opinar."
+            },
+            {
+              "tipo": "ejemplo",
+              "titulo": "El experimento del hielo",
+              "texto": "Así quedarían dos partes.",
+              "items": [
+                "Procedimiento: 1) Poner un cubito de 10 g bajo una lámpara. 2) Poner otro igual sin lámpara. 3) Medir el tiempo hasta que se derritan.",
+                "Resultados: con lámpara, 6 minutos; sin lámpara, 15 minutos."
+              ]
+            }
+          ]
+        },
+        {
+          "etapa": 2,
+          "titulo": "La conclusión",
+          "bloques": [
+            {
+              "tipo": "parrafo",
+              "texto": "La conclusión <b>responde la pregunta</b> y dice si la hipótesis <b>se confirmó o no</b>, usando los datos. Si no se confirmó, se dice igual: también es un resultado. Ejemplo: \"El calor acelera el derretimiento: con lámpara tardó 6 minutos y sin lámpara 15. La hipótesis se confirmó.\""
+            }
+          ]
+        }
+      ],
+      "ejemplo_completo": {
+        "titulo": "conclusión del pan",
+        "planteo": "Resultados: el pan en lugar húmedo tuvo hongos a los 3 días; el del lugar seco, a los 9. Hipótesis: si el pan está en un lugar más húmedo, le aparecen hongos más rápido. Escribí la conclusión.",
+        "pasos": [
+          "Comparar: 3 días contra 9 días.",
+          "Responder la pregunta: la humedad acelera la aparición de hongos.",
+          "Decir qué pasó con la hipótesis: se confirmó.",
+          "Conclusión: la humedad hace que los hongos aparezcan antes (3 días contra 9); la hipótesis se confirmó."
+        ]
+      },
+      "ejemplo_incompleto": {
+        "titulo": "ordenar",
+        "planteo": "Completá los espacios.",
+        "pasos": [
+          "La parte que dice todo lo que se usó se llama ___ .",
+          "La parte que responde la pregunta se llama ___ ."
+        ]
+      },
+      "ejemplo_solo": {
+        "titulo": "la hipótesis que falló",
+        "planteo": "Hipótesis: si una planta recibe música, crece más. Resultado: las dos plantas crecieron igual. ¿Qué dice la conclusión sobre la hipótesis?"
+      },
+      "tip": {
+        "titulo": "Como una receta",
+        "texto": "Leé tu procedimiento como si fueras otra persona: si no podés repetir el experimento solo con eso, falta algo."
+      },
+      "ojo": [
+        "Cambiar la hipótesis después de ver los resultados.",
+        "Escribir una conclusión que no usa los datos, como \"salió bien\"."
+      ],
+      "resumen": [
+        {
+          "titulo": "Antes",
+          "texto": "Título, pregunta e hipótesis."
+        },
+        {
+          "titulo": "Cómo",
+          "texto": "Materiales y procedimiento."
+        },
+        {
+          "titulo": "Después",
+          "texto": "Resultados y conclusión."
+        },
+        {
+          "titulo": "Conclusión",
+          "texto": "Responde con datos."
+        }
+      ],
+      "glosario": [
+        {
+          "palabra": "Informe",
+          "significado": "Texto que cuenta un experimento."
+        },
+        {
+          "palabra": "Procedimiento",
+          "significado": "Los pasos que se siguieron."
+        },
+        {
+          "palabra": "Resultados",
+          "significado": "Los datos que se obtuvieron."
+        },
+        {
+          "palabra": "Conclusión",
+          "significado": "La respuesta a la pregunta, con datos."
+        },
+        {
+          "palabra": "Confirmar",
+          "significado": "Comprobar que la hipótesis era correcta."
+        }
+      ],
+      "carpeta": [
+        "Sofi escribió «1) Llenar dos vasos. 2) Tapar uno. 3) Esperar tres días». ¿Qué parte del informe es?",
+        "Nahuel armó una tabla con los mililitros que quedaron en cada vaso. ¿En qué parte del informe la pone?",
+        "Antes de tapar los vasos, Ema anotó lo que creía que iba a pasar. ¿Qué parte del informe escribió?",
+        "En un experimento, un vaso destapado perdió 18 ml de agua en tres días y otro vaso tapado perdió 2 ml. Escribí una conclusión que responda qué efecto tuvo la tapa sobre la evaporación."
+      ],
+      "respuestas_carpeta": [
+        [
+          "procedimiento",
+          "el procedimiento"
+        ],
+        [
+          "resultados",
+          "los resultados",
+          "en resultados",
+          "en los resultados"
+        ],
+        [
+          "hipotesis",
+          "hipótesis",
+          "la hipótesis",
+          "la hipotesis"
+        ],
+        [
+          "la tapa redujo la evaporacion",
+          "la tapa redujo la evaporación",
+          "el vaso tapado perdió menos agua",
+          "tapado se evapora menos agua"
+        ]
+      ],
+      "soluciones": {
+        "incompleto": "Materiales. Conclusión.",
+        "solo": "Que no se confirmó: la música no hizo que la planta creciera más.",
+        "carpeta": [
+          "El procedimiento.",
+          "En los resultados.",
+          "La hipótesis.",
+          "La tapa redujo la evaporación: el vaso tapado perdió 2 ml, mientras que el destapado perdió 18 ml."
+        ]
+      },
+      "leccion": {
+        "temas": [
+          {
+            "titulo": "Las partes del informe",
+            "ejemplo": {
+              "motor": "esquema",
+              "p": {
+                "items": [
+                  {
+                    "nombre": "Globos y levadura",
+                    "raiz": "Informe: la levadura y el azúcar",
+                    "ramas": [
+                      [
+                        "Antes de experimentar",
+                        [
+                          "título",
+                          "pregunta",
+                          "hipótesis"
+                        ],
+                        "Se escriben <b>antes</b> de hacer la prueba."
+                      ],
+                      [
+                        "Cómo se hizo",
+                        [
+                          "materiales",
+                          "procedimiento"
+                        ],
+                        "Permiten que <b>otra persona lo repita</b>."
+                      ],
+                      [
+                        "Qué pasó",
+                        [
+                          "resultados",
+                          "conclusión"
+                        ],
+                        "Primero los datos y después la <b>respuesta</b>."
+                      ]
+                    ],
+                    "cierre": "El orden ayuda a que el lector siga el experimento."
+                  }
+                ]
+              }
+            },
+            "ejercicio": {
+              "motor": "ordenar_x",
+              "p": {
+                "consigna": "Ordená las partes del informe de un experimento.",
+                "items": [
+                  {
+                    "lista": [
+                      "Título",
+                      "Pregunta",
+                      "Hipótesis",
+                      "Materiales",
+                      "Procedimiento",
+                      "Resultados",
+                      "Conclusión"
+                    ]
+                  }
+                ]
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Informe de laboratorio",
+                "texto": "Es un texto que cuenta un experimento para que otra persona pueda entenderlo y repetirlo de la misma manera."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "Cada parte responde algo distinto: qué se quería averiguar, qué se pensaba que iba a pasar, qué se usó, cómo se hizo, qué datos salieron y qué se concluye. Compartirlo permite que otros revisen si llegan al mismo resultado."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Pregunta e hipótesis van antes de la prueba.",
+                  "Resultados y conclusión van después."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "Procedimiento y resultados",
+            "ejemplo": {
+              "motor": "transformar",
+              "p": {
+                "rotulo": "Texto",
+                "items": [
+                  {
+                    "nombre": "De un relato a un procedimiento",
+                    "antes": "Pusimos agua en unos vasos, echamos sal y miramos qué pasaba con los huevos.",
+                    "pasos": [
+                      {
+                        "v": "1) {{Poner 250 ml de agua en dos vasos iguales.}}",
+                        "txt": "Cada paso va numerado y con su <b>medida</b>."
+                      },
+                      {
+                        "v": "1) Poner 250 ml de agua en dos vasos iguales. 2) {{Disolver 4 cucharadas de sal en uno.}}",
+                        "txt": "Se dice exactamente qué se cambia."
+                      },
+                      {
+                        "v": "1) Poner 250 ml de agua en dos vasos iguales. 2) Disolver 4 cucharadas de sal en uno. 3) {{Colocar un huevo en cada vaso y observar si flota.}}",
+                        "txt": "El último paso dice qué mirar."
+                      }
+                    ],
+                    "cierre": "Ahora cualquiera puede repetir la prueba igual."
+                  }
+                ]
+              }
+            },
+            "ejercicio": {
+              "motor": "clasificar_x",
+              "p": {
+                "consigna": "¿En qué parte del informe va cada oración?",
+                "cajas": [
+                  "Procedimiento",
+                  "Resultados"
+                ],
+                "cuantos": 6,
+                "items": [
+                  [
+                    "1) Cortar dos tiras de papel de 10 cm.",
+                    0
+                  ],
+                  [
+                    "2) Sumergir la punta de cada tira durante un minuto.",
+                    0
+                  ],
+                  [
+                    "3) Marcar hasta dónde subió el agua.",
+                    0
+                  ],
+                  [
+                    "Tapar el frasco y poner en marcha el cronómetro.",
+                    0
+                  ],
+                  [
+                    "En la tira de cocina el agua subió 6 cm.",
+                    1
+                  ],
+                  [
+                    "En la tira de cuaderno el agua subió 1 cm.",
+                    1
+                  ],
+                  [
+                    "La vela del frasco chico duró 8 segundos.",
+                    1
+                  ],
+                  [
+                    "La vela del frasco grande duró 21 segundos.",
+                    1
+                  ]
+                ]
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Procedimiento y resultados",
+                "texto": "El procedimiento cuenta los pasos que se siguieron y los resultados muestran los datos que se obtuvieron."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "El procedimiento se escribe como una receta: pasos numerados, en orden y con las cantidades. En los resultados van solamente los datos, en texto, en una tabla o en un gráfico, sin opiniones ni explicaciones, que quedan para el final."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Procedimiento: pasos numerados y medidas.",
+                  "Resultados: datos sin opinar."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "La conclusión usa los datos",
+            "ejemplo": {
+              "motor": "oracion",
+              "p": {
+                "items": [
+                  {
+                    "nombre": "El huevo",
+                    "partes": [
+                      [
+                        "El agua con sal hace que el huevo flote.",
+                        "Respuesta",
+                        "Primero se <b>responde la pregunta</b>."
+                      ],
+                      [
+                        "En el vaso con 4 cucharadas flotó y en el de agua sola se hundió.",
+                        "Datos",
+                        "Los <b>datos</b> sostienen la respuesta."
+                      ],
+                      [
+                        "La hipótesis se confirmó.",
+                        "Hipótesis",
+                        "Se dice si la <b>hipótesis</b> se confirmó o no."
+                      ]
+                    ],
+                    "cierre": "Una conclusión sin datos es solo una afirmación."
+                  }
+                ]
+              }
+            },
+            "ejercicio": {
+              "motor": "elegir_x",
+              "p": {
+                "consigna": "Elegí la mejor conclusión.",
+                "items": [
+                  {
+                    "cons": "La vela duró 8 s en el frasco chico y 21 s en el grande. Hipótesis: en el grande dura más.",
+                    "ops": [
+                      "En el frasco grande duró 21 s y en el chico 8 s: la hipótesis se confirmó",
+                      "El experimento nos salió muy bien a todos",
+                      "Las velas se apagan cuando uno las tapa"
+                    ],
+                    "ayuda": "Buscá respuesta, datos e hipótesis."
+                  },
+                  {
+                    "cons": "Con música el brote midió 6 cm y sin música, 6 cm. Hipótesis: con música crece más.",
+                    "ops": [
+                      "Los dos midieron 6 cm: la hipótesis no se confirmó",
+                      "La música ayuda, aunque los datos no lo muestren",
+                      "Hay que cambiar los datos para que den bien"
+                    ],
+                    "ayuda": "Los datos mandan, aunque no den lo esperado."
+                  }
+                ]
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Conclusión",
+                "texto": "Es la parte que responde la pregunta inicial apoyándose en los datos que se obtuvieron en el experimento."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "También tiene que decir si la hipótesis se confirmó o no. Cuando no se confirma, se escribe igual y sin modificar los datos, porque ese resultado también enseña algo y puede dar origen a una pregunta nueva para investigar."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Responde la pregunta.",
+                  "Usa datos y menciona la hipótesis."
+                ]
+              }
+            ]
+          }
+        ],
+        "recuerda": [
+          {
+            "concepto": "Informe",
+            "definicion": "Es el texto que cuenta un experimento para que otra persona pueda repetirlo.",
+            "ejemplo": "título, pregunta, hipótesis…"
+          },
+          {
+            "concepto": "Procedimiento",
+            "definicion": "Son los pasos numerados y con medidas, como en una receta.",
+            "ejemplo": "1) Poner 250 ml de agua"
+          },
+          {
+            "concepto": "Resultados",
+            "definicion": "Son los datos que se obtuvieron en el experimento, escritos sin opiniones personales.",
+            "ejemplo": "flotó con sal, se hundió sin sal"
+          },
+          {
+            "concepto": "Conclusión",
+            "definicion": "Es la parte que responde la pregunta con los datos y menciona la hipótesis.",
+            "ejemplo": "la hipótesis se confirmó"
+          }
+        ]
+      },
+      "carpeta_nivel": [
+        "aplicar",
+        "aplicar",
+        "analizar",
+        "error"
+      ]
+    }
   },
-  "2": {
-   "objetivo": "Vas a poder identificar las variables de un experimento y diseñar uno en el que cambie una sola cosa.",
-   "vas_a_ver": [
-    "Qué es una variable",
-    "Variable independiente y dependiente",
-    "Variables controladas",
-    "Grupo control",
-    "Experimentos bien y mal diseñados"
-   ],
-   "secciones": [
-    {
-     "etapa": 1,
-     "titulo": "Variables",
-     "bloques": [
+  "act": {
+    "1": [
       {
-       "tipo": "definicion",
-       "titulo": "Variable",
-       "texto": "Una <b>variable</b> es algo que <b>puede cambiar</b> en un experimento: la luz, el agua, la temperatura, el tiempo."
+        "t": "tap_text",
+        "p": "Tocá las palabras que NO sirven en una observación científica porque no dicen cuánto.",
+        "o": {
+          "segmentos": [
+            "La",
+            "espuma",
+            "subió",
+            "muchísimo",
+            "y",
+            "bajó",
+            "rapidito."
+          ],
+          "modo": "palabras"
+        },
+        "r": {
+          "tocar": [
+            3,
+            6
+          ]
+        },
+        "e": "Hay que reemplazarlas por una medida y un tiempo.",
+        "n": "analizar"
       },
       {
-       "tipo": "parrafo",
-       "texto": "En un experimento con plantas y luz, son variables la cantidad de luz, el agua de riego, el tipo de tierra y lo que crece la planta."
-      }
-     ]
-    },
-    {
-     "etapa": 1,
-     "titulo": "Independiente y dependiente",
-     "bloques": [
-      {
-       "tipo": "definicion",
-       "titulo": "Dos tipos",
-       "texto": "La <b>variable independiente</b> es la que se <b>cambia a propósito</b>. La <b>variable dependiente</b> es la que se <b>mide</b> para ver el efecto."
-      },
-      {
-       "tipo": "tabla",
-       "titulo": "Experimento: ¿la luz influye en el crecimiento?",
-       "columnas": [
-        "Variable",
-        "Cuál es",
-        "Qué se hace"
-       ],
-       "filas": [
-        [
-         "Independiente",
-         "La luz",
-         "Una planta con luz y otra sin"
+        "t": "multi_select",
+        "p": "Elegí las DOS preguntas que se pueden investigar con un experimento.",
+        "o": [
+          "¿Una cuchara de metal se calienta antes que una de madera?",
+          "¿Qué merienda es la más rica?",
+          "¿El invierno es más lindo que el verano?",
+          "¿El agua con sal tarda más en congelarse?"
         ],
-        [
-         "Dependiente",
-         "El crecimiento",
-         "Se mide la altura"
+        "r": {
+          "correctas": [
+            "¿Una cuchara de metal se calienta antes que una de madera?",
+            "¿El agua con sal tarda más en congelarse?"
+          ]
+        },
+        "e": "Las otras dos dependen del gusto.",
+        "n": "analizar"
+      },
+      {
+        "t": "ordering",
+        "p": "Ordená lo que hizo Julia para investigar.",
+        "o": [
+          "Comparó cómo quedaron y sacó una conclusión",
+          "Dejó una en un lugar cálido y otra en uno fresco",
+          "Notó que una banana se puso negra antes que otra",
+          "Se preguntó si el calor influía",
+          "Supuso que con calor maduraría más rápido"
         ],
-        [
-         "Controladas",
-         "Agua, tierra, maceta",
-         "Se dejan iguales"
-        ]
-       ],
-       "iguales": true
-      }
-     ]
-    },
-    {
-     "etapa": 2,
-     "titulo": "Variables controladas y grupo control",
-     "bloques": [
-      {
-       "tipo": "parrafo",
-       "texto": "Las <b>variables controladas</b> se dejan <b>iguales</b> en todo el experimento, para que solo influya la independiente. El <b>grupo control</b> es el que no recibe el cambio y sirve para comparar."
+        "r": {
+          "orden": [
+            "Notó que una banana se puso negra antes que otra",
+            "Se preguntó si el calor influía",
+            "Supuso que con calor maduraría más rápido",
+            "Dejó una en un lugar cálido y otra en uno fresco",
+            "Comparó cómo quedaron y sacó una conclusión"
+          ]
+        },
+        "e": "Observación, pregunta, hipótesis, experimento y conclusión.",
+        "n": "aplicar"
       },
       {
-       "tipo": "ejemplo",
-       "titulo": "Cubitos en agua",
-       "texto": "¿El hielo se derrite más rápido en agua tibia?",
-       "items": [
-        "Independiente: la temperatura del agua.",
-        "Dependiente: el tiempo que tarda el cubito.",
-        "Controladas: mismo vaso, misma cantidad de agua, cubitos del mismo tamaño.",
-        "Grupo control: el cubito en agua fría."
-       ]
+        "t": "keywords",
+        "p": "Pregunta: ¿el viento influye en cuánto tarda en secarse un trapo? Escribí una hipótesis.",
+        "o": {
+          "ayuda": "Usá la forma «si…, entonces…»."
+        },
+        "r": {
+          "grupos": [
+            [
+              "si "
+            ],
+            [
+              "entonces"
+            ],
+            [
+              "viento",
+              "ventilador",
+              "aire"
+            ],
+            [
+              "seca",
+              "secará",
+              "secar",
+              "seco"
+            ]
+          ],
+          "minimo": 4
+        },
+        "e": "Ejemplo: Si el trapo recibe viento, entonces se seca más rápido.",
+        "n": "aplicar"
       }
-     ]
-    },
-    {
-     "etapa": 2,
-     "titulo": "Una sola variable por vez",
-     "bloques": [
+    ],
+    "2": [
       {
-       "tipo": "parrafo",
-       "texto": "Si se cambian dos cosas a la vez (la luz y el agua), no se puede saber cuál produjo el efecto. Por eso, en un buen experimento <b>cambia una sola variable</b>."
-      }
-     ]
-    }
-   ],
-   "ejemplo_completo": {
-    "titulo": "el pan y la humedad",
-    "planteo": "Se quiere saber si la humedad influye en la aparición de hongos en el pan. Identificá las variables.",
-    "pasos": [
-     "Independiente: la humedad (un pan en lugar húmedo y otro en lugar seco).",
-     "Dependiente: los días que tardan en aparecer los hongos.",
-     "Controladas: el mismo tipo de pan, el mismo tamaño y la misma temperatura.",
-     "Grupo control: el pan del lugar seco."
-    ]
-   },
-   "ejemplo_incompleto": {
-    "titulo": "el azúcar",
-    "planteo": "¿El azúcar se disuelve más rápido en agua caliente? Completá los espacios.",
-    "pasos": [
-     "Variable independiente: la ___ del agua.",
-     "Variable dependiente: el ___ que tarda en disolverse."
-    ]
-   },
-   "ejemplo_solo": {
-    "titulo": "la pelota",
-    "planteo": "¿La altura desde la que cae una pelota influye en cuánto rebota? Nombrá la variable independiente y la dependiente."
-   },
-   "tip": {
-    "titulo": "Preguntate qué cambio y qué mido",
-    "texto": "La que cambiás vos es la independiente; la que medís para ver qué pasó es la dependiente. Todo lo demás, igual."
-   },
-   "ojo": [
-    "Cambiar más de una variable a la vez.",
-    "Olvidar el grupo control: sin comparación no hay conclusión."
-   ],
-   "resumen": [
-    {
-     "titulo": "Independiente",
-     "texto": "La que se cambia."
-    },
-    {
-     "titulo": "Dependiente",
-     "texto": "La que se mide."
-    },
-    {
-     "titulo": "Controladas",
-     "texto": "Las que se dejan iguales."
-    },
-    {
-     "titulo": "Grupo control",
-     "texto": "Sin el cambio, para comparar."
-    }
-   ],
-   "glosario": [
-    {
-     "palabra": "Variable",
-     "significado": "Algo que puede cambiar en un experimento."
-    },
-    {
-     "palabra": "Independiente",
-     "significado": "Variable que se cambia a propósito."
-    },
-    {
-     "palabra": "Dependiente",
-     "significado": "Variable que se mide."
-    },
-    {
-     "palabra": "Controlada",
-     "significado": "Variable que se deja igual."
-    },
-    {
-     "palabra": "Grupo control",
-     "significado": "El que no recibe el cambio."
-    }
-   ],
-   "carpeta": [
-    "Leo prueba si la temperatura del agua cambia cuánto tarda en disolverse una pastilla. ¿Qué variable cambia a propósito?",
-    "Mía suelta una pelota desde distintas alturas y mide cuánto rebota. ¿El rebote es la variable independiente o la dependiente?",
-    "Para saber si el viento seca más rápido, Teo cuelga dos trapos. ¿Los trapos tienen que ser iguales o distintos?",
-    "Un compañero cambió el abono y la cantidad de luz al mismo tiempo. Para corregirlo, ¿cuántas variables tiene que cambiar por vez? Respondé con un número."
-   ],
-   "respuestas_carpeta": [
-    [
-     "temperatura",
-     "la temperatura",
-     "temperatura del agua",
-     "la temperatura del agua"
-    ],
-    [
-     "dependiente",
-     "la dependiente",
-     "variable dependiente"
-    ],
-    [
-     "igual",
-     "iguales"
-    ],
-    [
-     "1",
-     "una",
-     "uno"
-    ]
-   ],
-   "soluciones": {
-    "incompleto": "Temperatura. Tiempo.",
-    "solo": "Independiente: la altura desde la que cae. Dependiente: cuánto rebota.",
-    "carpeta": [
-     "La temperatura del agua.",
-     "La dependiente: es lo que se mide.",
-     "Iguales: es una variable controlada.",
-     "Una sola."
-    ]
-   },
-   "leccion": {
-    "temas": [
-     {
-      "titulo": "Lo que se cambia y lo que se mide",
-      "ejemplo": {
-       "motor": "experimento",
-       "p": {
-        "items": [
-         {
-          "nombre": "¿La sal hace que el hielo se derrita más rápido?",
-          "hip": "Si le ponemos sal a un cubito, entonces se derrite en menos tiempo.",
-          "ind": "la sal",
-          "dep": "el tiempo en derretirse",
-          "ctl": "cubitos iguales, mismo plato y mismo lugar",
-          "a": [
-           "🧂🧊",
-           "con sal",
-           9
+        "t": "matching",
+        "p": "¿La cantidad de pasajeros influye en cuánto frena un carrito de juguete? Uní.",
+        "o": {
+          "izquierda": [
+            "Variable independiente",
+            "Variable dependiente",
+            "Variable controlada",
+            "Grupo control"
           ],
-          "b": [
-           "🧊",
-           "sin sal",
-           16
-          ],
-          "u": "min",
-          "conc": "La hipótesis se confirma: con sal el cubito tardó menos."
-         }
-        ]
-       }
+          "derecha": [
+            "el carrito sin muñecos",
+            "el mismo piso en todas las pruebas",
+            "los centímetros que tarda en frenar",
+            "cuántos muñecos lleva el carrito"
+          ]
+        },
+        "r": {
+          "pares": {
+            "Variable independiente": "cuántos muñecos lleva el carrito",
+            "Variable dependiente": "los centímetros que tarda en frenar",
+            "Variable controlada": "el mismo piso en todas las pruebas",
+            "Grupo control": "el carrito sin muñecos"
+          }
+        },
+        "e": "Cambia, se mide, queda igual y sirve para comparar.",
+        "n": "aplicar"
       },
-      "ejercicio": {
-       "motor": "experimento_x",
-       "p": {
-        "items": [
-         {
-          "nombre": "¿El tipo de papel influye en cuánta agua absorbe?",
-          "hip": "Si el papel es de cocina, entonces absorbe más que el de cuaderno.",
-          "ind": "el tipo de papel",
-          "dep": "el agua absorbida",
-          "ctl": "tiras del mismo tamaño y mismo tiempo en el agua",
-          "a": [
-           "🧻💧",
-           "papel de cocina",
-           12
-          ],
-          "b": [
-           "📄💧",
-           "hoja de cuaderno",
-           3
-          ],
-          "u": "ml",
-          "conc": "Se confirma: el papel de cocina absorbió mucha más agua."
-         }
-        ]
-       }
+      {
+        "t": "fill_blank",
+        "p": "Completá: en un experimento, la variable que cambio a propósito es la ___ y la que mido es la ___.",
+        "r": {
+          "huecos": [
+            [
+              "independiente",
+              "variable independiente"
+            ],
+            [
+              "dependiente",
+              "variable dependiente"
+            ]
+          ]
+        },
+        "e": "La dependiente muestra el efecto.",
+        "n": "aplicar"
       },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Variable",
-        "texto": "Una variable es cualquier cosa que puede cambiar en un experimento, como la temperatura, el agua o el tiempo."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "La variable independiente es la que la persona cambia a propósito para probar su idea. La variable dependiente es la que después mide para ver qué efecto produjo ese cambio. Conviene tener claras las dos antes de empezar la prueba."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Independiente: la que cambio.",
-         "Dependiente: la que mido."
-        ]
-       }
-      ]
-     },
-     {
-      "titulo": "Las variables que quedan iguales",
-      "ejemplo": {
-       "motor": "esquema",
-       "p": {
-        "items": [
-         {
-          "nombre": "Velas y frascos",
-          "raiz": "¿El tamaño del frasco influye en cuánto dura una vela?",
-          "ramas": [
-           [
+      {
+        "t": "multiple_choice",
+        "p": "Iván quiere saber si el tipo de tierra influye en el crecimiento. Usa dos tierras, pero riega más una maceta. ¿Cuál es el error?",
+        "o": [
+          "Cambia dos variables a la vez: la tierra y el riego",
+          "Usa dos macetas en lugar de una sola",
+          "Mide el crecimiento de las dos plantas"
+        ],
+        "r": {
+          "correcta": "Cambia dos variables a la vez: la tierra y el riego"
+        },
+        "e": "Así no se sabe qué causó la diferencia.",
+        "n": "error"
+      },
+      {
+        "t": "classify",
+        "p": "¿La forma del recipiente influye en cuánto tarda en evaporarse el agua? Clasificá.",
+        "o": {
+          "elementos": [
+            "El lugar donde se dejan",
+            "Los días que tarda en evaporarse",
+            "La forma del recipiente",
+            "La cantidad de agua inicial"
+          ],
+          "categorias": [
             "Se cambia",
-            [
-             "el tamaño del frasco que la tapa"
-            ],
-            "Es la <b>variable independiente</b>."
-           ],
-           [
             "Se mide",
-            [
-             "los segundos que dura la llama"
-            ],
-            "Es la <b>variable dependiente</b>."
-           ],
-           [
-            "Queda igual",
-            [
-             "el tipo de vela",
-             "el largo de la mecha",
-             "el momento de taparla"
-            ],
-            "Son las <b>variables controladas</b>."
-           ]
-          ],
-          "cierre": "Si algo más cambiara, no sabríamos qué causó la diferencia."
-         }
-        ]
-       }
-      },
-      "ejercicio": {
-       "motor": "marcar_x",
-       "p": {
-        "consigna": "Tocá lo que tiene que quedar IGUAL en los dos casos.",
-        "items": [
-         {
-          "cons": "¿La temperatura del agua influye en cuánto tarda en teñirse con una gota de colorante?",
-          "texto": "[[cantidad de agua|1]] [[temperatura del agua|0]] [[tipo de vaso|1]] [[tiempo que tarda en teñirse|0]] [[cantidad de colorante|1]]"
-         },
-         {
-          "cons": "¿La altura de la rampa influye en la distancia que recorre un autito?",
-          "texto": "[[el autito|1]] [[altura de la rampa|0]] [[el tipo de piso|1]] [[distancia recorrida|0]] [[la forma de soltarlo|1]]"
-         }
-        ]
-       }
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Variables controladas",
-        "texto": "Son las condiciones que se mantienen iguales en todas las pruebas para que no mezclen sus efectos."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "El grupo control es el montaje que no recibe el cambio que se quiere estudiar. Sirve como punto de comparación: gracias a él podemos saber si el resultado se debe al cambio o si habría pasado de todos modos."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Controladas: iguales en todos los montajes.",
-         "Grupo control: sin el cambio, para comparar."
-        ]
-       }
-      ]
-     },
-     {
-      "titulo": "Una sola variable por vez",
-      "ejemplo": {
-       "motor": "capas",
-       "p": {
-        "items": [
-         {
-          "nombre": "Un experimento mal armado",
-          "texto": "Para probar un abono, Ema pone una planta {{con abono|lo que quería probar|Este es el único cambio que debería haber.}}, {{al sol|otro cambio|La luz también es distinta y puede modificar el resultado.}} y {{con el doble de agua|otro cambio|El riego es una tercera diferencia.}}; la otra queda sin abono, a la sombra y con poca agua.",
-          "inicio": "Marcamos todas las diferencias entre las dos plantas.",
-          "cierre": "Con tres cambios juntos no se sabe qué hizo crecer a la planta."
-         }
-        ]
-       }
-      },
-      "ejercicio": {
-       "motor": "elegir_x",
-       "p": {
-        "consigna": "Elegí cómo corregir el experimento.",
-        "items": [
-         {
-          "cons": "Teo compara dos jabones: uno con agua caliente y el otro con agua fría.",
-          "ops": [
-           "Usar agua a la misma temperatura con los dos jabones",
-           "Cambiar también la cantidad de agua",
-           "Probar un solo jabón y no comparar"
-          ],
-          "ayuda": "Solo tiene que cambiar el jabón."
-         },
-         {
-          "cons": "Lola prueba si la luz influye, pero usa dos plantas de especies distintas.",
-          "ops": [
-           "Usar dos plantas de la misma especie y tamaño",
-           "Regar más a la que no tiene luz",
-           "Cambiar además las macetas"
-          ],
-          "ayuda": "Todo debe ser igual menos la luz."
-         }
-        ]
-       }
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Experimento controlado",
-        "texto": "Es una prueba en la que se cambia una sola variable y las demás condiciones se mantienen iguales."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "Cuando cambian dos cosas al mismo tiempo, cualquiera de ellas pudo producir el resultado y ya no hay forma de separarlas. Por eso, si queremos estudiar dos factores, hacemos dos experimentos distintos, uno para cada factor."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Un cambio por experimento.",
-         "Lo demás, siempre igual."
-        ]
-       }
-      ]
-     }
-    ],
-    "recuerda": [
-     {
-      "concepto": "Variable independiente",
-      "definicion": "Es la que se cambia a propósito en el experimento.",
-      "ejemplo": "la cantidad de sal"
-     },
-     {
-      "concepto": "Variable dependiente",
-      "definicion": "Es la que se mide para ver el efecto del cambio.",
-      "ejemplo": "los minutos en derretirse"
-     },
-     {
-      "concepto": "Variable controlada",
-      "definicion": "Es la que se mantiene igual en todos los montajes.",
-      "ejemplo": "el tamaño de los cubitos"
-     },
-     {
-      "concepto": "Grupo control",
-      "definicion": "Es el montaje sin el cambio, que se usa para comparar.",
-      "ejemplo": "el cubito sin sal"
-     }
-    ]
-   },
-   "carpeta_nivel": [
-    "aplicar",
-    "analizar",
-    "aplicar",
-    "error"
-   ]
-  },
-  "3": {
-   "objetivo": "Vas a poder registrar datos de un experimento en una tabla con unidades y representarlos en un gráfico.",
-   "vas_a_ver": [
-    "Registrar en el momento",
-    "La tabla de datos",
-    "Las unidades",
-    "El gráfico",
-    "Leer un gráfico"
-   ],
-   "secciones": [
-    {
-     "etapa": 1,
-     "titulo": "Registrar los datos",
-     "bloques": [
-      {
-       "tipo": "definicion",
-       "titulo": "Registro",
-       "texto": "Registrar es <b>anotar cada medición en el momento</b>, con su <b>unidad</b>. Lo que no se anota, se olvida o se recuerda mal."
-      },
-      {
-       "tipo": "parrafo",
-       "texto": "Para estudiar cómo se enfría un té, se mide la temperatura con un termómetro cada 5 minutos y se anota enseguida."
-      }
-     ]
-    },
-    {
-     "etapa": 1,
-     "titulo": "La tabla de datos",
-     "bloques": [
-      {
-       "tipo": "definicion",
-       "titulo": "Tabla",
-       "texto": "Ordena las mediciones en columnas. Cada columna lleva su <b>nombre</b> y su <b>unidad</b> en el encabezado."
-      },
-      {
-       "tipo": "tabla",
-       "titulo": "Temperatura del té",
-       "columnas": [
-        "Tiempo (min)",
-        "Temperatura (°C)"
-       ],
-       "filas": [
-        [
-         "0",
-         "80"
-        ],
-        [
-         "10",
-         "60"
-        ],
-        [
-         "20",
-         "47"
-        ],
-        [
-         "30",
-         "38"
-        ]
-       ],
-       "iguales": true
-      }
-     ]
-    },
-    {
-     "etapa": 2,
-     "titulo": "El gráfico",
-     "bloques": [
-      {
-       "tipo": "parrafo",
-       "texto": "Un gráfico muestra de un vistazo <b>cómo cambia</b> una variable. Lleva <b>título</b>, <b>ejes con nombre y unidad</b> y una <b>escala pareja</b>. Para datos que cambian con el tiempo se usa un gráfico de líneas."
-      },
-      {
-       "tipo": "imagen",
-       "imagen_tipo": "diagrama",
-       "titulo": "Cómo se enfría el té",
-       "texto": "La línea baja rápido al principio y cada vez más despacio.",
-       "imagen_descripcion": "Gráfico de líneas de la temperatura del té, de 80 °C a 38 °C en 30 minutos.",
-       "imagen_fuente": "Dibujo propio (matplotlib).",
-       "png_base64": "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"
-      }
-     ]
-    },
-    {
-     "etapa": 2,
-     "titulo": "Leer el gráfico",
-     "bloques": [
-      {
-       "tipo": "parrafo",
-       "texto": "En el gráfico del té se ve algo que en la tabla cuesta ver: en los primeros 10 minutos bajó 20 grados y en los últimos 10, solo 9. El té se enfría <b>cada vez más despacio</b>."
-      }
-     ]
-    }
-   ],
-   "ejemplo_completo": {
-    "titulo": "la planta",
-    "planteo": "Una planta midió 2 cm el día 1, 5 cm el día 4, 8 cm el día 7 y 11 cm el día 10. Armá la tabla y describí cómo creció.",
-    "pasos": [
-     "Columnas: Día y Altura (cm).",
-     "Filas: 1 y 2; 4 y 5; 7 y 8; 10 y 11.",
-     "Cada 3 días creció 3 cm.",
-     "Creció de forma pareja: el gráfico sería una línea recta que sube."
-    ]
-   },
-   "ejemplo_incompleto": {
-    "titulo": "la tabla",
-    "planteo": "Completá los espacios.",
-    "pasos": [
-     "El encabezado de la columna de tiempo lleva su unidad: Tiempo ( ___ ).",
-     "Entre el minuto 0 (80 °C) y el 10 (60 °C), el té bajó ___ °C."
-    ]
-   },
-   "ejemplo_solo": {
-    "titulo": "el hielo",
-    "planteo": "Un cubito pesaba 20 g a los 0 minutos, 14 g a los 5 y 8 g a los 10. ¿Cuántos gramos perdió cada 5 minutos?"
-   },
-   "tip": {
-    "titulo": "Unidad siempre",
-    "texto": "Un número sin unidad no dice nada: 60 puede ser grados, minutos o centímetros. Escribí siempre la unidad."
-   },
-   "ojo": [
-    "Anotar los datos sin unidades.",
-    "Hacer un gráfico con escala despareja o sin nombre en los ejes."
-   ],
-   "resumen": [
-    {
-     "titulo": "Registrar",
-     "texto": "En el momento y con unidad."
-    },
-    {
-     "titulo": "Tabla",
-     "texto": "Columnas con nombre y unidad."
-    },
-    {
-     "titulo": "Gráfico",
-     "texto": "Título, ejes y escala pareja."
-    },
-    {
-     "titulo": "Leer",
-     "texto": "Ver cómo cambia la variable."
-    }
-   ],
-   "glosario": [
-    {
-     "palabra": "Medición",
-     "significado": "Valor que se obtiene al medir."
-    },
-    {
-     "palabra": "Unidad",
-     "significado": "Lo que acompaña al número: °C, min, cm."
-    },
-    {
-     "palabra": "Eje",
-     "significado": "Cada una de las líneas del gráfico donde van los valores."
-    },
-    {
-     "palabra": "Escala",
-     "significado": "Cómo se numeran los ejes."
-    },
-    {
-     "palabra": "Gráfico de líneas",
-     "significado": "Muestra cómo algo cambia en el tiempo."
-    }
-   ],
-   "carpeta": [
-    "Una sopa estaba a 65 °C en el minuto 5 y a 48 °C en el minuto 15. ¿Cuántos grados bajó? Respondé solo el número.",
-    "Zoe midió la temperatura del patio cada hora y quiere ver cómo fue cambiando. ¿Qué tipo de gráfico le conviene?",
-    "Un brote medía 4 cm el lunes y 9 cm el viernes. ¿Cuántos centímetros creció? Respondé solo el número.",
-    "Un compañero anotó en su carpeta solamente «agua del vaso: 47». ¿Qué le falta a esa medición?"
-   ],
-   "respuestas_carpeta": [
-    [
-     "17",
-     "17 °C",
-     "17°C"
-    ],
-    [
-     "lineas",
-     "líneas",
-     "de lineas",
-     "de líneas",
-     "gráfico de líneas"
-    ],
-    [
-     "5",
-     "5cm",
-     "5 cm"
-    ],
-    [
-     "unidad",
-     "la unidad"
-    ]
-   ],
-   "soluciones": {
-    "incompleto": "min. 20.",
-    "solo": "6 g cada 5 minutos: 20 − 14 = 6 y 14 − 8 = 6.",
-    "carpeta": [
-     "17 °C: 65 − 48.",
-     "De líneas.",
-     "5 cm: 9 − 4.",
-     "La unidad, por ejemplo °C o ml."
-    ]
-   },
-   "leccion": {
-    "temas": [
-     {
-      "titulo": "Registrar cada medición",
-      "ejemplo": {
-       "motor": "capas",
-       "p": {
-        "items": [
-         {
-          "nombre": "Una anotación completa",
-          "texto": "{{Martes, 11:20|cuándo|Permite saber el <b>momento</b> de la medición.}} — {{vaso 2, junto a la ventana|dónde|Indica de <b>qué montaje</b> es el dato.}} — {{temperatura del agua|qué se midió|Nombra la <b>magnitud</b>.}}: {{23 °C|valor y unidad|El número va siempre con su <b>unidad</b>.}}",
-          "cierre": "Con esos cuatro datos, otra persona entiende la medición."
-         }
-        ]
-       }
-      },
-      "ejercicio": {
-       "motor": "completar_x",
-       "p": {
-        "consigna": "Completá cada registro con la unidad que corresponde.",
-        "items": [
-         {
-          "texto": "Altura del brote: 7 [[cm/°C/g]]. Agua del riego: 50 [[ml/min/cm]]."
-         },
-         {
-          "texto": "Temperatura del patio: 19 [[°C/ml/cm]]. Tiempo de secado: 35 [[min/g/°C]]."
-         },
-         {
-          "texto": "Masa de la piedra: 120 [[g/min/ml]]. Largo de la sombra: 85 [[cm/g/°C]]."
-         }
-        ]
-       }
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Registro",
-        "texto": "Registrar es anotar cada medición en el mismo momento en que se hace, junto con su unidad."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "Lo que no se anota enseguida se olvida o se recuerda mal. Un número solo tampoco sirve, porque doce puede significar centímetros, minutos o gramos. Conviene sumar la fecha, la hora y el montaje al que pertenece."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Anotar en el momento.",
-         "Poner siempre la unidad."
-        ]
-       }
-      ]
-     },
-     {
-      "titulo": "La tabla ordena los datos",
-      "ejemplo": {
-       "motor": "esquema",
-       "p": {
-        "items": [
-         {
-          "nombre": "Riego de un brote",
-          "cols": [
-           "Día",
-           "Agua (ml)",
-           "Altura (cm)"
-          ],
-          "filas": [
-           [
-            "1",
-            "30",
-            "2"
-           ],
-           [
-            "4",
-            "30",
-            "4"
-           ],
-           [
-            "7",
-            "30",
-            "7"
-           ]
-          ],
-          "inicio": "Cada columna lleva su <b>nombre y unidad</b> en el encabezado.",
-          "cierre": "La unidad se escribe una vez arriba y vale para toda la columna."
-         }
-        ]
-       }
-      },
-      "ejercicio": {
-       "motor": "unir_x",
-       "p": {
-        "consigna": "Uní cada dato con la columna donde va.",
-        "items": [
-         {
-          "pares": [
-           [
-            "Día de la medición",
-            "12"
-           ],
-           [
-            "Temperatura (°C)",
-            "24,5"
-           ],
-           [
-            "Agua (ml)",
-            "150 mililitros de riego"
-           ],
-           [
-            "Altura (cm)",
-            "el tallo llegó a 9 centímetros"
-           ]
+            "Queda igual"
           ]
-         }
-        ]
-       }
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Tabla de datos",
-        "texto": "Es un cuadro que ordena las mediciones en filas y columnas para leerlas y compararlas con facilidad."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "En el encabezado de cada columna se escribe qué se midió y en qué unidad. Así los casilleros quedan limpios, solo con números, y se puede recorrer una columna de arriba hacia abajo para ver cómo fue cambiando ese valor."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Encabezado: nombre y unidad.",
-         "Cada fila es una medición."
-        ]
-       }
-      ]
-     },
-     {
-      "titulo": "El gráfico muestra el cambio",
-      "ejemplo": {
-       "motor": "grafico",
-       "p": {
-        "items": [
-         {
-          "nombre": "Un chocolate caliente que se enfría",
-          "x": "tiempo (min)",
-          "y": "temperatura (°C)",
-          "series": [
-           {
-            "n": "chocolate",
-            "pts": [
-             [
-              0,
-              70
-             ],
-             [
-              5,
-              55
-             ],
-             [
-              10,
-              45
-             ],
-             [
-              15,
-              38
-             ],
-             [
-              20,
-              33
-             ]
-            ]
-           }
-          ],
-          "marcas": [
-           [
-            5,
-            55,
-            "baja rápido"
-           ],
-           [
-            20,
-            33,
-            "termina en 33 °C"
-           ]
-          ],
-          "cierre": "Al principio baja rápido y después cada vez más despacio."
-         },
-         {
-          "nombre": "Un brote de poroto",
-          "x": "días",
-          "y": "altura (cm)",
-          "series": [
-           {
-            "n": "brote",
-            "pts": [
-             [
-              0,
-              0
-             ],
-             [
-              3,
-              2
-             ],
-             [
-              6,
-              5
-             ],
-             [
-              9,
-              9
-             ],
-             [
-              12,
-              12
-             ]
-            ]
-           }
-          ],
-          "marcas": [
-           [
-            12,
-            12,
-            "llega a 12 cm"
-           ]
-          ],
-          "cierre": "La altura aumenta en cada medición, aunque no siempre lo mismo."
-         }
-        ]
-       }
-      },
-      "ejercicio": {
-       "motor": "grafico_x",
-       "p": {
-        "items": [
-         {
-          "nombre": "Un chocolate caliente que se enfría",
-          "x": "tiempo (min)",
-          "y": "temperatura (°C)",
-          "series": [
-           {
-            "n": "chocolate",
-            "pts": [
-             [
-              0,
-              70
-             ],
-             [
-              5,
-              55
-             ],
-             [
-              10,
-              45
-             ],
-             [
-              15,
-              38
-             ],
-             [
-              20,
-              33
-             ]
-            ]
-           }
-          ],
-          "marcas": [
-           [
-            5,
-            55,
-            "baja rápido"
-           ],
-           [
-            20,
-            33,
-            "termina en 33 °C"
-           ]
-          ],
-          "cierre": "Al principio baja rápido y después cada vez más despacio."
-         },
-         {
-          "nombre": "Un brote de poroto",
-          "x": "días",
-          "y": "altura (cm)",
-          "series": [
-           {
-            "n": "brote",
-            "pts": [
-             [
-              0,
-              0
-             ],
-             [
-              3,
-              2
-             ],
-             [
-              6,
-              5
-             ],
-             [
-              9,
-              9
-             ],
-             [
-              12,
-              12
-             ]
-            ]
-           }
-          ],
-          "marcas": [
-           [
-            12,
-            12,
-            "llega a 12 cm"
-           ]
-          ],
-          "cierre": "La altura aumenta en cada medición, aunque no siempre lo mismo."
-         }
-        ]
-       }
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Gráfico de líneas",
-        "texto": "Es un dibujo que une puntos de datos para mostrar cómo cambia una variable a lo largo del tiempo."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "Para que se entienda necesita un título, los dos ejes con nombre y unidad, y una escala pareja, es decir, saltos del mismo tamaño. Muestra de un vistazo cosas que en una tabla cuestan más: dónde sube, dónde baja y con qué rapidez."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Título y ejes con unidades.",
-         "Escala con saltos iguales."
-        ]
-       }
-      ]
-     }
-    ],
-    "recuerda": [
-     {
-      "concepto": "Registro",
-      "definicion": "Es la anotación de cada medición en el momento, con su unidad.",
-      "ejemplo": "11:20, agua a 23 °C"
-     },
-     {
-      "concepto": "Tabla",
-      "definicion": "Es un cuadro que ordena las mediciones en columnas con nombre y unidad.",
-      "ejemplo": "Día | Altura (cm)"
-     },
-     {
-      "concepto": "Gráfico de líneas",
-      "definicion": "Une puntos para mostrar cómo cambia algo con el tiempo.",
-      "ejemplo": "una bebida que se enfría"
-     },
-     {
-      "concepto": "Escala pareja",
-      "definicion": "Es la que usa saltos del mismo tamaño en cada eje.",
-      "ejemplo": "0, 5, 10, 15"
-     }
-    ]
-   },
-   "carpeta_nivel": [
-    "aplicar",
-    "aplicar",
-    "aplicar",
-    "error"
-   ]
-  },
-  "4": {
-   "objetivo": "Vas a poder escribir un informe de laboratorio completo, con una conclusión que use los datos.",
-   "vas_a_ver": [
-    "Para qué sirve un informe",
-    "Las partes del informe",
-    "El procedimiento como receta",
-    "Resultados y conclusión",
-    "Cuando la hipótesis no se confirma"
-   ],
-   "secciones": [
-    {
-     "etapa": 1,
-     "titulo": "Para qué sirve",
-     "bloques": [
-      {
-       "tipo": "definicion",
-       "titulo": "Informe de laboratorio",
-       "texto": "Es un texto que cuenta un experimento para que otra persona lo <b>entienda</b> y lo pueda <b>repetir</b> igual."
-      },
-      {
-       "tipo": "parrafo",
-       "texto": "Los científicos comparten sus informes para que otros revisen si llegaron al mismo resultado."
+        },
+        "r": {
+          "categorias": {
+            "La forma del recipiente": "Se cambia",
+            "Los días que tarda en evaporarse": "Se mide",
+            "La cantidad de agua inicial": "Queda igual",
+            "El lugar donde se dejan": "Queda igual"
+          }
+        },
+        "e": "Solo una cosa cambia a propósito.",
+        "n": "analizar"
       }
-     ]
-    },
-    {
-     "etapa": 1,
-     "titulo": "Las partes",
-     "bloques": [
-      {
-       "tipo": "tabla",
-       "titulo": "Partes del informe",
-       "columnas": [
-        "Parte",
-        "Qué tiene"
-       ],
-       "filas": [
-        [
-         "Título",
-         "De qué trata"
-        ],
-        [
-         "Pregunta",
-         "Lo que se quiere averiguar"
-        ],
-        [
-         "Hipótesis",
-         "La posible respuesta"
-        ],
-        [
-         "Materiales",
-         "Todo lo que se usó"
-        ],
-        [
-         "Procedimiento",
-         "Los pasos, numerados"
-        ],
-        [
-         "Resultados",
-         "Los datos: tabla y gráfico"
-        ],
-        [
-         "Conclusión",
-         "La respuesta a la pregunta"
-        ]
-       ],
-       "iguales": true,
-       "texto": "Las tres primeras se escriben antes de experimentar."
-      }
-     ]
-    },
-    {
-     "etapa": 2,
-     "titulo": "Procedimiento y resultados",
-     "bloques": [
-      {
-       "tipo": "parrafo",
-       "texto": "El <b>procedimiento</b> se escribe como una receta, con pasos numerados y medidas: \"1) Poner 200 ml de agua en cada vaso…\". En los <b>resultados</b> van solo los datos, sin opinar."
-      },
-      {
-       "tipo": "ejemplo",
-       "titulo": "El experimento del hielo",
-       "texto": "Así quedarían dos partes.",
-       "items": [
-        "Procedimiento: 1) Poner un cubito de 10 g bajo una lámpara. 2) Poner otro igual sin lámpara. 3) Medir el tiempo hasta que se derritan.",
-        "Resultados: con lámpara, 6 minutos; sin lámpara, 15 minutos."
-       ]
-      }
-     ]
-    },
-    {
-     "etapa": 2,
-     "titulo": "La conclusión",
-     "bloques": [
-      {
-       "tipo": "parrafo",
-       "texto": "La conclusión <b>responde la pregunta</b> y dice si la hipótesis <b>se confirmó o no</b>, usando los datos. Si no se confirmó, se dice igual: también es un resultado. Ejemplo: \"El calor acelera el derretimiento: con lámpara tardó 6 minutos y sin lámpara 15. La hipótesis se confirmó.\""
-      }
-     ]
-    }
-   ],
-   "ejemplo_completo": {
-    "titulo": "conclusión del pan",
-    "planteo": "Resultados: el pan en lugar húmedo tuvo hongos a los 3 días; el del lugar seco, a los 9. Hipótesis: si el pan está en un lugar más húmedo, le aparecen hongos más rápido. Escribí la conclusión.",
-    "pasos": [
-     "Comparar: 3 días contra 9 días.",
-     "Responder la pregunta: la humedad acelera la aparición de hongos.",
-     "Decir qué pasó con la hipótesis: se confirmó.",
-     "Conclusión: la humedad hace que los hongos aparezcan antes (3 días contra 9); la hipótesis se confirmó."
-    ]
-   },
-   "ejemplo_incompleto": {
-    "titulo": "ordenar",
-    "planteo": "Completá los espacios.",
-    "pasos": [
-     "La parte que dice todo lo que se usó se llama ___ .",
-     "La parte que responde la pregunta se llama ___ ."
-    ]
-   },
-   "ejemplo_solo": {
-    "titulo": "la hipótesis que falló",
-    "planteo": "Hipótesis: si una planta recibe música, crece más. Resultado: las dos plantas crecieron igual. ¿Qué dice la conclusión sobre la hipótesis?"
-   },
-   "tip": {
-    "titulo": "Como una receta",
-    "texto": "Leé tu procedimiento como si fueras otra persona: si no podés repetir el experimento solo con eso, falta algo."
-   },
-   "ojo": [
-    "Cambiar la hipótesis después de ver los resultados.",
-    "Escribir una conclusión que no usa los datos, como \"salió bien\"."
-   ],
-   "resumen": [
-    {
-     "titulo": "Antes",
-     "texto": "Título, pregunta e hipótesis."
-    },
-    {
-     "titulo": "Cómo",
-     "texto": "Materiales y procedimiento."
-    },
-    {
-     "titulo": "Después",
-     "texto": "Resultados y conclusión."
-    },
-    {
-     "titulo": "Conclusión",
-     "texto": "Responde con datos."
-    }
-   ],
-   "glosario": [
-    {
-     "palabra": "Informe",
-     "significado": "Texto que cuenta un experimento."
-    },
-    {
-     "palabra": "Procedimiento",
-     "significado": "Los pasos que se siguieron."
-    },
-    {
-     "palabra": "Resultados",
-     "significado": "Los datos que se obtuvieron."
-    },
-    {
-     "palabra": "Conclusión",
-     "significado": "La respuesta a la pregunta, con datos."
-    },
-    {
-     "palabra": "Confirmar",
-     "significado": "Comprobar que la hipótesis era correcta."
-    }
-   ],
-   "carpeta": [
-    "Sofi escribió «1) Llenar dos vasos. 2) Tapar uno. 3) Esperar tres días». ¿Qué parte del informe es?",
-    "Nahuel armó una tabla con los mililitros que quedaron en cada vaso. ¿En qué parte del informe la pone?",
-    "Antes de tapar los vasos, Ema anotó lo que creía que iba a pasar. ¿Qué parte del informe escribió?",
-    "Un compañero puso como conclusión «el experimento nos salió muy bien». ¿Qué tiene que usar para corregirla?"
-   ],
-   "respuestas_carpeta": [
-    [
-     "procedimiento",
-     "el procedimiento"
     ],
-    [
-     "resultados",
-     "los resultados",
-     "en resultados",
-     "en los resultados"
-    ],
-    [
-     "hipotesis",
-     "hipótesis",
-     "la hipótesis",
-     "la hipotesis"
-    ],
-    [
-     "datos",
-     "los datos"
-    ]
-   ],
-   "soluciones": {
-    "incompleto": "Materiales. Conclusión.",
-    "solo": "Que no se confirmó: la música no hizo que la planta creciera más.",
-    "carpeta": [
-     "El procedimiento.",
-     "En los resultados.",
-     "La hipótesis.",
-     "Los datos, para responder la pregunta."
-    ]
-   },
-   "leccion": {
-    "temas": [
-     {
-      "titulo": "Las partes del informe",
-      "ejemplo": {
-       "motor": "esquema",
-       "p": {
-        "items": [
-         {
-          "nombre": "Globos y levadura",
-          "raiz": "Informe: la levadura y el azúcar",
-          "ramas": [
-           [
-            "Antes de experimentar",
-            [
-             "título",
-             "pregunta",
-             "hipótesis"
-            ],
-            "Se escriben <b>antes</b> de hacer la prueba."
-           ],
-           [
-            "Cómo se hizo",
-            [
-             "materiales",
-             "procedimiento"
-            ],
-            "Permiten que <b>otra persona lo repita</b>."
-           ],
-           [
-            "Qué pasó",
-            [
-             "resultados",
-             "conclusión"
-            ],
-            "Primero los datos y después la <b>respuesta</b>."
-           ]
-          ],
-          "cierre": "El orden ayuda a que el lector siga el experimento."
-         }
-        ]
-       }
-      },
-      "ejercicio": {
-       "motor": "ordenar_x",
-       "p": {
-        "consigna": "Ordená las partes del informe de un experimento.",
-        "items": [
-         {
-          "lista": [
-           "Título",
-           "Pregunta",
-           "Hipótesis",
-           "Materiales",
-           "Procedimiento",
-           "Resultados",
-           "Conclusión"
+    "3": [
+      {
+        "t": "numeric",
+        "p": "En la tabla, el brote medía 4 cm el día 5 y 11 cm el día 12. ¿Cuántos centímetros creció?",
+        "o": {},
+        "r": {
+          "acepta": [
+            7
           ]
-         }
-        ]
-       }
+        },
+        "e": "Se resta 4 a 11.",
+        "n": "aplicar"
       },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Informe de laboratorio",
-        "texto": "Es un texto que cuenta un experimento para que otra persona pueda entenderlo y repetirlo de la misma manera."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "Cada parte responde algo distinto: qué se quería averiguar, qué se pensaba que iba a pasar, qué se usó, cómo se hizo, qué datos salieron y qué se concluye. Compartirlo permite que otros revisen si llegan al mismo resultado."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Pregunta e hipótesis van antes de la prueba.",
-         "Resultados y conclusión van después."
-        ]
-       }
-      ]
-     },
-     {
-      "titulo": "Procedimiento y resultados",
-      "ejemplo": {
-       "motor": "transformar",
-       "p": {
-        "rotulo": "Texto",
-        "items": [
-         {
-          "nombre": "De un relato a un procedimiento",
-          "antes": "Pusimos agua en unos vasos, echamos sal y miramos qué pasaba con los huevos.",
-          "pasos": [
-           {
-            "v": "1) {{Poner 250 ml de agua en dos vasos iguales.}}",
-            "txt": "Cada paso va numerado y con su <b>medida</b>."
-           },
-           {
-            "v": "1) Poner 250 ml de agua en dos vasos iguales. 2) {{Disolver 4 cucharadas de sal en uno.}}",
-            "txt": "Se dice exactamente qué se cambia."
-           },
-           {
-            "v": "1) Poner 250 ml de agua en dos vasos iguales. 2) Disolver 4 cucharadas de sal en uno. 3) {{Colocar un huevo en cada vaso y observar si flota.}}",
-            "txt": "El último paso dice qué mirar."
-           }
-          ],
-          "cierre": "Ahora cualquiera puede repetir la prueba igual."
-         }
-        ]
-       }
-      },
-      "ejercicio": {
-       "motor": "clasificar_x",
-       "p": {
-        "consigna": "¿En qué parte del informe va cada oración?",
-        "cajas": [
-         "Procedimiento",
-         "Resultados"
+      {
+        "t": "multi_select",
+        "p": "Un gráfico no tiene nombres en los ejes y su escala va 0, 5, 6, 20. Elegí las DOS correcciones.",
+        "o": [
+          "Escribir en cada eje qué se midió y su unidad",
+          "Borrar los puntos medidos",
+          "Cambiar los datos para que quede una recta",
+          "Usar saltos iguales en la escala"
         ],
-        "cuantos": 6,
-        "items": [
-         [
-          "1) Cortar dos tiras de papel de 10 cm.",
-          0
-         ],
-         [
-          "2) Sumergir la punta de cada tira durante un minuto.",
-          0
-         ],
-         [
-          "3) Marcar hasta dónde subió el agua.",
-          0
-         ],
-         [
-          "Tapar el frasco y poner en marcha el cronómetro.",
-          0
-         ],
-         [
-          "En la tira de cocina el agua subió 6 cm.",
-          1
-         ],
-         [
-          "En la tira de cuaderno el agua subió 1 cm.",
-          1
-         ],
-         [
-          "La vela del frasco chico duró 8 segundos.",
-          1
-         ],
-         [
-          "La vela del frasco grande duró 21 segundos.",
-          1
-         ]
-        ]
-       }
+        "r": {
+          "correctas": [
+            "Escribir en cada eje qué se midió y su unidad",
+            "Usar saltos iguales en la escala"
+          ]
+        },
+        "e": "Los datos no se tocan.",
+        "n": "error"
       },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Procedimiento y resultados",
-        "texto": "El procedimiento cuenta los pasos que se siguieron y los resultados muestran los datos que se obtuvieron."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "El procedimiento se escribe como una receta: pasos numerados, en orden y con las cantidades. En los resultados van solamente los datos, en texto, en una tabla o en un gráfico, sin opiniones ni explicaciones, que quedan para el final."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Procedimiento: pasos numerados y medidas.",
-         "Resultados: datos sin opinar."
-        ]
-       }
-      ]
-     },
-     {
-      "titulo": "La conclusión usa los datos",
-      "ejemplo": {
-       "motor": "oracion",
-       "p": {
-        "items": [
-         {
-          "nombre": "El huevo",
-          "partes": [
-           [
-            "El agua con sal hace que el huevo flote.",
-            "Respuesta",
-            "Primero se <b>responde la pregunta</b>."
-           ],
-           [
-            "En el vaso con 4 cucharadas flotó y en el de agua sola se hundió.",
-            "Datos",
-            "Los <b>datos</b> sostienen la respuesta."
-           ],
-           [
-            "La hipótesis se confirmó.",
+      {
+        "t": "matching",
+        "p": "Uní cada situación con lo que conviene hacer.",
+        "o": {
+          "izquierda": [
+            "Acabo de leer el termómetro",
+            "Tengo muchas mediciones sueltas",
+            "Quiero ver cómo cambió con las horas",
+            "Escribí «15» sin nada más"
+          ],
+          "derecha": [
+            "Agregar qué se midió y en qué unidad",
+            "Hacer un gráfico de líneas",
+            "Ordenarlas en una tabla",
+            "Anotar el valor y la unidad enseguida"
+          ]
+        },
+        "r": {
+          "pares": {
+            "Acabo de leer el termómetro": "Anotar el valor y la unidad enseguida",
+            "Tengo muchas mediciones sueltas": "Ordenarlas en una tabla",
+            "Quiero ver cómo cambió con las horas": "Hacer un gráfico de líneas",
+            "Escribí «15» sin nada más": "Agregar qué se midió y en qué unidad"
+          }
+        },
+        "e": "Primero registrar, después ordenar y representar.",
+        "n": "aplicar"
+      },
+      {
+        "t": "short_answer",
+        "p": "Una tabla registra la temperatura cada 3 minutos, empezando en el minuto 0. ¿En qué minuto se hace la quinta medición?",
+        "r": {
+          "acepta": [
+            "12",
+            "doce",
+            "minuto 12"
+          ]
+        },
+        "e": "0, 3, 6, 9 y 12.",
+        "n": "aplicar"
+      }
+    ],
+    "4": [
+      {
+        "t": "classify",
+        "p": "Ubicá cada fragmento en la parte del informe que corresponde.",
+        "o": {
+          "elementos": [
+            "Si el vaso está tapado, entonces el agua se evaporará menos",
+            "Dos vasos iguales, agua, una tapa y una regla",
+            "El vaso tapado perdió menos agua: la hipótesis se confirmó",
+            "Una regla y un marcador"
+          ],
+          "categorias": [
             "Hipótesis",
-            "Se dice si la <b>hipótesis</b> se confirmó o no."
-           ]
-          ],
-          "cierre": "Una conclusión sin datos es solo una afirmación."
-         }
-        ]
-       }
+            "Materiales",
+            "Conclusión"
+          ]
+        },
+        "r": {
+          "categorias": {
+            "Si el vaso está tapado, entonces el agua se evaporará menos": "Hipótesis",
+            "Dos vasos iguales, agua, una tapa y una regla": "Materiales",
+            "Una regla y un marcador": "Materiales",
+            "El vaso tapado perdió menos agua: la hipótesis se confirmó": "Conclusión"
+          }
+        },
+        "e": "La suposición, lo que se usó y la respuesta final.",
+        "n": "analizar"
       },
-      "ejercicio": {
-       "motor": "elegir_x",
-       "p": {
-        "consigna": "Elegí la mejor conclusión.",
-        "items": [
-         {
-          "cons": "La vela duró 8 s en el frasco chico y 21 s en el grande. Hipótesis: en el grande dura más.",
-          "ops": [
-           "En el frasco grande duró 21 s y en el chico 8 s: la hipótesis se confirmó",
-           "El experimento nos salió muy bien a todos",
-           "Las velas se apagan cuando uno las tapa"
-          ],
-          "ayuda": "Buscá respuesta, datos e hipótesis."
-         },
-         {
-          "cons": "Con música el brote midió 6 cm y sin música, 6 cm. Hipótesis: con música crece más.",
-          "ops": [
-           "Los dos midieron 6 cm: la hipótesis no se confirmó",
-           "La música ayuda, aunque los datos no lo muestren",
-           "Hay que cambiar los datos para que den bien"
-          ],
-          "ayuda": "Los datos mandan, aunque no den lo esperado."
-         }
-        ]
-       }
+      {
+        "t": "multiple_choice",
+        "p": "En «Resultados», Nico escribió: «Fue re divertido y creo que ganó el vaso tapado». ¿Cómo lo mejorarías?",
+        "o": [
+          "Poniendo cuánta agua quedó en cada vaso, sin opinar",
+          "Agregando cuánto le gustó cada parte",
+          "Pasando esa oración al título"
+        ],
+        "r": {
+          "correcta": "Poniendo cuánta agua quedó en cada vaso, sin opinar"
+        },
+        "e": "En resultados van los datos.",
+        "n": "error"
       },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Conclusión",
-        "texto": "Es la parte que responde la pregunta inicial apoyándose en los datos que se obtuvieron en el experimento."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "También tiene que decir si la hipótesis se confirmó o no. Cuando no se confirma, se escribe igual y sin modificar los datos, porque ese resultado también enseña algo y puede dar origen a una pregunta nueva para investigar."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Responde la pregunta.",
-         "Usa datos y menciona la hipótesis."
-        ]
-       }
-      ]
-     }
+      {
+        "t": "true_false",
+        "p": "Si los datos no confirman la hipótesis, conviene cambiarlos antes de entregar el informe.",
+        "o": [
+          "Verdadero",
+          "Falso"
+        ],
+        "r": {
+          "correcta": "Falso"
+        },
+        "e": "Los datos no se cambian: se informa que no se confirmó.",
+        "n": "analizar"
+      },
+      {
+        "t": "keywords",
+        "p": "La planta regada tiene 10 cm y la que no se regó, 3 cm. Hipótesis: con riego crece más. Escribí la conclusión.",
+        "o": {
+          "ayuda": "Incluí los dos datos y decí si la hipótesis se confirmó."
+        },
+        "r": {
+          "grupos": [
+            [
+              "10"
+            ],
+            [
+              "3"
+            ],
+            [
+              "confirm"
+            ]
+          ],
+          "minimo": 3
+        },
+        "e": "Ejemplo: La planta regada llegó a 10 cm y la otra a 3 cm: la hipótesis se confirmó.",
+        "n": "aplicar"
+      }
     ],
-    "recuerda": [
-     {
-      "concepto": "Informe",
-      "definicion": "Es el texto que cuenta un experimento para que otra persona pueda repetirlo.",
-      "ejemplo": "título, pregunta, hipótesis…"
-     },
-     {
-      "concepto": "Procedimiento",
-      "definicion": "Son los pasos numerados y con medidas, como en una receta.",
-      "ejemplo": "1) Poner 250 ml de agua"
-     },
-     {
-      "concepto": "Resultados",
-      "definicion": "Son los datos que se obtuvieron en el experimento, escritos sin opiniones personales.",
-      "ejemplo": "flotó con sal, se hundió sin sal"
-     },
-     {
-      "concepto": "Conclusión",
-      "definicion": "Es la parte que responde la pregunta con los datos y menciona la hipótesis.",
-      "ejemplo": "la hipótesis se confirmó"
-     }
+    "5": [
+      {
+        "t": "odd_one_out",
+        "p": "Tres son preguntas investigables y una no. ¿Cuál es la intrusa?",
+        "o": [
+          "¿La miel fluye más lento que el agua?",
+          "¿Qué mascota es la más tierna?",
+          "¿El pan se pone duro antes al aire libre?",
+          "¿Un papel mojado pesa más que uno seco?"
+        ],
+        "r": {
+          "correcta": "¿Qué mascota es la más tierna?"
+        },
+        "e": "La ternura es una opinión.",
+        "n": "analizar"
+      },
+      {
+        "t": "matching",
+        "p": "Experimento de la vela y los frascos: uní cada frase con su nombre.",
+        "o": {
+          "izquierda": [
+            "¿El tamaño del frasco influye en lo que dura la llama?",
+            "Si el frasco es más grande, entonces la llama dura más",
+            "1) Encender la vela. 2) Taparla. 3) Contar los segundos",
+            "Chico: 7 s. Grande: 19 s"
+          ],
+          "derecha": [
+            "Resultados",
+            "Procedimiento",
+            "Hipótesis",
+            "Pregunta"
+          ]
+        },
+        "r": {
+          "pares": {
+            "¿El tamaño del frasco influye en lo que dura la llama?": "Pregunta",
+            "Si el frasco es más grande, entonces la llama dura más": "Hipótesis",
+            "1) Encender la vela. 2) Taparla. 3) Contar los segundos": "Procedimiento",
+            "Chico: 7 s. Grande: 19 s": "Resultados"
+          }
+        },
+        "e": "Cada frase cumple una función en el informe.",
+        "n": "aplicar"
+      },
+      {
+        "t": "classify",
+        "p": "¿La temperatura influye en cuánto tarda en inflarse una masa con levadura? Clasificá.",
+        "o": {
+          "elementos": [
+            "La cantidad de harina",
+            "Los minutos que tarda en duplicar su tamaño",
+            "La temperatura del lugar",
+            "La cantidad de levadura"
+          ],
+          "categorias": [
+            "Se cambia o se mide",
+            "Queda igual"
+          ]
+        },
+        "r": {
+          "categorias": {
+            "La temperatura del lugar": "Se cambia o se mide",
+            "La cantidad de harina": "Queda igual",
+            "Los minutos que tarda en duplicar su tamaño": "Se cambia o se mide",
+            "La cantidad de levadura": "Queda igual"
+          }
+        },
+        "e": "Las controladas no cambian.",
+        "n": "analizar"
+      },
+      {
+        "t": "numeric",
+        "p": "Un té estaba a 76 °C y quince minutos después, a 49 °C. ¿Cuántos grados bajó?",
+        "o": {},
+        "r": {
+          "acepta": [
+            27
+          ]
+        },
+        "e": "Se resta 49 a 76.",
+        "n": "aplicar"
+      }
     ]
-   },
-   "carpeta_nivel": [
-    "aplicar",
-    "aplicar",
-    "analizar",
-    "error"
-   ]
-  }
- },
- "act": {
-  "1": [
-   {
-    "t": "tap_text",
-    "p": "Tocá las palabras que NO sirven en una observación científica porque no dicen cuánto.",
-    "o": {
-     "segmentos": [
-      "La",
-      "espuma",
-      "subió",
-      "muchísimo",
-      "y",
-      "bajó",
-      "rapidito."
-     ],
-     "modo": "palabras"
-    },
-    "r": {
-     "tocar": [
+  },
+  "examen": [
+    [
+      1,
+      {
+        "t": "multiple_choice",
+        "p": "¿Cuál de estas anotaciones es una observación científica?",
+        "o": [
+          "El globo midió 12 cm de ancho a los 5 minutos",
+          "El globo se infló un montón",
+          "El globo quedó muy gracioso"
+        ],
+        "r": {
+          "correcta": "El globo midió 12 cm de ancho a los 5 minutos"
+        },
+        "e": "Tiene medida y tiempo.",
+        "n": "aplicar"
+      }
+    ],
+    [
+      1,
+      {
+        "t": "true_false",
+        "p": "«¿Qué deporte es el más entretenido?» es una pregunta investigable.",
+        "o": [
+          "Verdadero",
+          "Falso"
+        ],
+        "r": {
+          "correcta": "Falso"
+        },
+        "e": "Depende del gusto de cada persona.",
+        "n": "recordar"
+      }
+    ],
+    [
+      1,
+      {
+        "t": "keywords",
+        "p": "Pregunta: ¿el tamaño de las hojas de un barrilete influye en cuánto vuela? Escribí una hipótesis.",
+        "o": {
+          "ayuda": "Usá «si…, entonces…»."
+        },
+        "r": {
+          "grupos": [
+            [
+              "si "
+            ],
+            [
+              "entonces"
+            ]
+          ],
+          "minimo": 2
+        },
+        "e": "Ejemplo: Si el barrilete es más grande, entonces vuela más tiempo.",
+        "n": "aplicar"
+      }
+    ],
+    [
+      2,
+      {
+        "t": "matching",
+        "p": "¿El color de un envase influye en cuánto se calienta el agua al sol? Uní.",
+        "o": {
+          "izquierda": [
+            "Independiente",
+            "Dependiente",
+            "Controlada"
+          ],
+          "derecha": [
+            "la cantidad de agua",
+            "la temperatura del agua",
+            "el color del envase"
+          ]
+        },
+        "r": {
+          "pares": {
+            "Independiente": "el color del envase",
+            "Dependiente": "la temperatura del agua",
+            "Controlada": "la cantidad de agua"
+          }
+        },
+        "e": "Cambia, se mide y queda igual.",
+        "n": "aplicar"
+      }
+    ],
+    [
+      2,
+      {
+        "t": "multiple_choice",
+        "p": "¿Para qué sirve el grupo control?",
+        "o": [
+          "Para comparar con el montaje que recibe el cambio",
+          "Para cambiar más variables a la vez",
+          "Para repetir la hipótesis con otras palabras"
+        ],
+        "r": {
+          "correcta": "Para comparar con el montaje que recibe el cambio"
+        },
+        "e": "Es el punto de referencia.",
+        "n": "recordar"
+      }
+    ],
+    [
+      2,
+      {
+        "t": "true_false",
+        "p": "En un experimento controlado se cambia una sola variable por vez.",
+        "o": [
+          "Verdadero",
+          "Falso"
+        ],
+        "r": {
+          "correcta": "Verdadero"
+        },
+        "e": "Así se sabe qué produjo el efecto.",
+        "n": "recordar"
+      }
+    ],
+    [
       3,
-      6
-     ]
-    },
-    "e": "Hay que reemplazarlas por una medida y un tiempo.",
-    "n": "analizar"
-   },
-   {
-    "t": "multi_select",
-    "p": "Elegí las DOS preguntas que se pueden investigar con un experimento.",
-    "o": [
-     "¿Una cuchara de metal se calienta antes que una de madera?",
-     "¿Qué merienda es la más rica?",
-     "¿El invierno es más lindo que el verano?",
-     "¿El agua con sal tarda más en congelarse?"
+      {
+        "t": "numeric",
+        "p": "Una sombra medía 34 cm a las 10 y 19 cm a las 12. ¿Cuántos centímetros se acortó?",
+        "o": {},
+        "r": {
+          "acepta": [
+            15
+          ]
+        },
+        "e": "34 menos 19 son 15.",
+        "n": "aplicar"
+      }
     ],
-    "r": {
-     "correctas": [
-      "¿Una cuchara de metal se calienta antes que una de madera?",
-      "¿El agua con sal tarda más en congelarse?"
-     ]
-    },
-    "e": "Las otras dos dependen del gusto.",
-    "n": "analizar"
-   },
-   {
-    "t": "ordering",
-    "p": "Ordená lo que hizo Julia para investigar.",
-    "o": [
-     "Comparó cómo quedaron y sacó una conclusión",
-     "Dejó una en un lugar cálido y otra en uno fresco",
-     "Notó que una banana se puso negra antes que otra",
-     "Se preguntó si el calor influía",
-     "Supuso que con calor maduraría más rápido"
+    [
+      3,
+      {
+        "t": "fill_blank",
+        "p": "Completá: en el encabezado de cada columna de una tabla van el nombre y la ___.",
+        "r": {
+          "huecos": [
+            [
+              "unidad",
+              "unidad de medida"
+            ]
+          ]
+        },
+        "e": "Así los casilleros quedan solo con números.",
+        "n": "recordar"
+      }
     ],
-    "r": {
-     "orden": [
-      "Notó que una banana se puso negra antes que otra",
-      "Se preguntó si el calor influía",
-      "Supuso que con calor maduraría más rápido",
-      "Dejó una en un lugar cálido y otra en uno fresco",
-      "Comparó cómo quedaron y sacó una conclusión"
-     ]
-    },
-    "e": "Observación, pregunta, hipótesis, experimento y conclusión.",
-    "n": "aplicar"
-   },
-   {
-    "t": "keywords",
-    "p": "Pregunta: ¿el viento influye en cuánto tarda en secarse un trapo? Escribí una hipótesis.",
-    "o": {
-     "ayuda": "Usá la forma «si…, entonces…»."
-    },
-    "r": {
-     "grupos": [
-      [
-       "si "
-      ],
-      [
-       "entonces"
-      ],
-      [
-       "viento",
-       "ventilador",
-       "aire"
-      ],
-      [
-       "seca",
-       "secará",
-       "secar",
-       "seco"
-      ]
-     ],
-     "minimo": 4
-    },
-    "e": "Ejemplo: Si el trapo recibe viento, entonces se seca más rápido.",
-    "n": "aplicar"
-   }
-  ],
-  "2": [
-   {
-    "t": "matching",
-    "p": "¿La cantidad de pasajeros influye en cuánto frena un carrito de juguete? Uní.",
-    "o": {
-     "izquierda": [
-      "Variable independiente",
-      "Variable dependiente",
-      "Variable controlada",
-      "Grupo control"
-     ],
-     "derecha": [
-      "el carrito sin muñecos",
-      "el mismo piso en todas las pruebas",
-      "los centímetros que tarda en frenar",
-      "cuántos muñecos lleva el carrito"
-     ]
-    },
-    "r": {
-     "pares": {
-      "Variable independiente": "cuántos muñecos lleva el carrito",
-      "Variable dependiente": "los centímetros que tarda en frenar",
-      "Variable controlada": "el mismo piso en todas las pruebas",
-      "Grupo control": "el carrito sin muñecos"
-     }
-    },
-    "e": "Cambia, se mide, queda igual y sirve para comparar.",
-    "n": "aplicar"
-   },
-   {
-    "t": "fill_blank",
-    "p": "Completá: en un experimento, la variable que cambio a propósito es la ___ y la que mido es la ___.",
-    "r": {
-     "huecos": [
-      [
-       "independiente",
-       "variable independiente"
-      ],
-      [
-       "dependiente",
-       "variable dependiente"
-      ]
-     ]
-    },
-    "e": "La dependiente muestra el efecto.",
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "Iván quiere saber si el tipo de tierra influye en el crecimiento. Usa dos tierras, pero riega más una maceta. ¿Cuál es el error?",
-    "o": [
-     "Cambia dos variables a la vez: la tierra y el riego",
-     "Usa dos macetas en lugar de una sola",
-     "Mide el crecimiento de las dos plantas"
+    [
+      3,
+      {
+        "t": "multiple_choice",
+        "p": "Querés mostrar cómo cambió la temperatura del patio durante el día. ¿Qué conviene?",
+        "o": [
+          "Un gráfico de líneas con los ejes rotulados",
+          "Una lista de adjetivos sobre el clima",
+          "Un dibujo del patio sin ningún dato"
+        ],
+        "r": {
+          "correcta": "Un gráfico de líneas con los ejes rotulados"
+        },
+        "e": "Muestra la evolución.",
+        "n": "aplicar"
+      }
     ],
-    "r": {
-     "correcta": "Cambia dos variables a la vez: la tierra y el riego"
-    },
-    "e": "Así no se sabe qué causó la diferencia.",
-    "n": "error"
-   },
-   {
-    "t": "classify",
-    "p": "¿La forma del recipiente influye en cuánto tarda en evaporarse el agua? Clasificá.",
-    "o": {
-     "elementos": [
-      "El lugar donde se dejan",
-      "Los días que tarda en evaporarse",
-      "La forma del recipiente",
-      "La cantidad de agua inicial"
-     ],
-     "categorias": [
-      "Se cambia",
-      "Se mide",
-      "Queda igual"
-     ]
-    },
-    "r": {
-     "categorias": {
-      "La forma del recipiente": "Se cambia",
-      "Los días que tarda en evaporarse": "Se mide",
-      "La cantidad de agua inicial": "Queda igual",
-      "El lugar donde se dejan": "Queda igual"
-     }
-    },
-    "e": "Solo una cosa cambia a propósito.",
-    "n": "analizar"
-   }
-  ],
-  "3": [
-   {
-    "t": "numeric",
-    "p": "En la tabla, el brote medía 4 cm el día 5 y 11 cm el día 12. ¿Cuántos centímetros creció?",
-    "o": {},
-    "r": {
-     "acepta": [
-      7
-     ]
-    },
-    "e": "Se resta 4 a 11.",
-    "n": "aplicar"
-   },
-   {
-    "t": "multi_select",
-    "p": "Un gráfico no tiene nombres en los ejes y su escala va 0, 5, 6, 20. Elegí las DOS correcciones.",
-    "o": [
-     "Escribir en cada eje qué se midió y su unidad",
-     "Borrar los puntos medidos",
-     "Cambiar los datos para que quede una recta",
-     "Usar saltos iguales en la escala"
+    [
+      4,
+      {
+        "t": "ordering",
+        "p": "Ordená estas partes del informe.",
+        "o": [
+          "Pregunta",
+          "Conclusión",
+          "Hipótesis",
+          "Resultados",
+          "Procedimiento"
+        ],
+        "r": {
+          "orden": [
+            "Pregunta",
+            "Hipótesis",
+            "Procedimiento",
+            "Resultados",
+            "Conclusión"
+          ]
+        },
+        "e": "Primero lo que se quiere saber y al final la respuesta.",
+        "n": "aplicar"
+      }
     ],
-    "r": {
-     "correctas": [
-      "Escribir en cada eje qué se midió y su unidad",
-      "Usar saltos iguales en la escala"
-     ]
-    },
-    "e": "Los datos no se tocan.",
-    "n": "error"
-   },
-   {
-    "t": "matching",
-    "p": "Uní cada situación con lo que conviene hacer.",
-    "o": {
-     "izquierda": [
-      "Acabo de leer el termómetro",
-      "Tengo muchas mediciones sueltas",
-      "Quiero ver cómo cambió con las horas",
-      "Escribí «15» sin nada más"
-     ],
-     "derecha": [
-      "Agregar qué se midió y en qué unidad",
-      "Hacer un gráfico de líneas",
-      "Ordenarlas en una tabla",
-      "Anotar el valor y la unidad enseguida"
-     ]
-    },
-    "r": {
-     "pares": {
-      "Acabo de leer el termómetro": "Anotar el valor y la unidad enseguida",
-      "Tengo muchas mediciones sueltas": "Ordenarlas en una tabla",
-      "Quiero ver cómo cambió con las horas": "Hacer un gráfico de líneas",
-      "Escribí «15» sin nada más": "Agregar qué se midió y en qué unidad"
-     }
-    },
-    "e": "Primero registrar, después ordenar y representar.",
-    "n": "aplicar"
-   },
-   {
-    "t": "short_answer",
-    "p": "Una tabla registra la temperatura cada 3 minutos, empezando en el minuto 0. ¿En qué minuto se hace la quinta medición?",
-    "r": {
-     "acepta": [
-      "12",
-      "doce",
-      "minuto 12"
-     ]
-    },
-    "e": "0, 3, 6, 9 y 12.",
-    "n": "aplicar"
-   }
-  ],
-  "4": [
-   {
-    "t": "classify",
-    "p": "Ubicá cada fragmento en la parte del informe que corresponde.",
-    "o": {
-     "elementos": [
-      "Si el vaso está tapado, entonces el agua se evaporará menos",
-      "Dos vasos iguales, agua, una tapa y una regla",
-      "El vaso tapado perdió menos agua: la hipótesis se confirmó",
-      "Una regla y un marcador"
-     ],
-     "categorias": [
-      "Hipótesis",
-      "Materiales",
-      "Conclusión"
-     ]
-    },
-    "r": {
-     "categorias": {
-      "Si el vaso está tapado, entonces el agua se evaporará menos": "Hipótesis",
-      "Dos vasos iguales, agua, una tapa y una regla": "Materiales",
-      "Una regla y un marcador": "Materiales",
-      "El vaso tapado perdió menos agua: la hipótesis se confirmó": "Conclusión"
-     }
-    },
-    "e": "La suposición, lo que se usó y la respuesta final.",
-    "n": "analizar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "En «Resultados», Nico escribió: «Fue re divertido y creo que ganó el vaso tapado». ¿Cómo lo mejorarías?",
-    "o": [
-     "Poniendo cuánta agua quedó en cada vaso, sin opinar",
-     "Agregando cuánto le gustó cada parte",
-     "Pasando esa oración al título"
+    [
+      4,
+      {
+        "t": "multiple_choice",
+        "p": "¿Para qué se escribe el procedimiento con pasos numerados y medidas?",
+        "o": [
+          "Para que otra persona pueda repetir el experimento igual",
+          "Para que el informe parezca más largo",
+          "Para no tener que mostrar los resultados"
+        ],
+        "r": {
+          "correcta": "Para que otra persona pueda repetir el experimento igual"
+        },
+        "e": "Funciona como una receta.",
+        "n": "recordar"
+      }
     ],
-    "r": {
-     "correcta": "Poniendo cuánta agua quedó en cada vaso, sin opinar"
-    },
-    "e": "En resultados van los datos.",
-    "n": "error"
-   },
-   {
-    "t": "true_false",
-    "p": "Si los datos no confirman la hipótesis, conviene cambiarlos antes de entregar el informe.",
-    "o": [
-     "Verdadero",
-     "Falso"
+    [
+      4,
+      {
+        "t": "multi_select",
+        "p": "Un compañero escribió la conclusión «Salió todo bien». Elegí las DOS cosas que le faltan.",
+        "o": [
+          "Decir si la hipótesis se confirmó",
+          "Copiar la lista de materiales",
+          "Contar si se divirtió",
+          "Los datos que se obtuvieron"
+        ],
+        "r": {
+          "correctas": [
+            "Los datos que se obtuvieron",
+            "Decir si la hipótesis se confirmó"
+          ]
+        },
+        "e": "La conclusión responde con datos.",
+        "n": "error"
+      }
     ],
-    "r": {
-     "correcta": "Falso"
-    },
-    "e": "Los datos no se cambian: se informa que no se confirmó.",
-    "n": "analizar"
-   },
-   {
-    "t": "keywords",
-    "p": "La planta regada tiene 10 cm y la que no se regó, 3 cm. Hipótesis: con riego crece más. Escribí la conclusión.",
-    "o": {
-     "ayuda": "Incluí los dos datos y decí si la hipótesis se confirmó."
-    },
-    "r": {
-     "grupos": [
-      [
-       "10"
-      ],
-      [
-       "3"
-      ],
-      [
-       "confirm"
-      ]
-     ],
-     "minimo": 3
-    },
-    "e": "Ejemplo: La planta regada llegó a 10 cm y la otra a 3 cm: la hipótesis se confirmó.",
-    "n": "aplicar"
-   }
+    [
+      4,
+      {
+        "t": "classify",
+        "p": "Clasificá cada oración del informe.",
+        "o": {
+          "elementos": [
+            "El cubito al sol duró 7 minutos",
+            "El calor acelera el derretimiento y la hipótesis se confirmó",
+            "El cubito a la sombra duró 18 minutos"
+          ],
+          "categorias": [
+            "Resultados",
+            "Conclusión"
+          ]
+        },
+        "r": {
+          "categorias": {
+            "El cubito al sol duró 7 minutos": "Resultados",
+            "El cubito a la sombra duró 18 minutos": "Resultados",
+            "El calor acelera el derretimiento y la hipótesis se confirmó": "Conclusión"
+          }
+        },
+        "e": "Los datos van aparte de la respuesta.",
+        "n": "analizar"
+      }
+    ]
   ],
-  "5": [
-   {
-    "t": "odd_one_out",
-    "p": "Tres son preguntas investigables y una no. ¿Cuál es la intrusa?",
-    "o": [
-     "¿La miel fluye más lento que el agua?",
-     "¿Qué mascota es la más tierna?",
-     "¿El pan se pone duro antes al aire libre?",
-     "¿Un papel mojado pesa más que uno seco?"
-    ],
-    "r": {
-     "correcta": "¿Qué mascota es la más tierna?"
-    },
-    "e": "La ternura es una opinión.",
-    "n": "analizar"
-   },
-   {
-    "t": "matching",
-    "p": "Experimento de la vela y los frascos: uní cada frase con su nombre.",
-    "o": {
-     "izquierda": [
-      "¿El tamaño del frasco influye en lo que dura la llama?",
-      "Si el frasco es más grande, entonces la llama dura más",
-      "1) Encender la vela. 2) Taparla. 3) Contar los segundos",
-      "Chico: 7 s. Grande: 19 s"
-     ],
-     "derecha": [
-      "Resultados",
-      "Procedimiento",
-      "Hipótesis",
-      "Pregunta"
-     ]
-    },
-    "r": {
-     "pares": {
-      "¿El tamaño del frasco influye en lo que dura la llama?": "Pregunta",
-      "Si el frasco es más grande, entonces la llama dura más": "Hipótesis",
-      "1) Encender la vela. 2) Taparla. 3) Contar los segundos": "Procedimiento",
-      "Chico: 7 s. Grande: 19 s": "Resultados"
-     }
-    },
-    "e": "Cada frase cumple una función en el informe.",
-    "n": "aplicar"
-   },
-   {
-    "t": "classify",
-    "p": "¿La temperatura influye en cuánto tarda en inflarse una masa con levadura? Clasificá.",
-    "o": {
-     "elementos": [
-      "La cantidad de harina",
-      "Los minutos que tarda en duplicar su tamaño",
-      "La temperatura del lugar",
-      "La cantidad de levadura"
-     ],
-     "categorias": [
-      "Se cambia o se mide",
-      "Queda igual"
-     ]
-    },
-    "r": {
-     "categorias": {
-      "La temperatura del lugar": "Se cambia o se mide",
-      "La cantidad de harina": "Queda igual",
-      "Los minutos que tarda en duplicar su tamaño": "Se cambia o se mide",
-      "La cantidad de levadura": "Queda igual"
-     }
-    },
-    "e": "Las controladas no cambian.",
-    "n": "analizar"
-   },
-   {
-    "t": "numeric",
-    "p": "Un té estaba a 76 °C y quince minutos después, a 49 °C. ¿Cuántos grados bajó?",
-    "o": {},
-    "r": {
-     "acepta": [
-      27
-     ]
-    },
-    "e": "Se resta 49 a 76.",
-    "n": "aplicar"
-   }
-  ]
- },
- "examen": [
-  [
-   1,
-   {
-    "t": "multiple_choice",
-    "p": "¿Cuál de estas anotaciones es una observación científica?",
-    "o": [
-     "El globo midió 12 cm de ancho a los 5 minutos",
-     "El globo se infló un montón",
-     "El globo quedó muy gracioso"
-    ],
-    "r": {
-     "correcta": "El globo midió 12 cm de ancho a los 5 minutos"
-    },
-    "e": "Tiene medida y tiempo.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "true_false",
-    "p": "«¿Qué deporte es el más entretenido?» es una pregunta investigable.",
-    "o": [
-     "Verdadero",
-     "Falso"
-    ],
-    "r": {
-     "correcta": "Falso"
-    },
-    "e": "Depende del gusto de cada persona.",
-    "n": "recordar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "keywords",
-    "p": "Pregunta: ¿el tamaño de las hojas de un barrilete influye en cuánto vuela? Escribí una hipótesis.",
-    "o": {
-     "ayuda": "Usá «si…, entonces…»."
-    },
-    "r": {
-     "grupos": [
-      [
-       "si "
-      ],
-      [
-       "entonces"
-      ]
-     ],
-     "minimo": 2
-    },
-    "e": "Ejemplo: Si el barrilete es más grande, entonces vuela más tiempo.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "matching",
-    "p": "¿El color de un envase influye en cuánto se calienta el agua al sol? Uní.",
-    "o": {
-     "izquierda": [
-      "Independiente",
-      "Dependiente",
-      "Controlada"
-     ],
-     "derecha": [
-      "la cantidad de agua",
-      "la temperatura del agua",
-      "el color del envase"
-     ]
-    },
-    "r": {
-     "pares": {
-      "Independiente": "el color del envase",
-      "Dependiente": "la temperatura del agua",
-      "Controlada": "la cantidad de agua"
-     }
-    },
-    "e": "Cambia, se mide y queda igual.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "¿Para qué sirve el grupo control?",
-    "o": [
-     "Para comparar con el montaje que recibe el cambio",
-     "Para cambiar más variables a la vez",
-     "Para repetir la hipótesis con otras palabras"
-    ],
-    "r": {
-     "correcta": "Para comparar con el montaje que recibe el cambio"
-    },
-    "e": "Es el punto de referencia.",
-    "n": "recordar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "true_false",
-    "p": "En un experimento controlado se cambia una sola variable por vez.",
-    "o": [
-     "Verdadero",
-     "Falso"
-    ],
-    "r": {
-     "correcta": "Verdadero"
-    },
-    "e": "Así se sabe qué produjo el efecto.",
-    "n": "recordar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "numeric",
-    "p": "Una sombra medía 34 cm a las 10 y 19 cm a las 12. ¿Cuántos centímetros se acortó?",
-    "o": {},
-    "r": {
-     "acepta": [
-      15
-     ]
-    },
-    "e": "34 menos 19 son 15.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "fill_blank",
-    "p": "Completá: en el encabezado de cada columna de una tabla van el nombre y la ___.",
-    "r": {
-     "huecos": [
-      [
-       "unidad",
-       "unidad de medida"
-      ]
-     ]
-    },
-    "e": "Así los casilleros quedan solo con números.",
-    "n": "recordar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "Querés mostrar cómo cambió la temperatura del patio durante el día. ¿Qué conviene?",
-    "o": [
-     "Un gráfico de líneas con los ejes rotulados",
-     "Una lista de adjetivos sobre el clima",
-     "Un dibujo del patio sin ningún dato"
-    ],
-    "r": {
-     "correcta": "Un gráfico de líneas con los ejes rotulados"
-    },
-    "e": "Muestra la evolución.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "ordering",
-    "p": "Ordená estas partes del informe.",
-    "o": [
-     "Pregunta",
-     "Conclusión",
-     "Hipótesis",
-     "Resultados",
-     "Procedimiento"
-    ],
-    "r": {
-     "orden": [
-      "Pregunta",
-      "Hipótesis",
-      "Procedimiento",
-      "Resultados",
-      "Conclusión"
-     ]
-    },
-    "e": "Primero lo que se quiere saber y al final la respuesta.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "multiple_choice",
-    "p": "¿Para qué se escribe el procedimiento con pasos numerados y medidas?",
-    "o": [
-     "Para que otra persona pueda repetir el experimento igual",
-     "Para que el informe parezca más largo",
-     "Para no tener que mostrar los resultados"
-    ],
-    "r": {
-     "correcta": "Para que otra persona pueda repetir el experimento igual"
-    },
-    "e": "Funciona como una receta.",
-    "n": "recordar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "multi_select",
-    "p": "Un compañero escribió la conclusión «Salió todo bien». Elegí las DOS cosas que le faltan.",
-    "o": [
-     "Decir si la hipótesis se confirmó",
-     "Copiar la lista de materiales",
-     "Contar si se divirtió",
-     "Los datos que se obtuvieron"
-    ],
-    "r": {
-     "correctas": [
-      "Los datos que se obtuvieron",
-      "Decir si la hipótesis se confirmó"
-     ]
-    },
-    "e": "La conclusión responde con datos.",
-    "n": "error"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "classify",
-    "p": "Clasificá cada oración del informe.",
-    "o": {
-     "elementos": [
-      "El cubito al sol duró 7 minutos",
-      "El calor acelera el derretimiento y la hipótesis se confirmó",
-      "El cubito a la sombra duró 18 minutos"
-     ],
-     "categorias": [
-      "Resultados",
-      "Conclusión"
-     ]
-    },
-    "r": {
-     "categorias": {
-      "El cubito al sol duró 7 minutos": "Resultados",
-      "El cubito a la sombra duró 18 minutos": "Resultados",
-      "El calor acelera el derretimiento y la hipótesis se confirmó": "Conclusión"
-     }
-    },
-    "e": "Los datos van aparte de la respuesta.",
-    "n": "analizar"
-   }
-  ]
- ],
- "actualizar_preguntas": true
+  "actualizar_preguntas": true
 }
