@@ -2,6 +2,7 @@
  "subject_id": "eee219b3-9188-4e94-be06-223054ed5a57",
  "tema": 9,
  "estilo": "primeros",
+ "actualizar_preguntas": true,
  "practica": "Práctica general: letras R, G y J",
  "examen_titulo": "Nivel jefe: letras R, G y J",
  "niveles": {
@@ -154,6 +155,126 @@
      "RA.",
      "RO."
     ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LA R",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "AL PRINCIPIO DE LA PALABRA, LA R SUENA FUERTE, COMO UN MOTOR: RRR."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EN EL MEDIO, ENTRE DOS VOCALES, SUENA SUAVE: PE-RA, LO-RO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "letras",
+       "p": {
+        "letras": [
+         "R"
+        ],
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "letras_x",
+       "p": {
+        "letras": [
+         "R"
+        ],
+        "modo": "dibujo",
+        "may": true
+       }
+      }
+     },
+     {
+      "titulo": "RA, RE, RI, RO, RU",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA R SE JUNTA CON CADA VOCAL Y FORMA UNA SÍLABA: RA, RE, RI, RO, RU."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "RA DE RANA SUENA FUERTE; RA DE PERA SUENA SUAVE. SE ESCRIBEN IGUAL."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "SÍLABAS",
+        "items": [
+         {
+          "nombre": "RA, RE, RI, RO, RU",
+          "inicio": "JUNTAMOS LA R CON CADA VOCAL.",
+          "texto": "{{RA|R Y A: RA.}} · {{RE|R Y E: RE.}} · {{RI|R Y I: RI.}} · {{RO|R Y O: RO.}} · {{RU|R Y U: RU.}}",
+          "cierre": "RA, RE, RI, RO, RU.",
+          "cierre_txt": "CADA UNA SE LEE DE UN GOLPE."
+         },
+         {
+          "nombre": "FUERTE Y SUAVE",
+          "inicio": "LA MISMA SÍLABA PUEDE SONAR FUERTE O SUAVE.",
+          "texto": "{{RO|AL PRINCIPIO SUENA FUERTE: RRRO.}}SA · LO{{RO|EN EL MEDIO SUENA SUAVE: RO.}}",
+          "cierre": "ROSA SUENA FUERTE; LORO SUENA SUAVE.",
+          "cierre_txt": "DEPENDE DE DÓNDE ESTÉ LA R."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_x",
+       "p": {
+        "consigna": "MIRÁ EL DIBUJO Y ELEGÍ LA SÍLABA QUE FALTA.",
+        "items": [
+         {
+          "texto": "🐸 [[RA/RO/LA]]NA",
+          "bien": "¡SÍ! RA-NA.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO."
+         },
+         {
+          "texto": "🌹 [[RO/RA/LO]]SA",
+          "bien": "¡SÍ! RO-SA.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO."
+         },
+         {
+          "texto": "🍐 PE[[RA/RO/LA]]",
+          "bien": "¡SÍ! PE-RA.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO."
+         },
+         {
+          "texto": "🦜 LO[[RO/RA/LO]]",
+          "bien": "¡SÍ! LO-RO.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO."
+         },
+         {
+          "texto": "🐭 [[RA/RE/LA]]TÓN",
+          "bien": "¡SÍ! RA-TÓN.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO."
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LA R",
+      "definicion": "AL PRINCIPIO SUENA FUERTE COMO UN MOTOR, Y EN EL MEDIO SUENA SUAVE.",
+      "ejemplo": "ROSA FUERTE, PERA SUAVE"
+     },
+     {
+      "concepto": "SÍLABAS CON R",
+      "definicion": "LA R CON CADA VOCAL FORMA RA, RE, RI, RO, RU.",
+      "ejemplo": "RA DE RANA"
+     }
+    ]
    }
   },
   "2": {
@@ -304,6 +425,169 @@
      "GO.",
      "JO.",
      "LA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LA G Y LA J",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA G SUENA SUAVE CON A, O, U: GA, GO, GU. LA J SUENA FUERTE, CON LA GARGANTA: JJJ."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "GATO EMPIEZA CON GA; JIRAFA EMPIEZA CON JI."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "letras",
+       "p": {
+        "letras": [
+         "G",
+         "J"
+        ],
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "DECÍ CADA PALABRA. ¿EMPIEZA CON GA, GO, GU O CON JJJ?",
+        "cajas": [
+         "EMPIEZA CON G",
+         "EMPIEZA CON J"
+        ],
+        "cuantos": 6,
+        "items": [
+         [
+          "🐱 GATO",
+          0
+         ],
+         [
+          "🐔 GALLINA",
+          0
+         ],
+         [
+          "🎈 GLOBO",
+          0
+         ],
+         [
+          "🪱 GUSANO",
+          0
+         ],
+         [
+          "🦒 JIRAFA",
+          1
+         ],
+         [
+          "🧼 JABÓN",
+          1
+         ],
+         [
+          "🧸 JUGUETE",
+          1
+         ],
+         [
+          "🧃 JUGO",
+          1
+         ]
+        ]
+       }
+      }
+     },
+     {
+      "titulo": "GA, GO, GU Y JA, JE, JI, JO, JU",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA G SE JUNTA CON A, O, U; LA J SE JUNTA CON LAS CINCO VOCALES."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "JUGO TIENE LAS DOS: PRIMERO JU Y DESPUÉS GO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "SÍLABAS",
+        "items": [
+         {
+          "nombre": "GA, GO, GU",
+          "inicio": "JUNTAMOS LA G CON A, O Y U.",
+          "texto": "{{GA|G Y A: GA.}} · {{GO|G Y O: GO.}} · {{GU|G Y U: GU.}}",
+          "cierre": "GA, GO, GU: SUENAN SUAVE.",
+          "cierre_txt": "CON LA G LEEMOS GA, GO, GU."
+         },
+         {
+          "nombre": "JA, JE, JI, JO, JU",
+          "inicio": "JUNTAMOS LA J CON CADA VOCAL.",
+          "texto": "{{JA|J Y A: JA.}} · {{JE|J Y E: JE.}} · {{JI|J Y I: JI.}} · {{JO|J Y O: JO.}} · {{JU|J Y U: JU.}}",
+          "cierre": "JA, JE, JI, JO, JU.",
+          "cierre_txt": "LA J SUENA FUERTE, CON LA GARGANTA."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "UNÍ CADA SÍLABA CON EL DIBUJO QUE EMPIEZA ASÍ.",
+        "items": [
+         {
+          "pares": [
+           [
+            "GA",
+            "🐱 GATO"
+           ],
+           [
+            "JI",
+            "🦒 JIRAFA"
+           ],
+           [
+            "GU",
+            "🪱 GUSANO"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "JA",
+            "🧼 JABÓN"
+           ],
+           [
+            "GO",
+            "🧢 GORRO"
+           ],
+           [
+            "JU",
+            "🧃 JUGO"
+           ]
+          ]
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LA G",
+      "definicion": "CON A, O, U SUENA SUAVE: GA, GO, GU.",
+      "ejemplo": "GA DE GATO"
+     },
+     {
+      "concepto": "LA J",
+      "definicion": "SUENA FUERTE, CON LA GARGANTA, CON TODAS LAS VOCALES.",
+      "ejemplo": "JI DE JIRAFA"
+     }
     ]
    }
   },
@@ -464,6 +748,135 @@
      "UNA ROSA.",
      "5."
     ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "PALABRAS DEL CIRCO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CON R, G Y J LEEMOS MÁS PALABRAS, SÍLABA POR SÍLABA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "PRIMERO DE A PEDACITOS; DESPUÉS TODO JUNTO, MÁS RÁPIDO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "silabas",
+       "p": {
+        "palabras": [
+         "GATO",
+         "JIRAFA",
+         "RATÓN",
+         "PERRO",
+         "TORTUGA"
+        ],
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "JUNTÁ LAS SÍLABAS Y ELEGÍ LA PALABRA QUE SE FORMA.",
+        "items": [
+         {
+          "cons": "<b>MA + GO</b>",
+          "ops": [
+           "MAGO",
+           "GOMA",
+           "LAGO"
+          ],
+          "bien": "¡SÍ! MA-GO: MAGO 🎩.",
+          "ayuda": "LEÉ PRIMERO MA Y DESPUÉS GO."
+         },
+         {
+          "cons": "<b>JU + GO</b>",
+          "ops": [
+           "JUGO",
+           "GOJU",
+           "JUEGO"
+          ],
+          "bien": "¡SÍ! JU-GO: JUGO 🧃.",
+          "ayuda": "LEÉ PRIMERO JU Y DESPUÉS GO."
+         },
+         {
+          "cons": "<b>LA + GO</b>",
+          "ops": [
+           "LAGO",
+           "GOLA",
+           "MAGO"
+          ],
+          "bien": "¡SÍ! LA-GO: LAGO.",
+          "ayuda": "LEÉ PRIMERO LA Y DESPUÉS GO."
+         },
+         {
+          "cons": "<b>RO + JO</b>",
+          "ops": [
+           "ROJO",
+           "JORO",
+           "ROSA"
+          ],
+          "bien": "¡SÍ! RO-JO: ROJO.",
+          "ayuda": "LEÉ PRIMERO RO Y DESPUÉS JO."
+         },
+         {
+          "cons": "<b>O + JO</b>",
+          "ops": [
+           "OJO",
+           "JOO",
+           "OSO"
+          ],
+          "bien": "¡SÍ! O-JO: OJO 👁️.",
+          "ayuda": "LEÉ PRIMERO O Y DESPUÉS JO."
+         }
+        ]
+       }
+      }
+     },
+     {
+      "titulo": "UNA ORACIÓN DEL CIRCO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UNA ORACIÓN JUNTA PALABRAS QUE CUENTAN QUIÉN Y QUÉ HACE."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA LEEMOS DOS VECES: PRIMERO DESPACIO Y DESPUÉS DE CORRIDO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "oracion",
+       "p": {
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "oracion_x",
+       "p": {
+        "may": true
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LEER PALABRAS",
+      "definicion": "LEEMOS LAS SÍLABAS EN ORDEN Y DESPUÉS LA PALABRA ENTERA.",
+      "ejemplo": "MA… GO: MAGO"
+     },
+     {
+      "concepto": "LEER UNA ORACIÓN",
+      "definicion": "LEEMOS PALABRA POR PALABRA Y DESPUÉS TODO SEGUIDO.",
+      "ejemplo": "EL MAGO TOMA JUGO."
+     }
+    ]
    }
   },
   "4": {
@@ -619,6 +1032,109 @@
      "G.",
      "JUGO."
     ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "ESCRIBIR CON R, G Y J",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA ESCRIBIR, DECIMOS LA PALABRA DESPACIO Y PONEMOS UNA LETRA POR CADA SONIDO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "AL TERMINAR, LA LEEMOS Y REVISAMOS QUE ESTÉN TODAS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "armar_palabra",
+       "p": {
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "armar_palabra_x",
+       "p": {
+        "may": true
+       }
+      }
+     },
+     {
+      "titulo": "¿R O L?",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA R Y LA L SE CONFUNDEN: CON LA R, LA LENGUA TIEMBLA; CON LA L, QUEDA QUIETA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "DECÍ PERA Y PELA DESPACIO: ¿SENTÍS LA LENGUA?"
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "silabas",
+       "p": {
+        "palabras": [
+         "PERRO",
+         "PELOTA",
+         "LUNA",
+         "MARIPOSA"
+        ],
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_x",
+       "p": {
+        "consigna": "DECÍ LA PALABRA DESPACIO. ¿VA CON R O CON L?",
+        "items": [
+         {
+          "texto": "🦜 LO[[RO/LO]]",
+          "bien": "¡SÍ! LO-RO.",
+          "ayuda": "¿LA LENGUA TIEMBLA (R) O QUEDA QUIETA (L)?"
+         },
+         {
+          "texto": "🍐 PE[[RA/LA]]",
+          "bien": "¡SÍ! PE-RA.",
+          "ayuda": "¿LA LENGUA TIEMBLA (R) O QUEDA QUIETA (L)?"
+         },
+         {
+          "texto": "⚽ PE[[LO/RO]]TA",
+          "bien": "¡SÍ! PE-LO-TA.",
+          "ayuda": "¿LA LENGUA TIEMBLA (R) O QUEDA QUIETA (L)?"
+         },
+         {
+          "texto": "🦋 MA[[RI/LI]]POSA",
+          "bien": "¡SÍ! MA-RI-PO-SA.",
+          "ayuda": "¿LA LENGUA TIEMBLA (R) O QUEDA QUIETA (L)?"
+         },
+         {
+          "texto": "🕯️ VE[[LA/RA]]",
+          "bien": "¡SÍ! VE-LA.",
+          "ayuda": "¿LA LENGUA TIEMBLA (R) O QUEDA QUIETA (L)?"
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "ESCRIBIR",
+      "definicion": "ES PONER UNA LETRA POR CADA SONIDO, EN ORDEN, Y DESPUÉS LEER.",
+      "ejemplo": "RRR-O-J-O: ROJO"
+     },
+     {
+      "concepto": "R O L",
+      "definicion": "CON LA R LA LENGUA TIEMBLA; CON LA L QUEDA QUIETA.",
+      "ejemplo": "LORO CON R, VELA CON L"
+     }
+    ]
    }
   }
  },
@@ -626,294 +1142,192 @@
   "1": [
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA EMPIEZA CON R?",
+    "p": "[[escuchar:RATÓN]] ESCUCHÁ LA PALABRA Y TOCÁ EL DIBUJO QUE CORRESPONDE.",
     "o": [
-     "RANA",
-     "LANA",
-     "PALA"
+     "🐭 RATÓN",
+     "🦒 JIRAFA",
+     "🐱 GATO"
     ],
     "r": {
-     "correcta": "RANA"
+     "correcta": "🐭 RATÓN"
     },
-    "e": "RA-NA.",
+    "e": "RRRA-TÓN: EMPIEZA CON R.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] DECÍ CADA PALABRA: ¿LA R SUENA FUERTE O SUAVE?",
+    "o": {
+     "elementos": [
+      "RANA",
+      "PERA",
+      "ROSA",
+      "LORO"
+     ],
+     "categorias": [
+      "FUERTE",
+      "SUAVE"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "RANA": "FUERTE",
+      "PERA": "SUAVE",
+      "ROSA": "FUERTE",
+      "LORO": "SUAVE"
+     }
+    },
+    "e": "AL PRINCIPIO SUENA FUERTE (RANA, ROSA); EN EL MEDIO, SUAVE (PERA, LORO).",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ LA FILA DE SÍLABAS CON R: RA, ___, RI, RO, RU",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "RE",
+       "re"
+      ]
+     ]
+    },
+    "e": "RA, RE, RI, RO, RU.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "¿CÓMO SE LEE R CON O?",
+    "p": "TOMI DICE QUE EN LORO NO HAY NINGUNA R. ¿EN QUÉ SÍLABA ESTÁ?",
     "o": [
      "RO",
-     "OR",
-     "LO"
+     "LO",
+     "NO TIENE"
     ],
     "r": {
      "correcta": "RO"
     },
-    "e": "R Y O: RO.",
-    "n": "recordar"
+    "e": "LO-RO: LA R ESTÁ EN RO Y SUENA SUAVE.",
+    "n": "error"
    }
   ],
   "2": [
    {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA SÍLABA CON LA PALABRA QUE EMPIEZA ASÍ.",
+    "o": {
+     "izquierda": [
+      "GA",
+      "JI",
+      "GU"
+     ],
+     "derecha": [
+      "🐱 GATO",
+      "🦒 JIRAFA",
+      "🪱 GUSANO"
+     ]
+    },
+    "r": {
+     "pares": {
+      "GA": "🐱 GATO",
+      "JI": "🦒 JIRAFA",
+      "GU": "🪱 GUSANO"
+     }
+    },
+    "e": "GA DE GATO, JI DE JIRAFA, GU DE GUSANO.",
+    "n": "aplicar"
+   },
+   {
     "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA EMPIEZA CON J?",
+    "p": "[[comparar]] DOS CHICOS LEYERON LAS SÍLABAS JU Y GO, EN ESE ORDEN. ¿QUIÉN LEYÓ BIEN?",
     "o": [
      "JUGO",
-     "GATO",
-     "ROSA"
+     "GOJU"
     ],
     "r": {
      "correcta": "JUGO"
     },
-    "e": "JU-GO.",
+    "e": "PRIMERO JU Y DESPUÉS GO: JUGO.",
+    "n": "analizar"
+   },
+   {
+    "t": "classify",
+    "p": "DECÍ CADA PALABRA Y UBICALA SEGÚN SU PRIMER SONIDO.",
+    "o": {
+     "elementos": [
+      "GOMA",
+      "JABÓN",
+      "GATO",
+      "JUGO"
+     ],
+     "categorias": [
+      "CON G",
+      "CON J"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "GOMA": "CON G",
+      "JABÓN": "CON J",
+      "GATO": "CON G",
+      "JUGO": "CON J"
+     }
+    },
+    "e": "GOMA Y GATO CON G; JABÓN Y JUGO CON J.",
     "n": "aplicar"
    },
    {
-    "t": "short_answer",
-    "p": "ESCRIBÍ G CON A.",
-    "o": {},
+    "t": "multiple_choice",
+    "p": "LUCÍA DICE QUE GATO EMPIEZA CON JJJ. ¿CON QUÉ SÍLABA EMPIEZA?",
+    "o": [
+     "GA",
+     "JA",
+     "CA"
+    ],
     "r": {
-     "acepta": [
-      "GA",
-      "ga",
-      "Ga"
-     ]
+     "correcta": "GA"
     },
-    "e": "G Y A: GA.",
-    "n": "recordar"
+    "e": "GA-TO: LA G SUENA SUAVE.",
+    "n": "error"
    }
   ],
   "3": [
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA FORMAN MA Y GO?",
-    "o": [
-     "MAGO",
-     "GOMA",
-     "LAGO"
-    ],
-    "r": {
-     "correcta": "MAGO"
-    },
-    "e": "MA-GO.",
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "EN: EL MAGO TOMA JUGO, ¿QUÉ TOMA EL MAGO?",
-    "o": [
-     "JUGO",
-     "SOPA",
-     "TÉ"
-    ],
-    "r": {
-     "correcta": "JUGO"
-    },
-    "e": "LO DICE LA ORACIÓN.",
-    "n": "analizar"
-   }
-  ],
-  "4": [
-   {
-    "t": "short_answer",
-    "p": "¿QUÉ LETRA FALTA? PE_A",
+    "t": "numeric",
+    "p": "[[silabas:JIRAFA:🦒]] DECÍ JIRAFA DESPACIO Y APLAUDÍ UNA VEZ POR SÍLABA. ¿CUÁNTAS TIENE?",
     "o": {},
     "r": {
      "acepta": [
-      "R",
-      "r",
-      "R"
+      3
      ]
     },
-    "e": "PE-RA.",
+    "e": "JI-RA-FA: 3 SÍLABAS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tokens",
+    "p": "[[oracion:QUIÉN,QUÉ HACE,QUÉ]] ARMÁ UNA ORACIÓN CON LAS FICHAS: QUIÉN, QUÉ HACE Y QUÉ COSA.",
+    "o": {
+     "fichas": [
+      "JUGO",
+      "EL MAGO",
+      "TOMA"
+     ]
+    },
+    "r": {
+     "soluciones": [
+      [
+       "EL MAGO",
+       "TOMA",
+       "JUGO"
+      ]
+     ]
+    },
+    "e": "EL MAGO TOMA JUGO.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "TOMI ESCRIBIÓ PALO, PERO QUERÍA DECIR PARO. ¿QUÉ LETRA CAMBIA?",
-    "o": [
-     "LA L POR LA R",
-     "LA P POR LA B",
-     "LA O POR LA A"
-    ],
-    "r": {
-     "correcta": "LA L POR LA R"
-    },
-    "e": "PA-RO.",
-    "n": "error"
-   }
-  ],
-  "5": [
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CUÁL SUENA COMO UN MOTOR?",
-    "o": [
-     "R",
-     "J",
-     "G"
-    ],
-    "r": {
-     "correcta": "R"
-    },
-    "e": "RRR.",
-    "tiempo": 30,
-    "n": "recordar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿QUÉ PALABRA ES? GO-TA",
-    "o": [
-     "GOTA",
-     "TAGO",
-     "JOTA"
-    ],
-    "r": {
-     "correcta": "GOTA"
-    },
-    "e": "GO-TA.",
-    "tiempo": 30,
-    "n": "aplicar"
-   },
-   {
-    "t": "short_answer",
-    "p": "RELÁMPAGO. ¿QUÉ LETRA FALTA? O_O",
-    "o": {},
-    "r": {
-     "acepta": [
-      "J",
-      "j",
-      "J"
-     ]
-    },
-    "e": "OJO.",
-    "tiempo": 30,
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CUÁL ES UNA SÍLABA CON J?",
-    "o": [
-     "JU",
-     "GU",
-     "RU"
-    ],
-    "r": {
-     "correcta": "JU"
-    },
-    "e": "J Y U.",
-    "tiempo": 30,
-    "n": "recordar"
-   }
-  ]
- },
- "examen": [
-  [
-   1,
-   {
-    "t": "multiple_choice",
-    "p": "¿CON QUÉ LETRA EMPIEZA ROSA?",
-    "o": [
-     "R",
-     "L",
-     "J"
-    ],
-    "r": {
-     "correcta": "R"
-    },
-    "e": "RO-SA.",
-    "n": "recordar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA TIENE R EN EL MEDIO?",
-    "o": [
-     "PERA",
-     "RANA",
-     "ROSA"
-    ],
-    "r": {
-     "correcta": "PERA"
-    },
-    "e": "PE-RA.",
-    "n": "analizar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "short_answer",
-    "p": "ESCRIBÍ R CON A.",
-    "o": {},
-    "r": {
-     "acepta": [
-      "RA",
-      "ra",
-      "Ra"
-     ]
-    },
-    "e": "R Y A: RA.",
-    "n": "recordar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "¿CON QUÉ LETRA EMPIEZA GATO?",
-    "o": [
-     "G",
-     "J",
-     "R"
-    ],
-    "r": {
-     "correcta": "G"
-    },
-    "e": "GA-TO.",
-    "n": "recordar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "¿CON QUÉ LETRA EMPIEZA JIRAFA?",
-    "o": [
-     "J",
-     "G",
-     "R"
-    ],
-    "r": {
-     "correcta": "J"
-    },
-    "e": "JI-RA-FA.",
-    "n": "recordar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA TIENE J Y G?",
-    "o": [
-     "JUGO",
-     "GATO",
-     "OJO"
-    ],
-    "r": {
-     "correcta": "JUGO"
-    },
-    "e": "JU-GO.",
-    "n": "analizar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA DICE LA-GO?",
+    "p": "SI JUNTÁS LA Y GO, ¿QUÉ PALABRA SE FORMA?",
     "o": [
      "LAGO",
      "GOLA",
@@ -922,28 +1336,286 @@
     "r": {
      "correcta": "LAGO"
     },
-    "e": "LA-GO.",
+    "e": "LA-GO: LAGO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "LEÉ CADA PALABRA Y TOCÁ LAS QUE TIENEN J.",
+    "o": [
+     "OJO",
+     "JUGO",
+     "GATO",
+     "ROJO",
+     "MAGO"
+    ],
+    "r": {
+     "correctas": [
+      "OJO",
+      "JUGO",
+      "ROJO"
+     ]
+    },
+    "e": "OJO, JUGO Y ROJO TIENEN J.",
+    "n": "aplicar"
+   }
+  ],
+  "4": [
+   {
+    "t": "short_answer",
+    "p": "[[armar:MAGO:🎩]] ARMÁ LA PALABRA DEL DIBUJO CON LAS LETRAS MEZCLADAS.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "MAGO",
+      "mago",
+      "Mago"
+     ]
+    },
+    "e": "MA-GO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:3,1,h,4;0,2,v,4;0,0,h,4]] COMPLETÁ EL CRUCIGRAMA CON EL NOMBRE DE CADA DIBUJO. 1) 🌹 ___ 2) 🐱 ___ 3) 🧃 ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "ROSA",
+       "rosa"
+      ],
+      [
+       "GATO",
+       "gato"
+      ],
+      [
+       "JUGO",
+       "jugo"
+      ]
+     ]
+    },
+    "e": "ROSA, GATO Y JUGO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "¿QUÉ SÍLABA FALTA EN EL NOMBRE DEL DIBUJO 🦜? LO___",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "RO",
+       "ro"
+      ]
+     ]
+    },
+    "e": "LO-RO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "SOFI QUISO ESCRIBIR PERA Y ESCRIBIÓ PELA. ¿QUÉ SE CONFUNDIÓ?",
+    "o": [
+     "PUSO L EN VEZ DE R",
+     "PUSO E EN VEZ DE A",
+     "NO SE CONFUNDIÓ"
+    ],
+    "r": {
+     "correcta": "PUSO L EN VEZ DE R"
+    },
+    "e": "PE-RA: LA LENGUA TIEMBLA, VA CON R.",
+    "n": "error"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] ¿QUÉ PALABRA EMPIEZA CON EL MISMO SONIDO QUE RANA?",
+    "o": [
+     "ROSA",
+     "LUNA",
+     "GATO"
+    ],
+    "r": {
+     "correcta": "ROSA"
+    },
+    "e": "RANA Y ROSA EMPIEZAN CON RRR.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[escuchar:JIRAFA]] ESCUCHÁ LA PALABRA Y TOCÁ SU DIBUJO.",
+    "o": [
+     "🦒 JIRAFA",
+     "🐱 GATO",
+     "🐸 RANA"
+    ],
+    "r": {
+     "correcta": "🦒 JIRAFA"
+    },
+    "e": "JI-RA-FA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "short_answer",
+    "p": "[[armar:ROJO]] ARMÁ LA PALABRA ROJO CON LAS LETRAS MEZCLADAS.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "ROJO",
+      "rojo",
+      "Rojo"
+     ]
+    },
+    "e": "RO-JO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿LA SÍLABA TIENE R, G O J? UBICALA.",
+    "o": {
+     "elementos": [
+      "RO",
+      "GA",
+      "JI",
+      "RE",
+      "GU",
+      "JA"
+     ],
+     "categorias": [
+      "CON R",
+      "CON G",
+      "CON J"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "RO": "CON R",
+      "GA": "CON G",
+      "JI": "CON J",
+      "RE": "CON R",
+      "GU": "CON G",
+      "JA": "CON J"
+     }
+    },
+    "e": "RO Y RE CON R; GA Y GU CON G; JI Y JA CON J.",
+    "n": "aplicar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "¿CUÁL DE ESTAS PALABRAS EMPIEZA CON RRR?",
+    "o": [
+     "RELOJ",
+     "LUNA",
+     "GATO"
+    ],
+    "r": {
+     "correcta": "RELOJ"
+    },
+    "e": "RE-LOJ EMPIEZA CON R.",
     "n": "aplicar"
    }
   ],
   [
-   3,
+   1,
    {
-    "t": "ordering",
-    "p": "ORDENÁ LAS SÍLABAS DE JIRAFA.",
-    "o": [
-     "FA",
-     "JI",
-     "RA"
-    ],
+    "t": "fill_blank",
+    "p": "COMPLETÁ: RA, RE, RI, ___, RU",
+    "o": {},
     "r": {
-     "orden": [
-      "JI",
-      "RA",
-      "FA"
+     "huecos": [
+      [
+       "RO",
+       "ro"
+      ]
      ]
     },
-    "e": "JI-RA-FA.",
+    "e": "RA, RE, RI, RO, RU.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "ANA DICE QUE EN PERA LA R SUENA FUERTE COMO EN RANA. ¿CÓMO SUENA EN PERA?",
+    "o": [
+     "SUAVE",
+     "FUERTE",
+     "NO SUENA"
+    ],
+    "r": {
+     "correcta": "SUAVE"
+    },
+    "e": "EN EL MEDIO, ENTRE VOCALES, LA R SUENA SUAVE.",
+    "n": "error"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "classify",
+    "p": "UBICÁ CADA PALABRA SEGÚN SU PRIMER SONIDO.",
+    "o": {
+     "elementos": [
+      "GATO",
+      "JIRAFA",
+      "GOMA",
+      "JABÓN"
+     ],
+     "categorias": [
+      "CON G",
+      "CON J"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "GATO": "CON G",
+      "JIRAFA": "CON J",
+      "GOMA": "CON G",
+      "JABÓN": "CON J"
+     }
+    },
+    "e": "GATO Y GOMA CON G; JIRAFA Y JABÓN CON J.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "¿CÓMO SE LEEN JUNTAS LA J Y LA O?",
+    "o": [
+     "JO",
+     "OJ",
+     "GO"
+    ],
+    "r": {
+     "correcta": "JO"
+    },
+    "e": "J Y O: JO.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "short_answer",
+    "p": "ESCRIBÍ LA SÍLABA QUE SE FORMA CON LA G Y LA U.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "GU",
+      "gu"
+     ]
+    },
+    "e": "G Y U: GU.",
     "n": "aplicar"
    }
   ],
@@ -951,47 +1623,69 @@
    3,
    {
     "t": "multiple_choice",
-    "p": "EN: LA JIRAFA TIENE UNA ROSA, ¿QUÉ TIENE?",
+    "p": "SI JUNTÁS RO Y JO, ¿QUÉ PALABRA SE FORMA?",
     "o": [
-     "UNA ROSA",
-     "UN GORRO",
-     "UN JUGO"
+     "ROJO",
+     "JORO",
+     "ROSA"
     ],
     "r": {
-     "correcta": "UNA ROSA"
+     "correcta": "ROJO"
     },
-    "e": "LO DICE LA ORACIÓN.",
+    "e": "RO-JO: ROJO.",
     "n": "aplicar"
    }
   ],
   [
-   4,
+   3,
    {
-    "t": "short_answer",
-    "p": "¿QUÉ LETRA FALTA? MA_O",
-    "o": {},
+    "t": "ordering",
+    "p": "ORDENÁ LAS PALABRAS PARA ARMAR LA ORACIÓN.",
+    "o": [
+     "JUGO",
+     "MAGO",
+     "EL",
+     "TOMA"
+    ],
     "r": {
-     "acepta": [
-      "G",
-      "g",
-      "G"
+     "orden": [
+      "EL",
+      "MAGO",
+      "TOMA",
+      "JUGO"
      ]
     },
-    "e": "MAGO.",
+    "e": "EL MAGO TOMA JUGO.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "numeric",
+    "p": "¿CUÁNTAS SÍLABAS TIENE GUSANO? DECILA DESPACIO.",
+    "o": {},
+    "r": {
+     "acepta": [
+      3
+     ]
+    },
+    "e": "GU-SA-NO: 3.",
     "n": "aplicar"
    }
   ],
   [
    4,
    {
-    "t": "short_answer",
-    "p": "¿QUÉ LETRA FALTA? _ANA",
+    "t": "fill_blank",
+    "p": "COMPLETÁ LA LETRA QUE FALTA: ___ANA (EL ANIMAL VERDE QUE SALTA)",
     "o": {},
     "r": {
-     "acepta": [
-      "R",
-      "r",
-      "R"
+     "huecos": [
+      [
+       "R",
+       "r"
+      ]
      ]
     },
     "e": "RANA.",
@@ -1001,37 +1695,35 @@
   [
    4,
    {
-    "t": "ordering",
-    "p": "ORDENÁ LAS SÍLABAS DE ROJO.",
+    "t": "multiple_choice",
+    "p": "MATI ESCRIBIÓ LOLO PARA DECIR LORO. ¿QUÉ LETRA TENÍA QUE PONER EN LA SEGUNDA SÍLABA?",
     "o": [
-     "JO",
-     "RO"
+     "R",
+     "L",
+     "J"
     ],
     "r": {
-     "orden": [
-      "RO",
-      "JO"
-     ]
+     "correcta": "R"
     },
-    "e": "RO-JO.",
-    "n": "aplicar"
+    "e": "LO-RO: LA LENGUA TIEMBLA, VA CON R.",
+    "n": "error"
    }
   ],
   [
    4,
    {
-    "t": "multiple_choice",
-    "p": "SOFI ESCRIBIÓ LANA, PERO QUERÍA DECIR RANA. ¿QUÉ ESTÁ MAL?",
-    "o": [
-     "LA PRIMERA LETRA",
-     "LA ÚLTIMA LETRA",
-     "NADA"
-    ],
+    "t": "short_answer",
+    "p": "ESCRIBÍ LA PALABRA QUE SE FORMA CON JU Y GO.",
+    "o": {},
     "r": {
-     "correcta": "LA PRIMERA LETRA"
+     "acepta": [
+      "JUGO",
+      "jugo",
+      "Jugo"
+     ]
     },
-    "e": "RA-NA.",
-    "n": "error"
+    "e": "JU-GO: JUGO.",
+    "n": "aplicar"
    }
   ]
  ]

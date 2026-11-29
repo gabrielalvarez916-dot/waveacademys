@@ -2,6 +2,7 @@
  "subject_id": "eee219b3-9188-4e94-be06-223054ed5a57",
  "tema": 10,
  "estilo": "primeros",
+ "actualizar_preguntas": true,
  "practica": "Práctica general: rimas y poemas",
  "examen_titulo": "Nivel jefe: rimas y poemas",
  "niveles": {
@@ -155,6 +156,127 @@
      "PEPE.",
      "UN GORRO.",
      "FALTA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "UNA RIMA CONOCIDA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UNA RIMA ES UN JUEGO CON PALABRAS QUE TERMINAN CON EL MISMO SONIDO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "MUCHAS RIMAS LAS APRENDIMOS DE CHIQUITOS Y LAS DECIMOS CON PALMAS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "RIMA",
+        "items": [
+         {
+          "nombre": "ASERRÍN, ASERRÁN",
+          "inicio": "LEEMOS UNA RIMA DE SIEMPRE.",
+          "texto": "ASERRÍN, {{ASERRÁN|ESTA PALABRA TERMINA EN -ÁN.}}, LOS MADEROS DE SAN {{JUAN|JUAN TAMBIÉN TERMINA EN -AN: ¡RIMAN!}}.",
+          "cierre": "ASERRÁN Y JUAN TERMINAN IGUAL.",
+          "cierre_txt": "POR ESO SUENA LINDO: RIMA."
+         },
+         {
+          "nombre": "LUNA, LUNERA",
+          "inicio": "OTRA RIMA DE SIEMPRE.",
+          "texto": "LUNA, {{LUNERA|LUNERA TERMINA EN -ERA.}}, CASCABE{{LERA|CASCABELERA TAMBIÉN TERMINA EN -ERA: ¡RIMAN!}}.",
+          "cierre": "LUNERA Y CASCABELERA TERMINAN IGUAL.",
+          "cierre_txt": "POR ESO SUENA LINDO: RIMA."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "rimas_x",
+       "p": {
+        "may": true
+       }
+      }
+     },
+     {
+      "titulo": "¿QUÉ ES RIMAR?",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "DOS PALABRAS RIMAN CUANDO SUENAN IGUAL DESDE LA ÚLTIMA VOCAL FUERTE HASTA EL FINAL."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "GATO Y PATO RIMAN: LAS DOS TERMINAN EN -ATO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "rimas",
+       "p": {
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿RIMA CON GATO O NO? DECILA Y ESCUCHÁ EL FINAL.",
+        "cajas": [
+         "RIMA CON GATO",
+         "NO RIMA"
+        ],
+        "cuantos": 5,
+        "items": [
+         [
+          "🦆 PATO",
+          0
+         ],
+         [
+          "👞 ZAPATO",
+          0
+         ],
+         [
+          "🍽️ PLATO",
+          0
+         ],
+         [
+          "🐭 RATÓN",
+          1
+         ],
+         [
+          "🌙 LUNA",
+          1
+         ],
+         [
+          "🐸 RANA",
+          1
+         ],
+         [
+          "⭐ ESTRELLA",
+          1
+         ]
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "UNA RIMA",
+      "definicion": "ES UN JUEGO DE PALABRAS QUE TERMINAN CON EL MISMO SONIDO.",
+      "ejemplo": "ASERRÁN Y SAN JUAN"
+     },
+     {
+      "concepto": "RIMAR",
+      "definicion": "DOS PALABRAS RIMAN SI SUENAN IGUAL AL FINAL.",
+      "ejemplo": "GATO Y PATO"
+     }
     ]
    }
   },
@@ -311,6 +433,184 @@
      "PATO.",
      "MESA."
     ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "ESCUCHAR EL FINAL",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA SABER SI DOS PALABRAS RIMAN, ESCUCHAMOS CÓMO TERMINAN."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "DECILAS DESPACIO Y ALARGÁ EL FINAL: LU-NAAA, CU-NAAA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "rimas",
+       "p": {
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "UNÍ LAS PALABRAS QUE RIMAN.",
+        "items": [
+         {
+          "pares": [
+           [
+            "LUNA",
+            "CUNA"
+           ],
+           [
+            "FOCA",
+            "BOCA"
+           ],
+           [
+            "MESA",
+            "FRESA"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "RATÓN",
+            "CAMIÓN"
+           ],
+           [
+            "SILLA",
+            "ARDILLA"
+           ],
+           [
+            "SOL",
+            "CARACOL"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "VELA",
+            "ABUELA"
+           ],
+           [
+            "RANA",
+            "MANZANA"
+           ],
+           [
+            "PATO",
+            "PLATO"
+           ]
+          ]
+         }
+        ]
+       }
+      }
+     },
+     {
+      "titulo": "RIMA O EMPIEZA IGUAL",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "RIMAR NO ES LO MISMO QUE EMPEZAR IGUAL: PARA RIMAR, TIENE QUE SONAR IGUAL EL FINAL."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "GATO Y GOMA EMPIEZAN IGUAL, PERO NO RIMAN."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "PALABRAS",
+        "items": [
+         {
+          "nombre": "GATO, GOMA Y PATO",
+          "inicio": "COMPARAMOS TRES PALABRAS.",
+          "texto": "G{{ATO|GATO TERMINA EN -ATO.}} · {{GO|GOMA EMPIEZA COMO GATO, PERO TERMINA EN -OMA: NO RIMA.}}MA · P{{ATO|PATO TERMINA EN -ATO: ¡RIMA CON GATO!}}",
+          "cierre": "GATO RIMA CON PATO, NO CON GOMA.",
+          "cierre_txt": "PARA RIMAR, MIRAMOS EL FINAL."
+         },
+         {
+          "nombre": "SOL, SOPA Y CARACOL",
+          "inicio": "COMPARAMOS OTRAS TRES.",
+          "texto": "S{{OL|SOL TERMINA EN -OL.}} · {{SO|SOPA EMPIEZA IGUAL, PERO TERMINA EN -OPA: NO RIMA.}}PA · CARAC{{OL|CARACOL TERMINA EN -OL: ¡RIMA CON SOL!}}",
+          "cierre": "SOL RIMA CON CARACOL, NO CON SOPA.",
+          "cierre_txt": "PARA RIMAR, MIRAMOS EL FINAL."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "ESCUCHÁ EL FINAL Y ELEGÍ LA PALABRA QUE RIMA.",
+        "items": [
+         {
+          "cons": "¿CUÁL RIMA CON <b>FOCA</b>?",
+          "ops": [
+           "BOCA",
+           "FOTO",
+           "FOSO"
+          ],
+          "bien": "¡SÍ! FOCA Y BOCA TERMINAN EN -OCA.",
+          "ayuda": "NO MIRES EL PRINCIPIO: ESCUCHÁ EL FINAL."
+         },
+         {
+          "cons": "¿CUÁL RIMA CON <b>LUNA</b>?",
+          "ops": [
+           "CUNA",
+           "LUPA",
+           "LUZ"
+          ],
+          "bien": "¡SÍ! LUNA Y CUNA TERMINAN EN -UNA.",
+          "ayuda": "NO MIRES EL PRINCIPIO: ESCUCHÁ EL FINAL."
+         },
+         {
+          "cons": "¿CUÁL RIMA CON <b>MESA</b>?",
+          "ops": [
+           "FRESA",
+           "MENTA",
+           "MECHA"
+          ],
+          "bien": "¡SÍ! MESA Y FRESA TERMINAN EN -ESA.",
+          "ayuda": "NO MIRES EL PRINCIPIO: ESCUCHÁ EL FINAL."
+         },
+         {
+          "cons": "¿CUÁL RIMA CON <b>RATÓN</b>?",
+          "ops": [
+           "BOTÓN",
+           "RATO",
+           "RAMA"
+          ],
+          "bien": "¡SÍ! RATÓN Y BOTÓN TERMINAN EN -ÓN.",
+          "ayuda": "NO MIRES EL PRINCIPIO: ESCUCHÁ EL FINAL."
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "ESCUCHAR EL FINAL",
+      "definicion": "PARA RIMAR, LAS PALABRAS TIENEN QUE SONAR IGUAL AL TERMINAR.",
+      "ejemplo": "LUNA Y CUNA"
+     },
+     {
+      "concepto": "EMPEZAR IGUAL",
+      "definicion": "DOS PALABRAS QUE EMPIEZAN IGUAL NO SIEMPRE RIMAN.",
+      "ejemplo": "GATO Y GOMA NO RIMAN"
+     }
+    ]
    }
   },
   "3": {
@@ -465,6 +765,199 @@
      "4.",
      "SALTA.",
      "SE PONE UN GORRO."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "UN POEMA Y SUS VERSOS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UN POEMA SE ESCRIBE EN RENGLONES CORTOS: CADA RENGLÓN ES UN VERSO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "MUCHAS VECES, LOS VERSOS TERMINAN CON PALABRAS QUE RIMAN."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "verso",
+       "p": {
+        "items": [
+         {
+          "nombre": "EL SAPITO",
+          "versos": [
+           "EL SAPITO DEL ESTANQUE",
+           "SALTA, SALTA SIN PARAR,",
+           "SE MOJA TODA LA PANZA",
+           "Y SE PONE A CANTAR."
+          ],
+          "rima": [
+           "-",
+           "A",
+           "-",
+           "A"
+          ],
+          "estrofas": [
+           4
+          ],
+          "tipo": "PARAR Y CANTAR RIMAN",
+          "expl": "LOS VERSOS 2 Y 4 TERMINAN IGUAL: -AR. POR ESO RIMAN."
+         },
+         {
+          "nombre": "LA NUBE",
+          "versos": [
+           "UNA NUBE MUY BLANQUITA",
+           "SE ESCONDIÓ DETRÁS DEL SOL,",
+           "LLORA GOTAS DE LLUVIA",
+           "SOBRE EL PATIO Y EL FAROL."
+          ],
+          "rima": [
+           "-",
+           "A",
+           "-",
+           "A"
+          ],
+          "estrofas": [
+           4
+          ],
+          "tipo": "SOL Y FAROL RIMAN",
+          "expl": "LOS VERSOS 2 Y 4 TERMINAN IGUAL: -OL. POR ESO RIMAN."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "LEÉ EL POEMA Y RESPONDÉ.",
+        "items": [
+         {
+          "cons": "EL SAPITO DEL ESTANQUE<br>SALTA, SALTA SIN PARAR,<br>SE MOJA TODA LA PANZA<br>Y SE PONE A CANTAR.<br><br>¿CUÁNTOS VERSOS TIENE?",
+          "ops": [
+           "4",
+           "2",
+           "8"
+          ],
+          "bien": "¡SÍ! 4 RENGLONES: 4 VERSOS.",
+          "ayuda": "CONTÁ LOS RENGLONES."
+         },
+         {
+          "cons": "UNA NUBE MUY BLANQUITA<br>SE ESCONDIÓ DETRÁS DEL SOL,<br>LLORA GOTAS DE LLUVIA<br>SOBRE EL PATIO Y EL FAROL.<br><br>¿QUÉ PALABRA RIMA CON SOL?",
+          "ops": [
+           "FAROL",
+           "NUBE",
+           "PATIO"
+          ],
+          "bien": "¡SÍ! SOL Y FAROL TERMINAN EN -OL.",
+          "ayuda": "MIRÁ EL FINAL DE CADA VERSO."
+         },
+         {
+          "cons": "MI GATITO DORMILÓN<br>DUERME ARRIBA DEL SILLÓN.<br><br>¿CUÁNTOS VERSOS TIENE?",
+          "ops": [
+           "2",
+           "1",
+           "4"
+          ],
+          "bien": "¡SÍ! 2 RENGLONES: 2 VERSOS.",
+          "ayuda": "CONTÁ LOS RENGLONES."
+         }
+        ]
+       }
+      }
+     },
+     {
+      "titulo": "LEER CON PAUSAS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA LEER UN POEMA EN VOZ ALTA, HACEMOS UNA PAUSA CORTITA AL TERMINAR CADA VERSO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "ASÍ SE ESCUCHA LA RIMA Y EL POEMA SUENA COMO UNA CANCIÓN."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "formato",
+       "p": {
+        "items": [
+         {
+          "tipo": "EL SAPITO",
+          "partes": [
+           [
+            "VERSO 1",
+            "EL SAPITO DEL ESTANQUE",
+            "font-size:1.15em",
+            "LEEMOS EL PRIMER VERSO… Y PAUSA."
+           ],
+           [
+            "VERSO 2",
+            "SALTA, SALTA SIN PARAR,",
+            "font-size:1.15em",
+            "SEGUNDO VERSO… Y PAUSA. ESCUCHÁ: PARAR."
+           ],
+           [
+            "VERSO 3",
+            "SE MOJA TODA LA PANZA",
+            "font-size:1.15em",
+            "TERCER VERSO… Y PAUSA."
+           ],
+           [
+            "VERSO 4",
+            "Y SE PONE A CANTAR.",
+            "font-size:1.15em",
+            "ÚLTIMO VERSO: CANTAR RIMA CON PARAR. ¡FIN!"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "ORDENÁ LOS VERSOS DEL POEMA: TOCALOS EN ORDEN.",
+        "items": [
+         {
+          "lista": [
+           "EL SAPITO DEL ESTANQUE",
+           "SALTA, SALTA SIN PARAR,",
+           "SE MOJA TODA LA PANZA",
+           "Y SE PONE A CANTAR."
+          ],
+          "bien": "¡MUY BIEN! EL POEMA QUEDÓ EN ORDEN."
+         },
+         {
+          "lista": [
+           "UNA NUBE MUY BLANQUITA",
+           "SE ESCONDIÓ DETRÁS DEL SOL,",
+           "LLORA GOTAS DE LLUVIA",
+           "SOBRE EL PATIO Y EL FAROL."
+          ],
+          "bien": "¡MUY BIEN! EL POEMA QUEDÓ EN ORDEN."
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "EL VERSO",
+      "definicion": "CADA RENGLÓN CORTITO DE UN POEMA ES UN VERSO.",
+      "ejemplo": "EL SAPITO DEL ESTANQUE"
+     },
+     {
+      "concepto": "LEER CON PAUSAS",
+      "definicion": "AL TERMINAR CADA VERSO HACEMOS UNA PAUSA CORTITA.",
+      "ejemplo": "PARAR… CANTAR…"
+     }
     ]
    }
   },
@@ -621,6 +1114,128 @@
      "H.",
      "NOCHE."
     ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "ELEGIR MI VERSO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA COPIAR, PRIMERO ELEGIMOS EL VERSO QUE MÁS NOS GUSTA DEL POEMA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LO LEEMOS VARIAS VECES HASTA SABERLO BIEN."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "verso",
+       "p": {
+        "items": [
+         {
+          "nombre": "MI GATITO",
+          "versos": [
+           "MI GATITO DORMILÓN",
+           "DUERME ARRIBA DEL SILLÓN,",
+           "SUEÑA CON UN RATONCITO",
+           "QUE LE ROBA EL ALMOHADÓN."
+          ],
+          "rima": [
+           "A",
+           "A",
+           "-",
+           "A"
+          ],
+          "estrofas": [
+           4
+          ],
+          "tipo": "DORMILÓN, SILLÓN Y ALMOHADÓN RIMAN",
+          "expl": "TRES VERSOS TERMINAN EN -ÓN. ¿CUÁL TE GUSTA MÁS?"
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_x",
+       "p": {
+        "consigna": "COMPLETÁ EL FINAL DEL VERSO CON LA PALABRA QUE RIMA.",
+        "items": [
+         {
+          "texto": "MI GATITO DORMILÓN / DUERME ARRIBA DEL [[SILLÓN/SILLA/BANCO]]",
+          "bien": "¡SÍ! DORMILÓN Y SILLÓN RIMAN.",
+          "ayuda": "TIENE QUE TERMINAR EN -ÓN."
+         },
+         {
+          "texto": "EL SAPITO SIN PARAR / SE PONE A [[CANTAR/SALTAR MUCHO/DORMIR]]",
+          "bien": "¡SÍ! PARAR Y CANTAR RIMAN.",
+          "ayuda": "TIENE QUE TERMINAR EN -AR."
+         },
+         {
+          "texto": "LA NUBE TAPA EL SOL / Y TAMBIÉN EL [[FAROL/PATIO/ÁRBOL]]",
+          "bien": "¡SÍ! SOL Y FAROL RIMAN.",
+          "ayuda": "TIENE QUE TERMINAR EN -OL."
+         }
+        ]
+       }
+      }
+     },
+     {
+      "titulo": "COPIAR BIEN",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA COPIAR BIEN, MIRAMOS UNA PALABRA, LA ESCRIBIMOS Y SEGUIMOS CON LA OTRA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "AL TERMINAR, COMPARAMOS CON EL POEMA: MISMAS LETRAS Y ESPACIOS ENTRE PALABRAS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "armar_palabra",
+       "p": {
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "marcar_x",
+       "p": {
+        "consigna": "TOCÁ LA COPIA QUE QUEDÓ IGUAL AL VERSO DEL POEMA.",
+        "items": [
+         {
+          "cons": "EL VERSO ES: EL SAPITO DEL ESTANQUE",
+          "texto": "[[EL SAPITO DEL ESTANQUE|1]] [[EL SAPTO DEL ESTANQUE|0]] [[ELSAPITO DELESTANQUE|0]]"
+         },
+         {
+          "cons": "EL VERSO ES: DUERME ARRIBA DEL SILLÓN",
+          "texto": "[[DUERME ARIBA DEL SILLÓN|0]] [[DUERME ARRIBA DEL SILLÓN|1]] [[DUERME ARRIBA SILLÓN|0]]"
+         },
+         {
+          "cons": "EL VERSO ES: SALTA, SALTA SIN PARAR",
+          "texto": "[[SALTA SALTA SIM PARAR|0]] [[SALTA, SALTA SIN PARA|0]] [[SALTA, SALTA SIN PARAR|1]]"
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "ELEGIR",
+      "definicion": "PRIMERO ELEGIMOS EL VERSO QUE MÁS NOS GUSTA Y LO LEEMOS BIEN.",
+      "ejemplo": "MI GATITO DORMILÓN"
+     },
+     {
+      "concepto": "COPIAR BIEN",
+      "definicion": "COPIAMOS PALABRA POR PALABRA Y DESPUÉS COMPARAMOS CON EL POEMA.",
+      "ejemplo": "EL SAPITO DEL ESTANQUE"
+     }
+    ]
    }
   }
  },
@@ -628,197 +1243,364 @@
   "1": [
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA RIMA CON SANA?",
+    "p": "[[escuchar:CUNA]] ESCUCHÁ LA PALABRA Y TOCÁ LA QUE RIMA CON ELLA.",
     "o": [
-     "RANA",
-     "SOPA",
-     "SOL"
+     "🌙 LUNA",
+     "🐱 GATO",
+     "🌹 ROSA"
     ],
     "r": {
-     "correcta": "RANA"
+     "correcta": "🌙 LUNA"
     },
-    "e": "SANA · RANA.",
+    "e": "CUNA Y LUNA TERMINAN EN -UNA.",
     "n": "aplicar"
    },
    {
-    "t": "short_answer",
-    "p": "COMPLETÁ: SANA, SANA, COLITA DE ___",
-    "o": {},
+    "t": "multi_select",
+    "p": "[[sopa]] ENCONTRÁ EN LA SOPA TRES PALABRAS QUE RIMAN: GATO, PATO Y PLATO.",
+    "o": [
+     "GATO",
+     "PATO",
+     "PLATO"
+    ],
     "r": {
-     "acepta": [
-      "RANA",
-      "rana",
-      "Rana"
+     "correctas": [
+      "GATO",
+      "PATO",
+      "PLATO"
      ]
     },
-    "e": "SANA, SANA, COLITA DE RANA.",
+    "e": "LAS TRES TERMINAN EN -ATO.",
     "n": "recordar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "EN LA RIMA «ASERRÍN, ASERRÁN, LOS MADEROS DE SAN JUAN», ¿QUÉ PALABRA RIMA CON ASERRÁN?",
+    "o": [
+     "JUAN",
+     "MADEROS",
+     "ASERRÍN"
+    ],
+    "r": {
+     "correcta": "JUAN"
+    },
+    "e": "ASERRÁN Y JUAN TERMINAN EN -AN.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE GATO RIMA CON GOMA PORQUE EMPIEZAN IGUAL. ¿CUÁL RIMA DE VERDAD CON GATO?",
+    "o": [
+     "PATO",
+     "GOMA",
+     "GALLO"
+    ],
+    "r": {
+     "correcta": "PATO"
+    },
+    "e": "PARA RIMAR, TIENE QUE SONAR IGUAL EL FINAL: -ATO.",
+    "n": "error"
    }
   ],
   "2": [
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA RIMA CON FOCA?",
-    "o": [
-     "BOCA",
-     "FOTO",
-     "FIDEO"
-    ],
-    "r": {
-     "correcta": "BOCA"
+    "t": "matching",
+    "p": "[[memorama]] JUGÁ AL MEMORAMA: ENCONTRÁ LAS PAREJAS QUE RIMAN.",
+    "o": {
+     "izquierda": [
+      "FOCA",
+      "MESA",
+      "RATÓN"
+     ],
+     "derecha": [
+      "BOCA",
+      "FRESA",
+      "CAMIÓN"
+     ]
     },
-    "e": "FOCA · BOCA.",
+    "r": {
+     "pares": {
+      "FOCA": "BOCA",
+      "MESA": "FRESA",
+      "RATÓN": "CAMIÓN"
+     }
+    },
+    "e": "FOCA-BOCA, MESA-FRESA, RATÓN-CAMIÓN.",
     "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "TOMI DICE QUE GATO Y GOMA RIMAN. ¿TIENE RAZÓN?",
+    "t": "classify",
+    "p": "[[esquema]] ¿RIMA CON SOL O NO? UBICÁ CADA PALABRA.",
+    "o": {
+     "elementos": [
+      "CARACOL",
+      "GIRASOL",
+      "SOPA",
+      "SOFÁ"
+     ],
+     "categorias": [
+      "RIMA CON SOL",
+      "NO RIMA"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "CARACOL": "RIMA CON SOL",
+      "GIRASOL": "RIMA CON SOL",
+      "SOPA": "NO RIMA",
+      "SOFÁ": "NO RIMA"
+     }
+    },
+    "e": "CARACOL Y GIRASOL TERMINAN EN -OL; SOPA Y SOFÁ SOLO EMPIEZAN IGUAL.",
+    "n": "analizar"
+   },
+   {
+    "t": "multi_select",
+    "p": "DECÍ CADA PALABRA Y TOCÁ TODAS LAS QUE RIMAN CON RANA.",
     "o": [
-     "NO: EL FINAL ES DISTINTO",
-     "SÍ: EMPIEZAN IGUAL",
-     "SÍ: SON ANIMALES"
+     "MANZANA",
+     "BANANA",
+     "RAMA",
+     "VENTANA",
+     "RATA"
     ],
     "r": {
-     "correcta": "NO: EL FINAL ES DISTINTO"
+     "correctas": [
+      "MANZANA",
+      "BANANA",
+      "VENTANA"
+     ]
     },
-    "e": "RIMAN SI EL FINAL SUENA IGUAL.",
-    "n": "error"
+    "e": "MANZANA, BANANA Y VENTANA TERMINAN EN -ANA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "short_answer",
+    "p": "ESCRIBÍ UNA PALABRA QUE RIME CON PATO. PISTA: SE USA PARA COMER.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "PLATO",
+      "plato",
+      "Plato"
+     ]
+    },
+    "e": "PATO Y PLATO TERMINAN EN -ATO.",
+    "n": "aplicar"
    }
   ],
   "3": [
    {
-    "t": "short_answer",
-    "p": "¿CUÁNTOS VERSOS TIENE EL POEMA DE LA LUNA?",
-    "o": {},
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ LOS VERSOS DEL POEMA DEL GATITO.",
+    "o": [
+     "DUERME ARRIBA DEL SILLÓN,",
+     "MI GATITO DORMILÓN",
+     "QUE LE ROBA EL ALMOHADÓN.",
+     "SUEÑA CON UN RATONCITO"
+    ],
     "r": {
-     "acepta": [
-      "4",
-      "cuatro",
-      "CUATRO"
+     "orden": [
+      "MI GATITO DORMILÓN",
+      "DUERME ARRIBA DEL SILLÓN,",
+      "SUEÑA CON UN RATONCITO",
+      "QUE LE ROBA EL ALMOHADÓN."
      ]
     },
-    "e": "4 RENGLONES.",
+    "e": "ASÍ QUEDA EL POEMA EN ORDEN.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "EN EL POEMA, ¿QUIÉN MIRA A LA LUNA?",
+    "p": "[[comparar]] DOS CHICOS LEYERON EL POEMA EN VOZ ALTA. ¿QUIÉN LO LEYÓ MEJOR?",
     "o": [
-     "LA FOCA",
-     "EL SAPO",
-     "EL GATO"
+     "CON UNA PAUSA AL FINAL DE CADA VERSO",
+     "TODO DE CORRIDO, SIN PARAR"
     ],
     "r": {
-     "correcta": "LA FOCA"
+     "correcta": "CON UNA PAUSA AL FINAL DE CADA VERSO"
     },
-    "e": "LA MIRA LA FOCA.",
+    "e": "LA PAUSA HACE QUE SE ESCUCHE LA RIMA.",
     "n": "analizar"
+   },
+   {
+    "t": "numeric",
+    "p": "CONTÁ LOS RENGLONES: ¿CUÁNTOS VERSOS TIENE ESTE POEMA? «LA NUBE BLANQUITA / SE ESCONDE DEL SOL / Y LLORA GOTITAS / SOBRE EL FAROL»",
+    "o": {},
+    "r": {
+     "acepta": [
+      4
+     ]
+    },
+    "e": "CUATRO RENGLONES: 4 VERSOS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "EN EL POEMA DE LA NUBE, ¿QUÉ PALABRA RIMA CON SOL?",
+    "o": [
+     "FAROL",
+     "NUBE",
+     "LLUVIA"
+    ],
+    "r": {
+     "correcta": "FAROL"
+    },
+    "e": "SOL Y FAROL TERMINAN EN -OL.",
+    "n": "aplicar"
    }
   ],
   "4": [
    {
-    "t": "ordering",
-    "p": "ORDENÁ EL VERSO.",
-    "o": [
-     "GORRO",
-     "SE",
-     "UN",
-     "PONE"
-    ],
+    "t": "fill_blank",
+    "p": "[[secuencia]] COMPLETÁ LOS PASOS PARA COPIAR UN VERSO: ELIJO EL VERSO → MIRO UNA PALABRA → LA ___ → COMPARO CON EL POEMA",
+    "o": {},
     "r": {
-     "orden": [
-      "SE",
-      "PONE",
-      "UN",
-      "GORRO"
+     "huecos": [
+      [
+       "ESCRIBO",
+       "escribo"
+      ]
      ]
     },
-    "e": "SE PONE UN GORRO.",
+    "e": "ELIJO, MIRO, ESCRIBO Y COMPARO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] SOFI COPIÓ EL VERSO «EL SAPITO DEL ESTANQUE» TRES VECES. TOCÁ LA COPIA QUE TIENE UN ERROR.",
+    "o": {
+     "segmentos": [
+      "EL SAPITO DEL ESTANQUE",
+      "EL SAPITO DEL ESTANQE",
+      "EL SAPITO DEL ESTANQUE"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "EN LA SEGUNDA FALTA LA U DE ESTANQUE.",
+    "n": "error"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:5,0,h,3;2,0,h,4;0,0,v,4]] COMPLETÁ EL CRUCIGRAMA CON LAS PALABRAS QUE RIMAN. 1) RIMA CON CARACOL ___ 2) RIMA CON LUNA ___ 3) RIMA CON FOCA ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "SOL",
+       "sol"
+      ],
+      [
+       "CUNA",
+       "cuna"
+      ],
+      [
+       "BOCA",
+       "boca"
+      ]
+     ]
+    },
+    "e": "SOL, CUNA Y BOCA.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "¿CUÁL ESTÁ BIEN COPIADO? EL SAPO PEPE",
+    "p": "TOMI COPIÓ «ELSAPITO DELESTANQUE». ¿QUÉ SE OLVIDÓ?",
     "o": [
-     "EL SAPO PEPE",
-     "EL SAPOPEPE",
-     "EL SAPO PEPA"
+     "LOS ESPACIOS ENTRE PALABRAS",
+     "UNA LETRA DEL FINAL",
+     "EL TÍTULO DEL POEMA"
     ],
     "r": {
-     "correcta": "EL SAPO PEPE"
+     "correcta": "LOS ESPACIOS ENTRE PALABRAS"
     },
-    "e": "IGUAL AL POEMA.",
+    "e": "ENTRE PALABRA Y PALABRA VA UN ESPACIO.",
     "n": "error"
    }
   ],
   "5": [
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿QUÉ RIMA CON LUNA?",
-    "o": [
-     "CUNA",
-     "LANA",
-     "LUPA"
-    ],
-    "r": {
-     "correcta": "CUNA"
-    },
-    "e": "LUNA · CUNA.",
-    "tiempo": 30,
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. CADA RENGLÓN DEL POEMA ES UN…",
-    "o": [
-     "VERSO",
-     "PUNTO",
-     "CUENTO"
-    ],
-    "r": {
-     "correcta": "VERSO"
-    },
-    "e": "VERSO.",
-    "tiempo": 30,
-    "n": "recordar"
-   },
-   {
-    "t": "short_answer",
-    "p": "RELÁMPAGO. ¿QUÉ RIMA CON PATO?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "GATO",
-      "gato",
-      "Gato",
-      "RATO",
-      "rato",
-      "Rato",
-      "PLATO",
-      "plato",
-      "Plato",
-      "ZAPATO",
-      "zapato",
-      "Zapato"
-     ]
-    },
-    "e": "POR EJEMPLO: GATO.",
-    "tiempo": 30,
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿QUÉ RIMA CON MESA?",
+    "p": "[[escape]] ¿CUÁL DE ESTAS PALABRAS RIMA CON MESA?",
     "o": [
      "FRESA",
-     "MASA",
-     "MANO"
+     "MENTA",
+     "PERA"
     ],
     "r": {
      "correcta": "FRESA"
     },
-    "e": "MESA · FRESA.",
-    "tiempo": 30,
+    "e": "MESA Y FRESA TERMINAN EN -ESA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[escuchar:BOTÓN]] ESCUCHÁ LA PALABRA Y TOCÁ LA QUE RIMA CON ELLA.",
+    "o": [
+     "🐭 RATÓN",
+     "🐱 GATO",
+     "🌙 LUNA"
+    ],
+    "r": {
+     "correcta": "🐭 RATÓN"
+    },
+    "e": "BOTÓN Y RATÓN TERMINAN EN -ÓN.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] ENCONTRÁ LAS PAREJAS QUE RIMAN.",
+    "o": {
+     "izquierda": [
+      "VELA",
+      "SILLA",
+      "PATO"
+     ],
+     "derecha": [
+      "ABUELA",
+      "ARDILLA",
+      "ZAPATO"
+     ]
+    },
+    "r": {
+     "pares": {
+      "VELA": "ABUELA",
+      "SILLA": "ARDILLA",
+      "PATO": "ZAPATO"
+     }
+    },
+    "e": "VELA-ABUELA, SILLA-ARDILLA, PATO-ZAPATO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿RIMA CON LUNA O CON GATO? UBICÁ CADA PALABRA.",
+    "o": {
+     "elementos": [
+      "CUNA",
+      "PLATO",
+      "TUNA",
+      "RATO"
+     ],
+     "categorias": [
+      "RIMA CON LUNA",
+      "RIMA CON GATO"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "CUNA": "RIMA CON LUNA",
+      "PLATO": "RIMA CON GATO",
+      "TUNA": "RIMA CON LUNA",
+      "RATO": "RIMA CON GATO"
+     }
+    },
+    "e": "CUNA Y TUNA TERMINAN EN -UNA; PLATO Y RATO EN -ATO.",
     "n": "aplicar"
    }
   ]
@@ -830,31 +1612,14 @@
     "t": "multiple_choice",
     "p": "¿QUÉ ES UNA RIMA?",
     "o": [
-     "PALABRAS QUE TERMINAN IGUAL",
-     "PALABRAS LARGAS",
-     "PALABRAS CON PUNTO"
+     "PALABRAS QUE SUENAN IGUAL AL FINAL",
+     "PALABRAS QUE EMPIEZAN IGUAL",
+     "PALABRAS MUY LARGAS"
     ],
     "r": {
-     "correcta": "PALABRAS QUE TERMINAN IGUAL"
+     "correcta": "PALABRAS QUE SUENAN IGUAL AL FINAL"
     },
-    "e": "SANA · RANA.",
-    "n": "recordar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "short_answer",
-    "p": "COMPLETÁ LA RIMA: SANA, SANA, COLITA DE ___",
-    "o": {},
-    "r": {
-     "acepta": [
-      "RANA",
-      "rana",
-      "Rana"
-     ]
-    },
-    "e": "RANA.",
+    "e": "RIMAN SI EL FINAL SUENA IGUAL.",
     "n": "recordar"
    }
   ],
@@ -862,79 +1627,73 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "EN EL POEMA, ¿QUÉ SE PONE EL SAPO PEPE?",
+    "p": "¿CUÁL RIMA CON PATO?",
     "o": [
-     "UN GORRO",
-     "UNA BOTA",
-     "UN MOÑO"
+     "ZAPATO",
+     "PALO",
+     "PERRO"
     ],
     "r": {
-     "correcta": "UN GORRO"
+     "correcta": "ZAPATO"
     },
-    "e": "SE PONE UN GORRO.",
+    "e": "PATO Y ZAPATO TERMINAN EN -ATO.",
     "n": "aplicar"
    }
   ],
   [
-   2,
+   1,
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA RIMA CON LUNA?",
-    "o": [
-     "CUNA",
-     "LOMA",
-     "LUPA"
-    ],
-    "r": {
-     "correcta": "CUNA"
-    },
-    "e": "LUNA · CUNA.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "¿QUÉ PAREJA RIMA?",
-    "o": [
-     "MESA · FRESA",
-     "MESA · MANO",
-     "MESA · SOL"
-    ],
-    "r": {
-     "correcta": "MESA · FRESA"
-    },
-    "e": "TERMINAN EN -ESA.",
-    "n": "analizar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "short_answer",
-    "p": "ESCRIBÍ UNA PALABRA QUE RIME CON GATO.",
-    "o": {},
-    "r": {
-     "acepta": [
-      "PATO",
-      "pato",
-      "Pato",
-      "RATO",
-      "rato",
-      "Rato",
-      "PLATO",
-      "plato",
-      "Plato",
-      "ZAPATO",
-      "zapato",
-      "Zapato",
-      "DATO",
-      "dato",
-      "Dato"
+    "t": "classify",
+    "p": "¿RIMA CON LUNA O NO? UBICÁ CADA PALABRA.",
+    "o": {
+     "elementos": [
+      "CUNA",
+      "LUPA",
+      "TUNA",
+      "LUZ"
+     ],
+     "categorias": [
+      "RIMA",
+      "NO RIMA"
      ]
     },
-    "e": "POR EJEMPLO: PATO.",
+    "r": {
+     "categorias": {
+      "CUNA": "RIMA",
+      "LUPA": "NO RIMA",
+      "TUNA": "RIMA",
+      "LUZ": "NO RIMA"
+     }
+    },
+    "e": "CUNA Y TUNA TERMINAN EN -UNA.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "matching",
+    "p": "UNÍ LAS PALABRAS QUE RIMAN.",
+    "o": {
+     "izquierda": [
+      "FOCA",
+      "SOL",
+      "RANA"
+     ],
+     "derecha": [
+      "BOCA",
+      "CARACOL",
+      "MANZANA"
+     ]
+    },
+    "r": {
+     "pares": {
+      "FOCA": "BOCA",
+      "SOL": "CARACOL",
+      "RANA": "MANZANA"
+     }
+    },
+    "e": "FOCA-BOCA, SOL-CARACOL, RANA-MANZANA.",
     "n": "aplicar"
    }
   ],
@@ -942,67 +1701,82 @@
    2,
    {
     "t": "multiple_choice",
-    "p": "SOFI DICE QUE SOL Y SOPA RIMAN. ¿POR QUÉ NO?",
+    "p": "ANA DICE QUE MESA RIMA CON MENTA PORQUE EMPIEZAN IGUAL. ¿CON CUÁL RIMA MESA?",
     "o": [
-     "EL FINAL ES DISTINTO",
-     "SON CORTAS",
-     "EMPIEZAN IGUAL"
+     "FRESA",
+     "MENTA",
+     "MANO"
     ],
     "r": {
-     "correcta": "EL FINAL ES DISTINTO"
+     "correcta": "FRESA"
     },
-    "e": "RIMAN POR EL FINAL.",
+    "e": "MESA Y FRESA TERMINAN EN -ESA.",
     "n": "error"
    }
   ],
   [
+   2,
+   {
+    "t": "short_answer",
+    "p": "ESCRIBÍ UNA PALABRA QUE RIME CON CUNA. PISTA: SALE DE NOCHE EN EL CIELO.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "LUNA",
+      "luna",
+      "Luna"
+     ]
+    },
+    "e": "CUNA Y LUNA TERMINAN EN -UNA.",
+    "n": "aplicar"
+   }
+  ],
+  [
    3,
    {
     "t": "multiple_choice",
-    "p": "CADA RENGLÓN DE UN POEMA SE LLAMA…",
+    "p": "¿CÓMO SE LLAMA CADA RENGLÓN DE UN POEMA?",
     "o": [
      "VERSO",
-     "PUNTO",
-     "TÍTULO"
+     "TÍTULO",
+     "PUNTO"
     ],
     "r": {
      "correcta": "VERSO"
     },
-    "e": "VERSO.",
+    "e": "CADA RENGLÓN ES UN VERSO.",
     "n": "recordar"
    }
   ],
   [
    3,
    {
-    "t": "multiple_choice",
-    "p": "EN EL POEMA DE LA LUNA, ¿QUÉ RIMA CON PASEAR?",
-    "o": [
-     "MAR",
-     "NOCHE",
-     "FOCA"
-    ],
+    "t": "numeric",
+    "p": "¿CUÁNTOS VERSOS TIENE ESTE POEMA? «EL SAPO PEPE / SALTA EN EL LAGO / SE COME UNA MOSCA / Y SE VA NADANDO»",
+    "o": {},
     "r": {
-     "correcta": "MAR"
+     "acepta": [
+      4
+     ]
     },
-    "e": "PASEAR · MAR.",
-    "n": "analizar"
+    "e": "4 RENGLONES: 4 VERSOS.",
+    "n": "aplicar"
    }
   ],
   [
    3,
    {
-    "t": "short_answer",
-    "p": "¿CUÁNTOS VERSOS TIENE EL POEMA DEL SAPO?",
-    "o": {},
+    "t": "multiple_choice",
+    "p": "AL LEER UN POEMA EN VOZ ALTA, ¿QUÉ HACEMOS AL TERMINAR CADA VERSO?",
+    "o": [
+     "UNA PAUSA CORTITA",
+     "UN APLAUSO FUERTE",
+     "NADA, SEGUIMOS CORRIENDO"
+    ],
     "r": {
-     "acepta": [
-      "4",
-      "cuatro",
-      "CUATRO"
-     ]
+     "correcta": "UNA PAUSA CORTITA"
     },
-    "e": "4.",
+    "e": "LA PAUSA AYUDA A ESCUCHAR LA RIMA.",
     "n": "aplicar"
    }
   ],
@@ -1010,22 +1784,22 @@
    4,
    {
     "t": "ordering",
-    "p": "ORDENÁ EL VERSO.",
+    "p": "ORDENÁ LOS PASOS PARA COPIAR UN VERSO.",
     "o": [
-     "NOCHE",
-     "LA",
-     "DE",
-     "LUNA"
+     "COMPARO CON EL POEMA",
+     "ELIJO EL VERSO",
+     "ESCRIBO LA PALABRA",
+     "MIRO UNA PALABRA"
     ],
     "r": {
      "orden": [
-      "LA",
-      "LUNA",
-      "DE",
-      "NOCHE"
+      "ELIJO EL VERSO",
+      "MIRO UNA PALABRA",
+      "ESCRIBO LA PALABRA",
+      "COMPARO CON EL POEMA"
      ]
     },
-    "e": "LA LUNA DE NOCHE.",
+    "e": "ELIJO, MIRO, ESCRIBO Y COMPARO.",
     "n": "aplicar"
    }
   ],
@@ -1033,34 +1807,34 @@
    4,
    {
     "t": "multiple_choice",
-    "p": "TOMI COPIÓ: SALTA Y SALT. ¿QUÉ FALTA?",
+    "p": "EL VERSO ES «MI GATITO DORMILÓN». ¿QUÉ COPIA ESTÁ BIEN?",
     "o": [
-     "LA A AL FINAL",
-     "UN PUNTO",
-     "NADA"
+     "MI GATITO DORMILÓN",
+     "MI GATITO DORMILO",
+     "MI GATTO DORMILÓN"
     ],
     "r": {
-     "correcta": "LA A AL FINAL"
+     "correcta": "MI GATITO DORMILÓN"
     },
-    "e": "SALTA Y SALTA.",
+    "e": "LAS MISMAS LETRAS Y LOS ESPACIOS EN SU LUGAR.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "JUAN COPIÓ «SALTA SALTA SIM PARAR». ¿QUÉ SE EQUIVOCÓ?",
+    "o": [
+     "ESCRIBIÓ SIM EN VEZ DE SIN",
+     "SE OLVIDÓ UN VERSO ENTERO",
+     "NO SE EQUIVOCÓ EN NADA"
+    ],
+    "r": {
+     "correcta": "ESCRIBIÓ SIM EN VEZ DE SIN"
+    },
+    "e": "HAY QUE COMPARAR LETRA POR LETRA.",
     "n": "error"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "multiple_choice",
-    "p": "¿CUÁL ESTÁ BIEN COPIADO? DESDE EL MAR",
-    "o": [
-     "DESDE EL MAR",
-     "DESDEEL MAR",
-     "DESDE EL MAL"
-    ],
-    "r": {
-     "correcta": "DESDE EL MAR"
-    },
-    "e": "IGUAL AL POEMA.",
-    "n": "aplicar"
    }
   ]
  ]
