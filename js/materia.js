@@ -1629,10 +1629,6 @@
       if (!D || !vista.querySelector('.mt')) return;
       var av = ev.target.closest('[data-aviso]');
       if (av) return toast(av.getAttribute('data-aviso'), true);
-      var ct = ev.target.closest('[data-cp-tg]');
-      if (ct) { if (window.WaveApoyos) WaveApoyos.set('deAUna', !WaveApoyos.get('deAUna')); return carpetaVer(vista._cp || 0); }
-      var cn = ev.target.closest('[data-cp-n]');
-      if (cn) return carpetaVer((vista._cp || 0) + Number(cn.getAttribute('data-cp-n')));
       var mp = ev.target.closest('[data-mapa]');
       if (mp) return abrirMapa(mp.getAttribute('data-mapa'));
       var rc = ev.target.closest('[data-rc]');
