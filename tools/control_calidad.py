@@ -407,6 +407,32 @@ def produccion_carpeta(ruta, M, nivel):
         if falta: out.append(f'nivel {k} · carpeta: a la producción le falta: ' + ', '.join(falta))
     return out
 
+# 29/11/2026 (Gabriel): carpeta de Inglés (Avanzado): en cada nivel, leer para resolver + practicar la lengua (los tipos van rotando)
+# + escribir con modelo (1.º a 4.º año) o producción propia (5.º y 6.º).
+INGLES_PRACTICA = ('relacionar', 'armar', 'completar', 'corregir')
+
+def ingles_carpeta(ruta, M, nivel):
+    u = ubicar(ruta)
+    if nivel != 'avanzado' or not u or u['familia'] != 'ingles': return []
+    tercero = 'producir' if u['anio'] >= 5 else 'transformar'
+    out, usados = [], []
+    for k, N in sorted((M.get('niveles') or {}).items()):
+        cons = N.get('carpeta') or []
+        if not cons: continue
+        d = f'nivel {k} · carpeta'
+        tipos = [str(x).lower().strip() for x in (N.get('carpeta_tipo') or [])]
+        if len(cons) != 3 or len(tipos) != 3 or tipos[0] != 'leer' or tipos[1] not in INGLES_PRACTICA or tipos[2] != tercero:
+            out.append(f'{d}: en Inglés van tres actividades, con "carpeta_tipo": "leer", una práctica ({", ".join(INGLES_PRACTICA)}) y "{tercero}"'); continue
+        if usados and usados[-1] == tipos[1]: out.append(f'{d}: la práctica «{tipos[1]}» repite la del nivel anterior; hay que ir cambiando')
+        usados.append(tipos[1])
+        partes = [x for x in re.split(r'\n\s*\n', str(cons[0])) if x.strip()]
+        if len(partes) < 3 or not re.search(r'«[^»]{40,}»', str(cons[0]), re.S):
+            out.append(f'{d} 1: «leer» lleva, separados por una línea en blanco, para qué se lee, el texto en inglés entre « » y qué hay que resolver')
+        sol = (N.get('soluciones') or {}).get('carpeta') or []
+        if 'Revisá' not in str(sol[2] if len(sol) > 2 else ''): out.append(f'{d} 3: la solución lleva un ejemplo posible y la lista para revisarse («Revisá: …»)')
+    if len(usados) == 4 and len(set(usados)) < 3: out.append(f'carpeta: en la misión tiene que haber al menos 3 tipos de práctica distintos (hay: {", ".join(usados)})')
+    return out
+
 def _sin_pdf_nuevo(ruta, M):
     # 26/11/2026: lo que tiene PDF va tal cual a Recursos; lo que tiene lección y no PDF, no lleva PDF. Las reglas del PDF no aplican.
     if os.path.relpath(os.path.abspath(ruta), os.path.dirname(AQUI)).replace('\\', '/') in existentes(): return True
@@ -438,6 +464,7 @@ def revisar(ruta, forzar=False):
         if nivel != 'primeros' and 'error' not in tags: avi.append(f'{d}: ninguna consigna apunta a un error típico (regla del PDF)')
     for aviso in razonamiento_carpeta(ruta, M, nivel): err.append(aviso)
     for aviso in produccion_carpeta(ruta, M, nivel): err.append(aviso)
+    for aviso in ingles_carpeta(ruta, M, nivel): err.append(aviso)
     for k, N in sorted((M.get('niveles') or {}).items()):
         for i, c in enumerate(N.get('carpeta') or []):
             t = c if isinstance(c, str) else (c or {}).get('consigna', '')

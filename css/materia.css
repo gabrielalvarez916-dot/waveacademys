@@ -627,3 +627,5 @@ html.ap-sin-anim .dm-op.on, html.ap-sin-anim .dm-chip.on { animation: none; }
 .cp-produccion section ol li { padding:3px 0; margin:0; border:0; }
 .cp-produccion-consigna { padding:10px 12px; background:#f7f4fb; border-left:3px solid #8060a8; border-radius:3px; }
 .cp-produccion-detalle { padding-top:7px; border-top:1px dashed #d8d1e2; }
+/* consignas y soluciones de carpeta con texto en varias líneas */
+.cp-ejercicios li:not(.cp-produccion), .cp-soluciones li { white-space: pre-line; }

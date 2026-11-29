@@ -3,7 +3,7 @@
 (con su control, en cargar_carpeta.py): lo demás no se tocó, así que no se vuelve a revisar ni a cargar.
 Uso: python tools/solo_carpeta.py <commit_base> archivo [...]"""
 import json, subprocess, sys
-CLAVES = ('carpeta', 'respuestas_carpeta', 'carpeta_nivel', 'carpeta_neutro')
+CLAVES = ('carpeta', 'respuestas_carpeta', 'carpeta_nivel', 'carpeta_neutro', 'carpeta_tipo')
 def sin_carpeta(M):
     for N in (M.get('niveles') or {}).values():
         for k in CLAVES: N.pop(k, None)

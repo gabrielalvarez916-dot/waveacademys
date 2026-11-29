@@ -127,7 +127,7 @@ En el examen, para explicar se usa `keywords` (se corrige sin IA, buscando las i
 
 ### Carpeta de C. Naturales y C. Sociales (Avanzado, lecciones nuevas · 29/11/2026)
 
-Solo estas dos materias. Matemática queda como está. Arte tiene su propia regla (abajo). Lengua, Tecnología e Inglés van a tener reglas propias que todavía no están definidas: no aplicarles esta.
+Solo estas dos materias. Matemática queda como está. Arte tiene su propia regla (abajo). Inglés tiene su propia regla (abajo). Lengua y Tecnología van a tener reglas propias que todavía no están definidas: no aplicarles esta.
 
 En cada nivel, **al menos dos consignas de razonamiento, y una es la última**. Cada una:
 - plantea un caso con datos;
@@ -193,3 +193,13 @@ En cada nivel, tres consignas en este orden: **dos preguntas** y **una producci�
 La producción es un objeto con: `"tipo": "produccion"`, `titulo`, `que_vas_a_crear`, `consigna`, `ejemplo_data_uri` (imagen guía en SVG o PNG), `ejemplo_alt`, `ejemplo_pie` (aclara que es de referencia y no se copia), `pasos` (3 o más), `materiales` y `detalle` (una pregunta para que el alumno revise su trabajo). La producción tiene que salir del tema de ese nivel y la imagen guía tiene que mostrar esa técnica; mirarla en pantalla antes de subir. En `soluciones.carpeta` va con qué criterios se revisa (no hay una única solución). Modelo: `contenido/arte-1/mision-1` a `mision-6`.
 
 La carpeta no se corrige.
+
+### Carpeta de Inglés (Avanzado · 29/11/2026)
+
+El inglés no se aprende como el castellano: el nivel sale de **lo que ya se enseñó en las lecciones**, no de lo que se supone que el alumno sabe. En cada nivel, tres actividades de tipos distintos (`carpeta_tipo`, paralela a `carpeta`). Lo controla `tools/control_calidad.py` (`ingles_carpeta`).
+
+1. `leer` (leer para resolver): un texto muy corto y reconocible (perfil, horario, invitación, chat, menú) que sirve para **hacer algo** (elegir, invitar, ayudar). Formato, separado por líneas en blanco: para qué se lee · el texto en inglés entre « » · qué hay que resolver. Ayuda para las palabras nuevas. En 1.º y 2.º se responde en castellano.
+2. Practicar la lengua, rotando: `relacionar`, `armar`, `completar` (con sentido, según el contexto) o `corregir`. No se repite en dos niveles seguidos y en la misión hay al menos 3 distintos. Las opciones van mezcladas.
+3. 1.º a 4.º: `transformar` (escribir cambiando los datos de un modelo; en 3.º y 4.º, textos más largos y menos ayuda). 5.º y 6.º: `producir` (producción propia, con situación y propósito).
+
+La solución de la tercera lleva un ejemplo posible y una lista para revisarse («Revisá: …»). La carpeta no se corrige. Modelo: `contenido/ingles-1/mision-1` a `mision-8` (`tools/carpeta/ingles1.py`).
