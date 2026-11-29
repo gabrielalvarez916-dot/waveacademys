@@ -1,2413 +1,2411 @@
 {
- "subject_id": "a5f9b6fc-7f3b-4743-977d-da7f4f3a37bb",
- "tema": 6,
- "practica": "Práctica general: problemas ambientales",
- "examen_titulo": "Nivel jefe: problemas ambientales",
- "niveles": {
-  "1": {
-   "objetivo": "Vas a explicar cómo se degradan los suelos y qué prácticas los cuidan.",
-   "vas_a_ver": [
-    "Qué es el suelo",
-    "Erosión y deforestación",
-    "Expansión agrícola",
-    "Cómo cuidarlo"
-   ],
-   "secciones": [
-    {
-     "etapa": 1,
-     "titulo": "Qué es el suelo",
-     "bloques": [
-      {
-       "tipo": "parrafo",
-       "texto": "El suelo es la capa superior de la litósfera donde crecen las plantas. Tarda cientos o miles de años en formarse, y se puede perder en pocos años."
-      }
-     ]
-    },
-    {
-     "etapa": 1,
-     "titulo": "Erosión y deforestación",
-     "bloques": [
-      {
-       "tipo": "definicion",
-       "titulo": "Erosión",
-       "texto": "Desgaste y arrastre del suelo por el agua y el viento."
-      },
-      {
-       "tipo": "tabla",
-       "titulo": "Causas de la degradación",
-       "columnas": [
-        "Causa",
-        "Qué pasa"
-       ],
-       "filas": [
-        [
-         "Deforestación",
-         "Sin árboles, las raíces ya no sujetan el suelo"
-        ],
-        [
-         "Monocultivo",
-         "Repetir el mismo cultivo agota los nutrientes"
-        ],
-        [
-         "Sobrepastoreo",
-         "Demasiados animales dejan el suelo pelado"
-        ]
-       ],
-       "iguales": true
-      }
-     ]
-    },
-    {
-     "etapa": 2,
-     "titulo": "Expansión agrícola",
-     "bloques": [
-      {
-       "tipo": "parrafo",
-       "texto": "Al crecer la agricultura y la ganadería, se desmontan bosques para sembrar. Pasa en el Gran Chaco argentino y en la Amazonia. Cuando el suelo pierde su cubierta y su fertilidad, puede volverse un desierto: es la <b>desertificación</b>.",
-       "neutro": {
-        "texto": "Al crecer la agricultura y la ganadería, se desmontan bosques para sembrar. Pasa en el Gran Chaco sudamericano y en la Amazonia. Cuando el suelo pierde su cubierta y su fertilidad, puede volverse un desierto: es la <b>desertificación</b>."
-       }
-      }
-     ]
-    },
-    {
-     "etapa": 2,
-     "titulo": "Cómo cuidarlo",
-     "bloques": [
-      {
-       "tipo": "tabla",
-       "titulo": "Buenas prácticas",
-       "columnas": [
-        "Práctica",
-        "Cómo ayuda"
-       ],
-       "filas": [
-        [
-         "Rotación de cultivos",
-         "Alternar cultivos repone nutrientes"
-        ],
-        [
-         "Siembra directa",
-         "No arar: el suelo queda cubierto"
-        ],
-        [
-         "Cortinas de árboles",
-         "Frenan el viento"
-        ]
-       ],
-       "iguales": true
-      }
-     ]
-    }
-   ],
-   "ejemplo_completo": {
-    "titulo": "explicar",
-    "planteo": "¿Por qué un campo desmontado se erosiona más que un monte?",
-    "pasos": [
-     "Sin árboles, nada sujeta el suelo.",
-     "La lluvia y el viento arrastran la capa fértil.",
-     "Cada año hay menos suelo para cultivar."
-    ]
-   },
-   "ejemplo_incompleto": {
-    "titulo": "completar",
-    "planteo": "Completá.",
-    "pasos": [
-     "El desgaste del suelo por agua y viento es la ___ .",
-     "Alternar cultivos distintos se llama ___ de cultivos."
-    ]
-   },
-   "ejemplo_solo": {
-    "titulo": "tu turno",
-    "planteo": "Explicá con tus palabras por qué la deforestación daña al suelo."
-   },
-   "tip": {
-    "titulo": "Raíces que sujetan",
-    "texto": "Pensá en las raíces como una red que sostiene el suelo: sin plantas, se pierde."
-   },
-   "ojo": [
-    "Creer que el suelo se renueva rápido.",
-    "Pensar que sembrar siempre lo mismo no daña el suelo."
-   ],
-   "resumen": [
-    {
-     "titulo": "Suelo",
-     "texto": "Tarda siglos en formarse."
-    },
-    {
-     "titulo": "Erosión",
-     "texto": "Agua y viento lo arrastran."
-    },
-    {
-     "titulo": "Causas",
-     "texto": "Deforestación, monocultivo."
-    },
-    {
-     "titulo": "Cuidado",
-     "texto": "Rotación, siembra directa."
-    }
-   ],
-   "glosario": [
-    {
-     "palabra": "Erosión",
-     "significado": "Desgaste del suelo por agua o viento."
-    },
-    {
-     "palabra": "Desertificación",
-     "significado": "Conversión de un suelo fértil en desierto."
-    },
-    {
-     "palabra": "Monocultivo",
-     "significado": "Cultivo repetido del mismo producto."
-    },
-    {
-     "palabra": "Deforestación",
-     "significado": "Tala de los bosques."
-    }
-   ],
-   "carpeta": [
-    "Después de talar una loma, cada tormenta se lleva parte de la tierra fértil pendiente abajo. ¿Cómo se llama ese proceso?",
-    "Un productor siembra trigo una temporada y otra especie distinta en la siguiente, en el mismo campo. ¿Qué práctica usa?",
-    "En un campo hay tantas vacas que el pasto no llega a recuperarse y el suelo queda pelado. ¿Cómo se llama esa causa de degradación?",
-    "Lucas piensa que arar y dejar la tierra desnuda la protege del viento. ¿Qué necesita el suelo para protegerse? Respondé con una palabra."
-   ],
-   "respuestas_carpeta": [
-    [
-     "erosion",
-     "erosión",
-     "la erosión",
-     "la erosion"
-    ],
-    [
-     "rotacion de cultivos",
-     "rotación de cultivos",
-     "la rotación de cultivos",
-     "rotacion",
-     "rotación"
-    ],
-    [
-     "sobrepastoreo",
-     "el sobrepastoreo"
-    ],
-    [
-     "cobertura",
-     "vegetacion",
-     "vegetación",
-     "cubierta",
-     "plantas"
-    ]
-   ],
-   "soluciones": {
-    "incompleto": "Erosión. Rotación.",
-    "solo": "Sin árboles no hay raíces que sujeten el suelo y el agua y el viento lo arrastran.",
-    "carpeta": [
-     "Erosión.",
-     "Rotación de cultivos.",
-     "Sobrepastoreo.",
-     "Cobertura vegetal."
-    ]
-   },
-   "leccion": {
-    "temas": [
-     {
-      "titulo": "El suelo por dentro",
-      "ejemplo": {
-       "motor": "perfil_suelo",
-       "p": {}
-      },
-      "ejercicio": {
-       "motor": "perfil_suelo_x",
-       "p": {}
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Suelo",
-        "texto": "Es la capa superficial de la Tierra, con minerales, restos orgánicos, agua, aire y seres vivos."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "Parece algo quieto, pero está lleno de actividad: lombrices, hongos y bacterias descomponen restos y devuelven nutrientes que las plantas usan. Como su formación es lentísima, a escala de una vida humana conviene tratarlo como un bien que cuesta mucho recuperar."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Tiene vida.",
-         "Se forma muy lento."
-        ]
-       }
-      ]
-     },
-     {
-      "titulo": "Erosión y desmonte",
-      "ejemplo": {
-       "motor": "erosion",
-       "p": {}
-      },
-      "ejercicio": {
-       "motor": "erosion_x",
-       "p": {}
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Erosión",
-        "texto": "Es el desgaste y el arrastre del suelo provocados por agentes como el agua y el viento."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "La erosión existe en la naturaleza, pero se acelera cuando se quita la vegetación, se cría demasiado ganado en un mismo lugar o se trabaja mal la tierra. En el Gran Chaco argentino, el desmonte para sembrar dejó muchos suelos más expuestos.",
-        "neutro": {
-         "texto": "La erosión existe en la naturaleza, pero se acelera cuando se quita la vegetación, se cría demasiado ganado en un mismo lugar o se trabaja mal la tierra. En el Gran Chaco sudamericano, el desmonte para sembrar dejó muchos suelos más expuestos."
-        }
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Agua y viento arrastran.",
-         "La cobertura protege."
-        ]
-       }
-      ]
-     },
-     {
-      "titulo": "Cuidar el suelo",
-      "ejemplo": {
-       "motor": "ciclo",
-       "p": {
-        "items": [
-         {
-          "nombre": "Rotación",
-          "ficha": "🚜",
-          "centro": "rotación",
-          "et": [
-           [
-            "Trigo",
-            "🌾",
-            "se siembra un cereal y quedan rastrojos que cubren el suelo"
-           ],
-           [
-            "Soja",
-            "🌱",
-            "una legumbre que, con ciertas bacterias, aporta nitrógeno"
-           ],
-           [
-            "Maíz",
-            "🌽",
-            "otro cereal, con raíces y restos distintos"
-           ],
-           [
-            "Descanso con cobertura",
-            "🍀",
-            "plantas que protegen el suelo entre cosechas"
-           ]
-          ]
-         }
-        ]
-       }
-      },
-      "ejercicio": {
-       "motor": "unir_x",
-       "p": {
-        "consigna": "Uní cada práctica con la forma en que ayuda.",
-        "items": [
-         {
-          "pares": [
-           [
-            "Alternar cultivos",
-            "cambia la especie que se siembra"
-           ],
-           [
-            "Dejar restos de la cosecha",
-            "mantiene tapada la tierra"
-           ],
-           [
-            "Plantar barreras de árboles",
-            "ponen un freno al viento"
-           ],
-           [
-            "Sembrar siempre lo mismo",
-            "puede agotar algunos nutrientes"
-           ]
-          ]
-         }
-        ]
-       }
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Rotación de cultivos",
-        "texto": "Es la práctica de alternar distintas especies en un mismo campo a lo largo de las temporadas."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "Sembrar siempre lo mismo puede agotar ciertos nutrientes y favorecer plagas. Alternar cultivos, dejar restos de la cosecha sobre la tierra y plantar barreras de árboles son decisiones que ayudan a producir y, al mismo tiempo, a conservar la capacidad del suelo."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Alternar cultivos.",
-         "Mantener cubierta la tierra."
-        ]
-       }
-      ]
-     }
-    ],
-    "recuerda": [
-     {
-      "concepto": "Desertificación",
-      "definicion": "Es la degradación de tierras secas hasta que pierden gran parte de su capacidad productiva.",
-      "ejemplo": "campos secos sin cobertura"
-     },
-     {
-      "concepto": "Deforestación",
-      "definicion": "Es la eliminación de bosques, que deja el suelo sin la protección de árboles y raíces.",
-      "ejemplo": "desmonte para sembrar"
-     },
-     {
-      "concepto": "Sobrepastoreo",
-      "definicion": "Es tener más animales de los que un terreno soporta, hasta dejarlo casi sin pasto.",
-      "ejemplo": "suelo pisoteado y pelado"
-     },
-     {
-      "concepto": "Siembra directa",
-      "definicion": "Es sembrar sin arar, dejando sobre la tierra los restos del cultivo anterior.",
-      "ejemplo": "sembrar sobre rastrojo"
-     }
-    ]
-   },
-   "carpeta_nivel": [
-    "aplicar",
-    "aplicar",
-    "analizar",
-    "error"
-   ]
-  },
-  "2": {
-   "objetivo": "Vas a reconocer los tipos de contaminación, sus causas y su alcance local, regional o global.",
-   "vas_a_ver": [
-    "Contaminación del aire",
-    "Contaminación del agua",
-    "Contaminación de la tierra",
-    "Local, regional y global"
-   ],
-   "secciones": [
-    {
-     "etapa": 1,
-     "titulo": "Tres tipos",
-     "bloques": [
-      {
-       "tipo": "tabla",
-       "titulo": "Tipos de contaminación",
-       "columnas": [
-        "Tipo",
-        "Causas",
-        "Consecuencias"
-       ],
-       "filas": [
-        [
-         "Aire",
-         "Humo de autos, fábricas y quemas",
-         "Enfermedades respiratorias, lluvia ácida"
-        ],
-        [
-         "Agua",
-         "Residuos de industrias, cloacas, agroquímicos",
-         "Agua no apta, peces muertos"
-        ],
-        [
-         "Tierra",
-         "Basura, residuos, derrames",
-         "Suelos y napas dañados"
-        ]
-       ],
-       "iguales": true
-      }
-     ]
-    },
-    {
-     "etapa": 1,
-     "titulo": "Un caso conocido",
-     "bloques": [
-      {
-       "tipo": "parrafo",
-       "texto": "La cuenca Matanza-Riachuelo, en Buenos Aires, recibe residuos de industrias y cloacas de millones de personas y es una de las más contaminadas de la Argentina.",
-       "neutro": {
-        "texto": "Muchos ríos que cruzan grandes ciudades latinoamericanas reciben residuos de industrias y cloacas de millones de personas y están entre los más contaminados de cada país."
-       }
-      }
-     ]
-    },
-    {
-     "etapa": 2,
-     "titulo": "Escalas",
-     "bloques": [
-      {
-       "tipo": "tabla",
-       "titulo": "Alcance del problema",
-       "columnas": [
-        "Escala",
-        "Ejemplo"
-       ],
-       "filas": [
-        [
-         "Local",
-         "Un arroyo contaminado en un barrio"
-        ],
-        [
-         "Regional",
-         "Una cuenca que cruza varias provincias o países"
-        ],
-        [
-         "Global",
-         "Plásticos en los océanos; gases en la atmósfera"
-        ]
-       ],
-       "iguales": true
-      }
-     ]
-    }
-   ],
-   "ejemplo_completo": {
-    "titulo": "ubicar la escala",
-    "planteo": "El humo de una fábrica enferma a un barrio. ¿Qué escala es?",
-    "pasos": [
-     "Afecta a un lugar chico.",
-     "Es un problema local.",
-     "Si el gas sale a la atmósfera y se mezcla con el de todo el planeta, ya es global."
-    ]
-   },
-   "ejemplo_incompleto": {
-    "titulo": "completar",
-    "planteo": "Completá.",
-    "pasos": [
-     "Los plásticos en el océano son un problema de escala ___ .",
-     "Los residuos de las fábricas contaminan sobre todo el ___ ."
-    ]
-   },
-   "ejemplo_solo": {
-    "titulo": "tu turno",
-    "planteo": "Describí un problema de contaminación que conozcas y decí de qué escala es."
-   },
-   "tip": {
-    "titulo": "Preguntá hasta dónde llega",
-    "texto": "Para ubicar la escala, preguntate qué territorio abarca el daño: ¿un barrio, una región o el mundo?"
-   },
-   "ojo": [
-    "Pensar que la contaminación afecta solo a quien la produce.",
-    "Creer que el aire contaminado no cruza fronteras."
-   ],
-   "resumen": [
-    {
-     "titulo": "Aire",
-     "texto": "Humo y gases."
-    },
-    {
-     "titulo": "Agua",
-     "texto": "Residuos y cloacas."
-    },
-    {
-     "titulo": "Tierra",
-     "texto": "Basura y derrames."
-    },
-    {
-     "titulo": "Escalas",
-     "texto": "Local, regional, global."
-    }
-   ],
-   "glosario": [
-    {
-     "palabra": "Contaminación",
-     "significado": "Presencia de sustancias que dañan el ambiente."
-    },
-    {
-     "palabra": "Cuenca",
-     "significado": "Territorio que drena el agua hacia un mismo río."
-    },
-    {
-     "palabra": "Escala",
-     "significado": "Tamaño del territorio que abarca un problema."
-    }
-   ],
-   "carpeta": [
-    "Una fábrica descarga en un arroyo un líquido de desecho que sale de sus máquinas. ¿Cómo se llama ese líquido?",
-    "Un basural de una sola cuadra afecta a las familias que viven alrededor. ¿Es un problema local, regional o global?",
-    "La lluvia atraviesa un basural y lleva sustancias hasta el agua que está bajo la tierra. ¿Cómo se llama esa agua?",
-    "Sol afirma que el humo de las fábricas solo ensucia el aire que está justo encima. ¿Es verdadero o falso lo que afirma?"
-   ],
-   "respuestas_carpeta": [
-    [
-     "efluente",
-     "un efluente",
-     "el efluente"
-    ],
-    [
-     "local",
-     "es local"
-    ],
-    [
-     "napa",
-     "la napa",
-     "napas",
-     "agua subterránea",
-     "agua subterranea"
-    ],
-    [
-     "falso",
-     "es falso"
-    ]
-   ],
-   "soluciones": {
-    "incompleto": "Global. Agua.",
-    "solo": "Respuesta personal: el problema y su escala.",
-    "carpeta": [
-     "Efluente.",
-     "Local.",
-     "Napa.",
-     "Falso: puede viajar y depositarse lejos."
-    ]
-   },
-   "leccion": {
-    "temas": [
-     {
-      "titulo": "Aire, agua y tierra",
-      "ejemplo": {
-       "motor": "esquema",
-       "p": {
-        "items": [
-         {
-          "nombre": "Tres tipos de contaminación",
-          "cols": [
-           "Dónde",
-           "Una causa",
-           "Un efecto"
-          ],
-          "filas": [
-           [
-            "Aire",
-            "humo de autos y fábricas",
-            "problemas para respirar"
-           ],
-           [
-            "Agua",
-            "desagües sin tratar",
-            "agua no apta y peces muertos"
-           ],
-           [
-            "Tierra",
-            "basurales y derrames",
-            "suelos y napas dañados"
-           ]
-          ],
-          "cierre": "Lo que contamina un ambiente puede pasar a otro."
-         }
-        ]
-       }
-      },
-      "ejercicio": {
-       "motor": "clasificar_x",
-       "p": {
-        "consigna": "¿Qué se contamina principalmente?",
-        "items": [
-         [
-          "El humo de una chimenea",
-          0
-         ],
-         [
-          "El gas de los caños de escape",
-          0
-         ],
-         [
-          "Un desagüe industrial que cae al río",
-          1
-         ],
-         [
-          "Cloacas sin tratar en un arroyo",
-          1
-         ],
-         [
-          "Un basural a cielo abierto",
-          2
-         ],
-         [
-          "Pilas enterradas en un baldío",
-          2
-         ]
-        ],
-        "cajas": [
-         "Aire",
-         "Agua",
-         "Tierra"
-        ],
-        "cuantos": 6
-       }
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Contaminación",
-        "texto": "Es la presencia en el ambiente de sustancias o energías que causan daño a los seres vivos."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "El aire, el agua y la tierra están conectados, así que un problema rara vez se queda quieto. La lluvia puede arrastrar residuos desde un basural hasta un arroyo, y sustancias que salen por una chimenea terminan depositándose sobre campos y ciudades alejadas."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Tres ambientes.",
-         "Se conectan entre sí."
-        ]
-       }
-      ]
-     },
-     {
-      "titulo": "Un río que cruza una ciudad",
-      "ejemplo": {
-       "motor": "recorrido",
-       "p": {
-        "items": [
-         {
-          "nombre": "Lo que recibe un río",
-          "ficha": "🌊",
-          "est": [
-           [
-            "Río arriba",
-            "🏞️",
-            "el agua llega con pocos residuos",
-            "agua con pocos residuos"
-           ],
-           [
-            "Industrias",
-            "🏭",
-            "algunas descargan líquidos sin tratarlos",
-            "agua con efluentes"
-           ],
-           [
-            "Barrios sin cloacas",
-            "🏘️",
-            "llegan aguas servidas",
-            "agua con aguas servidas"
-           ],
-           [
-            "Basura",
-            "🗑️",
-            "los residuos se acumulan en las orillas",
-            "agua con basura"
-           ],
-           [
-            "Río abajo",
-            "☣️",
-            "el agua llega muy contaminada",
-            "agua muy contaminada"
-           ]
-          ]
-         }
-        ]
-       }
-      },
-      "ejercicio": {
-       "motor": "elegir_x",
-       "p": {
-        "consigna": "Elegí la respuesta correcta.",
-        "items": [
-         {
-          "cons": "¿Cuál de estos es un efluente?",
-          "ops": [
-           "El líquido que sale de las cloacas al río",
-           "El agua de lluvia que recién cae",
-           "Un árbol de la orilla"
-          ],
-          "ayuda": "Es un líquido de desecho."
-         },
-         {
-          "cons": "¿Qué exige recuperar un río muy contaminado?",
-          "ops": [
-           "Controles, obras y trabajo durante años",
-           "Una sola limpieza en un día",
-           "Esperar sin hacer nada"
-          ],
-          "ayuda": "Está en la explicación."
-         }
-        ]
-       }
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Efluente",
-        "texto": "Es el líquido de desecho que sale de una industria o de las cloacas hacia el ambiente."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "En muchas ciudades, un mismo río recibe efluentes de fábricas, aguas de las cloacas y basura. La cuenca Matanza-Riachuelo, en Buenos Aires, es un caso conocido en la Argentina: recuperarla exige controles, obras de saneamiento y la participación de muchas instituciones durante años.",
-        "neutro": {
-         "texto": "En muchas ciudades, un mismo río recibe efluentes de fábricas, aguas de las cloacas y basura. Muchos ríos que cruzan grandes ciudades latinoamericanas están en esa situación: recuperarlos exige controles, obras de saneamiento y la participación de muchas instituciones durante años."
-        }
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Varias fuentes a la vez.",
-         "Recuperar lleva tiempo."
-        ]
-       }
-      ]
-     },
-     {
-      "titulo": "Local, regional o global",
-      "ejemplo": {
-       "motor": "escalas",
-       "p": {}
-      },
-      "ejercicio": {
-       "motor": "escalas_x",
-       "p": {}
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Escala",
-        "texto": "Es el tamaño del área que abarca un problema y de la que participan quienes pueden resolverlo."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "Reconocer el alcance ayuda a saber quién tiene que actuar. Un basural de un barrio puede tratarlo el municipio, una cuenca compartida requiere que varios gobiernos coordinen, y los gases que se acumulan en la atmósfera necesitan compromisos entre países de todo el mundo."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "El alcance cambia.",
-         "También quién responde."
-        ]
-       }
-      ]
-     }
-    ],
-    "recuerda": [
-     {
-      "concepto": "Napa",
-      "definicion": "Es el agua que se encuentra bajo la tierra y que puede extraerse mediante pozos.",
-      "ejemplo": "agua de un pozo"
-     },
-     {
-      "concepto": "Basural",
-      "definicion": "Es un lugar donde se arroja basura sin los cuidados necesarios para proteger el ambiente.",
-      "ejemplo": "residuos a cielo abierto"
-     },
-     {
-      "concepto": "Saneamiento",
-      "definicion": "Es el conjunto de obras y acciones para tratar los desechos y cuidar la salud.",
-      "ejemplo": "una planta de tratamiento"
-     },
-     {
-      "concepto": "Lluvia ácida",
-      "definicion": "Es la lluvia que arrastra sustancias contaminantes del aire y puede dañar plantas y edificios.",
-      "ejemplo": "bosques dañados"
-     }
-    ]
-   },
-   "carpeta_nivel": [
-    "aplicar",
-    "aplicar",
-    "analizar",
-    "error"
-   ]
-  },
-  "3": {
-   "objetivo": "Vas a explicar cómo funciona el efecto invernadero, por qué se refuerza y qué consecuencias tiene el cambio climático.",
-   "vas_a_ver": [
-    "El efecto invernadero",
-    "Causas del cambio climático",
-    "Consecuencias",
-    "Fenómenos extremos"
-   ],
-   "secciones": [
-    {
-     "etapa": 1,
-     "titulo": "El efecto invernadero",
-     "bloques": [
-      {
-       "tipo": "definicion",
-       "titulo": "Efecto invernadero",
-       "texto": "Proceso por el cual ciertos gases de la atmósfera retienen parte del calor y mantienen templada la Tierra."
-      },
-      {
-       "tipo": "parrafo",
-       "texto": "El efecto invernadero natural es necesario para la vida. El problema es que la actividad humana lo <b>refuerza</b>."
-      }
-     ]
-    },
-    {
-     "etapa": 1,
-     "titulo": "Causas",
-     "bloques": [
-      {
-       "tipo": "tabla",
-       "titulo": "Qué aumenta los gases",
-       "columnas": [
-        "Actividad",
-        "Gas"
-       ],
-       "filas": [
-        [
-         "Quemar petróleo, gas y carbón",
-         "Dióxido de carbono"
-        ],
-        [
-         "Deforestar",
-         "Menos árboles que absorban CO₂"
-        ],
-        [
-         "Ganadería y arrozales",
-         "Metano"
-        ]
-       ],
-       "iguales": true
-      },
-      {
-       "tipo": "parrafo",
-       "texto": "Desde la era preindustrial, la temperatura media del planeta subió alrededor de 1 °C."
-      }
-     ]
-    },
-    {
-     "etapa": 2,
-     "titulo": "Consecuencias",
-     "bloques": [
-      {
-       "tipo": "tabla",
-       "titulo": "Efectos",
-       "columnas": [
-        "Efecto",
-        "Por qué ocurre"
-       ],
-       "filas": [
-        [
-         "Deshielo de glaciares",
-         "Más calor"
-        ],
-        [
-         "Suba del nivel del mar",
-         "El hielo derretido y el agua que se dilata"
-        ],
-        [
-         "Sequías e inundaciones",
-         "Cambian las lluvias"
-        ],
-        [
-         "Olas de calor",
-         "Temperaturas más altas"
-        ]
-       ],
-       "iguales": true
-      }
-     ]
-    },
-    {
-     "etapa": 2,
-     "titulo": "En nuestra región",
-     "bloques": [
-      {
-       "tipo": "parrafo",
-       "texto": "En la Argentina, el cambio climático se nota en sequías largas en el campo, inundaciones en el litoral y retroceso de glaciares de la cordillera.",
-       "neutro": {
-        "texto": "En América Latina, el cambio climático se nota en sequías largas en el campo, inundaciones en zonas bajas y retroceso de glaciares de la cordillera de los Andes."
-       }
-      }
-     ]
-    }
-   ],
-   "ejemplo_completo": {
-    "titulo": "encadenar",
-    "planteo": "¿Cómo puede el deshielo afectar a una ciudad costera?",
-    "pasos": [
-     "Los glaciares y el hielo se derriten.",
-     "Sube el nivel del mar.",
-     "Las costas bajas se inundan más."
-    ]
-   },
-   "ejemplo_incompleto": {
-    "titulo": "completar",
-    "planteo": "Completá.",
-    "pasos": [
-     "El gas principal que aumenta el efecto invernadero es el ___ de carbono.",
-     "Una ___ es un período largo sin lluvias."
-    ]
-   },
-   "ejemplo_solo": {
-    "titulo": "tu turno",
-    "planteo": "Escribí una causa y una consecuencia del cambio climático."
-   },
-   "tip": {
-    "titulo": "Natural no es el problema",
-    "texto": "El efecto invernadero natural es bueno; lo que daña es el exceso de gases que agregamos."
-   },
-   "ojo": [
-    "Creer que el efecto invernadero es siempre malo.",
-    "Confundir el tiempo de hoy con el cambio climático."
-   ],
-   "resumen": [
-    {
-     "titulo": "Invernadero",
-     "texto": "Retiene calor."
-    },
-    {
-     "titulo": "Causas",
-     "texto": "Combustibles y deforestación."
-    },
-    {
-     "titulo": "Efectos",
-     "texto": "Deshielo, sequías, olas de calor."
-    },
-    {
-     "titulo": "Meta",
-     "texto": "Reducir los gases."
-    }
-   ],
-   "glosario": [
-    {
-     "palabra": "Efecto invernadero",
-     "significado": "Retención de calor por gases de la atmósfera."
-    },
-    {
-     "palabra": "Cambio climático",
-     "significado": "Cambio del clima del planeta a largo plazo."
-    },
-    {
-     "palabra": "Sequía",
-     "significado": "Período largo sin lluvias."
-    },
-    {
-     "palabra": "Metano",
-     "significado": "Gas que aumenta el efecto invernadero."
-    }
-   ],
-   "carpeta": [
-    "Una ciudad construye defensas porque las inundaciones son cada vez más fuertes. ¿Es una medida de mitigación o de adaptación?",
-    "Un país reemplaza centrales de carbón por parques eólicos para emitir menos gases. ¿Es una medida de mitigación o de adaptación?",
-    "La temperatura media estaba 0,2 grados sobre la referencia y llegó a 1,2 grados sobre ella. ¿Cuántos grados aumentó?",
-    "Pedro explica que el efecto invernadero apareció recién con las fábricas. ¿Cómo es el efecto que existía antes de ellas?"
-   ],
-   "respuestas_carpeta": [
-    [
-     "adaptacion",
-     "adaptación",
-     "de adaptación",
-     "de adaptacion"
-    ],
-    [
-     "mitigacion",
-     "mitigación",
-     "de mitigación",
-     "de mitigacion"
-    ],
-    [
-     "1",
-     "un",
-     "uno"
-    ],
-    [
-     "natural",
-     "es natural",
-     "efecto natural"
-    ]
-   ],
-   "soluciones": {
-    "incompleto": "Dióxido. Sequía.",
-    "solo": "Causa: quemar combustibles. Consecuencia: deshielo.",
-    "carpeta": [
-     "Adaptación.",
-     "Mitigación.",
-     "1 grado.",
-     "Natural."
-    ]
-   },
-   "leccion": {
-    "temas": [
-     {
-      "titulo": "El efecto invernadero",
-      "ejemplo": {
-       "motor": "invernadero",
-       "p": {}
-      },
-      "ejercicio": {
-       "motor": "invernadero_x",
-       "p": {}
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Efecto invernadero",
-        "texto": "Es lo que ocurre cuando algunos gases del aire no dejan escapar de inmediato toda la energía que devuelve la superficie."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "Gracias a este fenómeno, que existe desde mucho antes de las fábricas, la superficie conserva un abrigo que permite vivir en ella. La dificultad surge cuando las sociedades agregan enormes cantidades de esos gases: el abrigo se vuelve más grueso y los promedios de temperatura aumentan."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Es natural.",
-         "Hoy está reforzado."
-        ]
-       }
-      ]
-     },
-     {
-      "titulo": "El carbono se mueve",
-      "ejemplo": {
-       "motor": "ciclo",
-       "p": {
-        "ciclo": "carbono"
-       }
-      },
-      "ejercicio": {
-       "motor": "unir_x",
-       "p": {
-        "consigna": "Uní cada proceso con lo que pasa con el carbono.",
-        "items": [
-         {
-          "pares": [
-           [
-            "Fotosíntesis",
-            "las plantas lo toman del aire"
-           ],
-           [
-            "Respiración",
-            "los seres vivos lo devuelven"
-           ],
-           [
-            "Combustión",
-            "al quemar se libera al aire"
-           ],
-           [
-            "Descomposición",
-            "se libera desde restos muertos"
-           ]
-          ]
-         }
-        ]
-       }
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Ciclo del carbono",
-        "texto": "Es el recorrido por el cual el carbono pasa entre el aire, los seres vivos, el suelo y los océanos."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "Las plantas toman dióxido de carbono para crecer y los seres vivos lo devuelven al respirar y descomponerse. Quemar combustibles fósiles agrega carbono que estuvo guardado bajo tierra millones de años, y talar bosques reduce la cantidad de árboles que lo absorben."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Quemar suma gas.",
-         "Talar reduce la absorción."
-        ]
-       }
-      ]
-     },
-     {
-      "titulo": "Consecuencias",
-      "ejemplo": {
-       "motor": "consecuencias_clima",
-       "p": {}
-      },
-      "ejercicio": {
-       "motor": "elegir_x",
-       "p": {
-        "consigna": "Elegí la respuesta correcta.",
-        "items": [
-         {
-          "cons": "¿Por qué sube el nivel del mar?",
-          "ops": [
-           "Se derrite hielo de tierra y el agua se dilata",
-           "Llueve solamente sobre el mar",
-           "El fondo del mar desaparece"
-          ],
-          "ayuda": "Son dos causas ligadas al calor."
-         },
-         {
-          "cons": "¿Qué efecto se relaciona con el cambio climático?",
-          "ops": [
-           "Olas de calor más intensas",
-           "Días más largos",
-           "Menos gravedad"
-          ],
-          "ayuda": "Pensá en la temperatura."
-         }
-        ]
-       }
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Cambio climático",
-        "texto": "Es la modificación del clima que se mantiene durante décadas y que hoy se debe sobre todo a actividades humanas."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "Un aumento que parece pequeño altera el funcionamiento de todo el sistema. Los glaciares retroceden, el nivel del mar sube y cambian las lluvias, con sequías en unos lugares e inundaciones en otros. En la Argentina esto se nota en el campo, el litoral y la cordillera.",
-        "neutro": {
-         "texto": "Un aumento que parece pequeño altera el funcionamiento de todo el sistema. Los glaciares retroceden, el nivel del mar sube y cambian las lluvias, con sequías en unos lugares e inundaciones en otros. En América Latina esto se nota en el campo, las zonas bajas y la cordillera."
-        }
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Sube la temperatura.",
-         "Cambian las lluvias."
-        ]
-       }
-      ]
-     }
-    ],
-    "recuerda": [
-     {
-      "concepto": "Metano",
-      "definicion": "Es un gas de efecto invernadero que producen, entre otras fuentes, el ganado y los arrozales.",
-      "ejemplo": "la digestión de las vacas"
-     },
-     {
-      "concepto": "Temperatura media",
-      "definicion": "Es el valor que resume muchas mediciones de temperatura tomadas en distintos momentos y lugares.",
-      "ejemplo": "promedio anual"
-     },
-     {
-      "concepto": "Mitigación",
-      "definicion": "Es el conjunto de acciones que buscan reducir las causas del cambio climático.",
-      "ejemplo": "emitir menos gases"
-     },
-     {
-      "concepto": "Adaptación",
-      "definicion": "Es prepararse para convivir con los efectos del cambio climático y reducir los daños.",
-      "ejemplo": "obras contra inundaciones"
-     }
-    ]
-   },
-   "carpeta_nivel": [
-    "aplicar",
-    "aplicar",
-    "analizar",
-    "error"
-   ]
-  },
-  "4": {
-   "objetivo": "Vas a reconocer los acuerdos internacionales, las leyes y las acciones comunitarias que protegen el ambiente.",
-   "vas_a_ver": [
-    "Las cumbres mundiales",
-    "Leyes nacionales",
-    "Acciones de la comunidad",
-    "Qué puedo hacer yo"
-   ],
-   "secciones": [
-    {
-     "etapa": 1,
-     "titulo": "Las cumbres",
-     "bloques": [
-      {
-       "tipo": "tabla",
-       "titulo": "Hitos mundiales",
-       "columnas": [
-        "Año",
-        "Hito",
-        "Qué buscó"
-       ],
-       "filas": [
-        [
-         "1992",
-         "Cumbre de la Tierra, Río de Janeiro",
-         "Convención sobre el cambio climático y la biodiversidad"
-        ],
-        [
-         "1997",
-         "Protocolo de Kioto",
-         "Reducir las emisiones de los países desarrollados"
-        ],
-        [
-         "2015",
-         "Acuerdo de París",
-         "Limitar el aumento de la temperatura muy por debajo de 2 °C"
-        ]
-       ],
-       "iguales": true
-      }
-     ]
-    },
-    {
-     "etapa": 1,
-     "titulo": "Leyes nacionales",
-     "bloques": [
-      {
-       "tipo": "parrafo",
-       "texto": "Cada país tiene sus propias leyes. En la Argentina, la Ley de Bosques Nativos (2007) ordena dónde se puede y dónde no desmontar, y la Ley de Glaciares (2010) los protege.",
-       "neutro": {
-        "texto": "Cada país tiene sus propias leyes. Muchos protegen los bosques y los glaciares y ordenan dónde se puede y dónde no desmontar o explotar recursos."
-       }
-      }
-     ]
-    },
-    {
-     "etapa": 2,
-     "titulo": "La comunidad",
-     "bloques": [
-      {
-       "tipo": "tabla",
-       "titulo": "Acciones locales",
-       "columnas": [
-        "Acción",
-        "Para qué"
-       ],
-       "filas": [
-        [
-         "Separar residuos",
-         "Reducir la basura"
-        ],
-        [
-         "Reforestar",
-         "Recuperar suelos y absorber CO₂"
-        ],
-        [
-         "Huertas comunitarias",
-         "Alimentos locales"
-        ],
-        [
-         "Participar en consultas y audiencias",
-         "Decidir sobre el ambiente"
-        ]
-       ],
-       "iguales": true
-      }
-     ]
-    },
-    {
-     "etapa": 2,
-     "titulo": "Y yo",
-     "bloques": [
-      {
-       "tipo": "parrafo",
-       "texto": "Las grandes decisiones se toman en cumbres y gobiernos, pero muchas acciones empiezan en el barrio: la escuela, el club o la plaza. Lo local y lo global se conectan."
-      }
-     ]
-    }
-   ],
-   "ejemplo_completo": {
-    "titulo": "relacionar",
-    "planteo": "¿Un acuerdo mundial alcanza sin acciones locales?",
-    "pasos": [
-     "Los países firman metas.",
-     "Las comunidades y las personas las cumplen con sus decisiones.",
-     "Se necesitan las dos escalas."
-    ]
-   },
-   "ejemplo_incompleto": {
-    "titulo": "completar",
-    "planteo": "Completá.",
-    "pasos": [
-     "La Cumbre de la Tierra de 1992 fue en ___ de Janeiro.",
-     "El acuerdo de 2015 que busca limitar el aumento de temperatura es el Acuerdo de ___ ."
-    ]
-   },
-   "ejemplo_solo": {
-    "titulo": "tu turno",
-    "planteo": "Proponé una acción para tu escuela o barrio que cuide el ambiente."
-   },
-   "tip": {
-    "titulo": "Pensá global, actuá local",
-    "texto": "Lo que se decide en una cumbre se concreta en cada barrio: empezá por lo que tenés cerca."
-   },
-   "ojo": [
-    "Creer que solo los gobiernos pueden hacer algo.",
-    "Pensar que una acción chica no suma."
-   ],
-   "resumen": [
-    {
-     "titulo": "Cumbres",
-     "texto": "Río 1992, Kioto 1997, París 2015."
-    },
-    {
-     "titulo": "Leyes",
-     "texto": "Cada país tiene las suyas."
-    },
-    {
-     "titulo": "Comunidad",
-     "texto": "Reciclar, reforestar."
-    },
-    {
-     "titulo": "Escalas",
-     "texto": "Lo local y lo global se unen."
-    }
-   ],
-   "glosario": [
-    {
-     "palabra": "Acuerdo",
-     "significado": "Compromiso entre países."
-    },
-    {
-     "palabra": "Reforestar",
-     "significado": "Plantar árboles donde se talaron."
-    },
-    {
-     "palabra": "Emisiones",
-     "significado": "Gases que se liberan a la atmósfera."
-    },
-    {
-     "palabra": "Participación",
-     "significado": "Intervenir en las decisiones."
-    }
-   ],
-   "carpeta": [
-    "Antes de aprobar una gran obra, se convoca una reunión abierta para que la población opine. ¿Cómo se llama esa reunión?",
-    "En 2015 muchos países se comprometieron en una ciudad europea a limitar el calentamiento del planeta. ¿En qué ciudad fue?",
-    "La Cumbre de la Tierra se hizo en 1992 y el Acuerdo de París se firmó en 2015. ¿Cuántos años pasaron entre ambos?",
-    "Una vecina dice que, como hay una ley, ya no hace falta que nadie controle. ¿Qué falta para que la ley tenga efecto?"
-   ],
-   "respuestas_carpeta": [
-    [
-     "audiencia publica",
-     "audiencia pública",
-     "una audiencia pública",
-     "audiencia"
-    ],
-    [
-     "paris",
-     "parís",
-     "en parís",
-     "en paris"
-    ],
-    [
-     "23"
-    ],
-    [
-     "control",
-     "controlar",
-     "que se controle",
-     "que se cumpla"
-    ]
-   ],
-   "soluciones": {
-    "incompleto": "Río. París.",
-    "solo": "Respuesta personal: una acción, como separar residuos.",
-    "carpeta": [
-     "Audiencia pública.",
-     "En París.",
-     "23 años.",
-     "Control."
-    ]
-   },
-   "leccion": {
-    "temas": [
-     {
-      "titulo": "Acuerdos mundiales",
-      "ejemplo": {
-       "motor": "acuerdos_clima",
-       "p": {}
-      },
-      "ejercicio": {
-       "motor": "unir_x",
-       "p": {
-        "consigna": "Uní cada acuerdo con lo que trató o buscó.",
-        "items": [
-         {
-          "pares": [
-           [
-            "Cumbre de la Tierra de Río",
-            "tratar juntos clima y biodiversidad"
-           ],
-           [
-            "Protocolo de Kioto",
-            "metas para países desarrollados"
-           ],
-           [
-            "Acuerdo de París",
-            "quedar muy por debajo de 2 grados"
-           ]
-          ]
-         }
-        ]
-       }
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Acuerdo internacional",
-        "texto": "Es un compromiso entre varios países para actuar frente a un problema que ninguno puede resolver solo."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "En 1992 los países discutieron en Río de Janeiro cómo cuidar el clima y la biodiversidad. El Protocolo de Kioto fijó metas de reducción para países desarrollados, y el Acuerdo de París buscó que el calentamiento quede muy por debajo de los dos grados."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Problemas compartidos.",
-         "Compromisos entre países."
-        ]
-       }
-      ]
-     },
-     {
-      "titulo": "Leyes que protegen",
-      "ejemplo": {
-       "motor": "esquema",
-       "p": {
-        "items": [
-         {
-          "nombre": "Leyes ambientales argentinas",
-          "cols": [
-           "Ley",
-           "Año",
-           "Qué protege"
-          ],
-          "filas": [
-           [
-            "Bosques Nativos",
-            "2007",
-            "ordena dónde se puede desmontar"
-           ],
-           [
-            "Glaciares",
-            "2010",
-            "cuida reservas de agua"
-           ]
-          ],
-          "cierre": "Una ley sirve si además se controla que se cumpla."
-         }
-        ]
-       }
-      },
-      "ejercicio": {
-       "motor": "elegir_x",
-       "p": {
-        "consigna": "Elegí la respuesta correcta.",
-        "items": [
-         {
-          "cons": "¿Qué hace falta además de aprobar una ley ambiental?",
-          "ops": [
-           "Controlar que se cumpla",
-           "Guardarla sin difundirla",
-           "Esperar que nadie la lea"
-          ],
-          "ayuda": "Pensá en la práctica."
-         },
-         {
-          "cons": "¿Qué puede ordenar una ley de bosques?",
-          "ops": [
-           "Dónde se permite desmontar y dónde no",
-           "Cuánto llueve cada año",
-           "La altura de las montañas"
-          ],
-          "ayuda": "Una ley regula actividades."
-         }
-        ]
-       }
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Ley ambiental",
-        "texto": "Es una norma obligatoria que regula actividades para proteger el ambiente y la salud de las personas."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "Cada país dicta sus propias normas. En la Argentina, la ley de Bosques Nativos ordena el uso de esos bosques y la ley de Glaciares protege reservas de agua. Para que tengan efecto, el Estado tiene que controlar y la población necesita conocerlas.",
-        "neutro": {
-         "texto": "Cada país dicta sus propias normas. Muchos tienen leyes que ordenan el uso de los bosques y otras que protegen reservas de agua como los glaciares. Para que tengan efecto, el Estado tiene que controlar que se cumplan y la población necesita conocerlas bien."
-        }
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Obligan a cumplir.",
-         "Necesitan control."
-        ]
-       }
+  "subject_id": "a5f9b6fc-7f3b-4743-977d-da7f4f3a37bb",
+  "tema": 6,
+  "practica": "Práctica general: problemas ambientales",
+  "examen_titulo": "Nivel jefe: problemas ambientales",
+  "niveles": {
+    "1": {
+      "objetivo": "Vas a explicar cómo se degradan los suelos y qué prácticas los cuidan.",
+      "vas_a_ver": [
+        "Qué es el suelo",
+        "Erosión y deforestación",
+        "Expansión agrícola",
+        "Cómo cuidarlo"
       ],
-      "neutro": {
-       "ejemplo": {
-        "motor": "esquema",
-        "p": {
-         "items": [
+      "secciones": [
+        {
+          "etapa": 1,
+          "titulo": "Qué es el suelo",
+          "bloques": [
+            {
+              "tipo": "parrafo",
+              "texto": "El suelo es la capa superior de la litósfera donde crecen las plantas. Tarda cientos o miles de años en formarse, y se puede perder en pocos años."
+            }
+          ]
+        },
+        {
+          "etapa": 1,
+          "titulo": "Erosión y deforestación",
+          "bloques": [
+            {
+              "tipo": "definicion",
+              "titulo": "Erosión",
+              "texto": "Desgaste y arrastre del suelo por el agua y el viento."
+            },
+            {
+              "tipo": "tabla",
+              "titulo": "Causas de la degradación",
+              "columnas": [
+                "Causa",
+                "Qué pasa"
+              ],
+              "filas": [
+                [
+                  "Deforestación",
+                  "Sin árboles, las raíces ya no sujetan el suelo"
+                ],
+                [
+                  "Monocultivo",
+                  "Repetir el mismo cultivo agota los nutrientes"
+                ],
+                [
+                  "Sobrepastoreo",
+                  "Demasiados animales dejan el suelo pelado"
+                ]
+              ],
+              "iguales": true
+            }
+          ]
+        },
+        {
+          "etapa": 2,
+          "titulo": "Expansión agrícola",
+          "bloques": [
+            {
+              "tipo": "parrafo",
+              "texto": "Al crecer la agricultura y la ganadería, se desmontan bosques para sembrar. Pasa en el Gran Chaco argentino y en la Amazonia. Cuando el suelo pierde su cubierta y su fertilidad, puede volverse un desierto: es la <b>desertificación</b>.",
+              "neutro": {
+                "texto": "Al crecer la agricultura y la ganadería, se desmontan bosques para sembrar. Pasa en el Gran Chaco sudamericano y en la Amazonia. Cuando el suelo pierde su cubierta y su fertilidad, puede volverse un desierto: es la <b>desertificación</b>."
+              }
+            }
+          ]
+        },
+        {
+          "etapa": 2,
+          "titulo": "Cómo cuidarlo",
+          "bloques": [
+            {
+              "tipo": "tabla",
+              "titulo": "Buenas prácticas",
+              "columnas": [
+                "Práctica",
+                "Cómo ayuda"
+              ],
+              "filas": [
+                [
+                  "Rotación de cultivos",
+                  "Alternar cultivos repone nutrientes"
+                ],
+                [
+                  "Siembra directa",
+                  "No arar: el suelo queda cubierto"
+                ],
+                [
+                  "Cortinas de árboles",
+                  "Frenan el viento"
+                ]
+              ],
+              "iguales": true
+            }
+          ]
+        }
+      ],
+      "ejemplo_completo": {
+        "titulo": "explicar",
+        "planteo": "¿Por qué un campo desmontado se erosiona más que un monte?",
+        "pasos": [
+          "Sin árboles, nada sujeta el suelo.",
+          "La lluvia y el viento arrastran la capa fértil.",
+          "Cada año hay menos suelo para cultivar."
+        ]
+      },
+      "ejemplo_incompleto": {
+        "titulo": "completar",
+        "planteo": "Completá.",
+        "pasos": [
+          "El desgaste del suelo por agua y viento es la ___ .",
+          "Alternar cultivos distintos se llama ___ de cultivos."
+        ]
+      },
+      "ejemplo_solo": {
+        "titulo": "tu turno",
+        "planteo": "Explicá con tus palabras por qué la deforestación daña al suelo."
+      },
+      "tip": {
+        "titulo": "Raíces que sujetan",
+        "texto": "Pensá en las raíces como una red que sostiene el suelo: sin plantas, se pierde."
+      },
+      "ojo": [
+        "Creer que el suelo se renueva rápido.",
+        "Pensar que sembrar siempre lo mismo no daña el suelo."
+      ],
+      "resumen": [
+        {
+          "titulo": "Suelo",
+          "texto": "Tarda siglos en formarse."
+        },
+        {
+          "titulo": "Erosión",
+          "texto": "Agua y viento lo arrastran."
+        },
+        {
+          "titulo": "Causas",
+          "texto": "Deforestación, monocultivo."
+        },
+        {
+          "titulo": "Cuidado",
+          "texto": "Rotación, siembra directa."
+        }
+      ],
+      "glosario": [
+        {
+          "palabra": "Erosión",
+          "significado": "Desgaste del suelo por agua o viento."
+        },
+        {
+          "palabra": "Desertificación",
+          "significado": "Conversión de un suelo fértil en desierto."
+        },
+        {
+          "palabra": "Monocultivo",
+          "significado": "Cultivo repetido del mismo producto."
+        },
+        {
+          "palabra": "Deforestación",
+          "significado": "Tala de los bosques."
+        }
+      ],
+      "carpeta": [
+        "Después de talar una loma, cada tormenta se lleva parte de la tierra fértil pendiente abajo. ¿Cómo se llama ese proceso?",
+        "Un productor siembra trigo una temporada y otra especie distinta en la siguiente, en el mismo campo. ¿Qué práctica usa?",
+        "En un campo hay tantas vacas que el pasto no llega a recuperarse y el suelo queda pelado. ¿Cómo se llama esa causa de degradación?",
+        "En un campo se alternan cultivos, se mantiene cobertura vegetal y se evita dejar el suelo desnudo. ¿Por qué estas prácticas pueden reducir la erosión?"
+      ],
+      "respuestas_carpeta": [
+        [
+          "erosion",
+          "erosión",
+          "la erosión",
+          "la erosion"
+        ],
+        [
+          "rotacion de cultivos",
+          "rotación de cultivos",
+          "la rotación de cultivos",
+          "rotacion",
+          "rotación"
+        ],
+        [
+          "sobrepastoreo",
+          "el sobrepastoreo"
+        ],
+        [
+          "porque la cobertura protege el suelo y las raices ayudan a sujetarlo",
+          "la vegetacion amortigua la lluvia y sostiene el suelo",
+          "porque evita que el viento y el agua arrastren la tierra"
+        ]
+      ],
+      "soluciones": {
+        "incompleto": "Erosión. Rotación.",
+        "solo": "Sin árboles no hay raíces que sujeten el suelo y el agua y el viento lo arrastran.",
+        "carpeta": [
+          "Erosión.",
+          "Rotación de cultivos.",
+          "Sobrepastoreo.",
+          "La cobertura vegetal amortigua el impacto de la lluvia y las raíces ayudan a sujetar el suelo. Así disminuye el arrastre de tierra por el agua y el viento."
+        ]
+      },
+      "leccion": {
+        "temas": [
           {
-           "nombre": "Qué pueden proteger las leyes",
-           "cols": [
-            "Tema",
-            "Qué regula",
-            "Qué cuida"
-           ],
-           "filas": [
+            "titulo": "El suelo por dentro",
+            "ejemplo": {
+              "motor": "perfil_suelo",
+              "p": {}
+            },
+            "ejercicio": {
+              "motor": "perfil_suelo_x",
+              "p": {}
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Suelo",
+                "texto": "Es la capa superficial de la Tierra, con minerales, restos orgánicos, agua, aire y seres vivos."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "Parece algo quieto, pero está lleno de actividad: lombrices, hongos y bacterias descomponen restos y devuelven nutrientes que las plantas usan. Como su formación es lentísima, a escala de una vida humana conviene tratarlo como un bien que cuesta mucho recuperar."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Tiene vida.",
+                  "Se forma muy lento."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "Erosión y desmonte",
+            "ejemplo": {
+              "motor": "erosion",
+              "p": {}
+            },
+            "ejercicio": {
+              "motor": "erosion_x",
+              "p": {}
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Erosión",
+                "texto": "Es el desgaste y el arrastre del suelo provocados por agentes como el agua y el viento."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "La erosión existe en la naturaleza, pero se acelera cuando se quita la vegetación, se cría demasiado ganado en un mismo lugar o se trabaja mal la tierra. En el Gran Chaco argentino, el desmonte para sembrar dejó muchos suelos más expuestos.",
+                "neutro": {
+                  "texto": "La erosión existe en la naturaleza, pero se acelera cuando se quita la vegetación, se cría demasiado ganado en un mismo lugar o se trabaja mal la tierra. En el Gran Chaco sudamericano, el desmonte para sembrar dejó muchos suelos más expuestos."
+                }
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Agua y viento arrastran.",
+                  "La cobertura protege."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "Cuidar el suelo",
+            "ejemplo": {
+              "motor": "ciclo",
+              "p": {
+                "items": [
+                  {
+                    "nombre": "Rotación",
+                    "ficha": "🚜",
+                    "centro": "rotación",
+                    "et": [
+                      [
+                        "Trigo",
+                        "🌾",
+                        "se siembra un cereal y quedan rastrojos que cubren el suelo"
+                      ],
+                      [
+                        "Soja",
+                        "🌱",
+                        "una legumbre que, con ciertas bacterias, aporta nitrógeno"
+                      ],
+                      [
+                        "Maíz",
+                        "🌽",
+                        "otro cereal, con raíces y restos distintos"
+                      ],
+                      [
+                        "Descanso con cobertura",
+                        "🍀",
+                        "plantas que protegen el suelo entre cosechas"
+                      ]
+                    ]
+                  }
+                ]
+              }
+            },
+            "ejercicio": {
+              "motor": "unir_x",
+              "p": {
+                "consigna": "Uní cada práctica con la forma en que ayuda.",
+                "items": [
+                  {
+                    "pares": [
+                      [
+                        "Alternar cultivos",
+                        "cambia la especie que se siembra"
+                      ],
+                      [
+                        "Dejar restos de la cosecha",
+                        "mantiene tapada la tierra"
+                      ],
+                      [
+                        "Plantar barreras de árboles",
+                        "ponen un freno al viento"
+                      ],
+                      [
+                        "Sembrar siempre lo mismo",
+                        "puede agotar algunos nutrientes"
+                      ]
+                    ]
+                  }
+                ]
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Rotación de cultivos",
+                "texto": "Es la práctica de alternar distintas especies en un mismo campo a lo largo de las temporadas."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "Sembrar siempre lo mismo puede agotar ciertos nutrientes y favorecer plagas. Alternar cultivos, dejar restos de la cosecha sobre la tierra y plantar barreras de árboles son decisiones que ayudan a producir y, al mismo tiempo, a conservar la capacidad del suelo."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Alternar cultivos.",
+                  "Mantener cubierta la tierra."
+                ]
+              }
+            ]
+          }
+        ],
+        "recuerda": [
+          {
+            "concepto": "Desertificación",
+            "definicion": "Es la degradación de tierras secas hasta que pierden gran parte de su capacidad productiva.",
+            "ejemplo": "campos secos sin cobertura"
+          },
+          {
+            "concepto": "Deforestación",
+            "definicion": "Es la eliminación de bosques, que deja el suelo sin la protección de árboles y raíces.",
+            "ejemplo": "desmonte para sembrar"
+          },
+          {
+            "concepto": "Sobrepastoreo",
+            "definicion": "Es tener más animales de los que un terreno soporta, hasta dejarlo casi sin pasto.",
+            "ejemplo": "suelo pisoteado y pelado"
+          },
+          {
+            "concepto": "Siembra directa",
+            "definicion": "Es sembrar sin arar, dejando sobre la tierra los restos del cultivo anterior.",
+            "ejemplo": "sembrar sobre rastrojo"
+          }
+        ]
+      },
+      "carpeta_nivel": [
+        "aplicar",
+        "aplicar",
+        "analizar",
+        "error"
+      ]
+    },
+    "2": {
+      "objetivo": "Vas a reconocer los tipos de contaminación, sus causas y su alcance local, regional o global.",
+      "vas_a_ver": [
+        "Contaminación del aire",
+        "Contaminación del agua",
+        "Contaminación de la tierra",
+        "Local, regional y global"
+      ],
+      "secciones": [
+        {
+          "etapa": 1,
+          "titulo": "Tres tipos",
+          "bloques": [
+            {
+              "tipo": "tabla",
+              "titulo": "Tipos de contaminación",
+              "columnas": [
+                "Tipo",
+                "Causas",
+                "Consecuencias"
+              ],
+              "filas": [
+                [
+                  "Aire",
+                  "Humo de autos, fábricas y quemas",
+                  "Enfermedades respiratorias, lluvia ácida"
+                ],
+                [
+                  "Agua",
+                  "Residuos de industrias, cloacas, agroquímicos",
+                  "Agua no apta, peces muertos"
+                ],
+                [
+                  "Tierra",
+                  "Basura, residuos, derrames",
+                  "Suelos y napas dañados"
+                ]
+              ],
+              "iguales": true
+            }
+          ]
+        },
+        {
+          "etapa": 1,
+          "titulo": "Un caso conocido",
+          "bloques": [
+            {
+              "tipo": "parrafo",
+              "texto": "La cuenca Matanza-Riachuelo, en Buenos Aires, recibe residuos de industrias y cloacas de millones de personas y es una de las más contaminadas de la Argentina.",
+              "neutro": {
+                "texto": "Muchos ríos que cruzan grandes ciudades latinoamericanas reciben residuos de industrias y cloacas de millones de personas y están entre los más contaminados de cada país."
+              }
+            }
+          ]
+        },
+        {
+          "etapa": 2,
+          "titulo": "Escalas",
+          "bloques": [
+            {
+              "tipo": "tabla",
+              "titulo": "Alcance del problema",
+              "columnas": [
+                "Escala",
+                "Ejemplo"
+              ],
+              "filas": [
+                [
+                  "Local",
+                  "Un arroyo contaminado en un barrio"
+                ],
+                [
+                  "Regional",
+                  "Una cuenca que cruza varias provincias o países"
+                ],
+                [
+                  "Global",
+                  "Plásticos en los océanos; gases en la atmósfera"
+                ]
+              ],
+              "iguales": true
+            }
+          ]
+        }
+      ],
+      "ejemplo_completo": {
+        "titulo": "ubicar la escala",
+        "planteo": "El humo de una fábrica enferma a un barrio. ¿Qué escala es?",
+        "pasos": [
+          "Afecta a un lugar chico.",
+          "Es un problema local.",
+          "Si el gas sale a la atmósfera y se mezcla con el de todo el planeta, ya es global."
+        ]
+      },
+      "ejemplo_incompleto": {
+        "titulo": "completar",
+        "planteo": "Completá.",
+        "pasos": [
+          "Los plásticos en el océano son un problema de escala ___ .",
+          "Los residuos de las fábricas contaminan sobre todo el ___ ."
+        ]
+      },
+      "ejemplo_solo": {
+        "titulo": "tu turno",
+        "planteo": "Describí un problema de contaminación que conozcas y decí de qué escala es."
+      },
+      "tip": {
+        "titulo": "Preguntá hasta dónde llega",
+        "texto": "Para ubicar la escala, preguntate qué territorio abarca el daño: ¿un barrio, una región o el mundo?"
+      },
+      "ojo": [
+        "Pensar que la contaminación afecta solo a quien la produce.",
+        "Creer que el aire contaminado no cruza fronteras."
+      ],
+      "resumen": [
+        {
+          "titulo": "Aire",
+          "texto": "Humo y gases."
+        },
+        {
+          "titulo": "Agua",
+          "texto": "Residuos y cloacas."
+        },
+        {
+          "titulo": "Tierra",
+          "texto": "Basura y derrames."
+        },
+        {
+          "titulo": "Escalas",
+          "texto": "Local, regional, global."
+        }
+      ],
+      "glosario": [
+        {
+          "palabra": "Contaminación",
+          "significado": "Presencia de sustancias que dañan el ambiente."
+        },
+        {
+          "palabra": "Cuenca",
+          "significado": "Territorio que drena el agua hacia un mismo río."
+        },
+        {
+          "palabra": "Escala",
+          "significado": "Tamaño del territorio que abarca un problema."
+        }
+      ],
+      "carpeta": [
+        "Una fábrica descarga en un arroyo un líquido de desecho que sale de sus máquinas. ¿Cómo se llama ese líquido?",
+        "Un basural de una sola cuadra afecta a las familias que viven alrededor. ¿Es un problema local, regional o global?",
+        "La lluvia atraviesa un basural y lleva sustancias hasta el agua que está bajo la tierra. ¿Cómo se llama esa agua?",
+        "Un río contaminado atraviesa tres provincias y llega a otra región. ¿Por qué el problema deja de ser exclusivamente local y qué tipo de coordinación requiere?"
+      ],
+      "respuestas_carpeta": [
+        [
+          "efluente",
+          "un efluente",
+          "el efluente"
+        ],
+        [
+          "local",
+          "es local"
+        ],
+        [
+          "napa",
+          "la napa",
+          "napas",
+          "agua subterránea",
+          "agua subterranea"
+        ],
+        [
+          "porque afecta varias jurisdicciones y requiere coordinacion regional entre ellas",
+          "afecta a varias provincias y necesita acuerdos regionales",
+          "porque supera los limites de una localidad"
+        ]
+      ],
+      "soluciones": {
+        "incompleto": "Global. Agua.",
+        "solo": "Respuesta personal: el problema y su escala.",
+        "carpeta": [
+          "Efluente.",
+          "Local.",
+          "Napa.",
+          "Porque el agua transporta la contaminación a través de varias jurisdicciones. Se necesita coordinación regional entre los gobiernos y organismos involucrados."
+        ]
+      },
+      "leccion": {
+        "temas": [
+          {
+            "titulo": "Aire, agua y tierra",
+            "ejemplo": {
+              "motor": "esquema",
+              "p": {
+                "items": [
+                  {
+                    "nombre": "Tres tipos de contaminación",
+                    "cols": [
+                      "Dónde",
+                      "Una causa",
+                      "Un efecto"
+                    ],
+                    "filas": [
+                      [
+                        "Aire",
+                        "humo de autos y fábricas",
+                        "problemas para respirar"
+                      ],
+                      [
+                        "Agua",
+                        "desagües sin tratar",
+                        "agua no apta y peces muertos"
+                      ],
+                      [
+                        "Tierra",
+                        "basurales y derrames",
+                        "suelos y napas dañados"
+                      ]
+                    ],
+                    "cierre": "Lo que contamina un ambiente puede pasar a otro."
+                  }
+                ]
+              }
+            },
+            "ejercicio": {
+              "motor": "clasificar_x",
+              "p": {
+                "consigna": "¿Qué se contamina principalmente?",
+                "items": [
+                  [
+                    "El humo de una chimenea",
+                    0
+                  ],
+                  [
+                    "El gas de los caños de escape",
+                    0
+                  ],
+                  [
+                    "Un desagüe industrial que cae al río",
+                    1
+                  ],
+                  [
+                    "Cloacas sin tratar en un arroyo",
+                    1
+                  ],
+                  [
+                    "Un basural a cielo abierto",
+                    2
+                  ],
+                  [
+                    "Pilas enterradas en un baldío",
+                    2
+                  ]
+                ],
+                "cajas": [
+                  "Aire",
+                  "Agua",
+                  "Tierra"
+                ],
+                "cuantos": 6
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Contaminación",
+                "texto": "Es la presencia en el ambiente de sustancias o energías que causan daño a los seres vivos."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "El aire, el agua y la tierra están conectados, así que un problema rara vez se queda quieto. La lluvia puede arrastrar residuos desde un basural hasta un arroyo, y sustancias que salen por una chimenea terminan depositándose sobre campos y ciudades alejadas."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Tres ambientes.",
+                  "Se conectan entre sí."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "Un río que cruza una ciudad",
+            "ejemplo": {
+              "motor": "recorrido",
+              "p": {
+                "items": [
+                  {
+                    "nombre": "Lo que recibe un río",
+                    "ficha": "🌊",
+                    "est": [
+                      [
+                        "Río arriba",
+                        "🏞️",
+                        "el agua llega con pocos residuos",
+                        "agua con pocos residuos"
+                      ],
+                      [
+                        "Industrias",
+                        "🏭",
+                        "algunas descargan líquidos sin tratarlos",
+                        "agua con efluentes"
+                      ],
+                      [
+                        "Barrios sin cloacas",
+                        "🏘️",
+                        "llegan aguas servidas",
+                        "agua con aguas servidas"
+                      ],
+                      [
+                        "Basura",
+                        "🗑️",
+                        "los residuos se acumulan en las orillas",
+                        "agua con basura"
+                      ],
+                      [
+                        "Río abajo",
+                        "☣️",
+                        "el agua llega muy contaminada",
+                        "agua muy contaminada"
+                      ]
+                    ]
+                  }
+                ]
+              }
+            },
+            "ejercicio": {
+              "motor": "elegir_x",
+              "p": {
+                "consigna": "Elegí la respuesta correcta.",
+                "items": [
+                  {
+                    "cons": "¿Cuál de estos es un efluente?",
+                    "ops": [
+                      "El líquido que sale de las cloacas al río",
+                      "El agua de lluvia que recién cae",
+                      "Un árbol de la orilla"
+                    ],
+                    "ayuda": "Es un líquido de desecho."
+                  },
+                  {
+                    "cons": "¿Qué exige recuperar un río muy contaminado?",
+                    "ops": [
+                      "Controles, obras y trabajo durante años",
+                      "Una sola limpieza en un día",
+                      "Esperar sin hacer nada"
+                    ],
+                    "ayuda": "Está en la explicación."
+                  }
+                ]
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Efluente",
+                "texto": "Es el líquido de desecho que sale de una industria o de las cloacas hacia el ambiente."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "En muchas ciudades, un mismo río recibe efluentes de fábricas, aguas de las cloacas y basura. La cuenca Matanza-Riachuelo, en Buenos Aires, es un caso conocido en la Argentina: recuperarla exige controles, obras de saneamiento y la participación de muchas instituciones durante años.",
+                "neutro": {
+                  "texto": "En muchas ciudades, un mismo río recibe efluentes de fábricas, aguas de las cloacas y basura. Muchos ríos que cruzan grandes ciudades latinoamericanas están en esa situación: recuperarlos exige controles, obras de saneamiento y la participación de muchas instituciones durante años."
+                }
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Varias fuentes a la vez.",
+                  "Recuperar lleva tiempo."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "Local, regional o global",
+            "ejemplo": {
+              "motor": "escalas",
+              "p": {}
+            },
+            "ejercicio": {
+              "motor": "escalas_x",
+              "p": {}
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Escala",
+                "texto": "Es el tamaño del área que abarca un problema y de la que participan quienes pueden resolverlo."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "Reconocer el alcance ayuda a saber quién tiene que actuar. Un basural de un barrio puede tratarlo el municipio, una cuenca compartida requiere que varios gobiernos coordinen, y los gases que se acumulan en la atmósfera necesitan compromisos entre países de todo el mundo."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "El alcance cambia.",
+                  "También quién responde."
+                ]
+              }
+            ]
+          }
+        ],
+        "recuerda": [
+          {
+            "concepto": "Napa",
+            "definicion": "Es el agua que se encuentra bajo la tierra y que puede extraerse mediante pozos.",
+            "ejemplo": "agua de un pozo"
+          },
+          {
+            "concepto": "Basural",
+            "definicion": "Es un lugar donde se arroja basura sin los cuidados necesarios para proteger el ambiente.",
+            "ejemplo": "residuos a cielo abierto"
+          },
+          {
+            "concepto": "Saneamiento",
+            "definicion": "Es el conjunto de obras y acciones para tratar los desechos y cuidar la salud.",
+            "ejemplo": "una planta de tratamiento"
+          },
+          {
+            "concepto": "Lluvia ácida",
+            "definicion": "Es la lluvia que arrastra sustancias contaminantes del aire y puede dañar plantas y edificios.",
+            "ejemplo": "bosques dañados"
+          }
+        ]
+      },
+      "carpeta_nivel": [
+        "aplicar",
+        "aplicar",
+        "analizar",
+        "error"
+      ]
+    },
+    "3": {
+      "objetivo": "Vas a explicar cómo funciona el efecto invernadero, por qué se refuerza y qué consecuencias tiene el cambio climático.",
+      "vas_a_ver": [
+        "El efecto invernadero",
+        "Causas del cambio climático",
+        "Consecuencias",
+        "Fenómenos extremos"
+      ],
+      "secciones": [
+        {
+          "etapa": 1,
+          "titulo": "El efecto invernadero",
+          "bloques": [
+            {
+              "tipo": "definicion",
+              "titulo": "Efecto invernadero",
+              "texto": "Proceso por el cual ciertos gases de la atmósfera retienen parte del calor y mantienen templada la Tierra."
+            },
+            {
+              "tipo": "parrafo",
+              "texto": "El efecto invernadero natural es necesario para la vida. El problema es que la actividad humana lo <b>refuerza</b>."
+            }
+          ]
+        },
+        {
+          "etapa": 1,
+          "titulo": "Causas",
+          "bloques": [
+            {
+              "tipo": "tabla",
+              "titulo": "Qué aumenta los gases",
+              "columnas": [
+                "Actividad",
+                "Gas"
+              ],
+              "filas": [
+                [
+                  "Quemar petróleo, gas y carbón",
+                  "Dióxido de carbono"
+                ],
+                [
+                  "Deforestar",
+                  "Menos árboles que absorban CO₂"
+                ],
+                [
+                  "Ganadería y arrozales",
+                  "Metano"
+                ]
+              ],
+              "iguales": true
+            },
+            {
+              "tipo": "parrafo",
+              "texto": "Desde la era preindustrial, la temperatura media del planeta subió alrededor de 1 °C."
+            }
+          ]
+        },
+        {
+          "etapa": 2,
+          "titulo": "Consecuencias",
+          "bloques": [
+            {
+              "tipo": "tabla",
+              "titulo": "Efectos",
+              "columnas": [
+                "Efecto",
+                "Por qué ocurre"
+              ],
+              "filas": [
+                [
+                  "Deshielo de glaciares",
+                  "Más calor"
+                ],
+                [
+                  "Suba del nivel del mar",
+                  "El hielo derretido y el agua que se dilata"
+                ],
+                [
+                  "Sequías e inundaciones",
+                  "Cambian las lluvias"
+                ],
+                [
+                  "Olas de calor",
+                  "Temperaturas más altas"
+                ]
+              ],
+              "iguales": true
+            }
+          ]
+        },
+        {
+          "etapa": 2,
+          "titulo": "En nuestra región",
+          "bloques": [
+            {
+              "tipo": "parrafo",
+              "texto": "En la Argentina, el cambio climático se nota en sequías largas en el campo, inundaciones en el litoral y retroceso de glaciares de la cordillera.",
+              "neutro": {
+                "texto": "En América Latina, el cambio climático se nota en sequías largas en el campo, inundaciones en zonas bajas y retroceso de glaciares de la cordillera de los Andes."
+              }
+            }
+          ]
+        }
+      ],
+      "ejemplo_completo": {
+        "titulo": "encadenar",
+        "planteo": "¿Cómo puede el deshielo afectar a una ciudad costera?",
+        "pasos": [
+          "Los glaciares y el hielo se derriten.",
+          "Sube el nivel del mar.",
+          "Las costas bajas se inundan más."
+        ]
+      },
+      "ejemplo_incompleto": {
+        "titulo": "completar",
+        "planteo": "Completá.",
+        "pasos": [
+          "El gas principal que aumenta el efecto invernadero es el ___ de carbono.",
+          "Una ___ es un período largo sin lluvias."
+        ]
+      },
+      "ejemplo_solo": {
+        "titulo": "tu turno",
+        "planteo": "Escribí una causa y una consecuencia del cambio climático."
+      },
+      "tip": {
+        "titulo": "Natural no es el problema",
+        "texto": "El efecto invernadero natural es bueno; lo que daña es el exceso de gases que agregamos."
+      },
+      "ojo": [
+        "Creer que el efecto invernadero es siempre malo.",
+        "Confundir el tiempo de hoy con el cambio climático."
+      ],
+      "resumen": [
+        {
+          "titulo": "Invernadero",
+          "texto": "Retiene calor."
+        },
+        {
+          "titulo": "Causas",
+          "texto": "Combustibles y deforestación."
+        },
+        {
+          "titulo": "Efectos",
+          "texto": "Deshielo, sequías, olas de calor."
+        },
+        {
+          "titulo": "Meta",
+          "texto": "Reducir los gases."
+        }
+      ],
+      "glosario": [
+        {
+          "palabra": "Efecto invernadero",
+          "significado": "Retención de calor por gases de la atmósfera."
+        },
+        {
+          "palabra": "Cambio climático",
+          "significado": "Cambio del clima del planeta a largo plazo."
+        },
+        {
+          "palabra": "Sequía",
+          "significado": "Período largo sin lluvias."
+        },
+        {
+          "palabra": "Metano",
+          "significado": "Gas que aumenta el efecto invernadero."
+        }
+      ],
+      "carpeta": [
+        "Una ciudad construye defensas porque las inundaciones son cada vez más fuertes. ¿Es una medida de mitigación o de adaptación?",
+        "Un país reemplaza centrales de carbón por parques eólicos para emitir menos gases. ¿Es una medida de mitigación o de adaptación?",
+        "La temperatura media estaba 0,2 grados sobre la referencia y llegó a 1,2 grados sobre ella. ¿Cuántos grados aumentó?",
+        "Una ciudad instala techos verdes y arbolado para reducir el calor que sufren sus habitantes durante olas de calor más frecuentes. ¿La medida es principalmente de mitigación o de adaptación? ¿Por qué?"
+      ],
+      "respuestas_carpeta": [
+        [
+          "adaptacion",
+          "adaptación",
+          "de adaptación",
+          "de adaptacion"
+        ],
+        [
+          "mitigacion",
+          "mitigación",
+          "de mitigación",
+          "de mitigacion"
+        ],
+        [
+          "1",
+          "un",
+          "uno"
+        ],
+        [
+          "adaptacion porque reduce la vulnerabilidad frente a los efectos del cambio climatico",
+          "adaptación, porque ayuda a enfrentar el calor",
+          "adaptacion; protege a la poblacion de sus efectos"
+        ]
+      ],
+      "soluciones": {
+        "incompleto": "Dióxido. Sequía.",
+        "solo": "Causa: quemar combustibles. Consecuencia: deshielo.",
+        "carpeta": [
+          "Adaptación.",
+          "Mitigación.",
+          "1 grado.",
+          "Es una medida de adaptación: busca reducir la vulnerabilidad de la población frente a los efectos del cambio climático, en este caso el calor extremo."
+        ]
+      },
+      "leccion": {
+        "temas": [
+          {
+            "titulo": "El efecto invernadero",
+            "ejemplo": {
+              "motor": "invernadero",
+              "p": {}
+            },
+            "ejercicio": {
+              "motor": "invernadero_x",
+              "p": {}
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Efecto invernadero",
+                "texto": "Es lo que ocurre cuando algunos gases del aire no dejan escapar de inmediato toda la energía que devuelve la superficie."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "Gracias a este fenómeno, que existe desde mucho antes de las fábricas, la superficie conserva un abrigo que permite vivir en ella. La dificultad surge cuando las sociedades agregan enormes cantidades de esos gases: el abrigo se vuelve más grueso y los promedios de temperatura aumentan."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Es natural.",
+                  "Hoy está reforzado."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "El carbono se mueve",
+            "ejemplo": {
+              "motor": "ciclo",
+              "p": {
+                "ciclo": "carbono"
+              }
+            },
+            "ejercicio": {
+              "motor": "unir_x",
+              "p": {
+                "consigna": "Uní cada proceso con lo que pasa con el carbono.",
+                "items": [
+                  {
+                    "pares": [
+                      [
+                        "Fotosíntesis",
+                        "las plantas lo toman del aire"
+                      ],
+                      [
+                        "Respiración",
+                        "los seres vivos lo devuelven"
+                      ],
+                      [
+                        "Combustión",
+                        "al quemar se libera al aire"
+                      ],
+                      [
+                        "Descomposición",
+                        "se libera desde restos muertos"
+                      ]
+                    ]
+                  }
+                ]
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Ciclo del carbono",
+                "texto": "Es el recorrido por el cual el carbono pasa entre el aire, los seres vivos, el suelo y los océanos."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "Las plantas toman dióxido de carbono para crecer y los seres vivos lo devuelven al respirar y descomponerse. Quemar combustibles fósiles agrega carbono que estuvo guardado bajo tierra millones de años, y talar bosques reduce la cantidad de árboles que lo absorben."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Quemar suma gas.",
+                  "Talar reduce la absorción."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "Consecuencias",
+            "ejemplo": {
+              "motor": "consecuencias_clima",
+              "p": {}
+            },
+            "ejercicio": {
+              "motor": "elegir_x",
+              "p": {
+                "consigna": "Elegí la respuesta correcta.",
+                "items": [
+                  {
+                    "cons": "¿Por qué sube el nivel del mar?",
+                    "ops": [
+                      "Se derrite hielo de tierra y el agua se dilata",
+                      "Llueve solamente sobre el mar",
+                      "El fondo del mar desaparece"
+                    ],
+                    "ayuda": "Son dos causas ligadas al calor."
+                  },
+                  {
+                    "cons": "¿Qué efecto se relaciona con el cambio climático?",
+                    "ops": [
+                      "Olas de calor más intensas",
+                      "Días más largos",
+                      "Menos gravedad"
+                    ],
+                    "ayuda": "Pensá en la temperatura."
+                  }
+                ]
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Cambio climático",
+                "texto": "Es la modificación del clima que se mantiene durante décadas y que hoy se debe sobre todo a actividades humanas."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "Un aumento que parece pequeño altera el funcionamiento de todo el sistema. Los glaciares retroceden, el nivel del mar sube y cambian las lluvias, con sequías en unos lugares e inundaciones en otros. En la Argentina esto se nota en el campo, el litoral y la cordillera.",
+                "neutro": {
+                  "texto": "Un aumento que parece pequeño altera el funcionamiento de todo el sistema. Los glaciares retroceden, el nivel del mar sube y cambian las lluvias, con sequías en unos lugares e inundaciones en otros. En América Latina esto se nota en el campo, las zonas bajas y la cordillera."
+                }
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Sube la temperatura.",
+                  "Cambian las lluvias."
+                ]
+              }
+            ]
+          }
+        ],
+        "recuerda": [
+          {
+            "concepto": "Metano",
+            "definicion": "Es un gas de efecto invernadero que producen, entre otras fuentes, el ganado y los arrozales.",
+            "ejemplo": "la digestión de las vacas"
+          },
+          {
+            "concepto": "Temperatura media",
+            "definicion": "Es el valor que resume muchas mediciones de temperatura tomadas en distintos momentos y lugares.",
+            "ejemplo": "promedio anual"
+          },
+          {
+            "concepto": "Mitigación",
+            "definicion": "Es el conjunto de acciones que buscan reducir las causas del cambio climático.",
+            "ejemplo": "emitir menos gases"
+          },
+          {
+            "concepto": "Adaptación",
+            "definicion": "Es prepararse para convivir con los efectos del cambio climático y reducir los daños.",
+            "ejemplo": "obras contra inundaciones"
+          }
+        ]
+      },
+      "carpeta_nivel": [
+        "aplicar",
+        "aplicar",
+        "analizar",
+        "error"
+      ]
+    },
+    "4": {
+      "objetivo": "Vas a reconocer los acuerdos internacionales, las leyes y las acciones comunitarias que protegen el ambiente.",
+      "vas_a_ver": [
+        "Las cumbres mundiales",
+        "Leyes nacionales",
+        "Acciones de la comunidad",
+        "Qué puedo hacer yo"
+      ],
+      "secciones": [
+        {
+          "etapa": 1,
+          "titulo": "Las cumbres",
+          "bloques": [
+            {
+              "tipo": "tabla",
+              "titulo": "Hitos mundiales",
+              "columnas": [
+                "Año",
+                "Hito",
+                "Qué buscó"
+              ],
+              "filas": [
+                [
+                  "1992",
+                  "Cumbre de la Tierra, Río de Janeiro",
+                  "Convención sobre el cambio climático y la biodiversidad"
+                ],
+                [
+                  "1997",
+                  "Protocolo de Kioto",
+                  "Reducir las emisiones de los países desarrollados"
+                ],
+                [
+                  "2015",
+                  "Acuerdo de París",
+                  "Limitar el aumento de la temperatura muy por debajo de 2 °C"
+                ]
+              ],
+              "iguales": true
+            }
+          ]
+        },
+        {
+          "etapa": 1,
+          "titulo": "Leyes nacionales",
+          "bloques": [
+            {
+              "tipo": "parrafo",
+              "texto": "Cada país tiene sus propias leyes. En la Argentina, la Ley de Bosques Nativos (2007) ordena dónde se puede y dónde no desmontar, y la Ley de Glaciares (2010) los protege.",
+              "neutro": {
+                "texto": "Cada país tiene sus propias leyes. Muchos protegen los bosques y los glaciares y ordenan dónde se puede y dónde no desmontar o explotar recursos."
+              }
+            }
+          ]
+        },
+        {
+          "etapa": 2,
+          "titulo": "La comunidad",
+          "bloques": [
+            {
+              "tipo": "tabla",
+              "titulo": "Acciones locales",
+              "columnas": [
+                "Acción",
+                "Para qué"
+              ],
+              "filas": [
+                [
+                  "Separar residuos",
+                  "Reducir la basura"
+                ],
+                [
+                  "Reforestar",
+                  "Recuperar suelos y absorber CO₂"
+                ],
+                [
+                  "Huertas comunitarias",
+                  "Alimentos locales"
+                ],
+                [
+                  "Participar en consultas y audiencias",
+                  "Decidir sobre el ambiente"
+                ]
+              ],
+              "iguales": true
+            }
+          ]
+        },
+        {
+          "etapa": 2,
+          "titulo": "Y yo",
+          "bloques": [
+            {
+              "tipo": "parrafo",
+              "texto": "Las grandes decisiones se toman en cumbres y gobiernos, pero muchas acciones empiezan en el barrio: la escuela, el club o la plaza. Lo local y lo global se conectan."
+            }
+          ]
+        }
+      ],
+      "ejemplo_completo": {
+        "titulo": "relacionar",
+        "planteo": "¿Un acuerdo mundial alcanza sin acciones locales?",
+        "pasos": [
+          "Los países firman metas.",
+          "Las comunidades y las personas las cumplen con sus decisiones.",
+          "Se necesitan las dos escalas."
+        ]
+      },
+      "ejemplo_incompleto": {
+        "titulo": "completar",
+        "planteo": "Completá.",
+        "pasos": [
+          "La Cumbre de la Tierra de 1992 fue en ___ de Janeiro.",
+          "El acuerdo de 2015 que busca limitar el aumento de temperatura es el Acuerdo de ___ ."
+        ]
+      },
+      "ejemplo_solo": {
+        "titulo": "tu turno",
+        "planteo": "Proponé una acción para tu escuela o barrio que cuide el ambiente."
+      },
+      "tip": {
+        "titulo": "Pensá global, actuá local",
+        "texto": "Lo que se decide en una cumbre se concreta en cada barrio: empezá por lo que tenés cerca."
+      },
+      "ojo": [
+        "Creer que solo los gobiernos pueden hacer algo.",
+        "Pensar que una acción chica no suma."
+      ],
+      "resumen": [
+        {
+          "titulo": "Cumbres",
+          "texto": "Río 1992, Kioto 1997, París 2015."
+        },
+        {
+          "titulo": "Leyes",
+          "texto": "Cada país tiene las suyas."
+        },
+        {
+          "titulo": "Comunidad",
+          "texto": "Reciclar, reforestar."
+        },
+        {
+          "titulo": "Escalas",
+          "texto": "Lo local y lo global se unen."
+        }
+      ],
+      "glosario": [
+        {
+          "palabra": "Acuerdo",
+          "significado": "Compromiso entre países."
+        },
+        {
+          "palabra": "Reforestar",
+          "significado": "Plantar árboles donde se talaron."
+        },
+        {
+          "palabra": "Emisiones",
+          "significado": "Gases que se liberan a la atmósfera."
+        },
+        {
+          "palabra": "Participación",
+          "significado": "Intervenir en las decisiones."
+        }
+      ],
+      "carpeta": [
+        "Antes de aprobar una gran obra, se convoca una reunión abierta para que la población opine. ¿Cómo se llama esa reunión?",
+        "En 2015 muchos países se comprometieron en una ciudad europea a limitar el calentamiento del planeta. ¿En qué ciudad fue?",
+        "La Cumbre de la Tierra se hizo en 1992 y el Acuerdo de París se firmó en 2015. ¿Cuántos años pasaron entre ambos?",
+        "Una comunidad detecta que un arroyo recibe residuos de un establecimiento. Además de contar con una ley que prohíbe esa descarga, ¿qué dos acciones concretas permitirían que la norma se cumpla?"
+      ],
+      "respuestas_carpeta": [
+        [
+          "audiencia publica",
+          "audiencia pública",
+          "una audiencia pública",
+          "audiencia"
+        ],
+        [
+          "paris",
+          "parís",
+          "en parís",
+          "en paris"
+        ],
+        [
+          "23"
+        ],
+        [
+          "inspecciones y sanciones",
+          "control e inspecciones, y sanciones si corresponde",
+          "monitorear el agua y fiscalizar al establecimiento"
+        ]
+      ],
+      "soluciones": {
+        "incompleto": "Río. París.",
+        "solo": "Respuesta personal: una acción, como separar residuos.",
+        "carpeta": [
+          "Audiencia pública.",
+          "En París.",
+          "23 años.",
+          "Por ejemplo, realizar inspecciones y monitorear la calidad del agua, además de aplicar sanciones cuando se compruebe un incumplimiento."
+        ]
+      },
+      "leccion": {
+        "temas": [
+          {
+            "titulo": "Acuerdos mundiales",
+            "ejemplo": {
+              "motor": "acuerdos_clima",
+              "p": {}
+            },
+            "ejercicio": {
+              "motor": "unir_x",
+              "p": {
+                "consigna": "Uní cada acuerdo con lo que trató o buscó.",
+                "items": [
+                  {
+                    "pares": [
+                      [
+                        "Cumbre de la Tierra de Río",
+                        "tratar juntos clima y biodiversidad"
+                      ],
+                      [
+                        "Protocolo de Kioto",
+                        "metas para países desarrollados"
+                      ],
+                      [
+                        "Acuerdo de París",
+                        "quedar muy por debajo de 2 grados"
+                      ]
+                    ]
+                  }
+                ]
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Acuerdo internacional",
+                "texto": "Es un compromiso entre varios países para actuar frente a un problema que ninguno puede resolver solo."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "En 1992 los países discutieron en Río de Janeiro cómo cuidar el clima y la biodiversidad. El Protocolo de Kioto fijó metas de reducción para países desarrollados, y el Acuerdo de París buscó que el calentamiento quede muy por debajo de los dos grados."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Problemas compartidos.",
+                  "Compromisos entre países."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "Leyes que protegen",
+            "ejemplo": {
+              "motor": "esquema",
+              "p": {
+                "items": [
+                  {
+                    "nombre": "Leyes ambientales argentinas",
+                    "cols": [
+                      "Ley",
+                      "Año",
+                      "Qué protege"
+                    ],
+                    "filas": [
+                      [
+                        "Bosques Nativos",
+                        "2007",
+                        "ordena dónde se puede desmontar"
+                      ],
+                      [
+                        "Glaciares",
+                        "2010",
+                        "cuida reservas de agua"
+                      ]
+                    ],
+                    "cierre": "Una ley sirve si además se controla que se cumpla."
+                  }
+                ]
+              }
+            },
+            "ejercicio": {
+              "motor": "elegir_x",
+              "p": {
+                "consigna": "Elegí la respuesta correcta.",
+                "items": [
+                  {
+                    "cons": "¿Qué hace falta además de aprobar una ley ambiental?",
+                    "ops": [
+                      "Controlar que se cumpla",
+                      "Guardarla sin difundirla",
+                      "Esperar que nadie la lea"
+                    ],
+                    "ayuda": "Pensá en la práctica."
+                  },
+                  {
+                    "cons": "¿Qué puede ordenar una ley de bosques?",
+                    "ops": [
+                      "Dónde se permite desmontar y dónde no",
+                      "Cuánto llueve cada año",
+                      "La altura de las montañas"
+                    ],
+                    "ayuda": "Una ley regula actividades."
+                  }
+                ]
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Ley ambiental",
+                "texto": "Es una norma obligatoria que regula actividades para proteger el ambiente y la salud de las personas."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "Cada país dicta sus propias normas. En la Argentina, la ley de Bosques Nativos ordena el uso de esos bosques y la ley de Glaciares protege reservas de agua. Para que tengan efecto, el Estado tiene que controlar y la población necesita conocerlas.",
+                "neutro": {
+                  "texto": "Cada país dicta sus propias normas. Muchos tienen leyes que ordenan el uso de los bosques y otras que protegen reservas de agua como los glaciares. Para que tengan efecto, el Estado tiene que controlar que se cumplan y la población necesita conocerlas bien."
+                }
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Obligan a cumplir.",
+                  "Necesitan control."
+                ]
+              }
+            ],
+            "neutro": {
+              "ejemplo": {
+                "motor": "esquema",
+                "p": {
+                  "items": [
+                    {
+                      "nombre": "Qué pueden proteger las leyes",
+                      "cols": [
+                        "Tema",
+                        "Qué regula",
+                        "Qué cuida"
+                      ],
+                      "filas": [
+                        [
+                          "Bosques",
+                          "dónde se puede desmontar",
+                          "suelos y especies"
+                        ],
+                        [
+                          "Glaciares",
+                          "qué actividades se permiten",
+                          "reservas de agua"
+                        ]
+                      ],
+                      "cierre": "Una ley sirve si además se controla que se cumpla."
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "titulo": "Actuar en el barrio",
+            "ejemplo": {
+              "motor": "recorrido",
+              "p": {
+                "items": [
+                  {
+                    "nombre": "De un problema a una acción",
+                    "ficha": "🙋",
+                    "est": [
+                      [
+                        "Observar",
+                        "👀",
+                        "el grupo reconoce un problema de su entorno",
+                        "problema detectado"
+                      ],
+                      [
+                        "Investigar",
+                        "🔎",
+                        "busca causas y datos confiables",
+                        "problema con datos"
+                      ],
+                      [
+                        "Proponer",
+                        "💡",
+                        "piensa soluciones posibles",
+                        "propuesta armada"
+                      ],
+                      [
+                        "Participar",
+                        "🗣️",
+                        "presenta la propuesta a quienes deciden",
+                        "propuesta presentada"
+                      ],
+                      [
+                        "Evaluar",
+                        "✅",
+                        "revisa si la acción dio resultado",
+                        "resultado revisado"
+                      ]
+                    ]
+                  }
+                ]
+              }
+            },
+            "ejercicio": {
+              "motor": "clasificar_x",
+              "p": {
+                "consigna": "¿Es una acción personal o una acción colectiva?",
+                "items": [
+                  [
+                    "Cerrar la canilla al cepillarte",
+                    0
+                  ],
+                  [
+                    "Apagar la luz al salir",
+                    0
+                  ],
+                  [
+                    "Llevar tu propia botella",
+                    0
+                  ],
+                  [
+                    "Organizar una huerta del barrio",
+                    1
+                  ],
+                  [
+                    "Presentar un pedido vecinal al municipio",
+                    1
+                  ],
+                  [
+                    "Hacer una jornada de reforestación",
+                    1
+                  ]
+                ],
+                "cajas": [
+                  "Personal",
+                  "Colectiva"
+                ],
+                "cuantos": 6
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Participación ciudadana",
+                "texto": "Es la intervención de las personas en los asuntos comunes, aportando ideas, información y reclamos."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "Las grandes decisiones se toman en gobiernos y cumbres, pero muchas mejoras empiezan cerca. Un grupo que observa, junta datos y presenta una propuesta puede lograr cambios en la escuela o la plaza, y además aprende a controlar lo que prometen las autoridades."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Personal: la hace una persona sola.",
+                  "Colectiva: se hace en grupo, con datos."
+                ]
+              }
+            ]
+          }
+        ],
+        "recuerda": [
+          {
+            "concepto": "Cumbre",
+            "definicion": "Es una reunión en la que representantes de muchos países tratan un tema de importancia.",
+            "ejemplo": "cumbre sobre el clima"
+          },
+          {
+            "concepto": "Audiencia pública",
+            "definicion": "Es una reunión abierta donde la población puede opinar antes de una decisión importante.",
+            "ejemplo": "antes de una gran obra"
+          },
+          {
+            "concepto": "Reforestar",
+            "definicion": "Es volver a plantar árboles en un lugar donde se habían perdido por distintas causas.",
+            "ejemplo": "plantar especies nativas"
+          },
+          {
+            "concepto": "Biodiversidad",
+            "definicion": "Es la variedad de seres vivos y de relaciones que existen en un lugar o en el planeta.",
+            "ejemplo": "especies de un bosque"
+          }
+        ]
+      },
+      "carpeta_nivel": [
+        "aplicar",
+        "aplicar",
+        "analizar",
+        "error"
+      ]
+    }
+  },
+  "act": {
+    "1": [
+      {
+        "t": "classify",
+        "p": "[[arbol:La erosión acelerada del suelo]] Clasificá cada idea.",
+        "o": {
+          "elementos": [
+            "Quitar la vegetación",
+            "Pérdida de la capa fértil",
+            "Cosechas más pobres",
+            "Poner demasiados animales en un campo"
+          ],
+          "categorias": [
+            "Causa",
+            "Consecuencia"
+          ]
+        },
+        "r": {
+          "categorias": {
+            "Quitar la vegetación": "Causa",
+            "Poner demasiados animales en un campo": "Causa",
+            "Pérdida de la capa fértil": "Consecuencia",
+            "Cosechas más pobres": "Consecuencia"
+          }
+        },
+        "e": "Qué la provoca y qué trae.",
+        "n": "analizar"
+      },
+      {
+        "t": "matching",
+        "p": "[[memorama]] Uní cada palabra con su pista.",
+        "o": {
+          "izquierda": [
+            "Erosión",
+            "Siembra directa",
+            "Rotación",
+            "Sobrepastoreo"
+          ],
+          "derecha": [
+            "arrastre del suelo",
+            "sembrar sin arar",
+            "alternar cultivos",
+            "demasiados animales"
+          ]
+        },
+        "r": {
+          "pares": {
+            "Erosión": "arrastre del suelo",
+            "Siembra directa": "sembrar sin arar",
+            "Rotación": "alternar cultivos",
+            "Sobrepastoreo": "demasiados animales"
+          }
+        },
+        "e": "Pensá en cada práctica.",
+        "n": "aplicar"
+      },
+      {
+        "t": "true_false",
+        "p": "El suelo que se pierde en una tormenta se vuelve a formar en pocas semanas.",
+        "o": [
+          "Verdadero",
+          "Falso"
+        ],
+        "r": {
+          "correcta": "Falso"
+        },
+        "e": "Se forma muy lentamente.",
+        "n": "error"
+      },
+      {
+        "t": "multiple_choice",
+        "p": "En una ladera sin plantas llueve fuerte. ¿Qué ayudaría a que se pierda menos suelo?",
+        "o": [
+          "Mantenerla cubierta con vegetación",
+          "Quitar también las raíces",
+          "Arar siguiendo la bajada"
+        ],
+        "r": {
+          "correcta": "Mantenerla cubierta con vegetación"
+        },
+        "e": "La cobertura protege.",
+        "n": "aplicar"
+      }
+    ],
+    "2": [
+      {
+        "t": "classify",
+        "p": "[[esquema]] Completá el esquema de la contaminación.",
+        "o": {
+          "elementos": [
+            "Humo de quemas",
+            "Aguas servidas en un arroyo",
+            "Gases de una chimenea",
+            "Basural a cielo abierto"
+          ],
+          "categorias": [
+            "Aire",
+            "Agua",
+            "Tierra"
+          ]
+        },
+        "r": {
+          "categorias": {
+            "Humo de quemas": "Aire",
+            "Aguas servidas en un arroyo": "Agua",
+            "Basural a cielo abierto": "Tierra",
+            "Gases de una chimenea": "Aire"
+          }
+        },
+        "e": "Dónde cae primero.",
+        "n": "aplicar"
+      },
+      {
+        "t": "ordering",
+        "p": "[[etapas]] Ordená lo que le pasa a un río al cruzar una ciudad.",
+        "o": [
+          "Recibe descargas de fábricas",
+          "Llega con pocos residuos",
+          "Se suman aguas de las cloacas",
+          "Sale de la ciudad muy contaminado"
+        ],
+        "r": {
+          "orden": [
+            "Llega con pocos residuos",
+            "Recibe descargas de fábricas",
+            "Se suman aguas de las cloacas",
+            "Sale de la ciudad muy contaminado"
+          ]
+        },
+        "e": "Seguí el agua río abajo.",
+        "n": "aplicar"
+      },
+      {
+        "t": "multiple_choice",
+        "p": "Una cuenca contaminada atraviesa tres provincias. ¿De qué escala es el problema?",
+        "o": [
+          "Regional",
+          "Local",
+          "Global"
+        ],
+        "r": {
+          "correcta": "Regional"
+        },
+        "e": "Abarca un área grande compartida.",
+        "n": "aplicar"
+      },
+      {
+        "t": "keywords",
+        "p": "Un basural está cerca de un arroyo. Explicá cómo podría llegar la contaminación al agua y qué harías.",
+        "o": {
+          "ayuda": "Pensá en la lluvia y en una solución."
+        },
+        "r": {
+          "grupos": [
             [
-             "Bosques",
-             "dónde se puede desmontar",
-             "suelos y especies"
+              "lluvia",
+              "arrastr",
+              "filtr",
+              "napa",
+              "escurr"
             ],
             [
-             "Glaciares",
-             "qué actividades se permiten",
-             "reservas de agua"
+              "limpi",
+              "cerrar",
+              "trasladar",
+              "separar",
+              "tratar",
+              "reclam",
+              "municip",
+              "sacar"
             ]
-           ],
-           "cierre": "Una ley sirve si además se controla que se cumpla."
-          }
-         ]
-        }
-       }
+          ],
+          "minimo": 2
+        },
+        "e": "La lluvia arrastra o filtra residuos; hay que actuar sobre el basural.",
+        "n": "analizar"
       }
-     },
-     {
-      "titulo": "Actuar en el barrio",
-      "ejemplo": {
-       "motor": "recorrido",
-       "p": {
-        "items": [
-         {
-          "nombre": "De un problema a una acción",
-          "ficha": "🙋",
-          "est": [
-           [
-            "Observar",
-            "👀",
-            "el grupo reconoce un problema de su entorno",
-            "problema detectado"
-           ],
-           [
-            "Investigar",
-            "🔎",
-            "busca causas y datos confiables",
-            "problema con datos"
-           ],
-           [
-            "Proponer",
-            "💡",
-            "piensa soluciones posibles",
-            "propuesta armada"
-           ],
-           [
-            "Participar",
-            "🗣️",
-            "presenta la propuesta a quienes deciden",
-            "propuesta presentada"
-           ],
-           [
-            "Evaluar",
-            "✅",
-            "revisa si la acción dio resultado",
-            "resultado revisado"
-           ]
+    ],
+    "3": [
+      {
+        "t": "numeric",
+        "p": "[[recta:0:2:0,1]] La temperatura media subió de 0,5 a 1,2 grados por encima del valor de referencia. Marcá cuánto aumentó.",
+        "o": {},
+        "r": {
+          "acepta": [
+            0.7
           ]
-         }
-        ]
-       }
+        },
+        "e": "1,2 menos 0,5.",
+        "n": "aplicar"
       },
-      "ejercicio": {
-       "motor": "clasificar_x",
-       "p": {
-        "consigna": "¿Es una acción personal o una acción colectiva?",
-        "items": [
-         [
-          "Cerrar la canilla al cepillarte",
-          0
-         ],
-         [
-          "Apagar la luz al salir",
-          0
-         ],
-         [
-          "Llevar tu propia botella",
-          0
-         ],
-         [
+      {
+        "t": "classify",
+        "p": "[[esquema]] ¿La acción es de mitigación o de adaptación?",
+        "o": {
+          "elementos": [
+            "Usar energía del viento",
+            "Construir defensas contra inundaciones",
+            "Reforestar para absorber gas",
+            "Sembrar variedades que resisten la sequía"
+          ],
+          "categorias": [
+            "Mitigación",
+            "Adaptación"
+          ]
+        },
+        "r": {
+          "categorias": {
+            "Usar energía del viento": "Mitigación",
+            "Construir defensas contra inundaciones": "Adaptación",
+            "Reforestar para absorber gas": "Mitigación",
+            "Sembrar variedades que resisten la sequía": "Adaptación"
+          }
+        },
+        "e": "Reducir la causa o prepararse para el efecto.",
+        "n": "analizar"
+      },
+      {
+        "t": "fill_blank",
+        "p": "El gas que se libera al quemar combustibles fósiles y retiene calor es el dióxido de ___.",
+        "r": {
+          "huecos": [
+            [
+              "carbono"
+            ]
+          ]
+        },
+        "e": "Es el principal que sumamos.",
+        "n": "aplicar"
+      },
+      {
+        "t": "multiple_choice",
+        "p": "Mora dice que el efecto invernadero es siempre malo y que habría que eliminarlo. ¿Qué le responderías?",
+        "o": [
+          "El natural es necesario para la vida",
+          "Que sí, sobra por completo",
+          "Que no existe ningún efecto"
+        ],
+        "r": {
+          "correcta": "El natural es necesario para la vida"
+        },
+        "e": "El problema es reforzarlo.",
+        "n": "error"
+      }
+    ],
+    "4": [
+      {
+        "t": "ordering",
+        "p": "[[cronologia]] Ordená los acuerdos.",
+        "o": [
+          "Protocolo de Montreal (1987)",
+          "Protocolo de Kioto (1997)",
+          "Cumbre de la Tierra (1992)",
+          "Acuerdo de París (2015)"
+        ],
+        "r": {
+          "orden": [
+            "Protocolo de Montreal (1987)",
+            "Cumbre de la Tierra (1992)",
+            "Protocolo de Kioto (1997)",
+            "Acuerdo de París (2015)"
+          ]
+        },
+        "e": "Mirá los años.",
+        "n": "aplicar"
+      },
+      {
+        "t": "keywords",
+        "p": "[[dilema]] En tu barrio quieren cortar árboles para hacer un estacionamiento. ¿Qué postura tomás? Justificá y proponé cómo participar.",
+        "o": {
+          "ayuda": "Dá un motivo y una forma de participar."
+        },
+        "r": {
+          "grupos": [
+            [
+              "árbol",
+              "arbol",
+              "sombra",
+              "aire",
+              "ambiente",
+              "auto",
+              "estacion",
+              "espacio"
+            ],
+            [
+              "reunión",
+              "reunion",
+              "audiencia",
+              "carta",
+              "firma",
+              "pedido",
+              "vecin",
+              "particip",
+              "municip",
+              "propon"
+            ]
+          ],
+          "minimo": 2
+        },
+        "e": "Una postura con motivos y una forma de participar.",
+        "n": "analizar"
+      },
+      {
+        "t": "multi_select",
+        "p": "Elegí las DOS acciones colectivas.",
+        "o": [
+          "Cerrar tu canilla",
           "Organizar una huerta del barrio",
-          1
-         ],
-         [
-          "Presentar un pedido vecinal al municipio",
-          1
-         ],
-         [
-          "Hacer una jornada de reforestación",
-          1
-         ]
+          "Apagar tu velador",
+          "Presentar un pedido entre vecinos"
         ],
-        "cajas": [
-         "Personal",
-         "Colectiva"
-        ],
-        "cuantos": 6
-       }
+        "r": {
+          "correctas": [
+            "Organizar una huerta del barrio",
+            "Presentar un pedido entre vecinos"
+          ]
+        },
+        "e": "Se hacen con otras personas.",
+        "n": "analizar"
       },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Participación ciudadana",
-        "texto": "Es la intervención de las personas en los asuntos comunes, aportando ideas, información y reclamos."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "Las grandes decisiones se toman en gobiernos y cumbres, pero muchas mejoras empiezan cerca. Un grupo que observa, junta datos y presenta una propuesta puede lograr cambios en la escuela o la plaza, y además aprende a controlar lo que prometen las autoridades."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Personal: la hace una persona sola.",
-         "Colectiva: se hace en grupo, con datos."
-        ]
-       }
-      ]
-     }
+      {
+        "t": "matching",
+        "p": "Uní cada hito con lo que buscó.",
+        "o": {
+          "izquierda": [
+            "Montreal",
+            "Kioto",
+            "París",
+            "Audiencia pública"
+          ],
+          "derecha": [
+            "escuchar a la población",
+            "limitar el calentamiento",
+            "metas de reducción de emisiones",
+            "proteger la capa de ozono"
+          ]
+        },
+        "r": {
+          "pares": {
+            "Montreal": "proteger la capa de ozono",
+            "Kioto": "metas de reducción de emisiones",
+            "París": "limitar el calentamiento",
+            "Audiencia pública": "escuchar a la población"
+          }
+        },
+        "e": "Repasá cada uno.",
+        "n": "aplicar"
+      }
     ],
-    "recuerda": [
-     {
-      "concepto": "Cumbre",
-      "definicion": "Es una reunión en la que representantes de muchos países tratan un tema de importancia.",
-      "ejemplo": "cumbre sobre el clima"
-     },
-     {
-      "concepto": "Audiencia pública",
-      "definicion": "Es una reunión abierta donde la población puede opinar antes de una decisión importante.",
-      "ejemplo": "antes de una gran obra"
-     },
-     {
-      "concepto": "Reforestar",
-      "definicion": "Es volver a plantar árboles en un lugar donde se habían perdido por distintas causas.",
-      "ejemplo": "plantar especies nativas"
-     },
-     {
-      "concepto": "Biodiversidad",
-      "definicion": "Es la variedad de seres vivos y de relaciones que existen en un lugar o en el planeta.",
-      "ejemplo": "especies de un bosque"
-     }
+    "5": [
+      {
+        "t": "multi_select",
+        "p": "[[chequeo]] Un video dice: «¡El cambio climático es un invento! Lo asegura alguien que no da su nombre. ¡Compartilo antes de que lo borren!». Marcá las DOS señales de alerta.",
+        "o": [
+          "Apura para que se comparta",
+          "Es un video",
+          "No se sabe quién lo asegura",
+          "Habla del clima"
+        ],
+        "r": {
+          "correctas": [
+            "No se sabe quién lo asegura",
+            "Apura para que se comparta"
+          ]
+        },
+        "e": "Revisá quién habla y si te presiona.",
+        "n": "analizar"
+      },
+      {
+        "t": "classify",
+        "p": "[[balanza]] Una ciudad quiere sumar carriles para bicicletas. Pesá los argumentos.",
+        "o": {
+          "elementos": [
+            "Quita lugar para estacionar",
+            "Facilita moverse haciendo actividad física",
+            "Requiere gastar en obras",
+            "Puede reducir el humo de los autos"
+          ],
+          "categorias": [
+            "A favor",
+            "En contra"
+          ]
+        },
+        "r": {
+          "categorias": {
+            "Puede reducir el humo de los autos": "A favor",
+            "Facilita moverse haciendo actividad física": "A favor",
+            "Quita lugar para estacionar": "En contra",
+            "Requiere gastar en obras": "En contra"
+          }
+        },
+        "e": "Cada argumento va de un lado.",
+        "n": "analizar"
+      },
+      {
+        "t": "matching",
+        "p": "[[memorama]] Uní cada problema con una respuesta.",
+        "o": {
+          "izquierda": [
+            "Erosión",
+            "Río contaminado",
+            "Más gases en el aire",
+            "Inundaciones"
+          ],
+          "derecha": [
+            "cubrir el suelo",
+            "tratar los desagües",
+            "reducir emisiones",
+            "obras de defensa"
+          ]
+        },
+        "r": {
+          "pares": {
+            "Erosión": "cubrir el suelo",
+            "Río contaminado": "tratar los desagües",
+            "Más gases en el aire": "reducir emisiones",
+            "Inundaciones": "obras de defensa"
+          }
+        },
+        "e": "Pensá qué ataca cada uno.",
+        "n": "aplicar"
+      },
+      {
+        "t": "odd_one_out",
+        "p": "Tres son gases o fuentes de gases de efecto invernadero y uno no. ¿Cuál es el intruso?",
+        "o": [
+          "El metano",
+          "El dióxido de carbono",
+          "Plantar un bosque",
+          "Quemar carbón"
+        ],
+        "r": {
+          "correcta": "Plantar un bosque"
+        },
+        "e": "Los árboles absorben dióxido de carbono.",
+        "n": "analizar"
+      }
     ]
-   },
-   "carpeta_nivel": [
-    "aplicar",
-    "aplicar",
-    "analizar",
-    "error"
-   ]
-  }
- },
- "act": {
-  "1": [
-   {
-    "t": "classify",
-    "p": "[[arbol:La erosión acelerada del suelo]] Clasificá cada idea.",
-    "o": {
-     "elementos": [
-      "Quitar la vegetación",
-      "Pérdida de la capa fértil",
-      "Cosechas más pobres",
-      "Poner demasiados animales en un campo"
-     ],
-     "categorias": [
-      "Causa",
-      "Consecuencia"
-     ]
-    },
-    "r": {
-     "categorias": {
-      "Quitar la vegetación": "Causa",
-      "Poner demasiados animales en un campo": "Causa",
-      "Pérdida de la capa fértil": "Consecuencia",
-      "Cosechas más pobres": "Consecuencia"
-     }
-    },
-    "e": "Qué la provoca y qué trae.",
-    "n": "analizar"
-   },
-   {
-    "t": "matching",
-    "p": "[[memorama]] Uní cada palabra con su pista.",
-    "o": {
-     "izquierda": [
-      "Erosión",
-      "Siembra directa",
-      "Rotación",
-      "Sobrepastoreo"
-     ],
-     "derecha": [
-      "arrastre del suelo",
-      "sembrar sin arar",
-      "alternar cultivos",
-      "demasiados animales"
-     ]
-    },
-    "r": {
-     "pares": {
-      "Erosión": "arrastre del suelo",
-      "Siembra directa": "sembrar sin arar",
-      "Rotación": "alternar cultivos",
-      "Sobrepastoreo": "demasiados animales"
-     }
-    },
-    "e": "Pensá en cada práctica.",
-    "n": "aplicar"
-   },
-   {
-    "t": "true_false",
-    "p": "El suelo que se pierde en una tormenta se vuelve a formar en pocas semanas.",
-    "o": [
-     "Verdadero",
-     "Falso"
+  },
+  "examen": [
+    [
+      1,
+      {
+        "t": "multiple_choice",
+        "p": "¿Cómo se llama el desgaste y arrastre del suelo?",
+        "o": [
+          "Erosión",
+          "Condensación",
+          "Reforestación"
+        ],
+        "r": {
+          "correcta": "Erosión"
+        },
+        "e": "Lo hacen el agua y el viento.",
+        "n": "recordar"
+      }
     ],
-    "r": {
-     "correcta": "Falso"
-    },
-    "e": "Se forma muy lentamente.",
-    "n": "error"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "En una ladera sin plantas llueve fuerte. ¿Qué ayudaría a que se pierda menos suelo?",
-    "o": [
-     "Mantenerla cubierta con vegetación",
-     "Quitar también las raíces",
-     "Arar siguiendo la bajada"
+    [
+      1,
+      {
+        "t": "multi_select",
+        "p": "Elegí las DOS prácticas que cuidan el suelo.",
+        "o": [
+          "Rotación de cultivos",
+          "Desmonte total",
+          "Sobrepastoreo",
+          "Cortinas de árboles"
+        ],
+        "r": {
+          "correctas": [
+            "Rotación de cultivos",
+            "Cortinas de árboles"
+          ]
+        },
+        "e": "Protegen y reponen.",
+        "n": "analizar"
+      }
     ],
-    "r": {
-     "correcta": "Mantenerla cubierta con vegetación"
-    },
-    "e": "La cobertura protege.",
-    "n": "aplicar"
-   }
+    [
+      1,
+      {
+        "t": "keywords",
+        "p": "Explicá por qué una ladera sin vegetación pierde más suelo cuando llueve.",
+        "o": {
+          "ayuda": "Pensá en las raíces y en el agua."
+        },
+        "r": {
+          "grupos": [
+            [
+              "raíz",
+              "raiz",
+              "raíces",
+              "raices",
+              "cubr",
+              "cobertura",
+              "proteg",
+              "sujet"
+            ],
+            [
+              "agua",
+              "lluvia",
+              "arrastr",
+              "gota",
+              "corre"
+            ]
+          ],
+          "minimo": 2
+        },
+        "e": "Nada sujeta ni cubre el suelo y el agua lo arrastra.",
+        "n": "analizar"
+      }
+    ],
+    [
+      2,
+      {
+        "t": "matching",
+        "p": "Uní cada caso con su tipo de contaminación.",
+        "o": {
+          "izquierda": [
+            "Humo de una fábrica",
+            "Desagüe en un río",
+            "Basural",
+            "Bocinas constantes"
+          ],
+          "derecha": [
+            "sonora",
+            "de la tierra",
+            "del agua",
+            "del aire"
+          ]
+        },
+        "r": {
+          "pares": {
+            "Humo de una fábrica": "del aire",
+            "Desagüe en un río": "del agua",
+            "Basural": "de la tierra",
+            "Bocinas constantes": "sonora"
+          }
+        },
+        "e": "Mirá qué se afecta.",
+        "n": "aplicar"
+      }
+    ],
+    [
+      2,
+      {
+        "t": "multiple_choice",
+        "p": "¿Cuál es un problema de escala global?",
+        "o": [
+          "La acumulación de gases en la atmósfera",
+          "Un volquete lleno en una esquina",
+          "Un charco sucio en un patio"
+        ],
+        "r": {
+          "correcta": "La acumulación de gases en la atmósfera"
+        },
+        "e": "Afecta a todo el planeta.",
+        "n": "aplicar"
+      }
+    ],
+    [
+      2,
+      {
+        "t": "true_false",
+        "p": "La contaminación del aire puede terminar afectando el suelo y el agua.",
+        "o": [
+          "Verdadero",
+          "Falso"
+        ],
+        "r": {
+          "correcta": "Verdadero"
+        },
+        "e": "Los ambientes se conectan.",
+        "n": "recordar"
+      }
+    ],
+    [
+      3,
+      {
+        "t": "ordering",
+        "p": "Ordená el recorrido de la energía.",
+        "o": [
+          "Se calienta la superficie",
+          "Llega la luz del Sol",
+          "Los gases retienen una parte",
+          "La superficie emite calor"
+        ],
+        "r": {
+          "orden": [
+            "Llega la luz del Sol",
+            "Se calienta la superficie",
+            "La superficie emite calor",
+            "Los gases retienen una parte"
+          ]
+        },
+        "e": "Empieza en el Sol.",
+        "n": "aplicar"
+      }
+    ],
+    [
+      3,
+      {
+        "t": "fill_blank",
+        "p": "Un gas que produce el ganado y retiene calor es el ___.",
+        "r": {
+          "huecos": [
+            [
+              "metano"
+            ]
+          ]
+        },
+        "e": "No es el dióxido de carbono.",
+        "n": "aplicar"
+      }
+    ],
+    [
+      3,
+      {
+        "t": "multiple_choice",
+        "p": "¿Por qué talar bosques influye en el cambio climático?",
+        "o": [
+          "Quedan menos árboles que absorban gas",
+          "Los árboles fabrican petróleo",
+          "La tala enfría los océanos"
+        ],
+        "r": {
+          "correcta": "Quedan menos árboles que absorban gas"
+        },
+        "e": "Las plantas toman dióxido de carbono.",
+        "n": "analizar"
+      }
+    ],
+    [
+      4,
+      {
+        "t": "multiple_choice",
+        "p": "¿Qué acuerdo de 2015 buscó limitar el calentamiento?",
+        "o": [
+          "El Acuerdo de París",
+          "El Protocolo de Montreal",
+          "El Protocolo de Kioto"
+        ],
+        "r": {
+          "correcta": "El Acuerdo de París"
+        },
+        "e": "Se firmó en 2015.",
+        "n": "recordar"
+      }
+    ],
+    [
+      4,
+      {
+        "t": "classify",
+        "p": "Clasificá cada acción.",
+        "o": {
+          "elementos": [
+            "Cerrar la ducha a tiempo",
+            "Participar en una audiencia con vecinos",
+            "Reutilizar tu bolsa",
+            "Organizar una limpieza vecinal"
+          ],
+          "categorias": [
+            "Personal",
+            "Colectiva"
+          ]
+        },
+        "r": {
+          "categorias": {
+            "Reutilizar tu bolsa": "Personal",
+            "Organizar una limpieza vecinal": "Colectiva",
+            "Cerrar la ducha a tiempo": "Personal",
+            "Participar en una audiencia con vecinos": "Colectiva"
+          }
+        },
+        "e": "Solo o con otros.",
+        "n": "aplicar"
+      }
+    ],
+    [
+      4,
+      {
+        "t": "true_false",
+        "p": "Aprobar una ley alcanza para proteger el ambiente, aunque nadie la controle.",
+        "o": [
+          "Verdadero",
+          "Falso"
+        ],
+        "r": {
+          "correcta": "Falso"
+        },
+        "e": "Hay que hacerla cumplir.",
+        "n": "error"
+      }
+    ],
+    [
+      4,
+      {
+        "t": "ordering",
+        "p": "Ordená cómo actuar ante un problema del barrio.",
+        "o": [
+          "Buscar datos y causas",
+          "Evaluar el resultado",
+          "Proponer una solución",
+          "Observar el problema"
+        ],
+        "r": {
+          "orden": [
+            "Observar el problema",
+            "Buscar datos y causas",
+            "Proponer una solución",
+            "Evaluar el resultado"
+          ]
+        },
+        "e": "Primero entender.",
+        "n": "aplicar"
+      }
+    ]
   ],
-  "2": [
-   {
-    "t": "classify",
-    "p": "[[esquema]] Completá el esquema de la contaminación.",
-    "o": {
-     "elementos": [
-      "Humo de quemas",
-      "Aguas servidas en un arroyo",
-      "Gases de una chimenea",
-      "Basural a cielo abierto"
-     ],
-     "categorias": [
-      "Aire",
-      "Agua",
-      "Tierra"
-     ]
-    },
-    "r": {
-     "categorias": {
-      "Humo de quemas": "Aire",
-      "Aguas servidas en un arroyo": "Agua",
-      "Basural a cielo abierto": "Tierra",
-      "Gases de una chimenea": "Aire"
-     }
-    },
-    "e": "Dónde cae primero.",
-    "n": "aplicar"
-   },
-   {
-    "t": "ordering",
-    "p": "[[etapas]] Ordená lo que le pasa a un río al cruzar una ciudad.",
-    "o": [
-     "Recibe descargas de fábricas",
-     "Llega con pocos residuos",
-     "Se suman aguas de las cloacas",
-     "Sale de la ciudad muy contaminado"
-    ],
-    "r": {
-     "orden": [
-      "Llega con pocos residuos",
-      "Recibe descargas de fábricas",
-      "Se suman aguas de las cloacas",
-      "Sale de la ciudad muy contaminado"
-     ]
-    },
-    "e": "Seguí el agua río abajo.",
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "Una cuenca contaminada atraviesa tres provincias. ¿De qué escala es el problema?",
-    "o": [
-     "Regional",
-     "Local",
-     "Global"
-    ],
-    "r": {
-     "correcta": "Regional"
-    },
-    "e": "Abarca un área grande compartida.",
-    "n": "aplicar"
-   },
-   {
-    "t": "keywords",
-    "p": "Un basural está cerca de un arroyo. Explicá cómo podría llegar la contaminación al agua y qué harías.",
-    "o": {
-     "ayuda": "Pensá en la lluvia y en una solución."
-    },
-    "r": {
-     "grupos": [
-      [
-       "lluvia",
-       "arrastr",
-       "filtr",
-       "napa",
-       "escurr"
-      ],
-      [
-       "limpi",
-       "cerrar",
-       "trasladar",
-       "separar",
-       "tratar",
-       "reclam",
-       "municip",
-       "sacar"
-      ]
-     ],
-     "minimo": 2
-    },
-    "e": "La lluvia arrastra o filtra residuos; hay que actuar sobre el basural.",
-    "n": "analizar"
-   }
-  ],
-  "3": [
-   {
-    "t": "numeric",
-    "p": "[[recta:0:2:0,1]] La temperatura media subió de 0,5 a 1,2 grados por encima del valor de referencia. Marcá cuánto aumentó.",
-    "o": {},
-    "r": {
-     "acepta": [
-      0.7
-     ]
-    },
-    "e": "1,2 menos 0,5.",
-    "n": "aplicar"
-   },
-   {
-    "t": "classify",
-    "p": "[[esquema]] ¿La acción es de mitigación o de adaptación?",
-    "o": {
-     "elementos": [
-      "Usar energía del viento",
-      "Construir defensas contra inundaciones",
-      "Reforestar para absorber gas",
-      "Sembrar variedades que resisten la sequía"
-     ],
-     "categorias": [
-      "Mitigación",
-      "Adaptación"
-     ]
-    },
-    "r": {
-     "categorias": {
-      "Usar energía del viento": "Mitigación",
-      "Construir defensas contra inundaciones": "Adaptación",
-      "Reforestar para absorber gas": "Mitigación",
-      "Sembrar variedades que resisten la sequía": "Adaptación"
-     }
-    },
-    "e": "Reducir la causa o prepararse para el efecto.",
-    "n": "analizar"
-   },
-   {
-    "t": "fill_blank",
-    "p": "El gas que se libera al quemar combustibles fósiles y retiene calor es el dióxido de ___.",
-    "r": {
-     "huecos": [
-      [
-       "carbono"
-      ]
-     ]
-    },
-    "e": "Es el principal que sumamos.",
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "Mora dice que el efecto invernadero es siempre malo y que habría que eliminarlo. ¿Qué le responderías?",
-    "o": [
-     "El natural es necesario para la vida",
-     "Que sí, sobra por completo",
-     "Que no existe ningún efecto"
-    ],
-    "r": {
-     "correcta": "El natural es necesario para la vida"
-    },
-    "e": "El problema es reforzarlo.",
-    "n": "error"
-   }
-  ],
-  "4": [
-   {
-    "t": "ordering",
-    "p": "[[cronologia]] Ordená los acuerdos.",
-    "o": [
-     "Protocolo de Montreal (1987)",
-     "Protocolo de Kioto (1997)",
-     "Cumbre de la Tierra (1992)",
-     "Acuerdo de París (2015)"
-    ],
-    "r": {
-     "orden": [
-      "Protocolo de Montreal (1987)",
-      "Cumbre de la Tierra (1992)",
-      "Protocolo de Kioto (1997)",
-      "Acuerdo de París (2015)"
-     ]
-    },
-    "e": "Mirá los años.",
-    "n": "aplicar"
-   },
-   {
-    "t": "keywords",
-    "p": "[[dilema]] En tu barrio quieren cortar árboles para hacer un estacionamiento. ¿Qué postura tomás? Justificá y proponé cómo participar.",
-    "o": {
-     "ayuda": "Dá un motivo y una forma de participar."
-    },
-    "r": {
-     "grupos": [
-      [
-       "árbol",
-       "arbol",
-       "sombra",
-       "aire",
-       "ambiente",
-       "auto",
-       "estacion",
-       "espacio"
-      ],
-      [
-       "reunión",
-       "reunion",
-       "audiencia",
-       "carta",
-       "firma",
-       "pedido",
-       "vecin",
-       "particip",
-       "municip",
-       "propon"
-      ]
-     ],
-     "minimo": 2
-    },
-    "e": "Una postura con motivos y una forma de participar.",
-    "n": "analizar"
-   },
-   {
-    "t": "multi_select",
-    "p": "Elegí las DOS acciones colectivas.",
-    "o": [
-     "Cerrar tu canilla",
-     "Organizar una huerta del barrio",
-     "Apagar tu velador",
-     "Presentar un pedido entre vecinos"
-    ],
-    "r": {
-     "correctas": [
-      "Organizar una huerta del barrio",
-      "Presentar un pedido entre vecinos"
-     ]
-    },
-    "e": "Se hacen con otras personas.",
-    "n": "analizar"
-   },
-   {
-    "t": "matching",
-    "p": "Uní cada hito con lo que buscó.",
-    "o": {
-     "izquierda": [
-      "Montreal",
-      "Kioto",
-      "París",
-      "Audiencia pública"
-     ],
-     "derecha": [
-      "escuchar a la población",
-      "limitar el calentamiento",
-      "metas de reducción de emisiones",
-      "proteger la capa de ozono"
-     ]
-    },
-    "r": {
-     "pares": {
-      "Montreal": "proteger la capa de ozono",
-      "Kioto": "metas de reducción de emisiones",
-      "París": "limitar el calentamiento",
-      "Audiencia pública": "escuchar a la población"
-     }
-    },
-    "e": "Repasá cada uno.",
-    "n": "aplicar"
-   }
-  ],
-  "5": [
-   {
-    "t": "multi_select",
-    "p": "[[chequeo]] Un video dice: «¡El cambio climático es un invento! Lo asegura alguien que no da su nombre. ¡Compartilo antes de que lo borren!». Marcá las DOS señales de alerta.",
-    "o": [
-     "Apura para que se comparta",
-     "Es un video",
-     "No se sabe quién lo asegura",
-     "Habla del clima"
-    ],
-    "r": {
-     "correctas": [
-      "No se sabe quién lo asegura",
-      "Apura para que se comparta"
-     ]
-    },
-    "e": "Revisá quién habla y si te presiona.",
-    "n": "analizar"
-   },
-   {
-    "t": "classify",
-    "p": "[[balanza]] Una ciudad quiere sumar carriles para bicicletas. Pesá los argumentos.",
-    "o": {
-     "elementos": [
-      "Quita lugar para estacionar",
-      "Facilita moverse haciendo actividad física",
-      "Requiere gastar en obras",
-      "Puede reducir el humo de los autos"
-     ],
-     "categorias": [
-      "A favor",
-      "En contra"
-     ]
-    },
-    "r": {
-     "categorias": {
-      "Puede reducir el humo de los autos": "A favor",
-      "Facilita moverse haciendo actividad física": "A favor",
-      "Quita lugar para estacionar": "En contra",
-      "Requiere gastar en obras": "En contra"
-     }
-    },
-    "e": "Cada argumento va de un lado.",
-    "n": "analizar"
-   },
-   {
-    "t": "matching",
-    "p": "[[memorama]] Uní cada problema con una respuesta.",
-    "o": {
-     "izquierda": [
-      "Erosión",
-      "Río contaminado",
-      "Más gases en el aire",
-      "Inundaciones"
-     ],
-     "derecha": [
-      "cubrir el suelo",
-      "tratar los desagües",
-      "reducir emisiones",
-      "obras de defensa"
-     ]
-    },
-    "r": {
-     "pares": {
-      "Erosión": "cubrir el suelo",
-      "Río contaminado": "tratar los desagües",
-      "Más gases en el aire": "reducir emisiones",
-      "Inundaciones": "obras de defensa"
-     }
-    },
-    "e": "Pensá qué ataca cada uno.",
-    "n": "aplicar"
-   },
-   {
-    "t": "odd_one_out",
-    "p": "Tres son gases o fuentes de gases de efecto invernadero y uno no. ¿Cuál es el intruso?",
-    "o": [
-     "El metano",
-     "El dióxido de carbono",
-     "Plantar un bosque",
-     "Quemar carbón"
-    ],
-    "r": {
-     "correcta": "Plantar un bosque"
-    },
-    "e": "Los árboles absorben dióxido de carbono.",
-    "n": "analizar"
-   }
-  ]
- },
- "examen": [
-  [
-   1,
-   {
-    "t": "multiple_choice",
-    "p": "¿Cómo se llama el desgaste y arrastre del suelo?",
-    "o": [
-     "Erosión",
-     "Condensación",
-     "Reforestación"
-    ],
-    "r": {
-     "correcta": "Erosión"
-    },
-    "e": "Lo hacen el agua y el viento.",
-    "n": "recordar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "multi_select",
-    "p": "Elegí las DOS prácticas que cuidan el suelo.",
-    "o": [
-     "Rotación de cultivos",
-     "Desmonte total",
-     "Sobrepastoreo",
-     "Cortinas de árboles"
-    ],
-    "r": {
-     "correctas": [
-      "Rotación de cultivos",
-      "Cortinas de árboles"
-     ]
-    },
-    "e": "Protegen y reponen.",
-    "n": "analizar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "keywords",
-    "p": "Explicá por qué una ladera sin vegetación pierde más suelo cuando llueve.",
-    "o": {
-     "ayuda": "Pensá en las raíces y en el agua."
-    },
-    "r": {
-     "grupos": [
-      [
-       "raíz",
-       "raiz",
-       "raíces",
-       "raices",
-       "cubr",
-       "cobertura",
-       "proteg",
-       "sujet"
-      ],
-      [
-       "agua",
-       "lluvia",
-       "arrastr",
-       "gota",
-       "corre"
-      ]
-     ],
-     "minimo": 2
-    },
-    "e": "Nada sujeta ni cubre el suelo y el agua lo arrastra.",
-    "n": "analizar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "matching",
-    "p": "Uní cada caso con su tipo de contaminación.",
-    "o": {
-     "izquierda": [
-      "Humo de una fábrica",
-      "Desagüe en un río",
-      "Basural",
-      "Bocinas constantes"
-     ],
-     "derecha": [
-      "sonora",
-      "de la tierra",
-      "del agua",
-      "del aire"
-     ]
-    },
-    "r": {
-     "pares": {
-      "Humo de una fábrica": "del aire",
-      "Desagüe en un río": "del agua",
-      "Basural": "de la tierra",
-      "Bocinas constantes": "sonora"
-     }
-    },
-    "e": "Mirá qué se afecta.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "¿Cuál es un problema de escala global?",
-    "o": [
-     "La acumulación de gases en la atmósfera",
-     "Un volquete lleno en una esquina",
-     "Un charco sucio en un patio"
-    ],
-    "r": {
-     "correcta": "La acumulación de gases en la atmósfera"
-    },
-    "e": "Afecta a todo el planeta.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "true_false",
-    "p": "La contaminación del aire puede terminar afectando el suelo y el agua.",
-    "o": [
-     "Verdadero",
-     "Falso"
-    ],
-    "r": {
-     "correcta": "Verdadero"
-    },
-    "e": "Los ambientes se conectan.",
-    "n": "recordar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "ordering",
-    "p": "Ordená el recorrido de la energía.",
-    "o": [
-     "Se calienta la superficie",
-     "Llega la luz del Sol",
-     "Los gases retienen una parte",
-     "La superficie emite calor"
-    ],
-    "r": {
-     "orden": [
-      "Llega la luz del Sol",
-      "Se calienta la superficie",
-      "La superficie emite calor",
-      "Los gases retienen una parte"
-     ]
-    },
-    "e": "Empieza en el Sol.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "fill_blank",
-    "p": "Un gas que produce el ganado y retiene calor es el ___.",
-    "r": {
-     "huecos": [
-      [
-       "metano"
-      ]
-     ]
-    },
-    "e": "No es el dióxido de carbono.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "¿Por qué talar bosques influye en el cambio climático?",
-    "o": [
-     "Quedan menos árboles que absorban gas",
-     "Los árboles fabrican petróleo",
-     "La tala enfría los océanos"
-    ],
-    "r": {
-     "correcta": "Quedan menos árboles que absorban gas"
-    },
-    "e": "Las plantas toman dióxido de carbono.",
-    "n": "analizar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "multiple_choice",
-    "p": "¿Qué acuerdo de 2015 buscó limitar el calentamiento?",
-    "o": [
-     "El Acuerdo de París",
-     "El Protocolo de Montreal",
-     "El Protocolo de Kioto"
-    ],
-    "r": {
-     "correcta": "El Acuerdo de París"
-    },
-    "e": "Se firmó en 2015.",
-    "n": "recordar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "classify",
-    "p": "Clasificá cada acción.",
-    "o": {
-     "elementos": [
-      "Cerrar la ducha a tiempo",
-      "Participar en una audiencia con vecinos",
-      "Reutilizar tu bolsa",
-      "Organizar una limpieza vecinal"
-     ],
-     "categorias": [
-      "Personal",
-      "Colectiva"
-     ]
-    },
-    "r": {
-     "categorias": {
-      "Reutilizar tu bolsa": "Personal",
-      "Organizar una limpieza vecinal": "Colectiva",
-      "Cerrar la ducha a tiempo": "Personal",
-      "Participar en una audiencia con vecinos": "Colectiva"
-     }
-    },
-    "e": "Solo o con otros.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "true_false",
-    "p": "Aprobar una ley alcanza para proteger el ambiente, aunque nadie la controle.",
-    "o": [
-     "Verdadero",
-     "Falso"
-    ],
-    "r": {
-     "correcta": "Falso"
-    },
-    "e": "Hay que hacerla cumplir.",
-    "n": "error"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "ordering",
-    "p": "Ordená cómo actuar ante un problema del barrio.",
-    "o": [
-     "Buscar datos y causas",
-     "Evaluar el resultado",
-     "Proponer una solución",
-     "Observar el problema"
-    ],
-    "r": {
-     "orden": [
-      "Observar el problema",
-      "Buscar datos y causas",
-      "Proponer una solución",
-      "Evaluar el resultado"
-     ]
-    },
-    "e": "Primero entender.",
-    "n": "aplicar"
-   }
-  ]
- ],
- "variante": true,
- "actualizar_preguntas": true
+  "variante": true,
+  "actualizar_preguntas": true
 }
