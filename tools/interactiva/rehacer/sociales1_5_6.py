@@ -29,7 +29,7 @@ L5 = {
 '1': {'temas': [
  T('Qué es un recurso', m('recurso_natural'),
    O('Ordená cómo un elemento llega a ser un recurso.', ['El elemento está en la naturaleza', 'La sociedad descubre para qué sirve', 'Desarrolla la tecnología para obtenerlo', 'Lo aprovecha para cubrir necesidades']),
-   ('Recurso natural', 'Es un elemento de la naturaleza que una sociedad aprovecha para satisfacer alguna de sus necesidades.'),
+   ('Recurso natural', 'Algo que ofrece el ambiente y que las personas usan porque les sirve para cubrir lo que necesitan.'),
    'Que algo se considere recurso depende de la época y de la tecnología disponible. Durante muchísimo tiempo el litio estuvo en la naturaleza sin demasiado interés, y cuando se inventaron las baterías recargables pasó a ser muy buscado en distintos lugares del mundo.',
    ['Depende de la época.', 'Depende de la tecnología.']),
  T('Renovables y no renovables', m('esquema', items=[{'nombre': 'Dos grupos de recursos', 'cols': ['Tipo', '¿Se repone?', 'Ejemplos'], 'filas': [['Renovable', 'Sí, si se usa con cuidado', 'viento, bosques, peces'], ['No renovable', 'No a escala humana', 'petróleo, gas, carbón, minerales']], 'cierre': 'La pregunta clave es cuánto tarda en reponerse.'}]),
