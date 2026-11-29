@@ -20,7 +20,7 @@
   async function traerMapa() {
     var todo = [], desde = 0, paso = 1000;
     for (;;) {
-      var x = await sb.from('mapa_curricular_completo').select('subject_id, posicion, tema, que_se_trabaja, relacion, lecciones, nota')
+      var x = await sb.from('mapa_curricular_completo').select('subject_id, posicion, tema, que_se_trabaja, relacion, lecciones, nota, alt_tema, alt_que_se_trabaja, alt_lecciones')
         .order('subject_id').order('posicion').range(desde, desde + paso - 1);
       if (x.error) throw x.error;
       todo = todo.concat(x.data);
@@ -49,7 +49,7 @@
   function coincide(f) {
     if (E.rel && f.relacion !== E.rel) return false;
     if (!E.q) return true;
-    var texto = norm([f.tema, f.que_se_trabaja, f.nota, (f.lecciones || []).join(' ')].join(' '));
+    var texto = norm([f.tema, f.que_se_trabaja, f.nota, (f.lecciones || []).join(' '), f.alt_tema, f.alt_que_se_trabaja, (f.alt_lecciones || []).join(' ')].join(' '));
     return E.q.split(/\s+/).every(function (p) { return texto.indexOf(p) !== -1; });
   }
 
@@ -67,8 +67,13 @@
       '<div class="dc-num">' + esc(f.posicion) + '</div>' +
       '<div class="dc-cuerpo">' +
         '<div class="dc-fila1"><b class="dc-nombre">' + esc(f.tema) + '</b><span class="dc-pill dc-' + rel.cls + '" title="' + esc(rel.ayuda) + '">' + esc(f.relacion) + '</span></div>' +
+        (f.alt_tema ? '<div class="dc-que"><b>Argentina</b></div>' : '') +
         '<div class="dc-que">' + esc(f.que_se_trabaja) + '</div>' +
         '<ol class="dc-lecs">' + (f.lecciones || []).map(function (l) { return '<li>' + esc(l) + '</li>'; }).join('') + '</ol>' +
+        (f.alt_tema ? '<div class="dc-alt" style="margin-top:8px;padding-left:10px;border-left:3px solid currentColor">' +
+          '<div class="dc-fila1"><b class="dc-nombre">Alternativa para otros países: ' + esc(f.alt_tema) + '</b></div>' +
+          '<div class="dc-que">' + esc(f.alt_que_se_trabaja || '') + '</div>' +
+          '<ol class="dc-lecs">' + (f.alt_lecciones || []).map(function (l) { return '<li>' + esc(l) + '</li>'; }).join('') + '</ol></div>' : '') +
         (f.nota ? '<div class="dc-nota">' + esc(f.nota) + '</div>' : '') +
       '</div></li>';
   }
