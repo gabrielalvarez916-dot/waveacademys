@@ -1,2304 +1,2354 @@
 {
- "subject_id": "825b1d79-1ef4-47ee-999d-6b5bbc1080da",
- "tema": 4,
- "practica": "Práctica general: textura y materia",
- "examen_titulo": "Nivel jefe: textura y materia",
- "niveles": {
-  "1": {
-   "objetivo": "Vas a reconocer y describir texturas visuales y táctiles.",
-   "vas_a_ver": [
-    "Qué es la textura",
-    "Visual y táctil",
-    "Texturas en objetos",
-    "Textura como mensaje"
-   ],
-   "secciones": [
-    {
-     "etapa": 1,
-     "titulo": "Qué es la textura",
-     "bloques": [
-      {
-       "tipo": "definicion",
-       "titulo": "Textura",
-       "texto": "Aspecto o sensación de la superficie de un objeto: lisa, rugosa, suave, áspera."
+  "subject_id": "825b1d79-1ef4-47ee-999d-6b5bbc1080da",
+  "tema": 4,
+  "practica": "Práctica general: textura y materia",
+  "examen_titulo": "Nivel jefe: textura y materia",
+  "niveles": {
+    "1": {
+      "objetivo": "Vas a reconocer y describir texturas visuales y táctiles.",
+      "vas_a_ver": [
+        "Qué es la textura",
+        "Visual y táctil",
+        "Texturas en objetos",
+        "Textura como mensaje"
+      ],
+      "secciones": [
+        {
+          "etapa": 1,
+          "titulo": "Qué es la textura",
+          "bloques": [
+            {
+              "tipo": "definicion",
+              "titulo": "Textura",
+              "texto": "Aspecto o sensación de la superficie de un objeto: lisa, rugosa, suave, áspera."
+            },
+            {
+              "tipo": "parrafo",
+              "texto": "La textura se percibe con los ojos y con las manos. Un mismo objeto puede verse suave y, al tocarlo, resultar áspero."
+            }
+          ]
+        },
+        {
+          "etapa": 1,
+          "titulo": "Visual y táctil",
+          "bloques": [
+            {
+              "tipo": "tabla",
+              "titulo": "Dos tipos de textura",
+              "columnas": [
+                "Tipo",
+                "Cómo se percibe"
+              ],
+              "filas": [
+                [
+                  "Táctil",
+                  "Se siente al tocar: la tela, la corteza, la arena"
+                ],
+                [
+                  "Visual",
+                  "Se ve, aunque no se toque: la que se dibuja o se pinta para imitar una superficie"
+                ]
+              ],
+              "iguales": true
+            },
+            {
+              "tipo": "imagen",
+              "imagen_tipo": "diagrama",
+              "titulo": "Texturas visuales",
+              "texto": "Seis texturas dibujadas con líneas y puntos.",
+              "imagen_descripcion": "Seis cuadros con texturas dibujadas: rugosa, lisa, punteada, rayada, ondulada y cuadriculada, cada una hecha con líneas o puntos de distinta forma.",
+              "imagen_fuente": "Dibujo propio (matplotlib).",
+              "png_base64": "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"
+            }
+          ]
+        },
+        {
+          "etapa": 2,
+          "titulo": "Texturas en objetos",
+          "bloques": [
+            {
+              "tipo": "parrafo",
+              "texto": "Los materiales tienen texturas muy distintas: la madera tiene vetas, la piedra es rugosa, el vidrio es liso y la lana es suave. Reconocerlas ayuda a representarlas."
+            },
+            {
+              "tipo": "importante",
+              "titulo": "Tocá y mirá",
+              "texto": "Observar de cerca un material muestra detalles que de lejos no se ven."
+            }
+          ]
+        },
+        {
+          "etapa": 2,
+          "titulo": "Textura como mensaje",
+          "bloques": [
+            {
+              "tipo": "parrafo",
+              "texto": "Una textura puede transmitir ideas: lo áspero sugiere dureza o cansancio, lo suave sugiere calidez y cuidado. Los artistas las eligen para reforzar lo que quieren decir."
+            }
+          ]
+        }
+      ],
+      "ejemplo_completo": {
+        "titulo": "describir",
+        "planteo": "Tenés una hoja de papel arrugada y una de vidrio. ¿Cómo describís sus texturas?",
+        "pasos": [
+          "Papel arrugado: rugoso, con relieves.",
+          "Vidrio: liso y frío.",
+          "Cada una se puede dibujar con líneas distintas.",
+          "Una transmite aspereza y la otra transparencia."
+        ]
       },
-      {
-       "tipo": "parrafo",
-       "texto": "La textura se percibe con los ojos y con las manos. Un mismo objeto puede verse suave y, al tocarlo, resultar áspero."
-      }
-     ]
-    },
-    {
-     "etapa": 1,
-     "titulo": "Visual y táctil",
-     "bloques": [
-      {
-       "tipo": "tabla",
-       "titulo": "Dos tipos de textura",
-       "columnas": [
-        "Tipo",
-        "Cómo se percibe"
-       ],
-       "filas": [
+      "ejemplo_incompleto": {
+        "titulo": "completar",
+        "planteo": "Completá.",
+        "pasos": [
+          "La sensación de la superficie de un objeto es la ___ .",
+          "La textura que se ve pero no se toca es la ___ ."
+        ]
+      },
+      "ejemplo_solo": {
+        "titulo": "tu turno",
+        "planteo": "Elegí cuatro objetos de tu casa y dibujá la textura de cada uno con líneas y puntos. Escribí si es lisa, rugosa o suave."
+      },
+      "tip": {
+        "titulo": "Mirá de cerca",
+        "texto": "Acercate al objeto: las texturas se descubren cuando mirás con atención."
+      },
+      "ojo": [
+        "Creer que la textura solo se siente con las manos.",
+        "Dibujar todas las texturas con el mismo tipo de línea."
+      ],
+      "resumen": [
+        {
+          "titulo": "Textura",
+          "texto": "Cómo es la superficie."
+        },
+        {
+          "titulo": "Táctil",
+          "texto": "Se siente al tocar."
+        },
+        {
+          "titulo": "Visual",
+          "texto": "Se ve."
+        },
+        {
+          "titulo": "Mensaje",
+          "texto": "Sugiere ideas."
+        }
+      ],
+      "glosario": [
+        {
+          "palabra": "Textura",
+          "significado": "Aspecto de una superficie."
+        },
+        {
+          "palabra": "Táctil",
+          "significado": "Que se percibe al tocar."
+        },
+        {
+          "palabra": "Visual",
+          "significado": "Que se percibe al mirar."
+        },
+        {
+          "palabra": "Relieve",
+          "significado": "Parte que sobresale."
+        }
+      ],
+      "carpeta": [
+        "Querés sugerir la arena de una plaza con un marcador. ¿Probás muchos puntos pequeños o una sola raya larga?",
+        "Fran dice que la foto de un tejido tiene hilos en relieve porque así se ven. ¿Ese relieve es real o aparente?",
+        {
+          "tipo": "produccion",
+          "titulo": "Muestrario de texturas",
+          "que_vas_a_crear": "Creá cuatro muestras: líneas, puntos, frotage y collage. Mostrá la diferencia entre textura visual y táctil.",
+          "consigna": "Creá cuatro muestras: líneas, puntos, frotage y collage. Mostrá la diferencia entre textura visual y táctil.",
+          "ejemplo_data_uri": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22400%22%20height%3D%22230%22%20viewBox%3D%220%200%20400%20230%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%3E%3Cstop%20stop-color%3D%22%23fff3cf%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%2330283b%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22230%22%20rx%3D%2212%22%20fill%3D%22%23fbf9fd%22%2F%3E%3Crect%20x%3D%2225%22%20y%3D%2235%22%20width%3D%2275%22%20height%3D%22125%22%20rx%3D%228%22%20fill%3D%22%23e9e3ef%22%2F%3E%3Crect%20x%3D%22115%22%20y%3D%2235%22%20width%3D%2275%22%20height%3D%22125%22%20rx%3D%228%22%20fill%3D%22%23d8eee9%22%2F%3E%3Crect%20x%3D%22205%22%20y%3D%2235%22%20width%3D%2275%22%20height%3D%22125%22%20rx%3D%228%22%20fill%3D%22%23f5e8d2%22%2F%3E%3Crect%20x%3D%22295%22%20y%3D%2235%22%20width%3D%2275%22%20height%3D%22125%22%20rx%3D%228%22%20fill%3D%22%23e7dff2%22%2F%3E%3Cline%20x1%3D%2232%22%20y1%3D%2248%22%20x2%3D%2292%22%20y2%3D%2248%22%20stroke%3D%22%236a3fa0%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22132%22%20cy%3D%2262%22%20r%3D%224%22%20fill%3D%22%233aa6a0%22%2F%3E%3Cline%20x1%3D%2232%22%20y1%3D%2268%22%20x2%3D%2292%22%20y2%3D%2268%22%20stroke%3D%22%236a3fa0%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%2262%22%20r%3D%224%22%20fill%3D%22%233aa6a0%22%2F%3E%3Cline%20x1%3D%2232%22%20y1%3D%2288%22%20x2%3D%2292%22%20y2%3D%2288%22%20stroke%3D%22%236a3fa0%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22168%22%20cy%3D%2262%22%20r%3D%224%22%20fill%3D%22%233aa6a0%22%2F%3E%3Cline%20x1%3D%2232%22%20y1%3D%22108%22%20x2%3D%2292%22%20y2%3D%22108%22%20stroke%3D%22%236a3fa0%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22132%22%20cy%3D%22114%22%20r%3D%224%22%20fill%3D%22%233aa6a0%22%2F%3E%3Cline%20x1%3D%2232%22%20y1%3D%22128%22%20x2%3D%2292%22%20y2%3D%22128%22%20stroke%3D%22%236a3fa0%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%22114%22%20r%3D%224%22%20fill%3D%22%233aa6a0%22%2F%3E%3Ctext%20x%3D%2262%22%20y%3D%22185%22%20font-family%3D%22Arial%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%232b2340%22%20text-anchor%3D%22middle%22%3EL%C3%ADneas%3C%2Ftext%3E%3Ctext%20x%3D%22152%22%20y%3D%22185%22%20font-family%3D%22Arial%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%232b2340%22%20text-anchor%3D%22middle%22%3EPuntos%3C%2Ftext%3E%3Ctext%20x%3D%22242%22%20y%3D%22185%22%20font-family%3D%22Arial%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%232b2340%22%20text-anchor%3D%22middle%22%3EFrotage%20y%20collage%3C%2Ftext%3E%3Ctext%20x%3D%22332%22%20y%3D%22185%22%20font-family%3D%22Arial%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%232b2340%22%20text-anchor%3D%22middle%22%3ECapas%3C%2Ftext%3E%3Ctext%20x%3D%22200%22%20y%3D%22218%22%20font-family%3D%22Arial%22%20font-size%3D%2210%22%20text-anchor%3D%22middle%22%20fill%3D%22%23786b87%22%3EEJEMPLO%20ORIENTATIVO%20%C2%B7%20NO%20COPIAR%20LITERALMENTE%3C%2Ftext%3E%3C%2Fsvg%3E",
+          "ejemplo_alt": "Guía visual: Líneas, Puntos, Frotage y collage",
+          "ejemplo_pie": "Ejemplo orientativo. Observá la técnica y la organización; tu producción debe tener decisiones propias.",
+          "pasos": [
+            "Dividí la hoja",
+            "repetí líneas",
+            "combiná puntos",
+            "hacé frotage",
+            "pegá materiales limpios con relieve."
+          ],
+          "materiales": [
+            "Hoja gruesa",
+            "crayón",
+            "papeles limpios y pegamento"
+          ],
+          "detalle": "¿Qué textura parece tener relieve aunque el papel siga plano?"
+        }
+      ],
+      "respuestas_carpeta": [
         [
-         "Táctil",
-         "Se siente al tocar: la tela, la corteza, la arena"
+          "muchos puntos pequeños",
+          "puntos",
+          "muchos puntos",
+          "puntos pequeños"
         ],
         [
-         "Visual",
-         "Se ve, aunque no se toque: la que se dibuja o se pinta para imitar una superficie"
+          "aparente",
+          "es aparente"
+        ],
+        [
+          "producción personal",
+          "produccion personal",
+          "trabajo propio"
         ]
-       ],
-       "iguales": true
-      },
-      {
-       "tipo": "imagen",
-       "imagen_tipo": "diagrama",
-       "titulo": "Texturas visuales",
-       "texto": "Seis texturas dibujadas con líneas y puntos.",
-       "imagen_descripcion": "Seis cuadros con texturas dibujadas: rugosa, lisa, punteada, rayada, ondulada y cuadriculada, cada una hecha con líneas o puntos de distinta forma.",
-       "imagen_fuente": "Dibujo propio (matplotlib).",
-       "png_base64": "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"
-      }
-     ]
-    },
-    {
-     "etapa": 2,
-     "titulo": "Texturas en objetos",
-     "bloques": [
-      {
-       "tipo": "parrafo",
-       "texto": "Los materiales tienen texturas muy distintas: la madera tiene vetas, la piedra es rugosa, el vidrio es liso y la lana es suave. Reconocerlas ayuda a representarlas."
-      },
-      {
-       "tipo": "importante",
-       "titulo": "Tocá y mirá",
-       "texto": "Observar de cerca un material muestra detalles que de lejos no se ven."
-      }
-     ]
-    },
-    {
-     "etapa": 2,
-     "titulo": "Textura como mensaje",
-     "bloques": [
-      {
-       "tipo": "parrafo",
-       "texto": "Una textura puede transmitir ideas: lo áspero sugiere dureza o cansancio, lo suave sugiere calidez y cuidado. Los artistas las eligen para reforzar lo que quieren decir."
-      }
-     ]
-    }
-   ],
-   "ejemplo_completo": {
-    "titulo": "describir",
-    "planteo": "Tenés una hoja de papel arrugada y una de vidrio. ¿Cómo describís sus texturas?",
-    "pasos": [
-     "Papel arrugado: rugoso, con relieves.",
-     "Vidrio: liso y frío.",
-     "Cada una se puede dibujar con líneas distintas.",
-     "Una transmite aspereza y la otra transparencia."
-    ]
-   },
-   "ejemplo_incompleto": {
-    "titulo": "completar",
-    "planteo": "Completá.",
-    "pasos": [
-     "La sensación de la superficie de un objeto es la ___ .",
-     "La textura que se ve pero no se toca es la ___ ."
-    ]
-   },
-   "ejemplo_solo": {
-    "titulo": "tu turno",
-    "planteo": "Elegí cuatro objetos de tu casa y dibujá la textura de cada uno con líneas y puntos. Escribí si es lisa, rugosa o suave."
-   },
-   "tip": {
-    "titulo": "Mirá de cerca",
-    "texto": "Acercate al objeto: las texturas se descubren cuando mirás con atención."
-   },
-   "ojo": [
-    "Creer que la textura solo se siente con las manos.",
-    "Dibujar todas las texturas con el mismo tipo de línea."
-   ],
-   "resumen": [
-    {
-     "titulo": "Textura",
-     "texto": "Cómo es la superficie."
-    },
-    {
-     "titulo": "Táctil",
-     "texto": "Se siente al tocar."
-    },
-    {
-     "titulo": "Visual",
-     "texto": "Se ve."
-    },
-    {
-     "titulo": "Mensaje",
-     "texto": "Sugiere ideas."
-    }
-   ],
-   "glosario": [
-    {
-     "palabra": "Textura",
-     "significado": "Aspecto de una superficie."
-    },
-    {
-     "palabra": "Táctil",
-     "significado": "Que se percibe al tocar."
-    },
-    {
-     "palabra": "Visual",
-     "significado": "Que se percibe al mirar."
-    },
-    {
-     "palabra": "Relieve",
-     "significado": "Parte que sobresale."
-    }
-   ],
-   "carpeta": [
-    "Nina toca un felpudo y siente sus puntas. ¿La textura es táctil o solamente visual?",
-    "En una hoja lisa, Beni dibuja ladrillos que parecen sobresalir. ¿Qué textura logró: táctil o visual?",
-    "Querés sugerir la arena de una plaza con un marcador. ¿Probás muchos puntos pequeños o una sola raya larga?",
-    "Fran dice que la foto de un tejido tiene hilos en relieve porque así se ven. ¿Ese relieve es real o aparente?"
-   ],
-   "respuestas_carpeta": [
-    [
-     "tactil",
-     "táctil",
-     "es tactil",
-     "es táctil"
-    ],
-    [
-     "visual",
-     "textura visual",
-     "es visual"
-    ],
-    [
-     "muchos puntos pequeños",
-     "puntos",
-     "muchos puntos",
-     "puntos pequeños"
-    ],
-    [
-     "aparente",
-     "es aparente"
-    ]
-   ],
-   "soluciones": {
-    "incompleto": "Textura. Táctil.",
-    "solo": "Elegí una media, una hoja, una piedra y una taza. La media es suave y la dibujé con rulos. La piedra es rugosa y usé puntos.",
-    "carpeta": [
-     "Táctil.",
-     "Visual.",
-     "Muchos puntos pequeños.",
-     "Aparente."
-    ]
-   },
-   "leccion": {
-    "temas": [
-     {
-      "titulo": "La superficie de las cosas",
-      "ejemplo": {
-       "motor": "textura",
-       "p": {
-        "parte": "que"
-       }
-      },
-      "ejercicio": {
-       "motor": "elegir_x",
-       "p": {
-        "consigna": "Elegí la respuesta correcta.",
-        "items": [
-         {
-          "cons": "¿Cuál de estas palabras describe una textura?",
-          "ops": [
-           "Áspera",
-           "Lejana",
-           "Ruidosa"
-          ],
-          "ayuda": "Pensá en la superficie."
-         },
-         {
-          "cons": "Una piedra de río gastada por el agua suele tener una superficie…",
-          "ops": [
-           "Lisa",
-           "Espinosa",
-           "Peluda"
-          ],
-          "ayuda": "El agua la fue puliendo."
-         },
-         {
-          "cons": "¿Qué mirás para describir la textura de una canasta?",
-          "ops": [
-           "Cómo es su superficie",
-           "Cuánto cuesta",
-           "Quién la usa"
-          ],
-          "ayuda": "La textura está en lo que se ve y se toca."
-         }
+      ],
+      "soluciones": {
+        "incompleto": "Textura. Táctil.",
+        "solo": "Elegí una media, una hoja, una piedra y una taza. La media es suave y la dibujé con rulos. La piedra es rugosa y usé puntos.",
+        "carpeta": [
+          "Muchos puntos pequeños.",
+          "Aparente.",
+          "No hay una única solución. Revisá que tu producción aplique la técnica, tenga decisiones visuales intencionales y esté terminada y segura."
         ]
-       }
       },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Textura",
-        "texto": "Es la cualidad de una superficie que podemos reconocer al tocarla o al mirarla, como lo liso o lo rugoso."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "Está en la corteza de un árbol, en una toalla, en una pared o en la cáscara de una naranja. Para describirla solemos usar palabras como suave, áspera, granulada o escamosa. Observar de cerca ayuda a encontrar diferencias que de lejos no se notan."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Se toca o se mira.",
-         "Tiene palabras propias."
+      "leccion": {
+        "temas": [
+          {
+            "titulo": "La superficie de las cosas",
+            "ejemplo": {
+              "motor": "textura",
+              "p": {
+                "parte": "que"
+              }
+            },
+            "ejercicio": {
+              "motor": "elegir_x",
+              "p": {
+                "consigna": "Elegí la respuesta correcta.",
+                "items": [
+                  {
+                    "cons": "¿Cuál de estas palabras describe una textura?",
+                    "ops": [
+                      "Áspera",
+                      "Lejana",
+                      "Ruidosa"
+                    ],
+                    "ayuda": "Pensá en la superficie."
+                  },
+                  {
+                    "cons": "Una piedra de río gastada por el agua suele tener una superficie…",
+                    "ops": [
+                      "Lisa",
+                      "Espinosa",
+                      "Peluda"
+                    ],
+                    "ayuda": "El agua la fue puliendo."
+                  },
+                  {
+                    "cons": "¿Qué mirás para describir la textura de una canasta?",
+                    "ops": [
+                      "Cómo es su superficie",
+                      "Cuánto cuesta",
+                      "Quién la usa"
+                    ],
+                    "ayuda": "La textura está en lo que se ve y se toca."
+                  }
+                ]
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Textura",
+                "texto": "Es la cualidad de una superficie que podemos reconocer al tocarla o al mirarla, como lo liso o lo rugoso."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "Está en la corteza de un árbol, en una toalla, en una pared o en la cáscara de una naranja. Para describirla solemos usar palabras como suave, áspera, granulada o escamosa. Observar de cerca ayuda a encontrar diferencias que de lejos no se notan."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Se toca o se mira.",
+                  "Tiene palabras propias."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "La que se toca y la que se ve",
+            "ejemplo": {
+              "motor": "tactil_visual",
+              "p": {}
+            },
+            "ejercicio": {
+              "motor": "textura_x",
+              "p": {}
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Textura táctil",
+                "texto": "Es la que tiene relieve real, de modo que las diferencias de la superficie se pueden sentir con las manos."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "Existe también la textura visual: parece tener relieve, pero la superficie donde está representada puede ser completamente lisa. Una fotografía de arena o una madera dibujada son ejemplos. En una misma obra podés encontrar las dos, según los materiales que se hayan usado."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Táctil: relieve real.",
+                  "Visual: parece tenerlo."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "Dibujar una superficie",
+            "ejemplo": {
+              "motor": "textura_dibujada",
+              "p": {}
+            },
+            "ejercicio": {
+              "motor": "unir_x",
+              "p": {
+                "consigna": "Uní cada superficie que querés dibujar con las marcas que probarías.",
+                "items": [
+                  {
+                    "pares": [
+                      [
+                        "El pelo de un gato",
+                        "líneas cortas y finas"
+                      ],
+                      [
+                        "La arena de una playa",
+                        "muchos puntos pequeños"
+                      ],
+                      [
+                        "El agua de un lago",
+                        "ondas horizontales"
+                      ],
+                      [
+                        "El techo de tejas",
+                        "curvas repetidas en filas"
+                      ]
+                    ]
+                  }
+                ]
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Textura visual",
+                "texto": "Es la apariencia de una superficie lograda con puntos, líneas, manchas o colores sobre un plano que puede ser liso."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "Para crearla, mirá el objeto y elegí una marca que se le parezca. Después repetila cambiando el tamaño, la distancia o la presión del lápiz, porque en las superficies reales rara vez todo es idéntico. Una prueba pequeña te muestra si se reconoce."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Se repiten marcas.",
+                  "Las variaciones la hacen creíble."
+                ]
+              }
+            ]
+          }
+        ],
+        "recuerda": [
+          {
+            "concepto": "Relieve",
+            "definicion": "Es la parte de una superficie que sobresale respecto de lo que la rodea.",
+            "ejemplo": "las vetas gastadas de una tabla"
+          },
+          {
+            "concepto": "Rugosa",
+            "definicion": "Se dice de la superficie que tiene arrugas o irregularidades que se notan.",
+            "ejemplo": "la corteza de un pino"
+          },
+          {
+            "concepto": "Granulada",
+            "definicion": "Se dice de la superficie que parece o está formada por pequeños granos.",
+            "ejemplo": "la arena gruesa"
+          },
+          {
+            "concepto": "Trama",
+            "definicion": "Es el conjunto de marcas o hilos que se cruzan o repiten en una superficie.",
+            "ejemplo": "una arpillera"
+          }
         ]
-       }
+      },
+      "carpeta_nivel": [
+        "analizar",
+        "error",
+        "aplicar"
       ]
-     },
-     {
-      "titulo": "La que se toca y la que se ve",
-      "ejemplo": {
-       "motor": "tactil_visual",
-       "p": {}
-      },
-      "ejercicio": {
-       "motor": "textura_x",
-       "p": {}
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Textura táctil",
-        "texto": "Es la que tiene relieve real, de modo que las diferencias de la superficie se pueden sentir con las manos."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "Existe también la textura visual: parece tener relieve, pero la superficie donde está representada puede ser completamente lisa. Una fotografía de arena o una madera dibujada son ejemplos. En una misma obra podés encontrar las dos, según los materiales que se hayan usado."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Táctil: relieve real.",
-         "Visual: parece tenerlo."
-        ]
-       }
-      ]
-     },
-     {
-      "titulo": "Dibujar una superficie",
-      "ejemplo": {
-       "motor": "textura_dibujada",
-       "p": {}
-      },
-      "ejercicio": {
-       "motor": "unir_x",
-       "p": {
-        "consigna": "Uní cada superficie que querés dibujar con las marcas que probarías.",
-        "items": [
-         {
-          "pares": [
-           [
-            "El pelo de un gato",
-            "líneas cortas y finas"
-           ],
-           [
-            "La arena de una playa",
-            "muchos puntos pequeños"
-           ],
-           [
-            "El agua de un lago",
-            "ondas horizontales"
-           ],
-           [
-            "El techo de tejas",
-            "curvas repetidas en filas"
-           ]
+    },
+    "2": {
+      "objetivo": "Vas a crear texturas con frotage, collage y ensamblaje.",
+      "vas_a_ver": [
+        "Frotage",
+        "Collage",
+        "Ensamblaje",
+        "Combinar técnicas"
+      ],
+      "secciones": [
+        {
+          "etapa": 1,
+          "titulo": "Frotage",
+          "bloques": [
+            {
+              "tipo": "definicion",
+              "titulo": "Frotage",
+              "texto": "Técnica que consiste en frotar un lápiz o un crayón sobre un papel apoyado en una superficie con relieve, para copiar su textura."
+            },
+            {
+              "tipo": "parrafo",
+              "texto": "Con el frotage se pueden copiar hojas, monedas, rejillas o troncos."
+            }
           ]
-         }
+        },
+        {
+          "etapa": 1,
+          "titulo": "Collage",
+          "bloques": [
+            {
+              "tipo": "definicion",
+              "titulo": "Collage",
+              "texto": "Obra hecha pegando sobre una superficie distintos materiales, como papeles, telas o fotos."
+            },
+            {
+              "tipo": "tabla",
+              "titulo": "Materiales para un collage",
+              "columnas": [
+                "Material",
+                "Qué aporta"
+              ],
+              "filas": [
+                [
+                  "Papel de revista",
+                  "Colores y formas"
+                ],
+                [
+                  "Tela",
+                  "Textura suave"
+                ],
+                [
+                  "Cartón",
+                  "Relieve"
+                ]
+              ],
+              "iguales": true
+            }
+          ]
+        },
+        {
+          "etapa": 2,
+          "titulo": "Ensamblaje",
+          "bloques": [
+            {
+              "tipo": "definicion",
+              "titulo": "Ensamblaje",
+              "texto": "Obra en tres dimensiones armada uniendo objetos o partes de objetos."
+            },
+            {
+              "tipo": "parrafo",
+              "texto": "El ensamblaje puede usar objetos cotidianos y reciclados para crear algo nuevo."
+            }
+          ]
+        },
+        {
+          "etapa": 2,
+          "titulo": "Combinar técnicas",
+          "bloques": [
+            {
+              "tipo": "tabla",
+              "titulo": "Cuándo usar cada técnica",
+              "columnas": [
+                "Técnica",
+                "Resultado"
+              ],
+              "filas": [
+                [
+                  "Frotage",
+                  "Copia una textura real"
+                ],
+                [
+                  "Collage",
+                  "Construye una imagen con pedazos"
+                ],
+                [
+                  "Ensamblaje",
+                  "Arma un objeto en volumen"
+                ]
+              ],
+              "iguales": true
+            },
+            {
+              "tipo": "importante",
+              "titulo": "Probá antes",
+              "texto": "Probar la textura en un papel aparte evita errores en la obra."
+            }
+          ]
+        }
+      ],
+      "ejemplo_completo": {
+        "titulo": "frotage",
+        "planteo": "Querés copiar la textura de una hoja de árbol. ¿Cómo lo hacés?",
+        "pasos": [
+          "Poner la hoja debajo de un papel fino.",
+          "Inclinar un crayón y frotar suavemente.",
+          "Mantener quieto el papel.",
+          "Ver cómo aparecen las nervaduras."
         ]
-       }
       },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Textura visual",
-        "texto": "Es la apariencia de una superficie lograda con puntos, líneas, manchas o colores sobre un plano que puede ser liso."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "Para crearla, mirá el objeto y elegí una marca que se le parezca. Después repetila cambiando el tamaño, la distancia o la presión del lápiz, porque en las superficies reales rara vez todo es idéntico. Una prueba pequeña te muestra si se reconoce."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Se repiten marcas.",
-         "Las variaciones la hacen creíble."
+      "ejemplo_incompleto": {
+        "titulo": "completar",
+        "planteo": "Completá.",
+        "pasos": [
+          "La técnica de frotar un lápiz sobre un papel apoyado en un relieve es el ___ .",
+          "La obra que se arma pegando materiales sobre una superficie es el ___ ."
         ]
-       }
+      },
+      "ejemplo_solo": {
+        "titulo": "tu turno",
+        "planteo": "Hacé un frotage de tres superficies distintas y armá con los resultados un collage chico. Escribí qué textura te sorprendió."
+      },
+      "tip": {
+        "titulo": "Una técnica por vez",
+        "texto": "Probá una técnica por vez para ver qué aporta cada una."
+      },
+      "ojo": [
+        "Apretar el papel y moverlo mientras se hace el frotage.",
+        "Usar solo pegamento en exceso."
+      ],
+      "resumen": [
+        {
+          "titulo": "Frotage",
+          "texto": "Copia texturas."
+        },
+        {
+          "titulo": "Collage",
+          "texto": "Pega materiales."
+        },
+        {
+          "titulo": "Ensamblaje",
+          "texto": "Obra en volumen."
+        },
+        {
+          "titulo": "Combinar",
+          "texto": "Elegir según el resultado."
+        }
+      ],
+      "glosario": [
+        {
+          "palabra": "Frotage",
+          "significado": "Copiar un relieve frotando."
+        },
+        {
+          "palabra": "Collage",
+          "significado": "Obra con materiales pegados."
+        },
+        {
+          "palabra": "Ensamblaje",
+          "significado": "Obra en tres dimensiones."
+        },
+        {
+          "palabra": "Soporte",
+          "significado": "Superficie sobre la que se trabaja."
+        }
+      ],
+      "carpeta": [
+        "Una obra hecha con piezas unidas se ve distinta desde atrás y desde el costado. ¿Es plana o tiene volumen?",
+        "A Lola la marca de su frotage le salió doble porque el papel se corrió. ¿Qué debía hacer con él: sujetarlo o moverlo más?",
+        {
+          "tipo": "produccion",
+          "titulo": "Paisaje de técnicas combinadas",
+          "que_vas_a_crear": "Construí un paisaje con frotage, recortes y dibujo. Cada técnica debe aportar una parte diferente.",
+          "consigna": "Construí un paisaje con frotage, recortes y dibujo. Cada técnica debe aportar una parte diferente.",
+          "ejemplo_data_uri": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22400%22%20height%3D%22230%22%20viewBox%3D%220%200%20400%20230%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%3E%3Cstop%20stop-color%3D%22%23fff3cf%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%2330283b%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22230%22%20rx%3D%2212%22%20fill%3D%22%23fbf9fd%22%2F%3E%3Crect%20x%3D%2225%22%20y%3D%2235%22%20width%3D%2275%22%20height%3D%22125%22%20rx%3D%228%22%20fill%3D%22%23e9e3ef%22%2F%3E%3Crect%20x%3D%22115%22%20y%3D%2235%22%20width%3D%2275%22%20height%3D%22125%22%20rx%3D%228%22%20fill%3D%22%23d8eee9%22%2F%3E%3Crect%20x%3D%22205%22%20y%3D%2235%22%20width%3D%2275%22%20height%3D%22125%22%20rx%3D%228%22%20fill%3D%22%23f5e8d2%22%2F%3E%3Crect%20x%3D%22295%22%20y%3D%2235%22%20width%3D%2275%22%20height%3D%22125%22%20rx%3D%228%22%20fill%3D%22%23e7dff2%22%2F%3E%3Cline%20x1%3D%2232%22%20y1%3D%2248%22%20x2%3D%2292%22%20y2%3D%2248%22%20stroke%3D%22%236a3fa0%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22132%22%20cy%3D%2262%22%20r%3D%224%22%20fill%3D%22%233aa6a0%22%2F%3E%3Cline%20x1%3D%2232%22%20y1%3D%2268%22%20x2%3D%2292%22%20y2%3D%2268%22%20stroke%3D%22%236a3fa0%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%2262%22%20r%3D%224%22%20fill%3D%22%233aa6a0%22%2F%3E%3Cline%20x1%3D%2232%22%20y1%3D%2288%22%20x2%3D%2292%22%20y2%3D%2288%22%20stroke%3D%22%236a3fa0%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22168%22%20cy%3D%2262%22%20r%3D%224%22%20fill%3D%22%233aa6a0%22%2F%3E%3Cline%20x1%3D%2232%22%20y1%3D%22108%22%20x2%3D%2292%22%20y2%3D%22108%22%20stroke%3D%22%236a3fa0%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22132%22%20cy%3D%22114%22%20r%3D%224%22%20fill%3D%22%233aa6a0%22%2F%3E%3Cline%20x1%3D%2232%22%20y1%3D%22128%22%20x2%3D%2292%22%20y2%3D%22128%22%20stroke%3D%22%236a3fa0%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%22114%22%20r%3D%224%22%20fill%3D%22%233aa6a0%22%2F%3E%3Ctext%20x%3D%2262%22%20y%3D%22185%22%20font-family%3D%22Arial%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%232b2340%22%20text-anchor%3D%22middle%22%3EFrotage%3C%2Ftext%3E%3Ctext%20x%3D%22152%22%20y%3D%22185%22%20font-family%3D%22Arial%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%232b2340%22%20text-anchor%3D%22middle%22%3ECollage%3C%2Ftext%3E%3Ctext%20x%3D%22242%22%20y%3D%22185%22%20font-family%3D%22Arial%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%232b2340%22%20text-anchor%3D%22middle%22%3EDibujo%3C%2Ftext%3E%3Ctext%20x%3D%22332%22%20y%3D%22185%22%20font-family%3D%22Arial%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%232b2340%22%20text-anchor%3D%22middle%22%3ECapas%3C%2Ftext%3E%3Ctext%20x%3D%22200%22%20y%3D%22218%22%20font-family%3D%22Arial%22%20font-size%3D%2210%22%20text-anchor%3D%22middle%22%20fill%3D%22%23786b87%22%3EEJEMPLO%20ORIENTATIVO%20%C2%B7%20NO%20COPIAR%20LITERALMENTE%3C%2Ftext%3E%3C%2Fsvg%3E",
+          "ejemplo_alt": "Guía visual: Frotage, Collage, Dibujo",
+          "ejemplo_pie": "Ejemplo orientativo. Observá la técnica y la organización; tu producción debe tener decisiones propias.",
+          "pasos": [
+            "Elegí un paisaje",
+            "obtené una textura por frotage",
+            "recortá formas",
+            "pegá dejando espacios libres",
+            "sumá detalles dibujados."
+          ],
+          "materiales": [
+            "Hoja",
+            "crayón",
+            "papeles",
+            "tijera y pegamento"
+          ],
+          "detalle": "¿Qué aporta cada técnica al paisaje?"
+        }
+      ],
+      "respuestas_carpeta": [
+        [
+          "tiene volumen",
+          "volumen",
+          "con volumen"
+        ],
+        [
+          "sujetarlo",
+          "sujetar"
+        ],
+        [
+          "producción personal",
+          "produccion personal",
+          "trabajo propio"
+        ]
+      ],
+      "soluciones": {
+        "incompleto": "Frotage. Collage.",
+        "solo": "Hice frotage de una moneda, una hoja y una rejilla. Después pegué los recortes y armé un paisaje. Me sorprendió la hoja.",
+        "carpeta": [
+          "Tiene volumen.",
+          "Sujetarlo.",
+          "No hay una única solución. Revisá que tu producción aplique la técnica, tenga decisiones visuales intencionales y esté terminada y segura."
+        ]
+      },
+      "leccion": {
+        "temas": [
+          {
+            "titulo": "Frotage: copiar un relieve",
+            "ejemplo": {
+              "motor": "tecnicas_mixtas",
+              "p": {
+                "modo": "frotage"
+              }
+            },
+            "ejercicio": {
+              "motor": "ordenar_x",
+              "p": {
+                "consigna": "Vas a hacer un frotage de una rejilla. Ordená los pasos.",
+                "items": [
+                  {
+                    "lista": [
+                      "Elegir una superficie con relieve",
+                      "Apoyar un papel fino encima",
+                      "Sujetar el papel para que no se corra",
+                      "Frotar con el lápiz de costado"
+                    ]
+                  }
+                ]
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Frotage",
+                "texto": "Es una técnica que registra el relieve de una superficie al frotar un lápiz o un crayón sobre un papel apoyado en ella."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "Las partes que sobresalen reciben más material y por eso quedan más marcadas que las hundidas. Funciona bien con monedas, tablas, suelas limpias o canastos. El resultado puede guardarse como muestra, o recortarse para formar parte de otra imagen más grande."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "El papel queda quieto.",
+                  "El relieve aparece al frotar."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "Collage: componer pegando",
+            "ejemplo": {
+              "motor": "recorrido",
+              "p": {
+                "items": [
+                  {
+                    "nombre": "Un collage de una ciudad",
+                    "ficha": "🏙️",
+                    "est": [
+                      [
+                        "Juntar",
+                        "🗂️",
+                        "reunir recortes de revistas, telas y papeles",
+                        "unos materiales"
+                      ],
+                      [
+                        "Recortar",
+                        "✂️",
+                        "dar a cada trozo la forma que hace falta",
+                        "unas piezas"
+                      ],
+                      [
+                        "Probar",
+                        "🔀",
+                        "mover las piezas sin pegarlas todavía",
+                        "una composición"
+                      ],
+                      [
+                        "Pegar",
+                        "🧴",
+                        "fijar cada capa sobre el soporte",
+                        "un collage"
+                      ]
+                    ]
+                  }
+                ]
+              }
+            },
+            "ejercicio": {
+              "motor": "tecnicas_mixtas_x",
+              "p": {}
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Collage",
+                "texto": "Es una obra que se compone pegando sobre un soporte fragmentos de distintos materiales, como papeles, telas o fotografías."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "Un recorte puede cambiar de significado cuando se lo ubica junto a otros: una foto de hojas puede convertirse en el pelo de un personaje. Mover las piezas antes de fijarlas permite probar varias ubicaciones y elegir la que mejor comunica la idea."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Se reúnen fragmentos.",
+                  "Se prueba antes de pegar."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "Ensamblaje: unir en volumen",
+            "ejemplo": {
+              "motor": "escultura",
+              "p": {
+                "parte": "ensamblar"
+              }
+            },
+            "ejercicio": {
+              "motor": "clasificar_x",
+              "p": {
+                "consigna": "¿La obra descripta es un frotage, un collage o un ensamblaje?",
+                "items": [
+                  [
+                    "La marca de un encaje copiada con crayón",
+                    0
+                  ],
+                  [
+                    "La textura de una pared registrada con lápiz",
+                    0
+                  ],
+                  [
+                    "Un rostro hecho con recortes pegados en una hoja",
+                    1
+                  ],
+                  [
+                    "Un paisaje de papeles de diario encolados",
+                    1
+                  ],
+                  [
+                    "Un robot armado con cajas y tapas",
+                    2
+                  ],
+                  [
+                    "Un pájaro hecho uniendo cucharas y alambre",
+                    2
+                  ]
+                ],
+                "cajas": [
+                  "Frotage",
+                  "Collage",
+                  "Ensamblaje"
+                ],
+                "cuantos": 6
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Ensamblaje",
+                "texto": "Es una obra con volumen que se arma al unir objetos, piezas o fragmentos que ya existían antes."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "A diferencia de una imagen plana, ocupa espacio y puede verse distinta desde cada lado. Quien la arma tiene que pensar cómo va a sostenerse y qué unión resiste el peso. Los objetos conservan algo de su aspecto, pero juntos forman otra cosa."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Tiene volumen.",
+                  "Las uniones deben resistir."
+                ]
+              }
+            ]
+          }
+        ],
+        "recuerda": [
+          {
+            "concepto": "Registrar",
+            "definicion": "Es dejar en un papel la huella o los datos de algo para volver a verlos.",
+            "ejemplo": "la marca de una rejilla"
+          },
+          {
+            "concepto": "Fragmento",
+            "definicion": "Es una parte o un pedazo separado de algo más grande.",
+            "ejemplo": "un recorte de revista"
+          },
+          {
+            "concepto": "Volumen",
+            "definicion": "Es el espacio que ocupa un cuerpo con alto, ancho y profundidad.",
+            "ejemplo": "una caja"
+          },
+          {
+            "concepto": "Unión",
+            "definicion": "Es la manera en que dos piezas quedan sujetas una con la otra.",
+            "ejemplo": "un nudo de alambre"
+          }
+        ]
+      },
+      "carpeta_nivel": [
+        "analizar",
+        "error",
+        "aplicar"
       ]
-     }
-    ],
-    "recuerda": [
-     {
-      "concepto": "Relieve",
-      "definicion": "Es la parte de una superficie que sobresale respecto de lo que la rodea.",
-      "ejemplo": "las vetas gastadas de una tabla"
-     },
-     {
-      "concepto": "Rugosa",
-      "definicion": "Se dice de la superficie que tiene arrugas o irregularidades que se notan.",
-      "ejemplo": "la corteza de un pino"
-     },
-     {
-      "concepto": "Granulada",
-      "definicion": "Se dice de la superficie que parece o está formada por pequeños granos.",
-      "ejemplo": "la arena gruesa"
-     },
-     {
-      "concepto": "Trama",
-      "definicion": "Es el conjunto de marcas o hilos que se cruzan o repiten en una superficie.",
-      "ejemplo": "una arpillera"
-     }
-    ]
-   },
-   "carpeta_nivel": [
-    "aplicar",
-    "aplicar",
-    "analizar",
-    "error"
-   ]
+    },
+    "3": {
+      "objetivo": "Vas a elegir materiales y soportes según lo que querés expresar.",
+      "vas_a_ver": [
+        "Soporte y material",
+        "Papel y cartón",
+        "Tela y madera",
+        "Materiales reciclados"
+      ],
+      "secciones": [
+        {
+          "etapa": 1,
+          "titulo": "Soporte y material",
+          "bloques": [
+            {
+              "tipo": "definicion",
+              "titulo": "Soporte",
+              "texto": "Superficie sobre la que se trabaja una obra: papel, tela, madera, pared."
+            },
+            {
+              "tipo": "parrafo",
+              "texto": "El material es lo que se usa para hacer la obra, como lápiz, acrílico o tinta. El soporte y el material se eligen en conjunto."
+            }
+          ]
+        },
+        {
+          "etapa": 1,
+          "titulo": "Papel y cartón",
+          "bloques": [
+            {
+              "tipo": "tabla",
+              "titulo": "Papeles y cartones",
+              "columnas": [
+                "Soporte",
+                "Para qué sirve"
+              ],
+              "filas": [
+                [
+                  "Papel liso",
+                  "Dibujo y lápiz"
+                ],
+                [
+                  "Papel con grano",
+                  "Acuarela y carbonilla"
+                ],
+                [
+                  "Cartón",
+                  "Collage y relieves"
+                ]
+              ],
+              "iguales": true
+            }
+          ]
+        },
+        {
+          "etapa": 2,
+          "titulo": "Tela y madera",
+          "bloques": [
+            {
+              "tipo": "parrafo",
+              "texto": "La tela, como el lienzo, se usa para pintura al óleo y acrílico. La madera da una superficie firme y con vetas propias, que pueden formar parte de la obra."
+            },
+            {
+              "tipo": "importante",
+              "titulo": "Preparar el soporte",
+              "texto": "Algunos soportes necesitan una capa de base antes de pintar."
+            }
+          ]
+        },
+        {
+          "etapa": 2,
+          "titulo": "Materiales reciclados",
+          "bloques": [
+            {
+              "tipo": "parrafo",
+              "texto": "Cartones, tapitas, telas viejas y envases se pueden reutilizar en una obra. Reciclar también transmite un mensaje sobre el cuidado del ambiente."
+            },
+            {
+              "tipo": "tabla",
+              "titulo": "Ideas de reciclado",
+              "columnas": [
+                "Material",
+                "Posible uso"
+              ],
+              "filas": [
+                [
+                  "Tapitas",
+                  "Mosaico"
+                ],
+                [
+                  "Cartón",
+                  "Relieve"
+                ],
+                [
+                  "Telas",
+                  "Collage"
+                ]
+              ],
+              "iguales": true
+            }
+          ]
+        }
+      ],
+      "ejemplo_completo": {
+        "titulo": "elegir",
+        "planteo": "Querés hacer una obra con mucho relieve. ¿Qué elegís?",
+        "pasos": [
+          "Soporte firme: un cartón grueso.",
+          "Materiales con volumen: tapitas y telas.",
+          "Pegamento fuerte.",
+          "Una capa de pintura para unir los colores."
+        ]
+      },
+      "ejemplo_incompleto": {
+        "titulo": "completar",
+        "planteo": "Completá.",
+        "pasos": [
+          "La superficie sobre la que se trabaja una obra es el ___ .",
+          "Los materiales usados de nuevo son materiales ___ ."
+        ]
+      },
+      "ejemplo_solo": {
+        "titulo": "tu turno",
+        "planteo": "Elegí un soporte y dos materiales distintos para una obra sobre tu barrio. Anotá por qué los elegiste."
+      },
+      "tip": {
+        "titulo": "Soporte y material",
+        "texto": "Pensá primero en el soporte y después en los materiales: se eligen juntos."
+      },
+      "ojo": [
+        "Pintar con acuarela sobre un papel muy fino que se rompe.",
+        "Tirar materiales que se podrían reutilizar."
+      ],
+      "resumen": [
+        {
+          "titulo": "Soporte",
+          "texto": "Superficie de la obra."
+        },
+        {
+          "titulo": "Material",
+          "texto": "Con lo que se hace."
+        },
+        {
+          "titulo": "Papel y cartón",
+          "texto": "Según la técnica."
+        },
+        {
+          "titulo": "Reciclados",
+          "texto": "Dan una segunda vida."
+        }
+      ],
+      "glosario": [
+        {
+          "palabra": "Soporte",
+          "significado": "Superficie de trabajo."
+        },
+        {
+          "palabra": "Lienzo",
+          "significado": "Tela para pintar."
+        },
+        {
+          "palabra": "Veta",
+          "significado": "Dibujo natural de la madera."
+        },
+        {
+          "palabra": "Reciclar",
+          "significado": "Usar de nuevo."
+        }
+      ],
+      "carpeta": [
+        "Las líneas naturales de una tabla quedan a la vista y forman parte de un paisaje. ¿Cómo se llaman esas líneas?",
+        "Simón quiere usar una lata con un borde cortante tal como la encontró. ¿Es seguro? Respondé con una palabra: sí o no.",
+        {
+          "tipo": "produccion",
+          "titulo": "Obra sobre un soporte elegido",
+          "que_vas_a_crear": "Elegí un soporte seguro por su textura, firmeza o forma y creá una obra que aproveche esas características.",
+          "consigna": "Elegí un soporte seguro por su textura, firmeza o forma y creá una obra que aproveche esas características.",
+          "ejemplo_data_uri": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22400%22%20height%3D%22230%22%20viewBox%3D%220%200%20400%20230%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%3E%3Cstop%20stop-color%3D%22%23fff3cf%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%2330283b%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22230%22%20rx%3D%2212%22%20fill%3D%22%23fbf9fd%22%2F%3E%3Crect%20x%3D%2225%22%20y%3D%2235%22%20width%3D%2275%22%20height%3D%22125%22%20rx%3D%228%22%20fill%3D%22%23e9e3ef%22%2F%3E%3Crect%20x%3D%22115%22%20y%3D%2235%22%20width%3D%2275%22%20height%3D%22125%22%20rx%3D%228%22%20fill%3D%22%23d8eee9%22%2F%3E%3Crect%20x%3D%22205%22%20y%3D%2235%22%20width%3D%2275%22%20height%3D%22125%22%20rx%3D%228%22%20fill%3D%22%23f5e8d2%22%2F%3E%3Crect%20x%3D%22295%22%20y%3D%2235%22%20width%3D%2275%22%20height%3D%22125%22%20rx%3D%228%22%20fill%3D%22%23e7dff2%22%2F%3E%3Cline%20x1%3D%2232%22%20y1%3D%2248%22%20x2%3D%2292%22%20y2%3D%2248%22%20stroke%3D%22%236a3fa0%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22132%22%20cy%3D%2262%22%20r%3D%224%22%20fill%3D%22%233aa6a0%22%2F%3E%3Cline%20x1%3D%2232%22%20y1%3D%2268%22%20x2%3D%2292%22%20y2%3D%2268%22%20stroke%3D%22%236a3fa0%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%2262%22%20r%3D%224%22%20fill%3D%22%233aa6a0%22%2F%3E%3Cline%20x1%3D%2232%22%20y1%3D%2288%22%20x2%3D%2292%22%20y2%3D%2288%22%20stroke%3D%22%236a3fa0%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22168%22%20cy%3D%2262%22%20r%3D%224%22%20fill%3D%22%233aa6a0%22%2F%3E%3Cline%20x1%3D%2232%22%20y1%3D%22108%22%20x2%3D%2292%22%20y2%3D%22108%22%20stroke%3D%22%236a3fa0%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22132%22%20cy%3D%22114%22%20r%3D%224%22%20fill%3D%22%233aa6a0%22%2F%3E%3Cline%20x1%3D%2232%22%20y1%3D%22128%22%20x2%3D%2292%22%20y2%3D%22128%22%20stroke%3D%22%236a3fa0%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%22114%22%20r%3D%224%22%20fill%3D%22%233aa6a0%22%2F%3E%3Ctext%20x%3D%2262%22%20y%3D%22185%22%20font-family%3D%22Arial%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%232b2340%22%20text-anchor%3D%22middle%22%3ESoporte%3C%2Ftext%3E%3Ctext%20x%3D%22152%22%20y%3D%22185%22%20font-family%3D%22Arial%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%232b2340%22%20text-anchor%3D%22middle%22%3EMaterial%3C%2Ftext%3E%3Ctext%20x%3D%22242%22%20y%3D%22185%22%20font-family%3D%22Arial%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%232b2340%22%20text-anchor%3D%22middle%22%3EResultado%3C%2Ftext%3E%3Ctext%20x%3D%22332%22%20y%3D%22185%22%20font-family%3D%22Arial%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%232b2340%22%20text-anchor%3D%22middle%22%3ECapas%3C%2Ftext%3E%3Ctext%20x%3D%22200%22%20y%3D%22218%22%20font-family%3D%22Arial%22%20font-size%3D%2210%22%20text-anchor%3D%22middle%22%20fill%3D%22%23786b87%22%3EEJEMPLO%20ORIENTATIVO%20%C2%B7%20NO%20COPIAR%20LITERALMENTE%3C%2Ftext%3E%3C%2Fsvg%3E",
+          "ejemplo_alt": "Guía visual: Soporte, Material, Resultado",
+          "ejemplo_pie": "Ejemplo orientativo. Observá la técnica y la organización; tu producción debe tener decisiones propias.",
+          "pasos": [
+            "Compará dos soportes",
+            "elegí uno",
+            "bocetá adaptándote a su forma",
+            "realizá la obra",
+            "revisá que no haya bordes peligrosos ni piezas sueltas."
+          ],
+          "materiales": [
+            "Cartón o papel grueso",
+            "lápiz y materiales seguros"
+          ],
+          "detalle": "¿Qué habría cambiado si elegías otro soporte?"
+        }
+      ],
+      "respuestas_carpeta": [
+        [
+          "vetas",
+          "las vetas",
+          "veta"
+        ],
+        [
+          "no"
+        ],
+        [
+          "producción personal",
+          "produccion personal",
+          "trabajo propio"
+        ]
+      ],
+      "soluciones": {
+        "incompleto": "Soporte. Reciclados.",
+        "solo": "Elegí un cartón grueso como soporte, tapitas y telas como materiales. Quise mostrar mi barrio con colores y relieves.",
+        "carpeta": [
+          "Vetas.",
+          "No.",
+          "No hay una única solución. Revisá que tu producción aplique la técnica, tenga decisiones visuales intencionales y esté terminada y segura."
+        ]
+      },
+      "leccion": {
+        "temas": [
+          {
+            "titulo": "El soporte cambia el resultado",
+            "ejemplo": {
+              "motor": "soportes",
+              "p": {}
+            },
+            "ejercicio": {
+              "motor": "soportes_x",
+              "p": {}
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Soporte",
+                "texto": "Es la superficie sobre la que se realiza una obra y que recibe los materiales que usa quien la crea."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "El material es aquello que se aplica o se agrega, como grafito, tinta o acrílico. Una misma línea puede verse pareja en un lugar y cortada en otro, porque la superficie también participa. Por eso conviene pensar los dos juntos antes de empezar."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "El soporte recibe.",
+                  "El material se aplica."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "Elegir según el trabajo",
+            "ejemplo": {
+              "motor": "esquema",
+              "p": {
+                "items": [
+                  {
+                    "nombre": "Qué soporte conviene probar",
+                    "cols": [
+                      "Si vas a…",
+                      "Soporte para probar",
+                      "Por qué"
+                    ],
+                    "filas": [
+                      [
+                        "dibujar detalles con lápiz",
+                        "papel liso",
+                        "permite trazos parejos"
+                      ],
+                      [
+                        "pintar con acuarela",
+                        "papel grueso para agua",
+                        "aguanta mejor la humedad"
+                      ],
+                      [
+                        "pegar tapas y maderitas",
+                        "cartón rígido",
+                        "sostiene el peso"
+                      ],
+                      [
+                        "pintar con acrílico una obra grande",
+                        "lienzo preparado",
+                        "es firme y recibe la pintura"
+                      ]
+                    ],
+                    "cierre": "Una prueba pequeña confirma la elección."
+                  }
+                ]
+              }
+            },
+            "ejercicio": {
+              "motor": "unir_x",
+              "p": {
+                "consigna": "Uní cada problema con lo que le conviene probar a quien crea.",
+                "items": [
+                  {
+                    "pares": [
+                      [
+                        "La hoja se arruga con agua",
+                        "un papel más grueso"
+                      ],
+                      [
+                        "El collage pesado se dobla",
+                        "un cartón rígido"
+                      ],
+                      [
+                        "La pintura no se adhiere bien",
+                        "una capa de base"
+                      ],
+                      [
+                        "Las vetas tapan un detalle",
+                        "una zona más lisa"
+                      ]
+                    ]
+                  }
+                ]
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Base",
+                "texto": "Es una capa preparatoria que se coloca sobre algunos soportes para que reciban mejor la pintura u otros materiales."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "No todos la necesitan, y el tipo adecuado depende de la superficie y de la pintura. También importan el peso de lo que se va a pegar y la cantidad de agua que se usará. Leer las indicaciones del envase y probar en un trozo ayuda."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Importan el peso y el agua.",
+                  "Algunos piden preparación."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "Reutilizar materiales",
+            "ejemplo": {
+              "motor": "reciclado",
+              "p": {}
+            },
+            "ejercicio": {
+              "motor": "ordenar_x",
+              "p": {
+                "consigna": "Vas a hacer un relieve con cartones de envases. Ordená el trabajo.",
+                "items": [
+                  {
+                    "lista": [
+                      "Juntar cartones y limpiarlos",
+                      "Separarlos por tamaño",
+                      "Acomodarlos sin pegar",
+                      "Pegarlos sobre una base firme"
+                    ]
+                  }
+                ]
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Material reutilizado",
+                "texto": "Es un objeto o un resto que ya tuvo un uso y que vuelve a emplearse, en este caso como parte de una obra."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "Tapitas, retazos y cartones aportan colores, formas y superficies que no hace falta fabricar. Antes de usarlos hay que revisar que estén limpios, secos y que no tengan bordes que lastimen. Además, la elección de un descarte puede sumar un mensaje sobre el consumo."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Limpios, secos y seguros.",
+                  "También comunican."
+                ]
+              }
+            ]
+          }
+        ],
+        "recuerda": [
+          {
+            "concepto": "Lienzo",
+            "definicion": "Es una tela, generalmente tensada y preparada, que se usa para pintar.",
+            "ejemplo": "un cuadro en un bastidor"
+          },
+          {
+            "concepto": "Grano",
+            "definicion": "Es el pequeño relieve que tienen algunos papeles y que afecta el trazo.",
+            "ejemplo": "una hoja para acuarela"
+          },
+          {
+            "concepto": "Veta",
+            "definicion": "Es el dibujo de líneas que la madera muestra de manera natural.",
+            "ejemplo": "las rayas de una tabla"
+          },
+          {
+            "concepto": "Adherir",
+            "definicion": "Es lograr quedar bien pegado o sujeto encima de una superficie.",
+            "ejemplo": "la pintura sobre la base"
+          }
+        ]
+      },
+      "carpeta_nivel": [
+        "analizar",
+        "error",
+        "aplicar"
+      ]
+    },
+    "4": {
+      "objetivo": "Vas a combinar técnicas para armar una obra de técnica mixta.",
+      "vas_a_ver": [
+        "Qué es la técnica mixta",
+        "Capas y orden",
+        "Armonía de texturas",
+        "Obra final"
+      ],
+      "secciones": [
+        {
+          "etapa": 1,
+          "titulo": "Qué es la técnica mixta",
+          "bloques": [
+            {
+              "tipo": "definicion",
+              "titulo": "Técnica mixta",
+              "texto": "Obra que combina dos o más técnicas o materiales, como dibujo, pintura y collage."
+            },
+            {
+              "tipo": "parrafo",
+              "texto": "La técnica mixta permite sumar la textura, el color y el volumen en una misma obra."
+            }
+          ]
+        },
+        {
+          "etapa": 1,
+          "titulo": "Capas y orden",
+          "bloques": [
+            {
+              "tipo": "tabla",
+              "titulo": "Orden de trabajo",
+              "columnas": [
+                "Paso",
+                "Qué se hace"
+              ],
+              "filas": [
+                [
+                  "1. Fondo",
+                  "Pintar o pegar la base"
+                ],
+                [
+                  "2. Texturas",
+                  "Sumar frotage y collage"
+                ],
+                [
+                  "3. Dibujo",
+                  "Marcar formas con lápiz o tinta"
+                ],
+                [
+                  "4. Detalles",
+                  "Agregar brillos y toques finales"
+                ]
+              ],
+              "iguales": true
+            }
+          ]
+        },
+        {
+          "etapa": 2,
+          "titulo": "Armonía de texturas",
+          "bloques": [
+            {
+              "tipo": "parrafo",
+              "texto": "Si hay demasiadas texturas distintas, la obra se ve cargada. Conviene que una domine y las otras acompañen, igual que con los colores."
+            },
+            {
+              "tipo": "importante",
+              "titulo": "Descanso visual",
+              "texto": "Dejar una zona lisa ayuda a que se destaquen las texturas."
+            }
+          ]
+        },
+        {
+          "etapa": 2,
+          "titulo": "Obra final",
+          "bloques": [
+            {
+              "tipo": "tabla",
+              "titulo": "Qué revisar al terminar",
+              "columnas": [
+                "Pregunta",
+                "Qué mirar"
+              ],
+              "filas": [
+                [
+                  "¿Se entiende la idea?",
+                  "Tema y mensaje"
+                ],
+                [
+                  "¿Hay equilibrio?",
+                  "Texturas y colores"
+                ],
+                [
+                  "¿Se secó todo?",
+                  "Evitar que se despegue"
+                ]
+              ],
+              "iguales": true
+            }
+          ]
+        }
+      ],
+      "ejemplo_completo": {
+        "titulo": "técnica mixta",
+        "planteo": "Vas a armar una obra sobre el mar con técnica mixta. ¿Cómo la planeás?",
+        "pasos": [
+          "Fondo: pintura azul con esponja.",
+          "Texturas: arena pegada y frotage de redes.",
+          "Dibujo: peces con lápiz negro.",
+          "Detalles: brillos blancos de pintura."
+        ]
+      },
+      "ejemplo_incompleto": {
+        "titulo": "completar",
+        "planteo": "Completá.",
+        "pasos": [
+          "La obra que combina dos o más técnicas o materiales es de técnica ___ .",
+          "Conviene que una textura ___ y las otras acompañen."
+        ]
+      },
+      "ejemplo_solo": {
+        "titulo": "tu turno",
+        "planteo": "Armá una obra chica de técnica mixta con al menos tres materiales o técnicas. Anotá el orden que seguiste."
+      },
+      "tip": {
+        "titulo": "Menos es más",
+        "texto": "Una zona lisa le da descanso a la mirada y hace que se luzcan las texturas."
+      },
+      "ojo": [
+        "Pegar todos los materiales a la vez, sin orden.",
+        "Usar demasiadas texturas distintas en la misma obra."
+      ],
+      "resumen": [
+        {
+          "titulo": "Mixta",
+          "texto": "Combina técnicas."
+        },
+        {
+          "titulo": "Orden",
+          "texto": "Fondo, texturas, dibujo, detalles."
+        },
+        {
+          "titulo": "Armonía",
+          "texto": "Una textura domina."
+        },
+        {
+          "titulo": "Revisar",
+          "texto": "Idea, equilibrio y secado."
+        }
+      ],
+      "glosario": [
+        {
+          "palabra": "Técnica mixta",
+          "significado": "Combina técnicas o materiales."
+        },
+        {
+          "palabra": "Capa",
+          "significado": "Cada nivel de material."
+        },
+        {
+          "palabra": "Equilibrio",
+          "significado": "Reparto parejo."
+        },
+        {
+          "palabra": "Acabado",
+          "significado": "Toques finales."
+        }
+      ],
+      "carpeta": [
+        "Al sacudir suavemente su obra, Leo nota una pieza floja. ¿Qué parte tiene que volver a fijar y revisar: la unión o el título?",
+        "Vera quiere apilar su collage cuando el pegamento todavía está húmedo. ¿Qué le falta esperar?",
+        {
+          "tipo": "produccion",
+          "titulo": "Obra de técnica mixta",
+          "que_vas_a_crear": "Realizá una obra con una zona texturada, una pintada y otra de recortes. Ordená las capas y asegurá las uniones.",
+          "consigna": "Realizá una obra con una zona texturada, una pintada y otra de recortes. Ordená las capas y asegurá las uniones.",
+          "ejemplo_data_uri": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22400%22%20height%3D%22230%22%20viewBox%3D%220%200%20400%20230%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%3E%3Cstop%20stop-color%3D%22%23fff3cf%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%2330283b%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22230%22%20rx%3D%2212%22%20fill%3D%22%23fbf9fd%22%2F%3E%3Crect%20x%3D%2225%22%20y%3D%2235%22%20width%3D%2275%22%20height%3D%22125%22%20rx%3D%228%22%20fill%3D%22%23e9e3ef%22%2F%3E%3Crect%20x%3D%22115%22%20y%3D%2235%22%20width%3D%2275%22%20height%3D%22125%22%20rx%3D%228%22%20fill%3D%22%23d8eee9%22%2F%3E%3Crect%20x%3D%22205%22%20y%3D%2235%22%20width%3D%2275%22%20height%3D%22125%22%20rx%3D%228%22%20fill%3D%22%23f5e8d2%22%2F%3E%3Crect%20x%3D%22295%22%20y%3D%2235%22%20width%3D%2275%22%20height%3D%22125%22%20rx%3D%228%22%20fill%3D%22%23e7dff2%22%2F%3E%3Cline%20x1%3D%2232%22%20y1%3D%2248%22%20x2%3D%2292%22%20y2%3D%2248%22%20stroke%3D%22%236a3fa0%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22132%22%20cy%3D%2262%22%20r%3D%224%22%20fill%3D%22%233aa6a0%22%2F%3E%3Cline%20x1%3D%2232%22%20y1%3D%2268%22%20x2%3D%2292%22%20y2%3D%2268%22%20stroke%3D%22%236a3fa0%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%2262%22%20r%3D%224%22%20fill%3D%22%233aa6a0%22%2F%3E%3Cline%20x1%3D%2232%22%20y1%3D%2288%22%20x2%3D%2292%22%20y2%3D%2288%22%20stroke%3D%22%236a3fa0%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22168%22%20cy%3D%2262%22%20r%3D%224%22%20fill%3D%22%233aa6a0%22%2F%3E%3Cline%20x1%3D%2232%22%20y1%3D%22108%22%20x2%3D%2292%22%20y2%3D%22108%22%20stroke%3D%22%236a3fa0%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22132%22%20cy%3D%22114%22%20r%3D%224%22%20fill%3D%22%233aa6a0%22%2F%3E%3Cline%20x1%3D%2232%22%20y1%3D%22128%22%20x2%3D%2292%22%20y2%3D%22128%22%20stroke%3D%22%236a3fa0%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%22114%22%20r%3D%224%22%20fill%3D%22%233aa6a0%22%2F%3E%3Ctext%20x%3D%2262%22%20y%3D%22185%22%20font-family%3D%22Arial%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%232b2340%22%20text-anchor%3D%22middle%22%3EFondo%3C%2Ftext%3E%3Ctext%20x%3D%22152%22%20y%3D%22185%22%20font-family%3D%22Arial%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%232b2340%22%20text-anchor%3D%22middle%22%3ECapas%3C%2Ftext%3E%3Ctext%20x%3D%22242%22%20y%3D%22185%22%20font-family%3D%22Arial%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%232b2340%22%20text-anchor%3D%22middle%22%3EUniones%3C%2Ftext%3E%3Ctext%20x%3D%22332%22%20y%3D%22185%22%20font-family%3D%22Arial%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%232b2340%22%20text-anchor%3D%22middle%22%3ECapas%3C%2Ftext%3E%3Ctext%20x%3D%22200%22%20y%3D%22218%22%20font-family%3D%22Arial%22%20font-size%3D%2210%22%20text-anchor%3D%22middle%22%20fill%3D%22%23786b87%22%3EEJEMPLO%20ORIENTATIVO%20%C2%B7%20NO%20COPIAR%20LITERALMENTE%3C%2Ftext%3E%3C%2Fsvg%3E",
+          "ejemplo_alt": "Guía visual: Fondo, Capas, Uniones",
+          "ejemplo_pie": "Ejemplo orientativo. Observá la técnica y la organización; tu producción debe tener decisiones propias.",
+          "pasos": [
+            "Bocetá",
+            "prepará el fondo",
+            "agregá textura",
+            "incorporá pintura",
+            "pegá recortes",
+            "dejá secar y revisá las uniones."
+          ],
+          "materiales": [
+            "Cartón",
+            "pintura",
+            "papeles y pegamento"
+          ],
+          "detalle": "¿Qué zona dejaste más simple para que la mirada descanse?"
+        }
+      ],
+      "respuestas_carpeta": [
+        [
+          "la union",
+          "la unión",
+          "union",
+          "unión"
+        ],
+        [
+          "el secado",
+          "secado",
+          "que seque",
+          "que se seque"
+        ],
+        [
+          "producción personal",
+          "produccion personal",
+          "trabajo propio"
+        ]
+      ],
+      "soluciones": {
+        "incompleto": "Mixta. Equilibrio.",
+        "solo": "Pinté el fondo, pegué arena, hice frotage de una red, dibujé peces y agregué brillos. Primero hice las capas y después los detalles.",
+        "carpeta": [
+          "La unión.",
+          "El secado.",
+          "No hay una única solución. Revisá que tu producción aplique la técnica, tenga decisiones visuales intencionales y esté terminada y segura."
+        ]
+      },
+      "leccion": {
+        "temas": [
+          {
+            "titulo": "Trabajar por capas",
+            "ejemplo": {
+              "motor": "tecnicas_mixtas",
+              "p": {
+                "modo": "mixta"
+              }
+            },
+            "ejercicio": {
+              "motor": "elegir_x",
+              "p": {
+                "consigna": "Elegí la respuesta correcta.",
+                "items": [
+                  {
+                    "cons": "Querés pegar un recorte sobre una zona recién pintada. ¿Qué conviene hacer antes?",
+                    "ops": [
+                      "Esperar a que la pintura seque",
+                      "Poner más agua",
+                      "Frotar la zona con la mano"
+                    ],
+                    "ayuda": "Una capa húmeda puede arruinar la siguiente."
+                  },
+                  {
+                    "cons": "Querés que unas líneas finas queden visibles al final. ¿Cuándo conviene sumarlas?",
+                    "ops": [
+                      "Después de las capas que podrían taparlas",
+                      "Antes de cubrir toda la hoja con papel",
+                      "Antes de elegir el soporte"
+                    ],
+                    "ayuda": "Pensá qué queda arriba."
+                  },
+                  {
+                    "cons": "¿Cuál de estos trabajos es de técnica mixta?",
+                    "ops": [
+                      "Crayón, acuarela y recortes en una misma obra",
+                      "Un dibujo hecho solo con un lápiz",
+                      "Una hoja en blanco"
+                    ],
+                    "ayuda": "Buscá más de una técnica."
+                  }
+                ]
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Técnica mixta",
+                "texto": "Es la manera de trabajar que combina en una misma obra dos o más técnicas o clases de materiales."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "El orden depende de la idea y de cómo se comporta cada material, así que no hay una única receta. Como guía, suele convenir resolver primero lo que ocupa grandes zonas y dejar para después aquello que tiene que verse arriba. También hay que respetar el tiempo que necesita cada capa para secarse."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "No hay un único orden.",
+                  "El secado importa."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "Que las texturas convivan",
+            "ejemplo": {
+              "motor": "armonia_texturas",
+              "p": {}
+            },
+            "ejercicio": {
+              "motor": "clasificar_x",
+              "p": {
+                "consigna": "En tu obra querés que se destaque un árbol rugoso. ¿Cada decisión ayuda o complica?",
+                "items": [
+                  [
+                    "Dejar el cielo liso",
+                    0
+                  ],
+                  [
+                    "Repetir la rugosidad solo en el árbol",
+                    0
+                  ],
+                  [
+                    "Usar una textura suave de apoyo",
+                    0
+                  ],
+                  [
+                    "Cubrir cada rincón con relieves distintos",
+                    1
+                  ],
+                  [
+                    "Pegar arena sobre todo el fondo",
+                    1
+                  ],
+                  [
+                    "Dar a todo la misma intensidad",
+                    1
+                  ]
+                ],
+                "cajas": [
+                  "Ayuda",
+                  "Complica"
+                ],
+                "cuantos": 6
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Armonía de texturas",
+                "texto": "Es la combinación de superficies pensada para que las diferencias aporten a la obra sin competir todas a la vez."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "Una puede ocupar el primer lugar y otras acompañar en zonas más chicas. Las partes tranquilas funcionan como un descanso para la mirada y, por comparación, hacen que lo rugoso o lo brillante se note más. Alejarte unos pasos ayuda a evaluar el conjunto."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "Una puede dominar.",
+                  "Lo liso hace descansar."
+                ]
+              }
+            ]
+          },
+          {
+            "titulo": "Revisar antes de entregar",
+            "ejemplo": {
+              "motor": "esquema",
+              "p": {
+                "items": [
+                  {
+                    "nombre": "Una revisión de la obra final",
+                    "cols": [
+                      "Qué revisar",
+                      "Pregunta",
+                      "Si falla, podés…"
+                    ],
+                    "filas": [
+                      [
+                        "La idea",
+                        "¿se entiende sin que la expliques?",
+                        "reforzar lo principal"
+                      ],
+                      [
+                        "El equilibrio",
+                        "¿una zona pesa demasiado?",
+                        "sumar o quitar elementos"
+                      ],
+                      [
+                        "Las uniones",
+                        "¿algo se mueve o se despega?",
+                        "volver a fijarlo"
+                      ],
+                      [
+                        "El secado",
+                        "¿queda alguna parte húmeda?",
+                        "esperar antes de guardarla"
+                      ]
+                    ],
+                    "cierre": "Pedir otra mirada ayuda a descubrir lo que no viste."
+                  }
+                ]
+              }
+            },
+            "ejercicio": {
+              "motor": "completar_banco_x",
+              "p": {
+                "consigna": "Estás por exponer tu obra. Llevá cada ficha a su hueco.",
+                "items": [
+                  {
+                    "texto": "Antes de colgarla reviso que las [[uniones]] estén firmes y espero el [[secado]]. Después me alejo para mirar el [[equilibrio]] y pregunto si se entiende la [[idea]].",
+                    "extra": [
+                      "precio",
+                      "apuro"
+                    ]
+                  }
+                ]
+              }
+            },
+            "explicacion": [
+              {
+                "tipo": "definicion",
+                "titulo": "Equilibrio",
+                "texto": "Es la distribución de formas, colores y texturas de modo que ninguna zona pese tanto que desarme el conjunto."
+              },
+              {
+                "tipo": "parrafo",
+                "texto": "No exige que los dos lados sean iguales: un elemento grande puede compensarse con varios pequeños. Para revisarlo conviene mirar la obra a distancia, girar la atención por sus zonas y preguntarte adónde va primero la mirada. Después decidís si coincide con tu idea."
+              },
+              {
+                "tipo": "lista",
+                "items": [
+                  "No es copiar los dos lados.",
+                  "Se revisa a distancia."
+                ]
+              }
+            ]
+          }
+        ],
+        "recuerda": [
+          {
+            "concepto": "Capa",
+            "definicion": "Es cada nivel de material que se apoya sobre el anterior en una obra.",
+            "ejemplo": "pintura debajo de un recorte"
+          },
+          {
+            "concepto": "Secado",
+            "definicion": "Es el tiempo que necesita un material húmedo para dejar de estarlo.",
+            "ejemplo": "esperar la acuarela"
+          },
+          {
+            "concepto": "Resistir",
+            "definicion": "Es soportar el uso o el peso sin romperse ni soltarse.",
+            "ejemplo": "una unión firme"
+          },
+          {
+            "concepto": "Acabado",
+            "definicion": "Es el aspecto final que se le da a una obra al terminarla.",
+            "ejemplo": "los últimos retoques"
+          }
+        ]
+      },
+      "carpeta_nivel": [
+        "analizar",
+        "error",
+        "aplicar"
+      ]
+    }
   },
-  "2": {
-   "objetivo": "Vas a crear texturas con frotage, collage y ensamblaje.",
-   "vas_a_ver": [
-    "Frotage",
-    "Collage",
-    "Ensamblaje",
-    "Combinar técnicas"
-   ],
-   "secciones": [
-    {
-     "etapa": 1,
-     "titulo": "Frotage",
-     "bloques": [
+  "act": {
+    "1": [
       {
-       "tipo": "definicion",
-       "titulo": "Frotage",
-       "texto": "Técnica que consiste en frotar un lápiz o un crayón sobre un papel apoyado en una superficie con relieve, para copiar su textura."
-      },
-      {
-       "tipo": "parrafo",
-       "texto": "Con el frotage se pueden copiar hojas, monedas, rejillas o troncos."
-      }
-     ]
-    },
-    {
-     "etapa": 1,
-     "titulo": "Collage",
-     "bloques": [
-      {
-       "tipo": "definicion",
-       "titulo": "Collage",
-       "texto": "Obra hecha pegando sobre una superficie distintos materiales, como papeles, telas o fotos."
-      },
-      {
-       "tipo": "tabla",
-       "titulo": "Materiales para un collage",
-       "columnas": [
-        "Material",
-        "Qué aporta"
-       ],
-       "filas": [
-        [
-         "Papel de revista",
-         "Colores y formas"
-        ],
-        [
-         "Tela",
-         "Textura suave"
-        ],
-        [
-         "Cartón",
-         "Relieve"
-        ]
-       ],
-       "iguales": true
-      }
-     ]
-    },
-    {
-     "etapa": 2,
-     "titulo": "Ensamblaje",
-     "bloques": [
-      {
-       "tipo": "definicion",
-       "titulo": "Ensamblaje",
-       "texto": "Obra en tres dimensiones armada uniendo objetos o partes de objetos."
-      },
-      {
-       "tipo": "parrafo",
-       "texto": "El ensamblaje puede usar objetos cotidianos y reciclados para crear algo nuevo."
-      }
-     ]
-    },
-    {
-     "etapa": 2,
-     "titulo": "Combinar técnicas",
-     "bloques": [
-      {
-       "tipo": "tabla",
-       "titulo": "Cuándo usar cada técnica",
-       "columnas": [
-        "Técnica",
-        "Resultado"
-       ],
-       "filas": [
-        [
-         "Frotage",
-         "Copia una textura real"
-        ],
-        [
-         "Collage",
-         "Construye una imagen con pedazos"
-        ],
-        [
-         "Ensamblaje",
-         "Arma un objeto en volumen"
-        ]
-       ],
-       "iguales": true
-      },
-      {
-       "tipo": "importante",
-       "titulo": "Probá antes",
-       "texto": "Probar la textura en un papel aparte evita errores en la obra."
-      }
-     ]
-    }
-   ],
-   "ejemplo_completo": {
-    "titulo": "frotage",
-    "planteo": "Querés copiar la textura de una hoja de árbol. ¿Cómo lo hacés?",
-    "pasos": [
-     "Poner la hoja debajo de un papel fino.",
-     "Inclinar un crayón y frotar suavemente.",
-     "Mantener quieto el papel.",
-     "Ver cómo aparecen las nervaduras."
-    ]
-   },
-   "ejemplo_incompleto": {
-    "titulo": "completar",
-    "planteo": "Completá.",
-    "pasos": [
-     "La técnica de frotar un lápiz sobre un papel apoyado en un relieve es el ___ .",
-     "La obra que se arma pegando materiales sobre una superficie es el ___ ."
-    ]
-   },
-   "ejemplo_solo": {
-    "titulo": "tu turno",
-    "planteo": "Hacé un frotage de tres superficies distintas y armá con los resultados un collage chico. Escribí qué textura te sorprendió."
-   },
-   "tip": {
-    "titulo": "Una técnica por vez",
-    "texto": "Probá una técnica por vez para ver qué aporta cada una."
-   },
-   "ojo": [
-    "Apretar el papel y moverlo mientras se hace el frotage.",
-    "Usar solo pegamento en exceso."
-   ],
-   "resumen": [
-    {
-     "titulo": "Frotage",
-     "texto": "Copia texturas."
-    },
-    {
-     "titulo": "Collage",
-     "texto": "Pega materiales."
-    },
-    {
-     "titulo": "Ensamblaje",
-     "texto": "Obra en volumen."
-    },
-    {
-     "titulo": "Combinar",
-     "texto": "Elegir según el resultado."
-    }
-   ],
-   "glosario": [
-    {
-     "palabra": "Frotage",
-     "significado": "Copiar un relieve frotando."
-    },
-    {
-     "palabra": "Collage",
-     "significado": "Obra con materiales pegados."
-    },
-    {
-     "palabra": "Ensamblaje",
-     "significado": "Obra en tres dimensiones."
-    },
-    {
-     "palabra": "Soporte",
-     "significado": "Superficie sobre la que se trabaja."
-    }
-   ],
-   "carpeta": [
-    "Olga apoya un papel sobre una rejilla y pasa el crayón acostado. ¿Qué técnica usa?",
-    "Tadeo forma un pez pegando trozos de mapas viejos sobre un cartón. ¿Es un collage o un frotage?",
-    "Una obra hecha con piezas unidas se ve distinta desde atrás y desde el costado. ¿Es plana o tiene volumen?",
-    "A Lola la marca de su frotage le salió doble porque el papel se corrió. ¿Qué debía hacer con él: sujetarlo o moverlo más?"
-   ],
-   "respuestas_carpeta": [
-    [
-     "frotage",
-     "el frotage",
-     "frottage"
-    ],
-    [
-     "collage",
-     "un collage"
-    ],
-    [
-     "tiene volumen",
-     "volumen",
-     "con volumen"
-    ],
-    [
-     "sujetarlo",
-     "sujetar"
-    ]
-   ],
-   "soluciones": {
-    "incompleto": "Frotage. Collage.",
-    "solo": "Hice frotage de una moneda, una hoja y una rejilla. Después pegué los recortes y armé un paisaje. Me sorprendió la hoja.",
-    "carpeta": [
-     "Frotage.",
-     "Un collage.",
-     "Tiene volumen.",
-     "Sujetarlo."
-    ]
-   },
-   "leccion": {
-    "temas": [
-     {
-      "titulo": "Frotage: copiar un relieve",
-      "ejemplo": {
-       "motor": "tecnicas_mixtas",
-       "p": {
-        "modo": "frotage"
-       }
-      },
-      "ejercicio": {
-       "motor": "ordenar_x",
-       "p": {
-        "consigna": "Vas a hacer un frotage de una rejilla. Ordená los pasos.",
-        "items": [
-         {
-          "lista": [
-           "Elegir una superficie con relieve",
-           "Apoyar un papel fino encima",
-           "Sujetar el papel para que no se corra",
-           "Frotar con el lápiz de costado"
+        "t": "classify",
+        "p": "[[esquema]] Completá el esquema: ¿textura táctil o visual?",
+        "o": {
+          "elementos": [
+            "Un empedrado pintado en papel liso",
+            "Una lija pegada en un cartón",
+            "La foto de una corteza",
+            "Un trozo de corderito"
+          ],
+          "categorias": [
+            "Táctil",
+            "Visual"
           ]
-         }
-        ]
-       }
+        },
+        "r": {
+          "categorias": {
+            "Una lija pegada en un cartón": "Táctil",
+            "Un trozo de corderito": "Táctil",
+            "La foto de una corteza": "Visual",
+            "Un empedrado pintado en papel liso": "Visual"
+          }
+        },
+        "e": "Fijate si el relieve es real.",
+        "n": "aplicar"
       },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Frotage",
-        "texto": "Es una técnica que registra el relieve de una superficie al frotar un lápiz o un crayón sobre un papel apoyado en ella."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "Las partes que sobresalen reciben más material y por eso quedan más marcadas que las hundidas. Funciona bien con monedas, tablas, suelas limpias o canastos. El resultado puede guardarse como muestra, o recortarse para formar parte de otra imagen más grande."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "El papel queda quieto.",
-         "El relieve aparece al frotar."
-        ]
-       }
-      ]
-     },
-     {
-      "titulo": "Collage: componer pegando",
-      "ejemplo": {
-       "motor": "recorrido",
-       "p": {
-        "items": [
-         {
-          "nombre": "Un collage de una ciudad",
-          "ficha": "🏙️",
-          "est": [
-           [
-            "Juntar",
-            "🗂️",
-            "reunir recortes de revistas, telas y papeles",
-            "unos materiales"
-           ],
-           [
-            "Recortar",
-            "✂️",
-            "dar a cada trozo la forma que hace falta",
-            "unas piezas"
-           ],
-           [
-            "Probar",
-            "🔀",
-            "mover las piezas sin pegarlas todavía",
-            "una composición"
-           ],
-           [
-            "Pegar",
-            "🧴",
-            "fijar cada capa sobre el soporte",
-            "un collage"
-           ]
+      {
+        "t": "matching",
+        "p": "[[memorama]] Uní cada cosa con una palabra para su superficie.",
+        "o": {
+          "izquierda": [
+            "Un espejo",
+            "Una lija",
+            "Un peluche",
+            "Un pescado"
+          ],
+          "derecha": [
+            "lisa",
+            "áspera",
+            "suave y peluda",
+            "escamosa"
           ]
-         }
-        ]
-       }
-      },
-      "ejercicio": {
-       "motor": "tecnicas_mixtas_x",
-       "p": {}
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Collage",
-        "texto": "Es una obra que se compone pegando sobre un soporte fragmentos de distintos materiales, como papeles, telas o fotografías."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "Un recorte puede cambiar de significado cuando se lo ubica junto a otros: una foto de hojas puede convertirse en el pelo de un personaje. Mover las piezas antes de fijarlas permite probar varias ubicaciones y elegir la que mejor comunica la idea."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Se reúnen fragmentos.",
-         "Se prueba antes de pegar."
-        ]
-       }
-      ]
-     },
-     {
-      "titulo": "Ensamblaje: unir en volumen",
-      "ejemplo": {
-       "motor": "escultura",
-       "p": {
-        "parte": "ensamblar"
-       }
-      },
-      "ejercicio": {
-       "motor": "clasificar_x",
-       "p": {
-        "consigna": "¿La obra descripta es un frotage, un collage o un ensamblaje?",
-        "items": [
-         [
-          "La marca de un encaje copiada con crayón",
-          0
-         ],
-         [
-          "La textura de una pared registrada con lápiz",
-          0
-         ],
-         [
-          "Un rostro hecho con recortes pegados en una hoja",
-          1
-         ],
-         [
-          "Un paisaje de papeles de diario encolados",
-          1
-         ],
-         [
-          "Un robot armado con cajas y tapas",
-          2
-         ],
-         [
-          "Un pájaro hecho uniendo cucharas y alambre",
-          2
-         ]
-        ],
-        "cajas": [
-         "Frotage",
-         "Collage",
-         "Ensamblaje"
-        ],
-        "cuantos": 6
-       }
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Ensamblaje",
-        "texto": "Es una obra con volumen que se arma al unir objetos, piezas o fragmentos que ya existían antes."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "A diferencia de una imagen plana, ocupa espacio y puede verse distinta desde cada lado. Quien la arma tiene que pensar cómo va a sostenerse y qué unión resiste el peso. Los objetos conservan algo de su aspecto, pero juntos forman otra cosa."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Tiene volumen.",
-         "Las uniones deben resistir."
-        ]
-       }
-      ]
-     }
-    ],
-    "recuerda": [
-     {
-      "concepto": "Registrar",
-      "definicion": "Es dejar en un papel la huella o los datos de algo para volver a verlos.",
-      "ejemplo": "la marca de una rejilla"
-     },
-     {
-      "concepto": "Fragmento",
-      "definicion": "Es una parte o un pedazo separado de algo más grande.",
-      "ejemplo": "un recorte de revista"
-     },
-     {
-      "concepto": "Volumen",
-      "definicion": "Es el espacio que ocupa un cuerpo con alto, ancho y profundidad.",
-      "ejemplo": "una caja"
-     },
-     {
-      "concepto": "Unión",
-      "definicion": "Es la manera en que dos piezas quedan sujetas una con la otra.",
-      "ejemplo": "un nudo de alambre"
-     }
-    ]
-   },
-   "carpeta_nivel": [
-    "aplicar",
-    "aplicar",
-    "analizar",
-    "error"
-   ]
-  },
-  "3": {
-   "objetivo": "Vas a elegir materiales y soportes según lo que querés expresar.",
-   "vas_a_ver": [
-    "Soporte y material",
-    "Papel y cartón",
-    "Tela y madera",
-    "Materiales reciclados"
-   ],
-   "secciones": [
-    {
-     "etapa": 1,
-     "titulo": "Soporte y material",
-     "bloques": [
-      {
-       "tipo": "definicion",
-       "titulo": "Soporte",
-       "texto": "Superficie sobre la que se trabaja una obra: papel, tela, madera, pared."
+        },
+        "r": {
+          "pares": {
+            "Un espejo": "lisa",
+            "Una lija": "áspera",
+            "Un peluche": "suave y peluda",
+            "Un pescado": "escamosa"
+          }
+        },
+        "e": "Pensá en tocarlas o mirarlas.",
+        "n": "aplicar"
       },
       {
-       "tipo": "parrafo",
-       "texto": "El material es lo que se usa para hacer la obra, como lápiz, acrílico o tinta. El soporte y el material se eligen en conjunto."
+        "t": "tap_text",
+        "p": "[[error]] Joaco explicó las texturas. Tocá la frase equivocada.",
+        "o": {
+          "segmentos": [
+            "La arena real tiene textura táctil.",
+            "Un dibujo de arena en papel liso tiene grandes granos que se sienten.",
+            "Las marcas repetidas pueden sugerir una superficie.",
+            "La vista ayuda a reconocer texturas."
+          ],
+          "modo": "lineas"
+        },
+        "r": {
+          "tocar": [
+            1
+          ]
+        },
+        "e": "El dibujo liso solo lo representa.",
+        "n": "error"
+      },
+      {
+        "t": "multiple_choice",
+        "p": "Querés que la lana de una oveja dibujada se reconozca sin pegar nada. ¿Qué conviene probar?",
+        "o": [
+          "Repetir rulos chicos variando la presión",
+          "Pintar la oveja de un solo gris parejo",
+          "Trazar una única línea recta"
+        ],
+        "r": {
+          "correcta": "Repetir rulos chicos variando la presión"
+        },
+        "e": "Las marcas parecidas al objeto crean textura visual.",
+        "n": "analizar"
       }
-     ]
-    },
-    {
-     "etapa": 1,
-     "titulo": "Papel y cartón",
-     "bloques": [
-      {
-       "tipo": "tabla",
-       "titulo": "Papeles y cartones",
-       "columnas": [
-        "Soporte",
-        "Para qué sirve"
-       ],
-       "filas": [
-        [
-         "Papel liso",
-         "Dibujo y lápiz"
-        ],
-        [
-         "Papel con grano",
-         "Acuarela y carbonilla"
-        ],
-        [
-         "Cartón",
-         "Collage y relieves"
-        ]
-       ],
-       "iguales": true
-      }
-     ]
-    },
-    {
-     "etapa": 2,
-     "titulo": "Tela y madera",
-     "bloques": [
-      {
-       "tipo": "parrafo",
-       "texto": "La tela, como el lienzo, se usa para pintura al óleo y acrílico. La madera da una superficie firme y con vetas propias, que pueden formar parte de la obra."
-      },
-      {
-       "tipo": "importante",
-       "titulo": "Preparar el soporte",
-       "texto": "Algunos soportes necesitan una capa de base antes de pintar."
-      }
-     ]
-    },
-    {
-     "etapa": 2,
-     "titulo": "Materiales reciclados",
-     "bloques": [
-      {
-       "tipo": "parrafo",
-       "texto": "Cartones, tapitas, telas viejas y envases se pueden reutilizar en una obra. Reciclar también transmite un mensaje sobre el cuidado del ambiente."
-      },
-      {
-       "tipo": "tabla",
-       "titulo": "Ideas de reciclado",
-       "columnas": [
-        "Material",
-        "Posible uso"
-       ],
-       "filas": [
-        [
-         "Tapitas",
-         "Mosaico"
-        ],
-        [
-         "Cartón",
-         "Relieve"
-        ],
-        [
-         "Telas",
-         "Collage"
-        ]
-       ],
-       "iguales": true
-      }
-     ]
-    }
-   ],
-   "ejemplo_completo": {
-    "titulo": "elegir",
-    "planteo": "Querés hacer una obra con mucho relieve. ¿Qué elegís?",
-    "pasos": [
-     "Soporte firme: un cartón grueso.",
-     "Materiales con volumen: tapitas y telas.",
-     "Pegamento fuerte.",
-     "Una capa de pintura para unir los colores."
-    ]
-   },
-   "ejemplo_incompleto": {
-    "titulo": "completar",
-    "planteo": "Completá.",
-    "pasos": [
-     "La superficie sobre la que se trabaja una obra es el ___ .",
-     "Los materiales usados de nuevo son materiales ___ ."
-    ]
-   },
-   "ejemplo_solo": {
-    "titulo": "tu turno",
-    "planteo": "Elegí un soporte y dos materiales distintos para una obra sobre tu barrio. Anotá por qué los elegiste."
-   },
-   "tip": {
-    "titulo": "Soporte y material",
-    "texto": "Pensá primero en el soporte y después en los materiales: se eligen juntos."
-   },
-   "ojo": [
-    "Pintar con acuarela sobre un papel muy fino que se rompe.",
-    "Tirar materiales que se podrían reutilizar."
-   ],
-   "resumen": [
-    {
-     "titulo": "Soporte",
-     "texto": "Superficie de la obra."
-    },
-    {
-     "titulo": "Material",
-     "texto": "Con lo que se hace."
-    },
-    {
-     "titulo": "Papel y cartón",
-     "texto": "Según la técnica."
-    },
-    {
-     "titulo": "Reciclados",
-     "texto": "Dan una segunda vida."
-    }
-   ],
-   "glosario": [
-    {
-     "palabra": "Soporte",
-     "significado": "Superficie de trabajo."
-    },
-    {
-     "palabra": "Lienzo",
-     "significado": "Tela para pintar."
-    },
-    {
-     "palabra": "Veta",
-     "significado": "Dibujo natural de la madera."
-    },
-    {
-     "palabra": "Reciclar",
-     "significado": "Usar de nuevo."
-    }
-   ],
-   "carpeta": [
-    "Iván dibuja con carbonilla sobre una hoja. ¿Cuál es el soporte: la hoja o la carbonilla?",
-    "Para pegar piedritas, Ada duda entre papel de calcar y cartón grueso. ¿Cuál conviene probar?",
-    "Las líneas naturales de una tabla quedan a la vista y forman parte de un paisaje. ¿Cómo se llaman esas líneas?",
-    "Simón quiere usar una lata con un borde cortante tal como la encontró. ¿Es seguro? Respondé con una palabra: sí o no."
-   ],
-   "respuestas_carpeta": [
-    [
-     "la hoja",
-     "hoja"
     ],
-    [
-     "carton grueso",
-     "cartón grueso",
-     "el carton grueso",
-     "el cartón grueso",
-     "carton",
-     "cartón"
-    ],
-    [
-     "vetas",
-     "las vetas",
-     "veta"
-    ],
-    [
-     "no"
-    ]
-   ],
-   "soluciones": {
-    "incompleto": "Soporte. Reciclados.",
-    "solo": "Elegí un cartón grueso como soporte, tapitas y telas como materiales. Quise mostrar mi barrio con colores y relieves.",
-    "carpeta": [
-     "La hoja.",
-     "El cartón grueso.",
-     "Vetas.",
-     "No."
-    ]
-   },
-   "leccion": {
-    "temas": [
-     {
-      "titulo": "El soporte cambia el resultado",
-      "ejemplo": {
-       "motor": "soportes",
-       "p": {}
+    "2": [
+      {
+        "t": "ordering",
+        "p": "[[etapas]] Ordená cómo se arma un collage.",
+        "o": [
+          "Recortar las piezas",
+          "Probar ubicaciones",
+          "Reunir materiales",
+          "Pegar cada capa"
+        ],
+        "r": {
+          "orden": [
+            "Reunir materiales",
+            "Recortar las piezas",
+            "Probar ubicaciones",
+            "Pegar cada capa"
+          ]
+        },
+        "e": "Se prueba antes de fijar.",
+        "n": "aplicar"
       },
-      "ejercicio": {
-       "motor": "soportes_x",
-       "p": {}
+      {
+        "t": "matching",
+        "p": "[[causas]] Uní cada acción con lo que permite lograr.",
+        "o": {
+          "izquierda": [
+            "Sujetar el papel al frotar",
+            "Mover recortes antes de pegar",
+            "Reforzar una unión",
+            "Girar alrededor de un ensamblaje"
+          ],
+          "derecha": [
+            "ver todos sus lados",
+            "que la pieza no se caiga",
+            "comparar composiciones",
+            "que la marca no se duplique"
+          ]
+        },
+        "r": {
+          "pares": {
+            "Sujetar el papel al frotar": "que la marca no se duplique",
+            "Mover recortes antes de pegar": "comparar composiciones",
+            "Reforzar una unión": "que la pieza no se caiga",
+            "Girar alrededor de un ensamblaje": "ver todos sus lados"
+          }
+        },
+        "e": "Cada acción tiene un efecto.",
+        "n": "aplicar"
       },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Soporte",
-        "texto": "Es la superficie sobre la que se realiza una obra y que recibe los materiales que usa quien la crea."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "El material es aquello que se aplica o se agrega, como grafito, tinta o acrílico. Una misma línea puede verse pareja en un lugar y cortada en otro, porque la superficie también participa. Por eso conviene pensar los dos juntos antes de empezar."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "El soporte recibe.",
-         "El material se aplica."
-        ]
-       }
-      ]
-     },
-     {
-      "titulo": "Elegir según el trabajo",
-      "ejemplo": {
-       "motor": "esquema",
-       "p": {
-        "items": [
-         {
-          "nombre": "Qué soporte conviene probar",
-          "cols": [
-           "Si vas a…",
-           "Soporte para probar",
-           "Por qué"
+      {
+        "t": "tap_text",
+        "p": "[[error]] Sol contó su frotage. Tocá el paso equivocado.",
+        "o": {
+          "segmentos": [
+            "Busqué una tabla con vetas marcadas.",
+            "Le apoyé un papel fino.",
+            "Moví el papel de un lado a otro mientras frotaba.",
+            "Pasé el crayón acostado."
+          ],
+          "modo": "lineas"
+        },
+        "r": {
+          "tocar": [
+            2
+          ]
+        },
+        "e": "El papel debe quedar quieto.",
+        "n": "error"
+      },
+      {
+        "t": "multiple_choice",
+        "p": "Tu figura de cartón y tapas se cae hacia un lado. ¿Qué revisarías primero?",
+        "o": [
+          "La base y las uniones",
+          "El nombre de la obra",
+          "La cantidad de colores del fondo"
+        ],
+        "r": {
+          "correcta": "La base y las uniones"
+        },
+        "e": "Un ensamblaje tiene que sostenerse.",
+        "n": "analizar"
+      }
+    ],
+    "3": [
+      {
+        "t": "classify",
+        "p": "[[balanza]] ¿Conviene pegar tapas pesadas sobre una hoja fina? Pesá cada argumento.",
+        "o": {
+          "elementos": [
+            "Ocupa poco lugar al empezar",
+            "Las piezas pueden despegarse al moverla",
+            "La hoja es fácil de conseguir",
+            "Se puede doblar con el peso"
+          ],
+          "categorias": [
+            "A favor",
+            "En contra"
+          ]
+        },
+        "r": {
+          "categorias": {
+            "La hoja es fácil de conseguir": "A favor",
+            "Ocupa poco lugar al empezar": "A favor",
+            "Se puede doblar con el peso": "En contra",
+            "Las piezas pueden despegarse al moverla": "En contra"
+          }
+        },
+        "e": "El soporte tiene que aguantar el material.",
+        "n": "analizar"
+      },
+      {
+        "t": "classify",
+        "p": "[[esquema]] En cada trabajo, ¿se nombra un soporte o un material que se aplica?",
+        "o": {
+          "elementos": [
+            "La tinta del dibujo",
+            "La tabla donde se pinta",
+            "El acrílico del cuadro",
+            "La hoja donde se dibuja"
+          ],
+          "categorias": [
+            "Soporte",
+            "Material"
+          ]
+        },
+        "r": {
+          "categorias": {
+            "La tabla donde se pinta": "Soporte",
+            "La hoja donde se dibuja": "Soporte",
+            "La tinta del dibujo": "Material",
+            "El acrílico del cuadro": "Material"
+          }
+        },
+        "e": "El soporte recibe y el material se aplica.",
+        "n": "aplicar"
+      },
+      {
+        "t": "multi_select",
+        "p": "[[chequeo]] «¡Cualquier descarte sirve así como está, aunque esté sucio o tenga puntas filosas!».",
+        "o": [
+          "Usa signos de exclamación",
+          "No pide limpiar el material",
+          "Habla de materiales usados",
+          "Ignora que algo puede lastimar"
+        ],
+        "r": {
+          "correctas": [
+            "No pide limpiar el material",
+            "Ignora que algo puede lastimar"
+          ]
+        },
+        "e": "Antes hay que revisar limpieza y seguridad.",
+        "n": "analizar"
+      },
+      {
+        "t": "multiple_choice",
+        "p": "Vas a usar mucha agua con acuarela. ¿Qué soporte conviene probar?",
+        "o": [
+          "Un papel grueso para agua",
+          "Una servilleta de cocina",
+          "Un papel de seda fino"
+        ],
+        "r": {
+          "correcta": "Un papel grueso para agua"
+        },
+        "e": "Resiste mejor la humedad.",
+        "n": "aplicar"
+      }
+    ],
+    "4": [
+      {
+        "t": "ordering",
+        "p": "[[etapas]] Ordená el plan de Uma para su paisaje mixto.",
+        "o": [
+          "Pegar las piezas con textura",
+          "Pintar las zonas grandes del fondo",
+          "Sumar las líneas finas de encima",
+          "Esperar que seque"
+        ],
+        "r": {
+          "orden": [
+            "Pintar las zonas grandes del fondo",
+            "Esperar que seque",
+            "Pegar las piezas con textura",
+            "Sumar las líneas finas de encima"
+          ]
+        },
+        "e": "Cada capa se apoya en la anterior.",
+        "n": "aplicar"
+      },
+      {
+        "t": "matching",
+        "p": "[[memorama]] Uní cada pregunta de revisión con lo que controla.",
+        "o": {
+          "izquierda": [
+            "¿Se reconoce el tema?",
+            "¿Se despega algo?",
+            "¿Mancha al tocar?",
+            "¿Un rincón pesa demasiado?"
+          ],
+          "derecha": [
+            "la idea",
+            "las uniones",
+            "el secado",
+            "el equilibrio"
+          ]
+        },
+        "r": {
+          "pares": {
+            "¿Se reconoce el tema?": "la idea",
+            "¿Se despega algo?": "las uniones",
+            "¿Mancha al tocar?": "el secado",
+            "¿Un rincón pesa demasiado?": "el equilibrio"
+          }
+        },
+        "e": "Cada pregunta mira algo distinto.",
+        "n": "aplicar"
+      },
+      {
+        "t": "classify",
+        "p": "[[balanza]] ¿Conviene sumar brillantina en toda la obra al final? Pesá cada argumento.",
+        "o": {
+          "elementos": [
+            "Refleja la luz y se hace notar",
+            "Puede tapar lo que querías destacar",
+            "No deja zonas de descanso",
+            "Aporta una textura llamativa"
+          ],
+          "categorias": [
+            "A favor",
+            "En contra"
+          ]
+        },
+        "r": {
+          "categorias": {
+            "Aporta una textura llamativa": "A favor",
+            "Refleja la luz y se hace notar": "A favor",
+            "Puede tapar lo que querías destacar": "En contra",
+            "No deja zonas de descanso": "En contra"
+          }
+        },
+        "e": "Una textura en todas partes compite con el resto.",
+        "n": "analizar"
+      },
+      {
+        "t": "numeric",
+        "p": "[[problema]] Un trabajo tiene 3 capas y cada una necesita 20 minutos de secado antes de seguir o guardar. ¿Cuántos minutos de secado suma en total?",
+        "o": {},
+        "r": {
+          "acepta": [
+            60
+          ]
+        },
+        "e": "3 × 20 = 60.",
+        "n": "aplicar"
+      }
+    ],
+    "5": [
+      {
+        "t": "ordering",
+        "p": "[[etapas]] Vas a crear un árbol en técnica mixta. Ordená el trabajo.",
+        "o": [
+          "Revisar uniones y secado",
+          "Probar las texturas",
+          "Armar la obra por capas",
+          "Elegir un soporte que aguante"
+        ],
+        "r": {
+          "orden": [
+            "Elegir un soporte que aguante",
+            "Probar las texturas",
+            "Armar la obra por capas",
+            "Revisar uniones y secado"
+          ]
+        },
+        "e": "Del soporte a la revisión.",
+        "n": "aplicar"
+      },
+      {
+        "t": "table_fill",
+        "p": "[[comparativa]] Escribí el nombre de la técnica: FROTAGE o ENSAMBLAJE.",
+        "o": {
+          "columnas": [
+            "Descripción",
+            "Técnica"
           ],
           "filas": [
-           [
-            "dibujar detalles con lápiz",
-            "papel liso",
-            "permite trazos parejos"
-           ],
-           [
-            "pintar con acuarela",
-            "papel grueso para agua",
-            "aguanta mejor la humedad"
-           ],
-           [
-            "pegar tapas y maderitas",
-            "cartón rígido",
-            "sostiene el peso"
-           ],
-           [
-            "pintar con acrílico una obra grande",
-            "lienzo preparado",
-            "es firme y recibe la pintura"
-           ]
+            [
+              "Copiar con lápiz el relieve de una moneda",
+              ""
+            ],
+            [
+              "Unir piezas en tres dimensiones",
+              ""
+            ]
+          ]
+        },
+        "r": {
+          "celdas": {
+            "1|Técnica": [
+              "frotage"
+            ],
+            "2|Técnica": [
+              "ensamblaje",
+              "ensamblado"
+            ]
+          }
+        },
+        "e": "Una registra; la otra construye en volumen.",
+        "n": "aplicar"
+      },
+      {
+        "t": "matching",
+        "p": "[[causas]] Uní cada elección con lo que busca resolver.",
+        "o": {
+          "izquierda": [
+            "Un cartón firme",
+            "Una zona lisa",
+            "Una muestra previa",
+            "Un descarte limpio"
           ],
-          "cierre": "Una prueba pequeña confirma la elección."
-         }
-        ]
-       }
-      },
-      "ejercicio": {
-       "motor": "unir_x",
-       "p": {
-        "consigna": "Uní cada problema con lo que le conviene probar a quien crea.",
-        "items": [
-         {
-          "pares": [
-           [
-            "La hoja se arruga con agua",
-            "un papel más grueso"
-           ],
-           [
-            "El collage pesado se dobla",
-            "un cartón rígido"
-           ],
-           [
-            "La pintura no se adhiere bien",
-            "una capa de base"
-           ],
-           [
-            "Las vetas tapan un detalle",
-            "una zona más lisa"
-           ]
+          "derecha": [
+            "reutilizar con cuidado",
+            "ver cómo reacciona un material",
+            "dar descanso a la mirada",
+            "sostener peso"
           ]
-         }
-        ]
-       }
+        },
+        "r": {
+          "pares": {
+            "Un cartón firme": "sostener peso",
+            "Una zona lisa": "dar descanso a la mirada",
+            "Una muestra previa": "ver cómo reacciona un material",
+            "Un descarte limpio": "reutilizar con cuidado"
+          }
+        },
+        "e": "Cada elección responde a una necesidad.",
+        "n": "aplicar"
       },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Base",
-        "texto": "Es una capa preparatoria que se coloca sobre algunos soportes para que reciban mejor la pintura u otros materiales."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "No todos la necesitan, y el tipo adecuado depende de la superficie y de la pintura. También importan el peso de lo que se va a pegar y la cantidad de agua que se usará. Leer las indicaciones del envase y probar en un trozo ayuda."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Importan el peso y el agua.",
-         "Algunos piden preparación."
-        ]
-       }
-      ]
-     },
-     {
-      "titulo": "Reutilizar materiales",
-      "ejemplo": {
-       "motor": "reciclado",
-       "p": {}
-      },
-      "ejercicio": {
-       "motor": "ordenar_x",
-       "p": {
-        "consigna": "Vas a hacer un relieve con cartones de envases. Ordená el trabajo.",
-        "items": [
-         {
-          "lista": [
-           "Juntar cartones y limpiarlos",
-           "Separarlos por tamaño",
-           "Acomodarlos sin pegar",
-           "Pegarlos sobre una base firme"
-          ]
-         }
-        ]
-       }
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Material reutilizado",
-        "texto": "Es un objeto o un resto que ya tuvo un uso y que vuelve a emplearse, en este caso como parte de una obra."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "Tapitas, retazos y cartones aportan colores, formas y superficies que no hace falta fabricar. Antes de usarlos hay que revisar que estén limpios, secos y que no tengan bordes que lastimen. Además, la elección de un descarte puede sumar un mensaje sobre el consumo."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Limpios, secos y seguros.",
-         "También comunican."
-        ]
-       }
-      ]
-     }
-    ],
-    "recuerda": [
-     {
-      "concepto": "Lienzo",
-      "definicion": "Es una tela, generalmente tensada y preparada, que se usa para pintar.",
-      "ejemplo": "un cuadro en un bastidor"
-     },
-     {
-      "concepto": "Grano",
-      "definicion": "Es el pequeño relieve que tienen algunos papeles y que afecta el trazo.",
-      "ejemplo": "una hoja para acuarela"
-     },
-     {
-      "concepto": "Veta",
-      "definicion": "Es el dibujo de líneas que la madera muestra de manera natural.",
-      "ejemplo": "las rayas de una tabla"
-     },
-     {
-      "concepto": "Adherir",
-      "definicion": "Es lograr quedar bien pegado o sujeto encima de una superficie.",
-      "ejemplo": "la pintura sobre la base"
-     }
+      {
+        "t": "multiple_choice",
+        "p": "En tu obra todas las texturas compiten y el tema no se distingue. ¿Qué cambio probarías?",
+        "o": [
+          "Dar protagonismo a una y calmar otras zonas",
+          "Agregar tres texturas nuevas",
+          "Cubrir todo con el mismo relieve fuerte"
+        ],
+        "r": {
+          "correcta": "Dar protagonismo a una y calmar otras zonas"
+        },
+        "e": "La jerarquía ayuda a leer la imagen.",
+        "n": "analizar"
+      }
     ]
-   },
-   "carpeta_nivel": [
-    "aplicar",
-    "aplicar",
-    "analizar",
-    "error"
-   ]
   },
-  "4": {
-   "objetivo": "Vas a combinar técnicas para armar una obra de técnica mixta.",
-   "vas_a_ver": [
-    "Qué es la técnica mixta",
-    "Capas y orden",
-    "Armonía de texturas",
-    "Obra final"
-   ],
-   "secciones": [
-    {
-     "etapa": 1,
-     "titulo": "Qué es la técnica mixta",
-     "bloques": [
-      {
-       "tipo": "definicion",
-       "titulo": "Técnica mixta",
-       "texto": "Obra que combina dos o más técnicas o materiales, como dibujo, pintura y collage."
-      },
-      {
-       "tipo": "parrafo",
-       "texto": "La técnica mixta permite sumar la textura, el color y el volumen en una misma obra."
-      }
-     ]
-    },
-    {
-     "etapa": 1,
-     "titulo": "Capas y orden",
-     "bloques": [
-      {
-       "tipo": "tabla",
-       "titulo": "Orden de trabajo",
-       "columnas": [
-        "Paso",
-        "Qué se hace"
-       ],
-       "filas": [
-        [
-         "1. Fondo",
-         "Pintar o pegar la base"
-        ],
-        [
-         "2. Texturas",
-         "Sumar frotage y collage"
-        ],
-        [
-         "3. Dibujo",
-         "Marcar formas con lápiz o tinta"
-        ],
-        [
-         "4. Detalles",
-         "Agregar brillos y toques finales"
-        ]
-       ],
-       "iguales": true
-      }
-     ]
-    },
-    {
-     "etapa": 2,
-     "titulo": "Armonía de texturas",
-     "bloques": [
-      {
-       "tipo": "parrafo",
-       "texto": "Si hay demasiadas texturas distintas, la obra se ve cargada. Conviene que una domine y las otras acompañen, igual que con los colores."
-      },
-      {
-       "tipo": "importante",
-       "titulo": "Descanso visual",
-       "texto": "Dejar una zona lisa ayuda a que se destaquen las texturas."
-      }
-     ]
-    },
-    {
-     "etapa": 2,
-     "titulo": "Obra final",
-     "bloques": [
-      {
-       "tipo": "tabla",
-       "titulo": "Qué revisar al terminar",
-       "columnas": [
-        "Pregunta",
-        "Qué mirar"
-       ],
-       "filas": [
-        [
-         "¿Se entiende la idea?",
-         "Tema y mensaje"
-        ],
-        [
-         "¿Hay equilibrio?",
-         "Texturas y colores"
-        ],
-        [
-         "¿Se secó todo?",
-         "Evitar que se despegue"
-        ]
-       ],
-       "iguales": true
-      }
-     ]
-    }
-   ],
-   "ejemplo_completo": {
-    "titulo": "técnica mixta",
-    "planteo": "Vas a armar una obra sobre el mar con técnica mixta. ¿Cómo la planeás?",
-    "pasos": [
-     "Fondo: pintura azul con esponja.",
-     "Texturas: arena pegada y frotage de redes.",
-     "Dibujo: peces con lápiz negro.",
-     "Detalles: brillos blancos de pintura."
-    ]
-   },
-   "ejemplo_incompleto": {
-    "titulo": "completar",
-    "planteo": "Completá.",
-    "pasos": [
-     "La obra que combina dos o más técnicas o materiales es de técnica ___ .",
-     "Conviene que una textura ___ y las otras acompañen."
-    ]
-   },
-   "ejemplo_solo": {
-    "titulo": "tu turno",
-    "planteo": "Armá una obra chica de técnica mixta con al menos tres materiales o técnicas. Anotá el orden que seguiste."
-   },
-   "tip": {
-    "titulo": "Menos es más",
-    "texto": "Una zona lisa le da descanso a la mirada y hace que se luzcan las texturas."
-   },
-   "ojo": [
-    "Pegar todos los materiales a la vez, sin orden.",
-    "Usar demasiadas texturas distintas en la misma obra."
-   ],
-   "resumen": [
-    {
-     "titulo": "Mixta",
-     "texto": "Combina técnicas."
-    },
-    {
-     "titulo": "Orden",
-     "texto": "Fondo, texturas, dibujo, detalles."
-    },
-    {
-     "titulo": "Armonía",
-     "texto": "Una textura domina."
-    },
-    {
-     "titulo": "Revisar",
-     "texto": "Idea, equilibrio y secado."
-    }
-   ],
-   "glosario": [
-    {
-     "palabra": "Técnica mixta",
-     "significado": "Combina técnicas o materiales."
-    },
-    {
-     "palabra": "Capa",
-     "significado": "Cada nivel de material."
-    },
-    {
-     "palabra": "Equilibrio",
-     "significado": "Reparto parejo."
-    },
-    {
-     "palabra": "Acabado",
-     "significado": "Toques finales."
-    }
-   ],
-   "carpeta": [
-    "Mara combina frotage, pintura y recortes en un solo trabajo. ¿Qué nombre recibe: técnica mixta o técnica única?",
-    "En un cuadro lleno de relieves, ¿qué zona conviene sumar para que la mirada descanse: una lisa o una más recargada?",
-    "Al sacudir suavemente su obra, Leo nota una pieza floja. ¿Qué parte tiene que volver a fijar y revisar: la unión o el título?",
-    "Vera quiere apilar su collage cuando el pegamento todavía está húmedo. ¿Qué le falta esperar?"
-   ],
-   "respuestas_carpeta": [
+  "examen": [
     [
-     "tecnica mixta",
-     "técnica mixta",
-     "mixta"
+      1,
+      {
+        "t": "multiple_choice",
+        "p": "Acariciás una canasta y sentís sus tiras que suben y bajan. ¿Qué textura percibís?",
+        "o": [
+          "Táctil",
+          "Solamente visual",
+          "Ninguna"
+        ],
+        "r": {
+          "correcta": "Táctil"
+        },
+        "e": "El relieve es real.",
+        "n": "aplicar"
+      }
     ],
     [
-     "una lisa",
-     "lisa",
-     "una zona lisa",
-     "la lisa"
-    ],
-    [
-     "la union",
-     "la unión",
-     "union",
-     "unión"
-    ],
-    [
-     "el secado",
-     "secado",
-     "que seque",
-     "que se seque"
-    ]
-   ],
-   "soluciones": {
-    "incompleto": "Mixta. Equilibrio.",
-    "solo": "Pinté el fondo, pegué arena, hice frotage de una red, dibujé peces y agregué brillos. Primero hice las capas y después los detalles.",
-    "carpeta": [
-     "Técnica mixta.",
-     "Una lisa.",
-     "La unión.",
-     "El secado."
-    ]
-   },
-   "leccion": {
-    "temas": [
-     {
-      "titulo": "Trabajar por capas",
-      "ejemplo": {
-       "motor": "tecnicas_mixtas",
-       "p": {
-        "modo": "mixta"
-       }
-      },
-      "ejercicio": {
-       "motor": "elegir_x",
-       "p": {
-        "consigna": "Elegí la respuesta correcta.",
-        "items": [
-         {
-          "cons": "Querés pegar un recorte sobre una zona recién pintada. ¿Qué conviene hacer antes?",
-          "ops": [
-           "Esperar a que la pintura seque",
-           "Poner más agua",
-           "Frotar la zona con la mano"
+      1,
+      {
+        "t": "classify",
+        "p": "Clasificá cada ejemplo.",
+        "o": {
+          "elementos": [
+            "Algodón pegado",
+            "Madera dibujada en una hoja",
+            "Foto de una piel de víbora",
+            "Arena adherida"
           ],
-          "ayuda": "Una capa húmeda puede arruinar la siguiente."
-         },
-         {
-          "cons": "Querés que unas líneas finas queden visibles al final. ¿Cuándo conviene sumarlas?",
-          "ops": [
-           "Después de las capas que podrían taparlas",
-           "Antes de cubrir toda la hoja con papel",
-           "Antes de elegir el soporte"
-          ],
-          "ayuda": "Pensá qué queda arriba."
-         },
-         {
-          "cons": "¿Cuál de estos trabajos es de técnica mixta?",
-          "ops": [
-           "Crayón, acuarela y recortes en una misma obra",
-           "Un dibujo hecho solo con un lápiz",
-           "Una hoja en blanco"
-          ],
-          "ayuda": "Buscá más de una técnica."
-         }
-        ]
-       }
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Técnica mixta",
-        "texto": "Es la manera de trabajar que combina en una misma obra dos o más técnicas o clases de materiales."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "El orden depende de la idea y de cómo se comporta cada material, así que no hay una única receta. Como guía, suele convenir resolver primero lo que ocupa grandes zonas y dejar para después aquello que tiene que verse arriba. También hay que respetar el tiempo que necesita cada capa para secarse."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "No hay un único orden.",
-         "El secado importa."
-        ]
-       }
-      ]
-     },
-     {
-      "titulo": "Que las texturas convivan",
-      "ejemplo": {
-       "motor": "armonia_texturas",
-       "p": {}
-      },
-      "ejercicio": {
-       "motor": "clasificar_x",
-       "p": {
-        "consigna": "En tu obra querés que se destaque un árbol rugoso. ¿Cada decisión ayuda o complica?",
-        "items": [
-         [
-          "Dejar el cielo liso",
-          0
-         ],
-         [
-          "Repetir la rugosidad solo en el árbol",
-          0
-         ],
-         [
-          "Usar una textura suave de apoyo",
-          0
-         ],
-         [
-          "Cubrir cada rincón con relieves distintos",
-          1
-         ],
-         [
-          "Pegar arena sobre todo el fondo",
-          1
-         ],
-         [
-          "Dar a todo la misma intensidad",
-          1
-         ]
-        ],
-        "cajas": [
-         "Ayuda",
-         "Complica"
-        ],
-        "cuantos": 6
-       }
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Armonía de texturas",
-        "texto": "Es la combinación de superficies pensada para que las diferencias aporten a la obra sin competir todas a la vez."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "Una puede ocupar el primer lugar y otras acompañar en zonas más chicas. Las partes tranquilas funcionan como un descanso para la mirada y, por comparación, hacen que lo rugoso o lo brillante se note más. Alejarte unos pasos ayuda a evaluar el conjunto."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "Una puede dominar.",
-         "Lo liso hace descansar."
-        ]
-       }
-      ]
-     },
-     {
-      "titulo": "Revisar antes de entregar",
-      "ejemplo": {
-       "motor": "esquema",
-       "p": {
-        "items": [
-         {
-          "nombre": "Una revisión de la obra final",
-          "cols": [
-           "Qué revisar",
-           "Pregunta",
-           "Si falla, podés…"
-          ],
-          "filas": [
-           [
-            "La idea",
-            "¿se entiende sin que la expliques?",
-            "reforzar lo principal"
-           ],
-           [
-            "El equilibrio",
-            "¿una zona pesa demasiado?",
-            "sumar o quitar elementos"
-           ],
-           [
-            "Las uniones",
-            "¿algo se mueve o se despega?",
-            "volver a fijarlo"
-           ],
-           [
-            "El secado",
-            "¿queda alguna parte húmeda?",
-            "esperar antes de guardarla"
-           ]
-          ],
-          "cierre": "Pedir otra mirada ayuda a descubrir lo que no viste."
-         }
-        ]
-       }
-      },
-      "ejercicio": {
-       "motor": "completar_banco_x",
-       "p": {
-        "consigna": "Estás por exponer tu obra. Llevá cada ficha a su hueco.",
-        "items": [
-         {
-          "texto": "Antes de colgarla reviso que las [[uniones]] estén firmes y espero el [[secado]]. Después me alejo para mirar el [[equilibrio]] y pregunto si se entiende la [[idea]].",
-          "extra": [
-           "precio",
-           "apuro"
+          "categorias": [
+            "Táctil",
+            "Visual"
           ]
-         }
-        ]
-       }
-      },
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "Equilibrio",
-        "texto": "Es la distribución de formas, colores y texturas de modo que ninguna zona pese tanto que desarme el conjunto."
-       },
-       {
-        "tipo": "parrafo",
-        "texto": "No exige que los dos lados sean iguales: un elemento grande puede compensarse con varios pequeños. Para revisarlo conviene mirar la obra a distancia, girar la atención por sus zonas y preguntarte adónde va primero la mirada. Después decidís si coincide con tu idea."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "No es copiar los dos lados.",
-         "Se revisa a distancia."
-        ]
-       }
-      ]
-     }
+        },
+        "r": {
+          "categorias": {
+            "Algodón pegado": "Táctil",
+            "Arena adherida": "Táctil",
+            "Foto de una piel de víbora": "Visual",
+            "Madera dibujada en una hoja": "Visual"
+          }
+        },
+        "e": "Importa si el relieve es real.",
+        "n": "aplicar"
+      }
     ],
-    "recuerda": [
-     {
-      "concepto": "Capa",
-      "definicion": "Es cada nivel de material que se apoya sobre el anterior en una obra.",
-      "ejemplo": "pintura debajo de un recorte"
-     },
-     {
-      "concepto": "Secado",
-      "definicion": "Es el tiempo que necesita un material húmedo para dejar de estarlo.",
-      "ejemplo": "esperar la acuarela"
-     },
-     {
-      "concepto": "Resistir",
-      "definicion": "Es soportar el uso o el peso sin romperse ni soltarse.",
-      "ejemplo": "una unión firme"
-     },
-     {
-      "concepto": "Acabado",
-      "definicion": "Es el aspecto final que se le da a una obra al terminarla.",
-      "ejemplo": "los últimos retoques"
-     }
+    [
+      1,
+      {
+        "t": "true_false",
+        "p": "Para sugerir una textura al dibujar siempre hace falta pegar un material con relieve.",
+        "o": [
+          "Verdadero",
+          "Falso"
+        ],
+        "r": {
+          "correcta": "Falso"
+        },
+        "e": "Se puede crear con marcas sobre una hoja lisa.",
+        "n": "error"
+      }
+    ],
+    [
+      2,
+      {
+        "t": "fill_blank",
+        "p": "La técnica que copia un relieve al frotar un papel apoyado sobre él es el ___.",
+        "r": {
+          "huecos": [
+            [
+              "frotage",
+              "frotado",
+              "frottage"
+            ]
+          ]
+        },
+        "e": "Viene de frotar.",
+        "n": "aplicar"
+      }
+    ],
+    [
+      2,
+      {
+        "t": "multiple_choice",
+        "p": "Armás un animal uniendo botellas y alambre, y se puede rodear. ¿Qué hiciste?",
+        "o": [
+          "Un ensamblaje",
+          "Un frotage",
+          "Un dibujo plano"
+        ],
+        "r": {
+          "correcta": "Un ensamblaje"
+        },
+        "e": "Une objetos en volumen.",
+        "n": "aplicar"
+      }
+    ],
+    [
+      2,
+      {
+        "t": "ordering",
+        "p": "Ordená cómo harías un frotage.",
+        "o": [
+          "Sujetarlo",
+          "Elegir el relieve",
+          "Frotar con el crayón de costado",
+          "Apoyar el papel"
+        ],
+        "r": {
+          "orden": [
+            "Elegir el relieve",
+            "Apoyar el papel",
+            "Sujetarlo",
+            "Frotar con el crayón de costado"
+          ]
+        },
+        "e": "Primero se prepara y después se frota.",
+        "n": "aplicar"
+      }
+    ],
+    [
+      3,
+      {
+        "t": "multiple_choice",
+        "p": "Pintás un cuadro sobre una puerta vieja de madera. ¿Cuál es el soporte?",
+        "o": [
+          "La puerta de madera",
+          "La pintura",
+          "El pincel"
+        ],
+        "r": {
+          "correcta": "La puerta de madera"
+        },
+        "e": "Es la superficie que recibe la obra.",
+        "n": "aplicar"
+      }
+    ],
+    [
+      3,
+      {
+        "t": "multi_select",
+        "p": "Elegí las DOS cosas que hay que revisar en un descarte antes de usarlo.",
+        "o": [
+          "Que sea caro",
+          "Que sea de moda",
+          "Que esté limpio",
+          "Que no pueda lastimar"
+        ],
+        "r": {
+          "correctas": [
+            "Que esté limpio",
+            "Que no pueda lastimar"
+          ]
+        },
+        "e": "Primero la higiene y la seguridad.",
+        "n": "analizar"
+      }
+    ],
+    [
+      3,
+      {
+        "t": "multiple_choice",
+        "p": "Un soporte necesita recibir mejor la pintura. ¿Qué puede ayudar?",
+        "o": [
+          "Una capa de base adecuada",
+          "Mojarlo justo antes de guardar",
+          "Doblarlo varias veces"
+        ],
+        "r": {
+          "correcta": "Una capa de base adecuada"
+        },
+        "e": "Es una preparación previa.",
+        "n": "analizar"
+      }
+    ],
+    [
+      4,
+      {
+        "t": "multiple_choice",
+        "p": "Una obra combina tinta, tela pegada y acuarela. ¿Cómo se llama esa manera de trabajar?",
+        "o": [
+          "Técnica mixta",
+          "Frotage",
+          "Boceto de gesto"
+        ],
+        "r": {
+          "correcta": "Técnica mixta"
+        },
+        "e": "Combina más de una técnica.",
+        "n": "aplicar"
+      }
+    ],
+    [
+      4,
+      {
+        "t": "true_false",
+        "p": "Una obra solo tiene equilibrio si su lado izquierdo y su lado derecho son idénticos.",
+        "o": [
+          "Verdadero",
+          "Falso"
+        ],
+        "r": {
+          "correcta": "Falso"
+        },
+        "e": "También se puede equilibrar con elementos distintos.",
+        "n": "error"
+      }
+    ],
+    [
+      4,
+      {
+        "t": "ordering",
+        "p": "Ordená cómo terminar una obra con partes pegadas y pintadas.",
+        "o": [
+          "Esperar el secado",
+          "Ajustar lo que haga falta",
+          "Mirarla a distancia",
+          "Revisar que nada se despegue"
+        ],
+        "r": {
+          "orden": [
+            "Esperar el secado",
+            "Revisar que nada se despegue",
+            "Mirarla a distancia",
+            "Ajustar lo que haga falta"
+          ]
+        },
+        "e": "Se revisa antes de entregar.",
+        "n": "aplicar"
+      }
     ]
-   },
-   "carpeta_nivel": [
-    "aplicar",
-    "aplicar",
-    "analizar",
-    "error"
-   ]
-  }
- },
- "act": {
-  "1": [
-   {
-    "t": "classify",
-    "p": "[[esquema]] Completá el esquema: ¿textura táctil o visual?",
-    "o": {
-     "elementos": [
-      "Un empedrado pintado en papel liso",
-      "Una lija pegada en un cartón",
-      "La foto de una corteza",
-      "Un trozo de corderito"
-     ],
-     "categorias": [
-      "Táctil",
-      "Visual"
-     ]
-    },
-    "r": {
-     "categorias": {
-      "Una lija pegada en un cartón": "Táctil",
-      "Un trozo de corderito": "Táctil",
-      "La foto de una corteza": "Visual",
-      "Un empedrado pintado en papel liso": "Visual"
-     }
-    },
-    "e": "Fijate si el relieve es real.",
-    "n": "aplicar"
-   },
-   {
-    "t": "matching",
-    "p": "[[memorama]] Uní cada cosa con una palabra para su superficie.",
-    "o": {
-     "izquierda": [
-      "Un espejo",
-      "Una lija",
-      "Un peluche",
-      "Un pescado"
-     ],
-     "derecha": [
-      "lisa",
-      "áspera",
-      "suave y peluda",
-      "escamosa"
-     ]
-    },
-    "r": {
-     "pares": {
-      "Un espejo": "lisa",
-      "Una lija": "áspera",
-      "Un peluche": "suave y peluda",
-      "Un pescado": "escamosa"
-     }
-    },
-    "e": "Pensá en tocarlas o mirarlas.",
-    "n": "aplicar"
-   },
-   {
-    "t": "tap_text",
-    "p": "[[error]] Joaco explicó las texturas. Tocá la frase equivocada.",
-    "o": {
-     "segmentos": [
-      "La arena real tiene textura táctil.",
-      "Un dibujo de arena en papel liso tiene grandes granos que se sienten.",
-      "Las marcas repetidas pueden sugerir una superficie.",
-      "La vista ayuda a reconocer texturas."
-     ],
-     "modo": "lineas"
-    },
-    "r": {
-     "tocar": [
-      1
-     ]
-    },
-    "e": "El dibujo liso solo lo representa.",
-    "n": "error"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "Querés que la lana de una oveja dibujada se reconozca sin pegar nada. ¿Qué conviene probar?",
-    "o": [
-     "Repetir rulos chicos variando la presión",
-     "Pintar la oveja de un solo gris parejo",
-     "Trazar una única línea recta"
-    ],
-    "r": {
-     "correcta": "Repetir rulos chicos variando la presión"
-    },
-    "e": "Las marcas parecidas al objeto crean textura visual.",
-    "n": "analizar"
-   }
   ],
-  "2": [
-   {
-    "t": "ordering",
-    "p": "[[etapas]] Ordená cómo se arma un collage.",
-    "o": [
-     "Recortar las piezas",
-     "Probar ubicaciones",
-     "Reunir materiales",
-     "Pegar cada capa"
-    ],
-    "r": {
-     "orden": [
-      "Reunir materiales",
-      "Recortar las piezas",
-      "Probar ubicaciones",
-      "Pegar cada capa"
-     ]
-    },
-    "e": "Se prueba antes de fijar.",
-    "n": "aplicar"
-   },
-   {
-    "t": "matching",
-    "p": "[[causas]] Uní cada acción con lo que permite lograr.",
-    "o": {
-     "izquierda": [
-      "Sujetar el papel al frotar",
-      "Mover recortes antes de pegar",
-      "Reforzar una unión",
-      "Girar alrededor de un ensamblaje"
-     ],
-     "derecha": [
-      "ver todos sus lados",
-      "que la pieza no se caiga",
-      "comparar composiciones",
-      "que la marca no se duplique"
-     ]
-    },
-    "r": {
-     "pares": {
-      "Sujetar el papel al frotar": "que la marca no se duplique",
-      "Mover recortes antes de pegar": "comparar composiciones",
-      "Reforzar una unión": "que la pieza no se caiga",
-      "Girar alrededor de un ensamblaje": "ver todos sus lados"
-     }
-    },
-    "e": "Cada acción tiene un efecto.",
-    "n": "aplicar"
-   },
-   {
-    "t": "tap_text",
-    "p": "[[error]] Sol contó su frotage. Tocá el paso equivocado.",
-    "o": {
-     "segmentos": [
-      "Busqué una tabla con vetas marcadas.",
-      "Le apoyé un papel fino.",
-      "Moví el papel de un lado a otro mientras frotaba.",
-      "Pasé el crayón acostado."
-     ],
-     "modo": "lineas"
-    },
-    "r": {
-     "tocar": [
-      2
-     ]
-    },
-    "e": "El papel debe quedar quieto.",
-    "n": "error"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "Tu figura de cartón y tapas se cae hacia un lado. ¿Qué revisarías primero?",
-    "o": [
-     "La base y las uniones",
-     "El nombre de la obra",
-     "La cantidad de colores del fondo"
-    ],
-    "r": {
-     "correcta": "La base y las uniones"
-    },
-    "e": "Un ensamblaje tiene que sostenerse.",
-    "n": "analizar"
-   }
-  ],
-  "3": [
-   {
-    "t": "classify",
-    "p": "[[balanza]] ¿Conviene pegar tapas pesadas sobre una hoja fina? Pesá cada argumento.",
-    "o": {
-     "elementos": [
-      "Ocupa poco lugar al empezar",
-      "Las piezas pueden despegarse al moverla",
-      "La hoja es fácil de conseguir",
-      "Se puede doblar con el peso"
-     ],
-     "categorias": [
-      "A favor",
-      "En contra"
-     ]
-    },
-    "r": {
-     "categorias": {
-      "La hoja es fácil de conseguir": "A favor",
-      "Ocupa poco lugar al empezar": "A favor",
-      "Se puede doblar con el peso": "En contra",
-      "Las piezas pueden despegarse al moverla": "En contra"
-     }
-    },
-    "e": "El soporte tiene que aguantar el material.",
-    "n": "analizar"
-   },
-   {
-    "t": "classify",
-    "p": "[[esquema]] En cada trabajo, ¿se nombra un soporte o un material que se aplica?",
-    "o": {
-     "elementos": [
-      "La tinta del dibujo",
-      "La tabla donde se pinta",
-      "El acrílico del cuadro",
-      "La hoja donde se dibuja"
-     ],
-     "categorias": [
-      "Soporte",
-      "Material"
-     ]
-    },
-    "r": {
-     "categorias": {
-      "La tabla donde se pinta": "Soporte",
-      "La hoja donde se dibuja": "Soporte",
-      "La tinta del dibujo": "Material",
-      "El acrílico del cuadro": "Material"
-     }
-    },
-    "e": "El soporte recibe y el material se aplica.",
-    "n": "aplicar"
-   },
-   {
-    "t": "multi_select",
-    "p": "[[chequeo]] «¡Cualquier descarte sirve así como está, aunque esté sucio o tenga puntas filosas!».",
-    "o": [
-     "Usa signos de exclamación",
-     "No pide limpiar el material",
-     "Habla de materiales usados",
-     "Ignora que algo puede lastimar"
-    ],
-    "r": {
-     "correctas": [
-      "No pide limpiar el material",
-      "Ignora que algo puede lastimar"
-     ]
-    },
-    "e": "Antes hay que revisar limpieza y seguridad.",
-    "n": "analizar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "Vas a usar mucha agua con acuarela. ¿Qué soporte conviene probar?",
-    "o": [
-     "Un papel grueso para agua",
-     "Una servilleta de cocina",
-     "Un papel de seda fino"
-    ],
-    "r": {
-     "correcta": "Un papel grueso para agua"
-    },
-    "e": "Resiste mejor la humedad.",
-    "n": "aplicar"
-   }
-  ],
-  "4": [
-   {
-    "t": "ordering",
-    "p": "[[etapas]] Ordená el plan de Uma para su paisaje mixto.",
-    "o": [
-     "Pegar las piezas con textura",
-     "Pintar las zonas grandes del fondo",
-     "Sumar las líneas finas de encima",
-     "Esperar que seque"
-    ],
-    "r": {
-     "orden": [
-      "Pintar las zonas grandes del fondo",
-      "Esperar que seque",
-      "Pegar las piezas con textura",
-      "Sumar las líneas finas de encima"
-     ]
-    },
-    "e": "Cada capa se apoya en la anterior.",
-    "n": "aplicar"
-   },
-   {
-    "t": "matching",
-    "p": "[[memorama]] Uní cada pregunta de revisión con lo que controla.",
-    "o": {
-     "izquierda": [
-      "¿Se reconoce el tema?",
-      "¿Se despega algo?",
-      "¿Mancha al tocar?",
-      "¿Un rincón pesa demasiado?"
-     ],
-     "derecha": [
-      "la idea",
-      "las uniones",
-      "el secado",
-      "el equilibrio"
-     ]
-    },
-    "r": {
-     "pares": {
-      "¿Se reconoce el tema?": "la idea",
-      "¿Se despega algo?": "las uniones",
-      "¿Mancha al tocar?": "el secado",
-      "¿Un rincón pesa demasiado?": "el equilibrio"
-     }
-    },
-    "e": "Cada pregunta mira algo distinto.",
-    "n": "aplicar"
-   },
-   {
-    "t": "classify",
-    "p": "[[balanza]] ¿Conviene sumar brillantina en toda la obra al final? Pesá cada argumento.",
-    "o": {
-     "elementos": [
-      "Refleja la luz y se hace notar",
-      "Puede tapar lo que querías destacar",
-      "No deja zonas de descanso",
-      "Aporta una textura llamativa"
-     ],
-     "categorias": [
-      "A favor",
-      "En contra"
-     ]
-    },
-    "r": {
-     "categorias": {
-      "Aporta una textura llamativa": "A favor",
-      "Refleja la luz y se hace notar": "A favor",
-      "Puede tapar lo que querías destacar": "En contra",
-      "No deja zonas de descanso": "En contra"
-     }
-    },
-    "e": "Una textura en todas partes compite con el resto.",
-    "n": "analizar"
-   },
-   {
-    "t": "numeric",
-    "p": "[[problema]] Un trabajo tiene 3 capas y cada una necesita 20 minutos de secado antes de seguir o guardar. ¿Cuántos minutos de secado suma en total?",
-    "o": {},
-    "r": {
-     "acepta": [
-      60
-     ]
-    },
-    "e": "3 × 20 = 60.",
-    "n": "aplicar"
-   }
-  ],
-  "5": [
-   {
-    "t": "ordering",
-    "p": "[[etapas]] Vas a crear un árbol en técnica mixta. Ordená el trabajo.",
-    "o": [
-     "Revisar uniones y secado",
-     "Probar las texturas",
-     "Armar la obra por capas",
-     "Elegir un soporte que aguante"
-    ],
-    "r": {
-     "orden": [
-      "Elegir un soporte que aguante",
-      "Probar las texturas",
-      "Armar la obra por capas",
-      "Revisar uniones y secado"
-     ]
-    },
-    "e": "Del soporte a la revisión.",
-    "n": "aplicar"
-   },
-   {
-    "t": "table_fill",
-    "p": "[[comparativa]] Escribí el nombre de la técnica: FROTAGE o ENSAMBLAJE.",
-    "o": {
-     "columnas": [
-      "Descripción",
-      "Técnica"
-     ],
-     "filas": [
-      [
-       "Copiar con lápiz el relieve de una moneda",
-       ""
-      ],
-      [
-       "Unir piezas en tres dimensiones",
-       ""
-      ]
-     ]
-    },
-    "r": {
-     "celdas": {
-      "1|Técnica": [
-       "frotage"
-      ],
-      "2|Técnica": [
-       "ensamblaje",
-       "ensamblado"
-      ]
-     }
-    },
-    "e": "Una registra; la otra construye en volumen.",
-    "n": "aplicar"
-   },
-   {
-    "t": "matching",
-    "p": "[[causas]] Uní cada elección con lo que busca resolver.",
-    "o": {
-     "izquierda": [
-      "Un cartón firme",
-      "Una zona lisa",
-      "Una muestra previa",
-      "Un descarte limpio"
-     ],
-     "derecha": [
-      "reutilizar con cuidado",
-      "ver cómo reacciona un material",
-      "dar descanso a la mirada",
-      "sostener peso"
-     ]
-    },
-    "r": {
-     "pares": {
-      "Un cartón firme": "sostener peso",
-      "Una zona lisa": "dar descanso a la mirada",
-      "Una muestra previa": "ver cómo reacciona un material",
-      "Un descarte limpio": "reutilizar con cuidado"
-     }
-    },
-    "e": "Cada elección responde a una necesidad.",
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "En tu obra todas las texturas compiten y el tema no se distingue. ¿Qué cambio probarías?",
-    "o": [
-     "Dar protagonismo a una y calmar otras zonas",
-     "Agregar tres texturas nuevas",
-     "Cubrir todo con el mismo relieve fuerte"
-    ],
-    "r": {
-     "correcta": "Dar protagonismo a una y calmar otras zonas"
-    },
-    "e": "La jerarquía ayuda a leer la imagen.",
-    "n": "analizar"
-   }
-  ]
- },
- "examen": [
-  [
-   1,
-   {
-    "t": "multiple_choice",
-    "p": "Acariciás una canasta y sentís sus tiras que suben y bajan. ¿Qué textura percibís?",
-    "o": [
-     "Táctil",
-     "Solamente visual",
-     "Ninguna"
-    ],
-    "r": {
-     "correcta": "Táctil"
-    },
-    "e": "El relieve es real.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "classify",
-    "p": "Clasificá cada ejemplo.",
-    "o": {
-     "elementos": [
-      "Algodón pegado",
-      "Madera dibujada en una hoja",
-      "Foto de una piel de víbora",
-      "Arena adherida"
-     ],
-     "categorias": [
-      "Táctil",
-      "Visual"
-     ]
-    },
-    "r": {
-     "categorias": {
-      "Algodón pegado": "Táctil",
-      "Arena adherida": "Táctil",
-      "Foto de una piel de víbora": "Visual",
-      "Madera dibujada en una hoja": "Visual"
-     }
-    },
-    "e": "Importa si el relieve es real.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "true_false",
-    "p": "Para sugerir una textura al dibujar siempre hace falta pegar un material con relieve.",
-    "o": [
-     "Verdadero",
-     "Falso"
-    ],
-    "r": {
-     "correcta": "Falso"
-    },
-    "e": "Se puede crear con marcas sobre una hoja lisa.",
-    "n": "error"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "fill_blank",
-    "p": "La técnica que copia un relieve al frotar un papel apoyado sobre él es el ___.",
-    "r": {
-     "huecos": [
-      [
-       "frotage",
-       "frotado",
-       "frottage"
-      ]
-     ]
-    },
-    "e": "Viene de frotar.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "Armás un animal uniendo botellas y alambre, y se puede rodear. ¿Qué hiciste?",
-    "o": [
-     "Un ensamblaje",
-     "Un frotage",
-     "Un dibujo plano"
-    ],
-    "r": {
-     "correcta": "Un ensamblaje"
-    },
-    "e": "Une objetos en volumen.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "ordering",
-    "p": "Ordená cómo harías un frotage.",
-    "o": [
-     "Sujetarlo",
-     "Elegir el relieve",
-     "Frotar con el crayón de costado",
-     "Apoyar el papel"
-    ],
-    "r": {
-     "orden": [
-      "Elegir el relieve",
-      "Apoyar el papel",
-      "Sujetarlo",
-      "Frotar con el crayón de costado"
-     ]
-    },
-    "e": "Primero se prepara y después se frota.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "Pintás un cuadro sobre una puerta vieja de madera. ¿Cuál es el soporte?",
-    "o": [
-     "La puerta de madera",
-     "La pintura",
-     "El pincel"
-    ],
-    "r": {
-     "correcta": "La puerta de madera"
-    },
-    "e": "Es la superficie que recibe la obra.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multi_select",
-    "p": "Elegí las DOS cosas que hay que revisar en un descarte antes de usarlo.",
-    "o": [
-     "Que sea caro",
-     "Que sea de moda",
-     "Que esté limpio",
-     "Que no pueda lastimar"
-    ],
-    "r": {
-     "correctas": [
-      "Que esté limpio",
-      "Que no pueda lastimar"
-     ]
-    },
-    "e": "Primero la higiene y la seguridad.",
-    "n": "analizar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "Un soporte necesita recibir mejor la pintura. ¿Qué puede ayudar?",
-    "o": [
-     "Una capa de base adecuada",
-     "Mojarlo justo antes de guardar",
-     "Doblarlo varias veces"
-    ],
-    "r": {
-     "correcta": "Una capa de base adecuada"
-    },
-    "e": "Es una preparación previa.",
-    "n": "analizar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "multiple_choice",
-    "p": "Una obra combina tinta, tela pegada y acuarela. ¿Cómo se llama esa manera de trabajar?",
-    "o": [
-     "Técnica mixta",
-     "Frotage",
-     "Boceto de gesto"
-    ],
-    "r": {
-     "correcta": "Técnica mixta"
-    },
-    "e": "Combina más de una técnica.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "true_false",
-    "p": "Una obra solo tiene equilibrio si su lado izquierdo y su lado derecho son idénticos.",
-    "o": [
-     "Verdadero",
-     "Falso"
-    ],
-    "r": {
-     "correcta": "Falso"
-    },
-    "e": "También se puede equilibrar con elementos distintos.",
-    "n": "error"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "ordering",
-    "p": "Ordená cómo terminar una obra con partes pegadas y pintadas.",
-    "o": [
-     "Esperar el secado",
-     "Ajustar lo que haga falta",
-     "Mirarla a distancia",
-     "Revisar que nada se despegue"
-    ],
-    "r": {
-     "orden": [
-      "Esperar el secado",
-      "Revisar que nada se despegue",
-      "Mirarla a distancia",
-      "Ajustar lo que haga falta"
-     ]
-    },
-    "e": "Se revisa antes de entregar.",
-    "n": "aplicar"
-   }
-  ]
- ],
- "actualizar_preguntas": true
+  "actualizar_preguntas": true
 }
