@@ -612,3 +612,18 @@ html.ap-sin-anim .dm-op.on, html.ap-sin-anim .dm-chip.on { animation: none; }
 .cp-sol-cab { margin-bottom:12px; }
 .cp-sol-cab > span { color:#16845b; }
 @media (max-width:520px) { .cp-hoja { margin:12px auto; padding:17px 15px; } .cp-hoja-cab { font-size:.58rem; } .cp-hoja-seccion h2 { font-size:1.3rem; } }
+
+/* Producciones artísticas guiadas en la carpeta física */
+.cp-produccion { list-style:decimal; }
+.cp-produccion-etq { display:inline-block; margin:0 0 7px; padding:4px 8px; border-radius:4px; background:#f0e9fa; color:#68449a; font-size:.68rem; font-weight:800; letter-spacing:.07em; }
+.cp-produccion h4 { margin:2px 0 12px; color:#2b2340; font-size:1.08rem; }
+.cp-produccion section { margin:12px 0; }
+.cp-produccion section > b { display:block; margin-bottom:4px; color:#49336b; font-size:.88rem; }
+.cp-produccion section p { margin:4px 0; }
+.cp-produccion-ejemplo { margin:10px 0 6px; padding:10px; background:#fff; border:1px solid #e5dff0; border-radius:6px; text-align:center; }
+.cp-produccion-ejemplo img { display:block; width:100%; max-width:520px; max-height:340px; object-fit:contain; margin:0 auto; }
+.cp-produccion-ejemplo figcaption { margin-top:7px; color:#68747a; font-size:.78rem; line-height:1.4; }
+.cp-produccion section ol { margin:6px 0 0; padding-left:22px; }
+.cp-produccion section ol li { padding:3px 0; margin:0; border:0; }
+.cp-produccion-consigna { padding:10px 12px; background:#f7f4fb; border-left:3px solid #8060a8; border-radius:3px; }
+.cp-produccion-detalle { padding-top:7px; border-top:1px dashed #d8d1e2; }
