@@ -68,7 +68,7 @@
   var tem = document.getElementById('temario');
   var reparto = document.getElementById('reparto');
   if (tem || reparto) {
-    fetch('/js/temario.json?v=11202300').then(function (r) { return r.json(); }).then(function (T) {
+    fetch('/js/temario.json?v=11291410').then(function (r) { return r.json(); }).then(function (T) {
       if (reparto) pintarReparto(T, reparto);
       if (tem) pintarTemario(T, tem);
       var of = document.getElementById('oficios');
@@ -114,7 +114,7 @@
       cuerpo.innerHTML = '<p class="tem-resumen">' + mats.length + ' materias · ' + total + ' misiones</p><div class="materias">' + mats.map(function (m) {
         var corto = m.t.length > 8;
         return '<article class="mat" style="--c: ' + m.c + '"><div class="mat-cab" style="background: ' + m.c + '"><h3>' + esc(m.m) + '</h3><span>' + m.t.length + ' misiones</span></div>' +
-          '<ol>' + m.t.map(function (t, i) { return '<li' + (corto && i >= 8 ? ' hidden' : '') + '>' + esc(t) + '</li>'; }).join('') + '</ol>' +
+          '<ol>' + m.t.map(function (t, i) { return '<li' + (corto && i >= 8 ? ' hidden' : '') + '><span>' + esc(t) + (m.alt && m.alt[i + 1] ? '<small class="mat-alt"><b>Alternativa para otros países:</b> ' + esc(m.alt[i + 1]) + '</small>' : '') + '</span></li>'; }).join('') + '</ol>' +
           (corto ? '<button type="button" class="mat-mas" aria-expanded="false">Ver las ' + m.t.length + ' misiones</button>' : '<div style="height: 12px"></div>') + '</article>';
       }).join('') + '</div>';
       cuerpo.querySelectorAll('.mat-mas').forEach(function (b) {
