@@ -417,6 +417,189 @@ CARP = {
         ('Un compañero propone capturar en un año más peces de los que nacen en ese tiempo. ¿Qué amenaza estaría causando?', ['sobrepesca', 'la sobrepesca'], 'Sobrepesca.', 'error')]},
 }
 
+# ===================== MISIÓN 6 · versión ARGENTINA (la genérica de arriba queda como "neutro" para otros países) =====================
+AR6 = {
+ ('1', 0): T('Qué es una ecorregión',
+    m('esquema', items=[
+      {'nombre': 'La Pampa como ecorregión', 'raiz': 'La Pampa', 'ramas': [
+        ['Clima', ['templado', 'lluvias moderadas'], 'Se mira <b>cuánto llueve y qué temperatura hace</b>.'],
+        ['Relieve', ['llanura'], 'El terreno es <b>casi plano</b>.'],
+        ['Seres vivos', ['pastos', 'ñandú', 'vizcacha'], 'Se reconoce la <b>vida característica</b>.']], 'cierre': 'Clima, relieve y seres vivos distinguen a la Pampa de otras ecorregiones.'}]),
+    m('marcar_x', consigna='Tocá los datos que sirven para describir una ecorregión como la Puna o el Chaco.', items=[
+      {'cons': 'Revisá cada dato.', 'texto': '[[cuánto llueve|1]] [[el nombre de una calle|0]] [[la forma del terreno|1]] [[las plantas que crecen|1]] [[el precio de una casa|0]]'},
+      {'cons': 'Revisá esta otra lista.', 'texto': '[[las temperaturas|1]] [[el horario de un comercio|0]] [[los animales del lugar|1]] [[la marca de un auto|0]] [[el tipo de suelo|1]]'}]),
+    ('Región natural', 'Es una porción extensa del territorio que se distingue de otras por sus condiciones ambientales y por la vida que sostiene.'),
+    'En nuestro país se reconocen, entre otras, la Pampa, el Chaco seco, el Monte, las Yungas, la selva misionera, la Puna, la estepa patagónica y los bosques andino-patagónicos. Sus bordes no son líneas exactas, porque hay franjas de transición, y varias continúan en países vecinos.',
+    ['Pampa, Chaco, Puna, Yungas y más.', 'No respetan fronteras políticas.']),
+ ('1', 1): T('Qué cambia el clima',
+    m('grafico', items=[
+      {'nombre': 'Una ladera de los Andes (valores de ejemplo)', 'x': 'altura (km)', 'y': 'temperatura (°C)', 'series': [{'n': 'ladera andina de ejemplo', 'pts': [[0, 24], [1, 18], [2, 12], [3, 6], [4, 1]]}], 'marcas': [], 'cierre': 'Al subir por los Andes, la temperatura baja.'}]),
+    m('grafico_x', items=[
+      {'nombre': 'Otra ladera de los Andes (valores de ejemplo)', 'x': 'altura (km)', 'y': 'temperatura (°C)', 'series': [{'n': 'otra ladera andina', 'pts': [[0, 30], [1, 24], [2, 17], [3, 11], [4, 4]]}], 'marcas': [], 'cierre': 'A mayor altura, menor temperatura.'}]),
+    ('Factores del clima', 'Son las condiciones del planeta y del lugar que explican por qué cada zona tiene sus temperaturas y sus lluvias.'),
+    'El noreste, donde está Misiones, es cálido y lluvioso. Gran parte del oeste, como Cuyo, recibe muy poca agua. La región pampeana tiene clima templado, mientras que la Patagonia y las cumbres de los Andes son frías. Los explican la latitud, la altura, la distancia al mar y los vientos.',
+    ['Noreste lluvioso y oeste seco.', 'Patagonia y cumbres frías.']),
+ ('1', 2): T('Del clima a la vida',
+    m('transformar', rotulo='Cadena de causas', items=[
+      {'nombre': 'La selva misionera', 'antes': 'En Misiones llueve mucho durante todo el año y suele hacer calor.', 'pasos': [
+        {'v': 'Hay {{mucha agua disponible}} para las plantas.', 'txt': 'El suelo se mantiene húmedo.'},
+        {'v': 'Crecen {{muchos árboles}} que compiten por la luz.', 'txt': 'Algunos llegan muy alto.'},
+        {'v': 'Aparecen {{muchos refugios y alimentos}} para los animales.', 'txt': 'Cada piso de la vegetación ofrece lugares distintos.'}], 'cierre': 'Por eso la selva misionera tiene una diversidad enorme.'}]),
+    m('unir_x', consigna='Uní cada condición con la ecorregión donde se destaca.', items=[
+      {'pares': [['Mucha lluvia y calor en el extremo noreste', 'Selva misionera'], ['Muy poca lluvia y arbustos como la jarilla', 'Monte'], ['Llanura templada cubierta de pastos', 'Pampa'], ['Frío y viento constante en el sur', 'Estepa patagónica']]}]),
+    ('Diversidad de ambientes', 'Es la variedad de paisajes y comunidades de seres vivos que se encuentran dentro de un mismo territorio.'),
+    'Nuestro territorio se extiende muchísimo de norte a sur y además reúne cordillera, llanuras, mesetas y una larga costa. Por eso en un mismo país conviven la selva de Misiones, la altura seca de la Puna y la estepa de la Patagonia, que casi no se parecen entre sí.',
+    ['País muy largo.', 'Relieve muy variado.']),
+ ('2', 0): T('El pastizal pampeano',
+    m('capas', items=[
+      {'nombre': 'Leer la Pampa', 'texto': 'La Pampa es una {{llanura extensa|relieve|El terreno es <b>casi plano</b>.}} de {{clima templado|clima|Las temperaturas son <b>intermedias</b>.}} donde crecían sobre todo {{pastos|vegetación|Había <b>pocos árboles</b> naturales.}} sobre un {{suelo muy fértil|suelo|Por eso se usa mucho para <b>cultivar</b>.}}.', 'cierre': 'Relieve, clima, vegetación y suelo describen el pastizal pampeano.'}]),
+    m('completar_x', consigna='Completá sobre la Pampa.', items=[
+      {'texto': 'En la Pampa predominaban naturalmente los [[pastos/árboles altos/cactus]] y el terreno es sobre todo [[llano/muy montañoso]].'},
+      {'texto': 'El suelo pampeano es [[muy fértil/pobre y congelado]], por eso gran parte se usa para [[agricultura y ganadería/pesca]].'}]),
+    ('Pastizal', 'Es un ambiente donde predominan las plantas herbáceas, en general sobre llanuras con lluvias moderadas y suelos aprovechables.'),
+    'En la Pampa viven o vivieron animales como el ñandú, la vizcacha y el venado de las pampas. Como casi no había árboles, muchos corren rápido o cavan cuevas. Hoy gran parte del pastizal original se transformó en campos de cultivo y de ganado, y quedan pocos sectores naturales.',
+    ['Ñandú, vizcacha y venado.', 'Ambiente muy transformado.']),
+ ('2', 1): T('El Monte y el Chaco seco',
+    m('marcar', rotulo='Adaptación', items=[
+      {'nombre': 'La jarilla del Monte', 'texto': '{{Tiene hojas muy pequeñas.|<b>Ahorra agua</b>: pierde menos por las hojas.}} {{Sus raíces aprovechan el agua del suelo.|<b>Consigue agua</b> en un lugar donde llueve poco.}} {{Algunos reptiles descansan a su sombra.|<b>Refugio</b>: evitan el calor más fuerte.}}', 'cierre': 'En el Monte, cuidar el agua es fundamental.'}]),
+    m('elegir_x', consigna='Elegí la explicación para cada rasgo del Monte y del Chaco seco.', items=[
+      {'cons': 'Muchas plantas del Monte tienen hojas diminutas o espinas.', 'ops': ['Así pierden menos agua', 'Así atraen más lluvia', 'Así soportan estar bajo el mar'], 'ayuda': 'El agua escasea.'},
+      {'cons': 'En el Chaco seco, muchos animales salen al atardecer o de noche.', 'ops': ['Evitan las horas de más calor', 'De noche llueve siempre', 'Necesitan luz para respirar'], 'ayuda': 'Pensá en la temperatura del día.'}]),
+    ('Monte seco', 'Es un ambiente de clima árido o semiárido donde se destacan arbustos y árboles preparados para soportar poca agua.'),
+    'El Monte ocupa buena parte del oeste, y en él abundan arbustos como la jarilla. En el Chaco seco, en el norte, crecen árboles conocidos como el quebracho y el algarrobo. Entre sus animales hay reptiles, muchas aves y mamíferos como el puma y distintas especies de armadillos.',
+    ['Monte: jarillas.', 'Chaco: quebracho y algarrobo.']),
+ ('2', 2): T('Las Yungas y la selva misionera',
+    m('oracion', items=[
+      {'nombre': 'Los pisos de la selva misionera', 'partes': [['Las copas de árboles como el palo rosa reciben la luz.', 'Arriba', 'Allí llega <b>casi toda la luz</b>.'], ['Las lianas y las orquídeas se apoyan en troncos y ramas.', 'En el medio', 'Así se <b>acercan a la luz</b>.'], ['El suelo es sombrío y húmedo.', 'Abajo', 'Hongos y bacterias <b>descomponen rápido</b> los restos.']], 'cierre': 'Cada piso ofrece condiciones distintas para vivir.'}]),
+    m('clasificar_x', consigna='¿El dato corresponde a la selva misionera o al Monte?', cajas=['Selva misionera', 'Monte'], cuantos=6, items=[
+      ['Llueve muchísimo', 0], ['Hay lianas y epífitas', 0], ['El suelo bajo los árboles es sombrío y húmedo', 0], ['El agua escasea', 1], ['Abundan las jarillas', 1], ['Las plantas ahorran agua', 1]]),
+    ('Selva', 'Es un ambiente con lluvias abundantes y calor, donde la vegetación forma varios pisos y la diversidad es muy grande.'),
+    'Tenemos dos grandes selvas: las Yungas, en las laderas húmedas del noroeste, y la selva misionera, en el noreste. En ellas hay orquídeas que crecen apoyadas en otras plantas sin quitarles alimento, y viven tucanes, monos y el yaguareté, el felino más grande de América.',
+    ['Yungas: noroeste.', 'Selva misionera: noreste.']),
+ ('3', 0): T('La Puna y los Andes',
+    m('transformar', rotulo='Ascenso', items=[
+      {'nombre': 'Subir hacia la Puna', 'antes': 'Subimos desde un valle del noroeste hacia las alturas de los Andes.', 'pasos': [
+        {'v': 'Al subir, la temperatura {{baja}}.', 'txt': 'El aire se vuelve más frío.'},
+        {'v': 'Más arriba hay {{menos oxígeno disponible}} en cada respiración.', 'txt': 'Cuesta más hacer esfuerzo.'},
+        {'v': 'En la Puna predominan {{plantas bajas y resistentes}}.', 'txt': 'Soportan frío, sequedad y viento.'}], 'cierre': 'La altura cambia las condiciones y con ellas la vida.'}]),
+    m('ordenar_x', consigna='Ordená lo que se encuentra al subir una ladera húmeda de los Andes del noroeste.', items=[
+      {'lista': ['Selva de las Yungas en la parte baja', 'Bosques más bajos al seguir subiendo', 'Pastizales de altura', 'Cumbres frías casi sin vegetación']}]),
+    ('Ambiente de montaña', 'Es el que se desarrolla en terrenos elevados, donde las condiciones y los seres vivos varían según la altura.'),
+    'La Puna es una altiplanicie fría y muy seca del noroeste. Allí viven la vicuña y la llama, y en los Andes planea el cóndor. La vicuña tiene una sangre que capta el oxígeno con mucha eficacia y un pelaje fino que la protege de las noches heladas.',
+    ['Puna: alta, fría y seca.', 'Vicuña, llama y cóndor.']),
+ ('3', 1): T('La Patagonia: estepa y bosques',
+    m('esquema', items=[
+      {'nombre': 'Dos ambientes patagónicos', 'cols': ['¿Qué miramos?', 'Estepa patagónica', 'Bosques andino-patagónicos'], 'filas': [['Lluvias y nieve', 'escasas', 'abundantes'], ['Plantas', 'arbustos y pastos bajos', 'lengas y otros árboles'], ['Viento', 'fuerte y constante', 'los árboles lo frenan']], 'inicio': 'Los dos son fríos; veamos en qué <b>se diferencian</b>.', 'cierre': 'La cantidad de agua explica buena parte de la diferencia.'}]),
+    m('clasificar_x', consigna='¿Estepa patagónica o bosques andino-patagónicos?', cajas=['Estepa', 'Bosques'], cuantos=6, items=[
+      ['Arbustos bajos y muy separados', 0], ['Precipitaciones escasas', 0], ['El viento barre el terreno abierto', 0], ['Árboles altos como lengas y cipreses', 1], ['Más lluvia y nieve junto a la cordillera', 1], ['Sombra debajo de las copas', 1]]),
+    ('Estepa', 'Es un ambiente abierto con poca agua disponible, en el que crecen principalmente arbustos bajos y matas de pasto.'),
+    'La cordillera frena gran parte de la humedad que llega desde el océano Pacífico. Por eso junto a ella crecen bosques con lengas y cipreses, y hacia el este se extiende la estepa seca y ventosa, donde se desplazan el guanaco y el choique, un ave corredora.',
+    ['Bosques junto a la cordillera.', 'Estepa hacia el este.']),
+ ('3', 2): T('El mar Argentino',
+    m('capas', items=[
+      {'nombre': 'Quién come a quién frente a la Patagonia', 'texto': 'Las {{algas microscópicas|comienzo|Forman parte del plancton y <b>hacen fotosíntesis</b>.}} alimentan a {{animales diminutos|segundo paso|También <b>flotan</b> en el agua.}}, que sirven de comida a {{peces como la anchoíta|tercer paso|Se mueve en <b>cardúmenes</b>.}}, cazados por {{pingüinos de Magallanes|depredadores|Son <b>cazadores</b> del mar.}}.', 'cierre': 'Si disminuye el comienzo de la cadena, se afectan todos los demás.'}]),
+    m('unir_x', consigna='Uní cada adaptación de nuestra fauna con el problema que ayuda a resolver.', items=[
+      {'pares': [['Grasa de la ballena franca', 'conservar el calor en agua fría'], ['Cuerpo liso del pingüino', 'avanzar con poco esfuerzo en el agua'], ['Sangre de la vicuña', 'vivir a gran altura'], ['Mata baja de la estepa', 'resistir el viento']]}]),
+    ('Adaptación', 'Es una característica heredada que ayuda a los seres de una especie a sobrevivir y reproducirse en su ambiente.'),
+    'El mar frente a nuestras costas es frío y rico en plancton. A Península Valdés llega la ballena franca austral para reproducirse, y en las costas patagónicas anidan pingüinos de Magallanes y descansan lobos marinos. Estas adaptaciones se establecieron a lo largo de muchas generaciones.',
+    ['Península Valdés: ballena franca.', 'El plancton sostiene al mar.']),
+ ('4', 0): T('Las amenazas',
+    m('marcar', rotulo='Casos', items=[
+      {'nombre': 'Problemas en distintas ecorregiones', 'texto': '{{En el Chaco se talan grandes superficies para sembrar.|Es <b>desmonte</b>: se pierde hábitat.}} {{En Tierra del Fuego, los castores traídos de América del Norte dañan los bosques.|Son una <b>especie invasora</b>.}} {{En algunos ríos entran desagües sin tratar.|Es <b>contaminación</b> del agua.}} {{Un fuego mal apagado puede quemar un bosque patagónico.|Los <b>incendios</b> destruyen vegetación y refugios.}}', 'cierre': 'Cada ecorregión puede sufrir varias amenazas a la vez.'}]),
+    m('unir_x', consigna='Uní cada caso con la amenaza que representa.', items=[
+      {'pares': [['Pescar en el mar más de lo que se repone', 'sobrepesca'], ['Talar el monte chaqueño para usar el terreno', 'desmonte'], ['Volcar químicos en un río', 'contaminación'], ['Castores en Tierra del Fuego', 'especie invasora']]}]),
+    ('Amenaza ambiental', 'Es una acción o un proceso que puede dañar un ambiente y poner en peligro a los seres que viven allí.'),
+    'El Chaco es una de las ecorregiones más afectadas por el desmonte, y la Pampa cambió muchísimo por la agricultura y la ganadería. Muchas actividades responden a necesidades reales, como producir alimentos, pero causan daños cuando se hacen sin planificación ni control y la naturaleza no llega a recuperarse.',
+    ['Chaco: desmonte.', 'Pampa: muy transformada.']),
+ ('4', 1): T('Perder el hábitat',
+    m('transformar', rotulo='Consecuencias', items=[
+      {'nombre': 'La selva misionera en parches', 'antes': 'Imaginemos un sector de selva misionera que queda dividido en parches por cultivos y rutas.', 'pasos': [
+        {'v': 'Cada parche ofrece {{menos alimento y refugio}}.', 'txt': 'Caben menos individuos.'},
+        {'v': 'Los yaguaretés quedan {{aislados}} unos de otros.', 'txt': 'Les cuesta encontrar pareja.'},
+        {'v': 'Con el tiempo, la población puede {{disminuir mucho}}.', 'txt': 'Los grandes mamíferos son muy sensibles.'}], 'cierre': 'Por eso importan los corredores que conectan los parches.'}]),
+    m('elegir_x', consigna='Elegí la mejor explicación.', items=[
+      {'cons': 'Un yaguareté, que necesita recorrer mucho territorio, queda en un parche pequeño de selva misionera.', 'ops': ['Le puede faltar comida y le cuesta encontrar pareja', 'Va a necesitar menos comida porque el lugar es chico', 'Se va a convertir en un animal de estepa'], 'ayuda': 'Pensá qué necesita.'},
+      {'cons': 'En Misiones se conserva una franja de selva que une dos parches.', 'ops': ['Los animales pueden pasar de un parche a otro', 'La franja hace llover más en el mar', 'Los árboles dejan de crecer'], 'ayuda': 'La franja conecta.'}]),
+    ('Hábitat', 'Es el lugar que ofrece a una especie lo que necesita para alimentarse, refugiarse, crecer y tener crías.'),
+    'En nuestro país están en peligro, entre otros, el yaguareté, el huemul de los bosques del sur y el venado de las pampas. No alcanza con proteger a un animal aislado: si desaparece el lugar donde vive la población, el riesgo continúa. Cuidar el ambiente completo ayuda además a muchas otras especies.',
+    ['Yaguareté, huemul y venado.', 'Cuidar el hábitat los protege.']),
+ ('4', 2): T('Parques nacionales y acción',
+    m('esquema', items=[
+      {'nombre': 'Quién puede hacer qué', 'raiz': 'Cuidar las ecorregiones', 'ramas': [
+        ['Estado', ['leyes', 'Parques Nacionales'], 'Fija <b>reglas</b> y controla que se cumplan.'],
+        ['Comunidades', ['proyectos locales'], 'Conocen de cerca su <b>territorio</b>.'],
+        ['Escuelas', ['educación ambiental'], 'Enseñan a <b>comprender y participar</b>.'],
+        ['Cada persona', ['consumo responsable', 'no dejar residuos'], 'Sus <b>hábitos</b> también suman.']], 'cierre': 'Las medidas funcionan mejor cuando se complementan.'}]),
+    m('clasificar_x', consigna='Visitás un parque nacional. ¿La acción lo protege o lo daña?', cajas=['Lo protege', 'Lo daña'], cuantos=6, items=[
+      ['Apagar por completo un fogón permitido', 0], ['Volver con los residuos propios', 0], ['Respetar los senderos', 0], ['Soltar una mascota en el parque', 1], ['Llevarse plantas del lugar', 1], ['Dejar brasas encendidas', 1]]),
+    ('Área protegida', 'Es un territorio con reglas especiales para conservar sus ambientes y especies, como un parque nacional o una reserva.'),
+    'El Parque Nacional Iguazú protege un sector de selva misionera, Los Glaciares resguarda hielos y bosques de Santa Cruz, y Nahuel Huapi conserva bosques y lagos andino-patagónicos. Declarar un parque es solo un paso, porque también hacen falta guardaparques, recursos, control y la participación de la gente.',
+    ['Iguazú, Los Glaciares, Nahuel Huapi.', 'Necesitan control y participación.']),
+}
+for (k, i), ar in AR6.items():
+    gen = L6[k]['temas'][i]
+    ar['neutro'] = {c: gen[c] for c in gen if gen[c] != ar.get(c)}
+    L6[k]['temas'][i] = ar
+# Recordá: ejemplos con nombres propios para los alumnos argentinos
+for k, i, ej in [('1', 0, 'las Yungas'), ('1', 3, 'la cordillera y la Pampa'), ('2', 0, 'pastos de la Pampa'), ('2', 1, 'el clima del Monte'), ('2', 3, 'el suelo de la Pampa'), ('3', 0, 'los Andes del noroeste'), ('3', 1, 'la estepa patagónica'), ('3', 3, 'grasa de la ballena franca'), ('4', 0, 'talar el Chaco'), ('4', 1, 'el castor en Tierra del Fuego'), ('4', 2, 'el yaguareté'), ('4', 3, 'el Parque Nacional Iguazú')]:
+    r = L6[k]['recuerda'][i]
+    r['neutro'] = {'ejemplo': r['ejemplo']}; r['ejemplo'] = ej
+
+# Enunciados argentinos: solo cambia el enunciado (la plataforma no cambia opciones ni respuestas), la versión genérica queda como neutro
+def enun(q, ar):
+    q['neutro'] = {'p': q['p']}; q['p'] = ar
+for (k, i), p in {
+  ('1', 0): 'En los Andes, dos lugares están a la misma latitud, pero uno se encuentra a 100 m de altura y el otro a 3.500 m. ¿Cuál será más frío?',
+  ('1', 2): 'Al describir una ecorregión argentina, ¿cada dato habla de su clima o de su relieve?',
+  ('1', 3): 'La Argentina es muy larga de norte a sur y tiene la cordillera de los Andes. Explicá por qué sus paisajes son tan distintos.',
+  ('2', 0): 'Compará la Pampa, el Monte y la selva misionera: ubicá cada paisaje según su ambiente.',
+  ('2', 1): 'Una planta del Monte vive donde casi no llueve. Elegí las DOS características que le convienen.',
+  ('2', 2): 'En Misiones, Lucas afirma que las orquídeas son parásitas porque crecen sobre un árbol. ¿Cuál es el error?',
+  ('2', 3): 'La Pampa es un campo llano, de clima templado y suelo muy fértil, donde crecían sobre todo hierbas. Ese ambiente es un ___.',
+  ('3', 0): 'Un grupo sube una ladera de los Andes patagónicos. Ordená lo que va encontrando.',
+  ('3', 1): 'Uní cada ser vivo de nuestro país con el ambiente en el que se lo encuentra.',
+  ('3', 2): 'En las costas de la Patagonia, un lobo marino pasa horas en agua helada sin enfriarse demasiado. ¿Qué lo ayuda? Explicá.',
+  ('3', 3): 'Si disminuyera mucho el plancton del mar Argentino, ¿qué pasaría? Elegí las DOS consecuencias esperables.',
+  ('4', 0): 'Estos casos pueden ocurrir en distintas ecorregiones argentinas. Clasificá cada uno según la amenaza principal.',
+  ('4', 1): 'En Misiones se quiere unir dos parches de selva separados por cultivos. ¿Qué medida ayuda más?',
+  ('4', 2): 'En un folleto del Parque Nacional Nahuel Huapi hay dos consejos equivocados. Tocalos.',
+  ('4', 3): 'Si se protege a un huemul, pero se destruye el bosque andino-patagónico donde vive, ¿alcanza? Explicá.',
+  ('5', 2): 'Compará distintos ambientes del país y del mundo: ¿cada uno recibe mucha o poca lluvia?',
+}.items(): enun(A6[k][i], p)
+for i, p in {
+  0: 'La Puna se reconoce por su clima, su relieve y sus plantas y animales. ¿Qué nombre recibe una zona así definida?',
+  2: 'La Argentina, con montañas, llanuras y costas, puede reunir ambientes muy diferentes.',
+  3: 'En Misiones hay árboles altísimos, lianas, mucho calor y lluvias abundantes. ¿Qué ambiente es?',
+  4: 'Compará la Pampa con el Monte y clasificá cada dato.',
+  5: 'En el Monte las lluvias son muy escasas: tiene un clima ___ y sus plantas deben ahorrar agua.',
+  6: '¿Qué adaptación ayuda a la ballena franca austral a conservar el calor en el mar frío?',
+  7: 'Ordená esta cadena del mar Argentino desde donde empieza.',
+  8: 'En la estepa patagónica, con viento constante, crecen arbustos bajos y redondeados. ¿Qué ventaja les da esa forma?',
+  9: 'Pensando en las ecorregiones argentinas, elegí las DOS amenazas para sus ambientes.',
+  10: '¿Para qué se crea un parque nacional como Iguazú?',
+  11: 'Cuando en el Chaco se corta la vegetación del monte para usar el terreno en otra cosa, hay ___.',
+}.items(): enun(E6[i][1], p)
+# Carpeta: consignas argentinas (mismas respuestas) y las genéricas como carpeta_neutro
+CARP6_NEUTRO = {k: [x[0] for x in v] for k, v in CARP[6].items()}
+for k, lst in {
+ '1': ['La Quiaca, en la altura de la Puna, es mucho más fría que otros lugares de latitud parecida pero más bajos. ¿Qué factor lo explica?',
+       'Mar del Plata tiene veranos e inviernos más suaves que ciudades del interior. ¿Qué gran masa de agua modera sus temperaturas?',
+       'La Pampa se distingue por su clima, su relieve y los seres vivos que la habitan. ¿Con qué nombre general se llama a una zona así?',
+       'Un compañero afirma que la cordillera de los Andes no cambia el clima. ¿Qué pasa con la temperatura al subir: sube o baja?'],
+ '2': ['En la Pampa, una llanura templada de suelos fértiles, casi todo lo que crecía naturalmente eran hierbas. ¿Qué tipo de ambiente es?',
+       'En Misiones llueve muchísimo, hace calor y las lianas trepan por árboles enormes. ¿Qué tipo de ambiente es?',
+       'La jarilla, un arbusto del Monte, tiene hojas diminutas. ¿Qué recurso ahorra gracias a ellas?',
+       'Un compañero escribió que una orquídea de la selva misionera, apoyada en un tronco, es de tipo parásito. ¿Cómo se llama en realidad ese tipo de planta?'],
+ '3': ['Un guanaco recorre un paisaje frío, abierto, seco y con arbustos bajos de la Patagonia. ¿Qué tipo de ambiente es?',
+       'En el mar Argentino, muchos seres diminutos flotan y sirven de alimento a otros. ¿Cómo se llama ese conjunto?',
+       'La ballena franca austral nada en aguas muy frías y no pierde demasiado calor. ¿Qué capa de su cuerpo la abriga?',
+       'Un compañero dice que en la parte más alta de los Andes del noroeste crecen árboles enormes. ¿Qué es más esperable encontrar: pastos o árboles?'],
+ '4': ['En el Chaco se talan muchas hectáreas de monte nativo para sembrar. ¿Cómo se llama esa amenaza?',
+       'El castor, traído de América del Norte, se expandió por Tierra del Fuego y daña sus bosques. ¿Qué clase de especie es allí?',
+       'En la selva misionera, un yaguareté pierde el lugar donde conseguía alimento y refugio. ¿Cómo se llama lo que perdió?',
+       'Un compañero propone pescar en el mar Argentino en un año más peces de los que nacen en ese tiempo. ¿Qué amenaza estaría causando?']}.items():
+    CARP[6][k] = [(p,) + tuple(x[1:]) for p, x in zip(lst, CARP[6][k])]
+
 def mezclar_pregunta(q):
     """Opciones, clasificar, ordenar y el intruso se guardan mezclados (siempre igual)."""
     az = random.Random(q['p'])
@@ -453,6 +636,7 @@ def ajustar(L, A, E, C):
             N = M['niveles'][k]
             N['carpeta'] = [x[0] for x in v]; N['respuestas_carpeta'] = [x[1] for x in v]
             N['soluciones']['carpeta'] = [x[2] for x in v]; N['carpeta_nivel'] = [x[3] for x in v]
+            if C is CARP[6]: N['carpeta_neutro'] = CARP6_NEUTRO[k]
     return f
 
 TOD = {5: (L5, A5, E5), 6: (L6, A6, E6)}

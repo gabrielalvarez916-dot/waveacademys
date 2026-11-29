@@ -186,10 +186,10 @@
     }
    ],
    "carpeta": [
-    "Dos pueblos tienen la misma latitud, pero uno está mucho más alto que el otro. ¿Qué factor explica que sea más frío?",
-    "Una ciudad junto a la costa tiene veranos e inviernos suaves. ¿Qué gran masa de agua modera sus temperaturas?",
-    "Una región se distingue por su clima, su relieve y los seres vivos que la habitan. ¿Cómo se la llama?",
-    "Un compañero afirma que las montañas no cambian el clima. ¿Qué pasa con la temperatura al subir: sube o baja?"
+    "La Quiaca, en la altura de la Puna, es mucho más fría que otros lugares de latitud parecida pero más bajos. ¿Qué factor lo explica?",
+    "Mar del Plata tiene veranos e inviernos más suaves que ciudades del interior. ¿Qué gran masa de agua modera sus temperaturas?",
+    "La Pampa se distingue por su clima, su relieve y los seres vivos que la habitan. ¿Con qué nombre general se llama a una zona así?",
+    "Un compañero afirma que la cordillera de los Andes no cambia el clima. ¿Qué pasa con la temperatura al subir: sube o baja?"
    ],
    "respuestas_carpeta": [
     [
@@ -236,35 +236,35 @@
        "p": {
         "items": [
          {
-          "nombre": "Cómo se reconoce",
-          "raiz": "Una ecorregión",
+          "nombre": "La Pampa como ecorregión",
+          "raiz": "La Pampa",
           "ramas": [
            [
             "Clima",
             [
-             "lluvias",
-             "temperaturas"
+             "templado",
+             "lluvias moderadas"
             ],
             "Se mira <b>cuánto llueve y qué temperatura hace</b>."
            ],
            [
             "Relieve",
             [
-             "llanuras",
-             "montañas"
+             "llanura"
             ],
-            "Se mira la <b>forma del terreno</b>."
+            "El terreno es <b>casi plano</b>."
            ],
            [
             "Seres vivos",
             [
-             "plantas",
-             "animales"
+             "pastos",
+             "ñandú",
+             "vizcacha"
             ],
             "Se reconoce la <b>vida característica</b>."
            ]
           ],
-          "cierre": "Las tres miradas se combinan para distinguir una ecorregión de otra."
+          "cierre": "Clima, relieve y seres vivos distinguen a la Pampa de otras ecorregiones."
          }
         ]
        }
@@ -272,7 +272,7 @@
       "ejercicio": {
        "motor": "marcar_x",
        "p": {
-        "consigna": "Tocá los datos que sirven para describir una ecorregión.",
+        "consigna": "Tocá los datos que sirven para describir una ecorregión como la Puna o el Chaco.",
         "items": [
          {
           "cons": "Revisá cada dato.",
@@ -293,16 +293,90 @@
        },
        {
         "tipo": "parrafo",
-        "texto": "Sus bordes no suelen ser líneas exactas como las de un mapa político. Entre una y otra hay franjas de transición donde se mezclan especies de las dos. Además, una misma ecorregión puede continuar en varios países, porque la naturaleza no se detiene en las fronteras."
+        "texto": "En nuestro país se reconocen, entre otras, la Pampa, el Chaco seco, el Monte, las Yungas, la selva misionera, la Puna, la estepa patagónica y los bosques andino-patagónicos. Sus bordes no son líneas exactas, porque hay franjas de transición, y varias continúan en países vecinos."
        },
        {
         "tipo": "lista",
         "items": [
-         "Hay zonas de transición.",
-         "No respeta fronteras políticas."
+         "Pampa, Chaco, Puna, Yungas y más.",
+         "No respetan fronteras políticas."
         ]
        }
-      ]
+      ],
+      "neutro": {
+       "ejemplo": {
+        "motor": "esquema",
+        "p": {
+         "items": [
+          {
+           "nombre": "Cómo se reconoce",
+           "raiz": "Una ecorregión",
+           "ramas": [
+            [
+             "Clima",
+             [
+              "lluvias",
+              "temperaturas"
+             ],
+             "Se mira <b>cuánto llueve y qué temperatura hace</b>."
+            ],
+            [
+             "Relieve",
+             [
+              "llanuras",
+              "montañas"
+             ],
+             "Se mira la <b>forma del terreno</b>."
+            ],
+            [
+             "Seres vivos",
+             [
+              "plantas",
+              "animales"
+             ],
+             "Se reconoce la <b>vida característica</b>."
+            ]
+           ],
+           "cierre": "Las tres miradas se combinan para distinguir una ecorregión de otra."
+          }
+         ]
+        }
+       },
+       "ejercicio": {
+        "motor": "marcar_x",
+        "p": {
+         "consigna": "Tocá los datos que sirven para describir una ecorregión.",
+         "items": [
+          {
+           "cons": "Revisá cada dato.",
+           "texto": "[[cuánto llueve|1]] [[el nombre de una calle|0]] [[la forma del terreno|1]] [[las plantas que crecen|1]] [[el precio de una casa|0]]"
+          },
+          {
+           "cons": "Revisá esta otra lista.",
+           "texto": "[[las temperaturas|1]] [[el horario de un comercio|0]] [[los animales del lugar|1]] [[la marca de un auto|0]] [[el tipo de suelo|1]]"
+          }
+         ]
+        }
+       },
+       "explicacion": [
+        {
+         "tipo": "definicion",
+         "titulo": "Región natural",
+         "texto": "Es una porción extensa del territorio que se distingue de otras por sus condiciones ambientales y por la vida que sostiene."
+        },
+        {
+         "tipo": "parrafo",
+         "texto": "Sus bordes no suelen ser líneas exactas como las de un mapa político. Entre una y otra hay franjas de transición donde se mezclan especies de las dos. Además, una misma ecorregión puede continuar en varios países, porque la naturaleza no se detiene en las fronteras."
+        },
+        {
+         "tipo": "lista",
+         "items": [
+          "Hay zonas de transición.",
+          "No respeta fronteras políticas."
+         ]
+        }
+       ]
+      }
      },
      {
       "titulo": "Qué cambia el clima",
@@ -311,12 +385,12 @@
        "p": {
         "items": [
          {
-          "nombre": "Temperatura y altura",
+          "nombre": "Una ladera de los Andes (valores de ejemplo)",
           "x": "altura (km)",
           "y": "temperatura (°C)",
           "series": [
            {
-            "n": "ladera de una montaña",
+            "n": "ladera andina de ejemplo",
             "pts": [
              [
               0,
@@ -342,7 +416,7 @@
            }
           ],
           "marcas": [],
-          "cierre": "Al subir por la montaña, la temperatura baja."
+          "cierre": "Al subir por los Andes, la temperatura baja."
          }
         ]
        }
@@ -352,12 +426,12 @@
        "p": {
         "items": [
          {
-          "nombre": "Temperatura y altura",
+          "nombre": "Otra ladera de los Andes (valores de ejemplo)",
           "x": "altura (km)",
           "y": "temperatura (°C)",
           "series": [
            {
-            "n": "otra ladera",
+            "n": "otra ladera andina",
             "pts": [
              [
               0,
@@ -396,16 +470,118 @@
        },
        {
         "tipo": "parrafo",
-        "texto": "La distancia al ecuador cambia la forma en que llegan los rayos del Sol. La altura enfría el aire a medida que ascendemos. El océano se calienta y se enfría lentamente, así que las costas tienen cambios más suaves que el interior de un continente. Los vientos, además, pueden llevar humedad desde un lugar hasta otro muy alejado."
+        "texto": "El noreste, donde está Misiones, es cálido y lluvioso. Gran parte del oeste, como Cuyo, recibe muy poca agua. La región pampeana tiene clima templado, mientras que la Patagonia y las cumbres de los Andes son frías. Los explican la latitud, la altura, la distancia al mar y los vientos."
        },
        {
         "tipo": "lista",
         "items": [
-         "Latitud, altura, mar y vientos.",
-         "Lejos del mar hay cambios más bruscos."
+         "Noreste lluvioso y oeste seco.",
+         "Patagonia y cumbres frías."
         ]
        }
-      ]
+      ],
+      "neutro": {
+       "ejemplo": {
+        "motor": "grafico",
+        "p": {
+         "items": [
+          {
+           "nombre": "Temperatura y altura",
+           "x": "altura (km)",
+           "y": "temperatura (°C)",
+           "series": [
+            {
+             "n": "ladera de una montaña",
+             "pts": [
+              [
+               0,
+               24
+              ],
+              [
+               1,
+               18
+              ],
+              [
+               2,
+               12
+              ],
+              [
+               3,
+               6
+              ],
+              [
+               4,
+               1
+              ]
+             ]
+            }
+           ],
+           "marcas": [],
+           "cierre": "Al subir por la montaña, la temperatura baja."
+          }
+         ]
+        }
+       },
+       "ejercicio": {
+        "motor": "grafico_x",
+        "p": {
+         "items": [
+          {
+           "nombre": "Temperatura y altura",
+           "x": "altura (km)",
+           "y": "temperatura (°C)",
+           "series": [
+            {
+             "n": "otra ladera",
+             "pts": [
+              [
+               0,
+               30
+              ],
+              [
+               1,
+               24
+              ],
+              [
+               2,
+               17
+              ],
+              [
+               3,
+               11
+              ],
+              [
+               4,
+               4
+              ]
+             ]
+            }
+           ],
+           "marcas": [],
+           "cierre": "A mayor altura, menor temperatura."
+          }
+         ]
+        }
+       },
+       "explicacion": [
+        {
+         "tipo": "definicion",
+         "titulo": "Factores del clima",
+         "texto": "Son las condiciones del planeta y del lugar que explican por qué cada zona tiene sus temperaturas y sus lluvias."
+        },
+        {
+         "tipo": "parrafo",
+         "texto": "La distancia al ecuador cambia la forma en que llegan los rayos del Sol. La altura enfría el aire a medida que ascendemos. El océano se calienta y se enfría lentamente, así que las costas tienen cambios más suaves que el interior de un continente. Los vientos, además, pueden llevar humedad desde un lugar hasta otro muy alejado."
+        },
+        {
+         "tipo": "lista",
+         "items": [
+          "Latitud, altura, mar y vientos.",
+          "Lejos del mar hay cambios más bruscos."
+         ]
+        }
+       ]
+      }
      },
      {
       "titulo": "Del clima a la vida",
@@ -415,8 +591,8 @@
         "rotulo": "Cadena de causas",
         "items": [
          {
-          "nombre": "Una zona muy lluviosa y cálida",
-          "antes": "Llueve mucho y hace calor durante todo el año.",
+          "nombre": "La selva misionera",
+          "antes": "En Misiones llueve mucho durante todo el año y suele hacer calor.",
           "pasos": [
            {
             "v": "Hay {{mucha agua disponible}} para las plantas.",
@@ -431,7 +607,7 @@
             "txt": "Cada piso de la vegetación ofrece lugares distintos."
            }
           ],
-          "cierre": "El ambiente resultante es una selva, con enorme diversidad."
+          "cierre": "Por eso la selva misionera tiene una diversidad enorme."
          }
         ]
        }
@@ -439,25 +615,25 @@
       "ejercicio": {
        "motor": "unir_x",
        "p": {
-        "consigna": "Uní cada condición con el ambiente que favorece.",
+        "consigna": "Uní cada condición con la ecorregión donde se destaca.",
         "items": [
          {
           "pares": [
            [
-            "Mucha lluvia y calor todo el año",
-            "selva"
+            "Mucha lluvia y calor en el extremo noreste",
+            "Selva misionera"
            ],
            [
-            "Muy pocas lluvias",
-            "desierto o arbustal"
+            "Muy poca lluvia y arbustos como la jarilla",
+            "Monte"
            ],
            [
-            "Lluvias moderadas en una llanura templada",
-            "pastizal"
+            "Llanura templada cubierta de pastos",
+            "Pampa"
            ],
            [
-            "Frío y viento constante",
-            "estepa fría"
+            "Frío y viento constante en el sur",
+            "Estepa patagónica"
            ]
           ]
          }
@@ -472,23 +648,101 @@
        },
        {
         "tipo": "parrafo",
-        "texto": "Un país que se extiende mucho de norte a sur atraviesa zonas con distinta cantidad de energía solar. Si además tiene cordilleras, llanuras y costas, se multiplican las combinaciones posibles. Por eso en un territorio grande pueden convivir paisajes muy diferentes entre sí."
+        "texto": "Nuestro territorio se extiende muchísimo de norte a sur y además reúne cordillera, llanuras, mesetas y una larga costa. Por eso en un mismo país conviven la selva de Misiones, la altura seca de la Puna y la estepa de la Patagonia, que casi no se parecen entre sí."
        },
        {
         "tipo": "lista",
         "items": [
-         "Extensión y relieve variados.",
-         "Más combinaciones, más ambientes."
+         "País muy largo.",
+         "Relieve muy variado."
         ]
        }
-      ]
+      ],
+      "neutro": {
+       "ejemplo": {
+        "motor": "transformar",
+        "p": {
+         "rotulo": "Cadena de causas",
+         "items": [
+          {
+           "nombre": "Una zona muy lluviosa y cálida",
+           "antes": "Llueve mucho y hace calor durante todo el año.",
+           "pasos": [
+            {
+             "v": "Hay {{mucha agua disponible}} para las plantas.",
+             "txt": "El suelo se mantiene húmedo."
+            },
+            {
+             "v": "Crecen {{muchos árboles}} que compiten por la luz.",
+             "txt": "Algunos llegan muy alto."
+            },
+            {
+             "v": "Aparecen {{muchos refugios y alimentos}} para los animales.",
+             "txt": "Cada piso de la vegetación ofrece lugares distintos."
+            }
+           ],
+           "cierre": "El ambiente resultante es una selva, con enorme diversidad."
+          }
+         ]
+        }
+       },
+       "ejercicio": {
+        "motor": "unir_x",
+        "p": {
+         "consigna": "Uní cada condición con el ambiente que favorece.",
+         "items": [
+          {
+           "pares": [
+            [
+             "Mucha lluvia y calor todo el año",
+             "selva"
+            ],
+            [
+             "Muy pocas lluvias",
+             "desierto o arbustal"
+            ],
+            [
+             "Lluvias moderadas en una llanura templada",
+             "pastizal"
+            ],
+            [
+             "Frío y viento constante",
+             "estepa fría"
+            ]
+           ]
+          }
+         ]
+        }
+       },
+       "explicacion": [
+        {
+         "tipo": "definicion",
+         "titulo": "Diversidad de ambientes",
+         "texto": "Es la variedad de paisajes y comunidades de seres vivos que se encuentran dentro de un mismo territorio."
+        },
+        {
+         "tipo": "parrafo",
+         "texto": "Un país que se extiende mucho de norte a sur atraviesa zonas con distinta cantidad de energía solar. Si además tiene cordilleras, llanuras y costas, se multiplican las combinaciones posibles. Por eso en un territorio grande pueden convivir paisajes muy diferentes entre sí."
+        },
+        {
+         "tipo": "lista",
+         "items": [
+          "Extensión y relieve variados.",
+          "Más combinaciones, más ambientes."
+         ]
+        }
+       ]
+      }
      }
     ],
     "recuerda": [
      {
       "concepto": "Ecorregión",
       "definicion": "Es una zona amplia con clima, relieve y seres vivos que la distinguen.",
-      "ejemplo": "una selva"
+      "ejemplo": "las Yungas",
+      "neutro": {
+       "ejemplo": "una selva"
+      }
      },
      {
       "concepto": "Latitud",
@@ -503,7 +757,10 @@
      {
       "concepto": "Relieve",
       "definicion": "Es el conjunto de formas que tiene la superficie de un terreno.",
-      "ejemplo": "montañas y llanuras"
+      "ejemplo": "la cordillera y la Pampa",
+      "neutro": {
+       "ejemplo": "montañas y llanuras"
+      }
      }
     ]
    },
@@ -512,6 +769,12 @@
     "aplicar",
     "aplicar",
     "error"
+   ],
+   "carpeta_neutro": [
+    "Dos pueblos tienen la misma latitud, pero uno está mucho más alto que el otro. ¿Qué factor explica que sea más frío?",
+    "Una ciudad junto a la costa tiene veranos e inviernos suaves. ¿Qué gran masa de agua modera sus temperaturas?",
+    "Una región se distingue por su clima, su relieve y los seres vivos que la habitan. ¿Cómo se la llama?",
+    "Un compañero afirma que las montañas no cambian el clima. ¿Qué pasa con la temperatura al subir: sube o baja?"
    ]
   },
   "2": {
@@ -662,10 +925,10 @@
     }
    ],
    "carpeta": [
-    "En una llanura templada de suelos fértiles casi todo lo que crece son hierbas. ¿Qué ambiente es?",
-    "En un lugar llueve muchísimo, hace calor y las lianas trepan por árboles enormes. ¿Qué ambiente es?",
-    "Un arbusto de una zona con pocas lluvias tiene hojas diminutas. ¿Qué recurso ahorra gracias a ellas?",
-    "Un compañero escribió que una orquídea de la selva, apoyada en un tronco, es de tipo parásito. ¿Cómo se llama en realidad ese tipo de planta?"
+    "En la Pampa, una llanura templada de suelos fértiles, casi todo lo que crecía naturalmente eran hierbas. ¿Qué tipo de ambiente es?",
+    "En Misiones llueve muchísimo, hace calor y las lianas trepan por árboles enormes. ¿Qué tipo de ambiente es?",
+    "La jarilla, un arbusto del Monte, tiene hojas diminutas. ¿Qué recurso ahorra gracias a ellas?",
+    "Un compañero escribió que una orquídea de la selva misionera, apoyada en un tronco, es de tipo parásito. ¿Cómo se llama en realidad ese tipo de planta?"
    ],
    "respuestas_carpeta": [
     [
@@ -702,15 +965,15 @@
    "leccion": {
     "temas": [
      {
-      "titulo": "El pastizal",
+      "titulo": "El pastizal pampeano",
       "ejemplo": {
        "motor": "capas",
        "p": {
         "items": [
          {
-          "nombre": "Leer un paisaje",
-          "texto": "En una {{llanura extensa|relieve|El terreno es <b>casi plano</b>.}} de {{clima templado|clima|Las temperaturas son <b>intermedias</b>.}} crecen sobre todo {{pastos|vegetación|Hay <b>pocos árboles</b> naturales.}} sobre un {{suelo muy fértil|suelo|Por eso se usa mucho para <b>cultivar</b>.}}.",
-          "cierre": "Relieve, clima, vegetación y suelo describen el pastizal."
+          "nombre": "Leer la Pampa",
+          "texto": "La Pampa es una {{llanura extensa|relieve|El terreno es <b>casi plano</b>.}} de {{clima templado|clima|Las temperaturas son <b>intermedias</b>.}} donde crecían sobre todo {{pastos|vegetación|Había <b>pocos árboles</b> naturales.}} sobre un {{suelo muy fértil|suelo|Por eso se usa mucho para <b>cultivar</b>.}}.",
+          "cierre": "Relieve, clima, vegetación y suelo describen el pastizal pampeano."
          }
         ]
        }
@@ -718,13 +981,13 @@
       "ejercicio": {
        "motor": "completar_x",
        "p": {
-        "consigna": "Completá sobre el pastizal.",
+        "consigna": "Completá sobre la Pampa.",
         "items": [
          {
-          "texto": "En el pastizal predominan los [[pastos/árboles altos/cactus]] y el terreno suele ser [[llano/muy montañoso]]."
+          "texto": "En la Pampa predominaban naturalmente los [[pastos/árboles altos/cactus]] y el terreno es sobre todo [[llano/muy montañoso]]."
          },
          {
-          "texto": "Su suelo es [[muy fértil/pobre y congelado]], por eso gran parte se usa para [[agricultura y ganadería/pesca]]."
+          "texto": "El suelo pampeano es [[muy fértil/pobre y congelado]], por eso gran parte se usa para [[agricultura y ganadería/pesca]]."
          }
         ]
        }
@@ -737,28 +1000,75 @@
        },
        {
         "tipo": "parrafo",
-        "texto": "Muchos de sus animales corren rápido o cavan cuevas, porque casi no hay árboles donde esconderse. Cuando una parte grande del pastizal se transforma en campos sembrados, esas especies encuentran menos lugares para alimentarse y criar."
+        "texto": "En la Pampa viven o vivieron animales como el ñandú, la vizcacha y el venado de las pampas. Como casi no había árboles, muchos corren rápido o cavan cuevas. Hoy gran parte del pastizal original se transformó en campos de cultivo y de ganado, y quedan pocos sectores naturales."
        },
        {
         "tipo": "lista",
         "items": [
-         "Pocos árboles naturales.",
-         "Muy transformado por las personas."
+         "Ñandú, vizcacha y venado.",
+         "Ambiente muy transformado."
         ]
        }
-      ]
+      ],
+      "neutro": {
+       "titulo": "El pastizal",
+       "ejemplo": {
+        "motor": "capas",
+        "p": {
+         "items": [
+          {
+           "nombre": "Leer un paisaje",
+           "texto": "En una {{llanura extensa|relieve|El terreno es <b>casi plano</b>.}} de {{clima templado|clima|Las temperaturas son <b>intermedias</b>.}} crecen sobre todo {{pastos|vegetación|Hay <b>pocos árboles</b> naturales.}} sobre un {{suelo muy fértil|suelo|Por eso se usa mucho para <b>cultivar</b>.}}.",
+           "cierre": "Relieve, clima, vegetación y suelo describen el pastizal."
+          }
+         ]
+        }
+       },
+       "ejercicio": {
+        "motor": "completar_x",
+        "p": {
+         "consigna": "Completá sobre el pastizal.",
+         "items": [
+          {
+           "texto": "En el pastizal predominan los [[pastos/árboles altos/cactus]] y el terreno suele ser [[llano/muy montañoso]]."
+          },
+          {
+           "texto": "Su suelo es [[muy fértil/pobre y congelado]], por eso gran parte se usa para [[agricultura y ganadería/pesca]]."
+          }
+         ]
+        }
+       },
+       "explicacion": [
+        {
+         "tipo": "definicion",
+         "titulo": "Pastizal",
+         "texto": "Es un ambiente donde predominan las plantas herbáceas, en general sobre llanuras con lluvias moderadas y suelos aprovechables."
+        },
+        {
+         "tipo": "parrafo",
+         "texto": "Muchos de sus animales corren rápido o cavan cuevas, porque casi no hay árboles donde esconderse. Cuando una parte grande del pastizal se transforma en campos sembrados, esas especies encuentran menos lugares para alimentarse y criar."
+        },
+        {
+         "tipo": "lista",
+         "items": [
+          "Pocos árboles naturales.",
+          "Muy transformado por las personas."
+         ]
+        }
+       ]
+      }
      },
      {
-      "titulo": "El monte seco",
+      "titulo": "El Monte y el Chaco seco",
       "ejemplo": {
        "motor": "marcar",
        "p": {
         "rotulo": "Adaptación",
         "items": [
          {
-          "nombre": "Un arbusto del monte",
-          "texto": "{{Tiene hojas muy pequeñas.|<b>Ahorra agua</b>: pierde menos por las hojas.}} {{Sus raíces llegan lejos en el suelo.|<b>Consigue agua</b> que otras plantas no alcanzan.}} {{Muchos reptiles descansan a su sombra.|<b>Refugio</b>: evitan el calor más fuerte.}}",
-          "cierre": "En un ambiente seco, cuidar el agua es fundamental."
+          "nombre": "La jarilla del Monte",
+          "texto": "{{Tiene hojas muy pequeñas.|<b>Ahorra agua</b>: pierde menos por las hojas.}} {{Sus raíces aprovechan el agua del suelo.|<b>Consigue agua</b> en un lugar donde llueve poco.}} {{Algunos reptiles descansan a su sombra.|<b>Refugio</b>: evitan el calor más fuerte.}}",
+          "cierre": "En el Monte, cuidar el agua es fundamental."
          }
         ]
        }
@@ -766,10 +1076,10 @@
       "ejercicio": {
        "motor": "elegir_x",
        "p": {
-        "consigna": "Elegí la explicación para cada rasgo del monte seco.",
+        "consigna": "Elegí la explicación para cada rasgo del Monte y del Chaco seco.",
         "items": [
          {
-          "cons": "Muchas plantas tienen hojas diminutas o espinas.",
+          "cons": "Muchas plantas del Monte tienen hojas diminutas o espinas.",
           "ops": [
            "Así pierden menos agua",
            "Así atraen más lluvia",
@@ -778,7 +1088,7 @@
           "ayuda": "El agua escasea."
          },
          {
-          "cons": "Muchos animales salen al atardecer o de noche.",
+          "cons": "En el Chaco seco, muchos animales salen al atardecer o de noche.",
           "ops": [
            "Evitan las horas de más calor",
            "De noche llueve siempre",
@@ -797,33 +1107,93 @@
        },
        {
         "tipo": "parrafo",
-        "texto": "Puede parecer un lugar con poca vida, pero alberga gran cantidad de especies. El algarrobo y el quebracho son árboles conocidos de algunos montes, y entre sus animales hay reptiles, aves y mamíferos como el guanaco y el puma."
+        "texto": "El Monte ocupa buena parte del oeste, y en él abundan arbustos como la jarilla. En el Chaco seco, en el norte, crecen árboles conocidos como el quebracho y el algarrobo. Entre sus animales hay reptiles, muchas aves y mamíferos como el puma y distintas especies de armadillos."
        },
        {
         "tipo": "lista",
         "items": [
-         "Poca agua disponible.",
-         "Mucha vida adaptada."
+         "Monte: jarillas.",
+         "Chaco: quebracho y algarrobo."
         ]
        }
-      ]
+      ],
+      "neutro": {
+       "titulo": "El monte seco",
+       "ejemplo": {
+        "motor": "marcar",
+        "p": {
+         "rotulo": "Adaptación",
+         "items": [
+          {
+           "nombre": "Un arbusto del monte",
+           "texto": "{{Tiene hojas muy pequeñas.|<b>Ahorra agua</b>: pierde menos por las hojas.}} {{Sus raíces llegan lejos en el suelo.|<b>Consigue agua</b> que otras plantas no alcanzan.}} {{Muchos reptiles descansan a su sombra.|<b>Refugio</b>: evitan el calor más fuerte.}}",
+           "cierre": "En un ambiente seco, cuidar el agua es fundamental."
+          }
+         ]
+        }
+       },
+       "ejercicio": {
+        "motor": "elegir_x",
+        "p": {
+         "consigna": "Elegí la explicación para cada rasgo del monte seco.",
+         "items": [
+          {
+           "cons": "Muchas plantas tienen hojas diminutas o espinas.",
+           "ops": [
+            "Así pierden menos agua",
+            "Así atraen más lluvia",
+            "Así soportan estar bajo el mar"
+           ],
+           "ayuda": "El agua escasea."
+          },
+          {
+           "cons": "Muchos animales salen al atardecer o de noche.",
+           "ops": [
+            "Evitan las horas de más calor",
+            "De noche llueve siempre",
+            "Necesitan luz para respirar"
+           ],
+           "ayuda": "Pensá en la temperatura del día."
+          }
+         ]
+        }
+       },
+       "explicacion": [
+        {
+         "tipo": "definicion",
+         "titulo": "Monte seco",
+         "texto": "Es un ambiente de clima árido o semiárido donde se destacan arbustos y árboles preparados para soportar poca agua."
+        },
+        {
+         "tipo": "parrafo",
+         "texto": "Puede parecer un lugar con poca vida, pero alberga gran cantidad de especies. El algarrobo y el quebracho son árboles conocidos de algunos montes, y entre sus animales hay reptiles, aves y mamíferos como el guanaco y el puma."
+        },
+        {
+         "tipo": "lista",
+         "items": [
+          "Poca agua disponible.",
+          "Mucha vida adaptada."
+         ]
+        }
+       ]
+      }
      },
      {
-      "titulo": "La selva",
+      "titulo": "Las Yungas y la selva misionera",
       "ejemplo": {
        "motor": "oracion",
        "p": {
         "items": [
          {
-          "nombre": "Los pisos de la selva",
+          "nombre": "Los pisos de la selva misionera",
           "partes": [
            [
-            "Las copas de los árboles altos reciben la luz.",
+            "Las copas de árboles como el palo rosa reciben la luz.",
             "Arriba",
             "Allí llega <b>casi toda la luz</b>."
            ],
            [
-            "Las lianas y las epífitas se apoyan en troncos y ramas.",
+            "Las lianas y las orquídeas se apoyan en troncos y ramas.",
             "En el medio",
             "Así se <b>acercan a la luz</b>."
            ],
@@ -841,10 +1211,10 @@
       "ejercicio": {
        "motor": "clasificar_x",
        "p": {
-        "consigna": "¿El dato corresponde a la selva o al monte seco?",
+        "consigna": "¿El dato corresponde a la selva misionera o al Monte?",
         "cajas": [
-         "Selva",
-         "Monte seco"
+         "Selva misionera",
+         "Monte"
         ],
         "cuantos": 6,
         "items": [
@@ -865,7 +1235,7 @@
           1
          ],
          [
-          "Abundan arbustos de hojas pequeñas",
+          "Abundan las jarillas",
           1
          ],
          [
@@ -883,28 +1253,120 @@
        },
        {
         "tipo": "parrafo",
-        "texto": "Las epífitas, como muchas orquídeas, crecen apoyadas sobre otras plantas sin sacarles el alimento. La competencia por la luz explica la forma de esa vegetación. Muchos animales pasan casi toda su vida en las copas, entre ellos tucanes y distintos monos."
+        "texto": "Tenemos dos grandes selvas: las Yungas, en las laderas húmedas del noroeste, y la selva misionera, en el noreste. En ellas hay orquídeas que crecen apoyadas en otras plantas sin quitarles alimento, y viven tucanes, monos y el yaguareté, el felino más grande de América."
        },
        {
         "tipo": "lista",
         "items": [
-         "Varios pisos de vegetación.",
-         "Diversidad muy alta."
+         "Yungas: noroeste.",
+         "Selva misionera: noreste."
         ]
        }
-      ]
+      ],
+      "neutro": {
+       "titulo": "La selva",
+       "ejemplo": {
+        "motor": "oracion",
+        "p": {
+         "items": [
+          {
+           "nombre": "Los pisos de la selva",
+           "partes": [
+            [
+             "Las copas de los árboles altos reciben la luz.",
+             "Arriba",
+             "Allí llega <b>casi toda la luz</b>."
+            ],
+            [
+             "Las lianas y las epífitas se apoyan en troncos y ramas.",
+             "En el medio",
+             "Así se <b>acercan a la luz</b>."
+            ],
+            [
+             "El suelo es sombrío y húmedo.",
+             "Abajo",
+             "Hongos y bacterias <b>descomponen rápido</b> los restos."
+            ]
+           ],
+           "cierre": "Cada piso ofrece condiciones distintas para vivir."
+          }
+         ]
+        }
+       },
+       "ejercicio": {
+        "motor": "clasificar_x",
+        "p": {
+         "consigna": "¿El dato corresponde a la selva o al monte seco?",
+         "cajas": [
+          "Selva",
+          "Monte seco"
+         ],
+         "cuantos": 6,
+         "items": [
+          [
+           "Llueve muchísimo",
+           0
+          ],
+          [
+           "Hay lianas y epífitas",
+           0
+          ],
+          [
+           "El suelo bajo los árboles es sombrío y húmedo",
+           0
+          ],
+          [
+           "El agua escasea",
+           1
+          ],
+          [
+           "Abundan arbustos de hojas pequeñas",
+           1
+          ],
+          [
+           "Las plantas ahorran agua",
+           1
+          ]
+         ]
+        }
+       },
+       "explicacion": [
+        {
+         "tipo": "definicion",
+         "titulo": "Selva",
+         "texto": "Es un ambiente con lluvias abundantes y calor, donde la vegetación forma varios pisos y la diversidad es muy grande."
+        },
+        {
+         "tipo": "parrafo",
+         "texto": "Las epífitas, como muchas orquídeas, crecen apoyadas sobre otras plantas sin sacarles el alimento. La competencia por la luz explica la forma de esa vegetación. Muchos animales pasan casi toda su vida en las copas, entre ellos tucanes y distintos monos."
+        },
+        {
+         "tipo": "lista",
+         "items": [
+          "Varios pisos de vegetación.",
+          "Diversidad muy alta."
+         ]
+        }
+       ]
+      }
      }
     ],
     "recuerda": [
      {
       "concepto": "Vegetación",
       "definicion": "Es el conjunto de plantas que crece de manera característica en un lugar.",
-      "ejemplo": "pastos o árboles"
+      "ejemplo": "pastos de la Pampa",
+      "neutro": {
+       "ejemplo": "pastos o árboles"
+      }
      },
      {
       "concepto": "Árido",
       "definicion": "Se dice del clima en el que las lluvias son muy escasas durante el año.",
-      "ejemplo": "poca agua"
+      "ejemplo": "el clima del Monte",
+      "neutro": {
+       "ejemplo": "poca agua"
+      }
      },
      {
       "concepto": "Epífita",
@@ -914,7 +1376,10 @@
      {
       "concepto": "Suelo fértil",
       "definicion": "Es el que tiene las condiciones y los nutrientes para que las plantas crezcan bien.",
-      "ejemplo": "en el pastizal"
+      "ejemplo": "el suelo de la Pampa",
+      "neutro": {
+       "ejemplo": "en el pastizal"
+      }
      }
     ]
    },
@@ -923,6 +1388,12 @@
     "aplicar",
     "analizar",
     "error"
+   ],
+   "carpeta_neutro": [
+    "En una llanura templada de suelos fértiles casi todo lo que crece son hierbas. ¿Qué ambiente es?",
+    "En un lugar llueve muchísimo, hace calor y las lianas trepan por árboles enormes. ¿Qué ambiente es?",
+    "Un arbusto de una zona con pocas lluvias tiene hojas diminutas. ¿Qué recurso ahorra gracias a ellas?",
+    "Un compañero escribió que una orquídea de la selva, apoyada en un tronco, es de tipo parásito. ¿Cómo se llama en realidad ese tipo de planta?"
    ]
   },
   "3": {
@@ -1069,10 +1540,10 @@
     }
    ],
    "carpeta": [
-    "Un guanaco recorre un paisaje frío, abierto, seco y con arbustos bajos. ¿Qué ambiente es?",
-    "En el mar, muchos seres diminutos flotan y sirven de alimento a otros. ¿Cómo se llama ese conjunto?",
-    "Una ballena nada en aguas muy frías y no pierde demasiado calor. ¿Qué capa de su cuerpo la abriga?",
-    "Un compañero dice que en la cima de una montaña muy alta crecen árboles enormes. ¿Qué tipo de plantas bajas es más esperable encontrar: pastos o árboles?"
+    "Un guanaco recorre un paisaje frío, abierto, seco y con arbustos bajos de la Patagonia. ¿Qué tipo de ambiente es?",
+    "En el mar Argentino, muchos seres diminutos flotan y sirven de alimento a otros. ¿Cómo se llama ese conjunto?",
+    "La ballena franca austral nada en aguas muy frías y no pierde demasiado calor. ¿Qué capa de su cuerpo la abriga?",
+    "Un compañero dice que en la parte más alta de los Andes del noroeste crecen árboles enormes. ¿Qué es más esperable encontrar: pastos o árboles?"
    ],
    "respuestas_carpeta": [
     [
@@ -1108,15 +1579,15 @@
    "leccion": {
     "temas": [
      {
-      "titulo": "La montaña cambia con la altura",
+      "titulo": "La Puna y los Andes",
       "ejemplo": {
        "motor": "transformar",
        "p": {
         "rotulo": "Ascenso",
         "items": [
          {
-          "nombre": "Subir una cordillera",
-          "antes": "Empezamos a caminar desde la base de una montaña.",
+          "nombre": "Subir hacia la Puna",
+          "antes": "Subimos desde un valle del noroeste hacia las alturas de los Andes.",
           "pasos": [
            {
             "v": "Al subir, la temperatura {{baja}}.",
@@ -1127,8 +1598,8 @@
             "txt": "Cuesta más hacer esfuerzo."
            },
            {
-            "v": "En las zonas muy altas quedan {{plantas bajas y resistentes}}.",
-            "txt": "Los árboles ya no logran crecer."
+            "v": "En la Puna predominan {{plantas bajas y resistentes}}.",
+            "txt": "Soportan frío, sequedad y viento."
            }
           ],
           "cierre": "La altura cambia las condiciones y con ellas la vida."
@@ -1139,14 +1610,14 @@
       "ejercicio": {
        "motor": "ordenar_x",
        "p": {
-        "consigna": "Ordená lo que se encuentra al subir una montaña, de abajo hacia arriba.",
+        "consigna": "Ordená lo que se encuentra al subir una ladera húmeda de los Andes del noroeste.",
         "items": [
          {
           "lista": [
-           "Base templada con árboles",
-           "Ladera más fresca con árboles resistentes",
-           "Zona alta con pastos duros",
-           "Cumbre con hielo o nieve"
+           "Selva de las Yungas en la parte baja",
+           "Bosques más bajos al seguir subiendo",
+           "Pastizales de altura",
+           "Cumbres frías casi sin vegetación"
           ]
          }
         ]
@@ -1160,29 +1631,93 @@
        },
        {
         "tipo": "parrafo",
-        "texto": "En las alturas andinas viven camélidos como la vicuña y la llama, y grandes aves como el cóndor. Los camélidos tienen una sangre capaz de captar el oxígeno con mucha eficacia, y un pelaje abrigado los protege de las noches heladas."
+        "texto": "La Puna es una altiplanicie fría y muy seca del noroeste. Allí viven la vicuña y la llama, y en los Andes planea el cóndor. La vicuña tiene una sangre que capta el oxígeno con mucha eficacia y un pelaje fino que la protege de las noches heladas."
        },
        {
         "tipo": "lista",
         "items": [
-         "A más altura, más frío.",
-         "Animales adaptados a poco oxígeno."
+         "Puna: alta, fría y seca.",
+         "Vicuña, llama y cóndor."
         ]
        }
-      ]
+      ],
+      "neutro": {
+       "titulo": "La montaña cambia con la altura",
+       "ejemplo": {
+        "motor": "transformar",
+        "p": {
+         "rotulo": "Ascenso",
+         "items": [
+          {
+           "nombre": "Subir una cordillera",
+           "antes": "Empezamos a caminar desde la base de una montaña.",
+           "pasos": [
+            {
+             "v": "Al subir, la temperatura {{baja}}.",
+             "txt": "El aire se vuelve más frío."
+            },
+            {
+             "v": "Más arriba hay {{menos oxígeno disponible}} en cada respiración.",
+             "txt": "Cuesta más hacer esfuerzo."
+            },
+            {
+             "v": "En las zonas muy altas quedan {{plantas bajas y resistentes}}.",
+             "txt": "Los árboles ya no logran crecer."
+            }
+           ],
+           "cierre": "La altura cambia las condiciones y con ellas la vida."
+          }
+         ]
+        }
+       },
+       "ejercicio": {
+        "motor": "ordenar_x",
+        "p": {
+         "consigna": "Ordená lo que se encuentra al subir una montaña, de abajo hacia arriba.",
+         "items": [
+          {
+           "lista": [
+            "Base templada con árboles",
+            "Ladera más fresca con árboles resistentes",
+            "Zona alta con pastos duros",
+            "Cumbre con hielo o nieve"
+           ]
+          }
+         ]
+        }
+       },
+       "explicacion": [
+        {
+         "tipo": "definicion",
+         "titulo": "Ambiente de montaña",
+         "texto": "Es el que se desarrolla en terrenos elevados, donde las condiciones y los seres vivos varían según la altura."
+        },
+        {
+         "tipo": "parrafo",
+         "texto": "En las alturas andinas viven camélidos como la vicuña y la llama, y grandes aves como el cóndor. Los camélidos tienen una sangre capaz de captar el oxígeno con mucha eficacia, y un pelaje abrigado los protege de las noches heladas."
+        },
+        {
+         "tipo": "lista",
+         "items": [
+          "A más altura, más frío.",
+          "Animales adaptados a poco oxígeno."
+         ]
+        }
+       ]
+      }
      },
      {
-      "titulo": "Estepa y bosque frío",
+      "titulo": "La Patagonia: estepa y bosques",
       "ejemplo": {
        "motor": "esquema",
        "p": {
         "items": [
          {
-          "nombre": "Dos ambientes del frío",
+          "nombre": "Dos ambientes patagónicos",
           "cols": [
            "¿Qué miramos?",
-           "Estepa fría",
-           "Bosque frío de cordillera"
+           "Estepa patagónica",
+           "Bosques andino-patagónicos"
           ],
           "filas": [
            [
@@ -1193,7 +1728,7 @@
            [
             "Plantas",
             "arbustos y pastos bajos",
-            "árboles como la lenga"
+            "lengas y otros árboles"
            ],
            [
             "Viento",
@@ -1210,10 +1745,10 @@
       "ejercicio": {
        "motor": "clasificar_x",
        "p": {
-        "consigna": "¿Estepa fría o bosque frío?",
+        "consigna": "¿Estepa patagónica o bosques andino-patagónicos?",
         "cajas": [
-         "Estepa fría",
-         "Bosque frío"
+         "Estepa",
+         "Bosques"
         ],
         "cuantos": 6,
         "items": [
@@ -1234,7 +1769,7 @@
           1
          ],
          [
-          "Más lluvia y nieve",
+          "Más lluvia y nieve junto a la cordillera",
           1
          ],
          [
@@ -1252,26 +1787,118 @@
        },
        {
         "tipo": "parrafo",
-        "texto": "En la estepa fría las plantas suelen tener forma redondeada y crecer cerca del suelo, lo que reduce el efecto de las ráfagas. El guanaco y el choique, un ave corredora, se desplazan largas distancias por ese paisaje en busca de comida."
+        "texto": "La cordillera frena gran parte de la humedad que llega desde el océano Pacífico. Por eso junto a ella crecen bosques con lengas y cipreses, y hacia el este se extiende la estepa seca y ventosa, donde se desplazan el guanaco y el choique, un ave corredora."
        },
        {
         "tipo": "lista",
         "items": [
-         "Forma baja contra el viento.",
-         "Animales que recorren distancias."
+         "Bosques junto a la cordillera.",
+         "Estepa hacia el este."
         ]
        }
-      ]
+      ],
+      "neutro": {
+       "titulo": "Estepa y bosque frío",
+       "ejemplo": {
+        "motor": "esquema",
+        "p": {
+         "items": [
+          {
+           "nombre": "Dos ambientes del frío",
+           "cols": [
+            "¿Qué miramos?",
+            "Estepa fría",
+            "Bosque frío de cordillera"
+           ],
+           "filas": [
+            [
+             "Lluvias y nieve",
+             "escasas",
+             "abundantes"
+            ],
+            [
+             "Plantas",
+             "arbustos y pastos bajos",
+             "árboles como la lenga"
+            ],
+            [
+             "Viento",
+             "fuerte y constante",
+             "los árboles lo frenan"
+            ]
+           ],
+           "inicio": "Los dos son fríos; veamos en qué <b>se diferencian</b>.",
+           "cierre": "La cantidad de agua explica buena parte de la diferencia."
+          }
+         ]
+        }
+       },
+       "ejercicio": {
+        "motor": "clasificar_x",
+        "p": {
+         "consigna": "¿Estepa fría o bosque frío?",
+         "cajas": [
+          "Estepa fría",
+          "Bosque frío"
+         ],
+         "cuantos": 6,
+         "items": [
+          [
+           "Arbustos bajos y muy separados",
+           0
+          ],
+          [
+           "Precipitaciones escasas",
+           0
+          ],
+          [
+           "El viento barre el terreno abierto",
+           0
+          ],
+          [
+           "Árboles altos como lengas y cipreses",
+           1
+          ],
+          [
+           "Más lluvia y nieve",
+           1
+          ],
+          [
+           "Sombra debajo de las copas",
+           1
+          ]
+         ]
+        }
+       },
+       "explicacion": [
+        {
+         "tipo": "definicion",
+         "titulo": "Estepa",
+         "texto": "Es un ambiente abierto con poca agua disponible, en el que crecen principalmente arbustos bajos y matas de pasto."
+        },
+        {
+         "tipo": "parrafo",
+         "texto": "En la estepa fría las plantas suelen tener forma redondeada y crecer cerca del suelo, lo que reduce el efecto de las ráfagas. El guanaco y el choique, un ave corredora, se desplazan largas distancias por ese paisaje en busca de comida."
+        },
+        {
+         "tipo": "lista",
+         "items": [
+          "Forma baja contra el viento.",
+          "Animales que recorren distancias."
+         ]
+        }
+       ]
+      }
      },
      {
-      "titulo": "El mar frío",
+      "titulo": "El mar Argentino",
       "ejemplo": {
        "motor": "capas",
        "p": {
         "items": [
          {
-          "nombre": "Quién come a quién en el mar",
-          "texto": "Las {{algas microscópicas|comienzo|Forman parte del plancton y <b>hacen fotosíntesis</b>.}} alimentan a {{animales diminutos|segundo paso|También <b>flotan</b> en el agua.}}, que sirven de comida a {{peces pequeños|tercer paso|Se mueven en <b>cardúmenes</b>.}}, cazados por {{pingüinos y lobos marinos|depredadores|Son <b>cazadores</b> del mar.}}.",
+          "nombre": "Quién come a quién frente a la Patagonia",
+          "texto": "Las {{algas microscópicas|comienzo|Forman parte del plancton y <b>hacen fotosíntesis</b>.}} alimentan a {{animales diminutos|segundo paso|También <b>flotan</b> en el agua.}}, que sirven de comida a {{peces como la anchoíta|tercer paso|Se mueve en <b>cardúmenes</b>.}}, cazados por {{pingüinos de Magallanes|depredadores|Son <b>cazadores</b> del mar.}}.",
           "cierre": "Si disminuye el comienzo de la cadena, se afectan todos los demás."
          }
         ]
@@ -1280,24 +1907,24 @@
       "ejercicio": {
        "motor": "unir_x",
        "p": {
-        "consigna": "Uní cada adaptación con el problema que ayuda a resolver.",
+        "consigna": "Uní cada adaptación de nuestra fauna con el problema que ayuda a resolver.",
         "items": [
          {
           "pares": [
            [
-            "Capa gruesa de grasa",
+            "Grasa de la ballena franca",
             "conservar el calor en agua fría"
            ],
            [
-            "Cuerpo alargado y liso",
+            "Cuerpo liso del pingüino",
             "avanzar con poco esfuerzo en el agua"
            ],
            [
-            "Sangre que capta mucho oxígeno",
+            "Sangre de la vicuña",
             "vivir a gran altura"
            ],
            [
-            "Planta baja y redondeada",
+            "Mata baja de la estepa",
             "resistir el viento"
            ]
           ]
@@ -1313,28 +1940,95 @@
        },
        {
         "tipo": "parrafo",
-        "texto": "Las adaptaciones no aparecen porque un individuo las desee: se establecen a lo largo de muchas generaciones. En los mares fríos, ricos en plancton, viven ballenas, lobos marinos, pingüinos y muchos peces. La grasa abriga y además funciona como reserva de energía."
+        "texto": "El mar frente a nuestras costas es frío y rico en plancton. A Península Valdés llega la ballena franca austral para reproducirse, y en las costas patagónicas anidan pingüinos de Magallanes y descansan lobos marinos. Estas adaptaciones se establecieron a lo largo de muchas generaciones."
        },
        {
         "tipo": "lista",
         "items": [
-         "Se establecen en generaciones.",
+         "Península Valdés: ballena franca.",
          "El plancton sostiene al mar."
         ]
        }
-      ]
+      ],
+      "neutro": {
+       "titulo": "El mar frío",
+       "ejemplo": {
+        "motor": "capas",
+        "p": {
+         "items": [
+          {
+           "nombre": "Quién come a quién en el mar",
+           "texto": "Las {{algas microscópicas|comienzo|Forman parte del plancton y <b>hacen fotosíntesis</b>.}} alimentan a {{animales diminutos|segundo paso|También <b>flotan</b> en el agua.}}, que sirven de comida a {{peces pequeños|tercer paso|Se mueven en <b>cardúmenes</b>.}}, cazados por {{pingüinos y lobos marinos|depredadores|Son <b>cazadores</b> del mar.}}.",
+           "cierre": "Si disminuye el comienzo de la cadena, se afectan todos los demás."
+          }
+         ]
+        }
+       },
+       "ejercicio": {
+        "motor": "unir_x",
+        "p": {
+         "consigna": "Uní cada adaptación con el problema que ayuda a resolver.",
+         "items": [
+          {
+           "pares": [
+            [
+             "Capa gruesa de grasa",
+             "conservar el calor en agua fría"
+            ],
+            [
+             "Cuerpo alargado y liso",
+             "avanzar con poco esfuerzo en el agua"
+            ],
+            [
+             "Sangre que capta mucho oxígeno",
+             "vivir a gran altura"
+            ],
+            [
+             "Planta baja y redondeada",
+             "resistir el viento"
+            ]
+           ]
+          }
+         ]
+        }
+       },
+       "explicacion": [
+        {
+         "tipo": "definicion",
+         "titulo": "Adaptación",
+         "texto": "Es una característica heredada que ayuda a los seres de una especie a sobrevivir y reproducirse en su ambiente."
+        },
+        {
+         "tipo": "parrafo",
+         "texto": "Las adaptaciones no aparecen porque un individuo las desee: se establecen a lo largo de muchas generaciones. En los mares fríos, ricos en plancton, viven ballenas, lobos marinos, pingüinos y muchos peces. La grasa abriga y además funciona como reserva de energía."
+        },
+        {
+         "tipo": "lista",
+         "items": [
+          "Se establecen en generaciones.",
+          "El plancton sostiene al mar."
+         ]
+        }
+       ]
+      }
      }
     ],
     "recuerda": [
      {
       "concepto": "Montaña",
       "definicion": "Es un terreno elevado donde el clima y la vida cambian al subir.",
-      "ejemplo": "una cordillera"
+      "ejemplo": "los Andes del noroeste",
+      "neutro": {
+       "ejemplo": "una cordillera"
+      }
      },
      {
       "concepto": "Estepa",
       "definicion": "Es un paisaje abierto y seco con arbustos bajos y matas de pasto.",
-      "ejemplo": "con mucho viento"
+      "ejemplo": "la estepa patagónica",
+      "neutro": {
+       "ejemplo": "con mucho viento"
+      }
      },
      {
       "concepto": "Plancton",
@@ -1344,7 +2038,10 @@
      {
       "concepto": "Adaptación",
       "definicion": "Es un rasgo heredado que favorece la supervivencia en un ambiente determinado.",
-      "ejemplo": "grasa de las ballenas"
+      "ejemplo": "grasa de la ballena franca",
+      "neutro": {
+       "ejemplo": "grasa de las ballenas"
+      }
      }
     ]
    },
@@ -1353,6 +2050,12 @@
     "aplicar",
     "analizar",
     "error"
+   ],
+   "carpeta_neutro": [
+    "Un guanaco recorre un paisaje frío, abierto, seco y con arbustos bajos. ¿Qué ambiente es?",
+    "En el mar, muchos seres diminutos flotan y sirven de alimento a otros. ¿Cómo se llama ese conjunto?",
+    "Una ballena nada en aguas muy frías y no pierde demasiado calor. ¿Qué capa de su cuerpo la abriga?",
+    "Un compañero dice que en la cima de una montaña muy alta crecen árboles enormes. ¿Qué tipo de plantas bajas es más esperable encontrar: pastos o árboles?"
    ]
   },
   "4": {
@@ -1523,10 +2226,10 @@
     }
    ],
    "carpeta": [
-    "Se talan muchas hectáreas de monte nativo para sembrar. ¿Cómo se llama esa amenaza?",
-    "Un animal traído de otro continente se expande y le quita comida a los del lugar. ¿Qué clase de especie es?",
-    "Un yaguareté pierde la selva donde conseguía alimento y refugio. ¿Cómo se llama el lugar que perdió?",
-    "Un compañero propone capturar en un año más peces de los que nacen en ese tiempo. ¿Qué amenaza estaría causando?"
+    "En el Chaco se talan muchas hectáreas de monte nativo para sembrar. ¿Cómo se llama esa amenaza?",
+    "El castor, traído de América del Norte, se expandió por Tierra del Fuego y daña sus bosques. ¿Qué clase de especie es allí?",
+    "En la selva misionera, un yaguareté pierde el lugar donde conseguía alimento y refugio. ¿Cómo se llama lo que perdió?",
+    "Un compañero propone pescar en el mar Argentino en un año más peces de los que nacen en ese tiempo. ¿Qué amenaza estaría causando?"
    ],
    "respuestas_carpeta": [
     [
@@ -1569,12 +2272,12 @@
       "ejemplo": {
        "motor": "marcar",
        "p": {
-        "rotulo": "Noticia",
+        "rotulo": "Casos",
         "items": [
          {
-          "nombre": "Cambios en un valle",
-          "texto": "{{Talaron una parte grande del bosque para sembrar.|Es <b>desmonte</b>: se pierde hábitat.}} {{Soltaron peces traídos de otro continente.|Pueden volverse una <b>especie invasora</b>.}} {{Los desagües llegan sin tratar al río.|Es <b>contaminación</b> del agua.}} {{Un fuego mal apagado quemó una ladera.|Los <b>incendios</b> destruyen vegetación y refugios.}}",
-          "cierre": "Varias amenazas pueden actuar a la vez sobre un mismo ambiente."
+          "nombre": "Problemas en distintas ecorregiones",
+          "texto": "{{En el Chaco se talan grandes superficies para sembrar.|Es <b>desmonte</b>: se pierde hábitat.}} {{En Tierra del Fuego, los castores traídos de América del Norte dañan los bosques.|Son una <b>especie invasora</b>.}} {{En algunos ríos entran desagües sin tratar.|Es <b>contaminación</b> del agua.}} {{Un fuego mal apagado puede quemar un bosque patagónico.|Los <b>incendios</b> destruyen vegetación y refugios.}}",
+          "cierre": "Cada ecorregión puede sufrir varias amenazas a la vez."
          }
         ]
        }
@@ -1582,24 +2285,24 @@
       "ejercicio": {
        "motor": "unir_x",
        "p": {
-        "consigna": "Uní cada situación con la amenaza que representa.",
+        "consigna": "Uní cada caso con la amenaza que representa.",
         "items": [
          {
           "pares": [
            [
-            "Sacar peces más rápido de lo que se reponen",
+            "Pescar en el mar más de lo que se repone",
             "sobrepesca"
            ],
            [
-            "Talar árboles para usar el terreno",
+            "Talar el monte chaqueño para usar el terreno",
             "desmonte"
            ],
            [
-            "Tirar químicos a un arroyo",
+            "Volcar químicos en un río",
             "contaminación"
            ],
            [
-            "Una especie traída desplaza a las del lugar",
+            "Castores en Tierra del Fuego",
             "especie invasora"
            ]
           ]
@@ -1615,16 +2318,77 @@
        },
        {
         "tipo": "parrafo",
-        "texto": "Muchas surgen de actividades humanas que satisfacen necesidades reales, como producir comida o materiales. El problema aparece cuando se hacen sin planificación ni control, a un ritmo que la naturaleza no puede compensar. Reconocer la causa permite pensar soluciones adecuadas."
+        "texto": "El Chaco es una de las ecorregiones más afectadas por el desmonte, y la Pampa cambió muchísimo por la agricultura y la ganadería. Muchas actividades responden a necesidades reales, como producir alimentos, pero causan daños cuando se hacen sin planificación ni control y la naturaleza no llega a recuperarse."
        },
        {
         "tipo": "lista",
         "items": [
-         "Pueden actuar juntas.",
-         "Conocer la causa orienta la solución."
+         "Chaco: desmonte.",
+         "Pampa: muy transformada."
         ]
        }
-      ]
+      ],
+      "neutro": {
+       "ejemplo": {
+        "motor": "marcar",
+        "p": {
+         "rotulo": "Noticia",
+         "items": [
+          {
+           "nombre": "Cambios en un valle",
+           "texto": "{{Talaron una parte grande del bosque para sembrar.|Es <b>desmonte</b>: se pierde hábitat.}} {{Soltaron peces traídos de otro continente.|Pueden volverse una <b>especie invasora</b>.}} {{Los desagües llegan sin tratar al río.|Es <b>contaminación</b> del agua.}} {{Un fuego mal apagado quemó una ladera.|Los <b>incendios</b> destruyen vegetación y refugios.}}",
+           "cierre": "Varias amenazas pueden actuar a la vez sobre un mismo ambiente."
+          }
+         ]
+        }
+       },
+       "ejercicio": {
+        "motor": "unir_x",
+        "p": {
+         "consigna": "Uní cada situación con la amenaza que representa.",
+         "items": [
+          {
+           "pares": [
+            [
+             "Sacar peces más rápido de lo que se reponen",
+             "sobrepesca"
+            ],
+            [
+             "Talar árboles para usar el terreno",
+             "desmonte"
+            ],
+            [
+             "Tirar químicos a un arroyo",
+             "contaminación"
+            ],
+            [
+             "Una especie traída desplaza a las del lugar",
+             "especie invasora"
+            ]
+           ]
+          }
+         ]
+        }
+       },
+       "explicacion": [
+        {
+         "tipo": "definicion",
+         "titulo": "Amenaza ambiental",
+         "texto": "Es una acción o un proceso que puede dañar un ambiente y poner en peligro a los seres que viven allí."
+        },
+        {
+         "tipo": "parrafo",
+         "texto": "Muchas surgen de actividades humanas que satisfacen necesidades reales, como producir comida o materiales. El problema aparece cuando se hacen sin planificación ni control, a un ritmo que la naturaleza no puede compensar. Reconocer la causa permite pensar soluciones adecuadas."
+        },
+        {
+         "tipo": "lista",
+         "items": [
+          "Pueden actuar juntas.",
+          "Conocer la causa orienta la solución."
+         ]
+        }
+       ]
+      }
      },
      {
       "titulo": "Perder el hábitat",
@@ -1634,15 +2398,15 @@
         "rotulo": "Consecuencias",
         "items": [
          {
-          "nombre": "Un bosque partido en pedazos",
-          "antes": "Un bosque continuo queda dividido en parches pequeños por los campos y las rutas.",
+          "nombre": "La selva misionera en parches",
+          "antes": "Imaginemos un sector de selva misionera que queda dividido en parches por cultivos y rutas.",
           "pasos": [
            {
             "v": "Cada parche ofrece {{menos alimento y refugio}}.",
             "txt": "Caben menos individuos."
            },
            {
-            "v": "Los animales quedan {{aislados}} unos de otros.",
+            "v": "Los yaguaretés quedan {{aislados}} unos de otros.",
             "txt": "Les cuesta encontrar pareja."
            },
            {
@@ -1661,7 +2425,7 @@
         "consigna": "Elegí la mejor explicación.",
         "items": [
          {
-          "cons": "Un gran felino que necesita recorrer mucho territorio vive ahora en un parche pequeño de selva.",
+          "cons": "Un yaguareté, que necesita recorrer mucho territorio, queda en un parche pequeño de selva misionera.",
           "ops": [
            "Le puede faltar comida y le cuesta encontrar pareja",
            "Va a necesitar menos comida porque el lugar es chico",
@@ -1670,7 +2434,7 @@
           "ayuda": "Pensá qué necesita."
          },
          {
-          "cons": "Se deja una franja de bosque que une dos parches.",
+          "cons": "En Misiones se conserva una franja de selva que une dos parches.",
           "ops": [
            "Los animales pueden pasar de un parche a otro",
            "La franja hace llover más en el mar",
@@ -1689,35 +2453,107 @@
        },
        {
         "tipo": "parrafo",
-        "texto": "Algunos animales conocidos que están en peligro son el yaguareté y el huemul. No alcanza con proteger a un individuo aislado: si desaparece el lugar donde vive su población, el riesgo continúa. Cuidar el ambiente completo ayuda al mismo tiempo a muchísimas otras especies."
+        "texto": "En nuestro país están en peligro, entre otros, el yaguareté, el huemul de los bosques del sur y el venado de las pampas. No alcanza con proteger a un animal aislado: si desaparece el lugar donde vive la población, el riesgo continúa. Cuidar el ambiente completo ayuda además a muchas otras especies."
        },
        {
         "tipo": "lista",
         "items": [
-         "Sin hábitat no hay población.",
-         "Cuidarlo protege a muchas especies."
+         "Yaguareté, huemul y venado.",
+         "Cuidar el hábitat los protege."
         ]
        }
-      ]
+      ],
+      "neutro": {
+       "ejemplo": {
+        "motor": "transformar",
+        "p": {
+         "rotulo": "Consecuencias",
+         "items": [
+          {
+           "nombre": "Un bosque partido en pedazos",
+           "antes": "Un bosque continuo queda dividido en parches pequeños por los campos y las rutas.",
+           "pasos": [
+            {
+             "v": "Cada parche ofrece {{menos alimento y refugio}}.",
+             "txt": "Caben menos individuos."
+            },
+            {
+             "v": "Los animales quedan {{aislados}} unos de otros.",
+             "txt": "Les cuesta encontrar pareja."
+            },
+            {
+             "v": "Con el tiempo, la población puede {{disminuir mucho}}.",
+             "txt": "Los grandes mamíferos son muy sensibles."
+            }
+           ],
+           "cierre": "Por eso importan los corredores que conectan los parches."
+          }
+         ]
+        }
+       },
+       "ejercicio": {
+        "motor": "elegir_x",
+        "p": {
+         "consigna": "Elegí la mejor explicación.",
+         "items": [
+          {
+           "cons": "Un gran felino que necesita recorrer mucho territorio vive ahora en un parche pequeño de selva.",
+           "ops": [
+            "Le puede faltar comida y le cuesta encontrar pareja",
+            "Va a necesitar menos comida porque el lugar es chico",
+            "Se va a convertir en un animal de estepa"
+           ],
+           "ayuda": "Pensá qué necesita."
+          },
+          {
+           "cons": "Se deja una franja de bosque que une dos parches.",
+           "ops": [
+            "Los animales pueden pasar de un parche a otro",
+            "La franja hace llover más en el mar",
+            "Los árboles dejan de crecer"
+           ],
+           "ayuda": "La franja conecta."
+          }
+         ]
+        }
+       },
+       "explicacion": [
+        {
+         "tipo": "definicion",
+         "titulo": "Hábitat",
+         "texto": "Es el lugar que ofrece a una especie lo que necesita para alimentarse, refugiarse, crecer y tener crías."
+        },
+        {
+         "tipo": "parrafo",
+         "texto": "Algunos animales conocidos que están en peligro son el yaguareté y el huemul. No alcanza con proteger a un individuo aislado: si desaparece el lugar donde vive su población, el riesgo continúa. Cuidar el ambiente completo ayuda al mismo tiempo a muchísimas otras especies."
+        },
+        {
+         "tipo": "lista",
+         "items": [
+          "Sin hábitat no hay población.",
+          "Cuidarlo protege a muchas especies."
+         ]
+        }
+       ]
+      }
      },
      {
-      "titulo": "Proteger y actuar",
+      "titulo": "Parques nacionales y acción",
       "ejemplo": {
        "motor": "esquema",
        "p": {
         "items": [
          {
           "nombre": "Quién puede hacer qué",
-          "raiz": "Cuidar una ecorregión",
+          "raiz": "Cuidar las ecorregiones",
           "ramas": [
            [
-            "Gobiernos",
+            "Estado",
             [
              "leyes",
-             "control",
-             "áreas protegidas"
+             "Parques Nacionales"
             ],
-            "Fijan <b>reglas</b> y verifican que se cumplan."
+            "Fija <b>reglas</b> y controla que se cumplan."
            ],
            [
             "Comunidades",
@@ -1750,7 +2586,7 @@
       "ejercicio": {
        "motor": "clasificar_x",
        "p": {
-        "consigna": "¿La acción protege el ambiente o lo daña?",
+        "consigna": "Visitás un parque nacional. ¿La acción lo protege o lo daña?",
         "cajas": [
          "Lo protege",
          "Lo daña"
@@ -1766,15 +2602,15 @@
           0
          ],
          [
-          "Respetar los senderos de una reserva",
+          "Respetar los senderos",
           0
          ],
          [
-          "Soltar una mascota exótica en el campo",
+          "Soltar una mascota en el parque",
           1
          ],
          [
-          "Llevarse plantas de un área protegida",
+          "Llevarse plantas del lugar",
           1
          ],
          [
@@ -1792,38 +2628,153 @@
        },
        {
         "tipo": "parrafo",
-        "texto": "Las normas indican qué actividades se permiten en cada sector. En muchos casos se puede visitar por senderos marcados, y también se realizan investigaciones científicas. Declarar el área es solo un paso, porque además hacen falta guardaparques, recursos y la participación de la gente."
+        "texto": "El Parque Nacional Iguazú protege un sector de selva misionera, Los Glaciares resguarda hielos y bosques de Santa Cruz, y Nahuel Huapi conserva bosques y lagos andino-patagónicos. Declarar un parque es solo un paso, porque también hacen falta guardaparques, recursos, control y la participación de la gente."
        },
        {
         "tipo": "lista",
         "items": [
-         "Tiene reglas propias.",
-         "Necesita control y participación."
+         "Iguazú, Los Glaciares, Nahuel Huapi.",
+         "Necesitan control y participación."
         ]
        }
-      ]
+      ],
+      "neutro": {
+       "titulo": "Proteger y actuar",
+       "ejemplo": {
+        "motor": "esquema",
+        "p": {
+         "items": [
+          {
+           "nombre": "Quién puede hacer qué",
+           "raiz": "Cuidar una ecorregión",
+           "ramas": [
+            [
+             "Gobiernos",
+             [
+              "leyes",
+              "control",
+              "áreas protegidas"
+             ],
+             "Fijan <b>reglas</b> y verifican que se cumplan."
+            ],
+            [
+             "Comunidades",
+             [
+              "proyectos locales"
+             ],
+             "Conocen de cerca su <b>territorio</b>."
+            ],
+            [
+             "Escuelas",
+             [
+              "educación ambiental"
+             ],
+             "Enseñan a <b>comprender y participar</b>."
+            ],
+            [
+             "Cada persona",
+             [
+              "consumo responsable",
+              "no dejar residuos"
+             ],
+             "Sus <b>hábitos</b> también suman."
+            ]
+           ],
+           "cierre": "Las medidas funcionan mejor cuando se complementan."
+          }
+         ]
+        }
+       },
+       "ejercicio": {
+        "motor": "clasificar_x",
+        "p": {
+         "consigna": "¿La acción protege el ambiente o lo daña?",
+         "cajas": [
+          "Lo protege",
+          "Lo daña"
+         ],
+         "cuantos": 6,
+         "items": [
+          [
+           "Apagar por completo un fogón permitido",
+           0
+          ],
+          [
+           "Volver con los residuos propios",
+           0
+          ],
+          [
+           "Respetar los senderos de una reserva",
+           0
+          ],
+          [
+           "Soltar una mascota exótica en el campo",
+           1
+          ],
+          [
+           "Llevarse plantas de un área protegida",
+           1
+          ],
+          [
+           "Dejar brasas encendidas",
+           1
+          ]
+         ]
+        }
+       },
+       "explicacion": [
+        {
+         "tipo": "definicion",
+         "titulo": "Área protegida",
+         "texto": "Es un territorio con reglas especiales para conservar sus ambientes y especies, como un parque nacional o una reserva."
+        },
+        {
+         "tipo": "parrafo",
+         "texto": "Las normas indican qué actividades se permiten en cada sector. En muchos casos se puede visitar por senderos marcados, y también se realizan investigaciones científicas. Declarar el área es solo un paso, porque además hacen falta guardaparques, recursos y la participación de la gente."
+        },
+        {
+         "tipo": "lista",
+         "items": [
+          "Tiene reglas propias.",
+          "Necesita control y participación."
+         ]
+        }
+       ]
+      }
      }
     ],
     "recuerda": [
      {
       "concepto": "Desmonte",
       "definicion": "Es la eliminación de la vegetación de un bosque o monte para otro uso.",
-      "ejemplo": "talar para sembrar"
+      "ejemplo": "talar el Chaco",
+      "neutro": {
+       "ejemplo": "talar para sembrar"
+      }
      },
      {
       "concepto": "Especie invasora",
       "definicion": "Es la que llega de otro lugar, se expande y perjudica a las nativas.",
-      "ejemplo": "compite por alimento"
+      "ejemplo": "el castor en Tierra del Fuego",
+      "neutro": {
+       "ejemplo": "compite por alimento"
+      }
      },
      {
       "concepto": "En peligro",
       "definicion": "Se dice de una especie con riesgo muy alto de desaparecer en poco tiempo.",
-      "ejemplo": "el huemul"
+      "ejemplo": "el yaguareté",
+      "neutro": {
+       "ejemplo": "el huemul"
+      }
      },
      {
       "concepto": "Parque nacional",
       "definicion": "Es un área protegida donde se conservan ambientes y especies con reglas especiales.",
-      "ejemplo": "visitas controladas"
+      "ejemplo": "el Parque Nacional Iguazú",
+      "neutro": {
+       "ejemplo": "visitas controladas"
+      }
      }
     ]
    },
@@ -1832,6 +2783,12 @@
     "aplicar",
     "aplicar",
     "error"
+   ],
+   "carpeta_neutro": [
+    "Se talan muchas hectáreas de monte nativo para sembrar. ¿Cómo se llama esa amenaza?",
+    "Un animal traído de otro continente se expande y le quita comida a los del lugar. ¿Qué clase de especie es?",
+    "Un yaguareté pierde la selva donde conseguía alimento y refugio. ¿Cómo se llama el lugar que perdió?",
+    "Un compañero propone capturar en un año más peces de los que nacen en ese tiempo. ¿Qué amenaza estaría causando?"
    ]
   }
  },
@@ -1839,7 +2796,7 @@
   "1": [
    {
     "t": "multiple_choice",
-    "p": "Dos lugares están a la misma latitud, pero uno está a 100 m de altura y el otro a 3.500 m. ¿Cuál será más frío?",
+    "p": "En los Andes, dos lugares están a la misma latitud, pero uno se encuentra a 100 m de altura y el otro a 3.500 m. ¿Cuál será más frío?",
     "o": [
      "El que está a 3.500 m",
      "El que está a 100 m",
@@ -1849,7 +2806,10 @@
      "correcta": "El que está a 3.500 m"
     },
     "e": "La altura enfría.",
-    "n": "aplicar"
+    "n": "aplicar",
+    "neutro": {
+     "p": "Dos lugares están a la misma latitud, pero uno está a 100 m de altura y el otro a 3.500 m. ¿Cuál será más frío?"
+    }
    },
    {
     "t": "matching",
@@ -1881,13 +2841,13 @@
    },
    {
     "t": "classify",
-    "p": "¿Cada dato habla del clima o del relieve de una zona?",
+    "p": "Al describir una ecorregión argentina, ¿cada dato habla de su clima o de su relieve?",
     "o": {
      "elementos": [
+      "Llueve poco en todo el año",
       "El terreno es una llanura",
-      "Los inviernos son muy fríos",
       "Hay una cordillera alta",
-      "Llueve poco en todo el año"
+      "Los inviernos son muy fríos"
      ],
      "categorias": [
       "Clima",
@@ -1903,11 +2863,14 @@
      }
     },
     "e": "Relieve es la forma del terreno.",
-    "n": "analizar"
+    "n": "analizar",
+    "neutro": {
+     "p": "¿Cada dato habla del clima o del relieve de una zona?"
+    }
    },
    {
     "t": "keywords",
-    "p": "Un territorio muy largo de norte a sur y con montañas tiene paisajes muy distintos. Explicá por qué.",
+    "p": "La Argentina es muy larga de norte a sur y tiene la cordillera de los Andes. Explicá por qué sus paisajes son tan distintos.",
     "o": {
      "ayuda": "Nombrá qué cambia y qué produce."
     },
@@ -1929,17 +2892,20 @@
      "minimo": 2
     },
     "e": "La latitud y el relieve cambian el clima.",
-    "n": "analizar"
+    "n": "analizar",
+    "neutro": {
+     "p": "Un territorio muy largo de norte a sur y con montañas tiene paisajes muy distintos. Explicá por qué."
+    }
    }
   ],
   "2": [
    {
     "t": "classify",
-    "p": "Ubicá cada paisaje según su ambiente.",
+    "p": "Compará la Pampa, el Monte y la selva misionera: ubicá cada paisaje según su ambiente.",
     "o": {
      "elementos": [
-      "Llanura templada cubierta de hierbas",
       "Árboles enormes con lianas y lluvias constantes",
+      "Llanura templada cubierta de hierbas",
       "Arbustos espinosos donde casi no llueve"
      ],
      "categorias": [
@@ -1956,15 +2922,18 @@
      }
     },
     "e": "Mirá lluvias y plantas.",
-    "n": "aplicar"
+    "n": "aplicar",
+    "neutro": {
+     "p": "Ubicá cada paisaje según su ambiente."
+    }
    },
    {
     "t": "multi_select",
-    "p": "Una planta vive donde casi no llueve. Elegí las DOS características que le convienen.",
+    "p": "Una planta del Monte vive donde casi no llueve. Elegí las DOS características que le convienen.",
     "o": [
-     "Raíces profundas",
      "Hojas enormes y muy finas",
      "Raíces que solo viven en agua",
+     "Raíces profundas",
      "Hojas pequeñas"
     ],
     "r": {
@@ -1974,11 +2943,14 @@
      ]
     },
     "e": "Ahorrar y conseguir agua.",
-    "n": "analizar"
+    "n": "analizar",
+    "neutro": {
+     "p": "Una planta vive donde casi no llueve. Elegí las DOS características que le convienen."
+    }
    },
    {
     "t": "multiple_choice",
-    "p": "Lucas afirma que las epífitas son parásitas porque crecen sobre un árbol. ¿Cuál es el error?",
+    "p": "En Misiones, Lucas afirma que las orquídeas son parásitas porque crecen sobre un árbol. ¿Cuál es el error?",
     "o": [
      "Usan el árbol como apoyo, sin quitarle el alimento",
      "Las epífitas crecen solamente bajo la tierra",
@@ -1988,11 +2960,14 @@
      "correcta": "Usan el árbol como apoyo, sin quitarle el alimento"
     },
     "e": "Apoyarse no es parasitar.",
-    "n": "error"
+    "n": "error",
+    "neutro": {
+     "p": "Lucas afirma que las epífitas son parásitas porque crecen sobre un árbol. ¿Cuál es el error?"
+    }
    },
    {
     "t": "fill_blank",
-    "p": "Un campo llano, de clima templado y suelo muy fértil, donde crecen sobre todo hierbas, es un ___.",
+    "p": "La Pampa es un campo llano, de clima templado y suelo muy fértil, donde crecían sobre todo hierbas. Ese ambiente es un ___.",
     "r": {
      "huecos": [
       [
@@ -2001,18 +2976,21 @@
      ]
     },
     "e": "Predominan los pastos.",
-    "n": "aplicar"
+    "n": "aplicar",
+    "neutro": {
+     "p": "Un campo llano, de clima templado y suelo muy fértil, donde crecen sobre todo hierbas, es un ___."
+    }
    }
   ],
   "3": [
    {
     "t": "ordering",
-    "p": "Un grupo sube una montaña. Ordená lo que va encontrando.",
+    "p": "Un grupo sube una ladera de los Andes patagónicos. Ordená lo que va encontrando.",
     "o": [
-     "Nieve en la cima",
      "Bosque en la parte baja",
      "Pastos duros muy arriba",
-     "Arbustos más pequeños"
+     "Arbustos más pequeños",
+     "Nieve en la cima"
     ],
     "r": {
      "orden": [
@@ -2023,11 +3001,14 @@
      ]
     },
     "e": "La altura limita la vegetación.",
-    "n": "aplicar"
+    "n": "aplicar",
+    "neutro": {
+     "p": "Un grupo sube una montaña. Ordená lo que va encontrando."
+    }
    },
    {
     "t": "matching",
-    "p": "Uní cada ser vivo con el ambiente en el que se lo encuentra.",
+    "p": "Uní cada ser vivo de nuestro país con el ambiente en el que se lo encuentra.",
     "o": {
      "izquierda": [
       "Vicuña",
@@ -2051,11 +3032,14 @@
      }
     },
     "e": "Pensá en las condiciones de cada lugar.",
-    "n": "aplicar"
+    "n": "aplicar",
+    "neutro": {
+     "p": "Uní cada ser vivo con el ambiente en el que se lo encuentra."
+    }
    },
    {
     "t": "keywords",
-    "p": "Un lobo marino pasa horas en agua helada sin enfriarse demasiado. ¿Qué lo ayuda? Explicá.",
+    "p": "En las costas de la Patagonia, un lobo marino pasa horas en agua helada sin enfriarse demasiado. ¿Qué lo ayuda? Explicá.",
     "o": {
      "ayuda": "Nombrá la adaptación y para qué sirve."
     },
@@ -2076,15 +3060,18 @@
      "minimo": 2
     },
     "e": "La grasa lo abriga.",
-    "n": "analizar"
+    "n": "analizar",
+    "neutro": {
+     "p": "Un lobo marino pasa horas en agua helada sin enfriarse demasiado. ¿Qué lo ayuda? Explicá."
+    }
    },
    {
     "t": "multi_select",
-    "p": "Disminuye mucho el plancton de un mar. Elegí las DOS consecuencias esperables.",
+    "p": "Si disminuyera mucho el plancton del mar Argentino, ¿qué pasaría? Elegí las DOS consecuencias esperables.",
     "o": [
      "Los cazadores del mar tienen más comida",
-     "Algunos peces pequeños tienen menos alimento",
      "No cambia nada porque es diminuto",
+     "Algunos peces pequeños tienen menos alimento",
      "Los pingüinos pueden conseguir menos presas"
     ],
     "r": {
@@ -2094,18 +3081,21 @@
      ]
     },
     "e": "Es la base de la cadena.",
-    "n": "analizar"
+    "n": "analizar",
+    "neutro": {
+     "p": "Disminuye mucho el plancton de un mar. Elegí las DOS consecuencias esperables."
+    }
    }
   ],
   "4": [
    {
     "t": "classify",
-    "p": "Clasificá cada caso según la amenaza principal.",
+    "p": "Estos casos pueden ocurrir en distintas ecorregiones argentinas. Clasificá cada uno según la amenaza principal.",
     "o": {
      "elementos": [
-      "Se tala un monte para sembrar",
+      "Un desagüe sin tratar llega a una laguna",
       "Se capturan tantos peces que no alcanzan a reponerse",
-      "Un desagüe sin tratar llega a una laguna"
+      "Se tala un monte para sembrar"
      ],
      "categorias": [
       "Desmonte",
@@ -2121,11 +3111,14 @@
      }
     },
     "e": "Buscá la causa.",
-    "n": "aplicar"
+    "n": "aplicar",
+    "neutro": {
+     "p": "Clasificá cada caso según la amenaza principal."
+    }
    },
    {
     "t": "multiple_choice",
-    "p": "Un pueblo quiere unir dos parches de bosque separados por campos. ¿Qué medida ayuda más?",
+    "p": "En Misiones se quiere unir dos parches de selva separados por cultivos. ¿Qué medida ayuda más?",
     "o": [
      "Dejar un corredor de vegetación que los conecte",
      "Levantar un muro alrededor de cada parche",
@@ -2135,11 +3128,14 @@
      "correcta": "Dejar un corredor de vegetación que los conecte"
     },
     "e": "Los animales necesitan moverse.",
-    "n": "aplicar"
+    "n": "aplicar",
+    "neutro": {
+     "p": "Un pueblo quiere unir dos parches de bosque separados por campos. ¿Qué medida ayuda más?"
+    }
    },
    {
     "t": "tap_text",
-    "p": "En un folleto de una reserva hay dos consejos equivocados. Tocalos.",
+    "p": "En un folleto del Parque Nacional Nahuel Huapi hay dos consejos equivocados. Tocalos.",
     "o": {
      "segmentos": [
       "Caminá por los senderos marcados.",
@@ -2156,11 +3152,14 @@
      ]
     },
     "e": "Cuidar es no sacar ni arriesgar.",
-    "n": "analizar"
+    "n": "analizar",
+    "neutro": {
+     "p": "En un folleto de una reserva hay dos consejos equivocados. Tocalos."
+    }
    },
    {
     "t": "keywords",
-    "p": "Si se protege a un huemul, pero se destruye el bosque donde vive, ¿alcanza? Explicá.",
+    "p": "Si se protege a un huemul, pero se destruye el bosque andino-patagónico donde vive, ¿alcanza? Explicá.",
     "o": {
      "ayuda": "Respondé y hablá de lo que necesita la especie."
     },
@@ -2182,7 +3181,10 @@
      "minimo": 2
     },
     "e": "No: necesita su hábitat.",
-    "n": "analizar"
+    "n": "analizar",
+    "neutro": {
+     "p": "Si se protege a un huemul, pero se destruye el bosque donde vive, ¿alcanza? Explicá."
+    }
    }
   ],
   "5": [
@@ -2231,13 +3233,13 @@
    },
    {
     "t": "classify",
-    "p": "¿Cada ambiente recibe mucha o poca lluvia?",
+    "p": "Compará distintos ambientes del país y del mundo: ¿cada uno recibe mucha o poca lluvia?",
     "o": {
      "elementos": [
-      "Bosque tropical húmedo",
       "Desierto",
       "Selva",
-      "Estepa"
+      "Estepa",
+      "Bosque tropical húmedo"
      ],
      "categorias": [
       "Mucha lluvia",
@@ -2253,7 +3255,10 @@
      }
     },
     "e": "Relacioná ambiente y agua.",
-    "n": "aplicar"
+    "n": "aplicar",
+    "neutro": {
+     "p": "¿Cada ambiente recibe mucha o poca lluvia?"
+    }
    },
    {
     "t": "true_false",
@@ -2275,7 +3280,7 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "Una zona se reconoce por su clima, su relieve y sus plantas y animales. ¿Qué nombre recibe?",
+    "p": "La Puna se reconoce por su clima, su relieve y sus plantas y animales. ¿Qué nombre recibe una zona así definida?",
     "o": [
      "Ecorregión",
      "Especie",
@@ -2285,7 +3290,10 @@
      "correcta": "Ecorregión"
     },
     "e": "Combina ambiente y vida.",
-    "n": "aplicar"
+    "n": "aplicar",
+    "neutro": {
+     "p": "Una zona se reconoce por su clima, su relieve y sus plantas y animales. ¿Qué nombre recibe?"
+    }
    }
   ],
   [
@@ -2320,7 +3328,7 @@
    1,
    {
     "t": "true_false",
-    "p": "Un país con montañas, llanuras y costas puede reunir ambientes muy diferentes.",
+    "p": "La Argentina, con montañas, llanuras y costas, puede reunir ambientes muy diferentes.",
     "o": [
      "Verdadero",
      "Falso"
@@ -2329,14 +3337,17 @@
      "correcta": "Verdadero"
     },
     "e": "El relieve cambia las condiciones.",
-    "n": "analizar"
+    "n": "analizar",
+    "neutro": {
+     "p": "Un país con montañas, llanuras y costas puede reunir ambientes muy diferentes."
+    }
    }
   ],
   [
    2,
    {
     "t": "multiple_choice",
-    "p": "Hay árboles altísimos, lianas, mucho calor y lluvias abundantes. ¿Qué ambiente es?",
+    "p": "En Misiones hay árboles altísimos, lianas, mucho calor y lluvias abundantes. ¿Qué ambiente es?",
     "o": [
      "Selva",
      "Estepa",
@@ -2346,20 +3357,23 @@
      "correcta": "Selva"
     },
     "e": "Mucha agua y varios pisos.",
-    "n": "aplicar"
+    "n": "aplicar",
+    "neutro": {
+     "p": "Hay árboles altísimos, lianas, mucho calor y lluvias abundantes. ¿Qué ambiente es?"
+    }
    }
   ],
   [
    2,
    {
     "t": "classify",
-    "p": "Clasificá cada dato.",
+    "p": "Compará la Pampa con el Monte y clasificá cada dato.",
     "o": {
      "elementos": [
-      "Arbustos de hojas diminutas",
+      "El agua es muy escasa",
       "Llanura templada",
       "Suelo muy fértil cubierto de hierbas",
-      "El agua es muy escasa"
+      "Arbustos de hojas diminutas"
      ],
      "categorias": [
       "Pastizal",
@@ -2375,14 +3389,17 @@
      }
     },
     "e": "Compará lluvias y plantas.",
-    "n": "analizar"
+    "n": "analizar",
+    "neutro": {
+     "p": "Clasificá cada dato."
+    }
    }
   ],
   [
    2,
    {
     "t": "fill_blank",
-    "p": "En un clima con lluvias muy escasas, llamado clima ___, las plantas deben ahorrar agua.",
+    "p": "En el Monte las lluvias son muy escasas: tiene un clima ___ y sus plantas deben ahorrar agua.",
     "r": {
      "huecos": [
       [
@@ -2393,14 +3410,17 @@
      ]
     },
     "e": "Poca lluvia.",
-    "n": "aplicar"
+    "n": "aplicar",
+    "neutro": {
+     "p": "En un clima con lluvias muy escasas, llamado clima ___, las plantas deben ahorrar agua."
+    }
    }
   ],
   [
    3,
    {
     "t": "multiple_choice",
-    "p": "¿Qué adaptación ayuda a un animal a conservar el calor en un mar frío?",
+    "p": "¿Qué adaptación ayuda a la ballena franca austral a conservar el calor en el mar frío?",
     "o": [
      "Una gruesa capa de grasa",
      "Hojas pequeñas",
@@ -2410,19 +3430,22 @@
      "correcta": "Una gruesa capa de grasa"
     },
     "e": "Funciona como abrigo.",
-    "n": "aplicar"
+    "n": "aplicar",
+    "neutro": {
+     "p": "¿Qué adaptación ayuda a un animal a conservar el calor en un mar frío?"
+    }
    }
   ],
   [
    3,
    {
     "t": "ordering",
-    "p": "Ordená esta cadena del mar desde donde empieza.",
+    "p": "Ordená esta cadena del mar Argentino desde donde empieza.",
     "o": [
-     "Animales diminutos",
+     "Peces pequeños",
      "Algas microscópicas",
      "Pingüinos",
-     "Peces pequeños"
+     "Animales diminutos"
     ],
     "r": {
      "orden": [
@@ -2433,14 +3456,17 @@
      ]
     },
     "e": "Cada uno se alimenta del anterior.",
-    "n": "aplicar"
+    "n": "aplicar",
+    "neutro": {
+     "p": "Ordená esta cadena del mar desde donde empieza."
+    }
    }
   ],
   [
    3,
    {
     "t": "keywords",
-    "p": "En una estepa con viento constante crecen arbustos bajos y redondeados. ¿Qué ventaja les da esa forma?",
+    "p": "En la estepa patagónica, con viento constante, crecen arbustos bajos y redondeados. ¿Qué ventaja les da esa forma?",
     "o": {
      "ayuda": "Relacioná la forma con el viento."
     },
@@ -2460,19 +3486,22 @@
      "minimo": 2
     },
     "e": "Resisten mejor el viento.",
-    "n": "analizar"
+    "n": "analizar",
+    "neutro": {
+     "p": "En una estepa con viento constante crecen arbustos bajos y redondeados. ¿Qué ventaja les da esa forma?"
+    }
    }
   ],
   [
    4,
    {
     "t": "multi_select",
-    "p": "Elegí las DOS amenazas para los ambientes naturales.",
+    "p": "Pensando en las ecorregiones argentinas, elegí las DOS amenazas para sus ambientes.",
     "o": [
      "La educación ambiental",
-     "Un corredor de vegetación",
      "Las especies invasoras",
-     "Los incendios"
+     "Los incendios",
+     "Un corredor de vegetación"
     ],
     "r": {
      "correctas": [
@@ -2481,14 +3510,17 @@
      ]
     },
     "e": "Dañan el hábitat o la vida nativa.",
-    "n": "analizar"
+    "n": "analizar",
+    "neutro": {
+     "p": "Elegí las DOS amenazas para los ambientes naturales."
+    }
    }
   ],
   [
    4,
    {
     "t": "multiple_choice",
-    "p": "¿Para qué se crea un parque nacional?",
+    "p": "¿Para qué se crea un parque nacional como Iguazú?",
     "o": [
      "Para conservar ambientes y especies con reglas especiales",
      "Para permitir cualquier actividad sin control",
@@ -2498,14 +3530,17 @@
      "correcta": "Para conservar ambientes y especies con reglas especiales"
     },
     "e": "Es un área protegida.",
-    "n": "aplicar"
+    "n": "aplicar",
+    "neutro": {
+     "p": "¿Para qué se crea un parque nacional?"
+    }
    }
   ],
   [
    4,
    {
     "t": "fill_blank",
-    "p": "Cuando se corta la vegetación de un monte para usar el terreno en otra cosa, hay ___.",
+    "p": "Cuando en el Chaco se corta la vegetación del monte para usar el terreno en otra cosa, hay ___.",
     "r": {
      "huecos": [
       [
@@ -2516,7 +3551,10 @@
      ]
     },
     "e": "Se pierde hábitat.",
-    "n": "aplicar"
+    "n": "aplicar",
+    "neutro": {
+     "p": "Cuando se corta la vegetación de un monte para usar el terreno en otra cosa, hay ___."
+    }
    }
   ],
   [
