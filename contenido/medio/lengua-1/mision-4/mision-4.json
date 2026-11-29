@@ -2,6 +2,7 @@
  "subject_id": "eee219b3-9188-4e94-be06-223054ed5a57",
  "tema": 4,
  "estilo": "primeros",
+ "actualizar_preguntas": true,
  "practica": "Práctica general: letras S y L",
  "examen_titulo": "Nivel jefe: letras S y L",
  "niveles": {
@@ -158,7 +159,142 @@
     "recordar",
     "recordar",
     "aplicar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LA S Y LA L",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA S SUENA SSS Y LA L SUENA LLL: OTRAS DOS LETRAS PARA LEER."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA S SUENA COMO UNA VÍBORA; PARA LA L, LA LENGUA TOCA ARRIBA DE LOS DIENTES."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "letras",
+       "p": {
+        "letras": [
+         "S",
+         "L"
+        ],
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "letras_x",
+       "p": {
+        "letras": [
+         "S",
+         "L"
+        ],
+        "modo": "dibujo",
+        "may": true
+       }
+      }
+     },
+     {
+      "titulo": "¿SSS O LLL?",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA SABER SI UNA PALABRA EMPIEZA CON S O CON L, ESCUCHAMOS SU PRIMER SONIDO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "ALARGAMOS EL PRIMER SONIDO: SSSILLA, LLLORO.",
+         "SI SILBA COMO VÍBORA, ES S; SI LA LENGUA SUBE, ES L."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "PALABRAS",
+        "items": [
+         {
+          "nombre": "SILLA, LORO Y SAPO",
+          "inicio": "ESCUCHAMOS EL PRIMER SONIDO DE CADA PALABRA.",
+          "texto": "{{S|SSS, COMO UNA VÍBORA: SILLA.}}ILLA · {{L|LLL, CON LA LENGUA ARRIBA: LORO.}}ORO · {{S|SSS OTRA VEZ: SAPO.}}APO",
+          "cierre": "SILLA Y SAPO EMPIEZAN CON S. LORO EMPIEZA CON L.",
+          "cierre_txt": "ALARGANDO EL PRIMER SONIDO LO DESCUBRIMOS."
+         },
+         {
+          "nombre": "LUNA, SOPA Y LEÓN",
+          "inicio": "OTRAS TRES PALABRAS.",
+          "texto": "{{L|LLL: LUNA.}}UNA · {{S|SSS: SOPA.}}OPA · {{L|LLL: LEÓN.}}EÓN",
+          "cierre": "LUNA Y LEÓN EMPIEZAN CON L. SOPA EMPIEZA CON S.",
+          "cierre_txt": "ALARGANDO EL PRIMER SONIDO LO DESCUBRIMOS."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "DECÍ CADA PALABRA. ¿EMPIEZA CON SSS O CON LLL?",
+        "cajas": [
+         "EMPIEZA CON S",
+         "EMPIEZA CON L"
+        ],
+        "cuantos": 6,
+        "items": [
+         [
+          "🐸 SAPO",
+          0
+         ],
+         [
+          "☀️ SOL",
+          0
+         ],
+         [
+          "🪑 SILLA",
+          0
+         ],
+         [
+          "🍲 SOPA",
+          0
+         ],
+         [
+          "🌙 LUNA",
+          1
+         ],
+         [
+          "🦁 LEÓN",
+          1
+         ],
+         [
+          "📖 LIBRO",
+          1
+         ],
+         [
+          "🦜 LORO",
+          1
+         ]
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LA S",
+      "definicion": "ES LA LETRA QUE SUENA SSS, COMO UNA VÍBORA.",
+      "ejemplo": "SSS DE SAPO"
+     },
+     {
+      "concepto": "LA L",
+      "definicion": "ES LA LETRA QUE SUENA LLL, CON LA LENGUA ARRIBA.",
+      "ejemplo": "LLL DE LUNA"
+     }
+    ]
+   }
   },
   "2": {
    "estilo": "primeros",
@@ -313,7 +449,161 @@
     "recordar",
     "recordar",
     "aplicar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "SA, SE, SI, SO, SU",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA S SE JUNTA CON CADA VOCAL Y FORMA UNA SÍLABA: SA, SE, SI, SO, SU."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "ALARGAMOS LA S Y ENSEGUIDA DECIMOS LA VOCAL: SSSA.",
+         "SA ES EL PRIMER PEDACITO DE SAPO Y DE SALA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "silabas",
+       "p": {
+        "palabras": [
+         "CASA",
+         "SOL",
+         "MARIPOSA",
+         "ESTRELLA"
+        ],
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "UNÍ CADA SÍLABA CON EL DIBUJO QUE EMPIEZA ASÍ.",
+        "items": [
+         {
+          "pares": [
+           [
+            "SA",
+            "🐸 SAPO"
+           ],
+           [
+            "SI",
+            "🪑 SILLA"
+           ],
+           [
+            "SO",
+            "🍲 SOPA"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "SE",
+            "🌱 SEMILLA"
+           ],
+           [
+            "SA",
+            "🧂 SAL"
+           ],
+           [
+            "SI",
+            "🪑 SILLA"
+           ]
+          ]
+         }
+        ]
+       }
+      }
+     },
+     {
+      "titulo": "LA, LE, LI, LO, LU",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CON LA L PASA LO MISMO: LA, LE, LI, LO, LU."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "SI LA VOCAL VA PRIMERO, SUENA AL REVÉS: AL, EL. EL ORDEN CAMBIA EL SONIDO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "SÍLABAS",
+        "items": [
+         {
+          "nombre": "LA, LE, LI, LO, LU",
+          "inicio": "JUNTAMOS LA L CON CADA VOCAL.",
+          "texto": "{{LA|L Y A: LA.}} · {{LE|L Y E: LE.}} · {{LI|L Y I: LI.}} · {{LO|L Y O: LO.}} · {{LU|L Y U: LU.}}",
+          "cierre": "LA, LE, LI, LO, LU.",
+          "cierre_txt": "CADA UNA SE LEE DE UN GOLPE."
+         },
+         {
+          "nombre": "LA O AL",
+          "inicio": "¿Y SI CAMBIAMOS EL ORDEN?",
+          "texto": "{{LA|PRIMERO LA L: LA.}} · {{AL|PRIMERO LA A: AL.}} · {{EL|PRIMERO LA E: EL.}}",
+          "cierre": "LA Y AL TIENEN LAS MISMAS LETRAS, PERO NO SUENAN IGUAL.",
+          "cierre_txt": "EL ORDEN DE LAS LETRAS CAMBIA EL SONIDO."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_x",
+       "p": {
+        "consigna": "MIRÁ EL DIBUJO Y ELEGÍ LA SÍLABA QUE FALTA.",
+        "items": [
+         {
+          "texto": "🌙 [[LU/LA/SU]]NA",
+          "bien": "¡SÍ! LU-NA.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO."
+         },
+         {
+          "texto": "🦜 [[LO/SO/LU]]RO",
+          "bien": "¡SÍ! LO-RO.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO."
+         },
+         {
+          "texto": "📖 [[LI/LA/SI]]BRO",
+          "bien": "¡SÍ! LI-BRO.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO."
+         },
+         {
+          "texto": "🕯️ VE[[LA/SA/LE]]",
+          "bien": "¡SÍ! VE-LA.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO."
+         },
+         {
+          "texto": "🦁 [[LE/LA/SE]]ÓN",
+          "bien": "¡SÍ! LE-ÓN.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO."
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "SÍLABAS CON S",
+      "definicion": "LA S CON CADA VOCAL FORMA SA, SE, SI, SO, SU.",
+      "ejemplo": "SA DE SAPO"
+     },
+     {
+      "concepto": "SÍLABAS CON L",
+      "definicion": "LA L CON CADA VOCAL FORMA LA, LE, LI, LO, LU.",
+      "ejemplo": "LU DE LUNA; AL ES AL REVÉS"
+     }
+    ]
+   }
   },
   "3": {
    "estilo": "primeros",
@@ -468,7 +758,135 @@
     "aplicar",
     "recordar",
     "recordar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LEER PALABRAS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LEEMOS CADA SÍLABA Y DESPUÉS DECIMOS LA PALABRA ENTERA, SIN CORTAR."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "CON LAS LETRAS QUE YA CONOCEMOS LEEMOS MUCHAS PALABRAS: SAPO, PALA, LOMA, MESA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "silabas",
+       "p": {
+        "palabras": [
+         "LUNA",
+         "PELOTA",
+         "HELADO",
+         "SOL"
+        ],
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "JUNTÁ LAS SÍLABAS Y ELEGÍ LA PALABRA QUE SE FORMA.",
+        "items": [
+         {
+          "cons": "<b>SA + PO</b>",
+          "ops": [
+           "SAPO",
+           "POSA",
+           "SOPA"
+          ],
+          "bien": "¡SÍ! SA-PO: SAPO 🐸.",
+          "ayuda": "LEÉ PRIMERO SA Y DESPUÉS PO."
+         },
+         {
+          "cons": "<b>PA + LA</b>",
+          "ops": [
+           "PALA",
+           "LAPA",
+           "PAPA"
+          ],
+          "bien": "¡SÍ! PA-LA: PALA.",
+          "ayuda": "LEÉ PRIMERO PA Y DESPUÉS LA."
+         },
+         {
+          "cons": "<b>LO + MA</b>",
+          "ops": [
+           "LOMA",
+           "MALO",
+           "LUMA"
+          ],
+          "bien": "¡SÍ! LO-MA: LOMA.",
+          "ayuda": "LEÉ PRIMERO LO Y DESPUÉS MA."
+         },
+         {
+          "cons": "<b>ME + SA</b>",
+          "ops": [
+           "MESA",
+           "SAME",
+           "MASA"
+          ],
+          "bien": "¡SÍ! ME-SA: MESA 🪑.",
+          "ayuda": "LEÉ PRIMERO ME Y DESPUÉS SA."
+         },
+         {
+          "cons": "<b>SO + PA</b>",
+          "ops": [
+           "SOPA",
+           "PASO",
+           "SAPO"
+          ],
+          "bien": "¡SÍ! SO-PA: SOPA 🍲.",
+          "ayuda": "LEÉ PRIMERO SO Y DESPUÉS PA."
+         }
+        ]
+       }
+      }
+     },
+     {
+      "titulo": "UNA ORACIÓN",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UNA ORACIÓN TIENE VARIAS PALABRAS QUE JUNTAS CUENTAN ALGO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA LEEMOS PALABRA POR PALABRA, DE IZQUIERDA A DERECHA. ENTRE PALABRA Y PALABRA HAY UN ESPACIO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "oracion",
+       "p": {
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "oracion_x",
+       "p": {
+        "may": true
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LEER PALABRAS",
+      "definicion": "LEEMOS LAS SÍLABAS EN ORDEN Y LUEGO LA PALABRA ENTERA.",
+      "ejemplo": "SA… PO: SAPO"
+     },
+     {
+      "concepto": "LA ORACIÓN",
+      "definicion": "ES UN GRUPO DE PALABRAS QUE CUENTA ALGO, CON ESPACIOS ENTRE ELLAS.",
+      "ejemplo": "EL SAPO SALTA."
+     }
+    ]
+   }
   },
   "4": {
    "estilo": "primeros",
@@ -623,180 +1041,468 @@
     "aplicar",
     "aplicar",
     "aplicar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "SONIDO POR SONIDO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA ESCRIBIR, DECIMOS LA PALABRA DESPACIO Y ESCRIBIMOS UNA LETRA POR CADA SONIDO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "OJO CON EL FINAL: EN SOL, DESPUÉS DE LA O TODAVÍA SUENA LLL."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "armar_palabra",
+       "p": {
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "armar_palabra_x",
+       "p": {
+        "may": true
+       }
+      }
+     },
+     {
+      "titulo": "REVISAR LO ESCRITO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "REVISAR ES LEER LO QUE ESCRIBIMOS Y FIJARNOS SI FALTA ALGUNA LETRA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LEEMOS DESPACIO, SONIDO POR SONIDO.",
+         "SI ALGO NO SUENA, AGREGAMOS LA LETRA QUE FALTA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "letras",
+       "p": {
+        "letras": [
+         "L",
+         "S"
+        ],
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_x",
+       "p": {
+        "consigna": "LEÉ DESPACIO Y ELEGÍ LA LETRA QUE FALTA.",
+        "items": [
+         {
+          "texto": "☀️ SO[[L/S/M]]",
+          "bien": "¡SÍ! SOL.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO: ¿QUÉ SUENA AL FINAL?"
+         },
+         {
+          "texto": "🐸 [[S/L/P]]APO",
+          "bien": "¡SÍ! SAPO.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO: ¿QUÉ SUENA AL PRINCIPIO?"
+         },
+         {
+          "texto": "🌙 [[L/S/M]]UNA",
+          "bien": "¡SÍ! LUNA.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO: ¿QUÉ SUENA AL PRINCIPIO?"
+         },
+         {
+          "texto": "🍲 SO[[P/L/M]]A",
+          "bien": "¡SÍ! SOPA.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO."
+         },
+         {
+          "texto": "🔍 LU[[P/L/S]]A",
+          "bien": "¡SÍ! LUPA.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO."
+         },
+         {
+          "texto": "🧂 SA[[L/S/P]]",
+          "bien": "¡SÍ! SAL.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO: ¿QUÉ SUENA AL FINAL?"
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "ESCRIBIR CON S Y L",
+      "definicion": "ESCRIBIMOS UNA LETRA POR CADA SONIDO, TAMBIÉN EL DEL FINAL.",
+      "ejemplo": "SSS-O-LLL: SOL"
+     },
+     {
+      "concepto": "REVISAR",
+      "definicion": "ES VOLVER A LEER DESPACIO PARA ENCONTRAR LA LETRA QUE FALTA.",
+      "ejemplo": "SO_ → SOL"
+     }
+    ]
+   }
   }
  },
  "act": {
   "1": [
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA EMPIEZA CON S?",
+    "p": "[[escuchar:LUNA]] ESCUCHÁ LA PALABRA Y TOCÁ EL DIBUJO QUE CORRESPONDE.",
     "o": [
-     "SOL",
-     "LUPA",
-     "MESA"
+     "🌙 LUNA",
+     "🐸 SAPO",
+     "☀️ SOL"
     ],
     "r": {
-     "correcta": "SOL"
+     "correcta": "🌙 LUNA"
     },
-    "e": "S DE SOL."
+    "e": "LLL-U-NNN-A: LUNA EMPIEZA CON L.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "[[sopa]] ENCONTRÁ EN LA SOPA CUATRO PALABRAS CON SSS O CON LLL: SOL, SAPO, LUPA Y LORO.",
+    "o": [
+     "SOL",
+     "SAPO",
+     "LUPA",
+     "LORO"
+    ],
+    "r": {
+     "correctas": [
+      "SOL",
+      "SAPO",
+      "LUPA",
+      "LORO"
+     ]
+    },
+    "e": "SOL Y SAPO CON S; LUPA Y LORO CON L.",
+    "n": "recordar"
    },
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA EMPIEZA CON L?",
+    "p": "ANA DICE QUE LIBRO EMPIEZA CON SSS. ¿CON QUÉ SONIDO EMPIEZA DE VERDAD?",
     "o": [
-     "SAPO",
-     "LOMA",
-     "PALA"
+     "LLL",
+     "SSS",
+     "MMM"
     ],
     "r": {
-     "correcta": "LOMA"
+     "correcta": "LLL"
     },
-    "e": "L DE LOMA."
+    "e": "LI-BRO: EMPIEZA CON L.",
+    "n": "error"
+   },
+   {
+    "t": "classify",
+    "p": "DECÍ CADA PALABRA Y PONELA EN SU GRUPO SEGÚN SU PRIMER SONIDO.",
+    "o": {
+     "elementos": [
+      "SOPA",
+      "LEÓN",
+      "SILLA",
+      "LORO"
+     ],
+     "categorias": [
+      "CON S",
+      "CON L"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "SOPA": "CON S",
+      "LEÓN": "CON L",
+      "SILLA": "CON S",
+      "LORO": "CON L"
+     }
+    },
+    "e": "SOPA Y SILLA CON S; LEÓN Y LORO CON L.",
+    "n": "aplicar"
    }
   ],
   "2": [
    {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA SÍLABA CON LA PALABRA QUE EMPIEZA ASÍ.",
+    "o": {
+     "izquierda": [
+      "SA",
+      "LO",
+      "LU"
+     ],
+     "derecha": [
+      "🐸 SAPO",
+      "🦜 LORO",
+      "🌙 LUNA"
+     ]
+    },
+    "r": {
+     "pares": {
+      "SA": "🐸 SAPO",
+      "LO": "🦜 LORO",
+      "LU": "🌙 LUNA"
+     }
+    },
+    "e": "SA DE SAPO, LO DE LORO, LU DE LUNA.",
+    "n": "aplicar"
+   },
+   {
     "t": "multiple_choice",
-    "p": "¿CÓMO SE LEE L CON A?",
+    "p": "[[comparar]] DOS CHICOS JUNTARON LA L Y LA A, CON LA L PRIMERO. ¿QUIÉN LEYÓ BIEN?",
     "o": [
      "LA",
-     "AL",
-     "SA"
+     "AL"
     ],
     "r": {
      "correcta": "LA"
     },
-    "e": "L Y A: LA."
+    "e": "PRIMERO LA L Y DESPUÉS LA A: LA.",
+    "n": "analizar"
    },
    {
-    "t": "short_answer",
-    "p": "ESCRIBÍ S CON U.",
+    "t": "fill_blank",
+    "p": "COMPLETÁ LA FILA DE SÍLABAS CON S: SA, SE, SI, ___, SU",
     "o": {},
     "r": {
-     "acepta": [
-      "SU",
-      "su",
-      "Su"
+     "huecos": [
+      [
+       "SO",
+       "so"
+      ]
      ]
     },
-    "e": "S Y U: SU."
+    "e": "SA, SE, SI, SO, SU.",
+    "n": "aplicar"
+   },
+   {
+    "t": "ordering",
+    "p": "ORDENÁ LAS SÍLABAS CON L EN EL ORDEN DE LAS VOCALES: A, E, I, O, U.",
+    "o": [
+     "LU",
+     "LA",
+     "LO",
+     "LE",
+     "LI"
+    ],
+    "r": {
+     "orden": [
+      "LA",
+      "LE",
+      "LI",
+      "LO",
+      "LU"
+     ]
+    },
+    "e": "LA, LE, LI, LO, LU.",
+    "n": "aplicar"
    }
   ],
   "3": [
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA FORMAN SA Y PO?",
-    "o": [
-     "SAPO",
-     "POSA",
-     "PASO"
-    ],
+    "t": "numeric",
+    "p": "[[silabas:PALOMA:🕊️]] DECÍ PALOMA DESPACIO Y APLAUDÍ UNA VEZ POR SÍLABA. ¿CUÁNTAS TIENE?",
+    "o": {},
     "r": {
-     "correcta": "SAPO"
+     "acepta": [
+      3
+     ]
     },
-    "e": "SA-PO."
+    "e": "PA-LO-MA: 3 SÍLABAS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tokens",
+    "p": "[[oracion:QUIÉN,QUÉ HACE,DÓNDE]] ARMÁ UNA ORACIÓN CON LAS FICHAS: QUIÉN, QUÉ HACE Y DÓNDE.",
+    "o": {
+     "fichas": [
+      "EN LA LOMA",
+      "EL SAPO",
+      "SALTA"
+     ]
+    },
+    "r": {
+     "soluciones": [
+      [
+       "EL SAPO",
+       "SALTA",
+       "EN LA LOMA"
+      ]
+     ]
+    },
+    "e": "EL SAPO SALTA EN LA LOMA.",
+    "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "¿CUÁNTAS PALABRAS TIENE: EL SAPO ES MALO?",
+    "p": "SI JUNTÁS PA Y LA, ¿QUÉ PALABRA SE FORMA?",
     "o": [
-     "4",
-     "2",
-     "3"
+     "PALA",
+     "LAPA",
+     "SALA"
     ],
     "r": {
-     "correcta": "4"
+     "correcta": "PALA"
     },
-    "e": "EL · SAPO · ES · MALO."
+    "e": "PA-LA: PALA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "LEÉ CADA PALABRA Y TOCÁ LAS QUE TIENEN S Y TAMBIÉN L.",
+    "o": [
+     "SAL",
+     "SOL",
+     "LUPA",
+     "MESA",
+     "SALA"
+    ],
+    "r": {
+     "correctas": [
+      "SAL",
+      "SOL",
+      "SALA"
+     ]
+    },
+    "e": "SAL, SOL Y SALA TIENEN LAS DOS; LUPA SOLO L Y MESA SOLO S.",
+    "n": "analizar"
    }
   ],
   "4": [
    {
     "t": "short_answer",
-    "p": "¿QUÉ LETRA FALTA? SO_",
+    "p": "[[armar:LUPA:🔍]] ARMÁ LA PALABRA DEL DIBUJO CON LAS LETRAS MEZCLADAS.",
     "o": {},
     "r": {
      "acepta": [
-      "L",
-      "l",
-      "L"
+      "LUPA",
+      "lupa",
+      "Lupa"
      ]
     },
-    "e": "SOL."
+    "e": "LU-PA.",
+    "n": "aplicar"
    },
    {
-    "t": "ordering",
-    "p": "ORDENÁ LAS SÍLABAS DE PALA.",
-    "o": [
-     "LA",
-     "PA"
-    ],
+    "t": "fill_blank",
+    "p": "[[secuencia]] COMPLETÁ LOS SONIDOS DE SOL, EN ORDEN: SSS → ___ → LLL",
+    "o": {},
     "r": {
-     "orden": [
-      "PA",
-      "LA"
+     "huecos": [
+      [
+       "O",
+       "o"
+      ]
      ]
     },
-    "e": "PA-LA."
+    "e": "S-O-L.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ LA LETRA QUE FALTA EN EL NOMBRE DEL DIBUJO 🦜: ___ORO",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "L",
+       "l"
+      ]
+     ]
+    },
+    "e": "LORO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "TOMI QUISO ESCRIBIR SOL Y ESCRIBIÓ SO. ¿QUÉ SE OLVIDÓ?",
+    "o": [
+     "LA L DEL FINAL",
+     "LA S",
+     "LA O"
+    ],
+    "r": {
+     "correcta": "LA L DEL FINAL"
+    },
+    "e": "SSS-O-LLL: AL FINAL SUENA L.",
+    "n": "error"
    }
   ],
   "5": [
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CÓMO SUENA LA S?",
+    "p": "[[escape]] ¿QUÉ PALABRA EMPIEZA CON EL MISMO SONIDO QUE SOL?",
     "o": [
-     "SSS",
-     "LLL",
-     "MMM"
+     "SILLA",
+     "LUNA",
+     "PATO"
     ],
     "r": {
-     "correcta": "SSS"
+     "correcta": "SILLA"
     },
-    "e": "COMO UNA VÍBORA.",
-    "tiempo": 30
+    "e": "SOL Y SILLA EMPIEZAN CON SSS.",
+    "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿QUÉ PALABRA ES? LU-PA",
+    "p": "[[escuchar:SAPO]] ESCUCHÁ LA PALABRA Y TOCÁ SU DIBUJO.",
     "o": [
-     "LUPA",
-     "PALU",
-     "LOMA"
+     "🐸 SAPO",
+     "🍲 SOPA",
+     "🦜 LORO"
     ],
     "r": {
-     "correcta": "LUPA"
+     "correcta": "🐸 SAPO"
     },
-    "e": "LU-PA.",
-    "tiempo": 30
+    "e": "SA-PO.",
+    "n": "aplicar"
    },
    {
     "t": "short_answer",
-    "p": "RELÁMPAGO. ¿QUÉ LETRA FALTA? _APO",
+    "p": "[[armar:SOPA:🍲]] ARMÁ LA PALABRA DEL DIBUJO.",
     "o": {},
     "r": {
      "acepta": [
-      "S",
-      "s",
-      "S"
+      "SOPA",
+      "sopa",
+      "Sopa"
      ]
     },
-    "e": "SAPO.",
-    "tiempo": 30
+    "e": "SO-PA.",
+    "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CUÁL ES UNA SÍLABA CON L?",
-    "o": [
-     "LI",
-     "SI",
-     "MI"
-    ],
-    "r": {
-     "correcta": "LI"
+    "t": "classify",
+    "p": "[[esquema]] ¿LA SÍLABA TIENE S O TIENE L? UBICALA.",
+    "o": {
+     "elementos": [
+      "SI",
+      "LO",
+      "SU",
+      "LE"
+     ],
+     "categorias": [
+      "CON S",
+      "CON L"
+     ]
     },
-    "e": "L E I.",
-    "tiempo": 30
+    "r": {
+     "categorias": {
+      "SI": "CON S",
+      "LO": "CON L",
+      "SU": "CON S",
+      "LE": "CON L"
+     }
+    },
+    "e": "SI Y SU CON S; LO Y LE CON L.",
+    "n": "aplicar"
    }
   ]
  },
@@ -805,213 +1511,226 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "¿CON QUÉ LETRA EMPIEZA SOPA?",
+    "p": "¿CUÁL DE ESTAS PALABRAS EMPIEZA CON LLL?",
     "o": [
-     "S",
-     "L",
-     "P"
+     "LORO",
+     "SAPO",
+     "MESA"
     ],
     "r": {
-     "correcta": "S"
+     "correcta": "LORO"
     },
-    "e": "S DE SOPA."
+    "e": "LO-RO EMPIEZA CON L.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "classify",
+    "p": "UBICÁ CADA PALABRA SEGÚN SU PRIMER SONIDO.",
+    "o": {
+     "elementos": [
+      "SOL",
+      "LUNA",
+      "SILLA",
+      "LEÓN"
+     ],
+     "categorias": [
+      "CON S",
+      "CON L"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "SOL": "CON S",
+      "LUNA": "CON L",
+      "SILLA": "CON S",
+      "LEÓN": "CON L"
+     }
+    },
+    "e": "SOL Y SILLA CON S; LUNA Y LEÓN CON L.",
+    "n": "aplicar"
    }
   ],
   [
    1,
    {
     "t": "multiple_choice",
-    "p": "¿CON QUÉ LETRA EMPIEZA LILA?",
+    "p": "PEDRO DICE QUE LUNA Y SOPA EMPIEZAN IGUAL. ¿CON QUÉ EMPIEZA SOPA?",
     "o": [
-     "L",
-     "S",
-     "I"
+     "SSS",
+     "LLL",
+     "PPP"
     ],
     "r": {
-     "correcta": "L"
+     "correcta": "SSS"
     },
-    "e": "L DE LILA."
+    "e": "LUNA EMPIEZA CON L Y SOPA CON S.",
+    "n": "error"
    }
   ],
   [
-   1,
+   2,
    {
-    "t": "multiple_choice",
-    "p": "LA S Y LA L SON…",
-    "o": [
-     "CONSONANTES",
-     "VOCALES"
-    ],
+    "t": "fill_blank",
+    "p": "COMPLETÁ: LA, LE, ___, LO, LU",
+    "o": {},
     "r": {
-     "correcta": "CONSONANTES"
+     "huecos": [
+      [
+       "LI",
+       "li"
+      ]
+     ]
     },
-    "e": "NECESITAN UNA VOCAL."
+    "e": "LA, LE, LI, LO, LU.",
+    "n": "aplicar"
    }
   ],
   [
    2,
    {
     "t": "multiple_choice",
-    "p": "¿CÓMO SE LEE S CON I?",
+    "p": "¿CÓMO SE LEEN JUNTAS LA S Y LA U, CON LA S PRIMERO?",
     "o": [
-     "SI",
-     "IS",
-     "LI"
+     "SU",
+     "US",
+     "SA"
     ],
     "r": {
-     "correcta": "SI"
+     "correcta": "SU"
     },
-    "e": "S Y I: SI."
-   }
-  ],
-  [
-   2,
-   {
-    "t": "short_answer",
-    "p": "ESCRIBÍ L CON O.",
-    "o": {},
-    "r": {
-     "acepta": [
-      "LO",
-      "lo",
-      "Lo"
-     ]
-    },
-    "e": "L Y O: LO."
+    "e": "SSS Y U: SU.",
+    "n": "aplicar"
    }
   ],
   [
    2,
    {
     "t": "multiple_choice",
-    "p": "¿CUÁL ES UNA SÍLABA CON S?",
+    "p": "MILA LEYÓ AL CUANDO DECÍA LA. ¿QUÉ CAMBIÓ?",
     "o": [
-     "SE",
-     "LE",
-     "ME"
+     "EL ORDEN DE LAS LETRAS",
+     "LA VOCAL",
+     "NADA"
     ],
     "r": {
-     "correcta": "SE"
+     "correcta": "EL ORDEN DE LAS LETRAS"
     },
-    "e": "S Y E."
+    "e": "EN LA, LA L VA PRIMERO.",
+    "n": "error"
    }
   ],
   [
    3,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA FORMAN ME Y SA?",
+    "p": "SI JUNTÁS SA Y PO, ¿QUÉ PALABRA SE FORMA?",
     "o": [
-     "MESA",
-     "SAME",
-     "MASA"
+     "SAPO",
+     "SOPA",
+     "POSA"
     ],
     "r": {
-     "correcta": "MESA"
+     "correcta": "SAPO"
     },
-    "e": "ME-SA."
+    "e": "SA-PO: SAPO.",
+    "n": "aplicar"
    }
   ],
   [
    3,
-   {
-    "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA DICE LO-MA?",
-    "o": [
-     "LOMA",
-     "MALO",
-     "SOLA"
-    ],
-    "r": {
-     "correcta": "LOMA"
-    },
-    "e": "LO-MA."
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "UNA ORACIÓN ES…",
-    "o": [
-     "PALABRAS QUE DICEN ALGO",
-     "UNA SOLA LETRA",
-     "UN NÚMERO"
-    ],
-    "r": {
-     "correcta": "PALABRAS QUE DICEN ALGO"
-    },
-    "e": "DICE ALGO COMPLETO."
-   }
-  ],
-  [
-   4,
-   {
-    "t": "short_answer",
-    "p": "¿QUÉ LETRA FALTA? PA_A",
-    "o": {},
-    "r": {
-     "acepta": [
-      "L",
-      "l",
-      "L"
-     ]
-    },
-    "e": "PALA."
-   }
-  ],
-  [
-   4,
-   {
-    "t": "short_answer",
-    "p": "¿QUÉ LETRA FALTA? _ALA",
-    "o": {},
-    "r": {
-     "acepta": [
-      "S",
-      "s",
-      "S"
-     ]
-    },
-    "e": "SALA."
-   }
-  ],
-  [
-   4,
    {
     "t": "ordering",
-    "p": "ORDENÁ LAS SÍLABAS DE SOPA.",
+    "p": "ORDENÁ LAS PALABRAS PARA ARMAR LA ORACIÓN.",
     "o": [
-     "PA",
-     "SO"
+     "EN",
+     "LA",
+     "SAPO",
+     "EL",
+     "SALTA",
+     "LOMA"
     ],
     "r": {
      "orden": [
-      "SO",
-      "PA"
+      "EL",
+      "SAPO",
+      "SALTA",
+      "EN",
+      "LA",
+      "LOMA"
      ]
     },
-    "e": "SO-PA."
+    "e": "EL SAPO SALTA EN LA LOMA.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "numeric",
+    "p": "¿CUÁNTAS PALABRAS TIENE LA ORACIÓN: LA LUPA ES DE SOFI?",
+    "o": {},
+    "r": {
+     "acepta": [
+      5
+     ]
+    },
+    "e": "LA / LUPA / ES / DE / SOFI: 5 PALABRAS.",
+    "n": "aplicar"
    }
   ],
   [
    4,
    {
-    "t": "ordering",
-    "p": "ORDENÁ LAS LETRAS DE SOL.",
-    "o": [
-     "L",
-     "S",
-     "O"
-    ],
+    "t": "short_answer",
+    "p": "ESCRIBÍ LA PALABRA QUE SE FORMA CON ME Y SA.",
+    "o": {},
     "r": {
-     "orden": [
-      "S",
-      "O",
-      "L"
+     "acepta": [
+      "MESA",
+      "mesa",
+      "Mesa"
      ]
     },
-    "e": "S-O-L."
+    "e": "ME-SA: MESA.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ LA LETRA QUE FALTA AL FINAL: SA___ (LA QUE LE PONEMOS A LA COMIDA)",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "L",
+       "l"
+      ]
+     ]
+    },
+    "e": "SAL.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "PARA ESCRIBIR UNA PALABRA SIN OLVIDAR LETRAS, ¿QUÉ CONVIENE HACER?",
+    "o": [
+     "DECIRLA DESPACIO, SONIDO POR SONIDO",
+     "ESCRIBIR MUY RÁPIDO",
+     "COPIAR SOLO LA PRIMERA LETRA"
+    ],
+    "r": {
+     "correcta": "DECIRLA DESPACIO, SONIDO POR SONIDO"
+    },
+    "e": "ASÍ ESCUCHAMOS CADA LETRA.",
+    "n": "recordar"
    }
   ]
  ]

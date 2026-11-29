@@ -2,6 +2,7 @@
  "subject_id": "eee219b3-9188-4e94-be06-223054ed5a57",
  "tema": 3,
  "estilo": "primeros",
+ "actualizar_preguntas": true,
  "practica": "Práctica general: letras M y P",
  "examen_titulo": "Nivel jefe: letras M y P",
  "niveles": {
@@ -155,7 +156,143 @@
     "recordar",
     "recordar",
     "aplicar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LA M Y LA P",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA M SUENA MMM Y LA P SUENA PPP: SON DOS LETRAS NUEVAS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "PARA LAS DOS JUNTAMOS LOS LABIOS.",
+         "LAS ESCUCHAMOS AL PRINCIPIO DE MONO Y DE PATO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "letras",
+       "p": {
+        "letras": [
+         "M",
+         "P"
+        ],
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "letras_x",
+       "p": {
+        "letras": [
+         "M",
+         "P"
+        ],
+        "modo": "inicial",
+        "may": true
+       }
+      }
+     },
+     {
+      "titulo": "¿MMM O PPP?",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA M Y LA P SE PARECEN, PERO NO SUENAN IGUAL."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "CON LA M, EL SONIDO SIGUE MIENTRAS LOS LABIOS ESTÁN JUNTOS: MMMM.",
+         "CON LA P, LOS LABIOS SE ABREN DE GOLPE, COMO UN GLOBITO: P."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "PALABRAS",
+        "items": [
+         {
+          "nombre": "MAMÁ Y PAPÁ",
+          "inicio": "ESCUCHAMOS DOS PALABRAS DE LA FAMILIA.",
+          "texto": "{{M|MMM: LOS LABIOS JUNTOS Y EL SONIDO SIGUE.}}A{{M|OTRA VEZ MMM.}}Á · {{P|PPP: LOS LABIOS SE ABREN DE GOLPE.}}A{{P|OTRA VEZ PPP.}}Á",
+          "cierre": "MAMÁ TIENE DOS M. PAPÁ TIENE DOS P.",
+          "cierre_txt": "LA M Y LA P SE ESCUCHAN DISTINTO."
+         },
+         {
+          "nombre": "MONO Y PIPA",
+          "inicio": "AHORA OTRAS DOS PALABRAS.",
+          "texto": "{{M|MMM, CON EL SONIDO LARGO.}}ONO · {{P|P, DE GOLPE.}}I{{P|OTRA P.}}A",
+          "cierre": "MONO EMPIEZA CON M. PIPA TIENE DOS P.",
+          "cierre_txt": "LA M Y LA P SE ESCUCHAN DISTINTO."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "DECÍ CADA PALABRA. ¿EMPIEZA CON MMM O CON PPP?",
+        "cajas": [
+         "EMPIEZA CON M",
+         "EMPIEZA CON P"
+        ],
+        "cuantos": 6,
+        "items": [
+         [
+          "🐒 MONO",
+          0
+         ],
+         [
+          "🍎 MANZANA",
+          0
+         ],
+         [
+          "🏍️ MOTO",
+          0
+         ],
+         [
+          "✋ MANO",
+          0
+         ],
+         [
+          "🦆 PATO",
+          1
+         ],
+         [
+          "⚽ PELOTA",
+          1
+         ],
+         [
+          "🐶 PERRO",
+          1
+         ],
+         [
+          "🍍 PIÑA",
+          1
+         ]
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LA M",
+      "definicion": "ES LA LETRA QUE SUENA MMM, CON LOS LABIOS JUNTOS.",
+      "ejemplo": "MMM DE MONO"
+     },
+     {
+      "concepto": "LA P",
+      "definicion": "ES LA LETRA QUE SUENA PPP, CON LOS LABIOS QUE SE ABREN DE GOLPE.",
+      "ejemplo": "PPP DE PATO"
+     }
+    ]
+   }
   },
   "2": {
    "estilo": "primeros",
@@ -308,7 +445,178 @@
     "recordar",
     "recordar",
     "aplicar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LA M CON LAS VOCALES",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CUANDO LA M SE JUNTA CON UNA VOCAL, SE LEEN DE UN SOLO GOLPE: MA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "CON CADA VOCAL ES UNA SÍLABA DISTINTA: MA, ME, MI, MO, MU.",
+         "PRIMERO VA EL SONIDO MMM Y ENSEGUIDA LA VOCAL."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "silabas",
+       "p": {
+        "palabras": [
+         "MANO",
+         "MANZANA",
+         "TOMATE",
+         "MARIPOSA"
+        ],
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_x",
+       "p": {
+        "consigna": "MIRÁ EL DIBUJO Y ELEGÍ LA SÍLABA QUE FALTA.",
+        "items": [
+         {
+          "texto": "✋ [[MA/MO/MI]]NO",
+          "bien": "¡SÍ! MA-NO.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO."
+         },
+         {
+          "texto": "🐒 [[MO/MA/MU]]NO",
+          "bien": "¡SÍ! MO-NO.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO."
+         },
+         {
+          "texto": "🏍️ [[MO/ME/MI]]TO",
+          "bien": "¡SÍ! MO-TO.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO."
+         },
+         {
+          "texto": "🪑 [[ME/MA/MO]]SA",
+          "bien": "¡SÍ! ME-SA.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO."
+         },
+         {
+          "texto": "🍅 TO[[MA/ME/MU]]TE",
+          "bien": "¡SÍ! TO-MA-TE.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO."
+         }
+        ]
+       }
+      }
+     },
+     {
+      "titulo": "LA P CON LAS VOCALES",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA P TAMBIÉN SE JUNTA CON CADA VOCAL Y FORMA UNA SÍLABA: PA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "PA, PE, PI, PO, PU: LAS LEEMOS DE UN GOLPE, SIN CORTAR.",
+         "OJO CON EL ORDEN: PA NO ES LO MISMO QUE AP."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "SÍLABAS",
+        "items": [
+         {
+          "nombre": "PA, PE, PI, PO, PU",
+          "inicio": "JUNTAMOS LA P CON CADA VOCAL.",
+          "texto": "{{PA|P Y A: PA.}} · {{PE|P Y E: PE.}} · {{PI|P Y I: PI.}} · {{PO|P Y O: PO.}} · {{PU|P Y U: PU.}}",
+          "cierre": "PA, PE, PI, PO, PU.",
+          "cierre_txt": "CADA UNA SE LEE DE UN GOLPE."
+         },
+         {
+          "nombre": "PA O AP",
+          "inicio": "¿IMPORTA EL ORDEN?",
+          "texto": "{{PA|PRIMERO LA P: PA.}} · {{AP|PRIMERO LA A: AP. ¡SUENA DISTINTO!}}",
+          "cierre": "EN PATO VA PA: PRIMERO LA P.",
+          "cierre_txt": "EL ORDEN DE LAS LETRAS CAMBIA EL SONIDO."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "UNÍ CADA SÍLABA CON EL DIBUJO QUE EMPIEZA ASÍ.",
+        "items": [
+         {
+          "pares": [
+           [
+            "PA",
+            "🦆 PATO"
+           ],
+           [
+            "PE",
+            "⚽ PELOTA"
+           ],
+           [
+            "PI",
+            "🍍 PIÑA"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "MA",
+            "✋ MANO"
+           ],
+           [
+            "PE",
+            "🐶 PERRO"
+           ],
+           [
+            "MO",
+            "🐒 MONO"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "PO",
+            "🐥 POLLITO"
+           ],
+           [
+            "ME",
+            "🪑 MESA"
+           ],
+           [
+            "PI",
+            "🍍 PIÑA"
+           ]
+          ]
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "UNA SÍLABA",
+      "definicion": "ES UN PEDACITO DE PALABRA QUE SE DICE DE UN SOLO GOLPE.",
+      "ejemplo": "MA, PE, MI, PO"
+     },
+     {
+      "concepto": "CON M Y CON P",
+      "definicion": "LA M Y LA P SE JUNTAN CON LAS CINCO VOCALES.",
+      "ejemplo": "MA ME MI MO MU, PA PE PI PO PU"
+     }
+    ]
+   }
   },
   "3": {
    "estilo": "primeros",
@@ -463,7 +771,138 @@
     "aplicar",
     "recordar",
     "recordar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "JUNTAR SÍLABAS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA LEER UNA PALABRA, LEEMOS SUS SÍLABAS UNA DETRÁS DE LA OTRA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "PRIMERO DE A PEDACITOS: PA… TO.",
+         "DESPUÉS TODO JUNTO Y MÁS RÁPIDO: PATO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "silabas",
+       "p": {
+        "palabras": [
+         "PATO",
+         "ZAPATO",
+         "PELOTA",
+         "PIÑA"
+        ],
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "silabas_x",
+       "p": {
+        "modo": "armar",
+        "may": true
+       }
+      }
+     },
+     {
+      "titulo": "¿QUÉ PALABRA ES?",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "DOS SÍLABAS JUNTAS PUEDEN FORMAR UNA PALABRA QUE CONOCEMOS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "SI CAMBIAMOS EL ORDEN, CAMBIA LA PALABRA: MA-PA NO ES PA-MA.",
+         "AL TERMINAR, PENSAMOS SI ESA PALABRA EXISTE."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "armar_palabra",
+       "p": {
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "JUNTÁ LAS SÍLABAS Y ELEGÍ LA PALABRA QUE SE FORMA.",
+        "items": [
+         {
+          "cons": "<b>MA + PA</b>",
+          "ops": [
+           "MAPA",
+           "PAMA",
+           "MAMÁ"
+          ],
+          "bien": "¡SÍ! MA-PA: MAPA 🗺️.",
+          "ayuda": "LEÉ PRIMERO MA Y DESPUÉS PA."
+         },
+         {
+          "cons": "<b>PU + MA</b>",
+          "ops": [
+           "PUMA",
+           "MAPU",
+           "PUPA"
+          ],
+          "bien": "¡SÍ! PU-MA: PUMA 🐆.",
+          "ayuda": "LEÉ PRIMERO PU Y DESPUÉS MA."
+         },
+         {
+          "cons": "<b>MI + MO</b>",
+          "ops": [
+           "MIMO",
+           "MOMI",
+           "MIMA"
+          ],
+          "bien": "¡SÍ! MI-MO: MIMO.",
+          "ayuda": "LEÉ PRIMERO MI Y DESPUÉS MO."
+         },
+         {
+          "cons": "<b>PI + PA</b>",
+          "ops": [
+           "PIPA",
+           "PAPI",
+           "PIPO"
+          ],
+          "bien": "¡SÍ! PI-PA: PIPA.",
+          "ayuda": "LEÉ PRIMERO PI Y DESPUÉS PA."
+         },
+         {
+          "cons": "<b>PA + PA</b>",
+          "ops": [
+           "PAPA",
+           "PIPA",
+           "MAPA"
+          ],
+          "bien": "¡SÍ! PA-PA: PAPA 🥔.",
+          "ayuda": "LAS DOS SÍLABAS SON IGUALES."
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LEER UNA PALABRA",
+      "definicion": "ES LEER SUS SÍLABAS EN ORDEN Y DESPUÉS DECIRLAS TODAS JUNTAS.",
+      "ejemplo": "PU… MA: PUMA"
+     },
+     {
+      "concepto": "EL ORDEN",
+      "definicion": "SI CAMBIAMOS EL ORDEN DE LAS SÍLABAS, CAMBIA LA PALABRA.",
+      "ejemplo": "MA-PA ES MAPA, PA-MA NO"
+     }
+    ]
+   }
   },
   "4": {
    "estilo": "primeros",
@@ -616,98 +1055,605 @@
     "aplicar",
     "aplicar",
     "aplicar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "DIGO, ESCRIBO Y REVISO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA ESCRIBIR UNA PALABRA, LA DECIMOS DESPACIO Y ESCRIBIMOS CADA SONIDO EN ORDEN."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "PRIMERO DECIMOS LA PALABRA; DESPUÉS LA ESCRIBIMOS; AL FINAL LA LEEMOS PARA REVISAR."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "armar_palabra",
+       "p": {
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "armar_palabra_x",
+       "p": {
+        "may": true
+       }
+      }
+     },
+     {
+      "titulo": "LA SÍLABA QUE FALTA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "SI AL LEER LO QUE ESCRIBIMOS NO SUENA BIEN, ES PORQUE FALTA ALGO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LEEMOS DESPACIO Y BUSCAMOS EL HUECO.",
+         "LO COMPLETAMOS CON LA SÍLABA QUE SUENA EN ESE LUGAR."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "letras",
+       "p": {
+        "letras": [
+         "P",
+         "M"
+        ],
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_x",
+       "p": {
+        "consigna": "LEÉ DESPACIO Y COMPLETÁ LA SÍLABA QUE FALTA.",
+        "items": [
+         {
+          "texto": "🗺️ MA[[PA/MA/PO]]",
+          "bien": "¡SÍ! MAPA.",
+          "ayuda": "DECÍ LA PALABRA DEL DIBUJO DESPACIO."
+         },
+         {
+          "texto": "🐆 PU[[MA/PA/MO]]",
+          "bien": "¡SÍ! PUMA.",
+          "ayuda": "DECÍ LA PALABRA DEL DIBUJO DESPACIO."
+         },
+         {
+          "texto": "🦆 [[PA/MA/PI]]TO",
+          "bien": "¡SÍ! PATO.",
+          "ayuda": "DECÍ LA PALABRA DEL DIBUJO DESPACIO."
+         },
+         {
+          "texto": "🥔 PA[[PA/MA/PI]]",
+          "bien": "¡SÍ! PAPA.",
+          "ayuda": "DECÍ LA PALABRA DEL DIBUJO DESPACIO."
+         },
+         {
+          "texto": "⚽ [[PE/ME/PA]]LOTA",
+          "bien": "¡SÍ! PELOTA.",
+          "ayuda": "DECÍ LA PALABRA DEL DIBUJO DESPACIO."
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "ESCRIBIR",
+      "definicion": "ES DECIR LA PALABRA DESPACIO Y PONER CADA SONIDO EN SU ORDEN.",
+      "ejemplo": "MMM-A-PPP-A: MAPA"
+     },
+     {
+      "concepto": "REVISAR",
+      "definicion": "ES LEER LO QUE ESCRIBIMOS PARA VER SI FALTA ALGUNA LETRA O SÍLABA.",
+      "ejemplo": "MA_ → MAPA"
+     }
+    ]
+   }
   }
  },
  "act": {
   "1": [
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA EMPIEZA CON M?",
+    "p": "[[escuchar:MONO]] ESCUCHÁ LA PALABRA Y TOCÁ EL DIBUJO QUE CORRESPONDE.",
     "o": [
-     "MESA",
-     "PATO",
-     "OSO"
+     "🐒 MONO",
+     "🦆 PATO",
+     "🍍 PIÑA"
     ],
     "r": {
-     "correcta": "MESA"
+     "correcta": "🐒 MONO"
     },
-    "e": "M DE MESA."
+    "e": "MMM-O-NNN-O: MONO EMPIEZA CON M.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] DECÍ CADA PALABRA Y PONELA EN SU GRUPO: ¿EMPIEZA CON MMM O CON PPP?",
+    "o": {
+     "elementos": [
+      "MANO",
+      "PERRO",
+      "MOTO",
+      "PIÑA"
+     ],
+     "categorias": [
+      "CON M",
+      "CON P"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "MANO": "CON M",
+      "PERRO": "CON P",
+      "MOTO": "CON M",
+      "PIÑA": "CON P"
+     }
+    },
+    "e": "MANO Y MOTO CON M; PERRO Y PIÑA CON P.",
+    "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA EMPIEZA CON P?",
+    "p": "TOMI DICE QUE PELOTA EMPIEZA CON MMM. ¿CON QUÉ SONIDO EMPIEZA DE VERDAD?",
     "o": [
-     "MONO",
-     "PELOTA",
-     "UVA"
+     "PPP",
+     "MMM",
+     "SSS"
     ],
     "r": {
-     "correcta": "PELOTA"
+     "correcta": "PPP"
     },
-    "e": "P DE PELOTA."
+    "e": "PE-LO-TA: EMPIEZA CON P, QUE SE DICE DE GOLPE.",
+    "n": "error"
+   },
+   {
+    "t": "tap_text",
+    "p": "TOCÁ TODAS LAS M DE LA PALABRA MAMÁ.",
+    "o": {
+     "segmentos": [
+      "M",
+      "A",
+      "M",
+      "Á"
+     ],
+     "modo": "palabras"
+    },
+    "r": {
+     "tocar": [
+      0,
+      2
+     ]
+    },
+    "e": "MAMÁ TIENE DOS M.",
+    "n": "aplicar"
    }
   ],
   "2": [
    {
-    "t": "multiple_choice",
-    "p": "¿CÓMO SE LEE M CON A?",
-    "o": [
-     "MA",
-     "AM",
-     "PA"
-    ],
-    "r": {
-     "correcta": "MA"
-    },
-    "e": "PRIMERO LA M, DESPUÉS LA A."
-   },
-   {
-    "t": "short_answer",
-    "p": "ESCRIBÍ P CON O.",
+    "t": "numeric",
+    "p": "[[silabas:MARIPOSA:🦋]] DECÍ MARIPOSA DESPACIO Y APLAUDÍ UNA VEZ POR SÍLABA. ¿CUÁNTAS TIENE?",
     "o": {},
     "r": {
      "acepta": [
-      "PO",
-      "po",
-      "Po"
+      4
      ]
     },
-    "e": "P Y O: PO."
+    "e": "MA-RI-PO-SA: 4 SÍLABAS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA SÍLABA CON LA PALABRA QUE EMPIEZA ASÍ.",
+    "o": {
+     "izquierda": [
+      "MA",
+      "PE",
+      "PO"
+     ],
+     "derecha": [
+      "✋ MANO",
+      "⚽ PELOTA",
+      "🐥 POLLITO"
+     ]
+    },
+    "r": {
+     "pares": {
+      "MA": "✋ MANO",
+      "PE": "⚽ PELOTA",
+      "PO": "🐥 POLLITO"
+     }
+    },
+    "e": "MA DE MANO, PE DE PELOTA, PO DE POLLITO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ LA FILA DE SÍLABAS CON M: MA, ME, MI, ___, MU",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "MO",
+       "mo"
+      ]
+     ]
+    },
+    "e": "MA, ME, MI, MO, MU.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "MATI JUNTÓ LA P CON LA A Y LEYÓ AP. ¿CÓMO SE LEE SI LA P VA PRIMERO?",
+    "o": [
+     "PA",
+     "AP",
+     "MA"
+    ],
+    "r": {
+     "correcta": "PA"
+    },
+    "e": "PRIMERO LA P Y DESPUÉS LA A: PA.",
+    "n": "error"
    }
   ],
   "3": [
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA FORMAN MA Y PA?",
-    "o": [
-     "MAPA",
-     "PAMA",
-     "PAPA"
-    ],
+    "t": "short_answer",
+    "p": "[[armar:PUMA:🐆]] ARMÁ LA PALABRA DEL DIBUJO CON LAS LETRAS MEZCLADAS.",
+    "o": {},
     "r": {
-     "correcta": "MAPA"
+     "acepta": [
+      "PUMA",
+      "puma",
+      "Puma"
+     ]
     },
-    "e": "MA-PA."
+    "e": "PU-MA.",
+    "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "¿CON QUÉ SÍLABA EMPIEZA PUMA?",
+    "p": "[[comparar]] SOFI Y TOMI LEYERON LAS SÍLABAS MI Y MO, EN ESE ORDEN. ¿QUIÉN LEYÓ BIEN?",
     "o": [
-     "PU",
-     "MA",
-     "PA"
+     "MIMO",
+     "MOMI"
     ],
     "r": {
-     "correcta": "PU"
+     "correcta": "MIMO"
     },
-    "e": "PU-MA."
+    "e": "PRIMERO MI Y DESPUÉS MO: MIMO.",
+    "n": "analizar"
+   },
+   {
+    "t": "ordering",
+    "p": "ORDENÁ LAS SÍLABAS PARA FORMAR LA PALABRA DEL DIBUJO ⚽.",
+    "o": [
+     "LO",
+     "TA",
+     "PE"
+    ],
+    "r": {
+     "orden": [
+      "PE",
+      "LO",
+      "TA"
+     ]
+    },
+    "e": "PE-LO-TA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "LEÉ CADA PALABRA Y UNILA CON SU DIBUJO.",
+    "o": {
+     "izquierda": [
+      "MAPA",
+      "MOTO",
+      "PAPA"
+     ],
+     "derecha": [
+      "🗺️",
+      "🏍️",
+      "🥔"
+     ]
+    },
+    "r": {
+     "pares": {
+      "MAPA": "🗺️",
+      "MOTO": "🏍️",
+      "PAPA": "🥔"
+     }
+    },
+    "e": "MAPA 🗺️, MOTO 🏍️, PAPA 🥔.",
+    "n": "aplicar"
    }
   ],
   "4": [
    {
+    "t": "fill_blank",
+    "p": "[[crucigrama:2,0,h,4;0,0,v,4;5,0,h,4]] COMPLETÁ EL CRUCIGRAMA CON EL NOMBRE DE CADA DIBUJO. 1) 🗺️ ___ 2) 🐆 ___ 3) 🐒 ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "MAPA",
+       "mapa"
+      ],
+      [
+       "PUMA",
+       "puma"
+      ],
+      [
+       "MONO",
+       "mono"
+      ]
+     ]
+    },
+    "e": "MAPA, PUMA Y MONO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] COMPLETÁ LOS PASOS PARA ESCRIBIR MAPA: DIGO MAPA → ESCRIBO MA → ESCRIBO ___ → LEO Y REVISO",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "PA",
+       "pa"
+      ]
+     ]
+    },
+    "e": "MA Y DESPUÉS PA: MAPA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "¿QUÉ SÍLABA FALTA EN EL NOMBRE DEL DIBUJO 🐒? MO___",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "NO",
+       "no"
+      ]
+     ]
+    },
+    "e": "MO-NO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "LUCÍA QUISO ESCRIBIR MAPA Y ESCRIBIÓ MAA. ¿QUÉ LETRA LE FALTÓ?",
+    "o": [
+     "LA P",
+     "LA M",
+     "OTRA A"
+    ],
+    "r": {
+     "correcta": "LA P"
+    },
+    "e": "MA-PA: FALTABA LA P DE PA.",
+    "n": "error"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] ¿QUÉ PALABRA EMPIEZA CON EL MISMO SONIDO QUE MAMÁ?",
+    "o": [
+     "MOTO",
+     "PATO",
+     "PERRO"
+    ],
+    "r": {
+     "correcta": "MOTO"
+    },
+    "e": "MAMÁ Y MOTO EMPIEZAN CON MMM.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[escuchar:PAPA]] ESCUCHÁ LA PALABRA Y TOCÁ SU DIBUJO.",
+    "o": [
+     "🥔 PAPA",
+     "🗺️ MAPA",
+     "🐆 PUMA"
+    ],
+    "r": {
+     "correcta": "🥔 PAPA"
+    },
+    "e": "PA-PA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "short_answer",
+    "p": "[[armar:MOTO:🏍️]] ARMÁ LA PALABRA DEL DIBUJO.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "MOTO",
+      "moto",
+      "Moto"
+     ]
+    },
+    "e": "MO-TO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿LA SÍLABA TIENE M O TIENE P? UBICALA.",
+    "o": {
+     "elementos": [
+      "MI",
+      "PO",
+      "ME",
+      "PU"
+     ],
+     "categorias": [
+      "CON M",
+      "CON P"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "MI": "CON M",
+      "PO": "CON P",
+      "ME": "CON M",
+      "PU": "CON P"
+     }
+    },
+    "e": "MI Y ME CON M; PO Y PU CON P.",
+    "n": "aplicar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "¿CUÁL DE ESTAS PALABRAS EMPIEZA CON PPP?",
+    "o": [
+     "PERRO",
+     "MANO",
+     "MESA"
+    ],
+    "r": {
+     "correcta": "PERRO"
+    },
+    "e": "PE-RRO EMPIEZA CON P.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "classify",
+    "p": "UBICÁ CADA PALABRA SEGÚN SU PRIMER SONIDO.",
+    "o": {
+     "elementos": [
+      "MONO",
+      "PATO",
+      "MOTO",
+      "PIÑA"
+     ],
+     "categorias": [
+      "CON M",
+      "CON P"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "MONO": "CON M",
+      "PATO": "CON P",
+      "MOTO": "CON M",
+      "PIÑA": "CON P"
+     }
+    },
+    "e": "MONO Y MOTO CON M; PATO Y PIÑA CON P.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "ANA DICE QUE PAPÁ TIENE UNA SOLA P. ¿CUÁNTAS P TIENE?",
+    "o": [
+     "2",
+     "1",
+     "3"
+    ],
+    "r": {
+     "correcta": "2"
+    },
+    "e": "P-A-P-Á: DOS P.",
+    "n": "error"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ: PA, PE, ___, PO, PU",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "PI",
+       "pi"
+      ]
+     ]
+    },
+    "e": "PA, PE, PI, PO, PU.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "¿CÓMO SE LEEN JUNTAS LA M Y LA E?",
+    "o": [
+     "ME",
+     "EM",
+     "MA"
+    ],
+    "r": {
+     "correcta": "ME"
+    },
+    "e": "MMM Y E: ME.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "numeric",
+    "p": "¿CUÁNTAS SÍLABAS TIENE TOMATE? DECILA DESPACIO Y APLAUDÍ.",
+    "o": {},
+    "r": {
+     "acepta": [
+      3
+     ]
+    },
+    "e": "TO-MA-TE: 3.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "SI JUNTÁS PU Y MA, ¿QUÉ PALABRA SE FORMA?",
+    "o": [
+     "PUMA",
+     "MAPU",
+     "PAPA"
+    ],
+    "r": {
+     "correcta": "PUMA"
+    },
+    "e": "PU-MA: PUMA.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
     "t": "ordering",
-    "p": "ORDENÁ LAS SÍLABAS DE MAPA.",
+    "p": "ORDENÁ LAS SÍLABAS PARA FORMAR MAPA.",
     "o": [
      "PA",
      "MA"
@@ -718,286 +1664,77 @@
       "PA"
      ]
     },
-    "e": "MA-PA."
-   },
-   {
-    "t": "short_answer",
-    "p": "¿QUÉ LETRA FALTA? MA_A",
-    "o": {},
-    "r": {
-     "acepta": [
-      "P",
-      "p"
-     ]
-    },
-    "e": "MAPA."
-   }
-  ],
-  "5": [
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CUÁL ES LA M?",
-    "o": [
-     "M",
-     "P",
-     "A"
-    ],
-    "r": {
-     "correcta": "M"
-    },
-    "e": "M DE MAMÁ.",
-    "tiempo": 30
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CÓMO SE LEE P CON I?",
-    "o": [
-     "PI",
-     "IP",
-     "MI"
-    ],
-    "r": {
-     "correcta": "PI"
-    },
-    "e": "P Y I.",
-    "tiempo": 30
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿QUÉ PALABRA ES?  PI-PA",
-    "o": [
-     "PIPA",
-     "PAPI",
-     "MIMO"
-    ],
-    "r": {
-     "correcta": "PIPA"
-    },
-    "e": "PI-PA.",
-    "tiempo": 30
-   },
-   {
-    "t": "short_answer",
-    "p": "RELÁMPAGO. ¿QUÉ LETRA FALTA? _UMA",
-    "o": {},
-    "r": {
-     "acepta": [
-      "P",
-      "p"
-     ]
-    },
-    "e": "PUMA.",
-    "tiempo": 30
-   }
-  ]
- },
- "examen": [
-  [
-   1,
-   {
-    "t": "multiple_choice",
-    "p": "¿CON QUÉ LETRA EMPIEZA MAMÁ?",
-    "o": [
-     "M",
-     "P",
-     "A"
-    ],
-    "r": {
-     "correcta": "M"
-    },
-    "e": "M DE MAMÁ."
-   }
-  ],
-  [
-   1,
-   {
-    "t": "multiple_choice",
-    "p": "¿CON QUÉ LETRA EMPIEZA PAPÁ?",
-    "o": [
-     "P",
-     "M",
-     "B"
-    ],
-    "r": {
-     "correcta": "P"
-    },
-    "e": "P DE PAPÁ."
-   }
-  ],
-  [
-   1,
-   {
-    "t": "multiple_choice",
-    "p": "LA M Y LA P SON…",
-    "o": [
-     "CONSONANTES",
-     "VOCALES",
-     "NÚMEROS"
-    ],
-    "r": {
-     "correcta": "CONSONANTES"
-    },
-    "e": "NECESITAN UNA VOCAL."
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "¿CÓMO SE LEE M CON E?",
-    "o": [
-     "ME",
-     "EM",
-     "MI"
-    ],
-    "r": {
-     "correcta": "ME"
-    },
-    "e": "M Y E: ME."
-   }
-  ],
-  [
-   2,
-   {
-    "t": "short_answer",
-    "p": "ESCRIBÍ P CON A.",
-    "o": {},
-    "r": {
-     "acepta": [
-      "PA",
-      "pa",
-      "Pa"
-     ]
-    },
-    "e": "P Y A: PA."
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "¿CUÁL ES UNA SÍLABA CON P?",
-    "o": [
-     "PU",
-     "MU",
-     "UM"
-    ],
-    "r": {
-     "correcta": "PU"
-    },
-    "e": "P Y U."
+    "e": "MA-PA.",
+    "n": "aplicar"
    }
   ],
   [
    3,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA FORMAN PU Y MA?",
+    "p": "JUAN LEYÓ PA-MA EN VEZ DE MA-PA. ¿QUÉ CAMBIÓ?",
     "o": [
-     "PUMA",
-     "MAPU",
-     "MAMA"
-    ],
-    "r": {
-     "correcta": "PUMA"
-    },
-    "e": "PU-MA."
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA DICE MI-MO?",
-    "o": [
-     "MIMO",
-     "MOMI",
-     "PIPO"
-    ],
-    "r": {
-     "correcta": "MIMO"
-    },
-    "e": "MI-MO."
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "¿CON QUÉ SÍLABA TERMINA PIPA?",
-    "o": [
-     "PA",
-     "PI",
-     "MA"
-    ],
-    "r": {
-     "correcta": "PA"
-    },
-    "e": "PI-PA."
-   }
-  ],
-  [
-   4,
-   {
-    "t": "ordering",
-    "p": "ORDENÁ LAS SÍLABAS DE PUMA.",
-    "o": [
-     "MA",
-     "PU"
-    ],
-    "r": {
-     "orden": [
-      "PU",
-      "MA"
-     ]
-    },
-    "e": "PU-MA."
-   }
-  ],
-  [
-   4,
-   {
-    "t": "short_answer",
-    "p": "¿QUÉ LETRA FALTA? PE_E",
-    "o": {},
-    "r": {
-     "acepta": [
-      "P",
-      "p"
-     ]
-    },
-    "e": "PEPE."
-   }
-  ],
-  [
-   4,
-   {
-    "t": "short_answer",
-    "p": "¿QUÉ LETRA FALTA? _IMO",
-    "o": {},
-    "r": {
-     "acepta": [
-      "M",
-      "m"
-     ]
-    },
-    "e": "MIMO."
-   }
-  ],
-  [
-   4,
-   {
-    "t": "multiple_choice",
-    "p": "DESPUÉS DE ESCRIBIR, HAY QUE…",
-    "o": [
-     "REVISAR LEYENDO",
-     "BORRAR TODO",
+     "EL ORDEN DE LAS SÍLABAS",
+     "LAS LETRAS",
      "NADA"
     ],
     "r": {
-     "correcta": "REVISAR LEYENDO"
+     "correcta": "EL ORDEN DE LAS SÍLABAS"
     },
-    "e": "ASÍ VEMOS SI ESTÁ BIEN."
+    "e": "SI CAMBIA EL ORDEN, CAMBIA LA PALABRA.",
+    "n": "error"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "short_answer",
+    "p": "ESCRIBÍ LA PALABRA QUE SE FORMA CON PI Y PA.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "PIPA",
+      "pipa",
+      "Pipa"
+     ]
+    },
+    "e": "PI-PA: PIPA.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ LA SÍLABA QUE FALTA: ___TO (EL ANIMAL QUE HACE CUAC)",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "PA",
+       "pa"
+      ]
+     ]
+    },
+    "e": "PA-TO.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "DESPUÉS DE ESCRIBIR UNA PALABRA, ¿QUÉ CONVIENE HACER?",
+    "o": [
+     "LEERLA PARA REVISAR",
+     "BORRARLA",
+     "DIBUJAR ENCIMA"
+    ],
+    "r": {
+     "correcta": "LEERLA PARA REVISAR"
+    },
+    "e": "AL LEERLA VEMOS SI FALTA ALGO.",
+    "n": "recordar"
    }
   ]
  ]
