@@ -365,6 +365,7 @@ def ajustes(M):
     M['actualizar_preguntas'] = True
     for k, items in CARP.items():
         N = M['niveles'].setdefault(k, {})
+        if N.get('carpeta_tipo'): continue  # carpeta nueva (29/11): no pisarla
         N['carpeta'] = [c for c, _, _, _ in items]; N['carpeta_nivel'] = [t for _, t, _, _ in items]
         N['respuestas_carpeta'] = [r for _, _, r, _ in items]; N.setdefault('soluciones', {})['carpeta'] = [s for _, _, _, s in items]
 

@@ -127,7 +127,7 @@ En el examen, para explicar se usa `keywords` (se corrige sin IA, buscando las i
 
 ### Carpeta de C. Naturales y C. Sociales (Avanzado, lecciones nuevas · 29/11/2026)
 
-Solo estas dos materias. Matemática queda como está. Arte tiene su propia regla (abajo). Inglés tiene su propia regla (abajo). Lengua y Tecnología van a tener reglas propias que todavía no están definidas: no aplicarles esta.
+Solo estas dos materias. Matemática queda como está. Arte tiene su propia regla (abajo). Inglés y Lengua tienen su propia regla (abajo). Tecnología va a tener una propia que todavía no está definida: no aplicarle esta.
 
 En cada nivel, **al menos dos consignas de razonamiento, y una es la última**. Cada una:
 - plantea un caso con datos;
@@ -203,3 +203,14 @@ El inglés no se aprende como el castellano: el nivel sale de **lo que ya se ens
 3. 1.º a 4.º: `transformar` (escribir cambiando los datos de un modelo; en 3.º y 4.º, textos más largos y menos ayuda). 5.º y 6.º: `producir` (producción propia, con situación y propósito).
 
 La solución de la tercera lleva un ejemplo posible y una lista para revisarse («Revisá: …»). La carpeta no se corrige. Modelo: `contenido/ingles-1/mision-1` a `mision-8` (`tools/carpeta/ingles1.py`).
+
+## Carpeta de Lengua (Avanzado · 29/11/2026)
+
+Los alumnos ya leen y escriben en castellano: se pide inferir, explicar el efecto de un texto y usar lo aprendido para cambiarlo.
+Cada nivel lleva 4 consignas (`carpeta_tipo`):
+
+1. y 2. `pregunta`: dos preguntas del tema visto.
+3. Una de trabajar el texto o la lengua, que rota: `inferir` (leer entre líneas), `comparar`, `gramatica` (gramática con sentido), `revisar` (revisar un borrador), `organizar`, `opinar` (con fundamento) o `transformar`. Lleva el texto y, aparte, la tarea. No se repite el tipo del nivel anterior y la misión usa al menos tres.
+4. `escritura`: 1.º y 2.º, textos breves con una base; 3.º y 4.º, textos más completos con condiciones y revisión del borrador; últimos años, producción propia con más autonomía.
+
+La carpeta no se corrige: las cerradas muestran la solución explicada y las abiertas un ejemplo posible y preguntas para revisar.

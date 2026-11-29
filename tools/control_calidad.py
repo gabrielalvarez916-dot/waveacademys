@@ -433,6 +433,39 @@ def ingles_carpeta(ruta, M, nivel):
     if len(usados) == 4 and len(set(usados)) < 3: out.append(f'carpeta: en la misión tiene que haber al menos 3 tipos de práctica distintos (hay: {", ".join(usados)})')
     return out
 
+LENGUA_TRABAJO = ('inferir', 'comparar', 'gramatica', 'revisar', 'organizar', 'opinar', 'transformar')
+
+
+def lengua_carpeta(ruta, M, nivel):
+    """Carpeta de Lengua (Avanzado): dos preguntas del tema + una de trabajar el texto o la lengua + una de escritura."""
+    u = ubicar(ruta)
+    if u['medio'] or u['familia'] != 'lengua':
+        return []
+    out, tipos, anterior = [], set(), None
+    for k, N in sorted(M.get('niveles', {}).items(), key=lambda x: int(x[0])):
+        car = N.get('carpeta')
+        if not car:
+            continue
+        ct = N.get('carpeta_tipo') or []
+        sol = (N.get('soluciones') or {}).get('carpeta') or []
+        if len(car) != 4 or len(ct) != 4 or ct[:2] != ['pregunta', 'pregunta'] or ct[2] not in LENGUA_TRABAJO or ct[3] != 'escritura':
+            out.append(f'- Nivel {k}: la carpeta de Lengua lleva 4 consignas: dos preguntas del tema, una de trabajo con el texto o la lengua y una de escritura (carpeta_tipo: pregunta, pregunta, {"/".join(LENGUA_TRABAJO)}, escritura).')
+            anterior = None
+            continue
+        if ct[2] == anterior:
+            out.append(f'- Nivel {k}: la consigna de trabajo de la carpeta repite el tipo del nivel anterior ({ct[2]}).')
+        anterior = ct[2]
+        tipos.add(ct[2])
+        if '\n\n' not in str(car[2]):
+            out.append(f'- Nivel {k}: la consigna de trabajo de la carpeta necesita el texto o las oraciones y, aparte (línea en blanco), la tarea.')
+        if len(sol) != 4 or 'Revisá' not in str(sol[3]):
+            out.append(f'- Nivel {k}: la escritura de la carpeta necesita un ejemplo posible y preguntas para revisar ("Revisá").')
+    con = sum(1 for N in M.get('niveles', {}).values() if N.get('carpeta'))
+    if con >= 3 and len(tipos) < 3:
+        out.append('- La carpeta de Lengua tiene que usar al menos tres tipos distintos de trabajo en la misión.')
+    return out
+
+
 def _sin_pdf_nuevo(ruta, M):
     # 26/11/2026: lo que tiene PDF va tal cual a Recursos; lo que tiene lección y no PDF, no lleva PDF. Las reglas del PDF no aplican.
     if os.path.relpath(os.path.abspath(ruta), os.path.dirname(AQUI)).replace('\\', '/') in existentes(): return True
@@ -465,6 +498,8 @@ def revisar(ruta, forzar=False):
     for aviso in razonamiento_carpeta(ruta, M, nivel): err.append(aviso)
     for aviso in produccion_carpeta(ruta, M, nivel): err.append(aviso)
     for aviso in ingles_carpeta(ruta, M, nivel): err.append(aviso)
+    for aviso in lengua_carpeta(ruta, M, nivel):
+        err.append(aviso)
     for k, N in sorted((M.get('niveles') or {}).items()):
         for i, c in enumerate(N.get('carpeta') or []):
             t = c if isinstance(c, str) else (c or {}).get('consigna', '')

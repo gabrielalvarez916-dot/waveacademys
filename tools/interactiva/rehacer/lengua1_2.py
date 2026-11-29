@@ -330,10 +330,11 @@ def ajustes(M):
     M['examen_titulo'] = 'Nivel jefe: el policial'
     M['actualizar_preguntas'] = True
     N = M['niveles'].setdefault('4', {})
-    N['carpeta'] = [c for c, _, _, _ in CARPETA4]
-    N['carpeta_nivel'] = [t for _, t, _, _ in CARPETA4]
-    N['respuestas_carpeta'] = [r for _, _, r, _ in CARPETA4]
-    N.setdefault('soluciones', {})['carpeta'] = [s for _, _, _, s in CARPETA4]
+    if not N.get('carpeta_tipo'):  # carpeta nueva (29/11): no pisarla
+        N['carpeta'] = [c for c, _, _, _ in CARPETA4]
+        N['carpeta_nivel'] = [t for _, t, _, _ in CARPETA4]
+        N['respuestas_carpeta'] = [r for _, _, r, _ in CARPETA4]
+        N.setdefault('soluciones', {})['carpeta'] = [s for _, _, _, s in CARPETA4]
 
 if __name__ == '__main__':
     guardar('contenido/lengua-1/mision-2/mision-2.json', L, ajustes=ajustes)
