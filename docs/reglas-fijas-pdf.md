@@ -24,9 +24,9 @@ Versión del 22/11/2026 (3.ª). Copia también guardada en Supabase, tabla `regl
 
 ## Entrega de respuestas
 
-- Lo único que el alumno entrega es la actividad de carpeta. El PDF trae las consignas de carpeta sin soluciones.
-- Al terminar el PDF, el alumno entrega en la app las respuestas de la carpeta. La app las valida; si hay errores marca cuáles están mal, sin mostrar la solución, y deja reintentar. Aprueba con hasta 1 respuesta mal (por ejemplo, 3 de 4) y avanza.
-- Recién después de entregar, la app muestra las soluciones de la carpeta con el paso a paso.
+- La carpeta se hace en papel (hoy, en Nivel Avanzado). **No se corrige**: el alumno no escribe respuestas en la app (regla del 29/11/2026).
+- Cuando el alumno marca que terminó en su carpeta, la app solo muestra las soluciones para que compare.
+- Las soluciones se ven recién después de marcar que terminó, y explican el porqué.
 - Los ejemplos NO se entregan: la respuesta del ejemplo incompleto y del hacelo solo va chica, abajo de todo en el PDF ("Respuestas de los ejemplos"), para que el alumno se corrija solo.
 - La clave sale del mismo borrador del PDF: `carpeta` (consignas), `respuestas_carpeta` (respuestas válidas) y `soluciones.carpeta` (solución que se muestra después). Cuando GitHub sube el PDF, la función `fabrica-pdf` carga también la carpeta del nivel (consignas + clave). No hay que cargar nada a mano; el admin sirve para revisar o editar. Sin API.
 
@@ -86,7 +86,7 @@ Opcionales (un borrador viejo sin ellos se dibuja como antes):
 - `ejemplo_completo`, `ejemplo_incompleto`, `ejemplo_solo`: cada uno con `titulo`, `planteo`, `pasos[]` y, opcional, una tabla (`columnas`, `filas`, `iguales`).
 - `tip`: `{titulo, texto}`. `ojo`: lista de textos.
 - `carpeta`: lista de consignas.
-- `respuestas_carpeta`: lista paralela a `carpeta`; cada elemento es la lista de respuestas válidas de esa consigna (ej. `[["40.382"], ["6.000", "6000"]]`). Cortas y únicas; la app ignora mayúsculas, espacios y puntos. No se imprime en el PDF.
+- `respuestas_carpeta`: ya no se usa para corregir (la carpeta no se corrige). No es obligatorio.
 - `soluciones`: `{incompleto: texto, solo: texto, carpeta: [texto, ...]}`. `incompleto` y `solo` se imprimen chicos al final del PDF; `carpeta` es la clave que usa la app para validar la entrega y mostrar la solución después, y el PDF NO la imprime.
 
 ## Calidad de carpeta, actividades y examen
@@ -118,12 +118,29 @@ Valores: `recordar` (un dato, un nombre, una definición) · `aplicar` (usar lo 
 
 El Relámpago (nivel 5) no cuenta: es velocidad a propósito.
 
-**Cómo escribir una consigna pensada sin IA.** La respuesta sigue siendo corta y única (la app la compara con `respuestas_carpeta`, de 6 palabras como máximo), pero el camino para llegar exige pensar:
+**Cómo escribir una consigna pensada sin IA.** En actividades y examen (que corrige la app) la respuesta es corta y única, pero el camino para llegar exige pensar:
 - Caso nuevo: "Un barrio se inunda cada vez que llueve fuerte. ¿Qué le falta al suelo: cobertura vegetal o más pendiente?"
 - Causa y consecuencia: "Si en un lago crecen muchas algas, ¿qué le pasa al oxígeno del agua: sube o baja?"
 - Decidir con criterio: "¿Qué argumento es más fuerte para la tesis: un dato de una encuesta o lo que opina un amigo?"
 - Error típico: "Un compañero escribió «las flores blanco». ¿Qué palabra está mal?"
 En el examen, para explicar se usa `keywords` (se corrige sin IA, buscando las ideas clave). Nunca `open` ni `solve_complete`: llaman a la IA.
+
+### Carpeta de C. Naturales y C. Sociales (Avanzado, lecciones nuevas · 29/11/2026)
+
+Solo estas dos materias. Matemática queda como está. Lengua, Arte, Tecnología e Inglés van a tener reglas propias que todavía no están definidas: no aplicarles esta.
+
+En cada nivel, **al menos dos consignas de razonamiento, y una es la última**. Cada una:
+- plantea un caso con datos;
+- pide explicar, concluir o comparar y decir qué significa;
+- no se resuelve con sí o no, eligiendo entre dos opciones ni completando una palabra;
+- tiene una solución que explica el porqué.
+
+Ejemplos de Gabriel (antes → ahora):
+- «Fede dice que la agricultura empezó de un día para otro. ¿Fue un proceso rápido o gradual?» → «Una comunidad comenzó a cultivar y criar animales, pero durante varias generaciones siguió cazando y recolectando. ¿Por qué esto no contradice la idea de que estaba atravesando una transición hacia nuevas formas de vida?»
+- «Bruno dice que el maíz viene del trigo. ¿De qué planta silvestre proviene?» → «Dos regiones domesticaron plantas diferentes sin contacto entre sí. ¿Qué permite concluir ese dato sobre el desarrollo de la agricultura en la historia humana?»
+- «Un compañero afirma que en una laguna llena de algas en descomposición sobra oxígeno. ¿Sube o baja?» → «Después de una descarga de fertilizantes, una laguna se llena de algas. Cuando muchas algas mueren, los peces empiezan a morir también. ¿Qué ocurre con el oxígeno disuelto y por qué?»
+
+El control revisa la forma (cantidad, largo del caso, lo que pide y que la solución no sea una palabra suelta). Que el razonamiento sea bueno se cuida al escribir. No acomodar palabras para pasar el control.
 
 **Prohibido (frena la carga):**
 - Etiquetar como pensada una consigna de memoria ("¿Cómo se llama…?", "Respondé sí o no").

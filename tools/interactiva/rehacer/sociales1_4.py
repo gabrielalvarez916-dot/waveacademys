@@ -170,7 +170,8 @@ def f(M):
     for k in L: M['niveles'][k]['leccion'] = L[k]
     for k, v in CARP.items():
         N = M['niveles'][k]
-        N['carpeta'] = [x[0] for x in v]; N['respuestas_carpeta'] = [x[1] for x in v]
-        N['soluciones']['carpeta'] = [x[2] for x in v]; N['carpeta_nivel'] = [x[3] for x in v]
+        if N.get('leccion_carpeta_vieja'):  # 29/11/2026: la carpeta vigente es la del JSON (editada por Gabriel); no se pisa
+            N['carpeta'] = [x[0] for x in v]; N['respuestas_carpeta'] = [x[1] for x in v]
+            N['soluciones']['carpeta'] = [x[2] for x in v]; N['carpeta_nivel'] = [x[3] for x in v]
 
 guardar(os.path.join(RAIZ, 'contenido/sociales-1/mision-4/mision-4.json'), ajustes=f)

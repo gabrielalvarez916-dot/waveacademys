@@ -355,6 +355,37 @@ def revisar_profundidad(ruta, M, nivel, err, avi, forzar=False, etiqueta=None):
 
 
 
+# 29/11/2026 (Gabriel): SOLO C. Naturales y C. Sociales de Avanzado, en lecciones nuevas: en cada nivel, al menos dos
+# consignas de carpeta de razonamiento (una de ellas, la última). Matemática, Lengua, Arte, Tecnología e Inglés NO.
+RAZONAR_FAMILIAS = {'naturales', 'sociales'}
+RAZONAR_MIN = 2
+RAZONAR_PALABRAS = 17      # caso con datos + pregunta
+PIDE_RAZONAR = re.compile(r'por qu[eé]|expli[cq]|justific|conclu|significa|compar[aáeé]|c[oó]mo (se relaciona|se explica|afecta|ayuda|la ayuda|lo ayuda|pudo|puede|podr[ií]a)|'
+                          r'qu[eé] (indica|muestra|permite|demuestra|relaci[oó]n|diferencia|consecuencia|ventaja|riesgo|dificultad|problema|desigualdad|podr[ií]a|papel|funci[oó]n|efecto|cambio introduce)|permit(e|en|ir[ií]an?)\b|se relaciona|qu[eé] deber[ií]a', re.I)
+SE_REGALA = re.compile(r'___|s[ií] o no|respond[eé] (solo )?(con )?(s[ií]|el n[uú]mero|una (sola )?palabra)|complet[aá]', re.I)
+
+def razonamiento_carpeta(ruta, M, nivel):
+    u = ubicar(ruta)
+    if nivel != 'avanzado' or not u or u['familia'] not in RAZONAR_FAMILIAS: return []
+    lista = os.path.join(AQUI, 'carpeta_razonamiento_existentes.txt')
+    if os.path.exists(lista) and u['ruta'] in {l.strip() for l in open(lista, encoding='utf-8')}: return []
+    out = []
+    for k, N in sorted((M.get('niveles') or {}).items()):
+        cons = [str(c if isinstance(c, str) else (c or {}).get('consigna', '')) for c in (N.get('carpeta') or [])]
+        if not cons: continue
+        sol = (N.get('soluciones') or {}).get('carpeta') or []
+        ok = []
+        for i, c in enumerate(cons):
+            x = str(sol[i] if i < len(sol) else '')
+            ok.append(len(c.split()) >= RAZONAR_PALABRAS and bool(PIDE_RAZONAR.search(c)) and not SE_REGALA.search(c)
+                      and len(x.split()) >= 10)     # la solución explica, no es una palabra suelta
+        if sum(ok) < RAZONAR_MIN or not ok[-1]:
+            cumplen = ', '.join(str(i + 1) for i, v in enumerate(ok) if v) or 'ninguna'
+            out.append(f'nivel {k} · carpeta: tiene que haber al menos {RAZONAR_MIN} consignas de razonamiento y una ser la última (cumplen: {cumplen}). '
+                       f'Cada una: caso con datos ({RAZONAR_PALABRAS} palabras o más), pide explicar, concluir o comparar y decir qué significa, '
+                       'no se resuelve con sí o no ni completando una palabra, y su solución explica el porqué (10 palabras o más)')
+    return out
+
 def _sin_pdf_nuevo(ruta, M):
     # 26/11/2026: lo que tiene PDF va tal cual a Recursos; lo que tiene lección y no PDF, no lleva PDF. Las reglas del PDF no aplican.
     if os.path.relpath(os.path.abspath(ruta), os.path.dirname(AQUI)).replace('\\', '/') in existentes(): return True
@@ -372,20 +403,19 @@ def revisar(ruta, forzar=False):
     for k, N in sorted((M.get('niveles') or {}).items(), key=lambda x: int(x[0]) if str(x[0]).isdigit() else 0):
         if N.get('pdf_en_otra_mision'): continue
         cons = N.get('carpeta') or []; tags = [str(x).lower().strip() for x in (N.get('carpeta_nivel') or [])]
-        resp = N.get('respuestas_carpeta') or []
+        sol = (N.get('soluciones') or {}).get('carpeta') or []
         d = f'nivel {k} · carpeta'
         if len(tags) != len(cons): err.append(f'{d}: "carpeta_nivel" tiene que tener una etiqueta por consigna ({len(cons)})'); continue
         if any(x not in NIVELES for x in tags): err.append(f'{d}: etiqueta inválida (vale recordar, aplicar, analizar o error)')
         for i, (c, tg) in enumerate(zip(cons, tags)):
             texto = c if isinstance(c, str) else (c or {}).get('consigna', '')
             if tg in PENSADAS and MEMORIA.search(texto): err.append(f'{d} {i + 1}: está como "{tg}" pero pide recordar un nombre o un sí/no')
-            acepta = resp[i] if i < len(resp) else []
-            acepta = acepta if isinstance(acepta, list) else [acepta]
-            if not [a for a in acepta if str(a).strip()]: err.append(f'{d} {i + 1}: sin respuesta válida en respuestas_carpeta')
-            elif any(len(str(a).split()) > 6 for a in acepta): err.append(f'{d} {i + 1}: respuesta válida de más de 6 palabras: la app la compara letra por letra; reformulá para que la respuesta sea corta')
+            # 29/11/2026 (Gabriel): la carpeta NO se corrige; el alumno la hace en papel y la app solo muestra las soluciones.
+            if not str(sol[i] if i < len(sol) else '').strip(): err.append(f'{d} {i + 1}: falta la solución en soluciones.carpeta')
         p = sum(t in PENSADAS for t in tags)
-        if p < R['carpeta']: err.append(f'{d}: {p} consigna(s) pensada(s); el mínimo es {R["carpeta"]} (caso nuevo, causa y consecuencia, comparar o error típico, con respuesta corta)')
+        if p < R['carpeta']: err.append(f'{d}: {p} consigna(s) pensada(s); el mínimo es {R["carpeta"]} (caso nuevo, causa y consecuencia, comparar o error típico)')
         if nivel != 'primeros' and 'error' not in tags: avi.append(f'{d}: ninguna consigna apunta a un error típico (regla del PDF)')
+    for aviso in razonamiento_carpeta(ruta, M, nivel): err.append(aviso)
     for k, N in sorted((M.get('niveles') or {}).items()):
         for i, c in enumerate(N.get('carpeta') or []):
             t = c if isinstance(c, str) else (c or {}).get('consigna', '')

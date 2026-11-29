@@ -447,8 +447,9 @@ def ajustar(L, A, E, C):
         for k in L: M['niveles'][k]['leccion'] = L[k]
         for k, v in C.items():
             N = M['niveles'][k]
-            N['carpeta'] = [x[0] for x in v]; N['respuestas_carpeta'] = [x[1] for x in v]
-            N['soluciones']['carpeta'] = [x[2] for x in v]; N['carpeta_nivel'] = [x[3] for x in v]
+            if N.get('leccion_carpeta_vieja'):  # 29/11/2026: la carpeta vigente es la del JSON (editada por Gabriel); no se pisa
+                N['carpeta'] = [x[0] for x in v]; N['respuestas_carpeta'] = [x[1] for x in v]
+                N['soluciones']['carpeta'] = [x[2] for x in v]; N['carpeta_nivel'] = [x[3] for x in v]
     return f
 
 TOD = {3: (L3, A3, E3), 4: (L4, A4, E4)}
