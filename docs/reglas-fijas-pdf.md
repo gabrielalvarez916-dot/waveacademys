@@ -127,7 +127,7 @@ En el examen, para explicar se usa `keywords` (se corrige sin IA, buscando las i
 
 ### Carpeta de C. Naturales y C. Sociales (Avanzado, lecciones nuevas · 29/11/2026)
 
-Solo estas dos materias. Matemática queda como está. Lengua, Arte, Tecnología e Inglés van a tener reglas propias que todavía no están definidas: no aplicarles esta.
+Solo estas dos materias. Matemática queda como está. Arte tiene su propia regla (abajo). Lengua, Tecnología e Inglés van a tener reglas propias que todavía no están definidas: no aplicarles esta.
 
 En cada nivel, **al menos dos consignas de razonamiento, y una es la última**. Cada una:
 - plantea un caso con datos;
@@ -185,3 +185,11 @@ Por qué: las clases y los PDF se estaban acortando y las preguntas volviéndose
 
 
 **Ajuste 24/11:** la repetición solo frena la misma explicación casi idéntica (Retoma/Profundiza pueden reusar el término; en Matemática solo cuenta el ejemplo con los mismos números). La calidad se mide contra las primeras misiones: clase ≥ ~2 min de narración y PDF ≥ ~480 palabras por nivel en Avanzado. Rige solo para misiones nuevas; las ya cargadas siguen exentas.
+
+### Carpeta de Arte (Avanzado · 29/11/2026)
+
+En cada nivel, tres consignas en este orden: **dos preguntas** y **una producción** que el alumno hace en la hoja. Lo controla `tools/control_calidad.py` (`produccion_carpeta`).
+
+La producción es un objeto con: `"tipo": "produccion"`, `titulo`, `que_vas_a_crear`, `consigna`, `ejemplo_data_uri` (imagen guía en SVG o PNG), `ejemplo_alt`, `ejemplo_pie` (aclara que es de referencia y no se copia), `pasos` (3 o más), `materiales` y `detalle` (una pregunta para que el alumno revise su trabajo). La producción tiene que salir del tema de ese nivel y la imagen guía tiene que mostrar esa técnica; mirarla en pantalla antes de subir. En `soluciones.carpeta` va con qué criterios se revisa (no hay una única solución). Modelo: `contenido/arte-1/mision-1` a `mision-6`.
+
+La carpeta no se corrige.

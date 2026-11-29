@@ -386,6 +386,27 @@ def razonamiento_carpeta(ruta, M, nivel):
                        'no se resuelve con sí o no ni completando una palabra, y su solución explica el porqué (10 palabras o más)')
     return out
 
+# 29/11/2026 (Gabriel): carpeta de Arte (Avanzado): en cada nivel, dos preguntas y, al final, una producción que el alumno hace en la hoja.
+PRODUCCION_CAMPOS = ('titulo', 'que_vas_a_crear', 'consigna', 'ejemplo_alt', 'ejemplo_pie', 'detalle')
+
+def produccion_carpeta(ruta, M, nivel):
+    u = ubicar(ruta)
+    if nivel != 'avanzado' or not u or u['familia'] != 'arte': return []
+    out = []
+    for k, N in sorted((M.get('niveles') or {}).items()):
+        cons = N.get('carpeta') or []
+        if not cons: continue
+        es = [isinstance(c, dict) and c.get('tipo') == 'produccion' for c in cons]
+        if es != [False, False, True]:
+            out.append(f'nivel {k} · carpeta: en Arte van dos preguntas y, al final, una producción ("tipo": "produccion")'); continue
+        x = cons[-1]
+        falta = [c for c in PRODUCCION_CAMPOS if not str(x.get(c) or '').strip()]
+        if not (str(x.get('ejemplo_data_uri') or '').startswith('data:image/') or x.get('ejemplo_png_base64')): falta.append('imagen de ejemplo (ejemplo_data_uri)')
+        if len([p for p in x.get('pasos') or [] if str(p).strip()]) < 3: falta.append('pasos (3 o más)')
+        if not [m for m in x.get('materiales') or [] if str(m).strip()]: falta.append('materiales')
+        if falta: out.append(f'nivel {k} · carpeta: a la producción le falta: ' + ', '.join(falta))
+    return out
+
 def _sin_pdf_nuevo(ruta, M):
     # 26/11/2026: lo que tiene PDF va tal cual a Recursos; lo que tiene lección y no PDF, no lleva PDF. Las reglas del PDF no aplican.
     if os.path.relpath(os.path.abspath(ruta), os.path.dirname(AQUI)).replace('\\', '/') in existentes(): return True
@@ -416,6 +437,7 @@ def revisar(ruta, forzar=False):
         if p < R['carpeta']: err.append(f'{d}: {p} consigna(s) pensada(s); el mínimo es {R["carpeta"]} (caso nuevo, causa y consecuencia, comparar o error típico)')
         if nivel != 'primeros' and 'error' not in tags: avi.append(f'{d}: ninguna consigna apunta a un error típico (regla del PDF)')
     for aviso in razonamiento_carpeta(ruta, M, nivel): err.append(aviso)
+    for aviso in produccion_carpeta(ruta, M, nivel): err.append(aviso)
     for k, N in sorted((M.get('niveles') or {}).items()):
         for i, c in enumerate(N.get('carpeta') or []):
             t = c if isinstance(c, str) else (c or {}).get('consigna', '')

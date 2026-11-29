@@ -321,9 +321,10 @@ def aplicar(L, A, E, C):
         for k in L: M['niveles'][k]['leccion'] = L[k]
         for k, v in C.items():
             N = M['niveles'][k]
-            N['carpeta'] = [x[0] for x in v]; N['respuestas_carpeta'] = [x[1] for x in v]
-            N['soluciones']['carpeta'] = [x[2] for x in v]; N['carpeta_nivel'] = [x[3] for x in v]
-            N.pop('carpeta_neutro', None)
+            if N.get('leccion_carpeta_vieja'):  # la carpeta de Arte ahora es dos preguntas + producción (29/11/2026): no pisarla
+                N['carpeta'] = [x[0] for x in v]; N['respuestas_carpeta'] = [x[1] for x in v]
+                N['soluciones']['carpeta'] = [x[2] for x in v]; N['carpeta_nivel'] = [x[3] for x in v]
+                N.pop('carpeta_neutro', None)
     return f
 
 TOD = {3: (L3, A3, E3, CARP3), 4: (L4, A4, E4, CARP4)}
