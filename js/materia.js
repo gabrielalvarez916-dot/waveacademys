@@ -568,7 +568,7 @@
     pdf:     { icono: 'doc',    color: '#E4572E', titulo: 'Leé el PDF', sub: 'Con la explicación, los ejemplos y las consignas de tu carpeta. Tené la carpeta a mano.', boton: 'ABRIR EL PDF' },
     leccion: { icono: 'doc',  color: '#087E83', titulo: 'Lección interactiva', sub: 'Cada tema con su explicación, un ejemplo paso a paso y una práctica con números que cambian. Al final, el resumen.', boton: 'EMPEZAR LA LECCIÓN' },
     pasoapaso: { icono: 'bolt', color: '#0B7A80', titulo: 'Paso a paso', sub: 'Mirá cómo se hace el procedimiento, un paso por vez, y probalo con tu propio número.', boton: 'VER PASO A PASO' },
-    carpeta: { icono: 'pencil', color: '#7C5CE0', titulo: 'Entregá tu carpeta', sub: 'Escribí lo que te dio en cada consigna. Las soluciones aparecen cuando entregás todo bien.', boton: 'ENTREGAR RESPUESTAS' },
+    carpeta: { icono: 'pencil', color: '#7C5CE0', titulo: 'Trabajá en tu carpeta', sub: 'Copiá el título, anotá las ideas importantes y resolvé las actividades en una hoja de papel.', boton: 'TERMINÉ EN MI CARPETA · VER SOLUCIONES' },
     final:   { icono: 'puzzle', color: '#253638', titulo: 'Actividades', sub: 'Actividades cortas sobre lo que aprendiste en este nivel. Al final ves tus estrellas.', boton: 'EMPEZAR' }
   };
 
