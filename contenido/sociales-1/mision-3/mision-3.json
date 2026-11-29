@@ -1,1 +1,2538 @@
-{"subject_id": "a5f9b6fc-7f3b-4743-977d-da7f4f3a37bb", "tema": 3, "practica": "Práctica general: el mapa político del mundo", "examen_titulo": "Nivel jefe: el mapa político del mundo", "niveles": {"1": {"objetivo": "Vas a reconocer continentes, océanos y Estados en el mapa del mundo.", "vas_a_ver": ["Los continentes", "Los océanos", "Qué es un Estado", "Grandes y chicos"], "secciones": [{"etapa": 1, "titulo": "Continentes", "bloques": [{"tipo": "parrafo", "texto": "Las tierras emergidas se agrupan en seis continentes: <b>América, Europa, África, Asia, Oceanía y la Antártida</b>. La Antártida no tiene países ni población permanente."}, {"tipo": "imagen", "imagen_tipo": "diagrama", "titulo": "Superficie de los continentes", "texto": "Asia y América son los más grandes.", "imagen_descripcion": "Barras con la superficie de cada continente en millones de kilómetros cuadrados.", "imagen_fuente": "Dibujo propio (matplotlib).", "png_base64": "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"}]}, {"etapa": 1, "titulo": "Océanos", "bloques": [{"tipo": "tabla", "titulo": "Los cinco océanos", "columnas": ["Océano", "Ubicación"], "filas": [["Pacífico", "El más grande: entre América, Asia y Oceanía"], ["Atlántico", "Entre América, Europa y África; baña la costa argentina"], ["Índico", "Entre África, Asia y Oceanía"], ["Glacial Ártico", "Alrededor del polo norte"], ["Glacial Antártico", "Rodea la Antártida"]], "iguales": true}]}, {"etapa": 2, "titulo": "El Estado", "bloques": [{"tipo": "definicion", "titulo": "Estado", "texto": "Organización con territorio, población, gobierno propio y soberanía reconocida por otros Estados."}, {"tipo": "parrafo", "texto": "La ONU reúne a <b>193</b> Estados. El más grande es Rusia (unos 17 millones de km²) y el más chico, el Vaticano (menos de medio km²). Asia es el continente con más población: ahí vive más de la mitad de la humanidad."}]}], "ejemplo_completo": {"titulo": "razonar", "planteo": "¿Por qué decir \"viajó a África\" no dice a qué país fue?", "pasos": ["África es un continente.", "Tiene 54 Estados, muy distintos entre sí.", "Para saber a dónde fue hay que nombrar el país: por ejemplo, Kenia o Marruecos."]}, "ejemplo_incompleto": {"titulo": "completar", "planteo": "Completá.", "pasos": ["El océano más grande es el ___ .", "El continente más poblado es ___ ."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "En un planisferio político, ubicá tres países de tres continentes distintos y anotá el océano más cercano a cada uno."}, "tip": {"titulo": "Continente no es país", "texto": "Un continente es una gran masa de tierra; un Estado es una organización política. Un continente tiene muchos Estados."}, "ojo": ["Llamar país a un continente.", "Olvidar la Antártida o los océanos glaciales."], "resumen": [{"titulo": "Continentes", "texto": "Seis, con la Antártida."}, {"titulo": "Océanos", "texto": "Cinco; el mayor, el Pacífico."}, {"titulo": "Estado", "texto": "Territorio, población, gobierno."}, {"titulo": "ONU", "texto": "193 Estados."}], "glosario": [{"palabra": "Continente", "significado": "Gran masa de tierra emergida."}, {"palabra": "Océano", "significado": "Gran masa de agua salada entre continentes."}, {"palabra": "Estado", "significado": "Organización política con territorio, población y gobierno."}], "carpeta": ["¿Cuál es el océano más grande?", "¿Cuántos Estados forman parte de la ONU? Respondé solo el número.", "¿Cuál es el continente más poblado?", "¿Qué océano baña la costa argentina?"], "respuestas_carpeta": [["pacifico", "pacífico", "el pacifico", "el pacífico"], ["193"], ["asia"], ["atlantico", "atlántico", "el atlantico", "el atlántico"]], "soluciones": {"incompleto": "Pacífico. Asia.", "solo": "Respuesta personal.", "carpeta": ["El Pacífico.", "193.", "Asia.", "El Atlántico."]}}, "2": {"objetivo": "Vas a explicar por qué el mapa político cambia y a distinguir límite de frontera.", "vas_a_ver": ["El país más nuevo", "Grandes cambios", "Por qué cambian las fronteras", "Límite y frontera"], "secciones": [{"etapa": 1, "titulo": "Un mapa que cambia", "bloques": [{"tipo": "parrafo", "texto": "El mapa político no es fijo. <b>Sudán del Sur</b> se separó de Sudán en 2011, después de que su población votara la independencia: es el país más nuevo reconocido por la ONU."}, {"tipo": "tabla", "titulo": "Algunos cambios", "columnas": ["Año", "Cambio"], "filas": [["1991", "Se disuelve la Unión Soviética: surgen 15 Estados, como Rusia y Ucrania"], ["Década de 1990", "Yugoslavia se divide entre guerras: Serbia, Croacia y otros"], ["1993", "Checoslovaquia se separa en paz: República Checa y Eslovaquia"], ["2011", "Nace Sudán del Sur"]], "iguales": true}]}, {"etapa": 1, "titulo": "Causas", "bloques": [{"tipo": "tabla", "titulo": "Por qué cambian las fronteras", "columnas": ["Causa", "Ejemplo"], "filas": [["Independencia", "Un pueblo deja de depender de otro Estado"], ["Guerra", "Un conflicto mueve los límites por la fuerza"], ["Acuerdo", "Dos Estados fijan o corrigen su límite"], ["Votación", "La población decide, como en Sudán del Sur"]], "iguales": true}]}, {"etapa": 2, "titulo": "Límite y frontera", "bloques": [{"tipo": "tabla", "titulo": "No son lo mismo", "columnas": ["", "Límite", "Frontera"], "filas": [["Qué es", "Una línea", "Una zona"], ["Dónde se ve", "En el mapa", "En la vida diaria"], ["Ejemplo", "El río Uruguay entre Argentina y Uruguay", "Concordia y Salto, con gente que cruza todos los días"]], "iguales": true}]}], "ejemplo_completo": {"titulo": "razonar", "planteo": "Un mapa de la década de 1980 muestra la Unión Soviética. ¿Está mal?", "pasos": ["En ese momento la Unión Soviética existía.", "El mapa era correcto para su época.", "Hoy está desactualizado: en su lugar hay 15 Estados."]}, "ejemplo_incompleto": {"titulo": "completar", "planteo": "Completá.", "pasos": ["La línea que separa dos Estados se llama ___ .", "El país más nuevo reconocido por la ONU es ___ ."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Buscá un límite internacional de Argentina que sea un río y nombrá dos ciudades de la frontera, una de cada lado."}, "tip": {"titulo": "Mirá la fecha del mapa", "texto": "Antes de usar un mapa político, fijate de cuándo es: los países y sus nombres cambian."}, "ojo": ["Creer que el mapa político es fijo.", "Usar límite y frontera como sinónimos."], "resumen": [{"titulo": "Mapa vivo", "texto": "Las fronteras cambian."}, {"titulo": "Causas", "texto": "Independencias, guerras, acuerdos, votos."}, {"titulo": "Límite", "texto": "Línea."}, {"titulo": "Frontera", "texto": "Zona."}], "glosario": [{"palabra": "Límite", "significado": "Línea que separa dos Estados."}, {"palabra": "Frontera", "significado": "Zona a ambos lados del límite."}, {"palabra": "Independencia", "significado": "Momento en que un pueblo forma su propio Estado."}], "carpeta": ["¿Cuál es el país más nuevo reconocido por la ONU?", "¿En cuántos Estados se dividió la Unión Soviética? Respondé solo el número.", "¿La línea que separa dos Estados es el límite o la frontera?", "¿Checoslovaquia se dividió por una guerra o en paz?"], "respuestas_carpeta": [["sudan del sur", "sudán del sur"], ["15", "quince"], ["limite", "límite", "el limite", "el límite"], ["en paz", "paz"]], "soluciones": {"incompleto": "Límite. Sudán del Sur.", "solo": "Por ejemplo: río Uruguay; Concordia y Salto.", "carpeta": ["Sudán del Sur.", "15.", "El límite.", "En paz."]}}, "3": {"objetivo": "Vas a distinguir bloques regionales de organismos internacionales.", "vas_a_ver": ["Qué es un bloque", "El Mercosur", "Bloques del mundo", "Organismos internacionales"], "secciones": [{"etapa": 1, "titulo": "Bloques regionales", "bloques": [{"tipo": "definicion", "titulo": "Bloque regional", "texto": "Grupo de países, casi siempre vecinos, que acuerdan comerciar con menos trabas y cooperar."}, {"tipo": "parrafo", "texto": "El <b>Mercosur</b> lo fundaron Argentina, Brasil, Paraguay y Uruguay; Bolivia es miembro pleno. Gracias a los acuerdos, entre estos países se puede viajar con el documento de identidad."}]}, {"etapa": 1, "titulo": "Bloques del mundo", "bloques": [{"tipo": "tabla", "titulo": "Bloques", "columnas": ["Bloque", "Región", "Dato"], "filas": [["Mercosur", "América del Sur", "Se viaja con DNI"], ["Unión Europea", "Europa", "27 países; muchos usan el euro"], ["T-MEC", "América del Norte", "Canadá, Estados Unidos y México"], ["ASEAN", "Sudeste de Asia", "10 países"]], "iguales": true}]}, {"etapa": 2, "titulo": "Organismos internacionales", "bloques": [{"tipo": "tabla", "titulo": "Organismos", "columnas": ["Organismo", "Tema"], "filas": [["ONU", "Paz y cooperación; 193 Estados"], ["OMS", "Salud mundial"], ["UNESCO", "Educación, ciencia y cultura; Patrimonio de la Humanidad"], ["OEA", "Países de América"]], "iguales": true}, {"tipo": "parrafo", "texto": "Un organismo internacional <b>no gobierna</b> a los países: coordina, recomienda y organiza acuerdos. Cada Estado decide."}]}], "ejemplo_completo": {"titulo": "clasificar", "planteo": "¿La UNESCO es un bloque regional o un organismo internacional?", "pasos": ["No reúne solo a países vecinos.", "No tiene como objetivo principal el comercio.", "Trata un tema (educación y cultura) para todo el mundo: es un organismo internacional."]}, "ejemplo_incompleto": {"titulo": "completar", "planteo": "Completá.", "pasos": ["El bloque regional de Argentina es el ___ .", "El organismo de la salud mundial es la ___ ."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Nombrá un producto que Argentina le venda a Brasil y explicá en una oración por qué el Mercosur lo hace más fácil."}, "tip": {"titulo": "Bloque u organismo", "texto": "Bloque: países vecinos que comercian. Organismo: un tema para todo el mundo."}, "ojo": ["Creer que la ONU es un gobierno mundial.", "Confundir bloque con organismo."], "resumen": [{"titulo": "Bloque", "texto": "Vecinos que acuerdan."}, {"titulo": "Mercosur", "texto": "Nuestro bloque."}, {"titulo": "Unión Europea", "texto": "El más integrado."}, {"titulo": "Organismos", "texto": "ONU, OMS, UNESCO, OEA."}], "glosario": [{"palabra": "Bloque regional", "significado": "Grupo de países vecinos con acuerdos comerciales."}, {"palabra": "Organismo internacional", "significado": "Institución formada por Estados para un tema común."}, {"palabra": "Integración", "significado": "Proceso por el que países unen reglas y mercados."}], "carpeta": ["¿Cómo se llama el bloque regional de Argentina?", "¿Qué moneda usan muchos países de la Unión Europea?", "¿Qué organismo se ocupa de la salud mundial? Respondé con la sigla.", "¿La ONU gobierna a los países? Respondé sí o no."], "respuestas_carpeta": [["mercosur", "el mercosur"], ["euro", "el euro"], ["oms", "la oms"], ["no"]], "soluciones": {"incompleto": "Mercosur. OMS.", "solo": "Por ejemplo: trigo; se pagan menos impuestos.", "carpeta": ["Mercosur.", "El euro.", "OMS.", "No."]}}, "4": {"objetivo": "Vas a explicar qué es la soberanía y cómo se divide el territorio de un Estado, incluido el mar.", "vas_a_ver": ["Soberanía", "Las partes del territorio", "El mar argentino", "Malvinas y Antártida"], "secciones": [{"etapa": 1, "titulo": "Soberanía y territorio", "bloques": [{"tipo": "definicion", "titulo": "Soberanía", "texto": "Poder de un Estado para decidir y hacer cumplir sus leyes en su territorio."}, {"tipo": "tabla", "titulo": "El territorio", "columnas": ["Parte", "Qué incluye"], "filas": [["Terrestre", "Suelo y subsuelo"], ["Marítimo", "El mar junto a la costa"], ["Aéreo", "El espacio sobre la tierra y el mar"]], "iguales": true}]}, {"etapa": 1, "titulo": "El mar argentino", "bloques": [{"tipo": "imagen", "imagen_tipo": "diagrama", "titulo": "Las zonas del mar", "texto": "Distancias medidas desde la costa, en millas marinas (1 milla ≈ 1852 m).", "imagen_descripcion": "Franjas desde la costa: mar territorial, zona económica exclusiva y plataforma continental.", "imagen_fuente": "Dibujo propio (matplotlib).", "png_base64": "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"}, {"tipo": "tabla", "titulo": "Zonas", "columnas": ["Zona", "Hasta", "Derechos"], "filas": [["Mar territorial", "12 millas", "Soberanía total"], ["Zona económica exclusiva", "200 millas", "Solo Argentina explota pesca y petróleo; otros barcos pueden pasar"], ["Plataforma continental", "350 millas", "Uso del lecho y del subsuelo"]], "iguales": true}]}, {"etapa": 2, "titulo": "Reclamos", "bloques": [{"tipo": "parrafo", "texto": "Las <b>islas Malvinas</b> están ocupadas por el Reino Unido desde 1833; Argentina reclama su soberanía por vía diplomática. En la <b>Antártida</b>, Argentina y otros seis países tienen reclamos, pero el <b>Tratado Antártico</b> los dejó en suspenso: se usa solo para la ciencia y la paz."}]}], "ejemplo_completo": {"titulo": "razonar", "planteo": "Un barco pesquero extranjero navega a 100 millas de la costa argentina. ¿Puede pescar?", "pasos": ["100 millas está dentro de la zona económica exclusiva (hasta 200).", "Puede navegar.", "No puede pescar sin permiso: los recursos son de Argentina."]}, "ejemplo_incompleto": {"titulo": "completar", "planteo": "Completá.", "pasos": ["El mar territorial llega hasta las ___ millas.", "El tratado que dejó en suspenso los reclamos en la Antártida es el Tratado ___ ."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Explicá con tus palabras la diferencia entre mar territorial y zona económica exclusiva."}, "tip": {"titulo": "Doce y doscientos", "texto": "12 millas: soberanía total. 200 millas: los recursos son nuestros, pero se puede pasar."}, "ojo": ["Creer que el territorio termina en la costa.", "Pensar que en la zona económica exclusiva no puede pasar ningún barco."], "resumen": [{"titulo": "Soberanía", "texto": "Poder sobre el territorio."}, {"titulo": "Territorio", "texto": "Terrestre, marítimo, aéreo."}, {"titulo": "Mar", "texto": "12 y 200 millas."}, {"titulo": "Reclamos", "texto": "Malvinas y Antártida."}], "glosario": [{"palabra": "Soberanía", "significado": "Poder de un Estado sobre su territorio."}, {"palabra": "Mar territorial", "significado": "Franja de 12 millas con soberanía total."}, {"palabra": "Zona económica exclusiva", "significado": "Franja de hasta 200 millas donde el Estado explota los recursos."}], "carpeta": ["¿Hasta cuántas millas llega el mar territorial? Respondé solo el número.", "¿Hasta cuántas millas llega la zona económica exclusiva? Respondé solo el número.", "¿Qué país ocupa las islas Malvinas?", "¿Para qué se puede usar la Antártida según el tratado: ciencia o minería?"], "respuestas_carpeta": [["12"], ["200"], ["reino unido", "el reino unido", "inglaterra", "gran bretaña"], ["ciencia", "la ciencia"]], "soluciones": {"incompleto": "12. Antártico.", "solo": "El mar territorial tiene soberanía total; en la zona económica solo los recursos son exclusivos.", "carpeta": ["12.", "200.", "El Reino Unido.", "Ciencia."]}}}, "act": {"1": [{"t": "matching", "p": "Uní cada océano con su ubicación.", "o": {"izquierda": ["Pacífico", "Atlántico", "Índico"], "derecha": ["El más grande, junto a Asia y Oceanía", "Baña la costa argentina", "Entre África, Asia y Oceanía"]}, "r": {"pares": {"Pacífico": "El más grande, junto a Asia y Oceanía", "Atlántico": "Baña la costa argentina", "Índico": "Entre África, Asia y Oceanía"}}, "e": "Cinco océanos; tres grandes."}, {"t": "multiple_choice", "p": "¿Qué necesita una organización para ser un Estado?", "o": ["Territorio, población, gobierno y reconocimiento", "Solo una bandera", "Solo un idioma propio", "Estar en un continente grande"], "r": {"correcta": "Territorio, población, gobierno y reconocimiento"}, "e": "Son los elementos del Estado."}], "2": [{"t": "classify", "p": "¿Límite o frontera?", "o": {"elementos": ["Una línea en el mapa", "Gente que cruza a comprar", "Ciudades a ambos lados", "El centro de un río"], "categorias": ["Límite", "Frontera"]}, "r": {"categorias": {"Una línea en el mapa": "Límite", "Gente que cruza a comprar": "Frontera", "Ciudades a ambos lados": "Frontera", "El centro de un río": "Límite"}}, "e": "Límite: línea. Frontera: zona."}, {"t": "multiple_choice", "p": "¿Cómo se separó Sudán del Sur de Sudán?", "o": ["Por una votación de su población", "Por una compra de territorio", "Por un terremoto", "Por decisión de la OMS"], "r": {"correcta": "Por una votación de su población"}, "e": "Votó la independencia."}], "3": [{"t": "classify", "p": "¿Bloque regional u organismo internacional?", "o": {"elementos": ["Mercosur", "ONU", "Unión Europea", "OMS"], "categorias": ["Bloque regional", "Organismo internacional"]}, "r": {"categorias": {"Mercosur": "Bloque regional", "ONU": "Organismo internacional", "Unión Europea": "Bloque regional", "OMS": "Organismo internacional"}}, "e": "Bloque: vecinos que comercian; organismo: un tema mundial."}, {"t": "multiple_choice", "p": "¿Qué países fundaron el Mercosur?", "o": ["Argentina, Brasil, Paraguay y Uruguay", "Argentina, Chile, Perú y Bolivia", "Brasil, México y Colombia", "Argentina y Estados Unidos"], "r": {"correcta": "Argentina, Brasil, Paraguay y Uruguay"}, "e": "Bolivia se sumó después."}], "4": [{"t": "matching", "p": "Uní cada zona del mar con su distancia.", "o": {"izquierda": ["Mar territorial", "Zona económica exclusiva", "Plataforma continental"], "derecha": ["12 millas", "200 millas", "350 millas"]}, "r": {"pares": {"Mar territorial": "12 millas", "Zona económica exclusiva": "200 millas", "Plataforma continental": "350 millas"}}, "e": "Se miden desde la costa."}, {"t": "multiple_choice", "p": "¿Qué dispuso el Tratado Antártico?", "o": ["Usar la Antártida solo para ciencia y paz", "Repartir la Antártida entre siete países", "Dársela a la ONU para explotar petróleo", "Que la Antártida sea de Argentina"], "r": {"correcta": "Usar la Antártida solo para ciencia y paz"}, "e": "Los reclamos quedaron en suspenso."}], "5": [{"t": "multiple_choice", "p": "Relámpago. El océano más grande es el…", "o": ["Pacífico", "Atlántico", "Índico"], "r": {"correcta": "Pacífico"}, "e": "Entran todos los continentes.", "tiempo": 20}, {"t": "multiple_choice", "p": "Relámpago. La línea que separa dos Estados es el…", "o": ["Límite", "Frontera", "Paralelo"], "r": {"correcta": "Límite"}, "e": "La frontera es una zona.", "tiempo": 20}, {"t": "multiple_choice", "p": "Relámpago. La UNESCO se ocupa de…", "o": ["Educación y cultura", "Salud", "Comercio"], "r": {"correcta": "Educación y cultura"}, "e": "Y ciencia.", "tiempo": 20}, {"t": "multiple_choice", "p": "Relámpago. El mar territorial llega a…", "o": ["12 millas", "200 millas", "1000 millas"], "r": {"correcta": "12 millas"}, "e": "Soberanía total.", "tiempo": 20}]}, "examen": [[1, {"t": "multiple_choice", "p": "¿Cuál es el continente más poblado?", "o": ["Asia", "América", "Europa", "África"], "r": {"correcta": "Asia"}, "e": "Más de la mitad de la humanidad."}], [1, {"t": "multiple_choice", "p": "¿Qué océano baña la costa argentina?", "o": ["Atlántico", "Pacífico", "Índico", "Glacial Ártico"], "r": {"correcta": "Atlántico"}, "e": "Al este del país."}], [1, {"t": "true_false", "p": "La Antártida tiene países con población permanente.", "o": ["Verdadero", "Falso"], "r": {"correcta": "Falso"}, "e": "No tiene países ni población permanente."}], [2, {"t": "multiple_choice", "p": "¿Qué pasó con la Unión Soviética?", "o": ["Se disolvió en 15 Estados", "Se unió a la Unión Europea", "Se convirtió en Sudán del Sur", "Nada, sigue igual"], "r": {"correcta": "Se disolvió en 15 Estados"}, "e": "Entre ellos Rusia y Ucrania."}], [2, {"t": "true_false", "p": "Límite y frontera significan lo mismo.", "o": ["Verdadero", "Falso"], "r": {"correcta": "Falso"}, "e": "El límite es una línea; la frontera, una zona."}], [2, {"t": "multiple_choice", "p": "¿Cuál NO es una causa de cambio de fronteras?", "o": ["Un cambio de estación", "Una guerra", "Una independencia", "Un acuerdo entre Estados"], "r": {"correcta": "Un cambio de estación"}, "e": "Las estaciones no mueven límites."}], [3, {"t": "multiple_choice", "p": "La Unión Europea es…", "o": ["Un bloque regional", "Un organismo de salud", "Un país", "Un continente"], "r": {"correcta": "Un bloque regional"}, "e": "27 países europeos."}], [3, {"t": "multiple_choice", "p": "¿Qué hace la ONU?", "o": ["Coordina la cooperación y la paz entre Estados", "Gobierna a todos los países", "Fabrica la moneda euro", "Organiza el Mercosur"], "r": {"correcta": "Coordina la cooperación y la paz entre Estados"}, "e": "No es un gobierno mundial."}], [3, {"t": "true_false", "p": "Bolivia es miembro pleno del Mercosur.", "o": ["Verdadero", "Falso"], "r": {"correcta": "Verdadero"}, "e": "Se sumó a los cuatro fundadores."}], [4, {"t": "multiple_choice", "p": "¿Qué es la soberanía?", "o": ["El poder de un Estado sobre su territorio", "Un tipo de mapa", "Un bloque comercial", "Una zona del mar"], "r": {"correcta": "El poder de un Estado sobre su territorio"}, "e": "Ahí rigen sus leyes."}], [4, {"t": "numeric", "p": "Un barco está a 150 millas de la costa argentina. ¿Hasta cuántas millas llega la zona económica exclusiva?", "o": {}, "r": {"acepta": [200]}, "e": "Está dentro: llega hasta 200."}], [4, {"t": "multiple_choice", "p": "Las partes del territorio de un Estado son…", "o": ["Terrestre, marítima y aérea", "Norte, sur, este y oeste", "Urbana y rural", "Continental y oceánica solamente"], "r": {"correcta": "Terrestre, marítima y aérea"}, "e": "El aire también es territorio."}], [4, {"t": "true_false", "p": "Las islas Malvinas están ocupadas por el Reino Unido y Argentina reclama su soberanía.", "o": ["Verdadero", "Falso"], "r": {"correcta": "Verdadero"}, "e": "Por vía diplomática."}]]}
+{
+ "subject_id": "a5f9b6fc-7f3b-4743-977d-da7f4f3a37bb",
+ "tema": 3,
+ "practica": "Práctica general: el mapa político del mundo",
+ "examen_titulo": "Nivel jefe: el mapa político del mundo",
+ "niveles": {
+  "1": {
+   "objetivo": "Vas a reconocer continentes, océanos y Estados en el mapa del mundo.",
+   "vas_a_ver": [
+    "Los continentes",
+    "Los océanos",
+    "Qué es un Estado",
+    "Grandes y chicos"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Continentes",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Las tierras emergidas se agrupan en seis continentes: <b>América, Europa, África, Asia, Oceanía y la Antártida</b>. La Antártida no tiene países ni población permanente."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "diagrama",
+       "titulo": "Superficie de los continentes",
+       "texto": "Asia y América son los más grandes.",
+       "imagen_descripcion": "Barras con la superficie de cada continente en millones de kilómetros cuadrados.",
+       "imagen_fuente": "Dibujo propio (matplotlib).",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Océanos",
+     "bloques": [
+      {
+       "tipo": "tabla",
+       "titulo": "Los cinco océanos",
+       "columnas": [
+        "Océano",
+        "Ubicación"
+       ],
+       "filas": [
+        [
+         "Pacífico",
+         "El más grande: entre América, Asia y Oceanía"
+        ],
+        [
+         "Atlántico",
+         "Entre América, Europa y África; baña la costa argentina"
+        ],
+        [
+         "Índico",
+         "Entre África, Asia y Oceanía"
+        ],
+        [
+         "Glacial Ártico",
+         "Alrededor del polo norte"
+        ],
+        [
+         "Glacial Antártico",
+         "Rodea la Antártida"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "El Estado",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Estado",
+       "texto": "Organización con territorio, población, gobierno propio y soberanía reconocida por otros Estados."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "La ONU reúne a <b>193</b> Estados. El más grande es Rusia (unos 17 millones de km²) y el más chico, el Vaticano (menos de medio km²). Asia es el continente con más población: ahí vive más de la mitad de la humanidad."
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "razonar",
+    "planteo": "¿Por qué decir \"viajó a África\" no dice a qué país fue?",
+    "pasos": [
+     "África es un continente.",
+     "Tiene 54 Estados, muy distintos entre sí.",
+     "Para saber a dónde fue hay que nombrar el país: por ejemplo, Kenia o Marruecos."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "completar",
+    "planteo": "Completá.",
+    "pasos": [
+     "El océano más grande es el ___ .",
+     "El continente más poblado es ___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "En un planisferio político, ubicá tres países de tres continentes distintos y anotá el océano más cercano a cada uno."
+   },
+   "tip": {
+    "titulo": "Continente no es país",
+    "texto": "Un continente es una gran masa de tierra; un Estado es una organización política. Un continente tiene muchos Estados."
+   },
+   "ojo": [
+    "Llamar país a un continente.",
+    "Olvidar la Antártida o los océanos glaciales."
+   ],
+   "resumen": [
+    {
+     "titulo": "Continentes",
+     "texto": "Seis, con la Antártida."
+    },
+    {
+     "titulo": "Océanos",
+     "texto": "Cinco; el mayor, el Pacífico."
+    },
+    {
+     "titulo": "Estado",
+     "texto": "Territorio, población, gobierno."
+    },
+    {
+     "titulo": "ONU",
+     "texto": "193 Estados."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Continente",
+     "significado": "Gran masa de tierra emergida."
+    },
+    {
+     "palabra": "Océano",
+     "significado": "Gran masa de agua salada entre continentes."
+    },
+    {
+     "palabra": "Estado",
+     "significado": "Organización política con territorio, población y gobierno."
+    }
+   ],
+   "carpeta": [
+    "Un barco sale de Brasil y navega hacia el este hasta llegar a la costa de África. ¿Qué océano cruza?",
+    "Un territorio tiene habitantes y límites, pero otro país decide sus leyes. ¿Le falta soberanía o población?",
+    "Ana escribió que cuando asume un nuevo presidente aparece un nuevo Estado. ¿Qué es lo que en realidad cambia?",
+    "Un mapa del aula pinta cada país de un color y marca las capitales. ¿Es un mapa político o físico?"
+   ],
+   "respuestas_carpeta": [
+    [
+     "atlantico",
+     "atlántico",
+     "el atlantico",
+     "el atlántico"
+    ],
+    [
+     "soberania",
+     "soberanía",
+     "la soberania",
+     "la soberanía"
+    ],
+    [
+     "el gobierno",
+     "gobierno"
+    ],
+    [
+     "politico",
+     "político",
+     "mapa politico",
+     "mapa político"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "Pacífico. Asia.",
+    "solo": "Respuesta personal.",
+    "carpeta": [
+     "El océano Atlántico.",
+     "Le falta soberanía.",
+     "Cambia el gobierno.",
+     "Es un mapa político."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Ubicar los continentes",
+      "ejemplo": {
+       "motor": "coordenadas",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿El continente tiene la mayor parte al norte o al sur del Ecuador?",
+        "items": [
+         [
+          "Europa",
+          0
+         ],
+         [
+          "América del Norte",
+          0
+         ],
+         [
+          "Asia",
+          0
+         ],
+         [
+          "Oceanía",
+          1
+         ],
+         [
+          "Antártida",
+          1
+         ],
+         [
+          "América del Sur",
+          1
+         ]
+        ],
+        "cajas": [
+         "Norte",
+         "Sur"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Continente",
+        "texto": "Es una gran extensión de tierra emergida que se distingue de otras por su ubicación, sus límites naturales y su historia."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En un planisferio los continentes se ubican usando referencias como el Ecuador y el meridiano de Greenwich. Con esas dos líneas podemos decir si un lugar está al norte o al sur, y al este o al oeste, aunque nunca hayamos estado allí."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Ecuador: norte y sur.",
+         "Greenwich: este y oeste."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Los océanos conectan",
+      "ejemplo": {
+       "motor": "recorrido",
+       "p": {
+        "items": [
+         {
+          "nombre": "Una vuelta por los océanos",
+          "ficha": "⛵",
+          "est": [
+           [
+            "Atlántico",
+            "🌊",
+            "separa América de Europa y África",
+            "en el Atlántico"
+           ],
+           [
+            "Índico",
+            "🐠",
+            "baña África, Asia y Oceanía",
+            "en el Índico"
+           ],
+           [
+            "Pacífico",
+            "🐋",
+            "es el más extenso y llega hasta América",
+            "en el Pacífico"
+           ],
+           [
+            "Glacial Ártico",
+            "🧊",
+            "rodea la zona del polo norte",
+            "en el Ártico"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada océano con una pista.",
+        "items": [
+         {
+          "pares": [
+           [
+            "Pacífico",
+            "El de mayor superficie"
+           ],
+           [
+            "Atlántico",
+            "Entre América y África"
+           ],
+           [
+            "Índico",
+            "Al sur de Asia"
+           ],
+           [
+            "Glacial Ártico",
+            "Alrededor del polo norte"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Océano",
+        "texto": "Es una enorme masa de agua salada que separa continentes y que se comunica con las demás masas oceánicas."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Aunque tengan nombres distintos, las aguas oceánicas están conectadas entre sí. Por eso los barcos pueden unir puertos muy lejanos, y gran parte de las mercaderías que se intercambian entre países viaja por mar durante varias semanas."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Aguas conectadas.",
+         "Rutas para el comercio."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Estados en el mapa",
+      "ejemplo": {
+       "motor": "grafico",
+       "p": {
+        "items": [
+         {
+          "nombre": "Miembros de las Naciones Unidas",
+          "x": "años desde 1900",
+          "y": "Estados miembros",
+          "series": [
+           {
+            "n": "miembros",
+            "pts": [
+             [
+              45,
+              51
+             ],
+             [
+              55,
+              76
+             ],
+             [
+              65,
+              117
+             ],
+             [
+              75,
+              144
+             ],
+             [
+              92,
+              179
+             ],
+             [
+              111,
+              193
+             ]
+            ]
+           }
+          ],
+          "marcas": [],
+          "cierre": "El 45 es 1945 y el 111 es 2011: la organización pasó de 51 a 193 miembros."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí la respuesta correcta.",
+        "items": [
+         {
+          "cons": "Un territorio tiene población, pero depende del gobierno de otro país. ¿Es un Estado soberano?",
+          "ops": [
+           "No, porque le falta decidir por sí mismo",
+           "Sí, porque vive gente",
+           "Sí, porque aparece en un mapa"
+          ],
+          "ayuda": "Pensá en quién decide."
+         },
+         {
+          "cons": "¿Qué muestra principalmente un mapa político?",
+          "ops": [
+           "Estados, límites y capitales",
+           "La altura de las montañas",
+           "Los tipos de suelo"
+          ],
+          "ayuda": "Son divisiones hechas por las sociedades."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Estado",
+        "texto": "Es una organización política que tiene un territorio, una población, un gobierno propio y capacidad para decidir sin depender de otro."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "No es lo mismo Estado que gobierno: las autoridades cambian cada cierto tiempo, mientras que el Estado permanece. La cantidad de miembros de las Naciones Unidas creció mucho porque numerosos territorios dejaron de ser colonias y se independizaron."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "El gobierno cambia.",
+         "El Estado permanece."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Planisferio",
+      "definicion": "Es un mapa que representa toda la superficie de la Tierra sobre una hoja plana.",
+      "ejemplo": "un mapamundi del aula"
+     },
+     {
+      "concepto": "Capital",
+      "definicion": "Es la ciudad donde tienen su sede las principales autoridades de un Estado.",
+      "ejemplo": "Lima, en Perú"
+     },
+     {
+      "concepto": "Colonia",
+      "definicion": "Es un territorio que está gobernado por otro Estado y no decide por sí mismo.",
+      "ejemplo": "India antes de 1947"
+     },
+     {
+      "concepto": "Mapa político",
+      "definicion": "Es el que muestra las divisiones entre Estados, sus nombres y sus ciudades principales.",
+      "ejemplo": "países de África coloreados"
+     }
+    ]
+   },
+   "carpeta_nivel": [
+    "aplicar",
+    "analizar",
+    "error",
+    "aplicar"
+   ]
+  },
+  "2": {
+   "objetivo": "Vas a explicar por qué el mapa político cambia y a distinguir límite de frontera.",
+   "vas_a_ver": [
+    "El país más nuevo",
+    "Grandes cambios",
+    "Por qué cambian las fronteras",
+    "Límite y frontera"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Un mapa que cambia",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "El mapa político no es fijo. <b>Sudán del Sur</b> se separó de Sudán en 2011, después de que su población votara la independencia: es el país más nuevo reconocido por la ONU."
+      },
+      {
+       "tipo": "tabla",
+       "titulo": "Algunos cambios",
+       "columnas": [
+        "Año",
+        "Cambio"
+       ],
+       "filas": [
+        [
+         "1991",
+         "Se disuelve la Unión Soviética: surgen 15 Estados, como Rusia y Ucrania"
+        ],
+        [
+         "Década de 1990",
+         "Yugoslavia se divide entre guerras: Serbia, Croacia y otros"
+        ],
+        [
+         "1993",
+         "Checoslovaquia se separa en paz: República Checa y Eslovaquia"
+        ],
+        [
+         "2011",
+         "Nace Sudán del Sur"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Causas",
+     "bloques": [
+      {
+       "tipo": "tabla",
+       "titulo": "Por qué cambian las fronteras",
+       "columnas": [
+        "Causa",
+        "Ejemplo"
+       ],
+       "filas": [
+        [
+         "Independencia",
+         "Un pueblo deja de depender de otro Estado"
+        ],
+        [
+         "Guerra",
+         "Un conflicto mueve los límites por la fuerza"
+        ],
+        [
+         "Acuerdo",
+         "Dos Estados fijan o corrigen su límite"
+        ],
+        [
+         "Votación",
+         "La población decide, como en Sudán del Sur"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Límite y frontera",
+     "bloques": [
+      {
+       "tipo": "tabla",
+       "titulo": "No son lo mismo",
+       "columnas": [
+        "",
+        "Límite",
+        "Frontera"
+       ],
+       "filas": [
+        [
+         "Qué es",
+         "Una línea",
+         "Una zona"
+        ],
+        [
+         "Dónde se ve",
+         "En el mapa",
+         "En la vida diaria"
+        ],
+        [
+         "Ejemplo",
+         "El río Uruguay entre Argentina y Uruguay",
+         "Concordia y Salto, con gente que cruza todos los días"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "razonar",
+    "planteo": "Un mapa de la década de 1980 muestra la Unión Soviética. ¿Está mal?",
+    "pasos": [
+     "En ese momento la Unión Soviética existía.",
+     "El mapa era correcto para su época.",
+     "Hoy está desactualizado: en su lugar hay 15 Estados."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "completar",
+    "planteo": "Completá.",
+    "pasos": [
+     "La línea que separa dos Estados se llama ___ .",
+     "El país más nuevo reconocido por la ONU es ___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Buscá un límite internacional de Argentina que sea un río y nombrá dos ciudades de la frontera, una de cada lado."
+   },
+   "tip": {
+    "titulo": "Mirá la fecha del mapa",
+    "texto": "Antes de usar un mapa político, fijate de cuándo es: los países y sus nombres cambian."
+   },
+   "ojo": [
+    "Creer que el mapa político es fijo.",
+    "Usar límite y frontera como sinónimos."
+   ],
+   "resumen": [
+    {
+     "titulo": "Mapa vivo",
+     "texto": "Las fronteras cambian."
+    },
+    {
+     "titulo": "Causas",
+     "texto": "Independencias, guerras, acuerdos, votos."
+    },
+    {
+     "titulo": "Límite",
+     "texto": "Línea."
+    },
+    {
+     "titulo": "Frontera",
+     "texto": "Zona."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Límite",
+     "significado": "Línea que separa dos Estados."
+    },
+    {
+     "palabra": "Frontera",
+     "significado": "Zona a ambos lados del límite."
+    },
+    {
+     "palabra": "Independencia",
+     "significado": "Momento en que un pueblo forma su propio Estado."
+    }
+   ],
+   "carpeta": [
+    "Un atlas muestra la Unión Soviética como un solo país. ¿El atlas es anterior o posterior a 1991?",
+    "En 1990 dos Estados alemanes pasaron a formar uno solo. ¿Fue una unión o una división?",
+    "Dos ciudades separadas por un río comparten trabajos y compras todos los días. ¿Esa zona es límite o frontera?",
+    "Leo dijo que los límites entre países nunca cambian. ¿Es verdadero o falso lo que dijo?"
+   ],
+   "respuestas_carpeta": [
+    [
+     "anterior",
+     "es anterior",
+     "antes"
+    ],
+    [
+     "union",
+     "unión",
+     "una union",
+     "una unión"
+    ],
+    [
+     "frontera",
+     "la frontera",
+     "una frontera"
+    ],
+    [
+     "falso",
+     "es falso"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "Límite. Sudán del Sur.",
+    "solo": "Por ejemplo: río Uruguay; Concordia y Salto.",
+    "carpeta": [
+     "Es anterior a 1991.",
+     "Fue una unión.",
+     "Es una frontera.",
+     "Es falso: pueden cambiar."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "El mapa cambia",
+      "ejemplo": {
+       "motor": "linea_historica",
+       "p": {
+        "items": [
+         {
+          "t": "Se crean las Naciones Unidas",
+          "a": 1945,
+          "e": "🕊️"
+         },
+         {
+          "t": "India se independiza",
+          "a": 1947,
+          "e": "🇮🇳"
+         },
+         {
+          "t": "Alemania se reunifica",
+          "a": 1990,
+          "e": "🧱"
+         },
+         {
+          "t": "Se disuelve la Unión Soviética",
+          "a": 1991,
+          "e": "🗺️"
+         },
+         {
+          "t": "Nace Sudán del Sur",
+          "a": 2011,
+          "e": "🆕"
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená estos cambios del mapa, del más antiguo al más reciente.",
+        "items": [
+         {
+          "lista": [
+           "Independencia de Ghana (1957)",
+           "Reunificación de Yemen (1990)",
+           "Independencia de Timor Oriental (2002)",
+           "Montenegro se separa de Serbia (2006)"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Cambio político",
+        "texto": "Es una transformación en los Estados, sus gobiernos o sus límites que modifica la forma en que se dibuja el mapa."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Durante el siglo veinte y lo que va del actual hubo muchas transformaciones: algunos Estados se dividieron, otros se unieron y numerosas colonias alcanzaron la independencia. Por eso conviene mirar siempre de qué año es el mapa que usamos."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Mirá la fecha del mapa.",
+         "Los límites pueden cambiar."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Por qué cambia",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Cuatro caminos de cambio",
+          "cols": [
+           "Causa",
+           "Qué ocurre",
+           "Caso"
+          ],
+          "filas": [
+           [
+            "Independencia",
+            "un pueblo deja de depender de otro",
+            "Ghana"
+           ],
+           [
+            "Unión",
+            "dos Estados forman uno",
+            "Alemania"
+           ],
+           [
+            "División",
+            "un Estado se separa en varios",
+            "Checoslovaquia"
+           ],
+           [
+            "Votación",
+            "la población decide",
+            "Sudán del Sur"
+           ]
+          ],
+          "cierre": "Un mismo cambio puede combinar varias causas."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿El caso es una unión o una división de Estados?",
+        "items": [
+         [
+          "Alemania en 1990",
+          0
+         ],
+         [
+          "Yemen en 1990",
+          0
+         ],
+         [
+          "Tanzania, formada en 1964",
+          0
+         ],
+         [
+          "Checoslovaquia en 1993",
+          1
+         ],
+         [
+          "Sudán en 2011",
+          1
+         ],
+         [
+          "La Unión Soviética en 1991",
+          1
+         ]
+        ],
+        "cajas": [
+         "Unión",
+         "División"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Independencia",
+        "texto": "Es el proceso por el cual un territorio deja de depender de otro Estado y empieza a gobernarse por sí mismo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Las fronteras también pueden cambiar después de una guerra o de un acuerdo negociado entre gobiernos. En cada caso conviene preguntar quiénes participaron, qué buscaban y cómo afectó la decisión a las personas que vivían en ese lugar."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Hay varias causas.",
+         "Afecta a personas concretas."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Límite y frontera",
+      "ejemplo": {
+       "motor": "recorrido",
+       "p": {
+        "items": [
+         {
+          "nombre": "Cruzar de un país a otro",
+          "ficha": "🚌",
+          "est": [
+           [
+            "Ciudad de salida",
+            "🏘️",
+            "la gente vive cerca del paso y cruza seguido",
+            "en la ciudad de salida"
+           ],
+           [
+            "Control de salida",
+            "🛂",
+            "las autoridades revisan los documentos",
+            "en el primer control"
+           ],
+           [
+            "El límite",
+            "📍",
+            "es la línea que separa los dos Estados, por ejemplo en un río",
+            "sobre la línea del límite"
+           ],
+           [
+            "Control de ingreso",
+            "🛃",
+            "el otro Estado aplica sus propias reglas",
+            "en el segundo control"
+           ],
+           [
+            "Ciudad de llegada",
+            "🏙️",
+            "toda la zona comparte vínculos: es la frontera",
+            "en la ciudad de llegada"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená lo que pasa al cruzar de un país a otro.",
+        "items": [
+         {
+          "lista": [
+           "Salida desde la ciudad",
+           "Control del país que se deja",
+           "Cruce de la línea del límite",
+           "Control del país al que se entra",
+           "Llegada a la otra ciudad"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Límite",
+        "texto": "Es la línea establecida por acuerdos o decisiones que indica hasta dónde llega el territorio de cada Estado."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La frontera, en cambio, es una zona ancha ubicada a los dos lados de esa línea. Allí las personas suelen compartir trabajos, comercios, idiomas y costumbres, y por eso la vida cotidiana muestra relaciones que el trazo del mapa no alcanza a contar."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Límite: una línea.",
+         "Frontera: una zona."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Tratado",
+      "definicion": "Es un acuerdo escrito entre Estados que establece compromisos que ambas partes deben respetar.",
+      "ejemplo": "uno que fija un límite"
+     },
+     {
+      "concepto": "Frontera viva",
+      "definicion": "Es una zona de contacto donde las poblaciones de ambos lados se relacionan todos los días.",
+      "ejemplo": "dos ciudades unidas por puente"
+     },
+     {
+      "concepto": "Plebiscito",
+      "definicion": "Es una votación en la que la población responde sobre una decisión muy importante.",
+      "ejemplo": "Sudán del Sur en 2011"
+     },
+     {
+      "concepto": "Límite natural",
+      "definicion": "Es el que sigue un elemento del relieve o un curso de agua.",
+      "ejemplo": "un río entre dos países"
+     }
+    ]
+   },
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
+   ]
+  },
+  "3": {
+   "objetivo": "Vas a distinguir bloques regionales de organismos internacionales.",
+   "vas_a_ver": [
+    "Qué es un bloque",
+    "El Mercosur",
+    "Bloques del mundo",
+    "Organismos internacionales"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Bloques regionales",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Bloque regional",
+       "texto": "Grupo de países, casi siempre vecinos, que acuerdan comerciar con menos trabas y cooperar."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "El <b>Mercosur</b> lo fundaron Argentina, Brasil, Paraguay y Uruguay; Bolivia es miembro pleno. Gracias a los acuerdos, entre estos países se puede viajar con el documento de identidad."
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Bloques del mundo",
+     "bloques": [
+      {
+       "tipo": "tabla",
+       "titulo": "Bloques",
+       "columnas": [
+        "Bloque",
+        "Región",
+        "Dato"
+       ],
+       "filas": [
+        [
+         "Mercosur",
+         "América del Sur",
+         "Se viaja con DNI"
+        ],
+        [
+         "Unión Europea",
+         "Europa",
+         "27 países; muchos usan el euro"
+        ],
+        [
+         "T-MEC",
+         "América del Norte",
+         "Canadá, Estados Unidos y México"
+        ],
+        [
+         "ASEAN",
+         "Sudeste de Asia",
+         "10 países"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Organismos internacionales",
+     "bloques": [
+      {
+       "tipo": "tabla",
+       "titulo": "Organismos",
+       "columnas": [
+        "Organismo",
+        "Tema"
+       ],
+       "filas": [
+        [
+         "ONU",
+         "Paz y cooperación; 193 Estados"
+        ],
+        [
+         "OMS",
+         "Salud mundial"
+        ],
+        [
+         "UNESCO",
+         "Educación, ciencia y cultura; Patrimonio de la Humanidad"
+        ],
+        [
+         "OEA",
+         "Países de América"
+        ]
+       ],
+       "iguales": true
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Un organismo internacional <b>no gobierna</b> a los países: coordina, recomienda y organiza acuerdos. Cada Estado decide."
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "clasificar",
+    "planteo": "¿La UNESCO es un bloque regional o un organismo internacional?",
+    "pasos": [
+     "No reúne solo a países vecinos.",
+     "No tiene como objetivo principal el comercio.",
+     "Trata un tema (educación y cultura) para todo el mundo: es un organismo internacional."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "completar",
+    "planteo": "Completá.",
+    "pasos": [
+     "El bloque regional de Argentina es el ___ .",
+     "El organismo de la salud mundial es la ___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Nombrá un producto que Argentina le venda a Brasil y explicá en una oración por qué el Mercosur lo hace más fácil."
+   },
+   "tip": {
+    "titulo": "Bloque u organismo",
+    "texto": "Bloque: países vecinos que comercian. Organismo: un tema para todo el mundo."
+   },
+   "ojo": [
+    "Creer que la ONU es un gobierno mundial.",
+    "Confundir bloque con organismo."
+   ],
+   "resumen": [
+    {
+     "titulo": "Bloque",
+     "texto": "Vecinos que acuerdan."
+    },
+    {
+     "titulo": "Mercosur",
+     "texto": "Nuestro bloque."
+    },
+    {
+     "titulo": "Unión Europea",
+     "texto": "El más integrado."
+    },
+    {
+     "titulo": "Organismos",
+     "texto": "ONU, OMS, UNESCO, OEA."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Bloque regional",
+     "significado": "Grupo de países vecinos con acuerdos comerciales."
+    },
+    {
+     "palabra": "Organismo internacional",
+     "significado": "Institución formada por Estados para un tema común."
+    },
+    {
+     "palabra": "Integración",
+     "significado": "Proceso por el que países unen reglas y mercados."
+    }
+   ],
+   "carpeta": [
+    "Una empresa vende a un país de su mismo bloque y paga menos impuesto de ingreso. ¿Cómo se llama ese impuesto?",
+    "Hay que coordinar entre muchos países la respuesta ante una epidemia. ¿Qué organismo se ocupa especialmente? Escribí la sigla.",
+    "Un gobierno firmó un tratado, pero su Congreso todavía no lo aprobó. ¿Qué acto final lo confirma como obligatorio para el Estado?",
+    "Mía escribió que las Naciones Unidas son el gobierno que manda sobre todos los países. ¿Es verdadero o falso?"
+   ],
+   "respuestas_carpeta": [
+    [
+     "arancel",
+     "el arancel"
+    ],
+    [
+     "oms",
+     "la oms"
+    ],
+    [
+     "ratificacion",
+     "ratificación",
+     "la ratificacion",
+     "la ratificación"
+    ],
+    [
+     "falso",
+     "es falso"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "Mercosur. OMS.",
+    "solo": "Por ejemplo: trigo; se pagan menos impuestos.",
+    "carpeta": [
+     "Se llama arancel.",
+     "La OMS.",
+     "La ratificación.",
+     "Es falso: coordinan, no gobiernan."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Bloques regionales",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Cuatro bloques",
+          "raiz": "Bloques regionales",
+          "ramas": [
+           [
+            "Mercosur",
+            [
+             "América del Sur"
+            ],
+            "Facilita el <b>comercio</b> entre sus miembros."
+           ],
+           [
+            "Unión Europea",
+            [
+             "Europa"
+            ],
+            "Muchos de sus miembros usan el <b>euro</b>."
+           ],
+           [
+            "T-MEC",
+            [
+             "América del Norte"
+            ],
+            "Reúne a <b>tres países</b>."
+           ],
+           [
+            "ASEAN",
+            [
+             "Sudeste de Asia"
+            ],
+            "Promueve la <b>cooperación regional</b>."
+           ]
+          ],
+          "cierre": "Cada bloque tiene reglas y alcances propios."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada bloque con su región.",
+        "items": [
+         {
+          "pares": [
+           [
+            "Mercosur",
+            "América del Sur"
+           ],
+           [
+            "Unión Europea",
+            "Europa"
+           ],
+           [
+            "T-MEC",
+            "América del Norte"
+           ],
+           [
+            "ASEAN",
+            "Sudeste asiático"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Bloque regional",
+        "texto": "Es un grupo de países que acuerdan cooperar y reducir trabas, en especial para comerciar entre ellos."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Pertenecer a un bloque puede facilitar la venta de productos, los viajes o los estudios, pero también obliga a negociar decisiones con otros. Cada acuerdo es diferente, así que no todos llegan al mismo grado de integración ni comparten una moneda."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Acuerdos entre países.",
+         "No todos se integran igual."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Organismos internacionales",
+      "ejemplo": {
+       "motor": "linea_historica",
+       "p": {
+        "items": [
+         {
+          "t": "ONU y UNESCO",
+          "a": 1945,
+          "e": "🕊️"
+         },
+         {
+          "t": "OMS y OEA",
+          "a": 1948,
+          "e": "🏥"
+         },
+         {
+          "t": "Tratado que crea el Mercosur",
+          "a": 1991,
+          "e": "🤝"
+         },
+         {
+          "t": "Tratado que crea la Unión Europea",
+          "a": 1992,
+          "e": "🇪🇺"
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "¿Qué organismo se ocupa especialmente de cada asunto?",
+        "items": [
+         {
+          "cons": "Coordinar acciones ante una epidemia.",
+          "ops": [
+           "OMS",
+           "UNESCO",
+           "Mercosur"
+          ],
+          "ayuda": "Es el de la salud."
+         },
+         {
+          "cons": "Proteger el Patrimonio de la Humanidad.",
+          "ops": [
+           "UNESCO",
+           "OMS",
+           "ASEAN"
+          ],
+          "ayuda": "Trabaja en educación y cultura."
+         },
+         {
+          "cons": "Reunir a Estados de América para dialogar.",
+          "ops": [
+           "OEA",
+           "Unión Europea",
+           "ASEAN"
+          ],
+          "ayuda": "Su nombre menciona a los Estados americanos."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Organismo internacional",
+        "texto": "Es una institución creada por varios Estados para tratar asuntos comunes mediante reglas y espacios de diálogo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Estas instituciones no funcionan como un gobierno del mundo. Reúnen información, proponen recomendaciones y ayudan a coordinar respuestas, mientras que cada Estado conserva siempre sus propias autoridades y decide cómo participa según los compromisos que asumió."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Coordinan y recomiendan.",
+         "No gobiernan el mundo."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Cómo se logra un acuerdo",
+      "ejemplo": {
+       "motor": "recorrido",
+       "p": {
+        "items": [
+         {
+          "nombre": "El camino de un acuerdo",
+          "ficha": "📄",
+          "est": [
+           [
+            "Negociación",
+            "🗣️",
+            "representantes de cada Estado discuten el texto",
+            "texto en discusión"
+           ],
+           [
+            "Firma",
+            "✍️",
+            "los gobiernos manifiestan que están de acuerdo con ese texto",
+            "texto firmado"
+           ],
+           [
+            "Aprobación interna",
+            "🏛️",
+            "cada país lo trata según sus propias leyes",
+            "texto aprobado en el país"
+           ],
+           [
+            "Ratificación",
+            "📜",
+            "el Estado confirma que se compromete",
+            "acuerdo ratificado"
+           ],
+           [
+            "Aplicación",
+            "✅",
+            "entra en vigencia y se empieza a cumplir",
+            "acuerdo en vigencia"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená los pasos de un acuerdo.",
+        "items": [
+         {
+          "lista": [
+           "Negociación del texto",
+           "Firma de los gobiernos",
+           "Aprobación en cada país",
+           "Ratificación",
+           "Aplicación"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Ratificación",
+        "texto": "Es el acto por el cual un Estado confirma de manera formal que acepta quedar obligado por un acuerdo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Que un gobierno firme un texto no siempre alcanza para que sea obligatorio. Muchos países exigen que su poder legislativo lo apruebe antes, y recién cuando se completan los pasos previstos y entra en vigencia, los compromisos tienen que cumplirse."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Firmar es un paso.",
+         "Después se ratifica."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Integración",
+      "definicion": "Es el proceso por el cual varios países estrechan sus vínculos y coordinan decisiones.",
+      "ejemplo": "reglas comunes de comercio"
+     },
+     {
+      "concepto": "Arancel",
+      "definicion": "Es un impuesto que se cobra a un producto cuando ingresa desde otro país.",
+      "ejemplo": "pagar al importar zapatillas"
+     },
+     {
+      "concepto": "Cooperación",
+      "definicion": "Es el trabajo conjunto entre países para resolver un problema que les interesa.",
+      "ejemplo": "compartir datos de salud"
+     },
+     {
+      "concepto": "Estado miembro",
+      "definicion": "Es un país que forma parte de una organización y asume sus compromisos.",
+      "ejemplo": "Chile en la ONU"
+     }
+    ]
+   },
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
+   ]
+  },
+  "4": {
+   "objetivo": "Vas a explicar qué es la soberanía y cómo se divide el territorio de un Estado, incluido el mar.",
+   "vas_a_ver": [
+    "Soberanía",
+    "Las partes del territorio",
+    "El mar argentino",
+    "Malvinas y Antártida"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Soberanía y territorio",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Soberanía",
+       "texto": "Poder de un Estado para decidir y hacer cumplir sus leyes en su territorio."
+      },
+      {
+       "tipo": "tabla",
+       "titulo": "El territorio",
+       "columnas": [
+        "Parte",
+        "Qué incluye"
+       ],
+       "filas": [
+        [
+         "Terrestre",
+         "Suelo y subsuelo"
+        ],
+        [
+         "Marítimo",
+         "El mar junto a la costa"
+        ],
+        [
+         "Aéreo",
+         "El espacio sobre la tierra y el mar"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "El mar argentino",
+     "bloques": [
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "diagrama",
+       "titulo": "Las zonas del mar",
+       "texto": "Distancias medidas desde la costa, en millas marinas (1 milla ≈ 1852 m).",
+       "imagen_descripcion": "Franjas desde la costa: mar territorial, zona económica exclusiva y plataforma continental.",
+       "imagen_fuente": "Dibujo propio (matplotlib).",
+       "png_base64": "iVBORw0KGgoAAAANSUhEUgAAAjcAAAEABAMAAAC9kUoVAAAAMFBMVEX////s7vC81+yyx9jJsYqhscCdq7Wso5Fvo896k6hagKMvb6hOZHk4VXIrQFcaKTvD6prHAAAJ0klEQVR42u3da3QU1QEH8P/M7iQhBp0QtCWomSwEPAfEMeERobFjKgE8pMbw6Dkt1gAaqyW4KGkoyula4RwkIIsfPBXFJq09tZGmoVBEWMLySAmY6Foep7yWwWBoaEImvEKyuzP9kA2keOAkBAHJ///lzt6Znbv723ndux8uwDAMwzAMwzAMwzA3KzYVeOobtUntC5MACEpPxbmzCVJLeFnKaa99pH3xOQCSt8fi7EfMAcQpQqKK+G2Ik4VYNfHh2H7bECfjYTUWcXIPxsnD/e9K9XXiKS/S6iLqz0t+d/32aWl1Un2dENr6Tq/62h6MM0x+912bkiA2Ab3cCXKCpKMW0yKK7lISEk/jHUlOu61xxKuuDbgmwBztlRsBQPGUKToCAJCgN2gmEJy25rY+OOxXXXthUgNiXtDaXljPwwjXNwEGgN6Dtdsa5+pHjnXSDfFpDQBCsh6qDeMojWqcF0BsnrMH4+DtMjR/7gSAwMSvN1eHT7YHz23+pwHgv6fknv4oKLQXwqWa8GKPt2EYhrnBmYl73m6/u7kHSD3mMix2Ypv73hT2xqjhJx9fRqRGnEvJcNn3/9IJIXn63TnwAbDNhDCTOACAVQhoghfixrR1s8QiALvG5KQ90mO745dlFvCoDJse406w+V6IyVIl74tQeOS0b/YnA9Dhbetc9Togr60ziBPOvZkd+xOeEajRfMQJc1Qe63D/Fup7IfdALHEAAA1S1JEyACFYlgHTv7naWF//DK/FDMMwDINbZIDY3pmOdmT4r4bqm/AxW4u+xZ2beveekHtmiEMc4hCHOMQhDnGIQxyGOMQhDnGIQxziEIc4xGGIQxziEIc4xCEOcYjDEIc4xCEOcYhDHOIQhzgMcYhDHOIQhzjEIQ5xGOIQhzjEIQ5xiEMc4hCHIQ5xiEMc4hCHOMQhDkMc4hCHOMQhDnGIQxziMMQhDnGIQxziEIc4xGGIc9vjCLc4jpib++xVVue0FTO+uSY9/P6uTX3+6qbXbUXtLMJn6hU3jMX2yxCjtBuOY3o8d16lGW9bWf7NVUr4/WVda2/eEMgA7lAB2I5feYK/AuRdehGtARDVG39a+Wv8GJuF7CmKOEUBxCkKxmpIyoZjrIYByUifYn8WjnAdkJQtanZFygYkSEjKhpqOgeLUzv6qVvV0FZEl6usL7R87C+Ll+cX4sLhgyfASObJEBSI/koUSp73gI/vjrjnxTxRj9J/xyhLt5QLbx86bcs1JLJPua8YAn5ZUnQ0MrM6Wekcgc6+WFEoW0/YpA3w52xUlovc9Yto+QEw7Zzoc+kt7NYgQkbkXig2qvX5gV1qcu6rob5tTd01aVdf6yCGMLLq74Z0V7rmrioCFy9f03zXelrU3z1+m2H7aT1i2z5nasOL3G/tV/uSm4EyEWL5FCx2SD/hPA8P8NWKpx+4/rJrlNfZyvxo6EuNXIJSuNj84qsBeXq7t+IG9/mD4fDsIbMO9reVNnb0EF5T6sMhj823ZsexsY4Pt6eXO5i3mmy275EUeGzB+15PPLFuEuqUP+X3ArN9GHijUQm/WNn5x/K2am4Ej+QHdhAlIuQD65MqAKRgmAEPQQwAMAAkwxdwcQMiYDt0U2mdKXTcXsByGlNvZCTCFlH8AY3YaQPzuWEA2LNmCCbOtUgjB6A2fbFgAYBm6OLQCFgwgerfcHRybeq1nFaCIOgBtpQGcWvkeIFqyCACWYgtvdQyi7WQRYG1c6VVES4YCKMDBtxUEU7yJK72dvf5PdQOvjQTgHKEDhnzR+bWRgGWDegaqcfELmnuHZwEA5ozwdQPHtqGwXSeqS0w/djjM9Md0AMJABdjjmGHOeDzoGOgDEEx3hD+TlT0ZfR4DgumDlYkVwb6DFJjpWeLLiYAZqwsOrStNnhktW0+dHqUCoT/OcV+qBDaMcxe/8ioAbFUBoGXwGBcAa/qX47Ru4KRWZL7R7tSlI+dYihqo6QUdukctBQ6llAdqWrF2qPcIjpjbh+h+Uw/peuuZk4GaAGBuH/JV6SFlxVCvHjjzubl2iK7Dg0Mp5Z1srRowfbPzSs9HFM55P+g7vzMJPnjgDflm55UCr03P+nrUhqAv6PM4vUEErUmzXFWoaq7dNH1ByHvN08aVTMXieYUPjo9eUzHGmrDhQmYPnjbOfnnFncC8qAfecN0xz5WVH1UZxb5VhwQA2KqrVYQyUXbOxY7n/92RAaAsgAWFLiBqg6IS51L2ABsACRfGpwIp+W4eOR3iWjs6EHojxVeowsqCzXmNu826rAGpQEPGsxCfb18RKeYMvA6fP/rikR3XVvQ/rEVWVcnRVe33mJJobev1wjl3wbXgwr8XuH6zuLJldPVivbsT2kttxWOFyWL8HxTp0/BrtACJ12Mk5+ID7/NtxV8fcAvrhhtFo1aE66cKkK/beM6UDB/yx+P8WFco48LY/Gs1eQ5SriLmKjkz7LkacNj8yqYHtUf1vwMRg7KmahEAMHUGBs3ons6YnXhiN6J3p0wqi/9MBX4RFEQDGBzaDxSsHvWZXAAg0uMSVhffMiOB923VtPe1pI1a0QcOTzLgx/2Cbsp3AYAQf0+VKgCwn9whPvFh9xpKXS+/mOVyZeaV5sye6Aa+nP+FMHGnYGEPcPfi4ifdsQD65o+L3ld7y+Cc8subFFlHEXBQNwBEfA4AJiwF8G7xnwaA4DbBFFu719Dm5epERWnql2MZ8xQZQLKvZeGvZAMAglUtJ2UA+LqmyXL8+pbBMUxkJCMwKgsYNBMAnvQCoiFC6PA4ap+pYG1+9xryWVjtxNKlTmDpHADW5MlBb3WO3HahCfdG+69Hc92OW2mAfehq4C99gGHvAZACMFXR+BcSOnZyN3kRWKF0sx17358jelyOgLE/A4Ri1ESronUWD3bY5KWRhjj3k67v+dvDOTMIUppsZZ9OkoH0s+nlST/y1U6+/60OY53D496bvOfTbrYT+t5CzG/Ui50t8wArfkm8+bvjk2Pmt3TY5PR8JXJV3KKu7rmt5y125tezp7aVJzpzh21uavYOO3E0saKhX/lDlY0QZOvo7v6+UOs+A4IpNzY2hQyjvvVow8neRzsDcKUnCrGhtb4i9sSScfkN415OraxEyQ9nnT1+vrJiwnNA4wl55/c/+U8Dlk1YWjNof+WVxqMNTubOydz5jydxiEMc4hCHOAxxiEMc4hCHOMQhDnGIwxCHOMQhDnGIQxziEIchDnGIQxziEIc4xCEOcRjiEIc4xCEOcYhDHOIwxCEOcYhDHOIQhzjEIQ5DHOIQhzjEIQ5xiEMc4pCAOMQhDnGIQxziEIc4DHGIQxziEIc4xCEOcYjDEIc4xCEOwzAMwzAMwzDMdyf/A/saIv6+3YG4AAAAAElFTkSuQmCC"
+      },
+      {
+       "tipo": "tabla",
+       "titulo": "Zonas",
+       "columnas": [
+        "Zona",
+        "Hasta",
+        "Derechos"
+       ],
+       "filas": [
+        [
+         "Mar territorial",
+         "12 millas",
+         "Soberanía total"
+        ],
+        [
+         "Zona económica exclusiva",
+         "200 millas",
+         "Solo Argentina explota pesca y petróleo; otros barcos pueden pasar"
+        ],
+        [
+         "Plataforma continental",
+         "350 millas",
+         "Uso del lecho y del subsuelo"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Reclamos",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Las <b>islas Malvinas</b> están ocupadas por el Reino Unido desde 1833; Argentina reclama su soberanía por vía diplomática. En la <b>Antártida</b>, Argentina y otros seis países tienen reclamos, pero el <b>Tratado Antártico</b> los dejó en suspenso: se usa solo para la ciencia y la paz."
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "razonar",
+    "planteo": "Un barco pesquero extranjero navega a 100 millas de la costa argentina. ¿Puede pescar?",
+    "pasos": [
+     "100 millas está dentro de la zona económica exclusiva (hasta 200).",
+     "Puede navegar.",
+     "No puede pescar sin permiso: los recursos son de Argentina."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "completar",
+    "planteo": "Completá.",
+    "pasos": [
+     "El mar territorial llega hasta las ___ millas.",
+     "El tratado que dejó en suspenso los reclamos en la Antártida es el Tratado ___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Explicá con tus palabras la diferencia entre mar territorial y zona económica exclusiva."
+   },
+   "tip": {
+    "titulo": "Doce y doscientos",
+    "texto": "12 millas: soberanía total. 200 millas: los recursos son nuestros, pero se puede pasar."
+   },
+   "ojo": [
+    "Creer que el territorio termina en la costa.",
+    "Pensar que en la zona económica exclusiva no puede pasar ningún barco."
+   ],
+   "resumen": [
+    {
+     "titulo": "Soberanía",
+     "texto": "Poder sobre el territorio."
+    },
+    {
+     "titulo": "Territorio",
+     "texto": "Terrestre, marítimo, aéreo."
+    },
+    {
+     "titulo": "Mar",
+     "texto": "12 y 200 millas."
+    },
+    {
+     "titulo": "Reclamos",
+     "texto": "Malvinas y Antártida."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Soberanía",
+     "significado": "Poder de un Estado sobre su territorio."
+    },
+    {
+     "palabra": "Mar territorial",
+     "significado": "Franja de 12 millas con soberanía total."
+    },
+    {
+     "palabra": "Zona económica exclusiva",
+     "significado": "Franja de hasta 200 millas donde el Estado explota los recursos."
+    }
+   ],
+   "carpeta": [
+    "Un avión extranjero quiere pasar por encima de un país y pide permiso. ¿Qué parte del territorio va a usar?",
+    "Un barco pesquero extranjero trabaja a 100 millas de la costa. ¿En qué zona del mar está trabajando ese barco?",
+    "El mar territorial mide 12 millas y un barco está a 30 millas de la costa. ¿Cuántas millas le faltan recorrer hacia la costa para entrar en ese mar?",
+    "Tomás dijo que el Tratado Antártico repartió el continente entre los países. ¿Es verdadero o falso lo que dijo?"
+   ],
+   "respuestas_carpeta": [
+    [
+     "aereo",
+     "aéreo",
+     "el aereo",
+     "el aéreo",
+     "espacio aereo",
+     "espacio aéreo"
+    ],
+    [
+     "zona economica exclusiva",
+     "zona económica exclusiva",
+     "la zona económica exclusiva",
+     "la zona economica exclusiva"
+    ],
+    [
+     "18"
+    ],
+    [
+     "falso",
+     "es falso"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "12. Antártico.",
+    "solo": "El mar territorial tiene soberanía total; en la zona económica solo los recursos son exclusivos.",
+    "carpeta": [
+     "El espacio aéreo.",
+     "En la zona económica exclusiva.",
+     "Le faltan 18 millas.",
+     "Es falso: dejó en suspenso los reclamos."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Soberanía y territorio",
+      "ejemplo": {
+       "motor": "capas",
+       "p": {
+        "items": [
+         {
+          "nombre": "Las partes de un territorio",
+          "texto": "El territorio de un Estado incluye {{el suelo y lo que hay debajo|Terrestre|Es la parte <b>más visible</b> del territorio.}}, {{una franja de mar junto a la costa|Marítimo|Solo la tienen los Estados <b>con costa</b>.}} y {{el aire que está encima|Aéreo|Por eso los aviones necesitan <b>permiso</b>.}}."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿A qué parte del territorio corresponde?",
+        "items": [
+         [
+          "Un yacimiento bajo el suelo",
+          0
+         ],
+         [
+          "Una montaña",
+          0
+         ],
+         [
+          "La ruta de un avión sobre una ciudad",
+          1
+         ],
+         [
+          "El espacio por donde vuela un dron",
+          1
+         ],
+         [
+          "Las aguas cercanas a la costa",
+          2
+         ],
+         [
+          "Una bahía junto al puerto",
+          2
+         ]
+        ],
+        "cajas": [
+         "Terrestre",
+         "Aéreo",
+         "Marítimo"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Soberanía",
+        "texto": "Es el poder que tiene un Estado para tomar decisiones y hacer cumplir sus leyes dentro de su territorio."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Ese poder alcanza a la superficie, al subsuelo, a una parte del mar y al espacio aéreo. Aun así, los Estados firman tratados y aceptan reglas internacionales, de modo que ejercer la soberanía no significa actuar sin ningún compromiso con los demás."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Mar territorial: hasta 12 millas.",
+         "Recursos: hasta 200 millas."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Territorios en disputa",
+      "ejemplo": {
+       "motor": "linea_historica",
+       "p": {
+        "items": [
+         {
+          "t": "El Reino Unido ocupa las islas Malvinas",
+          "a": 1833,
+          "e": "🏝️"
+         },
+         {
+          "t": "Se firma el Tratado Antártico",
+          "a": 1959,
+          "e": "🐧"
+         },
+         {
+          "t": "Se firma la convención sobre el derecho del mar",
+          "a": 1982,
+          "e": "🌊"
+         },
+         {
+          "t": "Nueva Constitución argentina",
+          "a": 1994,
+          "e": "📘"
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí la respuesta correcta.",
+        "items": [
+         {
+          "cons": "¿Qué establece el Tratado Antártico sobre los reclamos de soberanía?",
+          "ops": [
+           "Quedan en suspenso mientras rige",
+           "Se resolvieron todos",
+           "Se repartió el continente entre todos"
+          ],
+          "ayuda": "No se resolvieron ni se anularon."
+         },
+         {
+          "cons": "Dos Estados reclaman el mismo territorio. ¿Cuál es un camino pacífico?",
+          "ops": [
+           "Negociar por vía diplomática",
+           "Ocupar por la fuerza",
+           "Borrar el otro país del mapa"
+          ],
+          "ayuda": "Pensá en el diálogo."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Disputa territorial",
+        "texto": "Es un desacuerdo entre Estados sobre cuál de ellos tiene derecho a ejercer soberanía en un lugar determinado."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Las islas Malvinas están bajo ocupación británica desde mil ochocientos treinta y tres, y la Argentina reclama su soberanía por vía diplomática. En la Antártida siete países presentaron reclamos, pero el tratado dedica el continente a la paz y a la investigación científica.",
+        "neutro": {
+         "texto": "Algunos desacuerdos se resuelven en la Corte Internacional de Justicia, como el límite marítimo entre Perú y Chile, y otros siguen abiertos durante muchos años. En la Antártida varios países presentaron reclamos, pero el tratado dedica el continente a la paz y a la investigación científica."
+        }
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Reclamo por vía diplomática.",
+         "Antártida: paz y ciencia."
+        ]
+       }
+      ],
+      "neutro": {
+       "ejemplo": {
+        "motor": "linea_historica",
+        "p": {
+         "items": [
+          {
+           "t": "Se firma el Tratado Antártico",
+           "a": 1959,
+           "e": "🐧"
+          },
+          {
+           "t": "Se firma la convención sobre el derecho del mar",
+           "a": 1982,
+           "e": "🌊"
+          },
+          {
+           "t": "La Corte Internacional resuelve el caso de la península de Bakassi",
+           "a": 2002,
+           "e": "⚖️"
+          },
+          {
+           "t": "La Corte Internacional fija el límite marítimo entre Perú y Chile",
+           "a": 2014,
+           "e": "🗺️"
+          }
+         ]
+        }
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Zona económica exclusiva",
+      "definicion": "Es la franja del mar, hasta 200 millas, donde un Estado aprovecha los recursos.",
+      "ejemplo": "pesca a 150 millas"
+     },
+     {
+      "concepto": "Subsuelo",
+      "definicion": "Es la parte del terreno que está debajo de la superficie y también integra el territorio.",
+      "ejemplo": "una reserva de gas"
+     },
+     {
+      "concepto": "Mar territorial",
+      "definicion": "Es la franja de hasta 12 millas marinas, de unos 1852 metros cada una, donde hay soberanía.",
+      "ejemplo": "un barco a 5 millas"
+     },
+     {
+      "concepto": "Diplomacia",
+      "definicion": "Es la forma en que los Estados se relacionan y negocian por medio de representantes.",
+      "ejemplo": "una reunión de cancilleres"
+     },
+     {
+      "concepto": "Plataforma continental",
+      "definicion": "Es la prolongación del continente por debajo del mar, con recursos en su suelo.",
+      "ejemplo": "petróleo bajo el fondo marino"
+     }
+    ]
+   },
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
+   ]
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "short_answer",
+    "p": "[[coordenadas]] Tocá en la grilla la ciudad que está a unos 34° S y 18° E y escribí su nombre. Pista: está en el extremo sur de África.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "ciudad del cabo"
+     ]
+    },
+    "e": "Está al sur del Ecuador y al este de Greenwich.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Uní cada capital con su continente.",
+    "o": {
+     "izquierda": [
+      "Nairobi",
+      "Ottawa",
+      "Hanói",
+      "Viena"
+     ],
+     "derecha": [
+      "Europa",
+      "Asia",
+      "América",
+      "África"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Nairobi": "África",
+      "Ottawa": "América",
+      "Hanói": "Asia",
+      "Viena": "Europa"
+     }
+    },
+    "e": "Ubicá primero el país.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "Clasificá cada nombre.",
+    "o": {
+     "elementos": [
+      "Pacífico",
+      "Oceanía",
+      "Antártida",
+      "Índico"
+     ],
+     "categorias": [
+      "Continente",
+      "Océano"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Oceanía": "Continente",
+      "Índico": "Océano",
+      "Antártida": "Continente",
+      "Pacífico": "Océano"
+     }
+    },
+    "e": "Tierra emergida o agua.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "Leo dice que cada vez que cambia el presidente nace un Estado nuevo. ¿Qué le conviene corregir?",
+    "o": [
+     "Cambia solo el gobierno",
+     "Nada: está en lo cierto",
+     "Cambia todo el continente"
+    ],
+    "r": {
+     "correcta": "Cambia solo el gobierno"
+    },
+    "e": "Gobierno y Estado no son lo mismo.",
+    "n": "error"
+   }
+  ],
+  "2": [
+   {
+    "t": "ordering",
+    "p": "[[cronologia]] Ordená estos hechos desde el más antiguo.",
+    "o": [
+     "Nace Sudán del Sur (2011)",
+     "Alemania se reunifica (1990)",
+     "India se independiza (1947)",
+     "Checoslovaquia se divide (1993)"
+    ],
+    "r": {
+     "orden": [
+      "India se independiza (1947)",
+      "Alemania se reunifica (1990)",
+      "Checoslovaquia se divide (1993)",
+      "Nace Sudán del Sur (2011)"
+     ]
+    },
+    "e": "Mirá el año de cada uno.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[arbol:La independencia de muchos países africanos]] Clasificá cada idea.",
+    "o": {
+     "elementos": [
+      "Movimientos que reclamaban gobernarse",
+      "Aparición de nuevos Estados en el mapa",
+      "Debilitamiento de las potencias europeas",
+      "Más miembros en las Naciones Unidas"
+     ],
+     "categorias": [
+      "Causa",
+      "Consecuencia"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Movimientos que reclamaban gobernarse": "Causa",
+      "Debilitamiento de las potencias europeas": "Causa",
+      "Aparición de nuevos Estados en el mapa": "Consecuencia",
+      "Más miembros en las Naciones Unidas": "Consecuencia"
+     }
+    },
+    "e": "Qué lo provocó y qué trajo.",
+    "n": "analizar"
+   },
+   {
+    "t": "true_false",
+    "p": "La frontera es una zona a los dos lados del límite, donde las personas pueden relacionarse a diario.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Verdadero"
+    },
+    "e": "El límite es la línea; la frontera, la zona.",
+    "n": "aplicar"
+   },
+   {
+    "t": "keywords",
+    "p": "Un mapa de 1980 y uno actual muestran países distintos en Europa. Explicá por qué puede pasar.",
+    "o": {
+     "ayuda": "Pensá qué les ocurre a los Estados con el tiempo."
+    },
+    "r": {
+     "grupos": [
+      [
+       "cambi",
+       "transform",
+       "modific"
+      ],
+      [
+       "dividi",
+       "separ",
+       "unier",
+       "uni",
+       "independ",
+       "disol"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "Los Estados cambian: se dividen, se unen o se independizan.",
+    "n": "analizar"
+   }
+  ],
+  "3": [
+   {
+    "t": "classify",
+    "p": "[[esquema]] Completá el esquema: ¿es un bloque regional o un organismo especializado?",
+    "o": {
+     "elementos": [
+      "UNESCO",
+      "ASEAN",
+      "OMS",
+      "Mercosur"
+     ],
+     "categorias": [
+      "Bloque regional",
+      "Organismo especializado"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Mercosur": "Bloque regional",
+      "OMS": "Organismo especializado",
+      "ASEAN": "Bloque regional",
+      "UNESCO": "Organismo especializado"
+     }
+    },
+    "e": "Mirá para qué se creó.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[balanza]] Un país evalúa sumarse a un bloque. Pesá los argumentos.",
+    "o": {
+     "elementos": [
+      "Algunas industrias recibirían más competencia",
+      "Podría vender con menos aranceles",
+      "Tendría un espacio para coordinar con vecinos",
+      "Debería negociar decisiones que antes tomaba solo"
+     ],
+     "categorias": [
+      "A favor",
+      "En contra"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Podría vender con menos aranceles": "A favor",
+      "Tendría un espacio para coordinar con vecinos": "A favor",
+      "Algunas industrias recibirían más competencia": "En contra",
+      "Debería negociar decisiones que antes tomaba solo": "En contra"
+     }
+    },
+    "e": "Cada argumento va de un lado.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "Un gobierno firmó un acuerdo que todavía debe tratar su Congreso. ¿Qué paso falta?",
+    "o": [
+     "La aprobación y la ratificación",
+     "Ninguno: ya se aplica",
+     "Volver a dibujar el mapa"
+    ],
+    "r": {
+     "correcta": "La aprobación y la ratificación"
+    },
+    "e": "Firmar no siempre alcanza.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "Elegí las DOS acciones propias de un organismo internacional.",
+    "o": [
+     "Reunir datos de muchos países",
+     "Cobrar los impuestos de un barrio",
+     "Recomendar medidas de salud",
+     "Nombrar al intendente de una ciudad"
+    ],
+    "r": {
+     "correctas": [
+      "Recomendar medidas de salud",
+      "Reunir datos de muchos países"
+     ]
+    },
+    "e": "Coordinan, no gobiernan.",
+    "n": "analizar"
+   }
+  ],
+  "4": [
+   {
+    "t": "classify",
+    "p": "[[esquema]] Completá el esquema: ¿qué parte del territorio es?",
+    "o": {
+     "elementos": [
+      "Cielo sobre una provincia",
+      "Un valle de montaña",
+      "Aguas junto a la costa",
+      "Minerales del subsuelo"
+     ],
+     "categorias": [
+      "Terrestre",
+      "Marítimo",
+      "Aéreo"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Minerales del subsuelo": "Terrestre",
+      "Aguas junto a la costa": "Marítimo",
+      "Cielo sobre una provincia": "Aéreo",
+      "Un valle de montaña": "Terrestre"
+     }
+    },
+    "e": "Suelo, agua o aire.",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "El mar territorial llega a 12 millas y la zona económica exclusiva a 200, contadas desde la costa. ¿Cuántas millas hay entre un borde y el otro?",
+    "o": {},
+    "r": {
+     "acepta": [
+      188
+     ]
+    },
+    "e": "200 menos 12.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "El poder de un Estado para decidir y aplicar sus leyes en su territorio es la ___.",
+    "r": {
+     "huecos": [
+      [
+       "soberanía",
+       "soberania"
+      ]
+     ]
+    },
+    "e": "Define quién decide.",
+    "n": "aplicar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[cronologia]] Ordená estos hechos sobre territorios y mares.",
+    "o": [
+     "Fallo sobre la península de Bakassi (2002)",
+     "Convención sobre el derecho del mar (1982)",
+     "Fallo sobre el límite entre Perú y Chile (2014)",
+     "Firma del Tratado Antártico (1959)"
+    ],
+    "r": {
+     "orden": [
+      "Firma del Tratado Antártico (1959)",
+      "Convención sobre el derecho del mar (1982)",
+      "Fallo sobre la península de Bakassi (2002)",
+      "Fallo sobre el límite entre Perú y Chile (2014)"
+     ]
+    },
+    "e": "Mirá los años.",
+    "n": "aplicar"
+   }
+  ],
+  "5": [
+   {
+    "t": "classify",
+    "p": "[[balanza]] ¿Conviene usar un mapa viejo para estudiar los países de hoy? Pesá cada argumento.",
+    "o": {
+     "elementos": [
+      "Puede mostrar Estados que ya no existen",
+      "Muestra continentes que siguen en su lugar",
+      "Le faltan países creados después",
+      "Sirve para comparar cómo eran antes"
+     ],
+     "categorias": [
+      "A favor",
+      "En contra"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Sirve para comparar cómo eran antes": "A favor",
+      "Muestra continentes que siguen en su lugar": "A favor",
+      "Puede mostrar Estados que ya no existen": "En contra",
+      "Le faltan países creados después": "En contra"
+     }
+    },
+    "e": "Pensá para qué lo vas a usar.",
+    "n": "analizar"
+   },
+   {
+    "t": "short_answer",
+    "p": "[[coordenadas]] Repaso: tocá la ciudad que está a unos 1° S y 37° E y escribí su nombre. Pista: es la capital de un país del este de África.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "nairobi"
+     ]
+    },
+    "e": "Está casi sobre el Ecuador.",
+    "n": "aplicar"
+   },
+   {
+    "t": "odd_one_out",
+    "p": "Tres son organismos o bloques y uno no. ¿Cuál es el intruso?",
+    "o": [
+     "Mercosur",
+     "OMS",
+     "Océano Índico",
+     "OEA"
+    ],
+    "r": {
+     "correcta": "Océano Índico"
+    },
+    "e": "Es una masa de agua.",
+    "n": "analizar"
+   },
+   {
+    "t": "matching",
+    "p": "Uní cada pista con su concepto.",
+    "o": {
+     "izquierda": [
+      "Línea entre dos Estados",
+      "Zona de contacto",
+      "Poder de decidir en el territorio",
+      "Grupo de países que coopera"
+     ],
+     "derecha": [
+      "bloque regional",
+      "soberanía",
+      "frontera",
+      "límite"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Línea entre dos Estados": "límite",
+      "Zona de contacto": "frontera",
+      "Poder de decidir en el territorio": "soberanía",
+      "Grupo de países que coopera": "bloque regional"
+     }
+    },
+    "e": "Son temas de toda la misión.",
+    "n": "aplicar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "¿Cuál es el océano de mayor superficie?",
+    "o": [
+     "Pacífico",
+     "Atlántico",
+     "Índico"
+    ],
+    "r": {
+     "correcta": "Pacífico"
+    },
+    "e": "Es el más extenso.",
+    "n": "recordar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "multi_select",
+    "p": "Elegí los DOS elementos que necesita un Estado.",
+    "o": [
+     "Territorio",
+     "Moneda compartida",
+     "Gobierno propio",
+     "Salida al mar"
+    ],
+    "r": {
+     "correctas": [
+      "Territorio",
+      "Gobierno propio"
+     ]
+    },
+    "e": "También necesita población y soberanía.",
+    "n": "analizar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "true_false",
+    "p": "Un mapa político representa principalmente la altura del relieve.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "Muestra Estados, límites y capitales.",
+    "n": "recordar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "fill_blank",
+    "p": "La línea que separa el territorio de dos Estados se llama ___.",
+    "r": {
+     "huecos": [
+      [
+       "límite",
+       "limite"
+      ]
+     ]
+    },
+    "e": "La frontera es la zona.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "ordering",
+    "p": "Ordená desde el hecho más antiguo.",
+    "o": [
+     "Creación de la ONU (1945)",
+     "Reunificación alemana (1990)",
+     "Independencia de Ghana (1957)",
+     "Creación de Sudán del Sur (2011)"
+    ],
+    "r": {
+     "orden": [
+      "Creación de la ONU (1945)",
+      "Independencia de Ghana (1957)",
+      "Reunificación alemana (1990)",
+      "Creación de Sudán del Sur (2011)"
+     ]
+    },
+    "e": "Compará los años.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "Dos Estados que eran separados pasan a formar uno solo. ¿Qué cambio es?",
+    "o": [
+     "Una unión",
+     "Una división",
+     "Una frontera"
+    ],
+    "r": {
+     "correcta": "Una unión"
+    },
+    "e": "Dos pasan a ser uno.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "matching",
+    "p": "Uní cada sigla o bloque con su tema o región.",
+    "o": {
+     "izquierda": [
+      "OMS",
+      "UNESCO",
+      "ASEAN",
+      "T-MEC"
+     ],
+     "derecha": [
+      "América del Norte",
+      "sudeste de Asia",
+      "educación y cultura",
+      "salud"
+     ]
+    },
+    "r": {
+     "pares": {
+      "OMS": "salud",
+      "UNESCO": "educación y cultura",
+      "ASEAN": "sudeste de Asia",
+      "T-MEC": "América del Norte"
+     }
+    },
+    "e": "Mirá para qué existe cada uno.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "¿Qué hace un Estado cuando ratifica un tratado?",
+    "o": [
+     "Confirma que se compromete a cumplirlo",
+     "Abandona el acuerdo",
+     "Cambia su capital"
+    ],
+    "r": {
+     "correcta": "Confirma que se compromete a cumplirlo"
+    },
+    "e": "Es la aceptación formal.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "keywords",
+    "p": "Un bloque baja los aranceles entre sus miembros. Nombrá un beneficio y una dificultad posible.",
+    "o": {
+     "ayuda": "Pensá en quien vende y en quien compite."
+    },
+    "r": {
+     "grupos": [
+      [
+       "vend",
+       "exporta",
+       "barat",
+       "comerci",
+       "precio",
+       "mercado"
+      ],
+      [
+       "compet",
+       "industria",
+       "fabric",
+       "product",
+       "trabaj",
+       "negoci"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "Se vende más fácil, pero hay más competencia.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "numeric",
+    "p": "¿Hasta cuántas millas desde la costa llega la zona económica exclusiva?",
+    "o": {},
+    "r": {
+     "acepta": [
+      200
+     ]
+    },
+    "e": "Son 200 millas.",
+    "n": "recordar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "classify",
+    "p": "Clasificá cada elemento.",
+    "o": {
+     "elementos": [
+      "El subsuelo",
+      "El cielo de una ciudad",
+      "Una llanura",
+      "El corredor que usan los aviones"
+     ],
+     "categorias": [
+      "Terrestre",
+      "Aéreo"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "El subsuelo": "Terrestre",
+      "Una llanura": "Terrestre",
+      "El cielo de una ciudad": "Aéreo",
+      "El corredor que usan los aviones": "Aéreo"
+     }
+    },
+    "e": "Suelo o aire.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "¿Qué dispone el Tratado Antártico sobre el uso del continente?",
+    "o": [
+     "Fines pacíficos y científicos",
+     "Bases militares para cada país",
+     "La venta de sus tierras"
+    ],
+    "r": {
+     "correcta": "Fines pacíficos y científicos"
+    },
+    "e": "Se dedica a la paz y la ciencia.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "true_false",
+    "p": "Ejercer soberanía impide a un Estado firmar tratados con otros.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "Firmarlos también es una decisión soberana.",
+    "n": "analizar"
+   }
+  ]
+ ],
+ "variante": true,
+ "actualizar_preguntas": true
+}
