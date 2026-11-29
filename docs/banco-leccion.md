@@ -530,3 +530,15 @@ El marcador va al principio de la consigna. Los argumentos no pueden llevar `]` 
      [[cadena:sana|cambiada]]      tres bloques con sus huellas, sin rótulo
      [[engano:premio|cuenta|paquete|viral]]  short_answer, respuesta: detectado · mensaje inventado: el alumno marca SOLO las señales de alerta
 ```
+
+## Sociales I (Avanzado) · recursos que muestran justo el concepto (js/leccion-banco-soc2.js) — 29/11/2026
+
+Cada uno con paso a paso; los que tienen `_x` suman práctica.
+
+- `continentes` / `continentes_x`: continentes con la línea del Ecuador.
+- `estado_elementos` / `estado_elementos_x`: territorio, población, gobierno y soberanía en un mapa inventado.
+- `mapa_anios` / `mapa_anios_x`: cómo cambia el mapa político de una región inventada.
+- `limite_frontera` / `limite_frontera_x`, `organismos` / `organismos_x`, `disputa_territorial` (solo ejemplo).
+- `factores_clima`, `cordillera`, `recurso_natural`, `consecuencias_clima`, `acuerdos_clima` (solo ejemplo).
+- `reparto_agua` / `reparto_agua_x` (agua disponible y necesaria), `acuifero` / `acuifero_x`.
+- `amplitud_x`: práctica de amplitud térmica (restar la mínima a la máxima).

@@ -204,27 +204,8 @@
      {
       "titulo": "Qué es un recurso",
       "ejemplo": {
-       "motor": "linea_historica",
-       "p": {
-        "siglos": false,
-        "items": [
-         {
-          "t": "Se perfora un pozo comercial de petróleo en Estados Unidos",
-          "a": 1859,
-          "e": "🛢️"
-         },
-         {
-          "t": "Se patenta un automóvil con motor a nafta",
-          "a": 1886,
-          "e": "🚗"
-         },
-         {
-          "t": "Se vende la primera batería de ion de litio",
-          "a": 1991,
-          "e": "🔋"
-         }
-        ]
-       }
+       "motor": "recurso_natural",
+       "p": {}
       },
       "ejercicio": {
        "motor": "ordenar_x",
@@ -668,28 +649,17 @@
        }
       },
       "ejercicio": {
-       "motor": "unir_x",
+       "motor": "ordenar_x",
        "p": {
-        "consigna": "Uní cada combustible fósil con un uso.",
+        "consigna": "Ordená el camino del petróleo.",
         "items": [
          {
-          "pares": [
-           [
-            "Nafta, que sale del petróleo",
-            "mover autos"
-           ],
-           [
-            "Gas natural",
-            "cocinar y calefaccionar"
-           ],
-           [
-            "Carbón",
-            "fabricar acero"
-           ],
-           [
-            "Asfalto, que sale del petróleo",
-            "cubrir calles"
-           ]
+          "lista": [
+           "Se busca un yacimiento",
+           "Se extrae el crudo desde un pozo",
+           "Se transporta en barcos u oleoductos",
+           "La refinería lo separa en productos",
+           "Se consume en estaciones e industrias"
           ]
          }
         ]
@@ -754,42 +724,27 @@
        }
       },
       "ejercicio": {
-       "motor": "grafico_x",
+       "motor": "elegir_x",
        "p": {
+        "consigna": "Elegí la respuesta correcta.",
         "items": [
          {
-          "nombre": "Ejemplo: autos de una ciudad",
-          "x": "años desde 2000",
-          "y": "miles de autos",
-          "series": [
-           {
-            "n": "ejemplo",
-            "pts": [
-             [
-              0,
-              20
-             ],
-             [
-              5,
-              28
-             ],
-             [
-              10,
-              41
-             ],
-             [
-              15,
-              55
-             ],
-             [
-              20,
-              60
-             ]
-            ]
-           }
+          "cons": "Según las mediciones, ¿qué pasó con el dióxido de carbono del aire en las últimas décadas?",
+          "ops": [
+           "Fue aumentando",
+           "Fue disminuyendo",
+           "Se mantuvo igual"
           ],
-          "marcas": [],
-          "cierre": ""
+          "ayuda": "Mirá hacia dónde va la línea."
+         },
+         {
+          "cons": "Para obtener la misma energía, ¿cuál de estos combustibles emite más?",
+          "ops": [
+           "El carbón",
+           "El gas natural",
+           "El petróleo"
+          ],
+          "ayuda": "Está en la explicación."
          }
         ]
        }
@@ -1082,14 +1037,12 @@
      {
       "titulo": "Un reparto desigual",
       "ejemplo": {
-       "motor": "climograma",
+       "motor": "reparto_agua",
        "p": {}
       },
       "ejercicio": {
-       "motor": "climograma_x",
-       "p": {
-        "modo": "tipo"
-       }
+       "motor": "reparto_agua_x",
+       "p": {}
       },
       "explicacion": [
        {
@@ -1113,11 +1066,11 @@
      {
       "titulo": "Aguas compartidas",
       "ejemplo": {
-       "motor": "cuenca",
+       "motor": "acuifero",
        "p": {}
       },
       "ejercicio": {
-       "motor": "cuenca_x",
+       "motor": "acuifero_x",
        "p": {}
       },
       "explicacion": [
@@ -1573,10 +1526,10 @@
       "Uso sostenible"
      ],
      "derecha": [
-      "respetar la temporada de pesca",
-      "pescar más de lo que se repone",
+      "la luz solar",
       "el carbón",
-      "la luz solar"
+      "pescar más de lo que se repone",
+      "respetar la temporada de pesca"
      ]
     },
     "r": {
@@ -1713,44 +1666,73 @@
   ],
   "3": [
    {
-    "t": "numeric",
-    "p": "[[climograma:2]] Tocá los meses. ¿Cuántos milímetros llueven en el mes menos lluvioso?",
-    "o": {},
-    "r": {
-     "acepta": [
-      60
+    "t": "table_fill",
+    "p": "[[comparativa]] La Zona A tiene 90 unidades de agua y necesita 40. La Zona B tiene 60 y necesita 95. Completá con SÍ o NO.",
+    "o": {
+     "columnas": [
+      "Pregunta",
+      "Zona A",
+      "Zona B"
+     ],
+     "filas": [
+      [
+       "¿Le alcanza el agua?",
+       "",
+       ""
+      ],
+      [
+       "¿Tiene estrés hídrico?",
+       "",
+       ""
+      ]
      ]
     },
-    "e": "Es la barra más baja.",
+    "r": {
+     "celdas": {
+      "1|Zona A": [
+       "si",
+       "sí"
+      ],
+      "1|Zona B": [
+       "no"
+      ],
+      "2|Zona A": [
+       "no"
+      ],
+      "2|Zona B": [
+       "si",
+       "sí"
+      ]
+     }
+    },
+    "e": "Compará lo que hay con lo que se necesita.",
     "n": "aplicar"
    },
    {
-    "t": "matching",
-    "p": "[[cuenca]] Tocá cada parte de la cuenca y elegí su número.",
+    "t": "classify",
+    "p": "[[arbol:Un acuífero compartido queda contaminado]] Clasificá cada idea.",
     "o": {
-     "izquierda": [
-      "Naciente",
-      "Afluente",
-      "Curso medio",
-      "Desembocadura"
+     "elementos": [
+      "Hay menos agua apta para beber",
+      "Se filtran desechos de una industria",
+      "Otros países reciben agua dañada",
+      "No hay controles ni acuerdos entre los países"
      ],
-     "derecha": [
-      "6",
-      "4",
-      "2",
-      "1"
+     "categorias": [
+      "Causa",
+      "Consecuencia"
      ]
     },
     "r": {
-     "pares": {
-      "Naciente": "1",
-      "Afluente": "2",
-      "Curso medio": "4",
-      "Desembocadura": "6"
+     "categorias": {
+      "Se filtran desechos de una industria": "Causa",
+      "No hay controles ni acuerdos entre los países": "Causa",
+      "Otros países reciben agua dañada": "Consecuencia",
+      "Hay menos agua apta para beber": "Consecuencia"
      }
     },
-    "e": "Seguí el agua hasta el final.",
-    "n": "aplicar"
+    "e": "Qué lo provoca y qué trae.",
+    "n": "analizar"
    },
    {
     "t": "fill_blank",
@@ -1922,10 +1904,10 @@
       "Diversificar"
      ],
      "derecha": [
-      "no depender de un solo producto",
-      "transforma el crudo",
+      "agua bajo la tierra",
       "concentración de un recurso",
-      "agua bajo la tierra"
+      "transforma el crudo",
+      "no depender de un solo producto"
      ]
     },
     "r": {

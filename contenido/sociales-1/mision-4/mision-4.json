@@ -292,9 +292,20 @@
        }
       },
       "ejercicio": {
-       "motor": "ciclo_x",
+       "motor": "ordenar_x",
        "p": {
-        "ciclo": "agua"
+        "consigna": "Ordená una parte del ciclo del agua, empezando por el calor del Sol.",
+        "items": [
+         {
+          "lista": [
+           "El Sol calienta el agua",
+           "El agua se evapora",
+           "El vapor se enfría y forma nubes",
+           "Llueve",
+           "El agua corre hacia ríos y mares"
+          ]
+         }
+        ]
        }
       },
       "explicacion": [
@@ -764,7 +775,7 @@
      {
       "titulo": "Factores del clima",
       "ejemplo": {
-       "motor": "altura_temp",
+       "motor": "factores_clima",
        "p": {}
       },
       "ejercicio": {
@@ -1067,7 +1078,7 @@
    "leccion": {
     "temas": [
      {
-      "titulo": "La cuenca del Amazonas",
+      "titulo": "La cuenca y la Amazonia",
       "ejemplo": {
        "motor": "cuenca",
        "p": {}
@@ -1098,10 +1109,8 @@
      {
       "titulo": "Andes y Atacama",
       "ejemplo": {
-       "motor": "relieve",
-       "p": {
-        "forma": "dos"
-       }
+       "motor": "cordillera",
+       "p": {}
       },
       "ejercicio": {
        "motor": "elegir_x",
@@ -1528,49 +1537,8 @@
        }
       },
       "ejercicio": {
-       "motor": "grafico_x",
-       "p": {
-        "items": [
-         {
-          "nombre": "Temperatura media de otro lugar",
-          "x": "mes",
-          "y": "grados",
-          "series": [
-           {
-            "n": "media",
-            "pts": [
-             [
-              1,
-              8
-             ],
-             [
-              3,
-              13
-             ],
-             [
-              5,
-              19
-             ],
-             [
-              7,
-              25
-             ],
-             [
-              9,
-              20
-             ],
-             [
-              11,
-              11
-             ]
-            ]
-           }
-          ],
-          "marcas": [],
-          "cierre": ""
-         }
-        ]
-       }
+       "motor": "amplitud_x",
+       "p": {}
       },
       "explicacion": [
        {
@@ -1692,10 +1660,10 @@
       "Hongos y animales"
      ],
      "derecha": [
-      "biósfera",
-      "atmósfera",
+      "litósfera",
       "hidrósfera",
-      "litósfera"
+      "atmósfera",
+      "biósfera"
      ]
     },
     "r": {
@@ -1783,10 +1751,10 @@
       "Aire que se mueve"
      ],
      "derecha": [
-      "vientos",
-      "cercanía al mar",
+      "altura",
       "latitud",
-      "altura"
+      "cercanía al mar",
+      "vientos"
      ]
     },
     "r": {

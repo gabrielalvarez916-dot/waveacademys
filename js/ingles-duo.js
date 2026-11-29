@@ -126,6 +126,9 @@
     });
     juego.appendChild(grilla); juego.appendChild(est);
     pares.style.display = 'none';
+    // sin las columnas para tocar: quedarían las parejas a la vista
+    pares.setAttribute('data-tocar', '1');
+    [].forEach.call(preg.querySelectorAll('.ap2-uni, .ap2-clas'), function (x) { x.remove(); });
     pares.parentNode.insertBefore(juego, pares);
   }
 

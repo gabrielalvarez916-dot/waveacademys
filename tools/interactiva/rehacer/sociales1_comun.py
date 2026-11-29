@@ -11,6 +11,10 @@ def mezclar_pregunta(q):
             if vale(l): break
         return l
     t = q['t']
+    if '[[memorama]]' in q['p']:
+        # el memorama forma las parejas por posición: la derecha va en el mismo orden que la izquierda (las tarjetas se mezclan en pantalla)
+        q['o']['derecha'] = [q['r']['pares'][x] for x in q['o']['izquierda']]
+        return
     if t == 'multi_select':
         c = set(q['r']['correctas']); q['o'] = mez(q['o'], lambda l: set(l[:len(c)]) != c)
     elif t == 'odd_one_out':

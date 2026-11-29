@@ -314,20 +314,20 @@
          {
           "pares": [
            [
-            "Rotación de cultivos",
-            "alterna lo que se siembra"
+            "Alternar cultivos",
+            "cambia la especie que se siembra"
            ],
            [
-            "Siembra directa",
-            "siembra sin arar"
+            "Dejar restos de la cosecha",
+            "mantiene tapada la tierra"
            ],
            [
-            "Cortinas de árboles",
-            "frenan el viento"
+            "Plantar barreras de árboles",
+            "ponen un freno al viento"
            ],
            [
-            "Pastoreo rotativo",
-            "deja que el pasto se recupere"
+            "Sembrar siempre lo mismo",
+            "puede agotar algunos nutrientes"
            ]
           ]
          }
@@ -708,17 +708,27 @@
        }
       },
       "ejercicio": {
-       "motor": "ordenar_x",
+       "motor": "elegir_x",
        "p": {
-        "consigna": "Ordená lo que se hace para recuperar un río.",
+        "consigna": "Elegí la respuesta correcta.",
         "items": [
          {
-          "lista": [
-           "Medir cómo está el agua",
-           "Identificar de dónde vienen los residuos",
-           "Tratar los desagües y limpiar las orillas",
-           "Volver a medir para comprobar los cambios"
-          ]
+          "cons": "¿Cuál de estos es un efluente?",
+          "ops": [
+           "El líquido que sale de las cloacas al río",
+           "El agua de lluvia que recién cae",
+           "Un árbol de la orilla"
+          ],
+          "ayuda": "Es un líquido de desecho."
+         },
+         {
+          "cons": "¿Qué exige recuperar un río muy contaminado?",
+          "ops": [
+           "Controles, obras y trabajo durante años",
+           "Una sola limpieza en un día",
+           "Esperar sin hacer nada"
+          ],
+          "ayuda": "Está en la explicación."
          }
         ]
        }
@@ -1103,45 +1113,8 @@
      {
       "titulo": "Consecuencias",
       "ejemplo": {
-       "motor": "grafico",
-       "p": {
-        "items": [
-         {
-          "nombre": "Cuánto subió la temperatura media del planeta",
-          "x": "años desde 1900",
-          "y": "grados de más",
-          "series": [
-           {
-            "n": "valores aproximados",
-            "pts": [
-             [
-              0,
-              0
-             ],
-             [
-              40,
-              0.2
-             ],
-             [
-              80,
-              0.5
-             ],
-             [
-              100,
-              0.8
-             ],
-             [
-              120,
-              1.2
-             ]
-            ]
-           }
-          ],
-          "marcas": [],
-          "cierre": "Comparado con fines del siglo XIX, hacia 2020 el aumento rondaba los 1,2 grados."
-         }
-        ]
-       }
+       "motor": "consecuencias_clima",
+       "p": {}
       },
       "ejercicio": {
        "motor": "elegir_x",
@@ -1430,39 +1403,28 @@
      {
       "titulo": "Acuerdos mundiales",
       "ejemplo": {
-       "motor": "linea_historica",
-       "p": {
-        "siglos": false,
-        "items": [
-         {
-          "t": "Cumbre de la Tierra en Río de Janeiro",
-          "a": 1992,
-          "e": "🌎"
-         },
-         {
-          "t": "Protocolo de Kioto",
-          "a": 1997,
-          "e": "📄"
-         },
-         {
-          "t": "Acuerdo de París",
-          "a": 2015,
-          "e": "🤝"
-         }
-        ]
-       }
+       "motor": "acuerdos_clima",
+       "p": {}
       },
       "ejercicio": {
-       "motor": "ordenar_x",
+       "motor": "unir_x",
        "p": {
-        "consigna": "Ordená estos hechos ambientales, del más antiguo al más reciente.",
+        "consigna": "Uní cada acuerdo con lo que trató o buscó.",
         "items": [
          {
-          "lista": [
-           "Conferencia de Estocolmo sobre el medio humano (1972)",
-           "Protocolo de Montreal sobre la capa de ozono (1987)",
-           "Cumbre de la Tierra (1992)",
-           "Acuerdo de París (2015)"
+          "pares": [
+           [
+            "Cumbre de la Tierra de Río",
+            "tratar juntos clima y biodiversidad"
+           ],
+           [
+            "Protocolo de Kioto",
+            "metas para países desarrollados"
+           ],
+           [
+            "Acuerdo de París",
+            "quedar muy por debajo de 2 grados"
+           ]
           ]
          }
         ]
@@ -1690,8 +1652,8 @@
        {
         "tipo": "lista",
         "items": [
-         "Empieza cerca.",
-         "Con datos y en grupo."
+         "Personal: la hace una persona sola.",
+         "Colectiva: se hace en grupo, con datos."
         ]
        }
       ]
@@ -1767,10 +1729,10 @@
       "Sobrepastoreo"
      ],
      "derecha": [
-      "demasiados animales",
-      "alternar cultivos",
+      "arrastre del suelo",
       "sembrar sin arar",
-      "arrastre del suelo"
+      "alternar cultivos",
+      "demasiados animales"
      ]
     },
     "r": {
@@ -2133,10 +2095,10 @@
       "Inundaciones"
      ],
      "derecha": [
-      "obras de defensa",
-      "reducir emisiones",
+      "cubrir el suelo",
       "tratar los desagües",
-      "cubrir el suelo"
+      "reducir emisiones",
+      "obras de defensa"
      ]
     },
     "r": {

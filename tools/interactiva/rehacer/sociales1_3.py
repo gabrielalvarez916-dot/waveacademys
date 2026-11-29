@@ -15,20 +15,20 @@ def REC(nombre, ficha, est): return m('recorrido', items=[{'nombre': nombre, 'fi
 
 L = {
 '1': {'temas': [
- T('Ubicar los continentes', m('coordenadas'),
-   X('clasificar_x', '¿El continente tiene la mayor parte al norte o al sur del Ecuador?', [['Europa', 0], ['América del Norte', 0], ['Asia', 0], ['Oceanía', 1], ['Antártida', 1], ['América del Sur', 1]], cajas=['Norte', 'Sur'], cuantos=6),
+ T('Ubicar los continentes', m('continentes'),
+   m('continentes_x'),
    ('Continente', 'Es una gran extensión de tierra emergida que se distingue de otras por su ubicación, sus límites naturales y su historia.'),
-   'En un planisferio los continentes se ubican usando referencias como el Ecuador y el meridiano de Greenwich. Con esas dos líneas podemos decir si un lugar está al norte o al sur, y al este o al oeste, aunque nunca hayamos estado allí.',
-   ['Ecuador: norte y sur.', 'Greenwich: este y oeste.']),
+   'Para ubicar un continente en el planisferio miramos si está al norte o al sur del Ecuador y qué tiene alrededor, como un océano u otro continente. Así podemos reconocer América, Europa, África, Asia, Oceanía y la Antártida aunque nunca hayamos estado allí.',
+   ['Mirá el Ecuador.', 'Mirá qué lo rodea.']),
  T('Los océanos conectan', m('oceanos'),
    X('unir_x', 'Uní cada océano con una pista.', [{'pares': [['Pacífico', 'El de mayor superficie'], ['Atlántico', 'Entre América y África'], ['Índico', 'Al sur de Asia'], ['Glacial Ártico', 'Alrededor del polo norte']]}]),
    ('Océano', 'Es una enorme masa de agua salada que separa continentes y que se comunica con las demás masas oceánicas.'),
    'Aunque tengan nombres distintos, las aguas oceánicas están conectadas entre sí. Por eso los barcos pueden unir puertos muy lejanos, y gran parte de las mercaderías que se intercambian entre países viaja por mar durante varias semanas.',
    ['Aguas conectadas.', 'Rutas para el comercio.']),
- T('Estados en el mapa', m('grafico', items=[{'nombre': 'Miembros de las Naciones Unidas', 'x': 'años desde 1900', 'y': 'Estados miembros', 'series': [{'n': 'miembros', 'pts': [[45, 51], [55, 76], [65, 117], [75, 144], [92, 179], [111, 193]]}], 'marcas': [], 'cierre': 'El 45 es 1945 y el 111 es 2011: la organización pasó de 51 a 193 miembros.'}]),
+ T('Estados en el mapa', m('estado_elementos'),
    X('elegir_x', 'Elegí la respuesta correcta.', [{'cons': 'Un territorio tiene población, pero depende del gobierno de otro país. ¿Es un Estado soberano?', 'ops': ['No, porque le falta decidir por sí mismo', 'Sí, porque vive gente', 'Sí, porque aparece en un mapa'], 'ayuda': 'Pensá en quién decide.'}, {'cons': '¿Qué muestra principalmente un mapa político?', 'ops': ['Estados, límites y capitales', 'La altura de las montañas', 'Los tipos de suelo'], 'ayuda': 'Son divisiones hechas por las sociedades.'}]),
    ('Estado', 'Es una organización política que tiene un territorio, una población, un gobierno propio y capacidad para decidir sin depender de otro.'),
-   'No es lo mismo Estado que gobierno: las autoridades cambian cada cierto tiempo, mientras que el Estado permanece. La cantidad de miembros de las Naciones Unidas creció mucho porque numerosos territorios dejaron de ser colonias y se independizaron.',
+   'No es lo mismo Estado que gobierno: las autoridades cambian cada cierto tiempo, mientras que el Estado permanece. En un mapa político cada Estado aparece separado de sus vecinos por límites, y la capital señala dónde tienen su sede las principales autoridades.',
    ['El gobierno cambia.', 'El Estado permanece.'])],
  'recuerda': [
    R('Planisferio', 'Es un mapa que representa toda la superficie de la Tierra sobre una hoja plana.', 'un mapamundi del aula'),
@@ -36,8 +36,8 @@ L = {
    R('Colonia', 'Es un territorio que está gobernado por otro Estado y no decide por sí mismo.', 'India antes de 1947'),
    R('Mapa político', 'Es el que muestra las divisiones entre Estados, sus nombres y sus ciudades principales.', 'países de África coloreados')]},
 '2': {'temas': [
- T('El mapa cambia', LH([('Se crean las Naciones Unidas', 1945, '🕊️'), ('India se independiza', 1947, '🇮🇳'), ('Alemania se reunifica', 1990, '🧱'), ('Se disuelve la Unión Soviética', 1991, '🗺️'), ('Nace Sudán del Sur', 2011, '🆕')]),
-   X('ordenar_x', 'Ordená estos cambios del mapa, del más antiguo al más reciente.', [{'lista': ['Independencia de Ghana (1957)', 'Reunificación de Yemen (1990)', 'Independencia de Timor Oriental (2002)', 'Montenegro se separa de Serbia (2006)']}]),
+ T('El mapa cambia', m('mapa_anios'),
+   m('mapa_anios_x'),
    ('Cambio político', 'Es una transformación en los Estados, sus gobiernos o sus límites que modifica la forma en que se dibuja el mapa.'),
    'Durante el siglo veinte y lo que va del actual hubo muchas transformaciones: algunos Estados se dividieron, otros se unieron y numerosas colonias alcanzaron la independencia. Por eso conviene mirar siempre de qué año es el mapa que usamos.',
    ['Mirá la fecha del mapa.', 'Los límites pueden cambiar.']),
@@ -46,8 +46,8 @@ L = {
    ('Independencia', 'Es el proceso por el cual un territorio deja de depender de otro Estado y empieza a gobernarse por sí mismo.'),
    'Las fronteras también pueden cambiar después de una guerra o de un acuerdo negociado entre gobiernos. En cada caso conviene preguntar quiénes participaron, qué buscaban y cómo afectó la decisión a las personas que vivían en ese lugar.',
    ['Hay varias causas.', 'Afecta a personas concretas.']),
- T('Límite y frontera', REC('Cruzar de un país a otro', '🚌', [['Ciudad de salida', '🏘️', 'la gente vive cerca del paso y cruza seguido'], ['Control de salida', '🛂', 'las autoridades revisan los documentos'], ['El límite', '📍', 'es la línea que separa los dos Estados, por ejemplo en un río'], ['Control de ingreso', '🛃', 'el otro Estado aplica sus propias reglas'], ['Ciudad de llegada', '🏙️', 'toda la zona comparte vínculos: es la frontera']]),
-   X('ordenar_x', 'Ordená lo que pasa al cruzar de un país a otro.', [{'lista': ['Salida desde la ciudad', 'Control del país que se deja', 'Cruce de la línea del límite', 'Control del país al que se entra', 'Llegada a la otra ciudad']}]),
+ T('Límite y frontera', m('limite_frontera'),
+   m('limite_frontera_x'),
    ('Límite', 'Es la línea establecida por acuerdos o decisiones que indica hasta dónde llega el territorio de cada Estado.'),
    'La frontera, en cambio, es una zona ancha ubicada a los dos lados de esa línea. Allí las personas suelen compartir trabajos, comercios, idiomas y costumbres, y por eso la vida cotidiana muestra relaciones que el trazo del mapa no alcanza a contar.',
    ['Límite: una línea.', 'Frontera: una zona.'])],
@@ -62,8 +62,8 @@ L = {
    ('Bloque regional', 'Es un grupo de países que acuerdan cooperar y reducir trabas, en especial para comerciar entre ellos.'),
    'Pertenecer a un bloque puede facilitar la venta de productos, los viajes o los estudios, pero también obliga a negociar decisiones con otros. Cada acuerdo es diferente, así que no todos llegan al mismo grado de integración ni comparten una moneda.',
    ['Acuerdos entre países.', 'No todos se integran igual.']),
- T('Organismos internacionales', LH([('ONU y UNESCO', 1945, '🕊️'), ('OMS y OEA', 1948, '🏥'), ('Tratado que crea el Mercosur', 1991, '🤝'), ('Tratado que crea la Unión Europea', 1992, '🇪🇺')]),
-   X('elegir_x', '¿Qué organismo se ocupa especialmente de cada asunto?', [{'cons': 'Coordinar acciones ante una epidemia.', 'ops': ['OMS', 'UNESCO', 'Mercosur'], 'ayuda': 'Es el de la salud.'}, {'cons': 'Proteger el Patrimonio de la Humanidad.', 'ops': ['UNESCO', 'OMS', 'ASEAN'], 'ayuda': 'Trabaja en educación y cultura.'}, {'cons': 'Reunir a Estados de América para dialogar.', 'ops': ['OEA', 'Unión Europea', 'ASEAN'], 'ayuda': 'Su nombre menciona a los Estados americanos.'}]),
+ T('Organismos internacionales', m('organismos'),
+   m('organismos_x'),
    ('Organismo internacional', 'Es una institución creada por varios Estados para tratar asuntos comunes mediante reglas y espacios de diálogo.'),
    'Estas instituciones no funcionan como un gobierno del mundo. Reúnen información, proponen recomendaciones y ayudan a coordinar respuestas, mientras que cada Estado conserva siempre sus propias autoridades y decide cómo participa según los compromisos que asumió.',
    ['Coordinan y recomiendan.', 'No gobiernan el mundo.']),
@@ -87,10 +87,10 @@ L = {
    ('Zona económica exclusiva', 'Es la franja marina, de hasta doscientas millas desde la costa, donde un Estado tiene derechos sobre los recursos.'),
    'La convención de las Naciones Unidas sobre el derecho del mar ordena estas franjas. En el mar territorial el Estado ejerce soberanía, aunque los barcos extranjeros pueden pasar pacíficamente, y más afuera sus derechos se concentran en explorar y aprovechar recursos.',
    ['Hasta 12 millas: mar territorial.', 'Hasta 200: recursos.']),
- T('Territorios en disputa', LH([('El Reino Unido ocupa las islas Malvinas', 1833, '🏝️'), ('Se firma el Tratado Antártico', 1959, '🐧'), ('Se firma la convención sobre el derecho del mar', 1982, '🌊'), ('Nueva Constitución argentina', 1994, '📘')]),
+ T('Territorios en disputa', m('disputa_territorial'),
    X('elegir_x', 'Elegí la respuesta correcta.', [{'cons': '¿Qué establece el Tratado Antártico sobre los reclamos de soberanía?', 'ops': ['Quedan en suspenso mientras rige', 'Se resolvieron todos', 'Se repartió el continente entre todos'], 'ayuda': 'No se resolvieron ni se anularon.'}, {'cons': 'Dos Estados reclaman el mismo territorio. ¿Cuál es un camino pacífico?', 'ops': ['Negociar por vía diplomática', 'Ocupar por la fuerza', 'Borrar el otro país del mapa'], 'ayuda': 'Pensá en el diálogo.'}]),
    ('Disputa territorial', 'Es un desacuerdo entre Estados sobre cuál de ellos tiene derecho a ejercer soberanía en un lugar determinado.'),
-   'Las islas Malvinas están bajo ocupación británica desde mil ochocientos treinta y tres, y la Argentina reclama su soberanía por vía diplomática. En la Antártida siete países presentaron reclamos, pero el tratado dedica el continente a la paz y a la investigación científica.',
+   'Las islas Malvinas están bajo ocupación británica desde mil ochocientos treinta y tres, y la Argentina reclama su soberanía por vía diplomática. En la Antártida siete países presentaron reclamos, pero el tratado los deja en suspenso y dedica el continente a la paz y a la ciencia.',
    ['Reclamo por vía diplomática.', 'Antártida: paz y ciencia.'])],
  'recuerda': [
    R('Zona económica exclusiva', 'Es la franja del mar, hasta 200 millas, donde un Estado aprovecha los recursos.', 'pesca a 150 millas'),
@@ -101,14 +101,13 @@ L = {
 }
 # Versión para otros países: se cambia lo que habla desde la Argentina.
 t = L['4']['temas'][2]
-t['neutro'] = {'ejemplo': LH([('Se firma el Tratado Antártico', 1959, '🐧'), ('Se firma la convención sobre el derecho del mar', 1982, '🌊'), ('La Corte Internacional resuelve el caso de la península de Bakassi', 2002, '⚖️'), ('La Corte Internacional fija el límite marítimo entre Perú y Chile', 2014, '🗺️')])}
 for b in t['explicacion']:
-    if b['tipo'] == 'parrafo': b['neutro'] = {'texto': 'Algunos desacuerdos se resuelven en la Corte Internacional de Justicia, como el límite marítimo entre Perú y Chile, y otros siguen abiertos durante muchos años. En la Antártida varios países presentaron reclamos, pero el tratado dedica el continente a la paz y a la investigación científica.'}
+    if b['tipo'] == 'parrafo': b['neutro'] = {'texto': 'Algunos desacuerdos se resuelven en la Corte Internacional de Justicia, como el límite marítimo entre Perú y Chile, y otros siguen abiertos durante muchos años. En la Antártida varios países presentaron reclamos, pero el tratado los deja en suspenso y dedica el continente a la paz y a la ciencia.'}
 
 # ---------- Actividades ----------
 A = {
 '1': [
- SH('[[coordenadas]] Tocá en la grilla la ciudad que está a unos 34° S y 18° E y escribí su nombre. Pista: está en el extremo sur de África.', ['ciudad del cabo'], 'Está al sur del Ecuador y al este de Greenwich.'),
+ {'t': 'label_image', 'p': '[[arrastrar]] Ubicá cada continente: tocá su nombre y después el número del mapa. La línea punteada es el Ecuador.', 'o': {'imagen': open(os.path.join(os.path.dirname(__file__), 'sociales1_mapa_continentes.txt')).read(), 'puntos': [{'id': '1', 'x': 19.6, 'y': 24.0}, {'id': '2', 'x': 29.1, 'y': 62.0}, {'id': '3', 'x': 52.1, 'y': 20.0}, {'id': '4', 'x': 53.2, 'y': 48.0}, {'id': '5', 'x': 77.0, 'y': 24.0}, {'id': '6', 'x': 88.1, 'y': 68.0}, {'id': '7', 'x': 50.0, 'y': 95.6}], 'rotulos': ['Asia', 'Oceanía', 'Europa', 'Antártida', 'América del Norte', 'África', 'América del Sur'], 'alt': 'Planisferio esquemático con siete lugares numerados'}, 'r': {'puntos': {'1': 'América del Norte', '2': 'América del Sur', '3': 'Europa', '4': 'África', '5': 'Asia', '6': 'Oceanía', '7': 'Antártida'}}, 'e': 'Mirá el Ecuador y qué hay alrededor de cada lugar.', 'n': 'aplicar'},
  UNI('[[memorama]] Uní cada capital con su continente.', [('Nairobi', 'África'), ('Ottawa', 'América'), ('Hanói', 'Asia'), ('Viena', 'Europa')], 'Ubicá primero el país.'),
  CLA('Clasificá cada nombre.', ['Continente', 'Océano'], [('Oceanía', 'Continente'), ('Índico', 'Océano'), ('Antártida', 'Continente'), ('Pacífico', 'Océano')], 'Tierra emergida o agua.'),
  MC('Leo dice que cada vez que cambia el presidente nace un Estado nuevo. ¿Qué le conviene corregir?', ['Cambia solo el gobierno', 'Nada: está en lo cierto', 'Cambia todo el continente'], 'Cambia solo el gobierno', 'Gobierno y Estado no son lo mismo.', 'error')],
@@ -129,9 +128,9 @@ A = {
  ORD('[[cronologia]] Ordená estos hechos sobre territorios y mares.', ['Firma del Tratado Antártico (1959)', 'Convención sobre el derecho del mar (1982)', 'Fallo sobre la península de Bakassi (2002)', 'Fallo sobre el límite entre Perú y Chile (2014)'], 'Mirá los años.')],
 '5': [
  CLA('[[balanza]] ¿Conviene usar un mapa viejo para estudiar los países de hoy? Pesá cada argumento.', ['A favor', 'En contra'], [('Sirve para comparar cómo eran antes', 'A favor'), ('Muestra continentes que siguen en su lugar', 'A favor'), ('Puede mostrar Estados que ya no existen', 'En contra'), ('Le faltan países creados después', 'En contra')], 'Pensá para qué lo vas a usar.', 'analizar'),
- SH('[[coordenadas]] Repaso: tocá la ciudad que está a unos 1° S y 37° E y escribí su nombre. Pista: es la capital de un país del este de África.', ['nairobi'], 'Está casi sobre el Ecuador.'),
+ MC('Repaso: Ana quiere saber si una ciudad está al norte o al sur. ¿Qué línea de referencia le sirve?', ['El Ecuador', 'El meridiano de Greenwich', 'El límite entre dos Estados'], 'El Ecuador', 'El Ecuador separa norte y sur.'),
  ODD('Tres son organismos o bloques y uno no. ¿Cuál es el intruso?', ['Océano Índico', 'OMS', 'Mercosur', 'OEA'], 'Océano Índico', 'Es una masa de agua.'),
- UNI('Uní cada pista con su concepto.', [('Línea entre dos Estados', 'límite'), ('Zona de contacto', 'frontera'), ('Poder de decidir en el territorio', 'soberanía'), ('Grupo de países que coopera', 'bloque regional')], 'Son temas de toda la misión.')],
+ UNI('[[memorama]] Uní cada pista con su concepto.', [('Línea entre dos Estados', 'límite'), ('Zona de contacto', 'frontera'), ('Poder de decidir en el territorio', 'soberanía'), ('Grupo de países que coopera', 'bloque regional')], 'Son temas de toda la misión.')],
 }
 
 E = [
