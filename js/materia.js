@@ -602,13 +602,15 @@
       : '';
     var pasos = Array.isArray(x.pasos) ? x.pasos : [];
     var materiales = Array.isArray(x.materiales) ? x.materiales : [];
+    var consignaFinal = x.consigna || 'Realizá tu trabajo en una hoja de dibujo.';
+    if (consignaFinal === x.que_vas_a_crear) consignaFinal = 'Realizá esta producción en una hoja de dibujo siguiendo los pasos. Usá el ejemplo como orientación, no como modelo para copiar.';
     return '<li class="cp-produccion"><div class="cp-produccion-etq">PRODUCCIÓN ARTÍSTICA</div>' +
       '<h4>' + esc(x.titulo || 'Tu producción') + '</h4>' +
       '<section><b>Qué vas a crear</b><p>' + esc(x.que_vas_a_crear || consigna(x)) + '</p></section>' +
       (imagen ? '<section><b>Mirá el ejemplo</b>' + imagen + '</section>' : '') +
       (pasos.length ? '<section><b>Cómo hacerlo</b><ol>' + pasos.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ol></section>' : '') +
       (materiales.length ? '<section><b>Materiales</b><p>' + materiales.map(esc).join(' · ') + '</p></section>' : '') +
-      '<section class="cp-produccion-consigna"><b>Tu producción</b><p>' + esc(x.consigna || 'Realizá tu trabajo en una hoja de dibujo.') + '</p></section>' +
+      '<section class="cp-produccion-consigna"><b>Tu producción</b><p>' + esc(consignaFinal) + '</p></section>' +
       (x.detalle ? '<section class="cp-produccion-detalle"><b>Un detalle para pensar</b><p>' + esc(x.detalle) + '</p></section>' : '') +
       '</li>';
   }
