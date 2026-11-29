@@ -167,12 +167,12 @@
     ['Modelo agroexportador (1880-1930)', 'Industrialización por sustitución (1930-1976)', [['🌾', 'Qué se produce', 'carne y cereales para exportar', 'productos industriales para el mercado interno', 'c'], ['🏛️', 'Rol del Estado', 'interviene poco en la economía', 'el Estado interviene y protege a la industria', 'c'], ['👷', 'Trabajadores', 'peones rurales e inmigrantes', 'crece la clase obrera industrial', 'c'], ['🏙️', 'Dónde vive la gente', 'crecen las ciudades del puerto', 'siguen creciendo las ciudades, por las migraciones internas', 'p'], ['🌎', 'Exportaciones', 'productos agropecuarios', 'los productos agropecuarios siguen siendo lo que más se exporta', 'p']]]];
   function compara(q, n, conMarca) { return '<div class="soc2-per"><div class="soc2-per-h"><b>' + q[0] + '</b><b>' + q[1] + '</b></div>' + q[2].slice(0, n).map(function (a, k) { return '<div class="soc2-per-f' + (k === n - 1 ? ' on' : '') + '"><span>' + a[2] + '</span><i>' + a[0] + '<small>' + a[1] + '</small>' + (conMarca ? '<em class="' + a[4] + '">' + (a[4] === 'c' ? '≠ CAMBIO' : '= CONTINÚA') + '</em>' : '') + '</i><span>' + a[3] + '</span></div>'; }).join('') + '</div>'; }
   M.periodos = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
-    escena(el, sel('c', 'Comparar', PER.map(function (q, i) { return [i, ['Colonia / después de 1810', 'Agroexportador / industrialización'][i]]; }), 0), function (o) { var q = PER[+(o.c || 0)] || PER[0], P = [{ vis: compara(q, 0), txt: 'Para comparar dos <b>períodos</b> miramos los mismos <b>aspectos</b> en uno y en otro.' }];
+    escena(el, p.items ? '' : sel('c', 'Comparar', PER.map(function (q, i) { return [i, ['Colonia / después de 1810', 'Agroexportador / industrialización'][i]]; }), 0), function (o) { var q = p.items ? p.items[0] : PER[+(o.c || 0)] || PER[0], P = [{ vis: compara(q, 0), txt: 'Para comparar dos <b>períodos</b> miramos los mismos <b>aspectos</b> en uno y en otro.' }];
       q[2].forEach(function (a, k) { P.push({ vis: compara(q, k + 1, true), txt: '<b>' + a[1] + '</b>: ' + (a[4] === 'c' ? 'hay un <b>cambio</b>.' : 'hay una <b>continuidad</b>: sigue igual o parecido.') }); });
       P.push({ vis: compara(q, q[2].length, true), txt: 'La historia no cambia todo de golpe: siempre hay <b>cambios</b> y <b>continuidades</b> al mismo tiempo.' }); return P; });
   } };
   M.periodos_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
-    cajas(el, api, function () { var q = PER[rot(PER.length, u)]; return { tit: q[0] + ' → ' + q[1] + ': ¿cambio o continuidad?', cajas: ['≠ Cambio', '= Continuidad'], items: q[2].map(function (a, i) { return { v: 'p' + i, t: a[0] + ' ' + a[1] + ': ' + a[3], c: a[4] === 'c' ? 0 : 1 }; }) }; }); otro(el);
+    cajas(el, api, function () { var L = p && p.items ? p.items : PER, q = L[rot(L.length, u)]; return { tit: q[0] + ' → ' + q[1] + ': ¿cambio o continuidad?', cajas: ['≠ Cambio', '= Continuidad'], items: q[2].map(function (a, i) { return { v: 'p' + i, t: a[0] + ' ' + a[1] + ': ' + a[3], c: a[4] === 'c' ? 0 : 1 }; }) }; }); otro(el);
   } };
 
   // =====================================================================================
@@ -555,6 +555,26 @@
     return S(470, 240, s); }
   M.idh = { tipo: 'ejemplo', pasos: true, render: function (el) { escena(el, '', function () { var T = ['Una parte es la <b>salud</b>: se mide con la esperanza de vida al nacer.', 'Otra es la <b>educación</b>: se miran los años de estudio.', 'La tercera es el <b>ingreso</b> por habitante.', 'Las tres se combinan en un solo número: el <b>Índice de Desarrollo Humano</b>.', 'El resultado va de <b>0 a 1</b>: cuanto más cerca de 1, mayor es el desarrollo humano.'];
     return [{ vis: idhDib(0), txt: '¿Alcanza con saber cuánto dinero hay? El IDH mira <b>tres</b> cosas.' }].concat(T.map(function (t, j) { return { vis: idhDib(j + 1), txt: t }; })); }); } };
+
+  // 29/11/2026 · Primeros humanos y Neolítico: dos recorridos sobre el mapa
+  var D_poblamiento = conPartes(function () { return planisferio() + fl(262, 120, 330, 78, C.coral, 3) + fl(345, 80, 392, 160, C.coral, 3) + fl(300, 68, 250, 50, C.coral, 3) + fl(395, 45, 440, 32, C.coral, 3); },
+    [['África', 'allí apareció el Homo sapiens; desde ahí salió en varias oleadas', 215, 150, 'el lugar donde apareció el Homo sapiens', 250, 122],
+     ['Asia', 'llegaron hace más de 60.000 años', 355, 108, 'el primer continente de este mapa al que llegaron al salir de África', 335, 78],
+     ['Oceanía', 'llegaron a Australia hace unos 50.000 años', 355, 200, 'el lugar al que llegaron hace unos 50.000 años', 410, 172],
+     ['Europa', 'llegaron hace unos 45.000 años', 215, 22, 'el lugar al que llegaron hace unos 45.000 años', 245, 50],
+     ['Hacia América', 'desde el extremo de Asia se pasó a América hace más de 15.000 años', 350, 24, 'el paso desde Asia hacia América', 424, 37]],
+    'Seguimos en un planisferio las <b>flechas</b>: por dónde se fue extendiendo nuestra especie. Las fechas son aproximadas.', 'No fue un solo viaje: durante <b>miles de años</b>, grupo tras grupo avanzó un poco más.');
+  M.poblamiento = { tipo: 'ejemplo', pasos: true, render: D_poblamiento.ej };
+  M.poblamiento_x = { tipo: 'ejercicio', render: D_poblamiento.ex };
+
+  var D_centros = conPartes(function () { return planisferio() + em(268, 82, '🌾', 18) + em(392, 80, '🍚', 18) + em(98, 100, '🌽', 18) + em(132, 158, '🥔', 18) + tx(466, 12, 'esquema', { a: 'end', s: 9 }); },
+    [['Creciente Fértil', 'en Medio Oriente: trigo, cebada, lentejas, ovejas y cabras', 235, 18, 'el centro del trigo y la cebada', 268, 74],
+     ['China', 'arroz, mijo y cerdos', 420, 125, 'el centro del arroz y el mijo', 395, 86],
+     ['Mesoamérica', 'maíz, frijol, calabaza y pavos', 45, 120, 'el centro del maíz', 90, 104],
+     ['Andes', 'papa, quinoa, llamas y alpacas', 60, 195, 'el centro de la papa y la llama', 126, 162]],
+    'Marcamos en el planisferio <b>cuatro lugares</b> donde empezó la agricultura. Hubo otros más; las marcas son aproximadas.', 'Están <b>muy lejos entre sí</b> y en cada uno se domesticaron especies distintas.');
+  M.centros_neoliticos = { tipo: 'ejemplo', pasos: true, render: D_centros.ej };
+  M.centros_neoliticos_x = { tipo: 'ejercicio', render: D_centros.ex };
 
   var css = document.createElement('style');
   css.textContent = ['.soc2-per{display:flex;flex-direction:column;gap:6px}.soc2-per-h{display:grid;grid-template-columns:1fr 1fr;gap:90px;text-align:center}.soc2-per-h b{padding:6px;border-radius:10px;background:#087E83;color:#fff;font-size:.85rem}.soc2-per-f{display:grid;grid-template-columns:1fr 84px 1fr;gap:6px;align-items:center;opacity:.6}.soc2-per-f.on{opacity:1}.soc2-per-f span{padding:6px 8px;border-radius:10px;background:#F5F9F8;font-size:.85rem}.soc2-per-f i{font-style:normal;text-align:center;font-size:1.3rem;display:flex;flex-direction:column}.soc2-per-f small{font-size:.7rem;font-weight:800}.soc2-per-f em{font-style:normal;font-size:.65rem;font-weight:900;border-radius:6px;padding:1px 3px}.soc2-per-f em.c{background:#FFE0B2;color:#C2552E}.soc2-per-f em.p{background:#D7F0E9;color:#066A6E}',

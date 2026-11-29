@@ -551,3 +551,9 @@ Cada uno con paso a paso; los que tienen `_x` suman práctica.
 - `idh`: salud, educación e ingreso en un número de 0 a 1 (solo ejemplo).
 - `indicadores` / `_x` aceptan `modo`: densidad o tasas. `migraciones` / `_x` aceptan `items` (casos propios).
 - `ciudad_inteligente` y `comercio_linea` aceptan `fijo: true` (muestran solo el caso de `modo`).
+
+## Sociales I · primeros humanos y Neolítico — 29/11/2026
+
+- Nuevos (js/leccion-banco-soc2.js): `poblamiento` / `poblamiento_x` (expansión del Homo sapiens en un planisferio) y `centros_neoliticos` / `centros_neoliticos_x` (cuatro centros de domesticación).
+- `periodos` / `_x`, `balanza_argumentos` / `_x` aceptan `items` (casos propios). `causas` acepta `items` (solo el ejemplo; su `_x` sigue con los procesos fijos: usar `clasificar_x`). Nombre del proceso corto (hasta 22 letras) para que entre en el recuadro; el mismo cuidado con el nombre de un `ciclo`.
+- `[[cronologia]]` es para años (1810): con textos del tipo «hace unos 300.000 años» corta las fechas; usar un ordenar común.

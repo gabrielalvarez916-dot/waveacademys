@@ -284,9 +284,9 @@
     if (h > cs.length) co.forEach(function (c, i) { var x = 15 + i * 150; s += fl(235, 146, x + 65, 176, C.coral, 2) + rc(x, 178, 130, 44, '#FFF3C4', C.coral, 10) + txw(x + 65, 204, c, { a: 'middle', s: 9.5, w: 800 }, 22); });
     return S(470, 230, s); }
   M.causas = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
-    escena(el, sel('i', 'Proceso', Object.keys(PROC).map(function (k) { return [k, PROC[k][0]]; }), p.proceso || 'mayo'), function (o) { var Pr = PROC[o.i || 'mayo'], P = [{ vis: arbol(Pr, 0), txt: 'Los procesos históricos tienen <b>muchas causas</b>, de distinto tipo. Analizamos: <b>' + Pr[0] + '</b>.' }];
-      Pr[1].forEach(function (c, i) { P.push({ vis: arbol(Pr, i + 1), txt: 'Causa <b>' + c[1] + '</b>: ' + c[0].toLowerCase() + '.' }); });
-      P.push({ vis: arbol(Pr, 99), txt: 'Y trae <b>consecuencias</b>: ' + Pr[2].join(', ').toLowerCase() + '.' }); return P; });
+    escena(el, p.items ? '' : sel('i', 'Proceso', Object.keys(PROC).map(function (k) { return [k, PROC[k][0]]; }), p.proceso || 'mayo'), function (o) { var Pr = p.items ? p.items[0] : PROC[o.i || 'mayo'], P = [{ vis: arbol(Pr, 0), txt: 'Los procesos históricos tienen <b>muchas causas</b>, de distinto tipo. Analizamos: <b>' + Pr[0] + '</b>.' }];
+      Pr[1].forEach(function (c, i) { P.push({ vis: arbol(Pr, i + 1), txt: 'Causa <b>' + c[1] + '</b>: ' + (p.items ? c[0] : c[0].toLowerCase()) + '.' }); });
+      P.push({ vis: arbol(Pr, 99), txt: 'Y trae <b>consecuencias</b>: ' + (p.items ? Pr[2].join(', ') : Pr[2].join(', ').toLowerCase()) + '.' }); return P; });
   } };
   M.causas_x = { tipo: 'ejercicio', render: function (el, p, api) {
     cajas(el, api, function () { var it = []; Object.keys(PROC).forEach(function (k) { PROC[k][1].forEach(function (c) { if (c[1] !== 'tecnológica') it.push(c); }); }); it = mezclar(it).slice(0, 6); return { tit: '¿Qué tipo de causa es cada una?', cajas: ['Política', 'Económica', 'Social'], items: it.map(function (c, i) { return { v: 'c' + i, t: c[0], c: ['política', 'económica', 'social'].indexOf(c[1]) }; }) }; }); otro(el);
@@ -335,12 +335,12 @@
     var kf = 0, kc = 0; A.forEach(function (a) { var izq = a[1] === 'favor', k = izq ? kf++ : kc++; s += txw((izq ? xl : xr), (izq ? yl : yr) + 56 + k * 26, a[0] + ' (' + '●'.repeat(a[2]) + ')', { a: 'middle', s: 9, w: 700 }, 26); });
     return S(470, 240, s); }
   M.balanza_argumentos = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
-    escena(el, sel('i', 'Debate', Object.keys(DEB).map(function (k) { return [k, DEB[k][0]]; }), p.debate || 'uniforme'), function (o) { var D = DEB[o.i || 'uniforme'], P = [{ vis: balanza(D, 0), txt: 'Pregunta del debate: <b>' + D[0] + '</b> Vamos a pesar los argumentos.' }];
+    escena(el, p.items ? '' : sel('i', 'Debate', Object.keys(DEB).map(function (k) { return [k, DEB[k][0]]; }), p.debate || 'uniforme'), function (o) { var D = p.items ? p.items[0] : DEB[o.i || 'uniforme'], P = [{ vis: balanza(D, 0), txt: 'Pregunta del debate: <b>' + D[0] + '</b> Vamos a pesar los argumentos.' }];
       D[1].forEach(function (a, i) { P.push({ vis: balanza(D, i + 1), txt: 'Argumento <b>' + (a[1] === 'favor' ? 'a favor' : 'en contra') + '</b>: ' + a[0].toLowerCase() + '. Peso: ' + a[2] + ' (según qué tan sólido y bien fundamentado es).' }); });
       P.push({ vis: balanza(D, 9), txt: 'Pensar críticamente es pesar los argumentos de los dos lados <b>antes</b> de tomar posición, y poder explicar por qué uno pesa más.' }); return P; });
   } };
   M.balanza_argumentos_x = { tipo: 'ejercicio', render: function (el, p, api) {
-    cajas(el, api, function () { var D = DEB[pick(Object.keys(DEB))]; return { tit: D[0] + ' Ubicá cada argumento.', cajas: ['A favor', 'En contra'], items: mezclar(D[1].slice()).map(function (a, i) { return { v: 'a' + i, t: a[0], c: a[1] === 'favor' ? 0 : 1 }; }) }; }); otro(el);
+    cajas(el, api, function () { var D = p && p.items ? p.items[0] : DEB[pick(Object.keys(DEB))]; return { tit: D[0] + ' Ubicá cada argumento.', cajas: ['A favor', 'En contra'], items: mezclar(D[1].slice()).map(function (a, i) { return { v: 'a' + i, t: a[0], c: a[1] === 'favor' ? 0 : 1 }; }) }; }); otro(el);
   } };
 
   // 20) DILEMA ÉTICO: tres miradas (consecuencias, deber, virtud)
