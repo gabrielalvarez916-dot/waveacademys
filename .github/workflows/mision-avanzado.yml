@@ -37,13 +37,20 @@ jobs:
           BASE=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/mision-avanzado.yml/runs?status=success&event=push&branch=main&per_page=1" --jq '.workflow_runs[0] | select(.created_at > (now - 43200 | todate)) | .head_sha' 2>/dev/null || true)
           if [ -z "$BASE" ] || [ "$BASE" = "null" ] || ! git merge-base --is-ancestor "$BASE" "$GITHUB_SHA" 2>/dev/null; then BASE="$ANTES"; fi
           echo "Mirando cambios desde: $BASE"
-          if [ "$MANUAL" = "lecciones-mate" ]; then L=$(ls contenido/matematica-*/mision-*/mision-*.json | tr '\n' ' '); echo "lista=$L" >> "$GITHUB_OUTPUT"; echo "solo_leccion=1" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [ "$MANUAL" = "lecciones-mate" ]; then L=$(ls contenido/matematica-*/mision-*/mision-*.json | tr '\n' ' '); echo "lista=$L" >> "$GITHUB_OUTPUT"; echo "carpetas=$L" >> "$GITHUB_OUTPUT"; echo "solo_leccion=1" >> "$GITHUB_OUTPUT"; exit 0; fi
+          SOLO_CARPETA=""
+          case "$MANUAL" in "carpetas "*) MANUAL="${MANUAL#carpetas }"; SOLO_CARPETA="$MANUAL";; esac  # a mano: «carpetas archivo…» carga solo las carpetas
           if [ -n "$MANUAL" ]; then L="$MANUAL"
           else L=$(git diff --name-only "$BASE" "$GITHUB_SHA" -- 'contenido/*/mision-*/mision-*.json' 2>/dev/null || git diff --name-only HEAD~1 HEAD -- 'contenido/*/mision-*/mision-*.json'); fi
           L=$(echo "$L" | tr ' ' '\n' | grep -v '^contenido/medio/' | tr '\n' ' ')  # primaria va por mision-medio.yml
           L=$(for f in $L; do [ -f "$f" ] && echo "$f"; done | sort -u | tr '\n' ' ')
           # misiones en preparación (sin lección ni actividades, solo material mudado) no se mandan al control: no frenan a las demás
           L=$(python3 -c "import json,sys; print(' '.join(f for f in sys.argv[1:] if (lambda M: any((v or {}).get('leccion') for v in (M.get('niveles') or {}).values()) or any(M.get('act', {}).values()))(json.load(open(f)))))" $L)
+          echo "carpetas=$L" >> "$GITHUB_OUTPUT"
+          # si en una misión cambió SOLO la carpeta, se carga solo la carpeta: el resto no se tocó y no se vuelve a revisar
+          if [ -z "$MANUAL" ]; then SOLO_CARPETA=$(python tools/solo_carpeta.py "$BASE" $L); fi
+          echo "Solo carpeta: $SOLO_CARPETA"
+          L=$(for f in $L; do case " $SOLO_CARPETA " in *" $f "*) ;; *) echo "$f";; esac; done | tr '\n' ' ')
           echo "Misiones: $L"; echo "lista=$L" >> "$GITHUB_OUTPUT"
           # las que solo cambiaron en la práctica de la lección interactiva no se vuelven a revisar ni a cargar enteras
           if [ -n "$MANUAL" ]; then C="$L"; else C=$(python tools/interactiva/solo_practicas.py "$BASE" $L); fi
@@ -55,8 +62,8 @@ jobs:
           H=$(cat tools/interactiva/validar.js tools/control_calidad.py | sha256sum | cut -c1-64)
           if [ "$H" != "$REGLAS_SHA" ]; then echo "::error::Las reglas de calidad (validar.js / control_calidad.py) cambiaron. Solo Gabriel puede aprobarlo, actualizando la variable REGLAS_SHA en GitHub (Settings > Secrets and variables > Actions > Variables). Valor nuevo: $H"; exit 1; fi
       - name: Cargar la carpeta (actividades del tema, sin PDF; se controla sola y no depende del resto)
-        if: steps.cuales.outputs.lista != '' && env.WAVE_GEN_TOKEN != ''
-        run: python tools/cargar_carpeta.py ${{ steps.cuales.outputs.lista }}
+        if: steps.cuales.outputs.carpetas != '' && env.WAVE_GEN_TOKEN != ''
+        run: python tools/cargar_carpeta.py ${{ steps.cuales.outputs.carpetas }}
       - name: Control de calidad de la lección interactiva (si no cumple, no se carga nada)
         if: steps.cuales.outputs.lista != '' && steps.cuales.outputs.solo_leccion != '1'
         run: node tools/interactiva/validar.js ${{ steps.cuales.outputs.lista }}
