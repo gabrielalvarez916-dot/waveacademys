@@ -2,6 +2,7 @@
  "subject_id": "eee219b3-9188-4e94-be06-223054ed5a57",
  "tema": 8,
  "estilo": "primeros",
+ "actualizar_preguntas": true,
  "practica": "Práctica general: la oración",
  "examen_titulo": "Nivel jefe: la oración",
  "niveles": {
@@ -158,7 +159,221 @@
     "aplicar",
     "recordar",
     "recordar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "EL TREN DE LAS PALABRAS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UNA ORACIÓN ES COMO UN TREN: CADA PALABRA ES UN VAGÓN."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "PARA CONTAR LAS PALABRAS, DAMOS UN APLAUSO POR CADA UNA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "ORACIÓN",
+        "items": [
+         {
+          "nombre": "EL PERRO COME PAN.",
+          "inicio": "LEEMOS LA ORACIÓN Y CONTAMOS LOS VAGONES.",
+          "texto": "{{EL|VAGÓN 1: EL. 👏}} {{PERRO|VAGÓN 2: PERRO. 👏}} {{COME|VAGÓN 3: COME. 👏}} {{PAN|VAGÓN 4: PAN. 👏}}.",
+          "cierre": "4 APLAUSOS: LA ORACIÓN TIENE 4 PALABRAS.",
+          "cierre_txt": "CADA PALABRA ES UN VAGÓN DEL TREN."
+         },
+         {
+          "nombre": "LA NENA SALTA.",
+          "inicio": "OTRA ORACIÓN PARA CONTAR.",
+          "texto": "{{LA|VAGÓN 1: LA. 👏}} {{NENA|VAGÓN 2: NENA. 👏}} {{SALTA|VAGÓN 3: SALTA. 👏}}.",
+          "cierre": "3 APLAUSOS: LA ORACIÓN TIENE 3 PALABRAS.",
+          "cierre_txt": "CADA PALABRA ES UN VAGÓN DEL TREN."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "LEÉ LA ORACIÓN Y CONTÁ SUS PALABRAS CON APLAUSOS.",
+        "items": [
+         {
+          "cons": "MI GATO DUERME.",
+          "ops": [
+           "3",
+           "2",
+           "4"
+          ],
+          "bien": "¡SÍ! MI / GATO / DUERME: 3.",
+          "ayuda": "UN APLAUSO POR CADA PALABRA."
+         },
+         {
+          "cons": "LA VACA COME PASTO.",
+          "ops": [
+           "4",
+           "3",
+           "5"
+          ],
+          "bien": "¡SÍ! LA / VACA / COME / PASTO: 4.",
+          "ayuda": "UN APLAUSO POR CADA PALABRA."
+         },
+         {
+          "cons": "EL SOL SALE.",
+          "ops": [
+           "3",
+           "2",
+           "4"
+          ],
+          "bien": "¡SÍ! EL / SOL / SALE: 3.",
+          "ayuda": "UN APLAUSO POR CADA PALABRA."
+         },
+         {
+          "cons": "MAMÁ TOMA UN TÉ CALIENTE.",
+          "ops": [
+           "5",
+           "4",
+           "6"
+          ],
+          "bien": "¡SÍ! MAMÁ / TOMA / UN / TÉ / CALIENTE: 5.",
+          "ayuda": "UN APLAUSO POR CADA PALABRA."
+         }
+        ]
+       }
+      }
+     },
+     {
+      "titulo": "UNA ORACIÓN DICE ALGO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UNA ORACIÓN ES UN GRUPO DE PALABRAS QUE SE ENTIENDE: DICE QUIÉN Y QUÉ HACE."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "UNA PALABRA SOLA, COMO SOL, NO ES UNA ORACIÓN: FALTA DECIR QUÉ PASA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "formato",
+       "p": {
+        "items": [
+         {
+          "tipo": "EL SOL SALE.",
+          "partes": [
+           [
+            "¿QUIÉN?",
+            "EL SOL",
+            "font-size:1.3em;font-weight:900",
+            "PRIMERO DECIMOS QUIÉN: EL SOL."
+           ],
+           [
+            "¿QUÉ HACE?",
+            "SALE",
+            "font-size:1.3em;font-weight:900",
+            "DESPUÉS DECIMOS QUÉ HACE: SALE."
+           ],
+           [
+            "LA ORACIÓN",
+            "EL SOL SALE.",
+            "font-size:1.3em",
+            "JUNTAS DICEN ALGO QUE SE ENTIENDE: ES UNA ORACIÓN."
+           ]
+          ]
+         },
+         {
+          "tipo": "EL BEBÉ LLORA.",
+          "partes": [
+           [
+            "¿QUIÉN?",
+            "EL BEBÉ",
+            "font-size:1.3em;font-weight:900",
+            "PRIMERO DECIMOS QUIÉN: EL BEBÉ."
+           ],
+           [
+            "¿QUÉ HACE?",
+            "LLORA",
+            "font-size:1.3em;font-weight:900",
+            "DESPUÉS DECIMOS QUÉ HACE: LLORA."
+           ],
+           [
+            "LA ORACIÓN",
+            "EL BEBÉ LLORA.",
+            "font-size:1.3em",
+            "JUNTAS DICEN ALGO QUE SE ENTIENDE: ES UNA ORACIÓN."
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿ES UNA ORACIÓN QUE SE ENTIENDE O NO?",
+        "cajas": [
+         "ES UNA ORACIÓN",
+         "NO SE ENTIENDE"
+        ],
+        "cuantos": 5,
+        "items": [
+         [
+          "EL PATO NADA.",
+          0
+         ],
+         [
+          "MI TÍA CANTA.",
+          0
+         ],
+         [
+          "LA LUNA BRILLA.",
+          0
+         ],
+         [
+          "EL LORO HABLA.",
+          0
+         ],
+         [
+          "SOL",
+          1
+         ],
+         [
+          "NADA PATO EL",
+          1
+         ],
+         [
+          "LA MESA",
+          1
+         ],
+         [
+          "COME EL",
+          1
+         ]
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LAS PALABRAS DE LA ORACIÓN",
+      "definicion": "CADA PALABRA ES UN VAGÓN Y LAS CONTAMOS CON APLAUSOS.",
+      "ejemplo": "EL PERRO COME PAN: 4"
+     },
+     {
+      "concepto": "LA ORACIÓN",
+      "definicion": "ES UN GRUPO DE PALABRAS QUE SE ENTIENDE Y DICE QUIÉN Y QUÉ HACE.",
+      "ejemplo": "EL SOL SALE."
+     }
+    ]
+   }
   },
   "2": {
    "estilo": "primeros",
@@ -317,7 +532,135 @@
     "recordar",
     "recordar",
     "aplicar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "EMPIEZA CON MAYÚSCULA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA PRIMERA PALABRA DE UNA ORACIÓN EMPIEZA CON MAYÚSCULA: LA LETRA GRANDE."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "CADA LETRA TIENE SU MAYÚSCULA Y SU MINÚSCULA: M Y m, S Y s."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "letras",
+       "p": {
+        "letras": [
+         "M",
+         "S",
+         "L",
+         "T"
+        ],
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "marcar_x",
+       "p": {
+        "consigna": "TOCÁ LA PALABRA QUE TIENE QUE EMPEZAR CON MAYÚSCULA.",
+        "items": [
+         {
+          "texto": "[[el|1]] [[sol|0]] [[sale|0]]."
+         },
+         {
+          "texto": "[[mi|1]] [[perro|0]] [[ladra|0]]."
+         },
+         {
+          "texto": "[[la|1]] [[foca|0]] [[nada|0]]."
+         },
+         {
+          "texto": "[[tomi|1]] [[come|0]] [[pan|0]]."
+         }
+        ]
+       }
+      }
+     },
+     {
+      "titulo": "TERMINA CON PUNTO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "AL FINAL DE LA ORACIÓN VA UN PUNTO: ES COMO EL FRENO DEL TREN."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA MAYÚSCULA ARRANCA LA ORACIÓN Y EL PUNTO LA TERMINA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "ORACIÓN",
+        "items": [
+         {
+          "nombre": "Mi abuela teje.",
+          "inicio": "MIRAMOS CÓMO EMPIEZA Y CÓMO TERMINA.",
+          "texto": "{{M|MAYÚSCULA: ARRANCA LA ORACIÓN.}}i abuela teje{{.|PUNTO: FRENA LA ORACIÓN.}}",
+          "cierre": "MAYÚSCULA AL PRINCIPIO Y PUNTO AL FINAL.",
+          "cierre_txt": "ASÍ SE ESCRIBE UNA ORACIÓN."
+         },
+         {
+          "nombre": "El tren pasa.",
+          "inicio": "OTRA ORACIÓN.",
+          "texto": "{{E|MAYÚSCULA: ARRANCA LA ORACIÓN.}}l tren pasa{{.|PUNTO: FRENA LA ORACIÓN.}}",
+          "cierre": "MAYÚSCULA AL PRINCIPIO Y PUNTO AL FINAL.",
+          "cierre_txt": "ASÍ SE ESCRIBE UNA ORACIÓN."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_x",
+       "p": {
+        "consigna": "ELEGÍ LO QUE FALTA AL FINAL DE LA ORACIÓN.",
+        "items": [
+         {
+          "texto": "El gato duerme[[./,/¿]]",
+          "bien": "¡SÍ! TERMINA CON PUNTO.",
+          "ayuda": "¿QUÉ FRENA EL TREN?"
+         },
+         {
+          "texto": "Mi papá toma mate[[./¿/,]]",
+          "bien": "¡SÍ! TERMINA CON PUNTO.",
+          "ayuda": "¿QUÉ FRENA EL TREN?"
+         },
+         {
+          "texto": "Ana juega con la pelota[[./,/¡]]",
+          "bien": "¡SÍ! TERMINA CON PUNTO.",
+          "ayuda": "¿QUÉ FRENA EL TREN?"
+         },
+         {
+          "texto": "La luna brilla[[./¿/,]]",
+          "bien": "¡SÍ! TERMINA CON PUNTO.",
+          "ayuda": "¿QUÉ FRENA EL TREN?"
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LA MAYÚSCULA",
+      "definicion": "LA PRIMERA PALABRA DE LA ORACIÓN EMPIEZA CON LETRA GRANDE.",
+      "ejemplo": "El sol sale."
+     },
+     {
+      "concepto": "EL PUNTO",
+      "definicion": "VA AL FINAL DE LA ORACIÓN, COMO EL FRENO DEL TREN.",
+      "ejemplo": "Mi abuela teje."
+     }
+    ]
+   }
   },
   "3": {
    "estilo": "primeros",
@@ -475,7 +818,186 @@
     "aplicar",
     "aplicar",
     "aplicar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "SE MEZCLARON LOS VAGONES",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "SI LAS PALABRAS ESTÁN MEZCLADAS, LA ORACIÓN NO SE ENTIENDE."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LAS ORDENAMOS Y LEEMOS DE NUEVO PARA VER SI AHORA SE ENTIENDE."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "oracion",
+       "p": {
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "oracion_x",
+       "p": {
+        "may": true
+       }
+      }
+     },
+     {
+      "titulo": "PRIMERO QUIÉN, DESPUÉS QUÉ HACE",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA ORDENAR, PRIMERO BUSCAMOS QUIÉN Y DESPUÉS QUÉ HACE."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "TRUCO: PREGUNTÁ ¿QUIÉN? Y ¿QUÉ HACE? Y PONÉ LAS RESPUESTAS EN ESE ORDEN."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "formato",
+       "p": {
+        "items": [
+         {
+          "tipo": "toma / sopa / el oso",
+          "partes": [
+           [
+            "MEZCLADAS",
+            "TOMA · SOPA · EL OSO",
+            "",
+            "ASÍ ESTÁN MEZCLADAS: NO SE ENTIENDE."
+           ],
+           [
+            "¿QUIÉN?",
+            "EL OSO",
+            "font-weight:900",
+            "PREGUNTAMOS ¿QUIÉN?: EL OSO. VA PRIMERO."
+           ],
+           [
+            "¿QUÉ HACE?",
+            "TOMA SOPA",
+            "font-weight:900",
+            "PREGUNTAMOS ¿QUÉ HACE?: TOMA SOPA. VA DESPUÉS."
+           ],
+           [
+            "ORDENADA",
+            "El oso toma sopa.",
+            "font-size:1.2em",
+            "LEEMOS OTRA VEZ: ¡AHORA SE ENTIENDE!"
+           ]
+          ]
+         },
+         {
+          "tipo": "vuela / el pájaro",
+          "partes": [
+           [
+            "MEZCLADAS",
+            "VUELA · EL PÁJARO",
+            "",
+            "ASÍ ESTÁN MEZCLADAS: NO SE ENTIENDE BIEN."
+           ],
+           [
+            "¿QUIÉN?",
+            "EL PÁJARO",
+            "font-weight:900",
+            "PREGUNTAMOS ¿QUIÉN?: EL PÁJARO. VA PRIMERO."
+           ],
+           [
+            "¿QUÉ HACE?",
+            "VUELA",
+            "font-weight:900",
+            "PREGUNTAMOS ¿QUÉ HACE?: VUELA. VA DESPUÉS."
+           ],
+           [
+            "ORDENADA",
+            "El pájaro vuela.",
+            "font-size:1.2em",
+            "LEEMOS OTRA VEZ: ¡AHORA SE ENTIENDE!"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "armar_x",
+       "p": {
+        "consigna": "ARMÁ LA ORACIÓN: PRIMERO QUIÉN Y DESPUÉS QUÉ HACE. ¡OJO, SOBRA UNA FICHA!",
+        "items": [
+         {
+          "cons": "🐟",
+          "piezas": [
+           "EL PEZ",
+           "NADA."
+          ],
+          "extra": [
+           "VUELA."
+          ],
+          "bien": "¡SÍ! EL PEZ NADA.",
+          "ayuda": "¿QUIÉN? ¿QUÉ HACE?"
+         },
+         {
+          "cons": "🐶",
+          "piezas": [
+           "MI PERRO",
+           "LADRA."
+          ],
+          "extra": [
+           "MAÚLLA."
+          ],
+          "bien": "¡SÍ! MI PERRO LADRA.",
+          "ayuda": "¿QUIÉN? ¿QUÉ HACE?"
+         },
+         {
+          "cons": "🐦",
+          "piezas": [
+           "EL PÁJARO",
+           "CANTA."
+          ],
+          "extra": [
+           "NADA."
+          ],
+          "bien": "¡SÍ! EL PÁJARO CANTA.",
+          "ayuda": "¿QUIÉN? ¿QUÉ HACE?"
+         },
+         {
+          "cons": "👶",
+          "piezas": [
+           "EL BEBÉ",
+           "DUERME."
+          ],
+          "extra": [
+           "LADRA."
+          ],
+          "bien": "¡SÍ! EL BEBÉ DUERME.",
+          "ayuda": "¿QUIÉN? ¿QUÉ HACE?"
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "PALABRAS MEZCLADAS",
+      "definicion": "SI LAS PALABRAS ESTÁN MEZCLADAS, LA ORACIÓN NO SE ENTIENDE.",
+      "ejemplo": "NADA PATO EL"
+     },
+     {
+      "concepto": "EL ORDEN",
+      "definicion": "PRIMERO VA QUIÉN Y DESPUÉS QUÉ HACE, Y LEEMOS DE NUEVO.",
+      "ejemplo": "El pato nada."
+     }
+    ]
+   }
   },
   "4": {
    "estilo": "primeros",
@@ -639,76 +1161,310 @@
     "aplicar",
     "error",
     "error"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "PIENSO, DIGO Y ESCRIBO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA ESCRIBIR UNA ORACIÓN, PRIMERO PENSAMOS QUÉ DECIR Y LO DECIMOS EN VOZ ALTA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "DESPUÉS ESCRIBIMOS CADA PALABRA, SONIDO POR SONIDO, Y AL FINAL LEEMOS TODO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "armar_palabra",
+       "p": {
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "UNÍ QUIÉN CON QUÉ HACE PARA PENSAR UNA ORACIÓN QUE SE ENTIENDA.",
+        "items": [
+         {
+          "pares": [
+           [
+            "EL PEZ",
+            "NADA."
+           ],
+           [
+            "EL PERRO",
+            "LADRA."
+           ],
+           [
+            "EL PÁJARO",
+            "VUELA."
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "LA VACA",
+            "DA LECHE."
+           ],
+           [
+            "EL BEBÉ",
+            "LLORA."
+           ],
+           [
+            "EL GALLO",
+            "CANTA."
+           ]
+          ]
+         }
+        ]
+       }
+      }
+     },
+     {
+      "titulo": "CON ESPACIOS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "ENTRE PALABRA Y PALABRA DEJAMOS UN ESPACIO; SI NO, TODO QUEDA PEGADO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "AL REVISAR MIRAMOS TRES COSAS: MAYÚSCULA, ESPACIOS Y PUNTO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "oracion",
+       "p": {
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "marcar_x",
+       "p": {
+        "consigna": "TOCÁ LA ORACIÓN BIEN ESCRITA: CON MAYÚSCULA, ESPACIOS Y PUNTO.",
+        "items": [
+         {
+          "texto": "[[Mi papá toma mate.|1]] [[Mipapátomamate.|0]] [[mi papá toma mate|0]]"
+         },
+         {
+          "texto": "[[elsolsale|0]] [[El sol sale.|1]] [[El sol sale|0]]"
+         },
+         {
+          "texto": "[[la foca nada.|0]] [[Lafocanada.|0]] [[La foca nada.|1]]"
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "ESCRIBIR UNA ORACIÓN",
+      "definicion": "PENSAMOS, LA DECIMOS EN VOZ ALTA, LA ESCRIBIMOS Y LA LEEMOS.",
+      "ejemplo": "Mi papá toma mate."
+     },
+     {
+      "concepto": "LOS ESPACIOS",
+      "definicion": "ENTRE PALABRA Y PALABRA DEJAMOS UN ESPACIO PARA QUE SE PUEDA LEER.",
+      "ejemplo": "El sol sale. y no Elsolsale."
+     }
+    ]
+   }
   }
  },
  "act": {
   "1": [
    {
+    "t": "classify",
+    "p": "[[esquema]] ¿ES UNA ORACIÓN O NO SE ENTIENDE? UBICÁ CADA UNA.",
+    "o": {
+     "elementos": [
+      "EL PATO NADA.",
+      "SOPA EL",
+      "MI TÍA CANTA.",
+      "LUNA"
+     ],
+     "categorias": [
+      "ES ORACIÓN",
+      "NO SE ENTIENDE"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "EL PATO NADA.": "ES ORACIÓN",
+      "SOPA EL": "NO SE ENTIENDE",
+      "MI TÍA CANTA.": "ES ORACIÓN",
+      "LUNA": "NO SE ENTIENDE"
+     }
+    },
+    "e": "EL PATO NADA Y MI TÍA CANTA DICEN QUIÉN Y QUÉ HACE.",
+    "n": "analizar"
+   },
+   {
+    "t": "multi_select",
+    "p": "[[sopa]] LA ORACIÓN ES: EL OSO TOMA SOPA. ENCONTRÁ SUS PALABRAS EN LA SOPA: OSO, TOMA Y SOPA.",
+    "o": [
+     "OSO",
+     "TOMA",
+     "SOPA"
+    ],
+    "r": {
+     "correctas": [
+      "OSO",
+      "TOMA",
+      "SOPA"
+     ]
+    },
+    "e": "OSO, TOMA Y SOPA SON PALABRAS DE LA ORACIÓN.",
+    "n": "recordar"
+   },
+   {
+    "t": "numeric",
+    "p": "CONTÁ CON APLAUSOS: ¿CUÁNTAS PALABRAS TIENE LA ORACIÓN EL PERRO COME PAN?",
+    "o": {},
+    "r": {
+     "acepta": [
+      4
+     ]
+    },
+    "e": "EL / PERRO / COME / PAN: 4.",
+    "n": "aplicar"
+   },
+   {
     "t": "multiple_choice",
-    "p": "¿CUÁL ES UNA ORACIÓN?",
+    "p": "TOMI DICE QUE SOL YA ES UNA ORACIÓN. ¿CUÁL SÍ ES UNA ORACIÓN?",
     "o": [
      "EL SOL SALE.",
-     "SOL EL",
-     "SALE SOL"
+     "SOL",
+     "EL SOL"
     ],
     "r": {
      "correcta": "EL SOL SALE."
     },
-    "e": "SE ENTIENDE.",
-    "n": "analizar"
-   },
-   {
-    "t": "short_answer",
-    "p": "¿CUÁNTAS PALABRAS TIENE? EL OSO TOMA SOPA.",
-    "o": {},
-    "r": {
-     "acepta": [
-      "4",
-      "cuatro",
-      "CUATRO"
-     ]
-    },
-    "e": "EL, OSO, TOMA, SOPA.",
-    "n": "aplicar"
+    "e": "UNA ORACIÓN DICE QUIÉN Y QUÉ HACE.",
+    "n": "error"
    }
   ],
   "2": [
    {
     "t": "multiple_choice",
-    "p": "¿CÓMO TERMINA UNA ORACIÓN?",
+    "p": "[[comparar]] DOS CHICOS ESCRIBIERON LA MISMA ORACIÓN. ¿QUIÉN LA ESCRIBIÓ BIEN?",
     "o": [
-     "CON UN PUNTO",
-     "CON UNA A",
-     "CON UN ESPACIO"
+     "La vaca come pasto.",
+     "la vaca come pasto"
     ],
     "r": {
-     "correcta": "CON UN PUNTO"
+     "correcta": "La vaca come pasto."
     },
-    "e": "EL PUNTO VA AL FINAL.",
-    "n": "recordar"
+    "e": "EMPIEZA CON MAYÚSCULA Y TERMINA CON PUNTO.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] SOFI ESCRIBIÓ TRES ORACIONES. TOCÁ LA QUE NO TIENE PUNTO.",
+    "o": {
+     "segmentos": [
+      "Mi gato duerme.",
+      "El sol brilla",
+      "Ana salta."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "A EL SOL BRILLA LE FALTA EL PUNTO.",
+    "n": "error"
+   },
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ CON LA LETRA MAYÚSCULA QUE FALTA AL PRINCIPIO: ___i perro ladra.",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "M"
+      ]
+     ]
+    },
+    "e": "Mi perro ladra.",
+    "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "TOMI ESCRIBIÓ: el pato nada. ¿QUÉ LE FALTA AL PRINCIPIO?",
+    "p": "¿DÓNDE VA EL PUNTO EN UNA ORACIÓN?",
     "o": [
-     "LA MAYÚSCULA",
-     "EL PUNTO",
-     "UN ESPACIO"
+     "AL FINAL",
+     "AL PRINCIPIO",
+     "ENTRE DOS PALABRAS"
     ],
     "r": {
-     "correcta": "LA MAYÚSCULA"
+     "correcta": "AL FINAL"
     },
-    "e": "El pato nada.",
-    "n": "error"
+    "e": "EL PUNTO FRENA LA ORACIÓN AL FINAL.",
+    "n": "recordar"
    }
   ],
   "3": [
    {
+    "t": "tokens",
+    "p": "[[oracion:QUIÉN,QUÉ HACE]] ARMÁ LA ORACIÓN CON LAS FICHAS: PRIMERO QUIÉN Y DESPUÉS QUÉ HACE.",
+    "o": {
+     "fichas": [
+      "nada.",
+      "El pato"
+     ]
+    },
+    "r": {
+     "soluciones": [
+      [
+       "El pato",
+       "nada."
+      ]
+     ]
+    },
+    "e": "El pato nada.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA QUIÉN CON LO QUE HACE.",
+    "o": {
+     "izquierda": [
+      "EL GALLO",
+      "LA VACA",
+      "EL PEZ"
+     ],
+     "derecha": [
+      "CANTA",
+      "DA LECHE",
+      "NADA"
+     ]
+    },
+    "r": {
+     "pares": {
+      "EL GALLO": "CANTA",
+      "LA VACA": "DA LECHE",
+      "EL PEZ": "NADA"
+     }
+    },
+    "e": "EL GALLO CANTA, LA VACA DA LECHE, EL PEZ NADA.",
+    "n": "aplicar"
+   },
+   {
     "t": "ordering",
-    "p": "ORDENÁ LA ORACIÓN.",
+    "p": "ORDENÁ LAS PALABRAS PARA QUE LA ORACIÓN SE ENTIENDA.",
     "o": [
-     "SALE.",
+     "SALE",
      "EL",
      "SOL"
     ],
@@ -716,7 +1472,7 @@
      "orden": [
       "EL",
       "SOL",
-      "SALE."
+      "SALE"
      ]
     },
     "e": "EL SOL SALE.",
@@ -724,130 +1480,162 @@
    },
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA VA PRIMERO? PATO NADA EL",
+    "p": "JUAN ORDENÓ ASÍ: SOPA TOMA EL OSO. ¿CÓMO QUEDA BIEN?",
     "o": [
-     "EL",
-     "PATO",
-     "NADA"
+     "EL OSO TOMA SOPA.",
+     "TOMA EL OSO SOPA.",
+     "SOPA EL OSO TOMA."
     ],
     "r": {
-     "correcta": "EL"
+     "correcta": "EL OSO TOMA SOPA."
     },
-    "e": "EL PATO NADA.",
-    "n": "aplicar"
+    "e": "PRIMERO QUIÉN (EL OSO) Y DESPUÉS QUÉ HACE (TOMA SOPA).",
+    "n": "error"
    }
   ],
   "4": [
    {
-    "t": "short_answer",
-    "p": "TERMINÁ LA ORACIÓN: EL OSO TOMA ___.",
+    "t": "fill_blank",
+    "p": "[[secuencia]] COMPLETÁ LOS PASOS PARA ESCRIBIR UNA ORACIÓN: PIENSO → LA DIGO → LA ___ → LA LEO",
     "o": {},
     "r": {
-     "acepta": [
-      "SOPA",
-      "sopa",
-      "Sopa",
-      "LECHE",
-      "leche",
-      "Leche",
-      "TÉ",
-      "té",
-      "TE",
-      "te",
-      "AGUA",
-      "agua",
-      "Agua",
-      "MATE",
-      "mate",
-      "Mate",
-      "JUGO",
-      "jugo",
-      "Jugo"
+     "huecos": [
+      [
+       "ESCRIBO",
+       "escribo"
+      ]
      ]
     },
-    "e": "POR EJEMPLO: SOPA.",
+    "e": "PIENSO, DIGO, ESCRIBO Y LEO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tokens",
+    "p": "[[oracion:QUIÉN,QUÉ HACE,QUÉ]] ARMÁ UNA ORACIÓN SOBRE EL DIBUJO 🧉: QUIÉN, QUÉ HACE Y QUÉ COSA.",
+    "o": {
+     "fichas": [
+      "mate.",
+      "Mi papá",
+      "toma"
+     ]
+    },
+    "r": {
+     "soluciones": [
+      [
+       "Mi papá",
+       "toma",
+       "mate."
+      ]
+     ]
+    },
+    "e": "Mi papá toma mate.",
+    "n": "aplicar"
+   },
+   {
+    "t": "keywords",
+    "p": "ESCRIBÍ UNA ORACIÓN CORTITA QUE TENGA LA PALABRA GATO. ACORDATE: MAYÚSCULA, ESPACIOS Y PUNTO.",
+    "o": {
+     "ayuda": "POR EJEMPLO: QUIÉN ES EL GATO Y QUÉ HACE."
+    },
+    "r": {
+     "grupos": [
+      [
+       "gato*"
+      ]
+     ],
+     "minimo": 1
+    },
+    "e": "POR EJEMPLO: El gato duerme.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "¿CUÁL TIENE ESPACIOS?",
+    "p": "LUCAS ESCRIBIÓ ELPERROLADRA. ¿QUÉ LE FALTÓ?",
     "o": [
-     "MI PAPÁ TOMA MATE.",
-     "MIPAPÁTOMAMATE.",
-     "MI PAPÁTOMA MATE."
+     "LOS ESPACIOS ENTRE PALABRAS",
+     "UNA LETRA P AL PRINCIPIO",
+     "UNA VOCAL EN EL MEDIO"
     ],
     "r": {
-     "correcta": "MI PAPÁ TOMA MATE."
+     "correcta": "LOS ESPACIOS ENTRE PALABRAS"
     },
-    "e": "UN ESPACIO ENTRE PALABRAS.",
-    "n": "analizar"
+    "e": "CON ESPACIOS: EL PERRO LADRA.",
+    "n": "error"
    }
   ],
   "5": [
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CON QUÉ EMPIEZA UNA ORACIÓN?",
+    "p": "[[escape]] ¿CUÁL DE ESTAS ES UNA ORACIÓN?",
     "o": [
-     "CON MAYÚSCULA",
-     "CON PUNTO",
-     "CON ESPACIO"
+     "LA NENA SALTA.",
+     "NENA",
+     "SALTA LA"
     ],
     "r": {
-     "correcta": "CON MAYÚSCULA"
+     "correcta": "LA NENA SALTA."
     },
-    "e": "ARRANCA CON MAYÚSCULA.",
-    "tiempo": 30,
-    "n": "recordar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CUÁNTAS PALABRAS? MAMÁ MIMA A SOFI.",
-    "o": [
-     "4",
-     "3",
-     "5"
-    ],
-    "r": {
-     "correcta": "4"
-    },
-    "e": "MAMÁ, MIMA, A, SOFI.",
-    "tiempo": 30,
+    "e": "DICE QUIÉN Y QUÉ HACE.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CUÁL ES UNA ORACIÓN?",
+    "p": "[[comparar]] ¿CUÁL ESTÁ BIEN ESCRITA?",
     "o": [
-     "LA FOCA NADA.",
-     "FOCA LA",
-     "NADA FOCA LA"
+     "El loro habla.",
+     "el loro habla"
     ],
     "r": {
-     "correcta": "LA FOCA NADA."
+     "correcta": "El loro habla."
     },
-    "e": "SE ENTIENDE.",
-    "tiempo": 30,
+    "e": "MAYÚSCULA, ESPACIOS Y PUNTO.",
     "n": "analizar"
    },
    {
-    "t": "short_answer",
-    "p": "RELÁMPAGO. ¿QUÉ VA AL FINAL DE LA ORACIÓN?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "PUNTO",
-      "punto",
-      "Punto",
-      "EL PUNTO",
-      "el punto",
-      "UN PUNTO",
-      "un punto",
-      "."
+    "t": "tokens",
+    "p": "[[oracion:QUIÉN,QUÉ HACE]] ARMÁ LA ORACIÓN CON LAS FICHAS.",
+    "o": {
+     "fichas": [
+      "vuela.",
+      "El pájaro"
      ]
     },
-    "e": "EL PUNTO.",
-    "tiempo": 30,
-    "n": "recordar"
+    "r": {
+     "soluciones": [
+      [
+       "El pájaro",
+       "vuela."
+      ]
+     ]
+    },
+    "e": "El pájaro vuela.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿QUÉ PARTE DE LA ORACIÓN ES? UBICALA.",
+    "o": {
+     "elementos": [
+      "EL GATO",
+      "DUERME",
+      "LA ABUELA",
+      "TEJE"
+     ],
+     "categorias": [
+      "¿QUIÉN?",
+      "¿QUÉ HACE?"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "EL GATO": "¿QUIÉN?",
+      "DUERME": "¿QUÉ HACE?",
+      "LA ABUELA": "¿QUIÉN?",
+      "TEJE": "¿QUÉ HACE?"
+     }
+    },
+    "e": "EL GATO Y LA ABUELA SON QUIÉN; DUERME Y TEJE, QUÉ HACEN.",
+    "n": "aplicar"
    }
   ]
  },
@@ -855,34 +1643,15 @@
   [
    1,
    {
-    "t": "multiple_choice",
-    "p": "¿CUÁL ES UNA ORACIÓN?",
-    "o": [
-     "MAMÁ MIMA A SOFI.",
-     "MIMA SOFI",
-     "A MAMÁ"
-    ],
-    "r": {
-     "correcta": "MAMÁ MIMA A SOFI."
-    },
-    "e": "DICE ALGO COMPLETO.",
-    "n": "analizar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "short_answer",
-    "p": "¿CUÁNTAS PALABRAS TIENE? LA FOCA TOMA UN COCO.",
+    "t": "numeric",
+    "p": "¿CUÁNTAS PALABRAS TIENE LA ORACIÓN LA VACA COME PASTO?",
     "o": {},
     "r": {
      "acepta": [
-      "5",
-      "cinco",
-      "CINCO"
+      4
      ]
     },
-    "e": "LA, FOCA, TOMA, UN, COCO.",
+    "e": "LA / VACA / COME / PASTO: 4.",
     "n": "aplicar"
    }
   ],
@@ -890,217 +1659,208 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "CADA VAGÓN DEL TREN ES…",
+    "p": "¿CUÁL DE ESTAS ES UNA ORACIÓN QUE SE ENTIENDE?",
     "o": [
-     "UNA PALABRA",
-     "UNA LETRA",
-     "UN PUNTO"
+     "MI TÍA CANTA.",
+     "TÍA MI",
+     "CANTA"
     ],
     "r": {
-     "correcta": "UNA PALABRA"
+     "correcta": "MI TÍA CANTA."
     },
-    "e": "CADA PALABRA ES UN VAGÓN.",
-    "n": "recordar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "¿QUÉ HAY AL FINAL DE UNA ORACIÓN?",
-    "o": [
-     "UN PUNTO",
-     "UNA MAYÚSCULA",
-     "NADA"
-    ],
-    "r": {
-     "correcta": "UN PUNTO"
-    },
-    "e": "EL PUNTO FRENA EL TREN.",
-    "n": "recordar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "¿DÓNDE VA EL PUNTO?",
-    "o": [
-     "AL FINAL",
-     "AL PRINCIPIO",
-     "EN EL MEDIO"
-    ],
-    "r": {
-     "correcta": "AL FINAL"
-    },
-    "e": "EL PUNTO FRENA EL TREN.",
-    "n": "recordar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "¿DÓNDE VA LA MAYÚSCULA?",
-    "o": [
-     "AL PRINCIPIO",
-     "AL FINAL",
-     "EN EL MEDIO"
-    ],
-    "r": {
-     "correcta": "AL PRINCIPIO"
-    },
-    "e": "ARRANCA CON MAYÚSCULA.",
-    "n": "recordar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "ordering",
-    "p": "ORDENÁ LA ORACIÓN.",
-    "o": [
-     "SOPA.",
-     "OSO",
-     "EL",
-     "TOMA"
-    ],
-    "r": {
-     "orden": [
-      "EL",
-      "OSO",
-      "TOMA",
-      "SOPA."
-     ]
-    },
-    "e": "EL OSO TOMA SOPA.",
+    "e": "DICE QUIÉN Y QUÉ HACE.",
     "n": "aplicar"
    }
   ],
   [
-   3,
+   1,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA VA AL FINAL? NADA LA FOCA",
+    "p": "ANA DICE QUE UNA SOLA PALABRA YA ES UNA ORACIÓN. ¿QUÉ LE FALTA A LA PALABRA PERRO PARA SERLO?",
     "o": [
-     "NADA",
-     "LA",
-     "FOCA"
+     "DECIR QUÉ HACE",
+     "UNA VOCAL",
+     "UNA MAYÚSCULA"
     ],
     "r": {
-     "correcta": "NADA"
+     "correcta": "DECIR QUÉ HACE"
     },
-    "e": "LA FOCA NADA.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "ordering",
-    "p": "ORDENÁ LA ORACIÓN.",
-    "o": [
-     "SOFI.",
-     "MIMA",
-     "MAMÁ",
-     "A"
-    ],
-    "r": {
-     "orden": [
-      "MAMÁ",
-      "MIMA",
-      "A",
-      "SOFI."
-     ]
-    },
-    "e": "MAMÁ MIMA A SOFI.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "short_answer",
-    "p": "TERMINÁ LA ORACIÓN: LA FOCA TOMA ___.",
-    "o": {},
-    "r": {
-     "acepta": [
-      "SOPA",
-      "sopa",
-      "Sopa",
-      "AGUA",
-      "agua",
-      "Agua",
-      "LECHE",
-      "leche",
-      "Leche",
-      "TÉ",
-      "té",
-      "TE",
-      "te",
-      "UN COCO",
-      "un coco",
-      "COCO",
-      "coco",
-      "Coco"
-     ]
-    },
-    "e": "POR EJEMPLO: SOPA.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "multiple_choice",
-    "p": "¿QUÉ LE FALTA? mi papá toma mate",
-    "o": [
-     "MAYÚSCULA Y PUNTO",
-     "NADA",
-     "MÁS PALABRAS"
-    ],
-    "r": {
-     "correcta": "MAYÚSCULA Y PUNTO"
-    },
-    "e": "Mi papá toma mate.",
+    "e": "EL PERRO LADRA: AHORA SÍ ES ORACIÓN.",
     "n": "error"
    }
   ],
   [
-   4,
+   2,
    {
     "t": "multiple_choice",
-    "p": "¿CUÁL TIENE ESPACIOS?",
+    "p": "¿CÓMO EMPIEZA UNA ORACIÓN?",
     "o": [
-     "EL SOL SALE.",
-     "ELSOLSALE.",
-     "ELSOL SALE."
+     "CON MAYÚSCULA",
+     "CON UN PUNTO",
+     "CON UN NÚMERO"
     ],
     "r": {
-     "correcta": "EL SOL SALE."
+     "correcta": "CON MAYÚSCULA"
     },
-    "e": "UN ESPACIO ENTRE PALABRAS.",
+    "e": "LA PRIMERA PALABRA EMPIEZA CON LETRA GRANDE.",
+    "n": "recordar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ LO QUE FALTA AL FINAL: La luna brilla___",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "."
+      ]
+     ]
+    },
+    "e": "TERMINA CON PUNTO.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "¿QUÉ LE FALTA A ESTA ORACIÓN? mi gato duerme.",
+    "o": [
+     "LA MAYÚSCULA AL PRINCIPIO",
+     "EL PUNTO AL FINAL",
+     "UN ESPACIO EN EL MEDIO"
+    ],
+    "r": {
+     "correcta": "LA MAYÚSCULA AL PRINCIPIO"
+    },
+    "e": "BIEN ESCRITA: Mi gato duerme.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "ordering",
+    "p": "ORDENÁ LAS PALABRAS PARA ARMAR LA ORACIÓN.",
+    "o": [
+     "NADA",
+     "PEZ",
+     "EL"
+    ],
+    "r": {
+     "orden": [
+      "EL",
+      "PEZ",
+      "NADA"
+     ]
+    },
+    "e": "EL PEZ NADA.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "matching",
+    "p": "UNÍ CADA QUIÉN CON LO QUE HACE.",
+    "o": {
+     "izquierda": [
+      "EL PERRO",
+      "EL PÁJARO",
+      "EL BEBÉ"
+     ],
+     "derecha": [
+      "LADRA",
+      "VUELA",
+      "LLORA"
+     ]
+    },
+    "r": {
+     "pares": {
+      "EL PERRO": "LADRA",
+      "EL PÁJARO": "VUELA",
+      "EL BEBÉ": "LLORA"
+     }
+    },
+    "e": "EL PERRO LADRA, EL PÁJARO VUELA, EL BEBÉ LLORA.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "MILA ORDENÓ: CANTA EL GALLO. ¿QUÉ VA PRIMERO SEGÚN LO QUE APRENDIMOS?",
+    "o": [
+     "EL GALLO",
+     "CANTA",
+     "DA IGUAL"
+    ],
+    "r": {
+     "correcta": "EL GALLO"
+    },
+    "e": "PRIMERO QUIÉN: EL GALLO CANTA.",
     "n": "analizar"
    }
   ],
   [
    4,
    {
-    "t": "short_answer",
-    "p": "¿QUÉ VA ENTRE PALABRA Y PALABRA?",
-    "o": {},
+    "t": "multiple_choice",
+    "p": "¿QUÉ HAY QUE DEJAR ENTRE PALABRA Y PALABRA?",
+    "o": [
+     "UN ESPACIO",
+     "UN PUNTO",
+     "NADA"
+    ],
     "r": {
-     "acepta": [
-      "ESPACIO",
-      "espacio",
-      "Espacio",
-      "UN ESPACIO",
-      "un espacio",
-      "Un espacio"
+     "correcta": "UN ESPACIO"
+    },
+    "e": "SIN ESPACIOS NO SE PUEDE LEER.",
+    "n": "recordar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "ordering",
+    "p": "ORDENÁ LOS PASOS PARA ESCRIBIR UNA ORACIÓN.",
+    "o": [
+     "LA ESCRIBO",
+     "PIENSO QUÉ DECIR",
+     "LA LEO",
+     "LA DIGO EN VOZ ALTA"
+    ],
+    "r": {
+     "orden": [
+      "PIENSO QUÉ DECIR",
+      "LA DIGO EN VOZ ALTA",
+      "LA ESCRIBO",
+      "LA LEO"
      ]
     },
-    "e": "UN ESPACIO.",
-    "n": "recordar"
+    "e": "PIENSO, DIGO, ESCRIBO Y LEO.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "TOMI ESCRIBIÓ: lafocanada. ¿QUÉ TRES COSAS LE FALTAN?",
+    "o": [
+     "MAYÚSCULA, ESPACIOS Y PUNTO",
+     "SOLO EL PUNTO AL FINAL",
+     "UNA VOCAL EN LA PALABRA"
+    ],
+    "r": {
+     "correcta": "MAYÚSCULA, ESPACIOS Y PUNTO"
+    },
+    "e": "BIEN ESCRITA: La foca nada.",
+    "n": "error"
    }
   ]
  ]

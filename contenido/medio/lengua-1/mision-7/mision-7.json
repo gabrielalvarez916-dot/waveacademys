@@ -2,6 +2,7 @@
  "subject_id": "eee219b3-9188-4e94-be06-223054ed5a57",
  "tema": 7,
  "estilo": "primeros",
+ "actualizar_preguntas": true,
  "practica": "Práctica general: letras C, F y B",
  "examen_titulo": "Nivel jefe: letras C, F y B",
  "niveles": {
@@ -154,7 +155,129 @@
     "recordar",
     "recordar",
     "aplicar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LA C Y LA F",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA C SUENA FUERTE CON A, O, U: CA, CO, CU. LA F SUENA FFF, SOPLANDO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "PARA LA F, LOS DIENTES DE ARRIBA TOCAN EL LABIO DE ABAJO Y SOPLAMOS SUAVECITO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "letras",
+       "p": {
+        "letras": [
+         "C",
+         "F"
+        ],
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "letras_x",
+       "p": {
+        "letras": [
+         "C",
+         "F"
+        ],
+        "modo": "inicial",
+        "may": true
+       }
+      }
+     },
+     {
+      "titulo": "CA, CO, CU Y FA, FE, FI, FO, FU",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA C SE JUNTA CON A, O, U; LA F SE JUNTA CON LAS CINCO VOCALES."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "CA DE CASA, CO DE COCO, CU DE CUNA; FO DE FOCA, FI DE FIDEO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "SÍLABAS",
+        "items": [
+         {
+          "nombre": "CA, CO, CU",
+          "inicio": "JUNTAMOS LA C CON A, O Y U.",
+          "texto": "{{CA|C Y A: CA.}} · {{CO|C Y O: CO.}} · {{CU|C Y U: CU.}}",
+          "cierre": "CA, CO, CU: SUENAN FUERTE.",
+          "cierre_txt": "CON LA C LEEMOS CA, CO, CU."
+         },
+         {
+          "nombre": "FA, FE, FI, FO, FU",
+          "inicio": "JUNTAMOS LA F CON CADA VOCAL.",
+          "texto": "{{FA|F Y A: FA.}} · {{FE|F Y E: FE.}} · {{FI|F Y I: FI.}} · {{FO|F Y O: FO.}} · {{FU|F Y U: FU.}}",
+          "cierre": "FA, FE, FI, FO, FU.",
+          "cierre_txt": "CON LA F, SIEMPRE SOPLAMOS."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_x",
+       "p": {
+        "consigna": "MIRÁ EL DIBUJO Y ELEGÍ LA SÍLABA QUE FALTA.",
+        "items": [
+         {
+          "texto": "🏠 [[CA/CO/FA]]SA",
+          "bien": "¡SÍ! CA-SA.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO."
+         },
+         {
+          "texto": "🥥 CO[[CO/CA/FO]]",
+          "bien": "¡SÍ! CO-CO.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO."
+         },
+         {
+          "texto": "🦭 [[FO/CO/FA]]CA",
+          "bien": "¡SÍ! FO-CA.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO."
+         },
+         {
+          "texto": "🛏️ [[CA/CU/FA]]MA",
+          "bien": "¡SÍ! CA-MA.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO."
+         },
+         {
+          "texto": "🔥 [[FUE/CUE/FE]]GO",
+          "bien": "¡SÍ! FUE-GO.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO."
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LA C",
+      "definicion": "CON A, O, U SUENA FUERTE: CA, CO, CU.",
+      "ejemplo": "CA DE CASA, CU DE CUNA"
+     },
+     {
+      "concepto": "LA F",
+      "definicion": "SUENA FFF, CON LOS DIENTES SOBRE EL LABIO Y SOPLANDO.",
+      "ejemplo": "FO DE FOCA"
+     }
+    ]
+   }
   },
   "2": {
    "estilo": "primeros",
@@ -305,7 +428,134 @@
     "recordar",
     "recordar",
     "aplicar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LA B",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA B SUENA CON LOS LABIOS JUNTOS QUE SE ABREN CON LA VOZ: BA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA ESCUCHAMOS AL PRINCIPIO DE BARCO Y EN EL MEDIO DE NUBE."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "letras",
+       "p": {
+        "letras": [
+         "B"
+        ],
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "letras_x",
+       "p": {
+        "letras": [
+         "B"
+        ],
+        "modo": "dibujo",
+        "may": true
+       }
+      }
+     },
+     {
+      "titulo": "BA, BE, BI, BO, BU",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA B SE JUNTA CON CADA VOCAL Y FORMA UNA SÍLABA: BA, BE, BI, BO, BU."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "SE LEEN DE UN GOLPE: BO-TA, BE-BÉ, BU-HO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "SÍLABAS",
+        "items": [
+         {
+          "nombre": "BA, BE, BI, BO, BU",
+          "inicio": "JUNTAMOS LA B CON CADA VOCAL.",
+          "texto": "{{BA|B Y A: BA.}} · {{BE|B Y E: BE.}} · {{BI|B Y I: BI.}} · {{BO|B Y O: BO.}} · {{BU|B Y U: BU.}}",
+          "cierre": "BA, BE, BI, BO, BU.",
+          "cierre_txt": "CADA UNA SE LEE DE UN GOLPE."
+         },
+         {
+          "nombre": "EN PALABRAS",
+          "inicio": "BUSCAMOS SÍLABAS CON B EN PALABRAS.",
+          "texto": "{{BA|BA DE BALLENA.}}LLENA · NU{{BE|BE AL FINAL DE NUBE.}} · {{BO|BO DE BOTA.}}TA",
+          "cierre": "LA B PUEDE ESTAR AL PRINCIPIO O EN EL MEDIO.",
+          "cierre_txt": "LAS SÍLABAS CON B APARECEN EN MUCHAS PALABRAS."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "UNÍ CADA SÍLABA CON EL DIBUJO QUE EMPIEZA ASÍ.",
+        "items": [
+         {
+          "pares": [
+           [
+            "BA",
+            "⛵ BARCO"
+           ],
+           [
+            "BO",
+            "👢 BOTA"
+           ],
+           [
+            "BU",
+            "🦉 BÚHO"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "BE",
+            "👶 BEBÉ"
+           ],
+           [
+            "BA",
+            "🐳 BALLENA"
+           ],
+           [
+            "BI",
+            "🚲 BICICLETA"
+           ]
+          ]
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LA B",
+      "definicion": "SUENA CON LOS LABIOS JUNTOS QUE SE ABREN CON LA VOZ.",
+      "ejemplo": "B DE BARCO"
+     },
+     {
+      "concepto": "SÍLABAS CON B",
+      "definicion": "LA B CON CADA VOCAL FORMA BA, BE, BI, BO, BU.",
+      "ejemplo": "NU-BE TERMINA CON BE"
+     }
+    ]
+   }
   },
   "3": {
    "estilo": "primeros",
@@ -466,7 +716,135 @@
     "recordar",
     "recordar",
     "aplicar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "PALABRAS DEL MAR",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CON C, F Y B LEEMOS PALABRAS NUEVAS, SÍLABA POR SÍLABA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "PRIMERO LEEMOS DESPACIO, DE A PEDACITOS; DESPUÉS, TODO JUNTO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "silabas",
+       "p": {
+        "palabras": [
+         "BARCO",
+         "CASA",
+         "NUBE",
+         "GLOBO"
+        ],
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "JUNTÁ LAS SÍLABAS Y ELEGÍ LA PALABRA QUE SE FORMA.",
+        "items": [
+         {
+          "cons": "<b>FO + CA</b>",
+          "ops": [
+           "FOCA",
+           "CAFO",
+           "BOCA"
+          ],
+          "bien": "¡SÍ! FO-CA: FOCA 🦭.",
+          "ayuda": "LEÉ PRIMERO FO Y DESPUÉS CA."
+         },
+         {
+          "cons": "<b>CU + NA</b>",
+          "ops": [
+           "CUNA",
+           "NACU",
+           "LUNA"
+          ],
+          "bien": "¡SÍ! CU-NA: CUNA.",
+          "ayuda": "LEÉ PRIMERO CU Y DESPUÉS NA."
+         },
+         {
+          "cons": "<b>BO + TE</b>",
+          "ops": [
+           "BOTE",
+           "TEBO",
+           "BOTA"
+          ],
+          "bien": "¡SÍ! BO-TE: BOTE 🚣.",
+          "ayuda": "LEÉ PRIMERO BO Y DESPUÉS TE."
+         },
+         {
+          "cons": "<b>FO + TO</b>",
+          "ops": [
+           "FOTO",
+           "TOFO",
+           "FOCA"
+          ],
+          "bien": "¡SÍ! FO-TO: FOTO 📷.",
+          "ayuda": "LEÉ PRIMERO FO Y DESPUÉS TO."
+         },
+         {
+          "cons": "<b>BO + CA</b>",
+          "ops": [
+           "BOCA",
+           "CABO",
+           "FOCA"
+          ],
+          "bien": "¡SÍ! BO-CA: BOCA 👄.",
+          "ayuda": "LEÉ PRIMERO BO Y DESPUÉS CA."
+         }
+        ]
+       }
+      }
+     },
+     {
+      "titulo": "UNA ORACIÓN DEL MAR",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UNA ORACIÓN JUNTA PALABRAS QUE CUENTAN ALGO: QUIÉN Y QUÉ HACE."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA LEEMOS DOS VECES: LA SEGUNDA, MÁS RÁPIDO Y CON GANAS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "oracion",
+       "p": {
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "oracion_x",
+       "p": {
+        "may": true
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LEER PALABRAS",
+      "definicion": "LEEMOS LAS SÍLABAS EN ORDEN Y DESPUÉS TODO JUNTO.",
+      "ejemplo": "FO… CA: FOCA"
+     },
+     {
+      "concepto": "LEER DOS VECES",
+      "definicion": "LA PRIMERA VEZ DESPACIO, LA SEGUNDA MÁS RÁPIDO.",
+      "ejemplo": "LA FOCA TOMA UN COCO."
+     }
+    ]
+   }
   },
   "4": {
    "estilo": "primeros",
@@ -621,180 +999,473 @@
     "aplicar",
     "aplicar",
     "aplicar"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "ESCRIBIR CON C, F Y B",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA ESCRIBIR, DECIMOS LA PALABRA DESPACIO Y PONEMOS UNA LETRA POR CADA SONIDO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "DESPUÉS LA LEEMOS PARA VER SI NO FALTA NINGUNA LETRA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "armar_palabra",
+       "p": {
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "armar_palabra_x",
+       "p": {
+        "may": true
+       }
+      }
+     },
+     {
+      "titulo": "¿B O P?",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA B Y LA P SE PARECEN: CON LA B LA GARGANTA VIBRA; CON LA P SOLO SALE AIRE."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "TOCATE LA GARGANTA Y DECÍ BA Y PA: ¿SENTÍS LA DIFERENCIA?"
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "silabas",
+       "p": {
+        "palabras": [
+         "PATO",
+         "PELOTA",
+         "BARCO",
+         "GLOBO"
+        ],
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_x",
+       "p": {
+        "consigna": "DECÍ LA PALABRA Y TOCÁ TU GARGANTA. ¿VA CON B O CON P?",
+        "items": [
+         {
+          "texto": "👢 [[BO/PO]]TA",
+          "bien": "¡SÍ! BO-TA.",
+          "ayuda": "¿LA GARGANTA VIBRA (B) O SOLO SALE AIRE (P)?"
+         },
+         {
+          "texto": "🦆 [[PA/BA]]TO",
+          "bien": "¡SÍ! PA-TO.",
+          "ayuda": "¿LA GARGANTA VIBRA (B) O SOLO SALE AIRE (P)?"
+         },
+         {
+          "texto": "☁️ NU[[BE/PE]]",
+          "bien": "¡SÍ! NU-BE.",
+          "ayuda": "¿LA GARGANTA VIBRA (B) O SOLO SALE AIRE (P)?"
+         },
+         {
+          "texto": "🍍 [[PI/BI]]ÑA",
+          "bien": "¡SÍ! PI-ÑA.",
+          "ayuda": "¿LA GARGANTA VIBRA (B) O SOLO SALE AIRE (P)?"
+         },
+         {
+          "texto": "👄 [[BO/PO]]CA",
+          "bien": "¡SÍ! BO-CA.",
+          "ayuda": "¿LA GARGANTA VIBRA (B) O SOLO SALE AIRE (P)?"
+         },
+         {
+          "texto": "⚽ [[PE/BE]]LOTA",
+          "bien": "¡SÍ! PE-LO-TA.",
+          "ayuda": "¿LA GARGANTA VIBRA (B) O SOLO SALE AIRE (P)?"
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "ESCRIBIR",
+      "definicion": "ES PONER UNA LETRA POR CADA SONIDO, EN ORDEN, Y DESPUÉS LEER.",
+      "ejemplo": "FFF-O-C-A: FOCA"
+     },
+     {
+      "concepto": "B O P",
+      "definicion": "CON LA B LA GARGANTA VIBRA; CON LA P SOLO SALE AIRE.",
+      "ejemplo": "BOTA CON B, PATO CON P"
+     }
+    ]
+   }
   }
  },
  "act": {
   "1": [
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA EMPIEZA CON F?",
+    "p": "[[escuchar:FOCA]] ESCUCHÁ LA PALABRA Y TOCÁ EL DIBUJO QUE CORRESPONDE.",
     "o": [
-     "FOCA",
-     "CASA",
-     "BOTA"
+     "🦭 FOCA",
+     "🏠 CASA",
+     "🥥 COCO"
     ],
     "r": {
-     "correcta": "FOCA"
+     "correcta": "🦭 FOCA"
     },
-    "e": "FO-CA."
+    "e": "FFF-O-CA: FOCA EMPIEZA CON F.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] DECÍ CADA PALABRA Y PONELA EN SU GRUPO: ¿EMPIEZA CON CA, CO, CU O CON FFF?",
+    "o": {
+     "elementos": [
+      "CASA",
+      "FOTO",
+      "CUNA",
+      "FIDEO"
+     ],
+     "categorias": [
+      "CON C",
+      "CON F"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "CASA": "CON C",
+      "FOTO": "CON F",
+      "CUNA": "CON C",
+      "FIDEO": "CON F"
+     }
+    },
+    "e": "CASA Y CUNA CON C; FOTO Y FIDEO CON F.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ LA FILA DE SÍLABAS CON F: FA, FE, FI, ___, FU",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "FO",
+       "fo"
+      ]
+     ]
+    },
+    "e": "FA, FE, FI, FO, FU.",
+    "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "¿CÓMO SE LEE C CON A?",
+    "p": "TOMI DICE QUE FOCA EMPIEZA IGUAL QUE COCO. ¿CON QUÉ SONIDO EMPIEZA FOCA?",
     "o": [
-     "CA",
-     "AC",
-     "FA"
+     "FFF",
+     "CO",
+     "BO"
     ],
     "r": {
-     "correcta": "CA"
+     "correcta": "FFF"
     },
-    "e": "C Y A: CA."
+    "e": "FO-CA EMPIEZA CON F; COCO EMPIEZA CON CO.",
+    "n": "error"
    }
   ],
   "2": [
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA EMPIEZA CON B?",
-    "o": [
-     "BOTE",
-     "FOTO",
-     "COCO"
-    ],
-    "r": {
-     "correcta": "BOTE"
-    },
-    "e": "BO-TE."
-   },
-   {
-    "t": "short_answer",
-    "p": "ESCRIBÍ B CON U.",
-    "o": {},
-    "r": {
-     "acepta": [
-      "BU",
-      "bu",
-      "Bu"
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA SÍLABA CON LA PALABRA QUE EMPIEZA ASÍ.",
+    "o": {
+     "izquierda": [
+      "BA",
+      "BO",
+      "BE"
+     ],
+     "derecha": [
+      "⛵ BARCO",
+      "👢 BOTA",
+      "👶 BEBÉ"
      ]
     },
-    "e": "B Y U: BU."
+    "r": {
+     "pares": {
+      "BA": "⛵ BARCO",
+      "BO": "👢 BOTA",
+      "BE": "👶 BEBÉ"
+     }
+    },
+    "e": "BA DE BARCO, BO DE BOTA, BE DE BEBÉ.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] DOS CHICOS LEYERON LAS SÍLABAS NU Y BE, EN ESE ORDEN. ¿QUIÉN LEYÓ BIEN?",
+    "o": [
+     "NUBE",
+     "BENU"
+    ],
+    "r": {
+     "correcta": "NUBE"
+    },
+    "e": "PRIMERO NU Y DESPUÉS BE: NUBE.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "TOCÁ LAS SÍLABAS QUE TIENEN B EN LA PALABRA BEBÉ.",
+    "o": {
+     "segmentos": [
+      "BE",
+      "BÉ"
+     ],
+     "modo": "palabras"
+    },
+    "r": {
+     "tocar": [
+      0,
+      1
+     ]
+    },
+    "e": "BE-BÉ: LAS DOS SÍLABAS TIENEN B.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "LUCÍA DICE QUE BOTA EMPIEZA CON PO. ¿CON QUÉ SÍLABA EMPIEZA?",
+    "o": [
+     "BO",
+     "PO",
+     "TO"
+    ],
+    "r": {
+     "correcta": "BO"
+    },
+    "e": "BO-TA: CON LA B LA GARGANTA VIBRA.",
+    "n": "error"
    }
   ],
   "3": [
    {
+    "t": "numeric",
+    "p": "[[silabas:BICICLETA:🚲]] DECÍ BICICLETA DESPACIO Y APLAUDÍ UNA VEZ POR SÍLABA. ¿CUÁNTAS TIENE?",
+    "o": {},
+    "r": {
+     "acepta": [
+      4
+     ]
+    },
+    "e": "BI-CI-CLE-TA: 4 SÍLABAS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tokens",
+    "p": "[[oracion:QUIÉN,QUÉ HACE,QUÉ]] ARMÁ UNA ORACIÓN CON LAS FICHAS: QUIÉN, QUÉ HACE Y QUÉ COSA.",
+    "o": {
+     "fichas": [
+      "UN COCO",
+      "LA FOCA",
+      "TOMA"
+     ]
+    },
+    "r": {
+     "soluciones": [
+      [
+       "LA FOCA",
+       "TOMA",
+       "UN COCO"
+      ]
+     ]
+    },
+    "e": "LA FOCA TOMA UN COCO.",
+    "n": "aplicar"
+   },
+   {
     "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA FORMAN CU Y NA?",
+    "p": "SI JUNTÁS CU Y NA, ¿QUÉ PALABRA SE FORMA?",
     "o": [
      "CUNA",
      "NACU",
-     "CUBA"
+     "LUNA"
     ],
     "r": {
      "correcta": "CUNA"
     },
-    "e": "CU-NA."
+    "e": "CU-NA: CUNA.",
+    "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "EN: LA FOCA TOMA UN COCO, ¿QUÉ TOMA LA FOCA?",
+    "t": "multi_select",
+    "p": "LEÉ CADA PALABRA Y TOCÁ LAS QUE TIENEN B.",
     "o": [
-     "UN COCO",
-     "UNA SOPA",
-     "UN BOTE"
+     "BOTE",
+     "NUBE",
+     "FOCA",
+     "BOCA",
+     "CASA"
     ],
     "r": {
-     "correcta": "UN COCO"
+     "correctas": [
+      "BOTE",
+      "NUBE",
+      "BOCA"
+     ]
     },
-    "e": "LO DICE LA ORACIÓN."
+    "e": "BOTE, NUBE Y BOCA TIENEN B.",
+    "n": "aplicar"
    }
   ],
   "4": [
    {
     "t": "short_answer",
-    "p": "¿QUÉ LETRA FALTA? NU_E",
+    "p": "[[armar:FOCA:🦭]] ARMÁ LA PALABRA DEL DIBUJO CON LAS LETRAS MEZCLADAS.",
     "o": {},
     "r": {
      "acepta": [
-      "B",
-      "b",
-      "B"
+      "FOCA",
+      "foca",
+      "Foca"
      ]
     },
-    "e": "NU-BE."
+    "e": "FO-CA.",
+    "n": "aplicar"
    },
    {
-    "t": "ordering",
-    "p": "ORDENÁ LAS SÍLABAS DE FOCA.",
-    "o": [
-     "CA",
-     "FO"
-    ],
+    "t": "fill_blank",
+    "p": "[[crucigrama:1,0,h,4;0,1,v,4;3,0,h,4]] COMPLETÁ EL CRUCIGRAMA CON EL NOMBRE DE CADA DIBUJO. 1) 👢 ___ 2) 🥥 ___ 3) 📷 ___",
+    "o": [],
     "r": {
-     "orden": [
-      "FO",
-      "CA"
+     "huecos": [
+      [
+       "BOTA",
+       "bota"
+      ],
+      [
+       "COCO",
+       "coco"
+      ],
+      [
+       "FOTO",
+       "foto"
+      ]
      ]
     },
-    "e": "FO-CA."
+    "e": "BOTA, COCO Y FOTO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "¿QUÉ SÍLABA FALTA EN EL NOMBRE DEL DIBUJO ☁️? NU___",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "BE",
+       "be"
+      ]
+     ]
+    },
+    "e": "NU-BE.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "SOFI QUISO ESCRIBIR BOTA Y ESCRIBIÓ POTA. ¿QUÉ SE CONFUNDIÓ?",
+    "o": [
+     "PUSO P EN VEZ DE B",
+     "PUSO O EN VEZ DE A",
+     "NO SE CONFUNDIÓ"
+    ],
+    "r": {
+     "correcta": "PUSO P EN VEZ DE B"
+    },
+    "e": "BO-TA: LA GARGANTA VIBRA, VA CON B.",
+    "n": "error"
    }
   ],
   "5": [
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CUÁL SUENA COMO UN SOPLIDO?",
+    "p": "[[escape]] ¿QUÉ PALABRA EMPIEZA CON EL MISMO SONIDO QUE FOCA?",
     "o": [
-     "F",
-     "B",
-     "C"
+     "FOTO",
+     "COCO",
+     "BOTA"
     ],
     "r": {
-     "correcta": "F"
+     "correcta": "FOTO"
     },
-    "e": "FFF.",
-    "tiempo": 30
+    "e": "FOCA Y FOTO EMPIEZAN CON FFF.",
+    "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿QUÉ PALABRA ES? BO-CA",
+    "p": "[[escuchar:BARCO]] ESCUCHÁ LA PALABRA Y TOCÁ SU DIBUJO.",
     "o": [
-     "BOCA",
-     "CABO",
-     "COBA"
+     "⛵ BARCO",
+     "🦭 FOCA",
+     "🏠 CASA"
     ],
     "r": {
-     "correcta": "BOCA"
+     "correcta": "⛵ BARCO"
     },
-    "e": "BO-CA.",
-    "tiempo": 30
+    "e": "BAR-CO.",
+    "n": "aplicar"
    },
    {
     "t": "short_answer",
-    "p": "RELÁMPAGO. ¿QUÉ LETRA FALTA? _ASA",
+    "p": "[[armar:CUNA]] ARMÁ LA PALABRA CUNA CON LAS LETRAS MEZCLADAS.",
     "o": {},
     "r": {
      "acepta": [
-      "C",
-      "c",
-      "C"
+      "CUNA",
+      "cuna",
+      "Cuna"
      ]
     },
-    "e": "CASA.",
-    "tiempo": 30
+    "e": "CU-NA.",
+    "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CUÁL ES UNA SÍLABA CON B?",
-    "o": [
-     "BI",
-     "PI",
-     "FI"
-    ],
-    "r": {
-     "correcta": "BI"
+    "t": "classify",
+    "p": "[[esquema]] ¿LA SÍLABA TIENE C, F O B? UBICALA.",
+    "o": {
+     "elementos": [
+      "CA",
+      "FE",
+      "BI",
+      "CU",
+      "FO",
+      "BA"
+     ],
+     "categorias": [
+      "CON C",
+      "CON F",
+      "CON B"
+     ]
     },
-    "e": "B E I.",
-    "tiempo": 30
+    "r": {
+     "categorias": {
+      "CA": "CON C",
+      "FE": "CON F",
+      "BI": "CON B",
+      "CU": "CON C",
+      "FO": "CON F",
+      "BA": "CON B"
+     }
+    },
+    "e": "CA Y CU CON C; FE Y FO CON F; BI Y BA CON B.",
+    "n": "aplicar"
    }
   ]
  },
@@ -803,210 +1474,223 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "¿CON QUÉ LETRA EMPIEZA CAMA?",
+    "p": "¿CUÁL DE ESTAS PALABRAS EMPIEZA CON FFF?",
     "o": [
-     "C",
-     "F",
-     "B"
+     "FIDEO",
+     "CASA",
+     "BOTA"
     ],
     "r": {
-     "correcta": "C"
+     "correcta": "FIDEO"
     },
-    "e": "CA-MA."
+    "e": "FI-DEO EMPIEZA CON F.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ: CA, ___, CU",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "CO",
+       "co"
+      ]
+     ]
+    },
+    "e": "CA, CO, CU.",
+    "n": "aplicar"
    }
   ],
   [
    1,
    {
     "t": "multiple_choice",
-    "p": "¿CON QUÉ LETRA EMPIEZA FIDEO?",
+    "p": "ANA DICE QUE COCO TIENE UNA SOLA SÍLABA CON C. ¿CUÁNTAS TIENE?",
     "o": [
-     "F",
-     "P",
-     "B"
+     "2",
+     "1",
+     "3"
     ],
     "r": {
-     "correcta": "F"
+     "correcta": "2"
     },
-    "e": "FI-DE-O."
+    "e": "CO-CO: LAS DOS SÍLABAS TIENEN C.",
+    "n": "error"
    }
   ],
   [
-   1,
+   2,
    {
-    "t": "multiple_choice",
-    "p": "¿CÓMO SE LEE C CON O?",
-    "o": [
-     "CO",
-     "OC",
-     "FO"
-    ],
-    "r": {
-     "correcta": "CO"
+    "t": "classify",
+    "p": "UBICÁ CADA PALABRA SEGÚN SU PRIMER SONIDO.",
+    "o": {
+     "elementos": [
+      "BOTA",
+      "FOCA",
+      "BARCO",
+      "FOTO"
+     ],
+     "categorias": [
+      "CON B",
+      "CON F"
+     ]
     },
-    "e": "C Y O: CO."
+    "r": {
+     "categorias": {
+      "BOTA": "CON B",
+      "FOCA": "CON F",
+      "BARCO": "CON B",
+      "FOTO": "CON F"
+     }
+    },
+    "e": "BOTA Y BARCO CON B; FOCA Y FOTO CON F.",
+    "n": "aplicar"
    }
   ],
   [
    2,
    {
     "t": "multiple_choice",
-    "p": "¿CON QUÉ LETRA EMPIEZA BEBÉ?",
+    "p": "¿CÓMO SE LEEN JUNTAS LA B Y LA U?",
     "o": [
-     "B",
-     "P",
-     "D"
+     "BU",
+     "UB",
+     "PU"
     ],
     "r": {
-     "correcta": "B"
+     "correcta": "BU"
     },
-    "e": "BE-BÉ."
+    "e": "B Y U: BU.",
+    "n": "aplicar"
    }
   ],
   [
    2,
    {
     "t": "short_answer",
-    "p": "ESCRIBÍ B CON A.",
+    "p": "ESCRIBÍ LA SÍLABA QUE SE FORMA CON LA B Y LA A.",
     "o": {},
     "r": {
      "acepta": [
       "BA",
-      "ba",
-      "Ba"
+      "ba"
      ]
     },
-    "e": "B Y A: BA."
+    "e": "B Y A: BA.",
+    "n": "aplicar"
    }
   ],
   [
-   2,
+   3,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA TIENE B EN EL MEDIO?",
+    "p": "SI JUNTÁS BO Y CA, ¿QUÉ PALABRA SE FORMA?",
     "o": [
-     "NUBE",
-     "BOTA",
+     "BOCA",
+     "CABO",
      "FOCA"
     ],
     "r": {
-     "correcta": "NUBE"
+     "correcta": "BOCA"
     },
-    "e": "NU-BE."
+    "e": "BO-CA: BOCA.",
+    "n": "aplicar"
    }
   ],
   [
    3,
-   {
-    "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA DICE FO-TO?",
-    "o": [
-     "FOTO",
-     "TOFO",
-     "COCO"
-    ],
-    "r": {
-     "correcta": "FOTO"
-    },
-    "e": "FO-TO."
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA FORMAN CU Y BO?",
-    "o": [
-     "CUBO",
-     "BOCU",
-     "CUNA"
-    ],
-    "r": {
-     "correcta": "CUBO"
-    },
-    "e": "CU-BO."
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "EN: EL BEBÉ TIENE UNA BOTA, ¿QUÉ TIENE EL BEBÉ?",
-    "o": [
-     "UNA BOTA",
-     "UN COCO",
-     "UNA FOCA"
-    ],
-    "r": {
-     "correcta": "UNA BOTA"
-    },
-    "e": "LO DICE LA ORACIÓN."
-   }
-  ],
-  [
-   4,
-   {
-    "t": "short_answer",
-    "p": "¿QUÉ LETRA FALTA? _OTO",
-    "o": {},
-    "r": {
-     "acepta": [
-      "F",
-      "f",
-      "F"
-     ]
-    },
-    "e": "FOTO."
-   }
-  ],
-  [
-   4,
-   {
-    "t": "short_answer",
-    "p": "¿QUÉ LETRA FALTA? LO_O",
-    "o": {},
-    "r": {
-     "acepta": [
-      "B",
-      "b",
-      "B"
-     ]
-    },
-    "e": "LOBO."
-   }
-  ],
-  [
-   4,
    {
     "t": "ordering",
-    "p": "ORDENÁ LAS SÍLABAS DE BOTE.",
+    "p": "ORDENÁ LAS PALABRAS PARA ARMAR LA ORACIÓN.",
     "o": [
-     "TE",
-     "BO"
+     "COCO",
+     "FOCA",
+     "LA",
+     "TOMA",
+     "UN"
     ],
     "r": {
      "orden": [
-      "BO",
-      "TE"
+      "LA",
+      "FOCA",
+      "TOMA",
+      "UN",
+      "COCO"
      ]
     },
-    "e": "BO-TE."
+    "e": "LA FOCA TOMA UN COCO.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "numeric",
+    "p": "¿CUÁNTAS SÍLABAS TIENE BALLENA? DECILA DESPACIO.",
+    "o": {},
+    "r": {
+     "acepta": [
+      3
+     ]
+    },
+    "e": "BA-LLE-NA: 3.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ LA LETRA QUE FALTA: ___OCA (EL ANIMAL DEL MAR QUE APLAUDE)",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "F",
+       "f"
+      ]
+     ]
+    },
+    "e": "FOCA.",
+    "n": "aplicar"
    }
   ],
   [
    4,
    {
     "t": "multiple_choice",
-    "p": "¿CÓMO SE ESCRIBE BIEN?",
+    "p": "MATI ESCRIBIÓ NUPE PARA DECIR NUBE. ¿QUÉ LETRA TENÍA QUE PONER?",
     "o": [
-     "BOTA",
-     "POTA",
-     "DOTA"
+     "B",
+     "P",
+     "F"
     ],
     "r": {
-     "correcta": "BOTA"
+     "correcta": "B"
     },
-    "e": "BO-TA."
+    "e": "NU-BE: LA GARGANTA VIBRA, VA CON B.",
+    "n": "error"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "short_answer",
+    "p": "ESCRIBÍ LA PALABRA QUE SE FORMA CON FO Y TO.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "FOTO",
+      "foto",
+      "Foto"
+     ]
+    },
+    "e": "FO-TO: FOTO.",
+    "n": "aplicar"
    }
   ]
  ]
