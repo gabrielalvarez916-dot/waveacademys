@@ -208,3 +208,14 @@ Cada nivel lleva 4 consignas (`carpeta_tipo`):
 4. `escritura`: 1.º y 2.º, textos breves con una base; 3.º y 4.º, textos más completos con condiciones y revisión del borrador; últimos años, producción propia con más autonomía.
 
 La carpeta no se corrige: las cerradas muestran la solución explicada y las abiertas un ejemplo posible y preguntas para revisar.
+
+## Carpeta de Tecnología (Avanzado · 29/11/2026)
+
+Cada nivel lleva 4 consignas (`carpeta_tipo`):
+
+1. y 2. `pregunta`: dos preguntas del tema.
+3. Trabajo técnico, que rota según el tema y no repite el del nivel anterior (al menos tres tipos por misión): `analizar` (partes, material y función), `comparar` (alternativas con criterios), `representar` (vistas, medidas o códigos), `diagrama` (bloques de un proceso o sistema), `ensayo` (leer datos y decidir), `falla` (encontrar el error y proponer un arreglo) o `calcular` (con datos). Los datos van en la consigna y, aparte, la tarea.
+4. `diseno`: desafío que termina en algo que hace el alumno (prototipo, plano, diagrama, ficha o plan), con pasos numerados.
+
+La dificultad sube de a poco: al principio más guía; después el alumno define criterios, justifica decisiones y prevé fallas (mínimo 4 pasos en las misiones 1 y 2, 5 en la 3 y 4, 6 desde la 5, y dentro de una misión nunca menos que el nivel anterior). Lo que no se puede construir (energía nuclear, procesos industriales, electricidad) termina en un diagrama, plano o ficha. Materiales de casa y ningún experimento riesgoso. La carpeta no se corrige: queda la solución explicada y, para el desafío, un diseño posible y preguntas para revisar.
+

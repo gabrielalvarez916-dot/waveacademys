@@ -48,7 +48,14 @@ SIS=lambda t,p,ent,sal,v:{"t":"sistema","titulo":t,"proceso":{"txt":p[0],"emoji"
 VIS=lambda t,cubos,v:{"t":"vistas","titulo":t,"cubos":cubos,"voz":v}
 def escribir(n, M, STEPS, TIT, CLS):
     d = os.path.join(AQUI, f"mision-{n}"); os.makedirs(d, exist_ok=True)
-    json.dump(M, open(os.path.join(d, f"mision-{n}.json"), "w"), ensure_ascii=False)
+    ruta = os.path.join(d, f"mision-{n}.json")
+    if os.path.exists(ruta):  # la carpeta nueva (tools/carpeta/tecnologia1.py) no se pisa al regenerar
+        for k, V in json.load(open(ruta, encoding="utf-8"))["niveles"].items():
+            if V.get("carpeta_tipo"):
+                N = M["niveles"].get(k) or M["niveles"][int(k)]
+                for c in ("carpeta", "carpeta_nivel", "carpeta_tipo", "carpeta_dificultad", "respuestas_carpeta"): N[c] = V.get(c)
+                N["soluciones"]["carpeta"] = V["soluciones"]["carpeta"]
+    json.dump(M, open(ruta, "w"), ensure_ascii=False)
     for k, es in CLS.items():
         json.dump({"slug":f"tec1-m{n}-n{k}","step_id":STEPS[k],"materia":"Tecnología I","titulo":TIT[k],"sub":f"Tecnología I · Misión {n} · Nivel {k}","escenas":es},open(os.path.join(RAIZ,f"tec1-m{n}-n{k}.json"),"w"),ensure_ascii=False)
     print("ok misión", n)

@@ -535,6 +535,45 @@ def lengua_carpeta(ruta, M, nivel):
     return out
 
 
+# 29/11/2026 (Gabriel): carpeta de Tecnología (Avanzado): dos preguntas del tema + un trabajo técnico que rota + un desafío de
+# diseño que termina en algo hecho por el alumno, con más pasos propios a medida que avanza la materia.
+TEC_TRABAJO = ('analizar', 'comparar', 'representar', 'diagrama', 'ensayo', 'falla', 'calcular')
+
+
+def tecnologia_carpeta(ruta, M, nivel):
+    u = ubicar(ruta)
+    if u['medio'] or u['familia'] != 'tecnologia':
+        return []
+    out, tipos, anterior, pasos_antes = [], set(), None, 0
+    minimo = 4 + min(2, (int(M.get('tema') or 1) - 1) // 2)  # misiones 1-2: 4 pasos; 3-4: 5; 5 en adelante: 6
+    for k, N in sorted(M.get('niveles', {}).items(), key=lambda x: int(x[0])):
+        car = N.get('carpeta')
+        if not car:
+            continue
+        ct = N.get('carpeta_tipo') or []
+        sol = (N.get('soluciones') or {}).get('carpeta') or []
+        if len(car) != 4 or len(ct) != 4 or ct[:2] != ['pregunta', 'pregunta'] or ct[2] not in TEC_TRABAJO or ct[3] != 'diseno':
+            out.append(f'- Nivel {k}: la carpeta de Tecnología lleva 4 consignas: dos preguntas del tema, un trabajo técnico y un desafío de diseño (carpeta_tipo: pregunta, pregunta, {"/".join(TEC_TRABAJO)}, diseno).')
+            anterior = None
+            continue
+        if ct[2] == anterior:
+            out.append(f'- Nivel {k}: el trabajo técnico de la carpeta repite el tipo del nivel anterior ({ct[2]}).')
+        anterior = ct[2]
+        tipos.add(ct[2])
+        if '\n\n' not in str(car[2]):
+            out.append(f'- Nivel {k}: el trabajo técnico de la carpeta necesita los datos o la situación y, aparte (línea en blanco), la tarea.')
+        pasos = len(re.findall(r'(?m)^\d+\. ', str(car[3])))
+        if pasos < minimo or pasos < pasos_antes:
+            out.append(f'- Nivel {k}: el desafío de diseño de la carpeta necesita pasos numerados: al menos {minimo} en esta misión y no menos que en el nivel anterior (tiene {pasos}).')
+        pasos_antes = pasos
+        if len(sol) != 4 or len(str(sol[2]).split()) < 10 or 'Un diseño posible' not in str(sol[3]) or 'Revisá' not in str(sol[3]):
+            out.append(f'- Nivel {k}: la carpeta de Tecnología deja la solución explicada del trabajo técnico y, en el desafío, un diseño posible y preguntas para revisar ("Revisá").')
+    con = sum(1 for N in M.get('niveles', {}).values() if N.get('carpeta'))
+    if con >= 3 and len(tipos) < 3:
+        out.append('- La carpeta de Tecnología tiene que usar al menos tres tipos distintos de trabajo técnico en la misión.')
+    return out
+
+
 def _sin_pdf_nuevo(ruta, M):
     # 26/11/2026: lo que tiene PDF va tal cual a Recursos; lo que tiene lección y no PDF, no lleva PDF. Las reglas del PDF no aplican.
     if os.path.relpath(os.path.abspath(ruta), os.path.dirname(AQUI)).replace('\\', '/') in existentes(): return True
@@ -567,6 +606,7 @@ def revisar(ruta, forzar=False):
     for aviso in razonamiento_carpeta(ruta, M, nivel): err.append(aviso)
     for aviso in produccion_carpeta(ruta, M, nivel): err.append(aviso)
     for aviso in ingles_carpeta(ruta, M, nivel): err.append(aviso)
+    for aviso in tecnologia_carpeta(ruta, M, nivel): err.append(aviso)
     for aviso in lengua_carpeta(ruta, M, nivel):
         err.append(aviso)
     for k, N in sorted((M.get('niveles') or {}).items()):
