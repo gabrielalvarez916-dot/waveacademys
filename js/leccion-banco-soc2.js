@@ -247,7 +247,7 @@
   // =====================================================================================
   function pol(pts, f, borde, w) { return '<polygon points="' + pts + '" fill="' + f + '" stroke="' + (borde || '#fff') + '" stroke-width="' + (w || 1.5) + '" stroke-linejoin="round"/>'; }
   function conPartes(dibujo, partes, intro, cierre) { // partes: [nombre, explicación, x, y, consigna de práctica]
-    function marcas(k, tap) { var s = ''; partes.forEach(function (q, j) { if (tap) s += '<g data-t="' + j + '" class="nat-tap">' + ci(q[2], q[3], 12, '#fff', C.osc) + tx(q[2], q[3] + 4, j + 1, { a: 'middle', s: 11, w: 900 }) + '</g>';
+    function marcas(k, tap) { var s = ''; partes.forEach(function (q, j) { if (q[5] && (tap || j <= k || k < 0)) s += ln(q[2], q[3], q[5], q[6], C.osc, 1.5); if (tap) s += '<g data-t="' + j + '" class="nat-tap">' + ci(q[2], q[3], 12, '#fff', C.osc) + tx(q[2], q[3] + 4, j + 1, { a: 'middle', s: 11, w: 900 }) + '</g>';
       else if (j <= k) { var an = q[0].length * 6.4 + 14, x = Math.max(an / 2 + 3, Math.min(467 - an / 2, q[2])); s += rc(x - an / 2, q[3] - 11, an, 21, j === k ? '#FFF3C4' : '#fff', j === k ? C.coral : C.teal, 8) + tx(x, q[3] + 4, q[0], { a: 'middle', s: 11, w: 900 }); } }); return s; }
     var ej = function (el) { escena(el, '', function () { var P = [{ vis: S(470, 250, dibujo(-1)), txt: intro }];
       partes.forEach(function (q, k) { P.push({ vis: S(470, 250, dibujo(k) + marcas(k)), txt: '<b>' + q[0] + '</b>: ' + q[1] + '.' }); });
@@ -323,6 +323,73 @@
   M.altura_temp = { tipo: 'ejemplo', pasos: true, render: function (el) { escena(el, '', function () { var P = [{ vis: S(470, 230, monte(24, -1)), txt: 'Subimos una montaña. Como regla aproximada, el aire se enfría unos <b>6 °C cada 1000 metros</b>.' }];
     [0, 1, 2, 3, 4].forEach(function (j) { P.push({ vis: S(470, 230, monte(24, j)), txt: 'A <b>' + j * 1000 + ' m</b>: ' + (24 - 6 * j) + ' °C' + (j ? ' (6 menos que 1000 m más abajo).' : ', en la base.') }); }); return P; }); } };
   M.altura_temp_x = { tipo: 'ejercicio', render: function (el, p, api) { respuesta(el, api, function () { var base = R(18, 32), j = R(1, 4); return { cons: 'En la base hay <b>' + base + ' °C</b> y la temperatura baja 6 °C cada 1000 m. ¿Cuántos grados habrá a <b>' + j * 1000 + ' m</b>?', html: S(470, 230, monte(base, 0)), campos: [{ lab: 'Temperatura:', v: base - 6 * j, un: '°C' }], ayuda: 'Restá 6 por cada 1000 m.', bien: '¡Bien! ' + (base - 6 * j) + ' °C.' }; }); } };
+
+  // =====================================================================================
+  // RECURSOS Y PROBLEMAS AMBIENTALES
+  // =====================================================================================
+  // Reserva: cuánto queda según lo que se extrae y lo que se repone
+  var RES = [['No renovable', 0, 20, 'no se repone: cada extracción la achica y en algún momento se acaba', '🛢️'], ['Renovable usado con cuidado', 15, 15, 'se saca lo mismo que se repone: se mantiene', '🌳'], ['Renovable sobreexplotado', 10, 25, 'se saca más rápido de lo que se repone: también se puede agotar', '🐟']];
+  function tanques(c, hasta) { var s = rc(0, 0, 470, 220, '#F5F9F8', C.gris, 8) + tx(14, 20, c[0] + ' ' + c[4], { s: 12, w: 900 }) + tx(456, 20, 'repone ' + c[1] + ' · saca ' + c[2] + ' por período', { a: 'end', s: 10, w: 800 }), v = 100;
+    for (var k = 0; k <= 4; k++) { var x = 30 + k * 88; s += rc(x, 45, 60, 140, '#fff', C.osc, 6); if (k <= hasta) s += rc(x + 3, 182 - v * 1.34, 54, v * 1.34, v > 50 ? C.teal : C.coral, null, 3) + tx(x + 30, 202, v, { a: 'middle', s: 12, w: 900 }); s += tx(x + 30, 216, k ? 'período ' + k : 'inicio', { a: 'middle', s: 9 }); v = Math.max(0, Math.min(100, v + c[1] - c[2])); }
+    return S(470, 222, s); }
+  M.reserva = { tipo: 'ejemplo', pasos: true, render: function (el) { escena(el, sel('c', 'Caso', RES.map(function (c, i) { return [i, c[0]]; }), 0), function (o) { var c = RES[+(o.c || 0)], P = [{ vis: tanques(c, 0), txt: 'Empezamos con una reserva de <b>100 unidades</b>. En cada período se repone y se saca una cantidad.' }];
+    for (var k = 1; k <= 4; k++) P.push({ vis: tanques(c, k), txt: 'Período ' + k + ': sumamos ' + c[1] + ' y restamos ' + c[2] + '.' }); P.push({ vis: tanques(c, 4), txt: '<b>' + c[0] + '</b>: ' + c[3] + '. Cambiá el caso para comparar.' }); return P; }); } };
+  M.reserva_x = { tipo: 'ejercicio', render: function (el, p, api) { respuesta(el, api, function () { var rep = R(0, 8), saca = rep + R(3, 10), n = R(2, 5), ini = R(10, 20) * 10; return { cons: 'Una reserva tiene <b>' + ini + '</b> unidades. En cada período se reponen <b>' + rep + '</b> y se sacan <b>' + saca + '</b>. ¿Cuántas quedan después de <b>' + n + '</b> períodos?', campos: [{ lab: 'Quedan:', v: ini + n * (rep - saca), un: 'unidades' }], ayuda: 'En cada período cambia lo que se repone menos lo que se saca.', bien: '¡Bien!' }; }); } };
+
+  // Formación de los combustibles fósiles, en capas
+  var FOS = [['Vida en el mar', 'hace millones de años, muchísimos organismos pequeños vivían en mares y pantanos'], ['Se depositan', 'al morir, sus restos se acumulan en el fondo'], ['Quedan enterrados', 'capas de sedimentos los cubren cada vez más'], ['Presión y calor', 'durante millones de años, en las profundidades, los restos se transforman'], ['Yacimiento', 'petróleo y gas quedan atrapados en las rocas, y desde un pozo se pueden extraer']];
+  function capasFos(k) { var s = rc(0, 0, 470, 230, '#D6ECFA') + rc(0, 50, 470, 70, '#64B5F6');
+    if (k === 0) s += em(80, 90, '🦐', 26) + em(190, 78, '🐚', 24) + em(300, 100, '🦠', 22) + em(390, 82, '🐟', 26);
+    s += rc(0, 120, 470, 110, '#BCAAA4'); if (k === 1) s += em(90, 132, '🐚', 20) + em(210, 134, '🦐', 20) + em(340, 132, '🐟', 20);
+    if (k >= 2) s += rc(0, 120, 470, 30, '#D7CCC8') + rc(0, 150, 470, 28, '#A1887F') + rc(70, 178, 330, 22, k >= 3 ? '#5D4037' : '#8D6E63', null, 10);
+    if (k === 3) s += em(120, 218, '🔥', 20) + em(360, 218, '🔥', 20) + fl(235, 110, 235, 170, C.coral, 5) + tx(245, 140, 'presión', { s: 11, w: 900 });
+    if (k >= 4) s += rc(150, 166, 170, 12, '#FFE082', null, 6) + tx(235, 193, 'petróleo', { a: 'middle', s: 11, w: 900, c: '#fff' }) + tx(142, 176, 'gas', { a: 'end', s: 10, w: 900 }) + ln(235, 36, 235, 188, C.osc, 4) + em(235, 38, '🏗️', 28);
+    return S(470, 230, s + rc(8, 8, 150, 22, '#fff', C.teal, 8) + tx(83, 23, (k + 1) + '. ' + FOS[k][0], { a: 'middle', s: 11, w: 900 })); }
+  M.formacion_fosil = { tipo: 'ejemplo', pasos: true, render: function (el) { escena(el, '', function () { return FOS.map(function (f, k) { return { vis: capasFos(k), txt: '<b>' + f[0] + '</b>: ' + f[1] + '.' }; }); }); } };
+  M.formacion_fosil_x = { tipo: 'ejercicio', render: function (el, p, api) { ordenar(el, api, function () { return { cons: 'Ordená cómo se formó un yacimiento.', items: FOS.map(function (f) { return f[0]; }), ayuda: 'Primero hubo vida; después quedó enterrada.', bien: '¡Bien ordenado!' }; }); otro(el); } };
+
+  // El agua del planeta: de todo el total a lo que está a mano
+  var AGUA = [['Toda el agua', [['Salada', 97.5, '#1565C0'], ['Dulce', 2.5, '#4FC3F7']], 'Si miramos <b>toda el agua</b> del planeta, casi toda es salada.'], ['El agua dulce', [['Hielos', 69, '#B3E5FC'], ['Subterránea', 30, '#8D6E63'], ['Superficie y otras', 1, '#26A69A']], 'Ahora miramos <b>solo la dulce</b>: la mayor parte está congelada o bajo tierra. En ríos y lagos hay muy poca.']];
+  function barraAgua(g) { var s = rc(0, 0, 470, 190, '#F5F9F8', C.gris, 8) + tx(235, 26, g[0] + ' = 100 %', { a: 'middle', s: 13, w: 900 }), x = 20;
+    g[1].forEach(function (q, j) { var w = Math.max(5, q[1] * 4.3); s += rc(x, 50, w, 60, q[2], C.osc, 2); x += w; s += rc(30, 128 + j * 20, 13, 13, q[2], C.osc, 2) + tx(50, 139 + j * 20, q[0] + ': cerca de ' + String(q[1]).replace('.', ',') + ' %', { s: 12, w: 800 }); }); return S(470, 190, s); }
+  M.agua_planeta = { tipo: 'ejemplo', pasos: true, render: function (el) { escena(el, '', function () { return AGUA.map(function (g) { return { vis: barraAgua(g), txt: g[2] }; }).concat([{ vis: barraAgua(AGUA[1]), txt: 'Por eso el agua dulce disponible es <b>escasa</b> y conviene cuidarla. Los valores son aproximados.' }]); }); } };
+  M.agua_planeta_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, Q = [[0, '¿Qué parte de <b>toda</b> el agua es la más grande?', 'Salada'], [1, 'Del agua <b>dulce</b>, ¿dónde está la mayor parte?', 'Hielos'], [1, 'Del agua <b>dulce</b>, ¿qué parte es la segunda en tamaño?', 'Subterránea'], [1, 'Del agua <b>dulce</b>, ¿cuál es la porción más chica?', 'Superficie y otras']];
+    elegir(el, api, function () { var q = Q[rot(Q.length, u)], g = AGUA[q[0]]; return { cons: q[1], html: barraAgua(g), ops: mezclar(g[1].map(function (x) { return x[0]; })), ok: q[2], bien: '¡Bien! ' + q[2] + '.' }; }); otro(el); } };
+
+  var D_minerales_mapa = conPartes(function () { return planisferio() + em(115, 145, '🟠', 14) + em(126, 172, '⚪', 14) + em(150, 135, '⚫', 14) + em(415, 172, '⚫', 14); },
+    [['Cobre', 'se usa en cables; Chile y Perú son grandes productores', 45, 135, 'el mineral de los cables, que se produce mucho en Chile y Perú', 109, 145], ['Litio', 'se usa en baterías; hay grandes reservas en Argentina, Bolivia y Chile', 55, 195, 'el mineral de las baterías', 120, 173], ['Hierro de Brasil', 'con el hierro se fabrica acero', 215, 165, 'el hierro que se produce en América del Sur', 156, 136], ['Hierro de Australia', 'Australia es uno de los mayores productores', 330, 205, 'el hierro que se produce en Oceanía', 409, 175]],
+    'Ubicamos algunos <b>minerales importantes</b> en el planisferio. Es un esquema: las marcas son aproximadas.', 'Los minerales <b>no están repartidos parejo</b>: por eso se comercian entre países.');
+  M.minerales_mapa = { tipo: 'ejemplo', pasos: true, render: D_minerales_mapa.ej };
+  M.minerales_mapa_x = { tipo: 'ejercicio', render: D_minerales_mapa.ex };
+
+  var D_perfil_suelo = conPartes(function (k) { return rc(0, 0, 470, 60, '#D6ECFA') + res(rc(0, 60, 470, 18, '#4E342E') + em(60, 44, '🌱', 30) + em(210, 34, '🌳', 46) + em(400, 46, '🌾', 28), k, 0) + res(rc(0, 78, 470, 48, '#795548') + em(150, 112, '🪱', 22), k, 1) + res(rc(0, 126, 470, 56, '#BCAAA4'), k, 2) + res(rc(0, 182, 470, 68, '#8D8D8D') + em(90, 226, '🪨', 30) + em(390, 220, '🪨', 36), k, 3) + ln(215, 52, 190, 105, '#3E2723', 2) + ln(215, 52, 244, 115, '#3E2723', 2); },
+    [['Capa orgánica', 'restos de hojas y seres vivos en descomposición', 355, 69, 'la capa con hojas y restos en descomposición'], ['Capa superior', 'es oscura y rica en nutrientes; allí crecen la mayoría de las raíces', 320, 101, 'la capa fértil donde están la mayoría de las raíces'], ['Subsuelo', 'tiene menos materia orgánica y acumula minerales', 300, 154, 'la capa con menos materia orgánica que acumula minerales'], ['Roca madre', 'la roca que, al romperse muy lentamente, da origen al suelo', 240, 214, 'la roca que da origen al suelo']],
+    'Cortamos el terreno para ver el <b>suelo por dentro</b>, en capas.', 'Formar suelo lleva <b>cientos o miles de años</b>, y se puede perder en poco tiempo.');
+  M.perfil_suelo = { tipo: 'ejemplo', pasos: true, render: D_perfil_suelo.ej };
+  M.perfil_suelo_x = { tipo: 'ejercicio', render: D_perfil_suelo.ex };
+
+  var D_escalas = conPartes(function (k) { return rc(0, 0, 470, 250, '#F5F9F8') + res(ci(235, 125, 118, '#BBDEFB', C.osc) + em(150, 62, '🌍', 28), k, 2) + res(ci(235, 135, 80, '#C5E1A5', C.osc) + em(190, 108, '🏞️', 26), k, 1) + res(ci(235, 150, 40, '#FFE082', C.osc) + em(235, 172, '🏘️', 24), k, 0); },
+    [['Local', 'afecta un lugar acotado, como un arroyo contaminado de un barrio', 235, 142, 'un problema de un barrio'], ['Regional', 'afecta un área grande, como una cuenca que cruza provincias o países', 235, 84, 'un problema de una cuenca que comparten varios lugares'], ['Global', 'afecta a todo el planeta, como los gases que se acumulan en la atmósfera', 235, 30, 'un problema de todo el planeta']],
+    'Un problema ambiental puede tener distintos <b>alcances</b>. Vamos de lo más chico a lo más grande.', 'Las escalas se <b>conectan</b>: muchas acciones locales influyen en problemas globales.');
+  M.escalas = { tipo: 'ejemplo', pasos: true, render: D_escalas.ej };
+  M.escalas_x = { tipo: 'ejercicio', render: D_escalas.ex };
+
+  var D_invernadero = conPartes(function (k) { return rc(0, 0, 470, 250, '#102A43') + '<path d="M0,95 Q235,35 470,95 L470,215 L0,215 Z" fill="#B3E5FC" fill-opacity=".85"/>' + rc(0, 205, 470, 45, '#7CB342') + em(42, 36, '☀️', 44) +
+      res(fl(70, 52, 150, 196, '#FBC02D', 5), k, 0) + res(fl(185, 200, 225, 130, '#E53935', 5), k, 1) + res(fl(300, 200, 330, 100, '#E53935', 4) + fl(330, 100, 365, 195, '#E53935', 4) + em(292, 92, '🫧', 20) + em(368, 92, '🫧', 20), k, 2) + res(fl(415, 196, 450, 30, '#FF8A65', 4), k, 3); },
+    [['Llega la luz', 'la energía del Sol atraviesa la atmósfera y calienta la superficie', 105, 105, 'la energía que llega desde el Sol'], ['La Tierra emite calor', 'la superficie calentada devuelve energía hacia arriba', 175, 165, 'el calor que sale de la superficie'], ['Los gases retienen calor', 'dióxido de carbono, metano y vapor de agua retienen una parte y la devuelven hacia abajo', 335, 128, 'el calor que los gases devuelven hacia la superficie'], ['Una parte se escapa', 'el resto sale al espacio', 410, 40, 'el calor que sale al espacio']],
+    'Sigamos el recorrido de la <b>energía</b> entre el Sol, la Tierra y la atmósfera.', 'El efecto es natural y necesario. Con <b>más gases</b>, se retiene más calor.');
+  M.invernadero = { tipo: 'ejemplo', pasos: true, render: D_invernadero.ej };
+  M.invernadero_x = { tipo: 'ejercicio', render: D_invernadero.ex };
+
+  // Erosión: la misma lluvia sobre una ladera con y sin cubierta
+  var ERO = [['Con árboles', 'las hojas frenan las gotas y las raíces sujetan el suelo: se pierde poco', 1], ['Sin cubierta', 'las gotas golpean el suelo desnudo y el agua lo arrastra pendiente abajo', 0]];
+  function ladera(con, fase) { var s = rc(0, 0, 470, 220, '#D6ECFA') + em(120, 30, '🌧️', 34) + em(300, 36, '🌧️', 30) + pol('0,70 470,185 470,220 0,220', '#8D6E63');
+    if (con) { for (var k = 0; k < 6; k++) s += em(45 + k * 74, 68 + k * 18, '🌳', 32); }
+    if (fase >= 1) s += fl(110, 92, 330, 146, con ? '#64B5F6' : '#5D4037', con ? 3 : 8);
+    if (fase >= 2) s += pol(con ? '400,176 470,193 470,206 400,188' : '300,152 470,150 470,194', '#5D4037') + tx(462, 214, con ? 'poco suelo arrastrado' : 'mucho suelo arrastrado', { a: 'end', s: 11, w: 900, c: '#fff' });
+    return S(470, 220, s); }
+  M.erosion = { tipo: 'ejemplo', pasos: true, render: function (el) { escena(el, '', function () { var P = []; ERO.forEach(function (e) { P.push({ vis: ladera(e[2], 0), txt: '<b>' + e[0] + '</b>: empieza a llover sobre la ladera.' }, { vis: ladera(e[2], 1), txt: 'El agua corre pendiente abajo.' }, { vis: ladera(e[2], 2), txt: '<b>' + e[0] + '</b>: ' + e[1] + '.' }); }); return P; }); } };
+  M.erosion_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}; elegir(el, api, function () { var e = ERO[rot(2, u)]; return { cons: 'Mirá cuánto suelo se arrastró. ¿Cómo estaba la ladera? (los árboles están ocultos)', html: ladera(e[2], 2).replace(/<text[^>]*>🌳<\/text>/g, '').replace(/(mucho|poco) suelo arrastrado/, ''), ops: mezclar(['Con árboles', 'Sin cubierta']), ok: e[0], bien: '¡Bien! ' + e[0] + ': ' + e[1] + '.' }; }); otro(el); } };
 
   var css = document.createElement('style');
   css.textContent = ['.soc2-per{display:flex;flex-direction:column;gap:6px}.soc2-per-h{display:grid;grid-template-columns:1fr 1fr;gap:90px;text-align:center}.soc2-per-h b{padding:6px;border-radius:10px;background:#087E83;color:#fff;font-size:.85rem}.soc2-per-f{display:grid;grid-template-columns:1fr 84px 1fr;gap:6px;align-items:center;opacity:.6}.soc2-per-f.on{opacity:1}.soc2-per-f span{padding:6px 8px;border-radius:10px;background:#F5F9F8;font-size:.85rem}.soc2-per-f i{font-style:normal;text-align:center;font-size:1.3rem;display:flex;flex-direction:column}.soc2-per-f small{font-size:.7rem;font-weight:800}.soc2-per-f em{font-style:normal;font-size:.65rem;font-weight:900;border-radius:6px;padding:1px 3px}.soc2-per-f em.c{background:#FFE0B2;color:#C2552E}.soc2-per-f em.p{background:#D7F0E9;color:#066A6E}',

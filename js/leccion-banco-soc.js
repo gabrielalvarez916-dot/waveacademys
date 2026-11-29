@@ -22,7 +22,9 @@
     var X = function (a) { return 25 + (a - mn) / (mx - mn) * 420; }, s = ln(20, 130, 450, 130, C.osc, 3), paso = mx - mn > 2000 ? 1000 : mx - mn > 600 ? 100 : mx - mn > 150 ? 50 : 10;
     for (var a = Math.ceil(mn / paso) * paso; a <= mx; a += paso) { s += ln(X(a), 124, X(a), 136, C.osc, 1.5) + tx(X(a), 152, a === 0 ? '0' : anio(a), { a: 'middle', s: 9.5 }); }
     if (mn < 0 && mx > 0) s += ln(X(0), 100, X(0), 140, C.coral, 2) + tx(X(0), 96, 'nacimiento de Cristo', { a: 'middle', s: 9.5, c: C.coral, w: 800 });
-    L.forEach(function (e, j) { if (j >= hasta) return; var x = X(e[1]), y = 110 - (j % 3) * 30, on = j === hasta - 1 || j === marcaA || j === marcaB; s += ln(x, y + 8, x, 130, on ? C.coral : C.gris, 1.5) + em(x, y - 4, e[2], on ? 20 : 15) + (on ? txw(Math.min(360, Math.max(110, x)), y - 22, e[0] + ' (' + anio(e[1]) + ')', { a: 'middle', s: 10.5, w: 800, c: C.coral }, 24) : ''); });
+    var rotulos = '';
+    L.forEach(function (e, j) { if (j >= hasta) return; var x = X(e[1]), y = 110 - (j % 3) * 30, on = j === hasta - 1 || j === marcaA || j === marcaB; s += ln(x, y + 8, x, 130, on ? C.coral : C.gris, 1.5) + em(x, y - 4, e[2], on ? 20 : 15); rotulos += (on ? txw(Math.min(360, Math.max(110, x)), y - 22, e[0] + ' (' + anio(e[1]) + ')', { a: 'middle', s: 10.5, w: 800, c: C.coral }, 24) : ''); });
+    s += rotulos; // el rótulo va encima de los demás íconos
     if (marcaA != null && marcaB != null) { var xa = X(L[marcaA][1]), xb = X(L[marcaB][1]); s += '<path d="M' + r1(xa) + ',168 L' + r1(xb) + ',168" stroke="' + C.teal + '" stroke-width="3" marker-start="url(#natfl)" marker-end="url(#natfl)"/>' + tx((xa + xb) / 2, 186, fmt(entre(L[marcaA][1], L[marcaB][1])) + ' años', { a: 'middle', s: 13, w: 900, c: C.teal }); }
     return S(470, 195, s); }
   M.linea_historica = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var L0 = p.items ? p.items.map(function (e) { return [e.t, e.a, e.e || '📌']; }) : LINEAS[p.linea || 'america'] || LINEAS.america;
