@@ -103,7 +103,7 @@
   {
    "t": "balanza",
    "voz": [
-    "Momento magia: multiplicá 12 por 18. Da *216*.",
+    "Momento magia: multiplicá 12 por 18. Como 12 es 2 al cuadrado por 3, y 18 es 2 por 3 al cuadrado, su MCD es 2 por 3, 6; y su MCM, 36. Da *216*.",
     "Ahora multiplicá su MCD por su MCM: 6 por 36… ¡*216*!",
     "Siempre pasa: *a por b es igual a MCD por MCM*."
    ],
@@ -124,7 +124,7 @@
   {
    "t": "cuenta",
    "voz": [
-    "Con tres números: *4, 6 y 10*. Juntamos todos los factores: 2 al cuadrado, 3 y 5.",
+    "Con tres números: *4, 6 y 10*. 4 es 2 al cuadrado, 6 es 2 por 3, y 10 es 2 por 5. Juntamos todos los factores, cada uno con el mayor exponente: 2 al cuadrado, 3 y 5.",
     "Multiplicamos: 4 por 3 por 5. ¡MCM *60*!"
    ],
    "filas": [
@@ -140,7 +140,7 @@
    "voz": [
     "Pregunta: ¿cuál es el MCM de 6 y 9?",
     "¿54, 18 o 3?",
-    "¡*18*! 54 es múltiplo común, pero no el menor. Y 3 es el MCD."
+    "¡*18*! 54 es múltiplo común, pero no el menor. Los múltiplos de 9 son 9 y 18, y 18 también es múltiplo de 6. Y 3 es el MCD, porque es el mayor número que divide a 6 y a 9."
    ],
    "pregunta": "MCM de 6 y 9",
    "opciones": [
@@ -157,14 +157,14 @@
     "24 es 2 al cubo por 3, y 90 es 2 por 3 al cuadrado por 5.",
     "Todos con el mayor exponente: 2 al cubo, 3 al cuadrado y 5.",
     "8 por 9 por 5: MCM *360*.",
-    "Comprobamos: el MCD es 6, y 6 por 360 da 2.160, igual que 24 por 90. *¡Cierra!*"
+    "Comprobamos: el MCD usa solo los factores comunes con el menor exponente: 2 por 3, 6; y 6 por 360 da 2.160, igual que 24 por 90. *¡Cierra!*"
    ],
    "titulo": "MCM DE 24 Y 90",
    "items": [
     "24 = 2³ × 3 · 90 = 2 × 3² × 5",
     "Todos, mayor exponente: 2³, 3², 5",
     "MCM = 8 × 9 × 5 = 360",
-    "6 × 360 = 2.160 = 24 × 90 ✓"
+    "MCD = 2 × 3 = 6 · 6 × 360 = 24 × 90 ✓"
    ]
   },
   {

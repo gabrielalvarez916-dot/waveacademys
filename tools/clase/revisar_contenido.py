@@ -38,6 +38,9 @@ for slug in args:
     if re.search(r'lengua|literatura', (L.get('materia') or ''), re.I) and re.match(PROD, tit) and not any(e.get('titulo') == 'TU TURNO' for e in L['escenas']):  # y en la misión: actividad de escritura (keywords/IA)
         E(slug, 'nivel de producción sin escena "TU TURNO" que diga la tarea concreta')
 from revisar_pasos import revisar as _rp
+from revisar_explicado import revisar as _re
+for _s in args:
+    if os.path.exists(os.path.join(AQUI, 'lecciones', _s + '.json')): err.extend(_re(_s))
 for _s in args:
     if os.path.exists(os.path.join(AQUI, 'lecciones', _s + '.json')): err.extend(_rp(_s))
 # VARIEDAD DE RECURSOS (regla general, todos los años y niveles): las 4 clases de una misión no pueden ser el mismo molde

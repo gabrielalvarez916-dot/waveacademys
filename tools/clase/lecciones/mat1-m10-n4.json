@@ -65,8 +65,8 @@
    "t": "barras",
    "voz": [
     "En el almacén, compramos dos cosas.",
-    "2,5 kilos de pan a 1.840 el kilo: *4.600 pesos*.",
-    "Y 3/4 kilo de queso a 9.200 el kilo: dividido 4, por 3: *6.900 pesos*."
+    "2,5 kilos de pan a 1.840 el kilo: 2 kilos son 3.680, y medio kilo es la mitad de 1.840, 920. Sumados: *4.600 pesos*.",
+    "Y 3/4 kilo de queso a 9.200 el kilo: 9.200 dividido 4 da 2.300, y por 3: *6.900 pesos*."
    ],
    "titulo": "LA COMPRA ($)",
    "unidad": "$",
@@ -102,9 +102,9 @@
    "t": "dialogo",
    "voz": [
     "Una receta para 4 personas lleva 1 1/2 tazas de leche. Pero vienen *6*.",
-    "6 personas es 1,5 veces 4.",
-    "1,5 por 1,5: *2,25 tazas*, o sea 2 1/4.",
-    "Control: para 8 serían 3 tazas. ¡Tiene sentido!"
+    "6 dividido 4 da 1,5: 6 personas es 1,5 veces 4.",
+    "1,5 por 1,5: una vez 1,5 es 1,5, y media vez es 0,75. Sumados: *2,25 tazas*, o sea 2 1/4.",
+    "Control: 8 personas es el doble de 4, así que serían 3 tazas. ¡Tiene sentido!"
    ],
    "personas": [
     {
@@ -124,7 +124,7 @@
     },
     {
      "quien": 1,
-     "txt": "6 es 1,5 veces 4",
+     "txt": "6 ÷ 4 = 1,5 veces",
      "trad": ""
     },
     {
@@ -144,8 +144,8 @@
    "voz": [
     "Desafío final: 1,5 kilos de tomate a 1.200, y 3/4 de queso a 8.400. Pagás con 10.000.",
     "Tomates: 1.200 por 1,5, *1.800*.",
-    "Queso: 8.400 dividido 4, por 3: *6.300*.",
-    "Total: *8.100*. Vuelto: *1.900 pesos*.",
+    "Queso: 8.400 8.400 dividido 4 da 2.100, y por 3: *6.300*.",
+    "Total: *8.100*. Y 10.000 menos 8.100: de vuelto, *1.900 pesos*.",
     "Control: unos 2.000 más 6.000, cerca de 8.000. *¡Razonable!*"
    ],
    "titulo": "¿CUÁNTO VUELTO?",
@@ -155,7 +155,7 @@
      "emoji": "🍅"
     },
     {
-     "txt": "Queso: 8.400 ÷ 4 × 3 = 6.300",
+     "txt": "Queso: 8.400 ÷ 4 = 2.100 · × 3 = 6.300",
      "emoji": "🧀"
     },
     {

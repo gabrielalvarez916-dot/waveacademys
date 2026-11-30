@@ -48,7 +48,7 @@
    "t": "cuenta",
    "voz": [
     "3 dividido 4…",
-    "… da *0,75*. Setenta y cinco centésimos."
+    "… como 3 no alcanza, ponés cero coma. 30 dividido 4 da 7 y sobran 2. 20 dividido 4 da 5. Queda *0,75*. Setenta y cinco centésimos."
    ],
    "filas": [
     "3",
@@ -93,8 +93,8 @@
    "voz": [
     "Las *fracciones decimales* tienen abajo 10, 100 o 1.000.",
     "0,7 son siete décimos: *7/10*.",
-    "0,25 son veinticinco centésimos: 25/100, que simplificado es *1/4*.",
-    "0,125: 125/1.000, que es *1/8*."
+    "0,25 son veinticinco centésimos: 25/100, y dividiendo arriba y abajo por 25 queda *1/4*.",
+    "0,125: 125/1.000, y dividiendo arriba y abajo por 125 queda *1/8*."
    ],
    "titulo": "DECIMAL Y FRACCIÓN DECIMAL",
    "columnas": [
@@ -111,12 +111,12 @@
     [
      "0,25",
      "25/100",
-     "1/4"
+     "1/4 (÷25)"
     ],
     [
      "0,125",
      "125/1.000",
-     "1/8"
+     "1/8 (÷125)"
     ]
    ]
   },
@@ -125,7 +125,7 @@
    "voz": [
     "De vuelta: de decimal a fracción. Arriba, el número *sin coma*.",
     "Abajo, un 1 con *tantos ceros como decimales*.",
-    "Y al final, *simplificar*. 0,06 es 6/100, que es *3/50*."
+    "Y al final, *simplificar*. 0,06 es 6/100, y dividiendo arriba y abajo por 2 queda *3/50*."
    ],
    "titulo": "DECIMAL → FRACCIÓN",
    "items": [
@@ -138,7 +138,7 @@
      "emoji": "⬇️"
     },
     {
-     "txt": "6/100 = 3/50",
+     "txt": "6/100 = 3/50 (÷2)",
      "emoji": "✂️"
     }
    ]
@@ -170,16 +170,16 @@
    "t": "pasos",
    "voz": [
     "Desafío: 7/8 a decimal, y comprobar.",
-    "7 dividido 8: *0,875*.",
+    "7 dividido 8. Como 7 no alcanza, ponés cero coma. 70 dividido 8 da 8 y sobran 6. 60 dividido 8 da 7 y sobran 4. 40 dividido 8 da 5. Queda *0,875*.",
     "Tres decimales: 875 sobre 1.000.",
-    "MCD de 875 y 1.000: 125.",
-    "Simplificamos y volvemos a *7/8*. ¡Ida y vuelta!"
+    "875 es 7 por 125, y 1.000 es 8 por 125. Por eso el MCD de 875 y 1.000 es 125.",
+    "Dividimos arriba y abajo por 125 y volvemos a *7/8*. ¡Ida y vuelta!"
    ],
    "titulo": "7/8 IDA Y VUELTA",
    "items": [
     "7 ÷ 8 = 0,875",
     "0,875 = 875/1.000",
-    "MCD(875, 1.000) = 125",
+    "875 = 7 × 125 · 1.000 = 8 × 125",
     "875/1.000 = 7/8 ✓"
    ]
   },

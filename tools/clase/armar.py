@@ -2,7 +2,7 @@
 """Arma el HTML final de cada clase: motor + plantillas + lección (lecciones/<slug>.json) + audio (voz/<slug>.json).
 Salidas: actividades/clases/<slug>.html y tools/clase/dist/<slug>.html (la que se carga en la plataforma).
 Uso: python tools/clase/armar.py [slug ...]   (sin argumentos arma todas)"""
-import variar, glob, json, os, sys
+import variar, revisar_explicado, glob, json, os, sys
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(os.path.dirname(AQUI))
@@ -53,6 +53,9 @@ def armar(L, slug, suf, outs):
         dt = datos
         for a, b in (tema_de(L.get('materia')) or {}).items(): dt = dt.replace(a, b).replace(a.lower(), b)
         if dt in open(outs[-1], encoding='utf-8').read(): return
+    if slug.startswith(('mat1-', 'mat2-')):  # Matemática: no se arma una clase con números sin explicar
+        faltan = revisar_explicado.revisar(slug)
+        if faltan: sys.exit('\n'.join(faltan) + '\nFalta explicar de dónde salen los números (ver GUIA.md).')
     html = SHELL.replace('{{TITULO}}', esc(L['titulo'])).replace('{{SUB}}', esc(L.get('sub', ''))).replace('{{SCRIPTS}}', GSAP + '\n' + datos + '\n<script>\n' + MOTOR + '\n' + REPRO + '\n</script>')
     for a, b in (tema_de(L.get('materia')) or {}).items():
         html = html.replace(a, b).replace(a.lower(), b)

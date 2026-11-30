@@ -49,7 +49,7 @@
   {
    "t": "flujo",
    "voz": [
-    "Volvamos a las cajitas: repartir es *MCD*. MCD de 24 y 36: *12*.",
+    "Volvamos a las cajitas: repartir es *MCD*. 24 es 2 al cubo por 3, y 36 es 2 al cuadrado por 3 al cuadrado. Comunes con el menor exponente: 2 al cuadrado por 3. MCD de 24 y 36: *12*.",
     "Se arman *12 cajitas*.",
     "Cada una con 24 dividido 12: *2 lápices*…",
     "… y 36 dividido 12: *3 gomas*. ¡No sobra nada!"
@@ -57,7 +57,7 @@
    "titulo": "LÁPICES Y GOMAS",
    "items": [
     {
-     "txt": "MCD(24, 36) = 12",
+     "txt": "MCD = 2² × 3 = 12",
      "emoji": "🧮"
     },
     {
@@ -78,7 +78,7 @@
    "t": "porcentaje",
    "voz": [
     "Ahora una coincidencia: una luz titila cada 6 segundos y otra cada 8. Titilaron *juntas*.",
-    "¿Cuándo de nuevo? MCM de 6 y 8: ¡a los *24 segundos*!"
+    "¿Cuándo de nuevo? Los múltiplos de 8 son 8, 16 y 24, y 24 es el primero que también es múltiplo de 6. MCM de 6 y 8: ¡a los *24 segundos*!"
    ],
    "valor": 24,
    "txt": "segundos hasta volver a coincidir",
@@ -269,18 +269,18 @@
   {
    "t": "antesdespues",
    "voz": [
-    "Cortar: tablas de 90 y 120 centímetros en trozos iguales, lo más largos posible. MCD: *30 centímetros*. Salen 3 más 4, *7 trozos*.",
-    "Embaldosar: con baldosas de 12 por 18, el cuadrado más chico mide el MCM: *36 centímetros* de lado."
+    "Cortar: tablas de 90 y 120 centímetros en trozos iguales, lo más largos posible. 90 es 2 por 3 al cuadrado por 5, y 120 es 2 al cubo por 3 por 5. Comunes con el menor exponente: 2 por 3 por 5. MCD: *30 centímetros*. 90 dividido 30 da 3, y 120 dividido 30 da 4. Salen 3 más 4, *7 trozos*.",
+    "Embaldosar: con baldosas de 12 por 18, el cuadrado más chico mide el MCM. 12 es 2 al cuadrado por 3, y 18 es 2 por 3 al cuadrado. Todos con el mayor exponente: 4 por 9, *36 centímetros* de lado."
    ],
    "antes": {
     "cab": "CORTAR · MCD",
     "emoji": "🪚",
-    "texto": "90 y 120 cm → trozos de 30 cm"
+    "texto": "90 y 120 cm → MCD = 2 × 3 × 5 = 30 cm"
    },
    "despues": {
     "cab": "EMBALDOSAR · MCM",
     "emoji": "🧱",
-    "texto": "12 × 18 cm → cuadrado de 36 cm"
+    "texto": "12 × 18 cm → MCM = 2² × 3² = 36 cm"
    }
   },
   {
@@ -297,7 +297,7 @@
     "Tres colectivos salen juntos: cada 10, 15 y 20 minutos. El de 10 pasa a los 10, 20, 30…",
     "El de 15 pasa a los 15, 30, 45…",
     "El de 20 pasa a los 20, 40, 60…",
-    "¡Los tres juntos a los *60 minutos*: el MCM de 10, 15 y 20!"
+    "¡Los tres juntos a los *60 minutos*: el MCM de 10, 15 y 20! Es el primer número que está en las tres listas de múltiplos."
    ],
    "titulo": "TRES COLECTIVOS",
    "eventos": [

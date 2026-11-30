@@ -42,7 +42,7 @@
    "voz": [
     "Restar es igual: 5/8 menos 1/8.",
     "Restamos los numeradores: *4/8*.",
-    "Y al final, siempre simplificar: ¡*1/2*!"
+    "Y al final, siempre simplificar. 4 y 8 se pueden dividir por 4: ¡*1/2*!"
    ],
    "pasos": [
     "5/8 − 1/8",
@@ -52,7 +52,7 @@
    "notas": [
     "",
     "restamos arriba",
-    "simplificamos"
+    "÷ 4 arriba y abajo"
    ]
   },
   {
@@ -66,7 +66,7 @@
    "voz": [
     "Trampa: ¿cuánto es 1/2 más 1/4?",
     "¿2/6 o 3/4?",
-    "¡*3/4*! No se suman los denominadores: 1/2 es 2/4, y 2/4 más 1/4 da 3/4."
+    "¡*3/4*! No se suman los denominadores: 1/2, multiplicado por 2 arriba y abajo, es 2/4, y 2/4 más 1/4 da 3/4."
    ]
   },
   {
@@ -80,23 +80,23 @@
   {
    "t": "flujo",
    "voz": [
-    "El denominador más cómodo es el *MCM*. Sumemos 1/4 más 1/6: MCM de 4 y 6, *12*.",
-    "1/4 se convierte en *3/12*.",
-    "1/6 se convierte en *2/12*.",
+    "El denominador más cómodo es el *MCM*. Sumemos 1/4 más 1/6: los múltiplos de 6 son 6 y 12, y 12 es el primero que también es múltiplo de 4. MCM de 4 y 6, *12*.",
+    "De 4 a 12 se multiplica por 3, arriba y abajo: 1/4 se convierte en *3/12*.",
+    "De 6 a 12 se multiplica por 2: 1/6 se convierte en *2/12*.",
     "Y ahora sí: 3/12 más 2/12, *5/12*."
    ],
    "titulo": "1/4 + 1/6",
    "items": [
     {
-     "txt": "MCM(4, 6) = 12",
+     "txt": "MCM(4, 6) = 12 (6, 12)",
      "emoji": "🧮"
     },
     {
-     "txt": "1/4 = 3/12",
+     "txt": "×3: 1/4 = 3/12",
      "emoji": "🔁"
     },
     {
-     "txt": "1/6 = 2/12",
+     "txt": "×2: 1/6 = 2/12",
      "emoji": "🔁"
     },
     {
@@ -109,8 +109,8 @@
    "t": "comparar",
    "voz": [
     "¿Con números mixtos? Dos caminos para 2 1/3 más 1 1/2.",
-    "Camino uno: pasar a impropias. 7/3 más 3/2 es 14/6 más 9/6: *23/6*.",
-    "Camino dos: enteros por un lado, 2 más 1, *3*; fracciones por otro, 1/3 más 1/2, *5/6*. ¡Los dos dan 3 5/6!"
+    "Camino uno: pasar a impropias. 2 1/3 son 6/3 más 1/3, o sea 7/3. Y 1 1/2 es 3/2. Pasamos a sextos: 7/3 por 2 es 14/6, y 3/2 por 3 es 9/6. *23/6*.",
+    "Camino dos: enteros por un lado, 2 más 1, *3*; fracciones por otro, 1/3 más 1/2 son, en sextos, 2/6 más 3/6: *5/6*. Y en 23/6 hay 3 enteros, que son 18/6, y sobran 5/6. ¡Los dos dan 3 5/6!"
    ],
    "a": {
     "cab": "IMPROPIAS",
@@ -127,7 +127,7 @@
   {
    "t": "torta",
    "voz": [
-    "Volvamos a la torta. Ana 1/3 y Beto 1/4: 4/12 más 3/12, *7/12*.",
+    "Volvamos a la torta. Ana 1/3 y Beto 1/4. A doceavos: 1/3 por 4, arriba y abajo, y 1/4 por 3: 4/12 más 3/12, *7/12*.",
     "La torta entera es 12/12.",
     "Comieron 7/12…",
     "… y quedan *5/12*."
@@ -152,15 +152,15 @@
    "t": "pasos",
    "voz": [
     "Desafío: 5/6 menos 3/8.",
-    "MCM de 6 y 8: *24*.",
-    "5/6 es 20/24, y 3/8 es 9/24.",
+    "MCM de 6 y 8: *24*, porque es el primer múltiplo de 8 que también es múltiplo de 6.",
+    "5/6, multiplicado por 4 arriba y abajo, es 20/24; y 3/8, multiplicado por 3, es 9/24.",
     "20/24 menos 9/24: *11/24*.",
     "¿Se simplifica? No: ya es *irreducible*."
    ],
    "titulo": "5/6 − 3/8",
    "items": [
     "MCM(6, 8) = 24",
-    "5/6 = 20/24 · 3/8 = 9/24",
+    "×4: 5/6 = 20/24 · ×3: 3/8 = 9/24",
     "20/24 − 9/24 = 11/24",
     "Irreducible ✓"
    ]

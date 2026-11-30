@@ -169,6 +169,16 @@ Una lección = **un archivo** `tools/clase/lecciones/<slug>.json`. Al subirlo a 
 Ejemplo completo: `lecciones/leccion-mat1-m1-n1.json`. Todas las plantillas en uso: `pruebas/prueba-banco.json` (`python tools/clase/armar.py prueba-banco`).
 
 
+## Matemática: ningún número ni paso sin explicar (regla de Gabriel, 30/11/2026)
+Vale para la voz y para la pantalla. Si aparece un número que el alumno no tenía, hay que decir **de dónde sale** en esa misma escena:
+- por cuánto se divide o se multiplica una fracción, y **por qué** ese número;
+- cómo se obtiene cada MCD, MCM y denominador común (descomposición, divisores o múltiplos);
+- las cuentas intermedias (no saltar de la cuenta al resultado), las conversiones de unidades y cada regla usada (y por qué vale);
+- si un dato no se calcula (se mide, se estima), decirlo.
+
+Antes de subir, **leer cada escena con números** preguntando «¿un alumno que ve esto por primera vez sabe de dónde salió?».
+`revisar_explicado.py` frena solo dos casos (MCD/MCM sin cómo se obtiene y fracciones equivalentes sin la operación): corre en `revisar_contenido.py` y en `armar.py` (clases `mat1-` y `mat2-`). Que dé OK **no alcanza**: lo demás se controla leyendo.
+
 ## Cuándo va una imagen
 
 Si la explicación habla de **las partes de algo** (un libro, una célula, una planta, una máquina) o de **cómo está ubicado algo** (un plano, un túnel, un mapa), la escena tiene que mostrarlo con una plantilla visual (`libro`, `partes`, `mapa`, `geo`, `figura`, `mundo`) y no solo con texto. Lo mismo en el PDF: una figura cuando sin ella no se entiende.
