@@ -104,15 +104,18 @@
     var mat = await sb.from('subjects').select('id, name, color, grade_id, intro_video_uid, intro_clase').eq('id', materiaId).maybeSingle();
     if (mat.error) throw mat.error;
     if (!mat.data) throw new Error('No encontramos esta materia.');
-    // La carpeta física con este formato se habilita únicamente en Nivel Avanzado.
-    var esAvanzado = false;
+    // Carpeta en papel: Nivel Avanzado y 4º a 6º de Nivel Medio. Fichas imprimibles: solo 1º a 3º de Nivel Medio.
+    var esAvanzado = false, medioSegundoCiclo = false, usaFichas = false;
     if (mat.data.grade_id) {
-      var gradoNivel = await sb.from('grades').select('level_id').eq('id', mat.data.grade_id).maybeSingle();
+      var gradoNivel = await sb.from('grades').select('level_id, year_number').eq('id', mat.data.grade_id).maybeSingle();
       if (gradoNivel.error) throw gradoNivel.error;
       if (gradoNivel.data && gradoNivel.data.level_id) {
         var nivelMateria = await sb.from('levels').select('name').eq('id', gradoNivel.data.level_id).maybeSingle();
         if (nivelMateria.error) throw nivelMateria.error;
         esAvanzado = !!(nivelMateria.data && nivelMateria.data.name === 'Nivel Avanzado');
+        var esMedio = !!(nivelMateria.data && nivelMateria.data.name === 'Nivel Medio');
+        medioSegundoCiclo = esMedio && gradoNivel.data.year_number >= 4;
+        usaFichas = esMedio && gradoNivel.data.year_number <= 3;
       }
     }
     var iw = await sb.from('app_settings').select('value').eq('key', 'intro_wave').maybeSingle();
@@ -155,7 +158,7 @@
 
     // Fichas imprimibles (Nivel Medio): una por lección, en lugar de las consignas de carpeta.
     var fichas = {};
-    if (!esAvanzado) {
+    if (usaFichas) {
       try { var rf = await fetch('assets/fichas/fichas.json', { cache: 'no-cache' }); if (rf.ok) fichas = await rf.json(); } catch (e) { fichas = {}; }
       // Las fichas automáticas se anotan por materia / misión / nivel (igual que la carga de la carpeta); las hechas a mano, por lección.
       tem.data.forEach(function (t) {
@@ -236,7 +239,7 @@
     var susOk = !acc.error && acc.data === true;
 
     return {
-      neutro: neutro, esAvanzado: esAvanzado, fichas: fichas,
+      neutro: neutro, conCarpeta: esAvanzado || medioSegundoCiclo, medioSegundoCiclo: medioSegundoCiclo, fichas: fichas,
       adaptaciones: adaptaciones, interactiva: interactiva, sid: sid, prueba: CUENTAS_PRUEBA.indexOf(sid) >= 0, introWave: introWave, materia: mat.data, temas: temas, pasos: porLeccion, carpeta: carpeta, progreso: progreso, repaso: repaso, hechas: hechas, examen: examen, juegos: juegos, juegoMejor: juegoMejor, saltos: saltos, desafio: desafio,
       sinAcceso: !susOk || (temas.some(function (t) { return t.lecciones.length; }) && !pasos.data.length)
     };
@@ -258,7 +261,7 @@
     if (p.pdf && D.interactiva && D.interactiva[l.id]) r.push('leccion'); // lección interactiva en lugar del PDF
     else if (p.pdf && p.pdf.tiene) r.push('pdf');
     // Paso a paso como paso del nivel: oculto (lo reemplaza la lección interactiva). Las filas step_by_step siguen en Supabase por si se quiere volver. // Paso a paso (solo en las lecciones que tienen ese paso en Supabase): después del PDF y antes de la carpeta
-    if (p.pdf && (fichaDe(l) || (D.esAvanzado && p.pdf.tiene && p.pdf.carpeta.length))) r.push('carpeta');
+    if (p.pdf && (fichaDe(l) || (D.conCarpeta && p.pdf.tiene && p.pdf.carpeta.length))) r.push('carpeta');
     if (p.final && p.final.tiene) r.push('final');
     return r;
   }
@@ -660,7 +663,7 @@
       '<div class="cp-hoja-cab"><span>WAVE ACADEMY · TRABAJO EN PAPEL</span><b>MI CARPETA</b></div>' +
       '<div class="cp-hoja-aviso">Esta actividad se hace en tu carpeta física. No escribas las respuestas en esta pantalla.</div>' +
       '<section class="cp-hoja-seccion cp-titulo"><small>1 · TÍTULO</small><h2>' + esc(f.l.titulo || 'Actividad') + '</h2><p>Copiá el título en una hoja de tu carpeta.</p></section>' +
-      '<section class="cp-hoja-seccion cp-importante"><small>2 · IDEAS IMPORTANTES</small><h3>¿Qué tenés que recordar?</h3><p>Antes de resolver, anotá en tu carpeta las definiciones, explicaciones, reglas, fórmulas o datos importantes que aprendiste en esta lección. Podés volver a consultar la clase y el material de estudio.</p><div class="cp-renglones" aria-hidden="true"><i></i><i></i><i></i></div></section>' +
+      '<section class="cp-hoja-seccion cp-importante"><small>2 · IDEAS IMPORTANTES</small><h3>¿Qué tenés que recordar?</h3><p>' + (D.medioSegundoCiclo ? 'Antes de resolver, anotá en tu carpeta las ideas más importantes de esta lección: qué significan las palabras nuevas y las reglas o datos que tenés que recordar. Podés volver a mirar la clase y el material de estudio.' : 'Antes de resolver, anotá en tu carpeta las definiciones, explicaciones, reglas, fórmulas o datos importantes que aprendiste en esta lección. Podés volver a consultar la clase y el material de estudio.') + '</p><div class="cp-renglones" aria-hidden="true"><i></i><i></i><i></i></div></section>' +
       '<section class="cp-hoja-seccion cp-ejercicios"><small>3 · ACTIVIDADES</small><h3>Resolvé en tu carpeta</h3><p>Copiá o resolvé cada consigna en papel. Mostrá los procedimientos cuando corresponda.</p><ol>' +
       items.map(actividadCarpetaHtml).join('') +
       '</ol></section><div class="cp-hoja-pie">Revisá tus procedimientos antes de consultar las soluciones.</div>' +

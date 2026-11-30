@@ -16,6 +16,8 @@ LARGAS = {'juego-dado','mate-sudoku-de-figuras','juego-noticia','plan-de-escritu
 
 FUERA_DE_MATE = {'juego-bingo-de-letras', 'juego-tarjetas-de-mimica', 'escribir-y-dibujar', 'juego-crucigrama-corto', 'sopa-de-letras'}
 DE_PALABRA = {'juego-mensaje-secreto', 'juego-letras-gigantes', 'juego-rompecabezas-de-palabra', 'juego-escalera-de-palabra', 'repasar-palabras', 'juego-pintar-y-descubrir'}
+HASTA = 3          # fichas solo de 1º a 3º; de 4º a 6º se trabaja con la carpeta en papel
+
 def sirve(r, L):
     if L.materia == 'matematica' and r['nombre'] in FUERA_DE_MATE: return False
     return (r['materias'] == 'todas' or L.materia in r['materias']) and L.ciclo in r['ciclos']
@@ -91,6 +93,7 @@ def main():
     trabajos, rechazadas, informe = [], [], []; previa = collections.defaultdict(frozenset)
     # Se recorren TODAS las lecciones en orden para que la rotación dé igual con una misión sola o con todas.
     for L in datos.lecciones():
+        if L.grado > HASTA: continue
         k = (L.materia, L.grado); turnos[k] += 1
         anterior = previa[k]; sel = con_variedad(L, candidatos(L, errores), uso, turnos[k], anterior)
         previa[k] = frozenset(r['nombre'] for r, _ in sel)
