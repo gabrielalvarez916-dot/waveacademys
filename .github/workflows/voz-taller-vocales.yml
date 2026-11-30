@@ -3,8 +3,8 @@ on:
   push:
     branches: [main]
     paths:
-      - 'talleres/lectura/vocales.html'
-      - 'talleres/lectura/generar_audios.py'
+      - 'tools/medio/clase/practicas/lectura-leng1-vocales.html'
+      - 'tools/medio/clase/practicas/generar_audios.py'
       - '.github/workflows/voz-taller-vocales.yml'
   workflow_dispatch:
 permissions:
@@ -24,11 +24,11 @@ jobs:
         env:
           ELEVEN_KEY: ${{ secrets.ELEVEN_KEY }}
           ELEVEN_VOZ_ARG: ${{ vars.ELEVEN_VOZ_ARG || '0LdgqX7HWxqwl7GGMBS4' }}
-        run: python talleres/lectura/generar_audios.py
+        run: python tools/medio/clase/practicas/generar_audios.py
       - name: Guardar audios generados
         run: |
           git config user.name "wave-bot"
           git config user.email "wave-bot@users.noreply.github.com"
-          git add talleres/lectura/audio
+          git add tools/medio/clase/practicas/audio
           git diff --cached --quiet || git commit -m "Add ElevenLabs vowel practice audio"
           git push
