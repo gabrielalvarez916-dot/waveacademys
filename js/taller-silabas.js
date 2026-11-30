@@ -12,7 +12,8 @@
     j: ['ja', 'je', 'ji', 'jo', 'ju'], enie: ['ña', 'ñe', 'ñi', 'ño', 'ñu'],
     br: ['bra', 'bre', 'bri', 'bro', 'bru'], bl: ['bla', 'ble', 'bli', 'blo', 'blu'], pr: ['pra', 'pre', 'pri', 'pro', 'pru'], pl: ['pla', 'ple', 'pli', 'plo', 'plu'],
     tr: ['tra', 'tre', 'tri', 'tro', 'tru'], dr: ['dra', 'dre', 'dri', 'dro', 'dru'], cr: ['cra', 'cre', 'cri', 'cro', 'cru'], cl: ['cla', 'cle', 'cli', 'clo', 'clu'],
-    gr: ['gra', 'gre', 'gri', 'gro', 'gru'], gl: ['gla', 'gle', 'gli', 'glo', 'glu']
+    gr: ['gra', 'gre', 'gri', 'gro', 'gru'], gl: ['gla', 'gle', 'gli', 'glo', 'glu'],
+    fr: ['fra', 'fre', 'fri', 'fro', 'fru'], fl: ['fla', 'fle', 'fli', 'flo', 'flu']
   };
 
   // [dibujo, palabra en sílabas]. Sin dibujo ('') la palabra se usa solo para escuchar y escribir.
@@ -27,7 +28,17 @@
     br: [['🐍', 'co-bra'], ['📕', 'li-bro'], ['💪', 'bra-zo']], bl: [['👚', 'blu-sa'], ['', 'ta-bla'], ['', 'ca-ble']],
     pr: [['🏆', 'pre-mio'], ['', 'pri-mo']], pl: [['🍽️', 'pla-to'], ['🪶', 'plu-ma']],
     tr: [['🚆', 'tren'], ['3️⃣', 'tres'], ['🚜', 'trac-tor']], dr: [['🐉', 'dra-gón'], ['🪨', 'pie-dra']],
-    cr: [['', 'cre-ma'], ['✝️', 'cruz']], cl: [['🔑', 'cla-ve'], ['', 'cla-se']], gr: [['🐯', 'ti-gre'], ['', 'gri-to']], gl: [['🎈', 'glo-bo'], ['', 're-gla']]
+    cr: [['', 'cre-ma'], ['✝️', 'cruz']], cl: [['🔑', 'cla-ve'], ['', 'cla-se']], gr: [['🐯', 'ti-gre'], ['', 'gri-to']], gl: [['🎈', 'glo-bo'], ['', 're-gla']],
+    fr: [['🍓', 'fru-ti-lla'], ['🍳', 'fri-to'], ['🧊', 'frí-o']], fl: [['🌼', 'flor'], ['🍮', 'flan'], ['🪈', 'flau-ta'], ['🏹', 'fle-cha']],
+    // Segundo grado: reglas de escritura.
+    mp: [['🏕️', 'cam-po'], ['💡', 'lám-pa-ra'], ['🎺', 'trom-pe-ta'], ['🥟', 'em-pa-na-da'], ['', 'lim-pio']],
+    mb: [['🥁', 'tam-bor'], ['🎩', 'som-bre-ro'], ['👨‍🚒', 'bom-be-ro'], ['🔔', 'tim-bre'], ['🍬', 'bom-bón']],
+    rsuave: [['🍐', 'pe-ra'], ['🦜', 'lo-ro'], ['🐂', 'to-ro'], ['🙂', 'ca-ra'], ['🦋', 'ma-ri-po-sa']],
+    rini: [['🐸', 'ra-na'], ['🌹', 'ro-sa'], ['🐭', 'ra-tón'], ['🛞', 'rue-da'], ['🛶', 're-mo']],
+    rr: [['🐶', 'pe-rro'], ['🏺', 'ja-rra'], ['🌍', 'tie-rra'], ['🧢', 'go-rra'], ['🗼', 'to-rre']],
+    que: [['🧀', 'que-so'], ['📦', 'pa-que-te'], ['🦟', 'mos-qui-to'], ['🏞️', 'par-que'], ['🎾', 'ra-que-ta'], ['⚙️', 'má-qui-na']],
+    gue: [['🎸', 'gui-ta-rra'], ['🧸', 'ju-gue-te'], ['🦅', 'á-gui-la'], ['🍲', 'gui-so'], ['', 'man-gue-ra']],
+    guedie: [['🐧', 'pin-güi-no'], ['👅', 'len-güe-ta'], ['', 'ci-güe-ña'], ['☂️', 'pa-ra-güe-ro']]
   };
 
   // Palabras con dibujo para los juegos de sonido final e intruso (solo se escuchan y se miran).
@@ -47,11 +58,25 @@
     ['on', ['🐭', 'ratón'], ['🍋', 'limón']], ['ota', ['👢', 'bota'], ['💧', 'gota']]
   ];
 
+  // [dibujo, una sola, varias]
+  var PLURALES = [['🌼', 'flor', 'flo-res'], ['🌳', 'ár-bol', 'ár-bo-les'], ['🦆', 'pa-to', 'pa-tos'], ['🏠', 'ca-sa', 'ca-sas'],
+    ['⌚', 're-loj', 're-lo-jes'], ['📄', 'pa-pel', 'pa-pe-les'], ['🚆', 'tren', 'tre-nes'], ['🛏️', 'ca-ma', 'ca-mas']];
+  // Qué se elige para completar la palabra en cada regla.
+  var REGLAS = { mp: ['mp', 'mb'], mb: ['mp', 'mb'], rsuave: ['r', 'rr'], rini: ['r', 'rr'], rr: ['r', 'rr'],
+    que: ['que', 'qui'], gue: ['gue', 'gui'], guedie: ['güe', 'güi'] };
+  function correctaDe(grupo, palabra) {
+    if (grupo === 'mp' || grupo === 'mb') return grupo;
+    if (grupo === 'rr') return 'rr';
+    if (grupo === 'rsuave' || grupo === 'rini') return 'r';
+    return REGLAS[grupo].filter(function (x) { return palabra.indexOf(x) >= 0; })[0];
+  }
+
   // Sonido de una palabra: el audio grabado si existe; si no, la voz del navegador.
   function sonidoPalabra(p) { var t = p.replace(/-/g, ''); return { audio: 'pal-' + archivo(t), texto: t }; }
 
   var TIPOS = {
-    sil: ['oir', 'dictado', 'hoja', 'palabra'], pal: ['ventana', 'palmas', 'mezcla'], fin: ['final'], intr: ['intruso'], rima: ['rima']
+    sil: ['oir', 'dictado', 'hoja', 'palabra'], pal: ['ventana', 'palmas', 'mezcla'], fin: ['final'], intr: ['intruso'], rima: ['rima'],
+    orto: ['completa', 'suena', 'plural']
   };
 
   function archivo(texto) {
@@ -60,7 +85,7 @@
   function entera(p) { return p.replace(/-/g, ''); }
   // Una fila de la base ("sil.m.oir", "pal.3.ventana", "fin.a.final"…) se abre en sus ejercicios.
   function abrir(codigo) {
-    var m = /^(sil|pal|fin|intr|rima)\.([a-z0-9]+)\.([a-z]+)$/.exec(codigo);
+    var m = /^(sil|pal|fin|intr|rima|orto)\.([a-z0-9]+)\.([a-z]+)$/.exec(codigo);
     if (!m || TIPOS[m[1]].indexOf(m[3]) < 0) return [];
     var clase = m[1], grupo = m[2], tipo = clase + '-' + m[3], cosas = [];
     if (clase === 'sil') {
@@ -73,6 +98,10 @@
         if (m[3] === 'palmas') return true;
         return p[1].indexOf('-') > 0;
       });
+    } else if (clase === 'orto') {
+      if (m[3] === 'plural') cosas = PLURALES;
+      else if (m[3] === 'suena') cosas = /^r/.test(grupo) ? PASOS.rsuave.concat(PASOS.rini, PASOS.rr) : [];
+      else cosas = REGLAS[grupo] ? PASOS[grupo] : [];
     } else if (clase === 'fin') {
       cosas = FINALES.filter(function (f) { return f[2] === grupo; });
     } else if (clase === 'intr') {
@@ -161,9 +190,9 @@
     } else if (tipo === 'sil-hoja') {
       var g = item.grupo, pdf = '/practicas/lectura/fichas/silabas-' + g + '.pdf';
       titulos('Escribir sílabas en papel', 'Así se escriben las sílabas con ' + (g === 'enie' ? 'Ñ' : g.toUpperCase()), 'Tocá una sílaba, mirá cómo se hace y escribila. Hoy repasá solo 5; las otras, otro día.',
-        [{ decir: 'Tocá una sílaba, escuchala, mirá cómo se hace y escribila en tu hoja. Hoy repasá solo cinco. Las otras podés hacerlas otro día.' }]);
+        [{ decir: 'Tocá una sílaba, escuchala, mirá cómo se hace y escribila en tu hoja. Hoy repasá solo cinco. Las otras podés hacerlas otro día.' }, { decir: 'Es importante que descargues la hoja. Tocá el botón verde grande.' }]);
       escena.innerHTML = '<div class="ts-fila">' + GRUPOS[g].map(function (s) { return '<button type="button" class="ts-boton ts-silaba" data-s="' + s + '">🔊 ' + s.toUpperCase() + '</button>'; }).join('') + '</div>' +
-        '<div class="ts-trazos"></div><div class="ts-fila"><a class="ts-boton" href="' + pdf + '" download="silabas-' + g + '.pdf">⬇ Descargar hoja PDF</a>' +
+        '<div class="ts-trazos"></div><a class="ts-descargar" href="' + pdf + '" download="silabas-' + g + '.pdf"><span>⬇</span> DESCARGAR LA HOJA</a><div class="ts-fila">' +
         '<a class="ts-boton" href="' + pdf + '" target="_blank" rel="noopener">🖨️ Imprimir</a></div>' +
         '<button type="button" class="ts-boton fuerte ts-hecho">✏️ Ya hice mi hoja</button>';
       var paradas = [], caja = escena.querySelector('.ts-trazos');
@@ -193,6 +222,31 @@
       escena.innerHTML = botonOir(sil, '🔊 ' + sil.toUpperCase()) + '<div class="ts-opciones"></div>';
       elegirYEscribir(tarjetas(mezclar([buena].concat(malas))), buena[1], 'Escribí la palabra en tu hoja.', entera(buena[1]));
       activarOir(); ctx.escuchables(sonidoPalabra);
+    } else if (tipo === 'orto-completa') {
+      var entero = entera(dato[1]), buenaR = correctaDe(item.grupo, entero);
+      var hueco = entero.replace(buenaR, '___');
+      titulos('Completar la palabra', '¿Qué va en el hueco?', 'Escuchá la palabra y elegí. Después escribila entera en tu hoja.', [{ decir: 'Escuchá la palabra y elegí qué va en el hueco.' }, paso(dato[1])]);
+      escena.innerHTML = (dato[0] ? '<div class="ts-grande">' + dato[0] + '</div>' : '') + botonOir(dato[1], '🔊 Escuchar la palabra') +
+        '<p class="ts-hueco">' + hueco.toUpperCase() + '</p><div class="ts-opciones"></div>';
+      elegirYEscribir(mezclar(REGLAS[item.grupo]).map(function (x) { return '<button type="button" data-r="' + x + '">' + x.toUpperCase() + '</button>'; }).join(''),
+        buenaR, 'Escribí la palabra entera en tu hoja.', entero);
+      var NOMBRES = { mp: 'eme, pe', mb: 'eme, be', r: 'una erre', rr: 'dos erres', que: 'cu, u, e', qui: 'cu, u, i', gue: 'ge, u, e', gui: 'ge, u, i', 'güe': 'ge, u con puntitos, e', 'güi': 'ge, u con puntitos, i' };
+      activarOir(); ctx.escuchables(function (x) { return { decir: NOMBRES[x] }; });
+    } else if (tipo === 'orto-suena') {
+      var palabra = entera(dato[1]), esFuerte = /^r|rr/.test(palabra);
+      titulos('La erre suave y la fuerte', '¿La erre suena suave o fuerte?', 'Suave como en PERA. Fuerte como en PERRO.',
+        [{ decir: 'Suave, como en' }, paso('pe-ra'), { decir: 'Fuerte, como en' }, paso('pe-rro'), { decir: '¿Cómo suena la erre en esta palabra?' }, paso(dato[1])]);
+      escena.innerHTML = (dato[0] ? '<div class="ts-grande">' + dato[0] + '</div>' : '') + botonOir(dato[1], '🔊 Escuchar la palabra') + '<div class="ts-opciones"></div>';
+      elegirYEscribir('<button type="button" data-r="suave"><span class="ts-dibujo">🪶</span><span class="ts-palabra">Suave</span></button>' +
+        '<button type="button" data-r="fuerte"><span class="ts-dibujo">🥁</span><span class="ts-palabra">Fuerte</span></button>',
+        esFuerte ? 'fuerte' : 'suave', 'Escribí la palabra en tu hoja.', palabra);
+      activarOir(); ctx.escuchables(function (x) { return { decir: x }; });
+    } else if (tipo === 'orto-plural') {
+      titulos('Uno y varios', '¿Cómo se dice cuando son varios?', 'Escuchá la palabra. Escribí en tu hoja cómo es cuando son varios.',
+        [{ decir: 'Escuchá. Esto es una sola cosa.' }, paso(dato[1]), { decir: 'Escribí en tu hoja cómo se dice cuando son varios.' }]);
+      escena.innerHTML = '<div class="ts-grande">' + dato[0] + '</div>' + botonOir(dato[1], '🔊 Escuchar');
+      escribirYComparar('Escribilo para cuando son varios.', entera(dato[2]), function () { ctx.reproducir([paso(dato[2])]); });
+      activarOir(); arrancar();
     } else if (tipo === 'pal-ventana') {
       var partes = dato[1].split('-');
       titulos('La ventanita', 'Escuchá, escribí y descubrí', 'Escribí la palabra en tu hoja. Después se destapa para que compares.', [{ decir: 'Escuchá la palabra y escribila en tu hoja. Después se destapa para que compares.' }, paso(dato[1])]);
@@ -210,6 +264,7 @@
     } else if (tipo === 'pal-palmas') {
       // Primero se muestra cómo se hace con otra palabra; después el chico lo hace solo.
       var otras = PASOS[item.grupo].filter(function (p) { return p[1] !== dato[1] && p[1].indexOf('-') > 0; });
+      if (!otras.length) otras = PASOS['1'].filter(function (p) { return p[1] !== dato[1]; });
       var ejemplo = mezclar(otras)[0];
       var manito = function (fila) { var m = document.createElement('span'); m.textContent = '👏'; fila.appendChild(m); return m; };
       // La palabra en partes: en cada una se ejecuta "marcar" justo cuando suena.
@@ -298,6 +353,6 @@
     }
   }
 
-  var api = { sonidoPalabra: sonidoPalabra, abrir: abrir, ejercicio: ejercicio, palabrasCon: palabrasCon, GRUPOS: GRUPOS, PASOS: PASOS, RIMAS: RIMAS, FINALES: FINALES, INTRUSO: INTRUSO, archivo: archivo };
+  var api = { sonidoPalabra: sonidoPalabra, abrir: abrir, ejercicio: ejercicio, palabrasCon: palabrasCon, GRUPOS: GRUPOS, PASOS: PASOS, RIMAS: RIMAS, PLURALES: PLURALES, REGLAS: REGLAS, correctaDe: correctaDe, FINALES: FINALES, INTRUSO: INTRUSO, archivo: archivo };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else window.WaveSilabas = api;
 })();
