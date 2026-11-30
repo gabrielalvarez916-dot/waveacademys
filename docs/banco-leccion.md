@@ -468,6 +468,8 @@ Código de lección: A = Avanzado Tecnología I–VI, M = Medio Tecnología 1–
 | `quien_controla` | M3 7.1, M3 7.4, M4 6.1, M4 6.2 |
 | `quien_controla`, `sistemas_control` | M4 5.4 |
 
+**Agregados 30/11/2026 (Tecnología I, misiones 1 y 2):** `matriz_decision` / `_x` (puntuar alternativas; `p.caso = {alts:[[emoji,nombre]x3], crit, pts}`), `medidas_vistas` / `_x` (qué medida muestra cada vista), `banco_ensayo` (`modo`: criterio, mejora) / `_x`, `registro_ensayo`, `rutas_industria` / `_x` (maderera, textil, alimentaria), `proceso_en_cadena` / `_x` (varios bloques; `p.caso = {nombre, ini?, b:[[bloque, entradas, salidas]x3], entre, fin}`). Casos propios: `proceso_diseno` acepta `det` y `filtro`, `flujos_bloques` y `_x` aceptan `proc`, `vistas_dibujo` acepta `pieza`. `fijo: true` oculta el selector (se ve solo lo de esa pantalla). Los ejemplos usados en lecciones se registran como `M.id = { tipo: 'ejemplo', pasos: true, ... }` para que el control los reconozca.
+
 ### Actividades generales (js/actividades-tecnologia.js)
 El marcador va al principio de la consigna. Los argumentos no pueden llevar `]` (en código: `{{ }}` para corchetes, `~` para salto de línea, puntos iniciales para sangría).
 
