@@ -885,12 +885,28 @@ body.av-abierto { overflow: hidden; }
   .taller-portada { padding: 22px; }
 }
 
-.practica-ayuda { margin: 0 0 10px; color: var(--texto-suave); font-weight: 800; }
-.practica-letras { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; max-width: 480px; margin-bottom: 20px; }
-.practica-letras button { min-height: 64px; font: inherit; font-size: 2rem; font-weight: 800; color: #287C70; background: #fff; border: 3px solid #cfe5e0; border-radius: 16px; cursor: pointer; }
-.practica-letras button[aria-pressed="true"] { color: #fff; background: #287C70; border-color: #287C70; }
-.practica-lista { display: grid; gap: 12px; max-width: 620px; }
-.practica-item { display: flex; align-items: center; gap: 14px; padding: 16px; border-radius: 16px; background: #fff; color: inherit; text-decoration: none; font-weight: 800; box-shadow: 0 10px 30px -18px rgba(37,54,56,.45); }
-.practica-item b { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; color: #fff; background: #287C70; }
-.practica-item span { flex: 1; }
-.practica-item i { font-style: normal; font-size: 1.7rem; color: #287C70; }
+.ts { max-width: 640px; margin: 0 auto; }
+.ts-barra { height: 10px; border-radius: 20px; background: #e6dece; overflow: hidden; margin-bottom: 16px; }
+.ts-barra b { display: block; height: 100%; width: 0; background: #287C70; transition: width 1s linear; }
+.ts-tarjeta { background: #fff; border-radius: 24px; padding: 22px 16px; text-align: center; box-shadow: 0 14px 34px -22px rgba(37,54,56,.55); }
+.ts-tipo { margin: 0; color: #287C70; font-size: .8rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.ts-tarjeta h1 { margin: 6px 0; font-size: 1.6rem; }
+.ts-ayuda { margin: 0 0 12px; color: var(--texto-suave); font-weight: 700; }
+.ts-escena { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.ts-grande { font-size: 6.5rem; line-height: 1.1; font-weight: 800; color: #5945a6; }
+.ts-boton { font: inherit; font-weight: 800; padding: 13px 18px; border: 0; border-radius: 14px; background: #e9e2f8; color: #43338c; cursor: pointer; text-decoration: none; }
+.ts-boton.fuerte { background: #5945a6; color: #fff; }
+.ts-boton:disabled { opacity: .4; cursor: default; }
+.ts-fila { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.ts-opciones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; width: 100%; }
+.ts-opciones button { min-height: 112px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font: inherit; font-size: 2.4rem; font-weight: 800; color: inherit; background: #f8f3e9; border: 3px solid #e8dfd0; border-radius: 18px; cursor: pointer; }
+.ts-opciones .ts-dibujo { font-size: 3.2rem; line-height: 1.2; }
+.ts-opciones .ts-palabra { font-size: .95rem; }
+.ts-opciones button.bien { background: #e5f4ec; border-color: #62ad8e; }
+.ts-opciones button.otra { background: #fff0eb; border-color: #d98978; }
+.ts-lienzo { width: min(100%, 340px); aspect-ratio: 1; touch-action: none; background: #fffdf8; border: 3px solid #e8dfd0; border-radius: 20px; cursor: crosshair; }
+.ts-aviso { min-height: 24px; margin: 14px 0 8px; font-weight: 800; }
+.ts-aviso.bien { color: #23765b; }
+.ts-aviso.otra { color: #9b5144; }
+.ts-seguir { font: inherit; font-size: 1.15rem; font-weight: 800; padding: 15px 34px; border: 0; border-radius: 16px; color: #fff; background: #287C70; cursor: pointer; }
+.ts-seguir[hidden] { display: none; }
