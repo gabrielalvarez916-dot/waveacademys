@@ -15,64 +15,59 @@
    "titulo": "ESCRIBIR",
    "sub": "palabras con T, N y D",
    "voz": [
-    "¡La huerta necesita *carteles*!",
-    "Sofi escribe los nombres.",
-    "Hoy: *escribir palabras de la huerta*."
+    "¡Noticia! En la huerta faltan *carteles*.",
+    "Sofi va a escribir los nombres.",
+    "Hoy: *escribir palabras nuevas*."
    ]
   },
   {
    "t": "fichas",
    "fichas": [
-    "P",
+    "D",
     "A",
-    "T",
+    "D",
     "O"
    ],
-   "grande": "PATO",
-   "etiqueta": "PA · TO",
+   "grande": "DADO",
+   "etiqueta": "¡NO FALTA NINGUNA!",
    "voz": [
-    "Sofi dice despacio: PA, TO.",
-    "Escribe pa… y to: *PATO*.",
-    "¡El cartel del pato está listo!"
+    "Sofi dice despacio: da… do.",
+    "Escribe un sonido por vez: *DADO*.",
+    "¡No le falta ninguna letra!"
    ]
   },
   {
-   "t": "venn",
-   "a": "CON T",
-   "b": "CON D",
-   "itemsA": [
-    "TAPA",
-    "PATO"
-   ],
-   "itemsB": [
-    "DADO",
-    "NIDO"
-   ],
-   "ambos": [
-    "TODO",
-    "DATO"
-   ],
+   "t": "antesdespues",
+   "antes": {
+    "cab": "FUERTE",
+    "emoji": "🦆",
+    "texto": "PATO"
+   },
+   "despues": {
+    "cab": "SUAVE",
+    "emoji": "🎲",
+    "texto": "DADO"
+   },
    "voz": [
-    "¿Suena ta o da? Separamos palabras.",
-    "*TAPA* y *PATO* suenan como tomate.",
-    "*DADO* y *NIDO* suenan como dedo.",
-    "¡*TODO* y *DATO* llevan las dos!"
+    "Ojo: estos dos sonidos se parecen.",
+    "En PATO suena fuerte: to.",
+    "En DADO suena suave: do."
    ]
   },
   {
    "t": "orden",
-   "titulo": "ARMAMOS MANO",
+   "titulo": "ARMAMOS NIDO",
    "items": [
     {
-     "txt": "M",
+     "txt": "N",
      "emoji": "1️⃣"
     },
     {
-     "txt": "A",
+     "txt": "I",
      "emoji": "2️⃣"
     },
     {
-     "txt": "N",
+     "txt": "D",
      "emoji": "3️⃣"
     },
     {
@@ -87,40 +82,40 @@
     1
    ],
    "voz": [
-    "Las letras de MANO se mezclaron.",
-    "Las ponemos en *orden*.",
-    "mmm… a… nnn… o: ¡*MANO*!"
+    "Las letras de NIDO se mezclaron.",
+    "Las ponemos en *orden*, sonido por sonido.",
+    "nnnn… i… do: ¡*NIDO*!"
    ]
   },
   {
    "t": "pregunta",
-   "pregunta": "¿Qué letra falta? DE_O",
+   "pregunta": "¿Qué letra falta? PA_O",
    "opciones": [
     "T",
     "D",
     "N"
    ],
-   "correcta": 1,
+   "correcta": 0,
    "voz": [
-    "Ahora vos. de, hueco, o.",
-    "¿Qué letra falta?",
-    "¡Falta *do*! DE-DO."
+    "Ahora vos. pa… hueco… o.",
+    "¿Suena fuerte o suave?",
+    "¡Fuerte! pa… to: *PATO*."
    ]
   },
   {
    "t": "resumen",
    "items": [
     [
-     "ESCUCHAR",
-     "PA-TO"
+     "DECIR",
+     "despacio"
     ],
     [
-     "T O D",
-     "decir lento"
+     "ESCRIBIR",
+     "sonido por sonido"
     ],
     [
-     "REVISAR",
-     "leer lo escrito"
+     "FUERTE O SUAVE",
+     "PATO · DADO"
     ]
    ],
    "fin": {
@@ -129,9 +124,9 @@
    },
    "voz": [
     "Repasemos lo que aprendimos.",
-    "*Escuchamos* cada sílaba.",
-    "Para *ta o da*, decimos lento.",
-    "Y *revisamos* leyendo.",
+    "*Decimos* la palabra despacio.",
+    "*Escribimos* sonido por sonido.",
+    "Y escuchamos si suena *fuerte o suave*.",
     "¡Muy bien! Ahora, *a practicar*."
    ]
   }

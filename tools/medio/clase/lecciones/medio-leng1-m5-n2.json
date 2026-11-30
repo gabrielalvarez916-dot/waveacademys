@@ -8,105 +8,141 @@
  "escenas": [
   {
    "t": "reto",
-   "texto": "¿Qué hay en el árbol de la abuela?",
+   "texto": "Apretá tu nariz y decí nnnn",
    "segundos": 6,
-   "respuesta": "¡UN NIDO!",
-   "emoji": "🪺",
+   "respuesta": "¡No sale!",
+   "emoji": "👃",
    "titulo": "LA N Y LA D",
-   "sub": "letras nuevas",
+   "sub": "de a una",
    "voz": [
-    "Desafío: ¿qué hay en el árbol?",
-    "¡Un *NIDO*!",
-    "Hoy: *los sonidos de nido y dedo*."
+    "Desafío: apretá tu nariz y decí nnnn.",
+    "¡No sale! Porque nnnn sale por la nariz.",
+    "Hoy: *dos sonidos nuevos, de a uno*."
    ]
   },
   {
-   "t": "comparar",
-   "a": {
-    "cab": "N",
-    "texto": "de NIDO · nnn",
-    "emoji": "🪺"
-   },
-   "b": {
-    "cab": "D",
-    "texto": "de DEDO · d",
-    "emoji": "☝️"
-   },
-   "signo": "y",
+   "t": "zoom",
+   "niveles": [
+    {
+     "emoji": "👃",
+     "txt": "LA LETRA N"
+    },
+    {
+     "emoji": "👂",
+     "txt": "nnnn"
+    },
+    {
+     "emoji": "👶",
+     "txt": "NENE"
+    }
+   ],
    "voz": [
-    "En *nido*, nnn suena por la nariz.",
-    "En *dedo*, la lengua toca los dientes.",
-    "¡Dos letras nuevas!"
+    "Primero, esta letra.",
+    "Suena así: nnnn. Por la nariz.",
+    "nnnn… e… nnnn… e: *NENE*."
    ]
   },
   {
-   "t": "parejas",
-   "a": {
-    "emoji": "🪺",
-    "n": 3
-   },
-   "b": {
-    "emoji": "🐣",
-    "n": 3
-   },
-   "texto": "¡UN NIDO PARA CADA POLLITO!",
+   "t": "matriz",
+   "titulo": "PRIMERO, LA N CON LAS VOCALES",
+   "celdas": [
+    {
+     "cab": "NA",
+     "txt": "N + A"
+    },
+    {
+     "cab": "NE",
+     "txt": "N + E"
+    },
+    {
+     "cab": "NI",
+     "txt": "N + I"
+    },
+    {
+     "cab": "NO",
+     "txt": "N + O"
+    },
+    {
+     "cab": "NU",
+     "txt": "N + U"
+    }
+   ],
    "voz": [
-    "Hay nidos y pollitos.",
-    "Unimos cada *pollito* con su *nido*.",
-    "¡Un nido para cada uno!"
+    "nnnn con cada vocal.",
+    "nnnn… a: *NA*.",
+    "nnnn… e: *NE*.",
+    "nnnn… i: *NI*.",
+    "nnnn… o: *NO*.",
+    "nnnn… u: *NU*."
    ]
   },
   {
    "t": "tabla",
-   "titulo": "LA N Y LA D CON LAS VOCALES",
+   "titulo": "DESPUÉS, LA D CON LAS VOCALES",
    "columnas": [
-    "CON N",
-    "CON D"
+    "SÍLABA",
+    "SE LEE"
    ],
    "filas": [
     [
-     "NA",
-     "DA"
+     "DA",
+     "D + A"
     ],
     [
-     "NE",
-     "DE"
+     "DE",
+     "D + E"
     ],
     [
-     "NI",
-     "DI"
+     "DI",
+     "D + I"
     ],
     [
-     "NO",
-     "DO"
+     "DO",
+     "D + O"
     ],
     [
-     "NU",
-     "DU"
+     "DU",
+     "D + U"
     ]
    ],
    "voz": [
-    "Las juntamos con cada vocal.",
-    "*NA* y *DA*.",
-    "*NE* y *DE*.",
-    "*NI* y *DI*.",
-    "*NO* y *DO*.",
-    "*NU* y *DU*."
+    "Ahora la otra letra nueva.",
+    "Suena suave, con la lengua en los dientes.",
+    "da…: *DA*.",
+    "de…: *DE*.",
+    "di…: *DI*.",
+    "do…: *DO*.",
+    "du…: *DU*."
+   ]
+  },
+  {
+   "t": "silabas",
+   "palabra": "DEDO",
+   "silabas": [
+    "DE",
+    "DO"
+   ],
+   "tonica": 0,
+   "tipo": "2 SÍLABAS",
+   "voz": [
+    "Con esas sílabas leemos una palabra.",
+    "de… do.",
+    "¡*DEDO*!"
    ]
   },
   {
    "t": "pregunta",
-   "pregunta": "¿Qué palabra empieza con D?",
+   "pregunta": "¿Cómo se lee D con O?",
    "opciones": [
-    "MANO",
-    "DAMA",
-    "LUNA"
+    "OD",
+    "DO",
+    "NO"
    ],
    "correcta": 1,
    "voz": [
-    "Ahora vos. Escuchá cada palabra.",
-    "¿Cuál empieza como *dedo*?",
-    "¡*DAMA*!"
+    "Ahora vos. Juntá estos dos sonidos.",
+    "¿Cómo se lee?",
+    "¡*DO*!"
    ]
   },
   {
@@ -114,15 +150,15 @@
    "items": [
     [
      "N",
-     "de NIDO"
+     "nnnn, por la nariz"
     ],
     [
      "D",
-     "de DEDO"
+     "da, suave"
     ],
     [
-     "SÍLABAS",
-     "NA… DA…"
+     "DE A UNA",
+     "una letra por vez"
     ]
    ],
    "fin": {
@@ -131,9 +167,9 @@
    },
    "voz": [
     "Repasemos lo que aprendimos.",
-    "*nnn* de nido.",
-    "*de-do*: la lengua en los dientes.",
-    "*NA, NE, NI*… *DA, DE, DI*…",
+    "nnnn… por la nariz.",
+    "da… suave, con la lengua en los dientes.",
+    "Las aprendimos *de a una*.",
     "¡Muy bien! Ahora, *a practicar*."
    ]
   }

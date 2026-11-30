@@ -12,97 +12,128 @@
     "nombre": "Sofi",
     "emoji": "👧"
    },
-   "lugar": "🍅",
+   "lugar": "⏰",
    "lineas": [
     "Sofi visita a su abuela.",
-    "La abuela tiene una huerta.",
-    "¡Hay tomates rojos!"
+    "Escucha el reloj de la cocina.",
+    "¡Hace tic, tac!"
    ],
    "titulo": "LA T",
-   "sub": "de tomate",
+   "sub": "un sonido cortito",
    "voz": [
     "Sofi visita a su *abuela*.",
-    "La abuela tiene una *huerta*.",
-    "¡Hay tomates bien rojos!",
-    "Hoy: *el sonido de tomate*."
+    "En la cocina, el reloj hace: tic, tac.",
+    "¡Ese sonido cortito tiene nuestra letra nueva!",
+    "Hoy: *un sonido cortito nuevo*."
    ]
   },
   {
-   "t": "silabas",
-   "palabra": "TOMATE",
-   "silabas": [
-    "TO",
-    "MA",
-    "TE"
-   ],
-   "tonica": 1,
-   "tipo": "3 SÍLABAS",
-   "voz": [
-    "Esta palabra es *TOMATE*.",
-    "La cortamos: TO, MA, TE.",
-    "¡Tiene *3 sílabas*: to, ma, te!"
-   ]
-  },
-  {
-   "t": "linea",
-   "titulo": "LA T CON LAS VOCALES",
-   "eventos": [
+   "t": "pizarra",
+   "titulo": "LA LETRA NUEVA",
+   "lineas": [
     {
-     "fecha": "TA",
-     "txt": "TAPA",
-     "emoji": "🫙"
+     "txt": "T",
+     "color": "coral",
+     "marca": "circulo"
     },
     {
-     "fecha": "TE",
-     "txt": "TELA",
-     "emoji": "🧵"
+     "txt": "ta · te · ti · to · tu"
     },
     {
-     "fecha": "TI",
-     "txt": "TINA",
-     "emoji": "🛁"
-    },
-    {
-     "fecha": "TO",
-     "txt": "TOMATE",
-     "emoji": "🍅"
-    },
-    {
-     "fecha": "TU",
-     "txt": "TUNA",
-     "emoji": "🌵"
+     "txt": "TAZA",
+     "color": "verde",
+     "marca": "subraya"
     }
    ],
    "voz": [
-    "*TA* de tapa.",
-    "*TE* de tela.",
-    "*TI* de tina.",
-    "*TO* de tomate.",
-    "*TU* de tuna."
+    "Esta es la letra nueva.",
+    "Suena cortito, de golpe, pegada a una vocal.",
+    "ta… te… ti… to… tu.",
+    "ta… za: *TAZA*."
+   ]
+  },
+  {
+   "t": "matriz",
+   "titulo": "LA T CON CADA VOCAL",
+   "celdas": [
+    {
+     "cab": "TA",
+     "txt": "T + A"
+    },
+    {
+     "cab": "TE",
+     "txt": "T + E"
+    },
+    {
+     "cab": "TI",
+     "txt": "T + I"
+    },
+    {
+     "cab": "TO",
+     "txt": "T + O"
+    },
+    {
+     "cab": "TU",
+     "txt": "T + U"
+    }
+   ],
+   "voz": [
+    "Ahora despacio, una vocal por vez.",
+    "ta… con a: *TA*.",
+    "te… con e: *TE*.",
+    "ti… con i: *TI*.",
+    "to… con o: *TO*.",
+    "tu… con u: *TU*."
+   ]
+  },
+  {
+   "t": "fichas",
+   "fichas": [
+    "T",
+    "A",
+    "P",
+    "A"
+   ],
+   "grande": "TAPA",
+   "etiqueta": "TA · PA",
+   "voz": [
+    "Con esas sílabas ya leemos palabras.",
+    "ta… pa.",
+    "¡Todo junto: *TAPA*!"
+   ]
+  },
+  {
+   "t": "comparar",
+   "a": {
+    "cab": "AL PRINCIPIO",
+    "texto": "TAPA",
+    "emoji": "🫙"
+   },
+   "b": {
+    "cab": "EN EL MEDIO",
+    "texto": "PATO",
+    "emoji": "🦆"
+   },
+   "signo": "y",
+   "voz": [
+    "¿Dónde escuchamos el sonido nuevo?",
+    "En TAPA, al principio: ta… pa.",
+    "En PATO, en el medio: pa… to."
    ]
   },
   {
    "t": "pregunta",
-   "pregunta": "¿Qué palabra empieza con T?",
+   "pregunta": "¿Qué palabra empieza con TA?",
    "opciones": [
-    "DADO",
-    "TAPA",
-    "NIDO"
+    "MESA",
+    "TAZA",
+    "SOPA"
    ],
    "correcta": 1,
    "voz": [
     "Ahora vos. Escuchá cada palabra.",
-    "¿Cuál empieza como *tomate*?",
-    "¡*TAPA*!"
-   ]
-  },
-  {
-   "t": "consejo",
-   "titulo": "COMO UN RELOJ",
-   "texto": "La T suena corta: t, t, t",
-   "emoji": "⏰",
-   "voz": [
-    "Truco: suena cortito, como el *tic tac*."
+    "¿Cuál empieza con ta?",
+    "¡*TAZA*! ta… za."
    ]
   },
   {
@@ -110,15 +141,15 @@
    "items": [
     [
      "T",
-     "de TOMATE"
+     "cortito, de golpe"
     ],
     [
-     "SÍLABAS",
+     "CON VOCALES",
      "TA, TE, TI, TO, TU"
     ],
     [
-     "LUGAR",
-     "principio o medio"
+     "PALABRAS",
+     "TAPA · TAZA"
     ]
    ],
    "fin": {
@@ -127,9 +158,9 @@
    },
    "voz": [
     "Repasemos lo que aprendimos.",
-    "*to* de tomate.",
+    "El sonido nuevo es *cortito*, de golpe.",
     "*TA, TE, TI, TO, TU*.",
-    "Puede estar al *principio* o en el *medio*.",
+    "Y ya leemos *TAPA* y *TAZA*.",
     "¡Muy bien! Ahora, *a practicar*."
    ]
   }

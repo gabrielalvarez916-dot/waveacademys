@@ -15,7 +15,7 @@
    "mensajes": [
     {
      "yo": false,
-     "txt": "EL PATO TOMA SOPA"
+     "txt": "EL PATO NADA"
     },
     {
      "yo": true,
@@ -30,14 +30,54 @@
    "sub": "palabras con T, N y D",
    "voz": [
     "La abuela le escribe a Sofi.",
-    "Le manda una oración.",
-    "¡Y Sofi la lee sola!",
-    "Hoy: *leer palabras de la huerta*."
+    "Sofi lee el mensaje despacio.",
+    "¡Y lo entiende todo!",
+    "Hoy: *leer palabras nuevas*."
+   ]
+  },
+  {
+   "t": "fichas",
+   "fichas": [
+    "N",
+    "I",
+    "D",
+    "O"
+   ],
+   "grande": "NIDO",
+   "etiqueta": "N · I · D · O",
+   "voz": [
+    "Primero, letra por letra: nnnn… i… do.",
+    "Después, de a sílabas: ni… do.",
+    "¡Todo junto: *NIDO*!"
+   ]
+  },
+  {
+   "t": "bloques",
+   "titulo": "MÁS PALABRAS",
+   "items": [
+    {
+     "cab": "DADO",
+     "txt": "DA + DO"
+    },
+    {
+     "cab": "NADA",
+     "txt": "NA + DA"
+    },
+    {
+     "cab": "TODO",
+     "txt": "TO + DO"
+    }
+   ],
+   "voz": [
+    "Leemos más palabras, de a sílabas.",
+    "da… do: *DADO*.",
+    "na… da: *NADA*.",
+    "to… do: *TODO*."
    ]
   },
   {
    "t": "texto",
-   "oracion": "EL PATO TOMA SOPA",
+   "oracion": "EL PATO NADA",
    "marcas": [
     {
      "desde": 1,
@@ -48,93 +88,45 @@
     {
      "desde": 2,
      "hasta": 2,
-     "etiqueta": "TO-MA",
-     "color": "sol"
-    },
-    {
-     "desde": 3,
-     "hasta": 3,
-     "etiqueta": "SO-PA",
+     "etiqueta": "NA-DA",
      "color": "sol"
     }
    ],
    "voz": [
-    "Leemos: el pato toma sopa.",
-    "*PATO*: PA, TO.",
-    "*TOMA*: TO, MA.",
-    "*SOPA*: SO, PA."
-   ]
-  },
-  {
-   "t": "bloques",
-   "titulo": "PALABRAS DE LA HUERTA",
-   "items": [
-    {
-     "cab": "LUNA",
-     "txt": "LU + NA"
-    },
-    {
-     "cab": "NIDO",
-     "txt": "NI + DO"
-    },
-    {
-     "cab": "MONO",
-     "txt": "MO + NO"
-    }
-   ],
-   "voz": [
-    "Leemos más palabras.",
-    "LU y NA: *LUNA*.",
-    "NI y DO: *NIDO*.",
-    "MO y NO: *MONO*."
-   ]
-  },
-  {
-   "t": "antesdespues",
-   "antes": {
-    "cab": "PRIMERA VEZ",
-    "emoji": "🐢",
-    "texto": "Leo despacio"
-   },
-   "despues": {
-    "cab": "SEGUNDA VEZ",
-    "emoji": "🐇",
-    "texto": "Leo más rápido"
-   },
-   "voz": [
-    "La *primera vez* leemos despacio.",
-    "La *segunda vez*, más rápido."
+    "Ahora una oración: el pato nada.",
+    "*PATO*: pa… to.",
+    "*NADA*: nnnn… a… da."
    ]
   },
   {
    "t": "pregunta",
-   "pregunta": "¿Qué palabra forman LU y NA?",
+   "pregunta": "¿Qué palabra forman NU y DO?",
    "opciones": [
-    "NALU",
-    "LUNA",
-    "LANA"
+    "DUNO",
+    "NUDO",
+    "NIDO"
    ],
    "correcta": 1,
    "voz": [
-    "Ahora vos. Juntá LU y NA.",
+    "Ahora vos. Juntá nu… y do.",
     "¿Qué palabra se forma?",
-    "¡*LUNA*!"
+    "¡*NUDO*!"
    ]
   },
   {
    "t": "resumen",
    "items": [
     [
+     "LETRAS",
+     "nnnn… i…"
+    ],
+    [
      "SÍLABAS",
-     "TO-MA-TE"
+     "NI · DO"
     ],
     [
-     "PALABRAS",
-     "TOMATE"
-    ],
-    [
-     "ORACIÓN",
-     "EL PATO TOMA SOPA"
+     "PALABRA",
+     "NIDO"
     ]
    ],
    "fin": {
@@ -143,9 +135,9 @@
    },
    "voz": [
     "Repasemos lo que aprendimos.",
-    "Leemos *sílabas*.",
-    "Formamos *palabras*.",
-    "Y leemos *oraciones*.",
+    "Primero, *letra por letra*.",
+    "Después, *de a sílabas*.",
+    "Y al final, *la palabra entera*.",
     "¡Muy bien! Ahora, *a practicar*."
    ]
   }
