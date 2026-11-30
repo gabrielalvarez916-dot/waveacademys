@@ -8,7 +8,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, AQUI)
 from registro import BANCO
 import datos, base
 import rec_generales, rec_mate, rec_mate2, rec_mate3, rec_lengua, rec_ingles, rec_areas, rec_mas, rec_dibujos
-import rec_juegos, rec_lengua2, rec_ingles2, rec_areas2, rec_mate4, rec_ciclo2
+import rec_juegos, rec_lengua2, rec_ingles2, rec_areas2, rec_mate4, rec_ciclo2, rec_mate1
 import reglas
 
 POR_FICHA = {1: 4, 2: 4}; MINIMO = {1: 3, 2: 3}
@@ -58,7 +58,17 @@ def elegir(L, cands, uso, turno):
     peso = {'trazar': 0, 'contar': 1, 'unir': 1, 'pintar': 2, 'encerrar': 2, 'decidir': 2, 'recortar': 6, 'dibujar': 5, 'crear': 7, 'inventar': 7, 'producir': 7}
     return sorted(sel, key=lambda c: peso.get(c[0]['familia'], 3))
 
-def controles(L, sel):
+def con_variedad(L, cands, uso, turno, anterior):
+    sel = elegir(L, cands, uso, turno); fuera = set()
+    while sel and {r['nombre'] for r, _ in sel} == anterior:
+        fuera.add(max((r['nombre'] for r, _ in sel if r['nombre'] not in fuera), default=''))
+        otros = [c for c in cands if c[0]['nombre'] not in fuera]
+        nueva = elegir(L, otros, uso, turno)
+        if len(nueva) < MINIMO[L.ciclo]: break
+        sel = nueva
+    return sel
+
+def controles(L, sel, anterior=frozenset()):
     malas = []
     if len(sel) < MINIMO[L.ciclo] and not (len(sel) == 2 and any(r['nombre'] in LARGAS for r, _ in sel)): malas.append(f'solo {len(sel)} actividades posibles')
     if not any(r['prioridad'] >= 2 for r, _ in sel): malas.append('ninguna actividad propia del tema o la materia')
@@ -67,6 +77,7 @@ def controles(L, sel):
         no = reglas.no_practica(L, r['nombre'], x) or reglas.motivo(L.grado, r['nombre'], x)
         if no: malas.append(f'{r["nombre"]}: {no}')
     if len(set(nombres)) != len(nombres): malas.append('actividad repetida')
+    if set(nombres) == anterior: malas.append('sin variedad: mismas actividades que la lección anterior')
     for r, a in sel:
         if L.ciclo == 1 and len(a.orden.split()) > 6: malas.append(f'orden larga en {r["nombre"]}: {a.orden}')
         if re.search(r'\[\[|\{|\}|None|undefined', re.sub(r'<style.*?</style>', '', a.cuerpo)): malas.append(f'marcas sin resolver en {r["nombre"]}')
@@ -77,14 +88,15 @@ def main():
     os.makedirs(a.salida, exist_ok=True)
     pedidas = {os.path.abspath(m) for m in a.misiones}
     uso = collections.defaultdict(dict); turnos = collections.Counter(); errores = collections.defaultdict(list)
-    trabajos, rechazadas, informe = [], [], []
+    trabajos, rechazadas, informe = [], [], []; previa = collections.defaultdict(frozenset)
     # Se recorren TODAS las lecciones en orden para que la rotación dé igual con una misión sola o con todas.
     for L in datos.lecciones():
         k = (L.materia, L.grado); turnos[k] += 1
-        sel = elegir(L, candidatos(L, errores), uso, turnos[k])
+        anterior = previa[k]; sel = con_variedad(L, candidatos(L, errores), uso, turnos[k], anterior)
+        previa[k] = frozenset(r['nombre'] for r, _ in sel)
         ruta = os.path.join(datos.RAIZ, 'contenido', 'medio', *L.clave.split('/')[:2], L.clave.split('/')[1] + '.json')
         if pedidas and os.path.abspath(ruta) not in pedidas: continue
-        malas = controles(L, sel)
+        malas = controles(L, sel, anterior)
         if malas: rechazadas.append((L.clave, '; '.join(malas))); continue
         pdf = os.path.abspath(os.path.join(a.salida, L.clave.replace('/', '__') + '.pdf'))
         cab = base.cabecera(f'{datos.NOMBRES[L.materia]} · {L.grado}º', L.mision, L.nombre[:48], L.nivel, L.titulo.upper() if L.mayus else L.titulo.capitalize() if L.titulo.isupper() else L.titulo)

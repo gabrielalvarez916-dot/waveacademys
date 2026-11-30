@@ -82,13 +82,19 @@ PRACTICA = {('matematica', 1): {
   'calculadora': 'calcu/partes calcu/teclas',
   'mate-maquina-de-cambiar': 'calcu/uno_diez',
 }}
+_M1 = ('decenas/cuantas decenas/armar parejas alcanza restar/comparar problema/comparar agregar quitar cuadro/fila cuadro/falta cuadro/columna cuadro/bajar anterior_siguiente redondo '
+       'redondos saltos ordenar3/desc ordenar3/asc recta100/saltar dinero/contar dinero/pagar dinero/falta diez/falta dobles/espejo dobles/iguales dobles/casi '
+       'decenas_op/restar decenas_op/sumar problema/juntar problema/agregar problema/avanzar problema/quitar problema/operacion problema/mezcla '
+       'calcu/partes calcu/controlar calcu/uno_diez')
+for _n in ('m1-encerrar-la-respuesta', 'm1-unir-con-la-respuesta', 'm1-resolver-y-escribir', 'm1-recortar-y-pegar'):
+    PRACTICA[('matematica', 1)][_n] = _M1       # el ejercicio se arma con el tema de la propia lección
 RESTAN = {'quitar', 'restar/sacar', 'restar/atras', 'restar/comparar', 'restar/cuenta', 'decenas_op/restar', 'decenas_op/atras10',
           'problema/quitar', 'problema/comparar', 'problema/falta_resta'}
 
 def temas_de(modos):
     out = set()
     for d in modos:
-        m = d.get('modo'); q = d.get('que') or d.get('tipo')
+        m = d.get('modo'); q = d.get('que') or d.get('tipo') or d.get('orden')
         if m: out |= {m} | ({f'{m}/{q}'} if q else set())
     return out
 
@@ -98,6 +104,8 @@ def no_practica(L, recurso, acto):
     if tabla is None: return f'{L.materia} {L.grado}º todavía no tiene la regla de relación con la lección'
     if recurso in DE_LA_PROPIA_LECCION: return None
     temas = temas_de(L.modos)
+    mixta = 'SUMA O RESTA' in L.titulo.upper()
+    if mixta and recurso.startswith('m1-'): return None
     if not temas & set(tabla.get(recurso, '').split()): return 'no practica lo que enseña esta lección'
     especificos = {t for t in temas if '/' in t or t == 'quitar'}
     if especificos and especificos <= RESTAN and re.search(r'\d\s*\+\s*\d', '\n'.join(trozos(acto.cuerpo))): return 'pone sumas en una lección de resta'
