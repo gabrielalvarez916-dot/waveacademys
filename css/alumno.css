@@ -918,3 +918,18 @@ body.av-abierto { overflow: hidden; }
 .ts-ventanita { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 16px 0; }
 .ts-ventanita span { min-width: 92px; padding: 14px 10px; border: 3px solid #000; border-radius: 14px; background: #fff; color: #000; font-size: 2.2rem; font-weight: 800; text-align: center; }
 .ts-ventanita span.tapada { background: #000; color: #fff; }
+
+.ts-reloj { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin: 6px 0; }
+.ts-reloj[hidden], .ts-tarjeta[hidden], .ts-enpausa[hidden], .ts-consigna[hidden], .ts-pausa[hidden] { display: none !important; }
+.ts-tiempo { font-size: 1.5rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+.ts-pausa { font: inherit; font-weight: 800; border: 2px solid #000; background: #fff; color: #000; border-radius: 12px; padding: 8px 16px; cursor: pointer; }
+.ts-enpausa { text-align: center; padding: 50px 20px; font-size: 1.3rem; font-weight: 800; }
+.ts-enpausa div { font-size: 4rem; }
+.ts-celda { display: flex; flex-direction: column; gap: 6px; border-radius: 22px; }
+.ts-celda > [data-r] { flex: 1; }
+.ts-sonar { font-size: 1.6rem; border: 2px solid #000; background: #fff; border-radius: 12px; padding: 6px; cursor: pointer; }
+.ts-celda.suena { outline: 5px solid #f2a900; outline-offset: 3px; }
+.ts-ventanita button.ts-ficha { min-width: 92px; padding: 14px 10px; border: 3px solid #000; border-radius: 14px; background: #fff; color: #000; font: inherit; font-size: 2rem; font-weight: 800; cursor: pointer; }
+.ts-trazos { display: flex; justify-content: center; gap: 8px; margin: 12px 0; }
+.ts-trazos .ts-demo { width: min(32%, 190px); margin: 0; }
+.ts-opciones button.ts-sonar { min-height: 0; flex-direction: row; font-size: 1.5rem; background: #fff; border: 2px solid #000; border-radius: 12px; }

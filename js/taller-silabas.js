@@ -47,6 +47,9 @@
     ['on', ['🐭', 'ratón'], ['🍋', 'limón']], ['ota', ['👢', 'bota'], ['💧', 'gota']]
   ];
 
+  // Sonido de una palabra: el audio grabado si existe; si no, la voz del navegador.
+  function sonidoPalabra(p) { var t = p.replace(/-/g, ''); return { audio: 'pal-' + archivo(t), texto: t }; }
+
   var TIPOS = {
     sil: ['oir', 'dictado', 'hoja', 'palabra'], pal: ['ventana', 'palmas', 'mezcla'], fin: ['final'], intr: ['intruso'], rima: ['rima']
   };
@@ -98,7 +101,11 @@
   // ctx: herramientas de la sesión (titulos, escena, opciones, listo, aviso, decir, mezclar, audio, alSalir, demostrar, LETRAS).
   function ejercicio(item, ctx) {
     var escena = ctx.escena, mezclar = ctx.mezclar, tipo = item.tipo, dato = item.dato;
-    function sonar(texto) { ctx.audio((texto.indexOf('-') >= 0 || texto.length > 3 ? 'pal-' : 'sil-') + archivo(texto), entera(texto)); }
+    function paso(texto) { return { audio: (texto.indexOf('-') >= 0 || texto.length > 3 ? 'pal-' : 'sil-') + archivo(texto), texto: entera(texto) }; }
+    function sonar(texto) { ctx.reproducir([paso(texto)]); }
+    // Consigna hablada seguida de lo que haya que escuchar.
+    function titulos(rotulo, titulo, ayuda, pasos) { ctx.titulos(rotulo, titulo, ayuda, pasos); }
+    function arrancar() { ctx.reproducir(ctx.consigna()); }
     function botonOir(texto, rotulo) { return '<button type="button" class="ts-boton ts-oir" data-t="' + texto + '">' + (rotulo || '🔊 Escuchar') + '</button>'; }
     function activarOir() {
       Array.prototype.forEach.call(escena.querySelectorAll('.ts-oir'), function (b) { b.addEventListener('click', function () { sonar(b.getAttribute('data-t')); }); });
@@ -125,11 +132,11 @@
     function elegirYEscribir(html, correcta, consigna, respuesta) {
       var caja = escena.querySelector('.ts-opciones');
       caja.innerHTML = html;
-      Array.prototype.forEach.call(caja.children, function (b) {
+      Array.prototype.forEach.call(caja.querySelectorAll('[data-r]'), function (b) {
         b.addEventListener('click', function () {
           if (b.getAttribute('data-r') !== correcta) { b.classList.add('otra'); b.disabled = true; ctx.aviso('Probá otra vez.', false); return; }
           b.classList.add('bien');
-          Array.prototype.forEach.call(caja.children, function (x) { x.disabled = true; });
+          Array.prototype.forEach.call(caja.querySelectorAll('[data-r]'), function (x) { x.disabled = true; });
           ctx.aviso('¡Muy bien!', true);
           escribirYComparar(consigna, respuesta);
         });
@@ -137,7 +144,7 @@
     }
 
     if (tipo === 'sil-oir') {
-      ctx.titulos('Escuchar la sílaba', '¿Qué sílaba escuchaste?', 'Tocá el parlante y elegí.');
+      titulos('Escuchar la sílaba', '¿Qué sílaba escuchaste?', 'Tocá el parlante y elegí.', [{ decir: '¿Qué sílaba escuchaste?' }, paso(dato)]);
       var vocal = dato.slice(-1), base = GRUPOS[item.grupo];
       // Una opción cambia la vocal y otra cambia la consonante (con las ya aprendidas).
       var otraVocal = mezclar(base.filter(function (s) { return s !== dato; }))[0];
@@ -145,21 +152,36 @@
         mezclar(base.filter(function (s) { return s !== dato && s !== otraVocal; }))[0];
       escena.innerHTML = '<div class="ts-grande">👂</div>' + botonOir(dato, '🔊 Escuchar otra vez') + '<div class="ts-opciones"></div>';
       ctx.opciones(mezclar([dato, otraVocal, otraCons]).map(function (s) { return '<button type="button" data-r="' + s + '">' + s.toUpperCase() + '</button>'; }).join(''), dato);
-      activarOir(); sonar(dato);
+      activarOir(); arrancar();
     } else if (tipo === 'sil-dictado') {
-      ctx.titulos('Dictado de sílabas', 'Escuchá y escribí', 'Escribí en tu hoja la sílaba que escuches.');
+      titulos('Dictado de sílabas', 'Escuchá y escribí', 'Escribí en tu hoja la sílaba que escuches.', [{ decir: 'Escribí en tu hoja lo que escuches.' }, paso(dato)]);
       escena.innerHTML = '<div class="ts-grande">✏️</div>' + botonOir(dato, '🔊 Escuchar otra vez');
       escribirYComparar('Escribila en tu hoja.', dato);
-      activarOir(); sonar(dato);
+      activarOir(); arrancar();
     } else if (tipo === 'sil-hoja') {
       var g = item.grupo, pdf = '/practicas/lectura/fichas/silabas-' + g + '.pdf';
-      ctx.titulos('Repasar sílabas en papel', 'Las sílabas con ' + (g === 'enie' ? 'Ñ' : g.toUpperCase()), 'Escuchalas. Después imprimí la hoja y repasalas con tu lápiz.');
-      escena.innerHTML = '<div class="ts-fila">' + GRUPOS[g].map(function (s) { return botonOir(s, '🔊 ' + s.toUpperCase()); }).join('') + '</div>' +
-        '<div class="ts-fila"><a class="ts-boton" href="' + pdf + '" download="silabas-' + g + '.pdf">⬇ Descargar PDF</a>' +
-        '<a class="ts-boton" href="' + pdf + '" target="_blank" rel="noopener">🖨️ Abrir para imprimir</a></div>' +
+      titulos('Escribir sílabas en papel', 'Así se escriben las sílabas con ' + (g === 'enie' ? 'Ñ' : g.toUpperCase()), 'Tocá una sílaba, mirá cómo se hace y escribila en tu hoja.',
+        [{ decir: 'Tocá una sílaba, escuchala, mirá cómo se hace y escribila en tu hoja.' }]);
+      escena.innerHTML = '<div class="ts-fila">' + GRUPOS[g].map(function (s) { return '<button type="button" class="ts-boton ts-silaba" data-s="' + s + '">🔊 ' + s.toUpperCase() + '</button>'; }).join('') + '</div>' +
+        '<div class="ts-trazos"></div><div class="ts-fila"><a class="ts-boton" href="' + pdf + '" download="silabas-' + g + '.pdf">⬇ Descargar hoja PDF</a>' +
+        '<a class="ts-boton" href="' + pdf + '" target="_blank" rel="noopener">🖨️ Imprimir</a></div>' +
         '<button type="button" class="ts-boton fuerte ts-hecho">✏️ Ya hice mi hoja</button>';
+      var paradas = [], caja = escena.querySelector('.ts-trazos');
+      var frenar = function () { paradas.forEach(function (p) { p(); }); paradas = []; };
+      ctx.alSalir(frenar);
+      // Cada letra de la sílaba se dibuja en bucle.
+      var mostrar = function (s) {
+        frenar(); caja.innerHTML = '';
+        s.split('').forEach(function (ch) {
+          var d = document.createElement('div'); d.className = 'ts-demo'; caja.appendChild(d);
+          paradas.push(ctx.demostrar(d, ctx.LETRAS.mayuscula[ch === 'ñ' ? 'enie' : ch], true));
+        });
+      };
+      Array.prototype.forEach.call(escena.querySelectorAll('.ts-silaba'), function (b) {
+        b.addEventListener('click', function () { var s = b.getAttribute('data-s'); mostrar(s); sonar(s); });
+      });
       escena.querySelector('.ts-hecho').addEventListener('click', function () { this.disabled = true; ctx.listo('¡Muy bien!'); });
-      activarOir();
+      mostrar(GRUPOS[g][0]); arrancar();
     } else if (tipo === 'sil-palabra') {
       var sirven = palabrasCon(item.grupo), buena = mezclar(sirven)[0];
       var sil = buena[1].split('-').filter(function (s) { return GRUPOS[item.grupo].indexOf(s) >= 0; })[0];
@@ -167,13 +189,13 @@
         return p[0] && p[0] !== buena[0] && p[1].split('-').indexOf(sil) < 0 && (ctx.palabras.indexOf(p[1]) >= 0);
       })).slice(0, 2);
       if (malas.length < 2) malas = mezclar(PASOS['1'].concat(PASOS['2']).filter(function (p) { return p[0] && p[1].split('-').indexOf(sil) < 0 && p[1] !== buena[1]; })).slice(0, 2);
-      ctx.titulos('Palabras con sílabas', '¿Cuál tiene ' + sil.toUpperCase() + '?', 'Escuchá la sílaba, mirá los dibujos y tocá uno.');
+      titulos('Palabras con sílabas', '¿Cuál tiene ' + sil.toUpperCase() + '?', 'Escuchá la sílaba, escuchá cada dibujo y tocá uno.', [{ decir: '¿Cuál tiene este sonido?' }, paso(sil)]);
       escena.innerHTML = botonOir(sil, '🔊 ' + sil.toUpperCase()) + '<div class="ts-opciones"></div>';
       elegirYEscribir(tarjetas(mezclar([buena].concat(malas))), buena[1], 'Escribí la palabra en tu hoja.', entera(buena[1]));
-      activarOir(); sonar(sil);
+      activarOir(); ctx.escuchables(sonidoPalabra);
     } else if (tipo === 'pal-ventana') {
       var partes = dato[1].split('-');
-      ctx.titulos('La ventanita', 'Escuchá, escribí y descubrí', 'Escribí la palabra en tu hoja. Después se destapa para que compares.');
+      titulos('La ventanita', 'Escuchá, escribí y descubrí', 'Escribí la palabra en tu hoja. Después se destapa para que compares.', [{ decir: 'Escuchá la palabra y escribila en tu hoja. Después se destapa para que compares.' }, paso(dato[1])]);
       escena.innerHTML = botonOir(dato[1], '🔊 Escuchar la palabra') + '<div class="ts-ventanita">' +
         partes.map(function () { return '<span class="tapada">?</span>'; }).join('') + '</div>';
       var relojes = [];
@@ -182,54 +204,54 @@
         var huecos = escena.querySelectorAll('.ts-ventanita span');
         // Cada ventanita se abre mientras suena su sílaba; al final suena la palabra entera.
         partes.forEach(function (s, i) {
-          relojes.push(setTimeout(function () { huecos[i].textContent = s.toUpperCase(); huecos[i].className = ''; sonar(s); }, i * 1100));
+          relojes.push(setTimeout(function () { huecos[i].textContent = s.toUpperCase(); huecos[i].className = ''; sonar(s); }, i * 1500));
         });
-        relojes.push(setTimeout(function () { sonar(dato[1]); }, partes.length * 1100 + 300));
+        relojes.push(setTimeout(function () { sonar(dato[1]); }, partes.length * 1500 + 300));
         var fin = escena.querySelector('.ts-solucion'); if (fin) fin.remove();
       });
-      activarOir(); sonar(dato[1]);
+      activarOir(); arrancar();
     } else if (tipo === 'pal-palmas') {
       var n = dato[1].split('-').length;
-      ctx.titulos('Separar con aplausos', 'Aplaudí cada parte', 'Escuchá, decila con un aplauso por cada parte y tocá cuántos fueron.');
+      titulos('Separar con aplausos', 'Aplaudí cada parte', 'Escuchá, decila con un aplauso por cada parte y tocá cuántos fueron.', [{ decir: 'Escuchá la palabra, decila con un aplauso por cada parte y tocá cuántos fueron.' }, paso(dato[1])]);
       escena.innerHTML = '<div class="ts-grande">' + (dato[0] || '👏') + '</div>' + botonOir(dato[1], '🔊 Escuchar la palabra') + '<div class="ts-opciones"></div>';
       elegirYEscribir([1, 2, 3, 4].map(function (i) { return '<button type="button" data-r="' + i + '">' + i + ' 👏</button>'; }).join(''), String(n),
         'Escribí la palabra en tu hoja y separá sus partes con rayitas.', dato[1]);
-      activarOir(); sonar(dato[1]);
+      activarOir(); arrancar();
     } else if (tipo === 'pal-mezcla') {
       var orden = dato[1].split('-'), mezcladas = mezclar(orden);
       for (var k = 0; k < 8 && mezcladas.join('-') === dato[1]; k++) mezcladas = mezclar(orden);
       if (mezcladas.join('-') === dato[1]) mezcladas.reverse();
-      ctx.titulos('Sílabas mezcladas', 'Ordená y escribí', 'Escuchá la palabra. Las sílabas están desordenadas: escribilas en orden en tu hoja.');
+      titulos('Sílabas mezcladas', 'Ordená y escribí', 'Escuchá la palabra. Las sílabas están desordenadas: escribilas en orden en tu hoja.', [{ decir: 'Las partes están desordenadas. Escuchá la palabra y escribilas en orden en tu hoja.' }, paso(dato[1])]);
       escena.innerHTML = (dato[0] ? '<div class="ts-grande">' + dato[0] + '</div>' : '') + botonOir(dato[1], '🔊 Escuchar la palabra') +
-        '<div class="ts-ventanita">' + mezcladas.map(function (s) { return '<span>' + s.toUpperCase() + '</span>'; }).join('') + '</div>';
+        '<div class="ts-ventanita">' + mezcladas.map(function (s) { return '<button type="button" class="ts-ficha ts-oir" data-t="' + s + '">' + s.toUpperCase() + ' 🔊</button>'; }).join('') + '</div>';
       escribirYComparar('Escribí la palabra en tu hoja.', entera(dato[1]));
-      activarOir(); sonar(dato[1]);
+      activarOir(); arrancar();
     } else if (tipo === 'fin-final') {
       var distintas = mezclar(FINALES.filter(function (f) { return f[2] !== dato[2]; })), usadas = {}, dos = [];
       distintas.forEach(function (f) { if (dos.length < 2 && !usadas[f[2]]) { usadas[f[2]] = true; dos.push(f); } });
-      ctx.titulos('Sonido del final', '¿Cuál termina con ' + dato[2].toUpperCase() + '?', 'Decí el nombre de cada dibujo y escuchá cómo termina.');
+      titulos('Sonido del final', '¿Cuál termina con ' + dato[2].toUpperCase() + '?', 'Escuchá cómo termina cada dibujo.', [{ decir: '¿Cuál termina con este sonido?' }, { audio: dato[2], texto: dato[2] }]);
       escena.innerHTML = '<div class="ts-opciones"></div>';
       elegirYEscribir(tarjetas(mezclar([dato].concat(dos))), dato[1], 'Escribí en tu hoja la letra con la que termina.', dato[2]);
-      ctx.decir('¿Cuál termina con ' + dato[2] + '? ' + [dato].concat(dos).map(function (p) { return p[1]; }).sort().join('. ') + '.');
+      ctx.escuchables(sonidoPalabra);
     } else if (tipo === 'intr-intruso') {
       var propia = item.grupo, par = mezclar(INTRUSO[propia]).slice(0, 2);
       var ajena = mezclar(ctx.iniciales.filter(function (x) { return x !== propia && INTRUSO[x]; }))[0] || (propia === 'o' ? 'u' : 'o');
       var distinta = mezclar(INTRUSO[ajena])[0];
-      ctx.titulos('El intruso', '¿Cuál empieza distinto?', 'Dos empiezan con el mismo sonido. Tocá el que no.');
+      titulos('El intruso', '¿Cuál empieza distinto?', 'Dos empiezan con el mismo sonido. Tocá el que no.');
       escena.innerHTML = '<div class="ts-opciones"></div>';
       var todas = mezclar(par.concat([distinta]));
       elegirYEscribir(tarjetas(todas), distinta[1], 'Escribí en tu hoja la letra con la que empieza el intruso.', ajena);
-      ctx.decir(todas.map(function (p) { return p[1]; }).join('. ') + '. ¿Cuál empieza distinto?');
+      ctx.escuchables(sonidoPalabra);
     } else if (tipo === 'rima-rima') {
       var base1 = dato[1], pareja = dato[2];
       var otras = mezclar(RIMAS.filter(function (r) { return r[0] !== dato[0]; })).slice(0, 2).map(function (r) { return r[1]; });
-      ctx.titulos('Rimas', '¿Cuál rima con ' + base1[1].toUpperCase() + '?', 'Riman las palabras que terminan sonando igual.');
-      escena.innerHTML = '<div class="ts-grande">' + base1[0] + '</div><div class="ts-opciones"></div>';
+      titulos('Rimas', '¿Cuál rima con ' + base1[1].toUpperCase() + '?', 'Riman las palabras que terminan sonando igual.', [{ decir: '¿Cuál rima con esta palabra?' }, sonidoPalabra(base1[1])]);
+      escena.innerHTML = '<div class="ts-grande">' + base1[0] + '</div>' + botonOir(base1[1], '🔊 Escuchar') + '<div class="ts-opciones"></div>';
       elegirYEscribir(tarjetas(mezclar([pareja].concat(otras))), pareja[1], 'Escribí en tu hoja las dos palabras que riman.', base1[1] + ' – ' + pareja[1]);
-      ctx.decir('¿Cuál rima con ' + base1[1] + '?');
+      activarOir(); ctx.escuchables(sonidoPalabra);
     }
   }
 
-  var api = { abrir: abrir, ejercicio: ejercicio, palabrasCon: palabrasCon, GRUPOS: GRUPOS, PASOS: PASOS, RIMAS: RIMAS };
+  var api = { sonidoPalabra: sonidoPalabra, abrir: abrir, ejercicio: ejercicio, palabrasCon: palabrasCon, GRUPOS: GRUPOS, PASOS: PASOS, RIMAS: RIMAS };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else window.WaveSilabas = api;
 })();

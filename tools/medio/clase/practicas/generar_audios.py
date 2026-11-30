@@ -29,11 +29,39 @@ CONSONANTES = {
 
 PEDIDOS = [(f"{l}{suf}.mp3", t) for l, textos in VOCALES.items() for suf, t in zip(("", "-ejemplos"), textos)]
 PEDIDOS += [(f"{l}.mp3", t) for l, t in CONSONANTES.items()]
+# Muestra de palabras con los sonidos alargados: se escuchan antes de grabar el resto.
+MUESTRAS = {"manzana": "Mmmmaaaannnnzzzzaaaannnnaaaa.", "gato": "Gaaaatoooo.", "casa": "Caaaassssaaaa."}
+PEDIDOS += [(f"pal-{p}.mp3", t) for p, t in MUESTRAS.items()]
+
+def pedir(url):
+    with urllib.request.urlopen(urllib.request.Request(url, headers={"xi-api-key": KEY}), timeout=120) as r:
+        return r.read()
+
+def ya_pagado(texto):
+    """Busca en el historial de ElevenLabs un audio ya generado igual: bajarlo no vuelve a gastar créditos."""
+    global HISTORIAL
+    if HISTORIAL is None:
+        try:
+            HISTORIAL = json.loads(pedir("https://api.elevenlabs.io/v1/history?page_size=100")).get("history", [])
+        except Exception as e:
+            print("No se pudo leer el historial:", e); HISTORIAL = []
+    for h in HISTORIAL:
+        if h.get("text") == texto and h.get("voice_id") == VOICE and h.get("model_id") == MODEL:
+            try:
+                return pedir(f"https://api.elevenlabs.io/v1/history/{h['history_item_id']}/audio")
+            except Exception as e:
+                print("No se pudo bajar del historial:", e)
+    return None
+
+HISTORIAL = None
 OUT.mkdir(parents=True, exist_ok=True)
 for nombre, texto in PEDIDOS:
     destino = OUT / nombre
     if destino.exists() and destino.stat().st_size > 1000:
         print("Ya existe, no se repite:", destino.name); continue
+    viejo = ya_pagado(texto)
+    if viejo and len(viejo) > 1000:
+        destino.write_bytes(viejo); print("Recuperado del historial (sin gastar):", destino.name); continue
     payload = json.dumps({
         "text": texto, "model_id": MODEL,
         "voice_settings": {"stability": 0.5, "similarity_boost": 0.75}

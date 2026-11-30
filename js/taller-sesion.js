@@ -155,7 +155,7 @@
   function nombreLetra(l, forma) { return forma === 'mayuscula' ? mayus(l) : escrita(l); }
 
   // Dibuja la letra: sombra completa y, encima, cada trazo con su número de inicio y sus flechas.
-  function demostrar(caja, trazos) {
+  function demostrar(caja, trazos, bucle) {
     var NS = 'http://www.w3.org/2000/svg', vivo = true, cuadro = null;
     var doc = caja.ownerDocument;
     function el(tag, attrs, padre) { var e = doc.createElementNS(NS, tag); Object.keys(attrs).forEach(function (k) { e.setAttribute(k, attrs[k]); }); padre.appendChild(e); return e; }
@@ -165,7 +165,12 @@
     trazos.forEach(function (d) { el('path', Object.assign({ d: d, stroke: '#d9d9d9', 'stroke-width': 6 }, base), svg); });
     var capa = el('g', {}, svg), marcas = el('g', {}, svg), numeros = [];
     function animar(n) {
-      if (!vivo || n >= trazos.length) return;
+      if (!vivo) return;
+      if (n >= trazos.length) {
+        // En la pantalla de la práctica la letra se vuelve a dibujar una y otra vez.
+        if (bucle) cuadro = setTimeout(function () { if (!vivo) return; capa.textContent = ''; marcas.textContent = ''; numeros.length = 0; animar(0); }, 1600);
+        return;
+      }
       var camino = el('path', Object.assign({ d: trazos[n], stroke: '#000', 'stroke-width': 4.2 }, base), capa);
       var largo = camino.getTotalLength(), ini = camino.getPointAtLength(0), sig = camino.getPointAtLength(Math.min(2, largo));
       var dx = sig.x - ini.x, dy = sig.y - ini.y, m = Math.hypot(dx, dy) || 1;
@@ -228,13 +233,13 @@
   }
 
   // Convierte las filas de la base en ejercicios (cada una atada a su lección).
+  function S() { return typeof window !== 'undefined' && window.WaveSilabas ? window.WaveSilabas : require('./taller-silabas.js'); }
   function armarLista(filas, ultimaLeccion) {
     var vistos = {}, lista = [];
-    var S = typeof window !== 'undefined' && window.WaveSilabas ? window.WaveSilabas : (typeof require === 'function' ? require('./taller-silabas.js') : null);
     filas.forEach(function (f) {
       var otro = /actividad=((?:sil|pal|fin|intr|rima)\.[a-z0-9]+\.[a-z]+)$/.exec(f.activity_path || '');
-      if (otro && S) {
-        S.abrir(otro[1]).forEach(function (x) {
+      if (otro) {
+        S().abrir(otro[1]).forEach(function (x) {
           if (vistos[x.id]) return;
           vistos[x.id] = true; x.repaso = f.lesson_id !== ultimaLeccion; lista.push(x);
         });
@@ -242,7 +247,9 @@
       }
       var m = /actividad=(enie|ll|[a-z])-(sonido|imagen|voz|(escribir|ficha)-(mayuscula|minuscula|cursiva))$/.exec(f.activity_path || '');
       if (!m || !INFO[m[1]]) return;
+      // La hoja para imprimir va junto con "así se escribe": es un solo ejercicio.
       var tipo = m[3] || m[2], id = m[1] + '-' + m[2];
+      if (tipo === 'ficha') { tipo = 'escribir'; id = m[1] + '-escribir-' + m[4]; }
       if (vistos[id]) return;
       vistos[id] = true;
       lista.push({ id: id, letra: m[1], tipo: tipo, forma: m[4] || null, repaso: f.lesson_id !== ultimaLeccion });
@@ -252,13 +259,17 @@
 
   function iniciar(vista, lista) {
     var estado = { lista: lista, n: 0, ultimo: null, porTipo: {}, vistos: {} };
-    var inicio = Date.now(), limpiar = null, reloj = null;
+    var usado = 0, desde = Date.now(), pausado = false, limpiar = null, reloj = null;
+    var turno = 0, sonando = null;
+    function transcurrido() { return usado + (pausado ? 0 : Date.now() - desde); }
     var aprendidas = Object.keys(lista.reduce(function (o, x) { if (INFO[x.letra]) o[x.letra] = 1; return o; }, {}));
     // Con las vocales siempre alcanza para armar tres opciones.
     'aeiou'.split('').forEach(function (v) { if (aprendidas.indexOf(v) < 0) aprendidas.push(v); });
     vista.innerHTML = '<div class="ts"><a class="taller-volver" href="#cursos">← Salir de la práctica</a>' +
+      '<div class="ts-reloj"><span class="ts-tiempo" role="timer">⏱ 10:00</span><button type="button" class="ts-pausa">⏸ Pausar</button></div>' +
       '<div class="ts-barra" aria-label="Tiempo de práctica"><b></b></div>' +
-      '<section class="ts-tarjeta"><p class="ts-tipo"></p><h1></h1><p class="ts-ayuda"></p><div class="ts-escena"></div>' +
+      '<div class="ts-enpausa" hidden><div>⏸</div><p>La práctica está en pausa.</p><button type="button" class="ts-boton fuerte ts-volver">▶ Seguir</button></div>' +
+      '<section class="ts-tarjeta"><p class="ts-tipo"></p><h1></h1><p class="ts-ayuda"></p><button type="button" class="ts-boton ts-consigna">🔊 Escuchar la consigna</button><div class="ts-escena"></div>' +
       '<p class="ts-aviso" role="status"></p><div class="ts-acciones"><button type="button" class="ts-seguir" hidden>Siguiente →</button></div></section></div>';
     var raiz = vista.querySelector('.ts');
     function q(s) { return raiz.querySelector(s); }
@@ -266,26 +277,90 @@
 
     function salir() {
       if (limpiar) { limpiar(); limpiar = null; }
-      if (window.speechSynthesis) window.speechSynthesis.cancel();
+      callar();
     }
     function cerrar() { salir(); clearInterval(reloj); window.removeEventListener('hashchange', cerrar); }
+    function pintarReloj() {
+      var queda = Math.max(0, DURACION - transcurrido()), seg = Math.ceil(queda / 1000);
+      q('.ts-tiempo').textContent = queda ? '⏱ ' + Math.floor(seg / 60) + ':' + ('0' + seg % 60).slice(-2) : '⏱ 0:00 · Terminá este ejercicio';
+      q('.ts-barra b').style.width = Math.min(100, transcurrido() / DURACION * 100) + '%';
+    }
+    function pausar(si) {
+      if (si === pausado) return;
+      if (si) { usado += Date.now() - desde; pausado = true; callar(); var p = raiz.querySelector('.ts-parar'); if (p && !p.disabled) p.click(); }
+      else { desde = Date.now(); pausado = false; }
+      q('.ts-enpausa').hidden = !si; q('.ts-tarjeta').hidden = si; q('.ts-pausa').hidden = si;
+    }
+    q('.ts-pausa').addEventListener('click', function () { pausar(true); });
+    q('.ts-volver').addEventListener('click', function () { pausar(false); });
     window.addEventListener('hashchange', cerrar);
     reloj = setInterval(function () {
       if (!document.body.contains(raiz)) { cerrar(); return; }
-      q('.ts-barra b').style.width = Math.min(100, (Date.now() - inicio) / DURACION * 100) + '%';
-    }, 1000);
+      pintarReloj();
+    }, 500);
 
-    function decir(texto) {
-      if (!window.speechSynthesis) return;
-      window.speechSynthesis.cancel();
-      var u = new SpeechSynthesisUtterance(texto); u.lang = 'es-AR'; u.rate = 0.78; window.speechSynthesis.speak(u);
+    // Reproductor: una cosa por vez y en orden. { audio: archivo, texto: respaldo } o { decir: texto }; "al" marca lo que está sonando.
+    function callar() {
+      turno++;
+      if (sonando) { sonando.pause(); sonando = null; }
+      if (window.speechSynthesis) window.speechSynthesis.cancel();
+      Array.prototype.forEach.call(raiz.querySelectorAll('.suena'), function (x) { x.classList.remove('suena'); });
     }
-    function sonar(letra) {
-      new Audio('/practicas/lectura/audio/' + INFO[letra].audio + '.mp3').play().catch(function () { aviso('No se pudo reproducir el sonido. Tocá el parlante otra vez.', false); });
+    function voz(texto, despues) {
+      if (!window.speechSynthesis) { despues(); return; }
+      var u = new SpeechSynthesisUtterance(texto); u.lang = 'es-AR'; u.rate = 0.72;
+      var hecho = false, fin = function () { if (!hecho) { hecho = true; clearTimeout(guarda); despues(); } };
+      var guarda = setTimeout(fin, 2500 + texto.length * 110);
+      u.onend = fin; u.onerror = fin; window.speechSynthesis.speak(u);
     }
+    function reproducir(pasos) {
+      callar();
+      var mio = turno, i = 0;
+      function sigue() {
+        if (mio !== turno) return;
+        Array.prototype.forEach.call(raiz.querySelectorAll('.suena'), function (x) { x.classList.remove('suena'); });
+        var p = pasos[i++];
+        if (!p) return;
+        if (p.al) p.al.classList.add('suena');
+        var luego = function () { setTimeout(sigue, 350); };
+        if (!p.audio) { voz(p.decir, luego); return; }
+        var a = new Audio('/practicas/lectura/audio/' + p.audio + '.mp3'), fallo = false;
+        var respaldo = function () {
+          if (fallo || mio !== turno) return; fallo = true;
+          if (p.texto) voz(p.texto, luego); else { aviso('No se pudo reproducir el sonido. Tocá el parlante otra vez.', false); luego(); }
+        };
+        sonando = a; a.onended = luego; a.onerror = respaldo; a.play().catch(respaldo);
+      }
+      sigue();
+    }
+    function decir(texto) { reproducir([{ decir: texto }]); }
+    function sonar(letra) { reproducir([{ audio: INFO[letra].audio }]); }
     function aviso(texto, bien) { var a = q('.ts-aviso'); a.textContent = texto; a.className = 'ts-aviso' + (bien === undefined ? '' : bien ? ' bien' : ' otra'); }
     function listo(texto) { if (texto) aviso(texto, true); seguir.hidden = false; }
-    function titulos(tipo, titulo, ayuda) { q('.ts-tipo').textContent = tipo; q('h1').textContent = titulo; q('.ts-ayuda').textContent = ayuda; }
+    // Los chicos todavía no leen: toda consigna se escucha sola y se puede repetir.
+    var consigna = [];
+    function titulos(tipo, titulo, ayuda, pasos) {
+      q('.ts-tipo').textContent = tipo; q('h1').textContent = titulo; q('.ts-ayuda').textContent = ayuda;
+      consigna = pasos || [{ decir: titulo + '. ' + ayuda }];
+      q('.ts-consigna').hidden = false;
+    }
+    q('.ts-consigna').addEventListener('click', function () { reproducir(consigna); });
+    // Pone un parlante debajo de cada dibujo y reproduce la consigna y después cada opción.
+    function escuchables(sonidos) {
+      var caja = escena.querySelector('.ts-opciones'), pasos = [];
+      Array.prototype.slice.call(caja.children).forEach(function (b) {
+        var paso = sonidos(b.getAttribute('data-r'));
+        var celda = document.createElement('div'); celda.className = 'ts-celda';
+        caja.insertBefore(celda, b); celda.appendChild(b);
+        var oir = document.createElement('button'); oir.type = 'button'; oir.className = 'ts-sonar'; oir.textContent = '🔊'; oir.setAttribute('aria-label', 'Escuchar ' + (paso.texto || ''));
+        celda.appendChild(oir);
+        var conMarca = { audio: paso.audio, texto: paso.texto, decir: paso.decir, al: celda };
+        oir.addEventListener('click', function () { reproducir([conMarca]); });
+        pasos.push(conMarca);
+      });
+      consigna = consigna.concat(pasos);
+      reproducir(consigna);
+    }
 
     function opciones(html, correcta) {
       var caja = escena.querySelector('.ts-opciones');
@@ -294,7 +369,7 @@
         b.addEventListener('click', function () {
           if (b.getAttribute('data-r') === correcta) {
             b.classList.add('bien');
-            Array.prototype.forEach.call(caja.children, function (x) { x.disabled = true; });
+            Array.prototype.forEach.call(caja.querySelectorAll('[data-r]'), function (x) { x.disabled = true; });
             listo('¡Muy bien!');
           } else { b.classList.add('otra'); b.disabled = true; aviso('Probá otra vez.', false); }
         });
@@ -303,48 +378,41 @@
 
     var EJERCICIOS = {
       sonido: function (l) {
-        titulos('Escuchar la letra', '¿Qué letra escuchaste?', 'Tocá el parlante y elegí la letra.');
+        titulos('Escuchar la letra', '¿Qué letra escuchaste?', 'Tocá el parlante y elegí la letra.', [{ decir: '¿Qué letra escuchaste?' }, { audio: INFO[l].audio }]);
         escena.innerHTML = '<div class="ts-grande">👂</div><button type="button" class="ts-boton ts-oir">🔊 Escuchar otra vez</button><div class="ts-opciones"></div>';
         opciones(opcionesLetra(l, aprendidas, false).map(function (x) { return '<button type="button" data-r="' + x + '">' + mayus(x) + '</button>'; }).join(''), l);
         escena.querySelector('.ts-oir').addEventListener('click', function () { sonar(l); });
-        sonar(l);
+        reproducir(consigna);
       },
       imagen: function (l) {
         var L = mayus(l);
-        titulos('Buscar la imagen', '¿Cuál empieza con ' + L + '?', 'Mirá los dibujos y tocá uno.');
+        titulos('Buscar la imagen', '¿Cuál empieza con ' + L + '?', 'Escuchá cada dibujo y tocá uno.', [{ decir: '¿Cuál empieza con este sonido?' }, { audio: INFO[l].audio }]);
         escena.innerHTML = '<div class="ts-grande">' + L + '</div><div class="ts-opciones"></div>';
         var correcta = null;
         var elegidas = opcionesLetra(l, aprendidas, true).map(function (x) { var p = mezclar(INFO[x].palabras)[0]; if (x === l) correcta = p[1]; return p; });
         opciones(elegidas.map(function (p) {
           return '<button type="button" data-r="' + p[1] + '"><span class="ts-dibujo">' + p[0] + '</span><span class="ts-palabra">' + p[1] + '</span></button>';
         }).join(''), correcta);
-        decir('Mirá los dibujos. ¿Cuál empieza con esta letra?');
+        escuchables(function (palabra) { return S().sonidoPalabra(palabra); });
       },
       escribir: function (l, forma) {
-        var nombre = nombreLetra(l, forma) + ' ' + FORMAS[forma];
-        titulos('Escribir en papel', 'Así se escribe la ' + nombre, 'Mirá dónde empieza y hacia dónde van las flechas. Después escribila en tu hoja.');
-        escena.innerHTML = '<div class="ts-demo"></div><button type="button" class="ts-boton ts-repetir">↻ Verlo otra vez</button>' +
-          '<button type="button" class="ts-boton fuerte ts-hecho">✏️ Ya la escribí en mi hoja</button>';
-        var caja = escena.querySelector('.ts-demo'), parar = null;
-        function mostrar() { if (parar) parar(); caja.innerHTML = ''; parar = demostrar(caja, LETRAS[forma][l]); }
-        limpiar = function () { if (parar) parar(); };
-        escena.querySelector('.ts-repetir').addEventListener('click', mostrar);
-        escena.querySelector('.ts-hecho').addEventListener('click', function () { this.disabled = true; listo('¡Muy bien!'); });
-        mostrar();
-        decir('Así se escribe la letra ' + mayus(l) + ', ' + FORMAS[forma] + '. Mirá dónde empieza y después escribila en tu hoja.');
-      },
-      ficha: function (l, forma) {
         var nombre = nombreLetra(l, forma) + ' ' + FORMAS[forma], pdf = '/practicas/lectura/fichas/' + forma + '-' + l + '.pdf';
-        titulos('Repasar el trazo en papel', 'Repasá la ' + nombre, 'Imprimí la hoja y repasá la letra 10 veces con tu lápiz.');
-        escena.innerHTML = '<div class="ts-grande">🖨️</div><div class="ts-fila"><a class="ts-boton" href="' + pdf + '" download="repaso-' + forma + '-' + l + '.pdf">⬇ Descargar PDF</a>' +
-          '<a class="ts-boton" href="' + pdf + '" target="_blank" rel="noopener">🖨️ Abrir para imprimir</a></div>' +
-          '<button type="button" class="ts-boton fuerte ts-hecho">✏️ Ya hice mi hoja</button>';
+        titulos('Escribir en papel', 'Así se escribe la ' + nombre, 'Mirá dónde empieza y hacia dónde van las flechas. Después escribila en tu hoja.',
+          [{ decir: 'Así se escribe esta letra. Mirá dónde empieza y hacia dónde van las flechas. Después escribila en tu hoja.' }].concat(INFO[l].audio ? [{ audio: INFO[l].audio }] : []));
+        escena.innerHTML = '<div class="ts-demo"></div>' +
+          (INFO[l].audio ? '<button type="button" class="ts-boton ts-oir">🔊 Escuchar el sonido</button>' : '') +
+          '<div class="ts-fila"><a class="ts-boton" href="' + pdf + '" download="repaso-' + forma + '-' + l + '.pdf">⬇ Descargar hoja PDF</a>' +
+          '<a class="ts-boton" href="' + pdf + '" target="_blank" rel="noopener">🖨️ Imprimir</a></div>' +
+          '<button type="button" class="ts-boton fuerte ts-hecho">✏️ Ya la escribí en mi hoja</button>';
+        var parar = demostrar(escena.querySelector('.ts-demo'), LETRAS[forma][l], true);
+        limpiar = parar;
+        var oir = escena.querySelector('.ts-oir');
+        if (oir) oir.addEventListener('click', function () { sonar(l); });
         escena.querySelector('.ts-hecho').addEventListener('click', function () { this.disabled = true; listo('¡Muy bien!'); });
-        decir('Imprimí la hoja y repasá la letra diez veces.');
       },
       voz: function (l) {
         var L = mayus(l);
-        titulos('Pronunciar y escucharse', 'Ahora decí la ' + L, 'Escuchá el sonido. Después repetilo y grabate.');
+        titulos('Pronunciar y escucharse', 'Ahora decí la ' + L, 'Escuchá el sonido. Después repetilo y grabate.', [{ decir: 'Escuchá el sonido. Después repetilo y grabate.' }, { audio: INFO[l].audio }]);
         escena.innerHTML = '<div class="ts-grande">' + L + '</div><button type="button" class="ts-boton ts-oir">🔊 Escuchar el sonido</button>' +
           '<div class="ts-fila"><button type="button" class="ts-boton ts-grabar">● Grabar mi voz</button><button type="button" class="ts-boton fuerte ts-parar" disabled>■ Terminar</button><button type="button" class="ts-boton ts-escuchar" disabled>▶ Escucharme</button></div>';
         var grabador = null, flujo = null, url = null, vivo = true;
@@ -374,25 +442,27 @@
           } catch (e) { soltar(); sinMicrofono('No pudimos usar el micrófono. Revisá el permiso.'); }
         });
         bParar.addEventListener('click', function () { bParar.disabled = true; if (grabador && grabador.state !== 'inactive') grabador.stop(); });
-        bOir.addEventListener('click', function () { if (url) new Audio(url).play(); });
-        sonar(l);
+        bOir.addEventListener('click', function () { if (url) { callar(); sonando = new Audio(url); sonando.play(); } });
+        reproducir(consigna);
       }
     };
 
     function de(tipo, campo) { return lista.filter(function (x) { return x.tipo === tipo; }).map(campo); }
     var contexto = {
       titulos: titulos, escena: escena, opciones: opciones, listo: listo, aviso: aviso, decir: decir, mezclar: mezclar,
+      demostrar: demostrar, LETRAS: LETRAS,
       silabas: de('sil-oir', function (x) { return x.dato; }),
       palabras: lista.filter(function (x) { return x.tipo.indexOf('pal-') === 0; }).map(function (x) { return x.dato[1]; }),
       iniciales: de('intr-intruso', function (x) { return x.grupo; }),
-      audio: function (nombre, texto) { new Audio('/practicas/lectura/audio/' + nombre + '.mp3').play().catch(function () { decir(texto); }); },
+      reproducir: reproducir, escuchables: escuchables, consigna: function () { return consigna; },
+      audio: function (nombre, texto) { reproducir([{ audio: nombre, texto: texto }]); },
       alSalir: function (f) { limpiar = f; }
     };
 
     function siguiente() {
       salir();
       seguir.hidden = true; aviso('');
-      if (estado.n && Date.now() - inicio >= DURACION) { terminar(); return; }
+      if (estado.n && transcurrido() >= DURACION) { terminar(); return; }
       var e = elegir(estado);
       if (EJERCICIOS[e.tipo]) EJERCICIOS[e.tipo](e.letra, e.forma);
       else window.WaveSilabas.ejercicio(e, contexto);
@@ -400,7 +470,9 @@
     function terminar() {
       cerrar();
       q('.ts-barra b').style.width = '100%';
+      q('.ts-reloj').hidden = true;
       titulos('Práctica de hoy', '¡Terminaste la práctica de hoy!', 'Hiciste ' + estado.n + ' ejercicios.');
+      q('.ts-consigna').hidden = true;
       escena.innerHTML = '<div class="ts-grande">🌟</div><a class="ts-boton fuerte" href="#cursos">Volver a mis cursos</a>';
     }
     seguir.addEventListener('click', siguiente);

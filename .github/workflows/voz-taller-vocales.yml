@@ -17,6 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -30,5 +31,14 @@ jobs:
           git config user.name "wave-bot"
           git config user.email "wave-bot@users.noreply.github.com"
           git add practicas/lectura/audio
-          git diff --cached --quiet || git commit -m "Add ElevenLabs vowel practice audio"
-          git push
+          git diff --cached --quiet && exit 0
+          git commit -m "Audios del taller de lectura (ElevenLabs)"
+          # Si mientras tanto entró otro cambio, se pone encima y se vuelve a intentar.
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 10; done
+          exit 1
+      - name: Copia de respaldo de los audios
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: audios-taller
+          path: practicas/lectura/audio
