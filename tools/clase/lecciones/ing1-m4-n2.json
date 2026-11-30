@@ -7,168 +7,225 @@
  "escenas": [
   {
    "t": "noticia",
+   "voz": [
+    "Aviso: una sola palabra cambia dónde está una persona.",
+    "¿Volvió o sigue allá?",
+    "Hoy distinguís *been* de *gone*."
+   ],
    "cinta": "VIAJES",
-   "titular": "¿Ya volvió o sigue de viaje?",
-   "bajada": "Dos verbos, dos situaciones",
+   "titular": "¿Dónde está ahora?",
+   "bajada": "Una palabra lo cambia todo",
    "emoji": "🧳",
    "titulo": "BEEN Y GONE",
-   "sub": "ya volvió o sigue allá",
-   "voz": [
-    "Noticia: ¿ya volvió o sigue de viaje?",
-    "Dos verbos, dos situaciones.",
-    "Hoy: *been y gone*."
-   ]
-  },
-  {
-   "t": "antesdespues",
-   "antes": {
-    "cab": "HAS BEEN",
-    "emoji": "🏠",
-    "texto": "Fue y ya volvió"
-   },
-   "despues": {
-    "cab": "HAS GONE",
-    "emoji": "✈️",
-    "texto": "Se fue y sigue allá"
-   },
-   "voz": [
-    "Con *been* la persona ya está de vuelta.",
-    "Con *gone* todavía está allá."
-   ]
-  },
-  {
-   "t": "comparar",
-   "a": {
-    "cab": "BEEN",
-    "texto": "Ida y vuelta",
-    "emoji": "🔁"
-   },
-   "b": {
-    "cab": "GONE",
-    "texto": "Solo ida",
-    "emoji": "➡️"
-   },
-   "signo": "vs",
-   "voz": [
-    "Dos verbos.",
-    "*Been* es ida y vuelta.",
-    "*Gone* es solo ida."
-   ]
-  },
-  {
-   "t": "clasificar",
-   "cajas": [
-    {
-     "cab": "BEEN",
-     "emoji": "🏠"
-    },
-    {
-     "cab": "GONE",
-     "emoji": "✈️"
-    }
-   ],
-   "fichas": [
-    {
-     "txt": "Ya volvió de Italia",
-     "caja": 0
-    },
-    {
-     "txt": "Sigue en Chile",
-     "caja": 1
-    },
-    {
-     "txt": "Fue dos veces",
-     "caja": 0
-    },
-    {
-     "txt": "Se fue y no está",
-     "caja": 1
-    }
-   ],
-   "voz": [
-    "¿Been o gone?",
-    "Si *ya volvió*, usamos *been*.",
-    "Si *sigue allá*, usamos *gone*."
-   ]
+   "sub": "ida y vuelta"
   },
   {
    "t": "definicion",
-   "palabra": "Been",
-   "texto": "Se usa para decir que alguien fue a un lugar y ya volvió: She has been to Paris.",
-   "emoji": "📘",
    "voz": [
-    "Veamos *Been*.",
-    "Se usa para decir que alguien fue a un lugar y ya volvió: She has been to Paris."
+    "Con {been to} contás un viaje que ya tiene la vuelta hecha.",
+    "La persona pudo ir hace mucho o hace un rato, pero ya no está allá."
+   ],
+   "palabra": "Been to",
+   "texto": "Indica que alguien fue a un lugar y que ya regresó.",
+   "emoji": "🔄"
+  },
+  {
+   "t": "versus",
+   "voz": [
+    "Compará estas dos situaciones sobre {Dylan} y la feria.",
+    "En la primera dice {Dylan has been to the fair.} Ya volvió y puede contarte cómo estuvo.",
+    "En la segunda dice {Dylan has gone to the fair.} Se fue y todavía no regresó.",
+    "Ninguna es mejor: depende de dónde esté {Dylan} ahora."
+   ],
+   "titulo": "MISMO LUGAR",
+   "a": {
+    "txt": "Ya volvió",
+    "emoji": "🏠",
+    "datos": [
+     "Dylan has been",
+     "to the fair."
+    ]
+   },
+   "b": {
+    "txt": "Sigue allá",
+    "emoji": "🎡",
+    "datos": [
+     "Dylan has gone",
+     "to the fair."
+    ]
+   },
+   "gana": "a",
+   "veredicto": "Si está en casa, va been"
+  },
+  {
+   "t": "causas",
+   "voz": [
+    "Cuando alguien dice {She has gone to the hairdresser}, podés deducir varias cosas.",
+    "Primero, que ella salió.",
+    "Segundo, que no la vas a encontrar acá.",
+    "Y tercero, que todavía no volvió."
+   ],
+   "causa": {
+    "txt": "She has gone to the hairdresser.",
+    "emoji": "💇"
+   },
+   "items": [
+    "Ella salió",
+    "No está acá",
+    "Todavía no volvió"
    ]
   },
   {
-   "t": "pasos",
-   "titulo": "ELEGIR",
-   "items": [
+   "t": "dialogo",
+   "voz": [
+    "{Mila} pregunta por su vecino: {Where is Ian?}",
+    "{Zoe} explica que se fue y sigue afuera: {He has gone to the bakery.}",
+    "{Mila} cambia de tema: {Have you been inside it?}",
+    "{Zoe} cuenta su experiencia: {Yes, I have been inside many times.}"
+   ],
+   "personas": [
     {
-     "txt": "Todavía está en Chile: no volvió.",
-     "emoji": "1️⃣"
+     "nombre": "Mila",
+     "emoji": "👩"
     },
     {
-     "txt": "Se usa gone.",
-     "emoji": "2️⃣"
-    },
-    {
-     "txt": "Resultado: Ana has gone to Chile.",
-     "emoji": "3️⃣"
+     "nombre": "Zoe",
+     "emoji": "👧"
     }
    ],
-   "voz": [
-    "Resolvamos un caso: Ana viajó a Chile y todavía está allá. ¿Been o gone?",
-    "Todavía está en Chile: no volvió.",
-    "Se usa gone.",
-    "Resultado: Ana has gone to Chile."
+   "lineas": [
+    {
+     "quien": 0,
+     "txt": "Where is Ian?",
+     "trad": "¿Dónde está Ian?"
+    },
+    {
+     "quien": 1,
+     "txt": "He has gone to the bakery.",
+     "trad": "Se fue a la panadería."
+    },
+    {
+     "quien": 0,
+     "txt": "Have you been inside it?",
+     "trad": "¿Entraste alguna vez?"
+    },
+    {
+     "quien": 1,
+     "txt": "Yes, I have been inside many times.",
+     "trad": "Sí, muchas veces."
+    }
    ]
   },
   {
-   "t": "consejo",
-   "texto": "Preguntate si la persona ya está de vuelta.",
-   "emoji": "💡",
+   "t": "historieta",
    "voz": [
-    "Un consejo: Preguntate si la persona ya está de vuelta."
+    "{Rita} guarda su valija y sale para el sur. En casa dicen: {She has gone to the south.}",
+    "Mientras está allá, nadie la ve.",
+    "Un tiempo después abre la puerta, con regalos.",
+    "Ahora la familia dice: {She has been to the south.}"
+   ],
+   "titulo": "EL VIAJE DE RITA",
+   "vinetas": [
+    {
+     "emojis": [
+      "🧳",
+      "🚌"
+     ],
+     "txt": "She has gone to the south."
+    },
+    {
+     "emojis": [
+      "🏔️",
+      "👩"
+     ],
+     "txt": "Todavía está allá"
+    },
+    {
+     "emojis": [
+      "🚪",
+      "🎁"
+     ],
+     "txt": "Vuelve a casa"
+    },
+    {
+     "emojis": [
+      "🏠",
+      "😄"
+     ],
+     "txt": "She has been to the south."
+    }
    ]
+  },
+  {
+   "t": "ciclo",
+   "voz": [
+    "Pensá el viaje como una vuelta completa que empieza y termina en casa.",
+    "Primero, la persona sale.",
+    "Después llega y está allá: en ese momento decimos {gone}.",
+    "Luego emprende el regreso.",
+    "Y al llegar a casa, ya decimos {been}."
+   ],
+   "titulo": "LA VUELTA COMPLETA",
+   "items": [
+    "Sale de casa",
+    "Está allá: gone",
+    "Emprende el regreso",
+    "Llegó: been"
+   ]
+  },
+  {
+   "t": "vof",
+   "voz": [
+    "Verdadero o falso: si estás hablando cara a cara, podés decir de vos mismo {I have gone to the club}.",
+    "Pensalo antes de que termine el tiempo.",
+    "Es falso: si estás ahí hablando, no seguís en el club."
+   ],
+   "afirmacion": "Cara a cara puedo decir de mí «I have gone to the club»",
+   "emoji": "🗣️",
+   "verdadero": false,
+   "explicacion": "Si estás acá, no seguís allá"
   },
   {
    "t": "errores",
+   "voz": [
+    "Dos errores para recordar.",
+    "Para un lugar que visitaste va to. Lo correcto es {I have been to the aquarium twice.}",
+    "Y después de has va el participio, no el pasado. Lo correcto es {He has gone home.}"
+   ],
    "items": [
     {
-     "mal": "Usar gone para un viaje que terminó",
-     "bien": "Lo correcto: Been"
+     "mal": "I have been in the aquarium twice",
+     "bien": "I have been to the aquarium twice"
+    },
+    {
+     "mal": "He has went home",
+     "bien": "He has gone home"
     }
-   ],
-   "voz": [
-    "Errores típicos.",
-    "Ojo: Usar gone para un viaje que terminó. Lo correcto: Been."
    ]
   },
   {
    "t": "pregunta",
-   "pregunta": "Tom has gone to Paris. ¿Dónde está Tom?",
-   "opciones": [
-    "En París",
-    "En casa",
-    "No se sabe"
-   ],
-   "correcta": 0,
    "voz": [
-    "Te toca: dónde está Tom.",
-    "¿En París, en casa o no se sabe?",
-    "En *París*."
-   ]
+    "Te toca. La mamá no está en casa. Elegí la palabra.",
+    "Pensá antes de que termine el tiempo.",
+    "Era {gone}: salió y todavía no volvió."
+   ],
+   "pregunta": "Mum is not in. She has ___ to the chemist's.",
+   "opciones": [
+    "gone",
+    "been",
+    "went"
+   ],
+   "correcta": 0
   },
   {
    "t": "resumen",
    "voz": [
-    "Repasemos.",
-    "*Been* es ida y vuelta.",
-    "*Gone* es solo ida.",
-    "Con *been* cuentas tus viajes.",
-    "¡Clase terminada! Ahora, *a practicar*."
+    "Repasemos los viajes.",
+    "Con *been* la persona fue y ya volvió.",
+    "Con *gone* se fue y todavía no regresó.",
+    "Para las *veces*: once, twice y un número con times.",
+    "¡Clase terminada! Ahora, *a practicar* lo que viste."
    ],
    "items": [
     [
@@ -180,8 +237,8 @@
      "sigue allá"
     ],
     [
-     "VIAJES",
-     "been to"
+     "VECES",
+     "once, twice, times"
     ]
    ],
    "fin": {

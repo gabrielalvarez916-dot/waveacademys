@@ -6,154 +6,262 @@
  "sub": "Inglés I · Misión 4 · Nivel 4",
  "escenas": [
   {
-   "t": "noticia",
-   "cinta": "PERFIL",
-   "titular": "Tu perfil de experiencias",
-   "bajada": "Qué hiciste y qué nunca hiciste",
-   "emoji": "📝",
-   "titulo": "EXPERIENCIAS DE VIDA",
-   "sub": "armar un perfil",
+   "t": "chat",
    "voz": [
-    "Noticia: tu perfil de experiencias.",
-    "Qué hiciste y qué nunca hiciste.",
-    "Hoy: *experiencias de vida*."
-   ]
+    "Te llega esta pregunta: {Have you ever slept on a train?}",
+    "Querés contestar y no sabés cómo empezar.",
+    "Hoy aprendés a preguntar por *experiencias* y a escribir tu perfil."
+   ],
+   "contacto": {
+    "nombre": "New friend",
+    "emoji": "🌍"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "Have you ever slept on a train?"
+    },
+    {
+     "yo": true,
+     "txt": "Mmm..."
+    }
+   ],
+   "titulo": "LIFE EXPERIENCES",
+   "sub": "tu perfil"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Un {profile} es un perfil.",
+    "En un perfil de experiencias contás lo que viviste y también lo que nunca hiciste."
+   ],
+   "palabra": "Profile",
+   "texto": "Texto corto donde una persona se presenta y cuenta cosas sobre su vida.",
+   "emoji": "🪪"
   },
   {
    "t": "vocab",
+   "voz": [
+    "{surfed} viene de surfear.",
+    "{hiked} es haber hecho una caminata en la naturaleza.",
+    "{acted} es haber actuado.",
+    "{fed} es el participio de dar de comer.",
+    "Y {won} es el participio de ganar."
+   ],
    "items": [
     {
-     "palabra": "Have you ever been to Brazil?",
-     "emoji": "🇧🇷",
-     "trad": "¿Alguna vez estuviste en Brasil?"
+     "palabra": "surfed",
+     "emoji": "🏄",
+     "trad": "surfeado"
     },
     {
-     "palabra": "I have visited three countries.",
-     "emoji": "🌎",
-     "trad": "He visitado tres países."
+     "palabra": "hiked",
+     "emoji": "🥾",
+     "trad": "caminado"
     },
     {
-     "palabra": "I have never flown.",
-     "emoji": "✈️",
-     "trad": "Nunca he volado."
+     "palabra": "acted",
+     "emoji": "🎭",
+     "trad": "actuado"
+    },
+    {
+     "palabra": "fed",
+     "emoji": "🦆",
+     "trad": "alimentado"
+    },
+    {
+     "palabra": "won",
+     "emoji": "🏆",
+     "trad": "ganado"
     }
-   ],
-   "voz": [
-    "Primero, una pregunta de experiencia.",
-    "Segundo, una experiencia.",
-    "Y tercero, algo que nunca hiciste."
    ]
   },
   {
-   "t": "pronunciacion",
-   "titulo": "PARA PRACTICAR",
-   "palabras": [
+   "t": "dialogo",
+   "voz": [
+    "{Rita} abre la charla: {Have you ever milked a goat?}",
+    "{Dylan} contesta con una respuesta corta: {No, I haven't. Have you?}",
+    "{Rita} dice que sí: {Yes, I have.}",
+    "Y suma el momento en pasado: {I did it on a farm trip.}"
+   ],
+   "personas": [
     {
-     "en": "never",
-     "como": "néver",
-     "es": "nunca"
+     "nombre": "Rita",
+     "emoji": "👩"
     },
     {
-     "en": "ever",
-     "como": "éver",
-     "es": "alguna vez"
+     "nombre": "Dylan",
+     "emoji": "🧢"
     }
    ],
-   "voz": [
-    "Primera palabra: *never*.",
-    "Segunda palabra: *ever*."
+   "lineas": [
+    {
+     "quien": 0,
+     "txt": "Have you ever milked a goat?",
+     "trad": "¿Alguna vez ordeñaste una cabra?"
+    },
+    {
+     "quien": 1,
+     "txt": "No, I haven't. Have you?",
+     "trad": "No. ¿Y vos?"
+    },
+    {
+     "quien": 0,
+     "txt": "Yes, I have.",
+     "trad": "Sí."
+    },
+    {
+     "quien": 0,
+     "txt": "I did it on a farm trip.",
+     "trad": "Lo hice en una excursión a una granja."
+    }
    ]
   },
   {
-   "t": "oracion",
-   "titulo": "UNA EXPERIENCIA",
-   "partes": [
-    {
-     "txt": "I",
-     "rol": "sujeto"
-    },
-    {
-     "txt": "have never",
-     "rol": "verbo"
-    },
-    {
-     "txt": "eaten",
-     "rol": "verbo"
-    },
-    {
-     "txt": "sushi",
-     "rol": "complemento"
-    }
-   ],
-   "traduccion": "Nunca comí sushi",
+   "t": "flujo",
    "voz": [
-    "Primero, *quién*.",
-    "Después, *have never*.",
-    "Luego, el *participio*.",
-    "Y por último, *qué*.",
-    "Significa que nunca comió sushi."
+    "Una buena charla sigue este recorrido. Primero preguntás con {ever}.",
+    "Después te contestan con una respuesta corta.",
+    "Luego pedís el momento con {when}.",
+    "Y por último escuchás el detalle en pasado."
+   ],
+   "titulo": "LA CHARLA PASO A PASO",
+   "items": [
+    "Have you ever...?",
+    "Yes, I have.",
+    "When did you...?",
+    "I did it..."
    ]
   },
   {
-   "t": "pasos",
-   "titulo": "ARMAR EL PERFIL",
+   "t": "tarjetas",
+   "voz": [
+    "La primera pieza de un perfil es el saludo: {Hello, my name is Zoe.}",
+    "La segunda es una experiencia: {I have performed in a circus show.}",
+    "La tercera es algo que nunca hiciste: {I have never touched a dolphin.}",
+    "Y la cuarta, un detalle con fecha: {I was in that show in 2024.}"
+   ],
+   "titulo": "LAS PARTES DEL PERFIL",
    "items": [
     {
-     "txt": "Presentarte",
+     "en": "Hello, my name is Zoe.",
+     "es": "saludo",
      "emoji": "👋"
     },
     {
-     "txt": "Contar tres experiencias",
-     "emoji": "🌍"
+     "en": "I have performed in a circus show.",
+     "es": "experiencia",
+     "emoji": "🎪"
     },
     {
-     "txt": "Decir algo que nunca hiciste",
-     "emoji": "🚫"
+     "en": "I have never touched a dolphin.",
+     "es": "lo que nunca hiciste",
+     "emoji": "🐬"
+    },
+    {
+     "en": "I was in that show in 2024.",
+     "es": "detalle",
+     "emoji": "📌"
     }
-   ],
+   ]
+  },
+  {
+   "t": "mazo",
    "voz": [
-    "Tres pasos para el perfil.",
-    "Primero, *presentarte*.",
-    "Después, tres *experiencias*.",
-    "Y algo que *nunca hiciste*."
+    "Practiquemos respuestas. A la pregunta {Has Mila ever skated on ice?} se contesta que sí con {Yes, she has.}",
+    "A {Have your parents ever flown a kite?} se contesta que no con {No, they haven't.}",
+    "Y a {Have you ever grown a plant?} podés contestar {I have never done it.}"
+   ],
+   "titulo": "PREGUNTA Y RESPUESTA",
+   "items": [
+    {
+     "frente": "Has Mila ever skated on ice?",
+     "dorso": "Yes, she has.",
+     "emoji": "⛸️"
+    },
+    {
+     "frente": "Have your parents ever flown a kite?",
+     "dorso": "No, they haven't.",
+     "emoji": "🪁"
+    },
+    {
+     "frente": "Have you ever grown a plant?",
+     "dorso": "I have never done it.",
+     "emoji": "🪴"
+    }
+   ]
+  },
+  {
+   "t": "antesdespues",
+   "voz": [
+    "Miremos un perfil flojo: {Me, Ian. Surf yes. Snow no.} Se adivina, pero no son oraciones.",
+    "Ahora está completo: {Hi, I am Ian. I have surfed, but I have never seen real snow.}"
+   ],
+   "antes": {
+    "cab": "SUELTO",
+    "emoji": "🧩",
+    "texto": "Me, Ian. Surf yes. Snow no."
+   },
+   "despues": {
+    "cab": "COMPLETO",
+    "emoji": "✅",
+    "texto": "Hi, I am Ian. I have surfed, but I have never seen real snow."
+   }
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos errores para cuidar en tu perfil.",
+    "La pregunta por una experiencia empieza con have. Lo correcto es {Have you ever eaten kiwi?}",
+    "Y con never no va otra negación. Lo correcto es {I have never surfed.}"
+   ],
+   "items": [
+    {
+     "mal": "Did you ever have eaten kiwi?",
+     "bien": "Have you ever eaten kiwi?"
+    },
+    {
+     "mal": "I haven't never surfed",
+     "bien": "I have never surfed"
+    }
    ]
   },
   {
    "t": "pregunta",
-   "pregunta": "Para decir nunca se usa…",
-   "opciones": [
-    "never",
-    "ever",
-    "yet"
-   ],
-   "correcta": 0,
    "voz": [
-    "Te toca: la palabra nunca.",
-    "¿*Never*, *ever* o *yet*?",
-    "*Never*."
-   ]
+    "Tu turno. Elegí cómo termina la respuesta corta sobre tu primo.",
+    "Pensá antes de que termine el tiempo.",
+    "Era {he has}, porque la pregunta empieza con has."
+   ],
+   "pregunta": "Has your cousin ever won a race? — Yes, ___.",
+   "opciones": [
+    "he has",
+    "he have",
+    "he did has"
+   ],
+   "correcta": 0
   },
   {
    "t": "resumen",
    "voz": [
-    "Repasemos.",
-    "Pregunta con *have you ever*.",
-    "Responde con *never* o *yes I have*.",
-    "Arma tu *perfil* con experiencias.",
-    "¡Clase terminada! Ahora, *a practicar*."
+    "Repasemos para tu perfil.",
+    "Para preguntar, empezá con *have you ever*.",
+    "La *respuesta corta* repite have o has.",
+    "En el *perfil*, presentate, contá experiencias y sumá un detalle.",
+    "¡Clase terminada! Ahora, *a practicar* lo que viste."
    ],
    "items": [
     [
      "PREGUNTA",
-     "have you ever"
+     "Have you ever...?"
     ],
     [
      "RESPUESTA",
-     "never o yes I have"
+     "Yes, I have / No, I haven't"
     ],
     [
      "PERFIL",
-     "tres experiencias"
+     "experiencias y un detalle"
     ]
    ],
    "fin": {

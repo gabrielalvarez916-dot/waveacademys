@@ -1,1 +1,248 @@
-{"slug": "ing1-m3-n2", "step_id": "bb00c8ec-d6a2-4e06-9157-3fcac5c91255", "materia": "Inglés I", "titulo": "Past simple or used to?", "sub": "Inglés I · Misión 3 · Nivel 2", "escenas": [{"t": "noticia", "cinta": "PASADO", "titular": "¿Costumbre o hecho?", "bajada": "Dos formas de contar el pasado", "emoji": "🕰️", "titulo": "USED TO O PASADO SIMPLE", "sub": "costumbre o hecho puntual", "voz": ["Noticia: ¿costumbre o hecho?", "Dos formas de contar el pasado.", "Hoy: *used to o pasado simple*."]}, {"t": "comparar", "a": {"cab": "USED TO", "texto": "Costumbres que ya no existen", "emoji": "🔁"}, "b": {"cab": "PASADO SIMPLE", "texto": "Hechos con fecha", "emoji": "📅"}, "signo": "vs", "voz": ["Dos usos.", "*Used to* es para costumbres.", "El *pasado simple* es para hechos con fecha."]}, {"t": "antesdespues", "antes": {"cab": "ANTES", "emoji": "🏠", "texto": "I used to live in Rosario"}, "despues": {"cab": "DESPUÉS", "emoji": "🚌", "texto": "I moved to Córdoba in 2019"}, "voz": ["Una frase cuenta la costumbre.", "La otra cuenta el cambio puntual."]}, {"t": "clasificar", "cajas": [{"cab": "USED TO", "emoji": "🔁"}, {"cab": "PASADO SIMPLE", "emoji": "📅"}], "fichas": [{"txt": "We used to play", "caja": 0}, {"txt": "I moved in 2019", "caja": 1}, {"txt": "I traveled in May", "caja": 1}, {"txt": "I used to run", "caja": 0}], "voz": ["¿Costumbre o hecho?", "Las *costumbres* van con used to.", "Los *hechos con fecha* van en pasado simple."]}, {"t": "pregunta", "pregunta": "Yesterday I ___ pizza.", "opciones": ["ate", "used to eat", "use to eat"], "correcta": 0, "voz": ["Te toca: ayer.", "¿*Ate*, *used to eat* o *use to eat*?", "*Ate*: hay una fecha."]}, {"t": "resumen", "voz": ["Repasemos.", "Con una *costumbre*, used to.", "Con una *fecha*, pasado simple.", "Se pueden usar *juntos*.", "¡Clase terminada! Ahora, *a practicar*."], "items": [["COSTUMBRE", "used to"], ["FECHA", "pasado simple"], ["JUNTOS", "en una misma frase"]], "fin": {"titulo": "¡CLASE TERMINADA!", "sub": "Ahora, a practicar 🚀"}}]}
+{
+ "slug": "ing1-m3-n2",
+ "step_id": "bb00c8ec-d6a2-4e06-9157-3fcac5c91255",
+ "materia": "Inglés I",
+ "titulo": "Past simple or used to?",
+ "sub": "Inglés I · Misión 3 · Nivel 2",
+ "escenas": [
+  {
+   "t": "noticia",
+   "voz": [
+    "Atención: dos formas de hablar del pasado se confunden todo el tiempo.",
+    "¿Cuándo va cada una?",
+    "Hoy comparamos *used to* con el *pasado simple*."
+   ],
+   "cinta": "PASADO",
+   "titular": "Dos pasados distintos",
+   "bajada": "¿Cuándo va cada uno?",
+   "emoji": "⚖️",
+   "titulo": "PAST SIMPLE O USED TO",
+   "sub": "hecho o costumbre"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "El {past simple} marca un hecho que podés ubicar en un momento.",
+    "Muchas veces es algo que pasó una sola vez."
+   ],
+   "palabra": "Past simple",
+   "texto": "Cuenta un hecho que pasó y terminó en un momento concreto del pasado.",
+   "emoji": "📌"
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "Poné las dos ideas una al lado de la otra.",
+    "Esto era una costumbre: {Dylan used to climb on the roof.} Lo hacía seguido.",
+    "Esto pasó una vez: {One day he slipped.} Un día se resbaló."
+   ],
+   "a": {
+    "cab": "COSTUMBRE",
+    "texto": "Dylan used to climb on the roof.",
+    "emoji": "🔁"
+   },
+   "b": {
+    "cab": "UNA VEZ",
+    "texto": "One day he slipped.",
+    "emoji": "📌"
+   },
+   "signo": "vs"
+  },
+  {
+   "t": "linea",
+   "voz": [
+    "Mirá la línea de tiempo de {Rita}. Primero hubo una etapa: {She used to swim in a river.}",
+    "Después llegó un hecho: {Her family moved in 2017.}",
+    "Ese mismo año pasó algo más: {She joined a pool club.}",
+    "Y hoy está así: {Now she swims indoors.}"
+   ],
+   "titulo": "LA HISTORIA DE RITA",
+   "eventos": [
+    {
+     "fecha": "antes",
+     "txt": "She used to swim in a river.",
+     "emoji": "🏞️"
+    },
+    {
+     "fecha": "2017",
+     "txt": "Her family moved.",
+     "emoji": "🚚"
+    },
+    {
+     "fecha": "2017",
+     "txt": "She joined a pool club.",
+     "emoji": "🏊"
+    },
+    {
+     "fecha": "hoy",
+     "txt": "Now she swims indoors.",
+     "emoji": "🌊"
+    }
+   ]
+  },
+  {
+   "t": "pasos",
+   "voz": [
+    "Resolvamos un caso. Querés decir que tu abuelo plantó un árbol cuando naciste.",
+    "Paso uno: ¿pasó muchas veces o una sola? Fue una sola.",
+    "Paso dos: entonces va el pasado simple del verbo plantar.",
+    "Paso tres: armamos la oración: {My grandpa planted a tree when I was born.}"
+   ],
+   "titulo": "CÓMO DECIDIR",
+   "items": [
+    {
+     "txt": "¿Muchas veces o una?",
+     "emoji": "1️⃣"
+    },
+    {
+     "txt": "Una sola: past simple",
+     "emoji": "2️⃣"
+    },
+    {
+     "txt": "My grandpa planted a tree.",
+     "emoji": "3️⃣"
+    }
+   ]
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "Antes de resolver una oración, buscá las palabras que hablan del tiempo.",
+    "La primera es {yesterday}, ayer: marca un momento exacto.",
+    "La segunda es {in 2015}: un año unido a un solo hecho.",
+    "La tercera es {as a toddler}, de muy chiquito: nombra una etapa.",
+    "Y la cuarta, {in those days}, en aquella época: también habla de un período largo."
+   ],
+   "titulo": "PISTAS DE TIEMPO",
+   "celdas": [
+    {
+     "cab": "PAST SIMPLE",
+     "txt": "yesterday"
+    },
+    {
+     "cab": "PAST SIMPLE",
+     "txt": "in 2015"
+    },
+    {
+     "cab": "USED TO",
+     "txt": "as a toddler"
+    },
+    {
+     "cab": "USED TO",
+     "txt": "in those days"
+    }
+   ]
+  },
+  {
+   "t": "unir",
+   "voz": [
+    "Uní cada comienzo con el final que le corresponde. Mirá las columnas.",
+    "La etapa de muy chiquito va con la costumbre: {I used to suck a spoon.}",
+    "Ayer va con un hecho: {I cooked rice.}",
+    "Y el año va con otro hecho: {I got a new coat.}"
+   ],
+   "titulo": "COMIENZO Y FINAL",
+   "pares": [
+    [
+     "As a toddler,",
+     "I used to suck a spoon."
+    ],
+    [
+     "Yesterday",
+     "I cooked rice."
+    ],
+    [
+     "In 2020",
+     "I got a new coat."
+    ]
+   ]
+  },
+  {
+   "t": "pronunciacion",
+   "voz": [
+    "Atención al sonido. La expresión {used to} se dice casi toda junta, con una ese suave.",
+    "El pasado {moved} termina con un sonido de de: no se pronuncia la e.",
+    "En cambio {wanted} sí suma una sílaba al final."
+   ],
+   "titulo": "CÓMO SUENA",
+   "palabras": [
+    {
+     "en": "used to",
+     "como": "iústu",
+     "es": "solía"
+    },
+    {
+     "en": "moved",
+     "como": "múvd",
+     "es": "se mudó"
+    },
+    {
+     "en": "wanted",
+     "como": "uóntid",
+     "es": "quiso"
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos errores muy comunes.",
+    "Un hecho de ayer no es una costumbre. Lo correcto es {I broke a vase yesterday.}",
+    "Y para afirmar no hace falta ningún auxiliar. Lo correcto es {He lost his hat.}"
+   ],
+   "items": [
+    {
+     "mal": "I used to broke a vase yesterday",
+     "bien": "I broke a vase yesterday"
+    },
+    {
+     "mal": "He did lost his hat",
+     "bien": "He lost his hat"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Tu turno. Elegí la forma que completa lo que le pasó a {Mila}.",
+    "Pensá antes de que termine el tiempo.",
+    "Era {saw}, porque {last night} señala un momento exacto."
+   ],
+   "pregunta": "Last night Mila ___ a shooting star.",
+   "opciones": [
+    "saw",
+    "used to see",
+    "sees"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos la diferencia.",
+    "Para una *costumbre* de otra época, used to.",
+    "Para un *hecho* en un momento concreto, pasado simple.",
+    "Las *palabras de tiempo* te ayudan a decidir.",
+    "¡Clase terminada! Ahora, *a practicar* lo que viste."
+   ],
+   "items": [
+    [
+     "COSTUMBRE",
+     "used to"
+    ],
+    [
+     "HECHO",
+     "past simple"
+    ],
+    [
+     "PISTAS",
+     "mirar el tiempo"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

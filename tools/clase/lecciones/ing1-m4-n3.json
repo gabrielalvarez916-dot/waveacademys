@@ -6,147 +6,225 @@
  "sub": "Inglés I · Misión 4 · Nivel 3",
  "escenas": [
   {
-   "t": "reto",
-   "texto": "¿Qué tiempo se usa con yesterday?",
-   "segundos": 6,
-   "respuesta": "Pasado simple",
-   "emoji": "🗓️",
-   "titulo": "EXPERIENCIA O FECHA",
-   "sub": "presente perfecto o pasado",
+   "t": "historia",
    "voz": [
-    "Desafío: ¿qué tiempo se usa con yesterday? Seis segundos.",
-    "*Pasado simple*.",
-    "Hoy: *presente perfecto o pasado simple*."
+    "{Ian} cuenta que conoce una isla.",
+    "Su amiga quiere saber cuándo fue, y él tiene que cambiar de tiempo verbal.",
+    "Hoy elegís entre *present perfect* y *past simple*."
+   ],
+   "personaje": {
+    "nombre": "Ian",
+    "emoji": "🏝️"
+   },
+   "lugar": "🏫",
+   "lineas": [
+    "Cuenta que conoce una isla.",
+    "Le preguntan cuándo fue."
+   ],
+   "titulo": "¿CUÁL VA?",
+   "sub": "experiencia o momento"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Una {time expression} es una expresión de tiempo.",
+    "Es la pista más útil para saber cuál de los dos tiempos conviene."
+   ],
+   "palabra": "Time expression",
+   "texto": "Palabra o frase que indica cuándo pasa algo y ayuda a elegir el tiempo.",
+   "emoji": "🗓️"
+  },
+  {
+   "t": "balanza",
+   "voz": [
+    "Pongamos las pistas en una balanza. De un lado van las del present perfect: {ever}, {never} y {already}.",
+    "Del otro van las del pasado simple: {yesterday}, {last Monday} y {an hour ago}.",
+    "Acá lo importante no es cuál pesa más: es saber de qué lado cae cada pista."
+   ],
+   "izq": {
+    "cab": "PERFECT",
+    "items": [
+     "ever",
+     "never",
+     "already"
+    ]
+   },
+   "der": {
+    "cab": "PAST SIMPLE",
+    "items": [
+     "yesterday",
+     "last Monday",
+     "an hour ago"
+    ]
+   },
+   "gana": "izq"
+  },
+  {
+   "t": "linea",
+   "voz": [
+    "Mirá la historia de {Mila}. Primero dice algo sin fecha: {I have performed on stage.}",
+    "Después le preguntan: {When did you do that?}",
+    "Ella ubica el momento: {I did it in 2021.}",
+    "Y agrega un detalle de ese día, también en pasado: {I forgot my lines.}"
+   ],
+   "titulo": "DE LA EXPERIENCIA AL DETALLE",
+   "eventos": [
+    {
+     "fecha": "sin fecha",
+     "txt": "I have performed on stage.",
+     "emoji": "🎭"
+    },
+    {
+     "fecha": "when?",
+     "txt": "When did you do that?",
+     "emoji": "❓"
+    },
+    {
+     "fecha": "2021",
+     "txt": "I did it in 2021.",
+     "emoji": "📌"
+    },
+    {
+     "fecha": "detalle",
+     "txt": "I forgot my lines.",
+     "emoji": "😳"
+    }
    ]
   },
   {
-   "t": "comparar",
+   "t": "texto",
+   "voz": [
+    "Analicemos esta oración: {She has already packed her bag.}",
+    "La primera parte es la persona: {She}.",
+    "En el medio está el auxiliar con la pista, que significa ya: {has already}.",
+    "Y después viene el participio con lo que hizo: {packed her bag}."
+   ],
+   "titulo": "POR PARTES",
+   "oracion": "She has already packed her bag.",
+   "marcas": [
+    {
+     "desde": 0,
+     "hasta": 0,
+     "etiqueta": "persona"
+    },
+    {
+     "desde": 1,
+     "hasta": 2,
+     "etiqueta": "has + already (ya)"
+    },
+    {
+     "desde": 3,
+     "hasta": 5,
+     "etiqueta": "participio y resto"
+    }
+   ]
+  },
+  {
+   "t": "fichas",
+   "voz": [
+    "Ahora armá vos. Las palabras están mezcladas y hay una pista de tiempo.",
+    "Pensá el orden antes de que aparezca la solución.",
+    "La oración es {Dylan broke his skateboard on Saturday.} Tiene un día concreto, por eso va en pasado."
+   ],
+   "consigna": "Armá la oración",
+   "fichas": [
+    "Dylan",
+    "broke",
+    "his skateboard",
+    "on Saturday."
+   ],
+   "traduccion": "Dylan rompió su patineta el sábado"
+  },
+  {
+   "t": "dilema",
+   "voz": [
+    "Querés contar que conocés el teatro de tu ciudad, sin decir cuándo fuiste. ¿Qué camino tomás?",
+    "Elegí antes de que termine el tiempo.",
+    "Conviene {I have visited the theatre}: no hay fecha y lo que importa es la experiencia."
+   ],
+   "situacion": "Contar una visita sin decir cuándo",
+   "emoji": "🎭",
    "a": {
-    "cab": "PRESENTE PERFECTO",
-    "texto": "Experiencia sin fecha",
-    "emoji": "🌍"
+    "txt": "I have visited the theatre.",
+    "consecuencia": "Experiencia sin fecha ✔",
+    "emoji": "🔗"
    },
    "b": {
-    "cab": "PASADO SIMPLE",
-    "texto": "Hecho con fecha",
-    "emoji": "📅"
-   },
-   "signo": "vs",
-   "voz": [
-    "Dos tiempos.",
-    "El *perfecto* cuenta experiencias.",
-    "El *simple* cuenta hechos con fecha."
-   ]
+    "txt": "I visit the theatre ago.",
+    "consecuencia": "No está bien armada",
+    "emoji": "❌"
+   }
   },
   {
-   "t": "tabla",
-   "titulo": "CÓMO SE CLASIFICA",
-   "columnas": [
-    "",
-    ""
-   ],
-   "filas": [
-    [
-     "PERFECTO",
-     "Conozco Roma, Nunca he volado"
-    ],
-    [
-     "SIMPLE",
-     "Visité Roma en 2019, Ayer vi la película"
-    ]
-   ],
+   "t": "memoria",
    "voz": [
-    "¿Cuál se usa?",
-    "Las *experiencias* van en perfecto.",
-    "Los hechos con *fecha* van en simple."
-   ]
-  },
-  {
-   "t": "vocab",
+    "Memorizá estas pistas del present perfect: {ever}, {never}, {already} y {yet}.",
+    "Ahora se tapan. ¿Cuál se esconde?",
+    "Era {yet}, que en una negación significa todavía."
+   ],
+   "titulo": "PISTAS DEL PERFECT",
    "items": [
-    {
-     "palabra": "ever",
-     "emoji": "❓",
-     "trad": "alguna vez"
-    },
-    {
-     "palabra": "never",
-     "emoji": "🚫",
-     "trad": "nunca"
-    },
-    {
-     "palabra": "yesterday",
-     "emoji": "📅",
-     "trad": "ayer"
-    },
-    {
-     "palabra": "last year",
-     "emoji": "🗓️",
-     "trad": "el año pasado"
-    }
+    "ever",
+    "never",
+    "already",
+    "yet"
    ],
-   "voz": [
-    "Primera pista: *ever*.",
-    "Segunda pista: *never*.",
-    "Tercera pista: *yesterday*.",
-    "Cuarta pista: *last year*."
-   ]
-  },
-  {
-   "t": "completa",
-   "antes": "I",
-   "despues": "that film yesterday.",
-   "opciones": [
-    "saw",
-    "have seen",
-    "have saw"
-   ],
-   "correcta": 0,
-   "voz": [
-    "Te toca: ayer.",
-    "¿Cuál es: *saw*, *have seen* o *have saw*?",
-    "La respuesta es *saw*, porque hay una fecha."
-   ]
+   "falta": 3
   },
   {
    "t": "errores",
+   "voz": [
+    "Dos errores muy típicos.",
+    "Con un día concreto no va el auxiliar have. Lo correcto es {I met him on Tuesday.}",
+    "Y una pregunta con cuándo pide un momento. Lo correcto es {When did you arrive?}"
+   ],
    "items": [
     {
-     "mal": "I have seen it yesterday",
-     "bien": "I saw it yesterday"
+     "mal": "I have met him on Tuesday",
+     "bien": "I met him on Tuesday"
     },
     {
-     "mal": "I have went there",
-     "bien": "I have been there"
+     "mal": "When have you arrived?",
+     "bien": "When did you arrive?"
     }
-   ],
-   "voz": [
-    "Errores típicos.",
-    "Usar el *perfecto* con *yesterday*.",
-    "Y usar el pasado en lugar del *participio*."
    ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Tu turno. Mirá la pista de tiempo y elegí la forma correcta.",
+    "Pensá antes de que termine el tiempo.",
+    "Era {visited}, porque {ago} señala un momento que ya pasó."
+   ],
+   "pregunta": "They ___ that museum three days ago.",
+   "opciones": [
+    "visited",
+    "have visited",
+    "visit"
+   ],
+   "correcta": 0
   },
   {
    "t": "resumen",
    "voz": [
-    "Repasemos.",
-    "Sin fecha, *presente perfecto*.",
-    "Con fecha, *pasado simple*.",
-    "Las palabras *guía* ayudan.",
-    "¡Clase terminada! Ahora, *a practicar*."
+    "Repasemos cómo elegir.",
+    "Una experiencia *sin fecha* va en present perfect.",
+    "Un hecho *con fecha* va en pasado simple.",
+    "La *pregunta con when* se arma con did.",
+    "¡Clase terminada! Ahora, *a practicar* lo que viste."
    ],
    "items": [
     [
      "SIN FECHA",
-     "perfecto"
+     "present perfect"
     ],
     [
      "CON FECHA",
-     "simple"
+     "past simple"
     ],
     [
-     "PALABRAS GUÍA",
-     "ever y yesterday"
+     "PREGUNTA WHEN",
+     "con did"
     ]
    ],
    "fin": {

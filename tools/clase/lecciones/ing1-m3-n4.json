@@ -6,141 +6,250 @@
  "sub": "Inglés I · Misión 3 · Nivel 4",
  "escenas": [
   {
-   "t": "noticia",
-   "cinta": "TECNOLOGÍA",
-   "titular": "Los aparatos de antes",
-   "bajada": "Casetes y teléfonos fijos",
-   "emoji": "📼",
-   "titulo": "GADGETS DEL PASADO",
-   "sub": "aparatos que ya casi no se usan",
+   "t": "chat",
    "voz": [
-    "Noticia: los aparatos de antes.",
-    "Casetes y teléfonos fijos.",
-    "Hoy: *gadgets del pasado*."
+    "Te mandan una foto con este mensaje: {What is this thing?}",
+    "Es un aparato que nunca viste.",
+    "Hoy vas a hablar de *aparatos del pasado* y compararlos con los de hoy."
+   ],
+   "contacto": {
+    "nombre": "Mila",
+    "emoji": "📷"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "What is this thing?"
+    },
+    {
+     "yo": true,
+     "txt": "No idea!"
+    }
+   ],
+   "titulo": "OLD GADGETS",
+   "sub": "antes y ahora"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Un {gadget} es un aparato pensado para una tarea.",
+    "Cuando aparece uno mejor, el anterior muchas veces deja de usarse."
+   ],
+   "palabra": "Gadget",
+   "texto": "Aparato chico que se usa para resolver una tarea concreta de todos los días.",
+   "emoji": "🔧"
+  },
+  {
+   "t": "documental",
+   "voz": [
+    "Viajamos unas décadas atrás. En muchas casas había un {record player}, un tocadiscos.",
+    "En la calle estaba la {payphone}, el teléfono público que funcionaba con monedas.",
+    "Y junto al teléfono de casa solía haber una {phone book}, la guía con los números."
+   ],
+   "emojis": [
+    "💿",
+    "☎️",
+    "📒"
+   ],
+   "lugar": "Unas décadas atrás",
+   "rotulos": [
+    {
+     "txt": "record player",
+     "sub": "tocadiscos"
+    },
+    {
+     "txt": "payphone",
+     "sub": "teléfono público"
+    },
+    {
+     "txt": "phone book",
+     "sub": "guía telefónica"
+    }
    ]
   },
   {
    "t": "tarjetas",
-   "titulo": "APARATOS DE ANTES",
+   "voz": [
+    "{floppy disk} es un disquete, para guardar archivos.",
+    "{alarm clock} es un reloj despertador.",
+    "{paper map} es un mapa de papel.",
+    "Y {music player} es un reproductor de música de bolsillo."
+   ],
+   "titulo": "MÁS APARATOS Y COSAS",
    "items": [
     {
-     "en": "cassette",
-     "es": "casete",
-     "emoji": "📼"
+     "en": "floppy disk",
+     "es": "disquete",
+     "emoji": "💾"
     },
     {
-     "en": "landline",
-     "es": "teléfono fijo",
-     "emoji": "☎️"
+     "en": "alarm clock",
+     "es": "despertador",
+     "emoji": "⏰"
     },
     {
-     "en": "typewriter",
-     "es": "máquina de escribir",
-     "emoji": "⌨️"
+     "en": "paper map",
+     "es": "mapa de papel",
+     "emoji": "🗺️"
     },
     {
-     "en": "film camera",
-     "es": "cámara de rollo",
-     "emoji": "📷"
+     "en": "music player",
+     "es": "reproductor",
+     "emoji": "🎧"
     }
-   ],
-   "voz": [
-    "Primer aparato: *cassette*.",
-    "Segundo aparato: *landline*.",
-    "Tercer aparato: *typewriter*.",
-    "Cuarto aparato: *film camera*."
    ]
   },
   {
-   "t": "antesdespues",
-   "antes": {
-    "cab": "ANTES",
-    "emoji": "📼",
-    "texto": "People used to listen to cassettes"
-   },
-   "despues": {
-    "cab": "AHORA",
-    "emoji": "📱",
-    "texto": "We listen to music on apps"
-   },
+   "t": "escala",
    "voz": [
-    "Antes se escuchaba en casetes.",
-    "Hoy se escucha en apps."
+    "Ordenemos cómo se guardaban archivos. Primero se usaba el disquete: {People used to save files on floppy disks.}",
+    "Más adelante se usaron discos: {Later they used to burn CDs.}",
+    "Después se hicieron comunes las memorias chicas: {Then they carried a pen drive.}",
+    "Y hoy es muy común guardarlos en internet: {Now they save files online.}"
+   ],
+   "titulo": "GUARDAR ARCHIVOS",
+   "items": [
+    {
+     "txt": "floppy disk",
+     "emoji": "💾",
+     "valor": 1
+    },
+    {
+     "txt": "CD",
+     "emoji": "💿",
+     "valor": 2
+    },
+    {
+     "txt": "pen drive",
+     "emoji": "🔌",
+     "valor": 3
+    },
+    {
+     "txt": "online",
+     "emoji": "☁️",
+     "valor": 4
+    }
    ]
   },
   {
-   "t": "bloques",
-   "titulo": "CÓMO SE CLASIFICA",
-   "items": [
+   "t": "deslizador",
+   "voz": [
+    "Movemos el control en el tiempo para ver cómo se buscaba un camino. Al principio: {People used to unfold paper maps.}",
+    "Un paso después: {They used to print directions.}",
+    "Más cerca de hoy: {Drivers bought a GPS device.}",
+    "Y ahora: {People follow the map on their phones.}"
+   ],
+   "titulo": "CÓMO SE BUSCA UN CAMINO",
+   "min": 1,
+   "max": 5,
+   "emoji": "🚗",
+   "paradas": [
     {
-     "cab": "ANTES",
-     "txt": "Teléfono fijo, Máquina de escribir"
+     "v": 1,
+     "txt": "Paper maps"
     },
     {
-     "cab": "HOY",
-     "txt": "Celular, Computadora"
+     "v": 2,
+     "txt": "Printed directions"
+    },
+    {
+     "v": 3,
+     "txt": "GPS device"
+    },
+    {
+     "v": 4,
+     "txt": "Phone map"
     }
-   ],
+   ]
+  },
+  {
+   "t": "pistas",
    "voz": [
-    "¿Antes u hoy?",
-    "El *teléfono fijo* y la *máquina de escribir*: antes.",
-    "El *celular* y la *computadora*: hoy."
+    "Adiviná el aparato. Vas a escuchar las pistas de a una.",
+    "Primera pista: {It used to wake people up.}",
+    "Segunda pista: {It had two bells on top.}",
+    "Es un {alarm clock}, un reloj despertador."
+   ],
+   "problema": "¿Qué aparato es?",
+   "pistas": [
+    "It used to wake people up.",
+    "It had two bells on top."
+   ],
+   "respuesta": "an alarm clock"
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "Ahora armá la comparación completa. Antes: {People used to wait for songs on the radio.} La gente esperaba las canciones en la radio.",
+    "Ahora: {Today they choose any song.} Hoy eligen cualquier canción.",
+    "Y si querés opinar, sumá el motivo: {I like record players because the covers are big.}"
+   ],
+   "a": {
+    "cab": "BEFORE",
+    "texto": "People used to wait for songs.",
+    "emoji": "📻"
+   },
+   "b": {
+    "cab": "NOW",
+    "texto": "Today they choose any song.",
+    "emoji": "📱"
+   },
+   "signo": "⏩"
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos errores frecuentes.",
+    "La expresión se escribe con de final cuando es una afirmación. Lo correcto es {People used to buy phone cards.}",
+    "Y la gente en inglés ya es plural: no lleva ese. Lo correcto es {People used to wait.}"
+   ],
+   "items": [
+    {
+     "mal": "People uses to buy phone cards",
+     "bien": "People used to buy phone cards"
+    },
+    {
+     "mal": "Peoples used to wait",
+     "bien": "People used to wait"
+    }
    ]
   },
   {
    "t": "pregunta",
-   "pregunta": "Antes, la gente escribía en una…",
+   "voz": [
+    "Tu turno. Elegí la comparación bien armada sobre las fotos.",
+    "Pensá antes de que termine el tiempo.",
+    "La primera: {used to} para el antes y presente simple para el ahora."
+   ],
+   "pregunta": "¿Cuál compara bien el antes con el ahora?",
    "opciones": [
-    "typewriter",
-    "laptop",
-    "tablet"
+    "People used to print photos. Now they share them.",
+    "Now people used to print photos.",
+    "People used to printing photos now."
    ],
-   "correcta": 0,
-   "voz": [
-    "Te toca: la escritura de antes.",
-    "¿Cuál es: *typewriter*, *laptop* o *tablet*?",
-    "La respuesta es *typewriter*."
-   ]
-  },
-  {
-   "t": "errores",
-   "items": [
-    {
-     "mal": "People use to listen to cassettes",
-     "bien": "People used to listen to cassettes"
-    },
-    {
-     "mal": "I used to wrote letters",
-     "bien": "I used to write letters"
-    }
-   ],
-   "voz": [
-    "Errores típicos.",
-    "Escribir *use* sin *d*.",
-    "Y poner el verbo en *pasado*."
-   ]
+   "correcta": 0
   },
   {
    "t": "resumen",
    "voz": [
-    "Repasemos.",
-    "Hay aparatos que *ya no se usan*.",
-    "Se cuentan con *used to*.",
-    "Se comparan con *hoy*.",
-    "¡Clase terminada! Ahora, *a practicar*."
+    "Repasemos cómo comparar.",
+    "Para el *antes*, people used to y el verbo en base.",
+    "Para el *ahora*, empezá con now y usá el presente.",
+    "Para dar tu *opinión*, sumá because y un motivo.",
+    "¡Clase terminada! Ahora, *a practicar* lo que viste."
    ],
    "items": [
     [
-     "GADGETS",
-     "aparatos de antes"
+     "ANTES",
+     "People used to..."
     ],
     [
-     "USED TO",
-     "usos que ya no existen"
+     "AHORA",
+     "Now they..."
     ],
     [
-     "COMPARAR",
-     "antes y hoy"
+     "OPINIÓN",
+     "because..."
     ]
    ],
    "fin": {

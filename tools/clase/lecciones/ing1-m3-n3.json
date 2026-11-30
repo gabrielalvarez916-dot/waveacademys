@@ -6,131 +6,250 @@
  "sub": "Inglés I · Misión 3 · Nivel 3",
  "escenas": [
   {
-   "t": "reto",
-   "texto": "¿Cómo se dice en inglés me acuerdo?",
-   "segundos": 6,
-   "respuesta": "I remember",
-   "emoji": "🧸",
-   "titulo": "RECUERDOS",
-   "sub": "cuando eras chico",
+   "t": "historia",
    "voz": [
-    "Desafío: ¿cómo se dice me acuerdo? Seis segundos.",
-    "*I remember*.",
-    "Hoy: *recuerdos de la infancia*."
-   ]
+    "{Zoe} abre una caja que estaba en el altillo.",
+    "Adentro aparece algo que no veía hace años.",
+    "Hoy vas a contar *recuerdos de la infancia* en inglés."
+   ],
+   "personaje": {
+    "nombre": "Zoe",
+    "emoji": "👧"
+   },
+   "lugar": "📦",
+   "lineas": [
+    "Abre una caja del altillo.",
+    "Encuentra algo que había olvidado."
+   ],
+   "titulo": "CHILDHOOD MEMORIES",
+   "sub": "recuerdos de la infancia"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Un {memory} es un recuerdo.",
+    "Para compartirlo conviene decir cuándo fue, qué hacías y cómo te sentías."
+   ],
+   "palabra": "Memory",
+   "texto": "Un momento, un lugar o una cosa de tu pasado que todavía recordás.",
+   "emoji": "💭"
   },
   {
    "t": "vocab",
+   "voz": [
+    "{teddy bear} es un osito de peluche.",
+    "{train set} es un tren de juguete con sus vías.",
+    "{roller skates} son los patines de cuatro ruedas.",
+    "{board game} es un juego de mesa.",
+    "Y {building blocks} son los bloques para armar."
+   ],
    "items": [
     {
-     "palabra": "doll",
-     "emoji": "🪆",
-     "trad": "muñeca"
+     "palabra": "teddy bear",
+     "emoji": "🧸",
+     "trad": "osito de peluche"
     },
     {
-     "palabra": "kite",
-     "emoji": "🪁",
-     "trad": "barrilete"
+     "palabra": "train set",
+     "emoji": "🚂",
+     "trad": "tren de juguete"
     },
     {
-     "palabra": "puzzle",
-     "emoji": "🧩",
-     "trad": "rompecabezas"
+     "palabra": "roller skates",
+     "emoji": "🛼",
+     "trad": "patines"
     },
     {
-     "palabra": "marbles",
-     "emoji": "🔮",
-     "trad": "canicas"
+     "palabra": "board game",
+     "emoji": "🎲",
+     "trad": "juego de mesa"
+    },
+    {
+     "palabra": "building blocks",
+     "emoji": "🧱",
+     "trad": "bloques"
     }
-   ],
-   "voz": [
-    "Primer juguete: *doll*.",
-    "Segundo juguete: *kite*.",
-    "Tercer juguete: *puzzle*.",
-    "Cuarto juguete: *marbles*."
    ]
   },
   {
-   "t": "pronunciacion",
-   "titulo": "CÓMO SE DICEN",
-   "palabras": [
-    {
-     "en": "remember",
-     "como": "rimémber",
-     "es": "acordarse"
-    },
-    {
-     "en": "childhood",
-     "como": "cháildyud",
-     "es": "infancia"
-    }
-   ],
+   "t": "venn",
    "voz": [
-    "Primera palabra: *remember*.",
-    "Segunda palabra: *childhood*."
+    "Comparemos {was} con {were}, que son el pasado del verbo ser o estar.",
+    "Con yo, él, ella o una sola cosa va {was}: {The bear was soft.}",
+    "Con vos, nosotros o ellos va {were}: {The skates were fast.}",
+    "Las dos sirven para describir cómo era algo, y para negar solo se les suma not."
+   ],
+   "a": "WAS",
+   "b": "WERE",
+   "itemsA": [
+    "I, he, she, it",
+    "The bear was soft."
+   ],
+   "itemsB": [
+    "you, we, they",
+    "The skates were fast."
+   ],
+   "ambos": [
+    "Describen el pasado"
    ]
   },
   {
-   "t": "oracion",
-   "titulo": "UN RECUERDO",
-   "partes": [
-    {
-     "txt": "When I was seven",
-     "rol": "tiempo"
-    },
-    {
-     "txt": "I used to play",
-     "rol": "verbo"
-    },
-    {
-     "txt": "in the park",
-     "rol": "lugar"
-    }
-   ],
-   "traduccion": "Cuando tenía siete jugaba en el parque",
+   "t": "zoom",
    "voz": [
-    "Primero, *cuándo*.",
-    "Después, lo que *hacía*.",
-    "Luego, *dónde*.",
-    "Significa que a los siete jugaba en el parque."
+    "Un recuerdo se puede ir ampliando. Empezá por lo más general: {I remember my train set.}",
+    "Acercate y sumá cuándo: {When I was four, it was on my bedroom floor.}",
+    "Mirá más de cerca y contá qué hacías: {I used to push the wagons.}",
+    "Y llegá al detalle final, lo que sentías: {I was so proud.}"
+   ],
+   "niveles": [
+    {
+     "emoji": "🚂",
+     "txt": "I remember my train set."
+    },
+    {
+     "emoji": "🛏️",
+     "txt": "When I was four..."
+    },
+    {
+     "emoji": "✋",
+     "txt": "I used to push the wagons."
+    },
+    {
+     "emoji": "🥹",
+     "txt": "I was so proud."
+    }
+   ]
+  },
+  {
+   "t": "personaje",
+   "voz": [
+    "Escuchá a {Ian}. Primero presenta su recuerdo: {I remember my old skates.}",
+    "Después dice cómo eran: {They were green and noisy.}",
+    "Luego cuenta la costumbre: {I used to skate in the hall.}",
+    "Y cierra con una emoción: {My mum was not very happy!}"
+   ],
+   "personaje": {
+    "nombre": "Ian",
+    "emoji": "🧒"
+   },
+   "lineas": [
+    {
+     "txt": "I remember my old skates.",
+     "animo": "feliz"
+    },
+    {
+     "txt": "They were green and noisy.",
+     "animo": "piensa"
+    },
+    {
+     "txt": "I used to skate in the hall.",
+     "animo": "feliz"
+    },
+    {
+     "txt": "My mum was not very happy!",
+     "animo": "triste"
+    }
+   ]
+  },
+  {
+   "t": "quiz4",
+   "voz": [
+    "Pensá este caso. ¿Cuál completa bien la oración {The building blocks ___ in a bag}?",
+    "Elegí antes de que termine el tiempo.",
+    "Era {were}, porque los bloques son varios."
+   ],
+   "pregunta": "The building blocks ___ in a bag.",
+   "opciones": [
+    "were",
+    "was",
+    "is being",
+    "am"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "pizarra",
+   "voz": [
+    "Para cerrar, anotemos el orden de un relato. Primero presentás el recuerdo: {I remember my kite.}",
+    "Segundo, decís cuándo fue: {I was five.}",
+    "Tercero, contás la costumbre: {I used to run with it.}",
+    "Y cuarto, lo que sentías: {I was really excited.}"
+   ],
+   "titulo": "ORDEN DE UN RECUERDO",
+   "lineas": [
+    {
+     "txt": "1. I remember my kite.",
+     "color": "sol"
+    },
+    {
+     "txt": "2. I was five.",
+     "color": "azul"
+    },
+    {
+     "txt": "3. I used to run with it.",
+     "color": "verde"
+    },
+    {
+     "txt": "4. I was really excited.",
+     "color": "coral",
+     "marca": "subraya"
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos errores para cuidar.",
+    "Cuando son varias personas va were. Lo correcto es {We were very quiet.}",
+    "Y después de recordar no hace falta ninguna palabrita extra. Lo correcto es {I remember my doll house.}"
+   ],
+   "items": [
+    {
+     "mal": "We was very quiet",
+     "bien": "We were very quiet"
+    },
+    {
+     "mal": "I remember of my doll house",
+     "bien": "I remember my doll house"
+    }
    ]
   },
   {
    "t": "pregunta",
-   "pregunta": "We ___ very happy when we were kids.",
-   "opciones": [
-    "were",
-    "was",
-    "are"
-   ],
-   "correcta": 0,
    "voz": [
-    "Te toca: la forma de be.",
-    "¿*Were*, *was* o *are*?",
-    "*Were*."
-   ]
+    "Tu turno. Elegí la oración que abre un recuerdo.",
+    "Pensá antes de que termine el tiempo.",
+    "Era {I remember my first board game.} Con {I remember} empezás a contar."
+   ],
+   "pregunta": "¿Qué oración sirve para empezar un recuerdo?",
+   "opciones": [
+    "I remember my first board game.",
+    "I will buy a board game.",
+    "Do not touch my game."
+   ],
+   "correcta": 0
   },
   {
    "t": "resumen",
    "voz": [
-    "Repasemos.",
-    "Cuenta *cuándo*, *qué hacías* y *cómo te sentías*.",
-    "Usa *was* y *were*.",
-    "Empieza con *I remember*.",
-    "¡Clase terminada! Ahora, *a practicar*."
+    "Repasemos para contar tus recuerdos.",
+    "Con el *vocabulario* nombrás tus juguetes.",
+    "Con *was y were* decís cómo eran las cosas.",
+    "Un buen *relato* dice cuándo, qué hacías y qué sentías.",
+    "¡Clase terminada! Ahora, *a practicar* lo que viste."
    ],
    "items": [
     [
-     "CUÁNDO",
-     "when I was"
+     "JUGUETES",
+     "vocabulario"
     ],
     [
-     "QUÉ HACÍAS",
-     "used to"
+     "WAS / WERE",
+     "cómo era"
     ],
     [
-     "CÓMO TE SENTÍAS",
-     "was o were"
+     "RELATO",
+     "cuándo, qué y qué sentías"
     ]
    ],
    "fin": {

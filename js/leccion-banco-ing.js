@@ -78,7 +78,7 @@
         { vis: tarj(v, 3), txt: 'El <b>participio</b>: <b>' + v[2] + '</b> (para el present perfect: <i>I have ' + v[2] + '…</i>).' },
         { vis: L.map(function (x) { return tarj(x, 3); }).join(''), txt: 'Este grupo sigue el mismo patrón: <b>' + o.g + '</b>. Aprenderlos por patrones es más fácil que de a uno.' }]; });
   } };
-  M.irregulares_x = { tipo: 'ejercicio', render: function (el, p, api) { var L = [], u = {}; Object.keys(IRR).forEach(function (k) { L = L.concat(IRR[k]); }); conOir(el);
+  M.irregulares_x = { tipo: 'ejercicio', render: function (el, p, api) { var L = [], u = {}; Object.keys(IRR).forEach(function (k) { L = L.concat(IRR[k]); }); if (p.verbos) L = L.filter(function (v) { return p.verbos.indexOf(v[0]) >= 0; }); conOir(el);
     respuesta(el, api, function () { var v = L[rot(L.length, u)], k = p.modo === 'participio' ? 2 : 1; return { cons: '¿Cuál es el <b>' + (k === 1 ? 'past simple' : 'participio') + '</b> de <b>' + v[0] + '</b> (' + v[3] + ')?', campos: [{ lab: v[0] + ' →', v: v[k], tipo: 'texto' }], ayuda: v[0] + ' – ' + v[1] + ' – ' + v[2] + '.', bien: '¡Bien! ' + v[0] + ' – ' + v[1] + ' – ' + v[2] + '.' }; }); otro(el);
   } };
 
@@ -219,6 +219,22 @@
   } };
   M.false_friends_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}; elegir(el, api, function () { var f = FAM[rot(FAM.length, u)]; return { cons: '¿Qué significa <b>' + f[0] + '</b>?', ops: mezclar([f[2], f[1], pick(FAM.filter(function (x) { return x !== f; }))[2]]), ok: f[2], ayuda: '¡Cuidado! Se parece a «' + f[1] + '», pero es un falso amigo.', bien: '¡Sí! ' + f[0] + ' = ' + f[2] + '.' }; }); } };
 
+
+  // 16) ANTES Y AHORA: dos columnas que se van completando. p.pasos = [{antes:[emoji, frase], ahora:[emoji, frase], f, t}]
+  M.antes_ahora_en = { tipo: 'ejemplo', pasos: true, render: function (el, p) { conOir(el);
+    escena(el, '', function () { var a = null, h = null; return (p.pasos || []).map(function (q) { if (q.antes) a = q.antes; if (q.ahora) h = q.ahora;
+      var col = function (rot_, x, cls) { return '<div class="ing-aa ' + cls + '"><small>' + rot_ + '</small>' + (x ? '<i>' + x[0] + '</i><b>' + x[1] + '</b>' : '<i>❔</i>') + '</div>'; };
+      return { vis: '<div class="ing-aas">' + col(p.izq || 'BEFORE', a, 'a') + '<em>⏩</em>' + col(p.der || 'NOW', h, 'h') + '</div>' + (q.f ? frase(q.f) : ''), txt: q.t }; }); });
+  } };
+  // 17) VIAJE (been / gone): el personaje se mueve entre su casa y el lugar. p.pasos = [{pos:'casa'|'ida'|'alla'|'vuelta', quien, lugar, icono, f, t}]
+  M.viaje_en = { tipo: 'ejemplo', pasos: true, render: function (el, p) { conOir(el);
+    escena(el, '', function () { return (p.pasos || []).map(function (q) { var x = { casa: 70, ida: 230, alla: 390, vuelta: 70 }[q.pos] || 70;
+      var s = rc(0, 0, 460, 170, '#E3F2FD') + rc(0, 135, 460, 35, '#C8E6C9') + em(70, 110, '🏠', 46) + em(390, 110, q.icono || '🏙️', 46) + tx(70, 158, 'HOME', { a: 'middle', s: 12, w: 900 }) + tx(390, 158, q.lugar || '', { a: 'middle', s: 12, w: 900 });
+      if (q.pos === 'ida' || q.pos === 'alla') s += fl(110, 62, 345, 62, C.coral, 4);
+      if (q.pos === 'vuelta') s += fl(110, 62, 345, 62, C.coral, 4) + fl(345, 82, 110, 82, C.verde, 4);
+      s += em(x, 44, q.quien || '🧍', 40);
+      return { vis: S(460, 170, s) + (q.f ? frase(q.f) : ''), txt: q.t }; }); });
+  } };
   // =====================================================================================
   // 15) MOTORES PARAMETRIZADOS: frase por piezas, chat, tarjetas de palabras, transformación y respuesta en un chat
   // =====================================================================================
@@ -248,7 +264,8 @@
   } };
 
   var css = document.createElement('style');
-  css.textContent = ['.ing-chat{display:flex;flex-direction:column;gap:8px;max-width:440px;margin:6px auto}.ing-chat>div{align-self:flex-start;max-width:88%;background:#ECEFF1;border-radius:16px 16px 16px 4px;padding:8px 12px;text-align:left}.ing-chat>div.yo{align-self:flex-end;background:#D7F0E9;border-radius:16px 16px 4px 16px}.ing-chat small{font-weight:800;color:#087E83;font-size:.7rem}.ing-chat p{margin:2px 0;font-weight:800;font-size:1.05rem}.ing-antes{text-align:center;font-size:1.15rem;font-weight:800;padding:10px;border:2px dashed #9dbdb9;border-radius:14px;max-width:440px;margin:6px auto}',
+  css.textContent = ['.ing-aas{display:flex;gap:8px;align-items:stretch;justify-content:center;margin:6px 0}.ing-aas>em{font-style:normal;align-self:center;font-size:1.4rem}.ing-aa{flex:1 1 0;max-width:220px;padding:10px;border-radius:14px;display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;border:2px solid #E3ECEA}.ing-aa.a{background:#FFF8E1}.ing-aa.h{background:#F3FBF7}.ing-aa small{font-weight:900;color:#087E83}.ing-aa i{font-style:normal;font-size:2rem}.ing-aa b{font-size:1rem}',
+    '.ing-chat{display:flex;flex-direction:column;gap:8px;max-width:440px;margin:6px auto}.ing-chat>div{align-self:flex-start;max-width:88%;background:#ECEFF1;border-radius:16px 16px 16px 4px;padding:8px 12px;text-align:left}.ing-chat>div.yo{align-self:flex-end;background:#D7F0E9;border-radius:16px 16px 4px 16px}.ing-chat small{font-weight:800;color:#087E83;font-size:.7rem}.ing-chat p{margin:2px 0;font-weight:800;font-size:1.05rem}.ing-antes{text-align:center;font-size:1.15rem;font-weight:800;padding:10px;border:2px dashed #9dbdb9;border-radius:14px;max-width:440px;margin:6px auto}',
     '.ing-oir{border:0;background:#D7F0E9;border-radius:50%;width:32px;height:32px;cursor:pointer;font-size:.95rem;vertical-align:middle}.ing-fr{text-align:center;font-size:1.25rem;font-weight:800;margin:8px 0}.ing-emo{text-align:center;font-size:2.4rem;margin:4px 0}',
     '.ing-chips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:8px 0}.ing-chips span{display:flex;flex-direction:column;align-items:center;padding:8px 12px;border-radius:12px;font-weight:900;font-size:1.15rem;background:#ECEFF1}.ing-chips small{font-size:.65rem;font-weight:700;color:#4b6a6c}.ing-chips .suj,.ing-fila .suj{background:#B3E5FC}.ing-chips .verb,.ing-fila .verb{background:#FFCCBC}.ing-chips .aux{background:#E1BEE7}.ing-chips .resto,.ing-fila .obj{background:#DCEDC8}.ing-chips .wh{background:#FFE082}.ing-chips .on{outline:3px solid #C2552E}',
     '.ing-tarjs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:6px 0}.ing-tarjs>div{min-width:100px;padding:10px;border:2px dashed #9dbdb9;border-radius:14px;display:flex;flex-direction:column;align-items:center;gap:2px}.ing-tarjs>div.on{border-style:solid;border-color:#087E83;background:#F3FBF7}.ing-tarjs b{font-size:1.25rem}.ing-tarjs i{font-style:normal;font-size:2rem}.ing-tarjs small{font-size:.75rem;color:#4b6a6c}.ing-tarjs em{font-style:normal;color:#4b6a6c}',

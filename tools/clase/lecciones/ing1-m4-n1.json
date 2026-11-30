@@ -7,146 +7,217 @@
  "escenas": [
   {
    "t": "reto",
-   "texto": "¿Qué palabra indica desde cuándo empezó algo?",
-   "segundos": 6,
-   "respuesta": "Since",
-   "emoji": "⏳",
-   "titulo": "FOR Y SINCE",
-   "sub": "cuánto tiempo hace",
    "voz": [
-    "Desafío: ¿qué palabra indica desde cuándo empezó algo? Seis segundos.",
-    "*Since*.",
-    "Hoy: *for y since*."
-   ]
+    "Desafío: algo empezó hace tiempo y sigue hoy. ¿Cómo lo decís en inglés?",
+    "Ni el presente ni el pasado simple alcanzan.",
+    "Hoy aprendés el *present perfect* con {for} y {since}."
+   ],
+   "texto": "Empezó antes y sigue hoy: ¿cómo se dice?",
+   "segundos": 6,
+   "respuesta": "Present perfect",
+   "emoji": "⏳",
+   "titulo": "PRESENT PERFECT",
+   "sub": "for y since"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "El {present perfect} es como un puente entre antes y ahora.",
+    "Cuenta algo que empezó o pasó antes y que todavía importa hoy."
+   ],
+   "palabra": "Present perfect",
+   "texto": "Tiempo que une el pasado con el presente. Usa have o has y un participio.",
+   "emoji": "🔗"
   },
   {
    "t": "oracion",
-   "titulo": "PRESENTE PERFECTO",
+   "voz": [
+    "Primero va la persona: {Zoe}.",
+    "Como es ella, sigue {has}.",
+    "Después, el participio del verbo vivir: {lived}.",
+    "Luego el lugar: {on this street}.",
+    "Y al final desde cuándo: {since 2022}.",
+    "La oración completa es {Zoe has lived on this street since 2022}. Vive en esta calle desde ese año."
+   ],
+   "titulo": "ARMAMOS LA ORACIÓN",
    "partes": [
     {
-     "txt": "I",
+     "txt": "Zoe",
      "rol": "sujeto"
     },
     {
-     "txt": "have lived",
+     "txt": "has",
      "rol": "verbo"
     },
     {
-     "txt": "here",
-     "rol": "lugar"
+     "txt": "lived",
+     "rol": "verbo"
     },
     {
-     "txt": "for five years",
+     "txt": "on this street",
+     "rol": "complemento"
+    },
+    {
+     "txt": "since 2022",
      "rol": "tiempo"
     }
    ],
-   "traduccion": "Vivo aquí desde hace cinco años",
+   "traduccion": "Zoe vive en esta calle desde 2022"
+  },
+  {
+   "t": "tabla",
    "voz": [
-    "Primero, *quién*.",
-    "Después, *have* más el participio.",
-    "Luego, *dónde*.",
-    "Y por último, *cuánto tiempo*.",
-    "Significa que vive allí desde hace cinco años."
+    "La primera palabra de ayuda cambia según la persona.",
+    "Con yo va have: {I have kept a diary.}",
+    "Con él, ella o una cosa va has: {It has been cold.}",
+    "Y con ellos va have: {They have owned a boat.}"
+   ],
+   "titulo": "HAVE O HAS",
+   "columnas": [
+    "Persona",
+    "Va",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "I, you",
+     "have",
+     "I have kept a diary."
+    ],
+    [
+     "he, she, it",
+     "has",
+     "It has been cold."
+    ],
+    [
+     "we, they",
+     "have",
+     "They have owned a boat."
+    ]
    ]
   },
   {
-   "t": "comparar",
-   "a": {
-    "cab": "FOR",
-    "texto": "Cuánto tiempo: five years",
-    "emoji": "⏱️"
-   },
-   "b": {
-    "cab": "SINCE",
-    "texto": "Desde cuándo: 2020",
-    "emoji": "📅"
-   },
-   "signo": "vs",
+   "t": "bloques",
    "voz": [
-    "Dos palabras, dos preguntas.",
-    "*For* responde cuánto tiempo.",
-    "*Since* responde desde cuándo."
-   ]
-  },
-  {
-   "t": "tarjetas",
-   "titulo": "EJEMPLOS",
+    "Para decir cuánto hace tenés dos caminos, según qué dato quieras dar.",
+    "Si das una cantidad de tiempo, usás {for}: {for nine days}, durante nueve días.",
+    "Si das el punto en que empezó, usás {since}: {since lunch}, desde el almuerzo."
+   ],
+   "titulo": "FOR O SINCE",
    "items": [
     {
-     "en": "for five years",
-     "es": "durante cinco años",
-     "emoji": "⏱️"
+     "cab": "CANTIDAD → for",
+     "txt": "for nine days"
     },
     {
-     "en": "since 2020",
-     "es": "desde 2020",
-     "emoji": "📅"
-    },
-    {
-     "en": "for two weeks",
-     "es": "durante dos semanas",
-     "emoji": "🗓️"
-    },
-    {
-     "en": "since Monday",
-     "es": "desde el lunes",
-     "emoji": "📆"
+     "cab": "INICIO → since",
+     "txt": "since lunch"
     }
-   ],
-   "voz": [
-    "Primer ejemplo: una duración.",
-    "Segundo ejemplo: un inicio.",
-    "Tercer ejemplo: otra duración.",
-    "Cuarto ejemplo: otro inicio."
    ]
   },
   {
    "t": "completa",
-   "antes": "She has worked here",
-   "despues": "2020.",
-   "opciones": [
-    "for",
-    "since",
-    "ago"
-   ],
-   "correcta": 1,
    "voz": [
-    "Te toca: 2020.",
-    "¿for, since, o ago?",
-    "*Since*: marca el inicio."
+    "Armemos juntos otra oración. Mirá el lugar vacío.",
+    "Pensá cuál de las tres palabras va delante de la cantidad de tiempo.",
+    "Va {for}: {Ian has waited for an hour.} Ian espera hace una hora."
+   ],
+   "antes": "Ian has waited",
+   "despues": "an hour.",
+   "opciones": [
+    "since",
+    "from",
+    "for"
+   ],
+   "correcta": 2,
+   "traduccion": "Ian espera hace una hora"
+  },
+  {
+   "t": "corrige",
+   "voz": [
+    "Mirá cómo se corrigen estas oraciones.",
+    "Una cantidad de tiempo pide for: {We have rested for ten minutes.}",
+    "Y un punto de partida pide since: {We have rested since noon.}"
+   ],
+   "titulo": "CORREGIMOS",
+   "cambios": [
+    {
+     "antes": "since ten minutes",
+     "despues": "for ten minutes",
+     "motivo": "es una cantidad"
+    },
+    {
+     "antes": "for noon",
+     "despues": "since noon",
+     "motivo": "es el comienzo"
+    }
    ]
   },
   {
+   "t": "prediccion",
+   "voz": [
+    "{Rita} dice: {I have had this watch since my party.} ¿Todavía lo tiene?",
+    "Elegí una de las dos opciones antes de que termine el tiempo.",
+    "Sí, lo sigue teniendo, porque el present perfect con since llega hasta hoy."
+   ],
+   "pregunta": "«I have had this watch since my party.» ¿Lo tiene hoy?",
+   "a": {
+    "txt": "Sí, todavía",
+    "emoji": "⌚"
+   },
+   "b": {
+    "txt": "No, ya no",
+    "emoji": "🚫"
+   },
+   "correcta": "a",
+   "resultado": "Llega hasta el presente"
+  },
+  {
    "t": "errores",
+   "voz": [
+    "Dos errores muy repetidos.",
+    "Con ella va has. Lo correcto es {She has danced for years.}",
+    "Y para algo que sigue desde antes no alcanza el presente. Lo correcto es {I have been here for two hours.}"
+   ],
    "items": [
     {
-     "mal": "I have live here",
-     "bien": "I have lived here"
+     "mal": "She have danced for years",
+     "bien": "She has danced for years"
     },
     {
-     "mal": "She have worked here",
-     "bien": "She has worked here"
+     "mal": "I am here since two hours",
+     "bien": "I have been here for two hours"
     }
-   ],
-   "voz": [
-    "Errores típicos.",
-    "Olvidar el *participio*.",
-    "Y usar *have* con *she*."
    ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Tu turno. Completá la oración sobre la tos de {Dylan}.",
+    "Pensá antes de que termine el tiempo.",
+    "Era {since}, porque {Wednesday} marca cuándo empezó."
+   ],
+   "pregunta": "Dylan has had a cough ___ Wednesday.",
+   "opciones": [
+    "since",
+    "for",
+    "ago"
+   ],
+   "correcta": 0
   },
   {
    "t": "resumen",
    "voz": [
-    "Repasemos.",
-    "Se forma con *have* o *has* más participio.",
-    "*For* es duración.",
-    "*Since* es inicio.",
-    "¡Clase terminada! Ahora, *a practicar*."
+    "Repasemos la clase.",
+    "El present perfect se arma con *have o has* y el participio.",
+    "Usá *for* con una cantidad de tiempo.",
+    "Usá *since* con el momento en que empezó.",
+    "¡Clase terminada! Ahora, *a practicar* lo que viste."
    ],
    "items": [
     [
      "FORMA",
-     "have o has más participio"
+     "have o has + participio"
     ],
     [
      "FOR",

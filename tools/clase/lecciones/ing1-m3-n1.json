@@ -7,205 +7,252 @@
  "escenas": [
   {
    "t": "reto",
-   "texto": "¿Qué expresión se usa para hábitos del pasado que ya no existen?",
-   "segundos": 6,
-   "respuesta": "Used to",
-   "emoji": "⏪",
-   "titulo": "COMO ERA ANTES",
-   "sub": "hábitos del pasado",
    "voz": [
-    "Desafío: ¿qué expresión se usa para hábitos del pasado? Seis segundos.",
-    "*Used to*.",
-    "Hoy: *hábitos del pasado*."
-   ]
-  },
-  {
-   "t": "oracion",
-   "titulo": "UN HÁBITO DEL PASADO",
-   "partes": [
-    {
-     "txt": "I",
-     "rol": "sujeto"
-    },
-    {
-     "txt": "used to play",
-     "rol": "verbo"
-    },
-    {
-     "txt": "football",
-     "rol": "complemento"
-    },
-    {
-     "txt": "when I was little",
-     "rol": "tiempo"
-    }
+    "Desafío: de chico hacías algo todos los días y hoy ya no. ¿Cómo lo contás en inglés?",
+    "Hace falta una expresión especial.",
+    "Hoy aprendés *used to*, para hablar de costumbres que quedaron en el pasado."
    ],
-   "traduccion": "Jugaba al fútbol cuando era chico",
-   "voz": [
-    "Primero, *quién*.",
-    "Después, el hábito con *used to*.",
-    "Luego, *qué*.",
-    "Y por último, *cuándo*.",
-    "Significa que antes jugaba al fútbol."
-   ]
+   "texto": "¿Cómo contás algo que antes hacías y ya no?",
+   "segundos": 6,
+   "respuesta": "Con used to",
+   "emoji": "🕰️",
+   "titulo": "USED TO",
+   "sub": "costumbres del pasado"
   },
   {
-   "t": "comparar",
-   "a": {
-    "cab": "ANTES",
-    "texto": "Used to play football",
-    "emoji": "⏪"
-   },
-   "b": {
-    "cab": "AHORA",
-    "texto": "Plays football only sometimes",
-    "emoji": "⏩"
-   },
-   "signo": "vs",
+   "t": "definicion",
    "voz": [
-    "Dos momentos.",
-    "*Antes*, un hábito.",
-    "*Ahora*, ya cambió."
+    "La expresión {used to} habla de lo que antes era habitual.",
+    "Quien te escucha entiende dos cosas: que antes pasaba seguido y que ahora cambió."
+   ],
+   "palabra": "Used to",
+   "texto": "Cuenta costumbres o situaciones del pasado que hoy ya no ocurren.",
+   "emoji": "🕰️"
+  },
+  {
+   "t": "antesdespues",
+   "voz": [
+    "Mirá cómo era {Mila} de chiquita: usaba chupete para dormir. En inglés: {She used to sleep with a dummy.}",
+    "Hoy duerme sin él: {Now she reads before bed.} Ahora lee antes de acostarse."
+   ],
+   "antes": {
+    "cab": "BEFORE",
+    "emoji": "🍼",
+    "texto": "She used to sleep with a dummy."
+   },
+   "despues": {
+    "cab": "NOW",
+    "emoji": "📖",
+    "texto": "Now she reads before bed."
+   }
+  },
+  {
+   "t": "transforma",
+   "voz": [
+    "Empezamos con una afirmación: {I used to bite my pencil.} Antes mordía el lápiz.",
+    "Para negar sumamos didn t, y used pierde la de: {I didn't use to bite my pencil.}",
+    "Para preguntar, did pasa adelante: {Did you use to bite your pencil?}",
+    "Con otra persona no cambia nada: {Did he use to bite his pencil?}"
+   ],
+   "titulo": "AFIRMAR, NEGAR, PREGUNTAR",
+   "pasos": [
+    {
+     "txt": "I used to bite my pencil.",
+     "nota": "afirmación"
+    },
+    {
+     "txt": "I didn't use to bite my pencil.",
+     "nota": "negación: use, sin d"
+    },
+    {
+     "txt": "Did you use to bite your pencil?",
+     "nota": "pregunta: did adelante"
+    },
+    {
+     "txt": "Did he use to bite his pencil?",
+     "nota": "igual para todos"
+    }
    ]
   },
   {
    "t": "tarjetas",
-   "titulo": "USED TO EN ACCIÓN",
+   "voz": [
+    "La primera costumbre es {build paper boats}: armar barquitos de papel.",
+    "La segunda es {chase pigeons}: correr palomas.",
+    "La tercera es {hug a pillow}: abrazar una almohada.",
+    "Y la cuarta, {splash in puddles}: chapotear en los charcos."
+   ],
+   "titulo": "COSAS DE CHICOS",
    "items": [
     {
-     "en": "I used to read comics.",
-     "es": "Leía historietas.",
-     "emoji": "📚"
+     "en": "build paper boats",
+     "es": "armar barquitos",
+     "emoji": "⛵"
     },
     {
-     "en": "She used to live here.",
-     "es": "Vivía aquí.",
-     "emoji": "🏠"
+     "en": "chase pigeons",
+     "es": "correr palomas",
+     "emoji": "🐦"
     },
     {
-     "en": "We used to ride bikes.",
-     "es": "Andábamos en bici.",
-     "emoji": "🚲"
+     "en": "hug a pillow",
+     "es": "abrazar la almohada",
+     "emoji": "🛌"
+    },
+    {
+     "en": "splash in puddles",
+     "es": "chapotear en charcos",
+     "emoji": "💦"
     }
-   ],
-   "voz": [
-    "Primer ejemplo: historietas.",
-    "Segundo ejemplo: dónde vivía.",
-    "Tercer ejemplo: andar en bici."
    ]
   },
   {
-   "t": "quiz4",
-   "pregunta": "Después de used to, el verbo va…",
-   "opciones": [
-    "En forma base",
-    "Con ed",
-    "Con ing"
-   ],
-   "correcta": 0,
+   "t": "pizarra",
    "voz": [
-    "Te toca: el verbo después de used to.",
-    "¿Base, con *ed* o con *ing*?",
-    "En *forma base*."
-   ]
-  },
-  {
-   "t": "corrige",
-   "titulo": "ERRORES TÍPICOS",
-   "cambios": [
+    "Anotemos el molde en la pizarra. Primero va la persona.",
+    "Después, {used to}, igual para todo el mundo.",
+    "Luego el verbo en forma base, sin ningún agregado.",
+    "Un ejemplo completo: {My sister used to hum songs.} Mi hermana tarareaba canciones."
+   ],
+   "titulo": "EL MOLDE",
+   "lineas": [
     {
-     "antes": "She used to played",
-     "despues": "She used to play",
-     "motivo": ""
+     "txt": "1. persona",
+     "color": "sol"
     },
     {
-     "antes": "I use to like it",
-     "despues": "I used to like it",
-     "motivo": ""
+     "txt": "2. used to",
+     "color": "azul"
+    },
+    {
+     "txt": "3. verbo base",
+     "color": "verde"
+    },
+    {
+     "txt": "My sister used to hum songs.",
+     "color": "coral",
+     "marca": "subraya"
     }
+   ]
+  },
+  {
+   "t": "historieta",
+   "voz": [
+    "{Ian} encuentra una foto vieja y se ríe: {When I was little, I used to wear a cape.}",
+    "Cuenta lo que hacía con ella: {I used to jump off the sofa.}",
+    "{Zoe} le pregunta: {Did you use to think you could fly?}",
+    "Él contesta con una respuesta corta: {Yes, I did!}"
    ],
-   "voz": [
-    "Errores típicos.",
-    "Poner el verbo en *pasado*.",
-    "Y escribir *use* en lugar de *used*."
+   "titulo": "LA FOTO VIEJA",
+   "vinetas": [
+    {
+     "emojis": [
+      "📸",
+      "🦸"
+     ],
+     "txt": "I used to wear a cape."
+    },
+    {
+     "emojis": [
+      "🛋️",
+      "🤸"
+     ],
+     "txt": "I used to jump off the sofa."
+    },
+    {
+     "emojis": [
+      "👧",
+      "❓"
+     ],
+     "txt": "Did you use to think you could fly?"
+    },
+    {
+     "emojis": [
+      "😄"
+     ],
+     "txt": "Yes, I did!"
+    }
    ]
   },
   {
-   "t": "definicion",
-   "palabra": "Used to",
-   "texto": "Se usa para hábitos o situaciones del pasado que ya no ocurren.",
-   "emoji": "📘",
+   "t": "contrarreloj",
    "voz": [
-    "Veamos *Used to*.",
-    "Se usa para hábitos o situaciones del pasado que ya no ocurren."
-   ]
-  },
-  {
-   "t": "pasos",
-   "titulo": "CONTAR UN HÁBITO",
+    "Contrarreloj: en cada caso, decidí si la oración habla de una costumbre vieja o del presente.",
+    "Primera: {Rita used to snore.}",
+    "Segunda: {Rita plays the violin.}",
+    "Tercera: {Dylan used to be noisy.}"
+   ],
+   "titulo": "¿ANTES O AHORA?",
+   "segundos": 5,
    "items": [
     {
-     "txt": "Es un hábito que ya no tenés: used to.",
-     "emoji": "1️⃣"
+     "p": "Rita used to snore.",
+     "r": "Antes"
     },
     {
-     "txt": "Sigue el verbo en forma base: play.",
-     "emoji": "2️⃣"
+     "p": "Rita plays the violin.",
+     "r": "Ahora"
     },
     {
-     "txt": "Resultado: I used to play football every day.",
-     "emoji": "3️⃣"
+     "p": "Dylan used to be noisy.",
+     "r": "Antes"
     }
-   ],
-   "voz": [
-    "Resolvamos un caso: Decí que antes jugabas al fútbol todos los días.",
-    "Es un hábito que ya no tenés: used to.",
-    "Sigue el verbo en forma base: play.",
-    "Resultado: I used to play football every day."
-   ]
-  },
-  {
-   "t": "consejo",
-   "texto": "Usá used to solo cuando lo que contás ya no pasa.",
-   "emoji": "💡",
-   "voz": [
-    "Un consejo: Usá used to solo cuando lo que contás ya no pasa."
    ]
   },
   {
    "t": "errores",
+   "voz": [
+    "Dos errores que conviene evitar.",
+    "Después de {used to} el verbo no se pone en pasado. Lo correcto es {We used to dance.}",
+    "Y en la pregunta se escribe sin la de final. Lo correcto es {Did she use to knit?}"
+   ],
    "items": [
     {
-     "mal": "Escribir used to played",
-     "bien": "Lo correcto: She used to play football"
+     "mal": "We used to danced",
+     "bien": "We used to dance"
+    },
+    {
+     "mal": "Did she used to knit?",
+     "bien": "Did she use to knit?"
     }
-   ],
-   "voz": [
-    "Errores típicos.",
-    "Ojo: Escribir used to played. Lo correcto: She used to play football."
    ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Te toca. Completá la negación sobre {Zoe} y las zanahorias.",
+    "Pensá antes de que termine el tiempo.",
+    "Era {use}: con didn t, la marca de pasado ya está puesta."
+   ],
+   "pregunta": "Zoe didn't ___ to like carrots.",
+   "opciones": [
+    "use",
+    "used",
+    "uses"
+   ],
+   "correcta": 0
   },
   {
    "t": "resumen",
    "voz": [
-    "Repasemos.",
-    "*Used to* cuenta hábitos que ya no están.",
-    "El verbo va en *forma base*.",
-    "Con *did*, queda *use to*.",
-    "¡Clase terminada! Ahora, *a practicar*."
+    "Repasemos lo que aprendiste.",
+    "La expresión *used to* cuenta costumbres que ya no existen.",
+    "Detrás va el *verbo en forma base*.",
+    "Con *did*, para negar o preguntar, se escribe sin la de.",
+    "¡Clase terminada! Ahora, *a practicar* lo que viste."
    ],
    "items": [
     [
      "USED TO",
-     "hábito pasado"
+     "antes sí, ahora no"
     ],
     [
      "VERBO",
      "forma base"
     ],
     [
-     "CON DID",
-     "use to"
+     "DID",
+     "use, sin d"
     ]
    ],
    "fin": {
