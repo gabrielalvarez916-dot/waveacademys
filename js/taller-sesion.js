@@ -13,44 +13,80 @@
     u: { sonido: 'uuuuu', palabras: [['🍇', 'uva'], ['1️⃣', 'uno'], ['💅', 'uña']] }
   };
 
-  // Trazos de cada vocal en un cuadro de 100 × 100.
-  function ovalo() {
-    var p = [], i;
-    for (i = 0; i <= 40; i++) { var a = -Math.PI / 2 - i / 40 * 2 * Math.PI; p.push([50 + 28 * Math.cos(a), 50 + 38 * Math.sin(a)]); }
-    return p;
-  }
-  function copa() {
-    var p = [[24, 12]], i;
-    for (i = 0; i <= 20; i++) { var a = Math.PI - i / 20 * Math.PI; p.push([50 + 26 * Math.cos(a), 62 + 26 * Math.sin(a)]); }
-    p.push([76, 12]);
-    return p;
-  }
-  var TRAZOS = {
-    a: [[[18, 90], [50, 10], [82, 90]], [[31, 60], [69, 60]]],
-    e: [[[30, 10], [30, 90]], [[30, 10], [74, 10]], [[30, 50], [68, 50]], [[30, 90], [74, 90]]],
-    i: [[[50, 10], [50, 90]]],
-    o: [ovalo()],
-    u: [copa()]
-  };
-
-  function puntosDe(linea) {
-    var out = [], i, k;
-    for (i = 1; i < linea.length; i++) {
-      var a = linea[i - 1], b = linea[i], n = Math.max(1, Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1]) / 2));
-      for (k = 0; k <= n; k++) out.push([a[0] + (b[0] - a[0]) * k / n, a[1] + (b[1] - a[1]) * k / n]);
+  // Cómo se escribe cada vocal: un camino por trazo, en el orden y sentido en que se hace.
+  // Renglones: arriba en 12, medio en 46 y base en 80.
+  var FORMAS = { mayuscula: 'mayúscula', minuscula: 'minúscula', cursiva: 'cursiva' };
+  var LETRAS = {
+    mayuscula: {
+      a: ['M50 12 L24 80', 'M50 12 L76 80', 'M34 54 L66 54'],
+      e: ['M32 12 L32 80', 'M32 12 L70 12', 'M32 46 L64 46', 'M32 80 L70 80'],
+      i: ['M50 12 L50 80'],
+      o: ['M50 12 C32 12 22 28 22 46 C22 64 32 80 50 80 C68 80 78 64 78 46 C78 28 68 12 50 12'],
+      u: ['M28 12 L28 56 C28 72 37 80 50 80 C63 80 72 72 72 56 L72 12']
+    },
+    minuscula: {
+      a: ['M66 53 C62 48 57 46 50 46 C40 46 34 54 34 63 C34 73 41 80 50 80 C59 80 66 73 66 63', 'M66 46 L66 80'],
+      e: ['M34 63 L66 63 C66 53 59 46 50 46 C40 46 34 54 34 63 C34 74 41 80 51 80 C57 80 62 78 65 74'],
+      i: ['M50 46 L50 80', 'M50 31 L50 33'],
+      o: ['M50 46 C40 46 34 54 34 63 C34 73 40 80 50 80 C60 80 66 73 66 63 C66 54 60 46 50 46'],
+      u: ['M36 46 L36 68 C36 76 41 80 49 80 C57 80 64 74 64 65', 'M64 46 L64 80']
+    },
+    cursiva: {
+      a: ['M63 52 C58 44 46 45 39 54 C32 64 34 79 45 80 C55 80 62 66 63 52 L64 46 C62 58 58 79 66 80 C71 80 76 75 80 69'],
+      e: ['M22 76 C36 74 62 64 62 53 C61 43 49 44 43 54 C36 66 39 80 52 80 C62 80 70 74 78 66'],
+      i: ['M30 75 C39 68 46 57 50 46 C49 58 44 79 53 80 C60 80 66 74 71 68', 'M53 31 L52 33'],
+      o: ['M52 46 C41 46 34 56 34 66 C34 74 40 80 48 80 C58 80 65 71 65 61 C65 52 59 46 52 46 C47 50 55 60 78 53'],
+      u: ['M24 73 C31 67 37 56 40 46 C39 58 33 79 44 80 C54 80 62 62 64 46 C63 58 58 79 67 80 C72 80 77 75 81 69', '']
     }
-    return out;
-  }
-  function cerca(p, lista, d) { return lista.some(function (q) { return Math.hypot(p[0] - q[0], p[1] - q[1]) <= d; }); }
-  // Bien trazada: cada trazo de la guía quedó recorrido y casi todo lo dibujado va sobre la guía.
-  function evaluarTrazo(letra, dibujo) {
-    var mios = [];
-    dibujo.forEach(function (l) { mios = mios.concat(l.length > 1 ? puntosDe(l) : l); });
-    if (!mios.length) return false;
-    var guia = TRAZOS[letra].map(puntosDe), toda = [].concat.apply([], guia);
-    var completa = guia.every(function (t) { return t.filter(function (p) { return cerca(p, mios, 9); }).length / t.length >= 0.75; });
-    var prolija = mios.filter(function (p) { return cerca(p, toda, 12); }).length / mios.length >= 0.75;
-    return completa && prolija;
+  };
+  LETRAS.cursiva.u.pop();
+  function nombreLetra(l, forma) { return forma === 'mayuscula' ? l.toUpperCase() : l; }
+
+  // Dibuja la letra: sombra completa y, encima, cada trazo con su número de inicio y sus flechas.
+  function demostrar(caja, trazos) {
+    var NS = 'http://www.w3.org/2000/svg', vivo = true, cuadro = null;
+    var doc = caja.ownerDocument;
+    function el(tag, attrs, padre) { var e = doc.createElementNS(NS, tag); Object.keys(attrs).forEach(function (k) { e.setAttribute(k, attrs[k]); }); padre.appendChild(e); return e; }
+    var svg = el('svg', { viewBox: '0 0 100 96', 'class': 'ts-letra', role: 'img', 'aria-label': 'Cómo se escribe la letra' }, caja);
+    [12, 46, 80].forEach(function (y) { el('line', { x1: 4, x2: 96, y1: y, y2: y, stroke: y === 46 ? '#bdbdbd' : '#7a7a7a', 'stroke-width': 0.6, 'stroke-dasharray': y === 46 ? '2 2' : '0' }, svg); });
+    var base = { fill: 'none', 'stroke-linecap': 'round', 'stroke-linejoin': 'round' };
+    trazos.forEach(function (d) { el('path', Object.assign({ d: d, stroke: '#d9d9d9', 'stroke-width': 6 }, base), svg); });
+    var capa = el('g', {}, svg), numeros = [];
+    function animar(n) {
+      if (!vivo || n >= trazos.length) return;
+      var camino = el('path', Object.assign({ d: trazos[n], stroke: '#000', 'stroke-width': 4.2 }, base), capa);
+      var largo = camino.getTotalLength(), ini = camino.getPointAtLength(0), sig = camino.getPointAtLength(Math.min(2, largo));
+      var dx = sig.x - ini.x, dy = sig.y - ini.y, m = Math.hypot(dx, dy) || 1;
+      var marca = el('g', {}, capa);
+      el('circle', { cx: ini.x, cy: ini.y, r: 2.8, fill: '#000', stroke: '#fff', 'stroke-width': 0.8 }, marca);
+      var nx = ini.x - dx / m * 6.5, ny = ini.y - dy / m * 6.5;
+      // Si dos números caen juntos (trazos que salen del mismo punto), se separan.
+      numeros.forEach(function (o) { var hueco = 9.5 - Math.abs(nx - o[0]); if (Math.hypot(nx - o[0], ny - o[1]) < 9.5) nx += (nx < o[0] ? -1 : 1) * hueco; });
+      numeros.push([nx, ny]);
+      el('circle', { cx: nx, cy: ny, r: 4, fill: '#fff', stroke: '#000', 'stroke-width': 1 }, marca);
+      el('text', { x: nx, y: ny + 2, 'text-anchor': 'middle', 'font-size': 5.6, 'font-weight': 800, fill: '#000' }, marca).textContent = String(n + 1);
+      var donde = largo < 12 ? [] : largo < 70 ? [0.65] : largo < 130 ? [0.3, 0.72] : [0.16, 0.4, 0.64, 0.9];
+      var flechas = donde.map(function (f) {
+        var p = camino.getPointAtLength(largo * f), q = camino.getPointAtLength(Math.min(largo, largo * f + 1));
+        var a = Math.atan2(q.y - p.y, q.x - p.x) * 180 / Math.PI;
+        return { en: f, nodo: el('path', { d: 'M-2.8 -3.2 L3.2 0 L-2.8 3.2 Z', fill: '#fff', stroke: '#000', 'stroke-width': 0.8, transform: 'translate(' + p.x + ' ' + p.y + ') rotate(' + a + ')', opacity: 0 }, capa) };
+      });
+      camino.setAttribute('stroke-dasharray', largo + ' ' + largo);
+      camino.setAttribute('stroke-dashoffset', largo);
+      var t0 = null, dura = Math.max(500, largo * 22);
+      function paso(t) {
+        if (!vivo) return;
+        if (t0 === null) t0 = t;
+        var f = Math.min(1, (t - t0) / dura);
+        camino.setAttribute('stroke-dashoffset', largo * (1 - f));
+        flechas.forEach(function (x) { if (f >= x.en) x.nodo.setAttribute('opacity', 1); });
+        if (f < 1) cuadro = requestAnimationFrame(paso);
+        else cuadro = setTimeout(function () { animar(n + 1); }, 450);
+      }
+      cuadro = requestAnimationFrame(paso);
+    }
+    animar(0);
+    return function () { vivo = false; cancelAnimationFrame(cuadro); clearTimeout(cuadro); };
   }
 
   function mezclar(l) {
@@ -79,16 +115,16 @@
     return elegido;
   }
 
-  // Convierte las filas de la base en ejercicios. "oido" quedó reemplazado por trazar la letra.
+  // Convierte las filas de la base en ejercicios (cada una atada a su lección).
   function armarLista(filas, ultimaLeccion) {
     var vistos = {}, lista = [];
     filas.forEach(function (f) {
-      var m = /actividad=([aeiou])-(sonido|imagen|oido|trazo|voz)$/.exec(f.activity_path || '');
+      var m = /actividad=([aeiou])-(sonido|imagen|voz|(escribir|ficha)-(mayuscula|minuscula|cursiva))$/.exec(f.activity_path || '');
       if (!m) return;
-      var tipo = m[2] === 'oido' ? 'trazo' : m[2], id = m[1] + '-' + tipo;
+      var tipo = m[3] || m[2], id = m[1] + '-' + m[2];
       if (vistos[id]) return;
       vistos[id] = true;
-      lista.push({ id: id, letra: m[1], tipo: tipo, repaso: f.lesson_id !== ultimaLeccion });
+      lista.push({ id: id, letra: m[1], tipo: tipo, forma: m[4] || null, repaso: f.lesson_id !== ultimaLeccion });
     });
     return lista;
   }
@@ -162,34 +198,27 @@
         }).join(''), bien[1]);
         decir('¿Cuál empieza con ' + VOCALES[l].sonido + '?');
       },
-      trazo: function (l) {
-        var L = l.toUpperCase();
-        titulos('Escribir la letra', 'Escribí la ' + L, 'Pasá el dedo o el mouse por arriba de las líneas de puntos.');
-        escena.innerHTML = '<canvas class="ts-lienzo" width="600" height="600" aria-label="Lugar para escribir la ' + L + '"></canvas>' +
-          '<div class="ts-fila"><button type="button" class="ts-boton ts-borrar">↻ Borrar</button><button type="button" class="ts-boton fuerte ts-revisar">✓ Ya está</button></div>';
-        var c = escena.querySelector('canvas'), g = c.getContext('2d'), dibujo = [], actual = null, hecho = false;
-        function linea(p, color, ancho, puntos) {
-          g.beginPath(); g.strokeStyle = color; g.lineWidth = ancho; g.lineCap = 'round'; g.lineJoin = 'round'; g.setLineDash(puntos || []);
-          p.forEach(function (x, i) { if (i) g.lineTo(x[0] * 6, x[1] * 6); else g.moveTo(x[0] * 6, x[1] * 6); });
-          g.stroke();
-        }
-        function pintar() {
-          g.clearRect(0, 0, 600, 600);
-          TRAZOS[l].forEach(function (t) { linea(t, '#e9e2f8', 64); linea(t, '#7966c5', 8, [2, 20]); });
-          dibujo.forEach(function (t) { linea(t.length > 1 ? t : [t[0], t[0]], '#287C70', 30); });
-        }
-        function punto(e) { var r = c.getBoundingClientRect(); return [(e.clientX - r.left) / r.width * 100, (e.clientY - r.top) / r.height * 100]; }
-        c.addEventListener('pointerdown', function (e) { if (hecho) return; e.preventDefault(); if (c.setPointerCapture) c.setPointerCapture(e.pointerId); actual = [punto(e)]; dibujo.push(actual); pintar(); });
-        c.addEventListener('pointermove', function (e) { if (!actual) return; e.preventDefault(); actual.push(punto(e)); pintar(); });
-        ['pointerup', 'pointercancel'].forEach(function (n) { c.addEventListener(n, function () { actual = null; }); });
-        escena.querySelector('.ts-borrar').addEventListener('click', function () { if (hecho) return; dibujo = []; aviso(''); pintar(); });
-        escena.querySelector('.ts-revisar').addEventListener('click', function () {
-          if (hecho) return;
-          if (evaluarTrazo(l, dibujo)) { hecho = true; listo('¡Muy bien! Escribiste la ' + L + '.'); }
-          else aviso('Repasá todas las líneas sin salirte. Tocá «Borrar» para empezar de nuevo.', false);
-        });
-        pintar();
-        decir('Escribí la ' + VOCALES[l].sonido);
+      escribir: function (l, forma) {
+        var nombre = nombreLetra(l, forma) + ' ' + FORMAS[forma];
+        titulos('Escribir en papel', 'Así se escribe la ' + nombre, 'Mirá dónde empieza y hacia dónde van las flechas. Después escribila en tu hoja.');
+        escena.innerHTML = '<div class="ts-demo"></div><button type="button" class="ts-boton ts-repetir">↻ Verlo otra vez</button>' +
+          '<button type="button" class="ts-boton fuerte ts-hecho">✏️ Ya la escribí en mi hoja</button>';
+        var caja = escena.querySelector('.ts-demo'), parar = null;
+        function mostrar() { if (parar) parar(); caja.innerHTML = ''; parar = demostrar(caja, LETRAS[forma][l]); }
+        limpiar = function () { if (parar) parar(); };
+        escena.querySelector('.ts-repetir').addEventListener('click', mostrar);
+        escena.querySelector('.ts-hecho').addEventListener('click', function () { this.disabled = true; listo('¡Muy bien!'); });
+        mostrar();
+        decir('Así se escribe la ' + VOCALES[l].sonido + ' ' + FORMAS[forma] + '. Mirá dónde empieza y después escribila en tu hoja.');
+      },
+      ficha: function (l, forma) {
+        var nombre = nombreLetra(l, forma) + ' ' + FORMAS[forma], pdf = '/practicas/lectura/fichas/' + forma + '-' + l + '.pdf';
+        titulos('Repasar el trazo en papel', 'Repasá la ' + nombre, 'Imprimí la hoja y repasá la letra 10 veces con tu lápiz.');
+        escena.innerHTML = '<div class="ts-grande">🖨️</div><div class="ts-fila"><a class="ts-boton" href="' + pdf + '" download="repaso-' + forma + '-' + l + '.pdf">⬇ Descargar PDF</a>' +
+          '<a class="ts-boton" href="' + pdf + '" target="_blank" rel="noopener">🖨️ Abrir para imprimir</a></div>' +
+          '<button type="button" class="ts-boton fuerte ts-hecho">✏️ Ya hice mi hoja</button>';
+        escena.querySelector('.ts-hecho').addEventListener('click', function () { this.disabled = true; listo('¡Muy bien!'); });
+        decir('Imprimí la hoja y repasá la letra ' + VOCALES[l].sonido + ' diez veces.');
       },
       voz: function (l) {
         var L = l.toUpperCase();
@@ -233,7 +262,7 @@
       seguir.hidden = true; aviso('');
       if (estado.n && Date.now() - inicio >= DURACION) { terminar(); return; }
       var e = elegir(estado);
-      EJERCICIOS[e.tipo](e.letra);
+      EJERCICIOS[e.tipo](e.letra, e.forma);
     }
     function terminar() {
       cerrar();
@@ -245,6 +274,6 @@
     siguiente();
   }
 
-  var api = { iniciar: iniciar, armarLista: armarLista, elegir: elegir, evaluarTrazo: evaluarTrazo, TRAZOS: TRAZOS };
+  var api = { iniciar: iniciar, armarLista: armarLista, elegir: elegir, demostrar: demostrar, LETRAS: LETRAS };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else window.WaveTaller = api;
 })();
