@@ -33,7 +33,7 @@ MAPA = {'imaginalos': 'imagínalos', 'creás': 'creas','avisás': 'avisas','pres
  'hacé': 'haz', 'hacés': 'haces', 'hallás': 'hallas', 'identificá': 'identifica', 'imaginá': 'imagina', 'imaginate': 'imagínate', 'inferís': 'infieres',
  'interpretá': 'interpreta', 'inventá': 'inventa', 'juntá': 'junta', 'juntás': 'juntas', 'justificá': 'justifica', 'lastimás': 'lastimas',
  'leelo': 'léelo', 'leé': 'lee', 'leés': 'lees', 'listá': 'enumera', 'llegás': 'llegas', 'mandame': 'mándame', 'mantené': 'mantén', 'marcá': 'marca',
- 'marcás': 'marcas', 'medí': 'mide', 'medís': 'mides', 'mirá': 'mira', 'mirás': 'miras', 'mostrá': 'muestra', 'mostrás': 'muestras', 'mové': 'mueve',
+ 'graficás': 'graficas', 'marcás': 'marcas', 'medí': 'mide', 'medís': 'mides', 'mirá': 'mira', 'mirás': 'miras', 'mostrá': 'muestra', 'mostrás': 'muestras', 'mové': 'mueve',
  'muestrales': 'muéstrales', 'multiplicá': 'multiplica', 'multiplicás': 'multiplicas', 'necesitás': 'necesitas', 'nombrá': 'nombra',
  'observá': 'observa', 'olvidás': 'olvidas', 'ordená': 'ordena', 'pagás': 'pagas', 'partilo': 'pártelo', 'partí': 'parte', 'partís': 'partes',
  'pará': 'para', 'pasalo': 'pásalo', 'pasá': 'pasa', 'pedile': 'pídele', 'pedís': 'pides', 'pensalo': 'piénsalo', 'pensá': 'piensa', 'pensás': 'piensas',

@@ -1375,6 +1375,15 @@
       return r.pasos.map(function (s, k) { return { vis: r.pasos.slice(Math.max(0, k - 2), k + 1).map(function (q, m) { var j = Math.max(0, k - 2) + m; return filaCuenta((j ? '<span>=</span>' : '') + cuentaHtml(q.c, j === k), j < k ? 'font-size:1.15rem;opacity:.55;margin:2px 0' : 'font-size:2rem;margin:6px 0'); }).join(''), txt: s.t }; });
     });
   } };
+  M.una_por_vez = { tipo: 'ejemplo', pasos: true, nombre: 'Una magnitud por vez', render: function (el, p) {
+    var r = (p.items || [])[0];
+    escena(el, '', function () {
+      return r.pasos.map(function (s) {
+        var tab = '<table class="lb2-tab"><tr>' + r.cols.map(function (c) { return '<th>' + c + '</th>'; }).join('') + '</tr>' + [r.base, s.fila].map(function (f, i) { return '<tr>' + f.map(function (v, j) { return '<td' + (i && (j === s.mira || (s.mira >= 0 && j === f.length - 1)) ? ' style="background:#ffe08a;color:#222;font-weight:700"' : '') + '>' + v + '</td>'; }).join('') + '</tr>'; }).join('') + '</table>';
+        return { vis: tab + (s.res ? '<p class="lb-cn-res">' + s.res + '</p>' : ''), txt: s.t };
+      });
+    });
+  } };
   // ---- racionales (Matemática II M1-M3)
   M.racionales = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
     var md = p.modo || 'recta_neg', C = {

@@ -196,6 +196,208 @@
      "15.",
      "30: se multiplica."
     ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Cuándo es directa",
+      "ejemplo": {
+       "motor": "proporcionalidad",
+       "p": {
+        "modo": "directa"
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿Las dos magnitudes son directamente proporcionales?",
+        "items": [
+         [
+          "Cuadernos iguales y total a pagar",
+          0
+         ],
+         [
+          "Lado de un cuadrado y su perímetro",
+          0
+         ],
+         [
+          "Edad de una persona y su altura",
+          1
+         ],
+         [
+          "Horas con el mismo sueldo por hora y cobro",
+          0
+         ],
+         [
+          "Goles de un equipo y minutos jugados",
+          1
+         ],
+         [
+          "Corredores y tiempo de una carrera",
+          1
+         ]
+        ],
+        "cajas": [
+         "Sí, es directa",
+         "No es directa"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Directa",
+        "texto": "Dos magnitudes son directamente proporcionales cuando al multiplicar una por un número, la otra queda multiplicada por ese mismo número."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "No alcanza con que las dos aumenten juntas. La altura de una persona crece con la edad, pero no se duplica cuando los años se duplican. Lo que se exige es que el cambio sea siempre en la misma proporción."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "El triple de cuadernos cuesta el triple.",
+         "La mitad de horas paga la mitad.",
+         "Crecer juntas no es suficiente."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "La constante",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Metros de cinta y precio",
+          "cols": [
+           "Metros",
+           "Precio",
+           "Precio ÷ metros"
+          ],
+          "filas": [
+           [
+            "2",
+            "$ 900",
+            "900 ÷ 2 = 450"
+           ],
+           [
+            "5",
+            "$ 2.250",
+            "2.250 ÷ 5 = 450"
+           ],
+           [
+            "8",
+            "$ 3.600",
+            "3.600 ÷ 8 = 450"
+           ]
+          ],
+          "cierre": "El cociente se repite en todas las filas."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "proporcional",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Constante de proporcionalidad",
+        "texto": "Es el número que se obtiene al dividir un valor de la segunda magnitud por el valor que le corresponde de la primera."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Ese cociente tiene que dar igual en todas las filas de la tabla. Además dice cuánto corresponde a una sola unidad, así que con la constante se puede completar cualquier casillero haciendo una multiplicación."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "2.250 ÷ 5 = 450 por metro.",
+         "Para 12 metros: 12 × 450.",
+         "Si un cociente cambia, no es directa."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Regla de tres directa",
+      "ejemplo": {
+       "motor": "cuenta_renglones",
+       "p": {
+        "items": [
+         {
+          "nombre": "7 L de pintura cubren 84 m². ¿Y 12 L?",
+          "pasos": [
+           {
+            "c": "[84 ÷ 7] × 12",
+            "t": "Primero, cuánto cubre 1 litro: los 84 m² se reparten entre los 7 litros. 84 ÷ 7 = 12, porque 7 × 12 = 84."
+           },
+           {
+            "c": "[12 × 12]",
+            "t": "Cada litro cubre 12 m² y hay 12 litros: se multiplica 12 × 12."
+           },
+           {
+            "c": "144",
+            "t": "Con 12 litros se cubren 144 m². Hay más litros y salieron más metros: tiene sentido."
+           }
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "regla_de_tres",
+       "p": {
+        "modo": "directa"
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Tres datos y una incógnita",
+        "texto": "La regla de tres directa permite hallar un cuarto valor cuando se conocen tres y las dos magnitudes mantienen una proporción directa."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Se puede calcular primero lo que corresponde a una unidad, o multiplicar los dos datos cruzados y dividir por el que sobra. Los dos caminos llegan a lo mismo, y conviene mirar si el resultado tiene sentido."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "84 ÷ 7 = 12 m² por litro.",
+         "12 × 12 = 144 m².",
+         "Con más litros se cubre más."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Directa",
+      "definicion": "Cuando una magnitud se multiplica por un número, la otra queda multiplicada exactamente por el mismo número.",
+      "ejemplo": "triple de cuadernos, triple de precio"
+     },
+     {
+      "concepto": "Constante",
+      "definicion": "El cociente entre cada valor de una magnitud y su correspondiente de la otra se mantiene siempre igual.",
+      "ejemplo": "2.250 ÷ 5 = 450"
+     },
+     {
+      "concepto": "Unidad",
+      "definicion": "La constante indica cuánto le corresponde a una sola unidad y sirve para completar toda la tabla.",
+      "ejemplo": "12 × 450 = 5.400"
+     },
+     {
+      "concepto": "Regla de tres",
+      "definicion": "Con tres datos conocidos de una proporción directa se puede calcular el cuarto que está faltando.",
+      "ejemplo": "7 L → 84 m², 12 L → 144 m²"
+     }
+    ]
    }
   },
   "2": {
@@ -383,6 +585,259 @@
      "3.",
      "24.",
      "3: más canillas, menos tiempo."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Cuándo es inversa",
+      "ejemplo": {
+       "motor": "proporcionalidad",
+       "p": {
+        "modo": "inversa"
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí lo que pasa en cada situación.",
+        "items": [
+         {
+          "cons": "Se reparte la misma torta entre el doble de personas.",
+          "ops": [
+           "Cada porción es la mitad",
+           "Cada porción es el doble",
+           "La porción no cambia"
+          ],
+          "ayuda": "La torta no se agranda."
+         },
+         {
+          "cons": "Un viaje se hace al triple de velocidad.",
+          "ops": [
+           "Tarda la tercera parte",
+           "Tarda el triple",
+           "Tarda tres horas menos"
+          ],
+          "ayuda": "El camino es el mismo."
+         },
+         {
+          "cons": "Pintan la misma pared la mitad de las personas.",
+          "ops": [
+           "Tardan el doble",
+           "Tardan la mitad",
+           "Tardan lo mismo"
+          ],
+          "ayuda": "Hay menos manos para el mismo trabajo."
+         },
+         {
+          "cons": "Con la misma plata, cada entrada cuesta el doble.",
+          "ops": [
+           "Alcanza para la mitad de entradas",
+           "Alcanza para el doble",
+           "Alcanza para las mismas"
+          ],
+          "ayuda": "La plata no cambia."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Inversa",
+        "texto": "Dos magnitudes son inversamente proporcionales cuando al multiplicar una por un número, la otra queda dividida por ese mismo número."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Aparece cuando hay una cantidad total que no cambia y se la reparte de distintas maneras. Tampoco alcanza con que una suba mientras la otra baja: el cambio tiene que ser exactamente el inverso."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "El doble de personas, la mitad para cada una.",
+         "El triple de velocidad, un tercio del tiempo.",
+         "El total se mantiene fijo."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "El producto que no cambia",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Repartir 180 figuritas",
+          "cols": [
+           "Chicos",
+           "Figuritas cada uno",
+           "Chicos × figuritas"
+          ],
+          "filas": [
+           [
+            "3",
+            "180 ÷ 3 = 60",
+            "3 × 60 = 180"
+           ],
+           [
+            "5",
+            "180 ÷ 5 = 36",
+            "5 × 36 = 180"
+           ],
+           [
+            "9",
+            "180 ÷ 9 = 20",
+            "9 × 20 = 180"
+           ]
+          ],
+          "cierre": "El producto es el total repartido."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "La constante es el producto. Uní cada pareja con su producto.",
+        "items": [
+         {
+          "pares": [
+           [
+            "4 y 15",
+            "60"
+           ],
+           [
+            "6 y 12",
+            "72"
+           ],
+           [
+            "8 y 25",
+            "200"
+           ],
+           [
+            "9 y 11",
+            "99"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "5 y 18",
+            "90"
+           ],
+           [
+            "7 y 12",
+            "84"
+           ],
+           [
+            "16 y 6",
+            "96"
+           ],
+           [
+            "3 y 35",
+            "105"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Producto constante",
+        "texto": "En una proporcionalidad inversa, cada valor de una magnitud multiplicado por su correspondiente de la otra da siempre el mismo resultado."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Ese producto suele tener un significado claro: es el total de figuritas, la distancia del viaje o el trabajo completo. Conocerlo permite calcular cualquier valor que falte dividiendo por el dato conocido."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "3 × 60 = 180 y 9 × 20 = 180.",
+         "Para 12 chicos: 180 ÷ 12 = 15.",
+         "Acá no se divide una columna por otra."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Regla de tres inversa",
+      "ejemplo": {
+       "motor": "cuenta_renglones",
+       "p": {
+        "items": [
+         {
+          "nombre": "10 personas tardan 9 horas. ¿Y 15 personas?",
+          "pasos": [
+           {
+            "c": "[10 × 9] ÷ 15",
+            "t": "Con más personas se tarda menos: es inversa. Primero, el trabajo total: 10 personas × 9 horas = 90 horas de una persona."
+           },
+           {
+            "c": "[90 ÷ 15]",
+            "t": "Esas 90 horas se reparten entre las 15 personas."
+           },
+           {
+            "c": "6",
+            "t": "Tardan 6 horas. Hay más personas y salió menos tiempo: tiene sentido."
+           }
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "regla_de_tres",
+       "p": {
+        "modo": "inversa"
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Multiplicar y dividir",
+        "texto": "En la regla de tres inversa se multiplican los dos datos que van juntos y ese producto se divide por el tercer dato conocido."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Antes de hacer la cuenta hay que decidir de qué tipo es la relación. Para eso conviene preguntarse qué le pasa al resultado si el otro dato aumenta, y al final comparar la respuesta con esa idea."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "10 × 9 = 90 horas de trabajo.",
+         "90 ÷ 15 = 6 horas.",
+         "Más personas dieron menos horas."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Inversa",
+      "definicion": "Cuando una magnitud se multiplica por un número, la otra queda dividida exactamente por el mismo número.",
+      "ejemplo": "doble velocidad, mitad de tiempo"
+     },
+     {
+      "concepto": "Producto",
+      "definicion": "Al multiplicar cada par de valores correspondientes se obtiene siempre la misma cantidad, que es la constante.",
+      "ejemplo": "5 × 36 = 180"
+     },
+     {
+      "concepto": "Valor que falta",
+      "definicion": "Para hallar un valor desconocido se divide el producto constante por el dato que ya se conoce.",
+      "ejemplo": "180 ÷ 12 = 15"
+     },
+     {
+      "concepto": "Decidir",
+      "definicion": "Antes de calcular se analiza si el resultado debe aumentar o disminuir cuando cambia el otro dato.",
+      "ejemplo": "más personas, menos horas"
+     }
     ]
    }
   },
@@ -572,6 +1027,197 @@
      "Recta.",
      "0: y = 2x + 1 no es directa porque no pasa por el origen."
     ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "La fórmula y los puntos",
+      "ejemplo": {
+       "motor": "plano",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "coordenadas",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Función directa",
+        "texto": "La proporcionalidad directa se puede escribir como una función en la que la variable y se obtiene multiplicando x por la constante."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Cada par de valores de la tabla se convierte en un punto del plano: el primer número indica cuánto moverse en horizontal y el segundo cuánto en vertical. Todos esos puntos forman el gráfico de la función."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "En y = 7x, con x = 2 resulta y = 14.",
+         "Ese par es el punto (2, 14).",
+         "La constante es y dividido por x."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "La recta por el origen",
+      "ejemplo": {
+       "motor": "funcion_lineal",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí la respuesta correcta sobre estos gráficos y fórmulas.",
+        "items": [
+         {
+          "cons": "¿Cuál fórmula es de proporcionalidad directa?",
+          "ops": [
+           "y = 6x",
+           "y = 6x + 2",
+           "y = 6 ÷ x"
+          ],
+          "ayuda": "Con x = 0 tiene que dar 0."
+         },
+         {
+          "cons": "Una recta pasa por (0, 0) y por (5, 35). ¿Cuál es la constante?",
+          "ops": [
+           "7",
+           "30",
+           "40"
+          ],
+          "ayuda": "Dividí y por x."
+         },
+         {
+          "cons": "Una recta corta el eje vertical en 3. ¿Qué se puede decir?",
+          "ops": [
+           "No es proporcionalidad directa",
+           "Es directa con constante 3",
+           "Es una proporcionalidad inversa"
+          ],
+          "ayuda": "¿Pasa por el origen?"
+         },
+         {
+          "cons": "¿Qué recta sube más rápido?",
+          "ops": [
+           "y = 8x",
+           "y = 2x",
+           "y = x"
+          ],
+          "ayuda": "Mirá cuánto sube por cada paso."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Siempre por el cero",
+        "texto": "El gráfico de una proporcionalidad directa es una línea recta que pasa por el origen, es decir por el punto de coordenadas cero y cero."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En el control de arriba conviene llevar la ordenada b hasta cero para ver ese caso. La constante indica la inclinación: cuanto más grande es, más rápido sube la recta al avanzar hacia la derecha."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Con b = 0 queda y = ax.",
+         "y = 2x + 5 no pasa por el origen.",
+         "Con constante positiva la recta sube."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "El gráfico de la inversa",
+      "ejemplo": {
+       "motor": "proporcionalidad",
+       "p": {
+        "modo": "inversa"
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿A qué tipo de función corresponde cada característica?",
+        "items": [
+         [
+          "El gráfico es una recta",
+          0
+         ],
+         [
+          "El gráfico es una curva",
+          1
+         ],
+         [
+          "Pasa por el punto (0, 0)",
+          0
+         ],
+         [
+          "Nunca toca los ejes",
+          1
+         ],
+         [
+          "Se escribe como y = 4x",
+          0
+         ],
+         [
+          "Se escribe como y = 40 ÷ x",
+          1
+         ]
+        ],
+        "cajas": [
+         "Directa",
+         "Inversa"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Función inversa",
+        "texto": "La proporcionalidad inversa se escribe dividiendo la constante por x, y por eso al aumentar x el valor de y va disminuyendo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Sus puntos no quedan alineados, sino que dibujan una curva llamada hipérbola. Se acerca a los ejes sin llegar a tocarlos, porque no se puede dividir por cero y el resultado tampoco llega a valer cero."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "En y = 36 ÷ x, con x = 6 da 6.",
+         "No existe el valor para x = 0.",
+         "La curva baja y se va aplanando."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Fórmula",
+      "definicion": "En una función de proporcionalidad directa cada valor de y se consigue multiplicando x por la constante.",
+      "ejemplo": "y = 7x"
+     },
+     {
+      "concepto": "Recta",
+      "definicion": "El gráfico de la proporcionalidad directa es una recta que siempre pasa por el origen de coordenadas.",
+      "ejemplo": "pasa por (0, 0)"
+     },
+     {
+      "concepto": "Constante",
+      "definicion": "Para hallar la constante con un punto del gráfico se divide su coordenada y por su coordenada x.",
+      "ejemplo": "(5, 35): 35 ÷ 5 = 7"
+     },
+     {
+      "concepto": "Hipérbola",
+      "definicion": "El gráfico de la proporcionalidad inversa es una curva que se acerca a los ejes sin tocarlos nunca.",
+      "ejemplo": "y = 36 ÷ x"
+     }
+    ]
    }
   },
   "4": {
@@ -742,310 +1388,672 @@
      "400.",
      "300: faltaba multiplicar por 10/6."
     ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Analizar de a una magnitud",
+      "ejemplo": {
+       "motor": "una_por_vez",
+       "p": {
+        "items": [
+         {
+          "nombre": "3 hornos hacen 270 panes en 2 horas",
+          "cols": [
+           "Hornos",
+           "Horas",
+           "Panes"
+          ],
+          "base": [
+           "3",
+           "2",
+           "270"
+          ],
+          "pasos": [
+           {
+            "fila": [
+             "5",
+             "4",
+             "?"
+            ],
+            "mira": -1,
+            "t": "Se quiere saber cuántos panes hacen 5 hornos en 4 horas. La incógnita son los panes, y cada otra magnitud se compara con ellos."
+           },
+           {
+            "fila": [
+             "6",
+             "2",
+             "540"
+            ],
+            "mira": 0,
+            "t": "Probamos cambiando <b>solo los hornos</b>: el doble, de 3 a 6. En las mismas 2 horas salen el doble de panes: 270 × 2 = 540.",
+            "res": "Hornos y panes: directa"
+           },
+           {
+            "fila": [
+             "3",
+             "4",
+             "540"
+            ],
+            "mira": 1,
+            "t": "Ahora cambiamos <b>solo las horas</b>: el doble, de 2 a 4. Con los mismos 3 hornos salen el doble de panes: 270 × 2 = 540.",
+            "res": "Horas y panes: directa"
+           },
+           {
+            "fila": [
+             "5",
+             "4",
+             "?"
+            ],
+            "mira": -1,
+            "t": "Ya sabemos cómo es cada relación. Con eso se arma una razón por cada magnitud y se calcula."
+           }
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Mirando solo esas dos magnitudes, elegí cómo es la relación.",
+        "items": [
+         {
+          "cons": "Cantidad de albañiles y días para levantar la misma pared.",
+          "ops": [
+           "Inversa",
+           "Directa",
+           "No se relacionan"
+          ],
+          "ayuda": "La pared no cambia."
+         },
+         {
+          "cons": "Horas de trabajo y metros de pared levantados.",
+          "ops": [
+           "Directa",
+           "Inversa",
+           "No se relacionan"
+          ],
+          "ayuda": "Con más horas, ¿se hace más o menos?"
+         },
+         {
+          "cons": "Cantidad de animales y días que dura el mismo alimento.",
+          "ops": [
+           "Inversa",
+           "Directa",
+           "No se relacionan"
+          ],
+          "ayuda": "Comen de la misma bolsa."
+         },
+         {
+          "cons": "Cantidad de máquinas y botellas llenadas en una hora.",
+          "ops": [
+           "Directa",
+           "Inversa",
+           "No se relacionan"
+          ],
+          "ayuda": "Cada máquina suma botellas."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Regla de tres compuesta",
+        "texto": "Se llama así al método que resuelve problemas con tres o más magnitudes relacionadas entre sí por proporciones directas o inversas."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La clave es comparar cada magnitud con la que se busca, imaginando que las demás quedan quietas. Así se decide una por una si la relación es directa o inversa, sin mezclar los datos."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Primero se identifica la incógnita.",
+         "Después se analiza una magnitud por vez.",
+         "Cada una puede ser de un tipo distinto."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Armar la cuenta",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "De 3 hornos en 2 h a 5 hornos en 4 h",
+          "cols": [
+           "Paso",
+           "Cuenta",
+           "Panes"
+          ],
+          "filas": [
+           [
+            "Datos",
+            "3 hornos, 2 h",
+            "270"
+           ],
+           [
+            "Hornos: de 3 a 5",
+            "270 × 5 = 1.350 · 1.350 ÷ 3",
+            "450"
+           ],
+           [
+            "Horas: de 2 a 4",
+            "450 × 4 = 1.800 · 1.800 ÷ 2",
+            "900"
+           ]
+          ],
+          "cierre": "Cada cambio multiplica por una razón."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "regla_tres_compuesta",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Una razón por magnitud",
+        "texto": "Partiendo del valor conocido, se lo multiplica por una fracción para cada magnitud que cambia de la primera situación a la segunda."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Si la relación es directa, arriba va el dato nuevo y abajo el viejo. Si es inversa, la fracción se escribe al revés. Se puede resolver de a un paso, anotando el resultado parcial antes de seguir."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Hornos de 3 a 5: por 5/3.",
+         "Horas de 2 a 4: por 4/2.",
+         "El orden de las razones no importa."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Cuando una es inversa",
+      "ejemplo": {
+       "motor": "cuenta_renglones",
+       "p": {
+        "items": [
+         {
+          "nombre": "12 días con 4 obreros a 6 h por día. ¿Y 8 obreros a 9 h?",
+          "pasos": [
+           {
+            "c": "12 × [4/8] × 6/9",
+            "t": "Las dos son inversas, así que en cada razón va arriba el dato de antes. Obreros: 4/8. Horas: 6/9. La primera se simplifica: 4/8 = 1/2."
+           },
+           {
+            "c": "[12 × 1/2] × 6/9",
+            "t": "La mitad de 12 es 6. Con el doble de obreros, la mitad de días."
+           },
+           {
+            "c": "[6 × 6/9]",
+            "t": "Se multiplica 6 por el numerador: 6 × 6 = 36, y queda sobre 9."
+           },
+           {
+            "c": "[36/9]",
+            "t": "La raya de fracción significa dividir: 36 ÷ 9 = 4."
+           },
+           {
+            "c": "4",
+            "t": "Tardan 4 días. Hay más obreros y más horas por día, y salieron menos días."
+           }
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená los pasos para resolver una regla de tres compuesta.",
+        "items": [
+         {
+          "lista": [
+           "Identificar la magnitud que se busca",
+           "Decidir el tipo de relación de cada magnitud",
+           "Multiplicar por una razón para cada una",
+           "Controlar si el resultado tiene sentido"
+          ]
+         },
+         {
+          "lista": [
+           "Anotar los datos de las dos situaciones",
+           "Mirar qué pasa al cambiar una sola magnitud",
+           "Dar vuelta la razón de las que son inversas",
+           "Calcular y revisar la respuesta"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Razón invertida",
+        "texto": "Cuando una magnitud se relaciona en forma inversa con la incógnita, su razón se escribe con el dato anterior arriba y el nuevo abajo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Por ejemplo, con más horas de trabajo por día se necesitan menos días para la misma obra. Antes de dar la respuesta se comprueba que cada razón haya movido el resultado hacia el lado esperado."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "De 6 a 9 horas diarias: por 6/9.",
+         "12 días × 6/9 = 8 días.",
+         "Más horas dieron menos días."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Compuesta",
+      "definicion": "La regla de tres compuesta sirve cuando en un problema se relacionan tres o más magnitudes diferentes.",
+      "ejemplo": "hornos, horas y panes"
+     },
+     {
+      "concepto": "De a una",
+      "definicion": "Cada magnitud se compara con la incógnita suponiendo que todas las demás se mantienen sin cambios.",
+      "ejemplo": "más hornos, más panes"
+     },
+     {
+      "concepto": "Directa",
+      "definicion": "En una relación directa la razón lleva arriba el dato nuevo y abajo el dato de antes.",
+      "ejemplo": "270 × 5/3 = 450"
+     },
+     {
+      "concepto": "Inversa",
+      "definicion": "En una relación inversa la razón se invierte: arriba va el dato de antes y abajo el nuevo.",
+      "ejemplo": "12 × 6/9 = 8"
+     }
+    ]
    }
   }
  },
  "act": {
   "1": [
    {
-    "t": "numeric",
-    "p": "3 kg cuestan $600. ¿Cuánto cuestan 5 kg? Escribí solo el número.",
-    "o": {},
-    "r": {
-     "acepta": [
-      1000
-     ]
-    },
-    "e": "Cada kilo cuesta 200.",
-    "n": "aplicar"
-   },
-   {
-    "t": "matching",
-    "p": "Si 2 libros cuestan $50, uní cada cantidad con su precio.",
-    "o": {
-     "izquierda": [
-      "2 libros",
-      "4 libros",
-      "6 libros",
-      "10 libros"
-     ],
-     "derecha": [
-      "$50",
-      "$100",
-      "$150",
-      "$250"
-     ]
-    },
-    "r": {
-     "pares": {
-      "2 libros": "$50",
-      "4 libros": "$100",
-      "6 libros": "$150",
-      "10 libros": "$250"
-     }
-    },
-    "e": "Cada libro cuesta $25.",
-    "n": "aplicar"
-   },
-   {
-    "t": "fill_blank",
-    "p": "En la tabla, y / x = ___ siempre",
-    "o": [],
-    "r": {
-     "huecos": [
-      [
-       "k",
-       "la constante",
-       "constante"
-      ]
-     ]
-    },
-    "e": "Es la constante de proporcionalidad.",
-    "n": "recordar"
-   }
-  ],
-  "2": [
-   {
-    "t": "numeric",
-    "p": "6 obreros tardan 8 días. ¿Cuántos días tardan 12 obreros?",
-    "o": {},
-    "r": {
-     "acepta": [
-      4
-     ]
-    },
-    "e": "6 × 8 = 48; 48 ÷ 12.",
-    "n": "aplicar"
-   },
-   {
-    "t": "matching",
-    "p": "Un trabajo lo hacen 6 obreros en 8 días. Uní cada cantidad de obreros con los días que tardan.",
-    "o": {
-     "izquierda": [
-      "6 obreros",
-      "12 obreros",
-      "3 obreros",
-      "24 obreros"
-     ],
-     "derecha": [
-      "8 días",
-      "4 días",
-      "16 días",
-      "2 días"
-     ]
-    },
-    "r": {
-     "pares": {
-      "6 obreros": "8 días",
-      "12 obreros": "4 días",
-      "3 obreros": "16 días",
-      "24 obreros": "2 días"
-     }
-    },
-    "e": "El producto obreros por días es 48.",
-    "n": "aplicar"
-   },
-   {
     "t": "classify",
-    "p": "¿Directa o inversa?",
+    "p": "[[balanza]] Una cooperativa revisa cuatro tablas. Ubicá cada una según si es de proporcionalidad directa.",
     "o": {
      "elementos": [
-      "Kilos y precio",
-      "Obreros y días",
-      "Velocidad y tiempo",
-      "Litros y precio"
+      "2 → 10 y 4 → 12",
+      "1 → 6 y 3 → 9",
+      "3 → 24 y 7 → 56",
+      "2 → 14 y 5 → 35"
      ],
      "categorias": [
-      "Directa",
-      "Inversa"
-     ]
-    },
-    "r": {
-     "categorias": {
-      "Kilos y precio": "Directa",
-      "Obreros y días": "Inversa",
-      "Velocidad y tiempo": "Inversa",
-      "Litros y precio": "Directa"
-     }
-    },
-    "e": "Directa: suben las dos. Inversa: una sube y la otra baja.",
-    "n": "analizar"
-   }
-  ],
-  "3": [
-   {
-    "t": "ordering",
-    "p": "Ordená los pasos para hallar la función que pasa por (2, 6).",
-    "o": [
-     "k = 6 ÷ 2 = 3",
-     "y = 3x",
-     "6 = k · 2"
-    ],
-    "r": {
-     "orden": [
-      "6 = k · 2",
-      "k = 6 ÷ 2 = 3",
-      "y = 3x"
-     ]
-    },
-    "e": "Primero se plantea y = kx con el punto.",
-    "n": "aplicar"
-   },
-   {
-    "t": "numeric",
-    "p": "En y = 2x, ¿cuánto vale y cuando x = 3?",
-    "o": {},
-    "r": {
-     "acepta": [
-      6
-     ]
-    },
-    "e": "2 × 3.",
-    "n": "aplicar"
-   },
-   {
-    "t": "classify",
-    "p": "¿Cuáles de estas funciones son de proporcionalidad directa?",
-    "o": {
-     "elementos": [
-      "y = 3x",
-      "y = 2x + 1",
-      "y = x/2",
-      "y = x − 4"
-     ],
-     "categorias": [
-      "Directa",
+      "Es directa",
       "No es directa"
      ]
     },
     "r": {
      "categorias": {
-      "y = 3x": "Directa",
-      "y = 2x + 1": "No es directa",
-      "y = x/2": "Directa",
-      "y = x − 4": "No es directa"
+      "2 → 14 y 5 → 35": "Es directa",
+      "3 → 24 y 7 → 56": "Es directa",
+      "2 → 10 y 4 → 12": "No es directa",
+      "1 → 6 y 3 → 9": "No es directa"
      }
     },
-    "e": "La directa no suma ni resta nada: pasa por el origen.",
+    "e": "En cada par se divide el segundo valor por el primero. 14 ÷ 2 = 7 y 35 ÷ 5 = 7: directa. 24 ÷ 3 = 8 y 56 ÷ 7 = 8: directa. 10 ÷ 2 = 5 y 12 ÷ 4 = 3: no. 6 ÷ 1 = 6 y 9 ÷ 3 = 3: no.",
+    "n": "analizar"
+   },
+   {
+    "t": "numeric",
+    "p": "En una verdulería, 5 kilos de naranjas cuestan $ 4.500. ¿Cuánto cuestan 8 kilos? Escribí solo el número.",
+    "o": {},
+    "r": {
+     "acepta": [
+      7200
+     ]
+    },
+    "e": "Primero el precio de 1 kilo: 4.500 ÷ 5 = 900. Después los 8 kilos: 900 × 8 = 7.200.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Para una receta, 4 porciones llevan 300 gramos de arroz. Brisa calculó 10 porciones. Tocá la línea que tiene el error.",
+    "o": {
+     "segmentos": [
+      "4 porciones llevan 300 gramos",
+      "De 4 a 10 porciones hay 6 más",
+      "Entonces sumo 6 gramos: 306",
+      "Voy a pesar 306 gramos"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "No se suma, porque es directa. Primero una porción: 300 ÷ 4 = 75 gramos. Después 10 porciones: 75 × 10 = 750 gramos.",
     "n": "error"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] Una bomba saca 135 litros en 9 minutos. Completá: en 1 minuto saca ___ litros → en 14 minutos saca ___ litros.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "15"
+      ],
+      [
+       "210"
+      ]
+     ]
+    },
+    "e": "En 1 minuto saca la novena parte: 135 ÷ 9 = 15 litros. En 14 minutos saca 15 × 14 = 210 litros.",
+    "n": "aplicar"
+   }
+  ],
+  "2": [
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] Con 8 voluntarios se limpia una plaza en 6 horas. ¿Quién calculó bien el tiempo con 12 voluntarios?",
+    "o": [
+     "Ivo: | hizo 8 × 6 ÷ 12 | 4 horas",
+     "Max: | sumó 4 horas | 10 horas",
+     "Lu: | hizo 12 × 6 ÷ 8 | 9 horas"
+    ],
+    "r": {
+     "correcta": "Ivo: | hizo 8 × 6 ÷ 12 | 4 horas"
+    },
+    "e": "Con más voluntarios se tarda menos: es inversa. El trabajo total es 8 × 6 = 48 horas de una persona. Repartido entre 12: 48 ÷ 12 = 4 horas.",
+    "n": "error"
+   },
+   {
+    "t": "numeric",
+    "p": "Con una bolsa de alimento, 12 gallinas comen durante 20 días. ¿Cuántos días dura la bolsa para 15 gallinas?",
+    "o": {},
+    "r": {
+     "acepta": [
+      16
+     ]
+    },
+    "e": "Con más gallinas la bolsa dura menos: es inversa. Alcanza para 12 × 20 = 240 días de una sola gallina. Entre 15 gallinas: 240 ÷ 15 = 16 días.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Para llenar 240 botellas, uní cada cantidad de máquinas iguales con los minutos que tardan, si una sola tarda 120 minutos.",
+    "o": {
+     "izquierda": [
+      "2 máquinas",
+      "3 máquinas",
+      "5 máquinas",
+      "8 máquinas"
+     ],
+     "derecha": [
+      "40 minutos",
+      "24 minutos",
+      "15 minutos",
+      "60 minutos"
+     ]
+    },
+    "r": {
+     "pares": {
+      "2 máquinas": "60 minutos",
+      "3 máquinas": "40 minutos",
+      "5 máquinas": "24 minutos",
+      "8 máquinas": "15 minutos"
+     }
+    },
+    "e": "Con más máquinas se tarda menos. Una tarda 120 minutos, así que se divide 120 por las máquinas: 120 ÷ 2 = 60, 120 ÷ 3 = 40, 120 ÷ 5 = 24 y 120 ÷ 8 = 15.",
+    "n": "aplicar"
+   },
+   {
+    "t": "keywords",
+    "p": "Un compañero dice: «Si 3 amigos arman una carpa en 20 minutos, 6 amigos tardan 40 minutos». Explicá por qué se equivoca y decí cuánto tardan.",
+    "o": {
+     "ayuda": "Escribí una o dos frases."
+    },
+    "r": "Con más amigos se tarda menos, así que es inversa. Son 3 × 20 = 60 minutos de trabajo de una persona, y 60 ÷ 6 = 10 minutos.",
+    "e": "Con más amigos se tarda menos, así que es inversa. Son 3 × 20 = 60 minutos de trabajo de una persona, y 60 ÷ 6 = 10 minutos.",
+    "n": "error"
+   }
+  ],
+  "3": [
+   {
+    "t": "multi_select",
+    "p": "[[chequeo]] Marcá TODOS los puntos que pertenecen a la función y = 4x.",
+    "o": [
+     "(5, 20)",
+     "(0, 0)",
+     "(3, 7)",
+     "(8, 2)",
+     "(2, 8)"
+    ],
+    "r": {
+     "correctas": [
+      "(2, 8)",
+      "(0, 0)",
+      "(5, 20)"
+     ]
+    },
+    "e": "Cada x se multiplica por 4. 4 × 2 = 8, 4 × 0 = 0 y 4 × 5 = 20: esos están. 4 × 3 = 12 y no 7. 4 × 8 = 32 y no 2.",
+    "n": "analizar"
+   },
+   {
+    "t": "numeric",
+    "p": "El gráfico del precio de las fotocopias es una recta que pasa por (0, 0) y por (6, 270). ¿Cuál es la constante?",
+    "o": {},
+    "r": {
+     "acepta": [
+      45
+     ]
+    },
+    "e": "La constante es y dividido x en un punto de la recta: 270 ÷ 6 = 45.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Nina graficó la función y = 48 ÷ x. Tocá la frase que tiene el error.",
+    "o": {
+     "segmentos": [
+      "Con x = 4 la función vale 12",
+      "Con x = 8 la función vale 6",
+      "Uno esos puntos con una recta que pasa por (0, 0)",
+      "Cuando x aumenta, y disminuye"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "Los puntos (4, 12) y (8, 6) son parte de una curva y no de una recta. Además no pasa por (0, 0), porque no se puede dividir por 0.",
+    "n": "error"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Uní cada situación con la fórmula que la representa.",
+    "o": {
+     "izquierda": [
+      "Cada entrada cuesta 9",
+      "Se reparten 90 caramelos",
+      "Cada vuelta mide 400",
+      "Se recorren 400 km a velocidad x"
+     ],
+     "derecha": [
+      "y = 400 ÷ x",
+      "y = 400x",
+      "y = 90 ÷ x",
+      "y = 9x"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Cada entrada cuesta 9": "y = 9x",
+      "Se reparten 90 caramelos": "y = 90 ÷ x",
+      "Cada vuelta mide 400": "y = 400x",
+      "Se recorren 400 km a velocidad x": "y = 400 ÷ x"
+     }
+    },
+    "e": "Si cada unidad suma lo mismo, se multiplica: y = 9x e y = 400x. Si un total fijo se reparte entre x, se divide: y = 90 ÷ x e y = 400 ÷ x.",
+    "n": "aplicar"
    }
   ],
   "4": [
    {
     "t": "numeric",
-    "p": "4 obreros hacen 120 m en 6 días. ¿Cuántos metros hacen 6 obreros en 10 días?",
+    "p": "2 impresoras sacan 600 hojas en 5 minutos. ¿Cuántas hojas sacan 3 impresoras en 7 minutos?",
     "o": {},
     "r": {
      "acepta": [
-      300
+      1260
      ]
     },
-    "e": "120 × 6/4 × 10/6.",
+    "e": "Impresoras de 2 a 3, directa: 600 × 3 = 1.800 y 1.800 ÷ 2 = 900. Minutos de 5 a 7, directa: 900 × 7 = 6.300 y 6.300 ÷ 5 = 1.260 hojas.",
     "n": "aplicar"
    },
    {
-    "t": "keywords",
-    "p": "Explicá por qué en la regla de tres compuesta se analiza una magnitud por vez.",
-    "o": {
-     "ayuda": "Escribí una frase."
-    },
+    "t": "ordering",
+    "p": "[[etapas]] 4 pintores pintan una escuela en 15 días de 6 horas. Ordená los pasos para saber cuántos días tardan 5 pintores trabajando 8 horas.",
+    "o": [
+     "Multiplicar el parcial por 6/8",
+     "Ver que con más pintores se tarda menos: 15 × 4/5 = 12",
+     "Ver que con más horas por día se tarda menos",
+     "Responder: tardan 9 días"
+    ],
     "r": {
-     "grupos": [
-      [
-       "una",
-       "cada",
-       "por separado"
-      ],
-      [
-       "directa",
-       "inversa",
-       "magnitud*"
-      ]
-     ],
-     "minimo": 1
+     "orden": [
+      "Ver que con más pintores se tarda menos: 15 × 4/5 = 12",
+      "Ver que con más horas por día se tarda menos",
+      "Multiplicar el parcial por 6/8",
+      "Responder: tardan 9 días"
+     ]
     },
-    "e": "Cada magnitud puede ser directa o inversa respecto de la incógnita.",
+    "e": "Pintores de 4 a 5, inversa: 15 × 4 = 60 y 60 ÷ 5 = 12 días. Horas de 6 a 8, inversa: 12 × 6 = 72 y 72 ÷ 8 = 9 días.",
     "n": "analizar"
    },
    {
-    "t": "multi_select",
-    "p": "¿Cuáles son inversamente proporcionales?",
+    "t": "multiple_choice",
+    "p": "6 vacas comen 180 kilos de pasto en 3 días. ¿Qué cuenta sirve para saber cuánto comen 10 vacas en 4 días?",
     "o": [
-     "Obreros y días",
-     "Velocidad y tiempo",
-     "Kilos y precio",
-     "Canillas y tiempo de llenado"
+     "180 × 6/10 × 3/4",
+     "180 × 10/6 × 3/4",
+     "180 + 4 + 1",
+     "180 × 10/6 × 4/3"
     ],
     "r": {
-     "correctas": [
-      "Obreros y días",
-      "Velocidad y tiempo",
-      "Canillas y tiempo de llenado"
+     "correcta": "180 × 10/6 × 4/3"
+    },
+    "e": "Con más vacas se come más: razón 10/6. Con más días también: razón 4/3. En las dos el dato nuevo va arriba. 180 × 10 ÷ 6 = 300 y 300 × 4 ÷ 3 = 400 kilos.",
+    "n": "analizar"
+   },
+   {
+    "t": "classify",
+    "p": "[[balanza]] La incógnita son los días que dura un viaje de excursión a pie. Ubicá cada magnitud según su relación con los días.",
+    "o": {
+     "elementos": [
+      "Horas de caminata por día",
+      "Kilómetros que se hacen por hora",
+      "Kilómetros totales a recorrer",
+      "Cantidad de tramos iguales del camino"
+     ],
+     "categorias": [
+      "Directa con los días",
+      "Inversa con los días"
      ]
     },
-    "e": "Kilos y precio es directa.",
-    "n": "aplicar"
+    "r": {
+     "categorias": {
+      "Kilómetros totales a recorrer": "Directa con los días",
+      "Horas de caminata por día": "Inversa con los días",
+      "Kilómetros que se hacen por hora": "Inversa con los días",
+      "Cantidad de tramos iguales del camino": "Directa con los días"
+     }
+    },
+    "e": "Con más kilómetros o más tramos iguales hacen falta más días: son directas. Con más horas por día o más kilómetros por hora se termina antes: son inversas.",
+    "n": "analizar"
    }
   ],
   "5": [
    {
-    "t": "multiple_choice",
-    "p": "Relámpago. Más obreros y menos días es…",
-    "o": [
-     "Inversa",
-     "Directa",
-     "Ninguna"
-    ],
+    "t": "fill_blank",
+    "p": "[[secuencia]] Relámpago. 3 panes cuestan 2.100 → un pan cuesta ___ → 5 panes cuestan ___",
+    "o": [],
     "r": {
-     "correcta": "Inversa"
-    },
-    "e": "Una sube y la otra baja.",
-    "tiempo": 20,
-    "n": "recordar"
-   },
-   {
-    "t": "numeric",
-    "p": "Relámpago. y = 3x. ¿Cuánto vale y si x = 4?",
-    "o": {},
-    "r": {
-     "acepta": [
-      12
+     "huecos": [
+      [
+       "700"
+      ],
+      [
+       "3500",
+       "3.500"
+      ]
      ]
     },
-    "e": "3 × 4.",
-    "tiempo": 25,
-    "n": "recordar"
+    "e": "Primero un pan: 2.100 ÷ 3 = 700. Después cinco panes: 700 × 5 = 3.500.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "Relámpago. ¿Qué par es de proporcionalidad inversa?",
+    "o": [
+     "Kilos y precio",
+     "Velocidad y tiempo de un mismo viaje",
+     "Lado y perímetro de un cuadrado"
+    ],
+    "r": {
+     "correcta": "Velocidad y tiempo de un mismo viaje"
+    },
+    "e": "En el mismo viaje, al doble de velocidad se tarda la mitad: velocidad por tiempo da siempre la distancia. En los otros pares las dos suben juntas.",
+    "n": "aplicar"
    },
    {
     "t": "true_false",
-    "p": "Relámpago. El gráfico de y = kx es una recta por el origen.",
+    "p": "Relámpago. La recta y = 5x + 4 representa una proporcionalidad directa.",
     "o": [
      "Verdadero",
      "Falso"
     ],
     "r": {
-     "correcta": "Verdadero"
+     "correcta": "Falso"
     },
-    "e": "Siempre pasa por (0, 0).",
-    "tiempo": 15,
-    "n": "recordar"
+    "e": "Con x = 0 queda 5 × 0 + 4 = 4, así que la recta no pasa por (0, 0). No es una proporcionalidad directa.",
+    "n": "error"
    },
    {
-    "t": "fill_blank",
-    "p": "Relámpago. En la inversa, x · y = ___ (constante)",
-    "o": [],
-    "r": {
-     "huecos": [
-      [
-       "k",
-       "la constante",
-       "constante"
-      ]
+    "t": "matching",
+    "p": "[[memorama]] Relámpago. Uní cada dato con su constante.",
+    "o": {
+     "izquierda": [
+      "Directa: 4 → 28",
+      "Inversa: 4 y 28",
+      "Directa: 5 → 60",
+      "Inversa: 5 y 60"
+     ],
+     "derecha": [
+      "12",
+      "300",
+      "7",
+      "112"
      ]
     },
-    "e": "El producto no cambia.",
-    "tiempo": 25,
-    "n": "recordar"
+    "r": {
+     "pares": {
+      "Directa: 4 → 28": "7",
+      "Inversa: 4 y 28": "112",
+      "Directa: 5 → 60": "12",
+      "Inversa: 5 y 60": "300"
+     }
+    },
+    "e": "En la directa la constante es el cociente: 28 ÷ 4 = 7 y 60 ÷ 5 = 12. En la inversa es el producto: 4 × 28 = 112 y 5 × 60 = 300.",
+    "n": "aplicar"
    }
   ]
  },
@@ -1054,14 +2062,14 @@
    1,
    {
     "t": "numeric",
-    "p": "2 kg de manzanas cuestan $500. ¿Cuánto cuestan 5 kg? Escribí solo el número.",
+    "p": "Una impresora 3D usa 96 gramos de material para 8 llaveros iguales. ¿Cuántos gramos usa para 13 llaveros?",
     "o": {},
     "r": {
      "acepta": [
-      1250
+      156
      ]
     },
-    "e": "Cada kilo cuesta 250.",
+    "e": "Primero un llavero: 96 ÷ 8 = 12 gramos. Después los trece: 12 × 13 = 156 gramos.",
     "n": "aplicar"
    }
   ],
@@ -1069,7 +2077,7 @@
    1,
    {
     "t": "true_false",
-    "p": "Si 2 lápices cuestan $10, 6 lápices cuestan $14.",
+    "p": "Joaquín dice: «Como un bebé pesa más cuando tiene más meses, la edad y el peso son directamente proporcionales». ¿Es verdadero lo que dice?",
     "o": [
      "Verdadero",
      "Falso"
@@ -1077,22 +2085,45 @@
     "r": {
      "correcta": "Falso"
     },
-    "e": "Se multiplica: cuestan $30.",
+    "e": "No alcanza con que dos cosas aumenten juntas. Si fuera directa, al doble de edad le tocaría el doble de peso, y eso no pasa.",
     "n": "error"
    }
   ],
   [
    1,
    {
-    "t": "numeric",
-    "p": "Si y / x = 4 y x = 5, ¿cuánto vale y?",
+    "t": "short_answer",
+    "p": "En una tabla de proporcionalidad directa, a 14 le corresponde 63. Escribí la constante como número con coma o fracción.",
     "o": {},
     "r": {
      "acepta": [
-      20
+      "4,5",
+      "4.5",
+      "9/2",
+      "63/14"
      ]
     },
-    "e": "y = 4 × 5.",
+    "e": "La constante es el segundo valor dividido por el primero: 63 ÷ 14 = 4,5.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "fill_blank",
+    "p": "Un auto gasta 9 litros cada 126 kilómetros. Con 1 litro recorre ___ km y con 25 litros recorre ___ km.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "14"
+      ],
+      [
+       "350"
+      ]
+     ]
+    },
+    "e": "Con 1 litro: 126 ÷ 9 = 14 km. Con 25 litros: 14 × 25 = 350 km.",
     "n": "aplicar"
    }
   ],
@@ -1100,14 +2131,14 @@
    2,
    {
     "t": "numeric",
-    "p": "Un auto a 60 km/h tarda 4 h. ¿Cuántas horas tarda a 80 km/h?",
+    "p": "Un grupo de 18 personas alquila un micro y cada una paga $ 3.500. Si viajan 21 personas por el mismo total, ¿cuánto paga cada una? Escribí solo el número.",
     "o": {},
     "r": {
      "acepta": [
-      3
+      3000
      ]
     },
-    "e": "60 × 4 = 240; 240 ÷ 80.",
+    "e": "El total no cambia: 18 × 3.500 = 63.000. Ahora se reparte entre 21: 63.000 ÷ 21 = 3.000.",
     "n": "aplicar"
    }
   ],
@@ -1115,13 +2146,13 @@
    2,
    {
     "t": "classify",
-    "p": "¿Directa o inversa?",
+    "p": "Una app de logística clasifica situaciones. Ubicá cada una según el tipo de proporcionalidad.",
     "o": {
      "elementos": [
-      "Kilos y precio",
-      "Obreros y días",
-      "Velocidad y tiempo",
-      "Litros y precio"
+      "Caudal de una bomba y tiempo para llenar el mismo tanque",
+      "Tiempo de una bomba pareja y litros que saca",
+      "Cajas iguales y peso total",
+      "Camiones iguales y viajes para llevar la misma carga"
      ],
      "categorias": [
       "Directa",
@@ -1130,64 +2161,31 @@
     },
     "r": {
      "categorias": {
-      "Kilos y precio": "Directa",
-      "Obreros y días": "Inversa",
-      "Velocidad y tiempo": "Inversa",
-      "Litros y precio": "Directa"
+      "Cajas iguales y peso total": "Directa",
+      "Camiones iguales y viajes para llevar la misma carga": "Inversa",
+      "Caudal de una bomba y tiempo para llenar el mismo tanque": "Inversa",
+      "Tiempo de una bomba pareja y litros que saca": "Directa"
      }
     },
-    "e": "Directa: suben las dos.",
+    "e": "Es directa si al duplicar una se duplica la otra: cajas y peso, tiempo y litros. Es inversa si hay un total fijo, la carga o el tanque: con el doble de camiones o de caudal hace falta la mitad.",
     "n": "analizar"
    }
   ],
   [
    2,
    {
-    "t": "keywords",
-    "p": "Un compañero dijo que 8 canillas tardan 12 horas si 4 tardan 6. Explicá el error.",
-    "o": {
-     "ayuda": "Escribí una frase."
-    },
-    "r": {
-     "grupos": [
-      [
-       "más",
-       "mas",
-       "aumentar*",
-       "doble"
-      ],
-      [
-       "menos",
-       "menor",
-       "disminu*",
-       "inversa",
-       "mitad"
-      ]
-     ],
-     "minimo": 1
-    },
-    "e": "Más canillas llenan antes: tardan menos, 3 horas.",
-    "n": "error"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "ordering",
-    "p": "Ordená los pasos para hallar la función que pasa por (2, 6).",
+    "t": "multiple_choice",
+    "p": "Cinco canillas iguales llenan una pileta en 12 horas. ¿Cuántas horas tardan 3 de esas canillas?",
     "o": [
-     "k = 6 ÷ 2 = 3",
-     "y = 3x",
-     "6 = k · 2"
+     "7,2",
+     "14",
+     "10",
+     "20"
     ],
     "r": {
-     "orden": [
-      "6 = k · 2",
-      "k = 6 ÷ 2 = 3",
-      "y = 3x"
-     ]
+     "correcta": "20"
     },
-    "e": "Primero se plantea y = kx con el punto.",
+    "e": "Con menos canillas se tarda más: es inversa. Son 5 × 12 = 60 horas de una sola canilla. Entre 3 canillas: 60 ÷ 3 = 20 horas.",
     "n": "aplicar"
    }
   ],
@@ -1195,120 +2193,116 @@
    3,
    {
     "t": "multiple_choice",
-    "p": "Una recta de proporcionalidad directa pasa por (4, 12). ¿Cuánto vale k?",
+    "p": "El gráfico de una función es una recta que pasa por (0, 0) y por (8, 52). ¿Cuál es su fórmula?",
     "o": [
-     "3",
-     "4",
-     "8",
-     "48"
+     "y = x + 44",
+     "y = 6,5x",
+     "y = 52x",
+     "y = 416 ÷ x"
     ],
     "r": {
-     "correcta": "3"
+     "correcta": "y = 6,5x"
     },
-    "e": "12 ÷ 4.",
+    "e": "La recta pasa por (0, 0), así que la fórmula es y = k por x. La constante sale del punto: 52 ÷ 8 = 6,5.",
     "n": "aplicar"
    }
   ],
   [
    3,
    {
-    "t": "fill_blank",
-    "p": "En una proporcionalidad directa, si x = 0 entonces y = ___",
-    "o": [],
+    "t": "multi_select",
+    "p": "Marcá todas las afirmaciones correctas sobre la función y = 72 ÷ x.",
+    "o": [
+     "Con x = 0 vale 72",
+     "Con x = 6 vale 12",
+     "No pasa por el origen",
+     "Su gráfico es una curva"
+    ],
     "r": {
-     "huecos": [
-      [
-       "0",
-       "cero"
-      ]
+     "correctas": [
+      "Con x = 6 vale 12",
+      "Su gráfico es una curva",
+      "No pasa por el origen"
      ]
     },
-    "e": "La recta pasa por el origen.",
-    "n": "recordar"
+    "e": "Con x = 6 queda 72 ÷ 6 = 12. Es inversa: su gráfico es una curva que no pasa por el origen. Con x = 0 no hay valor, porque no se puede dividir por 0.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "matching",
+    "p": "Uní cada fórmula con el punto que pertenece a su gráfico.",
+    "o": {
+     "izquierda": [
+      "y = 5x",
+      "y = 60 ÷ x",
+      "y = 0,5x",
+      "y = 100 ÷ x"
+     ],
+     "derecha": [
+      "(7, 35)",
+      "(18, 9)",
+      "(4, 25)",
+      "(5, 12)"
+     ]
+    },
+    "r": {
+     "pares": {
+      "y = 5x": "(7, 35)",
+      "y = 60 ÷ x": "(5, 12)",
+      "y = 0,5x": "(18, 9)",
+      "y = 100 ÷ x": "(4, 25)"
+     }
+    },
+    "e": "En cada fórmula se reemplaza x: 5 × 7 = 35; 60 ÷ 5 = 12; 0,5 × 18 = 9; 100 ÷ 4 = 25.",
+    "n": "aplicar"
    }
   ],
   [
    4,
    {
     "t": "numeric",
-    "p": "5 máquinas, 8 h, producen 400 piezas. ¿Cuántas producen 10 máquinas en 4 h?",
+    "p": "3 operarios arman 72 sillas en 4 horas. ¿Cuántas sillas arman 5 operarios en 6 horas?",
     "o": {},
     "r": {
      "acepta": [
-      400
+      180
      ]
     },
-    "e": "400 × 2 × 1/2.",
+    "e": "Operarios de 3 a 5, directa: 72 × 5 = 360 y 360 ÷ 3 = 120. Horas de 4 a 6, directa: 120 × 6 = 720 y 720 ÷ 4 = 180 sillas.",
     "n": "aplicar"
    }
   ],
   [
    4,
    {
-    "t": "matching",
-    "p": "Uní cada problema con su resultado.",
+    "t": "numeric",
+    "p": "8 obreros asfaltan una calle en 18 días de 5 horas. ¿Cuántos días tardan 12 obreros trabajando 6 horas por día?",
+    "o": {},
+    "r": {
+     "acepta": [
+      10
+     ]
+    },
+    "e": "Obreros de 8 a 12, inversa: 18 × 8 = 144 y 144 ÷ 12 = 12 días. Horas de 5 a 6, inversa: 12 × 5 = 60 y 60 ÷ 6 = 10 días.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "keywords",
+    "p": "Una compañera resolvió un problema en el que, con más horas por día, hacen falta menos días, y multiplicó por la razón «horas nuevas sobre horas viejas». Explicá cuál fue su error.",
     "o": {
-     "izquierda": [
-      "4 obreros, 120 m, 6 días: 6 obreros en 6 días",
-      "4 obreros, 120 m, 6 días: 6 obreros en 10 días",
-      "4 obreros, 120 m, 6 días: 8 obreros en 6 días",
-      "4 obreros, 120 m, 6 días: 2 obreros en 6 días"
-     ],
-     "derecha": [
-      "180 m",
-      "300 m",
-      "240 m",
-      "60 m"
-     ]
+     "ayuda": "Escribí una o dos frases."
     },
-    "r": {
-     "pares": {
-      "4 obreros, 120 m, 6 días: 6 obreros en 6 días": "180 m",
-      "4 obreros, 120 m, 6 días: 6 obreros en 10 días": "300 m",
-      "4 obreros, 120 m, 6 días: 8 obreros en 6 días": "240 m",
-      "4 obreros, 120 m, 6 días: 2 obreros en 6 días": "60 m"
-     }
-    },
-    "e": "Se multiplica por la razón de cada magnitud.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "multi_select",
-    "p": "¿Cuáles son inversamente proporcionales?",
-    "o": [
-     "Obreros y días",
-     "Velocidad y tiempo",
-     "Kilos y precio",
-     "Canillas y tiempo de llenado"
-    ],
-    "r": {
-     "correctas": [
-      "Obreros y días",
-      "Velocidad y tiempo",
-      "Canillas y tiempo de llenado"
-     ]
-    },
-    "e": "Kilos y precio es directa.",
-    "n": "analizar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "short_answer",
-    "p": "Un compañero resolvió 6 obreros en 10 días y obtuvo 180 m. ¿Cuántos metros son en realidad?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "300"
-     ]
-    },
-    "e": "Faltaba multiplicar por 10/6.",
+    "r": "Si con más horas hacen falta menos días, la relación es inversa y la razón se da vuelta: horas viejas arriba y horas nuevas abajo.",
+    "e": "Si con más horas hacen falta menos días, la relación es inversa y la razón se da vuelta: horas viejas arriba y horas nuevas abajo.",
     "n": "error"
    }
   ]
- ]
+ ],
+ "actualizar_preguntas": true
 }

@@ -1,1 +1,2282 @@
-{"subject_id": "0b36ea19-5877-4077-a8bd-c62313d37658", "tema": 3, "practica": "Práctica general: potenciación y radicación con racionales", "examen_titulo": "Nivel jefe: potenciación y radicación con racionales", "niveles": {"1": {"objetivo": "Vas a calcular potencias de exponente entero con bases enteras y fraccionarias, y a usar las propiedades del producto y del cociente de potencias de igual base.", "vas_a_ver": ["Qué es una potencia", "Potencia de exponente cero", "Producto y cociente de igual base", "Potencia de una potencia"], "secciones": [{"etapa": 1, "titulo": "Qué es una potencia", "bloques": [{"tipo": "definicion", "titulo": "Potencia", "texto": "Una potencia <b>a<sup>n</sup></b> es multiplicar la base <b>a</b> por sí misma <b>n</b> veces. Si la base es una fracción, se eleva el numerador y el denominador."}, {"tipo": "importante", "titulo": "Idea clave", "texto": "El exponente dice cuántas veces se repite la base; no se multiplica por ella."}]}, {"etapa": 1, "titulo": "Ejemplos", "bloques": [{"tipo": "tabla", "titulo": "Potencias", "columnas": ["Potencia", "Cuenta", "Resultado"], "filas": [["2³", "2 × 2 × 2", "8"], ["(1/2)²", "1/2 × 1/2", "1/4"], ["(−2)³", "(−2)(−2)(−2)", "−8"], ["5⁰", "—", "1"]], "iguales": true}]}, {"etapa": 2, "titulo": "Mismas bases", "bloques": [{"tipo": "ejemplo", "titulo": "Resolver 2³ × 2⁴", "texto": "Se suman los exponentes.", "items": ["Mismas bases: 2³ × 2⁴ = 2⁽³⁺⁴⁾.", "2⁷ = 128.", "El resultado es 128."]}]}, {"etapa": 2, "titulo": "Cociente y potencia de potencia", "bloques": [{"tipo": "ejemplo", "titulo": "Resolver (1/2)⁵ ÷ (1/2)²", "texto": "Se restan los exponentes.", "items": ["(1/2)⁵ ÷ (1/2)² = (1/2)³.", "(1/2)³ = 1/8.", "Y ((1/2)²)³ = (1/2)⁶: se multiplican los exponentes."]}]}], "ejemplo_completo": {"titulo": "Potencia de una fracción", "planteo": "Calculá (2/3)³.", "pasos": ["Se eleva el numerador: 2³ = 8.", "Se eleva el denominador: 3³ = 27.", "El resultado es 8/27."]}, "ejemplo_incompleto": {"titulo": "Completá", "planteo": "Completá el cálculo de 3² × 3³.", "pasos": ["Misma base: se ___ los exponentes.", "3² × 3³ = 3⁵.", "3⁵ = 243."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Calculá (−1/2)³, 5⁰ y (1/3)² × (1/3). Explicá qué propiedad usaste en el último."}, "tip": {"titulo": "Mismas bases", "texto": "Antes de aplicar una propiedad, fijate que las bases sean iguales: solo ahí se suman o restan los exponentes."}, "ojo": ["Multiplicar la base por el exponente: (2/3)² no es 4/3.", "Sumar los exponentes con bases distintas."], "resumen": [{"titulo": "Potencia", "texto": "Base repetida n veces."}, {"titulo": "Exponente cero", "texto": "Da 1."}, {"titulo": "Producto de igual base", "texto": "Se suman los exponentes."}, {"titulo": "Cociente de igual base", "texto": "Se restan los exponentes."}], "glosario": [{"palabra": "Base", "significado": "Número que se repite."}, {"palabra": "Exponente", "significado": "Cuántas veces se repite."}, {"palabra": "Potencia", "significado": "Resultado de elevar."}, {"palabra": "Propiedad", "significado": "Regla para simplificar cálculos."}], "carpeta": ["¿Cuánto es (2/3)³? Escribilo como fracción.", "¿Cuánto es (1/2)⁰?", "¿Qué exponente tiene el resultado de (1/2)² × (1/2)³ escrito como potencia de 1/2?", "Un compañero calculó (2/3)² como 4/3. ¿Cuál es el resultado correcto? Escribilo como fracción."], "carpeta_nivel": ["aplicar", "aplicar", "aplicar", "error"], "respuestas_carpeta": [["8/27"], ["1"], ["5"], ["4/9"]], "soluciones": {"incompleto": "8.", "solo": "(−1/2)³ = −1/8. 5⁰ = 1. (1/3)² × (1/3) = (1/3)³ = 1/27: sumé los exponentes.", "carpeta": ["8/27.", "1.", "5.", "4/9: se eleva arriba y abajo."]}}, "2": {"objetivo": "Vas a trabajar con exponentes negativos: qué significan, cómo se pasan a positivos y cómo se calculan con bases enteras y fraccionarias.", "vas_a_ver": ["Qué significa un exponente negativo", "Pasar a exponente positivo", "Bases fraccionarias", "Cuentas combinadas"], "secciones": [{"etapa": 1, "titulo": "Exponente negativo", "bloques": [{"tipo": "definicion", "titulo": "Exponente negativo", "texto": "Un exponente negativo indica la <b>inversa</b>: a<sup>−n</sup> = 1 / a<sup>n</sup>. El número no se vuelve negativo; se invierte."}, {"tipo": "importante", "titulo": "Idea clave", "texto": "El signo menos del exponente da vuelta la base; no cambia el signo del resultado."}]}, {"etapa": 1, "titulo": "Ejemplos", "bloques": [{"tipo": "tabla", "titulo": "Exponentes negativos", "columnas": ["Potencia", "Se transforma en", "Resultado"], "filas": [["2⁻³", "1 / 2³", "1/8"], ["10⁻²", "1 / 10²", "1/100"], ["(1/2)⁻²", "(2/1)²", "4"]], "iguales": true}]}, {"etapa": 2, "titulo": "Base fraccionaria", "bloques": [{"tipo": "ejemplo", "titulo": "Resolver (3/4)⁻¹", "texto": "Se invierte la fracción.", "items": ["El exponente negativo invierte la base: (3/4)⁻¹ = 4/3.", "Después se calcula la potencia: 4/3 elevado a 1.", "El resultado es 4/3."]}]}, {"etapa": 2, "titulo": "Combinadas", "bloques": [{"tipo": "ejemplo", "titulo": "Resolver 2⁻² + 1/2", "texto": "Primero la potencia.", "items": ["2⁻² = 1/2² = 1/4.", "1/4 + 1/2 = 1/4 + 2/4.", "El resultado es 3/4."]}]}], "ejemplo_completo": {"titulo": "Pasar a positivo", "planteo": "Calculá (1/2)⁻³.", "pasos": ["Se invierte la base: (1/2)⁻³ = 2³.", "2³ = 8.", "El resultado es 8."]}, "ejemplo_incompleto": {"titulo": "Completá", "planteo": "Completá 5⁻².", "pasos": ["5⁻² = 1 / ___ .", "5² = 25.", "5⁻² = 1/25."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Calculá 3⁻², (2/3)⁻² y 4⁻¹ + 1/2. Contá qué hiciste con cada exponente negativo."}, "tip": {"titulo": "No cambia el signo", "texto": "Un exponente negativo no vuelve negativo al resultado: da vuelta la base. 2⁻³ vale 1/8, no −8."}, "ojo": ["Creer que 2⁻³ = −8.", "Invertir la base pero olvidarse de elevarla al exponente."], "resumen": [{"titulo": "Exponente negativo", "texto": "Inversa de la potencia positiva."}, {"titulo": "a⁻ⁿ", "texto": "Es 1 / aⁿ."}, {"titulo": "(a/b)⁻ⁿ", "texto": "Es (b/a)ⁿ."}, {"titulo": "Signo", "texto": "No cambia el signo del resultado."}], "glosario": [{"palabra": "Inversa", "significado": "La fracción dada vuelta."}, {"palabra": "Recíproco", "significado": "Otro nombre de la inversa."}, {"palabra": "Exponente negativo", "significado": "Indica invertir la base."}, {"palabra": "Simplificar", "significado": "Reducir una fracción."}], "carpeta": ["¿Cuánto es 2⁻³? Escribilo como fracción.", "¿Cuánto es (1/2)⁻²?", "¿Cuánto es (3/4)⁻¹? Escribilo como fracción.", "Un compañero calculó 2⁻³ como −8. ¿Cuál es el resultado correcto? Escribilo como fracción."], "carpeta_nivel": ["aplicar", "aplicar", "aplicar", "error"], "respuestas_carpeta": [["1/8"], ["4"], ["4/3"], ["1/8"]], "soluciones": {"incompleto": "4.", "solo": "3⁻² = 1/9. (2/3)⁻² = 9/4. 4⁻¹ + 1/2 = 1/4 + 2/4 = 3/4.", "carpeta": ["1/8.", "4.", "4/3.", "1/8: el exponente negativo invierte."]}}, "3": {"objetivo": "Vas a calcular raíces de números y de fracciones, y a usar las propiedades de la radicación con productos y cocientes.", "vas_a_ver": ["Raíz como operación inversa", "Raíz de una fracción", "Raíz de un producto", "Lo que no se puede separar"], "secciones": [{"etapa": 1, "titulo": "Raíz y potencia", "bloques": [{"tipo": "definicion", "titulo": "Radicación", "texto": "La raíz es la operación <b>inversa</b> de la potencia: √25 = 5 porque 5² = 25, y ∛8 = 2 porque 2³ = 8."}, {"tipo": "importante", "titulo": "Idea clave", "texto": "Para saber una raíz, preguntá qué número elevado al índice da el resultado."}]}, {"etapa": 1, "titulo": "Raíz de una fracción", "bloques": [{"tipo": "tabla", "titulo": "Raíces de fracciones", "columnas": ["Raíz", "Cuenta", "Resultado"], "filas": [["√(9/16)", "√9 / √16", "3/4"], ["√(1/25)", "√1 / √25", "1/5"], ["∛(8/27)", "∛8 / ∛27", "2/3"]], "iguales": true}]}, {"etapa": 2, "titulo": "Producto", "bloques": [{"tipo": "ejemplo", "titulo": "Resolver √4 × √9", "texto": "Se puede juntar en una sola raíz.", "items": ["√4 = 2 y √9 = 3.", "2 × 3 = 6.", "También √36 = 6: la raíz del producto es el producto de las raíces."]}]}, {"etapa": 2, "titulo": "Suma", "bloques": [{"tipo": "parrafo", "texto": "La raíz <b>no se distribuye en la suma</b>: √(9 + 16) = √25 = 5, y en cambio √9 + √16 = 3 + 4 = 7. Son distintos."}]}], "ejemplo_completo": {"titulo": "Raíz de fracción", "planteo": "Calculá √(9/16).", "pasos": ["Se calcula la raíz del numerador: √9 = 3.", "Se calcula la raíz del denominador: √16 = 4.", "El resultado es 3/4."]}, "ejemplo_incompleto": {"titulo": "Completá", "planteo": "Completá ∛(8/27).", "pasos": ["∛8 = 2 porque 2³ = ___ .", "∛27 = 3.", "∛(8/27) = 2/3."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Calculá √(1/25), √4 × √9 y √(9 + 16). Explicá por qué el último no se separa."}, "tip": {"titulo": "Producto sí, suma no", "texto": "La raíz se reparte en el producto y en el cociente, pero no en la suma ni en la resta."}, "ojo": ["Separar la raíz en una suma: √(9 + 16) no es √9 + √16.", "Confundir √(9/16) con 9/4."], "resumen": [{"titulo": "Raíz", "texto": "Inversa de la potencia."}, {"titulo": "Raíz de fracción", "texto": "Raíz arriba y raíz abajo."}, {"titulo": "Raíz de producto", "texto": "Producto de las raíces."}, {"titulo": "Suma", "texto": "La raíz no se reparte."}], "glosario": [{"palabra": "Radicando", "significado": "Número bajo la raíz."}, {"palabra": "Índice", "significado": "Dice qué raíz es."}, {"palabra": "Raíz cuadrada", "significado": "Índice 2."}, {"palabra": "Raíz cúbica", "significado": "Índice 3."}], "carpeta": ["¿Cuánto es √(9/16)? Escribilo como fracción.", "¿Cuánto es ∛(8/27)? Escribilo como fracción.", "¿Cuánto es √4 × √9?", "Un compañero calculó √(9 + 16) como √9 + √16 = 7. ¿Cuál es el resultado correcto?"], "carpeta_nivel": ["aplicar", "aplicar", "aplicar", "error"], "respuestas_carpeta": [["3/4"], ["2/3"], ["6"], ["5"]], "soluciones": {"incompleto": "3.", "solo": "√(1/25) = 1/5. √4 × √9 = 6. √(9 + 16) = √25 = 5: la raíz no se reparte en la suma.", "carpeta": ["3/4.", "2/3.", "6.", "5: la raíz no se reparte en la suma."]}}, "4": {"objetivo": "Vas a escribir números muy grandes y muy pequeños en notación científica, a pasarlos a forma decimal y a operar con ellos.", "vas_a_ver": ["Escribir en notación científica", "Pasar a forma decimal", "Multiplicar con potencias de 10", "Comparar y ordenar"], "secciones": [{"etapa": 1, "titulo": "Notación científica", "bloques": [{"tipo": "definicion", "titulo": "Notación científica", "texto": "Un número está en notación científica si se escribe <b>a × 10<sup>n</sup></b>, con 1 ≤ a &lt; 10 y n entero."}, {"tipo": "importante", "titulo": "Idea clave", "texto": "El exponente cuenta cuántos lugares se corre la coma: positivo para números grandes, negativo para chicos."}]}, {"etapa": 1, "titulo": "Ejemplos", "bloques": [{"tipo": "tabla", "titulo": "Notación científica", "columnas": ["Número", "Notación científica"], "filas": [["4.500.000", "4,5 × 10⁶"], ["0,00032", "3,2 × 10⁻⁴"], ["300", "3 × 10²"]], "iguales": true}]}, {"etapa": 2, "titulo": "Producto", "bloques": [{"tipo": "ejemplo", "titulo": "Resolver (2 × 10³) × (3 × 10⁴)", "texto": "Se multiplican los números y se suman los exponentes.", "items": ["2 × 3 = 6.", "10³ × 10⁴ = 10⁷.", "El resultado es 6 × 10⁷."]}]}, {"etapa": 2, "titulo": "Ajustar el resultado", "bloques": [{"tipo": "ejemplo", "titulo": "Resolver (5 × 10²) × (4 × 10³)", "texto": "Puede salir un número mayor que 10.", "items": ["5 × 4 = 20 y 10² × 10³ = 10⁵.", "20 × 10⁵ no está en notación científica.", "Se ajusta a 2 × 10⁶."]}]}], "ejemplo_completo": {"titulo": "Pasar a notación", "planteo": "Escribí 4.500.000 en notación científica.", "pasos": ["Se corre la coma hasta tener un número entre 1 y 10: 4,5.", "La coma se corrió 6 lugares.", "4.500.000 = 4,5 × 10⁶."]}, "ejemplo_incompleto": {"titulo": "Completá", "planteo": "Completá 0,00032.", "pasos": ["Se corre la coma hasta tener 3,2.", "La coma se corrió ___ lugares a la derecha.", "0,00032 = 3,2 × 10⁻⁴."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Escribí 7.800.000 y 0,0005 en notación científica, y calculá (3 × 10²) × (2 × 10⁵)."}, "tip": {"titulo": "Entre 1 y 10", "texto": "El número que acompaña a la potencia de 10 siempre está entre 1 y 10. Si queda 20 o 0,5, hay que ajustar."}, "ojo": ["Escribir 45 × 10⁵ y creer que ya está en notación científica.", "Poner el exponente negativo en números grandes."], "resumen": [{"titulo": "Formato", "texto": "a × 10ⁿ, con a entre 1 y 10."}, {"titulo": "Grandes", "texto": "Exponente positivo."}, {"titulo": "Chicos", "texto": "Exponente negativo."}, {"titulo": "Producto", "texto": "Se multiplican los números y se suman los exponentes."}], "glosario": [{"palabra": "Notación científica", "significado": "Forma abreviada de escribir cifras extremas."}, {"palabra": "Orden de magnitud", "significado": "La potencia de 10 del número."}, {"palabra": "Exponente", "significado": "Lugares que se corre la coma."}, {"palabra": "Mantisa", "significado": "El número entre 1 y 10."}], "carpeta": ["4.500.000 = 4,5 × 10ⁿ. ¿Cuánto vale n?", "0,00032 = 3,2 × 10ⁿ. ¿Cuánto vale n?", "(2 × 10³) × (3 × 10⁴) = 6 × 10ⁿ. ¿Cuánto vale n?", "Un compañero escribió 45 × 10⁵ como notación científica. Si se escribe bien, queda 4,5 × 10ⁿ. ¿Cuánto vale n?"], "carpeta_nivel": ["aplicar", "aplicar", "aplicar", "error"], "respuestas_carpeta": [["6"], ["-4", "−4"], ["7"], ["6"]], "soluciones": {"incompleto": "6.", "solo": "7.800.000 = 7,8 × 10⁶. 0,0005 = 5 × 10⁻⁴. (3 × 10²) × (2 × 10⁵) = 6 × 10⁷.", "carpeta": ["6.", "−4.", "7.", "6: 45 × 10⁵ = 4,5 × 10⁶."]}}}, "act": {"1": [{"t": "matching", "p": "Uní cada potencia con su resultado.", "o": {"izquierda": ["(2/3)³", "(1/2)²", "(3/2)²", "(1/3)³"], "derecha": ["8/27", "1/4", "9/4", "1/27"]}, "r": {"pares": {"(2/3)³": "8/27", "(1/2)²": "1/4", "(3/2)²": "9/4", "(1/3)³": "1/27"}}, "e": "Se eleva el numerador y el denominador.", "n": "aplicar"}, {"t": "classify", "p": "¿Cuáles de estas potencias valen 1?", "o": {"elementos": ["5⁰", "7¹", "(−3)⁰", "2³"], "categorias": ["Vale 1", "No vale 1"]}, "r": {"categorias": {"5⁰": "Vale 1", "7¹": "No vale 1", "(−3)⁰": "Vale 1", "2³": "No vale 1"}}, "e": "Todo número distinto de cero elevado a 0 da 1.", "n": "analizar"}, {"t": "numeric", "p": "En 2³ × 2⁴ = 2ⁿ, ¿cuánto vale n?", "o": {}, "r": {"acepta": [7]}, "e": "Misma base: se suman los exponentes.", "n": "aplicar"}], "2": [{"t": "numeric", "p": "¿Cuánto es 2⁻³? Escribilo como decimal.", "o": {}, "r": {"acepta": [0.125]}, "e": "2⁻³ = 1/8.", "n": "aplicar"}, {"t": "matching", "p": "Uní cada potencia con su valor.", "o": {"izquierda": ["2⁻¹", "(1/2)⁻¹", "3⁻²", "10⁻²"], "derecha": ["1/2", "2", "1/9", "1/100"]}, "r": {"pares": {"2⁻¹": "1/2", "(1/2)⁻¹": "2", "3⁻²": "1/9", "10⁻²": "1/100"}}, "e": "Exponente negativo: se invierte la base.", "n": "aplicar"}, {"t": "classify", "p": "¿El resultado es mayor o menor que 1?", "o": {"elementos": ["2⁻³", "(1/2)⁻²", "(3/4)⁻¹", "5⁻¹"], "categorias": ["Mayor que 1", "Menor que 1"]}, "r": {"categorias": {"2⁻³": "Menor que 1", "(1/2)⁻²": "Mayor que 1", "(3/4)⁻¹": "Mayor que 1", "5⁻¹": "Menor que 1"}}, "e": "Si la base es mayor que 1, el exponente negativo da menos que 1.", "n": "analizar"}], "3": [{"t": "ordering", "p": "Ordená los pasos para calcular √(9/16).", "o": ["√9 / √16", "3/4", "√(9/16)"], "r": {"orden": ["√(9/16)", "√9 / √16", "3/4"]}, "e": "Se calcula la raíz arriba y abajo.", "n": "aplicar"}, {"t": "matching", "p": "Uní cada raíz con su resultado.", "o": {"izquierda": ["√(4/9)", "√(9/16)", "∛(1/8)", "√(1/25)"], "derecha": ["2/3", "3/4", "1/2", "1/5"]}, "r": {"pares": {"√(4/9)": "2/3", "√(9/16)": "3/4", "∛(1/8)": "1/2", "√(1/25)": "1/5"}}, "e": "Se calcula la raíz del numerador y la del denominador.", "n": "aplicar"}, {"t": "true_false", "p": "√(9 + 16) es igual a √9 + √16.", "o": ["Verdadero", "Falso"], "r": {"correcta": "Falso"}, "e": "√25 = 5, pero √9 + √16 = 7.", "n": "error"}], "4": [{"t": "numeric", "p": "¿Qué exponente de 10 lleva 4.500.000 = 4,5 × 10ⁿ?", "o": {}, "r": {"acepta": [6]}, "e": "La coma se corre 6 lugares.", "n": "aplicar"}, {"t": "keywords", "p": "Explicá por qué 45 × 10⁵ no está en notación científica.", "o": {"ayuda": "Escribí una frase."}, "r": {"grupos": [["entre 1 y 10", "menor que 10", "10", "uno"], ["45", "mayor", "número", "numero"]], "minimo": 1}, "e": "El número que acompaña a la potencia de 10 debe estar entre 1 y 10.", "n": "analizar"}, {"t": "multi_select", "p": "¿Cuáles están en notación científica?", "o": ["3,2 × 10⁻⁴", "45 × 10⁵", "6 × 10⁷", "0,5 × 10³"], "r": {"correctas": ["3,2 × 10⁻⁴", "6 × 10⁷"]}, "e": "El número debe estar entre 1 y 10.", "n": "aplicar"}], "5": [{"t": "multiple_choice", "p": "Relámpago. (1/2)² es…", "o": ["1/4", "1", "1/2"], "r": {"correcta": "1/4"}, "e": "Arriba y abajo al cuadrado.", "tiempo": 20, "n": "recordar"}, {"t": "numeric", "p": "Relámpago. ¿Cuánto es 2⁻²? Escribilo como decimal.", "o": {}, "r": {"acepta": [0.25]}, "e": "2⁻² = 1/4.", "tiempo": 25, "n": "recordar"}, {"t": "true_false", "p": "Relámpago. √16 es 4.", "o": ["Verdadero", "Falso"], "r": {"correcta": "Verdadero"}, "e": "4² = 16.", "tiempo": 15, "n": "recordar"}, {"t": "fill_blank", "p": "Relámpago. 10³ × 10⁴ = 10___", "o": [], "r": {"huecos": [["7"]]}, "e": "Se suman los exponentes.", "tiempo": 25, "n": "recordar"}]}, "examen": [[1, {"t": "multiple_choice", "p": "¿Cuánto es (2/3)³?", "o": ["8/27", "6/9", "2/9", "8/9"], "r": {"correcta": "8/27"}, "e": "2³ = 8 y 3³ = 27.", "n": "aplicar"}], [1, {"t": "true_false", "p": "(2/3)² es igual a 4/3.", "o": ["Verdadero", "Falso"], "r": {"correcta": "Falso"}, "e": "Se eleva arriba y abajo: es 4/9.", "n": "error"}], [1, {"t": "numeric", "p": "¿Qué exponente tiene (1/2)² × (1/2)³ escrito como una sola potencia de 1/2?", "o": {}, "r": {"acepta": [5]}, "e": "Se suman los exponentes.", "n": "aplicar"}], [2, {"t": "numeric", "p": "¿Cuánto es (1/2)⁻²?", "o": {}, "r": {"acepta": [4]}, "e": "Se invierte la base: 2².", "n": "aplicar"}], [2, {"t": "classify", "p": "¿El resultado es mayor o menor que 1?", "o": {"elementos": ["2⁻³", "(1/2)⁻²", "(3/4)⁻¹", "5⁻¹"], "categorias": ["Mayor que 1", "Menor que 1"]}, "r": {"categorias": {"2⁻³": "Menor que 1", "(1/2)⁻²": "Mayor que 1", "(3/4)⁻¹": "Mayor que 1", "5⁻¹": "Menor que 1"}}, "e": "Base mayor que 1 con exponente negativo da menos que 1.", "n": "analizar"}], [2, {"t": "keywords", "p": "Un compañero calculó 2⁻³ como −8. Explicá el error.", "o": {"ayuda": "Escribí una frase."}, "r": {"grupos": [["negativ*", "signo", "menos"], ["invert*", "inversa", "1/8", "fracción", "fraccion"]], "minimo": 1}, "e": "El exponente negativo invierte: 2⁻³ = 1/8.", "n": "error"}], [3, {"t": "ordering", "p": "Ordená los pasos para calcular √(9/16).", "o": ["√9 / √16", "3/4", "√(9/16)"], "r": {"orden": ["√(9/16)", "√9 / √16", "3/4"]}, "e": "Se calcula la raíz arriba y abajo.", "n": "aplicar"}], [3, {"t": "multiple_choice", "p": "¿Cuánto es √(9 + 16)?", "o": ["5", "7", "25", "3,5"], "r": {"correcta": "5"}, "e": "√25 = 5.", "n": "analizar"}], [3, {"t": "numeric", "p": "∛(8/27) = 2/n. ¿Cuánto vale n?", "o": {}, "r": {"acepta": [3]}, "e": "∛27 = 3.", "n": "aplicar"}], [4, {"t": "numeric", "p": "¿Qué exponente de 10 lleva 0,00032 = 3,2 × 10ⁿ?", "o": {}, "r": {"acepta": [-4]}, "e": "La coma se corre 4 lugares a la derecha.", "n": "aplicar"}], [4, {"t": "matching", "p": "Uní cada número con su notación científica.", "o": {"izquierda": ["4.500.000", "300", "0,00032", "7.800.000"], "derecha": ["4,5 × 10⁶", "3 × 10²", "3,2 × 10⁻⁴", "7,8 × 10⁶"]}, "r": {"pares": {"4.500.000": "4,5 × 10⁶", "300": "3 × 10²", "0,00032": "3,2 × 10⁻⁴", "7.800.000": "7,8 × 10⁶"}}, "e": "Se corre la coma hasta tener un número entre 1 y 10.", "n": "aplicar"}], [4, {"t": "multi_select", "p": "¿Cuáles están en notación científica?", "o": ["3,2 × 10⁻⁴", "45 × 10⁵", "6 × 10⁷", "0,5 × 10³"], "r": {"correctas": ["3,2 × 10⁻⁴", "6 × 10⁷"]}, "e": "El número debe estar entre 1 y 10.", "n": "analizar"}], [4, {"t": "short_answer", "p": "Calculá (2 × 10³) × (3 × 10⁴). ¿Qué exponente de 10 queda?", "o": {}, "r": {"acepta": ["7"]}, "e": "Se suman los exponentes: 3 + 4.", "n": "aplicar"}]]}
+{
+ "subject_id": "0b36ea19-5877-4077-a8bd-c62313d37658",
+ "tema": 3,
+ "practica": "Práctica general: potenciación y radicación con racionales",
+ "examen_titulo": "Nivel jefe: potenciación y radicación con racionales",
+ "niveles": {
+  "1": {
+   "objetivo": "Vas a calcular potencias de exponente entero con bases enteras y fraccionarias, y a usar las propiedades del producto y del cociente de potencias de igual base.",
+   "vas_a_ver": [
+    "Qué es una potencia",
+    "Potencia de exponente cero",
+    "Producto y cociente de igual base",
+    "Potencia de una potencia"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Qué es una potencia",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Potencia",
+       "texto": "Una potencia <b>a<sup>n</sup></b> es multiplicar la base <b>a</b> por sí misma <b>n</b> veces. Si la base es una fracción, se eleva el numerador y el denominador."
+      },
+      {
+       "tipo": "importante",
+       "titulo": "Idea clave",
+       "texto": "El exponente dice cuántas veces se repite la base; no se multiplica por ella."
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Ejemplos",
+     "bloques": [
+      {
+       "tipo": "tabla",
+       "titulo": "Potencias",
+       "columnas": [
+        "Potencia",
+        "Cuenta",
+        "Resultado"
+       ],
+       "filas": [
+        [
+         "2³",
+         "2 × 2 × 2",
+         "8"
+        ],
+        [
+         "(1/2)²",
+         "1/2 × 1/2",
+         "1/4"
+        ],
+        [
+         "(−2)³",
+         "(−2)(−2)(−2)",
+         "−8"
+        ],
+        [
+         "5⁰",
+         "—",
+         "1"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Mismas bases",
+     "bloques": [
+      {
+       "tipo": "ejemplo",
+       "titulo": "Resolver 2³ × 2⁴",
+       "texto": "Se suman los exponentes.",
+       "items": [
+        "Mismas bases: 2³ × 2⁴ = 2⁽³⁺⁴⁾.",
+        "2⁷ = 128.",
+        "El resultado es 128."
+       ]
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Cociente y potencia de potencia",
+     "bloques": [
+      {
+       "tipo": "ejemplo",
+       "titulo": "Resolver (1/2)⁵ ÷ (1/2)²",
+       "texto": "Se restan los exponentes.",
+       "items": [
+        "(1/2)⁵ ÷ (1/2)² = (1/2)³.",
+        "(1/2)³ = 1/8.",
+        "Y ((1/2)²)³ = (1/2)⁶: se multiplican los exponentes."
+       ]
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "Potencia de una fracción",
+    "planteo": "Calculá (2/3)³.",
+    "pasos": [
+     "Se eleva el numerador: 2³ = 8.",
+     "Se eleva el denominador: 3³ = 27.",
+     "El resultado es 8/27."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "Completá el cálculo de 3² × 3³.",
+    "pasos": [
+     "Misma base: se ___ los exponentes.",
+     "3² × 3³ = 3⁵.",
+     "3⁵ = 243."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Calculá (−1/2)³, 5⁰ y (1/3)² × (1/3). Explicá qué propiedad usaste en el último."
+   },
+   "tip": {
+    "titulo": "Mismas bases",
+    "texto": "Antes de aplicar una propiedad, fijate que las bases sean iguales: solo ahí se suman o restan los exponentes."
+   },
+   "ojo": [
+    "Multiplicar la base por el exponente: (2/3)² no es 4/3.",
+    "Sumar los exponentes con bases distintas."
+   ],
+   "resumen": [
+    {
+     "titulo": "Potencia",
+     "texto": "Base repetida n veces."
+    },
+    {
+     "titulo": "Exponente cero",
+     "texto": "Da 1."
+    },
+    {
+     "titulo": "Producto de igual base",
+     "texto": "Se suman los exponentes."
+    },
+    {
+     "titulo": "Cociente de igual base",
+     "texto": "Se restan los exponentes."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Base",
+     "significado": "Número que se repite."
+    },
+    {
+     "palabra": "Exponente",
+     "significado": "Cuántas veces se repite."
+    },
+    {
+     "palabra": "Potencia",
+     "significado": "Resultado de elevar."
+    },
+    {
+     "palabra": "Propiedad",
+     "significado": "Regla para simplificar cálculos."
+    }
+   ],
+   "carpeta": [
+    "¿Cuánto es (2/3)³? Escribilo como fracción.",
+    "¿Cuánto es (1/2)⁰?",
+    "¿Qué exponente tiene el resultado de (1/2)² × (1/2)³ escrito como potencia de 1/2?",
+    "Un compañero calculó (2/3)² como 4/3. ¿Cuál es el resultado correcto? Escribilo como fracción."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "aplicar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "8/27"
+    ],
+    [
+     "1"
+    ],
+    [
+     "5"
+    ],
+    [
+     "4/9"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "8.",
+    "solo": "(−1/2)³ = −1/8. 5⁰ = 1. (1/3)² × (1/3) = (1/3)³ = 1/27: sumé los exponentes.",
+    "carpeta": [
+     "8/27.",
+     "1.",
+     "5.",
+     "4/9: se eleva arriba y abajo."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Base y exponente",
+      "ejemplo": {
+       "motor": "potencias_explorar",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "potencias_n_x",
+       "p": {
+        "modo": "base_exp"
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Potencia",
+        "texto": "Una potencia es una forma corta de escribir una multiplicación en la que todos los factores son el mismo número, llamado base."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "El número chico de arriba es el exponente y cuenta cuántos factores hay. Con exponente uno queda la base sola, y con exponente cero el resultado es uno siempre que la base no sea cero."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "7 × 7 × 7 se escribe 7³.",
+         "(−6)² = 36, porque son dos factores.",
+         "19⁰ = 1 y 19¹ = 19."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Producto y cociente de igual base",
+      "ejemplo": {
+       "motor": "potencias_n",
+       "p": {
+        "modo": "producto"
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada cuenta con la potencia que resulta.",
+        "items": [
+         {
+          "pares": [
+           [
+            "4² × 4³",
+            "4⁵"
+           ],
+           [
+            "4⁷ ÷ 4³",
+            "4⁴"
+           ],
+           [
+            "9⁵ × 9",
+            "9⁶"
+           ],
+           [
+            "9⁸ ÷ 9⁶",
+            "9²"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "3⁴ × 3⁴",
+            "3⁸"
+           ],
+           [
+            "3⁹ ÷ 3²",
+            "3⁷"
+           ],
+           [
+            "12³ × 12²",
+            "12⁵"
+           ],
+           [
+            "12⁶ ÷ 12⁵",
+            "12¹"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Misma base",
+        "texto": "Cuando se multiplican potencias de igual base se suman los exponentes, y cuando se dividen se restan, sin tocar la base."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Las dos reglas salen de contar factores. Al multiplicar se juntan todos en una sola tira, y al dividir se van cancelando de a pares. Por eso solamente funcionan cuando la base es la misma."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "(2/5)⁴ × (2/5)³ = (2/5)⁷.",
+         "11⁹ ÷ 11⁶ = 11³.",
+         "Con 3² × 5² no se pueden sumar."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Potencia de una potencia y de una fracción",
+      "ejemplo": {
+       "motor": "fracciones",
+       "p": {
+        "modo": "potencia"
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí el resultado correcto de cada potencia.",
+        "items": [
+         {
+          "cons": "(7²)³ como una sola potencia de 7",
+          "ops": [
+           "7 elevado a 6",
+           "7 elevado a 5",
+           "7 elevado a 8"
+          ],
+          "ayuda": "Contá cuántas veces aparece el 7."
+         },
+         {
+          "cons": "(3/4)² escrito como fracción",
+          "ops": [
+           "9/16",
+           "6/8",
+           "9/4"
+          ],
+          "ayuda": "Se elevan las dos partes."
+         },
+         {
+          "cons": "(2 × 5)³",
+          "ops": [
+           "1000",
+           "30",
+           "100"
+          ],
+          "ayuda": "Podés elevar cada factor."
+         },
+         {
+          "cons": "(−5/3)² escrito como fracción",
+          "ops": [
+           "25/9",
+           "−25/9",
+           "10/6"
+          ],
+          "ayuda": "Mirá si el exponente es par."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Exponente sobre exponente",
+        "texto": "Elevar una potencia a otro exponente es repetirla varias veces, y por eso el resultado se escribe multiplicando los dos exponentes entre sí."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En una fracción el exponente alcanza al numerador y también al denominador. Lo mismo ocurre con un producto, porque cada factor queda elevado. Con una suma, en cambio, esto no se puede hacer."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "(7²)³ = 7⁶.",
+         "(3/4)² = 9/16.",
+         "(2 × 5)³ = 2³ × 5³."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Potencia",
+      "definicion": "El exponente indica cuántas veces aparece la base como factor dentro de la multiplicación que se abrevia.",
+      "ejemplo": "7³ = 343"
+     },
+     {
+      "concepto": "Producto",
+      "definicion": "Al multiplicar potencias que tienen la misma base se conserva la base y se suman sus exponentes.",
+      "ejemplo": "11² × 11⁵ = 11⁷"
+     },
+     {
+      "concepto": "Cociente",
+      "definicion": "Al dividir potencias que tienen la misma base se conserva la base y se restan sus exponentes.",
+      "ejemplo": "11⁹ ÷ 11⁶ = 11³"
+     },
+     {
+      "concepto": "Potencia de potencia",
+      "definicion": "Cuando una potencia se eleva a otro exponente se conserva la base y se multiplican los exponentes.",
+      "ejemplo": "(7²)³ = 7⁶"
+     }
+    ]
+   }
+  },
+  "2": {
+   "objetivo": "Vas a trabajar con exponentes negativos: qué significan, cómo se pasan a positivos y cómo se calculan con bases enteras y fraccionarias.",
+   "vas_a_ver": [
+    "Qué significa un exponente negativo",
+    "Pasar a exponente positivo",
+    "Bases fraccionarias",
+    "Cuentas combinadas"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Exponente negativo",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Exponente negativo",
+       "texto": "Un exponente negativo indica la <b>inversa</b>: a<sup>−n</sup> = 1 / a<sup>n</sup>. El número no se vuelve negativo; se invierte."
+      },
+      {
+       "tipo": "importante",
+       "titulo": "Idea clave",
+       "texto": "El signo menos del exponente da vuelta la base; no cambia el signo del resultado."
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Ejemplos",
+     "bloques": [
+      {
+       "tipo": "tabla",
+       "titulo": "Exponentes negativos",
+       "columnas": [
+        "Potencia",
+        "Se transforma en",
+        "Resultado"
+       ],
+       "filas": [
+        [
+         "2⁻³",
+         "1 / 2³",
+         "1/8"
+        ],
+        [
+         "10⁻²",
+         "1 / 10²",
+         "1/100"
+        ],
+        [
+         "(1/2)⁻²",
+         "(2/1)²",
+         "4"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Base fraccionaria",
+     "bloques": [
+      {
+       "tipo": "ejemplo",
+       "titulo": "Resolver (3/4)⁻¹",
+       "texto": "Se invierte la fracción.",
+       "items": [
+        "El exponente negativo invierte la base: (3/4)⁻¹ = 4/3.",
+        "Después se calcula la potencia: 4/3 elevado a 1.",
+        "El resultado es 4/3."
+       ]
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Combinadas",
+     "bloques": [
+      {
+       "tipo": "ejemplo",
+       "titulo": "Resolver 2⁻² + 1/2",
+       "texto": "Primero la potencia.",
+       "items": [
+        "2⁻² = 1/2² = 1/4.",
+        "1/4 + 1/2 = 1/4 + 2/4.",
+        "El resultado es 3/4."
+       ]
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "Pasar a positivo",
+    "planteo": "Calculá (1/2)⁻³.",
+    "pasos": [
+     "Se invierte la base: (1/2)⁻³ = 2³.",
+     "2³ = 8.",
+     "El resultado es 8."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "Completá 5⁻².",
+    "pasos": [
+     "5⁻² = 1 / ___ .",
+     "5² = 25.",
+     "5⁻² = 1/25."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Calculá 3⁻², (2/3)⁻² y 4⁻¹ + 1/2. Contá qué hiciste con cada exponente negativo."
+   },
+   "tip": {
+    "titulo": "No cambia el signo",
+    "texto": "Un exponente negativo no vuelve negativo al resultado: da vuelta la base. 2⁻³ vale 1/8, no −8."
+   },
+   "ojo": [
+    "Creer que 2⁻³ = −8.",
+    "Invertir la base pero olvidarse de elevarla al exponente."
+   ],
+   "resumen": [
+    {
+     "titulo": "Exponente negativo",
+     "texto": "Inversa de la potencia positiva."
+    },
+    {
+     "titulo": "a⁻ⁿ",
+     "texto": "Es 1 / aⁿ."
+    },
+    {
+     "titulo": "(a/b)⁻ⁿ",
+     "texto": "Es (b/a)ⁿ."
+    },
+    {
+     "titulo": "Signo",
+     "texto": "No cambia el signo del resultado."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Inversa",
+     "significado": "La fracción dada vuelta."
+    },
+    {
+     "palabra": "Recíproco",
+     "significado": "Otro nombre de la inversa."
+    },
+    {
+     "palabra": "Exponente negativo",
+     "significado": "Indica invertir la base."
+    },
+    {
+     "palabra": "Simplificar",
+     "significado": "Reducir una fracción."
+    }
+   ],
+   "carpeta": [
+    "¿Cuánto es 2⁻³? Escribilo como fracción.",
+    "¿Cuánto es (1/2)⁻²?",
+    "¿Cuánto es (3/4)⁻¹? Escribilo como fracción.",
+    "Un compañero calculó 2⁻³ como −8. ¿Cuál es el resultado correcto? Escribilo como fracción."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "aplicar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "1/8"
+    ],
+    [
+     "4"
+    ],
+    [
+     "4/3"
+    ],
+    [
+     "1/8"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "4.",
+    "solo": "3⁻² = 1/9. (2/3)⁻² = 9/4. 4⁻¹ + 1/2 = 1/4 + 2/4 = 3/4.",
+    "carpeta": [
+     "1/8.",
+     "4.",
+     "4/3.",
+     "1/8: el exponente negativo invierte."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Dar vuelta la base",
+      "ejemplo": {
+       "motor": "racionales",
+       "p": {
+        "modo": "exp_neg"
+       }
+      },
+      "ejercicio": {
+       "motor": "racionales_x",
+       "p": {
+        "modo": "exp_neg"
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Exponente negativo",
+        "texto": "Un exponente negativo pide escribir la inversa de la base y después elevarla al mismo número, pero ya con signo positivo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La inversa de una fracción se arma intercambiando numerador y denominador. Un entero se piensa con un uno debajo, así que su inversa es uno sobre ese número. La base nunca puede ser cero."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "(2/7)⁻² = (7/2)² = 49/4.",
+         "6⁻² = (1/6)² = 1/36.",
+         "El menos no pasa al resultado."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "De dónde sale la regla",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Bajando el exponente de la base 5",
+          "cols": [
+           "Potencia",
+           "Cómo sale",
+           "Valor"
+          ],
+          "filas": [
+           [
+            "5²",
+            "5 × 5",
+            "25"
+           ],
+           [
+            "5¹",
+            "25 ÷ 5",
+            "5"
+           ],
+           [
+            "5⁰",
+            "5 ÷ 5",
+            "1"
+           ],
+           [
+            "5⁻¹",
+            "1 ÷ 5",
+            "1/5"
+           ],
+           [
+            "5⁻²",
+            "1/5 ÷ 5",
+            "1/25"
+           ]
+          ],
+          "cierre": "Cada renglón es el anterior dividido por 5."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada potencia con la fracción que vale lo mismo.",
+        "items": [
+         {
+          "pares": [
+           [
+            "4⁻²",
+            "1/16"
+           ],
+           [
+            "7⁻¹",
+            "1/7"
+           ],
+           [
+            "3⁻³",
+            "1/27"
+           ],
+           [
+            "10⁻³",
+            "1/1000"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "9⁻¹",
+            "1/9"
+           ],
+           [
+            "2⁻⁵",
+            "1/32"
+           ],
+           [
+            "6⁻²",
+            "1/36"
+           ],
+           [
+            "5⁻³",
+            "1/125"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Un patrón que sigue",
+        "texto": "Cada vez que el exponente baja una unidad, el valor de la potencia se divide por la base, incluso después de pasar el cero."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Por eso los exponentes negativos no son un invento aparte, sino que continúan la misma lista. También así se entiende que el exponente cero valga uno: es la base dividida por sí misma."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "De 5¹ a 5⁰ se divide por 5.",
+         "De 5⁰ a 5⁻¹ se vuelve a dividir.",
+         "Los valores se achican, pero siguen positivos."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Cuentas con exponente negativo",
+      "ejemplo": {
+       "motor": "cuenta_renglones",
+       "p": {
+        "items": [
+         {
+          "nombre": "5⁻¹ + 3/10",
+          "pasos": [
+           {
+            "c": "[5⁻¹] + 3/10",
+            "t": "Primero se resuelve la potencia. El exponente −1 pide invertir la base: la inversa de 5 es 1/5."
+           },
+           {
+            "c": "[1/5] + 3/10",
+            "t": "Para sumar hacen falta denominadores iguales. 10 es 5 × 2, así que multiplicamos por 2 arriba y abajo: 1/5 = 2/10."
+           },
+           {
+            "c": "[2/10 + 3/10]",
+            "t": "Con el mismo denominador se suman los numeradores, 2 + 3 = 5, y el 10 se mantiene."
+           },
+           {
+            "c": "[5/10]",
+            "t": "Arriba y abajo se pueden dividir por 5: 5 ÷ 5 = 1 y 10 ÷ 5 = 2."
+           },
+           {
+            "c": "1/2",
+            "t": "El resultado es un medio."
+           }
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená las líneas de la resolución, de la primera a la última.",
+        "items": [
+         {
+          "lista": [
+           "(3/2)⁻² + 5/9",
+           "(2/3)² + 5/9",
+           "4/9 + 5/9",
+           "1"
+          ]
+         },
+         {
+          "lista": [
+           "6 × 4⁻¹ − 1/2",
+           "6 × 1/4 − 1/2",
+           "3/2 − 1/2",
+           "1"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Primero la potencia",
+        "texto": "En una cuenta combinada, cada potencia con exponente negativo se convierte antes en una fracción, y después se respeta la jerarquía habitual."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Conviene reescribir una sola cosa en cada renglón, para ver con claridad qué cambió. Cuando todas las potencias quedan como fracciones, la cuenta se resuelve igual que las que ya conocés."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "3⁻¹ + 1/6 = 2/6 + 1/6.",
+         "8 × 2⁻² = 8 × 1/4 = 2.",
+         "La potencia va antes que el producto."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Inversa",
+      "definicion": "Un exponente negativo indica que hay que invertir la base y elevarla al mismo exponente pero positivo.",
+      "ejemplo": "(2/7)⁻² = 49/4"
+     },
+     {
+      "concepto": "Signo",
+      "definicion": "El signo menos que está en el exponente no convierte en negativo el resultado de la potencia.",
+      "ejemplo": "6⁻² = 1/36"
+     },
+     {
+      "concepto": "Patrón",
+      "definicion": "Cada vez que el exponente disminuye una unidad, el valor anterior de la potencia se divide por la base.",
+      "ejemplo": "5⁰ = 1 y 5⁻¹ = 1/5"
+     },
+     {
+      "concepto": "Combinadas",
+      "definicion": "Primero se transforma cada potencia en una fracción y recién después se resuelven las demás operaciones.",
+      "ejemplo": "8 × 2⁻² = 2"
+     }
+    ]
+   }
+  },
+  "3": {
+   "objetivo": "Vas a calcular raíces de números y de fracciones, y a usar las propiedades de la radicación con productos y cocientes.",
+   "vas_a_ver": [
+    "Raíz como operación inversa",
+    "Raíz de una fracción",
+    "Raíz de un producto",
+    "Lo que no se puede separar"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Raíz y potencia",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Radicación",
+       "texto": "La raíz es la operación <b>inversa</b> de la potencia: √25 = 5 porque 5² = 25, y ∛8 = 2 porque 2³ = 8."
+      },
+      {
+       "tipo": "importante",
+       "titulo": "Idea clave",
+       "texto": "Para saber una raíz, preguntá qué número elevado al índice da el resultado."
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Raíz de una fracción",
+     "bloques": [
+      {
+       "tipo": "tabla",
+       "titulo": "Raíces de fracciones",
+       "columnas": [
+        "Raíz",
+        "Cuenta",
+        "Resultado"
+       ],
+       "filas": [
+        [
+         "√(9/16)",
+         "√9 / √16",
+         "3/4"
+        ],
+        [
+         "√(1/25)",
+         "√1 / √25",
+         "1/5"
+        ],
+        [
+         "∛(8/27)",
+         "∛8 / ∛27",
+         "2/3"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Producto",
+     "bloques": [
+      {
+       "tipo": "ejemplo",
+       "titulo": "Resolver √4 × √9",
+       "texto": "Se puede juntar en una sola raíz.",
+       "items": [
+        "√4 = 2 y √9 = 3.",
+        "2 × 3 = 6.",
+        "También √36 = 6: la raíz del producto es el producto de las raíces."
+       ]
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Suma",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "La raíz <b>no se distribuye en la suma</b>: √(9 + 16) = √25 = 5, y en cambio √9 + √16 = 3 + 4 = 7. Son distintos."
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "Raíz de fracción",
+    "planteo": "Calculá √(9/16).",
+    "pasos": [
+     "Se calcula la raíz del numerador: √9 = 3.",
+     "Se calcula la raíz del denominador: √16 = 4.",
+     "El resultado es 3/4."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "Completá ∛(8/27).",
+    "pasos": [
+     "∛8 = 2 porque 2³ = ___ .",
+     "∛27 = 3.",
+     "∛(8/27) = 2/3."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Calculá √(1/25), √4 × √9 y √(9 + 16). Explicá por qué el último no se separa."
+   },
+   "tip": {
+    "titulo": "Producto sí, suma no",
+    "texto": "La raíz se reparte en el producto y en el cociente, pero no en la suma ni en la resta."
+   },
+   "ojo": [
+    "Separar la raíz en una suma: √(9 + 16) no es √9 + √16.",
+    "Confundir √(9/16) con 9/4."
+   ],
+   "resumen": [
+    {
+     "titulo": "Raíz",
+     "texto": "Inversa de la potencia."
+    },
+    {
+     "titulo": "Raíz de fracción",
+     "texto": "Raíz arriba y raíz abajo."
+    },
+    {
+     "titulo": "Raíz de producto",
+     "texto": "Producto de las raíces."
+    },
+    {
+     "titulo": "Suma",
+     "texto": "La raíz no se reparte."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Radicando",
+     "significado": "Número bajo la raíz."
+    },
+    {
+     "palabra": "Índice",
+     "significado": "Dice qué raíz es."
+    },
+    {
+     "palabra": "Raíz cuadrada",
+     "significado": "Índice 2."
+    },
+    {
+     "palabra": "Raíz cúbica",
+     "significado": "Índice 3."
+    }
+   ],
+   "carpeta": [
+    "¿Cuánto es √(9/16)? Escribilo como fracción.",
+    "¿Cuánto es ∛(8/27)? Escribilo como fracción.",
+    "¿Cuánto es √4 × √9?",
+    "Un compañero calculó √(9 + 16) como √9 + √16 = 7. ¿Cuál es el resultado correcto?"
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "aplicar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "3/4"
+    ],
+    [
+     "2/3"
+    ],
+    [
+     "6"
+    ],
+    [
+     "5"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "3.",
+    "solo": "√(1/25) = 1/5. √4 × √9 = 6. √(9 + 16) = √25 = 5: la raíz no se reparte en la suma.",
+    "carpeta": [
+     "3/4.",
+     "2/3.",
+     "6.",
+     "5: la raíz no se reparte en la suma."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "La operación que deshace la potencia",
+      "ejemplo": {
+       "motor": "raiz_explorar",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "potencias_n_x",
+       "p": {
+        "modo": "raiz_cubica"
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Raíz",
+        "texto": "La raíz de un número es el valor que, elevado al índice indicado, vuelve a dar el número que está escrito debajo del signo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En la raíz cuadrada el índice es dos y no hace falta escribirlo. En la raíz cúbica, en cambio, el índice es el número tres. Una raíz cuadrada se toma siempre positiva, y la cúbica de un número negativo da un resultado negativo."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "√121 = 11, porque 11² = 121.",
+         "∛64 = 4, porque 4³ = 64.",
+         "∛(−125) = −5."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Raíces de fracciones",
+      "ejemplo": {
+       "motor": "racionales",
+       "p": {
+        "modo": "raiz_frac"
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí el valor de cada raíz.",
+        "items": [
+         {
+          "cons": "√(49/100)",
+          "ops": [
+           "7/10",
+           "49/10",
+           "7/50"
+          ],
+          "ayuda": "Buscá la raíz arriba y abajo."
+         },
+         {
+          "cons": "∛(1/64)",
+          "ops": [
+           "1/4",
+           "1/8",
+           "1/32"
+          ],
+          "ayuda": "¿Qué número al cubo da 64?"
+         },
+         {
+          "cons": "√(121/36)",
+          "ops": [
+           "11/6",
+           "121/6",
+           "11/18"
+          ],
+          "ayuda": "Son dos cuadrados conocidos."
+         },
+         {
+          "cons": "∛(−27/125)",
+          "ops": [
+           "−3/5",
+           "3/5",
+           "−9/25"
+          ],
+          "ayuda": "El índice impar conserva el signo."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Arriba y abajo",
+        "texto": "Para calcular la raíz de una fracción se saca la raíz del numerador y la raíz del denominador, usando en las dos el mismo índice."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Se comprueba elevando el resultado: tiene que volver a aparecer la fracción de partida. Si la fracción se puede simplificar antes, conviene hacerlo, porque a veces recién entonces aparecen cuadrados conocidos."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "√(49/100) = 7/10.",
+         "√(18/50) = √(9/25) = 3/5.",
+         "Control: (3/5)² = 9/25."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Qué se puede separar",
+      "ejemplo": {
+       "motor": "cuenta_renglones",
+       "p": {
+        "items": [
+         {
+          "nombre": "√(100 − 64) · hay una resta",
+          "pasos": [
+           {
+            "c": "√([100 − 64])",
+            "t": "Debajo de la raíz hay una resta, así que no se separa. Primero se resta: 100 − 64 = 36."
+           },
+           {
+            "c": "[√36]",
+            "t": "Ahora se busca qué número multiplicado por sí mismo da 36. Es 6, porque 6 × 6 = 36."
+           },
+           {
+            "c": "6",
+            "t": "Separando mal quedaba √100 − √64 = 10 − 8 = 2, que no es lo mismo."
+           }
+          ]
+         },
+         {
+          "nombre": "√(25 × 4) · hay un producto",
+          "pasos": [
+           {
+            "c": "[√(25 × 4)]",
+            "t": "Debajo hay una multiplicación, así que la raíz se puede repartir en las dos partes."
+           },
+           {
+            "c": "[√25] × [√4]",
+            "t": "√25 = 5 porque 5 × 5 = 25, y √4 = 2 porque 2 × 2 = 4."
+           },
+           {
+            "c": "[5 × 2]",
+            "t": "Se multiplican los dos resultados."
+           },
+           {
+            "c": "10",
+            "t": "Control: 25 × 4 = 100, y √100 = 10."
+           }
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿La igualdad está bien separada?",
+        "items": [
+         [
+          "√(25 × 4) = √25 × √4",
+          0
+         ],
+         [
+          "√(81 ÷ 9) = √81 ÷ √9",
+          0
+         ],
+         [
+          "√(36 + 64) = √36 + √64",
+          1
+         ],
+         [
+          "√(169 − 25) = √169 − √25",
+          1
+         ],
+         [
+          "∛(8 × 27) = ∛8 × ∛27",
+          0
+         ],
+         [
+          "√(1 + 49) = √1 + √49",
+          1
+         ]
+        ],
+        "cajas": [
+         "Está bien",
+         "Está mal"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Producto sí, suma no",
+        "texto": "La raíz se puede repartir cuando debajo hay una multiplicación o una división, pero no cuando hay una suma o una resta."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Alcanza con probar las dos maneras con números conocidos para ver que dan distinto. Si debajo del signo hay una suma o una resta, primero se resuelve esa cuenta y después se saca la raíz."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "√(25 × 4) = 5 × 2 = 10.",
+         "√(100 − 64) = √36 = 6.",
+         "En cambio 10 − 8 = 2."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Raíz",
+      "definicion": "Calcular una raíz es buscar qué número elevado al índice da el valor que está debajo del signo.",
+      "ejemplo": "∛64 = 4"
+     },
+     {
+      "concepto": "Fracción",
+      "definicion": "La raíz de una fracción se calcula sacando por separado la raíz del numerador y la del denominador.",
+      "ejemplo": "√(49/100) = 7/10"
+     },
+     {
+      "concepto": "Producto",
+      "definicion": "La raíz de una multiplicación es igual a la multiplicación de las raíces de cada uno de los factores.",
+      "ejemplo": "√(25 × 4) = 10"
+     },
+     {
+      "concepto": "Suma y resta",
+      "definicion": "Cuando debajo de la raíz hay una suma o una resta, primero se resuelve esa cuenta completa.",
+      "ejemplo": "√(100 − 64) = 6"
+     }
+    ]
+   }
+  },
+  "4": {
+   "objetivo": "Vas a escribir números muy grandes y muy pequeños en notación científica, a pasarlos a forma decimal y a operar con ellos.",
+   "vas_a_ver": [
+    "Escribir en notación científica",
+    "Pasar a forma decimal",
+    "Multiplicar con potencias de 10",
+    "Comparar y ordenar"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Notación científica",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Notación científica",
+       "texto": "Un número está en notación científica si se escribe <b>a × 10<sup>n</sup></b>, con 1 ≤ a &lt; 10 y n entero."
+      },
+      {
+       "tipo": "importante",
+       "titulo": "Idea clave",
+       "texto": "El exponente cuenta cuántos lugares se corre la coma: positivo para números grandes, negativo para chicos."
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Ejemplos",
+     "bloques": [
+      {
+       "tipo": "tabla",
+       "titulo": "Notación científica",
+       "columnas": [
+        "Número",
+        "Notación científica"
+       ],
+       "filas": [
+        [
+         "4.500.000",
+         "4,5 × 10⁶"
+        ],
+        [
+         "0,00032",
+         "3,2 × 10⁻⁴"
+        ],
+        [
+         "300",
+         "3 × 10²"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Producto",
+     "bloques": [
+      {
+       "tipo": "ejemplo",
+       "titulo": "Resolver (2 × 10³) × (3 × 10⁴)",
+       "texto": "Se multiplican los números y se suman los exponentes.",
+       "items": [
+        "2 × 3 = 6.",
+        "10³ × 10⁴ = 10⁷.",
+        "El resultado es 6 × 10⁷."
+       ]
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Ajustar el resultado",
+     "bloques": [
+      {
+       "tipo": "ejemplo",
+       "titulo": "Resolver (5 × 10²) × (4 × 10³)",
+       "texto": "Puede salir un número mayor que 10.",
+       "items": [
+        "5 × 4 = 20 y 10² × 10³ = 10⁵.",
+        "20 × 10⁵ no está en notación científica.",
+        "Se ajusta a 2 × 10⁶."
+       ]
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "Pasar a notación",
+    "planteo": "Escribí 4.500.000 en notación científica.",
+    "pasos": [
+     "Se corre la coma hasta tener un número entre 1 y 10: 4,5.",
+     "La coma se corrió 6 lugares.",
+     "4.500.000 = 4,5 × 10⁶."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "Completá 0,00032.",
+    "pasos": [
+     "Se corre la coma hasta tener 3,2.",
+     "La coma se corrió ___ lugares a la derecha.",
+     "0,00032 = 3,2 × 10⁻⁴."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Escribí 7.800.000 y 0,0005 en notación científica, y calculá (3 × 10²) × (2 × 10⁵)."
+   },
+   "tip": {
+    "titulo": "Entre 1 y 10",
+    "texto": "El número que acompaña a la potencia de 10 siempre está entre 1 y 10. Si queda 20 o 0,5, hay que ajustar."
+   },
+   "ojo": [
+    "Escribir 45 × 10⁵ y creer que ya está en notación científica.",
+    "Poner el exponente negativo en números grandes."
+   ],
+   "resumen": [
+    {
+     "titulo": "Formato",
+     "texto": "a × 10ⁿ, con a entre 1 y 10."
+    },
+    {
+     "titulo": "Grandes",
+     "texto": "Exponente positivo."
+    },
+    {
+     "titulo": "Chicos",
+     "texto": "Exponente negativo."
+    },
+    {
+     "titulo": "Producto",
+     "texto": "Se multiplican los números y se suman los exponentes."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Notación científica",
+     "significado": "Forma abreviada de escribir cifras extremas."
+    },
+    {
+     "palabra": "Orden de magnitud",
+     "significado": "La potencia de 10 del número."
+    },
+    {
+     "palabra": "Exponente",
+     "significado": "Lugares que se corre la coma."
+    },
+    {
+     "palabra": "Mantisa",
+     "significado": "El número entre 1 y 10."
+    }
+   ],
+   "carpeta": [
+    "4.500.000 = 4,5 × 10ⁿ. ¿Cuánto vale n?",
+    "0,00032 = 3,2 × 10ⁿ. ¿Cuánto vale n?",
+    "(2 × 10³) × (3 × 10⁴) = 6 × 10ⁿ. ¿Cuánto vale n?",
+    "Un compañero escribió 45 × 10⁵ como notación científica. Si se escribe bien, queda 4,5 × 10ⁿ. ¿Cuánto vale n?"
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "aplicar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "6"
+    ],
+    [
+     "-4",
+     "−4"
+    ],
+    [
+     "7"
+    ],
+    [
+     "6"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "6.",
+    "solo": "7.800.000 = 7,8 × 10⁶. 0,0005 = 5 × 10⁻⁴. (3 × 10²) × (2 × 10⁵) = 6 × 10⁷.",
+    "carpeta": [
+     "6.",
+     "−4.",
+     "7.",
+     "6: 45 × 10⁵ = 4,5 × 10⁶."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Escribir en notación científica",
+      "ejemplo": {
+       "motor": "notacion_cientifica",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "notacion",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Notación científica",
+        "texto": "Es una manera de escribir un número como un valor entre uno y diez, sin llegar al diez, multiplicado por una potencia de diez."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Sirve para trabajar con cantidades enormes o diminutas sin llenar la hoja de ceros. Se corre la coma hasta que quede una sola cifra distinta de cero adelante, y se cuentan los lugares que se movió."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "93.000.000 = 9,3 × 10⁷.",
+         "0,000058 = 5,8 × 10⁻⁵.",
+         "12 × 10³ todavía no está bien."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Volver a la forma común",
+      "ejemplo": {
+       "motor": "potencias10",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "potencias10_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Potencias de diez",
+        "texto": "Multiplicar por una potencia de diez corre la coma hacia la derecha, y usar un exponente negativo la corre hacia la izquierda."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "El exponente dice exactamente cuántos lugares se mueve la coma. Cuando se acaban las cifras se completa con ceros. Un exponente positivo agranda el número y uno negativo lo achica, sin volverlo negativo."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "7,2 × 10⁴ = 72.000.",
+         "6,1 × 10⁻³ = 0,0061.",
+         "10⁻² es lo mismo que 0,01."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Multiplicar y ajustar",
+      "ejemplo": {
+       "motor": "cuenta_renglones",
+       "p": {
+        "items": [
+         {
+          "nombre": "(7 × 10⁵) × (8 × 10⁻²)",
+          "pasos": [
+           {
+            "c": "7 × 10⁵ × 8 × 10⁻²",
+            "t": "Es todo una multiplicación, así que se puede cambiar el orden: los números de adelante juntos y las potencias de diez juntas."
+           },
+           {
+            "c": "[7 × 8] × 10⁵ × 10⁻²",
+            "t": "Primero los números de adelante: 7 × 8 = 56."
+           },
+           {
+            "c": "56 × [10⁵ × 10⁻²]",
+            "t": "Las dos potencias tienen base 10: se suman los exponentes, 5 + (−2) = 3."
+           },
+           {
+            "c": "[56] × 10³",
+            "t": "56 no puede quedar adelante, porque tiene que ser menor que 10. Se escribe 56 = 5,6 × 10."
+           },
+           {
+            "c": "5,6 × [10 × 10³]",
+            "t": "Ese 10 tiene exponente 1 y se junta con 10³: 1 + 3 = 4."
+           },
+           {
+            "c": "5,6 × 10⁴",
+            "t": "Ya está en notación científica."
+           }
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí el resultado escrito en notación científica.",
+        "items": [
+         {
+          "cons": "(3 × 10⁶) × (2 × 10²)",
+          "ops": [
+           "6 × 10⁸",
+           "6 × 10¹²",
+           "5 × 10⁸"
+          ],
+          "ayuda": "Los exponentes se suman."
+         },
+         {
+          "cons": "(5 × 10⁴) × (6 × 10³)",
+          "ops": [
+           "3 × 10⁸",
+           "30 × 10⁷",
+           "3 × 10⁷"
+          ],
+          "ayuda": "Revisá si el primer número pasa de 10."
+         },
+         {
+          "cons": "(9 × 10⁷) ÷ (3 × 10²)",
+          "ops": [
+           "3 × 10⁵",
+           "3 × 10⁹",
+           "6 × 10⁵"
+          ],
+          "ayuda": "Al dividir, los exponentes se restan."
+         },
+         {
+          "cons": "(2 × 10⁻⁵) × (4 × 10⁸)",
+          "ops": [
+           "8 × 10³",
+           "8 × 10⁻⁴⁰",
+           "8 × 10¹³"
+          ],
+          "ayuda": "Sumá teniendo en cuenta el signo."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Dos cuentas separadas",
+        "texto": "Para multiplicar en notación científica se operan por un lado los números de adelante y por el otro las potencias de diez."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Al terminar hay que revisar el primer número. Si llegó a diez o lo superó, o si quedó menor que uno, se corre la coma y se corrige el exponente para que la cantidad no cambie."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "56 × 10³ = 5,6 × 10⁴.",
+         "0,4 × 10⁶ = 4 × 10⁵.",
+         "La cantidad es la misma antes y después."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Formato",
+      "definicion": "El número de adelante tiene que ser mayor o igual que uno y menor que diez, siempre por una potencia.",
+      "ejemplo": "9,3 × 10⁷"
+     },
+     {
+      "concepto": "Exponente",
+      "definicion": "El exponente es positivo para cantidades grandes y negativo para cantidades menores que una unidad entera.",
+      "ejemplo": "5,8 × 10⁻⁵"
+     },
+     {
+      "concepto": "Vuelta",
+      "definicion": "Para volver a la forma común se corre la coma tantos lugares como indica el exponente de diez.",
+      "ejemplo": "7,2 × 10⁴ = 72.000"
+     },
+     {
+      "concepto": "Ajuste",
+      "definicion": "Si el número de adelante queda fuera del intervalo permitido, se corre la coma y se corrige el exponente.",
+      "ejemplo": "56 × 10³ = 5,6 × 10⁴"
+     }
+    ]
+   }
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "tap_text",
+    "p": "[[error]] Para saber cuántos cubitos hay en una torre, Ailén calculó 4³. Tocá la línea que tiene el error.",
+    "o": {
+     "segmentos": [
+      "La base es 4 y el exponente es 3",
+      "Tengo que usar tres veces el 4",
+      "Entonces hago 4 × 3 = 12",
+      "Hay 12 cubitos"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "El exponente 3 no se multiplica por la base: dice cuántas veces se usa el 4 como factor. 4 × 4 = 16 y 16 × 4 = 64 cubitos.",
+    "n": "error"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Uní cada cuenta con la potencia única que le corresponde.",
+    "o": {
+     "izquierda": [
+      "6² × 6⁵",
+      "6⁹ ÷ 6⁵",
+      "(6²)⁵",
+      "6³ × 6⁵"
+     ],
+     "derecha": [
+      "6¹⁰",
+      "6⁷",
+      "6⁸",
+      "6⁴"
+     ]
+    },
+    "r": {
+     "pares": {
+      "6² × 6⁵": "6⁷",
+      "6⁹ ÷ 6⁵": "6⁴",
+      "(6²)⁵": "6¹⁰",
+      "6³ × 6⁵": "6⁸"
+     }
+    },
+    "e": "En 6² × 6⁵ se juntan 2 + 5 = 7 factores: 6⁷. En 6⁹ ÷ 6⁵ se cancelan 5 y quedan 9 − 5 = 4: 6⁴. (6²)⁵ repite 2 factores 5 veces: 2 × 5 = 10. En 6³ × 6⁵ se suma 3 + 5 = 8.",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "Un juego reparte fichas en (2⁶ ÷ 2⁴) × 2³ casilleros. ¿Cuántos casilleros son?",
+    "o": {},
+    "r": {
+     "acepta": [
+      32
+     ]
+    },
+    "e": "Primero el paréntesis: al dividir se restan los exponentes, 6 − 4 = 2, y queda 2². Después se multiplica por 2³: se suman, 2 + 3 = 5. 2⁵ = 2 × 2 × 2 × 2 × 2 = 32.",
+    "n": "aplicar"
+   },
+   {
+    "t": "short_answer",
+    "p": "El vidrio de un acuario cúbico tiene aristas de 3/4 de metro. Escribí como fracción su volumen, (3/4)³.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "27/64"
+     ]
+    },
+    "e": "(3/4)³ es 3/4 usado tres veces como factor. Arriba: 3 × 3 × 3 = 27. Abajo: 4 × 4 × 4 = 64. Queda 27/64.",
+    "n": "aplicar"
+   }
+  ],
+  "2": [
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] Tres chicos calcularon 5⁻² para una planilla. ¿Quién lo hizo bien?",
+    "o": [
+     "Pau: | multiplicó 5 por −2 | −10",
+     "Toto: | puso el signo adelante | −25",
+     "Mía: | invirtió y elevó | 1/25"
+    ],
+    "r": {
+     "correcta": "Mía: | invirtió y elevó | 1/25"
+    },
+    "e": "El exponente −2 pide invertir la base y elevarla a 2. La inversa de 5 es 1/5, y 1/5 × 1/5 = 1/25.",
+    "n": "error"
+   },
+   {
+    "t": "classify",
+    "p": "[[balanza]] Sin usar calculadora, ubicá cada potencia según si vale más o menos que 1.",
+    "o": {
+     "elementos": [
+      "(1/5)⁻²",
+      "(8/3)⁻¹",
+      "(2/9)⁻¹",
+      "7⁻²"
+     ],
+     "categorias": [
+      "Más que 1",
+      "Menos que 1"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "(1/5)⁻²": "Más que 1",
+      "(2/9)⁻¹": "Más que 1",
+      "7⁻²": "Menos que 1",
+      "(8/3)⁻¹": "Menos que 1"
+     }
+    },
+    "e": "(1/5)⁻² se invierte: 5 × 5 = 25, más que 1. (2/9)⁻¹ se invierte: 9/2 = 4,5, más que 1. 7⁻² = 1/(7 × 7) = 1/49, menos que 1. (8/3)⁻¹ = 3/8, menos que 1 porque 3 es menor que 8.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] Completá: (4/5)⁻² = (___ /4)² = ___ /16",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "5"
+      ],
+      [
+       "25"
+      ]
+     ]
+    },
+    "e": "El exponente negativo invierte 4/5: queda 5/4 con exponente 2. Arriba 5 × 5 = 25 y abajo 4 × 4 = 16.",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "En un concurso hay que dar el valor de 12 × 2⁻³. ¿Qué número es? Podés escribirlo con coma.",
+    "o": {},
+    "r": {
+     "acepta": [
+      1.5
+     ]
+    },
+    "e": "Primero la potencia: 2⁻³ es 1/2 usado tres veces, o sea 1/8. Después 12 × 1/8 = 12/8, y 12 ÷ 8 = 1,5.",
+    "n": "aplicar"
+   }
+  ],
+  "3": [
+   {
+    "t": "numeric",
+    "p": "Una huerta cuadrada ocupa 196 metros cuadrados. ¿Cuántos metros mide cada lado?",
+    "o": {},
+    "r": {
+     "acepta": [
+      14
+     ]
+    },
+    "e": "El lado multiplicado por sí mismo tiene que dar el área, así que se calcula √196. Como 14 × 14 = 196, cada lado mide 14 metros.",
+    "n": "aplicar"
+   },
+   {
+    "t": "short_answer",
+    "p": "Un panel cuadrado tiene un área de 25/64 de metro cuadrado. Escribí como fracción cuánto mide su lado.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "5/8"
+     ]
+    },
+    "e": "El lado es √(25/64). Arriba √25 = 5, porque 5 × 5 = 25. Abajo √64 = 8, porque 8 × 8 = 64. Queda 5/8.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Simón calculó √(144 + 25) para medir un cable. Tocá la línea que tiene el error.",
+    "o": {
+     "segmentos": [
+      "Tengo que calcular √(144 + 25)",
+      "Separo: √144 + √25",
+      "Eso da 12 + 5",
+      "El cable mide 17"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "La raíz no se separa cuando adentro hay una suma. Primero se suma: 144 + 25 = 169. Después √169 = 13, porque 13 × 13 = 169. Separando daba 17, que está mal.",
+    "n": "error"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Uní cada raíz con su valor.",
+    "o": {
+     "izquierda": [
+      "√(4 × 81)",
+      "∛216",
+      "√(400 ÷ 16)",
+      "√(225 − 144)"
+     ],
+     "derecha": [
+      "9",
+      "5",
+      "6",
+      "18"
+     ]
+    },
+    "r": {
+     "pares": {
+      "√(4 × 81)": "18",
+      "∛216": "6",
+      "√(400 ÷ 16)": "5",
+      "√(225 − 144)": "9"
+     }
+    },
+    "e": "√(4 × 81) = √4 × √81 = 2 × 9 = 18. ∛216 = 6, porque 6 × 6 × 6 = 216. √(400 ÷ 16) = 20 ÷ 4 = 5. En √(225 − 144) primero se resta, da 81, y √81 = 9.",
+    "n": "aplicar"
+   }
+  ],
+  "4": [
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Un museo ordena cuatro longitudes en metros para una muestra. Ordenalas de la más chica a la más grande.",
+    "o": [
+     "8 × 10⁻⁴",
+     "2,5 × 10⁻⁶",
+     "1,2 × 10²",
+     "3 × 10⁵"
+    ],
+    "r": {
+     "orden": [
+      "2,5 × 10⁻⁶",
+      "8 × 10⁻⁴",
+      "1,2 × 10²",
+      "3 × 10⁵"
+     ]
+    },
+    "e": "Los números de adelante están todos entre 1 y 10, así que se comparan los exponentes de diez: −6, −4, 2 y 5. A mayor exponente, mayor longitud.",
+    "n": "analizar"
+   },
+   {
+    "t": "multi_select",
+    "p": "[[chequeo]] Marcá TODOS los números que ya están escritos en notación científica.",
+    "o": [
+     "4,7 × 10⁵",
+     "9 × 10⁻³",
+     "47 × 10⁴",
+     "1,06 × 10⁸",
+     "0,47 × 10⁶"
+    ],
+    "r": {
+     "correctas": [
+      "4,7 × 10⁵",
+      "9 × 10⁻³",
+      "1,06 × 10⁸"
+     ]
+    },
+    "e": "El número de adelante tiene que ser 1 o más y menor que 10. 4,7, 9 y 1,06 cumplen. 47 se pasa de 10 y 0,47 es menor que 1.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "Una bacteria mide 0,0000023 metros. En notación científica es 2,3 × 10 elevado a ___ .",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "−6",
+       "-6"
+      ]
+     ]
+    },
+    "e": "Se corre la coma hasta que quede 2,3: son 6 lugares. Como 0,0000023 es menor que 1, el exponente es negativo: −6.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "Un satélite recorre (8 × 10³) metros por segundo durante 5 × 10² segundos. ¿Cuántos metros recorre?",
+    "o": [
+     "4 × 10⁵",
+     "4 × 10⁶",
+     "40 × 10⁶",
+     "13 × 10⁵"
+    ],
+    "r": {
+     "correcta": "4 × 10⁶"
+    },
+    "e": "Los metros son velocidad por tiempo. Números: 8 × 5 = 40. Exponentes: 3 + 2 = 5, queda 40 × 10⁵. Como 40 = 4 × 10, ese 10 suma 1 al exponente: 4 × 10⁶.",
+    "n": "aplicar"
+   }
+  ],
+  "5": [
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] Relámpago. Completá: 7⁶ ÷ 7⁴ = 7 elevado a ___ → y eso vale ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "2"
+      ],
+      [
+       "49"
+      ]
+     ]
+    },
+    "e": "Las bases son iguales y se divide: se restan los exponentes, 6 − 4 = 2. Y 7² = 7 × 7 = 49.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "Relámpago. ¿Cuánto es 8⁻¹?",
+    "o": [
+     "8/1",
+     "1/8",
+     "−8"
+    ],
+    "r": {
+     "correcta": "1/8"
+    },
+    "e": "El exponente −1 pide invertir la base: la inversa de 8 es 1/8.",
+    "n": "aplicar"
+   },
+   {
+    "t": "true_false",
+    "p": "Relámpago. √(64 + 36) es igual a 14.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "Primero se suma lo de adentro: 64 + 36 = 100. √100 = 10, porque 10 × 10 = 100. No es 8 + 6 = 14.",
+    "n": "error"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Relámpago. Uní cada número con su notación científica.",
+    "o": {
+     "izquierda": [
+      "6.000",
+      "0,006",
+      "600.000",
+      "0,6"
+     ],
+     "derecha": [
+      "6 × 10⁻¹",
+      "6 × 10⁻³",
+      "6 × 10⁵",
+      "6 × 10³"
+     ]
+    },
+    "r": {
+     "pares": {
+      "6.000": "6 × 10³",
+      "0,006": "6 × 10⁻³",
+      "600.000": "6 × 10⁵",
+      "0,6": "6 × 10⁻¹"
+     }
+    },
+    "e": "En 6.000 la coma se corre 3 lugares para dejar un 6: 10³. En 600.000 son 5 lugares: 10⁵. En 0,006 son 3 lugares y es menor que 1: 10⁻³. En 0,6 es 1 lugar: 10⁻¹.",
+    "n": "aplicar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "Un dato se guarda como (5²)⁴. ¿Cómo se escribe con una sola potencia de 5?",
+    "o": [
+     "5¹⁶",
+     "5⁶",
+     "5⁸",
+     "25⁶"
+    ],
+    "r": {
+     "correcta": "5⁸"
+    },
+    "e": "(5²)⁴ es 5² repetido 4 veces: hay 2 + 2 + 2 + 2 factores. Por eso se multiplican los exponentes: 2 × 4 = 8, queda 5⁸.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "true_false",
+    "p": "Valentín afirma: «9⁰ y 9¹ valen lo mismo, porque son exponentes muy chicos». ¿Es verdadero lo que afirma?",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "9⁰ vale 1, porque toda base distinta de cero elevada a cero da 1. En 9¹ la base aparece una sola vez: vale 9. No valen lo mismo.",
+    "n": "error"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "numeric",
+    "p": "Una caja guarda 3⁷ ÷ 3⁴ cajitas. ¿Cuántas cajitas son?",
+    "o": {},
+    "r": {
+     "acepta": [
+      27
+     ]
+    },
+    "e": "Las bases son iguales y se divide: se restan los exponentes, 7 − 4 = 3. Y 3³ = 3 × 3 × 3 = 27.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "short_answer",
+    "p": "Una baldosa cuadrada mide 5/9 de metro de lado. Escribí como fracción su área, (5/9)².",
+    "o": {},
+    "r": {
+     "acepta": [
+      "25/81"
+     ]
+    },
+    "e": "El área es el lado al cuadrado. Arriba 5 × 5 = 25 y abajo 9 × 9 = 81: queda 25/81.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "matching",
+    "p": "Una app pide convertir potencias en fracciones. Uní cada una con su valor.",
+    "o": {
+     "izquierda": [
+      "(1/3)⁻²",
+      "3⁻²",
+      "(5/2)⁻¹",
+      "(2/5)⁻¹"
+     ],
+     "derecha": [
+      "2/5",
+      "5/2",
+      "1/9",
+      "9"
+     ]
+    },
+    "r": {
+     "pares": {
+      "(1/3)⁻²": "9",
+      "3⁻²": "1/9",
+      "(5/2)⁻¹": "2/5",
+      "(2/5)⁻¹": "5/2"
+     }
+    },
+    "e": "(1/3)⁻² se invierte y queda 3 × 3 = 9. 3⁻² se invierte y queda 1/3 × 1/3 = 1/9. (5/2)⁻¹ se invierte: 2/5. (2/5)⁻¹ se invierte: 5/2.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "keywords",
+    "p": "Una compañera escribió que 4⁻² es igual a −16. Explicá su error y decí cuánto vale en realidad.",
+    "o": {
+     "ayuda": "Escribí una o dos frases."
+    },
+    "r": "El signo menos del exponente no hace negativo el resultado: pide invertir la base. 4 pasa a 1/4, y 1/4 × 1/4 = 1/16.",
+    "e": "El signo menos del exponente no hace negativo el resultado: pide invertir la base. 4 pasa a 1/4, y 1/4 × 1/4 = 1/16.",
+    "n": "error"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "numeric",
+    "p": "Para una receta de laboratorio se calcula 10 × 5⁻¹ + 7. ¿Qué número da?",
+    "o": {},
+    "r": {
+     "acepta": [
+      9
+     ]
+    },
+    "e": "Primero la potencia: 5⁻¹ = 1/5. Después la multiplicación: 10 × 1/5 = 10 ÷ 5 = 2. Al final la suma: 2 + 7 = 9.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "Un cubo de hielo tiene un volumen de 343 centímetros cúbicos. ¿Cuánto mide su arista en centímetros?",
+    "o": [
+     "9",
+     "7",
+     "114",
+     "49"
+    ],
+    "r": {
+     "correcta": "7"
+    },
+    "e": "Se busca el número que usado tres veces como factor da 343, o sea ∛343. 7 × 7 = 49 y 49 × 7 = 343: la arista mide 7 centímetros.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "classify",
+    "p": "Antes de resolver, ubicá cada expresión según si la raíz se puede separar en dos raíces.",
+    "o": {
+     "elementos": [
+      "√(16 + 49)",
+      "√(16 × 49)",
+      "√(100 − 4)",
+      "√(100 ÷ 4)"
+     ],
+     "categorias": [
+      "Se puede separar",
+      "No se puede separar"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "√(16 × 49)": "Se puede separar",
+      "√(100 ÷ 4)": "Se puede separar",
+      "√(16 + 49)": "No se puede separar",
+      "√(100 − 4)": "No se puede separar"
+     }
+    },
+    "e": "La raíz se separa cuando adentro hay una multiplicación o una división. Con una suma o una resta no: primero se resuelve la cuenta de adentro.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "fill_blank",
+    "p": "Para calcular √(64/225), la raíz del numerador es ___ y la del denominador es ___ .",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "8"
+      ],
+      [
+       "15"
+      ]
+     ]
+    },
+    "e": "Se calcula cada raíz por separado: √64 = 8, porque 8 × 8 = 64, y √225 = 15, porque 15 × 15 = 225.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "short_answer",
+    "p": "Un país tiene 47.000.000 de árboles registrados. Escribí esa cantidad en notación científica, así: número x 10^exponente.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "4,7 x 10^7",
+      "4,7x10^7",
+      "4,7 × 10⁷",
+      "4,7×10⁷",
+      "4.7 x 10^7",
+      "4.7x10^7",
+      "4,7 x 10⁷",
+      "4,7 x 10 ^ 7"
+     ]
+    },
+    "e": "La coma se pone después del primer 4 y queda 4,7. Desde ahí hasta el final hay 7 lugares, y es un número grande: 4,7 × 10⁷.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "Un compañero multiplicó (4 × 10⁶) × (7 × 10²) y dejó escrito 28 × 10⁸. ¿Cuál es la forma correcta en notación científica?",
+    "o": [
+     "2,8 × 10⁷",
+     "0,28 × 10⁸",
+     "2,8 × 10⁹",
+     "28 × 10¹²"
+    ],
+    "r": {
+     "correcta": "2,8 × 10⁹"
+    },
+    "e": "Números: 4 × 7 = 28. Exponentes: 6 + 2 = 8. Pero 28 es mayor que 10: se escribe 2,8 × 10, y ese 10 suma 1 al exponente: 2,8 × 10⁹.",
+    "n": "error"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "ordering",
+    "p": "Cuatro distancias de un proyecto están en notación científica. Ordenalas de menor a mayor.",
+    "o": [
+     "1,5 × 10⁴",
+     "9 × 10⁻⁵",
+     "5 × 10³",
+     "2 × 10⁻²"
+    ],
+    "r": {
+     "orden": [
+      "9 × 10⁻⁵",
+      "2 × 10⁻²",
+      "5 × 10³",
+      "1,5 × 10⁴"
+     ]
+    },
+    "e": "Los números de adelante están entre 1 y 10, así que se comparan los exponentes: −5, −2, 3 y 4, de menor a mayor.",
+    "n": "analizar"
+   }
+  ]
+ ],
+ "actualizar_preguntas": true
+}
