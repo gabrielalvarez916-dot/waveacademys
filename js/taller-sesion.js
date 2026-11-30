@@ -212,27 +212,49 @@
     return a;
   }
 
-  // Elige el siguiente: nunca el mismo tipo dos veces seguidas, y cada tercero es de repaso si lo hay.
+  // Orden de enseñanza de Lengua 1, de lo más fácil a lo más difícil, según sus lecciones.
+  var ORDEN = ('a e i o u fin.a fin.e fin.i fin.o intr.a intr.e intr.i intr.o intr.u ' +
+    'm p sil.m sil.p intr.m intr.p pal.1 s l sil.s sil.l intr.s intr.l pal.2 ' +
+    't n d sil.t sil.n sil.d pal.3 c f b sil.c sil.f sil.b pal.4 r g j sil.r sil.g sil.j pal.5 rima.todas ' +
+    'v enie ll sil.enie pal.6 y z h q k x w pal.7 MINUSCULA CURSIVA ' +
+    'sil.br sil.bl pal.br pal.bl sil.pr sil.pl pal.pr pal.pl sil.tr sil.dr pal.tr pal.dr ' +
+    'sil.cr sil.cl sil.gr sil.gl pal.cr pal.cl pal.gr pal.gl').split(' ');
+  // Dentro de una misma letra o sílaba: primero escuchar, al final lo que pide producir.
+  var PASO = ['sonido', 'imagen', 'escribir', 'voz', 'sil-oir', 'sil-palabra', 'sil-hoja', 'sil-dictado', 'pal-palmas', 'pal-ventana', 'pal-mezcla'];
+  function etapa(x) {
+    var clase = /^(sil|pal|fin|intr|rima)-/.exec(x.tipo);
+    if (!clase && (x.forma === 'minuscula' || x.forma === 'cursiva')) {
+      var puesto = ORDEN.indexOf(x.letra);
+      return ORDEN.indexOf(x.forma.toUpperCase()) + (puesto < 0 ? 0.999 : puesto / 1000);
+    }
+    var i = ORDEN.indexOf(clase ? clase[1] + '.' + x.grupo : x.letra);
+    return i < 0 ? ORDEN.length : i;
+  }
+
+  // Sigue el orden de enseñanza: lo que menos veces hizo y, entre eso, lo más fácil. Cada tercero repasa algo anterior.
   function elegir(estado) {
-    var foco = estado.lista.filter(function (x) { return !x.repaso; });
-    var repaso = estado.lista.filter(function (x) { return x.repaso; });
-    var base = repaso.length && estado.n % 3 === 2 ? repaso : (foco.length ? foco : repaso);
+    function veces(x) { return estado.vistos[x.id] || 0; }
+    var menos = Math.min.apply(null, estado.lista.map(veces));
+    var pendientes = estado.lista.filter(function (x) { return veces(x) === menos; });
+    var frente = Math.min.apply(null, pendientes.map(etapa));
+    var cand = pendientes.filter(function (x) { return etapa(x) === frente; });
+    if (estado.n % 3 === 2) {
+      var repaso = estado.lista.filter(function (x) { return veces(x) > 0 && etapa(x) < Math.floor(frente); });
+      if (repaso.length) cand = repaso;
+    }
     var ult = estado.ultimo;
-    function otroTipo(x) { return !ult || x.tipo !== ult.tipo; }
-    var cand = base.filter(otroTipo);
-    if (!cand.length) cand = estado.lista.filter(otroTipo);
-    if (!cand.length) cand = base;
+    var otros = cand.filter(function (x) { return !ult || x.tipo !== ult.tipo; });
+    if (otros.length) cand = otros;
     function nota(x) {
-      return (estado.vistos[x.id] || 0) * 1000 + (estado.porTipo[x.tipo] || 0) * 20 + (ult && x.letra === ult.letra ? 10 : 0) + Math.random();
+      var p = PASO.indexOf(x.tipo);
+      return veces(x) * 100000 + (estado.porTipo[x.tipo] || 0) * 100 + (p < 0 ? PASO.length : p) + Math.random() / 2;
     }
     var elegido = cand.map(function (x) { return [nota(x), x]; }).sort(function (a, b) { return a[0] - b[0]; })[0][1];
     estado.n++; estado.ultimo = elegido;
     estado.porTipo[elegido.tipo] = (estado.porTipo[elegido.tipo] || 0) + 1;
-    estado.vistos[elegido.id] = (estado.vistos[elegido.id] || 0) + 1;
+    estado.vistos[elegido.id] = veces(elegido) + 1;
     return elegido;
   }
-
-  // Convierte las filas de la base en ejercicios (cada una atada a su lección).
   function S() { return typeof window !== 'undefined' && window.WaveSilabas ? window.WaveSilabas : require('./taller-silabas.js'); }
   function armarLista(filas, ultimaLeccion) {
     var vistos = {}, lista = [];
@@ -257,8 +279,11 @@
     return lista;
   }
 
-  function iniciar(vista, lista) {
-    var estado = { lista: lista, n: 0, ultimo: null, porTipo: {}, vistos: {} };
+  function iniciar(vista, lista, alumnoId) {
+    // Se recuerda lo ya hecho para que la próxima práctica siga desde donde quedó.
+    var clave = 'wa-taller-lectura-' + (alumnoId || ''), hechos = {};
+    try { hechos = JSON.parse(localStorage.getItem(clave)) || {}; } catch (e) { hechos = {}; }
+    var estado = { lista: lista, n: 0, ultimo: null, porTipo: {}, vistos: hechos };
     var usado = 0, desde = Date.now(), pausado = false, limpiar = null, reloj = null;
     var turno = 0, sonando = null;
     function transcurrido() { return usado + (pausado ? 0 : Date.now() - desde); }
@@ -306,11 +331,11 @@
       if (window.speechSynthesis) window.speechSynthesis.cancel();
       Array.prototype.forEach.call(raiz.querySelectorAll('.suena'), function (x) { x.classList.remove('suena'); });
     }
-    function voz(texto, despues) {
+    function voz(texto, despues, lento) {
       if (!window.speechSynthesis) { despues(); return; }
-      var u = new SpeechSynthesisUtterance(texto); u.lang = 'es-AR'; u.rate = 0.72;
+      var u = new SpeechSynthesisUtterance(texto); u.lang = 'es-AR'; u.rate = lento ? 0.45 : 0.8;
       var hecho = false, fin = function () { if (!hecho) { hecho = true; clearTimeout(guarda); despues(); } };
-      var guarda = setTimeout(fin, 2500 + texto.length * 110);
+      var guarda = setTimeout(fin, 3500 + texto.length * (lento ? 220 : 110));
       u.onend = fin; u.onerror = fin; window.speechSynthesis.speak(u);
     }
     function reproducir(pasos) {
@@ -328,8 +353,9 @@
         var a = new Audio('/practicas/lectura/audio/' + p.audio + '.mp3'), fallo = false;
         var respaldo = function () {
           if (fallo || mio !== turno) return; fallo = true;
-          if (p.texto) voz(p.texto, luego); else { aviso('No se pudo reproducir el sonido. Tocá el parlante otra vez.', false); luego(); }
+          if (p.texto) voz(p.texto, luego, true); else { aviso('No se pudo reproducir el sonido. Tocá el parlante otra vez.', false); luego(); }
         };
+        if (/^(pal|sil)-/.test(p.audio)) { a.preservesPitch = true; a.playbackRate = 0.85; }
         sonando = a; a.onended = luego; a.onerror = respaldo; a.play().catch(respaldo);
       }
       sigue();
@@ -424,6 +450,7 @@
         escena.querySelector('.ts-oir').addEventListener('click', function () { sonar(l); });
         bGrabar.addEventListener('click', async function () {
           if (!navigator.mediaDevices || !window.MediaRecorder) { sinMicrofono('Este navegador no permite grabar.'); return; }
+          callar();
           bGrabar.disabled = true;
           try {
             var s = await navigator.mediaDevices.getUserMedia({ audio: true });
@@ -465,6 +492,7 @@
       seguir.hidden = true; aviso('');
       if (estado.n && transcurrido() >= DURACION) { terminar(); return; }
       var e = elegir(estado);
+      try { localStorage.setItem(clave, JSON.stringify(estado.vistos)); } catch (x) { /* sin memoria local: arranca desde el principio */ }
       if (EJERCICIOS[e.tipo]) EJERCICIOS[e.tipo](e.letra, e.forma);
       else window.WaveSilabas.ejercicio(e, contexto);
     }

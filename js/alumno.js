@@ -250,7 +250,7 @@
       }
       var lista = window.WaveTaller.armarLista(filas.filter(function (p) { return hechas.indexOf(p.lesson_id) !== -1; }), hechas[0]);
       if (location.hash.indexOf('#taller/' + slug + '/' + subjectId) !== 0) return; // ya se fue a otra pantalla
-      if (lista.length) { window.WaveTaller.iniciar(vista, lista); return; }
+      if (lista.length) { window.WaveTaller.iniciar(vista, lista, estudianteId); return; }
       vista.innerHTML = '<a class="taller-volver" href="#cursos">← Volver a mis cursos</a>' +
         '<section class="taller-portada" style="--taller-color:' + t.color + '">' +
         '<span class="taller-etiqueta">Taller de práctica</span><h1>' + esc(t.titulo) + '</h1><p>' + esc(t.detalle) + '</p></section>' +
