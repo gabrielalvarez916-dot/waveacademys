@@ -19,7 +19,7 @@ header{display:flex;align-items:center;justify-content:space-between;gap:12px}
 h1{text-align:center;font-size:clamp(1.35rem,4vw,2rem);margin:8px 0 2px}
 .hint{text-align:center;color:var(--muted);margin:0 auto 18px;max-width:560px;font-weight:700}
 .vowels{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
-.vowel-tab{border:2px solid var(--line);background:#fff;border-radius:16px;min-width:48px;height:48px;font:900 1.35rem inherit;color:var(--purple);cursor:pointer}
+.vowel-tab{border:2px solid var(--line);background:#fff;border-radius:16px;min-width:48px;height:48px;font-size:1.35rem;font-weight:900;color:var(--purple);cursor:pointer}
 .vowel-tab[aria-current=true]{background:var(--purple);border-color:var(--purple);color:white;box-shadow:0 4px 0 #392a78;transform:translateY(-2px)}
 .lesson{text-align:center;padding:10px 0 2px}
 .big-letter{font-size:clamp(9rem,30vw,15rem);line-height:.95;font-weight:1000;color:var(--purple);text-shadow:0 8px 0 #e4dcf6;animation:float 2.8s ease-in-out infinite}
@@ -100,6 +100,8 @@ function clearRecording(){if(recordedUrl){URL.revokeObjectURL(recordedUrl);recor
 function play(src,fallback){if(!src){if(fallback&&'speechSynthesis'in window){speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(fallback);u.lang='es-AR';u.rate=.72;speechSynthesis.speak(u)}return}
  stopAudio();const a=new Audio(src);a.play().catch(()=>{if(fallback&&'speechSynthesis'in window){const u=new SpeechSynthesisUtterance(fallback);u.lang='es-AR';u.rate=.72;speechSynthesis.speak(u)}})}
 function paint(){
+ if(recorder&&recorder.state!=='inactive'){recorder.onstop=null;try{recorder.stop()}catch(e){}}
+ recorder=null;stopTracks();$('record').disabled=false;$('stop').disabled=true;
  const d=data[index];$('letter').textContent=d.v;$('soundLabel').textContent='Esta es la '+d.v+'. Suena: ¡'+d.sound+'!';
  $('examples').innerHTML=d.items.map(x=>'<div class="example"><div class="picture" aria-hidden="true">'+x[0]+'</div><div class="word">'+x[1]+'<small>Empieza con '+d.v+'</small></div></div>').join('');
  document.querySelectorAll('.vowel-tab').forEach((b,i)=>b.setAttribute('aria-current',String(i===index)));
