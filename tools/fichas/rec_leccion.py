@@ -9,7 +9,7 @@ from registro import recurso
 from comun import desordenar
 import letras
 
-NOMBRES = {'l-encerrar', 'l-decidir', 'l-dibujar', 'l-escribir', 'l-recortar', 'l-repasar', 'l-unir', 'l-elegir-numero', 'l-si-no', 'l-resultado', 'l-decir'}
+NOMBRES = {'l-encerrar', 'l-decidir', 'l-dibujar', 'l-escribir', 'l-recortar', 'l-repasar', 'l-unir', 'l-elegir-numero', 'l-si-no', 'l-resultado', 'l-decir', 'l-escribir-bien-la-oracion'}
 PANTALLA = re.compile(r'\[\[|AUDIO|PANTALLA|ARRASTR|LA CLASE|MEMOR|T[OÓ]CAL|(?<![A-ZÁÉÍÓÚa-záéíóú])(TOCÁ|Tocá|tocá)(?![A-Za-záéíóú])', re.I if False else 0)
 PANTALLA_ = re.compile(r'audio|pantalla|arrastr|la clase|memor|escuch[aá](?!\w)', re.I)
 # preguntas que solo se entienden junto con otra: sueltas no tienen sentido
@@ -244,3 +244,14 @@ def l_decir(L):
     h = '<div class="caritas">' + ''.join(f'<div>{num(i)}{figuras(x["emos"], 8)}<span>{img("⭐", 14)}</span></div>' for i, x in enumerate(it, 1)) + '</div>'
     filas = [f'{x["q"]} (Respuesta: {limpio(x["ok"]).strip(" .")})' for x in it]
     return armar(L, 'l-decir', 'pintar', 'Escuchá y decilo.', leer('lea en voz alta; que conteste hablando y después pinte la estrella.', filas), h, it)
+
+@recurso('l-escribir-bien-la-oracion', ['lengua'], (1,), 'corregir', 2)
+def l_oracion(L):
+    """Lecciones de mayúscula y punto: se reescriben bien las oraciones de los ejemplos de la propia lección."""
+    tema = (L.objetivo + ' ' + L.titulo).lower()
+    if L.grado != 2 or 'mayúscula' not in tema or 'punto' not in tema: return None
+    ops = [limpio((L.V.get(k) or {}).get('planteo', '')) for k in ('ejemplo_completo', 'ejemplo_incompleto')]
+    ops = [o for o in ops if o and o == o.lower() and not o.endswith('.') and len(o.split()) <= 5]
+    if not ops: return None
+    h = ''.join(f'<div class="preg"><p>{num(i)}<b>{esc(o)}</b></p><div class="renglon" style="height:13mm"></div></div>' for i, o in enumerate(ops, 1))
+    return Act('l-escribir-bien-la-oracion', 'escribir', 'Escribí bien la oración.', 'que ponga la mayúscula al principio y el punto al final.', h)

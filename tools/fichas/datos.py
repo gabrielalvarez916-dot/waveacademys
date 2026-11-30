@@ -54,7 +54,8 @@ class Leccion:
         s.texto = (s.objetivo + ' ' + s.titulo + ' ' + ' '.join(V.get('vas_a_ver', []))).lower()
         s.clave = f'{carpeta}/mision-{s.mision}/leccion-{s.nivel}'
         s.rng = random.Random(int(hashlib.md5(s.clave.encode()).hexdigest()[:8], 16))
-        s.mayus = s.ciclo == 1
+        # si la lección enseña mayúscula y minúscula, no se puede pasar todo a mayúsculas
+        s.mayus = s.ciclo == 1 and not (s.materia == 'lengua' and s.grado == 2 and re.search(r'mayúscula', s.objetivo + ' ' + s.titulo, re.I))
 
     def M(s, t): return str(t).upper() if s.mayus else str(t)
     def acts(s, *tipos):

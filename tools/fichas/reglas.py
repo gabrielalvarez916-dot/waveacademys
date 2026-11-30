@@ -37,7 +37,7 @@ def motivo(grado, recurso, acto):
 # Vale para TODAS las materias y años: o la actividad se arma con los ejercicios de la propia lección (automático),
 # o, donde las actividades son por tema (PRACTICA), el tema tiene que coincidir con el de la lección.
 DE_LA_PROPIA_LECCION = {'unir-parejas', 'numerar-en-orden', 'juego-camino-correcto', 'recortar-y-clasificar'}   # usan sus ejercicios
-DE_SUS_EJERCICIOS = {'l-encerrar', 'l-decidir', 'l-dibujar', 'l-escribir', 'l-recortar', 'l-repasar', 'l-unir', 'l-elegir-numero', 'l-si-no', 'l-resultado', 'l-decir',
+DE_SUS_EJERCICIOS = {'l-encerrar', 'l-decidir', 'l-dibujar', 'l-escribir', 'l-recortar', 'l-repasar', 'l-unir', 'l-elegir-numero', 'l-si-no', 'l-resultado', 'l-decir', 'l-escribir-bien-la-oracion',
                      'clasificar-en-tabla', 'ordenar-y-explicar', 'completar-con-banco'}
 SUMA = 'sumar/juntar sumar/agregar sumar/palitos sumar/cuenta'
 RESTA = 'restar/sacar restar/atras restar/cuenta'
