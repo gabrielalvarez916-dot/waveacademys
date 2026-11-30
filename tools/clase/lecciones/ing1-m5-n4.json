@@ -6,129 +6,239 @@
  "sub": "Inglés I · Misión 5 · Nivel 4",
  "escenas": [
   {
-   "t": "reto",
-   "texto": "¿Con qué frase se empieza para dar tu opinión?",
-   "segundos": 6,
-   "respuesta": "In my opinion",
-   "emoji": "✍️",
-   "titulo": "OPINAR",
-   "sub": "escribir un texto de opinión",
+   "t": "chat",
    "voz": [
-    "Desafío: ¿con qué frase se empieza para dar tu opinión? Seis segundos.",
-    "*In my opinion*.",
-    "Hoy: *la tecnología en mi vida*."
+    "Te escribe la revista de la escuela: {Can you write about technology in your life?}",
+    "Tenés ideas, pero no sabés cómo ordenarlas.",
+    "Hoy vas a escribir un *texto de opinión* claro."
+   ],
+   "contacto": {
+    "nombre": "School magazine",
+    "emoji": "📰"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "Can you write about technology in your life?"
+    },
+    {
+     "yo": true,
+     "txt": "Sure... but how?"
+    }
+   ],
+   "titulo": "OPINION WRITING",
+   "sub": "tu texto"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Un {paragraph} es un párrafo.",
+    "Cada uno tiene una tarea: presentar, explicar o cerrar."
+   ],
+   "palabra": "Paragraph",
+   "texto": "Grupo de oraciones que desarrollan una misma idea dentro de un texto.",
+   "emoji": "📄"
+  },
+  {
+   "t": "documental",
+   "voz": [
+    "Visitemos un texto por dentro. Arriba está la {introduction}, donde decís lo que pensás.",
+    "En el medio va el {body}, con las razones y los ejemplos.",
+    "Y al final llega la {conclusion}, que redondea tu idea."
+   ],
+   "emojis": [
+    "🚪",
+    "🏗️",
+    "🏁"
+   ],
+   "lugar": "Dentro de un texto",
+   "rotulos": [
+    {
+     "txt": "introduction",
+     "sub": "tu opinión"
+    },
+    {
+     "txt": "body",
+     "sub": "razones y ejemplos"
+    },
+    {
+     "txt": "conclusion",
+     "sub": "cierre"
+    }
    ]
   },
   {
-   "t": "bloques",
-   "titulo": "PARTES DEL TEXTO",
+   "t": "texto",
+   "voz": [
+    "Analicemos una oración de opinión: {I believe robots are useful because they never get bored.}",
+    "La primera parte anuncia que es tu idea: {I believe}.",
+    "En el medio está la opinión: {robots are useful}.",
+    "Y al final, la razón: {because they never get bored}."
+   ],
+   "titulo": "OPINIÓN Y RAZÓN",
+   "oracion": "I believe robots are useful because they never get bored.",
+   "marcas": [
+    {
+     "desde": 0,
+     "hasta": 1,
+     "etiqueta": "anuncia tu idea"
+    },
+    {
+     "desde": 2,
+     "hasta": 4,
+     "etiqueta": "opinión"
+    },
+    {
+     "desde": 5,
+     "hasta": 9,
+     "etiqueta": "razón"
+    }
+   ]
+  },
+  {
+   "t": "antesdespues",
+   "voz": [
+    "Mirá una idea sin apoyo: {GPS is good.}",
+    "Ahora con razón y ejemplo: {GPS is helpful because it shows the way. For example, my dad finds new places with it.}"
+   ],
+   "antes": {
+    "cab": "SIN APOYO",
+    "emoji": "🫥",
+    "texto": "GPS is good."
+   },
+   "despues": {
+    "cab": "CON APOYO",
+    "emoji": "💪",
+    "texto": "GPS is helpful because it shows the way. For example, my dad finds new places with it."
+   }
+  },
+  {
+   "t": "transforma",
+   "voz": [
+    "Hagamos crecer una idea paso a paso. Empezamos con la opinión: {Podcasts are interesting.}",
+    "Avisamos que es nuestra: {In my view, podcasts are interesting.}",
+    "Sumamos la razón: {In my view, podcasts are interesting because I learn stories.}",
+    "Y agregamos un caso: {For example, I heard one about volcanoes.}"
+   ],
+   "titulo": "LA IDEA CRECE",
+   "pasos": [
+    {
+     "txt": "Podcasts are interesting.",
+     "nota": "opinión"
+    },
+    {
+     "txt": "In my view, podcasts are interesting.",
+     "nota": "es tu punto de vista"
+    },
+    {
+     "txt": "...because I learn stories.",
+     "nota": "razón"
+    },
+    {
+     "txt": "For example, I heard one about volcanoes.",
+     "nota": "ejemplo"
+    }
+   ]
+  },
+  {
+   "t": "fichas",
+   "voz": [
+    "Armá una oración de cierre con estas fichas.",
+    "Pensá cuál abre el cierre y qué sigue.",
+    "La oración es {To sum up, my phone is a helpful tool.} La frase {to sum up} significa para resumir."
+   ],
+   "consigna": "Armá el cierre",
+   "fichas": [
+    "To sum up,",
+    "my phone",
+    "is",
+    "a helpful tool."
+   ],
+   "traduccion": "Para resumir, mi teléfono es una herramienta útil"
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "Antes de entregar, revisá tu texto con cuatro preguntas.",
+    "¿Se entiende qué opinás?",
+    "¿Hay al menos una razón?",
+    "¿Mostraste un caso?",
+    "¿Cerraste sin sumar temas nuevos?"
+   ],
+   "titulo": "LISTA PARA REVISAR",
+   "celdas": [
+    {
+     "cab": "OPINIÓN",
+     "txt": "¿Se entiende?"
+    },
+    {
+     "cab": "RAZÓN",
+     "txt": "¿Hay because?"
+    },
+    {
+     "cab": "EJEMPLO",
+     "txt": "¿Hay un caso?"
+    },
+    {
+     "cab": "CIERRE",
+     "txt": "¿Sin temas nuevos?"
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos errores para revisar en tu borrador.",
+    "No te olvides del sujeto. Lo correcto es {In my opinion, it is useful.}",
+    "Y después de la expresión del ejemplo va una coma, no un punto. Lo correcto es {For example, I play chess online.}"
+   ],
    "items": [
     {
-     "cab": "PASO 1",
-     "txt": "Introducción: tu opinión"
+     "mal": "In my opinion is useful",
+     "bien": "In my opinion, it is useful"
     },
     {
-     "cab": "PASO 2",
-     "txt": "Desarrollo: razones y ejemplos"
-    },
-    {
-     "cab": "PASO 3",
-     "txt": "Cierre: conclusión"
+     "mal": "For example. I play chess online",
+     "bien": "For example, I play chess online"
     }
-   ],
-   "voz": [
-    "Tres partes.",
-    "Primero, tu *opinión*.",
-    "Después, *razones y ejemplos*.",
-    "Y al final, la *conclusión*."
-   ]
-  },
-  {
-   "t": "oracion",
-   "titulo": "OPINIÓN CON RAZÓN",
-   "partes": [
-    {
-     "txt": "In my opinion,",
-     "rol": "tiempo"
-    },
-    {
-     "txt": "phones are useful",
-     "rol": "complemento"
-    },
-    {
-     "txt": "because they help me study",
-     "rol": "complemento"
-    }
-   ],
-   "traduccion": "En mi opinión, los celulares son útiles porque me ayudan a estudiar",
-   "voz": [
-    "Primero, la *opinión*.",
-    "Después, la *idea*.",
-    "Luego, la *razón*.",
-    "Significa que los celulares son útiles porque ayudan a estudiar."
-   ]
-  },
-  {
-   "t": "vocab",
-   "items": [
-    {
-     "palabra": "because",
-     "emoji": "💡",
-     "trad": "porque"
-    },
-    {
-     "palabra": "for example",
-     "emoji": "📌",
-     "trad": "por ejemplo"
-    },
-    {
-     "palabra": "in conclusion",
-     "emoji": "🏁",
-     "trad": "en conclusión"
-    }
-   ],
-   "voz": [
-    "Para dar la razón.",
-    "Para dar un ejemplo.",
-    "Y para cerrar."
    ]
   },
   {
    "t": "pregunta",
-   "pregunta": "Para cerrar un texto se usa…",
-   "opciones": [
-    "In conclusion",
-    "Because",
-    "For example"
-   ],
-   "correcta": 0,
    "voz": [
-    "Te toca: el cierre.",
-    "¿Cuál de las tres frases cierra un texto?",
-    "*In conclusion*."
-   ]
+    "Tu turno. Buscá la oración que explica un motivo.",
+    "Pensá antes de que termine el tiempo.",
+    "La primera, porque {because} abre la explicación."
+   ],
+   "pregunta": "¿Qué oración da una razón?",
+   "opciones": [
+    "It saves time because it is fast.",
+    "To sum up, I like it.",
+    "For example, my uncle has one."
+   ],
+   "correcta": 0
   },
   {
    "t": "resumen",
    "voz": [
-    "Repasemos.",
-    "Empieza con tu *opinión*.",
-    "Da *razones* y *ejemplos*.",
-    "Cierra con la *conclusión*.",
-    "¡Clase terminada! Ahora, *a practicar*."
+    "Repasemos tu texto.",
+    "En la *introducción* decís qué pensás.",
+    "En el *desarrollo* das razones y un ejemplo.",
+    "En el *cierre* resumís sin temas nuevos.",
+    "¡Clase terminada! Ahora, *a practicar* lo que viste."
    ],
    "items": [
     [
-     "OPINIÓN",
-     "in my opinion"
+     "INTRODUCCIÓN",
+     "tu opinión"
     ],
     [
-     "RAZONES",
-     "because y for example"
+     "DESARROLLO",
+     "razón y ejemplo"
     ],
     [
      "CIERRE",
-     "in conclusion"
+     "conclusión"
     ]
    ],
    "fin": {

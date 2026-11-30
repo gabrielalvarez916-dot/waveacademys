@@ -1,1 +1,267 @@
-{"slug": "ing1-m6-n4", "step_id": "cb615073-31cf-476b-852b-18176d676388", "materia": "Inglés I", "titulo": "My future: plans and dreams", "sub": "Inglés I · Misión 6 · Nivel 4", "escenas": [{"t": "noticia", "cinta": "FUTURO", "titular": "Tu futuro en tres frases", "bajada": "Plan, posibilidad y sueño", "emoji": "🚀", "titulo": "MI FUTURO", "sub": "planes y sueños", "voz": ["Noticia: tu futuro en tres frases.", "Plan, posibilidad y sueño.", "Hoy: *mi futuro*."]}, {"t": "pasos", "titulo": "TRES FORMAS", "items": [{"txt": "Plan: going to", "emoji": "📋"}, {"txt": "Posibilidad: might", "emoji": "🤔"}, {"txt": "Sueño: will", "emoji": "🌟"}], "voz": ["Tres formas de hablar del futuro.", "Para el *plan*, going to.", "Para la *posibilidad*, might.", "Y para el *sueño*, will."]}, {"t": "tarjetas", "titulo": "MI FUTURO", "items": [{"en": "I'm going to finish school.", "es": "Voy a terminar la escuela.", "emoji": "🎓"}, {"en": "I might study abroad.", "es": "Tal vez estudie afuera.", "emoji": "✈️"}, {"en": "I will be a teacher.", "es": "Voy a ser docente.", "emoji": "🍎"}], "voz": ["Un plan decidido.", "Una posibilidad.", "Y un sueño."]}, {"t": "pronunciacion", "titulo": "PARA PRACTICAR", "palabras": [{"en": "future", "como": "fiúcher", "es": "futuro"}, {"en": "dream", "como": "drim", "es": "sueño"}], "voz": ["Primera palabra: *future*.", "Segunda palabra: *dream*."]}, {"t": "pregunta", "pregunta": "Para algo posible, pero no seguro, se usa…", "opciones": ["might", "will", "going to"], "correcta": 0, "voz": ["Te toca: lo posible.", "¿*Might*, *will* o *going to*?", "*Might*."]}, {"t": "resumen", "voz": ["Repasemos.", "El *plan* va con going to.", "La *posibilidad* va con might.", "El *sueño* va con will.", "¡Clase terminada! Ahora, *a practicar*."], "items": [["PLAN", "going to"], ["POSIBILIDAD", "might"], ["SUEÑO", "will"]], "fin": {"titulo": "¡CLASE TERMINADA!", "sub": "Ahora, a practicar 🚀"}}]}
+{
+ "slug": "ing1-m6-n4",
+ "step_id": "cb615073-31cf-476b-852b-18176d676388",
+ "materia": "Inglés I",
+ "titulo": "My future: plans and dreams",
+ "sub": "Inglés I · Misión 6 · Nivel 4",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Un compañero te pregunta: {What is your future going to be like?}",
+    "Hay cosas decididas, otras dudosas y algún sueño.",
+    "Hoy vas a contar *tu futuro* combinando todo."
+   ],
+   "contacto": {
+    "nombre": "Classmate",
+    "emoji": "🧑‍🎓"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "What is your future going to be like?"
+    },
+    {
+     "yo": true,
+     "txt": "Let me think..."
+    }
+   ],
+   "titulo": "MY FUTURE",
+   "sub": "planes y sueños"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Un {goal} es una meta.",
+    "Una meta se vuelve más clara cuando separás lo que ya hacés de lo que todavía imaginás."
+   ],
+   "palabra": "Goal",
+   "texto": "Algo que querés lograr y hacia lo que podés ir dando pasos.",
+   "emoji": "🎯"
+  },
+  {
+   "t": "ciclo",
+   "voz": [
+    "Un sueño se acerca dando vueltas a este circuito de cuatro momentos.",
+    "Primero lo imaginás: {One day I will sail.}",
+    "Después decidís un paso: {I am going to learn knots.}",
+    "Luego lo agendás: {I am joining a sailing club on Saturday.}",
+    "Y al probar, aparecen ideas nuevas: {I might try a race.}"
+   ],
+   "titulo": "DEL SUEÑO AL PASO",
+   "items": [
+    "Imaginar",
+    "Decidir",
+    "Agendar",
+    "Probar"
+   ]
+  },
+  {
+   "t": "versus",
+   "voz": [
+    "Compará dos textos sobre el futuro.",
+    "El primero repite siempre la misma forma: {I will study. I will travel. I will dance.}",
+    "El segundo distingue: {I am going to study. I might travel. One day I will dance on stage.}",
+    "Gana el segundo, porque deja ver qué está decidido y qué no."
+   ],
+   "titulo": "¿CUÁL CUENTA MÁS?",
+   "a": {
+    "txt": "Todo igual",
+    "emoji": "😐",
+    "datos": [
+     "I will study.",
+     "I will travel."
+    ]
+   },
+   "b": {
+    "txt": "Con matices",
+    "emoji": "🌟",
+    "datos": [
+     "I am going to study.",
+     "I might travel."
+    ]
+   },
+   "gana": "b",
+   "veredicto": "Cada forma muestra cuánta seguridad hay"
+  },
+  {
+   "t": "linea",
+   "voz": [
+    "Mirá cómo {Ian} ordena su futuro. Primero lo que ya tiene fecha: {I am starting a coding class on Monday.}",
+    "Después su decisión: {I am going to practise at weekends.}",
+    "Luego una duda: {I might build a small game.}",
+    "Y al final su sueño: {One day I will have my own company.}"
+   ],
+   "titulo": "EL FUTURO DE IAN",
+   "eventos": [
+    {
+     "fecha": "Monday",
+     "txt": "I am starting a class.",
+     "emoji": "💻"
+    },
+    {
+     "fecha": "weekends",
+     "txt": "I am going to practise.",
+     "emoji": "🔁"
+    },
+    {
+     "fecha": "later",
+     "txt": "I might build a game.",
+     "emoji": "🎮"
+    },
+    {
+     "fecha": "one day",
+     "txt": "I will have a company.",
+     "emoji": "🏢"
+    }
+   ]
+  },
+  {
+   "t": "deslizador",
+   "voz": [
+    "Movemos el control desde lo más concreto hasta lo más lejano. Con fecha: {I am meeting a coach on Friday.}",
+    "Decidido: {I am going to train more.}",
+    "En duda: {I might enter a tournament.}",
+    "Sueño: {One day I will be a champion.}"
+   ],
+   "titulo": "DE LO CERCANO AL SUEÑO",
+   "min": 1,
+   "max": 5,
+   "emoji": "🚀",
+   "paradas": [
+    {
+     "v": 1,
+     "txt": "con fecha"
+    },
+    {
+     "v": 2,
+     "txt": "decidido"
+    },
+    {
+     "v": 3,
+     "txt": "en duda"
+    },
+    {
+     "v": 4,
+     "txt": "sueño"
+    }
+   ]
+  },
+  {
+   "t": "pizarra",
+   "voz": [
+    "Anotemos el molde de tu texto. Primera línea, lo acordado: {I am starting...}",
+    "Segunda, lo decidido: {I am going to...}",
+    "Tercera, lo posible: {I might...}",
+    "Y cuarta, el sueño: {One day I will...}"
+   ],
+   "titulo": "TU MOLDE",
+   "lineas": [
+    {
+     "txt": "1. I am starting...",
+     "color": "sol"
+    },
+    {
+     "txt": "2. I am going to...",
+     "color": "azul"
+    },
+    {
+     "txt": "3. I might...",
+     "color": "verde"
+    },
+    {
+     "txt": "4. One day I will...",
+     "color": "coral",
+     "marca": "subraya"
+    }
+   ]
+  },
+  {
+   "t": "mazo",
+   "voz": [
+    "Pensá en {Zoe}. Quiere ser pintora algún día: {One day I will be a painter.}",
+    "Ya decidió practicar: {I am going to paint every week.}",
+    "Y duda sobre una muestra: {I might show my pictures.}"
+   ],
+   "titulo": "EL FUTURO DE ZOE",
+   "items": [
+    {
+     "frente": "Sueño: pintora",
+     "dorso": "One day I will be a painter.",
+     "emoji": "🎨"
+    },
+    {
+     "frente": "Decisión: practicar",
+     "dorso": "I am going to paint every week.",
+     "emoji": "🖌️"
+    },
+    {
+     "frente": "Duda: una muestra",
+     "dorso": "I might show my pictures.",
+     "emoji": "🖼️"
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos errores para revisar.",
+    "Después de will no va to. Lo correcto es {One day I will be a pilot.}",
+    "Y en la otra forma el to no puede faltar. Lo correcto es {I am going to learn Chinese.}"
+   ],
+   "items": [
+    {
+     "mal": "One day I will to be a pilot",
+     "bien": "One day I will be a pilot"
+    },
+    {
+     "mal": "I am going learn Chinese",
+     "bien": "I am going to learn Chinese"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Tu turno. Buscá la oración que deja la puerta abierta.",
+    "Pensá antes de que termine el tiempo.",
+    "La primera, porque {might} muestra una posibilidad."
+   ],
+   "pregunta": "¿Qué oración muestra algo que todavía no está decidido?",
+   "opciones": [
+    "I might become a chef.",
+    "I am going to become a chef.",
+    "I am starting chef school on Monday."
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos para contar tu futuro.",
+    "Lo que ya está *acordado* va en presente continuo.",
+    "Lo que ya *decidiste* va con going to.",
+    "La *duda* va con might y el *sueño* con will.",
+    "¡Clase terminada! Ahora, *a practicar* lo que viste."
+   ],
+   "items": [
+    [
+     "ACORDADO",
+     "present continuous"
+    ],
+    [
+     "DECIDIDO",
+     "going to"
+    ],
+    [
+     "POSIBLE Y SUEÑO",
+     "might / will"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

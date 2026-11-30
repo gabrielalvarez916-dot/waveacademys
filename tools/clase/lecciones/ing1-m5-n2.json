@@ -6,192 +6,242 @@
  "sub": "Inglés I · Misión 5 · Nivel 2",
  "escenas": [
   {
-   "t": "reto",
-   "texto": "Completa para comparar: faster ___ that one.",
-   "segundos": 6,
-   "respuesta": "Than",
-   "emoji": "⚖️",
-   "titulo": "COMPARAR",
-   "sub": "comparativos y superlativos",
+   "t": "noticia",
    "voz": [
-    "Desafío: completa para comparar, faster, blanco, that one. Seis segundos.",
-    "Se usa *than*.",
-    "Hoy: *comparativos y superlativos*."
-   ]
+    "Aviso: en la feria de tecnología hay tres robots y hay que compararlos.",
+    "¿Cómo decís cuál es mejor?",
+    "Hoy usás *comparativos y superlativos* para hablar de tecnología."
+   ],
+   "cinta": "TECNO",
+   "titular": "Tres robots compiten",
+   "bajada": "¿Cuál gana?",
+   "emoji": "🤖",
+   "titulo": "COMPARE IT",
+   "sub": "comparar tecnología"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "La palabra {than} aparece en las comparaciones entre dos.",
+    "Va justo antes de la segunda cosa: es la bisagra de la oración."
+   ],
+   "palabra": "Than",
+   "texto": "Palabra que une las dos cosas que comparás. En castellano equivale a que.",
+   "emoji": "⚖️"
   },
   {
    "t": "comparar",
+   "voz": [
+    "Mirá la diferencia entre comparar dos y destacar uno.",
+    "Con dos robots decimos {Bolt is quicker than Dot.}",
+    "Cuando miramos a todos decimos {Bolt is the quickest robot.}"
+   ],
    "a": {
-    "cab": "CORTO",
-    "texto": "Fast → faster",
-    "emoji": "⚡"
+    "cab": "DOS",
+    "texto": "Bolt is quicker than Dot.",
+    "emoji": "🤖"
    },
    "b": {
-    "cab": "LARGO",
-    "texto": "Expensive → more expensive",
-    "emoji": "💰"
+    "cab": "TODOS",
+    "texto": "Bolt is the quickest robot.",
+    "emoji": "🏆"
    },
-   "signo": "vs",
-   "voz": [
-    "Dos tipos de adjetivos.",
-    "El *corto* agrega *er*.",
-    "El *largo* usa *more*."
-   ]
+   "signo": "→"
   },
   {
-   "t": "tarjetas",
-   "titulo": "SUPERLATIVOS",
+   "t": "escala",
+   "voz": [
+    "Ordenemos tres robots por tamaño. Dot es chico: {Dot is small.}",
+    "Pip le gana: {Pip is bigger than Dot.}",
+    "Y Rex supera a todos: {Rex is the biggest.}"
+   ],
+   "titulo": "DE MENOR A MAYOR",
    "items": [
     {
-     "en": "the fastest",
-     "es": "el más rápido",
-     "emoji": "🚀"
+     "txt": "small",
+     "emoji": "🔹",
+     "valor": 1
     },
     {
-     "en": "the cheapest",
-     "es": "el más barato",
-     "emoji": "🏷️"
+     "txt": "bigger",
+     "emoji": "🔷",
+     "valor": 2
     },
     {
-     "en": "the most popular",
-     "es": "el más popular",
-     "emoji": "⭐"
+     "txt": "the biggest",
+     "emoji": "🤖",
+     "valor": 3
     }
-   ],
-   "voz": [
-    "Primer superlativo: el más rápido.",
-    "Segundo superlativo: el más barato.",
-    "Tercer superlativo: el más popular."
    ]
   },
   {
-   "t": "tabla",
-   "titulo": "IRREGULARES",
-   "columnas": [
-    "Adjetivo",
-    "Comparativo",
-    "Superlativo"
-   ],
-   "filas": [
-    [
-     "good",
-     "better",
-     "the best"
-    ],
-    [
-     "bad",
-     "worse",
-     "the worst"
-    ]
-   ],
+   "t": "pizarra",
    "voz": [
-    "Dos adjetivos irregulares.",
-    "*Good* cambia a *better* y *the best*.",
-    "*Bad* cambia a *worse* y *the worst*."
-   ]
-  },
-  {
-   "t": "quiz4",
-   "pregunta": "This phone is ___ than that one.",
-   "opciones": [
-    "more fast",
-    "fastest",
-    "faster"
+    "Anotemos cómo se escriben. A la mayoría de los cortos se les suma er: {short, shorter.}",
+    "Si ya terminan en e, solo se agrega una erre: {nice, nicer.}",
+    "Si terminan en vocal y consonante, esa consonante se duplica: {thin, thinner.}",
+    "Y si terminan en y, la cambian por una i: {noisy, noisier.}"
    ],
-   "correcta": 2,
-   "voz": [
-    "Te toca: comparar dos celulares.",
-    "¿more fast, fastest, o faster?",
-    "*Faster*."
-   ]
-  },
-  {
-   "t": "corrige",
-   "titulo": "ERRORES TÍPICOS",
-   "cambios": [
+   "titulo": "CÓMO SE ESCRIBE",
+   "lineas": [
     {
-     "antes": "more fast",
-     "despues": "faster",
-     "motivo": ""
+     "txt": "short → shorter",
+     "color": "sol"
     },
     {
-     "antes": "the most good",
-     "despues": "the best",
-     "motivo": ""
+     "txt": "nice → nicer",
+     "color": "azul"
+    },
+    {
+     "txt": "thin → thinner",
+     "color": "verde"
+    },
+    {
+     "txt": "noisy → noisier",
+     "color": "coral",
+     "marca": "subraya"
     }
-   ],
-   "voz": [
-    "Errores típicos.",
-    "Usar *more* con un adjetivo corto.",
-    "Y decir *most good* en vez de *best*."
    ]
   },
   {
-   "t": "pasos",
-   "titulo": "COMPARAR",
+   "t": "matriz",
+   "voz": [
+    "Los adjetivos largos siguen otro camino. Tomemos {expensive}, que significa caro.",
+    "La forma para comparar dos es {more expensive than}.",
+    "La forma para destacar uno es {the most expensive}.",
+    "Con {intelligent}, inteligente, pasa igual: {more intelligent than}.",
+    "Y para el que supera a todos: {the most intelligent}."
+   ],
+   "titulo": "ADJETIVOS LARGOS",
+   "celdas": [
+    {
+     "cab": "DOS",
+     "txt": "more expensive than"
+    },
+    {
+     "cab": "TODOS",
+     "txt": "the most expensive"
+    },
+    {
+     "cab": "DOS",
+     "txt": "more intelligent than"
+    },
+    {
+     "cab": "TODOS",
+     "txt": "the most intelligent"
+    }
+   ]
+  },
+  {
+   "t": "contrarreloj",
+   "voz": [
+    "Contrarreloj: decidí cómo se compara cada adjetivo.",
+    "Primero: {quiet}.",
+    "Segundo: {dangerous}.",
+    "Tercero: {strong}."
+   ],
+   "titulo": "¿ER O MORE?",
+   "segundos": 5,
    "items": [
     {
-     "txt": "Fast es corto: faster.",
-     "emoji": "1️⃣"
+     "p": "quiet",
+     "r": "quieter"
     },
     {
-     "txt": "Se agrega than.",
-     "emoji": "2️⃣"
+     "p": "dangerous",
+     "r": "more dangerous"
     },
     {
-     "txt": "Resultado: This phone is faster than that one.",
-     "emoji": "3️⃣"
+     "p": "strong",
+     "r": "stronger"
     }
-   ],
-   "voz": [
-    "Resolvamos un caso: Compará un celular rápido con uno lento.",
-    "Fast es corto: faster.",
-    "Se agrega than.",
-    "Resultado: This phone is faster than that one."
    ]
   },
   {
-   "t": "consejo",
-   "texto": "Contá las sílabas: corto lleva -er, largo lleva more.",
-   "emoji": "💡",
+   "t": "personaje",
    "voz": [
-    "Un consejo: Contá las sílabas: corto lleva -er, largo lleva more."
+    "Escuchá a {Rita} elegir su robot. Primero compara el precio: {Pip is cheaper than Rex.}",
+    "Después mira el ruido: {Rex is noisier than Pip.}",
+    "Piensa en la batería, con un irregular: {Pip has a better battery.}",
+    "Y decide: {For me, Pip is the best.}"
+   ],
+   "personaje": {
+    "nombre": "Rita",
+    "emoji": "👩‍🔬"
+   },
+   "lineas": [
+    {
+     "txt": "Pip is cheaper than Rex.",
+     "animo": "piensa"
+    },
+    {
+     "txt": "Rex is noisier than Pip.",
+     "animo": "triste"
+    },
+    {
+     "txt": "Pip has a better battery.",
+     "animo": "piensa"
+    },
+    {
+     "txt": "For me, Pip is the best.",
+     "animo": "feliz"
+    }
    ]
   },
   {
    "t": "errores",
+   "voz": [
+    "Dos errores para evitar.",
+    "Un adjetivo corto no usa more. Lo correcto es {Rex is stronger than Dot.}",
+    "Y malo es irregular. Lo correcto es {It is the worst robot.}"
+   ],
    "items": [
     {
-     "mal": "Escribir more fast",
-     "bien": "Lo correcto: Faster"
+     "mal": "Rex is more strong than Dot",
+     "bien": "Rex is stronger than Dot"
+    },
+    {
+     "mal": "It is the baddest robot",
+     "bien": "It is the worst robot"
     }
-   ],
-   "voz": [
-    "Errores típicos.",
-    "Ojo: Escribir more fast. Lo correcto: Faster."
    ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Tu turno. El reloj se compara con todos los aparatos.",
+    "Pensá antes de que termine el tiempo.",
+    "Era {the smallest}: es uno entre todos y el adjetivo es corto."
+   ],
+   "pregunta": "Of all my gadgets, my watch is ___ one.",
+   "opciones": [
+    "the smallest",
+    "smaller than",
+    "the most small"
+   ],
+   "correcta": 0
   },
   {
    "t": "resumen",
    "voz": [
-    "Repasemos.",
-    "Los *cortos* llevan *er*.",
-    "Los *largos* llevan *more*.",
-    "Los *irregulares* cambian.",
-    "¡Clase terminada! Ahora, *a practicar*."
+    "Repasemos las comparaciones.",
+    "Para *dos* cosas, er o more, y después than.",
+    "Para destacar entre *todos*, the con est o con most.",
+    "Los *irregulares* cambian toda la palabra.",
+    "¡Clase terminada! Ahora, *a practicar* lo que viste."
    ],
    "items": [
     [
-     "CORTOS",
-     "er y est"
+     "DOS",
+     "-er / more + than"
     ],
     [
-     "LARGOS",
-     "more y most"
+     "TODOS",
+     "the -est / the most"
     ],
     [
      "IRREGULARES",
-     "good, better, best"
+     "better, worse"
     ]
    ],
    "fin": {

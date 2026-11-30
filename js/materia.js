@@ -659,8 +659,8 @@
         ficha.hojas.map(function (h, i) { return '<img src="' + esc(h) + '" alt="Hoja ' + (i + 1) + ' de la ficha" loading="lazy">'; }).join('') + '</div>';
     }
     var p = D.pasos[f.l.id] || {}, pdf = p.pdf || {}, items = pdf.carpeta || [];
-    // Inglés I, misiones 1 a 4: el significado de cada palabra al pasar o tocar (js/glosario-ing.js), en lugar del renglón «Ayuda»
-    var glos = !!window.WaveGlosario && D.materia.id === '57e6bf8d-21ed-4fdf-826e-7304097ae565' && (D.temas || []).some(function (t) { return t.id === f.l.tema && t.posicion <= 4; });
+    // Inglés I, misiones 1 a 6: el significado de cada palabra al pasar o tocar (js/glosario-ing.js), en lugar del renglón «Ayuda»
+    var glos = !!window.WaveGlosario && D.materia.id === '57e6bf8d-21ed-4fdf-826e-7304097ae565' && (D.temas || []).some(function (t) { return t.id === f.l.tema && t.posicion <= 6; });
     return '<section class="cp-hoja">' +
       '<div class="cp-hoja-cab"><span>WAVE ACADEMY · TRABAJO EN PAPEL</span><b>MI CARPETA</b></div>' +
       '<div class="cp-hoja-aviso">Esta actividad se hace en tu carpeta física. No escribas las respuestas en esta pantalla.</div>' +

@@ -7,181 +7,227 @@
  "escenas": [
   {
    "t": "noticia",
+   "voz": [
+    "Atención: en inglés hay más de una forma de hablar del futuro.",
+    "¿Cómo elegís?",
+    "Hoy distinguís *going to* de *will*."
+   ],
    "cinta": "FUTURO",
-   "titular": "¿Plan o decisión?",
-   "bajada": "Dos formas de hablar del futuro",
+   "titular": "Dos maneras de mirar adelante",
+   "bajada": "¿Cuál elegís?",
    "emoji": "🔮",
-   "titulo": "GOING TO Y WILL",
-   "sub": "planes y decisiones",
-   "voz": [
-    "Noticia: ¿plan o decisión?",
-    "Dos formas de hablar del futuro.",
-    "Hoy: *going to y will*."
-   ]
-  },
-  {
-   "t": "comparar",
-   "a": {
-    "cab": "GOING TO",
-    "texto": "Planes y pruebas",
-    "emoji": "📋"
-   },
-   "b": {
-    "cab": "WILL",
-    "texto": "Decisiones del momento",
-    "emoji": "⚡"
-   },
-   "signo": "vs",
-   "voz": [
-    "Dos formas.",
-    "*Going to* es para planes y pruebas.",
-    "*Will* es para decisiones del momento."
-   ]
-  },
-  {
-   "t": "antesdespues",
-   "antes": {
-    "cab": "PRUEBAS",
-    "emoji": "☁️",
-    "texto": "Look! It's going to rain"
-   },
-   "despues": {
-    "cab": "DECISIÓN",
-    "emoji": "💧",
-    "texto": "I'm thirsty. I will get water"
-   },
-   "voz": [
-    "Con pruebas a la vista, *going to*.",
-    "Con una decisión ahora, *will*."
-   ]
-  },
-  {
-   "t": "clasificar",
-   "cajas": [
-    {
-     "cab": "GOING TO",
-     "emoji": "📋"
-    },
-    {
-     "cab": "WILL",
-     "emoji": "⚡"
-    }
-   ],
-   "fichas": [
-    {
-     "txt": "Ya lo decidí",
-     "caja": 0
-    },
-    {
-     "txt": "Lo decido ahora",
-     "caja": 1
-    },
-    {
-     "txt": "Veo nubes negras",
-     "caja": 0
-    },
-    {
-     "txt": "Ofrezco ayuda",
-     "caja": 1
-    }
-   ],
-   "voz": [
-    "¿Cuál se usa?",
-    "Lo *ya decidido* y las *pruebas*: going to.",
-    "Lo que *decides ahora* y los *ofrecimientos*: will."
-   ]
+   "titulo": "GOING TO OR WILL",
+   "sub": "plan o decisión"
   },
   {
    "t": "definicion",
-   "palabra": "Going to",
-   "texto": "Se usa para planes ya decididos y para predicciones con pruebas.",
-   "emoji": "📘",
    "voz": [
-    "Veamos *Going to*.",
-    "Se usa para planes ya decididos y para predicciones con pruebas."
+    "Una {decision} es una decisión.",
+    "La clave de hoy es cuándo la tomaste: antes de hablar o mientras hablás."
+   ],
+   "palabra": "Decision",
+   "texto": "El momento en que elegís qué vas a hacer. Puede ser anterior o de recién.",
+   "emoji": "💡"
+  },
+  {
+   "t": "versus",
+   "voz": [
+    "Compará dos frases sobre sacar fotos.",
+    "La primera viene de antes: {I am going to take photos. I charged the camera.}",
+    "La segunda nace en el momento: {What a sunset! I will take a photo.}",
+    "Ninguna es mejor: cada una cuenta cuándo se decidió."
+   ],
+   "titulo": "¿CUÁNDO SE DECIDIÓ?",
+   "a": {
+    "txt": "Antes",
+    "emoji": "🎒",
+    "datos": [
+     "I am going to",
+     "take photos."
+    ]
+   },
+   "b": {
+    "txt": "Ahora",
+    "emoji": "🌅",
+    "datos": [
+     "I will take",
+     "a photo."
+    ]
+   },
+   "gana": "a",
+   "veredicto": "La batería cargada muestra que había un plan"
+  },
+  {
+   "t": "causas",
+   "voz": [
+    "A veces lo que ves anuncia lo que viene. Hay una torre de libros torcida.",
+    "Primera predicción: {The books are going to fall.}",
+    "Segunda: {The noise is going to wake the cat.}",
+    "Y tercera: {The cat is going to run away.}"
+   ],
+   "causa": {
+    "txt": "Una torre torcida",
+    "emoji": "📚"
+   },
+   "items": [
+    "The books are going to fall.",
+    "The noise is going to wake the cat.",
+    "The cat is going to run away."
    ]
   },
   {
-   "t": "pasos",
-   "titulo": "ELEGIR",
+   "t": "bloques",
+   "voz": [
+    "Las predicciones se separan según de dónde salen.",
+    "Si hay algo a la vista que lo anuncia: {It is going to snow.}",
+    "Si es tu opinión: {I think it will snow.}"
+   ],
+   "titulo": "PREDICCIONES",
    "items": [
     {
-     "txt": "Hay una prueba: las nubes.",
-     "emoji": "1️⃣"
+     "cab": "PRUEBA",
+     "txt": "It is going to snow."
     },
     {
-     "txt": "Con pruebas se usa going to.",
-     "emoji": "2️⃣"
-    },
-    {
-     "txt": "Resultado: going.",
-     "emoji": "3️⃣"
+     "cab": "OPINIÓN",
+     "txt": "I think it will snow."
     }
-   ],
-   "voz": [
-    "Resolvamos un caso: Completá: Look at those clouds! It is ___ to rain.",
-    "Hay una prueba: las nubes.",
-    "Con pruebas se usa going to.",
-    "Resultado: going."
    ]
   },
   {
-   "t": "consejo",
-   "texto": "Si ya lo tenías decidido, going to. Si lo decidís recién, will.",
-   "emoji": "💡",
+   "t": "historieta",
    "voz": [
-    "Un consejo: Si ya lo tenías decidido, going to. Si lo decidís recién, will."
+    "{Mila} sale con un plan: {I am going to wash the dog.}",
+    "El perro salta y moja todo. Ella reacciona: {I will get a towel!}",
+    "Ve el balde al borde del escalón: {Oh no, it is going to tip over!}",
+    "Su hermano se ofrece: {Don't worry, I will hold it.}"
+   ],
+   "titulo": "EL BAÑO DEL PERRO",
+   "vinetas": [
+    {
+     "emojis": [
+      "🧼",
+      "🐶"
+     ],
+     "txt": "I am going to wash the dog."
+    },
+    {
+     "emojis": [
+      "💦",
+      "😲"
+     ],
+     "txt": "I will get a towel!"
+    },
+    {
+     "emojis": [
+      "🪣",
+      "⚠️"
+     ],
+     "txt": "It is going to tip over!"
+    },
+    {
+     "emojis": [
+      "🙋",
+      "🤝"
+     ],
+     "txt": "I will hold it."
+    }
+   ]
+  },
+  {
+   "t": "prediccion",
+   "voz": [
+    "{Dylan} dice: {Your shoelace is loose. I will tie it for you.} ¿Lo tenía planeado?",
+    "Elegí una de las dos opciones antes de que termine el tiempo.",
+    "No: lo acaba de ver y se ofrece en el momento, por eso usa will."
+   ],
+   "pregunta": "«I will tie it for you.» ¿Estaba planeado?",
+   "a": {
+    "txt": "Sí, de antes",
+    "emoji": "🗓️"
+   },
+   "b": {
+    "txt": "No, recién",
+    "emoji": "⚡"
+   },
+   "correcta": "b",
+   "resultado": "Es un ofrecimiento"
+  },
+  {
+   "t": "corrige",
+   "voz": [
+    "Mirá cómo se arreglan estas oraciones.",
+    "Después de will no va to: queda {I will help you.}",
+    "Y going to necesita el verbo to be: queda {She is going to sing.}"
+   ],
+   "titulo": "CORREGIMOS",
+   "cambios": [
+    {
+     "antes": "I will to help you.",
+     "despues": "I will help you.",
+     "motivo": "will + verbo base"
+    },
+    {
+     "antes": "She going to sing.",
+     "despues": "She is going to sing.",
+     "motivo": "falta to be"
+    }
    ]
   },
   {
    "t": "errores",
+   "voz": [
+    "Dos errores para cuidar.",
+    "Con will el verbo no suma ese. Lo correcto es {He will cook dinner.}",
+    "Y con going to pasa lo mismo. Lo correcto es {Look! The kite is going to fall.}"
+   ],
    "items": [
     {
-     "mal": "Escribir I'll to help",
-     "bien": "Lo correcto: I'll help you"
+     "mal": "He will cooks dinner",
+     "bien": "He will cook dinner"
+    },
+    {
+     "mal": "Look! The kite is going to falls",
+     "bien": "Look! The kite is going to fall"
     }
-   ],
-   "voz": [
-    "Errores típicos.",
-    "Ojo: Escribir I'll to help. Lo correcto: I'll help you."
    ]
   },
   {
    "t": "pregunta",
-   "pregunta": "Veo nubes negras. Se usa…",
-   "opciones": [
-    "going to",
-    "will",
-    "might"
-   ],
-   "correcta": 0,
    "voz": [
-    "Te toca: nubes negras.",
-    "¿*Going to*, *will* o *might*?",
-    "*Going to*: hay pruebas."
-   ]
+    "Tu turno. La pintura ya está comprada. Elegí la forma.",
+    "Pensá antes de que termine el tiempo.",
+    "Era {are going to}: comprar la pintura muestra que ya estaba decidido."
+   ],
+   "pregunta": "We bought paint yesterday. We ___ decorate the shed.",
+   "opciones": [
+    "are going to",
+    "will to",
+    "going"
+   ],
+   "correcta": 0
   },
   {
    "t": "resumen",
    "voz": [
-    "Repasemos.",
-    "*Going to* es para planes y pruebas.",
-    "*Will* es para decisiones.",
-    "Después de will, *verbo base*.",
-    "¡Clase terminada! Ahora, *a practicar*."
+    "Repasemos cómo elegir.",
+    "Con *going to* contás planes y predicciones con pruebas.",
+    "Con *will*, decisiones del momento, ayuda y opiniones.",
+    "En los dos casos, el *verbo* va en forma base.",
+    "¡Clase terminada! Ahora, *a practicar* lo que viste."
    ],
    "items": [
     [
      "GOING TO",
-     "planes y pruebas"
+     "decidido antes o con pruebas"
     ],
     [
      "WILL",
-     "decisiones"
+     "decisión del momento u opinión"
     ],
     [
-     "CON WILL",
-     "verbo base"
+     "VERBO",
+     "forma base"
     ]
    ],
    "fin": {

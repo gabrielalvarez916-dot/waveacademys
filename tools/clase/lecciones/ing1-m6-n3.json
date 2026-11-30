@@ -6,149 +6,203 @@
  "sub": "Inglés I · Misión 6 · Nivel 3",
  "escenas": [
   {
-   "t": "reto",
-   "texto": "¿Qué palabra expresa posibilidad: might o will?",
-   "segundos": 6,
-   "respuesta": "Might",
-   "emoji": "🌦️",
-   "titulo": "POSIBILIDAD",
-   "sub": "might y may",
+   "t": "historia",
    "voz": [
-    "Desafío: ¿qué palabra expresa posibilidad? Seis segundos.",
-    "*Might*.",
-    "Hoy: *might y may*."
-   ]
-  },
-  {
-   "t": "oracion",
-   "titulo": "UNA POSIBILIDAD",
-   "partes": [
-    {
-     "txt": "It",
-     "rol": "sujeto"
-    },
-    {
-     "txt": "might",
-     "rol": "verbo"
-    },
-    {
-     "txt": "rain",
-     "rol": "verbo"
-    },
-    {
-     "txt": "tomorrow",
-     "rol": "tiempo"
-    }
+    "A {Rita} le preguntan si va a ir al campamento.",
+    "Todavía no lo sabe: depende de varias cosas.",
+    "Hoy aprendés a hablar de lo que *no es seguro*."
    ],
-   "traduccion": "Tal vez llueva mañana",
-   "voz": [
-    "Primero, *qué*.",
-    "Después, *might*.",
-    "Luego, el verbo en *forma base*.",
-    "Y *cuándo*.",
-    "Significa que tal vez llueva mañana."
-   ]
-  },
-  {
-   "t": "unir",
-   "titulo": "QUÉ TAN SEGURO",
-   "pares": [
-    [
-     "will",
-     "Muy seguro"
-    ],
-    [
-     "might, may",
-     "Posible"
-    ],
-    [
-     "won't",
-     "Seguro que no"
-    ]
+   "personaje": {
+    "nombre": "Rita",
+    "emoji": "🤔"
+   },
+   "lugar": "⛺",
+   "lineas": [
+    "Le preguntan si va al campamento.",
+    "Todavía no lo sabe."
    ],
-   "mezclar": false,
-   "voz": [
-    "Tres grados de seguridad.",
-    "*Will* es muy seguro.",
-    "*Might* y *may* son posibles.",
-    "*Won't* es seguro que no."
-   ]
+   "titulo": "MIGHT AND MAY",
+   "sub": "posibilidades"
   },
   {
-   "t": "vocab",
+   "t": "definicion",
+   "voz": [
+    "La palabra {maybe} significa quizás.",
+    "Dentro de una oración, esa misma duda se expresa con {might} o {may}."
+   ],
+   "palabra": "Maybe",
+   "texto": "Quizás. Se usa cuando algo puede pasar y también puede no pasar.",
+   "emoji": "🎲"
+  },
+  {
+   "t": "tarjetas",
+   "voz": [
+    "{possible} significa posible.",
+    "{certain} significa seguro.",
+    "{unsure} es la persona que no está segura.",
+    "Y {perhaps} es otra manera de decir quizás."
+   ],
+   "titulo": "PALABRAS SOBRE LA DUDA",
    "items": [
     {
-     "palabra": "It might rain.",
-     "emoji": "🌧️",
-     "trad": "Tal vez llueva."
+     "en": "possible",
+     "es": "posible",
+     "emoji": "🎲"
     },
     {
-     "palabra": "She may come.",
-     "emoji": "🚶",
-     "trad": "Tal vez venga."
+     "en": "certain",
+     "es": "seguro",
+     "emoji": "✅"
     },
     {
-     "palabra": "He might not go.",
-     "emoji": "🚫",
-     "trad": "Tal vez no vaya."
+     "en": "unsure",
+     "es": "con dudas",
+     "emoji": "🤷"
+    },
+    {
+     "en": "perhaps",
+     "es": "quizás",
+     "emoji": "💭"
     }
-   ],
+   ]
+  },
+  {
+   "t": "flujo",
    "voz": [
-    "Primer ejemplo: la lluvia.",
-    "Segundo ejemplo: ella.",
-    "Tercer ejemplo: él."
+    "Así se arma la oración. Primero la persona: {My uncle}.",
+    "Después la palabra de la duda: {might}.",
+    "Luego el verbo en forma base: {drive}.",
+    "Y al final el resto: {us there}. Quizás mi tío nos lleve."
+   ],
+   "titulo": "EL ORDEN",
+   "items": [
+    "My uncle",
+    "might",
+    "drive",
+    "us there"
+   ]
+  },
+  {
+   "t": "completa",
+   "voz": [
+    "Probemos juntos. Hay un lugar vacío en la oración.",
+    "Pensá cuál de las tres formas del verbo va después de may.",
+    "Va {bring}: {Ian may bring his guitar.} Quizás Ian traiga la guitarra."
+   ],
+   "antes": "Ian may",
+   "despues": "his guitar.",
+   "opciones": [
+    "brings",
+    "to bring",
+    "bring"
+   ],
+   "correcta": 2,
+   "traduccion": "Quizás Ian traiga su guitarra"
+  },
+  {
+   "t": "escala",
+   "voz": [
+    "Ordenemos tres respuestas de menor a mayor seguridad. La primera niega con firmeza: {I will not come.}",
+    "La del medio deja la duda: {I might come.}",
+    "Y la última promete: {I will come.}"
+   ],
+   "titulo": "MEDIDOR DE SEGURIDAD",
+   "items": [
+    {
+     "txt": "I will not come.",
+     "emoji": "❌",
+     "valor": 1
+    },
+    {
+     "txt": "I might come.",
+     "emoji": "🤔",
+     "valor": 2
+    },
+    {
+     "txt": "I will come.",
+     "emoji": "✅",
+     "valor": 3
+    }
+   ]
+  },
+  {
+   "t": "vof",
+   "voz": [
+    "Verdadero o falso: las oraciones {I might not sing} y {I will not sing} dicen exactamente lo mismo.",
+    "Pensalo antes de que termine el tiempo.",
+    "Es falso: con might queda la duda, y con will not es seguro que no."
+   ],
+   "afirmacion": "«I might not sing» = «I will not sing»",
+   "emoji": "🎤",
+   "verdadero": false,
+   "explicacion": "Might deja la duda abierta"
+  },
+  {
+   "t": "memoria",
+   "voz": [
+    "Memorizá estas palabras sobre la duda: {might}, {may}, {maybe} y {perhaps}.",
+    "Ahora se tapan. ¿Cuál se esconde?",
+    "Era {may}, que expresa posibilidad delante del verbo."
+   ],
+   "titulo": "MEMORIA",
+   "items": [
+    "might",
+    "may",
+    "maybe",
+    "perhaps"
+   ],
+   "falta": 1
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos errores muy comunes.",
+    "La palabra might no lleva ese. Lo correcto es {It might hail tonight.}",
+    "Y para negar no se usa doesn t. Lo correcto es {She might not join.}"
+   ],
+   "items": [
+    {
+     "mal": "It mights hail tonight",
+     "bien": "It might hail tonight"
+    },
+    {
+     "mal": "She doesn't might join",
+     "bien": "She might not join"
+    }
    ]
   },
   {
    "t": "pregunta",
-   "pregunta": "Después de might el verbo va…",
+   "voz": [
+    "Tu turno. Todavía hay duda sobre el partido.",
+    "Pensá antes de que termine el tiempo.",
+    "Era {We might win}: might muestra posibilidad y va con el verbo base."
+   ],
+   "pregunta": "No sabés si tu equipo va a ganar. ¿Qué decís?",
    "opciones": [
-    "en forma base",
-    "con to",
-    "con ing"
+    "We might win.",
+    "We will win for sure.",
+    "We might to win."
    ],
-   "correcta": 0,
-   "voz": [
-    "Te toca: el verbo.",
-    "¿En base, con *to* o con *ing*?",
-    "En *forma base*."
-   ]
-  },
-  {
-   "t": "errores",
-   "items": [
-    {
-     "mal": "She might to come",
-     "bien": "She might come"
-    },
-    {
-     "mal": "It will might rain",
-     "bien": "It might rain"
-    }
-   ],
-   "voz": [
-    "Errores típicos.",
-    "Poner *to* después de *might*.",
-    "Y juntar *will* con *might*."
-   ]
+   "correcta": 0
   },
   {
    "t": "resumen",
    "voz": [
-    "Repasemos.",
-    "*Might* y *may* expresan posibilidad.",
-    "Después va el *verbo base*.",
-    "*Will* es más seguro.",
-    "¡Clase terminada! Ahora, *a practicar*."
+    "Repasemos la duda y la certeza.",
+    "Con *might y may*, algo es posible.",
+    "Para *negar*, sumá not después.",
+    "Con *will*, mostrás seguridad.",
+    "¡Clase terminada! Ahora, *a practicar* lo que viste."
    ],
    "items": [
     [
-     "MIGHT Y MAY",
-     "posibilidad"
+     "MIGHT / MAY",
+     "posible"
     ],
     [
-     "VERBO",
-     "forma base"
+     "NEGATIVA",
+     "might not"
     ],
     [
      "WILL",

@@ -7,190 +7,265 @@
  "escenas": [
   {
    "t": "reto",
-   "texto": "¿Con qué forma se cuenta un plan acordado para mañana?",
-   "segundos": 6,
-   "respuesta": "Presente continuo",
-   "emoji": "📅",
-   "titulo": "PLANES",
-   "sub": "presente continuo para el futuro",
    "voz": [
-    "Desafío: ¿con qué forma se cuenta un plan acordado? Seis segundos.",
-    "*Presente continuo*.",
-    "Hoy: *planes para el futuro*."
-   ]
+    "Desafío: ya quedaste con alguien para la semana que viene. ¿En qué tiempo lo contás en inglés?",
+    "Aunque es futuro, se usa una forma que parece de presente.",
+    "Hoy aprendés el *present continuous* para planes acordados."
+   ],
+   "texto": "Ya está organizado: ¿cómo lo contás?",
+   "segundos": 6,
+   "respuesta": "Present continuous",
+   "emoji": "📅",
+   "titulo": "FUTURE PLANS",
+   "sub": "present continuous"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Un {arrangement} es un arreglo, algo que ya está acordado.",
+    "Como ya está organizado, en inglés alcanza con el presente continuo y una expresión de tiempo."
+   ],
+   "palabra": "Arrangement",
+   "texto": "Plan que ya quedó organizado con otra persona, un horario o un lugar.",
+   "emoji": "🤝"
   },
   {
    "t": "oracion",
-   "titulo": "UN PLAN ACORDADO",
+   "voz": [
+    "Primero van las personas: {We}.",
+    "Como somos varios, sigue {are}.",
+    "Después el verbo con ing: {visiting}.",
+    "Luego lo que visitamos: {the planetarium}.",
+    "Y al final cuándo: {next Thursday}.",
+    "La oración completa es {We are visiting the planetarium next Thursday}."
+   ],
+   "titulo": "ARMAMOS EL PLAN",
    "partes": [
     {
-     "txt": "I",
+     "txt": "We",
      "rol": "sujeto"
     },
     {
-     "txt": "am meeting",
+     "txt": "are",
      "rol": "verbo"
     },
     {
-     "txt": "my friends",
+     "txt": "visiting",
+     "rol": "verbo"
+    },
+    {
+     "txt": "the planetarium",
      "rol": "complemento"
     },
     {
-     "txt": "tomorrow",
+     "txt": "next Thursday",
      "rol": "tiempo"
     }
    ],
-   "traduccion": "Mañana me junto con mis amigos",
+   "traduccion": "Visitamos el planetario el jueves que viene"
+  },
+  {
+   "t": "tabla",
    "voz": [
-    "Primero, *quién*.",
-    "Después, *am* más el verbo con *ing*.",
-    "Luego, *con quién*.",
-    "Y por último, *cuándo*.",
-    "Significa que mañana se junta con sus amigos."
+    "El verbo to be cambia según quién hace el plan.",
+    "Con la primera persona va am: {I am baking tomorrow.}",
+    "Con él o ella va is: {Mila is skating tonight.}",
+    "Y con varias personas va are: {They are leaving on Monday.}"
+   ],
+   "titulo": "AM, IS, ARE",
+   "columnas": [
+    "Persona",
+    "Va",
+    "Plan"
+   ],
+   "filas": [
+    [
+     "I",
+     "am",
+     "I am baking tomorrow."
+    ],
+    [
+     "he, she",
+     "is",
+     "Mila is skating tonight."
+    ],
+    [
+     "they",
+     "are",
+     "They are leaving on Monday."
+    ]
    ]
   },
   {
-   "t": "tarjetas",
-   "titulo": "CUÁNDO",
-   "items": [
+   "t": "linea",
+   "voz": [
+    "Mirá la semana de {Dylan}. Empieza con esta noche: {Tonight he is calling his cousin.}",
+    "Sigue mañana: {Tomorrow he is getting a haircut.}",
+    "Más adelante: {On Friday he is playing in a concert.}",
+    "Y la semana próxima: {Next week he is starting swimming lessons.}"
+   ],
+   "titulo": "LA SEMANA DE DYLAN",
+   "eventos": [
     {
-     "en": "tomorrow",
-     "es": "mañana",
-     "emoji": "🌅"
+     "fecha": "tonight",
+     "txt": "calling his cousin",
+     "emoji": "📞"
     },
     {
-     "en": "tonight",
-     "es": "esta noche",
-     "emoji": "🌙"
+     "fecha": "tomorrow",
+     "txt": "getting a haircut",
+     "emoji": "✂️"
     },
     {
-     "en": "next week",
-     "es": "la semana que viene",
-     "emoji": "📆"
+     "fecha": "on Friday",
+     "txt": "playing in a concert",
+     "emoji": "🎺"
+    },
+    {
+     "fecha": "next week",
+     "txt": "starting lessons",
+     "emoji": "🏊"
+    }
+   ]
+  },
+  {
+   "t": "dialogo",
+   "voz": [
+    "{Zoe} quiere invitar a {Ian} y pregunta: {Are you doing anything on Sunday?}",
+    "Él ya tiene algo: {Yes, I am. I am flying a drone with my uncle.}",
+    "Ella prueba otro día: {And what are you doing on Monday?}",
+    "Y él queda libre: {Nothing yet. Let's meet!}"
+   ],
+   "personas": [
+    {
+     "nombre": "Zoe",
+     "emoji": "👧"
+    },
+    {
+     "nombre": "Ian",
+     "emoji": "👦"
     }
    ],
-   "voz": [
-    "Primera expresión: *tomorrow*.",
-    "Segunda expresión: *tonight*.",
-    "Tercera expresión: *next week*."
-   ]
-  },
-  {
-   "t": "comparar",
-   "a": {
-    "cab": "PRESENTE SIMPLE",
-    "texto": "Rutinas",
-    "emoji": "🔁"
-   },
-   "b": {
-    "cab": "PRESENTE CONTINUO",
-    "texto": "Planes y lo de ahora",
-    "emoji": "⏱️"
-   },
-   "signo": "vs",
-   "voz": [
-    "Dos usos.",
-    "El *simple* cuenta rutinas.",
-    "El *continuo* cuenta planes y lo de ahora."
+   "lineas": [
+    {
+     "quien": 0,
+     "txt": "Are you doing anything on Sunday?",
+     "trad": "¿Hacés algo el domingo?"
+    },
+    {
+     "quien": 1,
+     "txt": "Yes, I am. I am flying a drone with my uncle.",
+     "trad": "Sí. Vuelo un dron con mi tío."
+    },
+    {
+     "quien": 0,
+     "txt": "And what are you doing on Monday?",
+     "trad": "¿Y el lunes?"
+    },
+    {
+     "quien": 1,
+     "txt": "Nothing yet. Let's meet!",
+     "trad": "Nada todavía. ¡Juntémonos!"
+    }
    ]
   },
   {
    "t": "completa",
-   "antes": "I",
-   "despues": "meeting my friends tomorrow.",
-   "opciones": [
-    "is",
-    "am",
-    "are"
-   ],
-   "correcta": 1,
    "voz": [
-    "Te toca: el auxiliar.",
-    "¿is, am, o are?",
-    "*Am*, con *I*."
+    "Completemos juntos una oración sobre un plan. Mirá el lugar vacío.",
+    "Pensá cuál de las tres formas va después del verbo to be.",
+    "Va {cooking}: {Rita is cooking for us tonight.} Rita cocina para nosotros esta noche."
+   ],
+   "antes": "Rita is",
+   "despues": "for us tonight.",
+   "opciones": [
+    "cook",
+    "cooks",
+    "cooking"
+   ],
+   "correcta": 2,
+   "traduccion": "Rita cocina para nosotros esta noche"
+  },
+  {
+   "t": "mazo",
+   "voz": [
+    "Practiquemos preguntas y respuestas. A {Are you sleeping over on Saturday?} se contesta {No, I am not.}",
+    "A {Is Mila acting in the play?} se contesta {Yes, she is.}",
+    "Y a {Where are they camping next week?} se contesta con un lugar: {Near the lake.}"
+   ],
+   "titulo": "PREGUNTA Y RESPUESTA",
+   "items": [
+    {
+     "frente": "Are you sleeping over on Saturday?",
+     "dorso": "No, I am not.",
+     "emoji": "🛏️"
+    },
+    {
+     "frente": "Is Mila acting in the play?",
+     "dorso": "Yes, she is.",
+     "emoji": "🎭"
+    },
+    {
+     "frente": "Where are they camping next week?",
+     "dorso": "Near the lake.",
+     "emoji": "⛺"
+    }
    ]
   },
   {
    "t": "errores",
+   "voz": [
+    "Dos errores que aparecen mucho.",
+    "No te olvides del verbo to be. Lo correcto es {I am seeing the vet tomorrow.}",
+    "Y en la pregunta, to be va antes de la persona. Lo correcto es {What are you doing this evening?}"
+   ],
    "items": [
     {
-     "mal": "We meet them tomorrow",
-     "bien": "We are meeting them tomorrow"
+     "mal": "I seeing the vet tomorrow",
+     "bien": "I am seeing the vet tomorrow"
     },
     {
-     "mal": "She is watch a movie",
-     "bien": "She is watching a movie"
+     "mal": "What you are doing this evening?",
+     "bien": "What are you doing this evening?"
     }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Tu turno. Completá el plan de {Ian} con su bici nueva.",
+    "Pensá antes de que termine el tiempo.",
+    "Era {is collecting}: él lleva is y el verbo va con ing."
    ],
-   "voz": [
-    "Errores típicos.",
-    "Usar el *presente simple* para un plan.",
-    "Y olvidar el *ing*."
-   ]
-  },
-  {
-   "t": "definicion",
-   "palabra": "Plan acordado",
-   "texto": "Algo que ya está organizado: con quién, cuándo o dónde.",
-   "emoji": "📘",
-   "voz": [
-    "Veamos *Plan acordado*.",
-    "Algo que ya está organizado: con quién, cuándo o dónde."
-   ]
-  },
-  {
-   "t": "pasos",
-   "titulo": "CONTAR UN PLAN",
-   "items": [
-    {
-     "txt": "Es un plan acordado: presente continuo.",
-     "emoji": "1️⃣"
-    },
-    {
-     "txt": "Se usa am más -ing: meeting.",
-     "emoji": "2️⃣"
-    },
-    {
-     "txt": "Resultado: I am meeting my friends tomorrow.",
-     "emoji": "3️⃣"
-    }
+   "pregunta": "Ian ___ his new bike on Saturday.",
+   "opciones": [
+    "is collecting",
+    "collecting",
+    "are collecting"
    ],
-   "voz": [
-    "Resolvamos un caso: Decí que mañana te juntás con amigos.",
-    "Es un plan acordado: presente continuo.",
-    "Se usa am más -ing: meeting.",
-    "Resultado: I am meeting my friends tomorrow."
-   ]
-  },
-  {
-   "t": "consejo",
-   "texto": "Un plan acordado casi siempre lleva un día o una hora.",
-   "emoji": "💡",
-   "voz": [
-    "Un consejo: Un plan acordado casi siempre lleva un día o una hora."
-   ]
+   "correcta": 0
   },
   {
    "t": "resumen",
    "voz": [
-    "Repasemos.",
-    "Un *plan acordado* va en *presente continuo*.",
-    "Se forma con *am, is o are* más *ing*.",
-    "Siempre lleva una *expresión de tiempo*.",
-    "¡Clase terminada! Ahora, *a practicar*."
+    "Repasemos los planes acordados.",
+    "Se arman con *to be* y un verbo con ing.",
+    "La *expresión de tiempo* muestra que es futuro.",
+    "En la *pregunta*, to be va adelante.",
+    "¡Clase terminada! Ahora, *a practicar* lo que viste."
    ],
    "items": [
     [
-     "PLAN ACORDADO",
-     "presente continuo"
-    ],
-    [
      "FORMA",
-     "am, is, are más ing"
+     "am, is, are + -ing"
     ],
     [
      "TIEMPO",
-     "tomorrow, tonight"
+     "tonight, next week"
+    ],
+    [
+     "PREGUNTA",
+     "to be adelante"
     ]
    ],
    "fin": {

@@ -6,117 +6,239 @@
  "sub": "Inglés I · Misión 5 · Nivel 3",
  "escenas": [
   {
-   "t": "noticia",
-   "cinta": "REDES",
-   "titular": "Las redes sociales, dos caras",
-   "bajada": "Ventajas y desventajas",
+   "t": "historia",
+   "voz": [
+    "{Zoe} y {Ian} discuten sobre las redes sociales.",
+    "Una solo ve lo bueno y el otro solo lo malo.",
+    "Hoy aprendés a mostrar *los dos lados* en inglés."
+   ],
+   "personaje": {
+    "nombre": "Zoe",
+    "emoji": "👧"
+   },
+   "lugar": "💬",
+   "lineas": [
+    "Zoe solo ve lo bueno.",
+    "Ian solo ve lo malo."
+   ],
+   "titulo": "PROS AND CONS",
+   "sub": "los dos lados"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Una {balanced opinion} es una opinión equilibrada.",
+    "No esconde el lado que no te gusta: lo cuenta y después decide."
+   ],
+   "palabra": "Balanced opinion",
+   "texto": "Opinión que muestra lo bueno y lo malo antes de sacar una conclusión.",
+   "emoji": "⚖️"
+  },
+  {
+   "t": "venn",
+   "voz": [
+    "Pongamos dos acciones de las redes en un diagrama. Del lado bueno está seguir a tu equipo: {follow my team}.",
+    "Del lado malo, quedarse mirando la pantalla hasta tarde: {scroll late at night}.",
+    "Y en el medio queda publicar un video: {post a video}, que puede salir bien o mal según lo que muestre.",
+    "Por eso conviene pensar antes de publicar."
+   ],
+   "a": "PROS",
+   "b": "CONS",
+   "itemsA": [
+    "follow my team",
+    "learn new things"
+   ],
+   "itemsB": [
+    "scroll late at night",
+    "read rude comments"
+   ],
+   "ambos": [
+    "post a video"
+   ]
+  },
+  {
+   "t": "pronunciacion",
+   "voz": [
+    "Atención a cómo suenan. {privacy} es privacidad.",
+    "{comment} es comentario, con la fuerza al principio.",
+    "Y {advantage}, ventaja, lleva la fuerza en la segunda parte."
+   ],
+   "titulo": "CÓMO SUENA",
+   "palabras": [
+    {
+     "en": "privacy",
+     "como": "práivasi",
+     "es": "privacidad"
+    },
+    {
+     "en": "comment",
+     "como": "cóment",
+     "es": "comentario"
+    },
+    {
+     "en": "advantage",
+     "como": "advántich",
+     "es": "ventaja"
+    }
+   ]
+  },
+  {
+   "t": "pasos",
+   "voz": [
+    "Armemos un párrafo sobre los grupos de mensajes, parte por parte.",
+    "Paso uno, lo bueno: {One advantage is that we organise games fast.}",
+    "Paso dos, el giro: {On the other hand,}.",
+    "Paso tres, lo malo: {my phone rings all the time.}",
+    "Y paso cuatro, tu conclusión: {I like them, but I mute them at night.}"
+   ],
+   "titulo": "UN PÁRRAFO CON DOS LADOS",
+   "items": [
+    {
+     "txt": "One advantage is...",
+     "emoji": "1️⃣"
+    },
+    {
+     "txt": "On the other hand,",
+     "emoji": "2️⃣"
+    },
+    {
+     "txt": "my phone rings all the time.",
+     "emoji": "3️⃣"
+    },
+    {
+     "txt": "I mute them at night.",
+     "emoji": "4️⃣"
+    }
+   ]
+  },
+  {
+   "t": "balanza",
+   "voz": [
+    "Pesemos los videos cortos. De un lado: enseñan trucos y hacen reír.",
+    "Del otro: distraen y cuesta parar de mirarlos.",
+    "No hay un resultado igual para todos: depende de cuánto tiempo les des."
+   ],
+   "izq": {
+    "cab": "PROS",
+    "items": [
+     "quick tricks",
+     "good fun"
+    ]
+   },
+   "der": {
+    "cab": "CONS",
+    "items": [
+     "distraction",
+     "hard to stop"
+    ]
+   },
+   "gana": "der"
+  },
+  {
+   "t": "deslizador",
+   "voz": [
+    "Movemos el control según las horas de uso. Con poco tiempo: {I check my messages and stop.}",
+    "Un poco más: {I watch some videos.}",
+    "Mucho: {I forget my homework.}",
+    "Y demasiado: {I go to sleep very late.}"
+   ],
+   "titulo": "CUÁNTO TIEMPO",
+   "min": 1,
+   "max": 5,
    "emoji": "📲",
-   "titulo": "PROS Y CONTRAS",
-   "sub": "redes sociales",
-   "voz": [
-    "Noticia: las redes sociales tienen dos caras.",
-    "Ventajas y desventajas.",
-    "Hoy: *pros y contras*."
+   "paradas": [
+    {
+     "v": 1,
+     "txt": "check and stop"
+    },
+    {
+     "v": 2,
+     "txt": "some videos"
+    },
+    {
+     "v": 3,
+     "txt": "forget homework"
+    },
+    {
+     "v": 4,
+     "txt": "sleep very late"
+    }
    ]
   },
   {
-   "t": "bloques",
-   "titulo": "CÓMO SE CLASIFICA",
+   "t": "dilema",
+   "voz": [
+    "Alguien que no conocés te pide tu dirección por mensaje. ¿Qué hacés?",
+    "Elegí antes de que termine el tiempo.",
+    "No la das y le avisás a una persona adulta: cuidar tu privacidad es lo primero."
+   ],
+   "situacion": "Un desconocido pide tu dirección",
+   "emoji": "🕵️",
+   "a": {
+    "txt": "No la doy y aviso",
+    "consecuencia": "Cuidás tu privacidad ✔",
+    "emoji": "🛡️"
+   },
+   "b": {
+    "txt": "Se la mando",
+    "consecuencia": "Queda expuesta",
+    "emoji": "⚠️"
+   }
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos errores típicos.",
+    "Después de la expresión hace falta una oración con sujeto. Lo correcto es {One advantage is that we can chat.}",
+    "Y el conector empieza con on. Lo correcto es {On the other hand.}"
+   ],
    "items": [
     {
-     "cab": "VENTAJA",
-     "txt": "Estar en contacto, Compartir fotos"
+     "mal": "One advantage is can chat",
+     "bien": "One advantage is that we can chat"
     },
     {
-     "cab": "DESVENTAJA",
-     "txt": "Perder tiempo, Noticias falsas"
+     "mal": "In the other hand",
+     "bien": "On the other hand"
     }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Tu turno. Elegí el conector que une las dos ideas sobre los mapas.",
+    "Pensá antes de que termine el tiempo.",
+    "Era {On the other hand}, porque la segunda idea va en contra."
    ],
-   "voz": [
-    "¿Ventaja o desventaja?",
-    "*Estar en contacto* y *compartir fotos*: ventajas.",
-    "*Perder tiempo* y *noticias falsas*: desventajas."
-   ]
-  },
-  {
-   "t": "tarjetas",
-   "titulo": "CONECTORES",
-   "items": [
-    {
-     "en": "One advantage is…",
-     "es": "Una ventaja es…",
-     "emoji": "➕"
-    },
-    {
-     "en": "One disadvantage is…",
-     "es": "Una desventaja es…",
-     "emoji": "➖"
-    },
-    {
-     "en": "On the other hand,",
-     "es": "Por otro lado,",
-     "emoji": "🔄"
-    }
-   ],
-   "voz": [
-    "Para presentar una ventaja.",
-    "Para presentar una desventaja.",
-    "Y para contrastar."
-   ]
-  },
-  {
-   "t": "antesdespues",
-   "antes": {
-    "cab": "SOLO UN LADO",
-    "emoji": "❌",
-    "texto": "Sin ventajas o sin desventajas"
-   },
-   "despues": {
-    "cab": "EQUILIBRADA",
-    "emoji": "✅",
-    "texto": "Ventajas, desventajas y conectores"
-   },
-   "voz": [
-    "Una opinión de un solo lado queda incompleta.",
-    "Una equilibrada muestra los dos lados."
-   ]
-  },
-  {
-   "t": "quiz4",
-   "pregunta": "Para contrastar se usa…",
+   "pregunta": "Maps are helpful. ___, they use my battery quickly.",
    "opciones": [
     "On the other hand",
-    "For example",
-    "In conclusion"
+    "One advantage",
+    "Because"
    ],
-   "correcta": 0,
-   "voz": [
-    "Te toca: contrastar.",
-    "¿Cuál de las tres frases sirve para contrastar?",
-    "*On the other hand*."
-   ]
+   "correcta": 0
   },
   {
    "t": "resumen",
    "voz": [
-    "Repasemos.",
-    "Las redes tienen *ventajas* y *desventajas*.",
-    "Los *conectores* ordenan las ideas.",
-    "Una opinión *equilibrada* muestra los dos lados.",
-    "¡Clase terminada! Ahora, *a practicar*."
+    "Repasemos para opinar con equilibrio.",
+    "Presentá lo bueno con *one advantage*.",
+    "Cambiá de lado con *on the other hand*.",
+    "Presentá lo malo con *one disadvantage*.",
+    "¡Clase terminada! Ahora, *a practicar* lo que viste."
    ],
    "items": [
     [
-     "VENTAJAS",
-     "contacto y fotos"
+     "PRO",
+     "One advantage is..."
     ],
     [
-     "DESVENTAJAS",
-     "tiempo y noticias falsas"
+     "GIRO",
+     "On the other hand"
     ],
     [
-     "CONECTORES",
-     "ordenan las ideas"
+     "CONTRA",
+     "One disadvantage is..."
     ]
    ],
    "fin": {

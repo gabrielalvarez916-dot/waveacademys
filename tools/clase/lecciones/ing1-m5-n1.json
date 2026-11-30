@@ -6,153 +6,230 @@
  "sub": "Inglés I · Misión 5 · Nivel 1",
  "escenas": [
   {
-   "t": "noticia",
-   "cinta": "TECNOLOGÍA",
-   "titular": "Tu mochila digital",
-   "bajada": "¿Qué aparatos llevas?",
-   "emoji": "🎒",
-   "titulo": "GADGETS Y APPS",
-   "sub": "vocabulario de tecnología",
+   "t": "reto",
    "voz": [
-    "Noticia: tu mochila digital.",
-    "¿Qué aparatos llevas?",
-    "Hoy: *gadgets y apps*."
-   ]
+    "Desafío: se te rompió algo del equipo y tenés que pedir ayuda en inglés. ¿Sabés cómo se llama cada parte?",
+    "Sin el nombre es difícil explicarlo.",
+    "Hoy aprendés *aparatos y apps*: sus nombres, sus acciones y para qué sirven."
+   ],
+   "texto": "¿Sabés nombrar tu tecnología en inglés?",
+   "segundos": 6,
+   "respuesta": "Partes, acciones y usos",
+   "emoji": "📱",
+   "titulo": "GADGETS AND APPS",
+   "sub": "nombrar y explicar"
   },
   {
-   "t": "tarjetas",
-   "titulo": "PARTES Y ACCESORIOS",
+   "t": "definicion",
+   "voz": [
+    "En inglés, {device} es la palabra general para un aparato electrónico.",
+    "Un teléfono, una tablet y un reloj inteligente son todos {devices}."
+   ],
+   "palabra": "Device",
+   "texto": "Objeto electrónico que usás para una tarea, como un teléfono o un reloj.",
+   "emoji": "📟"
+  },
+  {
+   "t": "vocab",
+   "voz": [
+    "{speaker} es el parlante.",
+    "{cable} es el cable.",
+    "{memory card} es la tarjeta de memoria.",
+    "{printer} es la impresora.",
+    "Y {webcam} es la cámara para videollamadas."
+   ],
    "items": [
     {
-     "en": "screen",
-     "es": "pantalla",
-     "emoji": "📱"
+     "palabra": "speaker",
+     "emoji": "🔊",
+     "trad": "parlante"
     },
     {
-     "en": "battery",
-     "es": "batería",
-     "emoji": "🔋"
+     "palabra": "cable",
+     "emoji": "🔌",
+     "trad": "cable"
     },
     {
-     "en": "charger",
-     "es": "cargador",
-     "emoji": "🔌"
+     "palabra": "memory card",
+     "emoji": "💾",
+     "trad": "tarjeta de memoria"
     },
     {
-     "en": "headphones",
-     "es": "auriculares",
-     "emoji": "🎧"
+     "palabra": "printer",
+     "emoji": "🖨️",
+     "trad": "impresora"
+    },
+    {
+     "palabra": "webcam",
+     "emoji": "📹",
+     "trad": "cámara web"
     }
-   ],
-   "voz": [
-    "Primera palabra: *screen*.",
-    "Segunda palabra: *battery*.",
-    "Tercera palabra: *charger*.",
-    "Cuarta palabra: *headphones*."
    ]
   },
   {
-   "t": "oracion",
-   "titulo": "PARA QUÉ LO USO",
-   "partes": [
-    {
-     "txt": "I",
-     "rol": "sujeto"
-    },
-    {
-     "txt": "use my phone",
-     "rol": "verbo"
-    },
-    {
-     "txt": "to take photos",
-     "rol": "complemento"
-    }
-   ],
-   "traduccion": "Uso el celular para sacar fotos",
+   "t": "zoom",
    "voz": [
-    "Primero, *quién*.",
-    "Después, el aparato que *usa*.",
-    "Luego, *para qué*, con *to*.",
-    "Significa que usa el celular para sacar fotos."
+    "Miremos un teléfono desde lejos hasta el detalle. Primero ves el aparato entero: {a mobile phone}.",
+    "Acercás la vista y aparece la parte de vidrio: {the touch screen}.",
+    "Más cerca, dentro de la pantalla, hay un dibujito: {an icon}.",
+    "Y al tocarlo se abre un programa: {a weather app}."
+   ],
+   "niveles": [
+    {
+     "emoji": "📱",
+     "txt": "a mobile phone"
+    },
+    {
+     "emoji": "🪟",
+     "txt": "the touch screen"
+    },
+    {
+     "emoji": "🔲",
+     "txt": "an icon"
+    },
+    {
+     "emoji": "⛅",
+     "txt": "a weather app"
+    }
    ]
   },
   {
-   "t": "pronunciacion",
-   "titulo": "CÓMO SE DICEN",
-   "palabras": [
+   "t": "transforma",
+   "voz": [
+    "Armemos una oración sobre el uso. Empezamos con lo que usás: {I use a webcam.}",
+    "Para decir para qué, sumamos to y la acción: {I use a webcam to talk to my aunt.}",
+    "Si habla de otra persona, el primer verbo cambia: {Dylan uses a webcam to talk to his aunt.}",
+    "Y para preguntar: {What do you use a webcam for?}"
+   ],
+   "titulo": "DECIR PARA QUÉ",
+   "pasos": [
     {
-     "en": "charger",
-     "como": "chárcher",
-     "es": "cargador"
+     "txt": "I use a webcam.",
+     "nota": "qué usás"
     },
     {
-     "en": "battery",
-     "como": "báteri",
-     "es": "batería"
+     "txt": "I use a webcam to talk to my aunt.",
+     "nota": "to + verbo base"
+    },
+    {
+     "txt": "Dylan uses a webcam to talk to his aunt.",
+     "nota": "él: uses"
+    },
+    {
+     "txt": "What do you use a webcam for?",
+     "nota": "preguntar el uso"
     }
-   ],
-   "voz": [
-    "Primera palabra: *charger*.",
-    "Segunda palabra: *battery*."
    ]
+  },
+  {
+   "t": "unir",
+   "voz": [
+    "Cada acción tiene su momento. Mirá las dos columnas.",
+    "Si el teléfono está apagado, vas con {switch it on}.",
+    "Si querés bajar el volumen, usás {turn it down}.",
+    "Y para guardar un trabajo, elegís {save the file}."
+   ],
+   "titulo": "ACCIÓN Y MOMENTO",
+   "pares": [
+    [
+     "Está apagado",
+     "switch it on"
+    ],
+    [
+     "Suena muy fuerte",
+     "turn it down"
+    ],
+    [
+     "Terminaste la tarea",
+     "save the file"
+    ]
+   ]
+  },
+  {
+   "t": "pistas",
+   "voz": [
+    "Adiviná el aparato con estas pistas.",
+    "Primera: {You use it to hear music in your room.}",
+    "Segunda: {Other people can hear it too.}",
+    "Es un {speaker}: a diferencia de los auriculares, lo escuchan todos."
+   ],
+   "problema": "¿Qué es?",
+   "pistas": [
+    "You use it to hear music.",
+    "Other people can hear it too."
+   ],
+   "respuesta": "a speaker"
   },
   {
    "t": "quiz4",
-   "pregunta": "Con app se usa…",
-   "opciones": [
-    "a",
-    "an",
-    "the"
-   ],
-   "correcta": 1,
    "voz": [
-    "Te toca: el artículo.",
-    "¿a, an, o the?",
-    "*An app*."
+    "Pensá este caso: querés tener en papel el dibujo que hiciste en la computadora. ¿Qué aparato usás?",
+    "Elegí antes de que termine el tiempo.",
+    "Usás {a printer}, porque es la que pasa el archivo al papel."
+   ],
+   "pregunta": "¿Qué usás para tener tu dibujo en papel?",
+   "opciones": [
+    "a printer",
+    "a speaker",
+    "a webcam",
+    "a cable"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos errores muy repetidos.",
+    "Delante de app va an. Lo correcto es {I use an app for maps.}",
+    "Y para decir para qué con un verbo va to. Lo correcto es {I use my cable to charge.}"
+   ],
+   "items": [
+    {
+     "mal": "I use a app for maps",
+     "bien": "I use an app for maps"
+    },
+    {
+     "mal": "I use my cable for charge",
+     "bien": "I use my cable to charge"
+    }
    ]
   },
   {
-   "t": "corrige",
-   "titulo": "ERRORES TÍPICOS",
-   "cambios": [
-    {
-     "antes": "I use a app",
-     "despues": "I use an app",
-     "motivo": ""
-    },
-    {
-     "antes": "I use my phone taking photos",
-     "despues": "I use my phone to take photos",
-     "motivo": ""
-    }
-   ],
+   "t": "pregunta",
    "voz": [
-    "Errores típicos.",
-    "Escribir *a app*.",
-    "Y usar *ing* después de *to*."
-   ]
+    "Tu turno. Completá la oración sobre la tarjeta de memoria de {Mila}.",
+    "Pensá antes de que termine el tiempo.",
+    "Era {to}, que presenta la acción: guardar sus fotos."
+   ],
+   "pregunta": "Mila uses a memory card ___ keep her photos.",
+   "opciones": [
+    "to",
+    "for to",
+    "at"
+   ],
+   "correcta": 0
   },
   {
    "t": "resumen",
    "voz": [
-    "Repasemos.",
-    "Aprendimos *aparatos y partes*.",
-    "Con *app* se usa *an*.",
-    "*To* más verbo dice para qué sirve.",
-    "¡Clase terminada! Ahora, *a practicar*."
+    "Repasemos tu vocabulario.",
+    "Cada *parte* y aparato tiene su nombre.",
+    "Las *acciones* dicen qué le hacés al equipo.",
+    "Para el *uso*, usá to y un verbo en forma base.",
+    "¡Clase terminada! Ahora, *a practicar* lo que viste."
    ],
    "items": [
     [
-     "APARATOS",
-     "screen, battery, charger"
+     "PARTES",
+     "speaker, cable, printer"
     ],
     [
-     "AN APP",
-     "artículo"
+     "ACCIONES",
+     "switch on, save"
     ],
     [
-     "TO + VERBO",
-     "para qué sirve"
+     "USO",
+     "use + objeto + to"
     ]
    ],
    "fin": {
