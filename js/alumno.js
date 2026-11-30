@@ -240,7 +240,7 @@
       if (practicas.error) throw practicas.error;
       var tarjetasPractica = (practicas.data || []).map(function (p) {
         var tituloLeccion = p.lessons && p.lessons.title || 'Lección vinculada';
-        var href = '/' + String(p.activity_path || '').replace(/^\\/+/, '');
+        var href = '/' + String(p.activity_path || '').replace(/^\/+/, '');
         return '<article class="taller-sin-contenido" style="margin-top:14px">' +
           '<span class="taller-etiqueta">Práctica vinculada a una lección</span>' +
           '<h2>' + esc(p.activity_title || 'Actividad de práctica') + '</h2>' +
