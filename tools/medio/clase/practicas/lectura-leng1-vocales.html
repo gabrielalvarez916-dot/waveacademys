@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f0e5">
+<title>Wave · Practicamos las vocales</title>
+<style>
+:root{--ink:#26334a;--muted:#68758a;--paper:#f6f0e5;--white:#fffdf8;--purple:#5945a6;--purple2:#7966c5;--yellow:#f5c85b;--mint:#bfe8d9;--coral:#f3a18d;--line:#e8dfd0}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:var(--paper);color:var(--ink);font-family:Nunito,"Arial Rounded MT Bold",system-ui,sans-serif}
+body{min-height:100svh;display:flex;justify-content:center;padding:clamp(12px,3vw,32px)}
+main{width:min(100%,900px);display:flex;flex-direction:column;gap:16px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-weight:1000;letter-spacing:.12em;color:var(--purple);font-size:.9rem}
+.tag{background:#e9e2f8;color:var(--purple);border-radius:99px;padding:8px 13px;font-size:.8rem;font-weight:900}
+.progress{height:8px;background:#e6dece;border-radius:20px;overflow:hidden}.progress b{display:block;height:100%;width:20%;background:var(--purple);border-radius:20px;transition:width .25s}
+.card{background:var(--white);border:2px solid var(--line);border-radius:28px;padding:clamp(18px,4vw,34px);box-shadow:0 8px 0 #e9dfcf}
+.eyebrow{text-align:center;color:var(--muted);font-weight:900;font-size:.88rem;letter-spacing:.08em;text-transform:uppercase}
+h1{text-align:center;font-size:clamp(1.35rem,4vw,2rem);margin:8px 0 2px}
+.hint{text-align:center;color:var(--muted);margin:0 auto 18px;max-width:560px;font-weight:700}
+.vowels{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+.vowel-tab{border:2px solid var(--line);background:#fff;border-radius:16px;min-width:48px;height:48px;font-size:1.35rem;font-weight:900;color:var(--purple);cursor:pointer}
+.vowel-tab[aria-current=true]{background:var(--purple);border-color:var(--purple);color:white;box-shadow:0 4px 0 #392a78;transform:translateY(-2px)}
+.lesson{text-align:center;padding:10px 0 2px}
+.big-letter{font-size:clamp(9rem,30vw,15rem);line-height:.95;font-weight:1000;color:var(--purple);text-shadow:0 8px 0 #e4dcf6;animation:float 2.8s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-6px)}}
+.sound-label{font-size:1.05rem;font-weight:900;margin:4px 0 14px}
+.actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+button{font-family:inherit}
+.action{border:0;border-radius:16px;padding:13px 18px;font-size:1rem;font-weight:1000;cursor:pointer;transition:transform .12s,filter .12s}
+.action:active{transform:translateY(2px)}
+.primary{background:var(--purple);color:white;box-shadow:0 4px 0 #392a78}
+.secondary{background:#e9e2f8;color:var(--purple)}
+.record{background:#fde5df;color:#853d31}
+.action:disabled{opacity:.45;cursor:not-allowed;box-shadow:none}
+.examples{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+.example{background:#f8f3e9;border:2px solid var(--line);border-radius:20px;padding:12px 8px;min-width:0}
+.picture{height:92px;display:grid;place-items:center;font-size:3.8rem}
+.word{font-size:1.05rem;font-weight:1000;margin-top:3px}
+.word small{display:block;color:var(--muted);font-size:.72rem;font-weight:800;margin-top:2px}
+.practice{margin-top:18px;background:#f0ecfa;border-radius:20px;padding:18px;text-align:center}
+.practice h2{font-size:1.05rem;margin:0 0 6px}.practice p{margin:0 0 12px;color:#5c5870;font-weight:700}
+.mic-status{font-size:.85rem;font-weight:800;color:var(--muted);min-height:22px;margin-top:10px}
+.navigation{display:flex;justify-content:space-between;gap:12px}
+.navigation .action{min-width:120px}
+.note{text-align:center;color:var(--muted);font-size:.8rem;margin:0 8px 8px}
+@media(max-width:520px){.card{border-radius:22px}.examples{gap:7px}.example{padding:9px 4px}.picture{height:72px;font-size:3rem}.word{font-size:.9rem}.action{padding:12px 14px}.vowel-tab{min-width:43px;height:44px}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="brand">WAVE ACADEMY'S</div><div class="tag">TALLER DE LECTURA · 1.º</div></header>
+<div class="progress" aria-label="Progreso"><b id="progress"></b></div>
+<section class="card">
+ <div class="eyebrow">Escuchá · Mirá · Decí</div>
+ <h1>¡Vamos a conocer las vocales!</h1>
+ <p class="hint">Vamos de a una. Escuchá el sonido todas las veces que quieras.</p>
+ <nav class="vowels" aria-label="Elegir vocal">
+  <button class="vowel-tab" data-v="0" aria-current="true">A</button><button class="vowel-tab" data-v="1" aria-current="false">E</button><button class="vowel-tab" data-v="2" aria-current="false">I</button><button class="vowel-tab" data-v="3" aria-current="false">O</button><button class="vowel-tab" data-v="4" aria-current="false">U</button>
+ </nav>
+ <div class="lesson" aria-live="polite">
+  <div class="big-letter" id="letter">A</div>
+  <div class="sound-label" id="soundLabel">Esta es la A. Suena: ¡aaaaa!</div>
+  <div class="actions">
+   <button class="action primary" id="playSound">▶ Escuchar el sonido</button>
+   <button class="action secondary" id="playWords">🔊 Escuchar ejemplos</button>
+  </div>
+ </div>
+ <div class="examples" id="examples"></div>
+ <div class="practice">
+  <h2>Ahora probá vos</h2>
+  <p>Escuchá otra vez y después grabá tu voz. ¡Podés escucharte!</p>
+  <div class="actions">
+   <button class="action record" id="record">● Grabar mi voz</button>
+   <button class="action primary" id="stop" disabled>■ Terminar</button>
+   <button class="action secondary" id="listen" disabled>▶ Escucharme</button>
+   <button class="action secondary" id="again" disabled>↻ Volver a grabar</button>
+  </div>
+  <div class="mic-status" id="micStatus" role="status">Cuando estés listo, tocá «Grabar mi voz».</div>
+ </div>
+</section>
+<div class="navigation"><button class="action secondary" id="prev" disabled>← Anterior</button><button class="action primary" id="next">Siguiente →</button></div>
+<p class="note">No hay apuro. Podés volver a cualquier vocal y escucharla de nuevo.</p>
+</main>
+<script>
+(function(){
+'use strict';
+const data=[
+ {v:'A',sound:'aaaaa',items:[['✈️','avión'],['🐝','abeja'],['🌳','árbol']]},
+ {v:'E',sound:'eeeee',items:[['🐘','elefante'],['⭐','estrella'],['🪞','espejo']]},
+ {v:'I',sound:'iiiii',items:[['🦎','iguana'],['🏝️','isla'],['🧲','imán']]},
+ {v:'O',sound:'ooooo',items:[['🐻','oso'],['👁️','ojo'],['🐑','oveja']]},
+ {v:'U',sound:'uuuuu',items:[['🍇','uvas'],['🦄','unicornio'],['👆','uno']]}
+];
+let index=0,recorder=null,chunks=[],recordedUrl=null,stream=null;
+const $=id=>document.getElementById(id);
+function stopAudio(){document.querySelectorAll('audio').forEach(a=>{a.pause();a.currentTime=0})}
+function stopTracks(){if(stream){stream.getTracks().forEach(t=>t.stop());stream=null}}
+function clearRecording(){if(recordedUrl){URL.revokeObjectURL(recordedUrl);recordedUrl=null} $('listen').disabled=true;$('again').disabled=true}
+function play(src,fallback){if(!src){if(fallback&&'speechSynthesis'in window){speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(fallback);u.lang='es-AR';u.rate=.72;speechSynthesis.speak(u)}return}
+ stopAudio();const a=new Audio(src);a.play().catch(()=>{if(fallback&&'speechSynthesis'in window){const u=new SpeechSynthesisUtterance(fallback);u.lang='es-AR';u.rate=.72;speechSynthesis.speak(u)}})}
+function paint(){
+ if(recorder&&recorder.state!=='inactive'){recorder.onstop=null;try{recorder.stop()}catch(e){}}
+ recorder=null;stopTracks();$('record').disabled=false;$('stop').disabled=true;
+ const d=data[index];$('letter').textContent=d.v;$('soundLabel').textContent='Esta es la '+d.v+'. Suena: ¡'+d.sound+'!';
+ $('examples').innerHTML=d.items.map(x=>'<div class="example"><div class="picture" aria-hidden="true">'+x[0]+'</div><div class="word">'+x[1]+'<small>Empieza con '+d.v+'</small></div></div>').join('');
+ document.querySelectorAll('.vowel-tab').forEach((b,i)=>b.setAttribute('aria-current',String(i===index)));
+ $('progress').style.width=((index+1)*20)+'%';$('prev').disabled=index===0;$('next').disabled=index===4;$('next').textContent=index===4?'¡Terminé!':'Siguiente →';
+ $('micStatus').textContent='Cuando estés listo, tocá «Grabar mi voz».';
+ stopAudio();if('speechSynthesis'in window)speechSynthesis.cancel();clearRecording();
+}
+document.querySelectorAll('.vowel-tab').forEach(b=>b.addEventListener('click',()=>{index=+b.dataset.v;paint()}));
+$('playSound').addEventListener('click',()=>{const v=data[index].v.toLowerCase();play('/tools/medio/clase/practicas/audio/'+v+'.mp3',data[index].sound+'. '+data[index].sound+'. '+data[index].sound+'.')});
+$('playWords').addEventListener('click',()=>{const v=data[index].v.toLowerCase();play('/tools/medio/clase/practicas/audio/'+v+'-ejemplos.mp3',data[index].items.map(x=>x[1]).join('. '))});
+$('prev').addEventListener('click',()=>{if(index>0){index--;paint()}});
+$('next').addEventListener('click',()=>{if(index<4){index++;paint()}else{$('micStatus').textContent='¡Muy bien! Practicaste las cinco vocales.'}});
+$('record').addEventListener('click',async()=>{
+ if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia||!window.MediaRecorder){$('micStatus').textContent='Este navegador no permite grabar aquí. Probá desde Chrome o Edge con conexión segura.';return}
+ try{
+  clearRecording();chunks=[];stream=await navigator.mediaDevices.getUserMedia({audio:true});
+  const mime=['audio/webm;codecs=opus','audio/webm','audio/mp4'].find(t=>MediaRecorder.isTypeSupported(t));
+  recorder=new MediaRecorder(stream,mime?{mimeType:mime}:undefined);
+  recorder.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};
+  recorder.onstop=()=>{const blob=new Blob(chunks,{type:recorder.mimeType||'audio/webm'});recordedUrl=URL.createObjectURL(blob);$('listen').disabled=false;$('again').disabled=false;$('micStatus').textContent='¡Listo! Ahora podés escuchar cómo sonó tu voz.';stopTracks()};
+  recorder.start();$('record').disabled=true;$('stop').disabled=false;$('micStatus').textContent='Te estamos escuchando… Decí el sonido '+data[index].v+' bien largo.';
+ }catch(e){$('micStatus').textContent=e.name==='NotAllowedError'?'No diste permiso para usar el micrófono. Podés habilitarlo en el navegador.':'No pudimos iniciar el micrófono. Revisá que esté conectado.';stopTracks()}
+});
+$('stop').addEventListener('click',()=>{if(recorder&&recorder.state!=='inactive')recorder.stop();$('record').disabled=false;$('stop').disabled=true});
+$('listen').addEventListener('click',()=>{if(recordedUrl){const a=new Audio(recordedUrl);a.play()}});
+$('again').addEventListener('click',()=>{clearRecording();$('record').disabled=false;$('stop').disabled=true;$('micStatus').textContent='Probemos otra vez. Tocá «Grabar mi voz».'});
+window.addEventListener('beforeunload',()=>{stopTracks();clearRecording()});
+paint();
+})();
+</script>
+</body></html>
