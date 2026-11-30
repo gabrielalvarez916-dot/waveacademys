@@ -315,6 +315,7 @@
     }
     function reproducir(pasos) {
       callar();
+      if (pausado) return;
       var mio = turno, i = 0;
       function sigue() {
         if (mio !== turno) return;
