@@ -1,0 +1,50 @@
+name: Fichas imprimibles del NIVEL MEDIO (carpeta)
+# Va APARTE de la carga de la clase: si una ficha falla, la clase queda cargada igual y el motivo queda en tools/fichas/pendientes.txt.
+# Corre sola: 1) cuando la máquina del Nivel Medio termina bien de cargar una clase, 2) cuando se aprueba una materia en tools/fichas/activas.txt.
+# Solo publica las materias que están en activas.txt.
+on:
+  workflow_run:
+    workflows: ['Misiones del NIVEL MEDIO (carga completa)']
+    types: [completed]
+    branches: [main]
+  push:
+    branches: [main]
+    paths: ['tools/fichas/activas.txt']
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: { group: fichas-medio, cancel-in-progress: false }
+jobs:
+  fichas:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - name: Hay materias aprobadas
+        id: hay
+        run: if grep -qvE '^\s*(#|$)' tools/fichas/activas.txt; then echo "si=1" >> "$GITHUB_OUTPUT"; else echo "No hay materias aprobadas todavía."; fi
+      - uses: actions/setup-python@v5
+        if: steps.hay.outputs.si == '1'
+        with: { python-version: '3.12' }
+      - uses: actions/setup-node@v4
+        if: steps.hay.outputs.si == '1'
+        with: { node-version: '22' }
+      - name: Fuentes y navegador para armar los PDF
+        if: steps.hay.outputs.si == '1'
+        run: |
+          sudo apt-get update -y && sudo apt-get install -y fonts-dejavu-core poppler-utils
+          npm install --prefix "$RUNNER_TEMP/pw" playwright@1.63.0
+          "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Armar y publicar las fichas que faltan
+        if: steps.hay.outputs.si == '1'
+        run: NODE_PATH="$RUNNER_TEMP/pw/node_modules" python tools/fichas/publicar_fichas.py
+      - name: Guardar en el repositorio
+        if: steps.hay.outputs.si == '1'
+        run: |
+          git config user.name "wave-bot"; git config user.email "wave-bot@users.noreply.github.com"
+          git add assets/fichas tools/fichas
+          git diff --cached --quiet && { echo "Nada nuevo."; exit 0; }
+          git commit -m "Fichas imprimibles del Nivel Medio (automático)"
+          for i in 1 2 3 4 5; do git fetch origin main && git rebase -X theirs origin/main && git push origin HEAD:main && exit 0; sleep 7; done
+          echo "::error::No se pudieron guardar las fichas"; exit 1

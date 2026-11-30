@@ -76,7 +76,10 @@ class Leccion:
 def lecciones(rutas=None):
     rutas = rutas or sorted(glob.glob(os.path.join(RAIZ, 'contenido/medio/*/mision-*/mision-*.json')))
     for ruta in sorted(rutas, key=lambda r: (os.path.basename(os.path.dirname(os.path.dirname(os.path.abspath(r)))), int(re.search(r'(\d+)\.json$', r).group(1)))):
-        M = json.load(open(ruta, encoding='utf-8'))
-        for n in sorted(M.get('niveles', {}), key=int):
-            V = M['niveles'][n] or {}
-            if V.get('glosario') or M.get('act', {}).get(n): yield Leccion(os.path.abspath(ruta), M, n)
+        try:
+            M = json.load(open(ruta, encoding='utf-8'))
+            hechas = [Leccion(os.path.abspath(ruta), M, n) for n in sorted(M.get('niveles', {}), key=int)
+                      if (M['niveles'][n] or {}).get('glosario') or M.get('act', {}).get(n)]
+        except Exception as e:      # una misión con formato inesperado no frena a las demás
+            print(f'::warning::no se pudo leer {ruta}: {type(e).__name__}: {e}'); continue
+        yield from hechas

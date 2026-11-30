@@ -157,6 +157,11 @@
     var fichas = {};
     if (!esAvanzado) {
       try { var rf = await fetch('assets/fichas/fichas.json', { cache: 'no-cache' }); if (rf.ok) fichas = await rf.json(); } catch (e) { fichas = {}; }
+      // Las fichas automáticas se anotan por materia / misión / nivel (igual que la carga de la carpeta); las hechas a mano, por lección.
+      tem.data.forEach(function (t) {
+        if (t.solo_para === 'internacional') return;
+        (t.lessons || []).forEach(function (l) { var f = fichas[materiaId + '/' + t.position + '/' + l.position]; if (f && !fichas[l.id]) fichas[l.id] = f; });
+      });
     }
 
     var porLeccion = {};
