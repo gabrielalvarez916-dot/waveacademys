@@ -214,18 +214,19 @@
 
   // Orden de enseñanza de Lengua 1, de lo más fácil a lo más difícil, según sus lecciones.
   var ORDEN = ('a e i o u fin.a fin.e fin.i fin.o intr.a intr.e intr.i intr.o intr.u ' +
-    'm p sil.m sil.p intr.m intr.p pal.1 s l sil.s sil.l intr.s intr.l pal.2 ' +
-    't n d sil.t sil.n sil.d pal.3 c f b sil.c sil.f sil.b pal.4 r g j sil.r sil.g sil.j pal.5 rima.todas ' +
-    'v enie ll sil.enie pal.6 y z h q k x w pal.7 MINUSCULA CURSIVA ' +
+    'm p sil.m son.m sil.p intr.m intr.p pal.1 s l sil.s sil.l son.s son.l intr.s intr.l pal.2 sil.invs sil.invl sil.invm ' +
+    't n d sil.t sil.n son.n sil.d pal.3 sil.invn sil.cvc pal.cer1 c f b sil.c sil.f son.f sil.b pal.4 pal.cer2 ' +
+    'r g j sil.r sil.g sil.j pal.5 sil.invr pal.cer3 rima.todas ' +
+    'v enie ll sil.enie pal.6 sil.v sil.ll pal.lv pal.lll y z h q k x w pal.7 sil.y sil.z sil.h sil.k pal.ly pal.lz pal.lh pal.lk sil.ch pal.ch MINUSCULA CURSIVA ' +
     'sil.br sil.bl pal.br pal.bl sil.pr sil.pl pal.pr pal.pl sil.tr sil.dr pal.tr pal.dr ' +
     'sil.cr sil.cl sil.gr sil.gl pal.cr pal.cl pal.gr pal.gl sil.fr sil.fl pal.fr pal.fl ' +
     // Segundo grado
     'pal.mp orto.mp pal.mb orto.mb orto.rsuave pal.rsuave orto.rini pal.rini orto.rr pal.rr orto.plural ' +
-    'orto.que pal.que orto.gue pal.gue orto.guedie pal.guedie rima.humor').split(' ');
+    'orto.que pal.que orto.gue pal.gue orto.guedie pal.guedie orto.ce pal.ce orto.ge pal.ge sil.dip pal.dip rima.humor').split(' ');
   // Dentro de una misma letra o sílaba: primero escuchar, al final lo que pide producir.
-  var PASO = ['orto-suena', 'orto-completa', 'orto-plural', 'sonido', 'imagen', 'escribir', 'voz', 'sil-oir', 'sil-palabra', 'sil-hoja', 'sil-dictado', 'pal-palmas', 'pal-ventana', 'pal-mezcla'];
+  var PASO = ['son-unir', 'son-separar', 'pal-mirar', 'orto-suena', 'orto-completa', 'orto-plural', 'sonido', 'imagen', 'escribir', 'voz', 'sil-oir', 'sil-palabra', 'sil-hoja', 'sil-dictado', 'pal-palmas', 'pal-ventana', 'pal-mezcla'];
   function etapa(x) {
-    var clase = /^(sil|pal|fin|intr|rima|orto)-/.exec(x.tipo);
+    var clase = /^(sil|pal|fin|intr|rima|orto|son)-/.exec(x.tipo);
     if (!clase && (x.forma === 'minuscula' || x.forma === 'cursiva')) {
       var puesto = ORDEN.indexOf(x.letra);
       return ORDEN.indexOf(x.forma.toUpperCase()) + (puesto < 0 ? 0.999 : puesto / 1000);
@@ -262,7 +263,7 @@
   function armarLista(filas, ultimaLeccion) {
     var vistos = {}, lista = [];
     filas.forEach(function (f) {
-      var otro = /actividad=((?:sil|pal|fin|intr|rima|orto)\.[a-z0-9]+\.[a-z]+)$/.exec(f.activity_path || '');
+      var otro = /actividad=((?:sil|pal|fin|intr|rima|orto|son)\.[a-z0-9]+\.[a-z]+)$/.exec(f.activity_path || '');
       if (otro) {
         S().abrir(otro[1]).forEach(function (x) {
           if (vistos[x.id]) return;
