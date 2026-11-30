@@ -1647,9 +1647,9 @@
     "t": "multiple_choice",
     "p": "[[comparar]] De noche, sin niebla, dos campamentos se ven a 400 m. Pueden usar una linterna o tarjetas de colores. ¿Qué conviene?",
     "o": [
-     "Las tarjetas de colores",
+     "La linterna",
      "Las dos se ven igual",
-     "La linterna"
+     "Las tarjetas de colores"
     ],
     "r": {
      "correcta": "La linterna"
@@ -1662,10 +1662,10 @@
     "p": "[[esquema]] En un juego acordaron avisos. Clasificá.",
     "o": {
      "elementos": [
+      "«Una corneta larga quiere decir que terminó el juego»",
       "El sonido de una corneta",
-      "«Pañuelo verde significa que se puede pasar»",
       "Un pañuelo verde en alto",
-      "«Una corneta larga quiere decir que terminó el juego»"
+      "«Pañuelo verde significa que se puede pasar»"
      ],
      "categorias": [
       "Señal",
@@ -1720,11 +1720,11 @@
     "t": "ordering",
     "p": "[[etapas]] Ordená un aviso con destellos.",
     "o": [
-     "Verlos del otro lado",
      "Enviar los destellos",
-     "Codificarlo en destellos",
+     "Verlos del otro lado",
+     "Pensar el mensaje",
      "Decodificar y entender el aviso",
-     "Pensar el mensaje"
+     "Codificarlo en destellos"
     ],
     "r": {
      "orden": [
@@ -1749,10 +1749,10 @@
       "La niebla no deja ver la luz"
      ],
      "derecha": [
+      "Pedir que digan qué recibieron",
       "Cambiar a otro canal acordado",
-      "Poner una estación intermedia",
       "Pedir que la repitan",
-      "Pedir que digan qué recibieron"
+      "Poner una estación intermedia"
      ]
     },
     "r": {
@@ -1790,9 +1790,9 @@
     "t": "multiple_choice",
     "p": "[[comparar]] Plan A: mandar una sola vez un horario por una radio con estática. Plan B: mandarlo y pedir que lo repitan. ¿Cuál permite descubrir un error?",
     "o": [
-     "El plan B",
      "El plan A",
-     "Los dos por igual"
+     "Los dos por igual",
+     "El plan B"
     ],
     "r": {
      "correcta": "El plan B"
@@ -1804,16 +1804,16 @@
   "3": [
    {
     "t": "multiple_choice",
-    "p": "[[rele:cerrada]] Un electroimán, como el del telégrafo, mueve en este dibujo otra pieza. Con la llave como se ve, ¿qué hace el electroimán?",
+    "p": "En un telégrafo, una persona mantiene apretado el manipulador y todo está en buen estado. ¿Qué pasa en el receptor?",
     "o": [
-     "Se activa y atrae la pieza",
-     "No recibe corriente",
-     "Convierte la voz en sonido"
+     "El electroimán queda sin corriente",
+     "El electroimán se activa y atrae la pieza",
+     "Se oye la voz de la persona"
     ],
     "r": {
-     "correcta": "Se activa y atrae la pieza"
+     "correcta": "El electroimán se activa y atrae la pieza"
     },
-    "e": "Con la llave cerrada pasa corriente.",
+    "e": "Con el circuito cerrado pasa corriente.",
     "n": "aplicar"
    },
    {
@@ -1847,10 +1847,10 @@
       "Hace clic al apretar"
      ],
      "derecha": [
-      "El camino está cerrado",
+      "Es lo esperado con la llave suelta",
       "Falta energía",
-      "El circuito quedó abierto",
-      "Es lo esperado con la llave suelta"
+      "El camino está cerrado",
+      "El circuito quedó abierto"
      ]
     },
     "r": {
@@ -1869,10 +1869,10 @@
     "p": "[[etapas]] Ordená el recorrido de la voz por un teléfono.",
     "o": [
      "El micrófono recibe el sonido",
-     "Una persona habla",
-     "La señal viaja por la línea",
      "El auricular la convierte en sonido",
-     "Se produce una señal eléctrica"
+     "Una persona habla",
+     "Se produce una señal eléctrica",
+     "La señal viaja por la línea"
     ],
     "r": {
      "orden": [
@@ -1892,9 +1892,9 @@
     "t": "multiple_choice",
     "p": "[[rele:abierta]] Mirá la llave del circuito de control. ¿Qué pasa con el otro circuito que maneja este relé?",
     "o": [
-     "Queda cerrado por el electroimán",
      "Se cierra porque la llave está abierta",
-     "Queda abierto"
+     "Queda abierto",
+     "Queda cerrado por el electroimán"
     ],
     "r": {
      "correcta": "Queda abierto"
@@ -1907,10 +1907,10 @@
     "p": "[[esquema]] Un club reemplaza al empleado que prende las luces por un reloj eléctrico que las prende solo. Clasificá lo que cambia.",
     "o": {
      "elementos": [
-      "Las luces se prenden a la misma hora",
-      "Si el reloj falla, nadie se entera enseguida",
       "Una persona puede quedarse con menos horas de trabajo",
-      "Nadie tiene que acordarse cada tarde"
+      "Nadie tiene que acordarse cada tarde",
+      "Las luces se prenden a la misma hora",
+      "Si el reloj falla, nadie se entera enseguida"
      ],
      "categorias": [
       "Mejora posible",
@@ -2001,11 +2001,11 @@
     "t": "multi_select",
     "p": "Dos puestos de un parque grande, con árboles en el medio, quieren avisarse. ¿Qué conviene definir antes de empezar?",
     "o": [
-     "Que cada puesto invente su propio código",
      "Qué significa cada señal",
      "Qué señal se puede percibir en ese lugar",
+     "De qué color es la ropa de cada uno",
      "Cómo se confirma que llegó",
-     "De qué color es la ropa de cada uno"
+     "Que cada puesto invente su propio código"
     ],
     "r": {
      "correctas": [
@@ -2042,10 +2042,10 @@
     "p": "[[esquema]] ¿Cada elemento usa o cambia electricidad de qué manera?",
     "o": {
      "elementos": [
-      "Micrófono",
-      "Manipulador",
       "Auricular",
-      "Contacto de un relé"
+      "Micrófono",
+      "Contacto de un relé",
+      "Manipulador"
      ],
      "categorias": [
       "Transduce sonido",
@@ -2148,9 +2148,9 @@
       "Retransmitir"
      ],
      "derecha": [
-      "Recuperar el mensaje desde las señales",
       "Recibir y volver a enviar",
-      "Pasar un mensaje a señales"
+      "Pasar un mensaje a señales",
+      "Recuperar el mensaje desde las señales"
      ]
     },
     "r": {
@@ -2170,8 +2170,8 @@
     "t": "multiple_choice",
     "p": "Entre dos radios la señal llega entendible hasta un cerro del medio, pero no más allá. ¿Qué conviene?",
     "o": [
-     "Cambiar el significado de las palabras",
      "Poner una repetidora en el cerro",
+     "Cambiar el significado de las palabras",
      "Ponerla detrás de la radio que envía"
     ],
     "r": {
@@ -2222,8 +2222,8 @@
     "o": [
      "Activar el electroimán",
      "Notar el clic",
-     "Cerrar el circuito",
-     "Apretar el manipulador"
+     "Apretar el manipulador",
+     "Cerrar el circuito"
     ],
     "r": {
      "orden": [
@@ -2260,11 +2260,11 @@
     "t": "multi_select",
     "p": "Un telégrafo de museo, dibujado en un plano, no responde. ¿Qué causas pueden explicarlo?",
     "o": [
-     "El cable de vuelta está cortado",
      "El manipulador no llega a cerrar",
+     "El cable de vuelta está cortado",
      "La pila está agotada",
-     "El circuito está completo y funcionando",
-     "El mensaje es demasiado interesante"
+     "El mensaje es demasiado interesante",
+     "El circuito está completo y funcionando"
     ],
     "r": {
      "correctas": [
@@ -2300,10 +2300,10 @@
     "p": "Un comercio reemplaza los turnos anotados a mano por una máquina que los entrega. Clasificá.",
     "o": {
      "elementos": [
-      "Dar el número siguiente",
-      "Reponer el papel y arreglar fallas",
       "Ayudar a quien no puede usarla",
-      "Llevar la cuenta de los turnos entregados"
+      "Dar el número siguiente",
+      "Llevar la cuenta de los turnos entregados",
+      "Reponer el papel y arreglar fallas"
      ],
      "categorias": [
       "Tarea que pasa a la máquina",
@@ -2329,8 +2329,8 @@
     "p": "¿Qué análisis del paso a las centrales automáticas está más completo?",
     "o": [
      "Solo hizo las llamadas más rápidas",
-     "No cambió el trabajo de nadie",
-     "Agilizó las conexiones y también redujo muchos puestos de operadora"
+     "Agilizó las conexiones y también redujo muchos puestos de operadora",
+     "No cambió el trabajo de nadie"
     ],
     "r": {
      "correcta": "Agilizó las conexiones y también redujo muchos puestos de operadora"
