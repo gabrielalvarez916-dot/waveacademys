@@ -24,55 +24,112 @@
     "Sofi pasea por el *mar*.",
     "Ve una *foca* en una roca.",
     "¡Y una *casa* en la playa!",
-    "Hoy: *los sonidos de casa y foca*."
+    "Hoy: *dos sonidos nuevos, de a uno*."
+   ]
+  },
+  {
+   "t": "pizarra",
+   "titulo": "LA PRIMERA LETRA",
+   "lineas": [
+    {
+     "txt": "C",
+     "color": "coral",
+     "marca": "circulo"
+    },
+    {
+     "txt": "ca · co · cu"
+    },
+    {
+     "txt": "CASA",
+     "color": "verde",
+     "marca": "subraya"
+    }
+   ],
+   "voz": [
+    "Esta es la primera letra nueva.",
+    "Suena cortito, de golpe, pegada a una vocal.",
+    "ca… co… cu.",
+    "ca… sa: *CASA*."
+   ]
+  },
+  {
+   "t": "zoom",
+   "niveles": [
+    {
+     "emoji": "🌬️",
+     "txt": "LA LETRA F"
+    },
+    {
+     "emoji": "👂",
+     "txt": "ffff"
+    },
+    {
+     "emoji": "🦭",
+     "txt": "FOCA"
+    }
+   ],
+   "voz": [
+    "Ahora la segunda letra nueva.",
+    "Suena así: ffff. Soplando suavecito.",
+    "ffff… o… ca: *FOCA*."
+   ]
+  },
+  {
+   "t": "matriz",
+   "titulo": "LA F CON LAS VOCALES",
+   "celdas": [
+    {
+     "cab": "FA",
+     "txt": "F + A"
+    },
+    {
+     "cab": "FE",
+     "txt": "F + E"
+    },
+    {
+     "cab": "FI",
+     "txt": "F + I"
+    },
+    {
+     "cab": "FO",
+     "txt": "F + O"
+    },
+    {
+     "cab": "FU",
+     "txt": "F + U"
+    }
+   ],
+   "voz": [
+    "ffff con cada vocal.",
+    "ffff… a: *FA*.",
+    "ffff… e: *FE*.",
+    "ffff… i: *FI*.",
+    "ffff… o: *FO*.",
+    "ffff… u: *FU*."
    ]
   },
   {
    "t": "comparar",
    "a": {
     "cab": "C",
-    "texto": "CASA · COCO · CUNA",
+    "texto": "ca · cortito",
     "emoji": "🏠"
    },
    "b": {
     "cab": "F",
-    "texto": "FOCA · FOTO · FIDEO",
+    "texto": "ffff · soplando",
     "emoji": "🦭"
    },
    "signo": "y",
    "voz": [
-    "En *casa*, *coco* y *cuna*: ca, co, cu.",
-    "En *foca*, *foto* y *fideo*: fff.",
-    "¡Dos sonidos nuevos!"
-   ]
-  },
-  {
-   "t": "silabas",
-   "palabra": "FOCA",
-   "silabas": [
-    "FO",
-    "CA"
-   ],
-   "tonica": 0,
-   "tipo": "2 SÍLABAS",
-   "voz": [
-    "Esta palabra es *FOCA*.",
-    "La cortamos: fo, ca.",
-    "¡Tiene *2 sílabas*!"
-   ]
-  },
-  {
-   "t": "consejo",
-   "titulo": "SOPLÁ",
-   "texto": "Para decir fff, los dientes tocan el labio",
-   "emoji": "🌬️",
-   "voz": [
-    "Truco: para decir *fff*, soplá suavecito."
+    "Escuchá la diferencia.",
+    "ca… cortito, de golpe.",
+    "ffff… largo, soplando."
    ]
   },
   {
    "t": "pregunta",
-   "pregunta": "¿Qué palabra empieza como FOCA?",
+   "pregunta": "¿QUÉ PALABRA EMPIEZA COMO FOCA?",
    "opciones": [
     "CASA",
     "FOTO",
@@ -80,25 +137,25 @@
    ],
    "correcta": 1,
    "voz": [
-    "Ahora vos. Escuchá: fff… oca.",
+    "Ahora vos. Escuchá: ffff… oca.",
     "¿Qué palabra empieza igual?",
-    "¡*FOTO*! fff… oto."
+    "¡*FOTO*! ffff… oto."
    ]
   },
   {
    "t": "resumen",
    "items": [
     [
-     "CASA",
+     "C",
      "ca, co, cu"
     ],
     [
-     "FOCA",
-     "fff"
+     "F",
+     "ffff, soplando"
     ],
     [
-     "SÍLABAS",
-     "FO-CA"
+     "DE A UNA",
+     "una letra por vez"
     ]
    ],
    "fin": {
@@ -107,9 +164,9 @@
    },
    "voz": [
     "Repasemos lo que aprendimos.",
-    "En casa: *ca, co, cu*.",
-    "En foca: *fff*.",
-    "Y leemos *fo-ca*.",
+    "ca… co… cu: cortito.",
+    "ffff… largo, soplando.",
+    "Las aprendimos *de a una*.",
     "¡Muy bien! Ahora, *a practicar*."
    ]
   }

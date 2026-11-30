@@ -17,7 +17,58 @@
    "voz": [
     "Desafío: ¿qué flota en el mar y lleva gente?",
     "¡Un *BOTE*!",
-    "Hoy: *el sonido de bote*."
+    "Hoy: *un sonido nuevo*."
+   ]
+  },
+  {
+   "t": "antesdespues",
+   "antes": {
+    "cab": "LABIOS JUNTOS",
+    "emoji": "😶",
+    "texto": "CIERRO LA BOCA"
+   },
+   "despues": {
+    "cab": "SE ABREN",
+    "emoji": "😮",
+    "texto": "¡BA!"
+   },
+   "voz": [
+    "Primero juntamos los *labios*.",
+    "Los abrimos con la voz: ¡ba!"
+   ]
+  },
+  {
+   "t": "matriz",
+   "titulo": "CON CADA VOCAL",
+   "celdas": [
+    {
+     "cab": "BA",
+     "txt": "B + A"
+    },
+    {
+     "cab": "BE",
+     "txt": "B + E"
+    },
+    {
+     "cab": "BI",
+     "txt": "B + I"
+    },
+    {
+     "cab": "BO",
+     "txt": "B + O"
+    },
+    {
+     "cab": "BU",
+     "txt": "B + U"
+    }
+   ],
+   "voz": [
+    "Ahora con cada vocal, de a una.",
+    "ba…: *BA*.",
+    "be…: *BE*.",
+    "bi…: *BI*.",
+    "bo…: *BO*.",
+    "bu…: *BU*."
    ]
   },
   {
@@ -30,69 +81,14 @@
    "tonica": 0,
    "tipo": "2 SÍLABAS",
    "voz": [
-    "Esta palabra es *BOTE*.",
-    "La cortamos: bo, te.",
-    "¡Empieza con *bo*!"
-   ]
-  },
-  {
-   "t": "tabla",
-   "titulo": "CON LAS VOCALES",
-   "columnas": [
-    "SÍLABA",
-    "PALABRA"
-   ],
-   "filas": [
-    [
-     "BA",
-     "BALDE"
-    ],
-    [
-     "BE",
-     "BEBÉ"
-    ],
-    [
-     "BI",
-     "BICI"
-    ],
-    [
-     "BO",
-     "BOTE"
-    ],
-    [
-     "BU",
-     "BÚHO"
-    ]
-   ],
-   "voz": [
-    "Juntamos el sonido con cada vocal.",
-    "*ba*.",
-    "*be*.",
-    "*bi*.",
-    "*bo*.",
-    "*bu*."
-   ]
-  },
-  {
-   "t": "antesdespues",
-   "antes": {
-    "cab": "LABIOS JUNTOS",
-    "emoji": "😶",
-    "texto": "Cierro la boca"
-   },
-   "despues": {
-    "cab": "SE ABREN",
-    "emoji": "😮",
-    "texto": "¡BA!"
-   },
-   "voz": [
-    "Primero juntamos los *labios*.",
-    "Los abrimos con la voz: ¡*ba*!"
+    "Con esas sílabas leemos una palabra.",
+    "bo… te.",
+    "¡*BOTE*!"
    ]
   },
   {
    "t": "pregunta",
-   "pregunta": "¿Qué palabra empieza como BOTE?",
+   "pregunta": "¿QUÉ PALABRA EMPIEZA COMO BOTE?",
    "opciones": [
     "FOCA",
     "BOCA",
@@ -109,16 +105,16 @@
    "t": "resumen",
    "items": [
     [
-     "BOTE",
-     "empieza con bo"
+     "LABIOS",
+     "se juntan y se abren"
     ],
     [
      "SÍLABAS",
-     "ba, be, bi, bo, bu"
+     "BA, BE, BI, BO, BU"
     ],
     [
-     "LABIOS",
-     "se juntan y se abren"
+     "PALABRA",
+     "BOTE"
     ]
    ],
    "fin": {
@@ -127,9 +123,9 @@
    },
    "voz": [
     "Repasemos lo que aprendimos.",
-    "*Bote* empieza con bo.",
-    "*ba, be, bi, bo, bu*.",
-    "Los *labios* se juntan y se abren.",
+    "Los *labios* se juntan y se abren: ba.",
+    "*BA, BE, BI, BO, BU*.",
+    "Y leemos *BOTE*.",
     "¡Muy bien! Ahora, *a practicar*."
    ]
   }
