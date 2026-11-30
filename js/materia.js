@@ -153,6 +153,12 @@
     var ints = exIds.length ? await sb.from('exam_attempts').select('exam_id, passed, score, grading_status').eq('student_id', sid).in('exam_id', exIds) : { data: [] };
     if (ints.error) throw ints.error;
 
+    // Fichas imprimibles (Nivel Medio): una por lección, en lugar de las consignas de carpeta.
+    var fichas = {};
+    if (!esAvanzado) {
+      try { var rf = await fetch('assets/fichas/fichas.json', { cache: 'no-cache' }); if (rf.ok) fichas = await rf.json(); } catch (e) { fichas = {}; }
+    }
+
     var porLeccion = {};
     pasos.data.forEach(function (p) {
       var k = TIPO_PASO[p.step_type];
@@ -210,7 +216,7 @@
 
     // Carpeta ya entregada (el alumno carga sus respuestas y la app las corrige sin IA)
     var pdfIds = [];
-    Object.keys(porLeccion).forEach(function (lid) { var pp = porLeccion[lid].pdf; if (pp && pp.tiene && pp.carpeta.length) pdfIds.push(pp.id); });
+    Object.keys(porLeccion).forEach(function (lid) { var pp = porLeccion[lid].pdf; if (pp && ((pp.tiene && pp.carpeta.length) || fichas[lid])) pdfIds.push(pp.id); });
     var carpeta = {};
     if (pdfIds.length) {
       var ce = await sb.rpc('carpeta_estado', { p_steps: pdfIds });
@@ -225,7 +231,7 @@
     var susOk = !acc.error && acc.data === true;
 
     return {
-      neutro: neutro, esAvanzado: esAvanzado,
+      neutro: neutro, esAvanzado: esAvanzado, fichas: fichas,
       adaptaciones: adaptaciones, interactiva: interactiva, sid: sid, prueba: CUENTAS_PRUEBA.indexOf(sid) >= 0, introWave: introWave, materia: mat.data, temas: temas, pasos: porLeccion, carpeta: carpeta, progreso: progreso, repaso: repaso, hechas: hechas, examen: examen, juegos: juegos, juegoMejor: juegoMejor, saltos: saltos, desafio: desafio,
       sinAcceso: !susOk || (temas.some(function (t) { return t.lecciones.length; }) && !pasos.data.length)
     };
@@ -247,10 +253,11 @@
     if (p.pdf && D.interactiva && D.interactiva[l.id]) r.push('leccion'); // lección interactiva en lugar del PDF
     else if (p.pdf && p.pdf.tiene) r.push('pdf');
     // Paso a paso como paso del nivel: oculto (lo reemplaza la lección interactiva). Las filas step_by_step siguen en Supabase por si se quiere volver. // Paso a paso (solo en las lecciones que tienen ese paso en Supabase): después del PDF y antes de la carpeta
-    if (D.esAvanzado && p.pdf && p.pdf.tiene && p.pdf.carpeta.length) r.push('carpeta');
+    if (p.pdf && (fichaDe(l) || (D.esAvanzado && p.pdf.tiene && p.pdf.carpeta.length))) r.push('carpeta');
     if (p.final && p.final.tiene) r.push('final');
     return r;
   }
+  function fichaDe(l) { return (D.fichas && D.fichas[l.id]) || null; }
   function hechoK(l, k) {
     var p = D.pasos[l.id] || {};
     if (k === 'carpeta') return !!(p.pdf && D.carpeta[p.pdf.id]);
@@ -638,6 +645,11 @@
 
   // Hoja de carpeta común a todas las materias: el trabajo se realiza en papel, no en Wave.
   function hojaCarpetaHtml(f) {
+    var ficha = fichaDe(f.l);
+    if (ficha) {
+      return '<div class="cp-ficha"><a class="cp-ficha-imprimir" href="' + esc(ficha.pdf) + '" target="_blank" rel="noopener">🖨️ IMPRIMIR LA FICHA</a>' +
+        ficha.hojas.map(function (h, i) { return '<img src="' + esc(h) + '" alt="Hoja ' + (i + 1) + ' de la ficha" loading="lazy">'; }).join('') + '</div>';
+    }
     var p = D.pasos[f.l.id] || {}, pdf = p.pdf || {}, items = pdf.carpeta || [];
     return '<section class="cp-hoja">' +
       '<div class="cp-hoja-cab"><span>WAVE ACADEMY · TRABAJO EN PAPEL</span><b>MI CARPETA</b></div>' +
@@ -653,6 +665,13 @@
   function pantallaPaso(k, f, esGen, n, total, yaHecho) {
     var u = PASO_UI[k], l = f.l, p = D.pasos[l.id] || {};
     var titulo = u.titulo, sub = u.sub, icono = u.icono;
+    var ficha = k === 'carpeta' && fichaDe(l);
+    if (ficha) { titulo = 'Tu ficha'; sub = 'Se imprime y se hace en papel, con ayuda de un adulto.'; }
+    if (yaHecho && ficha) {
+      return '<div class="rc-cuerpo"><small class="rc-kick">PASO ' + n + ' DE ' + total + '</small><h1>' + esc(titulo) + '</h1>' + hojaCarpetaHtml(f) +
+        '<div class="cp-estado-listo">✓ Ya hiciste esta ficha.</div>' +
+        '<div class="rc-pie"><button type="button" class="rc-btn" style="--k:' + u.color + '" data-rc="continuar">CONTINUAR</button></div></div>';
+    }
     if (yaHecho && k === 'carpeta') {
       return '<div class="rc-cuerpo"><small class="rc-kick">PASO ' + n + ' DE ' + total + '</small>' +
         hojaCarpetaHtml(f) +
@@ -678,7 +697,7 @@
     }
     return '<div class="rc-cuerpo"><span class="rc-disco" style="--k:' + u.color + '">' + ico(icono, 56, 2.2) + '</span>' +
       '<small class="rc-kick">PASO ' + n + ' DE ' + total + '</small>' + faltan(n, total) + '<h1>' + esc(titulo) + '</h1><p class="rc-sub">' + esc(sub) + '</p>' + extra +
-      '<div class="rc-pie"><button type="button" class="rc-btn" style="--k:' + u.color + '" data-rc="' + (k === 'carpeta' ? 'entregar' : 'abrir') + '" data-k="' + k + '">' + u.boton + '</button></div></div>';
+      '<div class="rc-pie"><button type="button" class="rc-btn" style="--k:' + u.color + '" data-rc="' + (k === 'carpeta' ? 'entregar' : 'abrir') + '" data-k="' + k + '">' + (ficha ? 'TERMINÉ MI FICHA' : u.boton) + '</button></div></div>';
   }
 
   // ----- Foco: bloques cortos (cuánto falta) y pausa sugerida al terminar cada nivel -----
@@ -906,6 +925,9 @@
     btn.disabled = false;
     if (r.error) { toast(r.error.message || 'No pudimos mostrar las soluciones. Probá de nuevo.', true); return; }
     D.carpeta[paso.id] = true;
+    if (fichaDe(f.l)) { // la ficha no se corrige: solo se registra que se hizo
+      btn.textContent = 'CONTINUAR'; btn.setAttribute('data-rc', 'continuar'); return;
+    }
     var zona = vista.querySelector('[data-cp-soluciones]');
     if (zona) {
       zona.hidden = false;

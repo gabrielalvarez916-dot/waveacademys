@@ -638,3 +638,7 @@ html.ap-sin-anim .dm-op.on, html.ap-sin-anim .dm-chip.on { animation: none; }
 .cp-produccion ul.cp-revisa li { padding:3px 0 3px 22px; margin:0; border:0; position:relative; }
 .cp-produccion ul.cp-revisa li::before { content:"☐"; position:absolute; left:0; }
 @media (max-width:620px) { .cp-pasos { grid-template-columns:1fr; } }
+/* ficha imprimible de Nivel Medio */
+.cp-ficha { width:min(100%,640px); margin:14px auto; }
+.cp-ficha img { display:block; width:100%; margin-top:14px; background:#fff; border:1px solid #d8dee0; border-radius:8px; }
+.cp-ficha-imprimir { display:block; padding:14px; border-radius:14px; background:#fff; border:2px solid #7C5CE0; color:#5236a8; font-weight:800; text-align:center; text-decoration:none; }
