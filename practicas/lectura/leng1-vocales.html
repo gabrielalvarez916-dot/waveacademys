@@ -78,13 +78,13 @@ playSound();
 }
 function renderImage(){
 el('kind').textContent='Reconocer el sonido inicial';el('title').textContent='¿Qué imagen empieza con '+letter.toUpperCase()+'?';el('hint').textContent='Mirá las imágenes y elegí la que empieza con el sonido que estamos practicando.';
-var pool=shuffle([data.words[0],data.other[0],data.other[1],data.other[2]]);
+var target=data.words[Math.floor(Math.random()*data.words.length)];var pool=shuffle([target,data.other[0],data.other[1],data.other[2]]);
 stage.innerHTML='<div class="big-letter">'+letter.toUpperCase()+'</div><div class="options" id="choices">'+pool.map(function(x){var ok=data.words.some(function(w){return w[1]===x[1]});return '<button class="option" type="button" data-answer="'+(ok?'yes':'no')+'"><span class="picture">'+x[0]+'</span><span class="word">'+x[1]+'</span></button>'}).join('')+'</div>';
 Array.prototype.forEach.call(el('choices').querySelectorAll('button'),function(b){b.addEventListener('click',function(){finishChoice(b,b.getAttribute('data-answer')==='yes')})});
 }
 function renderEar(){
 el('kind').textContent='Escucha atenta';el('title').textContent='¿Empieza con '+letter.toUpperCase()+'?';el('hint').textContent='Escuchá la palabra completa y decidí si empieza con el sonido '+letter.toUpperCase()+'.';
-var isTarget=(attempt%2===0),list=isTarget?data.words:data.other,word=list[attempt%list.length];
+var isTarget=Math.random()<0.5,list=isTarget?data.words:data.other,word=list[Math.floor(Math.random()*list.length)];
 stage.innerHTML='<div class="big-letter">🎧</div><div class="actions"><button class="action secondary" id="hearWord" type="button">▶ Escuchar la palabra</button></div><div class="options" id="choices"><button class="option" type="button" data-answer="yes"><span>✓</span><span>SÍ</span></button><button class="option" type="button" data-answer="no"><span>✕</span><span>NO</span></button></div>';
 el('hearWord').addEventListener('click',function(){speak(word[1])});
 Array.prototype.forEach.call(el('choices').querySelectorAll('button'),function(b){b.addEventListener('click',function(){var ok=b.getAttribute('data-answer')===(isTarget?'yes':'no');finishChoice(b,ok)})});
