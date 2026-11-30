@@ -9,6 +9,10 @@ ap = argparse.ArgumentParser(); ap.add_argument('--raiz-salida', default=RAIZ, h
 a = ap.parse_args()
 
 def md5(ruta): return hashlib.md5(open(ruta, 'rb').read()).hexdigest()[:8]
+def version_maquina():
+    h = hashlib.md5()
+    for f in sorted(glob.glob(os.path.join(AQUI, '*.py')) + glob.glob(os.path.join(AQUI, '*.js')) + glob.glob(os.path.join(AQUI, '*.css'))): h.update(open(f, 'rb').read())
+    return h.hexdigest()[:8]
 activas = [l.strip() for l in open(a.activas, encoding='utf-8') if l.strip() and not l.startswith('#')]
 if not activas: print('No hay materias aprobadas en activas.txt: no se publica nada.'); sys.exit(0)
 
@@ -24,14 +28,16 @@ for carpeta in activas:
         try: M = json.load(open(ruta, encoding='utf-8')); n_mision = int(re.search(r'mision-(\d+)\.json$', ruta).group(1))
         except Exception as e: print(f'::warning::{ruta}: no se pudo leer ({e})'); continue
         if not M.get('subject_id') or not M.get('tema'): continue
-        fuente = md5(ruta) + '-' + md5(os.path.join(AQUI, 'reglas.py'))   # cambia la misión o la regla: se rehace
+        fuente = md5(ruta) + '-' + version_maquina()   # cambia la misión, la regla o la máquina: se rehace
         for nivel, V in (M.get('niveles') or {}).items():
             if not (V or {}).get('glosario') and not M.get('act', {}).get(nivel): continue
             clave = f'{carpeta}/mision-{n_mision}/leccion-{int(nivel)}'
             if not V.get('carpeta'): sin_carpeta.append(clave); continue   # sin carpeta cargada la app no deja marcarla como hecha
             posicion = 6 if 'libro' in M and str(nivel) == '5' else int(nivel)
             llave = f'{M["subject_id"]}/{int(M["tema"])}/{posicion}'
-            if indice.get(llave, {}).get('fuente') == fuente: continue      # ya publicada y la misión no cambió: no se toca
+            vieja = indice.get(llave, {})
+            enteros = all(os.path.exists(os.path.join(a.raiz_salida, x.split('?')[0])) for x in [vieja.get('pdf', 'no-hay')] + vieja.get('hojas', []))
+            if vieja.get('fuente') == fuente and enteros: continue      # ya publicada, completa y sin cambios: no se toca
             faltan.setdefault(ruta, []).append(clave); datos_leccion[clave] = (llave, fuente)
 
 if not faltan and not sin_carpeta: print('Todo lo aprobado ya está publicado.'); sys.exit(0)
