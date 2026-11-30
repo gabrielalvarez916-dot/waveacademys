@@ -11,7 +11,8 @@ def numeros(L):
     return [int(n) for a in L.A for n in re.findall(r'\b\d{1,5}\b', a['p'])]
 def tope(L):
     ns = numeros(L)
-    return max(ns) if ns else (20 if L.grado == 1 else 100)
+    m = max(ns) if ns else (20 if L.grado == 1 else 100)
+    return min(m, 100) if L.grado == 1 else m
 def tabla_de(L):
     t = f'{L.texto} {L.nombre}'
     m = re.search(r'tabla del (\d+)', t)

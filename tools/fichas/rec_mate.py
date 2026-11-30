@@ -66,7 +66,7 @@ def unir_grupo(L):
     while der == ns: L.rng.shuffle(der)
     h = ''
     for i, (n, e) in enumerate(zip(ns, es)):
-        y = i * 70; h += rect(4, y + 4, 380, 60) + monton(e, n, 10, y + 16, 372, 36, 10) + circ(400, y + 34, 6, '#111') + circ(560, y + 34, 6, '#111') + casilla(580, y + 8, 70, 52) + txt(615, y + 44, der[i], 28)
+        y = i * 70; h += rect(4, y + 4, 380, 60) + monton(e, n, 12, y + 17, 372, 32, 10) + circ(400, y + 34, 6, '#111') + circ(560, y + 34, 6, '#111') + casilla(580, y + 8, 70, 52) + txt(615, y + 44, der[i], 28)
     j = der.index(ns[0]); h += linea(400, 34, 560, j * 70 + 34, 5, '#999') + ej(480, 14)
     return Act('unir-grupo-y-numero', 'unir', L.M('Contá y uní.'), 'que cuente cada grupo antes de unir.', svg(690, 284, h))
 
@@ -135,9 +135,9 @@ def agregar(L):
     if not P(L, 'agregar', 'igual'): return None
     h = ''; e = cosa(L)[0]
     for i in range(3):
-        a, b = sorted(distintos(L, 2, 8, 2)); y = i * 90
-        h += rect(4, y + 4, 330, 80) + monton(e, b, 12, y + 24 if b <= 7 else y + 6, 320, 40 if b <= 7 else 34, 7) + rect(354, y + 4, 330, 80) + monton(e, a, 362, y + 24 if a <= 7 else y + 6, 320, 40 if b <= 7 else 34, 7)
-        if i == 0: h += ''.join(circ(362 + (j % 7) * (44 if b <= 7 else 38) + 20, (y + 24 if a <= 7 else y + 6) + (j // 7) * 38 + 20, 15, '#bbb') for j in range(a, b)) + ej(640, y + 78)
+        a, b = sorted(distintos(L, 2, 8, 2)); y = i * 90; t = 32; arriba = y + 8
+        h += rect(4, y + 4, 330, 80) + monton(e, b, 14, arriba, 320, t, 7) + rect(354, y + 4, 330, 80) + monton(e, a, 364, arriba, 320, t, 7)
+        if i == 0: h += ''.join(circ(364 + (j % 7) * (t + 4) + t / 2, arriba + (j // 7) * (t + 4) + t / 2, 13, '#bbb') for j in range(a, b)) + ej(645, y + 76)
     return Act('dibujar-para-igualar', 'dibujar', L.M('Dibujá los que faltan.'), 'los dos cuadros tienen que quedar con la misma cantidad. Puede dibujar bolitas.', svg(690, 274, h))
 
 @recurso('tachar-para-que-queden', MA, (1,), 'tachar', 3)
@@ -258,7 +258,7 @@ def ordenar_globos(L):
         for i, n in enumerate(ns):
             x = 70 + i * (560 // (k - 1)); h += f'<ellipse cx="{x}" cy="{y+40}" rx="46" ry="36" fill="#fff" stroke="#111" stroke-width="2.5"/>' + txt(x, y + 49, mil(n), 24 if n < 1000 else 20) + f'<path d="M{x} {y+76} q-8 8 0 16" fill="none" stroke="#111" stroke-width="2"/>'
         for i in range(k): h += casilla(40 + i * (640 // k), y + 96, 90, 42, mil((max if desc else min)(ns)) if f == 0 and i == 0 else '')
-        if f == 0: h += ej(40, y + 140)
+        if f == 0: h += ej(40 + (640 // k) - (640 // k - 90) / 2, y + 90)
     return Act('globos-en-orden', 'escribir', L.M('Ordená de ' + ('mayor a menor.' if desc else 'menor a mayor.')), 'que tache cada globo cuando lo usa.', svg(690, 296, h))
 
 @recurso('signo-mayor-menor', MA, (1, 2), 'escribir', 2)
@@ -274,7 +274,7 @@ def signos(L):
         else:
             h += txt(x + 90, y + 40, mil(m), 28) + circ(x + 172, y + 30, 22) + txt(x + 255, y + 40, mil(n), 28)
             if i == 0: h += txt(x + 172, y + 39, '>' if m > n else '<', 26, True)
-        if i == 0 and L.ciclo == 1: h += ej(x + 20, y + 62)
+        if i == 0 and L.ciclo == 1: h += ej(x + 40 + 130, y + 66)
     orden = L.M('Pintá el número mayor.') if L.ciclo == 1 else 'Escribí < o >.'
     return Act('signo-mayor-menor', 'pintar' if L.ciclo == 1 else 'escribir', orden, 'primero miren la cifra que está más a la izquierda.', svg(690, 258, h))
 

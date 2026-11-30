@@ -28,7 +28,10 @@ def unir_parejas(L):
         if len(iz) < 3 or not all(corto(L, x, 22, 55) for x in iz + [par[i] for i in iz]) or len({par[i] for i in iz}) < len(iz): continue
         der = [par[i] for i in iz]
         while der == [par[i] for i in iz]: L.rng.shuffle(der)
-        h = ''.join(f'<div class="fu"><div class="a">{con_pic(L, i)}<i></i></div><div class="z"><i></i>{con_pic(L, d)}</div></div>' for i, d in zip(iz, der))
+        if L.materia == 'matematica' and all(re.search(r'[+−-]\s*$', i) for i in iz):
+            ver = lambda i: i.strip() + ' __'
+        else: ver = lambda i: i
+        h = ''.join(f'<div class="fu"><div class="a">{con_pic(L, ver(i))}<i></i></div><div class="z"><i></i>{con_pic(L, d)}</div></div>' for i, d in zip(iz, der))
         return Act('unir-parejas', 'unir', L.M('Uní con una línea.'), 'lean juntos las dos columnas.', f'<div class="unir">{h}</div>')
 
 @recurso('recortar-y-clasificar', 'todas', (1,), 'recortar', 2)

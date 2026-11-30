@@ -14,7 +14,11 @@ import reglas
 POR_FICHA = {1: 4, 2: 4}; MINIMO = {1: 3, 2: 3}
 LARGAS = {'juego-dado','mate-sudoku-de-figuras','juego-noticia','plan-de-escritura','figuras-en-cuadricula','mini-libro','ciu-afiche','soc-miro-una-fuente','tec-boceto-y-materiales','tec-diagrama-de-proceso','tec-analisis-de-objeto','soc-entrevista','nat-registro-de-observacion','soc-plano-del-recorrido'}
 
-def sirve(r, L): return (r['materias'] == 'todas' or L.materia in r['materias']) and L.ciclo in r['ciclos']
+FUERA_DE_MATE = {'juego-bingo-de-letras', 'juego-tarjetas-de-mimica', 'escribir-y-dibujar', 'juego-crucigrama-corto', 'sopa-de-letras'}
+DE_PALABRA = {'juego-mensaje-secreto', 'juego-letras-gigantes', 'juego-rompecabezas-de-palabra', 'juego-escalera-de-palabra', 'repasar-palabras', 'juego-pintar-y-descubrir'}
+def sirve(r, L):
+    if L.materia == 'matematica' and r['nombre'] in FUERA_DE_MATE: return False
+    return (r['materias'] == 'todas' or L.materia in r['materias']) and L.ciclo in r['ciclos']
 
 descartadas = collections.Counter()
 
@@ -46,6 +50,7 @@ def elegir(L, cands, uso, turno):
         if r['familia'] in fams or (r['nombre'] in LARGAS and (largas or len(sel) >= n - 1)): continue
         # a lo sumo una de relleno general si hay recursos propios
         if r['prioridad'] <= 1 and sum(x[0]['prioridad'] <= 1 for x in sel) >= 2: continue
+        if L.materia == 'matematica' and r['nombre'] in DE_PALABRA and any(x[0]['nombre'] in DE_PALABRA for x in sel): continue
         sel.append(c); fams.add(r['familia']); largas += r['nombre'] in LARGAS
         if len(sel) >= (n - 1 if largas else n): break
     for r, _ in sel: hist[r['nombre']] = (turno, hist.get(r['nombre'], (0, 0))[1] + 1)

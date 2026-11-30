@@ -139,7 +139,7 @@ def caja10(L):
             cx, cy = x + 20 + (k % 5) * 52, y + 6 + (k // 5) * 46; h += rect(cx, cy, 52, 46, 0, '#fff', 2.5)
             if dec or k < n: h += circ(cx + 26, cy + 23, 15, '#111')
         if dec:
-            h += ''.join(circ(x + 45 + k * 36, y + 110, 13, '#111') for k in range(n)) + casilla(x + 285, y + 48, 52, 44, 10 + n if i == 0 else '')
+            h += ''.join(circ(x + 34 + k * 28, y + 112, 11, '#111') for k in range(n)) + casilla(x + 285, y + 48, 52, 44, 10 + n if i == 0 else '')
         else: h += txt(x + 130, y + 122, f'{n} + {10-n if i == 0 else "___"} = 10', 22, i == 0)
         if i == 0: h += ej(x + 306, y + 20)
     orden = L.M('Contá y escribí.') if dec else L.M('Completá hasta 10.')
@@ -181,6 +181,7 @@ def cuenta_de(L):
     elif L.grado == 3: a, b = L.rng.randint(1000, 6000), L.rng.randint(150, 3500)
     else: a, b = L.rng.randint(10 ** (L.grado - 1), 10 ** L.grado), L.rng.randint(100, 10 ** (L.grado - 1))
     if resta: a, b = max(a, b) + (1 if a == b else 0), min(a, b)
+    elif L.grado == 1 and a + b > 100: a, b = (a, 100 - a) if a < 100 else (50, 50)
     return a, b, '−' if resta else '+', a - b if resta else a + b
 
 OPERA = ('sumar', 'restar', 'diez', 'dobles', 'decenas_op', 'mental', 'sumar4', 'columna', 'prop', 'calcu')
@@ -216,7 +217,10 @@ def piramide(L):
     h = ''
     for f in range(2):
         tope = 5 if L.grado == 1 else 40
-        base_ = [L.rng.randint(1, tope) * esc_ for _ in range(3)]; med = [base_[0] + base_[1], base_[1] + base_[2]]; cima = med[0] + med[1]
+        base_ = [L.rng.randint(1, tope) * esc_ for _ in range(3)]
+        while L.grado == 1 and base_[0] + 2 * base_[1] + base_[2] > 100:
+            base_ = [L.rng.randint(1, tope) * esc_ for _ in range(3)]
+        med = [base_[0] + base_[1], base_[1] + base_[2]]; cima = med[0] + med[1]
         x0 = f * 350
         for i, v in enumerate(base_): h += casilla(x0 + 20 + i * 100, 130, 96, 52) + txt(x0 + 68 + i * 100, 165, mil(v), 24)
         for i, v in enumerate(med): h += casilla(x0 + 70 + i * 100, 74, 96, 52, mil(v) if f == 0 and i == 0 else '')
@@ -227,9 +231,13 @@ def piramide(L):
 @recurso('cuentas-con-lugar', MA, (1, 2), 'calcular', 2)
 def cuentas(L):
     if not P(L, *OPERA): return None
-    h = '<div class="cuentas">'
-    for i in range(6):
-        a, b, s, r = cuenta_de(L)
+    h = '<div class="cuentas">'; hechas = []
+    for _ in range(80):
+        c = cuenta_de(L)
+        if c not in hechas: hechas.append(c)
+        if len(hechas) == 6: break
+    if len(hechas) < 4: return None
+    for i, (a, b, s, r) in enumerate(hechas[:len(hechas) // 2 * 2]):
         h += f'<div><b>{mil(a)} {s} {mil(b)} = {mil(r) if i == 0 else "______"}</b>{"<small>EJEMPLO</small>" if i == 0 else ""}<div class="cuadricula baja"></div></div>'
     return Act('cuentas-con-lugar', 'escribir', L.M('Resolvé.'), 'en la cuadrícula puede dibujar o hacer la cuenta como quiera.', h + '</div>')
 
