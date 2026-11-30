@@ -8,10 +8,11 @@ AQUI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, AQUI)
 from registro import BANCO
 import datos, base
 import rec_generales, rec_mate, rec_mate2, rec_mate3, rec_lengua, rec_ingles, rec_areas, rec_mas, rec_dibujos
+import rec_juegos, rec_lengua2, rec_ingles2, rec_areas2, rec_mate4, rec_ciclo2
 import reglas
 
 POR_FICHA = {1: 4, 2: 4}; MINIMO = {1: 3, 2: 3}
-LARGAS = {'plan-de-escritura','figuras-en-cuadricula','mini-libro','ciu-afiche','soc-miro-una-fuente','tec-boceto-y-materiales','tec-diagrama-de-proceso','tec-analisis-de-objeto','soc-entrevista','nat-registro-de-observacion','soc-plano-del-recorrido'}
+LARGAS = {'juego-dado','mate-sudoku-de-figuras','juego-noticia','plan-de-escritura','figuras-en-cuadricula','mini-libro','ciu-afiche','soc-miro-una-fuente','tec-boceto-y-materiales','tec-diagrama-de-proceso','tec-analisis-de-objeto','soc-entrevista','nat-registro-de-observacion','soc-plano-del-recorrido'}
 
 def sirve(r, L): return (r['materias'] == 'todas' or L.materia in r['materias']) and L.ciclo in r['ciclos']
 
@@ -38,15 +39,15 @@ def elegir(L, cands, uso, turno):
     def puntaje(c):
         r = c[0]; ultimo, veces = hist.get(r['nombre'], (-99, 0)); hace = turno - ultimo
         castigo = 100 if hace <= 1 else (25 if hace == 2 else 0)
-        return r['prioridad'] * 14 + min(hace, 12) * 3 - veces * 2 - castigo + L.rng.random()
+        return r['prioridad'] * 14 + min(hace, 12) * 3 - veces * 7 - castigo + L.rng.random()
     orden = sorted(cands, key=puntaje, reverse=True)
     for c in orden:
         r = c[0]
-        if r['familia'] in fams or (r['nombre'] in LARGAS and largas): continue
+        if r['familia'] in fams or (r['nombre'] in LARGAS and (largas or len(sel) >= n - 1)): continue
         # a lo sumo una de relleno general si hay recursos propios
         if r['prioridad'] <= 1 and sum(x[0]['prioridad'] <= 1 for x in sel) >= 2: continue
         sel.append(c); fams.add(r['familia']); largas += r['nombre'] in LARGAS
-        if len(sel) == (n - 1 if largas else n): break
+        if len(sel) >= (n - 1 if largas else n): break
     for r, _ in sel: hist[r['nombre']] = (turno, hist.get(r['nombre'], (0, 0))[1] + 1)
     # de lo más guiado a lo más libre
     peso = {'trazar': 0, 'contar': 1, 'unir': 1, 'pintar': 2, 'encerrar': 2, 'decidir': 2, 'recortar': 6, 'dibujar': 5, 'crear': 7, 'inventar': 7, 'producir': 7}

@@ -80,7 +80,7 @@ def pintar_repasar(L):
 def unir_palabra(L):
     if L.grado == 1 and L.materia != 'ingles': return None     # en 1º no se une leyendo palabras en castellano
     k, ds = tomar(L, 4)
-    if not k or L.grado == 1: return None
+    if not k: return None
     ws = [nombre_de(L, d) for d in ds]; mez = ws[:]
     while mez == ws: L.rng.shuffle(mez)
     X = lambda i: 86 + i * 172; h = ''.join(tarjeta(X(i) - 70, 4, 140, 108, d[0], 80) + circ(X(i), 128, 6, '#111') for i, d in enumerate(ds))

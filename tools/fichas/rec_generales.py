@@ -121,8 +121,11 @@ def completar_banco(L):
 
 @recurso('repasar-palabras', 'todas', (1,), 'trazar', 1)
 def repasar_palabras(L):
-    ps = [w for w, _ in palabras_glos(L, 8) if letras.se_puede(w)]
-    ps += [w for w in re.findall(r'[A-ZÁÉÍÓÚÑ]{3,8}', ' '.join(sin_marcas(a['p']) for a in L.A)) if dibujo_de(w) and w not in ps]
+    if L.materia == 'matematica':
+        from comun import vocab
+        ps = vocab(L, 8)
+    else: ps = [w for w, _ in palabras_glos(L, 8) if letras.se_puede(w)]
+    if L.materia != 'matematica': ps += [w for w in re.findall(r'[A-ZÁÉÍÓÚÑ]{3,8}', ' '.join(sin_marcas(a['p']) for a in L.A)) if dibujo_de(w) and w not in ps]
     ps = list(dict.fromkeys(ps))[:3]
     if not ps: return None
     h = ''
