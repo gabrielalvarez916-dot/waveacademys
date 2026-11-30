@@ -8,7 +8,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, AQUI)
 from registro import BANCO
 import datos, base
 import rec_generales, rec_mate, rec_mate2, rec_mate3, rec_lengua, rec_ingles, rec_areas, rec_mas, rec_dibujos
-import rec_juegos, rec_lengua2, rec_ingles2, rec_areas2, rec_mate4, rec_ciclo2, rec_leccion, rec_m1
+import rec_juegos, rec_lengua2, rec_ingles2, rec_areas2, rec_mate4, rec_ciclo2, rec_leccion, rec_m1, rec_l1
 import reglas
 
 POR_FICHA = {1: 4, 2: 4}; MINIMO = {1: 3, 2: 3}
@@ -131,14 +131,15 @@ def main():
     # Se recorren TODAS las lecciones en orden para que la rotación dé igual con una misión sola o con todas.
     for L in datos.lecciones():
         if L.grado > HASTA: continue
-        if L.materia == 'matematica' and L.grado == 1:      # Matemática 1º: ficha armada lección por lección (rec_m1.py)
+        propia = {('matematica', 1): rec_m1, ('lengua', 1): rec_l1}.get((L.materia, L.grado))
+        if propia:      # ficha armada lección por lección
             ruta = os.path.join(datos.RAIZ, 'contenido', 'medio', *L.clave.split('/')[:2], L.clave.split('/')[1] + '.json')
             if pedidas and os.path.abspath(ruta) not in pedidas: continue
-            try: acts = rec_m1.armar(L); malas = rec_m1.revisar(L, acts)
-            except KeyError: malas = ['lección sin ficha armada en rec_m1.PLAN']
+            try: acts = propia.armar(L); malas = propia.revisar(L, acts)
+            except KeyError: malas = ['lección sin ficha armada en su PLAN']
             if malas: rechazadas.append((L.clave, '; '.join(malas))); continue
             pdf = os.path.abspath(os.path.join(a.salida, L.clave.replace('/', '__') + '.pdf'))
-            cab = base.cabecera(f'{datos.NOMBRES[L.materia]} · {L.grado}º', L.mision, L.nombre[:48], L.nivel, rec_m1.titulo(L))
+            cab = base.cabecera(f'{datos.NOMBRES[L.materia]} · {L.grado}º', L.mision, L.nombre[:48], L.nivel, propia.titulo(L))
             trabajos.append({'salida': pdf, 'cab': cab, 'actos': ''.join(x.html(i + 1) for i, x in enumerate(acts))})
             informe.append({'clave': L.clave, 'materia': L.materia, 'grado': L.grado, 'recursos': [x.recurso for x in acts], 'pdf': pdf})
             continue
