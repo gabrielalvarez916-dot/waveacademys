@@ -257,4 +257,134 @@
   paso('ventajas_riesgos', function (p) { var V = [], R2 = []; var P = [{ vis: carta('🔎 ' + p.caso), txt: 'Antes de decidir miramos <b>los dos lados</b> del proceso.' }];
     p.items.forEach(function (q) { (q[0] === 'v' ? V : R2).push(q[1]); var n = Math.max(V.length, R2.length), F = []; for (var i = 0; i < n; i++) F.push([V[i] ? '✅ ' + V[i] : '', R2[i] ? '⚠️ ' + R2[i] : '']); P.push({ vis: pv(p.caso, tabla(['Ventajas', 'Riesgos o dificultades'], F)), txt: q[2] }); });
     P.push({ vis: P[P.length - 1].vis + carta(p.fin[0]), txt: p.fin[1] }); return P; });
+
+  // =====================================================================================
+  // ENERGÍA: formas, conversión, eficiencia, fuentes, central, red y almacenamiento (Tecnología I, misión 5)
+  function caja(x, y, w, h, ico, txt, on, col) { return rc(x, y, w, h, on ? (col || '#FFF3C4') : '#fff', C.osc, 10) + em(x + w / 2, y + h / 2 - 14, ico, 26) + (txt ? N.txw(x + w / 2, y + h - (txt.length > 13 ? 24 : 10), txt, { a: 'middle', s: 11, w: 800 }, 13) : ''); }
+
+  var FORMAS = [['ELÉCTRICA', '🔌', 'un televisor la toma del enchufe', 'La energía <b>eléctrica</b> llega por los cables o sale de una pila hacia el circuito.'],
+    ['TÉRMICA', '🔥', 'el calor de una plancha', 'La energía <b>térmica</b> la notamos como <b>calor</b>.'],
+    ['LUMINOSA', '💡', 'la luz de una pantalla', 'La energía <b>luminosa</b> es la <b>luz</b>.'],
+    ['MECÁNICA', '🚲', 'una rueda de bici que gira', 'La energía <b>mecánica</b> es la que tienen las cosas que se <b>mueven</b> o que están en altura.'],
+    ['QUÍMICA', '🍎', 'la comida y la nafta', 'La energía <b>química</b> está <b>guardada</b> en alimentos, combustibles y baterías.']];
+  M.formas_energia = { tipo: 'ejemplo', pasos: true, render: null };
+  paso('formas_energia', function () { var P = FORMAS.map(function (f, i) { return { vis: pv('FORMA ' + (i + 1) + ' DE 5', hoja(caja(110, 20, 140, 92, f[1], f[0], true) + lab(180, 146, f[2], 'middle', null, 13), 360, 168)), txt: f[3] }; });
+    P.push({ vis: pv('LAS CINCO JUNTAS', fila(FORMAS.map(function (f) { return ['<div class="tec-emo">' + f[1] + '</div>', f[0].toLowerCase()]; }))), txt: 'Un mismo objeto puede tener <b>más de una forma</b> a la vez. Una pantalla encendida da luz y además se entibia.' }); return P; });
+
+  var CONV = { secador: ['secador de manos', '🌬️', ['⚡', 'eléctrica'], ['💨', 'mecánica: aire'], ['🔥', 'térmica: aire caliente']],
+    cocina: ['hornalla a gas', '🍳', ['🧪', 'química: gas'], ['🔥', 'térmica'], ['💡', 'luminosa: llama']],
+    dinamo: ['cargador a manivela', '🔋', ['✊', 'mecánica: tu mano'], ['⚡', 'eléctrica'], ['🔥', 'térmica']],
+    timbre: ['timbre', '🔔', ['⚡', 'eléctrica'], ['🔔', 'mecánica: sonido'], null],
+    tele: ['televisor', '📺', ['⚡', 'eléctrica'], ['💡', 'luz y sonido'], ['🔥', 'térmica']],
+    calefon: ['calefón solar', '🚿', ['☀️', 'luminosa'], ['♨️', 'térmica: agua caliente'], null] };
+  function conv(k, n) { var q = CONV[k], s = caja(132, 54, 96, 100, q[1], q[0], true, '#E3F2FD');
+    if (n >= 1) s += caja(10, 66, 90, 76, q[2][0], q[2][1], true) + fl(103, 104, 128, 104, C.coral, 4) + lab(55, 52, 'ENTRA', 'middle', '#A33F1D', 13);
+    if (n >= 2) s += caja(258, q[4] && n >= 3 ? 24 : 66, 94, 76, q[3][0], q[3][1], true, '#C8E6C9') + fl(232, 96, 255, q[4] && n >= 3 ? 70 : 104, '#2E7D32', 4) + lab(305, 16, 'SALE', 'middle', '#2E7D32', 13);
+    if (n >= 3 && q[4]) s += caja(258, 112, 94, 76, q[4][0], q[4][1], true, '#ECEFF1') + fl(232, 118, 255, 146, C.gris, 4);
+    return hoja(s, 360, 196); }
+  M.conversor = { tipo: 'ejemplo', pasos: true, render: null };
+  paso('conversor', function (p) { var P = []; (p.items || ['secador', 'cocina']).forEach(function (k) { var q = CONV[k];
+      P.push({ vis: conv(k, 1), txt: 'Miramos un <b>' + q[0] + '</b>. Primera pregunta: ¿qué forma <b>entra</b>? La ' + q[2][1].split(':')[0] + '.' });
+      P.push({ vis: conv(k, 2), txt: 'Segunda: ¿qué <b>sale</b> que nos interesa? ' + q[3][1].charAt(0).toUpperCase() + q[3][1].slice(1) + '.' });
+      if (q[4]) P.push({ vis: conv(k, 3), txt: 'Además sale energía <b>' + q[4][1].split(':')[0] + '</b>. Conviene anotar <b>todas</b> las salidas.' }); }); return P; });
+
+  // energía útil y perdida: barra que se abre en dos
+  var UTIL = { cargador: ['licuadora', 200, 130, 'mueve las cuchillas', 'calor y ruido'], foco: ['velador', 50, 35, 'da luz', 'calor'], bomba: ['bomba de agua', 800, 480, 'sube el agua', 'calor, ruido y roce'], estufa: ['taladro', 600, 420, 'hace girar la mecha', 'calor y ruido'], radio: ['radio', 80, 20, 'produce sonido', 'calor'] };
+  function barra(k, n, cuenta) { var q = UTIL[k], u = q[2], t = q[1], per = t - u, wu = 300 * u / t, s = lab(180, 24, q[0].toUpperCase(), 'middle', null, 14);
+    s += rc(30, 40, 300, 34, '#FFD54F', C.osc, 5) + lab(180, 62, 'entran ' + t + ' J', 'middle', null, 13);
+    if (n >= 1) s += rc(30, 104, wu, 34, '#81C784', C.osc, 5) + lab(30 + wu / 2, 126, u + ' J', 'middle', null, 13) + lab(30 + wu / 2, 156, 'útil: ' + q[3], 'middle', '#2E7D32', 11.5);
+    if (n >= 2) s += rc(30 + wu, 104, 300 - wu, 34, '#B0BEC5', C.osc, 5) + lab(30 + wu + (300 - wu) / 2, 126, per + ' J', 'middle', null, 13) + lab(342, 176, 'no aprovechada: ' + q[4], 'end', '#455A64', 11.5);
+    return hoja(s, 360, 190) + (cuenta ? carta(cuenta) : ''); }
+  M.energia_util = { tipo: 'ejemplo', pasos: true, render: null };
+  paso('energia_util', function (p) { var P = []; (p.items || ['cargador', 'radio']).forEach(function (k) { var q = UTIL[k];
+      P.push({ vis: barra(k, 0), txt: 'A una <b>' + q[0] + '</b> le entran <b>' + q[1] + ' J</b>. El joule (J) es una unidad de energía.' });
+      P.push({ vis: barra(k, 1), txt: '<b>' + q[2] + ' J</b> hacen lo que buscamos: es la <b>energía útil</b>.' });
+      P.push({ vis: barra(k, 2), txt: 'El resto, ' + q[1] + ' − ' + q[2] + ' = <b>' + (q[1] - q[2]) + ' J</b>, sale como ' + q[4] + '. Las dos partes suman lo que entró.' }); }); return P; });
+
+  M.eficiencia = { tipo: 'ejemplo', pasos: true, render: null };
+  paso('eficiencia', function (p) { var k = p.caso || 'bomba', q = UTIL[k], r = Math.round(q[2] / q[1] * 100); return [
+    { vis: barra(k, 2), txt: 'Queremos saber <b>qué parte</b> de lo que entra se aprovecha. Primero ubicamos los dos datos.' },
+    { vis: barra(k, 2, 'eficiencia = energía útil ÷ energía que entra × 100'), txt: 'Arriba va la <b>útil</b>. Dividimos por <b>todo lo que entró</b>.' },
+    { vis: barra(k, 2, q[2] + ' ÷ ' + q[1] + ' = ' + String(q[2] / q[1]).replace('.', ',')), txt: 'Hacemos la división: ' + q[2] + ' dividido ' + q[1] + '.' },
+    { vis: barra(k, 2, String(q[2] / q[1]).replace('.', ',') + ' × 100 = ' + r + ' %'), txt: 'La eficiencia es <b>' + r + ' %</b>: de cada 100 J que entran, ' + r + ' son útiles.' },
+    { vis: barra(k, 2, 'control: el resultado tiene que quedar entre 0 % y 100 %'), txt: 'Si te da más de 100 %, diste vuelta los datos: <b>nada entrega más energía útil que la que recibe</b>.' }]; });
+  pr('eficiencia', function (el, p, api) { var u = {}, Q = [[250, 200, 'una amoladora'], [500, 300, 'un motor chico'], [80, 60, 'un parlante de prueba'], [900, 720, 'una afeitadora de prueba'], [40, 10, 'un farol'], [300, 270, 'un motor grande'], [60, 45, 'una lamparita']];
+    elegir(el, api, function () { var q = Q[rot(Q.length, u)], r = Math.round(q[1] / q[0] * 100), O = [r + ' %']; [100 - r, Math.round(q[0] / q[1] * 100), r + 10, r - 5, r + 5].forEach(function (x) { if (O.length < 3 && O.indexOf(x + ' %') < 0 && x > 0) O.push(x + ' %'); });
+      return { cons: 'A ' + q[2] + ' le entran ' + q[0] + ' J y entrega ' + q[1] + ' J útiles. ¿Qué eficiencia tiene?', html: '', ops: O, ok: r + ' %', ayuda: 'Útil ÷ entra × 100.', bien: '¡Bien! ' + q[1] + ' ÷ ' + q[0] + ' × 100 = ' + r + ' %.' }; }); });
+
+  // dos casas: con y sin aislación
+  function casa(x, aislada, n) { var s = pa('M' + x + ',90 L' + (x + 65) + ',44 L' + (x + 130) + ',90 Z', '#BF6B4A', C.osc, 2) + rc(x + 12, 90, 106, 80, aislada ? '#FFE0B2' : '#FFF3E0', C.osc, 2) + em(x + 65, 138, '🔥', 28);
+    if (aislada) s += rc(x + 17, 95, 96, 70, 'none', '#2E7D32', 4);
+    for (var i = 0; i < n; i++) { var P = [[x + 14, 108, x - 6, 96], [x + 116, 108, x + 136, 96], [x + 65, 66, x + 65, 28], [x + 14, 150, x - 6, 162], [x + 116, 150, x + 136, 162]][i]; s += fl(P[0], P[1], P[2], P[3], '#E64A19', 3.5); }
+    return s + lab(x + 65, 190, aislada ? 'con aislación' : 'sin aislación', 'middle', null, 12.5); }
+  M.casa_aislada = { tipo: 'ejemplo', pasos: true, render: null };
+  paso('casa_aislada', function () { return [
+    { vis: hoja(casa(115, false, 0), 360, 204), txt: 'En invierno queremos que el <b>calor se quede adentro</b> de la casa.' },
+    { vis: hoja(casa(115, false, 5), 360, 204), txt: 'Si no está aislada, el calor <b>se escapa</b> por el techo, las paredes, las ventanas y las rendijas.' },
+    { vis: hoja(casa(22, false, 5) + casa(208, true, 2), 360, 204), txt: 'Con burletes, cortinas gruesas y material aislante se escapa <b>menos calor</b>. Nunca se llega a cero.' },
+    { vis: hoja(casa(22, false, 5) + casa(208, true, 2), 360, 204) + carta('Para la misma temperatura, la casa aislada necesita <b>menos energía</b>.'), txt: 'Ahorrar no es solo cambiar de artefacto: también es <b>evitar pérdidas</b>.' }]; });
+
+  // ¿la fuente se repone?
+  var FTE = [['☀️', 'sol', 1, 'El sol sigue llegando día tras día.'], ['🌬️', 'viento', 1, 'El viento vuelve a soplar de forma natural.'], ['🌊', 'agua de río', 1, 'El ciclo del agua vuelve a llenar los ríos.'], ['🌽', 'biomasa', 1, 'La <b>biomasa</b> es materia de plantas y restos de seres vivos: se repone si se produce y se usa con cuidado.'],
+    ['🛢️', 'petróleo', 0, 'El petróleo tardó millones de años en formarse: lo gastamos mucho más rápido de lo que se forma.'], ['🔥', 'gas natural', 0, 'El gas natural es otro <b>combustible fósil</b>.'], ['🪨', 'carbón mineral', 0, 'El carbón mineral también es fósil.'], ['⚛️', 'uranio', 0, 'El uranio se saca de minas y no se repone. Se usa en las centrales nucleares.']];
+  function dosCajas(n) { var s = rc(8, 36, 168, 178, '#E8F5E9', '#2E7D32', 10) + rc(184, 36, 168, 178, '#ECEFF1', '#546E7A', 10) + lab(92, 26, 'RENOVABLES', 'middle', '#2E7D32', 13) + lab(268, 26, 'NO RENOVABLES', 'middle', '#455A64', 13), a = 0, b = 0;
+    FTE.slice(0, n).forEach(function (f) { var y = 60 + (f[2] ? a++ : b++) * 40, x = f[2] ? 34 : 210; s += em(x, y, f[0], 24) + lab(x + 22, y + 5, f[1], 'start', null, 12); }); return hoja(s, 360, 222); }
+  M.fuentes_energia = { tipo: 'ejemplo', pasos: true, render: null };
+  paso('fuentes_energia', function () { return [{ vis: dosCajas(0), txt: 'Para clasificar una fuente hacemos una pregunta: ¿<b>se repone</b> de forma natural al ritmo en que la usamos?' }].concat(FTE.map(function (f, i) { return { vis: dosCajas(i + 1), txt: f[3] }; })); });
+
+  var IMP = [['☀️', 'Parque solar', 'no quema combustible al generar', 'no genera de noche y ocupa terreno'], ['🌬️', 'Parque eólico', 'no quema combustible al generar', 'depende del viento; puede afectar aves y hay ruido cerca'], ['🌊', 'Represa', 'permite regular cuánto genera', 'inunda terrenos y cambia el río'], ['🔥', 'Central a gas', 'genera cuando se la necesita', 'emite dióxido de carbono, un gas de efecto invernadero'], ['⚛️', 'Central nuclear', 'no emite dióxido de carbono al generar', 'deja residuos radiactivos y exige mucha seguridad']];
+  function ficha(q, n) { return hoja(em(180, 34, q[0], 34) + lab(180, 74, q[1], 'middle', null, 15), 360, 88) + (n >= 1 ? carta('✅ <b>Ventaja:</b> ' + q[2]) : '') + (n >= 2 ? carta('⚠️ <b>Impacto o límite:</b> ' + q[3]) : ''); }
+  M.impacto_fuente = { tipo: 'ejemplo', pasos: true, render: null };
+  paso('impacto_fuente', function () { var P = []; IMP.forEach(function (q, i) { P.push({ vis: ficha(q, 1), txt: (i === 0 ? 'Cada fuente se mira con <b>dos preguntas</b>. Primero, qué ofrece. ' : 'Una ventaja: ') + q[1] + ' ' + q[2] + '.' }); P.push({ vis: ficha(q, 2), txt: 'Después, qué cuesta o qué la limita: ' + q[3] + '.' }); });
+    P.push({ vis: pv('PARA COMPARAR', tabla(['Fuente', 'Ventaja', 'Impacto o límite'], IMP.map(function (q) { return [q[0] + ' ' + q[1], q[2], q[3]]; }))), txt: 'Ninguna queda sin segunda columna: <b>toda fuente tiene algún impacto o límite</b>.' }); return P; });
+  quiz('impacto_fuente', [['¿Qué límite tiene un parque solar?', 'No genera de noche', ['Deja residuos radiactivos', 'Quema carbón para funcionar']], ['¿Qué impacto tiene una represa?', 'Inunda terrenos', ['Deja de funcionar cada noche', 'Deja residuos radiactivos']], ['¿Qué emite una central a gas al funcionar?', 'Dióxido de carbono', ['Solo vapor de agua', 'Ningún gas']], ['¿Qué problema deja una central nuclear?', 'Residuos radiactivos', ['Terrenos inundados por un embalse', 'Humo de carbón']], ['¿De qué depende un parque eólico?', 'De que haya viento', ['De que sea de día', 'De la cantidad de gas']], ['¿Cuál de estas frases es correcta?', 'Toda fuente tiene algún impacto o límite', ['Las renovables no tienen ningún impacto', 'Las no renovables no tienen ninguna ventaja']]]);
+
+  // central: algo hace girar la turbina, y la turbina al generador
+  var CEN = { termica: ['CENTRAL TÉRMICA', '♨️', 'vapor', 'Se calienta agua, por ejemplo quemando gas, y el <b>vapor</b> sale con fuerza.'], agua: ['CENTRAL HIDROELÉCTRICA', '🌊', 'agua que cae', 'El agua guardada en un embalse <b>cae</b> con fuerza.'], viento: ['PARQUE EÓLICO', '🌬️', 'viento', 'El <b>viento</b> empuja las palas.'] };
+  function turbina(a) { var s = ''; for (var i = 0; i < 4; i++) s += g('rotate(' + (a + i * 90) + ' 165 100)', pa('M165,100 Q196,76 190,52 Q168,66 165,100 Z', '#4DB6AC', C.osc, 2)); return s + ci(165, 100, 10, '#fff', C.osc); }
+  function central(k, n, a) { var q = CEN[k], s = caja(8, 62, 88, 78, q[1], q[2], true, '#E3F2FD') + turbina(a) + lab(165, 168, 'turbina', 'middle', null, 12);
+    if (n >= 1) s += fl(100, 100, 128, 100, C.coral, 5);
+    s += rc(246, 68, 66, 64, n >= 2 ? '#FFE082' : '#ECEFF1', C.osc, 8) + em(279, 100, '⚙️', 28) + lab(279, 168, 'generador', 'middle', null, 12) + ln(176, 100, 246, 100, C.osc, 7);
+    if (n >= 3) s += fl(314, 100, 350, 100, '#F9A825', 5) + em(334, 76, '⚡', 24);
+    return hoja(s, 360, 184); }
+  function solar() { return hoja(em(60, 70, '☀️', 46) + fl(96, 78, 142, 96, '#F9A825', 5) + g('rotate(-18 190 112)', rc(146, 90, 92, 48, '#1565C0', C.osc, 3) + ln(176, 90, 176, 138, '#fff', 1.5) + ln(208, 90, 208, 138, '#fff', 1.5) + ln(146, 114, 238, 114, '#fff', 1.5)) + fl(244, 108, 316, 108, '#F9A825', 5) + em(332, 108, '⚡', 28) + lab(190, 176, 'panel solar: sin turbina', 'middle', null, 12.5), 360, 190); }
+  M.central_electrica = { tipo: 'ejemplo', pasos: true, render: null };
+  paso('central_electrica', function () { var P = []; Object.keys(CEN).forEach(function (k, i) { var q = CEN[k];
+      P.push({ vis: pv(q[0], central(k, 1, 0)), txt: q[3] + (i === 0 ? ' Ese empuje llega a una rueda con paletas: la <b>turbina</b>.' : ' El empuje llega a la <b>turbina</b>.') });
+      P.push({ vis: pv(q[0], anim(function (a) { return central(k, 3, a); }, 20)), txt: 'La turbina gira y hace girar al <b>generador</b>, que convierte ese <b>movimiento en electricidad</b>. Probá el botón Mover.' }); });
+    P.push({ vis: pv('LA EXCEPCIÓN', solar()), txt: 'El <b>panel solar</b> convierte la luz <b>directamente</b> en electricidad: no tiene turbina ni generador que gire.' }); return P; });
+  pr('central_electrica', function (el, p, api) { var u = {}, K = ['termica', 'agua', 'viento'];
+    elegir(el, api, function () { var i = rot(6, u); if (i < 3) { var k = K[i]; return { cons: '¿Qué central muestra el dibujo?', html: anim(function (a) { return central(k, 3, a); }, 20), ops: mezclar(K.map(function (x) { return CEN[x][0].toLowerCase(); })), ok: CEN[k][0].toLowerCase(), ayuda: 'Mirá qué empuja a la turbina.', bien: '¡Bien! La empuja ' + CEN[k][2] + '.' }; }
+      var Q = [['¿Qué pieza convierte el movimiento en electricidad?', 'El generador', ['La turbina sola', 'El embalse']], ['¿Qué hace la turbina?', 'Gira por el empuje y mueve al generador', ['Guarda la electricidad', 'Baja la tensión']], ['¿Cuál genera sin ninguna pieza que gire?', 'El panel solar', ['El parque eólico', 'La central térmica']]][i - 3];
+      return { cons: Q[0], html: '', ops: mezclar([Q[1]].concat(Q[2])), ok: Q[1], ayuda: 'Volvé a mirar el recorrido.', bien: '¡Bien! ' + Q[1] + '.' }; }); });
+
+  // red eléctrica: central → sube → líneas → baja → casas
+  var RED = [['🏭', 'central'], ['🔼', 'sube tensión'], ['🗼', 'alta tensión'], ['🔽', 'baja tensión'], ['🏠', 'casas']];
+  function red(n) { var s = ''; RED.forEach(function (q, i) { if (i < n) { s += caja(4 + i * 72, 44, 62, 82, q[0], '', true); s += N.txw(35 + i * 72, 148, q[1], { a: 'middle', s: 11, w: 800 }, 9); if (i) s += fl(-8 + i * 72, 84, 4 + i * 72, 84, C.coral, 3); } }); return hoja(s, 360, 186); }
+  M.red_electrica = { tipo: 'ejemplo', pasos: true, render: null };
+  paso('red_electrica', function () { return [
+    { vis: red(1), txt: 'La electricidad suele generarse <b>lejos</b> de donde se usa.' },
+    { vis: red(2), txt: 'Al salir, un <b>transformador sube la tensión</b> a un valor muy alto.' },
+    { vis: red(3), txt: 'Viaja por las líneas de <b>alta tensión</b>. Para la misma potencia, con más tensión circula menos corriente y los cables <b>pierden menos energía en calor</b>.' },
+    { vis: red(4), txt: 'Cerca de la ciudad, otro <b>transformador baja la tensión</b>.' },
+    { vis: red(5), txt: 'Después se distribuye hasta las <b>casas</b>.' },
+    { vis: red(5) + carta('⛔ Las líneas, postes y transformadores no se tocan ni se trepan: la tensión puede matar.'), txt: 'En cada tramo hay <b>alguna pérdida</b>. Y toda esta instalación la trabaja solo personal preparado.' }]; });
+
+  // almacenar: batería y bombeo
+  function bateria(carga, noche, entra, sale) { var s = em(48, 54, noche ? '🌙' : '☀️', 38) + rc(140, 52, 80, 112, '#fff', C.osc, 8) + rc(164, 42, 32, 10, C.osc, null, 2) + rc(146, 158 - carga * 100, 68, carga * 100, '#81C784', null, 3) + em(312, 116, '🏠', 40) + lab(180, 190, 'batería: energía química', 'middle', null, 12);
+    if (entra) s += fl(72, 76, 134, 96, '#F9A825', 5) + lab(82, 122, 'carga', 'middle', null, 12);
+    if (sale) s += fl(226, 108, 280, 116, '#F9A825', 5) + lab(254, 94, 'entrega', 'middle', null, 12);
+    return hoja(s, 360, 204); }
+  function bombeo(arriba, sube, baja) { var s = rc(26, 36, 120, 54, '#ECEFF1', C.osc, 4) + rc(30, 86 - arriba * 46, 112, arriba * 46, '#4FC3F7', null, 2) + rc(214, 130, 120, 54, '#ECEFF1', C.osc, 4) + rc(218, 180 - (1 - arriba) * 46, 112, (1 - arriba) * 46, '#4FC3F7', null, 2) + lab(86, 26, 'embalse de arriba', 'middle', null, 12) + lab(274, 202, 'embalse de abajo', 'middle', null, 12) + pa('M146,80 L214,146', null, '#546E7A', 9) + em(180, 112, '⚙️', 30);
+    if (sube) s += fl(236, 118, 172, 56, '#1565C0', 5) + lab(278, 84, 'sobra energía:', 'middle', null, 12) + lab(278, 100, 'se bombea', 'middle', null, 12);
+    if (baja) s += fl(132, 112, 190, 170, '#1565C0', 5) + lab(80, 134, 'hace falta:', 'middle', null, 12) + lab(80, 150, 'cae y genera', 'middle', null, 12);
+    return hoja(s, 360, 212); }
+  M.almacenar_energia = { tipo: 'ejemplo', pasos: true, render: null };
+  paso('almacenar_energia', function () { return [
+    { vis: pv('BATERÍA · MEDIODÍA', bateria(.35, false, true, false)), txt: 'Al mediodía los paneles dan <b>más de lo que se usa</b>. Lo que sobra carga la batería.' },
+    { vis: pv('BATERÍA · TARDE', bateria(.9, false, true, false)), txt: 'Adentro la energía queda guardada como <b>energía química</b>.' },
+    { vis: pv('BATERÍA · NOCHE', bateria(.45, true, false, true)), txt: 'De noche la batería vuelve a entregar <b>electricidad</b>. La carga baja.' },
+    { vis: pv('BOMBEO · SOBRA ENERGÍA', bombeo(.35, true, false)), txt: 'Otra forma: con la electricidad que sobra se <b>bombea agua hacia arriba</b>.' },
+    { vis: pv('BOMBEO · HACE FALTA', bombeo(.75, false, true)), txt: 'Cuando se necesita, el agua <b>baja</b>, mueve la turbina y se vuelve a generar.' },
+    { vis: carta('⚖️ En guardar y en recuperar siempre <b>se pierde una parte</b>, y la capacidad tiene un límite.'), txt: 'Almacenar permite usar la energía en un <b>momento distinto</b> del que se generó.' }]; });
 })();

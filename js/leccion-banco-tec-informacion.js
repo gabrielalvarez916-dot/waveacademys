@@ -3,7 +3,7 @@
 (function () {
   'use strict';
   var B = window.WaveLeccionBanco; if (!B || !B._h || !B._h.nat || !B._h.nat.tec) return;
-  var H = B._h, N = H.nat, T = N.tec, mezclar = H.mezclar;
+  var M = B.motores, H = B._h, N = H.nat, T = N.tec, mezclar = H.mezclar;
   var escena = H.escena, C = N.C, S = N.S, tx = N.tx, ln = N.ln, fl = N.fl, ci = N.ci, rc = N.rc, em = N.em, sel = N.sel, elegir = N.elegir, tocar = N.tocar, rot = N.rot, nota = N.nota;
   var ej = T.ej, pr = T.pr, prCajas = T.prCajas, pa = T.pa, hoja = T.hoja, lab = T.lab, fila = T.fila, tabla = T.tabla, carta = T.carta;
   function ruta(L) { return '<div class="tec-ruta">' + L.map(function (x, i) { return (i ? '<em>➜</em>' : '') + '<span><i>' + x[0] + '</i><b>' + x[1] + '</b></span>'; }).join('') + '</div>'; }
@@ -18,11 +18,12 @@
   T.MORSE = MORSE; T.palabraMorse = palabraMorse; T.tablaMorse = tablaMorse;
   function telegrafo(on) { var s = rc(14, 112, 56, 44, '#A5D6A7', C.osc, 6) + tx(42, 140, 'pila', { a: 'middle', s: 12, w: 800 }) + pa('M42,112 L42,66 L86,66', null, '#C62828', 4) + ci(86, 66, 5, C.osc) + ln(86, 66, 126, on ? 66 : 44, C.osc, 5) + ci(128, 66, 5, C.osc) + pa('M128,66 L258,66 L258,92', null, '#C62828', 4) + rc(242, 92, 32, 56, '#BF6B2A', C.osc, 5) + [0, 1, 2, 3, 4].map(function (i) { return ln(242, 100 + i * 10, 274, 104 + i * 10, '#FFCC80', 3); }).join('') + pa('M258,148 L258,184 L42,184 L42,156', null, '#37474F', 4) + rc(290, on ? 108 : 94, 12, 58, '#78909C', C.osc, 3) + (on ? tx(326, 100, '¡clic!', { a: 'middle', s: 15, w: 900, c: '#066A6E' }) : '');
     return hoja(s + lab(107, 94, 'manipulador', 'middle', null, 12) + lab(258, 208, 'electroimán', 'middle', null, 12) + lab(150, 28, on ? 'apretado: circuito cerrado' : 'suelto: circuito abierto', 'middle', on ? '#066A6E' : '#546E7A'), 360, 220); }
-  ej('comunicacion_distancia', function (el, p) { var m0 = (p && p.modo) || 'codigos'; escena(el, sel('m', 'Qué vemos', [['codigos', 'De las banderas al Morse'], ['esquema', 'Codificar, transmitir y recibir'], ['telegrafo', 'Telégrafo y teléfono'], ['central', 'De las operadoras a los relés']], m0), function (o) { var m = o.m || m0;
-    if (m === 'codigos') return [{ vis: fila([['<div class="tec-emo">💨</div>', 'humo'], ['<div class="tec-emo">🚩</div>', 'banderas'], ['<div class="tec-emo">🥁</div>', 'tambores'], ['<div class="tec-emo">🗼</div>', 'faros']]), txt: 'Una <b>señal</b> es lo que viaja para llevar el mensaje: luz, sonido o corriente.' }, { vis: carta('📖 <b>Código:</b> reglas que unen señales con significados. Quien envía y quien recibe usan el mismo.'), txt: 'Sin el código, la señal no se entiende.' }, { vis: tablaMorse(), txt: 'El <b>código Morse</b> representa cada letra con señales <b>cortas</b> (puntos) y <b>largas</b> (rayas). Estas son algunas letras.' }, { vis: palabraMorse('SOL') + tablaMorse(['S', 'O', 'L']), txt: 'Así se escribe <b>SOL</b>. La barra separa letras.' }];
-    if (m === 'esquema') { var E = [['🧑', 'emisor'], ['🔣', 'codifica'], ['〰️', 'canal'], ['🔓', 'decodifica'], ['🧑‍🦱', 'receptor']]; var T2 = ['El <b>emisor</b> quiere comunicar un mensaje.', '<b>Codificar</b>: convertirlo en señales según un código.', 'Las señales viajan por un <b>canal</b>: aire, cable, fibra.', '<b>Decodificar</b>: recuperar el mensaje con el mismo código.', 'Llega al <b>receptor</b>.']; return E.map(function (_, i) { return { vis: ruta(E.slice(0, i + 1)), txt: T2[i] }; }).concat([{ vis: ruta([['📡', 'envía'], ['🗼', 'estación intermedia: recibe y reenvía'], ['📡', 'recibe']]), txt: 'En distancias largas la señal se <b>debilita</b>: una estación intermedia la <b>retransmite</b>.' }]); }
-    if (m === 'telegrafo') return [{ vis: telegrafo(false), txt: 'El <b>telégrafo</b> manda pulsos eléctricos por un cable.' }, { vis: telegrafo(true), txt: 'Al apretar el manipulador se cierra el circuito: el <b>electroimán</b> del otro lado atrae la pieza y hace <b>clic</b>.' }, { vis: telegrafo(false), txt: 'Al soltar, se abre. Pulsos cortos y largos = Morse.' }, { vis: ruta([['🗣️', 'voz: sonido'], ['🎙️', 'micrófono'], ['⚡', 'señal eléctrica'], ['🔊', 'parlante'], ['👂', 'sonido']]), txt: 'El <b>teléfono</b> usa <b>transducción</b>: convierte un tipo de señal en otro.' }];
-    return [{ vis: fila([['<div class="tec-emo">👩‍💼</div>', 'operadora'], ['<div class="tec-emo">🔌</div>', 'tablero de enchufes']]), txt: 'En las primeras redes, una <b>operadora</b> conectaba cada llamada a mano en la <b>central</b>.' }, { vis: carta('🧲 <b>Relé:</b> interruptor accionado por un electroimán. Una corriente chica abre o cierra otro circuito.'), txt: 'Con relés, los circuitos pueden conectarse solos.' }, { vis: tabla(['Central manual', 'Central automática'], [['una persona conecta cables', 'relés y mecanismos conectan'], ['se le pide el número a alguien', 'se marca el número']]), txt: 'La <b>central automática</b> hace la conexión sin operadora.' }, { vis: carta('👥 El cambio hizo más rápidas las llamadas y también <b>cambió o eliminó puestos de trabajo</b>.'), txt: 'Un cambio tecnológico se analiza por sus efectos técnicos y sociales.' }]; }); });
+  M.comunicacion_distancia = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var m0 = (p && p.modo) || 'codigos'; var corte = function (L) { return p && p.desde != null ? L.slice(p.desde, p.hasta) : L; }, W = (p && p.palabra) || 'SOL';
+  escena(el, (p && p.desde != null) ? '' : sel('m', 'Qué vemos', [['codigos', 'De las banderas al Morse'], ['esquema', 'Codificar, transmitir y recibir'], ['telegrafo', 'Telégrafo y teléfono'], ['central', 'De las operadoras a los relés']], m0), function (o) { var m = o.m || m0;
+    if (m === 'codigos') return corte([{ vis: fila([['<div class="tec-emo">💨</div>', 'humo'], ['<div class="tec-emo">🚩</div>', 'banderas'], ['<div class="tec-emo">🥁</div>', 'tambores'], ['<div class="tec-emo">🗼</div>', 'faros']]), txt: 'Una <b>señal</b> es lo que viaja para llevar el mensaje: luz, sonido o corriente.' }, { vis: carta('📖 <b>Código:</b> reglas que unen señales con significados. Quien envía y quien recibe usan el mismo.'), txt: 'Sin el código, la señal no se entiende.' }, { vis: tablaMorse(), txt: 'El <b>código Morse</b> representa cada letra con señales <b>cortas</b> (puntos) y <b>largas</b> (rayas). Estas son algunas letras.' }, { vis: palabraMorse(W) + tablaMorse(W.split('')), txt: 'Así se escribe <b>' + W + '</b>. La barra separa letras.' }]);
+    if (m === 'esquema') { var E = [['🧑', 'emisor'], ['🔣', 'codifica'], ['〰️', 'canal'], ['🔓', 'decodifica'], ['🧑‍🦱', 'receptor']]; var T2 = ['El <b>emisor</b> quiere comunicar un mensaje.', '<b>Codificar</b>: convertirlo en señales según un código.', 'Las señales viajan por un <b>canal</b>: aire, cable, fibra.', '<b>Decodificar</b>: recuperar el mensaje con el mismo código.', 'Llega al <b>receptor</b>.']; return corte(E.map(function (_, i) { return { vis: ruta(E.slice(0, i + 1)), txt: T2[i] }; }).concat([{ vis: ruta([['📡', 'envía'], ['🗼', 'estación intermedia: recibe y reenvía'], ['📡', 'recibe']]), txt: 'En distancias largas la señal se <b>debilita</b>: una estación intermedia la <b>retransmite</b>.' }])); }
+    if (m === 'telegrafo') return corte([{ vis: telegrafo(false), txt: 'El <b>telégrafo</b> manda pulsos eléctricos por un cable.' }, { vis: telegrafo(true), txt: 'Al apretar el manipulador se cierra el circuito: el <b>electroimán</b> del otro lado atrae la pieza y hace <b>clic</b>.' }, { vis: telegrafo(false), txt: 'Al soltar, se abre. Pulsos cortos y largos = Morse.' }, { vis: ruta([['🗣️', 'voz: sonido'], ['🎙️', 'micrófono'], ['⚡', 'señal eléctrica'], ['🔊', 'parlante'], ['👂', 'sonido']]), txt: 'El <b>teléfono</b> usa <b>transducción</b>: convierte un tipo de señal en otro.' }]);
+    return [{ vis: fila([['<div class="tec-emo">👩‍💼</div>', 'operadora'], ['<div class="tec-emo">🔌</div>', 'tablero de enchufes']]), txt: 'En las primeras redes, una <b>operadora</b> conectaba cada llamada a mano en la <b>central</b>.' }, { vis: carta('🧲 <b>Relé:</b> interruptor accionado por un electroimán. Una corriente chica abre o cierra otro circuito.'), txt: 'Con relés, los circuitos pueden conectarse solos.' }, { vis: tabla(['Central manual', 'Central automática'], [['una persona conecta cables', 'relés y mecanismos conectan'], ['se le pide el número a alguien', 'se marca el número']]), txt: 'La <b>central automática</b> hace la conexión sin operadora.' }, { vis: carta('👥 El cambio hizo más rápidas las llamadas y también <b>cambió o eliminó puestos de trabajo</b>.'), txt: 'Un cambio tecnológico se analiza por sus efectos técnicos y sociales.' }]; }); } };
   preguntas('comunicacion_distancia', [['¿Qué es un código?', 'Reglas que unen señales con significados', ['El cable', 'La persona que escucha']], ['¿Para qué sirve una estación intermedia?', 'Para recibir la señal débil y volver a enviarla', ['Para cambiar el mensaje']], ['En el telégrafo, ¿qué pasa al apretar el manipulador?', 'Se cierra el circuito y actúa el electroimán', ['Se corta la corriente']], ['¿Qué hace el micrófono?', 'Convierte sonido en señal eléctrica', ['Convierte señal eléctrica en sonido']], ['¿Qué reemplazó en las centrales automáticas el trabajo de conectar a mano?', 'Los relés y mecanismos', ['Las banderas']]], 3, function () {
     var W = ['SOL', 'MAR', 'LUNA', 'OLA', 'MATE', 'ISLA', 'SAL', 'TEMA', 'MIL', 'SUMA'].filter(function (w) { return w.split('').every(function (l) { return MORSE[l]; }); }), w = W[H.R(0, W.length - 1)]; return { cons: 'Decodificá esta palabra con la tabla.', html: palabraMorse(w) + tablaMorse(), ops: ops3(w, mezclar(W)), ok: w }; });
 
@@ -103,4 +104,125 @@
   var css = document.createElement('style');
   css.textContent = '.tec-morse{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:6px 0}.tec-morse span{border:2px solid #cfe3e0;border-radius:10px;padding:4px 10px;background:#fff;min-width:88px;text-align:left}.tec-morse span.on{background:#FFF3C4;border-color:#C2552E}.tec-senal{text-align:center;font-size:1.25em;font-weight:900;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}.tec-senal em{color:#087E83;font-style:normal}.tec-msj{max-width:430px;margin:0 auto;border:2px solid #90A4AE;border-radius:14px;padding:6px 10px;background:#fff;text-align:left}.tec-msj p{margin:5px 0;padding:4px 8px;border-radius:8px;overflow-wrap:anywhere}.tec-msj p.on{background:#FFEBEE}.tec-msj p b{display:block;color:#A33F1D;font-size:.9em}.tec-cinta{overflow-x:auto;margin:6px 0}.tec-cinta table{margin:0 auto 6px;border-collapse:collapse;font:700 12px ui-monospace,Menlo,monospace}.tec-cinta th{padding:2px 6px;text-align:right}.tec-cinta td{border:1px solid #9dbdb9;padding:3px 0;width:19px;text-align:center}.tec-cinta tr+tr td{background:#FFF3C4}.tec-afiche{max-width:260px;margin:0 auto;border:3px solid #253638;border-radius:10px;padding:16px;text-align:center;background:#E8F5E9}.tec-afiche h4{margin:0 0 12px;font-size:1.45em;color:#1B5E20}.tec-afiche p{margin:4px 0;font-weight:700}';
   document.head.appendChild(css);
+
+  // =====================================================================================
+  // COMUNICACIÓN A DISTANCIA: recursos propios de la lección (Tecnología I, misión 6)
+  var g = T.g, anim = T.anim;
+  function paso(nombre, fn) { M[nombre] = { tipo: 'ejemplo', pasos: true, render: function (el, p) { escena(el, '', function () { return fn(p || {}); }); } }; }
+  function pv(t, v) { return '<p class="nat-et">' + t + '</p>' + (v || ''); }
+  function quiz(nombre, Q, dib) { pr(nombre, function (el, p, api) { var u = {}; elegir(el, api, function () { var q = Q[rot(Q.length, u)]; return { cons: q[0], html: q[3] != null && dib ? dib(q[3]) : '', ops: mezclar([q[1]].concat(q[2])), ok: q[1], ayuda: q[4] || 'Volvé a mirar el ejemplo.', bien: '¡Bien! ' + q[1] + '.' }; }); }); }
+  function bulbo(x, y, on, col) { return ci(x, y, 17, on ? (col || '#FFEB3B') : '#ECEFF1', C.osc) + (on ? ci(x, y, 25, 'none', col || '#FBC02D') : ''); }
+
+  // misma señal, distinto código
+  var CODS = [['COCINA DE UN CLUB', 'la comida está lista'], ['PORTERÍA DE UN DEPÓSITO', 'llegó un camión']];
+  function dosCampanas(n) { var s = em(50, 60, '🔔', 40) + lab(50, 110, '2 campanadas', 'middle', null, 12) + fl(104, 70, 150, 70, C.coral, 4); return hoja(s + (n >= 0 ? rc(158, 34, 190, 74, '#FFF3C4', C.osc, 9) + N.txw(253, 58, CODS[n][0], { a: 'middle', s: 11.5, w: 900 }, 22) + N.txw(253, 90, '«' + CODS[n][1] + '»', { a: 'middle', s: 12.5, w: 800 }, 24) : lab(253, 76, '¿qué quiere decir?', 'middle', null, 13)), 360, 132); }
+  M.senal_codigo = { tipo: 'ejemplo', pasos: true, render: null };
+  paso('senal_codigo', function () { return [
+    { vis: dosCampanas(-1), txt: 'Suenan <b>dos campanadas</b>. El sonido viaja: eso es la <b>señal</b>.' },
+    { vis: dosCampanas(0), txt: 'En la cocina de un club acordaron un <b>código</b>: dos campanadas quieren decir que la comida está lista.' },
+    { vis: dosCampanas(1), txt: 'En un depósito, la <b>misma señal</b> tiene otro significado, porque usan <b>otro código</b>.' },
+    { vis: pv('LA MISMA IDEA CON OTRA SEÑAL', fila([['<div class="tec-emo">🔔</div>', 'dos campanadas'], ['<div class="tec-emo">🟥</div>', 'o una tarjeta roja'], ['<div class="tec-emo">🍲</div>', '«comida lista»']])), txt: 'Y al revés: un mismo mensaje puede viajar con <b>señales distintas</b>, si el código lo dice.' },
+    { vis: nota('SEÑAL: lo que viaja · CÓDIGO: lo acordado sobre qué significa'), txt: 'Una persona que no conoce el código <b>percibe la señal pero no entiende el mensaje</b>.' }]; });
+
+  // elegir la señal según las condiciones
+  var SIT = [['🌙', 'Noche despejada, 300 m, sin obstáculos', ['✅', 'se ve muy bien'], ['❓', 'puede no llegar'], ['❌', 'no se ven los colores'], 'De noche, una <b>luz</b> se destaca a lo lejos.'],
+    ['🧱', 'Una pared separa dos patios cercanos', ['❌', 'no atraviesa la pared'], ['✅', 'se oye del otro lado'], ['❌', 'no se ven'], 'Cuando <b>no hay línea de vista</b>, el sonido cercano puede servir.'],
+    ['🚜', 'De día, a la vista, junto a una máquina ruidosa', ['❓', 'se distingue poco'], ['❌', 'lo tapa el ruido'], ['✅', 'colores grandes y visibles'], 'Con mucho <b>ruido</b> y de día, conviene una señal visual grande.']];
+  function opSen(k, n) { var q = SIT[k]; return carta(q[0] + ' <b>' + q[1] + '</b>') + tabla(['Señal', '¿Sirve?', 'Por qué'], [['🔦 luz', q[2][0], q[2][1]], ['📣 silbato', q[3][0], q[3][1]], ['🚩 banderas', q[4][0], q[4][1]]].slice(0, n)); }
+  M.elegir_senal = { tipo: 'ejemplo', pasos: true, render: null };
+  paso('elegir_senal', function () { var P = []; SIT.forEach(function (q, k) { P.push({ vis: opSen(k, 0), txt: 'Situación ' + (k + 1) + ': antes de elegir, miramos <b>distancia, luz, ruido y obstáculos</b>.' }); P.push({ vis: opSen(k, 3), txt: q[5] }); }); return P; });
+
+  // repetidoras: la señal se debilita
+  function torres(n, rep) { var s = ln(10, 150, 350, 150, '#A1887F', 4), X = rep ? [36, 180, 324] : [36, 324]; X.forEach(function (x, i) { s += em(x, 122, i === 1 && rep ? '🗼' : i ? '📻' : '📡', 32) + lab(x, 172, i === 0 ? 'envía' : (rep && i === 1) ? 'repetidora' : 'recibe', 'middle', null, 12); });
+    var F = rep ? [[60, 4], [104, 3], [148, 1], [204, 4], [248, 3], [292, 2]] : [[70, 4], [130, 3], [200, 1], [270, 0]]; F.slice(0, n).forEach(function (q) { for (var i = 0; i < 4; i++) s += rc(q[0] - 14 + i * 8, 76 - i * 9, 6, 10 + i * 9, i < q[1] ? '#43A047' : '#fff', C.osc, 1); if (!q[1]) s += lab(q[0], 34, 'no llega', 'middle', '#B71C1C', 12); }); return hoja(s, 360, 186); }
+  M.repetidora = { tipo: 'ejemplo', pasos: true, render: null };
+  paso('repetidora', function () { return [
+    { vis: torres(1, false), txt: 'Cerca de quien envía, la señal llega <b>fuerte</b>. Las barras muestran cuánta queda.' },
+    { vis: torres(3, false), txt: 'A medida que se aleja, <b>se debilita</b>.' },
+    { vis: torres(4, false), txt: 'Si la distancia es demasiada, al receptor <b>no le llega</b> algo que pueda entender.' },
+    { vis: torres(3, true), txt: 'Ponemos una estación en el medio, antes de que la señal se pierda.' },
+    { vis: torres(4, true), txt: 'La estación <b>recibe</b> la señal débil y la <b>vuelve a enviar</b> con fuerza: la <b>retransmite</b>.' },
+    { vis: torres(6, true), txt: 'Así el mensaje llega. Retransmitir <b>no es cambiar el mensaje</b>: es hacerlo llegar más lejos.' }]; });
+  quiz('repetidora', [['La señal llega bien hasta la mitad del camino y se pierde antes del final. ¿Dónde conviene la repetidora?', 'Donde la señal todavía llega entendible', ['Donde ya no llega nada', 'Detrás de quien envía'], 'x'], ['¿Qué hace una repetidora?', 'Recibe la señal y la vuelve a enviar', ['Inventa un mensaje nuevo', 'Apaga la señal']], ['¿Por qué puede hacer falta más de una repetidora?', 'Porque la señal vuelve a debilitarse en cada tramo', ['Porque cada una usa un idioma distinto', 'Porque el mensaje se alarga']], ['En una posta de silbatos, el del medio oye el aviso y lo repite. ¿Qué está haciendo?', 'Retransmitir', ['Decodificar solamente', 'Hacer ruido']]]);
+
+  // práctica de lectura de Morse (solo letras y tabla: lo que explica la pantalla)
+  pr('morse_palabra', function (el, p, api) { var u = {}, W = ['MIEL', 'LOMA', 'NOTA', 'ALTO', 'LIMA', 'SIETE', 'MULA', 'TELA']; elegir(el, api, function () { var k = rot(W.length, u), w = W[k], o = [w, W[(k + 1) % W.length], W[(k + 3) % W.length]]; return { cons: 'Decodificá la palabra con la tabla.', html: palabraMorse(w) + tablaMorse(), ops: mezclar(o), ok: w, ayuda: 'Buscá una letra por vez. La barra separa letras.', bien: '¡Bien! Dice ' + w + '.' }; }); });
+
+  // ruido y cómo asegurarse
+  function msj(a, b, ruido) { var s = rc(8, 40, 104, 60, '#E3F2FD', C.osc, 9) + lab(60, 26, 'se envía', 'middle', null, 12) + N.txw(60, 74, a, { a: 'middle', s: 13, w: 900 }, 13) + fl(116, 70, 244, 70, C.coral, 3) + (b ? rc(248, 40, 104, 60, '#FFF3C4', C.osc, 9) + lab(300, 26, 'se entiende', 'middle', null, 12) + N.txw(300, 74, b, { a: 'middle', s: 13, w: 900 }, 13) : ''); if (ruido) s += em(180, 46, '⚡', 30) + lab(180, 112, ruido, 'middle', '#A33F1D', 12.5); return hoja(s, 360, 126); }
+  M.ruido_senal = { tipo: 'ejemplo', pasos: true, render: null };
+  paso('ruido_senal', function () { return [
+    { vis: msj('Traigan 15 sillas', null, ''), txt: 'Una persona pide por radio que traigan <b>15 sillas</b>.' },
+    { vis: msj('Traigan 15 sillas', null, 'interferencia'), txt: 'En el camino aparece una <b>interferencia</b>: el <b>ruido</b> que deforma la señal.' },
+    { vis: msj('Traigan 15 sillas', 'Traigan 5 sillas', 'interferencia'), txt: 'Se perdió una parte y del otro lado se entiende <b>otra cosa</b>.' },
+    { vis: msj('¿Cuántas anotaste?', '«Anoté 5»', ''), txt: '<b>Confirmar</b>: quien recibe repite lo que entendió.' },
+    { vis: msj('No: uno, cinco', '«15, entendido»', ''), txt: 'El error se descubre y se corrige: se <b>repite</b> de otra manera.' },
+    { vis: tabla(['Ayuda contra el ruido', 'Cómo'], [['repetir', 'mandar de nuevo la parte dudosa'], ['confirmar', 'quien recibe dice qué entendió'], ['cambiar de canal', 'usar un camino con menos interferencia']]), txt: 'El ruido no siempre es un sonido: la <b>niebla</b> para una luz o la <b>estática</b> en una radio también molestan.' }]; });
+
+  // telégrafo con fallas
+  function circuitoT(falla, apretado) { var cerrado = apretado && !falla, s = rc(14, 112, 56, 44, falla === 'pila' ? '#ECEFF1' : '#A5D6A7', C.osc, 6) + lab(42, 140, 'pila', 'middle', null, 12) + pa('M42,112 L42,66 L86,66', null, '#C62828', 4) + ci(86, 66, 5, C.osc) + ln(86, 66, 126, apretado ? 66 : 42, C.osc, 5) + ci(128, 66, 5, C.osc) + pa('M128,66 L258,66 L258,92', null, '#C62828', 4) + rc(242, 92, 32, 56, '#BF6B2A', C.osc, 5);
+    s += falla === 'cable' ? pa('M258,148 L258,184 L186,184', null, '#37474F', 4) + pa('M150,184 L42,184 L42,156', null, '#37474F', 4) + em(168, 182, '✂️', 24) : pa('M258,148 L258,184 L42,184 L42,156', null, '#37474F', 4);
+    s += rc(290, cerrado ? 108 : 94, 12, 58, '#78909C', C.osc, 3) + lab(107, 94, 'manipulador', 'middle', null, 12) + lab(268, 206, 'electroimán', 'middle', null, 12) + (falla === 'pila' ? lab(46, 180, 'agotada', 'middle', '#B71C1C', 12) : '');
+    return hoja(s + lab(180, 28, cerrado ? 'hace clic' : 'no hace clic', 'middle', cerrado ? '#066A6E' : '#B71C1C', 15), 360, 220); }
+  M.falla_telegrafo = { tipo: 'ejemplo', pasos: true, render: null };
+  paso('falla_telegrafo', function () { return [
+    { vis: circuitoT('', true), txt: 'Así tiene que andar: con el manipulador apretado hay un <b>camino cerrado</b> y el receptor hace clic.' },
+    { vis: circuitoT('', false), txt: 'Con el manipulador <b>suelto</b> no hace clic. Eso es normal: el circuito está abierto.' },
+    { vis: circuitoT('pila', true), txt: 'Falla 1: se aprieta y no pasa nada. La <b>pila</b> está agotada: <b>falta la energía</b>.' },
+    { vis: circuitoT('cable', true), txt: 'Falla 2: un <b>cable cortado</b>, aunque sea el de vuelta, deja el circuito abierto.' },
+    { vis: tabla(['Reviso en orden', 'Pregunta'], [['pila', '¿hay energía?'], ['manipulador', '¿cierra al apretarlo?'], ['cables', '¿están enteros y unidos?'], ['electroimán', '¿se activa cuando llega corriente?']]), txt: 'Para buscar la falla se revisa <b>parte por parte</b>. Esto se estudia en el dibujo: no armes circuitos con enchufes.' }]; });
+  quiz('falla_telegrafo', [['Con el manipulador apretado no hace clic. ¿Qué muestra el dibujo?', 'La pila está agotada', ['Un cable está cortado', 'Anda bien'], 'pila'], ['Con el manipulador apretado no hace clic. ¿Qué muestra el dibujo?', 'Un cable está cortado', ['La pila está agotada', 'Anda bien'], 'cable'], ['¿Qué muestra el dibujo?', 'Anda bien', ['Un cable está cortado', 'La pila está agotada'], ''], ['¿Por qué no hay clic si se corta el cable de vuelta?', 'Porque el circuito queda abierto', ['Porque sobra corriente', 'Porque cambia el código']]], function (f) { return circuitoT(f, true); });
+
+  // transducción: la forma de la señal cambia dos veces
+  function ondaT(x, y, col, cuad) { var d = 'M' + x + ',' + y; for (var i = 1; i <= 40; i++) d += ' L' + (x + i * 2) + ',' + (y - Math.sin(i / 3.2) * (10 + 6 * Math.sin(i / 9))).toFixed(1); return pa(d, null, col, 3); }
+  function trans(n) { var s = em(28, 82, '🗣️', 30), K = [[52, 'sonido', '#6A1B9A'], [140, 'señal eléctrica', '#F57F17'], [228, 'sonido', '#6A1B9A']];
+    if (n >= 1) s += ondaT(50, 82, K[0][2]) + lab(88, 124, 'sonido', 'middle', K[0][2], 12);
+    if (n >= 2) s += em(144, 82, '🎙️', 26) + lab(144, 40, 'micrófono', 'middle', null, 12);
+    if (n >= 3) s += ondaT(160, 82, K[1][2]) + lab(200, 142, 'señal eléctrica', 'middle', K[1][2], 12);
+    if (n >= 4) s += em(256, 82, '🔊', 26) + lab(256, 40, 'auricular', 'middle', null, 12);
+    if (n >= 5) s += ondaT(270, 82, K[2][2]) + em(344, 116, '👂', 24) + lab(310, 124, 'sonido', 'middle', K[2][2], 12);
+    return hoja(s, 364, 162); }
+  M.transduccion = { tipo: 'ejemplo', pasos: true, render: null };
+  paso('transduccion', function () { return [
+    { vis: trans(1), txt: 'Al hablar producimos <b>sonido</b>: vibraciones del aire. Por sí solas no llegan muy lejos.' },
+    { vis: trans(2), txt: 'El <b>micrófono</b> recibe esas vibraciones.' },
+    { vis: trans(3), txt: 'Y produce una <b>señal eléctrica</b> que cambia igual que la voz. Cambió la forma de la señal: es una <b>transducción</b>.' },
+    { vis: trans(4), txt: 'La señal viaja hasta el <b>auricular</b> del otro lado.' },
+    { vis: trans(5), txt: 'El auricular hace la <b>segunda transducción</b>: de electricidad otra vez a sonido.' }]; });
+
+  // tablero de una operadora
+  function tablero(on, luz, texto) { var s = rc(70, 30, 220, 150, '#6D4C41', C.osc, 10), P = [[110, 66, 'Ana'], [180, 66, 'Beto'], [250, 66, 'Carla'], [110, 126, 'Dani'], [180, 126, 'Eli'], [250, 126, 'Fede']];
+    P.forEach(function (q, i) { s += bulbo(q[0], q[1], luz === i, '#FF8A65'); });
+    (on || []).forEach(function (c) { var a = P[c[0]], b = P[c[1]]; s += pa('M' + a[0] + ',' + a[1] + ' Q' + ((a[0] + b[0]) / 2) + ',' + (Math.max(a[1], b[1]) + 62) + ' ' + b[0] + ',' + b[1], null, '#FFEB3B', 6); });
+    P.forEach(function (q) { s += rc(q[0] - 24, q[1] + 21, 48, 17, '#3E2723', null, 4) + lab(q[0], q[1] + 34, q[2], 'middle', '#fff', 12); });
+    return hoja(s + lab(180, 206, texto, 'middle', null, 13) + em(34, 110, '👩‍💼', 34), 360, 218); }
+  M.operadora = { tipo: 'ejemplo', pasos: true, render: null };
+  paso('operadora', function () { return [
+    { vis: tablero([], -1, 'cada línea tiene su lugar en el tablero'), txt: 'En la <b>central</b> manual, las líneas de los teléfonos llegaban a un <b>tablero</b>.' },
+    { vis: tablero([], 0, 'se enciende el aviso de Ana'), txt: 'Ana levanta su teléfono. En el tablero aparece un <b>aviso</b>.' },
+    { vis: tablero([], 0, '«Con Fede, por favor»'), txt: 'La <b>operadora</b> atiende y pregunta con quién quiere hablar.' },
+    { vis: tablero([[0, 5]], 5, 'un cable une las dos líneas'), txt: 'Con un <b>cable</b> conecta la línea de Ana con la de Fede. Recién ahí pueden hablar.' },
+    { vis: tablero([[0, 5], [1, 3]], 2, 'Carla está esperando'), txt: 'Mientras atiende un pedido, otro tiene que <b>esperar</b>: todo pasa por sus manos.' },
+    { vis: tablero([[1, 3]], -1, 'terminó una llamada: se saca el cable'), txt: 'Al terminar, saca el cable y la línea queda libre.' }]; });
+
+  // relé: una corriente chica maneja otro circuito
+  function releDib(on) { var s = rc(16, 40, 150, 150, '#E3F2FD', C.gris, 10) + rc(194, 40, 150, 150, '#FFF8E1', C.gris, 10) + lab(91, 28, 'circuito de control', 'middle', '#1565C0', 12.5) + lab(269, 28, 'otro circuito', 'middle', '#8D4A14', 12.5);
+    s += rc(30, 150, 42, 28, '#A5D6A7', C.osc, 4) + lab(51, 169, 'pila', 'middle', null, 11) + pa('M51,150 L51,96 L70,96', null, '#C62828', 3.5) + ci(70, 96, 4, C.osc) + ln(70, 96, 100, on ? 96 : 78, C.osc, 4) + ci(102, 96, 4, C.osc) + pa('M102,96 L134,96 L134,112', null, '#C62828', 3.5) + rc(118, 112, 32, 48, on ? '#FF8A65' : '#BF6B2A', C.osc, 4) + pa('M134,160 L134,178 L72,178', null, '#37474F', 3.5) + lab(134, 202, 'electroimán', 'middle', null, 11);
+    s += ci(212, 112, 4, C.osc) + ln(212, 112, on ? 252 : 244, on ? 112 : 90, '#37474F', 6) + ci(254, 112, 4, C.osc) + pa('M254,112 L304,112 L304,92', null, '#C62828', 3.5) + bulbo(304, 74, on) + pa('M212,112 L212,166 L240,166', null, '#C62828', 3.5) + rc(240, 150, 42, 28, '#A5D6A7', C.osc, 4) + lab(261, 169, 'pila', 'middle', null, 11) + pa('M282,166 L330,166 L330,74 L321,74', null, '#37474F', 3.5);
+    if (on) s += fl(154, 126, 206, 116, '#6A1B9A', 4) + lab(180, 142, 'atrae', 'middle', '#6A1B9A', 12);
+    return hoja(s, 360, 212); }
+  M.rele_paso = { tipo: 'ejemplo', pasos: true, render: null };
+  paso('rele_paso', function () { return [
+    { vis: releDib(false), txt: 'Un <b>relé</b> junta dos circuitos que no se mezclan. Los dos están abiertos y la lámpara, apagada.' },
+    { vis: releDib(true), txt: 'Al cerrar la llave de <b>control</b>, pasa corriente por el <b>electroimán</b>.' },
+    { vis: releDib(true), txt: 'El electroimán <b>atrae</b> la pieza móvil del otro lado y cierra el segundo circuito: la lámpara se enciende. <b>Nadie la tocó</b>.' },
+    { vis: releDib(false), txt: 'Al cortar el control, el electroimán suelta la pieza y el otro circuito se abre.' },
+    { vis: ruta([['📞', 'señales del teléfono'], ['🧲', 'relés'], ['🔗', 'líneas conectadas']]), txt: 'En una central, <b>muchos relés</b> combinados van armando la conexión según las señales que llegan.' }]; });
+  pr('rele_paso', function (el, p, api) { var u = {}, Q = [['¿Cómo está la lámpara en este dibujo y por qué?', 'Encendida: el electroimán cerró el otro circuito', ['Apagada: el control está abierto', 'Encendida: alguien movió la pieza con la mano'], true], ['¿Cómo está la lámpara en este dibujo y por qué?', 'Apagada: el control está abierto', ['Encendida: el electroimán cerró el otro circuito', 'Apagada: la lámpara no tiene circuito'], false], ['¿Qué parte atrae la pieza móvil?', 'El electroimán', ['La lámpara', 'La pila del otro circuito'], true], ['¿Qué ventaja da el relé en una central?', 'Conecta circuitos sin que una persona mueva cables', ['Hace que no haga falta energía', 'Escucha y entiende lo que se habla'], false]];
+    elegir(el, api, function () { var q = Q[rot(Q.length, u)]; return { cons: q[0], html: releDib(q[3]), ops: mezclar([q[1]].concat(q[2])), ok: q[1], ayuda: 'Mirá si la llave de control está cerrada.', bien: '¡Bien! ' + q[1] + '.' }; }); });
+
+  // antes y después de un cambio: la tarea y el trabajo de las personas
+  M.antes_despues = { tipo: 'ejemplo', pasos: true, render: null };
+  paso('antes_despues', function (p) { var P = [{ vis: carta('🔎 ' + p.caso), txt: 'Comparamos <b>la misma tarea</b> antes y después del cambio.' }]; (p.filas || []).forEach(function (q, i) { P.push({ vis: pv(p.caso, tabla(['Tarea', 'Antes', 'Después'], p.filas.slice(0, i + 1).map(function (x) { return [x[0], x[1], x[2]]; }))), txt: q[3] }); });
+    P.push({ vis: P[P.length - 1].vis + carta(p.fin[0]), txt: p.fin[1] }); return P; });
 })();

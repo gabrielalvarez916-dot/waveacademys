@@ -1,1 +1,2378 @@
-{"subject_id": "88e65c23-1375-4fd6-b5d6-1fb9be92f3d6", "tema": 6, "practica": "Práctica general: comunicación a distancia", "examen_titulo": "Nivel jefe: comunicación a distancia", "niveles": {"1": {"objetivo": "Vas a distinguir código y señal y reconocer cómo se comunicaron las personas a distancia, de las banderas al Morse.", "vas_a_ver": ["Códigos y señales", "Banderas, humo y luces", "El código Morse", "Elegir un código"], "secciones": [{"etapa": 1, "titulo": "Códigos y señales", "bloques": [{"tipo": "definicion", "titulo": "Señal", "texto": "Lo que viaja de un lugar a otro para llevar un mensaje: luz, sonido, una corriente eléctrica."}, {"tipo": "definicion", "titulo": "Código", "texto": "Conjunto de reglas que asocia señales con significados, para que quien envía y quien recibe se entiendan."}]}, {"etapa": 1, "titulo": "Antes de la electricidad", "bloques": [{"tipo": "tabla", "titulo": "Comunicación a distancia antigua", "columnas": ["Medio", "Señal", "Alcance"], "filas": [["Humo", "Columnas de humo", "Hasta donde se vea"], ["Banderas", "Posición de las banderas", "Hasta donde se vea"], ["Tambores", "Sonido", "Hasta donde se oiga"], ["Faros", "Luz", "Para avisar a los barcos"]], "iguales": true}]}, {"etapa": 2, "titulo": "El código Morse", "bloques": [{"tipo": "parrafo", "texto": "El código Morse representa cada letra con puntos (señales cortas) y rayas (señales largas). Se puede enviar con luz, sonido o corriente eléctrica."}, {"tipo": "tabla", "titulo": "Algunas letras", "columnas": ["Letra", "Morse"], "filas": [["E", "."], ["T", "-"], ["S", "..."], ["O", "---"]], "iguales": true}, {"tipo": "parrafo", "texto": "La señal de auxilio SOS es tres puntos, tres rayas y tres puntos."}]}, {"etapa": 2, "titulo": "Elegir un código", "bloques": [{"tipo": "parrafo", "texto": "Un código sirve solo si las dos partes lo conocen. Además hay que elegir la señal adecuada: la luz no sirve de día lejos ni con niebla; el sonido no llega muy lejos."}, {"tipo": "importante", "titulo": "Idea clave", "texto": "Sin un código compartido, la señal no lleva mensaje."}]}], "ejemplo_completo": {"titulo": "descifrar", "planteo": "Un faro emite luz corta, luz corta, luz corta. En Morse, ¿qué letra es?", "pasos": ["Luz corta = punto.", "Tres puntos seguidos.", "Tres puntos es la letra S."]}, "ejemplo_incompleto": {"titulo": "completar", "planteo": "Completá.", "pasos": ["Lo que viaja y lleva un mensaje es la ___ .", "Las reglas que asocian señales con significados son el ___ ."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Escribí tu nombre en código Morse (buscá las letras en una tabla) o inventá un código de señales con la luz de una linterna."}, "tip": {"titulo": "Un código compartido", "texto": "Antes de enviar un mensaje, asegurate de que quien lo recibe conozca el código."}, "ojo": ["Pensar que la señal y el código son lo mismo.", "Creer que el Morse solo funciona con electricidad."], "resumen": [{"titulo": "Señal", "texto": "Lo que viaja."}, {"titulo": "Código", "texto": "Reglas compartidas."}, {"titulo": "Morse", "texto": "Puntos y rayas."}, {"titulo": "Compartir", "texto": "Emisor y receptor lo conocen."}], "glosario": [{"palabra": "Señal", "significado": "Lo que viaja y lleva un mensaje."}, {"palabra": "Código", "significado": "Reglas que dan significado a las señales."}, {"palabra": "Morse", "significado": "Código de puntos y rayas."}, {"palabra": "Alcance", "significado": "Distancia a la que llega una señal."}], "carpeta": ["Un compañero dice que señal y código son lo mismo. ¿Qué es el código?", "Para enviar un mensaje de noche a un barco lejano, ¿conviene usar luz o humo?", "Codificá y decodificá en Morse.\n\nUsá estas letras: E es •, T es —, S es •••, O es ———, M es ——, A es •—.\nEl mensaje recibido es: —— / • / ••• / •—\n\nDecodificalo. Después codificá la palabra TOMA, separando las letras con una barra.", "Desafío de diseño: tu propio código de señales\n\n1. Definí quién necesita comunicarse, a qué distancia y en qué condiciones, como de noche o con ruido.\n2. Elegí una señal segura: gestos, golpes suaves o tarjetas de colores.\n3. Armá un código para al menos 6 mensajes que no se confundan entre sí.\n4. Agregá una señal para empezar, una para terminar y otra para pedir que se repita.\n5. Probalo con otra persona con 5 mensajes y registrá los aciertos.\n6. Corregí la señal que más se confundió, volvé a probar y compará los resultados."], "carpeta_nivel": ["error", "analizar", "analizar", "aplicar"], "respuestas_carpeta": [["reglas", "reglas que dan significado", "conjunto de reglas", "las reglas"], ["luz", "la luz", "una luz"]], "soluciones": {"incompleto": "Señal. Código.", "solo": "Respuesta personal: tu nombre en Morse o un código con linterna.", "carpeta": ["Reglas.", "Luz.", "El mensaje dice MESA. TOMA se escribe: — / ——— / —— / •—. La barra es necesaria para saber dónde termina cada letra.", "No hay una única solución. Un diseño posible: tarjetas con combinaciones de forma y color para seis avisos, con una tarjeta especial para pedir repetición.\nRevisá: ¿Cada señal tiene un solo significado? ¿La otra persona conocía el código? ¿Comparaste los aciertos antes y después del cambio?"]}, "carpeta_tipo": ["pregunta", "pregunta", "representar", "diseno"], "carpeta_dificultad": 21}, "2": {"objetivo": "Vas a recorrer el esquema de la comunicación: codificar, transmitir, retransmitir y recibir un mensaje.", "vas_a_ver": ["Emisor y receptor", "Codificar y decodificar", "Transmitir y retransmitir", "El ruido"], "secciones": [{"etapa": 1, "titulo": "Emisor y receptor", "bloques": [{"tipo": "tabla", "titulo": "Partes de la comunicación", "columnas": ["Parte", "Qué hace"], "filas": [["Emisor", "Quien envía el mensaje"], ["Mensaje", "Lo que se quiere comunicar"], ["Canal", "El medio por el que viaja la señal"], ["Receptor", "Quien recibe el mensaje"]], "iguales": true}]}, {"etapa": 1, "titulo": "Codificar y decodificar", "bloques": [{"tipo": "definicion", "titulo": "Codificar", "texto": "Convertir el mensaje en señales según un código."}, {"tipo": "definicion", "titulo": "Decodificar", "texto": "Recuperar el mensaje a partir de las señales recibidas, con el mismo código."}]}, {"etapa": 2, "titulo": "Transmitir y retransmitir", "bloques": [{"tipo": "parrafo", "texto": "Transmitir es enviar las señales por el canal. Cuando la distancia es muy grande, la señal se debilita, y por eso se usan estaciones intermedias que la reciben y la vuelven a enviar: eso es retransmitir."}, {"tipo": "importante", "titulo": "Ejemplo", "texto": "Las antenas repetidoras de celulares retransmiten la señal para que llegue más lejos."}]}, {"etapa": 2, "titulo": "El ruido", "bloques": [{"tipo": "parrafo", "texto": "El ruido es cualquier interferencia que deforma la señal: estática, ruidos, otras señales. Puede hacer que el receptor entienda mal el mensaje."}, {"tipo": "tabla", "titulo": "Pasos del recorrido", "columnas": ["Paso", "Qué ocurre"], "filas": [["1. Codificar", "El emisor convierte el mensaje en señales"], ["2. Transmitir", "Las señales viajan por el canal"], ["3. Retransmitir", "Una estación las refuerza y reenvía"], ["4. Recibir y decodificar", "El receptor recupera el mensaje"]], "iguales": true}]}], "ejemplo_completo": {"titulo": "ordenar", "planteo": "Mandás un mensaje en Morse con una linterna. ¿Cuál es el recorrido?", "pasos": ["Codificar: pasás las letras a destellos.", "Transmitir: los destellos viajan por el aire.", "Recibir: tu amigo ve los destellos.", "Decodificar: los pasa a letras con la tabla."]}, "ejemplo_incompleto": {"titulo": "completar", "planteo": "Completá.", "pasos": ["Convertir un mensaje en señales es ___ .", "Volver a enviar una señal debilitada es ___ ."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Pensá en un mensaje de WhatsApp y anotá quién es el emisor, el canal y el receptor."}, "tip": {"titulo": "Ida y vuelta", "texto": "Quien recibe un mensaje tiene que decodificarlo con el mismo código con el que se codificó."}, "ojo": ["Pensar que el receptor y el emisor usan códigos distintos.", "Creer que retransmitir es lo mismo que transmitir."], "resumen": [{"titulo": "Codificar", "texto": "Mensaje a señales."}, {"titulo": "Transmitir", "texto": "Enviar por el canal."}, {"titulo": "Retransmitir", "texto": "Reenviar más lejos."}, {"titulo": "Decodificar", "texto": "Señales a mensaje."}], "glosario": [{"palabra": "Emisor", "significado": "Quien envía."}, {"palabra": "Receptor", "significado": "Quien recibe."}, {"palabra": "Canal", "significado": "Medio por el que viaja la señal."}, {"palabra": "Interferencia", "significado": "Ruido que deforma la señal."}], "carpeta": ["Una antena recibe una señal débil y la envía de nuevo con más fuerza. ¿Qué hace?", "Un compañero dice que el receptor puede usar un código distinto del emisor. ¿Qué pasa en ese caso?", "Diagnosticá una comunicación que falla.\n\nAna envía un mensaje con destellos a Bruno, que está muy lejos. Ella usa Morse; Bruno cree que cada destello es una letra distinta. Además, hay niebla y la luz llega muy débil. No hay nadie en el medio.\n\nIdentificá emisor, receptor, canal y señal. Después señalá dos fallas distintas y proponé una solución para cada una.", "Desafío de diseño: una red para enviar avisos entre dos lugares alejados\n\n1. Dibujá el lugar: distancia, obstáculos y quiénes se comunican.\n2. Elegí canal, señal y código y justificá cada elección.\n3. Dibujá el recorrido desde el emisor hasta el receptor, con codificación y decodificación.\n4. Ubicá las retransmisoras que hagan falta y explicá por qué van ahí.\n5. Anotá dos fuentes de ruido y cómo reducirlas.\n6. Diseñá cómo confirma el receptor que entendió y qué se hace si no llega la confirmación."], "carpeta_nivel": ["aplicar", "error", "analizar", "aplicar"], "respuestas_carpeta": [["retransmite", "retransmitir", "la retransmite"], ["no se entienden", "no entiende", "no entiende el mensaje", "no se entiende", "no lo entiende"]], "soluciones": {"incompleto": "Codificar. Retransmitir.", "solo": "Respuesta personal: emisor, canal y receptor de un mensaje.", "carpeta": ["Retransmite.", "No se entienden.", "Emisor: Ana. Receptor: Bruno. Canal: el aire, por donde viaja la luz. Señal: los destellos. Falla 1: no comparten el código; se resuelve acordando Morse antes de transmitir. Falla 2: la niebla y la distancia debilitan la señal; se puede poner una estación intermedia que la reciba y la retransmita, o usar otro medio.", "No hay una única solución. Un diseño posible: dos puestos con linternas separados por una loma, con una persona en la cima que retransmite y una señal de respuesta para confirmar.\nRevisá: ¿La señal puede llegar a pesar de los obstáculos? ¿Todos conocen el código? ¿Hay un plan si el mensaje se pierde?"]}, "carpeta_tipo": ["pregunta", "pregunta", "falla", "diseno"], "carpeta_dificultad": 22}, "3": {"objetivo": "Vas a explicar cómo funcionan el telégrafo y el teléfono: circuitos eléctricos y transducción.", "vas_a_ver": ["El telégrafo", "El circuito", "El teléfono", "Transducción"], "secciones": [{"etapa": 1, "titulo": "El telégrafo", "bloques": [{"tipo": "parrafo", "texto": "El telégrafo envía mensajes en código Morse por un cable. Tiene un manipulador (un pulsador) en el emisor y un electroimán que hace sonar o marcar en el receptor."}, {"tipo": "definicion", "titulo": "Telégrafo", "texto": "Aparato que transmite mensajes codificados mediante pulsos eléctricos por un cable."}]}, {"etapa": 1, "titulo": "El circuito", "bloques": [{"tipo": "parrafo", "texto": "Al apretar el manipulador se cierra el circuito, pasa corriente y el electroimán del receptor se activa: hace un «clic» corto o largo. Al soltar se abre el circuito y no pasa corriente."}, {"tipo": "tabla", "titulo": "Circuito del telégrafo", "columnas": ["Parte", "Función"], "filas": [["Pila", "Da la energía"], ["Manipulador", "Abre y cierra el circuito"], ["Cable", "Lleva la corriente"], ["Electroimán", "Produce el clic en el receptor"]], "iguales": true}]}, {"etapa": 2, "titulo": "El teléfono", "bloques": [{"tipo": "parrafo", "texto": "El teléfono envía la voz. El micrófono recibe el sonido y el auricular lo reproduce en el otro extremo, conectados por un cable que lleva una corriente que cambia con la voz."}]}, {"etapa": 2, "titulo": "Transducción", "bloques": [{"tipo": "definicion", "titulo": "Transducción", "texto": "Conversión de una forma de señal en otra, por ejemplo sonido en señal eléctrica."}, {"tipo": "tabla", "titulo": "Dos transductores", "columnas": ["Aparato", "Convierte"], "filas": [["Micrófono", "Sonido en señal eléctrica"], ["Auricular o parlante", "Señal eléctrica en sonido"]], "iguales": true}, {"tipo": "importante", "titulo": "Idea clave", "texto": "El telégrafo usa pulsos eléctricos; el teléfono usa transductores que convierten sonido en electricidad y de nuevo en sonido."}]}], "ejemplo_completo": {"titulo": "seguir la señal", "planteo": "Hablás por un teléfono antiguo. ¿Qué le pasa a tu voz hasta que la oye tu amigo?", "pasos": ["El micrófono convierte el sonido en señal eléctrica.", "La señal viaja por el cable.", "El auricular convierte la señal eléctrica en sonido."]}, "ejemplo_incompleto": {"titulo": "completar", "planteo": "Completá.", "pasos": ["Convertir sonido en señal eléctrica es una ___ .", "El aparato que abre y cierra el circuito del telégrafo es el ___ ."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Dibujá un circuito de telégrafo con pila, manipulador, cable y electroimán."}, "tip": {"titulo": "Un cable, dos tareas", "texto": "Pensá en el cable como el camino: lo que cambia es qué se envía por él, pulsos o voz."}, "ojo": ["Creer que el telégrafo envía la voz.", "Confundir el micrófono con el auricular."], "resumen": [{"titulo": "Telégrafo", "texto": "Pulsos en código Morse."}, {"titulo": "Teléfono", "texto": "Envía la voz."}, {"titulo": "Micrófono", "texto": "Sonido a electricidad."}, {"titulo": "Auricular", "texto": "Electricidad a sonido."}], "glosario": [{"palabra": "Transducción", "significado": "Cambio de una forma de señal en otra."}, {"palabra": "Manipulador", "significado": "Pulsador del telégrafo."}, {"palabra": "Electroimán", "significado": "Imán que funciona con corriente."}, {"palabra": "Circuito", "significado": "Camino cerrado para la corriente."}], "carpeta": ["Un compañero dice que el telégrafo envía la voz. ¿Qué envía en realidad?", "¿Qué aparato convierte la señal eléctrica en sonido en el teléfono?", "Explicá el circuito del telégrafo.\n\nEn un telégrafo simple hay una pila, un manipulador, un cable de ida, un electroimán en el receptor y un cable de vuelta.\n\nDibujá el circuito cerrado y rotulá las partes. Después explicá qué pasa al apretar el manipulador, qué pasa al soltarlo y qué ocurriría si se cortara el cable de vuelta.", "Desafío de diseño: un telégrafo de dos estaciones en maqueta\n\n1. Definí qué tiene que poder hacer cada estación: enviar y recibir.\n2. Dibujá primero el recorrido de un mensaje de la estación 1 a la 2.\n3. Agregá en el dibujo lo necesario para responder.\n4. Armá una maqueta con cartón e hilo que muestre las partes; no la conectes a pilas ni a enchufes.\n5. Hacé una tabla de tres fallas posibles: qué se observa, cuál es la causa y cómo revisarla.\n6. Pedile a otra persona que explique el recorrido con tu maqueta y mejorá lo que no se entienda."], "carpeta_nivel": ["error", "recordar", "analizar", "aplicar"], "respuestas_carpeta": [["pulsos", "pulsos electricos", "pulsos eléctricos", "codigo morse", "código morse", "mensajes en morse", "señales en morse", "morse"], ["auricular", "el auricular", "parlante", "el parlante"]], "soluciones": {"incompleto": "Circuito. Micrófono.", "solo": "Respuesta personal: pila, manipulador, cable y electroimán.", "carpeta": ["Pulsos.", "Auricular.", "El circuito es un camino completo: pila → manipulador → cable de ida → electroimán → cable de vuelta → pila. Al apretar, el circuito se cierra, circula corriente y el electroimán se activa. Al soltar, se abre y el electroimán se desactiva. Si se corta el cable de vuelta, el camino queda abierto y no funciona aunque se apriete.", "No hay una única solución. Un diseño posible: dos estaciones con un manipulador y un receptor cada una, hilos de dos colores para los dos sentidos y una referencia.\nRevisá: ¿Cada circuito dibujado vuelve a su pila? ¿Se puede responder? ¿La maqueta muestra cuándo el circuito está abierto o cerrado?"]}, "carpeta_tipo": ["pregunta", "pregunta", "diagrama", "diseno"], "carpeta_dificultad": 23}, "4": {"objetivo": "Vas a explicar cómo pasó la telefonía de los operadores humanos a los relés y qué cambió en el trabajo.", "vas_a_ver": ["Las operadoras", "El relé", "La central automática", "Qué cambió"], "secciones": [{"etapa": 1, "titulo": "Las operadoras", "bloques": [{"tipo": "parrafo", "texto": "En las primeras redes telefónicas, una persona (la operadora) atendía cada llamado y conectaba con un cable el aparato que llamaba con el que recibía, en un tablero de enchufes."}, {"tipo": "definicion", "titulo": "Central telefónica", "texto": "Lugar donde se conectan entre sí las líneas de los teléfonos."}]}, {"etapa": 1, "titulo": "El relé", "bloques": [{"tipo": "definicion", "titulo": "Relé", "texto": "Interruptor que se activa con un electroimán: una corriente pequeña cierra o abre un circuito mayor."}, {"tipo": "parrafo", "texto": "Con relés se pueden armar circuitos que conectan líneas sin que una persona mueva los cables."}]}, {"etapa": 2, "titulo": "La central automática", "bloques": [{"tipo": "tabla", "titulo": "De lo manual a lo automático", "columnas": ["Antes", "Después"], "filas": [["Una operadora conecta con cables", "Un conjunto de relés conecta solo"], ["Se pide el número a la operadora", "Se marca el número con el disco o los botones"], ["Se atiende de a una llamada", "Se atienden muchas a la vez"]], "iguales": true}]}, {"etapa": 2, "titulo": "Qué cambió", "bloques": [{"tipo": "parrafo", "texto": "La automatización redujo el trabajo de conectar llamadas a mano, pero apareció otro: técnicos que mantienen y reparan las centrales, y programadores que las controlan. Las tareas de las personas cambiaron."}, {"tipo": "importante", "titulo": "Idea clave", "texto": "Los relés permitieron automatizar las conexiones y cambiaron el trabajo de las personas."}]}], "ejemplo_completo": {"titulo": "comparar", "planteo": "¿Qué ventaja tiene una central de relés frente a una operadora?", "pasos": ["Conecta sin que una persona mueva cables.", "Atiende muchas llamadas a la vez.", "Funciona todo el día sin cansarse."]}, "ejemplo_incompleto": {"titulo": "completar", "planteo": "Completá.", "pasos": ["El interruptor que se activa con un electroimán es el ___ .", "Quienes conectaban las llamadas a mano eran las ___ ."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Pensá en un trabajo que cambió por la automatización y anotá qué tarea se automatizó y qué tarea nueva apareció."}, "tip": {"titulo": "Cambia, no desaparece", "texto": "Al analizar una automatización, preguntate qué tarea se reemplazó y qué tarea nueva apareció."}, "ojo": ["Pensar que la automatización eliminó todo el trabajo humano.", "Creer que un relé es una persona."], "resumen": [{"titulo": "Operadora", "texto": "Conectaba a mano."}, {"titulo": "Relé", "texto": "Interruptor con electroimán."}, {"titulo": "Central automática", "texto": "Conecta sola."}, {"titulo": "Trabajo", "texto": "Cambia, no desaparece."}], "glosario": [{"palabra": "Operadora", "significado": "Persona que conectaba las llamadas."}, {"palabra": "Relé", "significado": "Interruptor accionado por un electroimán."}, {"palabra": "Central", "significado": "Lugar donde se conectan las líneas."}, {"palabra": "Automatizar", "significado": "Que lo haga una máquina."}], "carpeta": ["Una central de relés conecta llamadas sin cables movidos a mano. ¿Qué ventaja tiene?", "Un compañero dice que al automatizar las centrales ya no hizo falta ninguna persona. ¿Qué nuevas tareas aparecieron?", "Compará la central manual con la automática.\n\nEn una central manual, una operadora escucha el pedido y conecta cables. En una central con relés, las señales del teléfono accionan los electroimanes que conectan las líneas.\n\nHacé una tabla que compare quién decide la conexión, cuántas llamadas se pueden atender a la vez, qué errores o fallas puede haber y qué tareas hacen las personas.", "Desafío de diseño: la automatización de una tarea cotidiana\n\n1. Elegí una tarea repetida, como entregar turnos en un comercio.\n2. Describí cómo se hace a mano y dibujá su diagrama.\n3. Diseñá la versión automática: qué señal recibe, qué decide y qué acción hace.\n4. Escribí sus reglas con la forma «si pasa esto, entonces hace aquello», con al menos 3 casos.\n5. Compará las dos versiones con cuatro criterios, incluido el efecto sobre el trabajo de las personas.\n6. Indicá qué pasa si falla, cómo interviene una persona y si recomendarías automatizar."], "carpeta_nivel": ["aplicar", "error", "analizar", "aplicar"], "respuestas_carpeta": [["atiende muchas llamadas", "muchas llamadas a la vez", "conecta solo", "sin personas", "automatica", "automática"], ["mantenimiento", "tecnicos", "técnicos", "reparar", "programadores"]], "soluciones": {"incompleto": "Operadora. Relé.", "solo": "Respuesta personal: tarea automatizada y tarea nueva.", "carpeta": ["Muchas llamadas a la vez.", "Técnicos.", "Manual: la operadora hace cada conexión; las llamadas simultáneas dependen de cuántas operadoras hay; puede conectar mal un cable; las personas atienden y conectan. Automática: los relés conectan según las señales recibidas; puede atender muchas llamadas a la vez dentro de su capacidad; puede fallar un relé o el circuito; las personas instalan, controlan y reparan.", "No hay una única solución. Un diseño posible: un turnero: al apretar un botón entrega el número siguiente; si no hay papel, avisa y una persona entrega turnos a mano.\nRevisá: ¿Las reglas cubren los casos que describiste? ¿Hay una salida cuando falla? ¿La recomendación sale de tu comparación?"]}, "carpeta_tipo": ["pregunta", "pregunta", "comparar", "diseno"], "carpeta_dificultad": 24}}, "act": {"1": [{"t": "matching", "p": "Uní cada medio con su señal.", "o": {"izquierda": ["Humo", "Tambores", "Faro", "Banderas"], "derecha": ["Columna de humo", "Sonido", "Luz", "Posición"]}, "r": {"pares": {"Humo": "Columna de humo", "Tambores": "Sonido", "Faro": "Luz", "Banderas": "Posición"}}, "e": "Cada medio usa una señal distinta.", "n": "aplicar"}, {"t": "keywords", "p": "Un compañero dice que señal y código son lo mismo. Explicá la diferencia.", "o": {"ayuda": "Escribí una frase."}, "r": {"grupos": [["señal*", "senal*"], ["reglas*", "significado*", "codigo*", "código*"]], "minimo": 2}, "e": "La señal viaja; el código da significado.", "n": "error"}], "2": [{"t": "ordering", "p": "Ordená el recorrido de un mensaje.", "o": ["Recibir", "Codificar", "Retransmitir", "Transmitir"], "r": {"orden": ["Codificar", "Transmitir", "Retransmitir", "Recibir"]}, "e": "De emisor a receptor.", "n": "aplicar"}, {"t": "keywords", "p": "¿Para qué sirve retransmitir una señal?", "o": {"ayuda": "Escribí una frase."}, "r": {"grupos": [["lejos*", "distancia*", "debil*", "débil*", "alcance*"], ["refuerz*", "vuelve*", "reenv*", "llega*", "amplif*"]], "minimo": 1}, "e": "Para que llegue más lejos.", "n": "analizar"}], "3": [{"t": "matching", "p": "Uní cada aparato con lo que convierte.", "o": {"izquierda": ["Micrófono", "Auricular", "Manipulador", "Electroimán"], "derecha": ["Sonido a electricidad", "Electricidad a sonido", "Abre y cierra el circuito", "Produce el clic"]}, "r": {"pares": {"Micrófono": "Sonido a electricidad", "Auricular": "Electricidad a sonido", "Manipulador": "Abre y cierra el circuito", "Electroimán": "Produce el clic"}}, "e": "Cada parte cumple una función.", "n": "aplicar"}, {"t": "keywords", "p": "Explicá cómo viaja la voz de un teléfono a otro.", "o": {"ayuda": "Escribí una frase."}, "r": {"grupos": [["microfono*", "micrófono*"], ["electric*", "eléctric*", "corriente*"], ["auricular*", "sonido*"]], "minimo": 2}, "e": "El micrófono convierte la voz en señal eléctrica y el auricular la vuelve sonido.", "n": "analizar"}], "4": [{"t": "classify", "p": "¿Operadora o relé?", "o": {"elementos": ["Conecta con cables a mano", "Se activa con un electroimán", "Atiende de a una llamada", "Atiende muchas llamadas a la vez"], "categorias": ["Operadora", "Relé"]}, "r": {"categorias": {"Conecta con cables a mano": "Operadora", "Se activa con un electroimán": "Relé", "Atiende de a una llamada": "Operadora", "Atiende muchas llamadas a la vez": "Relé"}}, "e": "Manual frente a automático.", "n": "aplicar"}, {"t": "keywords", "p": "¿Qué nuevas tareas aparecieron con las centrales automáticas?", "o": {"ayuda": "Escribí una frase."}, "r": {"grupos": [["tecnic*", "técnic*", "mantenimiento", "reparar*", "program*"]], "minimo": 1}, "e": "Técnicos y programadores.", "n": "analizar"}], "5": [{"t": "multiple_choice", "p": "Relámpago. La señal SOS en Morse es…", "o": ["Tres puntos, tres rayas, tres puntos", "Una sola raya", "Cinco puntos seguidos"], "r": {"correcta": "Tres puntos, tres rayas, tres puntos"}, "e": "Tres puntos, tres rayas, tres puntos.", "tiempo": 25, "n": "recordar"}, {"t": "multiple_choice", "p": "Relámpago. El micrófono convierte sonido en…", "o": ["Señal eléctrica", "Luz", "Calor"], "r": {"correcta": "Señal eléctrica"}, "e": "Transducción.", "tiempo": 20, "n": "recordar"}, {"t": "true_false", "p": "Relámpago. Retransmitir es volver a enviar una señal.", "o": ["Verdadero", "Falso"], "r": {"correcta": "Verdadero"}, "e": "Para que llegue más lejos.", "tiempo": 15, "n": "recordar"}, {"t": "fill_blank", "p": "Relámpago. El interruptor accionado por un electroimán es el ___ .", "o": [], "r": {"huecos": [["rele", "relé"]]}, "e": "Base de las centrales automáticas.", "tiempo": 25, "n": "recordar"}]}, "examen": [[1, {"t": "matching", "p": "Uní cada medio con su señal.", "o": {"izquierda": ["Humo", "Tambores", "Faro"], "derecha": ["Columna de humo", "Sonido", "Luz"]}, "r": {"pares": {"Humo": "Columna de humo", "Tambores": "Sonido", "Faro": "Luz"}}, "e": "Cada medio usa una señal.", "n": "aplicar"}], [1, {"t": "true_false", "p": "Señal y código son lo mismo.", "o": ["Verdadero", "Falso"], "r": {"correcta": "Falso"}, "e": "El código da significado a la señal.", "n": "error"}], [1, {"t": "multiple_choice", "p": "Un faro emite luz corta, corta, corta. En Morse es la letra…", "o": ["S", "O", "E", "T"], "r": {"correcta": "S"}, "e": "Tres puntos.", "n": "aplicar"}], [2, {"t": "ordering", "p": "Ordená el recorrido de un mensaje.", "o": ["Decodificar", "Codificar", "Transmitir"], "r": {"orden": ["Codificar", "Transmitir", "Decodificar"]}, "e": "Del emisor al receptor.", "n": "aplicar"}], [2, {"t": "keywords", "p": "¿Para qué se retransmite una señal?", "o": {"ayuda": "Escribí una frase."}, "r": {"grupos": [["lejos*", "distancia*", "debil*", "débil*", "alcance*"], ["refuerz*", "reenv*", "llega*", "amplif*", "vuelve*"]], "minimo": 1}, "e": "Para que llegue más lejos.", "n": "analizar"}], [2, {"t": "multiple_choice", "p": "El ruido en una comunicación es…", "o": ["Una interferencia", "El mensaje", "El código", "El receptor"], "r": {"correcta": "Una interferencia"}, "e": "Puede hacer entender mal.", "n": "aplicar"}], [3, {"t": "matching", "p": "Uní cada aparato con lo que hace.", "o": {"izquierda": ["Micrófono", "Auricular", "Manipulador"], "derecha": ["Sonido a electricidad", "Electricidad a sonido", "Abre y cierra el circuito"]}, "r": {"pares": {"Micrófono": "Sonido a electricidad", "Auricular": "Electricidad a sonido", "Manipulador": "Abre y cierra el circuito"}}, "e": "Cada parte cumple una función.", "n": "aplicar"}], [3, {"t": "true_false", "p": "El telégrafo envía la voz de las personas.", "o": ["Verdadero", "Falso"], "r": {"correcta": "Falso"}, "e": "Envía pulsos en código Morse.", "n": "error"}], [3, {"t": "keywords", "p": "Explicá qué es la transducción en un teléfono.", "o": {"ayuda": "Escribí una frase."}, "r": {"grupos": [["convierte*", "cambia*", "transforma*", "pasa*"], ["sonido*", "voz*"], ["electric*", "eléctric*", "señal*"]], "minimo": 2}, "e": "Convierte sonido en señal eléctrica y viceversa.", "n": "analizar"}], [4, {"t": "classify", "p": "¿Operadora o relé?", "o": {"elementos": ["Conecta con cables a mano", "Se activa con un electroimán", "Atiende muchas llamadas a la vez"], "categorias": ["Operadora", "Relé"]}, "r": {"categorias": {"Conecta con cables a mano": "Operadora", "Se activa con un electroimán": "Relé", "Atiende muchas llamadas a la vez": "Relé"}}, "e": "Manual frente a automático.", "n": "aplicar"}], [4, {"t": "keywords", "p": "Un compañero dice que al automatizar las centrales no hizo falta ninguna persona. Explicá qué cambió.", "o": {"ayuda": "Escribí una frase."}, "r": {"grupos": [["tecnic*", "técnic*", "mantenimiento", "reparar*", "program*", "cambi*"], ["tarea*", "trabajo*", "rol*"]], "minimo": 1}, "e": "Aparecieron nuevas tareas.", "n": "error"}], [4, {"t": "multiple_choice", "p": "Un relé se activa con…", "o": ["Un electroimán", "Un micrófono", "Una bandera", "Una operadora"], "r": {"correcta": "Un electroimán"}, "e": "Cierra o abre un circuito.", "n": "aplicar"}], [4, {"t": "fill_blank", "p": "Las personas que conectaban llamadas a mano eran las ___ .", "o": [], "r": {"huecos": [["operadoras", "operadores"]]}, "e": "Antes de los relés.", "n": "recordar"}]]}
+{
+ "subject_id": "88e65c23-1375-4fd6-b5d6-1fb9be92f3d6",
+ "tema": 6,
+ "practica": "Práctica general: comunicación a distancia",
+ "examen_titulo": "Nivel jefe: comunicación a distancia",
+ "niveles": {
+  "1": {
+   "objetivo": "Vas a distinguir código y señal y reconocer cómo se comunicaron las personas a distancia, de las banderas al Morse.",
+   "vas_a_ver": [
+    "Códigos y señales",
+    "Banderas, humo y luces",
+    "El código Morse",
+    "Elegir un código"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Códigos y señales",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Señal",
+       "texto": "Lo que viaja de un lugar a otro para llevar un mensaje: luz, sonido, una corriente eléctrica."
+      },
+      {
+       "tipo": "definicion",
+       "titulo": "Código",
+       "texto": "Conjunto de reglas que asocia señales con significados, para que quien envía y quien recibe se entiendan."
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Antes de la electricidad",
+     "bloques": [
+      {
+       "tipo": "tabla",
+       "titulo": "Comunicación a distancia antigua",
+       "columnas": [
+        "Medio",
+        "Señal",
+        "Alcance"
+       ],
+       "filas": [
+        [
+         "Humo",
+         "Columnas de humo",
+         "Hasta donde se vea"
+        ],
+        [
+         "Banderas",
+         "Posición de las banderas",
+         "Hasta donde se vea"
+        ],
+        [
+         "Tambores",
+         "Sonido",
+         "Hasta donde se oiga"
+        ],
+        [
+         "Faros",
+         "Luz",
+         "Para avisar a los barcos"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "El código Morse",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "El código Morse representa cada letra con puntos (señales cortas) y rayas (señales largas). Se puede enviar con luz, sonido o corriente eléctrica."
+      },
+      {
+       "tipo": "tabla",
+       "titulo": "Algunas letras",
+       "columnas": [
+        "Letra",
+        "Morse"
+       ],
+       "filas": [
+        [
+         "E",
+         "."
+        ],
+        [
+         "T",
+         "-"
+        ],
+        [
+         "S",
+         "..."
+        ],
+        [
+         "O",
+         "---"
+        ]
+       ],
+       "iguales": true
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "La señal de auxilio SOS es tres puntos, tres rayas y tres puntos."
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Elegir un código",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Un código sirve solo si las dos partes lo conocen. Además hay que elegir la señal adecuada: la luz no sirve de día lejos ni con niebla; el sonido no llega muy lejos."
+      },
+      {
+       "tipo": "importante",
+       "titulo": "Idea clave",
+       "texto": "Sin un código compartido, la señal no lleva mensaje."
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "descifrar",
+    "planteo": "Un faro emite luz corta, luz corta, luz corta. En Morse, ¿qué letra es?",
+    "pasos": [
+     "Luz corta = punto.",
+     "Tres puntos seguidos.",
+     "Tres puntos es la letra S."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "completar",
+    "planteo": "Completá.",
+    "pasos": [
+     "Lo que viaja y lleva un mensaje es la ___ .",
+     "Las reglas que asocian señales con significados son el ___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Escribí tu nombre en código Morse (buscá las letras en una tabla) o inventá un código de señales con la luz de una linterna."
+   },
+   "tip": {
+    "titulo": "Un código compartido",
+    "texto": "Antes de enviar un mensaje, asegurate de que quien lo recibe conozca el código."
+   },
+   "ojo": [
+    "Pensar que la señal y el código son lo mismo.",
+    "Creer que el Morse solo funciona con electricidad."
+   ],
+   "resumen": [
+    {
+     "titulo": "Señal",
+     "texto": "Lo que viaja."
+    },
+    {
+     "titulo": "Código",
+     "texto": "Reglas compartidas."
+    },
+    {
+     "titulo": "Morse",
+     "texto": "Puntos y rayas."
+    },
+    {
+     "titulo": "Compartir",
+     "texto": "Emisor y receptor lo conocen."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Señal",
+     "significado": "Lo que viaja y lleva un mensaje."
+    },
+    {
+     "palabra": "Código",
+     "significado": "Reglas que dan significado a las señales."
+    },
+    {
+     "palabra": "Morse",
+     "significado": "Código de puntos y rayas."
+    },
+    {
+     "palabra": "Alcance",
+     "significado": "Distancia a la que llega una señal."
+    }
+   ],
+   "carpeta": [
+    "Un compañero dice que señal y código son lo mismo. ¿Qué es el código?",
+    "Para enviar un mensaje de noche a un barco lejano, ¿conviene usar luz o humo?",
+    "Codificá y decodificá en Morse.\n\nUsá estas letras: E es •, T es —, S es •••, O es ———, M es ——, A es •—.\nEl mensaje recibido es: —— / • / ••• / •—\n\nDecodificalo. Después codificá la palabra TOMA, separando las letras con una barra.",
+    "Desafío de diseño: tu propio código de señales\n\n1. Definí quién necesita comunicarse, a qué distancia y en qué condiciones, como de noche o con ruido.\n2. Elegí una señal segura: gestos, golpes suaves o tarjetas de colores.\n3. Armá un código para al menos 6 mensajes que no se confundan entre sí.\n4. Agregá una señal para empezar, una para terminar y otra para pedir que se repita.\n5. Probalo con otra persona con 5 mensajes y registrá los aciertos.\n6. Corregí la señal que más se confundió, volvé a probar y compará los resultados."
+   ],
+   "carpeta_nivel": [
+    "error",
+    "analizar",
+    "analizar",
+    "aplicar"
+   ],
+   "respuestas_carpeta": [
+    [
+     "reglas",
+     "reglas que dan significado",
+     "conjunto de reglas",
+     "las reglas"
+    ],
+    [
+     "luz",
+     "la luz",
+     "una luz"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "Señal. Código.",
+    "solo": "Respuesta personal: tu nombre en Morse o un código con linterna.",
+    "carpeta": [
+     "Reglas.",
+     "Luz.",
+     "El mensaje dice MESA. TOMA se escribe: — / ——— / —— / •—. La barra es necesaria para saber dónde termina cada letra.",
+     "No hay una única solución. Un diseño posible: tarjetas con combinaciones de forma y color para seis avisos, con una tarjeta especial para pedir repetición.\nRevisá: ¿Cada señal tiene un solo significado? ¿La otra persona conocía el código? ¿Comparaste los aciertos antes y después del cambio?"
+    ]
+   },
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "representar",
+    "diseno"
+   ],
+   "carpeta_dificultad": 21,
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "La señal y el código",
+      "ejemplo": {
+       "motor": "senal_codigo",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿Es la señal (lo que viaja) o el código (lo acordado sobre su significado)?",
+        "cajas": [
+         "Señal",
+         "Código"
+        ],
+        "items": [
+         [
+          "Un destello de linterna",
+          0
+         ],
+         [
+          "Un toque de silbato",
+          0
+         ],
+         [
+          "El humo que se ve a lo lejos",
+          0
+         ],
+         [
+          "Un golpe de tambor",
+          0
+         ],
+         [
+          "Acordar que un destello quiere decir «sí»",
+          1
+         ],
+         [
+          "La regla: tres silbidos avisan que hay que volver",
+          1
+         ],
+         [
+          "Una tabla que dice qué significa cada bandera",
+          1
+         ],
+         [
+          "Pactar que dos golpes significan «esperá»",
+          1
+         ]
+        ],
+        "cuantos": 5
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Señal y código",
+        "texto": "La señal es lo que viaja para llevar un mensaje, y el código es el acuerdo que dice qué significa cada señal."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La señal y el código se necesitan entre sí. Con una señal sin acuerdo, la otra persona nota que algo pasó pero no sabe qué quiere decir. Por eso quien envía y quien recibe tienen que conocer el mismo código antes de empezar."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Señal: se ve, se oye o llega como corriente.",
+         "Código: se acuerda antes entre las partes.",
+         "Error típico: usar «señal» y «código» como si fueran lo mismo."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "De las banderas al Morse",
+      "ejemplo": {
+       "motor": "comunicacion_distancia",
+       "p": {
+        "modo": "codigos",
+        "desde": 0,
+        "hasta": 4,
+        "palabra": "ISLA"
+       }
+      },
+      "ejercicio": {
+       "motor": "morse_palabra_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Código Morse",
+        "texto": "El código Morse representa letras mediante combinaciones de señales cortas y señales largas, llamadas puntos y rayas, separadas por pausas."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Antes de la electricidad se usaban humo, banderas, tambores y faros, cada uno hasta donde se pudiera ver u oír. El Morse se hizo famoso con el telégrafo, y además puede enviarse con luz o con sonido."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Punto: señal corta; raya: señal larga.",
+         "La pausa separa una letra de la siguiente.",
+         "La misma letra puede mandarse con luz, sonido o corriente."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Elegir la señal según el lugar",
+      "ejemplo": {
+       "motor": "elegir_senal",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí la señal que mejor sirve en cada situación.",
+        "items": [
+         {
+          "cons": "Dos personas se ven desde lejos de día, al lado de una fiesta con música muy fuerte.",
+          "ops": [
+           "Una bandera o tarjeta grande de color",
+           "Un silbato suave",
+           "Un susurro"
+          ],
+          "ayuda": "La música tapa los sonidos."
+         },
+         {
+          "cons": "En una carpa, de noche y sin luz, alguien del otro lado de la lona tiene que enterarse.",
+          "ops": [
+           "Un silbato",
+           "Una tarjeta de color",
+           "Una seña con la mano"
+          ],
+          "ayuda": "No se ven."
+         },
+         {
+          "cons": "En una biblioteca hay que avisar sin hacer ruido a alguien que está a la vista.",
+          "ops": [
+           "Una seña con la mano",
+           "Un tambor",
+           "Un silbato"
+          ],
+          "ayuda": "No se puede usar sonido."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Señal adecuada",
+        "texto": "La señal adecuada es la que quien recibe puede percibir con claridad según la distancia, la luz, el ruido y los obstáculos del lugar."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "No existe una señal que sea la mejor siempre. La niebla frena la vista, una máquina ruidosa tapa los sonidos y una pared corta la luz. Primero se describen las condiciones y después se elige y se prueba."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "¿Se ven? Entonces sirve una señal visual.",
+         "¿Hay mucho ruido? El sonido puede perderse.",
+         "Probá la señal en el lugar antes de confiar en ella."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Señal",
+      "definicion": "La señal es lo que viaja de un lugar a otro para llevar el mensaje, como luz, sonido o corriente.",
+      "ejemplo": "Un toque de silbato."
+     },
+     {
+      "concepto": "Código",
+      "definicion": "El código es el acuerdo compartido que da un significado a cada una de las señales que se envían.",
+      "ejemplo": "Tres silbidos: volver."
+     },
+     {
+      "concepto": "Morse",
+      "definicion": "El código Morse forma cada letra con señales cortas y largas separadas por pequeñas pausas.",
+      "ejemplo": "Tres puntos es la S."
+     },
+     {
+      "concepto": "Elegir señal",
+      "definicion": "La señal se elige mirando la distancia, la luz, el ruido y los obstáculos que hay entre las personas.",
+      "ejemplo": "Con niebla, la luz falla."
+     }
+    ]
+   }
+  },
+  "2": {
+   "objetivo": "Vas a recorrer el esquema de la comunicación: codificar, transmitir, retransmitir y recibir un mensaje.",
+   "vas_a_ver": [
+    "Emisor y receptor",
+    "Codificar y decodificar",
+    "Transmitir y retransmitir",
+    "El ruido"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Emisor y receptor",
+     "bloques": [
+      {
+       "tipo": "tabla",
+       "titulo": "Partes de la comunicación",
+       "columnas": [
+        "Parte",
+        "Qué hace"
+       ],
+       "filas": [
+        [
+         "Emisor",
+         "Quien envía el mensaje"
+        ],
+        [
+         "Mensaje",
+         "Lo que se quiere comunicar"
+        ],
+        [
+         "Canal",
+         "El medio por el que viaja la señal"
+        ],
+        [
+         "Receptor",
+         "Quien recibe el mensaje"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Codificar y decodificar",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Codificar",
+       "texto": "Convertir el mensaje en señales según un código."
+      },
+      {
+       "tipo": "definicion",
+       "titulo": "Decodificar",
+       "texto": "Recuperar el mensaje a partir de las señales recibidas, con el mismo código."
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Transmitir y retransmitir",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Transmitir es enviar las señales por el canal. Cuando la distancia es muy grande, la señal se debilita, y por eso se usan estaciones intermedias que la reciben y la vuelven a enviar: eso es retransmitir."
+      },
+      {
+       "tipo": "importante",
+       "titulo": "Ejemplo",
+       "texto": "Las antenas repetidoras de celulares retransmiten la señal para que llegue más lejos."
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "El ruido",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "El ruido es cualquier interferencia que deforma la señal: estática, ruidos, otras señales. Puede hacer que el receptor entienda mal el mensaje."
+      },
+      {
+       "tipo": "tabla",
+       "titulo": "Pasos del recorrido",
+       "columnas": [
+        "Paso",
+        "Qué ocurre"
+       ],
+       "filas": [
+        [
+         "1. Codificar",
+         "El emisor convierte el mensaje en señales"
+        ],
+        [
+         "2. Transmitir",
+         "Las señales viajan por el canal"
+        ],
+        [
+         "3. Retransmitir",
+         "Una estación las refuerza y reenvía"
+        ],
+        [
+         "4. Recibir y decodificar",
+         "El receptor recupera el mensaje"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "ordenar",
+    "planteo": "Mandás un mensaje en Morse con una linterna. ¿Cuál es el recorrido?",
+    "pasos": [
+     "Codificar: pasás las letras a destellos.",
+     "Transmitir: los destellos viajan por el aire.",
+     "Recibir: tu amigo ve los destellos.",
+     "Decodificar: los pasa a letras con la tabla."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "completar",
+    "planteo": "Completá.",
+    "pasos": [
+     "Convertir un mensaje en señales es ___ .",
+     "Volver a enviar una señal debilitada es ___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Pensá en un mensaje de WhatsApp y anotá quién es el emisor, el canal y el receptor."
+   },
+   "tip": {
+    "titulo": "Ida y vuelta",
+    "texto": "Quien recibe un mensaje tiene que decodificarlo con el mismo código con el que se codificó."
+   },
+   "ojo": [
+    "Pensar que el receptor y el emisor usan códigos distintos.",
+    "Creer que retransmitir es lo mismo que transmitir."
+   ],
+   "resumen": [
+    {
+     "titulo": "Codificar",
+     "texto": "Mensaje a señales."
+    },
+    {
+     "titulo": "Transmitir",
+     "texto": "Enviar por el canal."
+    },
+    {
+     "titulo": "Retransmitir",
+     "texto": "Reenviar más lejos."
+    },
+    {
+     "titulo": "Decodificar",
+     "texto": "Señales a mensaje."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Emisor",
+     "significado": "Quien envía."
+    },
+    {
+     "palabra": "Receptor",
+     "significado": "Quien recibe."
+    },
+    {
+     "palabra": "Canal",
+     "significado": "Medio por el que viaja la señal."
+    },
+    {
+     "palabra": "Interferencia",
+     "significado": "Ruido que deforma la señal."
+    }
+   ],
+   "carpeta": [
+    "Una antena recibe una señal débil y la envía de nuevo con más fuerza. ¿Qué hace?",
+    "Un compañero dice que el receptor puede usar un código distinto del emisor. ¿Qué pasa en ese caso?",
+    "Diagnosticá una comunicación que falla.\n\nAna envía un mensaje con destellos a Bruno, que está muy lejos. Ella usa Morse; Bruno cree que cada destello es una letra distinta. Además, hay niebla y la luz llega muy débil. No hay nadie en el medio.\n\nIdentificá emisor, receptor, canal y señal. Después señalá dos fallas distintas y proponé una solución para cada una.",
+    "Desafío de diseño: una red para enviar avisos entre dos lugares alejados\n\n1. Dibujá el lugar: distancia, obstáculos y quiénes se comunican.\n2. Elegí canal, señal y código y justificá cada elección.\n3. Dibujá el recorrido desde el emisor hasta el receptor, con codificación y decodificación.\n4. Ubicá las retransmisoras que hagan falta y explicá por qué van ahí.\n5. Anotá dos fuentes de ruido y cómo reducirlas.\n6. Diseñá cómo confirma el receptor que entendió y qué se hace si no llega la confirmación."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "error",
+    "analizar",
+    "aplicar"
+   ],
+   "respuestas_carpeta": [
+    [
+     "retransmite",
+     "retransmitir",
+     "la retransmite"
+    ],
+    [
+     "no se entienden",
+     "no entiende",
+     "no entiende el mensaje",
+     "no se entiende",
+     "no lo entiende"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "Codificar. Retransmitir.",
+    "solo": "Respuesta personal: emisor, canal y receptor de un mensaje.",
+    "carpeta": [
+     "Retransmite.",
+     "No se entienden.",
+     "Emisor: Ana. Receptor: Bruno. Canal: el aire, por donde viaja la luz. Señal: los destellos. Falla 1: no comparten el código; se resuelve acordando Morse antes de transmitir. Falla 2: la niebla y la distancia debilitan la señal; se puede poner una estación intermedia que la reciba y la retransmita, o usar otro medio.",
+     "No hay una única solución. Un diseño posible: dos puestos con linternas separados por una loma, con una persona en la cima que retransmite y una señal de respuesta para confirmar.\nRevisá: ¿La señal puede llegar a pesar de los obstáculos? ¿Todos conocen el código? ¿Hay un plan si el mensaje se pierde?"
+    ]
+   },
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "falla",
+    "diseno"
+   ],
+   "carpeta_dificultad": 22,
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Las partes de una comunicación",
+      "ejemplo": {
+       "motor": "comunicacion_distancia",
+       "p": {
+        "modo": "esquema",
+        "desde": 0,
+        "hasta": 5
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada parte con lo que ocurre en un aviso con banderines.",
+        "items": [
+         {
+          "pares": [
+           [
+            "Emisor",
+            "La guardavidas que quiere avisar"
+           ],
+           [
+            "Canal",
+            "El aire, por donde llega la imagen del banderín"
+           ],
+           [
+            "Receptor",
+            "La persona que lo mira desde la orilla"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "Codificar",
+            "Elegir el banderín que corresponde al mensaje"
+           ],
+           [
+            "Decodificar",
+            "Entender qué quiere decir el banderín"
+           ],
+           [
+            "Mensaje",
+            "La idea: hay peligro en el agua"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Codificar y decodificar",
+        "texto": "Codificar es convertir un mensaje en señales según un código, y decodificar es recuperar el mensaje a partir de las señales recibidas."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "El recorrido tiene un orden: alguien quiere comunicar algo, lo codifica, la señal viaja por un canal y otra persona la decodifica. Si una de esas partes falla, el mensaje puede no llegar o llegar cambiado."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Emisor envía y receptor recibe.",
+         "El canal es el camino de la señal.",
+         "Las dos partes usan el mismo código."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Retransmitir para llegar más lejos",
+      "ejemplo": {
+       "motor": "repetidora",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "repetidora_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Retransmitir",
+        "texto": "Retransmitir es recibir una señal en un punto intermedio y volver a enviarla para que pueda llegar más lejos sin perderse."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La estación intermedia tiene que estar donde la señal todavía se entiende. Si se la pone demasiado lejos, ya no tiene nada claro que reenviar. En recorridos muy largos puede hacer falta una cadena de varias estaciones."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "La señal pierde fuerza con la distancia.",
+         "La repetidora recibe y vuelve a enviar.",
+         "No cambia lo que dice el mensaje."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Ruido y confirmación",
+      "ejemplo": {
+       "motor": "ruido_senal",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí qué conviene hacer frente al problema.",
+        "items": [
+         {
+          "cons": "Por una radio con estática te dictan un número y no oíste bien el final.",
+          "ops": [
+           "Pedir que lo repitan y decir qué entendiste",
+           "Inventar la parte que falta",
+           "Apagar la radio y suponer"
+          ],
+          "ayuda": "Hay que comprobar."
+         },
+         {
+          "cons": "Mandás un aviso importante y no sabés si llegó completo.",
+          "ops": [
+           "Pedir que te confirmen qué entendieron",
+           "Dar por hecho que llegó",
+           "Cambiar de mensaje sin avisar"
+          ],
+          "ayuda": "La confirmación cierra el recorrido."
+         },
+         {
+          "cons": "La niebla tapa los destellos de tu linterna y hay silbatos acordados.",
+          "ops": [
+           "Pasar el mensaje al silbato, con su código",
+           "Seguir igual sin comprobar",
+           "Usar destellos más cortos y seguidos"
+          ],
+          "ayuda": "Cambiá a un canal que se perciba."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Ruido",
+        "texto": "El ruido es cualquier interferencia que deforma o tapa una señal y puede hacer que el mensaje se entienda mal o no llegue."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En comunicación, ruido no significa solo un sonido fuerte. También lo son la estática de una radio o la niebla frente a una luz. Para defenderse se repite, se confirma o se cambia de canal cuando hace falta."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Mirá qué está deformando la señal.",
+         "Pedí confirmación en los mensajes importantes.",
+         "Si se cambia de canal, el código tiene que estar acordado."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Partes",
+      "definicion": "En una comunicación hay un emisor, un mensaje, un canal por donde viaja la señal y un receptor.",
+      "ejemplo": "Guardavidas y bañista."
+     },
+     {
+      "concepto": "Codificar",
+      "definicion": "Codificar convierte el mensaje en señales y decodificar permite recuperarlo usando el mismo código.",
+      "ejemplo": "Letras en destellos."
+     },
+     {
+      "concepto": "Retransmitir",
+      "definicion": "Retransmitir es recibir una señal en el camino y enviarla otra vez para que alcance más distancia.",
+      "ejemplo": "Una antena intermedia."
+     },
+     {
+      "concepto": "Ruido",
+      "definicion": "El ruido es una interferencia que deforma la señal, y la confirmación ayuda a descubrir los errores.",
+      "ejemplo": "Estática en una radio."
+     }
+    ]
+   }
+  },
+  "3": {
+   "objetivo": "Vas a explicar cómo funcionan el telégrafo y el teléfono: circuitos eléctricos y transducción.",
+   "vas_a_ver": [
+    "El telégrafo",
+    "El circuito",
+    "El teléfono",
+    "Transducción"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "El telégrafo",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "El telégrafo envía mensajes en código Morse por un cable. Tiene un manipulador (un pulsador) en el emisor y un electroimán que hace sonar o marcar en el receptor."
+      },
+      {
+       "tipo": "definicion",
+       "titulo": "Telégrafo",
+       "texto": "Aparato que transmite mensajes codificados mediante pulsos eléctricos por un cable."
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "El circuito",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Al apretar el manipulador se cierra el circuito, pasa corriente y el electroimán del receptor se activa: hace un «clic» corto o largo. Al soltar se abre el circuito y no pasa corriente."
+      },
+      {
+       "tipo": "tabla",
+       "titulo": "Circuito del telégrafo",
+       "columnas": [
+        "Parte",
+        "Función"
+       ],
+       "filas": [
+        [
+         "Pila",
+         "Da la energía"
+        ],
+        [
+         "Manipulador",
+         "Abre y cierra el circuito"
+        ],
+        [
+         "Cable",
+         "Lleva la corriente"
+        ],
+        [
+         "Electroimán",
+         "Produce el clic en el receptor"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "El teléfono",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "El teléfono envía la voz. El micrófono recibe el sonido y el auricular lo reproduce en el otro extremo, conectados por un cable que lleva una corriente que cambia con la voz."
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Transducción",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Transducción",
+       "texto": "Conversión de una forma de señal en otra, por ejemplo sonido en señal eléctrica."
+      },
+      {
+       "tipo": "tabla",
+       "titulo": "Dos transductores",
+       "columnas": [
+        "Aparato",
+        "Convierte"
+       ],
+       "filas": [
+        [
+         "Micrófono",
+         "Sonido en señal eléctrica"
+        ],
+        [
+         "Auricular o parlante",
+         "Señal eléctrica en sonido"
+        ]
+       ],
+       "iguales": true
+      },
+      {
+       "tipo": "importante",
+       "titulo": "Idea clave",
+       "texto": "El telégrafo usa pulsos eléctricos; el teléfono usa transductores que convierten sonido en electricidad y de nuevo en sonido."
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "seguir la señal",
+    "planteo": "Hablás por un teléfono antiguo. ¿Qué le pasa a tu voz hasta que la oye tu amigo?",
+    "pasos": [
+     "El micrófono convierte el sonido en señal eléctrica.",
+     "La señal viaja por el cable.",
+     "El auricular convierte la señal eléctrica en sonido."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "completar",
+    "planteo": "Completá.",
+    "pasos": [
+     "Convertir sonido en señal eléctrica es una ___ .",
+     "El aparato que abre y cierra el circuito del telégrafo es el ___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Dibujá un circuito de telégrafo con pila, manipulador, cable y electroimán."
+   },
+   "tip": {
+    "titulo": "Un cable, dos tareas",
+    "texto": "Pensá en el cable como el camino: lo que cambia es qué se envía por él, pulsos o voz."
+   },
+   "ojo": [
+    "Creer que el telégrafo envía la voz.",
+    "Confundir el micrófono con el auricular."
+   ],
+   "resumen": [
+    {
+     "titulo": "Telégrafo",
+     "texto": "Pulsos en código Morse."
+    },
+    {
+     "titulo": "Teléfono",
+     "texto": "Envía la voz."
+    },
+    {
+     "titulo": "Micrófono",
+     "texto": "Sonido a electricidad."
+    },
+    {
+     "titulo": "Auricular",
+     "texto": "Electricidad a sonido."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Transducción",
+     "significado": "Cambio de una forma de señal en otra."
+    },
+    {
+     "palabra": "Manipulador",
+     "significado": "Pulsador del telégrafo."
+    },
+    {
+     "palabra": "Electroimán",
+     "significado": "Imán que funciona con corriente."
+    },
+    {
+     "palabra": "Circuito",
+     "significado": "Camino cerrado para la corriente."
+    }
+   ],
+   "carpeta": [
+    "Un compañero dice que el telégrafo envía la voz. ¿Qué envía en realidad?",
+    "¿Qué aparato convierte la señal eléctrica en sonido en el teléfono?",
+    "Explicá el circuito del telégrafo.\n\nEn un telégrafo simple hay una pila, un manipulador, un cable de ida, un electroimán en el receptor y un cable de vuelta.\n\nDibujá el circuito cerrado y rotulá las partes. Después explicá qué pasa al apretar el manipulador, qué pasa al soltarlo y qué ocurriría si se cortara el cable de vuelta.",
+    "Desafío de diseño: un telégrafo de dos estaciones en maqueta\n\n1. Definí qué tiene que poder hacer cada estación: enviar y recibir.\n2. Dibujá primero el recorrido de un mensaje de la estación 1 a la 2.\n3. Agregá en el dibujo lo necesario para responder.\n4. Armá una maqueta con cartón e hilo que muestre las partes; no la conectes a pilas ni a enchufes.\n5. Hacé una tabla de tres fallas posibles: qué se observa, cuál es la causa y cómo revisarla.\n6. Pedile a otra persona que explique el recorrido con tu maqueta y mejorá lo que no se entienda."
+   ],
+   "carpeta_nivel": [
+    "error",
+    "recordar",
+    "analizar",
+    "aplicar"
+   ],
+   "respuestas_carpeta": [
+    [
+     "pulsos",
+     "pulsos electricos",
+     "pulsos eléctricos",
+     "codigo morse",
+     "código morse",
+     "mensajes en morse",
+     "señales en morse",
+     "morse"
+    ],
+    [
+     "auricular",
+     "el auricular",
+     "parlante",
+     "el parlante"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "Circuito. Micrófono.",
+    "solo": "Respuesta personal: pila, manipulador, cable y electroimán.",
+    "carpeta": [
+     "Pulsos.",
+     "Auricular.",
+     "El circuito es un camino completo: pila → manipulador → cable de ida → electroimán → cable de vuelta → pila. Al apretar, el circuito se cierra, circula corriente y el electroimán se activa. Al soltar, se abre y el electroimán se desactiva. Si se corta el cable de vuelta, el camino queda abierto y no funciona aunque se apriete.",
+     "No hay una única solución. Un diseño posible: dos estaciones con un manipulador y un receptor cada una, hilos de dos colores para los dos sentidos y una referencia.\nRevisá: ¿Cada circuito dibujado vuelve a su pila? ¿Se puede responder? ¿La maqueta muestra cuándo el circuito está abierto o cerrado?"
+    ]
+   },
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "diagrama",
+    "diseno"
+   ],
+   "carpeta_dificultad": 23,
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "El telégrafo y su circuito",
+      "ejemplo": {
+       "motor": "comunicacion_distancia",
+       "p": {
+        "modo": "telegrafo",
+        "desde": 0,
+        "hasta": 3
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená lo que pasa al enviar un punto por el telégrafo.",
+        "items": [
+         {
+          "lista": [
+           "Se aprieta el manipulador",
+           "El circuito se cierra",
+           "Pasa corriente hasta el otro extremo",
+           "El electroimán atrae la pieza",
+           "Se oye un clic"
+          ]
+         },
+         {
+          "lista": [
+           "Se suelta el manipulador",
+           "El circuito se abre",
+           "Deja de pasar corriente",
+           "El electroimán deja de atraer"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Telégrafo",
+        "texto": "El telégrafo es un sistema que envía mensajes codificados mediante pulsos de corriente eléctrica que viajan por cables hasta un receptor."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "El manipulador funciona como una llave que se aprieta y se suelta. Con el circuito cerrado pasa corriente y el electroimán del otro lado se activa. La duración de cada pulso permite distinguir un punto de una raya."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Circuito cerrado: pasa corriente.",
+         "Circuito abierto: no pasa.",
+         "El telégrafo no lleva la voz, lleva pulsos."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Buscar la falla",
+      "ejemplo": {
+       "motor": "falla_telegrafo",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "falla_telegrafo_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Circuito cerrado",
+        "texto": "Un circuito cerrado es un camino completo, sin cortes, por el que la corriente puede salir de la pila, recorrer las partes y volver."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Cuando un telégrafo no responde, se piensa en el camino entero: la energía, la llave, los cables de ida y de vuelta y el receptor. Revisar de a una parte evita cambiar cosas que estaban funcionando bien."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Sin energía no hay corriente.",
+         "Un solo corte abre todo el circuito.",
+         "Anotá lo que observás antes de proponer la causa."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "El teléfono: dos transducciones",
+      "ejemplo": {
+       "motor": "transduccion",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada parte del teléfono con lo que hace.",
+        "items": [
+         {
+          "pares": [
+           [
+            "Micrófono",
+            "Convierte sonido en señal eléctrica"
+           ],
+           [
+            "Cable",
+            "Lleva la señal eléctrica"
+           ],
+           [
+            "Auricular",
+            "Convierte señal eléctrica en sonido"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "Voz de quien habla",
+            "Es sonido antes de entrar al aparato"
+           ],
+           [
+            "Señal en la línea",
+            "Cambia al ritmo de la voz"
+           ],
+           [
+            "Lo que llega al oído",
+            "Es sonido reconstruido"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Transducción",
+        "texto": "La transducción es el cambio de una forma de señal en otra, como pasar de un sonido a una señal eléctrica que lo representa."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "El teléfono necesita ese cambio dos veces: una al entrar la voz y otra al salir. Gracias a eso puede mandar la manera en que habla una persona, mientras que el telégrafo manda un código que alguien tiene que traducir."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Micrófono: de sonido a electricidad.",
+         "Auricular: de electricidad a sonido.",
+         "Error típico: confundir cuál es cuál."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Telégrafo",
+      "definicion": "El telégrafo envía pulsos eléctricos codificados por un cable, y el electroimán del receptor los hace notar.",
+      "ejemplo": "Clic corto y clic largo."
+     },
+     {
+      "concepto": "Circuito",
+      "definicion": "La corriente circula solo si el circuito está cerrado, y un corte en cualquier parte lo interrumpe.",
+      "ejemplo": "Un cable cortado."
+     },
+     {
+      "concepto": "Falla",
+      "definicion": "Para encontrar una falla se revisan una por una la energía, la llave, los cables y el receptor.",
+      "ejemplo": "Primero la pila."
+     },
+     {
+      "concepto": "Transducción",
+      "definicion": "En el teléfono el micrófono pasa el sonido a señal eléctrica y el auricular hace el cambio inverso.",
+      "ejemplo": "Voz que viaja por cable."
+     }
+    ]
+   }
+  },
+  "4": {
+   "objetivo": "Vas a explicar cómo pasó la telefonía de los operadores humanos a los relés y qué cambió en el trabajo.",
+   "vas_a_ver": [
+    "Las operadoras",
+    "El relé",
+    "La central automática",
+    "Qué cambió"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Las operadoras",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "En las primeras redes telefónicas, una persona (la operadora) atendía cada llamado y conectaba con un cable el aparato que llamaba con el que recibía, en un tablero de enchufes."
+      },
+      {
+       "tipo": "definicion",
+       "titulo": "Central telefónica",
+       "texto": "Lugar donde se conectan entre sí las líneas de los teléfonos."
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "El relé",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Relé",
+       "texto": "Interruptor que se activa con un electroimán: una corriente pequeña cierra o abre un circuito mayor."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Con relés se pueden armar circuitos que conectan líneas sin que una persona mueva los cables."
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "La central automática",
+     "bloques": [
+      {
+       "tipo": "tabla",
+       "titulo": "De lo manual a lo automático",
+       "columnas": [
+        "Antes",
+        "Después"
+       ],
+       "filas": [
+        [
+         "Una operadora conecta con cables",
+         "Un conjunto de relés conecta solo"
+        ],
+        [
+         "Se pide el número a la operadora",
+         "Se marca el número con el disco o los botones"
+        ],
+        [
+         "Se atiende de a una llamada",
+         "Se atienden muchas a la vez"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Qué cambió",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "La automatización redujo el trabajo de conectar llamadas a mano, pero apareció otro: técnicos que mantienen y reparan las centrales, y programadores que las controlan. Las tareas de las personas cambiaron."
+      },
+      {
+       "tipo": "importante",
+       "titulo": "Idea clave",
+       "texto": "Los relés permitieron automatizar las conexiones y cambiaron el trabajo de las personas."
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "comparar",
+    "planteo": "¿Qué ventaja tiene una central de relés frente a una operadora?",
+    "pasos": [
+     "Conecta sin que una persona mueva cables.",
+     "Atiende muchas llamadas a la vez.",
+     "Funciona todo el día sin cansarse."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "completar",
+    "planteo": "Completá.",
+    "pasos": [
+     "El interruptor que se activa con un electroimán es el ___ .",
+     "Quienes conectaban las llamadas a mano eran las ___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Pensá en un trabajo que cambió por la automatización y anotá qué tarea se automatizó y qué tarea nueva apareció."
+   },
+   "tip": {
+    "titulo": "Cambia, no desaparece",
+    "texto": "Al analizar una automatización, preguntate qué tarea se reemplazó y qué tarea nueva apareció."
+   },
+   "ojo": [
+    "Pensar que la automatización eliminó todo el trabajo humano.",
+    "Creer que un relé es una persona."
+   ],
+   "resumen": [
+    {
+     "titulo": "Operadora",
+     "texto": "Conectaba a mano."
+    },
+    {
+     "titulo": "Relé",
+     "texto": "Interruptor con electroimán."
+    },
+    {
+     "titulo": "Central automática",
+     "texto": "Conecta sola."
+    },
+    {
+     "titulo": "Trabajo",
+     "texto": "Cambia, no desaparece."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Operadora",
+     "significado": "Persona que conectaba las llamadas."
+    },
+    {
+     "palabra": "Relé",
+     "significado": "Interruptor accionado por un electroimán."
+    },
+    {
+     "palabra": "Central",
+     "significado": "Lugar donde se conectan las líneas."
+    },
+    {
+     "palabra": "Automatizar",
+     "significado": "Que lo haga una máquina."
+    }
+   ],
+   "carpeta": [
+    "Una central de relés conecta llamadas sin cables movidos a mano. ¿Qué ventaja tiene?",
+    "Un compañero dice que al automatizar las centrales ya no hizo falta ninguna persona. ¿Qué nuevas tareas aparecieron?",
+    "Compará la central manual con la automática.\n\nEn una central manual, una operadora escucha el pedido y conecta cables. En una central con relés, las señales del teléfono accionan los electroimanes que conectan las líneas.\n\nHacé una tabla que compare quién decide la conexión, cuántas llamadas se pueden atender a la vez, qué errores o fallas puede haber y qué tareas hacen las personas.",
+    "Desafío de diseño: la automatización de una tarea cotidiana\n\n1. Elegí una tarea repetida, como entregar turnos en un comercio.\n2. Describí cómo se hace a mano y dibujá su diagrama.\n3. Diseñá la versión automática: qué señal recibe, qué decide y qué acción hace.\n4. Escribí sus reglas con la forma «si pasa esto, entonces hace aquello», con al menos 3 casos.\n5. Compará las dos versiones con cuatro criterios, incluido el efecto sobre el trabajo de las personas.\n6. Indicá qué pasa si falla, cómo interviene una persona y si recomendarías automatizar."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "error",
+    "analizar",
+    "aplicar"
+   ],
+   "respuestas_carpeta": [
+    [
+     "atiende muchas llamadas",
+     "muchas llamadas a la vez",
+     "conecta solo",
+     "sin personas",
+     "automatica",
+     "automática"
+    ],
+    [
+     "mantenimiento",
+     "tecnicos",
+     "técnicos",
+     "reparar",
+     "programadores"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "Operadora. Relé.",
+    "solo": "Respuesta personal: tarea automatizada y tarea nueva.",
+    "carpeta": [
+     "Muchas llamadas a la vez.",
+     "Técnicos.",
+     "Manual: la operadora hace cada conexión; las llamadas simultáneas dependen de cuántas operadoras hay; puede conectar mal un cable; las personas atienden y conectan. Automática: los relés conectan según las señales recibidas; puede atender muchas llamadas a la vez dentro de su capacidad; puede fallar un relé o el circuito; las personas instalan, controlan y reparan.",
+     "No hay una única solución. Un diseño posible: un turnero: al apretar un botón entrega el número siguiente; si no hay papel, avisa y una persona entrega turnos a mano.\nRevisá: ¿Las reglas cubren los casos que describiste? ¿Hay una salida cuando falla? ¿La recomendación sale de tu comparación?"
+    ]
+   },
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "comparar",
+    "diseno"
+   ],
+   "carpeta_dificultad": 24,
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "La central con operadora",
+      "ejemplo": {
+       "motor": "operadora",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená una llamada en una central manual.",
+        "items": [
+         {
+          "lista": [
+           "Una persona levanta su teléfono",
+           "Aparece el aviso en el tablero",
+           "La operadora pregunta con quién quiere hablar",
+           "Conecta las dos líneas con un cable",
+           "Al terminar, saca el cable"
+          ]
+         },
+         {
+          "lista": [
+           "El tablero avisa que hay un pedido",
+           "La operadora atiende",
+           "Escucha a quién se busca",
+           "Une las líneas",
+           "Libera la conexión"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Central telefónica",
+        "texto": "Una central telefónica es el lugar donde llegan las líneas de muchos teléfonos para conectar entre sí las que quieren comunicarse."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Gracias a la central no hace falta un cable directo entre cada par de casas. En las centrales manuales la conexión dependía de una persona que escuchaba el pedido, tomaba una decisión y movía los cables en el tablero."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Cada teléfono tiene su línea hasta la central.",
+         "La operadora conectaba a mano.",
+         "Muchos pedidos juntos podían generar espera."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "El relé",
+      "ejemplo": {
+       "motor": "rele_paso",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "rele_paso_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Relé",
+        "texto": "Un relé es un interruptor que se acciona con un electroimán, de modo que una corriente de control abre o cierra otro circuito."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La ventaja es que nadie tiene que tocar el segundo circuito. Al combinar muchos relés, las señales que envía un teléfono pueden decidir qué líneas se unen, y así se construyeron centrales capaces de conectar de forma automática."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Corriente en el control: el electroimán atrae.",
+         "La pieza móvil cierra el otro circuito.",
+         "Sin control, ese circuito vuelve a abrirse."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Qué cambió en el trabajo",
+      "ejemplo": {
+       "motor": "antes_despues",
+       "p": {
+        "caso": "Una central deja de ser manual y pasa a usar relés.",
+        "filas": [
+         [
+          "pedir una llamada",
+          "decirle el nombre a la operadora",
+          "marcar un número",
+          "Quien llama pasa a <b>marcar</b> el número en su aparato."
+         ],
+         [
+          "unir las líneas",
+          "una persona mueve cables",
+          "los relés conectan",
+          "La tarea de <b>conectar a mano</b> la pasan a hacer los relés."
+         ],
+         [
+          "cuidar la central",
+          "ordenar y revisar el tablero",
+          "mantener y reparar mecanismos",
+          "Cobra importancia un trabajo <b>técnico</b> de mantenimiento."
+         ],
+         [
+          "puestos de operadora",
+          "muchas personas atendían",
+          "se necesitan muchas menos",
+          "Muchos puestos <b>se redujeron o desaparecieron</b>, y no todas las personas pasaron a las tareas nuevas."
+         ]
+        ],
+        "fin": [
+         "⚖️ Un cambio se analiza por lo que <b>mejora</b> y también por lo que les pasa a <b>las personas</b>.",
+         "Las dos partes forman parte de la respuesta."
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿Es una tarea de la central manual o de la automática?",
+        "cajas": [
+         "Central manual",
+         "Central automática"
+        ],
+        "items": [
+         [
+          "Preguntar en voz alta a quién se llama",
+          0
+         ],
+         [
+          "Enchufar un cable en el tablero",
+          0
+         ],
+         [
+          "Sacar a mano la conexión al terminar",
+          0
+         ],
+         [
+          "Marcar el número para que se conecte solo",
+          1
+         ],
+         [
+          "Conectar con relés las líneas",
+          1
+         ],
+         [
+          "Reparar un relé que dejó de responder",
+          1
+         ]
+        ],
+        "cuantos": 5
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Automatización",
+        "texto": "Automatizar es lograr que una máquina o un sistema haga por sí mismo una tarea que antes realizaba directamente una persona."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Un cambio así puede hacer más rápido un servicio y permitir más llamadas, y al mismo tiempo modificar empleos. Algunas tareas desaparecen, otras nuevas piden preparación distinta y el efecto no es igual para todas las personas."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Preguntá qué tarea dejó de hacerse a mano.",
+         "Buscá qué tareas nuevas aparecieron.",
+         "Mirá a quiénes benefició y a quiénes perjudicó."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Operadora",
+      "definicion": "En la central manual la operadora recibía el pedido y unía con cables las líneas que iban a hablar.",
+      "ejemplo": "Tablero de enchufes."
+     },
+     {
+      "concepto": "Relé",
+      "definicion": "El relé es un interruptor con electroimán que permite manejar un circuito mediante la corriente de otro.",
+      "ejemplo": "Cerrar sin tocar."
+     },
+     {
+      "concepto": "Central automática",
+      "definicion": "La central automática conecta las líneas con mecanismos y relés según las señales que envía el teléfono.",
+      "ejemplo": "Marcar un número."
+     },
+     {
+      "concepto": "Trabajo",
+      "definicion": "La automatización redujo la conexión manual y muchos puestos, y dio importancia a tareas técnicas distintas.",
+      "ejemplo": "Mantener la central."
+     }
+    ]
+   }
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "short_answer",
+    "p": "[[morse:MIEL]] Un puesto de apicultores manda esta palabra con destellos. ¿Cuál es?",
+    "r": {
+     "acepta": [
+      "miel"
+     ]
+    },
+    "e": "Dice MIEL.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] De noche, sin niebla, dos campamentos se ven a 400 m. Pueden usar una linterna o tarjetas de colores. ¿Qué conviene?",
+    "o": [
+     "Las tarjetas de colores",
+     "Las dos se ven igual",
+     "La linterna"
+    ],
+    "r": {
+     "correcta": "La linterna"
+    },
+    "e": "De noche las tarjetas casi no se distinguen.",
+    "n": "analizar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] En un juego acordaron avisos. Clasificá.",
+    "o": {
+     "elementos": [
+      "El sonido de una corneta",
+      "«Pañuelo verde significa que se puede pasar»",
+      "Un pañuelo verde en alto",
+      "«Una corneta larga quiere decir que terminó el juego»"
+     ],
+     "categorias": [
+      "Señal",
+      "Código"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "El sonido de una corneta": "Señal",
+      "«Una corneta larga quiere decir que terminó el juego»": "Código",
+      "Un pañuelo verde en alto": "Señal",
+      "«Pañuelo verde significa que se puede pasar»": "Código"
+     }
+    },
+    "e": "Una viaja; el otro dice qué significa.",
+    "n": "aplicar"
+   },
+   {
+    "t": "keywords",
+    "p": "Iara hace señas inventadas desde la otra punta del patio y se queja porque nadie le entiende, aunque la ven. Explicá qué falta.",
+    "o": {
+     "ayuda": "La señal se ve. Pensá en el otro elemento."
+    },
+    "r": {
+     "grupos": [
+      [
+       "código",
+       "codigo",
+       "acuerd*",
+       "regla*",
+       "pactar*"
+      ],
+      [
+       "signific*",
+       "mism*",
+       "compart*",
+       "ambos",
+       "las dos",
+       "entend*",
+       "antes",
+       "conoc*"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "Falta un código acordado y conocido por las dos partes.",
+    "n": "error"
+   }
+  ],
+  "2": [
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Ordená un aviso con destellos.",
+    "o": [
+     "Verlos del otro lado",
+     "Enviar los destellos",
+     "Codificarlo en destellos",
+     "Decodificar y entender el aviso",
+     "Pensar el mensaje"
+    ],
+    "r": {
+     "orden": [
+      "Pensar el mensaje",
+      "Codificarlo en destellos",
+      "Enviar los destellos",
+      "Verlos del otro lado",
+      "Decodificar y entender el aviso"
+     ]
+    },
+    "e": "Se codifica antes de enviar y se decodifica al recibir.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] Uní cada falla con la ayuda más directa.",
+    "o": {
+     "izquierda": [
+      "La señal se apaga antes de llegar",
+      "La estática tapó una cifra",
+      "No se sabe si se entendió bien",
+      "La niebla no deja ver la luz"
+     ],
+     "derecha": [
+      "Cambiar a otro canal acordado",
+      "Poner una estación intermedia",
+      "Pedir que la repitan",
+      "Pedir que digan qué recibieron"
+     ]
+    },
+    "r": {
+     "pares": {
+      "La señal se apaga antes de llegar": "Poner una estación intermedia",
+      "La estática tapó una cifra": "Pedir que la repitan",
+      "No se sabe si se entendió bien": "Pedir que digan qué recibieron",
+      "La niebla no deja ver la luz": "Cambiar a otro canal acordado"
+     }
+    },
+    "e": "Cada problema pide una respuesta distinta.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Tocá la línea equivocada del plan de avisos.",
+    "o": {
+     "segmentos": [
+      "La emisora codifica el mensaje.",
+      "La señal viaja por el canal.",
+      "La repetidora va donde ya no llega nada de señal.",
+      "El receptor decodifica con el mismo código."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "La repetidora tiene que recibir una señal todavía entendible.",
+    "n": "error"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] Plan A: mandar una sola vez un horario por una radio con estática. Plan B: mandarlo y pedir que lo repitan. ¿Cuál permite descubrir un error?",
+    "o": [
+     "El plan B",
+     "El plan A",
+     "Los dos por igual"
+    ],
+    "r": {
+     "correcta": "El plan B"
+    },
+    "e": "La confirmación muestra qué se entendió.",
+    "n": "analizar"
+   }
+  ],
+  "3": [
+   {
+    "t": "multiple_choice",
+    "p": "[[rele:cerrada]] Un electroimán, como el del telégrafo, mueve en este dibujo otra pieza. Con la llave como se ve, ¿qué hace el electroimán?",
+    "o": [
+     "Se activa y atrae la pieza",
+     "No recibe corriente",
+     "Convierte la voz en sonido"
+    ],
+    "r": {
+     "correcta": "Se activa y atrae la pieza"
+    },
+    "e": "Con la llave cerrada pasa corriente.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Tocá la línea equivocada sobre el telégrafo.",
+    "o": {
+     "segmentos": [
+      "Al apretar el manipulador se cierra el circuito.",
+      "La corriente llega al electroimán.",
+      "El cable lleva la voz de quien aprieta.",
+      "Los pulsos siguen un código."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "El telégrafo lleva pulsos, no la voz.",
+    "n": "error"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] Uní cada observación con una causa que la explica.",
+    "o": {
+     "izquierda": [
+      "No hace clic y la pila está descargada",
+      "No hace clic y un cable está partido",
+      "No hace clic porque nadie aprieta",
+      "Hace clic al apretar"
+     ],
+     "derecha": [
+      "El camino está cerrado",
+      "Falta energía",
+      "El circuito quedó abierto",
+      "Es lo esperado con la llave suelta"
+     ]
+    },
+    "r": {
+     "pares": {
+      "No hace clic y la pila está descargada": "Falta energía",
+      "No hace clic y un cable está partido": "El circuito quedó abierto",
+      "No hace clic porque nadie aprieta": "Es lo esperado con la llave suelta",
+      "Hace clic al apretar": "El camino está cerrado"
+     }
+    },
+    "e": "Se mira energía, llave y camino.",
+    "n": "analizar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Ordená el recorrido de la voz por un teléfono.",
+    "o": [
+     "El micrófono recibe el sonido",
+     "Una persona habla",
+     "La señal viaja por la línea",
+     "El auricular la convierte en sonido",
+     "Se produce una señal eléctrica"
+    ],
+    "r": {
+     "orden": [
+      "Una persona habla",
+      "El micrófono recibe el sonido",
+      "Se produce una señal eléctrica",
+      "La señal viaja por la línea",
+      "El auricular la convierte en sonido"
+     ]
+    },
+    "e": "Hay dos transducciones, al entrar y al salir.",
+    "n": "aplicar"
+   }
+  ],
+  "4": [
+   {
+    "t": "multiple_choice",
+    "p": "[[rele:abierta]] Mirá la llave del circuito de control. ¿Qué pasa con el otro circuito que maneja este relé?",
+    "o": [
+     "Queda cerrado por el electroimán",
+     "Se cierra porque la llave está abierta",
+     "Queda abierto"
+    ],
+    "r": {
+     "correcta": "Queda abierto"
+    },
+    "e": "Sin corriente de control el electroimán no atrae.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] Un club reemplaza al empleado que prende las luces por un reloj eléctrico que las prende solo. Clasificá lo que cambia.",
+    "o": {
+     "elementos": [
+      "Las luces se prenden a la misma hora",
+      "Si el reloj falla, nadie se entera enseguida",
+      "Una persona puede quedarse con menos horas de trabajo",
+      "Nadie tiene que acordarse cada tarde"
+     ],
+     "categorias": [
+      "Mejora posible",
+      "Problema a considerar"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Las luces se prenden a la misma hora": "Mejora posible",
+      "Una persona puede quedarse con menos horas de trabajo": "Problema a considerar",
+      "Si el reloj falla, nadie se entera enseguida": "Problema a considerar",
+      "Nadie tiene que acordarse cada tarde": "Mejora posible"
+     }
+    },
+    "e": "Se miran las mejoras y también los problemas.",
+    "n": "analizar"
+   },
+   {
+    "t": "keywords",
+    "p": "Valen escribe: «La central automática solo trajo ventajas y nadie perdió nada». Completá lo que falta.",
+    "o": {
+     "ayuda": "Pensá en las operadoras."
+    },
+    "r": {
+     "grupos": [
+      [
+       "operadora*",
+       "trabaj*",
+       "puesto*",
+       "emple*"
+      ],
+      [
+       "perdi*",
+       "perdie*",
+       "reduj*",
+       "menos",
+       "desaparec*",
+       "cambi*"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "Muchos puestos de operadora se redujeron o desaparecieron.",
+    "n": "error"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] Uní cada pieza o persona con su tarea en las centrales.",
+    "o": {
+     "izquierda": [
+      "Operadora",
+      "Relé",
+      "Personal técnico",
+      "Quien llama a una central automática"
+     ],
+     "derecha": [
+      "Mantener y reparar la central",
+      "Marcar el número",
+      "Atender pedidos y mover cables",
+      "Abrir o cerrar un circuito con un electroimán"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Operadora": "Atender pedidos y mover cables",
+      "Relé": "Abrir o cerrar un circuito con un electroimán",
+      "Personal técnico": "Mantener y reparar la central",
+      "Quien llama a una central automática": "Marcar el número"
+     }
+    },
+    "e": "Cada uno cumple una tarea distinta.",
+    "n": "aplicar"
+   }
+  ],
+  "5": [
+   {
+    "t": "short_answer",
+    "p": "[[morse:NOTA]] Antes de un acto, alguien pide algo con golpes cortos y largos. ¿Qué palabra es?",
+    "r": {
+     "acepta": [
+      "nota"
+     ]
+    },
+    "e": "Dice NOTA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "Dos puestos de un parque grande, con árboles en el medio, quieren avisarse. ¿Qué conviene definir antes de empezar?",
+    "o": [
+     "Que cada puesto invente su propio código",
+     "Qué significa cada señal",
+     "Qué señal se puede percibir en ese lugar",
+     "Cómo se confirma que llegó",
+     "De qué color es la ropa de cada uno"
+    ],
+    "r": {
+     "correctas": [
+      "Qué señal se puede percibir en ese lugar",
+      "Qué significa cada señal",
+      "Cómo se confirma que llegó"
+     ]
+    },
+    "e": "Señal, código compartido y confirmación.",
+    "n": "analizar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Ordená estos medios según cómo aparecieron en lo que estudiamos.",
+    "o": [
+     "Telégrafo eléctrico con código",
+     "Teléfono que lleva la voz",
+     "Centrales automáticas que reemplazan conexiones manuales",
+     "Señales a la vista, como humo o banderas"
+    ],
+    "r": {
+     "orden": [
+      "Señales a la vista, como humo o banderas",
+      "Telégrafo eléctrico con código",
+      "Teléfono que lleva la voz",
+      "Centrales automáticas que reemplazan conexiones manuales"
+     ]
+    },
+    "e": "Primero las señales a distancia sin electricidad y después los sistemas eléctricos.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿Cada elemento usa o cambia electricidad de qué manera?",
+    "o": {
+     "elementos": [
+      "Micrófono",
+      "Manipulador",
+      "Auricular",
+      "Contacto de un relé"
+     ],
+     "categorias": [
+      "Transduce sonido",
+      "Abre o cierra un circuito"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Micrófono": "Transduce sonido",
+      "Auricular": "Transduce sonido",
+      "Manipulador": "Abre o cierra un circuito",
+      "Contacto de un relé": "Abre o cierra un circuito"
+     }
+    },
+    "e": "Unos cambian la forma de la señal y otros cortan o cierran el camino.",
+    "n": "analizar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "short_answer",
+    "p": "¿Cómo se llama el acuerdo que dice qué significa cada señal?",
+    "r": {
+     "acepta": [
+      "código",
+      "codigo",
+      "el código",
+      "el codigo",
+      "un código",
+      "un codigo"
+     ]
+    },
+    "e": "Es el código.",
+    "n": "recordar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "Un guardaparque tiene que avisar a otro que está detrás de una loma cercana. No se ven y no hay ruido. ¿Qué señal conviene probar?",
+    "o": [
+     "Una bandera",
+     "Una seña con las manos",
+     "Un silbato"
+    ],
+    "r": {
+     "correcta": "Un silbato"
+    },
+    "e": "Sin verse, sirve el sonido cercano.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "keywords",
+    "p": "Dos amigas inventan un sistema con luces. Explicá qué tiene que hacer cada una para entenderse.",
+    "o": {
+     "ayuda": "Pensá en lo que se acuerda antes."
+    },
+    "r": {
+     "grupos": [
+      [
+       "código",
+       "codigo",
+       "acuerd*",
+       "regla*"
+      ],
+      [
+       "signific*",
+       "quiere decir"
+      ],
+      [
+       "las dos",
+       "mismo",
+       "compart*",
+       "ambas",
+       "antes"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "Tienen que compartir un código que diga qué significa cada señal.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "matching",
+    "p": "Uní cada término con su significado.",
+    "o": {
+     "izquierda": [
+      "Codificar",
+      "Decodificar",
+      "Retransmitir"
+     ],
+     "derecha": [
+      "Recuperar el mensaje desde las señales",
+      "Recibir y volver a enviar",
+      "Pasar un mensaje a señales"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Codificar": "Pasar un mensaje a señales",
+      "Decodificar": "Recuperar el mensaje desde las señales",
+      "Retransmitir": "Recibir y volver a enviar"
+     }
+    },
+    "e": "Cada acción ocurre en un momento distinto.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "Entre dos radios la señal llega entendible hasta un cerro del medio, pero no más allá. ¿Qué conviene?",
+    "o": [
+     "Cambiar el significado de las palabras",
+     "Poner una repetidora en el cerro",
+     "Ponerla detrás de la radio que envía"
+    ],
+    "r": {
+     "correcta": "Poner una repetidora en el cerro"
+    },
+    "e": "Ahí todavía se entiende y puede reenviarse.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "keywords",
+    "p": "Un pedido de «60 vasos» se entendió como «6 vasos» por la interferencia. Proponé cómo evitar que pase sin que nadie lo note.",
+    "o": {
+     "ayuda": "Pensá en qué puede hacer quien recibe."
+    },
+    "r": {
+     "grupos": [
+      [
+       "confirm*",
+       "repet*",
+       "repit*",
+       "devolver*",
+       "preguntar*"
+      ],
+      [
+       "entend*",
+       "recib*",
+       "número",
+       "numero",
+       "cantidad",
+       "error",
+       "cifra*"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "Quien recibe repite lo que entendió para que se pueda corregir.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "ordering",
+    "p": "Ordená lo que ocurre en un telégrafo al mandar una señal.",
+    "o": [
+     "Activar el electroimán",
+     "Notar el clic",
+     "Cerrar el circuito",
+     "Apretar el manipulador"
+    ],
+    "r": {
+     "orden": [
+      "Apretar el manipulador",
+      "Cerrar el circuito",
+      "Activar el electroimán",
+      "Notar el clic"
+     ]
+    },
+    "e": "La corriente aparece al cerrar el circuito.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "short_answer",
+    "p": "¿Qué parte del teléfono convierte la voz en una señal eléctrica?",
+    "r": {
+     "acepta": [
+      "micrófono",
+      "microfono",
+      "el micrófono",
+      "el microfono"
+     ]
+    },
+    "e": "Es el micrófono.",
+    "n": "recordar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multi_select",
+    "p": "Un telégrafo de museo, dibujado en un plano, no responde. ¿Qué causas pueden explicarlo?",
+    "o": [
+     "El cable de vuelta está cortado",
+     "El manipulador no llega a cerrar",
+     "La pila está agotada",
+     "El circuito está completo y funcionando",
+     "El mensaje es demasiado interesante"
+    ],
+    "r": {
+     "correctas": [
+      "La pila está agotada",
+      "El cable de vuelta está cortado",
+      "El manipulador no llega a cerrar"
+     ]
+    },
+    "e": "Sin energía o con el circuito abierto no responde.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "true_false",
+    "p": "En un relé, alguien tiene que mover con la mano el contacto del segundo circuito.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "Lo mueve el electroimán.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "classify",
+    "p": "Un comercio reemplaza los turnos anotados a mano por una máquina que los entrega. Clasificá.",
+    "o": {
+     "elementos": [
+      "Dar el número siguiente",
+      "Reponer el papel y arreglar fallas",
+      "Ayudar a quien no puede usarla",
+      "Llevar la cuenta de los turnos entregados"
+     ],
+     "categorias": [
+      "Tarea que pasa a la máquina",
+      "Tarea de personas"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Dar el número siguiente": "Tarea que pasa a la máquina",
+      "Reponer el papel y arreglar fallas": "Tarea de personas",
+      "Ayudar a quien no puede usarla": "Tarea de personas",
+      "Llevar la cuenta de los turnos entregados": "Tarea que pasa a la máquina"
+     }
+    },
+    "e": "La automatización cambia quién hace cada tarea.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "¿Qué análisis del paso a las centrales automáticas está más completo?",
+    "o": [
+     "Solo hizo las llamadas más rápidas",
+     "No cambió el trabajo de nadie",
+     "Agilizó las conexiones y también redujo muchos puestos de operadora"
+    ],
+    "r": {
+     "correcta": "Agilizó las conexiones y también redujo muchos puestos de operadora"
+    },
+    "e": "Mira el efecto técnico y el social.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "keywords",
+    "p": "Explicá cómo un relé permite conectar un circuito sin que nadie lo toque.",
+    "o": {
+     "ayuda": "Nombrá lo que produce el movimiento."
+    },
+    "r": {
+     "grupos": [
+      [
+       "electroimán",
+       "electroiman",
+       "imán",
+       "iman"
+      ],
+      [
+       "atrae",
+       "mueve",
+       "atraer"
+      ],
+      [
+       "cierra",
+       "cerrar",
+       "conecta*",
+       "abre"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "La corriente de control activa el electroimán, que mueve el contacto.",
+    "n": "aplicar"
+   }
+  ]
+ ],
+ "actualizar_preguntas": true
+}

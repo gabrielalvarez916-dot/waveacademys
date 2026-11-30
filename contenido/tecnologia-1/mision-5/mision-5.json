@@ -1,1 +1,2501 @@
-{"subject_id": "88e65c23-1375-4fd6-b5d6-1fb9be92f3d6", "tema": 5, "practica": "Práctica general: conversión de energía", "examen_titulo": "Nivel jefe: conversión de energía", "niveles": {"1": {"objetivo": "Vas a reconocer las formas de energía y describir cómo se convierten unas en otras en artefactos y procesos.", "vas_a_ver": ["Formas de energía", "Conversión", "Convertidores cotidianos", "Cadenas de conversión"], "secciones": [{"etapa": 1, "titulo": "Formas de energía", "bloques": [{"tipo": "tabla", "titulo": "Formas de energía", "columnas": ["Forma", "Dónde aparece"], "filas": [["Eléctrica", "Enchufes, cables, pilas"], ["Térmica", "Calor de una estufa"], ["Luminosa", "La luz de una lámpara o del sol"], ["Mecánica", "Movimiento de un ventilador"], ["Química", "Combustibles, alimentos, baterías"]], "iguales": true}]}, {"etapa": 1, "titulo": "Conversión", "bloques": [{"tipo": "definicion", "titulo": "Conversión de energía", "texto": "Cambio de una forma de energía en otra mediante un artefacto o proceso."}, {"tipo": "parrafo", "texto": "La energía no se crea ni se destruye: se transforma. Por eso se habla de conversión y no de «producción» de energía."}]}, {"etapa": 2, "titulo": "Convertidores cotidianos", "bloques": [{"tipo": "tabla", "titulo": "Qué convierte cada artefacto", "columnas": ["Artefacto", "Entra", "Sale"], "filas": [["Lámpara", "Eléctrica", "Luminosa (y térmica)"], ["Motor eléctrico", "Eléctrica", "Mecánica"], ["Batería", "Química", "Eléctrica"], ["Panel solar", "Luminosa", "Eléctrica"], ["Tostadora", "Eléctrica", "Térmica"]], "iguales": true}]}, {"etapa": 2, "titulo": "Cadenas de conversión", "bloques": [{"tipo": "parrafo", "texto": "Muchas veces la energía se convierte varias veces seguidas. En un auto a nafta, la energía química del combustible pasa a térmica al quemarse y luego a mecánica en el motor."}, {"tipo": "importante", "titulo": "Idea clave", "texto": "Un artefacto convierte energía: lo importante es qué forma entra y qué forma sale."}]}], "ejemplo_completo": {"titulo": "identificar", "planteo": "En un ventilador enchufado, ¿qué conversión ocurre?", "pasos": ["Entra energía eléctrica.", "El motor la convierte en energía mecánica.", "Sale movimiento (y un poco de calor)."]}, "ejemplo_incompleto": {"titulo": "completar", "planteo": "Completá.", "pasos": ["Un panel solar convierte energía luminosa en ___ .", "Una batería convierte energía química en ___ ."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Elegí tres artefactos de tu casa y anotá qué energía entra y cuál sale."}, "tip": {"titulo": "Entra y sale", "texto": "Para analizar un artefacto, anotá siempre qué forma de energía entra y cuál sale."}, "ojo": ["Pensar que la energía se produce de la nada.", "Creer que todo artefacto eléctrico solo da calor."], "resumen": [{"titulo": "Energía", "texto": "Se transforma."}, {"titulo": "Convertidor", "texto": "Cambia una forma en otra."}, {"titulo": "Entra", "texto": "Forma inicial."}, {"titulo": "Sale", "texto": "Forma final."}], "glosario": [{"palabra": "Conversión", "significado": "Cambio de una forma de energía en otra."}, {"palabra": "Mecánica", "significado": "Energía del movimiento."}, {"palabra": "Térmica", "significado": "Energía del calor."}, {"palabra": "Química", "significado": "Energía guardada en combustibles y alimentos."}], "carpeta": ["Un compañero dice que una batería produce energía de la nada. ¿Qué forma de energía convierte?", "Una lámpara incandescente da luz y también calor. ¿Qué forma de energía sale además de la luz?", "Dibujá cadenas de conversión.\n\nAnalizá tres artefactos: una linterna a pilas, un ventilador enchufado y un parlante enchufado.\n\nPara cada uno, dibujá con flechas qué forma de energía entra, en qué se convierte para cumplir su función y qué otra forma sale además. En el parlante, tratá al sonido como energía mecánica.", "Desafío de diseño: el mapa de energía de un artefacto o juguete\n\n1. Elegí un artefacto que puedas observar apagado, sin abrirlo.\n2. Escribí para qué sirve.\n3. Dibujalo y señalá por dónde entra la energía y dónde se produce lo que buscamos.\n4. Hacé la cadena completa desde la pila o el enchufe.\n5. Marcá con otro color las salidas que no se buscan.\n6. Proponé un cambio de diseño o de uso para desaprovechar menos energía y explicá por qué."], "carpeta_nivel": ["error", "analizar", "analizar", "aplicar"], "respuestas_carpeta": [["quimica", "química", "energia quimica", "energía química"], ["termica", "térmica", "calor", "energia termica", "energía térmica"]], "soluciones": {"incompleto": "Eléctrica. Química.", "solo": "Respuesta personal: tres artefactos con entrada y salida.", "carpeta": ["Química.", "Térmica.", "Linterna: química (pilas) → eléctrica → luminosa, y además térmica. Ventilador: eléctrica → mecánica (movimiento), y además térmica y sonido. Parlante: eléctrica → mecánica (sonido), y además térmica.", "No hay una única solución. Un diseño posible: una lámpara: eléctrica a luminosa como salida buscada y térmica como salida no buscada; se propone usar una LED.\nRevisá: ¿La cadena empieza en la fuente que corresponde? ¿Separaste lo útil de lo que no se busca? ¿Tu propuesta tiene una explicación?"]}, "carpeta_tipo": ["pregunta", "pregunta", "diagrama", "diseno"], "carpeta_dificultad": 17}, "2": {"objetivo": "Vas a calcular la eficiencia de un artefacto y explicar por qué siempre hay pérdidas.", "vas_a_ver": ["Energía útil y perdida", "Eficiencia", "Calcular el rendimiento", "Mejorar la eficiencia"], "secciones": [{"etapa": 1, "titulo": "Útil y perdida", "bloques": [{"tipo": "parrafo", "texto": "Cuando un artefacto convierte energía, una parte hace lo que buscamos (energía útil) y otra se pierde, casi siempre como calor. Una lámpara incandescente busca luz, pero gran parte sale como calor."}, {"tipo": "definicion", "titulo": "Energía útil", "texto": "La parte de la energía que cumple el objetivo del artefacto."}]}, {"etapa": 1, "titulo": "Eficiencia", "bloques": [{"tipo": "definicion", "titulo": "Eficiencia", "texto": "Cuánta de la energía que entra se aprovecha como energía útil. Se expresa como porcentaje."}, {"tipo": "parrafo", "texto": "Eficiencia (%) = energía útil ÷ energía que entra × 100."}]}, {"etapa": 2, "titulo": "Calcular", "bloques": [{"tipo": "tabla", "titulo": "Ejemplos", "columnas": ["Artefacto", "Entra", "Útil", "Eficiencia"], "filas": [["Lámpara incandescente", "100 J", "10 J", "10 %"], ["Lámpara LED", "100 J", "80 J", "80 %"], ["Motor eléctrico", "100 J", "90 J", "90 %"]], "iguales": true}, {"tipo": "parrafo", "texto": "Ejemplo: si un motor recibe 200 J y entrega 150 J de movimiento, su eficiencia es 150 ÷ 200 × 100 = 75 %."}]}, {"etapa": 2, "titulo": "Mejorar", "bloques": [{"tipo": "parrafo", "texto": "Para ahorrar energía se eligen artefactos de mayor eficiencia (LED en vez de incandescente) y se evitan pérdidas, por ejemplo aislando una casa."}, {"tipo": "importante", "titulo": "Idea clave", "texto": "Ningún artefacto aprovecha toda la energía: siempre hay pérdidas."}]}], "ejemplo_completo": {"titulo": "calcular", "planteo": "Una pava eléctrica recibe 1000 J y calienta el agua con 800 J. ¿Qué eficiencia tiene?", "pasos": ["Eficiencia = útil ÷ entra × 100.", "800 ÷ 1000 × 100.", "Eficiencia = 80 %."]}, "ejemplo_incompleto": {"titulo": "completar", "planteo": "Completá.", "pasos": ["La parte de la energía que cumple el objetivo es la energía ___ .", "La eficiencia se expresa como un ___ ."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Una lámpara recibe 50 J y da 10 J de luz. Calculá su eficiencia."}, "tip": {"titulo": "Útil sobre total", "texto": "Dividí siempre la energía útil por la que entra, y no por la que se pierde."}, "ojo": ["Dividir por la energía perdida en lugar de la que entra.", "Pensar que una eficiencia de 100 % es posible."], "resumen": [{"titulo": "Útil", "texto": "Cumple el objetivo."}, {"titulo": "Pérdida", "texto": "Casi siempre calor."}, {"titulo": "Eficiencia", "texto": "Útil ÷ entra × 100."}, {"titulo": "Mejorar", "texto": "Elegir más eficientes."}], "glosario": [{"palabra": "Eficiencia", "significado": "Porcentaje de energía aprovechada."}, {"palabra": "Energía útil", "significado": "La que cumple el objetivo."}, {"palabra": "Pérdida", "significado": "Energía que no se aprovecha."}, {"palabra": "Joule (J)", "significado": "Unidad de energía."}], "carpeta": ["Un compañero calcula la eficiencia dividiendo la energía útil por la perdida. ¿Por cuál tiene que dividir?", "¿Qué lámpara conviene para ahorrar energía: la LED o la incandescente?", "Calculá y compará dos lámparas.\n\nDos lámparas dan 12 J de luz. La lámpara A recibe 120 J y la lámpara B recibe 20 J.\n\nCalculá la eficiencia de cada una y la energía que no sale como luz. Decidí cuál aprovecha mejor la energía y explicá por qué.", "Desafío de diseño: un plan para ahorrar energía en un ambiente\n\n1. Elegí un ambiente y hacé una lista de al menos 4 artefactos, sin tocar cables ni enchufes.\n2. Anotá qué energía usa cada uno y cuál es su salida útil.\n3. Estimá cuántas horas por día se usa cada uno.\n4. Elegí dos cambios posibles de uso o de equipo.\n5. Ordenalos con tres criterios: ahorro esperado, costo y facilidad.\n6. Definí cómo comprobarías en una semana si el cambio se cumplió."], "carpeta_nivel": ["error", "analizar", "analizar", "aplicar"], "respuestas_carpeta": [["la que entra", "la energia que entra", "la energía que entra", "la total", "la energia total", "la energía total"], ["led", "la led", "lámpara led", "lampara led"]], "soluciones": {"incompleto": "Útil. Porcentaje.", "solo": "Eficiencia = 10 ÷ 50 × 100 = 20 %.", "carpeta": ["La que entra.", "LED.", "A: 12 ÷ 120 × 100 = 10 %, y 108 J no salen como luz. B: 12 ÷ 20 × 100 = 60 %, y 8 J no salen como luz. B aprovecha mejor la energía porque para dar la misma luz necesita mucha menos.", "No hay una única solución. Un diseño posible: apagar luces cuando entra luz natural y reemplazar una lámpara vieja por una LED; se controla con un registro diario de horas encendidas.\nRevisá: ¿Separaste las estimaciones de las mediciones? ¿Los cambios mantienen lo que necesita quien usa el ambiente? ¿La comprobación tiene un dato para anotar?"]}, "carpeta_tipo": ["pregunta", "pregunta", "calcular", "diseno"], "carpeta_dificultad": 18}, "3": {"objetivo": "Vas a comparar el impacto ambiental de cada fuente de energía y distinguir renovables de no renovables.", "vas_a_ver": ["Fuentes de energía", "Renovables", "No renovables", "Comparar el impacto"], "secciones": [{"etapa": 1, "titulo": "Fuentes", "bloques": [{"tipo": "definicion", "titulo": "Fuente de energía", "texto": "Recurso del que se obtiene energía para generar electricidad, calor o movimiento."}, {"tipo": "tabla", "titulo": "Dos grupos", "columnas": ["Grupo", "Ejemplos"], "filas": [["Renovables", "Sol, viento, agua de los ríos, biomasa"], ["No renovables", "Petróleo, gas, carbón, uranio"]], "iguales": true}]}, {"etapa": 1, "titulo": "Renovables", "bloques": [{"tipo": "parrafo", "texto": "Las renovables se reponen de forma natural o no se agotan. No emiten gases de efecto invernadero al generar, pero tienen otros impactos: una represa inunda terrenos, un parque eólico ocupa espacio y los paneles solares dependen del sol (son intermitentes)."}]}, {"etapa": 2, "titulo": "No renovables", "bloques": [{"tipo": "parrafo", "texto": "Los combustibles fósiles se agotan y al quemarse emiten dióxido de carbono, un gas de efecto invernadero que contribuye al calentamiento global. La energía nuclear no emite dióxido de carbono al generar, pero deja residuos radiactivos que hay que guardar durante mucho tiempo."}]}, {"etapa": 2, "titulo": "Comparar", "bloques": [{"tipo": "tabla", "titulo": "Comparar el impacto", "columnas": ["Fuente", "Ventaja", "Impacto"], "filas": [["Solar", "No emite gases", "Depende del sol"], ["Eólica", "No emite gases", "Ocupa espacio; depende del viento"], ["Hidráulica", "Constante", "Inunda terrenos"], ["Gas natural", "Disponible", "Emite gases de efecto invernadero"], ["Nuclear", "No emite CO2", "Residuos radiactivos"]], "iguales": true}, {"tipo": "importante", "titulo": "Idea clave", "texto": "Ninguna fuente es perfecta: se comparan ventajas e impactos."}]}], "ejemplo_completo": {"titulo": "comparar", "planteo": "¿Por qué una central a gas contribuye más al calentamiento global que un parque eólico?", "pasos": ["El gas, al quemarse, emite dióxido de carbono.", "Ese gas aumenta el efecto invernadero.", "El viento no se quema ni emite gases al generar."]}, "ejemplo_incompleto": {"titulo": "completar", "planteo": "Completá.", "pasos": ["Las fuentes que se reponen de forma natural son ___ .", "El gas que emiten los combustibles fósiles al quemarse es el ___ ."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Elegí una fuente de energía y anotá una ventaja y un impacto ambiental."}, "tip": {"titulo": "Ventaja e impacto", "texto": "Al evaluar una fuente, anotá siempre una ventaja y un impacto."}, "ojo": ["Creer que las renovables no tienen ningún impacto.", "Pensar que la energía nuclear emite dióxido de carbono al generar."], "resumen": [{"titulo": "Renovables", "texto": "Sol, viento, agua."}, {"titulo": "No renovables", "texto": "Fósiles y uranio."}, {"titulo": "CO2", "texto": "Efecto invernadero."}, {"titulo": "Nuclear", "texto": "Residuos radiactivos."}], "glosario": [{"palabra": "Renovable", "significado": "Que se repone de forma natural."}, {"palabra": "Combustible fósil", "significado": "Petróleo, gas o carbón."}, {"palabra": "Efecto invernadero", "significado": "Calentamiento por ciertos gases."}, {"palabra": "Intermitente", "significado": "Que no está disponible todo el tiempo."}], "carpeta": ["Una central solar no genera de noche. ¿Qué limitación tiene esa fuente?", "Un compañero dice que las energías renovables no tienen ningún impacto ambiental. ¿Qué impacto puede tener una represa?", "Compará fuentes para un pueblo.\n\nOpción A: parque solar; no emite gases al generar, ocupa terreno y no genera de noche.\nOpción B: central a gas; genera de día y de noche, usa un recurso no renovable y emite dióxido de carbono.\nOpción C: represa; usa el agua, que es renovable, permite regular la generación e inunda terrenos.\n\nArmá una tabla con una ventaja y un problema de cada opción. Explicá qué fuente elegirías si el pueblo tiene mucho sol, poco río y necesita electricidad de noche.", "Desafío de diseño: un informe para decidir cómo dar electricidad a una escuela rural\n\n1. Inventá y anotá tres datos del lugar: clima, recursos disponibles y horarios de uso.\n2. Proponé dos soluciones distintas.\n3. Elegí cuatro criterios, incluido el impacto ambiental, y asignales un peso de 1 a 3.\n4. Puntuá cada solución de 1 a 3, multiplicá cada puntaje por su peso y sumá.\n5. Recomendá una y explicá qué se pierde o se arriesga con ella.\n6. Escribí qué dato podría hacerte cambiar de decisión."], "carpeta_nivel": ["aplicar", "error", "analizar", "aplicar"], "respuestas_carpeta": [["intermitente", "es intermitente", "depende del sol", "intermitencia"], ["inunda terrenos", "inunda", "inundacion", "inundación", "inunda tierras"]], "soluciones": {"incompleto": "Renovables. CO2.", "solo": "Respuesta personal: una fuente con su ventaja y su impacto.", "carpeta": ["Intermitente.", "Inunda terrenos.", "Solar: ventaja, no emite gases al generar; problema, no genera de noche. Gas: ventaja, genera de día y de noche; problema, emite dióxido de carbono y es no renovable. Represa: ventaja, es renovable y se puede regular; problema, inunda terrenos y necesita un río adecuado. Con esos datos, una respuesta posible es solar con almacenamiento o con otra fuente de respaldo para la noche, explicando el costo ambiental del respaldo.", "No hay una única solución. Un diseño posible: paneles con baterías frente a paneles con un generador de respaldo, comparados por impacto, continuidad, costo y mantenimiento.\nRevisá: ¿Las cuentas están bien? ¿La recomendación coincide con los datos del lugar? ¿Reconociste al menos una desventaja de tu elección?"]}, "carpeta_tipo": ["pregunta", "pregunta", "comparar", "diseno"], "carpeta_dificultad": 19}, "4": {"objetivo": "Vas a explicar cómo se genera, se transporta y se almacena la energía eléctrica.", "vas_a_ver": ["Generar electricidad", "Transportar", "Almacenar", "El recorrido completo"], "secciones": [{"etapa": 1, "titulo": "Generar", "bloques": [{"tipo": "parrafo", "texto": "En casi todas las centrales un generador convierte movimiento en electricidad. Una turbina gira impulsada por vapor, agua o viento y hace girar el generador. Los paneles solares son la excepción: convierten luz directamente en electricidad."}, {"tipo": "tabla", "titulo": "Centrales", "columnas": ["Central", "Qué hace girar la turbina"], "filas": [["Térmica", "Vapor de agua calentada con gas, carbón o uranio"], ["Hidroeléctrica", "Caída del agua"], ["Eólica", "Viento"]], "iguales": true}]}, {"etapa": 1, "titulo": "Transportar", "bloques": [{"tipo": "parrafo", "texto": "La electricidad viaja por cables. Para perder menos energía en el camino, un transformador sube la tensión a valores muy altos para las líneas de alta tensión y otro la baja antes de llegar a las casas."}, {"tipo": "definicion", "titulo": "Transformador", "texto": "Aparato que sube o baja la tensión eléctrica."}]}, {"etapa": 2, "titulo": "Almacenar", "bloques": [{"tipo": "tabla", "titulo": "Cómo se guarda", "columnas": ["Sistema", "Cómo almacena"], "filas": [["Baterías", "Energía química"], ["Represa con bombeo", "Sube agua a un embalse y la deja caer cuando hace falta"]], "iguales": true}, {"tipo": "parrafo", "texto": "Almacenar permite usar la energía cuando se necesita, no solo cuando se genera, por ejemplo la solar de noche."}]}, {"etapa": 2, "titulo": "El recorrido", "bloques": [{"tipo": "parrafo", "texto": "El recorrido es: generación en la central, transporte con transformadores y cables, distribución a la ciudad y uso en las casas. En cada paso hay pérdidas."}, {"tipo": "importante", "titulo": "Idea clave", "texto": "La electricidad se genera, se transporta con alta tensión y se puede almacenar para usarla después."}]}], "ejemplo_completo": {"titulo": "seguir el recorrido", "planteo": "¿Cómo llega la electricidad de una central hidroeléctrica a tu casa?", "pasos": ["La caída del agua hace girar la turbina y el generador.", "Un transformador sube la tensión.", "Las líneas de alta tensión la transportan.", "Otro transformador baja la tensión y llega a las casas."]}, "ejemplo_incompleto": {"titulo": "completar", "planteo": "Completá.", "pasos": ["El aparato que sube o baja la tensión es el ___ .", "Las baterías almacenan energía en forma ___ ."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Dibujá el recorrido de la electricidad desde una central hasta tu casa."}, "tip": {"titulo": "Alta tensión", "texto": "Al transportar electricidad lejos, se sube la tensión para perder menos energía."}, "ojo": ["Pensar que los paneles solares tienen turbina.", "Creer que la energía se almacena como electricidad en los cables."], "resumen": [{"titulo": "Generar", "texto": "Turbina y generador."}, {"titulo": "Transportar", "texto": "Alta tensión."}, {"titulo": "Almacenar", "texto": "Baterías, bombeo."}, {"titulo": "Perder", "texto": "En cada paso."}], "glosario": [{"palabra": "Generador", "significado": "Convierte movimiento en electricidad."}, {"palabra": "Turbina", "significado": "Rueda que gira con vapor, agua o viento."}, {"palabra": "Transformador", "significado": "Sube o baja la tensión."}, {"palabra": "Embalse", "significado": "Lago artificial."}], "carpeta": ["Un compañero dice que los paneles solares tienen una turbina. ¿Cómo generan electricidad en realidad?", "Para transportar electricidad lejos con menos pérdidas, ¿se sube o se baja la tensión?", "Representá el recorrido de la electricidad.\n\nUn parque eólico abastece a una ciudad lejana. En el recorrido hay viento, turbina, generador, un transformador que sube la tensión, líneas de alta tensión, un transformador que la baja y las casas.\n\nDibujá un diagrama de bloques en orden, marcá dónde se pasa de movimiento a electricidad y explicá para qué hay dos transformadores.", "Desafío de diseño: el sistema eléctrico de un pueblo aislado\n\n1. Elegí una fuente de energía y justificá la elección con datos del lugar que vos definas.\n2. Dibujá el recorrido completo desde la fuente hasta las casas.\n3. Indicá cada conversión de energía.\n4. Marcá dónde hacen falta transformadores y explicá su función.\n5. Decidí si hace falta almacenamiento, de qué tipo y en qué momento se usa.\n6. Señalá un punto donde podría fallar y proponé un respaldo. Es un diseño en papel: no trabajes con electricidad."], "carpeta_nivel": ["error", "analizar", "analizar", "aplicar"], "respuestas_carpeta": [["luz", "convierten luz en electricidad", "directamente", "con la luz", "convierten la luz"], ["sube", "se sube", "subir"]], "soluciones": {"incompleto": "Turbina. Transformador.", "solo": "Respuesta personal: central, transformadores, líneas y casa.", "carpeta": ["Convierten luz.", "Se sube.", "Viento → turbina → generador → transformador elevador → líneas de alta tensión → transformador reductor → casas. El paso de movimiento a electricidad ocurre en el generador. El primer transformador sube la tensión para perder menos energía en el transporte; el segundo la baja antes del uso.", "No hay una única solución. Un diseño posible: paneles solares, una instalación de conversión para las casas, baterías para la noche y revisión periódica por personal técnico.\nRevisá: ¿El recorrido no tiene saltos? ¿Cada conversión está donde ocurre? ¿Explicaste qué pasa cuando la fuente no alcanza?"]}, "carpeta_tipo": ["pregunta", "pregunta", "diagrama", "diseno"], "carpeta_dificultad": 20}}, "act": {"1": [{"t": "matching", "p": "Uní cada artefacto con su conversión.", "o": {"izquierda": ["Lámpara", "Motor eléctrico", "Batería", "Panel solar"], "derecha": ["Eléctrica a luminosa", "Eléctrica a mecánica", "Química a eléctrica", "Luminosa a eléctrica"]}, "r": {"pares": {"Lámpara": "Eléctrica a luminosa", "Motor eléctrico": "Eléctrica a mecánica", "Batería": "Química a eléctrica", "Panel solar": "Luminosa a eléctrica"}}, "e": "Cada artefacto convierte una forma en otra.", "n": "aplicar"}, {"t": "keywords", "p": "Un compañero dice que una batería produce energía de la nada. Explicá qué hace.", "o": {"ayuda": "Escribí una frase."}, "r": {"grupos": [["convierte*", "transforma*", "cambia*"], ["quimic*", "químic*"]], "minimo": 2}, "e": "Convierte energía química en eléctrica.", "n": "error"}], "2": [{"t": "numeric", "p": "Un motor recibe 200 J y entrega 150 J útiles. ¿Qué eficiencia tiene en %?", "o": {}, "r": {"acepta": [75]}, "e": "150 ÷ 200 × 100 = 75.", "n": "aplicar"}, {"t": "classify", "p": "¿Energía útil o perdida en una lámpara?", "o": {"elementos": ["La luz", "El calor que no se usa"], "categorias": ["Útil", "Perdida"]}, "r": {"categorias": {"La luz": "Útil", "El calor que no se usa": "Perdida"}}, "e": "La luz es el objetivo.", "n": "analizar"}], "3": [{"t": "classify", "p": "¿Renovable o no renovable?", "o": {"elementos": ["Solar", "Petróleo", "Eólica", "Carbón"], "categorias": ["Renovable", "No renovable"]}, "r": {"categorias": {"Solar": "Renovable", "Petróleo": "No renovable", "Eólica": "Renovable", "Carbón": "No renovable"}}, "e": "Las renovables se reponen.", "n": "aplicar"}, {"t": "keywords", "p": "Las renovables, ¿tienen algún impacto ambiental? Dá un ejemplo.", "o": {"ayuda": "Escribí una frase."}, "r": {"grupos": [["represa*", "inunda*", "parque*", "espacio*", "intermitente*", "ocupa*"]], "minimo": 1}, "e": "Sí: una represa inunda terrenos, por ejemplo.", "n": "analizar"}], "4": [{"t": "ordering", "p": "Ordená el recorrido de la electricidad.", "o": ["Uso en las casas", "Generación en la central", "Transporte en alta tensión", "Distribución en la ciudad"], "r": {"orden": ["Generación en la central", "Transporte en alta tensión", "Distribución en la ciudad", "Uso en las casas"]}, "e": "De la central a las casas.", "n": "aplicar"}, {"t": "keywords", "p": "¿Por qué se sube la tensión para transportar electricidad lejos?", "o": {"ayuda": "Escribí una frase."}, "r": {"grupos": [["pierde*", "pérdida*", "perdida*", "menos"], ["energia*", "energía*", "calor*", "cable*"]], "minimo": 1}, "e": "Con alta tensión se pierde menos energía.", "n": "analizar"}], "5": [{"t": "multiple_choice", "p": "Relámpago. Un panel solar convierte luz en…", "o": ["Electricidad", "Calor", "Movimiento"], "r": {"correcta": "Electricidad"}, "e": "Luminosa a eléctrica.", "tiempo": 20, "n": "recordar"}, {"t": "multiple_choice", "p": "Relámpago. El gas que emiten los combustibles fósiles es…", "o": ["Dióxido de carbono", "Oxígeno", "Helio"], "r": {"correcta": "Dióxido de carbono"}, "e": "Efecto invernadero.", "tiempo": 20, "n": "recordar"}, {"t": "true_false", "p": "Relámpago. Existe un artefacto con eficiencia de 100 %.", "o": ["Verdadero", "Falso"], "r": {"correcta": "Falso"}, "e": "Siempre hay pérdidas.", "tiempo": 15, "n": "recordar"}, {"t": "fill_blank", "p": "Relámpago. El aparato que sube o baja la tensión es el ___ .", "o": [], "r": {"huecos": [["transformador"]]}, "e": "Reduce pérdidas.", "tiempo": 25, "n": "recordar"}]}, "examen": [[1, {"t": "matching", "p": "Uní cada artefacto con su conversión.", "o": {"izquierda": ["Lámpara", "Motor eléctrico", "Batería"], "derecha": ["Eléctrica a luminosa", "Eléctrica a mecánica", "Química a eléctrica"]}, "r": {"pares": {"Lámpara": "Eléctrica a luminosa", "Motor eléctrico": "Eléctrica a mecánica", "Batería": "Química a eléctrica"}}, "e": "Cada uno convierte una forma en otra.", "n": "aplicar"}], [1, {"t": "true_false", "p": "Una batería produce energía de la nada.", "o": ["Verdadero", "Falso"], "r": {"correcta": "Falso"}, "e": "Convierte energía química en eléctrica.", "n": "error"}], [1, {"t": "multiple_choice", "p": "Un panel solar convierte…", "o": ["Luz en electricidad", "Calor en luz", "Movimiento en calor", "Electricidad en luz"], "r": {"correcta": "Luz en electricidad"}, "e": "Luminosa a eléctrica.", "n": "aplicar"}], [2, {"t": "numeric", "p": "Un motor recibe 400 J y entrega 300 J útiles. ¿Qué eficiencia tiene en %?", "o": {}, "r": {"acepta": [75]}, "e": "300 ÷ 400 × 100 = 75.", "n": "aplicar"}], [2, {"t": "keywords", "p": "¿Por qué ningún artefacto tiene eficiencia de 100 %?", "o": {"ayuda": "Escribí una frase."}, "r": {"grupos": [["pierd*", "pérdida*", "perdida*", "calor*"], ["siempre", "todo*", "parte*"]], "minimo": 1}, "e": "Siempre una parte se pierde, casi siempre como calor.", "n": "analizar"}], [2, {"t": "multiple_choice", "p": "Para ahorrar energía en iluminación conviene…", "o": ["Lámparas LED", "Lámparas incandescentes", "Dejar las luces prendidas", "Usar velas"], "r": {"correcta": "Lámparas LED"}, "e": "Tienen mayor eficiencia.", "n": "aplicar"}], [3, {"t": "classify", "p": "¿Renovable o no renovable?", "o": {"elementos": ["Solar", "Petróleo", "Eólica"], "categorias": ["Renovable", "No renovable"]}, "r": {"categorias": {"Solar": "Renovable", "Petróleo": "No renovable", "Eólica": "Renovable"}}, "e": "Las renovables se reponen.", "n": "aplicar"}], [3, {"t": "true_false", "p": "Las energías renovables no tienen ningún impacto ambiental.", "o": ["Verdadero", "Falso"], "r": {"correcta": "Falso"}, "e": "Una represa inunda terrenos, por ejemplo.", "n": "error"}], [3, {"t": "keywords", "p": "Explicá por qué la energía solar es intermitente.", "o": {"ayuda": "Escribí una frase."}, "r": {"grupos": [["sol", "noche", "luz"], ["no siempre*", "depende*", "intermitent*", "no hay*", "no genera*"]], "minimo": 2}, "e": "Depende de que haya sol.", "n": "analizar"}], [4, {"t": "ordering", "p": "Ordená el recorrido de la electricidad.", "o": ["Uso en las casas", "Generación", "Distribución", "Transporte en alta tensión"], "r": {"orden": ["Generación", "Transporte en alta tensión", "Distribución", "Uso en las casas"]}, "e": "De la central a las casas.", "n": "aplicar"}], [4, {"t": "multiple_choice", "p": "Una central hidroeléctrica hace girar la turbina con…", "o": ["La caída del agua", "El viento", "El vapor del gas", "La luz"], "r": {"correcta": "La caída del agua"}, "e": "Genera con el agua.", "n": "aplicar"}], [4, {"t": "fill_blank", "p": "El aparato que sube o baja la tensión es el ___ .", "o": [], "r": {"huecos": [["transformador"]]}, "e": "Reduce pérdidas.", "n": "recordar"}], [4, {"t": "true_false", "p": "Los paneles solares generan electricidad con una turbina.", "o": ["Verdadero", "Falso"], "r": {"correcta": "Falso"}, "e": "Convierten la luz directamente en electricidad.", "n": "error"}]]}
+{
+ "subject_id": "88e65c23-1375-4fd6-b5d6-1fb9be92f3d6",
+ "tema": 5,
+ "practica": "Práctica general: conversión de energía",
+ "examen_titulo": "Nivel jefe: conversión de energía",
+ "niveles": {
+  "1": {
+   "objetivo": "Vas a reconocer las formas de energía y describir cómo se convierten unas en otras en artefactos y procesos.",
+   "vas_a_ver": [
+    "Formas de energía",
+    "Conversión",
+    "Convertidores cotidianos",
+    "Cadenas de conversión"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Formas de energía",
+     "bloques": [
+      {
+       "tipo": "tabla",
+       "titulo": "Formas de energía",
+       "columnas": [
+        "Forma",
+        "Dónde aparece"
+       ],
+       "filas": [
+        [
+         "Eléctrica",
+         "Enchufes, cables, pilas"
+        ],
+        [
+         "Térmica",
+         "Calor de una estufa"
+        ],
+        [
+         "Luminosa",
+         "La luz de una lámpara o del sol"
+        ],
+        [
+         "Mecánica",
+         "Movimiento de un ventilador"
+        ],
+        [
+         "Química",
+         "Combustibles, alimentos, baterías"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Conversión",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Conversión de energía",
+       "texto": "Cambio de una forma de energía en otra mediante un artefacto o proceso."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "La energía no se crea ni se destruye: se transforma. Por eso se habla de conversión y no de «producción» de energía."
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Convertidores cotidianos",
+     "bloques": [
+      {
+       "tipo": "tabla",
+       "titulo": "Qué convierte cada artefacto",
+       "columnas": [
+        "Artefacto",
+        "Entra",
+        "Sale"
+       ],
+       "filas": [
+        [
+         "Lámpara",
+         "Eléctrica",
+         "Luminosa (y térmica)"
+        ],
+        [
+         "Motor eléctrico",
+         "Eléctrica",
+         "Mecánica"
+        ],
+        [
+         "Batería",
+         "Química",
+         "Eléctrica"
+        ],
+        [
+         "Panel solar",
+         "Luminosa",
+         "Eléctrica"
+        ],
+        [
+         "Tostadora",
+         "Eléctrica",
+         "Térmica"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Cadenas de conversión",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Muchas veces la energía se convierte varias veces seguidas. En un auto a nafta, la energía química del combustible pasa a térmica al quemarse y luego a mecánica en el motor."
+      },
+      {
+       "tipo": "importante",
+       "titulo": "Idea clave",
+       "texto": "Un artefacto convierte energía: lo importante es qué forma entra y qué forma sale."
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "identificar",
+    "planteo": "En un ventilador enchufado, ¿qué conversión ocurre?",
+    "pasos": [
+     "Entra energía eléctrica.",
+     "El motor la convierte en energía mecánica.",
+     "Sale movimiento (y un poco de calor)."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "completar",
+    "planteo": "Completá.",
+    "pasos": [
+     "Un panel solar convierte energía luminosa en ___ .",
+     "Una batería convierte energía química en ___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Elegí tres artefactos de tu casa y anotá qué energía entra y cuál sale."
+   },
+   "tip": {
+    "titulo": "Entra y sale",
+    "texto": "Para analizar un artefacto, anotá siempre qué forma de energía entra y cuál sale."
+   },
+   "ojo": [
+    "Pensar que la energía se produce de la nada.",
+    "Creer que todo artefacto eléctrico solo da calor."
+   ],
+   "resumen": [
+    {
+     "titulo": "Energía",
+     "texto": "Se transforma."
+    },
+    {
+     "titulo": "Convertidor",
+     "texto": "Cambia una forma en otra."
+    },
+    {
+     "titulo": "Entra",
+     "texto": "Forma inicial."
+    },
+    {
+     "titulo": "Sale",
+     "texto": "Forma final."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Conversión",
+     "significado": "Cambio de una forma de energía en otra."
+    },
+    {
+     "palabra": "Mecánica",
+     "significado": "Energía del movimiento."
+    },
+    {
+     "palabra": "Térmica",
+     "significado": "Energía del calor."
+    },
+    {
+     "palabra": "Química",
+     "significado": "Energía guardada en combustibles y alimentos."
+    }
+   ],
+   "carpeta": [
+    "Un compañero dice que una batería produce energía de la nada. ¿Qué forma de energía convierte?",
+    "Una lámpara incandescente da luz y también calor. ¿Qué forma de energía sale además de la luz?",
+    "Dibujá cadenas de conversión.\n\nAnalizá tres artefactos: una linterna a pilas, un ventilador enchufado y un parlante enchufado.\n\nPara cada uno, dibujá con flechas qué forma de energía entra, en qué se convierte para cumplir su función y qué otra forma sale además. En el parlante, tratá al sonido como energía mecánica.",
+    "Desafío de diseño: el mapa de energía de un artefacto o juguete\n\n1. Elegí un artefacto que puedas observar apagado, sin abrirlo.\n2. Escribí para qué sirve.\n3. Dibujalo y señalá por dónde entra la energía y dónde se produce lo que buscamos.\n4. Hacé la cadena completa desde la pila o el enchufe.\n5. Marcá con otro color las salidas que no se buscan.\n6. Proponé un cambio de diseño o de uso para desaprovechar menos energía y explicá por qué."
+   ],
+   "carpeta_nivel": [
+    "error",
+    "analizar",
+    "analizar",
+    "aplicar"
+   ],
+   "respuestas_carpeta": [
+    [
+     "quimica",
+     "química",
+     "energia quimica",
+     "energía química"
+    ],
+    [
+     "termica",
+     "térmica",
+     "calor",
+     "energia termica",
+     "energía térmica"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "Eléctrica. Química.",
+    "solo": "Respuesta personal: tres artefactos con entrada y salida.",
+    "carpeta": [
+     "Química.",
+     "Térmica.",
+     "Linterna: química (pilas) → eléctrica → luminosa, y además térmica. Ventilador: eléctrica → mecánica (movimiento), y además térmica y sonido. Parlante: eléctrica → mecánica (sonido), y además térmica.",
+     "No hay una única solución. Un diseño posible: una lámpara: eléctrica a luminosa como salida buscada y térmica como salida no buscada; se propone usar una LED.\nRevisá: ¿La cadena empieza en la fuente que corresponde? ¿Separaste lo útil de lo que no se busca? ¿Tu propuesta tiene una explicación?"
+    ]
+   },
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "diagrama",
+    "diseno"
+   ],
+   "carpeta_dificultad": 17,
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Cinco formas de energía",
+      "ejemplo": {
+       "motor": "formas_energia",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿Qué forma de energía aparece sobre todo en cada caso?",
+        "cajas": [
+         "Térmica",
+         "Mecánica",
+         "Química"
+        ],
+        "items": [
+         [
+          "El calor de una taza de té",
+          0
+         ],
+         [
+          "El calor de la arena al mediodía",
+          0
+         ],
+         [
+          "Una hamaca que va y viene",
+          1
+         ],
+         [
+          "Una pelota rodando",
+          1
+         ],
+         [
+          "La nafta guardada en un tanque",
+          2
+         ],
+         [
+          "Una banana antes de comerla",
+          2
+         ]
+        ],
+        "cuantos": 5
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Forma de energía",
+        "texto": "Una forma de energía es la manera en que la energía se presenta, por ejemplo como electricidad, calor, luz, movimiento o reserva química."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Reconocer la forma ayuda a entender qué hace un objeto. Para eso conviene mirar de dónde viene la energía y qué efecto se nota, porque en un mismo aparato pueden aparecer varias formas al mismo tiempo."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Si llega por un cable o una pila al circuito: eléctrica.",
+         "Si se nota como calor: térmica; si es movimiento: mecánica.",
+         "Si está guardada en comida, combustible o batería: química."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Conversión: qué entra y qué sale",
+      "ejemplo": {
+       "motor": "conversor",
+       "p": {
+        "items": [
+         "secador",
+         "dinamo"
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada aparato con su conversión principal.",
+        "items": [
+         {
+          "pares": [
+           [
+            "Licuadora",
+            "Eléctrica en mecánica"
+           ],
+           [
+            "Estufa a leña",
+            "Química en térmica"
+           ],
+           [
+            "Farol de calle",
+            "Eléctrica en luminosa"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "Calefón solar",
+            "Luminosa en térmica"
+           ],
+           [
+            "Plancha",
+            "Eléctrica en térmica"
+           ],
+           [
+            "Molino de viento que mueve una bomba",
+            "Mecánica del aire en mecánica de la bomba"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Conversión de energía",
+        "texto": "Una conversión de energía es el cambio de una forma de energía en otra, que ocurre en un aparato o en un proceso."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La energía no aparece de la nada ni se pierde en la nada: se transforma. Por eso para analizar un aparato se pregunta primero qué forma recibe y después qué formas entrega, incluidas las que nadie estaba buscando."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Entra: la forma de energía que el aparato recibe.",
+         "Sale: la que buscamos y también las otras.",
+         "Error típico: decir que un aparato fabrica energía de la nada."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Cadenas de conversión",
+      "ejemplo": {
+       "motor": "cadena_viva",
+       "p": {
+        "p": [
+         {
+          "rot": "ESLABÓN 1",
+          "r": [
+           [
+            "🥪",
+            "comida: química"
+           ]
+          ],
+          "t": "Seguimos la energía de una bici con luz. Empieza <b>guardada en la comida</b>."
+         },
+         {
+          "rot": "ESLABÓN 2",
+          "r": [
+           [
+            "🥪",
+            "química"
+           ],
+           [
+            "🦵",
+            "mecánica: pedaleo"
+           ]
+          ],
+          "t": "El cuerpo la usa y pedalea: ahora hay <b>energía mecánica</b>. El cuerpo además se calienta."
+         },
+         {
+          "rot": "ESLABÓN 3",
+          "r": [
+           [
+            "🥪",
+            "química"
+           ],
+           [
+            "🦵",
+            "mecánica"
+           ],
+           [
+            "⚡",
+            "eléctrica: dínamo"
+           ]
+          ],
+          "t": "La rueda mueve un <b>dínamo</b>, un pequeño generador, que entrega <b>electricidad</b>."
+         },
+         {
+          "rot": "ESLABÓN 4",
+          "r": [
+           [
+            "🥪",
+            "química"
+           ],
+           [
+            "🦵",
+            "mecánica"
+           ],
+           [
+            "⚡",
+            "eléctrica"
+           ],
+           [
+            "💡",
+            "luminosa"
+           ]
+          ],
+          "t": "La luz de la bici convierte la electricidad en <b>luz</b> y algo de calor."
+         },
+         {
+          "rot": "LA CADENA ENTERA",
+          "r": [
+           [
+            "🥪",
+            "química"
+           ],
+           [
+            "🦵",
+            "mecánica"
+           ],
+           [
+            "⚡",
+            "eléctrica"
+           ],
+           [
+            "💡",
+            "luminosa"
+           ]
+          ],
+          "t": "Lo que <b>sale</b> de un eslabón es lo que <b>entra</b> en el siguiente. En cada paso sale también algo de calor."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená cada cadena de conversión.",
+        "items": [
+         {
+          "lista": [
+           "Energía química en una pila",
+           "Energía eléctrica en el circuito",
+           "Energía mecánica en un autito"
+          ]
+         },
+         {
+          "lista": [
+           "Energía luminosa que llega a un panel",
+           "Energía eléctrica en los cables",
+           "Energía mecánica en una bomba de agua"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Cadena de conversión",
+        "texto": "Una cadena de conversión es una serie de cambios en la que la forma de energía que sale de un paso entra en el siguiente."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Dibujarla con flechas deja ver todo el camino y no solo el resultado final. Se escribe en orden, desde la energía de partida hasta el efecto que se quiere, y al costado se anotan las salidas que no se buscaban."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Cada flecha es una conversión.",
+         "Se empieza por la energía que hay al principio.",
+         "Las salidas no buscadas se anotan aparte."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Formas de energía",
+      "definicion": "Las formas de energía incluyen la eléctrica, la térmica, la luminosa, la mecánica y la química.",
+      "ejemplo": "Una pila guarda energía química."
+     },
+     {
+      "concepto": "Conversión",
+      "definicion": "En una conversión una forma de energía cambia en otra por medio de un aparato o un proceso.",
+      "ejemplo": "Eléctrica en luz."
+     },
+     {
+      "concepto": "Entra y sale",
+      "definicion": "Para analizar un aparato se anota qué forma de energía entra y todas las formas que salen.",
+      "ejemplo": "Televisor: luz, sonido y calor."
+     },
+     {
+      "concepto": "Cadena",
+      "definicion": "Una cadena de conversión une varios cambios seguidos y muestra el camino completo de la energía.",
+      "ejemplo": "Comida, pedaleo, electricidad y luz."
+     }
+    ]
+   }
+  },
+  "2": {
+   "objetivo": "Vas a calcular la eficiencia de un artefacto y explicar por qué siempre hay pérdidas.",
+   "vas_a_ver": [
+    "Energía útil y perdida",
+    "Eficiencia",
+    "Calcular el rendimiento",
+    "Mejorar la eficiencia"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Útil y perdida",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Cuando un artefacto convierte energía, una parte hace lo que buscamos (energía útil) y otra se pierde, casi siempre como calor. Una lámpara incandescente busca luz, pero gran parte sale como calor."
+      },
+      {
+       "tipo": "definicion",
+       "titulo": "Energía útil",
+       "texto": "La parte de la energía que cumple el objetivo del artefacto."
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Eficiencia",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Eficiencia",
+       "texto": "Cuánta de la energía que entra se aprovecha como energía útil. Se expresa como porcentaje."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Eficiencia (%) = energía útil ÷ energía que entra × 100."
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Calcular",
+     "bloques": [
+      {
+       "tipo": "tabla",
+       "titulo": "Ejemplos",
+       "columnas": [
+        "Artefacto",
+        "Entra",
+        "Útil",
+        "Eficiencia"
+       ],
+       "filas": [
+        [
+         "Lámpara incandescente",
+         "100 J",
+         "10 J",
+         "10 %"
+        ],
+        [
+         "Lámpara LED",
+         "100 J",
+         "80 J",
+         "80 %"
+        ],
+        [
+         "Motor eléctrico",
+         "100 J",
+         "90 J",
+         "90 %"
+        ]
+       ],
+       "iguales": true
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Ejemplo: si un motor recibe 200 J y entrega 150 J de movimiento, su eficiencia es 150 ÷ 200 × 100 = 75 %."
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Mejorar",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Para ahorrar energía se eligen artefactos de mayor eficiencia (LED en vez de incandescente) y se evitan pérdidas, por ejemplo aislando una casa."
+      },
+      {
+       "tipo": "importante",
+       "titulo": "Idea clave",
+       "texto": "Ningún artefacto aprovecha toda la energía: siempre hay pérdidas."
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "calcular",
+    "planteo": "Una pava eléctrica recibe 1000 J y calienta el agua con 800 J. ¿Qué eficiencia tiene?",
+    "pasos": [
+     "Eficiencia = útil ÷ entra × 100.",
+     "800 ÷ 1000 × 100.",
+     "Eficiencia = 80 %."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "completar",
+    "planteo": "Completá.",
+    "pasos": [
+     "La parte de la energía que cumple el objetivo es la energía ___ .",
+     "La eficiencia se expresa como un ___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Una lámpara recibe 50 J y da 10 J de luz. Calculá su eficiencia."
+   },
+   "tip": {
+    "titulo": "Útil sobre total",
+    "texto": "Dividí siempre la energía útil por la que entra, y no por la que se pierde."
+   },
+   "ojo": [
+    "Dividir por la energía perdida en lugar de la que entra.",
+    "Pensar que una eficiencia de 100 % es posible."
+   ],
+   "resumen": [
+    {
+     "titulo": "Útil",
+     "texto": "Cumple el objetivo."
+    },
+    {
+     "titulo": "Pérdida",
+     "texto": "Casi siempre calor."
+    },
+    {
+     "titulo": "Eficiencia",
+     "texto": "Útil ÷ entra × 100."
+    },
+    {
+     "titulo": "Mejorar",
+     "texto": "Elegir más eficientes."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Eficiencia",
+     "significado": "Porcentaje de energía aprovechada."
+    },
+    {
+     "palabra": "Energía útil",
+     "significado": "La que cumple el objetivo."
+    },
+    {
+     "palabra": "Pérdida",
+     "significado": "Energía que no se aprovecha."
+    },
+    {
+     "palabra": "Joule (J)",
+     "significado": "Unidad de energía."
+    }
+   ],
+   "carpeta": [
+    "Un compañero calcula la eficiencia dividiendo la energía útil por la perdida. ¿Por cuál tiene que dividir?",
+    "¿Qué lámpara conviene para ahorrar energía: la LED o la incandescente?",
+    "Calculá y compará dos lámparas.\n\nDos lámparas dan 12 J de luz. La lámpara A recibe 120 J y la lámpara B recibe 20 J.\n\nCalculá la eficiencia de cada una y la energía que no sale como luz. Decidí cuál aprovecha mejor la energía y explicá por qué.",
+    "Desafío de diseño: un plan para ahorrar energía en un ambiente\n\n1. Elegí un ambiente y hacé una lista de al menos 4 artefactos, sin tocar cables ni enchufes.\n2. Anotá qué energía usa cada uno y cuál es su salida útil.\n3. Estimá cuántas horas por día se usa cada uno.\n4. Elegí dos cambios posibles de uso o de equipo.\n5. Ordenalos con tres criterios: ahorro esperado, costo y facilidad.\n6. Definí cómo comprobarías en una semana si el cambio se cumplió."
+   ],
+   "carpeta_nivel": [
+    "error",
+    "analizar",
+    "analizar",
+    "aplicar"
+   ],
+   "respuestas_carpeta": [
+    [
+     "la que entra",
+     "la energia que entra",
+     "la energía que entra",
+     "la total",
+     "la energia total",
+     "la energía total"
+    ],
+    [
+     "led",
+     "la led",
+     "lámpara led",
+     "lampara led"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "Útil. Porcentaje.",
+    "solo": "Eficiencia = 10 ÷ 50 × 100 = 20 %.",
+    "carpeta": [
+     "La que entra.",
+     "LED.",
+     "A: 12 ÷ 120 × 100 = 10 %, y 108 J no salen como luz. B: 12 ÷ 20 × 100 = 60 %, y 8 J no salen como luz. B aprovecha mejor la energía porque para dar la misma luz necesita mucha menos.",
+     "No hay una única solución. Un diseño posible: apagar luces cuando entra luz natural y reemplazar una lámpara vieja por una LED; se controla con un registro diario de horas encendidas.\nRevisá: ¿Separaste las estimaciones de las mediciones? ¿Los cambios mantienen lo que necesita quien usa el ambiente? ¿La comprobación tiene un dato para anotar?"
+    ]
+   },
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "calcular",
+    "diseno"
+   ],
+   "carpeta_dificultad": 18,
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Energía útil y energía no aprovechada",
+      "ejemplo": {
+       "motor": "energia_util",
+       "p": {
+        "items": [
+         "cargador",
+         "radio"
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí cuál es la energía útil en cada aparato.",
+        "items": [
+         {
+          "cons": "Una batidora hace girar sus paletas, hace ruido y se calienta.",
+          "ops": [
+           "El movimiento de las paletas",
+           "El calor del motor",
+           "El ruido"
+          ],
+          "ayuda": "Pensá para qué se la usa."
+         },
+         {
+          "cons": "Una estufa eléctrica calienta un cuarto y además brilla un poco.",
+          "ops": [
+           "El calor que da",
+           "El brillo",
+           "La electricidad que todavía no entró"
+          ],
+          "ayuda": "Para eso se la prende."
+         },
+         {
+          "cons": "Un reflector ilumina una cancha y su carcasa quema al tacto.",
+          "ops": [
+           "La luz",
+           "El calor de la carcasa",
+           "El peso del reflector"
+          ],
+          "ayuda": "Buscá el objetivo."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Energía útil",
+        "texto": "La energía útil es la parte de la energía que entra a un aparato y termina haciendo lo que queríamos que hiciera."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Cuál es la útil depende del objetivo. El calor sobra en una lámpara, pero es justamente lo que se busca en una estufa. La parte no aprovechada no desaparece: sale al ambiente en otra forma, muchas veces como calor."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Primero preguntá para qué sirve el aparato.",
+         "Útil más no aprovechada da lo que entró.",
+         "Error típico: creer que la parte no aprovechada se destruye."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Calcular la eficiencia",
+      "ejemplo": {
+       "motor": "eficiencia",
+       "p": {
+        "caso": "bomba"
+       }
+      },
+      "ejercicio": {
+       "motor": "eficiencia_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Eficiencia",
+        "texto": "La eficiencia indica qué porcentaje de la energía que entra en un aparato se aprovecha como energía útil para su objetivo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Se calcula dividiendo la energía útil por la energía que entra y multiplicando por cien. Los dos datos tienen que estar en la misma unidad, y el resultado permite comparar aparatos que hacen el mismo trabajo."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Eficiencia = útil ÷ entra × 100.",
+         "Más eficiencia: se aprovecha una parte mayor.",
+         "Error típico: dividir por la energía no aprovechada."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Usar mejor la energía",
+      "ejemplo": {
+       "motor": "casa_aislada",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿La acción evita pérdidas de calor en invierno o deja que se escape?",
+        "cajas": [
+         "Evita pérdidas",
+         "Deja escapar calor"
+        ],
+        "items": [
+         [
+          "Poner un burlete debajo de la puerta",
+          0
+         ],
+         [
+          "Cerrar la cortina gruesa de noche",
+          0
+         ],
+         [
+          "Agregar material aislante en el techo",
+          0
+         ],
+         [
+          "Tapar una rendija de la ventana",
+          0
+         ],
+         [
+          "Dejar la puerta de calle abierta",
+          1
+         ],
+         [
+          "Dejar un vidrio roto sin cambiar",
+          1
+         ],
+         [
+          "Tener la ventana abierta toda la tarde con la estufa encendida",
+          1
+         ],
+         [
+          "Calentar un cuarto con la puerta al patio abierta",
+          1
+         ]
+        ],
+        "cuantos": 5
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Ahorro de energía",
+        "texto": "Ahorrar energía es lograr lo que se necesita usando menos, ya sea con aparatos más eficientes, con menos pérdidas o con mejores costumbres."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Ningún aparato ni edificio aprovecha todo, pero muchas pérdidas se pueden reducir. Antes de cambiar algo conviene mirar dónde se va la energía y cuánto tiempo se usa cada artefacto en un día cualquiera."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Elegir aparatos que hagan lo mismo con menos.",
+         "Evitar que el calor o el frío se escapen.",
+         "Apagar lo que no se está usando; si ventilás con gas, hacelo siempre: es por seguridad."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Energía útil",
+      "definicion": "La energía útil es la parte que cumple el objetivo para el que se usa un aparato.",
+      "ejemplo": "La luz de un velador."
+     },
+     {
+      "concepto": "No aprovechada",
+      "definicion": "La energía no aprovechada sale en otras formas, como calor o ruido, y no se destruye.",
+      "ejemplo": "El motor que se calienta."
+     },
+     {
+      "concepto": "Eficiencia",
+      "definicion": "La eficiencia se calcula dividiendo la energía útil por la que entra y multiplicando por cien.",
+      "ejemplo": "60 de 80 J es 75 %."
+     },
+     {
+      "concepto": "Ahorrar",
+      "definicion": "Para ahorrar energía se eligen aparatos más eficientes, se reducen pérdidas y se apaga lo innecesario.",
+      "ejemplo": "Aislar un techo."
+     }
+    ]
+   }
+  },
+  "3": {
+   "objetivo": "Vas a comparar el impacto ambiental de cada fuente de energía y distinguir renovables de no renovables.",
+   "vas_a_ver": [
+    "Fuentes de energía",
+    "Renovables",
+    "No renovables",
+    "Comparar el impacto"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Fuentes",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Fuente de energía",
+       "texto": "Recurso del que se obtiene energía para generar electricidad, calor o movimiento."
+      },
+      {
+       "tipo": "tabla",
+       "titulo": "Dos grupos",
+       "columnas": [
+        "Grupo",
+        "Ejemplos"
+       ],
+       "filas": [
+        [
+         "Renovables",
+         "Sol, viento, agua de los ríos, biomasa"
+        ],
+        [
+         "No renovables",
+         "Petróleo, gas, carbón, uranio"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Renovables",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Las renovables se reponen de forma natural o no se agotan. No emiten gases de efecto invernadero al generar, pero tienen otros impactos: una represa inunda terrenos, un parque eólico ocupa espacio y los paneles solares dependen del sol (son intermitentes)."
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "No renovables",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Los combustibles fósiles se agotan y al quemarse emiten dióxido de carbono, un gas de efecto invernadero que contribuye al calentamiento global. La energía nuclear no emite dióxido de carbono al generar, pero deja residuos radiactivos que hay que guardar durante mucho tiempo."
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Comparar",
+     "bloques": [
+      {
+       "tipo": "tabla",
+       "titulo": "Comparar el impacto",
+       "columnas": [
+        "Fuente",
+        "Ventaja",
+        "Impacto"
+       ],
+       "filas": [
+        [
+         "Solar",
+         "No emite gases",
+         "Depende del sol"
+        ],
+        [
+         "Eólica",
+         "No emite gases",
+         "Ocupa espacio; depende del viento"
+        ],
+        [
+         "Hidráulica",
+         "Constante",
+         "Inunda terrenos"
+        ],
+        [
+         "Gas natural",
+         "Disponible",
+         "Emite gases de efecto invernadero"
+        ],
+        [
+         "Nuclear",
+         "No emite CO2",
+         "Residuos radiactivos"
+        ]
+       ],
+       "iguales": true
+      },
+      {
+       "tipo": "importante",
+       "titulo": "Idea clave",
+       "texto": "Ninguna fuente es perfecta: se comparan ventajas e impactos."
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "comparar",
+    "planteo": "¿Por qué una central a gas contribuye más al calentamiento global que un parque eólico?",
+    "pasos": [
+     "El gas, al quemarse, emite dióxido de carbono.",
+     "Ese gas aumenta el efecto invernadero.",
+     "El viento no se quema ni emite gases al generar."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "completar",
+    "planteo": "Completá.",
+    "pasos": [
+     "Las fuentes que se reponen de forma natural son ___ .",
+     "El gas que emiten los combustibles fósiles al quemarse es el ___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Elegí una fuente de energía y anotá una ventaja y un impacto ambiental."
+   },
+   "tip": {
+    "titulo": "Ventaja e impacto",
+    "texto": "Al evaluar una fuente, anotá siempre una ventaja y un impacto."
+   },
+   "ojo": [
+    "Creer que las renovables no tienen ningún impacto.",
+    "Pensar que la energía nuclear emite dióxido de carbono al generar."
+   ],
+   "resumen": [
+    {
+     "titulo": "Renovables",
+     "texto": "Sol, viento, agua."
+    },
+    {
+     "titulo": "No renovables",
+     "texto": "Fósiles y uranio."
+    },
+    {
+     "titulo": "CO2",
+     "texto": "Efecto invernadero."
+    },
+    {
+     "titulo": "Nuclear",
+     "texto": "Residuos radiactivos."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Renovable",
+     "significado": "Que se repone de forma natural."
+    },
+    {
+     "palabra": "Combustible fósil",
+     "significado": "Petróleo, gas o carbón."
+    },
+    {
+     "palabra": "Efecto invernadero",
+     "significado": "Calentamiento por ciertos gases."
+    },
+    {
+     "palabra": "Intermitente",
+     "significado": "Que no está disponible todo el tiempo."
+    }
+   ],
+   "carpeta": [
+    "Una central solar no genera de noche. ¿Qué limitación tiene esa fuente?",
+    "Un compañero dice que las energías renovables no tienen ningún impacto ambiental. ¿Qué impacto puede tener una represa?",
+    "Compará fuentes para un pueblo.\n\nOpción A: parque solar; no emite gases al generar, ocupa terreno y no genera de noche.\nOpción B: central a gas; genera de día y de noche, usa un recurso no renovable y emite dióxido de carbono.\nOpción C: represa; usa el agua, que es renovable, permite regular la generación e inunda terrenos.\n\nArmá una tabla con una ventaja y un problema de cada opción. Explicá qué fuente elegirías si el pueblo tiene mucho sol, poco río y necesita electricidad de noche.",
+    "Desafío de diseño: un informe para decidir cómo dar electricidad a una escuela rural\n\n1. Inventá y anotá tres datos del lugar: clima, recursos disponibles y horarios de uso.\n2. Proponé dos soluciones distintas.\n3. Elegí cuatro criterios, incluido el impacto ambiental, y asignales un peso de 1 a 3.\n4. Puntuá cada solución de 1 a 3, multiplicá cada puntaje por su peso y sumá.\n5. Recomendá una y explicá qué se pierde o se arriesga con ella.\n6. Escribí qué dato podría hacerte cambiar de decisión."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "error",
+    "analizar",
+    "aplicar"
+   ],
+   "respuestas_carpeta": [
+    [
+     "intermitente",
+     "es intermitente",
+     "depende del sol",
+     "intermitencia"
+    ],
+    [
+     "inunda terrenos",
+     "inunda",
+     "inundacion",
+     "inundación",
+     "inunda tierras"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "Renovables. CO2.",
+    "solo": "Respuesta personal: una fuente con su ventaja y su impacto.",
+    "carpeta": [
+     "Intermitente.",
+     "Inunda terrenos.",
+     "Solar: ventaja, no emite gases al generar; problema, no genera de noche. Gas: ventaja, genera de día y de noche; problema, emite dióxido de carbono y es no renovable. Represa: ventaja, es renovable y se puede regular; problema, inunda terrenos y necesita un río adecuado. Con esos datos, una respuesta posible es solar con almacenamiento o con otra fuente de respaldo para la noche, explicando el costo ambiental del respaldo.",
+     "No hay una única solución. Un diseño posible: paneles con baterías frente a paneles con un generador de respaldo, comparados por impacto, continuidad, costo y mantenimiento.\nRevisá: ¿Las cuentas están bien? ¿La recomendación coincide con los datos del lugar? ¿Reconociste al menos una desventaja de tu elección?"
+    ]
+   },
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "comparar",
+    "diseno"
+   ],
+   "carpeta_dificultad": 19,
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Renovables y no renovables",
+      "ejemplo": {
+       "motor": "fuentes_energia",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿La fuente que usa cada instalación es renovable o no renovable?",
+        "cajas": [
+         "Renovable",
+         "No renovable"
+        ],
+        "items": [
+         [
+          "Un molino de viento para sacar agua",
+          0
+         ],
+         [
+          "Un calefón que usa el sol",
+          0
+         ],
+         [
+          "Una rueda movida por un arroyo",
+          0
+         ],
+         [
+          "Un horno que quema restos de poda que se vuelve a plantar",
+          0
+         ],
+         [
+          "Un generador a gasoil",
+          1
+         ],
+         [
+          "Una caldera a carbón mineral",
+          1
+         ],
+         [
+          "Una cocina a gas natural",
+          1
+         ],
+         [
+          "Una central que usa uranio",
+          1
+         ]
+        ],
+        "cuantos": 5
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Fuente renovable",
+        "texto": "Una fuente renovable se repone de forma natural o no se agota al ritmo en que la usamos, como el sol o el viento."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Las no renovables existen en una cantidad que tarda muchísimo en formarse o que directamente no vuelve a formarse. Entre ellas están los combustibles fósiles y el uranio, así que cada parte usada ya no está disponible."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "La pregunta clave es si se repone.",
+         "Fósiles: petróleo, gas natural y carbón mineral.",
+         "La biomasa es renovable si lo que se corta se vuelve a producir."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Cada fuente tiene su impacto",
+      "ejemplo": {
+       "motor": "impacto_fuente",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "impacto_fuente_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Impacto ambiental",
+        "texto": "El impacto ambiental es el cambio que una actividad produce en el ambiente, como gases en el aire, residuos o terrenos modificados."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Que una fuente sea renovable no quiere decir que no afecte nada. También hay que mirar cuándo está disponible: algunas dependen del clima o de la hora, y esas son intermitentes aunque no quemen ningún combustible."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "El dióxido de carbono contribuye al calentamiento global.",
+         "Intermitente: no está disponible todo el tiempo.",
+         "Error típico: creer que renovable significa sin impacto."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Comparar para un lugar concreto",
+      "ejemplo": {
+       "motor": "matriz_decision",
+       "p": {
+        "caso": {
+         "alts": [
+          [
+           "☀️",
+           "paneles y baterías"
+          ],
+          [
+           "🌬️",
+           "molino y baterías"
+          ],
+          [
+           "⛽",
+           "generador a gasoil"
+          ]
+         ],
+         "crit": [
+          "Sirve en un lugar soleado y con poco viento",
+          "Pocos gases al funcionar",
+          "Costo de empezar",
+          "Facilidad de cuidado"
+         ],
+         "pts": [
+          [
+           3,
+           1,
+           3
+          ],
+          [
+           3,
+           3,
+           1
+          ],
+          [
+           1,
+           1,
+           3
+          ],
+          [
+           3,
+           2,
+           2
+          ]
+         ]
+        }
+       }
+      },
+      "ejercicio": {
+       "motor": "matriz_decision_x",
+       "p": {
+        "crit": [
+         "Disponibilidad",
+         "Cuidado del ambiente",
+         "Costo (3 = más barato)"
+        ],
+        "alts": [
+         [
+          [
+           "🌿",
+           "plan verde"
+          ],
+          [
+           "🌻",
+           "plan sol"
+          ],
+          [
+           "🌊",
+           "plan río"
+          ]
+         ],
+         [
+          [
+           "🍎",
+           "plan manzana"
+          ],
+          [
+           "🍐",
+           "plan pera"
+          ],
+          [
+           "🍇",
+           "plan uva"
+          ]
+         ]
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Comparar fuentes",
+        "texto": "Comparar fuentes es puntuar varias opciones con los mismos criterios, teniendo en cuenta el lugar, la disponibilidad, los impactos y el costo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Una fuente que conviene en un sitio puede no servir en otro. Por eso primero se anotan los datos del lugar, como el sol, el viento, el agua y los horarios en que se necesita la electricidad, y recién después se puntúa."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Mismos criterios para todas las opciones.",
+         "Anotá lo bueno y lo que se pierde con la elegida.",
+         "Si cambian los datos del lugar, puede cambiar la decisión."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Renovables",
+      "definicion": "Las fuentes renovables se reponen de forma natural, como el sol, el viento, el agua y la biomasa bien manejada.",
+      "ejemplo": "El viento."
+     },
+     {
+      "concepto": "No renovables",
+      "definicion": "Las no renovables, como los combustibles fósiles y el uranio, no se reponen al ritmo en que se usan.",
+      "ejemplo": "El petróleo."
+     },
+     {
+      "concepto": "Impacto",
+      "definicion": "Toda fuente tiene algún impacto o límite, aunque algunas no emitan gases mientras generan electricidad.",
+      "ejemplo": "Una represa inunda terrenos."
+     },
+     {
+      "concepto": "Elegir",
+      "definicion": "La fuente que conviene se elige comparando criterios con los datos del lugar donde se va a usar.",
+      "ejemplo": "Sol, viento y horarios."
+     }
+    ]
+   }
+  },
+  "4": {
+   "objetivo": "Vas a explicar cómo se genera, se transporta y se almacena la energía eléctrica.",
+   "vas_a_ver": [
+    "Generar electricidad",
+    "Transportar",
+    "Almacenar",
+    "El recorrido completo"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Generar",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "En casi todas las centrales un generador convierte movimiento en electricidad. Una turbina gira impulsada por vapor, agua o viento y hace girar el generador. Los paneles solares son la excepción: convierten luz directamente en electricidad."
+      },
+      {
+       "tipo": "tabla",
+       "titulo": "Centrales",
+       "columnas": [
+        "Central",
+        "Qué hace girar la turbina"
+       ],
+       "filas": [
+        [
+         "Térmica",
+         "Vapor de agua calentada con gas, carbón o uranio"
+        ],
+        [
+         "Hidroeléctrica",
+         "Caída del agua"
+        ],
+        [
+         "Eólica",
+         "Viento"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Transportar",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "La electricidad viaja por cables. Para perder menos energía en el camino, un transformador sube la tensión a valores muy altos para las líneas de alta tensión y otro la baja antes de llegar a las casas."
+      },
+      {
+       "tipo": "definicion",
+       "titulo": "Transformador",
+       "texto": "Aparato que sube o baja la tensión eléctrica."
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Almacenar",
+     "bloques": [
+      {
+       "tipo": "tabla",
+       "titulo": "Cómo se guarda",
+       "columnas": [
+        "Sistema",
+        "Cómo almacena"
+       ],
+       "filas": [
+        [
+         "Baterías",
+         "Energía química"
+        ],
+        [
+         "Represa con bombeo",
+         "Sube agua a un embalse y la deja caer cuando hace falta"
+        ]
+       ],
+       "iguales": true
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Almacenar permite usar la energía cuando se necesita, no solo cuando se genera, por ejemplo la solar de noche."
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "El recorrido",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "El recorrido es: generación en la central, transporte con transformadores y cables, distribución a la ciudad y uso en las casas. En cada paso hay pérdidas."
+      },
+      {
+       "tipo": "importante",
+       "titulo": "Idea clave",
+       "texto": "La electricidad se genera, se transporta con alta tensión y se puede almacenar para usarla después."
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "seguir el recorrido",
+    "planteo": "¿Cómo llega la electricidad de una central hidroeléctrica a tu casa?",
+    "pasos": [
+     "La caída del agua hace girar la turbina y el generador.",
+     "Un transformador sube la tensión.",
+     "Las líneas de alta tensión la transportan.",
+     "Otro transformador baja la tensión y llega a las casas."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "completar",
+    "planteo": "Completá.",
+    "pasos": [
+     "El aparato que sube o baja la tensión es el ___ .",
+     "Las baterías almacenan energía en forma ___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Dibujá el recorrido de la electricidad desde una central hasta tu casa."
+   },
+   "tip": {
+    "titulo": "Alta tensión",
+    "texto": "Al transportar electricidad lejos, se sube la tensión para perder menos energía."
+   },
+   "ojo": [
+    "Pensar que los paneles solares tienen turbina.",
+    "Creer que la energía se almacena como electricidad en los cables."
+   ],
+   "resumen": [
+    {
+     "titulo": "Generar",
+     "texto": "Turbina y generador."
+    },
+    {
+     "titulo": "Transportar",
+     "texto": "Alta tensión."
+    },
+    {
+     "titulo": "Almacenar",
+     "texto": "Baterías, bombeo."
+    },
+    {
+     "titulo": "Perder",
+     "texto": "En cada paso."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Generador",
+     "significado": "Convierte movimiento en electricidad."
+    },
+    {
+     "palabra": "Turbina",
+     "significado": "Rueda que gira con vapor, agua o viento."
+    },
+    {
+     "palabra": "Transformador",
+     "significado": "Sube o baja la tensión."
+    },
+    {
+     "palabra": "Embalse",
+     "significado": "Lago artificial."
+    }
+   ],
+   "carpeta": [
+    "Un compañero dice que los paneles solares tienen una turbina. ¿Cómo generan electricidad en realidad?",
+    "Para transportar electricidad lejos con menos pérdidas, ¿se sube o se baja la tensión?",
+    "Representá el recorrido de la electricidad.\n\nUn parque eólico abastece a una ciudad lejana. En el recorrido hay viento, turbina, generador, un transformador que sube la tensión, líneas de alta tensión, un transformador que la baja y las casas.\n\nDibujá un diagrama de bloques en orden, marcá dónde se pasa de movimiento a electricidad y explicá para qué hay dos transformadores.",
+    "Desafío de diseño: el sistema eléctrico de un pueblo aislado\n\n1. Elegí una fuente de energía y justificá la elección con datos del lugar que vos definas.\n2. Dibujá el recorrido completo desde la fuente hasta las casas.\n3. Indicá cada conversión de energía.\n4. Marcá dónde hacen falta transformadores y explicá su función.\n5. Decidí si hace falta almacenamiento, de qué tipo y en qué momento se usa.\n6. Señalá un punto donde podría fallar y proponé un respaldo. Es un diseño en papel: no trabajes con electricidad."
+   ],
+   "carpeta_nivel": [
+    "error",
+    "analizar",
+    "analizar",
+    "aplicar"
+   ],
+   "respuestas_carpeta": [
+    [
+     "luz",
+     "convierten luz en electricidad",
+     "directamente",
+     "con la luz",
+     "convierten la luz"
+    ],
+    [
+     "sube",
+     "se sube",
+     "subir"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "Turbina. Transformador.",
+    "solo": "Respuesta personal: central, transformadores, líneas y casa.",
+    "carpeta": [
+     "Convierten luz.",
+     "Se sube.",
+     "Viento → turbina → generador → transformador elevador → líneas de alta tensión → transformador reductor → casas. El paso de movimiento a electricidad ocurre en el generador. El primer transformador sube la tensión para perder menos energía en el transporte; el segundo la baja antes del uso.",
+     "No hay una única solución. Un diseño posible: paneles solares, una instalación de conversión para las casas, baterías para la noche y revisión periódica por personal técnico.\nRevisá: ¿El recorrido no tiene saltos? ¿Cada conversión está donde ocurre? ¿Explicaste qué pasa cuando la fuente no alcanza?"
+    ]
+   },
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "diagrama",
+    "diseno"
+   ],
+   "carpeta_dificultad": 20,
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Cómo se genera",
+      "ejemplo": {
+       "motor": "central_electrica",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "central_electrica_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Generador",
+        "texto": "Un generador es una máquina que convierte energía mecánica de giro en energía eléctrica, y en muchas centrales lo mueve una turbina."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En las centrales con turbina cambia lo que la empuja, pero la idea se repite: algo hace girar las paletas y ese giro llega al generador. En las térmicas, el vapor se obtiene calentando agua con combustible o con energía nuclear."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Térmica: la empuja el vapor.",
+         "Hidroeléctrica: el agua; eólica: el viento.",
+         "El panel solar no usa turbina."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Cómo se transporta",
+      "ejemplo": {
+       "motor": "red_electrica",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená el recorrido de la electricidad.",
+        "items": [
+         {
+          "lista": [
+           "La central genera electricidad",
+           "Un transformador sube la tensión",
+           "Las líneas de alta tensión la transportan",
+           "Otro transformador baja la tensión",
+           "La red la reparte a las casas"
+          ]
+         },
+         {
+          "lista": [
+           "Un parque solar produce electricidad",
+           "Se eleva la tensión",
+           "Viaja muchos kilómetros",
+           "Se reduce la tensión cerca del pueblo",
+           "Llega a los hogares"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Transformador",
+        "texto": "Un transformador es un aparato que sube o baja la tensión eléctrica según lo que se necesita en cada tramo de la red."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Se sube la tensión para recorrer distancias largas con menos pérdidas en los cables, y se la baja antes de repartirla porque con valores tan altos no se la podría usar en las casas. Aun así, la tensión de un enchufe también es peligrosa."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Sube a la salida de la central.",
+         "Baja cerca de donde se consume.",
+         "Nunca se toca ni se abre una instalación eléctrica."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Cómo se almacena",
+      "ejemplo": {
+       "motor": "almacenar_energia",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí la explicación correcta.",
+        "items": [
+         {
+          "cons": "Una casa aislada con paneles necesita luz de noche. ¿Qué le permite usar lo generado de día?",
+          "ops": [
+           "Un banco de baterías",
+           "Un cable más grueso",
+           "Un panel pintado de otro color"
+          ],
+          "ayuda": "Hace falta guardar."
+         },
+         {
+          "cons": "Sobra electricidad a la madrugada en una zona con dos embalses a distinta altura. ¿Qué se puede hacer?",
+          "ops": [
+           "Bombear agua al embalse de arriba",
+           "Vaciar el embalse de arriba sin generar",
+           "Subir la tensión de las casas"
+          ],
+          "ayuda": "El agua en altura guarda energía."
+         },
+         {
+          "cons": "¿En qué forma queda la energía dentro de una batería cargada?",
+          "ops": [
+           "Como energía química",
+           "Como luz encerrada",
+           "Como viento comprimido"
+          ],
+          "ayuda": "Mirá el rótulo de la batería."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Almacenamiento",
+        "texto": "Almacenar energía es convertirla a una forma que se pueda guardar para volver a obtener electricidad en el momento en que haga falta."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En una batería queda como energía química, y en el sistema de bombeo queda en el agua que está en altura. Los dos permiten usar más tarde lo que sobró, aunque en cada ida y vuelta una parte no se recupera."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Batería: energía química.",
+         "Bombeo: agua arriba que después baja y genera.",
+         "Guardar tiene un límite de capacidad y algunas pérdidas."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Generar",
+      "definicion": "En muchas centrales una turbina gira y mueve un generador, que produce la electricidad a partir de ese movimiento.",
+      "ejemplo": "El viento mueve las palas."
+     },
+     {
+      "concepto": "Panel solar",
+      "definicion": "El panel solar convierte la luz directamente en electricidad, sin turbina ni generador que gire.",
+      "ejemplo": "Panel en un techo."
+     },
+     {
+      "concepto": "Transportar",
+      "definicion": "Los transformadores suben la tensión para viajar lejos con menos pérdidas y la bajan antes de repartirla.",
+      "ejemplo": "Líneas de alta tensión."
+     },
+     {
+      "concepto": "Almacenar",
+      "definicion": "La energía se puede guardar en baterías o bombeando agua hacia arriba para generar más tarde.",
+      "ejemplo": "Usar de noche lo del día."
+     }
+    ]
+   }
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "multiple_choice",
+    "p": "[[bloques_proceso:exprimir|m:naranja|e:electricidad>m:jugo|e:movimiento|e:calor]] En el diagrama de un exprimidor, ¿cuál es la salida de energía que se busca?",
+    "o": [
+     "El movimiento",
+     "La electricidad",
+     "El calor"
+    ],
+    "r": {
+     "correcta": "El movimiento"
+    },
+    "e": "Se busca que gire para exprimir; el calor sale sin buscarlo.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿En qué forma está la energía que usa cada objeto para funcionar?",
+    "o": {
+     "elementos": [
+      "Una calculadora solar",
+      "Un router enchufado",
+      "Una heladera enchufada",
+      "Un farol a querosén",
+      "Un brasero con carbón"
+     ],
+     "categorias": [
+      "Eléctrica",
+      "Química",
+      "Luminosa"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Una heladera enchufada": "Eléctrica",
+      "Un farol a querosén": "Química",
+      "Una calculadora solar": "Luminosa",
+      "Un brasero con carbón": "Química",
+      "Un router enchufado": "Eléctrica"
+     }
+    },
+    "e": "Se mira lo que entra.",
+    "n": "aplicar"
+   },
+   {
+    "t": "keywords",
+    "p": "Lautaro dice: «El panel del techo inventa energía». Corregilo y nombrá la conversión.",
+    "o": {
+     "ayuda": "Decí qué entra y qué sale."
+    },
+    "r": {
+     "grupos": [
+      [
+       "convierte",
+       "transforma*",
+       "conversi*",
+       "cambia"
+      ],
+      [
+       "luz",
+       "luminosa",
+       "sol"
+      ],
+      [
+       "eléctric*",
+       "electric*"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "No la inventa: convierte energía luminosa en eléctrica.",
+    "n": "error"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Ordená la cadena de energía de un timbre a pilas.",
+    "o": [
+     "Sonido que llega al oído",
+     "Mecánica en la parte que vibra",
+     "Eléctrica en el circuito",
+     "Química guardada en la batería"
+    ],
+    "r": {
+     "orden": [
+      "Química guardada en la batería",
+      "Eléctrica en el circuito",
+      "Mecánica en la parte que vibra",
+      "Sonido que llega al oído"
+     ]
+    },
+    "e": "La salida de cada paso entra en el siguiente.",
+    "n": "aplicar"
+   }
+  ],
+  "2": [
+   {
+    "t": "multiple_choice",
+    "p": "[[grafico_barras:A=30,B=70,C=50,valores]] El gráfico muestra la energía útil, en joules, de tres motores. A cada uno le entraron 100 J. ¿Cuál es más eficiente?",
+    "o": [
+     "El B",
+     "El C",
+     "El A"
+    ],
+    "r": {
+     "correcta": "El B"
+    },
+    "e": "Con la misma entrada, el que entrega más energía útil.",
+    "n": "analizar"
+   },
+   {
+    "t": "short_answer",
+    "p": "Un molinillo recibe 500 J y entrega 350 J útiles. ¿Qué porcentaje de eficiencia tiene? Escribí el número.",
+    "r": {
+     "acepta": [
+      "70",
+      "70 %",
+      "70%",
+      "70 por ciento"
+     ]
+    },
+    "e": "350 ÷ 500 × 100 = 70 %.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Revisá la cuenta de un aparato que recibe 400 J y entrega 100 J útiles. Tocá la línea equivocada.",
+    "o": {
+     "segmentos": [
+      "Entran 400 J y son útiles 100 J.",
+      "No se aprovechan 300 J.",
+      "La eficiencia es 100 ÷ 300 × 100.",
+      "La respuesta tiene que quedar entre 0 y 100 %."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "Se divide por lo que entra: 400.",
+    "n": "error"
+   },
+   {
+    "t": "classify",
+    "p": "[[comparar]] En un velador, ¿cada energía es la que entra, la útil o la que no se aprovecha?",
+    "o": {
+     "elementos": [
+      "Calor en la pantalla del velador",
+      "Electricidad del enchufe",
+      "Luz sobre el libro"
+     ],
+     "categorias": [
+      "Entra",
+      "Útil",
+      "No aprovechada"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Electricidad del enchufe": "Entra",
+      "Luz sobre el libro": "Útil",
+      "Calor en la pantalla del velador": "No aprovechada"
+     }
+    },
+    "e": "La útil es la que cumple el objetivo.",
+    "n": "aplicar"
+   }
+  ],
+  "3": [
+   {
+    "t": "matching",
+    "p": "[[causas]] Uní cada instalación con su impacto o límite.",
+    "o": {
+     "izquierda": [
+      "Paneles en un campo",
+      "Represa en un valle",
+      "Caldera a carbón",
+      "Reactor nuclear"
+     ],
+     "derecha": [
+      "Queda tierra bajo el agua",
+      "Quedan residuos radiactivos",
+      "No generan de noche",
+      "Larga dióxido de carbono"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Paneles en un campo": "No generan de noche",
+      "Represa en un valle": "Queda tierra bajo el agua",
+      "Caldera a carbón": "Larga dióxido de carbono",
+      "Reactor nuclear": "Quedan residuos radiactivos"
+     }
+    },
+    "e": "Cada fuente tiene su costado a cuidar.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] Una isla tiene viento fuerte casi todo el año, cielo nublado y ningún río. Quiere quemar menos combustible. ¿Qué conviene estudiar primero?",
+    "o": [
+     "Solo paneles sin respaldo",
+     "Una represa",
+     "Un parque eólico con respaldo"
+    ],
+    "r": {
+     "correcta": "Un parque eólico con respaldo"
+    },
+    "e": "Se elige con los datos del lugar y pensando en los momentos sin viento.",
+    "n": "analizar"
+   },
+   {
+    "t": "keywords",
+    "p": "Brenda dice que un molino de viento, como es renovable, no afecta nada ni tiene límites. Respondele.",
+    "o": {
+     "ayuda": "Pensá en lo que puede molestar y en cuándo no genera."
+    },
+    "r": {
+     "grupos": [
+      [
+       "ave*",
+       "pájaro*",
+       "pajaro*",
+       "ruido",
+       "paisaje",
+       "espacio",
+       "terreno*",
+       "impacto*"
+      ],
+      [
+       "viento",
+       "intermitente",
+       "no siempre",
+       "depende"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "Puede afectar aves, hace ruido, ocupa lugar y depende del viento.",
+    "n": "error"
+   },
+   {
+    "t": "true_false",
+    "p": "El gas natural es una fuente renovable porque se extrae todos los días.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "Sacarlo seguido no hace que se reponga.",
+    "n": "aplicar"
+   }
+  ],
+  "4": [
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Ordená lo que pasa en una central térmica.",
+    "o": [
+     "El vapor hace girar la turbina",
+     "Se quema combustible",
+     "La turbina mueve el generador",
+     "Sale electricidad hacia la red",
+     "El agua se convierte en vapor"
+    ],
+    "r": {
+     "orden": [
+      "Se quema combustible",
+      "El agua se convierte en vapor",
+      "El vapor hace girar la turbina",
+      "La turbina mueve el generador",
+      "Sale electricidad hacia la red"
+     ]
+    },
+    "e": "El calor produce vapor y el vapor mueve la turbina.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] Hay que enviar la misma potencia a un pueblo lejano. Opción 1: subir la tensión para el viaje y bajarla al llegar. Opción 2: mandarla con tensión baja todo el camino. ¿Cuál pierde menos en los cables?",
+    "o": [
+     "La opción 1",
+     "Las dos pierden igual",
+     "La opción 2"
+    ],
+    "r": {
+     "correcta": "La opción 1"
+    },
+    "e": "Con más tensión circula menos corriente y hay menos pérdida.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Revisá el folleto de una cooperativa y tocá la línea equivocada.",
+    "o": {
+     "segmentos": [
+      "En la represa el agua mueve la turbina.",
+      "La turbina hace girar el generador.",
+      "El panel solar genera porque su turbina gira.",
+      "Cerca de las casas se baja la tensión."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "El panel solar no tiene turbina.",
+    "n": "error"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] Uní cada necesidad con la parte del sistema que la resuelve.",
+    "o": {
+     "izquierda": [
+      "Mover el generador con el viento",
+      "Cambiar la tensión",
+      "Usar de noche lo que sobró de día",
+      "Llevar la electricidad lejos"
+     ],
+     "derecha": [
+      "Transformador",
+      "Batería",
+      "Líneas de la red",
+      "Turbina"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Mover el generador con el viento": "Turbina",
+      "Cambiar la tensión": "Transformador",
+      "Usar de noche lo que sobró de día": "Batería",
+      "Llevar la electricidad lejos": "Líneas de la red"
+     }
+    },
+    "e": "Cada parte cumple una función.",
+    "n": "aplicar"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[bloques_proceso:calentar agua|m:agua fría|e:luz del sol>m:agua caliente|e:calor que se escapa]] ¿Qué conversión busca el equipo del diagrama?",
+    "o": [
+     "De luminosa a térmica",
+     "De química a luminosa",
+     "De eléctrica a mecánica"
+    ],
+    "r": {
+     "correcta": "De luminosa a térmica"
+    },
+    "e": "Entra luz del sol y se busca calentar agua.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿Cada frase habla de generar, transportar o almacenar?",
+    "o": {
+     "elementos": [
+      "Los paneles reciben luz",
+      "Un banco de baterías se carga al mediodía",
+      "El vapor mueve una turbina",
+      "Un transformador eleva la tensión antes del viaje",
+      "Se bombea agua hacia arriba con la energía que sobra"
+     ],
+     "categorias": [
+      "Generar",
+      "Transportar",
+      "Almacenar"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "El vapor mueve una turbina": "Generar",
+      "Un transformador eleva la tensión antes del viaje": "Transportar",
+      "Un banco de baterías se carga al mediodía": "Almacenar",
+      "Los paneles reciben luz": "Generar",
+      "Se bombea agua hacia arriba con la energía que sobra": "Almacenar"
+     }
+    },
+    "e": "Son tres momentos del sistema.",
+    "n": "aplicar"
+   },
+   {
+    "t": "short_answer",
+    "p": "Una batidora recibe 60 J y entrega 45 J de movimiento útil. ¿Cuál es su eficiencia en %?",
+    "r": {
+     "acepta": [
+      "75",
+      "75 %",
+      "75%",
+      "75 por ciento"
+     ]
+    },
+    "e": "45 ÷ 60 × 100 = 75 %.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "Una escuela quiere gastar menos energía. ¿Qué medidas apuntan a eso?",
+    "o": [
+     "Comparar el consumo de aparatos que hacen lo mismo",
+     "Apagar luces en aulas vacías",
+     "Encender luces de día con las persianas cerradas",
+     "Tapar rendijas por donde entra frío",
+     "Dejar la estufa encendida con la puerta de calle abierta"
+    ],
+    "r": {
+     "correctas": [
+      "Apagar luces en aulas vacías",
+      "Tapar rendijas por donde entra frío",
+      "Comparar el consumo de aparatos que hacen lo mismo"
+     ]
+    },
+    "e": "Se reducen usos innecesarios y pérdidas.",
+    "n": "analizar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "short_answer",
+    "p": "¿Qué forma de energía está guardada en los alimentos y en los combustibles?",
+    "r": {
+     "acepta": [
+      "química",
+      "quimica",
+      "energía química",
+      "energia quimica",
+      "la química",
+      "la quimica"
+     ]
+    },
+    "e": "Es energía química.",
+    "n": "recordar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "matching",
+    "p": "Uní cada objeto con la conversión que se busca.",
+    "o": {
+     "izquierda": [
+      "Exprimidor eléctrico",
+      "Cafetera eléctrica",
+      "Vela"
+     ],
+     "derecha": [
+      "Química en luminosa",
+      "Eléctrica en mecánica",
+      "Eléctrica en térmica"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Exprimidor eléctrico": "Eléctrica en mecánica",
+      "Cafetera eléctrica": "Eléctrica en térmica",
+      "Vela": "Química en luminosa"
+     }
+    },
+    "e": "Se mira qué entra y qué se busca.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "keywords",
+    "p": "Una radio a pilas suena y se entibia. Describí su cadena de energía, desde la pila.",
+    "o": {
+     "ayuda": "Empezá por lo que guarda la pila."
+    },
+    "r": {
+     "grupos": [
+      [
+       "químic*",
+       "quimic*"
+      ],
+      [
+       "eléctric*",
+       "electric*"
+      ],
+      [
+       "sonido",
+       "calor",
+       "térmic*",
+       "termic*",
+       "mecánic*",
+       "mecanic*"
+      ]
+     ],
+     "minimo": 3
+    },
+    "e": "Química, después eléctrica, y salen sonido y calor.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "short_answer",
+    "p": "Una cortadora de pasto recibe 1500 J y aprovecha 900 J. ¿Qué eficiencia tiene en %?",
+    "r": {
+     "acepta": [
+      "60",
+      "60 %",
+      "60%",
+      "60 por ciento"
+     ]
+    },
+    "e": "900 ÷ 1500 × 100 = 60 %.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "El motor A recibe 200 J y entrega 120 J útiles. El motor B recibe 100 J y entrega 80 J útiles. ¿Cuál es más eficiente?",
+    "o": [
+     "El B",
+     "El A, porque entrega más joules",
+     "Son iguales"
+    ],
+    "r": {
+     "correcta": "El B"
+    },
+    "e": "A tiene 60 % y B tiene 80 %.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "keywords",
+    "p": "Sofi afirma que la energía que un motor no aprovecha desaparece. Corregila.",
+    "o": {
+     "ayuda": "Pensá en qué se nota al tocar un motor que trabajó."
+    },
+    "r": {
+     "grupos": [
+      [
+       "calor",
+       "ruido",
+       "térmic*",
+       "termic*"
+      ],
+      [
+       "no desaparece",
+       "transforma*",
+       "convierte",
+       "sale",
+       "ambiente",
+       "otra*"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "Sale al ambiente en otras formas, como calor.",
+    "n": "error"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "classify",
+    "p": "Clasificá cada fuente.",
+    "o": {
+     "elementos": [
+      "Uranio",
+      "Viento",
+      "Carbón mineral",
+      "Sol"
+     ],
+     "categorias": [
+      "Renovable",
+      "No renovable"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Sol": "Renovable",
+      "Carbón mineral": "No renovable",
+      "Viento": "Renovable",
+      "Uranio": "No renovable"
+     }
+    },
+    "e": "Se mira si se repone.",
+    "n": "recordar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "Un paraje necesita electricidad sobre todo de noche y quiere usar paneles. ¿Qué le falta prever a un plan que solo pone paneles?",
+    "o": [
+     "Un color distinto para los paneles",
+     "Cómo tener energía cuando no hay sol",
+     "Una turbina dentro de cada panel"
+    ],
+    "r": {
+     "correcta": "Cómo tener energía cuando no hay sol"
+    },
+    "e": "Hace falta almacenamiento o un respaldo.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "true_false",
+    "p": "Una central nuclear emite mucho dióxido de carbono mientras genera, y ese es su único problema.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "Casi no emite al generar, pero deja residuos radiactivos.",
+    "n": "error"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "ordering",
+    "p": "Ordená el viaje de la electricidad.",
+    "o": [
+     "Suba de tensión",
+     "Transporte por alta tensión",
+     "Generación en la central",
+     "Consumo en las casas",
+     "Baja de tensión"
+    ],
+    "r": {
+     "orden": [
+      "Generación en la central",
+      "Suba de tensión",
+      "Transporte por alta tensión",
+      "Baja de tensión",
+      "Consumo en las casas"
+     ]
+    },
+    "e": "Se sube antes de viajar y se baja antes de repartir.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "short_answer",
+    "p": "¿Cómo se llama el aparato que sube o baja la tensión eléctrica?",
+    "r": {
+     "acepta": [
+      "transformador",
+      "el transformador",
+      "un transformador"
+     ]
+    },
+    "e": "Es el transformador.",
+    "n": "recordar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multi_select",
+    "p": "¿Qué afirmaciones sobre la generación y el almacenamiento son correctas?",
+    "o": [
+     "El agua bombeada hacia arriba puede generar después",
+     "El panel solar necesita vapor",
+     "Una batería guarda energía química",
+     "El viento puede hacer girar una turbina",
+     "Almacenar no tiene ninguna pérdida ni límite"
+    ],
+    "r": {
+     "correctas": [
+      "El viento puede hacer girar una turbina",
+      "Una batería guarda energía química",
+      "El agua bombeada hacia arriba puede generar después"
+     ]
+    },
+    "e": "El panel no usa vapor y guardar tiene pérdidas y límites.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "keywords",
+    "p": "Explicá cómo una represa llega a producir electricidad.",
+    "o": {
+     "ayuda": "Seguí el recorrido del agua."
+    },
+    "r": {
+     "grupos": [
+      [
+       "cae",
+       "caída",
+       "caida",
+       "baja"
+      ],
+      [
+       "turbina"
+      ],
+      [
+       "generador"
+      ]
+     ],
+     "minimo": 3
+    },
+    "e": "El agua cae, hace girar la turbina y esta mueve el generador.",
+    "n": "aplicar"
+   }
+  ]
+ ],
+ "actualizar_preguntas": true
+}
