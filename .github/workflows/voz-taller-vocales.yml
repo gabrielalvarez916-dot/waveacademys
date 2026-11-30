@@ -23,7 +23,7 @@ jobs:
       - name: Generar audios con ElevenLabs
         env:
           ELEVEN_KEY: ${{ secrets.ELEVEN_KEY }}
-          ELEVEN_VOZ_ARG: ${{ vars.ELEVEN_VOZ_ARG }}
+          ELEVEN_VOZ_ARG: ${{ vars.ELEVEN_VOZ_ARG || '0LdgqX7HWxqwl7GGMBS4' }}
         run: python talleres/lectura/generar_audios.py
       - name: Guardar audios generados
         run: |
