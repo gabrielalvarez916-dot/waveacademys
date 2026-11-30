@@ -1,1 +1,2267 @@
-{"subject_id": "0b36ea19-5877-4077-a8bd-c62313d37658", "tema": 1, "practica": "Práctica general: racionales, decimales y recta numérica", "examen_titulo": "Nivel jefe: racionales, decimales y recta numérica", "niveles": {"1": {"objetivo": "Vas a reconocer a los racionales como cocientes de enteros, escribir un entero como fracción y encontrar fracciones equivalentes y la irreducible.", "vas_a_ver": ["Qué es un racional", "Por qué el denominador no es 0", "Fracciones equivalentes", "Simplificar hasta la irreducible"], "secciones": [{"etapa": 1, "titulo": "Qué es un racional", "bloques": [{"tipo": "definicion", "titulo": "Número racional", "texto": "Es todo número que se puede escribir como <b>cociente de dos enteros</b>: a/b, con b distinto de 0. El conjunto de los racionales se llama ℚ."}, {"tipo": "ejemplo", "titulo": "Ejemplos", "texto": "Cada uno es un cociente de enteros.", "items": ["3/4 es racional: es 3 dividido 4.", "−5/2 es racional: es −5 dividido 2.", "0,5 es racional: es 1/2.", "7 es racional: es 7/1."]}]}, {"etapa": 1, "titulo": "El denominador no puede ser 0", "bloques": [{"tipo": "parrafo", "texto": "Dividir por 0 no tiene resultado, por eso el denominador <b>nunca</b> puede ser 0."}, {"tipo": "importante", "titulo": "Idea clave", "texto": "a/b solo existe cuando b es distinto de 0."}]}, {"etapa": 2, "titulo": "Fracciones equivalentes", "bloques": [{"tipo": "definicion", "titulo": "Fracciones equivalentes", "texto": "Son fracciones que representan <b>el mismo número</b>. Se obtienen multiplicando o dividiendo numerador y denominador por el mismo número distinto de 0."}, {"tipo": "tabla", "titulo": "Equivalentes de 2/3", "columnas": ["Operación", "Resultado"], "filas": [["× 2", "4/6"], ["× 3", "6/9"], ["× 5", "10/15"]], "iguales": true}]}, {"etapa": 2, "titulo": "Simplificar", "bloques": [{"tipo": "parrafo", "texto": "Simplificar es dividir numerador y denominador por un <b>divisor común</b>. Cuando ya no se puede más, la fracción es <b>irreducible</b>."}, {"tipo": "ejemplo", "titulo": "Simplificar 12/18", "texto": "Buscamos el mayor divisor común.", "items": ["El mayor divisor común de 12 y 18 es 6.", "12 ÷ 6 = 2 y 18 ÷ 6 = 3.", "12/18 = 2/3, que es irreducible."]}]}], "ejemplo_completo": {"titulo": "Fracción irreducible", "planteo": "Simplificá 20/30 hasta que no se pueda más.", "pasos": ["El mayor divisor común de 20 y 30 es 10.", "20 ÷ 10 = 2 y 30 ÷ 10 = 3.", "Queda 2/3, que ya es irreducible."]}, "ejemplo_incompleto": {"titulo": "Entero como fracción", "planteo": "Completá.", "pasos": ["Todo entero se escribe como fracción con denominador ___ .", "El 9 es ___ / 1.", "Por eso los enteros también son racionales."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Escribí tres fracciones equivalentes a 3/5 y simplificá 18/24."}, "tip": {"titulo": "Lo mismo arriba y abajo", "texto": "Para obtener una equivalente, lo que le hacés al numerador se lo hacés también al denominador."}, "ojo": ["Sumar el mismo número arriba y abajo: 1/2 y 2/3 no son equivalentes.", "Poner un 0 en el denominador."], "resumen": [{"titulo": "Racional", "texto": "Cociente de dos enteros con denominador distinto de 0."}, {"titulo": "Equivalentes", "texto": "Mismo número, distinta escritura."}, {"titulo": "Irreducible", "texto": "No se puede simplificar más."}, {"titulo": "Entero", "texto": "Es racional: 7 = 7/1."}], "glosario": [{"palabra": "Racional", "significado": "Número que se escribe como cociente de enteros."}, {"palabra": "Numerador", "significado": "Número de arriba de la fracción."}, {"palabra": "Denominador", "significado": "Número de abajo de la fracción."}, {"palabra": "Irreducible", "significado": "Fracción que ya no se puede simplificar."}], "carpeta": ["¿Cuál es la fracción irreducible de 15/45?", "Escribí 8 como fracción con denominador 1.", "¿Qué número va en lugar del signo ? en 2/3 = ?/12?", "Un compañero dice que 1/2 y 2/3 son equivalentes porque sumó 1 arriba y abajo. ¿Tiene razón? Contestá sí o no."], "carpeta_nivel": ["aplicar", "aplicar", "aplicar", "error"], "respuestas_carpeta": [["1/3"], ["8/1"], ["8"], ["no", "No"]], "soluciones": {"incompleto": "1. 9.", "solo": "3/5 = 6/10 = 9/15 = 12/20. 18/24 = 3/4.", "carpeta": ["1/3.", "8/1.", "8.", "No: 1/2 = 2/4, y 2/3 es otro número."]}}, "2": {"objetivo": "Vas a pasar una fracción a decimal y un decimal a fracción, y a distinguir los decimales exactos de los periódicos.", "vas_a_ver": ["Dividir numerador por denominador", "Decimales exactos", "Decimales periódicos", "De decimal a fracción"], "secciones": [{"etapa": 1, "titulo": "De fracción a decimal", "bloques": [{"tipo": "definicion", "titulo": "Fracción a decimal", "texto": "Para pasar una fracción a decimal se <b>divide el numerador por el denominador</b>."}, {"tipo": "tabla", "titulo": "Ejemplos", "columnas": ["Fracción", "Cuenta", "Decimal"], "filas": [["1/2", "1 ÷ 2", "0,5"], ["3/4", "3 ÷ 4", "0,75"], ["1/3", "1 ÷ 3", "0,333…"], ["7/20", "7 ÷ 20", "0,35"]], "iguales": true}]}, {"etapa": 1, "titulo": "Exactos y periódicos", "bloques": [{"tipo": "parrafo", "texto": "Un decimal puede <b>terminar</b> (exacto) o <b>repetir una cifra o un grupo de cifras</b> para siempre (periódico). Se marca con un arco o puntos suspensivos."}, {"tipo": "importante", "titulo": "Idea clave", "texto": "Si el denominador de la irreducible tiene solo factores 2 y 5, el decimal es exacto. Si tiene otro factor, es periódico."}]}, {"etapa": 2, "titulo": "De decimal a fracción", "bloques": [{"tipo": "definicion", "titulo": "Decimal exacto a fracción", "texto": "Se escribe el número sin coma sobre una <b>potencia de 10</b> (10, 100, 1.000…) con tantos ceros como cifras decimales, y se simplifica."}, {"tipo": "ejemplo", "titulo": "Pasar 0,75 a fracción", "texto": "Dos cifras decimales: denominador 100.", "items": ["0,75 = 75/100.", "El mayor divisor común es 25.", "75/100 = 3/4."]}]}, {"etapa": 2, "titulo": "Periódicos a fracción", "bloques": [{"tipo": "parrafo", "texto": "Un periódico puro como 0,333… se pasa a fracción poniendo el período sobre tantos 9 como cifras tenga: 0,333… = 3/9 = 1/3."}]}], "ejemplo_completo": {"titulo": "De fracción a decimal", "planteo": "Pasá 7/8 a decimal.", "pasos": ["Se divide 7 ÷ 8.", "7 ÷ 8 = 0,875.", "7/8 = 0,875, un decimal exacto."]}, "ejemplo_incompleto": {"titulo": "De decimal a fracción", "planteo": "Completá.", "pasos": ["0,6 tiene una cifra decimal: denominador ___ .", "0,6 = 6/10 = ___ /5.", "Queda 3/5."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Pasá 5/8 y 2/9 a decimal, y 0,45 a fracción irreducible."}, "tip": {"titulo": "Mirá el denominador", "texto": "Antes de dividir, simplificá y mirá el denominador: si tiene un 3, un 7 o un 11, va a ser periódico."}, "ojo": ["Dividir el denominador por el numerador: 3/4 no es 4 ÷ 3.", "Creer que 0,333… termina: se repite siempre."], "resumen": [{"titulo": "Fracción a decimal", "texto": "Numerador dividido denominador."}, {"titulo": "Exacto", "texto": "Termina."}, {"titulo": "Periódico", "texto": "Repite cifras para siempre."}, {"titulo": "Decimal a fracción", "texto": "Sobre 10, 100, 1.000… y se simplifica."}], "glosario": [{"palabra": "Decimal exacto", "significado": "El que termina después de algunas cifras."}, {"palabra": "Periódico", "significado": "El que repite un grupo de cifras sin terminar."}, {"palabra": "Período", "significado": "Grupo de cifras que se repite."}, {"palabra": "Potencia de 10", "significado": "10, 100, 1.000…"}], "carpeta": ["¿Cuánto es 3/8 como decimal?", "¿A qué fracción irreducible equivale 0,6?", "¿Es 5/6 un decimal exacto o periódico? Escribí exacto o periódico.", "Un compañero pasó 3/4 a decimal como 1,33 porque hizo 4 ÷ 3. ¿Cuál es el decimal correcto?"], "carpeta_nivel": ["aplicar", "aplicar", "analizar", "error"], "respuestas_carpeta": [["0,375", "0.375"], ["3/5"], ["periodico", "periódico"], ["0,75", "0.75"]], "soluciones": {"incompleto": "10. 3.", "solo": "5/8 = 0,625. 2/9 = 0,222… 0,45 = 9/20.", "carpeta": ["0,375.", "3/5.", "Periódico: tiene un 3 en el denominador.", "0,75: hay que dividir 3 ÷ 4."]}}, "3": {"objetivo": "Vas a ubicar racionales en la recta numérica y a ordenarlos comparando fracciones y decimales.", "vas_a_ver": ["Ubicar un racional en la recta", "Comparar con igual denominador", "Comparar con distinto denominador", "Ordenar fracciones y decimales juntos"], "secciones": [{"etapa": 1, "titulo": "La recta numérica", "bloques": [{"tipo": "definicion", "titulo": "Recta numérica", "texto": "Es una recta donde cada punto es un número: los más chicos van a la izquierda y los más grandes, a la derecha."}, {"tipo": "ejemplo", "titulo": "Ubicar 3/4", "texto": "Entre 0 y 1.", "items": ["Se divide el segmento de 0 a 1 en 4 partes iguales.", "Se cuentan 3 partes desde el 0.", "Ahí está 3/4, a la derecha de 1/2 y a la izquierda de 1."]}]}, {"etapa": 1, "titulo": "Comparar fracciones", "bloques": [{"tipo": "parrafo", "texto": "Con <b>igual denominador</b> es mayor la de mayor numerador. Con <b>distinto denominador</b> conviene buscar fracciones equivalentes con el mismo denominador."}, {"tipo": "tabla", "titulo": "Comparar 2/3 y 3/4", "columnas": ["Paso", "Resultado"], "filas": [["Denominador común", "12"], ["2/3", "8/12"], ["3/4", "9/12"], ["Conclusión", "2/3 < 3/4"]], "iguales": true}]}, {"etapa": 2, "titulo": "Con decimales", "bloques": [{"tipo": "parrafo", "texto": "Para comparar una fracción con un decimal, se pasa uno al otro formato: 3/5 = 0,6, así que 3/5 es mayor que 0,55."}]}, {"etapa": 2, "titulo": "Los negativos", "bloques": [{"tipo": "importante", "titulo": "Idea clave", "texto": "En los negativos pasa al revés: entre −1/2 y −2/3, es mayor −1/2, porque está más cerca del cero."}]}], "ejemplo_completo": {"titulo": "Ordenar", "planteo": "Ordená de menor a mayor 1/2, 3/5 y 0,55.", "pasos": ["Todo a decimal: 0,5; 0,6; 0,55.", "Se comparan: 0,5 < 0,55 < 0,6.", "Orden: 1/2 < 0,55 < 3/5."]}, "ejemplo_incompleto": {"titulo": "Comparar", "planteo": "Completá.", "pasos": ["Para comparar 3/4 y 5/6 buscamos denominador común ___ .", "3/4 = 9/12 y 5/6 = ___ /12.", "Entonces 3/4 es menor que 5/6."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Ordená de menor a mayor −1/2, 0,3, 2/5 y −0,7."}, "tip": {"titulo": "Todo en la misma forma", "texto": "Para comparar, pasá todo a decimal o todo a fracciones con el mismo denominador."}, "ojo": ["Decir que 1/3 es mayor que 1/2 porque 3 es mayor que 2.", "Ordenar los negativos como si fueran positivos."], "resumen": [{"titulo": "Recta numérica", "texto": "Cada punto es un número; crecen hacia la derecha."}, {"titulo": "Igual denominador", "texto": "Gana el mayor numerador."}, {"titulo": "Distinto denominador", "texto": "Se buscan equivalentes."}, {"titulo": "Negativos", "texto": "Es mayor el que está más cerca del cero."}], "glosario": [{"palabra": "Recta numérica", "significado": "Recta donde se ubican los números."}, {"palabra": "Denominador común", "significado": "Denominador igual para dos o más fracciones."}, {"palabra": "Equivalente", "significado": "Que vale lo mismo."}, {"palabra": "Ordenar", "significado": "Poner de menor a mayor."}], "carpeta": ["¿Cuál es mayor, 2/3 o 3/4? Escribila.", "¿Cuántas partes iguales hay que hacer entre 0 y 1 para ubicar 5/8?", "Ordená de menor a mayor 0,5; 1/3 y 3/4. Escribí los tres separados por comas.", "Un compañero dice que −1/2 es menor que −2/3. ¿Tiene razón? Contestá sí o no."], "carpeta_nivel": ["aplicar", "aplicar", "aplicar", "error"], "respuestas_carpeta": [["3/4"], ["8", "ocho"], ["1/3,0,5,3/4", "1/3, 0,5, 3/4", "1/3 0,5 3/4"], ["no", "No"]], "soluciones": {"incompleto": "12. 10.", "solo": "−0,7 < −1/2 < 0,3 < 2/5.", "carpeta": ["3/4.", "8.", "1/3, 0,5, 3/4.", "No: −1/2 está más cerca del cero, es mayor."]}}, "4": {"objetivo": "Vas a explicar por qué entre dos racionales siempre hay otro y a encontrar racionales intermedios con el promedio.", "vas_a_ver": ["Entre dos racionales siempre hay otro", "El punto medio", "Infinitos racionales", "Comparar con los enteros"], "secciones": [{"etapa": 1, "titulo": "Densidad", "bloques": [{"tipo": "definicion", "titulo": "Densidad de los racionales", "texto": "Entre dos números racionales distintos <b>siempre hay otro racional</b>. Por eso se dice que los racionales son densos."}, {"tipo": "parrafo", "texto": "Con los enteros no pasa: entre 3 y 4 no hay ningún entero. Con los racionales, entre 3 y 4 hay 3,5, 3,25, 3,75…"}]}, {"etapa": 1, "titulo": "El punto medio", "bloques": [{"tipo": "definicion", "titulo": "Punto medio", "texto": "Para encontrar un racional entre a y b se calcula el <b>promedio</b>: (a + b) ÷ 2."}, {"tipo": "ejemplo", "titulo": "Un racional entre 1/2 y 3/4", "texto": "Se promedian.", "items": ["0,5 + 0,75 = 1,25.", "1,25 ÷ 2 = 0,625.", "0,625 = 5/8 está entre 1/2 y 3/4."]}]}, {"etapa": 2, "titulo": "Infinitos", "bloques": [{"tipo": "parrafo", "texto": "Si se repite el promedio una y otra vez, se encuentran más y más racionales entre los mismos dos números: hay <b>infinitos</b>."}]}, {"etapa": 2, "titulo": "Anterior y siguiente", "bloques": [{"tipo": "importante", "titulo": "Idea clave", "texto": "En los enteros cada número tiene un siguiente. En los racionales, no: entre un número y cualquier otro más grande siempre cabe uno más."}]}], "ejemplo_completo": {"titulo": "Un racional entre dos", "planteo": "Encontrá un racional entre 0,2 y 0,3.", "pasos": ["Se calcula el promedio: (0,2 + 0,3) ÷ 2.", "0,5 ÷ 2 = 0,25.", "0,25 está entre 0,2 y 0,3."]}, "ejemplo_incompleto": {"titulo": "Completá", "planteo": "Completá.", "pasos": ["Entre 2 y 3 el promedio es ___ .", "Entre 2 y 2,5 el promedio es ___ .", "Siempre se puede seguir: son infinitos."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Escribí tres racionales entre 1/3 y 1/2 y explicá cómo los encontraste."}, "tip": {"titulo": "Promedio", "texto": "Sumá los dos números y dividí por 2: siempre cae en el medio."}, "ojo": ["Decir que no hay números entre 0,1 y 0,2.", "Creer que el siguiente de 0,5 es 0,6: hay infinitos en el medio."], "resumen": [{"titulo": "Densidad", "texto": "Entre dos racionales siempre hay otro."}, {"titulo": "Punto medio", "texto": "(a + b) ÷ 2."}, {"titulo": "Infinitos", "texto": "Se pueden seguir encontrando sin parar."}, {"titulo": "Enteros", "texto": "Entre 3 y 4 no hay otro entero."}], "glosario": [{"palabra": "Denso", "significado": "Que siempre deja lugar a otro número en el medio."}, {"palabra": "Promedio", "significado": "Suma dividida por la cantidad de números."}, {"palabra": "Infinito", "significado": "Sin fin."}, {"palabra": "Intermedio", "significado": "Que está entre dos números."}], "carpeta": ["¿Cuál es el punto medio entre 1 y 2?", "¿Cuál es el punto medio entre 0,4 y 0,5?", "¿Cuántos racionales hay entre 0 y 1? Escribí pocos o infinitos.", "Un compañero dice que entre 0,1 y 0,2 no hay números. ¿Cuál puede ser uno que sí está?"], "carpeta_nivel": ["aplicar", "aplicar", "analizar", "error"], "respuestas_carpeta": [["1,5", "1.5", "3/2"], ["0,45", "0.45"], ["infinitos", "Infinitos"], ["0,15", "0.15", "0,12", "0,18"]], "soluciones": {"incompleto": "2,5. 2,25.", "solo": "Por ejemplo 0,35; 0,4 y 0,45.", "carpeta": ["1,5.", "0,45.", "Infinitos.", "Por ejemplo 0,15."]}}}, "act": {"1": [{"t": "multiple_choice", "p": "Una compañera escribió cuatro expresiones en el pizarrón y dijo que todas son números racionales. ¿Cuál de estas expresiones NO es un número racional?", "o": ["3/4", "−5/2", "7/0", "0,5"], "r": {"correcta": "7/0"}, "e": "El denominador no puede ser 0.", "n": "analizar"}, {"t": "short_answer", "p": "Para armar una receta, Lucas necesita simplificar la fracción 6/8 de un paquete de harina. Escribí 6/8 como fracción irreducible.", "o": {}, "r": {"acepta": ["3/4"]}, "e": "Se divide por 2 arriba y abajo.", "n": "aplicar"}, {"t": "fill_blank", "p": "Una pizza se corta en 20 porciones iguales y se quiere reemplazar 2/5 de la pizza por una fracción equivalente. Completá: 2/5 = ___/20", "o": [], "r": {"huecos": [["8"]]}, "e": "Se multiplica por 4 arriba y abajo.", "n": "aplicar"}], "2": [{"t": "matching", "p": "Uní cada fracción con su decimal.", "o": {"izquierda": ["1/2", "1/4", "3/5", "1/8"], "derecha": ["0,5", "0,25", "0,6", "0,125"]}, "r": {"pares": {"1/2": "0,5", "1/4": "0,25", "3/5": "0,6", "1/8": "0,125"}}, "e": "Se divide numerador por denominador.", "n": "aplicar"}, {"t": "classify", "p": "¿Decimal exacto o periódico?", "o": {"elementos": ["1/4", "1/3", "3/8", "2/3"], "categorias": ["Exacto", "Periódico"]}, "r": {"categorias": {"1/4": "Exacto", "1/3": "Periódico", "3/8": "Exacto", "2/3": "Periódico"}}, "e": "Si el denominador tiene solo factores 2 y 5, es exacto.", "n": "analizar"}, {"t": "numeric", "p": "¿Cuál es el decimal de 7/20?", "o": {}, "r": {"acepta": [0.35]}, "e": "7 ÷ 20 = 0,35.", "n": "aplicar"}], "3": [{"t": "ordering", "p": "Ordená de menor a mayor.", "o": ["3/4", "1/2", "5/6", "2/3"], "r": {"orden": ["1/2", "2/3", "3/4", "5/6"]}, "e": "Con denominador 12: 6, 8, 9 y 10.", "n": "aplicar"}, {"t": "multiple_choice", "p": "En la recta numérica, Sofía ubicó 1/2 y 3/4 y quiere marcar un punto intermedio entre los dos. ¿Qué número puede marcar?", "o": ["2/5", "5/8", "4/5", "1/3"], "r": {"correcta": "5/8"}, "e": "5/8 = 0,625, entre 0,5 y 0,75.", "n": "aplicar"}, {"t": "true_false", "p": "Un compañero afirma: «−2/3 es mayor que −1/2, porque 2/3 es mayor que 1/2». ¿Es correcta su afirmación?", "o": ["Verdadero", "Falso"], "r": {"correcta": "Falso"}, "e": "−2/3 es aproximadamente −0,67 y −1/2 es −0,5: −2/3 está más a la izquierda.", "n": "analizar"}], "4": [{"t": "keywords", "p": "Explicá por qué entre dos racionales siempre hay otro.", "o": {"ayuda": "Escribí una frase."}, "r": {"grupos": [["promedio", "mitad", "punto medio", "sumar y dividir"], ["siempre", "infinit*", "otro"]], "minimo": 1}, "e": "Siempre se puede calcular el punto medio.", "n": "analizar"}, {"t": "numeric", "p": "¿Cuál es el punto medio entre 1/2 y 3/4? Escribilo como decimal.", "o": {}, "r": {"acepta": [0.625]}, "e": "(0,5 + 0,75) ÷ 2.", "n": "aplicar"}, {"t": "multi_select", "p": "¿Cuáles están entre 0,1 y 0,2?", "o": ["0,15", "0,12", "0,25", "0,19"], "r": {"correctas": ["0,15", "0,12", "0,19"]}, "e": "0,25 es mayor que 0,2.", "n": "aplicar"}], "5": [{"t": "multiple_choice", "p": "Relámpago. 4/8 es equivalente a…", "o": ["1/2", "1/4", "2/3"], "r": {"correcta": "1/2"}, "e": "Se divide por 4.", "tiempo": 20, "n": "recordar"}, {"t": "numeric", "p": "Relámpago. ¿Cuánto es 3/4 en decimal?", "o": {}, "r": {"acepta": [0.75]}, "e": "3 ÷ 4.", "tiempo": 20, "n": "recordar"}, {"t": "true_false", "p": "Relámpago. El denominador de una fracción puede ser 0.", "o": ["Verdadero", "Falso"], "r": {"correcta": "Falso"}, "e": "No se puede dividir por 0.", "tiempo": 15, "n": "recordar"}, {"t": "fill_blank", "p": "Relámpago. 1/2 = 0,___", "o": [], "r": {"huecos": [["5"]]}, "e": "1 ÷ 2.", "tiempo": 25, "n": "recordar"}]}, "examen": [[1, {"t": "multiple_choice", "p": "Una receta pide 2/3 de taza de leche y Marta quiere usar una medida equivalente. ¿Cuál de estas fracciones es equivalente a 2/3?", "o": ["4/6", "3/4", "5/6", "6/10"], "r": {"correcta": "4/6"}, "e": "Se multiplica por 2 arriba y abajo.", "n": "aplicar"}], [1, {"t": "true_false", "p": "Camila dice: «Todo número entero es un número racional, porque por ejemplo 7 se puede escribir como 7/1». ¿Es verdadero lo que dice?", "o": ["Verdadero", "Falso"], "r": {"correcta": "Verdadero"}, "e": "Por ejemplo 7 = 7/1.", "n": "analizar"}], [1, {"t": "short_answer", "p": "Un cocinero tiene 28/42 de un tanque lleno y quiere informarlo con la fracción más simple posible. Simplificá 28/42 hasta la fracción irreducible.", "o": {}, "r": {"acepta": ["2/3"]}, "e": "El mayor divisor común es 14.", "n": "aplicar"}], [2, {"t": "numeric", "p": "¿Cuál es el decimal de 9/25?", "o": {}, "r": {"acepta": [0.36]}, "e": "9 ÷ 25 = 0,36.", "n": "aplicar"}], [2, {"t": "classify", "p": "¿Decimal exacto o periódico?", "o": {"elementos": ["1/5", "5/6", "7/8", "4/9"], "categorias": ["Exacto", "Periódico"]}, "r": {"categorias": {"1/5": "Exacto", "5/6": "Periódico", "7/8": "Exacto", "4/9": "Periódico"}}, "e": "Solo los factores 2 y 5 dan decimales exactos.", "n": "analizar"}], [2, {"t": "keywords", "p": "Un compañero pasó 3/4 a decimal como 1,33. Explicá el error.", "o": {"ayuda": "Escribí una frase."}, "r": {"grupos": [["dividi*", "cuenta", "3 ÷ 4", "numerador"], ["denominador", "al reves", "al revés", "invirtió", "invirtio"]], "minimo": 1}, "e": "Hay que dividir el numerador por el denominador: 3 ÷ 4 = 0,75.", "n": "error"}], [3, {"t": "ordering", "p": "Ordená de menor a mayor.", "o": ["0,5", "1/3", "3/4", "0,6"], "r": {"orden": ["1/3", "0,5", "0,6", "3/4"]}, "e": "En decimales: 0,33; 0,5; 0,6; 0,75.", "n": "aplicar"}], [3, {"t": "multiple_choice", "p": "Cuatro termómetros marcan temperaturas bajo cero expresadas como fracciones de grado. ¿Cuál de estos números es el mayor?", "o": ["−1/2", "−2/3", "−3/4", "−1/3"], "r": {"correcta": "−1/3"}, "e": "Los negativos: es mayor el más cercano al cero.", "n": "analizar"}], [3, {"t": "fill_blank", "p": "Para ubicar 5/8 en la recta se divide el segmento de 0 a 1 en ___ partes iguales.", "o": [], "r": {"huecos": [["8"]]}, "e": "El denominador indica las partes.", "n": "aplicar"}], [4, {"t": "numeric", "p": "¿Cuál es el punto medio entre 1/4 y 1/2? Escribilo como decimal.", "o": {}, "r": {"acepta": [0.375]}, "e": "(0,25 + 0,5) ÷ 2.", "n": "aplicar"}], [4, {"t": "matching", "p": "Uní cada afirmación con lo que pasa.", "o": {"izquierda": ["Entre 3 y 4 hay…", "Entre 0,3 y 0,4 hay…", "Entre 1/2 y 1/2 hay…"], "derecha": ["Ningún entero", "Infinitos racionales", "Ningún número distinto"]}, "r": {"pares": {"Entre 3 y 4 hay…": "Ningún entero", "Entre 0,3 y 0,4 hay…": "Infinitos racionales", "Entre 1/2 y 1/2 hay…": "Ningún número distinto"}}, "e": "Los racionales son densos; los enteros no.", "n": "analizar"}], [4, {"t": "true_false", "p": "Una compañera dice: «Entre dos racionales distintos solo hay una cantidad limitada de racionales». ¿Es verdadero lo que dice?", "o": ["Verdadero", "Falso"], "r": {"correcta": "Falso"}, "e": "Hay infinitos.", "n": "error"}], [4, {"t": "multi_select", "p": "¿Cuáles de estos números están entre 1/3 y 1/2?", "o": ["0,4", "3/8", "0,6", "0,45"], "r": {"correctas": ["0,4", "3/8", "0,45"]}, "e": "0,6 es mayor que 1/2.", "n": "aplicar"}]]}
+{
+ "subject_id": "0b36ea19-5877-4077-a8bd-c62313d37658",
+ "tema": 1,
+ "practica": "Práctica general: racionales, decimales y recta numérica",
+ "examen_titulo": "Nivel jefe: racionales, decimales y recta numérica",
+ "niveles": {
+  "1": {
+   "objetivo": "Vas a reconocer a los racionales como cocientes de enteros, escribir un entero como fracción y encontrar fracciones equivalentes y la irreducible.",
+   "vas_a_ver": [
+    "Qué es un racional",
+    "Por qué el denominador no es 0",
+    "Fracciones equivalentes",
+    "Simplificar hasta la irreducible"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Qué es un racional",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Número racional",
+       "texto": "Es todo número que se puede escribir como <b>cociente de dos enteros</b>: a/b, con b distinto de 0. El conjunto de los racionales se llama ℚ."
+      },
+      {
+       "tipo": "ejemplo",
+       "titulo": "Ejemplos",
+       "texto": "Cada uno es un cociente de enteros.",
+       "items": [
+        "3/4 es racional: es 3 dividido 4.",
+        "−5/2 es racional: es −5 dividido 2.",
+        "0,5 es racional: es 1/2.",
+        "7 es racional: es 7/1."
+       ]
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "El denominador no puede ser 0",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Dividir por 0 no tiene resultado, por eso el denominador <b>nunca</b> puede ser 0."
+      },
+      {
+       "tipo": "importante",
+       "titulo": "Idea clave",
+       "texto": "a/b solo existe cuando b es distinto de 0."
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Fracciones equivalentes",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Fracciones equivalentes",
+       "texto": "Son fracciones que representan <b>el mismo número</b>. Se obtienen multiplicando o dividiendo numerador y denominador por el mismo número distinto de 0."
+      },
+      {
+       "tipo": "tabla",
+       "titulo": "Equivalentes de 2/3",
+       "columnas": [
+        "Operación",
+        "Resultado"
+       ],
+       "filas": [
+        [
+         "× 2",
+         "4/6"
+        ],
+        [
+         "× 3",
+         "6/9"
+        ],
+        [
+         "× 5",
+         "10/15"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Simplificar",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Simplificar es dividir numerador y denominador por un <b>divisor común</b>. Cuando ya no se puede más, la fracción es <b>irreducible</b>."
+      },
+      {
+       "tipo": "ejemplo",
+       "titulo": "Simplificar 12/18",
+       "texto": "Buscamos el mayor divisor común.",
+       "items": [
+        "El mayor divisor común de 12 y 18 es 6.",
+        "12 ÷ 6 = 2 y 18 ÷ 6 = 3.",
+        "12/18 = 2/3, que es irreducible."
+       ]
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "Fracción irreducible",
+    "planteo": "Simplificá 20/30 hasta que no se pueda más.",
+    "pasos": [
+     "El mayor divisor común de 20 y 30 es 10.",
+     "20 ÷ 10 = 2 y 30 ÷ 10 = 3.",
+     "Queda 2/3, que ya es irreducible."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Entero como fracción",
+    "planteo": "Completá.",
+    "pasos": [
+     "Todo entero se escribe como fracción con denominador ___ .",
+     "El 9 es ___ / 1.",
+     "Por eso los enteros también son racionales."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Escribí tres fracciones equivalentes a 3/5 y simplificá 18/24."
+   },
+   "tip": {
+    "titulo": "Lo mismo arriba y abajo",
+    "texto": "Para obtener una equivalente, lo que le hacés al numerador se lo hacés también al denominador."
+   },
+   "ojo": [
+    "Sumar el mismo número arriba y abajo: 1/2 y 2/3 no son equivalentes.",
+    "Poner un 0 en el denominador."
+   ],
+   "resumen": [
+    {
+     "titulo": "Racional",
+     "texto": "Cociente de dos enteros con denominador distinto de 0."
+    },
+    {
+     "titulo": "Equivalentes",
+     "texto": "Mismo número, distinta escritura."
+    },
+    {
+     "titulo": "Irreducible",
+     "texto": "No se puede simplificar más."
+    },
+    {
+     "titulo": "Entero",
+     "texto": "Es racional: 7 = 7/1."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Racional",
+     "significado": "Número que se escribe como cociente de enteros."
+    },
+    {
+     "palabra": "Numerador",
+     "significado": "Número de arriba de la fracción."
+    },
+    {
+     "palabra": "Denominador",
+     "significado": "Número de abajo de la fracción."
+    },
+    {
+     "palabra": "Irreducible",
+     "significado": "Fracción que ya no se puede simplificar."
+    }
+   ],
+   "carpeta": [
+    "¿Cuál es la fracción irreducible de 15/45?",
+    "Escribí 8 como fracción con denominador 1.",
+    "¿Qué número va en lugar del signo ? en 2/3 = ?/12?",
+    "Un compañero dice que 1/2 y 2/3 son equivalentes porque sumó 1 arriba y abajo. ¿Tiene razón? Contestá sí o no."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "aplicar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "1/3"
+    ],
+    [
+     "8/1"
+    ],
+    [
+     "8"
+    ],
+    [
+     "no",
+     "No"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "1. 9.",
+    "solo": "3/5 = 6/10 = 9/15 = 12/20. 18/24 = 3/4.",
+    "carpeta": [
+     "1/3.",
+     "8/1.",
+     "8.",
+     "No: 1/2 = 2/4, y 2/3 es otro número."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Qué número es racional",
+      "ejemplo": {
+       "motor": "recorrido",
+       "p": {
+        "items": [
+         {
+          "nombre": "¿Es un número racional?",
+          "ficha": "🔎",
+          "est": [
+           [
+            "Escribirlo",
+            "✍️",
+            "se intenta escribirlo como un entero sobre otro entero: −2,5 es −5 sobre 2",
+            "un cociente de enteros"
+           ],
+           [
+            "Mirar abajo",
+            "🚦",
+            "se revisa que el denominador no sea 0: acá es 2",
+            "una división posible"
+           ],
+           [
+            "Decidir",
+            "✅",
+            "como cumple las dos condiciones, −2,5 pertenece a los racionales",
+            "un número racional"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿Cada expresión es un número racional?",
+        "items": [
+         [
+          "9 sobre 1",
+          0
+         ],
+         [
+          "0 sobre 4",
+          0
+         ],
+         [
+          "−7 sobre 3",
+          0
+         ],
+         [
+          "6 sobre 0",
+          1
+         ],
+         [
+          "−1 sobre 0",
+          1
+         ],
+         [
+          "1,2",
+          0
+         ]
+        ],
+        "cajas": [
+         "Es racional",
+         "No se puede calcular"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Número racional",
+        "texto": "Un número racional es todo número que se puede escribir como una división entre dos enteros, siempre que el número de abajo no sea cero."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Los enteros también entran en este grupo, porque alcanza con ponerles un 1 debajo. El cero puede estar arriba, pero nunca abajo: repartir en cero partes no tiene resultado."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "El conjunto de los racionales se escribe ℚ.",
+         "−6 = −6/1, así que es racional.",
+         "0/9 vale 0; en cambio 9/0 no existe."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Fracciones equivalentes",
+      "ejemplo": {
+       "motor": "fracciones",
+       "p": {
+        "modo": "equivalentes"
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní las fracciones que valen lo mismo.",
+        "items": [
+         {
+          "pares": [
+           [
+            "1/2",
+            "7/14"
+           ],
+           [
+            "2/5",
+            "8/20"
+           ],
+           [
+            "3/7",
+            "9/21"
+           ],
+           [
+            "5/6",
+            "25/30"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "4/9",
+            "12/27"
+           ],
+           [
+            "1/3",
+            "6/18"
+           ],
+           [
+            "7/8",
+            "14/16"
+           ],
+           [
+            "3/5",
+            "18/30"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Equivalentes",
+        "texto": "Dos fracciones son equivalentes cuando representan el mismo número, aunque estén escritas con numeradores y denominadores distintos."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Se consiguen multiplicando o dividiendo las dos partes de la fracción por un mismo número que no sea cero. Si se cambia solo una de las dos, o si se les suma algo, el valor cambia."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Multiplicar por 7: 2/7 pasa a 14/49.",
+         "Dividir por 5: 35/45 pasa a 7/9.",
+         "Sumar 1 arriba y abajo no sirve."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "La fracción irreducible",
+      "ejemplo": {
+       "motor": "explorador2",
+       "p": {
+        "modo": "mcd"
+       }
+      },
+      "ejercicio": {
+       "motor": "fracciones_x",
+       "p": {
+        "modo": "irreducible"
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Irreducible",
+        "texto": "Una fracción es irreducible cuando el numerador y el denominador ya no tienen ningún divisor en común aparte del número uno."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Para llegar de una sola vez conviene usar el máximo común divisor de los dos números. También se puede ir de a pasos, dividiendo por divisores chicos hasta que no quede ninguno compartido."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "42/56: el mayor divisor común es 14.",
+         "Queda 3/4, que no se puede achicar más.",
+         "Simplificar no cambia el valor."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Racional",
+      "definicion": "Un número es racional si se puede escribir como un entero dividido por otro entero distinto de cero.",
+      "ejemplo": "−8 = −8/1"
+     },
+     {
+      "concepto": "Equivalencia",
+      "definicion": "Para obtener una fracción equivalente se multiplican o dividen las dos partes por el mismo número no nulo.",
+      "ejemplo": "2/7 = 14/49"
+     },
+     {
+      "concepto": "Irreducible",
+      "definicion": "Se llega a la fracción irreducible dividiendo numerador y denominador por su máximo común divisor.",
+      "ejemplo": "42/56 = 3/4"
+     },
+     {
+      "concepto": "Enteros",
+      "definicion": "Todos los números enteros son racionales porque se pueden escribir con un uno como denominador.",
+      "ejemplo": "12 = 12/1"
+     }
+    ]
+   }
+  },
+  "2": {
+   "objetivo": "Vas a pasar una fracción a decimal y un decimal a fracción, y a distinguir los decimales exactos de los periódicos.",
+   "vas_a_ver": [
+    "Dividir numerador por denominador",
+    "Decimales exactos",
+    "Decimales periódicos",
+    "De decimal a fracción"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "De fracción a decimal",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Fracción a decimal",
+       "texto": "Para pasar una fracción a decimal se <b>divide el numerador por el denominador</b>."
+      },
+      {
+       "tipo": "tabla",
+       "titulo": "Ejemplos",
+       "columnas": [
+        "Fracción",
+        "Cuenta",
+        "Decimal"
+       ],
+       "filas": [
+        [
+         "1/2",
+         "1 ÷ 2",
+         "0,5"
+        ],
+        [
+         "3/4",
+         "3 ÷ 4",
+         "0,75"
+        ],
+        [
+         "1/3",
+         "1 ÷ 3",
+         "0,333…"
+        ],
+        [
+         "7/20",
+         "7 ÷ 20",
+         "0,35"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Exactos y periódicos",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Un decimal puede <b>terminar</b> (exacto) o <b>repetir una cifra o un grupo de cifras</b> para siempre (periódico). Se marca con un arco o puntos suspensivos."
+      },
+      {
+       "tipo": "importante",
+       "titulo": "Idea clave",
+       "texto": "Si el denominador de la irreducible tiene solo factores 2 y 5, el decimal es exacto. Si tiene otro factor, es periódico."
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "De decimal a fracción",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Decimal exacto a fracción",
+       "texto": "Se escribe el número sin coma sobre una <b>potencia de 10</b> (10, 100, 1.000…) con tantos ceros como cifras decimales, y se simplifica."
+      },
+      {
+       "tipo": "ejemplo",
+       "titulo": "Pasar 0,75 a fracción",
+       "texto": "Dos cifras decimales: denominador 100.",
+       "items": [
+        "0,75 = 75/100.",
+        "El mayor divisor común es 25.",
+        "75/100 = 3/4."
+       ]
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Periódicos a fracción",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Un periódico puro como 0,333… se pasa a fracción poniendo el período sobre tantos 9 como cifras tenga: 0,333… = 3/9 = 1/3."
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "De fracción a decimal",
+    "planteo": "Pasá 7/8 a decimal.",
+    "pasos": [
+     "Se divide 7 ÷ 8.",
+     "7 ÷ 8 = 0,875.",
+     "7/8 = 0,875, un decimal exacto."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "De decimal a fracción",
+    "planteo": "Completá.",
+    "pasos": [
+     "0,6 tiene una cifra decimal: denominador ___ .",
+     "0,6 = 6/10 = ___ /5.",
+     "Queda 3/5."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Pasá 5/8 y 2/9 a decimal, y 0,45 a fracción irreducible."
+   },
+   "tip": {
+    "titulo": "Mirá el denominador",
+    "texto": "Antes de dividir, simplificá y mirá el denominador: si tiene un 3, un 7 o un 11, va a ser periódico."
+   },
+   "ojo": [
+    "Dividir el denominador por el numerador: 3/4 no es 4 ÷ 3.",
+    "Creer que 0,333… termina: se repite siempre."
+   ],
+   "resumen": [
+    {
+     "titulo": "Fracción a decimal",
+     "texto": "Numerador dividido denominador."
+    },
+    {
+     "titulo": "Exacto",
+     "texto": "Termina."
+    },
+    {
+     "titulo": "Periódico",
+     "texto": "Repite cifras para siempre."
+    },
+    {
+     "titulo": "Decimal a fracción",
+     "texto": "Sobre 10, 100, 1.000… y se simplifica."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Decimal exacto",
+     "significado": "El que termina después de algunas cifras."
+    },
+    {
+     "palabra": "Periódico",
+     "significado": "El que repite un grupo de cifras sin terminar."
+    },
+    {
+     "palabra": "Período",
+     "significado": "Grupo de cifras que se repite."
+    },
+    {
+     "palabra": "Potencia de 10",
+     "significado": "10, 100, 1.000…"
+    }
+   ],
+   "carpeta": [
+    "¿Cuánto es 3/8 como decimal?",
+    "¿A qué fracción irreducible equivale 0,6?",
+    "¿Es 5/6 un decimal exacto o periódico? Escribí exacto o periódico.",
+    "Un compañero pasó 3/4 a decimal como 1,33 porque hizo 4 ÷ 3. ¿Cuál es el decimal correcto?"
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "0,375",
+     "0.375"
+    ],
+    [
+     "3/5"
+    ],
+    [
+     "periodico",
+     "periódico"
+    ],
+    [
+     "0,75",
+     "0.75"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "10. 3.",
+    "solo": "5/8 = 0,625. 2/9 = 0,222… 0,45 = 9/20.",
+    "carpeta": [
+     "0,375.",
+     "3/5.",
+     "Periódico: tiene un 3 en el denominador.",
+     "0,75: hay que dividir 3 ÷ 4."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "De fracción a decimal",
+      "ejemplo": {
+       "motor": "periodo",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada fracción con su decimal.",
+        "items": [
+         {
+          "pares": [
+           [
+            "1/8",
+            "0,125"
+           ],
+           [
+            "7/25",
+            "0,28"
+           ],
+           [
+            "11/20",
+            "0,55"
+           ],
+           [
+            "9/4",
+            "2,25"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "3/5",
+            "0,6"
+           ],
+           [
+            "13/50",
+            "0,26"
+           ],
+           [
+            "5/4",
+            "1,25"
+           ],
+           [
+            "3/16",
+            "0,1875"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "La raya es una división",
+        "texto": "Para pasar una fracción a número decimal se hace la división del numerador por el denominador y se sigue después de la coma."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Cuando el numerador es más chico que el denominador, el resultado empieza con cero coma. La cuenta puede cerrarse con resto cero, o puede volver a aparecer un resto que ya había salido."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "7/25 es 7 ÷ 25 = 0,28.",
+         "9/4 es 9 ÷ 4 = 2,25.",
+         "El orden importa: no es 25 ÷ 7."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Exactos y periódicos",
+      "ejemplo": {
+       "motor": "decimales",
+       "p": {
+        "modo": "cual"
+       }
+      },
+      "ejercicio": {
+       "motor": "decimal_tipo",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Dos clases de decimales",
+        "texto": "Un decimal exacto tiene una cantidad limitada de cifras después de la coma, y uno periódico repite una cifra o un grupo para siempre."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Se puede saber cuál saldrá sin dividir. Primero se simplifica la fracción y después se miran los factores primos del denominador: lo que decide es si aparecen números distintos de dos y cinco."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Solo 2 y 5 abajo: exacto, como 11/40.",
+         "Con 3, 7 u 11 abajo: periódico, como 4/11.",
+         "Puro: el período arranca después de la coma. Mixto: antes hay otras cifras."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "De decimal a fracción",
+      "ejemplo": {
+       "motor": "recorrido",
+       "p": {
+        "items": [
+         {
+          "nombre": "De 0,36 a una fracción",
+          "ficha": "🔁",
+          "est": [
+           [
+            "Sin coma",
+            "✂️",
+            "se escribe el número sin la coma: queda 36",
+            "el futuro numerador"
+           ],
+           [
+            "Potencia de 10",
+            "🔟",
+            "hay dos cifras decimales, así que abajo va 100",
+            "la fracción 36/100"
+           ],
+           [
+            "Simplificar",
+            "🧹",
+            "se dividen las dos partes por 4",
+            "la irreducible 9/25"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "decimales_x",
+       "p": {
+        "modo": "dec_frac"
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Volver a la fracción",
+        "texto": "Un decimal exacto se convierte en fracción escribiendo sus cifras sin coma sobre un uno seguido de tantos ceros como decimales tenga."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La fracción que queda conviene simplificarla antes de seguir. Si el decimal es periódico puro, el camino cambia: arriba va el período y abajo tantos nueves como cifras tenga ese período, y al final también se simplifica."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "0,048 = 48/1000 = 6/125.",
+         "0,777… = 7/9.",
+         "0,454545… = 45/99 = 5/11."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Pasaje",
+      "definicion": "Una fracción se transforma en decimal haciendo la división del numerador por el denominador, en ese orden.",
+      "ejemplo": "7/25 = 0,28"
+     },
+     {
+      "concepto": "Qué decimal sale",
+      "definicion": "Si el denominador de la irreducible solo tiene factores dos y cinco, el decimal obtenido es exacto.",
+      "ejemplo": "11/40 = 0,275"
+     },
+     {
+      "concepto": "Vuelta",
+      "definicion": "Un decimal exacto se escribe sobre diez, cien o mil según sus cifras decimales, y luego se simplifica.",
+      "ejemplo": "0,048 = 6/125"
+     },
+     {
+      "concepto": "Periódico puro",
+      "definicion": "Un periódico puro se escribe poniendo el período sobre tantos nueves como cifras tenga ese período.",
+      "ejemplo": "0,454545… = 5/11"
+     }
+    ]
+   }
+  },
+  "3": {
+   "objetivo": "Vas a ubicar racionales en la recta numérica y a ordenarlos comparando fracciones y decimales.",
+   "vas_a_ver": [
+    "Ubicar un racional en la recta",
+    "Comparar con igual denominador",
+    "Comparar con distinto denominador",
+    "Ordenar fracciones y decimales juntos"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "La recta numérica",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Recta numérica",
+       "texto": "Es una recta donde cada punto es un número: los más chicos van a la izquierda y los más grandes, a la derecha."
+      },
+      {
+       "tipo": "ejemplo",
+       "titulo": "Ubicar 3/4",
+       "texto": "Entre 0 y 1.",
+       "items": [
+        "Se divide el segmento de 0 a 1 en 4 partes iguales.",
+        "Se cuentan 3 partes desde el 0.",
+        "Ahí está 3/4, a la derecha de 1/2 y a la izquierda de 1."
+       ]
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Comparar fracciones",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Con <b>igual denominador</b> es mayor la de mayor numerador. Con <b>distinto denominador</b> conviene buscar fracciones equivalentes con el mismo denominador."
+      },
+      {
+       "tipo": "tabla",
+       "titulo": "Comparar 2/3 y 3/4",
+       "columnas": [
+        "Paso",
+        "Resultado"
+       ],
+       "filas": [
+        [
+         "Denominador común",
+         "12"
+        ],
+        [
+         "2/3",
+         "8/12"
+        ],
+        [
+         "3/4",
+         "9/12"
+        ],
+        [
+         "Conclusión",
+         "2/3 < 3/4"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Con decimales",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Para comparar una fracción con un decimal, se pasa uno al otro formato: 3/5 = 0,6, así que 3/5 es mayor que 0,55."
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Los negativos",
+     "bloques": [
+      {
+       "tipo": "importante",
+       "titulo": "Idea clave",
+       "texto": "En los negativos pasa al revés: entre −1/2 y −2/3, es mayor −1/2, porque está más cerca del cero."
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "Ordenar",
+    "planteo": "Ordená de menor a mayor 1/2, 3/5 y 0,55.",
+    "pasos": [
+     "Todo a decimal: 0,5; 0,6; 0,55.",
+     "Se comparan: 0,5 < 0,55 < 0,6.",
+     "Orden: 1/2 < 0,55 < 3/5."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Comparar",
+    "planteo": "Completá.",
+    "pasos": [
+     "Para comparar 3/4 y 5/6 buscamos denominador común ___ .",
+     "3/4 = 9/12 y 5/6 = ___ /12.",
+     "Entonces 3/4 es menor que 5/6."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Ordená de menor a mayor −1/2, 0,3, 2/5 y −0,7."
+   },
+   "tip": {
+    "titulo": "Todo en la misma forma",
+    "texto": "Para comparar, pasá todo a decimal o todo a fracciones con el mismo denominador."
+   },
+   "ojo": [
+    "Decir que 1/3 es mayor que 1/2 porque 3 es mayor que 2.",
+    "Ordenar los negativos como si fueran positivos."
+   ],
+   "resumen": [
+    {
+     "titulo": "Recta numérica",
+     "texto": "Cada punto es un número; crecen hacia la derecha."
+    },
+    {
+     "titulo": "Igual denominador",
+     "texto": "Gana el mayor numerador."
+    },
+    {
+     "titulo": "Distinto denominador",
+     "texto": "Se buscan equivalentes."
+    },
+    {
+     "titulo": "Negativos",
+     "texto": "Es mayor el que está más cerca del cero."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Recta numérica",
+     "significado": "Recta donde se ubican los números."
+    },
+    {
+     "palabra": "Denominador común",
+     "significado": "Denominador igual para dos o más fracciones."
+    },
+    {
+     "palabra": "Equivalente",
+     "significado": "Que vale lo mismo."
+    },
+    {
+     "palabra": "Ordenar",
+     "significado": "Poner de menor a mayor."
+    }
+   ],
+   "carpeta": [
+    "¿Cuál es mayor, 2/3 o 3/4? Escribila.",
+    "¿Cuántas partes iguales hay que hacer entre 0 y 1 para ubicar 5/8?",
+    "Ordená de menor a mayor 0,5; 1/3 y 3/4. Escribí los tres separados por comas.",
+    "Un compañero dice que −1/2 es menor que −2/3. ¿Tiene razón? Contestá sí o no."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "aplicar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "3/4"
+    ],
+    [
+     "8",
+     "ocho"
+    ],
+    [
+     "1/3,0,5,3/4",
+     "1/3, 0,5, 3/4",
+     "1/3 0,5 3/4"
+    ],
+    [
+     "no",
+     "No"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "12. 10.",
+    "solo": "−0,7 < −1/2 < 0,3 < 2/5.",
+    "carpeta": [
+     "3/4.",
+     "8.",
+     "1/3, 0,5, 3/4.",
+     "No: −1/2 está más cerca del cero, es mayor."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Ubicar en la recta",
+      "ejemplo": {
+       "motor": "fracciones",
+       "p": {
+        "modo": "recta"
+       }
+      },
+      "ejercicio": {
+       "motor": "fracciones_x",
+       "p": {
+        "modo": "recta"
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Cada número, un punto",
+        "texto": "En la recta numérica cada número racional ocupa un punto, y los valores aumentan siempre que se avanza de izquierda a derecha."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Para ubicar una fracción se parte cada unidad en tantos pedazos iguales como indica el denominador. Después se cuentan desde el cero los pedazos que indica el numerador, hacia el lado que marque el signo."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "7/4 está entre 1 y 2.",
+         "−2/5 está a la izquierda del 0.",
+         "Las divisiones tienen que ser iguales."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Comparar fracciones y decimales",
+      "ejemplo": {
+       "motor": "decimales",
+       "p": {
+        "modo": "comparar"
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar",
+       "p": {
+        "modo": "fracciones"
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Mismo formato",
+        "texto": "Para comparar dos racionales conviene escribirlos de la misma manera: los dos como decimales o los dos como fracciones de igual denominador."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Con igual denominador gana el numerador más grande. Con igual numerador gana el denominador más chico, porque las partes son mayores. En decimales se compara cifra por cifra, empezando por la parte entera."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "7/12 y 5/8 son 14/24 y 15/24.",
+         "4/9 es mayor que 4/11.",
+         "0,8 es mayor que 0,75."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Comparar negativos",
+      "ejemplo": {
+       "motor": "recta_explorar",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí el número mayor de cada grupo.",
+        "items": [
+         {
+          "cons": "−7/4, −1/4 y −1",
+          "ops": [
+           "−1/4",
+           "−7/4",
+           "−1"
+          ],
+          "ayuda": "¿Cuál queda más cerca del 0?"
+         },
+         {
+          "cons": "−2,5, −2,05 y −3",
+          "ops": [
+           "−2,05",
+           "−3",
+           "−2,5"
+          ],
+          "ayuda": "Imaginalos en la recta."
+         },
+         {
+          "cons": "−5/6, −1/2 y −2/3",
+          "ops": [
+           "−1/2",
+           "−5/6",
+           "−2/3"
+          ],
+          "ayuda": "Usá denominador 6."
+         },
+         {
+          "cons": "−0,9, −0,09 y −9",
+          "ops": [
+           "−0,09",
+           "−9",
+           "−0,9"
+          ],
+          "ayuda": "El menos alejado del 0 gana."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Debajo de cero",
+        "texto": "Entre dos números negativos es mayor el que está más cerca del cero, porque en la recta queda ubicado más hacia la derecha."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Esto sorprende porque el orden se da vuelta respecto de los positivos. Un número que parece grande, con el signo menos adelante, queda muy lejos hacia la izquierda y por eso vale menos."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "−1/5 es mayor que −4/5.",
+         "−2,05 es mayor que −2,5.",
+         "Todo negativo es menor que cualquier positivo."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Recta",
+      "definicion": "En la recta numérica un número es mayor que otro cuando su punto se encuentra ubicado más a la derecha.",
+      "ejemplo": "−2/5 < 1/10"
+     },
+     {
+      "concepto": "Comparación",
+      "definicion": "Para comparar fracciones con distinto denominador se buscan fracciones equivalentes que compartan un mismo denominador común.",
+      "ejemplo": "14/24 < 15/24"
+     },
+     {
+      "concepto": "Negativos",
+      "definicion": "Entre dos números negativos resulta mayor el que está más cerca del cero en la recta numérica.",
+      "ejemplo": "−1/5 > −4/5"
+     },
+     {
+      "concepto": "Partes iguales",
+      "definicion": "Para ubicar una fracción se divide cada unidad en tantas partes iguales como indica su denominador.",
+      "ejemplo": "7/4 está entre 1 y 2"
+     }
+    ]
+   }
+  },
+  "4": {
+   "objetivo": "Vas a explicar por qué entre dos racionales siempre hay otro y a encontrar racionales intermedios con el promedio.",
+   "vas_a_ver": [
+    "Entre dos racionales siempre hay otro",
+    "El punto medio",
+    "Infinitos racionales",
+    "Comparar con los enteros"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Densidad",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Densidad de los racionales",
+       "texto": "Entre dos números racionales distintos <b>siempre hay otro racional</b>. Por eso se dice que los racionales son densos."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Con los enteros no pasa: entre 3 y 4 no hay ningún entero. Con los racionales, entre 3 y 4 hay 3,5, 3,25, 3,75…"
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "El punto medio",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Punto medio",
+       "texto": "Para encontrar un racional entre a y b se calcula el <b>promedio</b>: (a + b) ÷ 2."
+      },
+      {
+       "tipo": "ejemplo",
+       "titulo": "Un racional entre 1/2 y 3/4",
+       "texto": "Se promedian.",
+       "items": [
+        "0,5 + 0,75 = 1,25.",
+        "1,25 ÷ 2 = 0,625.",
+        "0,625 = 5/8 está entre 1/2 y 3/4."
+       ]
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Infinitos",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Si se repite el promedio una y otra vez, se encuentran más y más racionales entre los mismos dos números: hay <b>infinitos</b>."
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Anterior y siguiente",
+     "bloques": [
+      {
+       "tipo": "importante",
+       "titulo": "Idea clave",
+       "texto": "En los enteros cada número tiene un siguiente. En los racionales, no: entre un número y cualquier otro más grande siempre cabe uno más."
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "Un racional entre dos",
+    "planteo": "Encontrá un racional entre 0,2 y 0,3.",
+    "pasos": [
+     "Se calcula el promedio: (0,2 + 0,3) ÷ 2.",
+     "0,5 ÷ 2 = 0,25.",
+     "0,25 está entre 0,2 y 0,3."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "Completá.",
+    "pasos": [
+     "Entre 2 y 3 el promedio es ___ .",
+     "Entre 2 y 2,5 el promedio es ___ .",
+     "Siempre se puede seguir: son infinitos."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Escribí tres racionales entre 1/3 y 1/2 y explicá cómo los encontraste."
+   },
+   "tip": {
+    "titulo": "Promedio",
+    "texto": "Sumá los dos números y dividí por 2: siempre cae en el medio."
+   },
+   "ojo": [
+    "Decir que no hay números entre 0,1 y 0,2.",
+    "Creer que el siguiente de 0,5 es 0,6: hay infinitos en el medio."
+   ],
+   "resumen": [
+    {
+     "titulo": "Densidad",
+     "texto": "Entre dos racionales siempre hay otro."
+    },
+    {
+     "titulo": "Punto medio",
+     "texto": "(a + b) ÷ 2."
+    },
+    {
+     "titulo": "Infinitos",
+     "texto": "Se pueden seguir encontrando sin parar."
+    },
+    {
+     "titulo": "Enteros",
+     "texto": "Entre 3 y 4 no hay otro entero."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Denso",
+     "significado": "Que siempre deja lugar a otro número en el medio."
+    },
+    {
+     "palabra": "Promedio",
+     "significado": "Suma dividida por la cantidad de números."
+    },
+    {
+     "palabra": "Infinito",
+     "significado": "Sin fin."
+    },
+    {
+     "palabra": "Intermedio",
+     "significado": "Que está entre dos números."
+    }
+   ],
+   "carpeta": [
+    "¿Cuál es el punto medio entre 1 y 2?",
+    "¿Cuál es el punto medio entre 0,4 y 0,5?",
+    "¿Cuántos racionales hay entre 0 y 1? Escribí pocos o infinitos.",
+    "Un compañero dice que entre 0,1 y 0,2 no hay números. ¿Cuál puede ser uno que sí está?"
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "1,5",
+     "1.5",
+     "3/2"
+    ],
+    [
+     "0,45",
+     "0.45"
+    ],
+    [
+     "infinitos",
+     "Infinitos"
+    ],
+    [
+     "0,15",
+     "0.15",
+     "0,12",
+     "0,18"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "2,5. 2,25.",
+    "solo": "Por ejemplo 0,35; 0,4 y 0,45.",
+    "carpeta": [
+     "1,5.",
+     "0,45.",
+     "Infinitos.",
+     "Por ejemplo 0,15."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Siempre hay uno en el medio",
+      "ejemplo": {
+       "motor": "fracciones",
+       "p": {
+        "modo": "entre"
+       }
+      },
+      "ejercicio": {
+       "motor": "fracciones_x",
+       "p": {
+        "modo": "entre"
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Densidad",
+        "texto": "Los racionales son densos: entre dos racionales distintos, por más cercanos que estén, siempre se puede encontrar otro número racional."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Cuando dos fracciones parecen vecinas, se las escribe con un denominador más grande y entre ellas se abre lugar. Con los enteros esto no ocurre, porque entre dos enteros consecutivos no hay ningún otro entero."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "3/7 y 4/7 son 6/14 y 8/14.",
+         "En el medio queda 7/14.",
+         "Entre 8 y 9 no hay enteros, pero sí racionales."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "El punto medio",
+      "ejemplo": {
+       "motor": "recorrido",
+       "p": {
+        "items": [
+         {
+          "nombre": "Un número entre 0,6 y 0,7",
+          "ficha": "🎯",
+          "est": [
+           [
+            "Sumar",
+            "➕",
+            "se suman los dos extremos: 0,6 más 0,7",
+            "la suma 1,3"
+           ],
+           [
+            "Dividir por 2",
+            "✂️",
+            "1,3 se reparte en dos partes iguales",
+            "el número 0,65"
+           ],
+           [
+            "Controlar",
+            "🔍",
+            "se verifica que sea mayor que 0,6 y menor que 0,7",
+            "un racional intermedio"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí el punto medio entre los dos números.",
+        "items": [
+         {
+          "cons": "Entre 2,4 y 3",
+          "ops": [
+           "2,7",
+           "2,6",
+           "5,4"
+          ],
+          "ayuda": "Sumá y dividí por 2."
+         },
+         {
+          "cons": "Entre 1/5 y 3/5",
+          "ops": [
+           "2/5",
+           "4/5",
+           "2/10"
+          ],
+          "ayuda": "Primero la suma, después la mitad."
+         },
+         {
+          "cons": "Entre −1 y 0",
+          "ops": [
+           "−0,5",
+           "0,5",
+           "−2"
+          ],
+          "ayuda": "El resultado también es negativo."
+         },
+         {
+          "cons": "Entre 0,2 y 0,25",
+          "ops": [
+           "0,225",
+           "0,23",
+           "0,45"
+          ],
+          "ayuda": "Podés escribir 0,20 y 0,25."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Promedio",
+        "texto": "El punto medio entre dos números es su promedio: se suman los dos y el resultado de esa suma se divide por dos."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Es una manera segura de fabricar un número intermedio, porque queda a la misma distancia de ambos extremos. Funciona igual con fracciones, con decimales y también con números negativos."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Entre 2,4 y 3: 5,4 ÷ 2 = 2,7.",
+         "Entre 1/5 y 3/5 queda 2/5.",
+         "Si el resultado cae afuera, hay un error de cuenta."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Infinitos y sin siguiente",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Acercándose a 2",
+          "cols": [
+           "Entre",
+           "Aparece"
+          ],
+          "filas": [
+           [
+            "2 y 3",
+            "2,5"
+           ],
+           [
+            "2 y 2,5",
+            "2,25"
+           ],
+           [
+            "2 y 2,25",
+            "2,125"
+           ],
+           [
+            "2 y 2,125",
+            "2,0625"
+           ]
+          ],
+          "cierre": "El proceso no se termina nunca."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿La frase es verdadera o falsa?",
+        "items": [
+         [
+          "Entre 0,3 y 0,4 hay infinitos racionales",
+          0
+         ],
+         [
+          "El racional que sigue a 2 es 2,1",
+          1
+         ],
+         [
+          "Entre 5 y 6 no hay enteros",
+          0
+         ],
+         [
+          "Entre 1/9 y 2/9 no entra ningún número",
+          1
+         ],
+         [
+          "El promedio queda entre los dos números",
+          0
+         ],
+         [
+          "A cierta altura ya no quedan intermedios",
+          1
+         ]
+        ],
+        "cajas": [
+         "Verdadera",
+         "Falsa"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Sin vecino inmediato",
+        "texto": "Como el punto medio se puede repetir todas las veces que se quiera, entre dos racionales distintos hay una cantidad infinita de racionales."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Por eso ningún racional tiene un siguiente. Cada vez que alguien propone el número que viene justo después, alcanza con promediarlo con el primero para encontrar otro que está todavía más cerca."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Después de 2 no está 2,1: antes viene 2,05.",
+         "Antes de 2,05 aparece 2,01.",
+         "Los enteros sí tienen siguiente: a 2 le sigue 3."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Densidad",
+      "definicion": "Entre dos números racionales distintos siempre existe por lo menos otro número racional ubicado entre ellos.",
+      "ejemplo": "3/7 < 7/14 < 4/7"
+     },
+     {
+      "concepto": "Punto medio",
+      "definicion": "El promedio de dos números se calcula sumándolos y dividiendo por dos, y siempre queda entre ellos.",
+      "ejemplo": "(2,4 + 3) ÷ 2 = 2,7"
+     },
+     {
+      "concepto": "Siguiente",
+      "definicion": "Ningún racional tiene un siguiente, porque siempre se puede encontrar otro que esté todavía más cerca.",
+      "ejemplo": "2 < 2,01 < 2,05"
+     },
+     {
+      "concepto": "Enteros y racionales",
+      "definicion": "Entre dos enteros consecutivos no hay otro entero, pero sí hay infinitos números racionales en ese tramo.",
+      "ejemplo": "8 < 8,5 < 9"
+     }
+    ]
+   }
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "multi_select",
+    "p": "[[chequeo]] Antes de armar una planilla de datos, Bruno revisa estas cinco expresiones. Marcá TODAS las que son números racionales.",
+    "o": [
+     "−9",
+     "11 sobre 4",
+     "8 sobre 0",
+     "2,75",
+     "5 sobre (3 − 3)"
+    ],
+    "r": {
+     "correctas": [
+      "11 sobre 4",
+      "−9",
+      "2,75"
+     ]
+    },
+    "e": "Las otras dos dividen por 0.",
+    "n": "analizar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] En una huerta, cada cantero está dibujado con muchas partes. Uní cada fracción grande con su forma irreducible.",
+    "o": {
+     "izquierda": [
+      "16/40",
+      "27/36",
+      "20/24",
+      "14/63"
+     ],
+     "derecha": [
+      "2/9",
+      "5/6",
+      "3/4",
+      "2/5"
+     ]
+    },
+    "r": {
+     "pares": {
+      "16/40": "2/5",
+      "27/36": "3/4",
+      "20/24": "5/6",
+      "14/63": "2/9"
+     }
+    },
+    "e": "Se divide por 8, 9, 4 y 7.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Dana buscó una fracción equivalente a 4/9 para comparar dos recetas. Tocá el paso que tiene el error.",
+    "o": {
+     "segmentos": [
+      "Quiero que el denominador sea 36",
+      "Para pasar de 9 a 36 multiplico por 4",
+      "Arriba sumo 4: 4 + 4 = 8",
+      "Entonces 4/9 = 8/36"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "Arriba también se multiplica por 4: 16/36.",
+    "n": "error"
+   },
+   {
+    "t": "short_answer",
+    "p": "En un club votaron 84 socios y 60 apoyaron la nueva cancha. Escribí la fracción irreducible de los que la apoyaron.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "5/7"
+     ]
+    },
+    "e": "El mayor divisor común de 60 y 84 es 12.",
+    "n": "aplicar"
+   }
+  ],
+  "2": [
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] Tres chicos pasaron 7/8 a número decimal para cargar un peso en una balanza. ¿Quién lo hizo bien?",
+    "o": [
+     "Nico: | hizo 7 ÷ 8 | 0,875",
+     "Iara: | hizo 8 ÷ 7 | 1,14",
+     "Sol: | puso 7 y 8 tras la coma | 0,78"
+    ],
+    "r": {
+     "correcta": "Nico: | hizo 7 ÷ 8 | 0,875"
+    },
+    "e": "Se divide el numerador por el denominador.",
+    "n": "error"
+   },
+   {
+    "t": "classify",
+    "p": "Sin hacer toda la división, mirá los denominadores y ubicá cada fracción según el decimal que va a dar.",
+    "o": {
+     "elementos": [
+      "2/11",
+      "9/16",
+      "5/12",
+      "13/25"
+     ],
+     "categorias": [
+      "Exacto",
+      "Periódico"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "9/16": "Exacto",
+      "13/25": "Exacto",
+      "2/11": "Periódico",
+      "5/12": "Periódico"
+     }
+    },
+    "e": "16 y 25 solo tienen factores 2 o 5; 11 y 12 tienen otros.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] Completá el camino para pasar 0,85 a fracción irreducible: 0,85 = 85/___ → se divide arriba y abajo por ___ → queda 17/___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "100"
+      ],
+      [
+       "5"
+      ],
+      [
+       "20"
+      ]
+     ]
+    },
+    "e": "Dos cifras decimales: abajo va 100.",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "En una carrera por postas, cada corredora hace 13/40 de la vuelta total. Para anotarlo en el reloj, escribí 13/40 como decimal.",
+    "o": {},
+    "r": {
+     "acepta": [
+      0.325
+     ]
+    },
+    "e": "13 ÷ 40 = 0,325.",
+    "n": "aplicar"
+   }
+  ],
+  "3": [
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Un termómetro de laboratorio registró cuatro temperaturas. Ordenalas de la más fría a la más cálida.",
+    "o": [
+     "−3,4",
+     "1/4",
+     "−1/2",
+     "−3,04"
+    ],
+    "r": {
+     "orden": [
+      "−3,4",
+      "−3,04",
+      "−1/2",
+      "1/4"
+     ]
+    },
+    "e": "Entre negativos, el más lejano del 0 es el menor.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Leo comparó 5/9 con 5/7 para ver quién caminó más. Tocá la línea que tiene el error.",
+    "o": {
+     "segmentos": [
+      "Las dos fracciones tienen 5 arriba",
+      "Los novenos son partes más chicas que los séptimos",
+      "Como 9 es más grande que 7, gana 5/9",
+      "Entonces caminó más quien hizo 5/9"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "Con igual numerador gana el denominador más chico: 5/7.",
+    "n": "error"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "Una regla de carpintería parte cada metro en 6 partes iguales. Si desde el 0 se cuentan 11 partes hacia la derecha, ¿entre qué números enteros queda la marca?",
+    "o": [
+     "Entre 2 y 3",
+     "Entre 0 y 1",
+     "Entre 11 y 12",
+     "Entre 1 y 2"
+    ],
+    "r": {
+     "correcta": "Entre 1 y 2"
+    },
+    "e": "11/6 es 1 entero y 5/6.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "Uní cada pareja de números con la que corresponde a «el mayor de los dos», pensando dónde caen en la recta.",
+    "o": {
+     "izquierda": [
+      "−5/8 y −3/8",
+      "0,45 y 2/5",
+      "−1,2 y −1,25",
+      "7/10 y 0,69"
+     ],
+     "derecha": [
+      "−1,2",
+      "7/10",
+      "−3/8",
+      "0,45"
+     ]
+    },
+    "r": {
+     "pares": {
+      "−5/8 y −3/8": "−3/8",
+      "0,45 y 2/5": "0,45",
+      "−1,2 y −1,25": "−1,2",
+      "7/10 y 0,69": "7/10"
+     }
+    },
+    "e": "El mayor es el que queda más a la derecha.",
+    "n": "analizar"
+   }
+  ],
+  "4": [
+   {
+    "t": "multi_select",
+    "p": "[[chequeo]] El ajuste de una balanza tiene que marcar un peso mayor que 4,2 y menor que 4,3. Marcá TODAS las lecturas que sirven.",
+    "o": [
+     "4,19",
+     "4,201",
+     "4,31",
+     "4,25",
+     "4,299"
+    ],
+    "r": {
+     "correctas": [
+      "4,25",
+      "4,201",
+      "4,299"
+     ]
+    },
+    "e": "Tienen que quedar entre 4,2 y 4,3.",
+    "n": "analizar"
+   },
+   {
+    "t": "numeric",
+    "p": "Dos marcas de un salto quedaron en 3,6 metros y 3,7 metros. El juez quiere marcar justo el punto medio. ¿Qué número marca?",
+    "o": {},
+    "r": {
+     "acepta": [
+      3.65
+     ]
+    },
+    "e": "(3,6 + 3,7) ÷ 2 = 3,65.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] Tres chicos buscaron un número entre 5/7 y 6/7. ¿Quién lo logró?",
+    "o": [
+     "Juli: | sumó los numeradores | 11/7",
+     "Abril: | dijo que no hay | ninguno",
+     "Teo: | usó 10/14 y 12/14 | 11/14"
+    ],
+    "r": {
+     "correcta": "Teo: | usó 10/14 y 12/14 | 11/14"
+    },
+    "e": "Al ampliar a catorceavos aparece lugar en el medio.",
+    "n": "error"
+   },
+   {
+    "t": "fill_blank",
+    "p": "Para encontrar un número entre 1,8 y 1,9, Mora los suma y le da ___ ; después divide por 2 y obtiene ___ .",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "3,7",
+       "3.7"
+      ],
+      [
+       "1,85",
+       "1.85"
+      ]
+     ]
+    },
+    "e": "1,8 + 1,9 = 3,7 y 3,7 ÷ 2 = 1,85.",
+    "n": "aplicar"
+   }
+  ],
+  "5": [
+   {
+    "t": "true_false",
+    "p": "Relámpago. −11 es un número racional.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Verdadero"
+    },
+    "e": "−11 = −11/1.",
+    "n": "recordar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] Relámpago. Completá: 3/20 = ___ /100 → en decimal es ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "15"
+      ],
+      [
+       "0,15",
+       "0.15"
+      ]
+     ]
+    },
+    "e": "3/20 = 15/100 = 0,15.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "Relámpago. ¿Cuál es mayor?",
+    "o": [
+     "−0,2",
+     "−1,5",
+     "−0,9"
+    ],
+    "r": {
+     "correcta": "−0,2"
+    },
+    "e": "Es el más cercano al 0.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Relámpago. Uní cada fracción con su irreducible.",
+    "o": {
+     "izquierda": [
+      "10/15",
+      "18/24",
+      "4/20",
+      "25/30"
+     ],
+     "derecha": [
+      "5/6",
+      "3/4",
+      "1/5",
+      "2/3"
+     ]
+    },
+    "r": {
+     "pares": {
+      "10/15": "2/3",
+      "18/24": "3/4",
+      "4/20": "1/5",
+      "25/30": "5/6"
+     }
+    },
+    "e": "Se simplifica cada una.",
+    "n": "aplicar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "Una panadería usa 30 de las 48 medialunas de una bandeja y quiere anunciarlo con la fracción más simple. ¿Cuál es esa fracción?",
+    "o": [
+     "15/24",
+     "8/5",
+     "5/8",
+     "3/5"
+    ],
+    "r": {
+     "correcta": "5/8"
+    },
+    "e": "Se divide por 6.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "true_false",
+    "p": "Franco afirma: «Cero sobre doce y doce sobre cero son el mismo número, porque usan los mismos dos números». ¿Es verdadero lo que afirma?",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "0/12 vale 0 y 12/0 no existe.",
+    "n": "error"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "short_answer",
+    "p": "Un plano de una plaza indica que 36/90 de la superficie es césped. Escribí esa fracción en su forma irreducible.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "2/5"
+     ]
+    },
+    "e": "Se divide por 18.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "classify",
+    "p": "Una app guarda solo números racionales. Ubicá cada expresión según si la app la puede guardar o no.",
+    "o": {
+     "elementos": [
+      "15 sobre 0",
+      "−13",
+      "4,6",
+      "0 sobre 7"
+     ],
+     "categorias": [
+      "La puede guardar",
+      "No la puede guardar"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "−13": "La puede guardar",
+      "0 sobre 7": "La puede guardar",
+      "15 sobre 0": "No la puede guardar",
+      "4,6": "La puede guardar"
+     }
+    },
+    "e": "No se puede dividir por 0.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "numeric",
+    "p": "En una encuesta, 17 de cada 20 personas reciclan en su casa. Escribí esa parte del total como número decimal.",
+    "o": {},
+    "r": {
+     "acepta": [
+      0.85
+     ]
+    },
+    "e": "17 ÷ 20 = 0,85.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "matching",
+    "p": "Una ferretería rotula sus piezas con fracciones y decimales. Uní cada fracción con el decimal que corresponde.",
+    "o": {
+     "izquierda": [
+      "3/8",
+      "1/9",
+      "7/5",
+      "9/20"
+     ],
+     "derecha": [
+      "0,45",
+      "1,4",
+      "0,111…",
+      "0,375"
+     ]
+    },
+    "r": {
+     "pares": {
+      "3/8": "0,375",
+      "1/9": "0,111…",
+      "7/5": "1,4",
+      "9/20": "0,45"
+     }
+    },
+    "e": "Cada una se obtiene dividiendo.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "Un compañero pasó 0,06 a fracción y escribió 6/10. ¿Cuál es la fracción irreducible correcta?",
+    "o": [
+     "3/500",
+     "3/50",
+     "3/5",
+     "6/10"
+    ],
+    "r": {
+     "correcta": "3/50"
+    },
+    "e": "Hay dos cifras decimales: 6/100 = 3/50.",
+    "n": "error"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "ordering",
+    "p": "Cuatro ciclistas anotaron cuánto se desviaron de la marca de largada, en metros. Ordená los valores de menor a mayor.",
+    "o": [
+     "0,6",
+     "−2,2",
+     "−2/3",
+     "1/5"
+    ],
+    "r": {
+     "orden": [
+      "−2,2",
+      "−2/3",
+      "1/5",
+      "0,6"
+     ]
+    },
+    "e": "Primero los negativos, del más lejano al más cercano al 0.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "fill_blank",
+    "p": "Para ubicar −7/3 en la recta, cada unidad se parte en ___ partes iguales y el punto queda entre los enteros −3 y ___ .",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "3"
+      ],
+      [
+       "−2",
+       "-2"
+      ]
+     ]
+    },
+    "e": "−7/3 es 2 enteros y 1/3 hacia la izquierda.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "En una competencia gana quien recorre más. Ana hizo 7/9 del circuito y Bautista hizo 3/4. ¿Quién recorrió más y por qué?",
+    "o": [
+     "Ana, porque 28/36 es más que 27/36",
+     "Bautista, porque 4 es menor que 9",
+     "Los dos recorrieron lo mismo",
+     "Ana, porque 7 es mayor que 3 sin mirar abajo"
+    ],
+    "r": {
+     "correcta": "Ana, porque 28/36 es más que 27/36"
+    },
+    "e": "Con denominador 36 se comparan los numeradores.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "numeric",
+    "p": "Una pieza debe medir justo el promedio entre 5,2 cm y 5,5 cm para que encaje. ¿Cuántos centímetros tiene que medir?",
+    "o": {},
+    "r": {
+     "acepta": [
+      5.35
+     ]
+    },
+    "e": "(5,2 + 5,5) ÷ 2 = 5,35.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "true_false",
+    "p": "Nahuel dice: «Entre 0,99 y 1 ya no queda lugar para ningún otro número racional». ¿Es verdadero lo que dice?",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "Por ejemplo, 0,995.",
+    "n": "error"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multi_select",
+    "p": "Un sensor se activa con valores que estén entre 2/5 y 3/5. Marcá todos los valores que lo activan.",
+    "o": [
+     "11/20",
+     "7/20",
+     "0,45",
+     "0,5",
+     "0,65"
+    ],
+    "r": {
+     "correctas": [
+      "0,5",
+      "0,45",
+      "11/20"
+     ]
+    },
+    "e": "Hay que quedar entre 0,4 y 0,6.",
+    "n": "aplicar"
+   }
+  ]
+ ],
+ "actualizar_preguntas": true
+}
