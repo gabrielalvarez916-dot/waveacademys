@@ -1,0 +1,34 @@
+name: Generar audios del taller de vocales (ElevenLabs)
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'talleres/lectura/vocales.html'
+      - 'talleres/lectura/generar_audios.py'
+      - '.github/workflows/voz-taller-vocales.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: voz-taller-vocales
+  cancel-in-progress: false
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Generar audios con ElevenLabs
+        env:
+          ELEVEN_KEY: ${{ secrets.ELEVEN_KEY }}
+          ELEVEN_VOZ_ARG: ${{ vars.ELEVEN_VOZ_ARG }}
+        run: python talleres/lectura/generar_audios.py
+      - name: Guardar audios generados
+        run: |
+          git config user.name "wave-bot"
+          git config user.email "wave-bot@users.noreply.github.com"
+          git add talleres/lectura/audio
+          git diff --cached --quiet || git commit -m "Add ElevenLabs vowel practice audio"
+          git push
