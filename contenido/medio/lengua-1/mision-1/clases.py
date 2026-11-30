@@ -65,7 +65,7 @@ N4 = [
   "voz": ["Contamos a los chicos del grado.", "1, 2, 3, 4, 5, 6.", "¡Son *6*! La lista tiene 6 nombres."]},
  {"t": "linea", "titulo": "LA LISTA EN ORDEN", "eventos": [{"fecha": "1", "txt": "ANA", "emoji": "👧"}, {"fecha": "2", "txt": "BRUNO", "emoji": "👦"}, {"fecha": "3", "txt": "LUCÍA", "emoji": "👧"}, {"fecha": "4", "txt": "MATEO", "emoji": "👦"}, {"fecha": "5", "txt": "SOFI", "emoji": "👧"}],
   "voz": ["Número 1: *ANA*, con A.", "Número 2: *BRUNO*, bru-no.", "Número 3: *LUCÍA*, con lll.", "Número 4: *MATEO*, con mmm.", "Número 5: *SOFI*, con sss."]},
- {"t": "orden", "titulo": "¿CÓMO VAN EN LA LISTA?", "items": [{"txt": "ANA", "emoji": "🅰️"}, {"txt": "MATEO", "emoji": "Ⓜ️"}, {"txt": "SOFI", "emoji": "🔤"}], "relato": [2, 0, 1],
+ {"t": "orden", "titulo": "¿CÓMO VAN EN LA LISTA?", "items": [{"txt": "ANA", "emoji": "🅰️"}, {"txt": "MATEO", "emoji": "Ⓜ️"}, {"txt": "SOFI", "emoji": "✏️"}], "relato": [2, 0, 1],
   "voz": ["Sofi, Ana y Mateo están mezclados.", "Los ordenamos por la *primera letra*.", "a… mmm… sss: ¡Ana, Mateo y Sofi!"]},
  {"t": "pregunta", "pregunta": "En la lista, ¿qué número tiene SOFI?", "opciones": ["1", "5", "6"], "correcta": 1,
   "voz": ["Ahora vos. Buscá a Sofi en la lista.", "¿Qué número tiene?", "¡El *5*!"]},

@@ -13,7 +13,7 @@ SOFI = {"nombre": "Sofi", "emoji": "👧"}
 N1 = [
  {"t": "historia", "personaje": SOFI, "lugar": "📚", "lineas": ["Hoy hay ronda de cuentos.", "La seño trae muchos libros.", "¿Cuál vamos a leer?"], "titulo": "CUENTOS", "sub": "que ya conocemos",
   "voz": ["¡Hoy hay *ronda de cuentos*!", "La seño trae muchos libros.", "¿Cuál vamos a leer?", "Hoy: *leer títulos de cuentos*."]},
- {"t": "zoom", "niveles": [{"emoji": "📕", "txt": "LA TAPA"}, {"emoji": "🔤", "txt": "EL TÍTULO"}, {"emoji": "👧", "txt": "CAPERUCITA ROJA"}],
+ {"t": "zoom", "niveles": [{"emoji": "📕", "txt": "LA TAPA"}, {"emoji": "✏️", "txt": "EL TÍTULO"}, {"emoji": "👧", "txt": "CAPERUCITA ROJA"}],
   "voz": ["Miramos la *tapa* del libro.", "Arriba, con letras grandes, está el *título*.", "Dice: *Caperucita Roja*."]},
  {"t": "bloques", "titulo": "TÍTULOS DE CUENTOS", "items": [{"cab": "CAPERUCITA ROJA", "txt": "una nena y un lobo"}, {"cab": "LOS TRES CHANCHITOS", "txt": "tres casitas"}, {"cab": "EL PATITO FEO", "txt": "un patito distinto"}],
   "voz": ["Leemos más títulos.", "*Caperucita Roja*: una nena y un lobo.", "*Los tres chanchitos*: tres casitas.", "*El patito feo*: un patito distinto."]},

@@ -16,7 +16,7 @@ E = [
  {"t": "linea", "titulo": "TU VIAJE: 30 MISIONES", "eventos": [
    {"fecha": "1", "txt": "Oraciones y letra cursiva", "emoji": "✍️"},
    {"fecha": "2", "txt": "Cuentos, poemas y fábulas", "emoji": "📚"},
-   {"fecha": "3", "txt": "Ortografía y palabras", "emoji": "🔤"},
+   {"fecha": "3", "txt": "Ortografía y palabras", "emoji": "✏️"},
    {"fecha": "4", "txt": "Cartas, recetas y noticias", "emoji": "📰"},
    {"fecha": "5", "txt": "Escribir un cuento", "emoji": "🖍️"}],
   "voz": ["Tu viaje tiene *30 misiones*. Primero, *oraciones*.", "Vas a leer *cuentos*, poemas y fábulas.", "Vas a escribir *sin errores*.", "Vas a conocer cartas, recetas y *noticias*.", "¡Y al final vas a *escribir un cuento*!"]},

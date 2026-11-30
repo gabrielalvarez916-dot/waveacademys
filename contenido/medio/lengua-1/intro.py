@@ -15,7 +15,7 @@ E = [
   "voz": ["Probemos. Las letras de Sofi se mezclaron.", "Las ordenamos: sss… o… fff… i.", "¡*SOFI*! ¡Ya sabés armar un nombre!"]},
  {"t": "linea", "titulo": "TU VIAJE: 30 MISIONES", "eventos": [
    {"fecha": "1", "txt": "Tu nombre y las vocales", "emoji": "🅰️"},
-   {"fecha": "2", "txt": "Las letras, una por una", "emoji": "🔤"},
+   {"fecha": "2", "txt": "Las letras, una por una", "emoji": "✏️"},
    {"fecha": "3", "txt": "Oraciones y poemas", "emoji": "🎵"},
    {"fecha": "4", "txt": "Carteles, mensajes y listas", "emoji": "🪧"},
    {"fecha": "5", "txt": "Escribir un cuento", "emoji": "📚"}],

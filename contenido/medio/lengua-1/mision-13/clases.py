@@ -13,7 +13,7 @@ SOFI = {"nombre": "Sofi", "emoji": "👧"}
 N1 = [
  {"t": "historia", "personaje": SOFI, "lugar": "📒", "lineas": ["¡Sofi completó su álbum!", "Tiene las 27 letras.", "Ahora las pone en orden."], "titulo": "EL ABECEDARIO", "sub": "en orden",
   "voz": ["¡Sofi completó su *álbum*!", "Tiene las *27 letras*.", "Ahora las pone en orden.", "Hoy: *el abecedario*."]},
- {"t": "definicion", "palabra": "Abecedario", "texto": "Todas las letras, siempre en el mismo orden", "emoji": "🔤",
+ {"t": "definicion", "palabra": "Abecedario", "texto": "Todas las letras, siempre en el mismo orden", "emoji": "✏️",
   "voz": ["El *abecedario* son todas las letras juntas.", "Van siempre en el *mismo orden*."]},
  {"t": "patron", "titulo": "¿QUÉ LETRA SIGUE?", "items": ["A", "B", "C", "D", "E"], "falta": 3, "regla": "Siempre el mismo orden",
   "voz": ["Mirá: la de *avión*, la de *barco*, la de *casa*…", "¿Cuál sigue?", "¡La de *dedo*!"]},
@@ -45,7 +45,7 @@ N3 = [
   "voz": ["La lista está desordenada.", "Primero *Ana*, la de avión. Después *Beto*, la de barco.", "Después *Sofi* y *Tomi*. ¡En orden!"]},
  {"t": "jefe", "jefe": {"nombre": "Monstruo Desorden", "emoji": "🌀"}, "preguntas": [{"p": "CARLA o PEPE, ¿quién va primero?", "r": "CARLA"}, {"p": "LUZ o DANI, ¿quién va primero?", "r": "DANI"}],
   "voz": ["¡Apareció el *Monstruo Desorden*!", "Ordenamos sus listas.", "Carla o Pepe: ¡primero *Carla*!", "Luz o Dani: ¡primero *Dani*! ¡Ganamos!"]},
- {"t": "consejo", "titulo": "MIRÁ EL ABECEDARIO", "texto": "Si dudás, buscá las letras", "emoji": "🔤",
+ {"t": "consejo", "titulo": "MIRÁ EL ABECEDARIO", "texto": "Si dudás, buscá las letras", "emoji": "✏️",
   "voz": ["Truco: si dudás, mirá el *abecedario*."]},
  {"t": "errores", "items": [{"mal": "MATEO antes que DANI", "bien": "DANI antes que MATEO"}],
   "voz": ["Cuidado con este error.", "La de *dedo* va antes: primero *Dani*."]},

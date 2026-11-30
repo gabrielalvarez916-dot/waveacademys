@@ -13,7 +13,7 @@ SOFI = {"nombre": "Sofi", "emoji": "👧"}
 N1 = [
  {"t": "historia", "personaje": SOFI, "lugar": "🏠", "lineas": ["Sofi escribe una carta.", "Es para su mamá y su papá.", "¡Usa dos letras nuevas!"], "titulo": "LA M Y LA P", "sub": "letras nuevas",
   "voz": ["Sofi escribe una *carta*.", "Es para su *mamá* y su *papá*.", "¡Necesita dos sonidos nuevos!", "Hoy los aprendemos *de a uno*."]},
- {"t": "zoom", "niveles": [{"emoji": "🔤", "txt": "M"}, {"emoji": "👄", "txt": "mmmm"}, {"emoji": "👩", "txt": "MAMÁ"}],
+ {"t": "zoom", "niveles": [{"emoji": "👄", "txt": "M"}, {"emoji": "👄", "txt": "mmmm"}, {"emoji": "👩", "txt": "MAMÁ"}],
   "voz": ["Esta es la primera letra nueva.", "Suena así: mmmm. Con los labios juntos.", "mmmm… como al principio de mamá."]},
  {"t": "fichas", "fichas": ["M", "A", "M", "Á"], "grande": "MAMÁ", "etiqueta": "M · A · M · Á",
   "voz": ["Leemos letra por letra: mmmm… a… mmmm… a.", "Ahora de a sílabas: ma… má.", "¡Todo junto: *MAMÁ*!"]},
