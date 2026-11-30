@@ -172,6 +172,79 @@
     });
   }
 
+
+  // ---------- Talleres de práctica ----------
+  var TALLERES = {
+    lectura: { titulo: 'Lectura y escritura', detalle: 'Práctica de lectura y escritura', frecuencia: '4 prácticas por semana · 10 minutos', reparto: '2 de lectura y 2 de escritura', color: '#287C70' },
+    matematica: { titulo: 'Matemática', detalle: 'Práctica y fluidez de cálculo', frecuencia: '2 prácticas por semana · 10 minutos', reparto: 'Cálculo y ejercitación', color: '#376EAA' },
+    ingles: { titulo: 'Inglés', detalle: 'Vocabulario y pronunciación', frecuencia: '2 prácticas por semana · 10 minutos', reparto: 'Escucha, pronunciación y escritura', color: '#A46B35' }
+  };
+
+  async function htmlTalleres() {
+    if (!estudianteId) return '';
+    var mats = await sb.from('student_subjects')
+      .select('subject_id, subjects!inner(id, name)')
+      .eq('student_id', estudianteId);
+    if (mats.error) throw mats.error;
+    var ids = (mats.data || []).map(function (x) { return x.subject_id; });
+    if (!ids.length) return '';
+    var rel = await sb.from('taller_materias')
+      .select('taller, subject_id')
+      .in('subject_id', ids);
+    if (rel.error) throw rel.error;
+    var nombres = {};
+    (mats.data || []).forEach(function (x) { if (x.subjects) nombres[x.subject_id] = x.subjects.name; });
+    var vistos = {};
+    (rel.data || []).forEach(function (x) {
+      if (!vistos[x.taller]) vistos[x.taller] = { subjectId: x.subject_id, materia: nombres[x.subject_id] || '' };
+    });
+    var orden = ['lectura', 'matematica', 'ingles'];
+    var tarjetas = orden.filter(function (k) { return !!vistos[k]; }).map(function (k) {
+      var t = TALLERES[k], v = vistos[k];
+      var icono = k === 'lectura' ? iconoMateria('Lengua') : iconoMateria(k === 'matematica' ? 'Matemática' : 'Inglés');
+      return '<a class="taller-card taller-' + k + '" href="#taller/' + k + '/' + v.subjectId + '" style="--taller-color:' + t.color + '">' +
+        '<div class="taller-card-ico">' + icono + '</div>' +
+        '<div class="taller-card-info"><h3>' + esc(t.titulo) + '</h3><p>' + esc(t.detalle) + '</p>' +
+        '<small>' + esc(t.frecuencia) + '</small></div><span class="taller-card-flecha" aria-hidden="true">›</span></a>';
+    });
+    if (!tarjetas.length) return '';
+    return '<section class="talleres-bloque"><h2>Talleres de práctica</h2><div class="talleres-grilla">' + tarjetas.join('') + '</div></section>';
+  }
+
+  async function vistaTaller(slug, subjectId) {
+    var t = TALLERES[slug];
+    if (!t) { vista.innerHTML = '<div class="vacio">Este taller no está disponible.</div>'; return; }
+    vista.innerHTML = '<div class="vacio">Cargando taller…</div>';
+    try {
+      var ses = await sb.auth.getSession();
+      var uid = ses.data.session.user.id;
+      var est = await sb.from('students').select('id').eq('profile_id', uid).maybeSingle();
+      if (est.error || !est.data) throw (est.error || new Error('Alumno no encontrado'));
+      estudianteId = est.data.id;
+      var q = await Promise.all([
+        sb.from('student_subjects').select('subjects(id, name)').eq('student_id', estudianteId).eq('subject_id', subjectId).maybeSingle(),
+        sb.from('taller_materias').select('taller').eq('taller', slug).eq('subject_id', subjectId).maybeSingle()
+      ]);
+      if (q[0].error) throw q[0].error;
+      if (q[1].error) throw q[1].error;
+      if (!q[0].data || !q[1].data) {
+        vista.innerHTML = '<div class="vacio">Este taller no corresponde a tus materias habilitadas.</div>';
+        return;
+      }
+      var materia = q[0].data.subjects && q[0].data.subjects.name || '';
+      vista.innerHTML = '<a class="taller-volver" href="#cursos">← Volver a mis cursos</a>' +
+        '<section class="taller-portada" style="--taller-color:' + t.color + '">' +
+        '<span class="taller-etiqueta">Taller de práctica</span><h1>' + esc(t.titulo) + '</h1>' +
+        '<p>' + esc(t.detalle) + '</p><div class="taller-datos"><span>' + esc(t.frecuencia) + '</span><span>' + esc(t.reparto) + '</span></div></section>' +
+        '<section class="taller-sin-contenido"><h2>Este taller todavía no tiene prácticas cargadas</h2>' +
+        '<p>Las actividades se van a vincular con los contenidos de <strong>' + esc(materia) + '</strong> para que puedas practicar lo que vas aprendiendo en tus lecciones.</p>' +
+        '</section>';
+    } catch (e) {
+      console.error('Taller', e);
+      vista.innerHTML = '<div class="vacio">No pudimos cargar este taller. Probá recargar la página.</div>';
+    }
+  }
+
   // ---------- Vistas ----------
   // ---------- Mi plan de hoy (trayectos Foco y Anticipación) ----------
   // Las tareas salen de la programación: lo de hoy + lo que quedó de días anteriores. Se tildan solas al avanzar.
@@ -286,6 +359,7 @@
         cont.innerHTML = '<div class="vacio">Todavía no tenés materias habilitadas.</div>';
         return;
       }
+      try { var th = await htmlTalleres(); if (th) cont.insertAdjacentHTML('beforebegin', th); } catch (e) { console.warn('Talleres', e); }
       var stE = elegirEstado;
       if (stE && (stE.oficios_disponibles > 0 || stE.trayectos_disponibles > 0)) {
         var tituloE = document.querySelector('.vista-titulo');
@@ -1076,6 +1150,11 @@
       var st = await estadoEleccion();
       if (st && st.pendiente) { location.hash = '#elegir'; return; }
       if (mi !== rutaId) return; // el alumno ya pidió otra pantalla mientras esta se resolvía
+    }
+    var mt = /^taller\/(lectura|matematica|ingles)\/([0-9a-f-]{36})$/i.exec(nombre);
+    if (mt) {
+      enlaces.forEach(function (a) { a.classList.toggle('activo', a.getAttribute('href') === '#cursos'); });
+      return vistaTaller(mt[1], mt[2]);
     }
     var m = /^materia\/([0-9a-f-]{36})(?:\/([0-9a-f-]{36}))?(?:\/([0-9a-f-]{36}))?$/i.exec(nombre);
     if (m) {
