@@ -106,7 +106,7 @@
     if (!cand.length) cand = estado.lista.filter(otroTipo);
     if (!cand.length) cand = base;
     function nota(x) {
-      return (estado.porTipo[x.tipo] || 0) * 1000 + (estado.vistos[x.id] || 0) * 100 + (ult && x.letra === ult.letra ? 10 : 0) + Math.random();
+      return (estado.vistos[x.id] || 0) * 1000 + (estado.porTipo[x.tipo] || 0) * 20 + (ult && x.letra === ult.letra ? 10 : 0) + Math.random();
     }
     var elegido = cand.map(function (x) { return [nota(x), x]; }).sort(function (a, b) { return a[0] - b[0]; })[0][1];
     estado.n++; estado.ultimo = elegido;
