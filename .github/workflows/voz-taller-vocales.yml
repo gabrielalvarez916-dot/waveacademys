@@ -3,7 +3,7 @@ on:
   push:
     branches: [main]
     paths:
-      - 'tools/medio/clase/practicas/lectura-leng1-vocales.html'
+      - 'practicas/lectura/leng1-vocales.html'
       - 'tools/medio/clase/practicas/generar_audios.py'
       - '.github/workflows/voz-taller-vocales.yml'
   workflow_dispatch:
@@ -29,6 +29,6 @@ jobs:
         run: |
           git config user.name "wave-bot"
           git config user.email "wave-bot@users.noreply.github.com"
-          git add tools/medio/clase/practicas/audio
+          git add practicas/lectura/audio
           git diff --cached --quiet || git commit -m "Add ElevenLabs vowel practice audio"
           git push
