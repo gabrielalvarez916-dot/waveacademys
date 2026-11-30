@@ -1,1 +1,2291 @@
-{"subject_id": "0b36ea19-5877-4077-a8bd-c62313d37658", "tema": 5, "practica": "Práctica general: porcentaje, aumentos y descuentos", "examen_titulo": "Nivel jefe: porcentaje, aumentos y descuentos", "niveles": {"1": {"objetivo": "Vas a calcular el porcentaje de una cantidad, a pasar entre porcentaje, fracción y decimal, y a averiguar qué porcentaje representa una parte del total.", "vas_a_ver": ["Qué es un porcentaje", "Calcular el porcentaje de una cantidad", "Pasar entre porcentaje, fracción y decimal", "Qué porcentaje es una parte del total"], "secciones": [{"etapa": 1, "titulo": "Qué es un porcentaje", "bloques": [{"tipo": "definicion", "titulo": "Porcentaje", "texto": "Un porcentaje es una razón con denominador 100: <b>p % = p / 100</b>. El 25 % es 25/100, que es 1/4 y es 0,25."}, {"tipo": "importante", "titulo": "Idea clave", "texto": "«Por ciento» quiere decir «por cada cien»."}]}, {"etapa": 1, "titulo": "Equivalencias", "bloques": [{"tipo": "tabla", "titulo": "Porcentaje, fracción y decimal", "columnas": ["Porcentaje", "Fracción", "Decimal"], "filas": [["50 %", "1/2", "0,5"], ["25 %", "1/4", "0,25"], ["10 %", "1/10", "0,1"], ["120 %", "6/5", "1,2"]], "iguales": true}]}, {"etapa": 2, "titulo": "Porcentaje de una cantidad", "bloques": [{"tipo": "ejemplo", "titulo": "Calcular el 25 % de 80", "texto": "Se multiplica la cantidad por el porcentaje en decimal.", "items": ["25 % = 0,25.", "80 × 0,25 = 20.", "El 25 % de 80 es 20."]}]}, {"etapa": 2, "titulo": "Qué porcentaje es", "bloques": [{"tipo": "ejemplo", "titulo": "¿Qué porcentaje es 30 de 120?", "texto": "Se divide la parte por el total.", "items": ["30 ÷ 120 = 0,25.", "0,25 = 25 %.", "30 es el 25 % de 120."]}]}], "ejemplo_completo": {"titulo": "Porcentaje de una cantidad", "planteo": "Calculá el 15 % de 200.", "pasos": ["15 % = 0,15.", "200 × 0,15 = 30.", "El 15 % de 200 es 30."]}, "ejemplo_incompleto": {"titulo": "Completá", "planteo": "Completá el 10 % de 50.", "pasos": ["10 % = 0,1.", "50 × 0,1 = ___ .", "El 10 % de 50 es 5."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Calculá el 20 % de 80 y el 120 % de 50, y explicá por qué el segundo da más que 50."}, "tip": {"titulo": "Parte sobre total", "texto": "Para saber qué porcentaje es una parte, dividí la parte por el total y pasá el resultado a porcentaje."}, "ojo": ["Multiplicar por 20 en lugar de por 0,20.", "Calcular el porcentaje sobre la parte y no sobre el total."], "resumen": [{"titulo": "Porcentaje", "texto": "Razón sobre 100."}, {"titulo": "p %", "texto": "Es p / 100."}, {"titulo": "De una cantidad", "texto": "Se multiplica por p / 100."}, {"titulo": "Qué porcentaje", "texto": "Parte ÷ total × 100."}], "glosario": [{"palabra": "Porcentaje", "significado": "Parte de cada cien."}, {"palabra": "Tanto por ciento", "significado": "Otro nombre del porcentaje."}, {"palabra": "Total", "significado": "Cantidad completa."}, {"palabra": "Parte", "significado": "Porción del total."}], "carpeta": ["¿Cuánto es el 25 % de 80?", "¿Cuánto es el 15 % de 200?", "¿Qué porcentaje es 30 de 120? Escribí solo el número.", "Un compañero calculó el 20 % de 80 como 80 × 20 = 1600. ¿Cuál es el resultado correcto?"], "carpeta_nivel": ["aplicar", "aplicar", "aplicar", "error"], "respuestas_carpeta": [["20"], ["30"], ["25"], ["16"]], "soluciones": {"incompleto": "20.", "solo": "20 % de 80 = 80 × 0,2 = 16. 120 % de 50 = 60, porque 120 % es más que el total.", "carpeta": ["20.", "30.", "25.", "16: 20 % es 0,2, no 20."]}}, "2": {"objetivo": "Vas a resolver aumentos y descuentos porcentuales con un factor, y a combinar aumentos y descuentos sucesivos sin sumar los porcentajes.", "vas_a_ver": ["Aumento y descuento con factor", "Calcular el precio final", "Aumentos y descuentos sucesivos", "Por qué no se suman los porcentajes"], "secciones": [{"etapa": 1, "titulo": "Factor de aumento y de descuento", "bloques": [{"tipo": "definicion", "titulo": "Factor", "texto": "Un aumento de <b>p %</b> multiplica por <b>1 + p/100</b>. Un descuento de <b>p %</b> multiplica por <b>1 − p/100</b>."}, {"tipo": "tabla", "titulo": "Factores", "columnas": ["Cambio", "Factor"], "filas": [["Aumento del 20 %", "1,2"], ["Descuento del 10 %", "0,9"], ["Aumento del 5 %", "1,05"], ["Descuento del 25 %", "0,75"]], "iguales": true}]}, {"etapa": 1, "titulo": "Precio final", "bloques": [{"tipo": "ejemplo", "titulo": "$1000 sube un 20 %", "texto": "Se multiplica por el factor.", "items": ["Factor de aumento: 1,2.", "1000 × 1,2 = 1200.", "El nuevo precio es $1200."]}]}, {"etapa": 2, "titulo": "Sucesivos", "bloques": [{"tipo": "ejemplo", "titulo": "$1000 sube 20 % y después baja 10 %", "texto": "Se aplica un factor tras otro.", "items": ["Primero: 1000 × 1,2 = 1200.", "Después: 1200 × 0,9 = 1080.", "Queda en $1080, no en $1100."]}]}, {"etapa": 2, "titulo": "No se suman", "bloques": [{"tipo": "parrafo", "texto": "Los porcentajes sucesivos <b>no se suman</b>: cada uno se calcula sobre un valor distinto. Subir 20 % y bajar 20 % deja el precio en 96, no en 100."}]}], "ejemplo_completo": {"titulo": "Descuento", "planteo": "Un precio de $1000 baja un 10 %. ¿Cuánto queda?", "pasos": ["Factor de descuento: 0,9.", "1000 × 0,9 = 900.", "Queda en $900."]}, "ejemplo_incompleto": {"titulo": "Completá", "planteo": "Completá el aumento del 5 % sobre 200.", "pasos": ["Factor: 1,05.", "200 × 1,05 = ___ .", "El nuevo valor es 210."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Un precio de 100 sube 20 % y después baja 20 %. Calculá el precio final y explicá por qué no vuelve a 100."}, "tip": {"titulo": "Un factor por vez", "texto": "En aumentos y descuentos sucesivos, multiplicá por un factor y después por el otro. No sumes los porcentajes."}, "ojo": ["Sumar o restar los porcentajes en cambios sucesivos.", "Usar 1,2 como si fuera 0,2 en un aumento."], "resumen": [{"titulo": "Aumento", "texto": "Se multiplica por 1 más p / 100."}, {"titulo": "Descuento", "texto": "Se multiplica por 1 menos p / 100."}, {"titulo": "Sucesivos", "texto": "Un factor tras otro."}, {"titulo": "Error típico", "texto": "Sumar los porcentajes."}], "glosario": [{"palabra": "Factor", "significado": "Número por el que se multiplica."}, {"palabra": "Aumento", "significado": "Sube el valor."}, {"palabra": "Descuento", "significado": "Baja el valor."}, {"palabra": "Sucesivo", "significado": "Que se aplica uno detrás de otro."}], "carpeta": ["Un precio de $1000 sube 20 %. ¿Cuál es el nuevo precio?", "Un precio de $1000 baja 10 %. ¿Cuánto queda?", "Un precio de $1000 sube 20 % y después baja 10 %. ¿Cuál es el precio final?", "Un compañero dijo que subir 20 % y después bajar 20 % deja el precio igual. Si el precio es 100, ¿cuánto queda realmente?"], "carpeta_nivel": ["aplicar", "aplicar", "aplicar", "error"], "respuestas_carpeta": [["1200"], ["900"], ["1080"], ["96"]], "soluciones": {"incompleto": "1200.", "solo": "100 × 1,2 = 120 y 120 × 0,8 = 96. No vuelve a 100 porque el 20 % de la bajada se calcula sobre 120.", "carpeta": ["1200.", "900.", "1080.", "96: el segundo porcentaje se calcula sobre otro valor."]}}, "3": {"objetivo": "Vas a calcular el interés simple, el monto final y a despejar cada dato de la fórmula, con tasas anuales.", "vas_a_ver": ["Qué es el interés simple", "La fórmula I = C · i · t", "El monto final", "Despejar un dato"], "secciones": [{"etapa": 1, "titulo": "Interés simple", "bloques": [{"tipo": "definicion", "titulo": "Interés simple", "texto": "Es la ganancia por prestar o depositar un capital. Se calcula siempre sobre el <b>capital inicial</b>: I = C · i · t."}, {"tipo": "importante", "titulo": "Idea clave", "texto": "En el interés simple el interés de cada año es el mismo."}]}, {"etapa": 1, "titulo": "Los datos", "bloques": [{"tipo": "tabla", "titulo": "Datos de la fórmula", "columnas": ["Letra", "Significa"], "filas": [["C", "Capital inicial"], ["i", "Tasa, en decimal"], ["t", "Tiempo, en años"], ["I", "Interés ganado"]], "iguales": true}]}, {"etapa": 2, "titulo": "Un ejemplo", "bloques": [{"tipo": "ejemplo", "titulo": "$10.000 al 5 % anual durante 3 años", "texto": "Se reemplazan los datos.", "items": ["i = 5 % = 0,05.", "I = 10.000 × 0,05 × 3 = 1500.", "El interés es $1500."]}]}, {"etapa": 2, "titulo": "Monto final", "bloques": [{"tipo": "ejemplo", "titulo": "Monto después de 3 años", "texto": "El monto es el capital más el interés.", "items": ["M = C + I.", "M = 10.000 + 1500.", "El monto es $11.500."]}]}], "ejemplo_completo": {"titulo": "Calcular el interés", "planteo": "$10.000 al 5 % anual por 1 año. ¿Cuál es el interés?", "pasos": ["i = 0,05.", "I = 10.000 × 0,05 × 1 = 500.", "El interés es $500."]}, "ejemplo_incompleto": {"titulo": "Completá", "planteo": "Completá el interés de $2000 al 10 % durante 2 años.", "pasos": ["i = 0,10.", "I = 2000 × 0,10 × 2 = ___ .", "El interés es $400."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Calculá el interés y el monto de $5000 al 4 % anual durante 3 años."}, "tip": {"titulo": "Tasa en decimal", "texto": "Antes de calcular, pasá la tasa a decimal: 5 % es 0,05. Si usás 5, el interés da 100 veces más."}, "ojo": ["Usar la tasa como 5 y no como 0,05.", "Calcular el interés sobre el monto y no sobre el capital."], "resumen": [{"titulo": "Fórmula", "texto": "I = C · i · t."}, {"titulo": "Tasa", "texto": "Se pasa a decimal."}, {"titulo": "Monto", "texto": "M = C + I."}, {"titulo": "Interés simple", "texto": "Siempre sobre el capital inicial."}], "glosario": [{"palabra": "Capital", "significado": "Dinero inicial."}, {"palabra": "Tasa", "significado": "Porcentaje que se gana por período."}, {"palabra": "Interés", "significado": "Ganancia obtenida."}, {"palabra": "Monto", "significado": "Capital más interés."}], "carpeta": ["Un capital de $10.000 al 5 % anual durante 1 año. ¿Cuál es el interés?", "El mismo capital durante 3 años. ¿Cuál es el interés?", "¿Cuál es el monto final después de los 3 años?", "Un compañero calculó 10.000 × 5 × 3 = 150.000 sin pasar la tasa a decimal. ¿Cuál es el interés correcto?"], "carpeta_nivel": ["aplicar", "aplicar", "aplicar", "error"], "respuestas_carpeta": [["500"], ["1500"], ["11500"], ["1500"]], "soluciones": {"incompleto": "500.", "solo": "I = 5000 × 0,04 × 3 = 600. El monto es 5000 + 600 = 5600.", "carpeta": ["500.", "1500.", "11500.", "1500: la tasa va en decimal."]}}, "4": {"objetivo": "Vas a calcular la variación porcentual entre dos valores y a interpretar si es un aumento o una disminución.", "vas_a_ver": ["Qué es la variación porcentual", "Calcular el aumento", "Calcular la disminución", "Interpretar el resultado"], "secciones": [{"etapa": 1, "titulo": "Variación porcentual", "bloques": [{"tipo": "definicion", "titulo": "Variación porcentual", "texto": "Mide cuánto cambió un valor respecto del <b>valor inicial</b>: (final − inicial) / inicial × 100."}, {"tipo": "importante", "titulo": "Idea clave", "texto": "Siempre se divide por el valor inicial, no por el final."}]}, {"etapa": 1, "titulo": "Aumento y disminución", "bloques": [{"tipo": "tabla", "titulo": "Ejemplos", "columnas": ["Inicial", "Final", "Variación"], "filas": [["80", "100", "+25 %"], ["100", "80", "−20 %"], ["50", "65", "+30 %"]], "iguales": true}]}, {"etapa": 2, "titulo": "Un aumento", "bloques": [{"tipo": "ejemplo", "titulo": "De 80 a 100", "texto": "Se divide por el inicial.", "items": ["100 − 80 = 20.", "20 ÷ 80 = 0,25.", "La variación es +25 %."]}]}, {"etapa": 2, "titulo": "Una disminución", "bloques": [{"tipo": "ejemplo", "titulo": "De 100 a 80", "texto": "El resultado da negativo.", "items": ["80 − 100 = −20.", "−20 ÷ 100 = −0,2.", "La variación es −20 %."]}]}], "ejemplo_completo": {"titulo": "Calcular la variación", "planteo": "Un valor pasa de 50 a 65. ¿Cuál es la variación porcentual?", "pasos": ["65 − 50 = 15.", "15 ÷ 50 = 0,3.", "La variación es +30 %."]}, "ejemplo_incompleto": {"titulo": "Completá", "planteo": "Completá la variación de 200 a 250.", "pasos": ["250 − 200 = ___ .", "50 ÷ 200 = 0,25.", "La variación es +25 %."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Calculá la variación de 60 a 45 y de 45 a 60. Explicá por qué no dan el mismo porcentaje."}, "tip": {"titulo": "Sobre el inicial", "texto": "El porcentaje cambia según desde dónde se mida: subir 25 % no se deshace bajando 25 %."}, "ojo": ["Dividir por el valor final en lugar del inicial.", "Olvidar el signo negativo en una disminución."], "resumen": [{"titulo": "Variación", "texto": "(final − inicial) ÷ inicial."}, {"titulo": "Positiva", "texto": "Es un aumento."}, {"titulo": "Negativa", "texto": "Es una disminución."}, {"titulo": "Base", "texto": "Siempre el valor inicial."}], "glosario": [{"palabra": "Valor inicial", "significado": "Con el que se compara."}, {"palabra": "Valor final", "significado": "El que se obtiene."}, {"palabra": "Variación absoluta", "significado": "Diferencia entre los dos."}, {"palabra": "Variación porcentual", "significado": "Diferencia sobre el inicial."}], "carpeta": ["Un valor pasa de 80 a 100. ¿Cuál es la variación porcentual? Escribí solo el número.", "Un valor pasa de 100 a 80. ¿Cuál es la variación porcentual?", "Un valor pasa de 50 a 65. ¿Cuál es la variación porcentual?", "Un compañero dijo que si algo sube 25 % (de 80 a 100), al volver a 80 baja 25 %. ¿Cuánto baja realmente?"], "carpeta_nivel": ["aplicar", "aplicar", "aplicar", "error"], "respuestas_carpeta": [["25"], ["-20", "−20"], ["30"], ["20"]], "soluciones": {"incompleto": "25.", "solo": "De 60 a 45: −25 %. De 45 a 60: +33,3 %. No coinciden porque el valor inicial es distinto.", "carpeta": ["25.", "−20.", "30.", "20: se divide por 100, el nuevo inicial."]}}}, "act": {"1": [{"t": "numeric", "p": "Calculá el 25 % de 80. Escribí solo el número.", "o": {}, "r": {"acepta": [20]}, "e": "25 % = 0,25.", "n": "aplicar"}, {"t": "multiple_choice", "p": "¿A qué fracción equivale el 50 %?", "o": ["1/2", "1/5", "1/50", "5/10"], "r": {"correcta": "1/2"}, "e": "50/100 = 1/2.", "n": "recordar"}, {"t": "numeric", "p": "¿Cuánto es el 10 % de 50? Escribí solo el número.", "o": {}, "r": {"acepta": [5]}, "e": "50 × 0,1.", "n": "aplicar"}], "2": [{"t": "numeric", "p": "Un precio de $1000 sube 20 %. ¿Cuál es el nuevo precio?", "o": {}, "r": {"acepta": [1200]}, "e": "1000 × 1,2.", "n": "aplicar"}, {"t": "matching", "p": "Uní cada cambio con su factor.", "o": {"izquierda": ["Aumento del 20 %", "Descuento del 10 %", "Aumento del 5 %", "Descuento del 25 %"], "derecha": ["1,2", "0,9", "1,05", "0,75"]}, "r": {"pares": {"Aumento del 20 %": "1,2", "Descuento del 10 %": "0,9", "Aumento del 5 %": "1,05", "Descuento del 25 %": "0,75"}}, "e": "Aumento: 1 más p/100. Descuento: 1 menos p/100.", "n": "aplicar"}, {"t": "classify", "p": "¿Aumento o descuento?", "o": {"elementos": ["Factor 1,15", "Factor 0,8", "Factor 1,02", "Factor 0,95"], "categorias": ["Aumento", "Descuento"]}, "r": {"categorias": {"Factor 1,15": "Aumento", "Factor 0,8": "Descuento", "Factor 1,02": "Aumento", "Factor 0,95": "Descuento"}}, "e": "Mayor que 1 aumenta; menor que 1 descuenta.", "n": "analizar"}], "3": [{"t": "ordering", "p": "Ordená los pasos para calcular un interés simple.", "o": ["Pasar la tasa a decimal", "Reemplazar en I = C · i · t", "Calcular el resultado"], "r": {"orden": ["Pasar la tasa a decimal", "Reemplazar en I = C · i · t", "Calcular el resultado"]}, "e": "Primero la tasa en decimal.", "n": "aplicar"}, {"t": "multiple_choice", "p": "$2000 al 10 % anual durante 2 años. ¿Cuál es el interés?", "o": ["400", "200", "4000", "2400"], "r": {"correcta": "400"}, "e": "2000 × 0,10 × 2.", "n": "aplicar"}, {"t": "true_false", "p": "En el interés simple, el interés de cada año es el mismo.", "o": ["Verdadero", "Falso"], "r": {"correcta": "Verdadero"}, "e": "Se calcula siempre sobre el capital inicial.", "n": "analizar"}], "4": [{"t": "numeric", "p": "Un valor pasa de 80 a 100. ¿Cuál es la variación porcentual?", "o": {}, "r": {"acepta": [25]}, "e": "20 ÷ 80.", "n": "aplicar"}, {"t": "keywords", "p": "Explicá por qué la variación porcentual se divide por el valor inicial.", "o": {"ayuda": "Escribí una frase."}, "r": {"grupos": [["inicial", "primero", "origen"], ["compar*", "base", "referencia", "partir", "desde"]], "minimo": 1}, "e": "El inicial es la base con la que se compara el cambio.", "n": "analizar"}, {"t": "multi_select", "p": "¿Cuáles de estas variaciones son un aumento?", "o": ["De 50 a 65", "De 100 a 80", "De 20 a 25", "De 90 a 72"], "r": {"correctas": ["De 50 a 65", "De 20 a 25"]}, "e": "Aumento: el valor final es mayor.", "n": "aplicar"}], "5": [{"t": "multiple_choice", "p": "Relámpago. El 50 % de 200 es…", "o": ["100", "50", "150"], "r": {"correcta": "100"}, "e": "La mitad.", "tiempo": 20, "n": "recordar"}, {"t": "numeric", "p": "Relámpago. Descuento del 10 % sobre 200. ¿Cuánto queda?", "o": {}, "r": {"acepta": [180]}, "e": "200 × 0,9.", "tiempo": 25, "n": "recordar"}, {"t": "true_false", "p": "Relámpago. El 120 % de 50 es menor que 50.", "o": ["Verdadero", "Falso"], "r": {"correcta": "Falso"}, "e": "Es 60.", "tiempo": 15, "n": "recordar"}, {"t": "fill_blank", "p": "Relámpago. I = C · ___ · t", "o": [], "r": {"huecos": [["i"]]}, "e": "La tasa.", "tiempo": 25, "n": "recordar"}]}, "examen": [[1, {"t": "multiple_choice", "p": "¿Cuánto es el 25 % de 80?", "o": ["20", "25", "32", "16"], "r": {"correcta": "20"}, "e": "80 × 0,25.", "n": "aplicar"}], [1, {"t": "true_false", "p": "El 20 % de 80 se calcula como 80 × 20.", "o": ["Verdadero", "Falso"], "r": {"correcta": "Falso"}, "e": "Se usa 0,2: 80 × 0,2 = 16.", "n": "error"}], [1, {"t": "numeric", "p": "¿Qué porcentaje es 30 de 120? Escribí solo el número.", "o": {}, "r": {"acepta": [25]}, "e": "30 ÷ 120 = 0,25.", "n": "aplicar"}], [2, {"t": "numeric", "p": "Un precio de $1000 sube 20 % y después baja 10 %. ¿Cuál es el precio final?", "o": {}, "r": {"acepta": [1080]}, "e": "1000 × 1,2 × 0,9.", "n": "aplicar"}], [2, {"t": "classify", "p": "¿Aumento o descuento?", "o": {"elementos": ["Factor 1,15", "Factor 0,8", "Factor 1,02", "Factor 0,95"], "categorias": ["Aumento", "Descuento"]}, "r": {"categorias": {"Factor 1,15": "Aumento", "Factor 0,8": "Descuento", "Factor 1,02": "Aumento", "Factor 0,95": "Descuento"}}, "e": "Mayor que 1 aumenta.", "n": "analizar"}], [2, {"t": "keywords", "p": "Un compañero dijo que subir 20 % y bajar 20 % deja el precio igual. Explicá el error.", "o": {"ayuda": "Escribí una frase."}, "r": {"grupos": [["distint*", "otro", "sobre", "base"], ["valor", "precio", "porcentaje*", "120", "cantidad"]], "minimo": 1}, "e": "Cada porcentaje se calcula sobre un valor distinto: queda en 96.", "n": "error"}], [3, {"t": "ordering", "p": "Ordená los pasos para calcular un interés simple.", "o": ["Pasar la tasa a decimal", "Reemplazar en I = C · i · t", "Calcular el resultado"], "r": {"orden": ["Pasar la tasa a decimal", "Reemplazar en I = C · i · t", "Calcular el resultado"]}, "e": "Primero la tasa en decimal.", "n": "aplicar"}], [3, {"t": "multiple_choice", "p": "$10.000 al 5 % anual durante 3 años. ¿Cuál es el monto final?", "o": ["11500", "11000", "1500", "15000"], "r": {"correcta": "11500"}, "e": "Capital más interés.", "n": "aplicar"}], [3, {"t": "fill_blank", "p": "Si C = 2000, i = 0,10 y t = 2, el interés es ___", "o": [], "r": {"huecos": [["400"]]}, "e": "2000 × 0,10 × 2.", "n": "aplicar"}], [4, {"t": "numeric", "p": "Un valor pasa de 100 a 80. ¿Cuál es la variación porcentual?", "o": {}, "r": {"acepta": [-20]}, "e": "−20 ÷ 100.", "n": "aplicar"}], [4, {"t": "matching", "p": "Uní cada cambio con su variación.", "o": {"izquierda": ["De 80 a 100", "De 100 a 80", "De 50 a 65", "De 40 a 30"], "derecha": ["+25 %", "−20 %", "+30 %", "−25 %"]}, "r": {"pares": {"De 80 a 100": "+25 %", "De 100 a 80": "−20 %", "De 50 a 65": "+30 %", "De 40 a 30": "−25 %"}}, "e": "Se divide por el inicial.", "n": "aplicar"}], [4, {"t": "multi_select", "p": "¿Cuáles de estas variaciones son un aumento?", "o": ["De 50 a 65", "De 100 a 80", "De 20 a 25", "De 90 a 72"], "r": {"correctas": ["De 50 a 65", "De 20 a 25"]}, "e": "Aumento: el valor final es mayor.", "n": "analizar"}], [4, {"t": "short_answer", "p": "Un compañero dijo que 80 a 100 es +25 % y que volver a 80 es −25 %. ¿Cuánto baja realmente? Escribí solo el número.", "o": {}, "r": {"acepta": ["20"]}, "e": "Se divide por 100, el nuevo inicial.", "n": "error"}]]}
+{
+ "subject_id": "0b36ea19-5877-4077-a8bd-c62313d37658",
+ "tema": 5,
+ "practica": "Práctica general: porcentaje, aumentos y descuentos",
+ "examen_titulo": "Nivel jefe: porcentaje, aumentos y descuentos",
+ "niveles": {
+  "1": {
+   "objetivo": "Vas a calcular el porcentaje de una cantidad, a pasar entre porcentaje, fracción y decimal, y a averiguar qué porcentaje representa una parte del total.",
+   "vas_a_ver": [
+    "Qué es un porcentaje",
+    "Calcular el porcentaje de una cantidad",
+    "Pasar entre porcentaje, fracción y decimal",
+    "Qué porcentaje es una parte del total"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Qué es un porcentaje",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Porcentaje",
+       "texto": "Un porcentaje es una razón con denominador 100: <b>p % = p / 100</b>. El 25 % es 25/100, que es 1/4 y es 0,25."
+      },
+      {
+       "tipo": "importante",
+       "titulo": "Idea clave",
+       "texto": "«Por ciento» quiere decir «por cada cien»."
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Equivalencias",
+     "bloques": [
+      {
+       "tipo": "tabla",
+       "titulo": "Porcentaje, fracción y decimal",
+       "columnas": [
+        "Porcentaje",
+        "Fracción",
+        "Decimal"
+       ],
+       "filas": [
+        [
+         "50 %",
+         "1/2",
+         "0,5"
+        ],
+        [
+         "25 %",
+         "1/4",
+         "0,25"
+        ],
+        [
+         "10 %",
+         "1/10",
+         "0,1"
+        ],
+        [
+         "120 %",
+         "6/5",
+         "1,2"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Porcentaje de una cantidad",
+     "bloques": [
+      {
+       "tipo": "ejemplo",
+       "titulo": "Calcular el 25 % de 80",
+       "texto": "Se multiplica la cantidad por el porcentaje en decimal.",
+       "items": [
+        "25 % = 0,25.",
+        "80 × 0,25 = 20.",
+        "El 25 % de 80 es 20."
+       ]
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Qué porcentaje es",
+     "bloques": [
+      {
+       "tipo": "ejemplo",
+       "titulo": "¿Qué porcentaje es 30 de 120?",
+       "texto": "Se divide la parte por el total.",
+       "items": [
+        "30 ÷ 120 = 0,25.",
+        "0,25 = 25 %.",
+        "30 es el 25 % de 120."
+       ]
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "Porcentaje de una cantidad",
+    "planteo": "Calculá el 15 % de 200.",
+    "pasos": [
+     "15 % = 0,15.",
+     "200 × 0,15 = 30.",
+     "El 15 % de 200 es 30."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "Completá el 10 % de 50.",
+    "pasos": [
+     "10 % = 0,1.",
+     "50 × 0,1 = ___ .",
+     "El 10 % de 50 es 5."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Calculá el 20 % de 80 y el 120 % de 50, y explicá por qué el segundo da más que 50."
+   },
+   "tip": {
+    "titulo": "Parte sobre total",
+    "texto": "Para saber qué porcentaje es una parte, dividí la parte por el total y pasá el resultado a porcentaje."
+   },
+   "ojo": [
+    "Multiplicar por 20 en lugar de por 0,20.",
+    "Calcular el porcentaje sobre la parte y no sobre el total."
+   ],
+   "resumen": [
+    {
+     "titulo": "Porcentaje",
+     "texto": "Razón sobre 100."
+    },
+    {
+     "titulo": "p %",
+     "texto": "Es p / 100."
+    },
+    {
+     "titulo": "De una cantidad",
+     "texto": "Se multiplica por p / 100."
+    },
+    {
+     "titulo": "Qué porcentaje",
+     "texto": "Parte ÷ total × 100."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Porcentaje",
+     "significado": "Parte de cada cien."
+    },
+    {
+     "palabra": "Tanto por ciento",
+     "significado": "Otro nombre del porcentaje."
+    },
+    {
+     "palabra": "Total",
+     "significado": "Cantidad completa."
+    },
+    {
+     "palabra": "Parte",
+     "significado": "Porción del total."
+    }
+   ],
+   "carpeta": [
+    "¿Cuánto es el 25 % de 80?",
+    "¿Cuánto es el 15 % de 200?",
+    "¿Qué porcentaje es 30 de 120? Escribí solo el número.",
+    "Un compañero calculó el 20 % de 80 como 80 × 20 = 1600. ¿Cuál es el resultado correcto?"
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "aplicar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "20"
+    ],
+    [
+     "30"
+    ],
+    [
+     "25"
+    ],
+    [
+     "16"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "20.",
+    "solo": "20 % de 80 = 80 × 0,2 = 16. 120 % de 50 = 60, porque 120 % es más que el total.",
+    "carpeta": [
+     "20.",
+     "30.",
+     "25.",
+     "16: 20 % es 0,2, no 20."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Qué significa un porcentaje",
+      "ejemplo": {
+       "motor": "porcentaje_barra",
+       "p": {
+        "modo": "parte"
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí la forma que vale lo mismo que cada porcentaje.",
+        "items": [
+         {
+          "cons": "40 % escrito como fracción simplificada",
+          "ops": [
+           "2/5",
+           "1/40",
+           "4/5"
+          ],
+          "ayuda": "40/100: dividí arriba y abajo por 20."
+         },
+         {
+          "cons": "60 % escrito como número decimal",
+          "ops": [
+           "0,6",
+           "6,0",
+           "0,06"
+          ],
+          "ayuda": "Dividí 60 por 100."
+         },
+         {
+          "cons": "5 % escrito como fracción simplificada",
+          "ops": [
+           "1/20",
+           "1/5",
+           "5/10"
+          ],
+          "ayuda": "5/100: dividí por 5."
+         },
+         {
+          "cons": "0,45 escrito como porcentaje",
+          "ops": [
+           "45 %",
+           "4,5 %",
+           "0,45 %"
+          ],
+          "ayuda": "Multiplicá por 100."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Porcentaje",
+        "texto": "Un porcentaje indica cuántas partes se toman de cada cien, y por eso se puede escribir como una fracción que tiene cien abajo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Para pasarlo a fracción se escribe sobre cien y se simplifica dividiendo arriba y abajo por el mismo número. Para pasarlo a decimal se divide por cien. El total completo siempre es el cien por ciento."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "40 % = 40/100 = 2/5, dividiendo por 20.",
+         "40 % = 40 ÷ 100 = 0,4.",
+         "El total entero es el 100 %."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Calcular una parte",
+      "ejemplo": {
+       "motor": "cuenta_renglones",
+       "p": {
+        "items": [
+         {
+          "nombre": "45 % de 360",
+          "pasos": [
+           {
+            "c": "[360 × 45] ÷ 100",
+            "t": "El 45 % son 45 de cada 100. Primero se multiplica el total por 45: 360 × 45 = 16.200."
+           },
+           {
+            "c": "[16.200 ÷ 100]",
+            "t": "Después se divide por 100, porque el porcentaje es sobre cien."
+           },
+           {
+            "c": "162",
+            "t": "El 45 % de 360 es 162. Es un poco menos que la mitad, que sería 180."
+           }
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada cálculo con su resultado.",
+        "items": [
+         {
+          "pares": [
+           [
+            "10 % de 350",
+            "35"
+           ],
+           [
+            "25 % de 120",
+            "30"
+           ],
+           [
+            "75 % de 60",
+            "45"
+           ],
+           [
+            "30 % de 500",
+            "150"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "50 % de 86",
+            "43"
+           ],
+           [
+            "20 % de 450",
+            "90"
+           ],
+           [
+            "5 % de 240",
+            "12"
+           ],
+           [
+            "40 % de 150",
+            "60"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Parte de un total",
+        "texto": "Para calcular un porcentaje de una cantidad se multiplica esa cantidad por el número del porcentaje y después se divide por cien."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "También se puede multiplicar directamente por el decimal, porque ya trae hecha la división por cien. Conviene estimar antes con porcentajes fáciles, como la mitad o la décima parte, para revisar el resultado."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "360 × 45 ÷ 100 = 162.",
+         "Con decimal: 360 × 0,45 = 162.",
+         "El 10 % se obtiene dividiendo por 10."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Qué porcentaje representa",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "¿Qué porcentaje es 42 de 120?",
+          "cols": [
+           "Paso",
+           "Cuenta",
+           "Resultado"
+          ],
+          "filas": [
+           [
+            "Parte sobre total",
+            "42 ÷ 120",
+            "0,35"
+           ],
+           [
+            "Pasar a porcentaje",
+            "0,35 × 100",
+            "35 %"
+           ],
+           [
+            "Control",
+            "120 × 35 ÷ 100",
+            "42"
+           ]
+          ],
+          "cierre": "Primero se divide y después se multiplica por 100."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "porcentaje",
+       "p": {
+        "modo": "que"
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "La parte sobre el total",
+        "texto": "Para saber qué porcentaje representa una parte se divide la parte por el total y al resultado se lo multiplica por cien."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La división muestra qué porción del total es la parte. Al multiplicar por cien se la expresa sobre cien. Después se puede controlar el resultado calculando ese porcentaje del total: tiene que volver a salir la parte."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "42 ÷ 120 = 0,35.",
+         "0,35 × 100 = 35 %.",
+         "Control: 120 × 35 ÷ 100 = 42."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Porcentaje",
+      "definicion": "Es una cantidad de partes tomadas de cada cien y se puede escribir como fracción o como número decimal.",
+      "ejemplo": "40 % = 2/5 = 0,4"
+     },
+     {
+      "concepto": "Parte",
+      "definicion": "Se multiplica el total por el número del porcentaje y el resultado obtenido se divide después por cien.",
+      "ejemplo": "360 × 45 ÷ 100 = 162"
+     },
+     {
+      "concepto": "Qué porcentaje",
+      "definicion": "Se divide la parte conocida por el total y después ese cociente se multiplica por cien.",
+      "ejemplo": "42 ÷ 120 × 100 = 35"
+     },
+     {
+      "concepto": "Total",
+      "definicion": "La cantidad completa de la que se está hablando siempre representa el cien por ciento de esa situación.",
+      "ejemplo": "120 es el 100 %"
+     }
+    ]
+   }
+  },
+  "2": {
+   "objetivo": "Vas a resolver aumentos y descuentos porcentuales con un factor, y a combinar aumentos y descuentos sucesivos sin sumar los porcentajes.",
+   "vas_a_ver": [
+    "Aumento y descuento con factor",
+    "Calcular el precio final",
+    "Aumentos y descuentos sucesivos",
+    "Por qué no se suman los porcentajes"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Factor de aumento y de descuento",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Factor",
+       "texto": "Un aumento de <b>p %</b> multiplica por <b>1 + p/100</b>. Un descuento de <b>p %</b> multiplica por <b>1 − p/100</b>."
+      },
+      {
+       "tipo": "tabla",
+       "titulo": "Factores",
+       "columnas": [
+        "Cambio",
+        "Factor"
+       ],
+       "filas": [
+        [
+         "Aumento del 20 %",
+         "1,2"
+        ],
+        [
+         "Descuento del 10 %",
+         "0,9"
+        ],
+        [
+         "Aumento del 5 %",
+         "1,05"
+        ],
+        [
+         "Descuento del 25 %",
+         "0,75"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Precio final",
+     "bloques": [
+      {
+       "tipo": "ejemplo",
+       "titulo": "$1000 sube un 20 %",
+       "texto": "Se multiplica por el factor.",
+       "items": [
+        "Factor de aumento: 1,2.",
+        "1000 × 1,2 = 1200.",
+        "El nuevo precio es $1200."
+       ]
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Sucesivos",
+     "bloques": [
+      {
+       "tipo": "ejemplo",
+       "titulo": "$1000 sube 20 % y después baja 10 %",
+       "texto": "Se aplica un factor tras otro.",
+       "items": [
+        "Primero: 1000 × 1,2 = 1200.",
+        "Después: 1200 × 0,9 = 1080.",
+        "Queda en $1080, no en $1100."
+       ]
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "No se suman",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Los porcentajes sucesivos <b>no se suman</b>: cada uno se calcula sobre un valor distinto. Subir 20 % y bajar 20 % deja el precio en 96, no en 100."
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "Descuento",
+    "planteo": "Un precio de $1000 baja un 10 %. ¿Cuánto queda?",
+    "pasos": [
+     "Factor de descuento: 0,9.",
+     "1000 × 0,9 = 900.",
+     "Queda en $900."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "Completá el aumento del 5 % sobre 200.",
+    "pasos": [
+     "Factor: 1,05.",
+     "200 × 1,05 = ___ .",
+     "El nuevo valor es 210."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Un precio de 100 sube 20 % y después baja 20 %. Calculá el precio final y explicá por qué no vuelve a 100."
+   },
+   "tip": {
+    "titulo": "Un factor por vez",
+    "texto": "En aumentos y descuentos sucesivos, multiplicá por un factor y después por el otro. No sumes los porcentajes."
+   },
+   "ojo": [
+    "Sumar o restar los porcentajes en cambios sucesivos.",
+    "Usar 1,2 como si fuera 0,2 en un aumento."
+   ],
+   "resumen": [
+    {
+     "titulo": "Aumento",
+     "texto": "Se multiplica por 1 más p / 100."
+    },
+    {
+     "titulo": "Descuento",
+     "texto": "Se multiplica por 1 menos p / 100."
+    },
+    {
+     "titulo": "Sucesivos",
+     "texto": "Un factor tras otro."
+    },
+    {
+     "titulo": "Error típico",
+     "texto": "Sumar los porcentajes."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Factor",
+     "significado": "Número por el que se multiplica."
+    },
+    {
+     "palabra": "Aumento",
+     "significado": "Sube el valor."
+    },
+    {
+     "palabra": "Descuento",
+     "significado": "Baja el valor."
+    },
+    {
+     "palabra": "Sucesivo",
+     "significado": "Que se aplica uno detrás de otro."
+    }
+   ],
+   "carpeta": [
+    "Un precio de $1000 sube 20 %. ¿Cuál es el nuevo precio?",
+    "Un precio de $1000 baja 10 %. ¿Cuánto queda?",
+    "Un precio de $1000 sube 20 % y después baja 10 %. ¿Cuál es el precio final?",
+    "Un compañero dijo que subir 20 % y después bajar 20 % deja el precio igual. Si el precio es 100, ¿cuánto queda realmente?"
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "aplicar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "1200"
+    ],
+    [
+     "900"
+    ],
+    [
+     "1080"
+    ],
+    [
+     "96"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "1200.",
+    "solo": "100 × 1,2 = 120 y 120 × 0,8 = 96. No vuelve a 100 porque el 20 % de la bajada se calcula sobre 120.",
+    "carpeta": [
+     "1200.",
+     "900.",
+     "1080.",
+     "96: el segundo porcentaje se calcula sobre otro valor."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Un solo número para subir o bajar",
+      "ejemplo": {
+       "motor": "porcentaje_barra",
+       "p": {
+        "modo": "aumento",
+        "pc": 35,
+        "t": 600,
+        "factor": true
+       }
+      },
+      "ejercicio": {
+       "motor": "porcentaje",
+       "p": {
+        "modo": "descuento"
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Factor",
+        "texto": "Es el número por el que se multiplica un precio para obtener directamente el precio final después de un aumento o de un descuento."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En un aumento se suma el porcentaje a cien, y en un descuento se lo resta. Ese resultado se divide por cien. Así se hace todo en una sola multiplicación, sin calcular aparte cuánto sube o baja."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Sube 35 %: 100 + 35 = 135, factor 1,35.",
+         "Baja 35 %: 100 − 35 = 65, factor 0,65.",
+         "600 con 35 % menos: 600 × 0,65 = 390."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Dos cambios seguidos",
+      "ejemplo": {
+       "motor": "porcentajes",
+       "p": {
+        "modo": "sucesivos"
+       }
+      },
+      "ejercicio": {
+       "motor": "porcentajes_x",
+       "p": {
+        "modo": "sucesivos"
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Cambios sucesivos",
+        "texto": "Cuando hay dos cambios porcentuales uno detrás del otro, el segundo se calcula sobre el precio que dejó el primero."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Se multiplica el precio por el primer factor y el resultado por el segundo. Cada paso tiene su propia base. Por eso, aunque los dos porcentajes sean iguales, subir y después bajar no devuelve el precio inicial."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "400 sube 50 %: 400 × 1,5 = 600.",
+         "Después baja 50 %: 600 × 0,5 = 300.",
+         "No volvió a 400."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Por qué no se suman",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Precio 500 con 30 % menos y después 10 % menos",
+          "cols": [
+           "Paso",
+           "Cuenta",
+           "Precio"
+          ],
+          "filas": [
+           [
+            "Primer descuento",
+            "500 × 0,70",
+            "350"
+           ],
+           [
+            "Segundo descuento",
+            "350 × 0,90",
+            "315"
+           ],
+           [
+            "Descuento total",
+            "500 − 315 = 185 · 185 ÷ 500 × 100",
+            "37 %"
+           ]
+          ],
+          "cierre": "Es 37 % y no 40 %."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿El factor total está bien calculado?",
+        "items": [
+         [
+          "Baja 20 % y baja 20 %: 0,8 × 0,8 = 0,64",
+          0
+         ],
+         [
+          "Baja 20 % y baja 20 %: factor 0,60",
+          1
+         ],
+         [
+          "Sube 10 % y sube 20 %: 1,1 × 1,2 = 1,32",
+          0
+         ],
+         [
+          "Sube 10 % y sube 20 %: factor 1,30",
+          1
+         ],
+         [
+          "Sube 50 % y baja 20 %: 1,5 × 0,8 = 1,2",
+          0
+         ],
+         [
+          "Baja 40 % y sube 40 %: factor 1",
+          1
+         ]
+        ],
+        "cajas": [
+         "Está bien",
+         "Está mal"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Multiplicar factores",
+        "texto": "El efecto total de varios cambios seguidos se obtiene multiplicando todos los factores entre sí, y nunca sumando los porcentajes."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "El factor total dice qué parte del precio original queda al final. Si es menor que uno hubo una rebaja total, y si es mayor que uno hubo un aumento. Restando cien al factor por cien se obtiene el porcentaje."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "0,7 × 0,9 = 0,63.",
+         "Se paga el 63 %: 100 − 63 = 37 % menos.",
+         "Sumando daría 40 %, que está mal."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Aumento",
+      "definicion": "El factor de un aumento se consigue sumando el porcentaje a cien y dividiendo ese total por cien.",
+      "ejemplo": "+35 % → 1,35"
+     },
+     {
+      "concepto": "Descuento",
+      "definicion": "El factor de un descuento se consigue restando el porcentaje a cien y dividiendo lo que queda por cien.",
+      "ejemplo": "−35 % → 0,65"
+     },
+     {
+      "concepto": "Sucesivos",
+      "definicion": "El segundo cambio se aplica siempre sobre el precio que quedó después de haber aplicado el primero.",
+      "ejemplo": "400 × 1,5 × 0,5 = 300"
+     },
+     {
+      "concepto": "Total",
+      "definicion": "Para conocer el efecto completo se multiplican los factores entre sí en lugar de sumar los porcentajes.",
+      "ejemplo": "0,7 × 0,9 = 0,63"
+     }
+    ]
+   }
+  },
+  "3": {
+   "objetivo": "Vas a calcular el interés simple, el monto final y a despejar cada dato de la fórmula, con tasas anuales.",
+   "vas_a_ver": [
+    "Qué es el interés simple",
+    "La fórmula I = C · i · t",
+    "El monto final",
+    "Despejar un dato"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Interés simple",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Interés simple",
+       "texto": "Es la ganancia por prestar o depositar un capital. Se calcula siempre sobre el <b>capital inicial</b>: I = C · i · t."
+      },
+      {
+       "tipo": "importante",
+       "titulo": "Idea clave",
+       "texto": "En el interés simple el interés de cada año es el mismo."
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Los datos",
+     "bloques": [
+      {
+       "tipo": "tabla",
+       "titulo": "Datos de la fórmula",
+       "columnas": [
+        "Letra",
+        "Significa"
+       ],
+       "filas": [
+        [
+         "C",
+         "Capital inicial"
+        ],
+        [
+         "i",
+         "Tasa, en decimal"
+        ],
+        [
+         "t",
+         "Tiempo, en años"
+        ],
+        [
+         "I",
+         "Interés ganado"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Un ejemplo",
+     "bloques": [
+      {
+       "tipo": "ejemplo",
+       "titulo": "$10.000 al 5 % anual durante 3 años",
+       "texto": "Se reemplazan los datos.",
+       "items": [
+        "i = 5 % = 0,05.",
+        "I = 10.000 × 0,05 × 3 = 1500.",
+        "El interés es $1500."
+       ]
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Monto final",
+     "bloques": [
+      {
+       "tipo": "ejemplo",
+       "titulo": "Monto después de 3 años",
+       "texto": "El monto es el capital más el interés.",
+       "items": [
+        "M = C + I.",
+        "M = 10.000 + 1500.",
+        "El monto es $11.500."
+       ]
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "Calcular el interés",
+    "planteo": "$10.000 al 5 % anual por 1 año. ¿Cuál es el interés?",
+    "pasos": [
+     "i = 0,05.",
+     "I = 10.000 × 0,05 × 1 = 500.",
+     "El interés es $500."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "Completá el interés de $2000 al 10 % durante 2 años.",
+    "pasos": [
+     "i = 0,10.",
+     "I = 2000 × 0,10 × 2 = ___ .",
+     "El interés es $400."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Calculá el interés y el monto de $5000 al 4 % anual durante 3 años."
+   },
+   "tip": {
+    "titulo": "Tasa en decimal",
+    "texto": "Antes de calcular, pasá la tasa a decimal: 5 % es 0,05. Si usás 5, el interés da 100 veces más."
+   },
+   "ojo": [
+    "Usar la tasa como 5 y no como 0,05.",
+    "Calcular el interés sobre el monto y no sobre el capital."
+   ],
+   "resumen": [
+    {
+     "titulo": "Fórmula",
+     "texto": "I = C · i · t."
+    },
+    {
+     "titulo": "Tasa",
+     "texto": "Se pasa a decimal."
+    },
+    {
+     "titulo": "Monto",
+     "texto": "M = C + I."
+    },
+    {
+     "titulo": "Interés simple",
+     "texto": "Siempre sobre el capital inicial."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Capital",
+     "significado": "Dinero inicial."
+    },
+    {
+     "palabra": "Tasa",
+     "significado": "Porcentaje que se gana por período."
+    },
+    {
+     "palabra": "Interés",
+     "significado": "Ganancia obtenida."
+    },
+    {
+     "palabra": "Monto",
+     "significado": "Capital más interés."
+    }
+   ],
+   "carpeta": [
+    "Un capital de $10.000 al 5 % anual durante 1 año. ¿Cuál es el interés?",
+    "El mismo capital durante 3 años. ¿Cuál es el interés?",
+    "¿Cuál es el monto final después de los 3 años?",
+    "Un compañero calculó 10.000 × 5 × 3 = 150.000 sin pasar la tasa a decimal. ¿Cuál es el interés correcto?"
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "aplicar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "500"
+    ],
+    [
+     "1500"
+    ],
+    [
+     "11500"
+    ],
+    [
+     "1500"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "500.",
+    "solo": "I = 5000 × 0,04 × 3 = 600. El monto es 5000 + 600 = 5600.",
+    "carpeta": [
+     "500.",
+     "1500.",
+     "11500.",
+     "1500: la tasa va en decimal."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Capital, tasa y tiempo",
+      "ejemplo": {
+       "motor": "porcentajes",
+       "p": {
+        "modo": "interes"
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí qué dato es el marcado en cada situación.",
+        "items": [
+         {
+          "cons": "Nora deposita 7.000 pesos en un banco. ¿Qué son los 7.000?",
+          "ops": [
+           "El capital",
+           "La tasa",
+           "El interés"
+          ],
+          "ayuda": "Es lo que se pone al principio."
+         },
+         {
+          "cons": "El banco paga 6 % por año. ¿Qué es ese 6 %?",
+          "ops": [
+           "La tasa",
+           "El monto",
+           "El tiempo"
+          ],
+          "ayuda": "Dice cuánto se gana en cada período."
+         },
+         {
+          "cons": "A los 2 años Nora cobra 840 pesos extra. ¿Qué son?",
+          "ops": [
+           "El interés",
+           "El capital",
+           "La tasa"
+          ],
+          "ayuda": "Es lo que se ganó."
+         },
+         {
+          "cons": "Al final se lleva 7.840 pesos. ¿Qué es esa cantidad?",
+          "ops": [
+           "El monto",
+           "El interés",
+           "El capital"
+          ],
+          "ayuda": "Junta lo puesto y lo ganado."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Interés simple",
+        "texto": "Es la ganancia que se calcula en cada período siempre sobre el capital que se depositó al principio, sin importar cuánto se haya acumulado."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Primero se calcula lo que se gana en un año, multiplicando el capital por la tasa escrita como decimal. Como todos los años se gana lo mismo, después se multiplica ese valor por la cantidad de años."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "6 % = 6 ÷ 100 = 0,06.",
+         "Un año: 7.000 × 0,06 = 420.",
+         "Dos años: 420 × 2 = 840."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "El monto final",
+      "ejemplo": {
+       "motor": "cuenta_renglones",
+       "p": {
+        "items": [
+         {
+          "nombre": "8.000 al 6 % anual, 4 años · primero el interés",
+          "pasos": [
+           {
+            "c": "[8.000 × 0,06] × 4",
+            "t": "El monto es el capital más el interés. Primero, el interés de un año: 8.000 × 0,06 = 480. El 0,06 sale de 6 ÷ 100."
+           },
+           {
+            "c": "[480 × 4]",
+            "t": "Cada año se ganan 480 y son 4 años: se multiplica 480 × 4."
+           },
+           {
+            "c": "1.920",
+            "t": "El interés de los 4 años es 1.920. Ahora falta sumarle el capital: elegí la segunda cuenta."
+           }
+          ]
+         },
+         {
+          "nombre": "Después, el monto",
+          "pasos": [
+           {
+            "c": "[8.000 + 1.920]",
+            "t": "Al capital, 8.000, se le suma todo el interés, 1.920."
+           },
+           {
+            "c": "9.920",
+            "t": "Al terminar los 4 años hay 9.920 pesos."
+           }
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "porcentajes_x",
+       "p": {
+        "modo": "interes"
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Monto",
+        "texto": "El monto es el dinero total que se tiene al final del plazo, y se obtiene sumando el capital inicial con todo el interés ganado."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Conviene no confundir interés con monto: el primero es solamente la ganancia y el segundo incluye además lo que se había puesto. Leyendo bien la pregunta se sabe cuál de los dos hay que responder."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Interés de 4 años: 1.920.",
+         "Monto: 8.000 + 1.920 = 9.920.",
+         "El capital no cambia durante el plazo."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Averiguar el tiempo",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "9.000 al 5 % anual ganó 1.350. ¿Cuántos años?",
+          "cols": [
+           "Paso",
+           "Cuenta",
+           "Resultado"
+          ],
+          "filas": [
+           [
+            "Interés de un año",
+            "9.000 × 0,05",
+            "450"
+           ],
+           [
+            "Cantidad de años",
+            "1.350 ÷ 450",
+            "3"
+           ],
+           [
+            "Control",
+            "450 × 3",
+            "1.350"
+           ]
+          ],
+          "cierre": "Pasaron 3 años."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená los pasos para calcular el monto de un depósito.",
+        "items": [
+         {
+          "lista": [
+           "Pasar la tasa a número decimal",
+           "Calcular el interés de un año",
+           "Multiplicar por la cantidad de años",
+           "Sumar el capital al interés"
+          ]
+         },
+         {
+          "lista": [
+           "Anotar el interés total y el capital",
+           "Calcular el interés de un año",
+           "Dividir el interés total por el de un año",
+           "Controlar multiplicando por los años"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Despejar",
+        "texto": "Despejar un dato es averiguar el valor que falta de la fórmula haciendo las operaciones inversas con los datos que sí se conocen."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Si se conoce el interés total y falta el tiempo, primero se calcula cuánto se gana en un año. Después se divide el total ganado por esa cantidad, porque así se sabe cuántas veces entra, es decir, cuántos años pasaron."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Un año: 9.000 × 0,05 = 450.",
+         "Años: 1.350 ÷ 450 = 3.",
+         "Control: 450 × 3 = 1.350."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Un año",
+      "definicion": "El interés de un año se calcula multiplicando el capital inicial por la tasa escrita como número decimal.",
+      "ejemplo": "7.000 × 0,06 = 420"
+     },
+     {
+      "concepto": "Interés total",
+      "definicion": "Se multiplica el interés de un año por la cantidad de años que dura el depósito realizado.",
+      "ejemplo": "420 × 2 = 840"
+     },
+     {
+      "concepto": "Monto",
+      "definicion": "El dinero que hay al final es la suma del capital depositado y de todo el interés ganado.",
+      "ejemplo": "7.000 + 840 = 7.840"
+     },
+     {
+      "concepto": "Tiempo",
+      "definicion": "Para averiguar los años se divide el interés total ganado por el interés que corresponde a un año.",
+      "ejemplo": "1.350 ÷ 450 = 3"
+     }
+    ]
+   }
+  },
+  "4": {
+   "objetivo": "Vas a calcular la variación porcentual entre dos valores y a interpretar si es un aumento o una disminución.",
+   "vas_a_ver": [
+    "Qué es la variación porcentual",
+    "Calcular el aumento",
+    "Calcular la disminución",
+    "Interpretar el resultado"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Variación porcentual",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Variación porcentual",
+       "texto": "Mide cuánto cambió un valor respecto del <b>valor inicial</b>: (final − inicial) / inicial × 100."
+      },
+      {
+       "tipo": "importante",
+       "titulo": "Idea clave",
+       "texto": "Siempre se divide por el valor inicial, no por el final."
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Aumento y disminución",
+     "bloques": [
+      {
+       "tipo": "tabla",
+       "titulo": "Ejemplos",
+       "columnas": [
+        "Inicial",
+        "Final",
+        "Variación"
+       ],
+       "filas": [
+        [
+         "80",
+         "100",
+         "+25 %"
+        ],
+        [
+         "100",
+         "80",
+         "−20 %"
+        ],
+        [
+         "50",
+         "65",
+         "+30 %"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Un aumento",
+     "bloques": [
+      {
+       "tipo": "ejemplo",
+       "titulo": "De 80 a 100",
+       "texto": "Se divide por el inicial.",
+       "items": [
+        "100 − 80 = 20.",
+        "20 ÷ 80 = 0,25.",
+        "La variación es +25 %."
+       ]
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Una disminución",
+     "bloques": [
+      {
+       "tipo": "ejemplo",
+       "titulo": "De 100 a 80",
+       "texto": "El resultado da negativo.",
+       "items": [
+        "80 − 100 = −20.",
+        "−20 ÷ 100 = −0,2.",
+        "La variación es −20 %."
+       ]
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "Calcular la variación",
+    "planteo": "Un valor pasa de 50 a 65. ¿Cuál es la variación porcentual?",
+    "pasos": [
+     "65 − 50 = 15.",
+     "15 ÷ 50 = 0,3.",
+     "La variación es +30 %."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "Completá la variación de 200 a 250.",
+    "pasos": [
+     "250 − 200 = ___ .",
+     "50 ÷ 200 = 0,25.",
+     "La variación es +25 %."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Calculá la variación de 60 a 45 y de 45 a 60. Explicá por qué no dan el mismo porcentaje."
+   },
+   "tip": {
+    "titulo": "Sobre el inicial",
+    "texto": "El porcentaje cambia según desde dónde se mida: subir 25 % no se deshace bajando 25 %."
+   },
+   "ojo": [
+    "Dividir por el valor final en lugar del inicial.",
+    "Olvidar el signo negativo en una disminución."
+   ],
+   "resumen": [
+    {
+     "titulo": "Variación",
+     "texto": "(final − inicial) ÷ inicial."
+    },
+    {
+     "titulo": "Positiva",
+     "texto": "Es un aumento."
+    },
+    {
+     "titulo": "Negativa",
+     "texto": "Es una disminución."
+    },
+    {
+     "titulo": "Base",
+     "texto": "Siempre el valor inicial."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Valor inicial",
+     "significado": "Con el que se compara."
+    },
+    {
+     "palabra": "Valor final",
+     "significado": "El que se obtiene."
+    },
+    {
+     "palabra": "Variación absoluta",
+     "significado": "Diferencia entre los dos."
+    },
+    {
+     "palabra": "Variación porcentual",
+     "significado": "Diferencia sobre el inicial."
+    }
+   ],
+   "carpeta": [
+    "Un valor pasa de 80 a 100. ¿Cuál es la variación porcentual? Escribí solo el número.",
+    "Un valor pasa de 100 a 80. ¿Cuál es la variación porcentual?",
+    "Un valor pasa de 50 a 65. ¿Cuál es la variación porcentual?",
+    "Un compañero dijo que si algo sube 25 % (de 80 a 100), al volver a 80 baja 25 %. ¿Cuánto baja realmente?"
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "aplicar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "25"
+    ],
+    [
+     "-20",
+     "−20"
+    ],
+    [
+     "30"
+    ],
+    [
+     "20"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "25.",
+    "solo": "De 60 a 45: −25 %. De 45 a 60: +33,3 %. No coinciden porque el valor inicial es distinto.",
+    "carpeta": [
+     "25.",
+     "−20.",
+     "30.",
+     "20: se divide por 100, el nuevo inicial."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Cuánto cambió",
+      "ejemplo": {
+       "motor": "porcentajes",
+       "p": {
+        "modo": "variacion"
+       }
+      },
+      "ejercicio": {
+       "motor": "porcentajes_x",
+       "p": {
+        "modo": "variacion"
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Variación porcentual",
+        "texto": "Es el porcentaje que indica cuánto aumentó o disminuyó una cantidad comparada con el valor que tenía al principio."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Primero se resta el valor inicial al final, para saber cuánto cambió. Después se divide esa diferencia por el valor inicial y se multiplica por cien. Si el resultado es positivo hubo un aumento, y si es negativo, una baja."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "De 800 a 1.000: 1.000 − 800 = 200.",
+         "200 ÷ 800 = 0,25.",
+         "0,25 × 100 = 25 % de aumento."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Cuando baja",
+      "ejemplo": {
+       "motor": "cuenta_renglones",
+       "p": {
+        "items": [
+         {
+          "nombre": "De 240 a 180 socios · primero comparar",
+          "pasos": [
+           {
+            "c": "([180 − 240]) ÷ 240",
+            "t": "Siempre final menos inicial: 180 − 240 = −60. El signo menos avisa que bajó."
+           },
+           {
+            "c": "[−60 ÷ 240]",
+            "t": "La diferencia se divide por el valor inicial, 240, porque se compara con lo que había al principio."
+           },
+           {
+            "c": "−0,25",
+            "t": "Falta pasarlo a porcentaje: elegí la segunda cuenta."
+           }
+          ]
+         },
+         {
+          "nombre": "Después, el porcentaje",
+          "pasos": [
+           {
+            "c": "[−0,25 × 100]",
+            "t": "Se multiplica por 100 para expresarlo sobre cien."
+           },
+           {
+            "c": "−25",
+            "t": "La cantidad de socios bajó un 25 %."
+           }
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí la variación porcentual de cada cambio.",
+        "items": [
+         {
+          "cons": "Un club pasa de 500 a 450 socios.",
+          "ops": [
+           "−10 %",
+           "−50 %",
+           "+10 %"
+          ],
+          "ayuda": "Restá y dividí por 500."
+         },
+         {
+          "cons": "Una entrada pasa de 160 a 200 pesos.",
+          "ops": [
+           "+25 %",
+           "+20 %",
+           "+40 %"
+          ],
+          "ayuda": "Dividí por el valor inicial."
+         },
+         {
+          "cons": "Un tanque pasa de 900 a 270 litros.",
+          "ops": [
+           "−70 %",
+           "−30 %",
+           "−63 %"
+          ],
+          "ayuda": "¿Cuánto se fue respecto de 900?"
+         },
+         {
+          "cons": "Una planta pasa de 12 a 21 centímetros.",
+          "ops": [
+           "+75 %",
+           "+43 %",
+           "+90 %"
+          ],
+          "ayuda": "La diferencia es 9 y la base es 12."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Signo",
+        "texto": "El signo de la variación porcentual muestra el sentido del cambio: positivo cuando la cantidad creció y negativo cuando se redujo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Al restar en el orden correcto, final menos inicial, el signo aparece solo. Una variación de cero quiere decir que no hubo cambio. Al responder con palabras se puede decir que bajó ese porcentaje, sin repetir el signo."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "180 − 240 = −60.",
+         "−60 ÷ 240 × 100 = −25 %.",
+         "Se lee: bajó un 25 %."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "La base cambia",
+      "ejemplo": {
+       "motor": "porcentaje_barra",
+       "p": {
+        "modo": "descuento",
+        "pc": 20,
+        "t": 1000
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada cambio con su variación porcentual.",
+        "items": [
+         {
+          "pares": [
+           [
+            "de 40 a 50",
+            "+25 %"
+           ],
+           [
+            "de 50 a 40",
+            "−20 %"
+           ],
+           [
+            "de 20 a 30",
+            "+50 %"
+           ],
+           [
+            "de 30 a 20",
+            "cerca de −33 %"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "de 200 a 400",
+            "+100 %"
+           ],
+           [
+            "de 400 a 200",
+            "−50 %"
+           ],
+           [
+            "de 160 a 200",
+            "+25 %"
+           ],
+           [
+            "de 200 a 160",
+            "−20 %"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Valor inicial",
+        "texto": "La base de la variación es siempre el valor de partida, y por eso un cambio de ida y otro de vuelta tienen porcentajes distintos."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Si un precio sube de 800 a 1.000, creció 25 %, porque 200 se compara con 800. Para volver de 1.000 a 800 se bajan los mismos 200, pero ahora se comparan con 1.000, así que la baja es del 20 %."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Ida: 200 ÷ 800 × 100 = 25 %.",
+         "Vuelta: 200 ÷ 1.000 × 100 = 20 %.",
+         "La diferencia es igual, la base no."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Diferencia",
+      "definicion": "Lo primero es restar el valor inicial al valor final para saber cuánto cambió la cantidad.",
+      "ejemplo": "1.000 − 800 = 200"
+     },
+     {
+      "concepto": "Comparar",
+      "definicion": "La diferencia obtenida se divide por el valor inicial y el resultado se multiplica por cien.",
+      "ejemplo": "200 ÷ 800 × 100 = 25"
+     },
+     {
+      "concepto": "Signo",
+      "definicion": "Un resultado positivo indica un aumento y un resultado negativo indica que la cantidad disminuyó.",
+      "ejemplo": "240 → 180 es −25 %"
+     },
+     {
+      "concepto": "Base",
+      "definicion": "Como el valor de partida es distinto, la ida y la vuelta no tienen el mismo porcentaje.",
+      "ejemplo": "+25 % y −20 %"
+     }
+    ]
+   }
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "numeric",
+    "p": "En una escuela de 640 alumnos, el 15 % va en bicicleta. ¿Cuántos alumnos van en bicicleta?",
+    "o": {},
+    "r": {
+     "acepta": [
+      96
+     ]
+    },
+    "e": "640 × 15 = 9.600 y 9.600 ÷ 100 = 96 alumnos.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Uní cada porcentaje con la fracción que vale lo mismo.",
+    "o": {
+     "izquierda": [
+      "20 %",
+      "5 %",
+      "60 %",
+      "12 %"
+     ],
+     "derecha": [
+      "1/5",
+      "3/5",
+      "1/20",
+      "3/25"
+     ]
+    },
+    "r": {
+     "pares": {
+      "20 %": "1/5",
+      "5 %": "1/20",
+      "60 %": "3/5",
+      "12 %": "3/25"
+     }
+    },
+    "e": "Cada uno se escribe sobre 100 y se simplifica: 20/100 ÷ 20 = 1/5; 5/100 ÷ 5 = 1/20; 60/100 ÷ 20 = 3/5; 12/100 ÷ 4 = 3/25.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Ramiro quiso calcular el 30 % de 150 figuritas. Tocá la línea que tiene el error.",
+    "o": {
+     "segmentos": [
+      "Quiero el 30 % de 150",
+      "Hago 150 × 30",
+      "Me da 4.500",
+      "Entonces son 4.500 figuritas"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      3
+     ]
+    },
+    "e": "Falta dividir por 100, porque el 30 % son 30 de cada 100: 4.500 ÷ 100 = 45 figuritas.",
+    "n": "error"
+   },
+   {
+    "t": "numeric",
+    "p": "De 160 entradas de un recital se vendieron 56. ¿Qué porcentaje se vendió? Escribí solo el número.",
+    "o": {},
+    "r": {
+     "acepta": [
+      35
+     ]
+    },
+    "e": "La parte se divide por el total: 56 ÷ 160 = 0,35. Después 0,35 × 100 = 35 %.",
+    "n": "aplicar"
+   }
+  ],
+  "2": [
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] Una campera de $ 6.000 tiene 15 % de descuento. ¿Quién calculó bien el precio final?",
+    "o": [
+     "Ema: | multiplicó 6.000 × 0,85 | $ 5.100",
+     "Fede: | multiplicó 6.000 × 0,15 | $ 900",
+     "Juli: | restó 15 pesos | $ 5.985"
+    ],
+    "r": {
+     "correcta": "Ema: | multiplicó 6.000 × 0,85 | $ 5.100"
+    },
+    "e": "Con 15 % menos se paga 100 − 15 = 85 %, o sea 0,85. 6.000 × 0,85 = 5.100. Con 0,15 se obtiene solo el descuento.",
+    "n": "error"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] Completá: un precio de 900 sube 20 %. Se multiplica por ___ y queda en ___ pesos.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "1,2",
+       "1.2",
+       "1,20"
+      ],
+      [
+       "1080",
+       "1.080"
+      ]
+     ]
+    },
+    "e": "100 + 20 = 120, y 120 ÷ 100 = 1,2. Después 900 × 1,2 = 1.080.",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "Una bici de $ 40.000 sube 25 % y después baja 30 %. ¿Cuál es el precio final? Escribí solo el número.",
+    "o": {},
+    "r": {
+     "acepta": [
+      35000
+     ]
+    },
+    "e": "Primero sube: 40.000 × 1,25 = 50.000. Después baja sobre ese precio: 50.000 × 0,7 = 35.000.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[balanza]] Un precio se multiplica por estos factores totales. Ubicá cada caso según si al final queda más caro o más barato.",
+    "o": {
+     "elementos": [
+      "Baja 50 % y sube 60 %",
+      "Baja 10 % y sube 25 %",
+      "Sube 20 % y baja 30 %",
+      "Sube 30 % y baja 20 %"
+     ],
+     "categorias": [
+      "Más caro",
+      "Más barato"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Sube 30 % y baja 20 %": "Más caro",
+      "Sube 20 % y baja 30 %": "Más barato",
+      "Baja 10 % y sube 25 %": "Más caro",
+      "Baja 50 % y sube 60 %": "Más barato"
+     }
+    },
+    "e": "Se multiplican los factores: 1,3 × 0,8 = 1,04, más caro. 1,2 × 0,7 = 0,84, más barato. 0,9 × 1,25 = 1,125, más caro. 0,5 × 1,6 = 0,8, más barato.",
+    "n": "analizar"
+   }
+  ],
+  "3": [
+   {
+    "t": "numeric",
+    "p": "Iara deposita $ 12.000 al 7 % anual de interés simple durante 3 años. ¿Cuánto interés gana? Escribí solo el número.",
+    "o": {},
+    "r": {
+     "acepta": [
+      2520
+     ]
+    },
+    "e": "Un año: 12.000 × 0,07 = 840, porque 7 ÷ 100 = 0,07. Tres años: 840 × 3 = 2.520.",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "Un club deposita $ 25.000 al 8 % anual de interés simple durante 2 años. ¿Qué monto tiene al final?",
+    "o": {},
+    "r": {
+     "acepta": [
+      29000
+     ]
+    },
+    "e": "Un año: 25.000 × 0,08 = 2.000. Dos años: 4.000. El monto suma el capital: 25.000 + 4.000 = 29.000.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Dante calculó el interés de $ 4.000 al 3 % anual durante 2 años. Tocá la línea que tiene el error.",
+    "o": {
+     "segmentos": [
+      "El capital es 4.000 y el tiempo es 2",
+      "La tasa 3 % la escribo como 0,3",
+      "El interés de un año es 4.000 × 0,3 = 1.200",
+      "En 2 años son 2.400"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "3 % es 3 ÷ 100 = 0,03, no 0,3. Un año: 4.000 × 0,03 = 120. Dos años: 240.",
+    "n": "error"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] $ 6.000 al 4 % anual ganaron $ 960. Completá: en un año ganan ___ pesos, así que pasaron ___ años.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "240"
+      ],
+      [
+       "4"
+      ]
+     ]
+    },
+    "e": "Un año: 6.000 × 0,04 = 240. Se divide el total ganado por el de un año: 960 ÷ 240 = 4.",
+    "n": "aplicar"
+   }
+  ],
+  "4": [
+   {
+    "t": "numeric",
+    "p": "Una huerta pasó de dar 150 tomates a dar 210. ¿Cuál fue la variación porcentual? Escribí solo el número.",
+    "o": {},
+    "r": {
+     "acepta": [
+      40
+     ]
+    },
+    "e": "210 − 150 = 60. Se divide por el valor inicial: 60 ÷ 150 = 0,4. Por 100: 40 %.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "El agua de un tanque bajó de 750 a 600 litros. ¿Cuál fue la variación porcentual?",
+    "o": [
+     "−150 %",
+     "−20 %",
+     "+20 %",
+     "−25 %"
+    ],
+    "r": {
+     "correcta": "−20 %"
+    },
+    "e": "600 − 750 = −150. Se divide por el inicial: −150 ÷ 750 = −0,2. Por 100: −20 %.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[balanza]] Ubicá cada cambio según si la variación supera el 30 % o no lo supera.",
+    "o": {
+     "elementos": [
+      "de 50 a 70",
+      "de 80 a 100",
+      "de 300 a 360",
+      "de 20 a 29"
+     ],
+     "categorias": [
+      "Supera el 30 %",
+      "No lo supera"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "de 50 a 70": "Supera el 30 %",
+      "de 80 a 100": "No lo supera",
+      "de 20 a 29": "Supera el 30 %",
+      "de 300 a 360": "No lo supera"
+     }
+    },
+    "e": "Cada diferencia se divide por el valor inicial: 20 ÷ 50 = 40 %; 20 ÷ 80 = 25 %; 9 ÷ 20 = 45 %; 60 ÷ 300 = 20 %.",
+    "n": "analizar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Ordená los pasos para calcular la variación de un precio que pasa de 320 a 400.",
+    "o": [
+     "Responder que el precio subió 25 %",
+     "Restar 400 − 320 y obtener 80",
+     "Dividir 80 por 320, que es el valor inicial",
+     "Multiplicar 0,25 por 100"
+    ],
+    "r": {
+     "orden": [
+      "Restar 400 − 320 y obtener 80",
+      "Dividir 80 por 320, que es el valor inicial",
+      "Multiplicar 0,25 por 100",
+      "Responder que el precio subió 25 %"
+     ]
+    },
+    "e": "Primero la diferencia, 80. Después se compara con el inicial: 80 ÷ 320 = 0,25. Por 100 es 25 %.",
+    "n": "analizar"
+   }
+  ],
+  "5": [
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] Relámpago. El 10 % de 440 es ___ → entonces el 5 % es ___ .",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "44"
+      ],
+      [
+       "22"
+      ]
+     ]
+    },
+    "e": "El 10 % es 440 ÷ 10 = 44. El 5 % es la mitad de eso: 44 ÷ 2 = 22.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "Relámpago. ¿Por qué número se multiplica un precio para rebajarlo 45 %?",
+    "o": [
+     "0,45",
+     "0,55",
+     "1,45"
+    ],
+    "r": {
+     "correcta": "0,55"
+    },
+    "e": "Se paga 100 − 45 = 55 %, y 55 ÷ 100 = 0,55.",
+    "n": "aplicar"
+   },
+   {
+    "t": "true_false",
+    "p": "Relámpago. Subir 40 % y después bajar 40 % deja el mismo precio.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "1,4 × 0,6 = 0,84: el precio queda 16 % más bajo, porque la baja se calcula sobre un precio mayor.",
+    "n": "error"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Relámpago. Uní cada cambio con su variación.",
+    "o": {
+     "izquierda": [
+      "de 10 a 13",
+      "de 10 a 7",
+      "de 25 a 50",
+      "de 50 a 25"
+     ],
+     "derecha": [
+      "−50 %",
+      "−30 %",
+      "+30 %",
+      "+100 %"
+     ]
+    },
+    "r": {
+     "pares": {
+      "de 10 a 13": "+30 %",
+      "de 10 a 7": "−30 %",
+      "de 25 a 50": "+100 %",
+      "de 50 a 25": "−50 %"
+     }
+    },
+    "e": "Diferencia sobre el valor inicial: 3 ÷ 10 = 30 %; −3 ÷ 10 = −30 %; 25 ÷ 25 = 100 %; −25 ÷ 50 = −50 %.",
+    "n": "aplicar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "numeric",
+    "p": "Un libro tiene 280 páginas y Mora leyó el 65 %. ¿Cuántas páginas leyó?",
+    "o": {},
+    "r": {
+     "acepta": [
+      182
+     ]
+    },
+    "e": "280 × 65 = 18.200 y 18.200 ÷ 100 = 182 páginas.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "short_answer",
+    "p": "Escribí el 36 % como fracción simplificada.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "9/25"
+     ]
+    },
+    "e": "36 % es 36/100. Se divide arriba y abajo por 4: 36 ÷ 4 = 9 y 100 ÷ 4 = 25.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "numeric",
+    "p": "En un curso de 45 personas, 27 aprobaron el primer intento. ¿Qué porcentaje es? Escribí solo el número.",
+    "o": {},
+    "r": {
+     "acepta": [
+      60
+     ]
+    },
+    "e": "27 ÷ 45 = 0,6 y 0,6 × 100 = 60 %.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "Un monitor de $ 90.000 tiene un descuento del 12 %. ¿Cuál es el precio final?",
+    "o": [
+     "$ 78.000",
+     "$ 89.988",
+     "$ 10.800",
+     "$ 79.200"
+    ],
+    "r": {
+     "correcta": "$ 79.200"
+    },
+    "e": "Se paga 100 − 12 = 88 %: 90.000 × 0,88 = 79.200. 10.800 es solo lo que se descuenta.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "fill_blank",
+    "p": "Dos descuentos seguidos de 25 % y 20 %: el factor total es ___ y el descuento total es de ___ %.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "0,6",
+       "0.6",
+       "0,60"
+      ],
+      [
+       "40"
+      ]
+     ]
+    },
+    "e": "0,75 × 0,8 = 0,6. Se paga el 60 %, así que se descuenta 100 − 60 = 40 %. Sumando daría 45, que está mal.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "keywords",
+    "p": "Un comercio subió sus precios 20 % y la semana siguiente los bajó 20 %. El dueño dice que quedaron igual. Explicá si tiene razón y por qué.",
+    "o": {
+     "ayuda": "Escribí una o dos frases."
+    },
+    "r": "No quedan igual: la baja se calcula sobre el precio nuevo, que es mayor. 1,2 × 0,8 = 0,96: quedan 4 % más baratos.",
+    "e": "No quedan igual: la baja se calcula sobre el precio nuevo, que es mayor. 1,2 × 0,8 = 0,96: quedan 4 % más baratos.",
+    "n": "error"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "numeric",
+    "p": "Se depositan $ 18.000 al 6 % anual de interés simple durante 5 años. ¿Cuál es el interés total? Escribí solo el número.",
+    "o": {},
+    "r": {
+     "acepta": [
+      5400
+     ]
+    },
+    "e": "Un año: 18.000 × 0,06 = 1.080. Cinco años: 1.080 × 5 = 5.400.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "numeric",
+    "p": "Un capital de $ 15.000 al 4 % anual de interés simple ganó $ 1.800. ¿Cuántos años pasaron?",
+    "o": {},
+    "r": {
+     "acepta": [
+      3
+     ]
+    },
+    "e": "Un año: 15.000 × 0,04 = 600. Años: 1.800 ÷ 600 = 3.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "true_false",
+    "p": "En el interés simple, el segundo año se gana más que el primero porque ya hay más dinero.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "En el interés simple se calcula siempre sobre el capital inicial, así que todos los años se gana lo mismo.",
+    "n": "error"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "numeric",
+    "p": "La cantidad de visitas a un museo pasó de 1.200 a 1.560. ¿Cuál fue la variación porcentual? Escribí solo el número.",
+    "o": {},
+    "r": {
+     "acepta": [
+      30
+     ]
+    },
+    "e": "1.560 − 1.200 = 360. 360 ÷ 1.200 = 0,3. Por 100: 30 %.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "Un teléfono pasó de $ 64.000 a $ 48.000. ¿Cuál fue la variación porcentual?",
+    "o": [
+     "−16 %",
+     "−25 %",
+     "+25 %",
+     "−33 %"
+    ],
+    "r": {
+     "correcta": "−25 %"
+    },
+    "e": "48.000 − 64.000 = −16.000. Se divide por el inicial: −16.000 ÷ 64.000 = −0,25, o sea −25 %.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multi_select",
+    "p": "Marcá todas las afirmaciones correctas sobre un valor que pasa de 125 a 150.",
+    "o": [
+     "La variación es +25 %",
+     "La variación es +20 %",
+     "Se divide por 125",
+     "La diferencia es 25"
+    ],
+    "r": {
+     "correctas": [
+      "La diferencia es 25",
+      "La variación es +20 %",
+      "Se divide por 125"
+     ]
+    },
+    "e": "150 − 125 = 25. Se divide por el inicial: 25 ÷ 125 = 0,2, que es 20 %.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "keywords",
+    "p": "Una compañera calculó la variación de 50 a 80 haciendo 30 ÷ 80. Explicá cuál es el error y cuál es el resultado correcto.",
+    "o": {
+     "ayuda": "Escribí una o dos frases."
+    },
+    "r": "Hay que dividir por el valor inicial, 50, y no por el final. 30 ÷ 50 = 0,6: subió 60 %.",
+    "e": "Hay que dividir por el valor inicial, 50, y no por el final. 30 ÷ 50 = 0,6: subió 60 %.",
+    "n": "error"
+   }
+  ]
+ ],
+ "actualizar_preguntas": true
+}

@@ -1,1 +1,239 @@
-{"slug": "mat2-m6-n4", "step_id": "465ae520-a31f-4e82-9445-9384fb46bf0b", "materia": "Matemática II", "titulo": "Razones en velocidad y densidad", "sub": "Matemática II · Misión 6 · Nivel 4", "escenas": [{"t": "reto", "texto": "Un auto recorre 150 km en 2 horas. ¿Cuál es su velocidad?", "segundos": 6, "respuesta": "75 km/h", "emoji": "🚗", "titulo": "RAZONES", "sub": "velocidad y densidad", "voz": ["Desafío: un auto recorre ciento cincuenta kilómetros en dos horas. ¿Cuál es su velocidad? Seis segundos.", "Va a *setenta y cinco kilómetros por hora*.", "Hoy vamos a ver razones con unidades: velocidad y densidad."]}, {"t": "definicion", "palabra": "Velocidad", "texto": "Razón entre la distancia recorrida y el tiempo empleado: v = d ÷ t.", "emoji": "🚗", "voz": ["La *velocidad* es la razón entre la distancia recorrida y el tiempo empleado.", "Se calcula dividiendo la distancia por el tiempo."]}, {"t": "sistema", "titulo": "RAZÓN CON UNIDADES", "proceso": {"txt": "Se divide", "emoji": "➗"}, "entradas": [{"tipo": "dato", "txt": "Distancia: 150 km"}, {"tipo": "dato", "txt": "Tiempo: 2 h"}], "salidas": [{"tipo": "resultado", "txt": "75 km/h"}], "voz": ["Veamos las partes de una razón con unidades.", "La distancia es ciento cincuenta kilómetros.", "El tiempo es dos horas.", "Se dividen, y el resultado es *setenta y cinco kilómetros por hora*."]}, {"t": "deslizador", "titulo": "A 60 km/h", "min": 0, "max": 3, "emoji": "🚗", "paradas": [{"v": 0, "txt": "0 km"}, {"v": 1, "txt": "60 km"}, {"v": 2, "txt": "120 km"}, {"v": 3, "txt": "180 km"}], "voz": ["Deslicemos el tiempo y miremos la distancia a sesenta kilómetros por hora: con cero horas, cero kilómetros.", "Con una hora, sesenta kilómetros.", "Con dos horas, ciento veinte.", "Y con tres horas, ciento ochenta kilómetros."], "unidad": "h"}, {"t": "linea", "titulo": "RAZONES CON UNIDADES", "eventos": [{"fecha": "km/h", "txt": "velocidad", "emoji": "🚗"}, {"fecha": "g/cm³", "txt": "densidad", "emoji": "⚖️"}, {"fecha": "$/kg", "txt": "precio por kilo", "emoji": "🛒"}, {"fecha": "hab/km²", "txt": "densidad de población", "emoji": "🏙️"}], "voz": ["Muchas razones llevan unidad: kilómetros por hora para la velocidad.", "Gramos por centímetro cúbico para la densidad.", "Pesos por kilo para el precio.", "Y habitantes por kilómetro cuadrado para la densidad de población."]}, {"t": "tabla", "titulo": "DENSIDAD = MASA ÷ VOLUMEN", "columnas": ["Material", "Masa", "Volumen", "Densidad"], "filas": [["Agua", "100 g", "100 cm³", "1 g/cm³"], ["Hierro", "780 g", "100 cm³", "7,8 g/cm³"], ["Aceite", "90 g", "100 cm³", "0,9 g/cm³"]], "voz": ["La *densidad* es la razón entre la masa y el volumen.", "El agua tiene una densidad de uno.", "El hierro, siete coma ocho: es mucho más denso.", "Y el aceite, cero coma nueve: es menos denso que el agua, por eso flota."]}, {"t": "quiz4", "pregunta": "Un cuerpo tiene masa 200 g y volumen 50 cm³. ¿Cuál es su densidad?", "opciones": ["4 g/cm³", "0,25 g/cm³", "250 g/cm³"], "correcta": 0, "voz": ["Te toca: masa doscientos gramos y volumen cincuenta centímetros cúbicos.", "La densidad es la masa dividida el volumen.", "Doscientos dividido cincuenta da *cuatro gramos por centímetro cúbico*."]}, {"t": "errores", "items": [{"mal": "Dividir al revés: tiempo ÷ distancia", "bien": "Distancia ÷ tiempo"}, {"mal": "Olvidar la unidad del resultado", "bien": "Escribir km/h o g/cm³"}], "voz": ["Errores típicos.", "Dividir al *revés*: la velocidad es distancia sobre tiempo.", "Y olvidar la *unidad* del resultado."]}, {"t": "pregunta", "pregunta": "Una moto recorre 180 km en 3 horas. ¿Cuál es su velocidad?", "opciones": ["60 km/h", "540 km/h", "0,02 km/h"], "correcta": 0, "voz": ["Practiquemos: una moto recorre ciento ochenta kilómetros en tres horas.", "Se divide la distancia por el tiempo.", "La velocidad es *sesenta kilómetros por hora*."]}, {"t": "resumen", "voz": ["Repasemos.", "Las razones con *unidades* comparan cantidades de distinto tipo.", "La *velocidad* es distancia sobre tiempo, y la *densidad*, masa sobre volumen.", "El resultado siempre lleva *unidad*.", "¡Clase terminada! Ahora, *a practicar*."], "items": [["VELOCIDAD", "d ÷ t"], ["DENSIDAD", "m ÷ V"], ["UNIDAD", "km/h, g/cm³"]], "fin": {"titulo": "¡CLASE TERMINADA!", "sub": "Ahora, a practicar 🚀"}}]}
+{
+ "slug": "mat2-m6-n4",
+ "step_id": "465ae520-a31f-4e82-9445-9384fb46bf0b",
+ "materia": "Matemática II",
+ "titulo": "Razones en velocidad y densidad",
+ "sub": "Matemática II · Misión 6 · Nivel 4",
+ "escenas": [
+  {
+   "t": "reto",
+   "texto": "Un auto recorre 150 km en 2 horas. ¿Cuál es su velocidad?",
+   "segundos": 6,
+   "respuesta": "75 km/h",
+   "emoji": "🚗",
+   "titulo": "RAZONES",
+   "sub": "velocidad y densidad",
+   "voz": [
+    "Desafío: un auto recorre ciento cincuenta kilómetros en dos horas. ¿Cuál es su velocidad? Seis segundos.",
+    "Va a setenta y cinco kilómetros por hora: 150 kilómetros dividido 2 horas.",
+    "Hoy vamos a ver razones con unidades: velocidad y densidad."
+   ]
+  },
+  {
+   "t": "definicion",
+   "palabra": "Velocidad",
+   "texto": "Razón entre la distancia recorrida y el tiempo empleado: v = d ÷ t.",
+   "emoji": "🚗",
+   "voz": [
+    "La *velocidad* es la razón entre la distancia recorrida y el tiempo empleado.",
+    "Se calcula dividiendo la distancia por el tiempo."
+   ]
+  },
+  {
+   "t": "sistema",
+   "titulo": "RAZÓN CON UNIDADES",
+   "proceso": {
+    "txt": "150 ÷ 2",
+    "emoji": "➗"
+   },
+   "entradas": [
+    {
+     "tipo": "dato",
+     "txt": "Distancia: 150 km"
+    },
+    {
+     "tipo": "dato",
+     "txt": "Tiempo: 2 h"
+    }
+   ],
+   "salidas": [
+    {
+     "tipo": "resultado",
+     "txt": "75 km/h"
+    }
+   ],
+   "voz": [
+    "Veamos las partes de una razón con unidades.",
+    "La distancia es ciento cincuenta kilómetros.",
+    "El tiempo es dos horas.",
+    "150 dividido 2: el resultado es setenta y cinco kilómetros por hora, lo que recorre en cada hora."
+   ]
+  },
+  {
+   "t": "deslizador",
+   "titulo": "A 60 km/h",
+   "min": 0,
+   "max": 3,
+   "emoji": "🚗",
+   "paradas": [
+    {
+     "v": 0,
+     "txt": "60 × 0 = 0 km"
+    },
+    {
+     "v": 1,
+     "txt": "60 × 1 = 60 km"
+    },
+    {
+     "v": 2,
+     "txt": "60 × 2 = 120 km"
+    },
+    {
+     "v": 3,
+     "txt": "60 × 3 = 180 km"
+    }
+   ],
+   "voz": [
+    "Deslicemos el tiempo y miremos la distancia a sesenta kilómetros por hora. La distancia es 60 por las horas: con cero horas, cero kilómetros.",
+    "Con una hora, 60 por 1: sesenta kilómetros.",
+    "Con dos horas, 60 por 2: ciento veinte.",
+    "Y con tres horas, 60 por 3: ciento ochenta kilómetros."
+   ],
+   "unidad": "h"
+  },
+  {
+   "t": "linea",
+   "titulo": "RAZONES CON UNIDADES",
+   "eventos": [
+    {
+     "fecha": "km/h",
+     "txt": "velocidad",
+     "emoji": "🚗"
+    },
+    {
+     "fecha": "g/cm³",
+     "txt": "densidad",
+     "emoji": "⚖️"
+    },
+    {
+     "fecha": "$/kg",
+     "txt": "precio por kilo",
+     "emoji": "🛒"
+    },
+    {
+     "fecha": "hab/km²",
+     "txt": "densidad de población",
+     "emoji": "🏙️"
+    }
+   ],
+   "voz": [
+    "Muchas razones llevan unidad: kilómetros por hora para la velocidad.",
+    "Gramos por centímetro cúbico para la densidad.",
+    "Pesos por kilo para el precio.",
+    "Y habitantes por kilómetro cuadrado para la densidad de población."
+   ]
+  },
+  {
+   "t": "tabla",
+   "titulo": "DENSIDAD = MASA ÷ VOLUMEN",
+   "columnas": [
+    "Material",
+    "Masa",
+    "Volumen",
+    "Densidad"
+   ],
+   "filas": [
+    [
+     "Agua",
+     "100 g",
+     "100 cm³",
+     "100 ÷ 100 = 1 g/cm³"
+    ],
+    [
+     "Hierro",
+     "780 g",
+     "100 cm³",
+     "780 ÷ 100 = 7,8 g/cm³"
+    ],
+    [
+     "Aceite",
+     "90 g",
+     "100 cm³",
+     "90 ÷ 100 = 0,9 g/cm³"
+    ]
+   ],
+   "voz": [
+    "La *densidad* es la razón entre la masa y el volumen.",
+    "El agua: 100 gramos dividido 100 centímetros cúbicos da una densidad de uno.",
+    "El hierro: 780 dividido 100 es siete coma ocho. Es mucho más denso.",
+    "Y el aceite: 90 dividido 100 es cero coma nueve. Es menos denso que el agua, por eso flota."
+   ]
+  },
+  {
+   "t": "quiz4",
+   "pregunta": "Un cuerpo tiene masa 200 g y volumen 50 cm³. ¿Cuál es su densidad?",
+   "opciones": [
+    "4 g/cm³",
+    "0,25 g/cm³",
+    "250 g/cm³"
+   ],
+   "correcta": 0,
+   "voz": [
+    "Te toca: masa doscientos gramos y volumen cincuenta centímetros cúbicos.",
+    "La densidad es la masa dividida el volumen.",
+    "Doscientos dividido cincuenta da *cuatro gramos por centímetro cúbico*."
+   ]
+  },
+  {
+   "t": "errores",
+   "items": [
+    {
+     "mal": "Dividir al revés: tiempo ÷ distancia",
+     "bien": "Distancia ÷ tiempo"
+    },
+    {
+     "mal": "Olvidar la unidad del resultado",
+     "bien": "Escribir km/h o g/cm³"
+    }
+   ],
+   "voz": [
+    "Errores típicos.",
+    "Dividir al *revés*: la velocidad es distancia sobre tiempo.",
+    "Y olvidar la *unidad* del resultado."
+   ]
+  },
+  {
+   "t": "pregunta",
+   "pregunta": "Una moto recorre 180 km en 3 horas. ¿Cuál es su velocidad?",
+   "opciones": [
+    "60 km/h",
+    "540 km/h",
+    "0,02 km/h"
+   ],
+   "correcta": 0,
+   "voz": [
+    "Practiquemos: una moto recorre ciento ochenta kilómetros en tres horas.",
+    "Se divide la distancia por el tiempo.",
+    "180 dividido 3 es 60: la velocidad es sesenta kilómetros por hora."
+   ]
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos.",
+    "Las razones con *unidades* comparan cantidades de distinto tipo.",
+    "La *velocidad* es distancia sobre tiempo, y la *densidad*, masa sobre volumen.",
+    "El resultado siempre lleva *unidad*.",
+    "¡Clase terminada! Ahora, *a practicar*."
+   ],
+   "items": [
+    [
+     "VELOCIDAD",
+     "d ÷ t"
+    ],
+    [
+     "DENSIDAD",
+     "m ÷ V"
+    ],
+    [
+     "UNIDAD",
+     "km/h, g/cm³"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

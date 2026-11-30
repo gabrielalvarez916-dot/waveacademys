@@ -250,13 +250,14 @@
   // ======================= NÚMEROS =======================
   M.porcentaje_barra = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
     var modo = p.modo || 'parte';
-    escena(el, ctrl('p', 'Porcentaje', 5, 95, 5, 25, ' %') + ctrl('t', 'Cantidad', 100, 5000, 100, 2400), function (o) { var parte = o.t * o.p / 100;
+    escena(el, ctrl('p', 'Porcentaje', 5, 95, 5, p.pc || 25, ' %') + ctrl('t', 'Cantidad', 100, 5000, 100, p.t || 2400), function (o) { var parte = o.t * o.p / 100;
       var barra = function (w) { return '<div class="lb2-barra"><i style="width:' + w + '%"></i><span>' + (w ? o.p + ' %' : '') + '</span></div><div class="lb2-esc"><span>0</span><span>' + fmt(o.t) + ' = 100 %</span></div>'; };
       var P = [{ vis: barra(0), txt: 'La barra entera es el total: <b>' + fmt(o.t) + ' = 100 %</b>.' },
         { vis: barra(o.p), txt: 'Pintamos el <b>' + o.p + ' %</b>: ' + o.p + ' de cada 100 partes.' },
         { vis: barra(o.p) + '<p class="lb-cn-res">' + fmt(o.t) + ' × ' + o.p + ' ÷ 100 = ' + fmt(parte) + '</p>', txt: 'Para calcularlo: multiplicamos por ' + o.p + ' y dividimos por 100.' }];
       if (modo === 'aumento' || modo === 'descuento') { var fin = modo === 'aumento' ? o.t + parte : o.t - parte;
-        P.push({ vis: barra(o.p) + '<p class="lb-cn-res">' + fmt(o.t) + (modo === 'aumento' ? ' + ' : ' − ') + fmt(parte) + ' = $' + fmt(fin) + '</p>', txt: (modo === 'aumento' ? 'Es un aumento: lo sumamos' : 'Es un descuento: lo restamos') + ' al precio.' }); }
+        P.push({ vis: barra(o.p) + '<p class="lb-cn-res">' + fmt(o.t) + (modo === 'aumento' ? ' + ' : ' − ') + fmt(parte) + ' = $' + fmt(fin) + '</p>', txt: (modo === 'aumento' ? 'Es un aumento: lo sumamos' : 'Es un descuento: lo restamos') + ' al precio.' });
+        if (p.factor) { var pp = modo === 'aumento' ? 100 + o.p : 100 - o.p; P.push({ vis: barra(o.p) + '<p class="lb-cn-res">' + fmt(o.t) + ' × ' + fmt(pp / 100) + ' = $' + fmt(fin) + '</p>', txt: 'En un solo paso: 100 % ' + (modo === 'aumento' ? '+ ' : '− ') + o.p + ' % = ' + pp + ' %, y ' + pp + ' ÷ 100 = <b>' + fmt(pp / 100) + '</b>. Ese número es el <b>factor</b>: multiplicando una sola vez da el precio final.' }); } }
       return P; });
   } };
   M.porcentaje = { tipo: 'ejercicio', render: function (el, p, api) {

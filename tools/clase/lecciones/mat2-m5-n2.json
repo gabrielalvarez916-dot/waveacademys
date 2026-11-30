@@ -1,1 +1,176 @@
-{"slug": "mat2-m5-n2", "step_id": "bcdedbf5-2bb7-4201-b969-d4f1c793c5a5", "materia": "Matemática II", "titulo": "Aumentos y descuentos sucesivos", "sub": "Matemática II · Misión 5 · Nivel 2", "escenas": [{"t": "prediccion", "pregunta": "¿Qué conviene más?", "a": {"txt": "Descuento 20 % y luego 10 %", "emoji": "🟦"}, "b": {"txt": "Un solo descuento del 30 %", "emoji": "🟧"}, "correcta": "b", "resultado": "El 30 % descuenta más: 0,8 × 0,9 = 0,72, es decir, 28 %", "voz": ["Predicción: ¿qué conviene más, un descuento del veinte por ciento y luego uno del diez, o un solo descuento del treinta?", "Tres, dos, uno…", "Conviene el *treinta por ciento*: los dos descuentos juntos equivalen a un veintiocho por ciento."]}, {"t": "definicion", "palabra": "Descuentos y aumentos sucesivos", "texto": "Cada porcentaje se aplica sobre el resultado anterior, por eso no se suman: se multiplican los factores de variación.", "emoji": "🔁", "voz": ["En los *aumentos y descuentos sucesivos*, cada porcentaje se aplica sobre el resultado *anterior*.", "Por eso los porcentajes no se suman: se multiplican los factores."]}, {"t": "patron", "titulo": "UN PRECIO QUE SUBE 10 % CADA MES", "items": ["100", "110", "121"], "falta": "133,1", "regla": "se multiplica por 1,1", "voz": ["Un precio que sube un diez por ciento cada mes.", "Cien, ciento diez, ciento veintiuno: cada mes se multiplica por uno coma uno.", "El mes siguiente es *ciento treinta y tres coma uno*."]}, {"t": "comparar", "a": {"cab": "DESCUENTO", "texto": "Se multiplica por 1 − porcentaje: 0,8 para un 20 %", "emoji": "⬇️"}, "b": {"cab": "AUMENTO", "texto": "Se multiplica por 1 + porcentaje: 1,2 para un 20 %", "emoji": "⬆️"}, "signo": "vs", "voz": ["Hay un factor para cada caso.", "Para un *descuento* del veinte por ciento se multiplica por cero coma ocho.", "Para un *aumento* del veinte por ciento se multiplica por uno coma dos."]}, {"t": "corrige", "titulo": "CORREGIR LOS ERRORES", "cambios": [{"antes": "Aumento 10 % y descuento 10 % vuelven al precio original", "despues": "1,1 × 0,9 = 0,99: queda 1 % menos", "motivo": "los porcentajes se aplican sobre bases distintas"}, {"antes": "20 % + 30 % de descuento = 50 %", "despues": "0,8 × 0,7 = 0,56: el descuento total es 44 %", "motivo": "los descuentos no se suman"}], "voz": ["Corrijamos dos errores comunes.", "Un aumento y un descuento del diez por ciento *no* se cancelan: uno coma uno por cero coma nueve da cero coma noventa y nueve.", "Y dos descuentos de veinte y treinta no suman cincuenta: dan *cuarenta y cuatro por ciento*."]}, {"t": "vof", "afirmacion": "Un aumento del 50 % y un descuento del 50 % dejan el precio igual", "emoji": "🏷️", "verdadero": false, "explicacion": "1,5 × 0,5 = 0,75: el precio queda 25 % más bajo.", "voz": ["Verdadero o falso: un aumento del cincuenta por ciento y un descuento del cincuenta por ciento dejan el precio igual.", "Es *falso*.", "Uno coma cinco por cero coma cinco da cero coma setenta y cinco: el precio queda un veinticinco por ciento más bajo."]}, {"t": "errores", "items": [{"mal": "Sumar los porcentajes sucesivos", "bien": "Multiplicar los factores de variación"}, {"mal": "Aplicar el segundo porcentaje sobre el precio original", "bien": "Aplicarlo sobre el resultado anterior"}], "voz": ["Errores típicos.", "Sumar los porcentajes: hay que *multiplicar* los factores.", "Y aplicar el segundo porcentaje sobre el precio *original*: se aplica sobre el resultado anterior."]}, {"t": "consejo", "titulo": "UN TRUCO", "texto": "Pasar cada porcentaje a un factor", "emoji": "💡", "voz": ["Un truco: se pasa cada porcentaje a un factor, uno más o uno menos el porcentaje, y se multiplican todos."]}, {"t": "pregunta", "pregunta": "Un artículo de $200 sube 10 % y luego baja 10 %. ¿Cuánto cuesta?", "opciones": ["$198", "$200", "$180"], "correcta": 0, "voz": ["Practiquemos: un artículo de doscientos pesos sube un diez por ciento y luego baja un diez por ciento.", "Cada porcentaje se aplica sobre el resultado anterior.", "Queda en *ciento noventa y ocho pesos*."]}, {"t": "resumen", "voz": ["Repasemos.", "En los aumentos y descuentos sucesivos, cada porcentaje se aplica sobre el resultado *anterior*.", "Se multiplican los *factores*: cero coma ocho para un descuento de veinte, uno coma dos para un aumento de veinte.", "Los porcentajes *no se suman*.", "¡Clase terminada! Ahora, *a practicar*."], "items": [["FACTOR", "1 ± porcentaje"], ["SUCESIVOS", "se multiplican"], ["NO SE SUMAN", "base distinta"]], "fin": {"titulo": "¡CLASE TERMINADA!", "sub": "Ahora, a practicar 🚀"}}]}
+{
+ "slug": "mat2-m5-n2",
+ "step_id": "bcdedbf5-2bb7-4201-b969-d4f1c793c5a5",
+ "materia": "Matemática II",
+ "titulo": "Aumentos y descuentos sucesivos",
+ "sub": "Matemática II · Misión 5 · Nivel 2",
+ "escenas": [
+  {
+   "t": "prediccion",
+   "pregunta": "¿Qué conviene más?",
+   "a": {
+    "txt": "Descuento 20 % y luego 10 %",
+    "emoji": "🟦"
+   },
+   "b": {
+    "txt": "Un solo descuento del 30 %",
+    "emoji": "🟧"
+   },
+   "correcta": "b",
+   "resultado": "El 30 % descuenta más: 0,8 × 0,9 = 0,72, es decir, 28 %",
+   "voz": [
+    "Predicción: ¿qué conviene más, un descuento del veinte por ciento y luego uno del diez, o un solo descuento del treinta?",
+    "Tres, dos, uno…",
+    "Conviene el treinta por ciento. Con el veinte de descuento pagás el 80 por ciento, cero coma ocho. Con el diez, el 90 por ciento de eso, cero coma nueve. Cero coma ocho por cero coma nueve es cero coma setenta y dos: pagás 72 de cada 100, un descuento del veintiocho por ciento."
+   ]
+  },
+  {
+   "t": "definicion",
+   "palabra": "Descuentos y aumentos sucesivos",
+   "texto": "Cada porcentaje se aplica sobre el resultado anterior, por eso no se suman: se multiplican los factores de variación.",
+   "emoji": "🔁",
+   "voz": [
+    "En los *aumentos y descuentos sucesivos*, cada porcentaje se aplica sobre el resultado *anterior*.",
+    "Por eso los porcentajes no se suman: se multiplican los factores."
+   ]
+  },
+  {
+   "t": "patron",
+   "titulo": "UN PRECIO QUE SUBE 10 % CADA MES",
+   "items": [
+    "100",
+    "110",
+    "121"
+   ],
+   "falta": "133,1",
+   "regla": "100 % + 10 % = 110 % → × 1,1",
+   "voz": [
+    "Un precio que sube un diez por ciento cada mes.",
+    "Cien, ciento diez, ciento veintiuno. Subir un diez por ciento es pasar a tener el ciento diez por ciento, que es 1,1. Entonces 100 por 1,1 es 110, y 110 por 1,1 es 121.",
+    "El mes siguiente es 121 por 1,1: ciento treinta y tres coma uno."
+   ]
+  },
+  {
+   "t": "comparar",
+   "a": {
+    "cab": "DESCUENTO",
+    "texto": "Se multiplica por 1 − porcentaje: 0,8 para un 20 %",
+    "emoji": "⬇️"
+   },
+   "b": {
+    "cab": "AUMENTO",
+    "texto": "Se multiplica por 1 + porcentaje: 1,2 para un 20 %",
+    "emoji": "⬆️"
+   },
+   "signo": "vs",
+   "voz": [
+    "Hay un factor para cada caso.",
+    "Con un descuento del veinte por ciento queda el 100 menos 20, el 80 por ciento: se multiplica por cero coma ocho.",
+    "Con un aumento del veinte por ciento queda el 100 más 20, el 120 por ciento: se multiplica por uno coma dos."
+   ]
+  },
+  {
+   "t": "corrige",
+   "titulo": "CORREGIR LOS ERRORES",
+   "cambios": [
+    {
+     "antes": "Aumento 10 % y descuento 10 % vuelven al precio original",
+     "despues": "1,1 × 0,9 = 0,99: queda 1 % menos",
+     "motivo": "los porcentajes se aplican sobre bases distintas"
+    },
+    {
+     "antes": "20 % + 30 % de descuento = 50 %",
+     "despues": "0,8 × 0,7 = 0,56: el descuento total es 44 %",
+     "motivo": "los descuentos no se suman"
+    }
+   ],
+   "voz": [
+    "Corrijamos dos errores comunes.",
+    "Un aumento y un descuento del diez por ciento *no* se cancelan: uno coma uno por cero coma nueve da cero coma noventa y nueve. El 1,1 es el 110 por ciento y el 0,9 es el 90 por ciento. El 0,99 es el 99 por ciento: falta un uno por ciento.",
+    "Y dos descuentos de veinte y treinta no suman cincuenta: dan *cuarenta y cuatro por ciento*. 0,8 es lo que queda después del veinte y 0,7 después del treinta. Se paga el 56 por ciento, y 100 menos 56 es 44."
+   ]
+  },
+  {
+   "t": "vof",
+   "afirmacion": "Un aumento del 50 % y un descuento del 50 % dejan el precio igual",
+   "emoji": "🏷️",
+   "verdadero": false,
+   "explicacion": "1,5 × 0,5 = 0,75: el precio queda 25 % más bajo.",
+   "voz": [
+    "Verdadero o falso: un aumento del cincuenta por ciento y un descuento del cincuenta por ciento dejan el precio igual.",
+    "Es *falso*.",
+    "El aumento es 1 más 0,5, uno coma cinco, y el descuento es 1 menos 0,5, cero coma cinco. Uno coma cinco por cero coma cinco da cero coma setenta y cinco, el 75 por ciento. 100 menos 75: el precio queda un veinticinco por ciento más bajo."
+   ]
+  },
+  {
+   "t": "errores",
+   "items": [
+    {
+     "mal": "Sumar los porcentajes sucesivos",
+     "bien": "Multiplicar los factores de variación"
+    },
+    {
+     "mal": "Aplicar el segundo porcentaje sobre el precio original",
+     "bien": "Aplicarlo sobre el resultado anterior"
+    }
+   ],
+   "voz": [
+    "Errores típicos.",
+    "Sumar los porcentajes: hay que *multiplicar* los factores.",
+    "Y aplicar el segundo porcentaje sobre el precio *original*: se aplica sobre el resultado anterior."
+   ]
+  },
+  {
+   "t": "consejo",
+   "titulo": "UN TRUCO",
+   "texto": "Pasar cada porcentaje a un factor",
+   "emoji": "💡",
+   "voz": [
+    "Un truco: se pasa cada porcentaje a un factor, uno más o uno menos el porcentaje, y se multiplican todos."
+   ]
+  },
+  {
+   "t": "pregunta",
+   "pregunta": "Un artículo de $200 sube 10 % y luego baja 10 %. ¿Cuánto cuesta?",
+   "opciones": [
+    "$198",
+    "$200",
+    "$180"
+   ],
+   "correcta": 0,
+   "voz": [
+    "Practiquemos: un artículo de doscientos pesos sube un diez por ciento y luego baja un diez por ciento.",
+    "Cada porcentaje se aplica sobre el resultado anterior.",
+    "Primero sube: 200 por 1,1 es 220. Después baja sobre ese precio: 220 por 0,9 es ciento noventa y ocho pesos."
+   ]
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos.",
+    "En los aumentos y descuentos sucesivos, cada porcentaje se aplica sobre el resultado *anterior*.",
+    "Se multiplican los *factores*: cero coma ocho para un descuento de veinte, uno coma dos para un aumento de veinte.",
+    "Los porcentajes *no se suman*.",
+    "¡Clase terminada! Ahora, *a practicar*."
+   ],
+   "items": [
+    [
+     "FACTOR",
+     "1 ± porcentaje"
+    ],
+    [
+     "SUCESIVOS",
+     "se multiplican"
+    ],
+    [
+     "NO SE SUMAN",
+     "base distinta"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}
