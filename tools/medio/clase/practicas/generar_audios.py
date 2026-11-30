@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Genera los audios cortos del taller de vocales con la voz argentina de ElevenLabs."""
+"""Genera los audios cortos del taller de lectura con la voz argentina de ElevenLabs."""
 import os, json, urllib.request, urllib.error, pathlib, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent
@@ -17,26 +17,37 @@ VOCALES = {
  "o": ("Oooooooo. Oooooooo. Oooooooo.", "O de oso. O de ojo. O de oveja."),
  "u": ("Uuuuuuuu. Uuuuuuuu. Uuuuuuuu.", "U de uvas. U de unicornio. U de uno.")
 }
+
+# Consonantes: un solo audio por sonido (B y V, S y Z, C, K y Q, Y y LL lo comparten). La H es muda.
+# Los que se alargan van con la letra repetida; los cortos, dentro de la sílaba, como en las clases animadas.
+CONSONANTES = {
+ "m": "Mmmm. Mmmm. Mmmm.", "s": "Ssss. Ssss. Ssss.", "l": "Llll. Llll. Llll.", "n": "Nnnn. Nnnn. Nnnn.",
+ "r": "Rrrr. Rrrr. Rrrr.", "f": "Ffff. Ffff. Ffff.", "j": "Jjjj. Jjjj. Jjjj.", "enie": "Ññññ. Ññññ. Ññññ.",
+ "p": "Pa, pe, pi, po, pu.", "t": "Ta, te, ti, to, tu.", "d": "Da, de, di, do, du.", "b": "Ba, be, bi, bo, bu.",
+ "k": "Ca, co, cu.", "g": "Ga, go, gu.", "y": "Ya, ye, yi, yo, yu.", "x": "Xa, xe, xi, xo, xu."
+}
+
+PEDIDOS = [(f"{l}{suf}.mp3", t) for l, textos in VOCALES.items() for suf, t in zip(("", "-ejemplos"), textos)]
+PEDIDOS += [(f"{l}.mp3", t) for l, t in CONSONANTES.items()]
 OUT.mkdir(parents=True, exist_ok=True)
-for letra, textos in VOCALES.items():
-    for sufijo, texto in zip(("", "-ejemplos"), textos):
-        destino = OUT / f"{letra}{sufijo}.mp3"
-        if destino.exists() and destino.stat().st_size > 1000:
-            print("Ya existe, no se repite:", destino.name); continue
-        payload = json.dumps({
-            "text": texto, "model_id": MODEL,
-            "voice_settings": {"stability": 0.5, "similarity_boost": 0.75}
-        }).encode()
-        req = urllib.request.Request(
-            f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE}?output_format=mp3_44100_128",
-            data=payload, headers={"xi-api-key": KEY, "content-type": "application/json"}
-        )
-        try:
-            with urllib.request.urlopen(req, timeout=120) as response:
-                audio = response.read()
-        except urllib.error.HTTPError as e:
-            raise SystemExit(f"ElevenLabs respondió {e.code}: {e.read().decode(errors='replace')[:500]}")
-        if len(audio) < 1000:
-            raise SystemExit("ElevenLabs devolvió un audio demasiado pequeño: " + destino.name)
-        destino.write_bytes(audio)
-        print("Generado:", destino.name, len(audio), "bytes")
+for nombre, texto in PEDIDOS:
+    destino = OUT / nombre
+    if destino.exists() and destino.stat().st_size > 1000:
+        print("Ya existe, no se repite:", destino.name); continue
+    payload = json.dumps({
+        "text": texto, "model_id": MODEL,
+        "voice_settings": {"stability": 0.5, "similarity_boost": 0.75}
+    }).encode()
+    req = urllib.request.Request(
+        f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE}?output_format=mp3_44100_128",
+        data=payload, headers={"xi-api-key": KEY, "content-type": "application/json"}
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=120) as response:
+            audio = response.read()
+    except urllib.error.HTTPError as e:
+        raise SystemExit(f"ElevenLabs respondió {e.code}: {e.read().decode(errors='replace')[:500]}")
+    if len(audio) < 1000:
+        raise SystemExit("ElevenLabs devolvió un audio demasiado pequeño: " + destino.name)
+    destino.write_bytes(audio)
+    print("Generado:", destino.name, len(audio), "bytes")
