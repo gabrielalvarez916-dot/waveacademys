@@ -224,7 +224,7 @@
 
     // Carpeta ya entregada (el alumno carga sus respuestas y la app las corrige sin IA)
     var pdfIds = [];
-    Object.keys(porLeccion).forEach(function (lid) { var pp = porLeccion[lid].pdf; if (pp && ((pp.tiene && pp.carpeta.length) || fichas[lid])) pdfIds.push(pp.id); });
+    Object.keys(porLeccion).forEach(function (lid) { var pp = porLeccion[lid].pdf; if (pp && (pp.carpeta.length || fichas[lid])) pdfIds.push(pp.id); });
     var carpeta = {};
     if (pdfIds.length) {
       var ce = await sb.rpc('carpeta_estado', { p_steps: pdfIds });
@@ -261,7 +261,7 @@
     if (p.pdf && D.interactiva && D.interactiva[l.id]) r.push('leccion'); // lección interactiva en lugar del PDF
     else if (p.pdf && p.pdf.tiene) r.push('pdf');
     // Paso a paso como paso del nivel: oculto (lo reemplaza la lección interactiva). Las filas step_by_step siguen en Supabase por si se quiere volver. // Paso a paso (solo en las lecciones que tienen ese paso en Supabase): después del PDF y antes de la carpeta
-    if (p.pdf && (fichaDe(l) || (D.conCarpeta && p.pdf.tiene && p.pdf.carpeta.length))) r.push('carpeta');
+    if (p.pdf && (fichaDe(l) || (D.conCarpeta && p.pdf.carpeta.length))) r.push('carpeta'); // la carpeta no depende de que haya PDF
     if (p.final && p.final.tiene) r.push('final');
     return r;
   }
