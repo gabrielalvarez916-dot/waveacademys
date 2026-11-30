@@ -160,8 +160,8 @@
       activarOir(); arrancar();
     } else if (tipo === 'sil-hoja') {
       var g = item.grupo, pdf = '/practicas/lectura/fichas/silabas-' + g + '.pdf';
-      titulos('Escribir sílabas en papel', 'Así se escriben las sílabas con ' + (g === 'enie' ? 'Ñ' : g.toUpperCase()), 'Tocá una sílaba, mirá cómo se hace y escribila en tu hoja.',
-        [{ decir: 'Tocá una sílaba, escuchala, mirá cómo se hace y escribila en tu hoja.' }]);
+      titulos('Escribir sílabas en papel', 'Así se escriben las sílabas con ' + (g === 'enie' ? 'Ñ' : g.toUpperCase()), 'Tocá una sílaba, mirá cómo se hace y escribila. Hoy repasá solo 5; las otras, otro día.',
+        [{ decir: 'Tocá una sílaba, escuchala, mirá cómo se hace y escribila en tu hoja. Hoy repasá solo cinco. Las otras podés hacerlas otro día.' }]);
       escena.innerHTML = '<div class="ts-fila">' + GRUPOS[g].map(function (s) { return '<button type="button" class="ts-boton ts-silaba" data-s="' + s + '">🔊 ' + s.toUpperCase() + '</button>'; }).join('') + '</div>' +
         '<div class="ts-trazos"></div><div class="ts-fila"><a class="ts-boton" href="' + pdf + '" download="silabas-' + g + '.pdf">⬇ Descargar hoja PDF</a>' +
         '<a class="ts-boton" href="' + pdf + '" target="_blank" rel="noopener">🖨️ Imprimir</a></div>' +
@@ -208,12 +208,61 @@
       });
       activarOir(); arrancar();
     } else if (tipo === 'pal-palmas') {
-      var n = dato[1].split('-').length;
-      titulos('Separar con aplausos', 'Aplaudí cada parte', 'Escuchá, decila con un aplauso por cada parte y tocá cuántos fueron.', [{ decir: 'Escuchá la palabra, decila con un aplauso por cada parte y tocá cuántos fueron.' }, paso(dato[1])]);
-      escena.innerHTML = '<div class="ts-grande">' + (dato[0] || '👏') + '</div>' + botonOir(dato[1], '🔊 Escuchar la palabra') + '<div class="ts-opciones"></div>';
-      elegirYEscribir([1, 2, 3, 4].map(function (i) { return '<button type="button" data-r="' + i + '">' + i + ' 👏</button>'; }).join(''), String(n),
-        'Escribí la palabra en tu hoja y separá sus partes con rayitas.', dato[1]);
-      activarOir(); arrancar();
+      // Primero se muestra cómo se hace con otra palabra; después el chico lo hace solo.
+      var otras = PASOS[item.grupo].filter(function (p) { return p[1] !== dato[1] && p[1].indexOf('-') > 0; });
+      var ejemplo = mezclar(otras)[0];
+      var manito = function (fila) { var m = document.createElement('span'); m.textContent = '👏'; fila.appendChild(m); return m; };
+      // La palabra en partes: en cada una se ejecuta "marcar" justo cuando suena.
+      var separada = function (palabra, marcar) {
+        return palabra.split('-').map(function (s, k) { var p = paso(s); p.antes = function () { marcar(k, s); }; return p; });
+      };
+      var mirar = function () {
+        titulos('Separar con aplausos · Mirá cómo se hace', 'Un aplauso por cada parte', 'Escuchá la palabra y mirá las manitos. Después decila y aplaudí.', [{ decir: 'Mirá y escuchá cómo se aplaude.' }]);
+        escena.innerHTML = (ejemplo[0] ? '<div class="ts-grande">' + ejemplo[0] + '</div>' : '') + '<div class="ts-manos ts-modelo" aria-live="polite"></div>' +
+          '<div class="ts-fila"><button type="button" class="ts-boton ts-ver">🔁 Ver el ejemplo otra vez</button><button type="button" class="ts-boton fuerte ts-yo">👉 Ahora yo</button></div>';
+        var fila = escena.querySelector('.ts-modelo');
+        var verEjemplo = function () {
+          fila.textContent = '';
+          var entero = paso(ejemplo[1]); entero.antes = function () { fila.textContent = ''; };
+          ctx.reproducir(ctx.consigna().concat([entero], separada(ejemplo[1], function () { manito(fila); }),
+            [{ decir: 'Ahora decila vos y aplaudí. Cuando termines, tocá la mano que señala.' }]));
+        };
+        escena.querySelector('.ts-ver').addEventListener('click', verEjemplo);
+        escena.querySelector('.ts-yo').addEventListener('click', yo);
+        verEjemplo();
+      };
+      var yo = function () {
+        var partes = dato[1].split('-');
+        titulos('Separar con aplausos · Ahora vos', 'Aplaudí esta palabra', 'Decila y aplaudí. Tocá la manito grande una vez por cada parte. Después tocá Listo.',
+          [{ decir: 'Escuchá otra palabra. Decila y aplaudí. Tocá la manito grande una vez por cada parte. Después tocá el botón con la tilde.' }, paso(dato[1])]);
+        escena.innerHTML = (dato[0] ? '<div class="ts-grande">' + dato[0] + '</div>' : '') + botonOir(dato[1], '🔊 Escuchar la palabra') +
+          '<button type="button" class="ts-palmada" aria-label="Un aplauso">👏</button><div class="ts-manos ts-mias" aria-live="polite"></div><div class="ts-manos ts-compara" hidden></div>' +
+          '<div class="ts-fila"><button type="button" class="ts-boton ts-borrar">↺ Borrar</button><button type="button" class="ts-boton fuerte ts-comprobar">✔ Listo</button></div>';
+        var mias = escena.querySelector('.ts-mias'), compara = escena.querySelector('.ts-compara'), palmada = escena.querySelector('.ts-palmada');
+        var borrar = escena.querySelector('.ts-borrar'), comprobar = escena.querySelector('.ts-comprobar'), resuelto = false, repetir = false;
+        var limpiarManos = function () { mias.textContent = ''; compara.textContent = ''; compara.hidden = true; repetir = false; ctx.aviso(''); };
+        palmada.addEventListener('click', function () {
+          if (resuelto) return;
+          if (repetir) limpiarManos();
+          if (mias.children.length < 6) manito(mias);
+        });
+        borrar.addEventListener('click', function () { if (!resuelto) limpiarManos(); });
+        comprobar.addEventListener('click', function () {
+          if (resuelto) return;
+          var cuantas = mias.children.length;
+          if (!cuantas) { ctx.reproducir([{ decir: 'Primero tocá la manito grande una vez por cada parte.' }]); return; }
+          compara.textContent = ''; compara.hidden = false;
+          var final = { antes: function () {
+            if (cuantas === partes.length) {
+              resuelto = true; palmada.disabled = borrar.disabled = comprobar.disabled = true;
+              ctx.listo('¡Muy bien! Son iguales.');
+            } else { repetir = true; ctx.aviso('No son iguales. Probá otra vez.', false); }
+          }, decir: cuantas === partes.length ? '¡Muy bien!' : 'No son iguales. Probá otra vez.' };
+          ctx.reproducir(separada(dato[1], function () { manito(compara); }).concat([final]));
+        });
+        activarOir(); arrancar();
+      };
+      mirar();
     } else if (tipo === 'pal-mezcla') {
       var orden = dato[1].split('-'), mezcladas = mezclar(orden);
       for (var k = 0; k < 8 && mezcladas.join('-') === dato[1]; k++) mezcladas = mezclar(orden);

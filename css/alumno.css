@@ -933,3 +933,8 @@ body.av-abierto { overflow: hidden; }
 .ts-trazos { display: flex; justify-content: center; gap: 8px; margin: 12px 0; }
 .ts-trazos .ts-demo { width: min(32%, 190px); margin: 0; }
 .ts-opciones button.ts-sonar { min-height: 0; flex-direction: row; font-size: 1.5rem; background: #fff; border: 2px solid #000; border-radius: 12px; }
+.ts-manos { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; min-height: 64px; margin: 10px 0; font-size: 3rem; line-height: 1.2; }
+.ts-manos[hidden] { display: none; }
+.ts-compara { border-top: 3px dashed #000; padding-top: 10px; }
+.ts-palmada { display: block; margin: 14px auto 0; width: 150px; height: 150px; font-size: 5rem; border: 4px solid #000; border-radius: 50%; background: #fff; cursor: pointer; }
+.ts-palmada:active { transform: scale(.93); }

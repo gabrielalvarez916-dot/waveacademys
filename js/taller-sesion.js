@@ -425,8 +425,8 @@
       },
       escribir: function (l, forma) {
         var nombre = nombreLetra(l, forma) + ' ' + FORMAS[forma], pdf = '/practicas/lectura/fichas/' + forma + '-' + l + '.pdf';
-        titulos('Escribir en papel', 'Así se escribe la ' + nombre, 'Mirá dónde empieza y hacia dónde van las flechas. Después escribila en tu hoja.',
-          [{ decir: 'Así se escribe esta letra. Mirá dónde empieza y hacia dónde van las flechas. Después escribila en tu hoja.' }].concat(INFO[l].audio ? [{ audio: INFO[l].audio }] : []));
+        titulos('Escribir en papel', 'Así se escribe la ' + nombre, 'Mirá dónde empieza y hacia dónde van las flechas. Hoy repasá solo 5; las otras, otro día.',
+          [{ decir: 'Así se escribe esta letra. Mirá dónde empieza y hacia dónde van las flechas. Después escribila en tu hoja. Hoy repasá solo cinco. Las otras podés hacerlas otro día.' }].concat(INFO[l].audio ? [{ audio: INFO[l].audio }] : []));
         escena.innerHTML = '<div class="ts-demo"></div>' +
           (INFO[l].audio ? '<button type="button" class="ts-boton ts-oir">🔊 Escuchar el sonido</button>' : '') +
           '<div class="ts-fila"><a class="ts-boton" href="' + pdf + '" download="repaso-' + forma + '-' + l + '.pdf">⬇ Descargar hoja PDF</a>' +
