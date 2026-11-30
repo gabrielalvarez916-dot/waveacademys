@@ -13,11 +13,77 @@
     u: { sonido: 'uuuuu', palabras: [['🍇', 'uva'], ['1️⃣', 'uno'], ['💅', 'uña']] }
   };
 
-  // Cómo se escribe cada vocal: un camino por trazo, en el orden y sentido en que se hace.
-  // Renglones: arriba en 12, medio en 46 y base en 80.
+  // Consonantes. Las que suenan igual comparten audio (B y V; S y Z; C, K y Q; Y y LL).
+  var CONSONANTES = {
+    m: { audio: 'm', palabras: [['🍎', 'manzana'], ['✋', 'mano']] },
+    p: { audio: 'p', palabras: [['🦆', 'pato'], ['⚽', 'pelota'], ['🍞', 'pan']] },
+    s: { audio: 's', palabras: [['☀️', 'sol'], ['🐸', 'sapo']] },
+    l: { audio: 'l', palabras: [['🌙', 'luna'], ['🦁', 'león']] },
+    t: { audio: 't', palabras: [['🍅', 'tomate'], ['☕', 'taza']] },
+    n: { audio: 'n', palabras: [['☁️', 'nube'], ['👃', 'nariz']] },
+    d: { audio: 'd', palabras: [['🎲', 'dado'], ['🦷', 'diente']] },
+    c: { audio: 'k', palabras: [['🏠', 'casa'], ['🛏️', 'cama']] },
+    f: { audio: 'f', palabras: [['🌸', 'flor'], ['🔥', 'fuego']] },
+    b: { audio: 'b', palabras: [['👄', 'boca'], ['🍌', 'banana']] },
+    r: { audio: 'r', palabras: [['🌹', 'rosa'], ['🐭', 'ratón']] },
+    g: { audio: 'g', palabras: [['🐱', 'gato'], ['🎈', 'globo']] },
+    j: { audio: 'j', palabras: [['🦒', 'jirafa'], ['🧃', 'jugo']] },
+    v: { audio: 'b', palabras: [['🐮', 'vaca'], ['🕯️', 'vela']] },
+    enie: { audio: 'enie', palabras: [] },
+    ll: { audio: 'y', palabras: [['🔑', 'llave'], ['🌧️', 'lluvia']] },
+    y: { audio: 'y', palabras: [['🪀', 'yoyo']] },
+    z: { audio: 's', palabras: [['👞', 'zapato'], ['🥕', 'zanahoria']] },
+    h: { audio: null, palabras: [] },
+    q: { audio: 'k', palabras: [['🧀', 'queso']] },
+    k: { audio: 'k', palabras: [['🐨', 'koala'], ['🥝', 'kiwi']] },
+    x: { audio: 'x', palabras: [] },
+    w: { audio: null, palabras: [] }
+  };
+  var INFO = {};
+  Object.keys(VOCALES).forEach(function (l) { INFO[l] = { audio: l, palabras: VOCALES[l].palabras }; });
+  Object.keys(CONSONANTES).forEach(function (l) { INFO[l] = CONSONANTES[l]; });
+  function escrita(l) { return l === 'enie' ? 'ñ' : l; }
+  function mayus(l) { return escrita(l).toUpperCase(); }
+  // Tres opciones: la correcta y dos letras ya aprendidas que no suenen igual (ni entre sí).
+  function opcionesLetra(l, aprendidas, conPalabras) {
+    var usados = {}, otras = [];
+    usados[INFO[l].audio] = true;
+    mezclar(aprendidas).forEach(function (x) {
+      var i = INFO[x];
+      if (x === l || !i.audio || usados[i.audio] || otras.length === 2 || (conPalabras && !i.palabras.length)) return;
+      usados[i.audio] = true; otras.push(x);
+    });
+    return mezclar([l].concat(otras));
+  }
+
+  // Cómo se escribe cada letra: un camino por trazo, en el orden y sentido en que se hace.
+  // Renglones: arriba en 12, medio en 46 y base en 80 (las que bajan llegan hasta 112).
   var FORMAS = { mayuscula: 'mayúscula', minuscula: 'minúscula', cursiva: 'cursiva' };
   var LETRAS = {
     mayuscula: {
+      b: ['M32 12 L32 80', 'M32 12 C70 10 70 46 32 46', 'M32 46 C78 44 78 82 32 80'],
+      c: ['M72 24 C66 16 59 12 50 12 C34 12 24 28 24 46 C24 64 34 80 50 80 C60 80 67 76 72 68'],
+      d: ['M30 12 L30 80', 'M30 12 C62 12 76 26 76 46 C76 66 62 80 30 80'],
+      f: ['M32 12 L32 80', 'M32 12 L70 12', 'M32 46 L62 46'],
+      g: ['M72 24 C66 16 59 12 50 12 C34 12 24 28 24 46 C24 64 34 80 50 80 C64 80 74 72 74 52 L54 52'],
+      h: ['M30 12 L30 80', 'M70 12 L70 80', 'M30 46 L70 46'],
+      j: ['M62 12 L62 62 C62 74 55 80 46 80 C38 80 32 75 31 66'],
+      k: ['M32 12 L32 80', 'M70 12 L32 50', 'M45 39 L72 80'],
+      l: ['M34 12 L34 80 L72 80'],
+      m: ['M22 12 L22 80', 'M22 12 L50 52 L78 12 L78 80'],
+      n: ['M28 12 L28 80', 'M28 12 L72 80', 'M72 12 L72 80'],
+      enie: ['M28 14 L28 80', 'M28 14 L72 80', 'M72 14 L72 80', 'M34 6 C40 0 46 1 50 4 C54 7 60 8 66 2'],
+      p: ['M32 12 L32 80', 'M32 12 C74 10 74 50 32 48'],
+      q: ['M50 12 C32 12 22 28 22 46 C22 64 32 80 50 80 C68 80 78 64 78 46 C78 28 68 12 50 12', 'M60 64 L80 84'],
+      r: ['M32 12 L32 80', 'M32 12 C72 10 72 48 32 46', 'M46 46 L72 80'],
+      s: ['M68 22 C63 15 57 12 49 12 C38 12 31 18 31 28 C31 38 40 42 50 45 C62 49 70 54 70 63 C70 74 61 80 49 80 C40 80 34 76 30 69'],
+      t: ['M50 12 L50 80', 'M26 12 L74 12'],
+      v: ['M24 12 L50 80 L76 12'],
+      w: ['M14 12 L31 80 L50 28 L69 80 L86 12'],
+      x: ['M28 12 L72 80', 'M72 12 L28 80'],
+      y: ['M26 12 L50 46', 'M74 12 L50 46', 'M50 46 L50 80'],
+      z: ['M28 12 L72 12 L28 80 L72 80'],
+      ll: ['M16 12 L16 80 L42 80', 'M58 12 L58 80 L84 80'],
       a: ['M50 12 L24 80', 'M50 12 L76 80', 'M34 54 L66 54'],
       e: ['M32 12 L32 80', 'M32 12 L70 12', 'M32 46 L64 46', 'M32 80 L70 80'],
       i: ['M50 12 L50 80'],
@@ -25,6 +91,29 @@
       u: ['M28 12 L28 56 C28 72 37 80 50 80 C63 80 72 72 72 56 L72 12']
     },
     minuscula: {
+      b: ['M36 12 L36 80', 'M36 56 C40 49 45 46 51 46 C61 46 68 54 68 63 C68 73 61 80 51 80 C45 80 40 77 36 70'],
+      c: ['M64 52 C60 48 56 46 50 46 C40 46 34 54 34 63 C34 73 41 80 50 80 C57 80 61 78 65 74'],
+      d: ['M66 56 C62 49 57 46 50 46 C40 46 34 54 34 63 C34 73 41 80 50 80 C58 80 63 76 66 69', 'M66 12 L66 80'],
+      f: ['M66 17 C63 13 60 12 56 12 C49 12 46 18 46 26 L46 80', 'M34 46 L62 46'],
+      g: ['M66 53 C62 48 57 46 50 46 C40 46 34 54 34 63 C34 73 41 80 50 80 C59 80 66 73 66 63', 'M66 46 L66 94 C66 104 59 109 50 109 C43 109 38 106 36 101'],
+      h: ['M36 12 L36 80', 'M36 58 C40 50 45 46 52 46 C60 46 65 51 65 60 L65 80'],
+      j: ['M58 46 L58 94 C58 104 52 109 45 109 C41 109 38 107 36 104', 'M58 31 L58 33'],
+      k: ['M36 12 L36 80', 'M62 46 L36 66', 'M45 59 L65 80'],
+      l: ['M50 12 L50 80'],
+      m: ['M26 46 L26 80', 'M26 57 C29 49 33 46 39 46 C47 46 50 51 50 60 L50 80', 'M50 57 C53 49 57 46 63 46 C71 46 74 51 74 60 L74 80'],
+      n: ['M36 46 L36 80', 'M36 58 C40 50 45 46 52 46 C60 46 65 51 65 60 L65 80'],
+      enie: ['M36 46 L36 80', 'M36 58 C40 50 45 46 52 46 C60 46 65 51 65 60 L65 80', 'M38 34 C42 28 47 29 51 32 C55 35 60 36 64 30'],
+      p: ['M36 46 L36 110', 'M36 56 C40 49 45 46 51 46 C61 46 68 54 68 63 C68 73 61 80 51 80 C45 80 40 77 36 70'],
+      q: ['M66 53 C62 48 57 46 50 46 C40 46 34 54 34 63 C34 73 41 80 50 80 C59 80 66 73 66 63', 'M66 46 L66 110'],
+      r: ['M40 46 L40 80', 'M40 59 C45 49 54 44 64 49'],
+      s: ['M63 51 C59 47 55 46 50 46 C42 46 37 49 37 55 C37 61 44 62 50 63 C58 65 64 67 64 72 C64 78 57 80 50 80 C43 80 39 78 36 74'],
+      t: ['M48 24 L48 70 C48 77 52 80 57 80 C60 80 63 79 65 77', 'M35 46 L63 46'],
+      v: ['M34 46 L50 80 L66 46'],
+      w: ['M24 46 L37 80 L50 54 L63 80 L76 46'],
+      x: ['M35 46 L65 80', 'M65 46 L35 80'],
+      y: ['M35 46 L50 80', 'M66 46 L41 110'],
+      z: ['M36 46 L64 46 L36 80 L64 80'],
+      ll: ['M40 12 L40 80', 'M60 12 L60 80'],
       a: ['M66 53 C62 48 57 46 50 46 C40 46 34 54 34 63 C34 73 41 80 50 80 C59 80 66 73 66 63', 'M66 46 L66 80'],
       e: ['M34 63 L66 63 C66 53 59 46 50 46 C40 46 34 54 34 63 C34 74 41 80 51 80 C57 80 62 78 65 74'],
       i: ['M50 46 L50 80', 'M50 31 L50 33'],
@@ -32,6 +121,29 @@
       u: ['M36 46 L36 68 C36 76 41 80 49 80 C57 80 64 74 64 65', 'M64 46 L64 80']
     },
     cursiva: {
+      b: ['M22 74 C36 62 56 34 54 20 C53 10 44 10 42 22 C39 40 36 64 39 73 C41 80 47 81 52 79 C60 75 63 66 59 59 C57 58 53 60 55 63 C62 67 70 64 78 58'],
+      c: ['M64 53 C62 46 52 45 45 50 C36 58 35 72 43 78 C51 83 63 78 74 69'],
+      d: ['M62 53 C57 44 45 45 39 54 C32 64 34 79 45 80 C55 80 62 66 63 52 L68 12 C66 32 56 79 66 80 C71 80 76 75 80 69'],
+      f: ['M22 74 C38 62 58 32 56 19 C55 9 46 11 44 22 C41 42 42 80 42 98 C42 112 54 112 55 100 C56 90 48 82 42 80 C52 82 66 76 76 68'],
+      g: ['M63 52 C58 44 46 45 39 54 C32 64 34 79 45 80 C55 80 62 66 64 46 L60 90 C58 104 52 111 45 109 C38 106 42 94 52 88 C62 82 72 76 80 69'],
+      h: ['M22 74 C36 62 54 32 52 19 C51 9 42 11 40 22 C38 40 35 66 34 80 C38 62 48 46 56 48 C64 50 54 72 58 78 C62 83 72 76 78 69'],
+      j: ['M30 75 C39 68 46 57 50 46 C49 62 48 90 44 101 C40 113 30 110 32 101 C35 90 56 82 72 68', 'M53 31 L52 33'],
+      k: ['M22 74 C36 62 54 32 52 19 C51 9 42 11 40 22 C38 40 35 66 34 80 C37 64 46 47 56 48 C66 50 56 63 40 64 C54 63 50 80 62 80 C68 80 74 74 78 69'],
+      l: ['M24 74 C38 62 60 32 58 19 C57 9 48 11 46 22 C43 40 39 66 44 76 C49 84 62 78 76 66'],
+      m: ['M16 62 C20 52 28 44 31 48 C33 52 28 70 26 80 C29 66 38 46 45 47 C51 48 45 70 43 80 C46 66 55 46 62 47 C69 48 59 72 63 78 C67 83 76 76 82 69'],
+      n: ['M22 62 C26 52 34 44 37 48 C39 52 34 70 32 80 C36 64 47 46 56 47 C64 48 52 72 56 78 C60 83 70 76 78 69'],
+      enie: ['M22 62 C26 52 34 44 37 48 C39 52 34 70 32 80 C36 64 47 46 56 47 C64 48 52 72 56 78 C60 83 70 76 78 69', 'M38 34 C42 28 47 29 51 32 C55 35 60 36 64 30'],
+      p: ['M22 72 C30 64 38 54 42 46 L28 112 L40 64 C46 50 58 43 64 50 C70 62 58 80 46 79 C42 79 39 77 37 74'],
+      q: ['M63 52 C58 44 46 45 39 54 C32 64 34 79 45 80 C55 80 62 66 64 46 L53 112 C57 98 68 82 80 69'],
+      r: ['M24 74 C32 66 40 54 43 42 C44 50 52 50 61 48 C59 58 52 72 56 78 C60 83 70 76 78 69'],
+      s: ['M22 76 C34 68 44 56 50 44 C52 56 66 62 62 72 C58 83 44 82 38 75 C50 83 66 78 78 68'],
+      t: ['M28 75 C38 66 48 42 54 20 C52 40 40 78 52 80 C59 81 68 75 76 68', 'M38 40 L66 40'],
+      v: ['M22 60 C26 50 34 44 37 48 C40 54 30 78 44 80 C56 81 64 64 62 48 C62 58 70 58 80 52'],
+      w: ['M20 73 C27 67 33 56 36 46 C35 58 26 79 36 80 C44 80 50 62 52 48 C50 60 44 79 54 80 C64 80 70 64 68 48 C68 58 76 58 86 52'],
+      x: ['M26 62 C30 50 40 44 46 50 C52 58 50 74 58 79 C64 83 72 76 78 69', 'M68 46 L34 80'],
+      y: ['M22 62 C26 52 34 44 37 48 C40 54 30 78 42 80 C52 80 60 64 64 46 L58 90 C56 104 50 111 43 109 C36 106 40 94 50 88 C60 82 72 76 80 69'],
+      z: ['M30 52 C34 44 44 44 52 49 C58 52 63 49 66 46 C62 54 52 62 44 66 C60 62 62 76 56 90 C50 108 38 114 38 102 C38 92 58 82 78 69'],
+      ll: ['M6 74 C20 62 42 32 40 19 C39 9 30 11 28 22 C25 40 21 66 26 76 C31 84 44 78 58 66', 'M38 74 C52 62 74 32 72 19 C71 9 62 11 60 22 C57 40 53 66 58 76 C63 84 76 78 90 66'],
       a: ['M63 52 C58 44 46 45 39 54 C32 64 34 79 45 80 C55 80 62 66 63 52 L64 46 C62 58 58 79 66 80 C71 80 76 75 80 69'],
       e: ['M22 76 C36 74 62 64 62 53 C61 43 49 44 43 54 C36 66 39 80 52 80 C62 80 70 74 78 66'],
       i: ['M30 75 C39 68 46 57 50 46 C49 58 44 79 53 80 C60 80 66 74 71 68', 'M53 31 L52 33'],
@@ -40,24 +152,24 @@
     }
   };
   LETRAS.cursiva.u.pop();
-  function nombreLetra(l, forma) { return forma === 'mayuscula' ? l.toUpperCase() : l; }
+  function nombreLetra(l, forma) { return forma === 'mayuscula' ? mayus(l) : escrita(l); }
 
   // Dibuja la letra: sombra completa y, encima, cada trazo con su número de inicio y sus flechas.
   function demostrar(caja, trazos) {
     var NS = 'http://www.w3.org/2000/svg', vivo = true, cuadro = null;
     var doc = caja.ownerDocument;
     function el(tag, attrs, padre) { var e = doc.createElementNS(NS, tag); Object.keys(attrs).forEach(function (k) { e.setAttribute(k, attrs[k]); }); padre.appendChild(e); return e; }
-    var svg = el('svg', { viewBox: '0 0 100 96', 'class': 'ts-letra', role: 'img', 'aria-label': 'Cómo se escribe la letra' }, caja);
+    var svg = el('svg', { viewBox: '0 -6 100 124', 'class': 'ts-letra', role: 'img', 'aria-label': 'Cómo se escribe la letra' }, caja);
     [12, 46, 80].forEach(function (y) { el('line', { x1: 4, x2: 96, y1: y, y2: y, stroke: y === 46 ? '#bdbdbd' : '#7a7a7a', 'stroke-width': 0.6, 'stroke-dasharray': y === 46 ? '2 2' : '0' }, svg); });
     var base = { fill: 'none', 'stroke-linecap': 'round', 'stroke-linejoin': 'round' };
     trazos.forEach(function (d) { el('path', Object.assign({ d: d, stroke: '#d9d9d9', 'stroke-width': 6 }, base), svg); });
-    var capa = el('g', {}, svg), numeros = [];
+    var capa = el('g', {}, svg), marcas = el('g', {}, svg), numeros = [];
     function animar(n) {
       if (!vivo || n >= trazos.length) return;
       var camino = el('path', Object.assign({ d: trazos[n], stroke: '#000', 'stroke-width': 4.2 }, base), capa);
       var largo = camino.getTotalLength(), ini = camino.getPointAtLength(0), sig = camino.getPointAtLength(Math.min(2, largo));
       var dx = sig.x - ini.x, dy = sig.y - ini.y, m = Math.hypot(dx, dy) || 1;
-      var marca = el('g', {}, capa);
+      var marca = el('g', {}, marcas);
       el('circle', { cx: ini.x, cy: ini.y, r: 2.8, fill: '#000', stroke: '#fff', 'stroke-width': 0.8 }, marca);
       var nx = ini.x - dx / m * 6.5, ny = ini.y - dy / m * 6.5;
       // Si dos números caen juntos (trazos que salen del mismo punto), se separan.
@@ -119,8 +231,8 @@
   function armarLista(filas, ultimaLeccion) {
     var vistos = {}, lista = [];
     filas.forEach(function (f) {
-      var m = /actividad=([aeiou])-(sonido|imagen|voz|(escribir|ficha)-(mayuscula|minuscula|cursiva))$/.exec(f.activity_path || '');
-      if (!m) return;
+      var m = /actividad=(enie|ll|[a-z])-(sonido|imagen|voz|(escribir|ficha)-(mayuscula|minuscula|cursiva))$/.exec(f.activity_path || '');
+      if (!m || !INFO[m[1]]) return;
       var tipo = m[3] || m[2], id = m[1] + '-' + m[2];
       if (vistos[id]) return;
       vistos[id] = true;
@@ -132,6 +244,9 @@
   function iniciar(vista, lista) {
     var estado = { lista: lista, n: 0, ultimo: null, porTipo: {}, vistos: {} };
     var inicio = Date.now(), limpiar = null, reloj = null;
+    var aprendidas = Object.keys(lista.reduce(function (o, x) { o[x.letra] = 1; return o; }, {}));
+    // Con las vocales siempre alcanza para armar tres opciones.
+    'aeiou'.split('').forEach(function (v) { if (aprendidas.indexOf(v) < 0) aprendidas.push(v); });
     vista.innerHTML = '<div class="ts"><a class="taller-volver" href="#cursos">← Salir de la práctica</a>' +
       '<div class="ts-barra" aria-label="Tiempo de práctica"><b></b></div>' +
       '<section class="ts-tarjeta"><p class="ts-tipo"></p><h1></h1><p class="ts-ayuda"></p><div class="ts-escena"></div>' +
@@ -157,8 +272,7 @@
       var u = new SpeechSynthesisUtterance(texto); u.lang = 'es-AR'; u.rate = 0.78; window.speechSynthesis.speak(u);
     }
     function sonar(letra) {
-      var s = VOCALES[letra].sonido;
-      new Audio('/practicas/lectura/audio/' + letra + '.mp3').play().catch(function () { decir(s + '. ' + s + '. ' + s + '.'); });
+      new Audio('/practicas/lectura/audio/' + INFO[letra].audio + '.mp3').play().catch(function () { aviso('No se pudo reproducir el sonido. Tocá el parlante otra vez.', false); });
     }
     function aviso(texto, bien) { var a = q('.ts-aviso'); a.textContent = texto; a.className = 'ts-aviso' + (bien === undefined ? '' : bien ? ' bien' : ' otra'); }
     function listo(texto) { if (texto) aviso(texto, true); seguir.hidden = false; }
@@ -182,21 +296,20 @@
       sonido: function (l) {
         titulos('Escuchar la letra', '¿Qué letra escuchaste?', 'Tocá el parlante y elegí la letra.');
         escena.innerHTML = '<div class="ts-grande">👂</div><button type="button" class="ts-boton ts-oir">🔊 Escuchar otra vez</button><div class="ts-opciones"></div>';
-        var otras = mezclar('aeiou'.split('').filter(function (x) { return x !== l; })).slice(0, 2);
-        opciones(mezclar([l].concat(otras)).map(function (x) { return '<button type="button" data-r="' + x + '">' + x.toUpperCase() + '</button>'; }).join(''), l);
+        opciones(opcionesLetra(l, aprendidas, false).map(function (x) { return '<button type="button" data-r="' + x + '">' + mayus(x) + '</button>'; }).join(''), l);
         escena.querySelector('.ts-oir').addEventListener('click', function () { sonar(l); });
         sonar(l);
       },
       imagen: function (l) {
-        var L = l.toUpperCase();
+        var L = mayus(l);
         titulos('Buscar la imagen', '¿Cuál empieza con ' + L + '?', 'Mirá los dibujos y tocá uno.');
         escena.innerHTML = '<div class="ts-grande">' + L + '</div><div class="ts-opciones"></div>';
-        var bien = mezclar(VOCALES[l].palabras)[0];
-        var otras = mezclar('aeiou'.split('').filter(function (x) { return x !== l; })).slice(0, 2).map(function (x) { return mezclar(VOCALES[x].palabras)[0]; });
-        opciones(mezclar([bien].concat(otras)).map(function (p) {
+        var correcta = null;
+        var elegidas = opcionesLetra(l, aprendidas, true).map(function (x) { var p = mezclar(INFO[x].palabras)[0]; if (x === l) correcta = p[1]; return p; });
+        opciones(elegidas.map(function (p) {
           return '<button type="button" data-r="' + p[1] + '"><span class="ts-dibujo">' + p[0] + '</span><span class="ts-palabra">' + p[1] + '</span></button>';
-        }).join(''), bien[1]);
-        decir('¿Cuál empieza con ' + VOCALES[l].sonido + '?');
+        }).join(''), correcta);
+        decir('Mirá los dibujos. ¿Cuál empieza con esta letra?');
       },
       escribir: function (l, forma) {
         var nombre = nombreLetra(l, forma) + ' ' + FORMAS[forma];
@@ -209,7 +322,7 @@
         escena.querySelector('.ts-repetir').addEventListener('click', mostrar);
         escena.querySelector('.ts-hecho').addEventListener('click', function () { this.disabled = true; listo('¡Muy bien!'); });
         mostrar();
-        decir('Así se escribe la ' + VOCALES[l].sonido + ' ' + FORMAS[forma] + '. Mirá dónde empieza y después escribila en tu hoja.');
+        decir('Así se escribe la letra ' + mayus(l) + ', ' + FORMAS[forma] + '. Mirá dónde empieza y después escribila en tu hoja.');
       },
       ficha: function (l, forma) {
         var nombre = nombreLetra(l, forma) + ' ' + FORMAS[forma], pdf = '/practicas/lectura/fichas/' + forma + '-' + l + '.pdf';
@@ -218,11 +331,11 @@
           '<a class="ts-boton" href="' + pdf + '" target="_blank" rel="noopener">🖨️ Abrir para imprimir</a></div>' +
           '<button type="button" class="ts-boton fuerte ts-hecho">✏️ Ya hice mi hoja</button>';
         escena.querySelector('.ts-hecho').addEventListener('click', function () { this.disabled = true; listo('¡Muy bien!'); });
-        decir('Imprimí la hoja y repasá la letra ' + VOCALES[l].sonido + ' diez veces.');
+        decir('Imprimí la hoja y repasá la letra diez veces.');
       },
       voz: function (l) {
-        var L = l.toUpperCase();
-        titulos('Pronunciar y escucharse', 'Ahora decí la ' + L, 'Escuchá el sonido largo. Después repetilo y grabate.');
+        var L = mayus(l);
+        titulos('Pronunciar y escucharse', 'Ahora decí la ' + L, 'Escuchá el sonido. Después repetilo y grabate.');
         escena.innerHTML = '<div class="ts-grande">' + L + '</div><button type="button" class="ts-boton ts-oir">🔊 Escuchar el sonido</button>' +
           '<div class="ts-fila"><button type="button" class="ts-boton ts-grabar">● Grabar mi voz</button><button type="button" class="ts-boton fuerte ts-parar" disabled>■ Terminar</button><button type="button" class="ts-boton ts-escuchar" disabled>▶ Escucharme</button></div>';
         var grabador = null, flujo = null, url = null, vivo = true;
@@ -274,6 +387,6 @@
     siguiente();
   }
 
-  var api = { iniciar: iniciar, armarLista: armarLista, elegir: elegir, demostrar: demostrar, LETRAS: LETRAS };
+  var api = { iniciar: iniciar, armarLista: armarLista, elegir: elegir, demostrar: demostrar, LETRAS: LETRAS, INFO: INFO, opcionesLetra: opcionesLetra };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else window.WaveTaller = api;
 })();
