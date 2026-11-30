@@ -232,17 +232,28 @@
         return;
       }
       var materia = q[0].data.subjects && q[0].data.subjects.name || '';
-      var practicaInicial = slug === 'lectura' && /lengua\s*1\b/i.test(materia);
+      var practicas = await sb.from('taller_lecciones')
+        .select('lesson_id, activity_title, activity_path, lessons!inner(title)')
+        .eq('taller', slug).eq('subject_id', subjectId)
+        .not('activity_path', 'is', null)
+        .order('created_at', { ascending: true });
+      if (practicas.error) throw practicas.error;
+      var tarjetasPractica = (practicas.data || []).map(function (p) {
+        var tituloLeccion = p.lessons && p.lessons.title || 'Lección vinculada';
+        var href = '/' + String(p.activity_path || '').replace(/^\\/+/, '');
+        return '<article class="taller-sin-contenido" style="margin-top:14px">' +
+          '<span class="taller-etiqueta">Práctica vinculada a una lección</span>' +
+          '<h2>' + esc(p.activity_title || 'Actividad de práctica') + '</h2>' +
+          '<p>Lección: <strong>' + esc(tituloLeccion) + '</strong></p>' +
+          '<a class="action primary" style="display:inline-block;text-decoration:none" href="' + esc(href) + '" target="_blank" rel="noopener">Empezar práctica →</a>' +
+          '</article>';
+      }).join('');
       vista.innerHTML = '<a class="taller-volver" href="#cursos">← Volver a mis cursos</a>' +
         '<section class="taller-portada" style="--taller-color:' + t.color + '">' +
         '<span class="taller-etiqueta">Taller de práctica</span><h1>' + esc(t.titulo) + '</h1>' +
         '<p>' + esc(t.detalle) + '</p><div class="taller-datos"><span>' + esc(t.frecuencia) + '</span><span>' + esc(t.reparto) + '</span></div></section>' +
-        (practicaInicial ? '<section class="taller-sin-contenido"><h2>Práctica 1 · Las vocales</h2>' +
-        '<p>Escuchá cada vocal por separado, mirá ejemplos, repetí su sonido y grabate para escucharte.</p>' +
-        '<a class="action primary" style="display:inline-block;text-decoration:none" href="/talleres/lectura/vocales.html" target="_blank" rel="noopener">Empezar la práctica →</a></section>' :
-        '<section class="taller-sin-contenido"><h2>Este taller todavía no tiene prácticas cargadas</h2>' +
-        '<p>Las prácticas se van a vincular con las lecciones de <strong>' + esc(materia) + '</strong>. Así, cada actividad corresponderá a contenidos que ya trabajaste en esa materia.</p>' +
-        '</section>');
+        (tarjetasPractica || '<section class="taller-sin-contenido"><h2>Todavía no hay prácticas disponibles</h2>' +
+        '<p>Las actividades van apareciendo a medida que se vinculan con las lecciones de <strong>' + esc(materia) + '</strong>.</p></section>');
     } catch (e) {
       console.error('Taller', e);
       vista.innerHTML = '<div class="vacio">No pudimos cargar este taller. Probá recargar la página.</div>';
