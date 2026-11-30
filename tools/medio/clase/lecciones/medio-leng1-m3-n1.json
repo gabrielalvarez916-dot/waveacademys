@@ -23,27 +23,30 @@
    "voz": [
     "Sofi escribe una *carta*.",
     "Es para su *mamá* y su *papá*.",
-    "¡Usa dos letras nuevas!",
-    "Hoy: *los sonidos de mamá y papá*."
+    "¡Necesita dos sonidos nuevos!",
+    "Hoy los aprendemos *de a uno*."
    ]
   },
   {
-   "t": "comparar",
-   "a": {
-    "cab": "M",
-    "texto": "de MAMÁ · mmm",
-    "emoji": "👩"
-   },
-   "b": {
-    "cab": "P",
-    "texto": "de PAPÁ · p",
-    "emoji": "👨"
-   },
-   "signo": "y",
+   "t": "zoom",
+   "niveles": [
+    {
+     "emoji": "🔤",
+     "txt": "M"
+    },
+    {
+     "emoji": "👄",
+     "txt": "mmmm"
+    },
+    {
+     "emoji": "👩",
+     "txt": "MAMÁ"
+    }
+   ],
    "voz": [
-    "En *mamá* escuchamos mmm.",
-    "En *papá* escuchamos pa.",
-    "¡Para las dos juntamos los labios!"
+    "Esta es la primera letra nueva.",
+    "Suena así: mmmm. Con los labios juntos.",
+    "mmmm… como al principio de mamá."
    ]
   },
   {
@@ -57,47 +60,68 @@
    "grande": "MAMÁ",
    "etiqueta": "M · A · M · Á",
    "voz": [
-    "Sofi dice mmm… a… mmm… a.",
-    "Las letras forman *MAMÁ*.",
-    "¡Suena mmm dos veces!"
+    "Leemos letra por letra: mmmm… a… mmmm… a.",
+    "Ahora de a sílabas: ma… má.",
+    "¡Todo junto: *MAMÁ*!"
    ]
   },
   {
-   "t": "definicion",
-   "palabra": "CONSONANTE",
-   "texto": "Necesita una vocal para sonar",
-   "emoji": "🤝",
+   "t": "pizarra",
+   "titulo": "LA SEGUNDA LETRA",
+   "lineas": [
+    {
+     "txt": "P",
+     "color": "coral",
+     "marca": "circulo"
+    },
+    {
+     "txt": "pa · pe · pi · po · pu"
+    },
+    {
+     "txt": "PAPÁ",
+     "color": "verde",
+     "marca": "subraya"
+    }
+   ],
    "voz": [
-    "Estos sonidos son *consonantes*.",
-    "Necesitan una *vocal* para sonar."
+    "Ahora la segunda letra nueva.",
+    "Suena cortito, de golpe, pegada a una vocal.",
+    "pa… pe… pi… po… pu.",
+    "pa… pá: ¡*PAPÁ*!"
+   ]
+  },
+  {
+   "t": "comparar",
+   "a": {
+    "cab": "M",
+    "texto": "mmmm · largo",
+    "emoji": "👩"
+   },
+   "b": {
+    "cab": "P",
+    "texto": "pa · cortito",
+    "emoji": "👨"
+   },
+   "signo": "y",
+   "voz": [
+    "Escuchá la diferencia.",
+    "mmmm… es largo, como un zumbido.",
+    "pa… es cortito, como un globito que explota."
    ]
   },
   {
    "t": "pregunta",
-   "pregunta": "¿Qué palabra empieza con P?",
+   "pregunta": "¿Qué palabra empieza con mmmm?",
    "opciones": [
-    "MESA",
     "PATO",
+    "MESA",
     "OSO"
    ],
    "correcta": 1,
    "voz": [
     "Ahora vos. Escuchá cada palabra.",
-    "¿Cuál empieza como *papá*?",
-    "¡*PATO*! pa-to, como pa-pá."
-   ]
-  },
-  {
-   "t": "errores",
-   "items": [
-    {
-     "mal": "Confundir la P con la B",
-     "bien": "P de PAPÁ, B de BEBÉ"
-    }
-   ],
-   "voz": [
-    "Ojo con este error.",
-    "*Papá* no suena como *bebé*."
+    "¿Cuál empieza con mmmm?",
+    "¡*MESA*! mmmm… e… ssss… a."
    ]
   },
   {
@@ -105,15 +129,15 @@
    "items": [
     [
      "M",
-     "de MAMÁ"
+     "mmmm, largo"
     ],
     [
      "P",
-     "de PAPÁ"
+     "pa, cortito"
     ],
     [
-     "CONSONANTES",
-     "necesitan vocales"
+     "DE A UNA",
+     "una letra por vez"
     ]
    ],
    "fin": {
@@ -122,9 +146,9 @@
    },
    "voz": [
     "Repasemos lo que aprendimos.",
-    "*mmm* de mamá.",
-    "*pa* de papá.",
-    "Son *consonantes*: necesitan vocales.",
+    "mmmm… largo, con los labios juntos.",
+    "pa… cortito, de golpe.",
+    "Las aprendimos *de a una*.",
     "¡Muy bien! Ahora, *a practicar*."
    ]
   }

@@ -36,6 +36,22 @@
    ]
   },
   {
+   "t": "fichas",
+   "fichas": [
+    "M",
+    "A",
+    "P",
+    "A"
+   ],
+   "grande": "MAPA",
+   "etiqueta": "M · A · P · A",
+   "voz": [
+    "Primero, letra por letra: mmmm… a… pa.",
+    "Después, de a sílabas: ma… pa.",
+    "¡Todo junto: *MAPA*!"
+   ]
+  },
+  {
    "t": "silabas",
    "palabra": "PUMA",
    "silabas": [
@@ -45,19 +61,15 @@
    "tonica": 0,
    "tipo": "2 SÍLABAS",
    "voz": [
-    "Leemos esta palabra.",
-    "Sílaba por sílaba: PU, MA.",
+    "Otra palabra, letra por letra: pu… mmmm… a.",
+    "De a sílabas: pu… ma.",
     "¡Todo junto: *PUMA*!"
    ]
   },
   {
    "t": "bloques",
-   "titulo": "PALABRAS DE LA FAMILIA",
+   "titulo": "MÁS PALABRAS",
    "items": [
-    {
-     "cab": "MAPA",
-     "txt": "MA + PA"
-    },
     {
      "cab": "PIPA",
      "txt": "PI + PA"
@@ -65,13 +77,17 @@
     {
      "cab": "MIMO",
      "txt": "MI + MO"
+    },
+    {
+     "cab": "PAPA",
+     "txt": "PA + PA"
     }
    ],
    "voz": [
-    "Leemos más palabras.",
-    "MA y PA: *MAPA*.",
-    "PI y PA: *PIPA*.",
-    "MI y MO: *MIMO*."
+    "Leemos más palabras, de a sílabas.",
+    "pi… pa: *PIPA*.",
+    "mi… mo: *MIMO*.",
+    "pa… pa: *PAPA*."
    ]
   },
   {
@@ -87,7 +103,7 @@
     "texto": "PEPE"
    },
    "voz": [
-    "Primero leemos *de a pedacitos*: PE, PE.",
+    "Primero leemos *de a pedacitos*: pe… pe.",
     "Después *todo junto*: ¡PEPE!"
    ]
   },
@@ -101,7 +117,7 @@
    ],
    "correcta": 1,
    "voz": [
-    "Ahora vos. Juntá MA y PA.",
+    "Ahora vos. Juntá ma… y pa.",
     "¿Qué palabra se forma?",
     "¡*MAPA*!"
    ]
@@ -110,16 +126,16 @@
    "t": "resumen",
    "items": [
     [
+     "LETRAS",
+     "mmmm… a…"
+    ],
+    [
      "SÍLABAS",
-     "MA + PA"
+     "MA · PA"
     ],
     [
-     "JUNTAR",
+     "PALABRA",
      "MAPA"
-    ],
-    [
-     "LEER",
-     "todo junto"
     ]
    ],
    "fin": {
@@ -128,9 +144,9 @@
    },
    "voz": [
     "Repasemos lo que aprendimos.",
-    "Leemos las *sílabas*.",
-    "Las *juntamos*.",
-    "Y *leemos* todo junto.",
+    "Primero, *letra por letra*.",
+    "Después, *de a sílabas*.",
+    "Y al final, *la palabra entera*.",
     "¡Muy bien! Ahora, *a practicar*."
    ]
   }
