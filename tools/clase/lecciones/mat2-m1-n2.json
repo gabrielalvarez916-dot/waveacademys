@@ -1,1 +1,296 @@
-{"slug": "mat2-m1-n2", "step_id": "e285d1ab-a2ea-4f5f-b5b0-fdd4a05c68cf", "materia": "Matemática II", "titulo": "Pasaje entre fracción y decimal", "sub": "Matemática II · Misión 1 · Nivel 2", "escenas": [{"t": "noticia", "voz": ["Noticia de último momento: una misma cantidad puede aparecer como fracción o como número con coma.", "Algunas cuentas terminan enseguida, y otras *no terminan nunca*.", "Hoy vamos a pasar de una forma a la otra y a descubrir cuál te va a tocar."], "cinta": "MATEMÁTICA HOY", "titular": "Hay decimales que no terminan", "bajada": "y se puede saber antes de dividir", "emoji": "📰", "titulo": "FRACCIÓN Y DECIMAL", "sub": "ida y vuelta"}, {"t": "definicion", "voz": ["La raya de una fracción es una *división*.", "Para pasar a decimal, se divide el numerador por el denominador, en ese orden."], "palabra": "Pasar a decimal", "texto": "La raya de fracción es una división: numerador ÷ denominador.", "emoji": "🔁"}, {"t": "transforma", "voz": ["Empecemos con 19/50.", "Se lee como 19 dividido 50.", "Da 0,38 y no sobra nada: es un decimal *exacto*."], "titulo": "19/50 COMO DECIMAL", "pasos": [{"txt": "19/50", "nota": "la fracción"}, {"txt": "19 ÷ 50", "nota": "arriba dividido abajo"}, {"txt": "0,38", "nota": "la cuenta termina"}]}, {"t": "flujo", "voz": ["Ahora dividamos 7 por 33 mirando los restos: 70 dividido 33 da 2, y sobran 4.", "Después, 40 dividido 33 da 1, y sobran 7.", "Volvió a aparecer el 7, así que las cifras 2 y 1 se repiten.", "El resultado es 0,212121 y así para siempre: es *periódico*."], "titulo": "7 ÷ 33", "items": [{"txt": "70 ÷ 33 · sobran 4", "emoji": "1️⃣"}, {"txt": "40 ÷ 33 · sobran 7", "emoji": "2️⃣"}, {"txt": "Otra vez el 7", "emoji": "🔁"}, {"txt": "0,212121…", "emoji": "♾️"}]}, {"t": "comparar", "voz": ["Compará estas dos fracciones, ya simplificadas.", "En 9/80, el 80 solo tiene factores *2 y 5*. Por eso termina: da 0,1125.", "En 4/15, el 15 tiene un *3*. Por eso se repite: da 0,2666 sin final."], "a": {"cab": "EXACTO", "texto": "9/80 = 0,1125 · 80 = 2·2·2·2·5", "emoji": "🏁"}, "b": {"cab": "PERIÓDICO", "texto": "4/15 = 0,2666… · 15 = 3·5", "emoji": "♾️"}, "signo": "VS"}, {"t": "prediccion", "voz": ["Ahora, sin hacer la cuenta: ¿qué decimal da 7/60?", "Pensá qué factores primos tiene 60.", "Es *periódico*, porque 60 tiene un factor 3."], "pregunta": "7/60, ¿qué decimal da?", "a": {"txt": "Exacto", "emoji": "🏁"}, "b": {"txt": "Periódico", "emoji": "♾️"}, "correcta": "b", "resultado": "Periódico: 60 tiene un factor 3"}, {"t": "pasos", "voz": ["Y al revés: pasemos 0,264 a fracción.", "Primero escribimos el número sin la coma: 264.", "Como hay tres cifras decimales, abajo va 1000.", "Después dividimos las dos partes por 8.", "Queda 33/125, que es irreducible."], "titulo": "DE 0,264 A FRACCIÓN", "items": [{"txt": "Sin coma: 264", "emoji": "✂️"}, {"txt": "Abajo: 1000", "emoji": "🔟"}, {"txt": "÷ 8 arriba y abajo", "emoji": "🧹"}, {"txt": "33/125", "emoji": "✅"}]}, {"t": "pizarra", "voz": ["Si el decimal es periódico puro, como 0,272727, el camino cambia.", "Arriba va el *período*, que es 27.", "Abajo va un 9 por cada cifra del período: como son dos, va 99.", "Queda 27/99, que simplificado es 3/11."], "titulo": "PERIÓDICO PURO → FRACCIÓN", "lineas": [{"txt": "0,272727…", "color": "azul"}, {"txt": "arriba el período: 27"}, {"txt": "abajo un 9 por cada cifra: 99", "marca": "subraya"}, {"txt": "27/99 = 3/11", "color": "verde", "marca": "circulo"}]}, {"t": "mazo", "voz": ["0,175 es lo mismo que 7/40.", "0,04 es lo mismo que 1/25.", "Y 0,888 sin final es lo mismo que 8/9."], "titulo": "IDA Y VUELTA", "items": [{"frente": "0,175", "dorso": "7/40", "emoji": "🃏"}, {"frente": "0,04", "dorso": "1/25", "emoji": "🃏"}, {"frente": "0,888…", "dorso": "8/9", "emoji": "🃏"}]}, {"t": "errores", "voz": ["Dos errores muy comunes.", "El orden importa: se divide *arriba por abajo*.", "Y los ceros de abajo se cuentan según las cifras decimales: 0,07 es 7/100."], "items": [{"mal": "Dividir el de abajo por el de arriba", "bien": "Siempre numerador ÷ denominador"}, {"mal": "0,07 = 7/10", "bien": "Dos cifras decimales: 7/100"}]}, {"t": "pregunta", "voz": ["Te toca: escribí 0,56 como fracción irreducible.", "Primero escribilo como fracción y después simplificá.", "Es 14/25: 56/100 dividido por 4 arriba y abajo."], "pregunta": "¿Qué fracción irreducible es 0,56?", "opciones": ["14/25", "56/10", "5/6"], "correcta": 0}, {"t": "resumen", "voz": ["Resumen.", "Para pasar a decimal, se divide arriba por abajo.", "Si abajo solo hay factores 2 y 5, el decimal es *exacto*; si hay otro, es periódico.", "Para volver, se usa 10, 100 o 1000, y en los periódicos puros, nueves.", "¡Clase terminada! Ahora, a practicar."], "items": [["A DECIMAL", "arriba ÷ abajo"], ["SOLO 2 Y 5", "exacto"], ["A FRACCIÓN", "sobre 10, 100, 1000"]], "fin": {"titulo": "¡CLASE TERMINADA!", "sub": "Ahora, a practicar 🚀"}}]}
+{
+ "slug": "mat2-m1-n2",
+ "step_id": "e285d1ab-a2ea-4f5f-b5b0-fdd4a05c68cf",
+ "materia": "Matemática II",
+ "titulo": "Pasaje entre fracción y decimal",
+ "sub": "Matemática II · Misión 1 · Nivel 2",
+ "escenas": [
+  {
+   "t": "noticia",
+   "voz": [
+    "Noticia de último momento: una misma cantidad puede aparecer como fracción o como número con coma.",
+    "Algunas cuentas terminan enseguida, y otras *no terminan nunca*.",
+    "Hoy vamos a pasar de una forma a la otra y a descubrir cuál te va a tocar."
+   ],
+   "cinta": "MATEMÁTICA HOY",
+   "titular": "Hay decimales que no terminan",
+   "bajada": "y se puede saber antes de dividir",
+   "emoji": "📰",
+   "titulo": "FRACCIÓN Y DECIMAL",
+   "sub": "ida y vuelta"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "La raya de una fracción es una *división*.",
+    "Para pasar a decimal, se divide el numerador por el denominador, en ese orden."
+   ],
+   "palabra": "Pasar a decimal",
+   "texto": "La raya de fracción es una división: numerador ÷ denominador.",
+   "emoji": "🔁"
+  },
+  {
+   "t": "transforma",
+   "voz": [
+    "Empecemos con 19/50.",
+    "Es 19 dividido 50. Si multiplicamos las dos partes por 2, abajo queda 100: son 38/100.",
+    "38 centésimos se escribe 0,38. La cuenta termina: es un decimal *exacto*."
+   ],
+   "titulo": "19/50 COMO DECIMAL",
+   "pasos": [
+    {
+     "txt": "19/50",
+     "nota": "19 dividido 50"
+    },
+    {
+     "txt": "38/100",
+     "nota": "por 2 arriba y abajo"
+    },
+    {
+     "txt": "0,38",
+     "nota": "38 centésimos: termina"
+    }
+   ]
+  },
+  {
+   "t": "flujo",
+   "voz": [
+    "Ahora dividamos 7 por 33. Como 7 es menor que 33, ponemos cero y la coma, y le agregamos un cero al 7: 70 dividido 33 da 2, y sobran 4.",
+    "Le agregamos un cero a lo que sobró: 40 dividido 33 da 1, y sobran 7.",
+    "Volvió el 7, el número con el que empezamos. La cuenta se va a repetir, y con ella las cifras 2 y 1.",
+    "El resultado es 0,212121 y así para siempre: es *periódico*."
+   ],
+   "titulo": "7 ÷ 33",
+   "items": [
+    {
+     "txt": "70 ÷ 33 = 2 · sobran 4",
+     "emoji": "1️⃣"
+    },
+    {
+     "txt": "40 ÷ 33 = 1 · sobran 7",
+     "emoji": "2️⃣"
+    },
+    {
+     "txt": "Otra vez el 7",
+     "emoji": "🔁"
+    },
+    {
+     "txt": "0,212121…",
+     "emoji": "♾️"
+    }
+   ]
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "Compará estas dos fracciones, ya simplificadas.",
+    "En 9/80, el 80 solo tiene factores *2 y 5*. Por eso se puede llevar el de abajo a 10000: 9/80 es 1125/10000, o sea 0,1125. Termina.",
+    "En 4/15, el 15 tiene un *3*, y ni 10, ni 100, ni 1000 se dividen justo por 3. Por eso se repite: 0,2666 sin final."
+   ],
+   "a": {
+    "cab": "EXACTO",
+    "texto": "80 = 2·2·2·2·5 · 9/80 = 1125/10000",
+    "emoji": "🏁"
+   },
+   "b": {
+    "cab": "PERIÓDICO",
+    "texto": "15 = 3·5 · 4/15 = 0,2666…",
+    "emoji": "♾️"
+   },
+   "signo": "VS"
+  },
+  {
+   "t": "prediccion",
+   "voz": [
+    "Ahora, sin hacer la cuenta: ¿qué decimal da 7/60?",
+    "Pensá qué factores primos tiene 60.",
+    "Es *periódico*: 60 es 2 por 2 por 3 por 5, y ese 3 hace que se repita."
+   ],
+   "pregunta": "7/60, ¿qué decimal da?",
+   "a": {
+    "txt": "Exacto",
+    "emoji": "🏁"
+   },
+   "b": {
+    "txt": "Periódico",
+    "emoji": "♾️"
+   },
+   "correcta": "b",
+   "resultado": "Periódico: 60 = 2·2·3·5, tiene un 3"
+  },
+  {
+   "t": "pizarra",
+   "voz": [
+    "Y al revés: pasemos 0,264 a fracción. Tiene tres cifras después de la coma, son milésimos: va 264 arriba y 1000 abajo. Ahora la vamos a simplificar.",
+    "264 y 1000 son pares, así que dividimos las dos partes por 2: queda 132/500.",
+    "Siguen siendo pares. Dividimos otra vez por 2: queda 66/250.",
+    "Una vez más por 2: queda 33/125.",
+    "Dividimos tres veces por 2, así que en total dividimos por 8. Y como 33 es 3 por 11, y 125 es 5 por 5 por 5, no comparten nada: 33/125 es *irreducible*."
+   ],
+   "titulo": "DE 0,264 A FRACCIÓN",
+   "lineas": [
+    {
+     "txt": "0,264 = 264/1000",
+     "color": "azul"
+    },
+    {
+     "txt": "÷ 2 → 132/500"
+    },
+    {
+     "txt": "÷ 2 → 66/250"
+    },
+    {
+     "txt": "÷ 2 → 33/125",
+     "marca": "subraya"
+    },
+    {
+     "txt": "en total ÷ 8 → 33/125",
+     "color": "verde",
+     "marca": "circulo"
+    }
+   ]
+  },
+  {
+   "t": "pizarra",
+   "voz": [
+    "Ahora un periódico puro: todas las cifras después de la coma se repiten, como en 0,272727.",
+    "Si multiplicamos el número por 100, la coma se corre dos lugares: 27,272727.",
+    "Le restamos el número original. Las cifras que se repiten se cancelan y queda justo 27.",
+    "Teníamos 100 veces el número y sacamos 1 vez: quedan 99 veces el número, y eso vale 27.",
+    "Entonces el número es 27/99. Arriba quedó el *período*, y abajo, un 9 por cada cifra del período."
+   ],
+   "titulo": "¿POR QUÉ ABAJO VA 99?",
+   "lineas": [
+    {
+     "txt": "número = 0,272727…",
+     "color": "azul"
+    },
+    {
+     "txt": "100 veces: 27,272727…"
+    },
+    {
+     "txt": "27,2727… − 0,2727… = 27",
+     "marca": "subraya"
+    },
+    {
+     "txt": "100 veces − 1 vez = 99 veces"
+    },
+    {
+     "txt": "número = 27/99",
+     "color": "verde",
+     "marca": "circulo"
+    }
+   ]
+  },
+  {
+   "t": "transforma",
+   "voz": [
+    "Falta simplificar 27/99. 27 es 9 por 3, y 99 es 9 por 11.",
+    "Como los dos tienen un 9, dividimos arriba y abajo por 9.",
+    "Queda 3/11, que ya no se puede achicar."
+   ],
+   "titulo": "SIMPLIFICAR 27/99",
+   "pasos": [
+    {
+     "txt": "27/99",
+     "nota": "27 = 9·3  y  99 = 9·11"
+    },
+    {
+     "txt": "(27 ÷ 9) / (99 ÷ 9)",
+     "nota": "los dos se dividen por 9"
+    },
+    {
+     "txt": "3/11",
+     "nota": "irreducible"
+    }
+   ]
+  },
+  {
+   "t": "mazo",
+   "voz": [
+    "0,175 son 175/1000. Dividiendo las dos partes por 25, queda 7/40.",
+    "0,04 son 4/100. Dividiendo las dos partes por 4, queda 1/25.",
+    "0,888 sin final es un periódico puro de una sola cifra: va 8 arriba y un solo 9 abajo."
+   ],
+   "titulo": "IDA Y VUELTA",
+   "items": [
+    {
+     "frente": "0,175",
+     "dorso": "175/1000 = 7/40",
+     "emoji": "🃏"
+    },
+    {
+     "frente": "0,04",
+     "dorso": "4/100 = 1/25",
+     "emoji": "🃏"
+    },
+    {
+     "frente": "0,888…",
+     "dorso": "8/9",
+     "emoji": "🃏"
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos errores muy comunes.",
+    "El orden importa: se divide *arriba por abajo*.",
+    "Y los ceros de abajo se cuentan según las cifras decimales: 0,07 es 7/100."
+   ],
+   "items": [
+    {
+     "mal": "Dividir el de abajo por el de arriba",
+     "bien": "Siempre numerador ÷ denominador"
+    },
+    {
+     "mal": "0,07 = 7/10",
+     "bien": "Dos cifras decimales: 7/100"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Te toca: escribí 0,56 como fracción irreducible.",
+    "Primero escribilo como fracción y después simplificá.",
+    "Es 14/25. Primero queda 56/100. Dividimos por 2 y da 28/50, y otra vez por 2: 14/25."
+   ],
+   "pregunta": "¿Qué fracción irreducible es 0,56?",
+   "opciones": [
+    "14/25",
+    "56/10",
+    "5/6"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Resumen.",
+    "Para pasar a decimal, se divide arriba por abajo.",
+    "Si abajo solo hay factores 2 y 5, el decimal es *exacto*; si hay otro, es periódico.",
+    "Para volver, se usa 10, 100 o 1000, y en los periódicos puros, nueves.",
+    "¡Clase terminada! Ahora, a practicar."
+   ],
+   "items": [
+    [
+     "A DECIMAL",
+     "arriba ÷ abajo"
+    ],
+    [
+     "SOLO 2 Y 5",
+     "exacto"
+    ],
+    [
+     "A FRACCIÓN",
+     "sobre 10, 100, 1000"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

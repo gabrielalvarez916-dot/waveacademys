@@ -1,1 +1,259 @@
-{"slug": "mat2-m2-n3", "step_id": "155b2ce7-bac1-4b35-9634-3b89da15d653", "materia": "Matemática II", "titulo": "Cálculo con paréntesis y potencias", "sub": "Matemática II · Misión 2 · Nivel 3", "escenas": [{"t": "historia", "voz": ["Tomás dobla una hoja y después pinta 3/8 de 3/8 de ella.", "Cree que pintó más que antes, porque multiplicó.", "¿Tendrá razón? Vamos a averiguarlo con potencias."], "personaje": {"nombre": "Tomás", "emoji": "🧑"}, "lugar": "📄", "lineas": ["Pinta 3/8 de 3/8", "«Multipliqué, ¡es más!»"], "titulo": "POTENCIAS", "sub": "y paréntesis"}, {"t": "definicion", "voz": ["En la *potencia de una fracción*, el exponente se aplica arriba y también abajo.", "Indica cuántas veces se multiplica la fracción por sí misma."], "palabra": "Potencia de fracción", "texto": "El exponente se aplica al numerador y también al denominador.", "emoji": "🔺"}, {"t": "tabla", "voz": ["Miremos qué pasa con 3/8. Sola, es 3/8.", "Al cuadrado da 9/64, que es más chico.", "Y al cubo da 27/512, todavía menor: con una base entre 0 y 1, el número *se achica*."], "titulo": "MÁS EXPONENTE, MÁS CHICO", "columnas": ["Potencia", "Resultado"], "filas": [["(3/8)²", "9/64"], ["(3/8)³", "27/512"]]}, {"t": "balanza", "voz": ["Pongamos en la balanza menos 5/6 al cuadrado con paréntesis, y sin paréntesis.", "Con paréntesis, el signo se multiplica también y da positivo. Sin paréntesis, el signo queda afuera y da negativo.", "Pesa más la de paréntesis: 25/36 es mayor que menos 25/36."], "izq": {"cab": "(−5/6)²", "items": ["= 25/36"]}, "der": {"cab": "−(5/6)²", "items": ["= −25/36"]}, "gana": "izq"}, {"t": "matriz", "voz": ["Resumamos los signos con base negativa.", "Con exponente 2, el resultado es positivo.", "Con exponente 3, es negativo.", "Con exponente 4, vuelve a ser positivo.", "Y con exponente 5, otra vez negativo: par positivo, impar negativo."], "titulo": "BASE NEGATIVA", "celdas": [{"cab": "A LA 2", "txt": "positivo"}, {"cab": "A LA 3", "txt": "negativo"}, {"cab": "A LA 4", "txt": "positivo"}, {"cab": "A LA 5", "txt": "negativo"}]}, {"t": "transforma", "voz": ["Juntemos todo en una sola cuenta.", "Primero el paréntesis: 5/7 menos 2/7 es 3/7.", "Después la potencia: 3/7 al cuadrado es 9/49.", "Y al final la suma: da 14/49, que es 2/7."], "titulo": "(5/7 − 2/7)² + 5/49", "pasos": [{"txt": "(5/7 − 2/7)² + 5/49", "nota": "paréntesis, potencia, suma"}, {"txt": "(3/7)² + 5/49", "nota": "primero adentro"}, {"txt": "9/49 + 5/49", "nota": "después la potencia"}, {"txt": "14/49 = 2/7", "nota": "al final la suma"}]}, {"t": "vof", "voz": ["¿Verdadero o falso? Elevar la suma de 3/11 y 2/11 al cuadrado es lo mismo que elevar cada una y sumar.", "Calculá las dos formas y compará.", "Es *falso*. Una da 25/121 y la otra 13/121."], "afirmacion": "(3/11 + 2/11)² es lo mismo que (3/11)² + (2/11)²", "emoji": "🧐", "verdadero": false, "explicacion": "25/121 no es igual a 13/121"}, {"t": "pizarra", "voz": ["Una más: 3/5 al cuadrado dividido 9/10.", "Primero la potencia: da 9/25.", "Dividir es multiplicar por la inversa: 9/25 por 10/9.", "El resultado es 2/5."], "titulo": "DIVIDIR DESPUÉS DE UNA POTENCIA", "lineas": [{"txt": "(3/5)² ÷ 9/10", "color": "azul"}, {"txt": "potencia: 9/25", "marca": "subraya"}, {"txt": "9/25 × 10/9"}, {"txt": "= 2/5", "color": "verde", "marca": "circulo"}]}, {"t": "quiz4", "voz": ["Te toca: calculá menos 5/8 al cuadrado, con paréntesis.", "Pensá en el signo y en el numerador y el denominador.", "Es 25/64, positivo porque el exponente es par."], "pregunta": "¿Cuánto es (−5/8)²?", "opciones": ["−25/64", "25/64", "−10/16"], "correcta": 1}, {"t": "errores", "voz": ["Errores que conviene evitar.", "El exponente se aplica a *las dos* partes de la fracción.", "Y no se reparte en una suma: primero se resuelve el paréntesis."], "items": [{"mal": "(2/11)² = 4/11", "bien": "Se eleva arriba y abajo: 4/121"}, {"mal": "Repartir el exponente en una suma", "bien": "Primero el paréntesis"}]}, {"t": "pregunta", "voz": ["Última: calculá 7/9 menos 2/9, todo elevado al cuadrado.", "Resolvé primero lo de adentro y después elevá.", "Es 25/81: adentro queda 5/9, y después se eleva arriba y abajo."], "pregunta": "¿Cuánto es (7/9 − 2/9)²?", "opciones": ["25/81", "5/9", "45/81"], "correcta": 0}, {"t": "resumen", "voz": ["Repasemos.", "El exponente se aplica al numerador y al denominador.", "Con base negativa entre paréntesis, par da positivo e impar da negativo.", "Tomás pintó *menos*: 9/64 es más chico que 3/8.", "¡Excelente! Ahora, a practicar."], "items": [["POTENCIA", "arriba y abajo"], ["SIGNO", "par + · impar −"], ["PARÉNTESIS", "va primero"]], "fin": {"titulo": "¡CLASE TERMINADA!", "sub": "Ahora, a practicar 🚀"}}]}
+{
+ "slug": "mat2-m2-n3",
+ "step_id": "155b2ce7-bac1-4b35-9634-3b89da15d653",
+ "materia": "Matemática II",
+ "titulo": "Cálculo con paréntesis y potencias",
+ "sub": "Matemática II · Misión 2 · Nivel 3",
+ "escenas": [
+  {
+   "t": "historia",
+   "voz": [
+    "Tomás dobla una hoja y después pinta 3/8 de 3/8 de ella.",
+    "Cree que pintó más que antes, porque multiplicó.",
+    "¿Tendrá razón? Vamos a averiguarlo con potencias."
+   ],
+   "personaje": {
+    "nombre": "Tomás",
+    "emoji": "🧑"
+   },
+   "lugar": "📄",
+   "lineas": [
+    "Pinta 3/8 de 3/8",
+    "«Multipliqué, ¡es más!»"
+   ],
+   "titulo": "POTENCIAS",
+   "sub": "y paréntesis"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "En la *potencia de una fracción*, el exponente se aplica arriba y también abajo.",
+    "Indica cuántas veces se multiplica la fracción por sí misma."
+   ],
+   "palabra": "Potencia de fracción",
+   "texto": "El exponente se aplica al numerador y también al denominador.",
+   "emoji": "🔺"
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "Miremos qué pasa con 3/8. Sola, es 3/8.",
+    "Al cuadrado es 3/8 por 3/8: da 9/64. Para compararlos, 3/8 es lo mismo que 24/64, así que 9/64 es más chico.",
+    "Al cubo multiplicamos otra vez por 3/8: 27/512, todavía menor. Con una base entre 0 y 1, el número *se achica*."
+   ],
+   "titulo": "MÁS EXPONENTE, MÁS CHICO",
+   "columnas": [
+    "Potencia",
+    "Resultado"
+   ],
+   "filas": [
+    [
+     "(3/8)²",
+     "9/64 (y 3/8 = 24/64)"
+    ],
+    [
+     "(3/8)³",
+     "27/512"
+    ]
+   ]
+  },
+  {
+   "t": "balanza",
+   "voz": [
+    "Pongamos en la balanza menos 5/6 al cuadrado con paréntesis, y sin paréntesis.",
+    "Con paréntesis es menos 5/6 por menos 5/6, y menos por menos da más. Sin paréntesis, el signo queda afuera y da negativo.",
+    "Pesa más la de paréntesis: 25/36 es mayor que menos 25/36."
+   ],
+   "izq": {
+    "cab": "(−5/6)²",
+    "items": [
+     "= 25/36"
+    ]
+   },
+   "der": {
+    "cab": "−(5/6)²",
+    "items": [
+     "= −25/36"
+    ]
+   },
+   "gana": "izq"
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "Resumamos los signos con base negativa. Cada pareja de signos menos, al multiplicarse, da un más.",
+    "Con exponente 2, el resultado es positivo.",
+    "Con exponente 3, es negativo.",
+    "Con exponente 4, vuelve a ser positivo.",
+    "Y con exponente 5, otra vez negativo: par positivo, impar negativo."
+   ],
+   "titulo": "BASE NEGATIVA",
+   "celdas": [
+    {
+     "cab": "A LA 2",
+     "txt": "positivo"
+    },
+    {
+     "cab": "A LA 3",
+     "txt": "negativo"
+    },
+    {
+     "cab": "A LA 4",
+     "txt": "positivo"
+    },
+    {
+     "cab": "A LA 5",
+     "txt": "negativo"
+    }
+   ]
+  },
+  {
+   "t": "transforma",
+   "voz": [
+    "Juntemos todo en una sola cuenta.",
+    "Primero el paréntesis: 5/7 menos 2/7 es 3/7.",
+    "Después la potencia: 3/7 al cuadrado es 9/49.",
+    "Al final la suma: 9/49 más 5/49 da 14/49. Como 14 y 49 se dividen por 7, queda 2/7."
+   ],
+   "titulo": "(5/7 − 2/7)² + 5/49",
+   "pasos": [
+    {
+     "txt": "(5/7 − 2/7)² + 5/49",
+     "nota": "paréntesis, potencia, suma"
+    },
+    {
+     "txt": "(3/7)² + 5/49",
+     "nota": "primero adentro"
+    },
+    {
+     "txt": "9/49 + 5/49",
+     "nota": "después la potencia"
+    },
+    {
+     "txt": "14/49 = 2/7",
+     "nota": "al final la suma"
+    }
+   ]
+  },
+  {
+   "t": "vof",
+   "voz": [
+    "¿Verdadero o falso? Elevar la suma de 3/11 y 2/11 al cuadrado es lo mismo que elevar cada una y sumar.",
+    "Calculá las dos formas y compará.",
+    "Es *falso*. Si sumás primero, queda 5/11 al cuadrado: 25/121. Si elevás cada una, 9/121 más 4/121 da 13/121."
+   ],
+   "afirmacion": "(3/11 + 2/11)² es lo mismo que (3/11)² + (2/11)²",
+   "emoji": "🧐",
+   "verdadero": false,
+   "explicacion": "(5/11)² = 25/121 · 9/121 + 4/121 = 13/121"
+  },
+  {
+   "t": "pizarra",
+   "voz": [
+    "Una más: 3/5 al cuadrado dividido 9/10.",
+    "Primero la potencia, que da 9/25. Y dividir es multiplicar por la inversa, 10/9.",
+    "Multiplicamos arriba con arriba y abajo con abajo: 90/225.",
+    "90 y 225 terminan en 0 y en 5: dividimos por 5 y queda 18/45.",
+    "18 y 45 se dividen por 9: el resultado es 2/5."
+   ],
+   "titulo": "DIVIDIR DESPUÉS DE UNA POTENCIA",
+   "lineas": [
+    {
+     "txt": "(3/5)² ÷ 9/10",
+     "color": "azul"
+    },
+    {
+     "txt": "= 9/25 × 10/9",
+     "marca": "subraya"
+    },
+    {
+     "txt": "= 90/225"
+    },
+    {
+     "txt": "÷ 5 → 18/45"
+    },
+    {
+     "txt": "÷ 9 → 2/5",
+     "color": "verde",
+     "marca": "circulo"
+    }
+   ]
+  },
+  {
+   "t": "quiz4",
+   "voz": [
+    "Te toca: calculá menos 5/8 al cuadrado, con paréntesis.",
+    "Pensá en el signo y en el numerador y el denominador.",
+    "Es 25/64. Menos 5 por menos 5 es 25, positivo, y 8 por 8 es 64."
+   ],
+   "pregunta": "¿Cuánto es (−5/8)²?",
+   "opciones": [
+    "−25/64",
+    "25/64",
+    "−10/16"
+   ],
+   "correcta": 1
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Errores que conviene evitar.",
+    "El exponente se aplica a *las dos* partes de la fracción.",
+    "Y no se reparte en una suma: primero se resuelve el paréntesis."
+   ],
+   "items": [
+    {
+     "mal": "(2/11)² = 4/11",
+     "bien": "Se eleva arriba y abajo: 4/121"
+    },
+    {
+     "mal": "Repartir el exponente en una suma",
+     "bien": "Primero el paréntesis"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Última: calculá 7/9 menos 2/9, todo elevado al cuadrado.",
+    "Resolvé primero lo de adentro y después elevá.",
+    "Es 25/81. Adentro queda 5/9; después, 5 por 5 es 25, y 9 por 9 es 81."
+   ],
+   "pregunta": "¿Cuánto es (7/9 − 2/9)²?",
+   "opciones": [
+    "25/81",
+    "5/9",
+    "45/81"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos.",
+    "El exponente se aplica al numerador y al denominador.",
+    "Con base negativa entre paréntesis, par da positivo e impar da negativo.",
+    "Tomás pintó *menos*: 9/64 es más chico que 3/8.",
+    "¡Excelente! Ahora, a practicar."
+   ],
+   "items": [
+    [
+     "POTENCIA",
+     "arriba y abajo"
+    ],
+    [
+     "SIGNO",
+     "par + · impar −"
+    ],
+    [
+     "PARÉNTESIS",
+     "va primero"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

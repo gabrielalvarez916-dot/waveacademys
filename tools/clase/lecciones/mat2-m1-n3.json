@@ -1,1 +1,275 @@
-{"slug": "mat2-m1-n3", "step_id": "5c7b533e-f45d-4fa3-acb9-73784a36707c", "materia": "Matemática II", "titulo": "Orden y recta numérica", "sub": "Matemática II · Misión 1 · Nivel 3", "escenas": [{"t": "reto", "voz": ["Desafío: ¿qué es mayor, menos 0,8 o menos 0,3? Tenés unos segundos.", "Es *menos 0,3*, porque queda más cerca del cero.", "Hoy vamos a ubicar números en la recta y a ordenarlos sin confundirnos."], "texto": "¿Cuál es mayor: −0,8 o −0,3?", "segundos": 6, "respuesta": "−0,3", "emoji": "🌡️", "titulo": "ORDEN Y RECTA", "sub": "quién va primero"}, {"t": "definicion", "voz": ["En la *recta numérica*, cada número racional ocupa un punto.", "Cuanto más a la *derecha* está un punto, más grande es el número."], "palabra": "Recta numérica", "texto": "Cada número es un punto; hacia la derecha los números son más grandes.", "emoji": "📏"}, {"t": "recta", "voz": ["Entre 0 y 2, cada unidad está partida en cuartos.", "Para ubicar 1/4, avanzamos una parte desde el cero.", "Para 5/4 avanzamos cinco partes: pasamos el 1 por un cuarto.", "Y 1,75 queda tres cuartos después del 1."], "min": 0, "max": 2, "paso": 0.25, "marcas": [{"v": 0.25, "txt": "1/4"}, {"v": 1.25, "txt": "5/4"}, {"v": 1.75, "txt": "1,75"}]}, {"t": "recta", "voz": ["Ahora sumamos el lado izquierdo, el de los negativos.", "Menos 3/2 está un entero y medio a la izquierda del cero.", "Menos 0,5 queda más cerca del cero, así que es *mayor* que menos 3/2.", "Del otro lado, 3/2 está a la misma distancia que menos 3/2."], "min": -2, "max": 2, "paso": 0.5, "marcas": [{"v": -1.5, "txt": "−3/2"}, {"v": -0.5, "txt": "−0,5"}, {"v": 1.5, "txt": "3/2"}]}, {"t": "pizarra", "voz": ["¿Cuál es mayor, 6/11 o 7/13? A simple vista cuesta.", "Buscamos un denominador común: 143.", "6/11 pasa a ser 78/143.", "7/13 pasa a ser 77/143.", "78 es más que 77, así que *6/11 es mayor*."], "titulo": "¿6/11 O 7/13?", "lineas": [{"txt": "6/11  y  7/13", "color": "azul"}, {"txt": "denominador común: 143", "marca": "subraya"}, {"txt": "6/11 = 78/143"}, {"txt": "7/13 = 77/143"}, {"txt": "6/11 > 7/13", "color": "verde", "marca": "circulo"}]}, {"t": "pasos", "voz": ["Cuando hay fracciones y decimales mezclados, conviene seguir tres pasos con 0,29, 8/25 y 6/25.", "Primero, pasamos las fracciones a decimal: 8/25 es 0,32 y 6/25 es 0,24.", "Segundo, los miramos con dos cifras: 0,24, 0,29 y 0,32.", "Y ahora el orden se ve solo: 6/25, después 0,29 y al final 8/25."], "titulo": "MEZCLADOS: 0,29 · 8/25 · 6/25", "items": [{"txt": "8/25 = 0,32 y 6/25 = 0,24", "emoji": "🔁"}, {"txt": "0,24 · 0,29 · 0,32", "emoji": "📏"}, {"txt": "6/25 < 0,29 < 8/25", "emoji": "✅"}]}, {"t": "versus", "voz": ["Duelo de negativos: menos 4,7 contra menos 4,07.", "Menos 4,7 queda más lejos del cero, hacia la izquierda.", "Menos 4,07 está apenas pasando el menos 4.", "Gana menos 4,07: es el *mayor* porque está más a la derecha."], "titulo": "DUELO DE NEGATIVOS", "a": {"txt": "−4,7", "emoji": "🥶", "datos": ["más lejos del 0"]}, "b": {"txt": "−4,07", "emoji": "😎", "datos": ["más cerca del 0"]}, "gana": "b", "veredicto": "−4,07 > −4,7"}, {"t": "linea", "voz": ["Miremos cuatro números de menor a mayor. El más chico es menos 1,6.", "Sigue menos 1/8, que también es negativo pero está casi en el cero.", "Después viene 1/6, que ya es positivo.", "Y el mayor de todos es 0,9."], "titulo": "DE MENOR A MAYOR", "eventos": [{"fecha": "−1,6", "txt": "el menor", "emoji": "⬅️"}, {"fecha": "−1/8", "txt": "casi 0", "emoji": "🔹"}, {"fecha": "1/6", "txt": "positivo", "emoji": "🔸"}, {"fecha": "0,9", "txt": "el mayor", "emoji": "➡️"}]}, {"t": "quiz4", "voz": ["Te toca elegir el mayor de estos tres negativos.", "Mirá dónde quedan en la recta: ¿cuál está más a la derecha?", "Es menos 3/10, el que está más cerca del cero."], "pregunta": "¿Cuál es el mayor?", "opciones": ["−7/10", "−3/10", "−9/10"], "correcta": 1}, {"t": "errores", "voz": ["Dos trampas para evitar.", "Entre negativos, gana el que está *más cerca del cero*.", "Y en decimales, completá con ceros antes de comparar: 2,50 es más que 2,15."], "items": [{"mal": "En negativos, gana el de cifra más grande", "bien": "Gana el más cercano al 0"}, {"mal": "2,15 > 2,5 porque 15 > 5", "bien": "2,50 es mayor que 2,15"}]}, {"t": "pregunta", "voz": ["Última: ¿entre qué dos enteros está menos 17/5?", "Pensá cuántos enteros completos entran y de qué lado de la recta cae.", "Está entre menos 4 y menos 3, porque son 3 enteros y 2/5 hacia la izquierda."], "pregunta": "¿Entre qué enteros está −17/5?", "opciones": ["Entre −4 y −3", "Entre −3 y −2", "Entre 3 y 4"], "correcta": 0}, {"t": "resumen", "voz": ["Repasemos.", "En la recta, los números crecen hacia la *derecha*.", "Para comparar, escribilos con el *mismo formato*.", "Entre negativos, es mayor el que está más cerca del cero.", "¡Excelente! Ahora, a practicar."], "items": [["DERECHA", "más grande"], ["MISMO FORMATO", "para comparar"], ["NEGATIVOS", "gana el cercano al 0"]], "fin": {"titulo": "¡CLASE TERMINADA!", "sub": "Ahora, a practicar 🚀"}}]}
+{
+ "slug": "mat2-m1-n3",
+ "step_id": "5c7b533e-f45d-4fa3-acb9-73784a36707c",
+ "materia": "Matemática II",
+ "titulo": "Orden y recta numérica",
+ "sub": "Matemática II · Misión 1 · Nivel 3",
+ "escenas": [
+  {
+   "t": "reto",
+   "voz": [
+    "Desafío: ¿qué es mayor, menos 0,8 o menos 0,3? Tenés unos segundos.",
+    "Es *menos 0,3*, porque queda más cerca del cero.",
+    "Hoy vamos a ubicar números en la recta y a ordenarlos sin confundirnos."
+   ],
+   "texto": "¿Cuál es mayor: −0,8 o −0,3?",
+   "segundos": 6,
+   "respuesta": "−0,3",
+   "emoji": "🌡️",
+   "titulo": "ORDEN Y RECTA",
+   "sub": "quién va primero"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "En la *recta numérica*, cada número racional ocupa un punto.",
+    "Cuanto más a la *derecha* está un punto, más grande es el número."
+   ],
+   "palabra": "Recta numérica",
+   "texto": "Cada número es un punto; hacia la derecha los números son más grandes.",
+   "emoji": "📏"
+  },
+  {
+   "t": "recta",
+   "voz": [
+    "Entre 0 y 2, cada unidad está partida en cuartos.",
+    "Para ubicar 1/4, avanzamos una parte desde el cero.",
+    "Para 5/4 avanzamos cinco partes: pasamos el 1 por un cuarto.",
+    "Y 1,75 queda tres cuartos después del 1."
+   ],
+   "min": 0,
+   "max": 2,
+   "paso": 0.25,
+   "marcas": [
+    {
+     "v": 0.25,
+     "txt": "1/4"
+    },
+    {
+     "v": 1.25,
+     "txt": "5/4"
+    },
+    {
+     "v": 1.75,
+     "txt": "1,75"
+    }
+   ]
+  },
+  {
+   "t": "recta",
+   "voz": [
+    "Ahora sumamos el lado izquierdo, el de los negativos.",
+    "Menos 3/2 está un entero y medio a la izquierda del cero.",
+    "Menos 0,5 queda más cerca del cero, así que es *mayor* que menos 3/2.",
+    "Del otro lado, 3/2 está a la misma distancia que menos 3/2."
+   ],
+   "min": -2,
+   "max": 2,
+   "paso": 0.5,
+   "marcas": [
+    {
+     "v": -1.5,
+     "txt": "−3/2"
+    },
+    {
+     "v": -0.5,
+     "txt": "−0,5"
+    },
+    {
+     "v": 1.5,
+     "txt": "3/2"
+    }
+   ]
+  },
+  {
+   "t": "pizarra",
+   "voz": [
+    "¿Cuál es mayor, 6/11 o 7/13? A simple vista cuesta.",
+    "Necesitamos un número que se divida justo por 11 y por 13: es 11 por 13, o sea 143.",
+    "En 6/11 multiplicamos arriba y abajo por 13: queda 78/143.",
+    "En 7/13 multiplicamos arriba y abajo por 11: queda 77/143.",
+    "Con el mismo denominador se comparan los de arriba. 78 es más que 77, así que *6/11 es mayor*."
+   ],
+   "titulo": "¿6/11 O 7/13?",
+   "lineas": [
+    {
+     "txt": "6/11  y  7/13",
+     "color": "azul"
+    },
+    {
+     "txt": "común: 11 × 13 = 143",
+     "marca": "subraya"
+    },
+    {
+     "txt": "6/11 = 78/143  (× 13)"
+    },
+    {
+     "txt": "7/13 = 77/143  (× 11)"
+    },
+    {
+     "txt": "6/11 > 7/13",
+     "color": "verde",
+     "marca": "circulo"
+    }
+   ]
+  },
+  {
+   "t": "pasos",
+   "voz": [
+    "Cuando hay fracciones y decimales mezclados, conviene seguir tres pasos con 0,29, 8/25 y 6/25.",
+    "Primero, pasamos las fracciones a decimal. Multiplicando por 4 arriba y abajo, 8/25 es 32/100, o sea 0,32; y 6/25 es 24/100, o sea 0,24.",
+    "Segundo, los miramos con dos cifras: 0,24, 0,29 y 0,32.",
+    "Y ahora el orden se ve solo: 6/25, después 0,29 y al final 8/25."
+   ],
+   "titulo": "MEZCLADOS: 0,29 · 8/25 · 6/25",
+   "items": [
+    {
+     "txt": "× 4: 8/25 = 0,32 y 6/25 = 0,24",
+     "emoji": "🔁"
+    },
+    {
+     "txt": "0,24 · 0,29 · 0,32",
+     "emoji": "📏"
+    },
+    {
+     "txt": "6/25 < 0,29 < 8/25",
+     "emoji": "✅"
+    }
+   ]
+  },
+  {
+   "t": "versus",
+   "voz": [
+    "Duelo de negativos: menos 4,7 contra menos 4,07.",
+    "Menos 4,7 queda más lejos del cero, hacia la izquierda.",
+    "Menos 4,07 está apenas pasando el menos 4.",
+    "Gana menos 4,07: es el *mayor* porque está más a la derecha."
+   ],
+   "titulo": "",
+   "a": {
+    "txt": "−4,7",
+    "emoji": "🥶",
+    "datos": [
+     "más lejos del 0"
+    ]
+   },
+   "b": {
+    "txt": "−4,07",
+    "emoji": "😎",
+    "datos": [
+     "más cerca del 0"
+    ]
+   },
+   "gana": "b",
+   "veredicto": "−4,07 > −4,7"
+  },
+  {
+   "t": "linea",
+   "voz": [
+    "Miremos cuatro números de menor a mayor. El más chico es menos 1,6.",
+    "Sigue menos 1/8, que también es negativo pero está casi en el cero.",
+    "Después viene 1/6, que ya es positivo.",
+    "Y el mayor de todos es 0,9."
+   ],
+   "titulo": "DE MENOR A MAYOR",
+   "eventos": [
+    {
+     "fecha": "−1,6",
+     "txt": "el menor",
+     "emoji": "⬅️"
+    },
+    {
+     "fecha": "−1/8",
+     "txt": "casi 0",
+     "emoji": "🔹"
+    },
+    {
+     "fecha": "1/6",
+     "txt": "positivo",
+     "emoji": "🔸"
+    },
+    {
+     "fecha": "0,9",
+     "txt": "el mayor",
+     "emoji": "➡️"
+    }
+   ]
+  },
+  {
+   "t": "quiz4",
+   "voz": [
+    "Te toca elegir el mayor de estos tres negativos.",
+    "Mirá dónde quedan en la recta: ¿cuál está más a la derecha?",
+    "Es menos 3/10, el que está más cerca del cero."
+   ],
+   "pregunta": "¿Cuál es el mayor?",
+   "opciones": [
+    "−7/10",
+    "−3/10",
+    "−9/10"
+   ],
+   "correcta": 1
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos trampas para evitar.",
+    "Entre negativos, gana el que está *más cerca del cero*.",
+    "Y en decimales, completá con ceros antes de comparar: 2,50 es más que 2,15."
+   ],
+   "items": [
+    {
+     "mal": "En negativos, gana el de cifra más grande",
+     "bien": "Gana el más cercano al 0"
+    },
+    {
+     "mal": "2,15 > 2,5 porque 15 > 5",
+     "bien": "2,50 es mayor que 2,15"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Última: ¿entre qué dos enteros está menos 17/5?",
+    "Pensá cuántos enteros completos entran y de qué lado de la recta cae.",
+    "Está entre menos 4 y menos 3. Cada 5/5 forman un entero: 15/5 son 3 enteros y sobran 2/5. Como es negativo, va hacia la izquierda."
+   ],
+   "pregunta": "¿Entre qué enteros está −17/5?",
+   "opciones": [
+    "Entre −4 y −3",
+    "Entre −3 y −2",
+    "Entre 3 y 4"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos.",
+    "En la recta, los números crecen hacia la *derecha*.",
+    "Para comparar, escribilos con el *mismo formato*.",
+    "Entre negativos, es mayor el que está más cerca del cero.",
+    "¡Excelente! Ahora, a practicar."
+   ],
+   "items": [
+    [
+     "DERECHA",
+     "más grande"
+    ],
+    [
+     "MISMO FORMATO",
+     "para comparar"
+    ],
+    [
+     "NEGATIVOS",
+     "gana el cercano al 0"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

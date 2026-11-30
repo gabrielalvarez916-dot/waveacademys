@@ -1,1 +1,248 @@
-{"slug": "mat2-m2-n1", "step_id": "3fd44e9d-c546-499b-845d-65c2b644be8f", "materia": "Matemática II", "titulo": "Jerarquía de operaciones con fracciones", "sub": "Matemática II · Misión 2 · Nivel 1", "escenas": [{"t": "reto", "voz": ["Desafío: ¿cuánto es 2/7 + 5/7 por 1/5? Pensalo unos segundos.", "El resultado es *3/7*. Si te dio otra cosa, seguramente sumaste primero.", "Hoy vamos a ordenar las cuentas con fracciones para no equivocarnos."], "texto": "2/7 + 5/7 × 1/5 = ?", "segundos": 8, "respuesta": "3/7", "emoji": "🧠", "titulo": "JERARQUÍA", "sub": "qué va primero"}, {"t": "definicion", "voz": ["La *jerarquía* es el orden acordado para resolver una cuenta con varias operaciones.", "Si cada persona eligiera su orden, la misma cuenta daría resultados distintos."], "palabra": "Jerarquía", "texto": "El orden acordado para resolver una cuenta con varias operaciones.", "emoji": "🪜"}, {"t": "pasos", "voz": ["Este es el orden, de arriba hacia abajo.", "Primero, lo que está entre *paréntesis*.", "Segundo, las *potencias y raíces*.", "Tercero, multiplicaciones y divisiones, de izquierda a derecha.", "Y al final, sumas y restas, también de izquierda a derecha."], "titulo": "EL ORDEN", "items": [{"txt": "1.º Paréntesis", "emoji": "🧱"}, {"txt": "2.º Potencias y raíces", "emoji": "🔺"}, {"txt": "3.º Multiplicar y dividir", "emoji": "✖️"}, {"txt": "4.º Sumar y restar", "emoji": "➕"}]}, {"t": "pizarra", "voz": ["Antes de combinar, repasemos la suma: 5/6 más 1/8.", "Las partes son de distinto tamaño, así que buscamos un denominador común: 24.", "Quedan 20/24 más 3/24.", "Sumamos solo los numeradores: da 23/24."], "titulo": "SUMAR 5/6 + 1/8", "lineas": [{"txt": "5/6 + 1/8", "color": "azul"}, {"txt": "denominador común: 24", "marca": "subraya"}, {"txt": "20/24 + 3/24"}, {"txt": "= 23/24", "color": "verde", "marca": "circulo"}]}, {"t": "completa", "voz": ["Para dividir 6/7 por 3/5, se cambia la división por una multiplicación. ¿Por qué fracción?", "Fijate en la segunda fracción y pensá en su inversa.", "Es por *5/3*, la inversa de 3/5."], "antes": "6/7 ÷ 3/5 = 6/7 × ", "despues": "", "opciones": ["5/3", "3/5", "7/6"], "correcta": 0}, {"t": "transforma", "voz": ["Ahora sí, una combinada: 8/9 menos 2/3 por 1/2.", "Aunque la resta está antes, primero va la *multiplicación*: da 1/3.", "Después restamos con novenos: queda 5/9."], "titulo": "8/9 − 2/3 × 1/2", "pasos": [{"txt": "8/9 − 2/3 × 1/2", "nota": "resta y multiplicación"}, {"txt": "8/9 − 1/3", "nota": "primero el producto"}, {"txt": "8/9 − 3/9 = 5/9", "nota": "después la resta"}]}, {"t": "corrige", "voz": ["Encontremos el error en la cuenta 3/11 + 2/11 por 4.", "Se sumó primero, y eso rompe el orden. Primero va 2/11 por 4, que es 8/11, y recién ahí se suma: queda *1*."], "titulo": "CORREGIMOS", "cambios": [{"antes": "5/11 × 4 = 20/11", "despues": "3/11 + 8/11 = 1", "motivo": "primero se multiplica"}]}, {"t": "pizarra", "voz": ["Con los mismos números, pongamos paréntesis.", "Ahora la suma está adentro, así que va primero: da 5/11.", "Después multiplicamos 5/11 por 4.", "El resultado es 20/11. Los paréntesis *cambian* la cuenta."], "titulo": "CON PARÉNTESIS", "lineas": [{"txt": "(3/11 + 2/11) × 4", "color": "azul"}, {"txt": "primero el paréntesis: 5/11", "marca": "subraya"}, {"txt": "5/11 × 4"}, {"txt": "= 20/11", "color": "verde", "marca": "circulo"}]}, {"t": "quiz4", "voz": ["Te toca: en 9/10 dividido 3/5 menos 1/4, ¿qué se resuelve primero?", "Recordá en qué escalón está cada operación.", "Primero la *división*. Recién después se resta."], "pregunta": "En 9/10 ÷ 3/5 − 1/4, ¿qué va primero?", "opciones": ["La resta", "La división", "Cualquiera"], "correcta": 1}, {"t": "errores", "voz": ["Dos errores frecuentes.", "No se resuelve en el orden en que está escrito, sino según la *jerarquía*.", "Y al sumar fracciones, los denominadores *no se suman*."], "items": [{"mal": "Resolver todo de izquierda a derecha", "bien": "Respetar la jerarquía"}, {"mal": "Sumar numeradores y denominadores", "bien": "Usar denominador común"}]}, {"t": "pregunta", "voz": ["Última: calculá 2/3 más 1/3 dividido 2.", "Mirá qué operación tiene prioridad antes de empezar.", "Es 5/6: primero la división da 1/6, y después se suma."], "pregunta": "¿Cuánto es 2/3 + 1/3 ÷ 2?", "opciones": ["5/6", "1/2", "3/2"], "correcta": 0}, {"t": "resumen", "voz": ["Repasemos.", "Primero paréntesis, después potencias, luego productos y cocientes, y al final sumas y restas.", "Para sumar se usa un *denominador común*.", "Para dividir se multiplica por la *inversa*.", "¡Muy bien! Ahora, a practicar."], "items": [["ORDEN", "( ) · potencias · × ÷ · + −"], ["SUMAR", "denominador común"], ["DIVIDIR", "× la inversa"]], "fin": {"titulo": "¡CLASE TERMINADA!", "sub": "Ahora, a practicar 🚀"}}]}
+{
+ "slug": "mat2-m2-n1",
+ "step_id": "3fd44e9d-c546-499b-845d-65c2b644be8f",
+ "materia": "Matemática II",
+ "titulo": "Jerarquía de operaciones con fracciones",
+ "sub": "Matemática II · Misión 2 · Nivel 1",
+ "escenas": [
+  {
+   "t": "reto",
+   "voz": [
+    "Desafío: ¿cuánto es 2/7 + 5/7 por 1/5? Pensalo unos segundos.",
+    "El resultado es *3/7*. Primero 5/7 por 1/5, que da 5/35, o sea 1/7. Después, 2/7 más 1/7. Si te dio otra cosa, seguramente sumaste primero.",
+    "Hoy vamos a ordenar las cuentas con fracciones para no equivocarnos."
+   ],
+   "texto": "2/7 + 5/7 × 1/5 = ?",
+   "segundos": 8,
+   "respuesta": "3/7",
+   "emoji": "🧠",
+   "titulo": "JERARQUÍA",
+   "sub": "qué va primero"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "La *jerarquía* es el orden acordado para resolver una cuenta con varias operaciones.",
+    "Si cada persona eligiera su orden, la misma cuenta daría resultados distintos."
+   ],
+   "palabra": "Jerarquía",
+   "texto": "El orden acordado para resolver una cuenta con varias operaciones.",
+   "emoji": "🪜"
+  },
+  {
+   "t": "pasos",
+   "voz": [
+    "Este es el orden, de arriba hacia abajo.",
+    "Primero, lo que está entre *paréntesis*.",
+    "Segundo, las *potencias y raíces*.",
+    "Tercero, multiplicaciones y divisiones, de izquierda a derecha.",
+    "Y al final, sumas y restas, también de izquierda a derecha."
+   ],
+   "titulo": "EL ORDEN",
+   "items": [
+    {
+     "txt": "1.º Paréntesis",
+     "emoji": "🧱"
+    },
+    {
+     "txt": "2.º Potencias y raíces",
+     "emoji": "🔺"
+    },
+    {
+     "txt": "3.º Multiplicar y dividir",
+     "emoji": "✖️"
+    },
+    {
+     "txt": "4.º Sumar y restar",
+     "emoji": "➕"
+    }
+   ]
+  },
+  {
+   "t": "pizarra",
+   "voz": [
+    "Antes de combinar, repasemos la suma: 5/6 más 1/8.",
+    "Las partes son de distinto tamaño. Buscamos el primer número que está en la tabla del 6 y en la del 8: es 24.",
+    "En 5/6 multiplicamos arriba y abajo por 4, y queda 20/24. En 1/8, por 3, y queda 3/24.",
+    "Sumamos solo los numeradores: da 23/24."
+   ],
+   "titulo": "SUMAR 5/6 + 1/8",
+   "lineas": [
+    {
+     "txt": "5/6 + 1/8",
+     "color": "azul"
+    },
+    {
+     "txt": "denominador común: 24",
+     "marca": "subraya"
+    },
+    {
+     "txt": "× 4 → 20/24   ·   × 3 → 3/24"
+    },
+    {
+     "txt": "20/24 + 3/24 = 23/24",
+     "color": "verde",
+     "marca": "circulo"
+    }
+   ]
+  },
+  {
+   "t": "completa",
+   "voz": [
+    "Para dividir 6/7 por 3/5, se cambia la división por una multiplicación. ¿Por qué fracción?",
+    "Fijate en la segunda fracción y pensá en su inversa.",
+    "Es por *5/3*. La inversa es la misma fracción dada vuelta: 3/5 pasa a ser 5/3."
+   ],
+   "antes": "6/7 ÷ 3/5 = 6/7 × ",
+   "despues": "",
+   "opciones": [
+    "5/3",
+    "3/5",
+    "7/6"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "transforma",
+   "voz": [
+    "Ahora sí, una combinada: 8/9 menos 2/3 por 1/2.",
+    "Aunque la resta está antes, primero va la *multiplicación*. 2 por 1 arriba y 3 por 2 abajo dan 2/6, que simplificado por 2 es 1/3.",
+    "Para restar, pasamos 1/3 a novenos multiplicando por 3 arriba y abajo: 3/9. Entonces 8/9 menos 3/9 es 5/9."
+   ],
+   "titulo": "8/9 − 2/3 × 1/2",
+   "pasos": [
+    {
+     "txt": "8/9 − 2/3 × 1/2",
+     "nota": "resta y multiplicación"
+    },
+    {
+     "txt": "8/9 − 1/3",
+     "nota": "2/3 × 1/2 = 2/6 = 1/3"
+    },
+    {
+     "txt": "8/9 − 3/9 = 5/9",
+     "nota": "1/3 = 3/9, y se resta"
+    }
+   ]
+  },
+  {
+   "t": "corrige",
+   "voz": [
+    "Encontremos el error en la cuenta 3/11 + 2/11 por 4.",
+    "Se sumó primero, y eso rompe el orden. Primero va 2/11 por 4: son cuatro veces 2/11, o sea 8/11. Recién ahí se suma 3/11, y quedan 11/11, que es *1*."
+   ],
+   "titulo": "CORREGIMOS",
+   "cambios": [
+    {
+     "antes": "5/11 × 4 = 20/11",
+     "despues": "3/11 + 8/11 = 11/11 = 1",
+     "motivo": "primero se multiplica"
+    }
+   ]
+  },
+  {
+   "t": "pizarra",
+   "voz": [
+    "Con los mismos números, pongamos paréntesis.",
+    "Ahora la suma está adentro, así que va primero: da 5/11.",
+    "Después multiplicamos 5/11 por 4.",
+    "El resultado es 20/11. Los paréntesis *cambian* la cuenta."
+   ],
+   "titulo": "CON PARÉNTESIS",
+   "lineas": [
+    {
+     "txt": "(3/11 + 2/11) × 4",
+     "color": "azul"
+    },
+    {
+     "txt": "primero el paréntesis: 5/11",
+     "marca": "subraya"
+    },
+    {
+     "txt": "5/11 × 4"
+    },
+    {
+     "txt": "= 20/11",
+     "color": "verde",
+     "marca": "circulo"
+    }
+   ]
+  },
+  {
+   "t": "quiz4",
+   "voz": [
+    "Te toca: en 9/10 dividido 3/5 menos 1/4, ¿qué se resuelve primero?",
+    "Recordá en qué escalón está cada operación.",
+    "Primero la *división*. Recién después se resta."
+   ],
+   "pregunta": "En 9/10 ÷ 3/5 − 1/4, ¿qué va primero?",
+   "opciones": [
+    "La resta",
+    "La división",
+    "Cualquiera"
+   ],
+   "correcta": 1
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos errores frecuentes.",
+    "No se resuelve en el orden en que está escrito, sino según la *jerarquía*.",
+    "Y al sumar fracciones, los denominadores *no se suman*."
+   ],
+   "items": [
+    {
+     "mal": "Resolver todo de izquierda a derecha",
+     "bien": "Respetar la jerarquía"
+    },
+    {
+     "mal": "Sumar numeradores y denominadores",
+     "bien": "Usar denominador común"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Última: calculá 2/3 más 1/3 dividido 2.",
+    "Mirá qué operación tiene prioridad antes de empezar.",
+    "Es 5/6. Primero 1/3 dividido 2, que es la mitad de un tercio: 1/6. Después, 2/3 es lo mismo que 4/6, y 4/6 más 1/6 da 5/6."
+   ],
+   "pregunta": "¿Cuánto es 2/3 + 1/3 ÷ 2?",
+   "opciones": [
+    "5/6",
+    "1/2",
+    "3/2"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos.",
+    "Primero paréntesis, después potencias, luego productos y cocientes, y al final sumas y restas.",
+    "Para sumar se usa un *denominador común*.",
+    "Para dividir se multiplica por la *inversa*.",
+    "¡Muy bien! Ahora, a practicar."
+   ],
+   "items": [
+    [
+     "ORDEN",
+     "( ) · potencias · × ÷ · + −"
+    ],
+    [
+     "SUMAR",
+     "denominador común"
+    ],
+    [
+     "DIVIDIR",
+     "× la inversa"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

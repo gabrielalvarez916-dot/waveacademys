@@ -1,1 +1,282 @@
-{"slug": "mat2-m2-n4", "step_id": "e70b70e4-6baa-43b1-b2a3-b4b2b101f6a9", "materia": "Matemática II", "titulo": "Problemas con operaciones combinadas", "sub": "Matemática II · Misión 2 · Nivel 4", "escenas": [{"t": "chat", "voz": ["Llega un mensaje: del pedido de 200 alfajores, a la mañana se vendieron 3/10.", "Y a la tarde, 2/7 *de los que quedaban*.", "La pregunta es cuántos sobraron. Vamos a resolverlo paso a paso."], "contacto": {"nombre": "Kiosco", "emoji": "🏪"}, "mensajes": [{"yo": false, "txt": "De 200 alfajores vendí 3/10 a la mañana"}, {"yo": false, "txt": "Y 2/7 de los que quedaban a la tarde"}], "titulo": "PROBLEMAS", "sub": "varias operaciones"}, {"t": "definicion", "voz": ["*Plantear* es escribir con operaciones lo que cuenta el problema.", "Se hace antes de calcular, y ahorra muchos errores."], "palabra": "Plantear", "texto": "Escribir con operaciones lo que cuenta el problema, antes de calcular.", "emoji": "🧩"}, {"t": "causas", "voz": ["Antes de calcular, buscá en el enunciado tres cosas.", "Cuál es el total.", "De qué cantidad se toma cada parte.", "Y qué es exactamente lo que preguntan."], "causa": {"txt": "ENUNCIADO", "emoji": "📖"}, "items": [{"txt": "¿Cuál es el total?", "emoji": "📦"}, {"txt": "¿Parte de qué?", "emoji": "🍰"}, {"txt": "¿Qué preguntan?", "emoji": "❓"}]}, {"t": "pasos", "voz": ["Resolvamos el pedido del kiosco.", "A la mañana, 3/10 de 200 son 60 alfajores.", "Quedan 200 menos 60, es decir 140.", "A la tarde, 2/7 de 140 son 40.", "Entonces sobran 140 menos 40: quedan *100*."], "titulo": "POR PARTES", "items": [{"txt": "3/10 de 200 = 60", "emoji": "🌅"}, {"txt": "200 − 60 = 140", "emoji": "📦"}, {"txt": "2/7 de 140 = 40", "emoji": "🌇"}, {"txt": "140 − 40 = 100", "emoji": "✅"}]}, {"t": "pizarra", "voz": ["Se puede comprobar usando solo fracciones.", "A la tarde se vendieron 2/7 de 7/10, que son 2/10 del total.", "En el día se vendió 3/10 más 2/10: la mitad.", "Queda la otra mitad de 200, que son 100. ¡Coincide!"], "titulo": "OTRO CAMINO", "lineas": [{"txt": "quedó 7/10 del total", "color": "azul"}, {"txt": "2/7 × 7/10 = 2/10"}, {"txt": "vendido: 3/10 + 2/10 = 1/2", "marca": "subraya"}, {"txt": "quedan 1/2 de 200 = 100", "color": "verde", "marca": "circulo"}]}, {"t": "historieta", "voz": ["En el club hay 7/2 litros de jugo para servir.", "Cada vaso lleva 1/4 de litro, así que hay que ver cuántas veces entra.", "Se divide 7/2 por 1/4 y salen *14 vasos*."], "titulo": "¿CUÁNTOS ENTRAN?", "vinetas": [{"emojis": ["🧃"], "txt": "Hay 7/2 L de jugo", "quien": "Sofi"}, {"emojis": ["🥤"], "txt": "Cada vaso: 1/4 L", "quien": "Leo"}, {"emojis": ["🎉"], "txt": "7/2 ÷ 1/4 = 14 vasos", "quien": "Sofi"}]}, {"t": "versus", "voz": ["Ojo con dos frases que parecen iguales: del total, y de lo que queda.", "Si dice del total, la parte se calcula sobre la cantidad del principio.", "Si dice de lo que queda, primero hay que restar lo que ya se usó.", "No hay una mejor: hay que leer *cuál dice el problema*."], "titulo": "LEER BIEN", "a": {"txt": "«del total»", "emoji": "📦", "datos": ["sobre la cantidad inicial"]}, "b": {"txt": "«de lo que queda»", "emoji": "✂️", "datos": ["primero se resta"]}, "gana": "empate", "veredicto": "Leé cuál dice"}, {"t": "fichas", "voz": ["Armá el plan para resolver cualquier problema, en orden.", "Pensá qué conviene hacer antes de calcular y qué después.", "El orden es: leer, plantear, resolver y controlar."], "consigna": "Ordená el plan", "fichas": ["Leer", "Plantear", "Resolver", "Controlar"], "desorden": [2, 0, 3, 1]}, {"t": "corrige", "voz": ["Alguien calculó cuánto es 3/4 de 36 y escribió 48.", "Dividió al revés. Una parte no puede ser mayor que el total: 36 dividido 4, por 3, da *27*."], "titulo": "CONTROL", "cambios": [{"antes": "3/4 de 36 = 48", "despues": "3/4 de 36 = 27", "motivo": "la parte no supera al total"}]}, {"t": "errores", "voz": ["Dos errores muy comunes en problemas.", "Cada parte se calcula sobre *la cantidad que indica el texto*.", "Y antes de responder, volvé a leer la pregunta."], "items": [{"mal": "Calcular todo sobre el total", "bien": "Mirar de qué cantidad es la parte"}, {"mal": "Contestar lo usado", "bien": "Releer qué preguntan"}]}, {"t": "pregunta", "voz": ["Te toca: de 84 kilómetros se recorren 2/7, y después 1/3 del resto. ¿Cuántos faltan?", "Calculá la primera parte, mirá cuánto queda y seguí desde ahí.", "Faltan 40 kilómetros: primero quedan 60, y de esos se recorren 20."], "pregunta": "De 84 km se recorren 2/7 y después 1/3 del resto. ¿Cuántos faltan?", "opciones": ["40 km", "32 km", "20 km"], "correcta": 0}, {"t": "resumen", "voz": ["Repasemos.", "Primero identificá el total y de qué cantidad es cada parte.", "Si es del resto, restá antes de seguir.", "Al final, controlá que la respuesta tenga sentido.", "¡Clase terminada! Ahora, a practicar."], "items": [["LEER", "total y partes"], ["DEL RESTO", "primero restar"], ["CONTROLAR", "¿tiene sentido?"]], "fin": {"titulo": "¡CLASE TERMINADA!", "sub": "Ahora, a practicar 🚀"}}]}
+{
+ "slug": "mat2-m2-n4",
+ "step_id": "e70b70e4-6baa-43b1-b2a3-b4b2b101f6a9",
+ "materia": "Matemática II",
+ "titulo": "Problemas con operaciones combinadas",
+ "sub": "Matemática II · Misión 2 · Nivel 4",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Llega un mensaje: del pedido de 200 alfajores, a la mañana se vendieron 3/10.",
+    "Y a la tarde, 2/7 *de los que quedaban*.",
+    "La pregunta es cuántos sobraron. Vamos a resolverlo paso a paso."
+   ],
+   "contacto": {
+    "nombre": "Kiosco",
+    "emoji": "🏪"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "De 200 alfajores vendí 3/10 a la mañana"
+    },
+    {
+     "yo": false,
+     "txt": "Y 2/7 de los que quedaban a la tarde"
+    }
+   ],
+   "titulo": "PROBLEMAS",
+   "sub": "varias operaciones"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "*Plantear* es escribir con operaciones lo que cuenta el problema.",
+    "Se hace antes de calcular, y ahorra muchos errores."
+   ],
+   "palabra": "Plantear",
+   "texto": "Escribir con operaciones lo que cuenta el problema, antes de calcular.",
+   "emoji": "🧩"
+  },
+  {
+   "t": "causas",
+   "voz": [
+    "Antes de calcular, buscá en el enunciado tres cosas.",
+    "Cuál es el total.",
+    "De qué cantidad se toma cada parte.",
+    "Y qué es exactamente lo que preguntan."
+   ],
+   "causa": {
+    "txt": "ENUNCIADO",
+    "emoji": "📖"
+   },
+   "items": [
+    {
+     "txt": "¿Cuál es el total?",
+     "emoji": "📦"
+    },
+    {
+     "txt": "¿Parte de qué?",
+     "emoji": "🍰"
+    },
+    {
+     "txt": "¿Qué preguntan?",
+     "emoji": "❓"
+    }
+   ]
+  },
+  {
+   "t": "pasos",
+   "voz": [
+    "Resolvamos el pedido del kiosco.",
+    "A la mañana, 3/10 de 200: 200 dividido 10 es 20, y por 3 son 60 alfajores.",
+    "Quedan 200 menos 60, es decir 140.",
+    "A la tarde, 2/7 de 140: 140 dividido 7 es 20, y por 2 son 40.",
+    "Entonces sobran 140 menos 40: quedan *100*."
+   ],
+   "titulo": "POR PARTES",
+   "items": [
+    {
+     "txt": "3/10 de 200 = 60",
+     "emoji": "🌅"
+    },
+    {
+     "txt": "200 − 60 = 140",
+     "emoji": "📦"
+    },
+    {
+     "txt": "2/7 de 140 = 40",
+     "emoji": "🌇"
+    },
+    {
+     "txt": "140 − 40 = 100",
+     "emoji": "✅"
+    }
+   ]
+  },
+  {
+   "t": "pizarra",
+   "voz": [
+    "Se puede comprobar usando solo fracciones. A la mañana se vendieron 3/10, así que quedaron 7/10.",
+    "A la tarde fueron 2/7 de esos 7/10. Multiplicando da 14/70, que dividido por 7 es 2/10.",
+    "En el día se vendió 3/10 más 2/10: son 5/10, la mitad.",
+    "Queda la otra mitad de 200, que son 100. ¡Coincide!"
+   ],
+   "titulo": "OTRO CAMINO",
+   "lineas": [
+    {
+     "txt": "quedó 7/10 del total",
+     "color": "azul"
+    },
+    {
+     "txt": "2/7 × 7/10 = 14/70 = 2/10"
+    },
+    {
+     "txt": "3/10 + 2/10 = 5/10 = 1/2",
+     "marca": "subraya"
+    },
+    {
+     "txt": "quedan 1/2 de 200 = 100",
+     "color": "verde",
+     "marca": "circulo"
+    }
+   ]
+  },
+  {
+   "t": "historieta",
+   "voz": [
+    "En el club hay 7/2 litros de jugo para servir.",
+    "Cada vaso lleva 1/4 de litro, así que hay que ver cuántas veces entra.",
+    "Dividir por 1/4 es multiplicar por su inversa, que es 4. 7/2 por 4 da 28/2: salen *14 vasos*."
+   ],
+   "titulo": "¿CUÁNTOS ENTRAN?",
+   "vinetas": [
+    {
+     "emojis": [
+      "🧃"
+     ],
+     "txt": "Hay 7/2 L de jugo",
+     "quien": "Sofi"
+    },
+    {
+     "emojis": [
+      "🥤"
+     ],
+     "txt": "Cada vaso: 1/4 L",
+     "quien": "Leo"
+    },
+    {
+     "emojis": [
+      "🎉"
+     ],
+     "txt": "7/2 ÷ 1/4 = 7/2 × 4 = 28/2 = 14",
+     "quien": "Sofi"
+    }
+   ]
+  },
+  {
+   "t": "versus",
+   "voz": [
+    "Ojo con dos frases que parecen iguales: del total, y de lo que queda.",
+    "Si dice del total, la parte se calcula sobre la cantidad del principio.",
+    "Si dice de lo que queda, primero hay que restar lo que ya se usó.",
+    "No hay una mejor: hay que leer *cuál dice el problema*."
+   ],
+   "titulo": "",
+   "a": {
+    "txt": "«del total»",
+    "emoji": "📦",
+    "datos": [
+     "sobre la cantidad inicial"
+    ]
+   },
+   "b": {
+    "txt": "«de lo que queda»",
+    "emoji": "✂️",
+    "datos": [
+     "primero se resta"
+    ]
+   },
+   "gana": "empate",
+   "veredicto": "Leé cuál dice"
+  },
+  {
+   "t": "fichas",
+   "voz": [
+    "Armá el plan para resolver cualquier problema, en orden.",
+    "Pensá qué conviene hacer antes de calcular y qué después.",
+    "El orden es: leer, plantear, resolver y controlar."
+   ],
+   "consigna": "Ordená el plan",
+   "fichas": [
+    "Leer",
+    "Plantear",
+    "Resolver",
+    "Controlar"
+   ],
+   "desorden": [
+    2,
+    0,
+    3,
+    1
+   ]
+  },
+  {
+   "t": "corrige",
+   "voz": [
+    "Alguien calculó cuánto es 3/4 de 36 y escribió 48.",
+    "Dividió por 3 y multiplicó por 4: al revés. Una parte no puede ser mayor que el total. 36 dividido 4 es 9, y por 3 es *27*."
+   ],
+   "titulo": "CONTROL",
+   "cambios": [
+    {
+     "antes": "3/4 de 36 = 48",
+     "despues": "36 ÷ 4 × 3 = 27",
+     "motivo": "la parte no supera al total"
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos errores muy comunes en problemas.",
+    "Cada parte se calcula sobre *la cantidad que indica el texto*.",
+    "Y antes de responder, volvé a leer la pregunta."
+   ],
+   "items": [
+    {
+     "mal": "Calcular todo sobre el total",
+     "bien": "Mirar de qué cantidad es la parte"
+    },
+    {
+     "mal": "Contestar lo usado",
+     "bien": "Releer qué preguntan"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Te toca: de 84 kilómetros se recorren 2/7, y después 1/3 del resto. ¿Cuántos faltan?",
+    "Calculá la primera parte, mirá cuánto queda y seguí desde ahí.",
+    "Faltan 40 kilómetros. 84 dividido 7 es 12, y por 2 son 24: quedan 60. Un tercio de 60 son 20, y 60 menos 20 da 40."
+   ],
+   "pregunta": "De 84 km se recorren 2/7 y después 1/3 del resto. ¿Cuántos faltan?",
+   "opciones": [
+    "40 km",
+    "32 km",
+    "20 km"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos.",
+    "Primero identificá el total y de qué cantidad es cada parte.",
+    "Si es del resto, restá antes de seguir.",
+    "Al final, controlá que la respuesta tenga sentido.",
+    "¡Clase terminada! Ahora, a practicar."
+   ],
+   "items": [
+    [
+     "LEER",
+     "total y partes"
+    ],
+    [
+     "DEL RESTO",
+     "primero restar"
+    ],
+    [
+     "CONTROLAR",
+     "¿tiene sentido?"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

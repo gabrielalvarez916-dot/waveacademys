@@ -1,1 +1,281 @@
-{"slug": "mat2-m1-n1", "step_id": "9c80e98a-6ec7-4c4d-880b-e0b6edf46a1b", "materia": "Matemática II", "titulo": "Racionales como cociente de enteros", "sub": "Matemática II · Misión 1 · Nivel 1", "escenas": [{"t": "historia", "voz": ["Rocío anota en una planilla todo lo que mide: 2 litros, 5/12 de pizza y 4,5 metros.", "El programa le avisa que solo guarda números *racionales*.", "¿Sirven esos tres datos? Hoy vas a poder responderlo vos."], "personaje": {"nombre": "Rocío", "emoji": "👩"}, "lugar": "📋", "lineas": ["2 litros, 5/12 de pizza, 4,5 metros", "«Solo guardo racionales»"], "titulo": "RACIONALES", "sub": "cociente de dos enteros"}, {"t": "definicion", "voz": ["Un número es *racional* cuando se puede escribir como un entero dividido por otro entero.", "La única condición es que el número de abajo *no sea cero*."], "palabra": "Racional", "texto": "Número que se puede escribir como un entero dividido por otro entero distinto de 0.", "emoji": "➗"}, {"t": "clasificar", "voz": ["Probemos con varios. En una caja van los racionales y en la otra, lo que no se puede calcular.", "Son *racionales* 14, menos 4,5 y 0/15: los tres se pueden escribir como una división entre enteros.", "En cambio, 3/0 y 6/0 *no son números*: nada se puede dividir por cero."], "cajas": [{"cab": "RACIONAL", "emoji": "✅"}, {"cab": "NO SE PUEDE", "emoji": "🚫"}], "fichas": [{"txt": "14", "caja": 0}, {"txt": "−4,5", "caja": 0}, {"txt": "0/15", "caja": 0}, {"txt": "3/0", "caja": 1}, {"txt": "6/0", "caja": 1}]}, {"t": "fraccion", "voz": ["Mirá esta pizza partida en 12 porciones iguales. Pintamos 5: son 5/12.", "Si cada porción se corta al medio, hay 24 pedazos y lo pintado son 10. Entonces *5/12 y 10/24* son la misma cantidad."], "num": 5, "den": 12, "forma": "pizza", "txt": "5/12 = 10/24"}, {"t": "transforma", "voz": ["Para crear una fracción equivalente partimos de 4/7.", "Multiplicamos el numerador y el denominador por el *mismo número*, por ejemplo 3.", "Queda 12/21, que está escrita distinto pero vale exactamente lo mismo."], "titulo": "HACER EQUIVALENTES", "pasos": [{"txt": "4/7", "nota": "la fracción de partida"}, {"txt": "(4 × 3) / (7 × 3)", "nota": "las dos partes por 3"}, {"txt": "12/21", "nota": "vale lo mismo que 4/7"}]}, {"t": "pizarra", "voz": ["Ahora hacemos el camino contrario con 32/56.", "Buscamos el *mayor* número que divide a los dos: es 8.", "Arriba, 32 dividido 8 da 4.", "Abajo, 56 dividido 8 da 7.", "Queda 4/7. Como ya no comparten divisores, es la fracción *irreducible*."], "titulo": "SIMPLIFICAR 32/56", "lineas": [{"txt": "32/56", "color": "azul"}, {"txt": "mayor divisor común: 8", "marca": "subraya"}, {"txt": "32 ÷ 8 = 4"}, {"txt": "56 ÷ 8 = 7"}, {"txt": "32/56 = 4/7", "color": "verde", "marca": "circulo"}]}, {"t": "tabla", "voz": ["¿Y si no encontrás el mayor divisor de una? Podés avanzar de a pasos con 90/126.", "Primer paso: dividimos las dos partes por 2 y queda 45/63.", "Segundo paso: dividimos por 9 y queda 5/7. Se llega al mismo lugar."], "titulo": "DE A PASOS", "columnas": ["Dividimos por", "Queda"], "filas": [["2", "45/63"], ["9", "5/7"]]}, {"t": "quiz4", "voz": ["Te toca: ¿cuál es equivalente a 4/11?", "Mirá qué le pasó al numerador y qué le pasó al denominador.", "Es 12/33: las dos partes se multiplicaron por 3."], "pregunta": "¿Cuál es equivalente a 4/11?", "opciones": ["12/11", "7/14", "12/33"], "correcta": 2}, {"t": "vof", "voz": ["¿Verdadero o falso? Si sumo 5 arriba y abajo en 1/3, obtengo una fracción equivalente.", "Pensalo: compará cuánto vale cada una.", "Es *falso*. Queda 6/8, que es mucho más que 1/3. Sumar no conserva el valor."], "afirmacion": "Si sumo 5 arriba y abajo en 1/3, obtengo una equivalente", "emoji": "🤔", "verdadero": false, "explicacion": "1/3 y 6/8 no valen lo mismo"}, {"t": "errores", "voz": ["Cuidado con dos errores típicos.", "Una división con *cero abajo* no da ningún número.", "Y al simplificar, siempre se dividen *las dos partes* por el mismo número."], "items": [{"mal": "Creer que 7/0 es un número", "bien": "Con 0 abajo no hay resultado"}, {"mal": "Simplificar solo el numerador", "bien": "Las dos partes se dividen por lo mismo"}]}, {"t": "pregunta", "voz": ["Última: buscá la fracción irreducible de 52/65.", "Buscá un número que sirva para dividir arriba y abajo.", "Es 4/5: las dos partes se dividen por 13."], "pregunta": "¿Cuál es la fracción irreducible de 52/65?", "opciones": ["4/5", "26/33", "5/4"], "correcta": 0}, {"t": "resumen", "voz": ["Repasemos.", "Un *racional* es un entero dividido por otro entero distinto de cero.", "Las fracciones *equivalentes* se logran multiplicando o dividiendo las dos partes.", "La *irreducible* ya no se puede simplificar. Los tres datos de Rocío eran racionales.", "¡Muy bien! Ahora, a practicar."], "items": [["RACIONAL", "entero ÷ entero (no 0)"], ["EQUIVALENTES", "mismo valor"], ["IRREDUCIBLE", "sin divisores comunes"]], "fin": {"titulo": "¡CLASE TERMINADA!", "sub": "Ahora, a practicar 🚀"}}]}
+{
+ "slug": "mat2-m1-n1",
+ "step_id": "9c80e98a-6ec7-4c4d-880b-e0b6edf46a1b",
+ "materia": "Matemática II",
+ "titulo": "Racionales como cociente de enteros",
+ "sub": "Matemática II · Misión 1 · Nivel 1",
+ "escenas": [
+  {
+   "t": "historia",
+   "voz": [
+    "Rocío anota en una planilla todo lo que mide: 2 litros, 5/12 de pizza y 4,5 metros.",
+    "El programa le avisa que solo guarda números *racionales*.",
+    "¿Sirven esos tres datos? Hoy vas a poder responderlo vos."
+   ],
+   "personaje": {
+    "nombre": "Rocío",
+    "emoji": "👩"
+   },
+   "lugar": "📋",
+   "lineas": [
+    "2 litros, 5/12 de pizza, 4,5 metros",
+    "«Solo guardo racionales»"
+   ],
+   "titulo": "RACIONALES",
+   "sub": "cociente de dos enteros"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Un número es *racional* cuando se puede escribir como un entero dividido por otro entero.",
+    "La única condición es que el número de abajo *no sea cero*."
+   ],
+   "palabra": "Racional",
+   "texto": "Número que se puede escribir como un entero dividido por otro entero distinto de 0.",
+   "emoji": "➗"
+  },
+  {
+   "t": "clasificar",
+   "voz": [
+    "Probemos con varios. En una caja van los racionales y en la otra, lo que no se puede calcular.",
+    "Son *racionales* 14, menos 4,5 y 0/15: los tres se pueden escribir como una división entre enteros.",
+    "En cambio, 3/0 y 6/0 *no son números*: nada se puede dividir por cero."
+   ],
+   "cajas": [
+    {
+     "cab": "RACIONAL",
+     "emoji": "✅"
+    },
+    {
+     "cab": "NO SE PUEDE",
+     "emoji": "🚫"
+    }
+   ],
+   "fichas": [
+    {
+     "txt": "14",
+     "caja": 0
+    },
+    {
+     "txt": "−4,5",
+     "caja": 0
+    },
+    {
+     "txt": "0/15",
+     "caja": 0
+    },
+    {
+     "txt": "3/0",
+     "caja": 1
+    },
+    {
+     "txt": "6/0",
+     "caja": 1
+    }
+   ]
+  },
+  {
+   "t": "unir",
+   "titulo": "COMO DIVISIÓN DE ENTEROS",
+   "pares": [
+    [
+     "14",
+     "14/1"
+    ],
+    [
+     "−4,5",
+     "−9/2"
+    ],
+    [
+     "4,5",
+     "9/2"
+    ]
+   ],
+   "mezclar": true,
+   "voz": [
+    "¿Cómo se escribe cada uno como una división entre enteros?",
+    "14 es 14 sobre 1, porque dividir por 1 no cambia nada.",
+    "Menos 4,5 son menos 45 décimos. Dividiendo arriba y abajo por 5, queda menos 9 sobre 2.",
+    "Entonces el dato de Rocío, 4,5, es 9 sobre 2. Y sus 2 litros son 2 sobre 1."
+   ]
+  },
+  {
+   "t": "fraccion",
+   "voz": [
+    "Mirá esta pizza partida en 12 porciones iguales. Pintamos 5: son 5/12.",
+    "Si cada porción se corta al medio, hay 24 pedazos y lo pintado son 10. Entonces *5/12 y 10/24* son la misma cantidad."
+   ],
+   "num": 5,
+   "den": 12,
+   "forma": "pizza",
+   "txt": "5/12 = 10/24"
+  },
+  {
+   "t": "transforma",
+   "voz": [
+    "Para crear una fracción equivalente partimos de 4/7.",
+    "Multiplicamos el numerador y el denominador por el *mismo número*, por ejemplo 3.",
+    "Queda 12/21, que está escrita distinto pero vale exactamente lo mismo."
+   ],
+   "titulo": "HACER EQUIVALENTES",
+   "pasos": [
+    {
+     "txt": "4/7",
+     "nota": "la fracción de partida"
+    },
+    {
+     "txt": "(4 × 3) / (7 × 3)",
+     "nota": "las dos partes por 3"
+    },
+    {
+     "txt": "12/21",
+     "nota": "vale lo mismo que 4/7"
+    }
+   ]
+  },
+  {
+   "t": "pizarra",
+   "voz": [
+    "Ahora el camino contrario: simplificar 32/56, o sea, usar números más chicos sin cambiar el valor. Primero buscamos los divisores de 32, los que lo dividen sin que sobre nada: 1, 2, 4, 8, 16 y 32.",
+    "Los divisores de 56 son 1, 2, 4, 7, 8, 14, 28 y 56.",
+    "En las dos listas están el 1, el 2, el 4 y el 8. El *mayor* es 8: por eso vamos a dividir por 8.",
+    "32 dividido 8 da 4, y 56 dividido 8 da 7.",
+    "Queda 4/7. Como 4 y 7 solo comparten el 1, es la fracción *irreducible*."
+   ],
+   "titulo": "SIMPLIFICAR 32/56",
+   "lineas": [
+    {
+     "txt": "Divisores de 32: 1 2 4 8 16 32",
+     "color": "azul"
+    },
+    {
+     "txt": "Divisores de 56: 1 2 4 7 8 14 28 56",
+     "color": "azul"
+    },
+    {
+     "txt": "En los dos: 1 2 4 8 → mayor: 8",
+     "marca": "subraya"
+    },
+    {
+     "txt": "32 ÷ 8 = 4   y   56 ÷ 8 = 7"
+    },
+    {
+     "txt": "32/56 = 4/7",
+     "color": "verde",
+     "marca": "circulo"
+    }
+   ]
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "¿Y si no ves el mayor divisor de entrada? Podés simplificar de a pasos. Probemos con 90/126.",
+    "90 y 126 son pares, así que dividimos las dos partes por 2: queda 45/63.",
+    "45 es 9 por 5, y 63 es 9 por 7: las dos se pueden dividir por 9. Queda 5/7, que ya no se puede achicar."
+   ],
+   "titulo": "DE A PASOS",
+   "columnas": [
+    "Dividimos por",
+    "Queda"
+   ],
+   "filas": [
+    [
+     "2 (son pares)",
+     "45/63"
+    ],
+    [
+     "9 (45=9·5, 63=9·7)",
+     "5/7"
+    ]
+   ]
+  },
+  {
+   "t": "quiz4",
+   "voz": [
+    "Te toca: ¿cuál es equivalente a 4/11?",
+    "Mirá qué le pasó al numerador y qué le pasó al denominador.",
+    "Es 12/33: las dos partes se multiplicaron por 3."
+   ],
+   "pregunta": "¿Cuál es equivalente a 4/11?",
+   "opciones": [
+    "12/11",
+    "7/14",
+    "12/33"
+   ],
+   "correcta": 2
+  },
+  {
+   "t": "vof",
+   "voz": [
+    "¿Verdadero o falso? Si sumo 5 arriba y abajo en 1/3, obtengo una fracción equivalente.",
+    "Pensalo: compará cuánto vale cada una.",
+    "Es *falso*. Queda 6/8, que son tres cuartos: más de la mitad. En cambio, 1/3 es menos de la mitad. Sumar no conserva el valor."
+   ],
+   "afirmacion": "Si sumo 5 arriba y abajo en 1/3, obtengo una equivalente",
+   "emoji": "🤔",
+   "verdadero": false,
+   "explicacion": "6/8 es más de la mitad; 1/3 es menos"
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Cuidado con dos errores típicos.",
+    "Una división con *cero abajo* no da ningún número.",
+    "Y al simplificar, siempre se dividen *las dos partes* por el mismo número."
+   ],
+   "items": [
+    {
+     "mal": "Creer que 7/0 es un número",
+     "bien": "Con 0 abajo no hay resultado"
+    },
+    {
+     "mal": "Simplificar solo el numerador",
+     "bien": "Las dos partes se dividen por lo mismo"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Última: buscá la fracción irreducible de 52/65.",
+    "Buscá un número que sirva para dividir arriba y abajo.",
+    "Es 4/5. 52 es 13 por 4, y 65 es 13 por 5: por eso las dos partes se dividen por 13."
+   ],
+   "pregunta": "¿Cuál es la fracción irreducible de 52/65?",
+   "opciones": [
+    "4/5",
+    "26/33",
+    "5/4"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos.",
+    "Un *racional* es un entero dividido por otro entero distinto de cero.",
+    "Las fracciones *equivalentes* se logran multiplicando o dividiendo las dos partes.",
+    "La *irreducible* ya no se puede simplificar. Los tres datos de Rocío eran racionales.",
+    "¡Muy bien! Ahora, a practicar."
+   ],
+   "items": [
+    [
+     "RACIONAL",
+     "entero ÷ entero (no 0)"
+    ],
+    [
+     "EQUIVALENTES",
+     "mismo valor"
+    ],
+    [
+     "IRREDUCIBLE",
+     "sin divisores comunes"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

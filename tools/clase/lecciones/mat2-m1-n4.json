@@ -1,1 +1,262 @@
-{"slug": "mat2-m1-n4", "step_id": "96ebd50d-cbac-4c01-8eff-8a1a7345bd46", "materia": "Matemática II", "titulo": "Densidad de los racionales", "sub": "Matemática II · Misión 1 · Nivel 4", "escenas": [{"t": "historia", "voz": ["Iván juega a decir el número más pegado a 4.", "Él propone 4,1, y cree que no hay ninguno más cerca.", "Su hermana siempre encuentra otro. ¿Cómo hace?"], "personaje": {"nombre": "Iván", "emoji": "👦"}, "lugar": "🎲", "lineas": ["«Después del 4 viene el 4,1»", "«¡Yo tengo uno más cerca!»"], "titulo": "DENSIDAD", "sub": "siempre hay otro"}, {"t": "definicion", "voz": ["Los racionales son *densos*.", "Eso quiere decir que entre dos racionales distintos, *siempre* hay otro."], "palabra": "Densidad", "texto": "Entre dos racionales distintos siempre hay otro racional.", "emoji": "🔬"}, {"t": "zoom", "voz": ["Pongamos una lupa entre 8 y 9.", "Ahí adentro, entre 8,2 y 8,3, todavía queda lugar.", "Entre 8,24 y 8,25, también.", "Y aparece 8,245. Podemos seguir acercando sin terminar nunca."], "niveles": [{"emoji": "🔍", "txt": "Entre 8 y 9"}, {"emoji": "🔍", "txt": "Entre 8,2 y 8,3"}, {"emoji": "🔍", "txt": "Entre 8,24 y 8,25"}, {"emoji": "🎯", "txt": "8,245"}]}, {"t": "flujo", "voz": ["Hay un método que nunca falla para encontrar uno en el medio. Primero, tomamos dos números.", "Después, los *sumamos*.", "Luego dividimos esa suma *por 2*.", "Y lo que sale está justo a mitad de camino."], "titulo": "EL PUNTO MEDIO", "items": [{"txt": "Dos números", "emoji": "2️⃣"}, {"txt": "Sumarlos", "emoji": "➕"}, {"txt": "Dividir por 2", "emoji": "✂️"}, {"txt": "Punto medio", "emoji": "🎯"}]}, {"t": "transforma", "voz": ["Usemos el método entre 5/13 y 7/13.", "La suma da 12/13.", "La mitad es 6/13. Está justo en el medio."], "titulo": "ENTRE 5/13 Y 7/13", "pasos": [{"txt": "(5/13 + 7/13) ÷ 2", "nota": "sumar y dividir por 2"}, {"txt": "12/13 ÷ 2", "nota": "primero la suma"}, {"txt": "6/13", "nota": "el punto medio"}]}, {"t": "recta", "voz": ["Ahora repitamos el método, empezando entre 7 y 8.", "El primer punto medio es 7,5.", "Entre 7 y 7,5 aparece 7,25.", "Entre 7 y 7,25 aparece 7,125. Cada vez más cerca del 7, sin tocarlo."], "min": 7, "max": 8, "paso": 0.125, "marcas": [{"v": 7.5, "txt": "7,5"}, {"v": 7.25, "txt": "7,25"}, {"v": 7.125, "txt": "7,125"}]}, {"t": "pistas", "voz": ["Problema: encontrá una fracción entre 2/13 y 3/13.", "Primera pista: entre 2 y 3 no hay otro entero, así que con denominador 13 no alcanza.", "Segunda pista: multiplicá arriba y abajo por 2.", "Quedan 4/26 y 6/26, y en el medio aparece *5/26*."], "problema": "Una fracción entre 2/13 y 3/13", "pistas": ["Con 13 abajo no hay lugar", "4/26 y 6/26"], "respuesta": "5/26"}, {"t": "linea", "voz": ["Mirá cómo nos acercamos al 3 desde abajo. Empezamos en 2,9.", "El 2,99 está más cerca.", "El 2,999, todavía más.", "Y siempre se puede agregar otro 9: nunca aparece el anterior al 3."], "titulo": "CADA VEZ MÁS CERCA DEL 3", "eventos": [{"fecha": "2,9", "txt": "cerca", "emoji": "🚶"}, {"fecha": "2,99", "txt": "más cerca", "emoji": "🏃"}, {"fecha": "2,999", "txt": "más todavía", "emoji": "🚴"}, {"fecha": "…", "txt": "sin final", "emoji": "♾️"}]}, {"t": "vof", "voz": ["¿Verdadero o falso? Después de 7,3, el número que sigue es 7,4.", "Pensá si queda lugar entre los dos.", "Es *falso*. En el medio está 7,35, y antes de ese hay muchos más."], "afirmacion": "Después de 7,3 el número que sigue es 7,4", "emoji": "🤨", "verdadero": false, "explicacion": "Antes de 7,4 está 7,35"}, {"t": "errores", "voz": ["Cuidado con estos errores.", "Un racional *no tiene siguiente*.", "Y para el punto medio no alcanza con sumar: hay que *dividir por 2*."], "items": [{"mal": "Creer que cada racional tiene un siguiente", "bien": "Siempre hay otro más cerca"}, {"mal": "El punto medio es la suma", "bien": "Falta dividir por 2"}]}, {"t": "pregunta", "voz": ["Te toca: calculá el punto medio entre 6,4 y 6,9.", "Acordate del método: primero juntarlos y después repartir.", "Es 6,65: la suma es 13,3 y su mitad es 6,65."], "pregunta": "¿Cuál es el punto medio entre 6,4 y 6,9?", "opciones": ["6,65", "6,5", "13,3"], "correcta": 0}, {"t": "resumen", "voz": ["Repasemos.", "Entre dos racionales siempre hay otro, y por eso hay *infinitos*.", "El punto medio se calcula sumando y dividiendo por 2.", "Así que la hermana de Iván siempre puede ganarle.", "¡Clase terminada! Ahora, a practicar."], "items": [["DENSOS", "siempre hay otro"], ["PUNTO MEDIO", "(a + b) ÷ 2"], ["SIN SIGUIENTE", "infinitos en el medio"]], "fin": {"titulo": "¡CLASE TERMINADA!", "sub": "Ahora, a practicar 🚀"}}]}
+{
+ "slug": "mat2-m1-n4",
+ "step_id": "96ebd50d-cbac-4c01-8eff-8a1a7345bd46",
+ "materia": "Matemática II",
+ "titulo": "Densidad de los racionales",
+ "sub": "Matemática II · Misión 1 · Nivel 4",
+ "escenas": [
+  {
+   "t": "historia",
+   "voz": [
+    "Iván juega a decir el número más pegado a 4.",
+    "Él propone 4,1, y cree que no hay ninguno más cerca.",
+    "Su hermana siempre encuentra otro. ¿Cómo hace?"
+   ],
+   "personaje": {
+    "nombre": "Iván",
+    "emoji": "👦"
+   },
+   "lugar": "🎲",
+   "lineas": [
+    "«Después del 4 viene el 4,1»",
+    "«¡Yo tengo uno más cerca!»"
+   ],
+   "titulo": "DENSIDAD",
+   "sub": "siempre hay otro"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Los racionales son *densos*.",
+    "Eso quiere decir que entre dos racionales distintos, *siempre* hay otro."
+   ],
+   "palabra": "Densidad",
+   "texto": "Entre dos racionales distintos siempre hay otro racional.",
+   "emoji": "🔬"
+  },
+  {
+   "t": "zoom",
+   "voz": [
+    "Pongamos una lupa entre 8 y 9.",
+    "Ahí adentro, entre 8,2 y 8,3, todavía queda lugar.",
+    "Entre 8,24 y 8,25, también.",
+    "Y aparece 8,245. Podemos seguir acercando sin terminar nunca."
+   ],
+   "niveles": [
+    {
+     "emoji": "🔍",
+     "txt": "Entre 8 y 9"
+    },
+    {
+     "emoji": "🔍",
+     "txt": "Entre 8,2 y 8,3"
+    },
+    {
+     "emoji": "🔍",
+     "txt": "Entre 8,24 y 8,25"
+    },
+    {
+     "emoji": "🎯",
+     "txt": "8,245"
+    }
+   ]
+  },
+  {
+   "t": "flujo",
+   "voz": [
+    "Hay un método que nunca falla para encontrar uno en el medio. Primero, tomamos dos números.",
+    "Después, los *sumamos*.",
+    "Luego dividimos esa suma *por 2*.",
+    "Y lo que sale está justo a mitad de camino."
+   ],
+   "titulo": "EL PUNTO MEDIO",
+   "items": [
+    {
+     "txt": "Dos números",
+     "emoji": "2️⃣"
+    },
+    {
+     "txt": "Sumarlos",
+     "emoji": "➕"
+    },
+    {
+     "txt": "Dividir por 2",
+     "emoji": "✂️"
+    },
+    {
+     "txt": "Punto medio",
+     "emoji": "🎯"
+    }
+   ]
+  },
+  {
+   "t": "transforma",
+   "voz": [
+    "Usemos el método entre 5/13 y 7/13.",
+    "La suma da 12/13.",
+    "La mitad de 12 treceavos son 6 treceavos: 6/13. El 13 no cambia, porque las partes son del mismo tamaño."
+   ],
+   "titulo": "ENTRE 5/13 Y 7/13",
+   "pasos": [
+    {
+     "txt": "(5/13 + 7/13) ÷ 2",
+     "nota": "sumar y dividir por 2"
+    },
+    {
+     "txt": "12/13 ÷ 2",
+     "nota": "primero la suma"
+    },
+    {
+     "txt": "6/13",
+     "nota": "el punto medio"
+    }
+   ]
+  },
+  {
+   "t": "recta",
+   "voz": [
+    "Ahora repitamos el método, empezando entre 7 y 8.",
+    "El primer punto medio: 7 más 8 es 15, y dividido 2 da 7,5.",
+    "Ahora entre 7 y 7,5. Suman 14,5, y la mitad es 7,25.",
+    "Entre 7 y 7,25, la suma es 14,25 y la mitad es 7,125. Cada vez más cerca del 7, sin tocarlo."
+   ],
+   "min": 7,
+   "max": 8,
+   "paso": 0.125,
+   "marcas": [
+    {
+     "v": 7.5,
+     "txt": "7,5"
+    },
+    {
+     "v": 7.25,
+     "txt": "7,25"
+    },
+    {
+     "v": 7.125,
+     "txt": "7,125"
+    }
+   ]
+  },
+  {
+   "t": "pistas",
+   "voz": [
+    "Problema: encontrá una fracción entre 2/13 y 3/13.",
+    "Primera pista: entre 2 y 3 no hay otro entero, así que con denominador 13 no alcanza.",
+    "Segunda pista: multiplicá arriba y abajo por 2.",
+    "Quedan 4/26 y 6/26, y en el medio aparece *5/26*."
+   ],
+   "problema": "Una fracción entre 2/13 y 3/13",
+   "pistas": [
+    "Con 13 abajo no hay lugar",
+    "4/26 y 6/26"
+   ],
+   "respuesta": "5/26"
+  },
+  {
+   "t": "linea",
+   "voz": [
+    "Mirá cómo nos acercamos al 3 desde abajo. Empezamos en 2,9.",
+    "El 2,99 está más cerca.",
+    "El 2,999, todavía más.",
+    "Y siempre se puede agregar otro 9: nunca aparece el anterior al 3."
+   ],
+   "titulo": "CADA VEZ MÁS CERCA DEL 3",
+   "eventos": [
+    {
+     "fecha": "2,9",
+     "txt": "cerca",
+     "emoji": "🚶"
+    },
+    {
+     "fecha": "2,99",
+     "txt": "más cerca",
+     "emoji": "🏃"
+    },
+    {
+     "fecha": "2,999",
+     "txt": "más todavía",
+     "emoji": "🚴"
+    },
+    {
+     "fecha": "…",
+     "txt": "sin final",
+     "emoji": "♾️"
+    }
+   ]
+  },
+  {
+   "t": "vof",
+   "voz": [
+    "¿Verdadero o falso? Después de 7,3, el número que sigue es 7,4.",
+    "Pensá si queda lugar entre los dos.",
+    "Es *falso*. Si sumamos 7,3 más 7,4 y dividimos por 2, aparece 7,35 en el medio. Y antes de ese hay muchos más."
+   ],
+   "afirmacion": "Después de 7,3 el número que sigue es 7,4",
+   "emoji": "🤨",
+   "verdadero": false,
+   "explicacion": "(7,3 + 7,4) ÷ 2 = 7,35"
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Cuidado con estos errores.",
+    "Un racional *no tiene siguiente*.",
+    "Y para el punto medio no alcanza con sumar: hay que *dividir por 2*."
+   ],
+   "items": [
+    {
+     "mal": "Creer que cada racional tiene un siguiente",
+     "bien": "Siempre hay otro más cerca"
+    },
+    {
+     "mal": "El punto medio es la suma",
+     "bien": "Falta dividir por 2"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Te toca: calculá el punto medio entre 6,4 y 6,9.",
+    "Acordate del método: primero juntarlos y después repartir.",
+    "Es 6,65: la suma es 13,3 y su mitad es 6,65."
+   ],
+   "pregunta": "¿Cuál es el punto medio entre 6,4 y 6,9?",
+   "opciones": [
+    "6,65",
+    "6,5",
+    "13,3"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos.",
+    "Entre dos racionales siempre hay otro, y por eso hay *infinitos*.",
+    "El punto medio se calcula sumando y dividiendo por 2.",
+    "Así que la hermana de Iván siempre puede ganarle.",
+    "¡Clase terminada! Ahora, a practicar."
+   ],
+   "items": [
+    [
+     "DENSOS",
+     "siempre hay otro"
+    ],
+    [
+     "PUNTO MEDIO",
+     "(a + b) ÷ 2"
+    ],
+    [
+     "SIN SIGUIENTE",
+     "infinitos en el medio"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}
