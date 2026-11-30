@@ -232,7 +232,7 @@
         return;
       }
       var materia = q[0].data.subjects && q[0].data.subjects.name || '';
-      var practicaInicial = slug === 'lectura' && /lengua\\s*1\\b/i.test(materia);
+      var practicaInicial = slug === 'lectura' && /lengua\s*1\b/i.test(materia);
       vista.innerHTML = '<a class="taller-volver" href="#cursos">← Volver a mis cursos</a>' +
         '<section class="taller-portada" style="--taller-color:' + t.color + '">' +
         '<span class="taller-etiqueta">Taller de práctica</span><h1>' + esc(t.titulo) + '</h1>' +
