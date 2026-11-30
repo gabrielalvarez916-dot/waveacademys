@@ -1,1 +1,283 @@
-{"slug": "ing1-m1-n3", "step_id": "752805b0-ddcf-4de2-8c68-1796e2819629", "materia": "Inglés I", "titulo": "Talking about yourself: an interview", "sub": "Inglés I · Misión 1 · Nivel 3", "escenas": [{"t": "reto", "texto": "¿Cómo se dice en inglés cuántos años tenés?", "segundos": 6, "respuesta": "How old are you", "emoji": "🎤", "titulo": "LA ENTREVISTA", "sub": "presentarse en inglés", "voz": ["Desafío: ¿cómo se pregunta la edad? Seis segundos.", "Se pregunta *how old are you*.", "Hoy: *la entrevista*."]}, {"t": "pronunciacion", "titulo": "CÓMO SE DICEN", "palabras": [{"en": "name", "como": "neim", "es": "nombre"}, {"en": "from", "como": "from", "es": "de"}, {"en": "hobby", "como": "jóbi", "es": "pasatiempo"}], "voz": ["Primera palabra: *name*.", "Segunda palabra: *from*.", "Tercera palabra: *hobby*."]}, {"t": "tarjetas", "titulo": "PREGUNTAS DE UNA ENTREVISTA", "items": [{"en": "What's your name?", "es": "¿Cuál es tu nombre?", "emoji": "🙋"}, {"en": "Where are you from?", "es": "¿De dónde eres?", "emoji": "🌎"}, {"en": "What do you do in your free time?", "es": "¿Qué haces en tu tiempo libre?", "emoji": "🎧"}], "voz": ["Primero, el *nombre*.", "Segundo, el *lugar*.", "Y tercero, el *tiempo libre*."]}, {"t": "oracion", "titulo": "UNA RESPUESTA COMPLETA", "partes": [{"txt": "I", "rol": "sujeto"}, {"txt": "play", "rol": "verbo"}, {"txt": "football", "rol": "complemento"}, {"txt": "on Saturdays", "rol": "tiempo"}], "traduccion": "Juego al fútbol los sábados", "voz": ["Empieza con *quién*.", "Sigue la *acción*.", "Luego, *qué*.", "Y *cuándo*.", "Una frase completa suena *natural*."]}, {"t": "pregunta", "pregunta": "Where are you from? Una buena respuesta es…", "opciones": ["I'm from Argentina.", "I'm fifteen.", "Yes, I am."], "correcta": 0, "voz": ["Te toca: responder una pregunta.", "¿*I'm from Argentina*, *I'm fifteen* o *Yes I am*?", "*I'm from Argentina*."]}, {"t": "resumen", "voz": ["Repasemos.", "Una entrevista son *preguntas y respuestas*.", "Respondé con *frases completas*.", "Usá *presente* para rutinas y *pasado* para lo que hiciste.", "¡Clase terminada! Ahora, *a practicar*."], "items": [["PREGUNTAS", "what, where, how old"], ["RESPUESTAS", "frases completas"], ["TIEMPOS", "presente y pasado"]], "fin": {"titulo": "¡CLASE TERMINADA!", "sub": "Ahora, a practicar 🚀"}}]}
+{
+ "slug": "ing1-m1-n3",
+ "step_id": "752805b0-ddcf-4de2-8c68-1796e2819629",
+ "materia": "Inglés I",
+ "titulo": "Talking about yourself: an interview",
+ "sub": "Inglés I · Misión 1 · Nivel 3",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Te escribe alguien del club de inglés: {Hi! Can I ask you some questions?}",
+    "Aceptás: {Sure!}",
+    "Hoy aprendés a hacer y contestar una *entrevista* en inglés."
+   ],
+   "contacto": {
+    "nombre": "English club",
+    "emoji": "🎤"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "Hi! Can I ask you some questions?"
+    },
+    {
+     "yo": true,
+     "txt": "Sure!"
+    }
+   ],
+   "titulo": "LA ENTREVISTA",
+   "sub": "preguntas y respuestas"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Una {wh question} empieza con una palabra que dice qué dato querés.",
+    "Con ella la otra persona no puede contestar solo sí o no: tiene que contar algo."
+   ],
+   "palabra": "Wh-question",
+   "texto": "Pregunta que empieza con what, where, when o why y pide un dato concreto.",
+   "emoji": "❓"
+  },
+  {
+   "t": "tarjetas",
+   "voz": [
+    "{what} significa qué, y pide una cosa.",
+    "{where} significa dónde, y pide un lugar.",
+    "{when} significa cuándo, y pide un momento.",
+    "{why} significa por qué, y pide un motivo."
+   ],
+   "titulo": "PALABRAS DE PREGUNTA",
+   "items": [
+    {
+     "en": "what",
+     "es": "qué",
+     "emoji": "📦"
+    },
+    {
+     "en": "where",
+     "es": "dónde",
+     "emoji": "📍"
+    },
+    {
+     "en": "when",
+     "es": "cuándo",
+     "emoji": "🕒"
+    },
+    {
+     "en": "why",
+     "es": "por qué",
+     "emoji": "🤔"
+    }
+   ]
+  },
+  {
+   "t": "pizarra",
+   "voz": [
+    "En la pizarra anotamos el orden. Primero, la palabra de pregunta.",
+    "Segundo, el auxiliar, que puede ser {do} o {does}.",
+    "Tercero, la persona.",
+    "Cuarto, el verbo en forma base. Por ejemplo: {When does your class finish?}"
+   ],
+   "titulo": "EL ORDEN",
+   "lineas": [
+    {
+     "txt": "1. Wh-word",
+     "color": "sol"
+    },
+    {
+     "txt": "2. do / does",
+     "color": "azul"
+    },
+    {
+     "txt": "3. persona",
+     "color": "verde"
+    },
+    {
+     "txt": "4. verbo base",
+     "color": "coral",
+     "marca": "subraya"
+    }
+   ]
+  },
+  {
+   "t": "fichas",
+   "voz": [
+    "Practiquemos el orden. Las palabras están mezcladas.",
+    "Pensá cuál va primero y cuál va después.",
+    "La pregunta es {What do you cook at home?} Quiere decir qué cocinás en tu casa."
+   ],
+   "consigna": "Armá la pregunta",
+   "fichas": [
+    "What",
+    "do",
+    "you",
+    "cook",
+    "at home?"
+   ],
+   "traduccion": "¿Qué cocinás en casa?"
+  },
+  {
+   "t": "dialogo",
+   "voz": [
+    "Escuchá una entrevista corta. La primera pregunta usa el verbo ser: {Are you new here?}",
+    "La respuesta corta repite la persona y el verbo: {Yes, I am.}",
+    "Sigue una pregunta por un lugar: {Where is your house?}",
+    "Y la respuesta da el dato: {It's next to the river.}"
+   ],
+   "personas": [
+    {
+     "nombre": "Mila",
+     "emoji": "🎙️"
+    },
+    {
+     "nombre": "Hugo",
+     "emoji": "🧢"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": 0,
+     "txt": "Are you new here?",
+     "trad": "¿Sos nuevo acá?"
+    },
+    {
+     "quien": 1,
+     "txt": "Yes, I am.",
+     "trad": "Sí."
+    },
+    {
+     "quien": 0,
+     "txt": "Where is your house?",
+     "trad": "¿Dónde está tu casa?"
+    },
+    {
+     "quien": 1,
+     "txt": "It's next to the river.",
+     "trad": "Está al lado del río."
+    }
+   ]
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "Una buena respuesta puede crecer en cuatro partes.",
+    "La base contesta lo que preguntaron: {I skate}.",
+    "Sumás cuándo: {after school}.",
+    "Sumás con quién: {with Zoe}.",
+    "Y devolvés la pregunta: {And you?}"
+   ],
+   "titulo": "RESPUESTA COMPLETA",
+   "celdas": [
+    {
+     "cab": "QUÉ",
+     "txt": "I skate"
+    },
+    {
+     "cab": "CUÁNDO",
+     "txt": "after school"
+    },
+    {
+     "cab": "CON QUIÉN",
+     "txt": "with Zoe"
+    },
+    {
+     "cab": "DEVOLVER",
+     "txt": "And you?"
+    }
+   ]
+  },
+  {
+   "t": "personaje",
+   "voz": [
+    "Mirá a {Dylan}. Primero contesta muy corto: {Yes.} La charla se corta.",
+    "Prueba otra vez con una oración entera: {Yes, I like cooking.}",
+    "Ahora suma un dato: {I make pizza on Saturdays.}",
+    "Y cierra con interés: {What about you?} Así la otra persona sigue hablando."
+   ],
+   "personaje": {
+    "nombre": "Dylan",
+    "emoji": "🧑‍🍳"
+   },
+   "lineas": [
+    {
+     "txt": "Yes.",
+     "animo": "triste"
+    },
+    {
+     "txt": "Yes, I like cooking.",
+     "animo": "piensa"
+    },
+    {
+     "txt": "I make pizza on Saturdays.",
+     "animo": "feliz"
+    },
+    {
+     "txt": "What about you?",
+     "animo": "feliz"
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Estos dos errores son muy comunes.",
+    "La edad en inglés se dice con el verbo ser. Lo correcto es {I am twelve}.",
+    "Y a la pregunta no le puede faltar el auxiliar. Lo correcto es {Where do you live?}"
+   ],
+   "items": [
+    {
+     "mal": "I have twelve years",
+     "bien": "I am twelve"
+    },
+    {
+     "mal": "Where you live?",
+     "bien": "Where do you live?"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Te toca. Alguien te pregunta {When do you train?} Elegí la respuesta que corresponde.",
+    "Pensá antes de que termine el tiempo.",
+    "Era {On Monday evenings}, porque {when} pregunta por un momento."
+   ],
+   "pregunta": "¿Qué respuesta va con When do you train?",
+   "opciones": [
+    "On Monday evenings.",
+    "At the sports club.",
+    "My uncle."
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos la entrevista.",
+    "La palabra de *pregunta* dice qué dato querés.",
+    "El *orden* es palabra de pregunta, auxiliar, persona y verbo.",
+    "Una buena *respuesta* es completa y suma un dato.",
+    "¡Clase terminada! Ahora, *a practicar* lo que viste."
+   ],
+   "items": [
+    [
+     "WH",
+     "pide un dato"
+    ],
+    [
+     "ORDEN",
+     "wh + auxiliar + persona + verbo"
+    ],
+    [
+     "RESPUESTA",
+     "completa y con un dato"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

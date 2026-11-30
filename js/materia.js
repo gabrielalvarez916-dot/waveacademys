@@ -627,9 +627,9 @@
       '</li>';
   }
 
-  function actividadCarpetaHtml(x, i) {
+  function actividadCarpetaHtml(x, i, glos) {
     if (!x || typeof x !== 'object' || x.tipo !== 'produccion') {
-      return '<li>' + esc(consigna(x)) + '</li>';
+      return '<li>' + (glos ? window.WaveGlosario.html(consigna(x)) : esc(consigna(x))) + '</li>';
     }
     if (Array.isArray(x.pasos) && x.pasos[0] && typeof x.pasos[0] === 'object') return produccionGuiadaHtml(x);
     var srcImagen = x.ejemplo_data_uri || (x.ejemplo_png_base64 ? 'data:image/png;base64,' + x.ejemplo_png_base64 : '');
@@ -659,13 +659,15 @@
         ficha.hojas.map(function (h, i) { return '<img src="' + esc(h) + '" alt="Hoja ' + (i + 1) + ' de la ficha" loading="lazy">'; }).join('') + '</div>';
     }
     var p = D.pasos[f.l.id] || {}, pdf = p.pdf || {}, items = pdf.carpeta || [];
+    // Inglés I, misiones 1 y 2: el significado de cada palabra al pasar o tocar (js/glosario-ing.js), en lugar del renglón «Ayuda»
+    var glos = !!window.WaveGlosario && D.materia.id === '57e6bf8d-21ed-4fdf-826e-7304097ae565' && (D.temas || []).some(function (t) { return t.id === f.l.tema && t.posicion <= 2; });
     return '<section class="cp-hoja">' +
       '<div class="cp-hoja-cab"><span>WAVE ACADEMY · TRABAJO EN PAPEL</span><b>MI CARPETA</b></div>' +
       '<div class="cp-hoja-aviso">Esta actividad se hace en tu carpeta física. No escribas las respuestas en esta pantalla.</div>' +
       '<section class="cp-hoja-seccion cp-titulo"><small>1 · TÍTULO</small><h2>' + esc(f.l.titulo || 'Actividad') + '</h2><p>Copiá el título en una hoja de tu carpeta.</p></section>' +
       '<section class="cp-hoja-seccion cp-importante"><small>2 · IDEAS IMPORTANTES</small><h3>¿Qué tenés que recordar?</h3><p>' + (D.medioSegundoCiclo ? 'Antes de resolver, anotá en tu carpeta las ideas más importantes de esta lección: qué significan las palabras nuevas y las reglas o datos que tenés que recordar. Podés volver a mirar la clase y el material de estudio.' : 'Antes de resolver, anotá en tu carpeta las definiciones, explicaciones, reglas, fórmulas o datos importantes que aprendiste en esta lección. Podés volver a consultar la clase y el material de estudio.') + '</p><div class="cp-renglones" aria-hidden="true"><i></i><i></i><i></i></div></section>' +
       '<section class="cp-hoja-seccion cp-ejercicios"><small>3 · ACTIVIDADES</small><h3>Resolvé en tu carpeta</h3><p>Copiá o resolvé cada consigna en papel. Mostrá los procedimientos cuando corresponda.</p><ol>' +
-      items.map(actividadCarpetaHtml).join('') +
+      items.map(function (x, i) { return actividadCarpetaHtml(x, i, glos); }).join('') +
       '</ol></section><div class="cp-hoja-pie">Revisá tus procedimientos antes de consultar las soluciones.</div>' +
       '</section><div class="cp-soluciones" data-cp-soluciones hidden></div>';
   }

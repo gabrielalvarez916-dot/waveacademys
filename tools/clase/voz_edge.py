@@ -69,8 +69,12 @@ def pronuncia(s):
     for a, b in PRONUNCIA.items(): s = re.sub(r'\b' + re.escape(a) + r'\b', b, s)
     return s
 
+def sin_huecos(s):  # un hueco para completar («___») se dice como una pausa, nunca «guion bajo»
+    return re.sub(r'\s*_{2,}\s*', ' … ', s)
+
+
 def limpio(s):  # igual que en el reproductor: lo que se DICE
-    s = pronuncia(s.replace('*', ''))
+    s = pronuncia(sin_huecos(s.replace('*', '')))
     s = re.sub(r'\b(\d+) (?=\d+/\d+)', r'\1 y ', s)  # 1 3/4 -> 1 y tres cuartos
     s = re.sub(r'\b(\d+)/(\d+)\b', fraccion, s)
     s = re.sub(r'(\d),(0*)(?=\d)', lambda m: m.group(1) + ' coma ' + 'cero ' * len(m.group(2)), s)  # 0,075 -> 0 coma cero 75
@@ -85,8 +89,25 @@ def limpio(s):  # igual que en el reproductor: lo que se DICE
     return decir_numeros(s.replace('\\u2026', '…')).strip()
 
 
-def frases(L):
-    return [[limpio(x) for x in e['voz']] for e in L['escenas']]
+# INGLÉS: lo que va entre {llaves} en una frase de voz lo dice una voz nativa en inglés, más lento.
+VOZ_INGLES = 'en-US-JennyNeural'
+RATE_INGLES = os.environ.get('RATE_INGLES', '-18%')
+
+
+def tramos(s):  # 'Se dice {I am twelve}.' -> [(False, 'Se dice'), (True, 'I am twelve.')]
+    out = []
+    for i, x in enumerate(re.split(r'\{([^{}]*)\}', s)):
+        en = i % 2 == 1
+        t = sin_huecos(x.replace('*', '')).strip() if en else limpio(x)
+        if not re.search(r'\w', t):  # solo signos: se pegan al tramo anterior (conserva la entonación de la pregunta)
+            if out and t: out[-1] = (out[-1][0], out[-1][1] + t)
+            continue
+        out.append((en, t))
+    return out
+
+
+def frases(L):  # cada frase: texto, o lista de tramos si tiene partes en inglés
+    return [[tramos(x) if '{' in x else limpio(x) for x in e['voz']] for e in L['escenas']]
 
 
 VOZ_NEUTRA = {'naturales': 'es-MX-DaliaNeural', 'lengua': 'es-CO-GonzaloNeural', 'sociales': 'es-US-AlonsoNeural', 'otra': 'es-MX-JorgeNeural'}  # versión neutra (alumnos de otros países)
@@ -108,19 +129,37 @@ def voz_de(L, neutra=False):
     return VOZ
 
 
-async def tts(texto, voz=None):
+async def tts(texto, voz=None, rate=None, fines=None):
     try:
-        c = edge_tts.Communicate(texto, voz or VOZ, rate=RATE, boundary='WordBoundary')
+        c = edge_tts.Communicate(texto, voz or VOZ, rate=rate or RATE, boundary='WordBoundary')
     except TypeError:
-        c = edge_tts.Communicate(texto, voz or VOZ, rate=RATE)
+        c = edge_tts.Communicate(texto, voz or VOZ, rate=rate or RATE)
     audio, w = b'', []
     async for ch in c.stream():
         if ch['type'] == 'audio':
             audio += ch['data']
         elif ch['type'] == 'WordBoundary':
             w.append(round(ch['offset'] / 10000))  # en milisegundos
+            if fines is not None: fines.append(round((ch['offset'] + ch.get('duration', 0)) / 10000))
     if not audio:
         raise RuntimeError('sin audio para: ' + texto)
+    return {'a': base64.b64encode(audio).decode(), 'w': w}
+
+
+BYTES_MS, CUADRO = 6, 144  # el audio es mp3 de 48 kbps y 24 kHz: 6 bytes por milisegundo, cuadros de 144 bytes
+
+
+async def tts_tramos(partes, voz):  # une los tramos en castellano e inglés en un solo audio por frase
+    audio, w = b'', []
+    for i, (en, texto) in enumerate(partes):
+        fines = []
+        r = await tts(texto, VOZ_INGLES if en else voz, RATE_INGLES if en else RATE, fines)
+        a = base64.b64decode(r['a'])
+        if i < len(partes) - 1 and fines:  # se recorta el silencio final para que no quede cortado al hablar
+            a = a[:min(len(a), (fines[-1] + 220) * BYTES_MS // CUADRO * CUADRO)]
+        corrido = len(audio) // BYTES_MS
+        w += [corrido + x for x in r['w']]
+        audio += a
     return {'a': base64.b64encode(audio).decode(), 'w': w}
 
 
@@ -143,7 +182,7 @@ async def grabar(L, nombre, suf, vz):
         async with sem:
             for intento in range(6):
                 try:
-                    return await tts(t, vz)
+                    return await (tts_tramos(t, vz) if isinstance(t, list) else tts(t, vz))
                 except Exception as e:
                     if intento == 5: raise
                     await asyncio.sleep(5 * (intento + 1))  # Microsoft a veces corta por muchos pedidos seguidos
@@ -151,7 +190,8 @@ async def grabar(L, nombre, suf, vz):
     for esc in F:
         fila = []
         for t in esc:
-            h = hashlib.md5((vz + RATE + t).encode()).hexdigest()[:12]
+            clave = t if isinstance(t, str) else VOZ_INGLES + RATE_INGLES + json.dumps(t, ensure_ascii=False)
+            h = hashlib.md5((vz + RATE + clave).encode()).hexdigest()[:12]
             if h in cache:
                 fila.append(cache[h])
             else:

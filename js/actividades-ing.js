@@ -21,7 +21,7 @@
   function despues(blk, el) { var p = enun(blk); if (p && p.parentNode) p.parentNode.insertBefore(el, p.nextSibling); else blk.querySelector('.mt-preg-c').appendChild(el); }
   function campo(blk) { return blk.querySelector('textarea.mt-txt') || blk.querySelector('input.mt-txt'); }
   function norm(s) { return String(s || '').toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim(); }
-  function decir(t, lento, fin) { try { var u = new SpeechSynthesisUtterance(t); u.lang = 'en-US'; u.rate = lento ? 0.7 : 0.95; var v = speechSynthesis.getVoices().filter(function (x) { return /^en/i.test(x.lang); })[0]; if (v) u.voice = v; if (fin) { u.onend = fin; u.onerror = fin; } speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (e) { if (fin) fin(); } }
+  function decir(t, lento, fin) { try { var u = new SpeechSynthesisUtterance(String(t).replace(/\s*_{2,}\s*/g, ' … ')); u.lang = 'en-US'; u.rate = lento ? 0.55 : 0.75; var v = speechSynthesis.getVoices().filter(function (x) { return /^en/i.test(x.lang); })[0]; if (v) u.voice = v; if (fin) { u.onend = fin; u.onerror = fin; } speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (e) { if (fin) fin(); } }
   // Micrófono: devuelve lo que entendió el navegador (en inglés). Si no hay reconocimiento de voz, avisa y el alumno escribe.
   function escuchar(est, cb) { var SR = window.SpeechRecognition || window.webkitSpeechRecognition; if (!SR) { est.textContent = 'Este navegador no puede escuchar: escribilo en el casillero.'; cb(null); return; }
     try { var r = new SR(); r.lang = 'en-US'; r.interimResults = false; r.maxAlternatives = 1; est.textContent = '🎤 Te escucho…'; est.classList.add('on');

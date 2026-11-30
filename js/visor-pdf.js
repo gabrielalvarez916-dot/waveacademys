@@ -338,7 +338,7 @@
       if (voz.idx >= voz.cola.length) { siguientePagina(ses); return; }
       var it = voz.cola[voz.idx];
       marcar(it.divs.map(function (i) { return capaDivs[i]; }));
-      var u = new SpeechSynthesisUtterance(it.t);
+      var u = new SpeechSynthesisUtterance(String(it.t).replace(/\s*_{2,}\s*/g, ' … '));
       u.lang = (voz.vozES && voz.vozES.lang) || 'es-AR'; if (voz.vozES) u.voice = voz.vozES;
       u.rate = parseFloat(selVel.value) || 1;
       var sigue = function () { if (ses === voz.sesion && voz.hablando && !voz.pausado) { voz.idx++; decir(ses); } };

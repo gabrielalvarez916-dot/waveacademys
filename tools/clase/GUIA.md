@@ -11,6 +11,7 @@ Una lección = **un archivo** `tools/clase/lecciones/<slug>.json`. Al subirlo a 
 ```
 
 - `voz`: **una frase por paso** de la plantilla (la cantidad está en la tabla de abajo). Si no coincide, el reproductor avisa el error.
+- Inglés: lo que va entre `{llaves}` en `voz` lo dice la voz nativa en inglés, más lenta (las llaves no se ven). Un hueco `___` se dice como pausa.
 - Palabras clave entre `*asteriscos*` → salen en amarillo en el subtítulo.
 - Números con punto de miles (`4.000`, `53.608`): la voz los dice bien ("cuatro mil"). Romanos en mayúsculas (`MMXXVI`): los deletrea. `+` se dice "más" y `×` se dice "por".
 

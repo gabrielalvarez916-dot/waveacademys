@@ -38,7 +38,7 @@ window.WaveLeccion = (function () {
     function leer() { if (!('speechSynthesis' in window)) { alertaSuave('Este navegador no puede leer en voz alta.'); return; } parar(); var L = bloques(), ses = ++voz.ses, k = 0, v = vozES();
       voz.on = true; botonVoz();
       (function decir() { if (ses !== voz.ses) return; desmarcar(); if (k >= L.length) { voz.on = false; botonVoz(); return; } var it = L[k++]; it[0].classList.add('li2-leyendo'); try { it[0].scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } catch (e) {}
-        var u = new SpeechSynthesisUtterance(it[1].replace(/[·•]/g, ',')); u.lang = (v && v.lang) || 'es-AR'; if (v) u.voice = v; u.rate = velocidad(); u.onend = decir; u.onerror = decir; speechSynthesis.speak(u); })(); }
+        var u = new SpeechSynthesisUtterance(it[1].replace(/\s*_{2,}\s*/g, ' … ').replace(/[·•]/g, ',')); u.lang = (v && v.lang) || 'es-AR'; if (v) u.voice = v; u.rate = velocidad(); u.onend = decir; u.onerror = decir; speechSynthesis.speak(u); })(); }
     var selVel = el.querySelector('[data-acc-vel]'); try { selVel.value = localStorage.getItem('wave_voz_vel') || '1'; if (!selVel.value) selVel.value = '1'; } catch (e) {}
     function velocidad() { return parseFloat(selVel.value) || 1; }
     selVel.addEventListener('change', function () { try { localStorage.setItem('wave_voz_vel', selVel.value); } catch (e) {} });

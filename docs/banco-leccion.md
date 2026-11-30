@@ -578,3 +578,6 @@ Archivo `js/leccion-banco-tec-materiales.js`. Ejemplos paso a paso nuevos: `ensa
 Parámetros nuevos: `dar_forma` acepta `solo=[operaciones]` + `desc={operación: texto}` y `filas=[[propiedad, operación, texto]]`; `energia_procesos` acepta `prod={rot, filas}` y `desde/hasta`; `biotecnologia` acepta `desde/hasta`; `matriz_decision_x` acepta `crit` y `alts`.
 
 **Agregados 30/11/2026 (Tecnología I, misiones 5 y 6).** En `leccion-banco-tec-materiales.js` (energía): `formas_energia`, `conversor` (`items`), `energia_util` (`items`), `eficiencia` / `_x` (`caso`), `casa_aislada`, `fuentes_energia`, `impacto_fuente` / `_x`, `central_electrica` / `_x`, `red_electrica`, `almacenar_energia`. En `leccion-banco-tec-informacion.js` (comunicación): `senal_codigo`, `morse_palabra_x`, `elegir_senal`, `repetidora` / `_x`, `ruido_senal`, `falla_telegrafo` / `_x`, `transduccion`, `operadora`, `rele_paso` / `_x`, `antes_despues` (`caso`, `filas`, `fin`). `comunicacion_distancia` acepta `desde`, `hasta` y `palabra`.
+
+## Inglés: recursos parametrizados (js/leccion-banco-ing.js)
+Ejemplos: `arma_oracion_en` (frase por piezas), `chat_en`, `palabras_en`, `transforma_en`. Práctica: `chat_en_x`. `tiempos_en`/`tiempos_en_x` aceptan `solo`, `irregulares` acepta `soloPasado`, `lectura_en` acepta `texto` y `glosario`.

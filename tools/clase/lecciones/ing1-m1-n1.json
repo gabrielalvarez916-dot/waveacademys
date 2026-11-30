@@ -7,69 +7,162 @@
  "escenas": [
   {
    "t": "reto",
-   "texto": "¿Con qué terminación se forma el presente continuo?",
-   "segundos": 6,
-   "respuesta": "-ing",
-   "emoji": "🎬",
-   "titulo": "AHORA O SIEMPRE",
-   "sub": "presente simple y continuo",
    "voz": [
-    "Desafío: ¿con qué terminación se forma el presente continuo? Seis segundos.",
-    "Terminación *ing*.",
-    "Hoy: *presente simple y continuo*."
-   ]
+    "Desafío: una oración cuenta una costumbre y la otra algo de este momento. ¿Cómo las distinguís?",
+    "Mirando el verbo y las palabras de tiempo.",
+    "Hoy comparamos el *presente simple* y el *presente continuo* en inglés."
+   ],
+   "texto": "¿Rutina o algo de ahora? ¿Cómo lo distinguís?",
+   "segundos": 6,
+   "respuesta": "Por el verbo y el tiempo",
+   "emoji": "⏱️",
+   "titulo": "DOS PRESENTES",
+   "sub": "simple y continuo"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "El primero es el {present simple}, el presente de todos los días.",
+    "Lo usamos para costumbres, rutinas y verdades que no cambian."
+   ],
+   "palabra": "Present simple",
+   "texto": "Sirve para contar hábitos, rutinas y cosas que son siempre verdad.",
+   "emoji": "🔁"
   },
   {
    "t": "oracion",
-   "titulo": "PRESENTE SIMPLE",
+   "voz": [
+    "Primero va la persona: {Rita}.",
+    "Después el verbo, con una ese porque es ella: {paints}.",
+    "Luego lo que hace: {pictures}.",
+    "Y al final cuándo: {on Sundays}.",
+    "La oración completa es {Rita paints pictures on Sundays}. Quiere decir que Rita pinta cuadros los domingos."
+   ],
+   "titulo": "UNA RUTINA",
    "partes": [
     {
-     "txt": "She",
+     "txt": "Rita",
      "rol": "sujeto"
     },
     {
-     "txt": "plays",
+     "txt": "paints",
      "rol": "verbo"
     },
     {
-     "txt": "tennis",
+     "txt": "pictures",
      "rol": "complemento"
     },
     {
-     "txt": "every Sunday",
+     "txt": "on Sundays",
      "rol": "tiempo"
     }
    ],
-   "traduccion": "Ella juega al tenis todos los domingos",
+   "traduccion": "Rita pinta cuadros los domingos"
+  },
+  {
+   "t": "transforma",
    "voz": [
-    "Primero, *quién*.",
-    "Después, la *acción*, con la *s* de ella.",
-    "Luego, *qué*.",
-    "Y por último, *cuándo*.",
-    "La frase habla de una *rutina*."
+    "Empezamos con el verbo tal como está en el diccionario: {I cook}. Significa yo cocino.",
+    "Si hablamos de él o de ella, sumamos una ese: {He cooks}.",
+    "Para negar con él usamos doesn t, y el verbo vuelve a su forma base: {He doesn't cook}.",
+    "Para preguntar, el auxiliar pasa adelante: {Does he cook?}"
+   ],
+   "titulo": "EL VERBO CAMBIA",
+   "pasos": [
+    {
+     "txt": "I cook",
+     "nota": "forma base"
+    },
+    {
+     "txt": "He cooks",
+     "nota": "con he, she, it: suma s"
+    },
+    {
+     "txt": "He doesn't cook",
+     "nota": "negación: verbo base"
+    },
+    {
+     "txt": "Does he cook?",
+     "nota": "pregunta: does adelante"
+    }
    ]
   },
   {
    "t": "comparar",
+   "voz": [
+    "Ahora poné los dos tiempos frente a frente.",
+    "El simple cuenta lo que se repite: {Hugo gardens every weekend}.",
+    "El continuo cuenta lo que está pasando mientras hablamos: {Hugo is watering the plants now}."
+   ],
    "a": {
     "cab": "SIMPLE",
-    "texto": "Rutinas y hábitos",
+    "texto": "Hugo gardens every weekend",
     "emoji": "🔁"
    },
    "b": {
     "cab": "CONTINUO",
-    "texto": "Lo que pasa ahora",
+    "texto": "Hugo is watering the plants now",
     "emoji": "⏱️"
    },
-   "signo": "vs",
+   "signo": "vs"
+  },
+  {
+   "t": "completa",
    "voz": [
-    "Dos tiempos, dos usos.",
-    "El *simple* cuenta rutinas.",
-    "El *continuo* cuenta lo que pasa ahora."
+    "Armemos juntos el presente continuo. Mirá la oración con un lugar vacío.",
+    "Pensá cuál de las tres palabras falta antes del verbo.",
+    "Va are, porque son varias personas: {They are skating}. Quiere decir que ellos están patinando."
+   ],
+   "antes": "They",
+   "despues": "skating.",
+   "opciones": [
+    "am",
+    "is",
+    "are"
+   ],
+   "correcta": 2,
+   "traduccion": "Ellos están patinando"
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "El verbo {to be} cambia según la persona.",
+    "Con la primera persona va am: {I am reading}.",
+    "Con él, ella o una cosa va is: {She is reading}.",
+    "Y con vos, nosotros o ellos va are: {We are reading}."
+   ],
+   "titulo": "AM, IS, ARE",
+   "columnas": [
+    "Persona",
+    "Va",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "I",
+     "am",
+     "I am reading"
+    ],
+    [
+     "he, she, it",
+     "is",
+     "She is reading"
+    ],
+    [
+     "you, we, they",
+     "are",
+     "We are reading"
+    ]
    ]
   },
   {
    "t": "tarjetas",
+   "voz": [
+    "La primera pista es {always}, que significa siempre y pide el simple.",
+    "La segunda es {usually}, normalmente, que también habla de una costumbre.",
+    "La tercera es {right now}, ahora mismo, y pide el continuo.",
+    "La cuarta es {listen}, escuchá: avisa que algo está sonando en este momento."
+   ],
    "titulo": "PALABRAS QUE AVISAN",
    "items": [
     {
@@ -78,115 +171,63 @@
      "emoji": "🔁"
     },
     {
-     "en": "now",
-     "es": "ahora",
+     "en": "usually",
+     "es": "normalmente",
+     "emoji": "📅"
+    },
+    {
+     "en": "right now",
+     "es": "ahora mismo",
      "emoji": "⏱️"
     },
     {
-     "en": "every day",
-     "es": "todos los días",
-     "emoji": "📅"
+     "en": "listen!",
+     "es": "¡escuchá!",
+     "emoji": "👂"
     }
-   ],
-   "voz": [
-    "La primera señal es *always*: siempre.",
-    "La segunda es *now*: ahora.",
-    "Y *every day*: todos los días."
-   ]
-  },
-  {
-   "t": "definicion",
-   "palabra": "Presente simple",
-   "texto": "Se usa para hábitos, rutinas y verdades generales.",
-   "emoji": "📘",
-   "voz": [
-    "Veamos *Presente simple*.",
-    "Se usa para hábitos, rutinas y verdades generales."
-   ]
-  },
-  {
-   "t": "definicion",
-   "palabra": "Presente continuo",
-   "texto": "Se usa para lo que pasa ahora.",
-   "emoji": "📘",
-   "voz": [
-    "Veamos *Presente continuo*.",
-    "Se usa para lo que pasa ahora."
-   ]
-  },
-  {
-   "t": "pasos",
-   "titulo": "ELEGIR EL TIEMPO",
-   "items": [
-    {
-     "txt": "La palabra Look indica que pasa ahora.",
-     "emoji": "1️⃣"
-    },
-    {
-     "txt": "Se usa el presente continuo: is más -ing.",
-     "emoji": "2️⃣"
-    },
-    {
-     "txt": "Resultado: is running.",
-     "emoji": "3️⃣"
-    }
-   ],
-   "voz": [
-    "Resolvamos un caso: Completá: Look! The dog ___ in the park (run).",
-    "La palabra Look indica que pasa ahora.",
-    "Se usa el presente continuo: is más -ing.",
-    "Resultado: is running."
-   ]
-  },
-  {
-   "t": "consejo",
-   "texto": "Si dudás, preguntá si es una rutina o si pasa ahora mismo.",
-   "emoji": "💡",
-   "voz": [
-    "Un consejo: Si dudás, preguntá si es una rutina o si pasa ahora mismo."
-   ]
-  },
-  {
-   "t": "pregunta",
-   "pregunta": "Look! The dog ___ in the park.",
-   "opciones": [
-    "is running",
-    "runs",
-    "run"
-   ],
-   "correcta": 0,
-   "voz": [
-    "Te toca: el perro en el parque.",
-    "¿*Is running*, *runs* o *run*?",
-    "*Is running*: pasa ahora."
    ]
   },
   {
    "t": "errores",
+   "voz": [
+    "Hay dos errores que aparecen muchísimo.",
+    "El primero es olvidar la ese con ella. Lo correcto es {She gardens on Fridays}.",
+    "El segundo es olvidar el verbo {to be} antes del verbo con ing. Lo correcto es {He is painting now}."
+   ],
    "items": [
     {
-     "mal": "I am knowing the answer",
-     "bien": "I know the answer"
+     "mal": "She garden on Fridays",
+     "bien": "She gardens on Fridays"
     },
     {
-     "mal": "She play tennis",
-     "bien": "She plays tennis"
+     "mal": "He painting now",
+     "bien": "He is painting now"
     }
-   ],
-   "voz": [
-    "Errores típicos.",
-    "Usar *ing* con *know*.",
-    "Y olvidar la *s* con ella."
    ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Te toca a vos. Elegí la forma que completa la oración sobre {Mila} y el piano.",
+    "Pensá antes de que termine el tiempo.",
+    "Era {is playing}, porque la palabra {listen} avisa que está sonando ahora mismo."
+   ],
+   "pregunta": "Listen! Mila ___ the piano.",
+   "opciones": [
+    "is playing",
+    "plays",
+    "play"
+   ],
+   "correcta": 0
   },
   {
    "t": "resumen",
    "voz": [
-    "Repasemos.",
-    "El *simple* cuenta rutinas.",
-    "El *continuo* cuenta lo de ahora.",
-    "Con *she*, el verbo lleva *s*.",
-    "¡Clase terminada! Ahora, *a practicar*."
+    "Repasemos lo más importante de la clase.",
+    "El *simple* cuenta rutinas y cosas que se repiten.",
+    "Con él y ella, el verbo del simple lleva una *ese*.",
+    "El *continuo* necesita el verbo to be y el verbo con ing.",
+    "¡Clase terminada! Ahora, *a practicar* lo que viste."
    ],
    "items": [
     [
@@ -194,12 +235,12 @@
      "rutinas"
     ],
     [
-     "CONTINUO",
-     "ahora"
-    ],
-    [
      "CON SHE",
      "verbo con s"
+    ],
+    [
+     "CONTINUO",
+     "am, is, are + ing"
     ]
    ],
    "fin": {

@@ -1,1 +1,224 @@
-{"slug": "ing1-m2-n3", "step_id": "dd7fb740-767d-4379-8d48-9e126df0ca98", "materia": "Inglés I", "titulo": "Accepting and declining politely", "sub": "Inglés I · Misión 2 · Nivel 3", "escenas": [{"t": "reto", "texto": "¿Cómo se dice en inglés tal vez la próxima vez?", "segundos": 6, "respuesta": "Maybe next time", "emoji": "🙏", "titulo": "CON CORTESÍA", "sub": "aceptar y rechazar", "voz": ["Desafío: ¿cómo se dice tal vez la próxima vez? Seis segundos.", "*Maybe next time*.", "Hoy: *aceptar y rechazar con cortesía*."]}, {"t": "tarjetas", "titulo": "ACEPTAR Y RECHAZAR", "items": [{"en": "Sure, I'd love to!", "es": "¡Claro, me encantaría!", "emoji": "💚"}, {"en": "Sorry, I can't.", "es": "Perdón, no puedo.", "emoji": "🙁"}, {"en": "Maybe next time.", "es": "Tal vez la próxima.", "emoji": "🔁"}], "voz": ["Para aceptar con ganas.", "Para rechazar con una disculpa.", "Y para dejar la puerta abierta."]}, {"t": "comparar", "a": {"cab": "SOLO NO", "texto": "Se siente seco", "emoji": "❌"}, "b": {"cab": "NO CORTÉS", "texto": "Disculpa, razón y otra propuesta", "emoji": "✅"}, "signo": "vs", "voz": ["Dos formas de decir que no.", "Un *solo no* suena seco.", "Uno *cortés* lleva disculpa, razón y otra propuesta."]}, {"t": "pronunciacion", "titulo": "CÓMO SE DICEN", "palabras": [{"en": "sorry", "como": "sóri", "es": "perdón"}, {"en": "thanks", "como": "zénks", "es": "gracias"}, {"en": "maybe", "como": "méibi", "es": "tal vez"}], "voz": ["Primera palabra: *sorry*.", "Segunda palabra: *thanks*.", "Tercera palabra: *maybe*."]}, {"t": "pregunta", "pregunta": "Un no cortés incluye…", "opciones": ["Una disculpa y una razón", "Solo el no", "Un enojo"], "correcta": 0, "voz": ["Te toca: el no cortés.", "¿Disculpa y razón, solo el no, o enojo?", "*Disculpa y razón*."]}, {"t": "resumen", "voz": ["Repasemos.", "Para *aceptar*, muestra ganas.", "Para *rechazar*, pide disculpas y da una razón.", "Deja abierta *otra opción*.", "¡Clase terminada! Ahora, *a practicar*."], "items": [["ACEPTAR", "con ganas"], ["RECHAZAR", "disculpa y razón"], ["OTRA OPCIÓN", "la próxima vez"]], "fin": {"titulo": "¡CLASE TERMINADA!", "sub": "Ahora, a practicar 🚀"}}]}
+{
+ "slug": "ing1-m2-n3",
+ "step_id": "dd7fb740-767d-4379-8d48-9e126df0ca98",
+ "materia": "Inglés I",
+ "titulo": "Accepting and declining politely",
+ "sub": "Inglés I · Misión 2 · Nivel 3",
+ "escenas": [
+  {
+   "t": "historia",
+   "voz": [
+    "A {Dylan} lo invitaron a un cumpleaños y no podía ir.",
+    "Contestó solamente {No.} y su amiga pensó que estaba enojado.",
+    "Hoy aprendés a *aceptar y rechazar* una invitación con cortesía."
+   ],
+   "personaje": {
+    "nombre": "Dylan",
+    "emoji": "😬"
+   },
+   "lugar": "🎂",
+   "lineas": [
+    "No podía ir a un cumpleaños.",
+    "Contestó solo «No»."
+   ],
+   "titulo": "CON CORTESÍA",
+   "sub": "aceptar y rechazar"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Una {polite answer} es una respuesta cortés.",
+    "Sirve tanto para decir que sí como para decir que no, sin que nadie se sienta mal."
+   ],
+   "palabra": "Polite answer",
+   "texto": "Respuesta amable que contesta con claridad y cuida a quien te invitó.",
+   "emoji": "🙏"
+  },
+  {
+   "t": "personaje",
+   "voz": [
+    "Para aceptar, {Mila} empieza con entusiasmo: {Yes, I'd love to!}",
+    "Después agradece: {Thank you for asking me.}",
+    "Luego pregunta un dato: {What can I bring?}",
+    "Y confirma que va: {See you on Sunday!}"
+   ],
+   "personaje": {
+    "nombre": "Mila",
+    "emoji": "🥳"
+   },
+   "lineas": [
+    {
+     "txt": "Yes, I'd love to!",
+     "animo": "feliz"
+    },
+    {
+     "txt": "Thank you for asking me.",
+     "animo": "feliz"
+    },
+    {
+     "txt": "What can I bring?",
+     "animo": "piensa"
+    },
+    {
+     "txt": "See you on Sunday!",
+     "animo": "feliz"
+    }
+   ]
+  },
+  {
+   "t": "ciclo",
+   "voz": [
+    "Decir que no tiene su orden. Mirá el camino completo.",
+    "Primero, agradecé: {Thanks for the invitation.}",
+    "Segundo, pedí perdón: {I'm really sorry.}",
+    "Tercero, contá la razón: {I have a swimming lesson.}",
+    "Cuarto, ofrecé otra opción: {Can we meet on Friday?}"
+   ],
+   "titulo": "EL NO CORTÉS",
+   "items": [
+    "Agradecer",
+    "Pedir perdón",
+    "Dar la razón",
+    "Ofrecer otra opción"
+   ]
+  },
+  {
+   "t": "dilema",
+   "voz": [
+    "A {Hugo} lo invitan a andar en bici, pero tiene que cuidar a su hermana.",
+    "Si contesta solo {No, I can't.}, la respuesta suena seca y parece que no le interesa.",
+    "Si contesta {Sorry, I can't. I have to look after my sister.}, se entiende que quiere ir y que el problema es el momento."
+   ],
+   "situacion": "Hugo no puede salir a andar en bici",
+   "emoji": "🚲",
+   "a": {
+    "txt": "No, I can't.",
+    "consecuencia": "Suena seco",
+    "emoji": "😐"
+   },
+   "b": {
+    "txt": "Sorry, I can't. I have to look after my sister.",
+    "consecuencia": "Se entiende el motivo",
+    "emoji": "😊"
+   }
+  },
+  {
+   "t": "balanza",
+   "voz": [
+    "Poné las dos respuestas en una balanza.",
+    "De un lado, una respuesta con una sola palabra.",
+    "Del otro, la que tiene disculpa, razón y propuesta. Esta pesa más porque cuida la amistad."
+   ],
+   "izq": {
+    "cab": "SOLO NO",
+    "items": [
+     "No."
+    ]
+   },
+   "der": {
+    "cab": "COMPLETA",
+    "items": [
+     "Disculpa",
+     "Razón",
+     "Otra opción"
+    ]
+   },
+   "gana": "der"
+  },
+  {
+   "t": "fichas",
+   "voz": [
+    "Armemos la razón. {I have to} significa tengo que.",
+    "Ordená las palabras antes de ver la solución.",
+    "Queda {I have to visit my dentist.} Tengo que ir al dentista."
+   ],
+   "consigna": "Armá la razón",
+   "fichas": [
+    "I",
+    "have to",
+    "visit",
+    "my dentist."
+   ],
+   "traduccion": "Tengo que ir al dentista"
+  },
+  {
+   "t": "causas",
+   "voz": [
+    "Cuando das una razón pasan cosas buenas.",
+    "La otra persona no se siente rechazada.",
+    "Entiende que el problema es el momento.",
+    "Y puede proponerte otro día."
+   ],
+   "causa": {
+    "txt": "Explicar por qué no podés",
+    "emoji": "💬"
+   },
+   "items": [
+    "Nadie se ofende",
+    "Se entiende el motivo",
+    "Pueden elegir otro día"
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos errores para evitar cuando decís que no.",
+    "Para decir no puedo alcanza una sola forma. Lo correcto es {Sorry, I can't go}.",
+    "Y para decir tengo que, falta una palabrita. Lo correcto es {I have to study}."
+   ],
+   "items": [
+    {
+     "mal": "Sorry, I don't can go",
+     "bien": "Sorry, I can't go"
+    },
+    {
+     "mal": "I have study",
+     "bien": "I have to study"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Tu turno. Dijiste que no, todavía no tenés fecha y querés dejar la puerta abierta.",
+    "Pensá antes de que termine el tiempo.",
+    "Va {Maybe another day}, que significa quizás otro día."
+   ],
+   "pregunta": "No sabés cuándo vas a poder ir. ¿Qué agregás?",
+   "opciones": [
+    "Maybe another day.",
+    "I never go.",
+    "It was fun."
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos las respuestas corteses.",
+    "Para *aceptar*, mostrá ganas, agradecé y confirmá.",
+    "Para *rechazar*, pedí perdón y da una razón.",
+    "Para *seguir* en contacto, ofrecé otra opción.",
+    "¡Clase terminada! Ahora, *a practicar* lo que viste."
+   ],
+   "items": [
+    [
+     "ACEPTAR",
+     "entusiasmo y gracias"
+    ],
+    [
+     "RECHAZAR",
+     "disculpa y razón"
+    ],
+    [
+     "SEGUIR",
+     "otra opción"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

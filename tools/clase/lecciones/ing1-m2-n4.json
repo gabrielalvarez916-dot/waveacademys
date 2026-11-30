@@ -6,127 +6,254 @@
  "sub": "Inglés I · Misión 2 · Nivel 4",
  "escenas": [
   {
-   "t": "noticia",
-   "cinta": "CHAT",
-   "titular": "Mensajes cortos y llenos de siglas",
-   "bajada": "¿Los entendés?",
-   "emoji": "💬",
-   "titulo": "TEXTING",
-   "sub": "inglés informal",
+   "t": "chat",
    "voz": [
-    "Noticia: mensajes cortos y llenos de siglas.",
-    "¿Los entendés?",
-    "Hoy: *inglés informal*."
-   ]
-  },
-  {
-   "t": "vocab",
-   "items": [
+    "Te llega este mensaje: {omg, r u there?}",
+    "Mirás la pantalla sin entender nada.",
+    "Hoy vas a descifrar el *inglés informal* y a saber cuándo usarlo."
+   ],
+   "contacto": {
+    "nombre": "Zoe",
+    "emoji": "📱"
+   },
+   "mensajes": [
     {
-     "palabra": "LOL",
-     "emoji": "😂",
-     "trad": "me río mucho"
+     "yo": false,
+     "txt": "omg, r u there?"
     },
     {
-     "palabra": "BTW",
-     "emoji": "💡",
-     "trad": "por cierto"
-    },
-    {
-     "palabra": "THX",
-     "emoji": "🙏",
-     "trad": "gracias"
+     "yo": true,
+     "txt": "???"
     }
    ],
+   "titulo": "TEXTING",
+   "sub": "inglés informal y formal"
+  },
+  {
+   "t": "definicion",
    "voz": [
-    "Primera sigla: *lol*.",
-    "Segunda sigla: *btw*.",
-    "Tercera sigla: *thx*."
-   ]
+    "El {informal English} es el inglés que se usa con amigos.",
+    "Tiene frases cortas, siglas y palabras recortadas que no van en un trabajo de la escuela."
+   ],
+   "palabra": "Informal English",
+   "texto": "Manera relajada de hablar o escribir con personas de mucha confianza.",
+   "emoji": "😎"
   },
   {
    "t": "tabla",
-   "titulo": "FORMAL E INFORMAL",
+   "voz": [
+    "Estas son abreviaturas muy usadas en los mensajes.",
+    "{u} reemplaza a {you}, que es vos.",
+    "La letra {r} reemplaza a {are}.",
+    "{omg} acorta la exclamación {oh my God}, como decir no lo puedo creer.",
+    "Y {pls} acorta {please}, que es por favor."
+   ],
+   "titulo": "DESCIFRAR EL CHAT",
    "columnas": [
-    "Informal",
-    "Formal"
+    "Chat",
+    "Completo"
    ],
    "filas": [
     [
-     "gonna",
-     "going to"
+     "u",
+     "you"
     ],
     [
-     "wanna",
-     "want to"
+     "r",
+     "are"
     ],
     [
-     "see ya",
-     "see you"
+     "omg",
+     "oh my God"
+    ],
+    [
+     "pls",
+     "please"
     ]
-   ],
-   "voz": [
-    "Tres pares de formas.",
-    "*Gonna* se completa como *going to*.",
-    "*Wanna* se completa como *want to*.",
-    "Y *see ya* como *see you*."
    ]
   },
   {
-   "t": "comparar",
+   "t": "mazo",
+   "voz": [
+    "Primera tarjeta: {gonna} se escribe completo como {going to}.",
+    "Segunda: {wanna} es {want to}.",
+    "Tercera: {gotta} es {have got to}, que significa tengo que."
+   ],
+   "titulo": "FORMAS RECORTADAS",
+   "items": [
+    {
+     "frente": "gonna",
+     "dorso": "going to",
+     "emoji": "🚶"
+    },
+    {
+     "frente": "wanna",
+     "dorso": "want to",
+     "emoji": "💭"
+    },
+    {
+     "frente": "gotta",
+     "dorso": "have got to",
+     "emoji": "⏰"
+    }
+   ]
+  },
+  {
+   "t": "texto",
+   "voz": [
+    "Mirá este mensaje informal: {Hey, wanna hang out?}",
+    "La primera palabra es un saludo de confianza: {hey}.",
+    "La segunda parte es la forma recortada de querer: {wanna}.",
+    "Y el final significa pasar un rato juntos: {hang out}."
+   ],
+   "titulo": "POR PARTES",
+   "oracion": "Hey, wanna hang out?",
+   "marcas": [
+    {
+     "desde": 0,
+     "hasta": 0,
+     "etiqueta": "saludo informal"
+    },
+    {
+     "desde": 1,
+     "hasta": 1,
+     "etiqueta": "want to"
+    },
+    {
+     "desde": 2,
+     "hasta": 3,
+     "etiqueta": "pasar el rato"
+    }
+   ]
+  },
+  {
+   "t": "versus",
+   "voz": [
+    "Compará dos maneras de avisar que llegás tarde.",
+    "Para un amigo: {sry, gonna be late}.",
+    "Para el profesor: {I am sorry. I am going to be late.}",
+    "No hay una mejor siempre: depende de quién lee el mensaje."
+   ],
+   "titulo": "MISMO AVISO",
    "a": {
-    "cab": "INFORMAL",
-    "texto": "Con amigos y en redes",
-    "emoji": "📱"
+    "txt": "A un amigo",
+    "emoji": "🧢",
+    "datos": [
+     "sry, gonna be late"
+    ]
    },
    "b": {
-    "cab": "FORMAL",
-    "texto": "Con docentes y en trabajos",
-    "emoji": "📧"
+    "txt": "Al profesor",
+    "emoji": "👨‍🏫",
+    "datos": [
+     "I am sorry.",
+     "I am going to",
+     "be late."
+    ]
    },
-   "signo": "vs",
+   "gana": "empate",
+   "veredicto": "Depende de quién lee el mensaje"
+  },
+  {
+   "t": "prediccion",
    "voz": [
-    "Dos modos de escribir.",
-    "Con amigos y en redes, *informal*.",
-    "Con docentes y trabajos, *formal*."
+    "Un chico le escribe a la directora: {yo, send me the form}. ¿Cómo le cae?",
+    "Elegí una de las dos opciones antes de que termine el tiempo.",
+    "Le cae mal, porque a una autoridad de la escuela se le escribe con saludo, palabras completas y por favor."
+   ],
+   "pregunta": "A la directora: «yo, send me the form». ¿Cómo cae?",
+   "a": {
+    "txt": "Suena respetuoso",
+    "emoji": "🙂"
+   },
+   "b": {
+    "txt": "Suena poco respetuoso",
+    "emoji": "😠"
+   },
+   "correcta": "b",
+   "resultado": "Falta saludo, please y palabras completas"
+  },
+  {
+   "t": "corrige",
+   "voz": [
+    "Arreglemos un mensaje para la secretaria de la escuela.",
+    "El saludo pasa a ser {Good morning, Mrs. Adams.}",
+    "El pedido queda {Could you help me, please?}",
+    "Y la despedida se escribe entera: {Thank you very much.}"
+   ],
+   "titulo": "DE INFORMAL A FORMAL",
+   "cambios": [
+    {
+     "antes": "heyyy",
+     "despues": "Good morning, Mrs. Adams.",
+     "motivo": "saludo formal"
+    },
+    {
+     "antes": "help me",
+     "despues": "Could you help me, please?",
+     "motivo": "pedido amable"
+    },
+    {
+     "antes": "thx",
+     "despues": "Thank you very much.",
+     "motivo": "sin siglas"
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos errores frecuentes con el inglés informal.",
+    "No mezcles un saludo formal con siglas. Lo correcto es {Dear teacher, see you tomorrow}.",
+    "Y la forma recortada de querer ya incluye la segunda palabra. En un chat va {I wanna go}."
+   ],
+   "items": [
+    {
+     "mal": "Dear teacher, c u 2morrow",
+     "bien": "Dear teacher, see you tomorrow"
+    },
+    {
+     "mal": "I wanna to go",
+     "bien": "I wanna go"
+    }
    ]
   },
   {
    "t": "pregunta",
-   "pregunta": "En un mail formal conviene…",
-   "opciones": [
-    "Escribir completo",
-    "Usar muchas siglas",
-    "Usar solo emojis"
-   ],
-   "correcta": 0,
    "voz": [
-    "Te toca: el mail formal.",
-    "¿Completo, con siglas o con emojis?",
-    "*Escribir completo*."
-   ]
+    "Tu turno. Elegí la forma completa de {gonna}.",
+    "Pensá antes de que termine el tiempo.",
+    "Era {going to}, que se usa para hablar de lo que vas a hacer."
+   ],
+   "pregunta": "¿Cómo se escribe completo «gonna»?",
+   "opciones": [
+    "going to",
+    "want to",
+    "got to"
+   ],
+   "correcta": 0
   },
   {
    "t": "resumen",
    "voz": [
-    "Repasemos.",
-    "Las *siglas* abrevian frases.",
-    "Con amigos, *informal*.",
-    "Con docentes, *formal*.",
-    "¡Clase terminada! Ahora, *a practicar*."
+    "Repasemos el inglés de los mensajes.",
+    "En el *chat* aparecen siglas y palabras recortadas.",
+    "Con *confianza* podés escribir informal.",
+    "En la *escuela* escribí completo, con saludo y por favor.",
+    "¡Clase terminada! Ahora, *a practicar* lo que viste."
    ],
    "items": [
     [
-     "SIGLAS",
-     "abrevian frases"
+     "CHAT",
+     "siglas y recortes"
     ],
     [
-     "INFORMAL",
-     "con amigos"
+     "CON CONFIANZA",
+     "informal"
     ],
     [
-     "FORMAL",
-     "con docentes"
+     "ESCUELA",
+     "formal y completo"
     ]
    ],
    "fin": {

@@ -155,7 +155,7 @@
     function oir() {
       try {
         speechSynthesis.cancel();
-        var u = new SpeechSynthesisUtterance(S.actual); u.lang = 'es-AR'; u.rate = 0.85;
+        var u = new SpeechSynthesisUtterance(String(S.actual).replace(/\s*_{2,}\s*/g, ' … ')); u.lang = 'es-AR'; u.rate = 0.85;
         var v = (speechSynthesis.getVoices() || []).filter(function (x) { return /^es/i.test(x.lang); })[0]; if (v) u.voice = v;
         speechSynthesis.speak(u);
       } catch (e) { /* sin voz */ }

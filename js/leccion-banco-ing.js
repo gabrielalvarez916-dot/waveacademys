@@ -6,7 +6,7 @@
   var B = window.WaveLeccionBanco; if (!B || !B._h || !B._h.nat) return;
   var H = B._h, M = B.motores, N = H.nat, R = H.R, pick = H.pick, mezclar = H.mezclar;
   var escena = H.escena, respuesta = H.respuesta, cajas = H.cajas, C = N.C, S = N.S, tx = N.tx, ln = N.ln, fl = N.fl, ci = N.ci, rc = N.rc, em = N.em, sel = N.sel, otro = N.otro, elegir = N.elegir, ordenar = N.ordenar, rot = N.rot, nota = N.nota;
-  function say(t, lento) { try { var u = new SpeechSynthesisUtterance(t); u.lang = 'en-US'; u.rate = lento ? 0.7 : 0.95; var v = speechSynthesis.getVoices().filter(function (x) { return /^en/i.test(x.lang); })[0]; if (v) u.voice = v; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (e) {} }
+  function say(t, lento) { try { var u = new SpeechSynthesisUtterance(String(t).replace(/\s*_{2,}\s*/g, ' … ')); u.lang = 'en-US'; u.rate = lento ? 0.55 : 0.75; var v = speechSynthesis.getVoices().filter(function (x) { return /^en/i.test(x.lang); })[0]; if (v) u.voice = v; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (e) {} }
   function oir(t) { return '<button type="button" class="ing-oir" data-say="' + String(t).replace(/"/g, '&quot;') + '" aria-label="Escuchar">🔊</button>'; }
   function conOir(el) { if (el._ing) return; el._ing = 1; el.addEventListener('click', function (e) { var b = e.target.closest('[data-say]'); if (b) say(b.getAttribute('data-say'), e.shiftKey); }); }
   function frase(t, extra) { return '<p class="ing-fr">' + t + ' ' + oir(String(t).replace(/<[^>]+>/g, '')) + '</p>' + (extra || ''); }
@@ -31,7 +31,8 @@
       else s += rc(220, 68, 40, 24, 'rgba(194,85,46,.4)', c, 8) + em(240, 44, '⚽', 22); }
     return S(480, 125, s); }
   M.tiempos_en = { tipo: 'ejemplo', pasos: true, render: function (el, p) { conOir(el);
-    escena(el, sel('t', 'Tense', TIE.map(function (t, i) { return [i, t[0]]; }), 0), function (o) { var t = TIE[+(o.t || 0)] || TIE[0];
+    var ids = p.solo || TIE.map(function (_, i) { return i; });
+    escena(el, sel('t', 'Tense', ids.map(function (i) { return [i, TIE[i][0]]; }), ids[0]), function (o) { var t = TIE[o.t === undefined || o.t === '' ? ids[0] : +o.t] || TIE[ids[0]];
       return [{ vis: linea(t, 0), txt: 'La <b>línea del tiempo</b>: el pasado a la izquierda, el presente (NOW) en el medio y el futuro a la derecha.' },
         { vis: linea(t, 1), txt: '<b>' + t[0] + '</b>: ' + t[6] },
         { vis: linea(t, 1) + chips(t[4]), txt: 'Se arma así: ' + t[4].map(function (c) { return c[2] || 'sujeto'; }).join(' + ') + '.' },
@@ -40,7 +41,8 @@
   } };
   var TIE_X = [['She is reading a book right now.', 4], ['We visited Rome last year.', 0], ['He has never seen the sea.', 2], ['They will travel tomorrow.', 5], ['I get up at seven every day.', 3], ['I was sleeping at midnight.', 1], ['My brother plays the guitar on Fridays.', 3], ['Look! It is raining.', 4]];
   M.tiempos_en_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}; conOir(el);
-    elegir(el, api, function () { var q = TIE_X[rot(TIE_X.length, u)], t = TIE[q[1]]; return { cons: '¿Qué tiempo verbal es?', html: frase(q[0]), ops: mezclar([t[0]].concat(mezclar(TIE.filter(function (x) { return x !== t; })).slice(0, 2).map(function (x) { return x[0]; }))), ok: t[0], ayuda: 'Mirá el auxiliar, la forma del verbo y la palabra de tiempo.', bien: '¡Sí! ' + t[0] + ': ' + t[6].toLowerCase() }; });
+    var X = TIE_X.filter(function (q) { return !p.solo || p.solo.indexOf(q[1]) >= 0; }), TS = p.solo ? p.solo.map(function (i) { return TIE[i]; }) : TIE;
+    elegir(el, api, function () { var q = X[rot(X.length, u)], t = TIE[q[1]]; return { cons: '¿Qué tiempo verbal es?', html: frase(q[0]), ops: mezclar([t[0]].concat(mezclar(TS.filter(function (x) { return x !== t; })).slice(0, 2).map(function (x) { return x[0]; }))), ok: t[0], ayuda: 'Mirá el auxiliar, la forma del verbo y la palabra de tiempo.', bien: '¡Sí! ' + t[0] + ': ' + t[6].toLowerCase() }; });
   } };
 
   // =====================================================================================
@@ -69,6 +71,8 @@
   function tarj(v, n) { return '<div class="ing-tarjs">' + ['base', 'past', 'participle'].map(function (k, i) { return '<div class="' + (i < n ? 'on' : '') + '"><small>' + k + '</small><b>' + (i < n ? v[i] : '?') + '</b>' + (i < n ? oir(v[i]) : '') + '</div>'; }).join('') + '<em>' + v[3] + '</em></div>'; }
   M.irregulares = { tipo: 'ejemplo', pasos: true, render: function (el, p) { conOir(el); var ks = Object.keys(IRR);
     escena(el, sel('g', 'Patrón', ks.map(function (k) { return [k, k]; }), ks[2]), function (o) { var L = IRR[o.g] || IRR[ks[2]], v = L[0];
+      if (p.soloPasado) { var tp = function (x, n) { return '<div class="ing-tarjs">' + [0, 1].slice(0, n).map(function (i) { return '<div class="on"><small>' + ['base', 'past'][i] + '</small><b>' + x[i] + '</b>' + oir(x[i]) + '</div>'; }).join('') + '<em>' + x[3] + '</em></div>'; };
+        return [{ vis: tp(v, 1), txt: 'Los verbos irregulares no forman el pasado con -ed: cada uno cambia a su manera. Partimos de la forma base: <b>' + v[0] + '</b> (' + v[3] + ').' }, { vis: tp(v, 2), txt: 'Su pasado es <b>' + v[1] + '</b>. Es igual para todas las personas.' }, { vis: L.map(function (x) { return tp(x, 2); }).join(''), txt: 'Escuchá cada pareja y repetila en voz alta.' }]; }
       return [{ vis: tarj(v, 1), txt: 'Los verbos irregulares no forman el pasado con -ed: hay que aprenderlos. Partimos de la forma base: <b>' + v[0] + '</b> (' + v[3] + ').' },
         { vis: tarj(v, 2), txt: 'El <b>past simple</b>: <b>' + v[1] + '</b> (por ejemplo, <i>Yesterday I ' + v[1] + '…</i>).' },
         { vis: tarj(v, 3), txt: 'El <b>participio</b>: <b>' + v[2] + '</b> (para el present perfect: <i>I have ' + v[2] + '…</i>).' },
@@ -198,7 +202,8 @@
   var GLO = { giraffes: 'jirafas', penguins: 'pingüinos', elephant: 'elefante', plastic: 'plástico', jellyfish: 'medusas', reusable: 'reutilizable' };
   function lectura(t, paso) { var h = t[1]; if (paso >= 1) h = h.replace(/^([^.]*\.)/, '<mark class="ing-sk">$1</mark>'); h = h.replace(/<s>(.*?)<\/s>/g, paso >= 2 ? '<mark class="ing-sc">$1</mark>' : '$1').replace(/<g>(.*?)<\/g>/g, function (m, w) { return paso >= 3 ? '<span class="ing-glo">' + w + '<small>' + (GLO[w] || '') + '</small></span>' : w; }); return '<div class="ing-texto"><h4>' + t[0] + ' ' + oir(t[1].replace(/<[^>]+>/g, '')) + '</h4><p>' + h + '</p></div>'; }
   M.lectura_en = { tipo: 'ejemplo', pasos: true, render: function (el, p) { conOir(el);
-    escena(el, sel('t', 'Text', TXT.map(function (t, i) { return [i, t[0]]; }), 0), function (o) { var t = TXT[+(o.t || 0)] || TXT[0];
+    var LT = p.texto ? [p.texto] : TXT; if (p.glosario) Object.keys(p.glosario).forEach(function (k) { GLO[k] = p.glosario[k]; });
+    escena(el, p.texto ? '' : sel('t', 'Text', LT.map(function (t, i) { return [i, t[0]]; }), 0), function (o) { var t = LT[+((o || {}).t || 0)] || LT[0];
       return [{ vis: lectura(t, 0), txt: 'No hace falta entender todas las palabras para entender un texto. Vamos con estrategias.' }, { vis: lectura(t, 1), txt: '<b>Skimming</b> (leer por arriba): el título y la primera oración dan la idea general: <i>' + t[2] + '</i>.' }, { vis: lectura(t, 2), txt: '<b>Scanning</b> (buscar un dato): pasamos la vista buscando solo números, nombres u horas, sin leer todo.' }, { vis: lectura(t, 3), txt: 'Para las palabras clave que no conocemos usamos el <b>glosario</b> (o el contexto).' }, { vis: lectura(t, 3) + card('❓ ' + t[3][0][0] + ' → <b>' + t[3][0][1] + '</b>'), txt: 'Con scanning respondemos rápido: ' + t[3][0][0] + ' <b>' + t[3][0][1] + '</b>.' }]; });
   } };
   M.lectura_en_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}; respuesta(el, api, function () { var t = TXT[rot(TXT.length, u)], q = pick(t[3]); return { cons: 'Hacé scanning: <b>' + q[0] + '</b>', html: lectura(t, 0), campos: [{ lab: 'Answer:', v: [q[1], q[1].replace(" o'clock", ''), q[1].replace(' dollars', '')], tipo: 'texto' }], ayuda: 'Buscá solo el dato (un número, una hora, una palabra).', bien: '¡Bien! ' + q[1] + '.' }; }); otro(el); } };
@@ -214,8 +219,37 @@
   } };
   M.false_friends_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}; elegir(el, api, function () { var f = FAM[rot(FAM.length, u)]; return { cons: '¿Qué significa <b>' + f[0] + '</b>?', ops: mezclar([f[2], f[1], pick(FAM.filter(function (x) { return x !== f; }))[2]]), ok: f[2], ayuda: '¡Cuidado! Se parece a «' + f[1] + '», pero es un falso amigo.', bien: '¡Sí! ' + f[0] + ' = ' + f[2] + '.' }; }); } };
 
+  // =====================================================================================
+  // 15) MOTORES PARAMETRIZADOS: frase por piezas, chat, tarjetas de palabras, transformación y respuesta en un chat
+  // =====================================================================================
+  function limpia(t) { return String(t).replace(/<[^>]+>/g, ''); }
+  // arma_oracion_en: p.pasos = [{ch: [[palabra, 'suj'|'verb'|'aux'|'resto'|'wh', rótulo]], f: 'frase para escuchar', t: 'explicación'}]
+  M.arma_oracion_en = { tipo: 'ejemplo', pasos: true, render: function (el, p) { conOir(el);
+    escena(el, '', function () { return (p.pasos || []).map(function (q) { return { vis: (q.arriba ? card(q.arriba) : '') + chips(q.ch || []) + (q.f ? frase(q.f) : ''), txt: q.t }; }); });
+  } };
+  // chat_en: p.msj = [{de, en, yo, t}] los mensajes van apareciendo de a uno
+  function burbujas(L) { return '<div class="ing-chat">' + L.map(function (x) { return '<div class="' + (x.yo ? 'yo' : '') + '"><small>' + x.de + '</small><p>' + x.en + ' ' + oir(limpia(x.en)) + '</p></div>'; }).join('') + '</div>'; }
+  M.chat_en = { tipo: 'ejemplo', pasos: true, render: function (el, p) { conOir(el);
+    escena(el, '', function () { return (p.msj || []).map(function (x, i) { return { vis: (p.titulo ? card(p.titulo) : '') + burbujas(p.msj.slice(0, i + 1)), txt: x.t }; }); });
+  } };
+  // palabras_en: p.items = [[emoji, inglés, castellano, explicación]]
+  function fichas(L) { return '<div class="ing-tarjs">' + L.map(function (x) { return '<div class="on"><i>' + x[0] + '</i><b>' + x[1] + '</b>' + oir(x[1]) + '<small>' + x[2] + '</small></div>'; }).join('') + '</div>'; }
+  M.palabras_en = { tipo: 'ejemplo', pasos: true, render: function (el, p) { conOir(el);
+    escena(el, '', function () { return (p.items || []).map(function (x, i) { return { vis: fichas(p.items.slice(0, i + 1)), txt: x[3] }; }); });
+  } };
+  // transforma_en: p.casos = [[antes, después, explicación]] una frase se convierte en otra
+  M.transforma_en = { tipo: 'ejemplo', pasos: true, render: function (el, p) { conOir(el);
+    escena(el, '', function () { var P = []; (p.casos || []).forEach(function (c) { var a = '<p class="ing-antes">' + c[0] + '</p>';
+        P.push({ vis: a, txt: p.mira || 'Miramos el punto de partida.' }); P.push({ vis: a + '<p class="ing-flecha">⬇️</p>' + frase(c[1]), txt: c[2] }); }); return P; });
+  } };
+  // chat_en_x: p.items = [{msj: [{de, en}], cons, ops: [correcta, otra, otra], ayuda}]
+  M.chat_en_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}; conOir(el);
+    elegir(el, api, function () { var q = p.items[rot(p.items.length, u)]; return { cons: q.cons || 'Elegí la mejor respuesta.', html: burbujas(q.msj), ops: mezclar(q.ops.slice()), ok: q.ops[0], ayuda: q.ayuda, bien: '¡Bien!' }; }); otro(el);
+  } };
+
   var css = document.createElement('style');
-  css.textContent = ['.ing-oir{border:0;background:#D7F0E9;border-radius:50%;width:32px;height:32px;cursor:pointer;font-size:.95rem;vertical-align:middle}.ing-fr{text-align:center;font-size:1.25rem;font-weight:800;margin:8px 0}.ing-emo{text-align:center;font-size:2.4rem;margin:4px 0}',
+  css.textContent = ['.ing-chat{display:flex;flex-direction:column;gap:8px;max-width:440px;margin:6px auto}.ing-chat>div{align-self:flex-start;max-width:88%;background:#ECEFF1;border-radius:16px 16px 16px 4px;padding:8px 12px;text-align:left}.ing-chat>div.yo{align-self:flex-end;background:#D7F0E9;border-radius:16px 16px 4px 16px}.ing-chat small{font-weight:800;color:#087E83;font-size:.7rem}.ing-chat p{margin:2px 0;font-weight:800;font-size:1.05rem}.ing-antes{text-align:center;font-size:1.15rem;font-weight:800;padding:10px;border:2px dashed #9dbdb9;border-radius:14px;max-width:440px;margin:6px auto}',
+    '.ing-oir{border:0;background:#D7F0E9;border-radius:50%;width:32px;height:32px;cursor:pointer;font-size:.95rem;vertical-align:middle}.ing-fr{text-align:center;font-size:1.25rem;font-weight:800;margin:8px 0}.ing-emo{text-align:center;font-size:2.4rem;margin:4px 0}',
     '.ing-chips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:8px 0}.ing-chips span{display:flex;flex-direction:column;align-items:center;padding:8px 12px;border-radius:12px;font-weight:900;font-size:1.15rem;background:#ECEFF1}.ing-chips small{font-size:.65rem;font-weight:700;color:#4b6a6c}.ing-chips .suj,.ing-fila .suj{background:#B3E5FC}.ing-chips .verb,.ing-fila .verb{background:#FFCCBC}.ing-chips .aux{background:#E1BEE7}.ing-chips .resto,.ing-fila .obj{background:#DCEDC8}.ing-chips .wh{background:#FFE082}.ing-chips .on{outline:3px solid #C2552E}',
     '.ing-tarjs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:6px 0}.ing-tarjs>div{min-width:100px;padding:10px;border:2px dashed #9dbdb9;border-radius:14px;display:flex;flex-direction:column;align-items:center;gap:2px}.ing-tarjs>div.on{border-style:solid;border-color:#087E83;background:#F3FBF7}.ing-tarjs b{font-size:1.25rem}.ing-tarjs i{font-style:normal;font-size:2rem}.ing-tarjs small{font-size:.75rem;color:#4b6a6c}.ing-tarjs em{font-style:normal;color:#4b6a6c}',
     '.ing-cartel{max-width:260px;margin:0 auto;padding:12px;border:4px solid #253638;border-radius:14px;background:#FFF8E1;display:flex;flex-direction:column;align-items:center}.ing-cartel i{font-style:normal;font-size:2.4rem}.ing-cartel b{font-size:1.5rem}.ing-carteles{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.ing-cartel.chico{padding:6px;border-width:2px;opacity:.6}.ing-cartel.chico.on{opacity:1;border-color:#C2552E}.ing-cartel.chico i{font-size:1.4rem}.ing-cartel.chico b{font-size:1rem}',

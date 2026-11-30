@@ -13,7 +13,7 @@
   [].forEach.call(document.querySelectorAll('#barra i'), function (b) { b.onclick = function () { irA(+b.dataset.ir); }; });
 
   function barra() { [].forEach.call(document.querySelectorAll('#barra b'), function (b, k) { b.style.width = k < st.e ? '100%' : k > st.e ? '0' : Math.round(st.f / E[k].voz.length * 100) + '%'; }); $('pp').textContent = st.play ? '❚❚' : '▶'; }
-  function limpio(s) { return s.replace(/\*/g, '').replace(/\s*\+\s*/g, ' más ').replace(/\s*×\s*/g, ' por '); }
+  function limpio(s) { return s.replace(/[*{}]/g, '').replace(/\s*_{2,}\s*/g, ' … ').replace(/\s*\+\s*/g, ' más ').replace(/\s*×\s*/g, ' por '); }
   // subtítulos de a 3 palabras, la clave en amarillo
   var palabras = [];
   function subs(frase) { marcar.a = -1; var raw = frase.split(' '), cl = false; palabras = raw.map(function (r) { if (r[0] === '*') cl = true; var p = { w: r.replace(/\*/g, ''), k: cl }; if (r.replace(/[.,:;!?…]+$/, '').slice(-1) === '*') cl = false; return p; }); marcar(0); }

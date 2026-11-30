@@ -24,9 +24,9 @@
     if (!window.speechSynthesis || !window.SpeechSynthesisUtterance) return false;
     try {
       window.speechSynthesis.cancel();
-      var u = new SpeechSynthesisUtterance(texto), v = vozIngles();
+      var u = new SpeechSynthesisUtterance(String(texto).replace(/\s*_{2,}\s*/g, ' … ')), v = vozIngles();
       u.lang = v ? v.lang : 'en-US'; if (v) u.voice = v;
-      u.rate = lento ? 0.6 : 0.92;
+      u.rate = lento ? 0.55 : 0.75;
       window.speechSynthesis.speak(u);
       return true;
     } catch (e) { return false; }

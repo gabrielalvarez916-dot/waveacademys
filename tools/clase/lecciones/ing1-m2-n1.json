@@ -7,56 +7,78 @@
  "escenas": [
   {
    "t": "reto",
-   "texto": "¿Qué palabra se usa para dar el motivo en inglés?",
-   "segundos": 6,
-   "respuesta": "Because",
-   "emoji": "🤝",
-   "titulo": "AMISTADES",
-   "sub": "describir a tus amigos",
    "voz": [
-    "Desafío: ¿qué palabra se usa para dar el motivo? Seis segundos.",
-    "*Because*.",
-    "Hoy: *describir amistades*."
-   ]
+    "Desafío: querés explicar por qué alguien es un buen amigo. ¿Qué necesitás decir?",
+    "Cómo es, y el motivo.",
+    "Hoy aprendés a *describir amistades* en inglés y a decir por qué."
+   ],
+   "texto": "¿Cómo explicás por qué alguien es buen amigo?",
+   "segundos": 6,
+   "respuesta": "Cómo es y por qué",
+   "emoji": "🤝",
+   "titulo": "MY FRIENDS",
+   "sub": "describir y explicar"
   },
   {
-   "t": "tarjetas",
-   "titulo": "CÓMO ES UN AMIGO",
+   "t": "definicion",
+   "voz": [
+    "Un {adjective} es un adjetivo.",
+    "En inglés los adjetivos de personas no cambian: son iguales para un chico, una chica o un grupo."
+   ],
+   "palabra": "Adjective",
+   "texto": "Palabra que dice cómo es una persona, un animal o una cosa.",
+   "emoji": "🏷️"
+  },
+  {
+   "t": "vocab",
+   "voz": [
+    "{friendly} describe a alguien simpático.",
+    "{generous} es alguien que comparte.",
+    "{honest} es sincero y no miente.",
+    "{patient} sabe esperar.",
+    "Y {cheerful} es una persona alegre."
+   ],
    "items": [
     {
-     "en": "kind",
-     "es": "amable",
-     "emoji": "💛"
+     "palabra": "friendly",
+     "emoji": "😊",
+     "trad": "simpático"
     },
     {
-     "en": "funny",
-     "es": "gracioso",
-     "emoji": "😄"
+     "palabra": "generous",
+     "emoji": "🎁",
+     "trad": "generoso"
     },
     {
-     "en": "loyal",
-     "es": "leal",
-     "emoji": "🤝"
+     "palabra": "honest",
+     "emoji": "🤞",
+     "trad": "sincero"
     },
     {
-     "en": "shy",
-     "es": "tímido",
-     "emoji": "🙈"
+     "palabra": "patient",
+     "emoji": "⏳",
+     "trad": "paciente"
+    },
+    {
+     "palabra": "cheerful",
+     "emoji": "🌞",
+     "trad": "alegre"
     }
-   ],
-   "voz": [
-    "Primer adjetivo: *kind*.",
-    "Segundo adjetivo: *funny*.",
-    "Tercer adjetivo: *loyal*.",
-    "Cuarto adjetivo: *shy*."
    ]
   },
   {
    "t": "oracion",
-   "titulo": "UNA DESCRIPCIÓN CON MOTIVO",
+   "voz": [
+    "Empezamos con la persona: {Zoe}.",
+    "Seguimos con el verbo ser: {is}.",
+    "Después el adjetivo: {patient}.",
+    "Y cerramos con el motivo: {because she waits for me}.",
+    "La oración completa es {Zoe is patient because she waits for me}. Zoe es paciente porque me espera."
+   ],
+   "titulo": "ADJETIVO Y MOTIVO",
    "partes": [
     {
-     "txt": "She",
+     "txt": "Zoe",
      "rol": "sujeto"
     },
     {
@@ -64,78 +86,150 @@
      "rol": "verbo"
     },
     {
-     "txt": "kind",
+     "txt": "patient",
      "rol": "complemento"
     },
     {
-     "txt": "because she helps me",
+     "txt": "because she waits for me",
      "rol": "complemento"
     }
    ],
-   "traduccion": "Ella es amable porque me ayuda",
-   "voz": [
-    "Primero, *quién*.",
-    "Después, el verbo *ser*.",
-    "Luego, el *adjetivo*.",
-    "Y por último, el *motivo*.",
-    "Significa ella es amable porque me ayuda."
-   ]
+   "traduccion": "Zoe es paciente porque me espera"
   },
   {
    "t": "bloques",
-   "titulo": "CÓMO SE CLASIFICA",
+   "voz": [
+    "Para describir hay dos caminos, según lo que venga después.",
+    "Si decís cómo es, usás ser: {He is cheerful}.",
+    "Si decís qué tiene, usás tener: {He has freckles}. Significa que tiene pecas."
+   ],
+   "titulo": "SER O TENER",
    "items": [
     {
-     "cab": "POSITIVO",
-     "txt": "kind, funny, loyal"
+     "cab": "CÓMO ES → to be",
+     "txt": "He is cheerful"
     },
     {
-     "cab": "DIFÍCIL",
-     "txt": "shy"
+     "cab": "QUÉ TIENE → have",
+     "txt": "He has freckles"
     }
-   ],
+   ]
+  },
+  {
+   "t": "versus",
    "voz": [
-    "¿Cuál se asocia a cada caja?",
-    "Los tres primeros describen virtudes.",
-    "El último es una forma de ser que a algunos les cuesta."
+    "Comparemos dos formas de presentar a un amigo.",
+    "La primera solo opina: {Hugo is good.}",
+    "La segunda muestra un hecho: {Hugo is generous because he shares his snacks.}",
+    "Gana la segunda, porque el motivo deja ver cómo es Hugo de verdad."
+   ],
+   "titulo": "¿CUÁL EXPLICA MEJOR?",
+   "a": {
+    "txt": "Solo opina",
+    "emoji": "😐",
+    "datos": [
+     "Hugo is good."
+    ]
+   },
+   "b": {
+    "txt": "Da un motivo",
+    "emoji": "🤩",
+    "datos": [
+     "Hugo is generous",
+     "because he shares",
+     "his snacks."
+    ]
+   },
+   "gana": "b",
+   "veredicto": "El motivo con because lo hace creíble"
+  },
+  {
+   "t": "antesdespues",
+   "voz": [
+    "Antes teníamos dos ideas sueltas: {Mila is honest. She tells the truth.}",
+    "Ahora las unimos en una sola: {Mila is honest because she tells the truth.}"
+   ],
+   "antes": {
+    "cab": "SEPARADAS",
+    "emoji": "🧩",
+    "texto": "Mila is honest. She tells the truth."
+   },
+   "despues": {
+    "cab": "UNIDAS",
+    "emoji": "🔗",
+    "texto": "Mila is honest because she tells the truth."
+   }
+  },
+  {
+   "t": "memoria",
+   "voz": [
+    "Memorizá estos adjetivos: {friendly}, {honest}, {patient} y {cheerful}.",
+    "Ahora se tapan. ¿Cuál se esconde?",
+    "Era {patient}, que significa paciente."
+   ],
+   "titulo": "MEMORIA",
+   "items": [
+    "friendly",
+    "honest",
+    "patient",
+    "cheerful"
+   ],
+   "falta": 2
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Cuidado con estos dos errores.",
+    "Con ella, tener cambia de forma. Lo correcto es {She has long hair}.",
+    "Y después de porque no se puede saltear la persona. Lo correcto es {He is nice because he is honest}."
+   ],
+   "items": [
+    {
+     "mal": "She have long hair",
+     "bien": "She has long hair"
+    },
+    {
+     "mal": "He is nice because is honest",
+     "bien": "He is nice because he is honest"
+    }
    ]
   },
   {
    "t": "pregunta",
-   "pregunta": "Con she se dice…",
-   "opciones": [
-    "She has a friend",
-    "She have a friend",
-    "She haves a friend"
-   ],
-   "correcta": 0,
    "voz": [
-    "Te toca: el verbo con ella.",
-    "¿*Has*, *have* o *haves*?",
-    "*She has a friend*."
-   ]
+    "Tu turno. Elegí la palabra para describir a los primos: son varios.",
+    "Pensá antes de que termine el tiempo.",
+    "Era {are}, porque hablamos de cómo son varias personas."
+   ],
+   "pregunta": "My cousins ___ very friendly.",
+   "opciones": [
+    "are",
+    "is",
+    "has"
+   ],
+   "correcta": 0
   },
   {
    "t": "resumen",
    "voz": [
-    "Repasemos.",
-    "Los *adjetivos* dicen cómo es alguien.",
-    "*Because* da el motivo.",
-    "Con ella, *has*.",
-    "¡Clase terminada! Ahora, *a practicar*."
+    "Repasemos cómo describir.",
+    "Los *adjetivos* en inglés no cambian en plural.",
+    "Usá *to be* para decir cómo es y *have* para lo que tiene.",
+    "Con *because* explicás el motivo.",
+    "¡Clase terminada! Ahora, *a practicar* lo que viste."
    ],
    "items": [
     [
      "ADJETIVOS",
-     "cómo es alguien"
+     "no cambian"
+    ],
+    [
+     "BE o HAVE",
+     "cómo es o qué tiene"
     ],
     [
      "BECAUSE",
      "da el motivo"
-    ],
-    [
-     "HAS",
-     "con she"
     ]
    ],
    "fin": {

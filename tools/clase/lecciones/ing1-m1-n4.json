@@ -1,1 +1,261 @@
-{"slug": "ing1-m1-n4", "step_id": "d3a23a84-b500-40b4-82ca-ee83ea55dec5", "materia": "Inglés I", "titulo": "Study habits for learning English online", "sub": "Inglés I · Misión 1 · Nivel 4", "escenas": [{"t": "noticia", "cinta": "ESTUDIO", "titular": "Aprender inglés desde el celular", "bajada": "Apps, videos y práctica diaria", "emoji": "📱", "titulo": "HÁBITOS DE ESTUDIO", "sub": "aprender inglés online", "voz": ["Noticia: aprender inglés desde el celular.", "Apps, videos y práctica diaria.", "Hoy: *hábitos de estudio*."]}, {"t": "tarjetas", "titulo": "HÁBITOS ÚTILES", "items": [{"en": "listen", "es": "escuchar", "emoji": "🎧"}, {"en": "repeat", "es": "repetir", "emoji": "🗣️"}, {"en": "write", "es": "escribir", "emoji": "✍️"}], "voz": ["*Listen*: escuchar.", "*Repeat*: repetir.", "Y *write*: escribir."]}, {"t": "pronunciacion", "titulo": "PARA PRACTICAR", "palabras": [{"en": "practice", "como": "práctis", "es": "practicar"}, {"en": "repeat", "como": "ripít", "es": "repetir"}], "voz": ["Primera palabra: *practice*.", "Segunda palabra: *repeat*."]}, {"t": "pasos", "titulo": "UN PLAN SEMANAL", "items": [{"txt": "Lunes: ver un video", "emoji": "📺"}, {"txt": "Miércoles: practicar con una app", "emoji": "📱"}, {"txt": "Viernes: hablar con un amigo", "emoji": "💬"}], "voz": ["Un plan de tres días.", "El lunes, un *video*.", "El miércoles, una *app*.", "Y el viernes, *hablar con alguien*."]}, {"t": "clasificar", "cajas": [{"cab": "PRESENTE", "emoji": "🔁"}, {"cab": "PASADO", "emoji": "⏪"}], "fichas": [{"txt": "I study every day.", "caja": 0}, {"txt": "I watched a video.", "caja": 1}, {"txt": "I listen to songs.", "caja": 0}, {"txt": "I went to class.", "caja": 1}], "voz": ["¿Presente o pasado?", "Las acciones de rutina van en *presente*.", "Las que ya terminaron van en *pasado*."]}, {"t": "pregunta", "pregunta": "Para mejorar la pronunciación conviene…", "opciones": ["Escuchar y repetir", "Solo leer", "Solo escribir"], "correcta": 0, "voz": ["Te toca: la pronunciación.", "¿Escuchar y repetir, solo leer o solo escribir?", "*Escuchar y repetir*."]}, {"t": "resumen", "voz": ["Repasemos.", "Estudiá un poco *todos los días*.", "*Escuchá y repetí* en voz alta.", "Armá un *plan* simple.", "¡Clase terminada! Ahora, *a practicar*."], "items": [["CONSTANCIA", "todos los días"], ["PRONUNCIACIÓN", "escuchar y repetir"], ["PLAN", "pocos días, poca carga"]], "fin": {"titulo": "¡CLASE TERMINADA!", "sub": "Ahora, a practicar 🚀"}}]}
+{
+ "slug": "ing1-m1-n4",
+ "step_id": "d3a23a84-b500-40b4-82ca-ee83ea55dec5",
+ "materia": "Inglés I",
+ "titulo": "Study habits for learning English online",
+ "sub": "Inglés I · Misión 1 · Nivel 4",
+ "escenas": [
+  {
+   "t": "historia",
+   "voz": [
+    "{Ian} estudiaba inglés tres horas seguidas, una sola vez por mes.",
+    "A la semana ya no se acordaba de casi nada.",
+    "Hoy vas a armar *hábitos de estudio* cortos que sí funcionan."
+   ],
+   "personaje": {
+    "nombre": "Ian",
+    "emoji": "😵"
+   },
+   "lugar": "📚",
+   "lineas": [
+    "Estudiaba tres horas, una vez por mes.",
+    "A la semana se olvidaba de todo."
+   ],
+   "titulo": "HÁBITOS PARA APRENDER",
+   "sub": "poco y seguido"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Un {study habit} es un hábito de estudio.",
+    "Es algo chico que hacés muchas veces, y por eso cuesta cada vez menos empezar."
+   ],
+   "palabra": "Study habit",
+   "texto": "Una acción corta que repetís seguido hasta que forma parte de tu semana.",
+   "emoji": "🌱"
+  },
+  {
+   "t": "vocab",
+   "voz": [
+    "{listen} es escuchar.",
+    "{repeat} es repetir en voz alta.",
+    "{record} es grabar tu voz.",
+    "{review} es repasar lo que ya viste.",
+    "Y {write down} es anotar una palabra nueva."
+   ],
+   "items": [
+    {
+     "palabra": "listen",
+     "emoji": "🎧",
+     "trad": "escuchar"
+    },
+    {
+     "palabra": "repeat",
+     "emoji": "🗣️",
+     "trad": "repetir"
+    },
+    {
+     "palabra": "record",
+     "emoji": "🎙️",
+     "trad": "grabar"
+    },
+    {
+     "palabra": "review",
+     "emoji": "🔁",
+     "trad": "repasar"
+    },
+    {
+     "palabra": "write down",
+     "emoji": "📝",
+     "trad": "anotar"
+    }
+   ]
+  },
+  {
+   "t": "pronunciacion",
+   "voz": [
+    "En inglés muchas palabras no suenan como se escriben. Escuchá {listen}: la te no se pronuncia.",
+    "Ahora {write}: la doble ve inicial queda muda.",
+    "Y {answer}, que significa respuesta: tampoco suena la doble ve."
+   ],
+   "titulo": "LETRAS QUE NO SUENAN",
+   "palabras": [
+    {
+     "en": "listen",
+     "como": "lísen",
+     "es": "escuchar"
+    },
+    {
+     "en": "write",
+     "como": "ráit",
+     "es": "escribir"
+    },
+    {
+     "en": "answer",
+     "como": "ánser",
+     "es": "respuesta"
+    }
+   ]
+  },
+  {
+   "t": "flujo",
+   "voz": [
+    "Este es un circuito de práctica. Primero escuchás un audio corto.",
+    "Después lo repetís en voz alta.",
+    "Luego grabás tu voz.",
+    "Y al final comparás tu grabación con el original."
+   ],
+   "titulo": "CIRCUITO DE PRÁCTICA",
+   "items": [
+    "Listen",
+    "Repeat",
+    "Record",
+    "Compare"
+   ]
+  },
+  {
+   "t": "historieta",
+   "voz": [
+    "{Zoe} abre un texto en inglés y se asusta: hay muchas palabras nuevas.",
+    "Mira solo el título y la primera oración. Ya sabe que habla de mascotas.",
+    "Después busca un número y encuentra cuántas veces hay que bañar al perro.",
+    "Entendió lo importante sin traducir palabra por palabra."
+   ],
+   "titulo": "LEER SIN TRADUCIR TODO",
+   "vinetas": [
+    {
+     "emojis": [
+      "😰",
+      "📄"
+     ],
+     "txt": "¡Cuántas palabras!"
+    },
+    {
+     "emojis": [
+      "🔎",
+      "🐶"
+     ],
+     "txt": "Título: habla de mascotas"
+    },
+    {
+     "emojis": [
+      "2️⃣",
+      "🛁"
+     ],
+     "txt": "Busco el número"
+    },
+    {
+     "emojis": [
+      "😎"
+     ],
+     "txt": "¡Entendí lo importante!"
+    }
+   ]
+  },
+  {
+   "t": "causas",
+   "voz": [
+    "Repasar poco y seguido tiene varios efectos.",
+    "Primero, te olvidás menos de las palabras.",
+    "Segundo, empezar cuesta menos.",
+    "Y tercero, escuchás tu avance semana a semana."
+   ],
+   "causa": {
+    "txt": "Practicar poco y seguido",
+    "emoji": "📆"
+   },
+   "items": [
+    "Te olvidás menos",
+    "Empezar cuesta menos",
+    "Notás tu avance"
+   ]
+  },
+  {
+   "t": "mazo",
+   "voz": [
+    "Armá tu plan con tarjetas. La primera dice los lunes miro un dibujo animado, y atrás está en inglés: {On Mondays I watch a cartoon.}",
+    "La segunda dice los miércoles canto una canción: {On Wednesdays I sing a song.}",
+    "La tercera dice los sábados leo una historieta: {On Saturdays I read a comic.}"
+   ],
+   "titulo": "MI PLAN EN INGLÉS",
+   "items": [
+    {
+     "frente": "Lunes: dibujo animado",
+     "dorso": "On Mondays I watch a cartoon.",
+     "emoji": "📺"
+    },
+    {
+     "frente": "Miércoles: canción",
+     "dorso": "On Wednesdays I sing a song.",
+     "emoji": "🎵"
+    },
+    {
+     "frente": "Sábado: historieta",
+     "dorso": "On Saturdays I read a comic.",
+     "emoji": "📖"
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos errores para cuidar en tu plan.",
+    "Después de escuchar va una palabrita más. Lo correcto es {I listen to music}.",
+    "Y delante de un día va on. Lo correcto es {On Monday I study}."
+   ],
+   "items": [
+    {
+     "mal": "I listen music",
+     "bien": "I listen to music"
+    },
+    {
+     "mal": "In Monday I study",
+     "bien": "On Monday I study"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Tu turno. La consigna dice {Read the story once, then repeat the last line.} ¿Qué hacés al final?",
+    "Pensá antes de que termine el tiempo.",
+    "Se repite la última línea, porque {then} significa después."
+   ],
+   "pregunta": "«Read the story once, then repeat the last line.» ¿Qué se hace al final?",
+   "opciones": [
+    "Repetir la última línea",
+    "Leer todo otra vez",
+    "Dibujar el cuento"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos tus nuevos hábitos.",
+    "Conviene practicar *poco y seguido*.",
+    "Para sonar mejor, *escuchá, repetí y grabate*.",
+    "Tu *plan* dice el día y la acción.",
+    "¡Clase terminada! Ahora, *a practicar* lo que viste."
+   ],
+   "items": [
+    [
+     "POCO Y SEGUIDO",
+     "mejor que todo junto"
+    ],
+    [
+     "VOZ",
+     "escuchar, repetir, grabar"
+    ],
+    [
+     "PLAN",
+     "on + día + acción"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

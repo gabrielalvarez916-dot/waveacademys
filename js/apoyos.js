@@ -73,7 +73,7 @@
     var hecho = false, f = function () { if (!hecho) { hecho = true; fin(); } };
     try {
       ss.cancel();
-      var u = new SpeechSynthesisUtterance(txt); u.lang = 'es-AR';
+      var u = new SpeechSynthesisUtterance(String(txt).replace(/\s*_{2,}\s*/g, ' … ')); u.lang = 'es-AR';
       var vs = ss.getVoices() || [], v = vs.filter(function (x) { return /^es-AR/i.test(x.lang); })[0] || vs.filter(function (x) { return /^es/i.test(x.lang); })[0];
       if (v) u.voice = v;
       u.onend = f; u.onerror = f; ss.speak(u);

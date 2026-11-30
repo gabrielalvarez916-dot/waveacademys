@@ -32,7 +32,7 @@ for slug in args:
         if t == 'pregunta' and len(e['opciones']) < 3 and set(e['opciones']) != {'Sí', 'No'} and 'I' in (L.get('materia') or ''): E(slug, f'escena {k}: pregunta con menos de 3 opciones (secundaria)')
         if t == 'dato' and re.fullmatch(r'1[0-9]{3}|20[0-9]{2}', str(e.get('numero', ''))): E(slug, f'escena {k}: un año en "dato" sale con punto de miles; usar frase')
         for v in e.get('voz', []):
-            for w in EXTR.findall(v.replace('*', '')):
+            for w in EXTR.findall(re.sub(r'\{[^{}]*\}', ' ', v.replace('*', ''))):  # lo que va entre {llaves} lo dice la voz en inglés
                 if w not in PRON and not any(w in p for p in PRON) and w.lower() not in ('hay', 'muy', 'hoy', 'voy', 'soy', 'estoy', 'ley', 'rey', 'yo', 'ya', 'yerba', 'uruguay', 'paraguay'):
                     E(slug, f'escena {k}: nombre extranjero sin pronunciación cargada: «{w}» (agregar a PRONUNCIA en voz_edge.py)')
     if re.search(r'lengua|literatura', (L.get('materia') or ''), re.I) and re.match(PROD, tit) and not any(e.get('titulo') == 'TU TURNO' for e in L['escenas']):  # y en la misión: actividad de escritura (keywords/IA)

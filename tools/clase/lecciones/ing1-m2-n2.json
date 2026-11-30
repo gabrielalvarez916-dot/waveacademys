@@ -7,151 +7,210 @@
  "escenas": [
   {
    "t": "noticia",
+   "voz": [
+    "Último momento: hay una tarde libre y todavía no hay plan.",
+    "¿Cómo invitás en inglés?",
+    "Hoy aprendés a *invitar*, proponer y ponerte de acuerdo."
+   ],
    "cinta": "PLANES",
-   "titular": "Se arma el plan del sábado",
-   "bajada": "¿Quién se suma?",
-   "emoji": "🎬",
-   "titulo": "INVITACIONES",
-   "sub": "armar planes en inglés",
-   "voz": [
-    "Noticia: se arma el plan del sábado.",
-    "¿Quién se suma?",
-    "Hoy: *invitaciones y planes*."
-   ]
+   "titular": "Tarde libre y sin plan",
+   "bajada": "¿Cómo invitás en inglés?",
+   "emoji": "🎈",
+   "titulo": "LET'S MEET",
+   "sub": "invitaciones y planes"
   },
   {
-   "t": "oracion",
-   "titulo": "UNA INVITACIÓN",
-   "partes": [
+   "t": "definicion",
+   "voz": [
+    "Una {invitation} es una invitación.",
+    "Para que se entienda tiene que decir la actividad, y después se acuerdan el momento y el lugar."
+   ],
+   "palabra": "Invitation",
+   "texto": "Mensaje con el que le preguntás a otra persona si quiere hacer algo con vos.",
+   "emoji": "💌"
+  },
+  {
+   "t": "dialogo",
+   "voz": [
+    "{Rita} invita: {Do you want to go fishing?}",
+    "{Ian} muestra interés y pregunta cuándo: {Yes! What day?}",
+    "{Rita} propone el día con una pregunta: {How about Monday?}",
+    "{Ian} acepta la propuesta: {Monday is perfect.}"
+   ],
+   "personas": [
     {
-     "txt": "Do",
-     "rol": "verbo"
+     "nombre": "Rita",
+     "emoji": "👧"
     },
     {
-     "txt": "you",
-     "rol": "sujeto"
-    },
-    {
-     "txt": "want to go",
-     "rol": "verbo"
-    },
-    {
-     "txt": "to the cinema",
-     "rol": "lugar"
+     "nombre": "Ian",
+     "emoji": "👦"
     }
    ],
-   "traduccion": "¿Querés ir al cine?",
-   "voz": [
-    "Empieza con el *auxiliar*.",
-    "Sigue *quién*.",
-    "Luego, *la acción*.",
-    "Y por último, *dónde*.",
-    "Significa si querés ir al cine."
-   ]
-  },
-  {
-   "t": "vocab",
-   "items": [
+   "lineas": [
     {
-     "palabra": "Let's go!",
-     "emoji": "🚶",
-     "trad": "¡Vamos!"
+     "quien": 0,
+     "txt": "Do you want to go fishing?",
+     "trad": "¿Querés ir a pescar?"
     },
     {
-     "palabra": "How about Saturday?",
-     "emoji": "📅",
-     "trad": "¿Y el sábado?"
+     "quien": 1,
+     "txt": "Yes! What day?",
+     "trad": "¡Sí! ¿Qué día?"
     },
     {
-     "palabra": "Do you want to come?",
-     "emoji": "🙋",
-     "trad": "¿Querés venir?"
+     "quien": 0,
+     "txt": "How about Monday?",
+     "trad": "¿Qué tal el lunes?"
+    },
+    {
+     "quien": 1,
+     "txt": "Monday is perfect.",
+     "trad": "El lunes es perfecto."
     }
-   ],
-   "voz": [
-    "Primera forma: *let's*.",
-    "Segunda forma: *how about*.",
-    "Tercera forma: *do you want to*."
    ]
   },
   {
-   "t": "bloques",
+   "t": "flujo",
+   "voz": [
+    "Un plan se arma en cadena. Primero invitás con la actividad.",
+    "Después acuerdan el día.",
+    "Luego eligen la hora.",
+    "Y al final fijan el lugar."
+   ],
    "titulo": "ARMAR EL PLAN",
    "items": [
-    {
-     "cab": "PASO 1",
-     "txt": "Elegir la actividad"
-    },
-    {
-     "cab": "PASO 2",
-     "txt": "Elegir el día"
-    },
-    {
-     "cab": "PASO 3",
-     "txt": "Acordar el lugar"
-    }
-   ],
-   "voz": [
-    "Tres pasos para armar un plan.",
-    "Primero, la *actividad*.",
-    "Después, el *día*.",
-    "Y por último, el *lugar*."
+    "Actividad",
+    "Día",
+    "Hora",
+    "Lugar"
    ]
+  },
+  {
+   "t": "completa",
+   "voz": [
+    "Completemos una invitación. Falta una palabra después de {want}.",
+    "Pensá cuál de las tres opciones conecta con el verbo.",
+    "Va to: {Do you want to bake cookies?} Quiere decir si querés hornear galletitas."
+   ],
+   "antes": "Do you want",
+   "despues": "bake cookies?",
+   "opciones": [
+    "to",
+    "at",
+    "on"
+   ],
+   "correcta": 0,
+   "traduccion": "¿Querés hornear galletitas?"
+  },
+  {
+   "t": "linea",
+   "voz": [
+    "Para sugerir hay varias formas. La primera usa {let's} y el verbo sin cambios: {Let's paint the wall.}",
+    "La segunda pregunta qué te parece, y el verbo termina en ing: {How about painting the wall?}",
+    "La tercera usa la misma entrada con un lugar: {How about my garage?}"
+   ],
+   "titulo": "TRES FORMAS DE PROPONER",
+   "eventos": [
+    {
+     "fecha": "Let's",
+     "txt": "+ verbo base",
+     "emoji": "💪"
+    },
+    {
+     "fecha": "How about",
+     "txt": "+ verbo con ing",
+     "emoji": "🤔"
+    },
+    {
+     "fecha": "How about",
+     "txt": "+ lugar o día",
+     "emoji": "📍"
+    }
+   ]
+  },
+  {
+   "t": "fichas",
+   "voz": [
+    "Ahora la hora y el lugar. Las palabras están mezcladas.",
+    "Ordenalas en tu cabeza antes de que se acomoden.",
+    "La oración es {Let's meet at three at the station.} Juntémonos a las tres en la estación."
+   ],
+   "consigna": "Armá el punto de encuentro",
+   "fichas": [
+    "Let's",
+    "meet",
+    "at three",
+    "at the station."
+   ],
+   "traduccion": "Juntémonos a las tres en la estación"
+  },
+  {
+   "t": "vof",
+   "voz": [
+    "Pensá esta afirmación: delante de un día de la semana se usa at.",
+    "¿Verdadero o falso? Decidilo antes de que aparezca el sello.",
+    "Es falso. Delante del día va on, y delante de la hora va at."
+   ],
+   "afirmacion": "Delante de un día de la semana se usa at",
+   "emoji": "📅",
+   "verdadero": false,
+   "explicacion": "on + día · at + hora"
   },
   {
    "t": "errores",
+   "voz": [
+    "Estos errores aparecen seguido.",
+    "Después de proponer con {let's} no va nada antes del verbo. Lo correcto es {Let's play cards}.",
+    "Y en la invitación el verbo querer no lleva ese. Lo correcto es {Do you want to come?}"
+   ],
    "items": [
     {
-     "mal": "Let's to go to the park",
-     "bien": "Let's go to the park"
+     "mal": "Let's to play cards",
+     "bien": "Let's play cards"
     },
     {
-     "mal": "Do you wants to come",
-     "bien": "Do you want to come"
+     "mal": "Do you wants to come?",
+     "bien": "Do you want to come?"
     }
-   ],
-   "voz": [
-    "Errores típicos.",
-    "Poner *to* después de *let's*.",
-    "Y agregar *s* después de *do you*."
    ]
   },
   {
    "t": "pregunta",
-   "pregunta": "Para proponer ir al parque se dice…",
-   "opciones": [
-    "Let's go to the park",
-    "Let's to go to the park",
-    "We lets go"
-   ],
-   "correcta": 0,
    "voz": [
-    "Te toca: proponer un plan.",
-    "¿Cuál de las tres frases es correcta?",
-    "*Let's go to the park*."
-   ]
+    "Tu turno. Completá la propuesta sobre remontar un barrilete.",
+    "Pensá antes de que termine el tiempo.",
+    "Era {flying}, porque después de {how about} el verbo termina en ing."
+   ],
+   "pregunta": "How about ___ a kite on Sunday?",
+   "opciones": [
+    "flying",
+    "fly",
+    "to fly"
+   ],
+   "correcta": 0
   },
   {
    "t": "resumen",
    "voz": [
-    "Repasemos.",
-    "*Do you want to* invita.",
-    "*Let's* propone.",
-    "Para sugerir, *how about*.",
-    "¡Clase terminada! Ahora, *a practicar*."
+    "Repasemos cómo armar un plan.",
+    "Para *invitar* preguntás si la otra persona quiere hacer algo.",
+    "Para *proponer* tenés dos formas, y cada una pide el verbo distinto.",
+    "Para *acordar*, usá at con la hora y on con el día.",
+    "¡Clase terminada! Ahora, *a practicar* lo que viste."
    ],
    "items": [
     [
      "INVITAR",
-     "do you want to"
+     "Do you want to"
     ],
     [
      "PROPONER",
-     "let's"
+     "Let's / How about"
     ],
     [
-     "SUGERIR",
-     "how about"
+     "ACORDAR",
+     "at hora, on día"
     ]
    ],
    "fin": {

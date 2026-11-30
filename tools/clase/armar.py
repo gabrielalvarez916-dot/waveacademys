@@ -39,7 +39,12 @@ sys.path.insert(0, os.path.dirname(AQUI))
 from neutro import convertir, argentino
 
 SOLO_CAMBIADAS = '--cambiadas' in sys.argv
+def sin_llaves(L):  # las {llaves} solo le avisan a la voz qué decir en inglés: no se muestran en los subtítulos
+    L = dict(L, escenas=[dict(e, voz=[x.replace('{', '').replace('}', '') for x in e['voz']]) if 'voz' in e else e for e in L['escenas']])
+    return L
+
 def armar(L, slug, suf, outs):
+    L = sin_llaves(L)
     voz = os.path.join(AQUI, 'voz', slug + suf + '.json')
     audio = [[{'a': f['a'], 'w': f['w']} for f in e] for e in json.load(open(voz))] if os.path.exists(voz) else None
     zonas = sorted({e.get('zona', 'mundo') for e in L['escenas'] if e.get('t') == 'mapa'})
