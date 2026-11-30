@@ -572,3 +572,7 @@ En una misión, cada ejemplo usa un dibujo distinto: no se parte un mismo dibujo
 ## Arte I, misiones 5 y 6
 
 Ejemplos nuevos (js/leccion-banco-plastica.js): ritmo_visual, foco_interes, encuadre_ventana, lugar_representar, atmosfera, dos_tres_d, planta_vista, tecnicas_masa, ensamblar_objetos, unir_piezas, mensaje_pez, objeto_obra, transformar_objeto, mostrar_obra, armar_portalapices, volumenes_basicos. Cada uno con su propio dibujo.
+
+### Tecnología I · misiones 3 y 4 (30/11/2026)
+Archivo `js/leccion-banco-tec-materiales.js`. Ejemplos paso a paso nuevos: `ensayo_golpe` (dureza y fragilidad), `ensayo_estirar` (elasticidad y plasticidad), `control_hilo`, `control_tela`, `muestra_lote`, `control_biologico`, `silo_forraje`, `compostera`, `biodigestor`, `depuradora`, `cadena_viva` (`p=[{rot,r:[[emoji,texto]],t}]`) y `ventajas_riesgos` (`caso`, `items=[['v'|'r',texto,explicación]]`, `fin`). Prácticas nuevas (`_x`): `ensayo_golpe_x`, `ensayo_estirar_x`, `control_hilo_x`, `control_tela_x`, `muestra_lote_x`, `control_biologico_x`, `compostera_x`, `biodigestor_x`.
+Parámetros nuevos: `dar_forma` acepta `solo=[operaciones]` + `desc={operación: texto}` y `filas=[[propiedad, operación, texto]]`; `energia_procesos` acepta `prod={rot, filas}` y `desde/hasta`; `biotecnologia` acepta `desde/hasta`; `matriz_decision_x` acepta `crit` y `alts`.
