@@ -3,7 +3,7 @@
 import os, json, urllib.request, urllib.error, pathlib, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent
-OUT = ROOT / "audio"
+OUT = ROOT.parents[3] / "practicas" / "lectura" / "audio"
 KEY = os.environ.get("ELEVEN_KEY")
 VOICE = os.environ.get("ELEVEN_VOZ_ARG", "0LdgqX7HWxqwl7GGMBS4")
 MODEL = "eleven_v3"
