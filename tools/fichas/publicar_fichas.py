@@ -24,7 +24,7 @@ for carpeta in activas:
         try: M = json.load(open(ruta, encoding='utf-8')); n_mision = int(re.search(r'mision-(\d+)\.json$', ruta).group(1))
         except Exception as e: print(f'::warning::{ruta}: no se pudo leer ({e})'); continue
         if not M.get('subject_id') or not M.get('tema'): continue
-        fuente = md5(ruta)
+        fuente = md5(ruta) + '-' + md5(os.path.join(AQUI, 'reglas.py'))   # cambia la misión o la regla: se rehace
         for nivel, V in (M.get('niveles') or {}).items():
             if not (V or {}).get('glosario') and not M.get('act', {}).get(nivel): continue
             clave = f'{carpeta}/mision-{n_mision}/leccion-{int(nivel)}'

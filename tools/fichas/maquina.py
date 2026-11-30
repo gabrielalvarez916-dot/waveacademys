@@ -32,7 +32,7 @@ def candidatos(L, errores):
         except Exception as e: errores[r['nombre']].append(f'{L.clave}: {type(e).__name__}: {e}'); a = None
         L.rng.setstate(estado)
         if a:
-            no = reglas.motivo(L.grado, r['nombre'], a)
+            no = reglas.no_practica(L, r['nombre'], a) or reglas.motivo(L.grado, r['nombre'], a)
             if no: descartadas[r['nombre']] += 1
             else: out.append((r, a))
     return out
@@ -64,7 +64,7 @@ def controles(L, sel):
     if not any(r['prioridad'] >= 2 for r, _ in sel): malas.append('ninguna actividad propia del tema o la materia')
     nombres = [r['nombre'] for r, _ in sel]
     for r, x in sel:
-        no = reglas.motivo(L.grado, r['nombre'], x)
+        no = reglas.no_practica(L, r['nombre'], x) or reglas.motivo(L.grado, r['nombre'], x)
         if no: malas.append(f'{r["nombre"]}: {no}')
     if len(set(nombres)) != len(nombres): malas.append('actividad repetida')
     for r, a in sel:

@@ -30,3 +30,74 @@ def motivo(grado, recurso, acto):
     if grado == 1 and recurso in ('recortar-y-clasificar', 'unir-parejas', 'numerar-en-orden'):
         suelto = next((t for t in ts if len(palabras(t)) > 1), None)
         if suelto: return f'en 1º no se lee más de una palabra: {suelto[:50]}'
+
+
+# ═══ REGLA OBLIGATORIA: toda actividad tiene que practicar lo que enseña la lección ═══
+# Variedad SIEMPRE dentro del tema: nada entra para rellenar ni para variar. Lo que no está habilitado acá, NO ENTRA.
+# Una materia/año sin esta regla no genera fichas. El tema sale de la propia lección (modo y "que"/"tipo").
+DE_LA_PROPIA_LECCION = {'unir-parejas', 'numerar-en-orden', 'juego-camino-correcto', 'recortar-y-clasificar'}   # usan sus ejercicios
+SUMA = 'sumar/juntar sumar/agregar sumar/palitos sumar/cuenta'
+RESTA = 'restar/sacar restar/atras restar/cuenta'
+PRACTICA = {('matematica', 1): {
+  'unir-los-puntos': 'contar falta saltos redondos',
+  'pintar-la-cantidad': 'contar grupo leer',
+  'dibujar-la-cantidad': 'contar grupo escribir',
+  'contar-y-escribir': 'contar grupo',
+  'unir-grupo-y-numero': 'contar grupo',
+  'repasar-numeros': 'contar falta leer escribir',
+  'encerrar-el-que-tiene-mas': 'mas_menos igual',
+  'igual-o-distinto': 'mas_menos igual',
+  'dibujar-para-igualar': 'igual agregar',
+  'unir-de-a-uno': 'parejas alcanza restar/comparar',
+  'tren-de-numeros': 'falta redondos saltos decenas_op/contar10 decenas_op/atras10',
+  'camino-de-saltos': 'falta redondos saltos decenas_op/contar10 decenas_op/atras10 calcu/uno_diez',
+  'anterior-y-siguiente': 'anterior_siguiente redondo',
+  'globos-en-orden': 'falta ordenar3 mayor_menor',
+  'signo-mayor-menor': 'comparar2 mayor_menor',
+  'mate-pintar-numeros-y-descubrir': 'comparar2 mayor_menor',
+  'cuadro-de-numeros': 'cuadro',
+  'recta-numerica': 'recta100',
+  'mate-ubicar-en-la-recta': 'recta100',
+  'mate-saltos-en-la-recta': 'recta100 decenas_op/contar10',
+  'bloques-y-numero': 'decena decenas',
+  'dibujar-en-bloques': 'decenas',
+  'armar-con-tarjetas': 'decenas',
+  'mate-encerrar-la-cifra': 'decenas',
+  'contar-plata': 'dinero',
+  'pagar-justo': 'dinero',
+  'sumar-con-dibujos': SUMA + ' problema/juntar problema/agregar problema/avanzar',
+  'cuentas-con-lugar': SUMA + ' ' + RESTA + ' decenas_op/sumar decenas_op/restar problema/quitar calcu/teclas',
+  'pintar-segun-resultado': 'sumar/cuenta sumar/agregar restar/cuenta restar/sacar dobles/tabla dobles/iguales decenas_op/sumar decenas_op/restar',
+  'piramide': 'sumar/cuenta',
+  'mate-pintar-cuentas-y-descubrir': 'sumar/cuenta sumar/juntar',
+  'mate-dados': 'diez/dados sumar/juntar sumar/cuenta',
+  'mate-domino': 'sumar/cuenta restar/cuenta restar/sacar',
+  'mate-casitas-de-numeros': 'diez sumar/juntar sumar/cuenta decenas_op/sumar problema/completar',
+  'restar-tachando': 'quitar problema/quitar ' + RESTA,
+  'tachar-para-que-queden': 'quitar problema/quitar restar/sacar restar/cuenta',
+  'caja-de-diez': 'decena diez/cuadro diez/falta',
+  'amigos-del-diez': 'diez',
+  'espejo-de-dobles': 'dobles/espejo dobles/iguales dobles/tabla',
+  'inventar-un-problema': 'problema',
+  'calculadora': 'calcu/partes calcu/teclas',
+  'mate-maquina-de-cambiar': 'calcu/uno_diez',
+}}
+RESTAN = {'quitar', 'restar/sacar', 'restar/atras', 'restar/comparar', 'restar/cuenta', 'decenas_op/restar', 'decenas_op/atras10',
+          'problema/quitar', 'problema/comparar', 'problema/falta_resta'}
+
+def temas_de(modos):
+    out = set()
+    for d in modos:
+        m = d.get('modo'); q = d.get('que') or d.get('tipo')
+        if m: out |= {m} | ({f'{m}/{q}'} if q else set())
+    return out
+
+def no_practica(L, recurso, acto):
+    """None si la actividad practica lo que enseña la lección; si no, el motivo. Por defecto NO entra."""
+    tabla = PRACTICA.get((L.materia, L.grado))
+    if tabla is None: return f'{L.materia} {L.grado}º todavía no tiene la regla de relación con la lección'
+    if recurso in DE_LA_PROPIA_LECCION: return None
+    temas = temas_de(L.modos)
+    if not temas & set(tabla.get(recurso, '').split()): return 'no practica lo que enseña esta lección'
+    especificos = {t for t in temas if '/' in t or t == 'quitar'}
+    if especificos and especificos <= RESTAN and re.search(r'\d\s*\+\s*\d', '\n'.join(trozos(acto.cuerpo))): return 'pone sumas en una lección de resta'
