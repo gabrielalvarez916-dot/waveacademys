@@ -2,14 +2,13 @@
 
 Una lección = **un archivo** `tools/clase/lecciones/<slug>.json`. Al subirlo a `main`, GitHub graba la voz (Jorge, Microsoft, +25 %) y arma el HTML (`tools/clase/dist/<slug>.html`). Después **la carga sola en la plataforma** (`tools/clase/cargar.py` → función `cargar_clase`): en el paso de video del nivel si la lección tiene `step_id`, o en la introducción de la materia si tiene `subject_id`.
 
-## REGLA PRINCIPAL: cuando la clase explica algo, detalla el proceso (regla de Gabriel, 30/11/2026)
-Vale para **TODAS las clases: todas las materias, años y niveles**. Cada vez que se explica algo, se muestra el proceso completo de lo que se hace: **qué se hace, paso por paso, cómo se hace y por qué**. Nunca se salta del planteo al resultado, ni se nombra un paso, una regla o una conclusión sin explicar cómo se llega.
-- Ejemplos: una cuenta, una conversión, un análisis de una oración, una clasificación, un procedimiento técnico, la lectura de una obra o de un gráfico.
-- Un ejemplo resuelto no es solo la respuesta: es el camino hasta ella.
+## MATEMÁTICA — regla obligatoria: cuando la clase explica algo, detalla el proceso (regla de Gabriel, 30/11/2026)
+Vale para **todas las clases de Matemática** (todos los años y niveles) y para **cualquier tema**, no solo MCD o MCM. Cada vez que se explica algo, se muestra el proceso completo de lo que se hace: **qué se hace, paso por paso, cómo y por qué**. Nunca se salta del planteo al resultado, ni se usa un paso o una regla sin explicar cómo se llega.
+- En la **voz y en la pantalla**. Un ejemplo resuelto es el camino completo, no solo la respuesta.
 - Al corregir una clase ya hecha se agrega solo lo que falta, sin tocar lo demás.
 
-**Control obligatorio antes de subir cualquier clase:** leer escena por escena (voz y pantalla) preguntando «¿un alumno que lo ve por primera vez sabe qué se hizo, cómo y por qué?». Ningún programa puede juzgar esto: que los controles automáticos den OK **no alcanza**.
-Ayuda parcial en Matemática: `revisar_explicado.py` frena solo MCD/MCM sin cómo se obtiene y fracciones equivalentes sin la operación (corre en `revisar_contenido.py` y en `armar.py` para `mat1-` y `mat2-`).
+**Control obligatorio antes de subir:** leer la clase **entera**, escena por escena, preguntando «¿un alumno que lo ve por primera vez sabe qué se hizo, cómo y por qué?». Que los controles automáticos den OK **no alcanza**.
+`revisar_explicado.py` es solo una ayuda parcial (MCD/MCM sin cómo se obtiene y fracciones equivalentes sin la operación; corre en `revisar_contenido.py` y en `armar.py` para `mat1-` y `mat2-`).
 
 ## Formato
 

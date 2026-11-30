@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""AYUDA PARCIAL de la regla de Gabriel (30/11/2026): en TODAS las clases, cuando se explica algo se detalla el proceso (ver GUIA.md).
+"""AYUDA PARCIAL de la regla de Gabriel (30/11/2026): en las clases de MATEMÁTICA, cuando se explica algo se detalla el proceso (ver GUIA.md).
 Este programa NO controla esa regla completa.
 Este control revisa, escena por escena (voz + pantalla), dos casos que se repitieron:
   1) un MCD o MCM con su resultado, sin mostrar cómo se llega (descomposición, divisores o múltiplos);
