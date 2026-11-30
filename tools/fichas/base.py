@@ -62,6 +62,7 @@ class Act:
     """Una actividad: recurso del banco, ícono, orden corta, nota para el adulto y dibujo."""
     def __init__(s, recurso, verbo, orden, adulto, cuerpo, respuestas=None):
         s.recurso, s.verbo, s.orden, s.adulto, s.cuerpo, s.respuestas = recurso, verbo, orden, adulto, cuerpo, respuestas
+        s.items = set()          # ejercicios de la lección que usa
     def html(s, n):
         return (f'<section data-r="{s.recurso}"><div class="con"><b class="n">{n}</b>{img(ICONOS[s.verbo], 10)}<h2>{esc(s.orden)}</h2></div>'
                 f'<small class="ad">Para quien acompaña: {esc(s.adulto)}</small>{s.cuerpo}</section>')

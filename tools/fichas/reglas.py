@@ -34,8 +34,11 @@ def motivo(grado, recurso, acto):
 
 # ═══ REGLA OBLIGATORIA: toda actividad tiene que practicar lo que enseña la lección ═══
 # Variedad SIEMPRE dentro del tema: nada entra para rellenar ni para variar. Lo que no está habilitado acá, NO ENTRA.
-# Una materia/año sin esta regla no genera fichas. El tema sale de la propia lección (modo y "que"/"tipo").
+# Vale para TODAS las materias y años: o la actividad se arma con los ejercicios de la propia lección (automático),
+# o, donde las actividades son por tema (PRACTICA), el tema tiene que coincidir con el de la lección.
 DE_LA_PROPIA_LECCION = {'unir-parejas', 'numerar-en-orden', 'juego-camino-correcto', 'recortar-y-clasificar'}   # usan sus ejercicios
+DE_SUS_EJERCICIOS = {'l-encerrar', 'l-decidir', 'l-dibujar', 'l-escribir', 'l-recortar', 'l-repasar', 'l-unir', 'l-elegir-numero', 'l-si-no', 'l-resultado', 'l-decir',
+                     'clasificar-en-tabla', 'ordenar-y-explicar', 'completar-con-banco'}
 SUMA = 'sumar/juntar sumar/agregar sumar/palitos sumar/cuenta'
 RESTA = 'restar/sacar restar/atras restar/cuenta'
 PRACTICA = {('matematica', 1): {
@@ -101,7 +104,10 @@ def temas_de(modos):
 def no_practica(L, recurso, acto):
     """None si la actividad practica lo que enseña la lección; si no, el motivo. Por defecto NO entra."""
     tabla = PRACTICA.get((L.materia, L.grado))
-    if tabla is None: return f'{L.materia} {L.grado}º todavía no tiene la regla de relación con la lección'
+    if tabla is None:          # sin lista a mano: solo lo que se arma con los ejercicios de la propia lección
+        if recurso in DE_LA_PROPIA_LECCION or recurso in DE_SUS_EJERCICIOS: return None
+        return 'no se arma con los ejercicios de esta lección'
+    if recurso in DE_SUS_EJERCICIOS: return 'esta materia usa sus actividades por tema'
     if recurso in DE_LA_PROPIA_LECCION: return None
     temas = temas_de(L.modos)
     mixta = 'SUMA O RESTA' in L.titulo.upper()

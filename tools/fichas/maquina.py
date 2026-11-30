@@ -3,12 +3,12 @@
 Uso: python tools/fichas/maquina.py [archivos mision-N.json ...] [--salida CARPETA] [--catalogo]
 Para cada lección elige del banco varias actividades distintas (según materia, ciclo y tema), rota los recursos entre lecciones,
 arma un PDF por lección y lo controla. La que no pasa los controles NO se publica y queda en rechazadas.txt con el motivo."""
-import sys, os, json, re, argparse, subprocess, random, collections
+import sys, os, json, re, html, argparse, subprocess, random, collections
 AQUI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, AQUI)
 from registro import BANCO
 import datos, base
 import rec_generales, rec_mate, rec_mate2, rec_mate3, rec_lengua, rec_ingles, rec_areas, rec_mas, rec_dibujos
-import rec_juegos, rec_lengua2, rec_ingles2, rec_areas2, rec_mate4, rec_ciclo2, rec_mate1
+import rec_juegos, rec_lengua2, rec_ingles2, rec_areas2, rec_mate4, rec_ciclo2, rec_mate1, rec_leccion
 import reglas
 
 POR_FICHA = {1: 4, 2: 4}; MINIMO = {1: 3, 2: 3}
@@ -24,15 +24,31 @@ def sirve(r, L):
 
 descartadas = collections.Counter()
 
+def hacer(L, r, errores, usados=frozenset()):
+    L.usados = set(usados); estado = L.rng.getstate()
+    L.rng.seed(f'{L.clave}|{r["nombre"]}')
+    try: a = r['f'](L)
+    except Exception as e: errores[r['nombre']].append(f'{L.clave}: {type(e).__name__}: {e}'); a = None
+    L.rng.setstate(estado)
+    if a and not r['nombre'].startswith('l-'): a.items = ejercicios_en(L, a)
+    return a
+
+def ejercicios_en(L, a):
+    """Qué ejercicios de la lección usa una actividad que no los declara (para no repetirlos ni mostrar respuestas)."""
+    solo = lambda t: re.sub(r'[^A-Z0-9ÁÉÍÓÚÑ]', '', html.unescape(re.sub(r'<style.*?</style>|<[^>]+>', ' ', t, flags=re.S)).upper())
+    texto = solo(a.cuerpo + ' ' + a.adulto); out = set()
+    for x in rec_leccion.pozo(L):
+        par = re.search(r'¿Cuál va con «(.+)»\?$', x['q'])
+        if par:
+            if a.recurso == 'unir-parejas' and solo(par.group(1)) in texto and solo(x['ok']) in texto: out.add(x['id'])
+        elif len(solo(x['q'])) >= 8 and solo(x['q']) in texto: out.add(x['id'])
+    return out
+
 def candidatos(L, errores):
     out = []
     for r in BANCO:
         if not sirve(r, L): continue
-        estado = L.rng.getstate()
-        L.rng.seed(f'{L.clave}|{r["nombre"]}')
-        try: a = r['f'](L)
-        except Exception as e: errores[r['nombre']].append(f'{L.clave}: {type(e).__name__}: {e}'); a = None
-        L.rng.setstate(estado)
+        a = hacer(L, r, errores)
         if a:
             no = reglas.no_practica(L, r['nombre'], a) or reglas.motivo(L.grado, r['nombre'], a)
             if no: descartadas[r['nombre']] += 1
@@ -53,6 +69,16 @@ def elegir(L, cands, uso, turno):
         # a lo sumo una de relleno general si hay recursos propios
         if r['prioridad'] <= 1 and sum(x[0]['prioridad'] <= 1 for x in sel) >= 2: continue
         if L.materia == 'matematica' and r['nombre'] in DE_PALABRA and any(x[0]['nombre'] in DE_PALABRA for x in sel): continue
+        veces = collections.Counter(i for x in sel for i in x[1].items)
+        llenas = {i for i, v in veces.items() if v >= rec_leccion.tope(L)}
+        # «repasar» muestra la respuesta: sus preguntas no van en otra actividad
+        llenas |= set().union(*[x[1].items for x in sel if x[0]['nombre'] == 'l-repasar'])
+        if r['nombre'] == 'l-repasar': llenas |= set(veces)
+        if c[1].items & set(veces):            # pregunta ya puesta: se rehace prefiriendo las que faltan
+            L.veces = veces; a = hacer(L, r, collections.defaultdict(list), llenas); L.veces = {}
+            if not a or reglas.no_practica(L, r['nombre'], a) or reglas.motivo(L.grado, r['nombre'], a): continue
+            c = (r, a)
+        if c[1].items & llenas: continue
         sel.append(c); fams.add(r['familia']); largas += r['nombre'] in LARGAS
         if len(sel) >= (n - 1 if largas else n): break
     for r, _ in sel: hist[r['nombre']] = (turno, hist.get(r['nombre'], (0, 0))[1] + 1)
@@ -62,6 +88,10 @@ def elegir(L, cands, uso, turno):
 
 def con_variedad(L, cands, uso, turno, anterior):
     sel = elegir(L, cands, uso, turno); fuera = set()
+    if len(sel) < MINIMO[L.ciclo]:          # una actividad se llevó las preguntas de las demás: se prueba sin ella
+        for quitar in [r['nombre'] for r, _ in sel]:
+            nueva = elegir(L, [c for c in cands if c[0]['nombre'] != quitar], uso, turno)
+            if len(nueva) >= MINIMO[L.ciclo]: sel = nueva; break
     while sel and {r['nombre'] for r, _ in sel} == anterior:
         fuera.add(max((r['nombre'] for r, _ in sel if r['nombre'] not in fuera), default=''))
         otros = [c for c in cands if c[0]['nombre'] not in fuera]
@@ -79,6 +109,13 @@ def controles(L, sel, anterior=frozenset()):
         no = reglas.no_practica(L, r['nombre'], x) or reglas.motivo(L.grado, r['nombre'], x)
         if no: malas.append(f'{r["nombre"]}: {no}')
     if len(set(nombres)) != len(nombres): malas.append('actividad repetida')
+    veces = collections.Counter(i for _, x in sel for i in x.items)
+    if veces and max(veces.values()) > rec_leccion.tope(L): malas.append('una pregunta aparece demasiadas veces')
+    if any(veces[i] > 1 for r, x in sel if r['nombre'] == 'l-repasar' for i in x.items): malas.append('una actividad muestra la respuesta de otra')
+    for r, x in sel:
+        for grupo in re.findall(r'<div class="preg">.*?</div></div>', x.cuerpo, re.S):
+            ops = re.findall(r'<span class="globo">(.*?)</span>', grupo, re.S)
+            if len(set(ops)) != len(ops): malas.append(f'opciones repetidas en {r["nombre"]}')
     if set(nombres) == anterior: malas.append('sin variedad: mismas actividades que la lección anterior')
     for r, a in sel:
         if L.ciclo == 1 and len(a.orden.split()) > 6: malas.append(f'orden larga en {r["nombre"]}: {a.orden}')
