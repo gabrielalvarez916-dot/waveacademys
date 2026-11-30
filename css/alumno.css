@@ -884,3 +884,13 @@ body.av-abierto { overflow: hidden; }
   .taller-card { padding: 14px; }
   .taller-portada { padding: 22px; }
 }
+
+.practica-ayuda { margin: 0 0 10px; color: var(--texto-suave); font-weight: 800; }
+.practica-letras { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; max-width: 480px; margin-bottom: 20px; }
+.practica-letras button { min-height: 64px; font: inherit; font-size: 2rem; font-weight: 800; color: #287C70; background: #fff; border: 3px solid #cfe5e0; border-radius: 16px; cursor: pointer; }
+.practica-letras button[aria-pressed="true"] { color: #fff; background: #287C70; border-color: #287C70; }
+.practica-lista { display: grid; gap: 12px; max-width: 620px; }
+.practica-item { display: flex; align-items: center; gap: 14px; padding: 16px; border-radius: 16px; background: #fff; color: inherit; text-decoration: none; font-weight: 800; box-shadow: 0 10px 30px -18px rgba(37,54,56,.45); }
+.practica-item b { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; color: #fff; background: #287C70; }
+.practica-item span { flex: 1; }
+.practica-item i { font-style: normal; font-size: 1.7rem; color: #287C70; }

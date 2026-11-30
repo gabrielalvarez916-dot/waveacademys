@@ -211,7 +211,54 @@
     return '<section class="talleres-bloque"><h2>Talleres de práctica</h2><div class="talleres-grilla">' + tarjetas.join('') + '</div></section>';
   }
 
-  async function vistaTaller(slug, subjectId) {
+  // Agrupa las actividades por lección y, adentro, por el prefijo del título ("A · …").
+  var ORDEN_TIPO = ['sonido', 'imagen', 'oido', 'voz'];
+  function agruparPracticas(filas) {
+    var porId = {}, lista = [];
+    filas.forEach(function (p) {
+      var l = porId[p.lesson_id];
+      if (!l) { l = porId[p.lesson_id] = { id: p.lesson_id, titulo: p.lessons && p.lessons.title || 'Lección', total: 0, grupos: [] }; lista.push(l); }
+      var titulo = p.activity_title || 'Actividad de práctica';
+      var corte = titulo.indexOf(' · ');
+      var clave = corte > 0 ? titulo.slice(0, corte) : '';
+      var g = l.grupos.filter(function (x) { return x.clave === clave; })[0];
+      if (!g) { g = { clave: clave, items: [] }; l.grupos.push(g); }
+      var tipo = /-([a-z]+)$/.exec(p.activity_path || '');
+      g.items.push({ titulo: corte > 0 ? titulo.slice(corte + 3) : titulo, orden: tipo ? ORDEN_TIPO.indexOf(tipo[1]) : -1,
+        href: '/' + String(p.activity_path || '').replace(/^\/+/, '') });
+      l.total++;
+    });
+    var vocales = 'AEIOU';
+    lista.forEach(function (l) {
+      l.grupos.sort(function (a, b) { return vocales.indexOf(a.clave) - vocales.indexOf(b.clave); });
+      l.grupos.forEach(function (g) { g.items.sort(function (a, b) { return a.orden - b.orden; }); });
+    });
+    return lista;
+  }
+
+  function pintarPractica(lec, base) {
+    var memoria = 'practica-' + lec.id, elegido = 0;
+    try { elegido = Number(sessionStorage.getItem(memoria)) || 0; } catch (e) { /* sin memoria */ }
+    if (!lec.grupos[elegido]) elegido = 0;
+    vista.innerHTML = '<a class="taller-volver" href="' + base + '">← Volver al taller</a>' +
+      '<h1 class="vista-titulo">' + esc(lec.titulo) + '</h1>' +
+      (lec.grupos.length > 1 ? '<p class="practica-ayuda">Elegí una letra</p><div class="practica-letras">' + lec.grupos.map(function (g, i) {
+        return '<button type="button" data-g="' + i + '">' + esc(g.clave) + '</button>';
+      }).join('') + '</div>' : '') +
+      '<div class="practica-lista"></div>';
+    var botones = vista.querySelectorAll('.practica-letras button');
+    function mostrar(i) {
+      Array.prototype.forEach.call(botones, function (b, n) { b.setAttribute('aria-pressed', n === i ? 'true' : 'false'); });
+      vista.querySelector('.practica-lista').innerHTML = lec.grupos[i].items.map(function (a, n) {
+        return '<a class="practica-item" href="' + esc(a.href) + '"><b>' + (n + 1) + '</b><span>' + esc(a.titulo) + '</span><i aria-hidden="true">›</i></a>';
+      }).join('');
+      try { sessionStorage.setItem(memoria, String(i)); } catch (e) { /* sin memoria */ }
+    }
+    Array.prototype.forEach.call(botones, function (b) { b.addEventListener('click', function () { mostrar(Number(b.getAttribute('data-g'))); }); });
+    mostrar(elegido);
+  }
+
+  async function vistaTaller(slug, subjectId, lessonId) {
     var t = TALLERES[slug];
     if (!t) { vista.innerHTML = '<div class="vacio">Este taller no está disponible.</div>'; return; }
     vista.innerHTML = '<div class="vacio">Cargando taller…</div>';
@@ -238,21 +285,27 @@
         .not('activity_path', 'is', null)
         .order('created_at', { ascending: true });
       if (practicas.error) throw practicas.error;
-      var tarjetasPractica = (practicas.data || []).map(function (p) {
-        var tituloLeccion = p.lessons && p.lessons.title || 'Lección vinculada';
-        var href = '/' + String(p.activity_path || '').replace(/^\/+/, '');
-        return '<article class="taller-sin-contenido" style="margin-top:14px">' +
-          '<span class="taller-etiqueta">Práctica vinculada a una lección</span>' +
-          '<h2>' + esc(p.activity_title || 'Actividad de práctica') + '</h2>' +
-          '<p>Lección: <strong>' + esc(tituloLeccion) + '</strong></p>' +
-          '<a class="action primary" style="display:inline-block;text-decoration:none" href="' + esc(href) + '" target="_blank" rel="noopener">Empezar práctica →</a>' +
-          '</article>';
+      // Una sola entrada por lección: adentro están sus actividades, agrupadas por letra o tema.
+      var lecciones = agruparPracticas(practicas.data || []);
+      var base = '#taller/' + slug + '/' + subjectId;
+      if (lessonId) {
+        var lec = lecciones.filter(function (x) { return x.id === lessonId; })[0];
+        if (!lec) { location.hash = base; return; }
+        pintarPractica(lec, base);
+        return;
+      }
+      var tarjetas = lecciones.map(function (l) {
+        return '<a class="taller-card" href="' + base + '/' + l.id + '" style="--taller-color:' + t.color + '">' +
+          '<div class="taller-card-info"><h3>' + esc(l.titulo) + '</h3><p>Práctica de la lección</p>' +
+          '<small>' + l.total + (l.total === 1 ? ' actividad' : ' actividades') + '</small></div>' +
+          '<span class="taller-card-flecha" aria-hidden="true">›</span></a>';
       }).join('');
       vista.innerHTML = '<a class="taller-volver" href="#cursos">← Volver a mis cursos</a>' +
         '<section class="taller-portada" style="--taller-color:' + t.color + '">' +
         '<span class="taller-etiqueta">Taller de práctica</span><h1>' + esc(t.titulo) + '</h1>' +
         '<p>' + esc(t.detalle) + '</p><div class="taller-datos"><span>' + esc(t.frecuencia) + '</span><span>' + esc(t.reparto) + '</span></div></section>' +
-        (tarjetasPractica || '<section class="taller-sin-contenido"><h2>Todavía no hay prácticas disponibles</h2>' +
+        (tarjetas ? '<div class="talleres-grilla" style="margin-top:18px">' + tarjetas + '</div>' :
+        '<section class="taller-sin-contenido"><h2>Todavía no hay prácticas disponibles</h2>' +
         '<p>Las actividades van apareciendo a medida que se vinculan con las lecciones de <strong>' + esc(materia) + '</strong>.</p></section>');
     } catch (e) {
       console.error('Taller', e);
@@ -1166,10 +1219,10 @@
       if (st && st.pendiente) { location.hash = '#elegir'; return; }
       if (mi !== rutaId) return; // el alumno ya pidió otra pantalla mientras esta se resolvía
     }
-    var mt = /^taller\/(lectura|matematica|ingles)\/([0-9a-f-]{36})$/i.exec(nombre);
+    var mt = /^taller\/(lectura|matematica|ingles)\/([0-9a-f-]{36})(?:\/([0-9a-f-]{36}))?$/i.exec(nombre);
     if (mt) {
       enlaces.forEach(function (a) { a.classList.toggle('activo', a.getAttribute('href') === '#cursos'); });
-      return vistaTaller(mt[1], mt[2]);
+      return vistaTaller(mt[1], mt[2], mt[3]);
     }
     var m = /^materia\/([0-9a-f-]{36})(?:\/([0-9a-f-]{36}))?(?:\/([0-9a-f-]{36}))?$/i.exec(nombre);
     if (m) {

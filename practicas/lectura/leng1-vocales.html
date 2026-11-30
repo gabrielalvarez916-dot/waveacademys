@@ -22,6 +22,7 @@ button{font:inherit}.action{border:0;border-radius:16px;padding:13px 18px;font-s
 .option span{font-size:.95rem}.option:hover{border-color:#b9a9e8}.option:focus-visible,.action:focus-visible{outline:3px solid #f0b949;outline-offset:3px}
 .option.correct{border-color:#62ad8e;background:#e5f4ec}.option.wrong{border-color:#d98978;background:#fff0eb}
 .feedback{min-height:30px;text-align:center;font-weight:900;margin-top:14px}.feedback.good{color:var(--good)}.feedback.try{color:#9b5144}
+.options.cuatro{grid-template-columns:repeat(2,minmax(0,1fr))}
 .picture{font-size:3.4rem;line-height:1.2}.word{font-size:.95rem;font-weight:900}
 .progress{height:8px;background:#e6dece;border-radius:20px;overflow:hidden}.progress b{display:block;height:100%;width:0;background:var(--purple);border-radius:20px;transition:width .25s}
 .mic-status{text-align:center;font-size:.9rem;font-weight:800;color:var(--muted);min-height:24px;margin-top:12px}
@@ -42,7 +43,7 @@ button{font:inherit}.action{border:0;border-radius:16px;padding:13px 18px;font-s
  <div class="actions" id="actions"></div>
  <div class="mic-status" id="status" role="status"></div>
 </section>
-<div class="navigation"><button class="action secondary" id="back" type="button">← Volver al taller</button></div>
+<div class="navigation"><button class="action secondary" id="back" type="button">← Volver a las actividades</button></div>
 <p class="note">Podés repetir la actividad todas las veces que quieras.</p>
 </main>
 <script>
@@ -69,7 +70,7 @@ function setFeedback(ok,msg){feedback.textContent=msg;feedback.className='feedba
 function finishChoice(button,ok){if(answered)return;attempt++;if(ok){answered=true;button.classList.add('correct');setFeedback(true,'¡Muy bien! Encontraste la respuesta.');Array.prototype.forEach.call(stage.querySelectorAll('button'),function(b){b.disabled=true});}else{button.classList.add('wrong');button.disabled=true;setFeedback(false,'Probá otra vez. Escuchá o mirá con atención.');}}
 function renderSound(){
  el('kind').textContent='Escuchar y reconocer';el('title').textContent='¿Qué letra escuchaste?';el('hint').textContent='Tocá el parlante. Después elegí la letra que corresponde al sonido.';
-stage.innerHTML='<div class="big-letter">'+letter.toUpperCase()+'</div><div class="actions"><button class="action secondary" id="hear" type="button">🔊 Escuchar otra vez</button></div><div class="options" id="choices"></div>';
+stage.innerHTML='<div class="big-letter">👂</div><div class="actions"><button class="action secondary" id="hear" type="button">🔊 Escuchar otra vez</button></div><div class="options" id="choices"></div>';
 var choices=shuffle([letter.toUpperCase(),({a:'E',e:'I',i:'O',o:'U',u:'A'})[letter],({a:'O',e:'A',i:'E',o:'I',u:'O'})[letter]]);
 el('choices').innerHTML=choices.map(function(x){return '<button class="option" type="button" data-answer="'+x+'">'+x+'</button>'}).join('');
 el('hear').addEventListener('click',playSound);
@@ -79,7 +80,7 @@ playSound();
 function renderImage(){
 el('kind').textContent='Reconocer el sonido inicial';el('title').textContent='¿Qué imagen empieza con '+letter.toUpperCase()+'?';el('hint').textContent='Mirá las imágenes y elegí la que empieza con el sonido que estamos practicando.';
 var target=data.words[Math.floor(Math.random()*data.words.length)];var pool=shuffle([target,data.other[0],data.other[1],data.other[2]]);
-stage.innerHTML='<div class="big-letter">'+letter.toUpperCase()+'</div><div class="options" id="choices">'+pool.map(function(x){var ok=data.words.some(function(w){return w[1]===x[1]});return '<button class="option" type="button" data-answer="'+(ok?'yes':'no')+'"><span class="picture">'+x[0]+'</span><span class="word">'+x[1]+'</span></button>'}).join('')+'</div>';
+stage.innerHTML='<div class="big-letter">'+letter.toUpperCase()+'</div><div class="options cuatro" id="choices">'+pool.map(function(x){var ok=data.words.some(function(w){return w[1]===x[1]});return '<button class="option" type="button" data-answer="'+(ok?'yes':'no')+'"><span class="picture">'+x[0]+'</span><span class="word">'+x[1]+'</span></button>'}).join('')+'</div>';
 Array.prototype.forEach.call(el('choices').querySelectorAll('button'),function(b){b.addEventListener('click',function(){finishChoice(b,b.getAttribute('data-answer')==='yes')})});
 }
 function renderEar(){
