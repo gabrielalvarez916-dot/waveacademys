@@ -237,7 +237,7 @@
         '<span class="taller-etiqueta">Taller de práctica</span><h1>' + esc(t.titulo) + '</h1>' +
         '<p>' + esc(t.detalle) + '</p><div class="taller-datos"><span>' + esc(t.frecuencia) + '</span><span>' + esc(t.reparto) + '</span></div></section>' +
         '<section class="taller-sin-contenido"><h2>Este taller todavía no tiene prácticas cargadas</h2>' +
-        '<p>Las actividades se van a vincular con los contenidos de <strong>' + esc(materia) + '</strong> para que puedas practicar lo que vas aprendiendo en tus lecciones.</p>' +
+        '<p>Las prácticas se van a vincular con las lecciones de <strong>' + esc(materia) + '</strong>. Así, cada actividad corresponderá a contenidos que ya trabajaste en esa materia.</p>' +
         '</section>';
     } catch (e) {
       console.error('Taller', e);
