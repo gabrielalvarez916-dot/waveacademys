@@ -2,6 +2,15 @@
 
 Una lección = **un archivo** `tools/clase/lecciones/<slug>.json`. Al subirlo a `main`, GitHub graba la voz (Jorge, Microsoft, +25 %) y arma el HTML (`tools/clase/dist/<slug>.html`). Después **la carga sola en la plataforma** (`tools/clase/cargar.py` → función `cargar_clase`): en el paso de video del nivel si la lección tiene `step_id`, o en la introducción de la materia si tiene `subject_id`.
 
+## REGLA PRINCIPAL: cuando la clase explica algo, detalla el proceso (regla de Gabriel, 30/11/2026)
+Vale para **TODAS las clases: todas las materias, años y niveles**. Cada vez que se explica algo, se muestra el proceso completo de lo que se hace: **qué se hace, paso por paso, cómo se hace y por qué**. Nunca se salta del planteo al resultado, ni se nombra un paso, una regla o una conclusión sin explicar cómo se llega.
+- Ejemplos: una cuenta, una conversión, un análisis de una oración, una clasificación, un procedimiento técnico, la lectura de una obra o de un gráfico.
+- Un ejemplo resuelto no es solo la respuesta: es el camino hasta ella.
+- Al corregir una clase ya hecha se agrega solo lo que falta, sin tocar lo demás.
+
+**Control obligatorio antes de subir cualquier clase:** leer escena por escena (voz y pantalla) preguntando «¿un alumno que lo ve por primera vez sabe qué se hizo, cómo y por qué?». Ningún programa puede juzgar esto: que los controles automáticos den OK **no alcanza**.
+Ayuda parcial en Matemática: `revisar_explicado.py` frena solo MCD/MCM sin cómo se obtiene y fracciones equivalentes sin la operación (corre en `revisar_contenido.py` y en `armar.py` para `mat1-` y `mat2-`).
+
 ## Formato
 
 ```json
@@ -168,16 +177,6 @@ Una lección = **un archivo** `tools/clase/lecciones/<slug>.json`. Al subirlo a 
 
 Ejemplo completo: `lecciones/leccion-mat1-m1-n1.json`. Todas las plantillas en uso: `pruebas/prueba-banco.json` (`python tools/clase/armar.py prueba-banco`).
 
-
-## Matemática: ningún número ni paso sin explicar (regla de Gabriel, 30/11/2026)
-Vale para la voz y para la pantalla. Si aparece un número que el alumno no tenía, hay que decir **de dónde sale** en esa misma escena:
-- por cuánto se divide o se multiplica una fracción, y **por qué** ese número;
-- cómo se obtiene cada MCD, MCM y denominador común (descomposición, divisores o múltiplos);
-- las cuentas intermedias (no saltar de la cuenta al resultado), las conversiones de unidades y cada regla usada (y por qué vale);
-- si un dato no se calcula (se mide, se estima), decirlo.
-
-Antes de subir, **leer cada escena con números** preguntando «¿un alumno que ve esto por primera vez sabe de dónde salió?».
-`revisar_explicado.py` frena solo dos casos (MCD/MCM sin cómo se obtiene y fracciones equivalentes sin la operación): corre en `revisar_contenido.py` y en `armar.py` (clases `mat1-` y `mat2-`). Que dé OK **no alcanza**: lo demás se controla leyendo.
 
 ## Cuándo va una imagen
 
