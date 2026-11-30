@@ -230,7 +230,16 @@
   // Convierte las filas de la base en ejercicios (cada una atada a su lección).
   function armarLista(filas, ultimaLeccion) {
     var vistos = {}, lista = [];
+    var S = typeof window !== 'undefined' && window.WaveSilabas ? window.WaveSilabas : (typeof require === 'function' ? require('./taller-silabas.js') : null);
     filas.forEach(function (f) {
+      var otro = /actividad=((?:sil|pal|fin|intr|rima)\.[a-z0-9]+\.[a-z]+)$/.exec(f.activity_path || '');
+      if (otro && S) {
+        S.abrir(otro[1]).forEach(function (x) {
+          if (vistos[x.id]) return;
+          vistos[x.id] = true; x.repaso = f.lesson_id !== ultimaLeccion; lista.push(x);
+        });
+        return;
+      }
       var m = /actividad=(enie|ll|[a-z])-(sonido|imagen|voz|(escribir|ficha)-(mayuscula|minuscula|cursiva))$/.exec(f.activity_path || '');
       if (!m || !INFO[m[1]]) return;
       var tipo = m[3] || m[2], id = m[1] + '-' + m[2];
@@ -244,7 +253,7 @@
   function iniciar(vista, lista) {
     var estado = { lista: lista, n: 0, ultimo: null, porTipo: {}, vistos: {} };
     var inicio = Date.now(), limpiar = null, reloj = null;
-    var aprendidas = Object.keys(lista.reduce(function (o, x) { o[x.letra] = 1; return o; }, {}));
+    var aprendidas = Object.keys(lista.reduce(function (o, x) { if (INFO[x.letra]) o[x.letra] = 1; return o; }, {}));
     // Con las vocales siempre alcanza para armar tres opciones.
     'aeiou'.split('').forEach(function (v) { if (aprendidas.indexOf(v) < 0) aprendidas.push(v); });
     vista.innerHTML = '<div class="ts"><a class="taller-volver" href="#cursos">← Salir de la práctica</a>' +
@@ -370,12 +379,23 @@
       }
     };
 
+    function de(tipo, campo) { return lista.filter(function (x) { return x.tipo === tipo; }).map(campo); }
+    var contexto = {
+      titulos: titulos, escena: escena, opciones: opciones, listo: listo, aviso: aviso, decir: decir, mezclar: mezclar,
+      silabas: de('sil-oir', function (x) { return x.dato; }),
+      palabras: lista.filter(function (x) { return x.tipo.indexOf('pal-') === 0; }).map(function (x) { return x.dato[1]; }),
+      iniciales: de('intr-intruso', function (x) { return x.grupo; }),
+      audio: function (nombre, texto) { new Audio('/practicas/lectura/audio/' + nombre + '.mp3').play().catch(function () { decir(texto); }); },
+      alSalir: function (f) { limpiar = f; }
+    };
+
     function siguiente() {
       salir();
       seguir.hidden = true; aviso('');
       if (estado.n && Date.now() - inicio >= DURACION) { terminar(); return; }
       var e = elegir(estado);
-      EJERCICIOS[e.tipo](e.letra, e.forma);
+      if (EJERCICIOS[e.tipo]) EJERCICIOS[e.tipo](e.letra, e.forma);
+      else window.WaveSilabas.ejercicio(e, contexto);
     }
     function terminar() {
       cerrar();
