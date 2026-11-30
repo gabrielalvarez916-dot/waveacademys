@@ -1299,6 +1299,82 @@
       if (md === 'muestral') { var n = pick([4, 6, 8, 10]); return { cons: 'Se gira una ruleta con los números del <b>1 al ' + n + '</b>. ¿Cuántos resultados tiene el espacio muestral del suceso «sale un número par»?', campos: [{ v: n / 2 }], ayuda: 'Escribí los pares del 1 al ' + n + '.', bien: '¡Bien!' }; }
       var S = pick([['Sacar una bolita de una bolsa sin mirar', 'azar'], ['Calcular el doble de 8', 'no'], ['Tirar un dado', 'azar'], ['Soltar una piedra y ver si cae', 'no'], ['Sortear quién empieza', 'azar']]); return { cons: '«' + S[0] + '»: ¿es un experimento de azar? Escribí <b>sí</b> o <b>no</b>.', campos: [{ tipo: 'texto', v: S[1] === 'azar' ? ['si', 'sí'] : ['no'] }], ayuda: '¿Se puede saber el resultado antes?', bien: '¡Bien!' };
     }); } };
+  // ---- Matemática: procedimientos con números, a la vista paso a paso (30/11/2026)
+  function tiraSvg(partes, pintadas, grupo) { var W = 300, w = W / partes, h = '', i;
+    for (i = 0; i < partes; i++) { var col = i < pintadas ? (grupo && Math.floor(i / grupo) % 2 ? '#0B5F63' : '#13A3A8') : (grupo && Math.floor(i / grupo) % 2 ? '#DCE9E8' : '#fff'); h += '<rect x="' + (i * w) + '" y="1" width="' + w + '" height="32" fill="' + col + '" stroke="#253638" stroke-width="' + (partes > 30 ? .35 : 1) + '"/>'; }
+    return '<svg viewBox="-1 0 302 34" class="lb2-svg" style="width:100%;max-width:420px;display:block;margin:6px auto">' + h + '</svg>'; }
+  M.simplificar_barras = { tipo: 'ejemplo', pasos: true, nombre: 'Simplificar una fracción, con barras', render: function (el, p) {
+    escena(el, ctrl('a', 'Numerador', 1, 60, 1, p.a || 42) + ctrl('b', 'Denominador', 2, 72, 1, p.b || 56), function (o) {
+      var a = Math.min(o.a, o.b - 1), b = o.b, g = mcd(a, b), n = a / g, d = b / g;
+      function divs(x, marca) { var h = ''; for (var i = 1; i <= x; i++) if (x % i === 0) h += '<span class="' + (marca && a % i === 0 && b % i === 0 ? 'com' + (i === g ? ' max' : '') : '') + '">' + i + '</span>'; return '<h5>Divisores de ' + x + '</h5><div class="lb-grilla">' + h + '</div>'; }
+      var ini = tiraSvg(b, a) + _G(fr(a, b));
+      var P = [{ vis: ini, txt: 'La barra tiene <b>' + b + '</b> partes iguales y están pintadas <b>' + a + '</b>.' },
+        { vis: ini + divs(a) + divs(b), txt: 'Buscamos por qué números se puede dividir cada uno.' },
+        { vis: _G(fr(a, b)) + divs(a, 1) + divs(b, 1), txt: g > 1 ? 'Se repiten los marcados. El mayor es <b>' + g + '</b>.' : 'El único que se repite es el <b>1</b>.' }];
+      if (g === 1) { P.push({ vis: ini + _RS(fr(a, b) + ' ya es irreducible'), txt: 'No hay por qué número simplificar.' }); return P; }
+      P.push({ vis: tiraSvg(b, a, g), txt: 'Armamos grupos de <b>' + g + '</b> partes: entran ' + n + ' grupos pintados en un total de ' + d + '.' });
+      P.push({ vis: filaCuenta(fr(a, b) + '<span>=</span>' + fr(a + ' ÷ ' + g, b + ' ÷ ' + g) + '<span>=</span>' + fr(n, d), 'font-size:2rem'), txt: 'Es lo mismo en números: dividimos <b>arriba y abajo</b> por ' + g + '.' });
+      P.push({ vis: tiraSvg(b, a) + tiraSvg(d, n) + filaCuenta(fr(a, b) + '<span>=</span>' + fr(n, d), 'font-size:1.6rem'), txt: 'Lo pintado ocupa lo mismo. ' + fr(n, d) + ' ya no se puede achicar: es <b>irreducible</b>.' });
+      return P;
+    });
+  } };
+  M.decimal_grilla = { tipo: 'ejemplo', pasos: true, nombre: 'De decimal a fracción, en la grilla de 100', render: function (el, p) {
+    escena(el, ctrl('a', 'Centésimos', 1, 99, 1, p.a || 36), function (o) {
+      var a = o.a, g = mcd(a, 100), n = a / g, d = 100 / g, dec = fmt(a / 100);
+      // Los cuadraditos se pintan por bloques rectangulares de «g», así cada grupo se ve como una pieza entera.
+      var T = { 1: [1, 1], 2: [1, 2], 4: [2, 2], 5: [1, 5], 10: [1, 10], 20: [2, 10], 25: [5, 5], 50: [5, 10] }[g] || [1, 1], pos = [], bx, by, cx, cy;
+      for (bx = 0; bx < 10 / T[0]; bx++) for (by = 0; by < 10 / T[1]; by++) for (cx = 0; cx < T[0]; cx++) for (cy = 0; cy < T[1]; cy++) pos.push([bx * T[0] + cx, by * T[1] + cy, (bx + by) % 2, bx * T[0], by * T[1], cx + cy]);
+      function grilla(grupo) { var h = '', marcos = ''; pos.forEach(function (q, k) { var alt = grupo && q[2];
+          h += '<rect x="' + (q[0] * 20) + '" y="' + (q[1] * 20) + '" width="20" height="20" fill="' + (k < a ? (alt ? '#0B5F63' : '#13A3A8') : (alt ? '#DCE9E8' : '#fff')) + '" stroke="#253638" stroke-width=".7"/>';
+          if (grupo && !q[5]) marcos += '<rect x="' + (q[3] * 20) + '" y="' + (q[4] * 20) + '" width="' + (T[0] * 20) + '" height="' + (T[1] * 20) + '" fill="none" stroke="#253638" stroke-width="2.4"/>'; });
+        return '<svg viewBox="-2 -2 204 204" class="lb2-svg" style="width:100%;max-width:230px;display:block;margin:4px auto">' + h + marcos + '</svg>'; }
+      var P = [{ vis: grilla(0) + _G(dec), txt: 'El cuadrado entero es 1, partido en <b>100</b> cuadraditos. ' + dec + ' son <b>' + a + '</b> pintados.' },
+        { vis: grilla(0) + filaCuenta('<span>' + dec + ' =</span>' + fr(a, 100), 'font-size:2rem'), txt: 'Dos cifras después de la coma son centésimos: arriba ' + a + ', abajo <b>100</b>.' }];
+      if (g === 1) { P.push({ vis: grilla(0) + _RS(dec + ' = ' + fr(a, 100)), txt: 'El ' + a + ' y el 100 no comparten divisores: ya es irreducible.' }); return P; }
+      P.push({ vis: grilla(g) + _G(fr(a, 100)), txt: 'Se puede agrupar de a <b>' + g + '</b>: se alternan dos tonos para ver cada grupo.' });
+      P.push({ vis: grilla(g) + filaCuenta(fr(a, 100) + '<span>=</span>' + fr(a + ' ÷ ' + g, '100 ÷ ' + g) + '<span>=</span>' + fr(n, d), 'font-size:2rem'), txt: 'Hay <b>' + d + '</b> grupos y <b>' + n + '</b> están pintados.' });
+      P.push({ vis: grilla(g) + filaCuenta('<span>' + dec + ' =</span>' + fr(n, d), 'font-size:1.6rem'), txt: 'El decimal y la fracción irreducible marcan la <b>misma parte</b>.' });
+      return P;
+    });
+  } };
+  M.medio_recta = { tipo: 'ejemplo', pasos: true, nombre: 'El punto medio en la recta', render: function (el, p) {
+    escena(el, ctrl('a', 'Primer número', 0, 3, .1, p.a === undefined ? .6 : p.a) + ctrl('b', 'Segundo número', .1, 4, .1, p.b === undefined ? .7 : p.b), function (o) {
+      var x = Math.round(Math.min(o.a, o.b) * 10) / 10, y = Math.round(Math.max(o.a, o.b) * 10) / 10; if (x === y) y = Math.round((x + .1) * 10) / 10;
+      var s = Math.round((x + y) * 10) / 10, med = Math.round((x + y) * 50) / 100, dist = Math.round((y - x) * 50) / 100;
+      function recta(punto, arcos) { var h = '<line x1="10" y1="62" x2="310" y2="62" stroke="#253638" stroke-width="2.5"/>', i;
+        for (i = 0; i <= 10; i++) h += '<line x1="' + (40 + i * 24) + '" y1="57" x2="' + (40 + i * 24) + '" y2="67" stroke="#253638" stroke-width="1"/>';
+        [[40, x], [280, y]].forEach(function (q) { h += '<circle cx="' + q[0] + '" cy="62" r="6" fill="#253638"/><text x="' + q[0] + '" y="86" text-anchor="middle" font-size="16" font-weight="800" fill="#253638">' + fmt(q[1]) + '</text>'; });
+        if (arcos) [[40, 160], [160, 280]].forEach(function (q) { h += '<path d="M' + q[0] + ' 54 Q' + ((q[0] + q[1]) / 2) + ' 18 ' + q[1] + ' 54" fill="none" stroke="#C29A1E" stroke-width="2.5"/><text x="' + ((q[0] + q[1]) / 2) + '" y="28" text-anchor="middle" font-size="13" font-weight="800" fill="#8a6c10">' + fmt(dist) + '</text>'; });
+        if (punto) h += '<circle cx="160" cy="62" r="8" fill="#13A3A8" stroke="#253638" stroke-width="1.5"/><text x="160" y="86" text-anchor="middle" font-size="17" font-weight="800" fill="#066A6E">' + fmt(med) + '</text>';
+        return '<svg viewBox="0 0 320 96" class="lb2-svg" style="width:100%;max-width:440px;display:block;margin:6px auto">' + h + '</svg>'; }
+      return [{ vis: recta(0, 0), txt: 'Queremos el número que está justo en el medio de <b>' + fmt(x) + '</b> y <b>' + fmt(y) + '</b>.' },
+        { vis: recta(0, 0) + _G(fmt(x) + ' + ' + fmt(y) + ' = ' + fmt(s)), txt: 'Primero <b>sumamos</b> los dos extremos.' },
+        { vis: recta(0, 0) + _G(fmt(s) + ' ÷ 2 = ' + fmt(med)), txt: 'Después <b>dividimos por 2</b>.' },
+        { vis: recta(1, 0), txt: 'Ubicamos <b>' + fmt(med) + '</b> en la recta: cae entre los dos.' },
+        { vis: recta(1, 1) + _RS('Punto medio = ' + fmt(med)), txt: 'Control: está a la <b>misma distancia</b> (' + fmt(dist) + ') de cada extremo.' }];
+    });
+  } };
+  // Cuenta resuelta renglón por renglón. p.items: [{ nombre, pasos: [{ c: 'cuenta', t: 'qué se hace' }] }].
+  // En cada cuenta, lo que va entre [ ] es lo que se resuelve en el renglón siguiente (se resalta). «3/5» se dibuja como fracción.
+  // Signos, paréntesis y fracciones quedan centrados a la misma altura; el paréntesis envuelve toda la fracción y el exponente va fuera de él.
+  function filaCuenta(h, extra) { return '<div style="display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.28em;font-weight:800;color:#066A6E;' + (extra || '') + '">' + h + '</div>'; }
+  function cuentaHtml(c, marcar) {
+    return (String(c).match(/\[|\]|\)\^\d+|\(|\)|\d+\/\d+|[^\[\]()\s]+/g) || []).map(function (t) {
+      if (t === '[') return marcar ? '<mark style="display:inline-flex;align-items:center;gap:.28em;background:#FFE08A;color:inherit;border-radius:8px;padding:3px 6px">' : '<span style="display:inline-flex;align-items:center;gap:.28em">';
+      if (t === ']') return marcar ? '</mark>' : '</span>';
+      var par = function (x) { return '<span style="font-size:2.1em;font-weight:300;line-height:1;transform:translateY(-.06em)">' + x + '</span>'; };
+      if (t.charAt(0) === ')') return par(')') + (t.length > 1 ? '<sup style="align-self:flex-start;font-size:.7em;margin-left:-.25em">' + t.slice(2) + '</sup>' : '');
+      if (t === '(') return par('(');
+      var f = t.match(/^(\d+)\/(\d+)$/); return f ? fr(f[1], f[2]) : '<span>' + t + '</span>';
+    }).join('');
+  }
+  M.cuenta_renglones = { tipo: 'ejemplo', pasos: true, nombre: 'La cuenta, renglón por renglón', render: function (el, p) {
+    var L = p.items || [];
+    escena(el, L.length > 1 ? '<label class="lb2-ctl"><span>Cuenta</span><select data-k="i">' + L.map(function (r, i) { return '<option value="' + i + '">' + r.nombre + '</option>'; }).join('') + '</select></label>' : '', function (o) {
+      var r = L[+(o.i || 0)] || L[0];
+      return r.pasos.map(function (s, k) { return { vis: r.pasos.slice(Math.max(0, k - 2), k + 1).map(function (q, m) { var j = Math.max(0, k - 2) + m; return filaCuenta((j ? '<span>=</span>' : '') + cuentaHtml(q.c, j === k), j < k ? 'font-size:1.15rem;opacity:.55;margin:2px 0' : 'font-size:2rem;margin:6px 0'); }).join(''), txt: s.t }; });
+    });
+  } };
   // ---- racionales (Matemática II M1-M3)
   M.racionales = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
     var md = p.modo || 'recta_neg', C = {

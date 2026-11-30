@@ -262,31 +262,32 @@
      {
       "titulo": "El orden de las operaciones",
       "ejemplo": {
-       "motor": "recorrido",
+       "motor": "cuenta_renglones",
        "p": {
         "items": [
          {
           "nombre": "Resolver 3/5 + 4/5 × 1/2",
-          "ficha": "🧮",
-          "est": [
-           [
-            "Mirar",
-            "👀",
-            "hay una suma y una multiplicación, sin paréntesis",
-            "la cuenta separada en dos términos"
-           ],
-           [
-            "Multiplicar",
-            "✖️",
-            "4/5 por 1/2 da 4/10, que es 2/5",
-            "la cuenta 3/5 + 2/5"
-           ],
-           [
-            "Sumar",
-            "➕",
-            "3/5 más 2/5 son cinco quintos",
-            "el resultado 1"
-           ]
+          "pasos": [
+           {
+            "c": "3/5 + [4/5 × 1/2]",
+            "t": "No hay paréntesis: primero va la multiplicación."
+           },
+           {
+            "c": "3/5 + [4/10]",
+            "t": "Multiplicamos arriba por arriba y abajo por abajo. Después simplificamos."
+           },
+           {
+            "c": "[3/5 + 2/5]",
+            "t": "Ahora queda la suma. Tienen el mismo denominador."
+           },
+           {
+            "c": "[5/5]",
+            "t": "Sumamos los numeradores: 3 + 2."
+           },
+           {
+            "c": "1",
+            "t": "Cinco quintos forman un entero."
+           }
           ]
          }
         ]
@@ -603,31 +604,32 @@
      {
       "titulo": "Todo a fracción",
       "ejemplo": {
-       "motor": "recorrido",
+       "motor": "cuenta_renglones",
        "p": {
         "items": [
          {
           "nombre": "Resolver 0,8 − 1/3",
-          "ficha": "🔁",
-          "est": [
-           [
-            "Convertir",
-            "✍️",
-            "0,8 es 8/10, que simplificado queda 4/5",
-            "dos fracciones"
-           ],
-           [
-            "Denominador común",
-            "🧩",
-            "con 15 quedan 12/15 y 5/15",
-            "partes del mismo tamaño"
-           ],
-           [
-            "Restar",
-            "➖",
-            "se restan los numeradores: 12 menos 5",
-            "el resultado 7/15"
-           ]
+          "pasos": [
+           {
+            "c": "[0,8] − 1/3",
+            "t": "Hay un decimal y una fracción: pasamos el decimal a fracción."
+           },
+           {
+            "c": "[8/10] − 1/3",
+            "t": "0,8 son ocho décimos. Se puede simplificar por 2."
+           },
+           {
+            "c": "[4/5 − 1/3]",
+            "t": "Los denominadores son distintos: buscamos uno común, el 15."
+           },
+           {
+            "c": "[12/15 − 5/15]",
+            "t": "Cada fracción quedó en quinceavos. Restamos los numeradores."
+           },
+           {
+            "c": "7/15",
+            "t": "Resultado exacto: no hizo falta redondear."
+           }
           ]
          }
         ]
@@ -1047,31 +1049,36 @@
      {
       "titulo": "Paréntesis y potencias juntos",
       "ejemplo": {
-       "motor": "recorrido",
+       "motor": "cuenta_renglones",
        "p": {
         "items": [
          {
           "nombre": "Resolver (2/3 − 1/6)² + 3/4",
-          "ficha": "🪜",
-          "est": [
-           [
-            "Paréntesis",
-            "📦",
-            "2/3 menos 1/6 es 3/6, o sea 1/2",
-            "la cuenta (1/2)² + 3/4"
-           ],
-           [
-            "Potencia",
-            "🔺",
-            "un medio al cuadrado es 1/4",
-            "la cuenta 1/4 + 3/4"
-           ],
-           [
-            "Suma",
-            "➕",
-            "un cuarto más tres cuartos",
-            "el resultado 1"
-           ]
+          "pasos": [
+           {
+            "c": "([2/3 − 1/6])^2 + 3/4",
+            "t": "Primero se resuelve lo que está dentro del paréntesis."
+           },
+           {
+            "c": "([4/6 − 1/6])^2 + 3/4",
+            "t": "Pasamos a sextos para poder restar."
+           },
+           {
+            "c": "([3/6])^2 + 3/4",
+            "t": "Queda tres sextos, que se simplifica."
+           },
+           {
+            "c": "[(1/2)^2] + 3/4",
+            "t": "Recién ahora se aplica el exponente."
+           },
+           {
+            "c": "[1/4 + 3/4]",
+            "t": "Un medio por un medio es un cuarto. Falta la suma."
+           },
+           {
+            "c": "1",
+            "t": "Cuatro cuartos forman un entero."
+           }
           ]
          }
         ]

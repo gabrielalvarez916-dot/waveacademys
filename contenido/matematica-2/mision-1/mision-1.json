@@ -379,9 +379,10 @@
      {
       "titulo": "La fracción irreducible",
       "ejemplo": {
-       "motor": "explorador2",
+       "motor": "simplificar_barras",
        "p": {
-        "modo": "mcd"
+        "a": 42,
+        "b": 56
        }
       },
       "ejercicio": {
@@ -750,34 +751,9 @@
      {
       "titulo": "De decimal a fracción",
       "ejemplo": {
-       "motor": "recorrido",
+       "motor": "decimal_grilla",
        "p": {
-        "items": [
-         {
-          "nombre": "De 0,36 a una fracción",
-          "ficha": "🔁",
-          "est": [
-           [
-            "Sin coma",
-            "✂️",
-            "se escribe el número sin la coma: queda 36",
-            "el futuro numerador"
-           ],
-           [
-            "Potencia de 10",
-            "🔟",
-            "hay dos cifras decimales, así que abajo va 100",
-            "la fracción 36/100"
-           ],
-           [
-            "Simplificar",
-            "🧹",
-            "se dividen las dos partes por 4",
-            "la irreducible 9/25"
-           ]
-          ]
-         }
-        ]
+        "a": 36
        }
       },
       "ejercicio": {
@@ -1406,34 +1382,10 @@
      {
       "titulo": "El punto medio",
       "ejemplo": {
-       "motor": "recorrido",
+       "motor": "medio_recta",
        "p": {
-        "items": [
-         {
-          "nombre": "Un número entre 0,6 y 0,7",
-          "ficha": "🎯",
-          "est": [
-           [
-            "Sumar",
-            "➕",
-            "se suman los dos extremos: 0,6 más 0,7",
-            "la suma 1,3"
-           ],
-           [
-            "Dividir por 2",
-            "✂️",
-            "1,3 se reparte en dos partes iguales",
-            "el número 0,65"
-           ],
-           [
-            "Controlar",
-            "🔍",
-            "se verifica que sea mayor que 0,6 y menor que 0,7",
-            "un racional intermedio"
-           ]
-          ]
-         }
-        ]
+        "a": 0.6,
+        "b": 0.7
        }
       },
       "ejercicio": {
