@@ -33,6 +33,10 @@ PEDIDOS += [(f"{l}.mp3", t) for l, t in CONSONANTES.items()]
 MUESTRAS = {"manzana": "Mmmmaaaannnnzzzzaaaannnnaaaa.", "gato": "Gaaaatoooo.", "casa": "Caaaassssaaaa."}
 PEDIDOS += [(f"pal-{p}.mp3", t) for p, t in MUESTRAS.items()]
 
+# Palabras y sílabas del taller (la lista sale de los ejercicios; ver palabras_taller.json).
+PEDIDOS += [(n, t) for n, t in json.loads((ROOT / "palabras_taller.json").read_text(encoding="utf-8")).items()
+            if n not in {p[0] for p in PEDIDOS}]
+
 def pedir(url):
     with urllib.request.urlopen(urllib.request.Request(url, headers={"xi-api-key": KEY}), timeout=120) as r:
         return r.read()

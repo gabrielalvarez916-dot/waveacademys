@@ -27,6 +27,7 @@ jobs:
           ELEVEN_VOZ_ARG: ${{ vars.ELEVEN_VOZ_ARG || '0LdgqX7HWxqwl7GGMBS4' }}
         run: python tools/medio/clase/practicas/generar_audios.py
       - name: Guardar audios generados
+        if: always()  # si se corta a la mitad, lo ya pagado se guarda igual
         run: |
           git config user.name "wave-bot"
           git config user.email "wave-bot@users.noreply.github.com"

@@ -198,15 +198,12 @@
       titulos('La ventanita', 'Escuchá, escribí y descubrí', 'Escribí la palabra en tu hoja. Después se destapa para que compares.', [{ decir: 'Escuchá la palabra y escribila en tu hoja. Después se destapa para que compares.' }, paso(dato[1])]);
       escena.innerHTML = botonOir(dato[1], '🔊 Escuchar la palabra') + '<div class="ts-ventanita">' +
         partes.map(function () { return '<span class="tapada">?</span>'; }).join('') + '</div>';
-      var relojes = [];
-      ctx.alSalir(function () { relojes.forEach(clearTimeout); });
       escribirYComparar('Escribila en tu hoja.', entera(dato[1]), function () {
         var huecos = escena.querySelectorAll('.ts-ventanita span');
-        // Cada ventanita se abre mientras suena su sílaba; al final suena la palabra entera.
-        partes.forEach(function (s, i) {
-          relojes.push(setTimeout(function () { huecos[i].textContent = s.toUpperCase(); huecos[i].className = ''; sonar(s); }, i * 1500));
-        });
-        relojes.push(setTimeout(function () { sonar(dato[1]); }, partes.length * 1500 + 300));
+        // Cada ventanita se abre cuando le toca sonar a su sílaba; al final suena la palabra entera.
+        ctx.reproducir(partes.map(function (s, i) {
+          var p = paso(s); p.antes = function () { huecos[i].textContent = s.toUpperCase(); huecos[i].className = ''; }; return p;
+        }).concat([paso(dato[1])]));
         var fin = escena.querySelector('.ts-solucion'); if (fin) fin.remove();
       });
       activarOir(); arrancar();
@@ -252,6 +249,6 @@
     }
   }
 
-  var api = { sonidoPalabra: sonidoPalabra, abrir: abrir, ejercicio: ejercicio, palabrasCon: palabrasCon, GRUPOS: GRUPOS, PASOS: PASOS, RIMAS: RIMAS };
+  var api = { sonidoPalabra: sonidoPalabra, abrir: abrir, ejercicio: ejercicio, palabrasCon: palabrasCon, GRUPOS: GRUPOS, PASOS: PASOS, RIMAS: RIMAS, FINALES: FINALES, INTRUSO: INTRUSO, archivo: archivo };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else window.WaveSilabas = api;
 })();

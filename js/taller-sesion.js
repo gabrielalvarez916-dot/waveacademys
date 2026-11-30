@@ -347,6 +347,7 @@
         Array.prototype.forEach.call(raiz.querySelectorAll('.suena'), function (x) { x.classList.remove('suena'); });
         var p = pasos[i++];
         if (!p) return;
+        if (p.antes) p.antes();
         if (p.al) p.al.classList.add('suena');
         var luego = function () { setTimeout(sigue, 350); };
         if (!p.audio) { voz(p.decir, luego); return; }
