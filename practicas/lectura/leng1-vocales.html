@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f0e5">
+<title>Wave · Práctica de lectura</title>
+<style>
+:root{--ink:#26334a;--muted:#68758a;--paper:#f6f0e5;--white:#fffdf8;--purple:#5945a6;--purple2:#7966c5;--yellow:#f5c85b;--mint:#bfe8d9;--coral:#f3a18d;--line:#e8dfd0;--good:#23765b}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:var(--paper);color:var(--ink);font-family:Nunito,"Arial Rounded MT Bold",system-ui,sans-serif}
+body{min-height:100svh;display:flex;justify-content:center;padding:clamp(12px,3vw,32px)}
+main{width:min(100%,820px);display:flex;flex-direction:column;gap:16px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-weight:1000;letter-spacing:.12em;color:var(--purple);font-size:.9rem}.tag{background:#e9e2f8;color:var(--purple);border-radius:99px;padding:8px 13px;font-size:.8rem;font-weight:900}
+.card{background:var(--white);border:2px solid var(--line);border-radius:28px;padding:clamp(18px,4vw,34px);box-shadow:0 8px 0 #e9dfcf}
+.eyebrow{text-align:center;color:var(--muted);font-weight:900;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase}
+h1{text-align:center;font-size:clamp(1.4rem,4vw,2rem);margin:8px 0}.hint{text-align:center;color:var(--muted);margin:0 auto 20px;max-width:570px;font-weight:700;line-height:1.5}
+.big-letter{font-size:clamp(7rem,24vw,12rem);line-height:1;font-weight:1000;color:var(--purple);text-align:center;text-shadow:0 7px 0 #e4dcf6;margin:12px 0}
+.actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:18px}
+button{font:inherit}.action{border:0;border-radius:16px;padding:13px 18px;font-size:1rem;font-weight:1000;cursor:pointer;transition:transform .12s,filter .12s}.action:active{transform:translateY(2px)}.primary{background:var(--purple);color:white;box-shadow:0 4px 0 #392a78}.secondary{background:#e9e2f8;color:var(--purple)}.record{background:#fde5df;color:#853d31}.action:disabled{opacity:.45;cursor:not-allowed;box-shadow:none}
+.options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:22px 0 4px}
+.option{min-height:112px;border:3px solid var(--line);background:#f8f3e9;border-radius:20px;padding:12px 8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;color:var(--ink);font-weight:1000;font-size:2rem;cursor:pointer}
+.option span{font-size:.95rem}.option:hover{border-color:#b9a9e8}.option:focus-visible,.action:focus-visible{outline:3px solid #f0b949;outline-offset:3px}
+.option.correct{border-color:#62ad8e;background:#e5f4ec}.option.wrong{border-color:#d98978;background:#fff0eb}
+.feedback{min-height:30px;text-align:center;font-weight:900;margin-top:14px}.feedback.good{color:var(--good)}.feedback.try{color:#9b5144}
+.picture{font-size:3.4rem;line-height:1.2}.word{font-size:.95rem;font-weight:900}
+.progress{height:8px;background:#e6dece;border-radius:20px;overflow:hidden}.progress b{display:block;height:100%;width:0;background:var(--purple);border-radius:20px;transition:width .25s}
+.mic-status{text-align:center;font-size:.9rem;font-weight:800;color:var(--muted);min-height:24px;margin-top:12px}
+.navigation{display:flex;justify-content:flex-start}.note{text-align:center;color:var(--muted);font-size:.8rem;margin:0 8px 8px}
+@media(max-width:520px){.card{border-radius:22px}.options{gap:7px}.option{min-height:96px;padding:8px 4px}.picture{font-size:2.7rem}.option span{font-size:.85rem}.action{padding:12px 14px}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="brand">WAVE ACADEMY'S</div><div class="tag">TALLER DE LECTURA · 1.º</div></header>
+<div class="progress" aria-label="Progreso de la práctica"><b id="progress"></b></div>
+<section class="card" aria-live="polite">
+ <div class="eyebrow" id="kind">Práctica de lectura</div>
+ <h1 id="title">Cargando práctica…</h1>
+ <p class="hint" id="hint"></p>
+ <div id="stage"></div>
+ <div class="feedback" id="feedback" role="status"></div>
+ <div class="actions" id="actions"></div>
+ <div class="mic-status" id="status" role="status"></div>
+</section>
+<div class="navigation"><button class="action secondary" id="back" type="button">← Volver al taller</button></div>
+<p class="note">Podés repetir la actividad todas las veces que quieras.</p>
+</main>
+<script>
+(function(){
+'use strict';
+var vowels={
+ a:{sound:'aaaaa',words:[['✈️','avión'],['🐝','abeja'],['🌳','árbol']],other:[['🐻','oso'],['🏝️','isla'],['🍇','uvas']]},
+ e:{sound:'eeeee',words:[['🐘','elefante'],['⭐','estrella'],['🪞','espejo']],other:[['✈️','avión'],['👁️','ojo'],['🦄','unicornio']]},
+ i:{sound:'iiiii',words:[['🦎','iguana'],['🏝️','isla'],['🧲','imán']],other:[['🐘','elefante'],['🐻','oso'],['🍇','uvas']]},
+ o:{sound:'ooooo',words:[['🐻','oso'],['👁️','ojo'],['🐑','oveja']],other:[['✈️','avión'],['⭐','estrella'],['👆','uno']]},
+ u:{sound:'uuuuu',words:[['🍇','uvas'],['🦄','unicornio'],['👆','uno']],other:[['🐝','abeja'],['🦎','iguana'],['🐑','oveja']]}
+};
+var labels={sonido:'Escuchá el sonido',imagen:'Buscá la imagen',oido:'Escuchá la palabra',voz:'Decí el sonido'};
+var params=new URLSearchParams(window.location.search);
+var activity=(params.get('actividad')||'a-sonido').toLowerCase();
+var parts=activity.split('-'),letter=parts[0],kind=parts[1];
+var data=vowels[letter],stage=document.getElementById('stage'),feedback=document.getElementById('feedback'),actions=document.getElementById('actions');
+var recorder=null,stream=null,chunks=[],recordedUrl=null,answered=false,attempt=0;
+function el(id){return document.getElementById(id)}
+function speak(text){if(!('speechSynthesis' in window))return;window.speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(text);u.lang='es-AR';u.rate=.78;window.speechSynthesis.speak(u)}
+function playSound(){var audio=new Audio('/practicas/lectura/audio/'+letter+'.mp3');audio.play().catch(function(){speak(data.sound+'. '+data.sound+'. '+data.sound+'.')})}
+function shuffle(items){var a=items.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function setFeedback(ok,msg){feedback.textContent=msg;feedback.className='feedback '+(ok?'good':'try')}
+function finishChoice(button,ok){if(answered)return;attempt++;if(ok){answered=true;button.classList.add('correct');setFeedback(true,'¡Muy bien! Encontraste la respuesta.');Array.prototype.forEach.call(stage.querySelectorAll('button'),function(b){b.disabled=true});}else{button.classList.add('wrong');button.disabled=true;setFeedback(false,'Probá otra vez. Escuchá o mirá con atención.');}}
+function renderSound(){
+ el('kind').textContent='Escuchar y reconocer';el('title').textContent='¿Qué letra escuchaste?';el('hint').textContent='Tocá el parlante. Después elegí la letra que corresponde al sonido.';
+stage.innerHTML='<div class="big-letter">'+letter.toUpperCase()+'</div><div class="actions"><button class="action secondary" id="hear" type="button">🔊 Escuchar otra vez</button></div><div class="options" id="choices"></div>';
+var choices=shuffle([letter.toUpperCase(),({a:'E',e:'I',i:'O',o:'U',u:'A'})[letter],({a:'O',e:'A',i:'E',o:'I',u:'O'})[letter]]);
+el('choices').innerHTML=choices.map(function(x){return '<button class="option" type="button" data-answer="'+x+'">'+x+'</button>'}).join('');
+el('hear').addEventListener('click',playSound);
+Array.prototype.forEach.call(el('choices').querySelectorAll('button'),function(b){b.addEventListener('click',function(){finishChoice(b,b.getAttribute('data-answer')===letter.toUpperCase())})});
+playSound();
+}
+function renderImage(){
+el('kind').textContent='Reconocer el sonido inicial';el('title').textContent='¿Qué imagen empieza con '+letter.toUpperCase()+'?';el('hint').textContent='Mirá las imágenes y elegí la que empieza con el sonido que estamos practicando.';
+var pool=shuffle([data.words[0],data.other[0],data.other[1],data.other[2]]);
+stage.innerHTML='<div class="big-letter">'+letter.toUpperCase()+'</div><div class="options" id="choices">'+pool.map(function(x){var ok=data.words.some(function(w){return w[1]===x[1]});return '<button class="option" type="button" data-answer="'+(ok?'yes':'no')+'"><span class="picture">'+x[0]+'</span><span class="word">'+x[1]+'</span></button>'}).join('')+'</div>';
+Array.prototype.forEach.call(el('choices').querySelectorAll('button'),function(b){b.addEventListener('click',function(){finishChoice(b,b.getAttribute('data-answer')==='yes')})});
+}
+function renderEar(){
+el('kind').textContent='Escucha atenta';el('title').textContent='¿Empieza con '+letter.toUpperCase()+'?';el('hint').textContent='Escuchá la palabra completa y decidí si empieza con el sonido '+letter.toUpperCase()+'.';
+var isTarget=(attempt%2===0),list=isTarget?data.words:data.other,word=list[attempt%list.length];
+stage.innerHTML='<div class="big-letter">🎧</div><div class="actions"><button class="action secondary" id="hearWord" type="button">▶ Escuchar la palabra</button></div><div class="options" id="choices"><button class="option" type="button" data-answer="yes"><span>✓</span><span>SÍ</span></button><button class="option" type="button" data-answer="no"><span>✕</span><span>NO</span></button></div>';
+el('hearWord').addEventListener('click',function(){speak(word[1])});
+Array.prototype.forEach.call(el('choices').querySelectorAll('button'),function(b){b.addEventListener('click',function(){var ok=b.getAttribute('data-answer')===(isTarget?'yes':'no');finishChoice(b,ok)})});
+speak(word[1]);
+}
+function clearRecording(){if(recordedUrl){URL.revokeObjectURL(recordedUrl);recordedUrl=null}}
+function stopTracks(){if(stream){stream.getTracks().forEach(function(t){t.stop()});stream=null}}
+function renderVoice(){
+el('kind').textContent='Pronunciar y escucharse';el('title').textContent='Ahora decí la '+letter.toUpperCase();el('hint').textContent='Escuchá el sonido largo. Después repetilo en voz alta y grabate para escucharte.';
+stage.innerHTML='<div class="big-letter">'+letter.toUpperCase()+'</div><div class="actions"><button class="action secondary" id="hearVoice" type="button">🔊 Escuchar el sonido</button></div>';
+el('hearVoice').addEventListener('click',playSound);
+actions.innerHTML='<button class="action record" id="record" type="button">● Grabar mi voz</button><button class="action primary" id="stop" type="button" disabled>■ Terminar</button><button class="action secondary" id="listen" type="button" disabled>▶ Escucharme</button><button class="action secondary" id="again" type="button" disabled>↻ Volver a grabar</button>';
+el('status').textContent='Cuando estés listo, tocá «Grabar mi voz».';
+el('record').addEventListener('click',async function(){
+if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia||!window.MediaRecorder){el('status').textContent='Este navegador no permite grabar aquí. Probá con Chrome o Edge y una conexión segura.';return}
+try{chunks=[];clearRecording();stream=await navigator.mediaDevices.getUserMedia({audio:true});var mime=['audio/webm;codecs=opus','audio/webm','audio/mp4'].find(function(t){return MediaRecorder.isTypeSupported(t)});recorder=new MediaRecorder(stream,mime?{mimeType:mime}:undefined);
+recorder.ondataavailable=function(e){if(e.data.size)chunks.push(e.data)};
+recorder.onstop=function(){var blob=new Blob(chunks,{type:recorder.mimeType||'audio/webm'});recordedUrl=URL.createObjectURL(blob);el('listen').disabled=false;el('again').disabled=false;el('status').textContent='¡Listo! Escuchá cómo sonó tu voz.';stopTracks()};
+recorder.start();el('record').disabled=true;el('stop').disabled=false;el('status').textContent='Te estamos escuchando… Decí '+data.sound+' bien largo.';
+}catch(e){el('status').textContent=e.name==='NotAllowedError'?'No diste permiso para usar el micrófono.':'No pudimos iniciar el micrófono. Revisá que esté conectado.';stopTracks()}
+});
+el('stop').addEventListener('click',function(){if(recorder&&recorder.state!=='inactive')recorder.stop();el('record').disabled=false;el('stop').disabled=true});
+el('listen').addEventListener('click',function(){if(recordedUrl){var a=new Audio(recordedUrl);a.play()}});
+el('again').addEventListener('click',function(){clearRecording();el('record').disabled=false;el('stop').disabled=true;el('listen').disabled=true;el('again').disabled=true;el('status').textContent='Probemos otra vez. Tocá «Grabar mi voz».'});
+}
+function init(){
+if(!data||!labels[kind]){el('title').textContent='Esta práctica no está disponible';el('hint').textContent='Volvé al taller y elegí otra actividad.';return}
+el('progress').style.width='100%';el('back').addEventListener('click',function(){if(window.history.length>1)window.history.back();else window.location.href='/alumno.html#cursos'});
+if(kind==='sonido')renderSound();else if(kind==='imagen')renderImage();else if(kind==='oido')renderEar();else if(kind==='voz')renderVoice();
+}
+window.addEventListener('beforeunload',function(){stopTracks();clearRecording();if('speechSynthesis'in window)window.speechSynthesis.cancel()});
+init();
+})();
+</script>
+</body>
+</html>
