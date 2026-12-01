@@ -414,7 +414,7 @@
         if (p.al) p.al.classList.add('suena');
         var luego = function () { setTimeout(sigue, 350); };
         if (!p.audio) { voz(p.decir, luego); return; }
-        var a = new Audio('/practicas/lectura/audio/' + p.audio + '.mp3'), fallo = false;
+        var a = new Audio('/practicas/lectura/audio/' + p.audio + '.mp3?v=2'), fallo = false;
         var respaldo = function () {
           if (fallo || mio !== turno) return; fallo = true;
           if (p.texto) voz(p.texto, luego, true); else { aviso('No se pudo reproducir el sonido. Tocá el parlante otra vez.', false); luego(); }

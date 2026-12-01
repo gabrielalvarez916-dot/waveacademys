@@ -102,7 +102,7 @@
     rr: [['🐶', 'pe-rro'], ['🏺', 'ja-rra'], ['🌍', 'tie-rra'], ['🧢', 'go-rra'], ['🗼', 'to-rre']],
     que: [['🧀', 'que-so'], ['📦', 'pa-que-te'], ['🦟', 'mos-qui-to'], ['🏞️', 'par-que'], ['🎾', 'ra-que-ta'], ['⚙️', 'má-qui-na']],
     gue: [['🎸', 'gui-ta-rra'], ['🧸', 'ju-gue-te'], ['🦅', 'á-gui-la'], ['🍲', 'gui-so'], ['', 'man-gue-ra']],
-    guedie: [['🐧', 'pin-güi-no'], ['👅', 'len-güe-ta'], ['', 'ci-güe-ña']],
+    guedie: [['🐧', 'pin-güi-no'], ['👅', 'len-güe-ta'], ['<img src="/practicas/lectura/img/ciguena.svg" alt="cigüeña" width="110" height="110">', 'ci-güe-ña']],
     ce: [['🦓', 'ce-bra'], ['🎬', 'ci-ne'], ['👩‍🍳', 'co-ci-na'], ['🪥', 'ce-pi-llo'], ['🌌', 'cie-lo']],
     ge: [['🌻', 'gi-ra-sol'], ['👥', 'gen-te'], ['🍮', 'ge-la-ti-na'], ['🧞', 'ge-nio']],
     dip: [['🦶', 'pie'], ['🛞', 'rue-da'], ['💨', 'ai-re'], ['🚗', 'au-to'], ['🎹', 'pia-no'], ['🪮', 'pei-ne']]
