@@ -441,8 +441,9 @@
         '<p class="ts-hueco">' + hueco.toUpperCase() + '</p><div class="ts-opciones"></div>';
       elegirYEscribir(mezclar(REGLAS[item.grupo]).map(function (x) { return '<button type="button" data-r="' + x + '">' + x.toUpperCase() + '</button>'; }).join(''),
         buenaR, 'Escribí la palabra entera en tu hoja.', entero);
-      var NOMBRES = { mp: 'eme, pe', mb: 'eme, be', r: 'una erre', rr: 'dos erres', que: 'cu, u, e', qui: 'cu, u, i', gue: 'ge, u, e', gui: 'ge, u, i', 'güe': 'ge, u con puntitos, e', 'güi': 'ge, u con puntitos, i' };
-      activarOir(); ctx.escuchables(function (x) { return { decir: NOMBRES[x] }; });
+      // Las letras se nombran; las sílabas (que, gui, güe…) suenan como sílabas, nunca deletreadas.
+      var NOMBRES = { mp: 'eme, pe', mb: 'eme, be', r: 'una erre', rr: 'dos erres' };
+      activarOir(); ctx.escuchables(function (x) { return NOMBRES[x] ? { decir: NOMBRES[x] } : paso(x); });
     } else if (tipo === 'orto-suena') {
       var palabra = entera(dato[1]), regla = SUENA[/^r/.test(item.grupo) ? 'r' : item.grupo], buenaS = regla.correcta(palabra);
       titulos(regla.rotulo, regla.titulo, regla.ayuda,
