@@ -29,13 +29,11 @@ CONSONANTES = {
 
 PEDIDOS = [(f"{l}{suf}.mp3", t) for l, textos in VOCALES.items() for suf, t in zip(("", "-ejemplos"), textos)]
 PEDIDOS += [(f"{l}.mp3", t) for l, t in CONSONANTES.items()]
-# Muestra de palabras con los sonidos alargados: se escuchan antes de grabar el resto.
-MUESTRAS = {"manzana": "Mmmmaaaannnnzzzzaaaannnnaaaa.", "gato": "Gaaaatoooo.", "casa": "Caaaassssaaaa."}
-PEDIDOS += [(f"pal-{p}.mp3", t) for p, t in MUESTRAS.items()]
+PEDIDOS_FIJOS = {p[0] for p in PEDIDOS}
 
 # Palabras y sílabas del taller (la lista sale de los ejercicios; ver palabras_taller.json).
 PEDIDOS += [(n, t) for n, t in json.loads((ROOT / "palabras_taller.json").read_text(encoding="utf-8")).items()
-            if n not in {p[0] for p in PEDIDOS}]
+            if n not in PEDIDOS_FIJOS]
 
 def pedir(url):
     with urllib.request.urlopen(urllib.request.Request(url, headers={"xi-api-key": KEY}), timeout=120) as r:
@@ -67,7 +65,7 @@ for nombre, texto in PEDIDOS:
     if viejo and len(viejo) > 1000:
         destino.write_bytes(viejo); print("Recuperado del historial (sin gastar):", destino.name); continue
     payload = json.dumps({
-        "text": texto, "model_id": MODEL,
+        "text": texto, "model_id": MODEL, "language_code": "es",  # sin esto lee palabras sueltas en otro idioma
         "voice_settings": {"stability": 0.5, "similarity_boost": 0.75}
     }).encode()
     req = urllib.request.Request(
