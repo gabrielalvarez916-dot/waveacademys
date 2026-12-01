@@ -287,6 +287,54 @@
     ordenar(el, api, function () { var k = ks[N.rot(ks.length, u)]; return { cons: 'ORDENÁ CÓMO CRECE Y CAMBIA (' + k.toUpperCase() + ').', items: VIDA[k].map(function (q) { return q[0] + ' ' + q[1]; }), bien: '¡ASÍ CRECE!' }; });
   } };
 
+  // Lavarse las manos (Naturales 1, misión 1): los cinco pasos y cuándo hacerlo.
+  var LAVA = [['💧', 'MOJAR', 'MOJAMOS LAS MANOS CON AGUA'], ['🧼', 'JABÓN', 'PONEMOS JABÓN'], ['👐', 'FROTAR', 'FROTAMOS PALMAS, DORSO, ENTRE LOS DEDOS Y LAS UÑAS, CONTANDO HASTA 20'], ['🚿', 'ENJUAGAR', 'SACAMOS TODO EL JABÓN CON AGUA'], ['🧻', 'SECAR', 'SECAMOS CON UNA TOALLA LIMPIA']];
+  var MOMENTO = [['🍽️', 'ANTES DE COMER'], ['🚽', 'DESPUÉS DE IR AL BAÑO'], ['⚽', 'AL VOLVER DE JUGAR AFUERA'], ['🐶', 'DESPUÉS DE TOCAR A UNA MASCOTA']];
+  function tiraLava(k, hueco) { return '<div class="md-ciclo linea">' + LAVA.map(function (x, j) { var ver = hueco === undefined ? j <= k : j !== hueco; return '<span class="' + (ver && j <= k ? 'on' : '') + '"><i>' + (ver ? x[0] : '❓') + '</i><b>' + (ver ? x[1] : '') + '</b></span>'; }).join('<em>➜</em>') + '</div>'; }
+  M.lavado = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('m', 'Momento', MOMENTO.map(function (m, i) { return [i, m[1]]; }), 0), function (o) { var m = MOMENTO[+(o.m || 0)] || MOMENTO[0];
+      var P = [{ vis: '<div class="md-emo">' + m[0] + '</div><p class="md-big">' + m[1] + '</p>', txt: m[1] + ' NOS LAVAMOS LAS MANOS: ASÍ SACAMOS LOS MICROBIOS QUE NO SE VEN.' }];
+      LAVA.forEach(function (x, k) { P.push({ vis: tiraLava(k) + (k === 2 ? '<p class="md-big">1, 2, 3… 20</p>' : ''), txt: 'PASO ' + (k + 1) + ': ' + x[2] + '.' }); });
+      P.push({ vis: tiraLava(4) + '<p class="md-big">✨ ¡MANOS LIMPIAS!</p>', txt: 'CINCO PASOS, SIEMPRE EN EL MISMO ORDEN. SOLO CON AGUA NO ALCANZA: EL JABÓN ES EL QUE SACA LOS MICROBIOS.' });
+      return P; });
+  } };
+  M.lavado_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var k = N.rot(LAVA.length, u); return { cons: 'EN LOS PASOS PARA LAVARSE LAS MANOS FALTA UNO. ¿CUÁL ES?', html: tiraLava(4, k), ops: LAVA.map(function (x) { return x[0] + ' ' + x[1]; }).filter(function (x, j) { return j === k || j === (k + 2) % 5 || j === (k + 3) % 5; }), ok: LAVA[k][0] + ' ' + LAVA[k][1], ayuda: 'MIRÁ QUÉ VA ANTES Y QUÉ VA DESPUÉS DEL ❓.', bien: '¡SÍ! ' + LAVA[k][2] + '.' }; });
+  } };
+
+  // Observar y registrar (Naturales 1, misión 1): miro con atención, cuento y anoto en una tabla.
+  var OBS = [['✋', 'MI MANO', 'CUENTO LOS DEDOS', 'DEDOS', 5, '☝️'], ['👁️', 'MI CARA', 'ME MIRO EN EL ESPEJO Y CUENTO LOS OJOS', 'OJOS', 2, '👁️'], ['🦷', 'MI SONRISA', 'ME MIRO EN EL ESPEJO Y CUENTO LOS DIENTES DE ARRIBA', 'DIENTES DE ARRIBA', 10, '🦷'], ['🦶', 'MI PIE', 'CUENTO LOS DEDOS', 'DEDOS DEL PIE', 5, '🟤']];
+  function tablaReg(L, hasta, marca) { return '<table class="md-reg"><tr><th>QUÉ OBSERVÉ</th><th>LO QUE ANOTÉ</th></tr>' + L.map(function (x, j) { return '<tr class="' + (j === marca ? 'on' : '') + '"><td>' + x[0] + ' ' + x[1] + '</td><td>' + (j < hasta ? x[4] + ' ' + x[3] : '…') + '</td></tr>'; }).join('') + '</table>'; }
+  M.registro = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('o', 'Observo', OBS.map(function (x, i) { return [i, x[1]]; }), 0), function (o) { var k = +(o.o || 0), x = OBS[k] || OBS[0];
+      return [{ vis: '<div class="md-emo">👀 ' + x[0] + '</div><p class="md-big">' + x[1] + '</p>', txt: '<b>OBSERVAR</b> ES MIRAR CON MUCHA ATENCIÓN. HOY OBSERVAMOS ' + x[1] + '.' },
+        { vis: '<div class="md-emo">' + x[0] + '</div><p class="md-big">' + Array.apply(null, Array(x[4])).map(function (_, j) { return j + 1; }).join(' · ') + '</p>', txt: x[2] + ': SON <b>' + x[4] + '</b>.' },
+        { vis: tablaReg([x], 1, 0), txt: '<b>REGISTRAR</b> ES ANOTAR LO QUE OBSERVAMOS. LO ESCRIBIMOS EN UNA TABLA: ' + x[1] + ', ' + x[4] + ' ' + x[3] + '.' },
+        { vis: tablaReg(OBS, OBS.length), txt: 'EL REGISTRO GUARDA LO QUE VIMOS, NO LO QUE IMAGINAMOS. ASÍ NO NOS OLVIDAMOS Y PODEMOS COMPARAR.' }]; });
+  } };
+  M.registro_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var k = N.rot(OBS.length, u), x = OBS[k], L = OBS.map(function (y, j) { return j === k ? [y[0], y[1], y[2], y[3], '…', y[5]] : y; });
+      var tab = tablaReg(L, OBS.length, k).replace(/<td>… [^<]*<\/td>/, '<td>❓</td>').replace(/MI (MANO|CARA|SONRISA|PIE)/g, 'SU $1');
+      return { cons: 'TOMI OBSERVÓ ' + x[1].replace('MI ', 'SU ') + '. CONTÁ Y ELEGÍ QUÉ TIENE QUE ANOTAR EN EL REGISTRO.', html: '<p class="md-big">' + Array.apply(null, Array(x[4])).map(function () { return x[5]; }).join(' ') + '</p>' + tab, ops: [x[4], x[4] + 1, x[4] + 2].map(function (v) { return v + ' ' + x[3]; }), ok: x[4] + ' ' + x[3], ayuda: 'CONTÁ LOS DIBUJOS DE A UNO, SIN SALTEARTE NINGUNO.', bien: '¡SÍ! ANOTA ' + x[4] + ' ' + x[3] + '.' }; });
+  } };
+
+  // Medir y comparar con cuadraditos (Naturales 1, misión 1): una tira por parte del cuerpo.
+  var MIDE = { TOMI: [['✋', 'MANO', 4], ['🦶', 'PIE', 7], ['💪', 'BRAZO', 15]], SOFI: [['✋', 'MANO', 3], ['🦶', 'PIE', 6], ['💪', 'BRAZO', 13]] };
+  function tiras(L, hasta, gana) { return '<div class="md-cuad">' + L.slice(0, hasta).map(function (x, j) { return '<p class="' + (j === gana ? 'on' : '') + '"><b>' + x[0] + ' ' + x[1] + '</b><span>' + Array.apply(null, Array(x[2])).map(function () { return '<i></i>'; }).join('') + '</span><em>' + x[2] + '</em></p>'; }).join('') + '</div>'; }
+  M.medir = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('q', 'Quién mide', Object.keys(MIDE).map(function (k) { return [k, k]; }), 'TOMI'), function (o) { var L = MIDE[o.q] || MIDE.TOMI, q = o.q || 'TOMI', mx = 0;
+      L.forEach(function (x, j) { if (x[2] > L[mx][2]) mx = j; });
+      var P = [{ vis: '<div class="md-emo">📏 ⬜⬜⬜</div>', txt: q + ' VA A <b>MEDIR</b> PARTES DE SU CUERPO CON CUADRADITOS DEL MISMO TAMAÑO.' }];
+      L.forEach(function (x, k) { P.push({ vis: tiras(L, k + 1), txt: 'APOYA ' + (x[1] === 'MANO' ? 'LA ' : 'EL ') + x[1] + ' Y CUENTA: OCUPA <b>' + x[2] + ' CUADRADITOS</b>. LO ANOTA.' }); });
+      P.push({ vis: tiras(L, L.length, mx), txt: '<b>COMPARAMOS</b>: LA TIRA MÁS LARGA ES ' + (L[mx][1] === 'MANO' ? 'LA ' : 'EL ') + L[mx][1] + ', CON ' + L[mx][2] + ' CUADRADITOS. ¡ES LA PARTE MÁS LARGA!' });
+      return P; });
+  } };
+  M.medir_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var nom = ['SOFI', 'TOMI', 'ANA', 'LUCAS'], par = N.rot(2, u), a = 2 + Math.floor(Math.random() * 9), b = a + 1 + Math.floor(Math.random() * 4), ia = Math.floor(Math.random() * 4), ib = (ia + 1 + Math.floor(Math.random() * 3)) % 4, L = mezclar([['✋', 'MANO DE ' + nom[ia], a], ['✋', 'MANO DE ' + nom[ib], b]]);
+      if (par) return { cons: '¿CUÁNTOS CUADRADITOS MIDE LA ' + L[0][1] + '?', html: tiras([L[0]], 1).replace(/<em>\d+<\/em>/, '<em>?</em>'), ops: [L[0][2], L[0][2] + 1, L[0][2] - 1].map(String), ok: String(L[0][2]), ayuda: 'CONTÁ LOS CUADRADITOS DE A UNO.', bien: '¡SÍ! MIDE ' + L[0][2] + ' CUADRADITOS.' };
+      return { cons: '¿QUIÉN TIENE LA MANO MÁS LARGA?', html: tiras(L, 2), ops: [nom[ia], nom[ib]], ok: nom[ib], ayuda: 'MIRÁ CUÁL TIRA TIENE MÁS CUADRADITOS.', bien: '¡SÍ! LA MANO DE ' + nom[ib] + ': ' + b + ' CUADRADITOS.' }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);
@@ -560,6 +608,8 @@
     '.md-sent{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}.md-sent div{padding:10px;border:2px solid #E3ECEA;border-radius:14px;text-align:center;display:flex;flex-direction:column}.md-sent div.on{border-color:#087E83;background:#D7F0E9}.md-sent i{font-style:normal;font-size:2rem}',
     '.md-ficha{max-width:340px;margin:0 auto;padding:12px;border:3px solid #087E83;border-radius:18px;background:#fff}.md-ficha h4{margin:0 0 6px;text-align:center;font-size:1.3rem}.md-ficha p{display:flex;gap:8px;align-items:center;margin:4px 0;padding:6px 8px;border-radius:10px;background:#F5F9F8}.md-ficha p.on{background:#FFE082}.md-ficha p i{font-style:normal;font-size:1.3rem}.md-ficha p span{color:#4b6a6c;font-weight:700}',
     '.md-ciclo{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px}.md-ciclo span{display:flex;flex-direction:column;align-items:center;min-width:76px;padding:8px;border:2px dashed #9dbdb9;border-radius:14px}.md-ciclo span.on{border-style:solid;border-color:#087E83;background:#D7F0E9}.md-ciclo i{font-style:normal;font-size:2.2rem}.md-ciclo b{font-size:.85rem}.md-ciclo em{font-style:normal;font-weight:900;color:#C2552E}',
+    '.md-reg{margin:6px auto;border-collapse:collapse;font-size:1.05rem;font-weight:800}.md-reg th,.md-reg td{border:2px solid #087E83;padding:8px 12px;text-align:center}.md-reg th{background:#D7F0E9}.md-reg tr.on td{background:#FFE082}',
+    '.md-cuad p{display:flex;align-items:center;gap:8px;margin:8px 0;padding:6px;border-radius:12px}.md-cuad p.on{background:#FFE082}.md-cuad b{min-width:120px;font-size:.95rem}.md-cuad span{display:flex;flex-wrap:wrap;gap:2px}.md-cuad i{width:18px;height:18px;border:2px solid #087E83;background:#D7F0E9;border-radius:3px}.md-cuad em{font-style:normal;font-weight:900;font-size:1.3rem;color:#C2552E;margin-left:6px}',
     '.md-pruebas p{display:flex;gap:8px;align-items:center;margin:6px auto;max-width:420px;padding:8px 10px;border-radius:12px;background:#F5F9F8;font-weight:700}.md-pruebas p.on{background:#FFE082}.md-pruebas i{font-style:normal;font-size:1.4rem}.md-pruebas b{margin-left:auto}',
     '.md-dos{display:flex;gap:16px;align-items:center;justify-content:center}.md-dos svg{max-width:120px}.md-tira3{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center}.md-tira3 span{display:flex;flex-direction:column;align-items:center;min-width:96px;padding:10px;border:2px solid #E3ECEA;border-radius:14px;font-size:2rem}.md-tira3 span.on{border-color:#087E83;background:#D7F0E9}.md-tira3 b{font-size:.95rem}.md-tira3 small{font-size:.75rem}.md-tira3 em{font-style:normal;font-size:.9rem;text-align:center}'].join('');
   document.head.appendChild(css);

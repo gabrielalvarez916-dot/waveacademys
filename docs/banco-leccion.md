@@ -237,6 +237,9 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Naturales | `sombras` / `sombras_x` | `h`: hora; día, noche y sombras |
 | Naturales | `clima` / `clima_x` | tiempo atmosférico y ropa |
 | Naturales | `crecer` / `crecer_x` | `ser`: personas, gallina, rana, mariposa, vaca |
+| Naturales | `lavado` / `lavado_x` | lavarse las manos: los cinco pasos (selector del momento); práctica: qué paso falta |
+| Naturales | `registro` / `registro_x` | observar, contar y anotar en una tabla; práctica: contar y elegir qué se anota |
+| Naturales | `medir` / `medir_x` | medir partes del cuerpo con cuadraditos y comparar; práctica: contar cuadraditos o elegir la tira más larga |
 | Sociales | `plano` / `plano_x` | plano del barrio, puntos cardinales y recorridos |
 | Sociales | `campo_ciudad` / `campo_ciudad_x` | — |
 | Sociales | `campo_mesa` / `campo_mesa_x` | `producto`: leche, pan, dulce |

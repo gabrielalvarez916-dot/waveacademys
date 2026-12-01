@@ -2,6 +2,7 @@
  "subject_id": "a3d2a4e5-78ec-4a92-9233-9f5f558a7ca0",
  "tema": 1,
  "estilo": "primeros",
+ "actualizar_preguntas": true,
  "practica": "Práctica general: mi cuerpo",
  "examen_titulo": "Nivel jefe: mi cuerpo",
  "niveles": {
@@ -176,6 +177,74 @@
      "VER.",
      "LAS MANOS.",
      "2."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "CABEZA, TRONCO Y EXTREMIDADES",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "NUESTRO CUERPO TIENE TRES PARTES GRANDES: CABEZA, TRONCO Y EXTREMIDADES."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LAS EXTREMIDADES SON LOS BRAZOS Y LAS PIERNAS.",
+         "CADA PARTE AYUDA: EL CUERPO TRABAJA COMO UN EQUIPO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "cuerpo",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "cuerpo_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "LOS CINCO SENTIDOS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LOS SENTIDOS NOS DEJAN CONOCER TODO LO QUE NOS RODEA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "VEMOS CON LOS OJOS Y OÍMOS CON LOS OÍDOS.",
+         "OLEMOS CON LA NARIZ, PROBAMOS CON LA LENGUA Y TOCAMOS CON LA PIEL."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "cuerpo",
+       "p": {
+        "modo": "sentidos"
+       }
+      },
+      "ejercicio": {
+       "motor": "cuerpo_x",
+       "p": {
+        "modo": "sentidos"
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "PARTES DEL CUERPO",
+      "definicion": "EL CUERPO TIENE CABEZA, TRONCO Y EXTREMIDADES: LOS BRAZOS Y LAS PIERNAS.",
+      "ejemplo": "AGARRO LA PELOTA CON LAS MANOS"
+     },
+     {
+      "concepto": "LOS SENTIDOS",
+      "definicion": "SON CINCO: VISTA, OÍDO, OLFATO, GUSTO Y TACTO, Y NOS AYUDAN A CONOCER.",
+      "ejemplo": "HUELO UNA FLOR CON LA NARIZ"
+     }
     ]
    }
   },
@@ -368,6 +437,136 @@
      "PORQUE CRECÍ.",
      "Por ejemplo: LEER."
     ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "CRECEMOS Y CAMBIAMOS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "DESDE QUE NACEMOS, NUESTRO CUERPO CRECE Y VA CAMBIANDO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "POR ESO LAS ZAPATILLAS DEL JARDÍN AHORA NOS QUEDAN CHICAS.",
+         "CADA CHICO CRECE A SU RITMO: NO TODOS CRECEN IGUAL."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "crecer",
+       "p": {
+        "ser": "personas"
+       }
+      },
+      "ejercicio": {
+       "motor": "crecer_x",
+       "p": {
+        "ser": "personas"
+       }
+      }
+     },
+     {
+      "titulo": "LOS DIENTES DE LECHE",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LOS DIENTES DE LECHE SON LOS PRIMEROS DIENTES QUE TENEMOS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "SE AFLOJAN, SE CAEN Y EN SU LUGAR SALE UN DIENTE NUEVO.",
+         "CRECER TAMBIÉN ES APRENDER A HACER COSAS NUEVAS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "LO QUE CAMBIA",
+        "items": [
+         {
+          "nombre": "EL DIENTE DE SOFI",
+          "inicio": "LEEMOS LO QUE LE PASÓ A SOFI.",
+          "texto": "A SOFI {{SE LE MOVÍA UN DIENTE|ERA UN DIENTE DE LECHE.}}. UN DÍA {{SE CAYÓ|ES NORMAL: LES PASA A TODOS LOS CHICOS.}}. DESPUÉS {{SALIÓ UNO NUEVO|EL DIENTE NUEVO ES MÁS GRANDE Y TIENE QUE DURAR TODA LA VIDA.}}.",
+          "cierre": "SE MUEVE, SE CAE Y SALE UNO NUEVO.",
+          "cierre_txt": "ASÍ CAMBIAN LOS DIENTES CUANDO CRECEMOS."
+         },
+         {
+          "nombre": "AHORA PUEDO",
+          "inicio": "TOMI COMPARA EL JARDÍN CON AHORA.",
+          "texto": "EN EL JARDÍN TOMI NO SABÍA LEER. AHORA {{LEE SU NOMBRE|APRENDIÓ ALGO NUEVO.}} Y {{SE ATA LAS ZAPATILLAS|SUS MANOS SON MÁS HÁBILES.}}.",
+          "cierre": "CRECER ES CAMBIAR EL CUERPO Y APRENDER.",
+          "cierre_txt": "CADA AÑO PODEMOS HACER COSAS NUEVAS."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "LEÉ Y ELEGÍ LA RESPUESTA.",
+        "items": [
+         {
+          "cons": "A TOMI SE LE MUEVE UN DIENTE DE LECHE. ¿QUÉ VA A PASAR?",
+          "ops": [
+           "SE VA A CAER Y SALDRÁ OTRO",
+           "SE VA A QUEDAR ASÍ PARA SIEMPRE",
+           "SE VA A PONER DE COLOR AZUL"
+          ],
+          "bien": "¡SÍ! SE CAE Y SALE UNO NUEVO.",
+          "ayuda": "LOS DIENTES DE LECHE SE CAEN."
+         },
+         {
+          "cons": "LAS ZAPATILLAS DEL JARDÍN TE QUEDAN CHICAS. ¿POR QUÉ?",
+          "ops": [
+           "PORQUE CRECIERON MIS PIES",
+           "PORQUE SE ACHICARON SOLAS",
+           "PORQUE LAS LAVÉ CON AGUA"
+          ],
+          "bien": "¡SÍ! TUS PIES CRECIERON.",
+          "ayuda": "PENSÁ EN TU CUERPO: ¿QUÉ CAMBIÓ?"
+         },
+         {
+          "cons": "¿QUÉ SON LOS DIENTES DE LECHE?",
+          "ops": [
+           "LOS PRIMEROS DIENTES",
+           "LOS DIENTES DE LA VACA",
+           "LOS QUE NUNCA SE CAEN"
+          ],
+          "bien": "¡SÍ! LOS PRIMEROS, Y SE CAEN.",
+          "ayuda": "SON LOS QUE TENEMOS DE CHIQUITOS."
+         },
+         {
+          "cons": "ANA CRECE MÁS DESPACIO QUE SU AMIGA. ¿ESTÁ BIEN?",
+          "ops": [
+           "SÍ: CADA UNO A SU RITMO",
+           "NO: TODOS CRECEN IGUALITO",
+           "NO: ANA YA NO VA A CRECER"
+          ],
+          "bien": "¡SÍ! CADA CHICO CRECE A SU RITMO.",
+          "ayuda": "¿TODOS CRECEMOS IGUAL?"
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "CRECER",
+      "definicion": "ES HACERSE MÁS GRANDE Y CAMBIAR DESDE QUE NACEMOS.",
+      "ejemplo": "LOS PIES CRECEN Y LAS ZAPATILLAS QUEDAN CHICAS"
+     },
+     {
+      "concepto": "DIENTES DE LECHE",
+      "definicion": "SON LOS PRIMEROS DIENTES: SE CAEN Y SALEN OTROS NUEVOS.",
+      "ejemplo": "A SOFI SE LE CAYÓ UNO"
+     }
+    ]
    }
   },
   "3": {
@@ -542,6 +741,105 @@
      "EL JABÓN.",
      "EL JABÓN."
     ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LOS MICROBIOS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LOS MICROBIOS SON SERES VIVOS TAN CHIQUITOS QUE NO SE VEN."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "ALGUNOS NOS ENFERMAN, Y LAS MANOS LOS LLEVAN A LA BOCA.",
+         "POR ESO NOS LAVAMOS LAS MANOS CON AGUA Y JABÓN, ANTES DE COMER Y DESPUÉS DEL BAÑO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "LAS MANOS DE TOMI",
+        "items": [
+         {
+          "nombre": "UNA TARDE DE TOMI",
+          "inicio": "SEGUIMOS LAS MANOS DE TOMI.",
+          "texto": "TOMI {{JUGÓ EN LA PLAZA|SUS MANOS JUNTARON MICROBIOS, AUNQUE NO SE VEN.}}. DESPUÉS {{SE LAVÓ LAS MANOS|CON AGUA Y JABÓN SE VAN LOS MICROBIOS.}} Y RECIÉN AHÍ {{COMIÓ SU MERIENDA|CON LAS MANOS LIMPIAS, LOS MICROBIOS NO LLEGAN A LA BOCA.}}.",
+          "cierre": "PRIMERO ME LAVO, DESPUÉS COMO.",
+          "cierre_txt": "ASÍ NOS CUIDAMOS DE LOS MICROBIOS."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_x",
+       "p": {
+        "consigna": "LEÉ Y ELEGÍ LA PALABRA QUE VA.",
+        "items": [
+         {
+          "texto": "🍽️ ANTES DE [[COMER/DORMIR/CANTAR]] ME LAVO LAS MANOS.",
+          "bien": "¡SÍ! ANTES DE COMER.",
+          "ayuda": "¿CUÁNDO LLEVAMOS LAS MANOS A LA BOCA?"
+         },
+         {
+          "texto": "🦠 LOS MICROBIOS SON TAN CHIQUITOS QUE [[NO SE VEN/SE VEN MUCHO/HACEN RUIDO]].",
+          "bien": "¡SÍ! NO SE VEN.",
+          "ayuda": "¿PODEMOS VER LOS MICROBIOS?"
+         },
+         {
+          "texto": "🚽 DESPUÉS DE IR AL [[BAÑO/CINE/PATIO]] ME LAVO LAS MANOS.",
+          "bien": "¡SÍ! DESPUÉS DEL BAÑO.",
+          "ayuda": "PENSÁ DÓNDE HAY MÁS MICROBIOS."
+         },
+         {
+          "texto": "🧼 PARA SACAR LOS MICROBIOS USO AGUA Y [[JABÓN/AZÚCAR/ARENA]].",
+          "bien": "¡SÍ! AGUA Y JABÓN.",
+          "ayuda": "¿QUÉ HACE ESPUMA Y LIMPIA?"
+         }
+        ]
+       }
+      }
+     },
+     {
+      "titulo": "LOS CINCO PASOS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA LAVARNOS BIEN LAS MANOS SEGUIMOS CINCO PASOS EN ORDEN."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "MOJAR, JABÓN, FROTAR CONTANDO HASTA 20, ENJUAGAR Y SECAR.",
+         "SOLO CON AGUA NO ALCANZA, Y HAY QUE FROTAR ENTRE LOS DEDOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "lavado",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "lavado_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "MICROBIOS",
+      "definicion": "SON SERES VIVOS MUY CHIQUITOS QUE NO SE VEN Y PUEDEN ENFERMARNOS.",
+      "ejemplo": "ESTÁN EN LAS MANOS SUCIAS"
+     },
+     {
+      "concepto": "LAVARSE LAS MANOS",
+      "definicion": "SON CINCO PASOS: MOJAR, JABÓN, FROTAR, ENJUAGAR Y SECAR.",
+      "ejemplo": "ANTES DE COMER Y DESPUÉS DEL BAÑO"
+     }
+    ]
    }
   },
   "4": {
@@ -702,199 +1000,454 @@
      "BRAZO.",
      "TOMI."
     ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "OBSERVAR Y REGISTRAR",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "OBSERVAR ES MIRAR CON MUCHA ATENCIÓN, USANDO LOS SENTIDOS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "REGISTRAR ES ANOTAR O DIBUJAR LO QUE OBSERVAMOS, PARA NO OLVIDARLO.",
+         "ANOTAMOS LO QUE VEMOS, NO LO QUE IMAGINAMOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "registro",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "registro_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "MEDIR Y COMPARAR",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA MEDIR, CONTAMOS CUÁNTOS CUADRADITOS IGUALES OCUPA ALGO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "SIEMPRE USAMOS LA MISMA FORMA DE MEDIR, ASÍ PODEMOS COMPARAR.",
+         "LA TIRA QUE TIENE MÁS CUADRADITOS ES LA MÁS LARGA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "medir",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "medir_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "REGISTRO",
+      "definicion": "ES LO QUE ANOTAMOS O DIBUJAMOS DESPUÉS DE OBSERVAR CON ATENCIÓN.",
+      "ejemplo": "MANO: 5 DEDOS"
+     },
+     {
+      "concepto": "COMPARAR",
+      "definicion": "ES VER QUÉ ES MÁS LARGO CONTANDO LOS CUADRADITOS DE CADA TIRA.",
+      "ejemplo": "PIE 7 Y MANO 4: EL PIE ES MÁS LARGO"
+     }
+    ]
    }
   }
  },
  "act": {
   "1": [
    {
-    "t": "multiple_choice",
-    "p": "¿PARA QUÉ SIRVEN LAS OREJAS?",
-    "o": [
-     "PARA OÍR",
-     "PARA VER",
-     "PARA OLER"
-    ],
-    "r": {
-     "correcta": "PARA OÍR"
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA SENTIDO CON LA PARTE DEL CUERPO QUE LO USA.",
+    "o": {
+     "izquierda": [
+      "VISTA",
+      "OÍDO",
+      "OLFATO",
+      "GUSTO"
+     ],
+     "derecha": [
+      "OJOS",
+      "OÍDOS",
+      "NARIZ",
+      "LENGUA"
+     ]
     },
-    "e": "CON LAS OREJAS OÍMOS.",
+    "r": {
+     "pares": {
+      "VISTA": "OJOS",
+      "OÍDO": "OÍDOS",
+      "OLFATO": "NARIZ",
+      "GUSTO": "LENGUA"
+     }
+    },
+    "e": "VISTA-OJOS, OÍDO-OÍDOS, OLFATO-NARIZ, GUSTO-LENGUA.",
     "n": "recordar"
    },
    {
+    "t": "classify",
+    "p": "[[esquema]] UBICÁ CADA PARTE EN SU GRUPO.",
+    "o": {
+     "elementos": [
+      "NARIZ",
+      "PANZA",
+      "PIERNA",
+      "BRAZO",
+      "ESPALDA",
+      "OJOS"
+     ],
+     "categorias": [
+      "CABEZA",
+      "TRONCO",
+      "EXTREMIDADES"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "NARIZ": "CABEZA",
+      "OJOS": "CABEZA",
+      "PANZA": "TRONCO",
+      "ESPALDA": "TRONCO",
+      "PIERNA": "EXTREMIDADES",
+      "BRAZO": "EXTREMIDADES"
+     }
+    },
+    "e": "NARIZ Y OJOS EN LA CABEZA; PANZA Y ESPALDA EN EL TRONCO; BRAZO Y PIERNA SON EXTREMIDADES.",
+    "n": "analizar"
+   },
+   {
     "t": "multiple_choice",
-    "p": "¿CON QUÉ SENTÍS EL OLOR DE UNA FLOR?",
+    "p": "¿CON QUÉ SENTIDO DESCUBRÍS QUE EL HIELO ESTÁ FRÍO?",
     "o": [
-     "CON LA NARIZ",
-     "CON LOS OJOS",
-     "CON LAS OREJAS"
+     "TACTO",
+     "VISTA",
+     "OÍDO"
     ],
     "r": {
-     "correcta": "CON LA NARIZ"
+     "correcta": "TACTO"
     },
-    "e": "LA NARIZ HUELE.",
+    "e": "CON LA PIEL SENTIMOS LO FRÍO: ES EL TACTO.",
     "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE LOS BRAZOS SON PARTE DEL TRONCO. ¿ES ASÍ?",
+    "o": [
+     "NO: SON EXTREMIDADES",
+     "SÍ: SON DEL TRONCO",
+     "NO: SON DE LA CABEZA"
+    ],
+    "r": {
+     "correcta": "NO: SON EXTREMIDADES"
+    },
+    "e": "LOS BRAZOS Y LAS PIERNAS SON EXTREMIDADES.",
+    "n": "error"
    }
   ],
   "2": [
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ LES PASA A LOS DIENTES DE LECHE?",
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ CÓMO CRECEMOS Y CAMBIAMOS.",
     "o": [
-     "SE CAEN Y SALEN OTROS",
-     "SE PONEN AZULES",
-     "CRECEN SIN PARAR"
+     "NIÑEZ",
+     "BEBÉ",
+     "VEJEZ",
+     "ADULTEZ",
+     "ADOLESCENCIA"
     ],
     "r": {
-     "correcta": "SE CAEN Y SALEN OTROS"
+     "orden": [
+      "BEBÉ",
+      "NIÑEZ",
+      "ADOLESCENCIA",
+      "ADULTEZ",
+      "VEJEZ"
+     ]
     },
-    "e": "SALEN DIENTES NUEVOS.",
-    "n": "recordar"
+    "e": "BEBÉ, NIÑEZ, ADOLESCENCIA, ADULTEZ Y VEJEZ.",
+    "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "LAS ZAPATILLAS DEL JARDÍN TE QUEDAN CHICAS. ¿POR QUÉ?",
+    "p": "[[comparar]] DOS CHICOS EXPLICAN QUÉ PASA CON LOS DIENTES DE LECHE. ¿QUIÉN TIENE RAZÓN?",
     "o": [
-     "CRECIERON TUS PIES",
-     "SE ACHICARON SOLAS",
-     "LAS LAVASTE"
+     "SE CAEN Y SALEN OTROS NUEVOS",
+     "NO SE CAEN NUNCA, SOLO CRECEN"
     ],
     "r": {
-     "correcta": "CRECIERON TUS PIES"
+     "correcta": "SE CAEN Y SALEN OTROS NUEVOS"
     },
-    "e": "CRECISTE.",
+    "e": "LOS DIENTES DE LECHE SE CAEN Y SALEN NUEVOS.",
     "n": "analizar"
+   },
+   {
+    "t": "multi_select",
+    "p": "TOCÁ LAS COSAS QUE VOS YA PODÉS HACER Y UN BEBÉ TODAVÍA NO.",
+    "o": [
+     "CAMINAR",
+     "LEER TU NOMBRE",
+     "TOMAR LECHE",
+     "ATARTE LAS ZAPATILLAS",
+     "LLORAR"
+    ],
+    "r": {
+     "correctas": [
+      "CAMINAR",
+      "LEER TU NOMBRE",
+      "ATARTE LAS ZAPATILLAS"
+     ]
+    },
+    "e": "CRECER ES TAMBIÉN APRENDER COSAS NUEVAS.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "ANA DICE QUE TODOS LOS CHICOS DE PRIMER GRADO MIDEN LO MISMO. ¿ES ASÍ?",
+    "o": [
+     "NO: CADA UNO CRECE A SU RITMO",
+     "SÍ: TODOS MIDEN EXACTAMENTE IGUAL",
+     "SÍ: EN PRIMER GRADO NADIE CRECE"
+    ],
+    "r": {
+     "correcta": "NO: CADA UNO CRECE A SU RITMO"
+    },
+    "e": "CADA CHICO CRECE A SU RITMO.",
+    "n": "error"
    }
   ],
   "3": [
    {
-    "t": "ordering",
-    "p": "ORDENÁ LOS PASOS.",
-    "o": [
-     "SECAR",
-     "MOJAR",
-     "ENJUAGAR",
-     "JABÓN Y FROTAR"
-    ],
+    "t": "fill_blank",
+    "p": "[[secuencia]] COMPLETÁ EL PASO QUE FALTA: MOJAR → JABÓN → ___ → ENJUAGAR → SECAR",
+    "o": {},
     "r": {
-     "orden": [
-      "MOJAR",
-      "JABÓN Y FROTAR",
-      "ENJUAGAR",
-      "SECAR"
+     "huecos": [
+      [
+       "FROTAR",
+       "frotar",
+       "Frotar"
+      ]
      ]
     },
-    "e": "MOJAR, JABÓN Y FROTAR, ENJUAGAR, SECAR.",
+    "e": "MOJAR, JABÓN, FROTAR, ENJUAGAR Y SECAR.",
     "n": "aplicar"
    },
    {
+    "t": "tap_text",
+    "p": "[[error]] SOFI ANOTÓ CÓMO SE LAVÓ LAS MANOS. TOCÁ EL PASO QUE ESTÁ MAL.",
+    "o": {
+     "segmentos": [
+      "MOJÉ LAS MANOS",
+      "ME PUSE JABÓN",
+      "FROTÉ CONTANDO HASTA 3",
+      "ENJUAGUÉ Y SEQUÉ"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "HAY QUE FROTAR CONTANDO HASTA 20.",
+    "n": "error"
+   },
+   {
     "t": "multiple_choice",
-    "p": "TOMI SE LAVÓ SOLO CON AGUA. ¿QUÉ LE FALTÓ?",
+    "p": "¿POR QUÉ NOS LAVAMOS LAS MANOS ANTES DE COMER?",
     "o": [
-     "EL JABÓN",
-     "UNA TOALLA ROJA",
-     "NADA"
+     "PARA SACAR LOS MICROBIOS",
+     "PARA QUE LA COMIDA SEA MÁS RICA",
+     "PARA TENER LAS MANOS FRÍAS"
     ],
     "r": {
-     "correcta": "EL JABÓN"
+     "correcta": "PARA SACAR LOS MICROBIOS"
     },
-    "e": "SOLO CON AGUA NO ALCANZA.",
-    "n": "error"
+    "e": "ASÍ LOS MICROBIOS NO LLEGAN A LA BOCA.",
+    "n": "analizar"
+   },
+   {
+    "t": "multi_select",
+    "p": "TOCÁ LOS MOMENTOS EN QUE TE LAVÁS LAS MANOS.",
+    "o": [
+     "ANTES DE COMER",
+     "DESPUÉS DE IR AL BAÑO",
+     "AL VOLVER DE JUGAR",
+     "MIENTRAS DORMÍS"
+    ],
+    "r": {
+     "correctas": [
+      "ANTES DE COMER",
+      "DESPUÉS DE IR AL BAÑO",
+      "AL VOLVER DE JUGAR"
+     ]
+    },
+    "e": "ANTES DE COMER, DESPUÉS DEL BAÑO Y AL VOLVER DE JUGAR.",
+    "n": "aplicar"
    }
   ],
   "4": [
    {
-    "t": "short_answer",
-    "p": "SOFI CONTÓ LOS DEDOS DE SU MANO. ¿QUÉ ANOTÓ?",
+    "t": "numeric",
+    "p": "[[problema]] TOMI APOYÓ EL PIE EN UN PAPEL CUADRICULADO Y OCUPÓ 7 CUADRADITOS. SU MANO OCUPÓ 4. ¿CUÁNTOS CUADRADITOS MÁS MIDE EL PIE?",
     "o": {},
     "r": {
      "acepta": [
-      "5",
-      "cinco",
-      "CINCO",
-      "Cinco",
-      "5 DEDOS",
-      "5 dedos"
+      3
      ]
     },
-    "e": "5 DEDOS.",
+    "e": "7 MENOS 4 ES 3.",
     "n": "aplicar"
    },
    {
+    "t": "classify",
+    "p": "[[esquema]] ¿ES ALGO QUE SE OBSERVA O ALGO QUE SE IMAGINA?",
+    "o": {
+     "elementos": [
+      "MI MANO TIENE 5 DEDOS",
+      "TENGO 2 OJOS",
+      "MI MANO ES MÁGICA",
+      "MI PIE VUELA"
+     ],
+     "categorias": [
+      "SE OBSERVA",
+      "SE IMAGINA"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "MI MANO TIENE 5 DEDOS": "SE OBSERVA",
+      "TENGO 2 OJOS": "SE OBSERVA",
+      "MI MANO ES MÁGICA": "SE IMAGINA",
+      "MI PIE VUELA": "SE IMAGINA"
+     }
+    },
+    "e": "EN EL REGISTRO VA LO QUE OBSERVAMOS.",
+    "n": "analizar"
+   },
+   {
     "t": "multiple_choice",
-    "p": "¿QUÉ ES REGISTRAR?",
+    "p": "EN EL REGISTRO DICE: MANO DE SOFI, 3 CUADRADITOS; MANO DE TOMI, 4. ¿QUIÉN TIENE LA MANO MÁS LARGA?",
     "o": [
-     "ANOTAR LO QUE OBSERVO",
-     "INVENTAR UN CUENTO",
-     "BORRAR TODO"
+     "TOMI",
+     "SOFI",
+     "MIDEN IGUAL"
     ],
     "r": {
-     "correcta": "ANOTAR LO QUE OBSERVO"
+     "correcta": "TOMI"
     },
-    "e": "ANOTAR O DIBUJAR.",
-    "n": "recordar"
+    "e": "4 ES MÁS QUE 3.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] SOFI REGISTRA SU MANO. COMPLETÁ EL PASO QUE FALTA: MIRO MI MANO → CUENTO LOS DEDOS → ___ EN LA TABLA",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "ANOTO",
+       "anoto",
+       "Anoto",
+       "LO ANOTO",
+       "lo anoto",
+       "Lo anoto"
+      ]
+     ]
+    },
+    "e": "OBSERVO, CUENTO Y ANOTO: ESO ES REGISTRAR.",
+    "n": "aplicar"
    }
   ],
   "5": [
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CON QUÉ VEMOS?",
+    "p": "[[escape]] ¿CON QUÉ SENTIDO ESCUCHÁS LA MÚSICA?",
     "o": [
-     "CON LOS OJOS",
-     "CON LA NARIZ",
-     "CON LAS MANOS"
+     "OÍDO",
+     "GUSTO",
+     "OLFATO"
     ],
     "r": {
-     "correcta": "CON LOS OJOS"
+     "correcta": "OÍDO"
     },
-    "e": "LOS OJOS VEN.",
-    "tiempo": 30,
+    "e": "CON LOS OÍDOS ESCUCHAMOS.",
     "n": "recordar"
    },
    {
-    "t": "short_answer",
-    "p": "RELÁMPAGO. ¿HASTA QUÉ NÚMERO FROTÁS LAS MANOS?",
-    "o": {},
+    "t": "fill_blank",
+    "p": "[[crucigrama:3,5,v,4;0,2,v,5;3,0,h,6]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) CON ELLOS VEMOS 👁️ ___ 2) SACA LOS MICROBIOS 🧼 ___ 3) LA PARTE DEL MEDIO DEL CUERPO ___",
+    "o": [],
     "r": {
-     "acepta": [
-      "20",
-      "veinte",
-      "VEINTE"
+     "huecos": [
+      [
+       "OJOS",
+       "ojos"
+      ],
+      [
+       "JABON",
+       "jabon"
+      ],
+      [
+       "TRONCO",
+       "tronco"
+      ]
      ]
     },
-    "e": "HASTA 20.",
-    "tiempo": 30,
+    "e": "OJOS, JABÓN Y TRONCO.",
     "n": "recordar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CUÁNDO TE LAVÁS LAS MANOS?",
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ LOS PASOS PARA LAVARTE LAS MANOS.",
     "o": [
-     "ANTES DE COMER",
-     "AL DORMIR",
-     "AL MIRAR LA TELE"
+     "SECAR",
+     "MOJAR",
+     "ENJUAGAR",
+     "JABÓN",
+     "FROTAR"
     ],
     "r": {
-     "correcta": "ANTES DE COMER"
+     "orden": [
+      "MOJAR",
+      "JABÓN",
+      "FROTAR",
+      "ENJUAGAR",
+      "SECAR"
+     ]
     },
-    "e": "ANTES DE COMER.",
-    "tiempo": 30,
+    "e": "MOJAR, JABÓN, FROTAR, ENJUAGAR Y SECAR.",
     "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. BRAZOS Y PIERNAS SON…",
-    "o": [
-     "EXTREMIDADES",
-     "SENTIDOS",
-     "DIENTES"
-    ],
+    "t": "short_answer",
+    "p": "TOMI MIDIÓ: MANO 4, PIE 7 Y BRAZO 15 CUADRADITOS. ESCRIBÍ CUÁL ES LA PARTE MÁS LARGA.",
+    "o": {},
     "r": {
-     "correcta": "EXTREMIDADES"
+     "acepta": [
+      "BRAZO",
+      "brazo",
+      "Brazo",
+      "EL BRAZO",
+      "el brazo",
+      "El brazo"
+     ]
     },
-    "e": "EXTREMIDADES.",
-    "tiempo": 30,
-    "n": "recordar"
+    "e": "EL BRAZO: 15 ES EL NÚMERO MÁS GRANDE.",
+    "n": "analizar"
    }
   ]
  },
@@ -906,30 +1459,41 @@
     "p": "¿CUÁLES SON LAS PARTES GRANDES DEL CUERPO?",
     "o": [
      "CABEZA, TRONCO Y EXTREMIDADES",
-     "OJOS, NARIZ Y BOCA",
-     "MANOS Y PIES"
+     "OJOS, NARIZ, BOCA, OREJAS Y PELO",
+     "MANOS, PIES, DEDOS, UÑAS Y RODILLAS"
     ],
     "r": {
      "correcta": "CABEZA, TRONCO Y EXTREMIDADES"
     },
-    "e": "LAS TRES PARTES.",
+    "e": "LAS TRES PARTES GRANDES.",
     "n": "recordar"
    }
   ],
   [
    1,
    {
-    "t": "multiple_choice",
-    "p": "¿CON QUÉ SENTIDO PROBÁS SI LA SOPA ESTÁ RICA?",
-    "o": [
-     "CON LA LENGUA",
-     "CON LOS OJOS",
-     "CON LAS OREJAS"
-    ],
-    "r": {
-     "correcta": "CON LA LENGUA"
+    "t": "matching",
+    "p": "UNÍ CADA SENTIDO CON LO QUE DESCUBRE.",
+    "o": {
+     "izquierda": [
+      "GUSTO",
+      "OLFATO",
+      "TACTO"
+     ],
+     "derecha": [
+      "LO DULCE DE UN CARAMELO",
+      "EL OLOR DE UNA FLOR",
+      "LO SUAVE DE UN GATITO"
+     ]
     },
-    "e": "LA LENGUA PRUEBA.",
+    "r": {
+     "pares": {
+      "GUSTO": "LO DULCE DE UN CARAMELO",
+      "OLFATO": "EL OLOR DE UNA FLOR",
+      "TACTO": "LO SUAVE DE UN GATITO"
+     }
+    },
+    "e": "GUSTO-DULCE, OLFATO-OLOR, TACTO-SUAVE.",
     "n": "aplicar"
    }
   ],
@@ -937,54 +1501,57 @@
    1,
    {
     "t": "short_answer",
-    "p": "¿PARA QUÉ SIRVEN LOS OJOS?",
+    "p": "¿CON QUÉ PARTE DEL CUERPO AGARRÁS UNA PELOTA?",
     "o": {},
     "r": {
      "acepta": [
-      "VER",
-      "ver",
-      "Ver",
-      "PARA VER",
-      "para ver",
-      "Para ver",
-      "MIRAR",
-      "mirar",
-      "Mirar",
-      "PARA MIRAR",
-      "para mirar",
-      "Para mirar"
+      "MANOS",
+      "manos",
+      "Manos",
+      "LAS MANOS",
+      "las manos",
+      "Las manos",
+      "MANO",
+      "mano",
+      "Mano"
      ]
     },
-    "e": "PARA VER.",
-    "n": "recordar"
+    "e": "CON LAS MANOS.",
+    "n": "aplicar"
    }
   ],
   [
    2,
    {
-    "t": "multiple_choice",
-    "p": "DESDE EL JARDÍN, TU CUERPO…",
+    "t": "ordering",
+    "p": "ORDENÁ DE MÁS CHICO A MÁS GRANDE.",
     "o": [
-     "CRECIÓ",
-     "SE ACHICÓ",
-     "NO CAMBIÓ"
+     "ADULTEZ",
+     "BEBÉ",
+     "ADOLESCENCIA",
+     "NIÑEZ"
     ],
     "r": {
-     "correcta": "CRECIÓ"
+     "orden": [
+      "BEBÉ",
+      "NIÑEZ",
+      "ADOLESCENCIA",
+      "ADULTEZ"
+     ]
     },
-    "e": "CRECISTE.",
-    "n": "recordar"
+    "e": "BEBÉ, NIÑEZ, ADOLESCENCIA Y ADULTEZ.",
+    "n": "aplicar"
    }
   ],
   [
    2,
    {
     "t": "multiple_choice",
-    "p": "A SOFI SE LE MUEVE UN DIENTE. ¿QUÉ VA A PASAR?",
+    "p": "A SOFI SE LE MUEVE UN DIENTE DE LECHE. ¿QUÉ VA A PASAR?",
     "o": [
      "SE CAE Y SALE OTRO",
-     "SE QUEDA ASÍ",
-     "SE PONE GRANDE"
+     "SE QUEDA ASÍ SIEMPRE",
+     "SE PONE MÁS CHIQUITO"
     ],
     "r": {
      "correcta": "SE CAE Y SALE OTRO"
@@ -1000,8 +1567,8 @@
     "p": "TOMI DICE QUE TODOS CRECEN IGUAL DE RÁPIDO. ¿ES ASÍ?",
     "o": [
      "NO: CADA UNO A SU RITMO",
-     "SÍ: TODOS IGUAL",
-     "SÍ: SOLO LOS VARONES"
+     "SÍ: TODOS CRECEN IGUALITO",
+     "SÍ: CRECEN SOLO LOS GRANDES"
     ],
     "r": {
      "correcta": "NO: CADA UNO A SU RITMO"
@@ -1013,54 +1580,31 @@
   [
    3,
    {
-    "t": "ordering",
-    "p": "ORDENÁ LOS PASOS PARA LAVARTE LAS MANOS.",
-    "o": [
-     "ENJUAGAR",
-     "SECAR",
-     "MOJAR",
-     "JABÓN Y FROTAR"
-    ],
+    "t": "fill_blank",
+    "p": "COMPLETÁ: MOJAR → JABÓN → FROTAR → ___ → SECAR",
+    "o": {},
     "r": {
-     "orden": [
-      "MOJAR",
-      "JABÓN Y FROTAR",
-      "ENJUAGAR",
-      "SECAR"
+     "huecos": [
+      [
+       "ENJUAGAR",
+       "enjuagar",
+       "Enjuagar"
+      ]
      ]
     },
-    "e": "EN ORDEN.",
+    "e": "FALTA ENJUAGAR.",
     "n": "aplicar"
    }
   ],
   [
    3,
    {
-    "t": "multiple_choice",
-    "p": "¿POR QUÉ NOS LAVAMOS LAS MANOS?",
-    "o": [
-     "PARA SACAR LOS MICROBIOS",
-     "PARA QUE CREZCAN",
-     "PARA PINTARLAS"
-    ],
-    "r": {
-     "correcta": "PARA SACAR LOS MICROBIOS"
-    },
-    "e": "ALGUNOS NOS ENFERMAN.",
-    "n": "analizar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "short_answer",
-    "p": "¿HASTA QUÉ NÚMERO CONTÁS MIENTRAS FROTÁS?",
+    "t": "numeric",
+    "p": "¿HASTA QUÉ NÚMERO CONTÁS MIENTRAS FROTÁS LAS MANOS?",
     "o": {},
     "r": {
      "acepta": [
-      "20",
-      "veinte",
-      "VEINTE"
+      20
      ]
     },
     "e": "HASTA 20.",
@@ -1071,68 +1615,78 @@
    3,
    {
     "t": "multiple_choice",
-    "p": "¿CUÁNDO HAY QUE LAVARSE LAS MANOS?",
+    "p": "LUCAS SE LAVÓ LAS MANOS SOLO CON AGUA. ¿QUÉ LE FALTÓ?",
     "o": [
-     "DESPUÉS DEL BAÑO",
-     "ANTES DE DORMIR LA SIESTA",
-     "AL CANTAR"
+     "EL JABÓN",
+     "UNA TOALLA ROJA",
+     "UN VASO DE AGUA"
     ],
     "r": {
-     "correcta": "DESPUÉS DEL BAÑO"
+     "correcta": "EL JABÓN"
     },
-    "e": "DESPUÉS DEL BAÑO.",
-    "n": "aplicar"
+    "e": "SOLO CON AGUA NO ALCANZA.",
+    "n": "error"
    }
   ],
   [
    4,
    {
-    "t": "multiple_choice",
-    "p": "OBSERVAR ES…",
-    "o": [
-     "MIRAR CON ATENCIÓN",
-     "CERRAR LOS OJOS",
-     "CORRER RÁPIDO"
-    ],
-    "r": {
-     "correcta": "MIRAR CON ATENCIÓN"
+    "t": "classify",
+    "p": "¿SE OBSERVA O SE IMAGINA?",
+    "o": {
+     "elementos": [
+      "MI MANO TIENE 5 DEDOS",
+      "MI PERRO HABLA INGLÉS",
+      "TENGO 2 OREJAS",
+      "MI ZAPATILLA VUELA"
+     ],
+     "categorias": [
+      "SE OBSERVA",
+      "SE IMAGINA"
+     ]
     },
-    "e": "CON LOS SENTIDOS.",
-    "n": "recordar"
+    "r": {
+     "categorias": {
+      "MI MANO TIENE 5 DEDOS": "SE OBSERVA",
+      "TENGO 2 OREJAS": "SE OBSERVA",
+      "MI PERRO HABLA INGLÉS": "SE IMAGINA",
+      "MI ZAPATILLA VUELA": "SE IMAGINA"
+     }
+    },
+    "e": "EN EL REGISTRO VA LO QUE SE OBSERVA.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "numeric",
+    "p": "LA MANO DE ANA MIDE 3 CUADRADITOS Y SU PIE MIDE 6. ¿CUÁNTOS CUADRADITOS MÁS MIDE EL PIE?",
+    "o": {},
+    "r": {
+     "acepta": [
+      3
+     ]
+    },
+    "e": "6 MENOS 3 ES 3.",
+    "n": "aplicar"
    }
   ],
   [
    4,
    {
     "t": "short_answer",
-    "p": "EN EL REGISTRO DE TOMI, ¿CUÁNTO MIDE SU MANO? (MANO: 5, PIE: 7)",
+    "p": "LA MANO DE SOFI MIDE 3 CUADRADITOS Y LA DE TOMI, 4. ¿QUIÉN TIENE LA MANO MÁS LARGA?",
     "o": {},
     "r": {
      "acepta": [
-      "5",
-      "cinco",
-      "CINCO"
+      "TOMI",
+      "tomi",
+      "Tomi"
      ]
     },
-    "e": "5 CUADRADITOS.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "multiple_choice",
-    "p": "SOFI ANOTÓ: MI MANO TIENE 7 DEDOS. ¿QUÉ PASÓ?",
-    "o": [
-     "CONTÓ MAL: SON 5",
-     "ESTÁ BIEN",
-     "LE FALTAN DEDOS"
-    ],
-    "r": {
-     "correcta": "CONTÓ MAL: SON 5"
-    },
-    "e": "HAY QUE ANOTAR LO QUE SE VE.",
-    "n": "error"
+    "e": "TOMI: 4 ES MÁS QUE 3.",
+    "n": "analizar"
    }
   ]
  ]
