@@ -15,11 +15,11 @@
    "mensajes": [
     {
      "yo": false,
-     "txt": "Sofi, ¿me ordenás la lista del grado? 📋"
+     "txt": "SOFI, ¿ME ORDENÁS LA LISTA DEL GRADO? 📋"
     },
     {
      "yo": true,
-     "txt": "¡Sí! Por la primera letra"
+     "txt": "¡SÍ! POR LA PRIMERA LETRA"
     }
    ],
    "titulo": "ORDENAR",
@@ -36,21 +36,21 @@
    "pasos": [
     {
      "txt": "TOMI · ANA · SOFI · BETO",
-     "nota": "sin orden"
+     "nota": "SIN ORDEN"
     },
     {
      "txt": "ANA · BETO · …",
-     "nota": "primero la de avión y la de barco"
+     "nota": "PRIMERO A, DESPUÉS B"
     },
     {
      "txt": "ANA · BETO · SOFI · TOMI",
-     "nota": "¡en orden!"
+     "nota": "¡EN ORDEN!"
     }
    ],
    "voz": [
     "La lista está desordenada.",
-    "Primero *Ana*, la de avión. Después *Beto*, la de barco.",
-    "Después *Sofi* y *Tomi*. ¡En orden!"
+    "Primero *Ana*: empieza con a. Después *Beto*: b…",
+    "Después *Sofi*: ssss… y *Tomi*: t… ¡En orden!"
    ]
   },
   {
@@ -61,11 +61,11 @@
    },
    "preguntas": [
     {
-     "p": "CARLA o PEPE, ¿quién va primero?",
+     "p": "CARLA O PEPE, ¿QUIÉN VA PRIMERO?",
      "r": "CARLA"
     },
     {
-     "p": "LUZ o DANI, ¿quién va primero?",
+     "p": "LUZ O DANI, ¿QUIÉN VA PRIMERO?",
      "r": "DANI"
     }
    ],
@@ -79,7 +79,7 @@
   {
    "t": "consejo",
    "titulo": "MIRÁ EL ABECEDARIO",
-   "texto": "Si dudás, buscá las letras",
+   "texto": "SI DUDÁS, BUSCÁ LAS LETRAS",
    "emoji": "✏️",
    "voz": [
     "Truco: si dudás, mirá el *abecedario*."
@@ -89,13 +89,14 @@
    "t": "errores",
    "items": [
     {
-     "mal": "MATEO antes que DANI",
-     "bien": "DANI antes que MATEO"
+     "mal": "MATEO ANTES QUE DANI",
+     "bien": "DANI ANTES QUE MATEO"
     }
    ],
    "voz": [
     "Cuidado con este error.",
-    "La de *dedo* va antes: primero *Dani*."
+    "d… como en *dedo* va antes que mmmm.",
+    "Primero *Dani*."
    ]
   },
   {
@@ -103,15 +104,15 @@
    "items": [
     [
      "MIRAR",
-     "la primera letra"
+     "LA PRIMERA LETRA"
     ],
     [
      "BUSCAR",
-     "en el abecedario"
+     "EN EL ABECEDARIO"
     ],
     [
      "ORDENAR",
-     "la que va antes"
+     "LA QUE VA ANTES"
     ]
    ],
    "fin": {
