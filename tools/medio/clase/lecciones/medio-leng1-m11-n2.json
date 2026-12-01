@@ -9,25 +9,38 @@
   {
    "t": "noticia",
    "cinta": "LA GRANJA",
-   "titular": "¡Empezó a llover!",
-   "bajada": "Y apareció un ñandú",
+   "titular": "¡EMPEZÓ A LLOVER!",
+   "bajada": "Y APARECIÓ UN ÑANDÚ",
    "emoji": "🌧️",
    "titulo": "DOS LETRAS",
-   "sub": "nuevas",
+   "sub": "de a una",
    "voz": [
     "¡Noticia en la granja: empezó a *llover*!",
     "Y apareció un *ñandú*.",
-    "Hoy: *dos letras nuevas*."
+    "Hoy: *dos letras nuevas, de a una*."
    ]
   },
   {
-   "t": "definicion",
-   "palabra": "La del sombrerito",
-   "texto": "Ñ: ÑA, ÑE, ÑI, ÑO, ÑU",
-   "emoji": "🎩",
+   "t": "zoom",
+   "niveles": [
+    {
+     "emoji": "🎩",
+     "txt": "LA LETRA Ñ"
+    },
+    {
+     "emoji": "👃",
+     "txt": "ña · ñe · ñi · ño · ñu"
+    },
+    {
+     "emoji": "👦",
+     "txt": "NIÑO"
+    }
+   ],
    "voz": [
-    "Esta letra tiene un *sombrerito*.",
-    "Suena ñññ, como en *ñandú* y *niño*."
+    "Primero, esta letra: tiene un *sombrerito*.",
+    "Suena por la nariz, pegada a una vocal.",
+    "ña… ñe… ñi… ño… ñu.",
+    "ni… ño: *NIÑO*."
    ]
   },
   {
@@ -41,62 +54,81 @@
     "ÑU"
    ],
    "falta": 3,
-   "regla": "Con las vocales en orden",
+   "regla": "CON LAS VOCALES EN ORDEN",
    "voz": [
-    "Ña, ñe, ñi…",
+    "ña… ñe… ñi…",
     "¿Qué sigue?",
-    "¡*Ño*, como en niño!"
+    "¡ño! Como en niño."
    ]
   },
   {
-   "t": "mazo",
-   "titulo": "DOS JUNTAS",
-   "items": [
-    {
-     "frente": "🔑",
-     "dorso": "LLAVE",
-     "emoji": "🔑"
-    },
-    {
-     "frente": "🌧️",
-     "dorso": "LLUVIA",
-     "emoji": "🌧️"
-    },
-    {
-     "frente": "🐥",
-     "dorso": "POLLITO",
-     "emoji": "🐥"
-    }
+   "t": "tabla",
+   "titulo": "DESPUÉS, LAS DOS JUNTAS",
+   "columnas": [
+    "SÍLABA",
+    "PALABRA"
+   ],
+   "filas": [
+    [
+     "LLA",
+     "LLAVE"
+    ],
+    [
+     "LLE",
+     "LLENO"
+    ],
+    [
+     "LLI",
+     "POLLITO"
+    ],
+    [
+     "LLO",
+     "POLLO"
+    ],
+    [
+     "LLU",
+     "LLUVIA"
+    ]
    ],
    "voz": [
-    "*Llave*: dos letras juntas, un solo sonido.",
-    "*Lluvia*: igual.",
-    "*Pollito*: ¡también!"
+    "Ahora la otra: dos letras juntas.",
+    "Suenan como una sola.",
+    "lla…: *LLAVE*.",
+    "lle…: *LLENO*.",
+    "lli…: *POLLITO*.",
+    "llo…: *POLLO*.",
+    "llu…: *LLUVIA*."
    ]
   },
   {
-   "t": "consejo",
-   "titulo": "MIRÁ EL SOMBRERITO",
-   "texto": "Sin sombrerito es N. Con sombrerito es Ñ",
-   "emoji": "🎩",
+   "t": "pregunta",
+   "pregunta": "¿CUÁL TIENE LA DEL SOMBRERITO?",
+   "opciones": [
+    "NIÑO",
+    "POLLO",
+    "VASO"
+   ],
+   "correcta": 0,
    "voz": [
-    "Truco: mirá si tiene *sombrerito*."
+    "Ahora vos. Mirá cada palabra.",
+    "¿Cuál tiene la del sombrerito?",
+    "¡*NIÑO*! ni… ño."
    ]
   },
   {
    "t": "resumen",
    "items": [
     [
-     "ÑANDÚ",
+     "Ñ",
      "ña, ñe, ñi, ño, ñu"
     ],
     [
-     "LLAVE",
-     "dos letras juntas"
+     "LL",
+     "lla, lle, lli, llo, llu"
     ],
     [
-     "PALABRAS",
-     "NIÑO, LLUVIA"
+     "DE A UNA",
+     "una letra por vez"
     ]
    ],
    "fin": {
@@ -105,9 +137,9 @@
    },
    "voz": [
     "Repasemos lo que aprendimos.",
-    "La del *sombrerito*: como en ñandú.",
-    "Las *dos juntas*: como en llave.",
-    "Como en *niño* y *lluvia*.",
+    "La del *sombrerito*: ña, ñe, ñi, ño, ñu.",
+    "Las *dos juntas*: lla, lle, lli, llo, llu.",
+    "Las aprendimos *de a una*.",
     "¡Muy bien! Ahora, *a practicar*."
    ]
   }
