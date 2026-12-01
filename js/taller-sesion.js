@@ -226,6 +226,7 @@
   // Dentro de una misma letra o sílaba: primero escuchar, al final lo que pide producir.
   var PASO = ['ini-buscar', 'ini-igual', 'ini-camino', 'ini-pareja', 'ini-letra', 'ini-completar', 'ini-primera', 'dib-escribir', 'jero-escribir', 'caza-letras', 'ver-encontrar', 'ver-derecha', 'pinta-figura', 'leo-unir', 'nube-armar', 'copia-dibujar', 'dict-escribir', 'lee-responder', 'art-completar', 'son-unir', 'son-separar', 'frase-contar', 'frase-punto', 'frase-dibujo', 'frase-completar', 'frase-ordenar', 'frase-pegadas', 'frase-copiar', 'pal-mirar', 'orto-suena', 'orto-completa', 'orto-plural', 'sonido', 'imagen', 'escribir', 'voz', 'sil-oir', 'sil-palabra', 'sil-hoja', 'sil-dictado', 'pal-palmas', 'pal-ventana', 'pal-mezcla'];
   function etapa(x) {
+    if (x.mate) return x.orden;
     // Los de sonido inicial van con su letra; escribir desde el dibujo, con sus palabras; la caza de letras, con las minúsculas.
     // Lo que está en cursiva va junto, en la parte de cursiva.
     if (x.cursiva) { var c = ORDEN.indexOf(x.letra); return ORDEN.indexOf('CURSIVA') + (c < 0 ? 0.999 : c / 1000); }
@@ -249,7 +250,7 @@
   }
 
   // Escribir: cada letra una sola vez por práctica (en cualquiera de sus formas). Escuchar: hasta dos veces y nunca seguidas.
-  var DE_ESCRIBIR = ['escribir', 'sil-hoja', 'sil-dictado', 'ini-primera', 'dib-escribir', 'jero-escribir', 'nube-armar', 'copia-dibujar', 'dict-escribir'];
+  var DE_ESCRIBIR = ['mat-trazo', 'mat-serie', 'escribir', 'sil-hoja', 'sil-dictado', 'ini-primera', 'dib-escribir', 'jero-escribir', 'nube-armar', 'copia-dibujar', 'dict-escribir'];
   var DE_ESCUCHAR = ['sonido', 'imagen', 'voz', 'sil-oir', 'sil-palabra', 'son-unir', 'son-separar', 'fin-final', 'intr-intruso',
     'ini-buscar', 'ini-completar', 'ini-igual', 'ini-camino', 'ini-pareja', 'ini-letra', 'caza-letras', 'ver-encontrar', 'ver-derecha', 'pinta-figura'];
   function letraDe(x) { return x.letra || x.grupo || null; }
@@ -301,12 +302,19 @@
     return elegido;
   }
   function S() { return typeof window !== 'undefined' && window.WaveSilabas ? window.WaveSilabas : require('./taller-silabas.js'); }
+  function M() { return typeof window !== 'undefined' && window.WaveMate ? window.WaveMate : require('./taller-mate.js'); }
   function armarLista(filas, hechas) {
     var recientes = [].concat(hechas || []), ultimaLeccion = recientes[0];
     function edadDe(f) { var i = recientes.indexOf(f.lesson_id); return i < 0 ? recientes.length : i; }
     var vistos = {}, lista = [];
     // Primero las lecciones más recientes: si un ejercicio está en dos, vale la más nueva.
     filas.slice().sort(function (a, b) { return edadDe(a) - edadDe(b); }).forEach(function (f) {
+      if ((f.activity_path || '').indexOf('practicas/matematica/') === 0) {
+        var mate = M().RE.exec(f.activity_path), item = mate && M().leer(mate[1]);
+        if (!item || vistos[item.id]) return;
+        vistos[item.id] = true; item.repaso = f.lesson_id !== ultimaLeccion; item.edad = edadDe(f); lista.push(item);
+        return;
+      }
       var otro = /actividad=((?:cur[123]\.)?(?:sil|pal|fin|intr|rima|orto|son|frase|ini|dib|jero|caza|ver|pinta|leo|nube|art|lee|copia|dict)\.[a-z0-9-]+\.[a-z]+)$/.exec(f.activity_path || '');
       if (otro) {
         S().abrir(otro[1]).forEach(function (x) {
@@ -348,6 +356,7 @@
     return 'Rimas: ' + g;
   }
   function partes(lista) {
+    if (lista.length && lista[0].mate) return M().partes(lista);
     var grupos = {};
     lista.forEach(function (x) { var n = Math.floor(etapa(x)); (grupos[n] = grupos[n] || []).push(x); });
     function paso(x) { var p = PASO.indexOf(x.tipo); return p < 0 ? PASO.length : p; }
@@ -359,7 +368,8 @@
 
   function iniciar(vista, lista, alumnoId) {
     // Se recuerda lo ya hecho para que la próxima práctica siga desde donde quedó.
-    var clave = 'wa-taller-lectura-' + (alumnoId || ''), hechos = {};
+    var esMate = !!(lista[0] && lista[0].mate);
+    var clave = 'wa-taller-' + (esMate ? 'mate-' : 'lectura-') + (alumnoId || ''), hechos = {};
     try { hechos = JSON.parse(localStorage.getItem(clave)) || {}; } catch (e) { hechos = {}; }
     var estado = { lista: lista, n: 0, ultimo: null, porTipo: {}, vistos: hechos };
     var usado = 0, desde = Date.now(), pausado = false, limpiar = null, reloj = null;
@@ -581,10 +591,13 @@
       } else e = elegir(estado);
       try { localStorage.setItem(clave, JSON.stringify(estado.vistos)); } catch (x) { /* sin memoria local: arranca desde el principio */ }
       var conCursiva = !!e.cursiva;
+      escena.className = 'ts-escena';
       escena.classList.toggle('ts-cursiva', conCursiva);
+      raiz.classList.toggle('ts-mate', esMate);
       // En cursiva, las opciones salen solo de las letras que tienen lección de cursiva.
       aprendidas = conCursiva ? 'aeioumpsltnd'.split('') : todasAprendidas;
-      if (EJERCICIOS[e.tipo]) EJERCICIOS[e.tipo](e.letra, e.forma);
+      if (e.mate) M().ejercicio(e, contexto);
+      else if (EJERCICIOS[e.tipo]) EJERCICIOS[e.tipo](e.letra, e.forma);
       else window.WaveSilabas.ejercicio(e, contexto);
     }
     function terminar() {
