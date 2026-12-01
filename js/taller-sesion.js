@@ -224,8 +224,14 @@
     'frase.f3 pal.mp orto.mp pal.mb orto.mb orto.rsuave pal.rsuave orto.rini pal.rini orto.rr pal.rr orto.plural ' +
     'orto.que pal.que orto.gue pal.gue orto.guedie pal.guedie orto.ce pal.ce orto.ge pal.ge sil.dip pal.dip rima.humor').split(' ');
   // Dentro de una misma letra o sílaba: primero escuchar, al final lo que pide producir.
-  var PASO = ['son-unir', 'son-separar', 'frase-contar', 'frase-punto', 'frase-dibujo', 'frase-completar', 'frase-ordenar', 'frase-pegadas', 'frase-copiar', 'pal-mirar', 'orto-suena', 'orto-completa', 'orto-plural', 'sonido', 'imagen', 'escribir', 'voz', 'sil-oir', 'sil-palabra', 'sil-hoja', 'sil-dictado', 'pal-palmas', 'pal-ventana', 'pal-mezcla'];
+  var PASO = ['ini-buscar', 'ini-igual', 'ini-camino', 'ini-pareja', 'ini-letra', 'ini-completar', 'ini-primera', 'dib-escribir', 'jero-escribir', 'caza-letras', 'son-unir', 'son-separar', 'frase-contar', 'frase-punto', 'frase-dibujo', 'frase-completar', 'frase-ordenar', 'frase-pegadas', 'frase-copiar', 'pal-mirar', 'orto-suena', 'orto-completa', 'orto-plural', 'sonido', 'imagen', 'escribir', 'voz', 'sil-oir', 'sil-palabra', 'sil-hoja', 'sil-dictado', 'pal-palmas', 'pal-ventana', 'pal-mezcla'];
   function etapa(x) {
+    // Los de sonido inicial van con su letra; escribir desde el dibujo, con sus palabras; la caza de letras, con las minúsculas.
+    var nuevo = /^(ini|dib|jero|caza)-/.exec(x.tipo);
+    if (nuevo) {
+      var base = ORDEN.indexOf(nuevo[1] === 'dib' ? 'pal.' + x.grupo : nuevo[1] === 'jero' ? 'frase.' + x.grupo : nuevo[1] === 'caza' ? 'MINUSCULA' : x.letra);
+      return base < 0 ? ORDEN.length : base + 0.5;
+    }
     var clase = /^(sil|pal|fin|intr|rima|orto|son|frase)-/.exec(x.tipo);
     if (!clase && (x.forma === 'minuscula' || x.forma === 'cursiva')) {
       var puesto = ORDEN.indexOf(x.letra);
@@ -236,8 +242,9 @@
   }
 
   // Escribir: cada letra una sola vez por práctica (en cualquiera de sus formas). Escuchar: hasta dos veces y nunca seguidas.
-  var DE_ESCRIBIR = ['escribir', 'sil-hoja', 'sil-dictado'];
-  var DE_ESCUCHAR = ['sonido', 'imagen', 'voz', 'sil-oir', 'sil-palabra', 'son-unir', 'son-separar', 'fin-final', 'intr-intruso'];
+  var DE_ESCRIBIR = ['escribir', 'sil-hoja', 'sil-dictado', 'ini-primera', 'dib-escribir', 'jero-escribir'];
+  var DE_ESCUCHAR = ['sonido', 'imagen', 'voz', 'sil-oir', 'sil-palabra', 'son-unir', 'son-separar', 'fin-final', 'intr-intruso',
+    'ini-buscar', 'ini-completar', 'ini-igual', 'ini-camino', 'ini-pareja', 'ini-letra', 'caza-letras'];
   function letraDe(x) { return x.letra || x.grupo || null; }
   function claseDe(x) { return DE_ESCRIBIR.indexOf(x.tipo) >= 0 ? 'escribir' : DE_ESCUCHAR.indexOf(x.tipo) >= 0 ? 'escuchar' : null; }
 
@@ -293,7 +300,7 @@
     var vistos = {}, lista = [];
     // Primero las lecciones más recientes: si un ejercicio está en dos, vale la más nueva.
     filas.slice().sort(function (a, b) { return edadDe(a) - edadDe(b); }).forEach(function (f) {
-      var otro = /actividad=((?:sil|pal|fin|intr|rima|orto|son|frase)\.[a-z0-9]+\.[a-z]+)$/.exec(f.activity_path || '');
+      var otro = /actividad=((?:sil|pal|fin|intr|rima|orto|son|frase|ini|dib|jero|caza)\.[a-z0-9-]+\.[a-z]+)$/.exec(f.activity_path || '');
       if (otro) {
         S().abrir(otro[1]).forEach(function (x) {
           if (vistos[x.id]) return;
@@ -325,7 +332,7 @@
     if (clase === 'son') return 'Unir y separar sonidos: ' + g.toUpperCase();
     if (clase === 'sil') return 'Sílabas ' + S().rotulo(g);
     if (clase === 'pal') {
-      var muestra = cosas.filter(function (x) { return x.dato && x.dato[1]; }).slice(0, 3).map(function (x) { return x.dato[1].replace(/-/g, ''); });
+      var muestra = cosas.filter(function (x) { return x.dato && typeof x.dato[1] === 'string'; }).slice(0, 3).map(function (x) { return x.dato[1].replace(/-/g, ''); });
       return 'Palabras: ' + (muestra.length ? muestra.join(', ') : g);
     }
     if (clase === 'frase') return 'Oraciones ' + g.replace('f', '');

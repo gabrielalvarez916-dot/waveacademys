@@ -152,7 +152,9 @@
   }
   function entera(p) { return p.replace(/-/g, ''); }
   // Una fila de la base ("sil.m.oir", "pal.3.ventana", "fin.a.final"…) se abre en sus ejercicios.
+  function I() { return typeof window !== 'undefined' && window.WaveInicio ? window.WaveInicio : require('./taller-inicio.js'); }
   function abrir(codigo) {
+    if (/^(ini|dib|jero|caza)\./.test(codigo)) return I().abrir(codigo);
     var m = /^(sil|pal|fin|intr|rima|orto|son|frase)\.([a-z0-9]+)\.([a-z]+)$/.exec(codigo);
     if (!m || TIPOS[m[1]].indexOf(m[3]) < 0) return [];
     var clase = m[1], grupo = m[2], tipo = clase + '-' + m[3], cosas = [];
@@ -202,6 +204,7 @@
 
   // ctx: herramientas de la sesión (titulos, escena, opciones, listo, aviso, decir, mezclar, audio, alSalir, demostrar, LETRAS).
   function ejercicio(item, ctx) {
+    if (/^(ini|dib|jero|caza)-/.test(item.tipo)) return I().ejercicio(item, ctx);
     var escena = ctx.escena, mezclar = ctx.mezclar, tipo = item.tipo, dato = item.dato;
     function paso(texto) { return { audio: (texto.indexOf('-') >= 0 || texto.length > 3 ? 'pal-' : 'sil-') + archivo(texto), texto: entera(texto) }; }
     function sonidoSolo(l) { return { audio: 'son-' + l, texto: l }; }
