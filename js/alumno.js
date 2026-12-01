@@ -237,13 +237,18 @@
       var materia = q[0].data.subjects && q[0].data.subjects.name || '';
       // Alumno Prueba ve TODO el taller, sin depender de sus materias ni de las lecciones hechas.
       var verTodo = estudianteId === ALUMNO_PRUEBA_TALLER;
-      var consulta = sb.from('taller_lecciones')
-        .select('lesson_id, activity_path')
-        .eq('taller', slug).not('activity_path', 'is', null);
-      if (!verTodo) consulta = consulta.in('subject_id', (q[2].data || []).map(function (x) { return x.subject_id; }));
-      var practicas = await consulta;
-      if (practicas.error) throw practicas.error;
-      var filas = practicas.data || [];
+      // La base devuelve hasta 1000 filas por pedido y el taller ya tiene casi esa cantidad: se pide de a tandas.
+      var filas = [];
+      for (var desde = 0; ; desde += 1000) {
+        var consulta = sb.from('taller_lecciones')
+          .select('lesson_id, activity_path')
+          .eq('taller', slug).not('activity_path', 'is', null);
+        if (!verTodo) consulta = consulta.in('subject_id', (q[2].data || []).map(function (x) { return x.subject_id; }));
+        var practicas = await consulta.order('created_at').order('activity_id').range(desde, desde + 999);
+        if (practicas.error) throw practicas.error;
+        filas = filas.concat(practicas.data || []);
+        if ((practicas.data || []).length < 1000) break;
+      }
       // Solo entran los ejercicios de lecciones que el alumno ya completó; la última es el foco y las otras, repaso.
       var hechas = verTodo ? filas.map(function (p) { return p.lesson_id; }) : [];
       if (!verTodo && filas.length) {
