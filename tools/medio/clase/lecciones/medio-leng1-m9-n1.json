@@ -19,16 +19,72 @@
    "lugar": "🎪",
    "lineas": [
     "Sofi va al circo.",
-    "Una rana salta en la pista.",
-    "¡Y un ratón hace rrr!"
+    "Una moto da vueltas en la pista.",
+    "¡Hace un ruido de motor!"
    ],
    "titulo": "UN SONIDO",
    "sub": "de motor",
    "voz": [
     "Sofi va al *circo*.",
-    "Una *rana* salta en la pista.",
-    "¡Y un ratón hace *rrr*!",
-    "Hoy: *el sonido de rana*."
+    "Una *moto* da vueltas en la pista.",
+    "¡Hace rrrr, como un motor!",
+    "Hoy: *un sonido nuevo*."
+   ]
+  },
+  {
+   "t": "zoom",
+   "niveles": [
+    {
+     "emoji": "🏍️",
+     "txt": "LA LETRA R"
+    },
+    {
+     "emoji": "👂",
+     "txt": "rrrr"
+    },
+    {
+     "emoji": "🐸",
+     "txt": "RANA"
+    }
+   ],
+   "voz": [
+    "Esta es la letra nueva.",
+    "Al principio suena fuerte: rrrr. La lengua tiembla.",
+    "rrrr… a… nnnn… a: *RANA*."
+   ]
+  },
+  {
+   "t": "matriz",
+   "titulo": "LA R CON LAS VOCALES",
+   "celdas": [
+    {
+     "cab": "RA",
+     "txt": "R + A"
+    },
+    {
+     "cab": "RE",
+     "txt": "R + E"
+    },
+    {
+     "cab": "RI",
+     "txt": "R + I"
+    },
+    {
+     "cab": "RO",
+     "txt": "R + O"
+    },
+    {
+     "cab": "RU",
+     "txt": "R + U"
+    }
+   ],
+   "voz": [
+    "rrrr con cada vocal.",
+    "rrrr… a: *RA*.",
+    "rrrr… e: *RE*.",
+    "rrrr… i: *RI*.",
+    "rrrr… o: *RO*.",
+    "rrrr… u: *RU*."
    ]
   },
   {
@@ -41,36 +97,31 @@
    "tonica": 0,
    "tipo": "2 SÍLABAS",
    "voz": [
-    "Esta palabra es *RANA*.",
-    "La cortamos: ra, na.",
-    "¡Empieza con *rrr*!"
+    "Con esas sílabas leemos una palabra.",
+    "ra… na.",
+    "¡*RANA*!"
    ]
   },
   {
-   "t": "zoom",
-   "niveles": [
-    {
-     "emoji": "🐸",
-     "txt": "RANA"
-    },
-    {
-     "emoji": "🔍",
-     "txt": "RA · NA"
-    },
-    {
-     "emoji": "🚗",
-     "txt": "RRR"
-    }
-   ],
+   "t": "antesdespues",
+   "antes": {
+    "cab": "AL PRINCIPIO",
+    "emoji": "🌹",
+    "texto": "ROSA · FUERTE"
+   },
+   "despues": {
+    "cab": "EN EL MEDIO",
+    "emoji": "🍐",
+    "texto": "PERA · SUAVE"
+   },
    "voz": [
-    "Miramos *RANA* de cerca.",
-    "Primero escuchamos *ra*.",
-    "¡Suena como un motor: *rrr*!"
+    "Al principio suena fuerte: rrrr… osa.",
+    "En el medio suena suave: pe… ra."
    ]
   },
   {
    "t": "pregunta",
-   "pregunta": "¿Qué palabra empieza como RANA?",
+   "pregunta": "¿QUÉ PALABRA EMPIEZA COMO RANA?",
    "opciones": [
     "LANA",
     "ROSA",
@@ -78,30 +129,21 @@
    ],
    "correcta": 1,
    "voz": [
-    "Ahora vos. Escuchá: rrr… ana.",
+    "Ahora vos. Escuchá: rrrr… ana.",
     "¿Qué palabra empieza igual?",
-    "¡*ROSA*! rrr… osa."
-   ]
-  },
-  {
-   "t": "consejo",
-   "titulo": "EN EL MEDIO",
-   "texto": "En PERA suena suave",
-   "emoji": "🍐",
-   "voz": [
-    "Truco: en el medio suena *suave*: pera."
+    "¡*ROSA*! rrrr… osa."
    ]
   },
   {
    "t": "resumen",
    "items": [
     [
-     "RANA",
-     "rrr fuerte"
+     "R",
+     "rrrr, como un motor"
     ],
     [
-     "SÍLABAS",
-     "ra, re, ri, ro, ru"
+     "CON VOCALES",
+     "RA, RE, RI, RO, RU"
     ],
     [
      "PERA",
@@ -114,9 +156,9 @@
    },
    "voz": [
     "Repasemos lo que aprendimos.",
-    "En rana suena *rrr*.",
-    "*ra, re, ri, ro, ru*.",
-    "En *pera* suena suave.",
+    "rrrr… fuerte, como un motor.",
+    "*RA, RE, RI, RO, RU*.",
+    "En el medio suena suave: pera.",
     "¡Muy bien! Ahora, *a practicar*."
    ]
   }
