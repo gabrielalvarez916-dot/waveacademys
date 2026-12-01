@@ -223,8 +223,10 @@
       estudianteId = est.data.id;
       var q = await Promise.all([
         sb.from('student_subjects').select('subjects(id, name)').eq('student_id', estudianteId).eq('subject_id', subjectId).maybeSingle(),
-        sb.from('taller_materias').select('taller').eq('taller', slug).eq('subject_id', subjectId).maybeSingle()
+        sb.from('taller_materias').select('taller').eq('taller', slug).eq('subject_id', subjectId).maybeSingle(),
+        sb.from('student_subjects').select('subject_id').eq('student_id', estudianteId)
       ]);
+      if (q[2].error) throw q[2].error;
       if (q[0].error) throw q[0].error;
       if (q[1].error) throw q[1].error;
       if (!q[0].data || !q[1].data) {
@@ -234,7 +236,7 @@
       var materia = q[0].data.subjects && q[0].data.subjects.name || '';
       var practicas = await sb.from('taller_lecciones')
         .select('lesson_id, activity_path')
-        .eq('taller', slug).eq('subject_id', subjectId)
+        .eq('taller', slug).in('subject_id', (q[2].data || []).map(function (x) { return x.subject_id; }))
         .not('activity_path', 'is', null);
       if (practicas.error) throw practicas.error;
       var filas = practicas.data || [];
@@ -243,7 +245,7 @@
       if (filas.length) {
         var avance = await sb.from('student_lesson_progress').select('lesson_id, completed_at')
           .eq('student_id', estudianteId)
-          .in('lesson_id', filas.map(function (p) { return p.lesson_id; }))
+          .in('lesson_id', filas.map(function (p) { return p.lesson_id; }).filter(function (id, i, todos) { return todos.indexOf(id) === i; }))
           .order('completed_at', { ascending: false });
         if (avance.error) throw avance.error;
         hechas = (avance.data || []).map(function (a) { return a.lesson_id; });

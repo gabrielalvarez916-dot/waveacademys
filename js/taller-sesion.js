@@ -283,6 +283,35 @@
     return lista;
   }
 
+  // La cuenta de prueba puede saltar a cualquier parte del taller sin hacer todo en orden.
+  var ALUMNO_PRUEBA = '2b236b9d-d577-41fd-abbf-382b902e274e';
+  function nombreParte(clave, cosas) {
+    var p = clave.split('.'), clase = p[0], g = p[1];
+    if (clase === 'MINUSCULA') return 'Letras en minúscula';
+    if (clase === 'CURSIVA') return 'Letras en cursiva';
+    if (!g) return 'Letra ' + mayus(clase);
+    if (clase === 'fin') return 'Sonido final ' + g.toUpperCase();
+    if (clase === 'intr') return 'El intruso: ' + mayus(g);
+    if (clase === 'son') return 'Unir y separar sonidos: ' + g.toUpperCase();
+    if (clase === 'sil') return 'Sílabas ' + S().rotulo(g);
+    if (clase === 'pal') {
+      var muestra = cosas.filter(function (x) { return x.dato && x.dato[1]; }).slice(0, 3).map(function (x) { return x.dato[1].replace(/-/g, ''); });
+      return 'Palabras: ' + (muestra.length ? muestra.join(', ') : g);
+    }
+    if (clase === 'frase') return 'Oraciones ' + g.replace('f', '');
+    if (clase === 'orto') return 'Reglas para escribir: ' + g;
+    return 'Rimas: ' + g;
+  }
+  function partes(lista) {
+    var grupos = {};
+    lista.forEach(function (x) { var n = Math.floor(etapa(x)); (grupos[n] = grupos[n] || []).push(x); });
+    function paso(x) { var p = PASO.indexOf(x.tipo); return p < 0 ? PASO.length : p; }
+    return Object.keys(grupos).map(Number).sort(function (a, b) { return a - b; }).map(function (n) {
+      var cosas = grupos[n].slice().sort(function (a, b) { return etapa(a) - etapa(b) || paso(a) - paso(b); });
+      return { nombre: nombreParte(ORDEN[n] || 'rima.otras', cosas), cosas: cosas };
+    });
+  }
+
   function iniciar(vista, lista, alumnoId) {
     // Se recuerda lo ya hecho para que la próxima práctica siga desde donde quedó.
     var clave = 'wa-taller-lectura-' + (alumnoId || ''), hechos = {};
@@ -493,11 +522,17 @@
       alSalir: function (f) { limpiar = f; }
     };
 
+    var cola = null, secciones = [], parte = 0;
     function siguiente() {
       salir();
       seguir.hidden = true; aviso('');
-      if (estado.n && transcurrido() >= DURACION) { terminar(); return; }
-      var e = elegir(estado);
+      if (!cola && estado.n && transcurrido() >= DURACION) { terminar(); return; }
+      var e;
+      if (cola) {
+        // Prueba: recorre la parte elegida y sigue con la que viene.
+        if (!cola.length) { parte = (parte + 1) % secciones.length; cola = secciones[parte].cosas.slice(); raiz.querySelector('.ts-prueba select').value = String(parte); }
+        e = cola.shift(); estado.n++;
+      } else e = elegir(estado);
       try { localStorage.setItem(clave, JSON.stringify(estado.vistos)); } catch (x) { /* sin memoria local: arranca desde el principio */ }
       if (EJERCICIOS[e.tipo]) EJERCICIOS[e.tipo](e.letra, e.forma);
       else window.WaveSilabas.ejercicio(e, contexto);
@@ -511,6 +546,19 @@
       escena.innerHTML = '<div class="ts-grande">🌟</div><a class="ts-boton fuerte" href="#cursos">Volver a mis cursos</a>';
     }
     seguir.addEventListener('click', siguiente);
+    if (alumnoId === ALUMNO_PRUEBA) {
+      secciones = partes(lista);
+      var panel = document.createElement('label'); panel.className = 'ts-prueba';
+      panel.innerHTML = '<span>Solo para Alumno Prueba: ir a</span><select><option value="">Elegí una parte (' + secciones.length + ')</option>' +
+        secciones.map(function (s, i) { return '<option value="' + i + '">' + (i + 1) + '. ' + s.nombre + ' (' + s.cosas.length + ')</option>'; }).join('') + '</select>';
+      raiz.insertBefore(panel, raiz.querySelector('.ts-reloj'));
+      panel.querySelector('select').addEventListener('change', function () {
+        if (this.value === '') return;
+        parte = Number(this.value); cola = secciones[parte].cosas.slice();
+        usado = 0; desde = Date.now(); pausar(false);
+        siguiente();
+      });
+    }
     siguiente();
   }
 
