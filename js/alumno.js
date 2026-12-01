@@ -174,6 +174,7 @@
 
 
   // ---------- Talleres de práctica ----------
+  var ALUMNO_PRUEBA_TALLER = '2b236b9d-d577-41fd-abbf-382b902e274e';
   var TALLERES = {
     lectura: { titulo: 'Lectura y escritura', detalle: 'Práctica de lectura y escritura', frecuencia: '4 prácticas por semana · 10 minutos', reparto: '2 de lectura y 2 de escritura', color: '#287C70' },
     matematica: { titulo: 'Matemática', detalle: 'Práctica y fluidez de cálculo', frecuencia: '2 prácticas por semana · 10 minutos', reparto: 'Cálculo y ejercitación', color: '#376EAA' },
@@ -234,15 +235,18 @@
         return;
       }
       var materia = q[0].data.subjects && q[0].data.subjects.name || '';
-      var practicas = await sb.from('taller_lecciones')
+      // Alumno Prueba ve TODO el taller, sin depender de sus materias ni de las lecciones hechas.
+      var verTodo = estudianteId === ALUMNO_PRUEBA_TALLER;
+      var consulta = sb.from('taller_lecciones')
         .select('lesson_id, activity_path')
-        .eq('taller', slug).in('subject_id', (q[2].data || []).map(function (x) { return x.subject_id; }))
-        .not('activity_path', 'is', null);
+        .eq('taller', slug).not('activity_path', 'is', null);
+      if (!verTodo) consulta = consulta.in('subject_id', (q[2].data || []).map(function (x) { return x.subject_id; }));
+      var practicas = await consulta;
       if (practicas.error) throw practicas.error;
       var filas = practicas.data || [];
       // Solo entran los ejercicios de lecciones que el alumno ya completó; la última es el foco y las otras, repaso.
-      var hechas = [];
-      if (filas.length) {
+      var hechas = verTodo ? filas.map(function (p) { return p.lesson_id; }) : [];
+      if (!verTodo && filas.length) {
         var avance = await sb.from('student_lesson_progress').select('lesson_id, completed_at')
           .eq('student_id', estudianteId)
           .in('lesson_id', filas.map(function (p) { return p.lesson_id; }).filter(function (id, i, todos) { return todos.indexOf(id) === i; }))
