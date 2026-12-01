@@ -307,7 +307,7 @@
     var vistos = {}, lista = [];
     // Primero las lecciones más recientes: si un ejercicio está en dos, vale la más nueva.
     filas.slice().sort(function (a, b) { return edadDe(a) - edadDe(b); }).forEach(function (f) {
-      var otro = /actividad=((?:cur[12]\.)?(?:sil|pal|fin|intr|rima|orto|son|frase|ini|dib|jero|caza|ver|pinta|leo|nube|art|lee|copia|dict)\.[a-z0-9-]+\.[a-z]+)$/.exec(f.activity_path || '');
+      var otro = /actividad=((?:cur[123]\.)?(?:sil|pal|fin|intr|rima|orto|son|frase|ini|dib|jero|caza|ver|pinta|leo|nube|art|lee|copia|dict)\.[a-z0-9-]+\.[a-z]+)$/.exec(f.activity_path || '');
       if (otro) {
         S().abrir(otro[1]).forEach(function (x) {
           if (vistos[x.id]) return;

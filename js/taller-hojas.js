@@ -273,11 +273,20 @@
     if (/^(ini|ver|pinta)-/.test(x.tipo)) return String(x.grupo).replace(/-/g, '');
     return 'x';
   }
+  // Las oraciones escritas todas en mayúscula, en cursiva llevan mayúscula solo al empezar y en los nombres.
+  function comoOracion(d) {
+    if (Array.isArray(d)) return d.map(comoOracion);
+    if (typeof d !== 'string' || d.indexOf(' ') < 0 || d.replace(/\{[^|}]*\|/g, '') !== d.replace(/\{[^|}]*\|/g, '').toUpperCase()) return d;
+    var t = d.toLowerCase().replace(/(^|[ {|])(ana)(?=[ .,}]|$)/g, function (x, antes) { return antes + 'Ana'; });
+    return t.replace(/^([^a-zA-ZáéíóúñÁÉÍÓÚÑ]*(?:\{[^|]*\|)?)([a-záéíóúñ])/, function (x, antes, l) { return antes + l.toUpperCase(); });
+  }
   function enCursiva(cosas, nivel) {
     var si = CURSIVAS[nivel];
+    // Nivel 3: la lección donde se copia con cursiva todo el abecedario; entra todo.
     return cosas.filter(function (x) {
+      if (nivel === '3') return true;
       return letrasDe(x).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z]/g, '').split('').every(function (c) { return si.indexOf(c) >= 0; });
-    }).map(function (x) { x.id = 'cur.' + x.id; x.cursiva = true; return x; });
+    }).map(function (x) { x.id = 'cur.' + x.id; x.cursiva = true; if (/^(frase|jero|copia|dict)-/.test(x.tipo)) x.dato = comoOracion(x.dato); return x; });
   }
 
   var api = { abrir: abrir, ejercicio: ejercicio, enCursiva: enCursiva, CODIGO: CODIGO, COPIAS: COPIAS, DICTADOS: DICTADOS, LECTURAS: LECTURAS, ARTICULOS: ARTICULOS };

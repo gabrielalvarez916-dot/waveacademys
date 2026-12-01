@@ -156,7 +156,7 @@
   function H() { return typeof window !== 'undefined' && window.WaveHojas ? window.WaveHojas : require('./taller-hojas.js'); }
   function abrir(codigo) {
     // "cur1." y "cur2.": lo mismo, en cursiva, según las letras que ya tienen lección de cursiva.
-    var c = /^cur([12])\.(.+)$/.exec(codigo);
+    var c = /^cur([123])\.(.+)$/.exec(codigo);
     if (c) return H().enCursiva(abrir(c[2]), c[1]);
     if (/^(ver|pinta|leo|nube|art|lee|copia|dict)\./.test(codigo)) return H().abrir(codigo);
     if (/^(ini|dib|jero|caza)\./.test(codigo)) return I().abrir(codigo);
@@ -405,11 +405,11 @@
       escribirYComparar('Escribila en tu hoja.', dato);
       activarOir(); arrancar();
     } else if (tipo === 'sil-hoja') {
-      var g = item.grupo, pdf = '/practicas/lectura/fichas/silabas-' + g + '.pdf';
+      var g = item.grupo, hoja = 'silabas-' + (item.cursiva ? 'cursiva-' : '') + g + '.pdf', pdf = '/practicas/lectura/fichas/' + hoja;
       titulos('Escribir sílabas en papel', 'Así se escriben las sílabas ' + rotulo(g), 'Tocá una sílaba, mirá cómo se hace y escribila. Hoy repasá solo 5; las otras, otro día.',
         [{ decir: 'Tocá una sílaba, escuchala, mirá cómo se hace y escribila en tu hoja. Hoy repasá solo cinco. Las otras podés hacerlas otro día.' }, { decir: 'Es importante que descargues la hoja. Tocá el botón verde grande.' }]);
       escena.innerHTML = '<div class="ts-fila">' + GRUPOS[g].map(function (s) { return '<button type="button" class="ts-boton ts-silaba" data-s="' + s + '">🔊 ' + s.toUpperCase() + '</button>'; }).join('') + '</div>' +
-        '<div class="ts-trazos"></div><a class="ts-descargar" href="' + pdf + '" download="silabas-' + g + '.pdf"><span>⬇</span> DESCARGAR LA HOJA</a><div class="ts-fila">' +
+        '<div class="ts-trazos"></div><a class="ts-descargar" href="' + pdf + '" download="' + hoja + '"><span>⬇</span> DESCARGAR LA HOJA</a><div class="ts-fila">' +
         '<a class="ts-boton" href="' + pdf + '" target="_blank" rel="noopener">🖨️ Imprimir</a></div>' +
         '<button type="button" class="ts-boton fuerte ts-hecho">✏️ Ya hice mi hoja</button>';
       var paradas = [], caja = escena.querySelector('.ts-trazos');
@@ -419,8 +419,9 @@
       var mostrar = function (s) {
         frenar(); caja.innerHTML = '';
         s.split('').forEach(function (ch) {
+          var forma = item.cursiva ? 'cursiva' : 'mayuscula';
           var d = document.createElement('div'); d.className = 'ts-demo'; caja.appendChild(d);
-          paradas.push(ctx.demostrar(d, ctx.LETRAS.mayuscula[ch === 'ñ' ? 'enie' : ch], true));
+          paradas.push(ctx.demostrar(d, ctx.LETRAS[forma][ch === 'ñ' ? 'enie' : ch], true));
         });
       };
       Array.prototype.forEach.call(escena.querySelectorAll('.ts-silaba'), function (b) {
