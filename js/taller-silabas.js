@@ -40,8 +40,8 @@
   var CONTRASTE = { ce: [['🏠', 'ca-sa'], ['🥥', 'co-co'], ['👶', 'cu-na']], ge: [['🐱', 'ga-to'], ['🐛', 'gu-sa-no'], ['🦍', 'go-ri-la']] };
   // Oraciones: [dibujo, oración]. f1 usa solo las letras enseñadas hasta la B; f2, todas las de 1.º; f3, comienzo de 2.º.
   var FRASES = {
-    f1: [['🐸', 'El sapo salta.'], ['🐻', 'El oso come.'], ['🦭', 'La foca nada.'], ['🍲', 'Mamá toma sopa.'], ['☕', 'Papá toma té.'],
-      ['🍅', 'Ana come un tomate.'], ['🎲', 'Tito tiene un dado.'], ['🦆', 'El pato está solo.']],
+    f1: [['🐸', 'EL SAPO SALTA.'], ['🐻', 'EL OSO COME.'], ['🦭', 'LA FOCA NADA.'], ['🍲', 'MAMÁ TOMA SOPA.'], ['☕', 'PAPÁ TOMA TÉ.'],
+      ['🍅', 'ANA COME UN TOMATE.'], ['🎲', 'TITO TIENE UN DADO.'], ['🦆', 'EL PATO ESTÁ SOLO.']],
     f2: [['🐱', 'El gato duerme en la silla.'], ['🐶', 'Mi perro corre mucho.'], ['🌙', 'La luna brilla de noche.'], ['📖', 'La niña lee un libro.'],
       ['🚗', 'El coche rojo es grande.'], ['🦒', 'La jirafa come hojas.'], ['🍦', 'Lola quiere un helado.'], ['🪀', 'Juan juega con su yoyo.']],
     f3: [['🌧️', 'Hoy llueve mucho en el campo.'], ['🐸', 'La rana salta en el charco.'], ['🎤', 'Mi tío canta una canción.'], ['🚲', 'Sofía anda en bicicleta.'],
@@ -376,8 +376,10 @@
         dato[2], 'Escribí la oración completa en tu hoja.', dato[1].replace('___', dato[2]));
       ctx.escuchables(paso);
     } else if (tipo === 'frase-copiar') {
-      mirarTaparEscribir('Escribir una oración', 'Mirá, tapá y escribí', 'Mirá la mayúscula, los espacios y el punto. Después tapala y escribila.',
-        'Mirá bien la oración: la mayúscula, los espacios y el punto. Después tapala y escribila en tu hoja.', dato[1], dato[1], dato[0]);
+      // En la misión 8 todavía se escribe todo en mayúscula: no se pide distinguirla.
+      var que = item.grupo === 'f1' ? 'los espacios y el punto' : 'la mayúscula, los espacios y el punto';
+      mirarTaparEscribir('Escribir una oración', 'Mirá, tapá y escribí', 'Mirá ' + que + '. Después tapala y escribila.',
+        'Mirá bien la oración: ' + que + '. Después tapala y escribila en tu hoja.', dato[1], dato[1], dato[0]);
     } else if (tipo === 'sil-oir') {
       titulos('Escuchar la sílaba', '¿Qué sílaba escuchaste?', 'Tocá el parlante y elegí.', [{ decir: '¿Qué sílaba escuchaste?' }, paso(dato)]);
       var vocal = dato.slice(-1), base = GRUPOS[item.grupo];
