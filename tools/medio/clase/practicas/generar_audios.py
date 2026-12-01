@@ -55,9 +55,6 @@ def ya_pagado(texto, modelo):
                 print("No se pudo bajar del historial:", e)
     return None
 
-# Palabras que con el modelo principal salían mal dichas.
-CON_OTRO_MODELO = {f"pal-{p}.mp3" for p in "jugo nieniea queso sal plato pez lobo lee".split()}
-
 HISTORIAL = None
 OUT.mkdir(parents=True, exist_ok=True)
 for nombre, texto in PEDIDOS:
@@ -65,7 +62,7 @@ for nombre, texto in PEDIDOS:
     if destino.exists() and destino.stat().st_size > 1000:
         print("Ya existe, no se repite:", destino.name); continue
     # Las sílabas sueltas se piden a otro modelo: el principal decía "ya" en vez de "ja".
-    modelo = "eleven_turbo_v2_5" if nombre.startswith("sil-") or nombre in CON_OTRO_MODELO else MODEL
+    modelo = "eleven_turbo_v2_5" if nombre.startswith("sil-") else MODEL
     viejo = ya_pagado(texto, modelo)
     if viejo and len(viejo) > 1000:
         destino.write_bytes(viejo); print("Recuperado del historial (sin gastar):", destino.name); continue
