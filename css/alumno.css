@@ -943,3 +943,11 @@ body.av-abierto { overflow: hidden; }
 @keyframes ts-llamar { 50% { transform: scale(1.05); } }
 @media (prefers-reduced-motion: reduce) { .ts-descargar { animation: none; } }
 .ts-hueco { text-align: center; font-size: 2.4rem; font-weight: 900; letter-spacing: 2px; margin: 12px 0; }
+
+/* Taller: oraciones */
+.ts-solucion.ts-larga { font-size: 1.7rem; letter-spacing: 0; line-height: 1.5; text-transform: none; }
+.ts-solucion.ts-pegada { word-break: break-all; }
+.ts-opciones.ts-oraciones { display: flex; flex-direction: column; gap: 10px; }
+.ts-opciones.ts-oraciones button { font-size: 1.35rem; text-transform: none; width: 100%; }
+.ts-ventanita.ts-palabras { flex-wrap: wrap; }
+.ts-ventanita.ts-palabras .ts-ficha { text-transform: none; }
