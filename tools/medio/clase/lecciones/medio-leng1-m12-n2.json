@@ -9,47 +9,66 @@
   {
    "t": "noticia",
    "cinta": "MISTERIO",
-   "titular": "¡Una letra que no suena!",
-   "bajada": "Sofi la encontró en HUEVO",
+   "titular": "¡UNA LETRA QUE NO SUENA!",
+   "bajada": "SOFI LA ENCONTRÓ EN HUEVO",
    "emoji": "🥚",
-   "titulo": "H · Q",
-   "sub": "letras nuevas",
+   "titulo": "DOS LETRAS",
+   "sub": "de a una",
    "voz": [
     "¡Misterio: una letra que *no suena*!",
     "Sofi la encontró en *huevo*.",
-    "Hoy: *dos letras nuevas*."
+    "Hoy: *dos letras nuevas, de a una*."
    ]
   },
   {
    "t": "definicion",
-   "palabra": "La letra callada",
-   "texto": "La H se escribe pero no suena",
+   "palabra": "LA LETRA CALLADA",
+   "texto": "LA H SE ESCRIBE PERO NO SUENA",
    "emoji": "🤫",
    "voz": [
-    "En *huevo*, *hada* y *hoja* hay una letra callada.",
-    "Se escribe, pero no se escucha."
+    "Primero, la letra *callada*.",
+    "Escuchá: ue… vo: *HUEVO*.",
+    "Está escrita, pero no se escucha."
    ]
   },
   {
-   "t": "vof",
-   "afirmacion": "En HUEVO, la primera letra suena",
-   "emoji": "🥚",
-   "verdadero": false,
-   "explicacion": "La H no suena",
+   "t": "bloques",
+   "titulo": "LA CALLADA NO SE ESCUCHA",
+   "items": [
+    {
+     "cab": "HADA",
+     "txt": "SUENA: A · DA"
+    },
+    {
+     "cab": "HOJA",
+     "txt": "SUENA: O · JA"
+    },
+    {
+     "cab": "HELADO",
+     "txt": "SUENA: E · LA · DO"
+    }
+   ],
    "voz": [
-    "¿Verdadero o falso? En huevo, la primera letra suena.",
-    "Escuchá: hue… vo.",
-    "¡*Falso*! Es la letra callada."
+    "Leemos sin hacer ningún sonido para ella.",
+    "a… da: *HADA*.",
+    "o… ja: *HOJA*.",
+    "e… la… do: *HELADO*."
    ]
   },
   {
-   "t": "definicion",
-   "palabra": "Siempre con U",
-   "texto": "QUE, QUI: la U no suena",
-   "emoji": "🧀",
+   "t": "fichas",
+   "fichas": [
+    "Q",
+    "U",
+    "E"
+   ],
+   "grande": "QUE",
+   "etiqueta": "Q · U · E",
    "voz": [
-    "En *queso* y *quince* hay otra letra nueva.",
-    "Siempre va con una amiga que no suena: que, qui."
+    "Ahora, la otra letra.",
+    "Siempre va con una amiga que no suena.",
+    "Juntas con la vocal: que… qui…",
+    "que… so: *QUESO*."
    ]
   },
   {
@@ -63,8 +82,8 @@
    "correcta": 0,
    "voz": [
     "Completá: …ueso.",
-    "¿Cuál va en queso?",
-    "¡La de *queso*! Que, qui."
+    "¿La callada o la de *queso*?",
+    "¡La de *queso*! que… so."
    ]
   },
   {
@@ -72,15 +91,15 @@
    "items": [
     [
      "HUEVO",
-     "la letra callada"
+     "LA LETRA CALLADA"
     ],
     [
      "QUESO",
-     "que, qui"
+     "QUE, QUI"
     ],
     [
      "¡DOS MÁS!",
-     "para el álbum"
+     "PARA EL ÁLBUM"
     ]
    ],
    "fin": {

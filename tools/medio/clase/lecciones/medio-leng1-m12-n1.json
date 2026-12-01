@@ -14,80 +14,113 @@
    },
    "lugar": "📒",
    "lineas": [
-    "Sofi tiene un álbum de letras.",
-    "¡Le faltan seis!",
-    "Hoy busca dos."
+    "SOFI TIENE UN ÁLBUM DE LETRAS.",
+    "¡LE FALTAN SEIS!",
+    "HOY BUSCA DOS."
    ],
-   "titulo": "Y · Z",
-   "sub": "letras nuevas",
+   "titulo": "DOS LETRAS",
+   "sub": "de a una",
    "voz": [
     "Sofi tiene un *álbum* de letras.",
     "¡Le faltan seis figuritas!",
-    "Hoy busca dos.",
-    "Hoy: *dos letras nuevas*."
+    "Hoy: *dos letras nuevas, de a una*."
+   ]
+  },
+  {
+   "t": "pizarra",
+   "titulo": "LA PRIMERA",
+   "lineas": [
+    {
+     "txt": "Y",
+     "color": "coral",
+     "marca": "circulo"
+    },
+    {
+     "txt": "YA · YE · YO · YU"
+    },
+    {
+     "txt": "YOYO",
+     "color": "verde",
+     "marca": "subraya"
+    }
+   ],
+   "voz": [
+    "Primero, esta letra.",
+    "Suena así: yyyy…",
+    "Pegada a una vocal: ya… ye… yo… yu.",
+    "yo… yo: *YOYO*."
    ]
   },
   {
    "t": "silabas",
-   "palabra": "YOYO",
+   "palabra": "YEMA",
    "silabas": [
-    "YO",
-    "YO"
+    "YE",
+    "MA"
    ],
    "tonica": 0,
-   "tipo": "grave",
+   "tipo": "2 SÍLABAS",
    "voz": [
-    "Escuchá: yo… yo.",
-    "Esta letra nueva suena como en *yoyo*.",
-    "Y como en *yema*: ya, ye, yo."
+    "Con esa letra leemos otra palabra.",
+    "ye… ma.",
+    "¡*YEMA*! Lo amarillo del huevo."
    ]
   },
   {
-   "t": "silabas",
-   "palabra": "ZAPATO",
-   "silabas": [
-    "ZA",
-    "PA",
-    "TO"
+   "t": "zoom",
+   "niveles": [
+    {
+     "emoji": "🐍",
+     "txt": "LA LETRA Z"
+    },
+    {
+     "emoji": "👄",
+     "txt": "ZA · ZO · ZU"
+    },
+    {
+     "emoji": "👟",
+     "txt": "ZAPATO"
+    }
    ],
-   "tonica": 1,
-   "tipo": "grave",
    "voz": [
-    "Escuchá: za… pa… to.",
-    "Esta otra suena sss, como en *zapato*.",
-    "Za, zo, zu."
+    "Ahora, la otra letra.",
+    "Suena como una serpiente: ssss…",
+    "Pegada a una vocal: ssss… a: *ZA*.",
+    "ssss… o: *ZO*. ssss… u: *ZU*.",
+    "za… pa… to: *ZAPATO*."
    ]
   },
   {
-   "t": "memoria",
-   "titulo": "PALABRAS NUEVAS",
-   "items": [
-    "YOYO",
-    "YEMA",
-    "ZAPATO",
-    "ZORRO"
-   ],
-   "falta": 3,
+   "t": "antesdespues",
+   "antes": {
+    "cab": "SE ESCUCHA",
+    "emoji": "👂",
+    "texto": "SSSS"
+   },
+   "despues": {
+    "cab": "SE ESCRIBE",
+    "emoji": "✍️",
+    "texto": "ZORRO"
+   },
    "voz": [
-    "Mirá estas palabras.",
-    "Se tapan… ¡y una desapareció!",
-    "¡Faltaba *zorro*!"
+    "En *zorro* escuchamos ssss…",
+    "Suena igual que en *sopa*.",
+    "¡Pero se escribe con la letra nueva!"
    ]
   },
   {
-   "t": "quiz4",
-   "pregunta": "¿Cuál empieza como ZAPATO?",
+   "t": "pregunta",
+   "pregunta": "¿CUÁL EMPIEZA COMO ZAPATO?",
    "opciones": [
-    "YOYO",
     "ZORRO",
-    "PATO",
+    "YOYO",
     "MESA"
    ],
-   "correcta": 1,
+   "correcta": 0,
    "voz": [
-    "¿Cuál empieza igual que zapato?",
+    "Ahora vos: ¿cuál empieza como zapato?",
     "Mirá la primera letra.",
-    "¡*Zorro*!"
+    "¡*ZORRO*! zo… rro."
    ]
   },
   {
@@ -95,15 +128,15 @@
    "items": [
     [
      "YOYO",
-     "ya, ye, yo"
+     "YA, YE, YO, YU"
     ],
     [
      "ZAPATO",
-     "za, zo, zu"
+     "ZA, ZO, ZU"
     ],
     [
      "¡DOS MÁS!",
-     "para el álbum"
+     "PARA EL ÁLBUM"
     ]
    ],
    "fin": {
@@ -112,8 +145,8 @@
    },
    "voz": [
     "Repasemos lo que aprendimos.",
-    "La letra de *yoyo*: ya, ye, yo.",
-    "La letra de *zapato*: za, zo, zu.",
+    "La de *yoyo*: ya, ye, yo, yu.",
+    "La de *zapato*: za, zo, zu.",
     "¡Dos figuritas más para el álbum!",
     "¡Muy bien! Ahora, *a practicar*."
    ]
