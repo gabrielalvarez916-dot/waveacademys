@@ -2,6 +2,7 @@
  "subject_id": "eee219b3-9188-4e94-be06-223054ed5a57",
  "tema": 11,
  "estilo": "primeros",
+ "actualizar_preguntas": true,
  "practica": "Práctica general: letras V, Ñ y LL",
  "examen_titulo": "Nivel jefe: letras V, Ñ y LL",
  "niveles": {
@@ -160,6 +161,128 @@
      "V.",
      "VE.",
      "Con V: VACA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LA V",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EN VACA Y EN VELA APARECE UNA LETRA NUEVA: LA V."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LOS LABIOS SE TOCAN Y SE ABREN, Y ENSEGUIDA VIENE LA VOCAL.",
+         "EN BOTE SE ESCUCHA PARECIDO, PERO ES OTRA LETRA: POR ESO MIRAMOS CÓMO SE ESCRIBE."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "letras",
+       "p": {
+        "letras": [
+         "V"
+        ],
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "letras_x",
+       "p": {
+        "letras": [
+         "V"
+        ],
+        "modo": "dibujo",
+        "may": true
+       }
+      }
+     },
+     {
+      "titulo": "VA, VE, VI, VO, VU",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA V SE JUNTA CON CADA VOCAL Y FORMA UNA SÍLABA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "VA DE VACA, VE DE VELA, VO DE VOLAR.",
+         "LA V TAMBIÉN APARECE EN EL MEDIO: U-VA, HUE-VO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "SÍLABAS",
+        "items": [
+         {
+          "nombre": "VA, VE, VI, VO, VU",
+          "inicio": "JUNTAMOS LA V CON CADA VOCAL.",
+          "texto": "{{VA|V Y A: VA.}} · {{VE|V Y E: VE.}} · {{VI|V Y I: VI.}} · {{VO|V Y O: VO.}} · {{VU|V Y U: VU.}}",
+          "cierre": "VA, VE, VI, VO, VU.",
+          "cierre_txt": "CADA UNA SE LEE DE UN GOLPE."
+         },
+         {
+          "nombre": "EN PALABRAS",
+          "inicio": "BUSCAMOS LA V EN PALABRAS.",
+          "texto": "{{VA|VA AL PRINCIPIO DE VACA.}}CA · U{{VA|VA AL FINAL DE UVA.}} · HUE{{VO|VO AL FINAL DE HUEVO.}}",
+          "cierre": "LA V PUEDE ESTAR AL PRINCIPIO O EN EL MEDIO.",
+          "cierre_txt": "LAS SÍLABAS CON V APARECEN EN MUCHAS PALABRAS."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_x",
+       "p": {
+        "consigna": "MIRÁ EL DIBUJO Y ELEGÍ LA SÍLABA QUE FALTA.",
+        "items": [
+         {
+          "texto": "🐄 [[VA/VO/VE]]CA",
+          "bien": "¡SÍ! VA-CA.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO."
+         },
+         {
+          "texto": "🕯️ [[VE/VA/VI]]LA",
+          "bien": "¡SÍ! VE-LA.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO."
+         },
+         {
+          "texto": "🍇 U[[VA/VO/VE]]",
+          "bien": "¡SÍ! U-VA.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO."
+         },
+         {
+          "texto": "🥚 HUE[[VO/VA/VI]]",
+          "bien": "¡SÍ! HUE-VO.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO."
+         },
+         {
+          "texto": "🥤 [[VA/VE/VU]]SO",
+          "bien": "¡SÍ! VA-SO.",
+          "ayuda": "DECÍ LA PALABRA DESPACIO."
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LA V",
+      "definicion": "SUENA CON LOS LABIOS, IGUAL QUE LA B, PERO SE ESCRIBE DISTINTO.",
+      "ejemplo": "V DE VACA"
+     },
+     {
+      "concepto": "SÍLABAS CON V",
+      "definicion": "LA V CON CADA VOCAL FORMA VA, VE, VI, VO, VU.",
+      "ejemplo": "U-VA TERMINA CON VA"
+     }
     ]
    }
   },
@@ -321,6 +444,189 @@
      "LL.",
      "NIÑO, con Ñ."
     ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LA Ñ",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA Ñ ES LA LETRA DEL SOMBRERITO: SUENA POR LA NARIZ, PEGADA A UNA VOCAL."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "SIN SOMBRERITO ES N; CON SOMBRERITO ES Ñ: NINO NO ES NIÑO.",
+         "CASI SIEMPRE LA ENCONTRAMOS EN EL MEDIO: PI-ÑA, MO-ÑO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "silabas",
+       "p": {
+        "palabras": [
+         "PIÑA"
+        ],
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "MIRÁ BIEN EL SOMBRERITO Y ELEGÍ.",
+        "items": [
+         {
+          "cons": "¿CUÁL ES EL DIBUJO 🍍?",
+          "ops": [
+           "PIÑA",
+           "PINA",
+           "PIPA"
+          ],
+          "bien": "¡SÍ! PI-ÑA, CON SOMBRERITO.",
+          "ayuda": "BUSCÁ LA QUE TIENE Ñ."
+         },
+         {
+          "cons": "¿CUÁL ES EL DIBUJO 🎀?",
+          "ops": [
+           "MOÑO",
+           "MONO",
+           "MOTO"
+          ],
+          "bien": "¡SÍ! MO-ÑO.",
+          "ayuda": "MONO ES OTRA COSA: MIRÁ EL SOMBRERITO."
+         },
+         {
+          "cons": "¿CUÁL ES EL DIBUJO 🕷️?",
+          "ops": [
+           "ARAÑA",
+           "ARANA",
+           "RANA"
+          ],
+          "bien": "¡SÍ! A-RA-ÑA.",
+          "ayuda": "BUSCÁ LA QUE TIENE Ñ."
+         },
+         {
+          "cons": "¿CUÁL ES EL DIBUJO 💅?",
+          "ops": [
+           "UÑA",
+           "UNA",
+           "UVA"
+          ],
+          "bien": "¡SÍ! U-ÑA.",
+          "ayuda": "BUSCÁ LA QUE TIENE Ñ."
+         }
+        ]
+       }
+      }
+     },
+     {
+      "titulo": "LA LL",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA LL SON DOS LETRAS JUNTAS QUE SUENAN COMO UNA SOLA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "SE JUNTA CON LAS VOCALES: LLA, LLE, LLI, LLO, LLU.",
+         "OJO: UNA L SOLA SUENA DISTINTO. SILA NO ES SILLA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "PALABRAS",
+        "items": [
+         {
+          "nombre": "LLAVE, LLUVIA Y POLLITO",
+          "inicio": "BUSCAMOS LAS DOS JUNTAS.",
+          "texto": "{{LLA|LLA: DOS LETRAS, UN SOLO SONIDO.}}VE · {{LLU|LLU AL PRINCIPIO DE LLUVIA.}}VIA · PO{{LLI|LLI EN EL MEDIO DE POLLITO.}}TO",
+          "cierre": "LLAVE, LLUVIA Y POLLITO LLEVAN LL.",
+          "cierre_txt": "LAS DOS JUNTAS SUENAN COMO UNA."
+         },
+         {
+          "nombre": "SILLA Y ESTRELLA",
+          "inicio": "AHORA EN EL MEDIO DE LA PALABRA.",
+          "texto": "SI{{LLA|LLA EN EL MEDIO DE SILLA.}} · ESTRE{{LLA|LLA AL FINAL DE ESTRELLA.}}",
+          "cierre": "SILLA Y ESTRELLA TERMINAN CON LLA.",
+          "cierre_txt": "LAS DOS JUNTAS SUENAN COMO UNA."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "UNÍ CADA SÍLABA CON EL DIBUJO QUE LA TIENE.",
+        "items": [
+         {
+          "pares": [
+           [
+            "LLA",
+            "🔑 LLAVE"
+           ],
+           [
+            "LLU",
+            "🌧️ LLUVIA"
+           ],
+           [
+            "ÑA",
+            "🍍 PIÑA"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "ÑO",
+            "🎀 MOÑO"
+           ],
+           [
+            "LLA",
+            "🦙 LLAMA"
+           ],
+           [
+            "LLI",
+            "🐥 POLLITO"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "ÑA",
+            "🕷️ ARAÑA"
+           ],
+           [
+            "LLO",
+            "🐔 POLLO"
+           ],
+           [
+            "LLU",
+            "🌧️ LLUVIA"
+           ]
+          ]
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LA Ñ",
+      "definicion": "ES LA LETRA DEL SOMBRERITO Y SUENA POR LA NARIZ, PEGADA A UNA VOCAL.",
+      "ejemplo": "PI-ÑA, MO-ÑO"
+     },
+     {
+      "concepto": "LA LL",
+      "definicion": "SON DOS LETRAS JUNTAS QUE SUENAN COMO UNA SOLA.",
+      "ejemplo": "LLAVE, SILLA"
+     }
+    ]
    }
   },
   "3": {
@@ -474,6 +780,128 @@
      "SILLA.",
      "SI-LLA."
     ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "PALABRAS DE LA GRANJA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CON V, Ñ Y LL LEEMOS MUCHAS PALABRAS NUEVAS, SÍLABA POR SÍLABA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "PRIMERO DE A PEDACITOS; DESPUÉS TODO JUNTO, MÁS RÁPIDO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "armar_palabra",
+       "p": {
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "JUNTÁ LAS SÍLABAS Y ELEGÍ LA PALABRA QUE SE FORMA.",
+        "items": [
+         {
+          "cons": "<b>VA + SO</b>",
+          "ops": [
+           "VASO",
+           "SOVA",
+           "VACA"
+          ],
+          "bien": "¡SÍ! VA-SO: VASO 🥤.",
+          "ayuda": "LEÉ PRIMERO VA Y DESPUÉS SO."
+         },
+         {
+          "cons": "<b>PI + ÑA</b>",
+          "ops": [
+           "PIÑA",
+           "ÑAPI",
+           "PINA"
+          ],
+          "bien": "¡SÍ! PI-ÑA: PIÑA 🍍.",
+          "ayuda": "LEÉ PRIMERO PI Y DESPUÉS ÑA."
+         },
+         {
+          "cons": "<b>PO + LLO</b>",
+          "ops": [
+           "POLLO",
+           "LLOPO",
+           "POLO"
+          ],
+          "bien": "¡SÍ! PO-LLO: POLLO 🐔.",
+          "ayuda": "LEÉ PRIMERO PO Y DESPUÉS LLO."
+         },
+         {
+          "cons": "<b>SI + LLA</b>",
+          "ops": [
+           "SILLA",
+           "LLASI",
+           "SILA"
+          ],
+          "bien": "¡SÍ! SI-LLA: SILLA 🪑.",
+          "ayuda": "LEÉ PRIMERO SI Y DESPUÉS LLA."
+         },
+         {
+          "cons": "<b>U + ÑA</b>",
+          "ops": [
+           "UÑA",
+           "ÑAU",
+           "UVA"
+          ],
+          "bien": "¡SÍ! U-ÑA: UÑA 💅.",
+          "ayuda": "LEÉ PRIMERO U Y DESPUÉS ÑA."
+         }
+        ]
+       }
+      }
+     },
+     {
+      "titulo": "UNA ORACIÓN DE LA GRANJA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UNA ORACIÓN JUNTA PALABRAS QUE CUENTAN QUIÉN Y QUÉ HACE."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA LEEMOS DOS VECES: PRIMERO DESPACIO Y DESPUÉS DE CORRIDO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "oracion",
+       "p": {
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "oracion_x",
+       "p": {
+        "may": true
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LEER PALABRAS",
+      "definicion": "LEEMOS LAS SÍLABAS EN ORDEN Y DESPUÉS LA PALABRA ENTERA.",
+      "ejemplo": "PO… LLO: POLLO"
+     },
+     {
+      "concepto": "LEER UNA ORACIÓN",
+      "definicion": "LEEMOS PALABRA POR PALABRA Y DESPUÉS TODO SEGUIDO.",
+      "ejemplo": "EL POLLITO VE LA LLUVIA."
+     }
+    ]
    }
   },
   "4": {
@@ -624,6 +1052,114 @@
      "SILLA.",
      "ESTRELLA, con LL."
     ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "ESCRIBIR CON V, Ñ Y LL",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA ESCRIBIR, DECIMOS LA PALABRA DESPACIO Y PONEMOS UNA LETRA POR CADA SONIDO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA LL VA CON SUS DOS LETRAS JUNTAS, Y LA Ñ CON SU SOMBRERITO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "armar_palabra",
+       "p": {
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "armar_palabra_x",
+       "p": {
+        "may": true
+       }
+      }
+     },
+     {
+      "titulo": "¿N O Ñ? ¿L O LL?",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "SI NOS EQUIVOCAMOS DE LETRA, LA PALABRA CAMBIA O NO SE ENTIENDE."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "REVISAMOS EL SOMBRERITO DE LA Ñ Y LAS DOS LETRAS DE LA LL."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "silabas",
+       "p": {
+        "palabras": [
+         "ESTRELLA",
+         "PIÑA",
+         "LUNA",
+         "PELOTA"
+        ],
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_x",
+       "p": {
+        "consigna": "DECÍ LA PALABRA DESPACIO Y ELEGÍ LA SÍLABA QUE VA.",
+        "items": [
+         {
+          "texto": "🍍 PI[[ÑA/NA]]",
+          "bien": "¡SÍ! PI-ÑA, CON SOMBRERITO.",
+          "ayuda": "¿SUENA COMO EN NIÑO?"
+         },
+         {
+          "texto": "👦 NI[[ÑO/NO]]",
+          "bien": "¡SÍ! NI-ÑO.",
+          "ayuda": "¿SUENA COMO EN PIÑA?"
+         },
+         {
+          "texto": "⭐ ESTRE[[LLA/LA]]",
+          "bien": "¡SÍ! ES-TRE-LLA, CON LAS DOS JUNTAS.",
+          "ayuda": "¿SUENA COMO EN LLUVIA?"
+         },
+         {
+          "texto": "🪑 SI[[LLA/LA]]",
+          "bien": "¡SÍ! SI-LLA.",
+          "ayuda": "¿SUENA COMO EN LLUVIA?"
+         },
+         {
+          "texto": "🌙 LU[[NA/ÑA]]",
+          "bien": "¡SÍ! LU-NA, SIN SOMBRERITO.",
+          "ayuda": "¿SUENA COMO EN NIÑO O COMO EN NUBE?"
+         },
+         {
+          "texto": "🕯️ VE[[LA/LLA]]",
+          "bien": "¡SÍ! VE-LA, CON UNA SOLA L.",
+          "ayuda": "¿SUENA COMO EN LUNA O COMO EN LLUVIA?"
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "ESCRIBIR",
+      "definicion": "ES PONER UNA LETRA POR CADA SONIDO, EN ORDEN, Y DESPUÉS LEER.",
+      "ejemplo": "PI-ÑA, LLA-VE"
+     },
+     {
+      "concepto": "REVISAR",
+      "definicion": "MIRAMOS SI LA Ñ TIENE SU SOMBRERITO Y SI LA LL TIENE SUS DOS LETRAS.",
+      "ejemplo": "NIÑO Y NO NINO"
+     }
+    ]
    }
   }
  },
@@ -631,181 +1167,103 @@
   "1": [
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA EMPIEZA CON V?",
+    "p": "[[escuchar:VACA]] ESCUCHÁ LA PALABRA Y TOCÁ EL DIBUJO QUE CORRESPONDE.",
     "o": [
-     "VACA",
-     "BOCA",
-     "PATO"
+     "🐄 VACA",
+     "🦭 FOCA",
+     "🐶 PERRO"
     ],
     "r": {
-     "correcta": "VACA"
+     "correcta": "🐄 VACA"
     },
-    "e": "VA-CA.",
+    "e": "VA-CA: EMPIEZA CON VA.",
     "n": "aplicar"
    },
    {
-    "t": "short_answer",
-    "p": "COMPLETÁ: VA + SO = ___",
-    "o": {},
-    "r": {
-     "acepta": [
-      "VASO",
-      "vaso",
-      "Vaso"
-     ]
-    },
-    "e": "VASO.",
-    "n": "aplicar"
-   }
-  ],
-  "2": [
-   {
-    "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA TIENE Ñ?",
-    "o": [
-     "NIÑO",
-     "NUBE",
-     "LUNA"
-    ],
-    "r": {
-     "correcta": "NIÑO"
-    },
-    "e": "NI-ÑO.",
-    "n": "aplicar"
-   },
-   {
-    "t": "true_false",
-    "p": "LA LL SON DOS L JUNTAS.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "VERDADERO"
-    },
-    "e": "COMO EN LLAVE.",
-    "n": "recordar"
-   }
-  ],
-  "3": [
-   {
-    "t": "ordering",
-    "p": "ORDENÁ LAS SÍLABAS: POLLO.",
-    "o": [
-     "LLO",
-     "PO"
-    ],
-    "r": {
-     "orden": [
-      "PO",
-      "LLO"
-     ]
-    },
-    "e": "PO-LLO.",
-    "n": "analizar"
-   },
-   {
-    "t": "matching",
-    "p": "UNÍ CADA PALABRA CON SU LETRA.",
+    "t": "classify",
+    "p": "[[esquema]] DECÍ CADA PALABRA: ¿LA V ESTÁ AL PRINCIPIO O EN EL MEDIO?",
     "o": {
-     "izquierda": [
+     "elementos": [
       "VACA",
-      "PIÑA",
-      "SILLA"
+      "UVA",
+      "VELA",
+      "HUEVO"
      ],
-     "derecha": [
-      "V",
-      "Ñ",
-      "LL"
+     "categorias": [
+      "AL PRINCIPIO",
+      "EN EL MEDIO"
      ]
     },
     "r": {
-     "pares": {
-      "VACA": "V",
-      "PIÑA": "Ñ",
-      "SILLA": "LL"
+     "categorias": {
+      "VACA": "AL PRINCIPIO",
+      "UVA": "EN EL MEDIO",
+      "VELA": "AL PRINCIPIO",
+      "HUEVO": "EN EL MEDIO"
      }
     },
-    "e": "MIRÁ LAS LETRAS.",
+    "e": "VACA Y VELA EMPIEZAN CON V; EN UVA Y HUEVO ESTÁ EN EL MEDIO.",
     "n": "analizar"
-   }
-  ],
-  "4": [
+   },
    {
-    "t": "short_answer",
-    "p": "ESCRIBÍ BIEN: ESTRE_A",
+    "t": "fill_blank",
+    "p": "COMPLETÁ LA FILA DE SÍLABAS CON V: VA, VE, ___, VO, VU",
     "o": {},
     "r": {
-     "acepta": [
-      "ESTRELLA",
-      "estrella",
-      "Estrella"
+     "huecos": [
+      [
+       "VI",
+       "vi"
+      ]
      ]
     },
-    "e": "ESTRELLA, CON LL.",
+    "e": "VA, VE, VI, VO, VU.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "¿CUÁL ESTÁ BIEN ESCRITA?",
-    "o": [
-     "MOÑO",
-     "MONO DE REGALO",
-     "MOLLO"
-    ],
-    "r": {
-     "correcta": "MOÑO"
-    },
-    "e": "MOÑO VA CON Ñ.",
-    "n": "error"
-   }
-  ],
-  "5": [
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿QUÉ LETRA TIENE SOMBRERITO?",
-    "o": [
-     "Ñ",
-     "N"
-    ],
-    "r": {
-     "correcta": "Ñ"
-    },
-    "e": "LA Ñ.",
-    "tiempo": 30,
-    "n": "recordar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CON QUÉ EMPIEZA LLUVIA?",
-    "o": [
-     "LL",
-     "Y"
-    ],
-    "r": {
-     "correcta": "LL"
-    },
-    "e": "LLU-VIA.",
-    "tiempo": 30,
-    "n": "recordar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CON QUÉ EMPIEZA VASO?",
+    "p": "TOMI DICE QUE VACA Y BOTE SE ESCRIBEN CON LA MISMA LETRA PORQUE SUENAN IGUAL. ¿CON QUÉ LETRA EMPIEZA VACA?",
     "o": [
      "V",
-     "B"
+     "B",
+     "P"
     ],
     "r": {
      "correcta": "V"
     },
-    "e": "VA-SO.",
-    "tiempo": 30,
+    "e": "SUENAN IGUAL, PERO VACA VA CON V Y BOTE CON B.",
+    "n": "error"
+   }
+  ],
+  "2": [
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA SÍLABA CON LA PALABRA QUE LA TIENE.",
+    "o": {
+     "izquierda": [
+      "ÑA",
+      "LLA",
+      "ÑO"
+     ],
+     "derecha": [
+      "🍍 PIÑA",
+      "🔑 LLAVE",
+      "🎀 MOÑO"
+     ]
+    },
+    "r": {
+     "pares": {
+      "ÑA": "🍍 PIÑA",
+      "LLA": "🔑 LLAVE",
+      "ÑO": "🎀 MOÑO"
+     }
+    },
+    "e": "PIÑA TIENE ÑA, LLAVE TIENE LLA, MOÑO TIENE ÑO.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CUÁL ESTÁ BIEN?",
+    "p": "[[comparar]] DOS CHICOS ESCRIBIERON EL NOMBRE DEL DIBUJO 👦. ¿QUIÉN LO ESCRIBIÓ BIEN?",
     "o": [
      "NIÑO",
      "NINO"
@@ -813,8 +1271,260 @@
     "r": {
      "correcta": "NIÑO"
     },
-    "e": "CON Ñ.",
-    "tiempo": 30,
+    "e": "NIÑO LLEVA LA Ñ, CON SOMBRERITO.",
+    "n": "analizar"
+   },
+   {
+    "t": "classify",
+    "p": "MIRÁ CADA PALABRA: ¿TIENE Ñ O TIENE LL?",
+    "o": {
+     "elementos": [
+      "ARAÑA",
+      "LLUVIA",
+      "UÑA",
+      "SILLA"
+     ],
+     "categorias": [
+      "TIENE Ñ",
+      "TIENE LL"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "ARAÑA": "TIENE Ñ",
+      "LLUVIA": "TIENE LL",
+      "UÑA": "TIENE Ñ",
+      "SILLA": "TIENE LL"
+     }
+    },
+    "e": "ARAÑA Y UÑA TIENEN Ñ; LLUVIA Y SILLA TIENEN LL.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "LUCÍA DICE QUE LA LL ES UNA SOLA LETRA L. ¿CUÁNTAS LETRAS TIENE LA LL?",
+    "o": [
+     "2",
+     "1",
+     "3"
+    ],
+    "r": {
+     "correcta": "2"
+    },
+    "e": "LA LL SON DOS LETRAS L JUNTAS QUE SUENAN COMO UNA.",
+    "n": "error"
+   }
+  ],
+  "3": [
+   {
+    "t": "numeric",
+    "p": "[[silabas:ESTRELLA:⭐]] DECÍ ESTRELLA DESPACIO Y APLAUDÍ UNA VEZ POR SÍLABA. ¿CUÁNTAS TIENE?",
+    "o": {},
+    "r": {
+     "acepta": [
+      3
+     ]
+    },
+    "e": "ES-TRE-LLA: 3 SÍLABAS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tokens",
+    "p": "[[oracion:QUIÉN,QUÉ HACE,QUÉ]] ARMÁ UNA ORACIÓN CON LAS FICHAS: QUIÉN, QUÉ HACE Y QUÉ COSA.",
+    "o": {
+     "fichas": [
+      "LA LLUVIA",
+      "EL POLLITO",
+      "VE"
+     ]
+    },
+    "r": {
+     "soluciones": [
+      [
+       "EL POLLITO",
+       "VE",
+       "LA LLUVIA"
+      ]
+     ]
+    },
+    "e": "EL POLLITO VE LA LLUVIA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "SI JUNTÁS VA Y SO, ¿QUÉ PALABRA SE FORMA?",
+    "o": [
+     "VASO",
+     "SOVA",
+     "VACA"
+    ],
+    "r": {
+     "correcta": "VASO"
+    },
+    "e": "VA-SO: VASO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "LEÉ CADA PALABRA Y TOCÁ LAS QUE TIENEN LL.",
+    "o": [
+     "POLLO",
+     "LLAVE",
+     "PIÑA",
+     "SILLA",
+     "VELA"
+    ],
+    "r": {
+     "correctas": [
+      "POLLO",
+      "LLAVE",
+      "SILLA"
+     ]
+    },
+    "e": "POLLO, LLAVE Y SILLA TIENEN LL.",
+    "n": "aplicar"
+   }
+  ],
+  "4": [
+   {
+    "t": "short_answer",
+    "p": "[[armar:LLAVE:🔑]] ARMÁ LA PALABRA DEL DIBUJO CON LAS LETRAS MEZCLADAS.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "LLAVE",
+      "llave",
+      "Llave"
+     ]
+    },
+    "e": "LLA-VE.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:0,1,v,4;3,0,h,4;0,1,h,5]] COMPLETÁ EL CRUCIGRAMA CON EL NOMBRE DE CADA DIBUJO. 1) 🍍 ___ 2) 🐄 ___ 3) 🐔 ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "PIÑA",
+       "piña"
+      ],
+      [
+       "VACA",
+       "vaca"
+      ],
+      [
+       "POLLO",
+       "pollo"
+      ]
+     ]
+    },
+    "e": "PIÑA, VACA Y POLLO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "¿QUÉ SÍLABA FALTA EN EL NOMBRE DEL DIBUJO ⭐? ESTRE___",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "LLA",
+       "lla"
+      ]
+     ]
+    },
+    "e": "ES-TRE-LLA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "SOFI QUISO ESCRIBIR ARAÑA Y ESCRIBIÓ ARANA. ¿QUÉ LE FALTÓ?",
+    "o": [
+     "EL SOMBRERITO DE LA Ñ",
+     "UNA A AL FINAL",
+     "UNA L"
+    ],
+    "r": {
+     "correcta": "EL SOMBRERITO DE LA Ñ"
+    },
+    "e": "A-RA-ÑA LLEVA Ñ.",
+    "n": "error"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] ¿QUÉ PALABRA TIENE LA LETRA DEL SOMBRERITO?",
+    "o": [
+     "MOÑO",
+     "MONO",
+     "MOTO"
+    ],
+    "r": {
+     "correcta": "MOÑO"
+    },
+    "e": "MO-ÑO LLEVA Ñ.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[escuchar:LLUVIA]] ESCUCHÁ LA PALABRA Y TOCÁ SU DIBUJO.",
+    "o": [
+     "🌧️ LLUVIA",
+     "🍇 UVA",
+     "🦙 LLAMA"
+    ],
+    "r": {
+     "correcta": "🌧️ LLUVIA"
+    },
+    "e": "LLU-VIA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "short_answer",
+    "p": "[[armar:UVA:🍇]] ARMÁ LA PALABRA DEL DIBUJO.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "UVA",
+      "uva",
+      "Uva"
+     ]
+    },
+    "e": "U-VA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿LA SÍLABA TIENE V, Ñ O LL? UBICALA.",
+    "o": {
+     "elementos": [
+      "VE",
+      "ÑA",
+      "LLO",
+      "VU",
+      "ÑO",
+      "LLA"
+     ],
+     "categorias": [
+      "CON V",
+      "CON Ñ",
+      "CON LL"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "VE": "CON V",
+      "ÑA": "CON Ñ",
+      "LLO": "CON LL",
+      "VU": "CON V",
+      "ÑO": "CON Ñ",
+      "LLA": "CON LL"
+     }
+    },
+    "e": "VE Y VU CON V; ÑA Y ÑO CON Ñ; LLO Y LLA CON LL.",
     "n": "aplicar"
    }
   ]
@@ -824,203 +1534,188 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "¿CON QUÉ LETRA EMPIEZA VELA?",
+    "p": "¿CUÁL DE ESTAS PALABRAS EMPIEZA CON VA?",
     "o": [
-     "V",
-     "B",
-     "P"
+     "VASO",
+     "BOTE",
+     "PATO"
     ],
     "r": {
-     "correcta": "V"
+     "correcta": "VASO"
     },
-    "e": "VE-LA.",
+    "e": "VA-SO EMPIEZA CON VA.",
     "n": "aplicar"
    }
   ],
   [
    1,
    {
-    "t": "short_answer",
-    "p": "COMPLETÁ: U + VA = ___",
+    "t": "fill_blank",
+    "p": "COMPLETÁ: VA, ___, VI, VO, VU",
     "o": {},
     "r": {
-     "acepta": [
-      "UVA",
-      "uva",
-      "Uva"
+     "huecos": [
+      [
+       "VE",
+       "ve"
+      ]
      ]
     },
-    "e": "UVA.",
+    "e": "VA, VE, VI, VO, VU.",
     "n": "aplicar"
    }
   ],
   [
    1,
    {
-    "t": "true_false",
-    "p": "BACA ESTÁ BIEN ESCRITO PARA EL ANIMAL.",
+    "t": "multiple_choice",
+    "p": "ANA DICE QUE UVA SE ESCRIBE UBA. ¿CON QUÉ LETRA SE ESCRIBE?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "CON V",
+     "CON B",
+     "CON P"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correcta": "CON V"
     },
-    "e": "SE ESCRIBE VACA.",
+    "e": "U-VA SE ESCRIBE CON V.",
     "n": "error"
    }
   ],
   [
    2,
    {
+    "t": "classify",
+    "p": "UBICÁ CADA PALABRA SEGÚN LA LETRA QUE TIENE.",
+    "o": {
+     "elementos": [
+      "PIÑA",
+      "LLAVE",
+      "MOÑO",
+      "SILLA"
+     ],
+     "categorias": [
+      "CON Ñ",
+      "CON LL"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "PIÑA": "CON Ñ",
+      "LLAVE": "CON LL",
+      "MOÑO": "CON Ñ",
+      "SILLA": "CON LL"
+     }
+    },
+    "e": "PIÑA Y MOÑO CON Ñ; LLAVE Y SILLA CON LL.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
     "t": "multiple_choice",
-    "p": "¿QUÉ PALABRA TIENE LL?",
+    "p": "¿QUÉ DIFERENCIA HAY ENTRE LA N Y LA Ñ?",
     "o": [
-     "LLAVE",
-     "LUNA",
-     "LORO"
+     "LA Ñ TIENE SOMBRERITO",
+     "LA Ñ ES MÁS GRANDE",
+     "NO HAY DIFERENCIA"
     ],
     "r": {
-     "correcta": "LLAVE"
+     "correcta": "LA Ñ TIENE SOMBRERITO"
     },
-    "e": "LLA-VE.",
-    "n": "aplicar"
+    "e": "SIN SOMBRERITO ES N; CON SOMBRERITO ES Ñ.",
+    "n": "recordar"
    }
   ],
   [
    2,
    {
     "t": "short_answer",
-    "p": "COMPLETÁ: PI + ÑA = ___",
+    "p": "ESCRIBÍ LA SÍLABA QUE SE FORMA CON LA LL Y LA A.",
     "o": {},
     "r": {
      "acepta": [
-      "PIÑA",
-      "piña",
-      "Piña",
-      "pina",
-      "pina",
-      "Pina"
+      "LLA",
+      "lla"
      ]
     },
-    "e": "PIÑA.",
+    "e": "LL Y A: LLA.",
     "n": "aplicar"
    }
   ],
   [
-   2,
+   3,
    {
-    "t": "matching",
-    "p": "UNÍ CADA PALABRA CON SU LETRA.",
-    "o": {
-     "izquierda": [
-      "MOÑO",
-      "POLLO",
-      "VASO"
-     ],
-     "derecha": [
-      "Ñ",
-      "LL",
-      "V"
-     ]
-    },
+    "t": "multiple_choice",
+    "p": "SI JUNTÁS PO Y LLO, ¿QUÉ PALABRA SE FORMA?",
+    "o": [
+     "POLLO",
+     "POLO",
+     "LLOPO"
+    ],
     "r": {
-     "pares": {
-      "MOÑO": "Ñ",
-      "POLLO": "LL",
-      "VASO": "V"
-     }
+     "correcta": "POLLO"
     },
-    "e": "MIRÁ LAS LETRAS.",
-    "n": "analizar"
+    "e": "PO-LLO: POLLO.",
+    "n": "aplicar"
    }
   ],
   [
    3,
    {
     "t": "ordering",
-    "p": "ORDENÁ LAS SÍLABAS: SILLA.",
+    "p": "ORDENÁ LAS PALABRAS PARA ARMAR LA ORACIÓN.",
     "o": [
-     "LLA",
-     "SI"
+     "LLUVIA",
+     "POLLITO",
+     "EL",
+     "VE",
+     "LA"
     ],
     "r": {
      "orden": [
-      "SI",
-      "LLA"
+      "EL",
+      "POLLITO",
+      "VE",
+      "LA",
+      "LLUVIA"
      ]
     },
-    "e": "SI-LLA.",
-    "n": "analizar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "¿QUÉ DICE? PO + LLI + TO",
-    "o": [
-     "POLLITO",
-     "PALITO",
-     "PELOTA"
-    ],
-    "r": {
-     "correcta": "POLLITO"
-    },
-    "e": "PO-LLI-TO.",
+    "e": "EL POLLITO VE LA LLUVIA.",
     "n": "aplicar"
    }
   ],
   [
    3,
    {
-    "t": "true_false",
-    "p": "EN NIÑO, ÑO ES UNA SÍLABA.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "VERDADERO"
-    },
-    "e": "NI-ÑO.",
-    "n": "recordar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "short_answer",
-    "p": "ESCRIBÍ BIEN: _ASO",
+    "t": "numeric",
+    "p": "¿CUÁNTAS SÍLABAS TIENE POLLITO? DECILA DESPACIO.",
     "o": {},
     "r": {
      "acepta": [
-      "VASO",
-      "vaso",
-      "Vaso"
+      3
      ]
     },
-    "e": "VASO, CON V.",
+    "e": "PO-LLI-TO: 3.",
     "n": "aplicar"
    }
   ],
   [
    4,
    {
-    "t": "short_answer",
-    "p": "ESCRIBÍ BIEN: MO_O (PARA EL PELO)",
+    "t": "fill_blank",
+    "p": "COMPLETÁ LA LETRA QUE FALTA: U___A (LA TENEMOS EN LOS DEDOS 💅)",
     "o": {},
     "r": {
-     "acepta": [
-      "MOÑO",
-      "moño",
-      "Moño",
-      "mono",
-      "mono",
-      "Mono"
+     "huecos": [
+      [
+       "Ñ",
+       "ñ"
+      ]
      ]
     },
-    "e": "MOÑO, CON Ñ.",
+    "e": "UÑA.",
     "n": "aplicar"
    }
   ],
@@ -1028,16 +1723,34 @@
    4,
    {
     "t": "multiple_choice",
-    "p": "¿CUÁL ESTÁ BIEN ESCRITA?",
+    "p": "MATI ESCRIBIÓ SILA PARA DECIR SILLA. ¿QUÉ LE FALTÓ?",
     "o": [
-     "ESTRELLA",
-     "ESTRELA"
+     "OTRA L, PARA QUE SEA LL",
+     "UNA Ñ",
+     "UNA V"
     ],
     "r": {
-     "correcta": "ESTRELLA"
+     "correcta": "OTRA L, PARA QUE SEA LL"
     },
-    "e": "CON LL.",
+    "e": "SI-LLA LLEVA LAS DOS L JUNTAS.",
     "n": "error"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "short_answer",
+    "p": "ESCRIBÍ LA PALABRA QUE SE FORMA CON VA Y CA.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "VACA",
+      "vaca",
+      "Vaca"
+     ]
+    },
+    "e": "VA-CA: VACA.",
+    "n": "aplicar"
    }
   ]
  ]
