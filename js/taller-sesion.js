@@ -235,39 +235,69 @@
     return i < 0 ? ORDEN.length : i;
   }
 
-  // Sigue el orden de enseñanza: lo que menos veces hizo y, entre eso, lo más fácil. Cada tercero repasa algo anterior.
+  // Escribir: cada letra una sola vez por práctica (en cualquiera de sus formas). Escuchar: hasta dos veces y nunca seguidas.
+  var DE_ESCRIBIR = ['escribir', 'sil-hoja', 'sil-dictado'];
+  var DE_ESCUCHAR = ['sonido', 'imagen', 'voz', 'sil-oir', 'sil-palabra', 'son-unir', 'son-separar', 'fin-final', 'intr-intruso'];
+  function letraDe(x) { return x.letra || x.grupo || null; }
+  function claseDe(x) { return DE_ESCRIBIR.indexOf(x.tipo) >= 0 ? 'escribir' : DE_ESCUCHAR.indexOf(x.tipo) >= 0 ? 'escuchar' : null; }
+
+  // Primero lo de la última lección completada (de lo más fácil a lo más difícil); cada tercero repasa algo anterior.
   function elegir(estado) {
-    function veces(x) { return estado.vistos[x.id] || 0; }
-    var menos = Math.min.apply(null, estado.lista.map(veces));
-    var pendientes = estado.lista.filter(function (x) { return veces(x) === menos; });
-    var frente = Math.min.apply(null, pendientes.map(etapa));
-    var cand = pendientes.filter(function (x) { return etapa(x) === frente; });
-    if (estado.n % 3 === 2) {
-      var repaso = estado.lista.filter(function (x) { return veces(x) > 0 && etapa(x) < Math.floor(frente); });
-      if (repaso.length) cand = repaso;
-    }
+    var hoy = estado.hoy || (estado.hoy = { ids: {}, escribir: {}, escuchar: {} });
     var ult = estado.ultimo;
-    var otros = cand.filter(function (x) { return !ult || x.tipo !== ult.tipo; });
-    if (otros.length) cand = otros;
-    function nota(x) {
-      var p = PASO.indexOf(x.tipo);
-      return veces(x) * 100000 + (estado.porTipo[x.tipo] || 0) * 100 + (p < 0 ? PASO.length : p) + Math.random() / 2;
+    function veces(x) { return estado.vistos[x.id] || 0; }
+    function edad(x) { return x.edad || 0; }
+    function seguida(x) { return !!ult && !!letraDe(x) && letraDe(x) === letraDe(ult); }
+    function dentro(x) {
+      var c = claseDe(x), l = letraDe(x);
+      return !c || (hoy[c][l] || 0) < (c === 'escribir' ? 1 : 2);
     }
-    var elegido = cand.map(function (x) { return [nota(x), x]; }).sort(function (a, b) { return a[0] - b[0]; })[0][1];
-    estado.n++; estado.ultimo = elegido;
+    // Si lo permitido se acaba, se afloja de a poco; la letra ya escrita es lo último que se repite.
+    var filtros = [
+      function (x) { return !hoy.ids[x.id] && dentro(x) && !seguida(x); },
+      function (x) { return dentro(x) && !seguida(x) && x !== ult; },
+      function (x) { return claseDe(x) !== 'escribir' && !seguida(x) && x !== ult; },
+      function (x) { return x !== ult; },
+      function () { return true; }
+    ];
+    var cand = [], i;
+    for (i = 0; !cand.length && i < filtros.length; i++) cand = estado.lista.filter(filtros[i]);
+    var masNueva = Math.min.apply(null, estado.lista.map(edad));
+    var repasa = estado.n % 3 === 2;
+    if (repasa) {
+      var viejos = cand.filter(function (x) { return edad(x) > masNueva; });
+      if (viejos.length) cand = viejos; else repasa = false;
+    }
+    function paso(x) { var p = PASO.indexOf(x.tipo); return p < 0 ? PASO.length : p; }
+    function nota(x) {
+      var distinto = ult && x.tipo === ult.tipo ? 1 : 0;
+      // En el repaso rota lo que menos hizo; en lo nuevo manda la lección más reciente.
+      return repasa ? [veces(x), distinto, Math.random()]
+        : [veces(x) ? 1 : 0, edad(x), veces(x), estado.porTipo[x.tipo] || 0, distinto, etapa(x), paso(x), Math.random()];
+    }
+    var elegido = cand.map(function (x) { return [nota(x), x]; }).sort(function (a, b) {
+      for (var k = 0; k < a[0].length; k++) if (a[0][k] !== b[0][k]) return a[0][k] - b[0][k];
+      return 0;
+    })[0][1];
+    estado.n++; estado.ultimo = elegido; hoy.ids[elegido.id] = true;
+    var c = claseDe(elegido);
+    if (c) hoy[c][letraDe(elegido)] = (hoy[c][letraDe(elegido)] || 0) + 1;
     estado.porTipo[elegido.tipo] = (estado.porTipo[elegido.tipo] || 0) + 1;
     estado.vistos[elegido.id] = veces(elegido) + 1;
     return elegido;
   }
   function S() { return typeof window !== 'undefined' && window.WaveSilabas ? window.WaveSilabas : require('./taller-silabas.js'); }
-  function armarLista(filas, ultimaLeccion) {
+  function armarLista(filas, hechas) {
+    var recientes = [].concat(hechas || []), ultimaLeccion = recientes[0];
+    function edadDe(f) { var i = recientes.indexOf(f.lesson_id); return i < 0 ? recientes.length : i; }
     var vistos = {}, lista = [];
-    filas.forEach(function (f) {
+    // Primero las lecciones más recientes: si un ejercicio está en dos, vale la más nueva.
+    filas.slice().sort(function (a, b) { return edadDe(a) - edadDe(b); }).forEach(function (f) {
       var otro = /actividad=((?:sil|pal|fin|intr|rima|orto|son|frase)\.[a-z0-9]+\.[a-z]+)$/.exec(f.activity_path || '');
       if (otro) {
         S().abrir(otro[1]).forEach(function (x) {
           if (vistos[x.id]) return;
-          vistos[x.id] = true; x.repaso = f.lesson_id !== ultimaLeccion; lista.push(x);
+          vistos[x.id] = true; x.repaso = f.lesson_id !== ultimaLeccion; x.edad = edadDe(f); lista.push(x);
         });
         return;
       }
@@ -278,7 +308,7 @@
       if (tipo === 'ficha') { tipo = 'escribir'; id = m[1] + '-escribir-' + m[4]; }
       if (vistos[id]) return;
       vistos[id] = true;
-      lista.push({ id: id, letra: m[1], tipo: tipo, forma: m[4] || null, repaso: f.lesson_id !== ultimaLeccion });
+      lista.push({ id: id, letra: m[1], tipo: tipo, forma: m[4] || null, repaso: f.lesson_id !== ultimaLeccion, edad: edadDe(f) });
     });
     return lista;
   }
