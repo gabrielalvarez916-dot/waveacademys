@@ -153,7 +153,12 @@
   function entera(p) { return p.replace(/-/g, ''); }
   // Una fila de la base ("sil.m.oir", "pal.3.ventana", "fin.a.final"…) se abre en sus ejercicios.
   function I() { return typeof window !== 'undefined' && window.WaveInicio ? window.WaveInicio : require('./taller-inicio.js'); }
+  function H() { return typeof window !== 'undefined' && window.WaveHojas ? window.WaveHojas : require('./taller-hojas.js'); }
   function abrir(codigo) {
+    // "cur1." y "cur2.": lo mismo, en cursiva, según las letras que ya tienen lección de cursiva.
+    var c = /^cur([12])\.(.+)$/.exec(codigo);
+    if (c) return H().enCursiva(abrir(c[2]), c[1]);
+    if (/^(ver|pinta|leo|nube|art|lee|copia|dict)\./.test(codigo)) return H().abrir(codigo);
     if (/^(ini|dib|jero|caza)\./.test(codigo)) return I().abrir(codigo);
     var m = /^(sil|pal|fin|intr|rima|orto|son|frase)\.([a-z0-9]+)\.([a-z]+)$/.exec(codigo);
     if (!m || TIPOS[m[1]].indexOf(m[3]) < 0) return [];
@@ -204,6 +209,7 @@
 
   // ctx: herramientas de la sesión (titulos, escena, opciones, listo, aviso, decir, mezclar, audio, alSalir, demostrar, LETRAS).
   function ejercicio(item, ctx) {
+    if (/^(ver|pinta|leo|nube|art|lee|copia|dict)-/.test(item.tipo)) return H().ejercicio(item, ctx);
     if (/^(ini|dib|jero|caza)-/.test(item.tipo)) return I().ejercicio(item, ctx);
     var escena = ctx.escena, mezclar = ctx.mezclar, tipo = item.tipo, dato = item.dato;
     function paso(texto) { return { audio: (texto.indexOf('-') >= 0 || texto.length > 3 ? 'pal-' : 'sil-') + archivo(texto), texto: entera(texto) }; }

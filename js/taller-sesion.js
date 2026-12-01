@@ -224,9 +224,16 @@
     'frase.f3 pal.mp orto.mp pal.mb orto.mb orto.rsuave pal.rsuave orto.rini pal.rini orto.rr pal.rr orto.plural ' +
     'orto.que pal.que orto.gue pal.gue orto.guedie pal.guedie orto.ce pal.ce orto.ge pal.ge sil.dip pal.dip rima.humor').split(' ');
   // Dentro de una misma letra o sílaba: primero escuchar, al final lo que pide producir.
-  var PASO = ['ini-buscar', 'ini-igual', 'ini-camino', 'ini-pareja', 'ini-letra', 'ini-completar', 'ini-primera', 'dib-escribir', 'jero-escribir', 'caza-letras', 'son-unir', 'son-separar', 'frase-contar', 'frase-punto', 'frase-dibujo', 'frase-completar', 'frase-ordenar', 'frase-pegadas', 'frase-copiar', 'pal-mirar', 'orto-suena', 'orto-completa', 'orto-plural', 'sonido', 'imagen', 'escribir', 'voz', 'sil-oir', 'sil-palabra', 'sil-hoja', 'sil-dictado', 'pal-palmas', 'pal-ventana', 'pal-mezcla'];
+  var PASO = ['ini-buscar', 'ini-igual', 'ini-camino', 'ini-pareja', 'ini-letra', 'ini-completar', 'ini-primera', 'dib-escribir', 'jero-escribir', 'caza-letras', 'ver-encontrar', 'ver-derecha', 'pinta-figura', 'leo-unir', 'nube-armar', 'copia-dibujar', 'dict-escribir', 'lee-responder', 'art-completar', 'son-unir', 'son-separar', 'frase-contar', 'frase-punto', 'frase-dibujo', 'frase-completar', 'frase-ordenar', 'frase-pegadas', 'frase-copiar', 'pal-mirar', 'orto-suena', 'orto-completa', 'orto-plural', 'sonido', 'imagen', 'escribir', 'voz', 'sil-oir', 'sil-palabra', 'sil-hoja', 'sil-dictado', 'pal-palmas', 'pal-ventana', 'pal-mezcla'];
   function etapa(x) {
     // Los de sonido inicial van con su letra; escribir desde el dibujo, con sus palabras; la caza de letras, con las minúsculas.
+    // Lo que está en cursiva va junto, en la parte de cursiva.
+    if (x.cursiva) { var c = ORDEN.indexOf(x.letra); return ORDEN.indexOf('CURSIVA') + (c < 0 ? 0.999 : c / 1000); }
+    var hoja = /^(ver|pinta|leo|nube|art|lee|copia|dict)-/.exec(x.tipo);
+    if (hoja) {
+      var h = hoja[1], en = ORDEN.indexOf(h === 'leo' ? 'pal.' + x.grupo : h === 'nube' ? 'sil.' + x.grupo : h === 'copia' ? 'frase.' + x.grupo : h === 'dict' ? (x.grupo === 'f1' ? 'frase.f1' : 'orto.' + x.grupo) : h === 'art' || h === 'lee' ? 'frase.f3' : x.letra);
+      return en < 0 ? ORDEN.length : en + 0.5;
+    }
     var nuevo = /^(ini|dib|jero|caza)-/.exec(x.tipo);
     if (nuevo) {
       var base = ORDEN.indexOf(nuevo[1] === 'dib' ? 'pal.' + x.grupo : nuevo[1] === 'jero' ? 'frase.' + x.grupo : nuevo[1] === 'caza' ? 'MINUSCULA' : x.letra);
@@ -242,9 +249,9 @@
   }
 
   // Escribir: cada letra una sola vez por práctica (en cualquiera de sus formas). Escuchar: hasta dos veces y nunca seguidas.
-  var DE_ESCRIBIR = ['escribir', 'sil-hoja', 'sil-dictado', 'ini-primera', 'dib-escribir', 'jero-escribir'];
+  var DE_ESCRIBIR = ['escribir', 'sil-hoja', 'sil-dictado', 'ini-primera', 'dib-escribir', 'jero-escribir', 'nube-armar', 'copia-dibujar', 'dict-escribir'];
   var DE_ESCUCHAR = ['sonido', 'imagen', 'voz', 'sil-oir', 'sil-palabra', 'son-unir', 'son-separar', 'fin-final', 'intr-intruso',
-    'ini-buscar', 'ini-completar', 'ini-igual', 'ini-camino', 'ini-pareja', 'ini-letra', 'caza-letras'];
+    'ini-buscar', 'ini-completar', 'ini-igual', 'ini-camino', 'ini-pareja', 'ini-letra', 'caza-letras', 'ver-encontrar', 'ver-derecha', 'pinta-figura'];
   function letraDe(x) { return x.letra || x.grupo || null; }
   function claseDe(x) { return DE_ESCRIBIR.indexOf(x.tipo) >= 0 ? 'escribir' : DE_ESCUCHAR.indexOf(x.tipo) >= 0 ? 'escuchar' : null; }
 
@@ -300,7 +307,7 @@
     var vistos = {}, lista = [];
     // Primero las lecciones más recientes: si un ejercicio está en dos, vale la más nueva.
     filas.slice().sort(function (a, b) { return edadDe(a) - edadDe(b); }).forEach(function (f) {
-      var otro = /actividad=((?:sil|pal|fin|intr|rima|orto|son|frase|ini|dib|jero|caza)\.[a-z0-9-]+\.[a-z]+)$/.exec(f.activity_path || '');
+      var otro = /actividad=((?:cur[12]\.)?(?:sil|pal|fin|intr|rima|orto|son|frase|ini|dib|jero|caza|ver|pinta|leo|nube|art|lee|copia|dict)\.[a-z0-9-]+\.[a-z]+)$/.exec(f.activity_path || '');
       if (otro) {
         S().abrir(otro[1]).forEach(function (x) {
           if (vistos[x.id]) return;
@@ -308,14 +315,15 @@
         });
         return;
       }
-      var m = /actividad=(enie|ll|[a-z])-(sonido|imagen|voz|(escribir|ficha)-(mayuscula|minuscula|cursiva))$/.exec(f.activity_path || '');
+      var m = /actividad=(enie|ll|[a-z])-((?:sonido|imagen|voz)(?:-cur)?|(escribir|ficha)-(mayuscula|minuscula|cursiva))$/.exec(f.activity_path || '');
       if (!m || !INFO[m[1]]) return;
+      var enCur = /-cur$/.test(m[2]);
       // La hoja para imprimir va junto con "así se escribe": es un solo ejercicio.
-      var tipo = m[3] || m[2], id = m[1] + '-' + m[2];
+      var tipo = m[3] || m[2].replace('-cur', ''), id = m[1] + '-' + m[2];
       if (tipo === 'ficha') { tipo = 'escribir'; id = m[1] + '-escribir-' + m[4]; }
       if (vistos[id]) return;
       vistos[id] = true;
-      lista.push({ id: id, letra: m[1], tipo: tipo, forma: m[4] || null, repaso: f.lesson_id !== ultimaLeccion, edad: edadDe(f) });
+      lista.push({ id: id, letra: m[1], tipo: tipo, forma: m[4] || null, cursiva: enCur, repaso: f.lesson_id !== ultimaLeccion, edad: edadDe(f) });
     });
     return lista;
   }
@@ -360,6 +368,7 @@
     var aprendidas = Object.keys(lista.reduce(function (o, x) { if (INFO[x.letra]) o[x.letra] = 1; return o; }, {}));
     // Con las vocales siempre alcanza para armar tres opciones.
     'aeiou'.split('').forEach(function (v) { if (aprendidas.indexOf(v) < 0) aprendidas.push(v); });
+    var todasAprendidas = aprendidas;
     vista.innerHTML = '<div class="ts"><a class="taller-volver" href="#cursos">← Salir de la práctica</a>' +
       '<div class="ts-reloj"><span class="ts-tiempo" role="timer">⏱ 10:00</span><button type="button" class="ts-pausa">⏸ Pausar</button></div>' +
       '<div class="ts-barra" aria-label="Tiempo de práctica"><b></b></div>' +
@@ -571,6 +580,10 @@
         e = cola.shift(); estado.n++;
       } else e = elegir(estado);
       try { localStorage.setItem(clave, JSON.stringify(estado.vistos)); } catch (x) { /* sin memoria local: arranca desde el principio */ }
+      var conCursiva = !!e.cursiva;
+      escena.classList.toggle('ts-cursiva', conCursiva);
+      // En cursiva, las opciones salen solo de las letras que tienen lección de cursiva.
+      aprendidas = conCursiva ? 'aeioumpsltnd'.split('') : todasAprendidas;
       if (EJERCICIOS[e.tipo]) EJERCICIOS[e.tipo](e.letra, e.forma);
       else window.WaveSilabas.ejercicio(e, contexto);
     }
