@@ -39,7 +39,7 @@ def pedir(url):
     with urllib.request.urlopen(urllib.request.Request(url, headers={"xi-api-key": KEY}), timeout=120) as r:
         return r.read()
 
-def ya_pagado(texto):
+def ya_pagado(texto, modelo):
     """Busca en el historial de ElevenLabs un audio ya generado igual: bajarlo no vuelve a gastar créditos."""
     global HISTORIAL
     if HISTORIAL is None:
@@ -48,7 +48,7 @@ def ya_pagado(texto):
         except Exception as e:
             print("No se pudo leer el historial:", e); HISTORIAL = []
     for h in HISTORIAL:
-        if h.get("text") == texto and h.get("voice_id") == VOICE and h.get("model_id") == MODEL:
+        if h.get("text") == texto and h.get("voice_id") == VOICE and h.get("model_id") == modelo:
             try:
                 return pedir(f"https://api.elevenlabs.io/v1/history/{h['history_item_id']}/audio")
             except Exception as e:
@@ -61,11 +61,13 @@ for nombre, texto in PEDIDOS:
     destino = OUT / nombre
     if destino.exists() and destino.stat().st_size > 1000:
         print("Ya existe, no se repite:", destino.name); continue
-    viejo = ya_pagado(texto)
+    # Las sílabas sueltas se piden a otro modelo: el principal decía "ya" en vez de "ja".
+    modelo = "eleven_turbo_v2_5" if nombre.startswith("sil-") else MODEL
+    viejo = ya_pagado(texto, modelo)
     if viejo and len(viejo) > 1000:
         destino.write_bytes(viejo); print("Recuperado del historial (sin gastar):", destino.name); continue
     payload = json.dumps({
-        "text": texto, "model_id": MODEL, "language_code": "es",  # sin esto lee palabras sueltas en otro idioma
+        "text": texto, "model_id": modelo, "language_code": "es",  # sin esto lee palabras sueltas en otro idioma
         "voice_settings": {"stability": 0.5, "similarity_boost": 0.75}
     }).encode()
     req = urllib.request.Request(
