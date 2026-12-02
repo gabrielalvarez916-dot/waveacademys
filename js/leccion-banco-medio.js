@@ -197,13 +197,17 @@
     ['VACA', '🐄', 'PELOS', 'CAMINA', 'PASTO', 'TIERRA', 'DE LA PANZA'], ['TORTUGA', '🐢', 'CAPARAZÓN', 'CAMINA Y NADA', 'PLANTAS', 'AGUA Y TIERRA', 'DE UN HUEVO'], ['ÁGUILA', '🦅', 'PLUMAS', 'VUELA', 'OTROS ANIMALES', 'AIRE Y TIERRA', 'DE UN HUEVO'], ['SERPIENTE', '🐍', 'ESCAMAS', 'SE ARRASTRA', 'OTROS ANIMALES', 'TIERRA', 'DE UN HUEVO'], ['DELFÍN', '🐬', 'PIEL LISA', 'NADA', 'PECES', 'AGUA', 'DE LA PANZA'], ['MARIPOSA', '🦋', 'ALAS CON ESCAMITAS', 'VUELA', 'NÉCTAR DE LAS FLORES', 'AIRE Y TIERRA', 'DE UN HUEVO']];
   var RASGO = [['🧥', 'CUBIERTA', 2], ['🦶', 'SE MUEVE', 3], ['🍽️', 'COME', 4], ['🏡', 'VIVE EN', 5], ['🥚', 'NACE', 6]];
   M.animales = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
-    escena(el, sel('a', 'Animal', ANI.map(function (a, i) { return [i, a[0]]; }), 0), function (o) { var a = ANI[+(o.a || 0)] || ANI[0], P = [], fic = function (n) { return '<div class="md-ficha"><div class="md-emo">' + a[1] + '</div><h4>' + a[0] + '</h4>' + RASGO.slice(0, n).map(function (r, k) { return '<p class="' + (k === n - 1 ? 'on' : '') + '"><i>' + r[0] + '</i><span>' + r[1] + ':</span><b>' + a[r[2]] + '</b></p>'; }).join('') + '</div>'; };
-      P.push({ vis: fic(0), txt: 'VAMOS A ARMAR LA FICHA DEL ' + a[0] + ' MIRÁNDOLO POR FUERA.' }); RASGO.forEach(function (r, k) { P.push({ vis: fic(k + 1), txt: r[1] + ': <b>' + a[r[2]] + '</b>.' }); });
+    // p.rasgos: índices de RASGO que se muestran (solo lo de esa pantalla); p.solo: nombres de los animales del selector
+    var RS = Array.isArray(p.rasgos) && p.rasgos.length ? p.rasgos.map(function (k) { return RASGO[k]; }).filter(Boolean) : RASGO, LA = Array.isArray(p.solo) && p.solo.length ? p.solo.map(function (n) { return ANI.filter(function (a) { return a[0] === n; })[0]; }).filter(Boolean) : ANI; if (!LA.length) LA = ANI;
+    escena(el, sel('a', 'Animal', LA.map(function (a, i) { return [i, a[0]]; }), 0), function (o) { var a = LA[+(o.a || 0)] || LA[0], P = [], art = ['GALLINA', 'RANA', 'VACA', 'TORTUGA', 'SERPIENTE', 'MARIPOSA'].indexOf(a[0]) >= 0 ? 'LA ' : 'EL ', fic = function (n) { return '<div class="md-ficha"><div class="md-emo">' + a[1] + '</div><h4>' + a[0] + '</h4>' + RS.slice(0, n).map(function (r, k) { return '<p class="' + (k === n - 1 ? 'on' : '') + '"><i>' + r[0] + '</i><span>' + r[1] + ':</span><b>' + a[r[2]] + '</b></p>'; }).join('') + '</div>'; };
+      P.push({ vis: fic(0), txt: 'VAMOS A ARMAR LA FICHA DE ' + art + a[0] + ' MIRÁNDOLO POR FUERA.' }); RS.forEach(function (r, k) { P.push({ vis: fic(k + 1), txt: r[1] + ': <b>' + a[r[2]] + '</b>.' }); });
+      if (RS.length < RASGO.length) P.push({ vis: fic(RS.length), txt: 'CADA COSA QUE VEMOS DEL ANIMAL ES UN <b>RASGO</b>. CAMBIÁ EL ANIMAL Y ARMÁ OTRA FICHA.' });
       return P; });
   } };
   function rasgoDe(a, k) { return k === 3 ? (a[3].indexOf('SE ') === 0 ? a[3] : a[3].split(' ')[0]) : a[k]; }
   M.animales_x = { tipo: 'ejercicio', render: function (el, p, api) {
-    cajas(el, api, function () { var r = p.criterio != null ? RASGO[p.criterio] : pick(RASGO), vals = []; ANI.forEach(function (a) { var v = rasgoDe(a, r[2]); if (vals.indexOf(v) < 0) vals.push(v); }); var cs = mezclar(vals).slice(0, r[2] === 6 ? 2 : 3);
+    // p.valores: solo esas categorías (las que ya se explicaron)
+    cajas(el, api, function () { var r = p.criterio != null ? RASGO[p.criterio] : pick(RASGO), vals = []; ANI.forEach(function (a) { var v = rasgoDe(a, r[2]); if (vals.indexOf(v) < 0 && (!Array.isArray(p.valores) || p.valores.indexOf(v) >= 0)) vals.push(v); }); var cs = mezclar(vals).slice(0, r[2] === 6 ? 2 : 3);
       var it = mezclar(ANI.filter(function (a) { return cs.indexOf(rasgoDe(a, r[2])) >= 0; })).slice(0, 6);
       return { tit: 'UBICÁ CADA ANIMAL SEGÚN: ' + r[1] + '.', cajas: cs, items: it.map(function (a, i) { return { v: 'a' + i, t: a[1] + ' ' + a[0], c: cs.indexOf(rasgoDe(a, r[2])) }; }) }; }); otro(el);
   } };
@@ -333,6 +337,143 @@
     elegir(el, api, function () { var nom = ['SOFI', 'TOMI', 'ANA', 'LUCAS'], par = N.rot(2, u), a = 2 + Math.floor(Math.random() * 9), b = a + 1 + Math.floor(Math.random() * 4), ia = Math.floor(Math.random() * 4), ib = (ia + 1 + Math.floor(Math.random() * 3)) % 4, L = mezclar([['✋', 'MANO DE ' + nom[ia], a], ['✋', 'MANO DE ' + nom[ib], b]]);
       if (par) return { cons: '¿CUÁNTOS CUADRADITOS MIDE LA ' + L[0][1] + '?', html: tiras([L[0]], 1).replace(/<em>\d+<\/em>/, '<em>?</em>'), ops: [L[0][2], L[0][2] + 1, L[0][2] - 1].map(String), ok: String(L[0][2]), ayuda: 'CONTÁ LOS CUADRADITOS DE A UNO.', bien: '¡SÍ! MIDE ' + L[0][2] + ' CUADRADITOS.' };
       return { cons: '¿QUIÉN TIENE LA MANO MÁS LARGA?', html: tiras(L, 2), ops: [nom[ia], nom[ib]], ok: nom[ib], ayuda: 'MIRÁ CUÁL TIRA TIENE MÁS CUADRADITOS.', bien: '¡SÍ! LA MANO DE ' + nom[ib] + ': ' + b + ' CUADRADITOS.' }; });
+  } };
+
+
+  // ============ ANIMALES POR FUERA (Naturales 1, misión 2): cubierta con lupa, cómo se desplazan, qué comen, la boca y agrupar ============
+  function artA(n) { return ['GALLINA', 'RANA', 'VACA', 'TORTUGA', 'SERPIENTE', 'MARIPOSA', 'VÍBORA', 'LAGARTIJA', 'PALOMA', 'LOMBRIZ', 'JIRAFA', 'OVEJA'].indexOf(n) >= 0 ? 'LA ' : 'EL '; }
+  // --- cubierta: lo que se ve con la lupa ---
+  var CUB = { PELOS: ['#C68B59', 'MUCHOS PELITOS FINOS, UNO AL LADO DEL OTRO', 'SUAVES: ABRIGAN Y GUARDAN EL CALOR DEL CUERPO', ['🐶', '🐄', '🐻', '🐴']],
+    PLUMAS: ['#E1F5FE', 'PLUMAS QUE SE ENCIMAN COMO LAS TEJAS DE UN TECHO', 'LIVIANAS: ABRIGAN Y AYUDAN A VOLAR', ['🦜', '🐔', '🦆', '🕊️']],
+    ESCAMAS: ['#80CBC4', 'PLAQUITAS DURAS EN FILAS, UNA ENCIMA DE OTRA', 'DURAS Y LISAS: PROTEGEN LA PIEL', ['🐟', '🐍', '🦎', '🦈']],
+    'CAPARAZÓN': ['#8D6E63', 'UNA CAJA DURA HECHA DE PLACAS', 'MUY DURO: ES COMO UNA CASITA QUE LLEVA PUESTA', ['🐢']],
+    'PIEL DESNUDA': ['#81C784', 'PIEL SIN PELOS, SIN PLUMAS Y SIN ESCAMAS', 'HÚMEDA Y RESBALOSA: TIENE QUE ESTAR SIEMPRE MOJADA', ['🐸']] };
+  var CUBA = [['PERRO', '🐶', 'PELOS'], ['VACA', '🐄', 'PELOS'], ['OSO', '🐻', 'PELOS'], ['LORO', '🦜', 'PLUMAS'], ['GALLINA', '🐔', 'PLUMAS'], ['PATO', '🦆', 'PLUMAS'], ['PEZ', '🐟', 'ESCAMAS'], ['VÍBORA', '🐍', 'ESCAMAS'], ['LAGARTIJA', '🦎', 'ESCAMAS'], ['TORTUGA', '🐢', 'CAPARAZÓN'], ['RANA', '🐸', 'PIEL DESNUDA']];
+  var nLupa = 0;
+  function textura(t) { var s = '', x, y, f;
+    if (t === 'PELOS') { for (y = 18, f = 0; y < 210; y += 11, f++) for (x = 40 + (f % 2) * 5; x < 240; x += 10) s += '<path d="M' + x + ',' + y + ' q3,-8 8,-12" stroke="#7B4A22" stroke-width="2.4" fill="none" stroke-linecap="round"/>'; }
+    else if (t === 'PLUMAS') { for (y = 20, f = 0; y < 220; y += 30, f++) for (x = 30 + (f % 2) * 22; x < 260; x += 44) s += '<g transform="rotate(-20 ' + x + ' ' + y + ')"><ellipse cx="' + x + '" cy="' + y + '" rx="26" ry="13" fill="' + (f % 2 ? '#4FC3F7' : '#29B6F6') + '" stroke="#0277BD" stroke-width="2"/><line x1="' + (x - 24) + '" y1="' + y + '" x2="' + (x + 24) + '" y2="' + y + '" stroke="#01579B" stroke-width="2"/></g>'; }
+    else if (t === 'ESCAMAS') { for (y = 14, f = 0; y < 224; y += 15, f++) for (x = 28 + (f % 2) * 13; x < 262; x += 26) s += '<path d="M' + (x - 13) + ',' + y + ' a13,13 0 0,0 26,0" fill="#4DB6AC" stroke="#00695C" stroke-width="2"/>'; }
+    else if (t === 'CAPARAZÓN') { for (y = 10, f = 0; y < 230; y += 40, f++) for (x = 30 + (f % 2) * 34; x < 270; x += 68) s += '<polygon points="' + [0, 60, 120, 180, 240, 300].map(function (a) { return (x + 30 * Math.cos(a * Math.PI / 180)).toFixed(1) + ',' + (y + 30 * Math.sin(a * Math.PI / 180)).toFixed(1); }).join(' ') + '" fill="#A1887F" stroke="#4E342E" stroke-width="5"/>'; }
+    else { s += '<ellipse cx="100" cy="70" rx="22" ry="12" fill="#388E3C"/><ellipse cx="180" cy="150" rx="18" ry="10" fill="#388E3C"/><ellipse cx="90" cy="160" rx="14" ry="8" fill="#388E3C"/><ellipse cx="170" cy="60" rx="30" ry="9" fill="#fff" opacity=".5"/><ellipse cx="120" cy="120" rx="16" ry="6" fill="#fff" opacity=".45"/>'; }
+    return s; }
+  function lupa(t, pie) { var id = 'mdlupa' + (++nLupa);
+    return S(300, 250, '<defs><clipPath id="' + id + '"><circle cx="140" cy="115" r="92"/></clipPath></defs><g clip-path="url(#' + id + ')">' + rc(40, 15, 200, 200, CUB[t][0]) + textura(t) + '</g>' + ci(140, 115, 92, 'none') + '<circle cx="140" cy="115" r="96" fill="none" stroke="#37474F" stroke-width="10"/>' + '<line x1="208" y1="183" x2="268" y2="243" stroke="#5D4037" stroke-width="20" stroke-linecap="round"/>' + (pie ? tx(140, 236, pie, { a: 'middle', s: 16, w: 900 }) : '')); }
+  M.cubierta = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    var L = Array.isArray(p.solo) && p.solo.length ? CUBA.filter(function (a) { return p.solo.indexOf(a[2]) >= 0; }) : CUBA;
+    escena(el, sel('a', 'Animal', L.map(function (a, i) { return [i, a[0]]; }), 0), function (o) { var a = L[+(o.a || 0)] || L[0], c = CUB[a[2]];
+      return [{ vis: '<div class="md-emo">' + a[1] + '</div><p class="md-big">' + a[0] + '</p>', txt: 'VAMOS A MIRAR EL CUERPO DE ' + artA(a[0]) + a[0] + ' DE CERCA, CON UNA LUPA 🔍.' },
+        { vis: lupa(a[2]), txt: 'CON LA LUPA VEMOS ' + c[1] + '.' },
+        { vis: lupa(a[2], a[2]), txt: 'SU CUERPO ESTÁ CUBIERTO DE <b>' + a[2] + '</b>.' },
+        { vis: '<div class="md-lupa2">' + lupa(a[2], a[2]) + '<div class="md-emo">' + a[1] + '</div></div>', txt: 'SI LO TOCÁRAMOS: ' + c[2] + '.' },
+        { vis: card(a[1] + ' ' + a[0] + ' → ' + a[2]) + '<div class="md-emo md-chico">' + c[3].join(' ') + '</div>', txt: c[3].length > 1 ? 'OTROS ANIMALES TAMBIÉN TIENEN ' + a[2] + '. CAMBIÁ EL ANIMAL Y MIRÁ CON LA LUPA.' : 'POCOS ANIMALES TIENEN ' + a[2] + '. CAMBIÁ EL ANIMAL Y MIRÁ CON LA LUPA.' }]; });
+  } };
+  M.cubierta_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, T = p.todas ? Object.keys(CUB) : ['PELOS', 'PLUMAS', 'ESCAMAS'], L = CUBA.filter(function (a) { return T.indexOf(a[2]) >= 0; });
+    elegir(el, api, function () { var a = L[N.rot(L.length, u)];
+      if (Math.random() < 0.5) return { cons: 'ESTO SE VE CON LA LUPA. ¿DE QUÉ ESTÁ CUBIERTO ESTE ANIMAL?', html: lupa(a[2]), ops: mezclar([a[2]].concat(mezclar(T.filter(function (x) { return x !== a[2]; })).slice(0, 2))), ok: a[2], ayuda: 'PELOS: FINITOS. PLUMAS: COMO TEJAS. ESCAMAS: PLAQUITAS EN FILA.', bien: '¡SÍ! ' + a[2] + '.' };
+      var otros = mezclar(T.filter(function (x) { return x !== a[2]; })).slice(0, 2).map(function (t) { return pick(L.filter(function (b) { return b[2] === t; })); });
+      return { cons: 'LA LUPA MIRÓ A UNO DE ESTOS ANIMALES. ¿A CUÁL?', html: lupa(a[2]), ops: [a].concat(otros).map(function (b) { return b[1] + ' ' + b[0]; }), ok: a[1] + ' ' + a[0], ayuda: 'PRIMERO PENSÁ QUÉ CUBIERTA ES. DESPUÉS, QUÉ ANIMAL LA TIENE.', bien: '¡SÍ! ' + artA(a[0]) + a[0] + ' TIENE ' + a[2] + '.' }; });
+  } };
+
+  // --- desplazamiento: la pista con aire, tierra y agua ---
+  var DMOV = { CAMINA: ['CAMINA', 'POR LA TIERRA'], VUELA: ['VUELA', 'POR EL AIRE'], NADA: ['NADA', 'EN EL AGUA'], SALTA: ['SALTA', 'POR LA TIERRA'], REPTA: ['REPTA', 'ARRASTRANDO EL CUERPO POR EL SUELO'] };
+  var DES = [['PERRO', '🐶', [['CAMINA', 'CUATRO PATAS']]], ['CABALLO', '🐴', [['CAMINA', 'CUATRO PATAS LARGAS']]], ['LORO', '🦜', [['VUELA', 'DOS ALAS']]], ['PEZ', '🐟', [['NADA', 'ALETAS Y COLA']]],
+    ['PATO', '🦆', [['CAMINA', 'DOS PATAS'], ['NADA', 'PATAS CON PIEL ENTRE LOS DEDOS'], ['VUELA', 'DOS ALAS']]], ['RANA', '🐸', [['SALTA', 'PATAS DE ATRÁS LARGAS Y FUERTES'], ['NADA', 'PATAS DE ATRÁS QUE EMPUJAN EL AGUA']]], ['CANGURO', '🦘', [['SALTA', 'PATAS DE ATRÁS LARGAS Y FUERTES']]],
+    ['VÍBORA', '🐍', [['REPTA', '']]], ['LOMBRIZ', '🪱', [['REPTA', '']]], ['TORTUGA', '🐢', [['CAMINA', 'CUATRO PATAS CORTAS'], ['NADA', 'PATAS QUE USA COMO REMOS']]]];
+  var CAMINO = { CAMINA: ['M30,190 L196,190', 226, 184], SALTA: ['M30,195 q25,-55 50,0 q25,-55 50,0 q25,-55 50,0', 206, 186], REPTA: ['M30,200 q15,-14 30,0 t30,0 t30,0 t30,0 t30,0', 208, 192], VUELA: ['M40,100 C110,20 190,110 250,44', 280, 36], NADA: ['M272,195 q15,-12 30,0 t30,0 t30,0', 382, 190] };
+  function pista(e, modos, quien) { var s = '<defs><marker id="mdflc" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="' + C.coral + '"/></marker></defs>' + rc(0, 0, 400, 130, '#E3F2FD') + rc(0, 130, 262, 100, '#C5E1A5') + rc(262, 130, 138, 100, '#81D4FA') + '<path d="M270,150 q10,-6 20,0 t20,0 t20,0 t20,0 t20,0 t20,0" stroke="#fff" stroke-width="2" fill="none"/>' +
+      tx(10, 22, '☁️ AIRE', { s: 13, w: 900, c: C.azul }) + tx(10, 150, '🌱 TIERRA', { s: 13, w: 900, c: C.verde }) + tx(390, 150, 'AGUA 💧', { a: 'end', s: 13, w: 900, c: '#01579B' });
+    (modos || []).forEach(function (m) { var k = CAMINO[m]; s += '<path d="' + k[0] + '" stroke="' + C.coral + '" stroke-width="4" fill="none" stroke-dasharray="9 6" marker-end="url(#mdflc)"/>' + (m === 'CAMINA' ? em(80, 206, '🐾', 14) + em(140, 206, '🐾', 14) : '') + (quien !== false ? em(k[1], k[2], e, 30) : ''); });
+    if (!modos || !modos.length) s += em(40, 180, e, 34);
+    return S(400, 230, s); }
+  M.desplazamiento = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    var L = Array.isArray(p.solo) && p.solo.length ? DES.filter(function (a) { return a[2].every(function (m) { return p.solo.indexOf(m[0]) >= 0; }); }) : DES;
+    escena(el, sel('a', 'Animal', L.map(function (a, i) { return [i, a[0]]; }), 0), function (o) { var a = L[+(o.a || 0)] || L[0], art = artA(a[0]), P = [], ya = [];
+      P.push({ vis: pista(a[1], []), txt: '¿CÓMO SE DESPLAZA ' + art + a[0] + '? PARA SABERLO, MIRAMOS SU CUERPO.' });
+      a[2].forEach(function (m) { var sin = !m[1]; P.push({ vis: pista(a[1], ya.slice()) + card('👀 ' + (sin ? 'NO TIENE PATAS' : 'TIENE ' + m[1])), txt: sin ? 'MIRAMOS SU CUERPO: NO TIENE PATAS, NI ALAS, NI ALETAS.' : 'MIRAMOS SU CUERPO: TIENE ' + m[1] + '.' }); ya.push(m[0]); P.push({ vis: pista(a[1], ya.slice()), txt: (sin ? 'SIN PATAS, ' : 'CON SUS ' + m[1] + ', ') + '<b>' + DMOV[m[0]][0] + '</b> ' + DMOV[m[0]][1] + '.' }); });
+      P.push({ vis: pista(a[1], ya) + card(a[1] + ' ' + a[0] + ': ' + ya.join(', ')), txt: a[2].length > 1 ? 'SE DESPLAZA DE ' + a[2].length + ' FORMAS DISTINTAS. ¡HAY ANIMALES QUE SE MUEVEN DE VARIAS MANERAS!' : 'LAS PARTES DE SU CUERPO NOS DAN LA PISTA. CAMBIÁ EL ANIMAL.' });
+      return P; });
+  } };
+  M.desplazamiento_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, T = Array.isArray(p.solo) && p.solo.length ? p.solo : Object.keys(DMOV), L = [];
+    DES.forEach(function (a) { if (a[2].length === 1 && T.indexOf(a[2][0][0]) >= 0) L.push(a); });
+    elegir(el, api, function () { var a = L[N.rot(L.length, u)], m = a[2][0];
+      if (Math.random() < 0.5) return { cons: (m[1] ? 'UN ANIMAL TIENE ' + m[1] : 'UN ANIMAL NO TIENE PATAS, NI ALAS, NI ALETAS') + '. ¿CÓMO SE DESPLAZA?', html: '<div class="md-emo">❓</div>', ops: mezclar([m[0]].concat(mezclar(T.filter(function (x) { return x !== m[0]; })).slice(0, 2))), ok: m[0], ayuda: 'MIRÁ LA PARTE DEL CUERPO QUE USA PARA MOVERSE.', bien: '¡SÍ! COMO ' + artA(a[0]) + a[0] + ' ' + a[1] + '.' };
+      var otros = mezclar(L.filter(function (b) { return b[2][0][0] !== m[0]; })), ops = [a], vistos = [m[0]]; otros.forEach(function (b) { if (ops.length < 3 && vistos.indexOf(b[2][0][0]) < 0) { ops.push(b); vistos.push(b[2][0][0]); } });
+      return { cons: 'UN ANIMAL DEJÓ ESTE CAMINO. ¿QUIÉN FUE?', html: pista('', [m[0]], false), ops: ops.map(function (b) { return b[1] + ' ' + b[0]; }), ok: a[1] + ' ' + a[0], ayuda: 'MIRÁ POR DÓNDE VA EL CAMINO: AIRE, TIERRA O AGUA.', bien: '¡SÍ! ' + artA(a[0]) + a[0] + ' ' + DMOV[m[0]][0] + '.' }; });
+  } };
+
+  // --- dieta: el plato de cada animal ---
+  var COMI = { '🥕': ['ZANAHORIA', 0], '🥬': ['LECHUGA', 0], '🌿': ['PASTO', 0], '🍃': ['HOJAS', 0], '🌽': ['MAÍZ', 0], '🫐': ['FRUTITAS', 0], '🌻': ['SEMILLAS', 0], '🦓': ['CEBRA', 1], '🐃': ['BÚFALO', 1], '🐭': ['RATÓN', 1], '🐟': ['PEZ', 1], '🪰': ['MOSCA', 1], '🦗': ['GRILLO', 1], '🐛': ['GUSANO', 1] };
+  var DIETA = [['CONEJO', '🐰', ['🥕', '🥬', '🌿']], ['VACA', '🐄', ['🌿', '🍃']], ['JIRAFA', '🦒', ['🍃', '🌿']], ['PALOMA', '🕊️', ['🌻', '🌽']], ['LEÓN', '🦁', ['🦓', '🐃']], ['ÁGUILA', '🦅', ['🐭', '🐟']], ['RANA', '🐸', ['🪰', '🦗']], ['GALLINA', '🐔', ['🌽', '🐛', '🦗']], ['OSO', '🐻', ['🫐', '🐟', '🍃']], ['CERDO', '🐷', ['🌽', '🥕', '🐛']]];
+  var GRUPO_D = ['🌱 COME PLANTAS', '🐾 COME OTROS ANIMALES', '🍽️ COME DE TODO'];
+  function grupoD(a) { var t = a[2].map(function (f) { return COMI[f][1]; }); return t.indexOf(0) >= 0 && t.indexOf(1) >= 0 ? 2 : t[0]; }
+  function plato(F, et) { return '<div class="md-plato">' + (F.length ? F.map(function (f) { return '<span><i>' + f + '</i><b>' + COMI[f][0] + '</b>' + (et ? '<small class="' + (COMI[f][1] ? 'ani' : 'pla') + '">' + (COMI[f][1] ? '🐾 ANIMAL' : '🌱 PLANTA') + '</small>' : '') + '</span>'; }).join('') : '<em>🍽️</em>') + '</div>'; }
+  function tresD(k) { return '<div class="md-tira3">' + GRUPO_D.map(function (g, j) { return '<span class="' + (j === k ? 'on' : '') + '" style="font-size:1rem;font-weight:900">' + g + '</span>'; }).join('') + '</div>'; }
+  M.dieta = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('a', 'Animal', DIETA.map(function (a, i) { return [i, a[0]]; }), 0), function (o) { var a = DIETA[+(o.a || 0)] || DIETA[0], art = artA(a[0]), g = grupoD(a), P = [];
+      P.push({ vis: '<div class="md-emo">' + a[1] + '</div>' + plato([]), txt: '¿QUÉ COME ' + art + a[0] + '? VAMOS A LLENAR SU PLATO.' });
+      a[2].forEach(function (f, k) { P.push({ vis: '<div class="md-emo">' + a[1] + '</div>' + plato(a[2].slice(0, k + 1)), txt: 'COME ' + COMI[f][0] + ' ' + f + '.' }); });
+      P.push({ vis: '<div class="md-emo">' + a[1] + '</div>' + plato(a[2], true), txt: 'AHORA MIRAMOS CADA ALIMENTO: ¿ES UNA PLANTA 🌱 O UN ANIMAL 🐾?' });
+      P.push({ vis: plato(a[2], true) + tresD(g), txt: g === 2 ? 'EN SU PLATO HAY PLANTAS Y ANIMALES: <b>COME DE TODO</b>.' : g === 0 ? 'EN SU PLATO HAY SOLO PLANTAS: <b>COME PLANTAS</b>.' : 'EN SU PLATO HAY SOLO ANIMALES: <b>COME OTROS ANIMALES</b>.' });
+      return P; });
+  } };
+  M.dieta_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var a = DIETA[N.rot(DIETA.length, u)], g = grupoD(a);
+      if (Math.random() < 0.5) return { cons: 'ESTE ES EL PLATO ' + (a[0] === 'ÁGUILA' ? 'DEL ' : artA(a[0]) === 'LA ' ? 'DE LA ' : 'DEL ') + a[1] + ' ' + a[0] + '. ¿CÓMO SE ALIMENTA?', html: plato(a[2]), ops: GRUPO_D.slice(), ok: GRUPO_D[g], ayuda: 'MIRÁ CADA ALIMENTO: ¿ES PLANTA O ANIMAL? ¿HAY DE LOS DOS?', bien: '¡SÍ! ' + GRUPO_D[g].slice(3) + '.' };
+      var otros = mezclar(DIETA.filter(function (b) { return grupoD(b) !== g; })), ops = [a], gs = [g]; otros.forEach(function (b) { if (ops.length < 3 && gs.indexOf(grupoD(b)) < 0) { ops.push(b); gs.push(grupoD(b)); } });
+      return { cons: '¿DE QUIÉN ES ESTE PLATO?', html: plato(a[2]), ops: ops.map(function (b) { return b[1] + ' ' + b[0]; }), ok: a[1] + ' ' + a[0], ayuda: 'PENSÁ: ¿ES UN PLATO DE PLANTAS, DE ANIMALES O DE LAS DOS COSAS? ¿QUIÉN COME ASÍ?', bien: '¡SÍ! ES EL PLATO ' + (artA(a[0]) === 'LA ' ? 'DE LA ' : 'DEL ') + a[0] + '.' }; });
+  } };
+
+  // --- la boca da pistas: dientes filosos, chatos o de los dos; picos ---
+  var BOCA = { filosos: ['DIENTES FILOSOS Y PUNTIAGUDOS', 'CORTAN Y DESGARRAN LA CARNE, COMO UN CUCHILLO', 1], chatos: ['DIENTES CHATOS Y ANCHOS', 'MUELEN EL PASTO Y LAS HOJAS, COMO DOS PIEDRAS', 0],
+    mixtos: ['DIENTES FILOSOS ADELANTE Y CHATOS ATRÁS', 'CORTAN Y TAMBIÉN MUELEN: SIRVEN PARA TODO', 2], gancho: ['UN PICO CON LA PUNTA EN FORMA DE GANCHO', 'DESGARRA LA CARNE DE SUS PRESAS', 1], fuerte: ['UN PICO CORTO, CURVO Y MUY FUERTE', 'ROMPE SEMILLAS DURAS Y ABRE FRUTAS', 0] };
+  var BOCAS = [['LEÓN', '🦁', 'filosos'], ['GATO', '🐱', 'filosos'], ['VACA', '🐄', 'chatos'], ['CABALLO', '🐴', 'chatos'], ['OSO', '🐻', 'mixtos'], ['CERDO', '🐷', 'mixtos'], ['ÁGUILA', '🦅', 'gancho'], ['LORO', '🦜', 'fuerte']];
+  function dibBoca(t) { var s = '', i, x;
+    if (t === 'gancho' || t === 'fuerte') { s = rc(0, 0, 300, 190, '#FFF8E1') + (t === 'gancho' ? '<path d="M40,70 Q170,40 250,90 Q262,118 238,132 Q236,108 214,104 L40,104 Z" fill="#FBC02D" stroke="#5D4037" stroke-width="3"/><path d="M40,110 L200,110 Q160,140 40,132 Z" fill="#F9A825" stroke="#5D4037" stroke-width="3"/>'
+        : '<path d="M60,60 Q150,20 210,80 Q232,120 200,150 Q196,112 168,104 L60,104 Z" fill="#424242" stroke="#212121" stroke-width="3"/><path d="M60,110 L160,110 Q170,150 120,156 Q80,150 60,134 Z" fill="#616161" stroke="#212121" stroke-width="3"/>') + ci(28, 70, 9, '#fff', C.osc) + ci(28, 70, 4, C.osc); return S(300, 190, s); }
+    s = rc(20, 20, 260, 40, '#F48FB1', '#AD1457', 18) + rc(20, 130, 260, 40, '#F48FB1', '#AD1457', 18) + rc(20, 60, 260, 70, '#4A1C2A');
+    for (i = 0; i < 8; i++) { x = 30 + i * 30; var fil = t === 'filosos' || (t === 'mixtos' && i < 4);
+      s += fil ? '<polygon points="' + x + ',60 ' + (x + 26) + ',60 ' + (x + 13) + ',' + (i % 3 === 1 ? 104 : 92) + '" fill="#fff" stroke="' + C.osc + '" stroke-width="2"/><polygon points="' + (x + 2) + ',130 ' + (x + 28) + ',130 ' + (x + 15) + ',' + (i % 3 === 1 ? 88 : 100) + '" fill="#fff" stroke="' + C.osc + '" stroke-width="2"/>'
+        : rc(x + 1, 60, 27, 26, '#fff', C.osc, 4) + rc(x + 1, 104, 27, 26, '#fff', C.osc, 4); }
+    if (t === 'mixtos') s += tx(80, 186, 'ADELANTE', { a: 'middle', s: 12, w: 900, c: C.coral }) + tx(210, 186, 'ATRÁS', { a: 'middle', s: 12, w: 900, c: C.coral });
+    return S(300, 192, s); }
+  M.dientes = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('a', 'Animal', BOCAS.map(function (a, i) { return [i, a[0]]; }), 0), function (o) { var a = BOCAS[+(o.a || 0)] || BOCAS[0], b = BOCA[a[2]], art = artA(a[0]);
+      return [{ vis: '<div class="md-emo">' + a[1] + '</div><p class="md-big">' + a[0] + '</p>', txt: 'LA BOCA DA PISTAS DE LO QUE COME UN ANIMAL. MIRAMOS LA BOCA DE ' + art + a[0] + '.' },
+        { vis: dibBoca(a[2]), txt: 'TIENE ' + b[0] + '.' },
+        { vis: dibBoca(a[2]) + card('🔧 ' + b[1]), txt: 'PARA QUÉ LE SIRVE: ' + b[1] + '.' },
+        { vis: dibBoca(a[2]) + tresD(b[2]), txt: 'POR ESO PENSAMOS QUE ' + art + a[0] + ' <b>' + GRUPO_D[b[2]].slice(3) + '</b>. CAMBIÁ EL ANIMAL Y COMPARÁ LAS BOCAS.' }]; });
+  } };
+  M.dientes_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var a = BOCAS[N.rot(BOCAS.length, u)], b = BOCA[a[2]];
+      return { cons: 'ESTA ES LA BOCA DE UN ANIMAL: TIENE ' + b[0] + '. ¿QUÉ COME?', html: dibBoca(a[2]), ops: GRUPO_D.slice(), ok: GRUPO_D[b[2]], ayuda: 'FILOSOS CORTAN CARNE; CHATOS MUELEN PLANTAS; LOS DOS, DE TODO.', bien: '¡SÍ! ES LA BOCA ' + (artA(a[0]) === 'LA ' ? 'DE LA ' : 'DEL ') + a[1] + ' ' + a[0] + '.' }; });
+  } };
+
+  // --- agrupar: los mismos animales, en aros distintos según el rasgo que elegimos ---
+  var AGR = [['VACA', '🐄', 'PELOS', 'CAMINA', 'PLANTAS'], ['LEÓN', '🦁', 'PELOS', 'CAMINA', 'OTROS ANIMALES'], ['LORO', '🦜', 'PLUMAS', 'VUELA', 'PLANTAS'], ['GALLINA', '🐔', 'PLUMAS', 'CAMINA', 'DE TODO'], ['TIBURÓN', '🦈', 'ESCAMAS', 'NADA', 'OTROS ANIMALES'], ['VÍBORA', '🐍', 'ESCAMAS', 'REPTA', 'OTROS ANIMALES'],
+    ['CONEJO', '🐰', 'PELOS', 'SALTA', 'PLANTAS'], ['ÁGUILA', '🦅', 'PLUMAS', 'VUELA', 'OTROS ANIMALES'], ['OSO', '🐻', 'PELOS', 'CAMINA', 'DE TODO'], ['PALOMA', '🕊️', 'PLUMAS', 'VUELA', 'PLANTAS'], ['CABALLO', '🐴', 'PELOS', 'CAMINA', 'PLANTAS'], ['LAGARTIJA', '🦎', 'ESCAMAS', 'CAMINA', 'OTROS ANIMALES']];
+  var CRIT = [['CUBIERTA', 2, 'DE QUÉ ESTÁ CUBIERTO'], ['SE MUEVE', 3, 'CÓMO SE DESPLAZA'], ['COME', 4, 'QUÉ COME']];
+  function aros(L, k, hasta) { var vals = []; L.forEach(function (a) { if (vals.indexOf(a[k]) < 0) vals.push(a[k]); });
+    var dentro = vals.slice(0, hasta), fuera = L.filter(function (a) { return dentro.indexOf(a[k]) < 0; });
+    return '<div class="md-aros">' + vals.map(function (v, j) { return '<div class="' + (j < hasta ? 'on' : '') + '"><h4>' + v + '</h4>' + (j < hasta ? L.filter(function (a) { return a[k] === v; }).map(function (a) { return ficha(a[1], a[0]); }).join('') : '') + '</div>'; }).join('') + '</div>' + (fuera.length ? fila(fuera.map(function (a) { return ficha(a[1], a[0]); }).join('')) : ''); }
+  M.agrupar = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var L = AGR.slice(0, 6);
+    escena(el, sel('c', 'Rasgo', CRIT.map(function (c, i) { return [i, c[0]]; }), p.criterio || 0), function (o) { var c = CRIT[+(o.c || 0)] || CRIT[0], vals = [], P = [];
+      L.forEach(function (a) { if (vals.indexOf(a[c[1]]) < 0) vals.push(a[c[1]]); });
+      P.push({ vis: fila(L.map(function (a) { return ficha(a[1], a[0]); }).join('')), txt: 'TENEMOS SEIS ANIMALES MEZCLADOS. ¿CÓMO LOS PODEMOS AGRUPAR?' });
+      P.push({ vis: card('🔎 RASGO ELEGIDO: ' + c[2]) + aros(L, c[1], 0), txt: 'PRIMERO ELEGIMOS <b>UN RASGO</b> PARA MIRAR: ' + c[2] + '. HACEMOS UN ARO PARA CADA RESPUESTA.' });
+      vals.forEach(function (v, j) { var g = L.filter(function (a) { return a[c[1]] === v; }); P.push({ vis: aros(L, c[1], j + 1), txt: g.map(function (a) { return a[0]; }).join(g.length > 2 ? ', ' : ' Y ').replace(/, ([^,]*)$/, ' Y $1') + (g.length > 1 ? ' VAN' : ' VA') + ' AL ARO <b>' + v + '</b>.' }); });
+      P.push({ vis: aros(L, c[1], vals.length), txt: 'CADA GRUPO JUNTA A LOS QUE SE PARECEN EN ESE RASGO. ELEGÍ OTRO RASGO ARRIBA: ¡LOS MISMOS ANIMALES QUEDAN EN OTROS GRUPOS!' });
+      return P; });
+  } };
+  function particion(L, k) { var g = {}; L.forEach(function (a, i) { (g[a[k]] = g[a[k]] || []).push(i); }); return Object.keys(g).map(function (v) { return g[v].join(','); }).sort().join('|'); }
+  M.agrupar_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var modo = N.rot(2, u);
+      if (modo === 0) { var c, v, dentro, intruso, n = 0; do { c = pick(CRIT); v = pick(AGR)[c[1]]; dentro = mezclar(AGR.filter(function (a) { return a[c[1]] === v; })).slice(0, 3); intruso = pick(AGR.filter(function (a) { return a[c[1]] !== v; })); n++; } while (dentro.length < 3 && n < 50);
+        var g = mezclar(dentro.concat([intruso]));
+        return { cons: 'SOFI ARMÓ EL GRUPO <b>«' + c[0] + ': ' + v + '»</b>. ¿QUIÉN NO VA EN ESTE GRUPO?', html: '<div class="md-aros"><div class="on"><h4>' + c[0] + ': ' + v + '</h4>' + g.map(function (a) { return ficha(a[1], a[0]); }).join('') + '</div></div>', ops: g.map(function (a) { return a[1] + ' ' + a[0]; }), ok: intruso[1] + ' ' + intruso[0], ayuda: 'MIRÁ EL RASGO DEL GRUPO Y PENSÁ CADA ANIMAL.', bien: '¡SÍ! ' + artA(intruso[0]) + intruso[0] + ' NO VA: ' + (c[1] === 2 ? 'TIENE ' : c[1] === 3 ? '' : 'COME ') + intruso[c[1]] + '.' }; }
+      var L, cr, m = 0; do { L = mezclar(AGR.slice()).slice(0, 5); cr = pick(CRIT); m++; } while (m < 80 && (particion(L, cr[1]).split('|').length < 2 || CRIT.some(function (o) { return o !== cr && particion(L, o[1]) === particion(L, cr[1]); })));
+      var vals = []; L.forEach(function (a) { if (vals.indexOf(a[cr[1]]) < 0) vals.push(a[cr[1]]); });
+      return { cons: 'TOMI ARMÓ ESTOS GRUPOS. ¿QUÉ RASGO ELIGIÓ?', html: '<div class="md-aros">' + vals.map(function (v) { return '<div class="on"><h4>?</h4>' + L.filter(function (a) { return a[cr[1]] === v; }).map(function (a) { return ficha(a[1], a[0]); }).join('') + '</div>'; }).join('') + '</div>', ops: CRIT.map(function (c) { return c[2]; }), ok: cr[2], ayuda: 'BUSCÁ QUÉ TIENEN IGUAL LOS QUE ESTÁN EN EL MISMO ARO.', bien: '¡SÍ! LOS AGRUPÓ POR ' + cr[2] + '.' }; });
   } };
 
   // ================================================== SOCIALES ==================================================
@@ -608,6 +749,8 @@
     '.md-sent{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}.md-sent div{padding:10px;border:2px solid #E3ECEA;border-radius:14px;text-align:center;display:flex;flex-direction:column}.md-sent div.on{border-color:#087E83;background:#D7F0E9}.md-sent i{font-style:normal;font-size:2rem}',
     '.md-ficha{max-width:340px;margin:0 auto;padding:12px;border:3px solid #087E83;border-radius:18px;background:#fff}.md-ficha h4{margin:0 0 6px;text-align:center;font-size:1.3rem}.md-ficha p{display:flex;gap:8px;align-items:center;margin:4px 0;padding:6px 8px;border-radius:10px;background:#F5F9F8}.md-ficha p.on{background:#FFE082}.md-ficha p i{font-style:normal;font-size:1.3rem}.md-ficha p span{color:#4b6a6c;font-weight:700}',
     '.md-ciclo{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px}.md-ciclo span{display:flex;flex-direction:column;align-items:center;min-width:76px;padding:8px;border:2px dashed #9dbdb9;border-radius:14px}.md-ciclo span.on{border-style:solid;border-color:#087E83;background:#D7F0E9}.md-ciclo i{font-style:normal;font-size:2.2rem}.md-ciclo b{font-size:.85rem}.md-ciclo em{font-style:normal;font-weight:900;color:#C2552E}',
+    '.md-lupa2{display:flex;align-items:center;justify-content:center;gap:6px}.md-lupa2 svg{width:62%;max-width:260px}.md-chico{font-size:2rem}.md-plato{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:8px auto;width:min(300px,100%);min-height:150px;padding:18px;border-radius:50%;background:radial-gradient(circle,#fff 55%,#E0F2F1 56%,#fff 70%);border:4px solid #9dbdb9}.md-plato span{display:flex;flex-direction:column;align-items:center}.md-plato i{font-style:normal;font-size:2.2rem}.md-plato b{font-size:.8rem}.md-plato small{font-size:.65rem;font-weight:900;padding:1px 5px;border-radius:8px}.md-plato small.pla{background:#C8E6C9}.md-plato small.ani{background:#FFCCBC}.md-plato em{font-style:normal;font-size:2.4rem;opacity:.35}',
+    '.md-aros{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:6px 0}.md-aros>div{flex:1 1 120px;max-width:200px;min-height:110px;padding:8px;border:3px dashed #9dbdb9;border-radius:50px;display:flex;flex-wrap:wrap;gap:4px;justify-content:center;align-content:flex-start}.md-aros>div.on{border-style:solid;border-color:#087E83;background:#F3FBF7}.md-aros h4{width:100%;margin:0 0 4px;text-align:center;font-size:.85rem}.md-aros .md-f{min-width:0;padding:4px 6px}.md-aros .md-f i{font-size:1.6rem}.md-aros .md-f b{font-size:.7rem}',
     '.md-reg{margin:6px auto;border-collapse:collapse;font-size:1.05rem;font-weight:800}.md-reg th,.md-reg td{border:2px solid #087E83;padding:8px 12px;text-align:center}.md-reg th{background:#D7F0E9}.md-reg tr.on td{background:#FFE082}',
     '.md-cuad p{display:flex;align-items:center;gap:8px;margin:8px 0;padding:6px;border-radius:12px}.md-cuad p.on{background:#FFE082}.md-cuad b{min-width:120px;font-size:.95rem}.md-cuad span{display:flex;flex-wrap:wrap;gap:2px}.md-cuad i{width:18px;height:18px;border:2px solid #087E83;background:#D7F0E9;border-radius:3px}.md-cuad em{font-style:normal;font-weight:900;font-size:1.3rem;color:#C2552E;margin-left:6px}',
     '.md-pruebas p{display:flex;gap:8px;align-items:center;margin:6px auto;max-width:420px;padding:8px 10px;border-radius:12px;background:#F5F9F8;font-weight:700}.md-pruebas p.on{background:#FFE082}.md-pruebas i{font-style:normal;font-size:1.4rem}.md-pruebas b{margin-left:auto}',

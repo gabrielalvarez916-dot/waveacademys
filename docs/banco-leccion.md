@@ -240,6 +240,12 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Naturales | `lavado` / `lavado_x` | lavarse las manos: los cinco pasos (selector del momento); práctica: qué paso falta |
 | Naturales | `registro` / `registro_x` | observar, contar y anotar en una tabla; práctica: contar y elegir qué se anota |
 | Naturales | `medir` / `medir_x` | medir partes del cuerpo con cuadraditos y comparar; práctica: contar cuadraditos o elegir la tira más larga |
+| Naturales | `cubierta` / `cubierta_x` | la lupa muestra de cerca pelos, plumas, escamas, caparazón o piel desnuda; `solo` (cubiertas del selector); práctica: qué cubierta o qué animal ve la lupa (`todas` suma caparazón y piel desnuda) |
+| Naturales | `desplazamiento` / `desplazamiento_x` | pista con aire, tierra y agua: la parte del cuerpo y el camino que deja (camina, vuela, nada, salta, repta); `solo` (formas ya explicadas); práctica: por la parte del cuerpo o por el camino |
+| Naturales | `dieta` / `dieta_x` | el plato del animal: cada alimento es planta o animal → come plantas, otros animales o de todo; práctica: cómo come o de quién es el plato |
+| Naturales | `dientes` / `dientes_x` | la boca da pistas: dientes filosos, chatos o de los dos, pico en gancho o pico fuerte; práctica: qué come por la boca |
+| Naturales | `agrupar` / `agrupar_x` | los mismos seis animales en aros según el rasgo elegido (cubierta, se mueve, come); práctica: quién no va en el grupo o qué rasgo se usó |
+| Naturales | `animales` (agregado) | `rasgos` (índices de lo que muestra la ficha) y `solo` (animales del selector, en ese orden); `animales_x` acepta `valores` (solo esas categorías) |
 | Sociales | `plano` / `plano_x` | plano del barrio, puntos cardinales y recorridos |
 | Sociales | `campo_ciudad` / `campo_ciudad_x` | — |
 | Sociales | `campo_mesa` / `campo_mesa_x` | `producto`: leche, pan, dulce |

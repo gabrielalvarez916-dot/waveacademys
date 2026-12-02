@@ -124,57 +124,196 @@
     }
    ],
    "carpeta": [
-    "¿De qué está cubierto el gato?",
-    "¿De qué está cubierta la gallina?",
-    "¿De qué está cubierta la víbora?"
+    "MIRÁ ESTOS ANIMALES: 🐶 PERRO, 🦜 LORO Y 🐟 PEZ. DIBUJÁ CADA UNO Y ESCRIBÍ AL LADO DE QUÉ ESTÁ CUBIERTO.",
+    "DIBUJÁ UNA LUPA 🔍 GRANDE. ADENTRO, DIBUJÁ CÓMO SE VEN DE CERCA LAS PLUMAS DE UNA GALLINA 🐔.",
+    "UN OSO 🐻 VIVE DONDE HAY NIEVE ❄️ Y HACE MUCHO FRÍO. ¿POR QUÉ LE SIRVEN SUS PELOS LARGOS Y GRUESOS? DIBUJÁ AL OSO Y ESCRIBÍ TU RESPUESTA.",
+    "TOMI DICE: «LA VÍBORA 🐍 NO TIENE ESCAMAS PORQUE NO VIVE EN EL AGUA». ¿TIENE RAZÓN? ESCRIBÍ DE QUÉ ESTÁ CUBIERTA LA VÍBORA."
    ],
    "respuestas_carpeta": [
     [
-     "PELOS",
-     "pelos",
-     "Pelos",
-     "DE PELOS",
-     "de pelos",
-     "De pelos",
-     "PELO",
-     "pelo",
-     "Pelo"
+     "PERRO PELOS, LORO PLUMAS, PEZ ESCAMAS"
     ],
     [
-     "PLUMAS",
-     "plumas",
-     "Plumas",
-     "DE PLUMAS",
-     "de plumas",
-     "De plumas",
-     "PLUMA",
-     "pluma",
-     "Pluma"
+     "PLUMAS"
     ],
     [
-     "ESCAMAS",
-     "escamas",
-     "Escamas",
-     "DE ESCAMAS",
-     "de escamas",
-     "De escamas",
-     "ESCAMA",
-     "escama",
-     "Escama"
+     "LO ABRIGAN"
+    ],
+    [
+     "NO, TIENE ESCAMAS"
     ]
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
-    "aplicar"
+    "analizar",
+    "error"
    ],
    "soluciones": {
     "incompleto": "PLUMAS.",
     "solo": "Depende del animal.",
     "carpeta": [
-     "PELOS.",
-     "PLUMAS.",
-     "ESCAMAS."
+     "PERRO: PELOS. LORO: PLUMAS. PEZ: ESCAMAS.",
+     "SE VEN PLUMAS QUE SE ENCIMAN UNAS CON OTRAS, COMO LAS TEJAS DE UN TECHO.",
+     "PORQUE LOS PELOS ABRIGAN: GUARDAN EL CALOR DEL CUERPO, Y ASÍ EL OSO NO PASA FRÍO EN LA NIEVE.",
+     "NO TIENE RAZÓN. LA VÍBORA TIENE ESCAMAS AUNQUE VIVA EN LA TIERRA: LAS ESCAMAS NO SON SOLO DE LOS ANIMALES DEL AGUA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "PELOS, PLUMAS Y ESCAMAS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA CUBIERTA ES LO QUE TAPA Y PROTEGE EL CUERPO DE UN ANIMAL."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL PERRO, LA VACA Y EL OSO ESTÁN CUBIERTOS DE PELOS.",
+         "SOLO LAS AVES TIENEN PLUMAS: EL LORO, LA GALLINA, EL PATO.",
+         "LOS PECES, LAS VÍBORAS Y LAS LAGARTIJAS TIENEN ESCAMAS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "cubierta",
+       "p": {
+        "solo": [
+         "PELOS",
+         "PLUMAS",
+         "ESCAMAS"
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "cubierta_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "PARA QUÉ SIRVE LA CUBIERTA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CADA CUBIERTA AYUDA AL ANIMAL A VIVIR EN SU LUGAR."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LOS PELOS ABRIGAN: GUARDAN EL CALOR DEL CUERPO.",
+         "LAS PLUMAS ABRIGAN Y AYUDAN A VOLAR.",
+         "LAS ESCAMAS SON DURAS Y CUIDAN LA PIEL.",
+         "LA TORTUGA TIENE CAPARAZÓN, Y LA RANA, PIEL DESNUDA Y HÚMEDA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "ANIMAL",
+        "items": [
+         {
+          "nombre": "EL OSO EN LA NIEVE",
+          "inicio": "LEEMOS CÓMO VIVE EL OSO.",
+          "texto": "EL OSO VIVE DONDE {{HACE MUCHO FRÍO|EN LA NIEVE EL CUERPO PIERDE CALOR MUY RÁPIDO.}}. SU CUERPO TIENE {{PELOS LARGOS Y GRUESOS|LOS PELOS GUARDAN EL CALOR, COMO UNA CAMPERA.}}. POR ESO {{NO PASA FRÍO|LA CUBIERTA LO AYUDA A VIVIR EN SU LUGAR.}}.",
+          "cierre": "PELOS GRUESOS: ABRIGO PARA EL FRÍO.",
+          "cierre_txt": "SUS PELOS LO CUIDAN DEL FRÍO DE LA NIEVE."
+         },
+         {
+          "nombre": "EL PATO EN LA LAGUNA",
+          "inicio": "LEEMOS QUÉ HACE EL PATO.",
+          "texto": "EL PATO SE METE EN {{EL AGUA FRÍA DE LA LAGUNA|NECESITA ABRIGO Y NO EMPAPARSE.}}. TIENE {{PLUMAS BIEN APRETADITAS|LAS PLUMAS LO ABRIGAN Y CASI NO DEJAN PASAR EL AGUA.}}. AL SALIR, {{SE SACUDE Y SE VA VOLANDO|LAS PLUMAS DE LAS ALAS LO AYUDAN A VOLAR.}}.",
+          "cierre": "PLUMAS: ABRIGO Y VUELO.",
+          "cierre_txt": "SUS PLUMAS LE SIRVEN EN EL AGUA Y EN EL AIRE."
+         },
+         {
+          "nombre": "EL PEZ EN EL RÍO",
+          "inicio": "LEEMOS POR DÓNDE NADA EL PEZ.",
+          "texto": "EL PEZ NADA ENTRE {{PIEDRAS Y RAMAS DEL RÍO|PODRÍA RASPARSE CONTRA ELLAS.}}. SU CUERPO TIENE {{ESCAMAS DURAS Y LISAS|LAS ESCAMAS CUIDAN SU PIEL COMO UN ESCUDO.}}. ASÍ {{NADA SIN LASTIMARSE|LA CUBIERTA LO PROTEGE.}}.",
+          "cierre": "ESCAMAS: UN ESCUDO PARA LA PIEL.",
+          "cierre_txt": "SUS ESCAMAS LO PROTEGEN MIENTRAS NADA."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "LEÉ EL CASO Y ELEGÍ LA RESPUESTA.",
+        "items": [
+         {
+          "cons": "🐻‍❄️ EL OSO POLAR VIVE EN EL HIELO, DONDE HACE MUCHO FRÍO. ¿QUÉ LO AYUDA A NO PASAR FRÍO?",
+          "ops": [
+           "SUS PELOS GRUESOS",
+           "SUS ESCAMAS DURAS",
+           "SUS PLUMAS LIVIANAS"
+          ],
+          "bien": "¡SÍ! LOS PELOS GUARDAN EL CALOR.",
+          "ayuda": "¿QUÉ CUBIERTA ABRIGA COMO UNA CAMPERA?"
+         },
+         {
+          "cons": "🕊️ UNA PALOMA ABRE LAS ALAS Y SE VA VOLANDO. ¿QUÉ LA AYUDA A VOLAR?",
+          "ops": [
+           "SUS PLUMAS",
+           "SUS PELOS",
+           "SUS ESCAMAS"
+          ],
+          "bien": "¡SÍ! LAS PLUMAS AYUDAN A VOLAR.",
+          "ayuda": "¿QUÉ CUBIERTA TIENEN LAS AVES?"
+         },
+         {
+          "cons": "🐟 UN PEZ NADA ENTRE PIEDRAS FILOSAS Y NO SE LASTIMA. ¿QUÉ CUIDA SU PIEL?",
+          "ops": [
+           "SUS ESCAMAS",
+           "SUS PLUMAS",
+           "SUS PELOS"
+          ],
+          "bien": "¡SÍ! LAS ESCAMAS SON COMO UN ESCUDO.",
+          "ayuda": "¿QUÉ CUBIERTA ES DURA Y LISA?"
+         },
+         {
+          "cons": "🐸 UNA RANA SALE DEL AGUA. ¿CÓMO ES SU PIEL?",
+          "ops": [
+           "DESNUDA Y HÚMEDA",
+           "CON PELOS SUAVES",
+           "CON PLUMAS LIVIANAS"
+          ],
+          "bien": "¡SÍ! LA RANA TIENE PIEL DESNUDA.",
+          "ayuda": "LA RANA NO TIENE PELOS NI PLUMAS NI ESCAMAS."
+         },
+         {
+          "cons": "🐢 LA TORTUGA ESCONDE LA CABEZA Y LAS PATAS. ¿DÓNDE SE PROTEGE?",
+          "ops": [
+           "EN SU CAPARAZÓN",
+           "EN SUS PLUMAS",
+           "EN SUS PELOS"
+          ],
+          "bien": "¡SÍ! EL CAPARAZÓN ES COMO SU CASITA.",
+          "ayuda": "¿QUÉ PARTE DURA LLEVA EN LA ESPALDA?"
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LA CUBIERTA",
+      "definicion": "ES LO QUE TAPA Y PROTEGE EL CUERPO DEL ANIMAL: PELOS, PLUMAS O ESCAMAS.",
+      "ejemplo": "EL LORO 🦜 ESTÁ CUBIERTO DE PLUMAS."
+     },
+     {
+      "concepto": "PARA QUÉ SIRVE",
+      "definicion": "LOS PELOS Y LAS PLUMAS ABRIGAN, Y LAS ESCAMAS CUIDAN LA PIEL.",
+      "ejemplo": "EL OSO 🐻 NO PASA FRÍO GRACIAS A SUS PELOS."
+     },
+     {
+      "concepto": "OTRAS CUBIERTAS",
+      "definicion": "LA TORTUGA TIENE CAPARAZÓN Y LA RANA TIENE LA PIEL DESNUDA.",
+      "ejemplo": "LA RANA 🐸 TIENE LA PIEL SIEMPRE HÚMEDA."
+     }
     ]
    }
   },
@@ -297,69 +436,137 @@
     }
    ],
    "carpeta": [
-    "La paloma abre las alas y sube al techo. ¿Cómo se mueve la paloma?",
-    "¿Cómo se mueve el caballo?",
-    "¿Cómo se mueve el delfín?"
+    "UNÍ CON FLECHAS CADA ANIMAL CON CÓMO SE DESPLAZA. ANIMALES: 🦜 LORO · 🐟 PEZ · 🐴 CABALLO. FORMAS: NADA · CAMINA · VUELA.",
+    "LA VÍBORA 🐍 NO TIENE PATAS. ¿CÓMO SE DESPLAZA? DIBUJÁ EL CAMINO QUE DEJA EN LA TIERRA.",
+    "EL PATO 🦆 SE DESPLAZA DE TRES FORMAS. DIBUJALO EN LA TIERRA, EN EL AGUA Y EN EL AIRE, Y ESCRIBÍ QUÉ HACE EN CADA LUGAR.",
+    "SOFI DICE: «LA RANA 🐸 CAMINA DESPACITO, COMO LA TORTUGA». ¿ESTÁ BIEN? ESCRIBÍ CÓMO SE MUEVE LA RANA Y QUÉ PARTE DEL CUERPO USA."
    ],
    "respuestas_carpeta": [
     [
-     "VUELA",
-     "vuela",
-     "Vuela",
-     "VOLANDO",
-     "volando",
-     "Volando",
-     "VOLAR",
-     "volar",
-     "Volar",
-     "CAMINA Y VUELA",
-     "camina y vuela",
-     "Camina y vuela"
+     "LORO VUELA, PEZ NADA, CABALLO CAMINA"
     ],
     [
-     "CAMINA",
-     "camina",
-     "Camina",
-     "CORRE",
-     "corre",
-     "Corre",
-     "CAMINANDO",
-     "caminando",
-     "Caminando",
-     "CORRIENDO",
-     "corriendo",
-     "Corriendo",
-     "CAMINAR",
-     "caminar",
-     "Caminar",
-     "CORRER",
-     "correr",
-     "Correr"
+     "REPTA"
     ],
     [
-     "NADA",
-     "nada",
-     "Nada",
-     "NADANDO",
-     "nadando",
-     "Nadando",
-     "NADAR",
-     "nadar",
-     "Nadar"
+     "CAMINA, NADA Y VUELA"
+    ],
+    [
+     "SALTA CON LAS PATAS DE ATRÁS"
     ]
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
-    "aplicar"
+    "analizar",
+    "error"
    ],
    "soluciones": {
     "incompleto": "NADANDO.",
     "solo": "Saltaste como una rana.",
     "carpeta": [
-     "VUELA.",
-     "CAMINA.",
-     "NADA."
+     "LORO → VUELA. PEZ → NADA. CABALLO → CAMINA.",
+     "REPTA: SE ARRASTRA POR EL SUELO Y DEJA UN CAMINO CON CURVAS.",
+     "EN LA TIERRA CAMINA CON SUS PATAS, EN EL AGUA NADA Y EN EL AIRE VUELA CON SUS ALAS.",
+     "NO ESTÁ BIEN. LA RANA SALTA CON SUS PATAS DE ATRÁS, QUE SON LARGAS Y FUERTES, Y TAMBIÉN NADA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "CAMINAR, VOLAR Y NADAR",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "DESPLAZARSE ES MOVERSE DE UN LUGAR A OTRO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "CON PATAS, CAMINAN Y CORREN POR LA TIERRA.",
+         "CON ALAS, VUELAN POR EL AIRE.",
+         "CON ALETAS, NADAN EN EL AGUA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "desplazamiento",
+       "p": {
+        "solo": [
+         "CAMINA",
+         "VUELA",
+         "NADA"
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "desplazamiento_x",
+       "p": {
+        "solo": [
+         "CAMINA",
+         "VUELA",
+         "NADA"
+        ]
+       }
+      }
+     },
+     {
+      "titulo": "SALTAR Y REPTAR",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "REPTAR ES MOVERSE ARRASTRANDO EL CUERPO POR EL SUELO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA VÍBORA (O SERPIENTE) Y LA LOMBRIZ REPTAN: NO TIENEN PATAS.",
+         "LA RANA Y EL CANGURO SALTAN CON SUS PATAS DE ATRÁS, LARGAS Y FUERTES.",
+         "ALGUNOS SE MUEVEN DE VARIAS FORMAS: EL PATO CAMINA, NADA Y VUELA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "animales",
+       "p": {
+        "rasgos": [
+         0,
+         1
+        ],
+        "solo": [
+         "RANA",
+         "SERPIENTE",
+         "TORTUGA",
+         "GALLINA",
+         "ÁGUILA",
+         "PEZ"
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "animales_x",
+       "p": {
+        "criterio": 1
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "DESPLAZARSE",
+      "definicion": "ES IR DE UN LUGAR A OTRO: CAMINANDO, VOLANDO, NADANDO, SALTANDO O REPTANDO.",
+      "ejemplo": "EL LORO 🦜 VUELA CON SUS ALAS."
+     },
+     {
+      "concepto": "REPTAR",
+      "definicion": "ES MOVERSE ARRASTRANDO EL CUERPO, COMO LOS ANIMALES SIN PATAS.",
+      "ejemplo": "LA VÍBORA 🐍 REPTA POR EL SUELO."
+     },
+     {
+      "concepto": "VARIAS FORMAS",
+      "definicion": "ALGUNOS ANIMALES SE DESPLAZAN DE MÁS DE UNA MANERA.",
+      "ejemplo": "LA RANA 🐸 SALTA Y TAMBIÉN NADA."
+     }
     ]
    }
   },
@@ -482,57 +689,111 @@
     }
    ],
    "carpeta": [
-    "¿Qué come el caballo?",
-    "¿Qué come el tigre?",
-    "Tomi dice que el oso solo come carne. ¿Está bien?"
+    "DIBUJÁ DOS PLATOS 🍽️: EL DEL CONEJO 🐰 Y EL DEL LEÓN 🦁. DIBUJÁ EN CADA PLATO LO QUE COME ESE ANIMAL.",
+    "LA GALLINA 🐔 COME MAÍZ 🌽 Y GUSANOS 🐛. ¿COME PLANTAS, OTROS ANIMALES O DE TODO? ¿POR QUÉ?",
+    "UN ANIMAL TIENE DIENTES FILOSOS Y PUNTIAGUDOS 🦷. ¿QUÉ CREÉS QUE COME? DIBUJÁ SU BOCA.",
+    "TOMI DICE: «LA VACA 🐄 ES GRANDE, ASÍ QUE COME CARNE». ¿TIENE RAZÓN? ESCRIBÍ QUÉ COME LA VACA."
    ],
    "respuestas_carpeta": [
     [
-     "PASTO",
-     "pasto",
-     "Pasto",
-     "PLANTAS",
-     "plantas",
-     "Plantas",
-     "PASTO Y PLANTAS",
-     "pasto y plantas",
-     "Pasto y plantas"
+     "CONEJO PLANTAS, LEÓN ANIMALES"
     ],
     [
-     "CARNE",
-     "carne",
-     "Carne",
-     "ANIMALES",
-     "animales",
-     "Animales",
-     "OTROS ANIMALES",
-     "otros animales",
-     "Otros animales"
+     "DE TODO"
     ],
     [
-     "NO",
-     "no",
-     "No",
-     "NO, COME DE TODO",
-     "no, come de todo",
-     "No, come de todo",
-     "NO COME DE TODO",
-     "no come de todo",
-     "No come de todo"
+     "OTROS ANIMALES"
+    ],
+    [
+     "NO, COME PASTO"
     ]
    ],
    "carpeta_nivel": [
     "aplicar",
-    "aplicar",
+    "analizar",
+    "analizar",
     "error"
    ],
    "soluciones": {
     "incompleto": "OTROS ANIMALES.",
     "solo": "Depende de la mascota.",
     "carpeta": [
-     "PASTO.",
-     "CARNE.",
-     "NO: COME DE TODO."
+     "EL CONEJO COME PLANTAS: ZANAHORIA, LECHUGA Y PASTO. EL LEÓN COME OTROS ANIMALES, COMO LA CEBRA.",
+     "COME DE TODO, PORQUE EL MAÍZ ES UNA PLANTA Y EL GUSANO ES UN ANIMAL.",
+     "COME OTROS ANIMALES: LOS DIENTES FILOSOS CORTAN Y DESGARRAN LA CARNE.",
+     "NO TIENE RAZÓN. SER GRANDE NO DICE QUÉ COME UN ANIMAL: LA VACA COME PASTO Y LO MUELE CON SUS DIENTES CHATOS."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "PLANTAS, ANIMALES O DE TODO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "TODOS LOS ANIMALES COMEN, PERO NO TODOS COMEN LO MISMO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "ALGUNOS COMEN PLANTAS: LA VACA Y EL CONEJO.",
+         "OTROS COMEN OTROS ANIMALES: EL LEÓN Y EL ÁGUILA.",
+         "Y OTROS COMEN DE TODO: LA GALLINA Y EL OSO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "dieta",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "dieta_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "LA BOCA DA PISTAS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA FORMA DE LA BOCA NOS DICE QUÉ PUEDE COMER UN ANIMAL."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "DIENTES FILOSOS CORTAN CARNE: EL LEÓN Y EL GATO.",
+         "DIENTES CHATOS MUELEN PASTO: LA VACA Y EL CABALLO.",
+         "FILOSOS Y CHATOS SIRVEN PARA COMER DE TODO, COMO EL OSO.",
+         "LAS AVES NO TIENEN DIENTES: TIENEN PICO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "dientes",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "dientes_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "QUÉ COMEN",
+      "definicion": "HAY ANIMALES QUE COMEN PLANTAS, OTROS QUE COMEN ANIMALES Y OTROS QUE COMEN DE TODO.",
+      "ejemplo": "EL CONEJO 🐰 COME ZANAHORIAS Y PASTO."
+     },
+     {
+      "concepto": "LOS DIENTES",
+      "definicion": "LOS FILOSOS CORTAN CARNE Y LOS CHATOS MUELEN PLANTAS.",
+      "ejemplo": "EL LEÓN 🦁 TIENE DIENTES FILOSOS."
+     },
+     {
+      "concepto": "EL PICO",
+      "definicion": "LAS AVES NO TIENEN DIENTES: COMEN CON EL PICO.",
+      "ejemplo": "EL LORO 🦜 ROMPE SEMILLAS CON SU PICO."
+     }
     ]
    }
   },
@@ -655,57 +916,153 @@
     }
    ],
    "carpeta": [
-    "De estos animales: PEZ, PALOMA, TIBURÓN, PATO, ¿cuáles tienen escamas?",
-    "De estos animales: PEZ, PALOMA, TIBURÓN, PATO, ¿cuáles tienen plumas?",
-    "De estos animales: PEZ, PALOMA, PATO, ¿cuál nada y también vuela?"
+    "AGRUPÁ ESTOS ANIMALES SEGÚN SU CUBIERTA: 🐄 VACA, 🦜 LORO, 🐍 VÍBORA, 🐰 CONEJO, 🐔 GALLINA, 🦈 TIBURÓN. DIBUJÁ UN ARO PARA CADA GRUPO.",
+    "AGRUPÁ OTRA VEZ ESTOS ANIMALES, PERO AHORA SEGÚN CÓMO SE DESPLAZAN: 🐄 VACA, 🦜 LORO, 🐍 VÍBORA, 🐰 CONEJO, 🦈 TIBURÓN.",
+    "¿EN QUÉ SE PARECEN EL ÁGUILA 🦅 Y LA PALOMA 🕊️? ¿Y EN QUÉ SON DISTINTAS? PENSÁ EN SU CUBIERTA, EN CÓMO SE MUEVEN Y EN LO QUE COMEN.",
+    "SOFI ARMÓ EL GRUPO «LOS QUE NADAN» CON 🐟 PEZ, 🦈 TIBURÓN Y 🦆 PATO. TOMI DICE QUE EL PATO NO PUEDE IR AHÍ PORQUE TIENE PLUMAS. ¿QUIÉN TIENE RAZÓN? ¿POR QUÉ?"
    ],
    "respuestas_carpeta": [
     [
-     "PEZ Y TIBURÓN",
-     "pez y tiburón",
-     "Pez y tiburón",
-     "PEZ Y TIBURON",
-     "pez y tiburon",
-     "Pez y tiburon",
-     "EL PEZ Y EL TIBURÓN",
-     "el pez y el tiburón",
-     "El pez y el tiburón",
-     "TIBURÓN Y PEZ",
-     "tiburón y pez",
-     "Tiburón y pez"
+     "PELOS, PLUMAS Y ESCAMAS"
     ],
     [
-     "PALOMA Y PATO",
-     "paloma y pato",
-     "Paloma y pato",
-     "PATO Y PALOMA",
-     "pato y paloma",
-     "Pato y paloma",
-     "LA PALOMA Y EL PATO",
-     "la paloma y el pato",
-     "La paloma y el pato"
+     "CAMINA, VUELA, REPTA, SALTA, NADA"
     ],
     [
-     "PATO",
-     "pato",
-     "Pato",
-     "EL PATO",
-     "el pato",
-     "El pato"
+     "PLUMAS Y VUELAN; COMEN DISTINTO"
+    ],
+    [
+     "SOFI"
     ]
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
-    "analizar"
+    "analizar",
+    "error"
    ],
    "soluciones": {
     "incompleto": "PLUMAS.",
     "solo": "Por ejemplo: con pelos y con plumas.",
     "carpeta": [
-     "PEZ Y TIBURÓN.",
-     "PALOMA Y PATO.",
-     "PATO."
+     "PELOS: VACA Y CONEJO. PLUMAS: LORO Y GALLINA. ESCAMAS: VÍBORA Y TIBURÓN.",
+     "CAMINA: VACA. VUELA: LORO. REPTA: VÍBORA. SALTA: CONEJO. NADA: TIBURÓN. CON OTRO RASGO, LOS GRUPOS CAMBIAN.",
+     "SE PARECEN EN QUE LAS DOS TIENEN PLUMAS Y VUELAN. SON DISTINTAS EN LO QUE COMEN: EL ÁGUILA COME OTROS ANIMALES Y LA PALOMA COME SEMILLAS.",
+     "SOFI TIENE RAZÓN. EL GRUPO ES DE LOS QUE NADAN, Y EL PATO NADA. TENER PLUMAS ES OTRO RASGO: POR ESO TAMBIÉN PUEDE IR CON LAS AVES."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "ELEGIR UN RASGO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UN RASGO ES ALGO QUE VEMOS DEL ANIMAL: SU CUBIERTA, CÓMO SE MUEVE O QUÉ COME."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "PARA AGRUPAR, PRIMERO ELEGIMOS UN RASGO.",
+         "DESPUÉS JUNTAMOS A LOS QUE SON IGUALES EN ESE RASGO.",
+         "SI CAMBIAMOS EL RASGO, CAMBIAN LOS GRUPOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "agrupar",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "agrupar_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "UN ANIMAL EN DOS GRUPOS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UN ANIMAL TIENE MUCHOS RASGOS A LA VEZ."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "POR ESO PUEDE IR EN UN GRUPO O EN OTRO, SEGÚN EL RASGO QUE MIRAMOS.",
+         "LA GALLINA VA CON LOS DE PLUMAS Y TAMBIÉN CON LOS QUE CAMINAN.",
+         "LA RANA VA CON LOS QUE SALTAN Y CON LOS QUE NADAN."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "animales",
+       "p": {
+        "rasgos": [
+         0,
+         1,
+         2
+        ],
+        "solo": [
+         "GALLINA",
+         "RANA",
+         "TORTUGA",
+         "ÁGUILA",
+         "VACA",
+         "DELFÍN"
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_x",
+       "p": {
+        "consigna": "LEÉ Y ELEGÍ LO QUE FALTA.",
+        "items": [
+         {
+          "texto": "🐔 LA GALLINA TIENE PLUMAS Y CAMINA. VA CON LOS DE PLUMAS Y TAMBIÉN CON LOS QUE [[CAMINAN/NADAN/REPTAN]].",
+          "bien": "¡SÍ! ESTÁ EN DOS GRUPOS.",
+          "ayuda": "¿CÓMO SE DESPLAZA LA GALLINA?"
+         },
+         {
+          "texto": "🐸 LA RANA SALTA Y NADA. VA CON LOS QUE SALTAN Y TAMBIÉN CON LOS QUE [[NADAN/VUELAN/REPTAN]].",
+          "bien": "¡SÍ! SALTA Y NADA.",
+          "ayuda": "PENSÁ QUÉ HACE LA RANA EN EL AGUA."
+         },
+         {
+          "texto": "🦆 EL PATO NADA Y ESTÁ CUBIERTO DE PLUMAS. VA CON LOS QUE NADAN Y TAMBIÉN CON LOS DE [[PLUMAS/PELOS/ESCAMAS]].",
+          "bien": "¡SÍ! EL PATO ES UN AVE.",
+          "ayuda": "¿DE QUÉ ESTÁ CUBIERTO EL PATO?"
+         },
+         {
+          "texto": "🐻 EL OSO TIENE PELOS Y COME FRUTAS Y PECES. VA CON LOS DE PELOS Y TAMBIÉN CON LOS QUE COMEN [[DE TODO/SOLO PLANTAS/SOLO CARNE]].",
+          "bien": "¡SÍ! COME PLANTAS Y ANIMALES.",
+          "ayuda": "LAS FRUTAS SON PLANTAS Y LOS PECES SON ANIMALES."
+         },
+         {
+          "texto": "🦈 EL TIBURÓN NADA Y COME PECES. VA CON LOS QUE NADAN Y TAMBIÉN CON LOS QUE COMEN [[OTROS ANIMALES/PLANTAS/DE TODO]].",
+          "bien": "¡SÍ! LOS PECES SON ANIMALES.",
+          "ayuda": "¿UN PEZ ES UNA PLANTA O UN ANIMAL?"
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "UN RASGO",
+      "definicion": "ES ALGO QUE VEMOS DEL ANIMAL, COMO SU CUBIERTA O CÓMO SE MUEVE.",
+      "ejemplo": "TENER PLUMAS ES UN RASGO DEL LORO 🦜."
+     },
+     {
+      "concepto": "AGRUPAR",
+      "definicion": "ES JUNTAR A LOS ANIMALES QUE SON IGUALES EN EL RASGO QUE ELEGIMOS.",
+      "ejemplo": "LOS QUE VUELAN: 🦜 LORO, 🕊️ PALOMA, 🦅 ÁGUILA."
+     },
+     {
+      "concepto": "EN DOS GRUPOS",
+      "definicion": "UN MISMO ANIMAL PUEDE IR EN GRUPOS DISTINTOS SEGÚN EL RASGO.",
+      "ejemplo": "EL PATO 🦆 VA CON LOS QUE NADAN Y CON LOS DE PLUMAS."
+     }
     ]
    }
   }
@@ -713,189 +1070,434 @@
  "act": {
   "1": [
    {
-    "t": "multiple_choice",
-    "p": "¿DE QUÉ ESTÁ CUBIERTO EL PERRO?",
-    "o": [
-     "PELOS",
-     "PLUMAS",
-     "ESCAMAS"
-    ],
-    "r": {
-     "correcta": "PELOS"
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA ANIMAL CON LA CUBIERTA DE SU CUERPO.",
+    "o": {
+     "izquierda": [
+      "🐄 VACA",
+      "🦜 LORO",
+      "🐍 VÍBORA",
+      "🐢 TORTUGA"
+     ],
+     "derecha": [
+      "PELOS",
+      "PLUMAS",
+      "ESCAMAS",
+      "CAPARAZÓN"
+     ]
     },
-    "e": "EL PERRO TIENE PELOS.",
-    "n": "recordar"
+    "r": {
+     "pares": {
+      "🐄 VACA": "PELOS",
+      "🦜 LORO": "PLUMAS",
+      "🐍 VÍBORA": "ESCAMAS",
+      "🐢 TORTUGA": "CAPARAZÓN"
+     }
+    },
+    "e": "VACA: PELOS. LORO: PLUMAS. VÍBORA: ESCAMAS. TORTUGA: CAPARAZÓN.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] UBICÁ CADA ANIMAL SEGÚN SU CUBIERTA.",
+    "o": {
+     "elementos": [
+      "🐶 PERRO",
+      "🦆 PATO",
+      "🐟 PEZ",
+      "🐻 OSO",
+      "🐔 GALLINA",
+      "🦎 LAGARTIJA"
+     ],
+     "categorias": [
+      "PELOS",
+      "PLUMAS",
+      "ESCAMAS"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🐶 PERRO": "PELOS",
+      "🐻 OSO": "PELOS",
+      "🦆 PATO": "PLUMAS",
+      "🐔 GALLINA": "PLUMAS",
+      "🐟 PEZ": "ESCAMAS",
+      "🦎 LAGARTIJA": "ESCAMAS"
+     }
+    },
+    "e": "PERRO Y OSO TIENEN PELOS; PATO Y GALLINA, PLUMAS; PEZ Y LAGARTIJA, ESCAMAS.",
+    "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "TOMI DICE QUE EL PEZ TIENE PLUMAS. ¿QUÉ TIENE EN REALIDAD?",
+    "p": "[[comparar]] UN OSO VIVE EN LA NIEVE Y TIENE PELOS LARGOS. DOS CHICOS EXPLICAN PARA QUÉ LE SIRVEN. ¿QUIÉN TIENE RAZÓN?",
     "o": [
-     "ESCAMAS",
-     "PELOS",
-     "NADA"
+     "SOFI: LO ABRIGAN Y ASÍ NO PASA FRÍO",
+     "TOMI: LO AYUDAN A NADAR MÁS RÁPIDO"
     ],
     "r": {
-     "correcta": "ESCAMAS"
+     "correcta": "SOFI: LO ABRIGAN Y ASÍ NO PASA FRÍO"
     },
-    "e": "LOS PECES TIENEN ESCAMAS.",
+    "e": "LOS PELOS GUARDAN EL CALOR DEL CUERPO.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LUCAS ESCRIBIÓ DE QUÉ ESTÁ CUBIERTO CADA ANIMAL. TOCÁ LO QUE ESTÁ MAL.",
+    "o": {
+     "segmentos": [
+      "EL PERRO TIENE PELOS",
+      "EL LORO TIENE PLUMAS",
+      "LA VÍBORA TIENE PLUMAS",
+      "EL PEZ TIENE ESCAMAS"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "LA VÍBORA TIENE ESCAMAS: SOLO LAS AVES TIENEN PLUMAS.",
     "n": "error"
    }
   ],
   "2": [
    {
-    "t": "multiple_choice",
-    "p": "¿CÓMO SE MUEVE LA VÍBORA?",
+    "t": "classify",
+    "p": "[[esquema]] ¿CÓMO SE DESPLAZA CADA ANIMAL?",
+    "o": {
+     "elementos": [
+      "🦜 LORO",
+      "🐟 PEZ",
+      "🐴 CABALLO",
+      "🕊️ PALOMA",
+      "🐬 DELFÍN",
+      "🐶 PERRO"
+     ],
+     "categorias": [
+      "CAMINA",
+      "VUELA",
+      "NADA"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🐴 CABALLO": "CAMINA",
+      "🐶 PERRO": "CAMINA",
+      "🦜 LORO": "VUELA",
+      "🕊️ PALOMA": "VUELA",
+      "🐟 PEZ": "NADA",
+      "🐬 DELFÍN": "NADA"
+     }
+    },
+    "e": "CABALLO Y PERRO CAMINAN; LORO Y PALOMA VUELAN; PEZ Y DELFÍN NADAN.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] UNÍ CADA PARTE DEL CUERPO CON LA FORMA DE MOVERSE QUE PERMITE.",
+    "o": {
+     "izquierda": [
+      "TIENE ALAS",
+      "TIENE ALETAS",
+      "NO TIENE PATAS",
+      "TIENE PATAS DE ATRÁS LARGAS Y FUERTES"
+     ],
+     "derecha": [
+      "VUELA",
+      "NADA",
+      "REPTA",
+      "SALTA"
+     ]
+    },
+    "r": {
+     "pares": {
+      "TIENE ALAS": "VUELA",
+      "TIENE ALETAS": "NADA",
+      "NO TIENE PATAS": "REPTA",
+      "TIENE PATAS DE ATRÁS LARGAS Y FUERTES": "SALTA"
+     }
+    },
+    "e": "ALAS: VUELA. ALETAS: NADA. SIN PATAS: REPTA. PATAS DE ATRÁS FUERTES: SALTA.",
+    "n": "analizar"
+   },
+   {
+    "t": "multi_select",
+    "p": "TOCÁ LOS ANIMALES QUE SE DESPLAZAN DE MÁS DE UNA FORMA.",
     "o": [
-     "REPTA",
-     "VUELA",
-     "SALTA"
+     "🦆 PATO",
+     "🐸 RANA",
+     "🐢 TORTUGA",
+     "🐍 VÍBORA",
+     "🐟 PEZ"
     ],
     "r": {
-     "correcta": "REPTA"
+     "correctas": [
+      "🦆 PATO",
+      "🐸 RANA",
+      "🐢 TORTUGA"
+     ]
     },
-    "e": "SE ARRASTRA.",
-    "n": "recordar"
+    "e": "EL PATO CAMINA, NADA Y VUELA; LA RANA SALTA Y NADA; LA TORTUGA CAMINA Y NADA.",
+    "n": "analizar"
    },
    {
     "t": "multiple_choice",
-    "p": "UN ANIMAL TIENE ALETAS. ¿CÓMO SE MUEVE?",
+    "p": "[[comparar]] UN ANIMAL VIVE EN LA TIERRA Y NO TIENE PATAS NI ALAS. DOS CHICOS DICEN CÓMO SE MUEVE. ¿QUIÉN TIENE RAZÓN?",
     "o": [
-     "NADA",
-     "VUELA",
-     "REPTA"
+     "ANA: REPTA, ARRASTRANDO EL CUERPO",
+     "JUAN: SALTA CON MUCHA FUERZA"
     ],
     "r": {
-     "correcta": "NADA"
+     "correcta": "ANA: REPTA, ARRASTRANDO EL CUERPO"
     },
-    "e": "LAS ALETAS SIRVEN PARA NADAR.",
+    "e": "SIN PATAS NO PUEDE SALTAR NI CAMINAR: REPTA.",
     "n": "analizar"
    }
   ],
   "3": [
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ COME LA VACA?",
-    "o": [
-     "PASTO",
-     "CARNE",
-     "PECES"
-    ],
-    "r": {
-     "correcta": "PASTO"
+    "t": "classify",
+    "p": "[[esquema]] ¿QUÉ COME CADA ANIMAL?",
+    "o": {
+     "elementos": [
+      "🐄 VACA",
+      "🦁 LEÓN",
+      "🐔 GALLINA",
+      "🐰 CONEJO",
+      "🦅 ÁGUILA",
+      "🐻 OSO"
+     ],
+     "categorias": [
+      "PLANTAS",
+      "OTROS ANIMALES",
+      "DE TODO"
+     ]
     },
-    "e": "COME PLANTAS.",
-    "n": "recordar"
+    "r": {
+     "categorias": {
+      "🐄 VACA": "PLANTAS",
+      "🐰 CONEJO": "PLANTAS",
+      "🦁 LEÓN": "OTROS ANIMALES",
+      "🦅 ÁGUILA": "OTROS ANIMALES",
+      "🐔 GALLINA": "DE TODO",
+      "🐻 OSO": "DE TODO"
+     }
+    },
+    "e": "VACA Y CONEJO COMEN PLANTAS; LEÓN Y ÁGUILA, OTROS ANIMALES; GALLINA Y OSO, DE TODO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA BOCA CON LO QUE COME ESE ANIMAL.",
+    "o": {
+     "izquierda": [
+      "DIENTES FILOSOS",
+      "DIENTES CHATOS",
+      "FILOSOS ADELANTE Y CHATOS ATRÁS"
+     ],
+     "derecha": [
+      "CARNE DE OTROS ANIMALES",
+      "PASTO Y HOJAS",
+      "UN POCO DE CADA COSA"
+     ]
+    },
+    "r": {
+     "pares": {
+      "DIENTES FILOSOS": "CARNE DE OTROS ANIMALES",
+      "DIENTES CHATOS": "PASTO Y HOJAS",
+      "FILOSOS ADELANTE Y CHATOS ATRÁS": "UN POCO DE CADA COSA"
+     }
+    },
+    "e": "LOS FILOSOS CORTAN CARNE, LOS CHATOS MUELEN PLANTAS Y LOS DOS JUNTOS SIRVEN PARA COMER DE TODO.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] EMA ANOTÓ QUÉ COME CADA ANIMAL. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "LA VACA COME PASTO",
+      "EL CONEJO COME ZANAHORIAS",
+      "EL LEÓN COME HOJAS",
+      "LA GALLINA COME MAÍZ Y GUSANOS"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "EL LEÓN COME OTROS ANIMALES: TIENE DIENTES FILOSOS PARA LA CARNE.",
+    "n": "error"
    },
    {
     "t": "multiple_choice",
-    "p": "UN ANIMAL TIENE DIENTES MUY FILOSOS. ¿QUÉ COME?",
+    "p": "EN EL PLATO DE UN ANIMAL HAY 🌽 MAÍZ Y 🐛 GUSANOS. ¿CÓMO SE ALIMENTA ESE ANIMAL?",
     "o": [
-     "CARNE",
-     "PASTO",
-     "HOJAS"
+     "COME DE TODO",
+     "COME SOLO PLANTAS",
+     "COME SOLO ANIMALES"
     ],
     "r": {
-     "correcta": "CARNE"
+     "correcta": "COME DE TODO"
     },
-    "e": "LOS DIENTES FILOSOS CORTAN CARNE.",
+    "e": "EL MAÍZ ES UNA PLANTA Y EL GUSANO ES UN ANIMAL: COME DE TODO.",
     "n": "analizar"
    }
   ],
   "4": [
    {
-    "t": "short_answer",
-    "p": "¿CUÁL VA CON LOS DE PLUMAS? GATO · LORO · PEZ",
-    "o": {},
+    "t": "multiple_choice",
+    "p": "TOMI ARMÓ DOS GRUPOS. GRUPO 1: 🐄 VACA, 🐰 CONEJO, 🐴 CABALLO. GRUPO 2: 🦁 LEÓN, 🦅 ÁGUILA, 🦈 TIBURÓN. ¿QUÉ RASGO ELIGIÓ?",
+    "o": [
+     "QUÉ COMEN",
+     "DE QUÉ ESTÁN CUBIERTOS",
+     "CÓMO SE DESPLAZAN"
+    ],
     "r": {
-     "acepta": [
-      "LORO",
-      "loro",
-      "Loro",
-      "EL LORO",
-      "el loro",
-      "El loro"
+     "correcta": "QUÉ COMEN"
+    },
+    "e": "LOS DEL GRUPO 1 COMEN PLANTAS Y LOS DEL GRUPO 2 COMEN OTROS ANIMALES.",
+    "n": "analizar"
+   },
+   {
+    "t": "multi_select",
+    "p": "EL GRUPO ES «LOS QUE TIENEN PLUMAS». TOCÁ TODOS LOS ANIMALES QUE VAN.",
+    "o": [
+     "🦆 PATO",
+     "🐧 PINGÜINO",
+     "🦇 MURCIÉLAGO",
+     "🐔 GALLINA",
+     "🐟 PEZ"
+    ],
+    "r": {
+     "correctas": [
+      "🦆 PATO",
+      "🐧 PINGÜINO",
+      "🐔 GALLINA"
      ]
     },
-    "e": "EL LORO TIENE PLUMAS.",
+    "e": "EL PINGÜINO NO VUELA, PERO TIENE PLUMAS. EL MURCIÉLAGO VUELA, PERO TIENE PELOS.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] COMPLETÁ LOS PASOS PARA AGRUPAR ANIMALES: MIRO LOS ANIMALES → ELIJO UN ___ → JUNTO A LOS QUE SON IGUALES",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "RASGO",
+       "rasgo",
+       "Rasgo"
+      ]
+     ]
+    },
+    "e": "PRIMERO SE ELIGE UN RASGO Y DESPUÉS SE JUNTAN LOS IGUALES.",
     "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ TIENEN EN COMÚN EL PATO Y LA PALOMA?",
-    "o": [
-     "TIENEN PLUMAS",
-     "TIENEN ESCAMAS",
-     "REPTAN"
-    ],
-    "r": {
-     "correcta": "TIENEN PLUMAS"
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA GRUPO CON UN ANIMAL QUE VA AHÍ.",
+    "o": {
+     "izquierda": [
+      "LOS QUE REPTAN",
+      "LOS QUE SALTAN",
+      "LOS QUE COMEN DE TODO",
+      "LOS DE CAPARAZÓN"
+     ],
+     "derecha": [
+      "🐍 VÍBORA",
+      "🦘 CANGURO",
+      "🐻 OSO",
+      "🐢 TORTUGA"
+     ]
     },
-    "e": "LOS DOS SON AVES.",
-    "n": "analizar"
+    "r": {
+     "pares": {
+      "LOS QUE REPTAN": "🐍 VÍBORA",
+      "LOS QUE SALTAN": "🦘 CANGURO",
+      "LOS QUE COMEN DE TODO": "🐻 OSO",
+      "LOS DE CAPARAZÓN": "🐢 TORTUGA"
+     }
+    },
+    "e": "VÍBORA: REPTA. CANGURO: SALTA. OSO: COME DE TODO. TORTUGA: CAPARAZÓN.",
+    "n": "aplicar"
    }
   ],
   "5": [
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿QUIÉN TIENE PLUMAS?",
+    "p": "[[escape]] UN ANIMAL TIENE PLUMAS Y PICO, PERO NO VUELA: NADA EN EL MAR FRÍO. ¿CUÁL ES?",
     "o": [
-     "GALLINA",
-     "GATO",
-     "PEZ"
+     "🐧 PINGÜINO",
+     "🐟 PEZ",
+     "🦭 FOCA"
     ],
     "r": {
-     "correcta": "GALLINA"
+     "correcta": "🐧 PINGÜINO"
     },
-    "e": "ES UN AVE.",
-    "tiempo": 30,
+    "e": "TIENE PLUMAS: ES UN AVE, AUNQUE NADE Y NO VUELE.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:2,0,h,6;0,0,v,5;1,4,v,5;7,0,h,5]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) CUBREN EL CUERPO DE LAS AVES 🦜 ___ 2) ASÍ SE DESPLAZA LA VÍBORA 🐍 ___ 3) LO COME LA VACA 🐄 ___ 4) ALGO QUE VEMOS DE UN ANIMAL 🔎 ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "PLUMAS",
+       "plumas"
+      ],
+      [
+       "REPTA",
+       "repta"
+      ],
+      [
+       "PASTO",
+       "pasto"
+      ],
+      [
+       "RASGO",
+       "rasgo"
+      ]
+     ]
+    },
+    "e": "PLUMAS, REPTA, PASTO Y RASGO.",
     "n": "recordar"
    },
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿QUIÉN VUELA?",
+    "p": "[[comparar]] DOS CHICOS UBICARON AL 🦆 PATO EN DOS GRUPOS. ¿QUIÉN LO HIZO BIEN?",
     "o": [
-     "PALOMA",
-     "CABALLO",
-     "VÍBORA"
+     "ANA: CON LOS QUE NADAN Y CON LOS DE PLUMAS",
+     "JUAN: CON LOS QUE REPTAN Y CON LOS DE ESCAMAS"
     ],
     "r": {
-     "correcta": "PALOMA"
+     "correcta": "ANA: CON LOS QUE NADAN Y CON LOS DE PLUMAS"
     },
-    "e": "TIENE ALAS.",
-    "tiempo": 30,
-    "n": "recordar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿QUIÉN COME CARNE?",
-    "o": [
-     "LEÓN",
-     "CONEJO",
-     "VACA"
-    ],
-    "r": {
-     "correcta": "LEÓN"
-    },
-    "e": "COME OTROS ANIMALES.",
-    "tiempo": 30,
-    "n": "recordar"
+    "e": "EL PATO NADA Y ESTÁ CUBIERTO DE PLUMAS.",
+    "n": "analizar"
    },
    {
     "t": "short_answer",
-    "p": "RELÁMPAGO. ¿CÓMO SE MUEVE EL PEZ?",
+    "p": "[[armar:PICO:🦜]] LAS AVES NO TIENEN DIENTES. ARMÁ EL NOMBRE DE LA PARTE DE LA BOCA CON LA QUE COMEN.",
     "o": {},
     "r": {
      "acepta": [
-      "NADA",
-      "nada",
-      "Nada",
-      "NADANDO",
-      "nadando",
-      "Nadando"
+      "PICO",
+      "pico",
+      "Pico",
+      "EL PICO",
+      "el pico",
+      "El pico"
      ]
     },
-    "e": "NADA.",
-    "tiempo": 30,
+    "e": "LAS AVES COMEN CON EL PICO.",
     "n": "aplicar"
    }
   ]
@@ -905,7 +1507,7 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "¿DE QUÉ ESTÁ CUBIERTO EL LORO?",
+    "p": "¿DE QUÉ ESTÁ CUBIERTO EL LORO 🦜?",
     "o": [
      "PLUMAS",
      "PELOS",
@@ -914,27 +1516,41 @@
     "r": {
      "correcta": "PLUMAS"
     },
-    "e": "ES UN AVE.",
+    "e": "EL LORO ES UN AVE: TIENE PLUMAS.",
     "n": "recordar"
    }
   ],
   [
    1,
    {
-    "t": "short_answer",
-    "p": "¿DE QUÉ ESTÁ CUBIERTA LA VÍBORA?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "ESCAMAS",
-      "escamas",
-      "Escamas",
-      "DE ESCAMAS",
-      "de escamas",
-      "De escamas"
+    "t": "classify",
+    "p": "UBICÁ CADA ANIMAL SEGÚN SU CUBIERTA.",
+    "o": {
+     "elementos": [
+      "🐴 CABALLO",
+      "🕊️ PALOMA",
+      "🐍 VÍBORA",
+      "🐑 OVEJA",
+      "🦈 TIBURÓN",
+      "🦅 ÁGUILA"
+     ],
+     "categorias": [
+      "PELOS",
+      "PLUMAS",
+      "ESCAMAS"
      ]
     },
-    "e": "ESCAMAS.",
+    "r": {
+     "categorias": {
+      "🐴 CABALLO": "PELOS",
+      "🐑 OVEJA": "PELOS",
+      "🕊️ PALOMA": "PLUMAS",
+      "🦅 ÁGUILA": "PLUMAS",
+      "🐍 VÍBORA": "ESCAMAS",
+      "🦈 TIBURÓN": "ESCAMAS"
+     }
+    },
+    "e": "CABALLO Y OVEJA: PELOS. PALOMA Y ÁGUILA: PLUMAS. VÍBORA Y TIBURÓN: ESCAMAS.",
     "n": "aplicar"
    }
   ],
@@ -942,93 +1558,104 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "¿PARA QUÉ LE SIRVEN LOS PELOS AL OSO?",
+    "p": "UN ANIMAL VIVE DONDE HACE MUCHO FRÍO. ¿QUÉ CUBIERTA LO AYUDA MÁS A NO PASAR FRÍO?",
     "o": [
-     "PARA TENER CALOR",
-     "PARA NADAR",
-     "PARA VOLAR"
+     "PELOS LARGOS Y GRUESOS",
+     "ESCAMAS DURAS Y LISAS",
+     "PIEL DESNUDA Y HÚMEDA"
     ],
     "r": {
-     "correcta": "PARA TENER CALOR"
+     "correcta": "PELOS LARGOS Y GRUESOS"
     },
-    "e": "LOS PELOS ABRIGAN.",
+    "e": "LOS PELOS ABRIGAN Y GUARDAN EL CALOR.",
     "n": "analizar"
    }
   ],
   [
    2,
    {
-    "t": "multiple_choice",
-    "p": "¿CÓMO SE MUEVE EL CABALLO?",
-    "o": [
-     "CAMINA Y CORRE",
-     "VUELA",
-     "REPTA"
-    ],
-    "r": {
-     "correcta": "CAMINA Y CORRE"
-    },
-    "e": "TIENE 4 PATAS.",
-    "n": "recordar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "SOFI DICE QUE EL PATO SOLO CAMINA. ¿QUÉ LE FALTÓ?",
-    "o": [
-     "TAMBIÉN NADA Y VUELA",
-     "TAMBIÉN REPTA",
-     "NADA, ESTÁ BIEN"
-    ],
-    "r": {
-     "correcta": "TAMBIÉN NADA Y VUELA"
-    },
-    "e": "EL PATO SE MUEVE DE VARIAS FORMAS.",
-    "n": "error"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "short_answer",
-    "p": "¿CÓMO SE MUEVE LA RANA?",
-    "o": {},
-    "r": {
-     "acepta": [
+    "t": "matching",
+    "p": "UNÍ CADA ANIMAL CON CÓMO SE DESPLAZA.",
+    "o": {
+     "izquierda": [
+      "🐟 PEZ",
+      "🦘 CANGURO",
+      "🐍 VÍBORA",
+      "🦅 ÁGUILA"
+     ],
+     "derecha": [
+      "NADA",
       "SALTA",
-      "salta",
-      "Salta",
-      "SALTANDO",
-      "saltando",
-      "Saltando",
-      "SALTA Y NADA",
-      "salta y nada",
-      "Salta y nada",
-      "NADA Y SALTA",
-      "nada y salta",
-      "Nada y salta"
+      "REPTA",
+      "VUELA"
      ]
     },
-    "e": "SALTA.",
+    "r": {
+     "pares": {
+      "🐟 PEZ": "NADA",
+      "🦘 CANGURO": "SALTA",
+      "🐍 VÍBORA": "REPTA",
+      "🦅 ÁGUILA": "VUELA"
+     }
+    },
+    "e": "PEZ: NADA. CANGURO: SALTA. VÍBORA: REPTA. ÁGUILA: VUELA.",
     "n": "aplicar"
    }
   ],
   [
+   2,
+   {
+    "t": "short_answer",
+    "p": "UN ANIMAL TIENE ALETAS Y COLA. ¿CÓMO SE DESPLAZA?",
+    "o": {},
+    "r": {
+     "acepta": [
+      "NADA",
+      "nada",
+      "Nada",
+      "NADANDO",
+      "nadando",
+      "Nadando",
+      "NADAR",
+      "nadar",
+      "Nadar"
+     ]
+    },
+    "e": "CON ALETAS Y COLA, NADA.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "SOFI DICE QUE LA VÍBORA CAMINA. ¿QUÉ LE DIRÍAS?",
+    "o": [
+     "NO: REPTA, PORQUE NO TIENE PATAS",
+     "SÍ: CAMINA CON SUS PATAS",
+     "NO: VUELA, PORQUE ES LIVIANA"
+    ],
+    "r": {
+     "correcta": "NO: REPTA, PORQUE NO TIENE PATAS"
+    },
+    "e": "LA VÍBORA NO TIENE PATAS: SE ARRASTRA.",
+    "n": "error"
+   }
+  ],
+  [
    3,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ COME EL CONEJO?",
+    "p": "¿QUÉ COME EL CONEJO 🐰?",
     "o": [
      "PLANTAS",
-     "CARNE",
-     "PECES"
+     "OTROS ANIMALES",
+     "DE TODO"
     ],
     "r": {
      "correcta": "PLANTAS"
     },
-    "e": "PASTO Y ZANAHORIAS.",
+    "e": "COME PASTO, LECHUGA Y ZANAHORIAS.",
     "n": "recordar"
    }
   ],
@@ -1036,39 +1663,39 @@
    3,
    {
     "t": "multiple_choice",
-    "p": "¿QUIÉN COME DE TODO?",
+    "p": "UN ANIMAL TIENE DIENTES CHATOS Y ANCHOS. ¿QUÉ COME?",
     "o": [
-     "LA GALLINA",
-     "LA VACA",
-     "EL LEÓN"
+     "PASTO Y HOJAS",
+     "CARNE DE OTROS ANIMALES",
+     "PECES DEL RÍO"
     ],
     "r": {
-     "correcta": "LA GALLINA"
+     "correcta": "PASTO Y HOJAS"
     },
-    "e": "COME SEMILLAS Y BICHITOS.",
-    "n": "recordar"
+    "e": "LOS DIENTES CHATOS MUELEN PLANTAS.",
+    "n": "analizar"
    }
   ],
   [
    3,
    {
-    "t": "short_answer",
-    "p": "¿QUÉ COME EL LEÓN?",
-    "o": {},
+    "t": "multi_select",
+    "p": "TOCÁ LOS ANIMALES QUE COMEN OTROS ANIMALES.",
+    "o": [
+     "🦁 LEÓN",
+     "🦅 ÁGUILA",
+     "🐄 VACA",
+     "🐰 CONEJO",
+     "🐸 RANA"
+    ],
     "r": {
-     "acepta": [
-      "CARNE",
-      "carne",
-      "Carne",
-      "ANIMALES",
-      "animales",
-      "Animales",
-      "OTROS ANIMALES",
-      "otros animales",
-      "Otros animales"
+     "correctas": [
+      "🦁 LEÓN",
+      "🦅 ÁGUILA",
+      "🐸 RANA"
      ]
     },
-    "e": "OTROS ANIMALES.",
+    "e": "EL LEÓN, EL ÁGUILA Y LA RANA COMEN OTROS ANIMALES; LA VACA Y EL CONEJO, PLANTAS.",
     "n": "aplicar"
    }
   ],
@@ -1076,37 +1703,37 @@
    4,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ GRUPO TIENE PELOS?",
+    "p": "¿QUÉ ES UN RASGO DE UN ANIMAL?",
     "o": [
-     "PERRO, GATO, VACA",
-     "LORO, PATO, GALLINA",
-     "PEZ, VÍBORA, TIBURÓN"
+     "ALGO QUE VEMOS DE ÉL, COMO SU CUBIERTA",
+     "EL NOMBRE QUE LE PONEMOS",
+     "EL LUGAR DONDE DUERME DE NOCHE"
     ],
     "r": {
-     "correcta": "PERRO, GATO, VACA"
+     "correcta": "ALGO QUE VEMOS DE ÉL, COMO SU CUBIERTA"
     },
-    "e": "LOS TRES TIENEN PELOS.",
-    "n": "aplicar"
+    "e": "LA CUBIERTA, CÓMO SE MUEVE Y QUÉ COME SON RASGOS.",
+    "n": "recordar"
    }
   ],
   [
    4,
    {
     "t": "ordering",
-    "p": "ORDENÁ ASÍ: VUELA, NADA, REPTA.",
+    "p": "ORDENÁ LOS PASOS PARA AGRUPAR ANIMALES.",
     "o": [
-     "VÍBORA",
-     "PEZ",
-     "PALOMA"
+     "ELIJO UN RASGO",
+     "JUNTO A LOS QUE SON IGUALES",
+     "MIRO LOS ANIMALES"
     ],
     "r": {
      "orden": [
-      "PALOMA",
-      "PEZ",
-      "VÍBORA"
+      "MIRO LOS ANIMALES",
+      "ELIJO UN RASGO",
+      "JUNTO A LOS QUE SON IGUALES"
      ]
     },
-    "e": "PALOMA VUELA, PEZ NADA, VÍBORA REPTA.",
+    "e": "MIRO, ELIJO UN RASGO Y JUNTO A LOS IGUALES.",
     "n": "aplicar"
    }
   ],
@@ -1114,35 +1741,41 @@
    4,
    {
     "t": "multiple_choice",
-    "p": "¿CUÁL NO VA EN EL GRUPO? LORO · GALLINA · GATO",
+    "p": "EL MURCIÉLAGO 🦇 VUELA Y TIENE PELOS. ¿EN QUÉ GRUPOS PUEDE IR?",
     "o": [
-     "GATO",
-     "LORO",
-     "GALLINA"
+     "LOS QUE VUELAN Y LOS DE PELOS",
+     "LOS QUE TIENEN PLUMAS Y PICO",
+     "LOS QUE NADAN Y LOS DE ESCAMAS"
     ],
     "r": {
-     "correcta": "GATO"
+     "correcta": "LOS QUE VUELAN Y LOS DE PELOS"
     },
-    "e": "EL GATO NO TIENE PLUMAS.",
+    "e": "VUELA, PERO NO TIENE PLUMAS: TIENE PELOS.",
     "n": "analizar"
    }
   ],
   [
    4,
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ ES UN RASGO?",
-    "o": [
-     "ALGO QUE VEMOS DEL ANIMAL",
-     "EL NOMBRE DEL ANIMAL",
-     "LA CASA DEL ANIMAL"
-    ],
+    "t": "fill_blank",
+    "p": "LA GALLINA 🐔 TIENE PLUMAS Y CAMINA. COMPLETÁ: VA CON LOS DE PLUMAS Y TAMBIÉN CON LOS QUE ___.",
+    "o": {},
     "r": {
-     "correcta": "ALGO QUE VEMOS DEL ANIMAL"
+     "huecos": [
+      [
+       "CAMINAN",
+       "caminan",
+       "Caminan",
+       "CAMINA",
+       "camina",
+       "Camina"
+      ]
+     ]
     },
-    "e": "PLUMAS, PATAS, ALETAS.",
-    "n": "recordar"
+    "e": "UN ANIMAL PUEDE IR EN DOS GRUPOS SEGÚN EL RASGO.",
+    "n": "aplicar"
    }
   ]
- ]
+ ],
+ "actualizar_preguntas": true
 }
