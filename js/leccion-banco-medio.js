@@ -1224,6 +1224,98 @@
       return { cons: '¿CÓMO SE TOCA ' + (q[0] === 'FLAUTA' || q[0] === 'GUITARRA' || q[0] === 'TROMPETA' ? 'LA ' : q[0] === 'CASCABELES' ? 'LOS ' : 'EL ') + q[0] + '?', html: '<div class="md-emo">' + q[1] + '</div>', ops: mezclar([q[2]].concat(mezclar(F.filter(function (f) { return f !== q[2]; })).slice(0, 2))), ok: q[2], ayuda: 'PENSÁ QUÉ HACEN LAS MANOS O LA BOCA CON ESE INSTRUMENTO.', bien: '¡SÍ! ' + q[3] + ': ' + q[4] + '.' }; });
   } };
 
+
+  // ============ CUIDAMOS NUESTRO ENTORNO (Naturales 1, misión 10): el patio, cuida o daña, el cartel, el mensaje, repaso del año y las tres ideas ============
+  var PAT = [['ÁRBOLES', '🌳', 'VIVO'], ['PLANTAS', '🌷', 'VIVO'], ['BICHITOS', '🐞', 'VIVO'], ['PÁJAROS', '🐦', 'VIVO'], ['BANCOS', '🪑', 'COSA'], ['TACHOS', '🗑️', 'COSA']];
+  var PATPOS = { 'ÁRBOLES': [[50, 90], [120, 80], [330, 85]], 'PLANTAS': [[180, 175], [215, 180], [250, 175]], 'BICHITOS': [[90, 190], [300, 195], [160, 200]], 'PÁJAROS': [[60, 35], [250, 30], [350, 40]], 'BANCOS': [[200, 125], [280, 130]], 'TACHOS': [[30, 160], [370, 165]] };
+  function patioD(cnt, ver, marca) { var s = rc(0, 0, 400, 110, '#E3F2FD') + rc(0, 110, 400, 110, '#C5E1A5') + rc(0, 140, 400, 12, '#BCAAA4');
+    PAT.forEach(function (q, k) { if (ver != null && ver < k) return; (PATPOS[q[0]] || []).slice(0, cnt[k]).forEach(function (pp) { s += em(pp[0], pp[1], q[1], q[0] === 'ÁRBOLES' ? 44 : 24); if (marca === k) s += ci(pp[0], pp[1], 20, 'none', C.coral); }); });
+    return S(400, 220, s); }
+  function regPatio(cnt, hasta) { return fila(PAT.slice(0, hasta + 1).map(function (q, k) { return ficha(q[1], q[0] + ': ' + cnt[k]); }).join('')); }
+  M.patio = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('c', 'Patio', [[0, 'DE LA ESCUELA'], [1, 'DE LA PLAZA']], 0), function (o) { var cnt = +(o.c || 0) ? [3, 2, 3, 3, 1, 2] : [2, 3, 2, 1, 2, 1];
+      return [{ vis: patioD(cnt, -1), txt: 'SALIMOS AL PATIO A <b>OBSERVAR</b>: MIRAMOS CON ATENCIÓN TODO LO QUE HAY ALREDEDOR.' },
+        { vis: patioD(cnt, 1), txt: 'PRIMERO MIRAMOS LO QUE ESTÁ PLANTADO: ' + cnt[0] + ' ÁRBOLES Y ' + cnt[1] + ' PLANTAS.' },
+        { vis: patioD(cnt, 3), txt: 'DESPUÉS BUSCAMOS ANIMALES: BICHITOS EN EL SUELO Y PÁJAROS EN EL AIRE.' },
+        { vis: patioD(cnt, 5), txt: 'TAMBIÉN HAY COSAS QUE HICIERON LAS PERSONAS: BANCOS Y TACHOS.' },
+        { vis: patioD(cnt, 5) + regPatio(cnt, 5), txt: 'ANOTAMOS CUÁNTOS HAY DE CADA UNO: ESO ES UN <b>REGISTRO</b> DE LO QUE OBSERVAMOS.' }]; });
+  } };
+  M.patio_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var cnt = PAT.map(function (q) { return 1 + Math.floor(Math.random() * (PATPOS[q[0]].length)); }), k = N.rot(PAT.length, u), q = PAT[k], n = cnt[k];
+      var ops = mezclar([n].concat(mezclar([1, 2, 3, 4].filter(function (x) { return x !== n; })).slice(0, 2))).map(String);
+      return { cons: 'OBSERVÁ EL PATIO. ¿CUÁNTOS ' + q[0] + ' ' + q[1] + ' HAY?', html: patioD(cnt), ops: ops, ok: String(n), ayuda: 'CONTÁ DESPACITO, TOCANDO CON EL DEDO CADA UNO.', bien: '¡SÍ! HAY ' + n + '. ¡LO ANOTAMOS EN EL REGISTRO!' }; });
+  } };
+
+  // cuida o daña: la acción y lo que le pasa al ambiente
+  var ACCAMB = [['TIRAR PAPELES AL PISO', '🧻⬇️', 0, 'EL PATIO QUEDA SUCIO Y LOS BICHITOS Y PÁJAROS PUEDEN COMERLOS'], ['USAR EL TACHO', '🗑️', 1, 'EL PATIO QUEDA LIMPIO PARA TODOS'], ['DEJAR LA CANILLA ABIERTA', '🚰', 0, 'SE PIERDE AGUA LIMPIA QUE NECESITAMOS'], ['CERRAR LA CANILLA', '🚰✋', 1, 'AHORRAMOS EL AGUA LIMPIA'], ['ROMPER UNA RAMA', '🌳💥', 0, 'EL ÁRBOL SE LASTIMA Y LOS PÁJAROS PIERDEN SU LUGAR'], ['REGAR LAS PLANTAS', '🌷💧', 1, 'LAS PLANTAS CRECEN SANAS'], ['PISAR EL CANTERO', '👟🌱', 0, 'LAS PLANTITAS SE APLASTAN Y NO CRECEN'], ['APAGAR LA LUZ AL SALIR', '💡✋', 1, 'NO GASTAMOS ENERGÍA QUE NO USAMOS']];
+  M.cuida_dana = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('a', 'Acción', ACCAMB.map(function (q, i) { return [i, q[0]]; }), 0), function (o) { var q = ACCAMB[+(o.a || 0)] || ACCAMB[0], ok = q[2];
+      return [{ vis: '<div class="md-emo">' + q[1] + '</div><p class="md-big">' + q[0] + '</p>', txt: 'MIRAMOS UNA ACCIÓN: ' + q[0] + '.' },
+        { vis: '<div class="md-emo">' + q[1] + '</div>' + card('➜ ' + q[3]), txt: '¿QUÉ LE PASA AL AMBIENTE? ' + q[3] + '.' },
+        { vis: '<div class="md-emo">' + q[1] + '</div>' + card(ok ? '💚 CUIDA EL AMBIENTE' : '💔 DAÑA EL AMBIENTE', ok ? '' : 'mal'), txt: ok ? 'ESTA ACCIÓN <b>CUIDA</b> EL AMBIENTE.' : 'ESTA ACCIÓN <b>DAÑA</b> EL AMBIENTE. MEJOR NO LA HACEMOS.' },
+        { vis: fila(ACCAMB.filter(function (x) { return x[2] === ok; }).map(function (x) { return ficha(x[1], x[0]); }).join('')), txt: (ok ? 'OTRAS ACCIONES QUE TAMBIÉN CUIDAN.' : 'OTRAS ACCIONES QUE TAMBIÉN DAÑAN.') + ' CAMBIÁ LA ACCIÓN.' }]; });
+  } };
+  M.cuida_dana_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(ACCAMB.filter(function (x) { return x[2]; })).slice(0, 3).concat(mezclar(ACCAMB.filter(function (x) { return !x[2]; })).slice(0, 3)); return { tit: '¿CUIDA O DAÑA EL AMBIENTE?', cajas: ['💚 CUIDA', '💔 DAÑA'], items: mezclar(it).map(function (x, i) { return { v: 'c' + i, t: x[1] + ' ' + x[0], c: x[2] ? 0 : 1 }; }) }; }); otro(el);
+  } };
+
+  // el cartel: título, dibujo y mensaje
+  var CART = [['¡CUIDEMOS EL PATIO!', '🗑️', 'USÁ EL TACHO'], ['¡EL AGUA VALE!', '🚰', 'CERRÁ LA CANILLA'], ['¡PLANTAS SANAS!', '🌱', 'NO PISES EL CANTERO'], ['¡LUZ QUE NO SE USA!', '💡', 'APAGÁ LA LUZ']];
+  function cartelD(c, k, tap) { var g = function (t, x) { return tap ? '<g data-t="' + t + '" class="nat-tap">' + x + '</g>' : x; },
+    s = rc(70, 10, 260, 220, '#FFFDE7', C.osc, 3);
+    if (k >= 1) s += g('TÍTULO', rc(85, 20, 230, 40, '#FFF59D') + tx(200, 47, c[0], { a: 'middle', s: 17, w: 900, c: C.coral }));
+    if (k >= 2) s += g('DIBUJO', rc(140, 70, 120, 90, '#E0F2F1') + em(200, 115, c[1], 60));
+    if (k >= 3) s += g('MENSAJE', rc(85, 172, 230, 44, '#B2DFDB') + tx(200, 201, c[2], { a: 'middle', s: 18, w: 900, c: C.osc }));
+    return S(400, 240, s); }
+  M.cartel = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('c', 'Cartel', CART.map(function (q, i) { return [i, q[2]]; }), 0), function (o) { var c = CART[+(o.c || 0)] || CART[0];
+      return [{ vis: cartelD(c, 0), txt: 'UN <b>CARTEL</b> ES UNA HOJA GRANDE QUE SE PEGA EN LA PARED PARA QUE TODOS LEAN LO MISMO.' },
+        { vis: cartelD(c, 1), txt: 'ARRIBA VA EL <b>TÍTULO</b>, CON LETRAS GRANDES: ' + c[0] },
+        { vis: cartelD(c, 2), txt: 'EN EL MEDIO, UN <b>DIBUJO</b> QUE AYUDA A ENTENDER: ' + c[1] },
+        { vis: cartelD(c, 3), txt: 'ABAJO, EL <b>MENSAJE</b>: DICE QUÉ HACER. «' + c[2] + '».' }]; });
+  } };
+  M.cartel_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    tocar(el, api, function () { var q = ['TÍTULO', 'DIBUJO', 'MENSAJE'][N.rot(3, u)], c = pick(CART); return { cons: 'TOCÁ EN EL CARTEL: <b>' + q + '</b>.', svg: cartelD(c, 3, true), ok: q, ayuda: 'TÍTULO: ARRIBA. DIBUJO: EN EL MEDIO. MENSAJE: ABAJO, DICE QUÉ HACER.', bien: '¡SÍ! ESE ES EL ' + q + '.' }; });
+  } };
+
+  // el mensaje: corto, claro y bien escrito
+  var MSJ = [['USÁ EL TACHO', 'CUANDO TERMINES DE COMER, SI TENÉS UN PAPEL, ACORDATE DE QUE HAY UN LUGAR', '🗑️'], ['CERRÁ LA CANILLA', 'EL AGUA ES ALGO QUE SALE DE LAS CANILLAS DE LA ESCUELA', '🚰'], ['NO PISES EL CANTERO', 'EN EL CANTERO HAY UNAS PLANTAS QUE PLANTARON LOS CHICOS DE SEGUNDO', '🌱'], ['REGÁ LAS PLANTAS', 'LAS PLANTAS SON SERES VIVOS Y A VECES TIENEN SED EN VERANO', '🌷']];
+  M.mensaje = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('m', 'Mensaje', MSJ.map(function (q, i) { return [i, q[0]]; }), 0), function (o) { var q = MSJ[+(o.m || 0)] || MSJ[0], pal = q[0].split(' ');
+      return [{ vis: '<div class="md-emo">' + q[2] + '</div>' + card('❌ ' + q[1], 'mal'), txt: 'ESTE MENSAJE ES MUY LARGO Y NO DICE QUÉ HAY QUE HACER. DESDE LEJOS NADIE LO LEE.' },
+        { vis: '<div class="md-emo">' + q[2] + '</div>' + card('✅ ' + q[0]), txt: 'ESTE SÍ: ES <b>CORTO</b> Y DICE <b>QUÉ HACER</b>. EMPIEZA CON LA ACCIÓN.' },
+        { vis: fila(pal.map(function (w) { return ficha('✏️', w); }).join('')), txt: 'LO ESCRIBIMOS EN IMPRENTA MAYÚSCULA, PALABRA POR PALABRA, CON ESPACIO ENTRE LAS PALABRAS.' },
+        { vis: card('✅ ' + q[0]) + card('🔎 LO LEEMOS OTRA VEZ: ¿FALTA O SOBRA ALGUNA LETRA?'), txt: 'AL TERMINAR, <b>RELEEMOS</b> PARA REVISAR QUE CADA PALABRA ESTÉ BIEN ESCRITA.' }]; });
+  } };
+  M.mensaje_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    ordenar(el, api, function () { var q = MSJ[N.rot(MSJ.length, u)]; return { cons: 'ARMÁ EL MENSAJE DEL CARTEL: TOCÁ LAS PALABRAS EN ORDEN.', html: '<div class="md-emo">' + q[2] + '</div>', items: q[0].split(' '), bien: '¡MUY BIEN! «' + q[0] + '».' }; });
+  } };
+
+  // repaso del año: los cuatro temas
+  var TEMAS = [['MI CUERPO', '🧒', ['👀 LOS OJOS', '🦷 LOS DIENTES', '🖐️ LA MANO']], ['LOS ANIMALES', '🐾', ['🪶 LAS PLUMAS', '🐟 LAS ALETAS', '🐄 COME PASTO']], ['LAS PLANTAS', '🌱', ['🍃 LA HOJA', '🌸 LA FLOR', '🌰 LA SEMILLA']], ['EL CIELO', '🌙', ['☀️ EL SOL', '🌗 LAS FASES DE LA LUNA', '☁️ LAS NUBES']]];
+  M.repaso_anio = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">📒</div>', txt: 'ESTE AÑO EXPLORAMOS MUCHAS COSAS. ¡LAS REPASAMOS UNA POR UNA!' }];
+      TEMAS.forEach(function (t, k) { P.push({ vis: fila(TEMAS.slice(0, k + 1).map(function (x, j) { return ficha(x[1], x[0], j === k ? 'on' : ''); }).join('')) + card(t[2].join(' · ')), txt: t[1] + ' <b>' + t[0] + '</b>: POR EJEMPLO, ' + t[2].map(function (x) { return x.replace(/^\S+ /, ''); }).join(', ') + '.' }); });
+      return P; });
+  } };
+  M.repaso_anio_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var ts = mezclar(TEMAS.slice()).slice(0, 2), it = []; ts.forEach(function (t, c) { mezclar(t[2].slice()).slice(0, 3).forEach(function (x) { it.push([x, c]); }); });
+      return { tit: '¿DE QUÉ TEMA ES?', cajas: ts.map(function (t) { return t[1] + ' ' + t[0]; }), items: mezclar(it).map(function (x, i) { return { v: 'r' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+
+  // tres ideas para cuidar: usar menos, reutilizar y separar
+  var TRES = [['USAR MENOS', '🧃➡️🥤', 'LLEVAMOS NUESTRA BOTELLA EN VEZ DE COMPRAR UNA NUEVA CADA DÍA'], ['REUTILIZAR', '🍾➡️🪴', 'LA BOTELLA VACÍA SE CONVIERTE EN MACETA O EN LAPICERO'], ['SEPARAR', '🗑️🟢🟡', 'LO QUE SE PUEDE RECICLAR VA EN UN TACHO Y LA COMIDA EN OTRO']];
+  var TRESX = [['HACEMOS UN PORTALÁPICES CON UNA LATA VACÍA', 1], ['PONEMOS LOS PAPELES EN UN TACHO Y LAS CÁSCARAS EN OTRO', 2], ['USAMOS LAS DOS CARAS DE LA HOJA', 0], ['LA CAJA DE ZAPATOS SE VUELVE UNA CASITA PARA LOS JUGUETES', 1], ['LLEVAMOS UNA BOLSA DE TELA AL ALMACÉN', 0], ['LAS BOTELLAS DE PLÁSTICO VAN AL TACHO DE RECICLAR', 2]];
+  M.tres_r = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🍾</div><p class="md-big">UNA BOTELLA VACÍA</p>', txt: 'CON UNA BOTELLA VACÍA PODEMOS PENSAR TRES IDEAS PARA CUIDAR EL AMBIENTE.' }];
+      TRES.forEach(function (t, k) { P.push({ vis: fila(TRES.slice(0, k + 1).map(function (x, j) { return ficha(x[1], x[0], j === k ? 'on' : ''); }).join('')), txt: '<b>' + t[0] + '</b>: ' + t[2] + '.' }); });
+      P.push({ vis: fila(TRES.map(function (x) { return ficha(x[1], x[0]); }).join('')) + card('💚 ASÍ HAY MENOS BASURA'), txt: 'CON LAS TRES IDEAS TIRAMOS MENOS COSAS Y EL AMBIENTE ESTÁ MÁS LIMPIO.' });
+      return P; });
+  } };
+  M.tres_r_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = TRESX[N.rot(TRESX.length, u)]; return { cons: q[0] + '. ¿QUÉ IDEA USAMOS?', html: '<div class="md-emo">♻️</div>', ops: TRES.map(function (t) { return t[0]; }), ok: TRES[q[1]][0], ayuda: 'USAR MENOS: GASTAR MENOS. REUTILIZAR: USAR OTRA VEZ. SEPARAR: CADA COSA EN SU TACHO.', bien: '¡SÍ! ES ' + TRES[q[1]][0] + '.' }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);
@@ -1504,6 +1596,7 @@
     '.md-regc{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:420px;margin:6px auto}.md-regc>div{min-height:150px;padding:8px;border:3px dashed #9dbdb9;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center}.md-regc>div.ya{border-style:solid}.md-regc .dia{background:#E1F5FE}.md-regc .noche{background:#1A237E;color:#fff}.md-regc i{font-style:normal;font-size:2.6rem}.md-regc small{font-weight:900}.md-regc b{font-size:.8rem}',
     '.md-cal{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;max-width:440px;margin:6px auto}.md-cal div{padding:6px 2px;border:2px solid #9dbdb9;border-radius:10px;display:flex;flex-direction:column;align-items:center;background:#fff}.md-cal div.on{background:#FFE082;border-color:#C2552E}.md-cal small{font-size:.6rem;font-weight:900}.md-cal i{font-style:normal;font-size:1.8rem}',
     '@keyframes mdvib{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}.md-vibra{animation:mdvib .12s linear infinite}@media (prefers-reduced-motion: reduce){.md-vibra{animation:none}}',
+    '.md-card.mal{border-color:#E57373;background:#FFEBEE}',
     '.md-mat{display:inline-block;padding:6px 12px;border-radius:10px;border:2px solid #9dbdb9;font-weight:900;font-size:.9rem;color:#253638}',
     '.md-lupa2{display:flex;align-items:center;justify-content:center;gap:6px}.md-lupa2 svg{width:62%;max-width:260px}.md-chico{font-size:2rem}.md-plato{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:8px auto;width:min(300px,100%);min-height:150px;padding:18px;border-radius:50%;background:radial-gradient(circle,#fff 55%,#E0F2F1 56%,#fff 70%);border:4px solid #9dbdb9}.md-plato span{display:flex;flex-direction:column;align-items:center}.md-plato i{font-style:normal;font-size:2.2rem}.md-plato b{font-size:.8rem}.md-plato small{font-size:.65rem;font-weight:900;padding:1px 5px;border-radius:8px}.md-plato small.pla{background:#C8E6C9}.md-plato small.ani{background:#FFCCBC}.md-plato em{font-style:normal;font-size:2.4rem;opacity:.35}',
     '.md-aros{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:6px 0}.md-aros>div{flex:1 1 120px;max-width:200px;min-height:110px;padding:8px;border:3px dashed #9dbdb9;border-radius:50px;display:flex;flex-wrap:wrap;gap:4px;justify-content:center;align-content:flex-start}.md-aros>div.on{border-style:solid;border-color:#087E83;background:#F3FBF7}.md-aros h4{width:100%;margin:0 0 4px;text-align:center;font-size:.85rem}.md-aros .md-f{min-width:0;padding:4px 6px}.md-aros .md-f i{font-size:1.6rem}.md-aros .md-f b{font-size:.7rem}',

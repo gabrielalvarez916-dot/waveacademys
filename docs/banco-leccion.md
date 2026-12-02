@@ -288,6 +288,12 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Naturales | `vibrar` / `vibrar_x` | Regla, elástico, tambor o garganta: quieto no suena, vibra y suena, deja de vibrar y se calla. Práctica: ¿está sonando? |
 | Naturales | `viaja_sonido` / `viaja_sonido_x` | Ondas por el aire hasta la oreja; fuerte/suave según el sonido; de lejos llega más suave. Práctica: fuerte o suave, y de lejos. |
 | Naturales | `instrumentos` / `instrumentos_x` | Instrumento elegido: cómo se toca (golpear, soplar, puntear, sacudir, frotar) y qué vibra. Práctica: cómo se toca cada uno. |
+| Naturales | `patio` / `patio_x` | Patio que se va llenando (árboles, plantas, bichitos, pájaros, bancos, tachos) y registro con cuántos hay. Práctica: contar en el patio. |
+| Naturales | `cuida_dana` / `cuida_dana_x` | Acción, qué le pasa al ambiente y si cuida o daña. Práctica: clasificar acciones en cuida / daña. |
+| Naturales | `cartel` / `cartel_x` | Cartel que se arma: título arriba, dibujo en el medio, mensaje abajo. Práctica: tocar la parte pedida. |
+| Naturales | `mensaje` / `mensaje_x` | Mensaje largo vs. corto que dice qué hacer, escritura palabra por palabra y relectura. Práctica: armar el mensaje con las palabras en orden. |
+| Naturales | `repaso_anio` / `repaso_anio_x` | Los temas del año (cuerpo, animales, plantas, cielo) con ejemplos. Práctica: clasificar ejemplos por tema. |
+| Naturales | `tres_r` / `tres_r_x` | Usar menos, reutilizar y separar con una botella. Práctica: qué idea se usa en cada situación. |
 | Sociales | `tiempo` (agregado) | con `modo: dia` y `may: true`, todo en mayúscula |
 | Sociales | `plano` / `plano_x` | plano del barrio, puntos cardinales y recorridos |
 | Sociales | `campo_ciudad` / `campo_ciudad_x` | — |
