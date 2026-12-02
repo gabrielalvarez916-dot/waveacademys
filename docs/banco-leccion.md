@@ -246,6 +246,12 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Naturales | `dientes` / `dientes_x` | la boca da pistas: dientes filosos, chatos o de los dos, pico en gancho o pico fuerte; práctica: qué come por la boca |
 | Naturales | `agrupar` / `agrupar_x` | los mismos seis animales en aros según el rasgo elegido (cubierta, se mueve, come); práctica: quién no va en el grupo o qué rasgo se usó |
 | Naturales | `animales` (agregado) | `rasgos` (índices de lo que muestra la ficha) y `solo` (animales del selector, en ese orden); `animales_x` acepta `valores` (solo esas categorías) |
+| Naturales | `hojas` / `hojas_x` | hoja dibujada: forma (alargada, redonda, como una mano, como una aguja) y borde (liso o con dientes); con `modo: partes`, lámina, nervaduras y pecíolo (la práctica es tocar en la hoja); práctica `que`: forma o borde |
+| Naturales | `comparar_hojas` | dos hojas lado a lado: forma, borde y tamaño, y en qué se parecen (sin práctica propia: usar una genérica) |
+| Naturales | `porte` / `porte_x` | árbol, arbusto o hierba al lado de un chico: tamaño y tallo |
+| Naturales | `necesita` / `necesita_x` | la planta (ser vivo) y lo que necesita: luz, agua, suelo y aire (seres inertes); práctica: qué le pasa a la planta en cada lugar |
+| Naturales | `maceta` / `maceta_x` | experimento con dos macetas iguales y un solo cambio (luz, agua o demasiada agua), día 1, 5 y 10; práctica: qué cambió o cómo va a estar |
+| Naturales | `cuaderno` / `cuaderno_x` | página del cuaderno de campo: lugar, dibujo y anotaciones; práctica: qué le falta a la página o qué se puede anotar |
 | Sociales | `plano` / `plano_x` | plano del barrio, puntos cardinales y recorridos |
 | Sociales | `campo_ciudad` / `campo_ciudad_x` | — |
 | Sociales | `campo_mesa` / `campo_mesa_x` | `producto`: leche, pan, dulce |

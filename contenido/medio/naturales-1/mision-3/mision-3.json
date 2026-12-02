@@ -124,51 +124,154 @@
     }
    ],
    "carpeta": [
-    "¿Cómo puede ser el borde de una hoja?",
-    "La hoja del limonero, ¿es redonda o alargada?",
-    "¿Dónde juntás las hojas?"
+    "JUNTÁ DEL SUELO 3 HOJAS DISTINTAS 🍃 (NO LAS ARRANQUES DE LA PLANTA). PEGALAS O DIBUJALAS Y ESCRIBÍ AL LADO LA FORMA DE CADA UNA.",
+    "DIBUJÁ UNA HOJA DE BORDE LISO Y UNA HOJA DE BORDE CON DIENTES, COMO UNA SIERRA 🪚.",
+    "LA HOJA DEL LIMONERO 🍋 ES ALARGADA Y LISA. LA DEL ROSAL 🌹 ES ALARGADA Y CON DIENTES. ¿EN QUÉ SE PARECEN Y EN QUÉ SON DISTINTAS?",
+    "TOMI JUNTÓ DOS HOJAS ALARGADAS Y LISAS, UNA MÁS CHICA QUE LA OTRA. DICE: «SON DE PLANTAS DISTINTAS PORQUE UNA ES MÁS CHICA». ¿TIENE RAZÓN? ¿POR QUÉ?"
    ],
    "respuestas_carpeta": [
     [
-     "LISO",
-     "liso",
-     "Liso",
-     "CON DIENTES",
-     "con dientes",
-     "Con dientes",
-     "LISO O CON DIENTES",
-     "liso o con dientes",
-     "Liso o con dientes"
+     "ALARGADA, REDONDA, COMO UNA MANO"
     ],
     [
-     "ALARGADA",
-     "alargada",
-     "Alargada"
+     "LISO Y CON DIENTES"
     ],
     [
-     "DEL SUELO",
-     "del suelo",
-     "Del suelo",
-     "EN EL SUELO",
-     "en el suelo",
-     "En el suelo",
-     "SUELO",
-     "suelo",
-     "Suelo"
+     "FORMA IGUAL, BORDE DISTINTO"
+    ],
+    [
+     "NO"
     ]
    ],
    "carpeta_nivel": [
-    "recordar",
     "aplicar",
-    "analizar"
+    "aplicar",
+    "analizar",
+    "error"
    ],
    "soluciones": {
     "incompleto": "DIENTES.",
     "solo": "Aparece el dibujo de la hoja.",
     "carpeta": [
-     "LISO O CON DIENTES.",
-     "ALARGADA.",
-     "DEL SUELO."
+     "CADA HOJA LLEVA SU FORMA: ALARGADA, REDONDA, COMO UNA MANO O COMO UNA AGUJA.",
+     "LA DE BORDE LISO NO TIENE PUNTITAS; LA DE BORDE CON DIENTES TIENE PUNTITAS EN TODA LA ORILLA.",
+     "SE PARECEN EN LA FORMA: LAS DOS SON ALARGADAS. SON DISTINTAS EN EL BORDE: LA DEL LIMONERO ES LISA Y LA DEL ROSAL TIENE DIENTES.",
+     "NO TIENE POR QUÉ SER ASÍ: TIENEN LA MISMA FORMA Y EL MISMO BORDE. DOS HOJAS DE LA MISMA PLANTA SE PARECEN, AUNQUE UNA SEA MÁS CHICA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LA FORMA Y EL BORDE",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CADA PLANTA TIENE HOJAS CON SU PROPIA FORMA Y SU PROPIO BORDE."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "HAY HOJAS ALARGADAS, REDONDAS, COMO UNA MANO O COMO UNA AGUJA.",
+         "EL BORDE ES LA ORILLA: PUEDE SER LISO O CON DIENTES.",
+         "JUNTÁ HOJAS DEL SUELO: NO ARRANQUES LAS DE PLANTAS VIVAS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "hojas",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "hojas_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "COMPARAR HOJAS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "COMPARAR ES BUSCAR EN QUÉ SE PARECEN Y EN QUÉ SON DISTINTAS DOS COSAS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "MIRAMOS LA FORMA, EL BORDE Y EL TAMAÑO.",
+         "DOS HOJAS DE LA MISMA PLANTA SE PARECEN MUCHO.",
+         "HOJAS DE PLANTAS DISTINTAS PUEDEN TENER OTRA FORMA U OTRO BORDE."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "comparar_hojas",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "LEÉ Y COMPARÁ LAS HOJAS.",
+        "items": [
+         {
+          "cons": "🍋 LA HOJA DEL LIMONERO ES ALARGADA Y LISA. 🌹 LA DEL ROSAL ES ALARGADA Y CON DIENTES. ¿EN QUÉ SE PARECEN?",
+          "ops": [
+           "EN LA FORMA",
+           "EN EL BORDE",
+           "EN EL COLOR DE LA FLOR"
+          ],
+          "bien": "¡SÍ! LAS DOS SON ALARGADAS.",
+          "ayuda": "BUSCÁ LO QUE TIENEN IGUAL."
+         },
+         {
+          "cons": "🌼 LA HOJA DE LA CAPUCHINA ES REDONDA Y LISA. 🌸 LA DE LA MALVA ES REDONDA Y CON DIENTES. ¿EN QUÉ SON DISTINTAS?",
+          "ops": [
+           "EN EL BORDE",
+           "EN LA FORMA",
+           "EN LA FORMA Y EN EL BORDE"
+          ],
+          "bien": "¡SÍ! UNA ES LISA Y LA OTRA TIENE DIENTES.",
+          "ayuda": "LAS DOS SON REDONDAS. ¿QUÉ CAMBIA?"
+         },
+         {
+          "cons": "🍃 TOMI JUNTÓ DOS HOJAS: LAS DOS ALARGADAS, LISAS Y VERDE OSCURO, PERO UNA MÁS CHICA. ¿PUEDEN SER DE LA MISMA PLANTA?",
+          "ops": [
+           "SÍ: SE PARECEN EN TODO MENOS EN EL TAMAÑO",
+           "NO: UNA ES MÁS CHICA QUE LA OTRA",
+           "NO: DOS HOJAS NUNCA SE PARECEN"
+          ],
+          "bien": "¡SÍ! LAS HOJAS DE UNA PLANTA SE PARECEN.",
+          "ayuda": "¿EL TAMAÑO CAMBIA LA FORMA Y EL BORDE?"
+         },
+         {
+          "cons": "🍁 LA HOJA DEL PLÁTANO ES COMO UNA MANO. 🌲 LA DEL PINO ES COMO UNA AGUJA. ¿EN QUÉ SON DISTINTAS?",
+          "ops": [
+           "EN LA FORMA",
+           "EN NADA: SON IGUALES",
+           "SOLO EN EL COLOR"
+          ],
+          "bien": "¡SÍ! TIENEN FORMAS MUY DISTINTAS.",
+          "ayuda": "¿UNA MANO Y UNA AGUJA SE PARECEN?"
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LA FORMA",
+      "definicion": "LAS HOJAS PUEDEN SER ALARGADAS, REDONDAS, COMO UNA MANO O COMO UNA AGUJA.",
+      "ejemplo": "LA HOJA DEL PINO 🌲 ES COMO UNA AGUJA."
+     },
+     {
+      "concepto": "EL BORDE",
+      "definicion": "ES LA ORILLA DE LA HOJA, Y PUEDE SER LISO O CON DIENTES.",
+      "ejemplo": "LA HOJA DEL ROSAL 🌹 TIENE DIENTES."
+     },
+     {
+      "concepto": "COMPARAR",
+      "definicion": "ES MIRAR EN QUÉ SE PARECEN Y EN QUÉ SON DISTINTAS DOS HOJAS.",
+      "ejemplo": "LIMONERO Y ROSAL: IGUAL FORMA, DISTINTO BORDE."
+     }
     ]
    }
   },
@@ -291,54 +394,173 @@
     }
    ],
    "carpeta": [
-    "El pino es alto y tiene un tronco grueso y duro. ¿Qué es: árbol, arbusto o hierba?",
-    "El rosal, ¿qué es?",
-    "El pasto, ¿qué es?"
+    "DIBUJÁ UN ÁRBOL 🌳, UN ARBUSTO 🌿 Y UNA HIERBA 🌱 AL LADO DE UN CHICO 🧒, PARA QUE SE VEA EL TAMAÑO DE CADA UNO.",
+    "EL JAZMÍN 🤍 ES MEDIANO Y DE ABAJO LE SALEN MUCHOS TALLOS DUROS. ¿ES UN ÁRBOL, UN ARBUSTO O UNA HIERBA?",
+    "SI PISÁS EL PASTO 🌱, SE DOBLA. SI EMPUJÁS UN ÁRBOL 🌳, NO SE DOBLA. ¿POR QUÉ PASA ESTO? PENSÁ EN SUS TALLOS.",
+    "SOFI VE UN PINO 🌲 CHIQUITO EN EL VIVERO Y DICE: «ES UNA HIERBA PORQUE ES BAJITO». ¿TIENE RAZÓN? ¿POR QUÉ?"
    ],
    "respuestas_carpeta": [
     [
-     "ÁRBOL",
-     "árbol",
-     "Árbol",
-     "ARBOL",
-     "arbol",
-     "Arbol",
-     "UN ÁRBOL",
-     "un árbol",
-     "Un árbol",
-     "UN ARBOL",
-     "un arbol",
-     "Un arbol"
+     "ÁRBOL ALTO, ARBUSTO MEDIANO, HIERBA BAJA"
     ],
     [
-     "ARBUSTO",
-     "arbusto",
-     "Arbusto",
-     "UN ARBUSTO",
-     "un arbusto",
-     "Un arbusto"
+     "ARBUSTO"
     ],
     [
-     "HIERBA",
-     "hierba",
-     "Hierba",
-     "UNA HIERBA",
-     "una hierba",
-     "Una hierba"
+     "TALLO BLANDO Y TRONCO DURO"
+    ],
+    [
+     "NO, ES UN ÁRBOL"
     ]
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
-    "aplicar"
+    "analizar",
+    "error"
    ],
    "soluciones": {
     "incompleto": "HIERBA.",
     "solo": "Lo buscaste en la plaza.",
     "carpeta": [
-     "ÁRBOL.",
-     "ARBUSTO.",
-     "HIERBA."
+     "EL ÁRBOL ES MÁS ALTO QUE EL CHICO, EL ARBUSTO ES MEDIANO Y LA HIERBA ES BAJITA.",
+     "ES UN ARBUSTO: ES MEDIANO Y TIENE MUCHOS TALLOS DUROS DESDE ABAJO.",
+     "PORQUE EL PASTO ES UNA HIERBA Y SU TALLO ES BLANDO; EL ÁRBOL TIENE UN TRONCO GRUESO Y DURO.",
+     "NO. ES UN ÁRBOL: YA TIENE UN TALLO DURO, SU TRONCO. UN ÁRBOL CHIQUITO SIGUE SIENDO ÁRBOL."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "ÁRBOL, ARBUSTO Y HIERBA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LAS PLANTAS SE AGRUPAN EN ÁRBOLES, ARBUSTOS Y HIERBAS SEGÚN SU TALLO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "ÁRBOL: ALTO, CON UN TRONCO GRUESO Y DURO.",
+         "ARBUSTO: MEDIANO, CON MUCHOS TALLOS DUROS DESDE ABAJO.",
+         "HIERBA: BAJITA, CON TALLO BLANDO Y VERDE."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "porte",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "porte_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "EL TALLO DA LA PISTA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA SABER QUÉ ES UNA PLANTA, MIRAMOS SU TALLO Y NO SOLO SU TAMAÑO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "UN ÁRBOL CHIQUITO SIGUE SIENDO ÁRBOL: YA TIENE TRONCO.",
+         "EL TRONCO ES EL TALLO GRUESO Y DURO DEL ÁRBOL.",
+         "LA HIERBA SE DOBLA FÁCIL PORQUE SU TALLO ES BLANDO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "PLANTA",
+        "items": [
+         {
+          "nombre": "EL PINO CHIQUITO",
+          "inicio": "LEEMOS LO QUE HAY EN EL VIVERO.",
+          "texto": "EN EL VIVERO HAY UN {{PINO CHIQUITO|MIDE MENOS QUE UN CHICO.}}. TIENE {{UN SOLO TALLO DURO, DE MADERA|ESE TALLO ES SU TRONCO.}}. CUANDO CREZCA, {{VA A SER MUY ALTO|ES UN ÁRBOL, AUNQUE AHORA SEA CHIQUITO.}}.",
+          "cierre": "UN ÁRBOL CHIQUITO SIGUE SIENDO ÁRBOL.",
+          "cierre_txt": "EL TRONCO NOS DIO LA PISTA."
+         },
+         {
+          "nombre": "EL ROSAL DE LA ABUELA",
+          "inicio": "LEEMOS CÓMO ES EL ROSAL.",
+          "texto": "EL ROSAL DE LA ABUELA {{LE LLEGA A LA CINTURA|ES MEDIANO.}}. DE ABAJO LE SALEN {{MUCHOS TALLOS DUROS CON ESPINAS|NO TIENE UN SOLO TRONCO.}}. POR ESO {{ES UN ARBUSTO|MEDIANO Y CON MUCHOS TALLOS DUROS.}}.",
+          "cierre": "MUCHOS TALLOS DUROS: ARBUSTO.",
+          "cierre_txt": "LOS TALLOS NOS DIERON LA PISTA."
+         },
+         {
+          "nombre": "EL PASTO DEL PATIO",
+          "inicio": "LEEMOS QUÉ PASA CON EL PASTO.",
+          "texto": "EL PASTO ES {{BAJITO|NOS LLEGA AL TOBILLO.}}. SI LO PISAMOS, {{SE DOBLA Y DESPUÉS SE LEVANTA|SU TALLO ES BLANDO Y VERDE.}}. ES {{UNA HIERBA|BAJITA Y DE TALLO BLANDO.}}.",
+          "cierre": "TALLO BLANDO: HIERBA.",
+          "cierre_txt": "EL TALLO BLANDO NOS DIO LA PISTA."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "UBICÁ CADA PLANTA SEGÚN SU TALLO.",
+        "cajas": [
+         "🌳 ÁRBOL",
+         "🌿 ARBUSTO",
+         "🌱 HIERBA"
+        ],
+        "cuantos": 6,
+        "items": [
+         [
+          "🌲 PINO: TRONCO DURO",
+          0
+         ],
+         [
+          "🍋 LIMONERO: TRONCO DURO",
+          0
+         ],
+         [
+          "🌳 SAUCE: TRONCO DURO",
+          0
+         ],
+         [
+          "🌹 ROSAL: MUCHOS TALLOS DUROS",
+          1
+         ],
+         [
+          "🤍 JAZMÍN: MUCHOS TALLOS DUROS",
+          1
+         ],
+         [
+          "🌱 PASTO: TALLO BLANDO",
+          2
+         ],
+         [
+          "☘️ TRÉBOL: TALLO BLANDO",
+          2
+         ]
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "ÁRBOL",
+      "definicion": "ES UNA PLANTA ALTA CON UN TRONCO GRUESO Y DURO.",
+      "ejemplo": "EL PINO 🌲 ES UN ÁRBOL."
+     },
+     {
+      "concepto": "ARBUSTO",
+      "definicion": "ES UNA PLANTA MEDIANA CON MUCHOS TALLOS DUROS DESDE ABAJO.",
+      "ejemplo": "EL ROSAL 🌹 ES UN ARBUSTO."
+     },
+     {
+      "concepto": "HIERBA",
+      "definicion": "ES UNA PLANTA BAJITA CON TALLO BLANDO Y VERDE.",
+      "ejemplo": "EL PASTO 🌱 ES UNA HIERBA."
+     }
     ]
    }
   },
@@ -461,56 +683,28 @@
     }
    ],
    "carpeta": [
-    "¿Dónde crece mejor la planta?",
-    "¿Qué le pasa a una planta sin luz?",
-    "Tomi riega su planta con un balde entero cada día. ¿Está bien?"
+    "DIBUJÁ UNA PLANTA 🪴 Y, ALREDEDOR, LAS CUATRO COSAS QUE NECESITA: LUZ ☀️, AGUA 💧, SUELO Y AIRE 💨.",
+    "UNA PLANTA ESTUVO UNA SEMANA EN EL PLACARD, A OSCURAS 🌑. ¿CÓMO CREÉS QUE ESTÁ? ¿POR QUÉ?",
+    "SOFI ARMÓ DOS MACETAS IGUALES 🪴🪴. A LA MACETA A LA RIEGA UN POCO CADA DÍA Y A LA MACETA B NO LA RIEGA NUNCA. DIBUJÁ CÓMO VAN A ESTAR LAS DOS DESPUÉS DE 10 DÍAS.",
+    "TOMI RIEGA SU PLANTA CON UN BALDE ENTERO 🪣 TODOS LOS DÍAS. DICE QUE ASÍ VA A CRECER MÁS. ¿TIENE RAZÓN? ¿POR QUÉ?"
    ],
    "respuestas_carpeta": [
     [
-     "VENTANA",
-     "ventana",
-     "Ventana",
-     "EN LA VENTANA",
-     "en la ventana",
-     "En la ventana",
-     "VENTANA CON SOL",
-     "ventana con sol",
-     "Ventana con sol",
-     "AL SOL",
-     "al sol",
-     "Al sol",
-     "CON SOL",
-     "con sol",
-     "Con sol"
+     "LUZ, AGUA, SUELO Y AIRE"
     ],
     [
-     "SE PONE AMARILLA",
-     "se pone amarilla",
-     "Se pone amarilla",
-     "AMARILLA",
-     "amarilla",
-     "Amarilla",
-     "SE SECA",
-     "se seca",
-     "Se seca",
-     "SE MUERE",
-     "se muere",
-     "Se muere"
+     "AMARILLA"
     ],
     [
-     "NO",
-     "no",
-     "No",
-     "NO, MUCHA AGUA",
-     "no, mucha agua",
-     "No, mucha agua",
-     "NO MUCHA AGUA HACE MAL",
-     "no mucha agua hace mal",
-     "No mucha agua hace mal"
+     "A VERDE, B MARCHITA"
+    ],
+    [
+     "NO"
     ]
    ],
    "carpeta_nivel": [
     "aplicar",
+    "analizar",
     "analizar",
     "error"
    ],
@@ -518,9 +712,81 @@
     "incompleto": "TIERRA.",
     "solo": "Lo vas a ver crecer.",
     "carpeta": [
-     "EN LA VENTANA CON SOL.",
-     "SE PONE AMARILLA.",
-     "NO: MUCHA AGUA HACE MAL."
+     "LA PLANTA NECESITA LUZ, AGUA, SUELO Y AIRE PARA VIVIR Y CRECER.",
+     "ESTÁ AMARILLA Y DÉBIL, PORQUE LE FALTÓ LUZ.",
+     "LA MACETA A VA A ESTAR VERDE Y MÁS ALTA; LA B, MARCHITA, PORQUE LE FALTÓ AGUA.",
+     "NO. DEMASIADA AGUA TAMBIÉN LE HACE MAL: LA PLANTA SE PONE AMARILLA Y SUS RAÍCES SE PUDREN. HAY QUE REGARLA UN POCO."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LUZ, AGUA, SUELO Y AIRE",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LAS PLANTAS SON SERES VIVOS: NECESITAN LUZ, AGUA, SUELO Y AIRE."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "SIN LUZ, LA PLANTA SE PONE AMARILLA.",
+         "SIN AGUA SE MARCHITA, Y CON DEMASIADA TAMBIÉN SE DAÑA.",
+         "EL AGUA, EL SUELO Y EL AIRE SON SERES INERTES DEL AMBIENTE."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "necesita",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "necesita_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "UN EXPERIMENTO CON MACETAS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UN EXPERIMENTO ES UNA PRUEBA QUE HACEMOS PARA VER QUÉ PASA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "ARMAMOS DOS MACETAS IGUALES.",
+         "CAMBIAMOS UNA SOLA COSA: POR EJEMPLO, LA LUZ.",
+         "MIRAMOS VARIOS DÍAS, ANOTAMOS Y COMPARAMOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "maceta",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "maceta_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LO QUE NECESITAN",
+      "definicion": "LAS PLANTAS NECESITAN LUZ, AGUA, SUELO Y AIRE PARA VIVIR Y CRECER.",
+      "ejemplo": "LA PLANTA DE LA VENTANA ☀️ CRECE VERDE."
+     },
+     {
+      "concepto": "NI POCA NI MUCHA",
+      "definicion": "SIN AGUA SE MARCHITAN, Y CON DEMASIADA AGUA TAMBIÉN SE DAÑAN.",
+      "ejemplo": "UN BALDE 🪣 POR DÍA ES DEMASIADA AGUA."
+     },
+     {
+      "concepto": "EXPERIMENTO",
+      "definicion": "ES UNA PRUEBA CON DOS MACETAS IGUALES DONDE CAMBIAMOS UNA SOLA COSA.",
+      "ejemplo": "UNA MACETA AL SOL Y OTRA A OSCURAS."
+     }
     ]
    }
   },
@@ -643,50 +909,114 @@
     }
    ],
    "carpeta": [
-    "Sofi escribió: «En la plaza observé un rosal con flores rojas». ¿Qué planta observó Sofi?",
-    "Sofi escribió: «En la plaza observé un rosal». ¿Dónde lo vio?",
-    "El rosal tiene varios tallos finos y es más bajo que un árbol. ¿Qué tipo de planta es?"
+    "ARMÁ UNA PÁGINA DE TU CUADERNO DE CAMPO 📓: ANOTÁ EL LUGAR, DIBUJÁ UNA HOJA QUE ENCUENTRES Y ESCRIBÍ SU FORMA Y SU BORDE.",
+    "DIBUJÁ UNA HOJA GRANDE 🍃 Y ESCRIBÍ EL NOMBRE DE SUS TRES PARTES: LÁMINA, NERVADURAS Y PECÍOLO.",
+    "SOFI ESCRIBIÓ EN SU CUADERNO: «EN LA PLAZA OBSERVÉ UN ROSAL CON FLORES ROJAS Y HOJAS CON DIENTES». ¿QUÉ PLANTA OBSERVÓ, DÓNDE Y CÓMO ERA EL BORDE DE SUS HOJAS?",
+    "TOMI ANOTÓ EN SU CUADERNO: «LA HOJA ES ALARGADA» Y «LA HOJA ME HABLÓ». ¿CUÁL DE LAS DOS NO VA EN EL CUADERNO DE CAMPO? ¿POR QUÉ?"
    ],
    "respuestas_carpeta": [
     [
-     "ROSAL",
-     "rosal",
-     "Rosal",
-     "UN ROSAL",
-     "un rosal",
-     "Un rosal",
-     "EL ROSAL",
-     "el rosal",
-     "El rosal"
+     "LUGAR, DIBUJO Y NOTAS"
     ],
     [
-     "PLAZA",
-     "plaza",
-     "Plaza",
-     "EN LA PLAZA",
-     "en la plaza"
+     "LÁMINA, NERVADURAS Y PECÍOLO"
     ],
     [
-     "ARBUSTO",
-     "arbusto",
-     "Arbusto",
-     "UN ARBUSTO",
-     "un arbusto",
-     "Un arbusto"
+     "ROSAL, PLAZA, CON DIENTES"
+    ],
+    [
+     "LA HOJA ME HABLÓ"
     ]
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
-    "aplicar"
+    "aplicar",
+    "error"
    ],
    "soluciones": {
     "incompleto": "NERVADURAS.",
     "solo": "Tu página del cuaderno.",
     "carpeta": [
-     "ROSAL.",
-     "PLAZA.",
-     "ARBUSTO."
+     "LA PÁGINA LLEVA EL LUGAR, EL DIBUJO DE LA HOJA Y LO QUE ANOTASTE: FORMA, BORDE, COLOR Y TAMAÑO.",
+     "LÁMINA: LA PARTE ANCHA. NERVADURAS: LAS RAYITAS. PECÍOLO: EL PALITO QUE LA UNE AL TALLO.",
+     "OBSERVÓ UN ROSAL, EN LA PLAZA, Y SUS HOJAS TENÍAN EL BORDE CON DIENTES.",
+     "«LA HOJA ME HABLÓ» NO VA, PORQUE ES ALGO IMAGINADO. EN EL CUADERNO SE ANOTA SOLO LO QUE SE OBSERVA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "OBSERVAR, DIBUJAR Y ANOTAR",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EL CUADERNO DE CAMPO ES DONDE DIBUJAMOS Y ANOTAMOS LO QUE OBSERVAMOS AFUERA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "PRIMERO ANOTAMOS EL LUGAR.",
+         "DESPUÉS DIBUJAMOS LO QUE VEMOS, NO LO QUE IMAGINAMOS.",
+         "ANOTAMOS ENSEGUIDA: FORMA, BORDE, COLOR Y TAMAÑO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "cuaderno",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "cuaderno_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "LAS PARTES DE LA HOJA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA HOJA TIENE TRES PARTES: LÁMINA, NERVADURAS Y PECÍOLO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA LÁMINA ES LA PARTE ANCHA Y VERDE.",
+         "LAS NERVADURAS SON LAS RAYITAS QUE LLEVAN EL AGUA.",
+         "EL PECÍOLO ES EL PALITO QUE LA UNE AL TALLO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "hojas",
+       "p": {
+        "modo": "partes"
+       }
+      },
+      "ejercicio": {
+       "motor": "hojas_x",
+       "p": {
+        "modo": "partes"
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "CUADERNO DE CAMPO",
+      "definicion": "ES DONDE DIBUJAMOS Y ANOTAMOS LO QUE OBSERVAMOS AFUERA.",
+      "ejemplo": "📍 LA PLAZA · 🍃 HOJA ALARGADA, BORDE LISO."
+     },
+     {
+      "concepto": "OBSERVAR",
+      "definicion": "ES MIRAR CON ATENCIÓN Y ANOTAR LO QUE VEMOS, NO LO QUE IMAGINAMOS.",
+      "ejemplo": "LA HOJA ES ALARGADA (SÍ VA) · LA HOJA HABLA (NO VA)."
+     },
+     {
+      "concepto": "PARTES DE LA HOJA",
+      "definicion": "LA HOJA TIENE LÁMINA, NERVADURAS Y PECÍOLO.",
+      "ejemplo": "EL PECÍOLO ES EL PALITO 🍃."
+     }
     ]
    }
   }
@@ -694,52 +1024,378 @@
  "act": {
   "1": [
    {
-    "t": "multiple_choice",
-    "p": "¿CÓMO PUEDE SER EL BORDE DE UNA HOJA?",
-    "o": [
-     "LISO O CON DIENTES",
-     "DE PLUMAS",
-     "DE ESCAMAS"
-    ],
-    "r": {
-     "correcta": "LISO O CON DIENTES"
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA HOJA CON SU FORMA.",
+    "o": {
+     "izquierda": [
+      "🍋 LIMONERO",
+      "🍁 PLÁTANO",
+      "🌲 PINO",
+      "🌼 CAPUCHINA"
+     ],
+     "derecha": [
+      "ALARGADA",
+      "COMO UNA MANO",
+      "COMO UNA AGUJA",
+      "REDONDA"
+     ]
     },
-    "e": "LISO O COMO UNA SIERRA.",
-    "n": "recordar"
+    "r": {
+     "pares": {
+      "🍋 LIMONERO": "ALARGADA",
+      "🍁 PLÁTANO": "COMO UNA MANO",
+      "🌲 PINO": "COMO UNA AGUJA",
+      "🌼 CAPUCHINA": "REDONDA"
+     }
+    },
+    "e": "LIMONERO: ALARGADA. PLÁTANO: COMO UNA MANO. PINO: COMO UNA AGUJA. CAPUCHINA: REDONDA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿CÓMO ES EL BORDE DE LA HOJA DE CADA PLANTA?",
+    "o": {
+     "elementos": [
+      "🍋 LIMONERO",
+      "🌹 ROSAL",
+      "🌼 CAPUCHINA",
+      "🌸 MALVA",
+      "🍁 PLÁTANO"
+     ],
+     "categorias": [
+      "LISO",
+      "CON DIENTES"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🍋 LIMONERO": "LISO",
+      "🌼 CAPUCHINA": "LISO",
+      "🌹 ROSAL": "CON DIENTES",
+      "🌸 MALVA": "CON DIENTES",
+      "🍁 PLÁTANO": "CON DIENTES"
+     }
+    },
+    "e": "LIMONERO Y CAPUCHINA: LISO. ROSAL, MALVA Y PLÁTANO: CON DIENTES.",
+    "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "TOMI ARRANCA HOJAS DE UNA PLANTA VIVA PARA OBSERVAR. ¿QUÉ CONVIENE?",
+    "p": "[[comparar]] DOS CHICOS COMPARAN LA HOJA DEL LIMONERO (ALARGADA Y LISA) CON LA DEL ROSAL (ALARGADA Y CON DIENTES). ¿QUIÉN TIENE RAZÓN?",
     "o": [
-     "JUNTAR LAS DEL SUELO",
-     "ARRANCAR MÁS",
-     "CORTAR LA PLANTA"
+     "ANA: SE PARECEN EN LA FORMA Y SON DISTINTAS EN EL BORDE",
+     "JUAN: SE PARECEN EN EL BORDE Y SON DISTINTAS EN LA FORMA"
     ],
     "r": {
-     "correcta": "JUNTAR LAS DEL SUELO"
+     "correcta": "ANA: SE PARECEN EN LA FORMA Y SON DISTINTAS EN EL BORDE"
     },
-    "e": "ASÍ CUIDAMOS LA PLANTA.",
-    "n": "error"
+    "e": "LAS DOS SON ALARGADAS; SOLO LA DEL ROSAL TIENE DIENTES.",
+    "n": "analizar"
+   },
+   {
+    "t": "multi_select",
+    "p": "TOCÁ LO QUE ESTÁ BIEN HACER CUANDO JUNTÁS HOJAS PARA OBSERVAR.",
+    "o": [
+     "JUNTARLAS DEL SUELO",
+     "MIRARLAS CON UNA LUPA",
+     "ARRANCARLAS DE PLANTAS VIVAS",
+     "GUARDARLAS EN UNA BOLSITA"
+    ],
+    "r": {
+     "correctas": [
+      "JUNTARLAS DEL SUELO",
+      "MIRARLAS CON UNA LUPA",
+      "GUARDARLAS EN UNA BOLSITA"
+     ]
+    },
+    "e": "LAS HOJAS SE JUNTAN DEL SUELO: NO SE ARRANCAN DE LAS PLANTAS.",
+    "n": "aplicar"
    }
   ],
   "2": [
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ PLANTA TIENE UN TRONCO GRUESO?",
-    "o": [
-     "EL ÁRBOL",
-     "LA HIERBA",
-     "EL PASTO"
-    ],
-    "r": {
-     "correcta": "EL ÁRBOL"
+    "t": "classify",
+    "p": "[[esquema]] ¿QUÉ ES CADA PLANTA?",
+    "o": {
+     "elementos": [
+      "🌲 PINO",
+      "🌹 ROSAL",
+      "🌱 PASTO",
+      "🍋 LIMONERO",
+      "☘️ TRÉBOL",
+      "🤍 JAZMÍN"
+     ],
+     "categorias": [
+      "ÁRBOL",
+      "ARBUSTO",
+      "HIERBA"
+     ]
     },
-    "e": "EL ÁRBOL TIENE TRONCO.",
-    "n": "recordar"
+    "r": {
+     "categorias": {
+      "🌲 PINO": "ÁRBOL",
+      "🍋 LIMONERO": "ÁRBOL",
+      "🌹 ROSAL": "ARBUSTO",
+      "🤍 JAZMÍN": "ARBUSTO",
+      "🌱 PASTO": "HIERBA",
+      "☘️ TRÉBOL": "HIERBA"
+     }
+    },
+    "e": "PINO Y LIMONERO SON ÁRBOLES; ROSAL Y JAZMÍN, ARBUSTOS; PASTO Y TRÉBOL, HIERBAS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LUCAS ANOTÓ QUÉ ES CADA PLANTA. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EL PINO ES UN ÁRBOL",
+      "EL ROSAL ES UN ARBUSTO",
+      "EL PASTO ES UN ÁRBOL",
+      "EL TRÉBOL ES UNA HIERBA"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "EL PASTO ES UNA HIERBA: ES BAJITO Y SU TALLO ES BLANDO.",
+    "n": "error"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA TALLO CON EL TIPO DE PLANTA.",
+    "o": {
+     "izquierda": [
+      "UN TRONCO GRUESO Y DURO",
+      "MUCHOS TALLOS DUROS DESDE ABAJO",
+      "UN TALLO BLANDO Y VERDE"
+     ],
+     "derecha": [
+      "ÁRBOL",
+      "ARBUSTO",
+      "HIERBA"
+     ]
+    },
+    "r": {
+     "pares": {
+      "UN TRONCO GRUESO Y DURO": "ÁRBOL",
+      "MUCHOS TALLOS DUROS DESDE ABAJO": "ARBUSTO",
+      "UN TALLO BLANDO Y VERDE": "HIERBA"
+     }
+    },
+    "e": "TRONCO: ÁRBOL. MUCHOS TALLOS DUROS: ARBUSTO. TALLO BLANDO: HIERBA.",
+    "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "UNA PLANTA ES BAJITA Y TIENE TALLO BLANDO. ¿QUÉ ES?",
+    "p": "EN EL VIVERO HAY UN SAUCE 🌳 QUE TODAVÍA MIDE MENOS QUE UN CHICO, PERO YA TIENE UN TRONCO DURO. ¿QUÉ ES?",
+    "o": [
+     "UN ÁRBOL",
+     "UNA HIERBA",
+     "UN ARBUSTO"
+    ],
+    "r": {
+     "correcta": "UN ÁRBOL"
+    },
+    "e": "TIENE TRONCO: ES UN ÁRBOL, AUNQUE SEA CHIQUITO.",
+    "n": "analizar"
+   }
+  ],
+  "3": [
+   {
+    "t": "matching",
+    "p": "[[causas]] UNÍ CADA CAUSA CON LO QUE LE PASA A LA PLANTA.",
+    "o": {
+     "izquierda": [
+      "LA PONEMOS EN EL PLACARD",
+      "NO LA REGAMOS NUNCA",
+      "LA REGAMOS CON UN BALDE ENTERO",
+      "TIENE SOL Y UN POCO DE AGUA"
+     ],
+     "derecha": [
+      "SE PONE AMARILLA Y DÉBIL",
+      "SE MARCHITA Y SE SECA",
+      "SE LE PUDREN LAS RAÍCES",
+      "CRECE VERDE Y FUERTE"
+     ]
+    },
+    "r": {
+     "pares": {
+      "LA PONEMOS EN EL PLACARD": "SE PONE AMARILLA Y DÉBIL",
+      "NO LA REGAMOS NUNCA": "SE MARCHITA Y SE SECA",
+      "LA REGAMOS CON UN BALDE ENTERO": "SE LE PUDREN LAS RAÍCES",
+      "TIENE SOL Y UN POCO DE AGUA": "CRECE VERDE Y FUERTE"
+     }
+    },
+    "e": "SIN LUZ SE PONE AMARILLA, SIN AGUA SE SECA, CON DEMASIADA AGUA SE PUDRE Y CON LO JUSTO CRECE.",
+    "n": "analizar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ LOS PASOS DEL EXPERIMENTO DE SOFI.",
+    "o": [
+     "MIRO Y ANOTO VARIOS DÍAS",
+     "CAMBIO UNA SOLA COSA",
+     "COMPARO Y SACO UNA CONCLUSIÓN",
+     "ARMO DOS MACETAS IGUALES"
+    ],
+    "r": {
+     "orden": [
+      "ARMO DOS MACETAS IGUALES",
+      "CAMBIO UNA SOLA COSA",
+      "MIRO Y ANOTO VARIOS DÍAS",
+      "COMPARO Y SACO UNA CONCLUSIÓN"
+     ]
+    },
+    "e": "MACETAS IGUALES, UN CAMBIO, MIRAR Y ANOTAR, COMPARAR.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] SOFI Y TOMI QUIEREN SABER SI LA PLANTA NECESITA LUZ. ¿QUIÉN ARMÓ BIEN LA PRUEBA?",
+    "o": [
+     "SOFI: DOS MACETAS IGUALES, UNA AL SOL Y OTRA A OSCURAS",
+     "TOMI: UNA AL SOL CON AGUA Y OTRA A OSCURAS SIN AGUA"
+    ],
+    "r": {
+     "correcta": "SOFI: DOS MACETAS IGUALES, UNA AL SOL Y OTRA A OSCURAS"
+    },
+    "e": "TOMI CAMBIÓ DOS COSAS: ASÍ NO SABE SI FUE LA LUZ O EL AGUA.",
+    "n": "analizar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿ES UN SER VIVO O UN SER INERTE?",
+    "o": {
+     "elementos": [
+      "🌻 GIRASOL",
+      "💧 AGUA",
+      "🌳 ÁRBOL",
+      "💨 AIRE",
+      "🟫 SUELO",
+      "🐛 GUSANO"
+     ],
+     "categorias": [
+      "SER VIVO",
+      "SER INERTE"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🌻 GIRASOL": "SER VIVO",
+      "🌳 ÁRBOL": "SER VIVO",
+      "🐛 GUSANO": "SER VIVO",
+      "💧 AGUA": "SER INERTE",
+      "💨 AIRE": "SER INERTE",
+      "🟫 SUELO": "SER INERTE"
+     }
+    },
+    "e": "LAS PLANTAS Y LOS ANIMALES SON SERES VIVOS; EL AGUA, EL AIRE Y EL SUELO SON SERES INERTES.",
+    "n": "aplicar"
+   }
+  ],
+  "4": [
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] COMPLETÁ LOS PASOS DEL CUADERNO DE CAMPO: ANOTO EL LUGAR → OBSERVO CON ATENCIÓN → ___ LO QUE VEO → ANOTO FORMA Y BORDE",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "DIBUJO",
+       "dibujo",
+       "Dibujo",
+       "DIBUJAR",
+       "dibujar",
+       "Dibujar",
+       "DIBUJAMOS",
+       "dibujamos",
+       "Dibujamos"
+      ]
+     ]
+    },
+    "e": "DESPUÉS DE OBSERVAR, DIBUJAMOS LO QUE VEMOS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "¿VA EN EL CUADERNO DE CAMPO?",
+    "o": {
+     "elementos": [
+      "LA HOJA ES ALARGADA",
+      "EL BORDE TIENE DIENTES",
+      "LA HOJA ME SALUDÓ",
+      "EL ÁRBOL ESTABA TRISTE"
+     ],
+     "categorias": [
+      "SE OBSERVA: VA",
+      "SE IMAGINA: NO VA"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "LA HOJA ES ALARGADA": "SE OBSERVA: VA",
+      "EL BORDE TIENE DIENTES": "SE OBSERVA: VA",
+      "LA HOJA ME SALUDÓ": "SE IMAGINA: NO VA",
+      "EL ÁRBOL ESTABA TRISTE": "SE IMAGINA: NO VA"
+     }
+    },
+    "e": "EN EL CUADERNO VA LO QUE SE OBSERVA.",
+    "n": "analizar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA PARTE DE LA HOJA CON LO QUE ES.",
+    "o": {
+     "izquierda": [
+      "LÁMINA",
+      "NERVADURAS",
+      "PECÍOLO"
+     ],
+     "derecha": [
+      "LA PARTE ANCHA Y VERDE",
+      "LAS RAYITAS QUE LLEVAN AGUA",
+      "EL PALITO QUE LA UNE AL TALLO"
+     ]
+    },
+    "r": {
+     "pares": {
+      "LÁMINA": "LA PARTE ANCHA Y VERDE",
+      "NERVADURAS": "LAS RAYITAS QUE LLEVAN AGUA",
+      "PECÍOLO": "EL PALITO QUE LA UNE AL TALLO"
+     }
+    },
+    "e": "LÁMINA: PARTE ANCHA. NERVADURAS: RAYITAS. PECÍOLO: PALITO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI CONTÓ CÓMO ARMÓ SU PÁGINA DEL CUADERNO. TOCÁ LO QUE HIZO MAL.",
+    "o": {
+     "segmentos": [
+      "ANOTÉ EL LUGAR: LA PLAZA",
+      "OBSERVÉ UNA HOJA CON LUPA",
+      "DIBUJÉ UNA HOJA QUE ME IMAGINÉ",
+      "ANOTÉ SU FORMA Y SU BORDE"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "SE DIBUJA LO QUE SE VE, NO LO QUE SE IMAGINA.",
+    "n": "error"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] UNA PLANTA ES BAJITA, SE DOBLA AL PISARLA Y TIENE TALLO VERDE. ¿QUÉ ES?",
     "o": [
      "UNA HIERBA",
      "UN ÁRBOL",
@@ -748,142 +1404,70 @@
     "r": {
      "correcta": "UNA HIERBA"
     },
-    "e": "TALLO BLANDO: HIERBA.",
+    "e": "BAJITA Y DE TALLO BLANDO: ES UNA HIERBA.",
     "n": "analizar"
-   }
-  ],
-  "3": [
+   },
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ NECESITAN LAS PLANTAS?",
-    "o": [
-     "LUZ, AGUA Y TIERRA",
-     "SOLO OSCURIDAD",
-     "JUGO Y GALLETITAS"
-    ],
+    "t": "fill_blank",
+    "p": "[[crucigrama:3,4,v,5;0,2,v,6;9,0,h,3;4,0,h,7]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) LA ORILLA DE LA HOJA 🍃 ___ 2) EL TALLO GRUESO Y DURO DEL ÁRBOL 🌳 ___ 3) SIN ELLA, LA PLANTA SE PONE AMARILLA ☀️ ___ 4) EL PALITO QUE UNE LA HOJA CON EL TALLO ___",
+    "o": [],
     "r": {
-     "correcta": "LUZ, AGUA Y TIERRA"
+     "huecos": [
+      [
+       "BORDE",
+       "borde"
+      ],
+      [
+       "TRONCO",
+       "tronco"
+      ],
+      [
+       "LUZ",
+       "luz"
+      ],
+      [
+       "PECIOLO",
+       "peciolo"
+      ]
+     ]
     },
-    "e": "LAS TRES COSAS.",
+    "e": "BORDE, TRONCO, LUZ Y PECÍOLO.",
     "n": "recordar"
    },
    {
-    "t": "multiple_choice",
-    "p": "UNA PLANTA ESTUVO EN EL PLACARD Y ESTÁ AMARILLA. ¿QUÉ LE FALTÓ?",
-    "o": [
-     "LUZ",
-     "OSCURIDAD",
-     "FRÍO"
-    ],
+    "t": "short_answer",
+    "p": "[[armar:ARBUSTO:🌿]] EL ROSAL ES MEDIANO Y TIENE MUCHOS TALLOS DUROS. ARMÁ EL NOMBRE DE ESTE TIPO DE PLANTA.",
+    "o": {},
     "r": {
-     "correcta": "LUZ"
+     "acepta": [
+      "ARBUSTO",
+      "arbusto",
+      "Arbusto",
+      "UN ARBUSTO",
+      "un arbusto",
+      "Un arbusto"
+     ]
     },
-    "e": "SIN LUZ SE PONE AMARILLA.",
-    "n": "analizar"
-   }
-  ],
-  "4": [
+    "e": "MEDIANO Y CON MUCHOS TALLOS DUROS: ARBUSTO.",
+    "n": "aplicar"
+   },
    {
     "t": "ordering",
-    "p": "ORDENÁ LOS PASOS DEL CUADERNO DE CAMPO.",
+    "p": "[[etapas]] UNA PLANTA QUEDÓ EN EL PLACARD. ORDENÁ CÓMO SE FUE VIENDO, DEL PRIMER DÍA AL ÚLTIMO.",
     "o": [
-     "ANOTO",
-     "SALGO",
-     "DIBUJO",
-     "OBSERVO"
+     "AMARILLA Y DÉBIL",
+     "VERDE Y SANA",
+     "UN POCO PÁLIDA"
     ],
     "r": {
      "orden": [
-      "SALGO",
-      "OBSERVO",
-      "DIBUJO",
-      "ANOTO"
+      "VERDE Y SANA",
+      "UN POCO PÁLIDA",
+      "AMARILLA Y DÉBIL"
      ]
     },
-    "e": "SALGO, OBSERVO, DIBUJO, ANOTO.",
+    "e": "SIN LUZ, LA PLANTA SE VA PONIENDO AMARILLA.",
     "n": "aplicar"
-   },
-   {
-    "t": "short_answer",
-    "p": "¿CÓMO SE LLAMAN LAS RAYITAS DE LA HOJA?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "NERVADURAS",
-      "nervaduras",
-      "Nervaduras",
-      "NERVADURA",
-      "nervadura",
-      "Nervadura",
-      "LAS NERVADURAS",
-      "las nervaduras",
-      "Las nervaduras"
-     ]
-    },
-    "e": "NERVADURAS.",
-    "n": "recordar"
-   }
-  ],
-  "5": [
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CUÁL ES UN ÁRBOL?",
-    "o": [
-     "PINO",
-     "PASTO",
-     "ROSAL"
-    ],
-    "r": {
-     "correcta": "PINO"
-    },
-    "e": "ES ALTO CON TRONCO.",
-    "tiempo": 30,
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. SIN LUZ, LA PLANTA SE PONE…",
-    "o": [
-     "AMARILLA",
-     "AZUL",
-     "MÁS VERDE"
-    ],
-    "r": {
-     "correcta": "AMARILLA"
-    },
-    "e": "LE FALTA LUZ.",
-    "tiempo": 30,
-    "n": "recordar"
-   },
-   {
-    "t": "short_answer",
-    "p": "RELÁMPAGO. EL PASTO ES UNA…",
-    "o": {},
-    "r": {
-     "acepta": [
-      "HIERBA",
-      "hierba",
-      "Hierba"
-     ]
-    },
-    "e": "HIERBA.",
-    "tiempo": 30,
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. EL BORDE ES LA… DE LA HOJA",
-    "o": [
-     "ORILLA",
-     "RAÍZ",
-     "FLOR"
-    ],
-    "r": {
-     "correcta": "ORILLA"
-    },
-    "e": "EL BORDE ES LA ORILLA.",
-    "tiempo": 30,
-    "n": "recordar"
    }
   ]
  },
@@ -895,13 +1479,13 @@
     "p": "¿QUÉ ES EL BORDE DE UNA HOJA?",
     "o": [
      "SU ORILLA",
-     "SU RAÍZ",
-     "SU FLOR"
+     "SU PALITO",
+     "SU PARTE ANCHA"
     ],
     "r": {
      "correcta": "SU ORILLA"
     },
-    "e": "LA ORILLA.",
+    "e": "EL BORDE ES LA ORILLA DE LA HOJA.",
     "n": "recordar"
    }
   ],
@@ -909,78 +1493,75 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "LA HOJA DEL LIMONERO ES…",
+    "p": "¿QUÉ FORMA TIENE LA HOJA DEL PINO 🌲?",
     "o": [
-     "ALARGADA",
-     "COMO UNA MANO",
-     "CUADRADA"
+     "COMO UNA AGUJA",
+     "REDONDA",
+     "COMO UNA MANO"
     ],
     "r": {
-     "correcta": "ALARGADA"
+     "correcta": "COMO UNA AGUJA"
     },
-    "e": "ALARGADA Y LISA.",
-    "n": "aplicar"
+    "e": "EL PINO TIENE HOJAS FINITAS COMO AGUJAS.",
+    "n": "recordar"
    }
   ],
   [
    1,
    {
-    "t": "short_answer",
-    "p": "¿CÓMO ES EL BORDE DE LA HOJA DE LA ROSA?",
-    "o": {},
+    "t": "multiple_choice",
+    "p": "DOS HOJAS SON ALARGADAS Y LISAS, PERO UNA ES MÁS CHICA. ¿PUEDEN SER DE LA MISMA PLANTA?",
+    "o": [
+     "SÍ: SE PARECEN EN FORMA Y BORDE",
+     "NO: TIENEN QUE MEDIR IGUAL",
+     "NO: CAMBIA TODA LA HOJA"
+    ],
     "r": {
-     "acepta": [
-      "CON DIENTES",
-      "con dientes",
-      "Con dientes",
-      "DENTADO",
-      "dentado",
-      "Dentado"
+     "correcta": "SÍ: SE PARECEN EN FORMA Y BORDE"
+    },
+    "e": "LAS HOJAS DE UNA PLANTA SE PARECEN, AUNQUE CAMBIE EL TAMAÑO.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "classify",
+    "p": "UBICÁ CADA PLANTA EN SU GRUPO.",
+    "o": {
+     "elementos": [
+      "🌳 SAUCE",
+      "🌲 PINO",
+      "🌹 ROSAL",
+      "🤍 JAZMÍN",
+      "🌱 PASTO",
+      "☘️ TRÉBOL"
+     ],
+     "categorias": [
+      "ÁRBOL",
+      "ARBUSTO",
+      "HIERBA"
      ]
     },
-    "e": "CON DIENTES.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "EL ROSAL ES MEDIANO Y TIENE MUCHOS TALLOS. ES…",
-    "o": [
-     "UN ARBUSTO",
-     "UN ÁRBOL",
-     "UNA HIERBA"
-    ],
     "r": {
-     "correcta": "UN ARBUSTO"
+     "categorias": {
+      "🌳 SAUCE": "ÁRBOL",
+      "🌲 PINO": "ÁRBOL",
+      "🌹 ROSAL": "ARBUSTO",
+      "🤍 JAZMÍN": "ARBUSTO",
+      "🌱 PASTO": "HIERBA",
+      "☘️ TRÉBOL": "HIERBA"
+     }
     },
-    "e": "MEDIANO, CON MUCHOS TALLOS.",
+    "e": "SAUCE Y PINO: ÁRBOLES. ROSAL Y JAZMÍN: ARBUSTOS. PASTO Y TRÉBOL: HIERBAS.",
     "n": "aplicar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "SOFI VE UN PINO CHIQUITO Y DICE QUE ES HIERBA. ¿ESTÁ BIEN?",
-    "o": [
-     "NO: ES UN ÁRBOL",
-     "SÍ: ES CHIQUITO",
-     "SÍ: ES VERDE"
-    ],
-    "r": {
-     "correcta": "NO: ES UN ÁRBOL"
-    },
-    "e": "UN ÁRBOL CHIQUITO SIGUE SIENDO ÁRBOL.",
-    "n": "error"
    }
   ],
   [
    2,
    {
     "t": "short_answer",
-    "p": "¿CÓMO SE LLAMA EL TALLO GRUESO Y DURO DEL ÁRBOL?",
+    "p": "¿CÓMO SE LLAMA EL TALLO GRUESO Y DURO DE UN ÁRBOL?",
     "o": {},
     "r": {
      "acepta": [
@@ -992,24 +1573,48 @@
       "El tronco"
      ]
     },
-    "e": "TRONCO.",
+    "e": "ES EL TRONCO.",
     "n": "recordar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "SOFI VE UN PINO CHIQUITO Y DICE QUE ES UNA HIERBA. ¿QUÉ LE DIRÍAS?",
+    "o": [
+     "NO: ES UN ÁRBOL, YA TIENE TRONCO",
+     "SÍ: ES BAJITO COMO EL PASTO",
+     "SÍ: ES VERDE COMO LA HIERBA"
+    ],
+    "r": {
+     "correcta": "NO: ES UN ÁRBOL, YA TIENE TRONCO"
+    },
+    "e": "UN ÁRBOL CHIQUITO SIGUE SIENDO ÁRBOL.",
+    "n": "error"
    }
   ],
   [
    3,
    {
-    "t": "multiple_choice",
-    "p": "¿DÓNDE CRECE MEJOR UNA PLANTA?",
+    "t": "multi_select",
+    "p": "TOCÁ LO QUE NECESITA UNA PLANTA PARA VIVIR.",
     "o": [
-     "EN LA VENTANA CON SOL",
-     "EN EL PLACARD",
-     "EN LA HELADERA"
+     "LUZ",
+     "AGUA",
+     "SUELO",
+     "AIRE",
+     "OSCURIDAD"
     ],
     "r": {
-     "correcta": "EN LA VENTANA CON SOL"
+     "correctas": [
+      "LUZ",
+      "AGUA",
+      "SUELO",
+      "AIRE"
+     ]
     },
-    "e": "NECESITA LUZ.",
+    "e": "NECESITA LUZ, AGUA, SUELO Y AIRE.",
     "n": "aplicar"
    }
   ],
@@ -1017,56 +1622,82 @@
    3,
    {
     "t": "multiple_choice",
-    "p": "¿POR QUÉ LA PLANTA DEL PLACARD SE PUSO AMARILLA?",
+    "p": "UNA PLANTA ESTÁ VARIOS DÍAS EN EL PLACARD, A OSCURAS. ¿QUÉ LE VA A PASAR?",
     "o": [
-     "LE FALTÓ LUZ",
-     "LE SOBRÓ LUZ",
-     "TUVO MUCHO SOL"
+     "SE VA A PONER AMARILLA",
+     "VA A CRECER MÁS VERDE",
+     "VA A DAR MÁS FLORES"
     ],
     "r": {
-     "correcta": "LE FALTÓ LUZ"
+     "correcta": "SE VA A PONER AMARILLA"
     },
-    "e": "SIN LUZ SE PONE AMARILLA.",
+    "e": "SIN LUZ, LA PLANTA SE PONE AMARILLA Y DÉBIL.",
     "n": "analizar"
    }
   ],
   [
    3,
    {
-    "t": "short_answer",
-    "p": "COMPLETÁ: LAS PLANTAS NECESITAN LUZ, AGUA Y ___",
-    "o": {},
+    "t": "multiple_choice",
+    "p": "TOMI RIEGA SU PLANTA CON UN BALDE ENTERO TODOS LOS DÍAS. ¿ESTÁ BIEN?",
+    "o": [
+     "NO: MUCHA AGUA TAMBIÉN LE HACE MAL",
+     "SÍ: CUANTA MÁS AGUA, MEJOR",
+     "SÍ: SOLO NECESITA AGUA"
+    ],
     "r": {
-     "acepta": [
-      "TIERRA",
-      "tierra",
-      "Tierra"
+     "correcta": "NO: MUCHA AGUA TAMBIÉN LE HACE MAL"
+    },
+    "e": "CON DEMASIADA AGUA, LA PLANTA SE DAÑA.",
+    "n": "error"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "ordering",
+    "p": "ORDENÁ LOS PASOS DE UN EXPERIMENTO CON MACETAS.",
+    "o": [
+     "CAMBIO UNA SOLA COSA",
+     "COMPARO LO QUE PASÓ",
+     "ARMO DOS MACETAS IGUALES"
+    ],
+    "r": {
+     "orden": [
+      "ARMO DOS MACETAS IGUALES",
+      "CAMBIO UNA SOLA COSA",
+      "COMPARO LO QUE PASÓ"
      ]
     },
-    "e": "TIERRA.",
-    "n": "recordar"
+    "e": "MACETAS IGUALES, UN CAMBIO Y COMPARAR.",
+    "n": "aplicar"
    }
   ],
   [
    4,
    {
-    "t": "ordering",
-    "p": "ORDENÁ LOS PASOS.",
-    "o": [
-     "DIBUJO",
-     "OBSERVO",
-     "SALGO",
-     "ANOTO"
-    ],
-    "r": {
-     "orden": [
-      "SALGO",
-      "OBSERVO",
-      "DIBUJO",
-      "ANOTO"
+    "t": "matching",
+    "p": "UNÍ CADA PARTE DE LA HOJA CON CÓMO ES.",
+    "o": {
+     "izquierda": [
+      "LÁMINA",
+      "NERVADURAS",
+      "PECÍOLO"
+     ],
+     "derecha": [
+      "PARTE ANCHA",
+      "RAYITAS",
+      "PALITO"
      ]
     },
-    "e": "EN ORDEN.",
+    "r": {
+     "pares": {
+      "LÁMINA": "PARTE ANCHA",
+      "NERVADURAS": "RAYITAS",
+      "PECÍOLO": "PALITO"
+     }
+    },
+    "e": "LÁMINA, NERVADURAS Y PECÍOLO.",
     "n": "aplicar"
    }
   ],
@@ -1074,52 +1705,38 @@
    4,
    {
     "t": "multiple_choice",
-    "p": "EL PALITO QUE UNE LA HOJA A LA PLANTA ES…",
+    "p": "¿QUÉ SE ANOTA EN EL CUADERNO DE CAMPO?",
     "o": [
-     "EL PECÍOLO",
-     "LA RAÍZ",
-     "EL BORDE"
+     "LO QUE OBSERVO DE VERDAD",
+     "LO QUE ME IMAGINO",
+     "LO QUE SUEÑO DE NOCHE"
     ],
     "r": {
-     "correcta": "EL PECÍOLO"
+     "correcta": "LO QUE OBSERVO DE VERDAD"
     },
-    "e": "PECÍOLO.",
+    "e": "SE ANOTA LO QUE SE OBSERVA.",
     "n": "recordar"
    }
   ],
   [
    4,
    {
-    "t": "multiple_choice",
-    "p": "TOMI DIBUJÓ UNA HOJA CON OJOS Y BOCA. ¿QUÉ PASÓ?",
-    "o": [
-     "DIBUJÓ LO QUE IMAGINÓ",
-     "DIBUJÓ LO QUE VIO",
-     "ESTÁ PERFECTO"
-    ],
+    "t": "fill_blank",
+    "p": "COMPLETÁ: EN EL CUADERNO DE CAMPO, PRIMERO ANOTO EL ___ DONDE ESTOY.",
+    "o": {},
     "r": {
-     "correcta": "DIBUJÓ LO QUE IMAGINÓ"
+     "huecos": [
+      [
+       "LUGAR",
+       "lugar",
+       "Lugar"
+      ]
+     ]
     },
-    "e": "SE DIBUJA LO QUE SE VE.",
-    "n": "error"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "multiple_choice",
-    "p": "¿PARA QUÉ SIRVE EL CUADERNO DE CAMPO?",
-    "o": [
-     "ANOTAR Y DIBUJAR LO QUE VEO",
-     "JUGAR A LA PELOTA",
-     "GUARDAR HOJAS SECAS"
-    ],
-    "r": {
-     "correcta": "ANOTAR Y DIBUJAR LO QUE VEO"
-    },
-    "e": "COMO LOS CIENTÍFICOS.",
-    "n": "recordar"
+    "e": "PRIMERO VA EL LUGAR.",
+    "n": "aplicar"
    }
   ]
- ]
+ ],
+ "actualizar_preguntas": true
 }

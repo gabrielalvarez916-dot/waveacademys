@@ -476,6 +476,141 @@
       return { cons: 'TOMI ARMÓ ESTOS GRUPOS. ¿QUÉ RASGO ELIGIÓ?', html: '<div class="md-aros">' + vals.map(function (v) { return '<div class="on"><h4>?</h4>' + L.filter(function (a) { return a[cr[1]] === v; }).map(function (a) { return ficha(a[1], a[0]); }).join('') + '</div>'; }).join('') + '</div>', ops: CRIT.map(function (c) { return c[2]; }), ok: cr[2], ayuda: 'BUSCÁ QUÉ TIENEN IGUAL LOS QUE ESTÁN EN EL MISMO ARO.', bien: '¡SÍ! LOS AGRUPÓ POR ' + cr[2] + '.' }; });
   } };
 
+
+  // ============ PLANTAS POR FUERA (Naturales 1, misión 3): hojas, árbol-arbusto-hierba, lo que necesitan, experimento y cuaderno de campo ============
+  // hojas: [planta, forma, borde]
+  var HOJAS = [['LIMONERO', 'ALARGADA', 'LISO'], ['ROSAL', 'ALARGADA', 'CON DIENTES'], ['CAPUCHINA', 'REDONDA', 'LISO'], ['MALVA', 'REDONDA', 'CON DIENTES'], ['PLÁTANO', 'COMO UNA MANO', 'CON DIENTES'], ['PINO', 'COMO UNA AGUJA', 'LISO']];
+  function delP(n) { return (['MALVA', 'CAPUCHINA'].indexOf(n) >= 0 ? 'DE LA ' : 'DEL ') + n; }
+  var FORMAS = ['ALARGADA', 'REDONDA', 'COMO UNA MANO', 'COMO UNA AGUJA'];
+  function puntoHoja(f, t) { var th = 2 * Math.PI * t, r;
+    if (f === 'REDONDA') return [0.82 * Math.sin(th), -0.82 * Math.cos(th)];
+    if (f === 'COMO UNA MANO') { var ph = th > Math.PI ? th - 2 * Math.PI : th; r = 0.42 + 0.55 * Math.pow(Math.abs(Math.cos(2.5 * ph)), 1.6); return [r * Math.sin(th), -r * Math.cos(th)]; }
+    return [0.4 * Math.sin(th) * (0.7 + 0.3 * Math.abs(Math.sin(th))), -Math.cos(th)]; }
+  function baseHoja(f) { return f === 'REDONDA' ? 0.82 : f === 'COMO UNA MANO' ? 0.42 : 1; }
+  // dibuja una hoja: o = {borde: resalta el borde, nerv: nervaduras, pec: pecíolo, tap: zonas para tocar, marca: parte resaltada}
+  function hojaSVG(f, dientes, cx, cy, s, o) { o = o || {}; var g = '', i, n = 132, pts = [], tap = function (k, x) { return o.tap ? '<g data-t="' + k + '" class="nat-tap">' + x + '</g>' : x; };
+    if (f === 'COMO UNA AGUJA') { for (i = -1; i <= 1; i++) g += '<line x1="' + cx + '" y1="' + (cy + s * 0.9) + '" x2="' + (cx + i * s * 0.45) + '" y2="' + (cy - s) + '" stroke="#2E7D32" stroke-width="' + (o.borde ? 6 : 5) + '" stroke-linecap="round"/>';
+      return g + rc(cx - 7, cy + s * 0.85, 14, 12, '#8D6E63', null, 3); }
+    for (i = 0; i < n; i++) { var q = puntoHoja(f, i / n), k = dientes ? (i % 2 ? 0.97 : 1.07) : 1; pts.push((cx + q[0] * s * k).toFixed(1) + ',' + (cy + q[1] * s * k).toFixed(1)); }
+    var b = baseHoja(f), y0 = cy + s * b;
+    g += tap('LÁMINA', '<polygon points="' + pts.join(' ') + '" fill="' + (o.marca === 'LÁMINA' ? '#AED581' : '#7CB342') + '" stroke="' + (o.borde ? C.coral : '#33691E') + '" stroke-width="' + (o.borde ? 4 : 2) + '" stroke-linejoin="round"/>');
+    if (o.nerv !== false) { var nv = '', col = o.marca === 'NERVADURAS' ? C.coral : '#DCEDC8', w = o.marca === 'NERVADURAS' ? 4 : 2.5;
+      if (f === 'COMO UNA MANO') [-2, -1, 0, 1, 2].forEach(function (j) { var a = j * 0.4 * Math.PI, rr = 0.85 * s; nv += '<line x1="' + cx + '" y1="' + y0 + '" x2="' + (cx + rr * Math.sin(a)).toFixed(1) + '" y2="' + (y0 - rr * Math.cos(a) * (Math.abs(j) === 2 ? -0.1 : 1) - (Math.abs(j) === 2 ? s * 0.3 : 0)).toFixed(1) + '" stroke="' + col + '" stroke-width="' + w + '"/>'; });
+      else { var top = cy - s * (f === 'REDONDA' ? 0.78 : 0.95); nv += '<line x1="' + cx + '" y1="' + y0 + '" x2="' + cx + '" y2="' + top + '" stroke="' + col + '" stroke-width="' + w + '"/>';
+        for (i = 1; i <= 4; i++) { var yy = y0 - (y0 - top) * i / 5, ww = s * (f === 'REDONDA' ? 0.55 : 0.28) * Math.sin(Math.PI * i / 5); nv += '<path d="M' + cx + ',' + yy.toFixed(1) + ' L' + (cx - ww).toFixed(1) + ',' + (yy - 16).toFixed(1) + ' M' + cx + ',' + yy.toFixed(1) + ' L' + (cx + ww).toFixed(1) + ',' + (yy - 16).toFixed(1) + '" stroke="' + col + '" stroke-width="' + (w - 0.5) + '" fill="none"/>'; } }
+      g += tap('NERVADURAS', nv + (o.tap ? '<line x1="' + cx + '" y1="' + y0 + '" x2="' + cx + '" y2="' + (cy - s * 0.6) + '" stroke="transparent" stroke-width="22"/>' : '')); }
+    if (o.pec !== false) g += tap('PECÍOLO', '<line x1="' + cx + '" y1="' + y0 + '" x2="' + cx + '" y2="' + (y0 + s * 0.45) + '" stroke="' + (o.marca === 'PECÍOLO' ? C.coral : '#558B2F') + '" stroke-width="' + (o.tap ? 9 : 6) + '" stroke-linecap="round"/>');
+    return g; }
+  function hojaBox(h, o, w) { w = w || 260; return S(w, 250, hojaSVG(h[1], h[2] === 'CON DIENTES', w / 2, 112, 92, o)); }
+  M.hojas = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    if (p.modo === 'partes') { var PH = [['LÁMINA', 'LA PARTE ANCHA Y VERDE DE LA HOJA'], ['NERVADURAS', 'LAS RAYITAS: LLEVAN EL AGUA POR TODA LA HOJA'], ['PECÍOLO', 'EL PALITO QUE UNE LA HOJA CON EL TALLO']];
+      escena(el, sel('h', 'Hoja', HOJAS.slice(0, 5).map(function (h, i) { return [i, 'HOJA ' + delP(h[0])]; }), 0), function (o) { var h = HOJAS[+(o.h || 0)] || HOJAS[0], P = [{ vis: hojaBox(h), txt: 'MIRAMOS DE CERCA UNA HOJA ' + delP(h[0]) + '. TIENE TRES PARTES.' }];
+        PH.forEach(function (q, k) { P.push({ vis: hojaBox(h, { marca: q[0] }) + card('<b>' + q[0] + '</b>: ' + q[1]), txt: (k + 1) + '. <b>' + q[0] + '</b>: ' + q[1] + '.' }); });
+        P.push({ vis: hojaBox(h) + fila(PH.map(function (q) { return ficha('🍃', q[0]); }).join('')), txt: 'CUANDO DIBUJAMOS UNA HOJA, DIBUJAMOS SUS TRES PARTES: LÁMINA, NERVADURAS Y PECÍOLO.' });
+        return P; }); return; }
+    escena(el, sel('h', 'Hoja', HOJAS.map(function (h, i) { return [i, 'HOJA ' + delP(h[0])]; }), 0), function (o) { var h = HOJAS[+(o.h || 0)] || HOJAS[0], aguja = h[1] === 'COMO UNA AGUJA';
+      return [{ vis: hojaBox(h), txt: 'JUNTAMOS DEL SUELO UNA HOJA ' + delP(h[0]) + '. LA MIRAMOS CON ATENCIÓN.' },
+        { vis: hojaBox(h) + card('📐 FORMA: ' + h[1]), txt: 'PRIMERO MIRAMOS SU <b>FORMA</b>: ES ' + h[1] + '.' },
+        { vis: hojaBox(h, { borde: true }) + card('✂️ BORDE: ' + h[2]), txt: 'DESPUÉS RECORREMOS SU <b>BORDE</b>, LA ORILLA DE LA HOJA: ' + (h[2] === 'LISO' ? 'ES LISO, SIN PUNTITAS.' : 'TIENE DIENTES, COMO UNA SIERRA.') + (aguja ? ' ES TAN FINITA QUE PARECE UNA AGUJA.' : '') },
+        { vis: hojaBox(h) + card('🍃 ' + h[0] + ': ' + h[1] + ', BORDE ' + h[2]), txt: 'ASÍ ES LA HOJA ' + delP(h[0]) + '. CAMBIÁ LA HOJA Y MIRÁ SU FORMA Y SU BORDE.' }]; });
+  } };
+  M.hojas_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    if (p.modo === 'partes') { tocar(el, api, function () { var q = ['LÁMINA', 'NERVADURAS', 'PECÍOLO'][N.rot(3, u)], h = pick(HOJAS.slice(0, 4)); return { cons: 'TOCÁ EN LA HOJA: <b>' + q + '</b>.', svg: hojaBox(h, { tap: true }), ok: q, ayuda: 'LÁMINA: LA PARTE ANCHA. NERVADURAS: LAS RAYITAS. PECÍOLO: EL PALITO.', bien: '¡SÍ! ESE ES EL ' + (q === 'NERVADURAS' ? 'LUGAR DE LAS NERVADURAS' : q) + '.' }; }); return; }
+    elegir(el, api, function () { var h = HOJAS[N.rot(HOJAS.length, u)], q = p.que || (h[1] === 'COMO UNA AGUJA' || Math.random() < 0.5 ? 'forma' : 'borde');
+      if (q === 'borde' && h[1] !== 'COMO UNA AGUJA') return { cons: '¿CÓMO ES EL BORDE DE ESTA HOJA?', html: hojaBox(h), ops: ['LISO', 'CON DIENTES'], ok: h[2], ayuda: 'RECORRÉ LA ORILLA CON EL DEDO: ¿TIENE PUNTITAS?', bien: '¡SÍ! BORDE ' + h[2] + '.' };
+      return { cons: '¿QUÉ FORMA TIENE ESTA HOJA?', html: hojaBox(h), ops: FORMAS.slice(), ok: h[1], ayuda: 'MIRÁ EL CONTORNO DE LA HOJA.', bien: '¡SÍ! ES ' + h[1] + '.' }; });
+  } };
+  // comparar dos hojas: en qué se parecen y en qué son distintas
+  var PARES = [[0, 1, 1, 1], [2, 3, 1, 0.8], [0, 0, 1, 0.6], [4, 3, 1, 1]];
+  M.comparar_hojas = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('c', 'Comparo', PARES.map(function (q, i) { return [i, HOJAS[q[0]][0] + ' Y ' + HOJAS[q[1]][0]]; }), 0), function (o) { var q = PARES[+(o.c || 0)] || PARES[0], a = HOJAS[q[0]], b = HOJAS[q[1]], misma = q[0] === q[1];
+      var dos = function (op) { return S(400, 260, hojaSVG(a[1], a[2] === 'CON DIENTES', 105, 115, 88 * q[2], op) + hojaSVG(b[1], b[2] === 'CON DIENTES', 295, 115, 88 * q[3], op) + tx(105, 252, 'A: ' + a[0], { a: 'middle', s: 14, w: 900 }) + tx(295, 252, 'B: ' + b[0], { a: 'middle', s: 14, w: 900 })); };
+      var cmp = function (t, x, y) { return '<p>' + (x === y ? '✅ ' : '❌ ') + t + ': ' + (x === y ? 'IGUAL (' + x + ')' : 'DISTINTO (' + x + ' / ' + y + ')') + '</p>'; };
+      var ta = q[2] === q[3] ? 'IGUAL' : q[2] > q[3] ? 'A ES MÁS GRANDE' : 'B ES MÁS GRANDE';
+      return [{ vis: dos(), txt: 'PONEMOS LAS DOS HOJAS UNA AL LADO DE LA OTRA' + (misma ? ': LAS DOS SON DEL MISMO LIMONERO.' : '.') },
+        { vis: dos() + '<div class="md-pruebas">' + cmp('FORMA', a[1], b[1]) + '</div>', txt: 'COMPARAMOS LA <b>FORMA</b>: ' + (a[1] === b[1] ? 'LAS DOS SON ' + a[1] + '.' : 'A ES ' + a[1] + ' Y B ES ' + b[1] + '.') },
+        { vis: dos({ borde: true }) + '<div class="md-pruebas">' + cmp('FORMA', a[1], b[1]) + cmp('BORDE', a[2], b[2]) + '</div>', txt: 'COMPARAMOS EL <b>BORDE</b>: ' + (a[2] === b[2] ? 'LOS DOS SON ' + a[2] + '.' : 'A ES ' + a[2] + ' Y B ES ' + b[2] + '.') },
+        { vis: dos() + '<div class="md-pruebas">' + cmp('FORMA', a[1], b[1]) + cmp('BORDE', a[2], b[2]) + '<p>' + (q[2] === q[3] ? '✅ ' : '❌ ') + 'TAMAÑO: ' + ta + '</p></div>', txt: 'COMPARAMOS EL <b>TAMAÑO</b>: ' + (q[2] === q[3] ? 'SON PARECIDAS.' : ta + '.') },
+        { vis: dos() + card(misma ? 'MISMA PLANTA: MISMA FORMA Y MISMO BORDE' : a[1] === b[1] ? 'SE PARECEN EN LA FORMA' : 'SON DE PLANTAS DISTINTAS'), txt: misma ? 'DOS HOJAS DE LA MISMA PLANTA SE PARECEN MUCHO, AUNQUE UNA SEA MÁS CHICA.' : 'COMPARAR ES BUSCAR EN QUÉ SE PARECEN Y EN QUÉ SON DISTINTAS. CAMBIÁ EL PAR Y PROBÁ.' }]; });
+  } };
+
+  // árbol, arbusto o hierba: tamaño al lado de un chico y cómo es el tallo
+  var PORTE = [['PINO', 'ÁRBOL', 'UN SOLO TALLO GRUESO Y DURO: EL TRONCO', 'ES MUCHO MÁS ALTO QUE UN CHICO'], ['LIMONERO', 'ÁRBOL', 'UN SOLO TALLO GRUESO Y DURO: EL TRONCO', 'ES MÁS ALTO QUE UN CHICO'], ['ROSAL', 'ARBUSTO', 'MUCHOS TALLOS DUROS QUE SALEN DESDE ABAJO', 'ES MEDIANO, MÁS O MENOS COMO UN CHICO'], ['JAZMÍN', 'ARBUSTO', 'MUCHOS TALLOS DUROS QUE SALEN DESDE ABAJO', 'ES MEDIANO, MÁS O MENOS COMO UN CHICO'], ['PASTO', 'HIERBA', 'TALLOS FINITOS, BLANDOS Y VERDES', 'ES BAJITO: LLEGA AL TOBILLO'], ['TRÉBOL', 'HIERBA', 'TALLOS FINITOS, BLANDOS Y VERDES', 'ES BAJITO: LLEGA AL TOBILLO']];
+  var TIPOS_P = ['ÁRBOL', 'ARBUSTO', 'HIERBA'];
+  function dibPorte(q, marca) { var t = q[1], s = rc(0, 230, 420, 30, '#A1887F') + rc(0, 0, 420, 230, '#E3F2FD') + em(330, 196, '🧒', 64) + tx(330, 250, 'UN CHICO', { a: 'middle', s: 11, w: 900, c: '#fff' }), x = 140, col = marca ? C.coral : '#6D4C41';
+    if (t === 'ÁRBOL') s += rc(x - 14, 90, 28, 140, col, null, 4) + (q[0] === 'PINO' ? '<polygon points="' + x + ',8 ' + (x - 70) + ',120 ' + (x + 70) + ',120" fill="#2E7D32"/>' : ci(x, 70, 62, '#43A047') + ci(x - 30, 60, 6, '#FDD835') + ci(x + 24, 84, 6, '#FDD835'));
+    else if (t === 'ARBUSTO') { s += [-36, -18, 0, 18, 36].map(function (d) { return '<line x1="' + x + '" y1="230" x2="' + (x + d) + '" y2="160" stroke="' + col + '" stroke-width="' + (marca ? 6 : 5) + '"/>'; }).join('') + ci(x - 30, 150, 30, '#558B2F') + ci(x + 30, 150, 30, '#558B2F') + ci(x, 134, 34, '#689F38') + (q[0] === 'ROSAL' ? em(x - 20, 140, '🌹', 18) + em(x + 26, 150, '🌹', 18) : em(x - 18, 140, '🤍', 14) + em(x + 22, 150, '🤍', 14)); }
+    else s += [-24, -12, 0, 12, 24].map(function (d) { return '<path d="M' + (x + d) + ',230 q' + (d / 3) + ',-14 ' + (d / 2) + ',-26" stroke="' + (marca ? C.coral : '#7CB342') + '" stroke-width="' + (marca ? 4 : 3) + '" fill="none"/>'; }).join('') + (q[0] === 'TRÉBOL' ? em(x, 200, '☘️', 20) : '');
+    return S(420, 260, s); }
+  M.porte = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('q', 'Planta', PORTE.map(function (q, i) { return [i, q[0]]; }), 0), function (o) { var q = PORTE[+(o.q || 0)] || PORTE[0];
+      return [{ vis: dibPorte(q), txt: 'MIRAMOS EL ' + q[0] + ' AL LADO DE UN CHICO, PARA COMPARAR EL TAMAÑO.' },
+        { vis: dibPorte(q), txt: '¿QUÉ TAN GRANDE ES? ' + q[3] + '.' },
+        { vis: dibPorte(q, true) + card('🔍 ' + q[2]), txt: 'AHORA MIRAMOS EL <b>TALLO</b>: TIENE ' + q[2] + '.' },
+        { vis: dibPorte(q) + '<div class="md-tira3">' + TIPOS_P.map(function (t) { return '<span class="' + (t === q[1] ? 'on' : '') + '" style="font-size:1rem;font-weight:900">' + (t === 'ÁRBOL' ? '🌳 ' : t === 'ARBUSTO' ? '🌿 ' : '🌱 ') + t + '</span>'; }).join('') + '</div>', txt: 'POR SU TALLO, EL ' + q[0] + ' ES ' + (q[1] === 'HIERBA' ? 'UNA' : 'UN') + ' <b>' + q[1] + '</b>. CAMBIÁ LA PLANTA Y COMPARÁ.' }]; });
+  } };
+  M.porte_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = PORTE[N.rot(PORTE.length, u)], dib = Math.random() < 0.5;
+      return { cons: dib ? 'MIRÁ ESTA PLANTA AL LADO DEL CHICO. ¿QUÉ ES?' : 'UNA PLANTA TIENE ' + q[2] + '. ¿QUÉ ES?', html: dib ? dibPorte(q) : '<div class="md-emo">🌿❓</div>', ops: TIPOS_P.slice(), ok: q[1], ayuda: 'MIRÁ EL TALLO: UNO GRUESO Y DURO, MUCHOS DUROS O BLANDOS Y VERDES.', bien: '¡SÍ! ' + (dib ? 'ES ' + (q[1] === 'HIERBA' ? 'UNA ' : 'UN ') + q[1] + ', COMO EL ' + q[0] : q[1]) + '.' }; });
+  } };
+
+  // lo que necesita una planta del ambiente: luz, agua, suelo y aire
+  function plantaM(h, est, x, y) { x = x || 0; y = y || 0; var verde = est === 'bien' ? '#43A047' : est === 'luz' ? '#E6EE9C' : est === 'mucha' ? '#C0CA33' : '#9E9D24', cae = est === 'agua', s = '';
+    s += '<path d="M' + (x + 60) + ',' + (y + 150) + ' L' + (x + 60) + ',' + (y + 150 - h) + '" stroke="' + verde + '" stroke-width="5"/>';
+    for (var i = 1; i <= Math.max(1, Math.round(h / 28)); i++) { var yy = y + 150 - i * 26; s += '<ellipse cx="' + (x + 44) + '" cy="' + (yy + (cae ? 12 : 0)) + '" rx="16" ry="7" fill="' + verde + '" transform="rotate(' + (cae ? 50 : -25) + ' ' + (x + 44) + ' ' + yy + ')"/><ellipse cx="' + (x + 76) + '" cy="' + (yy + (cae ? 12 : 0)) + '" rx="16" ry="7" fill="' + verde + '" transform="rotate(' + (cae ? -50 : 25) + ' ' + (x + 76) + ' ' + yy + ')"/>'; }
+    return s + '<polygon points="' + (x + 30) + ',' + (y + 150) + ' ' + (x + 90) + ',' + (y + 150) + ' ' + (x + 82) + ',' + (y + 195) + ' ' + (x + 38) + ',' + (y + 195) + '" fill="#D84315"/>' + rc(x + 32, y + 146, 56, 8, est === 'agua' ? '#BCAAA4' : est === 'mucha' ? '#4FC3F7' : '#5D4037'); }
+  var NEC = [['☀️', 'LUZ', 'LA LUZ DEL SOL LA AYUDA A FABRICAR SU ALIMENTO Y A ESTAR VERDE'], ['💧', 'AGUA', 'TOMA EL AGUA DEL SUELO POR LAS RAÍCES'], ['🟫', 'SUELO', 'EN EL SUELO SE AGARRAN LAS RAÍCES Y BUSCAN AGUA'], ['💨', 'AIRE', 'LAS HOJAS TOMAN AIRE, COMO NOSOTROS RESPIRAMOS']];
+  M.necesita = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var dib = function (k) { var s = rc(0, 0, 360, 240, '#F1F8E9') + plantaM(110, 'bien', 120, 20); if (k >= 1) s += em(60, 50, '☀️', 44); if (k >= 2) s += em(300, 60, '🚿', 40) + '<path d="M280,90 l-30,50 M296,94 l-26,46" stroke="#29B6F6" stroke-width="3" stroke-dasharray="5 5"/>'; if (k >= 3) s += rc(0, 216, 360, 24, '#8D6E63') + tx(20, 232, 'SUELO', { s: 12, w: 900, c: '#fff' }); if (k >= 4) s += em(300, 170, '💨', 34); return S(360, 240, s); };
+      var P = [{ vis: dib(0), txt: 'LA PLANTA ES UN <b>SER VIVO</b>: NACE, CRECE Y NECESITA COSAS DEL LUGAR DONDE VIVE.' }];
+      NEC.forEach(function (n, k) { P.push({ vis: dib(k + 1) + card(n[0] + ' ' + n[1]), txt: 'NECESITA <b>' + n[1] + '</b>: ' + n[2] + '.' }); });
+      P.push({ vis: dib(4) + fila(NEC.map(function (n) { return ficha(n[0], n[1]); }).join('')), txt: 'EL AGUA, EL SUELO Y EL AIRE SON <b>SERES INERTES</b>: SON PARTE DEL AMBIENTE Y NO ESTÁN VIVOS. LA PLANTA LOS NECESITA, Y TAMBIÉN LA LUZ DEL SOL, PARA VIVIR Y CRECER.' });
+      return P; });
+  } };
+  var CASOS_N = [['luz', 'ESTÁ GUARDADA EN UN PLACARD OSCURO', '#37474F', '☀️ LE FALTA LUZ'], ['agua', 'NADIE LA RIEGA HACE MUCHOS DÍAS', '#FFF8E1', '💧 LE FALTA AGUA'], ['mucha', 'LA RIEGAN CON UN BALDE ENTERO TODOS LOS DÍAS', '#E1F5FE', '🌊 LE SOBRA AGUA'], ['bien', 'ESTÁ EN LA VENTANA CON SOL Y LA RIEGAN UN POCO', '#FFFDE7', '✅ TIENE LO QUE NECESITA']];
+  M.necesita_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var c = CASOS_N[N.rot(CASOS_N.length, u)];
+      return { cons: 'ESTA PLANTA ' + c[1] + '. ¿QUÉ LE PASA?', html: S(240, 220, rc(0, 0, 240, 220, c[2]) + plantaM(c[0] === 'bien' ? 110 : 70, c[0], 60, 10)), ops: CASOS_N.map(function (x) { return x[3]; }), ok: c[3], ayuda: 'PENSÁ: ¿TIENE LUZ? ¿TIENE AGUA? ¿TIENE DEMASIADA AGUA?', bien: '¡SÍ! ' + c[3].slice(2) + '.' }; });
+  } };
+  // experimento con dos macetas iguales: se cambia UNA sola cosa
+  var EXPM = [['LA LUZ', 'A: AL SOL, EN LA VENTANA', 'B: EN EL PLACARD, A OSCURAS', 'luz', 'SIN LUZ, LA PLANTA SE PUSO AMARILLA Y DÉBIL: NECESITA LUZ.'], ['EL AGUA', 'A: LA REGAMOS UN POCO CADA DÍA', 'B: NO LA REGAMOS NUNCA', 'agua', 'SIN AGUA, LA PLANTA SE MARCHITÓ: NECESITA AGUA.'], ['CUÁNTA AGUA', 'A: LA REGAMOS UN POCO CADA DÍA', 'B: LA REGAMOS CON UN BALDE ENTERO', 'mucha', 'CON DEMASIADA AGUA, LA PLANTA SE PUSO AMARILLA: MUCHA AGUA TAMBIÉN LE HACE MAL.']];
+  function macetas(E, dia) { var hb = dia === 1 ? 40 : dia === 5 ? 75 : 110, hm = dia === 1 ? 40 : dia === 5 ? 50 : 55, est = dia === 1 ? 'bien' : E[3];
+    return S(380, 250, rc(0, 0, 190, 250, '#FFFDE7') + rc(190, 0, 190, 250, E[3] === 'luz' && dia > 0 ? '#455A64' : '#E3F2FD') + plantaM(hb, 'bien', 35, 20) + plantaM(hm, est, 225, 20) + tx(95, 240, 'MACETA A', { a: 'middle', s: 13, w: 900 }) + tx(285, 240, 'MACETA B', { a: 'middle', s: 13, w: 900, c: E[3] === 'luz' ? '#fff' : C.osc }) + (dia ? tx(190, 18, 'DÍA ' + dia, { a: 'middle', s: 14, w: 900, c: C.coral }) : '')); }
+  M.maceta = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('e', 'Probamos', EXPM.map(function (e, i) { return [i, e[0]]; }), 0), function (o) { var E = EXPM[+(o.e || 0)] || EXPM[0];
+      return [{ vis: macetas(E, 0), txt: 'HACEMOS UN <b>EXPERIMENTO</b>, UNA PRUEBA PARA VER QUÉ PASA. ARMAMOS DOS MACETAS IGUALES: MISMA PLANTA, MISMO SUELO, MISMA MACETA.' },
+        { vis: macetas(E, 0) + card('A ➜ ' + E[1].slice(3) + '<br>B ➜ ' + E[2].slice(3)), txt: 'CAMBIAMOS <b>UNA SOLA COSA</b>: ' + E[0] + '. ASÍ SABEMOS QUÉ HIZO LA DIFERENCIA.' },
+        { vis: macetas(E, 5), txt: 'DÍA 5: MIRAMOS LAS DOS MACETAS Y ANOTAMOS LO QUE VEMOS.' },
+        { vis: macetas(E, 10), txt: 'DÍA 10: LA MACETA A CRECIÓ VERDE Y FUERTE. LA MACETA B NO.' },
+        { vis: macetas(E, 10) + card('💡 ' + E[4]), txt: 'CONCLUSIÓN: ' + E[4] }]; });
+  } };
+  M.maceta_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var k = N.rot(EXPM.length * 2, u), E = EXPM[k % EXPM.length];
+      if (k < EXPM.length) return { cons: 'SOFI ARMÓ DOS MACETAS IGUALES. ' + E[1] + '. ' + E[2] + '. ¿QUÉ CAMBIÓ ENTRE LAS DOS?', html: macetas(E, 0), ops: ['LA LUZ', 'EL AGUA', 'LA MACETA'], ok: E[3] === 'luz' ? 'LA LUZ' : 'EL AGUA', ayuda: 'BUSCÁ LO ÚNICO QUE NO ES IGUAL EN LAS DOS MACETAS.', bien: '¡SÍ! CAMBIÓ UNA SOLA COSA.' };
+      return { cons: E[1] + '. ' + E[2] + '. ¿CÓMO VA A ESTAR LA MACETA B EN 10 DÍAS?', html: macetas(E, 0), ops: ['AMARILLA O MARCHITA', 'VERDE Y MÁS ALTA QUE A', 'IGUALITA A LA A'], ok: 'AMARILLA O MARCHITA', ayuda: 'PENSÁ QUÉ NECESITA UNA PLANTA Y QUÉ LE PASA A LA B.', bien: '¡SÍ! ' + E[4] }; });
+  } };
+
+  // cuaderno de campo: salgo, observo, dibujo y anoto
+  var CAMPO = [['EN EL PATIO', 0, 'HOJA DEL LIMONERO', ['FORMA: ALARGADA', 'BORDE: LISO', 'COLOR: VERDE OSCURO', 'TAMAÑO: COMO MI DEDO']], ['EN LA PLAZA', 1, 'HOJA DEL ROSAL', ['FORMA: ALARGADA', 'BORDE: CON DIENTES', 'COLOR: VERDE', 'TAMAÑO: MÁS CHICA QUE MI DEDO']], ['EN LA VEREDA', 4, 'HOJA DEL PLÁTANO', ['FORMA: COMO UNA MANO', 'BORDE: CON DIENTES', 'COLOR: VERDE CLARO', 'TAMAÑO: MÁS GRANDE QUE MI MANO']]];
+  function pagina(c, k, falta) { var h = HOJAS[c[1]];
+    return '<div class="md-cuaderno"><p class="' + (k === 1 ? 'on' : '') + '">' + (falta === 'lugar' ? '📍 LUGAR: …' : k >= 1 ? '📍 LUGAR: ' + c[0] : '📍 LUGAR:') + '</p><div class="dib ' + (k === 3 ? 'on' : '') + '">' + (falta === 'dibujo' ? '<em>✏️ …</em>' : k >= 3 ? S(160, 160, hojaSVG(h[1], h[2] === 'CON DIENTES', 80, 70, 56)) + '<small>' + c[2] + '</small>' : '<em>✏️</em>') + '</div><ul class="' + (k === 4 ? 'on' : '') + '">' + (falta === 'notas' ? '<li>…</li>' : k >= 4 ? c[3].map(function (x) { return '<li>' + x + '</li>'; }).join('') : '<li>…</li>') + '</ul></div>'; }
+  M.cuaderno = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('c', 'Salida', CAMPO.map(function (c, i) { return [i, c[0]]; }), 0), function (o) { var c = CAMPO[+(o.c || 0)] || CAMPO[0];
+      return [{ vis: pagina(c, 0), txt: 'EL <b>CUADERNO DE CAMPO</b> ES DONDE LOS CIENTÍFICOS DIBUJAN Y ANOTAN LO QUE OBSERVAN AFUERA.' },
+        { vis: pagina(c, 1), txt: 'SALIMOS A OBSERVAR Y ANOTAMOS DÓNDE ESTAMOS: ' + c[0] + '.' },
+        { vis: pagina(c, 1) + '<div class="md-emo">🔍</div>', txt: 'OBSERVAMOS CON ATENCIÓN: MIRAMOS DE CERCA, CON LUPA, Y TOCAMOS SIN ARRANCAR NADA.' },
+        { vis: pagina(c, 3), txt: 'DIBUJAMOS LO QUE VEMOS: LA ' + c[2] + ', CON SU FORMA Y SU BORDE.' },
+        { vis: pagina(c, 4), txt: 'ANOTAMOS ENSEGUIDA, ASÍ NO NOS OLVIDAMOS: FORMA, BORDE, COLOR Y TAMAÑO.' },
+        { vis: pagina(c, 5) + card('👀 LO QUE VEO, NO LO QUE IMAGINO'), txt: 'EN EL CUADERNO VA LO QUE OBSERVAMOS DE VERDAD. ¡LA PÁGINA ESTÁ COMPLETA!' }]; });
+  } };
+  var IMAG = ['LA HOJA ME SALUDÓ', 'LA HOJA ES MÁGICA', 'EL ÁRBOL ESTABA TRISTE', 'LA HOJA SABE CANTAR'];
+  M.cuaderno_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var k = N.rot(4, u), c = pick(CAMPO);
+      if (k < 3) { var f = ['lugar', 'dibujo', 'notas'][k], ok = ['📍 EL LUGAR', '✏️ EL DIBUJO', '📝 LO QUE ANOTÓ'][k]; return { cons: 'A LA PÁGINA DEL CUADERNO DE TOMI LE FALTA ALGO. ¿QUÉ LE FALTA?', html: pagina(c, 5, f), ops: ['📍 EL LUGAR', '✏️ EL DIBUJO', '📝 LO QUE ANOTÓ'], ok: ok, ayuda: 'BUSCÁ LA PARTE DE LA PÁGINA QUE TIENE PUNTITOS (…).', bien: '¡SÍ! LE FALTA ' + ok.slice(3) + '.' }; }
+      var bien = c[3][Math.floor(Math.random() * 2)], mal = mezclar(IMAG.slice()).slice(0, 2);
+      return { cons: 'SOFI ANOTA EN SU CUADERNO LO QUE OBSERVÓ DE LA ' + c[2] + '. ¿QUÉ PUEDE ANOTAR?', html: '<div class="md-emo">📓🍃</div>', ops: [bien].concat(mal), ok: bien, ayuda: 'EN EL CUADERNO VA LO QUE SE VE, NO LO QUE SE IMAGINA.', bien: '¡SÍ! ESO SE OBSERVA.' }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);
@@ -749,6 +884,7 @@
     '.md-sent{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}.md-sent div{padding:10px;border:2px solid #E3ECEA;border-radius:14px;text-align:center;display:flex;flex-direction:column}.md-sent div.on{border-color:#087E83;background:#D7F0E9}.md-sent i{font-style:normal;font-size:2rem}',
     '.md-ficha{max-width:340px;margin:0 auto;padding:12px;border:3px solid #087E83;border-radius:18px;background:#fff}.md-ficha h4{margin:0 0 6px;text-align:center;font-size:1.3rem}.md-ficha p{display:flex;gap:8px;align-items:center;margin:4px 0;padding:6px 8px;border-radius:10px;background:#F5F9F8}.md-ficha p.on{background:#FFE082}.md-ficha p i{font-style:normal;font-size:1.3rem}.md-ficha p span{color:#4b6a6c;font-weight:700}',
     '.md-ciclo{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px}.md-ciclo span{display:flex;flex-direction:column;align-items:center;min-width:76px;padding:8px;border:2px dashed #9dbdb9;border-radius:14px}.md-ciclo span.on{border-style:solid;border-color:#087E83;background:#D7F0E9}.md-ciclo i{font-style:normal;font-size:2.2rem}.md-ciclo b{font-size:.85rem}.md-ciclo em{font-style:normal;font-weight:900;color:#C2552E}',
+    '.md-cuaderno{max-width:340px;margin:0 auto;padding:12px 14px;border-radius:8px;background:repeating-linear-gradient(#FFFDF5,#FFFDF5 26px,#CFE3F7 27px);border-left:6px solid #E57373;font-weight:800}.md-cuaderno p,.md-cuaderno ul{margin:4px 0;padding:4px 6px;border-radius:8px}.md-cuaderno ul{padding-left:22px}.md-cuaderno .on{background:#FFE082}.md-cuaderno .dib{min-height:120px;display:flex;flex-direction:column;align-items:center;justify-content:center;border:2px dashed #9dbdb9;border-radius:10px;margin:6px 0}.md-cuaderno .dib svg{max-width:150px}.md-cuaderno .dib em{font-style:normal;font-size:2rem;color:#9dbdb9}.md-cuaderno small{font-size:.75rem}',
     '.md-lupa2{display:flex;align-items:center;justify-content:center;gap:6px}.md-lupa2 svg{width:62%;max-width:260px}.md-chico{font-size:2rem}.md-plato{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:8px auto;width:min(300px,100%);min-height:150px;padding:18px;border-radius:50%;background:radial-gradient(circle,#fff 55%,#E0F2F1 56%,#fff 70%);border:4px solid #9dbdb9}.md-plato span{display:flex;flex-direction:column;align-items:center}.md-plato i{font-style:normal;font-size:2.2rem}.md-plato b{font-size:.8rem}.md-plato small{font-size:.65rem;font-weight:900;padding:1px 5px;border-radius:8px}.md-plato small.pla{background:#C8E6C9}.md-plato small.ani{background:#FFCCBC}.md-plato em{font-style:normal;font-size:2.4rem;opacity:.35}',
     '.md-aros{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:6px 0}.md-aros>div{flex:1 1 120px;max-width:200px;min-height:110px;padding:8px;border:3px dashed #9dbdb9;border-radius:50px;display:flex;flex-wrap:wrap;gap:4px;justify-content:center;align-content:flex-start}.md-aros>div.on{border-style:solid;border-color:#087E83;background:#F3FBF7}.md-aros h4{width:100%;margin:0 0 4px;text-align:center;font-size:.85rem}.md-aros .md-f{min-width:0;padding:4px 6px}.md-aros .md-f i{font-size:1.6rem}.md-aros .md-f b{font-size:.7rem}',
     '.md-reg{margin:6px auto;border-collapse:collapse;font-size:1.05rem;font-weight:800}.md-reg th,.md-reg td{border:2px solid #087E83;padding:8px 12px;text-align:center}.md-reg th{background:#D7F0E9}.md-reg tr.on td{background:#FFE082}',
