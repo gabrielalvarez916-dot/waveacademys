@@ -937,6 +937,99 @@
       return P; });
   } };
 
+
+  // ============ EL CIELO (Naturales 1, misión 7): camino del sol, la Tierra gira, la luna y sus fases, el cielo y su registro ============
+  var MOMS = [['AMANECER', 40, 172, '#FFCCBC', 'EL SOL SALE POR UN LADO DEL CIELO', '🌅'], ['MAÑANA', 115, 95, '#B3E5FC', 'EL SOL VA SUBIENDO. ES LA HORA DEL DESAYUNO', '🥣'], ['MEDIODÍA', 210, 42, '#81D4FA', 'EL SOL ESTÁ BIEN ALTO. ES LA HORA DEL ALMUERZO', '🍝'], ['TARDE', 305, 95, '#B3E5FC', 'EL SOL VA BAJANDO. ES LA HORA DE LA MERIENDA', '🧉'], ['ATARDECER', 380, 172, '#FFAB91', 'EL SOL SE PONE, SE ESCONDE POR EL OTRO LADO', '🌇'], ['NOCHE', -1, -1, '#1A237E', 'NO VEMOS EL SOL: SE ESCONDIÓ, NO SE APAGÓ', '🌙']];
+  function cieloSol(k, camino) { var m = MOMS[k], s = rc(0, 0, 420, 230, m[3]) + rc(0, 180, 420, 50, k === 5 ? '#33691E' : '#9CCC65') + em(90, 168, '🏠', 34) + em(330, 162, '🌳', 40);
+    if (camino) s += '<path d="M40,178 Q210,-80 380,178" stroke="' + (k === 5 ? '#FFF59D' : '#FFF') + '" stroke-width="3" fill="none" stroke-dasharray="6 6" opacity=".8"/>';
+    s += k === 5 ? em(330, 50, '🌙', 30) + em(90, 40, '⭐', 14) + em(200, 70, '⭐', 12) : ci(m[1], m[2], 22, '#FDD835', '#F9A825');
+    return S(420, 230, s + tx(12, 222, 'UN LADO', { s: 11, w: 900, c: '#fff' }) + tx(408, 222, 'EL OTRO LADO', { a: 'end', s: 11, w: 900, c: '#fff' })); }
+  M.camino_sol = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { return MOMS.map(function (m, k) { return { vis: cieloSol(k, true) + '<p class="md-big">' + m[5] + ' ' + m[0] + '</p>', txt: '<b>' + m[0] + '</b>: ' + m[4] + '.' + (k === 5 ? ' AL OTRO DÍA VUELVE A SALIR POR EL MISMO LADO. ¡NUNCA MIRES EL SOL DIRECTO!' : '') }; }); });
+  } };
+  M.camino_sol_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var k = [0, 2, 4, 1, 3][N.rot(5, u)], m = MOMS[k];
+      if (k === 0 || k === 2 || k === 4) return { cons: 'MIRÁ DÓNDE ESTÁ EL SOL. ¿QUÉ MOMENTO DEL DÍA ES?', html: cieloSol(k), ops: ['AMANECER', 'MEDIODÍA', 'ATARDECER'], ok: m[0], ayuda: 'SALE POR UN LADO, AL MEDIODÍA ESTÁ ALTO Y SE PONE POR EL OTRO LADO.', bien: '¡SÍ! ' + m[0] + '.' };
+      return { cons: k === 1 ? '¿DÓNDE ESTÁ EL SOL A LA HORA DEL DESAYUNO?' : '¿DÓNDE ESTÁ EL SOL A LA HORA DE LA MERIENDA?', html: '<div class="md-emo">' + m[5] + '</div>', ops: ['SUBIENDO, CERCA DEL LADO DONDE SALE', 'BAJANDO, CERCA DEL LADO DONDE SE PONE', 'ESCONDIDO: NO SE VE'], ok: k === 1 ? 'SUBIENDO, CERCA DEL LADO DONDE SALE' : 'BAJANDO, CERCA DEL LADO DONDE SE PONE', ayuda: 'A LA MAÑANA EL SOL SUBE; A LA TARDE, BAJA.', bien: '¡SÍ! ' + m[4] + '.' }; });
+  } };
+
+  // la Tierra gira: un lado mira al sol (día) y el otro no (noche)
+  function tierraGira(a, quien) { var cx = 260, cy = 125, r = 78, rad = a * Math.PI / 180, x = cx - (r + 14) * Math.cos(rad), y = cy - (r + 14) * Math.sin(rad), dia = Math.cos(rad) > 0;
+    var s = rc(0, 0, 420, 250, '#0D1B2A') + ci(52, 125, 40, '#FDD835', '#F9A825') + tx(52, 186, 'SOL', { a: 'middle', s: 13, w: 900, c: '#FDD835' }) + '<path d="M98,95 L170,95 M98,125 L170,125 M98,155 L170,155" stroke="#FFF59D" stroke-width="3" opacity=".6"/>' +
+      ci(cx, cy, r, '#4FC3F7') + '<path d="M' + (cx - 30) + ',' + (cy - 40) + ' q20,-10 35,5 q10,20 -5,30 q-20,5 -30,-15 z M' + (cx + 10) + ',' + (cy + 20) + ' q25,-5 30,15 q-10,20 -30,10 z" fill="#66BB6A"/>' + '<path d="M' + cx + ',' + (cy - r) + ' A' + r + ',' + r + ' 0 0,1 ' + cx + ',' + (cy + r) + ' Z" fill="rgba(0,0,0,.6)"/>' +
+      '<path d="M' + (cx - 40) + ',' + (cy - r - 16) + ' A' + (r + 20) + ',' + (r + 20) + ' 0 0,1 ' + (cx + 40) + ',' + (cy - r - 16) + '" stroke="#fff" stroke-width="3" fill="none" marker-end="url(#natfl)"/>' + tx(cx - 70, cy + r + 22, 'DÍA ☀️', { s: 13, w: 900, c: '#FFF59D' }) + tx(cx + 30, cy + r + 22, 'NOCHE 🌙', { s: 13, w: 900, c: '#B0BEC5' });
+    if (quien !== false) s += ci(x, y, 15, dia ? '#FFF59D' : '#37474F') + em(x, y, '🧒', 20);
+    return S(420, 250, s); }
+  var GIRO = [[0, 'TOMI ESTÁ DEL LADO QUE MIRA AL SOL: PARA ÉL ES DE <b>DÍA</b>.'], [80, 'LA TIERRA SIGUE GIRANDO Y TOMI SE ACERCA AL BORDE: ES EL <b>ATARDECER</b>.'], [180, 'AHORA TOMI ESTÁ DEL LADO QUE NO MIRA AL SOL: PARA ÉL ES DE <b>NOCHE</b>. EL SOL SIGUE ALUMBRANDO EL OTRO LADO.'], [280, 'SIGUE GIRANDO Y TOMI VUELVE A ASOMARSE AL SOL: ES EL <b>AMANECER</b>.'], [360, 'DIO UNA VUELTA ENTERA: PASÓ UN DÍA COMPLETO, CON SU DÍA Y SU NOCHE.']];
+  M.gira_tierra = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { return [{ vis: tierraGira(0, false), txt: 'LA TIERRA ES REDONDA Y <b>GIRA</b> COMO UN TROMPO. EL SOL ESTÁ QUIETO Y ALUMBRA UN LADO.' }].concat(GIRO.map(function (g) { return { vis: tierraGira(g[0]), txt: g[1] }; })); });
+  } };
+  M.gira_tierra_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, A = [0, 30, 330, 150, 180, 210];
+    elegir(el, api, function () { var a = A[N.rot(A.length, u)], dia = Math.cos(a * Math.PI / 180) > 0;
+      return { cons: 'MIRÁ DÓNDE ESTÁ TOMI 🧒 EN LA TIERRA. ¿PARA ÉL ES DE DÍA O DE NOCHE?', html: tierraGira(a), ops: ['☀️ DE DÍA', '🌙 DE NOCHE'], ok: dia ? '☀️ DE DÍA' : '🌙 DE NOCHE', ayuda: 'EL LADO QUE MIRA AL SOL TIENE DÍA; EL OTRO, NOCHE.', bien: dia ? '¡SÍ! SU LADO MIRA AL SOL.' : '¡SÍ! SU LADO NO MIRA AL SOL.' }; });
+  } };
+
+  // la luna no tiene luz propia: la ilumina el sol
+  function lunaLuz(k) { var dia = k === 4, s = rc(0, 0, 400, 220, dia ? '#81D4FA' : '#111827');
+    if (dia) return S(400, 220, s + ci(70, 60, 26, '#FDD835') + ci(300, 70, 26, 'rgba(255,255,255,.75)') + rc(0, 180, 400, 40, '#9CCC65') + tx(300, 116, 'LA LUNA, DE DÍA', { a: 'middle', s: 12, w: 900 }));
+    s += ci(300, 110, 46, k >= 2 ? '#37474F' : '#1F2937', '#374151');
+    if (k >= 2) s += '<path d="M300,64 A46,46 0 0,0 300,156 Z" fill="#F5F5F5"/>' + '<polygon points="70,90 70,130 254,150 254,70" fill="#FFF59D" opacity=".35"/>';
+    s += k >= 1 ? ci(55, 110, 30, k >= 2 ? '#FDD835' : '#6B7280') + tx(55, 160, k >= 2 ? 'SOL' : 'SOL (APAGADO)', { a: 'middle', s: 11, w: 900, c: '#fff' }) : '';
+    return S(400, 220, s + tx(300, 180, 'LUNA', { a: 'middle', s: 12, w: 900, c: '#fff' })); }
+  M.luna_luz = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { return [{ vis: lunaLuz(0), txt: 'LA <b>LUNA</b> ES COMO UNA PELOTA ENORME DE PIEDRA QUE GIRA ALREDEDOR DE LA TIERRA.' },
+      { vis: lunaLuz(1), txt: 'SI NADIE LA ILUMINA, NO LA VEMOS: LA LUNA <b>NO TIENE LUZ PROPIA</b>.' },
+      { vis: lunaLuz(2), txt: 'EL <b>SOL</b> LA ILUMINA. LA LUZ REBOTA EN LA LUNA Y POR ESO LA VEMOS BRILLAR DE NOCHE.' },
+      { vis: lunaLuz(3) + card('🔦 COMO UNA PELOTA ILUMINADA CON UNA LINTERNA'), txt: 'ES COMO UNA PELOTA EN UN CUARTO OSCURO: SOLO BRILLA LA PARTE QUE ALUMBRA LA LINTERNA.' },
+      { vis: lunaLuz(4), txt: 'A VECES TAMBIÉN SE VE <b>DE DÍA</b>, MÁS PÁLIDA, PORQUE EL CIELO ESTÁ MUY CLARO.' }]; });
+  } };
+
+  // las fases de la luna (vista desde el sur: la creciente se ilumina del lado izquierdo)
+  var FASES = [['LUNA NUEVA', 'nueva', 'NO SE VE: EL LADO ILUMINADO MIRA PARA OTRO LADO'], ['CUARTO CRECIENTE', 'crec', 'SE VE LA MITAD, Y CADA NOCHE SE VE UN POCO MÁS'], ['LUNA LLENA', 'llena', 'SE VE REDONDA Y ENTERA'], ['CUARTO MENGUANTE', 'meng', 'SE VE LA OTRA MITAD, Y CADA NOCHE SE VE UN POCO MENOS']];
+  function lunaFase(t, x, y, r) { x = x || 60; y = y || 60; r = r || 40; var s = ci(x, y, r, '#374151', '#6B7280');
+    if (t === 'llena') s = ci(x, y, r, '#F5F5F5', '#9CA3AF'); else if (t === 'crec') s += '<path d="M' + x + ',' + (y - r) + ' A' + r + ',' + r + ' 0 0,0 ' + x + ',' + (y + r) + ' Z" fill="#F5F5F5"/>'; else if (t === 'meng') s += '<path d="M' + x + ',' + (y - r) + ' A' + r + ',' + r + ' 0 0,1 ' + x + ',' + (y + r) + ' Z" fill="#F5F5F5"/>';
+    return s; }
+  function tiraFases(k, sin) { return S(420, 150, rc(0, 0, 420, 150, '#111827') + FASES.map(function (f, j) { var x = 55 + j * 103; return (j <= k ? lunaFase(f[1], x, 62, 36) + tx(x, 128, f[0].replace('CUARTO ', ''), { a: 'middle', s: 10.5, w: 900, c: j === k ? '#FDD835' : '#fff' }) : tx(x, 70, '?', { a: 'middle', s: 30, w: 900, c: '#6B7280' })) + (j < 3 ? tx(x + 52, 66, '➜', { a: 'middle', s: 16, c: '#9CA3AF' }) : ''); }).join('') + (sin ? '' : '')); }
+  M.fases = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: tiraFases(-1), txt: 'LA LUNA PARECE CAMBIAR DE FORMA. ESAS FORMAS SE LLAMAN <b>FASES</b>. LA LUNA NO SE ROMPE: CAMBIA LA PARTE ILUMINADA QUE VEMOS.' }];
+      FASES.forEach(function (f, k) { P.push({ vis: tiraFases(k), txt: '<b>' + f[0] + '</b>: ' + f[2] + '.' }); });
+      P.push({ vis: tiraFases(3) + card('🔁 NUEVA ➜ CRECIENTE ➜ LLENA ➜ MENGUANTE ➜ NUEVA'), txt: 'DESPUÉS DE LA MENGUANTE VUELVE LA NUEVA, Y EMPIEZA OTRA VEZ. CADA FASE DURA MÁS O MENOS UNA SEMANA.' });
+      return P; });
+  } };
+  M.fases_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var k = N.rot(8, u), f = FASES[k % 4], nom = FASES.map(function (x) { return x[0]; });
+      if (k < 4) return { cons: 'MIRÁ LA LUNA. ¿EN QUÉ FASE ESTÁ?', html: S(140, 130, rc(0, 0, 140, 130, '#111827') + lunaFase(f[1], 70, 65, 46)), ops: nom, ok: f[0], ayuda: 'NADA: NUEVA. ENTERA: LLENA. MITAD QUE CRECE: CRECIENTE. MITAD QUE ACHICA: MENGUANTE.', bien: '¡SÍ! ' + f[0] + '.' };
+      var sig = FASES[(k % 4 + 1) % 4][0]; return { cons: 'HOY LA LUNA ESTÁ EN <b>' + f[0] + '</b>. ¿QUÉ FASE VIENE DESPUÉS?', html: S(140, 130, rc(0, 0, 140, 130, '#111827') + lunaFase(f[1], 70, 65, 46)), ops: nom.filter(function (x) { return x !== f[0]; }), ok: sig, ayuda: 'EL ORDEN ES: NUEVA, CRECIENTE, LLENA, MENGUANTE, Y VUELVE A EMPEZAR.', bien: '¡SÍ! DESPUÉS VIENE ' + sig + '.' }; });
+  } };
+
+  // el cielo de día y de noche
+  var CIE = { 'DE DÍA': [['☀️', 'EL SOL', 'ILUMINA Y DA CALOR. ¡NUNCA LO MIRES DIRECTO!'], ['☁️', 'LAS NUBES', 'BLANCAS O GRISES, CAMBIAN DE FORMA'], ['🐦', 'LOS PÁJAROS', 'VUELAN DE ÁRBOL EN ÁRBOL'], ['🌙', 'A VECES, LA LUNA', 'PÁLIDA, CON EL CIELO MUY CLARO']], 'DE NOCHE': [['🌕', 'LA LUNA', 'BRILLA PORQUE LA ILUMINA EL SOL'], ['⭐', 'LAS ESTRELLAS', 'PUNTITOS DE LUZ MUY, MUY LEJANOS'], ['☁️', 'LAS NUBES', 'TAMBIÉN ESTÁN, AUNQUE SE VEN MENOS']] };
+  function cieloDN(t, n) { var d = t === 'DE DÍA', L = CIE[t], pos = d ? [[80, 60], [230, 55], [330, 110], [350, 40]] : [[320, 60], [120, 50], [220, 100]], s = rc(0, 0, 420, 210, d ? '#81D4FA' : '#0D1B2A') + rc(0, 180, 420, 30, d ? '#9CCC65' : '#33691E');
+    if (!d && n >= 2) [[60, 90], [180, 30], [260, 140], [380, 120], [40, 30], [300, 20]].forEach(function (q) { s += em(q[0], q[1], '✨', 12); });
+    L.slice(0, n).forEach(function (q, j) { s += em(pos[j][0], pos[j][1], q[0], j === 3 && d ? 26 : 38); });
+    return S(420, 210, s); }
+  M.cielo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('t', 'Miramos', [['DE DÍA', 'EL CIELO DE DÍA'], ['DE NOCHE', 'EL CIELO DE NOCHE']], 'DE DÍA'), function (o) { var t = CIE[o.t] ? o.t : 'DE DÍA', L = CIE[t], P = [{ vis: cieloDN(t, 0), txt: 'MIRAMOS EL CIELO ' + t + '. ¿QUÉ VEMOS?' }];
+      L.forEach(function (q, k) { P.push({ vis: cieloDN(t, k + 1), txt: q[0] + ' <b>' + q[1] + '</b>: ' + q[2] + '.' }); });
+      P.push({ vis: cieloDN(t, L.length) + card(t === 'DE DÍA' ? '☀️ DE DÍA: SOL, NUBES Y A VECES LA LUNA' : '🌙 DE NOCHE: LUNA, ESTRELLAS Y NUBES'), txt: 'EL CIELO CAMBIA ENTRE EL DÍA Y LA NOCHE. ELEGÍ EL OTRO CIELO ARRIBA Y COMPARÁ.' });
+      return P; });
+  } };
+
+  // registro del cielo: dibujo + hora + lo que vi, de día y de noche
+  var REGC = [['SOFI', [['9 H', '🌤️', 'SOL Y NUBES'], ['21 H', '🌕⭐', 'LUNA LLENA Y ESTRELLAS']]], ['TOMI', [['10 H', '☁️🌧️', 'NUBES GRISES Y LLUVIA'], ['20 H', '🌓⭐', 'MEDIA LUNA Y ESTRELLAS']]]];
+  function paginaCielo(r, n, mal) { return '<div class="md-regc">' + r[1].map(function (c, j) { var noche = j === 1, dib = mal === 'sol' && noche ? '☀️' : c[1], hora = mal === 'hora' && j === 0 ? '…' : c[0]; return '<div class="' + (noche ? 'noche' : 'dia') + (j < n ? ' ya' : '') + '"><small>🕘 ' + (j < n ? hora : '…') + '</small><i>' + (j < n ? dib : '✏️') + '</i><b>' + (j < n ? (mal === 'sol' && noche ? 'VI EL SOL' : c[2]) : '') + '</b></div>'; }).join('') + '</div>'; }
+  M.registro_cielo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('r', 'Registro de', REGC.map(function (r, i) { return [i, r[0]]; }), 0), function (o) { var r = REGC[+(o.r || 0)] || REGC[0], a = r[1][0], b = r[1][1];
+      return [{ vis: paginaCielo(r, 0), txt: r[0] + ' VA A HACER UN <b>REGISTRO DEL CIELO</b>: UNA HOJA CON DOS CUADROS, UNO DE DÍA Y UNO DE NOCHE.' },
+        { vis: paginaCielo(r, 1), txt: 'DE DÍA MIRA EL CIELO (SIN MIRAR EL SOL DIRECTO), DIBUJA LO QUE VE Y ANOTA LA HORA: ' + a[0] + '. VIO ' + a[2] + '.' },
+        { vis: paginaCielo(r, 2), txt: 'DE NOCHE HACE LO MISMO: A LAS ' + b[0] + ' VIO ' + b[2] + '.' },
+        { vis: paginaCielo(r, 2) + card('🔍 COMPARO: DE DÍA ' + a[2] + ' · DE NOCHE ' + b[2]), txt: 'POR ÚLTIMO <b>COMPARA</b> LOS DOS DIBUJOS. DIBUJA LO QUE VE DE VERDAD, NO LO QUE SE IMAGINA.' }]; });
+  } };
+  M.registro_cielo_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var k = N.rot(4, u), r = REGC[k % 2], sol = k < 2;
+      return { cons: sol ? 'MIRÁ EL REGISTRO DE ' + r[0] + '. ¿QUÉ ESTÁ MAL?' : 'MIRÁ EL REGISTRO DE ' + r[0] + '. ¿QUÉ LE FALTA AL CUADRO DE DÍA?', html: paginaCielo(r, 2, sol ? 'sol' : 'hora'), ops: sol ? ['DE NOCHE NO SE VE EL SOL', 'DE DÍA NO HAY NUBES', 'FALTA ESCRIBIR LA HORA'] : ['LA HORA', 'EL DIBUJO', 'LO QUE VIO'], ok: sol ? 'DE NOCHE NO SE VE EL SOL' : 'LA HORA', ayuda: sol ? 'PENSÁ QUÉ SE VE EN EL CIELO DE NOCHE.' : 'BUSCÁ LOS PUNTITOS (…).', bien: sol ? '¡SÍ! DE NOCHE EL SOL ESTÁ ESCONDIDO.' : '¡SÍ! FALTA LA HORA.' }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);
@@ -1000,7 +1093,7 @@
   var DIAS = ['LUNES', 'MARTES', 'MIÉRCOLES', 'JUEVES', 'VIERNES', 'SÁBADO', 'DOMINGO'];
   var MOM = [['🌅', 'MAÑANA', 'ME LEVANTO, DESAYUNO Y VOY A LA ESCUELA'], ['☀️', 'TARDE', 'ALMUERZO, JUEGO Y HAGO LA TAREA'], ['🌙', 'NOCHE', 'CENO, ME BAÑO Y ME VOY A DORMIR']];
   M.tiempo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
-    if (p.modo === 'dia') { escena(el, '', function () { return MOM.map(function (m, k) { return { vis: '<div class="md-tira3">' + MOM.map(function (x, j) { return '<span class="' + (j === k ? 'on' : '') + '">' + x[0] + '<b>' + x[1] + '</b>' + (j <= k ? '<small>' + x[2] + '</small>' : '') + '</span>'; }).join('') + '</div>', txt: 'A LA <b>' + m[1] + '</b> ' + m[2].toLowerCase() + '.' + (k === 2 ? ' EL DÍA SE ORDENA EN MAÑANA, TARDE Y NOCHE.' : '') }; }); }); return; }
+    if (p.modo === 'dia') { escena(el, '', function () { return MOM.map(function (m, k) { return { vis: '<div class="md-tira3">' + MOM.map(function (x, j) { return '<span class="' + (j === k ? 'on' : '') + '">' + x[0] + '<b>' + x[1] + '</b>' + (j <= k ? '<small>' + x[2] + '</small>' : '') + '</span>'; }).join('') + '</div>', txt: 'A LA <b>' + m[1] + '</b> ' + (p.may ? m[2] : m[2].toLowerCase()) + '.' + (k === 2 ? ' EL DÍA SE ORDENA EN MAÑANA, TARDE Y NOCHE.' : '') }; }); }); return; }
     escena(el, sel('h', 'Hoy es', DIAS.map(function (d, i) { return [i, d]; }), 2), function (o) { var h = +(o.h || 0), ay = (h + 6) % 7, ma = (h + 1) % 7, sem = function (m) { return '<div class="md-semana">' + DIAS.map(function (d, i) { var c = m[i] || ''; return '<span class="' + c + '"><b>' + d.slice(0, 3) + '</b>' + (c ? '<small>' + { hoy: 'HOY', ayer: 'AYER', man: 'MAÑANA' }[c] + '</small>' : '') + '</span>'; }).join('') + '</div>'; }, m = {};
       var P = [{ vis: sem({}), txt: 'LA <b>SEMANA</b> TIENE 7 DÍAS, SIEMPRE EN EL MISMO ORDEN. DESPUÉS DEL DOMINGO VUELVE EL LUNES.' }];
       m[h] = 'hoy'; P.push({ vis: sem(m), txt: '<b>HOY</b> ES ' + DIAS[h] + '.' }); m[ay] = 'ayer'; P.push({ vis: sem(m), txt: 'EL DÍA ANTERIOR FUE <b>AYER</b>: ' + DIAS[ay] + '.' }); m[ma] = 'man'; P.push({ vis: sem(m), txt: 'EL DÍA SIGUIENTE SERÁ <b>MAÑANA</b>: ' + DIAS[ma] + '.' }); return P; });
@@ -1214,6 +1307,7 @@
     '.md-nec{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:420px;margin:6px auto}.md-nec p{margin:0;padding:8px;border:2px dashed #9dbdb9;border-radius:14px;display:flex;flex-direction:column;align-items:center;text-align:center;opacity:.55}.md-nec p.ya{opacity:1;border-style:solid;border-color:#087E83;background:#F3FBF7}.md-nec p.on{background:#FFE082}.md-nec i{font-style:normal;font-size:1.8rem}.md-nec small{font-size:.75rem;font-weight:700}',
     '.md-cadena{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:nowrap;margin:10px 0}.md-cadena span{font-size:2.6rem}.md-cadena em{font-style:normal;font-size:1.6rem;color:#087E83}.md-cadena .md-mat{font-size:.9rem}',
     '.md-bol{flex:1 1 140px;max-width:320px;margin:6px auto;padding:10px;border:3px solid #9dbdb9;border-radius:0 0 80px 80px;background:#F3FBF7;text-align:center}.md-bol small{display:block;font-weight:900;font-size:.75rem}.md-bol div{font-size:1.6rem;line-height:1.5;word-break:break-word}.md-bol.grande{max-width:420px}.md-grano{font-size:1.9rem;background:none;border:0;cursor:pointer;padding:2px;transition:opacity .2s,transform .2s}.md-grano.fuera{opacity:.15;transform:scale(.7)}',
+    '.md-regc{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:420px;margin:6px auto}.md-regc>div{min-height:150px;padding:8px;border:3px dashed #9dbdb9;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center}.md-regc>div.ya{border-style:solid}.md-regc .dia{background:#E1F5FE}.md-regc .noche{background:#1A237E;color:#fff}.md-regc i{font-style:normal;font-size:2.6rem}.md-regc small{font-weight:900}.md-regc b{font-size:.8rem}',
     '.md-mat{display:inline-block;padding:6px 12px;border-radius:10px;border:2px solid #9dbdb9;font-weight:900;font-size:.9rem;color:#253638}',
     '.md-lupa2{display:flex;align-items:center;justify-content:center;gap:6px}.md-lupa2 svg{width:62%;max-width:260px}.md-chico{font-size:2rem}.md-plato{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:8px auto;width:min(300px,100%);min-height:150px;padding:18px;border-radius:50%;background:radial-gradient(circle,#fff 55%,#E0F2F1 56%,#fff 70%);border:4px solid #9dbdb9}.md-plato span{display:flex;flex-direction:column;align-items:center}.md-plato i{font-style:normal;font-size:2.2rem}.md-plato b{font-size:.8rem}.md-plato small{font-size:.65rem;font-weight:900;padding:1px 5px;border-radius:8px}.md-plato small.pla{background:#C8E6C9}.md-plato small.ani{background:#FFCCBC}.md-plato em{font-style:normal;font-size:2.4rem;opacity:.35}',
     '.md-aros{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:6px 0}.md-aros>div{flex:1 1 120px;max-width:200px;min-height:110px;padding:8px;border:3px dashed #9dbdb9;border-radius:50px;display:flex;flex-wrap:wrap;gap:4px;justify-content:center;align-content:flex-start}.md-aros>div.on{border-style:solid;border-color:#087E83;background:#F3FBF7}.md-aros h4{width:100%;margin:0 0 4px;text-align:center;font-size:.85rem}.md-aros .md-f{min-width:0;padding:4px 6px}.md-aros .md-f i{font-size:1.6rem}.md-aros .md-f b{font-size:.7rem}',

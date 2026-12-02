@@ -124,60 +124,112 @@
     }
    ],
    "carpeta": [
-    "¿Dónde está el sol en el almuerzo?",
-    "¿Qué hace el sol en la merienda?",
-    "¿Cómo es tu sombra al mediodía?"
+    "DIBUJÁ EL CAMINO DEL SOL EN EL CIELO 🌅☀️🌇: DÓNDE SALE, DÓNDE ESTÁ AL MEDIODÍA Y DÓNDE SE PONE.",
+    "ES LA HORA DEL ALMUERZO 🍝. ¿DÓNDE ESTÁ EL SOL: SALIENDO, BIEN ALTO O ESCONDIÉNDOSE?",
+    "A LA MAÑANA, LA SOMBRA DEL ÁRBOL 🌳 ES MUY LARGA. AL MEDIODÍA ES CORTITA. ¿POR QUÉ CAMBIA?",
+    "TOMI DICE: «A LA NOCHE EL SOL SE APAGA 🌙». ¿TIENE RAZÓN? ¿QUÉ LE PASA AL SOL?"
    ],
    "respuestas_carpeta": [
     [
-     "ARRIBA",
-     "arriba",
-     "Arriba",
-     "MUY ARRIBA",
-     "muy arriba",
-     "Muy arriba",
-     "EN EL MEDIO",
-     "en el medio",
-     "En el medio"
+     "SALE, SUBE Y SE PONE"
     ],
     [
-     "SE PONE",
-     "se pone",
-     "Se pone",
-     "BAJA",
-     "baja",
-     "Baja",
-     "SE ESCONDE",
-     "se esconde",
-     "Se esconde",
-     "SE ESTÁ PONIENDO",
-     "se está poniendo",
-     "Se está poniendo"
+     "BIEN ALTO"
     ],
     [
-     "CORTA",
-     "corta",
-     "Corta",
-     "CORTITA",
-     "cortita",
-     "Cortita",
-     "CHIQUITA",
-     "chiquita",
-     "Chiquita"
+     "POR EL LUGAR DEL SOL"
+    ],
+    [
+     "NO, SE ESCONDE"
     ]
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
-    "analizar"
+    "analizar",
+    "error"
    ],
    "soluciones": {
     "incompleto": "SALE.",
     "solo": "Siempre por el mismo lado.",
     "carpeta": [
-     "ARRIBA.",
-     "SE PONE.",
-     "CORTITA."
+     "SALE POR UN LADO, AL MEDIODÍA ESTÁ BIEN ALTO Y SE PONE POR EL OTRO LADO.",
+     "BIEN ALTO EN EL CIELO: ES EL MEDIODÍA.",
+     "PORQUE CAMBIA EL LUGAR DEL SOL: CON EL SOL BAJO LA SOMBRA ES LARGA, Y CON EL SOL ALTO ES CORTA.",
+     "NO. EL SOL NO SE APAGA: SE ESCONDE POR EL OTRO LADO Y SIGUE ALUMBRANDO OTROS LUGARES."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "AMANECER, MEDIODÍA Y ATARDECER",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EL SOL HACE UN CAMINO POR EL CIELO: SALE POR UN LADO Y SE ESCONDE POR EL OTRO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "A LA MAÑANA SALE: ES EL AMANECER.",
+         "AL MEDIODÍA ESTÁ BIEN ALTO.",
+         "A LA TARDE SE PONE: ES EL ATARDECER. ¡NUNCA LO MIRES DIRECTO!"
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "camino_sol",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "camino_sol_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "LAS SOMBRAS CAMBIAN",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA SOMBRA SE FORMA DEL LADO CONTRARIO AL SOL Y CAMBIA DURANTE EL DÍA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "CON EL SOL BAJO, A LA MAÑANA Y A LA TARDE, LA SOMBRA ES LARGA.",
+         "AL MEDIODÍA, CON EL SOL ALTO, LA SOMBRA ES CORTA.",
+         "SI EL SOL ESTÁ DE UN LADO, LA SOMBRA VA PARA EL OTRO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "sombras",
+       "p": {
+        "h": 8
+       }
+      },
+      "ejercicio": {
+       "motor": "sombras_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "EL CAMINO DEL SOL",
+      "definicion": "SALE POR UN LADO, AL MEDIODÍA ESTÁ ALTO Y SE PONE POR EL OTRO LADO.",
+      "ejemplo": "AMANECER 🌅 · MEDIODÍA ☀️ · ATARDECER 🌇."
+     },
+     {
+      "concepto": "LA SOMBRA",
+      "definicion": "SE FORMA DEL LADO CONTRARIO AL SOL: LARGA CON EL SOL BAJO, CORTA CON EL SOL ALTO.",
+      "ejemplo": "AL MEDIODÍA MI SOMBRA ES CORTITA."
+     },
+     {
+      "concepto": "CUIDADO",
+      "definicion": "NUNCA HAY QUE MIRAR EL SOL DIRECTO PORQUE LASTIMA LOS OJOS.",
+      "ejemplo": "USAMOS GORRA 🧢 Y NO MIRAMOS AL SOL."
+     }
     ]
    }
   },
@@ -300,57 +352,150 @@
     }
    ],
    "carpeta": [
-    "Desayunar, ¿de día o de noche?",
-    "Ver la luna, ¿de día o de noche?",
-    "Tomi dice que de noche el sol se apaga. ¿Está bien?"
+    "DIBUJÁ LA TIERRA 🌍 Y EL SOL ☀️. PINTÁ DE AMARILLO EL LADO DONDE ES DE DÍA Y DE AZUL OSCURO EL LADO DONDE ES DE NOCHE.",
+    "ESCRIBÍ DOS COSAS QUE HACÉS DE DÍA ☀️ Y DOS COSAS QUE HACÉS DE NOCHE 🌙.",
+    "CUANDO EN TU CASA ES DE NOCHE 🌙, EN OTROS PAÍSES MUY LEJANOS ES DE DÍA ☀️. ¿POR QUÉ PASA ESTO?",
+    "SOFI DICE: «DE NOCHE EL SOL SE VA A DORMIR 😴». ¿TIENE RAZÓN? ¿POR QUÉ ES DE NOCHE?"
    ],
    "respuestas_carpeta": [
     [
-     "DÍA",
-     "día",
-     "Día",
-     "DIA",
-     "dia",
-     "Dia",
-     "DE DÍA",
-     "de día",
-     "De día",
-     "DE DIA",
-     "de dia",
-     "De dia"
+     "DÍA Y NOCHE"
     ],
     [
-     "NOCHE",
-     "noche",
-     "Noche",
-     "DE NOCHE",
-     "de noche",
-     "De noche"
+     "DE DÍA Y DE NOCHE"
     ],
     [
-     "NO",
-     "no",
-     "No",
-     "NO, LA TIERRA GIRA",
-     "no, la tierra gira",
-     "No, la tierra gira",
-     "NO LA TIERRA GIRA",
-     "no la tierra gira",
-     "No la tierra gira"
+     "LA TIERRA GIRA"
+    ],
+    [
+     "NO"
     ]
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "soluciones": {
     "incompleto": "GIRA.",
     "solo": "Un lado se ilumina.",
     "carpeta": [
-     "DE DÍA.",
-     "DE NOCHE.",
-     "NO: LA TIERRA GIRA."
+     "EL LADO QUE MIRA AL SOL ES DE DÍA Y EL OTRO LADO ES DE NOCHE.",
+     "POR EJEMPLO, DE DÍA: DESAYUNAR E IR A LA ESCUELA; DE NOCHE: CENAR Y DORMIR.",
+     "PORQUE LA TIERRA GIRA: MIENTRAS NUESTRO LADO NO MIRA AL SOL, EL OTRO LADO SÍ LO MIRA.",
+     "NO. EL SOL NO SE VA A DORMIR: LA TIERRA GIRA Y NUESTRO LADO DEJA DE MIRAR AL SOL."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LA TIERRA GIRA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA TIERRA GIRA COMO UN TROMPO, Y POR ESO HAY DÍA Y NOCHE."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL LADO QUE MIRA AL SOL TIENE DÍA.",
+         "EL LADO QUE NO MIRA AL SOL TIENE NOCHE.",
+         "EL SOL NO SE APAGA NI SE VA A DORMIR: LA TIERRA GIRA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "gira_tierra",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "gira_tierra_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "DE DÍA Y DE NOCHE",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EL DÍA SE ORDENA EN MAÑANA, TARDE Y NOCHE, Y EN CADA MOMENTO HACEMOS COSAS DISTINTAS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "DE DÍA HAY LUZ DEL SOL: JUGAMOS Y VAMOS A LA ESCUELA.",
+         "DE NOCHE DESCANSAMOS Y DORMIMOS.",
+         "CUANDO ACÁ ES DE NOCHE, EN OTRO LUGAR DE LA TIERRA ES DE DÍA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "tiempo",
+       "p": {
+        "modo": "dia",
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿LO HACEMOS DE DÍA O DE NOCHE?",
+        "cajas": [
+         "☀️ DE DÍA",
+         "🌙 DE NOCHE"
+        ],
+        "cuantos": 6,
+        "items": [
+         [
+          "🥣 DESAYUNAR",
+          0
+         ],
+         [
+          "🏫 IR A LA ESCUELA",
+          0
+         ],
+         [
+          "⚽ JUGAR EN LA PLAZA",
+          0
+         ],
+         [
+          "🧉 MERENDAR",
+          0
+         ],
+         [
+          "🌙 VER LA LUNA Y LAS ESTRELLAS",
+          1
+         ],
+         [
+          "😴 DORMIR",
+          1
+         ],
+         [
+          "🍽️ CENAR",
+          1
+         ]
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LA TIERRA GIRA",
+      "definicion": "GIRA COMO UN TROMPO: UN LADO MIRA AL SOL Y EL OTRO NO.",
+      "ejemplo": "UNA VUELTA ENTERA ES UN DÍA COMPLETO 🌍."
+     },
+     {
+      "concepto": "DÍA Y NOCHE",
+      "definicion": "ES DE DÍA DEL LADO QUE MIRA AL SOL Y DE NOCHE DEL OTRO LADO.",
+      "ejemplo": "CUANDO ACÁ ES DE NOCHE 🌙, EN OTRO LUGAR ES DE DÍA ☀️."
+     },
+     {
+      "concepto": "EL SOL NO SE APAGA",
+      "definicion": "DE NOCHE EL SOL SIGUE ALUMBRANDO OTRO LADO DE LA TIERRA.",
+      "ejemplo": "TOMI DUERME 😴 Y EN OTRO PAÍS ES DE DÍA."
+     }
     ]
    }
   },
@@ -473,48 +618,154 @@
     }
    ],
    "carpeta": [
-    "¿Cómo se llama la luna redonda entera?",
-    "¿Cómo se llama la luna que no se ve?",
-    "¿Qué fase viene después de la creciente?"
+    "DIBUJÁ LAS 4 FASES DE LA LUNA 🌙 EN ORDEN Y ESCRIBÍ EL NOMBRE DE CADA UNA.",
+    "ANOCHE LA LUNA SE VEÍA REDONDA Y ENTERA. ¿CÓMO SE LLAMA ESA FASE?",
+    "LA LUNA NO TIENE LUZ PROPIA. ENTONCES, ¿POR QUÉ LA VEMOS BRILLAR DE NOCHE 🌕?",
+    "TOMI DICE: «CUANDO HAY LUNA NUEVA, LA LUNA SE ROMPIÓ». ¿TIENE RAZÓN? ¿QUÉ PASA EN REALIDAD?"
    ],
    "respuestas_carpeta": [
     [
-     "LLENA",
-     "llena",
-     "Llena",
-     "LUNA LLENA",
-     "luna llena",
-     "Luna llena"
+     "NUEVA, CRECIENTE, LLENA, MENGUANTE"
     ],
     [
-     "NUEVA",
-     "nueva",
-     "Nueva",
-     "LUNA NUEVA",
-     "luna nueva",
-     "Luna nueva"
+     "LUNA LLENA"
     ],
     [
-     "LLENA",
-     "llena",
-     "Llena",
-     "LUNA LLENA",
-     "luna llena",
-     "Luna llena"
+     "EL SOL LA ILUMINA"
+    ],
+    [
+     "NO"
     ]
    ],
    "carpeta_nivel": [
-    "recordar",
-    "recordar",
-    "aplicar"
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
    ],
    "soluciones": {
     "incompleto": "LLENA.",
     "solo": "Tu dibujo de la luna.",
     "carpeta": [
-     "LLENA.",
-     "NUEVA.",
-     "LLENA."
+     "LUNA NUEVA, CUARTO CRECIENTE, LUNA LLENA Y CUARTO MENGUANTE.",
+     "LUNA LLENA.",
+     "PORQUE EL SOL LA ILUMINA Y SU LUZ REBOTA EN LA LUNA, COMO EN UNA PELOTA ALUMBRADA CON UNA LINTERNA.",
+     "NO. LA LUNA SIGUE ENTERA: EN LA LUNA NUEVA NO VEMOS SU PARTE ILUMINADA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LA LUNA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA LUNA NO TIENE LUZ PROPIA: BRILLA PORQUE EL SOL LA ILUMINA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA VEMOS DE NOCHE, Y A VECES TAMBIÉN DE DÍA.",
+         "ES COMO UNA PELOTA ILUMINADA POR UNA LINTERNA.",
+         "LA LUNA GIRA ALREDEDOR DE LA TIERRA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "luna_luz",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "LEÉ Y ELEGÍ.",
+        "items": [
+         {
+          "cons": "🌙 ¿POR QUÉ BRILLA LA LUNA?",
+          "ops": [
+           "PORQUE EL SOL LA ILUMINA",
+           "PORQUE TIENE UNA LAMPARITA ADENTRO",
+           "PORQUE ESTÁ HECHA DE FUEGO"
+          ],
+          "bien": "¡SÍ! NO TIENE LUZ PROPIA.",
+          "ayuda": "¿LA LUNA TIENE LUZ PROPIA?"
+         },
+         {
+          "cons": "🏫 SOFI VIO LA LUNA A LA MAÑANA, CAMINO A LA ESCUELA. ¿PUEDE SER?",
+          "ops": [
+           "SÍ: A VECES SE VE DE DÍA",
+           "NO: LA LUNA SOLO SALE DE NOCHE",
+           "NO: DE DÍA LA LUNA SE APAGA"
+          ],
+          "bien": "¡SÍ! A VECES SE VE DE DÍA, PÁLIDA.",
+          "ayuda": "¿LA LUNA SE PUEDE VER CON EL CIELO CLARO?"
+         },
+         {
+          "cons": "🔦 TOMI ALUMBRA UNA PELOTA CON UNA LINTERNA EN UN CUARTO OSCURO. ¿QUÉ PARTE BRILLA?",
+          "ops": [
+           "LA PARTE QUE MIRA A LA LINTERNA",
+           "TODA LA PELOTA",
+           "LA PARTE DE ATRÁS"
+          ],
+          "bien": "¡SÍ! COMO LA LUNA CON EL SOL.",
+          "ayuda": "¿A DÓNDE LLEGA LA LUZ DE LA LINTERNA?"
+         },
+         {
+          "cons": "🌍 ¿ALREDEDOR DE QUÉ GIRA LA LUNA?",
+          "ops": [
+           "DE LA TIERRA",
+           "DE LAS NUBES",
+           "DE LAS ESTRELLAS"
+          ],
+          "bien": "¡SÍ! GIRA ALREDEDOR DE LA TIERRA.",
+          "ayuda": "PENSÁ DÓNDE VIVIMOS NOSOTROS."
+         }
+        ]
+       }
+      }
+     },
+     {
+      "titulo": "LAS FASES",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LLAMAMOS FASES A LOS DISTINTOS ASPECTOS QUE MUESTRA LA LUNA SEMANA A SEMANA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "NUEVA: NO SE VE. CRECIENTE: SE VE LA MITAD Y CRECE.",
+         "LLENA: REDONDA Y ENTERA. MENGUANTE: LA OTRA MITAD, QUE SE ACHICA.",
+         "LA LUNA NO SE ROMPE: CAMBIA LA PARTE ILUMINADA QUE VEMOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "fases",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "fases_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LA LUNA",
+      "definicion": "NO TIENE LUZ PROPIA: LA VEMOS PORQUE EL SOL LA ILUMINA.",
+      "ejemplo": "BRILLA COMO UNA PELOTA ALUMBRADA CON UNA LINTERNA 🔦."
+     },
+     {
+      "concepto": "LAS FASES",
+      "definicion": "SON NUEVA, CRECIENTE, LLENA Y MENGUANTE, Y SE REPITEN.",
+      "ejemplo": "LA LUNA LLENA 🌕 SE VE REDONDA Y ENTERA."
+     },
+     {
+      "concepto": "NO SE ROMPE",
+      "definicion": "LA LUNA SIGUE ENTERA: CAMBIA LA PARTE ILUMINADA QUE VEMOS.",
+      "ejemplo": "EN LA LUNA NUEVA NO VEMOS SU PARTE ILUMINADA."
+     }
     ]
    }
   },
@@ -637,54 +888,143 @@
     }
    ],
    "carpeta": [
-    "Sofi anotó: «A la mañana vi sol y nubes 🌤️. De noche vi la luna llena 🌕». ¿Qué vio Sofi a la mañana?",
-    "Sofi anotó: «A la mañana vi sol y nubes 🌤️. De noche vi la luna llena 🌕». ¿Qué luna vio Sofi de noche?",
-    "Tomi dibujó el sol en el cielo de noche. ¿Está bien?"
+    "DIBUJÁ DOS CUADROS: EL CIELO DE DÍA ☀️ Y EL CIELO DE NOCHE 🌙. ANOTÁ LA HORA EN CADA UNO.",
+    "SOFI ANOTÓ: «A LAS 9 H VI SOL Y NUBES 🌤️. A LAS 21 H VI LA LUNA LLENA 🌕». ¿QUÉ VIO A LA MAÑANA Y QUÉ VIO DE NOCHE?",
+    "¿POR QUÉ EN EL REGISTRO DEL CIELO HAY QUE ANOTAR LA HORA 🕘? PENSÁ QUÉ PASARÍA SI NO LA ANOTÁS.",
+    "TOMI DIBUJÓ EL SOL ☀️ EN SU CUADRO DE LAS 21 H, DE NOCHE. ¿ESTÁ BIEN? ¿QUÉ DEBERÍA DIBUJAR?"
    ],
    "respuestas_carpeta": [
     [
-     "SOL Y NUBES",
-     "sol y nubes",
-     "Sol y nubes",
-     "EL SOL Y LAS NUBES",
-     "el sol y las nubes",
-     "El sol y las nubes",
-     "NUBES Y SOL",
-     "nubes y sol",
-     "Nubes y sol"
+     "DOS CUADROS CON HORA"
     ],
     [
-     "LLENA",
-     "llena",
-     "Llena",
-     "LUNA LLENA",
-     "luna llena",
-     "Luna llena",
-     "LA LUNA LLENA",
-     "la luna llena",
-     "La luna llena"
+     "SOL Y NUBES; LUNA LLENA"
     ],
     [
-     "NO",
-     "no",
-     "No",
-     "NO, DE NOCHE NO SE VE",
-     "no, de noche no se ve",
-     "No, de noche no se ve"
+     "PORQUE EL CIELO CAMBIA"
+    ],
+    [
+     "NO"
     ]
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "soluciones": {
     "incompleto": "ESTRELLAS.",
     "solo": "Tus dos dibujos.",
     "carpeta": [
-     "SOL Y NUBES.",
-     "LLENA.",
-     "NO: DE NOCHE NO SE VE EL SOL."
+     "DE DÍA: SOL, NUBES, PÁJAROS. DE NOCHE: LUNA Y ESTRELLAS. CADA CUADRO LLEVA SU HORA.",
+     "A LA MAÑANA VIO SOL Y NUBES; DE NOCHE VIO LA LUNA LLENA.",
+     "PORQUE EL CIELO CAMBIA DURANTE EL DÍA: CON LA HORA SABEMOS CUÁNDO LO VIMOS Y PODEMOS COMPARAR.",
+     "NO. DE NOCHE NO SE VE EL SOL. DEBERÍA DIBUJAR LO QUE VIO DE VERDAD: LA LUNA, LAS ESTRELLAS O LAS NUBES."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "EL CIELO DE DÍA Y DE NOCHE",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EL CIELO NO SE VE IGUAL TODO EL TIEMPO: CAMBIA ENTRE EL DÍA Y LA NOCHE."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "CON LUZ DEL SOL: SOL, NUBES Y PÁJAROS.",
+         "SIN SOL: LUNA, ESTRELLAS Y TAMBIÉN NUBES.",
+         "A VECES LA LUNA SE VE DE DÍA, PERO EL SOL NUNCA SE VE DE NOCHE."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "cielo",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿ES DEL CIELO DE DÍA O DEL CIELO DE NOCHE?",
+        "cajas": [
+         "☀️ CIELO DE DÍA",
+         "🌙 CIELO DE NOCHE"
+        ],
+        "cuantos": 6,
+        "items": [
+         [
+          "☀️ EL SOL",
+          0
+         ],
+         [
+          "🐦 PÁJAROS VOLANDO",
+          0
+         ],
+         [
+          "🌈 ARCO IRIS",
+          0
+         ],
+         [
+          "⭐ MUCHAS ESTRELLAS",
+          1
+         ],
+         [
+          "🌕 LUNA BRILLANTE Y CIELO OSCURO",
+          1
+         ],
+         [
+          "🦉 LECHUZA CAZANDO",
+          1
+         ]
+        ]
+       }
+      }
+     },
+     {
+      "titulo": "MI REGISTRO DEL CIELO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EN UN REGISTRO DEL CIELO DIBUJAMOS LO QUE VEMOS Y ANOTAMOS LA HORA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "UN CUADRO DE DÍA Y OTRO DE NOCHE.",
+         "MIRAMOS, DIBUJAMOS, ANOTAMOS LA HORA Y COMPARAMOS.",
+         "DIBUJAMOS LO QUE VEMOS, NO LO QUE IMAGINAMOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "registro_cielo",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "registro_cielo_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "EL CIELO DE DÍA",
+      "definicion": "TIENE SOL Y NUBES, Y A VECES LA LUNA PÁLIDA.",
+      "ejemplo": "🌤️ A LAS 9 H: SOL Y NUBES."
+     },
+     {
+      "concepto": "EL CIELO DE NOCHE",
+      "definicion": "TIENE LUNA, ESTRELLAS Y NUBES, PERO NUNCA SOL.",
+      "ejemplo": "🌕⭐ A LAS 21 H: LUNA Y ESTRELLAS."
+     },
+     {
+      "concepto": "EL REGISTRO",
+      "definicion": "ES UNA HOJA CON DIBUJOS DEL CIELO Y LA HORA EN QUE LO MIRAMOS.",
+      "ejemplo": "DOS CUADROS: DÍA Y NOCHE, PARA COMPARAR."
+     }
     ]
    }
   }
@@ -692,189 +1032,411 @@
  "act": {
   "1": [
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ HACE EL SOL A LA MAÑANA?",
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ EL CAMINO DEL SOL EN UN DÍA.",
     "o": [
-     "SALE",
-     "SE PONE",
-     "SE APAGA"
+     "MEDIODÍA",
+     "ATARDECER",
+     "AMANECER",
+     "NOCHE"
     ],
     "r": {
-     "correcta": "SALE"
+     "orden": [
+      "AMANECER",
+      "MEDIODÍA",
+      "ATARDECER",
+      "NOCHE"
+     ]
     },
-    "e": "ES EL AMANECER.",
-    "n": "recordar"
+    "e": "AMANECER, MEDIODÍA, ATARDECER Y NOCHE.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA COMIDA CON DÓNDE ESTÁ EL SOL.",
+    "o": {
+     "izquierda": [
+      "🥣 DESAYUNO",
+      "🍝 ALMUERZO",
+      "🍽️ CENA"
+     ],
+     "derecha": [
+      "VA SUBIENDO",
+      "ESTÁ BIEN ALTO",
+      "YA SE ESCONDIÓ"
+     ]
+    },
+    "r": {
+     "pares": {
+      "🥣 DESAYUNO": "VA SUBIENDO",
+      "🍝 ALMUERZO": "ESTÁ BIEN ALTO",
+      "🍽️ CENA": "YA SE ESCONDIÓ"
+     }
+    },
+    "e": "DESAYUNO: SUBIENDO. ALMUERZO: ALTO. CENA: ESCONDIDO.",
+    "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "TU SOMBRA ES CORTITA. ¿DÓNDE ESTÁ EL SOL?",
+    "p": "[[comparar]] DOS CHICOS EXPLICAN CÓMO ES LA SOMBRA AL MEDIODÍA. ¿QUIÉN TIENE RAZÓN?",
     "o": [
-     "MUY ARRIBA",
-     "ESCONDIDO",
-     "MUY ABAJO"
+     "ANA: ES CORTITA, PORQUE EL SOL ESTÁ ALTO",
+     "JUAN: ES MUY LARGA, PORQUE EL SOL ESTÁ ALTO"
     ],
     "r": {
-     "correcta": "MUY ARRIBA"
+     "correcta": "ANA: ES CORTITA, PORQUE EL SOL ESTÁ ALTO"
     },
-    "e": "AL MEDIODÍA, SOMBRA CORTA.",
+    "e": "CON EL SOL ALTO, LA SOMBRA ES CORTA.",
     "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LUCAS ESCRIBIÓ SOBRE EL SOL. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EL SOL SALE A LA MAÑANA",
+      "AL MEDIODÍA ESTÁ ALTO",
+      "A LA NOCHE EL SOL SE APAGA",
+      "NO HAY QUE MIRARLO DIRECTO"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "EL SOL NO SE APAGA: SE ESCONDE.",
+    "n": "error"
    }
   ],
   "2": [
    {
-    "t": "multiple_choice",
-    "p": "¿POR QUÉ HAY DÍA Y NOCHE?",
-    "o": [
-     "LA TIERRA GIRA",
-     "EL SOL SE APAGA",
-     "LA LUNA TAPA AL SOL"
-    ],
-    "r": {
-     "correcta": "LA TIERRA GIRA"
+    "t": "classify",
+    "p": "[[esquema]] ¿LO HACEMOS DE DÍA O DE NOCHE?",
+    "o": {
+     "elementos": [
+      "🥣 DESAYUNAR",
+      "😴 DORMIR",
+      "🏫 IR A LA ESCUELA",
+      "🌕 VER LA LUNA LLENA",
+      "⚽ JUGAR EN LA PLAZA",
+      "⭐ VER ESTRELLAS"
+     ],
+     "categorias": [
+      "DE DÍA",
+      "DE NOCHE"
+     ]
     },
-    "e": "COMO UN TROMPO.",
+    "r": {
+     "categorias": {
+      "🥣 DESAYUNAR": "DE DÍA",
+      "😴 DORMIR": "DE NOCHE",
+      "🏫 IR A LA ESCUELA": "DE DÍA",
+      "🌕 VER LA LUNA LLENA": "DE NOCHE",
+      "⚽ JUGAR EN LA PLAZA": "DE DÍA",
+      "⭐ VER ESTRELLAS": "DE NOCHE"
+     }
+    },
+    "e": "CON LUZ DEL SOL HACEMOS UNAS COSAS; DE NOCHE, OTRAS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] UNÍ CADA CAUSA CON LO QUE PASA.",
+    "o": {
+     "izquierda": [
+      "NUESTRO LADO MIRA AL SOL",
+      "NUESTRO LADO NO MIRA AL SOL",
+      "LA TIERRA DA UNA VUELTA ENTERA"
+     ],
+     "derecha": [
+      "ES DE DÍA",
+      "ES DE NOCHE",
+      "PASA UN DÍA COMPLETO"
+     ]
+    },
+    "r": {
+     "pares": {
+      "NUESTRO LADO MIRA AL SOL": "ES DE DÍA",
+      "NUESTRO LADO NO MIRA AL SOL": "ES DE NOCHE",
+      "LA TIERRA DA UNA VUELTA ENTERA": "PASA UN DÍA COMPLETO"
+     }
+    },
+    "e": "LA TIERRA GIRA Y POR ESO HAY DÍA Y NOCHE.",
     "n": "analizar"
    },
    {
     "t": "multiple_choice",
-    "p": "¿CUÁNDO VAMOS A LA ESCUELA?",
+    "p": "CUANDO EN TU CASA ES DE NOCHE, ¿QUÉ PASA EN EL OTRO LADO DE LA TIERRA?",
     "o": [
-     "DE DÍA",
-     "DE NOCHE",
-     "NUNCA"
+     "ALLÁ ES DE DÍA",
+     "ALLÁ TAMBIÉN ES DE NOCHE",
+     "ALLÁ NO SALE NUNCA EL SOL"
     ],
     "r": {
-     "correcta": "DE DÍA"
+     "correcta": "ALLÁ ES DE DÍA"
     },
-    "e": "CON LUZ DEL SOL.",
-    "n": "aplicar"
+    "e": "EL OTRO LADO MIRA AL SOL.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] SOFI Y TOMI EXPLICAN POR QUÉ HAY NOCHE. ¿QUIÉN TIENE RAZÓN?",
+    "o": [
+     "SOFI: LA TIERRA GIRA Y NUESTRO LADO DEJA DE MIRAR AL SOL",
+     "TOMI: EL SOL SE CANSA Y SE VA A DORMIR"
+    ],
+    "r": {
+     "correcta": "SOFI: LA TIERRA GIRA Y NUESTRO LADO DEJA DE MIRAR AL SOL"
+    },
+    "e": "EL SOL NO DUERME: LA TIERRA GIRA.",
+    "n": "analizar"
    }
   ],
   "3": [
    {
-    "t": "multiple_choice",
-    "p": "LA LUNA REDONDA ENTERA ES LA LUNA…",
-    "o": [
-     "LLENA",
-     "NUEVA",
-     "MENGUANTE"
-    ],
-    "r": {
-     "correcta": "LLENA"
-    },
-    "e": "LUNA LLENA.",
-    "n": "recordar"
-   },
-   {
     "t": "ordering",
-    "p": "ORDENÁ LAS FASES DE LA LUNA.",
+    "p": "[[etapas]] ORDENÁ LAS FASES DE LA LUNA.",
     "o": [
-     "LLENA",
-     "NUEVA",
-     "MENGUANTE",
-     "CRECIENTE"
+     "LUNA LLENA",
+     "CUARTO MENGUANTE",
+     "LUNA NUEVA",
+     "CUARTO CRECIENTE"
     ],
     "r": {
      "orden": [
-      "NUEVA",
-      "CRECIENTE",
-      "LLENA",
-      "MENGUANTE"
+      "LUNA NUEVA",
+      "CUARTO CRECIENTE",
+      "LUNA LLENA",
+      "CUARTO MENGUANTE"
      ]
     },
-    "e": "NUEVA, CRECIENTE, LLENA, MENGUANTE.",
+    "e": "NUEVA, CRECIENTE, LLENA Y MENGUANTE.",
     "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA FASE CON CÓMO SE VE LA LUNA.",
+    "o": {
+     "izquierda": [
+      "LUNA NUEVA",
+      "LUNA LLENA",
+      "CUARTO CRECIENTE"
+     ],
+     "derecha": [
+      "NO SE VE",
+      "REDONDA Y ENTERA",
+      "LA MITAD, Y CADA NOCHE MÁS"
+     ]
+    },
+    "r": {
+     "pares": {
+      "LUNA NUEVA": "NO SE VE",
+      "LUNA LLENA": "REDONDA Y ENTERA",
+      "CUARTO CRECIENTE": "LA MITAD, Y CADA NOCHE MÁS"
+     }
+    },
+    "e": "NUEVA: NO SE VE. LLENA: ENTERA. CRECIENTE: LA MITAD QUE CRECE.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "¿POR QUÉ VEMOS BRILLAR LA LUNA SI NO TIENE LUZ PROPIA?",
+    "o": [
+     "PORQUE EL SOL LA ILUMINA",
+     "PORQUE ADENTRO TIENE FUEGO",
+     "PORQUE LAS ESTRELLAS LA PRENDEN"
+    ],
+    "r": {
+     "correcta": "PORQUE EL SOL LA ILUMINA"
+    },
+    "e": "LA LUZ DEL SOL REBOTA EN LA LUNA.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] EMA ESCRIBIÓ SOBRE LA LUNA. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "LA LUNA GIRA ALREDEDOR DE LA TIERRA",
+      "EL SOL ILUMINA LA LUNA",
+      "EN LA LUNA NUEVA LA LUNA SE ROMPE",
+      "A VECES SE VE DE DÍA"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "LA LUNA NO SE ROMPE: NO VEMOS SU PARTE ILUMINADA.",
+    "n": "error"
    }
   ],
   "4": [
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ VEMOS EN EL CIELO DE NOCHE?",
-    "o": [
-     "LUNA Y ESTRELLAS",
-     "SOL Y ARCOÍRIS",
-     "SOLO NUBES"
-    ],
-    "r": {
-     "correcta": "LUNA Y ESTRELLAS"
+    "t": "classify",
+    "p": "[[esquema]] ¿CIELO DE DÍA O CIELO DE NOCHE?",
+    "o": {
+     "elementos": [
+      "☀️ SOL",
+      "⭐ ESTRELLAS",
+      "🐦 PÁJAROS VOLANDO",
+      "🌕 LUNA EN CIELO OSCURO",
+      "🌈 ARCO IRIS"
+     ],
+     "categorias": [
+      "DE DÍA",
+      "DE NOCHE"
+     ]
     },
-    "e": "DE NOCHE.",
-    "n": "recordar"
+    "r": {
+     "categorias": {
+      "☀️ SOL": "DE DÍA",
+      "⭐ ESTRELLAS": "DE NOCHE",
+      "🐦 PÁJAROS VOLANDO": "DE DÍA",
+      "🌕 LUNA EN CIELO OSCURO": "DE NOCHE",
+      "🌈 ARCO IRIS": "DE DÍA"
+     }
+    },
+    "e": "SOL, PÁJAROS Y ARCO IRIS DE DÍA; ESTRELLAS Y LUNA EN CIELO OSCURO, DE NOCHE.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] COMPLETÁ LOS PASOS DEL REGISTRO DEL CIELO: MIRO EL CIELO → DIBUJO LO QUE VEO → ANOTO LA ___ → COMPARO",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "HORA",
+       "hora",
+       "Hora"
+      ]
+     ]
+    },
+    "e": "MIRO, DIBUJO, ANOTO LA HORA Y COMPARO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI HIZO SU REGISTRO. TOCÁ LO QUE ESTÁ MAL.",
+    "o": {
+     "segmentos": [
+      "9 H: SOL Y NUBES",
+      "13 H: CIELO CELESTE",
+      "21 H: EL SOL BRILLANDO",
+      "22 H: LUNA Y ESTRELLAS"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "A LAS 21 H ES DE NOCHE: NO SE VE EL SOL.",
+    "n": "error"
    },
    {
     "t": "multiple_choice",
-    "p": "SOFI DIBUJÓ EL CIELO PERO NO ANOTÓ LA HORA. ¿QUÉ PROBLEMA HAY?",
+    "p": "SOFI MIRÓ EL CIELO A LAS 21 H Y DIBUJÓ UN DRAGÓN QUE SE IMAGINÓ. ¿QUÉ TENDRÍA QUE HABER DIBUJADO?",
     "o": [
-     "NO PUEDE COMPARAR",
-     "NINGUNO",
-     "EL DIBUJO SE BORRA"
+     "LO QUE VIO DE VERDAD EN EL CIELO",
+     "UN SOL BIEN GRANDE",
+     "UN CASTILLO DE NUBES"
     ],
     "r": {
-     "correcta": "NO PUEDE COMPARAR"
+     "correcta": "LO QUE VIO DE VERDAD EN EL CIELO"
     },
-    "e": "LA HORA AYUDA A COMPARAR.",
-    "n": "error"
+    "e": "EN EL REGISTRO VA LO QUE SE VE, NO LO QUE SE IMAGINA.",
+    "n": "analizar"
    }
   ],
   "5": [
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CÓMO SE LLAMA CUANDO SALE EL SOL?",
+    "p": "[[escape]] NO TIENE LUZ PROPIA, A VECES SE VE REDONDA Y A VECES NO SE VE. ¿QUÉ ES?",
     "o": [
-     "AMANECER",
-     "ATARDECER",
-     "NOCHE"
+     "LA LUNA",
+     "EL SOL",
+     "UNA NUBE"
     ],
     "r": {
-     "correcta": "AMANECER"
+     "correcta": "LA LUNA"
     },
-    "e": "AMANECER.",
-    "tiempo": 30,
-    "n": "recordar"
+    "e": "LA LUNA BRILLA CON LA LUZ DEL SOL Y CAMBIA DE FASE.",
+    "n": "analizar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿QUÉ GIRA COMO UN TROMPO?",
-    "o": [
-     "LA TIERRA",
-     "LA LUNA LLENA",
-     "LA NUBE"
-    ],
+    "t": "fill_blank",
+    "p": "[[crucigrama:4,0,h,8;1,2,v,4;0,0,v,5;2,7,v,4]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) CUANDO EL SOL SALE A LA MAÑANA 🌅 ___ 2) LO QUE HACE LA TIERRA, COMO UN TROMPO 🌍 ___ 3) LA LUNA REDONDA Y ENTERA 🌕 ___ 4) SE ANOTA EN EL REGISTRO DEL CIELO 🕘 ___",
+    "o": [],
     "r": {
-     "correcta": "LA TIERRA"
+     "huecos": [
+      [
+       "AMANECER",
+       "amanecer"
+      ],
+      [
+       "GIRA",
+       "gira"
+      ],
+      [
+       "LLENA",
+       "llena"
+      ],
+      [
+       "HORA",
+       "hora"
+      ]
+     ]
     },
-    "e": "LA TIERRA.",
-    "tiempo": 30,
+    "e": "AMANECER, GIRA, LLENA Y HORA.",
     "n": "recordar"
    },
    {
     "t": "short_answer",
-    "p": "RELÁMPAGO. LA LUNA QUE NO SE VE ES LA LUNA…",
+    "p": "[[armar:ESTRELLAS:⭐]] DE NOCHE, ADEMÁS DE LA LUNA, VEMOS PUNTITOS DE LUZ EN EL CIELO. ARMÁ SU NOMBRE.",
     "o": {},
     "r": {
      "acepta": [
-      "NUEVA",
-      "nueva",
-      "Nueva"
+      "ESTRELLAS",
+      "estrellas",
+      "Estrellas",
+      "LAS ESTRELLAS",
+      "las estrellas",
+      "Las estrellas"
      ]
     },
-    "e": "NUEVA.",
-    "tiempo": 30,
-    "n": "recordar"
+    "e": "SON LAS ESTRELLAS.",
+    "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿SE PUEDE MIRAR EL SOL DIRECTO?",
-    "o": [
-     "NO",
-     "SÍ",
-     "SOLO A LA TARDE"
-    ],
-    "r": {
-     "correcta": "NO"
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA MOMENTO CON LO QUE HACE EL SOL.",
+    "o": {
+     "izquierda": [
+      "AMANECER",
+      "MEDIODÍA",
+      "ATARDECER"
+     ],
+     "derecha": [
+      "SALE POR UN LADO",
+      "ESTÁ BIEN ALTO",
+      "SE PONE POR EL OTRO LADO"
+     ]
     },
-    "e": "LASTIMA LOS OJOS.",
-    "tiempo": 30,
+    "r": {
+     "pares": {
+      "AMANECER": "SALE POR UN LADO",
+      "MEDIODÍA": "ESTÁ BIEN ALTO",
+      "ATARDECER": "SE PONE POR EL OTRO LADO"
+     }
+    },
+    "e": "SALE, ESTÁ ALTO Y SE PONE.",
     "n": "aplicar"
    }
   ]
@@ -884,91 +1446,100 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "A LA TARDE, EL SOL…",
+    "p": "¿CÓMO SE LLAMA EL MOMENTO EN QUE EL SOL SALE?",
     "o": [
-     "SE PONE",
-     "SALE",
-     "SE APAGA"
+     "AMANECER",
+     "ATARDECER",
+     "MEDIODÍA"
     ],
     "r": {
-     "correcta": "SE PONE"
+     "correcta": "AMANECER"
     },
-    "e": "ES EL ATARDECER.",
+    "e": "A LA MAÑANA EL SOL SALE.",
     "n": "recordar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "multiple_choice",
-    "p": "¿POR QUÉ NO HAY QUE MIRAR EL SOL DIRECTO?",
-    "o": [
-     "LASTIMA LOS OJOS",
-     "SE APAGA",
-     "SE ESCONDE"
-    ],
-    "r": {
-     "correcta": "LASTIMA LOS OJOS"
-    },
-    "e": "SIEMPRE CUIDAR LOS OJOS.",
-    "n": "analizar"
    }
   ],
   [
    1,
    {
     "t": "ordering",
-    "p": "ORDENÁ EL CAMINO DEL SOL.",
+    "p": "ORDENÁ CÓMO VA EL SOL DURANTE EL DÍA.",
     "o": [
-     "SE PONE",
-     "SALE",
-     "ESTÁ ARRIBA"
+     "ATARDECER",
+     "AMANECER",
+     "MEDIODÍA"
     ],
     "r": {
      "orden": [
-      "SALE",
-      "ESTÁ ARRIBA",
-      "SE PONE"
+      "AMANECER",
+      "MEDIODÍA",
+      "ATARDECER"
      ]
     },
-    "e": "MAÑANA, MEDIODÍA, TARDE.",
+    "e": "SALE, ESTÁ ALTO Y SE PONE.",
     "n": "aplicar"
    }
   ],
   [
-   2,
+   1,
    {
     "t": "multiple_choice",
-    "p": "¿POR QUÉ ES DE NOCHE?",
+    "p": "AL MEDIODÍA EL SOL ESTÁ BIEN ALTO. ¿CÓMO ES TU SOMBRA?",
     "o": [
-     "NUESTRA PARTE NO MIRA AL SOL",
-     "EL SOL SE APAGÓ",
-     "LA LUNA SE COMIÓ AL SOL"
+     "CORTITA",
+     "MUY LARGA",
+     "NO HAY SOMBRA DE DÍA"
     ],
     "r": {
-     "correcta": "NUESTRA PARTE NO MIRA AL SOL"
+     "correcta": "CORTITA"
     },
-    "e": "LA TIERRA GIRA.",
+    "e": "CON EL SOL ALTO, LA SOMBRA ES CORTA.",
     "n": "analizar"
    }
   ],
   [
    2,
    {
-    "t": "short_answer",
-    "p": "VER LA LUNA, ¿DE DÍA O DE NOCHE?",
-    "o": {},
+    "t": "multiple_choice",
+    "p": "¿POR QUÉ HAY DÍA Y NOCHE?",
+    "o": [
+     "PORQUE LA TIERRA GIRA",
+     "PORQUE EL SOL SE APAGA",
+     "PORQUE LA LUNA TAPA AL SOL"
+    ],
     "r": {
-     "acepta": [
-      "NOCHE",
-      "noche",
-      "Noche",
-      "DE NOCHE",
-      "de noche",
-      "De noche"
+     "correcta": "PORQUE LA TIERRA GIRA"
+    },
+    "e": "UN LADO MIRA AL SOL Y EL OTRO NO.",
+    "n": "recordar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "classify",
+    "p": "¿DE DÍA O DE NOCHE?",
+    "o": {
+     "elementos": [
+      "🥣 DESAYUNAR",
+      "😴 DORMIR",
+      "🏫 IR A LA ESCUELA",
+      "🌕 VER LA LUNA"
+     ],
+     "categorias": [
+      "DE DÍA",
+      "DE NOCHE"
      ]
     },
-    "e": "DE NOCHE.",
+    "r": {
+     "categorias": {
+      "🥣 DESAYUNAR": "DE DÍA",
+      "😴 DORMIR": "DE NOCHE",
+      "🏫 IR A LA ESCUELA": "DE DÍA",
+      "🌕 VER LA LUNA": "DE NOCHE"
+     }
+    },
+    "e": "DESAYUNAR Y LA ESCUELA DE DÍA; DORMIR Y VER LA LUNA DE NOCHE.",
     "n": "aplicar"
    }
   ],
@@ -976,107 +1547,95 @@
    2,
    {
     "t": "multiple_choice",
-    "p": "TOMI DICE QUE EL SOL SE VA A DORMIR. ¿QUÉ PASA EN REALIDAD?",
+    "p": "TOMI DICE QUE DE NOCHE EL SOL SE VA A DORMIR. ¿QUÉ LE DIRÍAS?",
     "o": [
-     "LA TIERRA GIRA",
-     "EL SOL DUERME",
-     "EL SOL SE APAGA"
+     "NO: LA TIERRA GIRA Y NUESTRO LADO NO MIRA AL SOL",
+     "SÍ: EL SOL DUERME TODAS LAS NOCHES",
+     "SÍ: EL SOL SE APAGA HASTA LA MAÑANA"
     ],
     "r": {
-     "correcta": "LA TIERRA GIRA"
+     "correcta": "NO: LA TIERRA GIRA Y NUESTRO LADO NO MIRA AL SOL"
     },
-    "e": "EL SOL NO DUERME.",
+    "e": "EL SOL SIGUE ALUMBRANDO OTRO LADO.",
     "n": "error"
    }
   ],
   [
    3,
    {
-    "t": "multiple_choice",
-    "p": "LAS FORMAS QUE VEMOS DE LA LUNA SON…",
-    "o": [
-     "SUS FASES",
-     "SUS NUBES",
-     "SUS RAYOS"
-    ],
-    "r": {
-     "correcta": "SUS FASES"
-    },
-    "e": "NUEVA, CRECIENTE, LLENA, MENGUANTE.",
-    "n": "recordar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "¿QUÉ FASE VIENE DESPUÉS DE LA LUNA NUEVA?",
-    "o": [
-     "CRECIENTE",
-     "LLENA",
-     "MENGUANTE"
-    ],
-    "r": {
-     "correcta": "CRECIENTE"
-    },
-    "e": "NUEVA Y DESPUÉS CRECIENTE.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
     "t": "short_answer",
-    "p": "LA LUNA REDONDA ENTERA ES LA LUNA…",
+    "p": "¿CÓMO SE LLAMA LA LUNA CUANDO SE VE REDONDA Y ENTERA?",
     "o": {},
     "r": {
      "acepta": [
+      "LUNA LLENA",
+      "luna llena",
+      "Luna llena",
       "LLENA",
       "llena",
       "Llena"
      ]
     },
-    "e": "LLENA.",
+    "e": "LUNA LLENA.",
     "n": "recordar"
    }
   ],
   [
-   4,
+   3,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ VEMOS EN EL CIELO DE DÍA?",
+    "p": "¿QUÉ FASE VIENE DESPUÉS DEL CUARTO CRECIENTE?",
     "o": [
-     "SOL Y NUBES",
-     "LUNA LLENA Y ESTRELLAS",
-     "SOLO ESTRELLAS"
+     "LUNA LLENA",
+     "LUNA NUEVA",
+     "CUARTO MENGUANTE"
     ],
     "r": {
-     "correcta": "SOL Y NUBES"
+     "correcta": "LUNA LLENA"
     },
-    "e": "DE DÍA.",
-    "n": "recordar"
+    "e": "NUEVA, CRECIENTE, LLENA Y MENGUANTE.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "SOFI VIO LA LUNA A LA MAÑANA. ¿PUEDE SER?",
+    "o": [
+     "SÍ: A VECES SE VE DE DÍA",
+     "NO: SOLO SALE DE NOCHE",
+     "NO: DE DÍA SE APAGA"
+    ],
+    "r": {
+     "correcta": "SÍ: A VECES SE VE DE DÍA"
+    },
+    "e": "A VECES LA LUNA SE VE CON EL CIELO CLARO.",
+    "n": "analizar"
    }
   ],
   [
    4,
    {
-    "t": "ordering",
-    "p": "ORDENÁ LOS PASOS DEL REGISTRO.",
-    "o": [
-     "COMPARO",
-     "MIRO",
-     "ANOTO LA HORA",
-     "DIBUJO"
-    ],
-    "r": {
-     "orden": [
-      "MIRO",
-      "DIBUJO",
-      "ANOTO LA HORA",
-      "COMPARO"
+    "t": "matching",
+    "p": "UNÍ CADA CIELO CON LO QUE SE VE.",
+    "o": {
+     "izquierda": [
+      "CIELO DE DÍA",
+      "CIELO DE NOCHE"
+     ],
+     "derecha": [
+      "SOL Y NUBES",
+      "LUNA Y ESTRELLAS"
      ]
     },
-    "e": "EN ORDEN.",
+    "r": {
+     "pares": {
+      "CIELO DE DÍA": "SOL Y NUBES",
+      "CIELO DE NOCHE": "LUNA Y ESTRELLAS"
+     }
+    },
+    "e": "DE DÍA, SOL Y NUBES; DE NOCHE, LUNA Y ESTRELLAS.",
     "n": "aplicar"
    }
   ],
@@ -1084,41 +1643,58 @@
    4,
    {
     "t": "multiple_choice",
-    "p": "SOFI DIBUJÓ ESTRELLAS EN EL CIELO DEL MEDIODÍA. ¿QUÉ PASÓ?",
+    "p": "¿QUÉ SE ANOTA EN EL REGISTRO DEL CIELO, ADEMÁS DEL DIBUJO?",
     "o": [
-     "DIBUJÓ LO QUE IMAGINÓ",
-     "DIBUJÓ LO QUE VIO",
-     "ESTÁ BIEN"
+     "LA HORA",
+     "LO QUE ME IMAGINÉ",
+     "EL COLOR DE MI ROPA"
     ],
     "r": {
-     "correcta": "DIBUJÓ LO QUE IMAGINÓ"
+     "correcta": "LA HORA"
     },
-    "e": "DE DÍA NO SE VEN.",
-    "n": "error"
+    "e": "LA HORA PERMITE COMPARAR.",
+    "n": "recordar"
    }
   ],
   [
    4,
    {
-    "t": "short_answer",
-    "p": "¿QUÉ SE ANOTA AL LADO DEL DIBUJO DEL CIELO?",
+    "t": "fill_blank",
+    "p": "COMPLETÁ: EN EL REGISTRO DIBUJO LO QUE ___, NO LO QUE IMAGINO.",
     "o": {},
     "r": {
-     "acepta": [
-      "LA HORA",
-      "la hora",
-      "La hora",
-      "HORA",
-      "hora",
-      "Hora",
-      "EL MOMENTO",
-      "el momento",
-      "El momento"
+     "huecos": [
+      [
+       "VEO",
+       "veo",
+       "Veo",
+       "OBSERVO",
+       "observo",
+       "Observo"
+      ]
      ]
     },
-    "e": "LA HORA.",
-    "n": "recordar"
+    "e": "SE DIBUJA LO QUE SE VE.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "TOMI DIBUJÓ EL SOL EN SU CUADRO DE LAS 21 H. ¿QUÉ ESTÁ MAL?",
+    "o": [
+     "DE NOCHE NO SE VE EL SOL",
+     "FALTA DIBUJAR UN ARCO IRIS",
+     "A ESA HORA ES MEDIODÍA"
+    ],
+    "r": {
+     "correcta": "DE NOCHE NO SE VE EL SOL"
+    },
+    "e": "A LAS 21 H ES DE NOCHE.",
+    "n": "error"
    }
   ]
- ]
+ ],
+ "actualizar_preguntas": true
 }

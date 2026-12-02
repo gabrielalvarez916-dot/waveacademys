@@ -271,6 +271,13 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Naturales | `filtro` / `filtro_x` | filtro de papel: atrapa tierra, café o arena fina; práctica: ¿colador o filtro? |
 | Naturales | `disolver` / `disolver_x` | echar y revolver: se disuelve (ya no se ve, pero sigue: el agua queda dulce o salada) o no |
 | Naturales | `prueba_disolver` | tabla de pruebas que se llena fila por fila (sin práctica propia: usar una genérica) |
+| Naturales | `camino_sol` / `camino_sol_x` | el sol de un lado al otro: amanecer, mañana, mediodía, tarde, atardecer y noche, con las comidas del día |
+| Naturales | `gira_tierra` / `gira_tierra_x` | la Tierra gira frente al sol y Tomi pasa del día a la noche; práctica: ¿día o noche para Tomi? |
+| Naturales | `luna_luz` | la luna no tiene luz propia: el sol la ilumina (como una pelota con linterna); también se ve de día |
+| Naturales | `fases` / `fases_x` | nueva, creciente, llena y menguante (vista desde el hemisferio sur); práctica: nombre o fase que sigue |
+| Naturales | `cielo` | cielo de día y de noche, con lo que se ve en cada uno (práctica con una genérica) |
+| Naturales | `registro_cielo` / `registro_cielo_x` | hoja con dos cuadros (día y noche), dibujo y hora; práctica: qué está mal o qué falta |
+| Sociales | `tiempo` (agregado) | con `modo: dia` y `may: true`, todo en mayúscula |
 | Sociales | `plano` / `plano_x` | plano del barrio, puntos cardinales y recorridos |
 | Sociales | `campo_ciudad` / `campo_ciudad_x` | — |
 | Sociales | `campo_mesa` / `campo_mesa_x` | `producto`: leche, pan, dulce |
