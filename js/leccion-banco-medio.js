@@ -341,7 +341,7 @@
 
 
   // ============ ANIMALES POR FUERA (Naturales 1, misión 2): cubierta con lupa, cómo se desplazan, qué comen, la boca y agrupar ============
-  function artA(n) { return ['GALLINA', 'RANA', 'VACA', 'TORTUGA', 'SERPIENTE', 'MARIPOSA', 'VÍBORA', 'LAGARTIJA', 'PALOMA', 'LOMBRIZ', 'JIRAFA', 'OVEJA'].indexOf(n) >= 0 ? 'LA ' : 'EL '; }
+  function artA(n) { return ['GALLINA', 'RANA', 'VACA', 'TORTUGA', 'SERPIENTE', 'MARIPOSA', 'VÍBORA', 'LAGARTIJA', 'PALOMA', 'LOMBRIZ', 'JIRAFA', 'OVEJA', 'MEDUSA', 'HORMIGA', 'BALLENA', 'GARZA', 'PLANTA', 'PIEDRA', 'OLA'].indexOf(n) >= 0 ? 'LA ' : 'EL '; }
   // --- cubierta: lo que se ve con la lupa ---
   var CUB = { PELOS: ['#C68B59', 'MUCHOS PELITOS FINOS, UNO AL LADO DEL OTRO', 'SUAVES: ABRIGAN Y GUARDAN EL CALOR DEL CUERPO', ['🐶', '🐄', '🐻', '🐴']],
     PLUMAS: ['#E1F5FE', 'PLUMAS QUE SE ENCIMAN COMO LAS TEJAS DE UN TECHO', 'LIVIANAS: ABRIGAN Y AYUDAN A VOLAR', ['🦜', '🐔', '🦆', '🕊️']],
@@ -609,6 +609,94 @@
       if (k < 3) { var f = ['lugar', 'dibujo', 'notas'][k], ok = ['📍 EL LUGAR', '✏️ EL DIBUJO', '📝 LO QUE ANOTÓ'][k]; return { cons: 'A LA PÁGINA DEL CUADERNO DE TOMI LE FALTA ALGO. ¿QUÉ LE FALTA?', html: pagina(c, 5, f), ops: ['📍 EL LUGAR', '✏️ EL DIBUJO', '📝 LO QUE ANOTÓ'], ok: ok, ayuda: 'BUSCÁ LA PARTE DE LA PÁGINA QUE TIENE PUNTITOS (…).', bien: '¡SÍ! LE FALTA ' + ok.slice(3) + '.' }; }
       var bien = c[3][Math.floor(Math.random() * 2)], mal = mezclar(IMAG.slice()).slice(0, 2);
       return { cons: 'SOFI ANOTA EN SU CUADERNO LO QUE OBSERVÓ DE LA ' + c[2] + '. ¿QUÉ PUEDE ANOTAR?', html: '<div class="md-emo">📓🍃</div>', ops: [bien].concat(mal), ok: bien, ayuda: 'EN EL CUADERNO VA LO QUE SE VE, NO LO QUE SE IMAGINA.', bien: '¡SÍ! ESO SE OBSERVA.' }; });
+  } };
+
+
+  // ============ QUIÉN VIVE DÓNDE (Naturales 1, misión 4): ambientes, lo que necesitan, la laguna, habitantes y seres vivos o inertes ============
+  var AMB = { TIERRA: [['VACA', '🐄', 'CAMINA Y COME PASTO EN EL CAMPO'], ['CABALLO', '🐴', 'CORRE POR EL CAMPO'], ['LEÓN', '🦁', 'VIVE EN LA SABANA, ENTRE PASTOS ALTOS'], ['HORMIGA', '🐜', 'HACE SU HORMIGUERO BAJO EL SUELO']],
+    AGUA: [['PEZ', '🐟', 'NADA Y RESPIRA ADENTRO DEL AGUA'], ['PULPO', '🐙', 'VIVE EN EL FONDO DEL MAR'], ['BALLENA', '🐳', 'NADA EN EL MAR'], ['MEDUSA', '🪼', 'FLOTA EN EL MAR']],
+    'AGUA Y TIERRA': [['RANA', '🐸', 'NACE EN EL AGUA Y DESPUÉS SALTA EN LA TIERRA'], ['YACARÉ', '🐊', 'NADA EN EL RÍO Y DESCANSA AL SOL EN LA ORILLA'], ['TORTUGA DE AGUA', '🐢', 'NADA Y SALE A TOMAR SOL'], ['CARPINCHO', '🦫', 'COME PASTO EN LA ORILLA Y SE METE AL AGUA']] };
+  var POS = { TIERRA: [[50, 200], [110, 170], [170, 205], [70, 150]], AGUA: [[320, 175], [360, 215], [300, 215], [370, 160]], 'AGUA Y TIERRA': [[244, 170], [252, 215], [228, 140], [236, 195]] };
+  function escenaAmb(on, L) { var hl = function (z) { return on === z || (on === 'AGUA Y TIERRA' && z !== 'AIRE') ? ' stroke="' + C.coral + '" stroke-width="5"' : ''; };
+    var s = '<rect x="0" y="0" width="420" height="110" fill="#E3F2FD"' + hl('AIRE') + '/>' + '<rect x="0" y="110" width="250" height="140" fill="#C5E1A5"' + hl('TIERRA') + '/>' + '<rect x="250" y="110" width="170" height="140" fill="#81D4FA"' + hl('AGUA') + '/>' +
+      '<path d="M260,135 q10,-6 20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0" stroke="#fff" stroke-width="2" fill="none"/>' + em(380, 40, '☀️', 32) + em(70, 55, '🌳', 40) + tx(10, 22, 'AIRE', { s: 13, w: 900, c: C.azul }) + tx(10, 128, 'TIERRA', { s: 13, w: 900, c: C.verde }) + tx(410, 128, 'AGUA', { a: 'end', s: 13, w: 900, c: '#01579B' });
+    (L || []).forEach(function (q) { s += em(q[0], q[1], q[2], 30); }); return S(420, 250, s); }
+  M.ambientes = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var ks = Object.keys(AMB);
+    escena(el, sel('z', 'Ambiente', ks.map(function (k) { return [k, k === 'AGUA Y TIERRA' ? 'AGUA Y TIERRA (LOS DOS)' : k]; }), p.zona || 'TIERRA'), function (o) { var z = AMB[o.z] ? o.z : 'TIERRA', L = AMB[z], ya = [], P = [];
+      P.push({ vis: escenaAmb(null, []), txt: 'EL <b>AMBIENTE</b> ES EL LUGAR DONDE VIVE UN SER VIVO. HAY AMBIENTES DE <b>TIERRA</b> Y DE <b>AGUA</b>.' });
+      P.push({ vis: escenaAmb(z, []), txt: z === 'AGUA Y TIERRA' ? 'ALGUNOS VIVEN EN LOS DOS: EN EL AGUA Y EN LA TIERRA, CERCA DE LA ORILLA.' : 'MIRAMOS EL AMBIENTE DE <b>' + z + '</b>.' });
+      L.forEach(function (a, k) { ya.push([POS[z][k][0], POS[z][k][1], a[1]]); P.push({ vis: escenaAmb(z, ya.slice()), txt: artA(a[0].split(' ')[0]) + a[0] + ' ' + a[1] + ': ' + a[2] + '.' }); });
+      P.push({ vis: escenaAmb(z, ya) + card(L.map(function (a) { return a[1]; }).join(' ') + ' → ' + z), txt: 'CADA ANIMAL VIVE EN EL AMBIENTE QUE LE DA LO QUE NECESITA. CAMBIÁ EL AMBIENTE ARRIBA.' });
+      return P; });
+  } };
+  M.ambientes_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, L = []; Object.keys(AMB).forEach(function (z) { if (!p.solo || p.solo.indexOf(z) >= 0) AMB[z].forEach(function (a) { L.push([a, z]); }); });
+    var OPS = { TIERRA: '🌱 EN LA TIERRA', AGUA: '💧 EN EL AGUA', 'AGUA Y TIERRA': '🌱💧 EN LOS DOS' };
+    elegir(el, api, function () { var q = L[N.rot(L.length, u)], a = q[0];
+      return { cons: artA(a[0].split(' ')[0]) + a[0] + ' ' + a[1] + ' ' + a[2] + '. ¿DÓNDE VIVE?', html: escenaAmb(null, [[210, 60, '❓']]), ops: Object.keys(OPS).filter(function (z) { return !p.solo || p.solo.indexOf(z) >= 0; }).map(function (z) { return OPS[z]; }), ok: OPS[q[1]], ayuda: 'PENSÁ: ¿NADA, CAMINA O HACE LAS DOS COSAS?', bien: '¡SÍ! ' + OPS[q[1]].replace(/^\S+ /, '') + '.' }; });
+  } };
+
+  // lo que necesitan todos los seres vivos: agua, alimento, aire y un lugar
+  var NECE = [['💧', 'AGUA'], ['🍽️', 'ALIMENTO'], ['💨', 'AIRE'], ['🏠', 'UN LUGAR']];
+  var SERVIV = [['PERRO', '🐶', ['TOMA AGUA DE SU BEBEDERO', 'COME SU COMIDA TODOS LOS DÍAS', 'RESPIRA AIRE POR LA NARIZ', 'TIENE SU CUCHA PARA DORMIR Y RESGUARDARSE']],
+    ['PEZ', '🐟', ['VIVE ADENTRO DEL AGUA Y LA NECESITA SIEMPRE', 'COME ALGAS Y BICHITOS', 'RESPIRA EL AIRE QUE HAY ADENTRO DEL AGUA', 'SU LUGAR ES EL RÍO, LA LAGUNA O LA PECERA']],
+    ['PLANTA', '🪴', ['TOMA AGUA DEL SUELO POR LAS RAÍCES', 'FABRICA SU ALIMENTO CON LA LUZ DEL SOL', 'TOMA AIRE POR LAS HOJAS', 'NECESITA UN LUGAR CON SUELO Y LUZ']],
+    ['CHICO', '🧒', ['TOMA AGUA VARIAS VECES POR DÍA', 'COME FRUTAS, VERDURAS, CARNE Y MÁS', 'RESPIRA AIRE TODO EL TIEMPO', 'TIENE UNA CASA DONDE VIVIR']]];
+  function gridNec(s, k) { return '<div class="md-emo">' + s[1] + '</div><div class="md-nec">' + NECE.map(function (n, j) { return '<p class="' + (j === k ? 'on' : '') + (j <= k ? ' ya' : '') + '"><i>' + n[0] + '</i><b>' + n[1] + '</b>' + (j <= k ? '<small>' + s[2][j] + '</small>' : '') + '</p>'; }).join('') + '</div>'; }
+  M.necesidades = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('s', 'Ser vivo', SERVIV.map(function (s, i) { return [i, s[0]]; }), 0), function (o) { var s = SERVIV[+(o.s || 0)] || SERVIV[0], P = [{ vis: gridNec(s, -1), txt: 'EL ' + s[0] + ' ES UN <b>SER VIVO</b>. ¿QUÉ NECESITA PARA VIVIR?' }];
+      NECE.forEach(function (n, k) { P.push({ vis: gridNec(s, k), txt: n[0] + ' <b>' + n[1] + '</b>: ' + s[2][k] + '.' }); });
+      P.push({ vis: gridNec(s, 4), txt: 'TODOS LOS SERES VIVOS NECESITAN AGUA, ALIMENTO, AIRE Y UN LUGAR, AUNQUE CADA UNO LOS CONSIGUE A SU MANERA. CAMBIÁ EL SER VIVO.' });
+      return P; });
+  } };
+  var FALTA = [['EL HÁMSTER 🐹 TIENE AGUA Y CASITA, PERO SU PLATO ESTÁ VACÍO HACE DÍAS', 1], ['A LA PECERA 🐟 SE LE SALIÓ CASI TODA EL AGUA', 0], ['UNA PLANTA 🪴 ESTÁ EN UNA MACETA CON EL SUELO SECO HACE UNA SEMANA', 0], ['EL PERRO 🐶 NO TIENE DÓNDE RESGUARDARSE CUANDO LLUEVE', 3], ['UN BICHO BOLITA 🐞 ESTÁ EN UN FRASCO CERRADO, SIN AGUJERITOS', 2], ['EL PÁJARO 🐦 TIENE SU NIDO Y AGUA, PERO NO ENCUENTRA SEMILLAS NI BICHITOS', 1]];
+  M.necesidades_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var f = FALTA[N.rot(FALTA.length, u)], ok = NECE[f[1]][0] + ' ' + NECE[f[1]][1];
+      return { cons: f[0] + '. ¿QUÉ LE FALTA?', html: '<div class="md-emo">❓</div>', ops: NECE.map(function (n) { return n[0] + ' ' + n[1]; }), ok: ok, ayuda: 'PENSÁ EN LAS CUATRO COSAS QUE NECESITA UN SER VIVO.', bien: '¡SÍ! LE FALTA ' + NECE[f[1]][1] + '.' }; });
+  } };
+
+  // la laguna: zonas (agua, orilla con barro, aire) y quién vive en cada una
+  var HAB = [['PEZ', '🐟', 'AGUA', 320, 212], ['CISNE', '🦢', 'AGUA', 262, 170], ['PATO', '🦆', 'AGUA', 362, 168], ['RANA', '🐸', 'ORILLA', 168, 178], ['CARACOL', '🐌', 'ORILLA', 120, 196], ['JUNCOS', '🌾', 'ORILLA', 205, 150], ['MARIPOSA', '🦋', 'AIRE', 230, 60], ['GARZA', '🐦', 'ORILLA', 80, 150]];
+  var ZONAS_L = [['AGUA', 'EL AGUA DE LA LAGUNA'], ['ORILLA', 'LA ORILLA, CON BARRO Y PLANTAS'], ['AIRE', 'EL AIRE, ARRIBA']];
+  function laguna(o) { o = o || {}; var z = function (k, d) { return o.tap ? '<g data-t="' + k + '" class="nat-tap">' + d + '</g>' : d; }, hl = function (k) { return o.on === k ? ' stroke="' + C.coral + '" stroke-width="5"' : ''; };
+    var s = z('AIRE', '<rect x="0" y="0" width="420" height="110" fill="#E3F2FD"' + hl('AIRE') + '/>') + z('ORILLA', '<rect x="0" y="110" width="420" height="140" fill="#8D6E63"' + hl('ORILLA') + '/>') + z('AGUA', '<ellipse cx="305" cy="188" rx="112" ry="60" fill="#4FC3F7"' + hl('AGUA') + '/>') +
+      '<path d="M220,170 q10,-6 20,0 t20,0 t20,0 t20,0 t20,0" stroke="#fff" stroke-width="2" fill="none"/>' + em(385, 35, '☀️', 30) + [190, 200, 212, 222].map(function (x) { return '<line x1="' + x + '" y1="170" x2="' + (x + 4) + '" y2="128" stroke="#558B2F" stroke-width="4"/>'; }).join('');
+    if (o.rot) s += tx(330, 240, 'AGUA', { a: 'middle', s: 13, w: 900, c: '#01579B' }) + tx(12, 240, 'ORILLA (BARRO)', { s: 13, w: 900, c: '#fff' }) + tx(12, 22, 'AIRE', { s: 13, w: 900, c: C.azul });
+    (o.hab || []).forEach(function (h) { s += em(h[3], h[4], h[1], h[0] === 'JUNCOS' ? 1 : 26) + (o.etq ? tx(h[3], h[4] + 24, h[0], { a: 'middle', s: 10, w: 900, c: o.marca && o.marca.indexOf(h[0]) >= 0 ? C.coral : C.osc }) : ''); });
+    return S(420, 250, s); }
+  M.laguna = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: laguna(), txt: 'ESTA ES UNA <b>LAGUNA</b>: UN AMBIENTE DE AGUA QUIETA. VAMOS A RECORRER SUS PARTES.' }];
+      ZONAS_L.forEach(function (zz) { var hs = HAB.filter(function (h) { return h[2] === zz[0]; }); P.push({ vis: laguna({ on: zz[0], rot: true, hab: hs, etq: true }), txt: '<b>' + zz[1] + '</b>: ACÁ ' + (hs.length > 1 ? 'VIVEN ' : 'VIVE ') + hs.map(function (h) { return artA(h[0]) === 'LA ' || h[0] === 'JUNCOS' ? (h[0] === 'JUNCOS' ? 'LOS JUNCOS' : 'LA ' + h[0]) : 'EL ' + h[0]; }).join(', ').replace(/, ([^,]*)$/, ' Y $1') + '.' }); });
+      P.push({ vis: laguna({ rot: true, hab: HAB, etq: true }), txt: 'CADA UNO VIVE EN LA PARTE DE LA LAGUNA QUE LE DA LO QUE NECESITA. EL PATO Y LA RANA USAN DOS PARTES.' });
+      return P; });
+  } };
+  M.laguna_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    tocar(el, api, function () { var h = HAB.filter(function (x) { return x[0] !== 'PATO'; })[N.rot(7, u)];
+      return { cons: 'TOCÁ LA PARTE DE LA LAGUNA DONDE VIVE: <b>' + h[1] + ' ' + h[0] + '</b>.', svg: laguna({ tap: true, rot: true }), ok: h[2], ayuda: '¿NADA, CAMINA POR EL BARRO O VUELA?', bien: '¡SÍ! ' + (h[0] === 'JUNCOS' ? 'LOS JUNCOS CRECEN' : artA(h[0]) + h[0] + ' VIVE') + ' EN ' + (h[2] === 'AGUA' ? 'EL AGUA' : h[2] === 'AIRE' ? 'EL AIRE' : 'LA ORILLA') + '.' }; });
+  } };
+  // habitantes: los seres vivos de un lugar (también las plantas); el agua y el barro no
+  var COSAS_L = [['💧', 'AGUA', 0], ['🟤', 'BARRO', 0], ['🪨', 'PIEDRAS', 0], ['💨', 'AIRE', 0]];
+  M.habitantes = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var lista = function (n, conInertes) { return fila(HAB.slice(0, n).map(function (h) { return ficha(h[1], h[0] + ' ✅', 'on'); }).join('') + (conInertes ? COSAS_L.map(function (c) { return ficha(c[0], c[1] + ' ❌'); }).join('') : '')); };
+      return [{ vis: laguna({ rot: true }), txt: 'EN LA LAGUNA HAY MUCHAS COSAS. ¿QUIÉNES SON SUS <b>HABITANTES</b>?' },
+        { vis: laguna({ rot: true, hab: HAB.slice(0, 3), etq: true }) + lista(3), txt: 'UN HABITANTE ES UN SER VIVO QUE VIVE EN UN LUGAR: EL PEZ, EL CISNE Y EL PATO SON HABITANTES.' },
+        { vis: laguna({ rot: true, hab: HAB.slice(0, 6), etq: true, marca: ['JUNCOS'] }) + lista(6), txt: 'LOS <b>JUNCOS</b> SON PLANTAS: TAMBIÉN SON HABITANTES. LA RANA Y EL CARACOL, TAMBIÉN.' },
+        { vis: laguna({ rot: true, hab: HAB, etq: true }) + lista(8, true), txt: 'EL AGUA, EL BARRO, LAS PIEDRAS Y EL AIRE <b>NO SON HABITANTES</b>: SON SERES INERTES DEL AMBIENTE.' },
+        { vis: laguna({ rot: true, hab: HAB, etq: true }) + card('HABITANTES = SERES VIVOS DE LA LAGUNA 🐟🦢🐸🌾'), txt: 'LOS HABITANTES NECESITAN LO INERTE: EL PEZ NECESITA EL AGUA Y LOS JUNCOS NECESITAN EL BARRO.' }]; });
+  } };
+
+  // ¿ser vivo o ser inerte? pruebas: nace, crece, se alimenta, tiene crías o semillas
+  var VI = [['POLLITO', '🐣', [1, 1, 1, 1]], ['PLANTA DE POROTO', '🌱', [1, 1, 1, 1]], ['PEZ', '🐟', [1, 1, 1, 1]], ['PIEDRA', '🪨', [0, 0, 0, 0]], ['AGUA DEL RÍO', '🌊', [0, 0, 0, 0]], ['VIENTO', '💨', [0, 0, 0, 0]]];
+  var PRU = [['🥚', '¿NACE?'], ['📏', '¿CRECE?'], ['🍽️', '¿SE ALIMENTA?'], ['🌱', '¿TIENE CRÍAS O SEMILLAS?']];
+  function tablaVI(v, k) { return '<div class="md-pruebas">' + PRU.map(function (q, j) { return j > k ? '' : '<p class="' + (j === k ? 'on' : '') + '"><i>' + q[0] + '</i>' + q[1] + ' <b>' + (v[2][j] ? '✅ SÍ' : '❌ NO') + '</b></p>'; }).join('') + '</div>'; }
+  M.vivo_inerte = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('v', 'Probamos con', VI.map(function (v, i) { return [i, v[0]]; }), 0), function (o) { var v = VI[+(o.v || 0)] || VI[0], vivo = v[2][0], P = [{ vis: '<div class="md-emo">' + v[1] + '</div><p class="md-big">' + v[0] + '</p>', txt: '¿' + (artA(v[0].split(' ')[0]) === 'LA ' ? 'LA ' : 'EL ') + v[0] + ' ES UN SER VIVO O UN SER INERTE? HACEMOS CUATRO PREGUNTAS.' }];
+      PRU.forEach(function (q, k) { P.push({ vis: '<div class="md-emo">' + v[1] + '</div>' + tablaVI(v, k), txt: q[1] + ' → <b>' + (v[2][k] ? 'SÍ' : 'NO') + '</b>.' }); });
+      P.push({ vis: '<div class="md-emo">' + v[1] + '</div>' + tablaVI(v, 3) + card(vivo ? '🌱 ES UN SER VIVO' : '🪨 ES UN SER INERTE'), txt: vivo ? 'NACE, CRECE, SE ALIMENTA Y TIENE CRÍAS O SEMILLAS: ES UN <b>SER VIVO</b>.' : 'NO NACE NI CRECE: ES UN <b>SER INERTE</b> DEL AMBIENTE.' + (v[0] === 'AGUA DEL RÍO' || v[0] === 'VIENTO' ? ' SE MUEVE, PERO MOVERSE NO ALCANZA PARA ESTAR VIVO.' : '') });
+      return P; });
+  } };
+  var VIX = [['🐣 POLLITO', 0], ['🌻 GIRASOL', 0], ['🐛 GUSANO', 0], ['🌳 ÁRBOL', 0], ['🐟 PEZ', 0], ['🍄 HONGO', 0], ['🪨 PIEDRA', 1], ['💧 AGUA', 1], ['💨 AIRE', 1], ['🟫 SUELO', 1], ['🌊 OLA DEL MAR', 1], ['☀️ LUZ DEL SOL', 1]];
+  M.vivo_inerte_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(VIX.filter(function (x) { return !x[1]; })).slice(0, 3).concat(mezclar(VIX.filter(function (x) { return x[1]; })).slice(0, 3)); return { tit: '¿ES UN SER VIVO O UN SER INERTE?', cajas: ['🌱 SER VIVO', '🪨 SER INERTE'], items: mezclar(it).map(function (x, i) { return { v: 'v' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
   } };
 
   // ================================================== SOCIALES ==================================================
@@ -885,6 +973,7 @@
     '.md-ficha{max-width:340px;margin:0 auto;padding:12px;border:3px solid #087E83;border-radius:18px;background:#fff}.md-ficha h4{margin:0 0 6px;text-align:center;font-size:1.3rem}.md-ficha p{display:flex;gap:8px;align-items:center;margin:4px 0;padding:6px 8px;border-radius:10px;background:#F5F9F8}.md-ficha p.on{background:#FFE082}.md-ficha p i{font-style:normal;font-size:1.3rem}.md-ficha p span{color:#4b6a6c;font-weight:700}',
     '.md-ciclo{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px}.md-ciclo span{display:flex;flex-direction:column;align-items:center;min-width:76px;padding:8px;border:2px dashed #9dbdb9;border-radius:14px}.md-ciclo span.on{border-style:solid;border-color:#087E83;background:#D7F0E9}.md-ciclo i{font-style:normal;font-size:2.2rem}.md-ciclo b{font-size:.85rem}.md-ciclo em{font-style:normal;font-weight:900;color:#C2552E}',
     '.md-cuaderno{max-width:340px;margin:0 auto;padding:12px 14px;border-radius:8px;background:repeating-linear-gradient(#FFFDF5,#FFFDF5 26px,#CFE3F7 27px);border-left:6px solid #E57373;font-weight:800}.md-cuaderno p,.md-cuaderno ul{margin:4px 0;padding:4px 6px;border-radius:8px}.md-cuaderno ul{padding-left:22px}.md-cuaderno .on{background:#FFE082}.md-cuaderno .dib{min-height:120px;display:flex;flex-direction:column;align-items:center;justify-content:center;border:2px dashed #9dbdb9;border-radius:10px;margin:6px 0}.md-cuaderno .dib svg{max-width:150px}.md-cuaderno .dib em{font-style:normal;font-size:2rem;color:#9dbdb9}.md-cuaderno small{font-size:.75rem}',
+    '.md-nec{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:420px;margin:6px auto}.md-nec p{margin:0;padding:8px;border:2px dashed #9dbdb9;border-radius:14px;display:flex;flex-direction:column;align-items:center;text-align:center;opacity:.55}.md-nec p.ya{opacity:1;border-style:solid;border-color:#087E83;background:#F3FBF7}.md-nec p.on{background:#FFE082}.md-nec i{font-style:normal;font-size:1.8rem}.md-nec small{font-size:.75rem;font-weight:700}',
     '.md-lupa2{display:flex;align-items:center;justify-content:center;gap:6px}.md-lupa2 svg{width:62%;max-width:260px}.md-chico{font-size:2rem}.md-plato{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:8px auto;width:min(300px,100%);min-height:150px;padding:18px;border-radius:50%;background:radial-gradient(circle,#fff 55%,#E0F2F1 56%,#fff 70%);border:4px solid #9dbdb9}.md-plato span{display:flex;flex-direction:column;align-items:center}.md-plato i{font-style:normal;font-size:2.2rem}.md-plato b{font-size:.8rem}.md-plato small{font-size:.65rem;font-weight:900;padding:1px 5px;border-radius:8px}.md-plato small.pla{background:#C8E6C9}.md-plato small.ani{background:#FFCCBC}.md-plato em{font-style:normal;font-size:2.4rem;opacity:.35}',
     '.md-aros{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:6px 0}.md-aros>div{flex:1 1 120px;max-width:200px;min-height:110px;padding:8px;border:3px dashed #9dbdb9;border-radius:50px;display:flex;flex-wrap:wrap;gap:4px;justify-content:center;align-content:flex-start}.md-aros>div.on{border-style:solid;border-color:#087E83;background:#F3FBF7}.md-aros h4{width:100%;margin:0 0 4px;text-align:center;font-size:.85rem}.md-aros .md-f{min-width:0;padding:4px 6px}.md-aros .md-f i{font-size:1.6rem}.md-aros .md-f b{font-size:.7rem}',
     '.md-reg{margin:6px auto;border-collapse:collapse;font-size:1.05rem;font-weight:800}.md-reg th,.md-reg td{border:2px solid #087E83;padding:8px 12px;text-align:center}.md-reg th{background:#D7F0E9}.md-reg tr.on td{background:#FFE082}',

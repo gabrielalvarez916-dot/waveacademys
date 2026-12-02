@@ -252,6 +252,11 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Naturales | `necesita` / `necesita_x` | la planta (ser vivo) y lo que necesita: luz, agua, suelo y aire (seres inertes); práctica: qué le pasa a la planta en cada lugar |
 | Naturales | `maceta` / `maceta_x` | experimento con dos macetas iguales y un solo cambio (luz, agua o demasiada agua), día 1, 5 y 10; práctica: qué cambió o cómo va a estar |
 | Naturales | `cuaderno` / `cuaderno_x` | página del cuaderno de campo: lugar, dibujo y anotaciones; práctica: qué le falta a la página o qué se puede anotar |
+| Naturales | `ambientes` / `ambientes_x` | escena de aire, tierra y agua: los animales de cada ambiente (`zona`: TIERRA, AGUA, AGUA Y TIERRA); práctica: dónde vive (`solo` limita los ambientes) |
+| Naturales | `necesidades` / `necesidades_x` | agua, alimento, aire y un lugar para un perro, un pez, una planta o un chico; práctica: qué le falta |
+| Naturales | `laguna` / `laguna_x` | la laguna por partes (agua, orilla con barro, aire) y quién vive en cada una; práctica: tocar la parte donde vive |
+| Naturales | `habitantes` | los habitantes de la laguna (también las plantas) y lo que no es habitante (seres inertes); práctica con una genérica |
+| Naturales | `vivo_inerte` / `vivo_inerte_x` | cuatro preguntas (nace, crece, se alimenta, tiene crías o semillas) → ser vivo o ser inerte; práctica: clasificar |
 | Sociales | `plano` / `plano_x` | plano del barrio, puntos cardinales y recorridos |
 | Sociales | `campo_ciudad` / `campo_ciudad_x` | — |
 | Sociales | `campo_mesa` / `campo_mesa_x` | `producto`: leche, pan, dulce |

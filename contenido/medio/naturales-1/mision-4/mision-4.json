@@ -124,63 +124,125 @@
     }
    ],
    "carpeta": [
-    "El caballo corre por el campo y come pasto. ¿Dónde vive el caballo: en el agua o en la tierra?",
-    "¿Dónde vive el pulpo?",
-    "La rana, ¿dónde vive?"
+    "DIBUJÁ UN PAISAJE CON TIERRA 🌱 Y AGUA 💧. DIBUJÁ 2 ANIMALES QUE VIVEN EN LA TIERRA Y 2 QUE VIVEN EN EL AGUA.",
+    "EL CABALLO 🐴 CORRE POR EL CAMPO Y COME PASTO. EL PULPO 🐙 VIVE EN EL FONDO DEL MAR. ¿DÓNDE VIVE CADA UNO?",
+    "LA RANA 🐸 NACE EN EL AGUA Y DESPUÉS SALTA POR LA ORILLA. ¿EN QUÉ AMBIENTE VIVE? ¿POR QUÉ?",
+    "TOMI DICE: «LOS PÁJAROS 🐦 VIVEN EN EL AIRE Y NUNCA BAJAN». ¿ESTÁ BIEN? ESCRIBÍ DÓNDE DESCANSAN Y HACEN SU NIDO."
    ],
    "respuestas_carpeta": [
     [
-     "TIERRA",
-     "tierra",
-     "Tierra",
-     "EN LA TIERRA",
-     "en la tierra",
-     "En la tierra",
-     "CAMPO",
-     "campo",
-     "Campo",
-     "EN EL CAMPO",
-     "en el campo",
-     "En el campo"
+     "TIERRA Y AGUA"
     ],
     [
-     "AGUA",
-     "agua",
-     "Agua",
-     "EN EL AGUA",
-     "en el agua",
-     "En el agua",
-     "MAR",
-     "mar",
-     "Mar",
-     "EN EL MAR",
-     "en el mar",
-     "En el mar"
+     "CABALLO TIERRA, PULPO AGUA"
     ],
     [
-     "AGUA Y TIERRA",
-     "agua y tierra",
-     "Agua y tierra",
-     "TIERRA Y AGUA",
-     "tierra y agua",
-     "Tierra y agua",
-     "LAGUNA",
-     "laguna",
-     "Laguna"
+     "EN LOS DOS"
+    ],
+    [
+     "NO, EN LOS ÁRBOLES"
     ]
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
-    "analizar"
+    "analizar",
+    "error"
    ],
    "soluciones": {
     "incompleto": "TIERRA.",
     "solo": "Depende de tu barrio.",
     "carpeta": [
-     "TIERRA.",
-     "EN EL AGUA.",
-     "EN EL AGUA Y EN LA TIERRA."
+     "POR EJEMPLO: EN LA TIERRA, LA VACA Y EL CABALLO; EN EL AGUA, EL PEZ Y EL PULPO.",
+     "EL CABALLO VIVE EN LA TIERRA Y EL PULPO VIVE EN EL AGUA.",
+     "VIVE EN LOS DOS, EN EL AGUA Y EN LA TIERRA, PORQUE NACE Y NADA EN EL AGUA, Y SALTA EN LA TIERRA.",
+     "NO ESTÁ BIEN. VUELAN POR EL AIRE, PERO DESCANSAN Y HACEN SU NIDO EN LA TIERRA, EN LOS ÁRBOLES."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "TIERRA Y AGUA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LLAMAMOS AMBIENTE AL SITIO QUE UN ANIMAL O UNA PLANTA HABITA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL CAMPO Y EL BOSQUE SON AMBIENTES DE TIERRA; EL MAR Y EL RÍO, DE AGUA.",
+         "EL CABALLO CORRE POR EL CAMPO Y EL PULPO NADA EN EL MAR.",
+         "ALGUNOS USAN LOS DOS: LA RANA Y EL YACARÉ."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "ambientes",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "ambientes_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "LOS QUE VUELAN",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LOS QUE VUELAN USAN EL AIRE, PERO DESCANSAN EN LA TIERRA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LOS PÁJAROS HACEN SU NIDO EN LOS ÁRBOLES.",
+         "LA MARIPOSA VUELA DE FLOR EN FLOR Y SE POSA EN LAS PLANTAS.",
+         "NO SE QUEDAN TODO EL TIEMPO EN EL AIRE: TAMBIÉN BAJAN A LA TIERRA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "animales",
+       "p": {
+        "rasgos": [
+         3,
+         1
+        ],
+        "solo": [
+         "ÁGUILA",
+         "MARIPOSA",
+         "RANA",
+         "TORTUGA",
+         "PEZ",
+         "VACA"
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "animales_x",
+       "p": {
+        "criterio": 3
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "EL AMBIENTE",
+      "definicion": "ES EL LUGAR DONDE VIVE UN SER VIVO: DE TIERRA O DE AGUA.",
+      "ejemplo": "EL PULPO 🐙 VIVE EN EL MAR."
+     },
+     {
+      "concepto": "EN LOS DOS",
+      "definicion": "ALGUNOS ANIMALES VIVEN EN EL AGUA Y EN LA TIERRA.",
+      "ejemplo": "LA RANA 🐸 NADA Y SALTA EN LA ORILLA."
+     },
+     {
+      "concepto": "LOS QUE VUELAN",
+      "definicion": "USAN EL AIRE, PERO DESCANSAN Y HACEN SU NIDO EN LA TIERRA.",
+      "ejemplo": "LA PALOMA 🕊️ HACE SU NIDO EN UN ÁRBOL."
+     }
     ]
    }
   },
@@ -303,63 +365,172 @@
     }
    ],
    "carpeta": [
-    "¿Qué le pasa a una planta sin agua?",
-    "¿Qué necesita un perro para vivir?",
-    "Tomi dice que las plantas no necesitan agua. ¿Está bien?"
+    "DIBUJÁ A TU MASCOTA O A UN ANIMAL QUE TE GUSTE 🐶 Y, ALREDEDOR, LAS 4 COSAS QUE NECESITA: AGUA, ALIMENTO, AIRE Y UN LUGAR.",
+    "UNA PLANTA 🪴 ESTUVO MUCHOS DÍAS SIN QUE NADIE LA RIEGUE. ¿CÓMO CREÉS QUE ESTÁ? ¿QUÉ HAY QUE HACER?",
+    "EL HÁMSTER 🐹 DE ANA TIENE AGUA, AIRE Y SU CASITA. ¿QUÉ LE FALTA PARA TENER TODO LO QUE NECESITA?",
+    "TOMI DICE: «LAS PLANTAS 🌿 NO NECESITAN AGUA PORQUE NO TOMAN DE UN VASO». ¿TIENE RAZÓN? ¿POR QUÉ?"
    ],
    "respuestas_carpeta": [
     [
-     "SE SECA",
-     "se seca",
-     "Se seca",
-     "SE MUERE",
-     "se muere",
-     "Se muere",
-     "SECA",
-     "seca",
-     "Seca"
+     "AGUA, ALIMENTO, AIRE Y UN LUGAR"
     ],
     [
-     "AGUA",
-     "agua",
-     "Agua",
-     "COMIDA",
-     "comida",
-     "Comida",
-     "AGUA Y COMIDA",
-     "agua y comida",
-     "Agua y comida",
-     "AGUA Y ALIMENTO",
-     "agua y alimento",
-     "Agua y alimento",
-     "ALIMENTO",
-     "alimento",
-     "Alimento"
+     "SECA, HAY QUE REGARLA"
     ],
     [
-     "NO",
-     "no",
-     "No",
-     "NO, NECESITAN AGUA",
-     "no, necesitan agua",
-     "No, necesitan agua",
-     "NO NECESITAN AGUA",
-     "no necesitan agua",
-     "No necesitan agua"
+     "ALIMENTO"
+    ],
+    [
+     "NO"
     ]
    ],
    "carpeta_nivel": [
-    "analizar",
     "aplicar",
+    "analizar",
+    "analizar",
     "error"
    ],
    "soluciones": {
     "incompleto": "LUGAR.",
     "solo": "Tu dibujo.",
     "carpeta": [
-     "SE SECA.",
-     "AGUA Y COMIDA.",
-     "NO: NECESITAN AGUA."
+     "NECESITA AGUA, ALIMENTO, AIRE Y UN LUGAR DONDE VIVIR Y RESGUARDARSE.",
+     "ESTÁ SECA, CON LAS HOJAS CAÍDAS. HAY QUE REGARLA: SIN AGUA, LOS SERES VIVOS NO PUEDEN VIVIR.",
+     "LE FALTA ALIMENTO: LOS SERES VIVOS NECESITAN AGUA, ALIMENTO, AIRE Y UN LUGAR.",
+     "NO. LAS PLANTAS NECESITAN AGUA: LA TOMAN DEL SUELO POR LAS RAÍCES."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LO QUE NECESITAN TODOS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "TODOS LOS SERES VIVOS NECESITAN AGUA, ALIMENTO, AIRE Y UN LUGAR."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LAS PLANTAS TAMBIÉN: TOMAN AGUA Y AIRE, Y FABRICAN SU ALIMENTO.",
+         "CADA SER VIVO COME COSAS DISTINTAS.",
+         "EL LUGAR LOS RESGUARDA Y LES DA LO QUE NECESITAN."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "necesidades",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "necesidades_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "SIN AGUA NO HAY VIDA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "SIN AGUA, NINGÚN SER VIVO PUEDE VIVIR MUCHO TIEMPO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "UNA PLANTA SIN AGUA SE SECA; CON AGUA, VUELVE A PONERSE VERDE.",
+         "LOS ANIMALES TOMAN AGUA TODOS LOS DÍAS.",
+         "POR ESO LAS MASCOTAS TIENEN QUE TENER SIEMPRE AGUA LIMPIA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "CASO",
+        "items": [
+         {
+          "nombre": "LA PLANTA DE SOFI",
+          "inicio": "LEEMOS QUÉ LE PASÓ A LA PLANTA.",
+          "texto": "LA PLANTA DE SOFI {{SE QUEDÓ SIN AGUA UNA SEMANA|NADIE LA REGÓ.}}. SUS HOJAS {{SE PUSIERON CAÍDAS Y SECAS|SIN AGUA, LA PLANTA SE SECA.}}. SOFI LA REGÓ Y AL OTRO DÍA {{ESTABA VERDE Y DERECHA|CON AGUA VOLVIÓ A ESTAR BIEN.}}.",
+          "cierre": "SIN AGUA SE SECA; CON AGUA SE RECUPERA.",
+          "cierre_txt": "LA PLANTA ES UN SER VIVO Y NECESITA AGUA."
+         },
+         {
+          "nombre": "EL PERRO DE TOMI",
+          "inicio": "LEEMOS QUÉ HIZO EL PERRO.",
+          "texto": "TOMI Y SU PERRO {{CORRIERON EN LA PLAZA AL SOL|CON CALOR, EL CUERPO PIERDE AGUA.}}. AL VOLVER, EL PERRO {{TOMÓ MUCHA AGUA DE SU BEBEDERO|NECESITABA RECUPERAR EL AGUA.}}. POR ESO {{EL BEBEDERO TIENE QUE ESTAR SIEMPRE LLENO|LOS SERES VIVOS NECESITAN AGUA TODOS LOS DÍAS.}}.",
+          "cierre": "AGUA LIMPIA, SIEMPRE.",
+          "cierre_txt": "EL PERRO ES UN SER VIVO Y NECESITA AGUA."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "LEÉ EL CASO Y ELEGÍ.",
+        "items": [
+         {
+          "cons": "🪴 UNA PLANTA TIENE LAS HOJAS CAÍDAS Y EL SUELO DE LA MACETA ESTÁ SECO. ¿QUÉ HACEMOS?",
+          "ops": [
+           "LA REGAMOS UN POCO",
+           "LA PONEMOS EN EL PLACARD",
+           "LE SACAMOS LAS HOJAS"
+          ],
+          "bien": "¡SÍ! LE FALTA AGUA.",
+          "ayuda": "¿QUÉ LE FALTA A UNA PLANTA CON EL SUELO SECO?"
+         },
+         {
+          "cons": "🐱 ES VERANO Y HACE MUCHO CALOR. ¿QUÉ TIENE QUE TENER SIEMPRE EL GATO DE ANA?",
+          "ops": [
+           "AGUA LIMPIA EN SU PLATO",
+           "UNA MANTA GRUESA",
+           "UNA PELOTA NUEVA"
+          ],
+          "bien": "¡SÍ! CON CALOR NECESITA MÁS AGUA.",
+          "ayuda": "PENSÁ QUÉ NECESITA UN SER VIVO PARA VIVIR."
+         },
+         {
+          "cons": "🌿 TOMI DICE QUE LAS PLANTAS NO NECESITAN AGUA PORQUE NO TOMAN DE UN VASO. ¿TIENE RAZÓN?",
+          "ops": [
+           "NO: LA TOMAN DEL SUELO POR LAS RAÍCES",
+           "SÍ: LAS PLANTAS NO TOMAN AGUA",
+           "SÍ: SOLO NECESITAN LUZ"
+          ],
+          "bien": "¡SÍ! LAS RAÍCES TOMAN EL AGUA.",
+          "ayuda": "¿POR DÓNDE TOMA AGUA UNA PLANTA?"
+         },
+         {
+          "cons": "💧 ¿QUÉ SERES VIVOS NECESITAN AGUA?",
+          "ops": [
+           "TODOS: PLANTAS Y ANIMALES",
+           "SOLO LOS PECES",
+           "SOLO LAS PERSONAS"
+          ],
+          "bien": "¡SÍ! TODOS LOS SERES VIVOS.",
+          "ayuda": "¿UNA PLANTA SE SECA SIN AGUA?"
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LO QUE NECESITAN",
+      "definicion": "TODOS LOS SERES VIVOS NECESITAN AGUA, ALIMENTO, AIRE Y UN LUGAR.",
+      "ejemplo": "EL PERRO 🐶 TOMA AGUA, COME, RESPIRA Y TIENE SU CUCHA."
+     },
+     {
+      "concepto": "EL AGUA",
+      "definicion": "SIN AGUA, NINGÚN SER VIVO PUEDE VIVIR MUCHO TIEMPO.",
+      "ejemplo": "UNA PLANTA SIN AGUA 🪴 SE SECA."
+     },
+     {
+      "concepto": "CADA UNO A SU MANERA",
+      "definicion": "CADA SER VIVO CONSIGUE LO QUE NECESITA DE UNA FORMA DISTINTA.",
+      "ejemplo": "EL PEZ 🐟 RESPIRA EL AIRE QUE HAY EN EL AGUA."
+     }
     ]
    }
   },
@@ -482,54 +653,155 @@
     }
    ],
    "carpeta": [
-    "¿Dónde vive el pez?",
-    "¿Dónde crece el junco?",
-    "¿Quién está en el agua y en la orilla?"
+    "DIBUJÁ UNA LAGUNA CON SU AGUA 💧, SU ORILLA CON BARRO Y EL AIRE ARRIBA. DIBUJÁ UN PEZ 🐟 Y UN CARACOL 🐌 DONDE VIVE CADA UNO.",
+    "EN LA LAGUNA HAY: 🐟 PEZ, 💧 AGUA, 🌾 JUNCOS, 🟤 BARRO, 🐸 RANA. ESCRIBÍ CUÁLES SON HABITANTES.",
+    "EL PATO 🦆 NADA EN EL AGUA Y DESCANSA EN LA ORILLA. ¿EN QUÉ PARTES DE LA LAGUNA VIVE? ¿POR QUÉ USA LAS DOS?",
+    "SOFI DICE: «LOS JUNCOS 🌾 NO SON HABITANTES PORQUE SON PLANTAS». ¿TIENE RAZÓN? ¿POR QUÉ?"
    ],
    "respuestas_carpeta": [
     [
-     "AGUA",
-     "agua",
-     "Agua",
-     "EN EL AGUA",
-     "en el agua",
-     "En el agua"
+     "PEZ EN EL AGUA, CARACOL EN LA ORILLA"
     ],
     [
-     "ORILLA",
-     "orilla",
-     "Orilla",
-     "EN LA ORILLA",
-     "en la orilla",
-     "En la orilla"
+     "PEZ, JUNCOS Y RANA"
     ],
     [
-     "RANA",
-     "rana",
-     "Rana",
-     "LA RANA",
-     "la rana",
-     "La rana",
-     "PATO",
-     "pato",
-     "Pato",
-     "EL PATO",
-     "el pato",
-     "El pato"
+     "AGUA Y ORILLA"
+    ],
+    [
+     "NO"
     ]
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
-    "analizar"
+    "analizar",
+    "error"
    ],
    "soluciones": {
     "incompleto": "AGUA.",
     "solo": "Tu dibujo de la plaza.",
     "carpeta": [
-     "EN EL AGUA.",
-     "EN LA ORILLA.",
-     "LA RANA."
+     "EL PEZ VA ADENTRO DEL AGUA Y EL CARACOL, EN LA ORILLA.",
+     "SON HABITANTES EL PEZ, LOS JUNCOS Y LA RANA. EL AGUA Y EL BARRO NO: SON SERES INERTES.",
+     "USA EL AGUA Y LA ORILLA: EN EL AGUA NADA Y BUSCA COMIDA, Y EN LA ORILLA DESCANSA.",
+     "NO. LAS PLANTAS SON SERES VIVOS Y VIVEN EN LA LAGUNA: LOS JUNCOS TAMBIÉN SON HABITANTES."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LA LAGUNA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA LAGUNA ES UN AMBIENTE DE AGUA QUIETA, CON ORILLAS DE BARRO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "TIENE AGUA, ORILLA CON BARRO Y PLANTAS, Y AIRE ARRIBA.",
+         "EL PEZ VIVE EN EL AGUA Y EL CARACOL, EN LA ORILLA.",
+         "EL PATO Y LA RANA USAN EL AGUA Y LA ORILLA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "laguna",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "laguna_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "SUS HABITANTES",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UN HABITANTE ES UN SER VIVO QUE VIVE EN UN LUGAR."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LAS PLANTAS TAMBIÉN SON HABITANTES: LOS JUNCOS.",
+         "EL AGUA Y EL BARRO NO SON HABITANTES: SON SERES INERTES.",
+         "LOS HABITANTES NECESITAN LO QUE HAY EN SU AMBIENTE."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "habitantes",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿ES UN HABITANTE DE LA LAGUNA?",
+        "cajas": [
+         "✅ ES HABITANTE",
+         "❌ NO ES HABITANTE"
+        ],
+        "cuantos": 6,
+        "items": [
+         [
+          "🐟 PEZ",
+          0
+         ],
+         [
+          "🌾 JUNCOS",
+          0
+         ],
+         [
+          "🐸 RANA",
+          0
+         ],
+         [
+          "🦢 CISNE",
+          0
+         ],
+         [
+          "🐌 CARACOL",
+          0
+         ],
+         [
+          "💧 AGUA",
+          1
+         ],
+         [
+          "🟤 BARRO",
+          1
+         ],
+         [
+          "🪨 PIEDRAS",
+          1
+         ],
+         [
+          "💨 AIRE",
+          1
+         ]
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LA LAGUNA",
+      "definicion": "ES UN AMBIENTE CON AGUA QUIETA, ORILLA DE BARRO Y AIRE ARRIBA.",
+      "ejemplo": "EL CARACOL 🐌 VIVE EN LA ORILLA."
+     },
+     {
+      "concepto": "HABITANTE",
+      "definicion": "ES UN SER VIVO QUE VIVE EN UN LUGAR, ANIMAL O PLANTA.",
+      "ejemplo": "LOS JUNCOS 🌾 SON HABITANTES DE LA LAGUNA."
+     },
+     {
+      "concepto": "NO SON HABITANTES",
+      "definicion": "EL AGUA Y EL BARRO SON SERES INERTES DEL AMBIENTE.",
+      "ejemplo": "EL PEZ 🐟 NECESITA EL AGUA 💧."
+     }
     ]
    }
   },
@@ -661,57 +933,152 @@
     }
    ],
    "carpeta": [
-    "¿Cuáles son seres vivos?",
-    "¿Cuáles son inertes?",
-    "Sofi dice que el agua del río está viva porque se mueve. ¿Está bien?"
+    "ARMÁ DOS LISTAS: SERES VIVOS Y SERES INERTES. USÁ ESTOS: 🐣 POLLITO, 💧 AGUA, 🌳 ÁRBOL, 🪨 PIEDRA, 🐛 GUSANO, 💨 AIRE.",
+    "DIBUJÁ CÓMO CRECE UNA GALLINA 🐔: DEL HUEVO 🥚 AL POLLITO 🐣 Y DESPUÉS A LA GALLINA ADULTA.",
+    "EL PEZ 🐟 VIVE EN EL AGUA 💧. ¿CUÁL DE LOS DOS ES UN SER VIVO? ¿PARA QUÉ NECESITA EL PEZ EL AGUA?",
+    "SOFI DICE: «EL AGUA DEL RÍO 🌊 ESTÁ VIVA PORQUE SE MUEVE». ¿TIENE RAZÓN? ¿POR QUÉ?"
    ],
    "respuestas_carpeta": [
     [
-     "RANA Y PATO",
-     "rana y pato",
-     "Rana y pato",
-     "LA RANA Y EL PATO",
-     "la rana y el pato",
-     "La rana y el pato",
-     "PATO Y RANA",
-     "pato y rana",
-     "Pato y rana"
+     "VIVOS Y INERTES"
     ],
     [
-     "AGUA Y SUELO",
-     "agua y suelo",
-     "Agua y suelo",
-     "EL AGUA Y EL SUELO",
-     "el agua y el suelo",
-     "El agua y el suelo",
-     "SUELO Y AGUA",
-     "suelo y agua",
-     "Suelo y agua"
+     "HUEVO, POLLITO, GALLINA"
     ],
     [
-     "NO",
-     "no",
-     "No",
-     "NO, ES INERTE",
-     "no, es inerte",
-     "No, es inerte",
-     "NO ES INERTE",
-     "no es inerte",
-     "No es inerte"
+     "EL PEZ"
+    ],
+    [
+     "NO"
     ]
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "soluciones": {
     "incompleto": "INERTE.",
     "solo": "La planta es viva; el suelo y el agua, inertes.",
     "carpeta": [
-     "RANA Y PATO.",
-     "AGUA Y SUELO.",
-     "NO: ES INERTE."
+     "SERES VIVOS: POLLITO, ÁRBOL Y GUSANO. SERES INERTES: AGUA, PIEDRA Y AIRE.",
+     "HUEVO, POLLITO, POLLO Y GALLINA: NACE Y CRECE PORQUE ES UN SER VIVO.",
+     "EL PEZ ES UN SER VIVO Y EL AGUA ES UN SER INERTE. EL PEZ NECESITA EL AGUA PARA NADAR Y PARA RESPIRAR.",
+     "NO. EL AGUA SE MUEVE, PERO NO NACE NI CRECE: ES UN SER INERTE. MOVERSE NO ALCANZA PARA ESTAR VIVO."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LOS SERES VIVOS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UN SER VIVO NACE, CRECE, SE ALIMENTA Y TIENE CRÍAS O SEMILLAS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LOS ANIMALES, LAS PLANTAS Y LAS PERSONAS SON SERES VIVOS.",
+         "LA GALLINA NACE DE UN HUEVO Y CRECE HASTA SER ADULTA.",
+         "VOS TAMBIÉN SOS UN SER VIVO: NACISTE Y ESTÁS CRECIENDO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "crecer",
+       "p": {
+        "ser": "gallina"
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "LEÉ Y ELEGÍ.",
+        "items": [
+         {
+          "cons": "🐣 EL POLLITO NACE DE UN HUEVO, COME Y CRECE. ¿QUÉ ES?",
+          "ops": [
+           "UN SER VIVO",
+           "UN SER INERTE"
+          ],
+          "bien": "¡SÍ! NACE Y CRECE.",
+          "ayuda": "¿NACE? ¿CRECE?"
+         },
+         {
+          "cons": "🌱 LA PLANTA DE POROTO SALE DE UNA SEMILLA Y CRECE. ¿ES UN SER VIVO?",
+          "ops": [
+           "SÍ: NACE Y CRECE",
+           "NO: NO CAMINA"
+          ],
+          "bien": "¡SÍ! LAS PLANTAS SON SERES VIVOS.",
+          "ayuda": "NO HACE FALTA CAMINAR PARA ESTAR VIVO."
+         },
+         {
+          "cons": "🌳 SOFI DICE QUE EL ÁRBOL NO ESTÁ VIVO PORQUE NO CAMINA. ¿TIENE RAZÓN?",
+          "ops": [
+           "NO: NACE, CRECE Y SE ALIMENTA",
+           "SÍ: LOS SERES VIVOS CAMINAN"
+          ],
+          "bien": "¡SÍ! EL ÁRBOL ES UN SER VIVO.",
+          "ayuda": "PENSÁ: ¿EL ÁRBOL NACE Y CRECE?"
+         },
+         {
+          "cons": "❓ ¿QUÉ HACEN TODOS LOS SERES VIVOS?",
+          "ops": [
+           "NACEN, CRECEN Y SE ALIMENTAN",
+           "VUELAN, NADAN Y SALTAN"
+          ],
+          "bien": "¡SÍ! ESO HACEN TODOS.",
+          "ayuda": "¿UN ÁRBOL VUELA?"
+         }
+        ]
+       }
+      }
+     },
+     {
+      "titulo": "LOS SERES INERTES DEL AMBIENTE",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LOS SERES INERTES SON PARTES DEL AMBIENTE QUE NO NACEN NI CRECEN."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL AGUA, EL SUELO, EL AIRE, LA LUZ Y LA TEMPERATURA SON INERTES.",
+         "MOVERSE NO ALCANZA: EL AGUA DEL RÍO SE MUEVE Y ES INERTE.",
+         "LOS SERES VIVOS NECESITAN A LOS INERTES PARA VIVIR."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "vivo_inerte",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "vivo_inerte_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "SER VIVO",
+      "definicion": "NACE, CRECE, SE ALIMENTA Y TIENE CRÍAS O SEMILLAS.",
+      "ejemplo": "EL POLLITO 🐣 NACE DE UN HUEVO Y CRECE."
+     },
+     {
+      "concepto": "SER INERTE",
+      "definicion": "ES UNA PARTE DEL AMBIENTE QUE NO NACE NI CRECE.",
+      "ejemplo": "EL AGUA 💧, EL SUELO Y EL AIRE 💨."
+     },
+     {
+      "concepto": "SE NECESITAN",
+      "definicion": "LOS SERES VIVOS NECESITAN A LOS SERES INERTES PARA VIVIR.",
+      "ejemplo": "EL PEZ 🐟 NECESITA EL AGUA PARA NADAR Y RESPIRAR."
+     }
     ]
    }
   }
@@ -719,196 +1086,437 @@
  "act": {
   "1": [
    {
-    "t": "multiple_choice",
-    "p": "¿DÓNDE VIVE LA BALLENA?",
-    "o": [
-     "EN EL AGUA",
-     "EN LA TIERRA",
-     "EN UN ÁRBOL"
-    ],
-    "r": {
-     "correcta": "EN EL AGUA"
+    "t": "classify",
+    "p": "[[esquema]] ¿DÓNDE VIVE CADA ANIMAL?",
+    "o": {
+     "elementos": [
+      "🐄 VACA",
+      "🐟 PEZ",
+      "🐸 RANA",
+      "🐴 CABALLO",
+      "🐙 PULPO",
+      "🐊 YACARÉ"
+     ],
+     "categorias": [
+      "TIERRA",
+      "AGUA",
+      "LOS DOS"
+     ]
     },
-    "e": "VIVE EN EL MAR.",
+    "r": {
+     "categorias": {
+      "🐄 VACA": "TIERRA",
+      "🐟 PEZ": "AGUA",
+      "🐸 RANA": "LOS DOS",
+      "🐴 CABALLO": "TIERRA",
+      "🐙 PULPO": "AGUA",
+      "🐊 YACARÉ": "LOS DOS"
+     }
+    },
+    "e": "VACA Y CABALLO: TIERRA. PEZ Y PULPO: AGUA. RANA Y YACARÉ: LOS DOS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA ANIMAL CON EL LUGAR DONDE VIVE.",
+    "o": {
+     "izquierda": [
+      "🐳 BALLENA",
+      "🐜 HORMIGA",
+      "🦫 CARPINCHO"
+     ],
+     "derecha": [
+      "EN EL MAR",
+      "EN SU HORMIGUERO, BAJO EL SUELO",
+      "EN LA ORILLA Y EN EL AGUA"
+     ]
+    },
+    "r": {
+     "pares": {
+      "🐳 BALLENA": "EN EL MAR",
+      "🐜 HORMIGA": "EN SU HORMIGUERO, BAJO EL SUELO",
+      "🦫 CARPINCHO": "EN LA ORILLA Y EN EL AGUA"
+     }
+    },
+    "e": "BALLENA: MAR. HORMIGA: HORMIGUERO. CARPINCHO: ORILLA Y AGUA.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ ES UN AMBIENTE?",
+    "p": "[[comparar]] DOS CHICOS EXPLICAN DÓNDE VIVE LA PALOMA. ¿QUIÉN TIENE RAZÓN?",
     "o": [
-     "EL LUGAR DONDE VIVE",
-     "LO QUE COME",
-     "CÓMO SE MUEVE"
+     "ANA: VUELA POR EL AIRE Y HACE SU NIDO EN LOS ÁRBOLES",
+     "JUAN: VIVE SIEMPRE EN EL AIRE Y NUNCA SE POSA"
     ],
     "r": {
-     "correcta": "EL LUGAR DONDE VIVE"
+     "correcta": "ANA: VUELA POR EL AIRE Y HACE SU NIDO EN LOS ÁRBOLES"
     },
-    "e": "COMO EL MAR O EL CAMPO.",
-    "n": "recordar"
+    "e": "LOS QUE VUELAN DESCANSAN EN LA TIERRA.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LUCAS ANOTÓ DÓNDE VIVE CADA ANIMAL. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "LA VACA VIVE EN LA TIERRA",
+      "EL PEZ VIVE EN EL AGUA",
+      "EL PULPO VIVE EN LA TIERRA",
+      "LA RANA VIVE EN LOS DOS"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "EL PULPO VIVE EN EL AGUA, EN EL FONDO DEL MAR.",
+    "n": "error"
    }
   ],
   "2": [
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ NECESITAN TODOS LOS SERES VIVOS?",
+    "t": "multi_select",
+    "p": "TOCÁ LO QUE NECESITAN TODOS LOS SERES VIVOS.",
     "o": [
      "AGUA",
-     "UNA PELOTA",
-     "UN AUTO"
+     "ALIMENTO",
+     "AIRE",
+     "UN LUGAR",
+     "JUGUETES"
     ],
     "r": {
-     "correcta": "AGUA"
+     "correctas": [
+      "AGUA",
+      "ALIMENTO",
+      "AIRE",
+      "UN LUGAR"
+     ]
     },
-    "e": "TODOS NECESITAN AGUA.",
-    "n": "recordar"
+    "e": "AGUA, ALIMENTO, AIRE Y UN LUGAR.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] UNÍ CADA PROBLEMA CON LO QUE LE FALTA AL SER VIVO.",
+    "o": {
+     "izquierda": [
+      "LA PLANTA TIENE EL SUELO SECO",
+      "EL HÁMSTER TIENE EL PLATO VACÍO",
+      "EL BICHO ESTÁ EN UN FRASCO CERRADO",
+      "EL PERRO SE MOJA CUANDO LLUEVE"
+     ],
+     "derecha": [
+      "AGUA",
+      "ALIMENTO",
+      "AIRE",
+      "UN LUGAR"
+     ]
+    },
+    "r": {
+     "pares": {
+      "LA PLANTA TIENE EL SUELO SECO": "AGUA",
+      "EL HÁMSTER TIENE EL PLATO VACÍO": "ALIMENTO",
+      "EL BICHO ESTÁ EN UN FRASCO CERRADO": "AIRE",
+      "EL PERRO SE MOJA CUANDO LLUEVE": "UN LUGAR"
+     }
+    },
+    "e": "SUELO SECO: AGUA. PLATO VACÍO: ALIMENTO. FRASCO CERRADO: AIRE. LLUVIA: UN LUGAR.",
+    "n": "analizar"
    },
    {
     "t": "multiple_choice",
-    "p": "UN PERRO TIENE COMIDA PERO NO AGUA. ¿QUÉ LE FALTA PARA VIVIR?",
+    "p": "[[comparar]] SOFI Y TOMI CUIDAN UNA PLANTA. ¿QUIÉN LA CUIDA BIEN?",
     "o": [
-     "AGUA",
-     "UN JUGUETE",
-     "NADA"
+     "SOFI: LA RIEGA UN POCO Y LA PONE CERCA DE LA VENTANA",
+     "TOMI: LA GUARDA EN EL PLACARD Y NO LA RIEGA"
     ],
     "r": {
-     "correcta": "AGUA"
+     "correcta": "SOFI: LA RIEGA UN POCO Y LA PONE CERCA DE LA VENTANA"
     },
-    "e": "TAMBIÉN NECESITA AGUA.",
+    "e": "LA PLANTA NECESITA AGUA Y LUZ.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "UN PEZ VIVE EN UNA PECERA. ¿DE DÓNDE SACA EL AIRE QUE NECESITA PARA RESPIRAR?",
+    "o": [
+     "DEL AGUA DE LA PECERA",
+     "DE LAS PIEDRITAS DEL FONDO",
+     "NO NECESITA AIRE"
+    ],
+    "r": {
+     "correcta": "DEL AGUA DE LA PECERA"
+    },
+    "e": "EL PEZ RESPIRA EL AIRE QUE HAY ADENTRO DEL AGUA.",
     "n": "analizar"
    }
   ],
   "3": [
    {
-    "t": "short_answer",
-    "p": "NOMBRÁ UN HABITANTE DE LA LAGUNA.",
-    "o": {},
-    "r": {
-     "acepta": [
-      "PATO",
-      "pato",
-      "Pato",
-      "PEZ",
-      "pez",
-      "Pez",
-      "RANA",
-      "rana",
-      "Rana",
-      "JUNCO",
-      "junco",
-      "Junco",
-      "JUNCOS",
-      "juncos",
-      "Juncos"
+    "t": "classify",
+    "p": "[[esquema]] ¿EN QUÉ PARTE DE LA LAGUNA ESTÁ CADA UNO?",
+    "o": {
+     "elementos": [
+      "🐟 PEZ",
+      "🦢 CISNE",
+      "🐌 CARACOL",
+      "🌾 JUNCOS",
+      "🦋 MARIPOSA"
+     ],
+     "categorias": [
+      "AGUA",
+      "ORILLA",
+      "AIRE"
      ]
     },
-    "e": "PATO, PEZ, RANA O JUNCO.",
+    "r": {
+     "categorias": {
+      "🐟 PEZ": "AGUA",
+      "🦢 CISNE": "AGUA",
+      "🐌 CARACOL": "ORILLA",
+      "🌾 JUNCOS": "ORILLA",
+      "🦋 MARIPOSA": "AIRE"
+     }
+    },
+    "e": "PEZ Y CISNE: AGUA. CARACOL Y JUNCOS: ORILLA. MARIPOSA: AIRE.",
     "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "EN LA LAGUNA, ¿CUÁL NO ES UN HABITANTE?",
+    "t": "multi_select",
+    "p": "TOCÁ LOS HABITANTES DE LA LAGUNA.",
     "o": [
-     "EL BARRO",
-     "EL PATO",
-     "EL JUNCO"
+     "🐸 RANA",
+     "💧 AGUA",
+     "🌾 JUNCOS",
+     "🟤 BARRO",
+     "🐟 PEZ"
     ],
     "r": {
-     "correcta": "EL BARRO"
+     "correctas": [
+      "🐸 RANA",
+      "🌾 JUNCOS",
+      "🐟 PEZ"
+     ]
     },
-    "e": "EL BARRO NO ES UN SER VIVO.",
+    "e": "LOS HABITANTES SON SERES VIVOS: RANA, JUNCOS Y PEZ.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] EMA ESCRIBIÓ SOBRE LA LAGUNA. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EL PEZ NADA EN EL AGUA",
+      "LOS JUNCOS CRECEN EN LA ORILLA",
+      "EL BARRO ES UN HABITANTE",
+      "EL PATO NADA Y DESCANSA EN LA ORILLA"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "EL BARRO ES UN SER INERTE: NO ES UN HABITANTE.",
+    "n": "error"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA HABITANTE CON LO QUE NECESITA DE LA LAGUNA.",
+    "o": {
+     "izquierda": [
+      "🐟 PEZ",
+      "🌾 JUNCOS",
+      "🐌 CARACOL"
+     ],
+     "derecha": [
+      "EL AGUA PARA NADAR",
+      "EL BARRO PARA SUS RAÍCES",
+      "LA ORILLA HÚMEDA PARA ARRASTRARSE"
+     ]
+    },
+    "r": {
+     "pares": {
+      "🐟 PEZ": "EL AGUA PARA NADAR",
+      "🌾 JUNCOS": "EL BARRO PARA SUS RAÍCES",
+      "🐌 CARACOL": "LA ORILLA HÚMEDA PARA ARRASTRARSE"
+     }
+    },
+    "e": "CADA HABITANTE NECESITA ALGO DE SU AMBIENTE.",
     "n": "analizar"
    }
   ],
   "4": [
    {
-    "t": "multiple_choice",
-    "p": "¿CUÁL ES UN SER VIVO?",
+    "t": "classify",
+    "p": "[[esquema]] ¿SER VIVO O SER INERTE?",
+    "o": {
+     "elementos": [
+      "🐣 POLLITO",
+      "💧 AGUA",
+      "🌻 GIRASOL",
+      "🪨 PIEDRA",
+      "🍄 HONGO",
+      "💨 AIRE"
+     ],
+     "categorias": [
+      "SER VIVO",
+      "SER INERTE"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🐣 POLLITO": "SER VIVO",
+      "💧 AGUA": "SER INERTE",
+      "🌻 GIRASOL": "SER VIVO",
+      "🪨 PIEDRA": "SER INERTE",
+      "🍄 HONGO": "SER VIVO",
+      "💨 AIRE": "SER INERTE"
+     }
+    },
+    "e": "POLLITO, GIRASOL Y HONGO SON SERES VIVOS; AGUA, PIEDRA Y AIRE, SERES INERTES.",
+    "n": "aplicar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ CÓMO NACE Y CRECE LA GALLINA.",
     "o": [
-     "EL ÁRBOL",
-     "EL AGUA",
-     "EL SUELO"
+     "POLLO",
+     "HUEVO",
+     "GALLINA",
+     "POLLITO"
     ],
     "r": {
-     "correcta": "EL ÁRBOL"
+     "orden": [
+      "HUEVO",
+      "POLLITO",
+      "POLLO",
+      "GALLINA"
+     ]
     },
-    "e": "NACE Y CRECE.",
+    "e": "HUEVO, POLLITO, POLLO Y GALLINA.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "TOMI DICE QUE LA PLANTA NO ESTÁ VIVA PORQUE NO CAMINA. ¿TIENE RAZÓN?",
+    "p": "SOFI DICE QUE EL AGUA DEL RÍO ESTÁ VIVA PORQUE SE MUEVE. ¿QUÉ LE DIRÍAS?",
     "o": [
-     "NO: NACE Y CRECE",
-     "SÍ: NO CAMINA",
-     "SÍ: ES VERDE"
+     "NO: NO NACE NI CRECE, ES INERTE",
+     "SÍ: TODO LO QUE SE MUEVE ESTÁ VIVO",
+     "SÍ: EL AGUA CRECE CUANDO LLUEVE"
     ],
     "r": {
-     "correcta": "NO: NACE Y CRECE"
+     "correcta": "NO: NO NACE NI CRECE, ES INERTE"
     },
-    "e": "LAS PLANTAS ESTÁN VIVAS.",
+    "e": "MOVERSE NO ALCANZA PARA ESTAR VIVO.",
     "n": "error"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] COMPLETÁ LO QUE HACE UN SER VIVO: NACE → ___ → SE ALIMENTA → TIENE CRÍAS O SEMILLAS",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "CRECE",
+       "crece",
+       "Crece",
+       "CRECER",
+       "crecer",
+       "Crecer"
+      ]
+     ]
+    },
+    "e": "NACE, CRECE, SE ALIMENTA Y TIENE CRÍAS O SEMILLAS.",
+    "n": "aplicar"
    }
   ],
   "5": [
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿DÓNDE VIVE EL PEZ?",
+    "p": "[[escape]] NACE EN EL AGUA, DESPUÉS SALTA POR LA ORILLA Y VIVE EN LOS DOS LUGARES. ¿QUIÉN ES?",
     "o": [
-     "AGUA",
-     "TIERRA",
-     "AIRE"
+     "🐸 RANA",
+     "🐟 PEZ",
+     "🐄 VACA"
     ],
     "r": {
-     "correcta": "AGUA"
+     "correcta": "🐸 RANA"
     },
-    "e": "EN EL AGUA.",
-    "tiempo": 30,
-    "n": "recordar"
+    "e": "LA RANA VIVE EN EL AGUA Y EN LA TIERRA.",
+    "n": "analizar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CUÁL ES INERTE?",
-    "o": [
-     "AGUA",
-     "GATO",
-     "FLOR"
-    ],
+    "t": "fill_blank",
+    "p": "[[crucigrama:3,0,h,8;2,0,v,6;0,4,v,4;3,3,v,6]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) EL LUGAR DONDE VIVE UN SER VIVO 🏞️ ___ 2) AMBIENTE DE AGUA QUIETA CON ORILLA DE BARRO ___ 3) LO NECESITAN TODOS PARA RESPIRAR 💨 ___ 4) NO NACE NI CRECE, COMO LA PIEDRA 🪨 ___",
+    "o": [],
     "r": {
-     "correcta": "AGUA"
+     "huecos": [
+      [
+       "AMBIENTE",
+       "ambiente"
+      ],
+      [
+       "LAGUNA",
+       "laguna"
+      ],
+      [
+       "AIRE",
+       "aire"
+      ],
+      [
+       "INERTE",
+       "inerte"
+      ]
+     ]
     },
-    "e": "NO NACE NI CRECE.",
-    "tiempo": 30,
-    "n": "aplicar"
+    "e": "AMBIENTE, LAGUNA, AIRE E INERTE.",
+    "n": "recordar"
    },
    {
     "t": "short_answer",
-    "p": "RELÁMPAGO. ¿QUÉ NECESITA UNA PLANTA PARA NO SECARSE?",
+    "p": "[[armar:HABITANTE:🐟]] EL PEZ ES UN SER VIVO QUE VIVE EN LA LAGUNA. ARMÁ LA PALABRA QUE LO NOMBRA.",
     "o": {},
     "r": {
      "acepta": [
-      "AGUA",
-      "agua",
-      "Agua"
+      "HABITANTE",
+      "habitante",
+      "Habitante",
+      "UN HABITANTE",
+      "un habitante",
+      "Un habitante"
      ]
     },
-    "e": "AGUA.",
-    "tiempo": 30,
+    "e": "ES UN HABITANTE DE LA LAGUNA.",
     "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿QUIÉN VIVE EN EL AGUA Y EN LA TIERRA?",
-    "o": [
-     "RANA",
-     "VACA",
-     "PEZ"
-    ],
-    "r": {
-     "correcta": "RANA"
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA SER VIVO CON SU AMBIENTE.",
+    "o": {
+     "izquierda": [
+      "🐳 BALLENA",
+      "🐄 VACA",
+      "🐸 RANA"
+     ],
+     "derecha": [
+      "AGUA",
+      "TIERRA",
+      "AGUA Y TIERRA"
+     ]
     },
-    "e": "LA RANA.",
-    "tiempo": 30,
-    "n": "recordar"
+    "r": {
+     "pares": {
+      "🐳 BALLENA": "AGUA",
+      "🐄 VACA": "TIERRA",
+      "🐸 RANA": "AGUA Y TIERRA"
+     }
+    },
+    "e": "BALLENA: AGUA. VACA: TIERRA. RANA: LOS DOS.",
+    "n": "aplicar"
    }
   ]
  },
@@ -917,36 +1525,50 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "¿DÓNDE VIVE EL PULPO?",
+    "p": "¿QUÉ ES UN AMBIENTE?",
     "o": [
-     "EN EL MAR",
-     "EN EL CAMPO",
-     "EN UN NIDO"
+     "EL LUGAR DONDE VIVE UN SER VIVO",
+     "UN ANIMAL QUE VIVE EN EL AGUA",
+     "LA COMIDA DE UN SER VIVO"
     ],
     "r": {
-     "correcta": "EN EL MAR"
+     "correcta": "EL LUGAR DONDE VIVE UN SER VIVO"
     },
-    "e": "AMBIENTE DE AGUA.",
-    "n": "aplicar"
+    "e": "EL AMBIENTE ES EL LUGAR DONDE VIVE.",
+    "n": "recordar"
    }
   ],
   [
    1,
    {
-    "t": "short_answer",
-    "p": "¿DÓNDE VIVE LA VACA? ¿EN LA TIERRA O EN EL AGUA?",
-    "o": {},
-    "r": {
-     "acepta": [
+    "t": "classify",
+    "p": "¿DÓNDE VIVE CADA ANIMAL?",
+    "o": {
+     "elementos": [
+      "🐳 BALLENA",
+      "🐴 CABALLO",
+      "🐊 YACARÉ",
+      "🐙 PULPO",
+      "🐄 VACA",
+      "🐸 RANA"
+     ],
+     "categorias": [
       "TIERRA",
-      "tierra",
-      "Tierra",
-      "EN LA TIERRA",
-      "en la tierra",
-      "En la tierra"
+      "AGUA",
+      "LOS DOS"
      ]
     },
-    "e": "EN LA TIERRA.",
+    "r": {
+     "categorias": {
+      "🐳 BALLENA": "AGUA",
+      "🐴 CABALLO": "TIERRA",
+      "🐊 YACARÉ": "LOS DOS",
+      "🐙 PULPO": "AGUA",
+      "🐄 VACA": "TIERRA",
+      "🐸 RANA": "LOS DOS"
+     }
+    },
+    "e": "BALLENA Y PULPO: AGUA. CABALLO Y VACA: TIERRA. YACARÉ Y RANA: LOS DOS.",
     "n": "aplicar"
    }
   ],
@@ -954,16 +1576,57 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "SOFI DICE QUE LA RANA SOLO VIVE EN EL AGUA. ¿QUÉ LE FALTÓ?",
+    "p": "LOS PÁJAROS VUELAN. ¿DÓNDE HACEN SU NIDO?",
     "o": [
-     "TAMBIÉN VIVE EN LA TIERRA",
-     "TAMBIÉN VUELA",
-     "NADA"
+     "EN LOS ÁRBOLES",
+     "EN EL AIRE",
+     "EN EL FONDO DEL MAR"
     ],
     "r": {
-     "correcta": "TAMBIÉN VIVE EN LA TIERRA"
+     "correcta": "EN LOS ÁRBOLES"
     },
-    "e": "VIVE EN LOS DOS.",
+    "e": "DESCANSAN Y HACEN EL NIDO EN LA TIERRA.",
+    "n": "recordar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multi_select",
+    "p": "TOCÁ LO QUE NECESITA UN PERRO PARA VIVIR.",
+    "o": [
+     "AGUA",
+     "ALIMENTO",
+     "AIRE",
+     "UN LUGAR",
+     "UN CELULAR"
+    ],
+    "r": {
+     "correctas": [
+      "AGUA",
+      "ALIMENTO",
+      "AIRE",
+      "UN LUGAR"
+     ]
+    },
+    "e": "AGUA, ALIMENTO, AIRE Y UN LUGAR.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE LAS PLANTAS NO NECESITAN AGUA. ¿QUÉ LE DIRÍAS?",
+    "o": [
+     "NO: LA TOMAN DEL SUELO POR LAS RAÍCES",
+     "SÍ: SOLO NECESITAN LUZ",
+     "SÍ: LAS PLANTAS NO TOMAN NADA"
+    ],
+    "r": {
+     "correcta": "NO: LA TOMAN DEL SUELO POR LAS RAÍCES"
+    },
+    "e": "TODOS LOS SERES VIVOS NECESITAN AGUA.",
     "n": "error"
    }
   ],
@@ -971,94 +1634,17 @@
    2,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ NECESITAN LOS SERES VIVOS?",
+    "p": "EL HÁMSTER TIENE AGUA, AIRE Y SU CASITA, PERO EL PLATO VACÍO. ¿QUÉ LE FALTA?",
     "o": [
-     "AGUA, ALIMENTO Y AIRE",
-     "JUGUETES Y PELOTAS",
-     "SOLO RUIDO Y LUZ"
+     "ALIMENTO",
+     "UN LUGAR",
+     "AIRE"
     ],
     "r": {
-     "correcta": "AGUA, ALIMENTO Y AIRE"
+     "correcta": "ALIMENTO"
     },
-    "e": "LAS CUATRO COSAS.",
-    "n": "recordar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "¿POR QUÉ SE SECÓ LA PLANTA?",
-    "o": [
-     "LE FALTÓ AGUA",
-     "TUVO MUCHA AGUA",
-     "TUVO AIRE"
-    ],
-    "r": {
-     "correcta": "LE FALTÓ AGUA"
-    },
-    "e": "SIN AGUA SE SECA.",
+    "e": "LE FALTA COMIDA.",
     "n": "analizar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "short_answer",
-    "p": "COMPLETÁ: TODOS LOS SERES VIVOS NECESITAN ___",
-    "o": {},
-    "r": {
-     "acepta": [
-      "AGUA",
-      "agua",
-      "Agua",
-      "ALIMENTO",
-      "alimento",
-      "Alimento",
-      "AIRE",
-      "aire",
-      "Aire",
-      "COMIDA",
-      "comida",
-      "Comida"
-     ]
-    },
-    "e": "AGUA, ALIMENTO Y AIRE.",
-    "n": "recordar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "¿QUIÉN VIVE EN LA LAGUNA?",
-    "o": [
-     "EL PATO",
-     "EL CAMELLO",
-     "EL OSO POLAR"
-    ],
-    "r": {
-     "correcta": "EL PATO"
-    },
-    "e": "NADA EN LA LAGUNA.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "LOS JUNCOS SON…",
-    "o": [
-     "PLANTAS DE LA ORILLA",
-     "PECES",
-     "PIEDRAS"
-    ],
-    "r": {
-     "correcta": "PLANTAS DE LA ORILLA"
-    },
-    "e": "CRECEN EN LA ORILLA.",
-    "n": "recordar"
    }
   ],
   [
@@ -1067,14 +1653,104 @@
     "t": "multiple_choice",
     "p": "¿QUÉ ES UN HABITANTE?",
     "o": [
-     "UN SER VIVO DE UN LUGAR",
-     "UNA PIEDRA DEL LUGAR",
-     "EL AGUA DEL LUGAR"
+     "UN SER VIVO QUE VIVE EN UN LUGAR",
+     "EL AGUA DE UNA LAGUNA",
+     "EL BARRO DE LA ORILLA"
     ],
     "r": {
-     "correcta": "UN SER VIVO DE UN LUGAR"
+     "correcta": "UN SER VIVO QUE VIVE EN UN LUGAR"
     },
-    "e": "COMO EL PATO EN LA LAGUNA.",
+    "e": "LOS HABITANTES SON SERES VIVOS.",
+    "n": "recordar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "short_answer",
+    "p": "EN LA LAGUNA HAY UN PEZ, AGUA Y BARRO. ¿CUÁL DE LOS TRES ES UN HABITANTE?",
+    "o": {},
+    "r": {
+     "acepta": [
+      "PEZ",
+      "pez",
+      "Pez",
+      "EL PEZ",
+      "el pez",
+      "El pez",
+      "UN PEZ",
+      "un pez",
+      "Un pez"
+     ]
+    },
+    "e": "EL PEZ: ES UN SER VIVO.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "SOFI DICE QUE LOS JUNCOS NO SON HABITANTES PORQUE SON PLANTAS. ¿TIENE RAZÓN?",
+    "o": [
+     "NO: LAS PLANTAS TAMBIÉN SON HABITANTES",
+     "SÍ: SOLO LOS ANIMALES SON HABITANTES",
+     "SÍ: LOS JUNCOS SON INERTES"
+    ],
+    "r": {
+     "correcta": "NO: LAS PLANTAS TAMBIÉN SON HABITANTES"
+    },
+    "e": "LOS JUNCOS SON SERES VIVOS DE LA LAGUNA.",
+    "n": "error"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "classify",
+    "p": "¿SER VIVO O SER INERTE?",
+    "o": {
+     "elementos": [
+      "🌳 ÁRBOL",
+      "🪨 PIEDRA",
+      "🐛 GUSANO",
+      "💧 AGUA",
+      "🐟 PEZ",
+      "💨 AIRE"
+     ],
+     "categorias": [
+      "SER VIVO",
+      "SER INERTE"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🌳 ÁRBOL": "SER VIVO",
+      "🪨 PIEDRA": "SER INERTE",
+      "🐛 GUSANO": "SER VIVO",
+      "💧 AGUA": "SER INERTE",
+      "🐟 PEZ": "SER VIVO",
+      "💨 AIRE": "SER INERTE"
+     }
+    },
+    "e": "ÁRBOL, GUSANO Y PEZ: SERES VIVOS. PIEDRA, AGUA Y AIRE: SERES INERTES.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "¿QUÉ HACE UN SER VIVO?",
+    "o": [
+     "NACE, CRECE Y SE ALIMENTA",
+     "SE MUEVE SIN NACER",
+     "SE QUEDA SIEMPRE IGUAL"
+    ],
+    "r": {
+     "correcta": "NACE, CRECE Y SE ALIMENTA"
+    },
+    "e": "ESO HACEN TODOS LOS SERES VIVOS.",
     "n": "recordar"
    }
   ],
@@ -1082,109 +1758,42 @@
    4,
    {
     "t": "ordering",
-    "p": "ORDENÁ LA VIDA DE UNA PLANTA.",
+    "p": "ORDENÁ CÓMO NACE Y CRECE LA GALLINA.",
     "o": [
-     "CRECE",
-     "NACE",
-     "DA SEMILLAS"
+     "GALLINA",
+     "HUEVO",
+     "POLLITO"
     ],
     "r": {
      "orden": [
-      "NACE",
-      "CRECE",
-      "DA SEMILLAS"
+      "HUEVO",
+      "POLLITO",
+      "GALLINA"
      ]
     },
-    "e": "NACE, CRECE, DA SEMILLAS.",
+    "e": "HUEVO, POLLITO Y GALLINA.",
     "n": "aplicar"
    }
   ],
   [
    4,
    {
-    "t": "multiple_choice",
-    "p": "¿CUÁL ES INERTE?",
-    "o": [
-     "EL SUELO",
-     "EL GATO",
-     "EL ÁRBOL"
-    ],
-    "r": {
-     "correcta": "EL SUELO"
-    },
-    "e": "NO NACE NI CRECE.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "multiple_choice",
-    "p": "EL AGUA DEL RÍO SE MUEVE. ¿ESTÁ VIVA?",
-    "o": [
-     "NO: ES INERTE",
-     "SÍ: SE MUEVE",
-     "SÍ: HACE RUIDO"
-    ],
-    "r": {
-     "correcta": "NO: ES INERTE"
-    },
-    "e": "MOVERSE NO ALCANZA.",
-    "n": "error"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "short_answer",
-    "p": "NOMBRÁ ALGO INERTE QUE NECESITA UNA PLANTA.",
+    "t": "fill_blank",
+    "p": "COMPLETÁ: EL AGUA, EL AIRE Y EL SUELO SON SERES ___.",
     "o": {},
     "r": {
-     "acepta": [
-      "AGUA",
-      "agua",
-      "Agua",
-      "EL AGUA",
-      "el agua",
-      "El agua",
-      "SUELO",
-      "suelo",
-      "Suelo",
-      "EL SUELO",
-      "el suelo",
-      "El suelo",
-      "TIERRA",
-      "tierra",
-      "Tierra",
-      "LA TIERRA",
-      "la tierra",
-      "La tierra",
-      "AIRE",
-      "aire",
-      "Aire",
-      "EL AIRE",
-      "el aire",
-      "El aire",
-      "LUZ",
-      "luz",
-      "Luz",
-      "LA LUZ",
-      "la luz",
-      "La luz",
-      "SOL",
-      "sol",
-      "Sol",
-      "EL SOL",
-      "el sol",
-      "El sol",
-      "LUZ DEL SOL",
-      "luz del sol",
-      "Luz del sol"
+     "huecos": [
+      [
+       "INERTES",
+       "inertes",
+       "Inertes"
+      ]
      ]
     },
-    "e": "POR EJEMPLO: EL AGUA.",
+    "e": "NO NACEN NI CRECEN: SON SERES INERTES.",
     "n": "aplicar"
    }
   ]
- ]
+ ],
+ "actualizar_preguntas": true
 }
