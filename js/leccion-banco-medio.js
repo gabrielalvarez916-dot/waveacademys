@@ -1030,6 +1030,110 @@
       return { cons: sol ? 'MIRÁ EL REGISTRO DE ' + r[0] + '. ¿QUÉ ESTÁ MAL?' : 'MIRÁ EL REGISTRO DE ' + r[0] + '. ¿QUÉ LE FALTA AL CUADRO DE DÍA?', html: paginaCielo(r, 2, sol ? 'sol' : 'hora'), ops: sol ? ['DE NOCHE NO SE VE EL SOL', 'DE DÍA NO HAY NUBES', 'FALTA ESCRIBIR LA HORA'] : ['LA HORA', 'EL DIBUJO', 'LO QUE VIO'], ok: sol ? 'DE NOCHE NO SE VE EL SOL' : 'LA HORA', ayuda: sol ? 'PENSÁ QUÉ SE VE EN EL CIELO DE NOCHE.' : 'BUSCÁ LOS PUNTITOS (…).', bien: sol ? '¡SÍ! DE NOCHE EL SOL ESTÁ ESCONDIDO.' : '¡SÍ! FALTA LA HORA.' }; });
   } };
 
+
+  // ============ EL TIEMPO ATMOSFÉRICO (Naturales 1, misión 8): nubes, lluvia, viento, termómetro y calendario del tiempo ============
+  function nube(x, y, s, col) { return '<g fill="' + col + '">' + ci(x, y, 26 * s, col) + ci(x + 28 * s, y - 14 * s, 30 * s, col) + ci(x + 58 * s, y, 26 * s, col) + rc(x - 10 * s, y, 80 * s, 24 * s, col, null, 12 * s) + '</g>'; }
+  var NUB = [['BLANCA', '#FFFFFF', 'TIENE POCAS GOTITAS Y DEJA PASAR LA LUZ', 'NO TRAE LLUVIA: EL DÍA SIGUE LINDO'], ['GRIS', '#78909C', 'TIENE MUCHÍSIMAS GOTITAS, TAN JUNTAS QUE TAPAN LA LUZ', 'PUEDE TRAER LLUVIA: ¡LLEVÁ PARAGUAS!']];
+  function cieloNube(t, zoom) { var n = NUB[t], s = rc(0, 0, 400, 220, t ? '#B0BEC5' : '#81D4FA') + rc(0, 190, 400, 30, '#9CCC65') + (t ? '' : ci(350, 40, 22, '#FDD835')) + nube(90, 90, 1.3, n[1]) + nube(240, 70, 1, n[1]);
+    if (zoom) { s += '<circle cx="150" cy="95" r="60" fill="#E3F2FD" stroke="#37474F" stroke-width="6"/>'; for (var i = 0; i < (t ? 40 : 12); i++) s += '<circle cx="' + (115 + (i * 37) % 70) + '" cy="' + (60 + (i * 23) % 70) + '" r="4" fill="#29B6F6"/>'; s += '<line x1="195" y1="140" x2="235" y2="180" stroke="#5D4037" stroke-width="12" stroke-linecap="round"/>'; }
+    return S(400, 220, s); }
+  M.nubes = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('n', 'Nubes', NUB.map(function (n, i) { return [i, 'NUBES ' + n[0] + 'S']; }), 0), function (o) { var t = +(o.n || 0), n = NUB[t] || NUB[0];
+      return [{ vis: cieloNube(t), txt: 'MIRAMOS EL CIELO: HAY NUBES <b>' + n[0] + 'S</b>.' },
+        { vis: cieloNube(t, true), txt: 'SI PUDIÉRAMOS MIRAR UNA NUBE DE CERCA, VERÍAMOS QUE ES UN MONTÓN DE <b>GOTITAS DE AGUA</b> MUY CHIQUITAS.' },
+        { vis: cieloNube(t, true), txt: 'LA NUBE ' + n[0] + ' ' + n[2] + '.' },
+        { vis: cieloNube(t) + card((t ? '🌧️ ' : '🌤️ ') + n[3]), txt: n[3] + '. CAMBIÁ LAS NUBES Y COMPARÁ.' }]; });
+  } };
+  M.nubes_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var k = N.rot(4, u), t = k % 2;
+      if (k < 2) return { cons: 'MIRÁ LAS NUBES. ¿PUEDE LLOVER PRONTO?', html: cieloNube(t), ops: ['SÍ: SON NUBES GRISES', 'NO: SON NUBES BLANCAS'], ok: t ? 'SÍ: SON NUBES GRISES' : 'NO: SON NUBES BLANCAS', ayuda: 'LAS NUBES GRISES TIENEN MUCHÍSIMAS GOTITAS.', bien: '¡SÍ! ' + NUB[t][3] + '.' };
+      return { cons: '¿DE QUÉ ESTÁN HECHAS LAS NUBES?', html: cieloNube(t, true), ops: ['DE GOTITAS DE AGUA', 'DE ALGODÓN', 'DE HUMO DE LOS AUTOS'], ok: 'DE GOTITAS DE AGUA', ayuda: 'MIRÁ ADENTRO DE LA LUPA.', bien: '¡SÍ! SON GOTITAS DE AGUA.' }; });
+  } };
+  var LLU = [['☁️', 'EN LA NUBE HAY MUCHAS GOTITAS CHIQUITAS'], ['💧', 'LAS GOTITAS SE JUNTAN Y SE HACEN MÁS GRANDES'], ['🌧️', 'SE PONEN PESADAS Y CAEN: ¡LLUEVE!'], ['🟦', 'EL AGUA FORMA CHARCOS Y CORRE POR LA CALLE'], ['☀️', 'DESPUÉS SALE EL SOL Y LOS CHARCOS SE SECAN']];
+  function dibLluvia(k) { var s = rc(0, 0, 400, 230, k >= 4 ? '#81D4FA' : '#B0BEC5') + rc(0, 195, 400, 35, '#9E9E9E') + nube(80, 60, 1.4, k >= 4 ? '#FFFFFF' : '#78909C') + nube(230, 50, 1.1, k >= 4 ? '#FFFFFF' : '#78909C'), i;
+    if (k === 0) for (i = 0; i < 14; i++) s += ci(100 + (i * 31) % 180, 55 + (i * 17) % 30, 2, '#E3F2FD');
+    if (k === 1) for (i = 0; i < 7; i++) s += ci(105 + (i * 41) % 170, 60 + (i * 13) % 25, 5, '#29B6F6');
+    if (k === 2 || k === 3) for (i = 0; i < 18; i++) { var x = 90 + (i * 29) % 230, y = 110 + (i * 37) % 80; s += '<path d="M' + x + ',' + y + ' l-4,12" stroke="#29B6F6" stroke-width="3" stroke-linecap="round"/>'; }
+    if (k >= 3) s += '<ellipse cx="140" cy="205" rx="' + (k >= 4 ? 20 : 50) + '" ry="7" fill="#4FC3F7"/><ellipse cx="290" cy="210" rx="' + (k >= 4 ? 12 : 40) + '" ry="6" fill="#4FC3F7"/>';
+    if (k >= 4) s += ci(350, 40, 24, '#FDD835');
+    return S(400, 230, s); }
+  M.lluvia = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { return LLU.map(function (q, k) { return { vis: dibLluvia(k), txt: (k + 1) + '. ' + q[0] + ' ' + q[1] + (/!$/.test(q[1]) ? '' : '.') + (k === 2 ? ' SI HAY TORMENTA CON RAYOS, NOS QUEDAMOS ADENTRO.' : '') }; }); });
+  } };
+  M.lluvia_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    ordenar(el, api, function () { return { cons: 'ORDENÁ CÓMO SE FORMA LA LLUVIA.', items: ['☁️ GOTITAS CHIQUITAS EN LA NUBE', '💧 LAS GOTITAS SE JUNTAN', '🌧️ SE PONEN PESADAS Y CAEN', '🟦 SE FORMAN CHARCOS'], ayuda: 'PRIMERO LAS GOTITAS ESTÁN EN LA NUBE; LOS CHARCOS VIENEN AL FINAL.', bien: '¡ASÍ LLUEVE!' }; });
+  } };
+
+  // el viento: no se ve, pero vemos lo que mueve
+  var VIE = [['SIN VIENTO', 'LA BANDERA CUELGA QUIETA, LAS HOJAS NO SE MUEVEN Y EL BARRILETE NO SUBE'], ['BRISA', 'ES UN VIENTO SUAVE: LA BANDERA SE MUEVE UN POCO Y LAS HOJAS SE BALANCEAN'], ['VIENTO', 'LA BANDERA FLAMEA, LAS RAMAS SE MUEVEN Y EL BARRILETE VUELA ALTO'], ['VENTARRÓN', 'ES UN VIENTO MUY FUERTE: LAS RAMAS SE DOBLAN Y PUEDE VOLAR COSAS. ¡CUIDADO!']];
+  function dibViento(f) { var s = rc(0, 0, 400, 230, f === 3 ? '#B0BEC5' : '#81D4FA') + rc(0, 195, 400, 35, '#9CCC65') + rc(60, 70, 5, 130, '#5D4037');
+    s += f === 0 ? '<path d="M65,72 L72,72 L70,120 L65,120 Z" fill="' + C.coral + '"/>' : '<path d="M65,72 q' + (25 + f * 12) + ',' + (6 - f * 2) + ' ' + (45 + f * 15) + ',' + (f * 3) + ' l0,' + (35 - f * 4) + ' q-' + (20 + f * 12) + ',-' + (f * 3) + ' -' + (45 + f * 15) + ',' + (2) + ' Z" fill="' + C.coral + '"/>';
+    var dob = f * 8; s += '<path d="M250,195 q' + dob + ',-40 ' + (dob * 1.6) + ',-80" stroke="#6D4C41" stroke-width="12" fill="none"/>' + ci(250 + dob * 1.6, 105, 40, '#43A047');
+    if (f >= 1) for (var i = 0; i < f * 2; i++) s += em(150 + i * 45, 150 - i * 20, '🍃', 18);
+    if (f >= 2) s += '<line x1="330" y1="190" x2="' + (360 - f * 6) + '" y2="' + (110 - f * 20) + '" stroke="#37474F" stroke-width="1.5"/>' + em(360 - f * 6, 100 - f * 20, '🪁', 32);
+    else s += em(335, 185, '🪁', 26);
+    if (f >= 1) for (var j = 0; j < f; j++) s += '<path d="M' + (100 + j * 20) + ',' + (30 + j * 18) + ' q30,-10 60,0 t60,0" stroke="#fff" stroke-width="3" fill="none" opacity=".8"/>';
+    return S(400, 230, s); }
+  M.viento = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, H.ctrl('f', 'Fuerza del viento', 0, 3, 1, p.f != null ? p.f : 2), function (o) { var f = +o.f, v = VIE[f];
+      return [{ vis: dibViento(0), txt: 'EL <b>VIENTO</b> ES AIRE QUE SE MUEVE. NO LO PODEMOS VER, PERO SÍ SENTIRLO EN LA CARA.' },
+        { vis: dibViento(f), txt: 'MIRAMOS LO QUE EL VIENTO MUEVE: LA BANDERA, LAS HOJAS, EL BARRILETE.' },
+        { vis: dibViento(f) + card('🌬️ ' + v[0]), txt: '<b>' + v[0] + '</b>: ' + v[1] + '.' },
+        { vis: dibViento(f), txt: 'MOVÉ LA FUERZA DEL VIENTO Y MIRÁ CÓMO CAMBIA TODO. CUANTO MÁS FUERTE, MÁS SE MUEVEN LAS COSAS.' }]; });
+  } };
+  M.viento_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var f = N.rot(4, u);
+      return { cons: 'MIRÁ LA BANDERA, EL ÁRBOL Y EL BARRILETE. ¿CÓMO ESTÁ EL VIENTO?', html: dibViento(f), ops: VIE.map(function (v) { return v[0]; }), ok: VIE[f][0], ayuda: 'MIRÁ CUÁNTO SE MUEVEN LAS COSAS.', bien: '¡SÍ! ' + VIE[f][0] + '.' }; });
+  } };
+
+  // el termómetro: la rayita sube con el calor y baja con el frío
+  function termoG(t, marca) { var h = (t + 5) * 3.4, s = rc(0, 0, 200, 260, '#FAFAFA') + rc(80, 20, 30, 200, '#fff', C.osc, 14) + rc(88, 212 - h, 14, h + 8, t >= 25 ? '#E53935' : t <= 10 ? '#1E88E5' : '#FB8C00', null, 6) + ci(95, 228, 20, t >= 25 ? '#E53935' : t <= 10 ? '#1E88E5' : '#FB8C00', C.osc);
+    for (var v = 0; v <= 50; v += 5) { var y = 212 - (v + 5) * 3.4; s += ln(110, y, v % 10 ? 118 : 124, y, C.osc, v % 10 ? 1 : 2) + (v % 10 ? '' : tx(130, y + 5, v + '°', { s: 13, w: 900 })); }
+    if (marca) s += '<path d="M60,' + (212 - h) + ' L84,' + (212 - h) + '" stroke="' + C.coral + '" stroke-width="3" marker-end="url(#natfl)"/>' + tx(8, 216 - h, t + ' °C', { s: 14, w: 900, c: C.coral });
+    return S(200, 260, s); }
+  M.termometro = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, H.ctrl('t', 'Temperatura (°C)', 0, 40, 5, p.t != null ? p.t : 25), function (o) { var t = +o.t;
+      return [{ vis: '<div class="md-lupa2">' + termoG(t) + '<div class="md-emo">🌡️</div></div>', txt: 'EL <b>TERMÓMETRO</b> ES UN INSTRUMENTO QUE MIDE LA TEMPERATURA: SI HACE CALOR O FRÍO.' },
+        { vis: '<div class="md-lupa2">' + termoG(t) + '</div>', txt: 'TIENE UN LÍQUIDO DE COLOR ADENTRO: CON CALOR <b>SUBE</b>, CON FRÍO <b>BAJA</b>.' },
+        { vis: '<div class="md-lupa2">' + termoG(t, true) + '</div>', txt: 'MIRAMOS HASTA DÓNDE LLEGA LA RAYITA Y LEEMOS EL NÚMERO DE AL LADO: <b>' + t + ' °C</b> (GRADOS).' },
+        { vis: '<div class="md-lupa2">' + termoG(t, true) + '<div class="md-emo">' + (t >= 25 ? '🥵' : t <= 10 ? '🥶' : '🙂') + '</div></div>', txt: (t >= 25 ? 'HACE <b>CALOR</b>: ROPA LIVIANA Y GORRA.' : t <= 10 ? 'HACE <b>FRÍO</b>: CAMPERA Y BUFANDA.' : 'ESTÁ <b>FRESCO</b>: UN BUZO ALCANZA.') + ' MOVÉ LA TEMPERATURA Y MIRÁ CÓMO SUBE Y BAJA.' }]; });
+  } };
+  M.termometro_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var k = N.rot(2, u);
+      if (k === 0) { var t = 5 * (1 + Math.floor(Math.random() * 8)); return { cons: '¿QUÉ TEMPERATURA MARCA EL TERMÓMETRO?', html: '<div class="md-lupa2">' + termoG(t) + '</div>', ops: mezclar([t, t + 5, t - 5 < 0 ? t + 10 : t - 5].map(function (x) { return x + ' °C'; })), ok: t + ' °C', ayuda: 'SEGUÍ LA RAYITA HASTA EL NÚMERO DE AL LADO. CADA RAYITA CHICA SON 5 GRADOS.', bien: '¡SÍ! ' + t + ' °C.' }; }
+      var D = mezclar([['LUNES', 10], ['MARTES', 25], ['MIÉRCOLES', 18]]), calor = Math.random() < 0.5, ord = D.slice().sort(function (a, b) { return a[1] - b[1]; }), ok = (calor ? ord[2] : ord[0])[0];
+      return { cons: 'TERMÓMETRO: ' + D.map(function (d) { return d[0] + ' ' + d[1] + ' °C'; }).join(' · ') + '. ¿QUÉ DÍA HIZO MÁS ' + (calor ? 'CALOR' : 'FRÍO') + '?', html: '<div class="md-dos">' + D.map(function (d) { return '<div style="text-align:center">' + termoG(d[1]).replace('<svg', '<svg style="max-width:90px"') + '<b>' + d[0] + '</b></div>'; }).join('') + '</div>', ops: D.map(function (d) { return d[0]; }), ok: ok, ayuda: calor ? 'MÁS CALOR: EL NÚMERO MÁS GRANDE.' : 'MÁS FRÍO: EL NÚMERO MÁS CHICO.', bien: '¡SÍ! EL ' + ok + '.' }; });
+  } };
+
+  // calendario del tiempo y contar los días de cada tipo
+  var TIPOT = [['☀️', 'SOL'], ['☁️', 'NUBLADO'], ['🌧️', 'LLUVIA']];
+  var SEMANAS = [['SOFI', [0, 2, 0, 1, 0]], ['TOMI', [1, 1, 2, 1, 0]], ['ANA', [2, 0, 0, 0, 1]]];
+  var DIAS5 = ['LUNES', 'MARTES', 'MIÉRCOLES', 'JUEVES', 'VIERNES'];
+  function calend(L, n, on) { return '<div class="md-cal">' + DIAS5.map(function (d, j) { return '<div class="' + (j === on ? 'on' : '') + '"><small>' + d + '</small><i>' + (j < n ? TIPOT[L[j]][0] : '…') + '</i></div>'; }).join('') + '</div>'; }
+  M.calendario_tiempo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('s', 'Calendario de', SEMANAS.map(function (s, i) { return [i, s[0]]; }), 0), function (o) { var s = SEMANAS[+(o.s || 0)] || SEMANAS[0], P = [{ vis: calend(s[1], 0) + fila(TIPOT.map(function (t) { return ficha(t[0], t[1]); }).join('')), txt: 'EL <b>CALENDARIO DEL TIEMPO</b> ES UN CUADRO CON LOS DÍAS. CADA DÍA MIRAMOS EL CIELO Y DIBUJAMOS CÓMO ESTÁ.' }];
+      DIAS5.forEach(function (d, j) { P.push({ vis: calend(s[1], j + 1, j), txt: d + ': ' + s[0] + ' MIRA EL CIELO Y DIBUJA ' + TIPOT[s[1][j]][0] + ' (' + TIPOT[s[1][j]][1] + ').' }); });
+      P.push({ vis: calend(s[1], 5), txt: 'ANOTAMOS LO QUE VEMOS EN ESE MOMENTO, NO LO QUE NOS GUSTARÍA. ¡LA SEMANA QUEDÓ COMPLETA!' });
+      return P; });
+  } };
+  M.calendario_tiempo_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var s = SEMANAS[N.rot(SEMANAS.length, u)], t = s[1].indexOf(2) >= 0 ? 2 : 1, j = s[1].indexOf(t);
+      return { cons: 'MIRÁ EL CALENDARIO DE ' + s[0] + '. ¿QUÉ DÍA HUBO ' + (t === 2 ? 'LLUVIA 🌧️' : 'NUBES ☁️') + ' POR PRIMERA VEZ?', html: calend(s[1], 5), ops: DIAS5.slice(), ok: DIAS5[j], ayuda: 'BUSCÁ EL DIBUJO EN EL CALENDARIO Y LEÉ EL DÍA DE ARRIBA.', bien: '¡SÍ! EL ' + DIAS5[j] + '.' }; });
+  } };
+  function barrasT(L, n) { var c = [0, 0, 0]; L.forEach(function (x) { c[x]++; }); return '<div class="md-pruebas">' + TIPOT.map(function (t, k) { return k < n ? '<p class="' + (k === n - 1 ? 'on' : '') + '"><i>' + t[0] + '</i>' + t[1] + ' <span style="letter-spacing:4px">' + Array(c[k] + 1).join('⬛') + '</span> <b>' + c[k] + '</b></p>' : ''; }).join('') + '</div>'; }
+  M.barras_tiempo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('s', 'Semana de', SEMANAS.map(function (s, i) { return [i, s[0]]; }), 0), function (o) { var s = SEMANAS[+(o.s || 0)] || SEMANAS[0], c = [0, 0, 0]; s[1].forEach(function (x) { c[x]++; }); var mx = c.indexOf(Math.max.apply(null, c));
+      var P = [{ vis: calend(s[1], 5), txt: 'AL FINAL DE LA SEMANA MIRAMOS EL CALENDARIO DE ' + s[0] + ' Y <b>CONTAMOS</b>.' }];
+      TIPOT.forEach(function (t, k) { P.push({ vis: calend(s[1], 5) + barrasT(s[1], k + 1), txt: 'DÍAS CON ' + t[0] + ' ' + t[1] + ': CONTAMOS ' + c[k] + '. PINTAMOS UN CUADRADITO POR CADA DÍA.' }); });
+      P.push({ vis: barrasT(s[1], 3) + card('LO QUE MÁS HUBO: ' + TIPOT[mx][0] + ' ' + TIPOT[mx][1]), txt: 'COMPARAMOS: LA FILA MÁS LARGA ES LA DE ' + TIPOT[mx][1] + ', CON ' + c[mx] + ' DÍAS. ¡ESO FUE LO QUE MÁS HUBO!' });
+      return P; });
+  } };
+  M.barras_tiempo_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var s = SEMANAS[N.rot(SEMANAS.length, u)], c = [0, 0, 0]; s[1].forEach(function (x) { c[x]++; }); var k = Math.floor(Math.random() * 3), mx = c.indexOf(Math.max.apply(null, c));
+      if (Math.random() < 0.5) return { cons: 'EN EL CALENDARIO DE ' + s[0] + ', ¿CUÁNTOS DÍAS HUBO ' + TIPOT[k][0] + ' ' + TIPOT[k][1] + '?', html: calend(s[1], 5), ops: mezclar([c[k], c[k] + 1, c[k] === 0 ? 2 : c[k] - 1].map(String)), ok: String(c[k]), ayuda: 'CONTÁ LOS DIBUJOS IGUALES DE A UNO.', bien: '¡SÍ! ' + c[k] + '.' };
+      return { cons: 'EN LA SEMANA DE ' + s[0] + ', ¿QUÉ TIEMPO HUBO MÁS VECES?', html: calend(s[1], 5), ops: TIPOT.map(function (t) { return t[0] + ' ' + t[1]; }), ok: TIPOT[mx][0] + ' ' + TIPOT[mx][1], ayuda: 'CONTÁ CUÁNTOS HAY DE CADA DIBUJO Y COMPARÁ.', bien: '¡SÍ! ' + TIPOT[mx][1] + ', ' + c[mx] + ' DÍAS.' }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);
@@ -1308,6 +1412,7 @@
     '.md-cadena{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:nowrap;margin:10px 0}.md-cadena span{font-size:2.6rem}.md-cadena em{font-style:normal;font-size:1.6rem;color:#087E83}.md-cadena .md-mat{font-size:.9rem}',
     '.md-bol{flex:1 1 140px;max-width:320px;margin:6px auto;padding:10px;border:3px solid #9dbdb9;border-radius:0 0 80px 80px;background:#F3FBF7;text-align:center}.md-bol small{display:block;font-weight:900;font-size:.75rem}.md-bol div{font-size:1.6rem;line-height:1.5;word-break:break-word}.md-bol.grande{max-width:420px}.md-grano{font-size:1.9rem;background:none;border:0;cursor:pointer;padding:2px;transition:opacity .2s,transform .2s}.md-grano.fuera{opacity:.15;transform:scale(.7)}',
     '.md-regc{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:420px;margin:6px auto}.md-regc>div{min-height:150px;padding:8px;border:3px dashed #9dbdb9;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center}.md-regc>div.ya{border-style:solid}.md-regc .dia{background:#E1F5FE}.md-regc .noche{background:#1A237E;color:#fff}.md-regc i{font-style:normal;font-size:2.6rem}.md-regc small{font-weight:900}.md-regc b{font-size:.8rem}',
+    '.md-cal{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;max-width:440px;margin:6px auto}.md-cal div{padding:6px 2px;border:2px solid #9dbdb9;border-radius:10px;display:flex;flex-direction:column;align-items:center;background:#fff}.md-cal div.on{background:#FFE082;border-color:#C2552E}.md-cal small{font-size:.6rem;font-weight:900}.md-cal i{font-style:normal;font-size:1.8rem}',
     '.md-mat{display:inline-block;padding:6px 12px;border-radius:10px;border:2px solid #9dbdb9;font-weight:900;font-size:.9rem;color:#253638}',
     '.md-lupa2{display:flex;align-items:center;justify-content:center;gap:6px}.md-lupa2 svg{width:62%;max-width:260px}.md-chico{font-size:2rem}.md-plato{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:8px auto;width:min(300px,100%);min-height:150px;padding:18px;border-radius:50%;background:radial-gradient(circle,#fff 55%,#E0F2F1 56%,#fff 70%);border:4px solid #9dbdb9}.md-plato span{display:flex;flex-direction:column;align-items:center}.md-plato i{font-style:normal;font-size:2.2rem}.md-plato b{font-size:.8rem}.md-plato small{font-size:.65rem;font-weight:900;padding:1px 5px;border-radius:8px}.md-plato small.pla{background:#C8E6C9}.md-plato small.ani{background:#FFCCBC}.md-plato em{font-style:normal;font-size:2.4rem;opacity:.35}',
     '.md-aros{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:6px 0}.md-aros>div{flex:1 1 120px;max-width:200px;min-height:110px;padding:8px;border:3px dashed #9dbdb9;border-radius:50px;display:flex;flex-wrap:wrap;gap:4px;justify-content:center;align-content:flex-start}.md-aros>div.on{border-style:solid;border-color:#087E83;background:#F3FBF7}.md-aros h4{width:100%;margin:0 0 4px;text-align:center;font-size:.85rem}.md-aros .md-f{min-width:0;padding:4px 6px}.md-aros .md-f i{font-size:1.6rem}.md-aros .md-f b{font-size:.7rem}',

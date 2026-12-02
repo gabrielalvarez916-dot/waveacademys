@@ -277,6 +277,12 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Naturales | `fases` / `fases_x` | nueva, creciente, llena y menguante (vista desde el hemisferio sur); práctica: nombre o fase que sigue |
 | Naturales | `cielo` | cielo de día y de noche, con lo que se ve en cada uno (práctica con una genérica) |
 | Naturales | `registro_cielo` / `registro_cielo_x` | hoja con dos cuadros (día y noche), dibujo y hora; práctica: qué está mal o qué falta |
+| Naturales | `nubes` / `nubes_x` | nubes blancas o grises; con la lupa se ven las gotitas; práctica: ¿puede llover? |
+| Naturales | `lluvia` / `lluvia_x` | de las gotitas en la nube a los charcos (práctica: ordenar) |
+| Naturales | `viento` / `viento_x` | control de fuerza (sin viento, brisa, viento, ventarrón): bandera, árbol, hojas y barrilete |
+| Naturales | `termometro` / `termometro_x` | termómetro de 0 a 50 °C que sube y baja; leer el número y comparar días |
+| Naturales | `calendario_tiempo` / `calendario_tiempo_x` | semana de lunes a viernes con sol, nublado o lluvia |
+| Naturales | `barras_tiempo` / `barras_tiempo_x` | contar los días de cada tiempo con cuadraditos y comparar |
 | Sociales | `tiempo` (agregado) | con `modo: dia` y `may: true`, todo en mayúscula |
 | Sociales | `plano` / `plano_x` | plano del barrio, puntos cardinales y recorridos |
 | Sociales | `campo_ciudad` / `campo_ciudad_x` | — |
