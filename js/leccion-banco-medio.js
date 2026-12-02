@@ -812,6 +812,131 @@
       return { cons: 'QUEREMOS HACER ' + (artO(q[0]) === 'LA ' ? 'UNA ' : 'UN ') + q[0] + ' ' + q[1] + '. TIENE QUE SERVIR PARA ' + q[2] + '. ¿QUÉ MATERIAL CONVIENE?', ops: q[3].map(function (c) { return c[0]; }), ok: ok[0], ayuda: 'PROBÁ CADA MATERIAL EN TU CABEZA: ¿CUMPLE CON LO QUE TIENE QUE HACER?', bien: '¡SÍ! ' + ok[0] + ': ' + ok[2] + '.' }; });
   } };
 
+
+  // ============ MEZCLAR Y SEPARAR (Naturales 1, misión 6): mezclas de sólidos, con agua, colador, filtro y disolver ============
+  var MSOL = [['ARROZ Y POROTOS', ['🍚', 'ARROZ'], ['🫘', 'POROTOS']], ['FIDEOS Y LENTEJAS', ['🍝', 'FIDEOS'], ['🟤', 'LENTEJAS']], ['BOTONES ROJOS Y AZULES', ['🔴', 'BOTONES ROJOS'], ['🔵', 'BOTONES AZULES']], ['PIEDRITAS Y HOJAS SECAS', ['🪨', 'PIEDRITAS'], ['🍂', 'HOJAS SECAS']]];
+  function mezclaArr(m, n, seed) { var L = [], i; for (i = 0; i < n; i++) L.push(i % 2 ? m[2][0] : m[1][0]); var s = seed || 7; return L.map(function (x, j) { return [x, ((j * 37 + s) % 97)]; }).sort(function (a, b) { return a[1] - b[1]; }).map(function (x) { return x[0]; }); }
+  function bol(cont, tit) { return '<div class="md-bol">' + (tit ? '<small>' + tit + '</small>' : '') + '<div>' + cont + '</div></div>'; }
+  M.mezcla_solidos = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('m', 'Mezcla', MSOL.map(function (m, i) { return [i, m[0]]; }), 0), function (o) { var m = MSOL[+(o.m || 0)] || MSOL[0], a = m[1], b = m[2];
+      return [{ vis: '<div class="md-fila">' + bol(Array(7).join(a[0] + ' '), a[1]) + bol(Array(7).join(b[0] + ' '), b[1]) + '</div>', txt: 'TENEMOS DOS COSAS SEPARADAS: ' + a[1] + ' Y ' + b[1] + '.' },
+        { vis: bol(mezclaArr(m, 12).join(' '), 'TODO JUNTO'), txt: 'LAS JUNTAMOS EN UN BOL Y REVOLVEMOS: ARMAMOS UNA <b>MEZCLA</b>.' },
+        { vis: bol(mezclaArr(m, 12).join(' '), 'TODO JUNTO') + card('👀 SE VEN LAS DOS COSAS'), txt: 'EN ESTA MEZCLA SE VE CADA PARTE: VEMOS ' + a[1] + ' Y ' + b[1] + ', CADA UNA CON SU FORMA Y SU COLOR.' },
+        { vis: '<div class="md-fila">' + bol(Array(9).join(a[0] + ' '), 'SOLO ' + a[1]) + '</div>' + card('❌ UNA SOLA COSA NO ES MEZCLA'), txt: 'SI HAY UNA SOLA COSA, NO ES UNA MEZCLA. PARA QUE HAYA MEZCLA HACEN FALTA DOS O MÁS COSAS JUNTAS.' }]; });
+  } };
+  M.mezcla_solidos_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var k = N.rot(MSOL.length * 2, u), m = MSOL[k % MSOL.length];
+      if (k < MSOL.length) return { cons: '¿ESTO ES UNA MEZCLA?', html: bol(mezclaArr(m, 10).join(' ')), ops: ['SÍ: HAY DOS COSAS JUNTAS', 'NO: HAY UNA SOLA COSA'], ok: 'SÍ: HAY DOS COSAS JUNTAS', ayuda: 'CONTÁ CUÁNTAS COSAS DISTINTAS VES.', bien: '¡SÍ! ES UNA MEZCLA DE ' + m[0] + '.' };
+      var a = k % 2 ? m[1] : m[2]; return { cons: '¿ESTO ES UNA MEZCLA?', html: bol(Array(11).join(a[0] + ' ')), ops: ['SÍ: HAY DOS COSAS JUNTAS', 'NO: HAY UNA SOLA COSA'], ok: 'NO: HAY UNA SOLA COSA', ayuda: 'CONTÁ CUÁNTAS COSAS DISTINTAS VES.', bien: '¡SÍ! SOLO HAY ' + a[1] + '.' }; });
+  } };
+  M.separar_mano = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('m', 'Mezcla', MSOL.map(function (m, i) { return [i, m[0]]; }), 0), function (o) { var m = MSOL[+(o.m || 0)] || MSOL[0], a = m[1], b = m[2], mez = mezclaArr(m, 12), paso = function (n) { var quedan = [], sac = 0; mez.forEach(function (x) { if (x === b[0] && sac < n) sac++; else quedan.push(x); }); return '<div class="md-fila">' + bol(quedan.join(' '), 'BOL') + bol(Array(sac + 1).join(b[0] + ' ') || '…', b[1]) + '</div>'; };
+      return [{ vis: paso(0), txt: 'TENEMOS LA MEZCLA DE ' + m[0] + '. LAS PARTES SE VEN Y SON GRANDES.' },
+        { vis: paso(2) + '<div class="md-emo md-chico">🤏</div>', txt: 'CON LOS DEDOS SACAMOS ' + b[1] + ', DE A UNO.' },
+        { vis: paso(4), txt: 'SEGUIMOS: CADA UNO VA A SU LUGAR.' },
+        { vis: paso(6), txt: 'YA NO QUEDA NINGUNO MEZCLADO: EN EL BOL QUEDARON SOLO ' + a[1] + '.' },
+        { vis: paso(6) + card('🤏 SE SEPARÓ CON LA MANO'), txt: 'COMO LAS PARTES SE VEN Y SON GRANDES, ESTA MEZCLA SE PUEDE <b>SEPARAR CON LA MANO</b>. ¡SIN LLEVARSE NADA A LA BOCA!' }]; });
+  } };
+  // práctica: tocar uno por uno los granos de un tipo para sacarlos
+  M.separar_mano_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    H.ejercicio(el, api, '', function (c) { var m = MSOL[N.rot(MSOL.length, u)], b = Math.random() < 0.5 ? m[1] : m[2], mez = mezclaArr(m, 12, Math.floor(Math.random() * 50));
+      el.querySelector('.lb-cons').innerHTML = 'SEPARÁ CON LA MANO: TOCÁ TODOS LOS <b>' + b[1] + '</b> ' + b[0] + ' PARA SACARLOS DEL BOL.';
+      c.innerHTML = '<div class="md-bol grande"><div>' + mez.map(function (x, i) { return '<button type="button" class="md-grano" data-i="' + i + '" data-ok="' + (x === b[0] ? 1 : 0) + '">' + x + '</button>'; }).join('') + '</div></div><p class="lb-ayuda">TOCÁ UN GRANO PARA SACARLO; TOCALO OTRA VEZ PARA DEVOLVERLO.</p>';
+      c.onclick = function (e) { var g = e.target.closest('.md-grano'); if (g) g.classList.toggle('fuera'); };
+      return { comprobar: function () { var G = [].slice.call(c.querySelectorAll('.md-grano')), mal = G.filter(function (g) { return g.classList.contains('fuera') && g.getAttribute('data-ok') === '0'; }).length, faltan = G.filter(function (g) { return !g.classList.contains('fuera') && g.getAttribute('data-ok') === '1'; }).length;
+          return mal ? { ok: false, msg: 'SACASTE ' + mal + ' QUE NO ERA' + (mal > 1 ? 'N ' : ' ') + b[1] + '.' } : faltan ? { ok: false, msg: 'TODAVÍA QUEDA' + (faltan > 1 ? 'N ' : ' ') + faltan + ' EN EL BOL.' } : { ok: true, msg: '¡LISTO! SEPARASTE LA MEZCLA CON LA MANO.' }; },
+        resolver: function () { [].forEach.call(c.querySelectorAll('.md-grano'), function (g) { g.classList.toggle('fuera', g.getAttribute('data-ok') === '1'); }); } };
+    }); otro(el);
+  } };
+
+  // mezclas con agua: ¿se va al fondo, flota o se asienta?
+  var VAG = [['ARENA', 'fondo', 'LA ARENA SE VA AL FONDO DEL VASO'], ['PIEDRA', 'fondo', 'LA PIEDRA SE HUNDE: QUEDA EN EL FONDO'], ['ACEITE', 'flota', 'EL ACEITE NO SE MEZCLA: QUEDA ARRIBA, FLOTANDO'], ['CORCHO', 'flota', 'EL CORCHO FLOTA: SE QUEDA ARRIBA DEL AGUA'], ['TIERRA', 'asienta', 'AL PRINCIPIO EL AGUA SE PONE MARRÓN; SI ESPERAMOS, LA TIERRA BAJA AL FONDO'], ['HOJITA SECA', 'flota', 'LA HOJITA FLOTA ARRIBA DEL AGUA']];
+  function vaso(m, k) { var s = rc(0, 0, 240, 230, '#FAFAFA') + '<path d="M60,30 L70,210 L170,210 L180,30" fill="none" stroke="#78909C" stroke-width="4"/>', turb = m && m[1] === 'asienta' && k === 2;
+    s += '<path d="M64,80 L70,208 L170,208 L176,80 Z" fill="' + (turb ? '#A1887F' : '#B3E5FC') + '" opacity=".8"/>';
+    if (m && k >= 1) { var t = m[1], nm = m[0];
+      if (k === 1) s += em(120, 40, nm === 'ACEITE' ? '🫗' : nm === 'ARENA' ? '🥄' : nm === 'TIERRA' ? '🥄' : nm === 'PIEDRA' ? '🪨' : nm === 'CORCHO' ? '🍾' : '🍂', 30);
+      else if (t === 'fondo' || (t === 'asienta' && k >= 3)) s += nm === 'PIEDRA' ? '<ellipse cx="120" cy="196" rx="26" ry="12" fill="#9E9E9E" stroke="#616161" stroke-width="2"/>' : rc(72, 190, 96, 17, nm === 'TIERRA' ? '#6D4C41' : '#E6C07B', null, 4);
+      else if (t === 'flota') s += nm === 'ACEITE' ? rc(65, 68, 110, 14, '#FDD835', null, 3) : nm === 'CORCHO' ? rc(105, 68, 30, 16, '#A1887F', '#6D4C41', 4) : em(120, 76, '🍂', 22); }
+    return S(240, 230, s); }
+  M.vaso_agua = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('m', 'Echamos', VAG.map(function (m, i) { return [i, m[0]]; }), 0), function (o) { var m = VAG[+(o.m || 0)] || VAG[0], P = [{ vis: vaso(null, 0), txt: 'TENEMOS UN VASO CON AGUA. LO HACEMOS CON UN ADULTO.' }, { vis: vaso(m, 1), txt: 'ECHAMOS ' + m[0] + ' AL AGUA Y REVOLVEMOS.' }];
+      if (m[1] === 'asienta') { P.push({ vis: vaso(m, 2), txt: 'AL REVOLVER, EL AGUA SE PONE MARRÓN.' }); P.push({ vis: vaso(m, 3), txt: 'ESPERAMOS UN RATO, SIN MOVER EL VASO: LA TIERRA BAJA DESPACITO AL FONDO.' }); }
+      else P.push({ vis: vaso(m, 3), txt: 'MIRAMOS CON ATENCIÓN: ' + m[2] + '.' });
+      P.push({ vis: vaso(m, 3) + card(m[1] === 'flota' ? '⬆️ FLOTA: QUEDA ARRIBA' : '⬇️ SE VA AL FONDO'), txt: m[1] === 'flota' ? '<b>FLOTAR</b> ES QUEDARSE ARRIBA DEL AGUA.' : 'LO QUE ES MÁS PESADO QUE EL AGUA SE VA AL <b>FONDO</b>.' + (m[1] === 'asienta' ? ' CON PACIENCIA, LA MEZCLA SE SEPARA SOLA.' : '') });
+      return P; });
+  } };
+  M.vaso_agua_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var m = VAG[N.rot(VAG.length, u)], ok = m[1] === 'flota' ? '⬆️ QUEDA ARRIBA: FLOTA' : '⬇️ SE VA AL FONDO';
+      return { cons: 'ECHAMOS ' + m[0] + ' EN UN VASO CON AGUA Y ESPERAMOS. ¿QUÉ PASA?', html: vaso(m, 1), ops: ['⬆️ QUEDA ARRIBA: FLOTA', '⬇️ SE VA AL FONDO'], ok: ok, ayuda: 'PENSÁ: ¿ES PESADO COMO UNA PIEDRA O LIVIANO COMO UN CORCHO?', bien: '¡SÍ! ' + m[2] + '.' }; });
+  } };
+
+  // separar con colador y con filtro
+  var COL = [['AGUA CON FIDEOS', '🍝', 'FIDEOS', 1, 'LOS FIDEOS SON MÁS GRANDES QUE LOS AGUJEROS: QUEDAN ARRIBA'], ['AGUA CON ARVEJAS', '🟢', 'ARVEJAS', 1, 'LAS ARVEJAS SON MÁS GRANDES QUE LOS AGUJEROS: QUEDAN ARRIBA'], ['ARENA CON PIEDRITAS', '🪨', 'PIEDRITAS', 1, 'LA ARENA PASA; LAS PIEDRITAS QUEDAN ARRIBA'], ['AGUA CON TIERRA', '🟤', 'TIERRA', 0, 'LA TIERRA ES TAN CHIQUITA QUE PASA POR LOS AGUJEROS']];
+  function colador(m, k) { var s = rc(0, 0, 300, 240, '#FAFAFA') + '<path d="M70,60 Q150,150 230,60 Z" fill="#CFD8DC" stroke="#607D8B" stroke-width="3"/>' + rc(230, 56, 50, 8, '#607D8B', null, 3);
+    for (var i = 0; i < 6; i++) for (var j = 0; j < 2; j++) s += ci(105 + i * 18, 75 + j * 14, 3.5, '#FAFAFA');
+    s += '<path d="M90,180 L100,232 L200,232 L210,180" fill="none" stroke="#78909C" stroke-width="3"/>';
+    if (k >= 1) s += m[3] || k === 1 ? em(150, k === 1 ? 30 : 78, m[1], 26) + (k === 1 ? '' : em(130, 82, m[1], 20) + em(170, 82, m[1], 20)) : '';
+    if (k >= 2) s += '<path d="M140,120 l0,40 M160,120 l0,40" stroke="#4FC3F7" stroke-width="3" stroke-dasharray="4 4"/>' + rc(102, 205, 96, 25, m[3] ? '#B3E5FC' : '#A1887F', null, 3) + (m[0] === 'ARENA CON PIEDRITAS' ? rc(102, 205, 96, 25, '#E6C07B', null, 3) : '');
+    return S(300, 240, s); }
+  M.colador = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('m', 'Mezcla', COL.map(function (m, i) { return [i, m[0]]; }), 0), function (o) { var m = COL[+(o.m || 0)] || COL[0];
+      return [{ vis: colador(m, 0), txt: 'EL <b>COLADOR</b> TIENE AGUJEROS. ABAJO PONEMOS UN RECIPIENTE.' },
+        { vis: colador(m, 1), txt: 'UN ADULTO ECHA LA MEZCLA: ' + m[0] + '.' },
+        { vis: colador(m, 2), txt: m[3] ? 'LO CHIQUITO PASA POR LOS AGUJEROS Y CAE ABAJO.' : 'TODO PASA POR LOS AGUJEROS: EL AGUA SALE MARRÓN.' },
+        { vis: colador(m, 2) + card(m[3] ? '✅ ' + m[2] + ' ATRAPADOS' : '❌ EL COLADOR NO SIRVE ACÁ'), txt: m[4] + '.' + (m[3] ? '' : ' PARA ESTO HACE FALTA ALGO CON AGUJERITOS MÁS CHIQUITOS.') }]; });
+  } };
+  M.colador_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var m = COL[N.rot(3, u)];
+      return { cons: 'UN ADULTO PASA ' + m[0] + ' POR EL COLADOR. ¿QUÉ QUEDA ARRIBA, EN EL COLADOR?', html: colador(m, 1), ops: mezclar([m[2], m[0] === 'ARENA CON PIEDRITAS' ? 'ARENA' : 'AGUA', 'NADA']), ok: m[2], ayuda: 'LO MÁS GRANDE QUE LOS AGUJEROS NO PASA.', bien: '¡SÍ! ' + m[4] + '.' }; });
+  } };
+  var FIL = [['AGUA CON TIERRA', 'LA TIERRA', 'AGUA LIMPITA'], ['CAFÉ CON AGUA CALIENTE', 'EL POLVO DE CAFÉ', 'EL CAFÉ LÍQUIDO'], ['AGUA CON ARENA FINA', 'LA ARENA', 'AGUA LIMPITA']];
+  function filtroD(m, k) { var s = rc(0, 0, 300, 240, '#FAFAFA') + '<path d="M80,40 L220,40 L150,150 Z" fill="#FFFDE7" stroke="#BCAAA4" stroke-width="3"/>' + '<path d="M95,190 L105,232 L195,232 L205,190" fill="none" stroke="#78909C" stroke-width="3"/>';
+    for (var i = 0; i < 14; i++) s += ci(105 + (i % 7) * 15, 60 + Math.floor(i / 7) * 16, 1.2, '#BCAAA4');
+    if (k >= 1) s += '<path d="M100,52 L200,52 L170,100 L130,100 Z" fill="#8D6E63" opacity="' + (k >= 2 ? 1 : 0.7) + '"/>';
+    if (k >= 2) s += '<path d="M150,150 l0,40" stroke="#4FC3F7" stroke-width="3" stroke-dasharray="4 4"/>' + rc(108, 205, 84, 25, m[2] === 'EL CAFÉ LÍQUIDO' ? '#6D4C41' : '#B3E5FC', null, 3);
+    return S(300, 240, s + tx(240, 90, 'FILTRO', { s: 12, w: 900 })); }
+  M.filtro = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('m', 'Mezcla', FIL.map(function (m, i) { return [i, m[0]]; }), 0), function (o) { var m = FIL[+(o.m || 0)] || FIL[0];
+      return [{ vis: filtroD(m, 0), txt: 'EL <b>FILTRO</b> ES DE PAPEL O DE TELA, CON AGUJERITOS TAN CHIQUITOS QUE CASI NO SE VEN.' },
+        { vis: filtroD(m, 1), txt: 'UN ADULTO ECHA ' + m[0] + ' EN EL FILTRO.' },
+        { vis: filtroD(m, 2), txt: 'POR LOS AGUJERITOS PASA SOLO EL LÍQUIDO: ABAJO CAE ' + m[2] + '.' },
+        { vis: filtroD(m, 2) + card('🧻 EL FILTRO ATRAPA ' + m[1]), txt: m[1] + ' QUEDA EN EL FILTRO. EL FILTRO SEPARA COSAS MÁS CHIQUITAS QUE EL COLADOR. ¡OJO: ESA AGUA NO SE TOMA!' }]; });
+  } };
+  var QUE_USO = [['AGUA CON FIDEOS 🍝', 'COLADOR'], ['AGUA CON TIERRA 🟤', 'FILTRO'], ['CAFÉ CON AGUA ☕', 'FILTRO'], ['AGUA CON ARVEJAS 🟢', 'COLADOR'], ['ARENA CON PIEDRITAS 🪨', 'COLADOR'], ['AGUA CON ARENA FINA', 'FILTRO']];
+  M.filtro_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = QUE_USO[N.rot(QUE_USO.length, u)];
+      return { cons: 'QUEREMOS SEPARAR: <b>' + q[0] + '</b>. ¿QUÉ CONVIENE USAR?', html: '<div class="md-emo">🥣 🧻</div>', ops: ['COLADOR', 'FILTRO'], ok: q[1], ayuda: 'SI LO QUE QUERÉS ATRAPAR ES GRANDE, ALCANZA EL COLADOR; SI ES MUY CHIQUITO, HACE FALTA EL FILTRO.', bien: '¡SÍ! ' + q[1] + '.' }; });
+  } };
+
+  // disolver: se mezcla tanto con el agua que ya no se ve
+  var DIS = [['AZÚCAR', 1, 'EL AGUA QUEDA DULCE'], ['SAL', 1, 'EL AGUA QUEDA SALADA'], ['JUGO EN POLVO', 1, 'EL AGUA QUEDA CON GUSTO Y COLOR'], ['ARENA', 0, 'LOS GRANITOS SE VEN EN EL FONDO'], ['ACEITE', 0, 'SE VE UNA CAPA AMARILLA ARRIBA'], ['BOTÓN', 0, 'EL BOTÓN SIGUE ENTERO EN EL FONDO']];
+  function vasoD(d, k) { var s = rc(0, 0, 240, 230, '#FAFAFA') + '<path d="M60,30 L70,210 L170,210 L180,30" fill="none" stroke="#78909C" stroke-width="4"/><path d="M64,80 L70,208 L170,208 L176,80 Z" fill="' + (d && d[0] === 'JUGO EN POLVO' && k >= 3 ? '#FFCC80' : '#B3E5FC') + '" opacity=".8"/>';
+    if (d && k >= 1) { var n = d[1] ? (k === 1 ? 14 : k === 2 ? 6 : 0) : 14;
+      if (d[0] === 'ACEITE') s += rc(65, 68, 110, 14, '#FDD835', null, 3); else if (d[0] === 'BOTÓN') s += ci(120, 196, 12, '#E57373', '#B71C1C') + ci(116, 196, 2, '#fff') + ci(124, 196, 2, '#fff');
+      else for (var i = 0; i < n; i++) s += ci(80 + (i * 37) % 80, (d[1] && k === 1 ? 90 + (i * 23) % 100 : 192 + (i * 7) % 12), 2.6, d[0] === 'ARENA' ? '#C8A165' : d[0] === 'JUGO EN POLVO' ? '#FB8C00' : '#fff', '#90A4AE'); }
+    if (k === 2) s += '<path d="M150,20 L110,190" stroke="#B0BEC5" stroke-width="5"/>';
+    return S(240, 230, s); }
+  M.disolver = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('d', 'Echamos', DIS.map(function (d, i) { return [i, d[0]]; }), 0), function (o) { var d = DIS[+(o.d || 0)] || DIS[0];
+      return [{ vis: vasoD(null, 0), txt: 'VASO CON AGUA, CUCHARITA Y UN ADULTO CERCA.' },
+        { vis: vasoD(d, 1), txt: 'ECHAMOS ' + d[0] + ' EN EL AGUA.' },
+        { vis: vasoD(d, 2), txt: 'REVOLVEMOS CON LA CUCHARITA' + (d[1] ? ': LOS GRANITOS SE VAN ACHICANDO.' : '.') },
+        { vis: vasoD(d, 3), txt: d[1] ? 'YA NO SE VE: ' + (d[0] === 'SAL' ? 'LA ' : 'EL ') + d[0] + ' <b>SE DISOLVIÓ</b>. NO DESAPARECIÓ: ' + d[2] + '.' : 'SEGUIMOS VIÉNDOLO: ' + d[2] + '. <b>NO SE DISOLVIÓ</b>.' },
+        { vis: vasoD(d, 3) + card(d[1] ? '💧 ' + d[0] + ': SE DISUELVE' : '👀 ' + d[0] + ': NO SE DISUELVE'), txt: d[1] ? 'SE DISOLVIÓ: SE REPARTIÓ EN EL AGUA Y YA NO LO VEMOS, PERO SIGUE AHÍ.' : 'LO QUE NO SE DISUELVE SE SIGUE VIENDO EN EL AGUA.' }]; });
+  } };
+  M.disolver_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var d = DIS[N.rot(DIS.length, u)];
+      return { cons: 'ECHAMOS ' + d[0] + ' EN AGUA Y REVOLVIMOS. MIRÁ EL VASO: ¿SE DISOLVIÓ?', html: vasoD(d, 3), ops: ['SÍ: YA NO SE VE', 'NO: SE SIGUE VIENDO'], ok: d[1] ? 'SÍ: YA NO SE VE' : 'NO: SE SIGUE VIENDO', ayuda: 'MIRÁ SI QUEDÓ ALGO EN EL FONDO O ARRIBA.', bien: '¡SÍ! ' + d[2] + '.' }; });
+  } };
+  // tabla de pruebas: ¿se disuelve?
+  M.prueba_disolver = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var L = [DIS[0], DIS[3], DIS[1], DIS[5]];
+    escena(el, '', function () { var tab = function (n, on) { return '<table class="md-reg"><tr><th>LO QUE ECHAMOS</th><th>¿SE VE DESPUÉS?</th><th>¿SE DISOLVIÓ?</th></tr>' + L.map(function (d, j) { return '<tr class="' + (j === on ? 'on' : '') + '"><td>' + d[0] + '</td><td>' + (j < n ? (d[1] ? 'NO' : 'SÍ') : '…') + '</td><td>' + (j < n ? (d[1] ? '✅ SÍ' : '❌ NO') : '…') + '</td></tr>'; }).join('') + '</table>'; };
+      var P = [{ vis: tab(0), txt: 'VAMOS A PROBAR CUATRO COSAS, UNA EN CADA VASO, Y ANOTAMOS LO QUE PASA.' }];
+      L.forEach(function (d, k) { P.push({ vis: vasoD(d, 3) + tab(k + 1, k), txt: d[0] + ': DESPUÉS DE REVOLVER, ' + (d[1] ? 'YA NO SE VE. SE DISOLVIÓ.' : 'SE SIGUE VIENDO. NO SE DISOLVIÓ.') }); });
+      P.push({ vis: tab(4) + card('PARA SABER, HAY QUE PROBAR Y ANOTAR'), txt: 'LA TABLA NOS AYUDA A COMPARAR: EL AZÚCAR Y LA SAL SE DISUELVEN; LA ARENA Y EL BOTÓN, NO.' });
+      return P; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);
@@ -1088,6 +1213,7 @@
     '.md-cuaderno{max-width:340px;margin:0 auto;padding:12px 14px;border-radius:8px;background:repeating-linear-gradient(#FFFDF5,#FFFDF5 26px,#CFE3F7 27px);border-left:6px solid #E57373;font-weight:800}.md-cuaderno p,.md-cuaderno ul{margin:4px 0;padding:4px 6px;border-radius:8px}.md-cuaderno ul{padding-left:22px}.md-cuaderno .on{background:#FFE082}.md-cuaderno .dib{min-height:120px;display:flex;flex-direction:column;align-items:center;justify-content:center;border:2px dashed #9dbdb9;border-radius:10px;margin:6px 0}.md-cuaderno .dib svg{max-width:150px}.md-cuaderno .dib em{font-style:normal;font-size:2rem;color:#9dbdb9}.md-cuaderno small{font-size:.75rem}',
     '.md-nec{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:420px;margin:6px auto}.md-nec p{margin:0;padding:8px;border:2px dashed #9dbdb9;border-radius:14px;display:flex;flex-direction:column;align-items:center;text-align:center;opacity:.55}.md-nec p.ya{opacity:1;border-style:solid;border-color:#087E83;background:#F3FBF7}.md-nec p.on{background:#FFE082}.md-nec i{font-style:normal;font-size:1.8rem}.md-nec small{font-size:.75rem;font-weight:700}',
     '.md-cadena{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:nowrap;margin:10px 0}.md-cadena span{font-size:2.6rem}.md-cadena em{font-style:normal;font-size:1.6rem;color:#087E83}.md-cadena .md-mat{font-size:.9rem}',
+    '.md-bol{flex:1 1 140px;max-width:320px;margin:6px auto;padding:10px;border:3px solid #9dbdb9;border-radius:0 0 80px 80px;background:#F3FBF7;text-align:center}.md-bol small{display:block;font-weight:900;font-size:.75rem}.md-bol div{font-size:1.6rem;line-height:1.5;word-break:break-word}.md-bol.grande{max-width:420px}.md-grano{font-size:1.9rem;background:none;border:0;cursor:pointer;padding:2px;transition:opacity .2s,transform .2s}.md-grano.fuera{opacity:.15;transform:scale(.7)}',
     '.md-mat{display:inline-block;padding:6px 12px;border-radius:10px;border:2px solid #9dbdb9;font-weight:900;font-size:.9rem;color:#253638}',
     '.md-lupa2{display:flex;align-items:center;justify-content:center;gap:6px}.md-lupa2 svg{width:62%;max-width:260px}.md-chico{font-size:2rem}.md-plato{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:8px auto;width:min(300px,100%);min-height:150px;padding:18px;border-radius:50%;background:radial-gradient(circle,#fff 55%,#E0F2F1 56%,#fff 70%);border:4px solid #9dbdb9}.md-plato span{display:flex;flex-direction:column;align-items:center}.md-plato i{font-style:normal;font-size:2.2rem}.md-plato b{font-size:.8rem}.md-plato small{font-size:.65rem;font-weight:900;padding:1px 5px;border-radius:8px}.md-plato small.pla{background:#C8E6C9}.md-plato small.ani{background:#FFCCBC}.md-plato em{font-style:normal;font-size:2.4rem;opacity:.35}',
     '.md-aros{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:6px 0}.md-aros>div{flex:1 1 120px;max-width:200px;min-height:110px;padding:8px;border:3px dashed #9dbdb9;border-radius:50px;display:flex;flex-wrap:wrap;gap:4px;justify-content:center;align-content:flex-start}.md-aros>div.on{border-style:solid;border-color:#087E83;background:#F3FBF7}.md-aros h4{width:100%;margin:0 0 4px;text-align:center;font-size:.85rem}.md-aros .md-f{min-width:0;padding:4px 6px}.md-aros .md-f i{font-size:1.6rem}.md-aros .md-f b{font-size:.7rem}',

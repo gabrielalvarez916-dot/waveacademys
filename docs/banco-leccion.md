@@ -264,6 +264,13 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Naturales | `doblar` / `doblar_x` | tira que se dobla o no: flexible o rígido (el vidrio se rompe) |
 | Naturales | `elegir_material` / `elegir_material_x` | para qué sirve el objeto → se prueba cada material → el adecuado |
 | Naturales | `materiales` (agregado) | `props` (pruebas que se muestran) y `solo` (objetos del selector) |
+| Naturales | `mezcla_solidos` / `mezcla_solidos_x` | dos cosas separadas → juntas en un bol → se ven las partes; una sola cosa no es mezcla; práctica: ¿es una mezcla? |
+| Naturales | `separar_mano` / `separar_mano_x` | sacar con los dedos una de las cosas, de a una; la práctica es tocar los granos para sacarlos |
+| Naturales | `vaso_agua` / `vaso_agua_x` | vaso con agua: arena, piedra, aceite, corcho, tierra u hojita; al fondo, flota o se asienta esperando |
+| Naturales | `colador` / `colador_x` | colador con agujeros: qué queda arriba y qué pasa (la tierra pasa) |
+| Naturales | `filtro` / `filtro_x` | filtro de papel: atrapa tierra, café o arena fina; práctica: ¿colador o filtro? |
+| Naturales | `disolver` / `disolver_x` | echar y revolver: se disuelve (ya no se ve, pero sigue: el agua queda dulce o salada) o no |
+| Naturales | `prueba_disolver` | tabla de pruebas que se llena fila por fila (sin práctica propia: usar una genérica) |
 | Sociales | `plano` / `plano_x` | plano del barrio, puntos cardinales y recorridos |
 | Sociales | `campo_ciudad` / `campo_ciudad_x` | — |
 | Sociales | `campo_mesa` / `campo_mesa_x` | `producto`: leche, pan, dulce |
