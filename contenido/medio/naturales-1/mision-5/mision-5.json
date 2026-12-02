@@ -124,63 +124,154 @@
     }
    ],
    "carpeta": [
-    "La silla salió de un árbol que se cortó. ¿De qué es la silla?",
-    "¿De qué es la llave?",
-    "¿De qué es el balde?"
+    "DIBUJÁ 3 OBJETOS DE TU CASA 🏠 Y ESCRIBÍ AL LADO DE QUÉ MATERIAL ESTÁ HECHO CADA UNO.",
+    "LA SILLA 🪑 SALIÓ DE UN ÁRBOL QUE SE CORTÓ. ¿DE QUÉ MATERIAL ES LA SILLA?",
+    "EL LÁPIZ ✏️ ESCRIBE CON SU PUNTA Y BORRA CON SU GOMA. ¿POR QUÉ CREÉS QUE TIENE MÁS DE UN MATERIAL?",
+    "TOMI DICE: «LA MESA 🪵 ES UN MATERIAL». ¿TIENE RAZÓN? ESCRIBÍ QUÉ ES LA MESA Y CUÁL ES SU MATERIAL."
    ],
    "respuestas_carpeta": [
     [
-     "MADERA",
-     "madera",
-     "Madera",
-     "DE MADERA",
-     "de madera",
-     "De madera",
-     "PLÁSTICO",
-     "plástico",
-     "Plástico",
-     "PLASTICO",
-     "plastico",
-     "Plastico",
-     "METAL",
-     "metal",
-     "Metal"
+     "OBJETO Y MATERIAL"
     ],
     [
-     "METAL",
-     "metal",
-     "Metal",
-     "DE METAL",
-     "de metal",
-     "De metal"
+     "MADERA"
     ],
     [
-     "PLÁSTICO",
-     "plástico",
-     "Plástico",
-     "PLASTICO",
-     "plastico",
-     "Plastico",
-     "DE PLÁSTICO",
-     "de plástico",
-     "De plástico",
-     "METAL",
-     "metal",
-     "Metal"
+     "CADA PARTE TIENE SU MATERIAL"
+    ],
+    [
+     "NO, ES UN OBJETO"
     ]
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
-    "aplicar"
+    "analizar",
+    "error"
    ],
    "soluciones": {
     "incompleto": "PLÁSTICO.",
     "solo": "Depende de tu mochila.",
     "carpeta": [
-     "MADERA.",
-     "METAL.",
-     "PLÁSTICO."
+     "POR EJEMPLO: LA MESA, DE MADERA; EL VASO, DE VIDRIO; LA CUCHARA, DE METAL.",
+     "ES DE MADERA, QUE SALE DEL TRONCO DE LOS ÁRBOLES.",
+     "PORQUE CADA PARTE NECESITA UN MATERIAL DISTINTO: EL GRAFITO PARA ESCRIBIR, LA GOMA PARA BORRAR Y LA MADERA PARA SOSTENERLO.",
+     "NO. LA MESA ES UN OBJETO; SU MATERIAL ES LA MADERA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "OBJETO Y MATERIAL",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UN OBJETO ES ALGO QUE HACEN LAS PERSONAS, Y SU MATERIAL ES DE LO QUE ESTÁ HECHO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA SILLA ES DE MADERA, Y LA MADERA SALE DE LOS ÁRBOLES.",
+         "EL VASO ES DE VIDRIO Y LA CUCHARA, DE METAL.",
+         "NO LOS CONFUNDAS: LA SILLA ES EL OBJETO; LA MADERA, EL MATERIAL."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "material_de",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "material_de_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "UN OBJETO, VARIOS MATERIALES",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "MUCHOS OBJETOS ESTÁN HECHOS CON MÁS DE UN MATERIAL."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL LÁPIZ TIENE MADERA, GRAFITO, METAL Y GOMA.",
+         "LA ZAPATILLA TIENE TELA ARRIBA Y GOMA EN LA SUELA.",
+         "CADA PARTE LLEVA EL MATERIAL QUE LE SIRVE."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "partes_objeto",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "LEÉ Y ELEGÍ.",
+        "items": [
+         {
+          "cons": "✏️ ¿DE QUÉ MATERIAL ES LA PUNTA DEL LÁPIZ QUE ESCRIBE?",
+          "ops": [
+           "GRAFITO",
+           "MADERA",
+           "GOMA"
+          ],
+          "bien": "¡SÍ! EL GRAFITO ESCRIBE.",
+          "ayuda": "¿QUÉ PARTE DEJA LA MARCA EN EL PAPEL?"
+         },
+         {
+          "cons": "👟 LA SUELA DE LA ZAPATILLA PISA EL SUELO TODO EL DÍA. ¿DE QUÉ ES?",
+          "ops": [
+           "GOMA",
+           "PAPEL",
+           "VIDRIO"
+          ],
+          "bien": "¡SÍ! LA GOMA AGUANTA Y NO SE RESBALA.",
+          "ayuda": "¿QUÉ MATERIAL AGUANTA PISAR TODO EL DÍA?"
+         },
+         {
+          "cons": "🎒 LA MOCHILA TIENE TELA, PLÁSTICO Y METAL. ¿CUÁNTOS MATERIALES TIENE?",
+          "ops": [
+           "3",
+           "1",
+           "2"
+          ],
+          "bien": "¡SÍ! TRES MATERIALES.",
+          "ayuda": "CONTÁ LOS MATERIALES DE A UNO."
+         },
+         {
+          "cons": "🪑 TOMI DICE QUE SU SILLA ES SOLO DE MADERA, PERO TIENE TORNILLOS. ¿QUÉ LE FALTÓ DECIR?",
+          "ops": [
+           "QUE TAMBIÉN TIENE METAL",
+           "QUE TAMBIÉN TIENE VIDRIO",
+           "QUE TAMBIÉN TIENE LANA"
+          ],
+          "bien": "¡SÍ! LOS TORNILLOS SON DE METAL.",
+          "ayuda": "¿DE QUÉ SON LOS TORNILLOS?"
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "OBJETO",
+      "definicion": "ES ALGO QUE FABRICAN LAS PERSONAS PARA USAR.",
+      "ejemplo": "UNA SILLA 🪑, UN VASO 🥛, UNA LLAVE 🔑."
+     },
+     {
+      "concepto": "MATERIAL",
+      "definicion": "ES DE LO QUE ESTÁ HECHO UN OBJETO, COMO LA MADERA O EL VIDRIO.",
+      "ejemplo": "LA SILLA ES DE MADERA 🌳."
+     },
+     {
+      "concepto": "VARIOS MATERIALES",
+      "definicion": "UN OBJETO PUEDE TENER MÁS DE UN MATERIAL, UNO PARA CADA PARTE.",
+      "ejemplo": "EL LÁPIZ ✏️: MADERA, GRAFITO, METAL Y GOMA."
+     }
     ]
    }
   },
@@ -303,48 +394,120 @@
     }
    ],
    "carpeta": [
-    "Por la ventana se ve todo lo de afuera. ¿Cómo es: transparente, opaca o translúcida?",
-    "El cartón, ¿cómo es?",
-    "La cortina fina, ¿cómo es?"
+    "CON UNA LINTERNA 🔦, PROBÁ EN TU CASA 3 MATERIALES. ESCRIBÍ CUÁLES DEJAN PASAR LA LUZ Y CUÁLES NO.",
+    "POR LA VENTANA 🪟 SE VE TODO LO DE AFUERA. ¿EL VIDRIO ES TRANSPARENTE, TRANSLÚCIDO U OPACO?",
+    "SOFI PUSO UNA CORTINA FINA EN SU VENTANA. ENTRA LUZ, PERO NO SE VE BIEN LA CALLE. ¿CÓMO ES LA CORTINA? ¿POR QUÉ?",
+    "TOMI DICE: «EL PAPEL MANTECA 🧻 ES TRANSPARENTE PORQUE PASA LA LUZ». ¿TIENE RAZÓN? ¿POR QUÉ?"
    ],
    "respuestas_carpeta": [
     [
-     "TRANSPARENTE",
-     "transparente",
-     "Transparente"
+     "TRANSPARENTES Y OPACOS"
     ],
     [
-     "OPACO",
-     "opaco",
-     "Opaco"
+     "TRANSPARENTE"
     ],
     [
-     "TRANSLÚCIDA",
-     "translúcida",
-     "Translúcida",
-     "TRANSLUCIDA",
-     "translucida",
-     "Translucida",
-     "TRANSLÚCIDO",
-     "translúcido",
-     "Translúcido",
-     "TRANSLUCIDO",
-     "translucido",
-     "Translucido"
+     "TRANSLÚCIDA"
+    ],
+    [
+     "NO, ES TRANSLÚCIDO"
     ]
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
-    "aplicar"
+    "analizar",
+    "error"
    ],
    "soluciones": {
     "incompleto": "OPACA.",
     "solo": "Algunos dejan pasar la luz.",
     "carpeta": [
-     "TRANSPARENTE.",
-     "OPACO.",
-     "TRANSLÚCIDA."
+     "POR EJEMPLO: EL VIDRIO DEJA PASAR LA LUZ (ES TRANSPARENTE); EL CARTÓN Y LA MADERA NO (SON OPACOS).",
+     "ES TRANSPARENTE: A TRAVÉS DE ÉL SE VE TODO.",
+     "ES TRANSLÚCIDA, PORQUE DEJA PASAR UN POCO DE LUZ PERO NO SE VE CLARO A TRAVÉS.",
+     "NO. PASA UN POCO DE LUZ, PERO A TRAVÉS SE VE BORROSO: ES TRANSLÚCIDO, NO TRANSPARENTE."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "TRANSPARENTE Y OPACO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UN MATERIAL TRANSPARENTE DEJA PASAR LA LUZ, Y UNO OPACO NO LA DEJA PASAR."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL VIDRIO ES TRANSPARENTE: A TRAVÉS DE ÉL SE VE TODO.",
+         "EL CARTÓN Y LA MADERA SON OPACOS: DETRÁS SE FORMA SOMBRA.",
+         "LO PROBAMOS CON UNA LINTERNA, EN UN LUGAR OSCURO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "linterna",
+       "p": {
+        "solo": [
+         "TRANSPARENTE",
+         "OPACO"
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "linterna_x",
+       "p": {
+        "solo": [
+         "TRANSPARENTE",
+         "OPACO"
+        ]
+       }
+      }
+     },
+     {
+      "titulo": "TRANSLÚCIDO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UN MATERIAL TRANSLÚCIDO PERMITE QUE PASE ALGO DE LUZ, Y LO DE ATRÁS SE VE BORROSO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL PAPEL MANTECA Y LA CORTINA FINA SON TRANSLÚCIDOS.",
+         "TRANSLÚCIDO NO ES LO MISMO QUE TRANSPARENTE: NO SE VE CLARO.",
+         "CLARITO: TRANSPARENTE. BORROSO: TRANSLÚCIDO. NADA: OPACO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "a_traves",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "a_traves_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "TRANSPARENTE",
+      "definicion": "DEJA PASAR LA LUZ Y A TRAVÉS SE VE TODO CLARITO.",
+      "ejemplo": "EL VIDRIO DE LA VENTANA 🪟."
+     },
+     {
+      "concepto": "OPACO",
+      "definicion": "NO DEJA PASAR LA LUZ: DETRÁS SE FORMA UNA SOMBRA.",
+      "ejemplo": "EL CARTÓN 📦 Y LA MADERA."
+     },
+     {
+      "concepto": "TRANSLÚCIDO",
+      "definicion": "DEJA PASAR UN POCO DE LUZ, PERO LO DE ATRÁS SE VE BORROSO.",
+      "ejemplo": "EL PAPEL MANTECA Y LA CORTINA FINA."
+     }
     ]
    }
   },
@@ -472,42 +635,126 @@
     }
    ],
    "carpeta": [
-    "La media se estira y se dobla sin romperse. ¿Es flexible o rígida?",
-    "El ladrillo, ¿flexible o rígido?",
-    "El sorbete, ¿flexible o rígido?"
+    "BUSCÁ EN TU CASA 2 OBJETOS FLEXIBLES Y 2 OBJETOS RÍGIDOS. DIBUJALOS EN DOS COLUMNAS 📋.",
+    "LA MEDIA 🧦 SE ESTIRA Y SE DOBLA SIN ROMPERSE. ¿ES FLEXIBLE O RÍGIDA?",
+    "¿POR QUÉ LA MANGUERA DEL JARDÍN ES FLEXIBLE Y LA PARED 🧱 ES RÍGIDA? PENSÁ PARA QUÉ SIRVE CADA UNA.",
+    "ANA QUISO DOBLAR UN VIDRIO 🪟 Y DICE QUE ES FLEXIBLE. ¿TIENE RAZÓN? ¿QUÉ PASA SI SE QUIERE DOBLAR UN VIDRIO?"
    ],
    "respuestas_carpeta": [
     [
-     "FLEXIBLE",
-     "flexible",
-     "Flexible"
+     "FLEXIBLES Y RÍGIDOS"
     ],
     [
-     "RÍGIDO",
-     "rígido",
-     "Rígido",
-     "RIGIDO",
-     "rigido",
-     "Rigido"
+     "FLEXIBLE"
     ],
     [
-     "FLEXIBLE",
-     "flexible",
-     "Flexible"
+     "POR LO QUE HACEN"
+    ],
+    [
+     "NO, SE ROMPE"
     ]
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
-    "aplicar"
+    "analizar",
+    "error"
    ],
    "soluciones": {
     "incompleto": "RÍGIDA.",
     "solo": "La hoja se dobla; el lápiz no.",
     "carpeta": [
-     "FLEXIBLE.",
-     "RÍGIDO.",
-     "FLEXIBLE."
+     "POR EJEMPLO, FLEXIBLES: UNA MEDIA Y UNA HOJA. RÍGIDOS: UN LADRILLO Y UNA PIEDRA.",
+     "ES FLEXIBLE: SE DOBLA SIN ROMPERSE.",
+     "LA MANGUERA TIENE QUE DOBLARSE PARA LLEVARLA A TODOS LADOS; LA PARED TIENE QUE QUEDARSE FIRME PARA SOSTENER LA CASA.",
+     "NO. EL VIDRIO ES RÍGIDO: SI SE LO QUIERE DOBLAR, SE ROMPE."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "FLEXIBLE Y RÍGIDO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UN MATERIAL FLEXIBLE SE DOBLA SIN ROMPERSE; UNO RÍGIDO NO SE DOBLA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "SON FLEXIBLES LA GOMA DE UN GLOBO, UNA HOJA Y UNA REMERA.",
+         "SON RÍGIDOS UN LADRILLO, UNA PIEDRA Y EL VIDRIO.",
+         "CUIDADO: EL VIDRIO SE ROMPE SI LO QUEREMOS DOBLAR."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "doblar",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "doblar_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "PROBAR LOS MATERIALES",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA SABER CÓMO ES UN MATERIAL, HACEMOS PRUEBAS CON ÉL."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "¿DEJA PASAR LA LUZ? ¿SE DOBLA?",
+         "CADA PRUEBA NOS DICE ALGO DEL MATERIAL.",
+         "HAY VASOS DE VIDRIO Y VASOS DE PLÁSTICO: UN MISMO OBJETO PUEDE TENER MATERIALES DISTINTOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "materiales",
+       "p": {
+        "props": [
+         0,
+         1
+        ],
+        "solo": [
+         "VASO",
+         "CUCHARA",
+         "REMERA",
+         "MESA",
+         "BOTELLA",
+         "GLOBO",
+         "CLAVO"
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "materiales_x",
+       "p": {
+        "prop": 1
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "FLEXIBLE",
+      "definicion": "SE DOBLA SIN ROMPERSE, COMO LA GOMA O LA TELA.",
+      "ejemplo": "LA MEDIA 🧦 ES FLEXIBLE."
+     },
+     {
+      "concepto": "RÍGIDO",
+      "definicion": "NO SE DOBLA, COMO LA PIEDRA O EL LADRILLO.",
+      "ejemplo": "EL LADRILLO 🧱 ES RÍGIDO."
+     },
+     {
+      "concepto": "PROBAR",
+      "definicion": "CON PRUEBAS SABEMOS CÓMO ES UN MATERIAL: SI PASA LA LUZ, SI SE DOBLA.",
+      "ejemplo": "EL VIDRIO: TRANSPARENTE Y RÍGIDO."
+     }
     ]
    }
   },
@@ -630,63 +877,172 @@
     }
    ],
    "carpeta": [
-    "¿De qué material hacés la campera para la lluvia?",
-    "¿De qué material hacés el vaso para ver el jugo?",
-    "Tomi hizo un paraguas de papel. ¿Qué pasa?"
+    "QUERÉS HACER UNA CAMPERA PARA LA LLUVIA 🌧️. ¿QUÉ MATERIAL ELEGÍS: PAPEL, LANA O PLÁSTICO? ¿POR QUÉ?",
+    "DIBUJÁ UN VASO 🥛 PARA VER EL JUGO DE ADENTRO. ESCRIBÍ DE QUÉ MATERIAL LO HARÍAS.",
+    "UNA PELOTA ⚽ TIENE QUE REBOTAR Y NO LASTIMAR. ¿LA HARÍAS DE GOMA O DE PIEDRA? ¿POR QUÉ?",
+    "TOMI HIZO UN PARAGUAS ☂️ DE PAPEL PORQUE ES DE SU COLOR PREFERIDO. ¿QUÉ VA A PASAR CUANDO LLUEVA? ¿QUÉ MATERIAL LE CONVIENE?"
    ],
    "respuestas_carpeta": [
     [
-     "PLÁSTICO",
-     "plástico",
-     "Plástico",
-     "PLASTICO",
-     "plastico",
-     "Plastico",
-     "NAILON",
-     "nailon",
-     "Nailon",
-     "NYLON",
-     "nylon",
-     "Nylon"
+     "PLÁSTICO"
     ],
     [
-     "VIDRIO",
-     "vidrio",
-     "Vidrio",
-     "PLÁSTICO TRANSPARENTE",
-     "plástico transparente",
-     "Plástico transparente",
-     "PLASTICO TRANSPARENTE",
-     "plastico transparente",
-     "Plastico transparente"
+     "VIDRIO"
     ],
     [
-     "SE MOJA",
-     "se moja",
-     "Se moja",
-     "SE ROMPE",
-     "se rompe",
-     "Se rompe",
-     "SE MOJA Y SE ROMPE",
-     "se moja y se rompe",
-     "Se moja y se rompe",
-     "NO SIRVE",
-     "no sirve",
-     "No sirve"
+     "GOMA"
+    ],
+    [
+     "SE ROMPE; PLÁSTICO"
     ]
    ],
    "carpeta_nivel": [
+    "analizar",
     "aplicar",
-    "aplicar",
+    "analizar",
     "error"
    ],
    "soluciones": {
     "incompleto": "VER.",
     "solo": "Tu objeto y su material.",
     "carpeta": [
-     "PLÁSTICO.",
-     "VIDRIO.",
-     "SE MOJA Y SE ROMPE."
+     "PLÁSTICO, PORQUE NO DEJA PASAR EL AGUA Y ES FLEXIBLE PARA PODER MOVERSE.",
+     "DE VIDRIO O DE PLÁSTICO TRANSPARENTE, PARA PODER VER EL JUGO.",
+     "DE GOMA: ES FLEXIBLE Y REBOTA. LA PIEDRA ES RÍGIDA Y LASTIMA.",
+     "EL PAPEL SE VA A MOJAR Y SE VA A ROMPER. LE CONVIENE EL PLÁSTICO, QUE NO DEJA PASAR EL AGUA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "PARA QUÉ SIRVE",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA ELEGIR UN MATERIAL, PRIMERO PENSAMOS PARA QUÉ VA A SERVIR EL OBJETO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL PARAGUAS TIENE QUE NO DEJAR PASAR EL AGUA.",
+         "LA VENTANA TIENE QUE DEJAR VER LO DE AFUERA.",
+         "EL MATERIAL ADECUADO ES EL QUE SIRVE MEJOR."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "elegir_material",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "elegir_material_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "LINDO NO ES LO MISMO QUE ÚTIL",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UN MATERIAL LINDO NO SIEMPRE ES EL QUE MEJOR SIRVE PARA UN OBJETO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "UN PARAGUAS DE PAPEL SE ROMPE CON LA LLUVIA.",
+         "UN VASO DE CARTÓN NO DEJA VER EL JUGO.",
+         "ANTES DE ELEGIR, PROBAMOS EL MATERIAL."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "CASO",
+        "items": [
+         {
+          "nombre": "EL PARAGUAS DE TOMI",
+          "inicio": "LEEMOS QUÉ LE PASÓ A TOMI.",
+          "texto": "TOMI HIZO UN PARAGUAS CON {{PAPEL DE COLORES MUY LINDO|LO ELIGIÓ PORQUE LE GUSTABA CÓMO SE VEÍA.}}. EMPEZÓ A LLOVER Y {{EL PAPEL SE MOJÓ Y SE ROMPIÓ|EL PAPEL NO SIRVE PARA LA LLUVIA.}}. LA PRÓXIMA VEZ {{LO VA A HACER DE PLÁSTICO|EL PLÁSTICO NO DEJA PASAR EL AGUA.}}.",
+          "cierre": "PRIMERO PENSAMOS PARA QUÉ SIRVE.",
+          "cierre_txt": "EL MATERIAL TIENE QUE SERVIR, NO SOLO SER LINDO."
+         },
+         {
+          "nombre": "LA PELOTA DE ANA",
+          "inicio": "LEEMOS LO QUE ELIGIÓ ANA.",
+          "texto": "ANA QUERÍA UNA PELOTA {{DE MADERA BRILLANTE|LE PARECÍA MUY LINDA.}}. AL TIRARLA, {{NO REBOTÓ Y GOLPEÓ FUERTE|LA MADERA ES RÍGIDA.}}. POR ESO LAS PELOTAS SON {{DE GOMA|LA GOMA ES FLEXIBLE Y REBOTA.}}.",
+          "cierre": "PARA REBOTAR, GOMA.",
+          "cierre_txt": "EL MATERIAL ADECUADO ES EL QUE SIRVE MEJOR."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "PENSÁ PARA QUÉ SIRVE Y ELEGÍ.",
+        "items": [
+         {
+          "cons": "🧤 QUEREMOS GUANTES PARA LAVAR LOS PLATOS SIN MOJARNOS LAS MANOS. ¿DE QUÉ LOS HACEMOS?",
+          "ops": [
+           "DE GOMA",
+           "DE PAPEL",
+           "DE LANA"
+          ],
+          "bien": "¡SÍ! LA GOMA NO DEJA PASAR EL AGUA.",
+          "ayuda": "¿QUÉ MATERIAL NO SE MOJA Y SE DOBLA?"
+         },
+         {
+          "cons": "🪟 SOFI QUIERE UNA VENTANA DE MADERA PORQUE LE GUSTA EL COLOR. ¿QUÉ PROBLEMA VA A TENER?",
+          "ops": [
+           "NO VA A PODER VER AFUERA",
+           "SE VA A DOBLAR CON EL VIENTO",
+           "VA A SER TRANSPARENTE"
+          ],
+          "bien": "¡SÍ! LA MADERA ES OPACA.",
+          "ayuda": "¿LA MADERA DEJA PASAR LA LUZ?"
+         },
+         {
+          "cons": "🥄 ¿POR QUÉ LAS CUCHARAS NO SE HACEN DE PAPEL?",
+          "ops": [
+           "PORQUE EL PAPEL SE MOJA Y SE DOBLA",
+           "PORQUE EL PAPEL ES TRANSPARENTE",
+           "PORQUE EL PAPEL ES MUY PESADO"
+          ],
+          "bien": "¡SÍ! LA CUCHARA TIENE QUE SER FIRME.",
+          "ayuda": "PENSÁ QUÉ PASA CON EL PAPEL EN LA SOPA."
+         },
+         {
+          "cons": "🎈 ¿POR QUÉ LOS GLOBOS SON DE GOMA?",
+          "ops": [
+           "PORQUE SE ESTIRA SIN ROMPERSE",
+           "PORQUE ES RÍGIDA",
+           "PORQUE ES OPACA"
+          ],
+          "bien": "¡SÍ! LA GOMA ES FLEXIBLE.",
+          "ayuda": "¿QUÉ LE PASA AL GLOBO CUANDO LO INFLÁS?"
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "PARA QUÉ SIRVE",
+      "definicion": "ANTES DE ELEGIR EL MATERIAL, PENSAMOS QUÉ TIENE QUE HACER EL OBJETO.",
+      "ejemplo": "EL PARAGUAS ☂️ NO TIENE QUE DEJAR PASAR EL AGUA."
+     },
+     {
+      "concepto": "ADECUADO",
+      "definicion": "EL MATERIAL ADECUADO ES EL QUE SIRVE MEJOR PARA ESE OBJETO.",
+      "ejemplo": "LA VENTANA 🪟 ES DE VIDRIO PARA VER AFUERA."
+     },
+     {
+      "concepto": "LINDO NO ALCANZA",
+      "definicion": "UN MATERIAL LINDO PUEDE NO SERVIR PARA ESE OBJETO.",
+      "ejemplo": "UN PARAGUAS DE PAPEL SE ROMPE."
+     }
     ]
    }
   }
@@ -694,193 +1050,429 @@
  "act": {
   "1": [
    {
-    "t": "multiple_choice",
-    "p": "¿DE QUÉ ES LA CUCHARA?",
-    "o": [
-     "METAL",
-     "PAPEL",
-     "TELA"
-    ],
-    "r": {
-     "correcta": "METAL"
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA OBJETO CON SU MATERIAL.",
+    "o": {
+     "izquierda": [
+      "🪑 SILLA",
+      "🥛 VASO",
+      "🥄 CUCHARA",
+      "🧣 BUFANDA"
+     ],
+     "derecha": [
+      "MADERA",
+      "VIDRIO",
+      "METAL",
+      "LANA"
+     ]
     },
-    "e": "ES DE METAL.",
+    "r": {
+     "pares": {
+      "🪑 SILLA": "MADERA",
+      "🥛 VASO": "VIDRIO",
+      "🥄 CUCHARA": "METAL",
+      "🧣 BUFANDA": "LANA"
+     }
+    },
+    "e": "SILLA: MADERA. VASO: VIDRIO. CUCHARA: METAL. BUFANDA: LANA.",
     "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "SOFI DICE QUE LA MESA ES UN MATERIAL. ¿QUÉ ES EN REALIDAD?",
+    "t": "classify",
+    "p": "[[esquema]] ¿ES UN OBJETO O UN MATERIAL?",
+    "o": {
+     "elementos": [
+      "MESA",
+      "MADERA",
+      "VASO",
+      "VIDRIO",
+      "LLAVE",
+      "METAL"
+     ],
+     "categorias": [
+      "OBJETO",
+      "MATERIAL"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "MESA": "OBJETO",
+      "MADERA": "MATERIAL",
+      "VASO": "OBJETO",
+      "VIDRIO": "MATERIAL",
+      "LLAVE": "OBJETO",
+      "METAL": "MATERIAL"
+     }
+    },
+    "e": "MESA, VASO Y LLAVE SON OBJETOS; MADERA, VIDRIO Y METAL, MATERIALES.",
+    "n": "analizar"
+   },
+   {
+    "t": "multi_select",
+    "p": "TOCÁ LOS MATERIALES QUE TIENE UN LÁPIZ ✏️.",
     "o": [
-     "UN OBJETO DE MADERA",
-     "UN MATERIAL",
-     "UN SER VIVO"
+     "MADERA",
+     "GRAFITO",
+     "GOMA",
+     "METAL",
+     "VIDRIO"
     ],
     "r": {
-     "correcta": "UN OBJETO DE MADERA"
+     "correctas": [
+      "MADERA",
+      "GRAFITO",
+      "GOMA",
+      "METAL"
+     ]
     },
-    "e": "LA MADERA ES EL MATERIAL.",
+    "e": "EL LÁPIZ TIENE MADERA, GRAFITO, METAL Y GOMA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LUCAS ESCRIBIÓ DE QUÉ ESTÁ HECHO CADA OBJETO. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "LA SILLA ES DE MADERA",
+      "EL VASO ES DE VIDRIO",
+      "LA LLAVE ES DE LANA",
+      "LA BUFANDA ES DE LANA"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "LA LLAVE ES DE METAL.",
     "n": "error"
    }
   ],
   "2": [
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ MATERIAL ES TRANSPARENTE?",
-    "o": [
-     "VIDRIO",
-     "MADERA",
-     "CARTÓN"
-    ],
-    "r": {
-     "correcta": "VIDRIO"
+    "t": "classify",
+    "p": "[[esquema]] ¿CÓMO ES CADA MATERIAL CON LA LUZ?",
+    "o": {
+     "elementos": [
+      "VIDRIO",
+      "CARTÓN",
+      "PAPEL MANTECA",
+      "MADERA",
+      "BOLSA TRANSPARENTE",
+      "CORTINA FINA"
+     ],
+     "categorias": [
+      "TRANSPARENTE",
+      "TRANSLÚCIDO",
+      "OPACO"
+     ]
     },
-    "e": "SE VE A TRAVÉS.",
-    "n": "recordar"
+    "r": {
+     "categorias": {
+      "VIDRIO": "TRANSPARENTE",
+      "CARTÓN": "OPACO",
+      "PAPEL MANTECA": "TRANSLÚCIDO",
+      "MADERA": "OPACO",
+      "BOLSA TRANSPARENTE": "TRANSPARENTE",
+      "CORTINA FINA": "TRANSLÚCIDO"
+     }
+    },
+    "e": "VIDRIO Y BOLSA: TRANSPARENTES. PAPEL MANTECA Y CORTINA: TRANSLÚCIDOS. CARTÓN Y MADERA: OPACOS.",
+    "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "NO SE VE NADA A TRAVÉS DE LA PUERTA. ¿CÓMO ES?",
+    "p": "[[comparar]] SOFI Y TOMI PROBARON EL CARTÓN CON LA LINTERNA. ¿QUIÉN TIENE RAZÓN?",
     "o": [
-     "OPACA",
-     "TRANSPARENTE",
-     "TRANSLÚCIDA"
+     "SOFI: NO PASA LA LUZ, ES OPACO",
+     "TOMI: PASA TODA LA LUZ, ES TRANSPARENTE"
     ],
     "r": {
-     "correcta": "OPACA"
+     "correcta": "SOFI: NO PASA LA LUZ, ES OPACO"
     },
-    "e": "NO PASA LA LUZ.",
+    "e": "DETRÁS DEL CARTÓN SE FORMA SOMBRA: ES OPACO.",
+    "n": "analizar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] UNÍ LO QUE SE VE A TRAVÉS CON EL TIPO DE MATERIAL.",
+    "o": {
+     "izquierda": [
+      "SE VE CLARITO",
+      "SE VE BORROSO",
+      "NO SE VE NADA"
+     ],
+     "derecha": [
+      "TRANSPARENTE",
+      "TRANSLÚCIDO",
+      "OPACO"
+     ]
+    },
+    "r": {
+     "pares": {
+      "SE VE CLARITO": "TRANSPARENTE",
+      "SE VE BORROSO": "TRANSLÚCIDO",
+      "NO SE VE NADA": "OPACO"
+     }
+    },
+    "e": "CLARITO: TRANSPARENTE. BORROSO: TRANSLÚCIDO. NADA: OPACO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "QUERÉS QUE ENTRE LUZ AL BAÑO, PERO QUE NO SE VEA DESDE AFUERA. ¿QUÉ VIDRIO PONÉS?",
+    "o": [
+     "UNO TRANSLÚCIDO, COMO EL ESMERILADO",
+     "UNO TRANSPARENTE, COMO EL DE LA VENTANA",
+     "NINGUNO: UNA TABLA DE MADERA OPACA"
+    ],
+    "r": {
+     "correcta": "UNO TRANSLÚCIDO, COMO EL ESMERILADO"
+    },
+    "e": "EL TRANSLÚCIDO DEJA PASAR LUZ PERO NO SE VE CLARO.",
     "n": "analizar"
    }
   ],
   "3": [
    {
-    "t": "multiple_choice",
-    "p": "¿CUÁL ES FLEXIBLE?",
-    "o": [
-     "LA GOMA",
-     "LA PIEDRA",
-     "EL LADRILLO"
-    ],
-    "r": {
-     "correcta": "LA GOMA"
+    "t": "classify",
+    "p": "[[esquema]] ¿FLEXIBLE O RÍGIDO?",
+    "o": {
+     "elementos": [
+      "🧦 MEDIA",
+      "🧱 LADRILLO",
+      "📄 HOJA",
+      "🪨 PIEDRA",
+      "🎈 GLOBO",
+      "🪟 VIDRIO"
+     ],
+     "categorias": [
+      "FLEXIBLE",
+      "RÍGIDO"
+     ]
     },
-    "e": "SE DOBLA.",
+    "r": {
+     "categorias": {
+      "🧦 MEDIA": "FLEXIBLE",
+      "🧱 LADRILLO": "RÍGIDO",
+      "📄 HOJA": "FLEXIBLE",
+      "🪨 PIEDRA": "RÍGIDO",
+      "🎈 GLOBO": "FLEXIBLE",
+      "🪟 VIDRIO": "RÍGIDO"
+     }
+    },
+    "e": "MEDIA, HOJA Y GLOBO SE DOBLAN; LADRILLO, PIEDRA Y VIDRIO NO.",
     "n": "aplicar"
    },
    {
-    "t": "short_answer",
-    "p": "UN OBJETO NO SE DOBLA. ¿CÓMO ES?",
-    "o": {},
+    "t": "tap_text",
+    "p": "[[error]] EMA ANOTÓ SUS PRUEBAS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "LA GOMA SE DOBLA: ES FLEXIBLE",
+      "EL PAPEL SE DOBLA: ES FLEXIBLE",
+      "EL VIDRIO SE DOBLA: ES FLEXIBLE",
+      "LA PIEDRA NO SE DOBLA: ES RÍGIDA"
+     ],
+     "modo": "lineas"
+    },
     "r": {
-     "acepta": [
-      "RÍGIDO",
-      "rígido",
-      "Rígido",
-      "RIGIDO",
-      "rigido",
-      "Rigido",
-      "RÍGIDA",
-      "rígida",
-      "Rígida",
-      "RIGIDA",
-      "rigida",
-      "Rigida"
+     "tocar": [
+      2
      ]
     },
-    "e": "RÍGIDO.",
+    "e": "EL VIDRIO ES RÍGIDO: SI LO DOBLÁS, SE ROMPE.",
+    "n": "error"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ LOS PASOS PARA PROBAR SI UN MATERIAL ES FLEXIBLE.",
+    "o": [
+     "MIRO SI SE DOBLÓ",
+     "TOMO UNA TIRA DEL MATERIAL",
+     "ANOTO: FLEXIBLE O RÍGIDO",
+     "EMPUJO LAS PUNTAS DESPACITO"
+    ],
+    "r": {
+     "orden": [
+      "TOMO UNA TIRA DEL MATERIAL",
+      "EMPUJO LAS PUNTAS DESPACITO",
+      "MIRO SI SE DOBLÓ",
+      "ANOTO: FLEXIBLE O RÍGIDO"
+     ]
+    },
+    "e": "TIRA, EMPUJAR, MIRAR Y ANOTAR.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "LA MANGUERA DEL JARDÍN SE DOBLA PARA LLEVARLA A TODOS LADOS. ¿CÓMO ES SU MATERIAL?",
+    "o": [
+     "FLEXIBLE",
+     "RÍGIDO",
+     "TRANSPARENTE"
+    ],
+    "r": {
+     "correcta": "FLEXIBLE"
+    },
+    "e": "SE DOBLA SIN ROMPERSE: ES FLEXIBLE.",
     "n": "aplicar"
    }
   ],
   "4": [
    {
-    "t": "multiple_choice",
-    "p": "¿DE QUÉ HACÉS UN PARAGUAS?",
-    "o": [
-     "PLÁSTICO",
-     "PAPEL",
-     "MADERA"
-    ],
-    "r": {
-     "correcta": "PLÁSTICO"
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA OBJETO CON SU MATERIAL ADECUADO.",
+    "o": {
+     "izquierda": [
+      "☂️ PARAGUAS",
+      "🪟 VENTANA",
+      "⚽ PELOTA"
+     ],
+     "derecha": [
+      "PLÁSTICO: NO PASA EL AGUA",
+      "VIDRIO: SE VE A TRAVÉS",
+      "GOMA: REBOTA"
+     ]
     },
-    "e": "NO DEJA PASAR EL AGUA.",
+    "r": {
+     "pares": {
+      "☂️ PARAGUAS": "PLÁSTICO: NO PASA EL AGUA",
+      "🪟 VENTANA": "VIDRIO: SE VE A TRAVÉS",
+      "⚽ PELOTA": "GOMA: REBOTA"
+     }
+    },
+    "e": "PARAGUAS: PLÁSTICO. VENTANA: VIDRIO. PELOTA: GOMA.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "¿POR QUÉ LA VENTANA ES DE VIDRIO?",
+    "p": "[[comparar]] DOS CHICOS ELIGEN EL MATERIAL DE UN VASO PARA JUGO. ¿QUIÉN ELIGIÓ MEJOR?",
     "o": [
-     "PARA VER AFUERA",
-     "PARA QUE PESE",
-     "PARA QUE SE DOBLE"
+     "ANA: VIDRIO, PORQUE SE VE EL JUGO Y NO SE MOJA",
+     "JUAN: CARTÓN PINTADO, PORQUE ES MÁS LINDO"
     ],
     "r": {
-     "correcta": "PARA VER AFUERA"
+     "correcta": "ANA: VIDRIO, PORQUE SE VE EL JUGO Y NO SE MOJA"
     },
-    "e": "EL VIDRIO ES TRANSPARENTE.",
+    "e": "EL CARTÓN ES OPACO Y SE ABLANDA CON EL JUGO.",
     "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] COMPLETÁ LOS PASOS PARA ELEGIR UN MATERIAL: PIENSO PARA QUÉ SIRVE EL OBJETO → PRUEBO LOS ___ → ELIJO EL ADECUADO",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "MATERIALES",
+       "materiales",
+       "Materiales"
+      ]
+     ]
+    },
+    "e": "PRIMERO PIENSO, DESPUÉS PRUEBO LOS MATERIALES Y ELIJO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI HIZO ESTOS OBJETOS. TOCÁ EL QUE TIENE EL MATERIAL MAL ELEGIDO.",
+    "o": {
+     "segmentos": [
+      "UN VASO DE VIDRIO",
+      "UN PARAGUAS DE PAPEL",
+      "UNA PELOTA DE GOMA",
+      "UNA SILLA DE MADERA"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "EL PAPEL SE MOJA Y SE ROMPE CON LA LLUVIA.",
+    "n": "error"
    }
   ],
   "5": [
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿DE QUÉ ES LA BOTELLA?",
+    "p": "[[escape]] ES TRANSPARENTE, ES RÍGIDO Y SE ROMPE SI LO QUERÉS DOBLAR. ¿QUÉ MATERIAL ES?",
     "o": [
-     "PLÁSTICO",
-     "MADERA",
-     "TELA"
+     "VIDRIO",
+     "GOMA",
+     "CARTÓN"
     ],
     "r": {
-     "correcta": "PLÁSTICO"
+     "correcta": "VIDRIO"
     },
-    "e": "PLÁSTICO.",
-    "tiempo": 30,
+    "e": "EL VIDRIO ES TRANSPARENTE Y RÍGIDO.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:0,2,v,6;7,4,h,5;3,0,h,8;2,4,v,6]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) MATERIAL QUE SALE DE LOS ÁRBOLES 🌳 ___ 2) NO DEJA PASAR LA LUZ 📦 ___ 3) SE DOBLA SIN ROMPERSE 🧦 ___ 4) TRANSPARENTE, COMO LA VENTANA 🪟 ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "MADERA",
+       "madera"
+      ],
+      [
+       "OPACO",
+       "opaco"
+      ],
+      [
+       "FLEXIBLE",
+       "flexible"
+      ],
+      [
+       "VIDRIO",
+       "vidrio"
+      ]
+     ]
+    },
+    "e": "MADERA, OPACO, FLEXIBLE Y VIDRIO.",
     "n": "recordar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CUÁL ES OPACO?",
-    "o": [
-     "CARTÓN",
-     "VIDRIO",
-     "AGUA"
-    ],
-    "r": {
-     "correcta": "CARTÓN"
-    },
-    "e": "NO PASA LA LUZ.",
-    "tiempo": 30,
-    "n": "aplicar"
-   },
-   {
     "t": "short_answer",
-    "p": "RELÁMPAGO. LA TELA, ¿FLEXIBLE O RÍGIDA?",
+    "p": "[[armar:GOMA:⚽]] LAS PELOTAS REBOTAN PORQUE ESTÁN HECHAS DE UN MATERIAL FLEXIBLE. ARMÁ SU NOMBRE.",
     "o": {},
     "r": {
      "acepta": [
-      "FLEXIBLE",
-      "flexible",
-      "Flexible"
+      "GOMA",
+      "goma",
+      "Goma",
+      "LA GOMA",
+      "la goma",
+      "La goma"
      ]
     },
-    "e": "FLEXIBLE.",
-    "tiempo": 30,
+    "e": "LA GOMA ES FLEXIBLE Y REBOTA.",
     "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CON QUÉ SE HACE UNA PELOTA QUE PICA?",
+    "t": "multi_select",
+    "p": "TOCÁ LOS MATERIALES QUE SON RÍGIDOS Y OPACOS A LA VEZ.",
     "o": [
-     "GOMA",
+     "MADERA GRUESA",
+     "PIEDRA",
      "VIDRIO",
-     "PIEDRA"
+     "PAPEL",
+     "TELA"
     ],
     "r": {
-     "correcta": "GOMA"
+     "correctas": [
+      "MADERA GRUESA",
+      "PIEDRA"
+     ]
     },
-    "e": "LA GOMA REBOTA.",
-    "tiempo": 30,
-    "n": "aplicar"
+    "e": "EL VIDRIO ES RÍGIDO PERO TRANSPARENTE; EL PAPEL Y LA TELA SON FLEXIBLES.",
+    "n": "analizar"
    }
   ]
  },
@@ -891,68 +1483,108 @@
     "t": "multiple_choice",
     "p": "¿QUÉ ES UN MATERIAL?",
     "o": [
-     "CON LO QUE SE HACE ALGO",
-     "UN JUEGO DE PATIO",
-     "UN ANIMAL DE CAMPO"
+     "DE LO QUE ESTÁ HECHO UN OBJETO",
+     "UN OBJETO QUE USAMOS TODOS LOS DÍAS",
+     "EL LUGAR DONDE GUARDAMOS COSAS"
     ],
     "r": {
-     "correcta": "CON LO QUE SE HACE ALGO"
+     "correcta": "DE LO QUE ESTÁ HECHO UN OBJETO"
     },
-    "e": "MADERA, METAL, VIDRIO.",
+    "e": "LA MADERA, EL VIDRIO Y EL METAL SON MATERIALES.",
     "n": "recordar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "classify",
+    "p": "¿ES UN OBJETO O UN MATERIAL?",
+    "o": {
+     "elementos": [
+      "🪑 SILLA",
+      "MADERA",
+      "🔑 LLAVE",
+      "METAL"
+     ],
+     "categorias": [
+      "OBJETO",
+      "MATERIAL"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🪑 SILLA": "OBJETO",
+      "MADERA": "MATERIAL",
+      "🔑 LLAVE": "OBJETO",
+      "METAL": "MATERIAL"
+     }
+    },
+    "e": "SILLA Y LLAVE SON OBJETOS; MADERA Y METAL, MATERIALES.",
+    "n": "aplicar"
    }
   ],
   [
    1,
    {
     "t": "short_answer",
-    "p": "¿DE QUÉ ES LA LLAVE?",
+    "p": "LA BUFANDA SE HIZO CON EL PELO DE LA OVEJA. ¿DE QUÉ MATERIAL ES?",
     "o": {},
     "r": {
      "acepta": [
-      "METAL",
-      "metal",
-      "Metal",
-      "DE METAL",
-      "de metal",
-      "De metal"
+      "LANA",
+      "lana",
+      "Lana",
+      "DE LANA",
+      "de lana",
+      "De lana"
      ]
     },
-    "e": "METAL.",
+    "e": "ES DE LANA.",
     "n": "aplicar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "multiple_choice",
-    "p": "EL LÁPIZ TIENE…",
-    "o": [
-     "MADERA Y GRAFITO",
-     "SOLO VIDRIO",
-     "SOLO TELA"
-    ],
-    "r": {
-     "correcta": "MADERA Y GRAFITO"
-    },
-    "e": "DOS MATERIALES.",
-    "n": "recordar"
    }
   ],
   [
    2,
    {
     "t": "multiple_choice",
-    "p": "¿CÓMO ES LA VENTANA?",
+    "p": "POR LA VENTANA SE VE TODO LO DE AFUERA. ¿CÓMO ES EL VIDRIO?",
     "o": [
      "TRANSPARENTE",
-     "OPACA",
-     "FLEXIBLE"
+     "OPACO",
+     "TRANSLÚCIDO"
     ],
     "r": {
      "correcta": "TRANSPARENTE"
     },
-    "e": "SE VE A TRAVÉS.",
+    "e": "SE VE TODO CLARITO.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "matching",
+    "p": "UNÍ CADA MATERIAL CON CÓMO ES CON LA LUZ.",
+    "o": {
+     "izquierda": [
+      "CARTÓN",
+      "VIDRIO",
+      "PAPEL MANTECA"
+     ],
+     "derecha": [
+      "OPACO",
+      "TRANSPARENTE",
+      "TRANSLÚCIDO"
+     ]
+    },
+    "r": {
+     "pares": {
+      "CARTÓN": "OPACO",
+      "VIDRIO": "TRANSPARENTE",
+      "PAPEL MANTECA": "TRANSLÚCIDO"
+     }
+    },
+    "e": "CARTÓN: OPACO. VIDRIO: TRANSPARENTE. PAPEL MANTECA: TRANSLÚCIDO.",
     "n": "aplicar"
    }
   ],
@@ -960,33 +1592,16 @@
    2,
    {
     "t": "multiple_choice",
-    "p": "LA CORTINA FINA DEJA PASAR UN POCO DE LUZ. ES…",
+    "p": "TOMI DICE QUE LA CORTINA FINA ES TRANSPARENTE. ¿QUÉ LE DIRÍAS?",
     "o": [
-     "TRANSLÚCIDA",
-     "TRANSPARENTE",
-     "OPACA"
+     "NO: ES TRANSLÚCIDA, SE VE BORROSO",
+     "SÍ: SE VE TODO CLARITO",
+     "NO: ES OPACA, NO PASA LUZ"
     ],
     "r": {
-     "correcta": "TRANSLÚCIDA"
+     "correcta": "NO: ES TRANSLÚCIDA, SE VE BORROSO"
     },
-    "e": "PASA POCA LUZ.",
-    "n": "analizar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "TOMI DICE QUE EL CARTÓN ES TRANSPARENTE. ¿ESTÁ BIEN?",
-    "o": [
-     "NO: ES OPACO",
-     "SÍ: ES TRANSPARENTE",
-     "SÍ: ES FLEXIBLE"
-    ],
-    "r": {
-     "correcta": "NO: ES OPACO"
-    },
-    "e": "NO PASA LA LUZ.",
+    "e": "PASA UN POCO DE LUZ, PERO NO SE VE CLARO.",
     "n": "error"
    }
   ],
@@ -994,33 +1609,45 @@
    3,
    {
     "t": "multiple_choice",
-    "p": "¿CUÁL ES RÍGIDO?",
+    "p": "¿QUÉ QUIERE DECIR QUE UN MATERIAL ES FLEXIBLE?",
     "o": [
-     "EL LADRILLO",
-     "LA MEDIA",
-     "EL PAPEL"
+     "QUE SE DOBLA SIN ROMPERSE",
+     "QUE DEJA PASAR LA LUZ",
+     "QUE NO SE DOBLA"
     ],
     "r": {
-     "correcta": "EL LADRILLO"
+     "correcta": "QUE SE DOBLA SIN ROMPERSE"
     },
-    "e": "NO SE DOBLA.",
-    "n": "aplicar"
+    "e": "FLEXIBLE: SE DOBLA SIN ROMPERSE.",
+    "n": "recordar"
    }
   ],
   [
    3,
    {
-    "t": "short_answer",
-    "p": "LA GOMA SE DOBLA SIN ROMPERSE. ES…",
-    "o": {},
-    "r": {
-     "acepta": [
+    "t": "classify",
+    "p": "¿FLEXIBLE O RÍGIDO?",
+    "o": {
+     "elementos": [
+      "🧦 MEDIA",
+      "🧱 LADRILLO",
+      "🎈 GLOBO",
+      "🪨 PIEDRA"
+     ],
+     "categorias": [
       "FLEXIBLE",
-      "flexible",
-      "Flexible"
+      "RÍGIDO"
      ]
     },
-    "e": "FLEXIBLE.",
+    "r": {
+     "categorias": {
+      "🧦 MEDIA": "FLEXIBLE",
+      "🧱 LADRILLO": "RÍGIDO",
+      "🎈 GLOBO": "FLEXIBLE",
+      "🪨 PIEDRA": "RÍGIDO"
+     }
+    },
+    "e": "MEDIA Y GLOBO: FLEXIBLES. LADRILLO Y PIEDRA: RÍGIDOS.",
     "n": "aplicar"
    }
   ],
@@ -1028,14 +1655,14 @@
    3,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ PASA SI DOBLÁS UN VIDRIO?",
+    "p": "ANA QUIERE DOBLAR UN VIDRIO. ¿QUÉ VA A PASAR?",
     "o": [
-     "SE ROMPE",
-     "SE ESTIRA",
-     "SE DOBLA"
+     "SE VA A ROMPER",
+     "SE VA A DOBLAR",
+     "SE VA A ESTIRAR"
     ],
     "r": {
-     "correcta": "SE ROMPE"
+     "correcta": "SE VA A ROMPER"
     },
     "e": "EL VIDRIO ES RÍGIDO.",
     "n": "analizar"
@@ -1044,21 +1671,38 @@
   [
    4,
    {
+    "t": "multiple_choice",
+    "p": "¿QUÉ MATERIAL CONVIENE PARA HACER UN PARAGUAS?",
+    "o": [
+     "PLÁSTICO",
+     "PAPEL",
+     "TELA FINA"
+    ],
+    "r": {
+     "correcta": "PLÁSTICO"
+    },
+    "e": "NO DEJA PASAR EL AGUA.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
     "t": "ordering",
     "p": "ORDENÁ LOS PASOS PARA ELEGIR UN MATERIAL.",
     "o": [
-     "ELIJO",
-     "PRUEBO",
-     "¿PARA QUÉ SIRVE?"
+     "ELIJO EL MATERIAL ADECUADO",
+     "PIENSO PARA QUÉ SIRVE",
+     "PRUEBO LOS MATERIALES"
     ],
     "r": {
      "orden": [
-      "¿PARA QUÉ SIRVE?",
-      "ELIJO",
-      "PRUEBO"
+      "PIENSO PARA QUÉ SIRVE",
+      "PRUEBO LOS MATERIALES",
+      "ELIJO EL MATERIAL ADECUADO"
      ]
     },
-    "e": "PRIMERO PENSAR, DESPUÉS ELEGIR Y PROBAR.",
+    "e": "PENSAR, PROBAR Y ELEGIR.",
     "n": "aplicar"
    }
   ],
@@ -1066,64 +1710,38 @@
    4,
    {
     "t": "multiple_choice",
-    "p": "¿DE QUÉ HACÉS UNA PELOTA QUE PICA?",
+    "p": "UNA PELOTA DE MADERA ES MUY LINDA. ¿POR QUÉ NO CONVIENE?",
     "o": [
-     "GOMA",
-     "VIDRIO",
-     "PAPEL"
+     "ES RÍGIDA: NO REBOTA Y LASTIMA",
+     "ES TRANSPARENTE Y NO SE VE",
+     "ES FLEXIBLE Y SE ROMPE"
     ],
     "r": {
-     "correcta": "GOMA"
+     "correcta": "ES RÍGIDA: NO REBOTA Y LASTIMA"
     },
-    "e": "LA GOMA REBOTA.",
-    "n": "aplicar"
+    "e": "LAS PELOTAS SON DE GOMA, QUE ES FLEXIBLE.",
+    "n": "analizar"
    }
   ],
   [
    4,
    {
-    "t": "multiple_choice",
-    "p": "SOFI HIZO UNA VENTANA DE MADERA. ¿QUÉ PROBLEMA HAY?",
-    "o": [
-     "NO SE VE AFUERA",
-     "SE MOJA LA CASA",
-     "NINGUNO"
-    ],
-    "r": {
-     "correcta": "NO SE VE AFUERA"
-    },
-    "e": "LA MADERA ES OPACA.",
-    "n": "error"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "short_answer",
-    "p": "¿DE QUÉ MATERIAL ES UN BUEN PARAGUAS?",
+    "t": "fill_blank",
+    "p": "COMPLETÁ: EL MATERIAL QUE SIRVE MEJOR PARA UN OBJETO ES EL MATERIAL ___.",
     "o": {},
     "r": {
-     "acepta": [
-      "PLÁSTICO",
-      "plástico",
-      "Plástico",
-      "PLASTICO",
-      "plastico",
-      "Plastico",
-      "NAILON",
-      "nailon",
-      "Nailon",
-      "NYLON",
-      "nylon",
-      "Nylon",
-      "TELA IMPERMEABLE",
-      "tela impermeable",
-      "Tela impermeable"
+     "huecos": [
+      [
+       "ADECUADO",
+       "adecuado",
+       "Adecuado"
+      ]
      ]
     },
-    "e": "PLÁSTICO.",
-    "n": "aplicar"
+    "e": "ES EL MATERIAL ADECUADO.",
+    "n": "recordar"
    }
   ]
- ]
+ ],
+ "actualizar_preguntas": true
 }

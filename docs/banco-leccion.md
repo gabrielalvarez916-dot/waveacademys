@@ -257,6 +257,13 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Naturales | `laguna` / `laguna_x` | la laguna por partes (agua, orilla con barro, aire) y quién vive en cada una; práctica: tocar la parte donde vive |
 | Naturales | `habitantes` | los habitantes de la laguna (también las plantas) y lo que no es habitante (seres inertes); práctica con una genérica |
 | Naturales | `vivo_inerte` / `vivo_inerte_x` | cuatro preguntas (nace, crece, se alimenta, tiene crías o semillas) → ser vivo o ser inerte; práctica: clasificar |
+| Naturales | `material_de` / `material_de_x` | objeto → material → de dónde viene (madera, vidrio, metal, plástico, lana, papel, arcilla); práctica: de qué es o qué material es |
+| Naturales | `partes_objeto` | un objeto con varios materiales (lápiz, zapatilla, mochila, silla), parte por parte; práctica con una genérica |
+| Naturales | `linterna` / `linterna_x` | linterna, material y pared: transparente, translúcido u opaco (`solo`: tipos ya explicados) |
+| Naturales | `a_traves` / `a_traves_x` | un gato detrás del material: se ve clarito, borroso o nada |
+| Naturales | `doblar` / `doblar_x` | tira que se dobla o no: flexible o rígido (el vidrio se rompe) |
+| Naturales | `elegir_material` / `elegir_material_x` | para qué sirve el objeto → se prueba cada material → el adecuado |
+| Naturales | `materiales` (agregado) | `props` (pruebas que se muestran) y `solo` (objetos del selector) |
 | Sociales | `plano` / `plano_x` | plano del barrio, puntos cardinales y recorridos |
 | Sociales | `campo_ciudad` / `campo_ciudad_x` | — |
 | Sociales | `campo_mesa` / `campo_mesa_x` | `producto`: leche, pan, dulce |

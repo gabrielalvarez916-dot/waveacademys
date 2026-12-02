@@ -229,11 +229,12 @@
   // materiales: objeto, emoji, material, [transparente, flexible, absorbe, lo atrae el imán], para qué sirve
   var MAT = [['VASO', '🥛', 'VIDRIO', [1, 0, 0, 0], 'DEJA VER LO QUE HAY ADENTRO'], ['CUCHARA', '🥄', 'METAL', [0, 0, 0, 1], 'ES DURA Y NO SE ROMPE'], ['REMERA', '👕', 'TELA', [0, 1, 1, 0], 'ES SUAVE Y SE DOBLA'], ['MESA', '🪑', 'MADERA', [0, 0, 1, 0], 'ES FIRME Y RESISTENTE'], ['BOTELLA', '🧴', 'PLÁSTICO', [0, 1, 0, 0], 'ES LIVIANA Y NO DEJA PASAR EL AGUA'], ['GLOBO', '🎈', 'GOMA', [0, 1, 0, 0], 'SE ESTIRA Y VUELVE A SU FORMA'], ['CLAVO', '🔩', 'METAL', [0, 0, 0, 1], 'ES DURO Y FINO'], ['SERVILLETA', '🧻', 'PAPEL', [0, 1, 1, 0], 'ABSORBE EL AGUA']];
   var PROP = [['☀️', '¿DEJA PASAR LA LUZ?', 'TRANSPARENTE', 'OPACO'], ['🤸', '¿SE DOBLA?', 'FLEXIBLE', 'RÍGIDO'], ['💧', '¿ABSORBE EL AGUA?', 'ABSORBE', 'NO ABSORBE'], ['🧲', '¿LO ATRAE EL IMÁN?', 'LO ATRAE', 'NO LO ATRAE']];
-  M.materiales = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
-    escena(el, sel('o', 'Objeto', MAT.map(function (m, i) { return [i, m[0]]; }), 0), function (o) { var m = MAT[+(o.o || 0)] || MAT[0], P = [];
-      P.push({ vis: '<div class="md-emo">' + m[1] + '</div><p class="md-big">' + m[0] + ' DE ' + m[2] + '</p>', txt: 'ESTE ' + m[0] + ' ESTÁ HECHO DE <b>' + m[2] + '</b>. VAMOS A PROBAR CÓMO ES ESE MATERIAL.' });
-      PROP.forEach(function (q, k) { P.push({ vis: '<div class="md-pruebas">' + PROP.slice(0, k + 1).map(function (x, j) { return '<p class="' + (j === k ? 'on' : '') + '"><i>' + x[0] + '</i>' + x[1] + ' <b>' + (m[3][j] ? '✅ ' + x[2] : '❌ ' + x[3]) + '</b></p>'; }).join('') + '</div>', txt: 'PRUEBA ' + (k + 1) + ': ' + q[1] + ' → <b>' + (m[3][k] ? q[2] : q[3]) + '</b>.' }); });
-      P.push({ vis: card(m[1] + ' ' + m[0] + ' DE ' + m[2] + ': ' + m[4]), txt: 'POR ESO SE USA ' + m[2] + ' PARA HACER EL ' + m[0] + ': ' + m[4] + '.' });
+  // p.props: índices de PROP que se prueban (solo lo explicado); p.solo: objetos del selector
+  M.materiales = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var KS = Array.isArray(p.props) && p.props.length ? p.props : [0, 1, 2, 3], LM = Array.isArray(p.solo) && p.solo.length ? MAT.filter(function (m) { return p.solo.indexOf(m[0]) >= 0; }) : MAT; if (!LM.length) LM = MAT;
+    escena(el, sel('o', 'Objeto', LM.map(function (m, i) { return [i, m[0]]; }), 0), function (o) { var m = LM[+(o.o || 0)] || LM[0], P = [], fem = ['CUCHARA', 'REMERA', 'MESA', 'BOTELLA', 'SERVILLETA'].indexOf(m[0]) >= 0, este = fem ? 'ESTA ' : 'ESTE ', el_ = fem ? 'LA ' : 'EL ';
+      P.push({ vis: '<div class="md-emo">' + m[1] + '</div><p class="md-big">' + m[0] + ' DE ' + m[2] + '</p>', txt: este + m[0] + ' ESTÁ HECH' + (fem ? 'A' : 'O') + ' DE <b>' + m[2] + '</b>. VAMOS A PROBAR CÓMO ES ESE MATERIAL.' });
+      KS.forEach(function (k, i) { var q = PROP[k]; P.push({ vis: '<div class="md-pruebas">' + KS.slice(0, i + 1).map(function (j) { var x = PROP[j]; return '<p class="' + (j === k ? 'on' : '') + '"><i>' + x[0] + '</i>' + x[1] + ' <b>' + (m[3][j] ? '✅ ' + x[2] : '❌ ' + x[3]) + '</b></p>'; }).join('') + '</div>', txt: 'PRUEBA ' + (i + 1) + ': ' + q[1] + ' → <b>' + (m[3][k] ? q[2] : q[3]) + '</b>.' }); });
+      P.push({ vis: card(m[1] + ' ' + m[0] + ' DE ' + m[2] + ': ' + m[4]), txt: 'POR ESO SE USA ' + m[2] + ' PARA HACER ' + el_ + m[0] + ': ' + m[4] + '.' });
       return P; });
   } };
   M.materiales_x = { tipo: 'ejercicio', render: function (el, p, api) {
@@ -699,6 +700,118 @@
     cajas(el, api, function () { var it = mezclar(VIX.filter(function (x) { return !x[1]; })).slice(0, 3).concat(mezclar(VIX.filter(function (x) { return x[1]; })).slice(0, 3)); return { tit: '¿ES UN SER VIVO O UN SER INERTE?', cajas: ['🌱 SER VIVO', '🪨 SER INERTE'], items: mezclar(it).map(function (x, i) { return { v: 'v' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
   } };
 
+
+  // ============ OBJETOS Y MATERIALES (Naturales 1, misión 5): de qué está hecho, varios materiales, luz, doblar y elegir material ============
+  var MCOL = { MADERA: '#A1887F', VIDRIO: '#B3E5FC', METAL: '#B0BEC5', 'PLÁSTICO': '#F48FB1', LANA: '#FFE0B2', PAPEL: '#FFFDE7', ARCILLA: '#D84315', GRAFITO: '#616161', GOMA: '#F06292', TELA: '#90CAF9' };
+  function muestra(m) { return '<span class="md-mat" style="background:' + (MCOL[m] || '#eee') + '">' + m + '</span>'; }
+  function artO(n) { return ['SILLA', 'CUCHARA', 'BUFANDA', 'LLAVE', 'ZAPATILLA', 'MOCHILA', 'VENTANA', 'PELOTA', 'CAMPERA', 'MESA', 'BOTELLA'].indexOf(n.split(' ')[0]) >= 0 ? 'LA ' : 'EL '; }
+  var MDE = [['SILLA', '🪑', 'MADERA', '🌳', 'SALE DEL TRONCO DE LOS ÁRBOLES'], ['VASO', '🥛', 'VIDRIO', '🏖️', 'SE HACE CON ARENA CALENTADA EN UN HORNO MUY CALIENTE'], ['CUCHARA', '🥄', 'METAL', '⛰️', 'SE SACA DE ALGUNAS ROCAS'], ['BALDE', '🪣', 'PLÁSTICO', '🏭', 'SE FABRICA EN UNA FÁBRICA, CON PETRÓLEO'],
+    ['BUFANDA', '🧣', 'LANA', '🐑', 'SALE DEL PELO DE LA OVEJA'], ['CUADERNO', '📓', 'PAPEL', '🌳', 'SE HACE CON MADERA DE LOS ÁRBOLES'], ['LLAVE', '🔑', 'METAL', '⛰️', 'SE SACA DE ALGUNAS ROCAS'], ['LADRILLO', '🧱', 'ARCILLA', '🔥', 'ES BARRO QUE SE COCINA EN UN HORNO']];
+  M.material_de = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('o', 'Objeto', MDE.map(function (q, i) { return [i, q[0]]; }), 0), function (o) { var q = MDE[+(o.o || 0)] || MDE[0], art = artO(q[0]), otros = MDE.filter(function (x) { return x[2] === q[2] && x !== q; });
+      return [{ vis: '<div class="md-emo">' + q[1] + '</div><p class="md-big">' + q[0] + '</p>', txt: 'ESTE ES UN <b>OBJETO</b>: ' + art + q[0] + '. LO FABRICARON LAS PERSONAS.' },
+        { vis: '<div class="md-emo">' + q[1] + '</div>' + fila(muestra(q[2])), txt: '¿DE QUÉ ESTÁ HECHO? DE <b>' + q[2] + '</b>. ESE ES SU <b>MATERIAL</b>.' },
+        { vis: '<div class="md-cadena"><span>' + q[3] + '</span><em>➜</em>' + muestra(q[2]) + '<em>➜</em><span>' + q[1] + '</span></div>', txt: 'DE DÓNDE VIENE: ' + q[4] + '.' },
+        { vis: card(q[1] + ' ' + art + q[0] + ' = EL OBJETO<br>' + q[2] + ' = EL MATERIAL') + (otros.length ? '<div class="md-emo md-chico">' + otros.map(function (x) { return x[1]; }).join(' ') + '</div>' : ''), txt: 'NO HAY QUE CONFUNDIRLOS: ' + art + q[0] + ' ES EL OBJETO Y ' + (q[2] === 'MADERA' || q[2] === 'LANA' || q[2] === 'ARCILLA' || q[2] === 'GOMA' || q[2] === 'TELA' ? 'LA ' : 'EL ') + q[2] + ' ES EL MATERIAL.' + (otros.length ? ' CON ' + q[2] + ' TAMBIÉN SE HACE ' + artO(otros[0][0]) + otros[0][0] + '.' : '') }]; });
+  } };
+  M.material_de_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, MS = []; MDE.forEach(function (q) { if (MS.indexOf(q[2]) < 0) MS.push(q[2]); });
+    elegir(el, api, function () { var q = MDE[N.rot(MDE.length, u)];
+      if (Math.random() < 0.5) return { cons: '¿DE QUÉ MATERIAL ESTÁ HECHO ' + artO(q[0]) + q[0] + '?', html: '<div class="md-emo">' + q[1] + '</div>', ops: mezclar([q[2]].concat(mezclar(MS.filter(function (x) { return x !== q[2]; })).slice(0, 2))), ok: q[2], ayuda: 'PENSÁ: ¿ES DURO, TRANSPARENTE, SUAVE? ¿DE DÓNDE VIENE?', bien: '¡SÍ! ES DE ' + q[2] + '.' };
+      return { cons: 'ESTE MATERIAL ' + q[4] + '. ¿CUÁL ES?', html: '<div class="md-emo">' + q[3] + '</div>', ops: mezclar([q[2]].concat(mezclar(MS.filter(function (x) { return x !== q[2] && !(q[2] === 'PAPEL' && x === 'MADERA') && !(q[2] === 'MADERA' && x === 'PAPEL'); })).slice(0, 2))), ok: q[2], ayuda: 'PENSÁ DE DÓNDE SALE CADA MATERIAL.', bien: '¡SÍ! ES ' + q[2] + '.' }; });
+  } };
+  // un objeto, varios materiales
+  var VARIOS = [['LÁPIZ', '✏️', [['MADERA', 'EL PALITO DE AFUERA'], ['GRAFITO', 'LA PUNTA QUE ESCRIBE'], ['METAL', 'EL ANILLO QUE SOSTIENE LA GOMA'], ['GOMA', 'LA PUNTA PARA BORRAR']]],
+    ['ZAPATILLA', '👟', [['TELA', 'LA PARTE DE ARRIBA'], ['GOMA', 'LA SUELA, QUE PISA EL SUELO'], ['PLÁSTICO', 'LAS PUNTITAS DE LOS CORDONES']]],
+    ['MOCHILA', '🎒', [['TELA', 'LA BOLSA DONDE VAN LAS COSAS'], ['PLÁSTICO', 'EL CIERRE'], ['METAL', 'LAS HEBILLAS DE LAS TIRAS']]],
+    ['SILLA', '🪑', [['MADERA', 'EL ASIENTO Y EL RESPALDO'], ['METAL', 'LOS TORNILLOS QUE LA UNEN']]]];
+  M.partes_objeto = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('o', 'Objeto', VARIOS.map(function (q, i) { return [i, q[0]]; }), 0), function (o) { var q = VARIOS[+(o.o || 0)] || VARIOS[0], art = artO(q[0]), lis = function (n) { return '<div class="md-pruebas">' + q[2].slice(0, n).map(function (x, j) { return '<p class="' + (j === n - 1 ? 'on' : '') + '">' + muestra(x[0]) + ' ' + x[1] + '</p>'; }).join('') + '</div>'; };
+      var P = [{ vis: '<div class="md-emo">' + q[1] + '</div><p class="md-big">' + q[0] + '</p>', txt: 'MIRAMOS ' + art + q[0] + ' PARTE POR PARTE. ¿ESTÁ HECH' + (art === 'LA ' ? 'A' : 'O') + ' DE UN SOLO MATERIAL?' }];
+      q[2].forEach(function (x, k) { P.push({ vis: '<div class="md-emo">' + q[1] + '</div>' + lis(k + 1), txt: x[1] + ': ES DE <b>' + x[0] + '</b>.' }); });
+      P.push({ vis: '<div class="md-emo">' + q[1] + '</div>' + lis(q[2].length) + card(q[2].length + ' MATERIALES EN UN SOLO OBJETO'), txt: art + q[0] + ' TIENE <b>' + q[2].length + ' MATERIALES</b>. CADA PARTE TIENE EL MATERIAL QUE LE SIRVE. CAMBIÁ EL OBJETO.' });
+      return P; });
+  } };
+
+  // la linterna: ¿pasa la luz? transparente, translúcido u opaco
+  var LUZM = [['VIDRIO', 'TRANSPARENTE'], ['BOLSA DE PLÁSTICO TRANSPARENTE', 'TRANSPARENTE'], ['PAPEL DE CALCAR', 'TRANSLÚCIDO'], ['CORTINA FINA', 'TRANSLÚCIDO'], ['CARTÓN', 'OPACO'], ['MADERA', 'OPACO'], ['TELA GRUESA', 'OPACO']];
+  var TIPOL = { TRANSPARENTE: ['PASA TODA LA LUZ', '#FFF59D', 1], 'TRANSLÚCIDO': ['PASA UN POCO DE LUZ', '#FFF9C4', 0.45], OPACO: ['NO PASA LA LUZ: SE FORMA UNA SOMBRA', '#455A64', 0] };
+  function linterna(m, k) { var t = TIPOL[m[1]], s = rc(0, 0, 420, 200, '#263238') + rc(330, 20, 70, 160, k >= 3 ? (t[2] ? t[1] : '#37474F') : '#37474F', '#90A4AE', 6) + tx(365, 196, 'PARED', { a: 'middle', s: 11, w: 900, c: '#CFD8DC' }) + em(40, 100, '🔦', 40);
+    if (k >= 1) s += '<polygon points="62,90 62,110 200,150 200,50" fill="#FFF59D" opacity=".85"/>';
+    if (k >= 2 && t[2]) s += '<polygon points="214,50 214,150 330,170 330,30" fill="#FFF59D" opacity="' + (0.85 * t[2]) + '"/>';
+    s += rc(200, 40, 14, 120, m[1] === 'OPACO' ? '#8D6E63' : m[1] === 'TRANSLÚCIDO' ? 'rgba(255,255,255,.6)' : 'rgba(179,229,252,.5)', '#ECEFF1', 3) + tx(207, 30, m[0].length > 16 ? m[0].split(' ').slice(0, 2).join(' ') : m[0], { a: 'middle', s: 11, w: 900, c: '#fff' });
+    return S(420, 200, s); }
+  M.linterna = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var L = Array.isArray(p.solo) && p.solo.length ? LUZM.filter(function (m) { return p.solo.indexOf(m[1]) >= 0; }) : LUZM;
+    escena(el, sel('m', 'Material', L.map(function (m, i) { return [i, m[0]]; }), 0), function (o) { var m = L[+(o.m || 0)] || L[0], t = TIPOL[m[1]];
+      return [{ vis: linterna(m, 0), txt: 'EN UN LUGAR OSCURO PONEMOS ' + m[0] + ' ENTRE LA LINTERNA Y LA PARED.' },
+        { vis: linterna(m, 1), txt: 'PRENDEMOS LA LINTERNA: LA LUZ LLEGA HASTA EL MATERIAL.' },
+        { vis: linterna(m, 2), txt: '¿LA LUZ PASA AL OTRO LADO? ' + t[0] + '.' },
+        { vis: linterna(m, 3) + card('🔦 ' + m[0] + ': ' + m[1]), txt: 'POR ESO ' + m[0] + ' ES <b>' + m[1] + '</b>. CAMBIÁ EL MATERIAL Y PROBÁ.' }]; });
+  } };
+  M.linterna_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, T = Array.isArray(p.solo) && p.solo.length ? p.solo : Object.keys(TIPOL), L = LUZM.filter(function (m) { return T.indexOf(m[1]) >= 0; });
+    elegir(el, api, function () { var m = L[N.rot(L.length, u)];
+      return { cons: 'PROBAMOS ' + m[0] + ' CON LA LINTERNA. MIRÁ LA PARED: ¿CÓMO ES ESTE MATERIAL?', html: linterna(m, 3), ops: T.slice(), ok: m[1], ayuda: '¿LLEGA LUZ A LA PARED? ¿TODA O UN POCO?', bien: '¡SÍ! ES ' + m[1] + '.' }; });
+  } };
+  // mirar a través: ¿se ve el gato que está detrás?
+  var ATR = [['VIDRIO', 'TRANSPARENTE', 'SE VE CLARITO'], ['PAPEL MANTECA', 'TRANSLÚCIDO', 'SE VE BORROSO: SOLO LA SOMBRA'], ['CORTINA FINA', 'TRANSLÚCIDO', 'SE VE BORROSO: SOLO LA SOMBRA'], ['CARTÓN', 'OPACO', 'NO SE VE NADA'], ['TELA GRUESA', 'OPACO', 'NO SE VE NADA']];
+  var nBlur = 0;
+  function atraves(m, k) { var id = 'mdblur' + (++nBlur), s = '<defs><filter id="' + id + '"><feGaussianBlur stdDeviation="5"/></filter></defs>' + rc(0, 0, 360, 220, '#FFF8E1') + rc(0, 190, 360, 30, '#BCAAA4');
+    s += k === 0 || m[1] === 'TRANSPARENTE' ? em(180, 140, '🐱', 70) : m[1] === 'TRANSLÚCIDO' ? '<g filter="url(#' + id + ')" opacity=".6">' + em(180, 140, '🐱', 70) + '</g>' : '';
+    if (k >= 1) s += rc(80, 40, 200, 150, m[1] === 'OPACO' ? '#A1887F' : m[1] === 'TRANSLÚCIDO' ? 'rgba(255,255,255,.55)' : 'rgba(179,229,252,.25)', '#78909C', 6) + tx(180, 32, m[0], { a: 'middle', s: 13, w: 900 });
+    if (k >= 1 && m[1] === 'TRANSLÚCIDO') s += '<g filter="url(#' + id + ')" opacity=".55">' + em(180, 140, '🐱', 70) + '</g>';
+    return S(360, 220, s); }
+  M.a_traves = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('m', 'Material', ATR.map(function (m, i) { return [i, m[0]]; }), 0), function (o) { var m = ATR[+(o.m || 0)] || ATR[0];
+      return [{ vis: atraves(m, 0), txt: 'EL GATO ESTÁ SENTADO EN LA MESA. LO VEMOS BIEN.' },
+        { vis: atraves(m, 1), txt: 'PONEMOS ' + m[0] + ' DELANTE DEL GATO.' },
+        { vis: atraves(m, 2), txt: 'MIRAMOS A TRAVÉS: <b>' + m[2] + '</b>.' },
+        { vis: atraves(m, 2) + card(m[0] + ' → ' + m[1]), txt: m[1] === 'TRANSPARENTE' ? 'SI SE VE CLARITO, EL MATERIAL ES <b>TRANSPARENTE</b>.' : m[1] === 'OPACO' ? 'SI NO SE VE NADA, EL MATERIAL ES <b>OPACO</b>.' : 'SI DEJA PASAR UN POCO DE LUZ PERO SE VE BORROSO, ES <b>TRANSLÚCIDO</b>.' }]; });
+  } };
+  M.a_traves_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var m = ATR[N.rot(ATR.length, u)];
+      return { cons: 'TAPAMOS AL GATO CON ' + m[0] + '. MIRÁ CÓMO SE VE. ¿CÓMO ES ESTE MATERIAL?', html: atraves(m, 2), ops: ['TRANSPARENTE', 'TRANSLÚCIDO', 'OPACO'], ok: m[1], ayuda: 'CLARITO: TRANSPARENTE. BORROSO: TRANSLÚCIDO. NADA: OPACO.', bien: '¡SÍ! ES ' + m[1] + '.' }; });
+  } };
+
+  // doblar: flexible o rígido
+  var DOB = [['GOMA', 1, ''], ['PAPEL', 1, ''], ['TELA', 1, ''], ['ALAMBRE FINO', 1, ''], ['MADERA GRUESA', 0, 'NO SE DOBLA'], ['PIEDRA', 0, 'NO SE DOBLA'], ['VIDRIO', 0, 'NO SE DOBLA: SI LA FORZAMOS, SE ROMPE']];
+  var DCOL = { GOMA: '#F06292', PAPEL: '#FFFDE7', TELA: '#90CAF9', 'ALAMBRE FINO': '#B0BEC5', 'MADERA GRUESA': '#A1887F', PIEDRA: '#9E9E9E', VIDRIO: '#B3E5FC' };
+  function tira(d, k) { var c = DCOL[d[0]], s = rc(0, 0, 360, 190, '#F5F5F5');
+    if (k >= 2 && d[1]) s += '<path d="M60,140 Q180,30 300,140" stroke="' + c + '" stroke-width="22" fill="none" stroke-linecap="round"/><path d="M60,140 Q180,30 300,140" stroke="' + C.osc + '" stroke-width="2" fill="none"/>';
+    else s += rc(60, 95, 240, 22, c, C.osc, 4) + (k >= 2 && d[0] === 'VIDRIO' ? '<path d="M175,95 l8,10 l-6,6 l8,6" stroke="' + C.coral + '" stroke-width="3" fill="none"/>' : '');
+    if (k === 1 || (k >= 2 && !d[1])) s += '<path d="M30,150 L58,126" stroke="' + C.coral + '" stroke-width="4" marker-end="url(#natfl)"/><path d="M330,150 L302,126" stroke="' + C.coral + '" stroke-width="4" marker-end="url(#natfl)"/>' + em(20, 162, '✋', 24) + em(340, 162, '✋', 24);
+    return S(360, 190, s + tx(180, 180, d[0], { a: 'middle', s: 14, w: 900 })); }
+  M.doblar = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('d', 'Material', DOB.map(function (d, i) { return [i, d[0]]; }), 0), function (o) { var d = DOB[+(o.d || 0)] || DOB[0];
+      return [{ vis: tira(d, 0), txt: 'TENEMOS UNA TIRA DE ' + d[0] + '. VAMOS A PROBAR SI SE DOBLA.' },
+        { vis: tira(d, 1), txt: 'EMPUJAMOS LAS DOS PUNTAS HACIA ARRIBA, DESPACITO.' },
+        { vis: tira(d, 2), txt: d[1] ? '¡SE DOBLA Y NO SE ROMPE!' : d[2] + '.' },
+        { vis: tira(d, 2) + card(d[0] + ': ' + (d[1] ? '🤸 FLEXIBLE' : '🧱 RÍGIDO')), txt: d[1] ? 'SE DOBLA SIN ROMPERSE: ES <b>FLEXIBLE</b>.' : 'NO SE DOBLA: ES <b>RÍGIDO</b>.' + (d[0] === 'VIDRIO' ? ' CUIDADO: EL VIDRIO SE ROMPE SI LO FORZAMOS.' : '') }]; });
+  } };
+  var DOBX = [['🧦 MEDIA', 1], ['🧱 LADRILLO', 0], ['🥤 SORBETE DE PLÁSTICO', 1], ['🪨 PIEDRA', 0], ['📄 HOJA DE PAPEL', 1], ['🪟 VIDRIO DE LA VENTANA', 0], ['🧣 BUFANDA', 1], ['🪵 TRONCO GRUESO', 0]];
+  M.doblar_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var k = N.rot(DOB.length + DOBX.length, u);
+      if (k < DOB.length) { var d = DOB[k]; return { cons: 'PROBAMOS LA TIRA DE ' + d[0] + '. MIRÁ QUÉ PASÓ: ¿ES FLEXIBLE O RÍGIDA?', html: tira(d, 2), ops: ['FLEXIBLE', 'RÍGIDA'], ok: d[1] ? 'FLEXIBLE' : 'RÍGIDA', ayuda: '¿SE DOBLÓ SIN ROMPERSE?', bien: '¡SÍ!' }; }
+      var x = DOBX[k - DOB.length]; return { cons: 'SI QUERÉS DOBLAR ESTE OBJETO: ' + x[0] + '. ¿ES FLEXIBLE O RÍGIDO?', html: '<div class="md-emo">' + x[0].split(' ')[0] + '</div>', ops: ['FLEXIBLE', 'RÍGIDO'], ok: x[1] ? 'FLEXIBLE' : 'RÍGIDO', ayuda: 'IMAGINÁ QUE LO DOBLÁS: ¿SE DOBLA SIN ROMPERSE?', bien: '¡SÍ!' }; });
+  } };
+
+  // elegir el material adecuado: para qué sirve el objeto y qué material lo cumple
+  var ELM = [['PARAGUAS', '☂️', 'NO DEJAR PASAR EL AGUA DE LA LLUVIA', [['PAPEL', 0, 'SE MOJA Y SE ROMPE'], ['TELA FINA', 0, 'EL AGUA PASA'], ['PLÁSTICO', 1, 'EL AGUA RESBALA Y NO PASA']]],
+    ['VENTANA', '🪟', 'DEJAR VER LO DE AFUERA', [['MADERA', 0, 'ES OPACA: NO SE VE NADA'], ['CARTÓN', 0, 'ES OPACO Y SE MOJA'], ['VIDRIO', 1, 'ES TRANSPARENTE: SE VE TODO']]],
+    ['VASO PARA VER EL JUGO', '🥤', 'VER EL JUGO DE ADENTRO', [['METAL', 0, 'ES OPACO'], ['CARTÓN', 0, 'ES OPACO Y SE ABLANDA'], ['VIDRIO', 1, 'ES TRANSPARENTE']]],
+    ['PELOTA', '⚽', 'REBOTAR Y NO LASTIMAR', [['PIEDRA', 0, 'ES DURA Y RÍGIDA: LASTIMA'], ['MADERA', 0, 'ES RÍGIDA Y NO REBOTA'], ['GOMA', 1, 'ES FLEXIBLE Y REBOTA']]],
+    ['CAMPERA DE LLUVIA', '🧥', 'NO MOJARTE Y PODER MOVERTE', [['VIDRIO', 0, 'ES RÍGIDO: NO TE PODRÍAS MOVER'], ['LANA', 0, 'SE EMPAPA CON LA LLUVIA'], ['PLÁSTICO FLEXIBLE', 1, 'NO DEJA PASAR EL AGUA Y SE DOBLA']]]];
+  M.elegir_material = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('o', 'Objeto', ELM.map(function (q, i) { return [i, q[0]]; }), 0), function (o) { var q = ELM[+(o.o || 0)] || ELM[0], art = artO(q[0]), lis = function (n) { return '<div class="md-pruebas">' + q[3].slice(0, n).map(function (c) { return '<p>' + muestra(c[0].split(' ')[0]) + ' ' + c[2] + ' <b>' + (c[1] ? '✅' : '❌') + '</b></p>'; }).join('') + '</div>'; };
+      var P = [{ vis: '<div class="md-emo">' + q[1] + '</div><p class="md-big">' + q[0] + '</p>', txt: 'QUEREMOS HACER ' + (art === 'LA ' ? 'UNA ' : 'UN ') + q[0] + '. PRIMERO PENSAMOS <b>PARA QUÉ SIRVE</b>: PARA ' + q[2] + '.' }];
+      q[3].forEach(function (c, k) { P.push({ vis: '<div class="md-emo">' + q[1] + '</div>' + lis(k + 1), txt: '¿Y SI LO HACEMOS DE ' + c[0] + '? ' + c[2] + '. ' + (c[1] ? '¡SIRVE!' : 'NO SIRVE.') }); });
+      var ok = q[3].filter(function (c) { return c[1]; })[0];
+      P.push({ vis: '<div class="md-emo">' + q[1] + '</div>' + card('EL MATERIAL ADECUADO: ' + ok[0]), txt: 'EL MATERIAL <b>ADECUADO</b> ES EL QUE SIRVE MEJOR: ' + ok[0] + ', PORQUE ' + ok[2] + '.' });
+      return P; });
+  } };
+  M.elegir_material_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = ELM[N.rot(ELM.length, u)], ok = q[3].filter(function (c) { return c[1]; })[0];
+      return { cons: 'QUEREMOS HACER ' + (artO(q[0]) === 'LA ' ? 'UNA ' : 'UN ') + q[0] + ' ' + q[1] + '. TIENE QUE SERVIR PARA ' + q[2] + '. ¿QUÉ MATERIAL CONVIENE?', ops: q[3].map(function (c) { return c[0]; }), ok: ok[0], ayuda: 'PROBÁ CADA MATERIAL EN TU CABEZA: ¿CUMPLE CON LO QUE TIENE QUE HACER?', bien: '¡SÍ! ' + ok[0] + ': ' + ok[2] + '.' }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);
@@ -974,6 +1087,8 @@
     '.md-ciclo{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px}.md-ciclo span{display:flex;flex-direction:column;align-items:center;min-width:76px;padding:8px;border:2px dashed #9dbdb9;border-radius:14px}.md-ciclo span.on{border-style:solid;border-color:#087E83;background:#D7F0E9}.md-ciclo i{font-style:normal;font-size:2.2rem}.md-ciclo b{font-size:.85rem}.md-ciclo em{font-style:normal;font-weight:900;color:#C2552E}',
     '.md-cuaderno{max-width:340px;margin:0 auto;padding:12px 14px;border-radius:8px;background:repeating-linear-gradient(#FFFDF5,#FFFDF5 26px,#CFE3F7 27px);border-left:6px solid #E57373;font-weight:800}.md-cuaderno p,.md-cuaderno ul{margin:4px 0;padding:4px 6px;border-radius:8px}.md-cuaderno ul{padding-left:22px}.md-cuaderno .on{background:#FFE082}.md-cuaderno .dib{min-height:120px;display:flex;flex-direction:column;align-items:center;justify-content:center;border:2px dashed #9dbdb9;border-radius:10px;margin:6px 0}.md-cuaderno .dib svg{max-width:150px}.md-cuaderno .dib em{font-style:normal;font-size:2rem;color:#9dbdb9}.md-cuaderno small{font-size:.75rem}',
     '.md-nec{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:420px;margin:6px auto}.md-nec p{margin:0;padding:8px;border:2px dashed #9dbdb9;border-radius:14px;display:flex;flex-direction:column;align-items:center;text-align:center;opacity:.55}.md-nec p.ya{opacity:1;border-style:solid;border-color:#087E83;background:#F3FBF7}.md-nec p.on{background:#FFE082}.md-nec i{font-style:normal;font-size:1.8rem}.md-nec small{font-size:.75rem;font-weight:700}',
+    '.md-cadena{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:nowrap;margin:10px 0}.md-cadena span{font-size:2.6rem}.md-cadena em{font-style:normal;font-size:1.6rem;color:#087E83}.md-cadena .md-mat{font-size:.9rem}',
+    '.md-mat{display:inline-block;padding:6px 12px;border-radius:10px;border:2px solid #9dbdb9;font-weight:900;font-size:.9rem;color:#253638}',
     '.md-lupa2{display:flex;align-items:center;justify-content:center;gap:6px}.md-lupa2 svg{width:62%;max-width:260px}.md-chico{font-size:2rem}.md-plato{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:8px auto;width:min(300px,100%);min-height:150px;padding:18px;border-radius:50%;background:radial-gradient(circle,#fff 55%,#E0F2F1 56%,#fff 70%);border:4px solid #9dbdb9}.md-plato span{display:flex;flex-direction:column;align-items:center}.md-plato i{font-style:normal;font-size:2.2rem}.md-plato b{font-size:.8rem}.md-plato small{font-size:.65rem;font-weight:900;padding:1px 5px;border-radius:8px}.md-plato small.pla{background:#C8E6C9}.md-plato small.ani{background:#FFCCBC}.md-plato em{font-style:normal;font-size:2.4rem;opacity:.35}',
     '.md-aros{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:6px 0}.md-aros>div{flex:1 1 120px;max-width:200px;min-height:110px;padding:8px;border:3px dashed #9dbdb9;border-radius:50px;display:flex;flex-wrap:wrap;gap:4px;justify-content:center;align-content:flex-start}.md-aros>div.on{border-style:solid;border-color:#087E83;background:#F3FBF7}.md-aros h4{width:100%;margin:0 0 4px;text-align:center;font-size:.85rem}.md-aros .md-f{min-width:0;padding:4px 6px}.md-aros .md-f i{font-size:1.6rem}.md-aros .md-f b{font-size:.7rem}',
     '.md-reg{margin:6px auto;border-collapse:collapse;font-size:1.05rem;font-weight:800}.md-reg th,.md-reg td{border:2px solid #087E83;padding:8px 12px;text-align:center}.md-reg th{background:#D7F0E9}.md-reg tr.on td{background:#FFE082}',
