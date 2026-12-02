@@ -283,6 +283,11 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Naturales | `termometro` / `termometro_x` | termómetro de 0 a 50 °C que sube y baja; leer el número y comparar días |
 | Naturales | `calendario_tiempo` / `calendario_tiempo_x` | semana de lunes a viernes con sol, nublado o lluvia |
 | Naturales | `barras_tiempo` / `barras_tiempo_x` | contar los días de cada tiempo con cuadraditos y comparar |
+| Naturales | `fuentes_luz` / `fuentes_luz_x` | Cuarto oscuro que se ilumina con cada fuente de luz (sol, lámpara, linterna, vela); espejo, luna y osito no dan luz. Práctica: clasificar da luz / no da luz. |
+| Naturales | `sombra_tapa` / `sombra_tapa_x` | Linterna, objeto opaco y pared: aparece la sombra del lado contrario. Práctica: de qué lado queda la sombra y sin luz no hay sombra. |
+| Naturales | `vibrar` / `vibrar_x` | Regla, elástico, tambor o garganta: quieto no suena, vibra y suena, deja de vibrar y se calla. Práctica: ¿está sonando? |
+| Naturales | `viaja_sonido` / `viaja_sonido_x` | Ondas por el aire hasta la oreja; fuerte/suave según el sonido; de lejos llega más suave. Práctica: fuerte o suave, y de lejos. |
+| Naturales | `instrumentos` / `instrumentos_x` | Instrumento elegido: cómo se toca (golpear, soplar, puntear, sacudir, frotar) y qué vibra. Práctica: cómo se toca cada uno. |
 | Sociales | `tiempo` (agregado) | con `modo: dia` y `may: true`, todo en mayúscula |
 | Sociales | `plano` / `plano_x` | plano del barrio, puntos cardinales y recorridos |
 | Sociales | `campo_ciudad` / `campo_ciudad_x` | — |

@@ -1134,6 +1134,96 @@
       return { cons: 'EN LA SEMANA DE ' + s[0] + ', ¿QUÉ TIEMPO HUBO MÁS VECES?', html: calend(s[1], 5), ops: TIPOT.map(function (t) { return t[0] + ' ' + t[1]; }), ok: TIPOT[mx][0] + ' ' + TIPOT[mx][1], ayuda: 'CONTÁ CUÁNTOS HAY DE CADA DIBUJO Y COMPARÁ.', bien: '¡SÍ! ' + TIPOT[mx][1] + ', ' + c[mx] + ' DÍAS.' }; });
   } };
 
+
+  // ============ LUZ, SOMBRAS Y SONIDOS (Naturales 1, misión 9): fuentes de luz, la sombra, vibrar, el sonido viaja e instrumentos ============
+  var FLUZ = [['☀️', 'EL SOL', 1, 'DA LUZ DE DÍA'], ['💡', 'LA LÁMPARA', 1, 'DA LUZ CUANDO LA PRENDEMOS'], ['🔦', 'LA LINTERNA', 1, 'DA LUZ CON SUS PILAS'], ['🕯️', 'LA VELA', 1, 'DA LUZ CON SU FUEGO (SOLO CON UN ADULTO)']];
+  var NOLUZ = [['🪞', 'EL ESPEJO', 'NO DA LUZ: REFLEJA LA QUE LE LLEGA'], ['🌙', 'LA LUNA', 'NO DA LUZ PROPIA: LA ILUMINA EL SOL'], ['🧸', 'EL OSITO', 'NO DA LUZ: LO VEMOS SI ALGO LO ILUMINA']];
+  function cuarto(n) { var on = n > 0, s = rc(0, 0, 400, 200, on ? '#FFF8E1' : '#1F2937') + rc(0, 170, 400, 30, on ? '#D7CCC8' : '#374151') + em(300, 140, '🧸', on ? 40 : 1) + (on ? '' : tx(200, 100, 'NO VEMOS NADA', { a: 'middle', s: 18, w: 900, c: '#9CA3AF' }));
+    FLUZ.slice(0, n).forEach(function (f, j) { s += em(50 + j * 70, 50, f[0], 34); }); return S(400, 200, s); }
+  M.fuentes_luz = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: cuarto(0), txt: 'EN UN CUARTO SIN NADA DE LUZ NO VEMOS NADA: LA <b>LUZ</b> ES LO QUE NOS DEJA VER LAS COSAS.' }];
+      FLUZ.forEach(function (f, k) { P.push({ vis: cuarto(k + 1), txt: f[0] + ' <b>' + f[1] + '</b> ' + f[3] + '. ES UNA <b>FUENTE DE LUZ</b>.' }); });
+      P.push({ vis: cuarto(4) + fila(NOLUZ.map(function (q) { return ficha(q[0], q[1] + ' ❌'); }).join('')), txt: 'OTRAS COSAS NO DAN LUZ: LAS VEMOS PORQUE LAS ILUMINA UNA FUENTE DE LUZ. EL ESPEJO Y LA LUNA NO TIENEN LUZ PROPIA.' });
+      return P; });
+  } };
+  M.fuentes_luz_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(FLUZ.slice()).slice(0, 3).map(function (f) { return [f[0] + ' ' + f[1], 0]; }).concat(NOLUZ.map(function (q) { return [q[0] + ' ' + q[1], 1]; })); return { tit: '¿DA LUZ O NO DA LUZ?', cajas: ['💡 DA LUZ', '🌑 NO DA LUZ'], items: mezclar(it).map(function (x, i) { return { v: 'f' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+
+  // la sombra: algo tapa la luz y detrás queda oscuro
+  var OBJS = [['🧸', 'OSITO', 'EL'], ['🍎', 'MANZANA', 'LA'], ['🦖', 'DINOSAURIO', 'EL'], ['✋', 'MANO', 'LA']];
+  function delO(q) { return q[2] === 'EL' ? 'DEL ' + q[1] : 'DE LA ' + q[1]; }
+  function sombraD(o, k, lado) { var izq = lado === 'izq', lx = izq ? 360 : 40, s = rc(0, 0, 400, 220, '#1F2937') + rc(izq ? 0 : 340, 20, 60, 180, '#ECEFF1') + tx(izq ? 30 : 370, 214, 'PARED', { a: 'middle', s: 11, w: 900, c: '#fff' }) + em(lx, 110, '🔦', 34);
+    if (k >= 1) s += '<polygon points="' + (izq ? 340 : 60) + ',100 ' + (izq ? 340 : 60) + ',120 ' + (izq ? 60 : 340) + ',30 ' + (izq ? 60 : 340) + ',190" fill="#FFF59D" opacity=".35"/>';
+    if (k >= 2) s += '<ellipse cx="' + (izq ? 30 : 370) + '" cy="110" rx="24" ry="44" fill="#111827"/>' + tx(izq ? 30 : 370, 60, 'SOMBRA', { a: 'middle', s: 10, w: 900, c: C.coral });
+    return S(400, 220, s + em(200, 110, o[0], 56)); }
+  M.sombra_tapa = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('o', 'Objeto', OBJS.map(function (q, i) { return [i, q[1]]; }), 0), function (o) { var q = OBJS[+(o.o || 0)] || OBJS[0];
+      return [{ vis: sombraD(q, 0), txt: 'CON LA LINTERNA APAGADA NO HAY LUZ... Y TAMPOCO HAY SOMBRA.' },
+        { vis: sombraD(q, 1), txt: 'PRENDEMOS LA LINTERNA: LA LUZ VIAJA DERECHITO HACIA LA PARED.' },
+        { vis: sombraD(q, 2), txt: q[2] + ' ' + q[1] + ' ES OPAC' + (q[2] === 'EL' ? 'O' : 'A') + ' Y <b>TAPA LA LUZ</b>: DETRÁS QUEDA UN LUGAR OSCURO CON SU FORMA. ¡ES SU <b>SOMBRA</b>!' },
+        { vis: sombraD(q, 2) + card('🔦 ➜ ' + q[0] + ' ➜ 🌑 LA SOMBRA VA DEL LADO CONTRARIO A LA LUZ'), txt: 'LA SOMBRA SIEMPRE QUEDA DEL LADO CONTRARIO A LA LUZ. SIN LUZ, NO HAY SOMBRA.' }]; });
+  } };
+  M.sombra_tapa_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var k = N.rot(3, u), q = pick(OBJS);
+      if (k === 2) return { cons: 'LA LINTERNA ESTÁ APAGADA Y EL CUARTO ESTÁ OSCURO. ¿' + q[2] + ' ' + q[1] + ' TIENE SOMBRA?', html: sombraD(q, 0), ops: ['NO: SIN LUZ NO HAY SOMBRA', 'SÍ: SIEMPRE HAY SOMBRA'], ok: 'NO: SIN LUZ NO HAY SOMBRA', ayuda: 'LA SOMBRA APARECE CUANDO ALGO TAPA LA LUZ.', bien: '¡SÍ! SIN LUZ NO HAY SOMBRA.' };
+      var izq = k === 1; return { cons: 'LA LINTERNA ESTÁ A LA ' + (izq ? 'DERECHA' : 'IZQUIERDA') + ' ' + delO(q) + '. ¿DE QUÉ LADO SE FORMA SU SOMBRA?', html: sombraD(q, 1, izq ? 'izq' : ''), ops: ['DEL LADO IZQUIERDO', 'DEL LADO DERECHO'], ok: izq ? 'DEL LADO IZQUIERDO' : 'DEL LADO DERECHO', ayuda: 'LA SOMBRA VA DEL LADO CONTRARIO A LA LUZ.', bien: '¡SÍ! DEL LADO CONTRARIO A LA LINTERNA.' }; });
+  } };
+
+  // vibrar: el sonido viene de algo que se mueve muy rápido
+  var VIB = [['REGLA', '📏', 'APOYAMOS LA REGLA EN LA MESA Y EMPUJAMOS LA PUNTA'], ['ELÁSTICO', '➰', 'ESTIRAMOS UN ELÁSTICO Y LO PUNTEAMOS CON EL DEDO'], ['TAMBOR', '🥁', 'GOLPEAMOS EL PARCHE DEL TAMBOR'], ['GARGANTA', '🗣️', 'TOCAMOS LA GARGANTA MIENTRAS HABLAMOS']];
+  function vibD(v, k) { var s = rc(0, 0, 380, 200, '#FAFAFA'), mov = k === 1 || k === 2;
+    if (v[0] === 'REGLA') { s += rc(30, 120, 150, 50, '#A1887F') + rc(60, 110, 260, 12, '#FDD835', C.osc, 2); if (mov) s += '<path d="M180,116 L320,90 M180,116 L320,142" stroke="#FDD835" stroke-width="10" opacity=".55"/>'; }
+    else if (v[0] === 'ELÁSTICO') { s += rc(40, 90, 14, 40, '#795548') + rc(326, 90, 14, 40, '#795548') + (mov ? '<path d="M54,110 Q190,70 326,110 M54,110 Q190,150 326,110" stroke="#E57373" stroke-width="4" fill="none"/>' : '<line x1="54" y1="110" x2="326" y2="110" stroke="#E57373" stroke-width="4"/>'); }
+    else if (v[0] === 'TAMBOR') { s += '<ellipse cx="190" cy="80" rx="100" ry="26" fill="#FFF8E1" stroke="' + C.osc + '" stroke-width="3"/>' + rc(90, 80, 200, 80, '#E53935', C.osc, 6) + '<ellipse cx="190" cy="160" rx="100" ry="20" fill="#C62828"/>' + (mov ? '<ellipse cx="190" cy="80" rx="70" ry="14" fill="none" stroke="' + C.coral + '" stroke-width="2"/><ellipse cx="190" cy="80" rx="40" ry="8" fill="none" stroke="' + C.coral + '" stroke-width="2"/>' : ''); }
+    else s += em(190, 100, '🧒', 110) + (mov ? '<path d="M150,140 q10,-6 20,0 t20,0 t20,0" stroke="' + C.coral + '" stroke-width="3" fill="none"/>' : '');
+    if (mov) s += [0, 1, 2].map(function (i) { return '<path d="M' + (300 + i * 18) + ',50 q10,15 0,30" stroke="' + C.teal + '" stroke-width="3" fill="none"/>'; }).join('') + em(345, 30, '🔊', 22);
+    else if (k === 3) s += em(345, 30, '🔇', 22);
+    return S(380, 200, s); }
+  M.vibrar = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('v', 'Probamos con', VIB.map(function (v, i) { return [i, v[0]]; }), 0), function (o) { var v = VIB[+(o.v || 0)] || VIB[0];
+      return [{ vis: vibD(v, 0), txt: 'TENEMOS ' + (v[0] === 'GARGANTA' ? 'NUESTRA GARGANTA' : (v[0] === 'REGLA' ? 'UNA ' : 'UN ') + v[0]) + ' QUIET' + (v[0] === 'REGLA' || v[0] === 'GARGANTA' ? 'A' : 'O') + ': NO SE OYE NADA.' },
+        { vis: vibD(v, 1), txt: v[2] + '.' },
+        { vis: vibD(v, 2), txt: 'SE MUEVE MUY RÁPIDO PARA UN LADO Y PARA EL OTRO: <b>VIBRA</b>. ¡Y SUENA!' },
+        { vis: vibD(v, 3), txt: 'CUANDO DEJA DE VIBRAR, <b>DEJA DE SONAR</b>. TODOS LOS SONIDOS VIENEN DE ALGO QUE VIBRA.' }]; });
+  } };
+  M.vibrar_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var k = N.rot(VIB.length * 2, u), v = VIB[k % VIB.length], mov = k < VIB.length;
+      return { cons: 'MIRÁ: ' + (v[0] === 'GARGANTA' ? 'LA GARGANTA' : (v[0] === 'REGLA' ? 'LA REGLA' : 'EL ' + v[0])) + '. ¿ESTÁ SONANDO?', html: vibD(v, mov ? 2 : 0), ops: ['SÍ: ESTÁ VIBRANDO', 'NO: NO VIBRA'], ok: mov ? 'SÍ: ESTÁ VIBRANDO' : 'NO: NO VIBRA', ayuda: 'SI SE MUEVE RÁPIDO PARA LOS DOS LADOS, VIBRA Y SUENA.', bien: mov ? '¡SÍ! VIBRA, ENTONCES SUENA.' : '¡SÍ! SI NO VIBRA, NO SUENA.' }; });
+  } };
+
+  // el sonido viaja por el aire hasta las orejas; fuerte o suave
+  var SON = [['🚗', 'BOCINA', 3], ['🐶', 'LADRIDO', 2], ['🗣️', 'VOZ', 2], ['🤫', 'SUSURRO', 1], ['🐱', 'RONRONEO', 1]];
+  function ondas(s0, f, lejos) { var x0 = 60, x1 = lejos ? 360 : 230, s = rc(0, 0, 400, 180, '#FAFAFA') + em(x0, 90, s0, 44) + em(x1, 90, '👂', 40), n = 4;
+    for (var i = 1; i <= n; i++) { var x = x0 + (x1 - x0 - 30) * i / (n + 1); s += '<path d="M' + x + ',' + (90 - 10 - f * 8) + ' q' + (10 + f * 3) + ',' + (10 + f * 8) + ' 0,' + (20 + f * 16) + '" stroke="' + C.teal + '" stroke-width="' + (f + 1) + '" fill="none" opacity="' + (lejos ? 1 - i * 0.18 : 1) + '"/>'; }
+    return S(400, 180, s + tx(x1, 150, 'OREJA', { a: 'middle', s: 11, w: 900 })); }
+  M.viaja_sonido = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('s', 'Sonido', SON.map(function (q, i) { return [i, q[1]]; }), 0), function (o) { var q = SON[+(o.s || 0)] || SON[0], fuerte = q[2] === 3 ? 'MUY FUERTE' : q[2] === 2 ? 'FUERTE' : 'SUAVE';
+      return [{ vis: ondas(q[0], 0), txt: 'ALGO VIBRA Y HACE UN SONIDO: ' + q[0] + ' ' + q[1] + '.' },
+        { vis: ondas(q[0], q[2]), txt: 'EL SONIDO <b>VIAJA POR EL AIRE</b>, COMO ONDITAS, HASTA LLEGAR A NUESTRAS OREJAS.' },
+        { vis: ondas(q[0], q[2]) + card(q[0] + ' ' + q[1] + ': ' + fuerte), txt: 'ESTE SONIDO ES <b>' + fuerte + '</b>.' + (q[2] === 3 ? ' LOS SONIDOS MUY FUERTES PUEDEN LASTIMAR LAS OREJAS.' : '') },
+        { vis: ondas(q[0], q[2], true), txt: 'SI NOS ALEJAMOS, EL SONIDO LLEGA <b>MÁS SUAVE</b>: LAS ONDITAS SE VAN APAGANDO EN EL CAMINO.' }]; });
+  } };
+  M.viaja_sonido_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var k = N.rot(SON.length + 1, u);
+      if (k === SON.length) return { cons: 'TOMI ESTÁ LEJOS DEL PERRO 🐶 QUE LADRA. ¿CÓMO LE LLEGA EL LADRIDO?', html: ondas('🐶', 2, true), ops: ['MÁS SUAVE QUE DE CERCA', 'MÁS FUERTE QUE DE CERCA', 'NO LE LLEGA POR EL AIRE'], ok: 'MÁS SUAVE QUE DE CERCA', ayuda: 'LAS ONDITAS SE VAN APAGANDO EN EL CAMINO.', bien: '¡SÍ! DE LEJOS SE OYE MÁS SUAVE.' };
+      var q = SON[k]; return { cons: '¿CÓMO SUENA ' + (q[1] === 'VOZ' ? 'UNA VOZ QUE GRITA' : (q[1] === 'BOCINA' || q[1] === 'LADRIDO' || q[1] === 'SUSURRO' || q[1] === 'RONRONEO' ? 'EL ' : 'LA ') + q[1]) + '?', html: '<div class="md-emo">' + q[0] + '</div>', ops: ['FUERTE', 'SUAVE'], ok: q[2] >= 2 ? 'FUERTE' : 'SUAVE', ayuda: 'IMAGINÁ ESE SONIDO: ¿HAY QUE TAPARSE LAS OREJAS O CASI NO SE OYE?', bien: '¡SÍ!' }; });
+  } };
+
+  // instrumentos: cómo se tocan y qué vibra
+  var INSTR = [['TAMBOR', '🥁', 'GOLPEAR', 'SE GOLPEA CON LA MANO O UN PALILLO', 'VIBRA EL PARCHE'], ['FLAUTA', '🎵', 'SOPLAR', 'SE SOPLA POR UN AGUJERITO', 'VIBRA EL AIRE DE ADENTRO'], ['GUITARRA', '🎸', 'PUNTEAR', 'SE PUNTEAN LAS CUERDAS CON LOS DEDOS', 'VIBRAN LAS CUERDAS'], ['CASCABELES', '🔔', 'SACUDIR', 'SE SACUDEN DE UN LADO AL OTRO', 'VIBRAN LAS BOLITAS Y EL METAL'], ['TROMPETA', '🎺', 'SOPLAR', 'SE SOPLA APRETANDO LOS LABIOS', 'VIBRAN LOS LABIOS Y EL AIRE'], ['VIOLÍN', '🎻', 'FROTAR', 'SE FROTAN LAS CUERDAS CON UN ARCO', 'VIBRAN LAS CUERDAS']];
+  M.instrumentos = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('i', 'Instrumento', INSTR.map(function (q, i) { return [i, q[0]]; }), 0), function (o) { var q = INSTR[+(o.i || 0)] || INSTR[0], art = q[0] === 'FLAUTA' || q[0] === 'GUITARRA' || q[0] === 'TROMPETA' ? 'LA ' : q[0] === 'CASCABELES' ? 'LOS ' : 'EL ';
+      return [{ vis: '<div class="md-emo">' + q[1] + '</div><p class="md-big">' + q[0] + '</p>', txt: 'UN <b>INSTRUMENTO</b> ES UN OBJETO QUE USAMOS PARA HACER MÚSICA. MIRAMOS ' + art + q[0] + '.' },
+        { vis: '<div class="md-emo">' + q[1] + '</div>' + card('👐 ' + q[2]), txt: '¿CÓMO SE TOCA? ' + q[3] + '.' },
+        { vis: '<div class="md-emo md-vibra">' + q[1] + '</div>' + card('〰️ ' + q[4]), txt: 'AL TOCARL' + (art === 'LA ' ? 'A' : art === 'LOS ' ? 'OS' : 'O') + ', ' + q[4] + ': POR ESO SUENA.' },
+        { vis: fila(['GOLPEAR', 'SOPLAR', 'PUNTEAR', 'SACUDIR', 'FROTAR'].map(function (f) { return ficha(f === q[2] ? '✅' : '·', f, f === q[2] ? 'on' : ''); }).join('')), txt: 'HAY INSTRUMENTOS QUE SE GOLPEAN, SE SOPLAN, SE PUNTEAN, SE SACUDEN O SE FROTAN. EN TODOS, ALGO VIBRA. CAMBIÁ EL INSTRUMENTO.' }]; });
+  } };
+  M.instrumentos_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = INSTR[N.rot(INSTR.length, u)], F = ['GOLPEAR', 'SOPLAR', 'PUNTEAR', 'SACUDIR', 'FROTAR'];
+      return { cons: '¿CÓMO SE TOCA ' + (q[0] === 'FLAUTA' || q[0] === 'GUITARRA' || q[0] === 'TROMPETA' ? 'LA ' : q[0] === 'CASCABELES' ? 'LOS ' : 'EL ') + q[0] + '?', html: '<div class="md-emo">' + q[1] + '</div>', ops: mezclar([q[2]].concat(mezclar(F.filter(function (f) { return f !== q[2]; })).slice(0, 2))), ok: q[2], ayuda: 'PENSÁ QUÉ HACEN LAS MANOS O LA BOCA CON ESE INSTRUMENTO.', bien: '¡SÍ! ' + q[3] + ': ' + q[4] + '.' }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);
@@ -1413,6 +1503,7 @@
     '.md-bol{flex:1 1 140px;max-width:320px;margin:6px auto;padding:10px;border:3px solid #9dbdb9;border-radius:0 0 80px 80px;background:#F3FBF7;text-align:center}.md-bol small{display:block;font-weight:900;font-size:.75rem}.md-bol div{font-size:1.6rem;line-height:1.5;word-break:break-word}.md-bol.grande{max-width:420px}.md-grano{font-size:1.9rem;background:none;border:0;cursor:pointer;padding:2px;transition:opacity .2s,transform .2s}.md-grano.fuera{opacity:.15;transform:scale(.7)}',
     '.md-regc{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:420px;margin:6px auto}.md-regc>div{min-height:150px;padding:8px;border:3px dashed #9dbdb9;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center}.md-regc>div.ya{border-style:solid}.md-regc .dia{background:#E1F5FE}.md-regc .noche{background:#1A237E;color:#fff}.md-regc i{font-style:normal;font-size:2.6rem}.md-regc small{font-weight:900}.md-regc b{font-size:.8rem}',
     '.md-cal{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;max-width:440px;margin:6px auto}.md-cal div{padding:6px 2px;border:2px solid #9dbdb9;border-radius:10px;display:flex;flex-direction:column;align-items:center;background:#fff}.md-cal div.on{background:#FFE082;border-color:#C2552E}.md-cal small{font-size:.6rem;font-weight:900}.md-cal i{font-style:normal;font-size:1.8rem}',
+    '@keyframes mdvib{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}.md-vibra{animation:mdvib .12s linear infinite}@media (prefers-reduced-motion: reduce){.md-vibra{animation:none}}',
     '.md-mat{display:inline-block;padding:6px 12px;border-radius:10px;border:2px solid #9dbdb9;font-weight:900;font-size:.9rem;color:#253638}',
     '.md-lupa2{display:flex;align-items:center;justify-content:center;gap:6px}.md-lupa2 svg{width:62%;max-width:260px}.md-chico{font-size:2rem}.md-plato{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:8px auto;width:min(300px,100%);min-height:150px;padding:18px;border-radius:50%;background:radial-gradient(circle,#fff 55%,#E0F2F1 56%,#fff 70%);border:4px solid #9dbdb9}.md-plato span{display:flex;flex-direction:column;align-items:center}.md-plato i{font-style:normal;font-size:2.2rem}.md-plato b{font-size:.8rem}.md-plato small{font-size:.65rem;font-weight:900;padding:1px 5px;border-radius:8px}.md-plato small.pla{background:#C8E6C9}.md-plato small.ani{background:#FFCCBC}.md-plato em{font-style:normal;font-size:2.4rem;opacity:.35}',
     '.md-aros{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:6px 0}.md-aros>div{flex:1 1 120px;max-width:200px;min-height:110px;padding:8px;border:3px dashed #9dbdb9;border-radius:50px;display:flex;flex-wrap:wrap;gap:4px;justify-content:center;align-content:flex-start}.md-aros>div.on{border-style:solid;border-color:#087E83;background:#F3FBF7}.md-aros h4{width:100%;margin:0 0 4px;text-align:center;font-size:.85rem}.md-aros .md-f{min-width:0;padding:4px 6px}.md-aros .md-f i{font-size:1.6rem}.md-aros .md-f b{font-size:.7rem}',

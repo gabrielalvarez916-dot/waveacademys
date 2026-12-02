@@ -124,57 +124,120 @@
     }
    ],
    "carpeta": [
-    "¿Pasa la luz por el vaso de vidrio?",
-    "¿Pasa la luz por el libro?",
-    "¿De dónde viene la luz de día?"
+    "DIBUJÁ 3 COSAS QUE DAN LUZ 💡 Y 2 COSAS QUE NO DAN LUZ.",
+    "CON UNA LINTERNA 🔦 (Y UN ADULTO), PROBÁ SI LA LUZ PASA POR UN VASO DE VIDRIO Y POR UN LIBRO. ANOTÁ QUÉ PASÓ.",
+    "EN UN CUARTO SIN NADA DE LUZ 🌑, ¿PODÉS VER TU JUGUETE? ¿POR QUÉ?",
+    "TOMI DICE: «LA LUNA 🌙 ES UNA FUENTE DE LUZ, COMO EL SOL». ¿TIENE RAZÓN? ¿POR QUÉ?"
    ],
    "respuestas_carpeta": [
     [
-     "SÍ",
-     "sí",
-     "Sí",
-     "SI",
-     "si",
-     "Si",
-     "SÍ PASA",
-     "sí pasa",
-     "Sí pasa",
-     "SI PASA",
-     "si pasa",
-     "Si pasa"
+     "DAN LUZ Y NO DAN LUZ"
     ],
     [
-     "NO",
-     "no",
-     "No",
-     "NO PASA",
-     "no pasa",
-     "No pasa"
+     "VIDRIO SÍ, LIBRO NO"
     ],
     [
-     "SOL",
-     "sol",
-     "Sol",
-     "DEL SOL",
-     "del sol",
-     "Del sol",
-     "EL SOL",
-     "el sol",
-     "El sol"
+     "NO"
+    ],
+    [
+     "NO"
     ]
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
-    "recordar"
+    "analizar",
+    "error"
    ],
    "soluciones": {
     "incompleto": "PASA.",
     "solo": "Pasa un poquito: se ve rojiza.",
     "carpeta": [
-     "SÍ.",
-     "NO.",
-     "DEL SOL."
+     "DAN LUZ: EL SOL, LA LÁMPARA, LA LINTERNA. NO DAN LUZ: UN OSITO, UNA PIEDRA, LA LUNA.",
+     "POR EL VASO DE VIDRIO PASA LA LUZ: ES TRANSPARENTE. POR EL LIBRO NO PASA: ES OPACO.",
+     "NO, PORQUE LA LUZ ES LO QUE NOS DEJA VER LAS COSAS. SIN LUZ NO VEMOS NADA.",
+     "NO. LA LUNA NO TIENE LUZ PROPIA: BRILLA PORQUE LA ILUMINA EL SOL."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "DE DÓNDE VIENE LA LUZ",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA LUZ NOS PERMITE VER: SIN LUZ, NO VEMOS NADA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL SOL, LAS LÁMPARAS Y LAS LINTERNAS DAN LUZ: SON FUENTES DE LUZ.",
+         "LA LUNA Y LOS ESPEJOS NO DAN LUZ PROPIA.",
+         "NUNCA MIRES EL SOL DIRECTO NI APUNTES LA LINTERNA A LOS OJOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "fuentes_luz",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "fuentes_luz_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "PASA O NO PASA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA LUZ PASA POR ALGUNOS MATERIALES, COMO EL VIDRIO, Y POR OTROS NO, COMO LA MADERA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "SI PASA LA LUZ, EL MATERIAL ES TRANSPARENTE.",
+         "SI NO PASA, ES OPACO.",
+         "LO PROBAMOS CON UNA LINTERNA EN UN LUGAR OSCURO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "linterna",
+       "p": {
+        "solo": [
+         "TRANSPARENTE",
+         "OPACO"
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "linterna_x",
+       "p": {
+        "solo": [
+         "TRANSPARENTE",
+         "OPACO"
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LA LUZ",
+      "definicion": "NOS PERMITE VER LAS COSAS: SIN LUZ NO VEMOS NADA.",
+      "ejemplo": "EN UN CUARTO OSCURO 🌑 NO VEMOS EL OSITO."
+     },
+     {
+      "concepto": "FUENTES DE LUZ",
+      "definicion": "SON LAS COSAS QUE DAN LUZ, COMO EL SOL O LA LINTERNA.",
+      "ejemplo": "☀️ SOL · 💡 LÁMPARA · 🔦 LINTERNA."
+     },
+     {
+      "concepto": "PASA O NO PASA",
+      "definicion": "POR LO TRANSPARENTE PASA LA LUZ; POR LO OPACO, NO.",
+      "ejemplo": "VIDRIO 🪟: PASA. LIBRO 📚: NO PASA."
+     }
     ]
    }
   },
@@ -297,45 +360,112 @@
     }
    ],
    "carpeta": [
-    "¿Cómo es tu sombra en el recreo de las 12?",
-    "¿Cómo es tu sombra a la salida de la tarde?",
-    "Tomi dice que de noche, sin luz, tiene sombra. ¿Está bien?"
+    "CON UNA LINTERNA 🔦, HACÉ LA SOMBRA DE TU MANO ✋ EN LA PARED. DIBUJÁ LA LINTERNA, LA MANO Y LA SOMBRA.",
+    "ES EL RECREO DE LAS 12 ☀️ Y EL SOL ESTÁ BIEN ALTO. ¿CÓMO ES TU SOMBRA: LARGA O CORTITA?",
+    "A LA TARDE, EL SOL ESTÁ BAJO, DEL LADO DE LA PLAZA. ¿HACIA DÓNDE VA LA SOMBRA DEL ÁRBOL 🌳? ¿POR QUÉ?",
+    "TOMI DICE: «DE NOCHE, EN MI CUARTO SIN LUZ, TENGO SOMBRA». ¿TIENE RAZÓN? ¿POR QUÉ?"
    ],
    "respuestas_carpeta": [
     [
-     "CORTA",
-     "corta",
-     "Corta",
-     "CORTITA",
-     "cortita",
-     "Cortita"
+     "LINTERNA, MANO, SOMBRA"
     ],
     [
-     "LARGA",
-     "larga",
-     "Larga"
+     "CORTITA"
     ],
     [
-     "NO",
-     "no",
-     "No",
-     "NO, SIN LUZ NO HAY SOMBRA",
-     "no, sin luz no hay sombra",
-     "No, sin luz no hay sombra"
+     "AL LADO CONTRARIO"
+    ],
+    [
+     "NO"
     ]
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "soluciones": {
     "incompleto": "LARGA.",
     "solo": "Tu perrito de sombra.",
     "carpeta": [
-     "CORTA.",
-     "LARGA.",
-     "NO: SIN LUZ NO HAY SOMBRA."
+     "LA SOMBRA QUEDA EN LA PARED, DEL LADO CONTRARIO A LA LINTERNA, CON LA FORMA DE LA MANO.",
+     "CORTITA, PORQUE AL MEDIODÍA EL SOL ESTÁ ALTO.",
+     "HACIA EL LADO CONTRARIO A LA PLAZA, PORQUE LA SOMBRA VA AL LADO CONTRARIO AL SOL. Y ES LARGA, PORQUE EL SOL ESTÁ BAJO.",
+     "NO. SIN LUZ NO HAY SOMBRA: LA SOMBRA APARECE CUANDO ALGO TAPA LA LUZ."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LA SOMBRA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CUANDO UN OBJETO OPACO TAPA LA LUZ, DEL OTRO LADO SE FORMA UNA ZONA OSCURA: SU SOMBRA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA SOMBRA TIENE LA FORMA DEL OBJETO.",
+         "VA DEL LADO CONTRARIO A LA LUZ.",
+         "SIN LUZ NO HAY SOMBRA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "sombra_tapa",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "sombra_tapa_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "LARGA O CORTA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "DURANTE EL DÍA, LA SOMBRA CAMBIA DE LARGO SEGÚN DÓNDE ESTÁ EL SOL."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "CUANDO EL SOL ESTÁ BAJO, TEMPRANO O AL FINAL DE LA TARDE, ES LARGA.",
+         "AL MEDIODÍA, CON EL SOL ALTO, ES CORTITA.",
+         "TAMBIÉN CAMBIA DE LADO: SIEMPRE VA AL LADO CONTRARIO AL SOL."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "sombras",
+       "p": {
+        "h": 9
+       }
+      },
+      "ejercicio": {
+       "motor": "sombras_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LA SOMBRA",
+      "definicion": "SE FORMA DETRÁS DE UN OBJETO OPACO QUE TAPA LA LUZ.",
+      "ejemplo": "LA SOMBRA DE MI MANO ✋ EN LA PARED."
+     },
+     {
+      "concepto": "SIN LUZ",
+      "definicion": "SIN LUZ NO HAY SOMBRA.",
+      "ejemplo": "EN UN CUARTO OSCURO 🌑 NO TENGO SOMBRA."
+     },
+     {
+      "concepto": "LARGA O CORTA",
+      "definicion": "CON EL SOL BAJO LA SOMBRA ES LARGA; CON EL SOL ALTO, CORTITA.",
+      "ejemplo": "AL MEDIODÍA ☀️ MI SOMBRA ES CORTITA."
+     }
     ]
    }
   },
@@ -458,48 +588,110 @@
     }
    ],
    "carpeta": [
-    "La bocina, ¿suena fuerte o suave?",
-    "El susurro, ¿suena fuerte o suave?",
-    "¿Qué pasa en tu garganta cuando hablás?"
+    "TOCÁ TU GARGANTA ✋ Y DECÍ «AAAA». ¿QUÉ SENTÍS? DIBUJALO.",
+    "ESCRIBÍ UN SONIDO FUERTE 🔊 Y UN SONIDO SUAVE 🔈 QUE ESCUCHES EN TU CASA.",
+    "SOFI APOYÓ UNA REGLA 📏 EN LA MESA Y LA HIZO VIBRAR: SONABA. LA SOSTUVO CON LA MANO Y DEJÓ DE SONAR. ¿POR QUÉ?",
+    "TOMI DICE: «LA BOCINA 🚗 SE ESCUCHA IGUAL DE CERCA QUE DE LEJOS». ¿TIENE RAZÓN? ¿POR QUÉ?"
    ],
    "respuestas_carpeta": [
     [
-     "FUERTE",
-     "fuerte",
-     "Fuerte"
+     "VIBRA"
     ],
     [
-     "SUAVE",
-     "suave",
-     "Suave",
-     "BAJITO",
-     "bajito",
-     "Bajito"
+     "FUERTE Y SUAVE"
     ],
     [
-     "VIBRA",
-     "vibra",
-     "Vibra",
-     "TIEMBLA",
-     "tiembla",
-     "Tiembla",
-     "SE MUEVE",
-     "se mueve",
-     "Se mueve"
+     "DEJÓ DE VIBRAR"
+    ],
+    [
+     "NO"
     ]
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
-    "analizar"
+    "analizar",
+    "error"
    ],
    "soluciones": {
     "incompleto": "AIRE.",
     "solo": "Sí, se siente.",
     "carpeta": [
-     "FUERTE.",
-     "SUAVE.",
-     "VIBRA."
+     "SE SIENTE QUE LA GARGANTA VIBRA: ASÍ SALE LA VOZ.",
+     "POR EJEMPLO: FUERTE, LA LICUADORA O UNA BOCINA; SUAVE, UN SUSURRO O EL RONRONEO DEL GATO.",
+     "PORQUE LA MANO LA FRENÓ Y DEJÓ DE VIBRAR. SI ALGO NO VIBRA, NO SUENA.",
+     "NO. DE LEJOS SE ESCUCHA MÁS SUAVE, PORQUE EL SONIDO SE VA APAGANDO MIENTRAS VIAJA POR EL AIRE."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "VIBRAR",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LOS SONIDOS SE PRODUCEN CUANDO ALGO VIBRA: SE MUEVE MUY RÁPIDO DE UN LADO AL OTRO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "TOCÁ TU GARGANTA Y HABLÁ: ¡VIBRA!",
+         "LA REGLA, EL ELÁSTICO Y EL TAMBOR VIBRAN Y SUENAN.",
+         "SI ALGO DEJA DE VIBRAR, DEJA DE SONAR."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "vibrar",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "vibrar_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "EL SONIDO VIAJA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EL SONIDO VIAJA POR EL AIRE, COMO ONDITAS, HASTA LLEGAR A NUESTRAS OREJAS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "HAY SONIDOS FUERTES, COMO UNA BOCINA, Y SUAVES, COMO UN SUSURRO.",
+         "DE LEJOS, LOS SONIDOS LLEGAN MÁS SUAVES.",
+         "LOS SONIDOS MUY FUERTES LASTIMAN LAS OREJAS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "viaja_sonido",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "viaja_sonido_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "VIBRAR",
+      "definicion": "ES MOVERSE MUY RÁPIDO DE UN LADO AL OTRO; ASÍ SE PRODUCE EL SONIDO.",
+      "ejemplo": "MI GARGANTA 🗣️ VIBRA CUANDO HABLO."
+     },
+     {
+      "concepto": "EL SONIDO VIAJA",
+      "definicion": "VA POR EL AIRE, COMO ONDITAS, HASTA NUESTRAS OREJAS.",
+      "ejemplo": "EL LADRIDO 🐶 LLEGA HASTA MI OREJA 👂."
+     },
+     {
+      "concepto": "FUERTE O SUAVE",
+      "definicion": "HAY SONIDOS FUERTES Y SUAVES, Y DE LEJOS SE OYEN MÁS SUAVES.",
+      "ejemplo": "BOCINA 🚗: FUERTE. SUSURRO 🤫: SUAVE."
+     }
     ]
    }
   },
@@ -622,66 +814,172 @@
     }
    ],
    "carpeta": [
-    "Para que las maracas suenen, las movés de un lado al otro. ¿Cómo se tocan las maracas?",
-    "¿Cómo se toca la trompeta?",
-    "¿Cómo se toca el violín?"
+    "DIBUJÁ UN INSTRUMENTO QUE SE GOLPEA, UNO QUE SE SOPLA Y UNO DE CUERDAS 🎶. ESCRIBÍ EL NOMBRE DE CADA UNO.",
+    "PARA QUE LOS CASCABELES 🔔 SUENEN, LOS MOVÉS DE UN LADO AL OTRO. ¿CÓMO SE TOCAN: SE SOPLAN, SE SACUDEN O SE PUNTEAN?",
+    "CON BOTELLAS 🍾, ELÁSTICOS O CAJAS, INVENTÁ UN INSTRUMENTO. DIBUJALO Y ESCRIBÍ CÓMO SE TOCA Y QUÉ VIBRA.",
+    "SOFI DICE: «LA FLAUTA 🎵 SUENA SIN QUE NADA VIBRE». ¿TIENE RAZÓN? ¿QUÉ VIBRA EN LA FLAUTA?"
    ],
    "respuestas_carpeta": [
     [
-     "SE SACUDEN",
-     "se sacuden",
-     "Se sacuden",
-     "SACUDIENDO",
-     "sacudiendo",
-     "Sacudiendo",
-     "SACUDIR",
-     "sacudir",
-     "Sacudir",
-     "SE AGITAN",
-     "se agitan",
-     "Se agitan",
-     "AGITANDO",
-     "agitando",
-     "Agitando"
+     "TAMBOR, FLAUTA Y GUITARRA"
     ],
     [
-     "SE SOPLA",
-     "se sopla",
-     "Se sopla",
-     "SOPLANDO",
-     "soplando",
-     "Soplando",
-     "SOPLAR",
-     "soplar",
-     "Soplar"
+     "SE SACUDEN"
     ],
     [
-     "CON LAS CUERDAS",
-     "con las cuerdas",
-     "Con las cuerdas",
-     "CUERDAS",
-     "cuerdas",
-     "Cuerdas",
-     "CON EL ARCO",
-     "con el arco",
-     "Con el arco",
-     "ARCO",
-     "arco",
-     "Arco"
+     "MI INSTRUMENTO"
+    ],
+    [
+     "NO, EL AIRE"
     ]
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
-    "aplicar"
+    "analizar",
+    "error"
    ],
    "soluciones": {
     "incompleto": "SOPLA.",
     "solo": "Tus maracas.",
     "carpeta": [
+     "POR EJEMPLO: TAMBOR (SE GOLPEA), FLAUTA (SE SOPLA) Y GUITARRA (DE CUERDAS).",
      "SE SACUDEN.",
-     "SE SOPLA.",
-     "CON LAS CUERDAS."
+     "POR EJEMPLO: UNA CAJA CON ELÁSTICOS QUE SE PUNTEAN; VIBRAN LOS ELÁSTICOS. TODO INSTRUMENTO SUENA PORQUE ALGO VIBRA.",
+     "NO. EN LA FLAUTA VIBRA EL AIRE DE ADENTRO CUANDO SOPLAMOS."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "CÓMO SE TOCAN",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UN INSTRUMENTO ES UN OBJETO QUE USAMOS PARA HACER MÚSICA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "AL TAMBOR LO GOLPEAMOS; A LA FLAUTA LA SOPLAMOS.",
+         "LA GUITARRA SE PUNTEA Y EL VIOLÍN SE FROTA CON UN ARCO.",
+         "EN TODOS LOS INSTRUMENTOS, ALGO VIBRA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "instrumentos",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "instrumentos_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "FUERTE O SUAVE",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CON EL MISMO INSTRUMENTO PODEMOS HACER SONIDOS FUERTES O SUAVES."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "SI GOLPEAMOS EL TAMBOR CON FUERZA, SUENA FUERTE.",
+         "SI LO GOLPEAMOS DESPACITO, SUENA SUAVE.",
+         "NO HACEMOS RUIDOS MUY FUERTES CERCA DE LAS OREJAS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "CASO",
+        "items": [
+         {
+          "nombre": "LA BANDA DE LA ESCUELA",
+          "inicio": "LEEMOS LO QUE HACE TOMI EN EL ACTO.",
+          "texto": "EN EL ACTO, TOMI {{GOLPEA CON FUERZA EL TAMBOR|EL PARCHE VIBRA MUCHO.}} Y SE ESCUCHA {{DESDE TODO EL PATIO|ES UN SONIDO FUERTE.}}. CUANDO LO GOLPEA {{SUAVECITO|EL PARCHE VIBRA POCO.}}, SUENA SUAVE.",
+          "cierre": "MÁS FUERZA, MÁS FUERTE.",
+          "cierre_txt": "CON EL MISMO TAMBOR HACE SONIDOS FUERTES Y SUAVES."
+         },
+         {
+          "nombre": "LA CANCIÓN DE CUNA",
+          "inicio": "LEEMOS LO QUE HACE SOFI.",
+          "texto": "SOFI QUIERE QUE SU HERMANITO SE DUERMA. TOCA {{LA GUITARRA DESPACITO|PUNTEA SUAVE LAS CUERDAS.}}. EL SONIDO ES {{SUAVE|LAS CUERDAS VIBRAN POCO.}} Y EL BEBÉ {{SE DUERME|LOS SONIDOS SUAVES NOS CALMAN.}}.",
+          "cierre": "DESPACITO, SUAVE.",
+          "cierre_txt": "ELEGIMOS CÓMO SUENA EL INSTRUMENTO."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "LEÉ Y ELEGÍ.",
+        "items": [
+         {
+          "cons": "🥁 TOMI QUIERE QUE EL TAMBOR SUENE MÁS FUERTE. ¿QUÉ HACE?",
+          "ops": [
+           "LO GOLPEA CON MÁS FUERZA",
+           "LO GOLPEA MÁS DESPACITO",
+           "DEJA DE TOCARLO"
+          ],
+          "bien": "¡SÍ! MÁS FUERZA, MÁS FUERTE.",
+          "ayuda": "¿QUÉ PASA SI GOLPEÁS CON MÁS FUERZA?"
+         },
+         {
+          "cons": "🎸 SOFI QUIERE TOCAR SUAVE PARA NO DESPERTAR AL BEBÉ. ¿CÓMO PUNTEA LAS CUERDAS?",
+          "ops": [
+           "DESPACITO",
+           "MUY FUERTE",
+           "CON UN MARTILLO"
+          ],
+          "bien": "¡SÍ! DESPACITO SUENA SUAVE.",
+          "ayuda": "PENSÁ CÓMO SE HACE UN SONIDO SUAVE."
+         },
+         {
+          "cons": "📯 ¿POR QUÉ NO HAY QUE TOCAR UNA CORNETA PEGADA A LA OREJA DE ALGUIEN?",
+          "ops": [
+           "PORQUE LOS SONIDOS MUY FUERTES LASTIMAN",
+           "PORQUE LA CORNETA NO SUENA",
+           "PORQUE LA CORNETA SE ROMPE"
+          ],
+          "bien": "¡SÍ! HAY QUE CUIDAR LAS OREJAS.",
+          "ayuda": "¿QUÉ LES PASA A LAS OREJAS CON RUIDOS MUY FUERTES?"
+         },
+         {
+          "cons": "🔔 SI SACUDÍS LOS CASCABELES CON MÁS FUERZA, ¿CÓMO SUENAN?",
+          "ops": [
+           "MÁS FUERTE",
+           "MÁS SUAVE",
+           "NO SUENAN"
+          ],
+          "bien": "¡SÍ! VIBRAN MÁS Y SUENAN MÁS FUERTE.",
+          "ayuda": "¿MÁS FUERZA HACE MÁS O MENOS SONIDO?"
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "INSTRUMENTO",
+      "definicion": "ES UN OBJETO QUE USAMOS PARA HACER MÚSICA.",
+      "ejemplo": "TAMBOR 🥁, FLAUTA 🎵, GUITARRA 🎸."
+     },
+     {
+      "concepto": "CÓMO SE TOCAN",
+      "definicion": "SE GOLPEAN, SE SOPLAN, SE PUNTEAN, SE SACUDEN O SE FROTAN.",
+      "ejemplo": "EL VIOLÍN 🎻 SE FROTA CON UN ARCO."
+     },
+     {
+      "concepto": "FUERTE O SUAVE",
+      "definicion": "CON MÁS FUERZA EL SONIDO ES MÁS FUERTE; DESPACITO, MÁS SUAVE.",
+      "ejemplo": "TAMBOR DESPACITO: SUENA SUAVE."
+     }
     ]
    }
   }
@@ -689,183 +987,424 @@
  "act": {
   "1": [
    {
-    "t": "multiple_choice",
-    "p": "¿POR CUÁL PASA LA LUZ?",
-    "o": [
-     "VIDRIO",
-     "MADERA",
-     "LIBRO"
-    ],
-    "r": {
-     "correcta": "VIDRIO"
+    "t": "classify",
+    "p": "[[esquema]] ¿DA LUZ O NO DA LUZ?",
+    "o": {
+     "elementos": [
+      "☀️ SOL",
+      "💡 LÁMPARA",
+      "🔦 LINTERNA",
+      "🪞 ESPEJO",
+      "🧸 OSITO",
+      "🌙 LUNA"
+     ],
+     "categorias": [
+      "DA LUZ",
+      "NO DA LUZ"
+     ]
     },
-    "e": "EL VIDRIO DEJA PASAR LA LUZ.",
-    "n": "aplicar"
+    "r": {
+     "categorias": {
+      "☀️ SOL": "DA LUZ",
+      "💡 LÁMPARA": "DA LUZ",
+      "🔦 LINTERNA": "DA LUZ",
+      "🪞 ESPEJO": "NO DA LUZ",
+      "🧸 OSITO": "NO DA LUZ",
+      "🌙 LUNA": "NO DA LUZ"
+     }
+    },
+    "e": "SOL, LÁMPARA Y LINTERNA SON FUENTES DE LUZ; LA LUNA NO TIENE LUZ PROPIA.",
+    "n": "analizar"
    },
    {
     "t": "multiple_choice",
-    "p": "LA PIEZA QUEDÓ OSCURA CON LA PUERTA CERRADA. ¿POR QUÉ?",
+    "p": "[[comparar]] SOFI Y TOMI PROBARON UN LIBRO CON LA LINTERNA. ¿QUIÉN TIENE RAZÓN?",
     "o": [
-     "LA MADERA NO DEJA PASAR LA LUZ",
-     "SE APAGÓ EL SOL",
-     "LLOVIÓ ADENTRO"
+     "SOFI: NO PASA LA LUZ, ES OPACO",
+     "TOMI: PASA LA LUZ, ES TRANSPARENTE"
     ],
     "r": {
-     "correcta": "LA MADERA NO DEJA PASAR LA LUZ"
+     "correcta": "SOFI: NO PASA LA LUZ, ES OPACO"
     },
-    "e": "LA MADERA TAPA LA LUZ.",
+    "e": "DETRÁS DEL LIBRO QUEDA SOMBRA.",
     "n": "analizar"
+   },
+   {
+    "t": "multi_select",
+    "p": "TOCÁ LAS COSAS QUE DEJAN PASAR LA LUZ.",
+    "o": [
+     "🪟 VIDRIO DE LA VENTANA",
+     "🥛 VASO DE VIDRIO",
+     "📚 LIBRO",
+     "🪵 TABLA DE MADERA",
+     "🛍️ BOLSA TRANSPARENTE"
+    ],
+    "r": {
+     "correctas": [
+      "🪟 VIDRIO DE LA VENTANA",
+      "🥛 VASO DE VIDRIO",
+      "🛍️ BOLSA TRANSPARENTE"
+     ]
+    },
+    "e": "LO TRANSPARENTE DEJA PASAR LA LUZ.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LUCAS ESCRIBIÓ SOBRE LA LUZ. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EL SOL DA LUZ",
+      "LA LINTERNA DA LUZ",
+      "LA LUNA TIENE LUZ PROPIA",
+      "SIN LUZ NO VEMOS"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "LA LUNA BRILLA PORQUE LA ILUMINA EL SOL.",
+    "n": "error"
    }
   ],
   "2": [
    {
-    "t": "multiple_choice",
-    "p": "¿CÓMO ES TU SOMBRA AL MEDIODÍA?",
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ CÓMO SE FORMA LA SOMBRA DE UN OSITO.",
     "o": [
-     "CORTA",
-     "LARGA",
-     "NO HAY"
+     "APARECE LA SOMBRA EN LA PARED",
+     "PRENDO LA LINTERNA",
+     "PONGO EL OSITO DELANTE DE LA LUZ"
     ],
     "r": {
-     "correcta": "CORTA"
+     "orden": [
+      "PRENDO LA LINTERNA",
+      "PONGO EL OSITO DELANTE DE LA LUZ",
+      "APARECE LA SOMBRA EN LA PARED"
+     ]
     },
-    "e": "EL SOL ESTÁ ARRIBA.",
+    "e": "LUZ, ALGO QUE LA TAPA Y LA SOMBRA DETRÁS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA MOMENTO CON CÓMO ES LA SOMBRA.",
+    "o": {
+     "izquierda": [
+      "🌅 A LA MAÑANA TEMPRANO",
+      "☀️ AL MEDIODÍA",
+      "🌑 EN UN CUARTO SIN LUZ"
+     ],
+     "derecha": [
+      "LARGA",
+      "CORTITA",
+      "NO HAY SOMBRA"
+     ]
+    },
+    "r": {
+     "pares": {
+      "🌅 A LA MAÑANA TEMPRANO": "LARGA",
+      "☀️ AL MEDIODÍA": "CORTITA",
+      "🌑 EN UN CUARTO SIN LUZ": "NO HAY SOMBRA"
+     }
+    },
+    "e": "SOL BAJO: LARGA. SOL ALTO: CORTITA. SIN LUZ: NADA.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ HACE FALTA PARA QUE HAYA SOMBRA?",
+    "p": "LA LINTERNA ESTÁ A LA IZQUIERDA DE LA PELOTA. ¿DÓNDE QUEDA LA SOMBRA DE LA PELOTA?",
     "o": [
-     "LUZ Y ALGO QUE LA TAPE",
-     "SOLO OSCURIDAD",
-     "AGUA"
+     "A LA DERECHA DE LA PELOTA",
+     "A LA IZQUIERDA DE LA PELOTA",
+     "ARRIBA DE LA LINTERNA"
     ],
     "r": {
-     "correcta": "LUZ Y ALGO QUE LA TAPE"
+     "correcta": "A LA DERECHA DE LA PELOTA"
+    },
+    "e": "LA SOMBRA VA AL LADO CONTRARIO A LA LUZ.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] EMA ESCRIBIÓ SOBRE LAS SOMBRAS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "LA SOMBRA TIENE LA FORMA DEL OBJETO",
+      "AL MEDIODÍA ES CORTITA",
+      "SIN NADA DE LUZ HAY SOMBRA",
+      "VA AL LADO CONTRARIO A LA LUZ"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
     },
     "e": "SIN LUZ NO HAY SOMBRA.",
-    "n": "recordar"
+    "n": "error"
    }
   ],
   "3": [
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ PASA CUANDO ALGO VIBRA?",
-    "o": [
-     "HACE SONIDO",
-     "SE APAGA",
-     "SE MOJA"
-    ],
-    "r": {
-     "correcta": "HACE SONIDO"
+    "t": "classify",
+    "p": "[[esquema]] ¿SUENA FUERTE O SUAVE?",
+    "o": {
+     "elementos": [
+      "🚗 BOCINA",
+      "🤫 SUSURRO",
+      "🚒 SIRENA DE BOMBEROS",
+      "🐱 RONRONEO",
+      "🥁 TAMBOR GOLPEADO CON FUERZA",
+      "🍃 HOJAS CON BRISA"
+     ],
+     "categorias": [
+      "FUERTE",
+      "SUAVE"
+     ]
     },
-    "e": "LA VIBRACIÓN SUENA.",
-    "n": "recordar"
+    "r": {
+     "categorias": {
+      "🚗 BOCINA": "FUERTE",
+      "🤫 SUSURRO": "SUAVE",
+      "🚒 SIRENA DE BOMBEROS": "FUERTE",
+      "🐱 RONRONEO": "SUAVE",
+      "🥁 TAMBOR GOLPEADO CON FUERZA": "FUERTE",
+      "🍃 HOJAS CON BRISA": "SUAVE"
+     }
+    },
+    "e": "BOCINA, SIRENA Y TAMBOR CON FUERZA SON FUERTES; SUSURRO, RONRONEO Y HOJAS, SUAVES.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] UNÍ CADA CAUSA CON LO QUE PASA.",
+    "o": {
+     "izquierda": [
+      "LA REGLA VIBRA",
+      "LA SOSTENGO Y DEJA DE VIBRAR",
+      "ME ALEJO DE LA BOCINA"
+     ],
+     "derecha": [
+      "SUENA",
+      "DEJA DE SONAR",
+      "LA ESCUCHO MÁS SUAVE"
+     ]
+    },
+    "r": {
+     "pares": {
+      "LA REGLA VIBRA": "SUENA",
+      "LA SOSTENGO Y DEJA DE VIBRAR": "DEJA DE SONAR",
+      "ME ALEJO DE LA BOCINA": "LA ESCUCHO MÁS SUAVE"
+     }
+    },
+    "e": "SI VIBRA SUENA; SI NO VIBRA, NO; DE LEJOS SE OYE MÁS SUAVE.",
+    "n": "analizar"
    },
    {
     "t": "multiple_choice",
-    "p": "SOFI APRIETA LA CAMPANA CON LA MANO Y DEJA DE SONAR. ¿POR QUÉ?",
+    "p": "[[comparar]] DOS CHICOS EXPLICAN DE DÓNDE VIENE EL SONIDO. ¿QUIÉN TIENE RAZÓN?",
     "o": [
-     "YA NO VIBRA",
-     "SE ROMPIÓ",
-     "SE ESCONDIÓ"
+     "ANA: DE ALGO QUE VIBRA",
+     "JUAN: DE ALGO QUE ESTÁ QUIETO"
     ],
     "r": {
-     "correcta": "YA NO VIBRA"
+     "correcta": "ANA: DE ALGO QUE VIBRA"
     },
-    "e": "SIN VIBRACIÓN NO HAY SONIDO.",
+    "e": "TODOS LOS SONIDOS VIENEN DE ALGO QUE VIBRA.",
     "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "¿POR DÓNDE VIAJA EL SONIDO HASTA TUS OREJAS?",
+    "o": [
+     "POR EL AIRE",
+     "POR LA LUZ",
+     "POR LAS SOMBRAS"
+    ],
+    "r": {
+     "correcta": "POR EL AIRE"
+    },
+    "e": "EL SONIDO VIAJA POR EL AIRE.",
+    "n": "recordar"
    }
   ],
   "4": [
    {
-    "t": "multiple_choice",
-    "p": "¿CÓMO SE TOCA LA FLAUTA?",
-    "o": [
-     "SOPLANDO",
-     "GOLPEANDO",
-     "SACUDIENDO"
-    ],
-    "r": {
-     "correcta": "SOPLANDO"
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA INSTRUMENTO CON CÓMO SE TOCA.",
+    "o": {
+     "izquierda": [
+      "🥁 TAMBOR",
+      "🎵 FLAUTA",
+      "🎸 GUITARRA",
+      "🔔 CASCABELES"
+     ],
+     "derecha": [
+      "SE GOLPEA",
+      "SE SOPLA",
+      "SE PUNTEA",
+      "SE SACUDEN"
+     ]
     },
-    "e": "SE SOPLA.",
-    "n": "recordar"
+    "r": {
+     "pares": {
+      "🥁 TAMBOR": "SE GOLPEA",
+      "🎵 FLAUTA": "SE SOPLA",
+      "🎸 GUITARRA": "SE PUNTEA",
+      "🔔 CASCABELES": "SE SACUDEN"
+     }
+    },
+    "e": "GOLPEAR, SOPLAR, PUNTEAR Y SACUDIR.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] COMPLETÁ: GOLPEO EL TAMBOR → EL PARCHE ___ → SE ESCUCHA EL SONIDO",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "VIBRA",
+       "vibra",
+       "Vibra",
+       "VIBRAR",
+       "vibrar",
+       "Vibrar"
+      ]
+     ]
+    },
+    "e": "EL PARCHE VIBRA Y POR ESO SUENA.",
+    "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "TOMI DICE QUE EL TAMBOR SE SOPLA. ¿QUÉ ESTÁ MAL?",
+    "p": "[[comparar]] SOFI Y TOMI QUIEREN QUE EL TAMBOR SUENE SUAVE. ¿QUIÉN LO HACE BIEN?",
     "o": [
-     "SE GOLPEA",
-     "SE SACUDE",
-     "ESTÁ BIEN"
+     "SOFI: LO GOLPEA DESPACITO",
+     "TOMI: LO GOLPEA CON TODA SU FUERZA"
     ],
     "r": {
-     "correcta": "SE GOLPEA"
+     "correcta": "SOFI: LO GOLPEA DESPACITO"
     },
-    "e": "EL TAMBOR SE GOLPEA.",
+    "e": "DESPACITO, EL PARCHE VIBRA POCO Y SUENA SUAVE.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LUCAS ANOTÓ CÓMO SE TOCA CADA INSTRUMENTO. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EL TAMBOR SE GOLPEA",
+      "LA FLAUTA SE SOPLA",
+      "LA GUITARRA SE SOPLA",
+      "EL VIOLÍN SE FROTA CON UN ARCO"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "LA GUITARRA SE PUNTEA.",
     "n": "error"
    }
   ],
   "5": [
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿QUÉ DA LUZ?",
+    "p": "[[escape]] SE GOLPEA CON LAS MANOS Y SU PARCHE VIBRA. ¿QUÉ INSTRUMENTO ES?",
     "o": [
-     "LINTERNA",
-     "PIEDRA",
-     "LIBRO"
-    ],
-    "r": {
-     "correcta": "LINTERNA"
-    },
-    "e": "LA LINTERNA DA LUZ.",
-    "tiempo": 30,
-    "n": "recordar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. A LA TARDE LA SOMBRA ES…",
-    "o": [
-     "LARGA",
-     "CORTA",
-     "AZUL"
-    ],
-    "r": {
-     "correcta": "LARGA"
-    },
-    "e": "EL SOL ESTÁ BAJO.",
-    "tiempo": 30,
-    "n": "recordar"
-   },
-   {
-    "t": "short_answer",
-    "p": "RELÁMPAGO. EL SONIDO VIAJA POR EL…",
-    "o": {},
-    "r": {
-     "acepta": [
-      "AIRE",
-      "aire",
-      "Aire"
-     ]
-    },
-    "e": "AIRE.",
-    "tiempo": 30,
-    "n": "recordar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CUÁL SE SACUDE?",
-    "o": [
-     "MARACAS",
+     "TAMBOR",
      "FLAUTA",
      "GUITARRA"
     ],
     "r": {
-     "correcta": "MARACAS"
+     "correcta": "TAMBOR"
     },
-    "e": "SE SACUDEN.",
-    "tiempo": 30,
+    "e": "EL TAMBOR SE GOLPEA Y VIBRA EL PARCHE.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:1,5,h,3;2,0,h,6;0,3,v,5;0,5,v,6]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) NOS DEJA VER LAS COSAS 💡 ___ 2) ZONA OSCURA QUE QUEDA DETRÁS DE ALGO QUE TAPA LA LUZ ___ 3) LO QUE HACE ALGO QUE SUENA 〰️ ___ 4) INSTRUMENTO QUE SE SOPLA 🎵 ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "LUZ",
+       "luz"
+      ],
+      [
+       "SOMBRA",
+       "sombra"
+      ],
+      [
+       "VIBRA",
+       "vibra"
+      ],
+      [
+       "FLAUTA",
+       "flauta"
+      ]
+     ]
+    },
+    "e": "LUZ, SOMBRA, VIBRA Y FLAUTA.",
+    "n": "recordar"
+   },
+   {
+    "t": "short_answer",
+    "p": "[[armar:OREJAS:👂]] EL SONIDO VIAJA POR EL AIRE HASTA LLEGAR A ESTA PARTE DEL CUERPO. ARMÁ SU NOMBRE.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "OREJAS",
+      "orejas",
+      "Orejas",
+      "OREJA",
+      "oreja",
+      "Oreja",
+      "LAS OREJAS",
+      "las orejas",
+      "Las orejas"
+     ]
+    },
+    "e": "EL SONIDO LLEGA A LAS OREJAS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿TIENE QUE VER CON LA LUZ O CON EL SONIDO?",
+    "o": {
+     "elementos": [
+      "🔦 LINTERNA",
+      "🌑 SOMBRA",
+      "🥁 TAMBOR",
+      "👂 OREJAS",
+      "☀️ SOL",
+      "🔔 CASCABELES"
+     ],
+     "categorias": [
+      "LUZ",
+      "SONIDO"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🔦 LINTERNA": "LUZ",
+      "🌑 SOMBRA": "LUZ",
+      "🥁 TAMBOR": "SONIDO",
+      "👂 OREJAS": "SONIDO",
+      "☀️ SOL": "LUZ",
+      "🔔 CASCABELES": "SONIDO"
+     }
+    },
+    "e": "LINTERNA, SOMBRA Y SOL SON DE LA LUZ; TAMBOR, OREJAS Y CASCABELES, DEL SONIDO.",
     "n": "aplicar"
    }
   ]
@@ -875,123 +1414,159 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ DEJA PASAR LA LUZ?",
+    "p": "¿QUÉ NOS PERMITE VER LAS COSAS?",
     "o": [
-     "LA VENTANA DE VIDRIO",
-     "LA PARED",
-     "LA PUERTA DE MADERA"
+     "LA LUZ",
+     "EL SONIDO",
+     "EL VIENTO"
     ],
     "r": {
-     "correcta": "LA VENTANA DE VIDRIO"
+     "correcta": "LA LUZ"
     },
-    "e": "EL VIDRIO.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "short_answer",
-    "p": "NOMBRÁ ALGO QUE DA LUZ.",
-    "o": {},
-    "r": {
-     "acepta": [
-      "SOL",
-      "sol",
-      "Sol",
-      "EL SOL",
-      "el sol",
-      "El sol",
-      "LÁMPARA",
-      "lámpara",
-      "Lámpara",
-      "LAMPARA",
-      "lampara",
-      "Lampara",
-      "LINTERNA",
-      "linterna",
-      "Linterna",
-      "VELA",
-      "vela",
-      "Vela",
-      "FOCO",
-      "foco",
-      "Foco"
-     ]
-    },
-    "e": "POR EJEMPLO: EL SOL.",
+    "e": "SIN LUZ NO VEMOS.",
     "n": "recordar"
    }
   ],
   [
    1,
    {
+    "t": "classify",
+    "p": "¿DA LUZ O NO DA LUZ?",
+    "o": {
+     "elementos": [
+      "☀️ SOL",
+      "💡 LÁMPARA",
+      "🪞 ESPEJO",
+      "🧸 OSITO"
+     ],
+     "categorias": [
+      "DA LUZ",
+      "NO DA LUZ"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "☀️ SOL": "DA LUZ",
+      "💡 LÁMPARA": "DA LUZ",
+      "🪞 ESPEJO": "NO DA LUZ",
+      "🧸 OSITO": "NO DA LUZ"
+     }
+    },
+    "e": "SOL Y LÁMPARA DAN LUZ; ESPEJO Y OSITO, NO.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
     "t": "multiple_choice",
-    "p": "SOFI APUNTA LA LINTERNA A LOS OJOS DE TOMI. ¿ESTÁ BIEN?",
+    "p": "¿PASA LA LUZ DE LA LINTERNA POR UN LIBRO?",
     "o": [
-     "NO: LASTIMA LOS OJOS",
-     "SÍ: ES DIVERTIDO",
-     "SÍ: NO PASA NADA"
+     "NO: ES OPACO",
+     "SÍ: ES TRANSPARENTE",
+     "SOLO SI ES UN LIBRO CHICO"
     ],
     "r": {
-     "correcta": "NO: LASTIMA LOS OJOS"
+     "correcta": "NO: ES OPACO"
     },
-    "e": "NO SE APUNTA A LOS OJOS.",
+    "e": "EL LIBRO NO DEJA PASAR LA LUZ.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "¿CUÁNDO SE FORMA UNA SOMBRA?",
+    "o": [
+     "CUANDO ALGO TAPA LA LUZ",
+     "CUANDO APAGAMOS TODAS LAS LUCES",
+     "CUANDO HAY MUCHO VIENTO"
+    ],
+    "r": {
+     "correcta": "CUANDO ALGO TAPA LA LUZ"
+    },
+    "e": "LA SOMBRA QUEDA DETRÁS DE LO QUE TAPA LA LUZ.",
+    "n": "recordar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "ES EL MEDIODÍA Y EL SOL ESTÁ ALTO. ¿CÓMO ES TU SOMBRA?",
+    "o": [
+     "CORTITA",
+     "MUY LARGA",
+     "NO TENGO SOMBRA"
+    ],
+    "r": {
+     "correcta": "CORTITA"
+    },
+    "e": "CON EL SOL ALTO, LA SOMBRA ES CORTA.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE EN SU CUARTO, SIN NADA DE LUZ, TIENE SOMBRA. ¿QUÉ LE DIRÍAS?",
+    "o": [
+     "NO: SIN LUZ NO HAY SOMBRA",
+     "SÍ: LA SOMBRA SIEMPRE ESTÁ",
+     "SÍ: DE NOCHE LA SOMBRA ES MÁS GRANDE"
+    ],
+    "r": {
+     "correcta": "NO: SIN LUZ NO HAY SOMBRA"
+    },
+    "e": "LA SOMBRA NECESITA LUZ.",
     "n": "error"
    }
   ],
   [
-   2,
+   3,
    {
     "t": "multiple_choice",
-    "p": "LA SOMBRA ES…",
+    "p": "¿DE DÓNDE VIENE EL SONIDO?",
     "o": [
-     "UN LUGAR OSCURO QUE SE FORMA",
-     "UNA LUZ FUERTE",
-     "UN RUIDO"
+     "DE ALGO QUE VIBRA",
+     "DE ALGO QUE ESTÁ QUIETO",
+     "DE LA LUZ"
     ],
     "r": {
-     "correcta": "UN LUGAR OSCURO QUE SE FORMA"
+     "correcta": "DE ALGO QUE VIBRA"
     },
-    "e": "ALGO TAPA LA LUZ.",
+    "e": "TODOS LOS SONIDOS VIENEN DE ALGO QUE VIBRA.",
     "n": "recordar"
    }
   ],
   [
-   2,
+   3,
    {
-    "t": "multiple_choice",
-    "p": "¿CUÁNDO ES MÁS LARGA TU SOMBRA?",
-    "o": [
-     "A LA TARDE",
-     "AL MEDIODÍA",
-     "NUNCA"
-    ],
-    "r": {
-     "correcta": "A LA TARDE"
-    },
-    "e": "EL SOL ESTÁ BAJO.",
-    "n": "analizar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "ordering",
-    "p": "ORDENÁ LAS SOMBRAS DEL DÍA.",
-    "o": [
-     "CORTA",
-     "LARGA DE LA TARDE",
-     "LARGA DE LA MAÑANA"
-    ],
-    "r": {
-     "orden": [
-      "LARGA DE LA MAÑANA",
-      "CORTA",
-      "LARGA DE LA TARDE"
+    "t": "classify",
+    "p": "¿SUENA FUERTE O SUAVE?",
+    "o": {
+     "elementos": [
+      "🚗 BOCINA",
+      "🤫 SUSURRO",
+      "🚒 SIRENA",
+      "🐱 RONRONEO"
+     ],
+     "categorias": [
+      "FUERTE",
+      "SUAVE"
      ]
     },
-    "e": "MAÑANA, MEDIODÍA, TARDE.",
+    "r": {
+     "categorias": {
+      "🚗 BOCINA": "FUERTE",
+      "🤫 SUSURRO": "SUAVE",
+      "🚒 SIRENA": "FUERTE",
+      "🐱 RONRONEO": "SUAVE"
+     }
+    },
+    "e": "BOCINA Y SIRENA FUERTES; SUSURRO Y RONRONEO SUAVES.",
     "n": "aplicar"
    }
   ],
@@ -999,114 +1574,70 @@
    3,
    {
     "t": "multiple_choice",
-    "p": "EL SONIDO SE PRODUCE CUANDO ALGO…",
+    "p": "TE ALEJÁS DE UN PERRO QUE LADRA. ¿CÓMO TE LLEGA EL LADRIDO?",
     "o": [
-     "VIBRA",
-     "SE MOJA",
-     "SE ENFRÍA"
+     "MÁS SUAVE",
+     "MÁS FUERTE",
+     "IGUAL QUE DE CERCA"
     ],
     "r": {
-     "correcta": "VIBRA"
+     "correcta": "MÁS SUAVE"
     },
-    "e": "SE MUEVE RÁPIDO.",
-    "n": "recordar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "ordering",
-    "p": "ORDENÁ CÓMO LLEGA EL SONIDO.",
-    "o": [
-     "LLEGA A MI OREJA",
-     "ALGO VIBRA",
-     "VIAJA POR EL AIRE"
-    ],
-    "r": {
-     "orden": [
-      "ALGO VIBRA",
-      "VIAJA POR EL AIRE",
-      "LLEGA A MI OREJA"
-     ]
-    },
-    "e": "EN ORDEN.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "short_answer",
-    "p": "UN SUSURRO, ¿SUENA FUERTE O SUAVE?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "SUAVE",
-      "suave",
-      "Suave",
-      "BAJITO",
-      "bajito",
-      "Bajito"
-     ]
-    },
-    "e": "SUAVE.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "multiple_choice",
-    "p": "¿CÓMO SE TOCA LA GUITARRA?",
-    "o": [
-     "CON LAS CUERDAS",
-     "SOPLANDO",
-     "SACUDIÉNDOLA"
-    ],
-    "r": {
-     "correcta": "CON LAS CUERDAS"
-    },
-    "e": "LAS CUERDAS VIBRAN.",
-    "n": "recordar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "multiple_choice",
-    "p": "GOLPEÁS EL TAMBOR MUY SUAVE. ¿CÓMO SUENA?",
-    "o": [
-     "SUAVE",
-     "MUY FUERTE",
-     "NO SUENA"
-    ],
-    "r": {
-     "correcta": "SUAVE"
-    },
-    "e": "GOLPE SUAVE, SONIDO SUAVE.",
+    "e": "DE LEJOS EL SONIDO LLEGA MÁS SUAVE.",
     "n": "analizar"
    }
   ],
   [
    4,
    {
-    "t": "short_answer",
-    "p": "¿CÓMO SE TOCA LA TROMPETA?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "SOPLANDO",
-      "soplando",
-      "Soplando",
+    "t": "matching",
+    "p": "UNÍ CADA INSTRUMENTO CON CÓMO SE TOCA.",
+    "o": {
+     "izquierda": [
+      "🥁 TAMBOR",
+      "🎵 FLAUTA",
+      "🎸 GUITARRA"
+     ],
+     "derecha": [
+      "SE GOLPEA",
       "SE SOPLA",
-      "se sopla",
-      "Se sopla",
-      "SOPLAR",
-      "soplar",
-      "Soplar"
+      "SE PUNTEA"
      ]
     },
-    "e": "SE SOPLA.",
+    "r": {
+     "pares": {
+      "🥁 TAMBOR": "SE GOLPEA",
+      "🎵 FLAUTA": "SE SOPLA",
+      "🎸 GUITARRA": "SE PUNTEA"
+     }
+    },
+    "e": "GOLPEAR, SOPLAR Y PUNTEAR.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "short_answer",
+    "p": "¿QUÉ VIBRA EN LA GUITARRA CUANDO LA TOCÁS?",
+    "o": {},
+    "r": {
+     "acepta": [
+      "CUERDAS",
+      "cuerdas",
+      "Cuerdas",
+      "LAS CUERDAS",
+      "las cuerdas",
+      "Las cuerdas",
+      "LA CUERDA",
+      "la cuerda",
+      "La cuerda",
+      "CUERDA",
+      "cuerda",
+      "Cuerda"
+     ]
+    },
+    "e": "VIBRAN LAS CUERDAS.",
     "n": "aplicar"
    }
   ],
@@ -1114,18 +1645,38 @@
    4,
    {
     "t": "multiple_choice",
-    "p": "¿POR QUÉ SUENAN TODOS LOS INSTRUMENTOS?",
+    "p": "¿CÓMO HACÉS QUE EL TAMBOR SUENE SUAVE?",
     "o": [
-     "ALGO VIBRA",
-     "TIENEN LUZ",
-     "SON DE COLORES"
+     "LO GOLPEO DESPACITO",
+     "LO GOLPEO MUY FUERTE",
+     "LO SOPLO"
     ],
     "r": {
-     "correcta": "ALGO VIBRA"
+     "correcta": "LO GOLPEO DESPACITO"
     },
-    "e": "LA VIBRACIÓN HACE SONIDO.",
-    "n": "analizar"
+    "e": "DESPACITO SUENA SUAVE.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ: TODOS LOS INSTRUMENTOS SUENAN PORQUE ALGO ___.",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "VIBRA",
+       "vibra",
+       "Vibra"
+      ]
+     ]
+    },
+    "e": "EN TODOS, ALGO VIBRA.",
+    "n": "aplicar"
    }
   ]
- ]
+ ],
+ "actualizar_preguntas": true
 }
