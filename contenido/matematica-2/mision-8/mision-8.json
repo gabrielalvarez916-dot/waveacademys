@@ -1,1 +1,2257 @@
-{"subject_id": "0b36ea19-5877-4077-a8bd-c62313d37658", "tema": 8, "practica": "Práctica general: ecuaciones de primer grado", "examen_titulo": "Nivel jefe: ecuaciones de primer grado", "niveles": {"1": {"objetivo": "Vas a resolver ecuaciones con paréntesis aplicando la propiedad distributiva y despejando la incógnita.", "vas_a_ver": ["Quitar los paréntesis", "Agrupar y despejar", "Resolver paso a paso", "Controlar los signos"], "secciones": [{"etapa": 1, "titulo": "Ecuaciones con paréntesis", "bloques": [{"tipo": "definicion", "titulo": "Ecuación con paréntesis", "texto": "Primero se <b>aplica la propiedad distributiva</b> para quitar los paréntesis y después se despeja la incógnita."}, {"tipo": "importante", "titulo": "Idea clave", "texto": "2(x + 3) = 14 se transforma en 2x + 6 = 14."}]}, {"etapa": 1, "titulo": "Sin paréntesis", "bloques": [{"tipo": "tabla", "titulo": "Distribuir", "columnas": ["Ecuación", "Sin paréntesis"], "filas": [["2(x + 3) = 14", "2x + 6 = 14"], ["3(x − 1) = 12", "3x − 3 = 12"], ["4(x + 1) = 20", "4x + 4 = 20"]], "iguales": true}]}, {"etapa": 2, "titulo": "Un ejemplo", "bloques": [{"tipo": "ejemplo", "titulo": "Resolver 2(x + 3) = 14", "texto": "Se distribuye y se despeja.", "items": ["2x + 6 = 14.", "2x = 8.", "x = 4."]}]}, {"etapa": 2, "titulo": "Con resta", "bloques": [{"tipo": "ejemplo", "titulo": "Resolver 3(x − 1) = 12", "texto": "Se distribuye el 3 también sobre el signo menos.", "items": ["3x − 3 = 12.", "3x = 15.", "x = 5."]}]}], "ejemplo_completo": {"titulo": "Distribuir y despejar", "planteo": "Resolvé 2(x + 3) = 14.", "pasos": ["Se distribuye: 2x + 6 = 14.", "Se resta 6: 2x = 8.", "Se divide por 2: x = 4."]}, "ejemplo_incompleto": {"titulo": "Completá", "planteo": "Resolvé 3(x − 1) = 12.", "pasos": ["Se distribuye: 3x − 3 = 12.", "Se suma 3: 3x = ___ .", "x = 5."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Resolvé 4(x + 3) = 24 y comprobá el resultado."}, "tip": {"titulo": "Distribuir todo", "texto": "El número de afuera multiplica a todos los términos del paréntesis, también al que tiene signo menos."}, "ojo": ["Multiplicar solo el primer término del paréntesis.", "Olvidar el signo menos al distribuir."], "resumen": [{"titulo": "Distributiva", "texto": "El número de afuera multiplica a cada término."}, {"titulo": "Despejar", "texto": "Pasar los términos para dejar sola la x."}, {"titulo": "Operación inversa", "texto": "Se deshace con la contraria."}, {"titulo": "Comprobar", "texto": "Reemplazar x en la ecuación."}], "glosario": [{"palabra": "Ecuación", "significado": "Igualdad con una incógnita."}, {"palabra": "Incógnita", "significado": "Valor que hay que hallar."}, {"palabra": "Miembro", "significado": "Cada lado de la igualdad."}, {"palabra": "Distribuir", "significado": "Multiplicar por cada término."}], "carpeta": ["Resolvé 2(x + 3) = 14. ¿Cuánto vale x?", "Resolvé 3(x − 1) = 12. ¿Cuánto vale x?", "Resolvé 4(x + 3) = 24. ¿Cuánto vale x?", "Un compañero resolvió 2(x + 3) = 14 como 2x + 3 = 14. ¿Cuánto vale x en realidad?"], "carpeta_nivel": ["aplicar", "aplicar", "aplicar", "error"], "respuestas_carpeta": [["4"], ["5"], ["3"], ["4"]], "soluciones": {"incompleto": "5.", "solo": "4x + 12 = 24, 4x = 12, x = 3.", "carpeta": ["4.", "5.", "3.", "4: el 2 multiplica también al 3."]}}, "2": {"objetivo": "Vas a resolver ecuaciones con denominadores multiplicando ambos miembros por el mínimo común múltiplo.", "vas_a_ver": ["Quitar denominadores", "El mínimo común múltiplo", "Resolver ecuaciones", "Comprobar"], "secciones": [{"etapa": 1, "titulo": "Denominadores", "bloques": [{"tipo": "definicion", "titulo": "Ecuación con denominadores", "texto": "Para quitar los denominadores se <b>multiplican ambos miembros por el mínimo común múltiplo</b> de los denominadores."}, {"tipo": "importante", "titulo": "Idea clave", "texto": "x/2 = 6 se resuelve multiplicando por 2: x = 12."}]}, {"etapa": 1, "titulo": "Ejemplos", "bloques": [{"tipo": "tabla", "titulo": "Multiplicar por el mcm", "columnas": ["Ecuación", "Se multiplica por", "Resultado"], "filas": [["x/2 = 6", "2", "x = 12"], ["x/3 + 1 = 5", "3", "x = 12"], ["x/2 + x/3 = 5", "6", "x = 6"]], "iguales": true}]}, {"etapa": 2, "titulo": "Un denominador", "bloques": [{"tipo": "ejemplo", "titulo": "Resolver x/3 + 1 = 5", "texto": "Primero se resta 1 y después se multiplica.", "items": ["Se resta 1: x/3 = 4.", "Se multiplica por 3.", "x = 12."]}]}, {"etapa": 2, "titulo": "Dos denominadores", "bloques": [{"tipo": "ejemplo", "titulo": "Resolver x/2 + x/3 = 5", "texto": "El mcm de 2 y 3 es 6.", "items": ["Se multiplica por 6: 3x + 2x = 30.", "5x = 30.", "x = 6."]}]}], "ejemplo_completo": {"titulo": "Quitar el denominador", "planteo": "Resolvé x/3 + 1 = 5.", "pasos": ["Se resta 1: x/3 = 4.", "Se multiplica por 3.", "x = 12."]}, "ejemplo_incompleto": {"titulo": "Completá", "planteo": "Resolvé x/2 + x/3 = 5.", "pasos": ["Se multiplica por 6: 3x + 2x = 30.", "5x = 30, entonces x = ___ .", "x = 6."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Resolvé x/5 + 2 = 6 y x/2 + x/4 = 6."}, "tip": {"titulo": "Multiplicar todo", "texto": "Cuando multiplicás por el mcm, multiplicá todos los términos de los dos miembros, no solo los que tienen denominador."}, "ojo": ["Multiplicar solo la fracción por el mcm.", "Sumar los denominadores como si fueran números."], "resumen": [{"titulo": "mcm", "texto": "Mínimo común múltiplo de los denominadores."}, {"titulo": "Multiplicar", "texto": "Todos los términos por el mcm."}, {"titulo": "Despejar", "texto": "Dejar sola la x."}, {"titulo": "Comprobar", "texto": "Reemplazar en la ecuación original."}], "glosario": [{"palabra": "Denominador", "significado": "Número de abajo de la fracción."}, {"palabra": "mcm", "significado": "Menor múltiplo común."}, {"palabra": "Miembro", "significado": "Lado de la igualdad."}, {"palabra": "Término", "significado": "Cada sumando de la ecuación."}], "carpeta": ["Resolvé x/2 = 6. ¿Cuánto vale x?", "Resolvé x/5 + 2 = 6. ¿Cuánto vale x?", "Resolvé x/2 + x/3 = 5. ¿Cuánto vale x?", "Un compañero sumó x/2 + x/4 como 2x/6. Resolvé x/2 + x/4 = 6 bien. ¿Cuánto vale x?"], "carpeta_nivel": ["aplicar", "aplicar", "aplicar", "error"], "respuestas_carpeta": [["12"], ["20"], ["6"], ["8"]], "soluciones": {"incompleto": "6.", "solo": "x/5 = 4, entonces x = 20. Con x/2 + x/4 = 6 se multiplica por 4: 2x + x = 24, x = 8.", "carpeta": ["12.", "20.", "6.", "8: el mcm es 4, no se suman los denominadores."]}}, "3": {"objetivo": "Vas a reconocer ecuaciones sin solución, con una solución y con infinitas soluciones (identidades).", "vas_a_ver": ["Una, ninguna o infinitas", "Sin solución", "Identidades", "Cómo decidir"], "secciones": [{"etapa": 1, "titulo": "Tres casos", "bloques": [{"tipo": "definicion", "titulo": "Sin solución e identidad", "texto": "Si al despejar queda una igualdad falsa, como 3 = 5, la ecuación <b>no tiene solución</b>. Si queda siempre verdadera, como 4 = 4, es una <b>identidad</b> con infinitas soluciones."}, {"tipo": "importante", "titulo": "Idea clave", "texto": "x + 1 = x + 2 no tiene solución; 2x = x + x es una identidad."}]}, {"etapa": 1, "titulo": "Clasificar", "bloques": [{"tipo": "tabla", "titulo": "Los tres casos", "columnas": ["Ecuación", "Queda", "Tipo"], "filas": [["x + 1 = x + 2", "1 = 2", "Sin solución"], ["2x + 4 = 2(x + 2)", "4 = 4", "Identidad"], ["3x = x + 4", "x = 2", "Una solución"]], "iguales": true}]}, {"etapa": 2, "titulo": "Sin solución", "bloques": [{"tipo": "ejemplo", "titulo": "Resolver 2x + 3 = 2x + 5", "texto": "Se resta 2x en ambos miembros.", "items": ["Se resta 2x: 3 = 5.", "Esa igualdad es falsa.", "La ecuación no tiene solución."]}]}, {"etapa": 2, "titulo": "Identidad", "bloques": [{"tipo": "ejemplo", "titulo": "Resolver 3(x + 1) = 3x + 3", "texto": "Se distribuye y se compara.", "items": ["3x + 3 = 3x + 3.", "Se resta 3x: 3 = 3.", "Siempre es verdadera: es una identidad."]}]}], "ejemplo_completo": {"titulo": "Sin solución", "planteo": "Resolvé 2x + 3 = 2x + 5.", "pasos": ["Se resta 2x en los dos miembros.", "Queda 3 = 5, que es falso.", "No tiene solución."]}, "ejemplo_incompleto": {"titulo": "Completá", "planteo": "Resolvé 3x = x + 4.", "pasos": ["Se resta x: 2x = 4.", "x = ___ .", "La solución es 2."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Resolvé 4x + 2 = 2x + 10 y 5x − 3 = 3x + 7."}, "tip": {"titulo": "Mirar el final", "texto": "Después de despejar, mirá cómo queda: una igualdad falsa, siempre verdadera, o un valor para x."}, "ojo": ["Decir que x vale 1 cuando queda 3 = 5.", "Confundir identidad con ecuación sin solución."], "resumen": [{"titulo": "Sin solución", "texto": "Queda una igualdad falsa."}, {"titulo": "Identidad", "texto": "Queda una igualdad siempre verdadera."}, {"titulo": "Una solución", "texto": "Queda x igual a un número."}, {"titulo": "Decidir", "texto": "Mirar cómo queda al despejar."}], "glosario": [{"palabra": "Sin solución", "significado": "Ningún valor cumple la ecuación."}, {"palabra": "Identidad", "significado": "Todos los valores la cumplen."}, {"palabra": "Igualdad falsa", "significado": "Por ejemplo 3 = 5."}, {"palabra": "Igualdad verdadera", "significado": "Por ejemplo 4 = 4."}], "carpeta": ["Resolvé 3x = x + 4. ¿Cuánto vale x?", "Resolvé 4x + 2 = 2x + 10. ¿Cuánto vale x?", "Resolvé 5x − 3 = 3x + 7. ¿Cuánto vale x?", "Un compañero dijo que 2x + 3 = 2x + 5 tiene solución x = 1. ¿Cuántas soluciones tiene en realidad? Escribí 0 si ninguna."], "carpeta_nivel": ["aplicar", "aplicar", "aplicar", "error"], "respuestas_carpeta": [["2"], ["4"], ["5"], ["0"]], "soluciones": {"incompleto": "2.", "solo": "4x + 2 = 2x + 10 da x = 4 y 5x − 3 = 3x + 7 da x = 5.", "carpeta": ["2.", "4.", "5.", "0: queda 3 = 5, que es falso."]}}, "4": {"objetivo": "Vas a verificar si un valor es solución de una ecuación reemplazándolo y a escribir la solución completa.", "vas_a_ver": ["Reemplazar el valor", "Comparar los dos miembros", "Escribir la solución", "Detectar errores"], "secciones": [{"etapa": 1, "titulo": "Verificar", "bloques": [{"tipo": "definicion", "titulo": "Verificar una solución", "texto": "Para comprobar una solución se <b>reemplaza el valor en la ecuación</b> original: si los dos miembros dan lo mismo, la solución es correcta."}, {"tipo": "importante", "titulo": "Idea clave", "texto": "Si x = 4 en 2x + 1 = 9, entonces 2 · 4 + 1 = 9: es correcto."}]}, {"etapa": 1, "titulo": "Ejemplos", "bloques": [{"tipo": "tabla", "titulo": "¿Verifica?", "columnas": ["Ecuación", "Valor", "¿Verifica?"], "filas": [["2x + 1 = 9", "x = 4", "Sí"], ["3x − 2 = 10", "x = 5", "No"], ["x/2 + 1 = 4", "x = 6", "Sí"]], "iguales": true}]}, {"etapa": 2, "titulo": "Sí verifica", "bloques": [{"tipo": "ejemplo", "titulo": "Verificar x = 4 en 2x + 1 = 9", "texto": "Se reemplaza y se calcula.", "items": ["2 · 4 + 1.", "8 + 1 = 9.", "Los dos miembros coinciden: es solución."]}]}, {"etapa": 2, "titulo": "No verifica", "bloques": [{"tipo": "ejemplo", "titulo": "Verificar x = 5 en 3x − 2 = 10", "texto": "Se reemplaza y se calcula.", "items": ["3 · 5 − 2.", "15 − 2 = 13.", "13 no es 10: no es solución."]}]}], "ejemplo_completo": {"titulo": "Reemplazar", "planteo": "Verificá si x = 4 es solución de 2x + 1 = 9.", "pasos": ["Se reemplaza: 2 · 4 + 1.", "8 + 1 = 9.", "Coincide con 9: sí es solución."]}, "ejemplo_incompleto": {"titulo": "Completá", "planteo": "Verificá si x = 6 es solución de x/2 + 1 = 4.", "pasos": ["Se reemplaza: 6 / 2 + 1.", "3 + 1 = ___ .", "Coincide con 4: sí es solución."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Resolvé 3x − 2 = 10 y verificá tu respuesta."}, "tip": {"titulo": "Siempre comprobá", "texto": "Reemplazar el valor en la ecuación original te avisa si te equivocaste al despejar."}, "ojo": ["Reemplazar en la ecuación ya transformada y no en la original.", "Dar por buena la solución sin comprobar."], "resumen": [{"titulo": "Verificar", "texto": "Reemplazar el valor en la ecuación original."}, {"titulo": "Coinciden", "texto": "Los dos miembros dan lo mismo."}, {"titulo": "No coinciden", "texto": "El valor no es solución."}, {"titulo": "Escribir", "texto": "x = valor."}], "glosario": [{"palabra": "Verificar", "significado": "Comprobar una solución."}, {"palabra": "Reemplazar", "significado": "Poner el número en lugar de la letra."}, {"palabra": "Solución", "significado": "Valor que cumple la ecuación."}, {"palabra": "Miembro", "significado": "Cada lado de la igualdad."}], "carpeta": ["Reemplazá x = 4 en 2x + 1. ¿Cuánto da?", "Reemplazá x = 6 en x/2 + 1. ¿Cuánto da?", "Resolvé 3x − 2 = 10. ¿Cuánto vale x?", "Un compañero dijo que x = 5 es solución de 3x − 2 = 10. ¿Cuánto da 3x − 2 con x = 5?"], "carpeta_nivel": ["aplicar", "aplicar", "aplicar", "error"], "respuestas_carpeta": [["9"], ["4"], ["4"], ["13"]], "soluciones": {"incompleto": "4.", "solo": "3x = 12, entonces x = 4. Con x = 4: 3 · 4 − 2 = 10.", "carpeta": ["9.", "4.", "4.", "13: no es 10, entonces x = 5 no es solución."]}}}, "act": {"1": [{"t": "numeric", "p": "Resolvé 2(x + 3) = 14. ¿Cuánto vale x?", "o": {}, "r": {"acepta": [4]}, "e": "2x + 6 = 14.", "n": "aplicar"}, {"t": "matching", "p": "Uní cada ecuación con su solución.", "o": {"izquierda": ["3(x − 1) = 12", "4(x + 1) = 20", "2(x − 5) = 6", "5(x + 2) = 40"], "derecha": ["x = 5", "x = 4", "x = 8", "x = 6"]}, "r": {"pares": {"3(x − 1) = 12": "x = 5", "4(x + 1) = 20": "x = 4", "2(x − 5) = 6": "x = 8", "5(x + 2) = 40": "x = 6"}}, "e": "Se distribuye y se despeja.", "n": "aplicar"}, {"t": "ordering", "p": "Ordená los pasos para resolver 2(x + 3) = 14.", "o": ["x = 4", "2x + 6 = 14", "2x = 8"], "r": {"orden": ["2x + 6 = 14", "2x = 8", "x = 4"]}, "e": "Primero se distribuye.", "n": "aplicar"}], "2": [{"t": "numeric", "p": "Resolvé x/2 + x/3 = 5. ¿Cuánto vale x?", "o": {}, "r": {"acepta": [6]}, "e": "Se multiplica por 6: 3x + 2x = 30.", "n": "aplicar"}, {"t": "classify", "p": "¿Con qué número se multiplica para quitar los denominadores?", "o": {"elementos": ["x/2 = 6", "x/3 + 1 = 5", "x/2 + x/3 = 5", "x/5 + 2 = 6"], "categorias": ["Por 2", "Por 3", "Por 6", "Por 5"]}, "r": {"categorias": {"x/2 = 6": "Por 2", "x/3 + 1 = 5": "Por 3", "x/2 + x/3 = 5": "Por 6", "x/5 + 2 = 6": "Por 5"}}, "e": "Se usa el mcm de los denominadores.", "n": "aplicar"}, {"t": "matching", "p": "Uní cada ecuación con su solución.", "o": {"izquierda": ["x/3 + 1 = 5", "x/5 + 2 = 6", "x/2 + x/3 = 5", "x/4 = 2"], "derecha": ["x = 12", "x = 20", "x = 6", "x = 8"]}, "r": {"pares": {"x/3 + 1 = 5": "x = 12", "x/5 + 2 = 6": "x = 20", "x/2 + x/3 = 5": "x = 6", "x/4 = 2": "x = 8"}}, "e": "Se multiplica por el mcm.", "n": "aplicar"}], "3": [{"t": "numeric", "p": "Resolvé 3x = x + 4. ¿Cuánto vale x?", "o": {}, "r": {"acepta": [2]}, "e": "2x = 4.", "n": "aplicar"}, {"t": "multi_select", "p": "¿Cuáles ecuaciones no tienen solución?", "o": ["2x + 3 = 2x + 5", "x + 4 = x + 4", "3x − 1 = 3x + 2", "2x = 6"], "r": {"correctas": ["2x + 3 = 2x + 5", "3x − 1 = 3x + 2"]}, "e": "Al despejar queda una igualdad falsa.", "n": "analizar"}, {"t": "classify", "p": "¿Qué tipo de ecuación es?", "o": {"elementos": ["x + 5 = x + 5", "x + 5 = x + 8", "x + 5 = 8"], "categorias": ["Identidad", "Sin solución", "Una solución"]}, "r": {"categorias": {"x + 5 = x + 5": "Identidad", "x + 5 = x + 8": "Sin solución", "x + 5 = 8": "Una solución"}}, "e": "Se mira cómo queda al despejar.", "n": "analizar"}], "4": [{"t": "numeric", "p": "Reemplazá x = 4 en 2x + 1. ¿Cuánto da?", "o": {}, "r": {"acepta": [9]}, "e": "2 · 4 + 1.", "n": "aplicar"}, {"t": "matching", "p": "Uní cada valor de x con lo que da x/2 + 1.", "o": {"izquierda": ["x = 2", "x = 4", "x = 6", "x = 8"], "derecha": ["2", "3", "4", "5"]}, "r": {"pares": {"x = 2": "2", "x = 4": "3", "x = 6": "4", "x = 8": "5"}}, "e": "Se reemplaza x y se calcula.", "n": "aplicar"}, {"t": "multi_select", "p": "¿Cuáles valores son solución de 3x − 2 = 10?", "o": ["x = 4", "x = 5", "x = 3", "x = 12"], "r": {"correctas": ["x = 4"]}, "e": "3 · 4 − 2 = 10.", "n": "analizar"}], "5": [{"t": "multiple_choice", "p": "Relámpago. 2(x + 1) =", "o": ["2x + 2", "2x + 1", "x + 2"], "r": {"correcta": "2x + 2"}, "e": "Se distribuye.", "tiempo": 20, "n": "recordar"}, {"t": "numeric", "p": "Relámpago. x/3 = 4. ¿Cuánto vale x?", "o": {}, "r": {"acepta": [12]}, "e": "4 × 3.", "tiempo": 25, "n": "recordar"}, {"t": "true_false", "p": "Relámpago. Si queda 3 = 5, la ecuación no tiene solución.", "o": ["Verdadero", "Falso"], "r": {"correcta": "Verdadero"}, "e": "Es una igualdad falsa.", "tiempo": 15, "n": "recordar"}, {"t": "fill_blank", "p": "Relámpago. 2x + 1 con x = 4 da ___", "o": [], "r": {"huecos": [["9"]]}, "e": "2 · 4 + 1.", "tiempo": 25, "n": "recordar"}]}, "examen": [[1, {"t": "numeric", "p": "Resolvé 4(x + 3) = 24. ¿Cuánto vale x?", "o": {}, "r": {"acepta": [3]}, "e": "4x + 12 = 24.", "n": "aplicar"}], [1, {"t": "numeric", "p": "Un compañero resolvió 2(x + 3) = 14 como 2x + 3 = 14. ¿Cuánto vale x en realidad?", "o": {}, "r": {"acepta": [4]}, "e": "El 2 multiplica también al 3.", "n": "error"}], [1, {"t": "numeric", "p": "Resolvé 5(x − 1) = 15. ¿Cuánto vale x?", "o": {}, "r": {"acepta": [4]}, "e": "5x − 5 = 15.", "n": "aplicar"}], [2, {"t": "numeric", "p": "Resolvé x/5 + 2 = 6. ¿Cuánto vale x?", "o": {}, "r": {"acepta": [20]}, "e": "x/5 = 4.", "n": "aplicar"}], [2, {"t": "matching", "p": "Uní cada ecuación con el número por el que se multiplica para quitar los denominadores.", "o": {"izquierda": ["x/2 + 1 = 4", "x/3 + x/4 = 7", "x/5 − 1 = 2", "x/2 + x/6 = 8"], "derecha": ["2", "12", "5", "6"]}, "r": {"pares": {"x/2 + 1 = 4": "2", "x/3 + x/4 = 7": "12", "x/5 − 1 = 2": "5", "x/2 + x/6 = 8": "6"}}, "e": "Se usa el mcm de los denominadores.", "n": "aplicar"}], [2, {"t": "numeric", "p": "Resolvé x/2 + x/4 = 6. ¿Cuánto vale x?", "o": {}, "r": {"acepta": [8]}, "e": "2x + x = 24.", "n": "error"}], [3, {"t": "ordering", "p": "Ordená los pasos para resolver 4x + 2 = 2x + 10.", "o": ["x = 4", "2x + 2 = 10", "4x + 2 = 2x + 10", "2x = 8"], "r": {"orden": ["4x + 2 = 2x + 10", "2x + 2 = 10", "2x = 8", "x = 4"]}, "e": "Primero se pasan las x a un lado.", "n": "aplicar"}], [3, {"t": "classify", "p": "¿Una solución, sin solución o identidad?", "o": {"elementos": ["x + 1 = x + 2", "2x + 4 = 2(x + 2)", "3x = x + 4"], "categorias": ["Sin solución", "Identidad", "Una solución"]}, "r": {"categorias": {"x + 1 = x + 2": "Sin solución", "2x + 4 = 2(x + 2)": "Identidad", "3x = x + 4": "Una solución"}}, "e": "Se mira cómo queda al despejar.", "n": "analizar"}], [3, {"t": "matching", "p": "Uní cada ecuación con su solución.", "o": {"izquierda": ["5x − 3 = 3x + 7", "3x + 1 = x + 9", "6x = 4x + 6", "2x − 4 = x + 2"], "derecha": ["x = 5", "x = 4", "x = 3", "x = 6"]}, "r": {"pares": {"5x − 3 = 3x + 7": "x = 5", "3x + 1 = x + 9": "x = 4", "6x = 4x + 6": "x = 3", "2x − 4 = x + 2": "x = 6"}}, "e": "Se pasan las x a un lado y los números al otro.", "n": "aplicar"}], [4, {"t": "matching", "p": "Uní cada valor con lo que da 4x − 1.", "o": {"izquierda": ["x = 1", "x = 2", "x = 3", "x = 4"], "derecha": ["3", "7", "11", "15"]}, "r": {"pares": {"x = 1": "3", "x = 2": "7", "x = 3": "11", "x = 4": "15"}}, "e": "Se reemplaza x en 4x − 1.", "n": "aplicar"}], [4, {"t": "ordering", "p": "Ordená los pasos para verificar x = 4 en 2x + 1 = 9.", "o": ["9 = 9", "2 · 4 + 1", "8 + 1"], "r": {"orden": ["2 · 4 + 1", "8 + 1", "9 = 9"]}, "e": "Se reemplaza, se calcula y se compara.", "n": "aplicar"}], [4, {"t": "multi_select", "p": "¿En cuáles ecuaciones x = 5 es solución?", "o": ["2x − 3 = 7", "3x − 2 = 10", "x + 1 = 6", "x/5 = 2"], "r": {"correctas": ["2x − 3 = 7", "x + 1 = 6"]}, "e": "Se reemplaza el 5 en cada una.", "n": "analizar"}], [4, {"t": "numeric", "p": "Un compañero dijo que x = 5 es solución de 3x − 2 = 10. ¿Cuánto da 3x − 2 con x = 5?", "o": {}, "r": {"acepta": [13]}, "e": "15 − 2 = 13, no 10.", "n": "error"}]]}
+{
+ "subject_id": "0b36ea19-5877-4077-a8bd-c62313d37658",
+ "tema": 8,
+ "practica": "Práctica general: ecuaciones de primer grado",
+ "examen_titulo": "Nivel jefe: ecuaciones de primer grado",
+ "niveles": {
+  "1": {
+   "objetivo": "Vas a resolver ecuaciones con paréntesis aplicando la propiedad distributiva y despejando la incógnita.",
+   "vas_a_ver": [
+    "Quitar los paréntesis",
+    "Agrupar y despejar",
+    "Resolver paso a paso",
+    "Controlar los signos"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Ecuaciones con paréntesis",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Ecuación con paréntesis",
+       "texto": "Primero se <b>aplica la propiedad distributiva</b> para quitar los paréntesis y después se despeja la incógnita."
+      },
+      {
+       "tipo": "importante",
+       "titulo": "Idea clave",
+       "texto": "2(x + 3) = 14 se transforma en 2x + 6 = 14."
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Sin paréntesis",
+     "bloques": [
+      {
+       "tipo": "tabla",
+       "titulo": "Distribuir",
+       "columnas": [
+        "Ecuación",
+        "Sin paréntesis"
+       ],
+       "filas": [
+        [
+         "2(x + 3) = 14",
+         "2x + 6 = 14"
+        ],
+        [
+         "3(x − 1) = 12",
+         "3x − 3 = 12"
+        ],
+        [
+         "4(x + 1) = 20",
+         "4x + 4 = 20"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Un ejemplo",
+     "bloques": [
+      {
+       "tipo": "ejemplo",
+       "titulo": "Resolver 2(x + 3) = 14",
+       "texto": "Se distribuye y se despeja.",
+       "items": [
+        "2x + 6 = 14.",
+        "2x = 8.",
+        "x = 4."
+       ]
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Con resta",
+     "bloques": [
+      {
+       "tipo": "ejemplo",
+       "titulo": "Resolver 3(x − 1) = 12",
+       "texto": "Se distribuye el 3 también sobre el signo menos.",
+       "items": [
+        "3x − 3 = 12.",
+        "3x = 15.",
+        "x = 5."
+       ]
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "Distribuir y despejar",
+    "planteo": "Resolvé 2(x + 3) = 14.",
+    "pasos": [
+     "Se distribuye: 2x + 6 = 14.",
+     "Se resta 6: 2x = 8.",
+     "Se divide por 2: x = 4."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "Resolvé 3(x − 1) = 12.",
+    "pasos": [
+     "Se distribuye: 3x − 3 = 12.",
+     "Se suma 3: 3x = ___ .",
+     "x = 5."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Resolvé 4(x + 3) = 24 y comprobá el resultado."
+   },
+   "tip": {
+    "titulo": "Distribuir todo",
+    "texto": "El número de afuera multiplica a todos los términos del paréntesis, también al que tiene signo menos."
+   },
+   "ojo": [
+    "Multiplicar solo el primer término del paréntesis.",
+    "Olvidar el signo menos al distribuir."
+   ],
+   "resumen": [
+    {
+     "titulo": "Distributiva",
+     "texto": "El número de afuera multiplica a cada término."
+    },
+    {
+     "titulo": "Despejar",
+     "texto": "Pasar los términos para dejar sola la x."
+    },
+    {
+     "titulo": "Operación inversa",
+     "texto": "Se deshace con la contraria."
+    },
+    {
+     "titulo": "Comprobar",
+     "texto": "Reemplazar x en la ecuación."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Ecuación",
+     "significado": "Igualdad con una incógnita."
+    },
+    {
+     "palabra": "Incógnita",
+     "significado": "Valor que hay que hallar."
+    },
+    {
+     "palabra": "Miembro",
+     "significado": "Cada lado de la igualdad."
+    },
+    {
+     "palabra": "Distribuir",
+     "significado": "Multiplicar por cada término."
+    }
+   ],
+   "carpeta": [
+    "Resolvé y verificá: 5(x − 3) = 2x + 6.",
+    "Resolvé: 12 − 3(x + 2) = 0.",
+    "Resolvé 4(x + 1) − 2(x − 3) = 3x + 4 mostrando cada paso.",
+    "Un compañero resolvió 2(x + 5) = 18 escribiendo 2x + 5 = 18 y x = 6,5. Explicá el error y resolvé bien."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "aplicar",
+    "error"
+   ],
+   "soluciones": {
+    "incompleto": "5.",
+    "solo": "4x + 12 = 24, 4x = 12, x = 3.",
+    "carpeta": [
+     "5x − 15 = 2x + 6 → 3x = 21 → x = 7. Control: 5 · 4 = 20 y 14 + 6 = 20.",
+     "12 − 3x − 6 = 0 → 6 − 3x = 0 → x = 2.",
+     "4x + 4 − 2x + 6 = 3x + 4 → 2x + 10 = 3x + 4 → x = 6.",
+     "El 2 multiplica también al 5: 2x + 10 = 18 → x = 4."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Quitar los paréntesis",
+      "ejemplo": {
+       "motor": "ecuaciones2",
+       "p": {
+        "modo": "parentesis"
+       }
+      },
+      "ejercicio": {
+       "motor": "ecuaciones2_x",
+       "p": {
+        "modo": "parentesis"
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Ecuación con paréntesis",
+        "texto": "Es una ecuación en la que la incógnita aparece dentro de un paréntesis multiplicado por un número, y se resuelve aplicando primero la propiedad distributiva."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "El número de afuera multiplica a todos los términos de adentro, así que al quitar el paréntesis queda una ecuación como las ya conocidas, del tipo ax + b = c. Desde ahí se despeja con operaciones inversas, haciendo lo mismo en los dos miembros para que la igualdad se mantenga."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "3(x − 2) = 12 → 3x − 6 = 12 → 3x = 18 → x = 6.",
+         "Error típico: escribir 3(x − 2) = 3x − 2.",
+         "Otra forma: dividir primero por 3, x − 2 = 4."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Un signo menos delante del paréntesis",
+      "ejemplo": {
+       "motor": "cuenta_renglones",
+       "p": {
+        "items": [
+         {
+          "nombre": "20 − 2(x + 3) = 8",
+          "pasos": [
+           {
+            "c": "20 [− 2(x + 3)] = 8",
+            "t": "El −2 multiplica a los dos términos de adentro: −2 · x = −2x y −2 · 3 = −6."
+           },
+           {
+            "c": "[20 − 6] − 2x = 8",
+            "t": "Se juntan los números del primer miembro: 20 − 6 = 14."
+           },
+           {
+            "c": "14 − 2x = 8 → [−2x = 8 − 14]",
+            "t": "Se resta 14 en los dos miembros: −2x = −6."
+           },
+           {
+            "c": "x = [−6 ÷ (−2)] = 3",
+            "t": "Se divide por −2: menos dividido menos da más, x = 3. Control: 20 − 2 · 6 = 8."
+           }
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí cómo queda cada expresión al quitar el paréntesis.",
+        "items": [
+         {
+          "cons": "5 − (x − 4)",
+          "ops": [
+           "5 − x + 4",
+           "5 − x − 4",
+           "5 + x − 4"
+          ],
+          "ayuda": "El menos cambia los dos signos."
+         },
+         {
+          "cons": "−3(2x − 1)",
+          "ops": [
+           "−6x + 3",
+           "−6x − 3",
+           "6x − 3"
+          ],
+          "ayuda": "Menos por menos da más."
+         },
+         {
+          "cons": "10 − 2(x + 5)",
+          "ops": [
+           "10 − 2x − 10",
+           "10 − 2x + 5",
+           "8x + 10"
+          ],
+          "ayuda": "El −2 multiplica a x y a 5."
+         },
+         {
+          "cons": "x − (3 − x)",
+          "ops": [
+           "x − 3 + x",
+           "x − 3 − x",
+           "3 − x"
+          ],
+          "ayuda": "La x de adentro pasa a sumar."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Signo menos y paréntesis",
+        "texto": "Cuando delante del paréntesis hay un signo menos o un número negativo, todos los términos de adentro cambian de signo al aplicar la distributiva."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "El signo forma parte del número que multiplica: en 20 − 2(x + 3) el que multiplica es −2, no 2, y por eso no se puede restar 20 − 2 primero. Un menos solo, como en −(x − 4), equivale a multiplicar por −1. Olvidar cambiar el signo del segundo término es el error más frecuente, y se detecta verificando."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "−(x − 4) = −x + 4.",
+         "−2(x + 3) = −2x − 6.",
+         "Si la x queda con coeficiente negativo, se divide con su signo: −2x = −6 → x = 3."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "La incógnita en los dos miembros",
+      "ejemplo": {
+       "motor": "ecuaciones",
+       "p": {
+        "modo": "dos_miembros"
+       }
+      },
+      "ejercicio": {
+       "motor": "ecuacion",
+       "p": {
+        "modo": "dos_miembros"
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Agrupar la incógnita",
+        "texto": "Cuando hay términos con x en los dos miembros, se resta o se suma el mismo término con x en ambos lados para dejar la incógnita de un solo lado."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Si había paréntesis, primero se quitan en los dos miembros y recién después se agrupa. Conviene sacar la x del lado donde tiene menor coeficiente, así el que queda es positivo. Luego se juntan los números del otro lado y se divide por el coeficiente, igual que antes."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "3(x + 2) = 2(x + 5) → 3x + 6 = 2x + 10.",
+         "Se resta 2x: x + 6 = 10 → x = 4.",
+         "Control: 3 · 6 = 18 y 2 · 9 = 18."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Distributiva primero",
+      "definicion": "En una ecuación con paréntesis, el número de afuera multiplica a cada término de adentro antes de despejar.",
+      "ejemplo": "3(x − 2) = 3x − 6"
+     },
+     {
+      "concepto": "Signo menos",
+      "definicion": "Un menos o un número negativo delante del paréntesis cambia el signo de todos los términos que encierra.",
+      "ejemplo": "−2(x + 3) = −2x − 6"
+     },
+     {
+      "concepto": "Operaciones inversas",
+      "definicion": "Para despejar se hace en los dos miembros la operación contraria, y así la igualdad se mantiene.",
+      "ejemplo": "3x − 6 = 12 → 3x = 18"
+     },
+     {
+      "concepto": "Agrupar las x",
+      "definicion": "Si la incógnita está en los dos miembros, se resta el término con x de un lado en ambos miembros.",
+      "ejemplo": "3x + 6 = 2x + 10 → x + 6 = 10"
+     },
+     {
+      "concepto": "Verificar",
+      "definicion": "Se reemplaza la solución en la ecuación original y los dos miembros tienen que dar el mismo número.",
+      "ejemplo": "x = 4: 3 · 6 = 2 · 9"
+     }
+    ]
+   }
+  },
+  "2": {
+   "objetivo": "Vas a resolver ecuaciones con denominadores multiplicando ambos miembros por el mínimo común múltiplo.",
+   "vas_a_ver": [
+    "Quitar denominadores",
+    "El mínimo común múltiplo",
+    "Resolver ecuaciones",
+    "Comprobar"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Denominadores",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Ecuación con denominadores",
+       "texto": "Para quitar los denominadores se <b>multiplican ambos miembros por el mínimo común múltiplo</b> de los denominadores."
+      },
+      {
+       "tipo": "importante",
+       "titulo": "Idea clave",
+       "texto": "x/2 = 6 se resuelve multiplicando por 2: x = 12."
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Ejemplos",
+     "bloques": [
+      {
+       "tipo": "tabla",
+       "titulo": "Multiplicar por el mcm",
+       "columnas": [
+        "Ecuación",
+        "Se multiplica por",
+        "Resultado"
+       ],
+       "filas": [
+        [
+         "x/2 = 6",
+         "2",
+         "x = 12"
+        ],
+        [
+         "x/3 + 1 = 5",
+         "3",
+         "x = 12"
+        ],
+        [
+         "x/2 + x/3 = 5",
+         "6",
+         "x = 6"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Un denominador",
+     "bloques": [
+      {
+       "tipo": "ejemplo",
+       "titulo": "Resolver x/3 + 1 = 5",
+       "texto": "Primero se resta 1 y después se multiplica.",
+       "items": [
+        "Se resta 1: x/3 = 4.",
+        "Se multiplica por 3.",
+        "x = 12."
+       ]
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Dos denominadores",
+     "bloques": [
+      {
+       "tipo": "ejemplo",
+       "titulo": "Resolver x/2 + x/3 = 5",
+       "texto": "El mcm de 2 y 3 es 6.",
+       "items": [
+        "Se multiplica por 6: 3x + 2x = 30.",
+        "5x = 30.",
+        "x = 6."
+       ]
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "Quitar el denominador",
+    "planteo": "Resolvé x/3 + 1 = 5.",
+    "pasos": [
+     "Se resta 1: x/3 = 4.",
+     "Se multiplica por 3.",
+     "x = 12."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "Resolvé x/2 + x/3 = 5.",
+    "pasos": [
+     "Se multiplica por 6: 3x + 2x = 30.",
+     "5x = 30, entonces x = ___ .",
+     "x = 6."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Resolvé x/5 + 2 = 6 y x/2 + x/4 = 6."
+   },
+   "tip": {
+    "titulo": "Multiplicar todo",
+    "texto": "Cuando multiplicás por el mcm, multiplicá todos los términos de los dos miembros, no solo los que tienen denominador."
+   },
+   "ojo": [
+    "Multiplicar solo la fracción por el mcm.",
+    "Sumar los denominadores como si fueran números."
+   ],
+   "resumen": [
+    {
+     "titulo": "mcm",
+     "texto": "Mínimo común múltiplo de los denominadores."
+    },
+    {
+     "titulo": "Multiplicar",
+     "texto": "Todos los términos por el mcm."
+    },
+    {
+     "titulo": "Despejar",
+     "texto": "Dejar sola la x."
+    },
+    {
+     "titulo": "Comprobar",
+     "texto": "Reemplazar en la ecuación original."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Denominador",
+     "significado": "Número de abajo de la fracción."
+    },
+    {
+     "palabra": "mcm",
+     "significado": "Menor múltiplo común."
+    },
+    {
+     "palabra": "Miembro",
+     "significado": "Lado de la igualdad."
+    },
+    {
+     "palabra": "Término",
+     "significado": "Cada sumando de la ecuación."
+    }
+   ],
+   "carpeta": [
+    "Resolvé: x/3 + x/5 = 16.",
+    "Resolvé: x/2 − 3 = x/5 + 3.",
+    "Resolvé (x + 4)/3 = (x − 2)/2 y verificá en la ecuación original.",
+    "Un compañero multiplicó (x − 1)/4 + 2 = 5 por 4 y escribió x − 1 + 2 = 20. Explicá el error y resolvé bien."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
+   ],
+   "soluciones": {
+    "incompleto": "6.",
+    "solo": "x/5 = 4, entonces x = 20. Con x/2 + x/4 = 6 se multiplica por 4: 2x + x = 24, x = 8.",
+    "carpeta": [
+     "Por 15: 5x + 3x = 240 → x = 30.",
+     "Por 10: 5x − 30 = 2x + 30 → 3x = 60 → x = 20.",
+     "Por 6: 2(x + 4) = 3(x − 2) → 2x + 8 = 3x − 6 → x = 14. Control: 18/3 = 6 y 12/2 = 6.",
+     "El 2 también se multiplica por 4: x − 1 + 8 = 20 → x = 13."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Sacar los denominadores con el mcm",
+      "ejemplo": {
+       "motor": "ecuaciones2",
+       "p": {
+        "modo": "denominadores"
+       }
+      },
+      "ejercicio": {
+       "motor": "ecuacion_denominadores",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Ecuación con denominadores",
+        "texto": "Es una ecuación con fracciones que se transforma en otra equivalente sin denominadores multiplicando los dos miembros por el mínimo común múltiplo de todos ellos."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Se elige el mcm porque es el menor número que todos los denominadores dividen exactamente: al multiplicar, cada fracción se convierte en un número entero por x. Como se multiplican los dos miembros por lo mismo, la ecuación nueva tiene la misma solución que la original y se resuelve con los pasos conocidos."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "x/3 + x/6 = 9: el mcm de 3 y 6 es 6.",
+         "6 · x/3 = 2x y 6 · x/6 = x: queda 2x + x = 54.",
+         "3x = 54 → x = 18."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Multiplicar todos los términos",
+      "ejemplo": {
+       "motor": "cuenta_renglones",
+       "p": {
+        "items": [
+         {
+          "nombre": "x/4 + 3 = x/6 + 5",
+          "pasos": [
+           {
+            "c": "mcm(4, 6) = [12]",
+            "t": "Los denominadores son 4 y 6. Sus múltiplos comunes son 12, 24…; el menor es 12."
+           },
+           {
+            "c": "[12 · x/4] + [12 · 3] = [12 · x/6] + [12 · 5]",
+            "t": "Se multiplica por 12 cada término, también los números que no tienen denominador."
+           },
+           {
+            "c": "3x + 36 = 2x + 60",
+            "t": "Ya no quedan fracciones: 12 ÷ 4 = 3 y 12 ÷ 6 = 2."
+           },
+           {
+            "c": "[3x − 2x] = 60 − 36 → x = 24",
+            "t": "Se agrupan las x y los números. Control: 24/4 + 3 = 9 y 24/6 + 5 = 9."
+           }
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí cómo queda cada ecuación al multiplicar todo por el número indicado.",
+        "items": [
+         {
+          "cons": "x/2 + 1 = 5 (por 2)",
+          "ops": [
+           "x + 2 = 10",
+           "x + 1 = 10",
+           "x + 2 = 5"
+          ],
+          "ayuda": "El 1 y el 5 también se multiplican."
+         },
+         {
+          "cons": "x/3 − 2 = 4 (por 3)",
+          "ops": [
+           "x − 6 = 12",
+           "x − 2 = 12",
+           "x − 6 = 4"
+          ],
+          "ayuda": "Cada término por 3."
+         },
+         {
+          "cons": "x/5 + x/2 = 7 (por 10)",
+          "ops": [
+           "2x + 5x = 70",
+           "5x + 2x = 70",
+           "2x + 5x = 7"
+          ],
+          "ayuda": "10 ÷ 5 = 2 y 10 ÷ 2 = 5."
+         },
+         {
+          "cons": "x/4 = x/6 + 1 (por 12)",
+          "ops": [
+           "3x = 2x + 12",
+           "3x = 2x + 1",
+           "4x = 6x + 12"
+          ],
+          "ayuda": "12 ÷ 4 = 3 y 12 ÷ 6 = 2."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Todos los términos",
+        "texto": "Al multiplicar por el mcm se multiplica cada término de los dos miembros, incluidos los números enteros que no tienen denominador."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Un número entero también puede pensarse como una fracción con denominador 1, así que recibe la multiplicación como cualquier otro término. Si se lo deja igual, la ecuación cambia y la solución sale mal. Una buena costumbre es contar los términos antes y después: tiene que haber la misma cantidad."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "x/4 + 3 = x/6 + 5 por 12: 3x + 36 = 2x + 60.",
+         "Error típico: escribir 3x + 3 = 2x + 5.",
+         "Al final se verifica en la ecuación con fracciones."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Numeradores con más de un término",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "(x + 1)/2 = (x − 3)/3 + 2 · todo por 6",
+          "cols": [
+           "Término",
+           "Por 6",
+           "Queda"
+          ],
+          "filas": [
+           [
+            "(x + 1)/2",
+            "6 ÷ 2 = 3",
+            "3(x + 1) = 3x + 3"
+           ],
+           [
+            "(x − 3)/3",
+            "6 ÷ 3 = 2",
+            "2(x − 3) = 2x − 6"
+           ],
+           [
+            "2",
+            "6 · 2",
+            "12"
+           ]
+          ],
+          "cierre": "3x + 3 = 2x − 6 + 12, entonces x = 3."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿El paso está bien hecho?",
+        "items": [
+         [
+          "(x + 2)/3 por 6 → 2x + 4",
+          0
+         ],
+         [
+          "(x + 2)/3 por 6 → 2x + 2",
+          1
+         ],
+         [
+          "(x − 1)/4 por 4 → x − 1",
+          0
+         ],
+         [
+          "(2x − 5)/2 por 6 → 6x − 5",
+          1
+         ],
+         [
+          "−(x − 3)/2 por 2 → −x + 3",
+          0
+         ],
+         [
+          "−(x + 1)/3 por 3 → −x + 1",
+          1
+         ]
+        ],
+        "cajas": [
+         "Está bien",
+         "Está mal"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Paréntesis invisible",
+        "texto": "Cuando un numerador tiene más de un término, la raya de fracción funciona como un paréntesis: lo que la multiplica afecta a todo el numerador."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Por eso, después de simplificar el mcm con el denominador, conviene escribir el numerador entre paréntesis y aplicar la distributiva. Esto es todavía más importante si delante de la fracción hay un signo menos, porque ese signo tiene que cambiar todos los términos del numerador, no solo el primero."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "6 · (x + 1)/2 = 3(x + 1) = 3x + 3.",
+         "−(x − 3)/2 por 2 da −x + 3.",
+         "Error típico: multiplicar solo el primer término del numerador."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Mínimo común múltiplo",
+      "definicion": "Es el menor número que todos los denominadores de la ecuación dividen sin dejar resto.",
+      "ejemplo": "mcm(4, 6) = 12"
+     },
+     {
+      "concepto": "Quitar denominadores",
+      "definicion": "Se multiplican los dos miembros por el mcm y cada fracción se convierte en un término entero.",
+      "ejemplo": "12 · x/4 = 3x"
+     },
+     {
+      "concepto": "Todos los términos",
+      "definicion": "Los números sin denominador también se multiplican por el mcm, para que la igualdad no cambie.",
+      "ejemplo": "x/2 + 1 = 5 → x + 2 = 10"
+     },
+     {
+      "concepto": "Numerador con dos términos",
+      "definicion": "El numerador va entre paréntesis y el número que queda multiplica a todos sus términos.",
+      "ejemplo": "6 · (x + 1)/2 = 3x + 3"
+     },
+     {
+      "concepto": "Control",
+      "definicion": "La solución se verifica en la ecuación original, la que todavía tiene las fracciones.",
+      "ejemplo": "x = 24: 24/4 + 3 = 24/6 + 5"
+     }
+    ]
+   }
+  },
+  "3": {
+   "objetivo": "Vas a reconocer ecuaciones sin solución, con una solución y con infinitas soluciones (identidades).",
+   "vas_a_ver": [
+    "Una, ninguna o infinitas",
+    "Sin solución",
+    "Identidades",
+    "Cómo decidir"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Tres casos",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Sin solución e identidad",
+       "texto": "Si al despejar queda una igualdad falsa, como 3 = 5, la ecuación <b>no tiene solución</b>. Si queda siempre verdadera, como 4 = 4, es una <b>identidad</b> con infinitas soluciones."
+      },
+      {
+       "tipo": "importante",
+       "titulo": "Idea clave",
+       "texto": "x + 1 = x + 2 no tiene solución; 2x = x + x es una identidad."
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Clasificar",
+     "bloques": [
+      {
+       "tipo": "tabla",
+       "titulo": "Los tres casos",
+       "columnas": [
+        "Ecuación",
+        "Queda",
+        "Tipo"
+       ],
+       "filas": [
+        [
+         "x + 1 = x + 2",
+         "1 = 2",
+         "Sin solución"
+        ],
+        [
+         "2x + 4 = 2(x + 2)",
+         "4 = 4",
+         "Identidad"
+        ],
+        [
+         "3x = x + 4",
+         "x = 2",
+         "Una solución"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Sin solución",
+     "bloques": [
+      {
+       "tipo": "ejemplo",
+       "titulo": "Resolver 2x + 3 = 2x + 5",
+       "texto": "Se resta 2x en ambos miembros.",
+       "items": [
+        "Se resta 2x: 3 = 5.",
+        "Esa igualdad es falsa.",
+        "La ecuación no tiene solución."
+       ]
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Identidad",
+     "bloques": [
+      {
+       "tipo": "ejemplo",
+       "titulo": "Resolver 3(x + 1) = 3x + 3",
+       "texto": "Se distribuye y se compara.",
+       "items": [
+        "3x + 3 = 3x + 3.",
+        "Se resta 3x: 3 = 3.",
+        "Siempre es verdadera: es una identidad."
+       ]
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "Sin solución",
+    "planteo": "Resolvé 2x + 3 = 2x + 5.",
+    "pasos": [
+     "Se resta 2x en los dos miembros.",
+     "Queda 3 = 5, que es falso.",
+     "No tiene solución."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "Resolvé 3x = x + 4.",
+    "pasos": [
+     "Se resta x: 2x = 4.",
+     "x = ___ .",
+     "La solución es 2."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Resolvé 4x + 2 = 2x + 10 y 5x − 3 = 3x + 7."
+   },
+   "tip": {
+    "titulo": "Mirar el final",
+    "texto": "Después de despejar, mirá cómo queda: una igualdad falsa, siempre verdadera, o un valor para x."
+   },
+   "ojo": [
+    "Decir que x vale 1 cuando queda 3 = 5.",
+    "Confundir identidad con ecuación sin solución."
+   ],
+   "resumen": [
+    {
+     "titulo": "Sin solución",
+     "texto": "Queda una igualdad falsa."
+    },
+    {
+     "titulo": "Identidad",
+     "texto": "Queda una igualdad siempre verdadera."
+    },
+    {
+     "titulo": "Una solución",
+     "texto": "Queda x igual a un número."
+    },
+    {
+     "titulo": "Decidir",
+     "texto": "Mirar cómo queda al despejar."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Sin solución",
+     "significado": "Ningún valor cumple la ecuación."
+    },
+    {
+     "palabra": "Identidad",
+     "significado": "Todos los valores la cumplen."
+    },
+    {
+     "palabra": "Igualdad falsa",
+     "significado": "Por ejemplo 3 = 5."
+    },
+    {
+     "palabra": "Igualdad verdadera",
+     "significado": "Por ejemplo 4 = 4."
+    }
+   ],
+   "carpeta": [
+    "Decidí cuántas soluciones tiene cada ecuación: a) 3x + 7 = 3x − 1; b) 5x − 2 = 2x + 7; c) 2(x − 4) = 2x − 8.",
+    "Escribí una ecuación con x en los dos miembros que no tenga solución y otra que sea una identidad.",
+    "Analizá 3(x + 2) − x = 2(x + 3): ¿cuántas soluciones tiene? Mostrá cómo lo decidiste.",
+    "Un compañero dice que 4x = 2x no tiene solución porque «no hay números sueltos». Explicá si tiene razón."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "analizar",
+    "analizar",
+    "error"
+   ],
+   "soluciones": {
+    "incompleto": "2.",
+    "solo": "4x + 2 = 2x + 10 da x = 4 y 5x − 3 = 3x + 7 da x = 5.",
+    "carpeta": [
+     "a) Ninguna: queda 7 = −1. b) Una: x = 3. c) Infinitas: queda −8 = −8.",
+     "Por ejemplo, 2x + 1 = 2x + 4 (ninguna) y 3(x + 1) = 3x + 3 (identidad).",
+     "3x + 6 − x = 2x + 6 → 2x + 6 = 2x + 6: es una identidad, con infinitas soluciones.",
+     "No: 2x = 0, entonces x = 0. Tiene una solución."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Cuando la x desaparece",
+      "ejemplo": {
+       "motor": "ecuaciones2",
+       "p": {
+        "modo": "casos"
+       }
+      },
+      "ejercicio": {
+       "motor": "ecuaciones2_x",
+       "p": {
+        "modo": "casos"
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Cantidad de soluciones",
+        "texto": "Una ecuación de primer grado puede tener una sola solución, ninguna solución o infinitas soluciones, según lo que queda al agrupar las incógnitas."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Si al juntar las x queda un número multiplicado por x, hay un único valor que la cumple. Si las x se cancelan y queda una igualdad falsa entre números, como 3 = 7, ningún número la cumple: la ecuación es incompatible. Si queda una igualdad siempre verdadera, como 6 = 6, cualquier número la cumple."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "2x + 3 = x + 7 → x = 4: una solución.",
+         "2x + 3 = 2x + 7 → 3 = 7: ninguna.",
+         "2(x + 3) = 2x + 6 → 6 = 6: infinitas."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Decidir mirando los coeficientes",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Forma reducida ax + b = cx + d",
+          "cols": [
+           "Ecuación",
+           "¿a y c?",
+           "¿b y d?",
+           "Soluciones"
+          ],
+          "filas": [
+           [
+            "5x − 1 = 2x + 8",
+            "5 ≠ 2",
+            "no hace falta",
+            "Una: x = 3"
+           ],
+           [
+            "4x + 2 = 4x − 3",
+            "4 = 4",
+            "2 ≠ −3",
+            "Ninguna"
+           ],
+           [
+            "3x − 6 = 3x − 6",
+            "3 = 3",
+            "−6 = −6",
+            "Infinitas"
+           ]
+          ],
+          "cierre": "Primero se comparan los coeficientes de x; si son iguales, se miran los números."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿Cuántas soluciones tiene?",
+        "items": [
+         [
+          "7x + 1 = 3x + 9",
+          0
+         ],
+         [
+          "6x − 2 = 6x + 5",
+          1
+         ],
+         [
+          "x + 4 = 4 + x",
+          2
+         ],
+         [
+          "9 − 2x = 1 − 2x",
+          1
+         ],
+         [
+          "5x = 2x",
+          0
+         ],
+         [
+          "3(x − 1) = 3x − 3",
+          2
+         ]
+        ],
+        "cajas": [
+         "Una",
+         "Ninguna",
+         "Infinitas"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Comparar coeficientes",
+        "texto": "Con la ecuación reducida a la forma ax + b = cx + d, la cantidad de soluciones se decide comparando los coeficientes de x de cada miembro y sus números."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Si los coeficientes de x son distintos, al restarlos queda algo de x y hay exactamente una solución. Si son iguales, las x se van a cancelar: entonces todo depende de los números. Distintos dan una igualdad falsa y no hay solución; iguales dan una igualdad verdadera y la hay para todo número."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "a ≠ c: una solución.",
+         "a = c y b ≠ d: ninguna; a = c y b = d: infinitas.",
+         "Ojo: 5x = 2x tiene una solución, x = 0."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Identidades escondidas",
+      "ejemplo": {
+       "motor": "cuenta_renglones",
+       "p": {
+        "items": [
+         {
+          "nombre": "2(x + 4) − x = x + 8",
+          "pasos": [
+           {
+            "c": "[2x + 8] − x = x + 8",
+            "t": "A primera vista no se sabe qué pasa. Primero se aplica la distributiva: 2 · x + 2 · 4."
+           },
+           {
+            "c": "[2x − x] + 8 = x + 8",
+            "t": "Se reducen los semejantes del primer miembro: 2x − x = x."
+           },
+           {
+            "c": "x + 8 = x + 8",
+            "t": "Los dos miembros quedaron exactamente iguales."
+           },
+           {
+            "c": "[x − x] = 8 − 8 → 0 = 0",
+            "t": "Al agrupar, las x se cancelan y queda una igualdad siempre verdadera: es una identidad."
+           }
+          ]
+         },
+         {
+          "nombre": "3(x − 1) = 2x + (x − 5)",
+          "pasos": [
+           {
+            "c": "[3x − 3] = 2x + x − 5",
+            "t": "Distributiva a la izquierda; a la derecha, el paréntesis con + se quita sin cambiar signos."
+           },
+           {
+            "c": "3x − 3 = [3x] − 5",
+            "t": "Se reduce el segundo miembro: 2x + x = 3x."
+           },
+           {
+            "c": "−3 = −5",
+            "t": "Al restar 3x se cancelan las x y queda una igualdad falsa: no tiene solución."
+           }
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená los pasos para decidir cuántas soluciones tiene una ecuación.",
+        "items": [
+         {
+          "lista": [
+           "Quitar paréntesis y denominadores",
+           "Reducir los semejantes de cada miembro",
+           "Comparar los coeficientes de x",
+           "Si son iguales, comparar los números"
+          ]
+         },
+         {
+          "lista": [
+           "Aplicar la distributiva",
+           "Juntar las x de cada miembro",
+           "Pasar las x a un lado y ver si se cancelan",
+           "Leer si queda una igualdad verdadera o falsa"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Identidad",
+        "texto": "Una identidad es una igualdad entre dos expresiones equivalentes, que por eso se cumple para cualquier valor que se le dé a la incógnita."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Muchas veces no se nota a simple vista: hay que quitar paréntesis y reducir cada miembro antes de decidir. Recién con la forma reducida se compara. Por eso no conviene apurarse a decir que una ecuación no tiene solución o que tiene una sola: primero se simplifica todo lo que se pueda."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "2(x + 4) − x = x + 8 es una identidad.",
+         "3(x − 1) = 2x + (x − 5) queda −3 = −5: ninguna.",
+         "Probar con dos valores ayuda a confirmar una identidad."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Una solución",
+      "definicion": "Si al agrupar queda un número multiplicado por x, la ecuación tiene exactamente un valor que la cumple.",
+      "ejemplo": "2x + 3 = x + 7 → x = 4"
+     },
+     {
+      "concepto": "Sin solución",
+      "definicion": "Si las x se cancelan y queda una igualdad falsa entre números, ningún valor cumple la ecuación.",
+      "ejemplo": "2x + 3 = 2x + 7 → 3 = 7"
+     },
+     {
+      "concepto": "Identidad",
+      "definicion": "Si las x se cancelan y queda una igualdad verdadera, cualquier número es solución de la ecuación.",
+      "ejemplo": "2(x + 3) = 2x + 6 → 6 = 6"
+     },
+     {
+      "concepto": "Comparar coeficientes",
+      "definicion": "En la forma ax + b = cx + d, si a y c son distintos hay una única solución.",
+      "ejemplo": "5x − 1 = 2x + 8"
+     },
+     {
+      "concepto": "Reducir antes",
+      "definicion": "Hay que quitar paréntesis y juntar semejantes en cada miembro antes de decidir cuántas soluciones hay.",
+      "ejemplo": "2(x + 4) − x = x + 8 → 0 = 0"
+     }
+    ]
+   }
+  },
+  "4": {
+   "objetivo": "Vas a verificar si un valor es solución de una ecuación reemplazándolo y a escribir la solución completa.",
+   "vas_a_ver": [
+    "Reemplazar el valor",
+    "Comparar los dos miembros",
+    "Escribir la solución",
+    "Detectar errores"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Verificar",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Verificar una solución",
+       "texto": "Para comprobar una solución se <b>reemplaza el valor en la ecuación</b> original: si los dos miembros dan lo mismo, la solución es correcta."
+      },
+      {
+       "tipo": "importante",
+       "titulo": "Idea clave",
+       "texto": "Si x = 4 en 2x + 1 = 9, entonces 2 · 4 + 1 = 9: es correcto."
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Ejemplos",
+     "bloques": [
+      {
+       "tipo": "tabla",
+       "titulo": "¿Verifica?",
+       "columnas": [
+        "Ecuación",
+        "Valor",
+        "¿Verifica?"
+       ],
+       "filas": [
+        [
+         "2x + 1 = 9",
+         "x = 4",
+         "Sí"
+        ],
+        [
+         "3x − 2 = 10",
+         "x = 5",
+         "No"
+        ],
+        [
+         "x/2 + 1 = 4",
+         "x = 6",
+         "Sí"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Sí verifica",
+     "bloques": [
+      {
+       "tipo": "ejemplo",
+       "titulo": "Verificar x = 4 en 2x + 1 = 9",
+       "texto": "Se reemplaza y se calcula.",
+       "items": [
+        "2 · 4 + 1.",
+        "8 + 1 = 9.",
+        "Los dos miembros coinciden: es solución."
+       ]
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "No verifica",
+     "bloques": [
+      {
+       "tipo": "ejemplo",
+       "titulo": "Verificar x = 5 en 3x − 2 = 10",
+       "texto": "Se reemplaza y se calcula.",
+       "items": [
+        "3 · 5 − 2.",
+        "15 − 2 = 13.",
+        "13 no es 10: no es solución."
+       ]
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "Reemplazar",
+    "planteo": "Verificá si x = 4 es solución de 2x + 1 = 9.",
+    "pasos": [
+     "Se reemplaza: 2 · 4 + 1.",
+     "8 + 1 = 9.",
+     "Coincide con 9: sí es solución."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "Verificá si x = 6 es solución de x/2 + 1 = 4.",
+    "pasos": [
+     "Se reemplaza: 6 / 2 + 1.",
+     "3 + 1 = ___ .",
+     "Coincide con 4: sí es solución."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Resolvé 3x − 2 = 10 y verificá tu respuesta."
+   },
+   "tip": {
+    "titulo": "Siempre comprobá",
+    "texto": "Reemplazar el valor en la ecuación original te avisa si te equivocaste al despejar."
+   },
+   "ojo": [
+    "Reemplazar en la ecuación ya transformada y no en la original.",
+    "Dar por buena la solución sin comprobar."
+   ],
+   "resumen": [
+    {
+     "titulo": "Verificar",
+     "texto": "Reemplazar el valor en la ecuación original."
+    },
+    {
+     "titulo": "Coinciden",
+     "texto": "Los dos miembros dan lo mismo."
+    },
+    {
+     "titulo": "No coinciden",
+     "texto": "El valor no es solución."
+    },
+    {
+     "titulo": "Escribir",
+     "texto": "x = valor."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Verificar",
+     "significado": "Comprobar una solución."
+    },
+    {
+     "palabra": "Reemplazar",
+     "significado": "Poner el número en lugar de la letra."
+    },
+    {
+     "palabra": "Solución",
+     "significado": "Valor que cumple la ecuación."
+    },
+    {
+     "palabra": "Miembro",
+     "significado": "Cada lado de la igualdad."
+    }
+   ],
+   "carpeta": [
+    "Verificá si x = 3 es solución de 4(x − 1) = 2x + 2.",
+    "Verificá si x = 12 es solución de x/4 + x/6 = 5.",
+    "«Si al doble de un número le restás 9, obtenés lo mismo que si a su mitad le sumás 3.» Planteá la ecuación, resolvela, verificá en el enunciado y escribí la respuesta.",
+    "Un compañero resolvió 3x + 2 = x + 10, obtuvo x = 4 y verificó en 2x = 8. Explicá por qué esa verificación no alcanza y verificá bien."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
+   ],
+   "soluciones": {
+    "incompleto": "4.",
+    "solo": "3x = 12, entonces x = 4. Con x = 4: 3 · 4 − 2 = 10.",
+    "carpeta": [
+     "4 · 2 = 8 y 6 + 2 = 8: sí es solución.",
+     "12/4 + 12/6 = 3 + 2 = 5: sí es solución.",
+     "2x − 9 = x/2 + 3 → por 2: 4x − 18 = x + 6 → 3x = 24 → x = 8. Control: 16 − 9 = 7 y 4 + 3 = 7. El número es 8.",
+     "Verificó en un paso intermedio, que podía estar mal. En la original: 3 · 4 + 2 = 14 y 4 + 10 = 14, sí es solución."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Reemplazar en la ecuación original",
+      "ejemplo": {
+       "motor": "ecuaciones",
+       "p": {
+        "modo": "verificar"
+       }
+      },
+      "ejercicio": {
+       "motor": "ecuaciones_x",
+       "p": {
+        "modo": "verificar"
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Verificar",
+        "texto": "Verificar una solución es reemplazar la incógnita por el valor obtenido en la ecuación original y comprobar que los dos miembros den el mismo número."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Se usa la ecuación del enunciado y no una de los pasos intermedios, porque si hubo un error al transformarla, la ecuación intermedia ya está mal y la verificación lo escondería. Si los miembros coinciden, el valor es solución; si no, hay que revisar los pasos desde el principio."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "5x − 1 = 9 con x = 2: 5 · 2 − 1 = 9 ✓.",
+         "Con x = 3: 14 ≠ 9, no es solución.",
+         "Los valores negativos se reemplazan entre paréntesis."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Los dos miembros por separado",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "¿x = 4 es solución de 3(x − 2) = x + 2?",
+          "cols": [
+           "Miembro",
+           "Reemplazo",
+           "Valor"
+          ],
+          "filas": [
+           [
+            "Izquierdo",
+            "3 · (4 − 2)",
+            "3 · 2 = 6"
+           ],
+           [
+            "Derecho",
+            "4 + 2",
+            "6"
+           ],
+           [
+            "Comparación",
+            "6 y 6",
+            "Sí, es solución"
+           ]
+          ],
+          "cierre": "Cada miembro se calcula solo, respetando la jerarquía."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada ecuación con su solución. Verificá reemplazando.",
+        "items": [
+         {
+          "pares": [
+           [
+            "2(x − 1) = x + 3",
+            "x = 5"
+           ],
+           [
+            "x/2 + 1 = 4",
+            "x = 6"
+           ],
+           [
+            "4x − 7 = 2x + 1",
+            "x = 4"
+           ],
+           [
+            "5 − (x − 2) = 4",
+            "x = 3"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "x/3 + x/6 = 3",
+            "x = 6"
+           ],
+           [
+            "3(x + 1) = 2x + 5",
+            "x = 2"
+           ],
+           [
+            "10 − 2(x + 1) = 2",
+            "x = 3"
+           ],
+           [
+            "x/4 − 1 = 1",
+            "x = 8"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Comparar los miembros",
+        "texto": "Cuando hay operaciones o incógnitas en los dos lados, se calcula el valor numérico de cada miembro por separado y después se comparan."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Hacer las dos cuentas por separado evita mezclar los números de un lado con los del otro. Dentro de cada miembro se respeta la jerarquía: primero paréntesis y fracciones, después multiplicaciones y al final sumas y restas. Si los resultados no coinciden, la diferencia ayuda a buscar en qué paso apareció el error."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "3(x − 2) = x + 2 con x = 4: 6 y 6 ✓.",
+         "x/3 + x/6 = 3 con x = 6: 2 + 1 = 3 ✓.",
+         "Si da 6 y 8, x = 4 no es solución."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Escribir la solución de un problema",
+      "ejemplo": {
+       "motor": "ecuaciones",
+       "p": {
+        "modo": "problema"
+       }
+      },
+      "ejercicio": {
+       "motor": "ecuaciones_x",
+       "p": {
+        "modo": "problema"
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Respuesta",
+        "texto": "Resolver un problema con una ecuación termina con una respuesta escrita en una oración, con la unidad que corresponda y verificada en el enunciado."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "El valor de x no siempre es la respuesta: a veces la pregunta pide otra cantidad que se calcula con él. Además, la solución tiene que tener sentido en la situación: una cantidad de personas no puede ser negativa ni decimal. Por eso se vuelve al enunciado y se comprueba cada dato con el número encontrado."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "«El doble de un número más 7 es 31»: 2x + 7 = 31, x = 12.",
+         "Respuesta: «El número es 12». Control: 24 + 7 = 31.",
+         "Si una edad da negativa, hay un error."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Verificar",
+      "definicion": "Se reemplaza el valor encontrado en la ecuación original y se comprueba que los dos miembros den igual.",
+      "ejemplo": "5 · 2 − 1 = 9"
+     },
+     {
+      "concepto": "Ecuación original",
+      "definicion": "Se verifica en la ecuación del enunciado, porque un paso intermedio con error escondería la falla.",
+      "ejemplo": "en 3(x − 2) = x + 2, no en 3x − 6 = x + 2"
+     },
+     {
+      "concepto": "Cada miembro por separado",
+      "definicion": "Se calcula el valor de cada lado respetando la jerarquía y después se comparan los dos resultados.",
+      "ejemplo": "x = 4: 6 y 6"
+     },
+     {
+      "concepto": "No es solución",
+      "definicion": "Si los dos miembros dan números distintos, el valor no cumple la ecuación y hay que revisar los pasos.",
+      "ejemplo": "x = 3 en 5x − 1 = 9: 14 ≠ 9"
+     },
+     {
+      "concepto": "Respuesta del problema",
+      "definicion": "Se escribe una oración con la cantidad pedida y su unidad, después de comprobar que tenga sentido.",
+      "ejemplo": "El número es 12."
+     }
+    ]
+   }
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "tap_text",
+    "p": "[[error]] Agustina resolvió 4(x − 3) = 20. Tocá la línea que tiene el error.",
+    "o": {
+     "segmentos": [
+      "Aplico la distributiva: 4x − 3 = 20",
+      "Sumo 3 en los dos miembros: 4x = 23",
+      "Divido por 4: x = 5,75"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      0
+     ]
+    },
+    "e": "El 4 multiplica también al 3: 4x − 12 = 20, entonces 4x = 32 y x = 8.",
+    "n": "error"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] Resolvé 5(x + 2) = 3x + 18. Distributiva: 5x + ___ = 3x + 18 → resto 3x en los dos miembros: 2x + 10 = 18 → x = ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "10"
+      ],
+      [
+       "4"
+      ]
+     ]
+    },
+    "e": "5 · 2 = 10. Después 2x = 8 y x = 4. Control: 5 · 6 = 30 y 12 + 18 = 30.",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "[[problema]] Martina tiene 12 años más que su hermano. Dentro de 3 años, el doble de la edad del hermano será igual a la edad de Martina. Si el hermano tiene x años, la ecuación es 2(x + 3) = x + 15. ¿Cuántos años tiene el hermano hoy?",
+    "o": {},
+    "r": {
+     "acepta": [
+      9
+     ]
+    },
+    "e": "2x + 6 = x + 15, entonces x = 9. Control: en 3 años él tendrá 12 y ella 24, que es el doble.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "¿Cuál es la solución de 15 − 3(x − 1) = 6?",
+    "o": [
+     "x = 4",
+     "x = 10/3",
+     "x = 2",
+     "x = −4"
+    ],
+    "r": {
+     "correcta": "x = 4"
+    },
+    "e": "−3(x − 1) = −3x + 3. Queda 18 − 3x = 6, entonces −3x = −12 y x = 4. El 2 sale si se escribe −3x − 3, sin cambiar el signo.",
+    "n": "aplicar"
+   }
+  ],
+  "2": [
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿Quién quitó bien los denominadores de x/3 − 1 = x/4 + 2?",
+    "o": [
+     "Ana: | multiplica todo por 12 | 4x − 1 = 3x + 2",
+     "Leo: | multiplica todo por 7 | 7x − 7 = 7x + 14",
+     "Nico: | multiplica todo por 12 | 4x − 12 = 3x + 24"
+    ],
+    "r": {
+     "correcta": "Nico: | multiplica todo por 12 | 4x − 12 = 3x + 24"
+    },
+    "e": "El mcm de 3 y 4 es 12 y multiplica a todos los términos, también al 1 y al 2. Nico llega a x = 36: 12 − 1 = 11 y 9 + 2 = 11.",
+    "n": "error"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Uní cada ecuación con el número por el que conviene multiplicarla.",
+    "o": {
+     "izquierda": [
+      "x/2 + x/5 = 7",
+      "x/4 − x/6 = 1",
+      "x/3 + 2 = x/9",
+      "x/8 = x/6 − 1"
+     ],
+     "derecha": [
+      "10",
+      "12",
+      "9",
+      "24"
+     ]
+    },
+    "r": {
+     "pares": {
+      "x/2 + x/5 = 7": "10",
+      "x/4 − x/6 = 1": "12",
+      "x/3 + 2 = x/9": "9",
+      "x/8 = x/6 − 1": "24"
+     }
+    },
+    "e": "Es el mcm de los denominadores: de 2 y 5, 10; de 4 y 6, 12; de 3 y 9, 9; de 8 y 6, 24.",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "Resolvé (x − 2)/3 = (x + 4)/5. ¿Cuánto vale x?",
+    "o": {},
+    "r": {
+     "acepta": [
+      11
+     ]
+    },
+    "e": "Por 15: 5(x − 2) = 3(x + 4), o sea 5x − 10 = 3x + 12. Entonces 2x = 22 y x = 11. Control: 9/3 = 3 y 15/5 = 3.",
+    "n": "aplicar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Ordená los pasos para resolver x/2 + x/6 = 8.",
+    "o": [
+     "Buscar el mcm de 2 y 6: es 6",
+     "Dividir por 4: x = 12",
+     "Multiplicar cada término por 6: 3x + x = 48",
+     "Reducir: 4x = 48"
+    ],
+    "r": {
+     "orden": [
+      "Buscar el mcm de 2 y 6: es 6",
+      "Multiplicar cada término por 6: 3x + x = 48",
+      "Reducir: 4x = 48",
+      "Dividir por 4: x = 12"
+     ]
+    },
+    "e": "Control: 12/2 + 12/6 = 6 + 2 = 8.",
+    "n": "aplicar"
+   }
+  ],
+  "3": [
+   {
+    "t": "classify",
+    "p": "[[esquema]] Ubicá cada ecuación según cuántas soluciones tiene.",
+    "o": {
+     "elementos": [
+      "x/2 + x/2 = x",
+      "6x = 6",
+      "3x + 6 = 3(x + 2)",
+      "4x − 1 = x + 8",
+      "2(x + 5) = 2x + 1",
+      "5 − x = 7 − x"
+     ],
+     "categorias": [
+      "Una",
+      "Ninguna",
+      "Infinitas"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "4x − 1 = x + 8": "Una",
+      "2(x + 5) = 2x + 1": "Ninguna",
+      "3x + 6 = 3(x + 2)": "Infinitas",
+      "x/2 + x/2 = x": "Infinitas",
+      "5 − x = 7 − x": "Ninguna",
+      "6x = 6": "Una"
+     }
+    },
+    "e": "Se reduce cada miembro: si las x quedan con distinto coeficiente hay una solución; si se cancelan, una igualdad falsa da ninguna y una verdadera, infinitas.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Facundo analizó 3(x + 1) = 3x + 3. Tocá la línea que tiene el error.",
+    "o": {
+     "segmentos": [
+      "Distributiva: 3x + 3 = 3x + 3",
+      "Resto 3x en los dos miembros: 3 = 3",
+      "Como no queda x, no tiene solución"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "Quedó una igualdad verdadera, 3 = 3: se cumple para cualquier x. Es una identidad, con infinitas soluciones.",
+    "n": "error"
+   },
+   {
+    "t": "true_false",
+    "p": "La ecuación 7x + 2 = 2 + 7x se cumple para x = 100.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Verdadero"
+    },
+    "e": "Es una identidad: los dos miembros son iguales para cualquier valor, también para 100.",
+    "n": "analizar"
+   },
+   {
+    "t": "numeric",
+    "p": "¿Qué número tiene que ir en el lugar de k para que 4x + k = 2(2x + 3) sea una identidad?",
+    "o": {},
+    "r": {
+     "acepta": [
+      6
+     ]
+    },
+    "e": "2(2x + 3) = 4x + 6. Para que los dos miembros sean iguales, k tiene que valer 6.",
+    "n": "analizar"
+   }
+  ],
+  "4": [
+   {
+    "t": "numeric",
+    "p": "[[simulador:x,0,8,1;Primer miembro 3x − 4,3*x-4;Segundo miembro x + 6,x+6]] Mové el control hasta que los dos miembros den lo mismo. ¿Cuál es la solución de 3x − 4 = x + 6?",
+    "o": {},
+    "r": {
+     "acepta": [
+      5
+     ]
+    },
+    "e": "Con x = 5 el primer miembro da 3 · 5 − 4 = 11 y el segundo 5 + 6 = 11. Es el único valor en el que coinciden.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] El problema dice: «Un número más su tercera parte da 32». ¿Qué respuesta está bien?",
+    "o": [
+     "Pedro: | x + x/3 = 32 → x = 24 | La tercera parte es 24.",
+     "Juli: | x + x/3 = 32 → x = 24 | El número es 24.",
+     "Mica: | x + 3x = 32 → x = 8 | El número es 8."
+    ],
+    "r": {
+     "correcta": "Juli: | x + x/3 = 32 → x = 24 | El número es 24."
+    },
+    "e": "Por 3: 3x + x = 96 y x = 24. Control: 24 + 8 = 32. Pedro confunde qué es 24 y Mica escribió el triple en lugar de la tercera parte.",
+    "n": "analizar"
+   },
+   {
+    "t": "multi_select",
+    "p": "Marcá todas las ecuaciones que tienen solución x = 3. Verificá reemplazando.",
+    "o": [
+     "4(x − 2) = x",
+     "x/3 + 4 = 5",
+     "x/6 + x/2 = 2",
+     "7 − x = 2x",
+     "5x − 6 = 2x + 3",
+     "2(x + 1) = 8"
+    ],
+    "r": {
+     "correctas": [
+      "2(x + 1) = 8",
+      "x/3 + 4 = 5",
+      "5x − 6 = 2x + 3",
+      "x/6 + x/2 = 2"
+     ]
+    },
+    "e": "Con x = 3: 2 · 4 = 8; 1 + 4 = 5; 9 y 9; 0,5 + 1,5 = 2. En cambio 4 · 1 = 4 no es 3, y 7 − 3 = 4 no es 6.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] Verificá si x = −2 es solución de 4 − 3x = x + 12. Primer miembro: 4 − 3 · (−2) = ___ → segundo miembro: −2 + 12 = ___ → como dan igual, sí es solución",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "10"
+      ],
+      [
+       "10"
+      ]
+     ]
+    },
+    "e": "4 + 6 = 10 y −2 + 12 = 10: los dos miembros coinciden.",
+    "n": "aplicar"
+   }
+  ],
+  "5": [
+   {
+    "t": "numeric",
+    "p": "[[escape]] Relámpago. Resolvé 2(x + 4) = 18.",
+    "o": {},
+    "r": {
+     "acepta": [
+      5
+     ]
+    },
+    "e": "2x + 8 = 18, 2x = 10 y x = 5.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "[[sopa]] Encontrá en la sopa de letras seis palabras clave de las ecuaciones.",
+    "o": [
+     "MIEMBRO",
+     "IDENTIDAD",
+     "VERIFICAR",
+     "DESPEJAR",
+     "DENOMINADOR",
+     "IGUALDAD"
+    ],
+    "r": {
+     "correctas": [
+      "MIEMBRO",
+      "IDENTIDAD",
+      "VERIFICAR",
+      "DESPEJAR",
+      "DENOMINADOR",
+      "IGUALDAD"
+     ]
+    },
+    "e": "Son las palabras clave de la misión.",
+    "n": "recordar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Relámpago. Uní cada ecuación con su solución.",
+    "o": {
+     "izquierda": [
+      "x/5 = 3",
+      "3(x − 1) = 9",
+      "2x + 1 = x + 1",
+      "x/2 + x/2 = 7"
+     ],
+     "derecha": [
+      "15",
+      "4",
+      "0",
+      "7"
+     ]
+    },
+    "r": {
+     "pares": {
+      "x/5 = 3": "15",
+      "3(x − 1) = 9": "4",
+      "2x + 1 = x + 1": "0",
+      "x/2 + x/2 = 7": "7"
+     }
+    },
+    "e": "x = 15 porque 15/5 = 3; 3x − 3 = 9 da x = 4; restando x + 1 queda x = 0; x/2 + x/2 = x, así que x = 7.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "Relámpago. 6x − 2 = 6x + 2 tiene…",
+    "o": [
+     "una solución",
+     "ninguna solución",
+     "infinitas soluciones"
+    ],
+    "r": {
+     "correcta": "ninguna solución"
+    },
+    "e": "Las x se cancelan y queda −2 = 2, que es falso.",
+    "n": "analizar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "numeric",
+    "p": "Resolvé 6(x − 2) = 4x + 6. ¿Cuánto vale x?",
+    "o": {},
+    "r": {
+     "acepta": [
+      9
+     ]
+    },
+    "e": "6x − 12 = 4x + 6, entonces 2x = 18 y x = 9.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "¿Cuál es el primer paso correcto para resolver 9 − 2(x + 4) = 5?",
+    "o": [
+     "9 − 2x + 8 = 5",
+     "7(x + 4) = 5",
+     "9 − 2x + 4 = 5",
+     "9 − 2x − 8 = 5"
+    ],
+    "r": {
+     "correcta": "9 − 2x − 8 = 5"
+    },
+    "e": "El −2 multiplica a x y a 4: −2x − 8. No se puede restar 9 − 2 antes, porque el 2 está multiplicando al paréntesis.",
+    "n": "error"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "tap_text",
+    "p": "Emilia resolvió 3(2x − 1) = 15. Tocá la primera línea que tiene un error.",
+    "o": {
+     "segmentos": [
+      "6x − 3 = 15",
+      "6x = 12",
+      "x = 2"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "Para sacar el −3 se suma 3 en los dos miembros: 6x = 18, entonces x = 3.",
+    "n": "error"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "numeric",
+    "p": "Resolvé x/4 + x/12 = 8. ¿Cuánto vale x?",
+    "o": {},
+    "r": {
+     "acepta": [
+      24
+     ]
+    },
+    "e": "Por 12: 3x + x = 96, entonces 4x = 96 y x = 24.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "fill_blank",
+    "p": "Para resolver x/6 − 2 = x/9 se multiplica todo por ___ y queda 3x − ___ = 2x.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "18"
+      ],
+      [
+       "36"
+      ]
+     ]
+    },
+    "e": "El mcm de 6 y 9 es 18. El 2 también se multiplica: 18 · 2 = 36. Después x = 36.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "keywords",
+    "p": "Un compañero multiplicó x/2 + 3 = 7 por 2 y escribió x + 3 = 14. Explicá cuál es el error.",
+    "o": {
+     "ayuda": "Escribí una o dos frases."
+    },
+    "r": {
+     "grupos": [
+      [
+       "tambien",
+       "también",
+       "todos",
+       "cada",
+       "olvid*"
+      ],
+      [
+       "6",
+       "multiplic*",
+       "por 2"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "El 3 también se multiplica por 2: queda x + 6 = 14, entonces x = 8.",
+    "n": "error"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "classify",
+    "p": "Ubicá cada ecuación según su cantidad de soluciones.",
+    "o": {
+     "elementos": [
+      "x + x + x = 3x",
+      "8x − 3 = 5x",
+      "2x/2 = x + 1",
+      "4(x − 2) = 4x − 2"
+     ],
+     "categorias": [
+      "Una",
+      "Ninguna",
+      "Infinitas"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "8x − 3 = 5x": "Una",
+      "4(x − 2) = 4x − 2": "Ninguna",
+      "x + x + x = 3x": "Infinitas",
+      "2x/2 = x + 1": "Ninguna"
+     }
+    },
+    "e": "8x − 3 = 5x da x = 1. 4x − 8 = 4x − 2 queda −8 = −2, falso. x + x + x = 3x siempre. 2x/2 = x, así que queda 0 = 1, falso.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "true_false",
+    "p": "Si al resolver una ecuación queda 0 = 0, la ecuación no tiene solución.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "Una igualdad verdadera significa que cualquier número cumple la ecuación: tiene infinitas soluciones.",
+    "n": "error"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "numeric",
+    "p": "¿Qué valor tiene que tener a para que ax + 5 = 3x + 1 NO tenga solución?",
+    "o": {},
+    "r": {
+     "acepta": [
+      3
+     ]
+    },
+    "e": "Si a = 3, las x se cancelan y queda 5 = 1, que es falso.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "¿Cuál de estos valores es solución de 2(x − 3) = x − 1?",
+    "o": [
+     "3",
+     "5",
+     "1",
+     "−1"
+    ],
+    "r": {
+     "correcta": "5"
+    },
+    "e": "Con 5: 2 · 2 = 4 y 5 − 1 = 4. Con 3: 0 y 2; con 1: −4 y 0; con −1: −8 y −2.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "keywords",
+    "p": "Explicá por qué conviene verificar una solución en la ecuación original y no en uno de los pasos intermedios.",
+    "o": {
+     "ayuda": "Escribí una o dos frases."
+    },
+    "r": {
+     "grupos": [
+      [
+       "error*",
+       "equivoc*",
+       "mal"
+      ],
+      [
+       "original",
+       "enunciado",
+       "primera",
+       "principio"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "Si hubo un error al transformar la ecuación, los pasos que siguen ya están mal y la verificación lo escondería. En la original se ve si el valor la cumple de verdad.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "numeric",
+    "p": "La suma de tres números consecutivos es 87. Si el menor es x, la ecuación es x + (x + 1) + (x + 2) = 87. ¿Cuál es el mayor de los tres?",
+    "o": {},
+    "r": {
+     "acepta": [
+      30
+     ]
+    },
+    "e": "3x + 3 = 87 y x = 28. Los números son 28, 29 y 30: el mayor es 30. La pregunta no pide x.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "ordering",
+    "p": "Ordená los pasos para resolver: «el triple de un número menos 5 es igual al número más 9».",
+    "o": [
+     "Verificar: 21 − 5 = 16 y 7 + 9 = 16",
+     "Llamar x al número",
+     "Plantear 3x − 5 = x + 9",
+     "Resolver: 2x = 14, x = 7",
+     "Responder: el número es 7"
+    ],
+    "r": {
+     "orden": [
+      "Llamar x al número",
+      "Plantear 3x − 5 = x + 9",
+      "Resolver: 2x = 14, x = 7",
+      "Verificar: 21 − 5 = 16 y 7 + 9 = 16",
+      "Responder: el número es 7"
+     ]
+    },
+    "e": "Se plantea, se resuelve, se verifica en el enunciado y se responde con una oración.",
+    "n": "aplicar"
+   }
+  ]
+ ],
+ "actualizar_preguntas": true
+}
