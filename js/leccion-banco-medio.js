@@ -1818,6 +1818,111 @@
     elegir(el, api, function () { var c = COOPX[N.rot(COOPX.length, u)]; return { cons: c[0] + '. ¿COOPERA?', html: '<div class="md-emo">🤝</div>', ops: ['SÍ, COOPERA', 'NO COOPERA'], ok: c[1] ? 'SÍ, COOPERA' : 'NO COOPERA', ayuda: 'COOPERAR ES AYUDAR A LOS DEMÁS PARA LOGRAR ALGO JUNTOS.', bien: c[1] ? '¡SÍ! AYUDA A LOS DEMÁS.' : '¡SÍ! NO ESTÁ AYUDANDO.' }; });
   } };
 
+  // ============ EL CAMPO Y LA CIUDAD (Sociales 1, misión 5): paisaje del campo, vivir en el campo, paisaje de la ciudad, contar autos, comparar (los dos), pueblo y pueblo que crece ============
+  var PCAMPO = [['SEMBRADOS', '🌾', 'CAMPOS SEMBRADOS DE TRIGO Y MAÍZ'], ['VACAS', '🐄', 'VACAS QUE COMEN PASTO'], ['TRACTOR', '🚜', 'UN TRACTOR QUE TRABAJA LA TIERRA'], ['CASA', '🏡', 'UNA CASA LEJOS DE LAS DEMÁS'], ['MOLINO', '💨', 'UN MOLINO QUE SACA AGUA DEL SUELO']];
+  function campoD(k, tap) { var g = function (t, x) { return tap ? '<g data-t="' + t + '" class="nat-tap">' + x + '</g>' : x; }, s = rc(0, 0, 400, 230, '#E3F2FD') + '<path d="M0,120 Q200,95 400,120 L400,230 L0,230 Z" fill="#AED581"/>' + em(350, 40, '☀️', 34);
+    var on = function (i) { return tap || k == null || i <= k; };
+    if (on(0)) s += g('SEMBRADOS', '<path d="M0,160 L170,135 L170,230 L0,230 Z" fill="#FFD54F" stroke="#F9A825"/>' + [0, 1, 2, 3].map(function (i) { return ln(10 + i * 40, 165 - i * 6, 10 + i * 40, 225, '#F9A825', 2); }).join('') + tx(80, 222, 'SEMBRADOS', { a: 'middle', s: 10, w: 900 }));
+    if (on(1)) s += g('VACAS', em(240, 175, '🐄', 34) + em(290, 195, '🐄', 30) + tx(265, 222, 'VACAS', { a: 'middle', s: 10, w: 900 }));
+    if (on(2)) s += g('TRACTOR', em(110, 128, '🚜', 32) + tx(110, 150, 'TRACTOR', { a: 'middle', s: 9, w: 900 }));
+    if (on(3)) s += g('CASA', em(330, 112, '🏡', 38) + tx(330, 140, 'CASA', { a: 'middle', s: 10, w: 900 }));
+    if (on(4)) s += g('MOLINO', ln(225, 70, 215, 118, C.osc, 3) + ln(225, 70, 235, 118, C.osc, 3) + '<path d="M225,70 l-18,-14 M225,70 l18,-14 M225,70 l-18,14 M225,70 l18,14" stroke="' + C.coral + '" stroke-width="4"/>' + tx(225, 132, 'MOLINO', { a: 'middle', s: 9, w: 900 }));
+    return S(400, 230, s); }
+  M.paisaje_campo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: campoD(-1), txt: 'UN <b>PAISAJE</b> ES TODO LO QUE VEMOS EN UN LUGAR. MIRAMOS UN PAISAJE DEL <b>CAMPO</b>: HAY MUCHO ESPACIO.' }];
+      PCAMPO.forEach(function (q, k) { P.push({ vis: campoD(k), txt: q[1] + ' VEMOS ' + q[2] + '.' }); });
+      return P; });
+  } };
+  M.paisaje_campo_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    tocar(el, api, function () { var q = PCAMPO[N.rot(PCAMPO.length, u)]; return { cons: 'TOCÁ EN EL PAISAJE: <b>' + q[0] + '</b>.', svg: campoD(null, true), ok: q[0], ayuda: 'LEÉ LOS NOMBRES QUE ESTÁN DEBAJO DE CADA DIBUJO.', bien: '¡SÍ! ' + q[2] + '.' }; });
+  } };
+
+  // un día en el campo
+  var DCAMPO = [['🐓', 'JUAN SE LEVANTA TEMPRANO Y AYUDA A DAR DE COMER A LAS GALLINAS'], ['🐴', 'VA A LA ESCUELA A CABALLO O EN UNA CAMIONETA, PORQUE QUEDA LEJOS'], ['🏫', 'EN LA ESCUELA RURAL HAY POCOS CHICOS'], ['🤫', 'A LA TARDE HAY MUCHO SILENCIO: SE ESCUCHAN LOS PÁJAROS'], ['🌌', 'DE NOCHE SE VEN MUCHAS ESTRELLAS EN EL CIELO']];
+  M.vivir_campo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">👦🏡</div>' + card('🏡 · · · · · · · 🏡  LAS CASAS ESTÁN LEJOS UNAS DE OTRAS'), txt: 'JUAN VIVE EN EL CAMPO. SU CASA ESTÁ <b>LEJOS</b> DE LA DE SUS VECINOS.' }];
+      DCAMPO.forEach(function (q, k) { P.push({ vis: fila(DCAMPO.slice(0, k + 1).map(function (x, j) { return ficha(x[0], String(j + 1), j === k ? 'on' : ''); }).join('')) + card(q[0] + ' ' + q[1]), txt: q[1] + '.' }); });
+      return P; });
+  } };
+  var VCX = [['¿CÓMO ESTÁN LAS CASAS EN EL CAMPO?', 'LEJOS UNAS DE OTRAS', ['PEGADAS UNAS A OTRAS', 'UNA ARRIBA DE OTRA']], ['¿CÓMO VA JUAN A LA ESCUELA RURAL?', 'A CABALLO O EN CAMIONETA', ['EN SUBTE', 'CAMINANDO UNA CUADRA']], ['¿QUÉ SE ESCUCHA A LA TARDE EN EL CAMPO?', 'LOS PÁJAROS Y EL VIENTO', ['MUCHAS BOCINAS', 'EL SUBTE Y LOS COLECTIVOS']], ['¿QUÉ HACE JUAN A LA MAÑANA ANTES DE IR A LA ESCUELA?', 'DA DE COMER A LAS GALLINAS', ['TOMA EL SUBTE', 'ESPERA EL SEMÁFORO']]];
+  M.vivir_campo_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = VCX[N.rot(VCX.length, u)]; return { cons: q[0], html: '<div class="md-emo">👦🏡</div>', ops: mezclar([q[1]].concat(q[2])), ok: q[1], ayuda: 'PENSÁ CÓMO ES LA VIDA EN EL CAMPO: MUCHO ESPACIO Y SILENCIO.', bien: '¡SÍ! ' + q[1] + '.' }; });
+  } };
+
+  // el paisaje de la ciudad
+  var PCIU = [['EDIFICIOS', 'EDIFICIOS ALTOS, CON MUCHOS DEPARTAMENTOS'], ['CALLE', 'CALLES ASFALTADAS CON SENDAS PEATONALES'], ['SEMÁFORO', 'SEMÁFOROS QUE ORDENAN EL TRÁNSITO'], ['NEGOCIOS', 'NEGOCIOS, UNO AL LADO DEL OTRO'], ['COLECTIVO', 'AUTOS Y COLECTIVOS QUE PASAN TODO EL TIEMPO']];
+  function ciudadD(k, tap) { var g = function (t, x) { return tap ? '<g data-t="' + t + '" class="nat-tap">' + x + '</g>' : x; }, on = function (i) { return tap || k == null || i <= k; }, s = rc(0, 0, 400, 230, '#E3F2FD');
+    if (on(0)) { var e = ''; [[10, 30, 60, 130], [80, 10, 50, 150], [300, 25, 90, 135]].forEach(function (b) { e += rc(b[0], b[1], b[2], b[3], '#90A4AE', C.osc, 2); for (var y = b[1] + 10; y < b[1] + b[3] - 12; y += 18) for (var x = b[0] + 8; x < b[0] + b[2] - 10; x += 16) e += rc(x, y, 9, 10, '#FFF59D'); }); s += g('EDIFICIOS', e + tx(105, 172, 'EDIFICIOS', { a: 'middle', s: 9, w: 900 })); }
+    if (on(1)) { var c = rc(0, 178, 400, 52, '#616161'); for (var i = 0; i < 6; i++) c += rc(150 + i * 14, 182, 8, 44, '#fff'); s += g('CALLE', c + tx(60, 210, 'CALLE', { a: 'middle', s: 10, w: 900, c: '#fff' })); }
+    if (on(2)) s += g('SEMÁFORO', ln(260, 178, 260, 110, C.osc, 4) + rc(250, 82, 20, 44, '#263238', C.osc, 1) + ci(260, 92, 5, '#E53935') + ci(260, 104, 5, '#FDD835') + ci(260, 116, 5, '#43A047') + tx(260, 76, 'SEMÁFORO', { a: 'middle', s: 9, w: 900 }));
+    if (on(3)) s += g('NEGOCIOS', rc(140, 120, 100, 58, '#FFCCBC', C.osc, 2) + em(165, 150, '🏪', 24) + em(215, 150, '🥖', 22) + tx(190, 115, 'NEGOCIOS', { a: 'middle', s: 9, w: 900 }));
+    if (on(4)) s += g('COLECTIVO', em(330, 200, '🚌', 34) + em(60, 200, '🚗', 26) + em(110, 200, '🚕', 26));
+    return S(400, 230, s); }
+  M.paisaje_ciudad = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: ciudadD(-1), txt: 'AHORA MIRAMOS UN PAISAJE DE LA <b>CIUDAD</b>: HAY MUCHAS CONSTRUCCIONES Y MUCHA GENTE.' }];
+      PCIU.forEach(function (q, k) { P.push({ vis: ciudadD(k), txt: 'VEMOS ' + q[1] + '.' }); });
+      return P; });
+  } };
+  M.paisaje_ciudad_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    tocar(el, api, function () { var q = PCIU[N.rot(PCIU.length, u)]; return { cons: 'TOCÁ EN EL PAISAJE DE LA CIUDAD: <b>' + { EDIFICIOS: 'LOS EDIFICIOS', CALLE: 'LA CALLE', 'SEMÁFORO': 'EL SEMÁFORO', NEGOCIOS: 'LOS NEGOCIOS', COLECTIVO: 'EL COLECTIVO' }[q[0]] + '</b>.', svg: ciudadD(null, true), ok: q[0], ayuda: 'MIRÁ BIEN EL DIBUJO: ¿DÓNDE ESTÁ?', bien: '¡SÍ! ' + q[1] + '.' }; });
+  } };
+
+  // contamos autos: ciudad y campo
+  function marcas(n) { var s = ''; for (var i = 0; i < n; i++) s += '🚗'; return '<div class="md-autos">' + s + '</div>'; }
+  M.contar_autos = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('c', 'Esquina', [[0, 'CIUDAD: 12 · CAMPO: 2'], [1, 'CIUDAD: 15 · CAMPO: 1']], 0), function (o) { var ci2 = +(o.c || 0) ? 15 : 12, ca = +(o.c || 0) ? 1 : 2;
+      return [{ vis: '<div class="md-emo">⏱️👀</div>', txt: 'SOFI MIRA UNA CALLE DURANTE CINCO MINUTOS Y <b>CUENTA</b> LOS AUTOS QUE PASAN.' },
+        { vis: card('🌆 EN LA CIUDAD') + marcas(ci2), txt: 'EN LA CIUDAD PASARON <b>' + ci2 + '</b> AUTOS: ¡NO PARABAN DE PASAR!' },
+        { vis: card('🌄 EN EL CAMPO') + marcas(ca), txt: 'EN EL CAMPO PASARON SOLO <b>' + ca + '</b>.' },
+        { vis: card('🌆 ' + ci2 + ' · 🌄 ' + ca) + card('➜ EN LA CIUDAD HAY MÁS <b>MOVIMIENTO</b> Y MÁS RUIDO'), txt: ci2 + ' ES MUCHO MÁS QUE ' + ca + ': EN LA CIUDAD HAY MUCHO MÁS TRÁNSITO QUE EN EL CAMPO.' }]; });
+  } };
+  M.contar_autos_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var k = N.rot(2, u), n = k ? 1 + Math.floor(Math.random() * 3) : 6 + Math.floor(Math.random() * 5), lugar = k ? 'EN EL CAMPO' : 'EN UNA ESQUINA DE LA CIUDAD';
+      return { cons: lugar.charAt(0) + lugar.slice(1) + ', SOFI VIO PASAR ESTOS AUTOS. ¿CUÁNTOS PASARON?', html: marcas(n), ops: mezclar([n, n + 1, Math.max(1, n - 1) === n ? n + 2 : n - 1]).map(String), ok: String(n), ayuda: 'CONTÁ LOS AUTOS UNO POR UNO.', bien: '¡SÍ! PASARON ' + n + '.' + (k ? ' EN EL CAMPO HAY POCO TRÁNSITO.' : ' EN LA CIUDAD HAY MUCHO TRÁNSITO.') }; });
+  } };
+
+  // comparar: qué tiene cada uno y qué tienen los dos
+  var C3 = [['🚜 TRACTOR', 0], ['🐄 VACAS', 0], ['🌾 SEMBRADOS', 0], ['🏢 EDIFICIOS', 2], ['🚦 SEMÁFOROS', 2], ['🚇 SUBTE', 2], ['🏫 ESCUELAS', 1], ['🏠 CASAS', 1], ['👨‍👩‍👧 FAMILIAS', 1], ['🌳 ÁRBOLES', 1]];
+  function venn(k) { var g = function (c) { return C3.filter(function (x) { return x[1] === c; }).slice(0, c === 1 ? (k >= 3 ? 4 : 0) : (k >= (c === 0 ? 1 : 2) ? 3 : 0)).map(function (x) { return '<span>' + x[0] + '</span>'; }).join(''); };
+    return '<div class="md-venn"><div class="a"><h4>🌄 CAMPO</h4>' + g(0) + '</div><div class="m"><h4>🤝 LOS DOS</h4>' + g(1) + '</div><div class="b"><h4>🌆 CIUDAD</h4>' + g(2) + '</div></div>'; }
+  M.comparar_dos = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { return [{ vis: venn(0), txt: '<b>COMPARAR</b> ES MIRAR EN QUÉ SE PARECEN Y EN QUÉ SON DISTINTAS DOS COSAS. COMPARAMOS EL CAMPO Y LA CIUDAD.' },
+      { vis: venn(1), txt: 'HAY COSAS QUE VEMOS SOBRE TODO EN EL CAMPO: TRACTORES, VACAS Y SEMBRADOS.' },
+      { vis: venn(2), txt: 'OTRAS LAS VEMOS SOBRE TODO EN LA CIUDAD: EDIFICIOS, SEMÁFOROS Y SUBTE.' },
+      { vis: venn(3), txt: 'Y HAY COSAS QUE ESTÁN EN <b>LOS DOS</b>: ESCUELAS, CASAS, FAMILIAS Y ÁRBOLES. ¡EN ESO SE PARECEN!' }]; });
+  } };
+  M.comparar_dos_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = [0, 1, 2].map(function (c) { return mezclar(C3.filter(function (x) { return x[1] === c; })).slice(0, 2); }).reduce(function (a, b) { return a.concat(b); }, []);
+      return { tit: '¿CAMPO, CIUDAD O LOS DOS?', cajas: ['🌄 CAMPO', '🤝 LOS DOS', '🌆 CIUDAD'], items: mezclar(it).map(function (x, i) { return { v: 'v' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+
+  // el pueblo
+  var PUE = [['🛣️', 'TIENE POCAS CALLES', 'TIENE MUCHÍSIMAS CALLES'], ['🙋', 'CASI TODOS SE CONOCEN', 'NO NOS CONOCEMOS CON TODOS'], ['🌳', 'HAY UNA PLAZA EN EL CENTRO', 'HAY MUCHAS PLAZAS'], ['🏪', 'HAY POCOS NEGOCIOS', 'HAY MUCHOS NEGOCIOS Y SHOPPINGS'], ['🚲', 'SE VA CAMINANDO O EN BICI', 'HAY COLECTIVOS, SUBTE Y MUCHO TRÁNSITO']];
+  function puebloD(k) { var s = rc(0, 0, 400, 180, '#E3F2FD') + rc(0, 150, 400, 30, '#C5E1A5') + rc(0, 140, 400, 10, '#BDBDBD');
+    s += em(200, 115, '⛪', 44) + em(130, 118, '🏠', 34) + em(270, 118, '🏠', 34) + em(60, 122, '🏫', 34) + em(340, 122, '🏪', 30) + em(200, 165, '🌳', 24);
+    if (k >= 1) s += em(110, 162, '👋', 20) + em(290, 162, '👋', 20);
+    return S(400, 180, s); }
+  M.pueblo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: puebloD(0), txt: 'UN <b>PUEBLO</b> ES UN LUGAR CON POCAS CASAS Y POCAS CALLES, MÁS CHICO QUE UNA CIUDAD.' }];
+      PUE.forEach(function (q, k) { P.push({ vis: puebloD(1) + '<div class="md-2esc"><div class="campo"><h4>🏘️ PUEBLO</h4>' + ficha(q[0], q[1]) + '</div><div class="ciudad"><h4>🌆 CIUDAD</h4>' + ficha('🏙️', q[2]) + '</div></div>', txt: 'EN EL PUEBLO ' + q[1] + '; EN LA CIUDAD ' + q[2] + '.' }); });
+      return P; });
+  } };
+  M.pueblo_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var s = mezclar(PUE.slice()).slice(0, 3), it = []; s.forEach(function (q, i) { it.push([q[1], 0]); }); mezclar(PUE.filter(function (q) { return s.indexOf(q) < 0; }).concat(s)).slice(0, 3).forEach(function (q) { it.push([q[2], 1]); });
+      return { tit: '¿PUEBLO O CIUDAD?', cajas: ['🏘️ PUEBLO', '🌆 CIUDAD'], items: mezclar(it).map(function (x, i) { return { v: 'p' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+
+  // un pueblo que crece
+  var CREC = [['🏠', 'AL PRINCIPIO HABÍA POCAS CASAS ALREDEDOR DE LA ESTACIÓN DEL TREN', 'POCAS CASAS'], ['🏫', 'LLEGARON MÁS FAMILIAS Y SE CONSTRUYÓ UNA ESCUELA', 'MÁS FAMILIAS'], ['🏪', 'SE ABRIERON NEGOCIOS Y SE HICIERON MÁS CALLES', 'NEGOCIOS Y CALLES'], ['🏢', 'CRECIÓ TANTO QUE APARECIERON EDIFICIOS Y SEMÁFOROS: SE HIZO CIUDAD', 'UNA CIUDAD']];
+  M.pueblo_crece = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = CREC.map(function (q, k) { return { vis: '<div class="md-crece">' + CREC.slice(0, k + 1).map(function (x, j) { return '<span class="' + (j === k ? 'on' : '') + '">' + new Array(j + 2).join(x[0]) + '<b>' + x[2] + '</b></span>'; }).join('<i>➜</i>') + '</div>', txt: (k === 0 ? 'HACE MUCHO TIEMPO, ' : 'CON LOS AÑOS, ') + q[1] + '.' }; });
+      P.push({ vis: card('⏳ CON EL TIEMPO, UN PUEBLO PUEDE <b>CRECER</b> Y HACERSE CIUDAD'), txt: 'LOS LUGARES <b>CAMBIAN</b> CON EL TIEMPO: UN PUEBLO PUEDE CRECER Y TRANSFORMARSE EN CIUDAD.' });
+      return P; });
+  } };
+  M.pueblo_crece_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    ordenar(el, api, function () { return { cons: 'ORDENÁ CÓMO CRECIÓ EL PUEBLO: TOCÁ DESDE LO QUE PASÓ PRIMERO.', html: '<div class="md-emo">🏘️➜🏙️</div>', items: CREC.map(function (x) { return x[0] + ' ' + x[2]; }), bien: '¡MUY BIEN! DE POCAS CASAS A UNA CIUDAD.' }; });
+  } };
+
   var DIAS = ['LUNES', 'MARTES', 'MIÉRCOLES', 'JUEVES', 'VIERNES', 'SÁBADO', 'DOMINGO'];
   var MOM = [['🌅', 'MAÑANA', 'ME LEVANTO, DESAYUNO Y VOY A LA ESCUELA'], ['☀️', 'TARDE', 'ALMUERZO, JUEGO Y HAGO LA TAREA'], ['🌙', 'NOCHE', 'CENO, ME BAÑO Y ME VOY A DORMIR']];
   M.tiempo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
@@ -2043,6 +2148,7 @@
     '.md-album{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.md-album span{display:flex;flex-direction:column;align-items:center;width:84px;padding:8px 4px;background:#fff;border:3px solid #0B3B3C;border-radius:6px;font-size:34px;box-shadow:2px 2px 0 #0B3B3C}.md-album b{font-size:11px;text-align:center;margin-top:4px}',
     '.md-gris{filter:grayscale(1);opacity:.45}.md-cartel-n{background:#FFFDE7;border:3px solid #0B3B3C;border-radius:8px;padding:8px 14px;max-width:340px;margin:6px auto;font-weight:900;font-size:15px}.md-cartel-n p{margin:6px 0}',
     '.md-placa{max-width:300px;margin:8px auto;padding:14px 16px;background:linear-gradient(#FFE082,#FFCA28);border:4px solid #8D6E63;border-radius:6px;text-align:center;font-weight:900;color:#3E2723;display:flex;flex-direction:column;gap:6px}.md-placa b{font-size:18px}.md-placa span{font-size:14px}.md-placa small{font-size:11px}',
+    '.md-autos{font-size:26px;line-height:1.3;max-width:330px;margin:6px auto;text-align:center;letter-spacing:2px}.md-venn{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;max-width:420px;margin:6px auto}.md-venn>div{border:3px solid #0B3B3C;border-radius:14px;padding:6px;min-height:150px;display:flex;flex-direction:column;gap:4px;align-items:center}.md-venn .a{background:#F1F8E9}.md-venn .m{background:#FFF8E1}.md-venn .b{background:#E3F2FD}.md-venn h4{margin:0 0 4px;font-size:12px}.md-venn span{font-weight:900;font-size:11px;background:#fff;border-radius:6px;padding:3px 5px}.md-crece{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px}.md-crece span{display:flex;flex-direction:column;align-items:center;font-size:22px;padding:6px;border:2px solid #B0BEC5;border-radius:8px;background:#fff}.md-crece span.on{border-color:#087E83;background:#E0F2F1}.md-crece b{font-size:10px}.md-crece i{font-style:normal;font-weight:900}',
     '.md-mat{display:inline-block;padding:6px 12px;border-radius:10px;border:2px solid #9dbdb9;font-weight:900;font-size:.9rem;color:#253638}',
     '.md-lupa2{display:flex;align-items:center;justify-content:center;gap:6px}.md-lupa2 svg{width:62%;max-width:260px}.md-chico{font-size:2rem}.md-plato{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:8px auto;width:min(300px,100%);min-height:150px;padding:18px;border-radius:50%;background:radial-gradient(circle,#fff 55%,#E0F2F1 56%,#fff 70%);border:4px solid #9dbdb9}.md-plato span{display:flex;flex-direction:column;align-items:center}.md-plato i{font-style:normal;font-size:2.2rem}.md-plato b{font-size:.8rem}.md-plato small{font-size:.65rem;font-weight:900;padding:1px 5px;border-radius:8px}.md-plato small.pla{background:#C8E6C9}.md-plato small.ani{background:#FFCCBC}.md-plato em{font-style:normal;font-size:2.4rem;opacity:.35}',
     '.md-aros{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:6px 0}.md-aros>div{flex:1 1 120px;max-width:200px;min-height:110px;padding:8px;border:3px dashed #9dbdb9;border-radius:50px;display:flex;flex-wrap:wrap;gap:4px;justify-content:center;align-content:flex-start}.md-aros>div.on{border-style:solid;border-color:#087E83;background:#F3FBF7}.md-aros h4{width:100%;margin:0 0 4px;text-align:center;font-size:.85rem}.md-aros .md-f{min-width:0;padding:4px 6px}.md-aros .md-f i{font-size:1.6rem}.md-aros .md-f b{font-size:.7rem}',

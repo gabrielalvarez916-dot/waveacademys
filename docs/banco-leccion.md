@@ -333,6 +333,13 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Sociales | `inst_trabajo` / `inst_trabajo_x` | Trabajo de cada institución y los objetos que usa. Práctica: clasificar objetos por institución. |
 | Sociales | `respeto` / `respeto_x` | Situación, lo que no respeta y lo que sí. Práctica: clasificar respeta / no respeta. |
 | Sociales | `cooperar` / `cooperar_x` | Una tarea hecha por una persona o entre tres: cooperar es más rápido. Práctica: ¿coopera? |
+| Sociales | `paisaje_campo` / `paisaje_campo_x` | Paisaje del campo que se arma: sembrados, vacas, tractor, casa y molino. Práctica: tocar en el paisaje. |
+| Sociales | `vivir_campo` / `vivir_campo_x` | Un día de Juan en el campo: casas lejos, escuela rural, silencio. Práctica: cómo es vivir en el campo. |
+| Sociales | `paisaje_ciudad` / `paisaje_ciudad_x` | Paisaje de la ciudad: edificios, calle, semáforo, negocios y colectivos. Práctica: tocar en el paisaje. |
+| Sociales | `contar_autos` / `contar_autos_x` | Contar autos en la ciudad y en el campo y comparar. Práctica: cuántos autos pasaron. |
+| Sociales | `comparar_dos` / `comparar_dos_x` | Cuadro campo / los dos / ciudad. Práctica: clasificar en tres cajas. |
+| Sociales | `pueblo` / `pueblo_x` | Pueblo frente a ciudad. Práctica: clasificar pueblo o ciudad. |
+| Sociales | `pueblo_crece` / `pueblo_crece_x` | Un pueblo que crece hasta hacerse ciudad. Práctica: ordenar las etapas. |
 | Inglés | `vocab` / `vocab_x` | `tema`: numbers, colours, family, body, animals, food, clothes, house, weather, feelings, places, jobs; práctica `modo`: escuchar, leer. Con audio 🔊 |
 | Inglés | `rutina` / `rutina_x` | daily routine con reloj (o'clock) |
 | Inglés | `frase_en` / `frase_en_x` | quién + qué hace + el resto |
