@@ -12,7 +12,7 @@ En la lección: `"ejemplo": {"motor": "<id>", "p": {...}}` (escena para explorar
 | Medidas | `escalera_unidades` (`magnitud`: longitud, capacidad, masa, superficie, volumen) |
 | Geometría | `transportador` · `triangulo` · `poligono_angulos` · `area_figura` (`figura`: rectangulo, triangulo, paralelogramo, rombo, trapecio) · `volumen_cubitos` · `circulo` |
 | Álgebra | `valor_numerico` · `terminos_semejantes` · `patron_figuras` · `balanza` · `monomio` · `distributiva` |
-| Funciones | `plano` · `funcion_lineal` |
+| Funciones | `plano_cartesiano` · `funcion_lineal` |
 | Estadística y probabilidad | `frecuencias` · `medidas` · `urna` · `combinaciones_tabla` |
 
 ## Ejercicios (botón del tema)
@@ -24,7 +24,7 @@ En la lección: `"ejemplo": {"motor": "<id>", "p": {...}}` (escena para explorar
 | Proporcionalidad | `proporcional` · `regla_de_tres` (`modo`: directa, inversa) · `regla_tres_compuesta` · `escala_x` · `velocidad_x` |
 | Medidas y geometría | `convertir_unidades` (`magnitud`) · `angulo_tipo` · `angulo_falta` (`modo`: triangulo, cuadrilatero, complementario, suplementario) · `area_perimetro` (`que`: area, perimetro; `figura`) · `volumen` |
 | Álgebra | `valor_numerico_x` · `reducir_terminos` · `patron_termino` · `ecuacion` (`modo`: simple, dos_miembros) · `ecuacion_denominadores` · `traducir` · `monomio_x` · `polinomio_operar` (`op`: suma, resta) · `distributiva_x` |
-| Funciones | `coordenadas` · `funcion_tabla` |
+| Funciones | `coordenadas_plano` · `funcion_tabla` |
 | Estadística y probabilidad | `tabla_frecuencias` · `media_moda_mediana` (`que`: media, moda, mediana) · `barras_armar` · `probabilidad` · `combinaciones` |
 
 Si un tema necesita un motor que no está, se crea en el banco (con su prueba automática) antes de escribir la lección: no se fuerza uno que no corresponde.
@@ -679,3 +679,5 @@ Parámetros nuevos: `dar_forma` acepta `solo=[operaciones]` + `desc={operación:
 Ejemplos: `arma_oracion_en` (frase por piezas), `chat_en`, `palabras_en`, `transforma_en`. Práctica: `chat_en_x`. `tiempos_en`/`tiempos_en_x` aceptan `solo`, `irregulares` acepta `soloPasado`, `lectura_en` acepta `texto` y `glosario`.
 
 **Ojo con los nombres:** todos los bancos comparten el mismo registro de motores y se cargan en el orden de `alumno.html`; un nombre repetido pisa al del banco anterior. Antes de agregar un motor, buscá el nombre en todos los `js/leccion-banco*.js`.
+
+- 03/12/2026: `plano` y `coordenadas` de Matemática pasan a llamarse `plano_cartesiano` (ejemplo) y `coordenadas_plano` (ejercicio): los pisaban el `plano` de primaria (barrio) y `coordenadas` de Sociales (latitud y longitud), que se cargan después en alumno.html. Antes de crear un motor, buscar que el nombre no exista en ningún `leccion-banco*.js`.

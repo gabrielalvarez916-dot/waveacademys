@@ -1852,7 +1852,7 @@
   // ======================= FUNCIONES =======================
   function plano(r, extra) { var s = 14, c = 10 + r * s, g = ''; for (var k = -r; k <= r; k++) g += '<line class="grid' + (k ? '' : ' eje') + '" x1="' + (c + k * s) + '" y1="10" x2="' + (c + k * s) + '" y2="' + (2 * c - 10) + '"/><line class="grid' + (k ? '' : ' eje') + '" x1="10" y1="' + (c + k * s) + '" x2="' + (2 * c - 10) + '" y2="' + (c + k * s) + '"/>';
     return { s: s, c: c, svg: '<svg viewBox="0 0 ' + 2 * c + ' ' + 2 * c + '" class="lb2-svg lb2-plano">' + g + (extra || '') + '</svg>' }; }
-  M.plano = { tipo: 'ejemplo', pasos: true, render: function (el) {
+  M.plano_cartesiano = { tipo: 'ejemplo', pasos: true, render: function (el) {
     var x = R(-5, 5), y = R(-5, 5);
     el.innerHTML = '<p class="lb-ayuda">Tocá cualquier punto del plano para cambiarlo.</p><div class="lb-vista"></div>'; var v = el.querySelector('.lb-vista');
     function armar() { var Pl = plano(6), cx = Pl.c + x * Pl.s, cy = Pl.c - y * Pl.s, celdas = ''; for (var i = -6; i <= 6; i++) for (var j = -6; j <= 6; j++) celdas += '<circle class="hit" r="6" cx="' + (Pl.c + i * Pl.s) + '" cy="' + (Pl.c - j * Pl.s) + '" data-x="' + i + '" data-y="' + j + '"/>';
@@ -1876,7 +1876,7 @@
         { vis: gr(true), txt: 'Los puntos quedan alineados: los unimos con una recta.' },
         { vis: gr(true) + '<p class="lb-nota">b = ' + o.b + ': corta al eje y en ' + o.b + '. a = ' + o.a + ': por cada paso a la derecha ' + (o.a > 0 ? 'sube ' + o.a : o.a < 0 ? 'baja ' + -o.a : 'no cambia') + '.</p>', txt: o.a > 0 ? 'Es <b>creciente</b>.' : o.a < 0 ? 'Es <b>decreciente</b>.' : 'Es <b>constante</b>.' }]; });
   } };
-  M.coordenadas = { tipo: 'ejercicio', render: function (el, p, api) {
+  M.coordenadas_plano = { tipo: 'ejercicio', render: function (el, p, api) {
     respuesta(el, api, function () { var x = R(-5, 5), y = R(-5, 5), P = plano(6);
       return { cons: '¿Cuáles son las coordenadas del punto <b>A</b>?', html: '<div style="max-width:260px;margin:auto">' + P.svg.replace('</svg>', '<circle class="pt" r="6" cx="' + (P.c + x * P.s) + '" cy="' + (P.c - y * P.s) + '"/><text class="ptx" x="' + (P.c + x * P.s + 8) + '" y="' + (P.c - y * P.s - 8) + '">A</text></svg>') + '</div>', campos: [{ lab: 'x =', v: x }, { lab: 'y =', v: y }], ayuda: 'Primero contá cuánto se corre en x desde el 0 (a la derecha +, a la izquierda −) y después en y (arriba +, abajo −).', bien: '¡Bien! A = (' + x + ', ' + y + ').' }; });
   } };
