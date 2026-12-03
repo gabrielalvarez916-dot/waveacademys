@@ -1,8 +1,8 @@
 {
  "subject_id": "a29bde14-2609-4d6f-b3c6-2562ea53f6bc",
  "tema": 5,
- "practica": "Práctica general: texto explicativo",
- "examen_titulo": "Nivel jefe: texto explicativo",
+ "practica": "Actividades generales",
+ "examen_titulo": "Nivel jefe: el texto explicativo",
  "niveles": {
   "1": {
    "objetivo": "Vas a leer textos explicativos para entenderlos: encontrar el tema, la idea principal y los datos que la sostienen.",
@@ -157,44 +157,260 @@
     }
    ],
    "carpeta": [
-    "En un texto sobre los tsunamis aparece «Algunas olas superan los treinta metros». ¿Es un dato que apoya la idea o una opinión personal? Escribí «un dato» o «una opinión».",
-    "Un compañero subrayó todo el texto sobre los tsunamis. ¿Qué le conviene subrayar? Escribí «todo» o «lo más importante».",
-    "«Una huerta puede ofrecer oportunidades para aprender. Permite observar cómo cambian las plantas. También exige distribuir tareas. Al registrar el riego, el grupo puede comparar cuidados y resultados.»\n\nArmá un esquema con tema, idea principal y apoyos. Mostrá cómo se relaciona cada apoyo con aprender.",
-    "Escribí un texto explicativo sobre una biblioteca de aula. Usá estos datos: tiene libros compartidos; registrar préstamos ayuda a saber quién tiene cada uno; los lectores pueden recomendar títulos."
+    "¿Para qué sirve leer un texto explicativo con una pregunta en mente? Explicalo con un título de ejemplo.",
+    "¿Qué pistas da el contexto para entender una palabra desconocida? Nombrá tres.",
+    "«Los pingüinos son aves que no vuelan; en cambio, son excelentes nadadores. Sus alas, es decir, sus aletas, funcionan como remos. Viven en el hemisferio sur. Hay pingüinos de muchos tamaños.»\n\nFormulá la pregunta principal que responde el texto, señalá qué oraciones la responden y cuáles son accesorias, y marcá la reformulación.",
+    "Elegí un fenómeno que te interese (el arcoíris, el eco, la digestión). Escribí un párrafo de cinco o seis oraciones que lo explique e incluí al menos una reformulación con «es decir» o «o sea»."
    ],
    "carpeta_nivel": [
-    "analizar",
-    "error",
+    "aplicar",
+    "recordar",
     "analizar",
     "aplicar"
-   ],
-   "respuestas_carpeta": [
-    [
-     "un dato"
-    ],
-    [
-     "lo más importante",
-     "lo mas importante"
-    ],
-    [],
-    []
    ],
    "soluciones": {
     "incompleto": "Los tsunamis. Título y subtítulos.",
     "solo": "Tema: las abejas. Idea principal: viven en colonias organizadas. Dato: una colmena puede tener miles de abejas.",
     "carpeta": [
-     "Un dato.",
-     "Lo más importante.",
-     "Tema: la huerta. Idea principal: puede ofrecer oportunidades de aprendizaje. Apoyos: observar cambios; organizar tareas; comparar riego y resultados. Cada uno muestra un saber o práctica posible; no garantiza por sí solo que las plantas crezcan.",
-     "Ejemplo posible:\nUna biblioteca de aula permite compartir lecturas. Para saber dónde está cada libro, conviene registrar los préstamos. Los lectores también pueden recomendar títulos.\nRevisá: ¿El tema y la idea principal se reconocen? ¿Los datos se relacionan? ¿Explicaste sin presentar opiniones como datos?"
+     "Para saber qué buscar y separar lo importante de lo accesorio. Ej.: «Las mareas» → ¿por qué sube y baja el mar?",
+     "Una definición con dos puntos, un sinónimo, un ejemplo o un contraste («a diferencia de…»).",
+     "Pregunta: ¿cómo se adaptan los pingüinos a la vida en el agua? La responden las dos primeras oraciones. Son accesorias: «Viven en el hemisferio sur» y «Hay pingüinos de muchos tamaños». Reformulación: «es decir, sus aletas».",
+     "Ejemplo posible: «El eco se produce cuando un sonido choca contra una superficie dura y vuelve, es decir, rebota…». Revisá: ¿explicaste el fenómeno? ¿Usaste «es decir» u «o sea»? ¿Es objetivo, sin opiniones?"
     ]
    },
    "carpeta_tipo": [
     "pregunta",
     "pregunta",
-    "organizar",
+    "inferir",
     "escritura"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Leer con una pregunta",
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "Texto",
+        "items": [
+         {
+          "nombre": "Las mareas",
+          "texto": "Pregunta: ¿por qué sube y baja el mar? {{La Luna atrae el agua de los océanos con su fuerza de gravedad|Responde el porqué: es la causa.}}. Por eso, {{en las costas que quedan frente a ella el agua se acumula y sube|Explica el efecto.}}. Las playas tienen distintos colores de arena.",
+          "cierre": "La última oración no responde la pregunta: se puede dejar de lado."
+         },
+         {
+          "nombre": "Los volcanes",
+          "texto": "Pregunta: ¿qué hace que un volcán entre en erupción? {{Debajo de la superficie, la roca fundida acumula gases|Primera parte de la respuesta.}} y {{cuando la presión es muy alta, el magma sale por las grietas|La respuesta completa.}}. Hay volcanes en casi todos los continentes.",
+          "cierre": "Leer con la pregunta en mente ayuda a separar lo que importa."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí qué pregunta responde cada texto.",
+        "items": [
+         {
+          "cons": "«Los murciélagos emiten sonidos agudos que rebotan en los objetos; al oír el eco, calculan dónde están las cosas aunque haya oscuridad».",
+          "ops": [
+           "¿Cómo se orientan los murciélagos en la oscuridad?",
+           "¿Qué comen los murciélagos?",
+           "¿Dónde viven los murciélagos?"
+          ],
+          "ayuda": "El texto explica un mecanismo: el cómo."
+         },
+         {
+          "cons": "«El pan se pone duro porque el agua del interior se evapora y el almidón se reorganiza en cristales rígidos».",
+          "ops": [
+           "¿Por qué el pan se pone duro?",
+           "¿Cómo se hace el pan?",
+           "¿Quién inventó el pan?"
+          ],
+          "ayuda": "Hay un «porque»: responde un porqué."
+         },
+         {
+          "cons": "«Las abejas se comunican con una danza: el ángulo y la duración del baile indican la dirección y la distancia de las flores».",
+          "ops": [
+           "¿Cómo se comunican las abejas?",
+           "¿Por qué pican las abejas?",
+           "¿Cuántas abejas hay en una colmena?"
+          ],
+          "ayuda": "Explica un modo de hacer algo."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Propósito de lectura",
+        "texto": "Leer con propósito es abordar un texto explicativo con una pregunta clara, para reconocer qué partes la responden y cuáles son información accesoria."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Los textos explicativos responden preguntas del tipo por qué, cómo o qué es. Si el lector sabe qué está buscando, distingue mejor el corazón de la explicación de los datos que la rodean. Cuando no hay una pregunta explícita, conviene formularla a partir del título: «Las mareas» se puede leer como «¿por qué sube y baja el mar?»."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Formular la pregunta antes de leer.",
+         "Por qué, cómo, qué es: preguntas típicas.",
+         "Lo que no responde la pregunta es accesorio."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "El significado por el contexto",
+      "ejemplo": {
+       "motor": "clases",
+       "p": {
+        "items": [
+         {
+          "nombre": "Ejemplo 1",
+          "texto": "Los animales {{nocturnos|palabra difícil}} {{duermen de día y salen a buscar comida cuando oscurece|pista del contexto}}."
+         },
+         {
+          "nombre": "Ejemplo 2",
+          "texto": "El río tiene un {{caudal|palabra difícil}} enorme: {{transporta miles de litros de agua por segundo|pista del contexto}}."
+         },
+         {
+          "nombre": "Ejemplo 3",
+          "texto": "Algunas plantas son {{caducas|palabra difícil}}: {{pierden todas sus hojas en otoño|pista del contexto}}, a diferencia de las perennes."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_x",
+       "p": {
+        "consigna": "Elegí el significado de la palabra marcada según el contexto.",
+        "items": [
+         {
+          "texto": "«El glaciar retrocede: cada año ocupa menos terreno». Retroceder significa [[achicarse/crecer/moverse de lugar]]."
+         },
+         {
+          "texto": "«El agua de mar es salobre: tiene sal, aunque menos que una salmuera». Salobre significa [[que contiene sal/muy dulce/congelada]]."
+         },
+         {
+          "texto": "«Los animales herbívoros, como la vaca o el ciervo, se alimentan solo de plantas». Herbívoro significa [[que come plantas/que come carne/que vive en el agua]]."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Contexto",
+        "texto": "El contexto son las palabras y oraciones que rodean a un término desconocido y que muchas veces dan pistas suficientes para deducir su significado."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Los textos explicativos suelen ayudar al lector: definen con dos puntos, agregan un ejemplo, ponen un sinónimo o un contraste. Antes de ir al diccionario conviene buscar esas pistas, porque permiten seguir leyendo sin cortar la comprensión. Después, si la palabra es clave, se confirma su significado."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Pistas: dos puntos, ejemplo, sinónimo o contraste.",
+         "Deducir primero, confirmar después.",
+         "Las palabras clave sí conviene verificarlas."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Reformular: decirlo de otra manera",
+      "ejemplo": {
+       "motor": "transformar",
+       "p": {
+        "rotulo": "Texto",
+        "items": [
+         {
+          "nombre": "Fotosíntesis",
+          "antes": "Las plantas realizan la fotosíntesis.",
+          "inicio": "Una oración con un término técnico.",
+          "pasos": [
+           {
+            "v": "Las plantas realizan la fotosíntesis, {{es decir}}, fabrican su alimento con luz, agua y aire.",
+            "txt": "Con «es decir» se explica el término con palabras más simples."
+           },
+           {
+            "v": "Las plantas realizan la fotosíntesis, {{o sea}}, transforman la luz en alimento.",
+            "txt": "«O sea» y «en otras palabras» también reformulan."
+           }
+          ],
+          "cierre": "La reformulación repite la idea de otra manera para que se entienda mejor."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "marcar_x",
+       "p": {
+        "consigna": "Tocá la parte que reformula la idea anterior.",
+        "items": [
+         {
+          "texto": "La Tierra rota sobre su eje, [[es decir, gira sobre sí misma|1]], y [[eso tarda un día|0]]."
+         },
+         {
+          "texto": "Los anfibios son [[animales de vida doble|0]]: [[en otras palabras, viven en el agua y en la tierra|1]]."
+         },
+         {
+          "texto": "El Sol es una estrella mediana, [[o sea, no es de las más grandes ni de las más chicas|1]], y [[está a 150 millones de kilómetros|0]]."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Reformulación",
+        "texto": "La reformulación es un recurso explicativo que vuelve a decir una idea con otras palabras, más simples o más claras, introducida por expresiones como «es decir», «o sea» o «en otras palabras»."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Quien escribe un texto explicativo anticipa que un término puede resultar difícil y lo traduce enseguida. Para el lector, esas expresiones son señales valiosas: lo que viene después aclara lo anterior. También es una estrategia de estudio: reformular con palabras propias es la mejor manera de comprobar que se entendió."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Marcadores: es decir, o sea, en otras palabras.",
+         "Lo que sigue aclara lo anterior.",
+         "Reformular con palabras propias prueba que se entendió."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Propósito de lectura",
+      "definicion": "Leer con una pregunta clara permite reconocer qué partes del texto la responden y cuáles son accesorias.",
+      "ejemplo": "¿por qué sube y baja el mar?"
+     },
+     {
+      "concepto": "Preguntas típicas",
+      "definicion": "Los textos explicativos suelen responder por qué ocurre algo, cómo funciona o qué es.",
+      "ejemplo": "¿cómo se orientan los murciélagos?"
+     },
+     {
+      "concepto": "Contexto",
+      "definicion": "Las palabras que rodean a un término desconocido dan pistas para deducir su significado.",
+      "ejemplo": "nocturnos: duermen de día y salen de noche"
+     },
+     {
+      "concepto": "Reformulación",
+      "definicion": "Es volver a decir una idea con otras palabras más claras, con marcadores como «es decir».",
+      "ejemplo": "fotosíntesis, es decir, fabricar alimento con luz"
+     },
+     {
+      "concepto": "Estudiar reformulando",
+      "definicion": "Explicar una idea con palabras propias es la mejor prueba de haberla entendido.",
+      "ejemplo": "o sea, la planta transforma la luz en alimento"
+     }
+    ]
+   }
   },
   "2": {
    "objetivo": "Vas a reconocer relaciones de causa y efecto en un texto explicativo y a marcarlas con conectores.",
@@ -348,44 +564,305 @@
     }
    ],
    "carpeta": [
-    "Un compañero dice que, en una cadena de causas, un efecto nunca puede ser causa de otro hecho. ¿Qué pasa en realidad? Escribí «puede ser causa» o «nunca es causa».",
-    "«La pileta se rompió y el patio quedó lleno de agua.» ¿Qué conector uniría mejor la causa y el efecto: «por eso» o «pero»? Escribí «por eso» o «pero».",
-    "«La clase dejó abierto el recipiente con agua junto a una ventana soleada. Dos días después había menos agua. El recipiente no tenía grietas y la mesa estaba seca. Mora vio que nadie lo había usado esa tarde.»\n\n¿Qué explicación podría plantearse para el descenso del agua? ¿Qué datos la hacen posible? ¿Qué no queda descartado?",
-    "Escribí una explicación breve con una cadena de dos causas y consecuencias sobre algo cotidiano. Evitá confundir que dos hechos ocurran seguidos con que uno cause el otro."
+    "¿Qué es una cadena causal? Dalo con un ejemplo de al menos tres eslabones.",
+    "¿Por qué que un hecho ocurra después de otro no prueba que lo haya causado?",
+    "«Las ciudades se inundan por las lluvias fuertes, los desagües tapados y las construcciones sobre zonas bajas. Por eso se cortan las calles y se suspenden las clases.»\n\nArmá un esquema con las causas y los efectos del texto. Después explicá qué conector marca el paso de las causas a los efectos.",
+    "Escribí un párrafo de cinco o seis oraciones que explique un problema de tu barrio o de tu ciudad (la basura, el ruido, el tránsito) con al menos dos causas y dos efectos, usando conectores causales y consecutivos."
    ],
    "carpeta_nivel": [
-    "error",
+    "recordar",
     "analizar",
-    "analizar",
+    "aplicar",
     "aplicar"
-   ],
-   "respuestas_carpeta": [
-    [
-     "puede ser causa",
-     "puede ser causa de otro"
-    ],
-    [
-     "por eso"
-    ],
-    [],
-    []
    ],
    "soluciones": {
     "incompleto": "La tormenta fue fuerte. Debido a.",
     "solo": "Hubo una sequía larga, por eso se secó el arroyo y, como resultado, los animales se fueron.",
     "carpeta": [
-     "Puede ser causa.",
-     "Por eso.",
-     "Puede plantearse que parte del agua se evaporó: el recipiente estaba abierto y al sol, y no hay señales de pérdida por grietas. La observación de Mora solo cubre esa tarde: no descarta que alguien lo usara en otro momento. Para comprobar, habría que controlar el uso y observar nuevamente.",
-     "Ejemplo posible:\nLa canilla quedó abierta; como el desagüe estaba tapado, el agua se acumuló. Por eso mojó el piso.\nRevisá: ¿Se puede explicar cómo una causa produce el efecto? ¿Usaste conectores adecuados? ¿Hay algún paso que falta?"
+     "Es una serie de hechos en la que cada efecto causa el siguiente. Ej.: sequía → pastos secos → ganado sin comida → venta de animales.",
+     "Porque pueden ser hechos independientes o tener otras causas; hace falta mostrar el mecanismo que une uno con otro.",
+     "Causas: lluvias fuertes, desagües tapados, construcciones en zonas bajas. Efectos: calles cortadas, clases suspendidas. El conector «por eso» marca el paso a los efectos.",
+     "Ejemplo posible: «En mi barrio hay mucha basura en las calles porque faltan contenedores y el camión pasa pocas veces. Por eso los desagües se tapan…». Revisá: ¿hay dos causas y dos efectos? ¿Usaste conectores causales y consecutivos? ¿Evitaste confundir sucesión con causa?"
     ]
    },
    "carpeta_tipo": [
     "pregunta",
     "pregunta",
-    "inferir",
+    "organizar",
     "escritura"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Cadenas de causas",
+      "ejemplo": {
+       "motor": "conectores",
+       "p": {
+        "items": [
+         {
+          "relacion": "consecuencia",
+          "a": "Se talaron los árboles de la ladera",
+          "b": "la lluvia arrastró la tierra",
+          "ok": [
+           "por lo tanto",
+           "por eso"
+          ],
+          "mal": [
+           "sin embargo",
+           "aunque"
+          ],
+          "porque_mal": "Con «sin embargo» parece que las dos ideas se oponen, y en realidad una provoca la otra."
+         },
+         {
+          "relacion": "consecuencia",
+          "a": "La lluvia arrastró la tierra",
+          "b": "el río se llenó de barro",
+          "ok": [
+           "en consecuencia",
+           "por eso"
+          ],
+          "mal": [
+           "además",
+           "en cambio"
+          ],
+          "porque_mal": "Con «además» solo se suma un dato y se pierde la relación causal."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená la cadena causal, del primer eslabón al último.",
+        "items": [
+         {
+          "lista": [
+           "Una sequía larga",
+           "Los pastos se secan",
+           "El ganado no tiene qué comer",
+           "Los productores venden animales a bajo precio"
+          ]
+         },
+         {
+          "lista": [
+           "Sube la temperatura del mar",
+           "Se derrite parte del hielo polar",
+           "Aumenta el nivel del mar",
+           "Las costas bajas se inundan"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Cadena causal",
+        "texto": "Una cadena causal es una serie de hechos en la que cada efecto se convierte, a su vez, en la causa del hecho siguiente."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Muchos textos explicativos no presentan una sola causa y un solo efecto, sino un proceso encadenado. Para entenderlo conviene reconstruir los eslabones en orden y preguntarse, en cada paso, qué provocó qué. Los conectores consecutivos, como «por lo tanto» o «en consecuencia», marcan el paso de un eslabón al siguiente."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Cada efecto es la causa del siguiente.",
+         "Se reconstruye eslabón por eslabón.",
+         "«Por lo tanto», «en consecuencia»: pasos de la cadena."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Varias causas, varios efectos",
+      "ejemplo": {
+       "motor": "clases",
+       "p": {
+        "items": [
+         {
+          "nombre": "Inundación",
+          "texto": "La ciudad se inundó por {{las lluvias intensas|causa}}, {{los desagües tapados|causa}} y {{la construcción sobre zonas bajas|causa}}. Como resultado, {{cerraron las escuelas|efecto}} y {{se cortó la luz en varios barrios|efecto}}."
+         },
+         {
+          "nombre": "Incendio forestal",
+          "texto": "El incendio se extendió por {{la sequía|causa}} y {{el viento fuerte|causa}}; {{se perdieron miles de hectáreas|efecto}} y {{muchas especies quedaron sin hogar|efecto}}."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿Es una causa o un efecto del fenómeno?",
+        "items": [
+         [
+          "Fenómeno: la obesidad infantil · comer muchos ultraprocesados",
+          0
+         ],
+         [
+          "Fenómeno: la obesidad infantil · más problemas de salud en la adultez",
+          1
+         ],
+         [
+          "Fenómeno: la contaminación del río · desagües industriales sin tratar",
+          0
+         ],
+         [
+          "Fenómeno: la contaminación del río · mueren los peces",
+          1
+         ],
+         [
+          "Fenómeno: el tránsito lento · demasiados autos particulares",
+          0
+         ],
+         [
+          "Fenómeno: el tránsito lento · más tiempo de viaje",
+          1
+         ]
+        ],
+        "cajas": [
+         "Causa",
+         "Efecto"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Causalidad múltiple",
+        "texto": "Muchos fenómenos tienen varias causas que actúan juntas y producen varios efectos a la vez, y un buen texto explicativo las presenta de manera organizada."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Pensar en una única causa suele simplificar demasiado: una inundación no se explica solo por la lluvia, sino también por cómo está construida la ciudad. Al leer, conviene listar las causas y los efectos por separado, como en un esquema, y fijarse si el texto les da a todos el mismo peso o destaca alguno como el principal."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Un fenómeno puede tener varias causas.",
+         "Y puede producir varios efectos.",
+         "Conviene separarlos en un esquema."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Después no siempre es por causa de",
+      "ejemplo": {
+       "motor": "balanza_argumentos",
+       "p": {
+        "items": [
+         [
+          "¿Comer chocolate antes de la prueba hizo que me fuera bien?",
+          [
+           [
+            "Comí chocolate y después saqué buena nota",
+            "favor",
+            1
+           ],
+           [
+            "Me siento con más energía cuando como algo dulce",
+            "favor",
+            1
+           ],
+           [
+            "Estudié toda la semana para esa prueba",
+            "contra",
+            2
+           ],
+           [
+            "Otras veces comí chocolate y me fue mal",
+            "contra",
+            2
+           ]
+          ]
+         ]
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "balanza_argumentos_x",
+       "p": {
+        "items": [
+         [
+          "¿Usar la camiseta de la suerte hizo ganar al equipo?",
+          [
+           [
+            "El equipo ganó el día que la usé",
+            "favor",
+            1
+           ],
+           [
+            "Me siento más seguro cuando la llevo",
+            "favor",
+            1
+           ],
+           [
+            "El equipo entrenó mucho toda la semana",
+            "contra",
+            2
+           ],
+           [
+            "También perdimos algunos partidos con la camiseta puesta",
+            "contra",
+            2
+           ]
+          ]
+         ]
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Causa y sucesión",
+        "texto": "Que un hecho ocurra después de otro no prueba que lo haya causado: para afirmar una relación de causa hace falta una explicación de cómo uno produce el otro."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Confundir sucesión con causa es un error frecuente en las explicaciones y en las conversaciones de todos los días. Un buen texto explicativo no se conforma con «primero pasó esto y después aquello»: muestra el mecanismo que une los hechos y descarta otras posibles causas. Al leer, conviene preguntarse si se explica el porqué o solo el orden."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Después no significa por causa de.",
+         "Hace falta explicar el mecanismo.",
+         "Revisar si hay otras causas posibles."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Cadena causal",
+      "definicion": "Es una serie de hechos en la que cada efecto se vuelve la causa del hecho siguiente.",
+      "ejemplo": "sequía → pastos secos → ganado sin comida"
+     },
+     {
+      "concepto": "Conectores consecutivos",
+      "definicion": "Expresiones como «por lo tanto» y «en consecuencia» marcan el paso de un eslabón al siguiente.",
+      "ejemplo": "se talaron los árboles; por lo tanto, la lluvia arrastró la tierra"
+     },
+     {
+      "concepto": "Causalidad múltiple",
+      "definicion": "Muchos fenómenos tienen varias causas que actúan juntas y producen varios efectos.",
+      "ejemplo": "lluvia, desagües tapados y zonas bajas → inundación"
+     },
+     {
+      "concepto": "Sucesión no es causa",
+      "definicion": "Que un hecho ocurra después de otro no demuestra que uno haya provocado al otro.",
+      "ejemplo": "comí chocolate y después me fue bien"
+     },
+     {
+      "concepto": "Mecanismo",
+      "definicion": "Una explicación causal sólida muestra cómo un hecho produce el otro y descarta otras causas.",
+      "ejemplo": "estudiar toda la semana explica la buena nota"
+     }
+    ]
+   }
   },
   "3": {
    "objetivo": "Vas a usar ejemplos y analogías para aclarar ideas difíciles en un texto explicativo.",
@@ -532,36 +1009,25 @@
     }
    ],
    "carpeta": [
-    "Para explicar a un chico qué es la electricidad, ¿conviene una analogía con algo conocido o una definición técnica? Escribí «una analogía» o «una definición técnica».",
-    "Una alumna compara el sol con un pez para explicar el día y la noche. ¿Qué falla en su analogía? Escribí «no se parecen» o «es muy larga».",
-    "Para explicar cómo funciona un índice:\nA: «Es como un mapa: ayuda a encontrar una parte sin recorrerlo todo.»\nB: «Por ejemplo, para buscar “volcanes”, mirás la página indicada y vas directo a ella.»\n\n¿Qué hace A y qué hace B? ¿Qué ayuda aporta cada una? Señalá un límite de comparar un índice con un mapa.",
-    "Explicá qué es una contraseña usando una analogía y un ejemplo. Aclará un límite de tu comparación. Inventá la contraseña del ejemplo."
+    "¿Qué diferencia hay entre un ejemplo y una analogía? Dalo con uno de cada uno.",
+    "¿Por qué toda analogía tiene un límite? Explicalo con la analogía del corazón y la bomba.",
+    "A: «Los volcanes expulsan materiales del interior de la Tierra, por ejemplo lava, ceniza y gases.»\nB: «Un volcán es como una olla a presión: cuando el vapor no tiene salida, la tapa sale volando.»\n\nCompará los dos fragmentos. ¿Qué recurso usa cada uno? ¿Qué aclara mejor cada uno sobre los volcanes?",
+    "Elegí un tema de otra materia (la célula, el sistema solar, la democracia). Escribí un párrafo de cinco o seis oraciones que lo explique con un ejemplo y una analogía, y aclará en qué no se parece la analogía."
    ],
    "carpeta_nivel": [
     "aplicar",
-    "error",
+    "analizar",
     "analizar",
     "aplicar"
-   ],
-   "respuestas_carpeta": [
-    [
-     "una analogía"
-    ],
-    [
-     "no se parecen",
-     "no se parecen en nada"
-    ],
-    [],
-    []
    ],
    "soluciones": {
     "incompleto": "Ejemplo. Analogía.",
     "solo": "La memoria es como un cuaderno donde anotamos lo que vivimos. Por ejemplo, recordamos un cumpleaños.",
     "carpeta": [
-     "Una analogía.",
-     "No se parecen.",
-     "A usa una analogía: relaciona el índice con algo conocido que orienta. B da un ejemplo concreto de uso. Límite: un índice ubica temas o partes en páginas; no representa distancias ni lugares como un mapa.",
-     "Ejemplo posible:\nEs como una llave porque permite entrar a una cuenta. Por ejemplo, una cuenta ficticia pide una frase secreta. A diferencia de una llave, puede copiarse sin que desaparezca la original.\nRevisá: ¿La analogía aclara un parecido? ¿El ejemplo muestra un caso? ¿Dijiste en qué no son iguales y usaste una contraseña inventada?"
+     "El ejemplo presenta un caso del mismo fenómeno (el camaleón cambia de color); la analogía compara con algo de otro ámbito que funciona parecido (el corazón es como una bomba).",
+     "Porque las dos cosas comparadas se parecen solo en algo: el corazón impulsa un líquido como una bomba, pero es un órgano vivo y no una máquina que se enchufa.",
+     "A usa ejemplos: muestra qué materiales salen. B usa una analogía: explica el mecanismo de la presión. A aclara qué sale; B, por qué sale con fuerza.",
+     "Ejemplo posible: «La célula es como una fábrica: cada parte cumple una tarea. Por ejemplo, las mitocondrias producen energía…». Revisá: ¿hay un ejemplo y una analogía? ¿Aclaraste el límite de la analogía? ¿Es objetivo?"
     ]
    },
    "carpeta_tipo": [
@@ -569,7 +1035,282 @@
     "pregunta",
     "comparar",
     "escritura"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "El ejemplo",
+      "ejemplo": {
+       "motor": "clases",
+       "p": {
+        "items": [
+         {
+          "nombre": "Ejemplo 1",
+          "texto": "{{Algunos animales cambian de color para esconderse|idea general}}. {{El camaleón, por ejemplo, toma el tono de las ramas donde está|caso concreto}}."
+         },
+         {
+          "nombre": "Ejemplo 2",
+          "texto": "{{Los materiales conductores dejan pasar la electricidad|idea general}}, {{como el cobre de los cables o el aluminio|caso concreto}}."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada idea general con un ejemplo que la ilustra.",
+        "items": [
+         {
+          "pares": [
+           [
+            "Hay plantas que se defienden con espinas",
+            "el cactus y la rosa"
+           ],
+           [
+            "Algunos metales se oxidan con la humedad",
+            "el hierro de una reja vieja"
+           ],
+           [
+            "Ciertos animales migran con las estaciones",
+            "las golondrinas que vuelven en primavera"
+           ],
+           [
+            "Hay energías renovables",
+            "la solar y la eólica"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Ejemplo",
+        "texto": "El ejemplo es un recurso explicativo que presenta un caso concreto y conocido para ilustrar una idea general o abstracta."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La idea general dice qué ocurre en muchos casos; el ejemplo muestra uno de esos casos para que el lector pueda imaginarlo. Suele introducirse con expresiones como «por ejemplo», «como» o «tal es el caso de». Un buen ejemplo es claro, conocido para el lector y realmente representativo de la idea que acompaña."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Idea general + caso concreto.",
+         "Marcadores: por ejemplo, como, tal es el caso de.",
+         "Tiene que ser representativo y conocido."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "La analogía",
+      "ejemplo": {
+       "motor": "recursos",
+       "p": {
+        "items": [
+         {
+          "recurso": "Analogía",
+          "frase": "El corazón funciona como una bomba que impulsa el agua por las cañerías de una casa.",
+          "a": "el corazón y los vasos sanguíneos",
+          "b": "una bomba de agua y las cañerías",
+          "rasgo": "los dos impulsan un líquido por un circuito de tubos",
+          "literal": "El corazón se contrae y envía la sangre por las arterias y las venas.",
+          "porque": "Se explica algo desconocido comparándolo con algo cotidiano que funciona de manera parecida."
+         },
+         {
+          "recurso": "Analogía",
+          "frase": "Una célula es como una fábrica: el núcleo es la oficina que da las órdenes.",
+          "a": "la célula y su núcleo",
+          "b": "una fábrica y su oficina de dirección",
+          "rasgo": "una parte central organiza el trabajo de todas las demás",
+          "literal": "El núcleo contiene la información que controla las funciones de la célula.",
+          "porque": "La imagen de la fábrica ayuda a entender la organización de la célula."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí la analogía que mejor explica cada idea.",
+        "items": [
+         {
+          "cons": "Cómo funciona la memoria de una computadora",
+          "ops": [
+           "Como un escritorio donde se dejan a mano los papeles que se están usando",
+           "Como un perro que mueve la cola",
+           "Como una nube en el cielo"
+          ],
+          "ayuda": "Hay que buscar un funcionamiento parecido."
+         },
+         {
+          "cons": "Cómo protege la piel al cuerpo",
+          "ops": [
+           "Como una muralla que rodea una ciudad",
+           "Como una canción que se repite",
+           "Como un río que corre"
+          ],
+          "ayuda": "Las dos protegen lo que está adentro."
+         },
+         {
+          "cons": "Cómo circula la información en internet",
+          "ops": [
+           "Como cartas que viajan por distintos caminos hasta llegar a destino",
+           "Como una planta que crece",
+           "Como una piedra quieta"
+          ],
+          "ayuda": "Ambas viajan de un punto a otro."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Analogía",
+        "texto": "La analogía es un recurso explicativo que compara un fenómeno desconocido con algo cotidiano que funciona de manera parecida, para que el lector lo comprenda."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "A diferencia del ejemplo, que muestra un caso del mismo fenómeno, la analogía trae algo de otro ámbito: el corazón no es una bomba, pero se le parece en lo que hace. Por eso toda analogía tiene un límite: si se la estira demasiado, aparecen diferencias que pueden confundir. Hay que saber en qué se parecen y en qué no."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Compara con algo de otro ámbito.",
+         "Se apoya en un funcionamiento parecido.",
+         "Tiene límites: no se parecen en todo."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "¿Ejemplo o analogía?",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Dos recursos distintos",
+          "cols": [
+           "",
+           "Ejemplo",
+           "Analogía"
+          ],
+          "filas": [
+           [
+            "Qué presenta",
+            "un caso del mismo fenómeno",
+            "algo de otro ámbito que se parece"
+           ],
+           [
+            "Marcadores",
+            "por ejemplo, como, tal es el caso",
+            "es como, funciona igual que"
+           ],
+           [
+            "Muestra",
+            "el camaleón cambia de color",
+            "el corazón es como una bomba"
+           ],
+           [
+            "Riesgo",
+            "elegir un caso raro",
+            "estirar la comparación de más"
+           ]
+          ],
+          "cierre": "El ejemplo pertenece a la idea; la analogía viene de afuera."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿Qué recurso usa cada fragmento?",
+        "items": [
+         [
+          "Hay aves que no vuelan, como el ñandú y el pingüino.",
+          0
+         ],
+         [
+          "El sistema nervioso funciona como una red de cables que lleva mensajes.",
+          1
+         ],
+         [
+          "Algunos minerales son muy duros, por ejemplo el diamante.",
+          0
+         ],
+         [
+          "Los anticuerpos actúan como guardias que reconocen a los intrusos.",
+          1
+         ],
+         [
+          "Existen frutas cítricas, tal es el caso de la naranja y el limón.",
+          0
+         ],
+         [
+          "El ADN es como un libro de instrucciones del cuerpo.",
+          1
+         ]
+        ],
+        "cajas": [
+         "Ejemplo",
+         "Analogía"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Elegir el recurso",
+        "texto": "El ejemplo sirve para mostrar un caso concreto de una idea, y la analogía sirve para explicar el funcionamiento de algo complejo a partir de algo conocido."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Cuando la idea es una categoría, como «aves que no vuelan», conviene un ejemplo. Cuando lo difícil es entender cómo funciona algo invisible o abstracto, como el sistema inmune, ayuda una analogía. Muchas explicaciones combinan los dos: primero aclaran con una analogía y después muestran un caso real."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Categoría → ejemplo.",
+         "Funcionamiento abstracto → analogía.",
+         "Se pueden combinar en la misma explicación."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Ejemplo",
+      "definicion": "Es un caso concreto y conocido del mismo fenómeno que ilustra una idea general.",
+      "ejemplo": "el camaleón cambia de color para esconderse"
+     },
+     {
+      "concepto": "Marcadores del ejemplo",
+      "definicion": "Expresiones como «por ejemplo», «como» o «tal es el caso de» introducen los casos concretos.",
+      "ejemplo": "materiales conductores, como el cobre"
+     },
+     {
+      "concepto": "Analogía",
+      "definicion": "Compara algo desconocido con algo de otro ámbito que funciona de manera parecida.",
+      "ejemplo": "el corazón es como una bomba de agua"
+     },
+     {
+      "concepto": "Límites de la analogía",
+      "definicion": "Toda analogía se parece solo en algunos aspectos, y si se la estira de más confunde al lector.",
+      "ejemplo": "el corazón impulsa, pero no es una máquina"
+     },
+     {
+      "concepto": "Elegir el recurso",
+      "definicion": "Para una categoría conviene un ejemplo y para un funcionamiento abstracto, una analogía.",
+      "ejemplo": "sistema inmune: guardias que reconocen intrusos"
+     }
+    ]
+   }
   },
   "4": {
    "objetivo": "Vas a escribir una explicación propia, con introducción, desarrollo y cierre, usando causas, ejemplos y una analogía.",
@@ -720,36 +1461,25 @@
     }
    ],
    "carpeta": [
-    "Una alumna escribió «Los delfines son hermosísimos» en su explicación. ¿Es un dato o una opinión? Escribí «un dato» o «una opinión».",
-    "Una compañera terminó su explicación de golpe, sin resumir la idea. ¿Qué parte le falta? Escribí «el cierre» o «el desarrollo».",
-    "«Las bicicletas son hermosas. Tienen pedales. Por eso muchas veces tienen frenos. El timbre. También sirven.»\n\nConvertilo en una explicación clara sobre cómo algunas partes ayudan a usar una bicicleta. Quitá o cambiá lo que no corresponda y explicá una decisión.",
-    "Escribí una explicación de dos o tres párrafos sobre algo que sepas hacer. Revisala una vez para el orden de ideas y otra para la escritura."
+    "Vas a explicarles a chicos de quinto grado por qué llueve. ¿Qué tenés que decidir antes de empezar a escribir?",
+    "¿Cómo es el registro explicativo? Nombrá tres rasgos.",
+    "«Yo creo que el arcoíris aparece porque sí cuando llueve, y es re lindo. Es una cosa de la luz.»\n\nRevisá el borrador: señalá las marcas de opinión, las palabras vagas y lo que falta explicar. Después escribí la versión corregida.",
+    "Escribí una explicación de tres párrafos (introducción, desarrollo y cierre) que responda una pregunta sobre un fenómeno natural. Usá una causa, un ejemplo o una analogía y una reformulación, y revisá el registro."
    ],
    "carpeta_nivel": [
     "aplicar",
-    "error",
-    "error",
+    "recordar",
+    "aplicar",
     "aplicar"
-   ],
-   "respuestas_carpeta": [
-    [
-     "una opinión",
-     "opinión"
-    ],
-    [
-     "el cierre"
-    ],
-    [],
-    []
    ],
    "soluciones": {
     "incompleto": "Una opinión. La introducción.",
     "solo": "Las abejas viven en colmenas. Cada colmena tiene miles de abejas que trabajan juntas, como un equipo. Por eso, la colmena sobrevive al invierno.",
     "carpeta": [
-     "Una opinión.",
-     "El cierre.",
-     "Ejemplo posible:\n«Las bicicletas tienen partes que cumplen distintas funciones. Los pedales permiten impulsarlas; los frenos, disminuir la velocidad o detenerlas; el timbre, avisar a otras personas.» Se quita la opinión y se reemplaza una relación causal que no explica nada.\nRevisá: ¿cumpliste lo que pide la consigna? ¿Podés explicar tus cambios?",
-     "Ejemplo posible:\nPara preparar una mochila, primero reviso qué actividades tengo. Después elijo los materiales...\nRevisá: ¿Presentaste el tema? ¿Ordenaste las explicaciones? ¿Usaste ejemplos si aclaraban algo? ¿Anotaste y corregiste lo necesario?"
+     "La pregunta que se va a responder, el destinatario, la información necesaria y los recursos explicativos que se van a usar.",
+     "Tercera persona, sin opiniones ni valoraciones y con palabras precisas.",
+     "Opinión: «yo creo», «es re lindo». Vago: «porque sí», «una cosa de la luz». Falta la causa. Corregida: «El arcoíris aparece cuando la luz del Sol atraviesa gotas de lluvia y se separa en colores, es decir, se descompone.»",
+     "Ejemplo posible: «¿Por qué se forma el rocío? (introducción) … Durante la noche el aire se enfría y el vapor se condensa, es decir, se vuelve líquido… (desarrollo) … (cierre)». Revisá: ¿hay tres párrafos? ¿Respondiste la pregunta en el cierre? ¿Sacaste opiniones y palabras vagas?"
     ]
    },
    "carpeta_tipo": [
@@ -757,140 +1487,542 @@
     "pregunta",
     "revisar",
     "escritura"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Planificar la explicación",
+      "ejemplo": {
+       "motor": "formato",
+       "p": {
+        "items": [
+         {
+          "tipo": "una explicación",
+          "partes": [
+           [
+            "Pregunta",
+            "¿Por qué el pan se pone duro?",
+            "",
+            "Toda explicación responde una pregunta clara."
+           ],
+           [
+            "Destinatario",
+            "Chicos de primaria que no saben química.",
+            "",
+            "Según quién lee, se elige el vocabulario."
+           ],
+           [
+            "Introducción",
+            "Presenta el fenómeno y la pregunta.",
+            "",
+            "Ubica al lector."
+           ],
+           [
+            "Desarrollo",
+            "Causa, reformulación, ejemplo o analogía.",
+            "",
+            "Acá van los recursos explicativos."
+           ],
+           [
+            "Cierre",
+            "Resume la respuesta en una o dos oraciones.",
+            "",
+            "Retoma la pregunta y la responde."
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená los pasos para planificar una explicación.",
+        "items": [
+         {
+          "lista": [
+           "Formular la pregunta que se va a responder",
+           "Pensar quién la va a leer",
+           "Reunir la información necesaria",
+           "Elegir los recursos: causas, ejemplos, analogías",
+           "Organizar introducción, desarrollo y cierre"
+          ]
+         },
+         {
+          "lista": [
+           "Elegir el fenómeno a explicar",
+           "Convertirlo en una pregunta",
+           "Buscar datos en fuentes confiables",
+           "Decidir qué recurso aclara mejor cada parte",
+           "Escribir el borrador"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Plan de la explicación",
+        "texto": "Planificar una explicación es decidir antes de escribir qué pregunta se va a responder, para quién, con qué información y con qué recursos explicativos."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La pregunta funciona como brújula: todo lo que no ayuda a responderla queda afuera. El destinatario define el vocabulario y la cantidad de reformulaciones o analogías necesarias: no se explica igual a un chico de primaria que a un especialista. Con el plan listo, la estructura de introducción, desarrollo y cierre se completa casi sola."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "La pregunta guía todo el texto.",
+         "El destinatario define el vocabulario.",
+         "El plan ordena introducción, desarrollo y cierre."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Combinar recursos en el desarrollo",
+      "ejemplo": {
+       "motor": "conectores",
+       "p": {
+        "items": [
+         {
+          "relacion": "reformulación",
+          "a": "El agua del pan se evapora",
+          "b": "la miga pierde humedad y se endurece",
+          "ok": [
+           "es decir",
+           "o sea"
+          ],
+          "mal": [
+           "sin embargo",
+           "en cambio"
+          ],
+          "porque_mal": "Con «sin embargo» se anuncia una oposición, y la segunda idea solo aclara la primera."
+         },
+         {
+          "relacion": "ejemplificación",
+          "a": "Algunos alimentos se ponen duros al perder agua",
+          "b": "el pan francés al día siguiente",
+          "ok": [
+           "por ejemplo",
+           "como"
+          ],
+          "mal": [
+           "por lo tanto",
+           "aunque"
+          ],
+          "porque_mal": "«Por lo tanto» anuncia una consecuencia, no un caso concreto."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "relacion_x",
+       "p": {
+        "consigna": "Elegí qué recurso explicativo une las ideas y el conector que lo marca.",
+        "relaciones": [
+         "causa",
+         "reformulación",
+         "ejemplificación",
+         "consecuencia"
+        ],
+        "items": [
+         {
+          "a": "Los osos hibernan",
+          "b": "pasan el invierno en un sueño profundo",
+          "relacion": "reformulación",
+          "ok": [
+           "es decir"
+          ],
+          "mal": [
+           "por ejemplo",
+           "porque"
+          ]
+         },
+         {
+          "a": "Hay mamíferos que viven en el agua",
+          "b": "la ballena y el delfín",
+          "relacion": "ejemplificación",
+          "ok": [
+           "por ejemplo"
+          ],
+          "mal": [
+           "es decir",
+           "por lo tanto"
+          ]
+         },
+         {
+          "a": "El hielo flota",
+          "b": "es menos denso que el agua líquida",
+          "relacion": "causa",
+          "ok": [
+           "porque"
+          ],
+          "mal": [
+           "por ejemplo",
+           "o sea"
+          ]
+         },
+         {
+          "a": "El suelo quedó sin plantas",
+          "b": "la lluvia lo erosionó",
+          "relacion": "consecuencia",
+          "ok": [
+           "por eso"
+          ],
+          "mal": [
+           "es decir",
+           "como"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Recursos en el desarrollo",
+        "texto": "El desarrollo de una explicación combina causas, reformulaciones, ejemplos y analogías, unidos por conectores que le muestran al lector qué tipo de relación hay entre las ideas."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Cada conector anuncia lo que viene: «porque» introduce una causa, «es decir» una aclaración, «por ejemplo» un caso y «por eso» una consecuencia. Un desarrollo bien armado alterna estos recursos según lo que el lector necesita en cada momento, sin repetir siempre el mismo. Así la explicación avanza y, a la vez, se entiende."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "«Porque»: causa. «Por eso»: consecuencia.",
+         "«Es decir»: reformulación. «Por ejemplo»: caso.",
+         "Alternar recursos según lo que necesita el lector."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Revisar el registro y la precisión",
+      "ejemplo": {
+       "motor": "revision",
+       "p": {
+        "items": [
+         {
+          "nombre": "Borrador de Tomás",
+          "borrador": "Yo creo que el pan se pone re duro porque se le va el agua y queda horrible. Pasa siempre, es una cosa así medio química.",
+          "criterios": [
+           [
+            "¿Está en tercera persona, sin «yo creo»?",
+            false,
+            "La explicación presenta información, no opiniones personales."
+           ],
+           [
+            "¿El vocabulario es preciso?",
+            false,
+            "«Una cosa así medio química» no explica nada."
+           ],
+           [
+            "¿Hay una causa clara?",
+            true,
+            "Sí: el pan pierde agua."
+           ],
+           [
+            "¿Evita valoraciones como «horrible»?",
+            false,
+            "En una explicación no van juicios personales."
+           ]
+          ],
+          "final": "El pan se endurece porque el agua de la miga se evapora y el almidón se reorganiza en estructuras rígidas."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "transformar_x",
+       "p": {
+        "consigna": "Reescribí cada oración en registro explicativo: tercera persona, sin opiniones y con palabras precisas.",
+        "items": [
+         {
+          "cons": "Sacá la opinión y la palabra vaga.",
+          "texto": "Yo creo que las hojas se caen en otoño porque sí, es algo re normal.",
+          "pide": [
+           "porque"
+          ],
+          "prohibe": [
+           "yo creo",
+           "re normal",
+           "porque sí"
+          ],
+          "modelo": "Las hojas caen en otoño porque el árbol deja de enviarles agua y nutrientes para protegerse del frío.",
+          "ayuda": "Explicá la causa real, sin «yo creo».",
+          "bien": "¡Bien! Quedó objetiva y precisa."
+         },
+         {
+          "cons": "Reemplazá la valoración por información.",
+          "texto": "Los volcanes son súper peligrosos y dan miedo.",
+          "pide": [
+           "lava|gases|ceniza|magma"
+          ],
+          "prohibe": [
+           "súper",
+           "dan miedo"
+          ],
+          "modelo": "Los volcanes pueden expulsar lava, ceniza y gases que dañan a las poblaciones cercanas.",
+          "ayuda": "Decí qué hace peligrosos a los volcanes.",
+          "bien": "¡Bien!"
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Registro explicativo",
+        "texto": "El registro explicativo es objetivo y preciso: se escribe en tercera persona, sin opiniones ni valoraciones, y con palabras que nombran exactamente los fenómenos."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Al revisar una explicación conviene leerla buscando marcas de opinión, como «yo creo» o «es horrible», y palabras vagas, como «cosa» o «algo así». Cada una se reemplaza por información verificable. También se comprueba que la pregunta inicial quede respondida en el cierre. El objetivo es que el lector entienda, no que conozca lo que opina el autor."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Tercera persona, sin «yo creo».",
+         "Sin valoraciones: informar, no opinar.",
+         "Palabras precisas en lugar de «cosa» o «algo»."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Planificar",
+      "definicion": "Antes de escribir se decide qué pregunta se responde, para quién y con qué recursos explicativos.",
+      "ejemplo": "¿por qué el pan se pone duro?"
+     },
+     {
+      "concepto": "Destinatario",
+      "definicion": "Según quién lea la explicación, se eligen el vocabulario y la cantidad de aclaraciones.",
+      "ejemplo": "chicos de primaria: más reformulaciones"
+     },
+     {
+      "concepto": "Conectores de recursos",
+      "definicion": "Cada conector anuncia un recurso: causa, reformulación, ejemplo o consecuencia.",
+      "ejemplo": "porque · es decir · por ejemplo · por eso"
+     },
+     {
+      "concepto": "Registro explicativo",
+      "definicion": "Es objetivo y preciso, en tercera persona y sin opiniones ni valoraciones personales.",
+      "ejemplo": "el pan se endurece porque pierde agua"
+     },
+     {
+      "concepto": "Revisar",
+      "definicion": "Se buscan marcas de opinión y palabras vagas, y se comprueba que el cierre responda la pregunta.",
+      "ejemplo": "«una cosa así medio química» → «el almidón se reorganiza»"
+     }
+    ]
+   }
   }
  },
  "act": {
   "1": [
    {
-    "t": "classify",
-    "p": "En un texto sobre los murciélagos, ¿qué es cada frase?",
+    "t": "matching",
+    "p": "[[memorama]] Uní cada título con la pregunta que el texto probablemente responde.",
     "o": {
-     "elementos": [
-      "Los murciélagos",
-      "Los murciélagos se ubican de noche con el eco de sus sonidos",
-      "Algunos pesan menos que una moneda"
+     "izquierda": [
+      "Las mareas",
+      "Cómo vuelan los aviones",
+      "El ciclo del agua",
+      "Qué es un eclipse"
      ],
-     "categorias": [
-      "Tema",
-      "Idea principal",
-      "Dato"
+     "derecha": [
+      "¿por qué sube y baja el mar?",
+      "¿qué hace que un avión se sostenga en el aire?",
+      "¿cómo circula el agua en la naturaleza?",
+      "¿qué pasa cuando la Luna tapa al Sol?"
      ]
     },
     "r": {
-     "categorias": {
-      "Los murciélagos": "Tema",
-      "Los murciélagos se ubican de noche con el eco de sus sonidos": "Idea principal",
-      "Algunos pesan menos que una moneda": "Dato"
+     "pares": {
+      "Las mareas": "¿por qué sube y baja el mar?",
+      "Cómo vuelan los aviones": "¿qué hace que un avión se sostenga en el aire?",
+      "El ciclo del agua": "¿cómo circula el agua en la naturaleza?",
+      "Qué es un eclipse": "¿qué pasa cuando la Luna tapa al Sol?"
      }
     },
-    "e": "El tema es el asunto; la idea principal, lo central; el dato, lo que apoya.",
-    "n": "analizar"
+    "e": "Convertir el título en pregunta ayuda a leer con propósito.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Lola buscó el significado de «árido» por el contexto en «El desierto es árido: casi no llueve y nada crece». Tocá la línea que tiene el error.",
+    "o": {
+     "segmentos": [
+      "Leo la oración completa",
+      "Busco la pista: «casi no llueve y nada crece»",
+      "Entonces «árido» significa «lleno de agua»",
+      "Lo confirmo en el diccionario"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "La pista dice que casi no llueve: «árido» significa seco, sin humedad.",
+    "n": "error"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] Completá la reformulación: «Los planetas giran alrededor del Sol, ___ ___, describen órbitas a su alrededor».",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "es"
+      ],
+      [
+       "decir"
+      ]
+     ]
+    },
+    "e": "«Es decir» introduce una reformulación: repite la idea con otras palabras.",
+    "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "Leé: «Los murciélagos cazan de noche. Emiten sonidos y escuchan el eco para ubicar a sus presas. Así se mueven sin ver.» ¿Cuál es la idea principal?",
+    "p": "¿Qué oración del texto «Los murciélagos» NO responde la pregunta «¿cómo se orientan en la oscuridad?»?",
     "o": [
-     "Los murciélagos se ubican con el eco",
-     "Los murciélagos duermen de día",
-     "Hay muchas clases de murciélagos"
+     "Hay murciélagos de más de mil especies distintas",
+     "Oyen el eco y calculan la distancia",
+     "Emiten sonidos agudos que rebotan en los objetos",
+     "Así esquivan las paredes sin ver"
     ],
     "r": {
-     "correcta": "Los murciélagos se ubican con el eco"
+     "correcta": "Hay murciélagos de más de mil especies distintas"
     },
-    "e": "Las otras frases no resumen lo que dice el párrafo.",
-    "n": "analizar"
-   },
-   {
-    "t": "multi_select",
-    "p": "¿Cuáles son datos que apoyan la idea «Los murciélagos se orientan con el eco»?",
-    "o": [
-     "Emiten sonidos agudos",
-     "El eco les avisa dónde hay obstáculos",
-     "Algunos viven en cuevas",
-     "Les gustan las noches de luna"
-    ],
-    "r": {
-     "correctas": [
-      "Emiten sonidos agudos",
-      "El eco les avisa dónde hay obstáculos"
-     ]
-    },
-    "e": "Un dato apoya la idea si explica cómo funciona.",
+    "e": "El dato sobre las especies es accesorio: no explica cómo se orientan.",
     "n": "analizar"
    }
   ],
   "2": [
    {
     "t": "ordering",
-    "p": "Ordená la cadena de causas y efectos.",
+    "p": "[[etapas]] Ordená la cadena causal.",
     "o": [
-     "El fuego se extiende",
-     "Se pierde el bosque",
-     "Se seca la vegetación",
-     "Cae una chispa"
+     "Se suspenden las clases",
+     "Se tapan los desagües con basura",
+     "El agua de lluvia no escurre",
+     "Las calles se inundan"
     ],
     "r": {
      "orden": [
-      "Se seca la vegetación",
-      "Cae una chispa",
-      "El fuego se extiende",
-      "Se pierde el bosque"
+      "Se tapan los desagües con basura",
+      "El agua de lluvia no escurre",
+      "Las calles se inundan",
+      "Se suspenden las clases"
      ]
     },
-    "e": "Cada hecho provoca el siguiente.",
+    "e": "Cada efecto se vuelve la causa del siguiente.",
     "n": "aplicar"
    },
    {
-    "t": "matching",
-    "p": "Uní cada causa con su efecto.",
+    "t": "classify",
+    "p": "[[esquema]] Ubicá cada hecho del fenómeno «la contaminación del aire en las ciudades».",
     "o": {
-     "izquierda": [
-      "Falta de lluvia",
-      "Un temporal fuerte",
-      "Un derrame de aceite"
+     "elementos": [
+      "La quema de basura",
+      "El humo de los autos",
+      "Las chimeneas de las fábricas",
+      "Más enfermedades respiratorias",
+      "Edificios ennegrecidos",
+      "El esmog que tapa el cielo"
      ],
-     "derecha": [
-      "Se seca el arroyo",
-      "Caen ramas y se corta la luz",
-      "Mueren peces de la costa"
+     "categorias": [
+      "Causa",
+      "Efecto"
      ]
     },
     "r": {
-     "pares": {
-      "Falta de lluvia": "Se seca el arroyo",
-      "Un temporal fuerte": "Caen ramas y se corta la luz",
-      "Un derrame de aceite": "Mueren peces de la costa"
+     "categorias": {
+      "El humo de los autos": "Causa",
+      "Más enfermedades respiratorias": "Efecto",
+      "Las chimeneas de las fábricas": "Causa",
+      "El esmog que tapa el cielo": "Efecto",
+      "La quema de basura": "Causa",
+      "Edificios ennegrecidos": "Efecto"
      }
     },
-    "e": "Cada causa provoca un efecto.",
-    "n": "aplicar"
+    "e": "Las causas producen el fenómeno; los efectos resultan de él.",
+    "n": "analizar"
    },
    {
     "t": "multiple_choice",
-    "p": "En «El incendio se extendió ___ el viento soplaba fuerte», ¿qué conector corresponde para dar la causa?",
+    "p": "[[comparar]] ¿Qué explicación muestra una relación causal y no solo un orden?",
     "o": [
-     "porque",
-     "por eso",
-     "como resultado"
+     "Ana: | «El hielo se derritió | porque la temperatura subió | por encima de cero grados.»",
+     "Caro: | «Era verano, | el hielo estaba en la mesa | y desapareció.»",
+     "Beto: | «Primero salió el sol | y después el hielo | se derritió.»"
     ],
     "r": {
-     "correcta": "porque"
+     "correcta": "Ana: | «El hielo se derritió | porque la temperatura subió | por encima de cero grados.»"
     },
-    "e": "«Porque» introduce el motivo.",
-    "n": "aplicar"
+    "e": "Ana explica el mecanismo; Beto y Caro solo cuentan qué pasó antes y después.",
+    "n": "analizar"
+   },
+   {
+    "t": "true_false",
+    "p": "Si un hecho ocurre después de otro, el primero es siempre su causa.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "Sucesión no es causa: hace falta mostrar cómo uno produce el otro.",
+    "n": "error"
    }
   ],
   "3": [
    {
+    "t": "matching",
+    "p": "[[causas]] Uní cada idea difícil con la analogía que la aclara.",
+    "o": {
+     "izquierda": [
+      "El corazón impulsa la sangre",
+      "El núcleo dirige la célula",
+      "Los anticuerpos atacan virus",
+      "La memoria de la computadora"
+     ],
+     "derecha": [
+      "un escritorio con papeles a mano",
+      "una bomba de agua en una casa",
+      "la oficina de una fábrica",
+      "guardias que reconocen intrusos"
+     ]
+    },
+    "r": {
+     "pares": {
+      "El corazón impulsa la sangre": "una bomba de agua en una casa",
+      "El núcleo dirige la célula": "la oficina de una fábrica",
+      "Los anticuerpos atacan virus": "guardias que reconocen intrusos",
+      "La memoria de la computadora": "un escritorio con papeles a mano"
+     }
+    },
+    "e": "La analogía explica lo desconocido con algo cotidiano que funciona igual.",
+    "n": "aplicar"
+   },
+   {
     "t": "classify",
-    "p": "¿Es un ejemplo o una analogía?",
+    "p": "Ubicá cada fragmento según el recurso que usa.",
     "o": {
      "elementos": [
-      "Por ejemplo, el cardón guarda agua en su tallo",
-      "El tallo del cactus es como un tanque de agua",
-      "Por ejemplo, el aloe guarda agua en sus hojas",
-      "Dormir es como cargar la batería de un celular"
+      "El cerebro funciona como una central de comunicaciones.",
+      "Hay mamíferos que vuelan, como el murciélago.",
+      "La atmósfera es como una manta que abriga al planeta.",
+      "Algunos árboles pierden las hojas, por ejemplo el plátano."
      ],
      "categorias": [
       "Ejemplo",
@@ -899,110 +2031,193 @@
     },
     "r": {
      "categorias": {
-      "Por ejemplo, el cardón guarda agua en su tallo": "Ejemplo",
-      "El tallo del cactus es como un tanque de agua": "Analogía",
-      "Por ejemplo, el aloe guarda agua en sus hojas": "Ejemplo",
-      "Dormir es como cargar la batería de un celular": "Analogía"
+      "Hay mamíferos que vuelan, como el murciélago.": "Ejemplo",
+      "El cerebro funciona como una central de comunicaciones.": "Analogía",
+      "Algunos árboles pierden las hojas, por ejemplo el plátano.": "Ejemplo",
+      "La atmósfera es como una manta que abriga al planeta.": "Analogía"
      }
     },
-    "e": "El ejemplo da un caso; la analogía compara cosas distintas.",
-    "n": "analizar"
-   },
-   {
-    "t": "keywords",
-    "p": "Explicá qué es el sueño usando una analogía y un ejemplo, en tres oraciones.",
-    "o": {
-     "ayuda": "Tres oraciones, con mayúscula y punto, una analogía con «como» y un ejemplo."
-    },
-    "r": "Explicación de qué es el sueño en tres oraciones, con una analogía (comparación con «como») y un ejemplo concreto.",
-    "e": "Tiene que explicar el sueño con una analogía y un ejemplo.",
+    "e": "El ejemplo es un caso del mismo fenómeno; la analogía viene de otro ámbito.",
     "n": "analizar"
    },
    {
     "t": "tap_text",
-    "p": "Tocá la analogía: «El tiempo libre es como un jardín donde crecen las ideas.»",
+    "p": "[[error]] Un compañero estiró una analogía de más. Tocá la línea que se pasa del límite.",
     "o": {
      "segmentos": [
-      "El",
-      "tiempo",
-      "libre",
-      "es",
-      "como",
-      "un",
-      "jardín",
-      "donde",
-      "crecen",
-      "las",
-      "ideas."
+      "El corazón es como una bomba de agua",
+      "Las dos impulsan un líquido por tubos",
+      "Por eso el corazón se enchufa a la electricidad"
      ],
-     "modo": "palabras"
+     "modo": "lineas"
     },
     "r": {
      "tocar": [
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10
+      2
      ]
     },
-    "e": "Compara el tiempo libre con un jardín usando «es como».",
-    "n": "aplicar"
+    "e": "La analogía vale para el funcionamiento, no para todo: el corazón no se enchufa.",
+    "n": "error"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "Para explicar «qué son los anfibios», ¿qué recurso conviene más?",
+    "o": [
+     "Un dato sin relación: hay muchas especies de aves",
+     "Una analogía: son como un auto",
+     "Un ejemplo: la rana y el sapo",
+     "Una opinión: son lindos"
+    ],
+    "r": {
+     "correcta": "Un ejemplo: la rana y el sapo"
+    },
+    "e": "«Anfibios» es una categoría: se aclara mejor con casos concretos.",
+    "n": "analizar"
    }
   ],
   "4": [
    {
-    "t": "classify",
-    "p": "¿A qué parte de la explicación pertenece cada frase?",
-    "o": {
-     "elementos": [
-      "Hoy vamos a ver cómo se alimentan las mariposas",
-      "Con una larga trompa chupan el néctar de las flores",
-      "En síntesis, las mariposas se alimentan de néctar con su trompa",
-      "Por ejemplo, la monarca visita flores de colores"
-     ],
-     "categorias": [
-      "Introducción",
-      "Desarrollo",
-      "Cierre"
-     ]
-    },
-    "r": {
-     "categorias": {
-      "Hoy vamos a ver cómo se alimentan las mariposas": "Introducción",
-      "Con una larga trompa chupan el néctar de las flores": "Desarrollo",
-      "En síntesis, las mariposas se alimentan de néctar con su trompa": "Cierre",
-      "Por ejemplo, la monarca visita flores de colores": "Desarrollo"
-     }
-    },
-    "e": "La introducción presenta, el desarrollo explica y el cierre resume.",
-    "n": "analizar"
-   },
-   {
-    "t": "multi_select",
-    "p": "¿Qué conviene hacer al revisar una explicación sobre las mariposas?",
+    "t": "ordering",
+    "p": "[[etapas]] Ordená los pasos para escribir una explicación.",
     "o": [
-     "Reemplazar opiniones por datos",
-     "Controlar que tenga introducción, desarrollo y cierre",
-     "Agregar chistes personales",
-     "Sumar conectores donde falten"
+     "Pensar en el destinatario",
+     "Reunir información",
+     "Escribir y revisar",
+     "Elegir los recursos explicativos",
+     "Formular la pregunta"
     ],
     "r": {
-     "correctas": [
-      "Reemplazar opiniones por datos",
-      "Controlar que tenga introducción, desarrollo y cierre",
-      "Sumar conectores donde falten"
+     "orden": [
+      "Formular la pregunta",
+      "Pensar en el destinatario",
+      "Reunir información",
+      "Elegir los recursos explicativos",
+      "Escribir y revisar"
      ]
     },
-    "e": "Una explicación informa con datos, tiene tres partes y usa conectores.",
-    "n": "analizar"
+    "e": "Primero se planifica; después se escribe y se revisa.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿Qué versión tiene registro explicativo?",
+    "o": [
+     "C: | «El agua hierve, | qué sé yo, | es una cosa así.»",
+     "B: | «Yo creo que el agua hierve | cuando está re caliente | y es genial.»",
+     "A: | «El agua hierve a cien grados | porque a esa temperatura | sus moléculas se separan.»"
+    ],
+    "r": {
+     "correcta": "A: | «El agua hierve a cien grados | porque a esa temperatura | sus moléculas se separan.»"
+    },
+    "e": "A es objetiva y precisa; B opina y C usa palabras vagas.",
+    "n": "error"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] Completá con el conector que corresponde: «El hielo flota ___ es menos denso que el agua líquida → hay animales que viven bajo el hielo, ___ algunos peces del Ártico».",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "porque"
+      ],
+      [
+       "por ejemplo",
+       "como"
+      ]
+     ]
+    },
+    "e": "«Porque» introduce la causa; «por ejemplo» introduce un caso concreto.",
+    "n": "aplicar"
+   },
+   {
+    "t": "keywords",
+    "p": "Escribí una explicación breve (cinco o seis oraciones) que responda: ¿por qué en invierno hace más frío? Usá al menos una causa, una reformulación con «es decir» y un ejemplo o una analogía, en registro objetivo.",
+    "o": {
+     "ayuda": "Escribí cinco o seis oraciones, en tercera persona."
+    },
+    "r": "Ejemplo: «En invierno hace más frío porque los rayos del Sol llegan más inclinados, es decir, calientan menos cada metro de suelo. Además, los días son más cortos y hay menos horas de sol. Pasa como con una linterna: si apunta derecho, ilumina fuerte; si apunta inclinada, la luz se reparte y calienta menos.» Debe tener una causa, una reformulación y un ejemplo o analogía, sin opiniones.",
+    "e": "Respuesta posible: causa (rayos inclinados), reformulación y analogía de la linterna.",
+    "n": "aplicar"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] Relámpago. ¿Qué expresión introduce una reformulación?",
+    "o": [
+     "por lo tanto",
+     "sin embargo",
+     "es decir"
+    ],
+    "r": {
+     "correcta": "es decir"
+    },
+    "e": "«Es decir» anuncia que la idea se va a repetir con otras palabras.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:7,0,h,8;9,1,h,7;5,1,v,8;3,7,v,5;0,4,v,8]] Completá el crucigrama del texto explicativo. 1) Compara lo desconocido con algo cotidiano ___ 2) Caso concreto que ilustra una idea ___ 3) Palabras que rodean a un término difícil ___ 4) Lo que provoca un hecho ___ 5) Forma de escribir: objetiva o personal ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "ANALOGIA",
+       "analogia"
+      ],
+      [
+       "EJEMPLO",
+       "ejemplo"
+      ],
+      [
+       "CONTEXTO",
+       "contexto"
+      ],
+      [
+       "CAUSA",
+       "causa"
+      ],
+      [
+       "REGISTRO",
+       "registro"
+      ]
+     ]
+    },
+    "e": "Son las palabras clave de la misión.",
+    "n": "recordar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Relámpago. Uní cada conector con lo que anuncia.",
+    "o": {
+     "izquierda": [
+      "porque",
+      "por eso",
+      "es decir",
+      "por ejemplo"
+     ],
+     "derecha": [
+      "una causa",
+      "una consecuencia",
+      "una reformulación",
+      "un caso concreto"
+     ]
+    },
+    "r": {
+     "pares": {
+      "porque": "una causa",
+      "por eso": "una consecuencia",
+      "es decir": "una reformulación",
+      "por ejemplo": "un caso concreto"
+     }
+    },
+    "e": "Cada conector le avisa al lector qué tipo de idea viene.",
+    "n": "aplicar"
    },
    {
     "t": "true_false",
-    "p": "Una alumna dice que una explicación sobre las mariposas puede empezar con «Me parecen hermosas». ¿Es correcta su idea?",
+    "p": "Relámpago. En una explicación conviene escribir «yo creo que…».",
     "o": [
      "Verdadero",
      "Falso"
@@ -1010,69 +2225,8 @@
     "r": {
      "correcta": "Falso"
     },
-    "e": "Una explicación empieza presentando el tema, sin opiniones personales.",
+    "e": "El registro explicativo es objetivo: informa, no opina.",
     "n": "error"
-   }
-  ],
-  "5": [
-   {
-    "t": "multiple_choice",
-    "p": "Relámpago. El asunto del que habla un texto es el…",
-    "o": [
-     "Tema",
-     "Dato",
-     "Cierre"
-    ],
-    "r": {
-     "correcta": "Tema"
-    },
-    "e": "Es el tema.",
-    "tiempo": 20,
-    "n": "recordar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "Relámpago. «Porque» sirve para dar la…",
-    "o": [
-     "Causa",
-     "Consecuencia",
-     "Opinión"
-    ],
-    "r": {
-     "correcta": "Causa"
-    },
-    "e": "Introduce la causa.",
-    "tiempo": 20,
-    "n": "recordar"
-   },
-   {
-    "t": "true_false",
-    "p": "Relámpago. Una analogía compara dos cosas distintas.",
-    "o": [
-     "Verdadero",
-     "Falso"
-    ],
-    "r": {
-     "correcta": "Verdadero"
-    },
-    "e": "Compara cosas distintas.",
-    "tiempo": 15,
-    "n": "recordar"
-   },
-   {
-    "t": "fill_blank",
-    "p": "Relámpago. La parte que resume la idea es el ___",
-    "o": [],
-    "r": {
-     "huecos": [
-      [
-       "cierre"
-      ]
-     ]
-    },
-    "e": "Es el cierre.",
-    "tiempo": 25,
-    "n": "recordar"
    }
   ]
  },
@@ -1080,152 +2234,147 @@
   [
    1,
    {
-    "t": "classify",
-    "p": "En un texto sobre los murciélagos, ¿qué es cada frase?",
-    "o": {
-     "elementos": [
-      "Los murciélagos",
-      "Los murciélagos se ubican de noche con el eco de sus sonidos",
-      "Algunos pesan menos que una moneda"
-     ],
-     "categorias": [
-      "Tema",
-      "Idea principal",
-      "Dato"
-     ]
-    },
-    "r": {
-     "categorias": {
-      "Los murciélagos": "Tema",
-      "Los murciélagos se ubican de noche con el eco de sus sonidos": "Idea principal",
-      "Algunos pesan menos que una moneda": "Dato"
-     }
-    },
-    "e": "El tema es el asunto; la idea principal, lo central; el dato, lo que apoya.",
-    "n": "analizar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "multi_select",
-    "p": "¿Cuáles son datos que apoyan la idea «Los murciélagos se orientan con el eco»?",
-    "o": [
-     "Emiten sonidos agudos",
-     "El eco les avisa dónde hay obstáculos",
-     "Algunos viven en cuevas",
-     "Les gustan las noches de luna"
-    ],
-    "r": {
-     "correctas": [
-      "Emiten sonidos agudos",
-      "El eco les avisa dónde hay obstáculos"
-     ]
-    },
-    "e": "Un dato apoya la idea si explica cómo funciona.",
-    "n": "analizar"
-   }
-  ],
-  [
-   1,
-   {
     "t": "multiple_choice",
-    "p": "Un compañero subrayó casi todo el texto sobre los murciélagos para estudiar. ¿Qué le conviene hacer para estudiar mejor?",
+    "p": "¿Qué pregunta responde un texto titulado «Cómo se forman las nubes»?",
     "o": [
-     "Subrayar solo lo más importante y anotar palabras clave",
-     "Subrayar todo con otro color",
-     "Leer solo el título"
+     "¿Qué proceso hace que aparezcan las nubes?",
+     "¿Qué color tienen las nubes?",
+     "¿Quién descubrió las nubes?",
+     "¿Cuántas nubes hay en el cielo?"
     ],
     "r": {
-     "correcta": "Subrayar solo lo más importante y anotar palabras clave"
+     "correcta": "¿Qué proceso hace que aparezcan las nubes?"
     },
-    "e": "Se marca lo esencial y se anotan palabras clave.",
-    "n": "error"
+    "e": "El título anuncia un «cómo»: un proceso.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "short_answer",
+    "p": "En «Las especies endémicas, es decir, las que solo viven en un lugar, están en peligro», ¿qué significa «endémicas»? Escribila con tus palabras en pocas palabras.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "que solo viven en un lugar",
+      "solo viven en un lugar",
+      "que viven en un solo lugar",
+      "de un solo lugar"
+     ]
+    },
+    "e": "La reformulación con «es decir» da el significado: que solo viven en un lugar.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "keywords",
+    "p": "Explicá para qué sirve formular una pregunta antes de leer un texto explicativo.",
+    "o": {
+     "ayuda": "Escribí una o dos frases."
+    },
+    "r": {
+     "grupos": [
+      [
+       "pregunta*",
+       "propósito",
+       "busc*"
+      ],
+      [
+       "importa*",
+       "separ*",
+       "distingu*",
+       "accesori*",
+       "respond*"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "Sirve para leer con propósito: permite reconocer qué partes del texto responden la pregunta y separar la información accesoria.",
+    "n": "analizar"
    }
   ],
   [
    2,
    {
     "t": "ordering",
-    "p": "Ordená la cadena de causas y efectos.",
+    "p": "Ordená la cadena causal.",
     "o": [
-     "El fuego se extiende",
-     "Se pierde el bosque",
-     "Se seca la vegetación",
-     "Cae una chispa"
+     "Se deforestan los montes",
+     "Los ríos se llenan de barro",
+     "El suelo queda sin raíces",
+     "La lluvia arrastra la tierra"
     ],
     "r": {
      "orden": [
-      "Se seca la vegetación",
-      "Cae una chispa",
-      "El fuego se extiende",
-      "Se pierde el bosque"
+      "Se deforestan los montes",
+      "El suelo queda sin raíces",
+      "La lluvia arrastra la tierra",
+      "Los ríos se llenan de barro"
      ]
     },
-    "e": "Cada hecho provoca el siguiente.",
+    "e": "Cada efecto provoca el siguiente.",
     "n": "aplicar"
    }
   ],
   [
    2,
    {
-    "t": "multiple_choice",
-    "p": "En «El incendio se extendió ___ el viento soplaba fuerte», ¿qué conector corresponde para dar la causa?",
+    "t": "multi_select",
+    "p": "Marcá las causas del fenómeno «el tránsito lento en la ciudad».",
     "o": [
-     "porque",
-     "por eso",
-     "como resultado"
+     "Pocas líneas de transporte público",
+     "Obras en las avenidas",
+     "Más estrés de los conductores",
+     "Demasiados autos particulares",
+     "Más tiempo de viaje"
     ],
     "r": {
-     "correcta": "porque"
+     "correctas": [
+      "Demasiados autos particulares",
+      "Obras en las avenidas",
+      "Pocas líneas de transporte público"
+     ]
     },
-    "e": "«Porque» introduce el motivo.",
-    "n": "aplicar"
+    "e": "Más tiempo de viaje y más estrés son efectos, no causas.",
+    "n": "analizar"
    }
   ],
   [
    2,
    {
     "t": "tap_text",
-    "p": "Tocá la causa: «El dique se rompió, por eso se inundó el barrio.»",
+    "p": "Tocá la explicación que confunde sucesión con causa.",
     "o": {
      "segmentos": [
-      "El",
-      "dique",
-      "se",
-      "rompió,",
-      "por",
-      "eso",
-      "se",
-      "inundó",
-      "el",
-      "barrio."
+      "El puente se cayó porque las lluvias debilitaron sus bases.",
+      "Ayer comí pescado y hoy llovió, así que el pescado trae lluvia.",
+      "La planta se secó porque no la regamos en un mes."
      ],
-     "modo": "palabras"
+     "modo": "lineas"
     },
     "r": {
      "tocar": [
-      0,
-      1,
-      2,
-      3
+      1
      ]
     },
-    "e": "La causa es lo que pasó antes del conector «por eso».",
-    "n": "aplicar"
+    "e": "Que algo pase después no prueba que lo haya causado.",
+    "n": "error"
    }
   ],
   [
    3,
    {
     "t": "classify",
-    "p": "¿Es un ejemplo o una analogía?",
+    "p": "Ubicá cada fragmento según el recurso que usa.",
     "o": {
      "elementos": [
-      "Por ejemplo, el cardón guarda agua en su tallo",
-      "El tallo del cactus es como un tanque de agua",
-      "Por ejemplo, el aloe guarda agua en sus hojas",
-      "Dormir es como cargar la batería de un celular"
+      "Hay frutas con carozo, como el durazno.",
+      "Los pulmones funcionan como dos fuelles.",
+      "El sistema circulatorio es como una red de rutas.",
+      "Existen mamíferos marinos, por ejemplo la orca."
      ],
      "categorias": [
       "Ejemplo",
@@ -1234,50 +2383,13 @@
     },
     "r": {
      "categorias": {
-      "Por ejemplo, el cardón guarda agua en su tallo": "Ejemplo",
-      "El tallo del cactus es como un tanque de agua": "Analogía",
-      "Por ejemplo, el aloe guarda agua en sus hojas": "Ejemplo",
-      "Dormir es como cargar la batería de un celular": "Analogía"
+      "Hay frutas con carozo, como el durazno.": "Ejemplo",
+      "Los pulmones funcionan como dos fuelles.": "Analogía",
+      "Existen mamíferos marinos, por ejemplo la orca.": "Ejemplo",
+      "El sistema circulatorio es como una red de rutas.": "Analogía"
      }
     },
-    "e": "El ejemplo da un caso; la analogía compara cosas distintas.",
-    "n": "analizar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "tap_text",
-    "p": "Tocá la analogía: «El tiempo libre es como un jardín donde crecen las ideas.»",
-    "o": {
-     "segmentos": [
-      "El",
-      "tiempo",
-      "libre",
-      "es",
-      "como",
-      "un",
-      "jardín",
-      "donde",
-      "crecen",
-      "las",
-      "ideas."
-     ],
-     "modo": "palabras"
-    },
-    "r": {
-     "tocar": [
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10
-     ]
-    },
-    "e": "Compara el tiempo libre con un jardín usando «es como».",
+    "e": "Ejemplo: caso del mismo fenómeno. Analogía: algo de otro ámbito que se parece.",
     "n": "aplicar"
    }
   ],
@@ -1285,76 +2397,25 @@
    3,
    {
     "t": "multiple_choice",
-    "p": "Una compañera explicó el estudio con «Estudiar es como regar una planta» y dice que es un ejemplo. ¿Qué recurso es en realidad?",
+    "p": "¿Cuál es el límite de la analogía «el corazón es como una bomba de agua»?",
     "o": [
-     "Una analogía, porque compara dos cosas distintas",
-     "Un ejemplo, porque nombra una planta",
-     "Un dato, porque es verdad"
+     "Los dos tienen tubos conectados",
+     "Los dos funcionan sin parar",
+     "El corazón es un órgano vivo y no una máquina",
+     "Los dos impulsan un líquido"
     ],
     "r": {
-     "correcta": "Una analogía, porque compara dos cosas distintas"
+     "correcta": "El corazón es un órgano vivo y no una máquina"
     },
-    "e": "Compara estudiar con regar usando «como».",
-    "n": "error"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "classify",
-    "p": "¿A qué parte de la explicación pertenece cada frase?",
-    "o": {
-     "elementos": [
-      "Hoy vamos a ver cómo se alimentan las mariposas",
-      "Con una larga trompa chupan el néctar de las flores",
-      "En síntesis, las mariposas se alimentan de néctar con su trompa",
-      "Por ejemplo, la monarca visita flores de colores"
-     ],
-     "categorias": [
-      "Introducción",
-      "Desarrollo",
-      "Cierre"
-     ]
-    },
-    "r": {
-     "categorias": {
-      "Hoy vamos a ver cómo se alimentan las mariposas": "Introducción",
-      "Con una larga trompa chupan el néctar de las flores": "Desarrollo",
-      "En síntesis, las mariposas se alimentan de néctar con su trompa": "Cierre",
-      "Por ejemplo, la monarca visita flores de colores": "Desarrollo"
-     }
-    },
-    "e": "La introducción presenta, el desarrollo explica y el cierre resume.",
+    "e": "Las otras opciones son justamente los parecidos; el límite es la diferencia.",
     "n": "analizar"
    }
   ],
   [
-   4,
-   {
-    "t": "multi_select",
-    "p": "¿Qué conviene hacer al revisar una explicación sobre las mariposas?",
-    "o": [
-     "Reemplazar opiniones por datos",
-     "Controlar que tenga introducción, desarrollo y cierre",
-     "Agregar chistes personales",
-     "Sumar conectores donde falten"
-    ],
-    "r": {
-     "correctas": [
-      "Reemplazar opiniones por datos",
-      "Controlar que tenga introducción, desarrollo y cierre",
-      "Sumar conectores donde falten"
-     ]
-    },
-    "e": "Una explicación informa con datos, tiene tres partes y usa conectores.",
-    "n": "analizar"
-   }
-  ],
-  [
-   4,
+   3,
    {
     "t": "true_false",
-    "p": "Una alumna cierra su explicación sobre los delfines con «Por eso son mis animales favoritos». ¿Es un buen cierre para un texto explicativo?",
+    "p": "El ejemplo y la analogía son el mismo recurso.",
     "o": [
      "Verdadero",
      "Falso"
@@ -1362,9 +2423,102 @@
     "r": {
      "correcta": "Falso"
     },
-    "e": "El cierre resume la idea principal, sin opiniones personales.",
+    "e": "El ejemplo muestra un caso del mismo fenómeno; la analogía compara con algo de otro ámbito.",
     "n": "error"
    }
+  ],
+  [
+   4,
+   {
+    "t": "fill_blank",
+    "p": "Completá los conectores: «La Luna brilla ___ refleja la luz del Sol; ___ ___, no tiene luz propia».",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "porque"
+      ],
+      [
+       "es"
+      ],
+      [
+       "decir"
+      ]
+     ]
+    },
+    "e": "«Porque» introduce la causa y «es decir» reformula la idea.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "¿Qué oración tiene registro explicativo?",
+    "o": [
+     "Yo creo que las abejas hacen algo con las flores",
+     "Las abejas son lo más lindo que hay",
+     "Las abejas, qué sé yo, andan por ahí",
+     "Las abejas polinizan las flores al transportar polen de una a otra"
+    ],
+    "r": {
+     "correcta": "Las abejas polinizan las flores al transportar polen de una a otra"
+    },
+    "e": "Es objetiva y precisa; las demás opinan o son vagas.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "keywords",
+    "p": "Un compañero escribió: «Yo pienso que los terremotos son horribles y pasan porque sí». Explicá qué tiene que cambiar para que sea una explicación.",
+    "o": {
+     "ayuda": "Escribí una o dos frases."
+    },
+    "r": {
+     "grupos": [
+      [
+       "opini*",
+       "yo pienso",
+       "objetiv*",
+       "tercera"
+      ],
+      [
+       "causa",
+       "porque",
+       "placas",
+       "explic*",
+       "preci*"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "Tiene que sacar la opinión y la valoración («yo pienso», «horribles») y explicar la causa real con palabras precisas: el movimiento de las placas de la Tierra.",
+    "n": "error"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "ordering",
+    "p": "Ordená las partes de una explicación.",
+    "o": [
+     "Desarrollo: causas, ejemplos y analogías",
+     "Cierre: resume la respuesta",
+     "Introducción: presenta el fenómeno y la pregunta"
+    ],
+    "r": {
+     "orden": [
+      "Introducción: presenta el fenómeno y la pregunta",
+      "Desarrollo: causas, ejemplos y analogías",
+      "Cierre: resume la respuesta"
+     ]
+    },
+    "e": "Introducción, desarrollo y cierre.",
+    "n": "aplicar"
+   }
   ]
- ]
+ ],
+ "actualizar_preguntas": true
 }
