@@ -124,63 +124,114 @@
     }
    ],
    "carpeta": [
-    "¿Para qué sirve la escuela?",
-    "Nombrá otra institución.",
-    "¿Quiénes pueden ir a la escuela?"
+    "DIBUJÁ TU ESCUELA 🏫 Y ESCRIBÍ SU NOMBRE.",
+    "NOMBRÁ OTRA INSTITUCIÓN DE TU BARRIO 🏥 Y ESCRIBÍ PARA QUÉ SIRVE.",
+    "ESCRIBÍ DOS COSAS QUE HACÉS EN LA ESCUELA ✏️⚽ Y PARA QUÉ TE SIRVEN.",
+    "TOMI DICE: «A LA ESCUELA SOLO PUEDEN IR ALGUNOS CHICOS» 🎒. ¿TIENE RAZÓN? ¿POR QUÉ?"
    ],
    "respuestas_carpeta": [
     [
-     "PARA APRENDER",
-     "para aprender",
-     "Para aprender",
-     "APRENDER",
-     "aprender",
-     "Aprender"
+     "MI ESCUELA"
     ],
     [
-     "HOSPITAL",
-     "hospital",
-     "Hospital",
-     "CLUB",
-     "club",
-     "Club",
-     "EL HOSPITAL",
-     "el hospital",
-     "El hospital",
-     "EL CLUB",
-     "el club",
-     "El club",
-     "BIBLIOTECA",
-     "biblioteca",
-     "Biblioteca",
-     "MUNICIPALIDAD",
-     "municipalidad",
-     "Municipalidad"
+     "EL HOSPITAL"
     ],
     [
-     "TODOS",
-     "todos",
-     "Todos",
-     "TODOS LOS CHICOS",
-     "todos los chicos",
-     "Todos los chicos",
-     "LOS CHICOS",
-     "los chicos",
-     "Los chicos"
+     "APRENDER Y JUGAR"
+    ],
+    [
+     "NO"
     ]
    ],
    "carpeta_nivel": [
-    "recordar",
     "aplicar",
-    "analizar"
+    "aplicar",
+    "analizar",
+    "error"
    ],
    "soluciones": {
     "incompleto": "APRENDEMOS.",
     "solo": "El nombre de tu escuela.",
     "carpeta": [
-     "PARA APRENDER.",
-     "EL HOSPITAL.",
-     "TODOS LOS CHICOS."
+     "CADA CHICO DIBUJA SU ESCUELA Y ESCRIBE SU NOMBRE.",
+     "POR EJEMPLO: EL HOSPITAL, QUE CUIDA LA SALUD; O LOS BOMBEROS, QUE APAGAN INCENDIOS.",
+     "POR EJEMPLO: APRENDO A LEER, PARA LEER CUENTOS; JUEGO EN EL RECREO, PARA DIVERTIRME Y HACER AMIGOS.",
+     "NO. TODOS LOS CHICOS TIENEN DERECHO A IR A LA ESCUELA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LAS INSTITUCIONES",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UNA INSTITUCIÓN ES UN LUGAR ORGANIZADO, CON PERSONAS Y REGLAS, QUE RESUELVE UNA NECESIDAD DE TODOS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA ESCUELA ES UNA INSTITUCIÓN: ALLÍ APRENDEMOS.",
+         "EL HOSPITAL CUIDA LA SALUD Y LOS BOMBEROS APAGAN INCENDIOS.",
+         "EN CADA UNA TRABAJAN PERSONAS DISTINTAS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "instituciones",
+       "p": {
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "instituciones_x",
+       "p": {
+        "may": true
+       }
+      }
+     },
+     {
+      "titulo": "¿PARA QUÉ VAMOS?",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "TODOS LOS CHICOS TIENEN DERECHO A IR A LA ESCUELA, Y ALLÍ HACEMOS MUCHAS COSAS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "APRENDEMOS A LEER, ESCRIBIR Y CONTAR.",
+         "JUGAMOS EN EL RECREO Y HACEMOS AMIGOS.",
+         "NOS DAN DE COMER Y NOS CUIDAN."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "escuela_para",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "escuela_para_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "INSTITUCIÓN",
+      "definicion": "ES UN LUGAR ORGANIZADO, CON PERSONAS Y REGLAS, QUE AYUDA A TODOS.",
+      "ejemplo": "LA ESCUELA 🏫, EL HOSPITAL 🏥."
+     },
+     {
+      "concepto": "LA ESCUELA",
+      "definicion": "ES LA INSTITUCIÓN DONDE LOS CHICOS APRENDEN.",
+      "ejemplo": "EN LA ESCUELA APRENDO A LEER 📖."
+     },
+     {
+      "concepto": "PARA QUÉ VAMOS",
+      "definicion": "VAMOS A APRENDER, A JUGAR, A HACER AMIGOS Y A QUE NOS CUIDEN.",
+      "ejemplo": "EN EL RECREO JUEGO CON MIS AMIGOS ⚽."
+     }
     ]
    }
   },
@@ -303,60 +354,110 @@
     }
    ],
    "carpeta": [
-    "¿Quién prepara el almuerzo?",
-    "¿Quién enseña a leer?",
-    "Tomi dice que solo la maestra es importante. ¿Está bien?"
+    "DIBUJÁ A UNA PERSONA QUE TRABAJA EN TU ESCUELA 👩‍🏫 Y ESCRIBÍ QUÉ HACE.",
+    "EN LA ESCUELA, ¿QUIÉN PREPARA EL ALMUERZO 🍲?",
+    "SI UN DÍA NO VIENE EL PORTERO 🧹, ¿QUÉ PASARÍA EN LA ESCUELA?",
+    "TOMI DICE: «EN LA ESCUELA SOLO ES IMPORTANTE LA MAESTRA». ¿TIENE RAZÓN? ¿POR QUÉ?"
    ],
    "respuestas_carpeta": [
     [
-     "COCINERA",
-     "cocinera",
-     "Cocinera",
-     "LA COCINERA",
-     "la cocinera",
-     "La cocinera",
-     "COCINERO",
-     "cocinero",
-     "Cocinero",
-     "EL COCINERO",
-     "el cocinero",
-     "El cocinero"
+     "UN TRABAJO DE LA ESCUELA"
     ],
     [
-     "MAESTRA",
-     "maestra",
-     "Maestra",
-     "LA MAESTRA",
-     "la maestra",
-     "La maestra",
-     "MAESTRO",
-     "maestro",
-     "Maestro",
-     "EL MAESTRO",
-     "el maestro",
-     "El maestro"
+     "LA COCINERA"
     ],
     [
-     "NO",
-     "no",
-     "No",
-     "NO, TODOS SON IMPORTANTES",
-     "no, todos son importantes",
-     "No, todos son importantes"
+     "QUEDARÍA SUCIA"
+    ],
+    [
+     "NO"
     ]
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "soluciones": {
     "incompleto": "ORGANIZA.",
     "solo": "Lo que te contó.",
     "carpeta": [
-     "LA COCINERA.",
-     "LA MAESTRA.",
-     "NO: TODOS SON IMPORTANTES."
+     "POR EJEMPLO: LA MAESTRA, QUE ENSEÑA; EL PORTERO, QUE LIMPIA.",
+     "LA COCINERA (O EL COCINERO).",
+     "LA ESCUELA QUEDARÍA SUCIA Y NADIE ABRIRÍA LA PUERTA: SU TRABAJO ES IMPORTANTE.",
+     "NO. TODOS LOS TRABAJOS SON IMPORTANTES: SIN COCINERA NO HAY ALMUERZO Y SIN PORTERO LA ESCUELA ESTÁ SUCIA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "QUIÉNES TRABAJAN",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EN LA ESCUELA TRABAJAN MUCHAS PERSONAS Y CADA UNA SE OCUPA DE ALGO DISTINTO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA MAESTRA ENSEÑA Y LA DIRECTORA ORGANIZA.",
+         "EL PORTERO LIMPIA Y LA COCINERA PREPARA LA COMIDA.",
+         "POR SU TRABAJO RECIBEN UN SUELDO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "trabajos_escuela",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "trabajos_escuela_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "TODOS SON IMPORTANTES",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA ESCUELA FUNCIONA BIEN PORQUE CADA PERSONA HACE SU PARTE DEL TRABAJO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "SIN LA COCINERA NO HABRÍA ALMUERZO.",
+         "SIN EL PORTERO LA ESCUELA ESTARÍA SUCIA.",
+         "POR ESO TODOS LOS TRABAJOS SON IMPORTANTES."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "sin_trabajo",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "sin_trabajo_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "TRABAJO",
+      "definicion": "ES LO QUE HACE UNA PERSONA PARA AYUDAR A LOS DEMÁS Y COBRAR UN SUELDO.",
+      "ejemplo": "LA COCINERA 👩‍🍳 PREPARA EL ALMUERZO."
+     },
+     {
+      "concepto": "CADA UNO SU TAREA",
+      "definicion": "EN LA ESCUELA CADA PERSONA SE OCUPA DE ALGO DISTINTO.",
+      "ejemplo": "LA MAESTRA 👩‍🏫 ENSEÑA; EL PORTERO 🧹 LIMPIA."
+     },
+     {
+      "concepto": "TODOS IMPORTAN",
+      "definicion": "SI FALTA UN TRABAJO, LA ESCUELA NO FUNCIONA BIEN.",
+      "ejemplo": "SIN BIBLIOTECARIA, NADIE PRESTA LOS LIBROS 📕."
+     }
     ]
    }
   },
@@ -479,54 +580,110 @@
     }
    ],
    "carpeta": [
-    "Grita para hablar, ¿cumple la norma?",
-    "Levanta la mano, ¿cumple la norma?",
-    "¿Por qué no se corre en el aula?"
+    "ESCRIBÍ UNA NORMA DE TU AULA 📋 Y DIBUJÁ A UN CHICO CUMPLIÉNDOLA.",
+    "SOFI LEVANTA LA MANO ✋ PARA HABLAR. ¿CUMPLE LA NORMA?",
+    "¿POR QUÉ NO SE CORRE EN EL AULA 🏃?",
+    "LUCAS DICE: «SI GRITO, ME ESCUCHAN MEJOR, ASÍ QUE NO HACE FALTA LEVANTAR LA MANO» 🗣️. ¿TIENE RAZÓN? ¿POR QUÉ?"
    ],
    "respuestas_carpeta": [
     [
-     "NO",
-     "no",
-     "No"
+     "UNA NORMA"
     ],
     [
-     "SÍ",
-     "sí",
-     "Sí",
-     "SI",
-     "si",
-     "Si"
+     "SÍ"
     ],
     [
-     "NOS PODEMOS GOLPEAR",
-     "nos podemos golpear",
-     "Nos podemos golpear",
-     "NOS GOLPEAMOS",
-     "nos golpeamos",
-     "Nos golpeamos",
-     "PARA NO GOLPEARNOS",
-     "para no golpearnos",
-     "Para no golpearnos",
-     "PARA NO LASTIMARNOS",
-     "para no lastimarnos",
-     "Para no lastimarnos",
-     "NOS LASTIMAMOS",
-     "nos lastimamos",
-     "Nos lastimamos"
+     "PARA NO GOLPEARNOS"
+    ],
+    [
+     "NO"
     ]
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
-    "analizar"
+    "analizar",
+    "error"
    ],
    "soluciones": {
     "incompleto": "MANO.",
     "solo": "Por ejemplo: guardar los útiles.",
     "carpeta": [
-     "NO.",
-     "SÍ.",
-     "PARA NO GOLPEARNOS."
+     "POR EJEMPLO: LEVANTAMOS LA MANO PARA HABLAR.",
+     "SÍ, CUMPLE LA NORMA.",
+     "PORQUE HAY BANCOS Y SILLAS: NOS PODEMOS GOLPEAR O LASTIMAR A UN COMPAÑERO.",
+     "NO. SI TODOS GRITAN, NADIE SE ENTIENDE. LEVANTANDO LA MANO TODOS PUEDEN HABLAR Y ESCUCHARSE."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LAS NORMAS DEL AULA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UNA NORMA ES UNA REGLA QUE NOS DICE CÓMO ACTUAR PARA CONVIVIR BIEN CON LOS DEMÁS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LEVANTAMOS LA MANO PARA HABLAR.",
+         "EN EL AULA CAMINAMOS Y COMPARTIMOS LOS MATERIALES.",
+         "LAS ESCRIBIMOS EN UN CARTEL PARA RECORDARLAS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "normas_aula",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "normas_aula_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "SIN NORMAS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "SI NADIE CUMPLE LAS NORMAS, EN EL AULA APARECEN PROBLEMAS PARA TODOS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "SI TODOS GRITAN, NADIE SE ENTIENDE.",
+         "SI CORREMOS ENTRE LOS BANCOS, ALGUIEN SE PUEDE LASTIMAR.",
+         "CUMPLIENDO LAS NORMAS, TODOS ESTAMOS BIEN."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "sin_normas",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "sin_normas_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "NORMA",
+      "definicion": "ES UNA REGLA QUE NOS DICE CÓMO ACTUAR PARA ESTAR BIEN JUNTOS.",
+      "ejemplo": "LEVANTAMOS LA MANO ✋ PARA HABLAR."
+     },
+     {
+      "concepto": "NOS CUIDAN",
+      "definicion": "LAS NORMAS NOS PROTEGEN Y NOS AYUDAN A APRENDER.",
+      "ejemplo": "CAMINANDO 🚶 NADIE SE GOLPEA."
+     },
+     {
+      "concepto": "CUMPLIR",
+      "definicion": "CUMPLIR UNA NORMA ES HACER LO QUE ELLA DICE.",
+      "ejemplo": "ESPERAR EL TURNO EN LA FILA."
+     }
     ]
    }
   },
@@ -649,48 +806,110 @@
     }
    ],
    "carpeta": [
-    "Querés leer un cuento y en la escuela hay muchos libros guardados. ¿Dónde lo buscás?",
-    "¿Dónde saltás la soga?",
-    "¿Dónde almorzás?"
+    "DIBUJÁ EL PLANO DE TU ESCUELA 🗺️ CON EL AULA, EL PATIO Y LOS BAÑOS.",
+    "¿DÓNDE SALTÁS LA SOGA EN EL RECREO 🪢?",
+    "QUERÉS LEER UN CUENTO 📚 Y EN LA ESCUELA HAY UN LUGAR CON MUCHOS LIBROS GUARDADOS. ¿A DÓNDE VAS Y QUIÉN TE AYUDA?",
+    "SOFI DICE: «EN LA DIRECCIÓN ALMORZAMOS TODOS LOS DÍAS» 🍲. ¿TIENE RAZÓN? ¿POR QUÉ?"
    ],
    "respuestas_carpeta": [
     [
-     "BIBLIOTECA",
-     "biblioteca",
-     "Biblioteca",
-     "EN LA BIBLIOTECA",
-     "en la biblioteca",
-     "En la biblioteca"
+     "MI PLANO"
     ],
     [
-     "PATIO",
-     "patio",
-     "Patio",
-     "EN EL PATIO",
-     "en el patio",
-     "En el patio"
+     "EN EL PATIO"
     ],
     [
-     "COMEDOR",
-     "comedor",
-     "Comedor",
-     "EN EL COMEDOR",
-     "en el comedor",
-     "En el comedor"
+     "A LA BIBLIOTECA"
+    ],
+    [
+     "NO"
     ]
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
-    "aplicar"
+    "analizar",
+    "error"
    ],
    "soluciones": {
     "incompleto": "BIBLIOTECA.",
     "solo": "Tu plano.",
     "carpeta": [
-     "BIBLIOTECA.",
+     "CADA CHICO DIBUJA SU ESCUELA VISTA DESDE ARRIBA Y ESCRIBE EL NOMBRE DE CADA ESPACIO.",
      "EN EL PATIO.",
-     "EN EL COMEDOR."
+     "A LA BIBLIOTECA. TE AYUDA LA BIBLIOTECARIA, QUE PRESTA LOS LIBROS.",
+     "NO. ALMORZAMOS EN EL COMEDOR. EN LA DIRECCIÓN TRABAJA LA DIRECTORA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "EL PLANO DE LA ESCUELA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UN PLANO ES UN DIBUJO DE UN LUGAR VISTO DESDE ARRIBA, CON SUS PARTES Y SUS NOMBRES."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA ESCUELA TIENE AULAS, PATIO, BAÑOS, BIBLIOTECA Y DIRECCIÓN.",
+         "MUCHAS TAMBIÉN TIENEN COMEDOR.",
+         "EN EL PLANO BUSCAMOS DÓNDE ESTÁ CADA ESPACIO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "plano_escuela",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "plano_escuela_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "PARA QUÉ SIRVEN",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CADA ESPACIO DE LA ESCUELA TIENE UN USO: SIRVE PARA HACER ALGO EN PARTICULAR."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EN EL AULA APRENDEMOS Y EN EL PATIO JUGAMOS.",
+         "EN LA BIBLIOTECA LEEMOS Y PEDIMOS LIBROS.",
+         "EN EL COMEDOR ALMORZAMOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "espacio_uso",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "espacio_uso_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "PLANO",
+      "definicion": "ES UN DIBUJO DE UN LUGAR VISTO DESDE ARRIBA.",
+      "ejemplo": "EL PLANO DE MI ESCUELA 🏫 CON EL PATIO Y LAS AULAS."
+     },
+     {
+      "concepto": "ESPACIOS",
+      "definicion": "SON LOS LUGARES DE LA ESCUELA, CADA UNO CON SU NOMBRE.",
+      "ejemplo": "AULA, PATIO, BAÑOS, BIBLIOTECA, DIRECCIÓN."
+     },
+     {
+      "concepto": "SU USO",
+      "definicion": "CADA ESPACIO SIRVE PARA ALGO DISTINTO.",
+      "ejemplo": "EN LA BIBLIOTECA 📚 BUSCO UN CUENTO."
+     }
     ]
    }
   }
@@ -698,196 +917,439 @@
  "act": {
   "1": [
    {
-    "t": "multiple_choice",
-    "p": "¿PARA QUÉ SIRVE LA ESCUELA?",
-    "o": [
-     "PARA APRENDER",
-     "PARA DORMIR",
-     "PARA COMPRAR"
-    ],
-    "r": {
-     "correcta": "PARA APRENDER"
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA INSTITUCIÓN CON LO QUE HACE.",
+    "o": {
+     "izquierda": [
+      "🏫 ESCUELA",
+      "🏥 HOSPITAL",
+      "🚒 BOMBEROS"
+     ],
+     "derecha": [
+      "ENSEÑA A LOS CHICOS",
+      "CUIDA LA SALUD",
+      "APAGAN INCENDIOS"
+     ]
     },
-    "e": "APRENDEMOS Y COMPARTIMOS.",
-    "n": "recordar"
+    "r": {
+     "pares": {
+      "🏫 ESCUELA": "ENSEÑA A LOS CHICOS",
+      "🏥 HOSPITAL": "CUIDA LA SALUD",
+      "🚒 BOMBEROS": "APAGAN INCENDIOS"
+     }
+    },
+    "e": "CADA INSTITUCIÓN RESUELVE UNA NECESIDAD.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿ES UNA INSTITUCIÓN O NO?",
+    "o": {
+     "elementos": [
+      "🏫 ESCUELA",
+      "🏥 HOSPITAL",
+      "📚 BIBLIOTECA",
+      "⚽ PELOTA",
+      "🎒 MOCHILA",
+      "🍎 MANZANA"
+     ],
+     "categorias": [
+      "ES INSTITUCIÓN",
+      "NO ES"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🏫 ESCUELA": "ES INSTITUCIÓN",
+      "🏥 HOSPITAL": "ES INSTITUCIÓN",
+      "📚 BIBLIOTECA": "ES INSTITUCIÓN",
+      "⚽ PELOTA": "NO ES",
+      "🎒 MOCHILA": "NO ES",
+      "🍎 MANZANA": "NO ES"
+     }
+    },
+    "e": "ESCUELA, HOSPITAL Y BIBLIOTECA SON LUGARES ORGANIZADOS; LAS OTRAS SON COSAS.",
+    "n": "analizar"
    },
    {
     "t": "multiple_choice",
-    "p": "¿CUÁL TAMBIÉN ES UNA INSTITUCIÓN?",
+    "p": "[[comparar]] ANA Y JUAN HABLAN DE LA ESCUELA. ¿QUIÉN TIENE RAZÓN?",
     "o": [
-     "EL HOSPITAL",
-     "UNA PELOTA",
-     "UN ÁRBOL"
+     "ANA: TODOS LOS CHICOS PUEDEN IR",
+     "JUAN: SOLO VAN LOS QUE SABEN LEER"
     ],
     "r": {
-     "correcta": "EL HOSPITAL"
+     "correcta": "ANA: TODOS LOS CHICOS PUEDEN IR"
     },
-    "e": "CUMPLE UNA TAREA PARA TODOS.",
+    "e": "IR A LA ESCUELA ES UN DERECHO DE TODOS.",
     "n": "analizar"
+   },
+   {
+    "t": "multi_select",
+    "p": "TOCÁ LAS COSAS QUE HACEMOS EN LA ESCUELA.",
+    "o": [
+     "📖 APRENDER A LEER",
+     "⚽ JUGAR EN EL RECREO",
+     "🤝 HACER AMIGOS",
+     "🛏️ DORMIR LA SIESTA EN CASA",
+     "🛒 HACER LAS COMPRAS"
+    ],
+    "r": {
+     "correctas": [
+      "📖 APRENDER A LEER",
+      "⚽ JUGAR EN EL RECREO",
+      "🤝 HACER AMIGOS"
+     ]
+    },
+    "e": "EN LA ESCUELA APRENDEMOS, JUGAMOS Y HACEMOS AMIGOS.",
+    "n": "aplicar"
    }
   ],
   "2": [
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ HACE LA MAESTRA?",
-    "o": [
-     "ENSEÑA",
-     "COCINA",
-     "MANEJA"
-    ],
-    "r": {
-     "correcta": "ENSEÑA"
+    "t": "matching",
+    "p": "[[memorama]] UNÍ A CADA PERSONA CON SU TRABAJO.",
+    "o": {
+     "izquierda": [
+      "👩‍🏫 MAESTRA",
+      "👩‍🍳 COCINERA",
+      "🧹 PORTERO"
+     ],
+     "derecha": [
+      "ENSEÑA",
+      "COCINA",
+      "LIMPIA"
+     ]
     },
-    "e": "LA MAESTRA ENSEÑA.",
-    "n": "recordar"
+    "r": {
+     "pares": {
+      "👩‍🏫 MAESTRA": "ENSEÑA",
+      "👩‍🍳 COCINERA": "COCINA",
+      "🧹 PORTERO": "LIMPIA"
+     }
+    },
+    "e": "CADA UNO HACE ALGO DISTINTO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] SI NADIE HICIERA ESE TRABAJO, ¿QUÉ PASARÍA?",
+    "o": {
+     "izquierda": [
+      "SIN COCINERA",
+      "SIN PORTERO",
+      "SIN BIBLIOTECARIA"
+     ],
+     "derecha": [
+      "NO HABRÍA ALMUERZO",
+      "LA ESCUELA ESTARÍA SUCIA",
+      "NADIE PRESTARÍA LOS LIBROS"
+     ]
+    },
+    "r": {
+     "pares": {
+      "SIN COCINERA": "NO HABRÍA ALMUERZO",
+      "SIN PORTERO": "LA ESCUELA ESTARÍA SUCIA",
+      "SIN BIBLIOTECARIA": "NADIE PRESTARÍA LOS LIBROS"
+     }
+    },
+    "e": "POR ESO TODOS LOS TRABAJOS IMPORTAN.",
+    "n": "analizar"
    },
    {
     "t": "multiple_choice",
-    "p": "EL PATIO ESTÁ LIMPIO A LA MAÑANA. ¿QUIÉN LO LIMPIÓ?",
+    "p": "¿QUIÉN ORGANIZA LA ESCUELA Y HABLA CON LAS FAMILIAS?",
     "o": [
-     "EL PORTERO",
      "LA DIRECTORA",
-     "NADIE"
+     "LA COCINERA",
+     "EL PORTERO"
     ],
     "r": {
-     "correcta": "EL PORTERO"
+     "correcta": "LA DIRECTORA"
     },
-    "e": "EL PORTERO LIMPIA Y CUIDA.",
-    "n": "aplicar"
+    "e": "LA DIRECTORA ORGANIZA.",
+    "n": "recordar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] EMA ESCRIBIÓ SOBRE LOS TRABAJOS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "LA MAESTRA ENSEÑA",
+      "LA COCINERA PREPARA EL ALMUERZO",
+      "EL PORTERO ENSEÑA A LEER",
+      "LA BIBLIOTECARIA PRESTA LIBROS"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "EL PORTERO LIMPIA Y ABRE LA ESCUELA.",
+    "n": "error"
    }
   ],
   "3": [
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ ES UNA NORMA?",
-    "o": [
-     "UNA REGLA QUE NOS CUIDA",
-     "UN JUEGO DE PATIO",
-     "UN LIBRO DE CUENTOS"
-    ],
-    "r": {
-     "correcta": "UNA REGLA QUE NOS CUIDA"
+    "t": "classify",
+    "p": "[[esquema]] ¿CUMPLE LA NORMA O NO?",
+    "o": {
+     "elementos": [
+      "✋ LEVANTA LA MANO",
+      "🚶 CAMINA EN EL AULA",
+      "🤝 COMPARTE LOS LÁPICES",
+      "🗣️ GRITA PARA HABLAR",
+      "🏃 CORRE ENTRE LOS BANCOS",
+      "🧻 TIRA PAPELES AL PISO"
+     ],
+     "categorias": [
+      "CUMPLE",
+      "NO CUMPLE"
+     ]
     },
-    "e": "NOS DICE CÓMO COMPORTARNOS.",
-    "n": "recordar"
+    "r": {
+     "categorias": {
+      "✋ LEVANTA LA MANO": "CUMPLE",
+      "🚶 CAMINA EN EL AULA": "CUMPLE",
+      "🤝 COMPARTE LOS LÁPICES": "CUMPLE",
+      "🗣️ GRITA PARA HABLAR": "NO CUMPLE",
+      "🏃 CORRE ENTRE LOS BANCOS": "NO CUMPLE",
+      "🧻 TIRA PAPELES AL PISO": "NO CUMPLE"
+     }
+    },
+    "e": "LEVANTAR LA MANO, CAMINAR Y COMPARTIR CUMPLEN LAS NORMAS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] UNÍ LO QUE PASA SIN NORMAS.",
+    "o": {
+     "izquierda": [
+      "TODOS GRITAN",
+      "CORREMOS EN EL AULA",
+      "NADIE ORDENA"
+     ],
+     "derecha": [
+      "NADIE SE ESCUCHA",
+      "ALGUIEN SE GOLPEA",
+      "EL AULA QUEDA SUCIA"
+     ]
+    },
+    "r": {
+     "pares": {
+      "TODOS GRITAN": "NADIE SE ESCUCHA",
+      "CORREMOS EN EL AULA": "ALGUIEN SE GOLPEA",
+      "NADIE ORDENA": "EL AULA QUEDA SUCIA"
+     }
+    },
+    "e": "SIN NORMAS APARECEN PROBLEMAS.",
+    "n": "analizar"
    },
    {
     "t": "multiple_choice",
-    "p": "TOMI GRITA PARA HABLAR. ¿QUÉ NORMA NO CUMPLE?",
+    "p": "[[comparar]] DOS AULAS. ¿EN CUÁL TODOS PUEDEN APRENDER?",
     "o": [
-     "LEVANTAR LA MANO",
-     "CUIDAR LAS PLANTAS",
-     "COMER FRUTA"
+     "EN LA DE SOFI: LEVANTAN LA MANO PARA HABLAR",
+     "EN LA DE TOMI: TODOS GRITAN A LA VEZ"
     ],
     "r": {
-     "correcta": "LEVANTAR LA MANO"
+     "correcta": "EN LA DE SOFI: LEVANTAN LA MANO PARA HABLAR"
     },
-    "e": "PRIMERO SE LEVANTA LA MANO.",
-    "n": "error"
+    "e": "CON NORMAS NOS ESCUCHAMOS.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "¿PARA QUÉ SIRVEN LAS NORMAS?",
+    "o": [
+     "PARA CUIDARNOS Y ESTAR BIEN JUNTOS",
+     "PARA CASTIGAR A LOS CHICOS",
+     "PARA NO JUGAR NUNCA"
+    ],
+    "r": {
+     "correcta": "PARA CUIDARNOS Y ESTAR BIEN JUNTOS"
+    },
+    "e": "LAS NORMAS NOS CUIDAN.",
+    "n": "recordar"
    }
   ],
   "4": [
    {
-    "t": "multiple_choice",
-    "p": "¿DÓNDE JUGÁS EN EL RECREO?",
-    "o": [
-     "PATIO",
-     "DIRECCIÓN",
-     "BAÑO"
-    ],
-    "r": {
-     "correcta": "PATIO"
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA ESPACIO CON PARA QUÉ SIRVE.",
+    "o": {
+     "izquierda": [
+      "✏️ AULA",
+      "⚽ PATIO",
+      "📚 BIBLIOTECA",
+      "🍲 COMEDOR"
+     ],
+     "derecha": [
+      "APRENDEMOS",
+      "JUGAMOS",
+      "LEEMOS",
+      "ALMORZAMOS"
+     ]
     },
-    "e": "EL PATIO ES PARA JUGAR.",
+    "r": {
+     "pares": {
+      "✏️ AULA": "APRENDEMOS",
+      "⚽ PATIO": "JUGAMOS",
+      "📚 BIBLIOTECA": "LEEMOS",
+      "🍲 COMEDOR": "ALMORZAMOS"
+     }
+    },
+    "e": "CADA ESPACIO TIENE SU USO.",
     "n": "aplicar"
    },
    {
-    "t": "short_answer",
-    "p": "¿DÓNDE HAY LIBROS PARA LEER?",
-    "o": {},
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ EL DÍA DE TOMI EN LA ESCUELA.",
+    "o": [
+     "🍲 ALMUERZA EN EL COMEDOR",
+     "🏫 ENTRA A LA ESCUELA",
+     "⚽ JUEGA EN EL PATIO EN EL RECREO",
+     "✏️ TRABAJA EN EL AULA"
+    ],
     "r": {
-     "acepta": [
-      "BIBLIOTECA",
-      "biblioteca",
-      "Biblioteca",
-      "EN LA BIBLIOTECA",
-      "en la biblioteca",
-      "En la biblioteca",
-      "LA BIBLIOTECA",
-      "la biblioteca",
-      "La biblioteca"
+     "orden": [
+      "🏫 ENTRA A LA ESCUELA",
+      "✏️ TRABAJA EN EL AULA",
+      "⚽ JUEGA EN EL PATIO EN EL RECREO",
+      "🍲 ALMUERZA EN EL COMEDOR"
      ]
     },
-    "e": "EN LA BIBLIOTECA.",
+    "e": "ENTRA, TRABAJA, RECREO Y ALMUERZO.",
     "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] COMPLETÁ: QUIERO UN CUENTO → VOY A LA ___ → LA BIBLIOTECARIA ME LO PRESTA",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "BIBLIOTECA",
+       "biblioteca",
+       "Biblioteca"
+      ]
+     ]
+    },
+    "e": "LOS LIBROS ESTÁN EN LA BIBLIOTECA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LUCAS ESCRIBIÓ DÓNDE HACE CADA COSA. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EN EL PATIO JUEGO",
+      "EN EL AULA APRENDO",
+      "EN LA DIRECCIÓN ALMUERZO",
+      "EN LOS BAÑOS ME LAVO LAS MANOS"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "ALMORZAMOS EN EL COMEDOR.",
+    "n": "error"
    }
   ],
   "5": [
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿QUIÉN COCINA EN LA ESCUELA?",
+    "p": "[[escape]] ES UN ESPACIO DE LA ESCUELA LLENO DE LIBROS QUE NOS PRESTAN. ¿CUÁL ES?",
     "o": [
-     "COCINERA",
-     "MAESTRA",
-     "DIRECTORA"
+     "LA BIBLIOTECA",
+     "EL PATIO",
+     "EL COMEDOR"
     ],
     "r": {
-     "correcta": "COCINERA"
+     "correcta": "LA BIBLIOTECA"
     },
-    "e": "LA COCINERA.",
-    "tiempo": 30,
-    "n": "recordar"
+    "e": "EN LA BIBLIOTECA PRESTAN LIBROS.",
+    "n": "analizar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. PARA HABLAR EN CLASE…",
-    "o": [
-     "LEVANTO LA MANO",
-     "GRITO",
-     "ME PARO EN LA SILLA"
-    ],
+    "t": "fill_blank",
+    "p": "[[crucigrama:4,2,h,7;0,8,v,5;6,0,h,5;2,2,v,7]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) INSTITUCIÓN DONDE APRENDEMOS 🏫 ___ 2) REGLA PARA CONVIVIR BIEN 📋 ___ 3) ESPACIO DONDE JUGAMOS EN EL RECREO ⚽ ___ 4) NOS ENSEÑA A LEER Y ESCRIBIR 👩‍🏫 ___",
+    "o": [],
     "r": {
-     "correcta": "LEVANTO LA MANO"
+     "huecos": [
+      [
+       "ESCUELA",
+       "escuela"
+      ],
+      [
+       "NORMA",
+       "norma"
+      ],
+      [
+       "PATIO",
+       "patio"
+      ],
+      [
+       "MAESTRA",
+       "maestra"
+      ]
+     ]
     },
-    "e": "ES UNA NORMA.",
-    "tiempo": 30,
+    "e": "ESCUELA, NORMA, PATIO Y MAESTRA.",
     "n": "recordar"
    },
    {
     "t": "short_answer",
-    "p": "RELÁMPAGO. ¿DÓNDE APRENDEMOS?",
+    "p": "[[armar:AULA:✏️]] ES EL ESPACIO DONDE TRABAJAMOS CON LA MAESTRA. ARMÁ SU NOMBRE.",
     "o": {},
     "r": {
      "acepta": [
       "AULA",
       "aula",
       "Aula",
-      "EN EL AULA",
-      "en el aula",
-      "En el aula",
       "EL AULA",
       "el aula",
       "El aula"
      ]
     },
-    "e": "EN EL AULA.",
-    "tiempo": 30,
+    "e": "EL AULA.",
     "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. LA ESCUELA ES UNA…",
-    "o": [
-     "INSTITUCIÓN",
-     "PLANTA",
-     "COMIDA"
-    ],
-    "r": {
-     "correcta": "INSTITUCIÓN"
+    "t": "classify",
+    "p": "[[esquema]] ¿ES UNA PERSONA QUE TRABAJA, UNA NORMA O UN ESPACIO?",
+    "o": {
+     "elementos": [
+      "👩‍🏫 MAESTRA",
+      "🧹 PORTERO",
+      "✋ LEVANTAR LA MANO",
+      "🚶 CAMINAR EN EL AULA",
+      "⚽ PATIO",
+      "📚 BIBLIOTECA"
+     ],
+     "categorias": [
+      "PERSONA",
+      "NORMA",
+      "ESPACIO"
+     ]
     },
-    "e": "INSTITUCIÓN.",
-    "tiempo": 30,
-    "n": "recordar"
+    "r": {
+     "categorias": {
+      "👩‍🏫 MAESTRA": "PERSONA",
+      "🧹 PORTERO": "PERSONA",
+      "✋ LEVANTAR LA MANO": "NORMA",
+      "🚶 CAMINAR EN EL AULA": "NORMA",
+      "⚽ PATIO": "ESPACIO",
+      "📚 BIBLIOTECA": "ESPACIO"
+     }
+    },
+    "e": "MAESTRA Y PORTERO TRABAJAN; LEVANTAR LA MANO Y CAMINAR SON NORMAS; PATIO Y BIBLIOTECA SON ESPACIOS.",
+    "n": "aplicar"
    }
   ]
  },
@@ -896,59 +1358,75 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "LA ESCUELA ES UNA INSTITUCIÓN PORQUE…",
+    "p": "¿PARA QUÉ SIRVE LA ESCUELA?",
     "o": [
-     "CUMPLE UNA TAREA PARA TODOS",
-     "TIENE UN PATIO MUY GRANDE",
-     "ES UN EDIFICIO PINTADO"
+     "PARA APRENDER",
+     "PARA CURAR ENFERMOS",
+     "PARA APAGAR INCENDIOS"
     ],
     "r": {
-     "correcta": "CUMPLE UNA TAREA PARA TODOS"
+     "correcta": "PARA APRENDER"
     },
-    "e": "SIRVE PARA APRENDER.",
-    "n": "analizar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "short_answer",
-    "p": "¿PARA QUÉ VAMOS A LA ESCUELA?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "APRENDER",
-      "aprender",
-      "Aprender",
-      "PARA APRENDER",
-      "para aprender",
-      "Para aprender",
-      "JUGAR",
-      "jugar",
-      "Jugar",
-      "HACER AMIGOS",
-      "hacer amigos",
-      "Hacer amigos"
-     ]
-    },
-    "e": "PARA APRENDER.",
+    "e": "LA ESCUELA ES DONDE APRENDEMOS.",
     "n": "recordar"
    }
   ],
   [
    1,
    {
+    "t": "matching",
+    "p": "UNÍ CADA INSTITUCIÓN CON LO QUE HACE.",
+    "o": {
+     "izquierda": [
+      "🏫 ESCUELA",
+      "🏥 HOSPITAL"
+     ],
+     "derecha": [
+      "ENSEÑA",
+      "CUIDA LA SALUD"
+     ]
+    },
+    "r": {
+     "pares": {
+      "🏫 ESCUELA": "ENSEÑA",
+      "🏥 HOSPITAL": "CUIDA LA SALUD"
+     }
+    },
+    "e": "CADA INSTITUCIÓN TIENE SU TAREA.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
     "t": "multiple_choice",
-    "p": "¿QUIÉNES PUEDEN IR A LA ESCUELA?",
+    "p": "¿QUIÉNES TIENEN DERECHO A IR A LA ESCUELA?",
     "o": [
      "TODOS LOS CHICOS",
-     "SOLO ALGUNOS",
-     "NADIE"
+     "SOLO LOS MÁS GRANDES",
+     "SOLO LOS QUE SABEN LEER"
     ],
     "r": {
      "correcta": "TODOS LOS CHICOS"
     },
-    "e": "ES UN DERECHO.",
+    "e": "ES UN DERECHO DE TODOS.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "¿QUIÉN PREPARA EL ALMUERZO EN LA ESCUELA?",
+    "o": [
+     "LA COCINERA",
+     "LA MAESTRA",
+     "LA DIRECTORA"
+    ],
+    "r": {
+     "correcta": "LA COCINERA"
+    },
+    "e": "LA COCINERA COCINA.",
     "n": "recordar"
    }
   ],
@@ -956,148 +1434,126 @@
    2,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ HACE LA DIRECTORA?",
+    "p": "¿QUIÉN ENSEÑA A LEER?",
     "o": [
-     "ORGANIZA LA ESCUELA",
-     "COCINA EL ALMUERZO",
-     "VENDE GOLOSINAS"
+     "LA MAESTRA",
+     "EL PORTERO",
+     "LA COCINERA"
     ],
     "r": {
-     "correcta": "ORGANIZA LA ESCUELA"
+     "correcta": "LA MAESTRA"
     },
-    "e": "ORGANIZA.",
+    "e": "LA MAESTRA ENSEÑA.",
     "n": "recordar"
    }
   ],
   [
    2,
    {
-    "t": "short_answer",
-    "p": "¿QUIÉN PREPARA EL ALMUERZO?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "COCINERA",
-      "cocinera",
-      "Cocinera",
-      "LA COCINERA",
-      "la cocinera",
-      "La cocinera",
-      "COCINERO",
-      "cocinero",
-      "Cocinero",
-      "EL COCINERO",
-      "el cocinero",
-      "El cocinero"
-     ]
-    },
-    "e": "LA COCINERA.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   2,
-   {
     "t": "multiple_choice",
-    "p": "SOFI DICE QUE EL TRABAJO DEL PORTERO NO IMPORTA. ¿ESTÁ BIEN?",
+    "p": "TOMI DICE QUE SOLO LA MAESTRA ES IMPORTANTE. ¿QUÉ LE DIRÍAS?",
     "o": [
-     "NO: TODOS SON IMPORTANTES",
-     "SÍ: NO IMPORTA",
-     "SÍ: NO ENSEÑA"
+     "QUE TODOS LOS TRABAJOS SON IMPORTANTES",
+     "QUE TIENE RAZÓN",
+     "QUE NADIE ES IMPORTANTE"
     ],
     "r": {
-     "correcta": "NO: TODOS SON IMPORTANTES"
+     "correcta": "QUE TODOS LOS TRABAJOS SON IMPORTANTES"
     },
-    "e": "SIN ÉL LA ESCUELA ESTARÍA SUCIA.",
+    "e": "LA ESCUELA NECESITA A CADA UNO.",
     "n": "error"
    }
   ],
   [
    3,
    {
-    "t": "multiple_choice",
-    "p": "¿PARA QUÉ SIRVEN LAS NORMAS?",
-    "o": [
-     "PARA CUIDARNOS",
-     "PARA ABURRIRNOS",
-     "PARA NADA"
-    ],
-    "r": {
-     "correcta": "PARA CUIDARNOS"
-    },
-    "e": "ASÍ ESTAMOS BIEN TODOS.",
-    "n": "analizar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "¿CUÁL ES UNA NORMA DEL AULA?",
-    "o": [
-     "ESPERAR MI TURNO",
-     "GRITAR FUERTE",
-     "TIRAR PAPELES"
-    ],
-    "r": {
-     "correcta": "ESPERAR MI TURNO"
-    },
-    "e": "ESPERAMOS EL TURNO.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "SI TODOS GRITAN A LA VEZ…",
-    "o": [
-     "NADIE ESCUCHA",
-     "TODOS ENTIENDEN",
-     "APRENDEMOS MÁS"
-    ],
-    "r": {
-     "correcta": "NADIE ESCUCHA"
-    },
-    "e": "POR ESO LEVANTAMOS LA MANO.",
-    "n": "analizar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "multiple_choice",
-    "p": "¿DÓNDE ALMORZAMOS?",
-    "o": [
-     "COMEDOR",
-     "BIBLIOTECA",
-     "BAÑO"
-    ],
-    "r": {
-     "correcta": "COMEDOR"
-    },
-    "e": "EN EL COMEDOR.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "ordering",
-    "p": "ORDENÁ: PRIMERO EL AULA, DESPUÉS EL RECREO, AL FINAL LA SALIDA.",
-    "o": [
-     "SALIDA",
-     "AULA",
-     "PATIO"
-    ],
-    "r": {
-     "orden": [
-      "AULA",
-      "PATIO",
-      "SALIDA"
+    "t": "classify",
+    "p": "¿CUMPLE LA NORMA O NO?",
+    "o": {
+     "elementos": [
+      "✋ LEVANTA LA MANO",
+      "🤝 COMPARTE",
+      "🗣️ GRITA",
+      "🏃 CORRE EN EL AULA"
+     ],
+     "categorias": [
+      "CUMPLE",
+      "NO CUMPLE"
      ]
     },
-    "e": "UN DÍA DE ESCUELA.",
+    "r": {
+     "categorias": {
+      "✋ LEVANTA LA MANO": "CUMPLE",
+      "🤝 COMPARTE": "CUMPLE",
+      "🗣️ GRITA": "NO CUMPLE",
+      "🏃 CORRE EN EL AULA": "NO CUMPLE"
+     }
+    },
+    "e": "LEVANTAR LA MANO Y COMPARTIR CUMPLEN.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "¿POR QUÉ NO CORREMOS EN EL AULA?",
+    "o": [
+     "PARA NO GOLPEARNOS",
+     "PORQUE ES DIVERTIDO",
+     "PARA LLEGAR TARDE"
+    ],
+    "r": {
+     "correcta": "PARA NO GOLPEARNOS"
+    },
+    "e": "LA NORMA NOS CUIDA.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ: PARA HABLAR EN CLASE, LEVANTAMOS LA ___.",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "MANO",
+       "mano",
+       "Mano"
+      ]
+     ]
+    },
+    "e": "LEVANTAMOS LA MANO.",
+    "n": "recordar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "matching",
+    "p": "UNÍ CADA ESPACIO CON SU USO.",
+    "o": {
+     "izquierda": [
+      "⚽ PATIO",
+      "📚 BIBLIOTECA",
+      "🍲 COMEDOR"
+     ],
+     "derecha": [
+      "JUGAMOS",
+      "LEEMOS",
+      "ALMORZAMOS"
+     ]
+    },
+    "r": {
+     "pares": {
+      "⚽ PATIO": "JUGAMOS",
+      "📚 BIBLIOTECA": "LEEMOS",
+      "🍲 COMEDOR": "ALMORZAMOS"
+     }
+    },
+    "e": "CADA ESPACIO TIENE SU USO.",
     "n": "aplicar"
    }
   ],
@@ -1105,41 +1561,59 @@
    4,
    {
     "t": "multiple_choice",
-    "p": "TOMI GRITA EN LA BIBLIOTECA. ¿QUÉ PASA?",
+    "p": "¿DÓNDE SALTÁS LA SOGA EN EL RECREO?",
     "o": [
-     "MOLESTA A LOS QUE LEEN",
-     "ESTÁ BIEN",
-     "LEE MEJOR"
+     "EN EL PATIO",
+     "EN LA BIBLIOTECA",
+     "EN LA DIRECCIÓN"
     ],
     "r": {
-     "correcta": "MOLESTA A LOS QUE LEEN"
+     "correcta": "EN EL PATIO"
     },
-    "e": "EN LA BIBLIOTECA SE HABLA BAJITO.",
-    "n": "error"
+    "e": "EN EL PATIO JUGAMOS.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "¿QUÉ ES UN PLANO?",
+    "o": [
+     "UN DIBUJO DE UN LUGAR VISTO DESDE ARRIBA",
+     "UNA FOTO DE MI FAMILIA",
+     "UNA NORMA DEL AULA"
+    ],
+    "r": {
+     "correcta": "UN DIBUJO DE UN LUGAR VISTO DESDE ARRIBA"
+    },
+    "e": "EL PLANO SE VE DESDE ARRIBA.",
+    "n": "recordar"
    }
   ],
   [
    4,
    {
     "t": "short_answer",
-    "p": "¿DÓNDE SALTÁS LA SOGA?",
+    "p": "QUERÉS LEER UN CUENTO. ¿A QUÉ ESPACIO DE LA ESCUELA VAS?",
     "o": {},
     "r": {
      "acepta": [
-      "PATIO",
-      "patio",
-      "Patio",
-      "EN EL PATIO",
-      "en el patio",
-      "En el patio",
-      "EL PATIO",
-      "el patio",
-      "El patio"
+      "BIBLIOTECA",
+      "biblioteca",
+      "Biblioteca",
+      "LA BIBLIOTECA",
+      "la biblioteca",
+      "La biblioteca",
+      "A LA BIBLIOTECA",
+      "a la biblioteca",
+      "A la biblioteca"
      ]
     },
-    "e": "EN EL PATIO.",
+    "e": "A LA BIBLIOTECA.",
     "n": "aplicar"
    }
   ]
- ]
+ ],
+ "actualizar_preguntas": true
 }

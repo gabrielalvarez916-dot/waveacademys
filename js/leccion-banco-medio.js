@@ -1508,6 +1508,98 @@
       return { cons: 'EL ÁLBUM DE TOMI ESTÁ DESORDENADO. ¿QUÉ FOTO ESTÁ MAL UBICADA (VA DESPUÉS)?', html: albumD(ord), ops: [0, 1, 2, 3].map(function (k) { return VIDAF[k][1]; }), ok: VIDAF[malk][1], ayuda: 'PENSÁ QUÉ PASÓ PRIMERO: NACER, CAMINAR, EL JARDÍN Y PRIMER GRADO.', bien: '¡SÍ! ' + VIDAF[malk][1] + ' VA DESPUÉS.' }; });
   } };
 
+  // ============ MI ESCUELA ES UNA INSTITUCIÓN (Sociales 1, misión 2): para qué vamos, los trabajos, sin ese trabajo, las normas del aula, sin normas, el plano y los espacios ============
+  var PARA = [['APRENDER', '📖', 'APRENDEMOS A LEER, A ESCRIBIR Y A CONTAR', ['SOFI APRENDE A SUMAR', 'TOMI LEE SU PRIMER CUENTO', 'ANA ESCRIBE SU NOMBRE']], ['JUGAR', '⚽', 'EN EL RECREO JUGAMOS Y NOS DIVERTIMOS', ['LUCAS SALTA LA SOGA EN EL RECREO', 'EMA JUEGA A LA MANCHA']], ['HACER AMIGOS', '🤝', 'CONOCEMOS COMPAÑEROS Y COMPARTIMOS', ['JUAN CONOCE A UN COMPAÑERO NUEVO', 'SOFI COMPARTE SUS LÁPICES CON ANA']], ['CUIDARNOS', '🍎', 'NOS DAN DE COMER Y NOS CUIDAN', ['TOMI ALMUERZA EN EL COMEDOR', 'LA MAESTRA CURA LA RODILLA DE LUCAS']]];
+  M.escuela_para = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🏫</div><p class="md-big">MI ESCUELA</p>', txt: 'TODOS LOS CHICOS TIENEN DERECHO A IR A LA ESCUELA. ¿PARA QUÉ VAMOS?' }];
+      PARA.forEach(function (q, k) { P.push({ vis: fila(PARA.slice(0, k + 1).map(function (x, j) { return ficha(x[1], x[0], j === k ? 'on' : ''); }).join('')) + card(q[1] + ' ' + q[2]), txt: 'VAMOS PARA <b>' + q[0] + '</b>: ' + q[2] + '.' }); });
+      return P; });
+  } };
+  M.escuela_para_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, L = []; PARA.forEach(function (q) { q[3].forEach(function (s) { L.push([s, q]); }); });
+    elegir(el, api, function () { var s = L[N.rot(L.length, u)]; return { cons: s[0] + '. ¿PARA QUÉ VINO A LA ESCUELA EN ESE MOMENTO?', html: '<div class="md-emo">' + s[1][1] + '</div>', ops: PARA.map(function (q) { return q[0]; }), ok: s[1][0], ayuda: 'PENSÁ: ¿ESTÁ APRENDIENDO, JUGANDO, HACIENDO AMIGOS O LO ESTÁN CUIDANDO?', bien: '¡SÍ! PARA ' + s[1][0] + '.' }; });
+  } };
+
+  // quién trabaja en la escuela y qué hace
+  var TRAB = [['LA MAESTRA', '👩‍🏫', 'ENSEÑA A LEER, ESCRIBIR Y CONTAR', '📚', 'NO APRENDERÍAMOS COSAS NUEVAS'], ['LA DIRECTORA', '👩‍💼', 'ORGANIZA LA ESCUELA Y HABLA CON LAS FAMILIAS', '🗂️', 'NADIE ORGANIZARÍA LOS HORARIOS NI LOS ACTOS'], ['EL PORTERO', '🧹', 'LIMPIA Y ABRE LA PUERTA DE LA ESCUELA', '🔑', 'LA ESCUELA ESTARÍA SUCIA Y CERRADA'], ['LA COCINERA', '👩‍🍳', 'PREPARA EL ALMUERZO Y LA MERIENDA', '🍲', 'NO TENDRÍAMOS LA COMIDA'], ['LA BIBLIOTECARIA', '📖', 'CUIDA LOS LIBROS Y LOS PRESTA', '📕', 'LOS LIBROS SE PERDERÍAN Y NADIE LOS PRESTARÍA'], ['EL PROFE DE EDUCACIÓN FÍSICA', '🏃', 'ENSEÑA JUEGOS Y DEPORTES', '⚽', 'NO APRENDERÍAMOS A MOVERNOS Y JUGAR EN EQUIPO']];
+  M.trabajos_escuela = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('t', 'Trabaja', TRAB.map(function (t, i) { return [i, t[0].replace(/^(LA|EL) /, '')]; }), 0), function (o) { var t = TRAB[+(o.t || 0)] || TRAB[0];
+      return [{ vis: '<div class="md-emo">' + t[1] + '</div><p class="md-big">' + t[0] + '</p>', txt: 'EN LA ESCUELA TRABAJAN MUCHAS PERSONAS. MIRAMOS A ' + t[0] + '.' },
+        { vis: '<div class="md-emo">' + t[1] + ' ' + t[3] + '</div>' + card('🛠️ ' + t[2]), txt: '¿QUÉ HACE? ' + t[2] + '.' },
+        { vis: '<div class="md-emo">' + t[1] + '</div>' + card('💰 RECIBE UN SUELDO POR SU TRABAJO'), txt: 'ESE ES SU <b>TRABAJO</b>: LO HACE PARA AYUDAR A TODOS Y COBRA UN SUELDO POR ESO.' },
+        { vis: fila(TRAB.map(function (x) { return ficha(x[1], x[0].replace(/^(LA|EL) /, ''), x === t ? 'on' : ''); }).join('')), txt: 'CADA PERSONA HACE UN TRABAJO DISTINTO Y JUNTOS HACEN QUE LA ESCUELA FUNCIONE.' }]; });
+  } };
+  M.trabajos_escuela_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var t = TRAB[N.rot(TRAB.length, u)]; return { cons: '¿QUIÉN ' + t[2] + '?', html: '<div class="md-emo">' + t[3] + '</div>', ops: mezclar([t].concat(mezclar(TRAB.filter(function (x) { return x !== t; })).slice(0, 2))).map(function (x) { return x[1] + ' ' + x[0]; }), ok: t[1] + ' ' + t[0], ayuda: 'PENSÁ EN QUÉ HACE CADA PERSONA DE LA ESCUELA.', bien: '¡SÍ! ' + t[0] + '.' }; });
+  } };
+
+  // si faltara ese trabajo: todos son importantes
+  M.sin_trabajo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('t', 'Si falta', TRAB.map(function (t, i) { return [i, t[0].replace(/^(LA|EL) /, '')]; }), 3), function (o) { var t = TRAB[+(o.t || 0)] || TRAB[3];
+      return [{ vis: '<div class="md-emo">' + t[1] + ' ' + t[3] + '</div>' + card('✅ ' + t[2]), txt: 'TODOS LOS DÍAS ' + t[0] + ' ' + t[2] + '.' },
+        { vis: '<div class="md-emo md-gris">' + t[1] + ' ' + t[3] + '</div>' + card('❓ ¿Y SI UN DÍA NADIE HICIERA ESE TRABAJO?'), txt: 'IMAGINAMOS: ¿QUÉ PASARÍA SI NADIE HICIERA ESE TRABAJO?' },
+        { vis: card('😟 ' + t[4], 'mal'), txt: t[4] + '.' },
+        { vis: fila(TRAB.map(function (x) { return ficha(x[1], '💚'); }).join('')), txt: 'POR ESO <b>TODOS LOS TRABAJOS SON IMPORTANTES</b>: LA ESCUELA NECESITA A CADA UNO.' }]; });
+  } };
+  M.sin_trabajo_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var t = TRAB[N.rot(TRAB.length, u)]; return { cons: 'SI UN DÍA NADIE HICIERA EL TRABAJO DE ' + t[0] + ' ' + t[1] + ', ¿QUÉ PASARÍA?', html: '<div class="md-emo">' + t[1] + '</div>', ops: mezclar([t].concat(mezclar(TRAB.filter(function (x) { return x !== t; })).slice(0, 2))).map(function (x) { return x[4]; }), ok: t[4], ayuda: 'PRIMERO PENSÁ QUÉ HACE ' + t[0] + '.', bien: '¡SÍ! POR ESO SU TRABAJO ES IMPORTANTE.' }; });
+  } };
+
+  // las normas del aula: problema, norma y para qué sirve
+  var NAULA = [['TODOS HABLAN A LA VEZ', '🗣️', 'LEVANTAMOS LA MANO PARA HABLAR', '✋', 'ASÍ NOS ESCUCHAMOS TODOS'], ['CHICOS CORREN EN EL AULA', '🏃', 'EN EL AULA CAMINAMOS', '🚶', 'ASÍ NADIE SE GOLPEA NI SE CAE'], ['UNO SE QUEDA CON TODOS LOS LÁPICES', '🖍️', 'COMPARTIMOS LOS MATERIALES', '🤝', 'ASÍ TODOS PUEDEN DIBUJAR'], ['EL PISO ESTÁ LLENO DE PAPELES', '🧻', 'CADA UNO ORDENA SU LUGAR', '🗑️', 'ASÍ EL AULA QUEDA LIMPIA']];
+  M.normas_aula = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('n', 'Problema', NAULA.map(function (q, i) { return [i, q[0]]; }), 0), function (o) { var q = NAULA[+(o.n || 0)] || NAULA[0];
+      return [{ vis: '<div class="md-emo">' + q[1] + '</div>' + card('😟 ' + q[0], 'mal'), txt: 'EN EL AULA HAY UN PROBLEMA: ' + q[0] + '.' },
+        { vis: '<div class="md-emo">' + q[3] + '</div>' + card('📋 NORMA: ' + q[2]), txt: 'PARA RESOLVERLO TENEMOS UNA <b>NORMA</b>: ' + q[2] + '.' },
+        { vis: '<div class="md-emo">' + q[3] + '</div>' + card('💚 ' + q[4]), txt: '¿PARA QUÉ SIRVE? ' + q[4] + '. LAS NORMAS NOS <b>CUIDAN</b> A TODOS.' },
+        { vis: '<div class="md-cartel-n">' + NAULA.map(function (x) { return '<p>' + x[3] + ' ' + x[2] + '</p>'; }).join('') + '</div>', txt: 'LAS NORMAS DEL AULA LAS ESCRIBIMOS EN UN CARTEL PARA RECORDARLAS Y CUMPLIRLAS.' }]; });
+  } };
+  M.normas_aula_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = NAULA[N.rot(NAULA.length, u)]; return { cons: 'EN EL AULA: ' + q[0] + ' ' + q[1] + '. ¿QUÉ NORMA NOS AYUDA?', ops: mezclar(NAULA.map(function (x) { return x[2]; })).slice(0, 4), ok: q[2], ayuda: 'BUSCÁ LA NORMA QUE ARREGLA ESE PROBLEMA.', bien: '¡SÍ! ' + q[4] + '.' }; });
+  } };
+
+  // sin normas, ¿qué pasa? cumple o no cumple
+  var CUMP = [['LEVANTA LA MANO PARA HABLAR', 0], ['ESPERA SU TURNO EN LA FILA', 0], ['CAMINA DESPACIO EN EL AULA', 0], ['GUARDA LOS MATERIALES', 0], ['GRITA PARA QUE LO ESCUCHEN', 1], ['CORRE ENTRE LOS BANCOS', 1], ['TIRA PAPELES AL PISO', 1], ['SE LLEVA LOS LÁPICES DE TODOS', 1]];
+  function aulaD(con) { var s = rc(0, 0, 380, 190, '#FFF8E1') + rc(20, 20, 140, 60, '#2E7D32', C.osc, 3) + tx(90, 56, con ? 'HOY: CUENTOS' : '¿?', { a: 'middle', s: 13, w: 900, c: '#fff' });
+    if (con) s += em(70, 140, '🙋', 40) + em(150, 140, '🧒', 40) + em(230, 140, '👧', 40) + em(310, 140, '👦', 40) + em(300, 50, '👩‍🏫', 44) + em(250, 50, '💬', 26);
+    else s += em(70, 140, '🗣️', 40) + em(150, 120, '🏃', 40) + em(230, 150, '😣', 40) + em(310, 130, '🗣️', 40) + em(300, 50, '👩‍🏫', 44) + em(250, 50, '❓', 26) + em(190, 175, '🧻', 22) + em(100, 178, '🧻', 22);
+    return S(380, 190, s); }
+  M.sin_normas = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { return [
+      { vis: aulaD(false), txt: 'IMAGINAMOS UN AULA <b>SIN NORMAS</b>: TODOS GRITAN, CORREN Y TIRAN PAPELES.' },
+      { vis: aulaD(false) + card('😣 NADIE ESCUCHA, ALGUIEN SE GOLPEA Y EL AULA ESTÁ SUCIA', 'mal'), txt: '¿QUÉ PASA? LA MAESTRA NO PUEDE ENSEÑAR Y ALGUIEN SE LASTIMA.' },
+      { vis: aulaD(true), txt: 'AHORA EL AULA <b>CON NORMAS</b>: LEVANTAN LA MANO, ESCUCHAN Y CAMINAN.' },
+      { vis: aulaD(true) + card('😊 TODOS APRENDEN Y ESTÁN BIEN'), txt: 'CUANDO <b>CUMPLIMOS</b> LAS NORMAS, TODOS ESTAMOS BIEN Y PODEMOS APRENDER.' }]; });
+  } };
+  M.sin_normas_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(CUMP.filter(function (x) { return !x[1]; })).slice(0, 3).concat(mezclar(CUMP.filter(function (x) { return x[1]; })).slice(0, 3)); return { tit: '¿CUMPLE LA NORMA O NO?', cajas: ['✅ CUMPLE', '❌ NO CUMPLE'], items: mezclar(it).map(function (x, i) { return { v: 'k' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+
+  // el plano de la escuela y sus espacios
+  var ESPS = [['AULA', '✏️', 20, 20, 130, 80, 'APRENDEMOS', 'ESCRIBIR EN EL CUADERNO'], ['BIBLIOTECA', '📚', 160, 20, 110, 80, 'LEEMOS Y PEDIMOS LIBROS', 'BUSCAR UN CUENTO'], ['DIRECCIÓN', '🗂️', 280, 20, 100, 80, 'TRABAJA LA DIRECTORA', 'LLEVAR UNA NOTA A LA DIRECTORA'], ['PATIO', '⚽', 20, 110, 220, 100, 'JUGAMOS EN EL RECREO', 'SALTAR LA SOGA'], ['COMEDOR', '🍲', 250, 110, 130, 50, 'ALMORZAMOS', 'ALMORZAR'], ['BAÑOS', '🚻', 250, 165, 130, 45, 'NOS LAVAMOS LAS MANOS', 'LAVARSE LAS MANOS']];
+  function planoEsc(k, tap, todo) { var s = rc(0, 0, 400, 230, '#ECEFF1') + rc(10, 10, 380, 210, '#fff', C.osc, 3);
+    ESPS.forEach(function (e, i) { if (!tap && !todo && k != null && i > k) return; var on = k === i, g = rc(e[2], e[3], e[4], e[5], on ? '#FFE082' : (e[0] === 'PATIO' ? '#C8E6C9' : '#E0F2F1'), C.osc, 2) + em(e[2] + e[4] / 2, e[3] + e[5] / 2 - 6, e[1], e[5] < 60 ? 18 : 26) + tx(e[2] + e[4] / 2, e[3] + e[5] - 6, e[0], { a: 'middle', s: 11, w: 900 });
+      s += tap ? '<g data-t="' + e[0] + '" class="nat-tap">' + g + '</g>' : g; });
+    return S(400, 230, s); }
+  M.plano_escuela = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: planoEsc(-1), txt: 'ESTE ES EL <b>PLANO</b> DE UNA ESCUELA: LA DIBUJAMOS VISTA DESDE ARRIBA, COMO LA VE UN PÁJARO.' }];
+      ESPS.forEach(function (e, k) { P.push({ vis: planoEsc(k), txt: e[1] + (e[0] === 'BAÑOS' ? ' LOS' : ' EL') + ' <b>' + e[0] + '</b>' + (e[0] === 'BAÑOS' ? ': SON LOS ESPACIOS DONDE ' : ': ES EL ESPACIO DONDE ') + e[6] + '.' }); });
+      return P; });
+  } };
+  M.plano_escuela_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    tocar(el, api, function () { var e = ESPS[N.rot(ESPS.length, u)]; return { cons: 'TOCÁ EN EL PLANO: <b>' + e[0] + '</b>.', svg: planoEsc(null, true), ok: e[0], ayuda: 'LEÉ LOS NOMBRES DE CADA ESPACIO Y MIRÁ LOS DIBUJITOS.', bien: '¡SÍ! AHÍ ESTÁ ' + (e[0] === 'BAÑOS' ? 'LOS BAÑOS' : 'EL ' + e[0]) + '.' }; });
+  } };
+
+  // para qué sirve cada espacio: ¿a dónde vamos?
+  M.espacio_uso = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('e', 'Quiero', ESPS.map(function (e, i) { return [i, e[7]]; }), 3), function (o) { var k = +(o.e || 0), e = ESPS[k] || ESPS[3];
+      return [{ vis: '<div class="md-emo">🧒💭</div>' + card('QUIERO ' + e[7]), txt: 'TOMI QUIERE ' + e[7] + '. ¿A QUÉ ESPACIO TIENE QUE IR?' },
+        { vis: planoEsc(k, false, true), txt: 'BUSCAMOS EN EL PLANO EL LUGAR QUE SIRVE PARA ESO.' },
+        { vis: planoEsc(k, false, true) + card(e[1] + ' ' + e[0] + ': ' + e[6]), txt: 'VA ' + (e[0] === 'BAÑOS' ? 'A LOS BAÑOS' : 'AL ' + e[0]) + ', PORQUE AHÍ ' + e[6] + '. CADA ESPACIO TIENE UN <b>USO</b>.' }]; });
+  } };
+  M.espacio_uso_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var e = ESPS[N.rot(ESPS.length, u)]; return { cons: 'QUERÉS ' + e[7] + '. ¿A DÓNDE VAS?', ops: mezclar([e].concat(mezclar(ESPS.filter(function (x) { return x !== e; })).slice(0, 2))).map(function (x) { return x[1] + ' ' + x[0]; }), ok: e[1] + ' ' + e[0], ayuda: 'PENSÁ PARA QUÉ SIRVE CADA ESPACIO.', bien: '¡SÍ! ' + e[0] + ': ' + e[6] + '.' }; });
+  } };
+
   var DIAS = ['LUNES', 'MARTES', 'MIÉRCOLES', 'JUEVES', 'VIERNES', 'SÁBADO', 'DOMINGO'];
   var MOM = [['🌅', 'MAÑANA', 'ME LEVANTO, DESAYUNO Y VOY A LA ESCUELA'], ['☀️', 'TARDE', 'ALMUERZO, JUEGO Y HAGO LA TAREA'], ['🌙', 'NOCHE', 'CENO, ME BAÑO Y ME VOY A DORMIR']];
   M.tiempo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
@@ -1526,7 +1618,7 @@
     escena(el, '', function () { var cal = function (n) { return '<div class="md-calle">' + INST.map(function (q, k) { return '<div class="' + (k < n ? (k === n - 1 ? 'on' : 'ya') : '') + '"><i>' + q[0] + '</i><b>' + q[1] + '</b></div>'; }).join('') + '</div>'; };
       return [{ vis: cal(0), txt: 'LAS <b>INSTITUCIONES</b> SON LUGARES ORGANIZADOS DONDE TRABAJAN PERSONAS PARA RESOLVER NECESIDADES DE TODOS.' }].concat(INST.map(function (q, k) { return { vis: cal(k + 1), txt: '<b>' + q[1] + '</b>: ' + q[2] + '. TRABAJAN ' + q[3] + '.' }; })); });
   } };
-  M.instituciones_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}; elegir(el, api, function () { var s = SIT[N.rot(SIT.length, u)], ok = INST[s[1]]; return { cons: '<b>' + s[0] + '</b>. ¿A QUÉ INSTITUCIÓN RECURRIMOS?', ops: mezclar([ok].concat(mezclar(INST.filter(function (x) { return x !== ok; })).slice(0, 2))).map(function (x) { return x[0] + ' ' + x[1]; }), ok: ok[0] + ' ' + ok[1], bien: '¡SÍ! ' + ok[1] + ': ' + ok[2].toLowerCase() + '.' }; }); } };
+  M.instituciones_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}; elegir(el, api, function () { var s = SIT[N.rot(SIT.length, u)], ok = INST[s[1]]; return { cons: '<b>' + s[0] + '</b>. ¿A QUÉ INSTITUCIÓN RECURRIMOS?', ops: mezclar([ok].concat(mezclar(INST.filter(function (x) { return x !== ok; })).slice(0, 2))).map(function (x) { return x[0] + ' ' + x[1]; }), ok: ok[0] + ' ' + ok[1], bien: '¡SÍ! ' + ok[1] + ': ' + (p.may ? ok[2] : ok[2].toLowerCase()) + '.' }; }); } };
 
   // ================================================== INGLÉS ==================================================
   var VOC = { numbers: [['1', 'one', 'uno'], ['2', 'two', 'dos'], ['3', 'three', 'tres'], ['4', 'four', 'cuatro'], ['5', 'five', 'cinco'], ['6', 'six', 'seis'], ['7', 'seven', 'siete'], ['8', 'eight', 'ocho'], ['9', 'nine', 'nueve'], ['10', 'ten', 'diez']],
@@ -1731,6 +1823,7 @@
     '.md-card.mal{border-color:#E57373;background:#FFEBEE}',
     '.md-rep{border-collapse:collapse;margin:6px auto;font-weight:800;font-size:15px}.md-rep th,.md-rep td{border:2px solid #0B3B3C;padding:6px 10px;text-align:left}.md-rep th{background:#E0F2F1}',
     '.md-album{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.md-album span{display:flex;flex-direction:column;align-items:center;width:84px;padding:8px 4px;background:#fff;border:3px solid #0B3B3C;border-radius:6px;font-size:34px;box-shadow:2px 2px 0 #0B3B3C}.md-album b{font-size:11px;text-align:center;margin-top:4px}',
+    '.md-gris{filter:grayscale(1);opacity:.45}.md-cartel-n{background:#FFFDE7;border:3px solid #0B3B3C;border-radius:8px;padding:8px 14px;max-width:340px;margin:6px auto;font-weight:900;font-size:15px}.md-cartel-n p{margin:6px 0}',
     '.md-mat{display:inline-block;padding:6px 12px;border-radius:10px;border:2px solid #9dbdb9;font-weight:900;font-size:.9rem;color:#253638}',
     '.md-lupa2{display:flex;align-items:center;justify-content:center;gap:6px}.md-lupa2 svg{width:62%;max-width:260px}.md-chico{font-size:2rem}.md-plato{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:8px auto;width:min(300px,100%);min-height:150px;padding:18px;border-radius:50%;background:radial-gradient(circle,#fff 55%,#E0F2F1 56%,#fff 70%);border:4px solid #9dbdb9}.md-plato span{display:flex;flex-direction:column;align-items:center}.md-plato i{font-style:normal;font-size:2.2rem}.md-plato b{font-size:.8rem}.md-plato small{font-size:.65rem;font-weight:900;padding:1px 5px;border-radius:8px}.md-plato small.pla{background:#C8E6C9}.md-plato small.ani{background:#FFCCBC}.md-plato em{font-style:normal;font-size:2.4rem;opacity:.35}',
     '.md-aros{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:6px 0}.md-aros>div{flex:1 1 120px;max-width:200px;min-height:110px;padding:8px;border:3px dashed #9dbdb9;border-radius:50px;display:flex;flex-wrap:wrap;gap:4px;justify-content:center;align-content:flex-start}.md-aros>div.on{border-style:solid;border-color:#087E83;background:#F3FBF7}.md-aros h4{width:100%;margin:0 0 4px;text-align:center;font-size:.85rem}.md-aros .md-f{min-width:0;padding:4px 6px}.md-aros .md-f i{font-size:1.6rem}.md-aros .md-f b{font-size:.7rem}',

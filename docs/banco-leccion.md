@@ -310,6 +310,14 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Sociales | `casa_materiales` / `casa_materiales_x` | Casa que se arma por partes (paredes, techo, puerta, ventanas) con su material y textura. Práctica: de qué es cada parte. |
 | Sociales | `mi_historia` / `mi_historia_x` | Línea de vida: nací, caminar, jardín, primer grado. Práctica: ordenar la historia. |
 | Sociales | `album` / `album_x` | Pasos para armar el álbum y álbum terminado. Práctica: qué foto está mal ubicada. |
+| Sociales | `escuela_para` / `escuela_para_x` | Para qué vamos a la escuela: aprender, jugar, hacer amigos y que nos cuiden. Práctica: para qué fue cada chico. |
+| Sociales | `trabajos_escuela` / `trabajos_escuela_x` | Quién trabaja en la escuela, qué hace y que cobra un sueldo. Práctica: quién hace cada tarea. |
+| Sociales | `sin_trabajo` / `sin_trabajo_x` | Qué pasaría si nadie hiciera ese trabajo: todos son importantes. Práctica: elegir la consecuencia. |
+| Sociales | `normas_aula` / `normas_aula_x` | Problema del aula, la norma que lo resuelve y para qué sirve; cartel de normas. Práctica: qué norma ayuda. Todo en mayúscula (1.º). |
+| Sociales | `sin_normas` / `sin_normas_x` | Aula sin normas y con normas. Práctica: clasificar cumple / no cumple. |
+| Sociales | `plano_escuela` / `plano_escuela_x` | Plano de la escuela visto desde arriba que se arma espacio por espacio. Práctica: tocar el espacio en el plano. |
+| Sociales | `espacio_uso` / `espacio_uso_x` | Lo que quiero hacer, lo busco en el plano y el uso del espacio. Práctica: a dónde voy. |
+| Sociales | `instituciones` (agregado) | con `may: true`, la práctica no pasa a minúscula |
 | Inglés | `vocab` / `vocab_x` | `tema`: numbers, colours, family, body, animals, food, clothes, house, weather, feelings, places, jobs; práctica `modo`: escuchar, leer. Con audio 🔊 |
 | Inglés | `rutina` / `rutina_x` | daily routine con reloj (o'clock) |
 | Inglés | `frase_en` / `frase_en_x` | quién + qué hace + el resto |
