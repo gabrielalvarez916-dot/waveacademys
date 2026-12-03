@@ -1600,6 +1600,126 @@
     elegir(el, api, function () { var e = ESPS[N.rot(ESPS.length, u)]; return { cons: 'QUERÉS ' + e[7] + '. ¿A DÓNDE VAS?', ops: mezclar([e].concat(mezclar(ESPS.filter(function (x) { return x !== e; })).slice(0, 2))).map(function (x) { return x[1] + ' ' + x[0]; }), ok: e[1] + ' ' + e[0], ayuda: 'PENSÁ PARA QUÉ SIRVE CADA ESPACIO.', bien: '¡SÍ! ' + e[0] + ': ' + e[6] + '.' }; });
   } };
 
+  // ============ MI BARRIO Y SUS LUGARES (Sociales 1, misión 3): el barrio, el recorrido, la manzana, el croquis, la plaza, lugares de encuentro, el monumento y la placa ============
+  var BLUG = [['CASAS', '🏠', 'DONDE VIVEN LAS FAMILIAS', 'PARA QUE VIVAN LAS FAMILIAS'], ['NEGOCIOS', '🏪', 'DONDE COMPRAMOS LO QUE NECESITAMOS', 'PARA COMPRAR LO QUE NECESITAMOS'], ['PLAZA', '🌳', 'DONDE JUGAMOS Y NOS ENCONTRAMOS', 'PARA JUGAR Y ENCONTRARNOS'], ['ESCUELA', '🏫', 'DONDE APRENDEMOS', 'PARA APRENDER'], ['ÁRBOLES', '🌲', 'QUE DAN SOMBRA EN LA VEREDA', 'PARA DAR SOMBRA EN LA VEREDA']];
+  function calleB(k) { var s = rc(0, 0, 400, 200, '#E3F2FD') + rc(0, 140, 400, 16, '#BDBDBD') + rc(0, 156, 400, 44, '#616161'); for (var i = 0; i < 8; i++) s += rc(10 + i * 52, 176, 26, 4, '#fff');
+    var pos = [[['🏠', 40], ['🏠', 300]], [['🏪', 100], ['🏪', 360]], [['🌳', 160], ['🌳', 200]], [['🏫', 250]], [['🌲', 70], ['🌲', 330]]];
+    pos.forEach(function (ps, j) { if (k != null && j > k) return; ps.forEach(function (q) { s += em(q[1], j === 4 ? 128 : 105, q[0], j === 4 ? 26 : 50); }); });
+    return S(400, 200, s); }
+  M.barrio = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: calleB(-1), txt: 'UN <b>BARRIO</b> ES UNA PARTE DE LA CIUDAD O DEL PUEBLO. MIRAMOS UNA CALLE DE UN BARRIO.' }];
+      BLUG.forEach(function (b, k) { P.push({ vis: calleB(k), txt: b[1] + ' HAY <b>' + b[0] + '</b>, ' + b[2] + '.' }); });
+      return P; });
+  } };
+  M.barrio_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var b = BLUG[N.rot(BLUG.length, u)]; return { cons: '¿QUÉ LUGAR DEL BARRIO SIRVE ' + b[3] + '?', html: '<div class="md-emo">🏘️</div>', ops: mezclar([b].concat(mezclar(BLUG.filter(function (x) { return x !== b; })).slice(0, 2))).map(function (x) { return x[1] + ' ' + x[0]; }), ok: b[1] + ' ' + b[0], ayuda: 'PENSÁ PARA QUÉ SIRVE CADA LUGAR DEL BARRIO.', bien: '¡SÍ! ' + b[0] + ': ' + b[2] + '.' }; });
+  } };
+
+  // el recorrido: miramos, escuchamos y anotamos
+  var SENTB = [['👀', 'MIRAMOS', 'CASAS, NEGOCIOS, ÁRBOLES Y CARTELES'], ['👂', 'ESCUCHAMOS', 'AUTOS, PÁJAROS Y GENTE QUE CHARLA'], ['📝', 'ANOTAMOS', 'CUÁNTOS HAY DE CADA COSA']];
+  function regB(c) { return '<table class="md-rep"><tr><th>LUGAR</th><th>¿CUÁNTOS?</th></tr>' + [['🏠 CASAS', c[0]], ['🏪 NEGOCIOS', c[1]], ['🌲 ÁRBOLES', c[2]]].map(function (r) { return '<tr><td>' + r[0] + '</td><td>' + r[1] + '</td></tr>'; }).join('') + '</table>'; }
+  M.recorrido = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('c', 'Cuadra de', [[0, 'SOFI'], [1, 'TOMI']], 0), function (o) { var c = +(o.c || 0) ? [4, 3, 6] : [6, 2, 3];
+      return [{ vis: '<div class="md-emo">👩‍🏫🧒🧒</div>' + card('🤝 SALIMOS SIEMPRE CON UN ADULTO'), txt: 'VAMOS A <b>RECORRER</b> LA CUADRA. SALIMOS SIEMPRE ACOMPAÑADOS POR UN ADULTO.' }].concat(SENTB.map(function (q, k) { return { vis: fila(SENTB.slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')) + card(q[0] + ' ' + q[2]), txt: 'MIENTRAS CAMINAMOS, <b>' + q[1] + '</b>: ' + q[2] + '.' }; })).concat([{ vis: regB(c), txt: 'AL VOLVER, EL REGISTRO NOS MUESTRA LO QUE HAY: ' + c[0] + ' CASAS, ' + c[1] + ' NEGOCIOS Y ' + c[2] + ' ÁRBOLES.' }]); });
+  } };
+  M.recorrido_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var c; do { c = [2 + Math.floor(Math.random() * 6), 1 + Math.floor(Math.random() * 6), 1 + Math.floor(Math.random() * 6)]; } while (c[1] === c[2] || c[0] === c[1]); var k = N.rot(2, u), a = k ? ['NEGOCIOS', 1] : ['CASAS', 0], b = ['ÁRBOLES', 2], mas = c[a[1]] > c[b[1]] ? a[0] : b[0];
+      return { cons: 'MIRÁ EL REGISTRO DE LA CUADRA. ¿QUÉ HABÍA MÁS: ' + a[0] + ' O ' + b[0] + '?', html: regB(c), ops: [a[0], b[0]], ok: mas, ayuda: 'COMPARÁ LOS DOS NÚMEROS: ¿CUÁL ES MÁS GRANDE?', bien: '¡SÍ! HABÍA MÁS ' + mas + '.' }; });
+  } };
+
+  // la manzana: cuatro calles y cuatro esquinas
+  function manzanaD(k, tap) { var g = function (t, x) { return tap ? '<g data-t="' + t + '" class="nat-tap">' + x + '</g>' : x; }, s = rc(0, 0, 400, 280, '#9E9E9E');
+    s += g('MANZANA', rc(80, 60, 240, 160, '#C8E6C9', C.osc, 3) + (k >= 1 ? em(130, 100, '🏠', 32) + em(200, 100, '🏫', 34) + em(270, 100, '🏠', 32) + em(130, 180, '🏪', 30) + em(200, 180, '🏠', 32) + em(270, 180, '🏠', 32) : ''));
+    if (k >= 2) [['CALLE', 200, 30], ['CALLE', 200, 252], ['CALLE', 40, 140], ['CALLE', 360, 140]].forEach(function (c, i) { s += g('CALLE', rc(c[1] - (i < 2 ? 60 : 22), c[2] - (i < 2 ? 14 : 50), i < 2 ? 120 : 44, i < 2 ? 28 : 100, 'rgba(255,255,255,.01)') + tx(c[1], c[2] + 5, 'CALLE ' + (i + 1), { a: 'middle', s: 12, w: 900, c: '#fff' })); });
+    if (k >= 3) [[80, 60], [320, 60], [80, 220], [320, 220]].forEach(function (q, i) { s += g('ESQUINA', ci(q[0], q[1], 16, C.coral, C.osc) + tx(q[0], q[1] + 5, String(i + 1), { a: 'middle', s: 13, w: 900, c: '#fff' })); });
+    return S(400, 280, s); }
+  M.manzana = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { return [{ vis: manzanaD(0), txt: 'MIRAMOS DESDE ARRIBA UN PEDAZO DEL BARRIO: EL CUADRADO VERDE ES UNA <b>MANZANA</b>.' },
+      { vis: manzanaD(1), txt: 'EN LA MANZANA HAY CASAS, NEGOCIOS Y, A VECES, UNA ESCUELA.' },
+      { vis: manzanaD(2), txt: 'ALREDEDOR HAY <b>CUATRO CALLES</b>: UNA DE CADA LADO.' },
+      { vis: manzanaD(3), txt: 'DONDE SE CRUZAN DOS CALLES HAY UNA <b>ESQUINA</b>. LA MANZANA TIENE <b>CUATRO ESQUINAS</b>.' }]; });
+  } };
+  M.manzana_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    tocar(el, api, function () { var q = ['ESQUINA', 'CALLE', 'MANZANA'][N.rot(3, u)]; return { cons: 'TOCÁ ' + (q === 'ESQUINA' ? 'UNA <b>ESQUINA</b>' : q === 'CALLE' ? 'UNA <b>CALLE</b>' : 'LA <b>MANZANA</b>') + '.', svg: manzanaD(3, true), ok: q, ayuda: 'MANZANA: EL CUADRADO CON CASAS. CALLE: LO GRIS DE ALREDEDOR. ESQUINA: DONDE SE CRUZAN DOS CALLES.', bien: '¡SÍ! ' + (q === 'MANZANA' ? 'ESA ES LA MANZANA.' : 'ESA ES UNA ' + q + '.') }; });
+  } };
+
+  // el croquis de la cuadra de la escuela: qué hay al lado
+  var VEC = [['🥖', 'PANADERÍA'], ['🏠', 'CASA'], ['💊', 'FARMACIA'], ['🏪', 'KIOSCO'], ['🌳', 'PLAZA'], ['⛪', 'IGLESIA']];
+  function croq(iz, de, k) { var s = rc(0, 0, 400, 200, '#fff') + rc(0, 150, 400, 40, '#9E9E9E') + tx(200, 175, 'CALLE', { a: 'middle', s: 12, w: 900, c: '#fff' }) + rc(10, 20, 380, 120, 'none', C.osc, 2);
+    s += rc(150, 40, 100, 90, '#FFE082', C.osc, 3) + em(200, 75, '🏫', 34) + tx(200, 122, 'ESCUELA', { a: 'middle', s: 11, w: 900 });
+    if (k >= 1) s += rc(30, 50, 100, 80, '#E0F2F1', C.osc, 2) + em(80, 80, iz[0], 30) + tx(80, 122, iz[1], { a: 'middle', s: 10, w: 900 });
+    if (k >= 2) s += rc(270, 50, 100, 80, '#E0F2F1', C.osc, 2) + em(320, 80, de[0], 30) + tx(320, 122, de[1], { a: 'middle', s: 10, w: 900 });
+    return S(400, 200, s); }
+  M.croquis = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('c', 'Croquis', [[0, 'PANADERÍA Y CASA'], [1, 'FARMACIA Y KIOSCO'], [2, 'PLAZA E IGLESIA']], 0), function (o) { var i = +(o.c || 0) * 2, iz = VEC[i], de = VEC[i + 1];
+      return [{ vis: croq(iz, de, 0), txt: 'UN <b>CROQUIS</b> ES UN DIBUJO SENCILLO DE UN LUGAR VISTO DESDE ARRIBA. EMPEZAMOS POR LA ESCUELA.' },
+        { vis: croq(iz, de, 1), txt: 'MIRAMOS QUÉ HAY <b>AL LADO</b>: DE UN LADO HAY ' + iz[1] + ' ' + iz[0] + '.' },
+        { vis: croq(iz, de, 2), txt: 'DEL OTRO LADO HAY ' + de[1] + ' ' + de[0] + '.' },
+        { vis: croq(iz, de, 2) + card('✏️ SIN DETALLES: SOLO LO NECESARIO PARA UBICARNOS'), txt: 'EL CROQUIS NO NECESITA SER LINDO: TIENE QUE MOSTRAR BIEN DÓNDE ESTÁ CADA COSA.' }]; });
+  } };
+  M.croquis_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var pr = mezclar(VEC.slice()).slice(0, 2), lado = N.rot(2, u), q = pr[lado]; return { cons: 'MIRÁ EL CROQUIS. ¿QUÉ HAY AL LADO DE LA ESCUELA, A LA ' + (lado ? 'DERECHA' : 'IZQUIERDA') + '?', html: croq(pr[0], pr[1], 2), ops: mezclar(VEC.map(function (x) { return x[1]; })).filter(function (x) { return x !== q[1]; }).slice(0, 2).concat([q[1]]).sort(), ok: q[1], ayuda: 'BUSCÁ LA ESCUELA Y MIRÁ EL DIBUJO QUE ESTÁ PEGADO, DE ESE LADO.', bien: '¡SÍ! ' + q[1] + '.' }; });
+  } };
+
+  // la plaza: un espacio público
+  var PLZ = [['HAMACAS', 'NOS HAMACAMOS', 90, 70, '🛝'], ['TOBOGÁN', 'NOS TIRAMOS', 200, 70, '🛝'], ['CANCHITA', 'JUGAMOS A LA PELOTA', 310, 80, '⚽'], ['BANCOS', 'NOS SENTAMOS A CHARLAR', 90, 170, '🪑'], ['ARENERO', 'HACEMOS CASTILLOS DE ARENA', 210, 170, '🏖️'], ['BEBEDERO', 'TOMAMOS AGUA', 320, 175, '🚰']];
+  function plazaD(k, tap) { var s = rc(0, 0, 400, 230, '#A5D6A7') + rc(0, 115, 400, 14, '#D7CCC8') + rc(185, 0, 14, 230, '#D7CCC8');
+    PLZ.forEach(function (q, i) { if (!tap && k != null && i > k) return; var g = rc(q[2] - 48, q[3] - 34, 96, 74, k === i ? '#FFE082' : '#F1F8E9', C.osc, 2) + (q[0] === 'HAMACAS' ? '<path d="M' + (q[2] - 30) + ',' + (q[3] + 22) + ' L' + (q[2] - 22) + ',' + (q[3] - 26) + ' L' + (q[2] + 22) + ',' + (q[3] - 26) + ' L' + (q[2] + 30) + ',' + (q[3] + 22) + '" stroke="#6D4C41" stroke-width="4" fill="none"/>' + ln(q[2] - 10, q[3] - 26, q[2] - 10, q[3] + 6, C.osc, 1.5) + ln(q[2] + 10, q[3] - 26, q[2] + 10, q[3] + 6, C.osc, 1.5) + rc(q[2] - 14, q[3] + 6, 28, 6, C.coral) : em(q[2], q[3] - 4, q[4], 28)) + tx(q[2], q[3] + 32, q[0], { a: 'middle', s: 10, w: 900 }); s += tap ? '<g data-t="' + q[0] + '" class="nat-tap">' + g + '</g>' : g; });
+    return S(400, 230, s); }
+  M.plaza_publica = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: plazaD(-1), txt: 'LA <b>PLAZA</b> ES UN <b>ESPACIO PÚBLICO</b>: ES DE TODOS Y CUALQUIERA PUEDE USARLA.' }];
+      PLZ.forEach(function (q, k) { P.push({ vis: plazaD(k), txt: 'EN ' + (/^(HAMACAS|BANCOS)$/.test(q[0]) ? 'LAS ' : /^(CANCHITA)$/.test(q[0]) ? 'LA ' : 'EL ') + '<b>' + q[0] + '</b> ' + q[1] + '.' }); });
+      P.push({ vis: plazaD(null, false) + card('⚠️ EN LA CALLE PASAN AUTOS: A LA PELOTA JUGAMOS EN LA PLAZA'), txt: 'COMO ES DE TODOS, LA CUIDAMOS. Y PARA JUGAR VAMOS A LA PLAZA, NO A LA CALLE.' });
+      return P; });
+  } };
+  M.plaza_publica_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    tocar(el, api, function () { var q = PLZ[N.rot(PLZ.length, u)]; return { cons: '¿DÓNDE ' + q[1] + '? TOCALO EN LA PLAZA.', svg: plazaD(null, true), ok: q[0], ayuda: 'LEÉ LOS NOMBRES Y PENSÁ PARA QUÉ SIRVE CADA LUGAR.', bien: '¡SÍ! EN ' + q[0] + '.' }; });
+  } };
+
+  // otros lugares para encontrarnos
+  var ENC = [['PLAZA', '🌳', 'JUGAMOS AL AIRE LIBRE Y NOS ENCONTRAMOS CON AMIGOS', ['HAMACARSE', 'JUGAR A LA MANCHA']], ['CLUB', '🏀', 'HACEMOS DEPORTES Y JUGAMOS EN EQUIPO', ['JUGAR AL BÁSQUET', 'IR A NATACIÓN']], ['BIBLIOTECA', '📚', 'LEEMOS Y ESCUCHAMOS CUENTOS', ['PEDIR UN LIBRO', 'ESCUCHAR UN CUENTO']], ['CENTRO CULTURAL', '🎭', 'VEMOS OBRAS DE TEATRO, BAILAMOS Y PINTAMOS', ['IR A UN TALLER DE PINTURA', 'VER UNA OBRA DE TÍTERES']]];
+  M.lugares_encuentro = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🧒👧🧑</div>', txt: 'EN EL BARRIO HAY LUGARES DONDE LOS VECINOS <b>NOS ENCONTRAMOS</b>.' }];
+      ENC.forEach(function (q, k) { P.push({ vis: fila(ENC.slice(0, k + 1).map(function (x, j) { return ficha(x[1], x[0], j === k ? 'on' : ''); }).join('')) + card(q[1] + ' ' + q[2]), txt: 'EN ' + (q[0] === 'CLUB' || q[0] === 'CENTRO CULTURAL' ? 'EL ' : 'LA ') + '<b>' + q[0] + '</b> ' + q[2] + '.' }); });
+      return P; });
+  } };
+  M.lugares_encuentro_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, L = []; ENC.forEach(function (q) { q[3].forEach(function (a) { L.push([a, q]); }); });
+    elegir(el, api, function () { var a = L[N.rot(L.length, u)]; return { cons: 'QUERÉS ' + a[0] + '. ¿A QUÉ LUGAR DEL BARRIO VAS?', ops: ENC.map(function (q) { return q[1] + ' ' + q[0]; }), ok: a[1][1] + ' ' + a[1][0], ayuda: 'PENSÁ QUÉ SE HACE EN CADA LUGAR.', bien: '¡SÍ! ' + a[1][0] + ': ' + a[1][2] + '.' }; });
+  } };
+
+  // el monumento: estatua, pedestal y placa
+  function monuD(k, tap) { var g = function (t, x) { return tap ? '<g data-t="' + t + '" class="nat-tap">' + x + '</g>' : x; }, s = rc(0, 0, 400, 260, '#E3F2FD') + rc(0, 230, 400, 30, '#A5D6A7');
+    if (k >= 1) s += g('PEDESTAL', rc(140, 150, 120, 80, '#BDBDBD', C.osc, 3) + rc(130, 222, 140, 10, '#9E9E9E', C.osc, 2));
+    if (k >= 2) s += g('ESTATUA', '<circle cx="200" cy="62" r="16" fill="#8D6E63" stroke="' + C.osc + '" stroke-width="2"/><path d="M178,150 L182,84 Q200,74 218,84 L222,150 Z" fill="#8D6E63" stroke="' + C.osc + '" stroke-width="2"/><path d="M218,92 L246,70" stroke="#8D6E63" stroke-width="10" stroke-linecap="round"/>');
+    if (k >= 3) s += g('PLACA', rc(165, 170, 70, 40, '#FFD54F', C.osc, 2) + tx(200, 186, 'PLACA', { a: 'middle', s: 9, w: 900 }) + ln(175, 196, 225, 196, C.osc, 1) + ln(175, 203, 215, 203, C.osc, 1));
+    if (k >= 4) s += em(320, 200, '🧒', 40) + em(80, 200, '💐', 32);
+    return S(400, 260, s); }
+  M.monumento = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { return [{ vis: monuD(0), txt: 'EN MUCHAS PLAZAS HAY UN <b>MONUMENTO</b>: UNA OBRA QUE NOS HACE RECORDAR A UNA PERSONA O A ALGO QUE PASÓ.' },
+      { vis: monuD(1), txt: 'ABAJO ESTÁ EL <b>PEDESTAL</b>: LA BASE ALTA QUE SOSTIENE TODO.' },
+      { vis: monuD(2), txt: 'ARRIBA, LA <b>ESTATUA</b> DE LA PERSONA QUE RECORDAMOS.' },
+      { vis: monuD(3), txt: 'EN EL PEDESTAL HAY UNA <b>PLACA</b> QUE CUENTA QUIÉN ES.' },
+      { vis: monuD(4), txt: 'EL MONUMENTO ES DE TODOS: LO <b>CUIDAMOS</b>, NO LO RAYAMOS Y LO VISITAMOS EN LOS ACTOS.' }]; });
+  } };
+  M.monumento_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    tocar(el, api, function () { var q = ['ESTATUA', 'PEDESTAL', 'PLACA'][N.rot(3, u)]; return { cons: 'TOCÁ EN EL MONUMENTO: <b>' + q + '</b>.', svg: monuD(3, true), ok: q, ayuda: 'ESTATUA: LA FIGURA DE ARRIBA. PEDESTAL: LA BASE. PLACA: EL CARTELITO CON LETRAS.', bien: '¡SÍ! ESA ES LA ' + (q === 'PEDESTAL' ? 'BASE: EL PEDESTAL.' : q + '.') }; });
+  } };
+
+  // la placa: qué nos cuenta
+  var PLACAS = [['MANUEL BELGRANO', 'CREÓ LA BANDERA ARGENTINA', '1812', 'LOS VECINOS DEL BARRIO'], ['JOSÉ DE SAN MARTÍN', 'LUCHÓ POR LA LIBERTAD DE AMÉRICA', '1817', 'LA ESCUELA N.º 5'], ['DOMINGO F. SARMIENTO', 'CREÓ MUCHAS ESCUELAS', '1868', 'LOS MAESTROS DEL PUEBLO'], ['JUANA AZURDUY', 'LUCHÓ POR LA LIBERTAD', '1816', 'EL CLUB DEL BARRIO']];
+  function placaD(q, k) { return '<div class="md-placa"><b>' + q[0] + '</b>' + (k >= 1 ? '<span>' + q[1] + '</span>' : '') + (k >= 2 ? '<span>AÑO ' + q[2] + '</span>' : '') + (k >= 3 ? '<small>HOMENAJE DE ' + q[3] + '</small>' : '') + '</div>'; }
+  M.placa = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('q', 'Placa de', PLACAS.map(function (q, i) { return [i, q[0]]; }), 0), function (o) { var q = PLACAS[+(o.q || 0)] || PLACAS[0];
+      return [{ vis: placaD(q, 0), txt: 'UNA <b>PLACA</b> ES UN CARTEL DE METAL O DE PIEDRA. PRIMERO DICE <b>QUIÉN</b>: ' + q[0] + '.' },
+        { vis: placaD(q, 1), txt: 'DESPUÉS CUENTA <b>QUÉ HIZO</b>: ' + q[1] + '.' },
+        { vis: placaD(q, 2), txt: 'TAMBIÉN DICE <b>CUÁNDO</b>: EN EL AÑO ' + q[2] + ', HACE MUCHÍSIMO TIEMPO.' },
+        { vis: placaD(q, 3), txt: 'ABAJO DICE QUIÉN PUSO LA PLACA: ' + q[3] + '. LEYENDO PLACAS CONOCEMOS LA HISTORIA DEL BARRIO.' }]; });
+  } };
+  M.placa_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = pick(PLACAS), k = N.rot(3, u), pr = [['¿A QUIÉN RECUERDA LA PLACA?', 0], ['¿QUÉ HIZO ESA PERSONA?', 1], ['¿EN QUÉ AÑO PASÓ?', 2]][k], otros = mezclar(PLACAS.filter(function (x) { return x !== q && x[pr[1]] !== q[pr[1]]; })).slice(0, 2).map(function (x) { return x[pr[1]]; });
+      return { cons: 'LEÉ LA PLACA. ' + pr[0], html: placaD(q, 3), ops: mezclar([q[pr[1]]].concat(otros)), ok: q[pr[1]], ayuda: 'ARRIBA ESTÁ EL NOMBRE, DESPUÉS QUÉ HIZO Y DESPUÉS EL AÑO.', bien: '¡SÍ! LA PLACA LO DICE.' }; });
+  } };
+
   var DIAS = ['LUNES', 'MARTES', 'MIÉRCOLES', 'JUEVES', 'VIERNES', 'SÁBADO', 'DOMINGO'];
   var MOM = [['🌅', 'MAÑANA', 'ME LEVANTO, DESAYUNO Y VOY A LA ESCUELA'], ['☀️', 'TARDE', 'ALMUERZO, JUEGO Y HAGO LA TAREA'], ['🌙', 'NOCHE', 'CENO, ME BAÑO Y ME VOY A DORMIR']];
   M.tiempo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
@@ -1824,6 +1944,7 @@
     '.md-rep{border-collapse:collapse;margin:6px auto;font-weight:800;font-size:15px}.md-rep th,.md-rep td{border:2px solid #0B3B3C;padding:6px 10px;text-align:left}.md-rep th{background:#E0F2F1}',
     '.md-album{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.md-album span{display:flex;flex-direction:column;align-items:center;width:84px;padding:8px 4px;background:#fff;border:3px solid #0B3B3C;border-radius:6px;font-size:34px;box-shadow:2px 2px 0 #0B3B3C}.md-album b{font-size:11px;text-align:center;margin-top:4px}',
     '.md-gris{filter:grayscale(1);opacity:.45}.md-cartel-n{background:#FFFDE7;border:3px solid #0B3B3C;border-radius:8px;padding:8px 14px;max-width:340px;margin:6px auto;font-weight:900;font-size:15px}.md-cartel-n p{margin:6px 0}',
+    '.md-placa{max-width:300px;margin:8px auto;padding:14px 16px;background:linear-gradient(#FFE082,#FFCA28);border:4px solid #8D6E63;border-radius:6px;text-align:center;font-weight:900;color:#3E2723;display:flex;flex-direction:column;gap:6px}.md-placa b{font-size:18px}.md-placa span{font-size:14px}.md-placa small{font-size:11px}',
     '.md-mat{display:inline-block;padding:6px 12px;border-radius:10px;border:2px solid #9dbdb9;font-weight:900;font-size:.9rem;color:#253638}',
     '.md-lupa2{display:flex;align-items:center;justify-content:center;gap:6px}.md-lupa2 svg{width:62%;max-width:260px}.md-chico{font-size:2rem}.md-plato{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:8px auto;width:min(300px,100%);min-height:150px;padding:18px;border-radius:50%;background:radial-gradient(circle,#fff 55%,#E0F2F1 56%,#fff 70%);border:4px solid #9dbdb9}.md-plato span{display:flex;flex-direction:column;align-items:center}.md-plato i{font-style:normal;font-size:2.2rem}.md-plato b{font-size:.8rem}.md-plato small{font-size:.65rem;font-weight:900;padding:1px 5px;border-radius:8px}.md-plato small.pla{background:#C8E6C9}.md-plato small.ani{background:#FFCCBC}.md-plato em{font-style:normal;font-size:2.4rem;opacity:.35}',
     '.md-aros{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:6px 0}.md-aros>div{flex:1 1 120px;max-width:200px;min-height:110px;padding:8px;border:3px dashed #9dbdb9;border-radius:50px;display:flex;flex-wrap:wrap;gap:4px;justify-content:center;align-content:flex-start}.md-aros>div.on{border-style:solid;border-color:#087E83;background:#F3FBF7}.md-aros h4{width:100%;margin:0 0 4px;text-align:center;font-size:.85rem}.md-aros .md-f{min-width:0;padding:4px 6px}.md-aros .md-f i{font-size:1.6rem}.md-aros .md-f b{font-size:.7rem}',

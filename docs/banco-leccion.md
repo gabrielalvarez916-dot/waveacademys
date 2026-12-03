@@ -318,6 +318,14 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Sociales | `plano_escuela` / `plano_escuela_x` | Plano de la escuela visto desde arriba que se arma espacio por espacio. Práctica: tocar el espacio en el plano. |
 | Sociales | `espacio_uso` / `espacio_uso_x` | Lo que quiero hacer, lo busco en el plano y el uso del espacio. Práctica: a dónde voy. |
 | Sociales | `instituciones` (agregado) | con `may: true`, la práctica no pasa a minúscula |
+| Sociales | `barrio` / `barrio_x` | Calle de un barrio que se llena de lugares (casas, negocios, plaza, escuela, árboles). Práctica: qué lugar sirve para algo. |
+| Sociales | `recorrido` / `recorrido_x` | Recorrer la cuadra con un adulto: miramos, escuchamos, anotamos; registro. Práctica: qué había más en el registro. |
+| Sociales | `manzana` / `manzana_x` | Manzana vista desde arriba con sus 4 calles y 4 esquinas. Práctica: tocar esquina, calle o manzana. |
+| Sociales | `croquis` / `croquis_x` | Croquis de la cuadra de la escuela con lo que hay a cada lado. Práctica: qué hay a la derecha o a la izquierda. |
+| Sociales | `plaza_publica` / `plaza_publica_x` | Plaza como espacio público con hamacas, tobogán, canchita, bancos, arenero y bebedero. Práctica: tocar dónde se hace algo. |
+| Sociales | `lugares_encuentro` / `lugares_encuentro_x` | Plaza, club, biblioteca y centro cultural. Práctica: a qué lugar voy. |
+| Sociales | `monumento` / `monumento_x` | Monumento que se arma: pedestal, estatua y placa; lo cuidamos. Práctica: tocar la parte. |
+| Sociales | `placa` / `placa_x` | Placa que dice quién, qué hizo, en qué año y quién la puso. Práctica: leer la placa. |
 | Inglés | `vocab` / `vocab_x` | `tema`: numbers, colours, family, body, animals, food, clothes, house, weather, feelings, places, jobs; práctica `modo`: escuchar, leer. Con audio 🔊 |
 | Inglés | `rutina` / `rutina_x` | daily routine con reloj (o'clock) |
 | Inglés | `frase_en` / `frase_en_x` | quién + qué hace + el resto |
