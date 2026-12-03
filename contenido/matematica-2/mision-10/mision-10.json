@@ -1,1 +1,2262 @@
-{"subject_id": "0b36ea19-5877-4077-a8bd-c62313d37658", "tema": 10, "practica": "Práctica general: funciones", "examen_titulo": "Nivel jefe: funciones", "niveles": {"1": {"objetivo": "Vas a reconocer cuándo una relación es una función, a identificar la variable independiente y la dependiente, y a calcular valores.", "vas_a_ver": ["Qué es una función", "Variable independiente y dependiente", "Calcular valores", "Cuándo no es función"], "secciones": [{"etapa": 1, "titulo": "Función", "bloques": [{"tipo": "definicion", "titulo": "Función", "texto": "Una función es una relación en la que <b>a cada valor de x le corresponde un único valor de y</b>. La x es la variable independiente y la y, la dependiente."}, {"tipo": "importante", "titulo": "Idea clave", "texto": "En y = 2x + 1, si x = 3 entonces y = 7."}]}, {"etapa": 1, "titulo": "¿Es función?", "bloques": [{"tipo": "tabla", "titulo": "Relaciones", "columnas": ["Relación", "¿Es función?"], "filas": [["Cada alumno y su edad", "Sí"], ["Cada edad y sus alumnos", "No"], ["x y 2x + 1", "Sí"]], "iguales": true}]}, {"etapa": 2, "titulo": "Calcular y", "bloques": [{"tipo": "ejemplo", "titulo": "Calcular y = 2x + 1 para x = 3", "texto": "Se reemplaza x por 3.", "items": ["y = 2 · 3 + 1.", "y = 6 + 1.", "y = 7."]}]}, {"etapa": 2, "titulo": "No es función", "bloques": [{"tipo": "ejemplo", "titulo": "A x = 2 le corresponden y = 4 e y = 5", "texto": "Se mira cuántos valores de y tiene cada x.", "items": ["Al valor x = 2 le corresponden dos valores de y.", "Una función da un solo valor para cada x.", "No es una función."]}]}], "ejemplo_completo": {"titulo": "Calcular", "planteo": "Calculá y para x = 3 en y = 2x + 1.", "pasos": ["Se reemplaza: y = 2 · 3 + 1.", "y = 6 + 1.", "y = 7."]}, "ejemplo_incompleto": {"titulo": "Completá", "planteo": "Calculá y para x = 4 en y = 3x − 2.", "pasos": ["Se reemplaza: y = 3 · 4 − 2.", "y = 12 − 2 = ___ .", "y = 10."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Calculá y para x = 5 en y = x². Después decidí si una relación con dos valores de y para x = 2 es función."}, "tip": {"titulo": "Un solo valor", "texto": "En una función, cada x tiene un solo y. Si a una x le tocan dos valores de y, no es función."}, "ojo": ["Pensar que dos valores de y para una misma x es una función.", "Cambiar x por y al reemplazar."], "resumen": [{"titulo": "Función", "texto": "A cada x le corresponde un único y."}, {"titulo": "Variable independiente", "texto": "La x, la que elijo."}, {"titulo": "Variable dependiente", "texto": "La y, la que se calcula."}, {"titulo": "No es función", "texto": "Una x con dos valores de y."}], "glosario": [{"palabra": "Función", "significado": "Relación con un único y para cada x."}, {"palabra": "Variable independiente", "significado": "Se elige libremente."}, {"palabra": "Variable dependiente", "significado": "Depende de la x."}, {"palabra": "Fórmula", "significado": "Regla que calcula y a partir de x."}], "carpeta": ["Si y = 2x + 1, ¿cuánto vale y para x = 3?", "Si y = 3x − 2, ¿cuánto vale y para x = 4?", "Si y = x², ¿cuánto vale y para x = 5?", "Un compañero dijo que una relación donde x = 2 corresponde a y = 4 e y = 5 es una función. ¿Cuántos valores de y puede tener cada x en una función?"], "carpeta_nivel": ["aplicar", "aplicar", "aplicar", "error"], "respuestas_carpeta": [["7"], ["10"], ["25"], ["1"]], "soluciones": {"incompleto": "10.", "solo": "y = 5² = 25. Con dos valores de y para x = 2 no es función.", "carpeta": ["7.", "10.", "25.", "1: cada x tiene un único y."]}}, "2": {"objetivo": "Vas a completar tablas de valores de una función, a calcular y a partir de x y a hallar x a partir de y.", "vas_a_ver": ["Tablas de valores", "Completar una tabla", "Hallar x conociendo y", "Detectar errores en tablas"], "secciones": [{"etapa": 1, "titulo": "Tabla de valores", "bloques": [{"tipo": "definicion", "titulo": "Tabla de valores", "texto": "Una tabla de valores muestra <b>pares (x, y)</b> de una función. Se arma reemplazando distintos valores de x en la fórmula."}, {"tipo": "importante", "titulo": "Idea clave", "texto": "Para y = 2x + 1: x = 0, 1, 2, 3 da y = 1, 3, 5, 7."}]}, {"etapa": 1, "titulo": "Ejemplo", "bloques": [{"tipo": "tabla", "titulo": "y = 2x + 1", "columnas": ["x", "Cuenta", "y"], "filas": [["0", "2 · 0 + 1", "1"], ["1", "2 · 1 + 1", "3"], ["2", "2 · 2 + 1", "5"], ["3", "2 · 3 + 1", "7"]], "iguales": true}]}, {"etapa": 2, "titulo": "Completar", "bloques": [{"tipo": "ejemplo", "titulo": "Completar con x = 2 en y = 3x − 1", "texto": "Se reemplaza x.", "items": ["y = 3 · 2 − 1.", "y = 6 − 1.", "y = 5."]}]}, {"etapa": 2, "titulo": "Hallar x", "bloques": [{"tipo": "ejemplo", "titulo": "¿Qué x da y = 9 en y = 2x + 1?", "texto": "Se plantea una ecuación.", "items": ["2x + 1 = 9.", "2x = 8.", "x = 4."]}]}], "ejemplo_completo": {"titulo": "Completar", "planteo": "Completá la tabla de y = 3x − 1 para x = 2.", "pasos": ["Se reemplaza: 3 · 2 − 1.", "6 − 1 = 5.", "y = 5."]}, "ejemplo_incompleto": {"titulo": "Completá", "planteo": "¿Qué valor de x da y = 9 en y = 2x + 1?", "pasos": ["Se plantea: 2x + 1 = 9.", "2x = 8, entonces x = ___ .", "x = 4."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Armá la tabla de y = 2x + 1 con x = 0, 1, 2, 3 y buscá qué x da y = 7."}, "tip": {"titulo": "Cada fila, un par", "texto": "Cada fila de la tabla es un par (x, y). Si cambiás el valor de x, tenés que volver a calcular y."}, "ojo": ["Copiar el mismo valor de y en todas las filas.", "Calcular y y no verificar con la fórmula."], "resumen": [{"titulo": "Tabla", "texto": "Lista de pares (x, y)."}, {"titulo": "Completar", "texto": "Reemplazar x en la fórmula."}, {"titulo": "Hallar x", "texto": "Plantear la ecuación con y."}, {"titulo": "Controlar", "texto": "Verificar con la fórmula."}], "glosario": [{"palabra": "Tabla de valores", "significado": "Pares (x, y) de una función."}, {"palabra": "Par ordenado", "significado": "(x, y)."}, {"palabra": "Reemplazar", "significado": "Poner un número en lugar de la letra."}, {"palabra": "Fórmula", "significado": "Regla de la función."}], "carpeta": ["En y = 2x + 1, ¿cuánto vale y cuando x = 0?", "En y = 3x − 1, ¿cuánto vale y cuando x = 2?", "En y = 2x + 1, ¿qué valor de x da y = 9?", "Un compañero completó la tabla de y = 2x + 1 con x = 2 y escribió 4. ¿Cuál es el valor correcto de y?"], "carpeta_nivel": ["aplicar", "aplicar", "aplicar", "error"], "respuestas_carpeta": [["1"], ["5"], ["4"], ["5"]], "soluciones": {"incompleto": "4.", "solo": "Con y = 2x + 1: x = 0, 1, 2, 3 da y = 1, 3, 5, 7. Para y = 7, x = 3.", "carpeta": ["1.", "5.", "4.", "5: 2 · 2 + 1 = 5."]}}, "3": {"objetivo": "Vas a ubicar puntos en el plano cartesiano, a leer pares ordenados y a graficar puntos de una función.", "vas_a_ver": ["Los ejes", "Pares ordenados", "Ubicar puntos", "Graficar una función"], "secciones": [{"etapa": 1, "titulo": "Plano cartesiano", "bloques": [{"tipo": "definicion", "titulo": "Plano cartesiano", "texto": "El plano cartesiano tiene dos ejes: el <b>horizontal (x)</b> y el <b>vertical (y)</b>. Cada punto es un <b>par ordenado (x, y)</b>."}, {"tipo": "importante", "titulo": "Idea clave", "texto": "El punto (3, 2) está 3 unidades a la derecha y 2 hacia arriba del origen."}]}, {"etapa": 1, "titulo": "Ejemplos", "bloques": [{"tipo": "tabla", "titulo": "Dónde está cada punto", "columnas": ["Punto", "Ubicación"], "filas": [["(3, 2)", "3 a la derecha, 2 arriba"], ["(−1, 4)", "1 a la izquierda, 4 arriba"], ["(0, −3)", "3 abajo, sobre el eje y"]], "iguales": true}]}, {"etapa": 2, "titulo": "Ubicar un punto", "bloques": [{"tipo": "ejemplo", "titulo": "Ubicar el punto (3, 2)", "texto": "Se parte del origen.", "items": ["Se avanza 3 sobre el eje x.", "Se sube 2 sobre el eje y.", "Se marca el punto."]}]}, {"etapa": 2, "titulo": "Graficar", "bloques": [{"tipo": "ejemplo", "titulo": "Graficar y = x + 1 con x = 2", "texto": "Se calcula y y se marca el par.", "items": ["y = 2 + 1 = 3.", "El par ordenado es (2, 3).", "Se marca el punto (2, 3)."]}]}], "ejemplo_completo": {"titulo": "Ubicar", "planteo": "Ubicá el punto (3, 2) en el plano.", "pasos": ["Se avanza 3 sobre el eje x.", "Se sube 2 sobre el eje y.", "El punto está en (3, 2)."]}, "ejemplo_incompleto": {"titulo": "Completá", "planteo": "Graficar un punto de y = x + 1 con x = 2.", "pasos": ["y = 2 + 1 = ___ .", "El par ordenado es (2, 3).", "Se marca el punto (2, 3)."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Calcular los pares de y = x + 1 para x = 0, 1, 2 y ubicarlos en el plano."}, "tip": {"titulo": "Primero x, después y", "texto": "En un par ordenado, el primer número es x, el horizontal; el segundo es y, el vertical. El orden importa."}, "ojo": ["Intercambiar x con y al ubicar el punto.", "Contar desde cualquier lugar y no desde el origen."], "resumen": [{"titulo": "Ejes", "texto": "Horizontal x y vertical y."}, {"titulo": "Par ordenado", "texto": "(x, y), el orden importa."}, {"titulo": "Origen", "texto": "El punto (0, 0)."}, {"titulo": "Graficar", "texto": "Calcular pares y marcarlos."}], "glosario": [{"palabra": "Plano cartesiano", "significado": "Plano con dos ejes."}, {"palabra": "Eje x", "significado": "Eje horizontal."}, {"palabra": "Eje y", "significado": "Eje vertical."}, {"palabra": "Origen", "significado": "Punto donde se cruzan los ejes."}], "carpeta": ["El punto (3, 2) está a 3 unidades a la derecha del origen. ¿Cuántas unidades sube?", "Para y = x + 1, ¿cuánto vale y si x = 2?", "El punto (−1, 4). ¿Cuántas unidades sube desde el origen?", "Un compañero ubicó (3, 2) avanzando 2 en x y 3 en y. ¿Cuántas unidades se avanza en x?"], "carpeta_nivel": ["aplicar", "aplicar", "aplicar", "error"], "respuestas_carpeta": [["2"], ["3"], ["4"], ["3"]], "soluciones": {"incompleto": "3.", "solo": "Para x = 0, 1, 2 en y = x + 1 se obtiene (0, 1), (1, 2) y (2, 3).", "carpeta": ["2.", "3.", "4.", "3: la primera coordenada es x."]}}, "4": {"objetivo": "Vas a leer gráficos y tablas: reconocer si una función crece, decrece o se mantiene constante, y hallar el valor de y cuando x = 0.", "vas_a_ver": ["Crecer, decrecer o mantenerse", "Cuánto cambia y", "Valor inicial", "Interpretar con un contexto"], "secciones": [{"etapa": 1, "titulo": "Interpretar un gráfico", "bloques": [{"tipo": "definicion", "titulo": "Interpretar un gráfico", "texto": "Una función es <b>creciente</b> si y aumenta cuando x aumenta, <b>decreciente</b> si y disminuye y <b>constante</b> si y no cambia."}, {"tipo": "importante", "titulo": "Idea clave", "texto": "La ordenada al origen es el valor de y cuando x = 0."}]}, {"etapa": 1, "titulo": "Ejemplos", "bloques": [{"tipo": "tabla", "titulo": "Comportamiento", "columnas": ["Valores de y", "Función"], "filas": [["2, 4, 6", "Creciente"], ["9, 6, 3", "Decreciente"], ["5, 5, 5", "Constante"]], "iguales": true}]}, {"etapa": 2, "titulo": "Creciente", "bloques": [{"tipo": "ejemplo", "titulo": "Puntos (0, 2), (1, 4) y (2, 6)", "texto": "Se mira cómo cambia y.", "items": ["y aumenta de 2 a 4 y a 6.", "Cuando x crece, y crece.", "La función es creciente."]}]}, {"etapa": 2, "titulo": "Ordenada al origen", "bloques": [{"tipo": "ejemplo", "titulo": "Función que pasa por (0, 3) y (2, 7)", "texto": "Se busca el y cuando x = 0.", "items": ["La ordenada al origen es el y cuando x = 0.", "En el punto (0, 3), y vale 3.", "La ordenada al origen es 3."]}]}], "ejemplo_completo": {"titulo": "Crece o decrece", "planteo": "Los puntos son (0, 2), (1, 4) y (2, 6). ¿La función crece o decrece?", "pasos": ["y pasa de 2 a 4 y a 6.", "Cuando x aumenta, y aumenta.", "La función es creciente."]}, "ejemplo_incompleto": {"titulo": "Completá", "planteo": "La función pasa por (0, 3) y (2, 7). ¿Cuál es su ordenada al origen?", "pasos": ["Es el valor de y cuando x = ___ .", "En (0, 3), y vale 3.", "La ordenada al origen es 3."]}, "ejemplo_solo": {"titulo": "tu turno", "planteo": "Una función pasa por (0, 9), (1, 6) y (2, 3). Decidí si crece o decrece y cuánto cambia y por cada unidad de x."}, "tip": {"titulo": "Mirar los valores", "texto": "Para saber si una función crece o decrece, comparás los valores de y en orden. No alcanza con mirar uno solo."}, "ojo": ["Decir que crece cuando y baja.", "Confundir el valor de y con el de x al leer un punto."], "resumen": [{"titulo": "Creciente", "texto": "y aumenta cuando x aumenta."}, {"titulo": "Decreciente", "texto": "y disminuye cuando x aumenta."}, {"titulo": "Constante", "texto": "y no cambia."}, {"titulo": "Ordenada al origen", "texto": "El y cuando x = 0."}], "glosario": [{"palabra": "Creciente", "significado": "Sube de izquierda a derecha."}, {"palabra": "Decreciente", "significado": "Baja de izquierda a derecha."}, {"palabra": "Constante", "significado": "Se mantiene igual."}, {"palabra": "Ordenada al origen", "significado": "Valor de y en x = 0."}], "carpeta": ["La función pasa por (0, 2), (1, 4) y (2, 6). ¿Cuánto aumenta y por cada unidad que aumenta x?", "Una función pasa por (0, 3) y (2, 7). ¿Cuánto vale y cuando x = 0?", "Una función pasa por (0, 5), (1, 5) y (2, 5). ¿Cuánto vale y cuando x = 4?", "Un compañero dijo que y = 9, 6, 3 es una función creciente. ¿Cuánto disminuye y cada vez que x aumenta 1?"], "carpeta_nivel": ["aplicar", "aplicar", "analizar", "error"], "respuestas_carpeta": [["2"], ["3"], ["5"], ["3"]], "soluciones": {"incompleto": "3.", "solo": "La función pasa por (0, 9), (1, 6) y (2, 3): es decreciente y y disminuye 3 por cada unidad de x.", "carpeta": ["2.", "3.", "5: es constante.", "3: es decreciente, no creciente."]}}}, "act": {"1": [{"t": "short_answer", "p": "Si y = 2x + 1, ¿cuánto vale y para x = 3?", "o": {}, "r": {"acepta": ["7"]}, "e": "2 · 3 + 1.", "n": "aplicar"}, {"t": "multiple_choice", "p": "¿Cuál de estas relaciones es una función?", "o": ["Cada alumno y su edad", "Cada edad y todos sus alumnos", "Cada país y sus ciudades"], "r": {"correcta": "Cada alumno y su edad"}, "e": "Cada alumno tiene una sola edad.", "n": "analizar"}, {"t": "fill_blank", "p": "En y = 2x + 1, la variable independiente es la ___", "o": [], "r": {"huecos": [["x"]]}, "e": "La x se elige libremente.", "n": "recordar"}], "2": [{"t": "ordering", "p": "Ordená los pasos para completar y = 3x − 1 con x = 2.", "o": ["y = 5", "y = 3 · 2 − 1", "y = 6 − 1"], "r": {"orden": ["y = 3 · 2 − 1", "y = 6 − 1", "y = 5"]}, "e": "Primero se reemplaza.", "n": "aplicar"}, {"t": "numeric", "p": "En y = 2x + 1, ¿qué valor de x da y = 9?", "o": {}, "r": {"acepta": [4]}, "e": "2x + 1 = 9.", "n": "aplicar"}, {"t": "true_false", "p": "En una tabla de y = 2x + 1, todas las filas tienen el mismo valor de y.", "o": ["Verdadero", "Falso"], "r": {"correcta": "Falso"}, "e": "Al cambiar x, cambia y.", "n": "error"}], "3": [{"t": "matching", "p": "Uní cada punto con su ubicación.", "o": {"izquierda": ["(3, 2)", "(0, 4)", "(2, 0)", "(1, 1)"], "derecha": ["3 a la derecha y 2 arriba", "sobre el eje y, 4 arriba", "sobre el eje x, 2 a la derecha", "1 a la derecha y 1 arriba"]}, "r": {"pares": {"(3, 2)": "3 a la derecha y 2 arriba", "(0, 4)": "sobre el eje y, 4 arriba", "(2, 0)": "sobre el eje x, 2 a la derecha", "(1, 1)": "1 a la derecha y 1 arriba"}}, "e": "El primero es x y el segundo es y.", "n": "aplicar"}, {"t": "classify", "p": "¿Sobre qué eje está cada punto?", "o": {"elementos": ["(0, 5)", "(4, 0)", "(0, −2)", "(−3, 0)"], "categorias": ["Eje x", "Eje y"]}, "r": {"categorias": {"(0, 5)": "Eje y", "(4, 0)": "Eje x", "(0, −2)": "Eje y", "(−3, 0)": "Eje x"}}, "e": "Si x vale 0, está sobre el eje y; si y vale 0, sobre el eje x.", "n": "analizar"}, {"t": "fill_blank", "p": "Para y = x + 1, el par ordenado con x = 2 es (2, ___ )", "o": [], "r": {"huecos": [["3"]]}, "e": "y = 2 + 1.", "n": "aplicar"}], "4": [{"t": "multiple_choice", "p": "Si y pasa de 9 a 6 a 3, la función es…", "o": ["Decreciente", "Creciente", "Constante"], "r": {"correcta": "Decreciente"}, "e": "y disminuye.", "n": "aplicar"}, {"t": "numeric", "p": "La función pasa por (0, 3) y (2, 7). ¿Cuánto vale y cuando x = 0?", "o": {}, "r": {"acepta": [3]}, "e": "Es la ordenada al origen.", "n": "aplicar"}, {"t": "multi_select", "p": "¿Cuáles son funciones crecientes?", "o": ["y: 1, 3, 5", "y: 9, 6, 3", "y: 2, 4, 8", "y: 5, 5, 5"], "r": {"correctas": ["y: 1, 3, 5", "y: 2, 4, 8"]}, "e": "y aumenta al aumentar x.", "n": "analizar"}], "5": [{"t": "multiple_choice", "p": "Relámpago. En una función, cada x tiene…", "o": ["Un solo y", "Dos y", "Ningún y"], "r": {"correcta": "Un solo y"}, "e": "Esa es la definición.", "tiempo": 20, "n": "recordar"}, {"t": "numeric", "p": "Relámpago. y = x + 1 con x = 4 da…", "o": {}, "r": {"acepta": [5]}, "e": "4 + 1.", "tiempo": 25, "n": "recordar"}, {"t": "true_false", "p": "Relámpago. El par (3, 2) tiene x = 3 e y = 2.", "o": ["Verdadero", "Falso"], "r": {"correcta": "Verdadero"}, "e": "El primero es x.", "tiempo": 15, "n": "recordar"}, {"t": "fill_blank", "p": "Relámpago. Si y no cambia, la función es ___", "o": [], "r": {"huecos": [["constante"]]}, "e": "Se mantiene igual.", "tiempo": 25, "n": "recordar"}]}, "examen": [[1, {"t": "multiple_choice", "p": "Si y = 3x − 2, ¿cuánto vale y para x = 4?", "o": ["10", "14", "7", "12"], "r": {"correcta": "10"}, "e": "3 · 4 − 2.", "n": "aplicar"}], [1, {"t": "short_answer", "p": "Si y = x², ¿cuánto vale y para x = 5?", "o": {}, "r": {"acepta": ["25"]}, "e": "5².", "n": "aplicar"}], [1, {"t": "short_answer", "p": "Un compañero dijo que x = 2 con y = 4 e y = 5 es una función. ¿Cuántos valores de y puede tener cada x en una función?", "o": {}, "r": {"acepta": ["1", "uno"]}, "e": "Un único valor.", "n": "error"}], [2, {"t": "multiple_choice", "p": "En y = 3x − 1, ¿cuánto vale y cuando x = 2?", "o": ["5", "6", "7", "4"], "r": {"correcta": "5"}, "e": "3 · 2 − 1.", "n": "aplicar"}], [2, {"t": "short_answer", "p": "En y = 2x + 1, ¿cuánto vale y cuando x = 0?", "o": {}, "r": {"acepta": ["1"]}, "e": "2 · 0 + 1.", "n": "aplicar"}], [2, {"t": "short_answer", "p": "Un compañero completó y = 2x + 1 con x = 2 y escribió 4. ¿Cuál es el valor correcto de y?", "o": {}, "r": {"acepta": ["5"]}, "e": "2 · 2 + 1.", "n": "error"}], [3, {"t": "matching", "p": "Uní cada par ordenado con su ubicación.", "o": {"izquierda": ["(3, 2)", "(0, 4)", "(2, 0)", "(1, 1)"], "derecha": ["3 a la derecha y 2 arriba", "sobre el eje y, 4 arriba", "sobre el eje x, 2 a la derecha", "1 a la derecha y 1 arriba"]}, "r": {"pares": {"(3, 2)": "3 a la derecha y 2 arriba", "(0, 4)": "sobre el eje y, 4 arriba", "(2, 0)": "sobre el eje x, 2 a la derecha", "(1, 1)": "1 a la derecha y 1 arriba"}}, "e": "El primero es x y el segundo es y.", "n": "aplicar"}], [3, {"t": "numeric", "p": "Para y = x + 1, ¿cuánto vale y si x = 2?", "o": {}, "r": {"acepta": [3]}, "e": "2 + 1.", "n": "aplicar"}], [3, {"t": "short_answer", "p": "Un compañero ubicó (3, 2) avanzando 2 en x y 3 en y. ¿Cuántas unidades se avanza en x?", "o": {}, "r": {"acepta": ["3"]}, "e": "El primer número es x.", "n": "error"}], [4, {"t": "short_answer", "p": "La función pasa por (0, 2), (1, 4) y (2, 6). ¿Cuánto aumenta y por cada unidad de x?", "o": {}, "r": {"acepta": ["2"]}, "e": "y sube 2 cada vez.", "n": "aplicar"}], [4, {"t": "multiple_choice", "p": "Una función pasa por (0, 5), (1, 5) y (2, 5). Es…", "o": ["Constante", "Creciente", "Decreciente"], "r": {"correcta": "Constante"}, "e": "y no cambia.", "n": "analizar"}], [4, {"t": "multi_select", "p": "¿Cuáles son funciones decrecientes?", "o": ["y: 9, 6, 3", "y: 1, 3, 5", "y: 10, 7, 4", "y: 4, 4, 4"], "r": {"correctas": ["y: 9, 6, 3", "y: 10, 7, 4"]}, "e": "y disminuye al aumentar x.", "n": "analizar"}], [4, {"t": "short_answer", "p": "Un compañero dijo que y = 9, 6, 3 es creciente. ¿Cuánto disminuye y cada vez que x aumenta 1?", "o": {}, "r": {"acepta": ["3"]}, "e": "9 − 6 = 3.", "n": "error"}]]}
+{
+ "subject_id": "0b36ea19-5877-4077-a8bd-c62313d37658",
+ "tema": 10,
+ "practica": "Práctica general: funciones",
+ "examen_titulo": "Nivel jefe: funciones",
+ "niveles": {
+  "1": {
+   "objetivo": "Vas a reconocer cuándo una relación es una función, a identificar la variable independiente y la dependiente, y a calcular valores.",
+   "vas_a_ver": [
+    "Qué es una función",
+    "Variable independiente y dependiente",
+    "Calcular valores",
+    "Cuándo no es función"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Función",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Función",
+       "texto": "Una función es una relación en la que <b>a cada valor de x le corresponde un único valor de y</b>. La x es la variable independiente y la y, la dependiente."
+      },
+      {
+       "tipo": "importante",
+       "titulo": "Idea clave",
+       "texto": "En y = 2x + 1, si x = 3 entonces y = 7."
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "¿Es función?",
+     "bloques": [
+      {
+       "tipo": "tabla",
+       "titulo": "Relaciones",
+       "columnas": [
+        "Relación",
+        "¿Es función?"
+       ],
+       "filas": [
+        [
+         "Cada alumno y su edad",
+         "Sí"
+        ],
+        [
+         "Cada edad y sus alumnos",
+         "No"
+        ],
+        [
+         "x y 2x + 1",
+         "Sí"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Calcular y",
+     "bloques": [
+      {
+       "tipo": "ejemplo",
+       "titulo": "Calcular y = 2x + 1 para x = 3",
+       "texto": "Se reemplaza x por 3.",
+       "items": [
+        "y = 2 · 3 + 1.",
+        "y = 6 + 1.",
+        "y = 7."
+       ]
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "No es función",
+     "bloques": [
+      {
+       "tipo": "ejemplo",
+       "titulo": "A x = 2 le corresponden y = 4 e y = 5",
+       "texto": "Se mira cuántos valores de y tiene cada x.",
+       "items": [
+        "Al valor x = 2 le corresponden dos valores de y.",
+        "Una función da un solo valor para cada x.",
+        "No es una función."
+       ]
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "Calcular",
+    "planteo": "Calculá y para x = 3 en y = 2x + 1.",
+    "pasos": [
+     "Se reemplaza: y = 2 · 3 + 1.",
+     "y = 6 + 1.",
+     "y = 7."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "Calculá y para x = 4 en y = 3x − 2.",
+    "pasos": [
+     "Se reemplaza: y = 3 · 4 − 2.",
+     "y = 12 − 2 = ___ .",
+     "y = 10."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Calculá y para x = 5 en y = x². Después decidí si una relación con dos valores de y para x = 2 es función."
+   },
+   "tip": {
+    "titulo": "Un solo valor",
+    "texto": "En una función, cada x tiene un solo y. Si a una x le tocan dos valores de y, no es función."
+   },
+   "ojo": [
+    "Pensar que dos valores de y para una misma x es una función.",
+    "Cambiar x por y al reemplazar."
+   ],
+   "resumen": [
+    {
+     "titulo": "Función",
+     "texto": "A cada x le corresponde un único y."
+    },
+    {
+     "titulo": "Variable independiente",
+     "texto": "La x, la que elijo."
+    },
+    {
+     "titulo": "Variable dependiente",
+     "texto": "La y, la que se calcula."
+    },
+    {
+     "titulo": "No es función",
+     "texto": "Una x con dos valores de y."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Función",
+     "significado": "Relación con un único y para cada x."
+    },
+    {
+     "palabra": "Variable independiente",
+     "significado": "Se elige libremente."
+    },
+    {
+     "palabra": "Variable dependiente",
+     "significado": "Depende de la x."
+    },
+    {
+     "palabra": "Fórmula",
+     "significado": "Regla que calcula y a partir de x."
+    }
+   ],
+   "carpeta": [
+    "Decidí si cada relación es función y explicá por qué: a) cada alumno → su altura; b) cada altura → los alumnos que la tienen; c) cada número → su doble.",
+    "Para f(x) = 2x² − x + 3 calculá f(0), f(2) y f(−1).",
+    "Una plomera cobra 5.000 pesos por la visita y 7.500 por hora. Escribí la fórmula, decí cuál es la variable independiente y cuál la dependiente, y calculá cuánto cobra por 3 horas.",
+    "Un compañero dice que y = x² no es función porque 2 y −2 dan el mismo resultado. Explicá si tiene razón."
+   ],
+   "carpeta_nivel": [
+    "analizar",
+    "aplicar",
+    "analizar",
+    "error"
+   ],
+   "soluciones": {
+    "incompleto": "10.",
+    "solo": "y = 5² = 25. Con dos valores de y para x = 2 no es función.",
+    "carpeta": [
+     "a) Sí: cada alumno tiene una sola altura. b) No: una altura puede corresponder a varios alumnos. c) Sí.",
+     "f(0) = 3; f(2) = 8 − 2 + 3 = 9; f(−1) = 2 + 1 + 3 = 6.",
+     "y = 7.500x + 5.000. Independiente: las horas; dependiente: lo que cobra. Por 3 horas: 27.500 pesos.",
+     "No tiene razón: a cada x le corresponde un solo y. Que dos x distintos den el mismo y está permitido."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Qué es una función",
+      "ejemplo": {
+       "motor": "funciones",
+       "p": {
+        "modo": "es_funcion"
+       }
+      },
+      "ejercicio": {
+       "motor": "funciones_x",
+       "p": {
+        "modo": "es_funcion"
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Función",
+        "texto": "Una función es una relación entre dos variables en la que a cada valor de la primera le corresponde un único valor de la segunda."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Se la puede imaginar como una máquina: entra un valor de x, la máquina aplica siempre la misma regla y sale un solo valor de y. Si para algún valor de entrada salieran dos resultados distintos, la relación no sería función. En cambio, que dos entradas distintas den la misma salida sí está permitido."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Cada persona → su edad: es función.",
+         "Cada edad → las personas que la tienen: no es función.",
+         "x → x²: 2 y −2 dan 4, y sí es función."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "La fórmula de una función",
+      "ejemplo": {
+       "motor": "valor_numerico",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "valor_numerico_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Fórmula",
+        "texto": "La fórmula de una función es la regla escrita con letras que dice qué operaciones hay que hacer con cada valor de x para obtener su y."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Se escribe y = 3x + 2 o también f(x) = 3x + 2, que se lee «f de x». Para calcular el valor de la función en un número se reemplaza x por ese número: f(4) es el resultado de la fórmula cuando x vale 4, y se llama imagen de 4. Calcular imágenes es lo mismo que calcular valores numéricos."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "f(x) = 3x + 2 → f(4) = 3 · 4 + 2 = 14.",
+         "f(−1) = 3 · (−1) + 2 = −1.",
+         "Se respeta la jerarquía: primero potencias."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Variable independiente y dependiente",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Un remís cobra 900 pesos fijos más 300 por kilómetro",
+          "cols": [
+           "Pregunta",
+           "Respuesta",
+           "Variable"
+          ],
+          "filas": [
+           [
+            "¿Qué se elige o cambia libremente?",
+            "los kilómetros",
+            "independiente: x"
+           ],
+           [
+            "¿Qué se calcula a partir de eso?",
+            "el precio",
+            "dependiente: y"
+           ],
+           [
+            "¿Cuál es la regla?",
+            "y = 300x + 900",
+            "fórmula"
+           ]
+          ],
+          "cierre": "El precio depende de los kilómetros, y no al revés."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "Ubicá cada magnitud según sea la variable independiente o la dependiente.",
+        "items": [
+         [
+          "Horas de trabajo de un electricista",
+          0
+         ],
+         [
+          "Lo que cobra el electricista",
+          1
+         ],
+         [
+          "Kilos de pan comprados",
+          0
+         ],
+         [
+          "Lo que se paga por el pan",
+          1
+         ],
+         [
+          "Tiempo que una vela lleva encendida",
+          0
+         ],
+         [
+          "Altura que le queda a la vela",
+          1
+         ]
+        ],
+        "cajas": [
+         "Independiente (x)",
+         "Dependiente (y)"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Variables de una función",
+        "texto": "La variable independiente, x, es la que se elige o cambia libremente; la dependiente, y, es la que se calcula a partir de ella con la regla."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Para distinguirlas conviene preguntarse qué depende de qué: el precio de un viaje depende de los kilómetros recorridos, pero los kilómetros no dependen del precio. En una tabla, la independiente suele ir en la primera fila o columna, y en un gráfico, sobre el eje horizontal."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Kilómetros → x; precio → y.",
+         "Tiempo → x; altura de la vela → y.",
+         "y = 300x + 900."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Función",
+      "definicion": "Es una relación en la que a cada valor de x le corresponde un único valor de y.",
+      "ejemplo": "cada persona → su edad"
+     },
+     {
+      "concepto": "Cuándo no es función",
+      "definicion": "Si a algún valor de x le corresponden dos o más valores de y, la relación no es función.",
+      "ejemplo": "cada edad → las personas que la tienen"
+     },
+     {
+      "concepto": "Imagen",
+      "definicion": "Es el valor de y que se obtiene al reemplazar un valor de x en la fórmula de la función.",
+      "ejemplo": "f(x) = 3x + 2 → f(4) = 14"
+     },
+     {
+      "concepto": "Variable independiente",
+      "definicion": "Es la que se elige o cambia libremente y se representa con x, en el eje horizontal.",
+      "ejemplo": "los kilómetros recorridos"
+     },
+     {
+      "concepto": "Variable dependiente",
+      "definicion": "Es la que se calcula a partir de x con la regla de la función y se representa con y.",
+      "ejemplo": "el precio del viaje"
+     }
+    ]
+   }
+  },
+  "2": {
+   "objetivo": "Vas a completar tablas de valores de una función, a calcular y a partir de x y a hallar x a partir de y.",
+   "vas_a_ver": [
+    "Tablas de valores",
+    "Completar una tabla",
+    "Hallar x conociendo y",
+    "Detectar errores en tablas"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Tabla de valores",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Tabla de valores",
+       "texto": "Una tabla de valores muestra <b>pares (x, y)</b> de una función. Se arma reemplazando distintos valores de x en la fórmula."
+      },
+      {
+       "tipo": "importante",
+       "titulo": "Idea clave",
+       "texto": "Para y = 2x + 1: x = 0, 1, 2, 3 da y = 1, 3, 5, 7."
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Ejemplo",
+     "bloques": [
+      {
+       "tipo": "tabla",
+       "titulo": "y = 2x + 1",
+       "columnas": [
+        "x",
+        "Cuenta",
+        "y"
+       ],
+       "filas": [
+        [
+         "0",
+         "2 · 0 + 1",
+         "1"
+        ],
+        [
+         "1",
+         "2 · 1 + 1",
+         "3"
+        ],
+        [
+         "2",
+         "2 · 2 + 1",
+         "5"
+        ],
+        [
+         "3",
+         "2 · 3 + 1",
+         "7"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Completar",
+     "bloques": [
+      {
+       "tipo": "ejemplo",
+       "titulo": "Completar con x = 2 en y = 3x − 1",
+       "texto": "Se reemplaza x.",
+       "items": [
+        "y = 3 · 2 − 1.",
+        "y = 6 − 1.",
+        "y = 5."
+       ]
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Hallar x",
+     "bloques": [
+      {
+       "tipo": "ejemplo",
+       "titulo": "¿Qué x da y = 9 en y = 2x + 1?",
+       "texto": "Se plantea una ecuación.",
+       "items": [
+        "2x + 1 = 9.",
+        "2x = 8.",
+        "x = 4."
+       ]
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "Completar",
+    "planteo": "Completá la tabla de y = 3x − 1 para x = 2.",
+    "pasos": [
+     "Se reemplaza: 3 · 2 − 1.",
+     "6 − 1 = 5.",
+     "y = 5."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "¿Qué valor de x da y = 9 en y = 2x + 1?",
+    "pasos": [
+     "Se plantea: 2x + 1 = 9.",
+     "2x = 8, entonces x = ___ .",
+     "x = 4."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Armá la tabla de y = 2x + 1 con x = 0, 1, 2, 3 y buscá qué x da y = 7."
+   },
+   "tip": {
+    "titulo": "Cada fila, un par",
+    "texto": "Cada fila de la tabla es un par (x, y). Si cambiás el valor de x, tenés que volver a calcular y."
+   },
+   "ojo": [
+    "Copiar el mismo valor de y en todas las filas.",
+    "Calcular y y no verificar con la fórmula."
+   ],
+   "resumen": [
+    {
+     "titulo": "Tabla",
+     "texto": "Lista de pares (x, y)."
+    },
+    {
+     "titulo": "Completar",
+     "texto": "Reemplazar x en la fórmula."
+    },
+    {
+     "titulo": "Hallar x",
+     "texto": "Plantear la ecuación con y."
+    },
+    {
+     "titulo": "Controlar",
+     "texto": "Verificar con la fórmula."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Tabla de valores",
+     "significado": "Pares (x, y) de una función."
+    },
+    {
+     "palabra": "Par ordenado",
+     "significado": "(x, y)."
+    },
+    {
+     "palabra": "Reemplazar",
+     "significado": "Poner un número en lugar de la letra."
+    },
+    {
+     "palabra": "Fórmula",
+     "significado": "Regla de la función."
+    }
+   ],
+   "carpeta": [
+    "Armá la tabla de y = −2x + 5 para x = −2, −1, 0, 1 y 2.",
+    "Para y = 4x − 7, encontrá el valor de x que tiene imagen 21 y el que tiene imagen −15.",
+    "Un remís cobra y = 400x + 1.200 (x en km). Si un viaje costó 7.600 pesos, ¿cuántos kilómetros se recorrieron? Armá además la tabla para 0, 5 y 10 km.",
+    "En una tabla de y = 3x − 4 aparece la fila x = −2 → y = 2. Encontrá el error, explicalo y corregí la fila."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
+   ],
+   "soluciones": {
+    "incompleto": "4.",
+    "solo": "Con y = 2x + 1: x = 0, 1, 2, 3 da y = 1, 3, 5, 7. Para y = 7, x = 3.",
+    "carpeta": [
+     "x = −2 → 9; −1 → 7; 0 → 5; 1 → 3; 2 → 1.",
+     "4x − 7 = 21 → x = 7. 4x − 7 = −15 → x = −2.",
+     "400x + 1.200 = 7.600 → x = 16 km. Tabla: 0 → 1.200; 5 → 3.200; 10 → 5.200.",
+     "3 · (−2) − 4 = −6 − 4 = −10. Seguramente tomó 3 · (−2) como +6."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Tabla de valores",
+      "ejemplo": {
+       "motor": "patron_figuras",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "funcion_tabla",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Tabla de valores",
+        "texto": "Una tabla de valores es una lista ordenada de pares de números: cada valor de x elegido junto con el valor de y que le asigna la función."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Para armarla se eligen algunos valores de x, conviene que sean cercanos y fáciles, y se reemplaza cada uno en la fórmula. La tabla permite ver de un vistazo cómo se comporta la función: si y crece, si baja o cuánto cambia de una fila a la otra. También sirve después para hacer el gráfico."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "y = 3x + 1: x = 1 → 4; x = 2 → 7; x = 3 → 10.",
+         "Cada fila de la tabla es un par (x, y).",
+         "Los negativos se reemplazan entre paréntesis."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Hallar x conociendo y",
+      "ejemplo": {
+       "motor": "cuenta_renglones",
+       "p": {
+        "items": [
+         {
+          "nombre": "y = 4x − 3 · ¿para qué x da y = 17?",
+          "pasos": [
+           {
+            "c": "[17] = 4x − 3",
+            "t": "Ahora se conoce y y falta x: se reemplaza y por 17. Queda una ecuación."
+           },
+           {
+            "c": "17 [+ 3] = 4x",
+            "t": "Se suma 3 en los dos miembros: 20 = 4x."
+           },
+           {
+            "c": "x = [20 ÷ 4] = 5",
+            "t": "Se divide por 4. Control: 4 · 5 − 3 = 17."
+           }
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ecuacion",
+       "p": {
+        "modo": "simple"
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Valor de x",
+        "texto": "Para encontrar qué valor de x tiene una imagen conocida se reemplaza y por ese número y se resuelve la ecuación que queda."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Calcular y a partir de x es hacer cuentas hacia adelante; encontrar x a partir de y es recorrer el camino al revés, con operaciones inversas. Sirve cuando la pregunta es cuánto tiempo pasó o cuántos kilómetros se recorrieron, sabiendo cuánto se pagó o cuánto mide algo."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "y = 4x − 3 y y = 17 → x = 5.",
+         "Remís: 300x + 900 = 4.500 → x = 12 km.",
+         "Siempre se controla reemplazando."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Encontrar errores en una tabla",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Tabla de y = 2x − 5",
+          "cols": [
+           "x",
+           "Cálculo",
+           "y"
+          ],
+          "filas": [
+           [
+            "−1",
+            "2 · (−1) − 5",
+            "−7"
+           ],
+           [
+            "0",
+            "2 · 0 − 5",
+            "−5"
+           ],
+           [
+            "1",
+            "2 · 1 − 5",
+            "−3"
+           ],
+           [
+            "2",
+            "2 · 2 − 5",
+            "−1"
+           ],
+           [
+            "4",
+            "2 · 4 − 5",
+            "3 (no 13)"
+           ]
+          ],
+          "cierre": "Cuando x aumenta 1, y aumenta 2: una fila que rompe ese patrón hay que revisarla."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿La fila está bien calculada para y = −3x + 4?",
+        "items": [
+         [
+          "x = 0 → y = 4",
+          0
+         ],
+         [
+          "x = 1 → y = 7",
+          1
+         ],
+         [
+          "x = 2 → y = −2",
+          0
+         ],
+         [
+          "x = −1 → y = 1",
+          1
+         ],
+         [
+          "x = −2 → y = 10",
+          0
+         ],
+         [
+          "x = 3 → y = −13",
+          1
+         ]
+        ],
+        "cajas": [
+         "Bien",
+         "Mal"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Controlar una tabla",
+        "texto": "Una tabla se controla reemplazando cada x en la fórmula y también mirando si los cambios de y entre filas siguen un patrón."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En funciones como y = 2x − 5, cada vez que x aumenta en 1, y aumenta siempre lo mismo. Si una fila rompe ese patrón, probablemente tiene un error de cuenta, a menudo con los signos o con el orden de las operaciones. Revisar esa fila con la fórmula confirma dónde está la falla."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "y = 2x − 5: si x sube 1, y sube 2.",
+         "x = 4: 2 · 4 − 5 = 3, no 13.",
+         "Errores típicos: signos y jerarquía."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Tabla de valores",
+      "definicion": "Es una lista de pares (x, y) que se arma reemplazando valores elegidos de x en la fórmula.",
+      "ejemplo": "y = 3x + 1: (1, 4), (2, 7)"
+     },
+     {
+      "concepto": "Elegir los valores",
+      "definicion": "Conviene elegir valores de x cercanos y fáciles, incluyendo el cero y algunos negativos.",
+      "ejemplo": "x = −1, 0, 1, 2"
+     },
+     {
+      "concepto": "Hallar x",
+      "definicion": "Se reemplaza y por el valor conocido y se resuelve la ecuación con operaciones inversas.",
+      "ejemplo": "4x − 3 = 17 → x = 5"
+     },
+     {
+      "concepto": "Patrón de la tabla",
+      "definicion": "En funciones como y = 2x − 5, cada vez que x aumenta 1, y cambia siempre lo mismo.",
+      "ejemplo": "sube 2 en cada fila"
+     },
+     {
+      "concepto": "Controlar",
+      "definicion": "Una fila que rompe el patrón se revisa con la fórmula para encontrar el error de cuenta.",
+      "ejemplo": "2 · 4 − 5 = 3, no 13"
+     }
+    ]
+   }
+  },
+  "3": {
+   "objetivo": "Vas a ubicar puntos en el plano cartesiano, a leer pares ordenados y a graficar puntos de una función.",
+   "vas_a_ver": [
+    "Los ejes",
+    "Pares ordenados",
+    "Ubicar puntos",
+    "Graficar una función"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Plano cartesiano",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Plano cartesiano",
+       "texto": "El plano cartesiano tiene dos ejes: el <b>horizontal (x)</b> y el <b>vertical (y)</b>. Cada punto es un <b>par ordenado (x, y)</b>."
+      },
+      {
+       "tipo": "importante",
+       "titulo": "Idea clave",
+       "texto": "El punto (3, 2) está 3 unidades a la derecha y 2 hacia arriba del origen."
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Ejemplos",
+     "bloques": [
+      {
+       "tipo": "tabla",
+       "titulo": "Dónde está cada punto",
+       "columnas": [
+        "Punto",
+        "Ubicación"
+       ],
+       "filas": [
+        [
+         "(3, 2)",
+         "3 a la derecha, 2 arriba"
+        ],
+        [
+         "(−1, 4)",
+         "1 a la izquierda, 4 arriba"
+        ],
+        [
+         "(0, −3)",
+         "3 abajo, sobre el eje y"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Ubicar un punto",
+     "bloques": [
+      {
+       "tipo": "ejemplo",
+       "titulo": "Ubicar el punto (3, 2)",
+       "texto": "Se parte del origen.",
+       "items": [
+        "Se avanza 3 sobre el eje x.",
+        "Se sube 2 sobre el eje y.",
+        "Se marca el punto."
+       ]
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Graficar",
+     "bloques": [
+      {
+       "tipo": "ejemplo",
+       "titulo": "Graficar y = x + 1 con x = 2",
+       "texto": "Se calcula y y se marca el par.",
+       "items": [
+        "y = 2 + 1 = 3.",
+        "El par ordenado es (2, 3).",
+        "Se marca el punto (2, 3)."
+       ]
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "Ubicar",
+    "planteo": "Ubicá el punto (3, 2) en el plano.",
+    "pasos": [
+     "Se avanza 3 sobre el eje x.",
+     "Se sube 2 sobre el eje y.",
+     "El punto está en (3, 2)."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "Graficar un punto de y = x + 1 con x = 2.",
+    "pasos": [
+     "y = 2 + 1 = ___ .",
+     "El par ordenado es (2, 3).",
+     "Se marca el punto (2, 3)."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Calcular los pares de y = x + 1 para x = 0, 1, 2 y ubicarlos en el plano."
+   },
+   "tip": {
+    "titulo": "Primero x, después y",
+    "texto": "En un par ordenado, el primer número es x, el horizontal; el segundo es y, el vertical. El orden importa."
+   },
+   "ojo": [
+    "Intercambiar x con y al ubicar el punto.",
+    "Contar desde cualquier lugar y no desde el origen."
+   ],
+   "resumen": [
+    {
+     "titulo": "Ejes",
+     "texto": "Horizontal x y vertical y."
+    },
+    {
+     "titulo": "Par ordenado",
+     "texto": "(x, y), el orden importa."
+    },
+    {
+     "titulo": "Origen",
+     "texto": "El punto (0, 0)."
+    },
+    {
+     "titulo": "Graficar",
+     "texto": "Calcular pares y marcarlos."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Plano cartesiano",
+     "significado": "Plano con dos ejes."
+    },
+    {
+     "palabra": "Eje x",
+     "significado": "Eje horizontal."
+    },
+    {
+     "palabra": "Eje y",
+     "significado": "Eje vertical."
+    },
+    {
+     "palabra": "Origen",
+     "significado": "Punto donde se cruzan los ejes."
+    }
+   ],
+   "carpeta": [
+    "Dibujá un plano cartesiano y ubicá los puntos A(3, 2), B(−4, 1), C(−2, −3), D(0, −4) y E(5, 0).",
+    "Escribí en qué cuadrante o sobre qué eje está cada uno de estos puntos: A(3, 2), B(−4, 1), C(−2, −3), D(0, −4) y E(5, 0).",
+    "Armá una tabla de y = 2x − 3 para x = −1, 0, 1, 2 y 3, ubicá los puntos y unilos. ¿Qué forma tiene el gráfico?",
+    "Un compañero ubicó el punto (2, −5) yendo 2 hacia abajo y 5 a la derecha. Explicá el error y marcá bien el punto."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
+   ],
+   "soluciones": {
+    "incompleto": "3.",
+    "solo": "Para x = 0, 1, 2 en y = x + 1 se obtiene (0, 1), (1, 2) y (2, 3).",
+    "carpeta": [
+     "Para cada punto, primero x (derecha o izquierda) y después y (arriba o abajo).",
+     "A: primero. B: segundo. C: tercero. D: sobre el eje y. E: sobre el eje x.",
+     "(−1, −5), (0, −3), (1, −1), (2, 1), (3, 3). Los puntos quedan alineados: es una recta.",
+     "Invirtió el orden: el primer número es x. Se va 2 a la derecha y 5 hacia abajo: queda en el cuarto cuadrante."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Ubicar puntos en el plano",
+      "ejemplo": {
+       "motor": "plano_cartesiano",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "coordenadas_plano",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Plano cartesiano",
+        "texto": "El plano cartesiano está formado por dos rectas numéricas perpendiculares, el eje x horizontal y el eje y vertical, que se cortan en el origen (0, 0)."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Cada punto se ubica con un par ordenado (x, y): el primer número dice cuánto moverse a la derecha o a la izquierda desde el origen, y el segundo, cuánto subir o bajar. El orden importa: (2, 5) y (5, 2) son puntos distintos. Así, cada fila de una tabla se convierte en un punto."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "(3, −2): 3 a la derecha y 2 hacia abajo.",
+         "(0, 4) está sobre el eje y.",
+         "(2, 5) y (5, 2) no son el mismo punto."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Los cuatro cuadrantes",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Signos de las coordenadas",
+          "cols": [
+           "Cuadrante",
+           "x",
+           "y",
+           "Ejemplo"
+          ],
+          "filas": [
+           [
+            "Primero",
+            "+",
+            "+",
+            "(3, 2)"
+           ],
+           [
+            "Segundo",
+            "−",
+            "+",
+            "(−2, 3)"
+           ],
+           [
+            "Tercero",
+            "−",
+            "−",
+            "(−4, −1)"
+           ],
+           [
+            "Cuarto",
+            "+",
+            "−",
+            "(5, −3)"
+           ]
+          ],
+          "cierre": "Se numeran en sentido contrario a las agujas del reloj. Los puntos sobre los ejes no están en ningún cuadrante."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "Ubicá cada punto en su cuadrante.",
+        "items": [
+         [
+          "(4, 1)",
+          0
+         ],
+         [
+          "(−3, 6)",
+          1
+         ],
+         [
+          "(−2, −7)",
+          2
+         ],
+         [
+          "(5, −5)",
+          3
+         ],
+         [
+          "(1, 8)",
+          0
+         ],
+         [
+          "(−6, 2)",
+          1
+         ]
+        ],
+        "cajas": [
+         "Primero",
+         "Segundo",
+         "Tercero",
+         "Cuarto"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Cuadrantes",
+        "texto": "Los ejes dividen el plano en cuatro regiones llamadas cuadrantes, y en cada una los signos de x y de y son siempre los mismos."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Mirando solo los signos se sabe en qué zona está un punto sin dibujarlo: x positivo es a la derecha del eje y, x negativo a la izquierda, y positivo arriba del eje x, y negativo abajo. Los puntos con alguna coordenada igual a cero quedan sobre un eje y no pertenecen a ningún cuadrante."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "(−2, 3): izquierda y arriba, segundo cuadrante.",
+         "(5, −3): derecha y abajo, cuarto.",
+         "(0, −4) está sobre el eje y."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Graficar una función",
+      "ejemplo": {
+       "motor": "funcion_lineal",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí el punto que pertenece al gráfico de cada función.",
+        "items": [
+         {
+          "cons": "y = 2x + 1",
+          "ops": [
+           "(3, 7)",
+           "(7, 3)",
+           "(3, 6)"
+          ],
+          "ayuda": "Reemplazá x = 3."
+         },
+         {
+          "cons": "y = −x + 4",
+          "ops": [
+           "(1, 3)",
+           "(1, 5)",
+           "(4, 4)"
+          ],
+          "ayuda": "Reemplazá x y fijate si da la y del punto."
+         },
+         {
+          "cons": "y = x² − 1",
+          "ops": [
+           "(−2, 3)",
+           "(2, 5)",
+           "(3, 2)"
+          ],
+          "ayuda": "(−2)² − 1 = 3."
+         },
+         {
+          "cons": "y = 3x",
+          "ops": [
+           "(−1, −3)",
+           "(−1, 3)",
+           "(3, 1)"
+          ],
+          "ayuda": "3 · (−1) = −3."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Gráfico de una función",
+        "texto": "El gráfico de una función es el conjunto de todos los puntos (x, y) del plano que cumplen su fórmula."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Para dibujarlo se arma una tabla, se ubica cada par como un punto y se unen los puntos siguiendo la forma que muestran. Cuando la fórmula es del tipo y = ax + b, los puntos quedan alineados y el gráfico es una recta. Un punto pertenece al gráfico solo si al reemplazar su x en la fórmula se obtiene su y."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "y = 2x + 1: (0, 1), (1, 3), (2, 5).",
+         "(3, 7) pertenece: 2 · 3 + 1 = 7.",
+         "(3, 6) no pertenece."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Plano cartesiano",
+      "definicion": "Son dos rectas numéricas perpendiculares, el eje x y el eje y, que se cortan en el origen.",
+      "ejemplo": "origen (0, 0)"
+     },
+     {
+      "concepto": "Par ordenado",
+      "definicion": "Primero se escribe la coordenada x y después la y, y cambiar el orden cambia el punto.",
+      "ejemplo": "(2, 5) ≠ (5, 2)"
+     },
+     {
+      "concepto": "Cuadrantes",
+      "definicion": "Son las cuatro regiones en que los ejes dividen el plano, cada una con sus signos de x y de y.",
+      "ejemplo": "(−2, 3) está en el segundo"
+     },
+     {
+      "concepto": "Puntos sobre los ejes",
+      "definicion": "Si una coordenada es cero, el punto está sobre un eje y no pertenece a ningún cuadrante.",
+      "ejemplo": "(0, −4) está sobre el eje y"
+     },
+     {
+      "concepto": "Gráfico",
+      "definicion": "Es el conjunto de puntos que cumplen la fórmula, y se dibuja a partir de una tabla de valores.",
+      "ejemplo": "y = 2x + 1 pasa por (3, 7)"
+     }
+    ]
+   }
+  },
+  "4": {
+   "objetivo": "Vas a leer gráficos y tablas: reconocer si una función crece, decrece o se mantiene constante, y hallar el valor de y cuando x = 0.",
+   "vas_a_ver": [
+    "Crecer, decrecer o mantenerse",
+    "Cuánto cambia y",
+    "Valor inicial",
+    "Interpretar con un contexto"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Interpretar un gráfico",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Interpretar un gráfico",
+       "texto": "Una función es <b>creciente</b> si y aumenta cuando x aumenta, <b>decreciente</b> si y disminuye y <b>constante</b> si y no cambia."
+      },
+      {
+       "tipo": "importante",
+       "titulo": "Idea clave",
+       "texto": "La ordenada al origen es el valor de y cuando x = 0."
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Ejemplos",
+     "bloques": [
+      {
+       "tipo": "tabla",
+       "titulo": "Comportamiento",
+       "columnas": [
+        "Valores de y",
+        "Función"
+       ],
+       "filas": [
+        [
+         "2, 4, 6",
+         "Creciente"
+        ],
+        [
+         "9, 6, 3",
+         "Decreciente"
+        ],
+        [
+         "5, 5, 5",
+         "Constante"
+        ]
+       ],
+       "iguales": true
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Creciente",
+     "bloques": [
+      {
+       "tipo": "ejemplo",
+       "titulo": "Puntos (0, 2), (1, 4) y (2, 6)",
+       "texto": "Se mira cómo cambia y.",
+       "items": [
+        "y aumenta de 2 a 4 y a 6.",
+        "Cuando x crece, y crece.",
+        "La función es creciente."
+       ]
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Ordenada al origen",
+     "bloques": [
+      {
+       "tipo": "ejemplo",
+       "titulo": "Función que pasa por (0, 3) y (2, 7)",
+       "texto": "Se busca el y cuando x = 0.",
+       "items": [
+        "La ordenada al origen es el y cuando x = 0.",
+        "En el punto (0, 3), y vale 3.",
+        "La ordenada al origen es 3."
+       ]
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "Crece o decrece",
+    "planteo": "Los puntos son (0, 2), (1, 4) y (2, 6). ¿La función crece o decrece?",
+    "pasos": [
+     "y pasa de 2 a 4 y a 6.",
+     "Cuando x aumenta, y aumenta.",
+     "La función es creciente."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "La función pasa por (0, 3) y (2, 7). ¿Cuál es su ordenada al origen?",
+    "pasos": [
+     "Es el valor de y cuando x = ___ .",
+     "En (0, 3), y vale 3.",
+     "La ordenada al origen es 3."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "tu turno",
+    "planteo": "Una función pasa por (0, 9), (1, 6) y (2, 3). Decidí si crece o decrece y cuánto cambia y por cada unidad de x."
+   },
+   "tip": {
+    "titulo": "Mirar los valores",
+    "texto": "Para saber si una función crece o decrece, comparás los valores de y en orden. No alcanza con mirar uno solo."
+   },
+   "ojo": [
+    "Decir que crece cuando y baja.",
+    "Confundir el valor de y con el de x al leer un punto."
+   ],
+   "resumen": [
+    {
+     "titulo": "Creciente",
+     "texto": "y aumenta cuando x aumenta."
+    },
+    {
+     "titulo": "Decreciente",
+     "texto": "y disminuye cuando x aumenta."
+    },
+    {
+     "titulo": "Constante",
+     "texto": "y no cambia."
+    },
+    {
+     "titulo": "Ordenada al origen",
+     "texto": "El y cuando x = 0."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Creciente",
+     "significado": "Sube de izquierda a derecha."
+    },
+    {
+     "palabra": "Decreciente",
+     "significado": "Baja de izquierda a derecha."
+    },
+    {
+     "palabra": "Constante",
+     "significado": "Se mantiene igual."
+    },
+    {
+     "palabra": "Ordenada al origen",
+     "significado": "Valor de y en x = 0."
+    }
+   ],
+   "carpeta": [
+    "Para cada función, escribí el valor inicial y decí si es creciente, decreciente o constante: a) y = 4x − 1; b) y = −x + 6; c) y = 3.",
+    "Una función pasa por (0, 2) y (3, 11) y su gráfico es una recta. ¿Cuál es su valor inicial y cuánto sube y por cada paso de x? Escribí su fórmula.",
+    "Un bidón tiene 20 litros y se usan 2,5 litros por día: y = −2,5x + 20. Explicá qué significan el 20 y el −2,5, y calculá en cuántos días se vacía.",
+    "Un compañero dice que y = −3x + 5 es creciente porque el 5 es positivo. Explicá el error."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "analizar",
+    "analizar",
+    "error"
+   ],
+   "soluciones": {
+    "incompleto": "3.",
+    "solo": "La función pasa por (0, 9), (1, 6) y (2, 3): es decreciente y y disminuye 3 por cada unidad de x.",
+    "carpeta": [
+     "a) Empieza en −1, creciente. b) Empieza en 6, decreciente. c) Vale 3 siempre, constante.",
+     "Valor inicial 2. De x = 0 a x = 3, y sube 9: 3 por paso. y = 3x + 2.",
+     "20 son los litros al empezar y −2,5 lo que baja por día. Se vacía cuando y = 0: 2,5x = 20, x = 8 días.",
+     "El crecimiento lo decide el número que multiplica a x, que es −3: la función es decreciente. El 5 es el valor inicial."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Valor inicial y cuánto cambia y",
+      "ejemplo": {
+       "motor": "funcion_lineal",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada función con su valor inicial y lo que cambia y por cada paso de x.",
+        "items": [
+         {
+          "pares": [
+           [
+            "y = 2x + 5",
+            "empieza en 5 y sube 2"
+           ],
+           [
+            "y = −3x + 1",
+            "empieza en 1 y baja 3"
+           ],
+           [
+            "y = x − 4",
+            "empieza en −4 y sube 1"
+           ],
+           [
+            "y = 6",
+            "empieza en 6 y no cambia"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "y = 4x",
+            "empieza en 0 y sube 4"
+           ],
+           [
+            "y = −x + 7",
+            "empieza en 7 y baja 1"
+           ],
+           [
+            "y = 5x − 2",
+            "empieza en −2 y sube 5"
+           ],
+           [
+            "y = −2x − 3",
+            "empieza en −3 y baja 2"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Valor inicial",
+        "texto": "El valor inicial de una función es el valor de y cuando x vale 0; en el gráfico es el punto donde la línea corta al eje y, llamado ordenada al origen."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En una fórmula como y = 2x + 5, el valor inicial es 5, porque al reemplazar x por 0 el término con x desaparece. El número que multiplica a x dice cuánto cambia y cada vez que x aumenta en 1: si es positivo, y sube esa cantidad; si es negativo, baja. Con esos dos datos ya se puede imaginar el gráfico."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "y = 2x + 5: empieza en 5 y sube 2 por paso.",
+         "y = −3x + 1: empieza en 1 y baja 3.",
+         "En una tabla, el valor inicial es la y de x = 0."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Crecer, decrecer o mantenerse",
+      "ejemplo": {
+       "motor": "funciones",
+       "p": {
+        "modo": "grafico"
+       }
+      },
+      "ejercicio": {
+       "motor": "funciones_x",
+       "p": {
+        "modo": "grafico"
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Crecimiento",
+        "texto": "Una función es creciente si al aumentar x también aumenta y, decreciente si y disminuye, y constante si y se mantiene igual."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "El gráfico se lee siempre de izquierda a derecha, que es el sentido en que aumenta x: si la línea sube es creciente, si baja es decreciente y si queda horizontal es constante. En las funciones de la forma y = ax + b lo decide el signo del número que multiplica a x, no el del valor inicial."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "y = 3x − 2: creciente.",
+         "y = −x + 5: decreciente, aunque el 5 sea positivo.",
+         "y = 4: constante, una recta horizontal."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Interpretar en un contexto",
+      "ejemplo": {
+       "motor": "cuenta_renglones",
+       "p": {
+        "items": [
+         {
+          "nombre": "Un tanque tiene 600 litros y pierde 40 por hora: y = −40x + 600",
+          "pasos": [
+           {
+            "c": "x: [horas] · y: [litros que quedan]",
+            "t": "Primero se decide qué representa cada variable, con su unidad."
+           },
+           {
+            "c": "Valor inicial: [600]",
+            "t": "Con x = 0, al comienzo, el tanque tiene 600 litros."
+           },
+           {
+            "c": "Cambio: [−40] por hora",
+            "t": "El número que multiplica a x es −40: cada hora quedan 40 litros menos. La función es decreciente."
+           },
+           {
+            "c": "0 = −40x + 600 → x = [15]",
+            "t": "¿Cuándo se vacía? Cuando y = 0: 40x = 600 y x = 15. A las 15 horas no queda agua."
+           }
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí la interpretación correcta de cada dato.",
+        "items": [
+         {
+          "cons": "Remís: y = 300x + 900 (x en km, y en pesos). ¿Qué significa el 900?",
+          "ops": [
+           "Lo que cuesta subir, sin recorrer nada",
+           "Lo que cuesta cada kilómetro",
+           "El precio de un viaje de 900 km"
+          ],
+          "ayuda": "Es el valor inicial: x = 0."
+         },
+         {
+          "cons": "Vela: y = −2x + 20 (x en horas, y en cm). ¿Qué significa el −2?",
+          "ops": [
+           "Se acorta 2 cm por hora",
+           "Mide 2 cm al principio",
+           "Dura 2 horas"
+          ],
+          "ayuda": "Es lo que cambia y por cada hora."
+         },
+         {
+          "cons": "Ahorro: y = 5.000x + 12.000 (x en meses). ¿Cuánto hay a los 4 meses?",
+          "ops": [
+           "32.000",
+           "20.000",
+           "17.000"
+          ],
+          "ayuda": "5.000 · 4 + 12.000."
+         },
+         {
+          "cons": "Vela: y = −2x + 20. ¿Cuándo se consume entera?",
+          "ops": [
+           "A las 10 horas",
+           "A las 20 horas",
+           "A las 2 horas"
+          ],
+          "ayuda": "Cuando y = 0: 2x = 20."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Interpretar",
+        "texto": "Interpretar una función en un contexto es explicar con palabras qué significan sus variables, su valor inicial y su forma de cambiar en esa situación concreta."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Los números de la fórmula tienen sentido: el valor inicial es cómo empieza la situación y el que multiplica a x es cuánto cambia por cada unidad. Muchas preguntas se responden igualando y a un número, como cuándo se vacía un tanque. Las respuestas tienen que tener sentido: no hay horas negativas ni litros de menos."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "y = −40x + 600: empieza con 600 L y pierde 40 por hora.",
+         "Se vacía cuando y = 0: x = 15 h.",
+         "Siempre se responde con la unidad."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Valor inicial",
+      "definicion": "Es el valor de y cuando x vale cero y marca dónde corta el gráfico al eje y.",
+      "ejemplo": "y = 2x + 5 empieza en 5"
+     },
+     {
+      "concepto": "Cuánto cambia y",
+      "definicion": "El número que multiplica a x indica cuánto sube o baja y cada vez que x aumenta uno.",
+      "ejemplo": "y = −3x + 1 baja 3 por paso"
+     },
+     {
+      "concepto": "Creciente y decreciente",
+      "definicion": "Si y aumenta cuando aumenta x la función crece, y si y disminuye la función decrece.",
+      "ejemplo": "y = 3x − 2 crece"
+     },
+     {
+      "concepto": "Constante",
+      "definicion": "Si y no cambia cuando cambia x, la función es constante y su gráfico es una recta horizontal.",
+      "ejemplo": "y = 4"
+     },
+     {
+      "concepto": "Interpretar",
+      "definicion": "Cada número de la fórmula tiene un significado en la situación, y las respuestas llevan su unidad.",
+      "ejemplo": "el tanque se vacía a las 15 horas"
+     }
+    ]
+   }
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "classify",
+    "p": "[[esquema]] Ubicá cada relación según sea función o no.",
+    "o": {
+     "elementos": [
+      "Cada auto → su patente",
+      "Cada alumno → su fecha de nacimiento",
+      "Cada número → su triple",
+      "Cada letra → las palabras que empiezan con ella",
+      "Cada país → sus ciudades",
+      "Cada número → sus divisores"
+     ],
+     "categorias": [
+      "Es función",
+      "No es función"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Cada alumno → su fecha de nacimiento": "Es función",
+      "Cada número → su triple": "Es función",
+      "Cada número → sus divisores": "No es función",
+      "Cada país → sus ciudades": "No es función",
+      "Cada auto → su patente": "Es función",
+      "Cada letra → las palabras que empiezan con ella": "No es función"
+     }
+    },
+    "e": "Es función si a cada elemento de salida le toca un solo valor. Un número tiene varios divisores y un país, muchas ciudades.",
+    "n": "analizar"
+   },
+   {
+    "t": "numeric",
+    "p": "[[simulador:x,-3,4,1;y = 3x − 2,3*x-2]] Mové el control y mirá cómo cambia y. Si f(x) = 3x − 2, ¿cuánto vale f(−3)?",
+    "o": {},
+    "r": {
+     "acepta": [
+      -11
+     ]
+    },
+    "e": "3 · (−3) − 2 = −9 − 2 = −11.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Brenda calculó f(−2) para f(x) = x² − 4x. Tocá la línea que tiene el error.",
+    "o": {
+     "segmentos": [
+      "Reemplazo: (−2)² − 4 · (−2)",
+      "(−2)² = 4",
+      "4 · (−2) = −8",
+      "4 − 8 = −4"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      3
+     ]
+    },
+    "e": "Se resta −8, que es sumar 8: 4 − (−8) = 4 + 8 = 12.",
+    "n": "error"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Uní cada situación con su variable independiente.",
+    "o": {
+     "izquierda": [
+      "El precio de un viaje en taxi",
+      "La altura de una vela encendida",
+      "Lo que se paga por la carne",
+      "El área de un cuadrado"
+     ],
+     "derecha": [
+      "los kilómetros recorridos",
+      "el tiempo que lleva encendida",
+      "los kilos comprados",
+      "la medida del lado"
+     ]
+    },
+    "r": {
+     "pares": {
+      "El precio de un viaje en taxi": "los kilómetros recorridos",
+      "La altura de una vela encendida": "el tiempo que lleva encendida",
+      "Lo que se paga por la carne": "los kilos comprados",
+      "El área de un cuadrado": "la medida del lado"
+     }
+    },
+    "e": "La independiente es la que se elige o cambia libremente; la otra se calcula a partir de ella.",
+    "n": "analizar"
+   }
+  ],
+  "2": [
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] Completá la tabla de y = 5x − 2. x = 0 → y = ___ → x = 1 → y = 3 → x = 2 → y = ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "−2",
+       "-2"
+      ],
+      [
+       "8"
+      ]
+     ]
+    },
+    "e": "5 · 0 − 2 = −2 y 5 · 2 − 2 = 8. Cada vez que x sube 1, y sube 5.",
+    "n": "aplicar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Ordená los pasos para saber para qué x la función y = 3x + 7 vale 25.",
+    "o": [
+     "Reemplazar y por 25: 25 = 3x + 7",
+     "Controlar: 3 · 6 + 7 = 25",
+     "Dividir por 3: x = 6",
+     "Restar 7 en los dos miembros: 18 = 3x"
+    ],
+    "r": {
+     "orden": [
+      "Reemplazar y por 25: 25 = 3x + 7",
+      "Restar 7 en los dos miembros: 18 = 3x",
+      "Dividir por 3: x = 6",
+      "Controlar: 3 · 6 + 7 = 25"
+     ]
+    },
+    "e": "Se reemplaza y, se resuelve con operaciones inversas y se controla.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿Qué tabla corresponde a y = −2x + 3?",
+    "o": [
+     "Ale: | x: 0, 1, 2 | y: 3, 1, −1",
+     "Gio: | x: 0, 1, 2 | y: −2, 1, 4",
+     "Fer: | x: 0, 1, 2 | y: 3, 5, 7"
+    ],
+    "r": {
+     "correcta": "Ale: | x: 0, 1, 2 | y: 3, 1, −1"
+    },
+    "e": "−2 · 0 + 3 = 3; −2 · 1 + 3 = 1; −2 · 2 + 3 = −1. Fer sumó en lugar de restar y Gio cambió los papeles de los números.",
+    "n": "analizar"
+   },
+   {
+    "t": "numeric",
+    "p": "[[problema]] Un gimnasio cobra 6.000 pesos de inscripción y 9.000 por mes: y = 9.000x + 6.000. Si alguien pagó en total 60.000 pesos, ¿cuántos meses fue?",
+    "o": {},
+    "r": {
+     "acepta": [
+      6
+     ]
+    },
+    "e": "9.000x + 6.000 = 60.000 → 9.000x = 54.000 → x = 6 meses.",
+    "n": "aplicar"
+   }
+  ],
+  "3": [
+   {
+    "t": "tap_text",
+    "p": "[[error]] Joaquín ubicó el punto (−3, 2). Tocá la línea que tiene el error.",
+    "o": {
+     "segmentos": [
+      "Parto del origen (0, 0)",
+      "Me muevo 3 hacia la izquierda porque x es −3",
+      "Me muevo 2 hacia abajo porque y es 2",
+      "Marco el punto en el tercer cuadrante"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "y = 2 es positivo: se sube 2. El punto queda en el segundo cuadrante.",
+    "n": "error"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Uní cada punto con su ubicación.",
+    "o": {
+     "izquierda": [
+      "(4, −1)",
+      "(−2, −5)",
+      "(0, 3)",
+      "(−1, 6)"
+     ],
+     "derecha": [
+      "cuarto cuadrante",
+      "tercer cuadrante",
+      "sobre el eje y",
+      "segundo cuadrante"
+     ]
+    },
+    "r": {
+     "pares": {
+      "(4, −1)": "cuarto cuadrante",
+      "(−2, −5)": "tercer cuadrante",
+      "(0, 3)": "sobre el eje y",
+      "(−1, 6)": "segundo cuadrante"
+     }
+    },
+    "e": "Se miran los signos: x positivo a la derecha, y positivo arriba. Si x es 0, el punto está sobre el eje y.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "Marcá los puntos que pertenecen al gráfico de y = 2x − 1.",
+    "o": [
+     "(3, 6)",
+     "(−2, −4)",
+     "(−1, −3)",
+     "(0, −1)",
+     "(2, 3)",
+     "(1, 2)"
+    ],
+    "r": {
+     "correctas": [
+      "(0, −1)",
+      "(2, 3)",
+      "(−1, −3)"
+     ]
+    },
+    "e": "Se reemplaza cada x: 2 · 0 − 1 = −1; 2 · 2 − 1 = 3; 2 · (−1) − 1 = −3. Con x = 3 da 5, con x = 1 da 1 y con x = −2 da −5.",
+    "n": "analizar"
+   },
+   {
+    "t": "numeric",
+    "p": "Los puntos (1, 4), (2, 7) y (3, 10) están en el gráfico de una función de la forma y = 3x + b. ¿Cuánto vale b?",
+    "o": {},
+    "r": {
+     "acepta": [
+      1
+     ]
+    },
+    "e": "Con el punto (1, 4): 4 = 3 · 1 + b, entonces b = 1. Con los otros puntos da lo mismo.",
+    "n": "analizar"
+   }
+  ],
+  "4": [
+   {
+    "t": "fill_blank",
+    "p": "[[funcion]] Marcá en el plano los puntos (0, 1) y (2, 5) del gráfico de una función. Completá su fórmula: y = ___x + ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "2"
+      ],
+      [
+       "1"
+      ]
+     ]
+    },
+    "e": "Con x = 0, y = 1: ese es el valor inicial. De x = 0 a x = 2, y sube 4, o sea 2 por cada paso: y = 2x + 1.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] Uní cada característica de la fórmula con lo que provoca en el gráfico.",
+    "o": {
+     "izquierda": [
+      "El número que multiplica a x es positivo",
+      "El número que multiplica a x es negativo",
+      "No hay término con x",
+      "El término sin x es −3"
+     ],
+     "derecha": [
+      "la función es constante",
+      "la función es decreciente",
+      "el gráfico corta al eje y en −3",
+      "la función es creciente"
+     ]
+    },
+    "r": {
+     "pares": {
+      "El número que multiplica a x es positivo": "la función es creciente",
+      "El número que multiplica a x es negativo": "la función es decreciente",
+      "No hay término con x": "la función es constante",
+      "El término sin x es −3": "el gráfico corta al eje y en −3"
+     }
+    },
+    "e": "El signo del número que multiplica a x decide si sube o baja; el término sin x es el valor inicial.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "Una pileta se llena según y = 12x + 30 (x en minutos, y en litros). ¿Qué significa el 30?",
+    "o": [
+     "Los minutos que tarda en llenarse",
+     "Los litros que entran por minuto",
+     "El total de litros de la pileta",
+     "Los litros que había al empezar"
+    ],
+    "r": {
+     "correcta": "Los litros que había al empezar"
+    },
+    "e": "Es el valor inicial: con x = 0 minutos hay 30 litros. El 12 es lo que entra por minuto.",
+    "n": "analizar"
+   },
+   {
+    "t": "true_false",
+    "p": "Si al aumentar x el valor de y disminuye, la función es decreciente.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Verdadero"
+    },
+    "e": "Es la definición de función decreciente: al leer el gráfico de izquierda a derecha, baja.",
+    "n": "recordar"
+   }
+  ],
+  "5": [
+   {
+    "t": "numeric",
+    "p": "[[escape]] Relámpago. Si f(x) = 4x − 1, ¿cuánto vale f(3)?",
+    "o": {},
+    "r": {
+     "acepta": [
+      11
+     ]
+    },
+    "e": "4 · 3 − 1 = 11.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "[[sopa]] Encontrá en la sopa de letras seis palabras clave de las funciones.",
+    "o": [
+     "VARIABLE",
+     "ORIGEN",
+     "CUADRANTE",
+     "TABLA",
+     "IMAGEN",
+     "CRECIENTE"
+    ],
+    "r": {
+     "correctas": [
+      "VARIABLE",
+      "ORIGEN",
+      "CUADRANTE",
+      "TABLA",
+      "IMAGEN",
+      "CRECIENTE"
+     ]
+    },
+    "e": "Son las palabras clave de la misión.",
+    "n": "recordar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Relámpago. Uní cada función con un punto de su gráfico.",
+    "o": {
+     "izquierda": [
+      "y = 3x − 2",
+      "y = −x + 4",
+      "y = 2x + 3",
+      "y = 6"
+     ],
+     "derecha": [
+      "(1, 1)",
+      "(1, 3)",
+      "(1, 5)",
+      "(1, 6)"
+     ]
+    },
+    "r": {
+     "pares": {
+      "y = 3x − 2": "(1, 1)",
+      "y = −x + 4": "(1, 3)",
+      "y = 2x + 3": "(1, 5)",
+      "y = 6": "(1, 6)"
+     }
+    },
+    "e": "Con x = 1: 3 − 2 = 1; −1 + 4 = 3; 2 + 3 = 5; y la constante vale 6 siempre.",
+    "n": "aplicar"
+   },
+   {
+    "t": "true_false",
+    "p": "Relámpago. El punto (−4, −2) está en el tercer cuadrante.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Verdadero"
+    },
+    "e": "Las dos coordenadas son negativas: izquierda y abajo, tercer cuadrante.",
+    "n": "analizar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "classify",
+    "p": "Ubicá cada relación según sea función o no.",
+    "o": {
+     "elementos": [
+      "Cada persona → sus hermanos",
+      "Cada número → su cuadrado",
+      "Cada número positivo → los números que al cuadrado lo dan",
+      "Cada número natural → su siguiente"
+     ],
+     "categorias": [
+      "Es función",
+      "No es función"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Cada número natural → su siguiente": "Es función",
+      "Cada persona → sus hermanos": "No es función",
+      "Cada número → su cuadrado": "Es función",
+      "Cada número positivo → los números que al cuadrado lo dan": "No es función"
+     }
+    },
+    "e": "Es función si a cada valor de salida le corresponde uno solo. Una persona puede tener varios hermanos, y 4 tiene dos raíces: 2 y −2.",
+    "n": "analizar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "numeric",
+    "p": "Si f(x) = 2x² − 3, ¿cuánto vale f(−2)?",
+    "o": {},
+    "r": {
+     "acepta": [
+      5
+     ]
+    },
+    "e": "2 · (−2)² − 3 = 2 · 4 − 3 = 5.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "En «el costo de una fiesta depende de la cantidad de invitados», ¿cuál es la variable independiente?",
+    "o": [
+     "El precio de cada tarjeta",
+     "No hay ninguna",
+     "La cantidad de invitados",
+     "El costo de la fiesta"
+    ],
+    "r": {
+     "correcta": "La cantidad de invitados"
+    },
+    "e": "El costo se calcula a partir de la cantidad de invitados, que es la que se elige.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "fill_blank",
+    "p": "Completá la tabla de y = −3x + 2: para x = −1, y = ___; para x = 2, y = ___.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "5"
+      ],
+      [
+       "−4",
+       "-4"
+      ]
+     ]
+    },
+    "e": "−3 · (−1) + 2 = 5 y −3 · 2 + 2 = −4.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "numeric",
+    "p": "Para la función y = 6x − 5, ¿qué valor de x tiene imagen 31?",
+    "o": {},
+    "r": {
+     "acepta": [
+      6
+     ]
+    },
+    "e": "6x − 5 = 31 → 6x = 36 → x = 6.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "tap_text",
+    "p": "Esta tabla es de y = 4x − 1. Tocá la fila que está mal.",
+    "o": {
+     "segmentos": [
+      "x = 0 → y = −1",
+      "x = 1 → y = 3",
+      "x = 2 → y = 9",
+      "x = 3 → y = 11"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "4 · 2 − 1 = 7, no 9. Además, y tiene que subir 4 en cada fila.",
+    "n": "error"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "short_answer",
+    "p": "¿En qué cuadrante está el punto (−5, −2)? Escribí primero, segundo, tercero o cuarto.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "tercero",
+      "tercer",
+      "3",
+      "3.º",
+      "3°",
+      "tercer cuadrante"
+     ]
+    },
+    "e": "Las dos coordenadas son negativas: izquierda y abajo.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multi_select",
+    "p": "Marcá los puntos que pertenecen al gráfico de y = −x + 3.",
+    "o": [
+     "(−1, 2)",
+     "(0, 3)",
+     "(1, 2)",
+     "(2, 5)",
+     "(3, 0)"
+    ],
+    "r": {
+     "correctas": [
+      "(0, 3)",
+      "(3, 0)",
+      "(1, 2)"
+     ]
+    },
+    "e": "−0 + 3 = 3; −3 + 3 = 0; −1 + 3 = 2. Con x = 2 da 1 y con x = −1 da 4.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "keywords",
+    "p": "Un compañero dice que (2, 5) y (5, 2) son el mismo punto porque tienen los mismos números. Explicá si tiene razón.",
+    "o": {
+     "ayuda": "Escribí una o dos frases."
+    },
+    "r": {
+     "grupos": [
+      [
+       "no",
+       "distint*"
+      ],
+      [
+       "orden",
+       "primero",
+       "horizontal",
+       "derecha"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "No: el orden importa. El primer número es x, lo que se avanza en horizontal, y el segundo es y. (2, 5) y (5, 2) son puntos distintos.",
+    "n": "error"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "numeric",
+    "p": "¿Cuál es el valor inicial de la función y = 7x − 4?",
+    "o": {},
+    "r": {
+     "acepta": [
+      -4
+     ]
+    },
+    "e": "Con x = 0, y = −4: el gráfico corta al eje y en −4.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "¿Cuál de estas funciones es decreciente?",
+    "o": [
+     "y = x + 2",
+     "y = −2x + 9",
+     "y = 2x − 9",
+     "y = 9"
+    ],
+    "r": {
+     "correcta": "y = −2x + 9"
+    },
+    "e": "Lo decide el signo del número que multiplica a x: −2 es negativo. y = 9 es constante.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "keywords",
+    "p": "Un taxi cobra según y = 350x + 1.000 (x en kilómetros, y en pesos). Explicá qué significan el 1.000 y el 350.",
+    "o": {
+     "ayuda": "Escribí una o dos frases."
+    },
+    "r": {
+     "grupos": [
+      [
+       "subir",
+       "inicial",
+       "fijo",
+       "sin recorrer",
+       "empieza",
+       "bajada"
+      ],
+      [
+       "kilometro",
+       "kilómetro",
+       "km",
+       "cada"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "El 1.000 es lo que se paga al subir, sin recorrer nada; el 350 es lo que se suma por cada kilómetro.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "true_false",
+    "p": "El gráfico de y = 3x − 6 corta al eje y en el punto (0, −6).",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Verdadero"
+    },
+    "e": "Con x = 0, y = −6: ese es el valor inicial.",
+    "n": "analizar"
+   }
+  ]
+ ],
+ "actualizar_preguntas": true
+}

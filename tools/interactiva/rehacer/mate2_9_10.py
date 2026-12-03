@@ -249,3 +249,205 @@ CAR9 = {
                'Un compañero despejó a en v = v₀ + a · t como a = v − v₀ / t. Explicá el error con un ejemplo numérico.'],
               ['aplicar', 'aplicar', 'analizar', 'error'],
               ['t = d / v = 45 / 15 = 3 h.', 'V = m / ρ = 120 / 8 = 15 cm³.', 'a = (v − v₀) / t = 24 / 8 = 3 m/s².', 'Falta el paréntesis: se divide toda la resta. Con v = 29, v₀ = 5 y t = 8: (29 − 5) / 8 = 3, pero 29 − 5/8 da casi 28,4.'])}
+
+# =====================================================================================================
+# MISIÓN 10 · FUNCIONES: CONCEPTO, TABLAS Y GRÁFICOS
+# =====================================================================================================
+L10 = {}
+L10['1'] = {'temas': [
+ T('Qué es una función',
+   m('funciones', modo='es_funcion'),
+   m('funciones_x', modo='es_funcion'),
+   ('Función', 'Una función es una relación entre dos variables en la que a cada valor de la primera le corresponde un único valor de la segunda.'),
+   'Se la puede imaginar como una máquina: entra un valor de x, la máquina aplica siempre la misma regla y sale un solo valor de y. Si para algún valor de entrada salieran dos resultados distintos, la relación no sería función. En cambio, que dos entradas distintas den la misma salida sí está permitido.',
+   ['Cada persona → su edad: es función.', 'Cada edad → las personas que la tienen: no es función.', 'x → x²: 2 y −2 dan 4, y sí es función.']),
+ T('La fórmula de una función',
+   m('valor_numerico'),
+   m('valor_numerico_x'),
+   ('Fórmula', 'La fórmula de una función es la regla escrita con letras que dice qué operaciones hay que hacer con cada valor de x para obtener su y.'),
+   'Se escribe y = 3x + 2 o también f(x) = 3x + 2, que se lee «f de x». Para calcular el valor de la función en un número se reemplaza x por ese número: f(4) es el resultado de la fórmula cuando x vale 4, y se llama imagen de 4. Calcular imágenes es lo mismo que calcular valores numéricos.',
+   ['f(x) = 3x + 2 → f(4) = 3 · 4 + 2 = 14.', 'f(−1) = 3 · (−1) + 2 = −1.', 'Se respeta la jerarquía: primero potencias.']),
+ T('Variable independiente y dependiente',
+   tabla('Un remís cobra 900 pesos fijos más 300 por kilómetro', ['Pregunta', 'Respuesta', 'Variable'], [['¿Qué se elige o cambia libremente?', 'los kilómetros', 'independiente: x'], ['¿Qué se calcula a partir de eso?', 'el precio', 'dependiente: y'], ['¿Cuál es la regla?', 'y = 300x + 900', 'fórmula']], 'El precio depende de los kilómetros, y no al revés.'),
+   clas('Ubicá cada magnitud según sea la variable independiente o la dependiente.', ['Independiente (x)', 'Dependiente (y)'], [['Horas de trabajo de un electricista', 0], ['Lo que cobra el electricista', 1], ['Kilos de pan comprados', 0], ['Lo que se paga por el pan', 1], ['Tiempo que una vela lleva encendida', 0], ['Altura que le queda a la vela', 1]]),
+   ('Variables de una función', 'La variable independiente, x, es la que se elige o cambia libremente; la dependiente, y, es la que se calcula a partir de ella con la regla.'),
+   'Para distinguirlas conviene preguntarse qué depende de qué: el precio de un viaje depende de los kilómetros recorridos, pero los kilómetros no dependen del precio. En una tabla, la independiente suele ir en la primera fila o columna, y en un gráfico, sobre el eje horizontal.',
+   ['Kilómetros → x; precio → y.', 'Tiempo → x; altura de la vela → y.', 'y = 300x + 900.'])],
+ 'recuerda': [
+  R('Función', 'Es una relación en la que a cada valor de x le corresponde un único valor de y.', 'cada persona → su edad'),
+  R('Cuándo no es función', 'Si a algún valor de x le corresponden dos o más valores de y, la relación no es función.', 'cada edad → las personas que la tienen'),
+  R('Imagen', 'Es el valor de y que se obtiene al reemplazar un valor de x en la fórmula de la función.', 'f(x) = 3x + 2 → f(4) = 14'),
+  R('Variable independiente', 'Es la que se elige o cambia libremente y se representa con x, en el eje horizontal.', 'los kilómetros recorridos'),
+  R('Variable dependiente', 'Es la que se calcula a partir de x con la regla de la función y se representa con y.', 'el precio del viaje')]}
+
+L10['2'] = {'temas': [
+ T('Tabla de valores',
+   m('patron_figuras'),
+   m('funcion_tabla'),
+   ('Tabla de valores', 'Una tabla de valores es una lista ordenada de pares de números: cada valor de x elegido junto con el valor de y que le asigna la función.'),
+   'Para armarla se eligen algunos valores de x, conviene que sean cercanos y fáciles, y se reemplaza cada uno en la fórmula. La tabla permite ver de un vistazo cómo se comporta la función: si y crece, si baja o cuánto cambia de una fila a la otra. También sirve después para hacer el gráfico.',
+   ['y = 3x + 1: x = 1 → 4; x = 2 → 7; x = 3 → 10.', 'Cada fila de la tabla es un par (x, y).', 'Los negativos se reemplazan entre paréntesis.']),
+ T('Hallar x conociendo y',
+   cuenta(('y = 4x − 3 · ¿para qué x da y = 17?', [
+     ('[17] = 4x − 3', 'Ahora se conoce y y falta x: se reemplaza y por 17. Queda una ecuación.'),
+     ('17 [+ 3] = 4x', 'Se suma 3 en los dos miembros: 20 = 4x.'),
+     ('x = [20 ÷ 4] = 5', 'Se divide por 4. Control: 4 · 5 − 3 = 17.')])),
+   m('ecuacion', modo='simple'),
+   ('Valor de x', 'Para encontrar qué valor de x tiene una imagen conocida se reemplaza y por ese número y se resuelve la ecuación que queda.'),
+   'Calcular y a partir de x es hacer cuentas hacia adelante; encontrar x a partir de y es recorrer el camino al revés, con operaciones inversas. Sirve cuando la pregunta es cuánto tiempo pasó o cuántos kilómetros se recorrieron, sabiendo cuánto se pagó o cuánto mide algo.',
+   ['y = 4x − 3 y y = 17 → x = 5.', 'Remís: 300x + 900 = 4.500 → x = 12 km.', 'Siempre se controla reemplazando.']),
+ T('Encontrar errores en una tabla',
+   tabla('Tabla de y = 2x − 5', ['x', 'Cálculo', 'y'], [['−1', '2 · (−1) − 5', '−7'], ['0', '2 · 0 − 5', '−5'], ['1', '2 · 1 − 5', '−3'], ['2', '2 · 2 − 5', '−1'], ['4', '2 · 4 − 5', '3 (no 13)']], 'Cuando x aumenta 1, y aumenta 2: una fila que rompe ese patrón hay que revisarla.'),
+   clas('¿La fila está bien calculada para y = −3x + 4?', ['Bien', 'Mal'], [['x = 0 → y = 4', 0], ['x = 1 → y = 7', 1], ['x = 2 → y = −2', 0], ['x = −1 → y = 1', 1], ['x = −2 → y = 10', 0], ['x = 3 → y = −13', 1]]),
+   ('Controlar una tabla', 'Una tabla se controla reemplazando cada x en la fórmula y también mirando si los cambios de y entre filas siguen un patrón.'),
+   'En funciones como y = 2x − 5, cada vez que x aumenta en 1, y aumenta siempre lo mismo. Si una fila rompe ese patrón, probablemente tiene un error de cuenta, a menudo con los signos o con el orden de las operaciones. Revisar esa fila con la fórmula confirma dónde está la falla.',
+   ['y = 2x − 5: si x sube 1, y sube 2.', 'x = 4: 2 · 4 − 5 = 3, no 13.', 'Errores típicos: signos y jerarquía.'])],
+ 'recuerda': [
+  R('Tabla de valores', 'Es una lista de pares (x, y) que se arma reemplazando valores elegidos de x en la fórmula.', 'y = 3x + 1: (1, 4), (2, 7)'),
+  R('Elegir los valores', 'Conviene elegir valores de x cercanos y fáciles, incluyendo el cero y algunos negativos.', 'x = −1, 0, 1, 2'),
+  R('Hallar x', 'Se reemplaza y por el valor conocido y se resuelve la ecuación con operaciones inversas.', '4x − 3 = 17 → x = 5'),
+  R('Patrón de la tabla', 'En funciones como y = 2x − 5, cada vez que x aumenta 1, y cambia siempre lo mismo.', 'sube 2 en cada fila'),
+  R('Controlar', 'Una fila que rompe el patrón se revisa con la fórmula para encontrar el error de cuenta.', '2 · 4 − 5 = 3, no 13')]}
+
+L10['3'] = {'temas': [
+ T('Ubicar puntos en el plano',
+   m('plano_cartesiano'),
+   m('coordenadas_plano'),
+   ('Plano cartesiano', 'El plano cartesiano está formado por dos rectas numéricas perpendiculares, el eje x horizontal y el eje y vertical, que se cortan en el origen (0, 0).'),
+   'Cada punto se ubica con un par ordenado (x, y): el primer número dice cuánto moverse a la derecha o a la izquierda desde el origen, y el segundo, cuánto subir o bajar. El orden importa: (2, 5) y (5, 2) son puntos distintos. Así, cada fila de una tabla se convierte en un punto.',
+   ['(3, −2): 3 a la derecha y 2 hacia abajo.', '(0, 4) está sobre el eje y.', '(2, 5) y (5, 2) no son el mismo punto.']),
+ T('Los cuatro cuadrantes',
+   tabla('Signos de las coordenadas', ['Cuadrante', 'x', 'y', 'Ejemplo'], [['Primero', '+', '+', '(3, 2)'], ['Segundo', '−', '+', '(−2, 3)'], ['Tercero', '−', '−', '(−4, −1)'], ['Cuarto', '+', '−', '(5, −3)']], 'Se numeran en sentido contrario a las agujas del reloj. Los puntos sobre los ejes no están en ningún cuadrante.'),
+   clas('Ubicá cada punto en su cuadrante.', ['Primero', 'Segundo', 'Tercero', 'Cuarto'], [['(4, 1)', 0], ['(−3, 6)', 1], ['(−2, −7)', 2], ['(5, −5)', 3], ['(1, 8)', 0], ['(−6, 2)', 1]]),
+   ('Cuadrantes', 'Los ejes dividen el plano en cuatro regiones llamadas cuadrantes, y en cada una los signos de x y de y son siempre los mismos.'),
+   'Mirando solo los signos se sabe en qué zona está un punto sin dibujarlo: x positivo es a la derecha del eje y, x negativo a la izquierda, y positivo arriba del eje x, y negativo abajo. Los puntos con alguna coordenada igual a cero quedan sobre un eje y no pertenecen a ningún cuadrante.',
+   ['(−2, 3): izquierda y arriba, segundo cuadrante.', '(5, −3): derecha y abajo, cuarto.', '(0, −4) está sobre el eje y.']),
+ T('Graficar una función',
+   m('funcion_lineal'),
+   eleg('Elegí el punto que pertenece al gráfico de cada función.', [
+     ('y = 2x + 1', ['(3, 7)', '(7, 3)', '(3, 6)'], 'Reemplazá x = 3.'),
+     ('y = −x + 4', ['(1, 3)', '(1, 5)', '(4, 4)'], 'Reemplazá x y fijate si da la y del punto.'),
+     ('y = x² − 1', ['(−2, 3)', '(2, 5)', '(3, 2)'], '(−2)² − 1 = 3.'),
+     ('y = 3x', ['(−1, −3)', '(−1, 3)', '(3, 1)'], '3 · (−1) = −3.')]),
+   ('Gráfico de una función', 'El gráfico de una función es el conjunto de todos los puntos (x, y) del plano que cumplen su fórmula.'),
+   'Para dibujarlo se arma una tabla, se ubica cada par como un punto y se unen los puntos siguiendo la forma que muestran. Cuando la fórmula es del tipo y = ax + b, los puntos quedan alineados y el gráfico es una recta. Un punto pertenece al gráfico solo si al reemplazar su x en la fórmula se obtiene su y.',
+   ['y = 2x + 1: (0, 1), (1, 3), (2, 5).', '(3, 7) pertenece: 2 · 3 + 1 = 7.', '(3, 6) no pertenece.'])],
+ 'recuerda': [
+  R('Plano cartesiano', 'Son dos rectas numéricas perpendiculares, el eje x y el eje y, que se cortan en el origen.', 'origen (0, 0)'),
+  R('Par ordenado', 'Primero se escribe la coordenada x y después la y, y cambiar el orden cambia el punto.', '(2, 5) ≠ (5, 2)'),
+  R('Cuadrantes', 'Son las cuatro regiones en que los ejes dividen el plano, cada una con sus signos de x y de y.', '(−2, 3) está en el segundo'),
+  R('Puntos sobre los ejes', 'Si una coordenada es cero, el punto está sobre un eje y no pertenece a ningún cuadrante.', '(0, −4) está sobre el eje y'),
+  R('Gráfico', 'Es el conjunto de puntos que cumplen la fórmula, y se dibuja a partir de una tabla de valores.', 'y = 2x + 1 pasa por (3, 7)')]}
+
+L10['4'] = {'temas': [
+ T('Valor inicial y cuánto cambia y',
+   m('funcion_lineal'),
+   unir('Uní cada función con su valor inicial y lo que cambia y por cada paso de x.', [('y = 2x + 5', 'empieza en 5 y sube 2'), ('y = −3x + 1', 'empieza en 1 y baja 3'), ('y = x − 4', 'empieza en −4 y sube 1'), ('y = 6', 'empieza en 6 y no cambia')], [('y = 4x', 'empieza en 0 y sube 4'), ('y = −x + 7', 'empieza en 7 y baja 1'), ('y = 5x − 2', 'empieza en −2 y sube 5'), ('y = −2x − 3', 'empieza en −3 y baja 2')]),
+   ('Valor inicial', 'El valor inicial de una función es el valor de y cuando x vale 0; en el gráfico es el punto donde la línea corta al eje y, llamado ordenada al origen.'),
+   'En una fórmula como y = 2x + 5, el valor inicial es 5, porque al reemplazar x por 0 el término con x desaparece. El número que multiplica a x dice cuánto cambia y cada vez que x aumenta en 1: si es positivo, y sube esa cantidad; si es negativo, baja. Con esos dos datos ya se puede imaginar el gráfico.',
+   ['y = 2x + 5: empieza en 5 y sube 2 por paso.', 'y = −3x + 1: empieza en 1 y baja 3.', 'En una tabla, el valor inicial es la y de x = 0.']),
+ T('Crecer, decrecer o mantenerse',
+   m('funciones', modo='grafico'),
+   m('funciones_x', modo='grafico'),
+   ('Crecimiento', 'Una función es creciente si al aumentar x también aumenta y, decreciente si y disminuye, y constante si y se mantiene igual.'),
+   'El gráfico se lee siempre de izquierda a derecha, que es el sentido en que aumenta x: si la línea sube es creciente, si baja es decreciente y si queda horizontal es constante. En las funciones de la forma y = ax + b lo decide el signo del número que multiplica a x, no el del valor inicial.',
+   ['y = 3x − 2: creciente.', 'y = −x + 5: decreciente, aunque el 5 sea positivo.', 'y = 4: constante, una recta horizontal.']),
+ T('Interpretar en un contexto',
+   cuenta(('Un tanque tiene 600 litros y pierde 40 por hora: y = −40x + 600', [
+     ('x: [horas] · y: [litros que quedan]', 'Primero se decide qué representa cada variable, con su unidad.'),
+     ('Valor inicial: [600]', 'Con x = 0, al comienzo, el tanque tiene 600 litros.'),
+     ('Cambio: [−40] por hora', 'El número que multiplica a x es −40: cada hora quedan 40 litros menos. La función es decreciente.'),
+     ('0 = −40x + 600 → x = [15]', '¿Cuándo se vacía? Cuando y = 0: 40x = 600 y x = 15. A las 15 horas no queda agua.')])),
+   eleg('Elegí la interpretación correcta de cada dato.', [
+     ('Remís: y = 300x + 900 (x en km, y en pesos). ¿Qué significa el 900?', ['Lo que cuesta subir, sin recorrer nada', 'Lo que cuesta cada kilómetro', 'El precio de un viaje de 900 km'], 'Es el valor inicial: x = 0.'),
+     ('Vela: y = −2x + 20 (x en horas, y en cm). ¿Qué significa el −2?', ['Se acorta 2 cm por hora', 'Mide 2 cm al principio', 'Dura 2 horas'], 'Es lo que cambia y por cada hora.'),
+     ('Ahorro: y = 5.000x + 12.000 (x en meses). ¿Cuánto hay a los 4 meses?', ['32.000', '20.000', '17.000'], '5.000 · 4 + 12.000.'),
+     ('Vela: y = −2x + 20. ¿Cuándo se consume entera?', ['A las 10 horas', 'A las 20 horas', 'A las 2 horas'], 'Cuando y = 0: 2x = 20.')]),
+   ('Interpretar', 'Interpretar una función en un contexto es explicar con palabras qué significan sus variables, su valor inicial y su forma de cambiar en esa situación concreta.'),
+   'Los números de la fórmula tienen sentido: el valor inicial es cómo empieza la situación y el que multiplica a x es cuánto cambia por cada unidad. Muchas preguntas se responden igualando y a un número, como cuándo se vacía un tanque. Las respuestas tienen que tener sentido: no hay horas negativas ni litros de menos.',
+   ['y = −40x + 600: empieza con 600 L y pierde 40 por hora.', 'Se vacía cuando y = 0: x = 15 h.', 'Siempre se responde con la unidad.'])],
+ 'recuerda': [
+  R('Valor inicial', 'Es el valor de y cuando x vale cero y marca dónde corta el gráfico al eje y.', 'y = 2x + 5 empieza en 5'),
+  R('Cuánto cambia y', 'El número que multiplica a x indica cuánto sube o baja y cada vez que x aumenta uno.', 'y = −3x + 1 baja 3 por paso'),
+  R('Creciente y decreciente', 'Si y aumenta cuando aumenta x la función crece, y si y disminuye la función decrece.', 'y = 3x − 2 crece'),
+  R('Constante', 'Si y no cambia cuando cambia x, la función es constante y su gráfico es una recta horizontal.', 'y = 4'),
+  R('Interpretar', 'Cada número de la fórmula tiene un significado en la situación, y las respuestas llevan su unidad.', 'el tanque se vacía a las 15 horas')]}
+
+ACT10 = {
+'1': [
+ CLA('[[esquema]] Ubicá cada relación según sea función o no.', ['Es función', 'No es función'], [('Cada alumno → su fecha de nacimiento', 0), ('Cada número → su triple', 0), ('Cada número → sus divisores', 1), ('Cada país → sus ciudades', 1), ('Cada auto → su patente', 0), ('Cada letra → las palabras que empiezan con ella', 1)], 'Es función si a cada elemento de salida le toca un solo valor. Un número tiene varios divisores y un país, muchas ciudades.'),
+ NUM('[[simulador:x,-3,4,1;y = 3x − 2,3*x-2]] Mové el control y mirá cómo cambia y. Si f(x) = 3x − 2, ¿cuánto vale f(−3)?', -11, '3 · (−3) − 2 = −9 − 2 = −11.'),
+ TAP('[[error]] Brenda calculó f(−2) para f(x) = x² − 4x. Tocá la línea que tiene el error.', ['Reemplazo: (−2)² − 4 · (−2)', '(−2)² = 4', '4 · (−2) = −8', '4 − 8 = −4'], 3, 'Se resta −8, que es sumar 8: 4 − (−8) = 4 + 8 = 12.'),
+ MEM('Uní cada situación con su variable independiente.', [('El precio de un viaje en taxi', 'los kilómetros recorridos'), ('La altura de una vela encendida', 'el tiempo que lleva encendida'), ('Lo que se paga por la carne', 'los kilos comprados'), ('El área de un cuadrado', 'la medida del lado')], 'La independiente es la que se elige o cambia libremente; la otra se calcula a partir de ella.', 'analizar')],
+'2': [
+ FB('[[secuencia]] Completá la tabla de y = 5x − 2. x = 0 → y = ___ → x = 1 → y = 3 → x = 2 → y = ___', [['−2', '-2'], '8'], '5 · 0 − 2 = −2 y 5 · 2 − 2 = 8. Cada vez que x sube 1, y sube 5.'),
+ ORD('[[etapas]] Ordená los pasos para saber para qué x la función y = 3x + 7 vale 25.', ['Reemplazar y por 25: 25 = 3x + 7', 'Restar 7 en los dos miembros: 18 = 3x', 'Dividir por 3: x = 6', 'Controlar: 3 · 6 + 7 = 25'], 'Se reemplaza y, se resuelve con operaciones inversas y se controla.', 'aplicar'),
+ MC('[[comparar]] ¿Qué tabla corresponde a y = −2x + 3?', ['Ale: | x: 0, 1, 2 | y: 3, 1, −1', 'Fer: | x: 0, 1, 2 | y: 3, 5, 7', 'Gio: | x: 0, 1, 2 | y: −2, 1, 4'], 'Ale: | x: 0, 1, 2 | y: 3, 1, −1', '−2 · 0 + 3 = 3; −2 · 1 + 3 = 1; −2 · 2 + 3 = −1. Fer sumó en lugar de restar y Gio cambió los papeles de los números.', 'analizar'),
+ NUM('[[problema]] Un gimnasio cobra 6.000 pesos de inscripción y 9.000 por mes: y = 9.000x + 6.000. Si alguien pagó en total 60.000 pesos, ¿cuántos meses fue?', 6, '9.000x + 6.000 = 60.000 → 9.000x = 54.000 → x = 6 meses.')],
+'3': [
+ TAP('[[error]] Joaquín ubicó el punto (−3, 2). Tocá la línea que tiene el error.', ['Parto del origen (0, 0)', 'Me muevo 3 hacia la izquierda porque x es −3', 'Me muevo 2 hacia abajo porque y es 2', 'Marco el punto en el tercer cuadrante'], 2, 'y = 2 es positivo: se sube 2. El punto queda en el segundo cuadrante.'),
+ MEM('Uní cada punto con su ubicación.', [('(4, −1)', 'cuarto cuadrante'), ('(−2, −5)', 'tercer cuadrante'), ('(0, 3)', 'sobre el eje y'), ('(−1, 6)', 'segundo cuadrante')], 'Se miran los signos: x positivo a la derecha, y positivo arriba. Si x es 0, el punto está sobre el eje y.'),
+ MS('Marcá los puntos que pertenecen al gráfico de y = 2x − 1.', ['(0, −1)', '(2, 3)', '(−1, −3)', '(3, 6)', '(1, 2)', '(−2, −4)'], ['(0, −1)', '(2, 3)', '(−1, −3)'], 'Se reemplaza cada x: 2 · 0 − 1 = −1; 2 · 2 − 1 = 3; 2 · (−1) − 1 = −3. Con x = 3 da 5, con x = 1 da 1 y con x = −2 da −5.', 'analizar'),
+ NUM('Los puntos (1, 4), (2, 7) y (3, 10) están en el gráfico de una función de la forma y = 3x + b. ¿Cuánto vale b?', 1, 'Con el punto (1, 4): 4 = 3 · 1 + b, entonces b = 1. Con los otros puntos da lo mismo.', 'analizar')],
+'4': [
+ FB('[[funcion]] Marcá en el plano los puntos (0, 1) y (2, 5) del gráfico de una función. Completá su fórmula: y = ___x + ___', ['2', '1'], 'Con x = 0, y = 1: ese es el valor inicial. De x = 0 a x = 2, y sube 4, o sea 2 por cada paso: y = 2x + 1.'),
+ UNI('[[causas]] Uní cada característica de la fórmula con lo que provoca en el gráfico.', [('El número que multiplica a x es positivo', 'la función es creciente'), ('El número que multiplica a x es negativo', 'la función es decreciente'), ('No hay término con x', 'la función es constante'), ('El término sin x es −3', 'el gráfico corta al eje y en −3')], 'El signo del número que multiplica a x decide si sube o baja; el término sin x es el valor inicial.', 'analizar'),
+ MC('Una pileta se llena según y = 12x + 30 (x en minutos, y en litros). ¿Qué significa el 30?', ['Los litros que había al empezar', 'Los litros que entran por minuto', 'Los minutos que tarda en llenarse', 'El total de litros de la pileta'], 'Los litros que había al empezar', 'Es el valor inicial: con x = 0 minutos hay 30 litros. El 12 es lo que entra por minuto.', 'analizar'),
+ TF('Si al aumentar x el valor de y disminuye, la función es decreciente.', 'Verdadero', 'Es la definición de función decreciente: al leer el gráfico de izquierda a derecha, baja.', 'recordar')],
+'5': [
+ escape(NUM('Relámpago. Si f(x) = 4x − 1, ¿cuánto vale f(3)?', 11, '4 · 3 − 1 = 11.')),
+ sopa(['VARIABLE', 'ORIGEN', 'CUADRANTE', 'TABLA', 'IMAGEN', 'CRECIENTE'], 'Encontrá en la sopa de letras seis palabras clave de las funciones.', 'Son las palabras clave de la misión.'),
+ MEM('Relámpago. Uní cada función con un punto de su gráfico.', [('y = 3x − 2', '(1, 1)'), ('y = −x + 4', '(1, 3)'), ('y = 2x + 3', '(1, 5)'), ('y = 6', '(1, 6)')], 'Con x = 1: 3 − 2 = 1; −1 + 4 = 3; 2 + 3 = 5; y la constante vale 6 siempre.'),
+ TF('Relámpago. El punto (−4, −2) está en el tercer cuadrante.', 'Verdadero', 'Las dos coordenadas son negativas: izquierda y abajo, tercer cuadrante.')]}
+
+EX10 = [
+ [1, CLA('Ubicá cada relación según sea función o no.', ['Es función', 'No es función'], [('Cada número natural → su siguiente', 0), ('Cada persona → sus hermanos', 1), ('Cada número → su cuadrado', 0), ('Cada número positivo → los números que al cuadrado lo dan', 1)], 'Es función si a cada valor de salida le corresponde uno solo. Una persona puede tener varios hermanos, y 4 tiene dos raíces: 2 y −2.')],
+ [1, NUM('Si f(x) = 2x² − 3, ¿cuánto vale f(−2)?', 5, '2 · (−2)² − 3 = 2 · 4 − 3 = 5.')],
+ [1, MC('En «el costo de una fiesta depende de la cantidad de invitados», ¿cuál es la variable independiente?', ['La cantidad de invitados', 'El costo de la fiesta', 'El precio de cada tarjeta', 'No hay ninguna'], 'La cantidad de invitados', 'El costo se calcula a partir de la cantidad de invitados, que es la que se elige.', 'analizar')],
+ [2, FB('Completá la tabla de y = −3x + 2: para x = −1, y = ___; para x = 2, y = ___.', ['5', ['−4', '-4']], '−3 · (−1) + 2 = 5 y −3 · 2 + 2 = −4.')],
+ [2, NUM('Para la función y = 6x − 5, ¿qué valor de x tiene imagen 31?', 6, '6x − 5 = 31 → 6x = 36 → x = 6.')],
+ [2, TAP('Esta tabla es de y = 4x − 1. Tocá la fila que está mal.', ['x = 0 → y = −1', 'x = 1 → y = 3', 'x = 2 → y = 9', 'x = 3 → y = 11'], 2, '4 · 2 − 1 = 7, no 9. Además, y tiene que subir 4 en cada fila.')],
+ [3, SA('¿En qué cuadrante está el punto (−5, −2)? Escribí primero, segundo, tercero o cuarto.', ['tercero', 'tercer', '3', '3.º', '3°', 'tercer cuadrante'], 'Las dos coordenadas son negativas: izquierda y abajo.')],
+ [3, MS('Marcá los puntos que pertenecen al gráfico de y = −x + 3.', ['(0, 3)', '(3, 0)', '(1, 2)', '(2, 5)', '(−1, 2)'], ['(0, 3)', '(3, 0)', '(1, 2)'], '−0 + 3 = 3; −3 + 3 = 0; −1 + 3 = 2. Con x = 2 da 1 y con x = −1 da 4.')],
+ [3, KW('Un compañero dice que (2, 5) y (5, 2) son el mismo punto porque tienen los mismos números. Explicá si tiene razón.', [['no', 'distint*'], ['orden', 'primero', 'horizontal', 'derecha']], 'No: el orden importa. El primer número es x, lo que se avanza en horizontal, y el segundo es y. (2, 5) y (5, 2) son puntos distintos.', 2, 'error')],
+ [4, NUM('¿Cuál es el valor inicial de la función y = 7x − 4?', -4, 'Con x = 0, y = −4: el gráfico corta al eje y en −4.')],
+ [4, MC('¿Cuál de estas funciones es decreciente?', ['y = −2x + 9', 'y = 2x − 9', 'y = 9', 'y = x + 2'], 'y = −2x + 9', 'Lo decide el signo del número que multiplica a x: −2 es negativo. y = 9 es constante.')],
+ [4, KW('Un taxi cobra según y = 350x + 1.000 (x en kilómetros, y en pesos). Explicá qué significan el 1.000 y el 350.', [['subir', 'inicial', 'fijo', 'sin recorrer', 'empieza', 'bajada'], ['kilometro', 'kilómetro', 'km', 'cada']], 'El 1.000 es lo que se paga al subir, sin recorrer nada; el 350 es lo que se suma por cada kilómetro.', 2, 'analizar')],
+ [4, TF('El gráfico de y = 3x − 6 corta al eje y en el punto (0, −6).', 'Verdadero', 'Con x = 0, y = −6: ese es el valor inicial.', 'analizar')]]
+
+CAR10 = {
+ '1': CARPETA(['Decidí si cada relación es función y explicá por qué: a) cada alumno → su altura; b) cada altura → los alumnos que la tienen; c) cada número → su doble.',
+               'Para f(x) = 2x² − x + 3 calculá f(0), f(2) y f(−1).',
+               'Una plomera cobra 5.000 pesos por la visita y 7.500 por hora. Escribí la fórmula, decí cuál es la variable independiente y cuál la dependiente, y calculá cuánto cobra por 3 horas.',
+               'Un compañero dice que y = x² no es función porque 2 y −2 dan el mismo resultado. Explicá si tiene razón.'],
+              ['analizar', 'aplicar', 'analizar', 'error'],
+              ['a) Sí: cada alumno tiene una sola altura. b) No: una altura puede corresponder a varios alumnos. c) Sí.', 'f(0) = 3; f(2) = 8 − 2 + 3 = 9; f(−1) = 2 + 1 + 3 = 6.', 'y = 7.500x + 5.000. Independiente: las horas; dependiente: lo que cobra. Por 3 horas: 27.500 pesos.', 'No tiene razón: a cada x le corresponde un solo y. Que dos x distintos den el mismo y está permitido.']),
+ '2': CARPETA(['Armá la tabla de y = −2x + 5 para x = −2, −1, 0, 1 y 2.',
+               'Para y = 4x − 7, encontrá el valor de x que tiene imagen 21 y el que tiene imagen −15.',
+               'Un remís cobra y = 400x + 1.200 (x en km). Si un viaje costó 7.600 pesos, ¿cuántos kilómetros se recorrieron? Armá además la tabla para 0, 5 y 10 km.',
+               'En una tabla de y = 3x − 4 aparece la fila x = −2 → y = 2. Encontrá el error, explicalo y corregí la fila.'],
+              ['aplicar', 'aplicar', 'analizar', 'error'],
+              ['x = −2 → 9; −1 → 7; 0 → 5; 1 → 3; 2 → 1.', '4x − 7 = 21 → x = 7. 4x − 7 = −15 → x = −2.', '400x + 1.200 = 7.600 → x = 16 km. Tabla: 0 → 1.200; 5 → 3.200; 10 → 5.200.', '3 · (−2) − 4 = −6 − 4 = −10. Seguramente tomó 3 · (−2) como +6.']),
+ '3': CARPETA(['Dibujá un plano cartesiano y ubicá los puntos A(3, 2), B(−4, 1), C(−2, −3), D(0, −4) y E(5, 0).',
+               'Escribí en qué cuadrante o sobre qué eje está cada uno de estos puntos: A(3, 2), B(−4, 1), C(−2, −3), D(0, −4) y E(5, 0).',
+               'Armá una tabla de y = 2x − 3 para x = −1, 0, 1, 2 y 3, ubicá los puntos y unilos. ¿Qué forma tiene el gráfico?',
+               'Un compañero ubicó el punto (2, −5) yendo 2 hacia abajo y 5 a la derecha. Explicá el error y marcá bien el punto.'],
+              ['aplicar', 'aplicar', 'analizar', 'error'],
+              ['Para cada punto, primero x (derecha o izquierda) y después y (arriba o abajo).', 'A: primero. B: segundo. C: tercero. D: sobre el eje y. E: sobre el eje x.', '(−1, −5), (0, −3), (1, −1), (2, 1), (3, 3). Los puntos quedan alineados: es una recta.', 'Invirtió el orden: el primer número es x. Se va 2 a la derecha y 5 hacia abajo: queda en el cuarto cuadrante.']),
+ '4': CARPETA(['Para cada función, escribí el valor inicial y decí si es creciente, decreciente o constante: a) y = 4x − 1; b) y = −x + 6; c) y = 3.',
+               'Una función pasa por (0, 2) y (3, 11) y su gráfico es una recta. ¿Cuál es su valor inicial y cuánto sube y por cada paso de x? Escribí su fórmula.',
+               'Un bidón tiene 20 litros y se usan 2,5 litros por día: y = −2,5x + 20. Explicá qué significan el 20 y el −2,5, y calculá en cuántos días se vacía.',
+               'Un compañero dice que y = −3x + 5 es creciente porque el 5 es positivo. Explicá el error.'],
+              ['aplicar', 'analizar', 'analizar', 'error'],
+              ['a) Empieza en −1, creciente. b) Empieza en 6, decreciente. c) Vale 3 siempre, constante.', 'Valor inicial 2. De x = 0 a x = 3, y sube 9: 3 por paso. y = 3x + 2.', '20 son los litros al empezar y −2,5 lo que baja por día. Se vacía cuando y = 0: 2,5x = 20, x = 8 días.', 'El crecimiento lo decide el número que multiplica a x, que es −3: la función es decreciente. El 5 es el valor inicial.'])}
+
+
+def ajustes(act, ex, car):
+    def f(M):
+        M['act'] = act; M['examen'] = ex
+        for n, fn in car.items(): fn(M['niveles'][n])
+    return f
+
+solo = sys.argv[1:] or ['9', '10']
+if '9' in solo: guardar('contenido/matematica-2/mision-9/mision-9.json', L9, ajustes=ajustes(ACT9, EX9, CAR9))
+if '10' in solo: guardar('contenido/matematica-2/mision-10/mision-10.json', L10, ajustes=ajustes(ACT10, EX10, CAR10))
