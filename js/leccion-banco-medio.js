@@ -1376,6 +1376,138 @@
   } };
   M.antes_ahora_x = { tipo: 'ejercicio', render: function (el, p, api) { cajas(el, api, function () { var it = mezclar(AA.slice()).slice(0, 3), L = []; it.forEach(function (a, i) { L.push({ v: 'a' + i, t: a[1] + ' ' + a[2], c: 0 }, { v: 'b' + i, t: a[3] + ' ' + a[4], c: 1 }); }); return { tit: '¿ES DE ANTES O DE AHORA?', cajas: ['⏳ ANTES', '📅 AHORA'], items: mezclar(L) }; }); otro(el); } };
 
+  // ============ MI FAMILIA Y LAS FAMILIAS DE HOY (Sociales 1, misión 1): familias, grande o chica, tareas de la casa, reparto, viviendas, materiales, mi historia y el álbum ============
+  var FAMS = [['SOFI', [['👩', 'MAMÁ'], ['👨', 'PAPÁ'], ['👧', 'SOFI']], 'LA MAMÁ LE LEE UN CUENTO A LA NOCHE'], ['LUCAS', [['👵', 'ABUELA'], ['👦', 'LUCAS']], 'LA ABUELA LO LLEVA A LA ESCUELA'], ['TOMI', [['👩', 'MAMÁ'], ['👦', 'TOMI'], ['👶', 'HERMANITO']], 'TOMI LE CANTA AL HERMANITO PARA QUE SE DUERMA'], ['ANA', [['👩', 'MAMÁ'], ['👨', 'PAPÁ'], ['👧', 'ANA'], ['👦', 'HERMANO'], ['👧', 'HERMANA'], ['👴', 'ABUELO']], 'EL ABUELO LES ENSEÑA A PLANTAR'], ['EMA', [['👩', 'MAMÁ'], ['👩', 'MAMÁ'], ['👧', 'EMA']], 'LAS DOS MAMÁS LA AYUDAN CON LA TAREA'], ['JUAN', [['👨', 'PAPÁ'], ['👦', 'JUAN'], ['🐶', 'PERRO']], 'JUAN Y SU PAPÁ SACAN A PASEAR AL PERRO']];
+  function casaFam(f, conNom, n) { var mm = f[1].slice(0, n == null ? f[1].length : n), w = Math.max(300, 70 * f[1].length + 60), x0 = (w - 70 * f[1].length) / 2 + 35, s = '<polygon points="20,80 ' + (w / 2) + ',14 ' + (w - 20) + ',80" fill="#FFAB91" stroke="' + C.osc + '" stroke-width="3"/>' + rc(30, 80, w - 60, 120, '#FFF8E1', C.osc, 3);
+    mm.forEach(function (m, i) { s += em(x0 + i * 70, 135, m[0], 44) + (conNom ? tx(x0 + i * 70, 185, m[1], { a: 'middle', s: 11, w: 900 }) : ''); });
+    return S(w, 210, s); }
+  function famTxt(f) { return f[1].map(function (m) { return m[0]; }).join(''); }
+  M.familias = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('f', 'Familia de', FAMS.map(function (f, i) { return [i, f[0]]; }), 0), function (o) { var f = FAMS[+(o.f || 0)] || FAMS[0];
+      return [{ vis: casaFam(f, false, 0), txt: 'ESTA ES LA CASA DE ' + f[0] + '. ¿QUIÉNES FORMAN SU FAMILIA?' },
+        { vis: casaFam(f, true), txt: 'EN SU FAMILIA ESTÁN: ' + f[1].map(function (m) { return m[1]; }).join(', ') + '.' },
+        { vis: casaFam(f, true) + card('💛 ' + f[2]), txt: 'EN UNA <b>FAMILIA</b> LAS PERSONAS SE QUIEREN Y SE CUIDAN: ' + f[2] + '.' },
+        { vis: fila(FAMS.map(function (x) { return ficha(famTxt(x), x[0], x === f ? 'on' : ''); }).join('')), txt: 'CADA FAMILIA ES <b>DISTINTA</b>: NO HAY UNA SOLA FORMA DE SER FAMILIA. CAMBIÁ LA FAMILIA.' }]; });
+  } };
+  M.familias_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var f = FAMS[N.rot(FAMS.length, u)], quien = f[1].filter(function (m) { return m[1] !== f[0]; }).map(function (m) { return m[1]; }), otras = mezclar(FAMS.filter(function (x) { return x !== f && famTxt(x) !== famTxt(f); })).slice(0, 2);
+      return { cons: f[0] + ' CUENTA: «EN MI CASA VIVO CON ' + quien.join(', ').replace(/, ([^,]*)$/, ' Y $1') + '». ¿CUÁL ES SU FAMILIA?', html: '<div class="md-emo">🏠</div>', ops: mezclar([famTxt(f)].concat(otras.map(famTxt))), ok: famTxt(f), ayuda: 'BUSCÁ LA FAMILIA QUE TIENE JUSTO ESAS PERSONAS.', bien: '¡SÍ! ESA ES LA FAMILIA DE ' + f[0] + '.' }; });
+  } };
+
+  // familia grande o chica: contamos sus integrantes
+  function cuentaFam(f, k) { return fila(f[1].map(function (m, i) { return ficha(m[0], i < k ? String(i + 1) : '·', i < k ? 'on' : ''); }).join('')); }
+  M.familia_tam = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('f', 'Familia de', FAMS.map(function (f, i) { return [i, f[0]]; }), 3), function (o) { var f = FAMS[+(o.f || 0)] || FAMS[3], n = f[1].length, gr = n >= 5;
+      return [{ vis: cuentaFam(f, 0), txt: 'VAMOS A CONTAR CUÁNTOS SON EN LA FAMILIA DE ' + f[0] + '.' },
+        { vis: cuentaFam(f, Math.ceil(n / 2)), txt: 'CONTAMOS DE A UNO, SEÑALANDO A CADA UNO: 1, 2' + (n > 3 ? ', 3' : '') + '...' },
+        { vis: cuentaFam(f, n), txt: 'SON <b>' + n + '</b>.' },
+        { vis: cuentaFam(f, n) + card(gr ? '👨‍👩‍👧‍👦 FAMILIA GRANDE: SON MUCHOS' : '🏠 FAMILIA CHICA: SON POCOS'), txt: gr ? 'ES UNA <b>FAMILIA GRANDE</b>. HAY FAMILIAS GRANDES Y CHICAS, Y TODAS SON FAMILIAS.' : 'ES UNA <b>FAMILIA CHICA</b>. HAY FAMILIAS GRANDES Y CHICAS, Y TODAS SON FAMILIAS.' }]; });
+  } };
+  M.familia_tam_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var f = FAMS[N.rot(FAMS.length, u)], n = f[1].length; return { cons: 'CONTÁ: ¿CUÁNTOS SON EN LA FAMILIA DE ' + f[0] + '?', html: casaFam(f, true), ops: mezclar([n].concat(mezclar([2, 3, 4, 5, 6].filter(function (x) { return x !== n; })).slice(0, 2))).map(String), ok: String(n), ayuda: 'TOCÁ CON EL DEDO A CADA UNO MIENTRAS CONTÁS.', bien: '¡SÍ! SON ' + n + (n >= 5 ? ': UNA FAMILIA GRANDE.' : ': UNA FAMILIA CHICA.') }; });
+  } };
+
+  // las tareas de la casa y cómo ayudamos
+  var TARC = [['COCINAR', '🍳', 'PREPARAR LA COMIDA DE TODOS', 'LAVAR LAS VERDURAS'], ['LAVAR LA ROPA', '🧺', 'DEJAR LA ROPA LIMPIA', 'DOBLAR LAS MEDIAS'], ['ORDENAR', '🧹', 'QUE CADA COSA ESTÉ EN SU LUGAR', 'GUARDAR LOS JUGUETES'], ['HACER LAS COMPRAS', '🛒', 'TRAER LO QUE HACE FALTA EN CASA', 'LLEVAR UNA BOLSA LIVIANA'], ['PONER LA MESA', '🍽️', 'PREPARAR LA MESA PARA COMER', 'PONER LAS SERVILLETAS'], ['CUIDAR LAS PLANTAS', '🪴', 'QUE LAS PLANTAS ESTÉN SANAS', 'REGARLAS CON LA REGADERA']];
+  M.tareas_casa = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('t', 'Tarea', TARC.map(function (t, i) { return [i, t[0]]; }), 0), function (o) { var t = TARC[+(o.t || 0)] || TARC[0];
+      return [{ vis: '<div class="md-emo">' + t[1] + '</div><p class="md-big">' + t[0] + '</p>', txt: 'EN CASA HAY MUCHAS <b>TAREAS</b>. UNA ES ' + t[0] + '.' },
+        { vis: '<div class="md-emo">' + t[1] + '</div>' + card('¿PARA QUÉ? ' + t[2]), txt: 'SIRVE PARA ' + t[2] + '.' },
+        { vis: fila(ficha('🧑', 'UN GRANDE') + ficha('🧒', 'UN CHICO')) + card('🧒 ' + t[3]), txt: 'LOS GRANDES Y LOS CHICOS PUEDEN AYUDAR. UN CHICO PUEDE ' + t[3] + '.' },
+        { vis: fila(TARC.map(function (x) { return ficha(x[1], x[0], x === t ? 'on' : ''); }).join('')), txt: 'CUANDO TODOS AYUDAN, LAS TAREAS SE TERMINAN ANTES Y NADIE SE CANSA DE MÁS.' }]; });
+  } };
+  M.tareas_casa_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var t = TARC[N.rot(TARC.length, u)], otr = mezclar(TARC.filter(function (x) { return x !== t; })).slice(0, 2).map(function (x) { return x[3]; });
+      return { cons: 'HAY QUE ' + t[0] + ' ' + t[1] + '. ¿CÓMO PUEDE AYUDAR UN CHICO?', html: '<div class="md-emo">' + t[1] + '</div>', ops: mezclar([t[3]].concat(otr)), ok: t[3], ayuda: 'BUSCÁ LA AYUDA QUE TIENE QUE VER CON ' + t[0] + '.', bien: '¡SÍ! PUEDE ' + t[3] + '.' }; });
+  } };
+
+  // el reparto de tareas: una tabla de quién hace qué
+  var QUIEN = [['👩', 'MAMÁ'], ['👨', 'PAPÁ'], ['👦', 'TOMI'], ['👵', 'ABUELA']];
+  function tablaRep(rep, hasta) { return '<table class="md-rep"><tr><th>TAREA</th><th>¿QUIÉN?</th></tr>' + rep.slice(0, hasta).map(function (r) { return '<tr><td>' + r[0][1] + ' ' + r[0][0] + '</td><td>' + r[1][0] + ' ' + r[1][1] + '</td></tr>'; }).join('') + '</table>'; }
+  function armaRep(semilla) { var ts = TARC.slice(0, 5), qs = QUIEN.slice(); return ts.map(function (t, i) { return [t, qs[(i + semilla) % qs.length]]; }); }
+  M.reparto = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('s', 'Familia', [[0, 'DE TOMI'], [1, 'DE OTRA SEMANA']], 0), function (o) { var rep = armaRep(+(o.s || 0) ? 2 : 0);
+      return [{ vis: tablaRep(rep, 0), txt: 'EN LA FAMILIA DE TOMI SE <b>REPARTEN</b> LAS TAREAS: CADA UNO HACE UNA PARTE.' },
+        { vis: tablaRep(rep, 2), txt: 'LO ANOTAN EN UNA TABLA: DE UN LADO LA TAREA Y DEL OTRO QUIÉN LA HACE.' },
+        { vis: tablaRep(rep, 5), txt: rep[2][1][1] + ' SE OCUPA DE ' + rep[2][0][0] + ', Y ' + rep[4][1][1] + ' DE ' + rep[4][0][0] + '.' },
+        { vis: tablaRep(rep, 5) + card('🤝 TODOS AYUDAN, GRANDES Y CHICOS'), txt: 'ASÍ NADIE HACE TODO SOLO: LAS TAREAS SON DE TODOS LOS QUE VIVEN EN LA CASA.' }]; });
+  } };
+  M.reparto_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var rep = armaRep(Math.floor(Math.random() * 4)), r = rep[N.rot(rep.length, u)];
+      return { cons: 'MIRÁ LA TABLA. ¿QUIÉN SE OCUPA DE <b>' + r[0][0] + '</b>?', html: tablaRep(rep, 5), ops: QUIEN.map(function (q) { return q[1]; }), ok: r[1][1], ayuda: 'BUSCÁ LA FILA DE ' + r[0][0] + ' Y MIRÁ AL LADO.', bien: '¡SÍ! ' + r[1][1] + '.' }; });
+  } };
+
+  // las viviendas: casa, departamento, casa de campo y cabaña
+  function vivD(k) { var s = rc(0, 0, 360, 200, '#E3F2FD') + rc(0, 170, 360, 30, k === 2 ? '#C5E1A5' : '#CFD8DC');
+    if (k === 0) s += '<polygon points="110,90 180,40 250,90" fill="#E57373" stroke="' + C.osc + '" stroke-width="3"/>' + rc(120, 90, 120, 80, '#FFE0B2', C.osc, 3) + rc(165, 125, 30, 45, '#8D6E63') + rc(132, 102, 24, 20, '#B3E5FC', C.osc, 2) + rc(204, 102, 24, 20, '#B3E5FC', C.osc, 2);
+    else if (k === 1) { s += rc(120, 20, 120, 150, '#B0BEC5', C.osc, 3); for (var f = 0; f < 5; f++) for (var c = 0; c < 3; c++) s += rc(132 + c * 36, 30 + f * 26, 22, 16, '#FFF59D', C.osc, 1); s += rc(165, 150, 30, 20, '#5D4037'); }
+    else if (k === 2) s += '<polygon points="60,100 120,55 180,100" fill="#A1887F" stroke="' + C.osc + '" stroke-width="3"/>' + rc(70, 100, 100, 70, '#FFF8E1', C.osc, 3) + rc(108, 130, 24, 40, '#8D6E63') + em(240, 140, '🐄', 36) + em(300, 120, '🌳', 48) + em(220, 80, '🌳', 40);
+    else { s += '<polygon points="110,95 180,45 250,95" fill="#5D4037" stroke="' + C.osc + '" stroke-width="3"/>'; for (var t = 0; t < 5; t++) s += rc(120, 95 + t * 15, 120, 15, t % 2 ? '#A1887F' : '#8D6E63', C.osc, 1); s += rc(165, 130, 30, 40, '#4E342E') + em(60, 70, '⛰️', 50) + em(310, 140, '🌲', 46); }
+    return S(360, 200, s); }
+  var VIVS = [['CASA', 'EN LA CIUDAD O EN EL PUEBLO, CON SU PROPIA PUERTA A LA CALLE'], ['DEPARTAMENTO', 'EN UN EDIFICIO: MUCHAS VIVIENDAS UNA ARRIBA DE OTRA'], ['CASA DE CAMPO', 'LEJOS DE LA CIUDAD, CON MUCHO ESPACIO, PLANTAS Y ANIMALES'], ['CABAÑA', 'DE TRONCOS DE MADERA, CERCA DE LAS MONTAÑAS O EL BOSQUE']];
+  M.viviendas = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('v', 'Vivienda', VIVS.map(function (v, i) { return [i, v[0]]; }), 0), function (o) { var k = +(o.v || 0), v = VIVS[k] || VIVS[0];
+      return [{ vis: '<div class="md-emo">👨‍👩‍👧</div>', txt: 'TODAS LAS FAMILIAS NECESITAN UN LUGAR DONDE VIVIR: UNA <b>VIVIENDA</b>.' },
+        { vis: vivD(k), txt: 'MIRAMOS ' + (k === 0 || k === 2 ? 'UNA ' : k === 1 ? 'UN ' : 'UNA ') + '<b>' + v[0] + '</b>.' },
+        { vis: vivD(k) + card('📍 ' + v[1]), txt: 'ESTÁ ' + v[1] + '.' },
+        { vis: vivD(k) + card('🛏️ PROTEGE DE LA LLUVIA, EL FRÍO Y EL CALOR'), txt: 'TODAS LAS VIVIENDAS NOS PROTEGEN Y NOS DAN UN LUGAR PARA DORMIR, COMER Y ESTAR EN FAMILIA. CAMBIÁ LA VIVIENDA.' }]; });
+  } };
+  M.viviendas_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var k = N.rot(VIVS.length, u); return { cons: '¿QUÉ VIVIENDA ES?', html: vivD(k), ops: VIVS.map(function (v) { return v[0]; }), ok: VIVS[k][0], ayuda: 'MIRÁ DÓNDE ESTÁ Y CÓMO ES: ¿TIENE MUCHAS VENTANAS UNA ARRIBA DE OTRA? ¿HAY ANIMALES? ¿ES DE TRONCOS?', bien: '¡SÍ! ES ' + (k === 1 ? 'UN ' : 'UNA ') + VIVS[k][0] + '.' }; });
+  } };
+
+  // de qué está hecha la casa
+  var MATV = { 'LADRILLO': '#D84315', 'MADERA': '#8D6E63', 'ADOBE': '#D7B98E', 'CHAPA': '#90A4AE', 'TEJAS': '#E64A19', 'VIDRIO': '#B3E5FC' };
+  var CASAS = [['PARED DE LADRILLO', { PARED: 'LADRILLO', TECHO: 'CHAPA', PUERTA: 'MADERA', VENTANA: 'VIDRIO' }], ['PARED DE MADERA', { PARED: 'MADERA', TECHO: 'CHAPA', PUERTA: 'MADERA', VENTANA: 'VIDRIO' }], ['PARED DE ADOBE', { PARED: 'ADOBE', TECHO: 'TEJAS', PUERTA: 'MADERA', VENTANA: 'VIDRIO' }]];
+  function texMat(x, y, w, h, m) { var s = rc(x, y, w, h, MATV[m], C.osc, 3), i, j;
+    if (m === 'LADRILLO') for (j = 0; j < h; j += 14) for (i = (j / 14) % 2 ? -15 : 0; i < w; i += 30) s += rc(Math.max(x, x + i), y + j, Math.min(30, w - Math.max(0, i)), 14, 'none', '#FFCCBC', 1);
+    if (m === 'MADERA') for (j = 12; j < h; j += 12) s += ln(x, y + j, x + w, y + j, '#5D4037', 1.5);
+    if (m === 'ADOBE') for (j = 0; j < h; j += 22) for (i = (j / 22) % 2 ? -20 : 0; i < w; i += 40) s += rc(Math.max(x, x + i), y + j, Math.min(40, w - Math.max(0, i)), 22, 'none', '#A1887F', 1);
+    return s; }
+  function casaMat(c, k, conRot) { var m = c[1], s = rc(0, 0, 380, 230, '#E3F2FD');
+    if (k >= 1) s += texMat(110, 90, 160, 120, m.PARED);
+    if (k >= 2) { s += '<polygon points="90,92 190,30 290,92" fill="' + MATV[m.TECHO] + '" stroke="' + C.osc + '" stroke-width="3"/>'; if (m.TECHO === 'CHAPA') for (var i = 0; i < 9; i++) s += ln(110 + i * 20, 80, 150 + i * 10, 50, '#607D8B', 1.5); }
+    if (k >= 3) s += texMat(170, 150, 40, 60, m.PUERTA);
+    if (k >= 4) s += rc(124, 110, 34, 28, MATV.VIDRIO, C.osc, 2) + rc(222, 110, 34, 28, MATV.VIDRIO, C.osc, 2);
+    if (conRot) [['PARED', 290, 190], ['TECHO', 300, 60], ['PUERTA', 60, 190], ['VENTANA', 60, 125]].forEach(function (r, i) { if (k > i) s += tx(r[1], r[2], r[0] + ': ' + m[r[0]], { a: 'middle', s: 11, w: 900, c: C.coral }); });
+    return S(380, 230, s); }
+  M.casa_materiales = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('c', 'Casa con', CASAS.map(function (c, i) { return [i, c[0]]; }), 0), function (o) { var c = CASAS[+(o.c || 0)] || CASAS[0], m = c[1];
+      return [{ vis: casaMat(c, 1, true), txt: 'PRIMERO LEVANTAMOS LAS <b>PAREDES</b>: ESTAS SON DE <b>' + m.PARED + '</b>.' },
+        { vis: casaMat(c, 2, true), txt: 'ARRIBA VA EL <b>TECHO</b>, DE <b>' + m.TECHO + '</b>, PARA QUE NO ENTRE LA LLUVIA.' },
+        { vis: casaMat(c, 3, true), txt: 'LA <b>PUERTA</b> ES DE <b>MADERA</b>.' },
+        { vis: casaMat(c, 4, true), txt: 'LAS <b>VENTANAS</b> TIENEN <b>VIDRIO</b>, PARA QUE ENTRE LA LUZ. CADA PARTE ESTÁ HECHA CON UN <b>MATERIAL</b>.' }]; });
+  } };
+  M.casa_materiales_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var c = pick(CASAS), parte = ['PARED', 'TECHO', 'PUERTA', 'VENTANA'][N.rot(4, u)], ok = c[1][parte], ops = mezclar([ok].concat(mezclar(Object.keys(MATV).filter(function (x) { return x !== ok; })).slice(0, 2)));
+      return { cons: 'MIRÁ LA CASA. ¿DE QUÉ ' + { PARED: 'SON LAS PAREDES', TECHO: 'ES EL TECHO', PUERTA: 'ES LA PUERTA', VENTANA: 'SON LAS VENTANAS' }[parte] + '?', html: casaMat(c, 4, false), ops: ops, ok: ok, ayuda: 'LADRILLO: ROJO CON RAYITAS. MADERA: MARRÓN CON TABLAS. ADOBE: BARRO CLARO. CHAPA: GRIS CON ONDAS. VIDRIO: CELESTE, DEJA VER.', bien: '¡SÍ! ES DE ' + ok + '.' }; });
+  } };
+
+  // mi historia: una línea de vida
+  var VIDAF = [['👶', 'NACÍ', 'AL NACER'], ['🚼', 'EMPECÉ A CAMINAR', 'CON 1 AÑO'], ['🎨', 'FUI AL JARDÍN', 'CON 4 AÑOS'], ['✏️', 'EMPECÉ PRIMER GRADO', 'CON 6 AÑOS']];
+  function lineaVida(k) { var s = ln(30, 110, 370, 110, C.osc, 4) + '<polygon points="370,102 386,110 370,118" fill="' + C.osc + '"/>' + tx(30, 190, 'ANTES', { s: 11, w: 900 }) + tx(350, 190, 'HOY', { s: 11, w: 900 });
+    VIDAF.forEach(function (v, i) { if (i > k) return; var x = 60 + i * 95; s += ci(x, 110, 7, i === k ? C.coral : C.teal) + em(x, 60, v[0], 40) + tx(x, 140, v[1].split(' ').slice(0, 2).join(' '), { a: 'middle', s: 10, w: 900 }) + tx(x, 156, v[1].split(' ').slice(2).join(' '), { a: 'middle', s: 10, w: 900 }) + tx(x, 172, v[2], { a: 'middle', s: 9, c: C.teal }); });
+    return S(400, 200, s); }
+  M.mi_historia = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = VIDAF.map(function (v, k) { return { vis: lineaVida(k), txt: (k === 0 ? 'MI <b>HISTORIA</b> EMPIEZA EL DÍA QUE ' : v[2] + ', ') + v[1] + '.' }; });
+      P.push({ vis: lineaVida(3), txt: 'LO ORDENAMOS EN UNA LÍNEA: A LA IZQUIERDA LO QUE PASÓ <b>ANTES</b> Y A LA DERECHA LO MÁS CERCANO A <b>HOY</b>.' }); return P; });
+  } };
+  M.mi_historia_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    ordenar(el, api, function () { var v = VIDAF.slice(); if (Math.random() < .5) v = [VIDAF[0], VIDAF[2], VIDAF[3]]; return { cons: 'ORDENÁ LA HISTORIA DE SOFI: TOCÁ DESDE LO QUE PASÓ PRIMERO.', html: '<div class="md-emo">👧</div>', items: v.map(function (x) { return x[0] + ' ' + x[1]; }), bien: '¡MUY BIEN! DE LO MÁS VIEJO A LO MÁS NUEVO.' }; });
+  } };
+
+  // el álbum: buscar, preguntar, ordenar y pegar
+  var PASOSA = [['📷', 'BUSCAMOS FOTOS O HACEMOS DIBUJOS'], ['🗣️', 'PREGUNTAMOS EN CASA: «¿CUÁNDO FUE ESTO?»'], ['↔️', 'LAS ORDENAMOS DE LA MÁS VIEJA A LA MÁS NUEVA'], ['📒', 'LAS PEGAMOS Y ESCRIBIMOS ABAJO QUÉ PASÓ']];
+  function albumD(ord, mal) { return '<div class="md-album">' + ord.map(function (k, i) { return '<span class="' + (mal === i ? 'mal' : '') + '">' + VIDAF[k][0] + '<b>' + VIDAF[k][1] + '</b></span>'; }).join('') + '</div>'; }
+  M.album = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = PASOSA.map(function (q, k) { return { vis: fila(PASOSA.slice(0, k + 1).map(function (x, j) { return ficha(x[0], String(j + 1), j === k ? 'on' : ''); }).join('')) + card(q[0] + ' ' + q[1]), txt: (k + 1) + '. ' + q[1] + '.' }; });
+      P.push({ vis: albumD([0, 1, 2, 3]), txt: 'ASÍ QUEDA EL <b>ÁLBUM</b>: UN LIBRO CON FOTOS O DIBUJOS EN ORDEN QUE CUENTA MI HISTORIA.' }); return P; });
+  } };
+  M.album_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var sw = N.rot(3, u), ord = [0, 1, 2, 3], t = ord[sw]; ord[sw] = ord[sw + 1]; ord[sw + 1] = t; var malk = ord[sw];
+      return { cons: 'EL ÁLBUM DE TOMI ESTÁ DESORDENADO. ¿QUÉ FOTO ESTÁ MAL UBICADA (VA DESPUÉS)?', html: albumD(ord), ops: [0, 1, 2, 3].map(function (k) { return VIDAF[k][1]; }), ok: VIDAF[malk][1], ayuda: 'PENSÁ QUÉ PASÓ PRIMERO: NACER, CAMINAR, EL JARDÍN Y PRIMER GRADO.', bien: '¡SÍ! ' + VIDAF[malk][1] + ' VA DESPUÉS.' }; });
+  } };
+
   var DIAS = ['LUNES', 'MARTES', 'MIÉRCOLES', 'JUEVES', 'VIERNES', 'SÁBADO', 'DOMINGO'];
   var MOM = [['🌅', 'MAÑANA', 'ME LEVANTO, DESAYUNO Y VOY A LA ESCUELA'], ['☀️', 'TARDE', 'ALMUERZO, JUEGO Y HAGO LA TAREA'], ['🌙', 'NOCHE', 'CENO, ME BAÑO Y ME VOY A DORMIR']];
   M.tiempo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
@@ -1597,6 +1729,8 @@
     '.md-cal{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;max-width:440px;margin:6px auto}.md-cal div{padding:6px 2px;border:2px solid #9dbdb9;border-radius:10px;display:flex;flex-direction:column;align-items:center;background:#fff}.md-cal div.on{background:#FFE082;border-color:#C2552E}.md-cal small{font-size:.6rem;font-weight:900}.md-cal i{font-style:normal;font-size:1.8rem}',
     '@keyframes mdvib{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}.md-vibra{animation:mdvib .12s linear infinite}@media (prefers-reduced-motion: reduce){.md-vibra{animation:none}}',
     '.md-card.mal{border-color:#E57373;background:#FFEBEE}',
+    '.md-rep{border-collapse:collapse;margin:6px auto;font-weight:800;font-size:15px}.md-rep th,.md-rep td{border:2px solid #0B3B3C;padding:6px 10px;text-align:left}.md-rep th{background:#E0F2F1}',
+    '.md-album{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.md-album span{display:flex;flex-direction:column;align-items:center;width:84px;padding:8px 4px;background:#fff;border:3px solid #0B3B3C;border-radius:6px;font-size:34px;box-shadow:2px 2px 0 #0B3B3C}.md-album b{font-size:11px;text-align:center;margin-top:4px}',
     '.md-mat{display:inline-block;padding:6px 12px;border-radius:10px;border:2px solid #9dbdb9;font-weight:900;font-size:.9rem;color:#253638}',
     '.md-lupa2{display:flex;align-items:center;justify-content:center;gap:6px}.md-lupa2 svg{width:62%;max-width:260px}.md-chico{font-size:2rem}.md-plato{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:8px auto;width:min(300px,100%);min-height:150px;padding:18px;border-radius:50%;background:radial-gradient(circle,#fff 55%,#E0F2F1 56%,#fff 70%);border:4px solid #9dbdb9}.md-plato span{display:flex;flex-direction:column;align-items:center}.md-plato i{font-style:normal;font-size:2.2rem}.md-plato b{font-size:.8rem}.md-plato small{font-size:.65rem;font-weight:900;padding:1px 5px;border-radius:8px}.md-plato small.pla{background:#C8E6C9}.md-plato small.ani{background:#FFCCBC}.md-plato em{font-style:normal;font-size:2.4rem;opacity:.35}',
     '.md-aros{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:6px 0}.md-aros>div{flex:1 1 120px;max-width:200px;min-height:110px;padding:8px;border:3px dashed #9dbdb9;border-radius:50px;display:flex;flex-wrap:wrap;gap:4px;justify-content:center;align-content:flex-start}.md-aros>div.on{border-style:solid;border-color:#087E83;background:#F3FBF7}.md-aros h4{width:100%;margin:0 0 4px;text-align:center;font-size:.85rem}.md-aros .md-f{min-width:0;padding:4px 6px}.md-aros .md-f i{font-size:1.6rem}.md-aros .md-f b{font-size:.7rem}',

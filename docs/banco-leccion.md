@@ -302,6 +302,14 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Sociales | `antes_ahora` / `antes_ahora_x` | objetos de antes y de ahora |
 | Sociales | `tiempo` / `tiempo_x` | `modo`: (semana: ayer, hoy, mañana) o dia |
 | Sociales | `instituciones` / `instituciones_x` | — |
+| Sociales | `familias` / `familias_x` | Casa con los integrantes de distintas familias (Sofi, Lucas, Tomi, Ana, Ema, Juan) y qué hacen para cuidarse. Práctica: elegir la familia que cuenta un chico. |
+| Sociales | `familia_tam` / `familia_tam_x` | Contar los integrantes uno por uno: familia grande o chica. Práctica: cuántos son. |
+| Sociales | `tareas_casa` / `tareas_casa_x` | Tarea de la casa, para qué sirve y cómo ayuda un chico. Práctica: cómo puede ayudar un chico. |
+| Sociales | `reparto` / `reparto_x` | Tabla de tareas y quién las hace. Práctica: leer la tabla. |
+| Sociales | `viviendas` / `viviendas_x` | Casa, departamento, casa de campo y cabaña dibujadas, dónde están y para qué sirven. Práctica: qué vivienda es. |
+| Sociales | `casa_materiales` / `casa_materiales_x` | Casa que se arma por partes (paredes, techo, puerta, ventanas) con su material y textura. Práctica: de qué es cada parte. |
+| Sociales | `mi_historia` / `mi_historia_x` | Línea de vida: nací, caminar, jardín, primer grado. Práctica: ordenar la historia. |
+| Sociales | `album` / `album_x` | Pasos para armar el álbum y álbum terminado. Práctica: qué foto está mal ubicada. |
 | Inglés | `vocab` / `vocab_x` | `tema`: numbers, colours, family, body, animals, food, clothes, house, weather, feelings, places, jobs; práctica `modo`: escuchar, leer. Con audio 🔊 |
 | Inglés | `rutina` / `rutina_x` | daily routine con reloj (o'clock) |
 | Inglés | `frase_en` / `frase_en_x` | quién + qué hace + el resto |

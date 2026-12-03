@@ -124,52 +124,110 @@
     }
    ],
    "carpeta": [
-    "En la familia de Sofi están mamá, papá y Sofi 👩👨👧. ¿Cuántas personas hay en la familia de Sofi?",
-    "Sofi cuenta: «Vivo con mi mamá y mi abuela». ¿Con quién vive Sofi?",
-    "Tomi dice que una familia siempre tiene mamá y papá. ¿Está bien?"
+    "DIBUJÁ A TU FAMILIA 👨‍👩‍👧 Y ESCRIBÍ EL NOMBRE DE CADA UNO.",
+    "EN LA FAMILIA DE SOFI ESTÁN MAMÁ, PAPÁ Y SOFI 👩👨👧. ¿CUÁNTOS SON? ¿ES UNA FAMILIA GRANDE O CHICA?",
+    "LUCAS VIVE CON SU ABUELA 👵 Y SOFI VIVE CON MAMÁ Y PAPÁ. ¿EN QUÉ SE PARECEN LAS DOS FAMILIAS?",
+    "TOMI DICE: «UNA FAMILIA SIEMPRE TIENE MAMÁ Y PAPÁ». ¿TIENE RAZÓN? ¿POR QUÉ?"
    ],
    "respuestas_carpeta": [
     [
-     "3",
-     "tres",
-     "TRES",
-     "Tres"
+     "MI FAMILIA"
     ],
     [
-     "MAMÁ Y ABUELA",
-     "mamá y abuela",
-     "Mamá y abuela",
-     "MAMA Y ABUELA",
-     "mama y abuela",
-     "Mama y abuela",
-     "CON SU MAMÁ Y SU ABUELA",
-     "con su mamá y su abuela",
-     "Con su mamá y su abuela",
-     "SU MAMÁ Y SU ABUELA",
-     "su mamá y su abuela",
-     "Su mamá y su abuela"
+     "3, CHICA"
     ],
     [
-     "NO",
-     "no",
-     "No",
-     "NO, HAY MUCHAS FORMAS",
-     "no, hay muchas formas",
-     "No, hay muchas formas"
+     "SE QUIEREN Y SE CUIDAN"
+    ],
+    [
+     "NO"
     ]
    ],
    "carpeta_nivel": [
     "aplicar",
-    "recordar",
+    "aplicar",
+    "analizar",
     "error"
    ],
    "soluciones": {
     "incompleto": "QUIEREN.",
     "solo": "Tu dibujo.",
     "carpeta": [
-     "3.",
-     "MAMÁ Y ABUELA.",
-     "NO: HAY MUCHAS FORMAS DE FAMILIA."
+     "CADA CHICO DIBUJA A SU FAMILIA: TODAS SON DISTINTAS Y TODAS ESTÁN BIEN.",
+     "SON 3. ES UNA FAMILIA CHICA.",
+     "EN LAS DOS SE QUIEREN Y SE CUIDAN, AUNQUE ESTÉN FORMADAS POR PERSONAS DISTINTAS.",
+     "NO. HAY MUCHAS FORMAS DE SER FAMILIA: CON LA ABUELA, SOLO CON PAPÁ, CON DOS MAMÁS, CON HERMANOS..."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "MI FAMILIA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA FAMILIA ES EL GRUPO CON EL QUE CRECEMOS: SUS MIEMBROS SE AYUDAN Y SE DAN CARIÑO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "ALGUNOS CHICOS VIVEN CON MAMÁ Y PAPÁ; OTROS, CON LA ABUELA O SOLO CON PAPÁ.",
+         "HAY FAMILIAS CON DOS MAMÁS, CON HERMANOS O CON MASCOTAS.",
+         "NO HAY UNA SOLA FORMA DE SER FAMILIA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "familias",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "familias_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "GRANDE O CHICA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA SABER SI UNA FAMILIA ES GRANDE O CHICA, CONTAMOS A CADA UNO DE SUS INTEGRANTES."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "SI SON MUCHOS, ES UNA FAMILIA GRANDE.",
+         "SI SON POCOS, ES UNA FAMILIA CHICA.",
+         "GRANDES O CHICAS, TODAS SON FAMILIAS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "familia_tam",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "familia_tam_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LA FAMILIA",
+      "definicion": "ES EL GRUPO CON EL QUE CRECEMOS, DONDE NOS QUEREMOS Y NOS CUIDAMOS.",
+      "ejemplo": "LA ABUELA 👵 LLEVA A LUCAS 👦 A LA ESCUELA."
+     },
+     {
+      "concepto": "DISTINTAS",
+      "definicion": "CADA FAMILIA ES DISTINTA Y NINGUNA ES MEJOR QUE OTRA.",
+      "ejemplo": "LA FAMILIA DE SOFI 👩👨👧 Y LA DE LUCAS 👵👦 SON DISTINTAS."
+     },
+     {
+      "concepto": "GRANDE O CHICA",
+      "definicion": "CONTAMOS A SUS INTEGRANTES: MUCHOS, GRANDE; POCOS, CHICA.",
+      "ejemplo": "LA FAMILIA DE ANA SON 6: ES GRANDE."
+     }
     ]
    }
   },
@@ -292,66 +350,110 @@
     }
    ],
    "carpeta": [
-    "Tomi cuenta: «En casa, papá cocina y yo pongo la mesa». ¿Quién cocina en la casa de Tomi?",
-    "Tomi cuenta: «En casa, papá cocina y yo pongo la mesa». ¿Qué hace Tomi?",
-    "¿Qué tarea podés hacer vos?"
+    "DIBUJÁ UNA TAREA DE TU CASA 🧹 Y ESCRIBÍ QUIÉN LA HACE.",
+    "TOMI CUENTA: «EN CASA, PAPÁ COCINA Y YO PONGO LA MESA» 🍽️. ¿QUÉ TAREA HACE TOMI?",
+    "EN LA CASA DE ANA, LA MAMÁ HACE TODAS LAS TAREAS SOLA Y TERMINA MUY CANSADA 😓. ¿QUÉ LE PROPONÉS A LA FAMILIA?",
+    "SOFI DICE: «LOS CHICOS NO PUEDEN AYUDAR EN CASA: LAS TAREAS SON DE LOS GRANDES». ¿TIENE RAZÓN? ¿POR QUÉ?"
    ],
    "respuestas_carpeta": [
     [
-     "PAPÁ",
-     "papá",
-     "Papá",
-     "PAPA",
-     "papa",
-     "Papa",
-     "EL PAPÁ",
-     "el papá",
-     "El papá",
-     "SU PAPÁ",
-     "su papá",
-     "Su papá"
+     "MI TAREA"
     ],
     [
-     "PONE LA MESA",
-     "pone la mesa",
-     "Pone la mesa",
-     "PONER LA MESA",
-     "poner la mesa",
-     "Poner la mesa"
+     "PONER LA MESA"
     ],
     [
-     "PONER LA MESA",
-     "poner la mesa",
-     "Poner la mesa",
-     "GUARDAR JUGUETES",
-     "guardar juguetes",
-     "Guardar juguetes",
-     "REGAR",
-     "regar",
-     "Regar",
-     "REGAR PLANTAS",
-     "regar plantas",
-     "Regar plantas",
-     "ORDENAR",
-     "ordenar",
-     "Ordenar",
-     "TENDER LA CAMA",
-     "tender la cama",
-     "Tender la cama"
+     "REPARTIR LAS TAREAS"
+    ],
+    [
+     "NO"
     ]
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
-    "aplicar"
+    "analizar",
+    "error"
    ],
    "soluciones": {
     "incompleto": "TODOS.",
     "solo": "Por ejemplo: guardar juguetes.",
     "carpeta": [
-     "PAPÁ.",
-     "PONE LA MESA.",
-     "Por ejemplo: GUARDAR JUGUETES."
+     "POR EJEMPLO: COCINAR, LA HACE MAMÁ; PONER LA MESA, LA HAGO YO.",
+     "TOMI PONE LA MESA.",
+     "QUE SE REPARTAN LAS TAREAS: CADA UNO PUEDE HACER UNA PARTE, GRANDES Y CHICOS.",
+     "NO. LOS CHICOS PUEDEN AYUDAR CON TAREAS FÁCILES, COMO GUARDAR LOS JUGUETES O PONER LA MESA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LAS TAREAS DE LA CASA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UNA TAREA ES UN TRABAJO QUE HACE FALTA HACER PARA QUE LA CASA FUNCIONE BIEN."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "COCINAR, LAVAR LA ROPA, ORDENAR Y HACER LAS COMPRAS SON TAREAS.",
+         "CADA TAREA SIRVE PARA ALGO QUE NECESITA LA FAMILIA.",
+         "LOS CHICOS TAMBIÉN AYUDAN CON TAREAS FÁCILES."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "tareas_casa",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "tareas_casa_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "NOS REPARTIMOS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EN UNA FAMILIA LAS TAREAS SE REPARTEN: CADA UNO SE OCUPA DE UNA PARTE."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LAS TAREAS NO SON SOLO DE UNA PERSONA.",
+         "GRANDES Y CHICOS PUEDEN HACERLAS.",
+         "UNA TABLA AYUDA A RECORDAR QUIÉN HACE QUÉ."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "reparto",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "reparto_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "TAREA",
+      "definicion": "ES UN TRABAJO QUE HAY QUE HACER EN LA CASA PARA QUE TODO ANDE BIEN.",
+      "ejemplo": "COCINAR 🍳, ORDENAR 🧹, HACER LAS COMPRAS 🛒."
+     },
+     {
+      "concepto": "AYUDAR",
+      "definicion": "LOS CHICOS PUEDEN AYUDAR CON TAREAS FÁCILES Y SEGURAS.",
+      "ejemplo": "PONER LAS SERVILLETAS 🍽️."
+     },
+     {
+      "concepto": "REPARTIR",
+      "definicion": "CADA UNO HACE UNA PARTE, ASÍ NADIE HACE TODO SOLO.",
+      "ejemplo": "PAPÁ COCINA Y TOMI PONE LA MESA."
+     }
     ]
    }
   },
@@ -474,60 +576,110 @@
     }
    ],
    "carpeta": [
-    "Cuando llueve, el techo de chapa hace mucho ruido. ¿De qué es el techo?",
-    "¿De qué es la pared?",
-    "¿Para qué sirve una vivienda?"
+    "DIBUJÁ TU VIVIENDA 🏠 Y ESCRIBÍ SI ES CASA, DEPARTAMENTO U OTRA.",
+    "CUANDO LLUEVE, EL TECHO DE LA CASA DE TOMI HACE MUCHO RUIDO 🌧️: ES DE CHAPA. ¿DE QUÉ ES EL TECHO?",
+    "¿POR QUÉ LAS VENTANAS SE HACEN CON VIDRIO 🪟 Y NO CON LADRILLO?",
+    "LUCAS DICE: «SOLO ES VIVIENDA UNA CASA; UN DEPARTAMENTO NO» 🏢. ¿TIENE RAZÓN? ¿POR QUÉ?"
    ],
    "respuestas_carpeta": [
     [
-     "CHAPA",
-     "chapa",
-     "Chapa",
-     "DE CHAPA",
-     "de chapa",
-     "De chapa"
+     "MI VIVIENDA"
     ],
     [
-     "LADRILLO",
-     "ladrillo",
-     "Ladrillo",
-     "DE LADRILLO",
-     "de ladrillo",
-     "De ladrillo",
-     "LADRILLOS",
-     "ladrillos",
-     "Ladrillos"
+     "CHAPA"
     ],
     [
-     "PARA VIVIR",
-     "para vivir",
-     "Para vivir",
-     "VIVIR",
-     "vivir",
-     "Vivir",
-     "PROTEGERNOS",
-     "protegernos",
-     "Protegernos",
-     "PARA PROTEGERNOS",
-     "para protegernos",
-     "Para protegernos",
-     "CUIDARNOS",
-     "cuidarnos",
-     "Cuidarnos"
+     "PARA QUE ENTRE LA LUZ"
+    ],
+    [
+     "NO"
     ]
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
-    "analizar"
+    "analizar",
+    "error"
    ],
    "soluciones": {
     "incompleto": "PAJA.",
     "solo": "Tu dibujo.",
     "carpeta": [
-     "CHAPA.",
-     "LADRILLO.",
-     "PARA VIVIR Y PROTEGERNOS."
+     "CADA CHICO DIBUJA LA SUYA: PUEDE SER CASA, DEPARTAMENTO, CASA DE CAMPO U OTRA.",
+     "DE CHAPA.",
+     "PORQUE EL VIDRIO DEJA PASAR LA LUZ Y PODEMOS VER AFUERA; EL LADRILLO NO.",
+     "NO. EL DEPARTAMENTO TAMBIÉN ES UNA VIVIENDA: AHÍ VIVE UNA FAMILIA Y LA PROTEGE."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LAS VIVIENDAS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA VIVIENDA ES EL LUGAR DONDE UNA FAMILIA DUERME, COME Y SE PROTEGE DEL FRÍO Y LA LLUVIA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "HAY CASAS Y DEPARTAMENTOS EN LAS CIUDADES.",
+         "EN EL CAMPO HAY CASAS CON MUCHO ESPACIO.",
+         "CERCA DE LAS MONTAÑAS HAY CABAÑAS DE TRONCOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "viviendas",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "viviendas_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "DE QUÉ ESTÁN HECHAS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA CONSTRUIR UNA VIVIENDA SE USAN DISTINTOS MATERIALES, UNO PARA CADA PARTE."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LAS PAREDES PUEDEN SER DE LADRILLO, MADERA O ADOBE.",
+         "EL TECHO PUEDE SER DE CHAPA O DE TEJAS.",
+         "LAS VENTANAS LLEVAN VIDRIO PARA QUE ENTRE LA LUZ."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "casa_materiales",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "casa_materiales_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "VIVIENDA",
+      "definicion": "ES EL LUGAR DONDE VIVE UNA FAMILIA Y QUE LA PROTEGE.",
+      "ejemplo": "CASA 🏠, DEPARTAMENTO 🏢, CABAÑA."
+     },
+     {
+      "concepto": "DISTINTAS VIVIENDAS",
+      "definicion": "SON DISTINTAS SEGÚN EL LUGAR: CIUDAD, CAMPO O MONTAÑA.",
+      "ejemplo": "EN EL CAMPO, UNA CASA CON ANIMALES 🐄."
+     },
+     {
+      "concepto": "MATERIALES",
+      "definicion": "SON LO QUE SE USA PARA CONSTRUIR CADA PARTE DE LA VIVIENDA.",
+      "ejemplo": "PARED DE LADRILLO 🧱 Y TECHO DE CHAPA."
+     }
     ]
    }
   },
@@ -650,48 +802,110 @@
     }
    ],
    "carpeta": [
-    "Álbum de Sofi en orden: NACÍ · PRIMER GRADO · JARDÍN. ¿Qué foto está mal ubicada?",
-    "Fotos: JARDÍN · NACÍ · PRIMER GRADO. ¿Qué va primero?",
-    "Fotos ordenadas: NACÍ → JARDÍN → PRIMER GRADO. ¿Qué va al final?"
+    "PREGUNTÁ EN CASA 🗣️ QUÉ HACÍAS CUANDO ERAS BEBÉ Y DIBUJALO.",
+    "ORDENÁ ESTAS FOTOS DE SOFI: JARDÍN · NACÍ · PRIMER GRADO 📷. ¿CUÁL VA PRIMERO?",
+    "DIBUJÁ TU LÍNEA DE VIDA ➡️ CON 3 MOMENTOS: CUANDO NACISTE, EL JARDÍN Y HOY.",
+    "EL ÁLBUM DE TOMI DICE: NACÍ · PRIMER GRADO · JARDÍN. TOMI DICE QUE ESTÁ EN ORDEN. ¿TIENE RAZÓN? ¿POR QUÉ?"
    ],
    "respuestas_carpeta": [
     [
-     "PRIMER GRADO",
-     "primer grado",
-     "Primer grado",
-     "LA DE PRIMER GRADO",
-     "la de primer grado",
-     "La de primer grado"
+     "DE BEBÉ"
     ],
     [
-     "NACÍ",
-     "nací",
-     "Nací",
-     "NACI",
-     "naci",
-     "Naci",
-     "CUANDO NACÍ",
-     "cuando nací",
-     "Cuando nací"
+     "NACÍ"
     ],
     [
-     "PRIMER GRADO",
-     "primer grado",
-     "Primer grado"
+     "MI LÍNEA DE VIDA"
+    ],
+    [
+     "NO"
     ]
    ],
    "carpeta_nivel": [
-    "error",
     "aplicar",
-    "aplicar"
+    "aplicar",
+    "analizar",
+    "error"
    ],
    "soluciones": {
     "incompleto": "PRIMEROS PASOS.",
     "solo": "Lo que te contaron.",
     "carpeta": [
-     "PRIMER GRADO.",
-     "NACÍ.",
-     "PRIMER GRADO."
+     "POR EJEMPLO: DORMÍA MUCHO, TOMABA LA LECHE O GATEABA.",
+     "PRIMERO VA NACÍ, DESPUÉS JARDÍN Y AL FINAL PRIMER GRADO.",
+     "A LA IZQUIERDA CUANDO NACIÓ, EN EL MEDIO EL JARDÍN Y A LA DERECHA HOY, EN PRIMER GRADO.",
+     "NO. EL JARDÍN VA ANTES QUE PRIMER GRADO: NACÍ, JARDÍN, PRIMER GRADO."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "MI HISTORIA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "MI HISTORIA SON LAS COSAS QUE ME PASARON DESDE QUE NACÍ HASTA EL DÍA DE HOY."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "PRIMERO NACÍ, DESPUÉS APRENDÍ A CAMINAR.",
+         "MÁS TARDE FUI AL JARDÍN Y HOY ESTOY EN PRIMER GRADO.",
+         "LA ORDENAMOS EN UNA LÍNEA: DE ANTES A HOY."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "mi_historia",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "mi_historia_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "ARMO MI ÁLBUM",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UN ÁLBUM ES UN LIBRO CON FOTOS O DIBUJOS ORDENADOS QUE CUENTA UNA HISTORIA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "BUSCAMOS FOTOS Y PREGUNTAMOS EN CASA CUÁNDO FUERON.",
+         "LAS ORDENAMOS DE LA MÁS VIEJA A LA MÁS NUEVA.",
+         "LAS PEGAMOS Y ESCRIBIMOS QUÉ PASÓ."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "album",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "album_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "MI HISTORIA",
+      "definicion": "ES TODO LO QUE ME PASÓ DESDE QUE NACÍ HASTA HOY.",
+      "ejemplo": "👶 NACÍ → 🎨 JARDÍN → ✏️ PRIMER GRADO."
+     },
+     {
+      "concepto": "ANTES Y DESPUÉS",
+      "definicion": "ORDENAMOS LO QUE PASÓ: PRIMERO LO MÁS VIEJO Y AL FINAL LO MÁS NUEVO.",
+      "ejemplo": "CAMINAR 🚼 VA ANTES QUE EL JARDÍN 🎨."
+     },
+     {
+      "concepto": "EL ÁLBUM",
+      "definicion": "ES UN LIBRO CON FOTOS O DIBUJOS EN ORDEN QUE CUENTA MI HISTORIA.",
+      "ejemplo": "PREGUNTO EN CASA 🗣️ Y PEGO LAS FOTOS 📒."
+     }
     ]
    }
   }
@@ -699,190 +913,419 @@
  "act": {
   "1": [
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ ES UNA FAMILIA?",
-    "o": [
-     "PERSONAS QUE SE QUIEREN",
-     "UN JUEGO DE MESA",
-     "UN EDIFICIO ALTO"
-    ],
-    "r": {
-     "correcta": "PERSONAS QUE SE QUIEREN"
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA CHICO CON SU FAMILIA.",
+    "o": {
+     "izquierda": [
+      "SOFI",
+      "LUCAS",
+      "EMA"
+     ],
+     "derecha": [
+      "👩 MAMÁ, 👨 PAPÁ Y 👧 SOFI",
+      "👵 ABUELA Y 👦 LUCAS",
+      "👩 MAMÁ, 👩 MAMÁ Y 👧 EMA"
+     ]
     },
-    "e": "SE QUIEREN Y SE CUIDAN.",
-    "n": "recordar"
+    "r": {
+     "pares": {
+      "SOFI": "👩 MAMÁ, 👨 PAPÁ Y 👧 SOFI",
+      "LUCAS": "👵 ABUELA Y 👦 LUCAS",
+      "EMA": "👩 MAMÁ, 👩 MAMÁ Y 👧 EMA"
+     }
+    },
+    "e": "CADA FAMILIA ESTÁ FORMADA POR PERSONAS DISTINTAS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿FAMILIA GRANDE O CHICA?",
+    "o": {
+     "elementos": [
+      "👵👦 (2)",
+      "👩👨👧 (3)",
+      "👩👨👧👦👧👴 (6)",
+      "👨👩👦👦👧 (5)"
+     ],
+     "categorias": [
+      "GRANDE",
+      "CHICA"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "👵👦 (2)": "CHICA",
+      "👩👨👧 (3)": "CHICA",
+      "👩👨👧👦👧👴 (6)": "GRANDE",
+      "👨👩👦👦👧 (5)": "GRANDE"
+     }
+    },
+    "e": "MUCHOS: GRANDE. POCOS: CHICA.",
+    "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "LU VIVE CON SU PAPÁ Y SUS ABUELOS. ¿ES UNA FAMILIA?",
+    "p": "[[comparar]] SOFI Y TOMI HABLAN DE LAS FAMILIAS. ¿QUIÉN TIENE RAZÓN?",
     "o": [
-     "SÍ",
-     "NO",
-     "SOLO SI HAY MAMÁ"
+     "SOFI: HAY MUCHAS FORMAS DE SER FAMILIA",
+     "TOMI: HAY UNA SOLA FORMA DE SER FAMILIA"
     ],
     "r": {
-     "correcta": "SÍ"
+     "correcta": "SOFI: HAY MUCHAS FORMAS DE SER FAMILIA"
     },
-    "e": "HAY MUCHAS FORMAS DE FAMILIA.",
+    "e": "CADA FAMILIA ES DISTINTA.",
     "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] ANA ESCRIBIÓ SOBRE LAS FAMILIAS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EN LA FAMILIA NOS CUIDAMOS",
+      "HAY FAMILIAS GRANDES Y CHICAS",
+      "SI VIVÍS CON TU ABUELA NO ES FAMILIA",
+      "CADA FAMILIA ES DISTINTA"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "VIVIR CON LA ABUELA TAMBIÉN ES SER FAMILIA.",
+    "n": "error"
    }
   ],
   "2": [
    {
-    "t": "multiple_choice",
-    "p": "¿QUIÉN PUEDE HACER LAS TAREAS DE LA CASA?",
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA TAREA CON CÓMO AYUDA UN CHICO.",
+    "o": {
+     "izquierda": [
+      "🍳 COCINAR",
+      "🧺 LAVAR LA ROPA",
+      "🧹 ORDENAR"
+     ],
+     "derecha": [
+      "LAVAR LAS VERDURAS",
+      "DOBLAR LAS MEDIAS",
+      "GUARDAR LOS JUGUETES"
+     ]
+    },
+    "r": {
+     "pares": {
+      "🍳 COCINAR": "LAVAR LAS VERDURAS",
+      "🧺 LAVAR LA ROPA": "DOBLAR LAS MEDIAS",
+      "🧹 ORDENAR": "GUARDAR LOS JUGUETES"
+     }
+    },
+    "e": "TODOS PUEDEN AYUDAR CON ALGO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "TOCÁ LAS TAREAS QUE PUEDE HACER UN CHICO DE PRIMER GRADO.",
     "o": [
-     "TODOS",
-     "SOLO MAMÁ",
-     "SOLO PAPÁ"
+     "🍽️ PONER LAS SERVILLETAS",
+     "🧸 GUARDAR LOS JUGUETES",
+     "🚗 MANEJAR EL AUTO",
+     "🪴 REGAR LAS PLANTAS",
+     "🔥 PRENDER LA COCINA"
     ],
     "r": {
-     "correcta": "TODOS"
+     "correctas": [
+      "🍽️ PONER LAS SERVILLETAS",
+      "🧸 GUARDAR LOS JUGUETES",
+      "🪴 REGAR LAS PLANTAS"
+     ]
     },
-    "e": "GRANDES Y CHICOS.",
-    "n": "recordar"
+    "e": "LAS TAREAS FÁCILES Y SEGURAS LAS PUEDEN HACER LOS CHICOS.",
+    "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "SOFI DICE QUE LAVAR ES SOLO DE MAMÁ. ¿ESTÁ BIEN?",
+    "p": "[[comparar]] DOS FAMILIAS ORGANIZAN LAS TAREAS. ¿CUÁL LO HACE MEJOR?",
     "o": [
-     "NO: ES DE TODOS",
-     "SÍ: SOLO MAMÁ",
-     "SÍ: SOLO LOS GRANDES"
+     "LA DE TOMI: SE REPARTEN LAS TAREAS",
+     "LA DE LUCAS: UNA PERSONA HACE TODO"
     ],
     "r": {
-     "correcta": "NO: ES DE TODOS"
+     "correcta": "LA DE TOMI: SE REPARTEN LAS TAREAS"
     },
-    "e": "LAS TAREAS SE COMPARTEN.",
-    "n": "error"
+    "e": "REPARTIENDO, NADIE HACE TODO SOLO.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "TOMI CUENTA: «PAPÁ COCINA Y YO PONGO LA MESA». ¿QUIÉN COCINA?",
+    "o": [
+     "PAPÁ",
+     "TOMI",
+     "LA ABUELA"
+    ],
+    "r": {
+     "correcta": "PAPÁ"
+    },
+    "e": "PAPÁ COCINA.",
+    "n": "recordar"
    }
   ],
   "3": [
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ ES UNA VIVIENDA?",
-    "o": [
-     "DONDE VIVE UNA FAMILIA",
-     "UN MEDIO DE TRANSPORTE",
-     "UNA COMIDA RICA"
-    ],
-    "r": {
-     "correcta": "DONDE VIVE UNA FAMILIA"
-    },
-    "e": "CASA O DEPARTAMENTO.",
-    "n": "recordar"
-   },
-   {
-    "t": "short_answer",
-    "p": "¿DE QUÉ MATERIAL ES LA PUERTA DE TOMI?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "MADERA",
-      "madera",
-      "Madera",
-      "DE MADERA",
-      "de madera",
-      "De madera"
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA VIVIENDA CON DÓNDE ESTÁ.",
+    "o": {
+     "izquierda": [
+      "🏢 DEPARTAMENTO",
+      "🐄 CASA DE CAMPO",
+      "🌲 CABAÑA"
+     ],
+     "derecha": [
+      "EN UN EDIFICIO DE LA CIUDAD",
+      "LEJOS, CON ANIMALES Y PLANTAS",
+      "CERCA DE LAS MONTAÑAS"
      ]
     },
-    "e": "MADERA.",
+    "r": {
+     "pares": {
+      "🏢 DEPARTAMENTO": "EN UN EDIFICIO DE LA CIUDAD",
+      "🐄 CASA DE CAMPO": "LEJOS, CON ANIMALES Y PLANTAS",
+      "🌲 CABAÑA": "CERCA DE LAS MONTAÑAS"
+     }
+    },
+    "e": "CADA VIVIENDA SE ADAPTA AL LUGAR.",
     "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿ES UNA PARTE DE LA CASA O UN MATERIAL?",
+    "o": {
+     "elementos": [
+      "TECHO",
+      "PUERTA",
+      "VENTANA",
+      "🧱 LADRILLO",
+      "🪵 MADERA",
+      "CHAPA"
+     ],
+     "categorias": [
+      "PARTE",
+      "MATERIAL"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "TECHO": "PARTE",
+      "PUERTA": "PARTE",
+      "VENTANA": "PARTE",
+      "🧱 LADRILLO": "MATERIAL",
+      "🪵 MADERA": "MATERIAL",
+      "CHAPA": "MATERIAL"
+     }
+    },
+    "e": "TECHO, PUERTA Y VENTANA SON PARTES; LADRILLO, MADERA Y CHAPA SON MATERIALES.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] COMPLETÁ: LLUEVE → EL TECHO DE ___ HACE MUCHO RUIDO → TOMI SE DESPIERTA",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "CHAPA",
+       "chapa",
+       "Chapa"
+      ]
+     ]
+    },
+    "e": "EL TECHO DE CHAPA SUENA CON LA LLUVIA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LUCAS ESCRIBIÓ SOBRE LAS VIVIENDAS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "LA VIVIENDA NOS PROTEGE DEL FRÍO",
+      "LAS VENTANAS LLEVAN VIDRIO",
+      "EL DEPARTAMENTO NO ES UNA VIVIENDA",
+      "HAY PAREDES DE LADRILLO Y DE MADERA"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "EL DEPARTAMENTO TAMBIÉN ES UNA VIVIENDA.",
+    "n": "error"
    }
   ],
   "4": [
    {
     "t": "ordering",
-    "p": "ORDENÁ LA HISTORIA.",
+    "p": "[[etapas]] ORDENÁ LA HISTORIA DE SOFI.",
     "o": [
-     "JARDÍN",
-     "NACÍ",
-     "PRIMER GRADO"
+     "🎨 FUE AL JARDÍN",
+     "👶 NACIÓ",
+     "✏️ EMPEZÓ PRIMER GRADO",
+     "🚼 EMPEZÓ A CAMINAR"
     ],
     "r": {
      "orden": [
-      "NACÍ",
-      "JARDÍN",
-      "PRIMER GRADO"
+      "👶 NACIÓ",
+      "🚼 EMPEZÓ A CAMINAR",
+      "🎨 FUE AL JARDÍN",
+      "✏️ EMPEZÓ PRIMER GRADO"
      ]
     },
-    "e": "DE ANTES A AHORA.",
+    "e": "DE LO MÁS VIEJO A LO MÁS NUEVO.",
     "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "NO TENÉS FOTOS DE CUANDO ERAS BEBÉ. ¿QUÉ HACÉS?",
+    "t": "ordering",
+    "p": "ORDENÁ LOS PASOS PARA ARMAR EL ÁLBUM.",
     "o": [
-     "UN DIBUJO",
-     "NADA",
-     "LLORO"
+     "PEGAMOS Y ESCRIBIMOS",
+     "BUSCAMOS FOTOS",
+     "LAS ORDENAMOS",
+     "PREGUNTAMOS EN CASA"
     ],
     "r": {
-     "correcta": "UN DIBUJO"
+     "orden": [
+      "BUSCAMOS FOTOS",
+      "PREGUNTAMOS EN CASA",
+      "LAS ORDENAMOS",
+      "PEGAMOS Y ESCRIBIMOS"
+     ]
     },
-    "e": "SI NO HAY FOTOS, DIBUJÁS.",
-    "n": "aplicar"
+    "e": "BUSCAR, PREGUNTAR, ORDENAR Y PEGAR.",
+    "n": "recordar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] DOS ÁLBUMES. ¿CUÁL ESTÁ EN ORDEN?",
+    "o": [
+     "EL DE ANA: NACÍ · JARDÍN · PRIMER GRADO",
+     "EL DE JUAN: PRIMER GRADO · NACÍ · JARDÍN"
+    ],
+    "r": {
+     "correcta": "EL DE ANA: NACÍ · JARDÍN · PRIMER GRADO"
+    },
+    "e": "PRIMERO LO MÁS VIEJO.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI ARMÓ SU ÁLBUM. TOCÁ LA FOTO MAL UBICADA.",
+    "o": {
+     "segmentos": [
+      "👶 NACÍ",
+      "✏️ PRIMER GRADO",
+      "🎨 JARDÍN"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "PRIMER GRADO VA DESPUÉS DEL JARDÍN.",
+    "n": "error"
    }
   ],
   "5": [
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿HAY UNA SOLA FORMA DE FAMILIA?",
+    "p": "[[escape]] ES UN LUGAR DONDE VIVE UNA FAMILIA Y LA PROTEGE DE LA LLUVIA. ¿QUÉ ES?",
     "o": [
-     "NO",
-     "SÍ",
-     "A VECES"
+     "UNA VIVIENDA",
+     "UN ÁLBUM",
+     "UNA TAREA"
     ],
     "r": {
-     "correcta": "NO"
+     "correcta": "UNA VIVIENDA"
     },
-    "e": "HAY MUCHAS.",
-    "tiempo": 30,
-    "n": "recordar"
+    "e": "LA VIVIENDA NOS PROTEGE.",
+    "n": "analizar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿QUÉ TAREA PUEDE HACER UN CHICO?",
-    "o": [
-     "PONER LA MESA",
-     "USAR EL HORNO",
-     "MANEJAR"
-    ],
+    "t": "fill_blank",
+    "p": "[[crucigrama:2,0,h,7;1,1,v,5;0,6,v,5;1,4,v,5]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) GRUPO CON EL QUE CRECEMOS 👨‍👩‍👧 ___ 2) TRABAJO QUE HAY QUE HACER EN CASA 🧹 ___ 3) MATERIAL DE TECHO QUE SUENA CON LA LLUVIA ___ 4) LIBRO CON FOTOS EN ORDEN 📒 ___",
+    "o": [],
     "r": {
-     "correcta": "PONER LA MESA"
+     "huecos": [
+      [
+       "FAMILIA",
+       "familia"
+      ],
+      [
+       "TAREA",
+       "tarea"
+      ],
+      [
+       "CHAPA",
+       "chapa"
+      ],
+      [
+       "ALBUM",
+       "album"
+      ]
+     ]
     },
-    "e": "PONER LA MESA.",
-    "tiempo": 30,
-    "n": "aplicar"
+    "e": "FAMILIA, TAREA, CHAPA Y ÁLBUM.",
+    "n": "recordar"
    },
    {
     "t": "short_answer",
-    "p": "RELÁMPAGO. EL ADOBE SE HACE CON BARRO Y…",
+    "p": "[[armar:CASA:🏠]] ES UNA VIVIENDA CON SU PROPIA PUERTA A LA CALLE. ARMÁ SU NOMBRE.",
     "o": {},
     "r": {
      "acepta": [
-      "PAJA",
-      "paja",
-      "Paja"
+      "CASA",
+      "casa",
+      "Casa",
+      "LA CASA",
+      "la casa",
+      "La casa"
      ]
     },
-    "e": "PAJA.",
-    "tiempo": 30,
-    "n": "recordar"
+    "e": "LA CASA.",
+    "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿QUÉ VA PRIMERO EN TU HISTORIA?",
-    "o": [
-     "NACÍ",
-     "PRIMER GRADO",
-     "JARDÍN"
-    ],
-    "r": {
-     "correcta": "NACÍ"
+    "t": "classify",
+    "p": "[[esquema]] ¿ES DE LA FAMILIA, DE LA VIVIENDA O DE MI HISTORIA?",
+    "o": {
+     "elementos": [
+      "👵 ABUELA",
+      "👦 HERMANO",
+      "🧱 PARED",
+      "🪟 VENTANA",
+      "👶 NACÍ",
+      "🎨 JARDÍN"
+     ],
+     "categorias": [
+      "FAMILIA",
+      "VIVIENDA",
+      "MI HISTORIA"
+     ]
     },
-    "e": "NACÍ.",
-    "tiempo": 30,
+    "r": {
+     "categorias": {
+      "👵 ABUELA": "FAMILIA",
+      "👦 HERMANO": "FAMILIA",
+      "🧱 PARED": "VIVIENDA",
+      "🪟 VENTANA": "VIVIENDA",
+      "👶 NACÍ": "MI HISTORIA",
+      "🎨 JARDÍN": "MI HISTORIA"
+     }
+    },
+    "e": "ABUELA Y HERMANO: FAMILIA. PARED Y VENTANA: VIVIENDA. NACÍ Y JARDÍN: MI HISTORIA.",
     "n": "aplicar"
    }
   ]
@@ -892,16 +1335,16 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "UNA FAMILIA ES…",
+    "p": "¿QUÉ HACEN LAS PERSONAS DE UNA FAMILIA?",
     "o": [
-     "PERSONAS QUE SE CUIDAN",
-     "UN LUGAR DE JUEGO",
-     "UN EDIFICIO"
+     "SE QUIEREN Y SE CUIDAN",
+     "SE PELEAN SIEMPRE",
+     "NO SE HABLAN"
     ],
     "r": {
-     "correcta": "PERSONAS QUE SE CUIDAN"
+     "correcta": "SE QUIEREN Y SE CUIDAN"
     },
-    "e": "SE QUIEREN Y SE CUIDAN.",
+    "e": "EN LA FAMILIA NOS CUIDAMOS.",
     "n": "recordar"
    }
   ],
@@ -909,16 +1352,16 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "TOMI VIVE CON SU MAMÁ Y SU ABUELA. SU FAMILIA ES…",
+    "p": "EN LA FAMILIA DE LUCAS ESTÁN LA ABUELA Y LUCAS. ¿CUÁNTOS SON?",
     "o": [
-     "UNA FAMILIA",
-     "NO ES FAMILIA",
-     "MEDIA FAMILIA"
+     "2",
+     "3",
+     "4"
     ],
     "r": {
-     "correcta": "UNA FAMILIA"
+     "correcta": "2"
     },
-    "e": "TODAS LAS FAMILIAS VALEN.",
+    "e": "SON 2: LA ABUELA Y LUCAS.",
     "n": "aplicar"
    }
   ],
@@ -926,33 +1369,61 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ FAMILIA ES MEJOR?",
+    "p": "TOMI DICE QUE UNA FAMILIA SIEMPRE TIENE MAMÁ Y PAPÁ. ¿QUÉ LE DIRÍAS?",
     "o": [
-     "NINGUNA: TODAS VALEN",
-     "LA MÁS GRANDE",
-     "LA MÁS CHICA"
+     "QUE NO: HAY MUCHAS FORMAS DE SER FAMILIA",
+     "QUE SÍ: SIEMPRE HAY MAMÁ Y PAPÁ",
+     "QUE SÍ: SI NO, NO ES FAMILIA"
     ],
     "r": {
-     "correcta": "NINGUNA: TODAS VALEN"
+     "correcta": "QUE NO: HAY MUCHAS FORMAS DE SER FAMILIA"
     },
-    "e": "LAS RESPETAMOS A TODAS.",
-    "n": "analizar"
+    "e": "CADA FAMILIA ES DISTINTA.",
+    "n": "error"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "matching",
+    "p": "UNÍ CADA TAREA CON PARA QUÉ SIRVE.",
+    "o": {
+     "izquierda": [
+      "🍳 COCINAR",
+      "🧹 ORDENAR",
+      "🛒 HACER LAS COMPRAS"
+     ],
+     "derecha": [
+      "PREPARAR LA COMIDA",
+      "QUE CADA COSA ESTÉ EN SU LUGAR",
+      "TRAER LO QUE FALTA EN CASA"
+     ]
+    },
+    "r": {
+     "pares": {
+      "🍳 COCINAR": "PREPARAR LA COMIDA",
+      "🧹 ORDENAR": "QUE CADA COSA ESTÉ EN SU LUGAR",
+      "🛒 HACER LAS COMPRAS": "TRAER LO QUE FALTA EN CASA"
+     }
+    },
+    "e": "CADA TAREA SIRVE PARA ALGO.",
+    "n": "aplicar"
    }
   ],
   [
    2,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ ES UNA TAREA DE LA CASA?",
+    "p": "¿QUIÉNES PUEDEN AYUDAR CON LAS TAREAS DE LA CASA?",
     "o": [
-     "ORDENAR",
-     "JUGAR A LA PELOTA",
-     "DORMIR LA SIESTA"
+     "GRANDES Y CHICOS",
+     "SOLO LOS GRANDES",
+     "NADIE"
     ],
     "r": {
-     "correcta": "ORDENAR"
+     "correcta": "GRANDES Y CHICOS"
     },
-    "e": "HAY QUE HACERLA.",
+    "e": "TODOS PUEDEN AYUDAR.",
     "n": "recordar"
    }
   ],
@@ -960,85 +1431,83 @@
    2,
    {
     "t": "short_answer",
-    "p": "NOMBRÁ UNA TAREA QUE PODÉS HACER EN CASA.",
+    "p": "ESCRIBÍ UNA TAREA DE LA CASA QUE PUEDAS HACER VOS.",
     "o": {},
     "r": {
      "acepta": [
       "PONER LA MESA",
       "poner la mesa",
       "Poner la mesa",
-      "GUARDAR JUGUETES",
-      "guardar juguetes",
-      "Guardar juguetes",
-      "REGAR",
-      "regar",
-      "Regar",
-      "REGAR PLANTAS",
-      "regar plantas",
-      "Regar plantas",
       "ORDENAR",
       "ordenar",
       "Ordenar",
+      "GUARDAR LOS JUGUETES",
+      "guardar los juguetes",
+      "Guardar los juguetes",
+      "REGAR LAS PLANTAS",
+      "regar las plantas",
+      "Regar las plantas",
+      "DOBLAR LA ROPA",
+      "doblar la ropa",
+      "Doblar la ropa",
       "TENDER LA CAMA",
       "tender la cama",
       "Tender la cama",
-      "ORDENAR MI PIEZA",
-      "ordenar mi pieza",
-      "Ordenar mi pieza"
+      "PONER LAS SERVILLETAS",
+      "poner las servilletas",
+      "Poner las servilletas",
+      "REGAR",
+      "regar",
+      "Regar"
      ]
     },
-    "e": "POR EJEMPLO: PONER LA MESA.",
+    "e": "POR EJEMPLO: PONER LA MESA O GUARDAR LOS JUGUETES.",
     "n": "aplicar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "SI TODOS AYUDAN EN CASA…",
-    "o": [
-     "SE TERMINA MÁS RÁPIDO",
-     "TARDA MÁS",
-     "NADIE COME"
-    ],
-    "r": {
-     "correcta": "SE TERMINA MÁS RÁPIDO"
-    },
-    "e": "ENTRE TODOS ES MÁS FÁCIL.",
-    "n": "analizar"
    }
   ],
   [
    3,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ ES UN DEPARTAMENTO?",
+    "p": "¿PARA QUÉ SIRVE UNA VIVIENDA?",
     "o": [
-     "UNA VIVIENDA EN UN EDIFICIO",
-     "UNA ESCUELA CON PATIO",
-     "UNA PLAZA DEL BARRIO"
+     "PARA VIVIR Y PROTEGERNOS",
+     "PARA JUGAR A LA PELOTA",
+     "PARA SACAR FOTOS"
     ],
     "r": {
-     "correcta": "UNA VIVIENDA EN UN EDIFICIO"
+     "correcta": "PARA VIVIR Y PROTEGERNOS"
     },
-    "e": "ES UN TIPO DE VIVIENDA.",
+    "e": "LA VIVIENDA NOS PROTEGE.",
     "n": "recordar"
    }
   ],
   [
    3,
    {
-    "t": "multiple_choice",
-    "p": "¿CON QUÉ SE CONSTRUYEN LAS PAREDES?",
-    "o": [
-     "LADRILLOS",
-     "PAPEL",
-     "TELA"
-    ],
-    "r": {
-     "correcta": "LADRILLOS"
+    "t": "classify",
+    "p": "¿DÓNDE ESTÁ CADA VIVIENDA?",
+    "o": {
+     "elementos": [
+      "🏢 DEPARTAMENTO",
+      "🏠 CASA CON PUERTA A LA CALLE",
+      "🐄 CASA CON VACAS Y CAMPO",
+      "🌾 CASA ENTRE SEMBRADOS"
+     ],
+     "categorias": [
+      "CIUDAD",
+      "CAMPO"
+     ]
     },
-    "e": "SON DUROS Y FUERTES.",
+    "r": {
+     "categorias": {
+      "🏢 DEPARTAMENTO": "CIUDAD",
+      "🏠 CASA CON PUERTA A LA CALLE": "CIUDAD",
+      "🐄 CASA CON VACAS Y CAMPO": "CAMPO",
+      "🌾 CASA ENTRE SEMBRADOS": "CAMPO"
+     }
+    },
+    "e": "DEPARTAMENTO Y CASA EN LA CIUDAD; LAS OTRAS EN EL CAMPO.",
     "n": "aplicar"
    }
   ],
@@ -1046,37 +1515,37 @@
    3,
    {
     "t": "multiple_choice",
-    "p": "SOFI DICE QUE LAS CASAS DE ADOBE NO SIRVEN. ¿ESTÁ BIEN?",
+    "p": "¿CON QUÉ MATERIAL SE HACEN LAS VENTANAS PARA QUE ENTRE LA LUZ?",
     "o": [
-     "NO: TAMBIÉN PROTEGEN",
-     "SÍ: NO SIRVEN",
-     "SÍ: SON FEAS"
+     "VIDRIO",
+     "LADRILLO",
+     "CHAPA"
     ],
     "r": {
-     "correcta": "NO: TAMBIÉN PROTEGEN"
+     "correcta": "VIDRIO"
     },
-    "e": "TODAS LAS VIVIENDAS NOS PROTEGEN.",
-    "n": "error"
+    "e": "EL VIDRIO DEJA PASAR LA LUZ.",
+    "n": "analizar"
    }
   ],
   [
    4,
    {
     "t": "ordering",
-    "p": "ORDENÁ LOS PASOS DEL ÁLBUM.",
+    "p": "ORDENÁ DESDE LO QUE PASÓ PRIMERO.",
     "o": [
-     "PEGO",
-     "BUSCO FOTOS",
-     "ORDENO"
+     "✏️ PRIMER GRADO",
+     "👶 NACÍ",
+     "🎨 JARDÍN"
     ],
     "r": {
      "orden": [
-      "BUSCO FOTOS",
-      "ORDENO",
-      "PEGO"
+      "👶 NACÍ",
+      "🎨 JARDÍN",
+      "✏️ PRIMER GRADO"
      ]
     },
-    "e": "BUSCAR, ORDENAR Y PEGAR.",
+    "e": "NACÍ, JARDÍN, PRIMER GRADO.",
     "n": "aplicar"
    }
   ],
@@ -1084,55 +1553,61 @@
    4,
    {
     "t": "multiple_choice",
-    "p": "¿A QUIÉN LE PREGUNTÁS CÓMO ERAS DE BEBÉ?",
+    "p": "¿QUÉ ES UN ÁLBUM?",
     "o": [
-     "A MI FAMILIA",
-     "A UN DESCONOCIDO",
-     "A NADIE"
+     "UN LIBRO CON FOTOS EN ORDEN",
+     "UNA VIVIENDA",
+     "UNA TAREA DE LA CASA"
     ],
     "r": {
-     "correcta": "A MI FAMILIA"
+     "correcta": "UN LIBRO CON FOTOS EN ORDEN"
     },
-    "e": "ELLOS RECUERDAN.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "short_answer",
-    "p": "¿QUÉ VA PRIMERO: JARDÍN O NACÍ?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "NACÍ",
-      "nací",
-      "Nací",
-      "NACI",
-      "naci",
-      "Naci"
-     ]
-    },
-    "e": "PRIMERO NACÍ.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "multiple_choice",
-    "p": "UN ÁLBUM ES…",
-    "o": [
-     "UN LIBRO DE FOTOS",
-     "UN JUGUETE",
-     "UNA COMIDA"
-    ],
-    "r": {
-     "correcta": "UN LIBRO DE FOTOS"
-    },
-    "e": "FOTOS ORDENADAS.",
+    "e": "EL ÁLBUM CUENTA UNA HISTORIA.",
     "n": "recordar"
    }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "EL ÁLBUM DICE: NACÍ · PRIMER GRADO · JARDÍN. ¿QUÉ FOTO ESTÁ MAL UBICADA?",
+    "o": [
+     "PRIMER GRADO",
+     "NACÍ",
+     "NINGUNA"
+    ],
+    "r": {
+     "correcta": "PRIMER GRADO"
+    },
+    "e": "PRIMER GRADO VA AL FINAL.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ: PARA SABER CUÁNDO FUE UNA FOTO, ___ EN CASA.",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "PREGUNTO",
+       "pregunto",
+       "Pregunto",
+       "PREGUNTAMOS",
+       "preguntamos",
+       "Preguntamos",
+       "PREGUNTAR",
+       "preguntar",
+       "Preguntar"
+      ]
+     ]
+    },
+    "e": "PREGUNTAMOS EN CASA.",
+    "n": "aplicar"
+   }
   ]
- ]
+ ],
+ "actualizar_preguntas": true
 }
