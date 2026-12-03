@@ -1,8 +1,8 @@
 {
  "subject_id": "a29bde14-2609-4d6f-b3c6-2562ea53f6bc",
  "tema": 2,
- "practica": "Práctica general: cuentos de terror",
- "examen_titulo": "Nivel jefe: cuentos de terror",
+ "practica": "Actividades generales",
+ "examen_titulo": "Nivel jefe: terror y novela gótica",
  "niveles": {
   "1": {
    "objetivo": "Vas a descubrir cómo un cuento de terror construye el miedo: ambiente, suspenso, sorpresa y lo que no se muestra.",
@@ -161,38 +161,25 @@
     }
    ],
    "carpeta": [
-    "«La puerta del sótano se abrió sola, despacio.» ¿Qué palabra alarga la espera? Escribí una palabra.",
-    "Un compañero dice que un cuento de terror solo funciona si aparece un monstruo. ¿Qué otro recurso, además del monstruo, crea miedo? Escribí una palabra.",
+    "¿Qué diferencia hay entre el terror sobrenatural y el terror psicológico? Dalo con un ejemplo de cada uno.",
+    "¿Qué es un indicio y para qué sirve en un relato de terror?",
     "«Antes de acostarse, Julia cerró la ventana. A medianoche la encontró abierta. Vivía sola. Sobre el piso había marcas húmedas que llegaban hasta la puerta del ropero. De adentro no salía ningún ruido.»\n\n¿Qué puede sospechar el lector? ¿Qué datos lo llevan a pensarlo? Explicá qué agrega al suspenso que no se oiga nada.",
-    "Continuá la historia en cinco o seis oraciones. Demorá lo que ocurre al abrir el ropero y no muestres un monstruo por completo."
+    "Continuá en cinco o seis oraciones este comienzo: «Julia vivía sola. A medianoche encontró abierta la ventana que había cerrado, y unas marcas húmedas llegaban hasta el ropero.» Demorá lo que ocurre al abrir el ropero y no muestres la amenaza por completo."
    ],
    "carpeta_nivel": [
     "aplicar",
-    "error",
+    "recordar",
     "analizar",
     "aplicar"
-   ],
-   "respuestas_carpeta": [
-    [
-     "despacio",
-     "Despacio"
-    ],
-    [
-     "ambiente",
-     "suspenso",
-     "sorpresa"
-    ],
-    [],
-    []
    ],
    "soluciones": {
     "incompleto": "Suspenso. Lo que se sugiere.",
     "solo": "Se oyó un ruido en el ático. / Alguien subía la escalera, escalón por escalón.",
     "carpeta": [
-     "Despacio.",
-     "Ambiente.",
-     "Puede sospechar que alguien o algo entró y está en el ropero: la ventana cerrada aparece abierta, Julia vive sola y las marcas llegan hasta esa puerta. El silencio no confirma ni descarta nada: deja la duda y alarga la espera.",
-     "Ejemplo posible:\nJulia levantó la mano. La retiró al escuchar una gota. Dio un paso y la madera crujió. Cuando rozó el picaporte, este empezó a moverse desde adentro.\nRevisá: ¿Demoraste el momento importante? ¿Usaste señales que se puedan percibir? ¿Dejaste algo sin mostrar?"
+     "El sobrenatural presenta un ser o hecho imposible (un fantasma que cierra puertas); el psicológico hace nacer el miedo de la mente del personaje (alguien que cree que lo vigilan sin pruebas).",
+     "Es un detalle que anticipa el peligro antes de que aparezca; prepara al lector y aumenta la tensión.",
+     "Que algo o alguien entró por la ventana y está escondido en el ropero: la ventana abierta, que vive sola y las marcas húmedas. El silencio aumenta el suspenso porque no sabemos qué es ni qué está esperando.",
+     "Ejemplo posible: «Julia se acercó al ropero contando sus propios pasos. Apoyó la mano en la manija fría…». Revisá: ¿se demora el momento de abrir? ¿Hay algún indicio nuevo? ¿La amenaza se sugiere sin mostrarse entera?"
     ]
    },
    "carpeta_tipo": [
@@ -200,7 +187,246 @@
     "pregunta",
     "inferir",
     "escritura"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "La amenaza: el corazón del terror",
+      "ejemplo": {
+       "motor": "clases",
+       "p": {
+        "items": [
+         {
+          "nombre": "Fragmento 1",
+          "texto": "{{Algo arañaba la puerta del sótano|amenaza}}. Clara {{se quedó inmóvil, sin respirar|reacción}}. {{La casa estaba vacía desde hacía años|lo inexplicable}}."
+         },
+         {
+          "nombre": "Fragmento 2",
+          "texto": "{{Cada noche, el espejo tardaba un segundo más en copiar sus gestos|lo inexplicable}}. Martín {{dejó de mirarse|reacción}}, pero {{sentía que algo lo observaba desde el vidrio|amenaza}}."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿El miedo viene de algo sobrenatural o de la mente del personaje?",
+        "items": [
+         [
+          "Un fantasma recorre los pasillos del hotel cada noche.",
+          0
+         ],
+         [
+          "Un hombre cree que su vecino lo vigila, aunque nadie lo ve.",
+          1
+         ],
+         [
+          "Una muñeca cambia de lugar sola.",
+          0
+         ],
+         [
+          "Una mujer no está segura de si oyó su nombre o lo imaginó.",
+          1
+         ],
+         [
+          "Un científico devuelve la vida a un cuerpo.",
+          0
+         ],
+         [
+          "Un chico revive una y otra vez el mismo recuerdo que lo angustia.",
+          1
+         ]
+        ],
+        "cajas": [
+         "Terror sobrenatural",
+         "Terror psicológico"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Relato de terror",
+        "texto": "El relato de terror es una narración que busca provocar miedo en el lector a partir de una amenaza que se acerca y que los personajes no logran controlar ni entender."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La amenaza puede ser sobrenatural, como un fantasma o un ser imposible, o psicológica, cuando el peligro nace de la mente del personaje: una obsesión, una culpa o una percepción que no es confiable. En los dos casos, el lector siente miedo porque se pone en el lugar de alguien que no sabe qué va a pasar."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Amenaza: lo que pone en peligro al personaje.",
+         "Reacción: el miedo del personaje contagia al lector.",
+         "Lo inexplicable: lo que no encaja con lo normal."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "El suspenso: anticipar y demorar",
+      "ejemplo": {
+       "motor": "linea_tiempo",
+       "p": {
+        "items": [
+         {
+          "nombre": "La visita",
+          "hechos": [
+           {
+            "t": "Suena el timbre a las tres de la mañana",
+            "c": 2
+           },
+           {
+            "t": "Lucía recuerda que su hermano murió hace un año",
+            "c": 1,
+            "flash": true
+           },
+           {
+            "t": "Por la mirilla ve a alguien de espaldas",
+            "c": 3
+           },
+           {
+            "t": "Al darse vuelta, tiene la cara de su hermano",
+            "c": 4
+           }
+          ],
+          "marca": "El recuerdo se cuenta en el medio: retrasa la revelación y la vuelve más inquietante.",
+          "cierre": "El narrador ordena los hechos para demorar lo más temido."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená las escenas para que el miedo crezca y lo más terrible quede al final.",
+        "items": [
+         {
+          "lista": [
+           "Un ruido leve en el altillo",
+           "La linterna empieza a parpadear",
+           "La escalera cruje bajo los pasos de Nico",
+           "Algo respira detrás de las cajas"
+          ]
+         },
+         {
+          "lista": [
+           "El perro se niega a entrar a la casa",
+           "Las luces se apagan de golpe",
+           "Una voz susurra el nombre de Ana",
+           "La voz sale de su propio cuarto"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Suspenso",
+        "texto": "El suspenso es la tensión que siente el lector cuando sabe que algo malo puede pasar y el relato demora el momento de mostrarlo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Se construye con indicios, pequeños detalles que anticipan el peligro, y con demoras: descripciones, recuerdos o acciones lentas que retrasan la revelación. Cuanto más se estira la espera, más crece la tensión. Por eso el orden en que se cuentan los hechos no siempre coincide con el orden en que ocurrieron."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Indicio: un detalle que anticipa la amenaza.",
+         "Demora: algo que retrasa lo que el lector teme.",
+         "La revelación suele guardarse para el final."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Sugerir en lugar de mostrar",
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "Fragmento",
+        "items": [
+         {
+          "nombre": "El cuarto",
+          "texto": "Cuando abrí la puerta, {{la cama estaba hundida, como si alguien acabara de levantarse|Sugiere una presencia sin mostrarla.}}. {{En el espejo empañado había un dibujo que yo no había hecho|Un detalle que no encaja: el lector imagina quién.}}. {{Desde el ropero llegaba un olor a tierra mojada|Los sentidos anticipan algo que no se ve.}}.",
+          "cierre": "Nunca se nombra al intruso: el lector completa el miedo."
+         },
+         {
+          "nombre": "El jardín",
+          "texto": "{{Las huellas empezaban en el barro y terminaban en la ventana de mi cuarto|Indicio: alguien se acercó.}}. {{No había huellas de regreso|El detalle final inquieta más que una descripción del monstruo.}}.",
+          "cierre": "Lo que falta asusta más que lo que se muestra."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "marcar_x",
+       "p": {
+        "consigna": "Tocá las frases que sugieren la amenaza en lugar de mostrarla.",
+        "items": [
+         {
+          "texto": "[[La puerta del sótano estaba abierta, aunque la habían cerrado con llave.|1]] [[Un monstruo verde de tres metros salió rugiendo.|0]]"
+         },
+         {
+          "texto": "[[El perro miraba fijo un rincón vacío y gruñía.|1]] [[El fantasma dijo: «Soy el fantasma de esta casa».|0]]"
+         },
+         {
+          "texto": "[[En la foto del cumpleaños había un invitado que nadie recordaba.|1]] [[El asesino entró con un cuchillo y atacó a todos.|0]]"
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Sugerir",
+        "texto": "Sugerir es mostrar solo algunos rastros de la amenaza, como un sonido, una huella o un objeto fuera de lugar, para que el lector imagine el resto."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Lo que no se ve asusta más porque cada lector lo completa con sus propios miedos. Cuando el relato describe al monstruo en detalle, el misterio se pierde y la amenaza se vuelve algo concreto que se puede enfrentar. Por eso muchos relatos de terror muestran la amenaza recién al final, o nunca."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Huellas, sonidos y olores sugieren una presencia.",
+         "Un detalle que no encaja inquieta.",
+         "Mostrar todo apaga el miedo."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Relato de terror",
+      "definicion": "Es una narración que busca provocar miedo con una amenaza que los personajes no pueden controlar ni entender.",
+      "ejemplo": "algo araña la puerta de una casa vacía"
+     },
+     {
+      "concepto": "Terror sobrenatural y psicológico",
+      "definicion": "La amenaza puede ser un ser imposible o nacer de la mente del personaje, de su culpa o su obsesión.",
+      "ejemplo": "un fantasma / alguien que cree que lo vigilan"
+     },
+     {
+      "concepto": "Suspenso",
+      "definicion": "Es la tensión del lector que sabe que algo malo puede pasar mientras el relato demora mostrarlo.",
+      "ejemplo": "el timbre suena a las tres de la mañana"
+     },
+     {
+      "concepto": "Indicio",
+      "definicion": "Es un detalle que anticipa el peligro antes de que aparezca, y prepara al lector para lo que vendrá.",
+      "ejemplo": "el perro se niega a entrar"
+     },
+     {
+      "concepto": "Sugerir",
+      "definicion": "Mostrar solo rastros de la amenaza hace que el lector imagine el resto, y eso aumenta el miedo.",
+      "ejemplo": "huellas que llegan a la ventana y no vuelven"
+     }
+    ]
+   }
   },
   "2": {
    "objetivo": "Vas a reconocer quién cuenta el cuento de terror —narrador protagonista o narrador que mira desde afuera— y qué efecto tiene en el miedo.",
@@ -351,45 +577,317 @@
     }
    ],
    "carpeta": [
-    "En primera persona, ¿el lector sabe más, igual o menos que el protagonista? Escribí una palabra.",
-    "Una compañera dice que el narrador de un cuento es la persona que lo escribió. ¿Qué es en realidad: una voz inventada o una persona real? Escribí «voz inventada» o «persona real».",
-    "«Tomás volvió al aula a buscar su cuaderno. No vio que, detrás de la cortina, había alguien.»\n\nReescribí la escena en primera persona, contada por Tomás. ¿Qué información tenés que cambiar o sacar? Explicá cómo cambia lo que sabe el lector.",
-    "«Tomás volvió al aula a buscar su cuaderno. No vio que, detrás de la cortina, había alguien.» Contá esa escena en primera persona desde quien está detrás de la cortina. Que esa voz sepa algo que Tomás no sabe, sin explicarlo todo."
+    "¿Cuáles son los elementos típicos del escenario gótico? Explicá qué efecto produce cada uno.",
+    "¿Por qué en el gótico se dice que el escenario funciona casi como un personaje?",
+    "A: «El pasillo era feo y daba miedo.»\nB: «El pasillo olía a tierra mojada. La luz parpadeaba. Al fondo, una puerta golpeaba sin que corriera viento.»\n\nCompará las dos descripciones. ¿Cuál construye mejor la atmósfera? Explicá qué sentidos usa y qué detalle produce una duda.",
+    "Describí en cinco o seis oraciones un lugar cotidiano (tu escuela de noche, una plaza vacía, un supermercado cerrado) para que se vuelva inquietante. Usá al menos tres sentidos y una personificación, y no digas que da miedo."
    ],
    "carpeta_nivel": [
-    "analizar",
-    "error",
     "aplicar",
+    "analizar",
+    "analizar",
     "aplicar"
-   ],
-   "respuestas_carpeta": [
-    [
-     "igual",
-     "lo mismo"
-    ],
-    [
-     "voz inventada",
-     "una voz inventada"
-    ],
-    [],
-    []
    ],
    "soluciones": {
     "incompleto": "Primera. Tercera.",
     "solo": "Ella escuchó pasos detrás de ella. El lector sabe más que el personaje y el miedo es menos cercano.",
     "carpeta": [
-     "Igual.",
-     "Voz inventada.",
-     "Ejemplo posible:\n«Volví al aula a buscar mi cuaderno. Me pareció que la cortina se movía.» No puede afirmar que no vio a alguien detrás como si lo supiera en ese momento: contado en el momento, el lector solo sabe lo que Tomás percibe.\nRevisá: ¿cumpliste lo que pide la consigna? ¿Podés explicar tus cambios?",
-     "Ejemplo posible:\nContuve la respiración cuando Tomás entró. Su cuaderno estaba a mis pies...\nRevisá: ¿Mantuviste la primera persona? ¿Se nota que cambió quién cuenta? ¿La nueva voz aporta otra información?"
+     "Lugar antiguo y aislado (nadie ayuda), espacios ocultos (secretos), noche y clima extremo (el peligro se oculta) y paisaje salvaje (la naturaleza supera al ser humano).",
+     "Porque no es un simple fondo: encierra a los personajes, guarda secretos del pasado y acompaña o anticipa el horror.",
+     "B construye mejor la atmósfera: usa el olfato (tierra mojada), la vista (luz que parpadea) y el oído (la puerta que golpea). La duda está en que golpea «sin que corriera viento». A solo dice que da miedo.",
+     "Ejemplo posible: «En la escuela vacía, los pasillos guardaban el eco de pasos que ya no estaban. Olía a lavandina y a polvo…». Revisá: ¿hay tres sentidos? ¿Hay una personificación? ¿Evitaste decir que da miedo?"
     ]
    },
    "carpeta_tipo": [
     "pregunta",
     "pregunta",
-    "transformar",
+    "comparar",
     "escritura"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Los elementos del escenario gótico",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "El escenario gótico",
+          "cols": [
+           "Elemento",
+           "Ejemplos",
+           "Qué produce"
+          ],
+          "filas": [
+           [
+            "Lugar antiguo y aislado",
+            "castillo, abadía en ruinas, mansión lejos del pueblo",
+            "nadie puede ayudar a los personajes"
+           ],
+           [
+            "Espacios ocultos",
+            "pasadizos, sótanos, criptas, cuartos cerrados",
+            "secretos del pasado"
+           ],
+           [
+            "Noche y clima extremo",
+            "tormentas, niebla, viento",
+            "el peligro se oculta y se siente"
+           ],
+           [
+            "Paisaje salvaje",
+            "montañas, glaciares, bosques oscuros",
+            "la naturaleza supera al ser humano"
+           ]
+          ],
+          "cierre": "Cada elemento aísla, oculta o amenaza."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada elemento del escenario con lo que aporta al relato.",
+        "items": [
+         {
+          "pares": [
+           [
+            "Un castillo lejos de todo",
+            "aislamiento: nadie llega a ayudar"
+           ],
+           [
+            "Una puerta tapiada en el sótano",
+            "un secreto del pasado"
+           ],
+           [
+            "Una tormenta toda la noche",
+            "tensión y oscuridad"
+           ],
+           [
+            "Un glaciar inmenso",
+            "la pequeñez del ser humano"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "Un pasadizo detrás de la biblioteca",
+            "algo oculto por descubrir"
+           ],
+           [
+            "Una aldea que nadie visita",
+            "el miedo de los que saben algo"
+           ],
+           [
+            "La niebla sobre el lago",
+            "no se ve lo que se acerca"
+           ],
+           [
+            "Las ruinas de una abadía",
+            "el peso de un pasado oscuro"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Novela gótica",
+        "texto": "La novela gótica es un tipo de relato de terror nacido a fines del siglo XVIII que ubica la amenaza en escenarios antiguos, aislados y sombríos."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En lo gótico, el lugar no es un simple fondo: funciona casi como un personaje que encierra a los protagonistas y guarda secretos. Castillos, criptas, pasadizos y paisajes salvajes crean la sensación de que el pasado y la naturaleza son más fuertes que la razón humana. Obras como «Drácula» o «Frankenstein» aprovechan esos espacios."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "El lugar aísla a los personajes.",
+         "Los espacios ocultos guardan secretos.",
+         "La naturaleza salvaje muestra el límite humano."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "La atmósfera: describir con los sentidos",
+      "ejemplo": {
+       "motor": "clases",
+       "p": {
+        "items": [
+         {
+          "nombre": "La cripta",
+          "texto": "{{Un olor dulce y podrido|olfato}} llenaba la cripta. {{El agua goteaba en algún rincón|oído}}, {{la piedra helaba las manos|tacto}} y {{la vela apenas mostraba las letras borradas de las tumbas|vista}}."
+         },
+         {
+          "nombre": "El bosque",
+          "texto": "{{Las ramas crujían como huesos|oído}}. {{El barro se pegaba a las botas|tacto}} y {{el aire tenía gusto a hierro|gusto}}. {{Entre los árboles brillaban dos puntos rojos|vista}}."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "etiquetar_x",
+       "p": {
+        "consigna": "Tocá una etiqueta y después la frase que le corresponde.",
+        "items": [
+         {
+          "texto": "[[Las bisagras chirriaron|Oído]] y [[un frío húmedo me subió por los brazos|Tacto]]; [[en la pared se movía una sombra sin dueño|Vista]]."
+         },
+         {
+          "texto": "[[Olía a cera quemada|Olfato]] y [[a lo lejos sonaba una campana|Oído]]."
+         },
+         {
+          "texto": "[[Los dedos tocaron algo blando|Tacto]] y [[la boca se me llenó de un gusto amargo|Gusto]]."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Atmósfera",
+        "texto": "La atmósfera es la sensación general que produce un escenario en el lector, y en el terror se construye sobre todo con detalles percibidos por los sentidos."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Decir que un lugar «da miedo» no provoca miedo: el lector necesita percibirlo. Por eso el gótico combina sonidos, olores, texturas y luces escasas. Los sentidos que no son la vista son especialmente eficaces, porque en la oscuridad los personajes oyen, huelen o tocan lo que todavía no pueden ver."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "«Daba miedo» no alcanza: hay que mostrar.",
+         "Oído, olfato y tacto funcionan en la oscuridad.",
+         "Pocos detalles bien elegidos crean la atmósfera."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "La naturaleza que acompaña",
+      "ejemplo": {
+       "motor": "recursos",
+       "p": {
+        "items": [
+         {
+          "recurso": "Personificación",
+          "frase": "El viento aullaba contra las ventanas y arañaba los postigos.",
+          "a": "el viento",
+          "b": "un animal que aúlla y araña",
+          "rasgo": "la violencia, como si quisiera entrar",
+          "literal": "Había mucho viento y golpeaba las ventanas.",
+          "porque": "Se le dan acciones de un ser vivo al viento: el paisaje parece amenazar."
+         },
+         {
+          "recurso": "Metáfora",
+          "frase": "La niebla era una mortaja sobre el pueblo.",
+          "a": "la niebla",
+          "b": "una mortaja, la tela que envuelve a los muertos",
+          "rasgo": "cubre todo y anuncia la muerte",
+          "literal": "Había una niebla espesa sobre el pueblo.",
+          "porque": "La niebla se nombra con una imagen de muerte: el paisaje anticipa la tragedia."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí qué efecto produce cada frase.",
+        "items": [
+         {
+          "cons": "«El cielo se rompió en relámpagos justo cuando ella abrió el ataúd».",
+          "ops": [
+           "La naturaleza acompaña y subraya el momento de horror",
+           "Informa el pronóstico del tiempo",
+           "Muestra que era verano"
+          ],
+          "ayuda": "La tormenta coincide con la acción más tensa."
+         },
+         {
+          "cons": "«Los árboles se inclinaban hacia el camino como si quisieran atraparlo».",
+          "ops": [
+           "El paisaje parece amenazar al personaje",
+           "Describe un bosque tranquilo",
+           "Explica cómo crecen los árboles"
+          ],
+          "ayuda": "Personificación: los árboles actúan."
+         },
+         {
+          "cons": "«La luna, pálida y enferma, apenas se asomaba».",
+          "ops": [
+           "Anticipa algo malo con una imagen de enfermedad",
+           "Indica que era de día",
+           "Celebra la belleza de la noche"
+          ],
+          "ayuda": "La luna se describe como un ser enfermo."
+         },
+         {
+          "cons": "«Al morir el conde, cesó la tormenta y salió el sol».",
+          "ops": [
+           "El clima cambia con el destino de los personajes",
+           "Es un dato sin relación con la historia",
+           "Muestra que el conde era meteorólogo"
+          ],
+          "ayuda": "El paisaje refleja lo que pasa en la historia."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Naturaleza expresiva",
+        "texto": "En el gótico, la naturaleza y el clima reflejan lo que viven los personajes: se vuelven violentos, oscuros o enfermos cuando se acerca el horror."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Para lograrlo se usan recursos como la personificación, que le da acciones humanas o animales a algo que no las tiene, y la metáfora, que nombra una cosa con la imagen de otra. Así el paisaje deja de ser decorado y participa de la historia: anticipa, acompaña o cierra el momento de mayor tensión."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Personificación: «el viento aullaba».",
+         "Metáfora: «la niebla era una mortaja».",
+         "La tormenta suele coincidir con el horror."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Novela gótica",
+      "definicion": "Es un tipo de relato de terror que ubica la amenaza en escenarios antiguos, aislados y sombríos.",
+      "ejemplo": "un castillo en las montañas"
+     },
+     {
+      "concepto": "Escenario gótico",
+      "definicion": "El lugar funciona casi como un personaje que aísla a los protagonistas y guarda secretos del pasado.",
+      "ejemplo": "una puerta tapiada en el sótano"
+     },
+     {
+      "concepto": "Atmósfera",
+      "definicion": "Es la sensación que produce el escenario, y se construye con detalles percibidos por todos los sentidos.",
+      "ejemplo": "olor a cera, agua que gotea, piedra helada"
+     },
+     {
+      "concepto": "Personificación",
+      "definicion": "Es el recurso que le atribuye acciones humanas o animales a algo que no las tiene, como el clima.",
+      "ejemplo": "«El viento aullaba contra las ventanas»"
+     },
+     {
+      "concepto": "Naturaleza expresiva",
+      "definicion": "El paisaje y el clima reflejan lo que viven los personajes y acompañan los momentos de horror.",
+      "ejemplo": "la tormenta estalla al abrir el ataúd"
+     }
+    ]
+   }
   },
   "3": {
    "objetivo": "Vas a describir escenarios de terror usando los sentidos: qué se ve, se oye, se huele y se siente en un lugar inquietante.",
@@ -548,130 +1046,702 @@
     }
    ],
    "carpeta": [
-    "«Olor a humedad» describe lo que se percibe con un sentido. ¿Cuál? Escribí una palabra.",
-    "Un compañero describió un bosque solo con lo que se ve. ¿Qué sentido podría sumar para dar más miedo: el oído o la vista? Escribí «el oído» o «la vista».",
-    "A: «El pasillo era feo y daba miedo.»\nB: «El pasillo olía a tierra mojada. La luz parpadeaba. Al fondo, una puerta golpeaba sin que corriera viento.»\n\n¿Cuál construye mejor el ambiente? Explicá qué sentidos usa y qué detalle produce una duda.",
-    "Describí un lugar cotidiano para que se vuelva inquietante. Usá dos sentidos y un detalle que no encaje; no digas que da miedo."
+    "¿Qué representa el monstruo en un relato de terror? Explicá con dos monstruos conocidos.",
+    "¿Qué es lo siniestro? Dalo con un ejemplo propio.",
+    "«Victor creó a la criatura, la vio moverse y huyó. La criatura, sola y rechazada por todos, terminó matando a quienes él quería. Victor dedicó el resto de su vida a perseguirla.»\n\n¿Quién te parece el verdadero monstruo de la historia? Opiná y fundamentá tu respuesta con al menos dos argumentos tomados del fragmento.",
+    "Escribí una escena breve, de cinco o seis oraciones, en la que algo familiar (un objeto de tu casa, una persona cercana, tu reflejo) se vuelva siniestro por un detalle mínimo."
    ],
    "carpeta_nivel": [
     "aplicar",
-    "error",
+    "recordar",
     "analizar",
     "aplicar"
-   ],
-   "respuestas_carpeta": [
-    [
-     "olfato",
-     "el olfato"
-    ],
-    [
-     "el oído",
-     "oído",
-     "oido"
-    ],
-    [],
-    []
    ],
    "soluciones": {
     "incompleto": "Olfato. Adjetivos.",
     "solo": "Una casa abandonada: sombras largas en las paredes, un crujido en el techo, olor a humedad. El silencio pesaba como una tumba.",
     "carpeta": [
-     "Olfato.",
-     "El oído.",
-     "B: muestra olor, luz y sonido para que el lector construya el clima. La puerta que golpea sin viento produce una duda porque no se ve qué la mueve. A solo dice cómo debería sentirse el lector.",
-     "Ejemplo posible:\nLa cocina olía a pan, aunque el horno estaba frío. Sobre la mesa, una cuchara giraba lentamente.\nRevisá: ¿El lugar es reconocible? ¿El detalle rompe lo esperado? ¿Los sentidos ayudan a imaginarlo?"
+     "Representa un miedo de su época o una parte oculta de las personas: la criatura de Frankenstein, la ciencia sin límites; el vampiro, lo extranjero que contagia.",
+     "Es la inquietud que produce lo familiar cuando de pronto se vuelve extraño. Ej.: tu perro te mira y no te reconoce.",
+     "Respuesta posible: Victor, porque crea a la criatura y la abandona apenas la ve, y después la persigue. La criatura se vuelve violenta por la soledad y el rechazo. También se puede sostener que los dos lo son.",
+     "Ejemplo posible: «Mi mamá me sirvió la leche como todas las mañanas, pero la taza tenía mi nombre escrito con una letra que no era la suya…». Revisá: ¿lo familiar está claro al principio? ¿El detalle extraño es mínimo? ¿Evitaste explicar todo?"
     ]
    },
    "carpeta_tipo": [
     "pregunta",
     "pregunta",
-    "comparar",
+    "opinar",
     "escritura"
-   ]
+   ],
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "El monstruo",
+      "ejemplo": {
+       "motor": "personaje",
+       "p": {
+        "items": [
+         {
+          "nombre": "La criatura de «Frankenstein»",
+          "inicio": "Un ser creado por un joven científico con partes de cuerpos.",
+          "antes": {
+           "f": [
+            "enorme",
+            "piel amarillenta",
+            "aspecto aterrador"
+           ],
+           "p": [
+            "inocente",
+            "curioso",
+            "busca afecto y compañía"
+           ]
+          },
+          "despues": {
+           "f": [
+            "el mismo cuerpo"
+           ],
+           "p": [
+            "solitario",
+            "resentido",
+            "vengativo"
+           ]
+          },
+          "cierre": "El monstruo no nace malvado: se vuelve violento.",
+          "porque": "Lo transforman el abandono de su creador y el rechazo de todos los que lo ven."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada monstruo con el miedo que representa.",
+        "items": [
+         {
+          "pares": [
+           [
+            "La criatura creada en un laboratorio",
+            "la ciencia que no reconoce límites"
+           ],
+           [
+            "El vampiro que llega de un país lejano",
+            "lo extranjero que invade y contagia"
+           ],
+           [
+            "El fantasma que vuelve a la casa",
+            "la culpa por un hecho del pasado"
+           ],
+           [
+            "El doble idéntico al protagonista",
+            "el lado oscuro de uno mismo"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Monstruo",
+        "texto": "En el terror, el monstruo es el ser que encarna la amenaza; además de asustar, representa un miedo de la época o una parte oculta de los seres humanos."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Por eso los monstruos cambian con el tiempo: cada sociedad imagina los suyos según lo que teme. En el gótico, muchas veces el monstruo despierta también compasión, porque sufre o porque fue empujado a convertirse en lo que es. La pregunta de quién es realmente el monstruo atraviesa muchas de estas historias."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "El monstruo encarna un miedo de su época.",
+         "Puede asustar y dar lástima a la vez.",
+         "A veces el verdadero monstruo es otro."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Lo siniestro: lo familiar que se vuelve extraño",
+      "ejemplo": {
+       "motor": "clases",
+       "p": {
+        "items": [
+         {
+          "nombre": "La muñeca",
+          "texto": "{{La muñeca de mi infancia|lo conocido}} estaba en su silla de siempre. Pero {{tenía los ojos abiertos, y yo siempre la dejaba con los ojos cerrados|lo extraño}}."
+         },
+         {
+          "nombre": "La casa",
+          "texto": "{{Mi casa, la cocina, el olor del café|lo conocido}}: todo igual. Solo que {{en las fotos de la heladera mi cara ya no aparecía|lo extraño}}."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí el final que produce un efecto siniestro.",
+        "items": [
+         {
+          "cons": "Abuela tejiendo en su sillón.",
+          "ops": [
+           "La abuela teje sin parar, aunque murió hace un año",
+           "La abuela termina una bufanda roja",
+           "La abuela se queda dormida en el sillón"
+          ],
+          "ayuda": "Lo siniestro aparece cuando lo cotidiano muestra algo imposible."
+         },
+         {
+          "cons": "Un compañero de banco de siempre.",
+          "ops": [
+           "Un día te saluda con tu propia voz",
+           "Un día llega tarde a clase",
+           "Un día se olvida la carpeta"
+          ],
+          "ayuda": "Lo conocido se vuelve inquietante."
+         },
+         {
+          "cons": "El reflejo en el espejo del baño.",
+          "ops": [
+           "El reflejo se lava los dientes un segundo después que vos",
+           "El espejo está empañado por el vapor",
+           "El espejo tiene una mancha en un costado"
+          ],
+          "ayuda": "Un desfase mínimo en lo de siempre."
+         },
+         {
+          "cons": "La canción de cuna que te cantaba tu mamá.",
+          "ops": [
+           "La escuchás de noche en la casa vacía, con su voz",
+           "La escuchás en la radio, cantada por otra persona",
+           "La escribís en tu cuaderno para no olvidarla"
+          ],
+          "ayuda": "Lo íntimo aparece donde no debería."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Lo siniestro",
+        "texto": "Lo siniestro es la inquietud que produce algo conocido y familiar cuando, de pronto, se vuelve extraño, como si escondiera algo que no debería estar ahí."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Asusta más que lo totalmente desconocido porque ataca lo que se suponía seguro: la casa, la familia, el propio cuerpo. Muñecas, espejos, dobles y objetos de la infancia son típicos porque son cercanos y, a la vez, imitan lo humano. El efecto suele estar en un detalle mínimo que no encaja con lo de siempre."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Lo cotidiano se vuelve amenazante.",
+         "Un detalle mínimo alcanza para inquietar.",
+         "Espejos, muñecas y dobles son típicos."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "El monstruo como espejo",
+      "ejemplo": {
+       "motor": "personaje",
+       "p": {
+        "items": [
+         {
+          "nombre": "Victor Frankenstein",
+          "inicio": "El joven estudiante que crea a la criatura.",
+          "antes": {
+           "f": [
+            "joven",
+            "sano"
+           ],
+           "p": [
+            "ambicioso",
+            "brillante",
+            "obsesionado con descubrir el secreto de la vida"
+           ]
+          },
+          "despues": {
+           "f": [
+            "enfermo",
+            "agotado"
+           ],
+           "p": [
+            "culpable",
+            "perseguido por el miedo",
+            "obsesionado con destruir a su creación"
+           ]
+          },
+          "cierre": "El creador y su criatura terminan pareciéndose.",
+          "porque": "Los dos quedan solos, llenos de odio y persiguiéndose mutuamente: el monstruo funciona como espejo de su creador."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿A quién corresponde cada rasgo en «Frankenstein»?",
+        "items": [
+         [
+          "Abandona a quien depende de él",
+          0
+         ],
+         [
+          "Aprende a hablar observando a una familia",
+          1
+         ],
+         [
+          "Termina solo y movido por la venganza",
+          2
+         ],
+         [
+          "Quiere saber más de lo que se le permite a un ser humano",
+          0
+         ],
+         [
+          "Pide una compañera para no estar solo",
+          1
+         ],
+         [
+          "Sufre por la muerte de seres queridos",
+          2
+         ]
+        ],
+        "cajas": [
+         "Victor",
+         "La criatura",
+         "Los dos"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "El doble",
+        "texto": "El doble es un personaje que refleja al protagonista y muestra lo que este oculta o no quiere ver de sí mismo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En muchos relatos góticos, el monstruo y quien lo enfrenta se parecen más de lo que parece. El creador que abandona a su criatura se vuelve tan cruel como ella, y el perseguidor termina siendo perseguido. Así el terror deja de estar solo afuera: también está adentro de quien se cree normal."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "El monstruo refleja algo de su creador.",
+         "El perseguidor y el perseguido se igualan.",
+         "El horror también está adentro."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Monstruo",
+      "definicion": "Es el ser que encarna la amenaza y representa un miedo de su época o una parte oculta de las personas.",
+      "ejemplo": "la criatura: la ciencia sin límites"
+     },
+     {
+      "concepto": "Monstruo que da lástima",
+      "definicion": "En el gótico el monstruo puede asustar y conmover, porque sufre o fue empujado a la violencia.",
+      "ejemplo": "la criatura abandonada por su creador"
+     },
+     {
+      "concepto": "Lo siniestro",
+      "definicion": "Es la inquietud que produce lo familiar cuando de pronto se vuelve extraño y amenazante.",
+      "ejemplo": "la muñeca con los ojos abiertos"
+     },
+     {
+      "concepto": "El doble",
+      "definicion": "Es un personaje que refleja al protagonista y muestra lo que este oculta de sí mismo.",
+      "ejemplo": "Victor y su criatura terminan iguales"
+     },
+     {
+      "concepto": "El horror interior",
+      "definicion": "El terror gótico sugiere que lo monstruoso también puede estar dentro de quien se cree normal.",
+      "ejemplo": "¿quién es el monstruo: el creador o la criatura?"
+     }
+    ]
+   }
+  },
+  "4": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "La primera persona y el miedo",
+      "ejemplo": {
+       "motor": "versiones",
+       "p": {
+        "rotulo": "Narrador",
+        "items": [
+         {
+          "nombre": "Tercera persona",
+          "texto": "{{Lucas|Un narrador de afuera cuenta lo que hace el personaje.}} bajó al sótano. {{No vio que la puerta se cerraba detrás de él|El narrador sabe algo que el personaje ignora: el lector se adelanta.}}.",
+          "cierre": "El lector sabe más que Lucas y teme por él."
+         },
+         {
+          "nombre": "Primera persona",
+          "texto": "{{Bajé al sótano|El protagonista cuenta lo que vive.}}. {{Escuché un golpe a mis espaldas, pero no me animé a darme vuelta|Solo sabemos lo que él percibe: compartimos su miedo.}}.",
+          "cierre": "El lector sabe tan poco como el personaje y siente su miedo de cerca."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "transformar_x",
+       "p": {
+        "consigna": "Reescribí cada fragmento en primera persona, contado por el protagonista.",
+        "items": [
+         {
+          "cons": "Pasalo a primera persona (yo).",
+          "texto": "Laura oyó pasos en la escalera y apagó la luz.",
+          "pide": [
+           "oí|escuché",
+           "apagué"
+          ],
+          "prohibe": [
+           "Laura oyó"
+          ],
+          "modelo": "Oí pasos en la escalera y apagué la luz.",
+          "ayuda": "Los verbos tienen que estar en primera persona: oí, apagué.",
+          "bien": "¡Bien! Ahora el lector oye lo mismo que ella."
+         },
+         {
+          "cons": "Pasalo a primera persona (yo).",
+          "texto": "Tomás abrió el cajón y encontró una carta con su propio nombre.",
+          "pide": [
+           "abrí",
+           "encontré",
+           "mi"
+          ],
+          "prohibe": [
+           "Tomás abrió"
+          ],
+          "modelo": "Abrí el cajón y encontré una carta con mi propio nombre.",
+          "ayuda": "Usá abrí, encontré y mi.",
+          "bien": "¡Bien!"
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Narrador en primera persona",
+        "texto": "El narrador en primera persona es un personaje que cuenta lo que le pasa, y por eso el lector solo conoce lo que ese personaje ve, oye, siente o piensa."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En el terror esta elección es muy eficaz: el lector queda encerrado en la percepción del protagonista y comparte su miedo desde adentro. Lo que el personaje no ve, el lector tampoco lo ve. En cambio, un narrador en tercera persona puede saber más que el personaje y hacer que el lector tema por él."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Primera persona: «bajé», «escuché», «no me animé».",
+         "El lector sabe tan poco como el protagonista.",
+         "Tercera: el lector puede saber más y temer por él."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "El relato enmarcado",
+      "ejemplo": {
+       "motor": "formato",
+       "p": {
+        "items": [
+         {
+          "tipo": "la estructura de «Frankenstein»",
+          "partes": [
+           [
+            "Marco",
+            "Cartas del capitán Walton a su hermana desde un barco atrapado en el hielo del Ártico.",
+            "",
+            "El marco: un narrador presenta la historia."
+           ],
+           [
+            "Relato de Victor",
+            "Victor Frankenstein, rescatado por el barco, le cuenta a Walton cómo creó a la criatura.",
+            "",
+            "Primer relato dentro del marco."
+           ],
+           [
+            "Relato de la criatura",
+            "Dentro del relato de Victor, la criatura cuenta con su propia voz lo que vivió.",
+            "",
+            "Una historia dentro de otra historia."
+           ],
+           [
+            "Vuelta al marco",
+            "Walton cierra la novela con lo que ve en el barco.",
+            "",
+            "El marco envuelve todo y da el final."
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená los niveles de un relato enmarcado de afuera hacia adentro.",
+        "items": [
+         {
+          "lista": [
+           "Un viajero escribe en su diario que conoció a un anciano",
+           "El anciano le cuenta lo que vivió en una casa abandonada",
+           "En la casa, el anciano encontró la carta de una niña desaparecida",
+           "La carta cuenta con la voz de la niña lo que vio"
+          ]
+         },
+         {
+          "lista": [
+           "Una periodista recibe una grabación",
+           "En la grabación habla un guardia de un museo",
+           "El guardia cuenta lo que le dijo un visitante esa noche",
+           "El visitante describe una sala que no figura en los planos"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Relato enmarcado",
+        "texto": "El relato enmarcado es una historia contada dentro de otra historia, de modo que hay un narrador que presenta y otros que cuentan lo que vivieron."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En el gótico esta estructura es frecuente: cartas, diarios o testimonios encadenados hacen que la historia parezca verdadera, porque llega a través de documentos y testigos. Además, cada narrador cuenta solo lo que sabe, así que el lector recibe la historia por partes y tiene que unir las piezas, lo que mantiene el misterio."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Marco: el narrador que presenta la historia.",
+         "Relatos internos: otros personajes cuentan.",
+         "Cartas y diarios dan sensación de verdad."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "¿Fue real? El narrador que duda",
+      "ejemplo": {
+       "motor": "balanza_argumentos",
+       "p": {
+        "items": [
+         [
+          "¿Lo que vio el narrador fue real?",
+          [
+           [
+            "La vecina también oyó los golpes esa noche",
+            "favor",
+            2
+           ],
+           [
+            "Encontró barro fresco en el piso del cuarto",
+            "favor",
+            2
+           ],
+           [
+            "Hacía tres noches que casi no dormía",
+            "contra",
+            2
+           ],
+           [
+            "Él mismo dice que esa semana «veía cosas»",
+            "contra",
+            2
+           ]
+          ]
+         ]
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "balanza_argumentos_x",
+       "p": {
+        "items": [
+         [
+          "¿La casa está realmente embrujada?",
+          [
+           [
+            "Tres familias distintas se fueron por lo mismo",
+            "favor",
+            2
+           ],
+           [
+            "El reloj se detiene siempre a la misma hora",
+            "favor",
+            1
+           ],
+           [
+            "La protagonista toma remedios que dan alucinaciones",
+            "contra",
+            2
+           ],
+           [
+            "Nadie más que ella vio a la mujer de blanco",
+            "contra",
+            2
+           ]
+          ]
+         ]
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Narrador no confiable",
+        "texto": "Un narrador no confiable es el que cuenta los hechos de un modo dudoso, porque está asustado, enfermo, confundido o tiene motivos para ocultar algo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Cuando el que cuenta podría estar imaginando, el lector no sabe si lo que ocurre es sobrenatural o si nace de la mente del personaje. Esa duda es uno de los recursos más fuertes del terror: el relato deja pistas para las dos lecturas y el lector tiene que pesarlas, sin que nunca se le dé una respuesta segura."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "El narrador puede estar asustado, enfermo o mentir.",
+         "Hay pistas para las dos lecturas.",
+         "La duda sin resolver aumenta el miedo."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Primera persona",
+      "definicion": "Un personaje cuenta lo que vive y el lector solo conoce lo que ese personaje percibe y piensa.",
+      "ejemplo": "«Escuché un golpe a mis espaldas»"
+     },
+     {
+      "concepto": "Efecto en el terror",
+      "definicion": "La primera persona encierra al lector en el miedo del protagonista, sin saber más que él.",
+      "ejemplo": "lo que él no ve, el lector tampoco"
+     },
+     {
+      "concepto": "Relato enmarcado",
+      "definicion": "Es una historia contada dentro de otra, con un narrador que presenta y otros que relatan.",
+      "ejemplo": "Walton → Victor → la criatura"
+     },
+     {
+      "concepto": "Cartas y diarios",
+      "definicion": "En el gótico, los documentos encadenados hacen que la historia parezca verdadera y llegue por partes.",
+      "ejemplo": "las cartas de Walton a su hermana"
+     },
+     {
+      "concepto": "Narrador no confiable",
+      "definicion": "Es el que cuenta de modo dudoso, y deja al lector sin saber si lo sobrenatural fue real.",
+      "ejemplo": "no dormía hace tres noches"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Qué efecto produce el narrador en primera persona en un relato de terror?",
+    "¿Qué es un relato enmarcado? Explicá cómo está organizado «Frankenstein».",
+    "«Ana entró al cuarto oscuro. No sabía que alguien la esperaba detrás de la cortina. Buscó la llave de la luz con la mano temblorosa.»\n\nReescribí la escena en primera persona, contada por Ana. ¿Qué información tenés que cambiar o sacar? Explicá cómo cambia lo que sabe el lector.",
+    "Escribí el comienzo de un relato, de seis o siete oraciones, contado por un narrador que no es confiable: dejá al menos una pista que haga dudar de lo que cuenta y otra que haga pensar que es verdad."
+   ],
+   "carpeta_nivel": [
+    "analizar",
+    "recordar",
+    "aplicar",
+    "aplicar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "transformar",
+    "escritura"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "El lector solo sabe lo que el protagonista percibe y piensa: queda encerrado en su miedo y no sabe más que él.",
+     "Es una historia contada dentro de otra. En «Frankenstein», las cartas de Walton enmarcan el relato de Victor, y dentro de este la criatura cuenta su propia historia.",
+     "Ejemplo: «Entré al cuarto oscuro. Busqué la llave de la luz con la mano temblorosa.» Hay que sacar que alguien la esperaba detrás de la cortina, porque Ana no lo sabe: ahora el lector tampoco lo sabe y comparte su miedo.",
+     "Ejemplo posible: «Hace tres noches que no duermo, así que tal vez no deba creerme. Pero esta mañana el diario de la puerta tenía la fecha de mañana…». Revisá: ¿hay una pista de duda y otra de verdad? ¿El narrador es un personaje? ¿Queda la pregunta sin responder?"
+    ]
+   }
   }
  },
  "act": {
   "1": [
    {
-    "t": "multiple_choice",
-    "p": "Un cuento muestra al monstruo completo en la primera línea y no deja nada para imaginar. ¿Qué recurso del miedo pierde?",
-    "o": [
-     "El suspenso",
-     "La rima",
-     "El título"
-    ],
-    "r": {
-     "correcta": "El suspenso"
-    },
-    "e": "Si todo se muestra de entrada, no hay espera ni tensión.",
-    "n": "analizar"
-   },
-   {
     "t": "classify",
-    "p": "¿Se sugiere o se muestra?",
+    "p": "[[esquema]] Ubicá cada frase según el recurso del miedo que usa.",
     "o": {
      "elementos": [
-      "Un ruido en el ático",
-      "Un monstruo descripto con detalle",
-      "Una sombra en la puerta",
-      "Una puerta entreabierta"
+      "Esa mañana todos los relojes de la casa marcaban las tres.",
+      "Del placard llegaba una respiración lenta.",
+      "Sobre la almohada quedó un pelo largo y gris que no era de nadie.",
+      "El perro se negó a cruzar la puerta del galpón.",
+      "Antes de abrir, recordó con detalle el día en que se mudaron.",
+      "Subió los escalones de a uno, contando cada crujido."
      ],
      "categorias": [
-      "Se sugiere",
-      "Se muestra"
+      "Indicio",
+      "Demora",
+      "Sugerencia"
      ]
     },
     "r": {
      "categorias": {
-      "Un ruido en el ático": "Se sugiere",
-      "Un monstruo descripto con detalle": "Se muestra",
-      "Una sombra en la puerta": "Se sugiere",
-      "Una puerta entreabierta": "Se sugiere"
+      "El perro se negó a cruzar la puerta del galpón.": "Indicio",
+      "Antes de abrir, recordó con detalle el día en que se mudaron.": "Demora",
+      "Sobre la almohada quedó un pelo largo y gris que no era de nadie.": "Sugerencia",
+      "Esa mañana todos los relojes de la casa marcaban las tres.": "Indicio",
+      "Subió los escalones de a uno, contando cada crujido.": "Demora",
+      "Del placard llegaba una respiración lenta.": "Sugerencia"
      }
     },
-    "e": "Sugerir deja que el lector imagine.",
+    "e": "El indicio anticipa, la demora retrasa la revelación y la sugerencia muestra solo un rastro.",
     "n": "analizar"
    },
    {
     "t": "tap_text",
-    "p": "Tocá la palabra que alarga la espera: «La puerta se abrió, despacio.»",
+    "p": "[[error]] Un compañero escribió el comienzo de un relato de terror buscando suspenso. Tocá la oración que arruina el suspenso.",
     "o": {
      "segmentos": [
-      "La",
-      "puerta",
-      "se",
-      "abrió,",
-      "despacio."
+      "Esa noche la casa estaba en silencio.",
+      "Desde el altillo llegó un golpe seco.",
+      "Era el fantasma del abuelo, que quería vengarse.",
+      "Martina tomó la linterna y subió."
      ],
-     "modo": "palabras"
+     "modo": "lineas"
     },
     "r": {
      "tocar": [
-      4
+      2
      ]
     },
-    "e": "«Despacio» alarga la espera.",
-    "n": "aplicar"
-   }
-  ],
-  "2": [
+    "e": "Revela de golpe quién es la amenaza y por qué: ya no hay nada que temer ni que imaginar.",
+    "n": "error"
+   },
    {
     "t": "multiple_choice",
-    "p": "Leé: «Escuché pasos detrás de mí y me quedé quieta». ¿Qué narrador usa y por qué?",
+    "p": "¿Qué cambio aumenta más el suspenso en «Abrió la puerta y vio a la criatura»?",
     "o": [
-     "Primera persona, porque dice «escuché» y «mí»",
-     "Tercera persona, porque cuenta desde afuera",
-     "Segunda persona, porque le habla al lector"
+     "Decir que la criatura medía dos metros",
+     "Agregar el color de la puerta",
+     "Contarlo en una sola oración más corta",
+     "Contar despacio cómo gira el picaporte y lo que oye antes de abrir"
     ],
     "r": {
-     "correcta": "Primera persona, porque dice «escuché» y «mí»"
+     "correcta": "Contar despacio cómo gira el picaporte y lo que oye antes de abrir"
     },
-    "e": "Los verbos y pronombres en primera persona muestran que cuenta el protagonista.",
-    "n": "aplicar"
+    "e": "La demora estira la espera y la tensión crece.",
+    "n": "analizar"
    },
    {
     "t": "true_false",
-    "p": "Una alumna sostiene que el narrador de un cuento de terror es siempre el autor que lo escribió. ¿Es correcta su idea?",
+    "p": "En los relatos de terror, el miedo solo puede venir de algo sobrenatural.",
     "o": [
      "Verdadero",
      "Falso"
@@ -679,131 +1749,339 @@
     "r": {
      "correcta": "Falso"
     },
-    "e": "El narrador es una voz que el autor inventa.",
-    "n": "error"
-   },
-   {
-    "t": "ordering",
-    "p": "Ordená para reconocer al narrador.",
-    "o": [
-     "Decidir la persona",
-     "Mirar los verbos",
-     "Buscar pronombres"
-    ],
-    "r": {
-     "orden": [
-      "Mirar los verbos",
-      "Buscar pronombres",
-      "Decidir la persona"
-     ]
-    },
-    "e": "Primero se miran los verbos.",
-    "n": "aplicar"
+    "e": "También existe el terror psicológico: el peligro nace de la mente del personaje.",
+    "n": "recordar"
    }
   ],
-  "3": [
+  "2": [
    {
     "t": "matching",
-    "p": "Uní cada sentido con un ejemplo.",
+    "p": "[[memorama]] Uní cada detalle con el sentido que percibe.",
     "o": {
      "izquierda": [
-      "Vista",
-      "Oído",
-      "Olfato",
-      "Tacto"
+      "Las bisagras chirriaban",
+      "Un aire con olor a humedad",
+      "La baranda estaba helada",
+      "Una luz verde temblaba en el pantano"
      ],
      "derecha": [
-      "Sombras largas",
-      "Un crujido",
-      "Olor a humedad",
-      "Un frío en la espalda"
+      "oído",
+      "olfato",
+      "tacto",
+      "vista"
      ]
     },
     "r": {
      "pares": {
-      "Vista": "Sombras largas",
-      "Oído": "Un crujido",
-      "Olfato": "Olor a humedad",
-      "Tacto": "Un frío en la espalda"
+      "Las bisagras chirriaban": "oído",
+      "Un aire con olor a humedad": "olfato",
+      "La baranda estaba helada": "tacto",
+      "Una luz verde temblaba en el pantano": "vista"
      }
     },
-    "e": "Cada sentido aporta un detalle.",
+    "e": "La atmósfera se arma con detalles de distintos sentidos.",
     "n": "aplicar"
    },
    {
-    "t": "tap_text",
-    "p": "Tocá la comparación: «El pasillo era largo y oscuro como una boca abierta.»",
-    "o": {
-     "segmentos": [
-      "El",
-      "pasillo",
-      "era",
-      "largo",
-      "y",
-      "oscuro",
-      "como",
-      "una",
-      "boca",
-      "abierta."
-     ],
-     "modo": "palabras"
-    },
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿Qué descripción construye mejor una atmósfera gótica?",
+    "o": [
+     "B: | «Las torres se perdían en la niebla. | Del foso subía olor a agua quieta | y un portón suelto golpeaba.»",
+     "C: | «Era un castillo enorme | con muchas habitaciones | y un jardín muy grande.»",
+     "A: | «El castillo era muy feo | y a todos les daba miedo | apenas llegaban de noche.»"
+    ],
     "r": {
-     "tocar": [
-      6,
-      7,
-      8,
-      9
+     "correcta": "B: | «Las torres se perdían en la niebla. | Del foso subía olor a agua quieta | y un portón suelto golpeaba.»"
+    },
+    "e": "B muestra con la vista, el olfato y el oído; A solo dice que da miedo y C no crea ninguna sensación.",
+    "n": "analizar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] Uní cada elemento del escenario con el efecto que produce en el relato.",
+    "o": {
+     "izquierda": [
+      "Un castillo en lo alto de una montaña",
+      "Una tormenta que no para",
+      "Un pasadizo secreto",
+      "Una niebla espesa"
+     ],
+     "derecha": [
+      "el clima acompaña el horror",
+      "los personajes quedan aislados y sin ayuda",
+      "la amenaza puede acercarse sin ser vista",
+      "aparece un misterio del pasado"
      ]
     },
-    "e": "La comparación usa «como» para relacionar el pasillo con una boca abierta.",
+    "r": {
+     "pares": {
+      "Un castillo en lo alto de una montaña": "los personajes quedan aislados y sin ayuda",
+      "Una tormenta que no para": "el clima acompaña el horror",
+      "Un pasadizo secreto": "aparece un misterio del pasado",
+      "Una niebla espesa": "la amenaza puede acercarse sin ser vista"
+     }
+    },
+    "e": "En el gótico, el escenario produce efectos: aísla, oculta y acompaña el miedo.",
+    "n": "analizar"
+   },
+   {
+    "t": "short_answer",
+    "p": "¿Qué recurso aparece en «La casa vieja gemía con cada ráfaga»? Escribí su nombre.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "personificación",
+      "personificacion",
+      "una personificación"
+     ]
+    },
+    "e": "A la casa se le atribuye una acción humana, gemir: es una personificación.",
+    "n": "analizar"
+   }
+  ],
+  "3": [
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] La criatura de «Frankenstein» cambia: al principio es ___ y busca compañía → su creador lo abandona y todos lo rechazan → al final es ___ y busca venganza.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "inocente",
+       "buena",
+       "bueno",
+       "curiosa"
+      ],
+      [
+       "vengativa",
+       "violenta",
+       "cruel",
+       "resentida"
+      ]
+     ]
+    },
+    "e": "El monstruo no nace malvado: el abandono y el rechazo lo transforman.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "Ubicá cada situación según produzca un efecto siniestro o no.",
+    "o": {
+     "elementos": [
+      "Tu perro te mira y no te reconoce",
+      "Un barco pirata llega a una isla desierta",
+      "Un caballero lucha contra un gigante",
+      "La foto familiar tiene a una persona de más",
+      "Un dragón de fuego ataca un reino lejano",
+      "Tu propia letra aparece en una carta que nunca escribiste"
+     ],
+     "categorias": [
+      "Siniestro",
+      "No siniestro"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Tu propia letra aparece en una carta que nunca escribiste": "Siniestro",
+      "Un dragón de fuego ataca un reino lejano": "No siniestro",
+      "Tu perro te mira y no te reconoce": "Siniestro",
+      "Un barco pirata llega a una isla desierta": "No siniestro",
+      "La foto familiar tiene a una persona de más": "Siniestro",
+      "Un caballero lucha contra un gigante": "No siniestro"
+     }
+    },
+    "e": "Lo siniestro necesita algo familiar que se vuelva extraño. Lo fantástico lejano no produce ese efecto.",
+    "n": "analizar"
+   },
+   {
+    "t": "tokens",
+    "p": "[[oracion:Lo familiar,Lo extraño]] Armá una situación siniestra con una parte conocida y una que no encaja. Sobra una ficha.",
+    "o": {
+     "fichas": [
+      "y después apagó la luz del pasillo.",
+      "pero mi hermana se había ido de viaje esa mañana.",
+      "Mi hermana me dio las buenas noches desde la puerta,"
+     ]
+    },
+    "r": {
+     "soluciones": [
+      [
+       "Mi hermana me dio las buenas noches desde la puerta,",
+       "pero mi hermana se había ido de viaje esa mañana."
+      ]
+     ]
+    },
+    "e": "Lo cotidiano (las buenas noches) se vuelve imposible: eso es lo siniestro.",
     "n": "aplicar"
    },
    {
     "t": "keywords",
-    "p": "Describí un lugar inquietante en cuatro oraciones. Usá al menos tres sentidos y una comparación con «como».",
+    "p": "En muchos relatos góticos se pregunta quién es el verdadero monstruo. Explicá por qué en «Frankenstein» esa pregunta tiene sentido.",
     "o": {
-     "ayuda": "Cuatro oraciones, con mayúscula y punto, tres sentidos y una comparación."
+     "ayuda": "Escribí una o dos frases."
     },
-    "r": "Descripción de un lugar inquietante en cuatro oraciones, con al menos tres sentidos (vista, oído, olfato o tacto) y una comparación con «como».",
-    "e": "Tiene que ser un lugar inquietante, con tres sentidos y una comparación.",
+    "r": {
+     "grupos": [
+      [
+       "victor",
+       "creador",
+       "científico",
+       "cientifico"
+      ],
+      [
+       "abandon*",
+       "rechaz*",
+       "cruel",
+       "responsab*"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "Porque Victor crea a la criatura y la abandona: su crueldad y su ambición lo vuelven tan monstruoso como ella.",
     "n": "analizar"
+   }
+  ],
+  "4": [
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿Qué versión produce más miedo y por qué?",
+    "o": [
+     "Teo: | «Un ladrón llamado Ramón entró al cuarto de Ana | para robarle el celular.» | Todo está explicado.",
+     "Ema: | «Escuché que alguien respiraba en mi cuarto, | pero no me animé a prender la luz.» | El lector comparte la ignorancia del personaje.",
+     "Juli: | «Ana dormía. | Era martes.» | No pasa nada."
+    ],
+    "r": {
+     "correcta": "Ema: | «Escuché que alguien respiraba en mi cuarto, | pero no me animé a prender la luz.» | El lector comparte la ignorancia del personaje."
+    },
+    "e": "La primera persona encierra al lector en lo que el personaje percibe: sabe tan poco como él.",
+    "n": "analizar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Ordená cómo se organiza «Frankenstein», de afuera hacia adentro.",
+    "o": [
+     "Walton cierra la historia en el barco",
+     "Walton escribe cartas a su hermana desde el Ártico",
+     "Victor, rescatado, le cuenta su historia a Walton",
+     "La criatura le cuenta a Victor lo que vivió"
+    ],
+    "r": {
+     "orden": [
+      "Walton escribe cartas a su hermana desde el Ártico",
+      "Victor, rescatado, le cuenta su historia a Walton",
+      "La criatura le cuenta a Victor lo que vivió",
+      "Walton cierra la historia en el barco"
+     ]
+    },
+    "e": "Es un relato enmarcado: las cartas de Walton envuelven el relato de Victor, que a su vez contiene el de la criatura.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "Marcá las pistas que hacen dudar de que el narrador sea confiable.",
+    "o": [
+     "Hace días que no duerme",
+     "Es el único que oye los golpes",
+     "Dice que a veces confunde los sueños con la realidad",
+     "Toma un remedio que da alucinaciones",
+     "Su vecina también vio la sombra",
+     "Encontró huellas en la nieve"
+    ],
+    "r": {
+     "correctas": [
+      "Hace días que no duerme",
+      "Dice que a veces confunde los sueños con la realidad",
+      "Toma un remedio que da alucinaciones",
+      "Es el único que oye los golpes"
+     ]
+    },
+    "e": "Las pistas de duda hablan del estado del narrador; la vecina y las huellas apoyan que lo sobrenatural fue real.",
+    "n": "analizar"
+   },
+   {
+    "t": "true_false",
+    "p": "En un relato enmarcado, todos los narradores cuentan la historia completa desde el principio.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "Cada narrador cuenta solo lo que sabe: la historia llega por partes y el lector las une.",
+    "n": "error"
    }
   ],
   "5": [
    {
     "t": "multiple_choice",
-    "p": "Relámpago. La tensión de lo que va a pasar es…",
+    "p": "[[escape]] Relámpago. ¿Qué es el suspenso?",
     "o": [
-     "Suspenso",
-     "Final",
-     "Título"
+     "El nombre del escenario gótico",
+     "El momento en que aparece el monstruo",
+     "La tensión del lector mientras se demora lo temido"
     ],
     "r": {
-     "correcta": "Suspenso"
+     "correcta": "La tensión del lector mientras se demora lo temido"
     },
-    "e": "Es el suspenso.",
-    "tiempo": 20,
+    "e": "El suspenso es la espera tensa.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "[[sopa]] Encontrá en la sopa de letras seis palabras clave del terror.",
+    "o": [
+     "AMENAZA",
+     "SUSPENSO",
+     "INDICIO",
+     "CASTILLO",
+     "SINIESTRO",
+     "MONSTRUO"
+    ],
+    "r": {
+     "correctas": [
+      "AMENAZA",
+      "SUSPENSO",
+      "INDICIO",
+      "CASTILLO",
+      "SINIESTRO",
+      "MONSTRUO"
+     ]
+    },
+    "e": "Son las palabras clave de la misión.",
     "n": "recordar"
    },
    {
-    "t": "multiple_choice",
-    "p": "Relámpago. «Yo escuché» es narrador en…",
-    "o": [
-     "Primera persona",
-     "Tercera persona",
-     "Segunda persona"
-    ],
-    "r": {
-     "correcta": "Primera persona"
+    "t": "matching",
+    "p": "[[memorama]] Relámpago. Uní cada concepto con su ejemplo.",
+    "o": {
+     "izquierda": [
+      "Lo siniestro",
+      "Personificación",
+      "Relato enmarcado",
+      "Indicio"
+     ],
+     "derecha": [
+      "la muñeca de siempre con los ojos abiertos",
+      "el viento aullaba",
+      "un viajero cuenta lo que le contó otro",
+      "el perro no quiere entrar a la casa"
+     ]
     },
-    "e": "Habla el protagonista.",
-    "tiempo": 20,
-    "n": "recordar"
+    "r": {
+     "pares": {
+      "Lo siniestro": "la muñeca de siempre con los ojos abiertos",
+      "Personificación": "el viento aullaba",
+      "Relato enmarcado": "un viajero cuenta lo que le contó otro",
+      "Indicio": "el perro no quiere entrar a la casa"
+     }
+    },
+    "e": "Cada concepto de la misión con un caso concreto.",
+    "n": "aplicar"
    },
    {
     "t": "true_false",
-    "p": "Relámpago. «Como una tumba» es una comparación.",
+    "p": "Relámpago. En el gótico, el escenario funciona casi como un personaje.",
     "o": [
      "Verdadero",
      "Falso"
@@ -811,23 +2089,7 @@
     "r": {
      "correcta": "Verdadero"
     },
-    "e": "Usa «como».",
-    "tiempo": 15,
-    "n": "recordar"
-   },
-   {
-    "t": "fill_blank",
-    "p": "Relámpago. El momento de mayor tensión es el ___",
-    "o": [],
-    "r": {
-     "huecos": [
-      [
-       "clímax"
-      ]
-     ]
-    },
-    "e": "Es el clímax.",
-    "tiempo": 25,
+    "e": "Aísla a los protagonistas, guarda secretos y acompaña el horror.",
     "n": "recordar"
    }
   ]
@@ -836,112 +2098,271 @@
   [
    1,
    {
-    "t": "classify",
-    "p": "¿Qué recurso del miedo se usa en cada caso?",
-    "o": {
-     "elementos": [
-      "Una casa que cruje en plena noche",
-      "Algo se acerca, pero todavía no llega",
-      "Una puerta que se abre de golpe"
-     ],
-     "categorias": [
-      "Ambiente",
-      "Suspenso",
-      "Sorpresa"
-     ]
-    },
+    "t": "multiple_choice",
+    "p": "¿Cuál de estas oraciones usa un indicio para anticipar la amenaza?",
+    "o": [
+     "La casa tenía tres habitaciones y un patio lleno de plantas",
+     "Los pájaros dejaron de cantar de golpe cuando llegaron a la casa",
+     "Llegaron a la casa un martes, después del almuerzo familiar",
+     "La casa era blanca y tenía todas las ventanas de madera"
+    ],
     "r": {
-     "categorias": {
-      "Una casa que cruje en plena noche": "Ambiente",
-      "Algo se acerca, pero todavía no llega": "Suspenso",
-      "Una puerta que se abre de golpe": "Sorpresa"
-     }
+     "correcta": "Los pájaros dejaron de cantar de golpe cuando llegaron a la casa"
     },
-    "e": "Ambiente: clima; suspenso: espera; sorpresa: rompe lo esperado.",
+    "e": "El silencio repentino anticipa que algo anda mal.",
     "n": "analizar"
    }
   ],
   [
    1,
    {
-    "t": "tap_text",
-    "p": "Tocá la palabra que alarga la espera: «La puerta se abrió, despacio.»",
+    "t": "classify",
+    "p": "Ubicá cada relato según el tipo de terror.",
     "o": {
-     "segmentos": [
-      "La",
-      "puerta",
-      "se",
-      "abrió,",
-      "despacio."
+     "elementos": [
+      "Un espíritu cierra las puertas de la casa",
+      "Una chica no sabe si recuerda un crimen o lo soñó",
+      "Un hombre está seguro de que su sombra lo persigue, pero nadie más la ve",
+      "Una criatura vuelve de la muerte"
      ],
-     "modo": "palabras"
-    },
-    "r": {
-     "tocar": [
-      4
+     "categorias": [
+      "Sobrenatural",
+      "Psicológico"
      ]
     },
-    "e": "«Despacio» alarga la espera.",
+    "r": {
+     "categorias": {
+      "Un espíritu cierra las puertas de la casa": "Sobrenatural",
+      "Un hombre está seguro de que su sombra lo persigue, pero nadie más la ve": "Psicológico",
+      "Una criatura vuelve de la muerte": "Sobrenatural",
+      "Una chica no sabe si recuerda un crimen o lo soñó": "Psicológico"
+     }
+    },
+    "e": "El terror psicológico nace de la mente del personaje.",
     "n": "aplicar"
    }
   ],
   [
    1,
    {
-    "t": "multiple_choice",
-    "p": "Un compañero dice que un cuento de terror necesita siempre un monstruo. ¿Qué otro recurso crea miedo?",
-    "o": [
-     "El ambiente",
-     "La tapa del libro",
-     "El nombre del autor",
-     "El número de páginas"
-    ],
-    "r": {
-     "correcta": "El ambiente"
+    "t": "keywords",
+    "p": "Explicá por qué en el terror sugerir la amenaza suele dar más miedo que mostrarla completa.",
+    "o": {
+     "ayuda": "Escribí una o dos frases."
     },
-    "e": "Un clima inquietante también da miedo.",
+    "r": {
+     "grupos": [
+      [
+       "imagin*",
+       "complet*",
+       "lector"
+      ],
+      [
+       "misterio",
+       "no se ve",
+       "desconoc*",
+       "miedos"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "Porque el lector completa lo que falta con su imaginación y sus propios miedos; si se muestra todo, se pierde el misterio.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "numeric",
+    "p": "¿Cuántos sentidos distintos aparecen en «Olía a cera, la campana sonaba a lo lejos y la piedra helaba las manos»?",
+    "o": {},
+    "r": {
+     "acepta": [
+      3
+     ]
+    },
+    "e": "Olfato (cera), oído (campana) y tacto (piedra helada).",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "tap_text",
+    "p": "Tocá la frase que NO es propia de un escenario gótico.",
+    "o": {
+     "segmentos": [
+      "un castillo aislado en la montaña",
+      "una cripta húmeda bajo la capilla",
+      "un shopping iluminado y lleno de gente",
+      "una tormenta que no se detiene"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "El gótico busca lugares antiguos, aislados y sombríos; un shopping lleno de gente no aísla ni oculta.",
     "n": "error"
    }
   ],
   [
    2,
    {
-    "t": "multiple_choice",
-    "p": "Leé: «Escuché pasos detrás de mí y me quedé quieta». ¿Qué narrador usa y por qué?",
-    "o": [
-     "Primera persona, porque dice «escuché» y «mí»",
-     "Tercera persona, porque cuenta desde afuera",
-     "Segunda persona, porque le habla al lector"
-    ],
+    "t": "short_answer",
+    "p": "¿Qué recurso aparece en «La niebla era una mortaja sobre el pueblo»? Escribí su nombre.",
+    "o": {},
     "r": {
-     "correcta": "Primera persona, porque dice «escuché» y «mí»"
+     "acepta": [
+      "metáfora",
+      "metafora",
+      "una metáfora"
+     ]
     },
-    "e": "Los verbos y pronombres en primera persona muestran que cuenta el protagonista.",
-    "n": "aplicar"
+    "e": "Nombra la niebla con la imagen de otra cosa, una mortaja: es una metáfora.",
+    "n": "analizar"
    }
   ],
   [
-   2,
+   3,
    {
     "t": "multiple_choice",
-    "p": "Leé: «Ella vio una sombra moverse en la ventana y no dijo nada». ¿Qué narrador usa?",
+    "p": "¿Qué es lo siniestro?",
     "o": [
-     "Tercera persona",
-     "Primera persona",
-     "Segunda persona"
+     "Un escenario de castillos y ruinas",
+     "Un monstruo de otro planeta",
+     "El final feliz de un relato",
+     "La inquietud que produce algo familiar cuando se vuelve extraño"
     ],
     "r": {
-     "correcta": "Tercera persona"
+     "correcta": "La inquietud que produce algo familiar cuando se vuelve extraño"
     },
-    "e": "Cuenta desde afuera: «ella vio».",
+    "e": "Lo siniestro ataca lo que se suponía seguro: la casa, la familia, uno mismo.",
+    "n": "recordar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "ordering",
+    "p": "Ordená cómo cambia la criatura de «Frankenstein» a lo largo de la novela.",
+    "o": [
+     "Es rechazada por todos los que la ven",
+     "Se vuelve vengativa contra su creador",
+     "Busca afecto y aprende observando a una familia",
+     "Despierta sin entender el mundo"
+    ],
+    "r": {
+     "orden": [
+      "Despierta sin entender el mundo",
+      "Busca afecto y aprende observando a una familia",
+      "Es rechazada por todos los que la ven",
+      "Se vuelve vengativa contra su creador"
+     ]
+    },
+    "e": "El abandono y el rechazo transforman a la criatura.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "keywords",
+    "p": "Un compañero dice que el monstruo de un relato gótico siempre es malvado y no puede dar lástima. Explicá si tiene razón.",
+    "o": {
+     "ayuda": "Escribí una o dos frases."
+    },
+    "r": {
+     "grupos": [
+      [
+       "no",
+       "puede"
+      ],
+      [
+       "lastima",
+       "lástima",
+       "compas*",
+       "sufr*",
+       "abandon*",
+       "rechaz*"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "No: en el gótico el monstruo puede despertar compasión porque sufre o fue empujado a la violencia, como la criatura de «Frankenstein».",
+    "n": "error"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "¿Qué efecto produce un narrador en primera persona en un relato de terror?",
+    "o": [
+     "El narrador no participa de la historia",
+     "El relato pierde el suspenso",
+     "El lector conoce todo lo que va a pasar",
+     "El lector solo sabe lo que sabe el protagonista y comparte su miedo"
+    ],
+    "r": {
+     "correcta": "El lector solo sabe lo que sabe el protagonista y comparte su miedo"
+    },
+    "e": "Queda encerrado en la percepción del personaje.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "fill_blank",
+    "p": "En «Frankenstein», la historia de la criatura está contada dentro del relato de ___, que a su vez está dentro de las cartas de ___.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "Victor",
+       "Victor Frankenstein"
+      ],
+      [
+       "Walton",
+       "el capitán Walton"
+      ]
+     ]
+    },
+    "e": "Es un relato enmarcado: Walton → Victor → la criatura.",
     "n": "aplicar"
    }
   ],
   [
-   2,
+   4,
+   {
+    "t": "multi_select",
+    "p": "Marcá las razones por las que un narrador puede no ser confiable.",
+    "o": [
+     "Está enfermo o no duerme",
+     "Cuenta en primera persona",
+     "Tiene motivos para ocultar algo",
+     "Usa muchos adjetivos",
+     "Está muy asustado"
+    ],
+    "r": {
+     "correctas": [
+      "Está muy asustado",
+      "Está enfermo o no duerme",
+      "Tiene motivos para ocultar algo"
+     ]
+    },
+    "e": "Contar en primera persona no lo vuelve no confiable por sí solo; sí su estado o sus intereses.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
    {
     "t": "true_false",
-    "p": "Una compañera afirma que un narrador en primera persona sabe todo lo que pasa en el cuento. ¿Es correcto?",
+    "p": "Un relato que nunca aclara si lo sobrenatural fue real está incompleto.",
     "o": [
      "Verdadero",
      "Falso"
@@ -949,88 +2370,8 @@
     "r": {
      "correcta": "Falso"
     },
-    "e": "Sabe solo lo que el protagonista sabe.",
+    "e": "La duda sin resolver es un recurso del terror: deja pistas para las dos lecturas.",
     "n": "error"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "matching",
-    "p": "Uní cada sentido con un ejemplo.",
-    "o": {
-     "izquierda": [
-      "Vista",
-      "Oído",
-      "Olfato",
-      "Tacto"
-     ],
-     "derecha": [
-      "Sombras largas",
-      "Un crujido",
-      "Olor a humedad",
-      "Un frío en la espalda"
-     ]
-    },
-    "r": {
-     "pares": {
-      "Vista": "Sombras largas",
-      "Oído": "Un crujido",
-      "Olfato": "Olor a humedad",
-      "Tacto": "Un frío en la espalda"
-     }
-    },
-    "e": "Cada sentido aporta un detalle.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "classify",
-    "p": "¿Qué sentido se usa en cada frase?",
-    "o": {
-     "elementos": [
-      "Olor a humedad",
-      "Un goteo lento",
-      "Un frío en la piel",
-      "Sombras largas"
-     ],
-     "categorias": [
-      "Olfato",
-      "Oído",
-      "Tacto",
-      "Vista"
-     ]
-    },
-    "r": {
-     "categorias": {
-      "Olor a humedad": "Olfato",
-      "Un goteo lento": "Oído",
-      "Un frío en la piel": "Tacto",
-      "Sombras largas": "Vista"
-     }
-    },
-    "e": "Cada frase apela a un sentido distinto.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "Un alumno describió un bosque solo con lo que se ve. ¿Qué podría sumar?",
-    "o": [
-     "Sonidos y olores",
-     "Más títulos",
-     "Más páginas",
-     "Un autor"
-    ],
-    "r": {
-     "correcta": "Sonidos y olores"
-    },
-    "e": "Suma sentidos.",
-    "n": "analizar"
    }
   ]
  ],
@@ -1995,5 +3336,144 @@
     ]
    ]
   }
- ]
+ ],
+ "libro": {
+  "titulo": "Frankenstein",
+  "act": [
+   {
+    "t": "ordering",
+    "p": "Ordená los hechos de «Frankenstein» como ocurrieron en la historia.",
+    "o": [
+     "Victor destruye a la compañera antes de terminarla",
+     "La criatura le pide a Victor que le cree una compañera",
+     "Victor persigue a la criatura hasta el Ártico",
+     "La criatura aprende a hablar observando a una familia",
+     "Victor estudia ciencias en la universidad",
+     "Victor da vida a la criatura y huye horrorizado"
+    ],
+    "r": {
+     "orden": [
+      "Victor estudia ciencias en la universidad",
+      "Victor da vida a la criatura y huye horrorizado",
+      "La criatura aprende a hablar observando a una familia",
+      "La criatura le pide a Victor que le cree una compañera",
+      "Victor destruye a la compañera antes de terminarla",
+      "Victor persigue a la criatura hasta el Ártico"
+     ]
+    },
+    "e": "La novela se cuenta enmarcada, pero los hechos tienen este orden en el tiempo.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "Uní cada narrador de «Frankenstein» con lo que cuenta.",
+    "o": {
+     "izquierda": [
+      "El capitán Walton",
+      "Victor Frankenstein",
+      "La criatura"
+     ],
+     "derecha": [
+      "cómo creó a la criatura y lo que perdió",
+      "su viaje al Ártico y el encuentro con Victor",
+      "su soledad y el rechazo que sufrió"
+     ]
+    },
+    "r": {
+     "pares": {
+      "El capitán Walton": "su viaje al Ártico y el encuentro con Victor",
+      "Victor Frankenstein": "cómo creó a la criatura y lo que perdió",
+      "La criatura": "su soledad y el rechazo que sufrió"
+     }
+    },
+    "e": "Cada narrador cuenta solo lo que vivió: así se arma el relato enmarcado.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "¿Por qué la criatura se vuelve violenta en la novela?",
+    "o": [
+     "Porque su creador la abandona y todos la rechazan",
+     "Porque quiere ser científica",
+     "Porque Walton la ataca en el barco",
+     "Porque nació con instinto asesino"
+    ],
+    "r": {
+     "correcta": "Porque su creador la abandona y todos la rechazan"
+    },
+    "e": "La criatura busca afecto al principio; el rechazo la transforma.",
+    "n": "analizar"
+   },
+   {
+    "t": "classify",
+    "p": "Ubicá cada elemento de «Frankenstein» según el rasgo del gótico que muestra.",
+    "o": {
+     "elementos": [
+      "Las cartas del capitán a su hermana",
+      "Los glaciares de los Alpes y el hielo del Ártico",
+      "El laboratorio solitario a la luz de una vela",
+      "Un ser hecho con partes de cuerpos"
+     ],
+     "categorias": [
+      "Escenario gótico",
+      "Monstruo",
+      "Relato enmarcado"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Los glaciares de los Alpes y el hielo del Ártico": "Escenario gótico",
+      "Un ser hecho con partes de cuerpos": "Monstruo",
+      "Las cartas del capitán a su hermana": "Relato enmarcado",
+      "El laboratorio solitario a la luz de una vela": "Escenario gótico"
+     }
+    },
+    "e": "La novela reúne los rasgos del género vistos en la misión.",
+    "n": "aplicar"
+   },
+   {
+    "t": "true_false",
+    "p": "En la novela, «Frankenstein» es el nombre de la criatura.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "Frankenstein es el apellido de Victor, el creador. La criatura no tiene nombre, y eso también habla de su abandono.",
+    "n": "error"
+   },
+   {
+    "t": "keywords",
+    "p": "¿Quién es el verdadero monstruo de «Frankenstein»? Justificá tu respuesta con dos hechos de la novela.",
+    "o": {
+     "ayuda": "Escribí una o dos frases."
+    },
+    "r": {
+     "grupos": [
+      [
+       "victor",
+       "criatura",
+       "los dos",
+       "ambos",
+       "creador"
+      ],
+      [
+       "abandon*",
+       "rechaz*",
+       "mat*",
+       "vengan*",
+       "destru*",
+       "huy*"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "Respuesta posible: Victor, porque crea a la criatura, huye y la abandona, y después destruye a su compañera; o los dos, porque terminan iguales, solos y vengativos.",
+    "n": "analizar"
+   }
+  ]
+ },
+ "actualizar_preguntas": true
 }
