@@ -287,7 +287,7 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Naturales | `sombra_tapa` / `sombra_tapa_x` | Linterna, objeto opaco y pared: aparece la sombra del lado contrario. Práctica: de qué lado queda la sombra y sin luz no hay sombra. |
 | Naturales | `vibrar` / `vibrar_x` | Regla, elástico, tambor o garganta: quieto no suena, vibra y suena, deja de vibrar y se calla. Práctica: ¿está sonando? |
 | Naturales | `viaja_sonido` / `viaja_sonido_x` | Ondas por el aire hasta la oreja; fuerte/suave según el sonido; de lejos llega más suave. Práctica: fuerte o suave, y de lejos. |
-| Naturales | `instrumentos` / `instrumentos_x` | Instrumento elegido: cómo se toca (golpear, soplar, puntear, sacudir, frotar) y qué vibra. Práctica: cómo se toca cada uno. |
+| Naturales | `instrumentos_nat` / `instrumentos_nat_x` | Instrumento elegido: cómo se toca (golpear, soplar, puntear, sacudir, frotar) y qué vibra. Práctica: cómo se toca cada uno. |
 | Naturales | `patio` / `patio_x` | Patio que se va llenando (árboles, plantas, bichitos, pájaros, bancos, tachos) y registro con cuántos hay. Práctica: contar en el patio. |
 | Naturales | `cuida_dana` / `cuida_dana_x` | Acción, qué le pasa al ambiente y si cuida o daña. Práctica: clasificar acciones en cuida / daña. |
 | Naturales | `cartel` / `cartel_x` | Cartel que se arma: título arriba, dibujo en el medio, mensaje abajo. Práctica: tocar la parte pedida. |
@@ -319,13 +319,20 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Sociales | `espacio_uso` / `espacio_uso_x` | Lo que quiero hacer, lo busco en el plano y el uso del espacio. Práctica: a dónde voy. |
 | Sociales | `instituciones` (agregado) | con `may: true`, la práctica no pasa a minúscula |
 | Sociales | `barrio` / `barrio_x` | Calle de un barrio que se llena de lugares (casas, negocios, plaza, escuela, árboles). Práctica: qué lugar sirve para algo. |
-| Sociales | `recorrido` / `recorrido_x` | Recorrer la cuadra con un adulto: miramos, escuchamos, anotamos; registro. Práctica: qué había más en el registro. |
+| Sociales | `recorrido_barrio` / `recorrido_barrio_x` | Recorrer la cuadra con un adulto: miramos, escuchamos, anotamos; registro. Práctica: qué había más en el registro. |
 | Sociales | `manzana` / `manzana_x` | Manzana vista desde arriba con sus 4 calles y 4 esquinas. Práctica: tocar esquina, calle o manzana. |
 | Sociales | `croquis` / `croquis_x` | Croquis de la cuadra de la escuela con lo que hay a cada lado. Práctica: qué hay a la derecha o a la izquierda. |
 | Sociales | `plaza_publica` / `plaza_publica_x` | Plaza como espacio público con hamacas, tobogán, canchita, bancos, arenero y bebedero. Práctica: tocar dónde se hace algo. |
 | Sociales | `lugares_encuentro` / `lugares_encuentro_x` | Plaza, club, biblioteca y centro cultural. Práctica: a qué lugar voy. |
 | Sociales | `monumento` / `monumento_x` | Monumento que se arma: pedestal, estatua y placa; lo cuidamos. Práctica: tocar la parte. |
 | Sociales | `placa` / `placa_x` | Placa que dice quién, qué hizo, en qué año y quién la puso. Práctica: leer la placa. |
+| Sociales | `centro_salud` / `centro_salud_x` | Centro de salud: vamos a vacunarnos, a hacernos controles o a curarnos. Práctica: para qué vamos en cada caso. |
+| Sociales | `salud_trab` / `salud_trab_x` | Médica, enfermero y dentista: qué hacen y cuándo vamos. Práctica: quién ayuda a Sofi. |
+| Sociales | `biblioteca_presta` / `biblioteca_presta_x` | Los pasos del préstamo de un libro. Práctica: ordenar los pasos. |
+| Sociales | `club_barrio` / `club_barrio_x` | El club: deportes y encuentro. Práctica: clasificar biblioteca o club. |
+| Sociales | `inst_trabajo` / `inst_trabajo_x` | Trabajo de cada institución y los objetos que usa. Práctica: clasificar objetos por institución. |
+| Sociales | `respeto` / `respeto_x` | Situación, lo que no respeta y lo que sí. Práctica: clasificar respeta / no respeta. |
+| Sociales | `cooperar` / `cooperar_x` | Una tarea hecha por una persona o entre tres: cooperar es más rápido. Práctica: ¿coopera? |
 | Inglés | `vocab` / `vocab_x` | `tema`: numbers, colours, family, body, animals, food, clothes, house, weather, feelings, places, jobs; práctica `modo`: escuchar, leer. Con audio 🔊 |
 | Inglés | `rutina` / `rutina_x` | daily routine con reloj (o'clock) |
 | Inglés | `frase_en` / `frase_en_x` | quién + qué hace + el resto |
@@ -663,3 +670,5 @@ Parámetros nuevos: `dar_forma` acepta `solo=[operaciones]` + `desc={operación:
 
 ## Inglés: recursos parametrizados (js/leccion-banco-ing.js)
 Ejemplos: `arma_oracion_en` (frase por piezas), `chat_en`, `palabras_en`, `transforma_en`. Práctica: `chat_en_x`. `tiempos_en`/`tiempos_en_x` aceptan `solo`, `irregulares` acepta `soloPasado`, `lectura_en` acepta `texto` y `glosario`.
+
+**Ojo con los nombres:** todos los bancos comparten el mismo registro de motores y se cargan en el orden de `alumno.html`; un nombre repetido pisa al del banco anterior. Antes de agregar un motor, buscá el nombre en todos los `js/leccion-banco*.js`.

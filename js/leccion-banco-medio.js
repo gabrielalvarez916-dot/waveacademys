@@ -1212,14 +1212,14 @@
 
   // instrumentos: cómo se tocan y qué vibra
   var INSTR = [['TAMBOR', '🥁', 'GOLPEAR', 'SE GOLPEA CON LA MANO O UN PALILLO', 'VIBRA EL PARCHE'], ['FLAUTA', '🎵', 'SOPLAR', 'SE SOPLA POR UN AGUJERITO', 'VIBRA EL AIRE DE ADENTRO'], ['GUITARRA', '🎸', 'PUNTEAR', 'SE PUNTEAN LAS CUERDAS CON LOS DEDOS', 'VIBRAN LAS CUERDAS'], ['CASCABELES', '🔔', 'SACUDIR', 'SE SACUDEN DE UN LADO AL OTRO', 'VIBRAN LAS BOLITAS Y EL METAL'], ['TROMPETA', '🎺', 'SOPLAR', 'SE SOPLA APRETANDO LOS LABIOS', 'VIBRAN LOS LABIOS Y EL AIRE'], ['VIOLÍN', '🎻', 'FROTAR', 'SE FROTAN LAS CUERDAS CON UN ARCO', 'VIBRAN LAS CUERDAS']];
-  M.instrumentos = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+  M.instrumentos_nat = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
     escena(el, sel('i', 'Instrumento', INSTR.map(function (q, i) { return [i, q[0]]; }), 0), function (o) { var q = INSTR[+(o.i || 0)] || INSTR[0], art = q[0] === 'FLAUTA' || q[0] === 'GUITARRA' || q[0] === 'TROMPETA' ? 'LA ' : q[0] === 'CASCABELES' ? 'LOS ' : 'EL ';
       return [{ vis: '<div class="md-emo">' + q[1] + '</div><p class="md-big">' + q[0] + '</p>', txt: 'UN <b>INSTRUMENTO</b> ES UN OBJETO QUE USAMOS PARA HACER MÚSICA. MIRAMOS ' + art + q[0] + '.' },
         { vis: '<div class="md-emo">' + q[1] + '</div>' + card('👐 ' + q[2]), txt: '¿CÓMO SE TOCA? ' + q[3] + '.' },
         { vis: '<div class="md-emo md-vibra">' + q[1] + '</div>' + card('〰️ ' + q[4]), txt: 'AL TOCARL' + (art === 'LA ' ? 'A' : art === 'LOS ' ? 'OS' : 'O') + ', ' + q[4] + ': POR ESO SUENA.' },
         { vis: fila(['GOLPEAR', 'SOPLAR', 'PUNTEAR', 'SACUDIR', 'FROTAR'].map(function (f) { return ficha(f === q[2] ? '✅' : '·', f, f === q[2] ? 'on' : ''); }).join('')), txt: 'HAY INSTRUMENTOS QUE SE GOLPEAN, SE SOPLAN, SE PUNTEAN, SE SACUDEN O SE FROTAN. EN TODOS, ALGO VIBRA. CAMBIÁ EL INSTRUMENTO.' }]; });
   } };
-  M.instrumentos_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+  M.instrumentos_nat_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
     elegir(el, api, function () { var q = INSTR[N.rot(INSTR.length, u)], F = ['GOLPEAR', 'SOPLAR', 'PUNTEAR', 'SACUDIR', 'FROTAR'];
       return { cons: '¿CÓMO SE TOCA ' + (q[0] === 'FLAUTA' || q[0] === 'GUITARRA' || q[0] === 'TROMPETA' ? 'LA ' : q[0] === 'CASCABELES' ? 'LOS ' : 'EL ') + q[0] + '?', html: '<div class="md-emo">' + q[1] + '</div>', ops: mezclar([q[2]].concat(mezclar(F.filter(function (f) { return f !== q[2]; })).slice(0, 2))), ok: q[2], ayuda: 'PENSÁ QUÉ HACEN LAS MANOS O LA BOCA CON ESE INSTRUMENTO.', bien: '¡SÍ! ' + q[3] + ': ' + q[4] + '.' }; });
   } };
@@ -1618,11 +1618,11 @@
   // el recorrido: miramos, escuchamos y anotamos
   var SENTB = [['👀', 'MIRAMOS', 'CASAS, NEGOCIOS, ÁRBOLES Y CARTELES'], ['👂', 'ESCUCHAMOS', 'AUTOS, PÁJAROS Y GENTE QUE CHARLA'], ['📝', 'ANOTAMOS', 'CUÁNTOS HAY DE CADA COSA']];
   function regB(c) { return '<table class="md-rep"><tr><th>LUGAR</th><th>¿CUÁNTOS?</th></tr>' + [['🏠 CASAS', c[0]], ['🏪 NEGOCIOS', c[1]], ['🌲 ÁRBOLES', c[2]]].map(function (r) { return '<tr><td>' + r[0] + '</td><td>' + r[1] + '</td></tr>'; }).join('') + '</table>'; }
-  M.recorrido = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+  M.recorrido_barrio = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
     escena(el, sel('c', 'Cuadra de', [[0, 'SOFI'], [1, 'TOMI']], 0), function (o) { var c = +(o.c || 0) ? [4, 3, 6] : [6, 2, 3];
       return [{ vis: '<div class="md-emo">👩‍🏫🧒🧒</div>' + card('🤝 SALIMOS SIEMPRE CON UN ADULTO'), txt: 'VAMOS A <b>RECORRER</b> LA CUADRA. SALIMOS SIEMPRE ACOMPAÑADOS POR UN ADULTO.' }].concat(SENTB.map(function (q, k) { return { vis: fila(SENTB.slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')) + card(q[0] + ' ' + q[2]), txt: 'MIENTRAS CAMINAMOS, <b>' + q[1] + '</b>: ' + q[2] + '.' }; })).concat([{ vis: regB(c), txt: 'AL VOLVER, EL REGISTRO NOS MUESTRA LO QUE HAY: ' + c[0] + ' CASAS, ' + c[1] + ' NEGOCIOS Y ' + c[2] + ' ÁRBOLES.' }]); });
   } };
-  M.recorrido_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+  M.recorrido_barrio_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
     elegir(el, api, function () { var c; do { c = [2 + Math.floor(Math.random() * 6), 1 + Math.floor(Math.random() * 6), 1 + Math.floor(Math.random() * 6)]; } while (c[1] === c[2] || c[0] === c[1]); var k = N.rot(2, u), a = k ? ['NEGOCIOS', 1] : ['CASAS', 0], b = ['ÁRBOLES', 2], mas = c[a[1]] > c[b[1]] ? a[0] : b[0];
       return { cons: 'MIRÁ EL REGISTRO DE LA CUADRA. ¿QUÉ HABÍA MÁS: ' + a[0] + ' O ' + b[0] + '?', html: regB(c), ops: [a[0], b[0]], ok: mas, ayuda: 'COMPARÁ LOS DOS NÚMEROS: ¿CUÁL ES MÁS GRANDE?', bien: '¡SÍ! HABÍA MÁS ' + mas + '.' }; });
   } };
@@ -1718,6 +1718,104 @@
   M.placa_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
     elegir(el, api, function () { var q = pick(PLACAS), k = N.rot(3, u), pr = [['¿A QUIÉN RECUERDA LA PLACA?', 0], ['¿QUÉ HIZO ESA PERSONA?', 1], ['¿EN QUÉ AÑO PASÓ?', 2]][k], otros = mezclar(PLACAS.filter(function (x) { return x !== q && x[pr[1]] !== q[pr[1]]; })).slice(0, 2).map(function (x) { return x[pr[1]]; });
       return { cons: 'LEÉ LA PLACA. ' + pr[0], html: placaD(q, 3), ops: mezclar([q[pr[1]]].concat(otros)), ok: q[pr[1]], ayuda: 'ARRIBA ESTÁ EL NOMBRE, DESPUÉS QUÉ HIZO Y DESPUÉS EL AÑO.', bien: '¡SÍ! LA PLACA LO DICE.' }; });
+  } };
+
+  // ============ INSTITUCIONES QUE CUIDAN A LAS PERSONAS (Sociales 1, misión 4): centro de salud, quién nos atiende, biblioteca, club, objetos de cada institución, respeto y cooperar ============
+  var MOTS = [['VACUNARNOS', '💉', 'NOS PONEN UNA VACUNA QUE NOS PROTEGE DE ALGUNAS ENFERMEDADES'], ['HACERNOS UN CONTROL', '📏', 'NOS PESAN, NOS MIDEN Y VEN QUE ESTEMOS CRECIENDO BIEN'], ['CURARNOS', '🤒', 'CUANDO ESTAMOS ENFERMOS O NOS LASTIMAMOS, NOS REVISAN Y NOS CURAN']];
+  function salitaD(k) { var s = rc(0, 0, 380, 200, '#E3F2FD') + rc(0, 170, 380, 30, '#BDBDBD') + rc(90, 50, 200, 120, '#fff', C.osc, 3) + rc(90, 30, 200, 26, '#E53935', C.osc, 3) + tx(190, 49, 'CENTRO DE SALUD', { a: 'middle', s: 13, w: 900, c: '#fff' }) + rc(170, 115, 40, 55, '#90CAF9', C.osc, 2) + '<path d="M180,80 h20 M190,70 v20" stroke="#E53935" stroke-width="6"/>';
+    if (k != null && k >= 0) s += em(60, 140, '👩', 40) + em(320, 120, MOTS[k][1], 40);
+    return S(380, 200, s); }
+  M.centro_salud = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('m', 'Vamos para', MOTS.map(function (m, i) { return [i, m[0]]; }), 0), function (o) { var k = +(o.m || 0), m = MOTS[k] || MOTS[0];
+      return [{ vis: salitaD(-1), txt: 'EL <b>CENTRO DE SALUD</b> Y EL <b>HOSPITAL</b> SON INSTITUCIONES QUE CUIDAN NUESTRA SALUD.' },
+        { vis: salitaD(k), txt: 'HOY VAMOS PARA <b>' + m[0] + '</b>.' },
+        { vis: salitaD(k) + card(m[1] + ' ' + m[2]), txt: m[2] + '.' },
+        { vis: fila(MOTS.map(function (x, j) { return ficha(x[1], x[0], j === k ? 'on' : ''); }).join('')), txt: 'VAMOS AL CENTRO DE SALUD AUNQUE NO ESTEMOS ENFERMOS: TAMBIÉN PARA VACUNARNOS Y HACERNOS CONTROLES.' }]; });
+  } };
+  var CASOSM = [['TE TOCA LA VACUNA DE PRIMER GRADO', 0], ['VAS A VER SI CRECISTE BIEN', 1], ['TENÉS FIEBRE Y TOS', 2], ['TE CAÍSTE Y TE LASTIMASTE LA RODILLA', 2], ['TE VAN A PESAR Y MEDIR', 1]];
+  M.centro_salud_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var c = CASOSM[N.rot(CASOSM.length, u)]; return { cons: c[0] + '. ¿PARA QUÉ VAS AL CENTRO DE SALUD?', html: '<div class="md-emo">🏥</div>', ops: MOTS.map(function (m) { return m[1] + ' ' + m[0]; }), ok: MOTS[c[1]][1] + ' ' + MOTS[c[1]][0], ayuda: 'VACUNA, CONTROL O CURARTE: ¿CUÁL DE LOS TRES ES?', bien: '¡SÍ! PARA ' + MOTS[c[1]][0] + '.' }; });
+  } };
+
+  // quiénes nos atienden
+  var SALT = [['LA MÉDICA', '👩‍⚕️', 'NOS REVISA, ESCUCHA EL PECHO Y DICE QUÉ REMEDIO TOMAR', '🩺', ['TENÉS FIEBRE Y TOS', 'TE DUELE LA PANZA']], ['EL ENFERMERO', '👨‍⚕️', 'NOS PONE LAS VACUNAS Y NOS CURA LAS HERIDAS', '💉', ['TE TOCA UNA VACUNA', 'TE TIENEN QUE CURAR UNA HERIDA']], ['LA DENTISTA', '🦷', 'CUIDA LOS DIENTES Y ARREGLA LAS MUELAS', '🪥', ['TE DUELE UNA MUELA', 'TENÉS UN DIENTE PICADO']]];
+  M.salud_trab = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('t', 'Trabaja', SALT.map(function (t, i) { return [i, t[0].replace(/^(LA|EL) /, '')]; }), 0), function (o) { var t = SALT[+(o.t || 0)] || SALT[0];
+      return [{ vis: '<div class="md-emo">' + t[1] + '</div><p class="md-big">' + t[0] + '</p>', txt: 'EN EL CENTRO DE SALUD TRABAJA ' + t[0] + '.' },
+        { vis: '<div class="md-emo">' + t[1] + ' ' + t[3] + '</div>' + card(t[2]), txt: '¿QUÉ HACE? ' + t[2] + '.' },
+        { vis: '<div class="md-emo">' + t[1] + '</div>' + card('🙋 ' + t[4].join(' · ')), txt: 'VAMOS A VERL' + (t[0].indexOf('LA') === 0 ? 'A' : 'O') + ' SI ' + t[4][0] + '.' },
+        { vis: fila(SALT.map(function (x) { return ficha(x[1], x[0].replace(/^(LA|EL) /, ''), x === t ? 'on' : ''); }).join('')), txt: 'CADA UNO NOS CUIDA DE UNA MANERA DISTINTA. TODOS TRABAJAN PARA QUE ESTEMOS SANOS.' }]; });
+  } };
+  M.salud_trab_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, L = []; SALT.forEach(function (t) { t[4].forEach(function (c) { L.push([c, t]); }); });
+    elegir(el, api, function () { var c = L[N.rot(L.length, u)]; return { cons: c[0].replace(/^TE /, 'A SOFI LE ').replace(/^TENÉS /, 'SOFI TIENE ').replace('LE TOCA', 'LE TOCA') + '. ¿QUIÉN LA AYUDA?', html: '<div class="md-emo">👧</div>', ops: SALT.map(function (t) { return t[1] + ' ' + t[0]; }), ok: c[1][1] + ' ' + c[1][0], ayuda: 'PENSÁ QUÉ HACE CADA UNO: REVISAR, VACUNAR O CUIDAR LOS DIENTES.', bien: '¡SÍ! ' + c[1][0] + '.' }; });
+  } };
+
+  // la biblioteca: el préstamo de un libro
+  var PREST = [['📚', 'ELIJO UN LIBRO DE LOS ESTANTES'], ['📝', 'LA BIBLIOTECARIA ANOTA MI NOMBRE Y EL LIBRO'], ['🏠', 'ME LO LLEVO A CASA Y LO LEO'], ['🤲', 'LO CUIDO: NO LO RAYO NI LO MOJO'], ['🔙', 'LO DEVUELVO EL DÍA QUE QUEDAMOS'], ['👧', 'AHORA OTRO CHICO LO PUEDE LEER']];
+  M.biblioteca_presta = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🏛️📚</div>', txt: 'LA <b>BIBLIOTECA</b> GUARDA MUCHOS LIBROS Y LOS <b>PRESTA</b>. ASÍ FUNCIONA UN PRÉSTAMO:' }];
+      PREST.forEach(function (q, k) { P.push({ vis: fila(PREST.slice(0, k + 1).map(function (x, j) { return ficha(x[0], String(j + 1), j === k ? 'on' : ''); }).join('')) + card(q[0] + ' ' + q[1]), txt: (k + 1) + '. ' + q[1] + '.' }); });
+      return P; });
+  } };
+  M.biblioteca_presta_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    ordenar(el, api, function () { var i = Math.floor(Math.random() * 3); return { cons: 'ORDENÁ CÓMO SE PIDE UN LIBRO PRESTADO: TOCÁ LOS PASOS EN ORDEN.', html: '<div class="md-emo">📚</div>', items: PREST.slice(i, i + 4).map(function (x) { return x[0] + ' ' + x[1]; }), bien: '¡MUY BIEN! ASÍ LOS LIBROS SON DE TODOS.' }; });
+  } };
+
+  // el club del barrio
+  var CLUBA = [['NATACIÓN', '🏊', 'EN LA PILETA'], ['FÚTBOL', '⚽', 'EN LA CANCHA'], ['BÁSQUET', '🏀', 'EN EL GIMNASIO'], ['PATÍN', '⛸️', 'EN LA PISTA'], ['GIMNASIA', '🤸', 'EN EL SALÓN']];
+  var BIBC = [['LEER UN CUENTO', 0], ['PEDIR UN LIBRO PRESTADO', 0], ['ESCUCHAR UNA LECTURA EN VOZ ALTA', 0], ['BUSCAR UN LIBRO DE ANIMALES', 0], ['NADAR EN LA PILETA', 1], ['JUGAR UN PARTIDO DE FÚTBOL', 1], ['IR A PATÍN', 1], ['ENTRENAR CON EL EQUIPO', 1]];
+  M.club_barrio = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('a', 'Deporte', CLUBA.map(function (a, i) { return [i, a[0]]; }), 0), function (o) { var a = CLUBA[+(o.a || 0)] || CLUBA[0];
+      return [{ vis: '<div class="md-emo">🏟️</div><p class="md-big">EL CLUB DEL BARRIO</p>', txt: 'EL <b>CLUB</b> ES UNA INSTITUCIÓN DEL BARRIO DONDE HACEMOS DEPORTE.' },
+        { vis: '<div class="md-emo">' + a[1] + '</div>' + card(a[0] + ' · ' + a[2]), txt: 'EN EL CLUB HACEMOS <b>' + a[0] + '</b> ' + a[2] + '.' },
+        { vis: '<div class="md-emo">' + a[1] + '🧒👧🧑</div>' + card('🤝 NOS ENCONTRAMOS Y HACEMOS AMIGOS'), txt: 'ADEMÁS, EN EL CLUB NOS <b>ENCONTRAMOS</b> CON OTROS CHICOS Y VECINOS.' },
+        { vis: fila(CLUBA.map(function (x) { return ficha(x[1], x[0], x === a ? 'on' : ''); }).join('')), txt: 'HAY MUCHOS DEPORTES PARA ELEGIR. EN EL CLUB TAMBIÉN HAY PROFES QUE NOS ENSEÑAN.' }]; });
+  } };
+  M.club_barrio_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(BIBC.filter(function (x) { return !x[1]; })).slice(0, 3).concat(mezclar(BIBC.filter(function (x) { return x[1]; })).slice(0, 3)); return { tit: '¿LO HACEMOS EN LA BIBLIOTECA O EN EL CLUB?', cajas: ['📚 BIBLIOTECA', '🏟️ CLUB'], items: mezclar(it).map(function (x, i) { return { v: 'b' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+
+  // cada institución y sus objetos de trabajo
+  var IOBJ = [['🏫 ESCUELA', 'ENSEÑAR', ['🧑‍🏫 PIZARRÓN', '✏️ LÁPICES', '📒 CUADERNOS']], ['🏥 HOSPITAL', 'CURAR', ['🩺 ESTETOSCOPIO', '💉 JERINGA', '🩹 CURITAS']], ['🚒 BOMBEROS', 'APAGAR INCENDIOS', ['🧯 MATAFUEGO', '🪖 CASCO', '🚿 MANGUERA']], ['📚 BIBLIOTECA', 'PRESTAR LIBROS', ['📖 LIBROS', '🗂️ FICHAS DE PRÉSTAMO', '🪜 ESTANTES']]];
+  M.inst_trabajo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('i', 'Institución', IOBJ.map(function (q, i) { return [i, q[0].replace(/^\S+ /, '')]; }), 2), function (o) { var q = IOBJ[+(o.i || 0)] || IOBJ[2];
+      return [{ vis: '<div class="md-emo">' + q[0].split(' ')[0] + '</div><p class="md-big">' + q[0].replace(/^\S+ /, '') + '</p>', txt: 'CADA INSTITUCIÓN TIENE SU <b>TRABAJO</b>. MIRAMOS ' + (q[0].indexOf('BOMBEROS') > 0 ? 'EL CUARTEL DE BOMBEROS' : (q[0].indexOf('HOSPITAL') > 0 ? 'EL ' : 'LA ') + q[0].replace(/^\S+ /, '')) + '.' },
+        { vis: '<div class="md-emo">' + q[0].split(' ')[0] + '</div>' + card('🛠️ SU TRABAJO: ' + q[1]), txt: 'SU TRABAJO ES <b>' + q[1] + '</b>.' },
+        { vis: fila(q[2].map(function (x) { var e = x.split(' '); return ficha(e[0], e.slice(1).join(' ')); }).join('')), txt: 'PARA HACERLO USAN OBJETOS: ' + q[2].map(function (x) { return x.replace(/^\S+ /, ''); }).join(', ') + '.' },
+        { vis: fila(IOBJ.map(function (x) { return ficha(x[0].split(' ')[0], x[1], x === q ? 'on' : ''); }).join('')), txt: 'ENSEÑAR, CURAR, APAGAR INCENDIOS, PRESTAR LIBROS: CADA UNA AYUDA A TODOS DE UNA FORMA DISTINTA.' }]; });
+  } };
+  M.inst_trabajo_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var ts = mezclar(IOBJ.slice()).slice(0, 2), it = []; ts.forEach(function (t, c) { t[2].forEach(function (x) { it.push([x, c]); }); });
+      return { tit: '¿EN QUÉ INSTITUCIÓN SE USA?', cajas: ts.map(function (t) { return t[0]; }), items: mezclar(it).map(function (x, i) { return { v: 'o' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+
+  // respeto
+  var RESP = [['ESCUCHA CUANDO OTRO HABLA', 0], ['ESPERA SU TURNO PARA JUGAR', 0], ['DICE «POR FAVOR» Y «GRACIAS»', 0], ['ACEPTA QUE SU AMIGA PIENSE DISTINTO', 0], ['SE BURLA DE UN COMPAÑERO', 1], ['INTERRUMPE A LA MAESTRA TODO EL TIEMPO', 1], ['EMPUJA PARA PASAR PRIMERO EN LA FILA', 1], ['SE RÍE CUANDO ALGUIEN SE EQUIVOCA', 1]];
+  var RCASO = [['SOFI Y TOMI QUIEREN JUGAR CON LA MISMA PELOTA', 'TOMI SE LA SACA DE LAS MANOS', 'TOMI ESPERA SU TURNO'], ['ANA CUENTA QUE LE GUSTA OTRO EQUIPO DE FÚTBOL', 'LUCAS SE BURLA DE ELLA', 'LUCAS LA ESCUCHA AUNQUE PIENSE DISTINTO'], ['EMA LEE EN VOZ ALTA Y SE EQUIVOCA', 'JUAN SE RÍE DE ELLA', 'JUAN ESPERA Y LA AYUDA']];
+  M.respeto = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('c', 'Situación', [[0, 'LA PELOTA'], [1, 'EL EQUIPO'], [2, 'LA LECTURA']], 0), function (o) { var c = RCASO[+(o.c || 0)] || RCASO[0];
+      return [{ vis: '<div class="md-emo">🧒👧</div>' + card(c[0]), txt: 'PASA ALGO: ' + c[0] + '.' },
+        { vis: '<div class="md-emo">😢</div>' + card('❌ ' + c[1], 'mal'), txt: 'SI ' + c[1] + ', EL OTRO SE SIENTE MAL: ESO <b>NO ES RESPETAR</b>.' },
+        { vis: '<div class="md-emo">😊</div>' + card('✅ ' + c[2]), txt: 'EN CAMBIO, SI ' + c[2] + ', LO TRATA BIEN: ESO ES <b>RESPETAR</b>.' },
+        { vis: card('💚 RESPETAR ES TRATAR BIEN A LOS DEMÁS, AUNQUE PIENSEN DISTINTO'), txt: 'RESPETAMOS CUANDO ESCUCHAMOS, ESPERAMOS EL TURNO Y NO NOS BURLAMOS.' }]; });
+  } };
+  M.respeto_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(RESP.filter(function (x) { return !x[1]; })).slice(0, 3).concat(mezclar(RESP.filter(function (x) { return x[1]; })).slice(0, 3)); return { tit: '¿RESPETA O NO RESPETA?', cajas: ['✅ RESPETA', '❌ NO RESPETA'], items: mezclar(it).map(function (x, i) { return { v: 'r' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+
+  // cooperar: entre todos sale mejor y más rápido
+  var COOP = [['ORDENAR EL AULA', '🧹', 'LOS LIBROS, LOS LÁPICES Y LAS SILLAS'], ['ARMAR UN MURAL', '🎨', 'EL FONDO, LOS DIBUJOS Y LAS LETRAS'], ['PREPARAR LA MERIENDA', '🥪', 'LOS VASOS, EL PAN Y LAS SERVILLETAS']];
+  function relojes(n, tot) { return '<div class="md-emo">' + new Array(n + 1).join('🧒') + '</div>' + card('⏱️ ' + Math.round(tot / n) + ' MINUTOS'); }
+  M.cooperar = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('c', 'Tarea', COOP.map(function (c, i) { return [i, c[0]]; }), 0), function (o) { var c = COOP[+(o.c || 0)] || COOP[0];
+      return [{ vis: '<div class="md-emo">' + c[1] + '</div><p class="md-big">' + c[0] + '</p>', txt: 'HAY QUE ' + c[0] + ': ' + c[2] + '.' },
+        { vis: relojes(1, 30), txt: 'SI LO HACE UNA SOLA PERSONA, TARDA MUCHO Y TERMINA CANSADA.' },
+        { vis: relojes(3, 30), txt: 'SI NOS AYUDAMOS ENTRE TRES, CADA UNO HACE UNA PARTE Y TERMINAMOS MÁS RÁPIDO.' },
+        { vis: relojes(3, 30) + card('🤝 COOPERAR: AYUDARNOS ENTRE TODOS PARA LOGRAR ALGO'), txt: 'ESO ES <b>COOPERAR</b>: CUANDO COOPERAMOS, LAS COSAS SALEN MEJOR Y MÁS RÁPIDO.' }]; });
+  } };
+  var COOPX = [['SOFI LE PRESTA SU LÁPIZ A UN COMPAÑERO', 1], ['TOMI AYUDA A LEVANTAR LAS SILLAS', 1], ['ENTRE TODOS JUNTAN LOS PAPELES DEL PATIO', 1], ['ANA NO QUIERE AYUDAR A ARMAR EL MURAL', 0], ['LUCAS SE QUEDA CON TODOS LOS COLORES', 0], ['JUAN DEJA QUE LOS DEMÁS ORDENEN SOLOS', 0]];
+  M.cooperar_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var c = COOPX[N.rot(COOPX.length, u)]; return { cons: c[0] + '. ¿COOPERA?', html: '<div class="md-emo">🤝</div>', ops: ['SÍ, COOPERA', 'NO COOPERA'], ok: c[1] ? 'SÍ, COOPERA' : 'NO COOPERA', ayuda: 'COOPERAR ES AYUDAR A LOS DEMÁS PARA LOGRAR ALGO JUNTOS.', bien: c[1] ? '¡SÍ! AYUDA A LOS DEMÁS.' : '¡SÍ! NO ESTÁ AYUDANDO.' }; });
   } };
 
   var DIAS = ['LUNES', 'MARTES', 'MIÉRCOLES', 'JUEVES', 'VIERNES', 'SÁBADO', 'DOMINGO'];
