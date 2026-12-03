@@ -1,11 +1,1869 @@
 {
  "subject_id": "a29bde14-2609-4d6f-b3c6-2562ea53f6bc",
  "tema": 3,
- "practica": "Práctica general: Quiroga y sus cuentos",
- "examen_titulo": "Nivel jefe: Quiroga y sus cuentos",
- "niveles": {},
- "act": {},
- "examen": [],
+ "practica": "Actividades generales",
+ "examen_titulo": "Nivel jefe: el cuento realista",
+ "niveles": {
+  "1": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Qué es el realismo",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Tres maneras de contar",
+          "cols": [
+           "Género",
+           "Qué mundo muestra",
+           "Qué busca en el lector"
+          ],
+          "filas": [
+           [
+            "Realista",
+            "un mundo como el nuestro, sin nada imposible",
+            "que crea que eso podría pasar"
+           ],
+           [
+            "Gótico",
+            "lugares sombríos y amenazas a veces sobrenaturales",
+            "miedo"
+           ],
+           [
+            "Fantástico",
+            "un hecho imposible dentro de lo cotidiano",
+            "duda: ¿cómo es posible?"
+           ]
+          ],
+          "cierre": "En el realismo, todo lo que ocurre podría ocurrir de verdad."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿El fragmento es realista o no?",
+        "items": [
+         [
+          "Un peón se corta con el machete mientras limpia el monte.",
+          0
+         ],
+         [
+          "Una mujer descubre que su sombra camina sola.",
+          1
+         ],
+         [
+          "Un chico pierde el último colectivo y vuelve caminando bajo la lluvia.",
+          0
+         ],
+         [
+          "Un retrato envejece en lugar de su dueño.",
+          1
+         ],
+         [
+          "Una familia pierde la cosecha por una sequía.",
+          0
+         ],
+         [
+          "Un río habla y le pide al pescador que se vaya.",
+          1
+         ]
+        ],
+        "cajas": [
+         "Realista",
+         "No realista"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Cuento realista",
+        "texto": "El cuento realista narra hechos que podrían ocurrir en el mundo real, con personajes, lugares y conflictos que el lector reconoce como posibles."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "No aparece nada sobrenatural ni inexplicable: la tensión nace de situaciones de la vida, como un accidente, la pobreza, la enfermedad o la naturaleza. El realismo quiere que el lector acepte la historia como algo que pudo pasar, y por eso cuida que cada hecho tenga una causa lógica dentro del relato."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Nada imposible: todo tiene explicación natural.",
+         "Personajes y lugares reconocibles.",
+         "Los hechos se encadenan con causas lógicas."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Los detalles que hacen real",
+      "ejemplo": {
+       "motor": "clases",
+       "p": {
+        "items": [
+         {
+          "nombre": "Fragmento 1",
+          "texto": "El {{hachero|oficio}} cruzó el {{Paraná|lugar real}} en {{canoa|objeto}} {{a eso de las cuatro|tiempo preciso}}, con el {{machete|objeto}} atado a la cintura."
+         },
+         {
+          "nombre": "Fragmento 2",
+          "texto": "En el {{obraje|lugar real}}, los {{mensús|oficio}} cobraban en {{vales para la proveeduría|objeto}} y {{trabajaban de sol a sol|tiempo preciso}}."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "marcar_x",
+       "p": {
+        "consigna": "Tocá los detalles que le dan realidad al relato.",
+        "items": [
+         {
+          "texto": "[[El peón ató la canoa al tronco de un timbó|1]] y [[sintió que el mundo entero lo miraba|0]]."
+         },
+         {
+          "texto": "[[Llevaba dos días sin cobrar la quincena del aserradero|1]] y [[el destino lo había elegido para sufrir|0]]."
+         },
+         {
+          "texto": "[[El sol del verano rajaba la tierra colorada del camino|1]] y [[todo era un sueño extraño|0]]."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Precisión",
+        "texto": "El realismo construye la sensación de verdad con detalles precisos: nombres de lugares reales, oficios, herramientas, horarios y maneras de hablar de una región."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Cuantos más datos concretos aparecen, más fácil es para el lector imaginar la escena como algo que existe. Por eso los cuentos de Quiroga nombran el río Paraná, la tierra colorada de Misiones, los obrajes y los oficios del monte. El detalle no adorna: sostiene la credibilidad de lo que se cuenta."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Lugares reales: el Paraná, Misiones.",
+         "Oficios y objetos: hachero, machete, canoa.",
+         "Un detalle preciso vale más que un adjetivo vago."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Quiroga y el cuento breve",
+      "ejemplo": {
+       "motor": "formato",
+       "p": {
+        "items": [
+         {
+          "tipo": "un cuento breve al estilo de Quiroga",
+          "partes": [
+           [
+            "Comienzo directo",
+            "El hombre pisó algo blando y sintió la mordedura en el pie.",
+            "",
+            "Sin presentación larga: el conflicto empieza en la primera línea."
+           ],
+           [
+            "Una sola línea de acción",
+            "Sube a la canoa y baja por el río buscando ayuda.",
+            "",
+            "Nada sobra: todo empuja hacia el final."
+           ],
+           [
+            "Intensidad",
+            "El dolor, el calor y la distancia crecen sin pausa.",
+            "",
+            "La tensión no afloja en ningún momento."
+           ],
+           [
+            "Final contundente",
+            "Una última línea breve cierra todo de golpe.",
+            "",
+            "El final ya estaba decidido desde el principio."
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí qué comienzo es más propio del cuento breve de Quiroga.",
+        "items": [
+         {
+          "cons": "Un cuento sobre un accidente en el monte",
+          "ops": [
+           "El machete se le escapó de la mano y se clavó en la tierra, a un palmo de su pie.",
+           "Era una vez un hombre que vivía en el monte y tenía muchos recuerdos de su infancia.",
+           "Antes de contar lo que pasó, conviene describir el país, su historia y su clima."
+          ],
+          "ayuda": "Quiroga empieza en el conflicto."
+         },
+         {
+          "cons": "Un cuento sobre una creciente del río",
+          "ops": [
+           "Cuando se despertó, el agua ya golpeaba las patas de la cama.",
+           "El río Paraná es uno de los más largos de América del Sur.",
+           "Había una vez un pueblo muy lindo al lado de un río."
+          ],
+          "ayuda": "El comienzo va directo a la acción."
+         },
+         {
+          "cons": "Un cuento sobre una picadura de víbora",
+          "ops": [
+           "Sintió el pinchazo en el tobillo y vio alejarse a la yarará.",
+           "Las víboras son animales que viven en muchos lugares.",
+           "Este cuento es triste y tiene un final malo."
+          ],
+          "ayuda": "Empieza en el hecho que desata todo."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Efecto único",
+        "texto": "Horacio Quiroga pensaba el cuento como una historia breve e intensa, en la que cada palabra empuja hacia un final que el autor tiene decidido desde el principio."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Para él, un buen cuento no se demora en presentaciones ni en episodios que no sirven: empieza cerca del conflicto, sigue una sola línea de acción y mantiene la tensión hasta la última línea. Lo dejó escrito en sus consejos para escribir cuentos. Ese modo de contar se suma al realismo y explica por qué sus relatos golpean tanto."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Comienzo directo, en el conflicto.",
+         "Nada sobra: una sola línea de acción.",
+         "El final está pensado desde el principio."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Cuento realista",
+      "definicion": "Narra hechos que podrían ocurrir en el mundo real, sin nada sobrenatural ni imposible.",
+      "ejemplo": "un peón se corta con el machete en el monte"
+     },
+     {
+      "concepto": "Causas lógicas",
+      "definicion": "En el realismo cada hecho tiene una explicación natural que el lector puede reconstruir.",
+      "ejemplo": "la sequía arruina la cosecha"
+     },
+     {
+      "concepto": "Detalle preciso",
+      "definicion": "Los nombres de lugares reales, oficios y objetos concretos sostienen la sensación de verdad.",
+      "ejemplo": "el hachero cruzó el Paraná en canoa"
+     },
+     {
+      "concepto": "Efecto único",
+      "definicion": "Quiroga pensaba el cuento como un relato breve e intenso que avanza sin desvíos hacia su final.",
+      "ejemplo": "comienza con la mordedura de la víbora"
+     },
+     {
+      "concepto": "Comienzo directo",
+      "definicion": "El cuento breve empieza cerca del conflicto, sin presentaciones largas que demoren la acción.",
+      "ejemplo": "«Sintió el pinchazo en el tobillo»"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Qué diferencia al cuento realista del gótico y del fantástico? Explicalo con un ejemplo de cada uno.",
+    "¿Qué quería lograr Quiroga con el cuento breve? Nombrá tres rasgos de su manera de contar.",
+    "«Al amanecer, el hachero ató la canoa al timbó, cargó el machete y subió por la picada hacia el obraje. El sol del verano ya calentaba la tierra colorada.»\n\n¿Qué detalles hacen que este fragmento parezca real? Explicá qué aporta cada uno a la sensación de verdad.",
+    "Escribí un texto de seis o siete oraciones que explique qué es el cuento realista y por qué los detalles precisos son tan importantes en él. Usá como ejemplo el fragmento del hachero."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "recordar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "inferir",
+    "escritura"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "El realista muestra hechos posibles (una sequía arruina la cosecha); el gótico, amenazas en lugares sombríos (un castillo con un fantasma); el fantástico, algo imposible en lo cotidiano (un reloj que atrasa el tiempo).",
+     "Quería un relato breve e intenso, con efecto único: comienzo directo en el conflicto, una sola línea de acción sin desvíos y un final pensado desde el principio.",
+     "El amanecer (hora precisa), el timbó y la picada (lugar concreto del monte), el machete y la canoa (objetos del oficio), el obraje y la tierra colorada (Misiones real). Todos permiten imaginar la escena como algo que existe.",
+     "Ejemplo posible: «El cuento realista narra hechos que podrían pasar en el mundo real. Para que el lector lo crea, usa detalles precisos…». Revisá: ¿definiste el cuento realista? ¿Explicaste para qué sirven los detalles? ¿Usaste ejemplos del fragmento?"
+    ]
+   }
+  },
+  "2": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "El personaje realista",
+      "ejemplo": {
+       "motor": "personaje",
+       "p": {
+        "items": [
+         {
+          "nombre": "Un hachero del monte",
+          "inicio": "Un trabajador común de Misiones, como los de los cuentos de Quiroga.",
+          "antes": {
+           "f": [
+            "manos curtidas",
+            "piel quemada por el sol"
+           ],
+           "p": [
+            "confiado",
+            "acostumbrado al peligro",
+            "orgulloso de su trabajo"
+           ]
+          },
+          "despues": {
+           "f": [
+            "herido",
+            "agotado"
+           ],
+           "p": [
+            "solo",
+            "consciente de su error"
+           ]
+          },
+          "cierre": "No es un héroe: es una persona común frente a algo más grande que él.",
+          "porque": "El exceso de confianza en lo que hace todos los días es lo que lo pone en peligro."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada personaje con lo que lo vuelve realista.",
+        "items": [
+         {
+          "pares": [
+           [
+            "Un peón de un obraje",
+            "trabaja y cobra como los trabajadores de la época"
+           ],
+           [
+            "Una madre de colonos",
+            "se preocupa por sus hijos y por la cosecha"
+           ],
+           [
+            "Un hachero con años de oficio",
+            "confía de más en lo que sabe hacer"
+           ],
+           [
+            "Un chico que vive junto al río",
+            "conoce el agua pero no sus crecidas"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Personaje realista",
+        "texto": "El personaje realista es una persona común, con un oficio, una vida cotidiana y reacciones que el lector reconoce como humanas y posibles."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "No tiene poderes ni virtudes extraordinarias: se equivoca, tiene miedo, se cansa y confía de más. Sus rasgos psicológicos explican lo que hace, y por eso sus decisiones resultan creíbles. En los cuentos de Quiroga suelen ser trabajadores del monte, colonos o peones, gente que conoce su medio pero que no puede dominarlo del todo."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Persona común, con oficio y vida cotidiana.",
+         "Sus rasgos explican sus decisiones.",
+         "Conoce su medio, pero no lo domina."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Los tipos de conflicto",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Con qué choca el personaje",
+          "cols": [
+           "Conflicto",
+           "Qué enfrenta",
+           "Ejemplo"
+          ],
+          "filas": [
+           [
+            "Con la naturaleza",
+            "una fuerza que no puede controlar",
+            "una víbora, una crecida, el sol"
+           ],
+           [
+            "Con otros",
+            "personas con intereses opuestos",
+            "un patrón que no le paga"
+           ],
+           [
+            "Consigo mismo",
+            "sus miedos, su orgullo o su error",
+            "no quiere aceptar que está herido"
+           ]
+          ],
+          "cierre": "En el realismo de Quiroga, el conflicto con la naturaleza es el más frecuente."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿Con qué choca el personaje?",
+        "items": [
+         [
+          "La creciente se lleva el rancho de la familia.",
+          0
+         ],
+         [
+          "El capataz le niega el pago de la quincena.",
+          1
+         ],
+         [
+          "No quiere admitir que el dolor es grave.",
+          2
+         ],
+         [
+          "El sol de la siesta lo deja sin fuerzas en mitad del camino.",
+          0
+         ],
+         [
+          "Dos vecinos se pelean por un pedazo de tierra.",
+          1
+         ],
+         [
+          "Le da vergüenza pedir ayuda a su hermano.",
+          2
+         ]
+        ],
+        "cajas": [
+         "Con la naturaleza",
+         "Con otros",
+         "Consigo mismo"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Conflicto",
+        "texto": "El conflicto es el problema central que enfrenta el personaje, la fuerza que se le opone y que pone en marcha toda la historia."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Puede venir de la naturaleza, de otras personas o del propio personaje, y muchas veces se combinan. En el cuento realista el conflicto es verosímil: no hay monstruos ni fuerzas mágicas, sino un río que crece, una enfermedad o un patrón injusto. Identificar con qué choca el personaje ayuda a entender el sentido del cuento."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Naturaleza: la víbora, el río, el sol.",
+         "Otros: un patrón, un vecino.",
+         "Consigo mismo: el orgullo, el miedo, la negación."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "El descuido que desencadena",
+      "ejemplo": {
+       "motor": "conectores",
+       "p": {
+        "items": [
+         {
+          "relacion": "consecuencia",
+          "a": "El hombre caminó sin mirar el suelo entre las hojas secas",
+          "b": "pisó una yarará",
+          "ok": [
+           "y por eso",
+           "entonces"
+          ],
+          "mal": [
+           "sin embargo",
+           "aunque"
+          ],
+          "porque_mal": "Con «sin embargo» parece que una cosa se opone a la otra, y en realidad una provoca la otra."
+         },
+         {
+          "relacion": "causa",
+          "a": "El machete se le resbaló de la mano",
+          "b": "tenía las palmas mojadas por la lluvia",
+          "ok": [
+           "porque",
+           "ya que"
+          ],
+          "mal": [
+           "pero",
+           "o"
+          ],
+          "porque_mal": "Con «pero» desaparece la causa: el lector no entiende por qué pasó."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená la cadena de hechos que lleva a la tragedia.",
+        "items": [
+         {
+          "lista": [
+           "El hachero se confía y salta el alambrado sin mirar",
+           "Se le resbala el machete",
+           "Cae sobre la hoja",
+           "Queda herido, solo, lejos de la casa"
+          ]
+         },
+         {
+          "lista": [
+           "Un peón decide cruzar el río aunque está crecido",
+           "La corriente arrastra la canoa",
+           "Pierde el remo contra unas piedras",
+           "Queda a la deriva sin poder volver"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Encadenamiento causal",
+        "texto": "En el cuento realista los hechos se encadenan por causa y consecuencia: un descuido mínimo provoca un efecto que ya no se puede detener."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La tragedia no llega por azar mágico ni por un castigo del destino, sino por una cadena lógica que el lector puede seguir paso a paso. Por eso conviene leer buscando el primer eslabón: casi siempre es una acción cotidiana hecha con exceso de confianza, como cruzar un alambrado o pisar sin mirar."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Un descuido cotidiano abre la cadena.",
+         "Cada hecho provoca el siguiente.",
+         "El lector puede reconstruir el porqué."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Personaje realista",
+      "definicion": "Es una persona común con oficio y reacciones humanas que el lector reconoce como posibles.",
+      "ejemplo": "un hachero confiado en su trabajo"
+     },
+     {
+      "concepto": "Conflicto",
+      "definicion": "Es el problema central que enfrenta el personaje y la fuerza que se le opone en la historia.",
+      "ejemplo": "la creciente del río contra la familia"
+     },
+     {
+      "concepto": "Tipos de conflicto",
+      "definicion": "El personaje puede chocar con la naturaleza, con otras personas o consigo mismo.",
+      "ejemplo": "un patrón injusto: conflicto con otros"
+     },
+     {
+      "concepto": "Encadenamiento causal",
+      "definicion": "Los hechos se unen por causa y consecuencia, y un descuido mínimo desata la tragedia.",
+      "ejemplo": "pisó sin mirar y lo mordió la víbora"
+     },
+     {
+      "concepto": "Exceso de confianza",
+      "definicion": "Muchos personajes de Quiroga se ponen en peligro haciendo lo que hacen todos los días.",
+      "ejemplo": "saltar el alambrado con el machete en la mano"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Qué es el conflicto de un cuento y qué tipos hay? Dalo con un ejemplo de cada uno.",
+    "¿Cómo es el personaje realista? Explicá por qué sus decisiones resultan creíbles.",
+    "A: «El peón se cortó porque el destino había decidido castigarlo.»\nB: «El peón trabajaba desde el amanecer; cansado, se le resbaló el machete y se cortó.»\n\nCompará las dos versiones. ¿Cuál es propia del realismo? Explicá cómo se encadenan los hechos en cada una.",
+    "Escribí un texto de seis o siete oraciones que explique por qué en los cuentos de Quiroga la tragedia suele empezar con un descuido cotidiano. Mencioná el exceso de confianza del personaje."
+   ],
+   "carpeta_nivel": [
+    "recordar",
+    "aplicar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "comparar",
+    "escritura"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Es el problema central que enfrenta el personaje. Puede ser con la naturaleza (una creciente), con otros (un patrón que no paga) o consigo mismo (el orgullo que le impide pedir ayuda).",
+     "Es una persona común, con oficio, que se equivoca, se cansa y confía de más. Sus decisiones son creíbles porque salen de sus rasgos y de su situación.",
+     "B es realista: el cansancio provoca el descuido y el descuido, el corte; hay una causa natural. En A el hecho se explica por el destino, algo que el realismo evita.",
+     "Ejemplo posible: «En Quiroga la tragedia nace de algo que el personaje hace todos los días: saltar un alambrado o pisar sin mirar…». Revisá: ¿mencionaste el exceso de confianza? ¿Explicaste la cadena de causas? ¿Diste un ejemplo?"
+    ]
+   }
+  },
+  "3": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "El espacio realista: el monte misionero",
+      "ejemplo": {
+       "motor": "clases",
+       "p": {
+        "items": [
+         {
+          "nombre": "El monte",
+          "texto": "El {{monte|lugar}} empezaba detrás del rancho, {{cerrado y verde|aspecto}}, y {{el calor de la siesta|clima}} aplastaba todo. {{A tres horas de canoa estaba el puerto más cercano|distancia}}."
+         },
+         {
+          "nombre": "El río",
+          "texto": "El {{Paraná|lugar}} bajaba {{color chocolate|aspecto}} después de {{una semana de lluvias|clima}}; {{la otra orilla apenas se veía|distancia}}."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "etiquetar_x",
+       "p": {
+        "consigna": "Tocá una etiqueta y después la parte del espacio que describe.",
+        "items": [
+         {
+          "texto": "[[El rancho estaba a dos leguas del obraje|Distancia]] y [[el sol del verano partía la tierra|Clima]]."
+         },
+         {
+          "texto": "[[La picada se cerraba entre tacuaras|Lugar]] y [[nadie pasaba por ahí en semanas|Distancia]]."
+         },
+         {
+          "texto": "[[El agua barrosa del río arrastraba troncos|Lugar]] mientras [[la humedad no dejaba respirar|Clima]]."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Espacio realista",
+        "texto": "El espacio realista es un lugar reconocible y concreto, descripto con precisión geográfica, climática y social, que el lector puede ubicar en el mundo real."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En Quiroga ese lugar es Misiones: el monte, el río Paraná, los obrajes y los ranchos de los colonos. El espacio no solo sitúa la historia: define qué puede pasar. La distancia hasta el puerto, el calor o la crecida del río son datos que pesan en la trama tanto como las acciones de los personajes."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Lugar real y concreto: Misiones, el Paraná.",
+         "Clima y distancia también son parte del espacio.",
+         "El espacio define qué puede pasar."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "La naturaleza indiferente",
+      "ejemplo": {
+       "motor": "versiones",
+       "p": {
+        "rotulo": "Versión",
+        "items": [
+         {
+          "nombre": "Gótica",
+          "texto": "{{El cielo se rompió en truenos|El clima reacciona a lo que pasa: naturaleza expresiva.}} justo cuando él cayó. {{El viento gemía como si llorara por él|Se humaniza el paisaje.}}.",
+          "cierre": "La naturaleza acompaña y comenta el horror."
+         },
+         {
+          "nombre": "Realista",
+          "texto": "{{El sol seguía quemando igual que todas las siestas|La naturaleza no cambia: es indiferente.}}. {{En el bananal, el viento movía las hojas como siempre|Nada se entera de lo que le pasa al hombre.}}.",
+          "cierre": "La naturaleza sigue su curso: no le importa el destino del personaje."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí si la naturaleza aparece como en el realismo o como en el gótico.",
+        "items": [
+         {
+          "cons": "«El río seguía bajando, tranquilo, mientras él se desangraba en la canoa».",
+          "ops": [
+           "Realista: la naturaleza es indiferente",
+           "Gótica: la naturaleza reacciona",
+           "Fantástica: el río tiene poderes"
+          ],
+          "ayuda": "El río no cambia por lo que le pasa al hombre."
+         },
+         {
+          "cons": "«La luna se escondió avergonzada cuando se cometió el crimen».",
+          "ops": [
+           "Gótica: la naturaleza reacciona",
+           "Realista: la naturaleza es indiferente",
+           "Realista: dato del clima"
+          ],
+          "ayuda": "La luna se comporta como una persona."
+         },
+         {
+          "cons": "«Al mediodía el calor era el mismo de todos los días, aunque él ya no se levantaría».",
+          "ops": [
+           "Realista: la naturaleza es indiferente",
+           "Gótica: la naturaleza reacciona",
+           "Fantástica: el tiempo se detiene"
+          ],
+          "ayuda": "El mundo sigue igual: nada se entera."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Naturaleza indiferente",
+        "texto": "En el cuento realista la naturaleza no reacciona ante lo que les pasa a los personajes: sigue su curso, poderosa e indiferente, y eso vuelve más dura la tragedia."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "A diferencia del gótico, donde la tormenta acompaña el horror, en Quiroga el sol sigue quemando y el río sigue bajando mientras el personaje muere. Esa indiferencia muestra la pequeñez del ser humano frente al monte: no hay castigo ni compasión, solo leyes naturales que no se detienen por nadie."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "La naturaleza no acompaña ni castiga.",
+         "Sigue su curso mientras el personaje sufre.",
+         "Muestra la pequeñez humana frente al monte."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "El monte transforma a quien lo habita",
+      "ejemplo": {
+       "motor": "personaje",
+       "p": {
+        "items": [
+         {
+          "nombre": "Un colono recién llegado",
+          "inicio": "Alguien que llega de la ciudad a vivir al monte.",
+          "antes": {
+           "f": [
+            "ropa de ciudad",
+            "manos sin callos"
+           ],
+           "p": [
+            "entusiasta",
+            "subestima el lugar"
+           ]
+          },
+          "despues": {
+           "f": [
+            "curtido",
+            "flaco"
+           ],
+           "p": [
+            "desconfiado",
+            "atento a cada señal del clima",
+            "solitario"
+           ]
+          },
+          "cierre": "El espacio lo cambia: el monte impone sus reglas.",
+          "porque": "El aislamiento, el clima y el trabajo duro moldean el carácter de quienes viven allí."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada rasgo del espacio con lo que provoca en los personajes.",
+        "items": [
+         {
+          "pares": [
+           [
+            "El puerto queda a horas de canoa",
+            "nadie llega a tiempo para ayudar"
+           ],
+           [
+            "El sol de la siesta es implacable",
+            "el cansancio vuelve torpe al trabajador"
+           ],
+           [
+            "Las lluvias hacen crecer el río",
+            "la familia pierde la cosecha"
+           ],
+           [
+            "El obraje paga con vales",
+            "el peón queda atrapado en deudas"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Espacio y personaje",
+        "texto": "En el realismo el espacio condiciona la vida y el carácter de quienes lo habitan: el aislamiento, el clima y el trabajo moldean lo que los personajes son y lo que pueden hacer."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Por eso muchos personajes de Quiroga llegan de otro lugar y el monte los cambia, o viven atrapados por las condiciones del obraje. El espacio funciona como una fuerza más de la historia: no es simbólico, como en el gótico, sino real y concreto, con distancias, jornales y estaciones que deciden destinos."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "El aislamiento deja a los personajes sin ayuda.",
+         "El clima y el trabajo los moldean.",
+         "El espacio decide destinos de manera concreta."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Espacio realista",
+      "definicion": "Es un lugar concreto y reconocible, descripto con precisión geográfica, climática y social.",
+      "ejemplo": "el monte misionero y el río Paraná"
+     },
+     {
+      "concepto": "Clima y distancia",
+      "definicion": "También forman parte del espacio y pesan en la trama tanto como las acciones de los personajes.",
+      "ejemplo": "el puerto queda a tres horas de canoa"
+     },
+     {
+      "concepto": "Naturaleza indiferente",
+      "definicion": "La naturaleza no reacciona ante el sufrimiento del personaje: sigue su curso como siempre.",
+      "ejemplo": "el sol sigue quemando mientras él muere"
+     },
+     {
+      "concepto": "Diferencia con el gótico",
+      "definicion": "En el gótico el clima acompaña el horror; en el realismo la naturaleza no se entera.",
+      "ejemplo": "tormenta gótica / siesta realista"
+     },
+     {
+      "concepto": "Espacio y personaje",
+      "definicion": "El espacio condiciona la vida y el carácter de quienes lo habitan, y decide destinos concretos.",
+      "ejemplo": "el colono que el monte vuelve desconfiado"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Qué elementos forman el espacio realista? Explicá por qué la distancia y el clima también son parte del espacio.",
+    "¿Qué diferencia hay entre la naturaleza en el gótico y en el realismo?",
+    "«El hombre se arrastró hasta la sombra del bananal. El sol seguía quemando, igual que todas las siestas, y las hojas se movían como siempre.»\n\n¿Creés que la naturaleza «acompaña» al personaje? Opiná y fundamentá con datos del fragmento qué efecto produce esa forma de mostrarla.",
+    "Escribí un texto de seis o siete oraciones que explique cómo el monte transforma a quienes lo habitan en los cuentos de Quiroga. Usá al menos dos ejemplos (el clima, el aislamiento, el trabajo)."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "recordar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "opinar",
+    "escritura"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Un lugar real y concreto (el monte, el Paraná), con su clima, sus distancias y sus condiciones sociales. La distancia y el clima pesan en la trama: deciden si alguien llega a tiempo o si la cosecha se pierde.",
+     "En el gótico la naturaleza reacciona y acompaña el horror; en el realismo es indiferente y sigue su curso aunque el personaje sufra.",
+     "No lo acompaña: el sol y las hojas siguen igual. Esa indiferencia vuelve más dura la escena y muestra la pequeñez del ser humano frente al monte.",
+     "Ejemplo posible: «En Quiroga el monte no es un fondo: cambia a las personas. El aislamiento las vuelve desconfiadas…». Revisá: ¿explicaste la transformación? ¿Usaste dos ejemplos concretos? ¿Diferenciaste del gótico si lo mencionaste?"
+    ]
+   }
+  },
+  "4": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "El final trágico",
+      "ejemplo": {
+       "motor": "linea_tiempo",
+       "p": {
+        "items": [
+         {
+          "nombre": "Río abajo",
+          "hechos": [
+           {
+            "t": "Lo muerde una víbora y el pie se hincha",
+            "c": 1
+           },
+           {
+            "t": "Baja por el río en canoa buscando ayuda",
+            "c": 2
+           },
+           {
+            "t": "Siente alivio y recuerda a un viejo patrón",
+            "c": 3,
+            "flash": true
+           },
+           {
+            "t": "Muere en la canoa, a la deriva",
+            "c": 4
+           }
+          ],
+          "marca": "El alivio aparece justo antes del final: es engañoso.",
+          "cierre": "El lector entiende antes que el personaje que no hay salvación."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená cómo avanza un cuento realista hacia su final trágico.",
+        "items": [
+         {
+          "lista": [
+           "Un trabajador hace su tarea de siempre",
+           "Un descuido abre la cadena de hechos",
+           "Busca ayuda, pero la distancia lo vence",
+           "El final llega sin rescate ni milagro"
+          ]
+         },
+         {
+          "lista": [
+           "Una familia siembra junto al río",
+           "Las lluvias no paran durante semanas",
+           "El río crece y cubre la chacra",
+           "Pierden todo y nadie puede evitarlo"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Final trágico",
+        "texto": "El final trágico es el desenlace en el que el personaje pierde la vida o todo lo que tiene, sin rescate ni intervención extraordinaria que lo salve."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En el cuento realista de Quiroga la muerte llega por causas naturales y lógicas, como el veneno, la distancia o una caída. No hay castigo moral ni milagro: lo que ocurre es consecuencia de la cadena de hechos. A veces el relato muestra un alivio engañoso justo antes del final, y el lector intuye la verdad antes que el personaje."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Sin rescate ni milagro.",
+         "La causa del final es natural y lógica.",
+         "El alivio engañoso anticipa el golpe."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Indicios del final",
+      "ejemplo": {
+       "motor": "clases",
+       "p": {
+        "items": [
+         {
+          "nombre": "Fragmento 1",
+          "texto": "{{El pie se había hinchado hasta tensar la piel|anticipa}}. Él {{pensó que con caña se le pasaría|confianza}}. {{El puerto quedaba a cinco horas de remo|anticipa}}."
+         },
+         {
+          "nombre": "Fragmento 2",
+          "texto": "Saltó el alambrado {{como había hecho mil veces|confianza}}. {{El machete brillaba en su mano derecha|anticipa}} y {{el pasto estaba mojado|anticipa}}."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "marcar_x",
+       "p": {
+        "consigna": "Tocá los detalles que anticipan el final trágico.",
+        "items": [
+         {
+          "texto": "[[Notó que la mano ya no le respondía|1]] y [[siguió remando con la otra|0]]."
+         },
+         {
+          "texto": "[[El agua le llegaba a los tobillos dentro del rancho|1]] y [[la madre preparaba el mate|0]]."
+         },
+         {
+          "texto": "[[Sentía una sed que no se calmaba con nada|1]] y [[miró el atardecer sobre el río|0]]."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Indicio",
+        "texto": "Un indicio es un detalle del relato que anticipa el final sin decirlo, y en el realismo suele ser un dato físico o una circunstancia concreta."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En Quiroga los indicios no son señales misteriosas, sino hechos verificables: una hinchazón que crece, una distancia imposible, un piso mojado. Combinados con la confianza excesiva del personaje, preparan al lector para lo que va a pasar. Releer un cuento buscando esos detalles muestra que el final estaba anunciado desde el principio."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Datos físicos: hinchazón, sed, mano que no responde.",
+         "Circunstancias: distancia, piso mojado.",
+         "La confianza del personaje contrasta con los indicios."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Final cerrado y final abierto",
+      "ejemplo": {
+       "motor": "balanza_argumentos",
+       "p": {
+        "items": [
+         [
+          "¿El final del cuento es cerrado?",
+          [
+           [
+            "El narrador cuenta que el personaje muere",
+            "favor",
+            2
+           ],
+           [
+            "La última línea cierra la acción",
+            "favor",
+            2
+           ],
+           [
+            "No se sabe qué pasa con la familia",
+            "contra",
+            1
+           ],
+           [
+            "Queda la pregunta de por qué nadie llegó",
+            "contra",
+            1
+           ]
+          ]
+         ]
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "balanza_argumentos_x",
+       "p": {
+        "items": [
+         [
+          "¿El final del cuento es cerrado?",
+          [
+           [
+            "La crecida se lleva el rancho y el narrador lo cuenta",
+            "favor",
+            2
+           ],
+           [
+            "La familia queda a salvo en la loma",
+            "favor",
+            1
+           ],
+           [
+            "No se sabe si vuelven a sembrar",
+            "contra",
+            2
+           ],
+           [
+            "El cuento termina mirando el río que sigue subiendo",
+            "contra",
+            2
+           ]
+          ]
+         ]
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Final cerrado",
+        "texto": "Un final es cerrado cuando el conflicto se resuelve y el lector sabe qué pasó con el personaje; es abierto cuando deja preguntas importantes sin responder."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Muchos cuentos realistas de Quiroga tienen finales cerrados y contundentes: la muerte del personaje resuelve el conflicto en una última línea breve. Pero aun así pueden quedar resonancias abiertas, como la indiferencia del mundo que sigue igual. Decidir si un final es cerrado o abierto exige pesar qué se resuelve y qué queda pendiente."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Cerrado: se sabe cómo termina el conflicto.",
+         "Abierto: quedan preguntas importantes.",
+         "Muchos finales de Quiroga cierran con una línea breve."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Final trágico",
+      "definicion": "El personaje pierde la vida o todo lo que tiene, sin rescate ni intervención extraordinaria.",
+      "ejemplo": "muere en la canoa, a la deriva"
+     },
+     {
+      "concepto": "Causas naturales",
+      "definicion": "En el realismo el final llega por razones lógicas como el veneno, la distancia o una caída.",
+      "ejemplo": "el puerto quedaba a cinco horas de remo"
+     },
+     {
+      "concepto": "Alivio engañoso",
+      "definicion": "Una mejoría aparente justo antes del final hace que el lector intuya la verdad antes que el personaje.",
+      "ejemplo": "siente alivio y recuerda a un viejo patrón"
+     },
+     {
+      "concepto": "Indicio realista",
+      "definicion": "Es un dato físico o una circunstancia concreta que anticipa el final sin decirlo.",
+      "ejemplo": "la mano ya no le respondía"
+     },
+     {
+      "concepto": "Cerrado o abierto",
+      "definicion": "Un final es cerrado si se sabe cómo termina el conflicto y abierto si deja preguntas importantes.",
+      "ejemplo": "la última línea breve cierra la acción"
+     }
+    ]
+   },
+   "carpeta": [
+    "Un colono mordido por una víbora rema horas río abajo y muere antes de llegar al puerto. ¿Qué rasgos del final trágico realista aparecen en ese caso?",
+    "¿Qué es un indicio y cómo son los indicios en los cuentos de Quiroga?",
+    "1. «Siente alivio y recuerda a un viejo patrón.»\n2. «Una víbora lo muerde y el pie se hincha.»\n3. «Muere a la deriva en la canoa.»\n4. «Sube a la canoa y baja por el río buscando ayuda.»\n\nOrdená los hechos como ocurren y explicá por qué el alivio aparece justo antes del final.",
+    "Escribí un texto de seis o siete oraciones que explique si los finales de Quiroga suelen ser cerrados o abiertos. Justificá con lo que se resuelve y con lo que queda pendiente."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "recordar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "organizar",
+    "escritura"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "El personaje pierde la vida o todo lo que tiene, sin rescate ni milagro, por causas naturales y lógicas como el veneno o la distancia.",
+     "Es un detalle que anticipa el final sin decirlo. En Quiroga son datos físicos o circunstancias concretas: una hinchazón, la sed, la distancia al puerto.",
+     "Orden: 2, 4, 1, 3. El alivio es engañoso: el lector intuye que el final llega igual, y el contraste entre lo que siente el personaje y lo que sabe el lector produce el golpe.",
+     "Ejemplo posible: «Muchos finales de Quiroga son cerrados: la muerte del personaje resuelve el conflicto en una línea breve. Pero queda abierta…». Revisá: ¿tomaste posición? ¿Explicaste qué se resuelve? ¿Mencionaste qué queda pendiente?"
+    ]
+   }
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "classify",
+    "p": "[[esquema]] Ubicá cada historia según el género al que pertenece.",
+    "o": {
+     "elementos": [
+      "Un pescador pierde la red en una tormenta y vuelve sin nada",
+      "En una abadía aislada, un retrato llora sangre",
+      "Un castillo en ruinas guarda la tumba de una condesa que regresa",
+      "Una mujer recibe cartas escritas por ella misma dentro de diez años",
+      "Un chico descubre que su reloj atrasa el tiempo de todo el barrio",
+      "Una maestra rural camina dos horas para llegar a la escuela"
+     ],
+     "categorias": [
+      "Realista",
+      "Gótico",
+      "Fantástico"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Un pescador pierde la red en una tormenta y vuelve sin nada": "Realista",
+      "Un castillo en ruinas guarda la tumba de una condesa que regresa": "Gótico",
+      "Un chico descubre que su reloj atrasa el tiempo de todo el barrio": "Fantástico",
+      "Una maestra rural camina dos horas para llegar a la escuela": "Realista",
+      "En una abadía aislada, un retrato llora sangre": "Gótico",
+      "Una mujer recibe cartas escritas por ella misma dentro de diez años": "Fantástico"
+     }
+    },
+    "e": "En el realismo todo podría pasar; en el gótico la amenaza vive en lugares sombríos; en el fantástico irrumpe algo imposible en lo cotidiano.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Un compañero explicó por qué un cuento es realista. Tocá la línea que tiene el error.",
+    "o": {
+     "segmentos": [
+      "El cuento pasa en el monte misionero",
+      "El protagonista es un hachero",
+      "Al final, un espíritu del río lo salva",
+      "Por eso es un cuento realista"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "Un espíritu que salva al personaje es un hecho sobrenatural: en el realismo no hay intervenciones mágicas.",
+    "n": "error"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "¿Qué detalle aporta más realismo a «El hombre cruzó el río»?",
+    "o": [
+     "«El hombre cruzó un río mágico lleno de misterios»",
+     "«El hombre cruzó el río porque así lo quería el destino»",
+     "«El hombre cruzó un río muy lindo y muy grande que había por ahí»",
+     "«El hombre cruzó el Paraná en canoa, al amanecer, con el machete atado a la cintura»"
+    ],
+    "r": {
+     "correcta": "«El hombre cruzó el Paraná en canoa, al amanecer, con el machete atado a la cintura»"
+    },
+    "e": "Lugar real, hora precisa y objetos concretos sostienen la sensación de verdad.",
+    "n": "analizar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Ordená cómo avanza un cuento breve al estilo de Quiroga.",
+    "o": [
+     "Cierra con una última línea breve",
+     "Empieza directamente con el accidente",
+     "La tensión crece sin pausa",
+     "Sigue una sola línea de acción, sin desvíos"
+    ],
+    "r": {
+     "orden": [
+      "Empieza directamente con el accidente",
+      "Sigue una sola línea de acción, sin desvíos",
+      "La tensión crece sin pausa",
+      "Cierra con una última línea breve"
+     ]
+    },
+    "e": "Comienzo directo, acción única, intensidad y final contundente: el efecto único.",
+    "n": "aplicar"
+   }
+  ],
+  "2": [
+   {
+    "t": "matching",
+    "p": "[[memorama]] Uní cada conflicto con su tipo.",
+    "o": {
+     "izquierda": [
+      "Una víbora muerde al protagonista",
+      "El capataz no le paga la quincena",
+      "Le da vergüenza aceptar que se equivocó",
+      "El río crecido se lleva la canoa"
+     ],
+     "derecha": [
+      "con la naturaleza",
+      "con otros",
+      "consigo mismo",
+      "con la naturaleza "
+     ]
+    },
+    "r": {
+     "pares": {
+      "Una víbora muerde al protagonista": "con la naturaleza",
+      "El capataz no le paga la quincena": "con otros",
+      "Le da vergüenza aceptar que se equivocó": "consigo mismo",
+      "El río crecido se lleva la canoa": "con la naturaleza "
+     }
+    },
+    "e": "Naturaleza, otras personas o el propio personaje: de ahí viene el conflicto.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] Completá la cadena causal. El hachero salta el alambrado ___ mirar → el machete se le ___ de la mano → cae sobre la hoja y queda herido",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "sin"
+      ],
+      [
+       "resbala",
+       "escapa",
+       "cae"
+      ]
+     ]
+    },
+    "e": "Cada hecho provoca el siguiente: el descuido es el primer eslabón.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿Qué personaje es más propio del cuento realista?",
+    "o": [
+     "Ana: | un peón cansado | que confía de más en su oficio",
+     "Ciro: | un chico con poderes | que habla con los animales",
+     "Beto: | un caballero invencible | que derrota a un dragón"
+    ],
+    "r": {
+     "correcta": "Ana: | un peón cansado | que confía de más en su oficio"
+    },
+    "e": "El personaje realista es una persona común, con un oficio y reacciones humanas.",
+    "n": "analizar"
+   },
+   {
+    "t": "keywords",
+    "p": "Explicá en dos o tres oraciones por qué en el cuento realista la tragedia no se debe al destino ni a la magia.",
+    "o": {
+     "ayuda": "Escribí dos o tres oraciones."
+    },
+    "r": "Porque los hechos se encadenan por causa y consecuencia: un descuido cotidiano provoca un efecto que ya no se detiene. Todo tiene una explicación natural que el lector puede seguir.",
+    "e": "Respuesta posible: la tragedia es consecuencia lógica de un descuido.",
+    "n": "analizar"
+   }
+  ],
+  "3": [
+   {
+    "t": "classify",
+    "p": "[[esquema]] Ubicá cada descripción según cómo aparece la naturaleza.",
+    "o": {
+     "elementos": [
+      "El cielo lloró cuando él murió",
+      "El sol siguió quemando como todas las siestas",
+      "El viento gemía de pena entre los árboles",
+      "La luna se escondió avergonzada",
+      "El río bajaba tranquilo junto a la canoa",
+      "En el bananal, las hojas se movían como siempre"
+     ],
+     "categorias": [
+      "Indiferente (realista)",
+      "Expresiva (gótica)"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "El sol siguió quemando como todas las siestas": "Indiferente (realista)",
+      "El cielo lloró cuando él murió": "Expresiva (gótica)",
+      "El río bajaba tranquilo junto a la canoa": "Indiferente (realista)",
+      "El viento gemía de pena entre los árboles": "Expresiva (gótica)",
+      "En el bananal, las hojas se movían como siempre": "Indiferente (realista)",
+      "La luna se escondió avergonzada": "Expresiva (gótica)"
+     }
+    },
+    "e": "En el realismo la naturaleza sigue su curso; en el gótico reacciona como si sintiera.",
+    "n": "analizar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] Uní cada rasgo del espacio con su consecuencia en la historia.",
+    "o": {
+     "izquierda": [
+      "El puerto queda a horas de canoa",
+      "Una semana de lluvias",
+      "El sol del verano",
+      "El obraje paga con vales"
+     ],
+     "derecha": [
+      "el río crece y cubre la chacra",
+      "nadie llega a tiempo",
+      "el peón queda endeudado",
+      "el trabajador se agota"
+     ]
+    },
+    "r": {
+     "pares": {
+      "El puerto queda a horas de canoa": "nadie llega a tiempo",
+      "Una semana de lluvias": "el río crece y cubre la chacra",
+      "El sol del verano": "el trabajador se agota",
+      "El obraje paga con vales": "el peón queda endeudado"
+     }
+    },
+    "e": "En el realismo el espacio decide destinos de manera concreta.",
+    "n": "analizar"
+   },
+   {
+    "t": "true_false",
+    "p": "En los cuentos de Quiroga, el espacio solo sirve de decorado.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "El monte, el clima y las distancias condicionan lo que pasa y a quienes viven allí.",
+    "n": "error"
+   },
+   {
+    "t": "short_answer",
+    "p": "¿En qué provincia argentina transcurren muchos de los cuentos realistas de Quiroga? Escribí su nombre.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "Misiones"
+     ]
+    },
+    "e": "Quiroga vivió en Misiones y allí ubicó el monte, el río Paraná y los obrajes de sus cuentos.",
+    "n": "recordar"
+   }
+  ],
+  "4": [
+   {
+    "t": "ordering",
+    "p": "[[linea]] Ordená los hechos de un cuento como «río abajo» tal como ocurren.",
+    "o": [
+     "Siente un alivio engañoso",
+     "El pie se hincha y busca ayuda",
+     "Muere a la deriva",
+     "Lo muerde una víbora",
+     "Baja por el río en canoa"
+    ],
+    "r": {
+     "orden": [
+      "Lo muerde una víbora",
+      "El pie se hincha y busca ayuda",
+      "Baja por el río en canoa",
+      "Siente un alivio engañoso",
+      "Muere a la deriva"
+     ]
+    },
+    "e": "El alivio aparece justo antes del final y lo vuelve más duro.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Una compañera explicó el final de un cuento realista. Tocá la línea que tiene el error.",
+    "o": {
+     "segmentos": [
+      "El hombre se desangra lejos del pueblo",
+      "La distancia hace imposible la ayuda",
+      "Al final un milagro lo cura",
+      "Es un final trágico típico de Quiroga"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "En el realismo no hay milagros: el final llega por causas naturales.",
+    "n": "error"
+   },
+   {
+    "t": "multi_select",
+    "p": "Marcá los indicios que anticipan un final trágico.",
+    "o": [
+     "El puerto queda a cinco horas",
+     "El piso del rancho estaba mojado",
+     "Tenía una camisa celeste",
+     "El día era lindo",
+     "La mano ya no le responde"
+    ],
+    "r": {
+     "correctas": [
+      "La mano ya no le responde",
+      "El puerto queda a cinco horas",
+      "El piso del rancho estaba mojado"
+     ]
+    },
+    "e": "Los indicios realistas son datos físicos o circunstancias concretas que preparan el final.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "¿Por qué un alivio justo antes del final vuelve más dura la tragedia?",
+    "o": [
+     "Porque el final se vuelve alegre",
+     "Porque el personaje se salva",
+     "Porque el cuento cambia de género",
+     "Porque el lector intuye la verdad antes que el personaje"
+    ],
+    "r": {
+     "correcta": "Porque el lector intuye la verdad antes que el personaje"
+    },
+    "e": "El contraste entre lo que siente el personaje y lo que sabe el lector produce el golpe final.",
+    "n": "analizar"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] Relámpago. ¿Qué cuento es realista?",
+    "o": [
+     "Un río habla con un pescador",
+     "Un vampiro llega a la ciudad",
+     "Una familia pierde la cosecha por la sequía"
+    ],
+    "r": {
+     "correcta": "Una familia pierde la cosecha por la sequía"
+    },
+    "e": "Solo esa historia podría ocurrir en el mundo real.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:0,4,v,8;1,0,h,5;7,3,h,9;7,8,v,7;7,10,v,7]] Completá el crucigrama del cuento realista. 1) Corriente que muestra hechos que podrían ocurrir ___ 2) Paisaje de Misiones en los cuentos de Quiroga ___ 3) Problema central que enfrenta el personaje ___ 4) Detalle que anticipa el final ___ 5) Final en el que el personaje lo pierde todo ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "REALISMO",
+       "realismo"
+      ],
+      [
+       "MONTE",
+       "monte"
+      ],
+      [
+       "CONFLICTO",
+       "conflicto"
+      ],
+      [
+       "INDICIO",
+       "indicio"
+      ],
+      [
+       "TRAGICO",
+       "tragico"
+      ]
+     ]
+    },
+    "e": "Son las palabras clave de la misión.",
+    "n": "recordar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Relámpago. Uní cada concepto con su ejemplo.",
+    "o": {
+     "izquierda": [
+      "Detalle preciso",
+      "Naturaleza indiferente",
+      "Conflicto con otros",
+      "Efecto único"
+     ],
+     "derecha": [
+      "el machete atado a la cintura",
+      "el sol sigue quemando igual",
+      "el capataz no le paga",
+      "una sola línea de acción"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Detalle preciso": "el machete atado a la cintura",
+      "Naturaleza indiferente": "el sol sigue quemando igual",
+      "Conflicto con otros": "el capataz no le paga",
+      "Efecto único": "una sola línea de acción"
+     }
+    },
+    "e": "Cada concepto de la misión con un caso concreto.",
+    "n": "aplicar"
+   },
+   {
+    "t": "true_false",
+    "p": "Relámpago. En el cuento realista, la naturaleza llora con el personaje.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "La naturaleza es indiferente: sigue su curso.",
+    "n": "error"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "classify",
+    "p": "Ubicá cada historia según sea realista o no.",
+    "o": {
+     "elementos": [
+      "Un colono pierde su rancho en una creciente",
+      "Un peón se lastima con el machete",
+      "Un fantasma cuida el obraje",
+      "Un espejo muestra el futuro"
+     ],
+     "categorias": [
+      "Realista",
+      "No realista"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Un colono pierde su rancho en una creciente": "Realista",
+      "Un espejo muestra el futuro": "No realista",
+      "Un peón se lastima con el machete": "Realista",
+      "Un fantasma cuida el obraje": "No realista"
+     }
+    },
+    "e": "En el realismo todo podría pasar en el mundo real.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "¿Qué rasgo es propio del cuento breve de Quiroga?",
+    "o": [
+     "Empieza directamente en el conflicto y no se desvía",
+     "Termina con una moraleja",
+     "Tiene muchas historias paralelas",
+     "Explica primero toda la historia del lugar"
+    ],
+    "r": {
+     "correcta": "Empieza directamente en el conflicto y no se desvía"
+    },
+    "e": "Es el efecto único: intensidad y una sola línea de acción.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "keywords",
+    "p": "Explicá cómo los detalles precisos ayudan a que un cuento parezca real.",
+    "o": {
+     "ayuda": "Escribí una o dos frases."
+    },
+    "r": {
+     "grupos": [
+      [
+       "lugar*",
+       "oficio*",
+       "objeto*",
+       "concret*",
+       "precis*"
+      ],
+      [
+       "imagin*",
+       "cre*",
+       "verdad",
+       "real",
+       "reconoc*"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "Los nombres de lugares reales, oficios y objetos concretos permiten imaginar la escena como algo que existe, y así el lector cree que pudo pasar.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "ordering",
+    "p": "Ordená la cadena de hechos de este cuento.",
+    "o": [
+     "La corriente arrastra la canoa",
+     "Pierde el remo contra las piedras",
+     "El peón decide cruzar el río crecido",
+     "Queda a la deriva"
+    ],
+    "r": {
+     "orden": [
+      "El peón decide cruzar el río crecido",
+      "La corriente arrastra la canoa",
+      "Pierde el remo contra las piedras",
+      "Queda a la deriva"
+     ]
+    },
+    "e": "Un descuido abre una cadena de causas y consecuencias.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multi_select",
+    "p": "Marcá los rasgos de un personaje realista.",
+    "o": [
+     "Tiene un oficio y una vida cotidiana",
+     "Tiene poderes especiales",
+     "Se equivoca y tiene miedo",
+     "Confía de más en lo que sabe",
+     "Nunca se equivoca"
+    ],
+    "r": {
+     "correctas": [
+      "Tiene un oficio y una vida cotidiana",
+      "Se equivoca y tiene miedo",
+      "Confía de más en lo que sabe"
+     ]
+    },
+    "e": "El personaje realista es una persona común.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "tap_text",
+    "p": "Un compañero clasificó conflictos. Tocá la línea que tiene el error.",
+    "o": {
+     "segmentos": [
+      "La víbora que muerde: con la naturaleza",
+      "El capataz que no paga: con otros",
+      "El orgullo que le impide pedir ayuda: con la naturaleza"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "El orgullo es un conflicto del personaje consigo mismo.",
+    "n": "error"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "¿Cómo aparece la naturaleza en el cuento realista?",
+    "o": [
+     "Mágica: tiene poderes propios",
+     "Decorativa: no influye en nada",
+     "Indiferente: sigue su curso aunque el personaje sufra",
+     "Expresiva: llora y se enoja con los personajes"
+    ],
+    "r": {
+     "correcta": "Indiferente: sigue su curso aunque el personaje sufra"
+    },
+    "e": "A diferencia del gótico, la naturaleza no reacciona.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "fill_blank",
+    "p": "En los cuentos de Quiroga, el espacio es el ___ de Misiones, y la distancia hasta el ___ puede decidir si alguien se salva.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "monte",
+       "monte misionero"
+      ],
+      [
+       "puerto",
+       "pueblo"
+      ]
+     ]
+    },
+    "e": "El espacio realista incluye geografía, clima y distancias que pesan en la trama.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "keywords",
+    "p": "Un compañero dice que en el realismo el lugar no importa porque «lo importante son los personajes». Explicá si tiene razón.",
+    "o": {
+     "ayuda": "Escribí una o dos frases."
+    },
+    "r": {
+     "grupos": [
+      [
+       "no"
+      ],
+      [
+       "condicion*",
+       "decide",
+       "influ*",
+       "distancia",
+       "clima",
+       "aislamiento"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "No: en el realismo el espacio condiciona la vida de los personajes y decide destinos, por ejemplo con la distancia, el clima o el aislamiento.",
+    "n": "error"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "Un colono es mordido por una víbora, rema durante horas buscando ayuda y muere antes de llegar al puerto. ¿Qué clase de final es?",
+    "o": [
+     "Fantástico: interviene algo imposible",
+     "Feliz: logra llegar a tiempo",
+     "Abierto: no se sabe nada de lo que pasó",
+     "Trágico: lo pierde todo por causas naturales, sin rescate"
+    ],
+    "r": {
+     "correcta": "Trágico: lo pierde todo por causas naturales, sin rescate"
+    },
+    "e": "En el realismo no hay milagros: el final llega por el veneno y la distancia.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "numeric",
+    "p": "¿Cuántos de estos detalles son indicios de un final trágico? «La mano no le respondía · el día estaba soleado · el puerto quedaba a cinco horas · llevaba un sombrero de paja · sentía una sed enorme».",
+    "o": {},
+    "r": {
+     "acepta": [
+      3
+     ]
+    },
+    "e": "La mano que no responde, la distancia al puerto y la sed son datos físicos que anticipan el final.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "true_false",
+    "p": "En el realismo, un alivio justo antes del final suele anunciar que el personaje se salva.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "Es un alivio engañoso: el lector intuye que el final llega igual.",
+    "n": "error"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "short_answer",
+    "p": "Un cuento termina con el río que sigue subiendo y no se sabe si la familia podrá volver a sembrar. ¿Qué clase de final es? Escribí dos palabras.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "final abierto",
+      "abierto"
+     ]
+    },
+    "e": "Deja preguntas importantes sin responder: es un final abierto.",
+    "n": "aplicar"
+   }
+  ]
+ ],
  "mudado": [
   {
    "de": "Lengua 2 · misión 3 · nivel 2",
@@ -645,5 +2503,6 @@
     ]
    ]
   }
- ]
+ ],
+ "actualizar_preguntas": true
 }

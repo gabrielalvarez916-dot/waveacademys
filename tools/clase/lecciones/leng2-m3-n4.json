@@ -1,1 +1,224 @@
-{"slug": "leng2-m3-n4", "step_id": "fcd2a720-8f83-4ff8-b423-e7d9a7844d50", "materia": "Lengua y Literatura II", "titulo": "Comparo dos cuentos", "sub": "Lengua y Literatura II · Misión 3 · Nivel 4", "escenas": [{"t": "reto", "texto": "Dos cuentos terminan con la muerte del protagonista. ¿Alcanza para decir que son iguales?", "segundos": 10, "respuesta": "No", "emoji": "⚖️", "titulo": "COMPARAR", "sub": "dos cuentos", "voz": ["Desafío: dos cuentos terminan con la muerte del protagonista. ¿Alcanza para decir que son iguales? Diez segundos.", "No alcanza: hay que mirar *más criterios*, como el ambiente, el narrador y el conflicto.", "Hoy aprendemos a *comparar dos cuentos* con criterios."]}, {"t": "definicion", "palabra": "Comparar dos cuentos", "texto": "Observar en qué se parecen y en qué se diferencian, usando los mismos criterios para los dos textos.", "emoji": "⚖️", "voz": ["*Comparar* dos cuentos es observar en qué *se parecen* y en qué *se diferencian*.", "Se usan *los mismos criterios* para los dos textos, así la comparación es justa."]}, {"t": "venn", "a": "A la deriva", "b": "El almohadón de plumas", "itemsA": ["Ocurre en la selva", "Un hombre viaja solo en una canoa"], "itemsB": ["Ocurre en una casa", "Una mujer joven se debilita"], "ambos": ["Final trágico", "La muerte la causa un animal"], "voz": ["Comparemos dos cuentos de Quiroga.", "«A la deriva» ocurre en la selva, con un hombre que viaja solo en una canoa.", "«El almohadón de plumas» ocurre en una casa, con una mujer joven que se debilita.", "Los dos tienen un *final trágico* y en ambos *la muerte la causa un animal*."]}, {"t": "tabla", "titulo": "CRITERIOS DE COMPARACIÓN", "columnas": ["Criterio", "A la deriva", "El almohadón de plumas"], "filas": [["Ambiente", "Selva y río", "Una casa"], ["Narrador", "Desde afuera", "Desde afuera"], ["Final", "Trágico", "Trágico"]], "voz": ["Pasemos la comparación a una tabla.", "En el *ambiente*, selva y río frente a una casa.", "En el *narrador*, los dos cuentan desde afuera.", "Y en el *final*, los dos son trágicos."]}, {"t": "pasos", "titulo": "CÓMO ARMAR LA COMPARACIÓN", "items": [{"txt": "Elegir criterios", "emoji": "📋"}, {"txt": "Anotar datos de cada cuento", "emoji": "✍️"}, {"txt": "Marcar parecidos y diferencias", "emoji": "↔️"}, {"txt": "Escribir la conclusión", "emoji": "🏁"}], "voz": ["Armar una comparación lleva cuatro pasos.", "Primero, *elegimos los criterios*.", "Segundo, *anotamos los datos* de cada cuento.", "Tercero, *marcamos parecidos y diferencias*.", "Y cuarto, *escribimos la conclusión*."]}, {"t": "completa", "antes": "En los dos cuentos el final es trágico;", "despues": "los dos tienen narrador desde afuera.", "opciones": ["además", "en cambio", "aunque"], "correcta": 0, "voz": ["Te toca completar la comparación.", "¿además, en cambio, o aunque?", "*Además*: suma un parecido."]}, {"t": "texto", "oracion": "El primero ocurre en el monte; en cambio, el segundo transcurre puertas adentro.", "marcas": [{"desde": 2, "hasta": 5, "etiqueta": "primer cuento", "color": "#7FD3C4"}, {"desde": 6, "hasta": 7, "etiqueta": "contraste", "color": "#F4B63F"}, {"desde": 8, "hasta": 12, "etiqueta": "segundo cuento", "color": "#C3A8FF"}], "voz": ["Miremos cómo se escribe una diferencia.", "*El primero ocurre en el monte* presenta el primer cuento.", "*En cambio* marca el contraste.", "Y *el segundo transcurre puertas adentro* presenta el segundo cuento."]}, {"t": "errores", "items": [{"mal": "Contar un cuento entero y después el otro", "bien": "Poner los datos en paralelo, criterio por criterio"}, {"mal": "Usar criterios distintos para cada texto", "bien": "Usar los mismos criterios para los dos"}], "voz": ["Dos errores al comparar.", "Contar *un cuento entero* y después el otro, cuando hay que *ponerlos en paralelo*.", "Y usar *criterios distintos* para cada texto, cuando hay que usar *los mismos* para los dos."]}, {"t": "pregunta", "pregunta": "¿Qué criterio permite comparar quién cuenta en cada cuento?", "opciones": ["El narrador", "El ambiente", "El final"], "correcta": 0, "voz": ["Te toca: ¿qué criterio permite comparar quién cuenta en cada cuento?", "¿El narrador, el ambiente, o el final?", "*El narrador*: es el criterio que responde quién cuenta."]}, {"t": "resumen", "voz": ["Repasemos.", "*Comparar* es mirar parecidos y diferencias.", "Se usan *los mismos criterios* en los dos textos.", "Se escribe con *conectores*, como «en cambio».", "¡Clase terminada! Ahora, *a practicar*."], "items": [["CRITERIOS", "tema, ambiente, narrador, final"], ["PARECIDO", "se repite"], ["DIFERENCIA", "cambia"]], "fin": {"titulo": "¡CLASE TERMINADA!", "sub": "Ahora, a practicar 🚀"}}]}
+{
+ "slug": "leng2-m3-n4",
+ "step_id": "fcd2a720-8f83-4ff8-b423-e7d9a7844d50",
+ "materia": "Lengua y Literatura II",
+ "titulo": "El final del cuento realista",
+ "sub": "Lengua y Literatura II · Misión 3 · Nivel 4",
+ "escenas": [
+  {
+   "t": "noticia",
+   "cinta": "LITERATURA",
+   "titular": "Un cuento de hace más de cien años sigue dejando sin aire",
+   "bajada": "Su final no tiene milagros",
+   "emoji": "🛶",
+   "titulo": "EL FINAL",
+   "sub": "del cuento realista",
+   "voz": [
+    "Hay cuentos de Quiroga escritos hace más de cien años que siguen dejando sin aire a quien los lee.",
+    "El secreto está en el final: no hay milagros ni rescates de último momento.",
+    "Hoy vemos cómo termina un cuento realista y cómo lo anuncia."
+   ]
+  },
+  {
+   "t": "definicion",
+   "palabra": "Final trágico",
+   "texto": "El personaje lo pierde todo, sin rescate ni milagro",
+   "emoji": "🥀",
+   "voz": [
+    "Un *final trágico* es aquel en el que el personaje pierde la vida o todo lo que tiene.",
+    "En el realismo, eso pasa por causas naturales: el veneno, la distancia, una caída. Nadie aparece a salvarlo."
+   ]
+  },
+  {
+   "t": "historieta",
+   "titulo": "RÍO ABAJO",
+   "vinetas": [
+    {
+     "emojis": [
+      "🐍",
+      "🦶"
+     ],
+     "txt": "Lo muerde una víbora",
+     "quien": "El comienzo"
+    },
+    {
+     "emojis": [
+      "🛶",
+      "🌊"
+     ],
+     "txt": "Baja por el río buscando ayuda",
+     "quien": "La lucha"
+    },
+    {
+     "emojis": [
+      "😌",
+      "☀️"
+     ],
+     "txt": "Siente alivio y recuerda el pasado",
+     "quien": "El engaño"
+    },
+    {
+     "emojis": [
+      "🌅",
+      "…"
+     ],
+     "txt": "La canoa sigue a la deriva",
+     "quien": "El final"
+    }
+   ],
+   "voz": [
+    "Pensemos en un cuento como «A la deriva». Primero, una víbora muerde a un hombre en el monte.",
+    "Él sube a la canoa y baja por el río buscando ayuda.",
+    "De pronto se siente mejor y empieza a recordar el pasado: un *alivio engañoso*.",
+    "Y la canoa sigue a la deriva, con él ya sin vida. El lector entendió antes que el personaje."
+   ]
+  },
+  {
+   "t": "texto",
+   "oracion": "Notó que la mano ya no le respondía y que el puerto quedaba a cinco horas.",
+   "marcas": [
+    {
+     "desde": 1,
+     "hasta": 6,
+     "etiqueta": "INDICIO FÍSICO"
+    },
+    {
+     "desde": 8,
+     "hasta": 14,
+     "etiqueta": "INDICIO DE DISTANCIA"
+    }
+   ],
+   "voz": [
+    "Los finales realistas se anuncian con *indicios*: detalles que anticipan sin decir.",
+    "La mano que ya no responde es un *indicio físico*: el cuerpo avisa.",
+    "Y el puerto a cinco horas es un *indicio de distancia*: la ayuda no va a llegar."
+   ]
+  },
+  {
+   "t": "pistas",
+   "problema": "¿El hombre llega a salvarse?",
+   "pistas": [
+    "La pierna se hincha más y más",
+    "El puerto está a cinco horas de remo"
+   ],
+   "respuesta": "No: los indicios anuncian el final",
+   "voz": [
+    "Hagamos de lectores atentos. ¿El hombre llega a salvarse?",
+    "Primera pista: la pierna se hincha cada vez más.",
+    "Segunda pista: el puerto está a cinco horas de remo.",
+    "Respuesta: *no*. Los indicios ya lo anunciaban; el final estaba escrito desde el principio."
+   ]
+  },
+  {
+   "t": "comparar",
+   "a": {
+    "cab": "FINAL CERRADO",
+    "texto": "se sabe cómo termina el conflicto",
+    "emoji": "🔒"
+   },
+   "b": {
+    "cab": "FINAL ABIERTO",
+    "texto": "quedan preguntas importantes",
+    "emoji": "🔓"
+   },
+   "signo": "vs",
+   "voz": [
+    "Por último, dos maneras de terminar.",
+    "En el *final cerrado* se sabe cómo termina el conflicto: muchos cuentos de Quiroga cierran con una última línea breve.",
+    "En el *final abierto* quedan preguntas importantes, como qué pasará con la familia que perdió todo."
+   ]
+  },
+  {
+   "t": "memoria",
+   "titulo": "LOS INDICIOS",
+   "items": [
+    "mano que no responde",
+    "pierna hinchada",
+    "sed que no se calma",
+    "puerto lejano"
+   ],
+   "falta": 2,
+   "voz": [
+    "Juego de memoria: mirá bien estos cuatro indicios de un final trágico.",
+    "Ahora se tapan… y uno desaparece. ¿Cuál falta?",
+    "Faltaba la *sed que no se calma*: otro dato físico que anuncia el final."
+   ]
+  },
+  {
+   "t": "errores",
+   "items": [
+    {
+     "mal": "Siempre hay un rescate",
+     "bien": "En el realismo no hay milagros"
+    },
+    {
+     "mal": "Los indicios son señales mágicas",
+     "bien": "Son datos físicos o de distancia"
+    },
+    {
+     "mal": "El alivio significa que se salva",
+     "bien": "Puede ser engañoso"
+    }
+   ],
+   "voz": [
+    "Tres errores para no cometer.",
+    "Esperar un rescate: en el realismo *no hay milagros*.",
+    "Pensar que los indicios son mágicos: son *datos físicos* o de *distancia*.",
+    "Y creer que el alivio significa salvación: puede ser *engañoso*."
+   ]
+  },
+  {
+   "t": "pregunta",
+   "pregunta": "¿Qué anticipa un final trágico en el realismo?",
+   "opciones": [
+    "Un dato físico, como una herida que empeora",
+    "Un cuervo que grazna",
+    "Una profecía de una bruja"
+   ],
+   "correcta": 0,
+   "voz": [
+    "Pregunta final.",
+    "¿Qué anticipa un final trágico en un cuento realista?",
+    "Un *dato físico*, como una herida que empeora. Cuervos y profecías son de otros géneros."
+   ]
+  },
+  {
+   "t": "resumen",
+   "items": [
+    [
+     "FINAL TRÁGICO",
+     "sin rescate ni milagro"
+    ],
+    [
+     "CAUSAS",
+     "naturales y lógicas"
+    ],
+    [
+     "ALIVIO ENGAÑOSO",
+     "antes del golpe final"
+    ],
+    [
+     "INDICIOS",
+     "datos físicos y distancias"
+    ],
+    [
+     "CERRADO O ABIERTO",
+     "qué se resuelve y qué no"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   },
+   "voz": [
+    "Cerramos la misión.",
+    "El *final trágico* llega sin rescate ni milagro.",
+    "Sus *causas* son naturales y lógicas.",
+    "A veces aparece un *alivio engañoso* antes del golpe.",
+    "Los *indicios* son datos físicos y distancias.",
+    "Y el final puede ser *cerrado* o *abierto* según lo que se resuelve.",
+    "¡A practicar!"
+   ]
+  }
+ ]
+}
