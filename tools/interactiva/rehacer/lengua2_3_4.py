@@ -257,3 +257,249 @@ CAR3 = {
                'Orden: 2, 4, 1, 3. El alivio es engañoso: el lector intuye que el final llega igual, y el contraste entre lo que siente el personaje y lo que sabe el lector produce el golpe.',
                'Ejemplo posible: «Muchos finales de Quiroga son cerrados: la muerte del personaje resuelve el conflicto en una línea breve. Pero queda abierta…». Revisá: ¿tomaste posición? ¿Explicaste qué se resuelve? ¿Mencionaste qué queda pendiente?'],
               ['pregunta', 'pregunta', 'organizar', 'escritura'])}
+
+# =====================================================================================================
+# MISIÓN 4 · ORACIÓN COMPUESTA (las clases animadas ya existen y no se tocan)
+# =====================================================================================================
+L4 = {}
+L4['1'] = {'temas': [
+ T('Contar verbos conjugados',
+   ora(([['Llovió toda la noche', 'P1', 'Primera proposición: verbo conjugado «llovió».'], ['y', 'nexo', 'Une las dos ideas.'], ['el arroyo desbordó', 'P2', 'Segunda proposición: verbo conjugado «desbordó».']], 'Dos verbos conjugados: oración compuesta.'),
+       ([['Mis primos', 'S', 'Sujeto.'], ['quieren aprender a nadar', 'P', 'Un solo verbo conjugado: «quieren». «Aprender» y «nadar» no están conjugados.']], 'Un solo verbo conjugado: oración simple, aunque tenga más verbos.')),
+   clas('¿La oración es simple o compuesta?', ['Simple', 'Compuesta'], [['Quiero empezar a correr.', 0], ['Corrí hasta la esquina y esperé el colectivo.', 1], ['Los chicos del barrio juegan al fútbol en la plaza.', 0], ['Mi hermana estudia, mi papá cocina.', 1], ['Necesitamos terminar de pintar la cerca.', 0], ['No vino nadie ni llamaron por teléfono.', 1]]),
+   ('Oración compuesta', 'Una oración compuesta tiene dos o más verbos conjugados, y cada verbo forma con sus complementos una proposición con su propio sentido.'),
+   'Para decidir si una oración es simple o compuesta no alcanza con contar verbos: hay que contar solo los conjugados, los que cambian con la persona y el tiempo. En «Quiero empezar a correr» hay tres verbos, pero uno solo está conjugado, así que la oración es simple. En cambio, «Llovió y el arroyo desbordó» tiene dos.',
+   ['Se cuentan solo los verbos conjugados.', '«Quiero empezar a correr»: un conjugado, simple.', 'Cada verbo conjugado arma una proposición.']),
+ T('Cada proposición con su sujeto y su predicado',
+   colores(('Ejemplo 1', '{{Los vecinos|sujeto 1}} {{limpiaron la plaza|predicado 1}} y {{los chicos|sujeto 2}} {{pintaron los bancos|predicado 2}}.'),
+           ('Ejemplo 2', '{{El tren|sujeto 1}} {{llegó tarde|predicado 1}}, pero {{nadie|sujeto 2}} {{se quejó|predicado 2}}.')),
+   anal('Analizá la oración compuesta: llevá cada etiqueta a su bloque.', ([['Mi abuela', 'S1'], ['teje bufandas', 'P1'], ['y', 'nexo'], ['mi abuelo', 'S2'], ['las vende en la feria', 'P2']], None), ([['El perro', 'S1'], ['ladró', 'P1'], ['pero', 'nexo'], ['nadie', 'S2'], ['abrió la puerta', 'P2']], None), ([['Los chicos', 'S1'], ['cantaban', 'P1'], ['y', 'nexo'], ['las chicas', 'S2'], ['tocaban la guitarra', 'P2']], None)),
+   ('Proposición', 'Una proposición es cada parte de una oración compuesta que tiene su propio verbo conjugado y que, por eso, puede analizarse con su sujeto y su predicado.'),
+   'Dentro de una oración compuesta cada proposición funciona casi como una oración simple: tiene su sujeto, que concuerda con su verbo, y su predicado, con sus propios complementos. El nexo no pertenece a ninguna de las dos: está en el medio y solo las relaciona. Analizar por proposiciones ordena la lectura de oraciones largas.',
+   ['Cada proposición tiene su verbo conjugado.', 'Cada una tiene su sujeto y su predicado.', 'El nexo queda afuera de las dos.']),
+ T('Proposiciones con sujeto tácito',
+   marcar('Oración', ('Tácito', '{{Llegué temprano|P1: sujeto tácito, yo}} y {{ordené los libros|P2: sujeto tácito, yo}}.', 'Las dos proposiciones comparten el sujeto, que no está escrito.'),
+          ('Distintos', '{{Mi tía cocinó|P1: sujeto «mi tía»}} y {{lavamos los platos|P2: sujeto tácito, nosotros}}.', 'Cada proposición tiene un sujeto distinto: uno expreso y otro tácito.')),
+   etiq('Tocá una etiqueta y después la proposición que le corresponde.', '[[Llegaron tarde|Sujeto tácito: ellos]] y [[no saludaron|Sujeto tácito: ellos]]', '[[Mi hermano estudia|Sujeto expreso]] y [[yo|Sujeto expreso]] [[miro la tele|Sujeto expreso]]', '[[Comimos en el patio|Sujeto tácito: nosotros]] y [[después llovió|Sin sujeto]]'),
+   ('Sujeto en cada proposición', 'Cada proposición tiene su propio sujeto, que puede estar escrito o ser tácito, y que puede coincidir o no con el de la otra proposición.'),
+   'Cuando las dos proposiciones comparten el sujeto, casi siempre se escribe una sola vez o ninguna, y la desinencia de cada verbo lo indica. Cuando el sujeto cambia, conviene escribirlo para que el lector no se confunda. Algunas proposiciones, como las que hablan del clima, directamente no tienen sujeto.',
+   ['«Llegué y ordené»: tácito en las dos, yo.', '«Mi tía cocinó y lavamos»: dos sujetos distintos.', '«Después llovió»: proposición sin sujeto.'])],
+ 'recuerda': [
+  R('Oración compuesta', 'Tiene dos o más verbos conjugados y cada uno forma una proposición con su propio sentido.', 'Llovió y el arroyo desbordó'),
+  R('Verbos conjugados', 'Para clasificar la oración se cuentan solo los verbos que cambian con la persona y el tiempo.', '«Quiero empezar a correr»: simple'),
+  R('Proposición', 'Es cada parte de la oración compuesta que tiene su propio verbo conjugado, con su sujeto y su predicado.', '«los chicos pintaron los bancos»'),
+  R('Nexo', 'Es la palabra que relaciona las proposiciones y no pertenece a ninguna de ellas.', 'y, pero, ni'),
+  R('Sujeto de cada proposición', 'Cada proposición tiene su sujeto, escrito o tácito, que puede coincidir o no con el de la otra.', '«Mi tía cocinó y lavamos los platos»')]}
+
+L4['2'] = {'temas': [
+ T('El nexo dice la relación',
+   m('conectores', items=[{'relacion': 'adición', 'a': 'Ana prepara el mate', 'b': 'Juli trae las facturas', 'ok': ['y'], 'mal': ['pero', 'o'], 'porque_mal': 'Con «pero» parece que una idea se opone a la otra, y solo se suman.'},
+                          {'relacion': 'elección', 'a': '¿Vamos al cine', 'b': 'nos quedamos en casa?', 'ok': ['o'], 'mal': ['y', 'pero'], 'porque_mal': 'Con «y» se harían las dos cosas, y la pregunta es elegir una.'},
+                          {'relacion': 'oposición', 'a': 'Estudié mucho', 'b': 'la prueba me salió mal', 'ok': ['pero'], 'mal': ['y', 'o'], 'porque_mal': 'Con «y» se pierde el contraste entre el esfuerzo y el resultado.'}]),
+   m('relacion_x', consigna='Primero elegí qué relación hay entre las proposiciones y después el nexo.', relaciones=['adición', 'elección', 'oposición'], items=[
+     {'a': 'El colectivo no pasaba', 'b': 'decidimos caminar', 'relacion': 'adición', 'ok': ['y'], 'mal': ['o', 'pero']},
+     {'a': 'Podés pagar en efectivo', 'b': 'podés pagar con tarjeta', 'relacion': 'elección', 'ok': ['o'], 'mal': ['y', 'pero']},
+     {'a': 'Hacía frío', 'b': 'salimos sin campera', 'relacion': 'oposición', 'ok': ['pero'], 'mal': ['y', 'o']},
+     {'a': 'No cantó', 'b': 'bailó en toda la fiesta', 'relacion': 'adición', 'ok': ['ni'], 'mal': ['o', 'pero']}]),
+   ('Nexo coordinante', 'El nexo coordinante une proposiciones del mismo nivel y, según cuál se elija, las ideas se suman, se presentan como opciones o se oponen.'),
+   'Por eso el nexo no se elige al azar: primero hay que decidir qué relación hay entre las dos ideas y después buscar el nexo que la expresa. Los copulativos, como «y», «e» y «ni», suman; los disyuntivos, como «o» y «u», presentan opciones; y los adversativos, como «pero» y «sino», oponen.',
+   ['Copulativos: y, e, ni → suman.', 'Disyuntivos: o, u → eligen.', 'Adversativos: pero, sino → oponen.']),
+ T('«E», «u» y «ni»',
+   transf('Cambio', ('Y → e', 'Necesito tijeras y hilo.', 'Con «y» delante de una palabra que empieza con «i», los sonidos se juntan.', [('Necesito hilo {{e}} tijeras.', 'Si la palabra siguiente empieza con «i» o «hi», «y» pasa a «e».')], '«E» evita que dos sonidos «i» se peguen.'),
+     ('O → u', 'Llegan siete u ocho invitados.', 'Delante de una palabra que empieza con «o» u «ho», «o» pasa a «u».', [('¿Viene Martín {{u}} Omar?', 'Sin el cambio se escucharía «o Omar», que se confunde.')], '«U» evita que dos sonidos «o» se peguen.'),
+     ('Ni', 'No vino a la reunión. No avisó.', 'Dos ideas negativas que se suman.', [('No vino a la reunión {{ni}} avisó.', '«Ni» suma ideas negativas en una sola oración.')], '«Ni» es un copulativo para negaciones.')),
+   compl('Elegí el nexo correcto en cada hueco.', 'Compré pan [[e/y/u]] higos. ¿Preferís este [[u/o/e]] otro?', 'No estudió [[ni/y/o]] hizo la tarea. Padre [[e/y/u]] hijo llegaron juntos.', 'Siete [[u/o/e]] ocho chicos faltaron. Agua [[y/e/u]] hielo.'),
+   ('Formas especiales', 'Los nexos «y» y «o» cambian de forma delante de ciertos sonidos, y «ni» es el copulativo que suma ideas negativas.'),
+   '«Y» se transforma en «e» cuando la palabra siguiente empieza con el sonido «i», escrito «i» o «hi», salvo «hie» como en «agua y hielo». «O» se transforma en «u» delante del sonido «o». Estos cambios no alteran la relación entre las ideas: solo evitan que dos sonidos iguales se peguen al hablar.',
+   ['«Padre e hijo», pero «agua y hielo».', '«Siete u ocho».', '«No vino ni avisó»: suma de negaciones.']),
+ T('«Pero» y «sino»',
+   colores(('Pero', 'El día estaba nublado, {{pero|opone: se mantienen las dos ideas}} igual fuimos a la playa.'),
+           ('Sino', 'No fuimos a la playa {{sino|corrige: reemplaza lo negado}} al río.'),
+           ('Si no', 'Avisame {{si no|condición: «si» + «no»}} podés venir.')),
+   eleg('Elegí el nexo que corresponde.', [
+     ('No es rojo, ___ naranja.', ['sino', 'pero', 'si no'], 'Hay una negación que se corrige.'),
+     ('Es caro, ___ vale la pena.', ['pero', 'sino', 'si no'], 'Se mantienen las dos ideas y se oponen.'),
+     ('Te espero en la puerta ___ llueve.', ['si no', 'sino', 'pero'], 'Es una condición: «si» y «no».'),
+     ('No lo dijo Ana, ___ su hermana.', ['sino', 'pero', 'si no'], 'Se corrige quién lo dijo.')]),
+   ('Pero y sino', '«Pero» opone dos ideas que se mantienen, mientras que «sino» va después de una negación y reemplaza lo negado por la información correcta.'),
+   'La diferencia es de sentido: en «Estaba nublado, pero fuimos» las dos ideas siguen siendo verdad; en «No fuimos a la playa sino al río» la primera queda corregida por la segunda. Tampoco hay que confundir «sino» con «si no», que son dos palabras: la condición «si» y la negación «no».',
+   ['«Pero»: las dos ideas valen.', '«Sino»: corrige lo negado.', '«Si no» = condición + negación.'])],
+ 'recuerda': [
+  R('Nexo coordinante', 'Une proposiciones del mismo nivel y su elección depende de la relación entre las ideas.', 'y, o, pero'),
+  R('Clases de nexos', 'Los copulativos suman, los disyuntivos presentan opciones y los adversativos oponen las ideas.', 'y / o / pero'),
+  R('E y u', '«Y» pasa a «e» delante del sonido «i» y «o» pasa a «u» delante del sonido «o».', 'padre e hijo · siete u ocho'),
+  R('Ni', 'Es el nexo copulativo que suma dos ideas negativas en una sola oración.', 'No vino ni avisó'),
+  R('Pero, sino, si no', '«Pero» opone sin anular, «sino» corrige una negación y «si no» expresa una condición.', 'No es rojo sino naranja')]}
+
+L4['3'] = {'temas': [
+ T('Proposiciones sin nexo',
+   ora(([['Llegó el invierno', 'P1', 'Primera proposición.'], [',', 'signo', 'Una coma hace el trabajo del nexo.'], ['bajó la temperatura', 'P2', 'Segunda proposición.']], 'Yuxtapuestas: unidas solo por un signo.'),
+       ([['Mañana no hay clase', 'P1', 'Primera proposición.'], [':', 'signo', 'Los dos puntos anuncian una explicación.'], ['es feriado', 'P2', 'La segunda explica la primera.']], 'Los dos puntos agregan una relación de causa o explicación.')),
+   m('armar_x', consigna='Armá la oración yuxtapuesta tocando las piezas en orden.', items=[
+     {'cons': 'Dos acciones seguidas, separadas por coma.', 'piezas': ['Llegó a casa,', 'se sacó las zapatillas,', 'prendió la radio.'], 'extra': ['pero']},
+     {'cons': 'Dos ideas contrapuestas, con punto y coma.', 'piezas': ['Unos aplaudían;', 'otros silbaban.'], 'extra': ['y']},
+     {'cons': 'Una idea y su explicación, con dos puntos.', 'piezas': ['No pudimos entrar:', 'la puerta estaba cerrada.'], 'extra': ['porque']}]),
+   ('Yuxtaposición', 'La yuxtaposición une proposiciones sin ningún nexo, solo con un signo de puntuación que marca la pausa y la relación entre ellas.'),
+   'El signo reemplaza al nexo y por eso hay que elegirlo bien: la coma separa acciones que se suceden, el punto y coma marca una pausa mayor entre ideas relacionadas y los dos puntos anuncian una explicación o una consecuencia. Sin nexo, el lector deduce la relación a partir del sentido y de la puntuación.',
+   ['Coma: acciones seguidas.', 'Punto y coma: ideas relacionadas con pausa mayor.', 'Dos puntos: explicación o consecuencia.']),
+ T('Elegir el signo entre proposiciones',
+   tabla('¿Qué signo va entre las proposiciones?', ['Relación', 'Signo', 'Ejemplo'], [['Acciones que se suceden', 'coma', 'Llegó, saludó, se fue.'], ['Ideas relacionadas, con pausa mayor', 'punto y coma', 'Unos reían; otros lloraban.'], ['Una idea y su causa o explicación', 'dos puntos', 'No salgo: está lloviendo.'], ['Oposición con nexo', 'coma antes de «pero»', 'Corrí, pero no llegué.']], 'El signo depende de la relación entre las ideas.'),
+   m('puntuar_x', consigna='Tocá entre las palabras para poner el signo que falta entre las proposiciones.', signos=['', ',', ';', ':'], items=[
+     {'texto': 'Llegué[[,]] dejé la mochila[[,]] me puse a estudiar.', 'ayuda': 'Son acciones seguidas.'},
+     {'texto': 'Los de cuarto ganaron el torneo[[;]] los de quinto quedaron segundos.', 'ayuda': 'Dos ideas relacionadas con una pausa mayor.'},
+     {'texto': 'No fuimos a la plaza[[:]] llovía muchísimo.', 'ayuda': 'La segunda explica la primera.'},
+     {'texto': 'Quería ir[[,]] pero no me dejaron.', 'ayuda': 'Antes de «pero» va coma.'}]),
+   ('Puntuación entre proposiciones', 'Entre proposiciones, el signo de puntuación se elige según la relación entre las ideas, y antes de los nexos adversativos como «pero» va coma.'),
+   'Un mismo par de proposiciones puede cambiar de sentido según el signo: «No salgo: llueve» explica la causa, mientras que «No salgo; llueve» solo yuxtapone dos datos. Con los nexos copulativos «y» o «ni» no se pone coma cuando unen dos proposiciones cortas, pero sí se pone delante de «pero», «sino» y «aunque».',
+   ['Coma antes de «pero», «sino» y «aunque».', 'Sin coma antes de «y» entre proposiciones cortas.', 'Los dos puntos anuncian una explicación.']),
+ T('La coma que sobra',
+   revis(('Borrador de Lucas', 'Mi tío, vive en Rosario y viene a vernos cada verano. Los chicos del barrio, juegan en la plaza; las chicas, prefieren el club.',
+      [('¿Hay coma entre un sujeto y su verbo?', False, '«Mi tío, vive» y «Los chicos del barrio, juegan»: esa coma sobra.'), ('¿El punto y coma separa dos proposiciones?', True, 'Separa lo que hacen los chicos y lo que hacen las chicas.'), ('¿La coma de «las chicas, prefieren» está justificada?', False, 'Tampoco: separa sujeto y verbo.')],
+      'Mi tío vive en Rosario y viene a vernos cada verano. Los chicos del barrio juegan en la plaza; las chicas prefieren el club.')),
+   mx('Tocá la coma que sobra en cada oración.', 'Mis compañeros de curso[[,|1]] organizaron la feria[[,|0]] y nosotros vendimos tortas.', 'Llegamos temprano[[,|0]] pero el profe[[,|1]] ya estaba en el aula.', 'La directora de la escuela[[,|1]] saludó a las familias[[,|0]] y les agradeció.'),
+   ('Coma entre sujeto y verbo', 'Nunca va coma entre el sujeto y su verbo, aunque el sujeto sea largo; las comas de una oración compuesta van entre proposiciones, no dentro de ellas.'),
+   'Al leer un sujeto largo en voz alta hacemos una pequeña pausa, y por eso aparece la tentación de poner una coma. Pero esa pausa no se escribe: separar al sujeto de su verbo rompe la unidad de la proposición. La excepción es cuando se intercala una aclaración entre comas, como una aposición.',
+   ['«Mi tío, vive en Rosario»: la coma sobra.', 'Las comas separan proposiciones, no sujeto y verbo.', 'Excepción: una aclaración entre dos comas.'])],
+ 'recuerda': [
+  R('Yuxtaposición', 'Une proposiciones sin nexo, solo con un signo de puntuación que marca la relación entre ellas.', 'Llegó el invierno, bajó la temperatura'),
+  R('Coma, punto y coma', 'La coma separa acciones seguidas y el punto y coma marca una pausa mayor entre ideas relacionadas.', 'Unos reían; otros lloraban'),
+  R('Dos puntos', 'Entre proposiciones, los dos puntos anuncian una explicación o una consecuencia de la primera idea.', 'No salgo: está lloviendo'),
+  R('Coma antes de pero', 'Delante de los nexos adversativos «pero», «sino» y «aunque» se escribe coma.', 'Corrí, pero no llegué'),
+  R('Coma que sobra', 'Nunca se pone coma entre el sujeto y su verbo, aunque el sujeto sea largo.', 'Mi tío vive en Rosario')]}
+
+L4['4'] = {'temas': [
+ T('Decidir la relación antes del nexo',
+   m('conectores', items=[{'relacion': 'oposición', 'a': 'El partido estaba suspendido', 'b': 'igual fuimos a la cancha', 'ok': ['pero'], 'mal': ['y', 'o'], 'porque_mal': 'Con «y» se pierde que fuimos a pesar de la suspensión.'},
+                          {'relacion': 'adición', 'a': 'Ordenamos el aula', 'b': 'decoramos las paredes', 'ok': ['y'], 'mal': ['pero', 'sino'], 'porque_mal': 'Con «pero» parece que una acción contradice a la otra.'}]),
+   m('relacion_x', consigna='Elegí la relación y el nexo para unir las dos ideas en una oración compuesta.', relaciones=['adición', 'elección', 'oposición', 'corrección'], items=[
+     {'a': 'No compramos pan', 'b': 'galletitas', 'relacion': 'corrección', 'ok': ['sino'], 'mal': ['pero', 'y']},
+     {'a': 'Llovía', 'b': 'el sol se asomaba entre las nubes', 'relacion': 'oposición', 'ok': ['pero'], 'mal': ['sino', 'o']},
+     {'a': '¿Venís hoy', 'b': 'mañana?', 'relacion': 'elección', 'ok': ['o'], 'mal': ['y', 'sino']},
+     {'a': 'Cerraron la biblioteca', 'b': 'suspendieron el taller', 'relacion': 'adición', 'ok': ['y'], 'mal': ['sino', 'o']}]),
+   ('Elegir el nexo', 'Para escribir una oración compuesta primero se decide qué relación hay entre las ideas y recién después se elige el nexo o el signo que la expresa.'),
+   'Si se empieza por el nexo, es fácil usar siempre «y» y perder matices: el lector no sabe si las ideas se suman, se oponen o se corrigen. Preguntarse primero qué relación se quiere mostrar permite elegir entre sumar, presentar una opción, oponer o corregir, y así el texto dice exactamente lo que se pensó.',
+   ['Primero la relación, después el nexo.', 'Sumar, elegir, oponer o corregir.', 'Usar siempre «y» borra los matices.']),
+ T('De ideas sueltas a una oración',
+   ora(([['Queríamos hacer la feria en el patio', 'P1', 'Primera idea.'], [',', 'signo', 'Coma antes del adversativo.'], ['pero', 'nexo', 'Opone: el plan y lo que pasó.'], ['se largó a llover', 'P2', 'Segunda idea.'], ['y', 'nexo', 'Suma una consecuencia.'], ['la pasamos al gimnasio', 'P3', 'Tercera idea.']], 'Tres ideas sueltas forman una sola oración compuesta, con dos nexos distintos.')),
+   m('transformar_x', consigna='Uní las ideas en una sola oración compuesta con el nexo que se pide.', items=[
+     {'cons': 'Uní las dos ideas con un nexo de oposición.', 'texto': 'Practicamos toda la semana. Perdimos el partido.', 'pide': ['pero'], 'prohibe': ['semana. Perdimos'], 'modelo': 'Practicamos toda la semana, pero perdimos el partido.', 'ayuda': 'Usá «pero» con coma delante.', 'bien': '¡Bien! El nexo marca el contraste.'},
+     {'cons': 'Uní las dos ideas negativas con un nexo copulativo.', 'texto': 'No trajo el libro. No trajo la carpeta.', 'pide': ['ni'], 'prohibe': ['libro. No'], 'modelo': 'No trajo el libro ni la carpeta.', 'ayuda': 'Para sumar negaciones se usa «ni».', 'bien': '¡Bien!'},
+     {'cons': 'Corregí la primera idea con el nexo que corresponde.', 'texto': 'No llegó el lunes. Llegó el martes.', 'pide': ['sino'], 'prohibe': ['lunes. Llegó'], 'modelo': 'No llegó el lunes, sino el martes.', 'ayuda': 'Después de una negación que se corrige va «sino».', 'bien': '¡Bien!'}]),
+   ('Combinar proposiciones', 'Una oración compuesta bien armada combina proposiciones con nexos y signos variados, de modo que cada relación entre las ideas quede clara.'),
+   'Juntar ideas cortas en oraciones compuestas hace que un texto se lea con fluidez y muestre cómo se conectan los hechos. Pero no conviene encadenar demasiadas proposiciones: si una oración tiene muchos nexos seguidos, el lector se pierde. Lo ideal es unir dos o tres ideas por oración, con la puntuación que corresponde.',
+   ['Variar los nexos según la relación.', 'Dos o tres proposiciones por oración.', 'Puntuar cada unión.']),
+ T('Revisar una oración compuesta',
+   revis(('Borrador de Mica', 'No fuimos al museo pero al cine y la película, estuvo buenísima y comimos pochoclos y volvimos tarde y mi mamá se enojó.',
+      [('¿El nexo expresa la relación?', False, 'Después de «no fuimos al museo» corresponde corregir: «sino al cine».'), ('¿Hay comas que sobran?', False, '«la película, estuvo»: separa sujeto y verbo.'), ('¿Hay demasiadas proposiciones con «y»?', False, 'Conviene cortar en dos oraciones.'), ('¿Cada verbo conjugado tiene su sujeto claro?', True, 'Sí: nosotros, la película, mi mamá.')],
+      'No fuimos al museo, sino al cine. La película estuvo buenísima y comimos pochoclos. Volvimos tarde y mi mamá se enojó.')),
+   compl('Revisá cada oración: elegí el nexo o la puntuación correcta.', 'Estudié mucho[[, pero/ y/ o]] me fue mal en la prueba. No pedí pizza[[, sino/ pero/ y]] empanadas.', 'Mi hermana[[ llegó/, llegó]] tarde y se fue a dormir. Llegamos temprano[[, pero/ pero,/ y]] la puerta estaba cerrada.', 'No trajo el libro[[ ni/ y/ o]] la carpeta. ¿Pedimos empanadas[[ o/ y/ ni]] pizza?'),
+   ('Revisar', 'Revisar una oración compuesta es comprobar que cada nexo exprese la relación buscada, que la puntuación esté bien puesta y que la oración no tenga más proposiciones de las que se pueden seguir.'),
+   'Una buena forma de revisar es leer la oración en voz alta y preguntarse, en cada unión, qué relación se quiso marcar. Si el nexo no la expresa, se cambia; si sobra una coma entre sujeto y verbo, se saca; si la oración se hace larga, se divide en dos. El objetivo es que el lector entienda las relaciones a la primera.',
+   ['¿El nexo dice la relación buscada?', '¿Hay comas que sobran o que faltan?', '¿Conviene dividir la oración?'])],
+ 'recuerda': [
+  R('Relación antes que nexo', 'Al escribir, primero se decide qué relación hay entre las ideas y después se elige el nexo.', 'oposición → pero'),
+  R('Sumar, elegir, oponer, corregir', 'Son las cuatro relaciones principales entre proposiciones coordinadas, cada una con su nexo.', 'y · o · pero · sino'),
+  R('Combinar', 'Una oración compuesta bien armada une dos o tres ideas con nexos y signos variados.', 'Queríamos hacer la feria, pero llovió y la pasamos al gimnasio'),
+  R('No abusar de «y»', 'Encadenar muchas proposiciones con «y» borra las relaciones y cansa al lector.', 'mejor cortar en dos oraciones'),
+  R('Revisar en voz alta', 'Leer la oración en voz alta ayuda a comprobar nexos y puntuación en cada unión.', '«No fuimos al museo, sino al cine»')]}
+
+ACT4 = {
+'1': [
+ CLA('[[esquema]] Ubicá cada oración según sea simple o compuesta.', ['Simple', 'Compuesta'], [('Queremos empezar a ensayar.', 0), ('Ensayamos y después cenamos.', 1), ('Mis amigas del club viajan a Córdoba.', 0), ('Unos llegaron temprano; otros, tarde.', 1), ('Necesito terminar de leer el libro.', 0), ('No llamó ni mandó mensajes.', 1)], 'Se cuentan solo los verbos conjugados: «queremos empezar a ensayar» tiene uno solo.'),
+ TAP('[[error]] Julia clasificó «Quiero salir a correr». Tocá la línea que tiene el error.', ['Busco los verbos: quiero, salir, correr', 'Hay tres verbos', 'Entonces es una oración compuesta'], 2, 'Solo «quiero» está conjugado: «salir» y «correr» no cambian con la persona. Es una oración simple.'),
+ TOK('[[oracion:Proposición 1,Nexo,Proposición 2]] Armá una oración compuesta. Sobra una ficha.', ['Los chicos limpiaron el aula', 'y', 'las chicas pintaron el mural', 'limpiar'], ['Los chicos limpiaron el aula', 'y', 'las chicas pintaron el mural'], 'Cada proposición tiene su verbo conjugado; el nexo queda en el medio.'),
+ NUM('¿Cuántas proposiciones tiene «Llovió, el patio se inundó y suspendieron el acto»?', 3, 'Hay tres verbos conjugados: llovió, se inundó y suspendieron. Cada uno forma una proposición.', 'aplicar')],
+'2': [
+ MEM('Uní cada nexo con la relación que expresa.', [('y', 'suma'), ('o', 'elección'), ('pero', 'oposición'), ('sino', 'corrección')], 'Copulativo, disyuntivo, adversativo que opone y adversativo que corrige.', 'recordar'),
+ MC('[[comparar]] ¿Quién eligió bien el nexo para «No es un perro ___ un zorro»?', ['Lu: | «sino» | corrige lo que se negó', 'Fede: | «pero» | opone dos ideas', 'Sol: | «si no» | expresa una condición'], 'Lu: | «sino» | corrige lo que se negó', 'Después de una negación que se corrige va «sino», en una sola palabra.', 'error'),
+ FB('[[secuencia]] Completá: «Padre ___ hijo» → «siete ___ ocho» → «agua y hielo».', ['e', 'u'], '«Y» pasa a «e» delante del sonido «i»; «o» pasa a «u» delante del sonido «o». Con «hie» se mantiene «y».'),
+ CLA('Ubicá cada oración según la relación entre sus proposiciones.', ['Suma', 'Elección', 'Oposición'], [('Llovía y hacía frío.', 0), ('¿Comemos acá o salimos?', 1), ('Estaba cansado, pero siguió.', 2), ('No vino ni avisó.', 0), ('Pagá en efectivo o con tarjeta.', 1), ('Es tarde, pero el kiosco sigue abierto.', 2)], 'El nexo dice la relación: y y ni suman, o elige, pero opone.', 'analizar')],
+'3': [
+ ORD('[[etapas]] Ordená los pasos para unir dos proposiciones sin nexo.', ['Leer las dos ideas', 'Decidir qué relación tienen', 'Elegir el signo: coma, punto y coma o dos puntos', 'Releer la oración completa'], 'Sin nexo, el signo hace su trabajo: hay que elegirlo según la relación.', 'aplicar'),
+ TAP('[[error]] Tocá la coma que sobra en esta oración.', ['Los vecinos de mi cuadra,', 'organizaron una feria', 'y juntaron alimentos.'], 0, 'No va coma entre el sujeto «los vecinos de mi cuadra» y su verbo «organizaron».'),
+ MC('¿Qué signo conviene en «No pudimos salir ___ llovía sin parar»?', ['Dos puntos, porque la segunda explica la primera', 'Coma, porque son acciones seguidas', 'Punto y coma, porque se oponen', 'Ninguno, porque no hace falta'], 'Dos puntos, porque la segunda explica la primera', 'Los dos puntos anuncian la causa: no pudimos salir: llovía sin parar.', 'analizar'),
+ MS('Marcá las oraciones bien puntuadas.', ['Corrí, pero no llegué.', 'Unos aplaudían; otros silbaban.', 'Mi tío vive en Rosario.', 'Mi tío, vive en Rosario.', 'Corrí pero, no llegué.'], ['Corrí, pero no llegué.', 'Unos aplaudían; otros silbaban.', 'Mi tío vive en Rosario.'], 'La coma va antes de «pero», no después; y nunca entre sujeto y verbo.', 'analizar')],
+'4': [
+ TOK('[[oracion:Idea 1,Nexo,Idea 2]] Uní las ideas para mostrar una oposición. Sobra una ficha.', ['Practicamos toda la semana,', 'pero', 'perdimos el partido.', 'sino'], ['Practicamos toda la semana,', 'pero', 'perdimos el partido.'], 'Practicar y perder se oponen: «pero», con coma delante. «Sino» solo va después de una negación.'),
+ MC('[[comparar]] ¿Qué versión expresa mejor las relaciones entre las ideas?', ['A: | «No fuimos al museo, sino al cine, | y volvimos tarde.»', 'B: | «No fuimos al museo y al cine | y volvimos tarde.»', 'C: | «No fuimos al museo, pero al cine, | o volvimos tarde.»'], 'A: | «No fuimos al museo, sino al cine, | y volvimos tarde.»', 'A corrige con «sino» y suma con «y». B no muestra la corrección y C usa nexos que no corresponden.', 'analizar'),
+ FB('[[secuencia]] Revisá «Estudié mucho y me fue mal». La relación es de ___ → el nexo correcto es ___ → «Estudié mucho, pero me fue mal».', ['oposición', 'pero'], 'Estudiar mucho y que vaya mal se oponen: «pero», con coma delante.'),
+ KWIA('Escribí una oración compuesta de dos o tres proposiciones sobre algo que te pasó esta semana. Usá un nexo que oponga o corrija y puntuala bien.', 'Por ejemplo: «Quería ir al club, pero llovió toda la tarde y me quedé leyendo.» Tiene que haber al menos dos verbos conjugados, un nexo adecuado a la relación y la coma delante de «pero» o «sino».', 'Respuesta posible: una oración con «pero» o «sino», bien puntuada.', 'aplicar', ayuda='Escribí una sola oración, de dos o tres proposiciones.')],
+'5': [
+ escape(NUM('Relámpago. ¿Cuántas proposiciones tiene «Sonó el timbre, salimos al patio y empezó el recreo»?', 3, 'Tres verbos conjugados: sonó, salimos y empezó.')),
+ sopa(['NEXO', 'PROPOSICION', 'COMA', 'PERO', 'SINO', 'COPULATIVO'], 'Encontrá en la sopa de letras seis palabras de la oración compuesta.', 'Son las palabras clave de la misión.'),
+ MEM('Relámpago. Uní cada oración con su forma de unión.', [('Llegó, saludó, se fue.', 'yuxtaposición con comas'), ('Llegó y saludó.', 'nexo copulativo'), ('Llegó, pero no saludó.', 'nexo adversativo'), ('¿Llegó o no llegó?', 'nexo disyuntivo')], 'Las proposiciones se unen con nexo o solo con un signo.', 'aplicar'),
+ TF('Relámpago. En «Mi hermana, llegó tarde» la coma está bien puesta.', 'Falso', 'No va coma entre el sujeto y su verbo.', 'error')]}
+
+EX4 = [
+ [1, NUM('¿Cuántos verbos conjugados tiene «Queríamos salir a pasear, pero empezó a llover»?', 2, 'Queríamos y empezó. «Salir», «pasear» y «llover» no están conjugados.', 'aplicar')],
+ [1, CLA('Ubicá cada oración según sea simple o compuesta.', ['Simple', 'Compuesta'], [('Mis vecinos piensan mudarse.', 0), ('Mis vecinos se mudan y nosotros nos quedamos.', 1), ('Tengo que terminar la tarea.', 0), ('Terminé la tarea; ahora leo.', 1)], 'Se cuentan solo los verbos conjugados.', 'aplicar')],
+ [1, KW('Un compañero dice que «Quiero empezar a correr» es compuesta porque tiene tres verbos. Explicá si tiene razón.', [['no', 'simple'], ['conjugad*', 'quiero', 'uno solo', 'un solo']], 'No: solo «quiero» está conjugado. Para que sea compuesta hacen falta dos o más verbos conjugados.', 2, 'error')],
+ [2, MC('¿Qué nexo completa «No vino el lunes, ___ el martes»?', ['sino', 'pero', 'aunque', 'o'], 'sino', 'Después de una negación que se corrige va «sino».', 'analizar')],
+ [2, FB('Completá con el nexo correcto: «Compré tiza ___ hilo» y «¿Querés agua ___ otra bebida?».', ['e', 'u'], '«Y» pasa a «e» delante de «hi»; «o» pasa a «u» delante de «o».')],
+ [2, ORD('Ordená las palabras para formar una oración compuesta con nexo adversativo.', ['Estaba nublado,', 'pero', 'igual', 'fuimos', 'a la playa.'], 'Primera proposición, coma, «pero» y la segunda proposición.', 'aplicar')],
+ [2, MS('Marcá las oraciones con relación de suma.', ['No llamó ni escribió.', 'Llovía y hacía frío.', 'Estaba cansado, pero siguió.', '¿Venís o te quedás?'], ['No llamó ni escribió.', 'Llovía y hacía frío.'], '«Ni» y «y» son copulativos: suman ideas.', 'aplicar')],
+ [3, SA('¿Qué signo conviene entre «No salgo» y «está lloviendo» para mostrar que la segunda explica la primera? Escribí su nombre.', ['dos puntos', 'los dos puntos'], 'Los dos puntos anuncian una explicación o una causa.', 'aplicar')],
+ [3, TAP('Tocá la parte donde está la coma mal puesta.', ['La profesora de música,', 'trajo una guitarra', 'y nos enseñó una canción.'], 0, 'Separa el sujeto «la profesora de música» de su verbo «trajo».')],
+ [3, TF('Las proposiciones yuxtapuestas se unen sin nexo, solo con un signo de puntuación.', 'Verdadero', 'En la yuxtaposición el signo hace el trabajo del nexo.', 'recordar')],
+ [4, MC('¿Qué versión está mejor escrita?', ['Practiqué toda la tarde, pero no me salió la canción.', 'Practiqué toda la tarde pero, no me salió la canción.', 'Practiqué toda la tarde y no me salió la canción y me enojé y lo dejé.', 'Practiqué toda la tarde sino no me salió la canción.'], 'Practiqué toda la tarde, pero no me salió la canción.', 'La oposición se marca con «pero», con coma delante; sin cadenas de «y».', 'analizar')],
+ [4, KW('Explicá por qué conviene decidir la relación entre las ideas antes de elegir el nexo.', [['relaci*', 'sentido', 'idea*'], ['nexo', 'sumar', 'oponer', 'corregir', 'elegir', 'pero', 'sino']], 'Porque cada nexo expresa una relación distinta: si primero se decide si las ideas se suman, se oponen o se corrigen, se elige el nexo que dice exactamente eso.', 2, 'analizar')],
+ [4, NUM('Una alumna escribió una oración con estas proposiciones unidas por «y»: fuimos a la plaza · jugamos · comimos · volvimos · cenamos. ¿Cuántas proposiciones tiene?', 5, 'Cinco verbos conjugados: demasiadas para una sola oración; conviene dividirla.', 'analizar')]]
+
+CAR4 = {
+ '1': CARPETA(['¿Cómo se distingue una oración simple de una compuesta? Explicá por qué «Necesito empezar a estudiar» es simple.',
+               '¿Qué es una proposición y qué partes tiene?',
+               '«Los vecinos limpiaron la plaza, los chicos pintaron los bancos y la municipalidad puso luces nuevas.»\n\nSeparala en proposiciones, marcá el verbo conjugado y el sujeto de cada una, y señalá cómo están unidas.',
+               'Escribí un párrafo de cinco o seis oraciones sobre una actividad que hayan hecho en familia. Incluí dos oraciones simples y dos compuestas, y subrayá los verbos conjugados de cada una.'],
+              ['analizar', 'recordar', 'aplicar', 'aplicar'],
+              ['Se cuentan los verbos conjugados: una tiene uno y la otra, dos o más. «Necesito empezar a estudiar» es simple porque solo «necesito» está conjugado.',
+               'Es cada parte de una oración compuesta con su propio verbo conjugado; tiene su sujeto (escrito o tácito) y su predicado.',
+               'P1: «Los vecinos limpiaron la plaza» (S: los vecinos). P2: «los chicos pintaron los bancos» (S: los chicos). P3: «la municipalidad puso luces nuevas» (S: la municipalidad). P1 y P2 van yuxtapuestas con coma; P3 se une con «y».',
+               'Ejemplo posible: «El domingo fuimos al río. Mi papá armó el fuego y mi hermana preparó la ensalada…». Revisá: ¿hay dos oraciones simples y dos compuestas? ¿Subrayaste solo los verbos conjugados? ¿Cada proposición tiene su sujeto claro?'],
+              ['pregunta', 'pregunta', 'gramatica', 'escritura']),
+ '2': CARPETA(['¿Qué relación expresa cada clase de nexo coordinante? Dalo con un ejemplo de cada una.',
+               '¿Cuál es la diferencia entre «pero», «sino» y «si no»?',
+               'A: «Estudié mucho y me fue mal.»\nB: «Estudié mucho, pero me fue mal.»\nC: «No estudié mucho, sino lo justo.»\n\nCompará las tres oraciones. ¿Qué relación expresa cada nexo? ¿Cuál cuenta mejor lo que pasó en A y en B?',
+               'Escribí un párrafo de cinco o seis oraciones sobre un plan que salió distinto de lo esperado. Usá al menos un nexo que sume, uno que oponga y uno que corrija, sin repetir.'],
+              ['aplicar', 'aplicar', 'analizar', 'aplicar'],
+              ['Copulativos (y, e, ni) suman: «Llovía y hacía frío». Disyuntivos (o, u) presentan opciones: «¿Venís o te quedás?». Adversativos (pero, sino) oponen: «Estaba cansado, pero siguió».',
+               '«Pero» opone dos ideas que se mantienen; «sino» corrige una negación; «si no» son dos palabras: la condición «si» y la negación «no».',
+               'A suma dos hechos y pierde el contraste; B opone el esfuerzo y el resultado, por eso cuenta mejor lo que pasó; C corrige lo negado con «sino».',
+               'Ejemplo posible: «Queríamos ir a la costa y pasar el día en la playa. Pero el auto no arrancó. No fuimos a la playa, sino a la plaza del barrio…». Revisá: ¿hay un nexo de suma, uno de oposición y uno de corrección? ¿Pusiste coma antes de «pero» y «sino»?'],
+              ['pregunta', 'pregunta', 'comparar', 'escritura']),
+ '3': CARPETA(['¿Qué es la yuxtaposición y qué signos puede usar?',
+               '¿Por qué no va coma entre el sujeto y el verbo? Dalo con un ejemplo correcto y uno incorrecto.',
+               '«Mi abuela, cocina los domingos, los primos traen el postre, nosotros ponemos la mesa pero, nadie lava los platos.»\n\nRevisá la puntuación: decí qué comas sobran, qué signo cambiarías y escribí la oración corregida.',
+               'Escribí un párrafo de cinco o seis oraciones que cuente una mañana apurada. Usá al menos una yuxtaposición con comas, una con punto y coma y una con dos puntos.'],
+              ['recordar', 'analizar', 'aplicar', 'aplicar'],
+              ['Es la unión de proposiciones sin nexo, solo con un signo: coma (acciones seguidas), punto y coma (pausa mayor entre ideas relacionadas) o dos puntos (explicación o consecuencia).',
+               'Porque el sujeto y su verbo forman una unidad que no se separa. Correcto: «Mi tío vive en Rosario». Incorrecto: «Mi tío, vive en Rosario».',
+               'Sobran «Mi abuela, cocina» y «pero, nadie». Conviene un punto y coma antes de «nosotros». Corregida: «Mi abuela cocina los domingos, los primos traen el postre; nosotros ponemos la mesa, pero nadie lava los platos.»',
+               'Ejemplo posible: «Sonó el despertador, salté de la cama, me vestí a las apuradas. Mi hermano desayunaba tranquilo; yo no llegaba ni a tomar la leche…». Revisá: ¿usaste coma, punto y coma y dos puntos? ¿Hay alguna coma entre sujeto y verbo?'],
+              ['pregunta', 'pregunta', 'revisar', 'escritura']),
+ '4': CARPETA(['¿Por qué conviene decidir la relación entre las ideas antes de elegir el nexo?',
+               '¿Qué problema tiene una oración con muchas proposiciones unidas por «y»? ¿Cómo se arregla?',
+               'Ideas sueltas: queríamos hacer la feria en el patio · se largó a llover · el patio no tiene techo · la pasamos al gimnasio · vino mucha gente.\n\nOrganizá las ideas en dos o tres oraciones compuestas, con nexos y signos que muestren la relación entre ellas.',
+               'Escribí un texto de seis a ocho oraciones que cuente cómo resolvieron un problema en tu escuela o en tu barrio. Combiná oraciones simples y compuestas, usá nexos variados y revisá la puntuación.'],
+              ['analizar', 'analizar', 'aplicar', 'aplicar'],
+              ['Porque cada nexo expresa una relación distinta; si primero se decide si las ideas se suman, se oponen o se corrigen, se elige el nexo que dice exactamente eso y no se abusa de «y».',
+               'Se vuelve difícil de seguir y se pierden las relaciones entre las ideas. Se arregla dividiéndola en dos o tres oraciones y usando nexos y signos variados.',
+               'Ejemplo: «Queríamos hacer la feria en el patio, pero se largó a llover. El patio no tiene techo: la pasamos al gimnasio, y vino mucha gente.»',
+               'Ejemplo posible: «En el club se rompió la bomba de agua y no había forma de limpiar los vestuarios. No esperamos al municipio, sino que organizamos una colecta…». Revisá: ¿combinaste simples y compuestas? ¿Los nexos son variados? ¿Revisaste las comas?'],
+              ['pregunta', 'pregunta', 'organizar', 'escritura'])}
+
+
+def ajustes(act, ex, car, extra=None):
+    def f(M):
+        M['act'] = act; M['examen'] = ex
+        for n, fn in car.items(): fn(M['niveles'].setdefault(n, {}))
+        if extra: extra(M)
+    return f
+
+def m3_extra(M):
+    M['practica'] = 'Actividades generales'; M['examen_titulo'] = 'Nivel jefe: el cuento realista'
+def m4_extra(M):
+    M['practica'] = 'Actividades generales'; M['examen_titulo'] = 'Nivel jefe: la oración compuesta'
+
+solo = sys.argv[1:] or ['3', '4']
+if '3' in solo: guardar('contenido/lengua-2/mision-3/mision-3.json', L3, ajustes=ajustes(ACT3, EX3, CAR3, m3_extra))
+if '4' in solo: guardar('contenido/lengua-2/mision-4/mision-4.json', L4, ajustes=ajustes(ACT4, EX4, CAR4, m4_extra))
