@@ -1,9 +1,1868 @@
 {
  "subject_id": "a29bde14-2609-4d6f-b3c6-2562ea53f6bc",
  "tema": 6,
- "practica": "Práctica general: Frankenstein, primera parte",
- "examen_titulo": "Nivel jefe: Frankenstein, primera parte",
- "niveles": {},
- "act": {},
- "examen": []
+ "practica": "Actividades generales",
+ "examen_titulo": "Nivel jefe: el microrrelato",
+ "niveles": {
+  "1": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Qué es un microrrelato",
+      "ejemplo": {
+       "motor": "formato",
+       "p": {
+        "items": [
+         {
+          "tipo": "un microrrelato",
+          "partes": [
+           [
+            "Título",
+            "«Insomnio»",
+            "",
+            "Forma parte del relato: orienta la lectura."
+           ],
+           [
+            "Situación",
+            "Contó ovejas hasta mil.",
+            "",
+            "Una sola situación, presentada al instante."
+           ],
+           [
+            "Giro",
+            "La mil uno le pidió que se callara.",
+            "",
+            "El final cambia lo que esperábamos."
+           ],
+           [
+            "Lector",
+            "Imagina la noche, el cansancio y el absurdo.",
+            "",
+            "El lector completa lo que no se dice."
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿Es un microrrelato o no?",
+        "items": [
+         [
+          "«Heredó el reloj del abuelo. Desde entonces llega tarde a todas partes, igual que él.»",
+          0
+         ],
+         [
+          "«Más vale tarde que nunca.»",
+          1
+         ],
+         [
+          "«Compraron dos pasajes. Volvió uno.»",
+          0
+         ],
+         [
+          "«Se venden bicicletas usadas. Consultar en la esquina.»",
+          1
+         ],
+         [
+          "«Después de buscarla cuarenta años, encontró la llave. La cerradura ya no existía.»",
+          0
+         ],
+         [
+          "«La luna, redonda y blanca, ilumina la plaza.»",
+          1
+         ]
+        ],
+        "cajas": [
+         "Microrrelato",
+         "No es microrrelato"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Microrrelato",
+        "texto": "El microrrelato es una narración brevísima, de pocas líneas, que cuenta una historia completa: hay personajes, una acción y un cambio, aunque gran parte quede sugerida."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Lo que lo distingue de un refrán, un aviso o una descripción es que narra: algo pasa y algo cambia. Su brevedad no es un capricho, sino una manera de contar en la que el lector participa activamente, porque tiene que reponer lo que el texto calla. Por eso un buen microrrelato se lee en segundos y se piensa durante mucho más."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Narra: hay acción y cambio.",
+         "Pocas líneas, una sola situación.",
+         "El lector completa lo que falta."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Cada palabra cuenta",
+      "ejemplo": {
+       "motor": "revision",
+       "p": {
+        "items": [
+         {
+          "nombre": "Borrador de Pía",
+          "borrador": "Una vez, hace muchos años, había un señor que se llamaba Ernesto, que era muy viejito, y que durante toda su vida, todos los días de su vida, había buscado una llave que había perdido. Un día, finalmente, después de mucho, la encontró. Pero cuando fue a la puerta, la cerradura ya no estaba porque la habían cambiado.",
+          "criterios": [
+           [
+            "¿Hay palabras que repiten lo mismo?",
+            false,
+            "«Toda su vida, todos los días de su vida» dice dos veces lo mismo."
+           ],
+           [
+            "¿Se presenta la situación de golpe?",
+            false,
+            "«Una vez, hace muchos años, había un señor…» demora el comienzo."
+           ],
+           [
+            "¿Se conserva el giro final?",
+            true,
+            "Sí: la cerradura ya no está."
+           ],
+           [
+            "¿Se explica de más el final?",
+            false,
+            "«porque la habían cambiado» le quita fuerza."
+           ]
+          ],
+          "final": "Después de buscarla cuarenta años, encontró la llave. La cerradura ya no existía."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "transformar_x",
+       "p": {
+        "consigna": "Condensá cada texto: decí lo mismo con muchas menos palabras, sin perder el giro.",
+        "items": [
+         {
+          "cons": "Dejalo en una o dos oraciones.",
+          "texto": "Había una vez una chica que todas las noches le escribía cartas a su hermano, que vivía muy lejos, y él nunca le contestaba, hasta que un día le llegó una carta, pero era la suya, que volvía porque nadie vivía en esa dirección.",
+          "pide": [
+           "carta|cartas"
+          ],
+          "prohibe": [
+           "había una vez",
+           "todas las noches le escribía cartas a su hermano, que vivía muy lejos"
+          ],
+          "modelo": "Le escribió a su hermano cada noche. Un día, por fin, llegó carta: era la suya, devuelta.",
+          "ayuda": "Sacá «había una vez» y lo que se repite; conservá el final.",
+          "bien": "¡Bien condensado!"
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Condensación",
+        "texto": "La condensación es el trabajo de decir lo máximo con lo mínimo: en el microrrelato se elimina todo lo que se repite o se explica de más, y cada palabra tiene que aportar al sentido."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Fórmulas como «había una vez» o «hace muchos años», las repeticiones y las explicaciones del final suelen sobrar. Lo que queda tiene que ser preciso: un número, un objeto, un verbo bien elegido. Al leer un microrrelato conviene preguntarse por qué el autor eligió cada palabra, porque en tan poco espacio nada está puesto por casualidad."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Sin fórmulas de inicio ni repeticiones.",
+         "El final no se explica.",
+         "Cada palabra está elegida a propósito."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "El microrrelato y otros textos breves",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Textos breves, funciones distintas",
+          "cols": [
+           "Texto",
+           "¿Narra una historia?",
+           "Ejemplo"
+          ],
+          "filas": [
+           [
+            "Microrrelato",
+            "sí: hay acción y cambio",
+            "Compraron dos pasajes. Volvió uno."
+           ],
+           [
+            "Refrán",
+            "no: da un consejo general",
+            "Más vale tarde que nunca."
+           ],
+           [
+            "Chiste",
+            "a veces, pero busca solo la risa",
+            "¿Qué le dijo un pez a otro? Nada."
+           ],
+           [
+            "Poema breve",
+            "no siempre: expresa una imagen o emoción",
+            "La luna sobre el río."
+           ]
+          ],
+          "cierre": "Lo que hace al microrrelato es que cuenta algo que pasa."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí qué clase de texto breve es cada uno.",
+        "items": [
+         {
+          "cons": "«Ojos que no ven, corazón que no siente.»",
+          "ops": [
+           "Refrán",
+           "Microrrelato",
+           "Noticia"
+          ],
+          "ayuda": "Da un consejo general, sin historia."
+         },
+         {
+          "cons": "«Volvió del viaje con una valija nueva. Adentro, la ropa de otro.»",
+          "ops": [
+           "Microrrelato",
+           "Refrán",
+           "Poema"
+          ],
+          "ayuda": "Hay personaje, acción y un giro."
+         },
+         {
+          "cons": "«Atardece. El río se vuelve de cobre.»",
+          "ops": [
+           "Poema breve",
+           "Microrrelato",
+           "Chiste"
+          ],
+          "ayuda": "Expresa una imagen, no cuenta una historia."
+         },
+         {
+          "cons": "«Mi abuela tejió una bufanda tan larga que todavía la están desenrollando en el pueblo vecino.»",
+          "ops": [
+           "Microrrelato",
+           "Refrán",
+           "Noticia"
+          ],
+          "ayuda": "Narra un hecho exagerado con un personaje."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Narratividad",
+        "texto": "La narratividad es el rasgo que distingue al microrrelato de otros textos breves: aunque tenga muy pocas palabras, narra hechos que les ocurren a personajes y produce un cambio."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Un refrán resume una enseñanza, un poema breve fija una imagen y un chiste busca la risa inmediata. El microrrelato, en cambio, cuenta: hay un antes y un después, aunque el lector tenga que reconstruir buena parte. Para reconocerlo alcanza con preguntarse qué pasó y a quién."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Preguntá: ¿qué pasó y a quién?",
+         "Refrán: consejo. Poema: imagen.",
+         "Microrrelato: acción y cambio."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Microrrelato",
+      "definicion": "Es una narración de pocas líneas que cuenta una historia completa con acción y cambio.",
+      "ejemplo": "«Compraron dos pasajes. Volvió uno.»"
+     },
+     {
+      "concepto": "Lector activo",
+      "definicion": "En el microrrelato el lector tiene que reponer lo que el texto calla para entender la historia.",
+      "ejemplo": "imagina por qué volvió solo uno"
+     },
+     {
+      "concepto": "Condensación",
+      "definicion": "Se dice lo máximo con lo mínimo y se elimina todo lo que se repite o se explica de más.",
+      "ejemplo": "«Después de buscarla cuarenta años, encontró la llave»"
+     },
+     {
+      "concepto": "Palabras elegidas",
+      "definicion": "En tan poco espacio cada palabra está puesta a propósito y aporta al sentido del relato.",
+      "ejemplo": "«cuarenta años» dice toda una vida"
+     },
+     {
+      "concepto": "Narratividad",
+      "definicion": "Lo que separa al microrrelato de un refrán o un poema breve es que narra hechos y un cambio.",
+      "ejemplo": "refrán: «Más vale tarde que nunca»"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Qué es un microrrelato y qué lo diferencia de un refrán o de un poema breve?",
+    "¿Por qué en el microrrelato cada palabra tiene que estar elegida con cuidado?",
+    "«Una vez, hace muchísimos años, había una señora muy anciana que todos los días de su vida esperaba en la estación a su hijo, que se había ido lejos. Un día, por fin, el tren trajo una carta. Era de su hijo, que le contaba que ya no iba a volver nunca más.»\n\nCondensá el relato en un microrrelato de no más de veinte palabras. Explicá qué eliminaste y por qué conservaste lo que dejaste.",
+    "Escribí un texto de seis o siete oraciones que explique qué es un microrrelato a alguien que nunca leyó uno. Incluí uno de los ejemplos de la misión y señalá en él la acción y el cambio."
+   ],
+   "carpeta_nivel": [
+    "recordar",
+    "analizar",
+    "aplicar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "transformar",
+    "escritura"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Es una narración brevísima que cuenta una historia completa con acción y cambio. El refrán da un consejo y el poema breve expresa una imagen; ninguno narra.",
+     "Porque el espacio es mínimo: cada palabra aporta al sentido, y lo que sobra o se repite le quita fuerza.",
+     "Ejemplo: «Esperó a su hijo en la estación cada día. Un día llegó una carta: no volvería.» Se eliminaron la fórmula de inicio, «muy anciana» y las repeticiones; se conservaron la espera, la carta y el giro.",
+     "Ejemplo posible: «Un microrrelato es una historia contada en pocas líneas. Por ejemplo, “Compraron dos pasajes. Volvió uno”: la acción es el viaje y el cambio, que vuelve solo uno…». Revisá: ¿definiste el microrrelato? ¿Señalaste acción y cambio? ¿Lo diferenciaste de otros textos breves?"
+    ]
+   }
+  },
+  "2": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "El título forma parte del relato",
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "Microrrelato",
+        "items": [
+         {
+          "nombre": "Mudanza",
+          "texto": "{{Título: «Mudanza»|Sin el título no sabríamos que se están yendo.}} Guardó todo en cajas. {{A la noche, la casa vacía siguió llamándola por su nombre|El título y el final juntos cuentan la despedida.}}.",
+          "cierre": "El título aporta la situación que el texto no dice."
+         },
+         {
+          "nombre": "Diagnóstico",
+          "texto": "{{Título: «Diagnóstico»|Anticipa que se trata de una enfermedad.}} —Tiene que descansar —dijo el médico. {{Fue la primera vez en treinta años que el campo se quedó sin él|Lo que significa descansar para alguien que siempre trabajó.}}.",
+          "cierre": "El título orienta la lectura del final."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada microrrelato con el título que le da sentido.",
+        "items": [
+         {
+          "pares": [
+           [
+            "«Contó ovejas hasta mil. La mil uno le pidió que se callara.»",
+            "Insomnio"
+           ],
+           [
+            "«Guardó todo en cajas. La casa siguió llamándola.»",
+            "Mudanza"
+           ],
+           [
+            "«Heredó el reloj del abuelo. Llega tarde a todas partes, igual que él.»",
+            "Herencia"
+           ],
+           [
+            "«Compraron dos pasajes. Volvió uno.»",
+            "Luna de miel"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Título",
+        "texto": "En el microrrelato el título no es un simple nombre: forma parte del texto y aporta información que el relato no repite, como la situación, el tema o una clave para entender el final."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Como el espacio es mínimo, el título trabaja: puede presentar la situación, anticipar el tema o tender una trampa que el final desarma. Por eso conviene leerlo con atención antes y después del relato. Un mismo texto con otro título puede contar una historia distinta."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "El título aporta información que el texto no dice.",
+         "Se lee antes y después del relato.",
+         "Otro título puede cambiar la historia."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "El final que cambia todo",
+      "ejemplo": {
+       "motor": "clases",
+       "p": {
+        "items": [
+         {
+          "nombre": "Ejemplo 1",
+          "texto": "{{Volvió del viaje con una valija nueva|lo que parece}}. {{Adentro, la ropa de otro|lo que cambia}}."
+         },
+         {
+          "nombre": "Ejemplo 2",
+          "texto": "{{Todas las tardes le leía cuentos a su nieta|lo que parece}}. {{La nena aprendió a leer el día que él olvidó las letras|lo que cambia}}."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí el final que obliga a releer el principio.",
+        "items": [
+         {
+          "cons": "«Durante años saludó al vecino de enfrente por la ventana…»",
+          "ops": [
+           "…hasta que se mudó y supo que la ventana era un espejo.",
+           "…y siempre le devolvía el saludo.",
+           "…porque era una persona muy educada."
+          ],
+          "ayuda": "El final tiene que cambiar el sentido de lo anterior."
+         },
+         {
+          "cons": "«El faro se apagó y los barcos siguieron llegando…»",
+          "ops": [
+           "…guiados por la voz del farero, que ya no estaba.",
+           "…porque era de día.",
+           "…como todas las noches."
+          ],
+          "ayuda": "El giro tiene que sorprender y resignificar."
+         },
+         {
+          "cons": "«Le regalaron un perro para que no estuviera sola…»",
+          "ops": [
+           "…y desde entonces el perro tampoco lo está.",
+           "…y lo llamó Manchita.",
+           "…y lo paseaba a la mañana."
+          ],
+          "ayuda": "El final da vuelta el sentido del regalo."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Final resignificante",
+        "texto": "El final del microrrelato suele resignificar todo lo anterior: aporta un dato o un giro que obliga al lector a volver al comienzo y leerlo de otra manera."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En pocas líneas no hay lugar para desarrollar un desenlace: el final llega de golpe y concentra el efecto. A veces revela algo que estaba oculto, otras invierte la situación y otras deja una imagen que cambia el tono. Por eso una buena lectura de un microrrelato casi siempre incluye una relectura."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "El final concentra el efecto.",
+         "Obliga a releer el comienzo.",
+         "Revela, invierte o cambia el tono."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "De un relato largo a uno brevísimo",
+      "ejemplo": {
+       "motor": "transformar",
+       "p": {
+        "rotulo": "Versión",
+        "items": [
+         {
+          "nombre": "Condensar",
+          "antes": "Durante cuarenta años, Ernesto buscó la llave del portón de la casa de su infancia. La buscó en cajones, en bolsillos, en el jardín. Un día la encontró en un frasco. Corrió hasta la casa, pero la habían demolido y en su lugar había un edificio.",
+          "inicio": "Un relato breve, con muchos detalles.",
+          "pasos": [
+           {
+            "v": "Durante {{cuarenta años}} buscó la llave. Un día la encontró. Corrió hasta la casa: {{la habían demolido}}.",
+            "txt": "Se eliminan los lugares de búsqueda y el nombre: no son esenciales."
+           },
+           {
+            "v": "Después de buscarla cuarenta años, encontró la llave. {{La cerradura ya no existía}}.",
+            "txt": "Se condensa el final en una imagen: la cerradura que ya no existe."
+           }
+          ],
+          "cierre": "Se conserva lo esencial: el tiempo, la búsqueda y el giro."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "Para convertir el relato en microrrelato, ¿qué se conserva y qué se puede omitir?",
+        "items": [
+         [
+          "La búsqueda de cuarenta años",
+          0
+         ],
+         [
+          "Que buscó en cajones, bolsillos y jardín",
+          1
+         ],
+         [
+          "Que la cerradura ya no existe",
+          0
+         ],
+         [
+          "El nombre del personaje",
+          1
+         ],
+         [
+          "Que encontró la llave",
+          0
+         ],
+         [
+          "Que la llave estaba en un frasco",
+          1
+         ]
+        ],
+        "cajas": [
+         "Se conserva",
+         "Se puede omitir"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Lo esencial",
+        "texto": "Pasar de un relato extenso a un microrrelato exige identificar lo esencial de la historia, el conflicto y el giro, y descartar los detalles que el lector puede imaginar solo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Este ejercicio de recorte muestra cómo funciona el género: los nombres, los lugares secundarios y las explicaciones pueden desaparecer sin que se pierda la historia, mientras que el conflicto y el giro final no pueden faltar. Leer un microrrelato también es imaginar cuánto se dejó afuera."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Se conservan el conflicto y el giro.",
+         "Se omiten nombres, lugares y explicaciones.",
+         "El lector imagina lo que se recortó."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Título",
+      "definicion": "En el microrrelato el título forma parte del texto y aporta información que el relato no repite.",
+      "ejemplo": "«Mudanza» cuenta que se están yendo"
+     },
+     {
+      "concepto": "Leer el título dos veces",
+      "definicion": "El título conviene leerlo antes y después del relato, porque el final puede cambiar su sentido.",
+      "ejemplo": "«Luna de miel»: dos pasajes, volvió uno"
+     },
+     {
+      "concepto": "Final resignificante",
+      "definicion": "El final aporta un dato o un giro que obliga a releer el comienzo de otra manera.",
+      "ejemplo": "la ventana era un espejo"
+     },
+     {
+      "concepto": "Lo esencial",
+      "definicion": "Para condensar una historia se conservan el conflicto y el giro, y se descartan los detalles prescindibles.",
+      "ejemplo": "la búsqueda de cuarenta años y la cerradura que ya no existe"
+     },
+     {
+      "concepto": "Recorte",
+      "definicion": "El lector de microrrelatos imagina todo lo que el autor dejó afuera al recortar la historia.",
+      "ejemplo": "por qué demolieron la casa"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Qué función cumple el título en un microrrelato? Explicalo con un ejemplo.",
+    "¿Por qué se dice que el final del microrrelato resignifica el comienzo?",
+    "A: «Título: Mudanza. Guardó todo en cajas. A la noche, la casa vacía siguió llamándola por su nombre.»\nB: «Título: La casa. Guardó todo en cajas. A la noche, la casa vacía siguió llamándola por su nombre.»\n\nCompará las dos versiones. ¿Qué cambia según el título? ¿Cuál cuenta mejor la historia y por qué?",
+    "Elegí uno de los microrrelatos de la misión y escribí un texto de seis o siete oraciones que explique cómo trabajan juntos el título y el final para producir el efecto."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "analizar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "comparar",
+    "escritura"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Forma parte del texto y aporta información que el relato no dice, como la situación o una clave. Ej.: «Insomnio» explica por qué cuenta ovejas.",
+     "Porque aporta un dato o un giro que obliga a volver al principio y leerlo de otra manera.",
+     "Con «Mudanza» el lector sabe que se está yendo y el final se lee como una despedida; con «La casa» el foco está en el lugar y se pierde la situación. A cuenta mejor la historia.",
+     "Ejemplo posible: «En “Luna de miel”, el título anuncia un viaje feliz de una pareja, y el final, “Volvió uno”, lo da vuelta…». Revisá: ¿explicaste qué aporta el título? ¿Mostraste cómo el final cambia el sentido? ¿Usaste palabras del texto?"
+    ]
+   }
+  },
+  "3": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "La elipsis",
+      "ejemplo": {
+       "motor": "linea_tiempo",
+       "p": {
+        "items": [
+         {
+          "nombre": "Dos pasajes",
+          "hechos": [
+           {
+            "t": "Compraron dos pasajes",
+            "c": 1
+           },
+           {
+            "t": "(lo que no se cuenta: el viaje)",
+            "c": 2,
+            "flash": true
+           },
+           {
+            "t": "Volvió uno",
+            "c": 3
+           }
+          ],
+          "marca": "Todo lo que pasó en el viaje queda omitido: es una elipsis.",
+          "cierre": "Lo omitido es justamente lo más importante."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Reconstruí la historia completa que cuenta este microrrelato, en orden.",
+        "items": [
+         {
+          "lista": [
+           "Dos personas compran pasajes para viajar juntas",
+           "Hacen el viaje",
+           "Ocurre algo que el texto no dice",
+           "Vuelve solo una de ellas"
+          ]
+         },
+         {
+          "lista": [
+           "El abuelo le lee cuentos a su nieta",
+           "Pasan los años",
+           "El abuelo empieza a olvidar las letras",
+           "La nieta le lee a él"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Elipsis",
+        "texto": "La elipsis es la omisión deliberada de una parte de la historia, como un tramo de tiempo, una causa o un hecho, que el lector tiene que reponer a partir de lo que sí se dice."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En el microrrelato la elipsis es casi obligatoria: entre una oración y otra pueden pasar años o puede ocurrir lo más importante de la historia. Lejos de ser un defecto, lo omitido produce el efecto: el lector siente el peso de lo que no se cuenta. Reconocer dónde está el salto es la primera tarea de la lectura."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Se omite tiempo, causa o un hecho clave.",
+         "Lo omitido suele ser lo más importante.",
+         "El lector repone el salto."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Reconstruir con pistas",
+      "ejemplo": {
+       "motor": "balanza_argumentos",
+       "p": {
+        "items": [
+         [
+          "«Volvió del viaje con una valija nueva. Adentro, la ropa de otro.» ¿Se equivocó de valija?",
+          [
+           [
+            "Las valijas en el aeropuerto se parecen",
+            "favor",
+            2
+           ],
+           [
+            "Pasa seguido que alguien se lleva la que no es",
+            "favor",
+            1
+           ],
+           [
+            "Dice que la valija es «nueva»: no la tenía antes del viaje",
+            "contra",
+            2
+           ],
+           [
+            "La ropa es «de otro»: alguien que el texto no nombra",
+            "contra",
+            2
+           ]
+          ]
+         ]
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "balanza_argumentos_x",
+       "p": {
+        "items": [
+         [
+          "«Todas las mañanas pone dos tazas en la mesa. Hace un año que toma el café solo.» ¿Vive con alguien?",
+          [
+           [
+            "Pone dos tazas",
+            "favor",
+            1
+           ],
+           [
+            "Lo hace todas las mañanas, como una costumbre",
+            "favor",
+            1
+           ],
+           [
+            "Toma el café solo",
+            "contra",
+            2
+           ],
+           [
+            "«Hace un año» marca un cambio en su vida",
+            "contra",
+            2
+           ]
+          ]
+         ]
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Pistas del texto",
+        "texto": "Para reponer lo omitido, el lector se apoya en las pistas que el texto sí ofrece, como una palabra precisa, un número o un detalle, y descarta las interpretaciones que no se sostienen."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Un microrrelato puede admitir más de una lectura, pero no cualquiera: cada interpretación tiene que apoyarse en datos del texto. «Valija nueva» y «ropa de otro» pesan más que la explicación de un simple error. Pesar las pistas, a favor y en contra, es la manera de llegar a la lectura más sólida."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Cada interpretación se apoya en datos del texto.",
+         "Las palabras precisas pesan más.",
+         "Se descartan las lecturas sin pistas."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "El detalle que cuenta la historia",
+      "ejemplo": {
+       "motor": "clases",
+       "p": {
+        "items": [
+         {
+          "nombre": "Ejemplo 1",
+          "texto": "En la mesa quedaron {{dos tazas|detalle}}. {{Una todavía tibia|detalle que cuenta}}."
+         },
+         {
+          "nombre": "Ejemplo 2",
+          "texto": "En el perchero de la entrada {{seguía colgado su sombrero|detalle que cuenta}}, aunque {{la casa ya estaba en venta|contexto}}."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "marcar_x",
+       "p": {
+        "consigna": "Tocá el detalle que cuenta, por sí solo, la historia.",
+        "items": [
+         {
+          "texto": "[[Volvió a casa|0]] y [[el plato de comida del perro seguía lleno desde el lunes|1]]."
+         },
+         {
+          "texto": "[[Llegó la carta|0]]. [[El sobre tenía su propia letra|1]] [[y el sello era viejo|0]]."
+         },
+         {
+          "texto": "[[En el cumpleaños|0]] [[sobraba una silla|1]] [[y una porción de torta|0]]."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Detalle significativo",
+        "texto": "El detalle significativo es un objeto o un dato concreto que, por sí solo, sugiere una historia entera, y en el microrrelato reemplaza largas explicaciones."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Dos tazas y una todavía tibia dicen que alguien estuvo y acaba de irse; un sombrero en el perchero de una casa en venta habla de una ausencia. El autor elige un detalle en lugar de contar, y el lector lo expande. Por eso, al leer, conviene detenerse en los objetos: casi nunca están de adorno."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Un objeto sugiere una historia entera.",
+         "Reemplaza explicaciones largas.",
+         "Los objetos casi nunca son adorno."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Elipsis",
+      "definicion": "Es la omisión deliberada de una parte de la historia que el lector repone con lo que sí se dice.",
+      "ejemplo": "«Compraron dos pasajes. Volvió uno.»"
+     },
+     {
+      "concepto": "Lo omitido",
+      "definicion": "En el microrrelato, lo que se calla suele ser lo más importante de la historia.",
+      "ejemplo": "lo que pasó durante el viaje"
+     },
+     {
+      "concepto": "Pistas",
+      "definicion": "Toda interpretación tiene que apoyarse en datos concretos del texto, como una palabra o un número.",
+      "ejemplo": "«valija nueva», «ropa de otro»"
+     },
+     {
+      "concepto": "Varias lecturas",
+      "definicion": "Un microrrelato puede admitir más de una lectura, pero no cualquiera: se descartan las que no tienen pistas.",
+      "ejemplo": "¿error de valija o algo más?"
+     },
+     {
+      "concepto": "Detalle significativo",
+      "definicion": "Un objeto o dato concreto que sugiere por sí solo una historia entera reemplaza las explicaciones.",
+      "ejemplo": "dos tazas, una todavía tibia"
+     }
+    ]
+   },
+   "carpeta": [
+    "En «Compraron dos pasajes. Volvió uno», ¿qué parte de la historia se omite? Explicá qué es la elipsis a partir de ese caso.",
+    "¿Qué es un detalle significativo? Dalo con un ejemplo.",
+    "«En el cumpleaños de la abuela sobraba una silla. Nadie se sentó en ella.»\n\n¿Qué historia sugiere este microrrelato? Repone lo que se omite y explicá qué pistas sostienen tu interpretación.",
+    "Elegí uno de los microrrelatos de la misión. Escribí un texto de seis o siete oraciones que reponga la parte de la historia que el autor omitió, apoyándote en las pistas del texto."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "recordar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "inferir",
+    "escritura"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Lo que pasó durante el viaje: por qué volvió solo uno. La elipsis es la omisión deliberada de una parte de la historia. Puede omitir un tramo de tiempo, una causa o un hecho clave.",
+     "Es un objeto o dato concreto que sugiere por sí solo una historia. Ej.: una taza todavía tibia sugiere que alguien acaba de irse.",
+     "Sugiere que alguien de la familia murió o ya no está: la silla que sobra y que nadie ocupa indica una ausencia respetada por todos.",
+     "Ejemplo posible: «En “Compraron dos pasajes. Volvió uno”, lo omitido es qué pasó en el viaje. La pista “volvió uno” indica que alguien no regresó…». Revisá: ¿repusiste lo omitido? ¿Te apoyaste en pistas concretas? ¿Evitaste inventar lo que el texto no sugiere?"
+    ]
+   }
+  },
+  "4": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "El giro final",
+      "ejemplo": {
+       "motor": "clases",
+       "p": {
+        "items": [
+         {
+          "nombre": "Insomnio",
+          "texto": "{{Contó ovejas hasta mil|lo esperado}}. {{La mil uno le pidió que se callara|el giro}}."
+         },
+         {
+          "nombre": "El faro",
+          "texto": "{{El faro se apagó|lo esperado}} y {{los barcos siguieron llegando, guiados por la voz del farero que ya no estaba|el giro}}."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_x",
+       "p": {
+        "consigna": "Elegí el final con giro.",
+        "items": [
+         {
+          "texto": "Durante años regó la planta del balcón. Cuando se mudó, [[la planta lo siguió hasta la casa nueva/la planta se secó/se la regaló a la vecina]]."
+         },
+         {
+          "texto": "El ladrón entró a la casa en silencio. [[En el living lo esperaban los dueños con una torta de cumpleaños/Se llevó el televisor/Salió por la ventana]]."
+         },
+         {
+          "texto": "Escribió una carta de amor perfecta. [[El cartero, al leerla, decidió quedársela/La mandó por correo/La guardó en un cajón]]."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Giro final",
+        "texto": "El giro final es un cambio inesperado en la última línea que invierte la situación o revela algo, y que puede producir humor, inquietud o emoción."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "El microrrelato construye una expectativa con pocas palabras y la desarma en el remate. Según el tono, el giro hace reír, como la oveja que protesta, o deja una sensación inquietante o conmovedora, como el faro. El efecto depende de que el giro esté al final y de que no se explique: si se aclara, pierde fuerza."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Se arma una expectativa y se desarma.",
+         "Puede dar humor, inquietud o emoción.",
+         "Va al final y no se explica."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Reescribir lo conocido",
+      "ejemplo": {
+       "motor": "personaje",
+       "p": {
+        "items": [
+         {
+          "nombre": "El lobo de Caperucita, reescrito",
+          "inicio": "«Cuando la nena cerró el libro, el lobo, todavía con hambre, salió de entre las páginas.»",
+          "antes": {
+           "f": [
+            "dentro del cuento clásico"
+           ],
+           "p": [
+            "villano previsible",
+            "termina vencido"
+           ]
+          },
+          "despues": {
+           "f": [
+            "fuera del libro"
+           ],
+           "p": [
+            "libre",
+            "amenaza al lector real"
+           ]
+          },
+          "cierre": "El microrrelato retoma un cuento conocido y lo da vuelta.",
+          "porque": "El efecto funciona porque el lector conoce la historia original y reconoce el cambio."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada microrrelato con el relato conocido que retoma.",
+        "items": [
+         {
+          "pares": [
+           [
+            "«El lobo, todavía con hambre, salió de entre las páginas.»",
+            "Caperucita Roja"
+           ],
+           [
+            "«Ulises volvió a casa. Penélope había terminado el tejido y se había ido de viaje.»",
+            "la Odisea"
+           ],
+           [
+            "«El príncipe besó a la rana. Ahora son dos ranas muy felices.»",
+            "El príncipe rana"
+           ],
+           [
+            "«A las doce, Cenicienta perdió el zapato y no quiso buscarlo.»",
+            "La Cenicienta"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Intertextualidad",
+        "texto": "La intertextualidad es la relación de un texto con otro anterior que el lector conoce; muchos microrrelatos retoman cuentos, mitos o personajes célebres y los transforman."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La brevedad se apoya en lo que el lector ya sabe: basta nombrar al lobo o a Penélope para evocar una historia entera. El microrrelato agrega un cambio, una continuación imposible o un punto de vista nuevo, y el efecto nace de comparar mentalmente las dos versiones. Sin conocer el texto original, el giro se pierde."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Retoma un relato que el lector conoce.",
+         "Le agrega un cambio o una continuación.",
+         "El efecto nace de comparar las dos versiones."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Leer un microrrelato paso a paso",
+      "ejemplo": {
+       "motor": "formato",
+       "p": {
+        "items": [
+         {
+          "tipo": "una lectura atenta",
+          "partes": [
+           [
+            "1. Título",
+            "«Herencia»",
+            "",
+            "Anticipa el tema: algo que se recibe de otro."
+           ],
+           [
+            "2. Primera lectura",
+            "Heredó el reloj del abuelo. Desde entonces llega tarde a todas partes, igual que él.",
+            "",
+            "Se entiende la situación."
+           ],
+           [
+            "3. El final",
+            "«igual que él»",
+            "",
+            "Se hereda el objeto y también la costumbre."
+           ],
+           [
+            "4. Lo omitido",
+            "La muerte del abuelo y el cariño entre ellos.",
+            "",
+            "Se repone lo que no se dice."
+           ],
+           [
+            "5. Interpretación",
+            "Heredamos más que objetos: también maneras de ser.",
+            "",
+            "La lectura se apoya en las pistas."
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená los pasos para leer un microrrelato con atención.",
+        "items": [
+         {
+          "lista": [
+           "Leer el título y anticipar",
+           "Hacer una primera lectura",
+           "Detenerse en el final",
+           "Reponer lo que se omitió",
+           "Formular una interpretación con pistas"
+          ]
+         },
+         {
+          "lista": [
+           "Mirar el título",
+           "Leer el relato completo",
+           "Buscar el giro",
+           "Pensar qué pasó y no se cuenta",
+           "Explicar qué significa, apoyándose en el texto"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Lectura atenta",
+        "texto": "Leer un microrrelato con atención implica recorrer el título, la situación y el final, reponer lo omitido y llegar a una interpretación apoyada en las pistas del texto."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Como es tan breve, el microrrelato invita a leerlo varias veces. La primera lectura da la situación; la segunda descubre el giro y la elipsis; la tercera permite interpretar. Esa interpretación no es una opinión libre: se sostiene con palabras concretas del texto, como «igual que él» o «volvió uno»."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Título, situación y final.",
+         "Reponer lo omitido.",
+         "Interpretar con pistas del texto."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Giro final",
+      "definicion": "Es un cambio inesperado en la última línea que invierte la situación o revela algo nuevo.",
+      "ejemplo": "la oveja mil uno pide silencio"
+     },
+     {
+      "concepto": "Efectos del giro",
+      "definicion": "Según el tono, el giro puede provocar humor, inquietud o emoción, pero siempre sin explicarse.",
+      "ejemplo": "el faro guiado por la voz del farero"
+     },
+     {
+      "concepto": "Intertextualidad",
+      "definicion": "Es la relación con un texto anterior que el lector conoce y que el microrrelato transforma.",
+      "ejemplo": "el lobo que sale del libro de Caperucita"
+     },
+     {
+      "concepto": "Comparar versiones",
+      "definicion": "El efecto intertextual nace de comparar mentalmente la historia original con la nueva.",
+      "ejemplo": "Penélope termina el tejido y se va de viaje"
+     },
+     {
+      "concepto": "Lectura atenta",
+      "definicion": "Se recorren título, situación y final, se repone lo omitido y se interpreta con pistas.",
+      "ejemplo": "«Herencia»: se hereda también la costumbre"
+     }
+    ]
+   },
+   "carpeta": [
+    "En «Contó ovejas hasta mil. La mil uno le pidió que se callara», ¿dónde está el giro y qué efecto produce? ¿Qué otros efectos puede tener un giro final?",
+    "¿Qué es la intertextualidad? Explicalo con un microrrelato de la misión.",
+    "«Cuando la nena cerró el cuento de Caperucita, el lobo, todavía con hambre, salió de entre las páginas.»\n\n¿Te parece un buen microrrelato? Opiná y fundamentá con al menos dos argumentos sobre el giro, la intertextualidad o lo que se omite.",
+    "Escribí un texto de seis o siete oraciones que interprete el microrrelato «Heredó el reloj del abuelo. Desde entonces llega tarde a todas partes, igual que él», siguiendo los pasos de la lectura atenta."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "recordar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "opinar",
+    "escritura"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "El giro está en la última oración: la oveja protesta y eso produce humor. Un giro es un cambio inesperado en la última línea que invierte la situación o revela algo. Puede producir humor, inquietud o emoción.",
+     "Es la relación con un texto anterior que el lector conoce. Ej.: el lobo que sale del libro retoma Caperucita Roja y la transforma.",
+     "Respuesta posible: sí, porque el giro final da miedo al sacar al lobo del cuento, y la intertextualidad hace que con pocas palabras evoquemos toda la historia. Lo omitido (qué hace el lobo) inquieta más.",
+     "Ejemplo posible: «El título implícito sería “Herencia”. En una primera lectura, el nieto recibe un reloj. El final, “igual que él”, muestra que heredó también una costumbre…». Revisá: ¿seguiste los pasos? ¿Repusiste lo omitido? ¿La interpretación se apoya en el texto?"
+    ]
+   }
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "classify",
+    "p": "[[esquema]] Ubicá cada texto breve en su clase.",
+    "o": {
+     "elementos": [
+      "«En boca cerrada no entran moscas.»",
+      "«Noche de invierno. La escarcha dibuja en el vidrio.»",
+      "«Plantó un árbol el día que nació su hijo. Hoy los dos le hacen sombra.»",
+      "«Del dicho al hecho hay mucho trecho.»",
+      "«Le dejó una nota en la heladera. Cuando volvió, la nota tenía respuesta, con su misma letra.»",
+      "«Llueve sobre el techo de chapa: música de agua.»"
+     ],
+     "categorias": [
+      "Microrrelato",
+      "Refrán",
+      "Poema breve"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "«Le dejó una nota en la heladera. Cuando volvió, la nota tenía respuesta, con su misma letra.»": "Microrrelato",
+      "«En boca cerrada no entran moscas.»": "Refrán",
+      "«Llueve sobre el techo de chapa: música de agua.»": "Poema breve",
+      "«Plantó un árbol el día que nació su hijo. Hoy los dos le hacen sombra.»": "Microrrelato",
+      "«Del dicho al hecho hay mucho trecho.»": "Refrán",
+      "«Noche de invierno. La escarcha dibuja en el vidrio.»": "Poema breve"
+     }
+    },
+    "e": "Solo el microrrelato narra hechos con un cambio.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Un compañero condensó un relato, pero arruinó el final. Tocá la línea que le quita fuerza.",
+    "o": {
+     "segmentos": [
+      "Buscó la llave cuarenta años.",
+      "Un día la encontró.",
+      "La cerradura ya no existía,",
+      "porque habían demolido la casa para construir un edificio."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      3
+     ]
+    },
+    "e": "El final no se explica: la imagen de la cerradura que ya no existe alcanza.",
+    "n": "error"
+   },
+   {
+    "t": "numeric",
+    "p": "¿Cuántas palabras le sobran a «Una vez, hace muchos años, encontró la llave» para empezar como un microrrelato «Encontró la llave»?",
+    "o": {},
+    "r": {
+     "acepta": [
+      5
+     ]
+    },
+    "e": "Sobran «Una vez, hace muchos años,»: cinco palabras que demoran el comienzo.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "¿Qué hace que «Compraron dos pasajes. Volvió uno.» sea un microrrelato?",
+    "o": [
+     "Da un consejo útil para la vida de todos los días",
+     "Narra una historia con un cambio, aunque gran parte se omita",
+     "Describe con detalle un paisaje y sus colores",
+     "Tiene rima y un ritmo parecido al de las canciones"
+    ],
+    "r": {
+     "correcta": "Narra una historia con un cambio, aunque gran parte se omita"
+    },
+    "e": "Hay personajes, una acción y un cambio: es narración.",
+    "n": "analizar"
+   }
+  ],
+  "2": [
+   {
+    "t": "matching",
+    "p": "[[memorama]] Uní cada microrrelato con el título que le da sentido.",
+    "o": {
+     "izquierda": [
+      "«Pone dos tazas cada mañana. Toma el café solo.»",
+      "«Durante años regó el ombú. Hoy el ombú le da sombra a su tumba.»",
+      "«Escribió la carta perfecta. El cartero se la quedó.»",
+      "«Contó ovejas hasta mil. La mil uno protestó.»"
+     ],
+     "derecha": [
+      "Costumbre",
+      "Gratitud",
+      "Envidia",
+      "Insomnio"
+     ]
+    },
+    "r": {
+     "pares": {
+      "«Pone dos tazas cada mañana. Toma el café solo.»": "Costumbre",
+      "«Durante años regó el ombú. Hoy el ombú le da sombra a su tumba.»": "Gratitud",
+      "«Escribió la carta perfecta. El cartero se la quedó.»": "Envidia",
+      "«Contó ovejas hasta mil. La mil uno protestó.»": "Insomnio"
+     }
+    },
+    "e": "El título aporta la clave que el texto no dice.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿Qué final obliga a releer el comienzo de «Todos los días saludaba al vecino de enfrente»?",
+    "o": [
+     "Ciro: | «…porque era | una persona | muy amable.»",
+     "Ana: | «…hasta que supo | que la ventana | era un espejo.»",
+     "Beto: | «…y el vecino | le devolvía | el saludo.»"
+    ],
+    "r": {
+     "correcta": "Ana: | «…hasta que supo | que la ventana | era un espejo.»"
+    },
+    "e": "Ese final resignifica todo: el vecino era él mismo.",
+    "n": "analizar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Ordená los pasos para convertir un relato largo en microrrelato.",
+    "o": [
+     "Reescribir en una o dos oraciones",
+     "Leer el relato completo",
+     "Identificar el conflicto y el giro",
+     "Tachar nombres, lugares y explicaciones",
+     "Comprobar que el giro siga al final"
+    ],
+    "r": {
+     "orden": [
+      "Leer el relato completo",
+      "Identificar el conflicto y el giro",
+      "Tachar nombres, lugares y explicaciones",
+      "Reescribir en una o dos oraciones",
+      "Comprobar que el giro siga al final"
+     ]
+    },
+    "e": "Se conserva lo esencial: el conflicto y el giro.",
+    "n": "aplicar"
+   },
+   {
+    "t": "true_false",
+    "p": "En un microrrelato, el título es solo un nombre y no aporta información.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "El título forma parte del texto: aporta la situación o una clave del final.",
+    "n": "error"
+   }
+  ],
+  "3": [
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] Reponé la elipsis de «Le regaló un perro para que no estuviera sola. Desde entonces, el perro tampoco lo está». Primero ella recibe el perro → después ella ___ (lo que no se dice) → ahora el perro acompaña su ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "muere",
+       "se muere",
+       "falta",
+       "se va"
+      ],
+      [
+       "ausencia",
+       "recuerdo",
+       "tumba",
+       "casa vacía"
+      ]
+     ]
+    },
+    "e": "El salto omitido es la muerte o la ausencia de ella; el perro sigue acompañando ese vacío.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿Qué repone el lector en cada microrrelato?",
+    "o": {
+     "elementos": [
+      "«Plantó un árbol el día que nació su hijo. Hoy los dos le hacen sombra.»",
+      "«Compraron dos pasajes. Volvió uno.»",
+      "«El faro se apagó. Los barcos siguieron llegando.»"
+     ],
+     "categorias": [
+      "Un tramo de tiempo",
+      "Una causa",
+      "Un hecho clave"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "«Plantó un árbol el día que nació su hijo. Hoy los dos le hacen sombra.»": "Un tramo de tiempo",
+      "«El faro se apagó. Los barcos siguieron llegando.»": "Una causa",
+      "«Compraron dos pasajes. Volvió uno.»": "Un hecho clave"
+     }
+    },
+    "e": "La elipsis puede omitir tiempo, causas o el hecho más importante.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Lucía interpretó «Volvió del viaje con una valija nueva. Adentro, la ropa de otro». Tocá la línea que no se apoya en el texto.",
+    "o": {
+     "segmentos": [
+      "La valija es nueva: no la tenía antes",
+      "La ropa es de otra persona",
+      "Seguro que la valija tenía un tesoro escondido"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "Ninguna pista del texto habla de un tesoro: esa lectura no se sostiene.",
+    "n": "error"
+   },
+   {
+    "t": "multi_select",
+    "p": "Marcá los detalles que, por sí solos, sugieren una historia.",
+    "o": [
+     "La mesa era de madera",
+     "Un sombrero colgado en una casa en venta",
+     "Una silla de más en el cumpleaños",
+     "El cielo estaba celeste",
+     "Una taza todavía tibia"
+    ],
+    "r": {
+     "correctas": [
+      "Una taza todavía tibia",
+      "Un sombrero colgado en una casa en venta",
+      "Una silla de más en el cumpleaños"
+     ]
+    },
+    "e": "Los detalles significativos sugieren una presencia o una ausencia.",
+    "n": "analizar"
+   }
+  ],
+  "4": [
+   {
+    "t": "matching",
+    "p": "[[causas]] Uní cada giro con el efecto que produce.",
+    "o": {
+     "izquierda": [
+      "La oveja mil uno pide silencio",
+      "El faro guía con la voz del farero muerto",
+      "El lobo sale del libro",
+      "El príncipe y la princesa terminan siendo ranas"
+     ],
+     "derecha": [
+      "inquietud",
+      "humor",
+      "emoción e inquietud",
+      "humor"
+     ]
+    },
+    "r": {
+     "pares": {
+      "La oveja mil uno pide silencio": "humor",
+      "El faro guía con la voz del farero muerto": "emoción e inquietud",
+      "El lobo sale del libro": "inquietud",
+      "El príncipe y la princesa terminan siendo ranas": "humor"
+     }
+    },
+    "e": "El mismo recurso, el giro, puede provocar efectos distintos según el tono.",
+    "n": "analizar"
+   },
+   {
+    "t": "short_answer",
+    "p": "¿Qué relato conocido retoma «Penélope terminó el tejido y se fue de viaje antes de que volviera Ulises»? Escribí su título.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "la odisea",
+      "odisea",
+      "la Odisea"
+     ]
+    },
+    "e": "Penélope y Ulises son personajes de la Odisea: el microrrelato invierte la espera de Penélope.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿Qué remate funciona mejor como giro final?",
+    "o": [
+     "Uma: | «El ladrón entró en silencio | porque no quería despertar | a nadie de la casa.»",
+     "Teo: | «El ladrón entró en silencio. | Se llevó el televisor | y se fue por la puerta.»",
+     "Sol: | «El ladrón entró en silencio. | En el living lo esperaban | con una torta de cumpleaños.»"
+    ],
+    "r": {
+     "correcta": "Sol: | «El ladrón entró en silencio. | En el living lo esperaban | con una torta de cumpleaños.»"
+    },
+    "e": "Sol invierte la expectativa en la última línea; Teo y Uma no sorprenden.",
+    "n": "analizar"
+   },
+   {
+    "t": "keywords",
+    "p": "Leé: «Heredó el reloj del abuelo. Desde entonces llega tarde a todas partes, igual que él». Escribí en tres o cuatro oraciones una interpretación del microrrelato, apoyada en pistas del texto.",
+    "o": {
+     "ayuda": "Apoyate en palabras concretas del texto."
+    },
+    "r": "Interpretación posible: el nieto heredó no solo el objeto sino una manera de ser del abuelo. La pista es «igual que él», que muestra la costumbre compartida. El título implícito (herencia) y la omisión de la muerte del abuelo dejan ver el cariño entre ellos.",
+    "e": "Respuesta posible: se heredan también las costumbres; la pista es «igual que él».",
+    "n": "analizar"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] Relámpago. ¿Qué es la elipsis?",
+    "o": [
+     "Un final que explica al detalle lo que pasó",
+     "Un título largo que resume toda la historia",
+     "La omisión deliberada de una parte de la historia"
+    ],
+    "r": {
+     "correcta": "La omisión deliberada de una parte de la historia"
+    },
+    "e": "Lo omitido lo repone el lector.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "[[sopa]] Encontrá en la sopa de letras seis palabras clave del microrrelato.",
+    "o": [
+     "TITULO",
+     "GIRO",
+     "ELIPSIS",
+     "DETALLE",
+     "BREVEDAD",
+     "LECTOR"
+    ],
+    "r": {
+     "correctas": [
+      "TITULO",
+      "GIRO",
+      "ELIPSIS",
+      "DETALLE",
+      "BREVEDAD",
+      "LECTOR"
+     ]
+    },
+    "e": "Son las palabras clave de la misión.",
+    "n": "recordar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Relámpago. Uní cada recurso con su ejemplo.",
+    "o": {
+     "izquierda": [
+      "Elipsis",
+      "Detalle significativo",
+      "Intertextualidad",
+      "Giro final"
+     ],
+     "derecha": [
+      "Compraron dos pasajes. Volvió uno.",
+      "una taza todavía tibia",
+      "el lobo sale del libro",
+      "la mil uno pide silencio"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Elipsis": "Compraron dos pasajes. Volvió uno.",
+      "Detalle significativo": "una taza todavía tibia",
+      "Intertextualidad": "el lobo sale del libro",
+      "Giro final": "la mil uno pide silencio"
+     }
+    },
+    "e": "Cada recurso del microrrelato con su caso.",
+    "n": "aplicar"
+   },
+   {
+    "t": "true_false",
+    "p": "Relámpago. En el microrrelato conviene explicar el final para que se entienda.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "Si se explica, el giro pierde fuerza: el lector lo completa.",
+    "n": "error"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "classify",
+    "p": "Ubicá cada texto según sea microrrelato o no.",
+    "o": {
+     "elementos": [
+      "«Encontró la llave. La cerradura ya no existía.»",
+      "«Vendo heladera usada, buen estado.»",
+      "«Le dejó la luz prendida. Nunca volvió a apagarla.»",
+      "«Agua que no has de beber, déjala correr.»"
+     ],
+     "categorias": [
+      "Microrrelato",
+      "No es microrrelato"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "«Le dejó la luz prendida. Nunca volvió a apagarla.»": "Microrrelato",
+      "«Agua que no has de beber, déjala correr.»": "No es microrrelato",
+      "«Encontró la llave. La cerradura ya no existía.»": "Microrrelato",
+      "«Vendo heladera usada, buen estado.»": "No es microrrelato"
+     }
+    },
+    "e": "El microrrelato narra hechos con un cambio.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "¿Qué recorte mejora este comienzo: «Había una vez, hace muchísimos años, un señor que se llamaba Ernesto que buscaba una llave»?",
+    "o": [
+     "«Un señor llamado Ernesto, hace años, una vez, buscaba.»",
+     "«Hace muchísimos años, había una vez una llave.»",
+     "«Ernesto buscaba una llave.»",
+     "«Había una vez un señor que buscaba.»"
+    ],
+    "r": {
+     "correcta": "«Ernesto buscaba una llave.»"
+    },
+    "e": "Se eliminan la fórmula de inicio y las repeticiones.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "keywords",
+    "p": "Explicá qué diferencia a un microrrelato de un refrán.",
+    "o": {
+     "ayuda": "Escribí una o dos frases."
+    },
+    "r": {
+     "grupos": [
+      [
+       "narr*",
+       "cuenta",
+       "historia",
+       "hecho*",
+       "acción",
+       "accion"
+      ],
+      [
+       "refrán",
+       "refran",
+       "consejo",
+       "enseñanza",
+       "general"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "El microrrelato narra hechos que les pasan a personajes y produce un cambio; el refrán da un consejo o una enseñanza general, sin historia.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "short_answer",
+    "p": "¿Qué título le pondrías a «Compraron dos pasajes. Volvió uno» para que el final sea más triste? Escribí un título breve.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "luna de miel",
+      "viaje de bodas",
+      "aniversario",
+      "despedida",
+      "el viaje",
+      "vacaciones"
+     ]
+    },
+    "e": "Un título como «Luna de miel» aporta la situación y vuelve más fuerte la ausencia.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "ordering",
+    "p": "Ordená los pasos para leer un microrrelato.",
+    "o": [
+     "Detenerse en el final",
+     "Reponer lo omitido",
+     "Interpretar con pistas",
+     "Hacer una primera lectura",
+     "Leer el título"
+    ],
+    "r": {
+     "orden": [
+      "Leer el título",
+      "Hacer una primera lectura",
+      "Detenerse en el final",
+      "Reponer lo omitido",
+      "Interpretar con pistas"
+     ]
+    },
+    "e": "Título, lectura, final, elipsis e interpretación.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "true_false",
+    "p": "El final de un microrrelato suele obligar a releer el comienzo.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Verdadero"
+    },
+    "e": "El final resignifica lo anterior.",
+    "n": "recordar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "En «Plantó un árbol el día que nació su hijo. Hoy los dos le hacen sombra», ¿qué se omite?",
+    "o": [
+     "Nada, porque todo está dicho en el texto",
+     "Muchos años de crecimiento del árbol y del hijo",
+     "El nombre exacto del árbol que plantó",
+     "El color de la sombra que dan los dos"
+    ],
+    "r": {
+     "correcta": "Muchos años de crecimiento del árbol y del hijo"
+    },
+    "e": "Entre las dos oraciones hay una elipsis de tiempo.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multi_select",
+    "p": "Marcá las interpretaciones que se apoyan en pistas de «Pone dos tazas cada mañana. Hace un año que toma el café solo».",
+    "o": [
+     "Le gusta coleccionar tazas",
+     "Trabaja en una cafetería",
+     "Alguien que vivía con él ya no está",
+     "Hace un año hubo un cambio en su vida",
+     "Mantiene una costumbre de cuando estaba acompañado"
+    ],
+    "r": {
+     "correctas": [
+      "Alguien que vivía con él ya no está",
+      "Mantiene una costumbre de cuando estaba acompañado",
+      "Hace un año hubo un cambio en su vida"
+     ]
+    },
+    "e": "Las dos tazas y «hace un año» sostienen esas lecturas; las otras no tienen pistas.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "tap_text",
+    "p": "Tocá el detalle significativo de este microrrelato.",
+    "o": {
+     "segmentos": [
+      "Llegó a la casa vieja.",
+      "En el perchero seguía su sombrero.",
+      "Afuera, el día estaba nublado."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "El sombrero que sigue colgado sugiere una ausencia: cuenta la historia.",
+    "n": "error"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "numeric",
+    "p": "¿Cuántas palabras forman el giro de «Contó ovejas hasta mil. La mil uno le pidió que se callara»?",
+    "o": {},
+    "r": {
+     "acepta": [
+      8
+     ]
+    },
+    "e": "«La mil uno le pidió que se callara»: ocho palabras que invierten la situación.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "¿Qué es la intertextualidad en un microrrelato?",
+    "o": [
+     "Escribir el relato sin ponerle ningún título",
+     "Explicar el final para que todos lo entiendan",
+     "Usar muchas palabras para describir los lugares",
+     "Retomar un texto conocido y transformarlo"
+    ],
+    "r": {
+     "correcta": "Retomar un texto conocido y transformarlo"
+    },
+    "e": "El efecto nace de comparar con la versión original.",
+    "n": "recordar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "keywords",
+    "p": "Un compañero dice que el lector no hace nada en un microrrelato porque «es muy corto». Explicá si tiene razón.",
+    "o": {
+     "ayuda": "Escribí una o dos frases."
+    },
+    "r": {
+     "grupos": [
+      [
+       "no"
+      ],
+      [
+       "repon*",
+       "complet*",
+       "imagin*",
+       "omit*",
+       "elipsis",
+       "interpret*"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "No: como el microrrelato omite gran parte de la historia, el lector tiene que reponer lo que falta e interpretar a partir de las pistas.",
+    "n": "error"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "fill_blank",
+    "p": "En «El lobo, todavía con hambre, salió de entre las páginas», el texto retoma el cuento de ___ ___.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "Caperucita"
+      ],
+      [
+       "Roja"
+      ]
+     ]
+    },
+    "e": "El lobo con hambre remite a Caperucita Roja: es intertextualidad.",
+    "n": "aplicar"
+   }
+  ]
+ ],
+ "actualizar_preguntas": true
 }

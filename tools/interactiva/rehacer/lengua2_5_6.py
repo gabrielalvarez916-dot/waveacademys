@@ -270,3 +270,223 @@ CAR5 = {
                'Opinión: «yo creo», «es re lindo». Vago: «porque sí», «una cosa de la luz». Falta la causa. Corregida: «El arcoíris aparece cuando la luz del Sol atraviesa gotas de lluvia y se separa en colores, es decir, se descompone.»',
                'Ejemplo posible: «¿Por qué se forma el rocío? (introducción) … Durante la noche el aire se enfría y el vapor se condensa, es decir, se vuelve líquido… (desarrollo) … (cierre)». Revisá: ¿hay tres párrafos? ¿Respondiste la pregunta en el cierre? ¿Sacaste opiniones y palabras vagas?'],
               ['pregunta', 'pregunta', 'revisar', 'escritura'])}
+
+# =====================================================================================================
+# MISIÓN 6 · MICRORRELATO Y CUENTO BREVE (género; ejemplos escritos en sesión, sin textos con derechos)
+# Ya visto: humor e ironía (Lengua I M6), sugerir (Lengua II M2), finales abiertos (M2, M3), inferir (Lengua I M1).
+# =====================================================================================================
+L6 = {}
+L6['1'] = {'temas': [
+ T('Qué es un microrrelato',
+   m('formato', items=[{'tipo': 'un microrrelato', 'partes': [['Título', '«Insomnio»', '', 'Forma parte del relato: orienta la lectura.'], ['Situación', 'Contó ovejas hasta mil.', '', 'Una sola situación, presentada al instante.'], ['Giro', 'La mil uno le pidió que se callara.', '', 'El final cambia lo que esperábamos.'], ['Lector', 'Imagina la noche, el cansancio y el absurdo.', '', 'El lector completa lo que no se dice.']]}]),
+   clas('¿Es un microrrelato o no?', ['Microrrelato', 'No es microrrelato'], [['«Heredó el reloj del abuelo. Desde entonces llega tarde a todas partes, igual que él.»', 0], ['«Más vale tarde que nunca.»', 1], ['«Compraron dos pasajes. Volvió uno.»', 0], ['«Se venden bicicletas usadas. Consultar en la esquina.»', 1], ['«Después de buscarla cuarenta años, encontró la llave. La cerradura ya no existía.»', 0], ['«La luna, redonda y blanca, ilumina la plaza.»', 1]]),
+   ('Microrrelato', 'El microrrelato es una narración brevísima, de pocas líneas, que cuenta una historia completa: hay personajes, una acción y un cambio, aunque gran parte quede sugerida.'),
+   'Lo que lo distingue de un refrán, un aviso o una descripción es que narra: algo pasa y algo cambia. Su brevedad no es un capricho, sino una manera de contar en la que el lector participa activamente, porque tiene que reponer lo que el texto calla. Por eso un buen microrrelato se lee en segundos y se piensa durante mucho más.',
+   ['Narra: hay acción y cambio.', 'Pocas líneas, una sola situación.', 'El lector completa lo que falta.']),
+ T('Cada palabra cuenta',
+   revis(('Borrador de Pía', 'Una vez, hace muchos años, había un señor que se llamaba Ernesto, que era muy viejito, y que durante toda su vida, todos los días de su vida, había buscado una llave que había perdido. Un día, finalmente, después de mucho, la encontró. Pero cuando fue a la puerta, la cerradura ya no estaba porque la habían cambiado.',
+      [('¿Hay palabras que repiten lo mismo?', False, '«Toda su vida, todos los días de su vida» dice dos veces lo mismo.'), ('¿Se presenta la situación de golpe?', False, '«Una vez, hace muchos años, había un señor…» demora el comienzo.'), ('¿Se conserva el giro final?', True, 'Sí: la cerradura ya no está.'), ('¿Se explica de más el final?', False, '«porque la habían cambiado» le quita fuerza.')],
+      'Después de buscarla cuarenta años, encontró la llave. La cerradura ya no existía.')),
+   m('transformar_x', consigna='Condensá cada texto: decí lo mismo con muchas menos palabras, sin perder el giro.', items=[
+     {'cons': 'Dejalo en una o dos oraciones.', 'texto': 'Había una vez una chica que todas las noches le escribía cartas a su hermano, que vivía muy lejos, y él nunca le contestaba, hasta que un día le llegó una carta, pero era la suya, que volvía porque nadie vivía en esa dirección.', 'pide': ['carta|cartas'], 'prohibe': ['había una vez', 'todas las noches le escribía cartas a su hermano, que vivía muy lejos'], 'modelo': 'Le escribió a su hermano cada noche. Un día, por fin, llegó carta: era la suya, devuelta.', 'ayuda': 'Sacá «había una vez» y lo que se repite; conservá el final.', 'bien': '¡Bien condensado!'}]),
+   ('Condensación', 'La condensación es el trabajo de decir lo máximo con lo mínimo: en el microrrelato se elimina todo lo que se repite o se explica de más, y cada palabra tiene que aportar al sentido.'),
+   'Fórmulas como «había una vez» o «hace muchos años», las repeticiones y las explicaciones del final suelen sobrar. Lo que queda tiene que ser preciso: un número, un objeto, un verbo bien elegido. Al leer un microrrelato conviene preguntarse por qué el autor eligió cada palabra, porque en tan poco espacio nada está puesto por casualidad.',
+   ['Sin fórmulas de inicio ni repeticiones.', 'El final no se explica.', 'Cada palabra está elegida a propósito.']),
+ T('El microrrelato y otros textos breves',
+   tabla('Textos breves, funciones distintas', ['Texto', '¿Narra una historia?', 'Ejemplo'], [['Microrrelato', 'sí: hay acción y cambio', 'Compraron dos pasajes. Volvió uno.'], ['Refrán', 'no: da un consejo general', 'Más vale tarde que nunca.'], ['Chiste', 'a veces, pero busca solo la risa', '¿Qué le dijo un pez a otro? Nada.'], ['Poema breve', 'no siempre: expresa una imagen o emoción', 'La luna sobre el río.']], 'Lo que hace al microrrelato es que cuenta algo que pasa.'),
+   eleg('Elegí qué clase de texto breve es cada uno.', [
+     ('«Ojos que no ven, corazón que no siente.»', ['Refrán', 'Microrrelato', 'Noticia'], 'Da un consejo general, sin historia.'),
+     ('«Volvió del viaje con una valija nueva. Adentro, la ropa de otro.»', ['Microrrelato', 'Refrán', 'Poema'], 'Hay personaje, acción y un giro.'),
+     ('«Atardece. El río se vuelve de cobre.»', ['Poema breve', 'Microrrelato', 'Chiste'], 'Expresa una imagen, no cuenta una historia.'),
+     ('«Mi abuela tejió una bufanda tan larga que todavía la están desenrollando en el pueblo vecino.»', ['Microrrelato', 'Refrán', 'Noticia'], 'Narra un hecho exagerado con un personaje.')]),
+   ('Narratividad', 'La narratividad es el rasgo que distingue al microrrelato de otros textos breves: aunque tenga muy pocas palabras, narra hechos que les ocurren a personajes y produce un cambio.'),
+   'Un refrán resume una enseñanza, un poema breve fija una imagen y un chiste busca la risa inmediata. El microrrelato, en cambio, cuenta: hay un antes y un después, aunque el lector tenga que reconstruir buena parte. Para reconocerlo alcanza con preguntarse qué pasó y a quién.',
+   ['Preguntá: ¿qué pasó y a quién?', 'Refrán: consejo. Poema: imagen.', 'Microrrelato: acción y cambio.'])],
+ 'recuerda': [
+  R('Microrrelato', 'Es una narración de pocas líneas que cuenta una historia completa con acción y cambio.', '«Compraron dos pasajes. Volvió uno.»'),
+  R('Lector activo', 'En el microrrelato el lector tiene que reponer lo que el texto calla para entender la historia.', 'imagina por qué volvió solo uno'),
+  R('Condensación', 'Se dice lo máximo con lo mínimo y se elimina todo lo que se repite o se explica de más.', '«Después de buscarla cuarenta años, encontró la llave»'),
+  R('Palabras elegidas', 'En tan poco espacio cada palabra está puesta a propósito y aporta al sentido del relato.', '«cuarenta años» dice toda una vida'),
+  R('Narratividad', 'Lo que separa al microrrelato de un refrán o un poema breve es que narra hechos y un cambio.', 'refrán: «Más vale tarde que nunca»')]}
+
+L6['2'] = {'temas': [
+ T('El título forma parte del relato',
+   marcar('Microrrelato', ('Mudanza', '{{Título: «Mudanza»|Sin el título no sabríamos que se están yendo.}} Guardó todo en cajas. {{A la noche, la casa vacía siguió llamándola por su nombre|El título y el final juntos cuentan la despedida.}}.', 'El título aporta la situación que el texto no dice.'),
+          ('Diagnóstico', '{{Título: «Diagnóstico»|Anticipa que se trata de una enfermedad.}} —Tiene que descansar —dijo el médico. {{Fue la primera vez en treinta años que el campo se quedó sin él|Lo que significa descansar para alguien que siempre trabajó.}}.', 'El título orienta la lectura del final.')),
+   unir('Uní cada microrrelato con el título que le da sentido.', [('«Contó ovejas hasta mil. La mil uno le pidió que se callara.»', 'Insomnio'), ('«Guardó todo en cajas. La casa siguió llamándola.»', 'Mudanza'), ('«Heredó el reloj del abuelo. Llega tarde a todas partes, igual que él.»', 'Herencia'), ('«Compraron dos pasajes. Volvió uno.»', 'Luna de miel')]),
+   ('Título', 'En el microrrelato el título no es un simple nombre: forma parte del texto y aporta información que el relato no repite, como la situación, el tema o una clave para entender el final.'),
+   'Como el espacio es mínimo, el título trabaja: puede presentar la situación, anticipar el tema o tender una trampa que el final desarma. Por eso conviene leerlo con atención antes y después del relato. Un mismo texto con otro título puede contar una historia distinta.',
+   ['El título aporta información que el texto no dice.', 'Se lee antes y después del relato.', 'Otro título puede cambiar la historia.']),
+ T('El final que cambia todo',
+   colores(('Ejemplo 1', '{{Volvió del viaje con una valija nueva|lo que parece}}. {{Adentro, la ropa de otro|lo que cambia}}.'),
+           ('Ejemplo 2', '{{Todas las tardes le leía cuentos a su nieta|lo que parece}}. {{La nena aprendió a leer el día que él olvidó las letras|lo que cambia}}.')),
+   eleg('Elegí el final que obliga a releer el principio.', [
+     ('«Durante años saludó al vecino de enfrente por la ventana…»', ['…hasta que se mudó y supo que la ventana era un espejo.', '…y siempre le devolvía el saludo.', '…porque era una persona muy educada.'], 'El final tiene que cambiar el sentido de lo anterior.'),
+     ('«El faro se apagó y los barcos siguieron llegando…»', ['…guiados por la voz del farero, que ya no estaba.', '…porque era de día.', '…como todas las noches.'], 'El giro tiene que sorprender y resignificar.'),
+     ('«Le regalaron un perro para que no estuviera sola…»', ['…y desde entonces el perro tampoco lo está.', '…y lo llamó Manchita.', '…y lo paseaba a la mañana.'], 'El final da vuelta el sentido del regalo.')]),
+   ('Final resignificante', 'El final del microrrelato suele resignificar todo lo anterior: aporta un dato o un giro que obliga al lector a volver al comienzo y leerlo de otra manera.'),
+   'En pocas líneas no hay lugar para desarrollar un desenlace: el final llega de golpe y concentra el efecto. A veces revela algo que estaba oculto, otras invierte la situación y otras deja una imagen que cambia el tono. Por eso una buena lectura de un microrrelato casi siempre incluye una relectura.',
+   ['El final concentra el efecto.', 'Obliga a releer el comienzo.', 'Revela, invierte o cambia el tono.']),
+ T('De un relato largo a uno brevísimo',
+   transf('Versión', ('Condensar', 'Durante cuarenta años, Ernesto buscó la llave del portón de la casa de su infancia. La buscó en cajones, en bolsillos, en el jardín. Un día la encontró en un frasco. Corrió hasta la casa, pero la habían demolido y en su lugar había un edificio.', 'Un relato breve, con muchos detalles.',
+      [('Durante {{cuarenta años}} buscó la llave. Un día la encontró. Corrió hasta la casa: {{la habían demolido}}.', 'Se eliminan los lugares de búsqueda y el nombre: no son esenciales.'),
+       ('Después de buscarla cuarenta años, encontró la llave. {{La cerradura ya no existía}}.', 'Se condensa el final en una imagen: la cerradura que ya no existe.')],
+      'Se conserva lo esencial: el tiempo, la búsqueda y el giro.')),
+   clas('Para convertir el relato en microrrelato, ¿qué se conserva y qué se puede omitir?', ['Se conserva', 'Se puede omitir'], [['La búsqueda de cuarenta años', 0], ['Que buscó en cajones, bolsillos y jardín', 1], ['Que la cerradura ya no existe', 0], ['El nombre del personaje', 1], ['Que encontró la llave', 0], ['Que la llave estaba en un frasco', 1]]),
+   ('Lo esencial', 'Pasar de un relato extenso a un microrrelato exige identificar lo esencial de la historia, el conflicto y el giro, y descartar los detalles que el lector puede imaginar solo.'),
+   'Este ejercicio de recorte muestra cómo funciona el género: los nombres, los lugares secundarios y las explicaciones pueden desaparecer sin que se pierda la historia, mientras que el conflicto y el giro final no pueden faltar. Leer un microrrelato también es imaginar cuánto se dejó afuera.',
+   ['Se conservan el conflicto y el giro.', 'Se omiten nombres, lugares y explicaciones.', 'El lector imagina lo que se recortó.'])],
+ 'recuerda': [
+  R('Título', 'En el microrrelato el título forma parte del texto y aporta información que el relato no repite.', '«Mudanza» cuenta que se están yendo'),
+  R('Leer el título dos veces', 'El título conviene leerlo antes y después del relato, porque el final puede cambiar su sentido.', '«Luna de miel»: dos pasajes, volvió uno'),
+  R('Final resignificante', 'El final aporta un dato o un giro que obliga a releer el comienzo de otra manera.', 'la ventana era un espejo'),
+  R('Lo esencial', 'Para condensar una historia se conservan el conflicto y el giro, y se descartan los detalles prescindibles.', 'la búsqueda de cuarenta años y la cerradura que ya no existe'),
+  R('Recorte', 'El lector de microrrelatos imagina todo lo que el autor dejó afuera al recortar la historia.', 'por qué demolieron la casa')]}
+
+L6['3'] = {'temas': [
+ T('La elipsis',
+   m('linea_tiempo', items=[{'nombre': 'Dos pasajes', 'hechos': [{'t': 'Compraron dos pasajes', 'c': 1}, {'t': '(lo que no se cuenta: el viaje)', 'c': 2, 'flash': True}, {'t': 'Volvió uno', 'c': 3}], 'marca': 'Todo lo que pasó en el viaje queda omitido: es una elipsis.', 'cierre': 'Lo omitido es justamente lo más importante.'}]),
+   orden('Reconstruí la historia completa que cuenta este microrrelato, en orden.', ['Dos personas compran pasajes para viajar juntas', 'Hacen el viaje', 'Ocurre algo que el texto no dice', 'Vuelve solo una de ellas'], ['El abuelo le lee cuentos a su nieta', 'Pasan los años', 'El abuelo empieza a olvidar las letras', 'La nieta le lee a él']),
+   ('Elipsis', 'La elipsis es la omisión deliberada de una parte de la historia, como un tramo de tiempo, una causa o un hecho, que el lector tiene que reponer a partir de lo que sí se dice.'),
+   'En el microrrelato la elipsis es casi obligatoria: entre una oración y otra pueden pasar años o puede ocurrir lo más importante de la historia. Lejos de ser un defecto, lo omitido produce el efecto: el lector siente el peso de lo que no se cuenta. Reconocer dónde está el salto es la primera tarea de la lectura.',
+   ['Se omite tiempo, causa o un hecho clave.', 'Lo omitido suele ser lo más importante.', 'El lector repone el salto.']),
+ T('Reconstruir con pistas',
+   m('balanza_argumentos', items=[['«Volvió del viaje con una valija nueva. Adentro, la ropa de otro.» ¿Se equivocó de valija?', [['Las valijas en el aeropuerto se parecen', 'favor', 2], ['Pasa seguido que alguien se lleva la que no es', 'favor', 1], ['Dice que la valija es «nueva»: no la tenía antes del viaje', 'contra', 2], ['La ropa es «de otro»: alguien que el texto no nombra', 'contra', 2]]]]),
+   m('balanza_argumentos_x', items=[['«Todas las mañanas pone dos tazas en la mesa. Hace un año que toma el café solo.» ¿Vive con alguien?', [['Pone dos tazas', 'favor', 1], ['Lo hace todas las mañanas, como una costumbre', 'favor', 1], ['Toma el café solo', 'contra', 2], ['«Hace un año» marca un cambio en su vida', 'contra', 2]]]]),
+   ('Pistas del texto', 'Para reponer lo omitido, el lector se apoya en las pistas que el texto sí ofrece, como una palabra precisa, un número o un detalle, y descarta las interpretaciones que no se sostienen.'),
+   'Un microrrelato puede admitir más de una lectura, pero no cualquiera: cada interpretación tiene que apoyarse en datos del texto. «Valija nueva» y «ropa de otro» pesan más que la explicación de un simple error. Pesar las pistas, a favor y en contra, es la manera de llegar a la lectura más sólida.',
+   ['Cada interpretación se apoya en datos del texto.', 'Las palabras precisas pesan más.', 'Se descartan las lecturas sin pistas.']),
+ T('El detalle que cuenta la historia',
+   colores(('Ejemplo 1', 'En la mesa quedaron {{dos tazas|detalle}}. {{Una todavía tibia|detalle que cuenta}}.'),
+           ('Ejemplo 2', 'En el perchero de la entrada {{seguía colgado su sombrero|detalle que cuenta}}, aunque {{la casa ya estaba en venta|contexto}}.')),
+   mx('Tocá el detalle que cuenta, por sí solo, la historia.', '[[Volvió a casa|0]] y [[el plato de comida del perro seguía lleno desde el lunes|1]].', '[[Llegó la carta|0]]. [[El sobre tenía su propia letra|1]] [[y el sello era viejo|0]].', '[[En el cumpleaños|0]] [[sobraba una silla|1]] [[y una porción de torta|0]].'),
+   ('Detalle significativo', 'El detalle significativo es un objeto o un dato concreto que, por sí solo, sugiere una historia entera, y en el microrrelato reemplaza largas explicaciones.'),
+   'Dos tazas y una todavía tibia dicen que alguien estuvo y acaba de irse; un sombrero en el perchero de una casa en venta habla de una ausencia. El autor elige un detalle en lugar de contar, y el lector lo expande. Por eso, al leer, conviene detenerse en los objetos: casi nunca están de adorno.',
+   ['Un objeto sugiere una historia entera.', 'Reemplaza explicaciones largas.', 'Los objetos casi nunca son adorno.'])],
+ 'recuerda': [
+  R('Elipsis', 'Es la omisión deliberada de una parte de la historia que el lector repone con lo que sí se dice.', '«Compraron dos pasajes. Volvió uno.»'),
+  R('Lo omitido', 'En el microrrelato, lo que se calla suele ser lo más importante de la historia.', 'lo que pasó durante el viaje'),
+  R('Pistas', 'Toda interpretación tiene que apoyarse en datos concretos del texto, como una palabra o un número.', '«valija nueva», «ropa de otro»'),
+  R('Varias lecturas', 'Un microrrelato puede admitir más de una lectura, pero no cualquiera: se descartan las que no tienen pistas.', '¿error de valija o algo más?'),
+  R('Detalle significativo', 'Un objeto o dato concreto que sugiere por sí solo una historia entera reemplaza las explicaciones.', 'dos tazas, una todavía tibia')]}
+
+L6['4'] = {'temas': [
+ T('El giro final',
+   colores(('Insomnio', '{{Contó ovejas hasta mil|lo esperado}}. {{La mil uno le pidió que se callara|el giro}}.'),
+           ('El faro', '{{El faro se apagó|lo esperado}} y {{los barcos siguieron llegando, guiados por la voz del farero que ya no estaba|el giro}}.')),
+   compl('Elegí el final con giro.', 'Durante años regó la planta del balcón. Cuando se mudó, [[la planta lo siguió hasta la casa nueva/la planta se secó/se la regaló a la vecina]].', 'El ladrón entró a la casa en silencio. [[En el living lo esperaban los dueños con una torta de cumpleaños/Se llevó el televisor/Salió por la ventana]].', 'Escribió una carta de amor perfecta. [[El cartero, al leerla, decidió quedársela/La mandó por correo/La guardó en un cajón]].'),
+   ('Giro final', 'El giro final es un cambio inesperado en la última línea que invierte la situación o revela algo, y que puede producir humor, inquietud o emoción.'),
+   'El microrrelato construye una expectativa con pocas palabras y la desarma en el remate. Según el tono, el giro hace reír, como la oveja que protesta, o deja una sensación inquietante o conmovedora, como el faro. El efecto depende de que el giro esté al final y de que no se explique: si se aclara, pierde fuerza.',
+   ['Se arma una expectativa y se desarma.', 'Puede dar humor, inquietud o emoción.', 'Va al final y no se explica.']),
+ T('Reescribir lo conocido',
+   m('personaje', items=[{'nombre': 'El lobo de Caperucita, reescrito', 'inicio': '«Cuando la nena cerró el libro, el lobo, todavía con hambre, salió de entre las páginas.»', 'antes': {'f': ['dentro del cuento clásico'], 'p': ['villano previsible', 'termina vencido']}, 'despues': {'f': ['fuera del libro'], 'p': ['libre', 'amenaza al lector real']}, 'cierre': 'El microrrelato retoma un cuento conocido y lo da vuelta.', 'porque': 'El efecto funciona porque el lector conoce la historia original y reconoce el cambio.'}]),
+   unir('Uní cada microrrelato con el relato conocido que retoma.', [('«El lobo, todavía con hambre, salió de entre las páginas.»', 'Caperucita Roja'), ('«Ulises volvió a casa. Penélope había terminado el tejido y se había ido de viaje.»', 'la Odisea'), ('«El príncipe besó a la rana. Ahora son dos ranas muy felices.»', 'El príncipe rana'), ('«A las doce, Cenicienta perdió el zapato y no quiso buscarlo.»', 'La Cenicienta')]),
+   ('Intertextualidad', 'La intertextualidad es la relación de un texto con otro anterior que el lector conoce; muchos microrrelatos retoman cuentos, mitos o personajes célebres y los transforman.'),
+   'La brevedad se apoya en lo que el lector ya sabe: basta nombrar al lobo o a Penélope para evocar una historia entera. El microrrelato agrega un cambio, una continuación imposible o un punto de vista nuevo, y el efecto nace de comparar mentalmente las dos versiones. Sin conocer el texto original, el giro se pierde.',
+   ['Retoma un relato que el lector conoce.', 'Le agrega un cambio o una continuación.', 'El efecto nace de comparar las dos versiones.']),
+ T('Leer un microrrelato paso a paso',
+   m('formato', items=[{'tipo': 'una lectura atenta', 'partes': [['1. Título', '«Herencia»', '', 'Anticipa el tema: algo que se recibe de otro.'], ['2. Primera lectura', 'Heredó el reloj del abuelo. Desde entonces llega tarde a todas partes, igual que él.', '', 'Se entiende la situación.'], ['3. El final', '«igual que él»', '', 'Se hereda el objeto y también la costumbre.'], ['4. Lo omitido', 'La muerte del abuelo y el cariño entre ellos.', '', 'Se repone lo que no se dice.'], ['5. Interpretación', 'Heredamos más que objetos: también maneras de ser.', '', 'La lectura se apoya en las pistas.']]}]),
+   orden('Ordená los pasos para leer un microrrelato con atención.', ['Leer el título y anticipar', 'Hacer una primera lectura', 'Detenerse en el final', 'Reponer lo que se omitió', 'Formular una interpretación con pistas'], ['Mirar el título', 'Leer el relato completo', 'Buscar el giro', 'Pensar qué pasó y no se cuenta', 'Explicar qué significa, apoyándose en el texto']),
+   ('Lectura atenta', 'Leer un microrrelato con atención implica recorrer el título, la situación y el final, reponer lo omitido y llegar a una interpretación apoyada en las pistas del texto.'),
+   'Como es tan breve, el microrrelato invita a leerlo varias veces. La primera lectura da la situación; la segunda descubre el giro y la elipsis; la tercera permite interpretar. Esa interpretación no es una opinión libre: se sostiene con palabras concretas del texto, como «igual que él» o «volvió uno».',
+   ['Título, situación y final.', 'Reponer lo omitido.', 'Interpretar con pistas del texto.'])],
+ 'recuerda': [
+  R('Giro final', 'Es un cambio inesperado en la última línea que invierte la situación o revela algo nuevo.', 'la oveja mil uno pide silencio'),
+  R('Efectos del giro', 'Según el tono, el giro puede provocar humor, inquietud o emoción, pero siempre sin explicarse.', 'el faro guiado por la voz del farero'),
+  R('Intertextualidad', 'Es la relación con un texto anterior que el lector conoce y que el microrrelato transforma.', 'el lobo que sale del libro de Caperucita'),
+  R('Comparar versiones', 'El efecto intertextual nace de comparar mentalmente la historia original con la nueva.', 'Penélope termina el tejido y se va de viaje'),
+  R('Lectura atenta', 'Se recorren título, situación y final, se repone lo omitido y se interpreta con pistas.', '«Herencia»: se hereda también la costumbre')]}
+
+ACT6 = {
+'1': [
+ CLA('[[esquema]] Ubicá cada texto breve en su clase.', ['Microrrelato', 'Refrán', 'Poema breve'], [('«Le dejó una nota en la heladera. Cuando volvió, la nota tenía respuesta, con su misma letra.»', 0), ('«En boca cerrada no entran moscas.»', 1), ('«Llueve sobre el techo de chapa: música de agua.»', 2), ('«Plantó un árbol el día que nació su hijo. Hoy los dos le hacen sombra.»', 0), ('«Del dicho al hecho hay mucho trecho.»', 1), ('«Noche de invierno. La escarcha dibuja en el vidrio.»', 2)], 'Solo el microrrelato narra hechos con un cambio.'),
+ TAP('[[error]] Un compañero condensó un relato, pero arruinó el final. Tocá la línea que le quita fuerza.', ['Buscó la llave cuarenta años.', 'Un día la encontró.', 'La cerradura ya no existía,', 'porque habían demolido la casa para construir un edificio.'], 3, 'El final no se explica: la imagen de la cerradura que ya no existe alcanza.'),
+ NUM('¿Cuántas palabras le sobran a «Una vez, hace muchos años, encontró la llave» para empezar como un microrrelato «Encontró la llave»?', 5, 'Sobran «Una vez, hace muchos años,»: cinco palabras que demoran el comienzo.', 'aplicar'),
+ MC('¿Qué hace que «Compraron dos pasajes. Volvió uno.» sea un microrrelato?', ['Narra una historia con un cambio, aunque gran parte se omita', 'Tiene rima y un ritmo parecido al de las canciones', 'Da un consejo útil para la vida de todos los días', 'Describe con detalle un paisaje y sus colores'], 'Narra una historia con un cambio, aunque gran parte se omita', 'Hay personajes, una acción y un cambio: es narración.', 'analizar')],
+'2': [
+ MEM('Uní cada microrrelato con el título que le da sentido.', [('«Pone dos tazas cada mañana. Toma el café solo.»', 'Costumbre'), ('«Durante años regó el ombú. Hoy el ombú le da sombra a su tumba.»', 'Gratitud'), ('«Escribió la carta perfecta. El cartero se la quedó.»', 'Envidia'), ('«Contó ovejas hasta mil. La mil uno protestó.»', 'Insomnio')], 'El título aporta la clave que el texto no dice.', 'analizar'),
+ MC('[[comparar]] ¿Qué final obliga a releer el comienzo de «Todos los días saludaba al vecino de enfrente»?', ['Ana: | «…hasta que supo | que la ventana | era un espejo.»', 'Beto: | «…y el vecino | le devolvía | el saludo.»', 'Ciro: | «…porque era | una persona | muy amable.»'], 'Ana: | «…hasta que supo | que la ventana | era un espejo.»', 'Ese final resignifica todo: el vecino era él mismo.', 'analizar'),
+ ORD('[[etapas]] Ordená los pasos para convertir un relato largo en microrrelato.', ['Leer el relato completo', 'Identificar el conflicto y el giro', 'Tachar nombres, lugares y explicaciones', 'Reescribir en una o dos oraciones', 'Comprobar que el giro siga al final'], 'Se conserva lo esencial: el conflicto y el giro.', 'aplicar'),
+ TF('En un microrrelato, el título es solo un nombre y no aporta información.', 'Falso', 'El título forma parte del texto: aporta la situación o una clave del final.', 'error')],
+'3': [
+ FB('[[secuencia]] Reponé la elipsis de «Le regaló un perro para que no estuviera sola. Desde entonces, el perro tampoco lo está». Primero ella recibe el perro → después ella ___ (lo que no se dice) → ahora el perro acompaña su ___', [['muere', 'se muere', 'falta', 'se va'], ['ausencia', 'recuerdo', 'tumba', 'casa vacía']], 'El salto omitido es la muerte o la ausencia de ella; el perro sigue acompañando ese vacío.'),
+ CLA('[[esquema]] ¿Qué repone el lector en cada microrrelato?', ['Un tramo de tiempo', 'Una causa', 'Un hecho clave'], [('«Plantó un árbol el día que nació su hijo. Hoy los dos le hacen sombra.»', 0), ('«El faro se apagó. Los barcos siguieron llegando.»', 1), ('«Compraron dos pasajes. Volvió uno.»', 2)], 'La elipsis puede omitir tiempo, causas o el hecho más importante.', 'analizar'),
+ TAP('[[error]] Lucía interpretó «Volvió del viaje con una valija nueva. Adentro, la ropa de otro». Tocá la línea que no se apoya en el texto.', ['La valija es nueva: no la tenía antes', 'La ropa es de otra persona', 'Seguro que la valija tenía un tesoro escondido'], 2, 'Ninguna pista del texto habla de un tesoro: esa lectura no se sostiene.'),
+ MS('Marcá los detalles que, por sí solos, sugieren una historia.', ['Una taza todavía tibia', 'Un sombrero colgado en una casa en venta', 'Una silla de más en el cumpleaños', 'El cielo estaba celeste', 'La mesa era de madera'], ['Una taza todavía tibia', 'Un sombrero colgado en una casa en venta', 'Una silla de más en el cumpleaños'], 'Los detalles significativos sugieren una presencia o una ausencia.', 'analizar')],
+'4': [
+ UNI('[[causas]] Uní cada giro con el efecto que produce.', [('La oveja mil uno pide silencio', 'humor'), ('El faro guía con la voz del farero muerto', 'emoción e inquietud'), ('El lobo sale del libro', 'inquietud'), ('El príncipe y la princesa terminan siendo ranas', 'humor')], 'El mismo recurso, el giro, puede provocar efectos distintos según el tono.', 'analizar'),
+ SA('¿Qué relato conocido retoma «Penélope terminó el tejido y se fue de viaje antes de que volviera Ulises»? Escribí su título.', ['la odisea', 'odisea', 'la Odisea'], 'Penélope y Ulises son personajes de la Odisea: el microrrelato invierte la espera de Penélope.', 'aplicar'),
+ MC('[[comparar]] ¿Qué remate funciona mejor como giro final?', ['Sol: | «El ladrón entró en silencio. | En el living lo esperaban | con una torta de cumpleaños.»', 'Teo: | «El ladrón entró en silencio. | Se llevó el televisor | y se fue por la puerta.»', 'Uma: | «El ladrón entró en silencio | porque no quería despertar | a nadie de la casa.»'], 'Sol: | «El ladrón entró en silencio. | En el living lo esperaban | con una torta de cumpleaños.»', 'Sol invierte la expectativa en la última línea; Teo y Uma no sorprenden.', 'analizar'),
+ KWIA('Leé: «Heredó el reloj del abuelo. Desde entonces llega tarde a todas partes, igual que él». Escribí en tres o cuatro oraciones una interpretación del microrrelato, apoyada en pistas del texto.', 'Interpretación posible: el nieto heredó no solo el objeto sino una manera de ser del abuelo. La pista es «igual que él», que muestra la costumbre compartida. El título implícito (herencia) y la omisión de la muerte del abuelo dejan ver el cariño entre ellos.', 'Respuesta posible: se heredan también las costumbres; la pista es «igual que él».', 'analizar', ayuda='Apoyate en palabras concretas del texto.')],
+'5': [
+ escape(MC('Relámpago. ¿Qué es la elipsis?', ['La omisión deliberada de una parte de la historia', 'Un título largo que resume toda la historia', 'Un final que explica al detalle lo que pasó'], 'La omisión deliberada de una parte de la historia', 'Lo omitido lo repone el lector.')),
+ sopa(['TITULO', 'GIRO', 'ELIPSIS', 'DETALLE', 'BREVEDAD', 'LECTOR'], 'Encontrá en la sopa de letras seis palabras clave del microrrelato.', 'Son las palabras clave de la misión.'),
+ MEM('Relámpago. Uní cada recurso con su ejemplo.', [('Elipsis', 'Compraron dos pasajes. Volvió uno.'), ('Detalle significativo', 'una taza todavía tibia'), ('Intertextualidad', 'el lobo sale del libro'), ('Giro final', 'la mil uno pide silencio')], 'Cada recurso del microrrelato con su caso.', 'aplicar'),
+ TF('Relámpago. En el microrrelato conviene explicar el final para que se entienda.', 'Falso', 'Si se explica, el giro pierde fuerza: el lector lo completa.', 'error')]}
+
+EX6 = [
+ [1, CLA('Ubicá cada texto según sea microrrelato o no.', ['Microrrelato', 'No es microrrelato'], [('«Le dejó la luz prendida. Nunca volvió a apagarla.»', 0), ('«Agua que no has de beber, déjala correr.»', 1), ('«Encontró la llave. La cerradura ya no existía.»', 0), ('«Vendo heladera usada, buen estado.»', 1)], 'El microrrelato narra hechos con un cambio.', 'aplicar')],
+ [1, MC('¿Qué recorte mejora este comienzo: «Había una vez, hace muchísimos años, un señor que se llamaba Ernesto que buscaba una llave»?', ['«Ernesto buscaba una llave.»', '«Había una vez un señor que buscaba.»', '«Hace muchísimos años, había una vez una llave.»', '«Un señor llamado Ernesto, hace años, una vez, buscaba.»'], '«Ernesto buscaba una llave.»', 'Se eliminan la fórmula de inicio y las repeticiones.', 'aplicar')],
+ [1, KW('Explicá qué diferencia a un microrrelato de un refrán.', [['narr*', 'cuenta', 'historia', 'hecho*', 'acción', 'accion'], ['refrán', 'refran', 'consejo', 'enseñanza', 'general']], 'El microrrelato narra hechos que les pasan a personajes y produce un cambio; el refrán da un consejo o una enseñanza general, sin historia.', 2, 'analizar')],
+ [2, SA('¿Qué título le pondrías a «Compraron dos pasajes. Volvió uno» para que el final sea más triste? Escribí un título breve.', ['luna de miel', 'viaje de bodas', 'aniversario', 'despedida', 'el viaje', 'vacaciones'], 'Un título como «Luna de miel» aporta la situación y vuelve más fuerte la ausencia.', 'aplicar')],
+ [2, ORD('Ordená los pasos para leer un microrrelato.', ['Leer el título', 'Hacer una primera lectura', 'Detenerse en el final', 'Reponer lo omitido', 'Interpretar con pistas'], 'Título, lectura, final, elipsis e interpretación.', 'aplicar')],
+ [2, TF('El final de un microrrelato suele obligar a releer el comienzo.', 'Verdadero', 'El final resignifica lo anterior.', 'recordar')],
+ [3, MC('En «Plantó un árbol el día que nació su hijo. Hoy los dos le hacen sombra», ¿qué se omite?', ['Muchos años de crecimiento del árbol y del hijo', 'El nombre exacto del árbol que plantó', 'El color de la sombra que dan los dos', 'Nada, porque todo está dicho en el texto'], 'Muchos años de crecimiento del árbol y del hijo', 'Entre las dos oraciones hay una elipsis de tiempo.', 'analizar')],
+ [3, MS('Marcá las interpretaciones que se apoyan en pistas de «Pone dos tazas cada mañana. Hace un año que toma el café solo».', ['Alguien que vivía con él ya no está', 'Mantiene una costumbre de cuando estaba acompañado', 'Hace un año hubo un cambio en su vida', 'Le gusta coleccionar tazas', 'Trabaja en una cafetería'], ['Alguien que vivía con él ya no está', 'Mantiene una costumbre de cuando estaba acompañado', 'Hace un año hubo un cambio en su vida'], 'Las dos tazas y «hace un año» sostienen esas lecturas; las otras no tienen pistas.', 'analizar')],
+ [3, TAP('Tocá el detalle significativo de este microrrelato.', ['Llegó a la casa vieja.', 'En el perchero seguía su sombrero.', 'Afuera, el día estaba nublado.'], 1, 'El sombrero que sigue colgado sugiere una ausencia: cuenta la historia.')],
+ [4, NUM('¿Cuántas palabras forman el giro de «Contó ovejas hasta mil. La mil uno le pidió que se callara»?', 8, '«La mil uno le pidió que se callara»: ocho palabras que invierten la situación.', 'analizar')],
+ [4, MC('¿Qué es la intertextualidad en un microrrelato?', ['Retomar un texto conocido y transformarlo', 'Escribir el relato sin ponerle ningún título', 'Explicar el final para que todos lo entiendan', 'Usar muchas palabras para describir los lugares'], 'Retomar un texto conocido y transformarlo', 'El efecto nace de comparar con la versión original.', 'recordar')],
+ [4, KW('Un compañero dice que el lector no hace nada en un microrrelato porque «es muy corto». Explicá si tiene razón.', [['no'], ['repon*', 'complet*', 'imagin*', 'omit*', 'elipsis', 'interpret*']], 'No: como el microrrelato omite gran parte de la historia, el lector tiene que reponer lo que falta e interpretar a partir de las pistas.', 2, 'error')],
+ [4, FB('En «El lobo, todavía con hambre, salió de entre las páginas», el texto retoma el cuento de ___ ___.', ['Caperucita', 'Roja'], 'El lobo con hambre remite a Caperucita Roja: es intertextualidad.')]]
+
+CAR6 = {
+ '1': CARPETA(['¿Qué es un microrrelato y qué lo diferencia de un refrán o de un poema breve?',
+               '¿Por qué en el microrrelato cada palabra tiene que estar elegida con cuidado?',
+               '«Una vez, hace muchísimos años, había una señora muy anciana que todos los días de su vida esperaba en la estación a su hijo, que se había ido lejos. Un día, por fin, el tren trajo una carta. Era de su hijo, que le contaba que ya no iba a volver nunca más.»\n\nCondensá el relato en un microrrelato de no más de veinte palabras. Explicá qué eliminaste y por qué conservaste lo que dejaste.',
+               'Escribí un texto de seis o siete oraciones que explique qué es un microrrelato a alguien que nunca leyó uno. Incluí uno de los ejemplos de la misión y señalá en él la acción y el cambio.'],
+              ['recordar', 'analizar', 'aplicar', 'analizar'],
+              ['Es una narración brevísima que cuenta una historia completa con acción y cambio. El refrán da un consejo y el poema breve expresa una imagen; ninguno narra.',
+               'Porque el espacio es mínimo: cada palabra aporta al sentido, y lo que sobra o se repite le quita fuerza.',
+               'Ejemplo: «Esperó a su hijo en la estación cada día. Un día llegó una carta: no volvería.» Se eliminaron la fórmula de inicio, «muy anciana» y las repeticiones; se conservaron la espera, la carta y el giro.',
+               'Ejemplo posible: «Un microrrelato es una historia contada en pocas líneas. Por ejemplo, “Compraron dos pasajes. Volvió uno”: la acción es el viaje y el cambio, que vuelve solo uno…». Revisá: ¿definiste el microrrelato? ¿Señalaste acción y cambio? ¿Lo diferenciaste de otros textos breves?'],
+              ['pregunta', 'pregunta', 'transformar', 'escritura']),
+ '2': CARPETA(['¿Qué función cumple el título en un microrrelato? Explicalo con un ejemplo.',
+               '¿Por qué se dice que el final del microrrelato resignifica el comienzo?',
+               'A: «Título: Mudanza. Guardó todo en cajas. A la noche, la casa vacía siguió llamándola por su nombre.»\nB: «Título: La casa. Guardó todo en cajas. A la noche, la casa vacía siguió llamándola por su nombre.»\n\nCompará las dos versiones. ¿Qué cambia según el título? ¿Cuál cuenta mejor la historia y por qué?',
+               'Elegí uno de los microrrelatos de la misión y escribí un texto de seis o siete oraciones que explique cómo trabajan juntos el título y el final para producir el efecto.'],
+              ['aplicar', 'analizar', 'analizar', 'analizar'],
+              ['Forma parte del texto y aporta información que el relato no dice, como la situación o una clave. Ej.: «Insomnio» explica por qué cuenta ovejas.',
+               'Porque aporta un dato o un giro que obliga a volver al principio y leerlo de otra manera.',
+               'Con «Mudanza» el lector sabe que se está yendo y el final se lee como una despedida; con «La casa» el foco está en el lugar y se pierde la situación. A cuenta mejor la historia.',
+               'Ejemplo posible: «En “Luna de miel”, el título anuncia un viaje feliz de una pareja, y el final, “Volvió uno”, lo da vuelta…». Revisá: ¿explicaste qué aporta el título? ¿Mostraste cómo el final cambia el sentido? ¿Usaste palabras del texto?'],
+              ['pregunta', 'pregunta', 'comparar', 'escritura']),
+ '3': CARPETA(['En «Compraron dos pasajes. Volvió uno», ¿qué parte de la historia se omite? Explicá qué es la elipsis a partir de ese caso.',
+               '¿Qué es un detalle significativo? Dalo con un ejemplo.',
+               '«En el cumpleaños de la abuela sobraba una silla. Nadie se sentó en ella.»\n\n¿Qué historia sugiere este microrrelato? Repone lo que se omite y explicá qué pistas sostienen tu interpretación.',
+               'Elegí uno de los microrrelatos de la misión. Escribí un texto de seis o siete oraciones que reponga la parte de la historia que el autor omitió, apoyándote en las pistas del texto.'],
+              ['aplicar', 'recordar', 'analizar', 'analizar'],
+              ['Lo que pasó durante el viaje: por qué volvió solo uno. La elipsis es la omisión deliberada de una parte de la historia. Puede omitir un tramo de tiempo, una causa o un hecho clave.',
+               'Es un objeto o dato concreto que sugiere por sí solo una historia. Ej.: una taza todavía tibia sugiere que alguien acaba de irse.',
+               'Sugiere que alguien de la familia murió o ya no está: la silla que sobra y que nadie ocupa indica una ausencia respetada por todos.',
+               'Ejemplo posible: «En “Compraron dos pasajes. Volvió uno”, lo omitido es qué pasó en el viaje. La pista “volvió uno” indica que alguien no regresó…». Revisá: ¿repusiste lo omitido? ¿Te apoyaste en pistas concretas? ¿Evitaste inventar lo que el texto no sugiere?'],
+              ['pregunta', 'pregunta', 'inferir', 'escritura']),
+ '4': CARPETA(['En «Contó ovejas hasta mil. La mil uno le pidió que se callara», ¿dónde está el giro y qué efecto produce? ¿Qué otros efectos puede tener un giro final?',
+               '¿Qué es la intertextualidad? Explicalo con un microrrelato de la misión.',
+               '«Cuando la nena cerró el cuento de Caperucita, el lobo, todavía con hambre, salió de entre las páginas.»\n\n¿Te parece un buen microrrelato? Opiná y fundamentá con al menos dos argumentos sobre el giro, la intertextualidad o lo que se omite.',
+               'Escribí un texto de seis o siete oraciones que interprete el microrrelato «Heredó el reloj del abuelo. Desde entonces llega tarde a todas partes, igual que él», siguiendo los pasos de la lectura atenta.'],
+              ['aplicar', 'recordar', 'analizar', 'analizar'],
+              ['El giro está en la última oración: la oveja protesta y eso produce humor. Un giro es un cambio inesperado en la última línea que invierte la situación o revela algo. Puede producir humor, inquietud o emoción.',
+               'Es la relación con un texto anterior que el lector conoce. Ej.: el lobo que sale del libro retoma Caperucita Roja y la transforma.',
+               'Respuesta posible: sí, porque el giro final da miedo al sacar al lobo del cuento, y la intertextualidad hace que con pocas palabras evoquemos toda la historia. Lo omitido (qué hace el lobo) inquieta más.',
+               'Ejemplo posible: «El título implícito sería “Herencia”. En una primera lectura, el nieto recibe un reloj. El final, “igual que él”, muestra que heredó también una costumbre…». Revisá: ¿seguiste los pasos? ¿Repusiste lo omitido? ¿La interpretación se apoya en el texto?'],
+              ['pregunta', 'pregunta', 'opinar', 'escritura'])}
+
+def ajustes(act, ex, car, tit):
+    def f(M):
+        M['act'] = act; M['examen'] = ex; M['practica'] = 'Actividades generales'; M['examen_titulo'] = tit
+        for n, fn in car.items(): fn(M['niveles'].setdefault(n, {}))
+    return f
+
+solo = sys.argv[1:] or ['5', '6']
+if '5' in solo: guardar('contenido/lengua-2/mision-5/mision-5.json', L5, ajustes=ajustes(ACT5, EX5, CAR5, 'Nivel jefe: el texto explicativo'))
+if '6' in solo: guardar('contenido/lengua-2/mision-6/mision-6.json', L6, ajustes=ajustes(ACT6, EX6, CAR6, 'Nivel jefe: el microrrelato'))
