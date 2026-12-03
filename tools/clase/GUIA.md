@@ -220,7 +220,7 @@ Cada misión tiene su etiqueta en `topics.version` (copia en `tools/versiones.js
 
 
 ## Modelo de calidad para Avanzado (obligatorio)
-El modelo son las 4 clases de Lengua II, Misión 1 (`tools/clase/lecciones/leng2-m1-n1..n4.json`, contenido/lengua-2/mision-1.py). Cada clase de Avanzado se arma contra ese ejemplo, no de memoria:
+El modelo son las 4 clases de humor, ironía, parodia y sátira (antes Lengua II, Misión 1; desde el 03/12/2026 guardadas en `tools/clase/pruebas/modelo-avanzado-n1..n4.json`, porque esa misión pasó a ser el repaso de la oración simple). Cada clase de Avanzado se arma contra ese ejemplo, no de memoria:
 - 10 escenas como mínimo, con al menos 8 plantillas distintas (no el mismo molde en todas).
 - Al menos 5 escenas que enseñan (definición, pasos, errores, resumen, tabla, comparar, línea, flujo, causas, texto, corrige, matriz, escala o noticia).
 - Un ejemplo resuelto paso a paso y un error típico explicado.

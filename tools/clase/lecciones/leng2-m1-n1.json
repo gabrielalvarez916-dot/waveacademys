@@ -1,1 +1,268 @@
-{"slug": "leng2-m1-n1", "step_id": "50f5f5a4-fbb1-49d2-833d-1fc9d94119b8", "materia": "Lengua y Literatura II", "titulo": "¿De qué nos reímos?", "sub": "Lengua y Literatura II · Misión 1 · Nivel 1", "escenas": [{"t": "noticia", "cinta": "HUMOR", "titular": "Una risa que nadie esperaba", "bajada": "¿Por qué algo nos da gracia?", "emoji": "😂", "titulo": "EL HUMOR", "sub": "y cómo funciona", "voz": ["Noticia: alguien se ríe a carcajadas con un chiste de una sola línea.", "¿Por qué un chiste de una sola línea nos da gracia, si apenas dice nada?", "Hoy: *cómo funciona el humor*."]}, {"t": "definicion", "palabra": "Incongruencia", "texto": "Contraste entre lo que esperamos y lo que pasa", "emoji": "🎭", "voz": ["Para entender el humor hay una palabra clave: *incongruencia*.", "Es el contraste entre *lo que esperamos* y *lo que pasa*, y de ahí sale la risa. El chiste arma una expectativa y la rompe justo al final."]}, {"t": "antesdespues", "antes": {"cab": "LO QUE ESPERO", "emoji": "🙂", "texto": "Alguien busca sus anteojos"}, "despues": {"cab": "LO QUE PASA", "emoji": "😲", "texto": "¡Los tenía puestos!"}, "voz": ["Mi abuelo busca sus anteojos durante una hora, revisa los cajones y hasta mira debajo de la cama.", "Esperamos que estén perdidos… ¡y *los tenía puestos*!"]}, {"t": "tabla", "titulo": "TRES RECURSOS", "columnas": ["Recurso", "Cómo funciona"], "filas": [["Lo inesperado", "Rompe lo que esperábamos"], ["Exageración", "Agranda algo hasta el absurdo"], ["Juego de palabras", "Una palabra con dos sentidos"]], "voz": ["Hay tres recursos muy usados en cuentos, viñetas y chistes.", "*Lo inesperado*: rompe lo que esperábamos.", "La *exageración*: agranda algo hasta el absurdo.", "Y el *juego de palabras*: una palabra con dos sentidos."]}, {"t": "texto", "oracion": "El electricista tenía un mal día: todo le daba corto.", "marcas": [{"desde": 1, "hasta": 1, "etiqueta": "personaje", "color": "#C3A8FF"}, {"desde": 6, "hasta": 9, "etiqueta": "doble sentido", "color": "#F4B63F"}], "voz": ["Mirá este chiste.", "El *electricista* es el personaje.", "*Todo le daba corto*: corto es un cortocircuito, o algo que no alcanza. Es un juego de palabras."]}, {"t": "clasificar", "cajas": [{"cab": "INESPERADO", "emoji": "😲"}, {"cab": "EXAGERACIÓN", "emoji": "🎈"}], "fichas": [{"txt": "Cae en la torta", "caja": 0}, {"txt": "Un solo cartel", "caja": 1}, {"txt": "Anteojos ya puestos", "caja": 0}, {"txt": "Saludar por mensaje", "caja": 1}], "voz": ["Clasificamos.", "*Cae en la torta* y *anteojos ya puestos* rompen lo que esperábamos.", "El pueblo de un solo cartel y el saludo por mensaje *agrandan* hasta el absurdo."]}, {"t": "vof", "afirmacion": "Para que algo dé risa, siempre hay que burlarse de alguien", "emoji": "🙅", "verdadero": false, "explicacion": "El humor puede reírse de situaciones sin herir a nadie", "voz": ["¿Verdadero o falso?", "Siempre hay que burlarse de alguien.", "¡*Falso*! Se puede reír de *situaciones* y de costumbres, sin herir a nadie. Reír con alguien no es reírse de él."]}, {"t": "pregunta", "pregunta": "¿Qué recurso usa «tenía tanto sueño que podía dormirse parado sobre una pata»?", "opciones": ["Exageración", "Juego de palabras", "Lo inesperado"], "correcta": 0, "voz": ["Te toca.", "«Tenía tanto sueño que podía dormirse parado sobre una pata.»", "Es una *exageración*: agranda el sueño hasta el absurdo, y por eso hace reír."]}, {"t": "errores", "items": [{"mal": "Explicar el chiste mientras se cuenta", "bien": "Contarlo y analizarlo después"}, {"mal": "Creer que el humor siempre ofende", "bien": "Elegir de qué y cómo reírse"}], "voz": ["Errores típicos.", "*Explicar el chiste* mientras se cuenta: pierde la gracia. Mejor contarlo y analizarlo después.", "Y creer que el humor *siempre* es burla."]}, {"t": "resumen", "voz": ["Repasemos.", "El humor nace de la *incongruencia*.", "Sus recursos: lo *inesperado*, la *exageración* y el *juego de palabras*.", "Y conviene reírse de *situaciones*, no de personas.", "¡Clase terminada! Ahora, *a practicar*."], "items": [["INCONGRUENCIA", "lo esperado contra lo que pasa"], ["RECURSOS", "inesperado, exageración, doble sentido"], ["CONTEXTO", "reír con, no de"]], "fin": {"titulo": "¡CLASE TERMINADA!", "sub": "Ahora, a practicar 🚀"}}]}
+{
+ "slug": "leng2-m1-n1",
+ "step_id": "50f5f5a4-fbb1-49d2-833d-1fc9d94119b8",
+ "materia": "Lengua y Literatura II",
+ "titulo": "Sujeto, núcleo y modificadores",
+ "sub": "Lengua y Literatura II · Misión 1 · Nivel 1",
+ "escenas": [
+  {
+   "t": "historia",
+   "personaje": {
+    "nombre": "Martina",
+    "emoji": "👧"
+   },
+   "lugar": "📱",
+   "lineas": [
+    "Le escribe a su mamá: «Llegaron»",
+    "La mamá contesta: «¿Quiénes?»"
+   ],
+   "titulo": "LA ORACIÓN",
+   "sub": "sujeto, núcleo y modificadores",
+   "voz": [
+    "Martina le manda un mensaje a su mamá que dice solamente: llegaron.",
+    "La mamá le responde enseguida: ¿quiénes llegaron?",
+    "Esa pregunta es la que hoy vamos a aprender a contestar: *quién* hace lo que dice el verbo."
+   ]
+  },
+  {
+   "t": "definicion",
+   "palabra": "Verbo conjugado",
+   "texto": "La palabra que cambia con la persona, el número y el tiempo",
+   "emoji": "🔁",
+   "voz": [
+    "Todo análisis arranca por el *verbo conjugado*.",
+    "Es la única palabra de la oración que cambia de forma si cambiás quién hace la acción o cuándo la hace."
+   ]
+  },
+  {
+   "t": "transforma",
+   "titulo": "EL VERBO SE DELATA",
+   "pasos": [
+    {
+     "txt": "Corrimos hasta la esquina",
+     "nota": "oración original"
+    },
+    {
+     "txt": "Correremos hasta la esquina",
+     "nota": "cambio el tiempo: cambia el verbo"
+    },
+    {
+     "txt": "Corrió hasta la esquina",
+     "nota": "cambio la persona: cambia otra vez"
+    },
+    {
+     "txt": "Corrimos → nosotros",
+     "nota": "la desinencia dice quién: sujeto tácito"
+    }
+   ],
+   "voz": [
+    "Mirá este truco para encontrarlo: partimos de corrimos hasta la esquina.",
+    "Si lo paso al futuro, la palabra que se transforma es *correremos*: ese es el verbo.",
+    "Si cambio la persona, vuelve a cambiar: corrió.",
+    "Y la terminación *-imos* ya nos dice quién corre: nosotros. Aunque no esté escrito, ese es el *sujeto tácito*."
+   ]
+  },
+  {
+   "t": "pasos",
+   "titulo": "CÓMO ENCONTRAR EL SUJETO",
+   "items": [
+    {
+     "txt": "Busco el verbo",
+     "emoji": "🔍"
+    },
+    {
+     "txt": "Le pregunto quién o qué",
+     "emoji": "❓"
+    },
+    {
+     "txt": "Paso esa parte a plural",
+     "emoji": "🔄"
+    },
+    {
+     "txt": "Si el verbo cambia, es el sujeto",
+     "emoji": "✅"
+    }
+   ],
+   "voz": [
+    "Para no equivocarte con el sujeto, seguí siempre estos cuatro pasos.",
+    "Primero, buscás el *verbo*.",
+    "Segundo, le preguntás *quién* o *qué* hace esa acción.",
+    "Tercero, pasás esa parte al *plural*.",
+    "Y si el verbo también tiene que cambiar, encontraste el *sujeto*: eso se llama *concordancia*."
+   ]
+  },
+  {
+   "t": "texto",
+   "oracion": "Al final del pasillo apareció una sombra enorme.",
+   "marcas": [
+    {
+     "desde": 0,
+     "hasta": 3,
+     "etiqueta": "PREDICADO"
+    },
+    {
+     "desde": 4,
+     "hasta": 4,
+     "etiqueta": "VERBO"
+    },
+    {
+     "desde": 5,
+     "hasta": 7,
+     "etiqueta": "SUJETO"
+    }
+   ],
+   "voz": [
+    "Probemos con una oración que engaña: al final del pasillo apareció una sombra enorme.",
+    "Lo que está primero, al final del pasillo, no es el sujeto: es parte del *predicado*.",
+    "El verbo es *apareció*.",
+    "¿Qué apareció? Una sombra enorme. Si digo aparecieron unas sombras, el verbo cambia: ese es el *sujeto*, aunque esté al final."
+   ]
+  },
+  {
+   "t": "prediccion",
+   "pregunta": "«Me asustó el ruido». ¿Cuál es el sujeto?",
+   "a": {
+    "txt": "Me",
+    "emoji": "🙋"
+   },
+   "b": {
+    "txt": "el ruido",
+    "emoji": "🔊"
+   },
+   "correcta": "b",
+   "resultado": "«Me asustaron los ruidos»: cambia con el ruido",
+   "voz": [
+    "Ahora decidí vos: me asustó el ruido. ¿Cuál es el sujeto?",
+    "Pensalo con la prueba del plural…",
+    "Es *el ruido*: si digo los ruidos, el verbo pasa a asustaron. Me, en cambio, no concuerda con nada."
+   ]
+  },
+  {
+   "t": "zoom",
+   "niveles": [
+    {
+     "emoji": "📜",
+     "txt": "La oración entera"
+    },
+    {
+     "emoji": "👤",
+     "txt": "El sujeto: las ventanas viejas del caserón"
+    },
+    {
+     "emoji": "🎯",
+     "txt": "El núcleo: ventanas"
+    }
+   ],
+   "voz": [
+    "Hagamos zoom en una oración: las ventanas viejas del caserón golpeaban con el viento.",
+    "Acercamos la lupa al sujeto: las ventanas viejas del caserón.",
+    "Y adentro del sujeto, la palabra central, el *núcleo*: ventanas, un sustantivo."
+   ]
+  },
+  {
+   "t": "bloques",
+   "titulo": "ALREDEDOR DEL NÚCLEO",
+   "items": [
+    {
+     "cab": "MD",
+     "txt": "las, viejas: pegados al núcleo"
+    },
+    {
+     "cab": "N",
+     "txt": "ventanas: la palabra central"
+    },
+    {
+     "cab": "MI",
+     "txt": "del caserón: con preposición"
+    },
+    {
+     "cab": "APOSICIÓN",
+     "txt": "el cuidador: nombra lo mismo"
+    }
+   ],
+   "voz": [
+    "Alrededor del núcleo se acomodan sus acompañantes.",
+    "El *modificador directo* se pega al núcleo sin nada en el medio: las, viejas.",
+    "El *núcleo* es el sustantivo que manda.",
+    "El *modificador indirecto* arranca con una preposición: del caserón.",
+    "Y la *aposición* es otro sustantivo que nombra lo mismo, entre comas: Ramón, el cuidador del parque."
+   ]
+  },
+  {
+   "t": "errores",
+   "items": [
+    {
+     "mal": "El sujeto es lo que está primero",
+     "bien": "Es lo que concuerda con el verbo"
+    },
+    {
+     "mal": "Si no está escrito, no hay sujeto",
+     "bien": "Puede ser tácito"
+    },
+    {
+     "mal": "«Del caserón» es directo",
+     "bien": "Con preposición: indirecto"
+    }
+   ],
+   "voz": [
+    "Ojo con estos tres errores que aparecen todo el tiempo.",
+    "Creer que el sujeto es lo primero que aparece: el sujeto es lo que *concuerda* con el verbo.",
+    "Pensar que si no está escrito no hay sujeto: puede ser *tácito*.",
+    "Y llamar directo a un modificador que empieza con preposición: ese es *indirecto*."
+   ]
+  },
+  {
+   "t": "pregunta",
+   "pregunta": "¿Cuál es el sujeto de «Viajaremos a Mendoza»?",
+   "opciones": [
+    "Tácito: nosotros",
+    "Mendoza",
+    "No tiene sujeto"
+   ],
+   "correcta": 0,
+   "voz": [
+    "Última pregunta antes de practicar.",
+    "¿Cuál es el sujeto de: viajaremos a Mendoza?",
+    "Es tácito: la terminación de *viajaremos* dice nosotros."
+   ]
+  },
+  {
+   "t": "resumen",
+   "items": [
+    [
+     "VERBO",
+     "cambia con persona y tiempo"
+    ],
+    [
+     "SUJETO",
+     "concuerda con el verbo"
+    ],
+    [
+     "TÁCITO",
+     "lo indica la desinencia"
+    ],
+    [
+     "NÚCLEO",
+     "sustantivo central"
+    ],
+    [
+     "MD, MI Y APOSICIÓN",
+     "acompañan al núcleo"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   },
+   "voz": [
+    "Repasemos lo más importante.",
+    "El *verbo* es la palabra que cambia con la persona y el tiempo.",
+    "El *sujeto* es la parte que concuerda con él.",
+    "Si no está escrito, lo dice la desinencia: es *tácito*.",
+    "Dentro del sujeto, el *núcleo* es el sustantivo central.",
+    "Y lo acompañan el modificador directo, el indirecto y la aposición.",
+    "¡Ahora, a practicar!"
+   ]
+  }
+ ]
+}

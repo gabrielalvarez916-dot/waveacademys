@@ -1,1 +1,245 @@
-{"slug": "leng2-m2-n4", "step_id": "17c54fa8-73fa-46c8-b1fe-a7863b0b1ca5", "materia": "Lengua y Literatura II", "titulo": "Escribo un relato de miedo", "sub": "Lengua y Literatura II · Misión 2 · Nivel 4", "escenas": [{"t": "consejo", "titulo": "TU TURNO", "texto": "Planificar y escribir tu propio relato de miedo", "emoji": "📝", "voz": ["Hoy te toca a vos: vas a planificar y escribir tu propio *relato de miedo*, decidiendo dónde pasa, quién cuenta, qué amenaza aparece y cómo termina. Lo vas a hacer en las actividades de este nivel."]}, {"t": "definicion", "palabra": "Plan del relato", "texto": "Decisiones previas a escribir: el lugar, el narrador, la amenaza y el final. Un plan corto evita perderse a mitad del cuento.", "emoji": "🗺️", "voz": ["El *plan del relato* reúne las decisiones antes de escribir.", "Lugar, narrador, amenaza y final: un plan corto evita *perderse* a mitad del cuento."]}, {"t": "sistema", "titulo": "EL PLAN DEL RELATO", "proceso": {"txt": "Escribir", "emoji": "✍️"}, "entradas": [{"tipo": "lugar", "txt": "Un faro abandonado"}, {"tipo": "narrador", "txt": "Primera persona"}], "salidas": [{"tipo": "amenaza", "txt": "Una luz que se enciende sola"}], "voz": ["Veamos un plan completo para un relato.", "El lugar es *un faro abandonado*.", "El narrador cuenta en *primera persona*.", "Y la amenaza es *una luz que se enciende sola*."]}, {"t": "escala", "titulo": "LA TENSIÓN DEL RELATO", "items": [{"txt": "Inicio", "emoji": "🚪", "valor": 1}, {"txt": "Conflicto", "emoji": "🌫️", "valor": 3}, {"txt": "Clímax", "emoji": "⚡", "valor": 6}], "voz": ["La tensión crece a lo largo del relato.", "En el *inicio*, es baja: se presenta el lugar.", "En el *conflicto*, sube, y en el *clímax* llega al punto máximo."]}, {"t": "flujo", "titulo": "CÓMO SE REVISA UN RELATO", "items": [{"txt": "Leer en voz alta", "emoji": "📣"}, {"txt": "Marcar lo que sobra", "emoji": "✂️"}, {"txt": "Sumar un sentido", "emoji": "👃"}, {"txt": "Chequear el narrador", "emoji": "🎙️"}], "voz": ["Revisar un relato lleva cuatro pasos.", "Primero, *leerlo en voz alta*.", "Segundo, *marcar lo que sobra*.", "Tercero, *sumar un sentido*, y cuarto, *chequear que el narrador no cambie*."]}, {"t": "transforma", "titulo": "MEJORAR UNA FRASE", "pasos": [{"txt": "Se oyó algo", "nota": "frase general"}, {"txt": "Se oyó un golpe seco", "nota": "más preciso"}, {"txt": "En el faro, se oyó un golpe seco", "nota": "con lugar"}, {"txt": "En el faro, se oyó un golpe seco que heló mis manos", "nota": "con tacto y narrador"}], "voz": ["Mejoremos una frase paso a paso.", "Se parte de «se oyó algo», una frase muy general.", "Se agrega *un golpe seco* y *el lugar*.", "Y se suma *el tacto* y el narrador: un golpe que heló mis manos."]}, {"t": "patron", "titulo": "PARTES DEL RELATO", "items": ["Inicio", "Conflicto", "Clímax"], "falta": "Final", "regla": "orden de la historia", "voz": ["Miremos el orden de un relato: inicio, conflicto, clímax.", "Cada parte *eleva la tensión* de la anterior.", "Después del clímax viene el *final*."]}, {"t": "errores", "items": [{"mal": "Cambiar de narrador a mitad del cuento", "bien": "Mantener el mismo narrador"}, {"mal": "Resolver el miedo en la primera línea", "bien": "Hacer esperar al lector"}], "voz": ["Errores típicos al escribir un relato.", "*Cambiar de narrador* a mitad del cuento, sin darse cuenta de que el lector se confunde.", "Y *resolver el miedo* en la primera línea, cuando todavía no hubo tiempo de esperar nada."]}, {"t": "pregunta", "pregunta": "¿Qué parte del relato tiene la mayor tensión?", "opciones": ["El clímax", "El inicio", "El título"], "correcta": 0, "voz": ["Te toca: ¿qué parte del relato tiene la mayor tensión?", "¿El clímax, el inicio o el título?", "*El clímax*: es el punto máximo."]}, {"t": "resumen", "voz": ["Repasemos.", "El *plan* define lugar, narrador, amenaza y final.", "El relato tiene *inicio, conflicto, clímax y final*.", "Se *revisa* al terminar.", "¡Clase terminada! Ahora, *a practicar*."], "items": [["PLAN", "lugar, narrador, amenaza, final"], ["ESTRUCTURA", "inicio, conflicto, clímax, final"], ["REVISAR", "releer y mejorar"]], "fin": {"titulo": "¡CLASE TERMINADA!", "sub": "Ahora, a practicar 🚀"}}]}
+{
+ "slug": "leng2-m2-n4",
+ "step_id": "17c54fa8-73fa-46c8-b1fe-a7863b0b1ca5",
+ "materia": "Lengua y Literatura II",
+ "titulo": "El narrador del terror",
+ "sub": "Lengua y Literatura II · Misión 2 · Nivel 4",
+ "escenas": [
+  {
+   "t": "reto",
+   "texto": "¿Por qué una novela de vampiros se escribiría como diarios y cartas?",
+   "segundos": 8,
+   "respuesta": "Para que parezca verdad",
+   "emoji": "📜",
+   "titulo": "EL NARRADOR DEL TERROR",
+   "sub": "testimonios y dudas",
+   "voz": [
+    "Desafío: hay una novela de vampiros famosa armada casi entera con diarios y cartas. ¿Por qué?",
+    "Pensalo ocho segundos.",
+    "Para que *parezca verdad*: no leemos un cuento, leemos las pruebas de quienes lo vivieron."
+   ]
+  },
+  {
+   "t": "definicion",
+   "palabra": "Testimonio",
+   "texto": "Cartas, diarios o confesiones que alguien dejó como prueba de lo que vivió",
+   "emoji": "✉️",
+   "voz": [
+    "En el gótico, el horror suele llegar como *testimonio*.",
+    "Son cartas, diarios, confesiones o manuscritos encontrados que alguien dejó como prueba de lo que le pasó."
+   ]
+  },
+  {
+   "t": "mazo",
+   "titulo": "LOS DOCUMENTOS DEL HORROR",
+   "items": [
+    {
+     "frente": "Diario íntimo",
+     "dorso": "Lo escrito la misma noche del horror",
+     "emoji": "📔"
+    },
+    {
+     "frente": "Carta",
+     "dorso": "Alguien avisa a otro lo que está pasando",
+     "emoji": "✉️"
+    },
+    {
+     "frente": "Manuscrito hallado",
+     "dorso": "Papeles encontrados que nadie explica",
+     "emoji": "📜"
+    }
+   ],
+   "voz": [
+    "Demos vuelta las cartas de este mazo. El *diario íntimo*: lo que se escribe la misma noche en que pasa algo terrible.",
+    "La *carta*: alguien le avisa a otra persona lo que está viviendo.",
+    "Y el *manuscrito hallado*: papeles encontrados en un desván que nadie sabe explicar."
+   ]
+  },
+  {
+   "t": "causas",
+   "causa": {
+    "txt": "Contar con documentos",
+    "emoji": "📂"
+   },
+   "items": [
+    {
+     "txt": "Apariencia de verdad",
+     "emoji": "✅"
+    },
+    {
+     "txt": "El lector se vuelve testigo",
+     "emoji": "👀"
+    },
+    {
+     "txt": "Un final cortado inquieta",
+     "emoji": "✂️"
+    }
+   ],
+   "voz": [
+    "¿Qué gana un relato contado con documentos?",
+    "Primero, *verosimilitud*: apariencia de verdad.",
+    "Segundo, el lector se siente *testigo*, como si los papeles hubieran llegado a sus manos.",
+    "Y tercero, un diario puede *cortarse* en la mitad de una frase: ese silencio dice más que cualquier explicación."
+   ]
+  },
+  {
+   "t": "zoom",
+   "niveles": [
+    {
+     "emoji": "🚢",
+     "txt": "Walton escribe cartas desde el Ártico"
+    },
+    {
+     "emoji": "🧪",
+     "txt": "Victor le cuenta su historia"
+    },
+    {
+     "emoji": "🧟",
+     "txt": "La criatura cuenta la suya"
+    }
+   ],
+   "voz": [
+    "Frankenstein lleva esta idea más lejos. Afuera, el capitán Walton le escribe cartas a su hermana desde el hielo del Ártico.",
+    "Adentro de esas cartas, Victor le cuenta cómo creó a la criatura.",
+    "Y adentro del relato de Victor, la criatura cuenta su propia historia. Es un *relato enmarcado*: historias dentro de historias."
+   ]
+  },
+  {
+   "t": "escala",
+   "titulo": "¿CUÁNTO LE CREEMOS?",
+   "items": [
+    {
+     "txt": "No duerme hace tres noches",
+     "emoji": "😵",
+     "valor": 1
+    },
+    {
+     "txt": "Solo él oye los golpes",
+     "emoji": "👂",
+     "valor": 2
+    },
+    {
+     "txt": "Una vecina también los oyó",
+     "emoji": "👵",
+     "valor": 3
+    },
+    {
+     "txt": "Hay huellas de barro en el piso",
+     "emoji": "👣",
+     "valor": 4
+    }
+   ],
+   "voz": [
+    "Ahora, un narrador que cuenta algo extraño. ¿Cuánto le creemos? Confiesa que no duerme hace tres noches: poca confianza.",
+    "Además, solo él oye los golpes: la duda crece.",
+    "Pero una vecina también los oyó: la balanza se mueve.",
+    "Y hay huellas de barro en el piso. El relato deja pistas para *las dos lecturas*: eso es un *narrador no confiable*."
+   ]
+  },
+  {
+   "t": "datoloco",
+   "texto": "Muchos relatos de terror terminan sin aclarar si lo sobrenatural fue real o imaginado: esa duda sin resolver es parte del efecto.",
+   "emoji": "🤯",
+   "voz": [
+    "Un dato que sorprende:",
+    "muchos clásicos del terror *nunca* aclaran si lo sobrenatural fue real o imaginado. No es un descuido: la duda sin resolver es parte del miedo."
+   ]
+  },
+  {
+   "t": "escape",
+   "titulo": "ESCAPÁ DEL ARCHIVO",
+   "candados": [
+    {
+     "p": "Papeles encontrados que nadie explica",
+     "r": "Manuscrito hallado"
+    },
+    {
+     "p": "Historia contada dentro de otra",
+     "r": "Relato enmarcado"
+    },
+    {
+     "p": "Narrador que no sabemos si dice la verdad",
+     "r": "No confiable"
+    }
+   ],
+   "voz": [
+    "Estás encerrado en el archivo de una mansión. Para salir hay que abrir tres candados.",
+    "Abajo vas a ver la primera pista.",
+    "Papeles encontrados que nadie explica: *manuscrito hallado*.",
+    "Una historia contada dentro de otra: *relato enmarcado*.",
+    "Un narrador al que no sabemos si creerle: *no confiable*. ¡Escapaste!"
+   ]
+  },
+  {
+   "t": "errores",
+   "items": [
+    {
+     "mal": "Un diario es solo un formato",
+     "bien": "Da apariencia de verdad"
+    },
+    {
+     "mal": "Cada narrador cuenta todo",
+     "bien": "Cada uno sabe una parte"
+    },
+    {
+     "mal": "El final tiene que aclarar todo",
+     "bien": "La duda también asusta"
+    }
+   ],
+   "voz": [
+    "Para no confundirte.",
+    "Un diario o una carta no son solo un formato: dan *apariencia de verdad*.",
+    "En un relato enmarcado, cada narrador sabe *una parte*.",
+    "Y el final no tiene que aclararlo todo: la *duda* también asusta."
+   ]
+  },
+  {
+   "t": "pregunta",
+   "pregunta": "¿Qué hace dudar de un narrador?",
+   "opciones": [
+    "Que no duerma hace días",
+    "Que otro testigo lo confirme",
+    "Que haya huellas"
+   ],
+   "correcta": 0,
+   "voz": [
+    "Última pregunta.",
+    "¿Cuál de estos datos hace dudar de lo que cuenta un narrador?",
+    "Que *no duerma* hace días: su estado lo vuelve poco confiable."
+   ]
+  },
+  {
+   "t": "resumen",
+   "items": [
+    [
+     "TESTIMONIO",
+     "cartas, diarios y confesiones"
+    ],
+    [
+     "VEROSIMILITUD",
+     "apariencia de verdad"
+    ],
+    [
+     "RELATO ENMARCADO",
+     "historias dentro de historias"
+    ],
+    [
+     "NO CONFIABLE",
+     "la duda queda abierta"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   },
+   "voz": [
+    "Cerramos la misión.",
+    "El horror gótico llega como *testimonio*: cartas, diarios y confesiones.",
+    "Eso le da *verosimilitud*.",
+    "El *relato enmarcado* pone historias dentro de historias.",
+    "Y el narrador *no confiable* deja la duda abierta.",
+    "¡A practicar!"
+   ]
+  }
+ ]
+}
