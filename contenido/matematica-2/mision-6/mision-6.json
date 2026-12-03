@@ -1702,10 +1702,10 @@
       "55 : 22"
      ],
      "derecha": [
+      "2 : 5",
       "7 : 2",
       "3 : 7",
-      "5 : 2",
-      "2 : 5"
+      "5 : 2"
      ]
     },
     "r": {
@@ -2024,10 +2024,10 @@
       "550 km en 5 h"
      ],
      "derecha": [
-      "45 km/h",
-      "110 km/h",
+      "65 km/h",
       "90 km/h",
-      "65 km/h"
+      "45 km/h",
+      "110 km/h"
      ]
     },
     "r": {
@@ -2133,7 +2133,17 @@
     "o": {
      "ayuda": "Escribí una o dos frases."
     },
-    "r": "Del mapa a la realidad se multiplica: 6 × 10.000 = 60.000 cm, que son 600 m.",
+    "r": {
+     "grupos": [
+      [
+       "multiplic*"
+      ],
+      [
+       "600"
+      ]
+     ],
+     "minimo": 2
+    },
     "e": "Del mapa a la realidad se multiplica: 6 × 10.000 = 60.000 cm, que son 600 m.",
     "n": "error"
    }

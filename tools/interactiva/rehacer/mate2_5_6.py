@@ -25,12 +25,15 @@ def TF(p, ok, e, n='analizar'): return Q('true_false', p, ['Verdadero', 'Falso']
 def NUM(p, v, e, n='aplicar'): return Q('numeric', p, {}, {'acepta': [v]}, e, n)
 def SA(p, ac, e, n='aplicar'): return Q('short_answer', p, {}, {'acepta': ac}, e, n)
 def FB(p, huecos, e, n='aplicar'): return Q('fill_blank', p, [], {'huecos': [h if isinstance(h, list) else [h] for h in huecos]}, e, n)
-def UNI(p, pares, e, n='aplicar'): return Q('matching', p, {'izquierda': [a for a, _ in pares], 'derecha': mez([b for _, b in pares])}, {'pares': dict(pares)}, e, n)
+def UNI(p, pares, e, n='aplicar'):
+    der = mez([b for _, b in pares])  # se mezcla igual para no cambiar el resto del azar
+    if '[[memorama]]' in p: der = [b for _, b in pares]  # memorama: la pareja k de la izquierda es la k de la derecha
+    return Q('matching', p, {'izquierda': [a for a, _ in pares], 'derecha': der}, {'pares': dict(pares)}, e, n)
 def CLA(p, cats, items, e, n='analizar'): return Q('classify', p, {'elementos': mez([a for a, _ in items]), 'categorias': cats}, {'categorias': {a: cats[i] for a, i in items}}, e, n)
 def ORD(p, lista, e, n='analizar'): return Q('ordering', p, mez(lista), {'orden': lista}, e, n)
 def MS(p, ops, ok, e, n='aplicar'): return Q('multi_select', p, mez(ops), {'correctas': ok}, e, n)
 def TAP(p, seg, i, e): return Q('tap_text', p, {'segmentos': seg, 'modo': 'lineas'}, {'tocar': [i]}, e, 'error')
-def KW(p, grupos, ref, e, n='analizar'): return Q('keywords', p, {}, {'grupos': grupos, 'minimo': 1}, ref, n)
+def KW(p, grupos, ref, e, n='analizar'): return Q('keywords', p, {'ayuda': 'Escribí una o dos frases.'}, {'grupos': grupos, 'minimo': len(grupos)}, ref, n)
 
 # =====================================================================================================
 # MISIÓN 5 · PORCENTAJE, INTERÉS Y VARIACIÓN
@@ -374,10 +377,6 @@ EX6 = [
  [4, NUM('Un aceite tiene densidad 0,92 g/cm³. ¿Cuántos gramos pesan 500 cm³?', 460, 'Masa es densidad por volumen: 0,92 × 500 = 460 g.')],
  [4, NUM('Un corredor va a 14,4 km/h. ¿Cuántos metros recorre en cada segundo?', 4, '14,4 km son 14.400 m y 1 hora son 3.600 s. 14.400 ÷ 3.600 = 4 m/s.')],
  [4, ORD('Ordená estas velocidades de la menor a la mayor.', ['8 m/s', '36 km/h', '12 m/s', '54 km/h'], 'Se pasan a la misma unidad: 36 km/h ÷ 3,6 = 10 m/s y 54 km/h ÷ 3,6 = 15 m/s. Orden: 8, 10, 12 y 15 m/s.')]]
-
-for q in [x for a_ in (ACT5, ACT6) for l in a_.values() for x in l] + [e[1] for e in EX5 + EX6]:
-    if q['t'] == 'keywords' and isinstance(q['r'], dict):
-        ref = q['e']; q['o'] = {'ayuda': 'Escribí una o dos frases.'}; q['r'] = ref
 
 def reemplazar(act, ex):
     def f(M):
