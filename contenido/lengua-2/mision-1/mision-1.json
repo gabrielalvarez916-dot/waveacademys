@@ -1,9 +1,2071 @@
 {
  "subject_id": "a29bde14-2609-4d6f-b3c6-2562ea53f6bc",
  "tema": 1,
- "practica": "Práctica general: el humor, la ironía, la parodia y la sátira",
- "examen_titulo": "Nivel jefe: el humor, la ironía, la parodia y la sátira",
- "niveles": {},
- "act": {},
- "examen": []
+ "practica": "Actividades generales",
+ "examen_titulo": "Nivel jefe: repaso de la oración simple",
+ "niveles": {
+  "1": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "El verbo conjugado y el sujeto tácito",
+      "ejemplo": {
+       "motor": "conjugador",
+       "p": {
+        "verbos": [
+         "caminar",
+         "temer",
+         "escribir"
+        ],
+        "tiempos": [
+         "presente",
+         "pretérito perfecto simple",
+         "pretérito imperfecto",
+         "futuro"
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "marcar_x",
+       "p": {
+        "consigna": "Tocá el verbo conjugado de cada oración.",
+        "items": [
+         {
+          "texto": "[[Al final del pasillo|0]] [[apareció|1]] [[una sombra|0]] [[enorme|0]]."
+         },
+         {
+          "texto": "[[Mis primos|0]] [[viajarán|1]] [[a Córdoba|0]] [[en el verano|0]]."
+         },
+         {
+          "texto": "[[Esa tarde|0]] [[nadie|0]] [[contestaba|1]] [[el teléfono|0]] [[de la casa|0]]."
+         },
+         {
+          "texto": "[[Corrimos|1]] [[hasta la esquina|0]] [[sin parar|0]]."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Verbo conjugado",
+        "texto": "El verbo conjugado es la palabra que cambia de forma según la persona, el número y el tiempo, y es el núcleo de toda oración bimembre."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Para encontrarlo conviene cambiar el tiempo de la oración: la palabra que cambia de forma es el verbo. Su terminación, la desinencia, indica la persona que realiza la acción. Por eso, cuando el sujeto no está escrito, el verbo alcanza para saber quién es: ese sujeto se llama tácito o desinencial."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "«Corrimos» → «correremos»: cambia, es el verbo.",
+         "«Corrimos hasta la esquina»: sujeto tácito, nosotros.",
+         "La persona del sujeto y la del verbo siempre coinciden."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Sujeto y predicado",
+      "ejemplo": {
+       "motor": "oracion",
+       "p": {
+        "items": [
+         {
+          "partes": [
+           [
+            "Al final del pasillo",
+            "P",
+            "Empieza el <b>predicado</b>: no siempre va después del sujeto."
+           ],
+           [
+            "apareció",
+            "P",
+            "El verbo conjugado."
+           ],
+           [
+            "una sombra enorme",
+            "S",
+            "Pregunta: ¿qué apareció? Una sombra enorme. Ese es el <b>sujeto</b>."
+           ]
+          ],
+          "cierre": "El sujeto puede ir al final: se busca preguntando al verbo."
+         },
+         {
+          "partes": [
+           [
+            "Los chicos del tercer piso",
+            "S",
+            "¿Quiénes juegan? Los chicos del tercer piso: <b>sujeto</b>."
+           ],
+           [
+            "juegan al vóley en la terraza",
+            "P",
+            "El resto es el <b>predicado</b>."
+           ]
+          ],
+          "cierre": "Si cambiamos el sujeto a singular, el verbo también cambia: concordancia."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "etiquetar_x",
+       "p": {
+        "consigna": "Tocá una etiqueta y después la parte de la oración. Ojo con el orden.",
+        "items": [
+         {
+          "texto": "[[Me asustó|Predicado]] [[el ruido de la ventana|Sujeto]]"
+         },
+         {
+          "texto": "[[Por la avenida|Predicado]] [[pasaban|Predicado]] [[los camiones del puerto|Sujeto]]"
+         },
+         {
+          "texto": "[[La biblioteca del barrio|Sujeto]] [[cierra a las ocho|Predicado]]"
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Sujeto",
+        "texto": "El sujeto es la parte de la oración que concuerda en persona y número con el verbo conjugado; el predicado es todo lo demás, que contiene al verbo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Para encontrar el sujeto no sirve buscar lo que está primero: hay que preguntarle al verbo quién o qué realiza la acción y comprobar la concordancia. Si al pasar esa parte al plural el verbo también tiene que cambiar, esa parte es el sujeto. Así se resuelven las oraciones con el sujeto al final o en el medio."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "¿Qué apareció? Una sombra → sujeto.",
+         "Prueba: «aparecieron unas sombras»: el verbo cambia.",
+         "El predicado puede quedar partido en dos lugares."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Núcleo, modificadores y aposición",
+      "ejemplo": {
+       "motor": "clases",
+       "p": {
+        "items": [
+         {
+          "nombre": "Sujeto 1",
+          "texto": "{{Las|MD}} {{ventanas|N}} {{viejas|MD}} {{del caserón|MI}} golpeaban con el viento."
+         },
+         {
+          "nombre": "Sujeto 2",
+          "texto": "{{Ramón|N}}, {{el cuidador del parque|aposición}}, cerró el portón temprano."
+         },
+         {
+          "nombre": "Sujeto 3",
+          "texto": "{{Un|MD}} {{perro|N}} {{sin collar|MI}} {{y|nexo}} {{dos|MD}} {{gatos|N}} dormían en la entrada."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "analizar_x",
+       "p": {
+        "consigna": "Analizá el sujeto: llevá cada etiqueta a su palabra o grupo.",
+        "items": [
+         {
+          "bloques": [
+           [
+            "Aquella",
+            "MD"
+           ],
+           [
+            "noche",
+            "N"
+           ],
+           [
+            "de tormenta",
+            "MI"
+           ]
+          ]
+         },
+         {
+          "bloques": [
+           [
+            "Mi",
+            "MD"
+           ],
+           [
+            "abuela",
+            "N"
+           ],
+           [
+            "la mejor cocinera del pueblo",
+            "aposición"
+           ]
+          ],
+          "extra": [
+           "MI"
+          ]
+         },
+         {
+          "bloques": [
+           [
+            "Los",
+            "MD"
+           ],
+           [
+            "cuadernos",
+            "N"
+           ],
+           [
+            "nuevos",
+            "MD"
+           ],
+           [
+            "de Lucía",
+            "MI"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Construcción sustantiva",
+        "texto": "El sujeto se organiza alrededor de un núcleo, que es un sustantivo o pronombre, y puede llevar modificadores directos, indirectos y aposición."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "El modificador directo se une al núcleo sin ninguna palabra que lo enlace: artículos y adjetivos. El indirecto empieza con una preposición, como «de», «con» o «sin». La aposición es otro sustantivo que nombra lo mismo que el núcleo y suele ir entre comas. Si hay dos núcleos unidos por «y», el sujeto es compuesto."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "MD: «las», «viejas» → pegados al núcleo.",
+         "MI: «del caserón» → empieza con preposición.",
+         "Sujeto compuesto: «un perro y dos gatos»."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Verbo conjugado",
+      "definicion": "Es la palabra que cambia de forma con la persona, el número y el tiempo, y es el núcleo del predicado.",
+      "ejemplo": "«apareció» → «aparecerá»"
+     },
+     {
+      "concepto": "Sujeto tácito",
+      "definicion": "Es el sujeto que no está escrito, pero se reconoce por la persona que indica la desinencia del verbo.",
+      "ejemplo": "«Corrimos»: nosotros"
+     },
+     {
+      "concepto": "Sujeto",
+      "definicion": "Es la parte que concuerda con el verbo en persona y número, esté al principio, en el medio o al final.",
+      "ejemplo": "«Me asustó el ruido»: sujeto «el ruido»"
+     },
+     {
+      "concepto": "Modificadores",
+      "definicion": "El directo se une al núcleo sin nexo y el indirecto empieza con una preposición.",
+      "ejemplo": "«las ventanas del caserón»: MD y MI"
+     },
+     {
+      "concepto": "Aposición",
+      "definicion": "Es un sustantivo que nombra lo mismo que el núcleo, y suele ir entre comas junto a él.",
+      "ejemplo": "«Ramón, el cuidador del parque,»"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Cómo se encuentra el sujeto de una oración cuando no está al principio? Explicá la prueba con un ejemplo propio.",
+    "¿Qué es un sujeto tácito y cómo se reconoce? Escribí dos oraciones con sujeto tácito y aclará cuál es.",
+    "«Detrás del mostrador atendía, siempre de buen humor, Don Ernesto, el almacenero del barrio.»\n\nMarcá el verbo, el sujeto y su estructura (núcleo, modificadores y aposición). Explicá por qué el sujeto está al final y qué efecto produce ese orden.",
+    "Escribí un párrafo de cinco o seis oraciones que describa un lugar de tu barrio a la noche. Al menos dos oraciones tienen que tener el sujeto pospuesto y una, sujeto tácito."
+   ],
+   "carpeta_nivel": [
+    "analizar",
+    "recordar",
+    "analizar",
+    "aplicar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "gramatica",
+    "escritura"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Se pregunta al verbo quién o qué realiza la acción y se comprueba la concordancia: si al pasar ese grupo al plural cambia el verbo, es el sujeto. Ej.: «Me asustó el ruido» → «me asustaron los ruidos».",
+     "Es el sujeto que no aparece escrito; se reconoce por la desinencia del verbo. Ej.: «Salimos temprano» (nosotros); «¿Viniste solo?» (vos).",
+     "Verbo: «atendía». Sujeto: «Don Ernesto, el almacenero del barrio» (N: Don Ernesto; aposición: el almacenero del barrio). Al ponerlo al final, el lector conoce primero el lugar y la actitud, y el personaje aparece como una presentación.",
+     "Ejemplo posible: «En la esquina brilla un cartel de neón. Pasan pocos autos. Debajo del puente duermen dos perros. Caminamos rápido hasta la parada…». Revisá: ¿hay al menos dos sujetos pospuestos? ¿Hay un sujeto tácito? ¿Cada verbo concuerda con su sujeto?"
+    ]
+   }
+  },
+  "2": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "El objeto directo",
+      "ejemplo": {
+       "motor": "clases",
+       "p": {
+        "items": [
+         {
+          "nombre": "Ejemplo 1",
+          "texto": "El guardaparques {{encontró|NV}} {{un zorro herido|OD}} junto al arroyo."
+         },
+         {
+          "nombre": "Ejemplo 2",
+          "texto": "Mi hermana {{escribió|NV}} {{tres cartas|OD}} esa semana."
+         },
+         {
+          "nombre": "Ejemplo 3",
+          "texto": "Los vecinos {{saludaron|NV}} {{a la nueva maestra|OD}}."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "transformar_x",
+       "p": {
+        "consigna": "Reemplazá el objeto directo por el pronombre que corresponde.",
+        "items": [
+         {
+          "cons": "Cambiá «la bicicleta» por un pronombre.",
+          "texto": "Pablo arregló la bicicleta.",
+          "pide": [
+           "la arregló"
+          ],
+          "prohibe": [
+           "bicicleta"
+          ],
+          "modelo": "Pablo la arregló.",
+          "ayuda": "Femenino singular: «la».",
+          "bien": "¡Bien! «la bicicleta» era el OD."
+         },
+         {
+          "cons": "Cambiá «los libros» por un pronombre.",
+          "texto": "Devolví los libros a la biblioteca.",
+          "pide": [
+           "los devolví"
+          ],
+          "prohibe": [
+           "libros"
+          ],
+          "modelo": "Los devolví a la biblioteca.",
+          "ayuda": "Masculino plural: «los».",
+          "bien": "¡Bien! «los libros» era el OD."
+         },
+         {
+          "cons": "Cambiá «a mi primo» por un pronombre.",
+          "texto": "Esperamos a mi primo en la terminal.",
+          "pide": [
+           "lo esperamos"
+          ],
+          "prohibe": [
+           "primo"
+          ],
+          "modelo": "Lo esperamos en la terminal.",
+          "ayuda": "Aunque lleve «a», es OD: se reemplaza por «lo».",
+          "bien": "¡Bien! «a mi primo» era el OD."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Objeto directo",
+        "texto": "El objeto directo es el complemento que completa el significado del verbo nombrando aquello sobre lo que recae directamente la acción."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La prueba más segura es reemplazarlo por los pronombres «lo», «la», «los» o «las»: si la oración sigue teniendo sentido, esa parte es el objeto directo. Cuando nombra a una persona, lleva delante la preposición «a», pero sigue siendo objeto directo. No todos los verbos lo tienen: «dormir» o «llegar» no lo necesitan."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "«Encontró un zorro» → «lo encontró».",
+         "«Saludaron a la maestra» → «la saludaron».",
+         "Error típico: creer que con «a» siempre es OI."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "El objeto indirecto",
+      "ejemplo": {
+       "motor": "oracion",
+       "p": {
+        "items": [
+         {
+          "partes": [
+           [
+            "La directora",
+            "S",
+            "Sujeto."
+           ],
+           [
+            "les entregó los diplomas a los egresados",
+            "P",
+            "Predicado verbal.",
+            [
+             [
+              "les",
+              "OI"
+             ],
+             [
+              "entregó",
+              "NV"
+             ],
+             [
+              "los diplomas",
+              "OD"
+             ],
+             [
+              "a los egresados",
+              "OI"
+             ]
+            ]
+           ]
+          ],
+          "cierre": "«Les» y «a los egresados» nombran a los mismos destinatarios: es frecuente que el OI aparezca dos veces."
+         },
+         {
+          "partes": [
+           [
+            "Tomás",
+            "S",
+            "Sujeto."
+           ],
+           [
+            "le prestó su campera a Joaquín",
+            "P",
+            "Predicado verbal.",
+            [
+             [
+              "le",
+              "OI"
+             ],
+             [
+              "prestó",
+              "NV"
+             ],
+             [
+              "su campera",
+              "OD"
+             ],
+             [
+              "a Joaquín",
+              "OI"
+             ]
+            ]
+           ]
+          ],
+          "cierre": "OD: lo prestado. OI: quien lo recibe."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_banco_x",
+       "p": {
+        "consigna": "Llevá cada pronombre al hueco que le corresponde.",
+        "items": [
+         {
+          "texto": "Mi tío [[le]] regaló un libro a mi hermana. A ella [[le]] encantó.",
+          "extra": [
+           "lo",
+           "la"
+          ]
+         },
+         {
+          "texto": "El cartero [[les]] dejó un paquete a los vecinos. Ellos [[lo]] abrieron enseguida.",
+          "extra": [
+           "la",
+           "le"
+          ]
+         },
+         {
+          "texto": "A los chicos [[les]] contamos un cuento de miedo. [[Lo]] escucharon en silencio.",
+          "extra": [
+           "Las",
+           "le"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Objeto indirecto",
+        "texto": "El objeto indirecto nombra a la persona o cosa que recibe el beneficio o el daño de la acción, y se reemplaza por los pronombres «le» o «les»."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Suele empezar con la preposición «a» o «para» y responde a las preguntas a quién o para quién se hace algo. En el español de todos los días aparece muchas veces duplicado: el pronombre «le» y el grupo con «a» se refieren a lo mismo, y los dos son objeto indirecto. Puede haber OI sin que haya OD."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "«Le prestó su campera a Joaquín»: OI «le» y «a Joaquín».",
+         "OI → «le» o «les»; OD → «lo», «la», «los», «las».",
+         "«A Lucía le duele la cabeza»: OI sin OD."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Distinguir el objeto directo del indirecto",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Dos pruebas para decidir",
+          "cols": [
+           "Oración",
+           "Prueba con pronombre",
+           "Es…"
+          ],
+          "filas": [
+           [
+            "Llamé a Sofía.",
+            "La llamé.",
+            "OD"
+           ],
+           [
+            "Le escribí a Sofía.",
+            "Le escribí.",
+            "OI"
+           ],
+           [
+            "Ayudamos a los abuelos.",
+            "Los ayudamos.",
+            "OD"
+           ],
+           [
+            "Les compramos flores a los abuelos.",
+            "Les compramos flores.",
+            "OI (y «flores», OD)"
+           ]
+          ],
+          "cierre": "Los dos pueden empezar con «a»: lo que decide es el pronombre que acepta."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿El grupo subrayado es objeto directo u objeto indirecto?",
+        "items": [
+         [
+          "Visitamos a nuestra tía.",
+          0
+         ],
+         [
+          "Le mandamos fotos a nuestra tía.",
+          1
+         ],
+         [
+          "Encontré las llaves.",
+          0
+         ],
+         [
+          "Le devolví las llaves al portero.",
+          1
+         ],
+         [
+          "Invitaron a todo el curso.",
+          0
+         ],
+         [
+          "Les explicaron el juego a los chicos.",
+          1
+         ]
+        ],
+        "cajas": [
+         "Objeto directo",
+         "Objeto indirecto"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Pronombre que acepta",
+        "texto": "Para distinguir los dos objetos se reemplaza el grupo por un pronombre: si acepta «lo» o «la» es directo, y si acepta «le» es indirecto."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La preposición «a» confunde, porque puede encabezar tanto un objeto directo de persona como un objeto indirecto. Por eso no alcanza con mirar cómo empieza el grupo. Otra pista ayuda: cuando la oración ya tiene un objeto directo de cosa, el grupo de persona con «a» casi siempre es el indirecto."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "«Llamé a Sofía» → «la llamé»: OD.",
+         "«Le escribí a Sofía»: OI.",
+         "Si ya hay OD de cosa, la persona suele ser OI."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Objeto directo",
+      "definicion": "Completa al verbo nombrando aquello sobre lo que recae la acción y se reemplaza por lo, la, los o las.",
+      "ejemplo": "«Encontró un zorro» → «lo encontró»"
+     },
+     {
+      "concepto": "OD de persona",
+      "definicion": "Cuando el objeto directo nombra a una persona lleva la preposición «a» delante, pero sigue siendo directo.",
+      "ejemplo": "«Saludaron a la maestra» → «la saludaron»"
+     },
+     {
+      "concepto": "Objeto indirecto",
+      "definicion": "Nombra a quien recibe el beneficio o el daño de la acción y se reemplaza por le o les.",
+      "ejemplo": "«Le prestó su campera a Joaquín»"
+     },
+     {
+      "concepto": "Duplicación",
+      "definicion": "Es frecuente que el objeto indirecto aparezca dos veces, como pronombre y como grupo con «a».",
+      "ejemplo": "«Les entregó los diplomas a los egresados»"
+     },
+     {
+      "concepto": "Prueba del pronombre",
+      "definicion": "Para distinguir los objetos se usa el pronombre que acepta cada grupo, no la preposición con que empieza.",
+      "ejemplo": "«a Sofía»: «la llamé» (OD) · «le escribí» (OI)"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Cuál es la diferencia entre el objeto directo y el objeto indirecto? Explicá la prueba del pronombre con un ejemplo de cada uno.",
+    "¿Por qué la preposición «a» no alcanza para decidir si un grupo es objeto directo o indirecto? Dalo con dos oraciones.",
+    "«El sábado le compré un regalo a mi abuela. Le compré un regalo a mi abuela porque cumplía años. El regalo era un libro. A mi abuela le encantó el libro.»\n\nReescribí el texto reemplazando los objetos que se repiten por pronombres. Explicá qué objeto reemplazaste en cada caso.",
+    "Escribí un mensaje de seis o siete oraciones para agradecerle a alguien un favor. Usá al menos dos objetos directos y dos indirectos, y en una oración reemplazalos por pronombres («se lo», «se la»)."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "analizar",
+    "aplicar",
+    "aplicar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "transformar",
+    "escritura"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "El OD nombra aquello sobre lo que recae la acción y acepta lo, la, los, las: «Leí el cuento» → «lo leí». El OI nombra a quien recibe el beneficio o el daño y acepta le, les: «Le escribí a Ana» → «le escribí».",
+     "Porque el OD de persona también lleva «a»: «Llamé a Sofía» (la llamé, OD) y «Le escribí a Sofía» (le escribí, OI).",
+     "Ejemplo: «El sábado le compré un regalo a mi abuela porque cumplía años. Era un libro. Le encantó.» Se reemplazó «un regalo a mi abuela» por «se lo», y «el libro» (sujeto de encantar) se dejó tácito.",
+     "Ejemplo posible: «Querida Pau: te agradezco el favor de ayer. Me prestaste tus apuntes justo a tiempo… Te los devuelvo el lunes». Revisá: ¿hay dos OD y dos OI? ¿Probaste cada uno con su pronombre? ¿Los pronombres dejan claro a qué se refieren?"
+    ]
+   }
+  },
+  "3": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Los circunstanciales y sus clases",
+      "ejemplo": {
+       "motor": "clases",
+       "p": {
+        "items": [
+         {
+          "nombre": "Ejemplo 1",
+          "texto": "Los pescadores salieron {{de madrugada|tiempo}} {{desde el muelle|lugar}} {{en silencio|modo}}."
+         },
+         {
+          "nombre": "Ejemplo 2",
+          "texto": "Cancelaron el partido {{por la lluvia|causa}} {{sin aviso|modo}}."
+         },
+         {
+          "nombre": "Ejemplo 3",
+          "texto": "Viajó {{a Mendoza|lugar}} {{con su abuelo|compañía}} {{en tren|instrumento}}."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "etiquetar_x",
+       "p": {
+        "consigna": "Tocá una etiqueta y después el circunstancial que le corresponde.",
+        "items": [
+         {
+          "texto": "Mañana [[a la tarde|C. de tiempo]] jugamos [[en el club|C. de lugar]] [[con mis primos|C. de compañía]]."
+         },
+         {
+          "texto": "Cortó el pan [[con un cuchillo|C. de instrumento]] [[cuidadosamente|C. de modo]]."
+         },
+         {
+          "texto": "No vino [[por la tormenta|C. de causa]] [[ayer|C. de tiempo]]."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Circunstancial",
+        "texto": "El circunstancial es el complemento del verbo que agrega una circunstancia de la acción, como el tiempo, el lugar, el modo, la causa, la compañía o el instrumento."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Su clase se reconoce por la pregunta que le responde al verbo: cuándo, dónde, cómo, por qué, con quién o con qué. Puede ser un adverbio, como «ayer» o «rápido», o un grupo encabezado por una preposición, como «en el club». Una misma oración puede tener varios circunstanciales."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "¿Cuándo? «de madrugada»: tiempo.",
+         "¿Por qué? «por la lluvia»: causa.",
+         "¿Con qué? «en tren», «con un cuchillo»: instrumento."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Circunstanciales que se mueven",
+      "ejemplo": {
+       "motor": "transformar",
+       "p": {
+        "rotulo": "Oración",
+        "items": [
+         {
+          "nombre": "Mover",
+          "antes": "Todas las tardes Mariana riega las plantas del balcón.",
+          "inicio": "Una oración con un circunstancial de tiempo al principio.",
+          "pasos": [
+           {
+            "v": "Mariana riega las plantas del balcón {{todas las tardes}}.",
+            "txt": "El circunstancial se puede pasar al final y el sentido no cambia."
+           },
+           {
+            "v": "Mariana, {{todas las tardes}}, riega las plantas del balcón.",
+            "txt": "También puede ir en el medio, entre comas."
+           },
+           {
+            "v": "Mariana riega las plantas del balcón.",
+            "txt": "Si se borra, la oración sigue completa: el circunstancial agrega información, no es indispensable."
+           }
+          ],
+          "cierre": "Los circunstanciales se mueven y se pueden borrar; los objetos no."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "armar_x",
+       "p": {
+        "consigna": "Armá la oración empezando por el circunstancial que se indica.",
+        "items": [
+         {
+          "cons": "Empezá por el circunstancial de tiempo.",
+          "piezas": [
+           "Después de la cena",
+           "los chicos",
+           "miraron",
+           "una película"
+          ],
+          "extra": []
+         },
+         {
+          "cons": "Empezá por el circunstancial de lugar.",
+          "piezas": [
+           "En el fondo del cajón",
+           "encontré",
+           "una foto vieja"
+          ]
+         },
+         {
+          "cons": "Empezá por el circunstancial de causa.",
+          "piezas": [
+           "Por el frío",
+           "cerraron",
+           "la pileta",
+           "temprano"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Movilidad",
+        "texto": "Los circunstanciales tienen movilidad: pueden cambiar de lugar dentro de la oración y hasta borrarse sin que la oración quede incompleta."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Esa libertad sirve para escribir mejor, porque permite destacar una circunstancia poniéndola al principio o evitar que dos complementos largos queden juntos. Cuando el circunstancial va al principio y es largo, conviene separarlo con una coma. También es una prueba de análisis: lo que se puede mover y borrar suele ser circunstancial."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "«Todas las tardes Mariana riega…» = «Mariana riega… todas las tardes».",
+         "Si se borra, la oración sigue completa.",
+         "Al principio y largo: va seguido de coma."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "¿Circunstancial u objeto?",
+      "ejemplo": {
+       "motor": "revision",
+       "p": {
+        "items": [
+         {
+          "nombre": "Análisis de Leo",
+          "borrador": "«Leyó toda la noche» y «Leyó toda la novela»: en las dos, Leo marcó «toda la…» como circunstancial de tiempo.",
+          "criterios": [
+           [
+            "¿Se puede reemplazar por «la»?",
+            false,
+            "«La leyó» funciona solo con «toda la novela»: esa es OD."
+           ],
+           [
+            "¿Responde a ¿cuándo? o ¿cuánto tiempo?",
+            true,
+            "«Toda la noche» responde ¿cuánto tiempo?: es circunstancial."
+           ],
+           [
+            "¿Se puede mover sin cambiar el sentido?",
+            true,
+            "«Toda la noche leyó» funciona; «toda la novela» depende del verbo."
+           ]
+          ],
+          "final": "«Leyó [toda la noche: C. de tiempo]». «Leyó [toda la novela: OD]»."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí la función del grupo marcado.",
+        "items": [
+         {
+          "cons": "Vive en Salta. → «en Salta»",
+          "ops": [
+           "Circunstancial de lugar",
+           "Objeto directo",
+           "Objeto indirecto"
+          ],
+          "ayuda": "Responde ¿dónde? y no se reemplaza por «lo»."
+         },
+         {
+          "cons": "Esperamos dos horas. → «dos horas»",
+          "ops": [
+           "Circunstancial de tiempo",
+           "Objeto directo",
+           "Sujeto"
+          ],
+          "ayuda": "¿Cuánto tiempo esperamos? No se dice «las esperamos»."
+         },
+         {
+          "cons": "Esperamos el colectivo. → «el colectivo»",
+          "ops": [
+           "Objeto directo",
+           "Circunstancial de tiempo",
+           "Circunstancial de lugar"
+          ],
+          "ayuda": "«Lo esperamos»."
+         },
+         {
+          "cons": "Le compré un regalo a Ana con mis ahorros. → «con mis ahorros»",
+          "ops": [
+           "Circunstancial de instrumento",
+           "Objeto indirecto",
+           "Objeto directo"
+          ],
+          "ayuda": "Responde ¿con qué?"
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "No confundir",
+        "texto": "Un grupo sin preposición que expresa tiempo o medida puede parecer objeto directo, pero si no acepta los pronombres «lo» o «la», es circunstancial."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Las pruebas se combinan: el objeto directo se reemplaza por «lo», «la», «los» o «las» y suele ser necesario para que el verbo tenga sentido completo; el circunstancial responde preguntas de circunstancia, se mueve con libertad y se puede borrar. Si una prueba deja dudas, se aplica la otra."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "«Leyó toda la novela» → «la leyó»: OD.",
+         "«Leyó toda la noche»: C. de tiempo.",
+         "Dos pruebas: pronombre y movilidad."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Circunstancial",
+      "definicion": "Es el complemento que agrega una circunstancia de la acción del verbo y se clasifica por la pregunta que responde.",
+      "ejemplo": "¿dónde? «en el club»: lugar"
+     },
+     {
+      "concepto": "Clases",
+      "definicion": "Los más frecuentes son de tiempo, lugar, modo, causa, compañía e instrumento, y puede haber varios juntos.",
+      "ejemplo": "«de madrugada», «por la lluvia», «en tren»"
+     },
+     {
+      "concepto": "Movilidad",
+      "definicion": "Los circunstanciales pueden cambiar de lugar en la oración y borrarse sin dejarla incompleta.",
+      "ejemplo": "«Todas las tardes riega…» / «Riega… todas las tardes»"
+     },
+     {
+      "concepto": "Coma",
+      "definicion": "Cuando un circunstancial largo va al principio de la oración, conviene separarlo del resto con una coma.",
+      "ejemplo": "«Después de la cena, los chicos…»"
+     },
+     {
+      "concepto": "Circunstancial u objeto",
+      "definicion": "Si el grupo no acepta «lo» o «la» y expresa tiempo o medida, es circunstancial y no objeto directo.",
+      "ejemplo": "«Leyó toda la noche»: C. de tiempo"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Qué es un circunstancial y cómo se reconoce su clase? Escribí un ejemplo de tiempo, de lugar, de modo y de causa.",
+    "¿Cómo se diferencia «Esperé dos horas» de «Esperé el colectivo»? Explicá qué prueba usaste.",
+    "A: «Los vecinos limpiaron la plaza el sábado con escobas y bolsas por la mañana entre todos.»\nB: «El sábado por la mañana, los vecinos limpiaron la plaza entre todos, con escobas y bolsas.»\n\nCompará las dos versiones. ¿Cuál se lee mejor y por qué? Señalá los circunstanciales y explicá qué cambió de lugar.",
+    "Escribí la crónica breve de un acontecimiento de tu escuela o tu barrio, en seis o siete oraciones. Usá al menos cinco circunstanciales de clases distintas y ubicá uno al principio, con coma."
+   ],
+   "carpeta_nivel": [
+    "recordar",
+    "analizar",
+    "analizar",
+    "aplicar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "comparar",
+    "escritura"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Es un complemento del verbo que agrega una circunstancia; su clase se reconoce por la pregunta que responde. Ej.: ayer (tiempo), en el club (lugar), despacio (modo), por la lluvia (causa).",
+     "«El colectivo» acepta «lo» («lo esperé»): es OD. «Dos horas» no lo acepta: responde ¿cuánto tiempo? y es circunstancial de tiempo.",
+     "B se lee mejor: los circunstanciales de tiempo pasaron al principio y separan con coma; el de modo y el de compañía quedan al final sin amontonarse. Circunstanciales: el sábado, por la mañana (tiempo); con escobas y bolsas (instrumento); entre todos (modo o compañía).",
+     "Ejemplo posible: «El viernes por la tarde, en el patio de la escuela, se hizo la feria de ciencias. Los grupos expusieron con entusiasmo…». Revisá: ¿hay cinco circunstanciales de clases distintas? ¿El del principio lleva coma? ¿Se entiende qué pasó, cuándo y dónde?"
+    ]
+   }
+  },
+  "4": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Los pasos del análisis",
+      "ejemplo": {
+       "motor": "oracion",
+       "p": {
+        "items": [
+         {
+          "partes": [
+           [
+            "El viejo farolero del pueblo",
+            "S",
+            "Pasos 1 y 2: el verbo es «encendía»; ¿quién encendía? El viejo farolero del pueblo: sujeto.",
+            [
+             [
+              "El",
+              "MD"
+             ],
+             [
+              "viejo",
+              "MD"
+             ],
+             [
+              "farolero",
+              "N"
+             ],
+             [
+              "del pueblo",
+              "MI"
+             ]
+            ]
+           ],
+           [
+            "encendía las lámparas de la plaza cada noche",
+            "P",
+            "Paso 3: el resto es el predicado.",
+            [
+             [
+              "encendía",
+              "NV"
+             ],
+             [
+              "las lámparas de la plaza",
+              "OD"
+             ],
+             [
+              "cada noche",
+              "C. de tiempo"
+             ]
+            ]
+           ]
+          ],
+          "cierre": "Paso 4: «las lámparas» → «las encendía»: OD. «Cada noche» responde ¿cuándo?: circunstancial."
+         },
+         {
+          "partes": [
+           [
+            "Nos",
+            "P",
+            "Pronombre de objeto: va en el predicado."
+           ],
+           [
+            "contó",
+            "P",
+            "Verbo conjugado."
+           ],
+           [
+            "la abuela",
+            "S",
+            "¿Quién contó? La abuela: sujeto, en el medio."
+           ],
+           [
+            "una historia de fantasmas en la cocina",
+            "P",
+            "Más predicado.",
+            [
+             [
+              "nos",
+              "OI"
+             ],
+             [
+              "contó",
+              "NV"
+             ],
+             [
+              "una historia de fantasmas",
+              "OD"
+             ],
+             [
+              "en la cocina",
+              "C. de lugar"
+             ]
+            ]
+           ]
+          ],
+          "cierre": "El sujeto puede quedar en el medio y partir el predicado en dos."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "analizar_x",
+       "p": {
+        "consigna": "Analizá la oración completa: llevá cada etiqueta a su bloque.",
+        "items": [
+         {
+          "bloques": [
+           [
+            "Mi",
+            "MD"
+           ],
+           [
+            "vecino",
+            "N"
+           ],
+           [
+            "arregló",
+            "NV"
+           ],
+           [
+            "el techo",
+            "OD"
+           ],
+           [
+            "el sábado",
+            "C. de tiempo"
+           ]
+          ]
+         },
+         {
+          "bloques": [
+           [
+            "Los",
+            "MD"
+           ],
+           [
+            "bomberos",
+            "N"
+           ],
+           [
+            "rescataron",
+            "NV"
+           ],
+           [
+            "a un gato",
+            "OD"
+           ],
+           [
+            "con una escalera",
+            "C. de instrumento"
+           ]
+          ],
+          "extra": [
+           "OI"
+          ]
+         },
+         {
+          "bloques": [
+           [
+            "La",
+            "MD"
+           ],
+           [
+            "profesora",
+            "N"
+           ],
+           [
+            "les",
+            "OI"
+           ],
+           [
+            "devolvió",
+            "NV"
+           ],
+           [
+            "las pruebas",
+            "OD"
+           ]
+          ],
+          "extra": [
+           "MI"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Orden del análisis",
+        "texto": "Analizar una oración simple es seguir siempre el mismo orden: encontrar el verbo, buscar el sujeto con la concordancia, separar el predicado y analizar cada parte."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Empezar por el verbo evita los errores más comunes, porque todo lo demás se define en relación con él. Después se analiza la estructura interna del sujeto, con su núcleo y sus modificadores, y la del predicado, con el núcleo verbal, los objetos y los circunstanciales. Cada decisión se comprueba con una prueba."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "1. Verbo conjugado. 2. Sujeto por concordancia.",
+         "3. Predicado: todo lo que no es sujeto.",
+         "4. Funciones, cada una con su prueba."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "El sujeto que no parece: verbos como «gustar»",
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "Oración",
+        "items": [
+         {
+          "nombre": "Gustar",
+          "texto": "A mí {{me|OI: a quien le pasa}} {{gustan|Verbo en plural}} {{las películas de terror|Sujeto: lo que gusta, concuerda con «gustan»}}.",
+          "cierre": "El sujeto es lo que gusta, no la persona."
+         },
+         {
+          "nombre": "Doler",
+          "texto": "A Martín {{le|OI: a quien le duele}} {{duelen|Verbo en plural}} {{las rodillas|Sujeto: concuerda con «duelen»}}.",
+          "cierre": "La persona es objeto indirecto."
+         },
+         {
+          "nombre": "Faltar",
+          "texto": "{{Nos|OI}} {{faltan|Verbo en plural}} {{dos jugadores|Sujeto}} para el partido.",
+          "cierre": "Prueba: «nos falta un jugador» → el verbo cambia."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_x",
+       "p": {
+        "consigna": "Elegí la forma del verbo que concuerda con el sujeto.",
+        "items": [
+         {
+          "texto": "A mis abuelos les [[encantan/encanta]] los boleros. A mí me [[gusta/gustan]] el helado de dulce de leche."
+         },
+         {
+          "texto": "Nos [[sobraron/sobró]] tres entradas. A Paula le [[duelen/duele]] los pies."
+         },
+         {
+          "texto": "Te [[preocupa/preocupan]] la prueba de mañana. Les [[molestan/molesta]] los ruidos de la obra."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Sujeto pospuesto",
+        "texto": "Con verbos como «gustar», «encantar», «doler» o «faltar», el sujeto es lo que gusta, duele o falta, y la persona que lo siente es el objeto indirecto."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Por eso el verbo concuerda con la cosa y no con la persona: se dice «me gustan las películas» y no «me gusto». Estas oraciones suelen tener el sujeto al final, lo que vuelve indispensable la prueba de concordancia: se cambia el número de la cosa y se mira si el verbo cambia con ella."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "«Me gustan las películas»: sujeto «las películas».",
+         "La persona («me», «a mí») es OI.",
+         "Error típico: «a mí me gustan» con sujeto «yo»."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Revisar un análisis",
+      "ejemplo": {
+       "motor": "revision",
+       "p": {
+        "items": [
+         {
+          "nombre": "Análisis de Ana",
+          "borrador": "«En la feria, Lucas les vendió tortas a los turistas.» Ana marcó: sujeto «En la feria»; NV «vendió»; OD «tortas»; OI «les» y «a los turistas».",
+          "criterios": [
+           [
+            "¿El sujeto concuerda con el verbo?",
+            false,
+            "«En la feria» no concuerda: ¿quién vendió? Lucas."
+           ],
+           [
+            "¿El OD acepta «las»?",
+            true,
+            "«Las vendió»: «tortas» es OD."
+           ],
+           [
+            "¿El OI acepta «les»?",
+            true,
+            "«Les» y «a los turistas» son OI."
+           ],
+           [
+            "¿Quedó algún grupo sin función?",
+            false,
+            "«En la feria» es circunstancial de lugar."
+           ]
+          ],
+          "final": "S: «Lucas». P: «En la feria … les vendió tortas a los turistas»: C. de lugar, OI, NV, OD, OI."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "marcar_x",
+       "p": {
+        "consigna": "Tocá el bloque que está mal analizado.",
+        "items": [
+         {
+          "texto": "[[S: Las hojas secas|0]] [[NV: cubrían|0]] [[OD: el patio|0]] [[OI: durante el otoño|1]]"
+         },
+         {
+          "texto": "[[S: Me|1]] [[NV: encantan|0]] [[S: las tormentas|0]]"
+         },
+         {
+          "texto": "[[C. de lugar: En el río|0]] [[NV: pescamos|0]] [[C. de tiempo: tres truchas|1]]"
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Revisar",
+        "texto": "Revisar un análisis es volver sobre cada función marcada y comprobarla con su prueba, para detectar los errores antes de darlo por terminado."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Los errores más frecuentes tienen pruebas sencillas: un sujeto que no concuerda con el verbo, un objeto que no acepta el pronombre que le corresponde o un grupo al que nadie le asignó función. Revisar con una lista ordenada evita depender de la intuición y permite explicar por qué cada parte es lo que es."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "¿Concuerda el sujeto con el verbo?",
+         "¿Cada objeto acepta su pronombre?",
+         "¿Todo grupo tiene función?"
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Empezar por el verbo",
+      "definicion": "El análisis comienza siempre por el verbo conjugado, porque todas las funciones se definen en relación con él.",
+      "ejemplo": "en «El farolero encendía las lámparas», primero «encendía»"
+     },
+     {
+      "concepto": "Estructura completa",
+      "definicion": "Se analiza el sujeto con su núcleo y modificadores, y el predicado con el núcleo verbal y sus complementos.",
+      "ejemplo": "NV + OD + C. de tiempo"
+     },
+     {
+      "concepto": "Verbos como gustar",
+      "definicion": "El sujeto es lo que gusta, duele o falta, y la persona que lo siente funciona como objeto indirecto.",
+      "ejemplo": "«Me gustan las películas»"
+     },
+     {
+      "concepto": "Concordancia",
+      "definicion": "Cambiar el número de un grupo y ver si el verbo cambia con él es la prueba para confirmar el sujeto.",
+      "ejemplo": "«nos falta un jugador» / «nos faltan dos»"
+     },
+     {
+      "concepto": "Revisar",
+      "definicion": "Cada función marcada se comprueba con su prueba y ningún grupo de la oración puede quedar sin función.",
+      "ejemplo": "«En la feria»: C. de lugar"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿En qué orden conviene analizar una oración simple? Explicá por qué se empieza por el verbo.",
+    "¿Cuál es el sujeto en las oraciones con verbos como «gustar» o «doler»? Explicá con dos ejemplos.",
+    "Borrador de análisis: «A los chicos les dio miedo la película.» → Sujeto: «A los chicos». NV: «dio». OD: «miedo». Circunstancial: «la película».\n\nRevisá el análisis: decí qué funciones están mal, por qué, y escribí el análisis correcto.",
+    "Escribí cuatro oraciones sobre una película o una serie que te haya gustado, con verbos como «gustar», «encantar», «aburrir» o «sorprender». Después analizá dos de ellas completas."
+   ],
+   "carpeta_nivel": [
+    "analizar",
+    "aplicar",
+    "error",
+    "aplicar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "revisar",
+    "escritura"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Primero el verbo conjugado, después el sujeto por concordancia, después el predicado y por último las funciones de cada parte, con sus pruebas. Se empieza por el verbo porque todo se define en relación con él.",
+     "El sujeto es lo que gusta o duele, y la persona es OI: «Me gustan los chocolates» (sujeto: los chocolates); «A Ana le duele la panza» (sujeto: la panza).",
+     "El sujeto es «la película», que concuerda con «dio»; «A los chicos» y «les» son OI; «miedo» es OD. Análisis correcto: S: la película. P: a los chicos les dio miedo (OI, OI, NV, OD).",
+     "Ejemplo posible: «Me encantó el final de la serie. A mi hermano le aburrieron los primeros capítulos…». Revisá: ¿el verbo concuerda con lo que gusta y no con la persona? ¿Marcaste el OI? ¿Cada grupo tiene su función?"
+    ]
+   }
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "tokens",
+    "p": "[[oracion:Sujeto,Verbo,Resto del predicado]] Armá una oración en la que el sujeto concuerde con el verbo. Sobra una ficha.",
+    "o": {
+     "fichas": [
+      "Los perros del refugio",
+      "ladraba",
+      "ladraban",
+      "toda la noche"
+     ]
+    },
+    "r": {
+     "soluciones": [
+      [
+       "Los perros del refugio",
+       "ladraban",
+       "toda la noche"
+      ]
+     ]
+    },
+    "e": "«Los perros» es plural: el verbo también tiene que ir en plural, «ladraban».",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Iván buscó el sujeto de «Ayer llegaron las cartas de mi tía». Tocá la línea que tiene el error.",
+    "o": {
+     "segmentos": [
+      "El verbo conjugado es «llegaron»",
+      "Pregunto: ¿qué llegó?",
+      "Como «Ayer» está primero, el sujeto es «Ayer»",
+      "El predicado es el resto"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "El sujeto no es lo que está primero: es lo que concuerda con el verbo. «Llegaron las cartas de mi tía»: sujeto «las cartas de mi tía».",
+    "n": "error"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] Ubicá cada grupo del sujeto «La casa vieja de mis abuelos, un caserón de piedra,» en su función.",
+    "o": {
+     "elementos": [
+      "un caserón de piedra",
+      "La",
+      "casa",
+      "de mis abuelos",
+      "vieja"
+     ],
+     "categorias": [
+      "Núcleo",
+      "Modificador directo",
+      "Modificador indirecto",
+      "Aposición"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "casa": "Núcleo",
+      "La": "Modificador directo",
+      "vieja": "Modificador directo",
+      "de mis abuelos": "Modificador indirecto",
+      "un caserón de piedra": "Aposición"
+     }
+    },
+    "e": "El núcleo es el sustantivo central; «la» y «vieja» se unen sin nexo; «de mis abuelos» empieza con preposición; la aposición nombra lo mismo, entre comas.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "¿Cuál es el sujeto de «Viajaremos a Bariloche en julio»?",
+    "o": [
+     "Bariloche",
+     "En julio",
+     "Tácito: nosotros",
+     "No tiene sujeto"
+    ],
+    "r": {
+     "correcta": "Tácito: nosotros"
+    },
+    "e": "La desinencia de «viajaremos» indica primera persona del plural: el sujeto es tácito, nosotros.",
+    "n": "analizar"
+   }
+  ],
+  "2": [
+   {
+    "t": "matching",
+    "p": "[[memorama]] Uní cada oración con su forma con pronombre.",
+    "o": {
+     "izquierda": [
+      "Vi a tus hermanas en el centro.",
+      "Le mandé un audio a Juli.",
+      "Compraron el pan temprano.",
+      "Les explicamos el juego a los nenes."
+     ],
+     "derecha": [
+      "Las vi en el centro.",
+      "Se lo mandé.",
+      "Lo compraron temprano.",
+      "Se lo explicamos."
+     ]
+    },
+    "r": {
+     "pares": {
+      "Vi a tus hermanas en el centro.": "Las vi en el centro.",
+      "Le mandé un audio a Juli.": "Se lo mandé.",
+      "Compraron el pan temprano.": "Lo compraron temprano.",
+      "Les explicamos el juego a los nenes.": "Se lo explicamos."
+     }
+    },
+    "e": "OD: lo, la, los, las. OI: le, les, que se convierte en «se» cuando va junto a otro pronombre.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿Quién analizó bien «Le regalé un libro a mi hermano»?",
+    "o": [
+     "Sol: | OD «un libro» · OI «le» y «a mi hermano» | prueba: «se lo regalé»",
+     "Bauti: | OD «le» · OI «un libro» | prueba: «le regalé»",
+     "Fede: | OD «a mi hermano» · OI «un libro» | prueba: «lo regalé»"
+    ],
+    "r": {
+     "correcta": "Sol: | OD «un libro» · OI «le» y «a mi hermano» | prueba: «se lo regalé»"
+    },
+    "e": "«Un libro» acepta «lo»: es OD. «A mi hermano» acepta «le»: es OI, duplicado en «le».",
+    "n": "error"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] Analizá «Esperamos a Lucía en la puerta». Verbo: esperamos → ¿se dice «la esperamos»? sí → «a Lucía» es objeto ___ → «en la puerta» responde ¿dónde?: circunstancial de ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "directo",
+       "OD"
+      ],
+      [
+       "lugar"
+      ]
+     ]
+    },
+    "e": "Aunque lleva «a», acepta «la»: es objeto directo. «En la puerta» responde ¿dónde?",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "¿Cuántos objetos indirectos (contando los dos, si está duplicado) hay en «A mis abuelos les llevamos empanadas»?",
+    "o": {},
+    "r": {
+     "acepta": [
+      2
+     ]
+    },
+    "e": "«A mis abuelos» y «les» nombran a los mismos destinatarios: los dos son objeto indirecto.",
+    "n": "analizar"
+   }
+  ],
+  "3": [
+   {
+    "t": "matching",
+    "p": "[[causas]] Uní cada pregunta con el circunstancial que la responde.",
+    "o": {
+     "izquierda": [
+      "¿Cuándo?",
+      "¿Dónde?",
+      "¿Con qué?",
+      "¿Por qué?"
+     ],
+     "derecha": [
+      "por el apagón",
+      "al amanecer",
+      "bajo el puente",
+      "con una linterna"
+     ]
+    },
+    "r": {
+     "pares": {
+      "¿Cuándo?": "al amanecer",
+      "¿Dónde?": "bajo el puente",
+      "¿Con qué?": "con una linterna",
+      "¿Por qué?": "por el apagón"
+     }
+    },
+    "e": "Cada clase de circunstancial responde una pregunta distinta al verbo.",
+    "n": "recordar"
+   },
+   {
+    "t": "tokens",
+    "p": "[[oracion:Circunstancial de tiempo,Sujeto,Verbo,Objeto directo]] Armá la oración destacando el tiempo al principio. Sobra una ficha.",
+    "o": {
+     "fichas": [
+      "los pescadores",
+      "Antes del amanecer,",
+      "las redes",
+      "revisaron",
+      "ellos revisó"
+     ]
+    },
+    "r": {
+     "soluciones": [
+      [
+       "Antes del amanecer,",
+       "los pescadores",
+       "revisaron",
+       "las redes"
+      ]
+     ]
+    },
+    "e": "El circunstancial va primero y con coma; después, sujeto, verbo y objeto directo.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Mora analizó «Esperé dos horas en la guardia». Tocá la línea que tiene el error.",
+    "o": {
+     "segmentos": [
+      "Verbo conjugado: «esperé»",
+      "Sujeto tácito: yo",
+      "«Dos horas»: objeto directo",
+      "«En la guardia»: circunstancial de lugar"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "«Dos horas» no acepta «las»: no se dice «las esperé». Responde ¿cuánto tiempo?: es circunstancial de tiempo.",
+    "n": "error"
+   },
+   {
+    "t": "classify",
+    "p": "Ubicá cada grupo marcado según su función.",
+    "o": {
+     "elementos": [
+      "Caminamos «tres kilómetros».",
+      "Leímos «toda la tarde».",
+      "Visitamos «a la abuela».",
+      "Leímos «toda la novela».",
+      "Cruzamos «el río».",
+      "Nos visitó «el domingo»."
+     ],
+     "categorias": [
+      "Objeto directo",
+      "Circunstancial"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Leímos «toda la novela».": "Objeto directo",
+      "Leímos «toda la tarde».": "Circunstancial",
+      "Cruzamos «el río».": "Objeto directo",
+      "Caminamos «tres kilómetros».": "Circunstancial",
+      "Visitamos «a la abuela».": "Objeto directo",
+      "Nos visitó «el domingo».": "Circunstancial"
+     }
+    },
+    "e": "El objeto directo acepta lo, la, los o las. Los grupos de tiempo o medida que no lo aceptan son circunstanciales.",
+    "n": "analizar"
+   }
+  ],
+  "4": [
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Ordená los pasos para analizar «Anoche nos cocinó un guiso la tía Marta».",
+    "o": [
+     "Asignar funciones: «anoche» C. de tiempo, «nos» OI, «un guiso» OD",
+     "Buscar el sujeto con la concordancia: «la tía Marta»",
+     "Separar el predicado: todo lo demás",
+     "Buscar el verbo conjugado: «cocinó»"
+    ],
+    "r": {
+     "orden": [
+      "Buscar el verbo conjugado: «cocinó»",
+      "Buscar el sujeto con la concordancia: «la tía Marta»",
+      "Separar el predicado: todo lo demás",
+      "Asignar funciones: «anoche» C. de tiempo, «nos» OI, «un guiso» OD"
+     ]
+    },
+    "e": "Siempre se empieza por el verbo, que define todo lo demás.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿Quién reconoció bien el sujeto de «A Tomás le encantan los dibujos animados»?",
+    "o": [
+     "Pía: | sujeto «Tomás» | es quien siente",
+     "Gael: | sujeto tácito «él» | no está escrito",
+     "Lara: | sujeto «los dibujos animados» | concuerda con «encantan»"
+    ],
+    "r": {
+     "correcta": "Lara: | sujeto «los dibujos animados» | concuerda con «encantan»"
+    },
+    "e": "Con «encantar», el sujeto es lo que encanta. Tomás, que lo siente, es objeto indirecto.",
+    "n": "error"
+   },
+   {
+    "t": "short_answer",
+    "p": "¿Cuál es el núcleo del sujeto en «Me duelen mucho las muelas de atrás»? Escribí una palabra.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "muelas"
+     ]
+    },
+    "e": "«Las muelas de atrás» es el sujeto, porque concuerda con «duelen»; su núcleo es «muelas».",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] Revisá el análisis de «En el recreo, Juan les prestó la pelota a los de primero». Sujeto: Juan → OD: la ___ (acepta «la») → OI: les y a los de ___ → «En el recreo»: circunstancial de tiempo",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "pelota"
+      ],
+      [
+       "primero"
+      ]
+     ]
+    },
+    "e": "Cada función se comprueba con su prueba: «la prestó» (OD), «les prestó» (OI), «¿cuándo?» (circunstancial).",
+    "n": "aplicar"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] Relámpago. ¿Cuál es el sujeto de «Por la ventana entraba un viento helado»?",
+    "o": [
+     "entraba",
+     "Por la ventana",
+     "un viento helado"
+    ],
+    "r": {
+     "correcta": "un viento helado"
+    },
+    "e": "¿Qué entraba? Un viento helado: concuerda con el verbo.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:4,4,v,6;3,10,v,6;0,0,v,9;0,7,v,7;1,2,v,9;5,0,h,14]] Completá el crucigrama de la oración simple. 1) Concuerda con el verbo en persona y número ___ 2) Sujeto que no está escrito ___ 3) Sustantivo que nombra lo mismo que el núcleo, entre comas ___ 4) Objeto que se reemplaza por lo, la, los o las ___ 5) Objeto que se reemplaza por le o les ___ 6) Complemento que dice cuándo, dónde o cómo ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "SUJETO",
+       "sujeto"
+      ],
+      [
+       "TACITO",
+       "tacito"
+      ],
+      [
+       "APOSICION",
+       "aposicion"
+      ],
+      [
+       "DIRECTO",
+       "directo"
+      ],
+      [
+       "INDIRECTO",
+       "indirecto"
+      ],
+      [
+       "CIRCUNSTANCIAL",
+       "circunstancial"
+      ]
+     ]
+    },
+    "e": "Son las funciones repasadas en la misión.",
+    "n": "recordar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Relámpago. Uní cada grupo de «Ayer le dejé una nota a mi vecina en la puerta» con su función.",
+    "o": {
+     "izquierda": [
+      "le",
+      "una nota",
+      "en la puerta",
+      "Ayer"
+     ],
+     "derecha": [
+      "objeto indirecto",
+      "objeto directo",
+      "circunstancial de lugar",
+      "circunstancial de tiempo"
+     ]
+    },
+    "r": {
+     "pares": {
+      "le": "objeto indirecto",
+      "una nota": "objeto directo",
+      "en la puerta": "circunstancial de lugar",
+      "Ayer": "circunstancial de tiempo"
+     }
+    },
+    "e": "«Le» y «a mi vecina» son OI; «una nota» acepta «la»; «ayer» y «en la puerta» son circunstanciales.",
+    "n": "aplicar"
+   },
+   {
+    "t": "true_false",
+    "p": "Relámpago. En «Me gustan las tortas», el sujeto es «me».",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "El sujeto es «las tortas», que concuerda con «gustan». «Me» es objeto indirecto.",
+    "n": "error"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "short_answer",
+    "p": "Escribí el sujeto de «Desde el balcón miraban el desfile mis tíos de Rosario».",
+    "o": {},
+    "r": {
+     "acepta": [
+      "mis tíos de Rosario"
+     ]
+    },
+    "e": "¿Quiénes miraban? Mis tíos de Rosario: concuerda con «miraban».",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "classify",
+    "p": "Ubicá cada palabra o grupo del sujeto «Lola, mi perra salchicha,» en su función.",
+    "o": {
+     "elementos": [
+      "mi perra salchicha",
+      "Lola"
+     ],
+     "categorias": [
+      "Núcleo",
+      "Aposición"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Lola": "Núcleo",
+      "mi perra salchicha": "Aposición"
+     }
+    },
+    "e": "La aposición nombra lo mismo que el núcleo y va entre comas.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "¿Qué oración tiene sujeto tácito?",
+    "o": [
+     "Llegaron tarde los invitados.",
+     "El tren llegó tarde.",
+     "Llegamos tarde al cine.",
+     "Mi hermano llegó tarde."
+    ],
+    "r": {
+     "correcta": "Llegamos tarde al cine."
+    },
+    "e": "En «llegamos» el sujeto no está escrito: la desinencia indica «nosotros».",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "ordering",
+    "p": "Ordená las palabras para obtener la oración con el objeto directo reemplazado por un pronombre: «Ayer vi a tus primas en el parque».",
+    "o": [
+     "Ayer",
+     "en el parque",
+     "las",
+     "vi"
+    ],
+    "r": {
+     "orden": [
+      "Ayer",
+      "las",
+      "vi",
+      "en el parque"
+     ]
+    },
+    "e": "«A tus primas» es OD femenino plural: se reemplaza por «las», delante del verbo.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "tap_text",
+    "p": "Tocá el objeto indirecto en esta oración.",
+    "o": {
+     "segmentos": [
+      "A la profe",
+      "le",
+      "entregamos",
+      "el trabajo",
+      "el lunes"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "«Le» es OI y repite a «a la profe», que también lo es. En esta pregunta se pide tocar el pronombre.",
+    "n": "error"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "keywords",
+    "p": "Un compañero dice que en «Saludé a la directora», «a la directora» es objeto indirecto porque empieza con «a». Explicá si tiene razón y por qué.",
+    "o": {
+     "ayuda": "Escribí una o dos frases."
+    },
+    "r": {
+     "grupos": [
+      [
+       "no",
+       "directo",
+       "od"
+      ],
+      [
+       "la saludé",
+       "la",
+       "pronombre"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "No: el OD de persona también lleva «a». La prueba es el pronombre: se dice «la saludé», entonces es objeto directo.",
+    "n": "error"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "numeric",
+    "p": "¿Cuántos circunstanciales tiene «El domingo, en la plaza, jugamos al fútbol con mis primos»?",
+    "o": {},
+    "r": {
+     "acepta": [
+      3
+     ]
+    },
+    "e": "«El domingo» (tiempo), «en la plaza» (lugar) y «con mis primos» (compañía). «Al fútbol» completa al verbo jugar.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "¿Qué función cumple «toda la tarde» en «Estudiamos toda la tarde»?",
+    "o": [
+     "Objeto indirecto",
+     "Circunstancial de tiempo",
+     "Objeto directo",
+     "Sujeto"
+    ],
+    "r": {
+     "correcta": "Circunstancial de tiempo"
+    },
+    "e": "No acepta «la»: no se dice «la estudiamos» con ese sentido. Responde ¿cuánto tiempo?",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "fill_blank",
+    "p": "En «Cortó la torta con un cuchillo», «con un cuchillo» es circunstancial de ___ y «la torta» es objeto ___.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "instrumento"
+      ],
+      [
+       "directo"
+      ]
+     ]
+    },
+    "e": "«¿Con qué cortó?»: instrumento. «La cortó»: objeto directo.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "short_answer",
+    "p": "En «A Juli le preocupan las pruebas», escribí el sujeto.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "las pruebas"
+     ]
+    },
+    "e": "Con «preocupar», el sujeto es lo que preocupa: concuerda con «preocupan».",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multi_select",
+    "p": "Marcá todas las funciones que aparecen en «Anoche les contamos un cuento a los chicos».",
+    "o": [
+     "Circunstancial de tiempo",
+     "Sujeto expreso",
+     "Aposición",
+     "Objeto directo",
+     "Objeto indirecto"
+    ],
+    "r": {
+     "correctas": [
+      "Circunstancial de tiempo",
+      "Objeto indirecto",
+      "Objeto directo"
+     ]
+    },
+    "e": "«Anoche» (C. de tiempo), «les» y «a los chicos» (OI), «un cuento» (OD). El sujeto es tácito y no hay aposición.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "keywords",
+    "p": "Explicá por qué el análisis de una oración conviene empezarlo por el verbo conjugado.",
+    "o": {
+     "ayuda": "Escribí una o dos frases."
+    },
+    "r": {
+     "grupos": [
+      [
+       "sujeto",
+       "concord*"
+      ],
+      [
+       "predicado",
+       "funcion*",
+       "complement*",
+       "relación"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "Porque el sujeto se encuentra por la concordancia con el verbo, y los objetos y circunstanciales se definen como complementos de ese verbo.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "true_false",
+    "p": "En «Nos faltan dos sillas», el sujeto es «dos sillas».",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Verdadero"
+    },
+    "e": "«Dos sillas» concuerda con «faltan»: si fuera una, diríamos «nos falta una silla».",
+    "n": "analizar"
+   }
+  ]
+ ],
+ "actualizar_preguntas": true
 }
