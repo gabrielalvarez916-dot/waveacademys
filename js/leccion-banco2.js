@@ -2229,7 +2229,7 @@
       calcu: p.que === 'uno_diez' ? ctrl('n', 'NÚMERO', 10, 89, 1, 47) : p.que === 'partes' ? ctrl('n', 'EN LA PANTALLA', 0, 99, 1, 8) : ctrl('a', 'PRIMER NÚMERO', 2, 30, 1, p.que === 'controlar' ? 20 : 9) + ctrl('b', 'SEGUNDO NÚMERO', 1, 9, 1, p.que === 'controlar' ? 3 : 6),
       centenas: ctrl('c', 'CAJAS DE 100', p.min || 1, p.max || 4, 1, 1) + ctrl('d', 'PAQUETES DE 10', 0, 9, 1, 5) + ctrl('u', 'SUELTOS', 0, 9, 1, 3),
       serie: ctrl('a', 'EMPIEZA EN', p.desde || 100, p.hasta || 190, 1, p.desde ? p.desde + 5 : 130),
-      valor: ctrl('c', 'CENTENAS', 1, 9, 1, 3) + ctrl('d', 'DECENAS', 0, 9, 1, 6) + ctrl('u', 'UNIDADES', 0, 9, 1, 5),
+      valor: ctrl('c', 'CENTENAS', 1, 9, 1, p.c || 3) + ctrl('d', 'DECENAS', 0, 9, 1, p.d != null ? p.d : 6) + ctrl('u', 'UNIDADES', 0, 9, 1, p.u != null ? p.u : 5),
       comparar3: ctrl('a', 'UN NÚMERO', 100, 999, 1, 645) + ctrl('b', 'OTRO NÚMERO', 100, 999, 1, 654),
       orden3: ctrl('a', 'PRIMERO', 100, 999, 1, 460) + ctrl('b', 'SEGUNDO', 100, 999, 1, 406) + ctrl('c', 'TERCERO', 100, 999, 1, 640),
       recta1000: ctrl('n', 'NÚMERO', 10, 990, 10, 470),
@@ -3372,7 +3372,7 @@
         return { cons: 'CADA CAJA TIENE 100 Y CADA PAQUETE 10. ¿CUÁNTOS HAY EN TOTAL?', html: p1CDU(n), campos: [{ v: n }], ayuda: 'CONTÁ LAS CAJAS DE 100 EN 100, LOS PAQUETES DE 10 EN 10 Y DESPUÉS LOS SUELTOS.', bien: '¡MUY BIEN! HAY ' + n + '.' }; }); }
     if (md === 'serie') return respuesta(el, api, function () { var pa = p.de || pick([1, 10, 100].filter(function (x) { return x <= (p.max || 500) / 5; })), baja = p.dir === 'baja' || (p.dir === 'mezcla' && Math.random() < 0.5), lo = (p.desde || 100) + (baja ? pa * 4 : 0), hi = (p.hasta || 190) - (baja ? 0 : pa * 4), a = R(Math.min(lo, hi), Math.max(lo, hi)), L = [], f = R(2, 4), k; for (k = 0; k < 5; k++) L.push(a + (baja ? -pa : pa) * k);
       return { cons: 'LA SERIE ' + (baja ? 'BAJA' : 'SUBE') + ' DE ' + pa + ' EN ' + pa + '. ¿QUÉ NÚMERO FALTA?', html: '<div class="lb-p1-tren">' + L.map(function (x, i) { return '<span class="lb-p1-vag' + (i === f ? ' oculto">?' : '">' + fmt(x)) + '</span>'; }).join('') + '</div>', campos: [{ v: L[f] }], ayuda: (baja ? 'RESTÁ ' : 'SUMÁ ') + pa + ' AL NÚMERO DE ANTES.', bien: '¡MUY BIEN! ES EL ' + L[f] + '.' }; });
-    if (md === 'valor') { if (p.que === 'desarmar') return respuesta(el, api, function () { var c = R(1, 9), d = R(0, 9), u = R(0, 9);
+    if (md === 'valor') { if (p.que === 'desarmar') return respuesta(el, api, function () { var c = R(1, p.cmax || 9), d = p.cero && Math.random() < 0.5 ? 0 : R(0, 9), u = R(0, 9);
         return { cons: '¿QUÉ NÚMERO ES <b>' + c * 100 + ' + ' + d * 10 + ' + ' + u + '</b>?', campos: [{ v: c * 100 + d * 10 + u }], ayuda: c + ' CENTENAS, ' + d + ' DECENAS Y ' + u + ' UNIDADES.', bien: '¡MUY BIEN! ES ' + (c * 100 + d * 10 + u) + '.' }; });
       return p1Elegir(el, api, function () { var c = R(1, 9), d = R(1, 9), u = R(1, 9); while (d === c) d = R(1, 9); while (u === c || u === d) u = R(1, 9); var n = c * 100 + d * 10 + u, k = R(0, 2), dig = String(n)[k], val = [c * 100, d * 10, u][k];
         return { cons: '¿CUÁNTO VALE EL <b>' + dig + '</b> EN EL ' + n + '?', html: p1CDUt(n), ops: [dig, dig + '0', dig + '00'], ok: String(val), ayuda: 'MIRÁ EN QUÉ LUGAR ESTÁ: CENTENAS, DECENAS O UNIDADES.', bien: '¡MUY BIEN! VALE ' + val + '.' }; }); }

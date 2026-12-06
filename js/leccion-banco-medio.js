@@ -1328,7 +1328,7 @@
   M.escalera = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var de = p.de || 10, baja = p.dir === 'baja', ops = p.desde || (baja ? [200, 195, 160] : [100, 103, 150]);
     escena(el, sel('a', 'Empieza en', ops.map(function (x) { return [x, String(x)]; }), ops[0]), function (o) { var a = +(o.a || ops[0]), L = escalSer(a, de, baja), P = [];
       for (var i = 0; i < 5; i++) P.push({ vis: escalD(L, i, null, baja), txt: i === 0 ? 'TOMI SE PARA EN EL ESCALÓN <b>' + L[0] + '</b>.' : (baja ? 'BAJA UN ESCALÓN: RESTA ' : 'SUBE UN ESCALÓN: SUMA ') + de + ' Y LLEGA AL <b>' + L[i] + '</b>.' });
-      P.push({ vis: escalD(L, null, null, baja) + card(L.join(' → ')), txt: 'LA SERIE <b>' + (baja ? 'BAJA' : 'SUBE') + '</b> DE ' + de + ' EN ' + de + (de === 10 ? ': SOLO CAMBIA LA CIFRA DE LAS DECENAS; LAS UNIDADES QUEDAN IGUAL.' : ': CADA NÚMERO ES ' + (baja ? 'UNO MENOS' : 'UNO MÁS') + ' QUE EL ANTERIOR.') });
+      P.push({ vis: escalD(L, null, null, baja) + card(L.join(' → ')), txt: 'LA SERIE <b>' + (baja ? 'BAJA' : 'SUBE') + '</b> DE ' + de + ' EN ' + de + (de === 10 ? ': SOLO CAMBIA LA CIFRA DE LAS DECENAS; LAS UNIDADES QUEDAN IGUAL.' : de === 100 ? ': SOLO CAMBIA LA CIFRA DE LAS CENTENAS; LAS OTRAS QUEDAN IGUAL.' : ': CADA NÚMERO ES ' + (baja ? 'UNO MENOS' : 'UNO MÁS') + ' QUE EL ANTERIOR.') });
       return P; });
   } };
   M.escalera_x = { tipo: 'ejercicio', render: function (el, p, api) {

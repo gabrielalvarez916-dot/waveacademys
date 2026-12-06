@@ -135,35 +135,39 @@
     }
    ],
    "carpeta": [
-    "¿Cuántas cajas de 100 hay en el pedido?",
-    "Un pedido tiene 2 cajas de 100 alfajores, 7 bandejas de 10 y 1 suelto. ¿Cuántos alfajores hay en total?",
-    "Tomi dice que después del 299 viene el 2100. ¿Qué número viene?"
+    "DIBUJÁ 2 CAJAS DE 100, 3 PAQUETES DE 10 Y 4 CARAMELOS SUELTOS 📦. ¿QUÉ NÚMERO SE FORMA?",
+    "UN PEDIDO TIENE 2 CAJAS DE 100, 7 PAQUETES DE 10 Y 1 SUELTO. ¿CUÁNTOS CARAMELOS HAY EN TOTAL?",
+    "CONTÁ DESDE EL 296 HASTA EL 302 Y ESCRIBÍ LOS NÚMEROS. ¿EN QUÉ NÚMERO SE COMPLETA LA TERCERA CAJA?",
+    "TOMI DICE: «DESPUÉS DEL 299 VIENE EL 2100». ¿TIENE RAZÓN? ¿QUÉ NÚMERO VIENE?"
    ],
    "carpeta_nivel": [
-    "recordar",
     "aplicar",
+    "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
     [
-     "2",
-     "dos"
+     "234"
     ],
     [
      "271"
     ],
     [
-     "300",
-     "trescientos"
+     "300"
+    ],
+    [
+     "NO, EL 300"
     ]
    ],
    "soluciones": {
     "incompleto": "299. 300.",
     "solo": "260.",
     "carpeta": [
-     "2 cajas.",
-     "271.",
-     "300. Tomi se equivocó."
+     "200 + 30 + 4 = 234.",
+     "200 + 70 + 1 = 271.",
+     "296, 297, 298, 299, 300, 301, 302. LA TERCERA CAJA SE COMPLETA EN EL 300.",
+     "NO. 299 + 1 = 300: SE COMPLETAN TRES CAJAS DE 100."
     ]
    },
    "leccion": {
@@ -173,14 +177,14 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "DOSCIENTOS",
-        "texto": "<b>2 CAJAS</b> DE 100 SON 200. CON PAQUETES Y SUELTOS SEGUIMOS CONTANDO."
+        "texto": "CON DOS CAJAS DE 100 TENEMOS 200; SI AGREGAMOS PAQUETES Y SUELTOS, EL NÚMERO SIGUE CRECIENDO."
        },
        {
         "tipo": "lista",
         "items": [
-         "2 CAJAS, 5 PAQUETES Y 1 SUELTO: 251.",
-         "200 + 50 + 1 = 251."
+         "LA CIFRA DE ADELANTE DICE CUÁNTAS CAJAS HAY.",
+         "LA DEL MEDIO, CUÁNTOS PAQUETES DE 10.",
+         "LA ÚLTIMA, CUÁNTOS SUELTOS."
         ]
        }
       ],
@@ -188,6 +192,7 @@
        "motor": "primeros",
        "p": {
         "modo": "centenas",
+        "que": "contar",
         "min": 2,
         "max": 2
        }
@@ -195,8 +200,10 @@
       "ejercicio": {
        "motor": "primeros_x",
        "p": {
-        "modo": "centenas",
-        "max": 2
+        "modo": "serie",
+        "de": 1,
+        "desde": 200,
+        "hasta": 300
        }
       }
      },
@@ -205,33 +212,32 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "TRES CAJAS",
-        "texto": "DESPUÉS DEL <b>299</b> VIENE EL <b>300</b>: TRES CAJAS DE 100."
+        "texto": "CUANDO AL 299 LE SUMAMOS UNO SE ARMA OTRA CAJA COMPLETA Y LLEGAMOS AL 300."
        },
        {
         "tipo": "lista",
         "items": [
-         "NO ES 2100.",
-         "300 SE LEE TRESCIENTOS."
+         "LOS SUELTOS FORMAN UN PAQUETE.",
+         "LOS PAQUETES FORMAN UNA CAJA.",
+         "TRES CAJAS DE 100 SON 300."
         ]
        }
       ],
       "ejemplo": {
        "motor": "primeros",
        "p": {
-        "modo": "serie",
-        "de": 1,
-        "desde": 290,
-        "hasta": 296
+        "modo": "cambia",
+        "op": 1,
+        "max": 299,
+        "ini": 299
        }
       },
       "ejercicio": {
-       "motor": "primeros_x",
+       "motor": "escalera_x",
        "p": {
-        "modo": "serie",
         "de": 1,
-        "desde": 250,
-        "hasta": 300
+        "min": 280,
+        "max": 310
        }
       }
      }
@@ -239,13 +245,18 @@
     "recuerda": [
      {
       "concepto": "DOS CAJAS",
-      "definicion": "SON DOSCIENTOS Y DESPUÉS SEGUIMOS CON PAQUETES Y SUELTOS.",
-      "ejemplo": "200 + 70 + 1 = 271"
+      "definicion": "DOS CAJAS DE 100 SON 200 Y DESPUÉS SEGUIMOS CONTANDO.",
+      "ejemplo": "2 CAJAS, 6 PAQUETES Y 3 SUELTOS = 263."
+     },
+     {
+      "concepto": "TRES CIFRAS",
+      "definicion": "LA PRIMERA CIFRA DICE LAS CAJAS DE 100.",
+      "ejemplo": "EN 263 HAY 2 CAJAS DE 100."
      },
      {
       "concepto": "TRESCIENTOS",
-      "definicion": "DESPUÉS DEL 299 VIENE EL 300.",
-      "ejemplo": "298, 299, 300"
+      "definicion": "DESPUÉS DEL 299 VIENE EL 300: TRES CAJAS.",
+      "ejemplo": "298, 299, 300, 301."
      }
     ]
    }
@@ -374,33 +385,39 @@
     }
    ],
    "carpeta": [
-    "En el tren, ¿qué número falta después del 330?",
-    "¿Qué número falta después del 360?",
-    "¿Cuánto es 3 cajas, 2 paquetes y 8 sueltos?"
+    "CONTÁ DE 100 EN 100 DESDE EL 100 HASTA EL 500 Y ESCRIBÍ LOS NÚMEROS 📦.",
+    "¿CUÁNTO ES 3 CAJAS DE 100, 2 PAQUETES DE 10 Y 8 SUELTOS?",
+    "EN EL NÚMERO 384, ¿CUÁNTO VALE EL 3? ¿Y EL 8? ¿Y EL 4?",
+    "SOFI DICE: «EN EL 384, EL 3 VALE 3». ¿TIENE RAZÓN? ¿POR QUÉ?"
    ],
    "carpeta_nivel": [
-    "recordar",
-    "recordar",
-    "aplicar"
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
    ],
    "respuestas_carpeta": [
     [
-     "340"
-    ],
-    [
-     "370"
+     "100, 200, 300, 400, 500"
     ],
     [
      "328"
+    ],
+    [
+     "300, 80 Y 4"
+    ],
+    [
+     "NO, VALE 300"
     ]
    ],
    "soluciones": {
     "incompleto": "398. 400.",
     "solo": "315.",
     "carpeta": [
-     "340.",
-     "370.",
-     "328."
+     "100, 200, 300, 400, 500.",
+     "300 + 20 + 8 = 328.",
+     "EL 3 VALE 300, EL 8 VALE 80 Y EL 4 VALE 4.",
+     "NO. EL 3 ESTÁ EN LAS CENTENAS: VALE 300."
     ]
    },
    "leccion": {
@@ -410,24 +427,26 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "CAJAS",
-        "texto": "CONTAR <b>DE 100 EN 100</b> ES SUMAR UNA CAJA CADA VEZ."
+        "texto": "CONTAR DE 100 EN 100 ES SUMAR UNA CAJA ENTERA EN CADA SALTO."
        },
        {
         "tipo": "lista",
         "items": [
-         "100, 200, 300, 400.",
-         "CAMBIA LA CIFRA DE LAS CENTENAS."
+         "100, 200, 300, 400, 500.",
+         "EN CADA SALTO CAMBIA LA CIFRA DE LAS CENTENAS.",
+         "LAS DECENAS Y LAS UNIDADES QUEDAN IGUAL."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
+       "motor": "escalera",
        "p": {
-        "modo": "serie",
         "de": 100,
-        "desde": 100,
-        "hasta": 100
+        "desde": [
+         100,
+         0,
+         50
+        ]
        }
       },
       "ejercicio": {
@@ -441,33 +460,32 @@
       }
      },
      {
-      "titulo": "TRES CAJAS Y MÁS",
+      "titulo": "CADA CIFRA VALE DISTINTO",
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "HASTA 400",
-        "texto": "CON <b>3 CAJAS</b> TENEMOS 300 Y SEGUIMOS HASTA EL 399. DESPUÉS VIENE EL 400."
+        "texto": "EN UN NÚMERO DE TRES CIFRAS, CADA CIFRA VALE SEGÚN EL LUGAR DONDE ESTÁ."
        },
        {
         "tipo": "lista",
         "items": [
-         "3 CAJAS, 2 PAQUETES Y 8: 328.",
-         "DESPUÉS DEL 399 VIENE EL 400."
+         "EN LAS CENTENAS VALE CIEN VECES MÁS.",
+         "EN LAS DECENAS VALE DIEZ VECES MÁS.",
+         "EN LAS UNIDADES VALE LO QUE DICE."
         ]
        }
       ],
       "ejemplo": {
        "motor": "primeros",
        "p": {
-        "modo": "centenas",
-        "min": 3,
-        "max": 3
+        "modo": "valor"
        }
       },
       "ejercicio": {
        "motor": "primeros_x",
        "p": {
         "modo": "centenas",
+        "que": "contar",
         "max": 3
        }
       }
@@ -476,13 +494,18 @@
     "recuerda": [
      {
       "concepto": "DE 100 EN 100",
-      "definicion": "SUMAMOS UNA CAJA Y CAMBIA LA CIFRA DE LAS CENTENAS.",
-      "ejemplo": "200, 300, 400"
+      "definicion": "CADA SALTO SUMA UNA CAJA DE 100.",
+      "ejemplo": "100, 200, 300, 400."
      },
      {
-      "concepto": "TRES CAJAS",
-      "definicion": "TRES CAJAS DE CIEN SON TRESCIENTOS.",
-      "ejemplo": "300 + 60 + 4 = 364"
+      "concepto": "CENTENAS",
+      "definicion": "LA CIFRA DE ADELANTE DICE CUÁNTAS CENTENAS HAY.",
+      "ejemplo": "EN 381 HAY 3 CENTENAS: 300."
+     },
+     {
+      "concepto": "SU LUGAR",
+      "definicion": "UNA CIFRA VALE DISTINTO SEGÚN SU LUGAR.",
+      "ejemplo": "EN 381, EL 8 VALE 80."
      }
     ]
    }
@@ -612,34 +635,39 @@
     }
    ],
    "carpeta": [
-    "En el tren, ¿qué número falta después del 496?",
-    "¿Qué número falta después del 499?",
-    "Contá de 10 en 10 desde el 465. ¿Qué número sigue?"
+    "DIBUJÁ UNA RECTA DEL 0 AL 500, DE 100 EN 100, Y MARCÁ EL 250.",
+    "¿QUÉ NÚMERO SIGUE? 470, 480, 490, ___",
+    "CONTÁ DE 10 EN 10 DESDE EL 465: 465, 475, ___, ___. ¿QUÉ CIFRA NO CAMBIA?",
+    "LUCAS DICE: «EL 470 ESTÁ ENTRE EL 300 Y EL 400». ¿TIENE RAZÓN? ¿ENTRE CUÁLES ESTÁ?"
    ],
    "carpeta_nivel": [
-    "recordar",
-    "recordar",
-    "aplicar"
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
    ],
    "respuestas_carpeta": [
     [
-     "497"
+     "MI RECTA"
     ],
     [
-     "500",
-     "quinientos"
+     "500"
     ],
     [
-     "475"
+     "485 Y 495"
+    ],
+    [
+     "NO, ENTRE 400 Y 500"
     ]
    ],
    "soluciones": {
     "incompleto": "490. 499.",
     "solo": "499.",
     "carpeta": [
-     "497.",
+     "LA RECTA TIENE 0, 100, 200, 300, 400 Y 500; EL 250 VA JUSTO ENTRE EL 200 Y EL 300.",
      "500.",
-     "475."
+     "485 Y 495. NO CAMBIA LA CIFRA DE LAS UNIDADES: SIEMPRE 5.",
+     "NO. EL 470 TIENE 4 CENTENAS: ESTÁ ENTRE EL 400 Y EL 500."
     ]
    },
    "leccion": {
@@ -649,46 +677,45 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "QUINIENTOS",
-        "texto": "<b>5 CAJAS</b> DE 100 SON 500. SE LEE QUINIENTOS."
+        "texto": "CINCO CAJAS DE 100 FORMAN 500: EN LA RECTA LO ENCONTRAMOS EN LA MITAD DEL CAMINO AL 1.000."
        },
        {
         "tipo": "lista",
         "items": [
-         "100, 200, 300, 400, 500.",
-         "DESPUÉS DEL 499 VIENE EL 500."
+         "EN LA RECTA LOS NÚMEROS VAN DE 100 EN 100.",
+         "LOS MAYORES QUEDAN MÁS A LA DERECHA.",
+         "UN NÚMERO COMO 470 QUEDA ENTRE EL 400 Y EL 500."
         ]
        }
       ],
       "ejemplo": {
        "motor": "primeros",
        "p": {
-        "modo": "centenas",
-        "min": 4,
-        "max": 4
+        "modo": "recta1000"
        }
       },
       "ejercicio": {
        "motor": "primeros_x",
        "p": {
-        "modo": "centenas",
-        "max": 4
+        "modo": "cambia",
+        "op": 100,
+        "max": 500
        }
       }
      },
      {
-      "titulo": "DE 10 EN 10 HASTA 500",
+      "titulo": "DE 10 EN 10 HASTA EL 500",
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "DE 10 EN 10",
-        "texto": "SALTANDO <b>DE 10 EN 10</b> TAMBIÉN LLEGAMOS AL 500."
+        "texto": "CONTANDO DE 10 EN 10 SUMAMOS UN PAQUETE EN CADA SALTO, Y DESPUÉS DEL 490 LLEGA EL 500."
        },
        {
         "tipo": "lista",
         "items": [
-         "470, 480, 490, 500.",
-         "455, 465, 475: LA ÚLTIMA CIFRA NO CAMBIA."
+         "CAMBIA LA CIFRA DE LAS DECENAS.",
+         "CUANDO PASA DEL 9 SE COMPLETA OTRA CAJA.",
+         "LAS UNIDADES NO SE MUEVEN."
         ]
        }
       ],
@@ -702,12 +729,11 @@
        }
       },
       "ejercicio": {
-       "motor": "primeros_x",
+       "motor": "escalera_x",
        "p": {
-        "modo": "serie",
         "de": 10,
-        "desde": 400,
-        "hasta": 500
+        "min": 400,
+        "max": 500
        }
       }
      }
@@ -715,13 +741,18 @@
     "recuerda": [
      {
       "concepto": "QUINIENTOS",
-      "definicion": "ES LO QUE SE JUNTA CON CINCO CAJAS DE CIEN.",
-      "ejemplo": "400 Y 100 MÁS SON 500"
+      "definicion": "CINCO CAJAS DE 100 SON 500.",
+      "ejemplo": "100 + 100 + 100 + 100 + 100 = 500."
+     },
+     {
+      "concepto": "LA RECTA",
+      "definicion": "EN LA RECTA, LOS NÚMEROS MAYORES ESTÁN MÁS A LA DERECHA.",
+      "ejemplo": "470 ESTÁ ENTRE EL 400 Y EL 500."
      },
      {
       "concepto": "DE 10 EN 10",
-      "definicion": "SUMAMOS UN PAQUETE Y CAMBIA LA CIFRA DE LAS DECENAS.",
-      "ejemplo": "480, 490, 500"
+      "definicion": "CADA SALTO SUMA UN PAQUETE; AL PASAR EL 490 LLEGAMOS AL 500.",
+      "ejemplo": "470, 480, 490, 500."
      }
     ]
    }
@@ -851,13 +882,15 @@
     }
    ],
    "carpeta": [
-    "Escribí con cifras: doscientos cinco.",
-    "Escribí con cifras: cuatrocientos ochenta.",
-    "Sofi escribió 3006 para trescientos seis. ¿Cómo va?"
+    "ESCRIBÍ CON CIFRAS: DOSCIENTOS CINCO.",
+    "ESCRIBÍ CON CIFRAS: CUATROCIENTOS OCHENTA.",
+    "ESCRIBÍ CON PALABRAS EL NÚMERO 362 Y DECÍ CUÁNTAS CENTENAS, DECENAS Y UNIDADES TIENE.",
+    "SOFI ESCRIBIÓ 3006 PARA «TRESCIENTOS SEIS». ¿ESTÁ BIEN? ¿CÓMO SE ESCRIBE?"
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -868,7 +901,10 @@
      "480"
     ],
     [
-     "306"
+     "TRESCIENTOS SESENTA Y DOS"
+    ],
+    [
+     "NO, 306"
     ]
    ],
    "soluciones": {
@@ -877,7 +913,8 @@
     "carpeta": [
      "205.",
      "480.",
-     "306: tres cifras, el 0 en el medio."
+     "TRESCIENTOS SESENTA Y DOS: 3 CENTENAS, 6 DECENAS Y 2 UNIDADES.",
+     "NO. SE ESCRIBE 306: TRES CIFRAS, CON UN 0 EN LAS DECENAS."
     ]
    },
    "leccion": {
@@ -887,15 +924,14 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "TRES CIFRAS",
-        "texto": "LOS NÚMEROS DEL 100 AL 999 TIENEN <b>TRES CIFRAS</b>: CENTENAS, DECENAS Y UNIDADES."
+        "texto": "PARA ESCRIBIR UN NÚMERO CON CIFRAS PONEMOS PRIMERO LAS CENTENAS, DESPUÉS LAS DECENAS Y AL FINAL LAS UNIDADES."
        },
        {
         "tipo": "lista",
         "items": [
-         "DOSCIENTOS CINCUENTA Y OCHO: 258.",
-         "PRIMERO LAS CENTENAS.",
-         "SI NO HAY PAQUETES, ESCRIBIMOS UN <b>0</b> EN EL LUGAR DE LAS DECENAS."
+         "TODOS ESTOS NÚMEROS TIENEN TRES CIFRAS.",
+         "«CUATROCIENTOS DOCE» SE ESCRIBE 412.",
+         "NO SE ESCRIBE 40012: SERÍAN DEMASIADAS CIFRAS."
         ]
        }
       ],
@@ -903,28 +939,70 @@
        "motor": "primeros",
        "p": {
         "modo": "centenas",
-        "que": "escribir"
+        "que": "escribir",
+        "max": 4
        }
       },
       "ejercicio": {
        "motor": "primeros_x",
        "p": {
         "modo": "centenas",
-        "que": "escribir"
+        "que": "escribir",
+        "max": 4
+       }
+      }
+     },
+     {
+      "titulo": "EL CERO EN EL MEDIO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "SI UN NÚMERO NO TIENE PAQUETES DE 10, ESCRIBIMOS UN 0 EN EL LUGAR DE LAS DECENAS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "TRESCIENTOS CUATRO SE ESCRIBE 304.",
+         "EL CERO GUARDA EL LUGAR VACÍO.",
+         "SIN EL CERO SERÍA 34, ¡OTRO NÚMERO!"
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "primeros",
+       "p": {
+        "modo": "valor",
+        "c": 3,
+        "d": 0,
+        "u": 4
+       }
+      },
+      "ejercicio": {
+       "motor": "primeros_x",
+       "p": {
+        "modo": "valor",
+        "que": "desarmar",
+        "cmax": 4,
+        "cero": true
        }
       }
      }
     ],
     "recuerda": [
      {
-      "concepto": "TRES CIFRAS",
-      "definicion": "CENTENAS, DECENAS Y UNIDADES, EN ESE ORDEN.",
-      "ejemplo": "412: 4 CENTENAS, 1 DECENA Y 2 UNIDADES"
+      "concepto": "ESCRIBIR",
+      "definicion": "PRIMERO CENTENAS, DESPUÉS DECENAS Y AL FINAL UNIDADES.",
+      "ejemplo": "DOSCIENTOS NOVENTA Y UNO = 291."
      },
      {
       "concepto": "EL CERO",
-      "definicion": "GUARDA EL LUGAR CUANDO NO HAY DECENAS O UNIDADES.",
-      "ejemplo": "TRESCIENTOS SEIS ES 306"
+      "definicion": "EL 0 GUARDA EL LUGAR CUANDO NO HAY DECENAS O UNIDADES.",
+      "ejemplo": "CUATROCIENTOS NUEVE = 409."
+     },
+     {
+      "concepto": "LEER",
+      "definicion": "LEEMOS PRIMERO LAS CENTENAS Y DESPUÉS EL RESTO.",
+      "ejemplo": "356 SE LEE TRESCIENTOS CINCUENTA Y SEIS."
      }
     ]
    }
@@ -933,307 +1011,406 @@
  "act": {
   "1": [
    {
-    "t": "numeric",
-    "p": "2 CAJAS, 5 PAQUETES Y 1 SUELTO. ¿CUÁNTOS SON?",
-    "o": {},
-    "r": {
-     "acepta": [
-      251
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA PEDIDO CON SU NÚMERO.",
+    "o": {
+     "izquierda": [
+      "2 CAJAS, 1 PAQUETE, 5 SUELTOS",
+      "2 CAJAS, 5 PAQUETES, 1 SUELTO",
+      "3 CAJAS, 0 PAQUETES, 0 SUELTOS"
+     ],
+     "derecha": [
+      "215",
+      "251",
+      "300"
      ]
     },
-    "e": "200 + 50 + 1 = 251.",
+    "r": {
+     "pares": {
+      "2 CAJAS, 1 PAQUETE, 5 SUELTOS": "215",
+      "2 CAJAS, 5 PAQUETES, 1 SUELTO": "251",
+      "3 CAJAS, 0 PAQUETES, 0 SUELTOS": "300"
+     }
+    },
+    "e": "CAJAS, PAQUETES Y SUELTOS, EN ESE ORDEN.",
     "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ NÚMERO VIENE DESPUÉS DEL 299?",
-    "o": [
-     "300",
-     "2.100",
-     "290"
-    ],
-    "r": {
-     "correcta": "300"
-    },
-    "e": "DESPUÉS DEL 299 VIENE EL 300.",
-    "n": "recordar"
-   },
-   {
     "t": "fill_blank",
-    "p": "COMPLETÁ: 268, 269, ___, 271",
+    "p": "[[secuencia]] COMPLETÁ: 297 → 298 → 299 → ___",
     "o": {},
     "r": {
      "huecos": [
       [
-       "270"
+       "300",
+       "TRESCIENTOS"
       ]
      ]
     },
-    "e": "269, 270, 271.",
+    "e": "DESPUÉS DEL 299 VIENE EL 300.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "TOMI DICE QUE 2 CAJAS Y 4 SUELTOS SON 24. ¿CUÁNTOS SON DE VERDAD?",
+    "p": "[[comparar]] SOFI Y TOMI ARMAN EL NÚMERO CON 2 CAJAS, 4 PAQUETES Y 7 SUELTOS. ¿QUIÉN TIENE RAZÓN?",
     "o": [
-     "204",
-     "24",
-     "240"
+     "SOFI: 247",
+     "TOMI: 2047"
     ],
     "r": {
-     "correcta": "204"
+     "correcta": "SOFI: 247"
     },
-    "e": "2 CAJAS SON 200 Y 4 MÁS: 204.",
+    "e": "SON TRES CIFRAS: 247.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LUCAS CONTÓ CERCA DEL 300. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "298",
+      "299",
+      "2100",
+      "301"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "DESPUÉS DEL 299 VIENE EL 300.",
     "n": "error"
    }
   ],
   "2": [
    {
-    "t": "multiple_choice",
-    "p": "DE 100 EN 100: 100, 200, 300, ___",
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ DE 100 EN 100.",
     "o": [
      "400",
-     "310",
-     "3.100"
+     "200",
+     "500",
+     "300"
     ],
     "r": {
-     "correcta": "400"
+     "orden": [
+      "200",
+      "300",
+      "400",
+      "500"
+     ]
     },
-    "e": "SUMAMOS UNA CAJA.",
+    "e": "CADA SALTO SUMA UNA CAJA.",
     "n": "aplicar"
    },
    {
-    "t": "numeric",
-    "p": "3 CAJAS, 6 PAQUETES Y 4 SUELTOS. ¿CUÁNTOS SON?",
-    "o": {},
-    "r": {
-     "acepta": [
-      364
+    "t": "classify",
+    "p": "[[esquema]] ¿CUÁNTAS CENTENAS TIENE?",
+    "o": {
+     "elementos": [
+      "312",
+      "389",
+      "305",
+      "214",
+      "290",
+      "201"
+     ],
+     "categorias": [
+      "2 CENTENAS",
+      "3 CENTENAS"
      ]
     },
-    "e": "300 + 60 + 4 = 364.",
-    "n": "aplicar"
+    "r": {
+     "categorias": {
+      "312": "3 CENTENAS",
+      "389": "3 CENTENAS",
+      "305": "3 CENTENAS",
+      "214": "2 CENTENAS",
+      "290": "2 CENTENAS",
+      "201": "2 CENTENAS"
+     }
+    },
+    "e": "LA PRIMERA CIFRA DICE LAS CENTENAS.",
+    "n": "analizar"
    },
    {
     "t": "matching",
-    "p": "UNÍ CADA PEDIDO CON SU NÚMERO.",
+    "p": "[[causas]] UNÍ CADA CIFRA DEL 384 CON LO QUE VALE.",
     "o": {
      "izquierda": [
-      "3 CAJAS Y 5 PAQUETES",
-      "3 CAJAS Y 5 SUELTOS",
-      "3 PAQUETES Y 5 SUELTOS"
+      "EL 3",
+      "EL 8",
+      "EL 4"
      ],
      "derecha": [
-      "305",
-      "35",
-      "350"
+      "300",
+      "80",
+      "4"
      ]
     },
     "r": {
      "pares": {
-      "3 CAJAS Y 5 PAQUETES": "350",
-      "3 CAJAS Y 5 SUELTOS": "305",
-      "3 PAQUETES Y 5 SUELTOS": "35"
+      "EL 3": "300",
+      "EL 8": "80",
+      "EL 4": "4"
      }
     },
-    "e": "300 + 50, 300 + 5 Y 30 + 5.",
+    "e": "CADA CIFRA VALE SEGÚN SU LUGAR.",
     "n": "analizar"
    },
    {
     "t": "numeric",
-    "p": "[[problema]] UNA FÁBRICA ARMÓ 3 CAJAS DE 100 Y 9 PAQUETES DE 10. ¿CUÁNTOS ARMÓ EN TOTAL?",
+    "p": "3 CAJAS DE 100, 5 PAQUETES DE 10 Y 2 SUELTOS. ¿QUÉ NÚMERO ES?",
     "o": {},
     "r": {
      "acepta": [
-      390
+      352
      ]
     },
-    "e": "300 + 90 = 390.",
+    "e": "300 + 50 + 2 = 352.",
     "n": "aplicar"
    }
   ],
   "3": [
    {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES 5 CAJAS DE 100?",
-    "o": {},
-    "r": {
-     "acepta": [
-      500
-     ]
-    },
-    "e": "100, 200, 300, 400, 500.",
-    "n": "recordar"
-   },
-   {
     "t": "multiple_choice",
-    "p": "DE 10 EN 10: 470, 480, 490, ___",
+    "p": "[[comparar]] ¿QUIÉN UBICÓ BIEN EL 470 EN LA RECTA?",
     "o": [
-     "500",
-     "491",
-     "4.100"
+     "ANA: ENTRE EL 400 Y EL 500",
+     "JUAN: ENTRE EL 300 Y EL 400"
     ],
     "r": {
-     "correcta": "500"
+     "correcta": "ANA: ENTRE EL 400 Y EL 500"
     },
-    "e": "490 Y UN PAQUETE SON 500.",
-    "n": "aplicar"
+    "e": "470 TIENE 4 CENTENAS.",
+    "n": "analizar"
    },
    {
     "t": "fill_blank",
-    "p": "COMPLETÁ DE 10 EN 10: 435, 445, ___, 465",
+    "p": "[[secuencia]] COMPLETÁ DE 10 EN 10: 460 → 470 → 480 → 490 → ___",
     "o": {},
     "r": {
      "huecos": [
       [
-       "455"
+       "500",
+       "QUINIENTOS"
       ]
      ]
     },
-    "e": "445 Y 10 MÁS SON 455.",
+    "e": "DESPUÉS DEL 490 LLEGA EL 500.",
     "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "JUAN DICE QUE DESPUÉS DEL 499 VIENE EL 4100. ¿QUÉ NÚMERO VIENE?",
+    "t": "multi_select",
+    "p": "TOCÁ LOS NÚMEROS QUE ESTÁN ENTRE EL 400 Y EL 500.",
     "o": [
-     "500",
-     "4100",
-     "490"
+     "450",
+     "418",
+     "499",
+     "390",
+     "510"
     ],
     "r": {
-     "correcta": "500"
+     "correctas": [
+      "450",
+      "418",
+      "499"
+     ]
     },
-    "e": "DESPUÉS DEL 499 VIENE EL 500.",
+    "e": "TIENEN 4 CENTENAS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] SOFI CONTÓ DE 10 EN 10. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "465",
+      "475",
+      "486",
+      "495"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "DESPUÉS DEL 475 VIENE EL 485.",
     "n": "error"
    }
   ],
   "4": [
    {
-    "t": "multiple_choice",
-    "p": "¿CÓMO SE ESCRIBE TRESCIENTOS SIETE?",
-    "o": [
-     "37",
-     "307",
-     "3.007"
-    ],
-    "r": {
-     "correcta": "307"
-    },
-    "e": "EL 0 GUARDA EL LUGAR DE LAS DECENAS.",
-    "n": "aplicar"
-   },
-   {
-    "t": "ordering",
-    "p": "ORDENÁ LAS CIFRAS PARA ESCRIBIR DOSCIENTOS CINCUENTA Y OCHO.",
-    "o": [
-     "8",
-     "2",
-     "5"
-    ],
-    "r": {
-     "orden": [
-      "2",
-      "5",
-      "8"
-     ]
-    },
-    "e": "2 CENTENAS, 5 DECENAS Y 8 UNIDADES.",
-    "n": "analizar"
-   },
-   {
     "t": "matching",
-    "p": "UNÍ CADA NÚMERO CON SU NOMBRE.",
+    "p": "[[memorama]] UNÍ CADA NOMBRE CON SU NÚMERO.",
     "o": {
      "izquierda": [
-      "420",
-      "402",
-      "240"
+      "DOSCIENTOS CINCO",
+      "DOSCIENTOS CINCUENTA",
+      "CUATROCIENTOS OCHO"
      ],
      "derecha": [
-      "DOSCIENTOS CUARENTA",
-      "CUATROCIENTOS VEINTE",
-      "CUATROCIENTOS DOS"
+      "205",
+      "250",
+      "408"
      ]
     },
     "r": {
      "pares": {
-      "420": "CUATROCIENTOS VEINTE",
-      "402": "CUATROCIENTOS DOS",
-      "240": "DOSCIENTOS CUARENTA"
+      "DOSCIENTOS CINCO": "205",
+      "DOSCIENTOS CINCUENTA": "250",
+      "CUATROCIENTOS OCHO": "408"
      }
     },
-    "e": "MIRÁ DÓNDE ESTÁ EL CERO.",
+    "e": "EL 0 GUARDA EL LUGAR VACÍO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿TIENE UN 0 EN EL LUGAR DE LAS DECENAS?",
+    "o": {
+     "elementos": [
+      "305",
+      "408",
+      "201",
+      "350",
+      "480",
+      "215"
+     ],
+     "categorias": [
+      "SÍ",
+      "NO"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "305": "SÍ",
+      "408": "SÍ",
+      "201": "SÍ",
+      "350": "NO",
+      "480": "NO",
+      "215": "NO"
+     }
+    },
+    "e": "MIRAMOS LA CIFRA DEL MEDIO.",
     "n": "analizar"
    },
    {
-    "t": "fill_blank",
-    "p": "ESCRIBÍ CON CIFRAS: CUATROCIENTOS OCHENTA = ___",
-    "o": {},
+    "t": "multiple_choice",
+    "p": "¿CÓMO SE ESCRIBE TRESCIENTOS SEIS?",
+    "o": [
+     "306",
+     "3006",
+     "36"
+    ],
     "r": {
-     "huecos": [
-      [
-       "480"
-      ]
+     "correcta": "306"
+    },
+    "e": "TRES CIFRAS, CON 0 EN LAS DECENAS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI ESCRIBIÓ LOS NÚMEROS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "DOSCIENTOS = 200",
+      "CUATROCIENTOS DOCE = 412",
+      "TRESCIENTOS CUATRO = 3004",
+      "QUINIENTOS = 500"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
      ]
     },
-    "e": "4 CENTENAS, 8 DECENAS Y 0 UNIDADES.",
-    "n": "aplicar"
+    "e": "TRESCIENTOS CUATRO SE ESCRIBE 304.",
+    "n": "error"
    }
   ],
   "5": [
    {
-    "t": "numeric",
-    "p": "RELÁMPAGO. ¿QUÉ VIENE DESPUÉS DEL 399?",
+    "t": "multiple_choice",
+    "p": "[[escape]] TIENE 4 CENTENAS, NINGUNA DECENA Y 7 UNIDADES. ¿QUÉ NÚMERO ES?",
+    "o": [
+     "407",
+     "470",
+     "47"
+    ],
+    "r": {
+     "correcta": "407"
+    },
+    "e": "4 CENTENAS, 0 DECENAS Y 7 UNIDADES.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:3,0,h,10;0,8,v,4;2,5,v,5;2,2,v,5]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) CINCO CAJAS DE 100 ___ 2) GUARDA EL LUGAR VACÍO ___ 3) LÍNEA CON LOS NÚMEROS EN ORDEN ___ 4) CADA SIGNO DE UN NÚMERO ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "QUINIENTOS",
+       "quinientos"
+      ],
+      [
+       "CERO",
+       "cero"
+      ],
+      [
+       "RECTA",
+       "recta"
+      ],
+      [
+       "CIFRA",
+       "cifra"
+      ]
+     ]
+    },
+    "e": "QUINIENTOS, CERO, RECTA Y CIFRA.",
+    "n": "recordar"
+   },
+   {
+    "t": "short_answer",
+    "p": "[[armar:CAJA:📦]] TIENE 100 CARAMELOS. ARMÁ SU NOMBRE.",
     "o": {},
     "r": {
      "acepta": [
-      400
+      "CAJA",
+      "caja",
+      "Caja",
+      "UNA CAJA",
+      "una caja",
+      "Una caja"
      ]
     },
-    "e": "399, 400.",
-    "tiempo": 30,
-    "n": "recordar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CUÁNTO ES 3 CAJAS DE 100?",
-    "o": [
-     "300",
-     "30"
-    ],
-    "r": {
-     "correcta": "300"
-    },
-    "e": "100, 200, 300.",
-    "tiempo": 30,
-    "n": "recordar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CÓMO SE ESCRIBE CUATROCIENTOS CINCO?",
-    "o": [
-     "405",
-     "4.005"
-    ],
-    "r": {
-     "correcta": "405"
-    },
-    "e": "NO HAY DECENAS: VA UN 0.",
-    "tiempo": 30,
+    "e": "UNA CAJA TIENE 100.",
     "n": "aplicar"
    },
    {
-    "t": "numeric",
-    "p": "RELÁMPAGO. 2 CAJAS, 2 PAQUETES Y 2 SUELTOS. ¿CUÁNTOS?",
-    "o": {},
+    "t": "ordering",
+    "p": "ORDENÁ DE MENOR A MAYOR.",
+    "o": [
+     "450",
+     "205",
+     "398",
+     "312"
+    ],
     "r": {
-     "acepta": [
-      222
+     "orden": [
+      "205",
+      "312",
+      "398",
+      "450"
      ]
     },
-    "e": "200 + 20 + 2.",
-    "tiempo": 40,
+    "e": "MIRAMOS PRIMERO LAS CENTENAS.",
     "n": "aplicar"
    }
   ]
@@ -1243,14 +1420,14 @@
    1,
    {
     "t": "numeric",
-    "p": "2 CAJAS, 8 PAQUETES Y 3 SUELTOS. ¿CUÁNTOS SON?",
+    "p": "2 CAJAS DE 100, 6 PAQUETES DE 10 Y 3 SUELTOS. ¿QUÉ NÚMERO ES?",
     "o": {},
     "r": {
      "acepta": [
-      283
+      263
      ]
     },
-    "e": "200 + 80 + 3 = 283.",
+    "e": "200 + 60 + 3 = 263.",
     "n": "aplicar"
    }
   ],
@@ -1258,24 +1435,7 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ NÚMERO VIENE DESPUÉS DEL 249?",
-    "o": [
-     "250",
-     "2.410",
-     "240"
-    ],
-    "r": {
-     "correcta": "250"
-    },
-    "e": "249, 250.",
-    "n": "recordar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "multiple_choice",
-    "p": "LUCÍA DICE: DESPUÉS DEL 299 VIENE EL 2100. ¿QUÉ VIENE?",
+    "p": "¿QUÉ NÚMERO VIENE DESPUÉS DEL 299?",
     "o": [
      "300",
      "2100",
@@ -1284,37 +1444,41 @@
     "r": {
      "correcta": "300"
     },
-    "e": "LUCÍA SE EQUIVOCÓ: VIENE EL 300.",
+    "e": "299 + 1 = 300.",
+    "n": "recordar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE DESPUÉS DEL 299 VIENE EL 2100. ¿QUÉ NÚMERO VIENE?",
+    "o": [
+     "300",
+     "2100",
+     "299"
+    ],
+    "r": {
+     "correcta": "300"
+    },
+    "e": "SE COMPLETAN TRES CAJAS.",
     "n": "error"
    }
   ],
   [
    2,
    {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES 4 CAJAS DE 100?",
+    "t": "fill_blank",
+    "p": "COMPLETÁ DE 100 EN 100: 100 → 200 → 300 → ___",
     "o": {},
     "r": {
-     "acepta": [
-      400
+     "huecos": [
+      [
+       "400"
+      ]
      ]
     },
-    "e": "100, 200, 300, 400.",
-    "n": "recordar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "numeric",
-    "p": "3 CAJAS, 1 PAQUETE Y 9 SUELTOS. ¿CUÁNTOS SON?",
-    "o": {},
-    "r": {
-     "acepta": [
-      319
-     ]
-    },
-    "e": "300 + 10 + 9 = 319.",
+    "e": "SUMAMOS UNA CAJA: 400.",
     "n": "aplicar"
    }
   ],
@@ -1322,48 +1486,31 @@
    2,
    {
     "t": "multiple_choice",
-    "p": "DE 10 EN 10: 370, 380, 390, ___",
+    "p": "EN EL 381, ¿CUÁNTO VALE EL 8?",
     "o": [
-     "400",
-     "391",
-     "3.100"
+     "80",
+     "8",
+     "800"
     ],
     "r": {
-     "correcta": "400"
+     "correcta": "80"
     },
-    "e": "390 Y UN PAQUETE SON 400.",
-    "n": "aplicar"
+    "e": "ESTÁ EN LAS DECENAS.",
+    "n": "analizar"
    }
   ],
   [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "¿QUÉ NÚMERO VIENE ANTES DEL 500?",
-    "o": [
-     "499",
-     "501",
-     "400"
-    ],
-    "r": {
-     "correcta": "499"
-    },
-    "e": "499, 500.",
-    "n": "recordar"
-   }
-  ],
-  [
-   3,
+   2,
    {
     "t": "numeric",
-    "p": "DE 10 EN 10 DESDE EL 455: 455, 465, ___",
+    "p": "3 CAJAS DE 100, 2 PAQUETES DE 10 Y 8 SUELTOS. ¿QUÉ NÚMERO ES?",
     "o": {},
     "r": {
      "acepta": [
-      475
+      328
      ]
     },
-    "e": "LA ÚLTIMA CIFRA SIGUE SIENDO 5.",
+    "e": "300 + 20 + 8 = 328.",
     "n": "aplicar"
    }
   ],
@@ -1371,7 +1518,7 @@
    3,
    {
     "t": "multiple_choice",
-    "p": "¿CUÁNTAS CAJAS DE 100 HAY EN 500?",
+    "p": "¿CUÁNTAS CAJAS DE 100 FORMAN 500?",
     "o": [
      "5",
      "50",
@@ -1380,42 +1527,103 @@
     "r": {
      "correcta": "5"
     },
-    "e": "5 CENTENAS SON 500.",
-    "n": "analizar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "multiple_choice",
-    "p": "¿CÓMO SE LEE 258?",
-    "o": [
-     "DOSCIENTOS CINCUENTA Y OCHO",
-     "VEINTICINCO",
-     "DOS CINCO OCHO"
-    ],
-    "r": {
-     "correcta": "DOSCIENTOS CINCUENTA Y OCHO"
-    },
-    "e": "2 CENTENAS, 5 DECENAS Y 8 UNIDADES.",
+    "e": "CINCO CAJAS DE 100 SON 500.",
     "n": "recordar"
    }
   ],
   [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "EL 470, ¿ENTRE QUÉ NÚMEROS ESTÁ EN LA RECTA?",
+    "o": [
+     "ENTRE 400 Y 500",
+     "ENTRE 300 Y 400",
+     "ENTRE 500 Y 600"
+    ],
+    "r": {
+     "correcta": "ENTRE 400 Y 500"
+    },
+    "e": "TIENE 4 CENTENAS.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ DE 10 EN 10: 470 → 480 → 490 → ___",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "500"
+      ]
+     ]
+    },
+    "e": "DESPUÉS DEL 490 VIENE EL 500.",
+    "n": "aplicar"
+   }
+  ],
+  [
    4,
    {
     "t": "multiple_choice",
-    "p": "¿CÓMO SE ESCRIBE CUATROCIENTOS DOCE?",
+    "p": "¿CÓMO SE ESCRIBE DOSCIENTOS CINCO?",
     "o": [
-     "412",
-     "4.012",
-     "40.012"
+     "205",
+     "2005",
+     "25"
     ],
     "r": {
-     "correcta": "412"
+     "correcta": "205"
     },
-    "e": "4 CENTENAS, 1 DECENA Y 2 UNIDADES.",
+    "e": "CON UN 0 EN LAS DECENAS.",
     "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "numeric",
+    "p": "ESCRIBÍ CON CIFRAS: CUATROCIENTOS OCHENTA.",
+    "o": {},
+    "r": {
+     "acepta": [
+      480
+     ]
+    },
+    "e": "4 CENTENAS Y 8 DECENAS: 480.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "classify",
+    "p": "¿TIENE 0 EN LAS DECENAS?",
+    "o": {
+     "elementos": [
+      "307",
+      "409",
+      "370",
+      "490"
+     ],
+     "categorias": [
+      "SÍ",
+      "NO"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "307": "SÍ",
+      "409": "SÍ",
+      "370": "NO",
+      "490": "NO"
+     }
+    },
+    "e": "MIRAMOS LA CIFRA DEL MEDIO.",
+    "n": "analizar"
    }
   ],
   [
@@ -1426,12 +1634,12 @@
     "o": [
      "306",
      "3006",
-     "36"
+     "360"
     ],
     "r": {
      "correcta": "306"
     },
-    "e": "TRES CIFRAS: EL 0 VA EN EL MEDIO.",
+    "e": "TRES CIFRAS: 306.",
     "n": "error"
    }
   ]
