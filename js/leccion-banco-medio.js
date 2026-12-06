@@ -2015,6 +2015,95 @@
     cajas(el, api, function () { var it = mezclar(IGF.filter(function (x) { return !x[1]; })).slice(0, 3).concat(mezclar(IGF.filter(function (x) { return x[1]; })).slice(0, 3)); return { tit: '¿ESTÁ BIEN O ESTÁ MAL?', cajas: ['✅ ESTÁ BIEN', '❌ ESTÁ MAL'], items: mezclar(it).map(function (x, i) { return { v: 'g' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
   } };
 
+  // ============ SERVICIOS QUE LLEGAN A CASA (Sociales 1, misión 7): luz o gas, recorrido de la basura, reciclar, servicios públicos, emergencia, trabajadores de los servicios y turnos ============
+  var LG = [['💡 LÁMPARA', 0], ['📺 TELE', 0], ['🧊 HELADERA', 0], ['🌀 VENTILADOR', 0], ['🔌 CARGADOR DEL CELULAR', 0], ['🍳 HORNALLA DE LA COCINA', 1], ['🔥 CALEFÓN', 1], ['♨️ ESTUFA A GAS', 1], ['🥘 HORNO DE LA COCINA', 1]];
+  M.luz_gas = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var dos = function (nl, ng) { return '<div class="md-2esc"><div class="campo"><h4>⚡ LUZ</h4>' + LG.filter(function (x) { return !x[1]; }).slice(0, nl).map(function (x) { var e = x[0].split(' '); return ficha(e[0], e.slice(1).join(' ')); }).join('') + '</div><div class="ciudad"><h4>🔥 GAS</h4>' + LG.filter(function (x) { return x[1]; }).slice(0, ng).map(function (x) { var e = x[0].split(' '); return ficha(e[0], e.slice(1).join(' ')); }).join('') + '</div></div>'; };
+      return [{ vis: dos(0, 0), txt: 'EN CASA USAMOS DOS SERVICIOS PARA QUE FUNCIONEN LAS COSAS: LA <b>LUZ</b> (ELECTRICIDAD) Y EL <b>GAS</b>.' },
+        { vis: dos(3, 0), txt: 'CON LA LUZ FUNCIONAN LA LÁMPARA, LA TELE Y LA HELADERA: SE ENCHUFAN O SE PRENDEN CON UNA LLAVE.' },
+        { vis: dos(3, 3), txt: 'CON EL GAS FUNCIONAN LA COCINA, EL CALEFÓN Y LA ESTUFA: DAN FUEGO Y CALOR.' },
+        { vis: card('👃 SI HAY OLOR A GAS: AVISO A UN ADULTO, ABRIMOS LAS VENTANAS Y NO PRENDEMOS NADA', 'mal'), txt: '¡CUIDADO! SI HAY <b>OLOR A GAS</b>, AVISAMOS ENSEGUIDA A UN ADULTO, ABRIMOS LAS VENTANAS Y NO PRENDEMOS LUCES NI FÓSFOROS.' }]; });
+  } };
+  M.luz_gas_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(LG.filter(function (x) { return !x[1]; })).slice(0, 3).concat(mezclar(LG.filter(function (x) { return x[1]; })).slice(0, 3)); return { tit: '¿FUNCIONA CON LUZ O CON GAS?', cajas: ['⚡ LUZ', '🔥 GAS'], items: mezclar(it).map(function (x, i) { return { v: 'l' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+
+  // el recorrido de la basura
+  var RBAS = [['🗑️', 'EN CASA', 'TIRAMOS LA BASURA EN EL TACHO'], ['🛍️', 'LA BOLSA', 'CERRAMOS BIEN LA BOLSA'], ['🏠', 'LA VEREDA', 'LA SACAMOS A LA VEREDA EN EL HORARIO QUE PASA EL CAMIÓN'], ['🚛', 'EL CAMIÓN', 'LOS RECOLECTORES LA SUBEN AL CAMIÓN'], ['🏭', 'EL LUGAR DE TRATAMIENTO', 'LA LLEVAN LEJOS, A UN LUGAR PREPARADO PARA LA BASURA']];
+  M.recorrido_basura = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { return RBAS.map(function (q, k) { return { vis: '<div class="md-ciclo linea">' + RBAS.map(function (x, j) { return '<span class="' + (j <= k ? 'on' : '') + '"><i>' + (j <= k ? x[0] : '?') + '</i><b>' + (j <= k ? x[1] : '') + '</b></span>'; }).join('<em>➜</em>') + '</div>', txt: (k + 1) + '. ' + q[2] + '.' + (k === RBAS.length - 1 ? ' ASÍ LA BASURA NO SE QUEDA EN LA CALLE.' : '') }; }); });
+  } };
+  M.recorrido_basura_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    ordenar(el, api, function () { var i = Math.random() < .5 ? 0 : 1; return { cons: 'ORDENÁ EL RECORRIDO DE LA BASURA: TOCÁ DESDE EL PRIMER PASO.', html: '<div class="md-emo">🗑️➜🚛</div>', items: RBAS.slice(i, i + 4).map(function (x) { return x[0] + ' ' + x[1]; }), bien: '¡MUY BIEN! LA BASURA LLEGÓ A SU LUGAR.' }; });
+  } };
+
+  // reciclar: separamos papel, plástico y vidrio
+  var RECI = [['📰 DIARIO', 0], ['📦 CAJA DE CARTÓN', 0], ['📄 HOJA USADA', 0], ['🧴 BOTELLA DE PLÁSTICO', 1], ['🥤 VASO DE PLÁSTICO', 1], ['🧃 ENVASE PLÁSTICO', 1], ['🍾 BOTELLA DE VIDRIO', 2], ['🫙 FRASCO DE VIDRIO', 2]];
+  var RECN = [['📄', 'PAPEL Y CARTÓN', 'SE HACEN CUADERNOS Y CAJAS NUEVAS'], ['🧴', 'PLÁSTICO', 'SE HACEN BALDES, SILLAS Y JUGUETES'], ['🍾', 'VIDRIO', 'SE HACEN BOTELLAS Y FRASCOS NUEVOS']];
+  M.reciclar = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">♻️</div><p class="md-big">RECICLAR</p>', txt: '<b>RECICLAR</b> ES USAR LO QUE TIRAMOS PARA FABRICAR COSAS NUEVAS. PARA ESO, PRIMERO <b>SEPARAMOS</b>.' }];
+      RECN.forEach(function (q, k) { P.push({ vis: fila(RECN.slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')) + card('♻️ ' + q[2]), txt: 'EL <b>' + q[1] + '</b> VA JUNTO. CON ' + (k === 0 ? 'EL PAPEL' : k === 1 ? 'EL PLÁSTICO' : 'EL VIDRIO') + ' RECICLADO ' + q[2] + '.' }); });
+      P.push({ vis: card('🌍 RECICLANDO HAY MENOS BASURA Y CUIDAMOS EL AMBIENTE'), txt: 'CUANDO SEPARAMOS Y RECICLAMOS, VA MENOS BASURA AL CAMIÓN Y CUIDAMOS EL AMBIENTE.' });
+      return P; });
+  } };
+  M.reciclar_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = [0, 1, 2].map(function (c) { return mezclar(RECI.filter(function (x) { return x[1] === c; })).slice(0, 2); }).reduce(function (a, b) { return a.concat(b); }, []);
+      return { tit: '¿EN QUÉ GRUPO LO SEPARÁS?', cajas: RECN.map(function (q) { return q[0] + ' ' + q[1]; }), items: mezclar(it).map(function (x, i) { return { v: 'r' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+
+  // servicios públicos: cartero, bomberos y policía
+  var SPUB = [['EL CARTERO', '📮', 'TRAE CARTAS Y PAQUETES A LAS CASAS', ['LLEGA UN PAQUETE A TU CASA', 'LA ABUELA TE MANDA UNA CARTA']], ['LOS BOMBEROS', '🚒', 'APAGAN INCENDIOS Y RESCATAN PERSONAS', ['SE QUEMA UN PASTIZAL', 'HAY HUMO EN UNA CASA']], ['LA POLICÍA', '👮', 'CUIDA A LAS PERSONAS Y AYUDA SI ALGUIEN SE PIERDE', ['UN CHICO SE PERDIÓ EN LA PLAZA', 'HAY QUE ORDENAR EL TRÁNSITO EN UNA ESQUINA']]];
+  M.servicios_publicos = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('s', 'Servicio', SPUB.map(function (s, i) { return [i, s[0].replace(/^(LA|EL|LOS) /, '')]; }), 0), function (o) { var s = SPUB[+(o.s || 0)] || SPUB[0];
+      return [{ vis: '<div class="md-emo">' + s[1] + '</div><p class="md-big">' + s[0] + '</p>', txt: 'UN <b>SERVICIO PÚBLICO</b> ES UN TRABAJO QUE AYUDA A TODAS LAS PERSONAS. MIRAMOS A ' + s[0] + '.' },
+        { vis: '<div class="md-emo">' + s[1] + '</div>' + card(s[2]), txt: s[0] + ' ' + s[2] + '.' },
+        { vis: '<div class="md-emo">' + s[1] + '</div>' + card('🙋 ' + s[3].join(' · ')), txt: 'NOS AYUDA, POR EJEMPLO, SI ' + s[3][0] + '.' },
+        { vis: fila(SPUB.map(function (x) { return ficha(x[1], x[0].replace(/^(LA|EL|LOS) /, ''), x === s ? 'on' : ''); }).join('')), txt: 'ESTOS SERVICIOS SON PARA TODOS LOS VECINOS, SIN IMPORTAR QUIÉNES SEAN.' }]; });
+  } };
+  M.servicios_publicos_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, L = []; SPUB.forEach(function (s) { s[3].forEach(function (c) { L.push([c, s]); }); });
+    elegir(el, api, function () { var c = L[N.rot(L.length, u)]; return { cons: c[0] + '. ¿QUIÉN AYUDA?', ops: SPUB.map(function (s) { return s[1] + ' ' + s[0]; }), ok: c[1][1] + ' ' + c[1][0], ayuda: 'CARTERO: CARTAS Y PAQUETES. BOMBEROS: FUEGO. POLICÍA: CUIDAR Y AYUDAR SI TE PERDÉS.', bien: '¡SÍ! ' + c[1][0] + '.' }; });
+  } };
+
+  // en una emergencia
+  var EMER = [['💨', 'VEO HUMO O FUEGO'], ['🗣️', 'AVISO ENSEGUIDA A UN ADULTO'], ['📞', 'EL ADULTO LLAMA A LOS BOMBEROS AL 100'], ['🚪', 'SALIMOS CON CALMA Y ESPERAMOS AFUERA']];
+  var NUMS = [['🚒', 'BOMBEROS', '100'], ['🚑', 'AMBULANCIA', '107'], ['👮', 'POLICÍA', '911']];
+  M.emergencia = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🚨</div>', txt: 'UNA <b>EMERGENCIA</b> ES ALGO PELIGROSO QUE NECESITA AYUDA RÁPIDO, COMO UN INCENDIO.' }];
+      EMER.forEach(function (q, k) { P.push({ vis: fila(EMER.slice(0, k + 1).map(function (x, j) { return ficha(x[0], String(j + 1), j === k ? 'on' : ''); }).join('')) + card(q[0] + ' ' + q[1]), txt: (k + 1) + '. ' + q[1] + '.' }); });
+      P.push({ vis: fila(NUMS.map(function (n) { return ficha(n[0], n[1] + ': ' + n[2]); }).join('')), txt: 'ESTOS SON LOS NÚMEROS DE EMERGENCIA. LOS CHICOS SIEMPRE AVISAN PRIMERO A UN ADULTO.' });
+      return P; });
+  } };
+  M.emergencia_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    ordenar(el, api, function () { return { cons: 'ORDENÁ QUÉ HACEMOS SI HAY HUMO EN CASA: TOCÁ DESDE EL PRIMER PASO.', html: '<div class="md-emo">🚨</div>', items: EMER.map(function (x) { return x[0] + ' ' + x[1]; }), bien: '¡MUY BIEN! SIEMPRE AVISAMOS PRIMERO A UN ADULTO.' }; });
+  } };
+
+  // quiénes trabajan en los servicios
+  var TSERV = [['EL ELECTRICISTA', '👷', 'ARREGLA LOS CABLES Y LA LUZ', 'NO HAY LUZ EN CASA'], ['LA GASISTA', '🧑‍🔧', 'ARREGLA LOS CAÑOS Y LAS COCINAS A GAS', 'LA COCINA PIERDE GAS'], ['EL PLOMERO', '🔧', 'ARREGLA LAS CANILLAS Y LOS CAÑOS DE AGUA', 'LA CANILLA GOTEA SIN PARAR'], ['LA RECOLECTORA', '🚛', 'JUNTA LA BASURA DE LAS VEREDAS', 'HAY QUE LLEVARSE LAS BOLSAS DE BASURA'], ['EL CARTERO', '📮', 'REPARTE CARTAS Y PAQUETES', 'HAY QUE ENTREGAR UNA CARTA']];
+  M.trab_servicios = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('t', 'Trabaja', TSERV.map(function (t, i) { return [i, t[0].replace(/^(LA|EL) /, '')]; }), 0), function (o) { var t = TSERV[+(o.t || 0)] || TSERV[0];
+      return [{ vis: '<div class="md-emo">😟</div>' + card('PROBLEMA: ' + t[3], 'mal'), txt: 'EN CASA HAY UN PROBLEMA: ' + t[3] + '.' },
+        { vis: '<div class="md-emo">' + t[1] + '</div><p class="md-big">' + t[0] + '</p>', txt: 'LLAMAMOS ' + (t[0].indexOf('EL ') === 0 ? 'AL ' + t[0].slice(3) : 'A ' + t[0]) + ': ' + t[2] + '.' },
+        { vis: '<div class="md-emo">' + t[1] + '✅</div>' + card('😊 PROBLEMA RESUELTO'), txt: 'GRACIAS A SU TRABAJO, EL SERVICIO VUELVE A FUNCIONAR.' },
+        { vis: fila(TSERV.map(function (x) { return ficha(x[1], x[0].replace(/^(LA|EL) /, ''), x === t ? 'on' : ''); }).join('')), txt: 'MUCHAS PERSONAS TRABAJAN PARA QUE LOS SERVICIOS LLEGUEN A CADA CASA.' }]; });
+  } };
+  M.trab_servicios_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var t = TSERV[N.rot(TSERV.length, u)]; return { cons: t[3] + '. ¿A QUIÉN LLAMAMOS?', ops: mezclar([t].concat(mezclar(TSERV.filter(function (x) { return x !== t; })).slice(0, 2))).map(function (x) { return x[1] + ' ' + x[0]; }), ok: t[1] + ' ' + t[0], ayuda: 'PENSÁ QUÉ ARREGLA CADA UNO.', bien: '¡SÍ! ' + t[0] + ' ' + t[2] + '.' }; });
+  } };
+
+  // los turnos: de día y de noche
+  var TURN = [['LA RECOLECTORA', '🚛', 'NOCHE', 'JUNTA LA BASURA MIENTRAS DORMIMOS'], ['LA ENFERMERA DEL HOSPITAL', '👩‍⚕️', 'NOCHE', 'CUIDA A LOS ENFERMOS TODA LA NOCHE'], ['EL PANADERO', '🥖', 'NOCHE', 'HACE EL PAN DE MADRUGADA PARA EL DESAYUNO'], ['EL CARTERO', '📮', 'DÍA', 'REPARTE LAS CARTAS DE DÍA'], ['LA MAESTRA', '👩‍🏫', 'DÍA', 'ENSEÑA EN LA ESCUELA DE DÍA'], ['EL VERDULERO', '🏪', 'DÍA', 'ATIENDE LA VERDULERÍA DE DÍA']];
+  function cielo2(noche) { return S(360, 100, rc(0, 0, 360, 100, noche ? '#1A237E' : '#81D4FA') + em(60, 50, noche ? '🌙' : '☀️', 40) + (noche ? em(150, 30, '⭐', 16) + em(240, 50, '⭐', 14) + em(320, 25, '⭐', 16) : em(250, 45, '☁️', 34))); }
+  M.turnos = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('t', 'Trabaja', TURN.map(function (t, i) { return [i, t[0].replace(/^(LA|EL) /, '')]; }), 0), function (o) { var t = TURN[+(o.t || 0)] || TURN[0], n = t[2] === 'NOCHE';
+      return [{ vis: '<div class="md-emo">⏰</div>', txt: 'UN <b>TURNO</b> ES EL HORARIO EN QUE TRABAJA UNA PERSONA.' },
+        { vis: '<div class="md-emo">' + t[1] + '</div><p class="md-big">' + t[0] + '</p>', txt: 'MIRAMOS EL TRABAJO DE ' + t[0] + ': ' + t[3] + '.' },
+        { vis: cielo2(n) + card(t[1] + ' TURNO DE ' + t[2]), txt: 'TRABAJA EN EL TURNO DE <b>' + t[2] + '</b>.' + (n ? ' ¡MIENTRAS NOSOTROS DORMIMOS!' : '') },
+        { vis: '<div class="md-2esc"><div class="campo"><h4>☀️ DÍA</h4>' + TURN.filter(function (x) { return x[2] === 'DÍA'; }).map(function (x) { return ficha(x[1], x[0].replace(/^(LA|EL) /, '')); }).join('') + '</div><div class="ciudad"><h4>🌙 NOCHE</h4>' + TURN.filter(function (x) { return x[2] === 'NOCHE'; }).map(function (x) { return ficha(x[1], x[0].replace(/^(LA|EL) /, '').replace(' DEL HOSPITAL', '')); }).join('') + '</div></div>', txt: 'ALGUNAS PERSONAS TRABAJAN DE DÍA Y OTRAS DE NOCHE, PARA QUE LOS SERVICIOS NO SE CORTEN.' }]; });
+  } };
+  M.turnos_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var t = TURN[N.rot(TURN.length, u)]; return { cons: t[0] + ' ' + t[3].replace(/ (DE DÍA|TODA LA NOCHE|MIENTRAS DORMIMOS|DE MADRUGADA PARA EL DESAYUNO)$/, '') + '. ¿EN QUÉ TURNO TRABAJA?', html: '<div class="md-emo">' + t[1] + '</div>', ops: ['☀️ DE DÍA', '🌙 DE NOCHE'], ok: t[2] === 'DÍA' ? '☀️ DE DÍA' : '🌙 DE NOCHE', ayuda: 'PENSÁ: ¿LO VEMOS TRABAJAR CUANDO ESTAMOS DESPIERTOS O MIENTRAS DORMIMOS?', bien: '¡SÍ! ' + t[3] + '.' }; });
+  } };
+
   var DIAS = ['LUNES', 'MARTES', 'MIÉRCOLES', 'JUEVES', 'VIERNES', 'SÁBADO', 'DOMINGO'];
   var MOM = [['🌅', 'MAÑANA', 'ME LEVANTO, DESAYUNO Y VOY A LA ESCUELA'], ['☀️', 'TARDE', 'ALMUERZO, JUEGO Y HAGO LA TAREA'], ['🌙', 'NOCHE', 'CENO, ME BAÑO Y ME VOY A DORMIR']];
   M.tiempo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {

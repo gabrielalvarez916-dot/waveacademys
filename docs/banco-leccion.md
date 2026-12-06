@@ -347,6 +347,13 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Sociales | `antes_ahora_campo` / `antes_ahora_campo_x` | Cómo se hacía antes y cómo ahora cada tarea del campo. Práctica: clasificar antes / ahora. |
 | Sociales | `trabajan_mesa` / `trabajan_mesa_x` | Las personas que trabajan para que la manzana llegue a la mesa. Práctica: quién hace cada etapa. |
 | Sociales | `igualdad_trabajo` / `igualdad_trabajo_x` | Mujeres y varones pueden hacer cualquier trabajo. Práctica: está bien / está mal. |
+| Sociales | `luz_gas` / `luz_gas_x` | Aparatos que funcionan con luz o con gas, y qué hacer si hay olor a gas. Práctica: clasificar luz / gas. |
+| Sociales | `recorrido_basura` / `recorrido_basura_x` | Tacho, bolsa, vereda, camión y lugar de tratamiento. Práctica: ordenar el recorrido. |
+| Sociales | `reciclar` / `reciclar_x` | Separar papel, plástico y vidrio y qué se hace con cada uno. Práctica: clasificar en tres grupos. |
+| Sociales | `servicios_publicos` / `servicios_publicos_x` | Cartero, bomberos y policía: cómo ayudan. Práctica: quién ayuda en cada situación. |
+| Sociales | `emergencia` / `emergencia_x` | Qué hacer si hay humo y números de emergencia (100, 107, 911). Práctica: ordenar los pasos. |
+| Sociales | `trab_servicios` / `trab_servicios_x` | Problema en casa y quién lo arregla (electricista, gasista, plomero, recolectora, cartero). Práctica: a quién llamamos. |
+| Sociales | `turnos` / `turnos_x` | Turno de día o de noche de cada trabajo. Práctica: en qué turno trabaja. |
 | Inglés | `vocab` / `vocab_x` | `tema`: numbers, colours, family, body, animals, food, clothes, house, weather, feelings, places, jobs; práctica `modo`: escuchar, leer. Con audio 🔊 |
 | Inglés | `rutina` / `rutina_x` | daily routine con reloj (o'clock) |
 | Inglés | `frase_en` / `frase_en_x` | quién + qué hace + el resto |
