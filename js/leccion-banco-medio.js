@@ -1923,6 +1923,98 @@
     ordenar(el, api, function () { return { cons: 'ORDENÁ CÓMO CRECIÓ EL PUEBLO: TOCÁ DESDE LO QUE PASÓ PRIMERO.', html: '<div class="md-emo">🏘️➜🏙️</div>', items: CREC.map(function (x) { return x[0] + ' ' + x[2]; }), bien: '¡MUY BIEN! DE POCAS CASAS A UNA CIUDAD.' }; });
   } };
 
+  // ============ DEL CAMPO A MI MESA (Sociales 1, misión 6): de dónde vienen, la yerba, etapas del cultivo, herramientas, antes y ahora, quiénes trabajan e igualdad ============
+  var ALIM = [['MANZANA', '🍎', 'EN UN ÁRBOL ALTO', 'ÁRBOL', 'EL FRUTO'], ['TOMATE', '🍅', 'EN UNA PLANTA BAJA', 'PLANTA BAJA', 'EL FRUTO'], ['ZANAHORIA', '🥕', 'DEBAJO DE LA TIERRA', 'BAJO LA TIERRA', 'LA RAÍZ'], ['LECHUGA', '🥬', 'EN UNA PLANTA BAJA', 'PLANTA BAJA', 'LAS HOJAS'], ['NARANJA', '🍊', 'EN UN ÁRBOL ALTO', 'ÁRBOL', 'EL FRUTO'], ['PAPA', '🥔', 'DEBAJO DE LA TIERRA', 'BAJO LA TIERRA', 'UNA PARTE QUE CRECE BAJO TIERRA']];
+  function crece(a) { var s = rc(0, 0, 360, 200, '#E3F2FD') + rc(0, 130, 360, 70, '#A1887F') + ln(0, 130, 360, 130, '#6D4C41', 3);
+    if (a[3] === 'ÁRBOL') s += rc(170, 60, 20, 70, '#795548') + ci(180, 55, 50, '#66BB6A') + em(160, 45, a[1], 22) + em(200, 65, a[1], 22) + em(175, 80, a[1], 22);
+    else if (a[3] === 'PLANTA BAJA') s += '<path d="M180,130 L180,95 M180,110 L160,100 M180,105 L200,92" stroke="#388E3C" stroke-width="4"/>' + ci(170, 100, 14, '#81C784') + ci(192, 92, 14, '#81C784') + em(180, 112, a[1], 26);
+    else s += '<path d="M180,130 L172,105 M180,130 L180,100 M180,130 L190,106" stroke="#388E3C" stroke-width="4"/>' + em(180, 160, a[1], 32);
+    return S(360, 200, s); }
+  M.de_donde = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('a', 'Alimento', ALIM.map(function (a, i) { return [i, a[0]]; }), 0), function (o) { var a = ALIM[+(o.a || 0)] || ALIM[0];
+      return [{ vis: '<div class="md-emo">' + a[1] + '</div><p class="md-big">' + a[0] + '</p>', txt: 'UN <b>ALIMENTO</b> ES LO QUE COMEMOS O TOMAMOS PARA CRECER Y TENER ENERGÍA. ¿DE DÓNDE VIENE ' + (a[0] === 'TOMATE' ? 'EL ' : 'LA ') + a[0] + '?' },
+        { vis: crece(a), txt: 'CRECE <b>' + a[2] + '</b>.' },
+        { vis: crece(a) + card('🍽️ COMEMOS ' + a[4]), txt: 'DE ESA PLANTA COMEMOS <b>' + a[4] + '</b>.' },
+        { vis: fila(ALIM.map(function (x) { return ficha(x[1], x[3], x === a ? 'on' : ''); }).join('')), txt: 'MUCHOS ALIMENTOS VIENEN DEL CAMPO: ALGUNOS DE ÁRBOLES, OTROS DE PLANTAS BAJAS Y OTROS CRECEN BAJO LA TIERRA.' }]; });
+  } };
+  M.de_donde_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var a = ALIM[N.rot(ALIM.length, u)]; return { cons: '¿DÓNDE CRECE ' + (a[0] === 'TOMATE' ? 'EL ' : 'LA ') + a[0] + ' ' + a[1] + '?', ops: ['EN UN ÁRBOL ALTO', 'EN UNA PLANTA BAJA', 'DEBAJO DE LA TIERRA'], ok: a[2], ayuda: 'PENSÁ SI LA JUNTAMOS DE UNA RAMA, DE UNA PLANTA CHIQUITA O SI HAY QUE SACARLA DE LA TIERRA.', bien: '¡SÍ! CRECE ' + a[2] + '.' }; });
+  } };
+
+  // la yerba mate: de la hoja al paquete
+  var YERBA = [['🌿', 'LA YERBA MATE ES UN ARBUSTO QUE CRECE EN MISIONES Y CORRIENTES', 'EL ARBUSTO'], ['✂️', 'SE CORTAN LAS HOJAS Y LAS RAMITAS', 'SE COSECHAN LAS HOJAS'], ['🔥', 'LAS HOJAS SE SECAN CON CALOR', 'SE SECAN'], ['⚙️', 'DESPUÉS SE MUELEN HASTA QUEDAR EN PEDACITOS', 'SE MUELEN'], ['📦', 'SE ENVASAN EN PAQUETES', 'SE ENVASAN'], ['🧉', 'Y LLEGA A LA CASA PARA PREPARAR EL MATE', 'EL MATE']];
+  M.yerba = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { return YERBA.map(function (q, k) { return { vis: '<div class="md-ciclo linea">' + YERBA.map(function (x, j) { return '<span class="' + (j <= k ? 'on' : '') + '"><i>' + (j <= k ? x[0] : '?') + '</i><b>' + (j <= k ? x[2] : '') + '</b></span>'; }).join('<em>➜</em>') + '</div>', txt: (k + 1) + '. ' + q[1] + '.' + (k === 1 ? ' DE LA YERBA USAMOS <b>LAS HOJAS</b>.' : '') }; }); });
+  } };
+  M.yerba_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var k = N.rot(5, u); if (k === 4) return { cons: '¿QUÉ PARTE DE LA PLANTA USAMOS PARA HACER LA YERBA?', html: '<div class="md-emo">🌿</div>', ops: ['LAS HOJAS', 'LAS RAÍCES', 'LAS FLORES'], ok: 'LAS HOJAS', ayuda: 'PENSÁ QUÉ SE CORTA DEL ARBUSTO.', bien: '¡SÍ! LAS HOJAS.' };
+      var q = YERBA[k + 1]; return { cons: '¿QUÉ PASA DESPUÉS DE «' + YERBA[k][2] + '»?', html: '<div class="md-emo">' + YERBA[k][0] + ' ➜ ❓</div>', ops: mezclar([q[2]].concat(mezclar(YERBA.filter(function (x, j) { return j !== k + 1 && j !== k; })).slice(0, 2).map(function (x) { return x[2]; }))), ok: q[2], ayuda: 'PENSÁ EN EL ORDEN: COSECHAR, SECAR, MOLER Y ENVASAR.', bien: '¡SÍ! ' + q[1] + '.' }; });
+  } };
+
+  // las etapas del cultivo: sembrar, cuidar y cosechar
+  var ETC = [['SIEMBRO', '🌰', 'PONEMOS LAS SEMILLAS EN LA TIERRA'], ['RIEGO Y CUIDO', '💧', 'LE DAMOS AGUA Y SACAMOS LOS YUYOS PARA QUE CREZCA'], ['CRECE', '🌱', 'LA PLANTA CRECE CON AGUA, SOL Y TIERRA'], ['COSECHO', '🧺', 'JUNTAMOS LO QUE DIO LA PLANTA CUANDO ESTÁ MADURO']];
+  function cultivoD(k) { var s = rc(0, 0, 360, 190, '#E3F2FD') + rc(0, 120, 360, 70, '#8D6E63') + em(320, 30, '☀️', 30);
+    [70, 150, 230, 310].forEach(function (x) { if (k === 0) s += ci(x, 140, 6, '#5D4037'); if (k === 1) s += ci(x, 140, 6, '#5D4037') + em(x, 95, '💧', 20); if (k === 2) s += '<path d="M' + x + ',120 L' + x + ',90" stroke="#388E3C" stroke-width="4"/>' + ci(x - 8, 92, 8, '#81C784') + ci(x + 8, 88, 8, '#81C784'); if (k === 3) s += '<path d="M' + x + ',120 L' + x + ',70" stroke="#388E3C" stroke-width="4"/>' + ci(x, 66, 16, '#66BB6A') + em(x, 72, '🌽', 20); });
+    if (k === 3) s += em(40, 170, '🧺', 28);
+    return S(360, 190, s); }
+  M.etapas_cultivo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = ETC.map(function (q, k) { return { vis: cultivoD(k) + fila(ETC.map(function (x, j) { return ficha(x[1], x[0], j === k ? 'on' : ''); }).join('')), txt: (k === 0 ? 'UNA <b>ETAPA</b> ES CADA PASO DE UN TRABAJO. PRIMERO: ' : k === ETC.length - 1 ? 'AL FINAL: ' : 'DESPUÉS: ') + '<b>' + q[0] + '</b>. ' + q[2] + '.' }; });
+      P.push({ vis: card('🌰 ➜ 💧 ➜ 🌱 ➜ 🧺'), txt: 'LAS ETAPAS VAN SIEMPRE EN ESTE ORDEN: NO SE PUEDE COSECHAR ANTES DE SEMBRAR.' }); return P; });
+  } };
+  M.etapas_cultivo_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var k = N.rot(ETC.length, u); return { cons: 'MIRÁ EL DIBUJO. ¿QUÉ ETAPA ES?', html: cultivoD(k), ops: ETC.map(function (x) { return x[1] + ' ' + x[0]; }), ok: ETC[k][1] + ' ' + ETC[k][0], ayuda: 'SEMILLAS EN LA TIERRA: SIEMBRO. GOTITAS: RIEGO. PLANTITAS: CRECE. PLANTA CON FRUTOS Y CANASTA: COSECHO.', bien: '¡SÍ! ' + ETC[k][2] + '.' }; });
+  } };
+
+  // herramientas del campo
+  var HERR = [['PALA', '🪏', 'HACER POZOS Y MOVER LA TIERRA'], ['AZADA', '⛏️', 'AFLOJAR LA TIERRA Y SACAR LOS YUYOS'], ['REGADERA', '🚿', 'REGAR LAS PLANTAS DE LA HUERTA'], ['TRACTOR', '🚜', 'ARAR UN CAMPO GRANDE'], ['CARRETILLA', '🛒', 'LLEVAR TIERRA O LO QUE COSECHAMOS']];
+  M.herramientas_campo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('h', 'Herramienta', HERR.map(function (h, i) { return [i, h[0]]; }), 0), function (o) { var h = HERR[+(o.h || 0)] || HERR[0];
+      return [{ vis: '<div class="md-emo">' + h[1] + '</div><p class="md-big">' + h[0] + '</p>', txt: 'UNA <b>HERRAMIENTA</b> ES UN OBJETO QUE NOS AYUDA A HACER UN TRABAJO. MIRAMOS ' + (h[0] === 'TRACTOR' ? 'EL ' : 'LA ') + h[0] + '.' },
+        { vis: '<div class="md-emo">' + h[1] + '</div>' + card('🛠️ SIRVE PARA ' + h[2]), txt: 'SIRVE PARA <b>' + h[2] + '</b>.' },
+        { vis: fila(HERR.map(function (x) { return ficha(x[1], x[0], x === h ? 'on' : ''); }).join('')), txt: 'CADA HERRAMIENTA SIRVE PARA UNA TAREA. ELEGIMOS LA QUE NOS AYUDA CON LO QUE QUEREMOS HACER.' }]; });
+  } };
+  M.herramientas_campo_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var h = HERR[N.rot(HERR.length, u)]; return { cons: 'QUERÉS ' + h[2] + '. ¿QUÉ USÁS?', ops: mezclar([h].concat(mezclar(HERR.filter(function (x) { return x !== h; })).slice(0, 2))).map(function (x) { return x[1] + ' ' + x[0]; }), ok: h[1] + ' ' + h[0], ayuda: 'PENSÁ PARA QUÉ SIRVE CADA HERRAMIENTA.', bien: '¡SÍ! ' + (h[0] === 'TRACTOR' ? 'EL ' : 'LA ') + h[0] + '.' }; });
+  } };
+
+  // antes y ahora en el campo
+  var AAH = [['ARAR LA TIERRA', '🐴', 'CON UN ARADO TIRADO POR CABALLOS', '🚜', 'CON UN TRACTOR'], ['COSECHAR EL TRIGO', '🧑‍🌾', 'A MANO, CON UNA HOZ', '🚜', 'CON UNA COSECHADORA'], ['REGAR', '🪣', 'CON BALDES DE AGUA', '💦', 'CON MÁQUINAS QUE RIEGAN SOLAS'], ['LLEVAR LA COSECHA', '🐂', 'EN CARRETAS TIRADAS POR BUEYES', '🚚', 'EN CAMIONES']];
+  M.antes_ahora_campo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('t', 'Tarea', AAH.map(function (a, i) { return [i, a[0]]; }), 0), function (o) { var a = AAH[+(o.t || 0)] || AAH[0], dos = function (k) { return '<div class="md-2esc"><div class="campo"><h4>⏳ ANTES</h4>' + ficha(a[1], a[2]) + '</div><div class="ciudad"><h4>⚙️ AHORA</h4>' + (k ? ficha(a[3], a[4]) : '') + '</div></div>'; };
+      return [{ vis: '<div class="md-emo">🌾</div><p class="md-big">' + a[0] + '</p>', txt: 'EL TRABAJO EN EL CAMPO <b>CAMBIÓ</b> CON EL TIEMPO. PENSEMOS EN ' + a[0] + '.' },
+        { vis: dos(0), txt: '<b>ANTES</b> SE HACÍA ' + a[2] + ': COSTABA MUCHO ESFUERZO Y LLEVABA MUCHO TIEMPO.' },
+        { vis: dos(1), txt: '<b>AHORA</b> SE HACE ' + a[4] + ': LAS <b>MÁQUINAS</b> AYUDAN Y SE TERMINA MÁS RÁPIDO.' },
+        { vis: dos(1) + card('🤝 LAS PERSONAS SIGUEN TRABAJANDO: MANEJAN Y CUIDAN LAS MÁQUINAS'), txt: 'LAS MÁQUINAS NO TRABAJAN SOLAS: SIEMPRE HAY PERSONAS QUE LAS MANEJAN.' }]; });
+  } };
+  M.antes_ahora_campo_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var s = mezclar(AAH.slice()).slice(0, 3), it = []; s.forEach(function (a) { it.push([a[1] + ' ' + a[2], 0]); }); mezclar(AAH.slice()).slice(0, 3).forEach(function (a) { it.push([a[3] + ' ' + a[4], 1]); });
+      return { tit: '¿ANTES O AHORA?', cajas: ['⏳ ANTES', '⚙️ AHORA'], items: mezclar(it).map(function (x, i) { return { v: 'a' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+
+  // quiénes trabajan para que la manzana llegue a la mesa
+  var TMZ = [['🧑‍🌾', 'LA AGRICULTORA', 'PLANTA Y CUIDA LOS MANZANOS'], ['🧺', 'LOS COSECHADORES', 'JUNTAN LAS MANZANAS DE LOS ÁRBOLES'], ['📦', 'EL EMPACADOR', 'LIMPIA Y PONE LAS MANZANAS EN CAJONES'], ['🚚', 'LA CAMIONERA', 'LAS LLEVA HASTA LA CIUDAD'], ['🏪', 'EL VERDULERO', 'LAS VENDE EN LA VERDULERÍA'], ['🧒', 'YO', 'ME COMO LA MANZANA']];
+  M.trabajan_mesa = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = TMZ.map(function (q, k) { return { vis: fila(TMZ.slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1].replace(/^(LA|EL|LOS) /, ''), j === k ? 'on' : ''); }).join('')), txt: k < TMZ.length - 1 ? q[1] + ' ' + q[2] + '.' : 'Y AL FINAL, ¡' + q[2] + '! 🍎' }; });
+      P.push({ vis: card('🍎 ' + (TMZ.length - 1) + ' TRABAJOS DISTINTOS PARA UNA SOLA MANZANA'), txt: 'PARA QUE UNA MANZANA LLEGUE A TU MESA TRABAJAN <b>MUCHAS PERSONAS</b>, CADA UNA EN UNA ETAPA.' }); return P; });
+  } };
+  M.trabajan_mesa_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = TMZ[N.rot(TMZ.length - 1, u)]; return { cons: '¿QUIÉN ' + q[2] + '?', html: '<div class="md-emo">🍎</div>', ops: mezclar([q].concat(mezclar(TMZ.slice(0, -1).filter(function (x) { return x !== q; })).slice(0, 2))).map(function (x) { return x[0] + ' ' + x[1]; }), ok: q[0] + ' ' + q[1], ayuda: 'PENSÁ EN EL CAMINO DE LA MANZANA: ÁRBOL, COSECHA, CAJÓN, CAMIÓN Y VERDULERÍA.', bien: '¡SÍ! ' + q[1] + '.' }; });
+  } };
+
+  // todos los trabajos son para todas las personas
+  var IGT = [['MANEJAR UN TRACTOR', '🚜', '👩‍🌾', '👨‍🌾'], ['COSECHAR', '🧺', '👩', '👨'], ['MANEJAR UN CAMIÓN', '🚚', '👩', '👨'], ['VENDER EN LA VERDULERÍA', '🏪', '👩', '👨'], ['COCINAR', '🍳', '👩‍🍳', '👨‍🍳']];
+  var IGF = [['MUJERES Y VARONES PUEDEN MANEJAR UN TRACTOR', 0], ['TODAS LAS PERSONAS PUEDEN COSECHAR', 0], ['UNA MUJER PUEDE SER CAMIONERA', 0], ['UN VARÓN PUEDE COCINAR', 0], ['SOLO LOS VARONES PUEDEN MANEJAR', 1], ['LAS MUJERES NO PUEDEN TRABAJAR EN EL CAMPO', 1], ['SOLO LAS MUJERES PUEDEN COCINAR', 1], ['VENDER ES TRABAJO SOLO DE VARONES', 1]];
+  M.igualdad_trabajo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('t', 'Trabajo', IGT.map(function (t, i) { return [i, t[0]]; }), 0), function (o) { var t = IGT[+(o.t || 0)] || IGT[0];
+      return [{ vis: '<div class="md-emo">' + t[1] + '</div><p class="md-big">' + t[0] + '</p>', txt: 'PENSEMOS EN UN TRABAJO: ' + t[0] + '. ¿QUIÉN LO PUEDE HACER?' },
+        { vis: '<div class="md-emo">' + t[2] + t[1] + '</div>', txt: 'LO PUEDE HACER UNA <b>MUJER</b>.' },
+        { vis: '<div class="md-emo">' + t[2] + t[1] + t[3] + '</div>', txt: 'Y TAMBIÉN UN <b>VARÓN</b>.' },
+        { vis: '<div class="md-emo">' + t[2] + t[1] + t[3] + '</div>' + card('⚖️ IGUALDAD: TODAS LAS PERSONAS PUEDEN HACER CUALQUIER TRABAJO'), txt: 'ESO ES LA <b>IGUALDAD</b>: LOS TRABAJOS NO SON DE MUJERES NI DE VARONES, SON DE TODAS LAS PERSONAS.' }]; });
+  } };
+  M.igualdad_trabajo_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(IGF.filter(function (x) { return !x[1]; })).slice(0, 3).concat(mezclar(IGF.filter(function (x) { return x[1]; })).slice(0, 3)); return { tit: '¿ESTÁ BIEN O ESTÁ MAL?', cajas: ['✅ ESTÁ BIEN', '❌ ESTÁ MAL'], items: mezclar(it).map(function (x, i) { return { v: 'g' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+
   var DIAS = ['LUNES', 'MARTES', 'MIÉRCOLES', 'JUEVES', 'VIERNES', 'SÁBADO', 'DOMINGO'];
   var MOM = [['🌅', 'MAÑANA', 'ME LEVANTO, DESAYUNO Y VOY A LA ESCUELA'], ['☀️', 'TARDE', 'ALMUERZO, JUEGO Y HAGO LA TAREA'], ['🌙', 'NOCHE', 'CENO, ME BAÑO Y ME VOY A DORMIR']];
   M.tiempo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {

@@ -340,6 +340,13 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Sociales | `comparar_dos` / `comparar_dos_x` | Cuadro campo / los dos / ciudad. Práctica: clasificar en tres cajas. |
 | Sociales | `pueblo` / `pueblo_x` | Pueblo frente a ciudad. Práctica: clasificar pueblo o ciudad. |
 | Sociales | `pueblo_crece` / `pueblo_crece_x` | Un pueblo que crece hasta hacerse ciudad. Práctica: ordenar las etapas. |
+| Sociales | `de_donde` / `de_donde_x` | De dónde viene un alimento: árbol, planta baja o bajo la tierra, y qué parte comemos. Práctica: dónde crece. |
+| Sociales | `yerba` / `yerba_x` | De la hoja al mate: cosechar, secar, moler y envasar. Práctica: qué pasa después y qué parte se usa. |
+| Sociales | `etapas_cultivo` / `etapas_cultivo_x` | Siembro, riego y cuido, crece, cosecho, con dibujo. Práctica: qué etapa es. |
+| Sociales | `herramientas_campo` / `herramientas_campo_x` | Pala, azada, regadera, tractor y carretilla. Práctica: qué uso para cada tarea. |
+| Sociales | `antes_ahora_campo` / `antes_ahora_campo_x` | Cómo se hacía antes y cómo ahora cada tarea del campo. Práctica: clasificar antes / ahora. |
+| Sociales | `trabajan_mesa` / `trabajan_mesa_x` | Las personas que trabajan para que la manzana llegue a la mesa. Práctica: quién hace cada etapa. |
+| Sociales | `igualdad_trabajo` / `igualdad_trabajo_x` | Mujeres y varones pueden hacer cualquier trabajo. Práctica: está bien / está mal. |
 | Inglés | `vocab` / `vocab_x` | `tema`: numbers, colours, family, body, animals, food, clothes, house, weather, feelings, places, jobs; práctica `modo`: escuchar, leer. Con audio 🔊 |
 | Inglés | `rutina` / `rutina_x` | daily routine con reloj (o'clock) |
 | Inglés | `frase_en` / `frase_en_x` | quién + qué hace + el resto |
