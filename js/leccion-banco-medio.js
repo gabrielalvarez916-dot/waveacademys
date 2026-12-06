@@ -2286,6 +2286,108 @@
     elegir(el, api, function () { var q = FVQ[N.rot(FVQ.length, u)]; return { cons: 'MIRÁ LA FOTO DE LA ABUELA. ' + q[0], html: fotoVieja(0), ops: mezclar([q[1]].concat(q[2])), ok: q[1], ayuda: 'MIRÁ BIEN: ¿QUIÉN APARECE, QUÉ HAY AL LADO Y DE QUÉ COLOR ES?', bien: '¡SÍ! ' + q[1] + '.' }; });
   } };
 
+  // ============ FIESTAS Y DERECHOS (Sociales 1, misión 10): fechas patrias, el acto, costumbres familiares, respetar costumbres, derechos, ser escuchados, repaso del año y el álbum final ============
+  var FPAT = [['EL DÍA DE LA PATRIA', '🏛️', 'EL DÍA EN QUE SE FORMÓ EL PRIMER GOBIERNO PATRIO', 'LOS VECINOS SE JUNTARON EN LA PLAZA BAJO LA LLUVIA'], ['EL DÍA DE LA BANDERA', '🇦🇷', 'A MANUEL BELGRANO, QUE CREÓ NUESTRA BANDERA', 'BELGRANO LA HIZO CELESTE Y BLANCA'], ['EL DÍA DE LA INDEPENDENCIA', '📜', 'EL DÍA EN QUE EL PAÍS DECIDIÓ SER LIBRE', 'LOS REPRESENTANTES SE REUNIERON EN UNA CASA DE TUCUMÁN']];
+  M.fechas_patrias = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('f', 'Fecha', FPAT.map(function (f, i) { return [i, f[0].replace(/^EL /, '')]; }), 0), function (o) { var f = FPAT[+(o.f || 0)] || FPAT[0];
+      return [{ vis: '<div class="md-emo">🇦🇷</div>', txt: 'UNA <b>FECHA PATRIA</b> ES UN DÍA EN QUE RECORDAMOS ALGO IMPORTANTE QUE PASÓ EN NUESTRO PAÍS.' },
+        { vis: '<div class="md-emo">' + f[1] + '</div><p class="md-big">' + f[0] + '</p>', txt: 'UNA DE ELLAS ES <b>' + f[0] + '</b>.' },
+        { vis: '<div class="md-emo">' + f[1] + '</div>' + card('📖 RECORDAMOS ' + f[2]), txt: 'RECORDAMOS ' + f[2] + '. ' + f[3] + '.' },
+        { vis: fila(FPAT.map(function (x) { return ficha(x[1], x[0].replace(/^EL DÍA DE LA /, ''), x === f ? 'on' : ''); }).join('')), txt: 'EN CADA FECHA PATRIA LA ESCUELA HACE UN <b>ACTO</b> PARA RECORDARLA TODOS JUNTOS.' }]; });
+  } };
+  M.fechas_patrias_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var f = FPAT[N.rot(FPAT.length, u)]; return { cons: '¿QUÉ RECORDAMOS EN ' + f[0] + '?', html: '<div class="md-emo">' + f[1] + '</div>', ops: mezclar(FPAT.map(function (x) { return x[2]; })), ok: f[2], ayuda: 'PATRIA: EL PRIMER GOBIERNO. BANDERA: BELGRANO. INDEPENDENCIA: SER LIBRES.', bien: '¡SÍ! ' + f[2] + '.' }; });
+  } };
+
+  // el acto escolar
+  var ACTO = [['🧍', 'NOS FORMAMOS EN EL PATIO, EN SILENCIO'], ['🇦🇷', 'ENTRAN LOS ABANDERADOS CON LA BANDERA'], ['🎶', 'CANTAMOS EL HIMNO DE PIE Y QUIETOS'], ['🎭', 'LOS CHICOS PRESENTAN BAILES, POESÍAS O TEATRO'], ['👏', 'AL TERMINAR, APLAUDIMOS CON RESPETO']];
+  M.acto_escolar = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🏫🇦🇷</div>', txt: 'UN <b>ACTO</b> ES UNA REUNIÓN DE TODA LA ESCUELA PARA RECORDAR UNA FECHA PATRIA. ASÍ ES:' }];
+      ACTO.forEach(function (q, k) { P.push({ vis: fila(ACTO.slice(0, k + 1).map(function (x, j) { return ficha(x[0], String(j + 1), j === k ? 'on' : ''); }).join('')) + card(q[0] + ' ' + q[1]), txt: (k + 1) + '. ' + q[1] + '.' }); });
+      P.push({ vis: card('💙 EN EL ACTO HONRAMOS A LA PATRIA CON RESPETO'), txt: 'EL HIMNO Y LA BANDERA SON <b>SÍMBOLOS PATRIOS</b>: LOS RESPETAMOS PORQUE NOS REPRESENTAN A TODOS.' });
+      return P; });
+  } };
+  var ACTQ = [['¿CÓMO ESTAMOS DURANTE EL HIMNO?', 'DE PIE Y QUIETOS', ['SENTADOS Y CHARLANDO', 'CORRIENDO POR EL PATIO']], ['¿QUIÉNES LLEVAN LA BANDERA?', 'LOS ABANDERADOS', ['LOS BOMBEROS', 'LOS CARTEROS']], ['¿QUÉ CANTAMOS EN EL ACTO?', 'EL HIMNO NACIONAL', ['EL FELIZ CUMPLEAÑOS', 'UNA CANCIÓN DE CUNA']], ['¿QUÉ HACEMOS CUANDO TERMINA UN BAILE?', 'APLAUDIMOS CON RESPETO', ['NOS VAMOS A CASA', 'GRITAMOS FUERTE']]];
+  M.acto_escolar_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = ACTQ[N.rot(ACTQ.length, u)]; return { cons: 'EN EL ACTO: ' + q[0], html: '<div class="md-emo">🇦🇷🎶</div>', ops: mezclar([q[1]].concat(q[2])), ok: q[1], ayuda: 'PENSÁ CÓMO NOS PORTAMOS EN UN ACTO: CON SILENCIO Y RESPETO.', bien: '¡SÍ! ' + q[1] + '.' }; });
+  } };
+
+  // costumbres de cada familia
+  var COST = [['TOMI', 'SU CUMPLE', '🎂', 'COMEN TORTA Y LA ABUELA HACE EMPANADAS', 'CANTAN EL FELIZ CUMPLEAÑOS'], ['SOFI', 'EL FIN DE AÑO', '🎆', 'COMEN ASADO CON TODA LA FAMILIA', 'A LA MEDIANOCHE BRINDAN Y SE ABRAZAN'], ['ANA', 'LA FIESTA DE SU PUEBLO', '🎉', 'COMEN LOCRO Y CHIPÁ', 'BAILAN CHAMAMÉ EN LA PLAZA'], ['LUCAS', 'LOS DOMINGOS', '🍝', 'LA FAMILIA COME FIDEOS AMASADOS POR EL ABUELO', 'DESPUÉS JUEGAN A LAS CARTAS']];
+  M.costumbres = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('c', 'Familia de', COST.map(function (c, i) { return [i, c[0]]; }), 0), function (o) { var c = COST[+(o.c || 0)] || COST[0];
+      return [{ vis: '<div class="md-emo">👨‍👩‍👧‍👦</div>', txt: 'UNA <b>COSTUMBRE</b> ES ALGO QUE UNA FAMILIA HACE SIEMPRE DE LA MISMA MANERA, AÑO TRAS AÑO.' },
+        { vis: '<div class="md-emo">' + c[2] + '</div><p class="md-big">' + c[1] + '</p>', txt: 'LA FAMILIA DE ' + c[0] + ' FESTEJA <b>' + c[1] + '</b>.' },
+        { vis: '<div class="md-emo">' + c[2] + '</div>' + card('🍽️ ' + c[3]), txt: c[3] + '.' },
+        { vis: '<div class="md-emo">' + c[2] + '</div>' + card('🎶 ' + c[4]), txt: 'Y SIEMPRE ' + c[4] + '. ESA ES SU COSTUMBRE.' }]; });
+  } };
+  var COSTQ = [['TOMI CUENTA: «EN MI CUMPLE COMEMOS TORTA Y LA ABUELA HACE EMPANADAS». ¿QUÉ HACE LA ABUELA?', 'EMPANADAS', ['FIDEOS', 'UN ASADO']], ['SOFI CUENTA: «EN FIN DE AÑO COMEMOS ASADO Y A LA MEDIANOCHE NOS ABRAZAMOS». ¿QUÉ COMEN?', 'ASADO', ['EMPANADAS', 'LOCRO']], ['ANA CUENTA: «EN LA FIESTA DE MI PUEBLO BAILAMOS CHAMAMÉ». ¿QUÉ BAILAN?', 'CHAMAMÉ', ['TANGO', 'NADA']], ['LUCAS CUENTA: «LOS DOMINGOS EL ABUELO AMASA FIDEOS». ¿QUIÉN AMASA?', 'EL ABUELO', ['LA MAESTRA', 'EL CARTERO']]];
+  M.costumbres_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = COSTQ[N.rot(COSTQ.length, u)]; return { cons: q[0], html: '<div class="md-emo">🎉</div>', ops: mezclar([q[1]].concat(q[2])), ok: q[1], ayuda: 'VOLVÉ A LEER LO QUE CONTÓ.', bien: '¡SÍ! ' + q[1] + '.' }; });
+  } };
+
+  // cada familia es distinta: respetamos las costumbres
+  var RCOS = [['«¡QUÉ RICO DEBE SER EL LOCRO DE TU FAMILIA!»', 0], ['«CONTAME CÓMO FESTEJAN EN TU CASA»', 0], ['«EN MI CASA LO HACEMOS DISTINTO, ¡QUÉ LINDO CONOCER EL TUYO!»', 0], ['«PROBEMOS EL CHIPÁ QUE TRAJO ANA»', 0], ['«TU FIESTA ES FEA PORQUE NO ES COMO LA MÍA»', 1], ['«ESA COMIDA ES RARA, NO LA QUIERO NI VER»', 1], ['«SOLO MI FAMILIA FESTEJA BIEN»', 1], ['«NO BAILES ESO, ES DE OTRO LUGAR»', 1]];
+  M.cada_familia = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { return [
+      { vis: fila(COST.map(function (c) { return ficha(c[2], c[0]); }).join('')), txt: 'CADA FAMILIA TIENE SUS PROPIAS <b>COMIDAS, CANCIONES Y JUEGOS</b>.' },
+      { vis: card('🍰 TOMI: TORTA Y EMPANADAS') + card('🍖 SOFI: ASADO'), txt: 'NO TODAS FESTEJAN IGUAL: ALGUNAS COMEN TORTA, OTRAS ASADO, OTRAS LOCRO.' },
+      { vis: card('❌ «TU FIESTA ES FEA»', 'mal') + card('✅ «CONTAME CÓMO FESTEJAN EN TU CASA»'), txt: 'CUANDO ALGUIEN CUENTA SU COSTUMBRE, LA <b>RESPETAMOS</b> Y NOS INTERESAMOS POR CONOCERLA.' },
+      { vis: card('🌈 TODAS LAS COSTUMBRES VALEN'), txt: 'QUE CADA FAMILIA SEA DISTINTA ES UNA RIQUEZA: APRENDEMOS DE TODAS.' }]; });
+  } };
+  M.cada_familia_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(RCOS.filter(function (x) { return !x[1]; })).slice(0, 3).concat(mezclar(RCOS.filter(function (x) { return x[1]; })).slice(0, 3)); return { tit: '¿RESPETA LAS COSTUMBRES DE OTRA FAMILIA?', cajas: ['✅ RESPETA', '❌ NO RESPETA'], items: mezclar(it).map(function (x, i) { return { v: 'k' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+
+  // los derechos de niñas y niños
+  var DERC = [['🏫', 'IR A LA ESCUELA', 'APRENDER A LEER, ESCRIBIR Y MUCHO MÁS'], ['🏥', 'CUIDAR LA SALUD', 'QUE NOS VACUNEN Y NOS ATIENDAN SI ESTAMOS ENFERMOS'], ['⚽', 'JUGAR Y DESCANSAR', 'TENER TIEMPO PARA JUGAR CON AMIGOS'], ['🪪', 'TENER UN NOMBRE', 'TENER NOMBRE, APELLIDO Y DOCUMENTO'], ['🏠', 'VIVIR EN FAMILIA', 'QUE NOS QUIERAN Y NOS CUIDEN'], ['🗣️', 'OPINAR', 'DECIR LO QUE PENSAMOS Y QUE NOS ESCUCHEN']];
+  var DERX = [['🏫 IR A LA ESCUELA', 0], ['⚽ JUGAR', 0], ['🏥 QUE ME ATIENDAN SI ESTOY ENFERMO', 0], ['🪪 TENER UN NOMBRE', 0], ['🗣️ OPINAR', 0], ['📱 TENER UN CELULAR', 1], ['🚲 TENER UNA BICI NUEVA', 1], ['🍭 COMER CARAMELOS TODOS LOS DÍAS', 1], ['🎮 TENER UN VIDEOJUEGO', 1]];
+  M.derechos_chicos = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('d', 'Derecho a', DERC.map(function (d, i) { return [i, d[1]]; }), 0), function (o) { var d = DERC[+(o.d || 0)] || DERC[0];
+      return [{ vis: '<div class="md-emo">🧒👧</div>', txt: 'UN <b>DERECHO</b> ES ALGO QUE TODOS LOS CHICOS NECESITAN PARA CRECER BIEN Y QUE NADIE LES PUEDE QUITAR.' },
+        { vis: '<div class="md-emo">' + d[0] + '</div><p class="md-big">DERECHO A ' + d[1] + '</p>', txt: 'POR EJEMPLO, EL DERECHO A <b>' + d[1] + '</b>: ' + d[2] + '.' },
+        { vis: fila(DERC.map(function (x) { return ficha(x[0], x[1], x === d ? 'on' : ''); }).join('')), txt: 'TODOS LOS CHICOS TIENEN <b>LOS MISMOS DERECHOS</b>, VIVAN DONDE VIVAN.' },
+        { vis: card('✅ DERECHO: LO NECESITO PARA CRECER') + card('💭 DESEO: ME GUSTARÍA TENERLO (UN CELULAR, UNA BICI NUEVA)', 'mal'), txt: 'NO ES LO MISMO UN DERECHO QUE UN <b>DESEO</b>: TENER UN CELULAR ES ALGO QUE QUEREMOS, NO UN DERECHO.' }]; });
+  } };
+  M.derechos_chicos_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(DERX.filter(function (x) { return !x[1]; })).slice(0, 3).concat(mezclar(DERX.filter(function (x) { return x[1]; })).slice(0, 3)); return { tit: '¿ES UN DERECHO O UN DESEO?', cajas: ['✅ DERECHO', '💭 DESEO'], items: mezclar(it).map(function (x, i) { return { v: 'd' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+
+  // derecho a opinar y ser escuchados: la ronda del aula
+  var RONDA = [['🙋', 'EN LA RONDA, LA MAESTRA PREGUNTA: «¿A QUÉ JUGAMOS EN EL RECREO?»'], ['✋', 'SOFI LEVANTA LA MANO Y DICE SU IDEA: «A LA MANCHA»'], ['👂', 'TODOS LA ESCUCHAN SIN INTERRUMPIR'], ['💬', 'TOMI OPINA DISTINTO: «A LA SOGA». TAMBIÉN LO ESCUCHAN'], ['🤝', 'ENTRE TODOS DECIDEN: HOY MANCHA Y MAÑANA SOGA']];
+  M.ser_escuchados = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = RONDA.map(function (q, k) { return { vis: fila(RONDA.slice(0, k + 1).map(function (x, j) { return ficha(x[0], String(j + 1), j === k ? 'on' : ''); }).join('')) + card(q[0] + ' ' + q[1]), txt: q[1] + '.' }; });
+      P.push({ vis: card('🗣️ OPINAR + 👂 ESCUCHAR = 🤝 DECIDIR JUNTOS'), txt: 'TODOS TENEMOS DERECHO A <b>OPINAR</b> Y A <b>SER ESCUCHADOS</b>. Y TAMBIÉN TENEMOS QUE ESCUCHAR A LOS DEMÁS.' }); return P; });
+  } };
+  var SEX = [['EN LA RONDA, TODOS ESCUCHAN LA IDEA DE EMA', 1], ['LA MAESTRA LE PREGUNTA A JUAN QUÉ PIENSA', 1], ['LUCAS ESPERA SU TURNO Y DICE SU OPINIÓN', 1], ['CUANDO ANA HABLA, TODOS GRITAN Y NO LA DEJAN TERMINAR', 0], ['A TOMI LE DICEN: «VOS NO OPINES, SOS CHICO»', 0], ['NADIE ESCUCHA LO QUE PROPONE SOFI', 0]];
+  M.ser_escuchados_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = SEX[N.rot(SEX.length, u)]; return { cons: q[0] + '. ¿SE RESPETA EL DERECHO A OPINAR Y SER ESCUCHADO?', html: '<div class="md-emo">🗣️👂</div>', ops: ['SÍ, SE RESPETA', 'NO SE RESPETA'], ok: q[1] ? 'SÍ, SE RESPETA' : 'NO SE RESPETA', ayuda: '¿LO DEJAN HABLAR Y LO ESCUCHAN?', bien: q[1] ? '¡SÍ! LO ESCUCHAN.' : '¡SÍ! NO LO ESTÁN ESCUCHANDO.' }; });
+  } };
+
+  // repaso del año de Sociales
+  var RSOC = [['👨‍👩‍👧 MI FAMILIA', ['👵 LA ABUELA', '🏠 MI CASA', '🧹 LAS TAREAS DE LA CASA']], ['🏫 MI ESCUELA', ['👩‍🏫 LA MAESTRA', '📋 LAS NORMAS DEL AULA', '⚽ EL PATIO']], ['🏘️ MI BARRIO', ['🌳 LA PLAZA', '🗿 EL MONUMENTO', '🏥 EL CENTRO DE SALUD']], ['⏳ EL PASADO', ['📷 LA FOTO VIEJA', '☎️ EL TELÉFONO DE DISCO', '🏺 EL ANTIGUO EGIPTO']]];
+  M.repaso_soc = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">📒</div>', txt: 'ESTE AÑO EN SOCIALES CONOCIMOS MUCHOS LUGARES Y PERSONAS. ¡LOS REPASAMOS!' }];
+      RSOC.forEach(function (t, k) { var e = t[0].split(' '); P.push({ vis: fila(RSOC.slice(0, k + 1).map(function (x, j) { var f = x[0].split(' '); return ficha(f[0], f.slice(1).join(' '), j === k ? 'on' : ''); }).join('')) + card(t[1].join(' · ')), txt: 'EN <b>' + e.slice(1).join(' ') + '</b> VIMOS: ' + t[1].map(function (x) { return x.replace(/^\S+ /, ''); }).join(', ') + '.' }); });
+      return P; });
+  } };
+  M.repaso_soc_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var ts = mezclar(RSOC.slice()).slice(0, 2), it = []; ts.forEach(function (t, c) { t[1].forEach(function (x) { it.push([x, c]); }); });
+      return { tit: '¿DE QUÉ TEMA DEL AÑO ES?', cajas: ts.map(function (t) { return t[0]; }), items: mezclar(it).map(function (x, i) { return { v: 'q' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+
+  // armamos el álbum del año
+  var ALBF = [['🤔', 'ELIJO', 'ELIJO LOS TEMAS QUE MÁS ME GUSTARON'], ['🖍️', 'DIBUJO', 'HAGO UN DIBUJO PARA CADA PÁGINA'], ['✏️', 'ESCRIBO', 'ESCRIBO EL TÍTULO DE CADA PÁGINA'], ['📒', 'ORDENO', 'PONGO LAS PÁGINAS EN ORDEN Y ARMO LA TAPA'], ['🗣️', 'MUESTRO', 'LO MUESTRO A MIS COMPAÑEROS Y A MI FAMILIA']];
+  M.album_final = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">📒✨</div>', txt: 'PARA CERRAR EL AÑO ARMAMOS UN <b>ÁLBUM</b>: UN LIBRO CON DIBUJOS DE TODO LO QUE APRENDIMOS.' }];
+      ALBF.forEach(function (q, k) { P.push({ vis: fila(ALBF.slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')), txt: (k + 1) + '. ' + q[2] + '.' }); });
+      P.push({ vis: '<div class="md-album"><span>👨‍👩‍👧<b>1 · MI FAMILIA</b></span><span>🏘️<b>2 · MI BARRIO</b></span><span>🧒<b>3 · MIS DERECHOS</b></span></div>', txt: 'ASÍ QUEDÓ EL ÁLBUM DE SOFI: TRES PÁGINAS, UNA DESPUÉS DE OTRA.' });
+      return P; });
+  } };
+  M.album_final_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    ordenar(el, api, function () { var i = Math.random() < .5 ? 0 : 1; return { cons: 'ORDENÁ LOS PASOS PARA ARMAR EL ÁLBUM: TOCÁ DESDE EL PRIMERO.', html: '<div class="md-emo">📒</div>', items: ALBF.slice(i, i + 4).map(function (x) { return x[0] + ' ' + x[1]; }), bien: '¡MUY BIEN! ¡A ARMAR TU ÁLBUM!' }; });
+  } };
+
   var DIAS = ['LUNES', 'MARTES', 'MIÉRCOLES', 'JUEVES', 'VIERNES', 'SÁBADO', 'DOMINGO'];
   var MOM = [['🌅', 'MAÑANA', 'ME LEVANTO, DESAYUNO Y VOY A LA ESCUELA'], ['☀️', 'TARDE', 'ALMUERZO, JUEGO Y HAGO LA TAREA'], ['🌙', 'NOCHE', 'CENO, ME BAÑO Y ME VOY A DORMIR']];
   M.tiempo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
