@@ -103,7 +103,7 @@ Cuadro desde el 0, de a 10 por fila (los redondos quedan en el margen izquierdo)
 | `primeros` / `primeros_x` (Misión 15) | ejemplo / ejercicio | calcu (`que`: partes, teclas con `op`: suma o resta, controlar, uno_diez con `op`: mas1, mas10, menos10) |
 | `primeros` / `primeros_x` (Matemática 2, Misiones 1 y 2) | ejemplo / ejercicio | centenas (`que`: contar, escribir; ejercicio también leer; `min`/`max` de cajas) · serie (`de`: 1, 10, 100; `dir`: sube, baja, mezcla; `desde`/`hasta`) |
 | `primeros` / `primeros_x` (Matemática 2, Misiones 3 y 4) | ejemplo / ejercicio | valor (ejercicio también `que`: desarmar) · comparar3 · orden3 (`orden`: desc) · recta1000 (ejercicio también `que`: entre) · redondos3 (ejercicio) |
-| `primeros` / `primeros_x` (Matemática 2, Misiones 5 y 6) | ejemplo / ejercicio | cambia (`op`: 1, 10, 100) · dinero2 (`que`: contar, vuelto, sumar, caro; billetes de $50 a $500, sin la palabra vuelto) |
+| `primeros` / `primeros_x` (Matemática 2, Misiones 5 y 6) | ejemplo / ejercicio | cambia (`op`: 1, 10, 100); `max` e `ini` acotan el número (p. ej. max 199, ini 199 para mostrar 199 + 1) · dinero2 (`que`: contar, vuelto, sumar, caro; billetes de $50 a $500, sin la palabra vuelto) |
 | `primeros` / `primeros_x` (Matemática 2, Misiones 7 y 8) | ejemplo / ejercicio | mental (`que`: chica con `esc` 10 o 100, falta100, desarmar, truco; `op`: suma o resta) |
 | `primeros` / `primeros_x` (Matemática 2, Misiones 9 y 10) | ejemplo / ejercicio | columna (`op`: suma o resta; `lleva`: true para me llevo 1 / canje; ejercicio también `que`: estimar, control) |
 | `primeros` / `primeros_x` (Matemática 2, Misiones 11 y 12) | ejemplo / ejercicio | problema ahora acepta `esc` (números grandes: 50 → de 100 a 450) y `tipo`: dospasos · prop (`que`: conmuta, amigos, dobles, familia) |
@@ -375,6 +375,7 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Sociales | `ser_escuchados` / `ser_escuchados_x` | La ronda del aula: opinar, escuchar y decidir juntos. Práctica: ¿se respeta el derecho a opinar? |
 | Sociales | `repaso_soc` / `repaso_soc_x` | Repaso del año de Sociales por temas. Práctica: clasificar por tema. |
 | Sociales | `album_final` / `album_final_x` | Pasos para armar el álbum del año. Práctica: ordenar los pasos. |
+| Matemática (Medio) | `escalera` / `escalera_x` | Escalera de números (Matemática 2, misión 1): la serie sube o baja de 1 o de 10 escalón por escalón (`de`, `dir`: baja, `desde`: lista de inicios). Práctica: el número del escalón que falta (`min`, `max`, `dir`: baja o mezcla). |
 | Inglés | `vocab` / `vocab_x` | `tema`: numbers, colours, family, body, animals, food, clothes, house, weather, feelings, places, jobs; práctica `modo`: escuchar, leer. Con audio 🔊 |
 | Inglés | `rutina` / `rutina_x` | daily routine con reloj (o'clock) |
 | Inglés | `frase_en` / `frase_en_x` | quién + qué hace + el resto |

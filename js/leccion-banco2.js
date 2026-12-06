@@ -2233,7 +2233,7 @@
       comparar3: ctrl('a', 'UN NÚMERO', 100, 999, 1, 645) + ctrl('b', 'OTRO NÚMERO', 100, 999, 1, 654),
       orden3: ctrl('a', 'PRIMERO', 100, 999, 1, 460) + ctrl('b', 'SEGUNDO', 100, 999, 1, 406) + ctrl('c', 'TERCERO', 100, 999, 1, 640),
       recta1000: ctrl('n', 'NÚMERO', 10, 990, 10, 470),
-      cambia: ctrl('n', 'NÚMERO', 100, 899, 1, 352),
+      cambia: ctrl('n', 'NÚMERO', 100, p.max || 899, 1, p.ini || 352),
       dinero2: p.que === 'vuelto' ? ctrl('n', 'PRECIO', 10, 490, 10, 80) : p.que === 'sumar' ? ctrl('a', 'PRECIO 1', 50, 500, 50, 300) + ctrl('b', 'PRECIO 2', 50, 450, 50, 250) : p.que === 'caro' ? ctrl('a', 'PRECIO 1', 100, 990, 10, 540) + ctrl('b', 'PRECIO 2', 100, 990, 10, 450) :
         ctrl('q', 'BILLETES DE $500', 0, 1, 1, 1) + ctrl('d', 'BILLETES DE $200', 0, 2, 1, 1) + ctrl('c', 'BILLETES DE $100', 0, 3, 1, 1) + ctrl('m', 'BILLETES DE $50', 0, 1, 1, 1),
       mental: p.que === 'falta100' ? ctrl('a', 'NÚMERO', 10, 90, 10, 70) : p.que === 'desarmar' ? ctrl('a', 'PRIMER NÚMERO', 110, 489, 1, p.op === 'resta' ? 365 : 234) + ctrl('b', 'SEGUNDO NÚMERO', 11, 59, 1, p.op === 'resta' ? 42 : 52) :
@@ -3386,7 +3386,7 @@
         return { cons: '¿QUÉ NÚMERO VA EN EL LUGAR DEL <b>?</b>', html: p1R1000([[n, 'pb', '?']]), campos: [{ v: n }], ayuda: 'MIRÁ LAS MARCAS DE 100 EN 100.', bien: '¡MUY BIEN! ES EL ' + n + '.' }; }); }
     if (md === 'redondos3') return p1Elegir(el, api, function () { var r = 10 * R(11, 99), a = r + R(1, 9), b = r - 10 * R(1, 5) + R(1, 9);
       return { cons: '¿CUÁL ES UN NÚMERO <b>REDONDO</b>?', ops: mezclar([String(r), String(a), String(b)]), ok: String(r), ayuda: 'UN NÚMERO REDONDO TERMINA EN 0.', bien: '¡MUY BIEN! ' + r + ' TERMINA EN 0.' }; });
-    if (md === 'cambia') return respuesta(el, api, function () { var n = R(100, 889), ad = pick([1, 10, 100]);
+    if (md === 'cambia') return respuesta(el, api, function () { var ad = p.op || pick([1, 10, 100]), n = R(100, (p.max || 899) - ad);
       return { cons: '¿CUÁNTO ES <b>' + n + ' + ' + ad + '</b>?', html: p1CDUt(n), campos: [{ v: n + ad }], ayuda: 'SUMAR ' + ad + ' CAMBIA LA CIFRA DE LAS ' + (ad === 100 ? 'CENTENAS' : ad === 10 ? 'DECENAS' : 'UNIDADES') + '.', bien: '¡MUY BIEN! ES ' + (n + ad) + '.' }; });
     if (md === 'problema4') { var t4 = p.tipo || 'inventar';
       if (t4 === 'inventar') return p1Elegir(el, api, function () { var a = 100 * R(15, 60), b = 100 * R(3, 25), res = Math.random() < 0.5;

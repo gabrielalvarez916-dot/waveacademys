@@ -1316,6 +1316,26 @@
     elegir(el, api, function () { var q = TRESX[N.rot(TRESX.length, u)]; return { cons: q[0] + '. ¿QUÉ IDEA USAMOS?', html: '<div class="md-emo">♻️</div>', ops: TRES.map(function (t) { return t[0]; }), ok: TRES[q[1]][0], ayuda: 'USAR MENOS: GASTAR MENOS. REUTILIZAR: USAR OTRA VEZ. SEPARAR: CADA COSA EN SU TACHO.', bien: '¡SÍ! ES ' + TRES[q[1]][0] + '.' }; });
   } };
 
+  // ============ LA ESCALERA DE NÚMEROS (Matemática 2, misión 1): series que suben o bajan, de 1 o de 10, hasta el 200 ============
+  // vals en el orden en que se camina (de izquierda a derecha); sube: cada escalón más alto; baja: cada escalón más bajo
+  function escalD(vals, k, falta, baja) { var n = vals.length, w = 400, h = 230, sw = 64, sh = 34, s = rc(0, 0, w, h, '#F1F8E9'), top = function (i) { return h - 20 - (baja ? n - i : i + 1) * sh; };
+    for (var i = 0; i < n; i++) { var x = 40 + i * sw, y = top(i), vis = k == null || i <= k;
+      s += rc(x, y, sw, h - 20 - y, '#FFE0B2', C.osc, 2);
+      if (vis) s += falta === i ? rc(x + 8, y + 5, sw - 16, sh - 10, '#fff', C.coral, 3) + tx(x + sw / 2, y + 23, '?', { a: 'middle', s: 18, w: 900, c: C.coral }) : tx(x + sw / 2, y + 23, String(vals[i]), { a: 'middle', s: 17, w: 900, c: k === i ? C.coral : C.osc }); }
+    var kk = k == null ? n - 1 : k;
+    return S(w, h, s + em(40 + kk * sw + sw / 2, top(kk) - 16, '🧒', 26)); }
+  function escalSer(a, de, baja) { var L = []; for (var i = 0; i < 5; i++) L.push(baja ? a - de * i : a + de * i); return L; }
+  M.escalera = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var de = p.de || 10, baja = p.dir === 'baja', ops = p.desde || (baja ? [200, 195, 160] : [100, 103, 150]);
+    escena(el, sel('a', 'Empieza en', ops.map(function (x) { return [x, String(x)]; }), ops[0]), function (o) { var a = +(o.a || ops[0]), L = escalSer(a, de, baja), P = [];
+      for (var i = 0; i < 5; i++) P.push({ vis: escalD(L, i, null, baja), txt: i === 0 ? 'TOMI SE PARA EN EL ESCALÓN <b>' + L[0] + '</b>.' : (baja ? 'BAJA UN ESCALÓN: RESTA ' : 'SUBE UN ESCALÓN: SUMA ') + de + ' Y LLEGA AL <b>' + L[i] + '</b>.' });
+      P.push({ vis: escalD(L, null, null, baja) + card(L.join(' → ')), txt: 'LA SERIE <b>' + (baja ? 'BAJA' : 'SUBE') + '</b> DE ' + de + ' EN ' + de + (de === 10 ? ': SOLO CAMBIA LA CIFRA DE LAS DECENAS; LAS UNIDADES QUEDAN IGUAL.' : ': CADA NÚMERO ES ' + (baja ? 'UNO MENOS' : 'UNO MÁS') + ' QUE EL ANTERIOR.') });
+      return P; });
+  } };
+  M.escalera_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    respuesta(el, api, function () { var de = p.de || pick([1, 10]), baja = p.dir === 'baja' || (p.dir === 'mezcla' && Math.random() < .5), lo = (p.min || 100) + (baja ? de * 4 : 0), hi = (p.max || 200) - (baja ? 0 : de * 4), a = lo + Math.floor(Math.random() * (hi - lo + 1)), L = escalSer(a, de, baja), f = 1 + Math.floor(Math.random() * 3);
+      return { cons: 'LA ESCALERA ' + (baja ? 'BAJA' : 'SUBE') + ' DE ' + de + ' EN ' + de + '. ¿QUÉ NÚMERO VA EN EL ESCALÓN DEL <b>?</b>', html: escalD(L, null, f, baja), campos: [{ v: L[f] }], ayuda: (baja ? 'RESTÁ ' : 'SUMÁ ') + de + ' AL NÚMERO DEL ESCALÓN ANTERIOR.', bien: '¡MUY BIEN! ' + L[f - 1] + (baja ? ' − ' : ' + ') + de + ' = ' + L[f] + '.' }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);

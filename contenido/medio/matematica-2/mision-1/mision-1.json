@@ -134,34 +134,39 @@
     }
    ],
    "carpeta": [
-    "En el cuadro, ¿qué número falta después del 44?",
-    "¿Qué número falta después del 99?",
-    "Rosa tiene 10 paquetes y 3 sueltos. ¿Cuántos alfajores son?"
+    "DIBUJÁ 10 PAQUETES DE 10 CARAMELOS 📦 Y ESCRIBÍ CUÁNTOS CARAMELOS HAY.",
+    "COMPLETÁ DE 10 EN 10: 10, 20, 30, ___, 50, ___, 70, 80, 90, ___.",
+    "ROSA TIENE 10 PAQUETES DE 10 Y 3 CARAMELOS SUELTOS 🍬. ¿CUÁNTOS CARAMELOS TIENE?",
+    "TOMI DICE: «DESPUÉS DEL 100 NO HAY MÁS NÚMEROS». ¿TIENE RAZÓN? ¿QUÉ NÚMERO VIENE?"
    ],
    "carpeta_nivel": [
-    "recordar",
-    "recordar",
-    "aplicar"
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
    ],
    "respuestas_carpeta": [
     [
-     "45"
+     "100"
     ],
     [
-     "100",
-     "cien"
+     "40, 60 Y 100"
     ],
     [
      "103"
+    ],
+    [
+     "NO, EL 101"
     ]
    ],
    "soluciones": {
     "incompleto": "100. 105.",
     "solo": "110.",
     "carpeta": [
-     "45.",
-     "100.",
-     "103: 100 y 3 sueltos."
+     "10 PAQUETES DE 10 SON 100 CARAMELOS.",
+     "40, 60 Y 100.",
+     "10 PAQUETES SON 100, Y 3 SUELTOS MÁS: 103.",
+     "NO. DESPUÉS DEL 100 VIENE EL 101, Y LA CUENTA SIGUE."
     ]
    },
    "leccion": {
@@ -171,14 +176,14 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "CIEN",
-        "texto": "<b>10 PAQUETES</b> DE 10 FORMAN 100. ES UNA <b>CENTENA</b>."
+        "texto": "CUANDO JUNTAMOS 10 PAQUETES DE 10 TENEMOS 100: ESO ES UNA CENTENA."
        },
        {
         "tipo": "lista",
         "items": [
-         "10, 20, 30… HASTA 100.",
-         "100 ES UNA CAJA LLENA."
+         "CONTAMOS LOS PAQUETES DE 10 EN 10.",
+         "10, 20, 30… HASTA LLEGAR AL 100.",
+         "100 ES IGUAL A 10 DECENAS."
         ]
        }
       ],
@@ -202,30 +207,33 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "SEGUIR CONTANDO",
-        "texto": "CUANDO LLEGAMOS AL 100, LA CUENTA SIGUE: <b>101, 102, 103…</b>"
+        "texto": "LOS NÚMEROS NO TERMINAN EN EL 100: DESPUÉS VIENEN EL 101, EL 102, EL 103 Y MUCHOS MÁS."
        },
        {
         "tipo": "lista",
         "items": [
-         "UNA CAJA DE 100 Y 4 SUELTOS: 104.",
-         "EL 109 Y UNO MÁS: 110."
+         "DESPUÉS DEL 99 LLEGA EL 100.",
+         "DESPUÉS DEL 100 SEGUIMOS DE A UNO.",
+         "SE LEEN «CIENTO UNO», «CIENTO DOS»…"
         ]
        }
       ],
       "ejemplo": {
        "motor": "primeros",
        "p": {
-        "modo": "centenas",
-        "max": 1,
-        "min": 1
+        "modo": "serie",
+        "de": 1,
+        "desde": 93,
+        "hasta": 99
        }
       },
       "ejercicio": {
        "motor": "primeros_x",
        "p": {
-        "modo": "centenas",
-        "max": 1
+        "modo": "serie",
+        "de": 1,
+        "desde": 100,
+        "hasta": 140
        }
       }
      }
@@ -233,13 +241,18 @@
     "recuerda": [
      {
       "concepto": "UNA CENTENA",
-      "definicion": "SON DIEZ PAQUETES DE DIEZ: CIEN.",
-      "ejemplo": "10 PAQUETES DE 10 = 100"
+      "definicion": "ES UN GRUPO DE 100: SON 10 PAQUETES DE 10.",
+      "ejemplo": "📦 10 PAQUETES DE 10 = 100 CARAMELOS."
+     },
+     {
+      "concepto": "DE 10 EN 10",
+      "definicion": "CONTAMOS SUMANDO UN PAQUETE ENTERO CADA VEZ.",
+      "ejemplo": "10, 20, 30, 40… 100."
      },
      {
       "concepto": "DESPUÉS DEL 100",
-      "definicion": "SEGUIMOS CONTANDO DE UNO EN UNO.",
-      "ejemplo": "100, 101, 102, 103"
+      "definicion": "LA CUENTA SIGUE DE A UNO DESPUÉS DEL 100.",
+      "ejemplo": "99, 100, 101, 102."
      }
     ]
    }
@@ -373,35 +386,39 @@
     }
    ],
    "carpeta": [
-    "¿Cuántas cajas de 100 hay en el pedido?",
-    "Un pedido tiene 1 caja de 100 alfajores, 6 bandejas de 10 y 2 sueltos. ¿Cuántos alfajores hay en total?",
-    "Lucía dice que después del 199 viene el 1100. ¿Qué número viene?"
+    "DIBUJÁ 1 CAJA DE 100, 2 PAQUETES DE 10 Y 5 SUELTOS. ¿QUÉ NÚMERO SE FORMA?",
+    "UN PEDIDO TIENE 1 CAJA DE 100, 6 PAQUETES DE 10 Y 2 SUELTOS 📦. ¿CUÁNTOS CARAMELOS SON?",
+    "ESCRIBÍ CON NÚMEROS: CIENTO OCHENTA Y SIETE. ¿CUÁNTAS CAJAS, PAQUETES Y SUELTOS SON?",
+    "LUCÍA DICE: «DESPUÉS DEL 199 VIENE EL 1100». ¿TIENE RAZÓN? ¿QUÉ NÚMERO VIENE?"
    ],
    "carpeta_nivel": [
-    "recordar",
     "aplicar",
+    "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
     [
-     "1",
-     "una"
+     "125"
     ],
     [
      "162"
     ],
     [
-     "200",
-     "doscientos"
+     "187"
+    ],
+    [
+     "NO, EL 200"
     ]
    ],
    "soluciones": {
     "incompleto": "198. 200.",
     "solo": "200.",
     "carpeta": [
-     "1 caja.",
-     "162.",
-     "200. Lucía se equivocó."
+     "100 + 20 + 5 = 125.",
+     "100 + 60 + 2 = 162.",
+     "187: 1 CAJA DE 100, 8 PAQUETES DE 10 Y 7 SUELTOS.",
+     "NO. 199 + 1 = 200: SE COMPLETAN DOS CAJAS DE 100."
     ]
    },
    "leccion": {
@@ -411,14 +428,14 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "CONTAR TODO",
-        "texto": "CONTAMOS PRIMERO LAS <b>CAJAS</b> DE 100, DESPUÉS LOS <b>PAQUETES</b> DE 10 Y AL FINAL LOS <b>SUELTOS</b>."
+        "texto": "PARA SABER CUÁNTOS HAY, CONTAMOS PRIMERO LAS CAJAS DE 100, DESPUÉS LOS PAQUETES DE 10 Y AL FINAL LOS SUELTOS."
        },
        {
         "tipo": "lista",
         "items": [
-         "1 CAJA, 5 PAQUETES Y 3 SUELTOS: 153.",
-         "100 + 50 + 3 = 153."
+         "UNA CAJA ES UNA CENTENA.",
+         "UN PAQUETE ES UNA DECENA.",
+         "CADA SUELTO ES UNA UNIDAD."
         ]
        }
       ],
@@ -426,14 +443,16 @@
        "motor": "primeros",
        "p": {
         "modo": "centenas",
-        "max": 1,
-        "min": 1
+        "que": "contar",
+        "min": 1,
+        "max": 1
        }
       },
       "ejercicio": {
        "motor": "primeros_x",
        "p": {
         "modo": "centenas",
+        "que": "escribir",
         "max": 1
        }
       }
@@ -443,33 +462,32 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "DOS CAJAS",
-        "texto": "DESPUÉS DEL <b>199</b> VIENE EL <b>200</b>: DOS CAJAS DE 100."
+        "texto": "SI AL 199 LE SUMAMOS UNO, LLEGAMOS AL 200: SE COMPLETAN DOS CAJAS DE 100."
        },
        {
         "tipo": "lista",
         "items": [
-         "NO ES 1100.",
-         "200 SE LEE DOSCIENTOS."
+         "AL SUMAR 1 CAMBIA LA CIFRA DE LAS UNIDADES.",
+         "SI LLEGA AL 10, SE ARMA UN PAQUETE NUEVO.",
+         "CON 10 PAQUETES SE ARMA UNA CAJA."
         ]
        }
       ],
       "ejemplo": {
        "motor": "primeros",
        "p": {
-        "modo": "serie",
-        "de": 1,
-        "desde": 190,
-        "hasta": 196
+        "modo": "cambia",
+        "op": 1,
+        "max": 199,
+        "ini": 199
        }
       },
       "ejercicio": {
        "motor": "primeros_x",
        "p": {
-        "modo": "serie",
-        "de": 1,
-        "desde": 150,
-        "hasta": 200
+        "modo": "cambia",
+        "op": 1,
+        "max": 200
        }
       }
      }
@@ -477,13 +495,18 @@
     "recuerda": [
      {
       "concepto": "CONTAR TODO",
-      "definicion": "CAJAS DE CIEN, PAQUETES DE DIEZ Y SUELTOS DE UNO.",
-      "ejemplo": "1 CAJA, 7 PAQUETES Y 2: 172"
+      "definicion": "PRIMERO LAS CAJAS, DESPUÉS LOS PAQUETES Y AL FINAL LOS SUELTOS.",
+      "ejemplo": "1 CAJA, 4 PAQUETES Y 3 SUELTOS = 143."
+     },
+     {
+      "concepto": "TRES CIFRAS",
+      "definicion": "CENTENAS, DECENAS Y UNIDADES: CADA CIFRA EN SU LUGAR.",
+      "ejemplo": "EN 143: 1 CENTENA, 4 DECENAS, 3 UNIDADES."
      },
      {
       "concepto": "DOSCIENTOS",
-      "definicion": "DESPUÉS DEL 199 VIENE EL 200.",
-      "ejemplo": "198, 199, 200"
+      "definicion": "DOS CAJAS DE 100 SON 200; VIENE DESPUÉS DEL 199.",
+      "ejemplo": "198, 199, 200."
      }
     ]
    }
@@ -613,33 +636,39 @@
     }
    ],
    "carpeta": [
-    "En el tren, ¿qué número falta después del 140?",
-    "¿Qué número falta después del 170?",
-    "Contá de 10 en 10 desde el 135. ¿Qué número sigue?"
+    "CONTÁ DE 10 EN 10 DESDE EL 100 HASTA EL 200 Y ESCRIBÍ TODOS LOS NÚMEROS.",
+    "¿QUÉ NÚMERO SIGUE? 140, 150, 160, ___",
+    "CONTÁ DE 10 EN 10 DESDE EL 135: 135, 145, ___, ___. ¿QUÉ CIFRA NO CAMBIA NUNCA?",
+    "SOFI CONTÓ DE 10 EN 10: 104, 114, 125, 134. DICE QUE ESTÁ BIEN. ¿TIENE RAZÓN? ¿CUÁL ESTÁ MAL?"
    ],
    "carpeta_nivel": [
-    "recordar",
-    "recordar",
-    "aplicar"
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
    ],
    "respuestas_carpeta": [
     [
-     "150"
+     "100, 110… 200"
     ],
     [
-     "180"
+     "170"
     ],
     [
-     "145"
+     "155 Y 165"
+    ],
+    [
+     "NO, EL 125"
     ]
    ],
    "soluciones": {
     "incompleto": "180. 127.",
     "solo": "162.",
     "carpeta": [
-     "150.",
-     "180.",
-     "145."
+     "100, 110, 120, 130, 140, 150, 160, 170, 180, 190, 200.",
+     "170.",
+     "155 Y 165. NO CAMBIA LA CIFRA DE LAS UNIDADES: SIEMPRE ES 5.",
+     "NO. EL 125 ESTÁ MAL: DESPUÉS DEL 114 VIENE EL 124."
     ]
    },
    "leccion": {
@@ -649,24 +678,26 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "DE 10 EN 10",
-        "texto": "CONTAR <b>DE 10 EN 10</b> ES AGREGAR UN PAQUETE ENTERO POR VEZ."
+        "texto": "CONTAR DE 10 EN 10 ES SUMAR UN PAQUETE ENTERO EN CADA SALTO."
        },
        {
         "tipo": "lista",
         "items": [
-         "130 → 140 → 150 → 160.",
-         "SOLO SE MUEVE LA CIFRA DEL MEDIO."
+         "PARTIENDO DE 100, CADA SALTO NOS ACERCA AL 200 DE A UN PAQUETE.",
+         "LO QUE SE MUEVE ES LA CIFRA DEL MEDIO.",
+         "LLEGAMOS MUCHO ANTES QUE CONTANDO UNO POR UNO."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
+       "motor": "escalera",
        "p": {
-        "modo": "serie",
         "de": 10,
-        "desde": 100,
-        "hasta": 150
+        "desde": [
+         100,
+         110,
+         150
+        ]
        }
       },
       "ejercicio": {
@@ -680,37 +711,36 @@
       }
      },
      {
-      "titulo": "NO EMPIEZA EN 0",
+      "titulo": "DESDE CUALQUIER NÚMERO",
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "CUALQUIER NÚMERO",
-        "texto": "PODEMOS SALTAR DE 10 EN 10 DESDE <b>CUALQUIER</b> NÚMERO."
+        "texto": "TAMBIÉN PODEMOS SALTAR DE 10 EN 10 EMPEZANDO EN UN NÚMERO QUE NO TERMINA EN CERO."
        },
        {
         "tipo": "lista",
         "items": [
-         "104, 114, 124, 134.",
-         "LA ÚLTIMA CIFRA NO CAMBIA."
+         "103, 113, 123, 133…",
+         "LA CIFRA DE LAS UNIDADES NO CAMBIA.",
+         "SOLO SUBE LA DE LAS DECENAS."
         ]
        }
       ],
       "ejemplo": {
        "motor": "primeros",
        "p": {
-        "modo": "serie",
-        "de": 10,
-        "desde": 101,
-        "hasta": 149
+        "modo": "cambia",
+        "op": 10,
+        "max": 189,
+        "ini": 103
        }
       },
       "ejercicio": {
-       "motor": "primeros_x",
+       "motor": "escalera_x",
        "p": {
-        "modo": "serie",
         "de": 10,
-        "desde": 101,
-        "hasta": 200
+        "min": 101,
+        "max": 199
        }
       }
      }
@@ -718,13 +748,18 @@
     "recuerda": [
      {
       "concepto": "DE 10 EN 10",
-      "definicion": "SUMAMOS DIEZ Y CAMBIA LA CIFRA DE LAS DECENAS.",
-      "ejemplo": "150, 160, 170"
+      "definicion": "EN CADA SALTO SUMAMOS UN PAQUETE DE 10.",
+      "ejemplo": "150, 160, 170, 180."
      },
      {
-      "concepto": "DESDE CUALQUIER NÚMERO",
-      "definicion": "LA ÚLTIMA CIFRA QUEDA IGUAL.",
-      "ejemplo": "126, 136, 146"
+      "concepto": "LAS DECENAS",
+      "definicion": "AL SALTAR DE 10 EN 10 CAMBIA LA CIFRA DEL MEDIO.",
+      "ejemplo": "1[2]3 → 1[3]3."
+     },
+     {
+      "concepto": "CUALQUIER INICIO",
+      "definicion": "PODEMOS EMPEZAR EN CUALQUIER NÚMERO: LAS UNIDADES QUEDAN IGUAL.",
+      "ejemplo": "107, 117, 127, 137."
      }
     ]
    }
@@ -853,34 +888,39 @@
     }
    ],
    "carpeta": [
-    "Seguí la serie que baja: 190, 180, 170, ___",
-    "La serie 120, 130, 140, ¿sube o baja?",
-    "Tomi escribió 200, 190, 170. ¿Qué número se olvidó?"
+    "INVENTÁ UNA SERIE QUE SUBA DE 1 EN 1 Y OTRA QUE BAJE DE 10 EN 10, CON NÚMEROS ENTRE 100 Y 200.",
+    "SEGUÍ LA SERIE QUE BAJA: 190, 180, 170, ___",
+    "LA SERIE 120, 130, 140, ¿SUBE O BAJA? ¿DE CUÁNTO EN CUÁNTO? ¿QUÉ NÚMERO SIGUE?",
+    "TOMI ESCRIBIÓ 200, 190, 170, 160 Y DICE QUE BAJA DE 10 EN 10. ¿TIENE RAZÓN? ¿QUÉ NÚMERO SE OLVIDÓ?"
    ],
    "carpeta_nivel": [
+    "aplicar",
     "aplicar",
     "analizar",
     "error"
    ],
    "respuestas_carpeta": [
     [
+     "MIS SERIES"
+    ],
+    [
      "160"
     ],
     [
-     "sube",
-     "sube de 10 en 10"
+     "SUBE, 150"
     ],
     [
-     "180"
+     "EL 180"
     ]
    ],
    "soluciones": {
     "incompleto": "170. 150.",
     "solo": "107.",
     "carpeta": [
+     "POR EJEMPLO: 156, 157, 158, 159 (SUBE) Y 200, 190, 180, 170 (BAJA).",
      "160.",
-     "Sube: suma 10 cada vez.",
-     "180: va entre el 190 y el 170."
+     "SUBE DE 10 EN 10. SIGUE EL 150.",
+     "NO DEL TODO: SE OLVIDÓ EL 180. LA SERIE ES 200, 190, 180, 170, 160."
     ]
    },
    "leccion": {
@@ -890,34 +930,34 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "SUBE",
-        "texto": "UNA SERIE <b>SUBE</b> SI CADA NÚMERO ES MÁS GRANDE QUE EL ANTERIOR."
+        "texto": "UNA SERIE ES UNA FILA DE NÚMEROS QUE SIGUEN UNA REGLA; SUBE SI CADA NÚMERO ES MAYOR QUE EL ANTERIOR."
        },
        {
         "tipo": "lista",
         "items": [
-         "120, 130, 140: SUBE DE 10 EN 10.",
-         "MIRÁ CUÁNTO CAMBIA CADA VEZ."
+         "DE 1 EN 1: 164, 165, 166, 167.",
+         "DE 10 EN 10: 125, 135, 145, 155.",
+         "PARA SEGUIRLA, SUMAMOS SIEMPRE LO MISMO."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
+       "motor": "escalera",
        "p": {
-        "modo": "serie",
-        "de": 10,
-        "desde": 100,
-        "hasta": 150
+        "de": 1,
+        "desde": [
+         164,
+         187,
+         195
+        ]
        }
       },
       "ejercicio": {
        "motor": "primeros_x",
        "p": {
-        "modo": "serie",
-        "de": 10,
-        "dir": "sube",
-        "desde": 100,
-        "hasta": 200
+        "modo": "cambia",
+        "op": 10,
+        "max": 200
        }
       }
      },
@@ -926,14 +966,14 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "BAJA",
-        "texto": "UNA SERIE <b>BAJA</b> SI CADA NÚMERO ES MÁS CHICO QUE EL ANTERIOR."
+        "texto": "UNA SERIE BAJA SI CADA NÚMERO ES MENOR QUE EL ANTERIOR: RESTAMOS SIEMPRE LO MISMO."
        },
        {
         "tipo": "lista",
         "items": [
-         "200, 190, 180: BAJA DE 10 EN 10.",
-         "PARA SEGUIRLA, RESTAMOS."
+         "RESTANDO 10 CADA VEZ: 186, 176, 166, 156.",
+         "RESTANDO 1 CADA VEZ: 133, 132, 131.",
+         "ANTES DE SEGUIRLA, AVERIGUAMOS QUÉ SE QUITA EN CADA PASO."
         ]
        }
       ],
@@ -948,13 +988,11 @@
        }
       },
       "ejercicio": {
-       "motor": "primeros_x",
+       "motor": "escalera_x",
        "p": {
-        "modo": "serie",
-        "de": 10,
         "dir": "baja",
-        "desde": 100,
-        "hasta": 200
+        "min": 100,
+        "max": 200
        }
       }
      }
@@ -962,13 +1000,18 @@
     "recuerda": [
      {
       "concepto": "SERIE QUE SUBE",
-      "definicion": "CADA NÚMERO ES MÁS GRANDE QUE EL ANTERIOR.",
-      "ejemplo": "130, 140, 150"
+      "definicion": "CADA NÚMERO ES MAYOR QUE EL ANTERIOR: SUMAMOS SIEMPRE LO MISMO.",
+      "ejemplo": "160, 170, 180, 190."
      },
      {
       "concepto": "SERIE QUE BAJA",
-      "definicion": "CADA NÚMERO ES MÁS CHICO QUE EL ANTERIOR.",
-      "ejemplo": "190, 180, 170"
+      "definicion": "CADA NÚMERO ES MENOR QUE EL ANTERIOR: RESTAMOS SIEMPRE LO MISMO.",
+      "ejemplo": "195, 185, 175, 165."
+     },
+     {
+      "concepto": "LA REGLA",
+      "definicion": "MIRAMOS CUÁNTO CAMBIA DE UN NÚMERO AL SIGUIENTE.",
+      "ejemplo": "145, 146, 147: SUMA 1."
      }
     ]
    }
@@ -977,59 +1020,74 @@
  "act": {
   "1": [
    {
-    "t": "numeric",
-    "p": "📦 10 PAQUETES DE 10. ¿CUÁNTOS ALFAJORES SON?",
-    "o": {},
-    "r": {
-     "acepta": [
-      100
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA CANTIDAD DE PAQUETES DE 10 CON SU NÚMERO.",
+    "o": {
+     "izquierda": [
+      "📦 3 PAQUETES",
+      "📦 7 PAQUETES",
+      "📦 10 PAQUETES"
+     ],
+     "derecha": [
+      "30",
+      "70",
+      "100"
      ]
     },
-    "e": "10, 20, 30… 100.",
-    "n": "recordar",
-    "neutro": {
-     "p": "📦 10 PAQUETES DE 10. ¿CUÁNTAS GALLETAS SON?"
-    }
-   },
-   {
-    "t": "numeric",
-    "p": "ROSA TIENE 100 ALFAJORES Y LE TRAEN 4 MÁS. ¿CUÁNTOS TIENE?",
-    "o": {},
     "r": {
-     "acepta": [
-      104
-     ]
+     "pares": {
+      "📦 3 PAQUETES": "30",
+      "📦 7 PAQUETES": "70",
+      "📦 10 PAQUETES": "100"
+     }
     },
-    "e": "101, 102, 103, 104.",
-    "n": "aplicar",
-    "neutro": {
-     "p": "ROSA TIENE 100 GALLETAS Y LE TRAEN 4 MÁS. ¿CUÁNTAS TIENE?"
-    }
+    "e": "CADA PAQUETE SON 10.",
+    "n": "aplicar"
    },
    {
     "t": "fill_blank",
-    "p": "COMPLETÁ: 107, 108, ___, 110",
+    "p": "[[secuencia]] COMPLETÁ DE 10 EN 10: 70 → 80 → 90 → ___",
     "o": {},
     "r": {
      "huecos": [
       [
-       "109"
+       "100",
+       "CIEN"
       ]
      ]
     },
-    "e": "108, 109, 110.",
+    "e": "DESPUÉS DEL 90, DE 10 EN 10, VIENE EL 100.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "LEO CONTÓ 98, 99, 100, 1001. ¿QUÉ NÚMERO VA DESPUÉS DEL 100?",
+    "p": "[[comparar]] SOFI Y TOMI CUENTAN 10 PAQUETES DE 10. ¿QUIÉN TIENE RAZÓN?",
     "o": [
-     "101",
-     "1001",
-     "110"
+     "SOFI: SON 100",
+     "TOMI: SON 20"
     ],
     "r": {
-     "correcta": "101"
+     "correcta": "SOFI: SON 100"
+    },
+    "e": "10 VECES 10 ES 100.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LUCAS CONTÓ DESPUÉS DEL 100. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "99",
+      "100",
+      "1001",
+      "102"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
     },
     "e": "DESPUÉS DEL 100 VIENE EL 101.",
     "n": "error"
@@ -1037,166 +1095,175 @@
   ],
   "2": [
    {
+    "t": "classify",
+    "p": "[[esquema]] ¿CUÁNTAS CAJAS DE 100 TIENE CADA NÚMERO?",
+    "o": {
+     "elementos": [
+      "145",
+      "108",
+      "199",
+      "200",
+      "87",
+      "60"
+     ],
+     "categorias": [
+      "NINGUNA",
+      "1 CAJA",
+      "2 CAJAS"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "145": "1 CAJA",
+      "108": "1 CAJA",
+      "199": "1 CAJA",
+      "200": "2 CAJAS",
+      "87": "NINGUNA",
+      "60": "NINGUNA"
+     }
+    },
+    "e": "LA PRIMERA CIFRA DE UN NÚMERO DE TRES CIFRAS DICE LAS CAJAS DE 100.",
+    "n": "analizar"
+   },
+   {
     "t": "numeric",
-    "p": "1 CAJA, 5 PAQUETES Y 3 SUELTOS. ¿CUÁNTOS SON?",
+    "p": "[[problema]] UN PEDIDO TIENE 1 CAJA DE 100, 4 PAQUETES DE 10 Y 3 SUELTOS. ¿CUÁNTOS CARAMELOS SON?",
     "o": {},
     "r": {
      "acepta": [
-      153
+      143
      ]
     },
-    "e": "100 + 50 + 3 = 153.",
+    "e": "100 + 40 + 3 = 143.",
     "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] UNÍ CADA CUENTA CON LO QUE PASA.",
+    "o": {
+     "izquierda": [
+      "199 + 1",
+      "109 + 1",
+      "190 + 10"
+     ],
+     "derecha": [
+      "SE COMPLETAN 2 CAJAS: 200",
+      "SE ARMA UN PAQUETE NUEVO: 110",
+      "SE SUMA UN PAQUETE: 200"
+     ]
+    },
+    "r": {
+     "pares": {
+      "199 + 1": "SE COMPLETAN 2 CAJAS: 200",
+      "109 + 1": "SE ARMA UN PAQUETE NUEVO: 110",
+      "190 + 10": "SE SUMA UN PAQUETE: 200"
+     }
+    },
+    "e": "AL SUMAR 1, A VECES SE ARMA UN PAQUETE O UNA CAJA.",
+    "n": "analizar"
    },
    {
     "t": "multiple_choice",
     "p": "¿QUÉ NÚMERO VIENE DESPUÉS DEL 199?",
     "o": [
      "200",
-     "1.100",
+     "1100",
      "190"
     ],
     "r": {
      "correcta": "200"
     },
-    "e": "DESPUÉS DEL 199 VIENE EL 200.",
+    "e": "199 + 1 = 200.",
     "n": "recordar"
-   },
-   {
-    "t": "matching",
-    "p": "UNÍ CADA PEDIDO CON SU NÚMERO.",
-    "o": {
-     "izquierda": [
-      "1 CAJA Y 2 PAQUETES",
-      "1 CAJA Y 2 SUELTOS",
-      "2 CAJAS"
-     ],
-     "derecha": [
-      "200",
-      "120",
-      "102"
-     ]
-    },
-    "r": {
-     "pares": {
-      "1 CAJA Y 2 PAQUETES": "120",
-      "1 CAJA Y 2 SUELTOS": "102",
-      "2 CAJAS": "200"
-     }
-    },
-    "e": "100 + 20, 100 + 2 Y 100 + 100.",
-    "n": "analizar"
-   },
-   {
-    "t": "numeric",
-    "p": "[[problema]] ROSA ARMÓ 1 CAJA DE 100, 8 PAQUETES DE 10 Y 5 SUELTOS. ¿CUÁNTOS TIENE EN TOTAL?",
-    "o": {},
-    "r": {
-     "acepta": [
-      185
-     ]
-    },
-    "e": "100 + 80 + 5 = 185.",
-    "n": "aplicar"
    }
   ],
   "3": [
    {
-    "t": "multiple_choice",
-    "p": "DE 10 EN 10: 130, 140, 150, ___",
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ LA SERIE DE 10 EN 10, DE MENOR A MAYOR.",
     "o": [
-     "160",
-     "151",
-     "250"
+     "150",
+     "120",
+     "140",
+     "130"
     ],
     "r": {
-     "correcta": "160"
+     "orden": [
+      "120",
+      "130",
+      "140",
+      "150"
+     ]
     },
-    "e": "SUMAMOS UN PAQUETE.",
+    "e": "DE 10 EN 10: 120, 130, 140, 150.",
     "n": "aplicar"
    },
    {
-    "t": "numeric",
-    "p": "DE 10 EN 10 DESDE EL 104: 104, 114, ___",
-    "o": {},
+    "t": "multi_select",
+    "p": "TOCÁ LOS NÚMEROS QUE APARECEN AL CONTAR DE 10 EN 10 DESDE EL 103.",
+    "o": [
+     "113",
+     "123",
+     "133",
+     "125",
+     "140"
+    ],
     "r": {
-     "acepta": [
-      124
+     "correctas": [
+      "113",
+      "123",
+      "133"
      ]
     },
-    "e": "LA ÚLTIMA CIFRA SIGUE SIENDO 4.",
-    "n": "aplicar"
-   },
-   {
-    "t": "fill_blank",
-    "p": "COMPLETÁ DE 10 EN 10: 117, 127, ___, 147",
-    "o": {},
-    "r": {
-     "huecos": [
-      [
-       "137"
-      ]
-     ]
-    },
-    "e": "127 Y 10 MÁS SON 137.",
+    "e": "LAS UNIDADES QUEDAN EN 3: 113, 123, 133.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "SOFI CONTÓ DE 10 EN 10: 145, 155, 156. ¿QUÉ NÚMERO TENÍA QUE ESCRIBIR?",
+    "p": "[[comparar]] ¿QUIÉN CONTÓ BIEN DE 10 EN 10?",
     "o": [
-     "165",
-     "156",
-     "146"
+     "ANA: 107, 117, 127",
+     "JUAN: 107, 108, 109"
     ],
     "r": {
-     "correcta": "165"
+     "correcta": "ANA: 107, 117, 127"
     },
-    "e": "155 Y 10 MÁS SON 165.",
+    "e": "DE 10 EN 10 CAMBIA LA CIFRA DE LAS DECENAS.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] SOFI CONTÓ DE 10 EN 10. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "104",
+      "114",
+      "125",
+      "134"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "DESPUÉS DEL 114 VIENE EL 124.",
     "n": "error"
    }
   ],
   "4": [
    {
-    "t": "multiple_choice",
-    "p": "LA SERIE 160, 150, 140, ¿SUBE O BAJA?",
-    "o": [
-     "SUBE",
-     "BAJA"
-    ],
-    "r": {
-     "correcta": "BAJA"
-    },
-    "e": "CADA VEZ RESTA 10.",
-    "n": "analizar"
-   },
-   {
-    "t": "ordering",
-    "p": "ORDENÁ PARA QUE LA SERIE BAJE.",
-    "o": [
-     "180",
-     "200",
-     "190"
-    ],
-    "r": {
-     "orden": [
-      "200",
-      "190",
-      "180"
-     ]
-    },
-    "e": "DEL MÁS GRANDE AL MÁS CHICO.",
-    "n": "aplicar"
-   },
-   {
     "t": "classify",
-    "p": "¿LA SERIE SUBE O BAJA?",
+    "p": "[[esquema]] ¿LA SERIE SUBE O BAJA?",
     "o": {
      "elementos": [
-      "110, 120, 130",
-      "170, 160, 150",
-      "195, 194, 193",
-      "101, 102, 103"
+      "150, 151, 152",
+      "120, 130, 140",
+      "170, 180, 190",
+      "200, 190, 180",
+      "149, 148, 147",
+      "160, 150, 140"
      ],
      "categorias": [
       "SUBE",
@@ -1205,81 +1272,154 @@
     },
     "r": {
      "categorias": {
-      "110, 120, 130": "SUBE",
-      "170, 160, 150": "BAJA",
-      "195, 194, 193": "BAJA",
-      "101, 102, 103": "SUBE"
+      "150, 151, 152": "SUBE",
+      "120, 130, 140": "SUBE",
+      "170, 180, 190": "SUBE",
+      "200, 190, 180": "BAJA",
+      "149, 148, 147": "BAJA",
+      "160, 150, 140": "BAJA"
      }
     },
-    "e": "SI LOS NÚMEROS CRECEN, SUBE; SI SE ACHICAN, BAJA.",
+    "e": "SUBE SI CADA NÚMERO ES MAYOR; BAJA SI ES MENOR.",
     "n": "analizar"
    },
    {
-    "t": "numeric",
-    "p": "SEGUÍ LA SERIE QUE BAJA: 150, 140, 130, ___",
+    "t": "fill_blank",
+    "p": "[[secuencia]] SEGUÍ LA SERIE QUE BAJA: 190 → 180 → 170 → ___",
     "o": {},
     "r": {
-     "acepta": [
-      120
+     "huecos": [
+      [
+       "160"
+      ]
      ]
     },
-    "e": "CADA VEZ RESTA 10.",
+    "e": "RESTAMOS 10: 160.",
     "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA SERIE CON SU REGLA.",
+    "o": {
+     "izquierda": [
+      "145, 146, 147",
+      "130, 140, 150",
+      "200, 190, 180"
+     ],
+     "derecha": [
+      "SUBE DE 1 EN 1",
+      "SUBE DE 10 EN 10",
+      "BAJA DE 10 EN 10"
+     ]
+    },
+    "r": {
+     "pares": {
+      "145, 146, 147": "SUBE DE 1 EN 1",
+      "130, 140, 150": "SUBE DE 10 EN 10",
+      "200, 190, 180": "BAJA DE 10 EN 10"
+     }
+    },
+    "e": "MIRAMOS CUÁNTO CAMBIA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI ESCRIBIÓ UNA SERIE QUE BAJA DE 10 EN 10. TOCÁ EL NÚMERO QUE ESTÁ MAL.",
+    "o": {
+     "segmentos": [
+      "200",
+      "190",
+      "170",
+      "160"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "FALTA EL 180: DESPUÉS DEL 190 VA EL 180.",
+    "n": "error"
    }
   ],
   "5": [
    {
-    "t": "numeric",
-    "p": "RELÁMPAGO. ¿QUÉ VIENE DESPUÉS DEL 100?",
-    "o": {},
-    "r": {
-     "acepta": [
-      101
-     ]
-    },
-    "e": "100, 101.",
-    "tiempo": 30,
-    "n": "recordar"
-   },
-   {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CUÁNTO ES 2 CAJAS DE 100?",
+    "p": "[[escape]] TIENE 2 CAJAS DE 100 Y NADA MÁS. ¿QUÉ NÚMERO ES?",
     "o": [
      "200",
+     "102",
      "20"
     ],
     "r": {
      "correcta": "200"
     },
-    "e": "100 Y 100 SON 200.",
-    "tiempo": 30,
+    "e": "2 CAJAS DE 100 SON 200.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:0,4,v,4;2,0,h,7;1,1,v,5;1,6,v,4]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) 10 PAQUETES DE 10 📦 ___ 2) UN GRUPO DE 100 ___ 3) FILA DE NÚMEROS CON UNA REGLA ___ 4) UNA SERIE QUE RESTA SIEMPRE LO MISMO ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "CIEN",
+       "cien"
+      ],
+      [
+       "CENTENA",
+       "centena"
+      ],
+      [
+       "SERIE",
+       "serie"
+      ],
+      [
+       "BAJA",
+       "baja"
+      ]
+     ]
+    },
+    "e": "CIEN, CENTENA, SERIE Y BAJA.",
     "n": "recordar"
    },
    {
-    "t": "numeric",
-    "p": "RELÁMPAGO. DE 10 EN 10: 170, 180, ___",
+    "t": "short_answer",
+    "p": "[[armar:DECENA:📦]] ES UN PAQUETE DE 10. ARMÁ SU NOMBRE.",
     "o": {},
     "r": {
      "acepta": [
-      190
+      "DECENA",
+      "decena",
+      "Decena",
+      "UNA DECENA",
+      "una decena",
+      "Una decena"
      ]
     },
-    "e": "SUMAMOS 10.",
-    "tiempo": 30,
+    "e": "UNA DECENA SON 10.",
     "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. 150, 149, 148… ¿QUÉ SIGUE?",
+    "t": "multi_select",
+    "p": "TOCÁ LOS NÚMEROS QUE ESTÁN ENTRE EL 100 Y EL 200.",
     "o": [
-     "147",
-     "149"
+     "150",
+     "199",
+     "108",
+     "99",
+     "210"
     ],
     "r": {
-     "correcta": "147"
+     "correctas": [
+      "150",
+      "199",
+      "108"
+     ]
     },
-    "e": "BAJA DE 1 EN 1.",
-    "tiempo": 40,
+    "e": "150, 199 Y 108 TIENEN UNA CAJA DE 100.",
     "n": "aplicar"
    }
   ]
@@ -1289,14 +1429,14 @@
    1,
    {
     "t": "numeric",
-    "p": "¿CUÁNTO ES 10 PAQUETES DE 10?",
+    "p": "10 PAQUETES DE 10 CARAMELOS. ¿CUÁNTOS CARAMELOS SON?",
     "o": {},
     "r": {
      "acepta": [
       100
      ]
     },
-    "e": "10 DECENAS SON 100.",
+    "e": "10, 20, 30… 100.",
     "n": "recordar"
    }
   ],
@@ -1304,16 +1444,16 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ NÚMERO VIENE DESPUÉS DEL 109?",
+    "p": "¿QUÉ NÚMERO VIENE DESPUÉS DEL 100?",
     "o": [
-     "110",
-     "1.010",
-     "100"
+     "101",
+     "1001",
+     "99"
     ],
     "r": {
-     "correcta": "110"
+     "correcta": "101"
     },
-    "e": "109, 110.",
+    "e": "DESPUÉS DEL 100 VIENE EL 101.",
     "n": "recordar"
    }
   ],
@@ -1321,14 +1461,14 @@
    1,
    {
     "t": "numeric",
-    "p": "ROSA TIENE 10 PAQUETES Y 6 SUELTOS. ¿CUÁNTOS SON?",
+    "p": "ROSA TIENE 10 PAQUETES DE 10 Y 5 SUELTOS. ¿CUÁNTOS CARAMELOS TIENE?",
     "o": {},
     "r": {
      "acepta": [
-      106
+      105
      ]
     },
-    "e": "100 Y 6 SUELTOS.",
+    "e": "100 + 5 = 105.",
     "n": "aplicar"
    }
   ],
@@ -1336,14 +1476,14 @@
    2,
    {
     "t": "numeric",
-    "p": "1 CAJA, 7 PAQUETES Y 2 SUELTOS. ¿CUÁNTOS SON?",
+    "p": "1 CAJA DE 100, 3 PAQUETES DE 10 Y 6 SUELTOS. ¿QUÉ NÚMERO ES?",
     "o": {},
     "r": {
      "acepta": [
-      172
+      136
      ]
     },
-    "e": "100 + 70 + 2 = 172.",
+    "e": "100 + 30 + 6 = 136.",
     "n": "aplicar"
    }
   ],
@@ -1351,24 +1491,24 @@
    2,
    {
     "t": "multiple_choice",
-    "p": "¿CÓMO SE ESCRIBE CIENTO CINCUENTA?",
+    "p": "¿CÓMO SE ESCRIBE CIENTO SETENTA Y DOS?",
     "o": [
-     "150",
-     "10050",
-     "105"
+     "172",
+     "1072",
+     "127"
     ],
     "r": {
-     "correcta": "150"
+     "correcta": "172"
     },
-    "e": "1 CAJA Y 5 PAQUETES.",
-    "n": "recordar"
+    "e": "1 CENTENA, 7 DECENAS Y 2 UNIDADES.",
+    "n": "aplicar"
    }
   ],
   [
    2,
    {
     "t": "multiple_choice",
-    "p": "TOMI DICE: DESPUÉS DEL 199 VIENE EL 1100. ¿QUÉ VIENE?",
+    "p": "LUCÍA DICE QUE DESPUÉS DEL 199 VIENE EL 1100. ¿QUÉ NÚMERO VIENE?",
     "o": [
      "200",
      "1100",
@@ -1377,39 +1517,24 @@
     "r": {
      "correcta": "200"
     },
-    "e": "TOMI SE EQUIVOCÓ: VIENE EL 200.",
+    "e": "199 + 1 = 200.",
     "n": "error"
    }
   ],
   [
    3,
    {
-    "t": "multiple_choice",
-    "p": "DE 10 EN 10: 110, 120, 130, ___",
-    "o": [
-     "140",
-     "131",
-     "230"
-    ],
-    "r": {
-     "correcta": "140"
-    },
-    "e": "SUMAMOS UN PAQUETE.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "numeric",
-    "p": "DE 10 EN 10 DESDE EL 126: 126, 136, ___",
+    "t": "fill_blank",
+    "p": "COMPLETÁ DE 10 EN 10: 140 → 150 → 160 → ___",
     "o": {},
     "r": {
-     "acepta": [
-      146
+     "huecos": [
+      [
+       "170"
+      ]
      ]
     },
-    "e": "LA ÚLTIMA CIFRA SIGUE SIENDO 6.",
+    "e": "SUMAMOS 10: 170.",
     "n": "aplicar"
    }
   ],
@@ -1417,62 +1542,116 @@
    3,
    {
     "t": "multiple_choice",
-    "p": "DE 10 EN 10, ¿QUÉ CIFRA CAMBIA?",
+    "p": "CONTANDO DE 10 EN 10 DESDE EL 103, ¿QUÉ CIFRA NO CAMBIA?",
     "o": [
+     "LA DE LAS UNIDADES",
      "LA DE LAS DECENAS",
-     "LA DE LAS UNIDADES"
+     "NINGUNA"
     ],
     "r": {
-     "correcta": "LA DE LAS DECENAS"
+     "correcta": "LA DE LAS UNIDADES"
     },
-    "e": "SUBE UN PAQUETE CADA VEZ.",
+    "e": "SIEMPRE TERMINA EN 3.",
     "n": "analizar"
    }
   ],
   [
-   4,
+   3,
    {
-    "t": "multiple_choice",
-    "p": "LA SERIE 130, 140, 150, ¿SUBE O BAJA?",
+    "t": "ordering",
+    "p": "ORDENÁ DE 10 EN 10.",
     "o": [
-     "SUBE",
-     "BAJA"
+     "180",
+     "160",
+     "170"
     ],
     "r": {
-     "correcta": "SUBE"
-    },
-    "e": "CADA VEZ SUMA 10.",
-    "n": "analizar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "numeric",
-    "p": "SEGUÍ LA SERIE QUE BAJA: 200, 190, 180, ___",
-    "o": {},
-    "r": {
-     "acepta": [
-      170
+     "orden": [
+      "160",
+      "170",
+      "180"
      ]
     },
-    "e": "CADA VEZ RESTA 10.",
+    "e": "160, 170, 180.",
     "n": "aplicar"
    }
   ],
   [
    4,
    {
+    "t": "classify",
+    "p": "¿SUBE O BAJA?",
+    "o": {
+     "elementos": [
+      "151, 152, 153",
+      "130, 140, 150",
+      "200, 190, 180",
+      "149, 148, 147"
+     ],
+     "categorias": [
+      "SUBE",
+      "BAJA"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "151, 152, 153": "SUBE",
+      "130, 140, 150": "SUBE",
+      "200, 190, 180": "BAJA",
+      "149, 148, 147": "BAJA"
+     }
+    },
+    "e": "SUBE SI SUMA; BAJA SI RESTA.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "fill_blank",
+    "p": "SEGUÍ LA SERIE QUE BAJA: 180 → 170 → 160 → ___",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "150"
+      ]
+     ]
+    },
+    "e": "RESTAMOS 10: 150.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "TOMI ESCRIBIÓ 200, 190, 170. ¿QUÉ NÚMERO SE OLVIDÓ?",
+    "o": [
+     "180",
+     "160",
+     "210"
+    ],
+    "r": {
+     "correcta": "180"
+    },
+    "e": "ENTRE 190 Y 170 VA EL 180.",
+    "n": "error"
+   }
+  ],
+  [
+   4,
+   {
     "t": "numeric",
-    "p": "¿QUÉ NÚMERO VIENE ANTES DEL 100?",
+    "p": "¿QUÉ NÚMERO SIGUE? 145, 146, 147, ___",
     "o": {},
     "r": {
      "acepta": [
-      99
+      148
      ]
     },
-    "e": "99, 100.",
-    "n": "recordar"
+    "e": "SUBE DE 1 EN 1: 148.",
+    "n": "aplicar"
    }
   ]
  ]
