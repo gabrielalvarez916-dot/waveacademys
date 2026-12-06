@@ -367,7 +367,7 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Sociales | `momentos_imp` / `momentos_imp_x` | Elegir los momentos importantes para la línea de tiempo. Práctica: importante / pasa todos los días. |
 | Sociales | `huellas` / `huellas_x` | Huellas del pasado (foto, carta, juguete, radio, edificio) y qué nos cuentan. Práctica: ¿es una huella? |
 | Sociales | `foto_vieja` / `foto_vieja_x` | Leer una foto vieja en blanco y negro: quién, dónde y cómo sabemos que es vieja. Práctica: preguntas sobre la foto. |
-| Sociales | `fechas_patrias` / `fechas_patrias_x` | Día de la Patria, de la Bandera y de la Independencia (sin fechas del calendario): qué recordamos. Práctica: qué recordamos en cada una. |
+| Sociales | `fechas_patrias` / `fechas_patrias_x` | Día de la Patria, de la Bandera y de la Independencia (sin fechas del calendario): qué recordamos. Práctica: qué recordamos en cada una.  Con `neutro: true` (dentro del bloque `neutro` de la pantalla) usa una versión sin datos argentinos para alumnos de otros países. |
 | Sociales | `acto_escolar` / `acto_escolar_x` | Los momentos del acto y el respeto a los símbolos patrios. Práctica: preguntas sobre el acto. |
 | Sociales | `costumbres` / `costumbres_x` | La costumbre de cada familia: fiesta, comida y canción. Práctica: comprensión de lo que cuenta cada chico. |
 | Sociales | `cada_familia` / `cada_familia_x` | Cada familia festeja distinto y respetamos sus costumbres. Práctica: respeta / no respeta. |

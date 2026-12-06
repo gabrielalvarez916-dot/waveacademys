@@ -2288,28 +2288,30 @@
 
   // ============ FIESTAS Y DERECHOS (Sociales 1, misión 10): fechas patrias, el acto, costumbres familiares, respetar costumbres, derechos, ser escuchados, repaso del año y el álbum final ============
   var FPAT = [['EL DÍA DE LA PATRIA', '🏛️', 'EL DÍA EN QUE SE FORMÓ EL PRIMER GOBIERNO PATRIO', 'LOS VECINOS SE JUNTARON EN LA PLAZA BAJO LA LLUVIA'], ['EL DÍA DE LA BANDERA', '🇦🇷', 'A MANUEL BELGRANO, QUE CREÓ NUESTRA BANDERA', 'BELGRANO LA HIZO CELESTE Y BLANCA'], ['EL DÍA DE LA INDEPENDENCIA', '📜', 'EL DÍA EN QUE EL PAÍS DECIDIÓ SER LIBRE', 'LOS REPRESENTANTES SE REUNIERON EN UNA CASA DE TUCUMÁN']];
-  M.fechas_patrias = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+  var FPATN = [['EL DÍA DE LA PATRIA', '🏛️', 'EL DÍA EN QUE NACIÓ NUESTRO PAÍS', 'LAS PERSONAS DECIDIERON GOBERNARSE SOLAS'], ['EL DÍA DE LA BANDERA', '🚩', 'A NUESTRA BANDERA Y A QUIEN LA CREÓ', 'LA BANDERA NOS REPRESENTA A TODOS'], ['EL DÍA DE LA INDEPENDENCIA', '📜', 'EL DÍA EN QUE EL PAÍS DECIDIÓ SER LIBRE', 'DESDE ESE DÍA NINGÚN OTRO PAÍS NOS GOBIERNA']];
+  function fpat(p) { return p && p.neutro ? FPATN : FPAT; }
+  M.fechas_patrias = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var FPAT = fpat(p);
     escena(el, sel('f', 'Fecha', FPAT.map(function (f, i) { return [i, f[0].replace(/^EL /, '')]; }), 0), function (o) { var f = FPAT[+(o.f || 0)] || FPAT[0];
-      return [{ vis: '<div class="md-emo">🇦🇷</div>', txt: 'UNA <b>FECHA PATRIA</b> ES UN DÍA EN QUE RECORDAMOS ALGO IMPORTANTE QUE PASÓ EN NUESTRO PAÍS.' },
+      return [{ vis: '<div class="md-emo">' + (p && p.neutro ? '🎉' : '🇦🇷') + '</div>', txt: 'UNA <b>FECHA PATRIA</b> ES UN DÍA EN QUE RECORDAMOS ALGO IMPORTANTE QUE PASÓ EN NUESTRO PAÍS.' },
         { vis: '<div class="md-emo">' + f[1] + '</div><p class="md-big">' + f[0] + '</p>', txt: 'UNA DE ELLAS ES <b>' + f[0] + '</b>.' },
         { vis: '<div class="md-emo">' + f[1] + '</div>' + card('📖 RECORDAMOS ' + f[2]), txt: 'RECORDAMOS ' + f[2] + '. ' + f[3] + '.' },
         { vis: fila(FPAT.map(function (x) { return ficha(x[1], x[0].replace(/^EL DÍA DE LA /, ''), x === f ? 'on' : ''); }).join('')), txt: 'EN CADA FECHA PATRIA LA ESCUELA HACE UN <b>ACTO</b> PARA RECORDARLA TODOS JUNTOS.' }]; });
   } };
-  M.fechas_patrias_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
-    elegir(el, api, function () { var f = FPAT[N.rot(FPAT.length, u)]; return { cons: '¿QUÉ RECORDAMOS EN ' + f[0] + '?', html: '<div class="md-emo">' + f[1] + '</div>', ops: mezclar(FPAT.map(function (x) { return x[2]; })), ok: f[2], ayuda: 'PATRIA: EL PRIMER GOBIERNO. BANDERA: BELGRANO. INDEPENDENCIA: SER LIBRES.', bien: '¡SÍ! ' + f[2] + '.' }; });
+  M.fechas_patrias_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, FPAT = fpat(p);
+    elegir(el, api, function () { var f = FPAT[N.rot(FPAT.length, u)]; return { cons: '¿QUÉ RECORDAMOS EN ' + f[0] + '?', html: '<div class="md-emo">' + f[1] + '</div>', ops: mezclar(FPAT.map(function (x) { return x[2]; })), ok: f[2], ayuda: p && p.neutro ? 'PATRIA: CUANDO NACIÓ EL PAÍS. BANDERA: NUESTRA BANDERA. INDEPENDENCIA: SER LIBRES.' : 'PATRIA: EL PRIMER GOBIERNO. BANDERA: BELGRANO. INDEPENDENCIA: SER LIBRES.', bien: '¡SÍ! ' + f[2] + '.' }; });
   } };
 
   // el acto escolar
-  var ACTO = [['🧍', 'NOS FORMAMOS EN EL PATIO, EN SILENCIO'], ['🇦🇷', 'ENTRAN LOS ABANDERADOS CON LA BANDERA'], ['🎶', 'CANTAMOS EL HIMNO DE PIE Y QUIETOS'], ['🎭', 'LOS CHICOS PRESENTAN BAILES, POESÍAS O TEATRO'], ['👏', 'AL TERMINAR, APLAUDIMOS CON RESPETO']];
+  var ACTO = [['🧍', 'NOS FORMAMOS EN EL PATIO, EN SILENCIO'], ['🚩', 'ENTRAN LOS ABANDERADOS CON LA BANDERA'], ['🎶', 'CANTAMOS EL HIMNO DE PIE Y QUIETOS'], ['🎭', 'LOS CHICOS PRESENTAN BAILES, POESÍAS O TEATRO'], ['👏', 'AL TERMINAR, APLAUDIMOS CON RESPETO']];
   M.acto_escolar = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
-    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🏫🇦🇷</div>', txt: 'UN <b>ACTO</b> ES UNA REUNIÓN DE TODA LA ESCUELA PARA RECORDAR UNA FECHA PATRIA. ASÍ ES:' }];
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🏫🚩</div>', txt: 'UN <b>ACTO</b> ES UNA REUNIÓN DE TODA LA ESCUELA PARA RECORDAR UNA FECHA PATRIA. ASÍ ES:' }];
       ACTO.forEach(function (q, k) { P.push({ vis: fila(ACTO.slice(0, k + 1).map(function (x, j) { return ficha(x[0], String(j + 1), j === k ? 'on' : ''); }).join('')) + card(q[0] + ' ' + q[1]), txt: (k + 1) + '. ' + q[1] + '.' }); });
       P.push({ vis: card('💙 EN EL ACTO HONRAMOS A LA PATRIA CON RESPETO'), txt: 'EL HIMNO Y LA BANDERA SON <b>SÍMBOLOS PATRIOS</b>: LOS RESPETAMOS PORQUE NOS REPRESENTAN A TODOS.' });
       return P; });
   } };
   var ACTQ = [['¿CÓMO ESTAMOS DURANTE EL HIMNO?', 'DE PIE Y QUIETOS', ['SENTADOS Y CHARLANDO', 'CORRIENDO POR EL PATIO']], ['¿QUIÉNES LLEVAN LA BANDERA?', 'LOS ABANDERADOS', ['LOS BOMBEROS', 'LOS CARTEROS']], ['¿QUÉ CANTAMOS EN EL ACTO?', 'EL HIMNO NACIONAL', ['EL FELIZ CUMPLEAÑOS', 'UNA CANCIÓN DE CUNA']], ['¿QUÉ HACEMOS CUANDO TERMINA UN BAILE?', 'APLAUDIMOS CON RESPETO', ['NOS VAMOS A CASA', 'GRITAMOS FUERTE']]];
   M.acto_escolar_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
-    elegir(el, api, function () { var q = ACTQ[N.rot(ACTQ.length, u)]; return { cons: 'EN EL ACTO: ' + q[0], html: '<div class="md-emo">🇦🇷🎶</div>', ops: mezclar([q[1]].concat(q[2])), ok: q[1], ayuda: 'PENSÁ CÓMO NOS PORTAMOS EN UN ACTO: CON SILENCIO Y RESPETO.', bien: '¡SÍ! ' + q[1] + '.' }; });
+    elegir(el, api, function () { var q = ACTQ[N.rot(ACTQ.length, u)]; return { cons: 'EN EL ACTO: ' + q[0], html: '<div class="md-emo">🚩🎶</div>', ops: mezclar([q[1]].concat(q[2])), ok: q[1], ayuda: 'PENSÁ CÓMO NOS PORTAMOS EN UN ACTO: CON SILENCIO Y RESPETO.', bien: '¡SÍ! ' + q[1] + '.' }; });
   } };
 
   // costumbres de cada familia

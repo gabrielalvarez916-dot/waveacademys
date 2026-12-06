@@ -138,7 +138,7 @@
     "DIBUJÁ UN ACTO DE LA ESCUELA 🇦🇷 CON LA BANDERA Y LOS CHICOS.",
     "EN EL ACTO DEL DÍA DE LA PATRIA TODOS CANTAMOS DE PIE 🎶. ¿QUÉ CANTAMOS EN EL ACTO?",
     "¿POR QUÉ DURANTE EL HIMNO 🎶 ESTAMOS DE PIE, QUIETOS Y EN SILENCIO?",
-    "TOMI DICE: «EN EL DÍA DE LA BANDERA RECORDAMOS A LOS BOMBEROS» 🚒. ¿TIENE RAZÓN? ¿A QUIÉN RECORDAMOS?"
+    "TOMI DICE: «EN EL DÍA DE LA BANDERA RECORDAMOS A LOS BOMBEROS» 🚒. ¿TIENE RAZÓN? ¿QUÉ RECORDAMOS?"
    ],
    "respuestas_carpeta": [
     [
@@ -167,7 +167,7 @@
      "LOS CHICOS FORMADOS EN EL PATIO, LOS ABANDERADOS CON LA BANDERA Y TODOS CANTANDO EL HIMNO.",
      "EL HIMNO NACIONAL.",
      "PORQUE EL HIMNO ES UN SÍMBOLO PATRIO QUE NOS REPRESENTA A TODOS Y LO RESPETAMOS.",
-     "NO. EN EL DÍA DE LA BANDERA RECORDAMOS A MANUEL BELGRANO, QUE LA CREÓ."
+     "NO. HONRAMOS NUESTRA BANDERA Y A QUIEN LA CREÓ (EN ARGENTINA, MANUEL BELGRANO)."
     ]
    },
    "leccion": {
@@ -185,16 +185,33 @@
          "EL DÍA DE LA PATRIA RECORDAMOS EL PRIMER GOBIERNO PATRIO.",
          "EL DÍA DE LA BANDERA RECORDAMOS A BELGRANO.",
          "EL DÍA DE LA INDEPENDENCIA, CUANDO EL PAÍS DECIDIÓ SER LIBRE."
-        ]
+        ],
+        "neutro": {
+         "items": [
+          "EL DÍA DE LA PATRIA RECORDAMOS CUANDO NACIÓ NUESTRO PAÍS.",
+          "EL DÍA DE LA BANDERA HONRAMOS NUESTRA BANDERA.",
+          "EL DÍA DE LA INDEPENDENCIA, CUANDO EL PAÍS DECIDIÓ SER LIBRE."
+         ]
+        }
        }
       ],
       "ejemplo": {
        "motor": "fechas_patrias",
-       "p": {}
+       "p": {},
+       "neutro": {
+        "p": {
+         "neutro": true
+        }
+       }
       },
       "ejercicio": {
        "motor": "fechas_patrias_x",
-       "p": {}
+       "p": {},
+       "neutro": {
+        "p": {
+         "neutro": true
+        }
+       }
       }
      },
      {
@@ -227,7 +244,10 @@
      {
       "concepto": "FECHA PATRIA",
       "definicion": "ES UN DÍA EN QUE RECORDAMOS ALGO IMPORTANTE DE NUESTRO PAÍS.",
-      "ejemplo": "EL DÍA DE LA BANDERA RECORDAMOS A BELGRANO 🇦🇷."
+      "ejemplo": "EL DÍA DE LA BANDERA RECORDAMOS A BELGRANO 🇦🇷.",
+      "neutro": {
+       "ejemplo": "EL DÍA DE LA BANDERA HONRAMOS NUESTRA BANDERA 🚩."
+      }
      },
      {
       "concepto": "EL ACTO",
@@ -925,28 +945,31 @@
   "1": [
    {
     "t": "matching",
-    "p": "[[memorama]] UNÍ CADA FECHA PATRIA CON LO QUE RECORDAMOS.",
+    "p": "[[memorama]] UNÍ CADA FECHA PATRIA CON LO QUE RECORDAMOS (25 DE MAYO, 20 DE JUNIO Y 9 DE JULIO).",
     "o": {
      "izquierda": [
       "🏛️ DÍA DE LA PATRIA",
-      "🇦🇷 DÍA DE LA BANDERA",
+      "🚩 DÍA DE LA BANDERA",
       "📜 DÍA DE LA INDEPENDENCIA"
      ],
      "derecha": [
-      "EL PRIMER GOBIERNO PATRIO",
-      "A MANUEL BELGRANO",
+      "EL NACIMIENTO DEL PAÍS",
+      "NUESTRA BANDERA",
       "CUANDO EL PAÍS DECIDIÓ SER LIBRE"
      ]
     },
     "r": {
      "pares": {
-      "🏛️ DÍA DE LA PATRIA": "EL PRIMER GOBIERNO PATRIO",
-      "🇦🇷 DÍA DE LA BANDERA": "A MANUEL BELGRANO",
+      "🏛️ DÍA DE LA PATRIA": "EL NACIMIENTO DEL PAÍS",
+      "🚩 DÍA DE LA BANDERA": "NUESTRA BANDERA",
       "📜 DÍA DE LA INDEPENDENCIA": "CUANDO EL PAÍS DECIDIÓ SER LIBRE"
      }
     },
     "e": "CADA FECHA RECUERDA ALGO IMPORTANTE.",
-    "n": "recordar"
+    "n": "recordar",
+    "neutro": {
+     "p": "[[memorama]] UNÍ CADA FECHA PATRIA CON LO QUE RECORDAMOS."
+    }
    },
    {
     "t": "ordering",
@@ -955,12 +978,12 @@
      "👏 APLAUDIMOS AL FINAL",
      "🧍 NOS FORMAMOS EN EL PATIO",
      "🎶 CANTAMOS EL HIMNO",
-     "🇦🇷 ENTRA LA BANDERA"
+     "🚩 ENTRA LA BANDERA"
     ],
     "r": {
      "orden": [
       "🧍 NOS FORMAMOS EN EL PATIO",
-      "🇦🇷 ENTRA LA BANDERA",
+      "🚩 ENTRA LA BANDERA",
       "🎶 CANTAMOS EL HIMNO",
       "👏 APLAUDIMOS AL FINAL"
      ]
@@ -1283,7 +1306,7 @@
    },
    {
     "t": "fill_blank",
-    "p": "[[crucigrama:7,3,h,5;2,0,h,7;2,3,v,7;0,0,v,5]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) LO CANTAMOS DE PIE EN EL ACTO 🎶 ___ 2) LA CREÓ BELGRANO 🇦🇷 ___ 3) NADIE NOS LO PUEDE QUITAR 🧒 ___ 4) LIBRO CON DIBUJOS DEL AÑO 📒 ___",
+    "p": "[[crucigrama:7,3,h,5;2,0,h,7;2,3,v,7;0,0,v,5]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) LO CANTAMOS DE PIE EN EL ACTO 🎶 ___ 2) LA LLEVAN LOS ABANDERADOS EN EL ACTO ___ 3) NADIE NOS LO PUEDE QUITAR 🧒 ___ 4) LIBRO CON DIBUJOS DEL AÑO 📒 ___",
     "o": [],
     "r": {
      "huecos": [
@@ -1327,7 +1350,7 @@
     "p": "[[memorama]] UNÍ CADA PALABRA CON LO QUE ES.",
     "o": {
      "izquierda": [
-      "🇦🇷 FECHA PATRIA",
+      "🎉 FECHA PATRIA",
       "🎂 COSTUMBRE",
       "🧒 DERECHO"
      ],
@@ -1339,7 +1362,7 @@
     },
     "r": {
      "pares": {
-      "🇦🇷 FECHA PATRIA": "DÍA EN QUE RECORDAMOS AL PAÍS",
+      "🎉 FECHA PATRIA": "DÍA EN QUE RECORDAMOS AL PAÍS",
       "🎂 COSTUMBRE": "ALGO QUE LA FAMILIA REPITE",
       "🧒 DERECHO": "ALGO QUE NADIE NOS PUEDE QUITAR"
      }
@@ -1371,17 +1394,20 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ CANTAMOS EN EL ACTO?",
+    "p": "EL 20 DE JUNIO, DÍA DE LA BANDERA, HONRAMOS A NUESTRA…",
     "o": [
-     "EL HIMNO NACIONAL",
-     "EL FELIZ CUMPLEAÑOS",
-     "UNA CANCIÓN DE CUNA"
+     "BANDERA",
+     "PRIMAVERA",
+     "LUNA"
     ],
     "r": {
-     "correcta": "EL HIMNO NACIONAL"
+     "correcta": "BANDERA"
     },
-    "e": "EN EL ACTO SE CANTA EL HIMNO.",
-    "n": "recordar"
+    "e": "ES EL DÍA DE LA BANDERA.",
+    "n": "recordar",
+    "neutro": {
+     "p": "EN EL DÍA DE LA BANDERA HONRAMOS A NUESTRA…"
+    }
    }
   ],
   [
