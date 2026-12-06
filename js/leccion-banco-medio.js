@@ -2195,6 +2195,97 @@
     ordenar(el, api, function () { return { cons: 'ORDENÁ CÓMO SE VIAJABA: DESDE HACE MUCHÍSIMOS AÑOS HASTA AHORA.', items: VIAJ.map(function (x) { return x[0] + ' ' + x[1]; }), bien: '¡MUY BIEN! DE LA CARRETA AL AVIÓN.' }; });
   } };
 
+  // ============ ORDENAR EL TIEMPO (Sociales 1, misión 9): ayer, hoy y mañana; momentos del día; calendario escolar; momentos importantes; huellas del pasado; la foto vieja ============
+  var AHM = [['AYER', '⬅️', 'YA PASÓ', [['FUI A LA PLAZA', '🌳'], ['JUGUÉ CON MI PRIMO', '⚽'], ['COMÍ FIDEOS', '🍝'], ['VISITÉ A LA ABUELA', '👵']]], ['HOY', '📍', 'ES AHORA', [['ESTOY EN LA ESCUELA', '🏫'], ['ESTOY LEYENDO UN CUENTO', '📖'], ['HOY HACE CALOR', '☀️'], ['ESTOY DIBUJANDO', '🖍️']]], ['MAÑANA', '➡️', 'TODAVÍA NO LLEGÓ', [['VOY A IR A UN CUMPLE', '🎂'], ['VOY A NADAR', '🏊'], ['VAMOS A VIAJAR', '🚌'], ['VOY A VER A MI TÍA', '👩']]]];
+  function tres(k) { return '<div class="md-tira3">' + AHM.map(function (x, j) { return '<span class="' + (j === k ? 'on' : '') + '">' + x[1] + '<b>' + x[0] + '</b>' + (j <= k ? '<small>' + x[3][0][1] + ' ' + x[3][0][0] + '</small>' : '') + '</span>'; }).join('') + '</div>'; }
+  M.ayer_hoy_man = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: tres(-1), txt: 'EL <b>TIEMPO</b> PASA: LAS COSAS OCURREN UNA DESPUÉS DE OTRA. SOFI NOS CUENTA SU SEMANA.' }];
+      AHM.forEach(function (x, k) { P.push({ vis: tres(k), txt: '<b>' + x[0] + '</b> ' + x[2] + ': «' + x[3][0][0] + '».' }); });
+      P.push({ vis: tres(2) + card('🔎 FUI → AYER · ESTOY → HOY · VOY A → MAÑANA'), txt: 'LAS PALABRAS NOS AYUDAN: «FUI» CUENTA LO QUE PASÓ, «ESTOY» LO DE AHORA Y «VOY A» LO QUE VENDRÁ.' });
+      return P; });
+  } };
+  M.ayer_hoy_man_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = []; AHM.forEach(function (x, c) { mezclar(x[3].slice()).slice(0, 2).forEach(function (q) { it.push([q[1] + ' ' + q[0], c]); }); });
+      return { tit: 'SOFI CUENTA. ¿AYER, HOY O MAÑANA?', cajas: AHM.map(function (x) { return x[1] + ' ' + x[0]; }), items: mezclar(it).map(function (x, i) { return { v: 'h' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+
+  // los momentos del día
+  var MDIA = [['MAÑANA', '🌅', [['ME DESPIERTO Y DESAYUNO', '🥛'], ['VOY A LA ESCUELA', '🎒'], ['ME LAVO LA CARA', '🧼']]], ['TARDE', '☀️', [['ALMUERZO', '🍽️'], ['JUEGO EN LA PLAZA', '🛝'], ['TOMO LA MERIENDA', '🧃']]], ['NOCHE', '🌙', [['CENO CON MI FAMILIA', '🍲'], ['ME PONGO EL PIJAMA', '🛏️'], ['ESCUCHO UN CUENTO Y ME DUERMO', '😴']]]];
+  M.mi_dia = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = MDIA.map(function (m, k) { return { vis: '<div class="md-tira3">' + MDIA.map(function (x, j) { return '<span class="' + (j === k ? 'on' : '') + '">' + x[1] + '<b>' + x[0] + '</b>' + (j <= k ? '<small>' + x[2].map(function (a) { return a[1]; }).join(' ') + '</small>' : '') + '</span>'; }).join('') + '</div>', txt: 'A LA <b>' + m[0] + '</b>: ' + m[2].map(function (a) { return a[0]; }).join(', ') + '.' }; });
+      P.push({ vis: card('🌅 MAÑANA → ☀️ TARDE → 🌙 NOCHE'), txt: 'EL DÍA SE ORDENA EN TRES MOMENTOS Y SIEMPRE EN EL MISMO ORDEN: MAÑANA, TARDE Y NOCHE.' }); return P; });
+  } };
+  M.mi_dia_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = []; MDIA.forEach(function (x, c) { mezclar(x[2].slice()).slice(0, 2).forEach(function (q) { it.push([q[1] + ' ' + q[0], c]); }); });
+      return { tit: '¿EN QUÉ MOMENTO DEL DÍA LO HACÉS?', cajas: MDIA.map(function (x) { return x[1] + ' ' + x[0]; }), items: mezclar(it).map(function (x, i) { return { v: 'd' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+
+  // el calendario escolar
+  var DSEM = ['LUN', 'MAR', 'MIÉ', 'JUE', 'VIE', 'SÁB', 'DOM'];
+  function calE(k, marca) { var h = '<div class="md-calE"><div class="cab">' + DSEM.map(function (d, i) { return '<b class="' + (i > 4 ? 'fin' : '') + '">' + d + '</b>'; }).join('') + '</div><div class="grid">';
+    for (var d = 1; d <= 28; d++) { var c = (d - 1) % 7, cls = '', ic = '';
+      if (k >= 1 && c <= 4) cls = 'esc'; if (k >= 1 && c > 4) cls = 'fin';
+      if (k >= 2 && d === 10) { cls = 'fer'; ic = '🇦🇷'; } if (k >= 3 && d === 17) ic = '🎂'; if (k >= 4 && d >= 22) { cls = 'vac'; ic = d === 22 ? '🏖️' : ''; }
+      if (marca === d) cls += ' marca';
+      h += '<span class="' + cls + '">' + d + (ic ? '<i>' + ic + '</i>' : '') + '</span>'; }
+    return h + '</div></div>'; }
+  M.calendario_escolar = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { return [{ vis: calE(0), txt: 'UN <b>CALENDARIO</b> MUESTRA LOS DÍAS ORDENADOS EN SEMANAS. ESTA HOJA ES UN MES. EL AÑO TIENE <b>12 MESES</b>.' },
+      { vis: calE(1), txt: 'DE <b>LUNES A VIERNES</b> (EN VERDE) HAY ESCUELA. EL <b>SÁBADO Y EL DOMINGO</b> (EN GRIS) DESCANSAMOS.' },
+      { vis: calE(2), txt: 'EL DÍA 10 ES <b>FERIADO</b> 🇦🇷: RECORDAMOS UNA FECHA PATRIA Y NO HAY CLASES.' },
+      { vis: calE(3), txt: 'EL DÍA 17 ANOTAMOS EL <b>CUMPLEAÑOS</b> DE UN COMPAÑERO 🎂.' },
+      { vis: calE(4), txt: 'DESDE EL 22 EMPIEZAN LAS <b>VACACIONES</b> 🏖️. EL CALENDARIO ESCOLAR NOS AYUDA A ORGANIZARNOS.' }]; });
+  } };
+  M.calendario_escolar_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var opts = [3, 6, 10, 14, 21, 23, 15], d = opts[N.rot(opts.length, u)], c = (d - 1) % 7, hay = c <= 4 && d !== 10 && d < 22, por = d === 10 ? 'ES FERIADO' : d >= 22 ? 'SON VACACIONES' : c > 4 ? 'ES FIN DE SEMANA' : 'ES UN DÍA DE SEMANA';
+      return { cons: 'MIRÁ EL CALENDARIO. EL DÍA <b>' + d + '</b> (' + DSEM[c] + '), ¿HAY ESCUELA?', html: calE(4, d), ops: ['SÍ, HAY ESCUELA', 'NO HAY ESCUELA'], ok: hay ? 'SÍ, HAY ESCUELA' : 'NO HAY ESCUELA', ayuda: 'VERDE: HAY CLASES. GRIS: FIN DE SEMANA. BANDERA: FERIADO. SOMBRILLA: VACACIONES.', bien: '¡SÍ! ' + por + '.' }; });
+  } };
+
+  // momentos importantes para la línea de tiempo
+  var MIMP = [['👶 NACÍ', 1], ['🚶 DI MIS PRIMEROS PASOS', 1], ['👶 NACIÓ MI HERMANITO', 1], ['🎨 EMPECÉ EL JARDÍN', 1], ['🚲 APRENDÍ A ANDAR EN BICI', 1], ['✏️ EMPECÉ PRIMER GRADO', 1], ['🍝 UN MARTES COMÍ FIDEOS', 0], ['📺 MIRÉ DIBUJITOS', 0], ['🧦 ME PUSE MEDIAS AZULES', 0], ['🪥 ME LAVÉ LOS DIENTES', 0]];
+  M.momentos_imp = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var imp = MIMP.filter(function (x) { return x[1]; }), lin = function (n) { return '<div class="md-crece">' + imp.slice(0, n).map(function (x) { var e = x[0].split(' '); return '<span>' + e[0] + '<b>' + e.slice(1).join(' ') + '</b></span>'; }).join('<i>➜</i>') + '</div>'; };
+      return [{ vis: card('🍝 UN MARTES COMÍ FIDEOS', 'mal') + card('🚲 APRENDÍ A ANDAR EN BICI'), txt: 'PARA LA LÍNEA DE TIEMPO NO ANOTAMOS TODO: ELEGIMOS LOS <b>MOMENTOS IMPORTANTES</b>, LOS QUE CAMBIARON ALGO EN NUESTRA VIDA.' },
+        { vis: lin(2), txt: 'TOMI ELIGE: CUANDO NACIÓ Y SUS PRIMEROS PASOS.' },
+        { vis: lin(4), txt: 'DESPUÉS: CUANDO NACIÓ SU HERMANITO Y CUANDO EMPEZÓ EL JARDÍN.' },
+        { vis: lin(6), txt: 'Y AL FINAL: LA BICI Y PRIMER GRADO. LOS PUSO <b>EN ORDEN</b>: A LA IZQUIERDA LO DE ANTES, A LA DERECHA LO DE AHORA.' }]; });
+  } };
+  M.momentos_imp_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(MIMP.filter(function (x) { return x[1]; })).slice(0, 3).concat(mezclar(MIMP.filter(function (x) { return !x[1]; })).slice(0, 3)); return { tit: '¿VA EN LA LÍNEA DE TIEMPO?', cajas: ['⭐ MOMENTO IMPORTANTE', '🔁 PASA TODOS LOS DÍAS'], items: mezclar(it).map(function (x, i) { return { v: 'm' + i, t: x[0], c: x[1] ? 0 : 1 }; }) }; }); otro(el);
+  } };
+
+  // huellas del pasado
+  var HUE = [['📷', 'UNA FOTO VIEJA', 'QUIÉNES ESTABAN Y CÓMO SE VESTÍAN'], ['✉️', 'UNA CARTA', 'QUÉ LE CONTABA UNA PERSONA A OTRA'], ['🧸', 'UN JUGUETE ANTIGUO', 'CON QUÉ JUGABAN LOS CHICOS'], ['📻', 'UNA RADIO VIEJA', 'CÓMO SE ESCUCHABAN LAS NOTICIAS'], ['🏛️', 'UN EDIFICIO ANTIGUO', 'CÓMO SE CONSTRUÍA HACE AÑOS']];
+  var HUEX = [['📷 FOTO DE LA ABUELA DE CHICA', 1], ['✉️ CARTA DEL BISABUELO', 1], ['🧸 MUÑECA DE TRAPO DE LA ABUELA', 1], ['📻 RADIO DE HACE MUCHOS AÑOS', 1], ['📱 MI CELULAR NUEVO', 0], ['🎒 MI MOCHILA DE ESTE AÑO', 0], ['🖍️ CRAYONES QUE COMPRÉ AYER', 0], ['👟 MIS ZAPATILLAS NUEVAS', 0]];
+  M.huellas = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('h', 'Huella', HUE.map(function (h, i) { return [i, h[1]]; }), 0), function (o) { var h = HUE[+(o.h || 0)] || HUE[0];
+      return [{ vis: '<div class="md-emo">🔍</div>', txt: 'UNA <b>HUELLA DEL PASADO</b> ES ALGO QUE QUEDÓ DE OTRA ÉPOCA Y NOS CUENTA CÓMO SE VIVÍA ANTES.' },
+        { vis: '<div class="md-emo md-sepia">' + h[0] + '</div><p class="md-big">' + h[1] + '</p>', txt: 'MIRAMOS ' + h[1] + '.' },
+        { vis: '<div class="md-emo md-sepia">' + h[0] + '</div>' + card('🔎 NOS CUENTA ' + h[2]), txt: 'NOS CUENTA <b>' + h[2] + '</b>.' },
+        { vis: fila(HUE.map(function (x) { return ficha(x[0], x[1].replace(/^UN[A]? /, ''), x === h ? 'on' : ''); }).join('')), txt: 'FOTOS, CARTAS, JUGUETES Y OBJETOS VIEJOS SON HUELLAS. LAS GUARDAMOS Y LAS CUIDAMOS.' }]; });
+  } };
+  M.huellas_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(HUEX.filter(function (x) { return x[1]; })).slice(0, 3).concat(mezclar(HUEX.filter(function (x) { return !x[1]; })).slice(0, 3)); return { tit: '¿ES UNA HUELLA DEL PASADO?', cajas: ['🔍 SÍ, ES DE ANTES', '🆕 NO, ES DE AHORA'], items: mezclar(it).map(function (x, i) { return { v: 'u' + i, t: x[0], c: x[1] ? 0 : 1 }; }) }; }); otro(el);
+  } };
+
+  // leer una foto vieja
+  function fotoVieja(k) { var s = rc(0, 0, 380, 240, '#F5F5F5') + rc(20, 15, 340, 210, '#D7CCC8', '#5D4037', 8) + '<g filter="url(#mdgris)">' + rc(30, 25, 320, 190, '#BCAAA4');
+    s += rc(30, 160, 320, 55, '#8D6E63') + em(110, 140, '👧', 56) + '<g transform="translate(200,95)"><rect x="0" y="20" width="110" height="45" fill="#6D4C41" stroke="#3E2723" stroke-width="3"/><circle cx="25" cy="72" r="18" fill="none" stroke="#3E2723" stroke-width="5"/><circle cx="85" cy="72" r="18" fill="none" stroke="#3E2723" stroke-width="5"/></g>' + em(330, 60, '🌳', 40) + '</g>';
+    s = '<defs><filter id="mdgris"><feColorMatrix type="saturate" values="0"/></filter></defs>' + s;
+    var R = [[110, 220, 'QUIÉN: LA ABUELA DE CHICA'], [255, 92, 'DÓNDE: JUNTO A UNA CARRETA'], [190, 32, 'BLANCO Y NEGRO: ES VIEJA']];
+    R.forEach(function (r, i) { if (k > i) s += rc(r[0] - 95, r[1] - 14, 190, 20, 'rgba(255,255,255,.9)', C.coral, 2) + tx(r[0], r[1], r[2], { a: 'middle', s: 10, w: 900, c: C.coral }); });
+    return S(380, 240, s); }
+  M.foto_vieja = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { return [{ vis: fotoVieja(0), txt: 'LA ABUELA NOS MUESTRA UNA <b>FOTO VIEJA</b>. LA MIRAMOS CON ATENCIÓN Y LE HACEMOS PREGUNTAS.' },
+      { vis: fotoVieja(1), txt: '¿<b>QUIÉN</b> ESTÁ? LA ABUELA, CUANDO ERA UNA NENA.' },
+      { vis: fotoVieja(2), txt: '¿<b>DÓNDE</b> ESTÁ? EN EL CAMPO, JUNTO A UNA CARRETA: ASÍ SE VIAJABA ANTES.' },
+      { vis: fotoVieja(3), txt: '¿<b>CÓMO SABEMOS QUE ES VIEJA</b>? PORQUE ES EN BLANCO Y NEGRO Y APARECE UNA CARRETA.' }]; });
+  } };
+  var FVQ = [['¿QUIÉN ESTÁ EN LA FOTO?', 'LA ABUELA DE CHICA', ['EL PAPÁ DE GRANDE', 'UN BOMBERO']], ['¿JUNTO A QUÉ ESTÁ?', 'UNA CARRETA', ['UN AUTO', 'UN COLECTIVO']], ['¿DE QUÉ COLOR ES LA FOTO?', 'BLANCO Y NEGRO', ['MUY COLORIDA', 'TODA ROJA']], ['¿CÓMO SABEMOS QUE ES VIEJA?', 'ES EN BLANCO Y NEGRO Y HAY UNA CARRETA', ['TIENE UN CELULAR AL COSTADO', 'LA SACARON AYER CON EL CELULAR']]];
+  M.foto_vieja_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = FVQ[N.rot(FVQ.length, u)]; return { cons: 'MIRÁ LA FOTO DE LA ABUELA. ' + q[0], html: fotoVieja(0), ops: mezclar([q[1]].concat(q[2])), ok: q[1], ayuda: 'MIRÁ BIEN: ¿QUIÉN APARECE, QUÉ HAY AL LADO Y DE QUÉ COLOR ES?', bien: '¡SÍ! ' + q[1] + '.' }; });
+  } };
+
   var DIAS = ['LUNES', 'MARTES', 'MIÉRCOLES', 'JUEVES', 'VIERNES', 'SÁBADO', 'DOMINGO'];
   var MOM = [['🌅', 'MAÑANA', 'ME LEVANTO, DESAYUNO Y VOY A LA ESCUELA'], ['☀️', 'TARDE', 'ALMUERZO, JUEGO Y HAGO LA TAREA'], ['🌙', 'NOCHE', 'CENO, ME BAÑO Y ME VOY A DORMIR']];
   M.tiempo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
@@ -2421,6 +2512,7 @@
     '.md-gris{filter:grayscale(1);opacity:.45}.md-cartel-n{background:#FFFDE7;border:3px solid #0B3B3C;border-radius:8px;padding:8px 14px;max-width:340px;margin:6px auto;font-weight:900;font-size:15px}.md-cartel-n p{margin:6px 0}',
     '.md-placa{max-width:300px;margin:8px auto;padding:14px 16px;background:linear-gradient(#FFE082,#FFCA28);border:4px solid #8D6E63;border-radius:6px;text-align:center;font-weight:900;color:#3E2723;display:flex;flex-direction:column;gap:6px}.md-placa b{font-size:18px}.md-placa span{font-size:14px}.md-placa small{font-size:11px}',
     '.md-autos{font-size:26px;line-height:1.3;max-width:330px;margin:6px auto;text-align:center;letter-spacing:2px}.md-venn{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;max-width:420px;margin:6px auto}.md-venn>div{border:3px solid #0B3B3C;border-radius:14px;padding:6px;min-height:150px;display:flex;flex-direction:column;gap:4px;align-items:center}.md-venn .a{background:#F1F8E9}.md-venn .m{background:#FFF8E1}.md-venn .b{background:#E3F2FD}.md-venn h4{margin:0 0 4px;font-size:12px}.md-venn span{font-weight:900;font-size:11px;background:#fff;border-radius:6px;padding:3px 5px}.md-crece{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px}.md-crece span{display:flex;flex-direction:column;align-items:center;font-size:22px;padding:6px;border:2px solid #B0BEC5;border-radius:8px;background:#fff}.md-crece span.on{border-color:#087E83;background:#E0F2F1}.md-crece b{font-size:10px}.md-crece i{font-style:normal;font-weight:900}',
+    '.md-calE{max-width:360px;margin:6px auto;font-weight:900}.md-calE .cab,.md-calE .grid{display:grid;grid-template-columns:repeat(7,1fr);gap:3px}.md-calE .cab b{font-size:10px;text-align:center;color:#087E83}.md-calE .cab b.fin{color:#78909C}.md-calE .grid span{position:relative;height:40px;border:2px solid #CFD8DC;border-radius:6px;background:#fff;font-size:13px;padding:2px 4px}.md-calE .grid span i{position:absolute;right:2px;bottom:1px;font-style:normal;font-size:16px}.md-calE span.esc{background:#C8E6C9}.md-calE span.fin{background:#ECEFF1;color:#90A4AE}.md-calE span.fer{background:#BBDEFB}.md-calE span.vac{background:#FFF9C4}.md-calE span.marca{border:3px solid #E65100;box-shadow:0 0 0 2px #FFCC80}.md-sepia{filter:grayscale(1) sepia(.6)}',
     '.md-mat{display:inline-block;padding:6px 12px;border-radius:10px;border:2px solid #9dbdb9;font-weight:900;font-size:.9rem;color:#253638}',
     '.md-lupa2{display:flex;align-items:center;justify-content:center;gap:6px}.md-lupa2 svg{width:62%;max-width:260px}.md-chico{font-size:2rem}.md-plato{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:8px auto;width:min(300px,100%);min-height:150px;padding:18px;border-radius:50%;background:radial-gradient(circle,#fff 55%,#E0F2F1 56%,#fff 70%);border:4px solid #9dbdb9}.md-plato span{display:flex;flex-direction:column;align-items:center}.md-plato i{font-style:normal;font-size:2.2rem}.md-plato b{font-size:.8rem}.md-plato small{font-size:.65rem;font-weight:900;padding:1px 5px;border-radius:8px}.md-plato small.pla{background:#C8E6C9}.md-plato small.ani{background:#FFCCBC}.md-plato em{font-style:normal;font-size:2.4rem;opacity:.35}',
     '.md-aros{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:6px 0}.md-aros>div{flex:1 1 120px;max-width:200px;min-height:110px;padding:8px;border:3px dashed #9dbdb9;border-radius:50px;display:flex;flex-wrap:wrap;gap:4px;justify-content:center;align-content:flex-start}.md-aros>div.on{border-style:solid;border-color:#087E83;background:#F3FBF7}.md-aros h4{width:100%;margin:0 0 4px;text-align:center;font-size:.85rem}.md-aros .md-f{min-width:0;padding:4px 6px}.md-aros .md-f i{font-size:1.6rem}.md-aros .md-f b{font-size:.7rem}',

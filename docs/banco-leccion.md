@@ -361,6 +361,12 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Sociales | `egipto_hoy` / `egipto_hoy_x` | Tabla Egipto / hoy. Práctica: clasificar Egipto, en los dos u hoy. |
 | Sociales | `cambio_perm` / `cambio_perm_x` | Cambio y permanencia: lo que cambió y lo que sigue igual. Práctica: clasificar. |
 | Sociales | `viajar_tiempo` / `viajar_tiempo_x` | Caballo, tren, auto y avión a lo largo del tiempo. Práctica: ordenar. |
+| Sociales | `ayer_hoy_man` / `ayer_hoy_man_x` | Ayer, hoy y mañana con lo que cuenta Sofi y las pistas «fui / estoy / voy a». Práctica: clasificar en tres cajas. |
+| Sociales | `mi_dia` / `mi_dia_x` | Mañana, tarde y noche con sus actividades. Práctica: en qué momento lo hacés. |
+| Sociales | `calendario_escolar` / `calendario_escolar_x` | Hoja de un mes (sin nombre de mes): días de escuela, fin de semana, feriado, cumpleaños y vacaciones. Práctica: ¿hay escuela ese día? |
+| Sociales | `momentos_imp` / `momentos_imp_x` | Elegir los momentos importantes para la línea de tiempo. Práctica: importante / pasa todos los días. |
+| Sociales | `huellas` / `huellas_x` | Huellas del pasado (foto, carta, juguete, radio, edificio) y qué nos cuentan. Práctica: ¿es una huella? |
+| Sociales | `foto_vieja` / `foto_vieja_x` | Leer una foto vieja en blanco y negro: quién, dónde y cómo sabemos que es vieja. Práctica: preguntas sobre la foto. |
 | Inglés | `vocab` / `vocab_x` | `tema`: numbers, colours, family, body, animals, food, clothes, house, weather, feelings, places, jobs; práctica `modo`: escuchar, leer. Con audio 🔊 |
 | Inglés | `rutina` / `rutina_x` | daily routine con reloj (o'clock) |
 | Inglés | `frase_en` / `frase_en_x` | quién + qué hace + el resto |

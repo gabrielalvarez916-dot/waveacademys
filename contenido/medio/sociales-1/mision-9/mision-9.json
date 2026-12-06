@@ -124,42 +124,110 @@
     }
    ],
    "carpeta": [
-    "Fui a la plaza: ¿ayer, hoy o mañana?",
-    "Estoy en la escuela: ¿ayer, hoy o mañana?",
-    "Voy a un cumple: ¿ayer, hoy o mañana?"
+    "DIBUJÁ ALGO QUE HICISTE AYER ⬅️, ALGO QUE HACÉS HOY 📍 Y ALGO QUE VAS A HACER MAÑANA ➡️.",
+    "SOFI DICE: «FUI A LA PLAZA» 🌳. ¿FUE AYER, HOY O MAÑANA?",
+    "SOFI DICE: «VOY A IR A UN CUMPLE» 🎂. ¿ES AYER, HOY O MAÑANA? ¿QUÉ PALABRA TE DIO LA PISTA?",
+    "TOMI DICE: «PRIMERO CENO, DESPUÉS DESAYUNO Y AL FINAL ALMUERZO» 🍽️. ¿ESTÁ EN ORDEN? ¿CÓMO ES?"
    ],
    "respuestas_carpeta": [
     [
-     "AYER",
-     "ayer",
-     "Ayer"
+     "AYER, HOY Y MAÑANA"
     ],
     [
-     "HOY",
-     "hoy",
-     "Hoy"
+     "AYER"
     ],
     [
-     "MAÑANA",
-     "mañana",
-     "Mañana",
-     "MANANA",
-     "manana",
-     "Manana"
+     "MAÑANA"
+    ],
+    [
+     "NO"
     ]
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
-    "aplicar"
+    "analizar",
+    "error"
    ],
    "soluciones": {
     "incompleto": "AYER.",
     "solo": "Tus dibujos.",
     "carpeta": [
-     "AYER.",
-     "HOY.",
-     "MAÑANA."
+     "POR EJEMPLO: AYER FUI A LA PLAZA; HOY ESTOY EN LA ESCUELA; MAÑANA VOY A UN CUMPLE.",
+     "AYER: YA PASÓ.",
+     "MAÑANA. LA PISTA ES «VOY A»: TODAVÍA NO PASÓ.",
+     "NO. PRIMERO SE DESAYUNA (MAÑANA), DESPUÉS SE ALMUERZA (TARDE) Y AL FINAL SE CENA (NOCHE)."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "AYER, HOY Y MAÑANA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EL TIEMPO PASA Y LAS COSAS OCURREN UNA DESPUÉS DE OTRA: ANTES, AHORA Y DESPUÉS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "AYER YA PASÓ: «FUI A LA PLAZA».",
+         "HOY ES AHORA: «ESTOY EN LA ESCUELA».",
+         "MAÑANA TODAVÍA NO LLEGÓ: «VOY A IR A UN CUMPLE»."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "ayer_hoy_man",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "ayer_hoy_man_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "MI DÍA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CADA DÍA TIENE TRES MOMENTOS QUE VAN SIEMPRE EN EL MISMO ORDEN: MAÑANA, TARDE Y NOCHE."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "A LA MAÑANA DESAYUNAMOS Y VAMOS A LA ESCUELA.",
+         "A LA TARDE ALMORZAMOS Y JUGAMOS.",
+         "A LA NOCHE CENAMOS Y DORMIMOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "mi_dia",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "mi_dia_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "AYER",
+      "definicion": "ES EL DÍA QUE YA PASÓ, ANTES DE HOY.",
+      "ejemplo": "AYER FUI A LA PLAZA 🌳."
+     },
+     {
+      "concepto": "HOY Y MAÑANA",
+      "definicion": "HOY ES EL DÍA QUE VIVIMOS AHORA; MAÑANA ES EL QUE TODAVÍA NO LLEGÓ.",
+      "ejemplo": "HOY ESTOY EN LA ESCUELA; MAÑANA VOY A UN CUMPLE 🎂."
+     },
+     {
+      "concepto": "MOMENTOS DEL DÍA",
+      "definicion": "EL DÍA SE ORDENA EN MAÑANA, TARDE Y NOCHE.",
+      "ejemplo": "A LA NOCHE ME PONGO EL PIJAMA 🛏️."
+     }
     ]
    }
   },
@@ -288,43 +356,112 @@
     }
    ],
    "carpeta": [
-    "El lunes Tomi se levanta temprano y lleva la mochila. ¿Hay escuela el lunes?",
-    "El sábado, ¿hay escuela?",
-    "¿Cuántos días tiene la semana?"
+    "ESCRIBÍ LOS 7 DÍAS DE LA SEMANA 📅 Y PINTÁ LOS QUE HAY ESCUELA.",
+    "EL LUNES TOMI SE LEVANTA TEMPRANO Y LLEVA LA MOCHILA 🎒. ¿HAY ESCUELA EL LUNES?",
+    "SI HOY ES VIERNES, ¿QUÉ DÍA SERÁ MAÑANA? ¿HAY ESCUELA ESE DÍA?",
+    "LUCAS DICE: «LA SEMANA TIENE 5 DÍAS» 📅. ¿TIENE RAZÓN? ¿POR QUÉ?"
    ],
    "respuestas_carpeta": [
     [
-     "SÍ",
-     "sí",
-     "Sí",
-     "SI",
-     "si",
-     "Si"
+     "LOS 7 DÍAS"
     ],
     [
-     "NO",
-     "no",
-     "No"
+     "SÍ"
     ],
     [
-     "7",
-     "siete",
-     "SIETE",
-     "Siete"
+     "SÁBADO"
+    ],
+    [
+     "NO"
     ]
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
-    "recordar"
+    "analizar",
+    "error"
    ],
    "soluciones": {
     "incompleto": "MARTES.",
     "solo": "El mes de tu cumple.",
     "carpeta": [
-     "SÍ.",
-     "NO.",
-     "7."
+     "LUNES, MARTES, MIÉRCOLES, JUEVES Y VIERNES (CON ESCUELA), SÁBADO Y DOMINGO.",
+     "SÍ, EL LUNES HAY ESCUELA.",
+     "MAÑANA SERÁ SÁBADO Y NO HAY ESCUELA.",
+     "NO. LA SEMANA TIENE 7 DÍAS; 5 SON LOS DÍAS DE ESCUELA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LA SEMANA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA SEMANA SON SIETE DÍAS SEGUIDOS QUE SE REPITEN SIEMPRE EN EL MISMO ORDEN."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "CINCO DÍAS TENEMOS CLASES: DEL LUNES AL VIERNES.",
+         "EL FIN DE SEMANA (SÁBADO Y DOMINGO) ES PARA DESCANSAR.",
+         "CUANDO TERMINA EL DOMINGO, EMPIEZA OTRA SEMANA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "tiempo",
+       "p": {
+        "may": true
+       }
+      },
+      "ejercicio": {
+       "motor": "tiempo_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "EL CALENDARIO ESCOLAR",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EL CALENDARIO ES UNA HOJA DONDE VEMOS LOS DÍAS ORDENADOS EN SEMANAS Y EN MESES."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL AÑO TIENE 12 MESES.",
+         "EL CALENDARIO ESCOLAR MARCA LAS CLASES, LOS FERIADOS Y LAS VACACIONES.",
+         "TAMBIÉN ANOTAMOS LOS CUMPLEAÑOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "calendario_escolar",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "calendario_escolar_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "SEMANA",
+      "definicion": "SON SIETE DÍAS SEGUIDOS, DEL LUNES AL DOMINGO.",
+      "ejemplo": "LUNES, MARTES, MIÉRCOLES, JUEVES, VIERNES, SÁBADO Y DOMINGO."
+     },
+     {
+      "concepto": "DÍAS DE ESCUELA",
+      "definicion": "DE LUNES A VIERNES HAY CLASES; EL FIN DE SEMANA DESCANSAMOS.",
+      "ejemplo": "EL SÁBADO NO HAY ESCUELA 🏠."
+     },
+     {
+      "concepto": "CALENDARIO",
+      "definicion": "ES UNA HOJA QUE MUESTRA LOS DÍAS Y LOS MESES DEL AÑO.",
+      "ejemplo": "EN EL CALENDARIO MARCAMOS LAS VACACIONES 🏖️."
+     }
     ]
    }
   },
@@ -447,51 +584,110 @@
     }
    ],
    "carpeta": [
-    "Línea de Tomi: NACÍ → PRIMER GRADO → JARDÍN. ¿Qué foto está mal ubicada?",
-    "Fotos de Tomi: PRIMER GRADO · NACÍ · JARDÍN. ¿Qué va primero?",
-    "Fotos de Tomi en orden: NACÍ → JARDÍN → PRIMER GRADO. ¿Qué va al final?"
+    "ARMÁ TU LÍNEA DE TIEMPO ➡️ CON 3 MOMENTOS IMPORTANTES DE TU VIDA.",
+    "FOTOS DE TOMI: PRIMER GRADO · NACÍ · JARDÍN 📷. ¿QUÉ VA PRIMERO?",
+    "«UN MARTES COMÍ FIDEOS» 🍝, ¿LO PONDRÍAS EN TU LÍNEA DE TIEMPO? ¿POR QUÉ?",
+    "LÍNEA DE TOMI: NACÍ → PRIMER GRADO → JARDÍN. TOMI DICE QUE ESTÁ EN ORDEN. ¿TIENE RAZÓN? ¿QUÉ FOTO ESTÁ MAL?"
    ],
    "respuestas_carpeta": [
     [
-     "JARDÍN",
-     "jardín",
-     "Jardín",
-     "JARDIN",
-     "jardin",
-     "Jardin",
-     "NACÍ",
-     "nací",
-     "Nací",
-     "NACI",
-     "naci",
-     "Naci"
+     "MI LÍNEA"
     ],
     [
-     "NACÍ",
-     "nací",
-     "Nací",
-     "NACI",
-     "naci",
-     "Naci"
+     "NACÍ"
     ],
     [
-     "PRIMER GRADO",
-     "primer grado",
-     "Primer grado"
+     "NO"
+    ],
+    [
+     "NO"
     ]
    ],
    "carpeta_nivel": [
-    "error",
     "aplicar",
-    "aplicar"
+    "aplicar",
+    "analizar",
+    "error"
    ],
    "soluciones": {
     "incompleto": "IZQUIERDA.",
     "solo": "Tu línea.",
     "carpeta": [
-     "JARDÍN.",
+     "POR EJEMPLO: NACÍ → EMPECÉ EL JARDÍN → EMPECÉ PRIMER GRADO.",
      "NACÍ.",
-     "PRIMER GRADO."
+     "NO, PORQUE PASA MUCHAS VECES Y NO CAMBIÓ NADA EN MI VIDA. ELEGIMOS MOMENTOS IMPORTANTES.",
+     "NO. PRIMER GRADO ESTÁ MAL UBICADO: EL JARDÍN VA ANTES."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "MI LÍNEA DE TIEMPO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UNA LÍNEA DE TIEMPO ES UNA LÍNEA DONDE PONEMOS LOS HECHOS EN EL ORDEN EN QUE PASARON."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "A LA IZQUIERDA VA LO DE ANTES.",
+         "A LA DERECHA VA LO MÁS CERCANO A HOY.",
+         "ASÍ VEMOS CÓMO FUIMOS CRECIENDO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "mi_historia",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "mi_historia_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "MOMENTOS IMPORTANTES",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EN LA LÍNEA DE TIEMPO ELEGIMOS SOLO LOS MOMENTOS IMPORTANTES, LOS QUE CAMBIARON ALGO EN NUESTRA VIDA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "NACER, EMPEZAR EL JARDÍN O APRENDER A ANDAR EN BICI SON IMPORTANTES.",
+         "LO QUE PASA TODOS LOS DÍAS NO VA.",
+         "DESPUÉS LOS PONEMOS EN ORDEN."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "momentos_imp",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "momentos_imp_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LÍNEA DE TIEMPO",
+      "definicion": "ES UNA LÍNEA DONDE ORDENAMOS LOS HECHOS DE ANTES A AHORA.",
+      "ejemplo": "NACÍ 👶 → JARDÍN 🎨 → PRIMER GRADO ✏️."
+     },
+     {
+      "concepto": "EL ORDEN",
+      "definicion": "A LA IZQUIERDA LO MÁS VIEJO; A LA DERECHA LO MÁS NUEVO.",
+      "ejemplo": "EL JARDÍN VA ANTES QUE PRIMER GRADO."
+     },
+     {
+      "concepto": "LO IMPORTANTE",
+      "definicion": "ELEGIMOS LOS MOMENTOS QUE CAMBIARON ALGO EN NUESTRA VIDA.",
+      "ejemplo": "APRENDÍ A ANDAR EN BICI 🚲."
+     }
     ]
    }
   },
@@ -614,60 +810,110 @@
     }
    ],
    "carpeta": [
-    "La abuela muestra una foto vieja en blanco y negro donde está ella, de chica, junto a una carreta. ¿De qué color era la foto?",
-    "En una foto vieja en blanco y negro está la abuela de chica, junto a una carreta. ¿Quién estaba en la foto?",
-    "En una foto en blanco y negro está la abuela de chica, junto a una carreta. ¿Cómo sabés que la foto es vieja?"
+    "PEDÍ EN CASA UNA HUELLA DEL PASADO 🔍 (UNA FOTO, UNA CARTA O UN OBJETO VIEJO) Y DIBUJALA.",
+    "EN UNA FOTO VIEJA EN BLANCO Y NEGRO ESTÁ LA ABUELA DE CHICA, JUNTO A UNA CARRETA. ¿QUIÉN ESTABA EN LA FOTO?",
+    "EN UNA FOTO EN BLANCO Y NEGRO ESTÁ LA ABUELA DE CHICA, JUNTO A UNA CARRETA 🐎. ¿CÓMO SABÉS QUE LA FOTO ES VIEJA?",
+    "SOFI DICE: «MIS ZAPATILLAS NUEVAS SON UNA HUELLA DEL PASADO» 👟. ¿TIENE RAZÓN? ¿POR QUÉ?"
    ],
    "respuestas_carpeta": [
     [
-     "BLANCO Y NEGRO",
-     "blanco y negro",
-     "Blanco y negro",
-     "EN BLANCO Y NEGRO",
-     "en blanco y negro",
-     "En blanco y negro"
+     "MI HUELLA"
     ],
     [
-     "LA ABUELA",
-     "la abuela",
-     "La abuela",
-     "ABUELA",
-     "abuela",
-     "Abuela",
-     "LA ABUELA DE CHICA",
-     "la abuela de chica",
-     "La abuela de chica"
+     "LA ABUELA"
     ],
     [
-     "HAY UNA CARRETA",
-     "hay una carreta",
-     "Hay una carreta",
-     "POR LA CARRETA",
-     "por la carreta",
-     "Por la carreta",
-     "ES EN BLANCO Y NEGRO",
-     "es en blanco y negro",
-     "Es en blanco y negro",
-     "BLANCO Y NEGRO",
-     "blanco y negro",
-     "Blanco y negro",
-     "LA ABUELA ES CHICA",
-     "la abuela es chica",
-     "La abuela es chica"
+     "BLANCO Y NEGRO"
+    ],
+    [
+     "NO"
     ]
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
-    "analizar"
+    "analizar",
+    "error"
    ],
    "soluciones": {
     "incompleto": "ANTES.",
     "solo": "Lo que viste.",
     "carpeta": [
-     "BLANCO Y NEGRO.",
-     "LA ABUELA.",
-     "HAY UNA CARRETA."
+     "POR EJEMPLO: UNA FOTO VIEJA DE LOS ABUELOS O UN JUGUETE ANTIGUO.",
+     "LA ABUELA DE CHICA.",
+     "PORQUE ES EN BLANCO Y NEGRO Y APARECE UNA CARRETA, QUE SE USABA HACE MUCHO.",
+     "NO. SON DE AHORA. UNA HUELLA DEL PASADO ES ALGO QUE QUEDÓ DE OTRA ÉPOCA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "HUELLAS DEL PASADO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UNA HUELLA DEL PASADO ES ALGO QUE QUEDÓ DE OTRA ÉPOCA Y NOS CUENTA CÓMO SE VIVÍA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "UNA FOTO VIEJA, UNA CARTA O UN JUGUETE ANTIGUO SON HUELLAS.",
+         "NOS MUESTRAN CÓMO VIVÍAN LAS PERSONAS ANTES.",
+         "LAS GUARDAMOS Y LAS CUIDAMOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "huellas",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "huellas_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "LEEMOS UNA FOTO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA APRENDER DE UNA FOTO VIEJA LA OBSERVAMOS Y NOS HACEMOS PREGUNTAS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "¿QUIÉNES ESTÁN?",
+         "¿DÓNDE ESTÁN Y CÓMO SE VESTÍAN?",
+         "¿CÓMO SABEMOS QUE ES VIEJA?"
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "foto_vieja",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "foto_vieja_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "HUELLA DEL PASADO",
+      "definicion": "ES ALGO DE OTRA ÉPOCA QUE NOS CUENTA CÓMO SE VIVÍA.",
+      "ejemplo": "UNA CARTA DEL BISABUELO ✉️."
+     },
+     {
+      "concepto": "PREGUNTAMOS",
+      "definicion": "A UNA FOTO LE PREGUNTAMOS QUIÉNES, DÓNDE Y CÓMO.",
+      "ejemplo": "LA ABUELA DE CHICA JUNTO A UNA CARRETA."
+     },
+     {
+      "concepto": "FOTO VIEJA",
+      "definicion": "MUCHAS FOTOS VIEJAS SON EN BLANCO Y NEGRO.",
+      "ejemplo": "LA FOTO DE LA ABUELA ES EN BLANCO Y NEGRO 📷."
+     }
     ]
    }
   }
@@ -675,187 +921,432 @@
  "act": {
   "1": [
    {
-    "t": "multiple_choice",
-    "p": "LO QUE YA PASÓ ES…",
-    "o": [
-     "AYER",
-     "MAÑANA",
-     "HOY"
-    ],
-    "r": {
-     "correcta": "AYER"
-    },
-    "e": "AYER YA PASÓ.",
-    "n": "recordar"
-   },
-   {
-    "t": "ordering",
-    "p": "ORDENÁ.",
-    "o": [
-     "MAÑANA",
-     "AYER",
-     "HOY"
-    ],
-    "r": {
-     "orden": [
+    "t": "classify",
+    "p": "[[esquema]] SOFI CUENTA. ¿AYER, HOY O MAÑANA?",
+    "o": {
+     "elementos": [
+      "🌳 FUI A LA PLAZA",
+      "👵 VISITÉ A LA ABUELA",
+      "🏫 ESTOY EN LA ESCUELA",
+      "📖 ESTOY LEYENDO",
+      "🎂 VOY A IR A UN CUMPLE",
+      "🏊 VOY A NADAR"
+     ],
+     "categorias": [
       "AYER",
       "HOY",
       "MAÑANA"
      ]
     },
-    "e": "AYER, HOY, MAÑANA.",
+    "r": {
+     "categorias": {
+      "🌳 FUI A LA PLAZA": "AYER",
+      "👵 VISITÉ A LA ABUELA": "AYER",
+      "🏫 ESTOY EN LA ESCUELA": "HOY",
+      "📖 ESTOY LEYENDO": "HOY",
+      "🎂 VOY A IR A UN CUMPLE": "MAÑANA",
+      "🏊 VOY A NADAR": "MAÑANA"
+     }
+    },
+    "e": "FUI: AYER. ESTOY: HOY. VOY A: MAÑANA.",
     "n": "aplicar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ EL DÍA DE SOFI.",
+    "o": [
+     "🍲 CENA",
+     "🥛 DESAYUNA",
+     "🧃 MERIENDA",
+     "🍽️ ALMUERZA"
+    ],
+    "r": {
+     "orden": [
+      "🥛 DESAYUNA",
+      "🍽️ ALMUERZA",
+      "🧃 MERIENDA",
+      "🍲 CENA"
+     ]
+    },
+    "e": "MAÑANA, TARDE Y NOCHE.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿QUIÉN CUENTA ALGO QUE YA PASÓ?",
+    "o": [
+     "ANA: «AYER JUGUÉ CON MI PRIMO»",
+     "JUAN: «MAÑANA VOY A JUGAR»"
+    ],
+    "r": {
+     "correcta": "ANA: «AYER JUGUÉ CON MI PRIMO»"
+    },
+    "e": "«AYER» Y «JUGUÉ» CUENTAN LO QUE PASÓ.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI ESCRIBIÓ SU DÍA. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "A LA MAÑANA DESAYUNO",
+      "A LA TARDE JUEGO",
+      "A LA MAÑANA ME PONGO EL PIJAMA PARA DORMIR",
+      "A LA NOCHE CENO"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "EL PIJAMA ES DE LA NOCHE.",
+    "n": "error"
    }
   ],
   "2": [
    {
-    "t": "short_answer",
-    "p": "¿CUÁNTOS MESES TIENE EL AÑO?",
+    "t": "fill_blank",
+    "p": "[[secuencia]] COMPLETÁ LA SEMANA: LUNES → MARTES → ___ → JUEVES",
     "o": {},
     "r": {
-     "acepta": [
-      "12",
-      "doce",
-      "DOCE"
+     "huecos": [
+      [
+       "MIÉRCOLES",
+       "miércoles",
+       "Miércoles",
+       "MIERCOLES",
+       "miercoles",
+       "Miercoles"
+      ]
      ]
     },
-    "e": "12 MESES.",
+    "e": "DESPUÉS DEL MARTES VIENE EL MIÉRCOLES.",
     "n": "recordar"
    },
    {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA DÍA CON LO QUE HACEMOS.",
+    "o": {
+     "izquierda": [
+      "LUNES",
+      "SÁBADO",
+      "DÍA DE FERIADO"
+     ],
+     "derecha": [
+      "VAMOS A LA ESCUELA",
+      "DESCANSAMOS EN CASA",
+      "RECORDAMOS UNA FECHA PATRIA"
+     ]
+    },
+    "r": {
+     "pares": {
+      "LUNES": "VAMOS A LA ESCUELA",
+      "SÁBADO": "DESCANSAMOS EN CASA",
+      "DÍA DE FERIADO": "RECORDAMOS UNA FECHA PATRIA"
+     }
+    },
+    "e": "EL CALENDARIO NOS ORGANIZA.",
+    "n": "aplicar"
+   },
+   {
     "t": "multiple_choice",
-    "p": "¿QUÉ DÍA VIENE DESPUÉS DEL VIERNES?",
+    "p": "SI HOY ES DOMINGO, ¿QUÉ DÍA SERÁ MAÑANA?",
     "o": [
-     "SÁBADO",
      "LUNES",
-     "JUEVES"
+     "SÁBADO",
+     "MIÉRCOLES"
     ],
     "r": {
-     "correcta": "SÁBADO"
+     "correcta": "LUNES"
     },
-    "e": "VIERNES, SÁBADO.",
+    "e": "DESPUÉS DEL DOMINGO VUELVE EL LUNES.",
     "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LUCAS ESCRIBIÓ SOBRE LA SEMANA. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "TIENE 7 DÍAS",
+      "EL LUNES HAY ESCUELA",
+      "EL DOMINGO HAY ESCUELA",
+      "EL SÁBADO DESCANSAMOS"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "EL DOMINGO NO HAY ESCUELA.",
+    "n": "error"
    }
   ],
   "3": [
    {
-    "t": "multiple_choice",
-    "p": "EN LA LÍNEA DE TIEMPO, ¿QUÉ VA PRIMERO?",
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ LA LÍNEA DE TIEMPO DE TOMI.",
     "o": [
-     "LO MÁS VIEJO",
-     "LO DE AHORA",
-     "LO QUE QUIERO"
+     "✏️ EMPECÉ PRIMER GRADO",
+     "👶 NACÍ",
+     "🎨 EMPECÉ EL JARDÍN",
+     "🚶 DI MIS PRIMEROS PASOS"
     ],
     "r": {
-     "correcta": "LO MÁS VIEJO"
+     "orden": [
+      "👶 NACÍ",
+      "🚶 DI MIS PRIMEROS PASOS",
+      "🎨 EMPECÉ EL JARDÍN",
+      "✏️ EMPECÉ PRIMER GRADO"
+     ]
     },
-    "e": "DE ANTES A AHORA.",
-    "n": "recordar"
+    "e": "DE LO MÁS VIEJO A LO MÁS NUEVO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿VA EN LA LÍNEA DE TIEMPO?",
+    "o": {
+     "elementos": [
+      "👶 NACÍ",
+      "🚲 APRENDÍ A ANDAR EN BICI",
+      "👶 NACIÓ MI HERMANITO",
+      "🪥 ME LAVÉ LOS DIENTES",
+      "📺 MIRÉ DIBUJITOS",
+      "🧦 ME PUSE MEDIAS"
+     ],
+     "categorias": [
+      "MOMENTO IMPORTANTE",
+      "PASA TODOS LOS DÍAS"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "👶 NACÍ": "MOMENTO IMPORTANTE",
+      "🚲 APRENDÍ A ANDAR EN BICI": "MOMENTO IMPORTANTE",
+      "👶 NACIÓ MI HERMANITO": "MOMENTO IMPORTANTE",
+      "🪥 ME LAVÉ LOS DIENTES": "PASA TODOS LOS DÍAS",
+      "📺 MIRÉ DIBUJITOS": "PASA TODOS LOS DÍAS",
+      "🧦 ME PUSE MEDIAS": "PASA TODOS LOS DÍAS"
+     }
+    },
+    "e": "EN LA LÍNEA VAN LOS MOMENTOS IMPORTANTES.",
+    "n": "analizar"
    },
    {
     "t": "multiple_choice",
-    "p": "TOMI PUSO PRIMER GRADO ANTES QUE NACÍ. ¿QUÉ PASÓ?",
+    "p": "[[comparar]] ¿QUÉ LÍNEA ESTÁ EN ORDEN?",
     "o": [
-     "ESTÁ AL REVÉS",
-     "ESTÁ BIEN",
-     "FALTA EL JARDÍN"
+     "LA DE EMA: NACÍ → JARDÍN → PRIMER GRADO",
+     "LA DE JUAN: JARDÍN → NACÍ → PRIMER GRADO"
     ],
     "r": {
-     "correcta": "ESTÁ AL REVÉS"
+     "correcta": "LA DE EMA: NACÍ → JARDÍN → PRIMER GRADO"
     },
-    "e": "PRIMERO NACÍ.",
+    "e": "PRIMERO LO MÁS VIEJO.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI ARMÓ SU LÍNEA. TOCÁ EL MOMENTO MAL UBICADO.",
+    "o": {
+     "segmentos": [
+      "👶 NACÍ",
+      "✏️ PRIMER GRADO",
+      "🎨 JARDÍN"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "PRIMER GRADO VA AL FINAL.",
     "n": "error"
    }
   ],
   "4": [
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ ES UNA HUELLA DEL PASADO?",
-    "o": [
-     "ALGO QUE CUENTA CÓMO ERA ANTES",
-     "UNA MARCA DE ZAPATILLA",
-     "UN DIBUJO NUEVO"
-    ],
-    "r": {
-     "correcta": "ALGO QUE CUENTA CÓMO ERA ANTES"
+    "t": "classify",
+    "p": "[[esquema]] ¿ES UNA HUELLA DEL PASADO?",
+    "o": {
+     "elementos": [
+      "📷 FOTO DE LA ABUELA DE CHICA",
+      "✉️ CARTA DEL BISABUELO",
+      "📻 RADIO DE HACE MUCHOS AÑOS",
+      "📱 MI CELULAR NUEVO",
+      "🎒 MI MOCHILA DE ESTE AÑO",
+      "👟 MIS ZAPATILLAS NUEVAS"
+     ],
+     "categorias": [
+      "SÍ",
+      "NO"
+     ]
     },
-    "e": "COMO UNA FOTO VIEJA.",
-    "n": "recordar"
+    "r": {
+     "categorias": {
+      "📷 FOTO DE LA ABUELA DE CHICA": "SÍ",
+      "✉️ CARTA DEL BISABUELO": "SÍ",
+      "📻 RADIO DE HACE MUCHOS AÑOS": "SÍ",
+      "📱 MI CELULAR NUEVO": "NO",
+      "🎒 MI MOCHILA DE ESTE AÑO": "NO",
+      "👟 MIS ZAPATILLAS NUEVAS": "NO"
+     }
+    },
+    "e": "LAS HUELLAS SON COSAS DE OTRA ÉPOCA.",
+    "n": "analizar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA HUELLA CON LO QUE NOS CUENTA.",
+    "o": {
+     "izquierda": [
+      "📷 FOTO VIEJA",
+      "🧸 JUGUETE ANTIGUO",
+      "✉️ CARTA"
+     ],
+     "derecha": [
+      "CÓMO SE VESTÍAN",
+      "CON QUÉ JUGABAN",
+      "QUÉ SE CONTABAN"
+     ]
+    },
+    "r": {
+     "pares": {
+      "📷 FOTO VIEJA": "CÓMO SE VESTÍAN",
+      "🧸 JUGUETE ANTIGUO": "CON QUÉ JUGABAN",
+      "✉️ CARTA": "QUÉ SE CONTABAN"
+     }
+    },
+    "e": "CADA HUELLA NOS CUENTA ALGO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] UNÍ LO QUE VEO CON LO QUE DESCUBRO.",
+    "o": {
+     "izquierda": [
+      "LA FOTO ES EN BLANCO Y NEGRO",
+      "HAY UNA CARRETA",
+      "LA ABUELA ES UNA NENA"
+     ],
+     "derecha": [
+      "LA FOTO ES VIEJA",
+      "ASÍ SE VIAJABA ANTES",
+      "ES DE CUANDO ERA CHICA"
+     ]
+    },
+    "r": {
+     "pares": {
+      "LA FOTO ES EN BLANCO Y NEGRO": "LA FOTO ES VIEJA",
+      "HAY UNA CARRETA": "ASÍ SE VIAJABA ANTES",
+      "LA ABUELA ES UNA NENA": "ES DE CUANDO ERA CHICA"
+     }
+    },
+    "e": "MIRANDO CON ATENCIÓN APRENDEMOS DEL PASADO.",
+    "n": "analizar"
    },
    {
     "t": "multiple_choice",
-    "p": "EN UNA FOTO HAY UNA CARRETA. ¿QUÉ NOS DICE?",
+    "p": "¿QUÉ LE PREGUNTAMOS A UNA FOTO VIEJA?",
     "o": [
-     "ES DE HACE MUCHO",
-     "ES DE HOY",
-     "ES DE MAÑANA"
+     "QUIÉNES ESTÁN Y DÓNDE",
+     "CUÁNTO CUESTA",
+     "QUÉ HORA ES AHORA"
     ],
     "r": {
-     "correcta": "ES DE HACE MUCHO"
+     "correcta": "QUIÉNES ESTÁN Y DÓNDE"
     },
-    "e": "ANTES SE VIAJABA EN CARRETA.",
-    "n": "analizar"
+    "e": "PREGUNTAMOS QUIÉNES, DÓNDE Y CÓMO.",
+    "n": "recordar"
    }
   ],
   "5": [
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿QUÉ VIENE DESPUÉS DE HOY?",
+    "p": "[[escape]] ES UNA HOJA QUE MUESTRA LOS DÍAS Y LOS MESES DEL AÑO. ¿QUÉ ES?",
     "o": [
-     "MAÑANA",
-     "AYER",
-     "ANTES"
+     "EL CALENDARIO",
+     "LA LÍNEA DE TIEMPO",
+     "LA FOTO VIEJA"
     ],
     "r": {
-     "correcta": "MAÑANA"
+     "correcta": "EL CALENDARIO"
     },
-    "e": "MAÑANA.",
-    "tiempo": 30,
+    "e": "EL CALENDARIO ORDENA LOS DÍAS.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:6,2,h,4;2,0,h,6;2,4,v,5;0,1,v,6]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) EL DÍA QUE YA PASÓ ⬅️ ___ 2) SIETE DÍAS SEGUIDOS 📅 ___ 3) MOMENTO DEL DÍA PARA DORMIR 🌙 ___ 4) NOS CUENTA CÓMO SE VIVÍA ANTES 🔍 ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "AYER",
+       "ayer"
+      ],
+      [
+       "SEMANA",
+       "semana"
+      ],
+      [
+       "NOCHE",
+       "noche"
+      ],
+      [
+       "HUELLA",
+       "huella"
+      ]
+     ]
+    },
+    "e": "AYER, SEMANA, NOCHE Y HUELLA.",
     "n": "recordar"
    },
    {
     "t": "short_answer",
-    "p": "RELÁMPAGO. ¿CUÁNTOS DÍAS TIENE LA SEMANA?",
+    "p": "[[armar:LUNES:📅]] ES EL PRIMER DÍA DE ESCUELA DE LA SEMANA. ARMÁ SU NOMBRE.",
     "o": {},
     "r": {
      "acepta": [
-      "7",
-      "siete",
-      "SIETE"
+      "LUNES",
+      "lunes",
+      "Lunes",
+      "EL LUNES",
+      "el lunes",
+      "El lunes"
      ]
     },
-    "e": "7.",
-    "tiempo": 30,
-    "n": "recordar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. EL SÁBADO, ¿HAY ESCUELA?",
-    "o": [
-     "NO",
-     "SÍ",
-     "A VECES"
-    ],
-    "r": {
-     "correcta": "NO"
-    },
-    "e": "ES FIN DE SEMANA.",
-    "tiempo": 30,
+    "e": "EL LUNES.",
     "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. UNA FOTO VIEJA ES UNA…",
-    "o": [
-     "HUELLA DEL PASADO",
-     "COSA DEL FUTURO",
-     "RECETA"
-    ],
-    "r": {
-     "correcta": "HUELLA DEL PASADO"
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA PALABRA CON LO QUE ES.",
+    "o": {
+     "izquierda": [
+      "⬅️ AYER",
+      "📅 CALENDARIO",
+      "➡️ LÍNEA DE TIEMPO"
+     ],
+     "derecha": [
+      "EL DÍA QUE YA PASÓ",
+      "HOJA CON LOS DÍAS Y MESES",
+      "HECHOS EN ORDEN"
+     ]
     },
-    "e": "NOS CUENTA EL PASADO.",
-    "tiempo": 30,
+    "r": {
+     "pares": {
+      "⬅️ AYER": "EL DÍA QUE YA PASÓ",
+      "📅 CALENDARIO": "HOJA CON LOS DÍAS Y MESES",
+      "➡️ LÍNEA DE TIEMPO": "HECHOS EN ORDEN"
+     }
+    },
+    "e": "AYER, CALENDARIO Y LÍNEA DE TIEMPO.",
     "n": "recordar"
    }
   ]
@@ -865,91 +1356,72 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "HOY ES…",
+    "p": "«FUI A LA PLAZA». ¿AYER, HOY O MAÑANA?",
     "o": [
-     "AHORA",
-     "LO QUE PASÓ",
-     "LO QUE VIENE"
+     "AYER",
+     "HOY",
+     "MAÑANA"
     ],
     "r": {
-     "correcta": "AHORA"
+     "correcta": "AYER"
     },
-    "e": "HOY ES AHORA.",
-    "n": "recordar"
+    "e": "«FUI» CUENTA LO QUE YA PASÓ.",
+    "n": "aplicar"
    }
   ],
   [
    1,
    {
     "t": "multiple_choice",
-    "p": "TOMI DICE: AYER VOY A IR AL CINE. ¿QUÉ ESTÁ MAL?",
+    "p": "«VOY A IR A UN CUMPLE». ¿AYER, HOY O MAÑANA?",
     "o": [
-     "TIENE QUE DECIR MAÑANA",
-     "NADA",
-     "TIENE QUE DECIR HOY"
+     "MAÑANA",
+     "AYER",
+     "HOY"
     ],
     "r": {
-     "correcta": "TIENE QUE DECIR MAÑANA"
+     "correcta": "MAÑANA"
     },
-    "e": "AYER YA PASÓ.",
-    "n": "error"
+    "e": "«VOY A» ES LO QUE VENDRÁ.",
+    "n": "aplicar"
    }
   ],
   [
    1,
    {
     "t": "ordering",
-    "p": "ORDENÁ EL DÍA.",
+    "p": "ORDENÁ LOS MOMENTOS DEL DÍA.",
     "o": [
-     "NOCHE",
-     "MAÑANA",
-     "TARDE"
+     "🌙 NOCHE",
+     "🌅 MAÑANA",
+     "☀️ TARDE"
     ],
     "r": {
      "orden": [
-      "MAÑANA",
-      "TARDE",
-      "NOCHE"
+      "🌅 MAÑANA",
+      "☀️ TARDE",
+      "🌙 NOCHE"
      ]
     },
-    "e": "MAÑANA, TARDE, NOCHE.",
-    "n": "aplicar"
+    "e": "MAÑANA, TARDE Y NOCHE.",
+    "n": "recordar"
    }
   ],
   [
    2,
    {
     "t": "short_answer",
-    "p": "¿QUÉ DÍA VIENE DESPUÉS DEL LUNES?",
+    "p": "¿CUÁNTOS DÍAS TIENE LA SEMANA? ESCRIBÍ EL NÚMERO.",
     "o": {},
     "r": {
      "acepta": [
-      "MARTES",
-      "martes",
-      "Martes",
-      "EL MARTES",
-      "el martes",
-      "El martes"
+      "7",
+      "SIETE",
+      "siete",
+      "Siete"
      ]
     },
-    "e": "MARTES.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "EL CALENDARIO MUESTRA…",
-    "o": [
-     "DÍAS Y MESES",
-     "ANIMALES",
-     "COMIDAS"
-    ],
-    "r": {
-     "correcta": "DÍAS Y MESES"
-    },
-    "e": "DÍAS Y MESES.",
+    "e": "TIENE 7 DÍAS.",
     "n": "recordar"
    }
   ],
@@ -957,16 +1429,32 @@
    2,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ DÍAS NO HAY ESCUELA?",
+    "p": "EL SÁBADO, ¿HAY ESCUELA?",
     "o": [
-     "SÁBADO Y DOMINGO",
-     "LUNES Y MARTES",
-     "MIÉRCOLES"
+     "NO",
+     "SÍ"
     ],
     "r": {
-     "correcta": "SÁBADO Y DOMINGO"
+     "correcta": "NO"
     },
-    "e": "FIN DE SEMANA.",
+    "e": "EL SÁBADO DESCANSAMOS.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "SI HOY ES VIERNES, ¿QUÉ DÍA SERÁ MAÑANA?",
+    "o": [
+     "SÁBADO",
+     "JUEVES",
+     "LUNES"
+    ],
+    "r": {
+     "correcta": "SÁBADO"
+    },
+    "e": "DESPUÉS DEL VIERNES VIENE EL SÁBADO.",
     "n": "aplicar"
    }
   ],
@@ -974,16 +1462,16 @@
    3,
    {
     "t": "multiple_choice",
-    "p": "EN LA LÍNEA DE TIEMPO, LO DE AHORA VA…",
+    "p": "¿QUÉ ES UNA LÍNEA DE TIEMPO?",
     "o": [
-     "AL FINAL",
-     "AL PRINCIPIO",
-     "EN NINGÚN LADO"
+     "UNA LÍNEA CON LOS HECHOS EN ORDEN",
+     "UNA REGLA",
+     "UN CALENDARIO DE PARED"
     ],
     "r": {
-     "correcta": "AL FINAL"
+     "correcta": "UNA LÍNEA CON LOS HECHOS EN ORDEN"
     },
-    "e": "A LA DERECHA.",
+    "e": "ORDENA LOS HECHOS.",
     "n": "recordar"
    }
   ],
@@ -991,113 +1479,121 @@
    3,
    {
     "t": "ordering",
-    "p": "ORDENÁ LA LÍNEA DE SOFI.",
+    "p": "ORDENÁ LA LÍNEA DE TOMI.",
+    "o": [
+     "✏️ PRIMER GRADO",
+     "👶 NACÍ",
+     "🎨 JARDÍN"
+    ],
+    "r": {
+     "orden": [
+      "👶 NACÍ",
+      "🎨 JARDÍN",
+      "✏️ PRIMER GRADO"
+     ]
+    },
+    "e": "NACÍ, JARDÍN Y PRIMER GRADO.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "LÍNEA DE TOMI: NACÍ → PRIMER GRADO → JARDÍN. ¿QUÉ ESTÁ MAL UBICADO?",
     "o": [
      "PRIMER GRADO",
      "NACÍ",
-     "JARDÍN"
+     "NADA"
     ],
     "r": {
-     "orden": [
-      "NACÍ",
-      "JARDÍN",
-      "PRIMER GRADO"
-     ]
+     "correcta": "PRIMER GRADO"
     },
-    "e": "DE ANTES A AHORA.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "¿QUIÉN TE AYUDA A SABER CUÁNDO CAMINASTE?",
-    "o": [
-     "MI FAMILIA",
-     "UN DESCONOCIDO",
-     "NADIE"
-    ],
-    "r": {
-     "correcta": "MI FAMILIA"
-    },
-    "e": "ELLOS RECUERDAN.",
-    "n": "analizar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "multiple_choice",
-    "p": "¿CUÁL ES UNA HUELLA DEL PASADO?",
-    "o": [
-     "UNA FOTO VIEJA",
-     "UN CELULAR NUEVO",
-     "UNA TELE NUEVA"
-    ],
-    "r": {
-     "correcta": "UNA FOTO VIEJA"
-    },
-    "e": "CUENTA CÓMO ERA ANTES.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "multiple_choice",
-    "p": "UNA FOTO EN BLANCO Y NEGRO PROBABLEMENTE ES…",
-    "o": [
-     "DE HACE MUCHO",
-     "DE HOY",
-     "DE MAÑANA"
-    ],
-    "r": {
-     "correcta": "DE HACE MUCHO"
-    },
-    "e": "ANTES ERAN ASÍ.",
-    "n": "analizar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "multiple_choice",
-    "p": "SOFI AGARRA LAS FOTOS VIEJAS SIN PERMISO. ¿QUÉ CONVIENE?",
-    "o": [
-     "PEDIR PERMISO",
-     "ESCONDERLAS",
-     "RECORTARLAS"
-    ],
-    "r": {
-     "correcta": "PEDIR PERMISO"
-    },
-    "e": "SON DE LA FAMILIA.",
+    "e": "PRIMER GRADO VA AL FINAL.",
     "n": "error"
    }
   ],
   [
    4,
    {
-    "t": "short_answer",
-    "p": "¿CÓMO SE LLAMA ALGO QUE NOS CUENTA CÓMO ERA ANTES?",
-    "o": {},
+    "t": "multiple_choice",
+    "p": "¿QUÉ ES UNA HUELLA DEL PASADO?",
+    "o": [
+     "ALGO VIEJO QUE CUENTA CÓMO SE VIVÍA",
+     "UNA PISADA QUE QUEDÓ EN EL BARRO",
+     "UN JUGUETE QUE COMPRÉ AYER"
+    ],
     "r": {
-     "acepta": [
-      "HUELLA DEL PASADO",
-      "huella del pasado",
-      "Huella del pasado",
-      "UNA HUELLA DEL PASADO",
-      "una huella del pasado",
-      "Una huella del pasado",
-      "HUELLA",
-      "huella",
-      "Huella"
-     ]
+     "correcta": "ALGO VIEJO QUE CUENTA CÓMO SE VIVÍA"
     },
-    "e": "HUELLA DEL PASADO.",
+    "e": "LAS HUELLAS NOS CUENTAN EL PASADO.",
     "n": "recordar"
    }
+  ],
+  [
+   4,
+   {
+    "t": "classify",
+    "p": "¿ES UNA HUELLA DEL PASADO?",
+    "o": {
+     "elementos": [
+      "📷 FOTO VIEJA",
+      "✉️ CARTA DEL BISABUELO",
+      "📱 CELULAR NUEVO",
+      "🎒 MOCHILA DE ESTE AÑO"
+     ],
+     "categorias": [
+      "SÍ",
+      "NO"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "📷 FOTO VIEJA": "SÍ",
+      "✉️ CARTA DEL BISABUELO": "SÍ",
+      "📱 CELULAR NUEVO": "NO",
+      "🎒 MOCHILA DE ESTE AÑO": "NO"
+     }
+    },
+    "e": "LA FOTO Y LA CARTA SON DE ANTES.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "UNA FOTO ES EN BLANCO Y NEGRO Y TIENE UNA CARRETA. ¿ES VIEJA O NUEVA?",
+    "o": [
+     "VIEJA",
+     "NUEVA"
+    ],
+    "r": {
+     "correcta": "VIEJA"
+    },
+    "e": "EL BLANCO Y NEGRO Y LA CARRETA SON DE ANTES.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ: EN LA FOTO VIEJA ESTÁ LA ___ DE CHICA.",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "ABUELA",
+       "abuela",
+       "Abuela"
+      ]
+     ]
+    },
+    "e": "LA ABUELA DE CHICA.",
+    "n": "aplicar"
+   }
   ]
- ]
+ ],
+ "actualizar_preguntas": true
 }
