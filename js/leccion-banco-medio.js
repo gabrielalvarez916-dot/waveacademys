@@ -2104,6 +2104,97 @@
     elegir(el, api, function () { var t = TURN[N.rot(TURN.length, u)]; return { cons: t[0] + ' ' + t[3].replace(/ (DE DÍA|TODA LA NOCHE|MIENTRAS DORMIMOS|DE MADRUGADA PARA EL DESAYUNO)$/, '') + '. ¿EN QUÉ TURNO TRABAJA?', html: '<div class="md-emo">' + t[1] + '</div>', ops: ['☀️ DE DÍA', '🌙 DE NOCHE'], ok: t[2] === 'DÍA' ? '☀️ DE DÍA' : '🌙 DE NOCHE', ayuda: 'PENSÁ: ¿LO VEMOS TRABAJAR CUANDO ESTAMOS DESPIERTOS O MIENTRAS DORMIMOS?', bien: '¡SÍ! ' + t[3] + '.' }; });
   } };
 
+  // ============ CÓMO VIVÍAN ANTES (Sociales 1, misión 8): la entrevista, lo que contó la abuela, el teléfono, el antiguo Egipto, Egipto y hoy, cambio y permanencia, cómo viajamos ============
+  var ENTR = [['📝', 'PREPARO LAS PREGUNTAS', '«¿A QUÉ JUGABAS?» · «¿CÓMO IBAS A LA ESCUELA?»'], ['🗣️', 'PREGUNTO CON RESPETO', '«ABUELA, ¿TE PUEDO HACER UNAS PREGUNTAS?»'], ['👂', 'ESCUCHO CON ATENCIÓN', 'NO LA INTERRUMPO MIENTRAS CUENTA'], ['✏️', 'ANOTO LAS RESPUESTAS', '«JUGABA A LA RAYUELA EN LA VEREDA»'], ['🙏', 'LE DOY LAS GRACIAS', '«¡GRACIAS POR CONTARME!»']];
+  M.entrevista = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">👧👵</div>', txt: 'UNA <b>ENTREVISTA</b> ES UNA CHARLA EN LA QUE LE HACEMOS PREGUNTAS A ALGUIEN PARA APRENDER DE LO QUE SABE. SOFI VA A ENTREVISTAR A SU ABUELA.' }];
+      ENTR.forEach(function (q, k) { P.push({ vis: fila(ENTR.slice(0, k + 1).map(function (x, j) { return ficha(x[0], String(j + 1), j === k ? 'on' : ''); }).join('')) + card(q[0] + ' ' + q[2]), txt: (k + 1) + '. <b>' + q[1] + '</b>.' }); });
+      return P; });
+  } };
+  M.entrevista_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    ordenar(el, api, function () { var i = Math.random() < .5 ? 0 : 1; return { cons: 'ORDENÁ LOS PASOS DE LA ENTREVISTA: TOCÁ DESDE EL PRIMERO.', html: '<div class="md-emo">👧🎤👵</div>', items: ENTR.slice(i, i + 4).map(function (x) { return x[0] + ' ' + x[1]; }), bien: '¡MUY BIEN! ASÍ SE HACE UNA ENTREVISTA.' }; });
+  } };
+
+  // lo que contó la abuela
+  var ABU = [['¿A QUÉ JUGABAS?', 'JUGABA A LA RAYUELA Y A LA PAYANA EN LA VEREDA', 'A LA RAYUELA Y A LA PAYANA', ['A LOS VIDEOJUEGOS', 'CON LA TABLET']], ['¿CÓMO IBAS A LA ESCUELA?', 'IBA CAMINANDO CON MIS HERMANOS, CON GUARDAPOLVO BLANCO', 'CAMINANDO CON SUS HERMANOS', ['EN AVIÓN', 'EN SUBTE']], ['¿HABÍA TELE?', 'NO HABÍA TELE: ESCUCHÁBAMOS LA RADIO TODOS JUNTOS', 'NO, ESCUCHABAN LA RADIO', ['SÍ, MIRABA DIBUJITOS EN EL CELULAR', 'SÍ, TENÍA UNA COMPUTADORA']], ['¿CÓMO HABLABAS CON TU FAMILIA LEJANA?', 'LES ESCRIBÍA CARTAS EN PAPEL Y TARDABAN MUCHOS DÍAS', 'CON CARTAS EN PAPEL', ['POR VIDEOLLAMADA', 'CON MENSAJES DE CELULAR']]];
+  M.abuela_cuenta = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">👵📖</div>', txt: 'ESTO ES LO QUE ANOTÓ SOFI EN LA ENTREVISTA. LO LEEMOS JUNTOS.' }];
+      ABU.forEach(function (q, k) { P.push({ vis: card('👧 ' + q[0]) + card('👵 «' + q[1] + '»'), txt: 'SOFI PREGUNTÓ: ' + q[0] + ' Y LA ABUELA CONTÓ: ' + q[1] + '.' }); });
+      P.push({ vis: card('⏳ ASÍ CONOCEMOS CÓMO SE VIVÍA ANTES'), txt: 'GRACIAS A LA ENTREVISTA SABEMOS CÓMO VIVÍAN LOS CHICOS CUANDO LA ABUELA ERA CHICA.' });
+      return P; });
+  } };
+  M.abuela_cuenta_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = ABU[N.rot(ABU.length, u)]; return { cons: 'LA ABUELA CONTÓ: «' + q[1] + '». ' + q[0].replace('JUGABAS', 'JUGABA').replace('IBAS', 'IBA').replace('HABLABAS', 'HABLABA').replace('TU FAMILIA', 'SU FAMILIA').replace('¿HABÍA TELE?', '¿TENÍA TELE?'), html: '<div class="md-emo">👵</div>', ops: mezclar([q[2]].concat(q[3])), ok: q[2], ayuda: 'VOLVÉ A LEER LO QUE CONTÓ LA ABUELA.', bien: '¡SÍ! LO DIJO LA ABUELA.' }; });
+  } };
+
+  // el teléfono a lo largo del tiempo
+  var TEL = [['☎️', 'TELÉFONO DE DISCO', 'TENÍA CABLE Y SE QUEDABA EN UN LUGAR DE LA CASA', 'HACE MUCHOS AÑOS'], ['📞', 'TELÉFONO INALÁMBRICO', 'SE PODÍA LLEVAR A OTRA PIEZA, PERO NO FUERA DE CASA', 'DESPUÉS'], ['📟', 'CELULAR CON TECLAS', 'SE LLEVABA EN EL BOLSILLO Y MANDABA MENSAJES', 'MÁS TARDE'], ['📱', 'CELULAR CON PANTALLA', 'LLAMA, MANDA MENSAJES, SACA FOTOS Y HACE VIDEOLLAMADAS', 'AHORA']];
+  M.telefono = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = TEL.map(function (q, k) { return { vis: '<div class="md-crece">' + TEL.slice(0, k + 1).map(function (x, j) { return '<span class="' + (j === k ? 'on' : '') + '">' + x[0] + '<b>' + x[3] + '</b></span>'; }).join('<i>➜</i>') + '</div>' + card(q[0] + ' ' + q[1]), txt: q[3] + ': EL <b>' + q[1] + '</b>. ' + q[2] + '.' }; });
+      P.push({ vis: card('🔄 EL TELÉFONO CAMBIÓ, PERO SIGUE SIRVIENDO PARA HABLAR CON OTROS'), txt: 'UN <b>CAMBIO</b> ES ALGO QUE ANTES ERA DE UNA FORMA Y AHORA ES DE OTRA. EL TELÉFONO CAMBIÓ MUCHO.' }); return P; });
+  } };
+  M.telefono_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    ordenar(el, api, function () { return { cons: 'ORDENÁ LOS TELÉFONOS: DESDE EL MÁS ANTIGUO HASTA EL DE AHORA.', items: TEL.map(function (x) { return x[0] + ' ' + x[1]; }), bien: '¡MUY BIEN! DEL TELÉFONO DE DISCO AL CELULAR.' }; });
+  } };
+
+  // el antiguo Egipto
+  var EGI = [['🏞️', 'EL RÍO NILO', 'VIVÍAN JUNTO AL RÍO NILO: SU AGUA LES SERVÍA PARA TOMAR Y PARA SEMBRAR'], ['🧱', 'CASAS DE ADOBE', 'SUS CASAS ERAN DE ADOBE: BARRO Y PAJA SECADOS AL SOL'], ['🍞', 'PAN Y PESCADO', 'COMÍAN PAN, PESCADO DEL RÍO, FRUTAS Y VERDURAS'], ['🧸', 'MUÑECAS Y PELOTAS', 'LOS CHICOS JUGABAN CON MUÑECAS, PELOTAS Y TROMPOS'], ['📜', 'PAPIRO', 'ESCRIBÍAN CON DIBUJITOS LLAMADOS JEROGLÍFICOS EN UN PAPEL HECHO CON UNA PLANTA: EL PAPIRO']];
+  function nilo(k) { var s = rc(0, 0, 400, 200, '#FFE0B2') + '<path d="M0,150 Q120,120 200,150 T400,140 L400,175 Q300,180 200,175 T0,180 Z" fill="#4FC3F7"/>' + tx(300, 168, 'RÍO NILO', { s: 11, w: 900, c: '#01579B' }) + em(350, 40, '☀️', 32) + '<polygon points="40,110 90,40 140,110" fill="#FFCC80" stroke="#E65100" stroke-width="2"/>';
+    if (k >= 1) s += rc(180, 80, 70, 45, '#D7B98E', C.osc, 2) + rc(205, 100, 18, 25, '#6D4C41');
+    if (k >= 2) s += em(290, 105, '🍞', 24) + em(150, 160, '🐟', 20);
+    if (k >= 3) s += em(270, 70, '🧸', 22);
+    if (k >= 4) s += em(330, 100, '📜', 26);
+    return S(400, 200, s); }
+  M.egipto = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: nilo(-1), txt: 'HACE MILES Y MILES DE AÑOS, EN EGIPTO, VIVÍA UN PUEBLO MUY ANTIGUO: <b>EL ANTIGUO EGIPTO</b>.' }];
+      EGI.forEach(function (q, k) { P.push({ vis: nilo(k) + card(q[0] + ' ' + q[1]), txt: q[2] + '.' }); });
+      return P; });
+  } };
+  var EGQ = [['¿JUNTO A QUÉ RÍO VIVÍAN?', 'EL NILO', ['EL PARANÁ', 'EL MAR']], ['¿DE QUÉ ERAN SUS CASAS?', 'DE ADOBE', ['DE LADRILLOS Y CEMENTO', 'DE VIDRIO']], ['¿QUÉ COMÍAN?', 'PAN Y PESCADO', ['HAMBURGUESAS', 'PIZZA CONGELADA']], ['¿CON QUÉ JUGABAN LOS CHICOS?', 'CON MUÑECAS Y PELOTAS', ['CON VIDEOJUEGOS', 'CON LA TABLET']], ['¿EN QUÉ ESCRIBÍAN?', 'EN PAPIRO', ['EN LA COMPUTADORA', 'EN EL CELULAR']]];
+  M.egipto_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = EGQ[N.rot(EGQ.length, u)]; return { cons: 'EN EL ANTIGUO EGIPTO, ' + q[0], html: nilo(4), ops: mezclar([q[1]].concat(q[2])), ok: q[1], ayuda: 'ACORDATE: HACE MILES DE AÑOS NO HABÍA APARATOS NI COMPUTADORAS.', bien: '¡SÍ! ' + q[1] + '.' }; });
+  } };
+
+  // Egipto y hoy: comparar
+  var EGH = [['ESCRIBIR', '📜 EN PAPIRO', '📒 EN CUADERNO O COMPUTADORA'], ['VIVIR', '🧱 CASAS DE ADOBE', '🏠 CASAS DE LADRILLO Y EDIFICIOS'], ['JUGAR', '🧸 MUÑECAS Y PELOTAS', '⚽ PELOTAS, MUÑECAS Y VIDEOJUEGOS'], ['COMER', '🍞 PAN Y PESCADO', '🍞 PAN, PESCADO Y MUCHO MÁS'], ['ILUMINAR', '🪔 LÁMPARAS DE ACEITE', '💡 LUZ ELÉCTRICA']];
+  var EGC = [['📜 ESCRIBÍAN EN PAPIRO', 0], ['🪔 LÁMPARAS DE ACEITE', 0], ['🐫 VIAJABAN EN CAMELLO', 0], ['💻 COMPUTADORA', 2], ['💡 LUZ ELÉCTRICA', 2], ['🚗 AUTOS', 2], ['⚽ LOS CHICOS JUEGAN A LA PELOTA', 1], ['👨‍👩‍👧 VIVEN EN FAMILIA', 1], ['🍞 COMEN PAN', 1]];
+  M.egipto_hoy = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var tab = function (n) { return '<table class="md-rep"><tr><th></th><th>🏺 EGIPTO</th><th>📅 HOY</th></tr>' + EGH.slice(0, n).map(function (r) { return '<tr><td>' + r[0] + '</td><td>' + r[1] + '</td><td>' + r[2] + '</td></tr>'; }).join('') + '</table>'; };
+      var P = [{ vis: tab(0), txt: 'VAMOS A <b>COMPARAR</b> CÓMO VIVÍAN EN EL ANTIGUO EGIPTO Y CÓMO VIVIMOS HOY.' }];
+      EGH.forEach(function (r, k) { P.push({ vis: tab(k + 1), txt: 'PARA ' + r[0] + ': EN EGIPTO ' + r[1].replace(/^\S+ /, '') + '; HOY ' + r[2].replace(/^\S+ /, '') + '.' }); });
+      P.push({ vis: tab(EGH.length) + card('🤝 SE PARECEN: LOS CHICOS JUGABAN Y LAS FAMILIAS COMÍAN JUNTAS'), txt: 'MUCHAS COSAS CAMBIARON, PERO OTRAS SE PARECEN: LOS CHICOS DE EGIPTO TAMBIÉN JUGABAN A LA PELOTA.' });
+      return P; });
+  } };
+  M.egipto_hoy_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = [0, 1, 2].map(function (c) { return mezclar(EGC.filter(function (x) { return x[1] === c; })).slice(0, 2); }).reduce(function (a, b) { return a.concat(b); }, []);
+      return { tit: '¿EGIPTO, HOY O EN LOS DOS?', cajas: ['📜 EGIPTO', '🤝 EN LOS DOS', '📅 HOY'], items: mezclar(it).map(function (x, i) { return { v: 'e' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+
+  // cambio y permanencia
+  var CPER = [['📞 EL TELÉFONO', 0, 'ANTES TENÍA CABLE; AHORA ES UN CELULAR'], ['💡 LA LUZ', 0, 'ANTES VELAS; AHORA LUZ ELÉCTRICA'], ['🚗 LA FORMA DE VIAJAR', 0, 'ANTES CARRETAS; AHORA AUTOS Y AVIONES'], ['✉️ LAS CARTAS', 0, 'ANTES EN PAPEL; AHORA MENSAJES'], ['👨‍👩‍👧 LAS FAMILIAS', 1, 'SIEMPRE HUBO FAMILIAS QUE SE CUIDAN'], ['⚽ JUGAR CON AMIGOS', 1, 'LOS CHICOS SIEMPRE JUGARON'], ['🍞 COMER PAN', 1, 'EL PAN SE COME DESDE HACE MILES DE AÑOS'], ['🎂 FESTEJAR CUMPLEAÑOS', 1, 'SIEMPRE NOS JUNTAMOS A FESTEJAR']];
+  M.cambio_perm = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var dos = function (a, b) { return '<div class="md-2esc"><div class="campo"><h4>🔄 CAMBIÓ</h4>' + CPER.filter(function (x) { return !x[1]; }).slice(0, a).map(function (x) { var e = x[0].split(' '); return ficha(e[0], e.slice(1).join(' ')); }).join('') + '</div><div class="ciudad"><h4>🟰 SIGUE IGUAL</h4>' + CPER.filter(function (x) { return x[1]; }).slice(0, b).map(function (x) { var e = x[0].split(' '); return ficha(e[0], e.slice(1).join(' ')); }).join('') + '</div></div>'; };
+      return [{ vis: dos(0, 0), txt: 'CON EL TIEMPO, ALGUNAS COSAS <b>CAMBIAN</b> Y OTRAS <b>SIGUEN IGUAL</b>: ESO ES CAMBIO Y PERMANENCIA.' },
+        { vis: dos(2, 0), txt: 'CAMBIARON EL TELÉFONO (' + CPER[0][2] + ') Y LA LUZ (' + CPER[1][2] + ').' },
+        { vis: dos(4, 0), txt: 'TAMBIÉN CAMBIÓ LA FORMA DE VIAJAR Y DE ESCRIBIRNOS.' },
+        { vis: dos(4, 2), txt: 'PERO HAY COSAS QUE <b>SIGUEN IGUAL</b>: SIEMPRE HUBO FAMILIAS Y LOS CHICOS SIEMPRE JUGARON CON AMIGOS.' },
+        { vis: dos(4, 4), txt: 'TAMBIÉN SIGUE IGUAL QUE COMEMOS PAN Y FESTEJAMOS LOS CUMPLEAÑOS.' }]; });
+  } };
+  M.cambio_perm_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(CPER.filter(function (x) { return !x[1]; })).slice(0, 3).concat(mezclar(CPER.filter(function (x) { return x[1]; })).slice(0, 3)); return { tit: '¿CAMBIÓ O SIGUE IGUAL?', cajas: ['🔄 CAMBIÓ', '🟰 SIGUE IGUAL'], items: mezclar(it).map(function (x, i) { return { v: 'c' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+
+  // cómo viajamos a lo largo del tiempo
+  var VIAJ = [['🐎', 'A CABALLO Y EN CARRETA', 'HACE MUCHÍSIMOS AÑOS', 'UN VIAJE LARGO DURABA SEMANAS'], ['🚂', 'EN TREN A VAPOR', 'DESPUÉS', 'EL TREN HIZO LOS VIAJES MÁS CORTOS'], ['🚗', 'EN AUTO Y COLECTIVO', 'MÁS TARDE', 'CADA FAMILIA PUDO VIAJAR CON MÁS LIBERTAD'], ['✈️', 'EN AVIÓN', 'AHORA', 'EN POCAS HORAS CRUZAMOS EL PAÍS']];
+  M.viajar_tiempo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = VIAJ.map(function (q, k) { return { vis: '<div class="md-crece">' + VIAJ.slice(0, k + 1).map(function (x, j) { return '<span class="' + (j === k ? 'on' : '') + '">' + x[0] + '<b>' + x[2] + '</b></span>'; }).join('<i>➜</i>') + '</div>' + card(q[0] + ' ' + q[1]), txt: q[2] + ' SE VIAJABA <b>' + q[1] + '</b>: ' + q[3] + '.' }; });
+      P[P.length - 1].txt = 'AHORA TAMBIÉN VIAJAMOS <b>EN AVIÓN</b>: EN POCAS HORAS CRUZAMOS EL PAÍS.';
+      P.push({ vis: card('🔄 CAMBIÓ CÓMO VIAJAMOS · 🟰 SIGUE IGUAL QUE QUEREMOS VISITAR A LA FAMILIA'), txt: 'LA FORMA DE VIAJAR <b>CAMBIÓ</b>, PERO LAS GANAS DE VISITAR A LA FAMILIA <b>SIGUEN IGUAL</b>.' }); return P; });
+  } };
+  M.viajar_tiempo_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    ordenar(el, api, function () { return { cons: 'ORDENÁ CÓMO SE VIAJABA: DESDE HACE MUCHÍSIMOS AÑOS HASTA AHORA.', items: VIAJ.map(function (x) { return x[0] + ' ' + x[1]; }), bien: '¡MUY BIEN! DE LA CARRETA AL AVIÓN.' }; });
+  } };
+
   var DIAS = ['LUNES', 'MARTES', 'MIÉRCOLES', 'JUEVES', 'VIERNES', 'SÁBADO', 'DOMINGO'];
   var MOM = [['🌅', 'MAÑANA', 'ME LEVANTO, DESAYUNO Y VOY A LA ESCUELA'], ['☀️', 'TARDE', 'ALMUERZO, JUEGO Y HAGO LA TAREA'], ['🌙', 'NOCHE', 'CENO, ME BAÑO Y ME VOY A DORMIR']];
   M.tiempo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {

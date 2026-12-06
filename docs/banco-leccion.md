@@ -354,6 +354,13 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Sociales | `emergencia` / `emergencia_x` | Qué hacer si hay humo y números de emergencia (100, 107, 911). Práctica: ordenar los pasos. |
 | Sociales | `trab_servicios` / `trab_servicios_x` | Problema en casa y quién lo arregla (electricista, gasista, plomero, recolectora, cartero). Práctica: a quién llamamos. |
 | Sociales | `turnos` / `turnos_x` | Turno de día o de noche de cada trabajo. Práctica: en qué turno trabaja. |
+| Sociales | `entrevista` / `entrevista_x` | Pasos de la entrevista a la abuela: preparar, preguntar, escuchar, anotar y agradecer. Práctica: ordenar los pasos. |
+| Sociales | `abuela_cuenta` / `abuela_cuenta_x` | Preguntas y respuestas de la abuela sobre cómo vivía. Práctica: comprensión de lo que contó. |
+| Sociales | `telefono` / `telefono_x` | Del teléfono de disco al celular. Práctica: ordenar del más antiguo al actual. |
+| Sociales | `egipto` / `egipto_x` | El antiguo Egipto junto al Nilo: adobe, pan y pescado, juegos y papiro. Práctica: preguntas sobre su vida. |
+| Sociales | `egipto_hoy` / `egipto_hoy_x` | Tabla Egipto / hoy. Práctica: clasificar Egipto, en los dos u hoy. |
+| Sociales | `cambio_perm` / `cambio_perm_x` | Cambio y permanencia: lo que cambió y lo que sigue igual. Práctica: clasificar. |
+| Sociales | `viajar_tiempo` / `viajar_tiempo_x` | Caballo, tren, auto y avión a lo largo del tiempo. Práctica: ordenar. |
 | Inglés | `vocab` / `vocab_x` | `tema`: numbers, colours, family, body, animals, food, clothes, house, weather, feelings, places, jobs; práctica `modo`: escuchar, leer. Con audio 🔊 |
 | Inglés | `rutina` / `rutina_x` | daily routine con reloj (o'clock) |
 | Inglés | `frase_en` / `frase_en_x` | quién + qué hace + el resto |
