@@ -134,9 +134,10 @@
     }
    ],
    "carpeta": [
-    "¿Cuál es mayor: 645 o 654?",
-    "¿Cuál es mayor: 820 o 802?",
-    "¿Cuál es menor: 299 o 300?"
+    "¿CUÁL ES MAYOR: 645 O 654? ESCRIBILO CON EL SIGNO > O <.",
+    "¿CUÁL ES MAYOR: 820 O 802?",
+    "¿CUÁL ES MENOR: 299 O 300? EXPLICÁ CÓMO TE DISTE CUENTA.",
+    "TOMI DICE: «498 ES MAYOR QUE 501 PORQUE TIENE UN 9». ¿TIENE RAZÓN? ¿POR QUÉ?"
    ],
    "respuestas_carpeta": [
     [
@@ -147,21 +148,26 @@
     ],
     [
      "299"
+    ],
+    [
+     "NO, 501"
     ]
    ],
    "soluciones": {
     "incompleto": "Empatan. 730. 730.",
     "solo": "300: tiene 3 centenas y 299 tiene 2.",
     "carpeta": [
-     "654: tiene más decenas.",
-     "820: tiene más decenas.",
-     "299."
+     "654 > 645: EMPATAN EN CENTENAS Y 5 DECENAS ES MÁS QUE 4.",
+     "820: EMPATAN EN CENTENAS Y 2 DECENAS ES MÁS QUE 0.",
+     "299 ES MENOR: TIENE 2 CENTENAS Y 300 TIENE 3.",
+     "NO. PRIMERO SE MIRAN LAS CENTENAS: 501 TIENE 5 Y 498 TIENE 4. 501 ES MAYOR."
     ]
    },
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
-    "aplicar"
+    "analizar",
+    "error"
    ],
    "leccion": {
     "temas": [
@@ -170,15 +176,14 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "COMPARAR",
-        "texto": "PARA COMPARAR, MIRÁ PRIMERO LAS <b>CENTENAS</b>: GANA EL QUE TIENE MÁS."
+        "texto": "PARA SABER CUÁL DE DOS NÚMEROS ES MAYOR, MIRAMOS PRIMERO CUÁNTAS CENTENAS TIENE CADA UNO."
        },
        {
         "tipo": "lista",
         "items": [
-         "412 ES MAYOR QUE 398.",
-         "4 CENTENAS SON MÁS QUE 3.",
-         "SI LAS CENTENAS SON IGUALES, MIRÁ LAS <b>DECENAS</b>; SI TAMBIÉN EMPATAN, LAS UNIDADES."
+         "GANA EL QUE TIENE MÁS CAJAS DE 100.",
+         "NO IMPORTA SI EL OTRO TIENE MÁS SUELTOS.",
+         "521 ES MAYOR QUE 489 PORQUE 5 CENTENAS ES MÁS QUE 4."
         ]
        }
       ],
@@ -194,18 +199,48 @@
         "modo": "comparar3"
        }
       }
+     },
+     {
+      "titulo": "SI EMPATAN",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CUANDO LAS CENTENAS SON IGUALES, COMPARAMOS LAS DECENAS; Y SI TAMBIÉN EMPATAN, LAS UNIDADES."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "PONEMOS UN NÚMERO ABAJO DEL OTRO.",
+         "VAMOS COLUMNA POR COLUMNA, DE IZQUIERDA A DERECHA.",
+         "EL SIGNO > SE ABRE HACIA EL MAYOR."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "comparar_cifras",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "comparar_cifras_x",
+       "p": {}
+      }
      }
     ],
     "recuerda": [
      {
-      "concepto": "PRIMERO LAS CENTENAS",
-      "definicion": "EL QUE TIENE MÁS CENTENAS ES EL MAYOR.",
-      "ejemplo": "700 ES MAYOR QUE 699"
+      "concepto": "COMPARAR",
+      "definicion": "ES DESCUBRIR CUÁL DE DOS NÚMEROS ES MAYOR O MENOR.",
+      "ejemplo": "521 ES MAYOR QUE 489."
      },
      {
-      "concepto": "SI EMPATAN",
-      "definicion": "MIRAMOS LAS DECENAS Y DESPUÉS LAS UNIDADES.",
-      "ejemplo": "372 ES MAYOR QUE 356"
+      "concepto": "EL ORDEN",
+      "definicion": "MIRAMOS CENTENAS, DESPUÉS DECENAS Y AL FINAL UNIDADES.",
+      "ejemplo": "367 Y 381: EMPATAN EN 3, GANA 8 DECENAS."
+     },
+     {
+      "concepto": "LOS SIGNOS",
+      "definicion": "> QUIERE DECIR «MAYOR QUE» Y < QUIERE DECIR «MENOR QUE».",
+      "ejemplo": "830 > 803 · 591 < 619."
      }
     ]
    }
@@ -338,34 +373,40 @@
     }
    ],
    "carpeta": [
-    "Tres camiones llevan 370, 307 y 703 cajas. De menor a mayor, ¿qué camión va primero?",
-    "De menor a mayor, ¿qué camión va último?",
-    "De mayor a menor, ¿qué número va primero: 315, 531 o 153?"
+    "TRES CAMIONES LLEVAN 370, 307 Y 703 CAJAS 🚚. ORDENALOS DE MENOR A MAYOR.",
+    "DE MENOR A MAYOR, ¿QUÉ CAMIÓN VA ÚLTIMO: EL DE 370, EL DE 307 O EL DE 703?",
+    "ORDENÁ DE MAYOR A MENOR: 315, 531, 153. ¿QUÉ NÚMERO VA PRIMERO Y POR QUÉ?",
+    "SOFI ORDENÓ DE MENOR A MAYOR: 245, 254, 225. DICE QUE ESTÁ BIEN. ¿TIENE RAZÓN? ¿CÓMO QUEDA?"
    ],
    "respuestas_carpeta": [
     [
-     "307"
+     "307, 370, 703"
     ],
     [
      "703"
     ],
     [
      "531"
+    ],
+    [
+     "NO, 225, 245, 254"
     ]
    ],
    "soluciones": {
     "incompleto": "128. 281. 821.",
     "solo": "531, 315, 153.",
     "carpeta": [
-     "307.",
-     "703.",
-     "531."
+     "307, 370, 703.",
+     "EL DE 703, PORQUE ES EL MAYOR.",
+     "531, 315, 153. VA PRIMERO 531 PORQUE TIENE MÁS CENTENAS.",
+     "NO. EL 225 ES EL MENOR: 225, 245, 254."
     ]
    },
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
-    "aplicar"
+    "analizar",
+    "error"
    ],
    "leccion": {
     "temas": [
@@ -374,14 +415,14 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "ORDENAR",
-        "texto": "PARA ORDENAR <b>DE MENOR A MAYOR</b>, BUSCÁ EL MÁS CHICO Y SEGUÍ."
+        "texto": "ORDENAR DE MENOR A MAYOR ES PONER LOS NÚMEROS DEL MÁS CHICO AL MÁS GRANDE."
        },
        {
         "tipo": "lista",
         "items": [
-         "406, 460, 640.",
-         "MIRÁ PRIMERO LAS CENTENAS."
+         "BUSCAMOS EL QUE TIENE MENOS CENTENAS.",
+         "SI DOS EMPATAN, MIRAMOS LAS DECENAS.",
+         "EL MÁS GRANDE VA AL FINAL."
         ]
        }
       ],
@@ -403,43 +444,50 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "AL REVÉS",
-        "texto": "<b>DE MAYOR A MENOR</b> EMPEZAMOS POR EL MÁS GRANDE."
+        "texto": "ORDENAR DE MAYOR A MENOR ES AL REVÉS: EMPEZAMOS POR EL MÁS GRANDE Y TERMINAMOS EN EL MÁS CHICO."
        },
        {
         "tipo": "lista",
         "items": [
-         "531, 315, 153.",
-         "ES LA LISTA DADA VUELTA."
+         "ES COMO BAJAR UNA ESCALERA.",
+         "CADA NÚMERO ES MENOR QUE EL ANTERIOR.",
+         "PRIMERO VA EL QUE TIENE MÁS CENTENAS."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
+       "motor": "escalera",
        "p": {
-        "modo": "orden3",
-        "orden": "desc"
+        "de": 100,
+        "dir": "baja",
+        "desde": [
+         950,
+         870,
+         760
+        ]
        }
       },
       "ejercicio": {
-       "motor": "primeros_x",
-       "p": {
-        "modo": "orden3",
-        "orden": "desc"
-       }
+       "motor": "comparar_cifras_x",
+       "p": {}
       }
      }
     ],
     "recuerda": [
      {
-      "concepto": "DE MENOR A MAYOR",
+      "concepto": "MENOR A MAYOR",
       "definicion": "DEL MÁS CHICO AL MÁS GRANDE.",
-      "ejemplo": "128, 281, 821"
+      "ejemplo": "236, 281, 547, 830."
      },
      {
-      "concepto": "DE MAYOR A MENOR",
-      "definicion": "DEL MÁS GRANDE AL MÁS CHICO.",
-      "ejemplo": "821, 281, 128"
+      "concepto": "MAYOR A MENOR",
+      "definicion": "EMPEZAMOS POR EL MÁS GRANDE Y TERMINAMOS EN EL MÁS CHICO.",
+      "ejemplo": "960, 906, 690, 609."
+     },
+     {
+      "concepto": "CÓMO ORDENAR",
+      "definicion": "COMPARAMOS PRIMERO LAS CENTENAS DE TODOS LOS NÚMEROS.",
+      "ejemplo": "EL QUE TIENE MÁS CENTENAS ES EL MAYOR."
      }
     ]
    }
@@ -571,34 +619,40 @@
     }
    ],
    "carpeta": [
-    "¿Qué número falta en el primer vagón vacío?",
-    "¿Qué número falta en el segundo vagón vacío?",
-    "¿Cuál es redondo: 347, 560 o 821?"
+    "ESCRIBÍ 4 NÚMEROS REDONDOS ENTRE EL 300 Y EL 400.",
+    "¿CUÁL ES REDONDO: 347, 560 O 821?",
+    "COMPLETÁ DE 100 EN 100: 300, ___, 500, ___, 700. ¿EN QUÉ TERMINAN TODOS?",
+    "LUCAS DICE: «EL 507 ES REDONDO PORQUE TIENE UN CERO». ¿TIENE RAZÓN? ¿POR QUÉ?"
    ],
    "respuestas_carpeta": [
     [
-     "400"
-    ],
-    [
-     "800"
+     "4 REDONDOS"
     ],
     [
      "560"
+    ],
+    [
+     "400 Y 600"
+    ],
+    [
+     "NO"
     ]
    ],
    "soluciones": {
     "incompleto": "500. 900.",
     "solo": "Entre el 150 y el 160.",
     "carpeta": [
-     "400.",
-     "800.",
-     "560."
+     "POR EJEMPLO: 310, 320, 350 Y 390.",
+     "560, PORQUE TERMINA EN 0.",
+     "400 Y 600. TODOS TERMINAN EN DOS CEROS.",
+     "NO. UN NÚMERO REDONDO TERMINA EN CERO; EL 507 TERMINA EN 7."
     ]
    },
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
-    "aplicar"
+    "analizar",
+    "error"
    ],
    "leccion": {
     "temas": [
@@ -607,14 +661,14 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "REDONDOS",
-        "texto": "UN NÚMERO <b>REDONDO</b> TERMINA EN 0: 240, 560, 700."
+        "texto": "UN NÚMERO REDONDO ES EL QUE TERMINA EN CERO, COMO 70, 300 O 480."
        },
        {
         "tipo": "lista",
         "items": [
-         "347 NO ES REDONDO.",
-         "SON FÁCILES PARA CONTAR Y CALCULAR."
+         "CONTANDO DE 10 EN 10 TODOS LOS NÚMEROS SON REDONDOS.",
+         "SON FÁCILES DE SUMAR Y DE RECORDAR.",
+         "347 NO ES REDONDO: TERMINA EN 7."
         ]
        }
       ],
@@ -623,8 +677,8 @@
        "p": {
         "modo": "serie",
         "de": 10,
-        "desde": 400,
-        "hasta": 450
+        "desde": 620,
+        "hasta": 660
        }
       },
       "ejercicio": {
@@ -639,24 +693,26 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "SALTOS REDONDOS",
-        "texto": "CONTANDO <b>DE 10 EN 10</b> O <b>DE 100 EN 100</b> PASAMOS POR NÚMEROS REDONDOS."
+        "texto": "LOS REDONDOS DE 100 EN 100 TERMINAN EN DOS CEROS; LOS DE 10 EN 10 TERMINAN EN UN CERO."
        },
        {
         "tipo": "lista",
         "items": [
-         "670, 680, 690, 700.",
-         "700, 800, 900, 1.000."
+         "DE 100 EN 100 CAMBIA LA CIFRA DE LAS CENTENAS.",
+         "DE 10 EN 10 CAMBIA LA CIFRA DE LAS DECENAS.",
+         "TODOS SON REDONDOS."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
+       "motor": "escalera",
        "p": {
-        "modo": "serie",
         "de": 100,
-        "desde": 100,
-        "hasta": 500
+        "desde": [
+         300,
+         500,
+         100
+        ]
        }
       },
       "ejercicio": {
@@ -664,7 +720,7 @@
        "p": {
         "modo": "serie",
         "de": 10,
-        "desde": 400,
+        "desde": 600,
         "hasta": 1000
        }
       }
@@ -672,14 +728,19 @@
     ],
     "recuerda": [
      {
-      "concepto": "REDONDOS",
-      "definicion": "SON LOS NÚMEROS QUE TERMINAN EN CERO.",
-      "ejemplo": "480 ES REDONDO; 485 NO"
+      "concepto": "REDONDO",
+      "definicion": "ES UN NÚMERO QUE TERMINA EN CERO.",
+      "ejemplo": "60, 250, 900."
      },
      {
-      "concepto": "SALTOS",
-      "definicion": "DE 10 EN 10 O DE 100 EN 100 LLEGAMOS A REDONDOS.",
-      "ejemplo": "300, 400, 500, 600"
+      "concepto": "DE 10 EN 10",
+      "definicion": "CONTANDO ASÍ, CADA NÚMERO TERMINA EN CERO.",
+      "ejemplo": "630, 640, 650, 660."
+     },
+     {
+      "concepto": "DE 100 EN 100",
+      "definicion": "ESTOS REDONDOS TERMINAN EN DOS CEROS.",
+      "ejemplo": "300, 400, 500, 600."
      }
     ]
    }
@@ -805,36 +866,40 @@
     }
    ],
    "carpeta": [
-    "¿Qué número está en la marca B?",
-    "¿Entre qué cientos está la marca C?",
-    "¿Cuál está más a la derecha: A o C?"
+    "DIBUJÁ LA RECTA DEL 0 AL 1.000 DE 100 EN 100 Y MARCÁ EL 300, EL 650 Y EL 900.",
+    "¿ENTRE QUÉ CIENES ESTÁ EL 760?",
+    "EN LA RECTA, ¿CUÁL QUEDA MÁS A LA DERECHA: 480 O 840? ¿QUÉ NOS DICE ESO?",
+    "TOMI DICE: «EN LA RECTA, EL 350 ESTÁ ENTRE EL 400 Y EL 500». ¿TIENE RAZÓN? ¿ENTRE CUÁLES ESTÁ?"
    ],
    "respuestas_carpeta": [
     [
-     "470"
+     "MI RECTA"
     ],
     [
-     "800 y 900",
-     "entre 800 y 900",
-     "800 900"
+     "700 Y 800"
     ],
     [
-     "c"
+     "840"
+    ],
+    [
+     "NO, 300 Y 400"
     ]
    ],
    "soluciones": {
     "incompleto": "800. 900.",
     "solo": "870: es el mayor.",
     "carpeta": [
-     "470.",
-     "Entre el 800 y el 900.",
-     "C."
+     "EL 300 EN SU CARTEL, EL 650 ENTRE EL 600 Y EL 700, Y EL 900 EN SU CARTEL.",
+     "ENTRE EL 700 Y EL 800.",
+     "EL 840: ES EL MAYOR.",
+     "NO. EL 350 TIENE 3 CENTENAS: ESTÁ ENTRE EL 300 Y EL 400."
     ]
    },
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
-    "aplicar"
+    "analizar",
+    "error"
    ],
    "leccion": {
     "temas": [
@@ -843,15 +908,14 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "UBICAR",
-        "texto": "PARA UBICAR UN NÚMERO, BUSCÁ SUS <b>CENTENAS</b> EN LA RECTA."
+        "texto": "LA RECTA ES UNA LÍNEA CON LOS NÚMEROS EN ORDEN, COMO UNA RUTA CON UN CARTEL CADA 100."
        },
        {
         "tipo": "lista",
         "items": [
-         "EL 470 ESTÁ ENTRE 400 Y 500.",
-         "MÁS A LA DERECHA, MÁS GRANDE.",
-         "CADA NÚMERO ESTÁ <b>ENTRE</b> DOS CIENTOS SEGUIDOS."
+         "EMPIEZA EN 0 Y LLEGA AL 1.000.",
+         "CUANTO MÁS A LA DERECHA, MÁS GRANDE ES EL NÚMERO.",
+         "CADA NÚMERO QUEDA ENTRE DOS CIENES."
         ]
        }
       ],
@@ -867,18 +931,55 @@
         "modo": "recta1000"
        }
       }
+     },
+     {
+      "titulo": "SALTOS EN LA RECTA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EN LA RECTA PODEMOS AVANZAR CON SALTOS: CADA SALTO DE 10 CAMBIA LA CIFRA DE LAS DECENAS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "DE 740 SALTAMOS 10 Y LLEGAMOS A 750.",
+         "AVANZAR ES IR HACIA LOS NÚMEROS MAYORES.",
+         "ASÍ COMPARAMOS: EL QUE QUEDA MÁS ADELANTE ES MAYOR."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "primeros",
+       "p": {
+        "modo": "cambia",
+        "op": 10,
+        "max": 989,
+        "ini": 740
+       }
+      },
+      "ejercicio": {
+       "motor": "primeros_x",
+       "p": {
+        "modo": "comparar3"
+       }
+      }
      }
     ],
     "recuerda": [
      {
-      "concepto": "UBICAR",
-      "definicion": "PRIMERO BUSCAMOS LAS CENTENAS EN LA RECTA Y DESPUÉS AVANZAMOS.",
-      "ejemplo": "780 ESTÁ ANTES QUE 870"
+      "concepto": "LA RECTA",
+      "definicion": "ES UNA LÍNEA DONDE LOS NÚMEROS VAN EN ORDEN.",
+      "ejemplo": "0, 100, 200… 1.000."
      },
      {
-      "concepto": "ENTRE QUÉ CIENTOS",
-      "definicion": "LA CIFRA DE LAS CENTENAS DICE DESDE DÓNDE.",
-      "ejemplo": "650: ENTRE 600 Y 700"
+      "concepto": "ENTRE",
+      "definicion": "CADA NÚMERO QUEDA ENTRE DOS CIENES.",
+      "ejemplo": "760 ESTÁ ENTRE EL 700 Y EL 800."
+     },
+     {
+      "concepto": "A LA DERECHA",
+      "definicion": "MÁS A LA DERECHA EN LA RECTA QUIERE DECIR MÁS GRANDE.",
+      "ejemplo": "840 ESTÁ A LA DERECHA DE 480."
      }
     ]
    }
@@ -887,304 +988,412 @@
  "act": {
   "1": [
    {
-    "t": "multiple_choice",
-    "p": "¿CUÁL ES MAYOR?",
-    "o": [
-     "518",
-     "581"
-    ],
-    "r": {
-     "correcta": "581"
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA PAR CON EL NÚMERO MAYOR.",
+    "o": {
+     "izquierda": [
+      "412 Y 398",
+      "645 Y 654",
+      "820 Y 802"
+     ],
+     "derecha": [
+      "412",
+      "654",
+      "820"
+     ]
     },
-    "e": "EMPATAN EN CENTENAS. 8 DECENAS ES MÁS QUE 1.",
+    "r": {
+     "pares": {
+      "412 Y 398": "412",
+      "645 Y 654": "654",
+      "820 Y 802": "820"
+     }
+    },
+    "e": "CENTENAS, DESPUÉS DECENAS.",
     "n": "aplicar"
    },
    {
+    "t": "multiple_choice",
+    "p": "[[comparar]] SOFI Y TOMI COMPARAN 501 Y 498. ¿QUIÉN TIENE RAZÓN?",
+    "o": [
+     "SOFI: 501 ES MAYOR",
+     "TOMI: 498 ES MAYOR"
+    ],
+    "r": {
+     "correcta": "SOFI: 501 ES MAYOR"
+    },
+    "e": "5 CENTENAS ES MÁS QUE 4.",
+    "n": "analizar"
+   },
+   {
     "t": "fill_blank",
-    "p": "COMPLETÁ CON EL MENOR DE 700 Y 699: ___",
+    "p": "[[secuencia]] COMPLETÁ CON > O <: 736 ___ 763",
     "o": {},
     "r": {
      "huecos": [
       [
-       "699"
+       "<"
       ]
      ]
     },
-    "e": "699 TIENE 6 CENTENAS.",
+    "e": "736 ES MENOR: 3 DECENAS ES MENOS QUE 6.",
     "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "LEO DICE QUE 398 ES MAYOR QUE 412 PORQUE TIENE UN 9. ¿CUÁL ES MAYOR?",
-    "o": [
-     "412",
-     "398"
-    ],
-    "r": {
-     "correcta": "412"
-    },
-    "e": "PRIMERO LAS CENTENAS: 4 ES MÁS QUE 3.",
-    "n": "error"
-   },
-   {
-    "t": "classify",
-    "p": "¿ES MAYOR O MENOR QUE 500?",
+    "t": "tap_text",
+    "p": "[[error]] LUCAS COMPARÓ NÚMEROS. TOCÁ EL ERROR.",
     "o": {
-     "elementos": [
-      "499",
-      "512",
-      "350",
-      "905"
+     "segmentos": [
+      "512 > 498",
+      "300 > 299",
+      "645 > 654",
+      "820 > 802"
      ],
-     "categorias": [
-      "MENOR QUE 500",
-      "MAYOR QUE 500"
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
      ]
     },
-    "r": {
-     "categorias": {
-      "499": "MENOR QUE 500",
-      "512": "MAYOR QUE 500",
-      "350": "MENOR QUE 500",
-      "905": "MAYOR QUE 500"
-     }
-    },
-    "e": "MIRÁ LAS CENTENAS.",
-    "n": "analizar"
+    "e": "645 ES MENOR QUE 654.",
+    "n": "error"
    }
   ],
   "2": [
    {
-    "t": "multiple_choice",
-    "p": "DE MENOR A MAYOR, ¿CUÁL VA PRIMERO?",
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ LOS CAMIONES DE MENOR A MAYOR.",
     "o": [
-     "460",
-     "406",
-     "640"
+     "703",
+     "307",
+     "370",
+     "730"
     ],
     "r": {
-     "correcta": "406"
-    },
-    "e": "4 CENTENAS Y 0 DECENAS.",
-    "n": "aplicar"
-   },
-   {
-    "t": "numeric",
-    "p": "DE MAYOR A MENOR: 315, 531, 153. ¿QUÉ NÚMERO VA PRIMERO?",
-    "o": {},
-    "r": {
-     "acepta": [
-      531
+     "orden": [
+      "307",
+      "370",
+      "703",
+      "730"
      ]
     },
-    "e": "TIENE 5 CENTENAS.",
+    "e": "MIRAMOS CENTENAS Y DESPUÉS DECENAS.",
     "n": "aplicar"
    },
    {
     "t": "ordering",
-    "p": "ORDENÁ LOS CAMIONES DE MENOR A MAYOR.",
+    "p": "ORDENÁ DE MAYOR A MENOR.",
     "o": [
-     "734",
-     "347",
-     "473",
-     "374"
+     "509",
+     "950",
+     "590",
+     "905"
     ],
     "r": {
      "orden": [
-      "347",
-      "374",
-      "473",
-      "734"
+      "950",
+      "905",
+      "590",
+      "509"
      ]
     },
-    "e": "MIRÁ CENTENAS Y DESPUÉS DECENAS.",
+    "e": "EL QUE TIENE MÁS CENTENAS VA PRIMERO.",
     "n": "aplicar"
    },
    {
-    "t": "numeric",
-    "p": "[[problema]] TRES CAMIONES LLEVAN 250, 520 Y 205 CAJAS. ¿CUÁNTAS LLEVA EL QUE MÁS LLEVA?",
-    "o": {},
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿QUIÉN ORDENÓ BIEN DE MENOR A MAYOR?",
+    "o": [
+     "ANA: 225, 245, 254",
+     "JUAN: 245, 254, 225"
+    ],
     "r": {
-     "acepta": [
-      520
+     "correcta": "ANA: 225, 245, 254"
+    },
+    "e": "EL MENOR ES 225.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] EMA ORDENÓ DE MAYOR A MENOR. TOCÁ EL NÚMERO MAL UBICADO.",
+    "o": {
+     "segmentos": [
+      "812",
+      "540",
+      "615",
+      "215"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
      ]
     },
-    "e": "520 TIENE 5 CENTENAS.",
-    "n": "analizar"
+    "e": "EL 615 TENDRÍA QUE IR ANTES DEL 540.",
+    "n": "error"
    }
   ],
   "3": [
    {
-    "t": "multiple_choice",
-    "p": "¿CUÁL ES UN NÚMERO REDONDO?",
-    "o": [
-     "347",
-     "560",
-     "821"
-    ],
-    "r": {
-     "correcta": "560"
-    },
-    "e": "TERMINA EN 0.",
-    "n": "recordar"
-   },
-   {
-    "t": "numeric",
-    "p": "¿QUÉ SIGUE? 670, 680, 690, ___",
-    "o": {},
-    "r": {
-     "acepta": [
-      700
+    "t": "classify",
+    "p": "[[esquema]] ¿ES UN NÚMERO REDONDO?",
+    "o": {
+     "elementos": [
+      "560",
+      "300",
+      "480",
+      "347",
+      "507",
+      "821"
+     ],
+     "categorias": [
+      "SÍ",
+      "NO"
      ]
     },
-    "e": "DE 10 EN 10: 700.",
+    "r": {
+     "categorias": {
+      "560": "SÍ",
+      "300": "SÍ",
+      "480": "SÍ",
+      "347": "NO",
+      "507": "NO",
+      "821": "NO"
+     }
+    },
+    "e": "REDONDO ES EL QUE TERMINA EN CERO.",
     "n": "aplicar"
    },
    {
     "t": "fill_blank",
-    "p": "COMPLETÁ DE 100 EN 100: 300, ___, 500, ___",
+    "p": "[[secuencia]] COMPLETÁ DE 10 EN 10: 640 → 650 → 660 → ___",
     "o": {},
     "r": {
      "huecos": [
       [
-       "400"
-      ],
-      [
-       "600"
+       "670"
       ]
      ]
     },
-    "e": "SUMAMOS UNA CENTENA.",
+    "e": "SUMAMOS 10: 670.",
     "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "SOFI CONTÓ DE 10 EN 10: 880, 890, 8100. ¿QUÉ NÚMERO TENÍA QUE ESCRIBIR?",
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA SERIE CON CÓMO SALTA.",
+    "o": {
+     "izquierda": [
+      "300, 400, 500",
+      "410, 420, 430",
+      "125, 135, 145"
+     ],
+     "derecha": [
+      "DE 100 EN 100",
+      "DE 10 EN 10, REDONDOS",
+      "DE 10 EN 10, NO REDONDOS"
+     ]
+    },
+    "r": {
+     "pares": {
+      "300, 400, 500": "DE 100 EN 100",
+      "410, 420, 430": "DE 10 EN 10, REDONDOS",
+      "125, 135, 145": "DE 10 EN 10, NO REDONDOS"
+     }
+    },
+    "e": "MIRAMOS QUÉ CIFRA CAMBIA Y EN QUÉ TERMINAN.",
+    "n": "analizar"
+   },
+   {
+    "t": "multi_select",
+    "p": "TOCÁ LOS NÚMEROS REDONDOS.",
     "o": [
-     "900",
-     "8100",
-     "891"
+     "90",
+     "250",
+     "700",
+     "304",
+     "519"
     ],
     "r": {
-     "correcta": "900"
+     "correctas": [
+      "90",
+      "250",
+      "700"
+     ]
     },
-    "e": "890 Y 10 MÁS SON 900.",
-    "n": "error"
+    "e": "TERMINAN EN CERO.",
+    "n": "recordar"
    }
   ],
   "4": [
    {
-    "t": "multiple_choice",
-    "p": "¿ENTRE QUÉ CIENTOS ESTÁ EL 470?",
-    "o": [
-     "400 Y 500",
-     "300 Y 400",
-     "500 Y 600"
-    ],
-    "r": {
-     "correcta": "400 Y 500"
-    },
-    "e": "TIENE 4 CENTENAS.",
-    "n": "aplicar"
-   },
-   {
-    "t": "numeric",
-    "p": "ESTOY EN EL 520 Y SALTO 30 PARA ADELANTE. ¿A QUÉ NÚMERO LLEGO?",
-    "o": {},
-    "r": {
-     "acepta": [
-      550
+    "t": "classify",
+    "p": "[[esquema]] ¿ENTRE QUÉ CIENES ESTÁ?",
+    "o": {
+     "elementos": [
+      "760",
+      "715",
+      "799",
+      "350",
+      "308",
+      "391"
+     ],
+     "categorias": [
+      "ENTRE 300 Y 400",
+      "ENTRE 700 Y 800"
      ]
     },
-    "e": "520 + 30 = 550.",
-    "n": "aplicar"
+    "r": {
+     "categorias": {
+      "760": "ENTRE 700 Y 800",
+      "715": "ENTRE 700 Y 800",
+      "799": "ENTRE 700 Y 800",
+      "350": "ENTRE 300 Y 400",
+      "308": "ENTRE 300 Y 400",
+      "391": "ENTRE 300 Y 400"
+     }
+    },
+    "e": "LA CIFRA DE LAS CENTENAS DICE ENTRE QUÉ CIENES ESTÁ.",
+    "n": "analizar"
    },
    {
-    "t": "ordering",
-    "p": "ORDENÁ COMO ESTÁN EN LA RECTA, DE IZQUIERDA A DERECHA.",
-    "o": [
-     "870",
-     "250",
-     "520"
-    ],
-    "r": {
-     "orden": [
-      "250",
-      "520",
-      "870"
+    "t": "matching",
+    "p": "[[causas]] UNÍ CADA SALTO CON DONDE LLEGA.",
+    "o": {
+     "izquierda": [
+      "520 + 10",
+      "520 + 100",
+      "520 + 30"
+     ],
+     "derecha": [
+      "530",
+      "620",
+      "550"
      ]
     },
-    "e": "MÁS A LA DERECHA, MÁS GRANDE.",
+    "r": {
+     "pares": {
+      "520 + 10": "530",
+      "520 + 100": "620",
+      "520 + 30": "550"
+     }
+    },
+    "e": "AVANZAMOS EN LA RECTA.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "JUAN UBICÓ EL 380 ENTRE EL 800 Y EL 900. ¿ENTRE QUÉ CIENTOS VA?",
+    "p": "EN LA RECTA, ¿CUÁL QUEDA MÁS A LA DERECHA?",
     "o": [
-     "300 Y 400",
-     "800 Y 900",
-     "30 Y 40"
+     "840",
+     "480",
+     "408"
     ],
     "r": {
-     "correcta": "300 Y 400"
+     "correcta": "840"
     },
-    "e": "380 TIENE 3 CENTENAS.",
+    "e": "MÁS A LA DERECHA ES MÁS GRANDE.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI UBICÓ NÚMEROS EN LA RECTA. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "650 ESTÁ ENTRE 600 Y 700",
+      "350 ESTÁ ENTRE 400 Y 500",
+      "900 ESTÁ EN SU CARTEL",
+      "120 ESTÁ ENTRE 100 Y 200"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "EL 350 ESTÁ ENTRE EL 300 Y EL 400.",
     "n": "error"
    }
   ],
   "5": [
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CUÁL ES MAYOR?",
+    "p": "[[escape]] ESTÁ ENTRE EL 600 Y EL 700, ES REDONDO Y TIENE 5 DECENAS. ¿QUÉ NÚMERO ES?",
     "o": [
-     "909",
-     "990"
+     "650",
+     "605",
+     "560"
     ],
     "r": {
-     "correcta": "990"
+     "correcta": "650"
     },
-    "e": "9 DECENAS ES MÁS QUE 0.",
-    "tiempo": 30,
-    "n": "aplicar"
+    "e": "6 CENTENAS, 5 DECENAS Y TERMINA EN 0.",
+    "n": "analizar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CUÁL ES REDONDO?",
-    "o": [
-     "480",
-     "485"
-    ],
+    "t": "fill_blank",
+    "p": "[[crucigrama:0,4,v,5;1,7,v,5;4,4,h,7;1,0,h,5]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) EL NÚMERO MÁS GRANDE DE DOS ___ 2) EL NÚMERO MÁS CHICO DE DOS ___ 3) NÚMERO QUE TERMINA EN CERO ___ 4) LÍNEA CON LOS NÚMEROS EN ORDEN ___",
+    "o": [],
     "r": {
-     "correcta": "480"
+     "huecos": [
+      [
+       "MAYOR",
+       "mayor"
+      ],
+      [
+       "MENOR",
+       "menor"
+      ],
+      [
+       "REDONDO",
+       "redondo"
+      ],
+      [
+       "RECTA",
+       "recta"
+      ]
+     ]
     },
-    "e": "TERMINA EN 0.",
-    "tiempo": 30,
+    "e": "MAYOR, MENOR, REDONDO Y RECTA.",
     "n": "recordar"
    },
    {
-    "t": "numeric",
-    "p": "RELÁMPAGO. ¿QUÉ SIGUE? 300, 400, 500, ___",
+    "t": "short_answer",
+    "p": "[[armar:MAYOR:📈]] SI 820 > 802, EL 820 ES EL… ARMÁ LA PALABRA.",
     "o": {},
     "r": {
      "acepta": [
-      600
+      "MAYOR",
+      "mayor",
+      "Mayor",
+      "EL MAYOR",
+      "el mayor",
+      "El mayor"
      ]
     },
-    "e": "DE 100 EN 100.",
-    "tiempo": 30,
+    "e": "820 ES MAYOR QUE 802.",
     "n": "aplicar"
    },
    {
-    "t": "numeric",
-    "p": "RELÁMPAGO. ¿CUÁL ESTÁ MÁS A LA DERECHA EN LA RECTA: 250 O 520?",
-    "o": {},
+    "t": "ordering",
+    "p": "ORDENÁ DE MENOR A MAYOR.",
+    "o": [
+     "640",
+     "406",
+     "460",
+     "604"
+    ],
     "r": {
-     "acepta": [
-      520
+     "orden": [
+      "406",
+      "460",
+      "604",
+      "640"
      ]
     },
-    "e": "ES EL MAYOR.",
-    "tiempo": 30,
+    "e": "CENTENAS Y DESPUÉS DECENAS.",
     "n": "aplicar"
    }
   ]
@@ -1194,63 +1403,50 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "¿CUÁL ES MAYOR?",
+    "p": "¿CUÁL ES MAYOR: 645 O 654?",
     "o": [
-     "412",
-     "398"
+     "654",
+     "645"
     ],
     "r": {
-     "correcta": "412"
+     "correcta": "654"
     },
-    "e": "TIENE MÁS CENTENAS.",
+    "e": "EMPATAN EN CENTENAS; 5 DECENAS ES MÁS.",
     "n": "aplicar"
    }
   ],
   [
    1,
    {
-    "t": "multiple_choice",
-    "p": "¿CUÁL ES MAYOR?",
-    "o": [
-     "356",
-     "372"
-    ],
-    "r": {
-     "correcta": "372"
-    },
-    "e": "EMPATAN EN CENTENAS; 7 DECENAS ES MÁS.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "multiple_choice",
-    "p": "MICA DICE QUE 810 ES MENOR QUE 801. ¿CUÁL ES MENOR DE VERDAD?",
-    "o": [
-     "801",
-     "810"
-    ],
-    "r": {
-     "correcta": "801"
-    },
-    "e": "0 DECENAS ES MENOS QUE 1.",
-    "n": "error"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "numeric",
-    "p": "DE MENOR A MAYOR: 215, 812, 540. ¿QUÉ NÚMERO VA ÚLTIMO?",
+    "t": "fill_blank",
+    "p": "COMPLETÁ CON > O <: 820 ___ 802",
     "o": {},
     "r": {
-     "acepta": [
-      812
+     "huecos": [
+      [
+       ">"
+      ]
      ]
     },
-    "e": "ES EL MÁS GRANDE.",
+    "e": "820 ES MAYOR.",
     "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE 498 ES MAYOR QUE 501. ¿QUÉ LE DIRÍAS?",
+    "o": [
+     "QUE 501 ES MAYOR",
+     "QUE TIENE RAZÓN",
+     "QUE SON IGUALES"
+    ],
+    "r": {
+     "correcta": "QUE 501 ES MAYOR"
+    },
+    "e": "PRIMERO SE MIRAN LAS CENTENAS.",
+    "n": "error"
    }
   ],
   [
@@ -1260,8 +1456,8 @@
     "p": "ORDENÁ DE MENOR A MAYOR.",
     "o": [
      "703",
-     "370",
-     "307"
+     "307",
+     "370"
     ],
     "r": {
      "orden": [
@@ -1277,64 +1473,94 @@
   [
    2,
    {
-    "t": "multiple_choice",
-    "p": "¿CUÁL ESTÁ ORDENADO DE MENOR A MAYOR?",
+    "t": "ordering",
+    "p": "ORDENÁ DE MAYOR A MENOR.",
     "o": [
-     "128, 281, 821",
-     "821, 281, 128",
-     "281, 128, 821"
+     "153",
+     "531",
+     "315"
     ],
     "r": {
-     "correcta": "128, 281, 821"
+     "orden": [
+      "531",
+      "315",
+      "153"
+     ]
     },
-    "e": "DEL MÁS CHICO AL MÁS GRANDE.",
+    "e": "DEL MÁS GRANDE AL MÁS CHICO.",
     "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "DE MENOR A MAYOR, ¿QUÉ NÚMERO VA PRIMERO: 245, 254 O 225?",
+    "o": [
+     "225",
+     "245",
+     "254"
+    ],
+    "r": {
+     "correcta": "225"
+    },
+    "e": "ES EL MENOR.",
+    "n": "analizar"
    }
   ],
   [
    3,
    {
     "t": "multiple_choice",
-    "p": "¿CUÁL ES UN NÚMERO REDONDO?",
+    "p": "¿CUÁL ES REDONDO?",
     "o": [
-     "204",
-     "240",
-     "241"
+     "560",
+     "347",
+     "821"
     ],
     "r": {
-     "correcta": "240"
+     "correcta": "560"
     },
-    "e": "TERMINA EN 0.",
+    "e": "TERMINA EN CERO.",
     "n": "recordar"
    }
   ],
   [
    3,
    {
-    "t": "numeric",
-    "p": "¿QUÉ SIGUE? 410, 420, 430, ___",
+    "t": "fill_blank",
+    "p": "COMPLETÁ DE 100 EN 100: 400 → 500 → 600 → ___",
     "o": {},
     "r": {
-     "acepta": [
-      440
+     "huecos": [
+      [
+       "700"
+      ]
      ]
     },
-    "e": "DE 10 EN 10.",
+    "e": "SUMAMOS 100.",
     "n": "aplicar"
    }
   ],
   [
    3,
    {
-    "t": "numeric",
-    "p": "¿QUÉ SIGUE? 700, 800, 900, ___",
-    "o": {},
+    "t": "multi_select",
+    "p": "TOCÁ LOS REDONDOS.",
+    "o": [
+     "80",
+     "450",
+     "903",
+     "600"
+    ],
     "r": {
-     "acepta": [
-      1000
+     "correctas": [
+      "80",
+      "450",
+      "600"
      ]
     },
-    "e": "DESPUÉS DEL 900 VIENE EL 1.000.",
+    "e": "TERMINAN EN CERO.",
     "n": "aplicar"
    }
   ],
@@ -1342,16 +1568,16 @@
    4,
    {
     "t": "multiple_choice",
-    "p": "¿ENTRE QUÉ CIENTOS ESTÁ EL 650?",
+    "p": "¿ENTRE QUÉ CIENES ESTÁ EL 760?",
     "o": [
-     "600 Y 700",
-     "500 Y 600",
-     "700 Y 800"
+     "ENTRE 700 Y 800",
+     "ENTRE 600 Y 700",
+     "ENTRE 800 Y 900"
     ],
     "r": {
-     "correcta": "600 Y 700"
+     "correcta": "ENTRE 700 Y 800"
     },
-    "e": "TIENE 6 CENTENAS.",
+    "e": "TIENE 7 CENTENAS.",
     "n": "aplicar"
    }
   ],
@@ -1359,29 +1585,30 @@
    4,
    {
     "t": "numeric",
-    "p": "¿CUÁL ESTÁ MÁS A LA DERECHA EN LA RECTA: 780 O 870?",
+    "p": "EN LA RECTA, DESDE EL 520 SALTAMOS 30. ¿A QUÉ NÚMERO LLEGAMOS?",
     "o": {},
     "r": {
      "acepta": [
-      870
+      550
      ]
     },
-    "e": "ES EL MAYOR.",
+    "e": "520 + 30 = 550.",
     "n": "aplicar"
    }
   ],
   [
    4,
    {
-    "t": "numeric",
-    "p": "[[problema]] ESTOY EN EL 550 DE LA RECTA Y VUELVO 10 PARA ATRÁS. ¿A QUÉ NÚMERO LLEGO?",
-    "o": {},
+    "t": "multiple_choice",
+    "p": "EN LA RECTA, ¿CUÁL ESTÁ MÁS A LA DERECHA: 480 O 840?",
+    "o": [
+     "840",
+     "480"
+    ],
     "r": {
-     "acepta": [
-      540
-     ]
+     "correcta": "840"
     },
-    "e": "550 − 10 = 540.",
+    "e": "MÁS A LA DERECHA ES MÁS GRANDE.",
     "n": "analizar"
    }
   ],
@@ -1389,16 +1616,17 @@
    4,
    {
     "t": "multiple_choice",
-    "p": "EN LA RECTA, ¿CUÁL ESTÁ MÁS CERCA DEL 0?",
+    "p": "TOMI DICE QUE EL 350 ESTÁ ENTRE EL 400 Y EL 500. ¿ENTRE CUÁLES ESTÁ?",
     "o": [
-     "300",
-     "900"
+     "ENTRE 300 Y 400",
+     "ENTRE 400 Y 500",
+     "ENTRE 500 Y 600"
     ],
     "r": {
-     "correcta": "300"
+     "correcta": "ENTRE 300 Y 400"
     },
-    "e": "ES EL MENOR.",
-    "n": "aplicar"
+    "e": "TIENE 3 CENTENAS.",
+    "n": "error"
    }
   ]
  ]
