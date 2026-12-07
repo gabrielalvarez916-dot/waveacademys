@@ -134,14 +134,16 @@
     }
    ],
    "carpeta": [
-    "En 574, ¿cuánto vale el 5?",
-    "En 245, ¿cuánto vale el 4?",
-    "En 457, ¿cuánto vale el 7?"
+    "EN 574, ¿CUÁNTO VALE EL 5?",
+    "EN 245, ¿CUÁNTO VALE EL 4?",
+    "ESCRIBÍ UN NÚMERO DONDE EL 7 VALGA 70 Y OTRO DONDE VALGA 700. EXPLICÁ LA DIFERENCIA.",
+    "TOMI DICE: «EN EL 333 LOS TRES 3 VALEN LO MISMO». ¿TIENE RAZÓN? ¿CUÁNTO VALE CADA UNO?"
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
-    "aplicar"
+    "analizar",
+    "error"
    ],
    "respuestas_carpeta": [
     [
@@ -151,16 +153,20 @@
      "40"
     ],
     [
-     "7"
+     "MIS NÚMEROS"
+    ],
+    [
+     "NO, 300, 30 Y 3"
     ]
    ],
    "soluciones": {
     "incompleto": "Centenas. 700.",
     "solo": "40.",
     "carpeta": [
-     "500.",
-     "40.",
-     "7."
+     "VALE 500: ESTÁ EN LAS CENTENAS.",
+     "VALE 40: ESTÁ EN LAS DECENAS.",
+     "POR EJEMPLO: 573 (EL 7 EN LAS DECENAS VALE 70) Y 735 (EL 7 EN LAS CENTENAS VALE 700).",
+     "NO. VALEN 300, 30 Y 3: DEPENDE DEL LUGAR."
     ]
    },
    "leccion": {
@@ -170,22 +176,24 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "EL LUGAR",
-        "texto": "CADA CIFRA VALE SEGÚN SU <b>LUGAR</b>: CENTENAS, DECENAS O UNIDADES."
+        "texto": "UNA CIFRA NO VALE SIEMPRE LO MISMO: SU VALOR DEPENDE DEL LUGAR QUE OCUPA EN EL NÚMERO."
        },
        {
         "tipo": "lista",
         "items": [
-         "EN 574, EL 5 VALE 500.",
-         "EN 457, EL 5 VALE 50.",
-         "EN <b>444</b> HAY TRES 4, PERO CADA UNO VALE DISTINTO."
+         "EN EL 444 LAS TRES CIFRAS SON IGUALES.",
+         "PERO EL PRIMER 4 VALE 400, EL SEGUNDO 40 Y EL ÚLTIMO 4.",
+         "EL LUGAR LE DA EL VALOR."
         ]
        }
       ],
       "ejemplo": {
        "motor": "primeros",
        "p": {
-        "modo": "valor"
+        "modo": "valor",
+        "c": 4,
+        "d": 4,
+        "u": 4
        }
       },
       "ejercicio": {
@@ -194,18 +202,56 @@
         "modo": "valor"
        }
       }
+     },
+     {
+      "titulo": "CAJAS, PAQUETES Y SUELTOS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CADA CIFRA DICE CUÁNTAS CAJAS, PAQUETES O SUELTOS HAY: CENTENAS, DECENAS Y UNIDADES."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA PRIMERA CIFRA CUENTA LAS CAJAS DE 100.",
+         "LA SEGUNDA, LOS PAQUETES DE 10.",
+         "LA ÚLTIMA, LOS SUELTOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "primeros",
+       "p": {
+        "modo": "centenas",
+        "que": "contar",
+        "max": 9
+       }
+      },
+      "ejercicio": {
+       "motor": "primeros_x",
+       "p": {
+        "modo": "centenas",
+        "que": "leer",
+        "max": 9
+       }
+      }
      }
     ],
     "recuerda": [
      {
-      "concepto": "EL LUGAR",
-      "definicion": "LA CIFRA VALE SEGÚN DÓNDE ESTÁ EN EL NÚMERO.",
-      "ejemplo": "EN 245 EL 4 VALE 40"
+      "concepto": "VALOR DE LA CIFRA",
+      "definicion": "CADA CIFRA VALE SEGÚN EL LUGAR QUE OCUPA.",
+      "ejemplo": "EN 444: 400, 40 Y 4."
      },
      {
-      "concepto": "LA MISMA CIFRA",
-      "definicion": "PUEDE VALER CIEN, DIEZ O UNO SEGÚN SU LUGAR.",
-      "ejemplo": "444 = 400 + 40 + 4"
+      "concepto": "CENTENAS",
+      "definicion": "LA PRIMERA CIFRA DICE CUÁNTAS CAJAS DE 100 HAY.",
+      "ejemplo": "EN 728 HAY 7 CENTENAS: 700."
+     },
+     {
+      "concepto": "DECENAS Y UNIDADES",
+      "definicion": "LA SEGUNDA CIFRA SON LOS PAQUETES DE 10 Y LA ÚLTIMA LOS SUELTOS.",
+      "ejemplo": "EN 728: 2 DECENAS Y 8 UNIDADES."
      }
     ]
    }
@@ -335,13 +381,15 @@
     }
    ],
    "carpeta": [
-    "Un pedido tiene 6 cajas de 100, 3 bandejas de 10 y 9 sueltos. ¿Qué número forma el pedido?",
-    "En el número 639, ¿cuánto vale la cifra de las decenas?",
-    "Tomi dice que 465 es 4 + 6 + 5. ¿Cuánto vale el 4?"
+    "UN PEDIDO TIENE 6 CAJAS DE 100, 3 PAQUETES DE 10 Y 9 SUELTOS. ¿QUÉ NÚMERO FORMA? DESARMALO COMO SUMA.",
+    "EN EL NÚMERO 639, ¿CUÁNTO VALE LA CIFRA DE LAS DECENAS?",
+    "DESARMÁ EL 708 COMO SUMA. ¿POR QUÉ LA SUMA TIENE SOLO DOS PARTES?",
+    "TOMI DICE: «465 ES 4 + 6 + 5». ¿TIENE RAZÓN? ¿CÓMO SE DESARMA?"
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -352,16 +400,20 @@
      "30"
     ],
     [
-     "400"
+     "700 + 8"
+    ],
+    [
+     "NO, 400 + 60 + 5"
     ]
    ],
    "soluciones": {
     "incompleto": "20. 20.",
     "solo": "806 = 800 + 6.",
     "carpeta": [
-     "639.",
-     "30.",
-     "400: el 4 está en las centenas."
+     "639 = 600 + 30 + 9.",
+     "VALE 30.",
+     "708 = 700 + 8. TIENE DOS PARTES PORQUE LAS DECENAS SON 0.",
+     "NO. EL 4 VALE 400 Y EL 6 VALE 60: 465 = 400 + 60 + 5."
     ]
    },
    "leccion": {
@@ -371,28 +423,24 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "DESARMAR",
-        "texto": "DESARMAR ES ESCRIBIR EL NÚMERO COMO <b>SUMA</b> DE LO QUE VALE CADA CIFRA."
+        "texto": "DESARMAR UN NÚMERO ES ESCRIBIRLO COMO LA SUMA DE LO QUE VALE CADA UNA DE SUS CIFRAS."
        },
        {
         "tipo": "lista",
         "items": [
-         "738 = 700 + 30 + 8.",
-         "NO ES 4 + 6 + 5."
+         "583 = 500 + 80 + 3.",
+         "CADA SUMANDO VIENE DE UNA CIFRA.",
+         "SI LOS SUMAMOS, VOLVEMOS AL NÚMERO."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
-       "p": {
-        "modo": "valor"
-       }
+       "motor": "desarmar",
+       "p": {}
       },
       "ejercicio": {
-       "motor": "primeros_x",
-       "p": {
-        "modo": "valor"
-       }
+       "motor": "desarmar_x",
+       "p": {}
       }
      },
      {
@@ -400,30 +448,32 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "EL CERO",
-        "texto": "SI UNA CIFRA ES <b>0</b>, ESA PARTE NO SE SUMA."
+        "texto": "SI UNA CIFRA ES CERO, ESA PARTE VALE CERO Y NO HACE FALTA SUMARLA."
        },
        {
         "tipo": "lista",
         "items": [
-         "605 = 600 + 5.",
-         "905 = 900 + 5."
+         "604 = 600 + 4.",
+         "EL 0 DE LAS DECENAS NO SUMA NADA.",
+         "PERO EN EL NÚMERO SÍ LO ESCRIBIMOS."
         ]
        }
       ],
       "ejemplo": {
        "motor": "primeros",
        "p": {
-        "modo": "centenas",
-        "que": "escribir",
-        "max": 9
+        "modo": "valor",
+        "c": 6,
+        "d": 0,
+        "u": 4
        }
       },
       "ejercicio": {
        "motor": "primeros_x",
        "p": {
         "modo": "valor",
-        "que": "desarmar"
+        "que": "desarmar",
+        "cero": true
        }
       }
      }
@@ -431,13 +481,18 @@
     "recuerda": [
      {
       "concepto": "DESARMAR",
-      "definicion": "ESCRIBIMOS LA SUMA DE LO QUE VALE CADA CIFRA.",
-      "ejemplo": "382 = 300 + 80 + 2"
+      "definicion": "ES ESCRIBIR EL NÚMERO COMO SUMA DE LO QUE VALE CADA CIFRA.",
+      "ejemplo": "583 = 500 + 80 + 3."
      },
      {
       "concepto": "EL CERO",
-      "definicion": "CUANDO HAY UN CERO, ESA PARTE NO SE ESCRIBE.",
-      "ejemplo": "605 = 600 + 5"
+      "definicion": "UNA CIFRA 0 VALE CERO: ESA PARTE NO SE SUMA.",
+      "ejemplo": "604 = 600 + 4."
+     },
+     {
+      "concepto": "VOLVER",
+      "definicion": "SI SUMAMOS LAS PARTES, VOLVEMOS AL NÚMERO.",
+      "ejemplo": "300 + 40 + 2 = 342."
      }
     ]
    }
@@ -567,13 +622,15 @@
     }
    ],
    "carpeta": [
-    "¿Qué número es 200 + 40 + 3?",
-    "¿Qué número es 800 + 6?",
-    "Sofi armó 500 + 70 y escribió 57. ¿Qué número es?"
+    "¿QUÉ NÚMERO ES 200 + 40 + 3?",
+    "¿QUÉ NÚMERO ES 800 + 6?",
+    "¿QUÉ NÚMERO ES 9 + 50 + 700? EXPLICÁ CÓMO LO ARMASTE.",
+    "SOFI ARMÓ 500 + 70 Y ESCRIBIÓ 57. ¿ESTÁ BIEN? ¿QUÉ NÚMERO ES?"
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -584,7 +641,10 @@
      "806"
     ],
     [
-     "570"
+     "759"
+    ],
+    [
+     "NO, 570"
     ]
    ],
    "soluciones": {
@@ -592,8 +652,9 @@
     "solo": "740.",
     "carpeta": [
      "243.",
-     "806.",
-     "570: no hay unidades, va un 0."
+     "806: VA UN 0 EN LAS DECENAS.",
+     "759: EL 700 VA EN LAS CENTENAS, EL 50 EN LAS DECENAS Y EL 9 EN LAS UNIDADES.",
+     "NO. ES 570: FALTAN UNIDADES, ASÍ QUE VA UN 0 AL FINAL."
     ]
    },
    "leccion": {
@@ -603,29 +664,59 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "ARMAR",
-        "texto": "PARA <b>ARMAR</b> UN NÚMERO, JUNTAMOS CENTENAS, DECENAS Y UNIDADES."
+        "texto": "ARMAR UN NÚMERO ES JUNTAR SUS PARTES Y PONER CADA CIFRA EN SU LUGAR."
        },
        {
         "tipo": "lista",
         "items": [
-         "200 + 40 + 3 = 243.",
-         "CADA PARTE VA EN SU LUGAR.",
-         "SI LAS PARTES VIENEN <b>DESORDENADAS</b>, PRIMERO LAS ORDENAMOS."
+         "LOS CIENES VAN EN LAS CENTENAS.",
+         "LOS DIECES, EN LAS DECENAS.",
+         "NO IMPORTA EN QUÉ ORDEN NOS DEN LAS PARTES."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
+       "motor": "armar_num",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "armar_num_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "CUANDO FALTA UNA PARTE",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "SI FALTA UNA PARTE, EN SU LUGAR ESCRIBIMOS UN CERO PARA QUE LAS OTRAS CIFRAS NO SE CORRAN."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "900 + 5 = 905.",
+         "SIN EL 0 ESCRIBIRÍAMOS 95, ¡OTRO NÚMERO!",
+         "EL 0 GUARDA EL LUGAR DE LAS DECENAS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "desarmar",
        "p": {
-        "modo": "valor"
+        "nums": [
+         905,
+         640,
+         307,
+         810
+        ]
        }
       },
       "ejercicio": {
        "motor": "primeros_x",
        "p": {
-        "modo": "valor",
-        "que": "desarmar"
+        "modo": "centenas",
+        "que": "escribir",
+        "max": 9
        }
       }
      }
@@ -633,13 +724,18 @@
     "recuerda": [
      {
       "concepto": "ARMAR",
-      "definicion": "JUNTAMOS LAS PARTES Y CADA UNA VA EN SU LUGAR.",
-      "ejemplo": "700 + 40 + 6 = 746"
+      "definicion": "ES JUNTAR LAS PARTES Y PONER CADA CIFRA EN SU LUGAR.",
+      "ejemplo": "8 + 300 + 40 = 348."
      },
      {
-      "concepto": "DESORDENADAS",
-      "definicion": "PRIMERO LAS CENTENAS, DESPUÉS DECENAS Y UNIDADES.",
-      "ejemplo": "6 + 800 = 806"
+      "concepto": "FALTA UNA PARTE",
+      "definicion": "SI FALTA UNA PARTE, VA UN 0 EN SU LUGAR.",
+      "ejemplo": "900 + 5 = 905."
+     },
+     {
+      "concepto": "EL ORDEN",
+      "definicion": "LAS PARTES PUEDEN VENIR DESORDENADAS: LAS UBICAMOS POR SU VALOR.",
+      "ejemplo": "70 + 400 = 470."
      }
     ]
    }
@@ -772,14 +868,16 @@
     }
    ],
    "carpeta": [
-    "Un pedido tiene 2 cajas de 100, 4 bandejas de 10 y 1 suelto. ¿Qué número forma el pedido?",
-    "Si llega una caja más de 100, ¿qué número queda?",
-    "Si en cambio llega un paquete de 10, ¿qué número queda?"
+    "UN PEDIDO TIENE 2 CAJAS DE 100, 4 PAQUETES DE 10 Y 1 SUELTO. ¿QUÉ NÚMERO FORMA?",
+    "AL PEDIDO DE 241 LE LLEGA UNA CAJA MÁS DE 100. ¿QUÉ NÚMERO QUEDA?",
+    "AL 241 LE SUMÁS 10 Y DESPUÉS 1. ¿QUÉ NÚMERO QUEDA? ¿QUÉ CIFRAS CAMBIARON?",
+    "LUCAS DICE: «SI A 352 LE SUMO 10, QUEDA 452». ¿TIENE RAZÓN? ¿QUÉ NÚMERO QUEDA?"
    ],
    "carpeta_nivel": [
-    "recordar",
     "aplicar",
-    "aplicar"
+    "aplicar",
+    "analizar",
+    "error"
    ],
    "respuestas_carpeta": [
     [
@@ -789,7 +887,10 @@
      "341"
     ],
     [
-     "251"
+     "252"
+    ],
+    [
+     "NO, 362"
     ]
    ],
    "soluciones": {
@@ -797,8 +898,9 @@
     "solo": "740.",
     "carpeta": [
      "241.",
-     "341.",
-     "251."
+     "341: CAMBIA SOLO LA CIFRA DE LAS CENTENAS.",
+     "241 + 10 = 251; 251 + 1 = 252. CAMBIARON LAS DECENAS Y LAS UNIDADES.",
+     "NO. SUMAR 10 CAMBIA LAS DECENAS: 362. 452 SERÍA SUMAR 100."
     ]
    },
    "leccion": {
@@ -808,14 +910,14 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "UNA CIFRA CAMBIA",
-        "texto": "AL SUMAR <b>100</b> CAMBIAN LAS CENTENAS; AL SUMAR <b>10</b>, LAS DECENAS."
+        "texto": "SI SUMAMOS 100 CAMBIA SOLO LA CIFRA DE LAS CENTENAS; SI SUMAMOS 10, SOLO LA DE LAS DECENAS."
        },
        {
         "tipo": "lista",
         "items": [
-         "352 + 100 = 452.",
-         "426 + 10 = 436."
+         "LLEGA UNA CAJA: SUBE LA PRIMERA CIFRA.",
+         "LLEGA UN PAQUETE: SUBE LA DEL MEDIO.",
+         "LAS OTRAS CIFRAS NO SE MUEVEN."
         ]
        }
       ],
@@ -823,13 +925,17 @@
        "motor": "primeros",
        "p": {
         "modo": "cambia",
-        "op": 100
+        "op": 100,
+        "max": 899,
+        "ini": 263
        }
       },
       "ejercicio": {
        "motor": "primeros_x",
        "p": {
-        "modo": "cambia"
+        "modo": "cambia",
+        "op": 10,
+        "max": 999
        }
       }
      },
@@ -838,29 +944,34 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "UN SUELTO",
-        "texto": "AL SUMAR <b>1</b> CAMBIAN LAS UNIDADES: SALE EL SIGUIENTE."
+        "texto": "SI SUMAMOS 1 CAMBIA LA CIFRA DE LAS UNIDADES, COMO CUANDO SUBIMOS UN ESCALÓN."
        },
        {
         "tipo": "lista",
         "items": [
-         "739 + 1 = 740.",
-         "SI HAY UN 9, CAMBIA TAMBIÉN LA DE AL LADO."
+         "263, 264, 265: SOLO SUBE LA ÚLTIMA CIFRA.",
+         "LAS CENTENAS Y LAS DECENAS QUEDAN IGUAL.",
+         "AL LLEGAR A 9, SE ARMA UN PAQUETE NUEVO."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
+       "motor": "escalera",
        "p": {
-        "modo": "cambia",
-        "op": 1
+        "de": 1,
+        "desde": [
+         263,
+         418,
+         726
+        ]
        }
       },
       "ejercicio": {
-       "motor": "primeros_x",
+       "motor": "escalera_x",
        "p": {
-        "modo": "cambia",
-        "op": 1
+        "de": 1,
+        "min": 300,
+        "max": 900
        }
       }
      }
@@ -868,13 +979,18 @@
     "recuerda": [
      {
       "concepto": "SUMAR 100",
-      "definicion": "CAMBIA LA CIFRA DE LAS CENTENAS.",
-      "ejemplo": "619 + 100 = 719"
+      "definicion": "AL SUMAR 100 CAMBIA SOLO LA CIFRA DE LAS CENTENAS.",
+      "ejemplo": "263 + 100 = 363."
      },
      {
-      "concepto": "SUMAR 10 O 1",
-      "definicion": "CAMBIAN LAS DECENAS O LAS UNIDADES.",
-      "ejemplo": "245 + 10 = 255"
+      "concepto": "SUMAR 10",
+      "definicion": "AL SUMAR 10 CAMBIA SOLO LA CIFRA DE LAS DECENAS.",
+      "ejemplo": "263 + 10 = 273."
+     },
+     {
+      "concepto": "SUMAR 1",
+      "definicion": "AL SUMAR 1 CAMBIA LA CIFRA DE LAS UNIDADES.",
+      "ejemplo": "263 + 1 = 264."
      }
     ]
    }
@@ -883,319 +999,404 @@
  "act": {
   "1": [
    {
-    "t": "multiple_choice",
-    "p": "¿CUÁNTO VALE EL 5 EN 452?",
-    "o": [
-     "5",
-     "50",
-     "500"
-    ],
-    "r": {
-     "correcta": "50"
+    "t": "classify",
+    "p": "[[esquema]] ¿CUÁNTO VALE EL 3 EN CADA NÚMERO?",
+    "o": {
+     "elementos": [
+      "312",
+      "365",
+      "135",
+      "831",
+      "473",
+      "903"
+     ],
+     "categorias": [
+      "VALE 300",
+      "VALE 30",
+      "VALE 3"
+     ]
     },
-    "e": "ESTÁ EN LAS DECENAS.",
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "¿EN CUÁL NÚMERO EL 7 VALE 700?",
-    "o": [
-     "718",
-     "171",
-     "257"
-    ],
     "r": {
-     "correcta": "718"
+     "categorias": {
+      "312": "VALE 300",
+      "365": "VALE 300",
+      "135": "VALE 30",
+      "831": "VALE 30",
+      "473": "VALE 3",
+      "903": "VALE 3"
+     }
     },
-    "e": "EN 718 EL 7 ESTÁ EN LAS CENTENAS.",
+    "e": "DEPENDE DEL LUGAR.",
     "n": "analizar"
    },
    {
     "t": "matching",
-    "p": "EN EL 333, UNÍ CADA 3 CON LO QUE VALE.",
+    "p": "[[memorama]] UNÍ CADA CIFRA DEL 574 CON LO QUE VALE.",
     "o": {
      "izquierda": [
-      "EL PRIMER 3",
-      "EL SEGUNDO 3",
-      "EL TERCER 3"
+      "EL 5",
+      "EL 7",
+      "EL 4"
      ],
      "derecha": [
-      "3",
-      "300",
-      "30"
+      "500",
+      "70",
+      "4"
      ]
     },
     "r": {
      "pares": {
-      "EL PRIMER 3": "300",
-      "EL SEGUNDO 3": "30",
-      "EL TERCER 3": "3"
+      "EL 5": "500",
+      "EL 7": "70",
+      "EL 4": "4"
      }
     },
-    "e": "300, 30 Y 3.",
-    "n": "analizar"
+    "e": "CENTENAS, DECENAS Y UNIDADES.",
+    "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "LEO DICE QUE EN 628 EL 2 VALE 2. ¿CUÁNTO VALE DE VERDAD?",
+    "p": "[[comparar]] ¿QUIÉN TIENE RAZÓN SOBRE EL 333?",
     "o": [
-     "20",
-     "2",
-     "200"
+     "SOFI: VALEN 300, 30 Y 3",
+     "TOMI: LOS TRES VALEN 3"
     ],
     "r": {
-     "correcta": "20"
+     "correcta": "SOFI: VALEN 300, 30 Y 3"
     },
-    "e": "ESTÁ EN LAS DECENAS: VALE 20.",
+    "e": "EL LUGAR CAMBIA EL VALOR.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LUCAS ESCRIBIÓ CUÁNTO VALE CADA CIFRA DEL 245. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EL 2 VALE 200",
+      "EL 4 VALE 4",
+      "EL 5 VALE 5"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "EL 4 ESTÁ EN LAS DECENAS: VALE 40.",
     "n": "error"
    }
   ],
   "2": [
    {
-    "t": "multiple_choice",
-    "p": "¿CÓMO SE DESARMA 465?",
-    "o": [
-     "400 + 60 + 5",
-     "4 + 6 + 5",
-     "40 + 60 + 50"
-    ],
-    "r": {
-     "correcta": "400 + 60 + 5"
-    },
-    "e": "CADA CIFRA VALE SEGÚN SU LUGAR.",
-    "n": "aplicar"
-   },
-   {
     "t": "fill_blank",
-    "p": "COMPLETÁ: 708 = 700 + ___",
+    "p": "[[secuencia]] COMPLETÁ: 465 = 400 + ___ + 5",
     "o": {},
     "r": {
      "huecos": [
       [
-       "8"
+       "60"
       ]
      ]
     },
-    "e": "NO HAY DECENAS.",
+    "e": "EL 6 VALE 60.",
     "n": "aplicar"
-   },
-   {
-    "t": "fill_blank",
-    "p": "COMPLETÁ: 539 = ___ + 30 + 9",
-    "o": {},
-    "r": {
-     "huecos": [
-      [
-       "500"
-      ]
-     ]
-    },
-    "e": "EL 5 VALE 500.",
-    "n": "aplicar"
-   },
-   {
-    "t": "classify",
-    "p": "¿ESTÁ BIEN DESARMADO?",
-    "o": {
-     "elementos": [
-      "275 = 200 + 70 + 5",
-      "381 = 3 + 8 + 1",
-      "604 = 600 + 4",
-      "916 = 90 + 10 + 6"
-     ],
-     "categorias": [
-      "BIEN",
-      "MAL"
-     ]
-    },
-    "r": {
-     "categorias": {
-      "275 = 200 + 70 + 5": "BIEN",
-      "381 = 3 + 8 + 1": "MAL",
-      "604 = 600 + 4": "BIEN",
-      "916 = 90 + 10 + 6": "MAL"
-     }
-    },
-    "e": "CADA CIFRA VALE SEGÚN SU LUGAR.",
-    "n": "analizar"
-   }
-  ],
-  "3": [
-   {
-    "t": "numeric",
-    "p": "¿QUÉ NÚMERO ES 300 + 50 + 1?",
-    "o": {},
-    "r": {
-     "acepta": [
-      351
-     ]
-    },
-    "e": "3 CENTENAS, 5 DECENAS Y 1 UNIDAD.",
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "SOFI DICE QUE 600 + 8 ES 68. ¿QUÉ NÚMERO ES?",
-    "o": [
-     "608",
-     "68",
-     "6.008"
-    ],
-    "r": {
-     "correcta": "608"
-    },
-    "e": "NO HAY DECENAS: VA UN 0.",
-    "n": "error"
-   },
-   {
-    "t": "numeric",
-    "p": "[[problema]] ROSA ARMÓ UN PEDIDO CON 4 + 90 + 700 ALFAJORES. ¿QUÉ NÚMERO FORMA?",
-    "o": {},
-    "r": {
-     "acepta": [
-      794
-     ]
-    },
-    "e": "ORDENAMOS: 700 + 90 + 4 = 794.",
-    "n": "analizar",
-    "neutro": {
-     "p": "ROSA ARMÓ UN PEDIDO CON 4 + 90 + 700 GALLETAS. ¿QUÉ NÚMERO FORMA?"
-    }
    },
    {
     "t": "matching",
-    "p": "UNÍ CADA SUMA CON SU NÚMERO.",
+    "p": "[[causas]] UNÍ CADA NÚMERO CON CÓMO SE DESARMA.",
     "o": {
      "izquierda": [
-      "200 + 5",
-      "200 + 50",
-      "20 + 5"
+      "639",
+      "609",
+      "690"
      ],
      "derecha": [
-      "250",
-      "25",
-      "205"
+      "600 + 30 + 9",
+      "600 + 9",
+      "600 + 90"
      ]
     },
     "r": {
      "pares": {
-      "200 + 5": "205",
-      "200 + 50": "250",
-      "20 + 5": "25"
+      "639": "600 + 30 + 9",
+      "609": "600 + 9",
+      "690": "600 + 90"
      }
     },
-    "e": "205, 250 Y 25.",
+    "e": "EL CERO NO SE SUMA.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "¿CÓMO SE DESARMA EL 708?",
+    "o": [
+     "700 + 8",
+     "70 + 8",
+     "700 + 80"
+    ],
+    "r": {
+     "correcta": "700 + 8"
+    },
+    "e": "LAS DECENAS SON 0.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI DESARMÓ NÚMEROS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "583 = 500 + 80 + 3",
+      "465 = 4 + 6 + 5",
+      "604 = 600 + 4"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "465 = 400 + 60 + 5.",
+    "n": "error"
+   }
+  ],
+  "3": [
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA SUMA CON SU NÚMERO.",
+    "o": {
+     "izquierda": [
+      "200 + 40 + 3",
+      "800 + 6",
+      "500 + 70"
+     ],
+     "derecha": [
+      "243",
+      "806",
+      "570"
+     ]
+    },
+    "r": {
+     "pares": {
+      "200 + 40 + 3": "243",
+      "800 + 6": "806",
+      "500 + 70": "570"
+     }
+    },
+    "e": "CADA PARTE EN SU LUGAR; SI FALTA UNA, VA 0.",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "[[problema]] ¿QUÉ NÚMERO ES 9 + 50 + 700?",
+    "o": {},
+    "r": {
+     "acepta": [
+      759
+     ]
+    },
+    "e": "700 + 50 + 9 = 759.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] SOFI Y TOMI ARMAN 900 + 5. ¿QUIÉN TIENE RAZÓN?",
+    "o": [
+     "SOFI: 905",
+     "TOMI: 95"
+    ],
+    "r": {
+     "correcta": "SOFI: 905"
+    },
+    "e": "EL 0 GUARDA EL LUGAR DE LAS DECENAS.",
+    "n": "analizar"
+   },
+   {
+    "t": "multi_select",
+    "p": "TOCÁ LAS SUMAS QUE DAN 470.",
+    "o": [
+     "400 + 70",
+     "70 + 400",
+     "400 + 7",
+     "40 + 70"
+    ],
+    "r": {
+     "correctas": [
+      "400 + 70",
+      "70 + 400"
+     ]
+    },
+    "e": "EL ORDEN DE LAS PARTES NO IMPORTA.",
     "n": "analizar"
    }
   ],
   "4": [
    {
-    "t": "numeric",
-    "p": "ROSA TIENE 352. LLEGA UNA CAJA DE 100. ¿CUÁNTO TIENE?",
-    "o": {},
-    "r": {
-     "acepta": [
-      452
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA CUENTA CON SU RESULTADO.",
+    "o": {
+     "izquierda": [
+      "352 + 100",
+      "352 + 10",
+      "352 + 1"
+     ],
+     "derecha": [
+      "452",
+      "362",
+      "353"
      ]
     },
-    "e": "CAMBIAN LAS CENTENAS.",
+    "r": {
+     "pares": {
+      "352 + 100": "452",
+      "352 + 10": "362",
+      "352 + 1": "353"
+     }
+    },
+    "e": "CAMBIA UNA SOLA CIFRA CADA VEZ.",
     "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "426 + 10. ¿QUÉ CIFRA CAMBIA?",
-    "o": [
-     "LA DE LAS DECENAS",
-     "LA DE LAS UNIDADES",
-     "LA DE LAS CENTENAS"
-    ],
-    "r": {
-     "correcta": "LA DE LAS DECENAS"
+    "t": "classify",
+    "p": "[[esquema]] ¿QUÉ CIFRA CAMBIA?",
+    "o": {
+     "elementos": [
+      "241 + 100",
+      "518 + 100",
+      "241 + 10",
+      "518 + 10",
+      "241 + 1",
+      "518 + 1"
+     ],
+     "categorias": [
+      "CENTENAS",
+      "DECENAS",
+      "UNIDADES"
+     ]
     },
-    "e": "426 + 10 = 436.",
+    "r": {
+     "categorias": {
+      "241 + 100": "CENTENAS",
+      "518 + 100": "CENTENAS",
+      "241 + 10": "DECENAS",
+      "518 + 10": "DECENAS",
+      "241 + 1": "UNIDADES",
+      "518 + 1": "UNIDADES"
+     }
+    },
+    "e": "100 CAMBIA CENTENAS, 10 DECENAS Y 1 UNIDADES.",
     "n": "analizar"
    },
    {
-    "t": "fill_blank",
-    "p": "COMPLETÁ: 518 + 100 = ___",
-    "o": {},
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ DE MENOR A MAYOR.",
+    "o": [
+     "452",
+     "353",
+     "362",
+     "352"
+    ],
     "r": {
-     "huecos": [
-      [
-       "618"
-      ]
+     "orden": [
+      "352",
+      "353",
+      "362",
+      "452"
      ]
     },
-    "e": "CAMBIAN LAS CENTENAS.",
+    "e": "SUMAR 1, 10 Y 100 LO HACE CADA VEZ MAYOR.",
     "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "JUAN HIZO 245 + 10 Y LE DIO 246. ¿CUÁNTO DA DE VERDAD?",
-    "o": [
-     "255",
-     "246",
-     "345"
-    ],
-    "r": {
-     "correcta": "255"
+    "t": "tap_text",
+    "p": "[[error]] LUCAS HIZO CUENTAS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "352 + 1 = 353",
+      "352 + 10 = 452",
+      "352 + 100 = 452"
+     ],
+     "modo": "lineas"
     },
-    "e": "SUMAR 10 CAMBIA LAS DECENAS.",
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "352 + 10 = 362.",
     "n": "error"
    }
   ],
   "5": [
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CUÁNTO VALE EL 9 EN 290?",
+    "p": "[[escape]] SE DESARMA COMO 800 + 6. ¿QUÉ NÚMERO ES?",
     "o": [
-     "90",
-     "9"
+     "806",
+     "86",
+     "860"
     ],
     "r": {
-     "correcta": "90"
+     "correcta": "806"
     },
-    "e": "ESTÁ EN LAS DECENAS.",
-    "tiempo": 30,
+    "e": "EL 0 GUARDA EL LUGAR DE LAS DECENAS.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:4,0,h,5;0,3,v,5;4,0,v,4;1,2,h,4]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) CADA SIGNO DE UN NÚMERO ___ 2) DICE CUÁNTO VALE UNA CIFRA ___ 3) GUARDA EL LUGAR VACÍO ___ 4) ASÍ ESCRIBIMOS UN NÚMERO DESARMADO ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "CIFRA",
+       "cifra"
+      ],
+      [
+       "LUGAR",
+       "lugar"
+      ],
+      [
+       "CERO",
+       "cero"
+      ],
+      [
+       "SUMA",
+       "suma"
+      ]
+     ]
+    },
+    "e": "CIFRA, LUGAR, CERO Y SUMA.",
+    "n": "recordar"
+   },
+   {
+    "t": "short_answer",
+    "p": "[[armar:LUGAR:📍]] LA CIFRA VALE SEGÚN SU… ARMÁ LA PALABRA.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "LUGAR",
+      "lugar",
+      "Lugar",
+      "EL LUGAR",
+      "el lugar",
+      "El lugar"
+     ]
+    },
+    "e": "CADA CIFRA VALE SEGÚN SU LUGAR.",
     "n": "aplicar"
    },
    {
     "t": "numeric",
-    "p": "RELÁMPAGO. ¿QUÉ NÚMERO ES 400 + 20 + 1?",
+    "p": "¿QUÉ NÚMERO ES 400 + 30 + 7?",
     "o": {},
     "r": {
      "acepta": [
-      421
+      437
      ]
     },
-    "e": "4 CENTENAS, 2 DECENAS Y 1 UNIDAD.",
-    "tiempo": 30,
-    "n": "aplicar"
-   },
-   {
-    "t": "numeric",
-    "p": "RELÁMPAGO. 518 + 100 = ___",
-    "o": {},
-    "r": {
-     "acepta": [
-      618
-     ]
-    },
-    "e": "CAMBIAN LAS CENTENAS.",
-    "tiempo": 30,
-    "n": "aplicar"
-   },
-   {
-    "t": "numeric",
-    "p": "RELÁMPAGO. 739 + 1 = ___",
-    "o": {},
-    "r": {
-     "acepta": [
-      740
-     ]
-    },
-    "e": "739, 740.",
-    "tiempo": 40,
+    "e": "437.",
     "n": "aplicar"
    }
   ]
@@ -1205,31 +1406,14 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "¿CUÁNTO VALE EL 3 EN 538?",
+    "p": "EN 574, ¿CUÁNTO VALE EL 5?",
     "o": [
-     "3",
-     "30",
-     "300"
+     "500",
+     "5",
+     "50"
     ],
     "r": {
-     "correcta": "30"
-    },
-    "e": "ESTÁ EN LAS DECENAS.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "multiple_choice",
-    "p": "¿CUÁNTO VALE EL 6 EN 614?",
-    "o": [
-     "6",
-     "60",
-     "600"
-    ],
-    "r": {
-     "correcta": "600"
+     "correcta": "500"
     },
     "e": "ESTÁ EN LAS CENTENAS.",
     "n": "aplicar"
@@ -1239,47 +1423,50 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "EN 444, ¿VALEN LO MISMO LOS TRES 4?",
+    "p": "EN 245, ¿CUÁNTO VALE EL 4?",
     "o": [
-     "SÍ",
-     "NO"
+     "40",
+     "4",
+     "400"
     ],
     "r": {
-     "correcta": "NO"
+     "correcta": "40"
     },
-    "e": "VALEN 400, 40 Y 4.",
-    "n": "analizar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "¿CÓMO SE DESARMA 382?",
-    "o": [
-     "300 + 80 + 2",
-     "3 + 8 + 2",
-     "30 + 80 + 2"
-    ],
-    "r": {
-     "correcta": "300 + 80 + 2"
-    },
-    "e": "UNA PARTE POR CIFRA.",
+    "e": "ESTÁ EN LAS DECENAS.",
     "n": "aplicar"
    }
   ],
   [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE EN EL 333 LOS TRES 3 VALEN LO MISMO. ¿QUÉ LE DIRÍAS?",
+    "o": [
+     "QUE VALEN 300, 30 Y 3",
+     "QUE TIENE RAZÓN",
+     "QUE VALEN 3, 3 Y 3"
+    ],
+    "r": {
+     "correcta": "QUE VALEN 300, 30 Y 3"
+    },
+    "e": "EL LUGAR CAMBIA EL VALOR.",
+    "n": "error"
+   }
+  ],
+  [
    2,
    {
-    "t": "numeric",
-    "p": "905 = 900 + ___",
+    "t": "fill_blank",
+    "p": "COMPLETÁ: 639 = 600 + ___ + 9",
     "o": {},
     "r": {
-     "acepta": [
-      5
+     "huecos": [
+      [
+       "30"
+      ]
      ]
     },
-    "e": "NO HAY DECENAS.",
+    "e": "EL 3 VALE 30.",
     "n": "aplicar"
    }
   ],
@@ -1287,16 +1474,33 @@
    2,
    {
     "t": "multiple_choice",
-    "p": "TOMI DICE: 253 ES 2 + 5 + 3. ¿CÓMO ES?",
+    "p": "¿CÓMO SE DESARMA EL 708?",
     "o": [
-     "200 + 50 + 3",
-     "2 + 5 + 3",
-     "20 + 5 + 3"
+     "700 + 8",
+     "70 + 8",
+     "7 + 0 + 8"
     ],
     "r": {
-     "correcta": "200 + 50 + 3"
+     "correcta": "700 + 8"
     },
-    "e": "TOMI SE EQUIVOCÓ: CADA CIFRA VALE SEGÚN SU LUGAR.",
+    "e": "LAS DECENAS SON 0.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE 465 ES 4 + 6 + 5. ¿CUÁNTO VALE EL 4?",
+    "o": [
+     "400",
+     "4",
+     "40"
+    ],
+    "r": {
+     "correcta": "400"
+    },
+    "e": "ESTÁ EN LAS CENTENAS.",
     "n": "error"
    }
   ],
@@ -1304,14 +1508,14 @@
    3,
    {
     "t": "numeric",
-    "p": "¿QUÉ NÚMERO ES 700 + 40 + 6?",
+    "p": "¿QUÉ NÚMERO ES 200 + 40 + 3?",
     "o": {},
     "r": {
      "acepta": [
-      746
+      243
      ]
     },
-    "e": "7 CENTENAS, 4 DECENAS Y 6 UNIDADES.",
+    "e": "243.",
     "n": "aplicar"
    }
   ],
@@ -1319,31 +1523,46 @@
    3,
    {
     "t": "numeric",
-    "p": "¿QUÉ NÚMERO ES 5 + 60 + 200?",
+    "p": "¿QUÉ NÚMERO ES 800 + 6?",
     "o": {},
     "r": {
      "acepta": [
-      265
+      806
      ]
     },
-    "e": "ORDENAMOS: 200 + 60 + 5.",
-    "n": "analizar"
+    "e": "VA UN 0 EN LAS DECENAS.",
+    "n": "aplicar"
    }
   ],
   [
    3,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ NÚMERO ES 400 + 3?",
+    "p": "SOFI ARMÓ 500 + 70 Y ESCRIBIÓ 57. ¿QUÉ NÚMERO ES?",
     "o": [
-     "43",
-     "403",
-     "4.003"
+     "570",
+     "57",
+     "507"
     ],
     "r": {
-     "correcta": "403"
+     "correcta": "570"
     },
-    "e": "NO HAY DECENAS: VA UN 0.",
+    "e": "FALTAN UNIDADES: VA UN 0.",
+    "n": "error"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "numeric",
+    "p": "A 241 LE SUMÁS 100. ¿QUÉ NÚMERO QUEDA?",
+    "o": {},
+    "r": {
+     "acepta": [
+      341
+     ]
+    },
+    "e": "CAMBIA LA CIFRA DE LAS CENTENAS.",
     "n": "aplicar"
    }
   ],
@@ -1351,47 +1570,60 @@
    4,
    {
     "t": "numeric",
-    "p": "619 + 100 = ___",
+    "p": "A 241 LE SUMÁS 10. ¿QUÉ NÚMERO QUEDA?",
     "o": {},
     "r": {
      "acepta": [
-      719
+      251
      ]
     },
-    "e": "CAMBIAN LAS CENTENAS.",
+    "e": "CAMBIA LA CIFRA DE LAS DECENAS.",
     "n": "aplicar"
    }
   ],
   [
    4,
    {
-    "t": "numeric",
-    "p": "245 + 10 = ___",
-    "o": {},
-    "r": {
-     "acepta": [
-      255
+    "t": "classify",
+    "p": "¿QUÉ CIFRA CAMBIA?",
+    "o": {
+     "elementos": [
+      "352 + 100",
+      "352 + 10",
+      "352 + 1"
+     ],
+     "categorias": [
+      "CENTENAS",
+      "DECENAS",
+      "UNIDADES"
      ]
     },
-    "e": "CAMBIAN LAS DECENAS.",
-    "n": "aplicar"
+    "r": {
+     "categorias": {
+      "352 + 100": "CENTENAS",
+      "352 + 10": "DECENAS",
+      "352 + 1": "UNIDADES"
+     }
+    },
+    "e": "CADA SUMA CAMBIA UNA CIFRA.",
+    "n": "analizar"
    }
   ],
   [
    4,
    {
     "t": "multiple_choice",
-    "p": "ROSA TENÍA 352 Y AHORA 362. ¿QUÉ LLEGÓ?",
+    "p": "A 352 LE SUMAMOS 1. ¿QUÉ NÚMERO QUEDA?",
     "o": [
-     "UN PAQUETE DE 10",
-     "UNA CAJA DE 100",
-     "UN SUELTO"
+     "353",
+     "362",
+     "452"
     ],
     "r": {
-     "correcta": "UN PAQUETE DE 10"
+     "correcta": "353"
     },
-    "e": "CAMBIARON LAS DECENAS.",
-    "n": "analizar"
+    "e": "CAMBIA LA CIFRA DE LAS UNIDADES.",
+    "n": "recordar"
    }
   ]
  ]

@@ -377,6 +377,8 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Sociales | `album_final` / `album_final_x` | Pasos para armar el álbum del año. Práctica: ordenar los pasos. |
 | Matemática (Medio) | `escalera` / `escalera_x` | Escalera de números (Matemática 2, misión 1): la serie sube o baja de 1 o de 10 escalón por escalón (`de`, `dir`: baja, `desde`: lista de inicios). Práctica: el número del escalón que falta (`min`, `max`, `dir`: baja o mezcla). |
 | Matemática (Medio) | `comparar_cifras` / `comparar_cifras_x` | Comparar dos números de tres cifras columna por columna (centenas, decenas, unidades) hasta encontrar el mayor; signos > y <. Práctica: elegir el signo. |
+| Matemática (Medio) | `desarmar` / `desarmar_x` | Desarmar un número de tres cifras en centenas + decenas + unidades (p.nums); el 0 no se suma. Práctica: escribir lo que vale cada parte (p.cero). |
+| Matemática (Medio) | `armar_num` / `armar_num_x` | Armar un número desde sus partes, aunque vengan desordenadas (p.sumas); si falta una parte va un 0. Práctica: escribir el número. |
 | Inglés | `vocab` / `vocab_x` | `tema`: numbers, colours, family, body, animals, food, clothes, house, weather, feelings, places, jobs; práctica `modo`: escuchar, leer. Con audio 🔊 |
 | Inglés | `rutina` / `rutina_x` | daily routine con reloj (o'clock) |
 | Inglés | `frase_en` / `frase_en_x` | quién + qué hace + el resto |
