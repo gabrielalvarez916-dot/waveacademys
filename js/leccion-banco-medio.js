@@ -1773,6 +1773,69 @@
         { vis: bandD(g, n, em, g, g) + card('✅ <b>' + g + ' × ' + n + ' = ' + g * n + '</b>'), txt: 'CON GRUPOS IGUALES <b>MULTIPLICAMOS</b>: ' + g + ' × ' + n + ' = ' + g * n + '.' }]; });
   } };
 
+  // ============ ORGANIZACIONES RECTANGULARES (Matemática 2, misión 14): filas, columnas y arreglos ============
+  function grillaR(f, c, em, o) { o = o || {}; var s = '<div class="md-grid" style="grid-template-columns:repeat(' + c + ',auto)">';
+    for (var i = 0; i < f; i++) for (var j = 0; j < c; j++) { var cl = (o.fila === i || (o.filas != null && i < o.filas) ? ' fi' : '') + (o.col === j ? ' co' : '') + (o.falta && i === f - 1 && j >= c - o.falta ? ' no' : ''); s += '<i class="' + cl + '">' + (o.falta && i === f - 1 && j >= c - o.falta ? '' : em) + '</i>'; }
+    s += '</div>'; if (o.nums) { s = '<div class="md-gridw">' + s + '<div class="md-gnum">'; for (i = 0; i < f; i++) s += '<b class="' + (i < o.nums ? '' : 'nada') + '">' + (i < o.nums ? c * (i + 1) : '') + '</b>'; s += '</div></div>'; } return s; }
+  var EMG = ['🍪', '🌷', '⭐', '🪑', '🥚', '🟫'];
+  M.fila_columna = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var L = p.casos || [[3, 5], [2, 7], [4, 6], [5, 2]];
+    escena(el, sel('c', 'Arreglo', L.map(function (x, i) { return [i, x[0] + ' FILAS DE ' + x[1]]; }), 0), function (o) { var k = +(o.c || 0), c = L[k] || L[0], f = c[0], co = c[1], em = EMG[k % EMG.length];
+      return [{ vis: grillaR(f, co, em), txt: 'LAS COSAS ESTÁN <b>ORDENADAS</b> EN FILAS Y COLUMNAS.' },
+        { vis: grillaR(f, co, em, { fila: 0 }), txt: 'UNA <b>FILA</b> VA <b>ACOSTADA</b>, DE LADO A LADO ↔.' },
+        { vis: grillaR(f, co, em, { filas: f }), txt: 'CONTAMOS LAS FILAS: HAY <b>' + f + ' FILAS</b>.' },
+        { vis: grillaR(f, co, em, { col: 0 }), txt: 'UNA <b>COLUMNA</b> VA <b>PARADA</b>, DE ARRIBA ABAJO ↕.' },
+        { vis: grillaR(f, co, em) + card('<b>' + f + '</b> FILAS · <b>' + co + '</b> COLUMNAS'), txt: 'CONTAMOS LAS COLUMNAS: HAY <b>' + co + '</b>. CADA FILA TIENE ' + co + '.' }]; });
+  } };
+  M.fila_columna_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    respuesta(el, api, function () { var f = R(2, 5), c = R(2, 6); while (c === f) c = R(2, 6);
+      return { cons: '¿CUÁNTAS FILAS Y CUÁNTAS COLUMNAS TIENE?', html: grillaR(f, c, pick(EMG)), campos: [{ lab: 'FILAS:', v: f }, { lab: 'COLUMNAS:', v: c }], ayuda: 'LAS FILAS VAN ACOSTADAS ↔ Y LAS COLUMNAS PARADAS ↕.', bien: '¡MUY BIEN! ' + f + ' FILAS Y ' + c + ' COLUMNAS.' }; });
+  } };
+  M.es_arreglo = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var L = p.casos || [[3, 6, 1], [2, 7, 2], [4, 4, 1]];
+    escena(el, sel('c', 'Caso', L.map(function (x, i) { return [i, x[0] + ' FILAS DE ' + x[1]]; }), 0), function (o) { var c = L[+(o.c || 0)] || L[0], f = c[0], co = c[1], fa = c[2];
+      return [{ vis: grillaR(f, co, '🟢'), txt: 'UN <b>ARREGLO RECTANGULAR</b> TIENE FILAS IGUALES: TODAS CON LA MISMA CANTIDAD.' },
+        { vis: grillaR(f, co, '🟢') + card('✅ FORMA UN RECTÁNGULO'), txt: 'ESTE SÍ: ' + f + ' FILAS DE ' + co + '. EL CONTORNO ES UN RECTÁNGULO.' },
+        { vis: grillaR(f, co, '🟢', { falta: fa }), txt: 'AHORA A LA ÚLTIMA FILA LE FALTA' + (fa > 1 ? 'N ' + fa : ' UNO') + '.' },
+        { vis: grillaR(f, co, '🟢', { falta: fa }) + card('❌ NO ES UN ARREGLO', 'mal'), txt: 'LAS FILAS YA NO SON IGUALES: <b>NO ES UN ARREGLO</b> RECTANGULAR.' }]; });
+  } };
+  M.es_arreglo_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    elegir(el, api, function () { var f = R(2, 4), c = R(3, 6), ok = Math.random() < .5;
+      return { cons: '¿ES UN ARREGLO RECTANGULAR?', html: grillaR(f, c, pick(EMG), ok ? {} : { falta: R(1, 2) }), ops: ['SÍ, FILAS IGUALES', 'NO, UNA FILA TIENE MENOS'], ok: ok ? 'SÍ, FILAS IGUALES' : 'NO, UNA FILA TIENE MENOS', ayuda: 'CONTÁ CUÁNTOS HAY EN CADA FILA.', bien: ok ? '¡MUY BIEN! ' + f + ' FILAS DE ' + c + '.' : '¡MUY BIEN! LA ÚLTIMA FILA TIENE MENOS.' }; });
+  } };
+  M.armar_arreglo = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var L = p.nums || [18, 16, 15, 14];
+    escena(el, sel('n', 'Cantidad', L.map(function (x) { return [x, String(x)]; }), L[0]), function (o) { var n = +(o.n || L[0]), D = []; for (var f = 2; f < n; f++) if (n % f === 0) D.push(f);
+      var P = [{ vis: card('<b>' + n + '</b> 🧁'), txt: 'QUEREMOS ORDENAR <b>' + n + '</b> EN FILAS IGUALES. ¿DE QUÉ FORMAS SE PUEDE?' }];
+      D.forEach(function (f) { P.push({ vis: grillaR(f, n / f, '🧁') + card(f + ' FILAS DE ' + n / f), txt: '<b>' + f + ' FILAS DE ' + n / f + '</b>: ' + f + ' × ' + n / f + ' = ' + n + '.' }); });
+      P.push({ vis: card('<b>' + D.map(function (f) { return f + ' × ' + n / f; }).join(' · ') + '</b>'), txt: 'HAY ' + D.length + ' FORMAS DE ARMAR UN ARREGLO CON ' + n + '. TODAS DAN ' + n + '.' });
+      return P; });
+  } };
+  M.armar_arreglo_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    elegir(el, api, function () { var n = pick([6, 8, 10, 12, 15, 16, 20]), D = []; for (var f = 2; f < n; f++) if (n % f === 0) D.push(f); var f0 = pick(D), ok = f0 + ' FILAS DE ' + n / f0, bad = []; for (f = 2; f <= 5; f++) if (n % f) bad.push(f + ' FILAS DE ' + Math.floor(n / f));
+      return { cons: '¿CON CUÁL ARMÁS UN ARREGLO DE <b>' + n + '</b>?', html: card('<b>' + n + '</b> 🧁'), ops: mezclar([ok].concat(mezclar(bad).slice(0, 2))), ok: ok, ayuda: 'MULTIPLICÁ FILAS × CADA FILA: TIENE QUE DAR ' + n + '.', bien: '¡MUY BIEN! ' + f0 + ' × ' + n / f0 + ' = ' + n + '.' }; });
+  } };
+  M.contar_arreglo = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var L = p.casos || [[4, 6], [3, 7], [2, 9], [5, 3]];
+    escena(el, sel('c', 'Arreglo', L.map(function (x, i) { return [i, x[0] + ' FILAS DE ' + x[1]]; }), 0), function (o) { var k = +(o.c || 0), c = L[k] || L[0], f = c[0], co = c[1], em = EMG[(k + 2) % EMG.length], P = [{ vis: grillaR(f, co, em), txt: '¿CUÁNTOS HAY? NO HACE FALTA CONTAR DE A UNO.' }];
+      for (var i = 1; i <= f; i++) P.push({ vis: grillaR(f, co, em, { filas: i, nums: i }), txt: i === 1 ? 'CADA FILA TIENE <b>' + co + '</b>.' : 'SUMAMOS OTRA FILA: <b>' + co * i + '</b>.' });
+      P.push({ vis: grillaR(f, co, em, { nums: f }) + card('<b>' + f + ' × ' + co + ' = ' + f * co + '</b>'), txt: 'ES MÁS CORTO MULTIPLICAR <b>FILAS × COLUMNAS</b>: ' + f + ' × ' + co + ' = ' + f * co + '.' });
+      return P; });
+  } };
+  M.contar_arreglo_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    respuesta(el, api, function () { var f = R(2, 5), c = R(2, 6), em = pick(EMG);
+      return { cons: 'ESCRIBÍ LA MULTIPLICACIÓN Y CUÁNTOS HAY.', html: grillaR(f, c, em), campos: [{ lab: 'FILAS:', v: f }, { lab: '× COLUMNAS:', v: c }, { lab: 'TOTAL:', v: f * c }], ayuda: 'CONTÁ LAS FILAS Y LO QUE HAY EN UNA FILA. DESPUÉS MULTIPLICÁ.', bien: '¡MUY BIEN! ' + f + ' × ' + c + ' = ' + f * c + '.' }; });
+  } };
+  M.girar_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    elegir(el, api, function () { var f = R(2, 5), c = R(2, 6); while (c === f) c = R(2, 6); var ok = c + ' × ' + f;
+      return { cons: 'SI GIRAMOS ESTE ARREGLO DE <b>' + f + ' × ' + c + '</b>, ¿QUÉ CUENTA QUEDA? ¿CAMBIA EL TOTAL?', html: grillaR(f, c, '🔷'), ops: mezclar([ok + ': DA LO MISMO', c + ' × ' + f + ': DA MÁS', f + ' + ' + c + ': DA LO MISMO']), ok: ok + ': DA LO MISMO', ayuda: 'AL GIRAR, LAS FILAS PASAN A SER COLUMNAS. LOS OBJETOS SON LOS MISMOS.', bien: '¡MUY BIEN! ' + f + ' × ' + c + ' = ' + c + ' × ' + f + ' = ' + f * c + '.' }; });
+  } };
+  var PROBA = [['EN EL ACTO HAY 3 FILAS DE 8 SILLAS.', 3, 8, 'SILLAS', '🪑'], ['UNA CAJA TIENE 2 FILAS DE 3 HUEVOS.', 2, 3, 'HUEVOS', '🥚'], ['UN PATIO TIENE 4 FILAS DE 6 BALDOSAS.', 4, 6, 'BALDOSAS', '🟫'], ['UNA BARRA TIENE 2 FILAS DE 8 CUADRADITOS.', 2, 8, 'CUADRADITOS', '🍫']];
+  M.arreglo_problema = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('c', 'Problema', PROBA.map(function (x, i) { return [i, x[3]]; }), 0), function (o) { var c = PROBA[+(o.c || 0)] || PROBA[0], f = c[1], co = c[2];
+      return [{ vis: card(c[0] + ' ¿CUÁNTOS ' + c[3] + ' HAY?'), txt: 'LEEMOS Y BUSCAMOS EL <b>ARREGLO</b>: FILAS Y CUÁNTOS EN CADA FILA.' },
+        { vis: card('FILAS: <b>' + f + '</b> · EN CADA FILA: <b>' + co + '</b>'), txt: 'HAY <b>' + f + ' FILAS</b> CON <b>' + co + '</b> EN CADA UNA.' },
+        { vis: grillaR(f, co, c[4]), txt: 'LO DIBUJAMOS COMO UN RECTÁNGULO.' },
+        { vis: grillaR(f, co, c[4]) + card('<b>' + f + ' × ' + co + ' = ' + f * co + '</b>'), txt: 'MULTIPLICAMOS FILAS × COLUMNAS: ' + f + ' × ' + co + ' = ' + f * co + '.' },
+        { vis: card('HAY <b>' + f * co + ' ' + c[3] + '</b>'), txt: 'RESPONDEMOS: HAY <b>' + f * co + ' ' + c[3] + '</b>.' }]; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);
@@ -3083,6 +3146,7 @@
     '.md-hist{display:flex;flex-direction:column;gap:5px;max-width:460px;margin:6px auto;font-weight:800;font-size:17px}.md-hist span{padding:6px 10px;border-radius:8px;background:#ECEFF1}.md-hist span.ini{background:#E3F2FD}.md-hist span.on.mas{background:#C8E6C9}.md-hist span.on.menos{background:#FFCDD2}.md-barras{display:flex;flex-direction:column;gap:10px;width:100%;max-width:520px;margin:8px auto;box-sizing:border-box}.md-barras div{display:flex;align-items:center;gap:8px}.md-barras small{width:86px;font-weight:900;font-size:12px;text-align:right}.md-barras p{flex:1;margin:0}.md-barras span{position:relative;height:38px;background:#FFB74D;border-radius:6px;display:flex;align-items:center;justify-content:flex-end;padding-right:6px;box-sizing:border-box;min-width:60px}.md-barras em{position:absolute;left:0;top:0;bottom:0;background:#64B5F6;border-radius:6px 0 0 6px}.md-barras b{position:relative;font-size:18px}.md-dosp{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;margin:8px 0;font-weight:900}.md-dosp .b{font-size:26px;padding:8px 14px;border:3px solid #37474F;border-radius:10px;background:#fff;min-width:50px;text-align:center}.md-dosp i{font-style:normal;text-align:center;font-size:17px;line-height:1.1}.md-dosp i.mas{color:#2E7D32}.md-dosp i.menos{color:#C62828}',
     '.md-adel span.nada{color:#B0BEC5;border-style:dashed}.md-agr{display:flex;gap:6px;justify-content:center;align-items:center;margin:8px 0;font-weight:900}.md-agr span{font-size:28px;padding:8px 14px;border:3px solid #CFD8DC;border-radius:10px;background:#fff}.md-agr span.par{border-color:#FB8C00;background:#FFF3E0}.md-agr span.hecho{border-color:#087E83;background:#E0F2F1}.md-agr em{font-style:normal;font-size:24px}.md-casi{display:flex;flex-direction:column;gap:8px;align-items:center;margin:8px 0}.md-casi div{display:flex;gap:4px;align-items:center}.md-casi b{width:56px;text-align:right;font-size:22px;margin-right:6px}.md-casi i{width:26px;height:26px;background:#64B5F6;border:2px solid #1E88E5;border-radius:4px}.md-casi i.mas{background:#FFB74D;border-color:#E65100}.md-casi i.menos{opacity:.2}.md-fam{display:flex;gap:16px;justify-content:center;align-items:center;flex-wrap:wrap;margin:8px 0}.md-fam .tri{display:grid;grid-template-columns:auto auto;gap:6px;justify-items:center}.md-fam .tri span{font-weight:900;font-size:22px;padding:6px 12px;border:3px solid #7E57C2;border-radius:50%;background:#EDE7F6;min-width:30px;text-align:center}.md-fam .tri span.c{grid-column:1/3;background:#7E57C2;color:#fff}.md-fam .cs p{margin:3px 0;font-weight:900;font-size:19px;color:#B0BEC5}.md-fam .cs p.on{color:#263238}',
     '.md-band{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:8px 0}.md-band span{position:relative;display:flex;flex-wrap:wrap;gap:2px;justify-content:center;align-content:center;max-width:120px;min-height:44px;padding:8px 8px 14px;border:3px solid #BCAAA4;border-radius:40% 40% 12px 12px / 20% 20% 12px 12px;background:#EFEBE9}.md-band span.on{border-color:#087E83;background:#E0F2F1}.md-band i{font-style:normal;font-size:20px}.md-band b{position:absolute;bottom:-12px;left:50%;transform:translateX(-50%);background:#FB8C00;color:#fff;border-radius:10px;padding:0 7px;font-size:13px}',
+    '.md-grid{display:inline-grid;gap:4px;padding:8px;border:3px dashed #B0BEC5;border-radius:10px;background:#fff}.md-grid i{font-style:normal;font-size:22px;width:32px;height:32px;display:flex;align-items:center;justify-content:center;border-radius:6px}.md-grid i.fi{background:#FFCC80}.md-grid i.co{background:#81D4FA}.md-grid i.no{border:2px dashed #E57373}.md-gridw{display:flex;gap:8px;align-items:stretch;justify-content:center}.md-gnum{display:flex;flex-direction:column;justify-content:space-around;padding:8px 0}.md-gnum b{font-size:16px;color:#E65100;min-height:32px;display:flex;align-items:center}.md-gnum b.nada{color:transparent}div.md-grid,.md-gridw{margin:8px auto}',
     '.md-mat{display:inline-block;padding:6px 12px;border-radius:10px;border:2px solid #9dbdb9;font-weight:900;font-size:.9rem;color:#253638}',
     '.md-lupa2{display:flex;align-items:center;justify-content:center;gap:6px}.md-lupa2 svg{width:62%;max-width:260px}.md-chico{font-size:2rem}.md-plato{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:8px auto;width:min(300px,100%);min-height:150px;padding:18px;border-radius:50%;background:radial-gradient(circle,#fff 55%,#E0F2F1 56%,#fff 70%);border:4px solid #9dbdb9}.md-plato span{display:flex;flex-direction:column;align-items:center}.md-plato i{font-style:normal;font-size:2.2rem}.md-plato b{font-size:.8rem}.md-plato small{font-size:.65rem;font-weight:900;padding:1px 5px;border-radius:8px}.md-plato small.pla{background:#C8E6C9}.md-plato small.ani{background:#FFCCBC}.md-plato em{font-style:normal;font-size:2.4rem;opacity:.35}',
     '.md-aros{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:6px 0}.md-aros>div{flex:1 1 120px;max-width:200px;min-height:110px;padding:8px;border:3px dashed #9dbdb9;border-radius:50px;display:flex;flex-wrap:wrap;gap:4px;justify-content:center;align-content:flex-start}.md-aros>div.on{border-style:solid;border-color:#087E83;background:#F3FBF7}.md-aros h4{width:100%;margin:0 0 4px;text-align:center;font-size:.85rem}.md-aros .md-f{min-width:0;padding:4px 6px}.md-aros .md-f i{font-size:1.6rem}.md-aros .md-f b{font-size:.7rem}',

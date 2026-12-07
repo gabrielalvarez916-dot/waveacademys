@@ -130,13 +130,15 @@
     }
    ],
    "carpeta": [
-    "Una bandeja tiene los alfajores así: 🍪🍪🍪 / 🍪🍪🍪 / 🍪🍪🍪 / 🍪🍪🍪. ¿Cuántas filas tiene?",
-    "Una bandeja tiene los alfajores así: 🍪🍪🍪 / 🍪🍪🍪 / 🍪🍪🍪 / 🍪🍪🍪. ¿Cuántas columnas tiene?",
-    "Tomi dice que tiene 4 columnas. ¿Cuántas tiene?"
+    "UNA BANDEJA TIENE 4 FILAS DE 3 GALLETITAS. ¿CUÁNTAS FILAS TIENE?",
+    "¿CUÁNTAS COLUMNAS TIENE?",
+    "DIBUJÁ 3 FILAS DE 2 CÍRCULOS. MARCÁ UNA FILA Y UNA COLUMNA.",
+    "TOMI DICE QUE LA BANDEJA TIENE 4 COLUMNAS. ¿TIENE RAZÓN? ¿CUÁNTAS TIENE?"
    ],
    "carpeta_nivel": [
-    "recordar",
-    "recordar",
+    "aplicar",
+    "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -147,6 +149,10 @@
      "3"
     ],
     [
+     "MI DIBUJO"
+    ],
+    [
+     "NO, 3",
      "3"
     ]
    ],
@@ -154,9 +160,10 @@
     "incompleto": "2. 6.",
     "solo": "Dibujo con 3 filas de 2.",
     "carpeta": [
-     "4.",
-     "3.",
-     "3: Tomi contó las filas."
+     "4 FILAS.",
+     "3 COLUMNAS.",
+     "LA FILA VA ACOSTADA Y LA COLUMNA PARADA.",
+     "NO. CONFUNDIÓ FILAS CON COLUMNAS: TIENE 3."
     ]
    },
    "leccion": {
@@ -166,15 +173,39 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "FILA Y COLUMNA",
-        "texto": "LA <b>FILA</b> VA ACOSTADA Y LA <b>COLUMNA</b> VA PARADA."
+        "texto": "EN UN ORDEN DE FILAS Y COLUMNAS, CADA FILA SE EXTIENDE HACIA LOS COSTADOS Y CADA COLUMNA SE EXTIENDE HACIA ABAJO."
        },
        {
         "tipo": "lista",
         "items": [
-         "UNA BANDEJA DE 3 FILAS Y 4 COLUMNAS.",
-         "CONTAMOS LAS DOS.",
-         "CONTAMOS CUÁNTAS <b>FILAS</b> Y CUÁNTAS <b>COLUMNAS</b> TIENE LA BANDEJA."
+         "FILA: ↔ HACIA LOS COSTADOS.",
+         "COLUMNA: ↕ HACIA ABAJO.",
+         "CONTAMOS LAS DOS POR SEPARADO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "fila_columna",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "fila_columna_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "CONTAR FILA POR FILA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "SI TODAS LAS FILAS TIENEN LO MISMO, PODEMOS CONTAR SALTANDO DE A UNA FILA ENTERA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "3 FILAS DE 5.",
+         "5, 10, 15.",
+         "HAY 15."
         ]
        }
       ],
@@ -196,14 +227,19 @@
     ],
     "recuerda": [
      {
-      "concepto": "LA FILA",
-      "definicion": "VA ACOSTADA, DE IZQUIERDA A DERECHA.",
-      "ejemplo": "3 FILAS"
+      "concepto": "FILA",
+      "definicion": "LA FILA SE EXTIENDE HACIA LOS COSTADOS, ACOSTADA.",
+      "ejemplo": "EN 3 FILAS DE 5, CADA FILA TIENE 5."
      },
      {
-      "concepto": "LA COLUMNA",
-      "definicion": "VA PARADA, DE ARRIBA ABAJO.",
-      "ejemplo": "4 COLUMNAS"
+      "concepto": "COLUMNA",
+      "definicion": "LA COLUMNA SE EXTIENDE HACIA ABAJO, PARADA.",
+      "ejemplo": "EN 3 FILAS DE 5 HAY 5 COLUMNAS."
+     },
+     {
+      "concepto": "FILA POR FILA",
+      "definicion": "CONTAMOS SALTANDO LO QUE HAY EN CADA FILA.",
+      "ejemplo": "3 FILAS DE 5: 5, 10, 15."
      }
     ]
    }
@@ -336,13 +372,15 @@
     }
    ],
    "carpeta": [
-    "Arreglo de pelotas: ⚽⚽⚽⚽⚽ / ⚽⚽⚽⚽⚽ / ⚽⚽⚽⚽⚽ / ⚽⚽⚽⚽⚽. ¿Cuántas filas tiene el arreglo?",
-    "Un arreglo tiene 4 filas de 5 pelotas. ¿Cuántas pelotas hay en total?",
-    "Sofi dice que son 9 pelotas. ¿Cuántas hay?"
+    "UN ARREGLO TIENE 4 FILAS DE 5 PELOTAS. ¿CUÁNTAS FILAS TIENE?",
+    "¿CUÁNTAS PELOTAS HAY EN TOTAL?",
+    "DIBUJÁ 12 ESTRELLAS EN UN ARREGLO. ¿SE PUEDE DE OTRA FORMA?",
+    "SOFI DICE QUE SON 9 PELOTAS. ¿TIENE RAZÓN? ¿CUÁNTAS HAY?"
    ],
    "carpeta_nivel": [
-    "recordar",
     "aplicar",
+    "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -353,6 +391,10 @@
      "20"
     ],
     [
+     "MI DIBUJO"
+    ],
+    [
+     "NO, 20",
      "20"
     ]
    ],
@@ -361,8 +403,9 @@
     "solo": "2 filas de 3.",
     "carpeta": [
      "4.",
-     "20.",
-     "20: Sofi sumó 4 + 5."
+     "5, 10, 15, 20: HAY 20.",
+     "POR EJEMPLO 2 FILAS DE 6 O 3 FILAS DE 4.",
+     "NO. SUMÓ 4 + 5. HAY 20."
     ]
    },
    "leccion": {
@@ -372,44 +415,67 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "ARREGLO",
-        "texto": "UN <b>ARREGLO</b> TIENE TODAS LAS FILAS CON LA MISMA CANTIDAD."
+        "texto": "UN ARREGLO RECTANGULAR SON OBJETOS ORDENADOS EN FILAS IGUALES QUE FORMAN UN RECTÁNGULO."
        },
        {
         "tipo": "lista",
         "items": [
-         "3 FILAS DE 5 ES UN ARREGLO.",
-         "UNA FILA DE 6 Y OTRA DE 4 NO LO ES.",
-         "CONTAMOS <b>FILA POR FILA</b>, SUMANDO LO QUE TIENE CADA UNA."
+         "TODAS LAS FILAS TIENEN LO MISMO.",
+         "SI A UNA FILA LE FALTA UNO, NO ES ARREGLO.",
+         "EL CONTORNO ES UN RECTÁNGULO."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
-       "p": {
-        "modo": "mult",
-        "que": "arreglo"
-       }
+       "motor": "es_arreglo",
+       "p": {}
       },
       "ejercicio": {
-       "motor": "primeros_x",
-       "p": {
-        "modo": "mult",
-        "que": "arreglo"
+       "motor": "es_arreglo_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "ARMAR ARREGLOS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UNA MISMA CANTIDAD SE PUEDE ORDENAR EN ARREGLOS DISTINTOS, SIEMPRE CON FILAS IGUALES."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "18 = 2 FILAS DE 9.",
+         "18 = 3 FILAS DE 6.",
+         "TAMBIÉN 6 FILAS DE 3."
+        ]
        }
+      ],
+      "ejemplo": {
+       "motor": "armar_arreglo",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "armar_arreglo_x",
+       "p": {}
       }
      }
     ],
     "recuerda": [
      {
       "concepto": "ARREGLO",
-      "definicion": "TODAS SUS FILAS TIENEN LA MISMA CANTIDAD.",
-      "ejemplo": "3 FILAS DE 5"
+      "definicion": "OBJETOS EN FILAS IGUALES QUE FORMAN UN RECTÁNGULO.",
+      "ejemplo": "3 FILAS DE 6."
      },
      {
-      "concepto": "FILA POR FILA",
-      "definicion": "SUMAMOS LO QUE TIENE CADA FILA.",
-      "ejemplo": "5 + 5 + 5 = 15"
+      "concepto": "NO ES ARREGLO",
+      "definicion": "SI UNA FILA TIENE MENOS, NO ES UN ARREGLO.",
+      "ejemplo": "6, 6 Y 5 NO FORMA RECTÁNGULO."
+     },
+     {
+      "concepto": "VARIAS FORMAS",
+      "definicion": "UNA CANTIDAD PUEDE ARMAR VARIOS ARREGLOS DISTINTOS.",
+      "ejemplo": "18: 2 × 9 O 3 × 6."
      }
     ]
    }
@@ -538,25 +604,31 @@
     }
    ],
    "carpeta": [
-    "¿Qué cuenta sirve para el arreglo? Escribí filas × columnas.",
-    "Arreglo: ⭐⭐⭐⭐⭐ / ⭐⭐⭐⭐⭐. ¿Cuántas estrellas hay?",
-    "Tomi dice 2 × 5 = 7. ¿Cuánto es?"
+    "UN ARREGLO TIENE 2 FILAS DE 5 ESTRELLAS. ESCRIBÍ FILAS × COLUMNAS.",
+    "¿CUÁNTAS ESTRELLAS HAY?",
+    "SI GIRÁS EL ARREGLO DE 2 × 5, ¿QUÉ CUENTA QUEDA? ¿CAMBIA EL TOTAL?",
+    "TOMI DICE 2 × 5 = 7. ¿TIENE RAZÓN? ¿CUÁNTO ES?"
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
     [
      "2 × 5",
-     "2 x 5",
-     "2 por 5"
+     "2 X 5",
+     "2 POR 5"
     ],
     [
      "10"
     ],
     [
+     "10"
+    ],
+    [
+     "NO, 10",
      "10"
     ]
    ],
@@ -565,8 +637,9 @@
     "solo": "20.",
     "carpeta": [
      "2 × 5.",
-     "10.",
-     "10: Tomi sumó."
+     "2 × 5 = 10.",
+     "5 × 2 = 10. NO CAMBIA.",
+     "NO. SUMÓ. 2 × 5 = 10."
     ]
    },
    "leccion": {
@@ -576,23 +649,20 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "MULTIPLICAR",
-        "texto": "PARA CONTAR UN ARREGLO, HACEMOS <b>FILAS × COLUMNAS</b>."
+        "texto": "PARA SABER CUÁNTOS HAY EN UN ARREGLO MULTIPLICAMOS LA CANTIDAD DE FILAS POR LO QUE HAY EN CADA FILA."
        },
        {
         "tipo": "lista",
         "items": [
-         "4 FILAS DE 3: 4 × 3 = 12.",
-         "ES MÁS RÁPIDO QUE CONTAR DE A UNO."
+         "4 FILAS DE 6.",
+         "6, 12, 18, 24.",
+         "4 × 6 = 24."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
-       "p": {
-        "modo": "mult",
-        "que": "arreglo"
-       }
+       "motor": "contar_arreglo",
+       "p": {}
       },
       "ejercicio": {
        "motor": "primeros_x",
@@ -607,14 +677,14 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "GIRAR",
-        "texto": "SI <b>GIRAMOS</b> EL ARREGLO, LAS FILAS PASAN A SER COLUMNAS Y EL TOTAL NO CAMBIA."
+        "texto": "SI GIRAMOS UN ARREGLO, LAS FILAS PASAN A SER COLUMNAS, PERO LA CANTIDAD DE OBJETOS NO CAMBIA."
        },
        {
         "tipo": "lista",
         "items": [
-         "3 × 4 = 4 × 3 = 12.",
-         "2 × 5 NO ES 7."
+         "4 × 6 = 24.",
+         "GIRADO: 6 × 4 = 24.",
+         "¡DA LO MISMO!"
         ]
        }
       ],
@@ -626,24 +696,26 @@
        }
       },
       "ejercicio": {
-       "motor": "primeros_x",
-       "p": {
-        "modo": "mult",
-        "que": "girar"
-       }
+       "motor": "girar_x",
+       "p": {}
       }
      }
     ],
     "recuerda": [
      {
-      "concepto": "FILAS × COLUMNAS",
-      "definicion": "MULTIPLICAMOS PARA SABER CUÁNTOS HAY.",
-      "ejemplo": "4 × 3 = 12"
+      "concepto": "MULTIPLICAR",
+      "definicion": "FILAS × LO QUE HAY EN CADA FILA.",
+      "ejemplo": "4 × 6 = 24."
      },
      {
       "concepto": "GIRAR",
-      "definicion": "AL GIRAR EL ARREGLO EL TOTAL ES EL MISMO.",
-      "ejemplo": "2 × 6 = 6 × 2"
+      "definicion": "AL GIRAR UN ARREGLO, EL TOTAL NO CAMBIA.",
+      "ejemplo": "4 × 6 = 6 × 4."
+     },
+     {
+      "concepto": "MÁS RÁPIDO",
+      "definicion": "MULTIPLICAR ES MÁS RÁPIDO QUE CONTAR DE A UNO.",
+      "ejemplo": "3 × 7 = 21."
      }
     ]
    }
@@ -772,13 +844,15 @@
     }
    ],
    "carpeta": [
-    "Cantero: 🌷🌷🌷🌷🌷 / 🌷🌷🌷🌷🌷 / 🌷🌷🌷🌷🌷. ¿Cuántas filas de flores hay?",
-    "Un cantero tiene 3 filas de 5 flores. ¿Cuántas flores hay en total?",
-    "Sofi contestó 8. ¿Qué hizo mal?"
+    "UN CANTERO TIENE 3 FILAS DE 5 FLORES. ¿CUÁNTAS FILAS HAY?",
+    "¿CUÁNTAS FLORES HAY EN TOTAL?",
+    "EN UN ESTANTE HAY 2 FILAS DE 10 LIBROS. ESCRIBÍ LA CUENTA Y RESPONDÉ.",
+    "SOFI CONTESTÓ 8 FLORES. ¿QUÉ HIZO MAL?"
    ],
    "carpeta_nivel": [
-    "recordar",
     "aplicar",
+    "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -789,9 +863,12 @@
      "15"
     ],
     [
-     "sumó",
-     "sumó 3 + 5",
-     "sumo"
+     "20"
+    ],
+    [
+     "SUMÓ",
+     "SUMÓ 3 + 5",
+     "SUMO"
     ]
    ],
    "soluciones": {
@@ -799,8 +876,9 @@
     "solo": "20 libros.",
     "carpeta": [
      "3.",
-     "15.",
-     "Sumó 3 + 5 en vez de multiplicar."
+     "3 × 5 = 15.",
+     "2 × 10 = 20 LIBROS.",
+     "SUMÓ 3 + 5. HAY QUE MULTIPLICAR: 15."
     ]
    },
    "leccion": {
@@ -810,74 +888,67 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "EN EL PROBLEMA",
-        "texto": "BUSCAMOS EN EL PROBLEMA <b>CUÁNTAS FILAS</b> Y <b>CUÁNTOS EN CADA FILA</b>."
+        "texto": "PARA RESOLVER UN PROBLEMA DE ARREGLO, IDENTIFICAMOS LA CANTIDAD DE FILAS Y LO QUE TIENE CADA UNA; DESPUÉS DIBUJAMOS Y MULTIPLICAMOS."
        },
        {
         "tipo": "lista",
         "items": [
-         "4 FILAS DE 10 SILLAS.",
-         "UNA CAJA DE 2 FILAS DE 6 HUEVOS."
+         "3 FILAS DE 8 SILLAS.",
+         "3 × 8 = 24.",
+         "HAY 24 SILLAS."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
-       "p": {
-        "modo": "mult",
-        "que": "arreglo"
-       }
+       "motor": "arreglo_problema",
+       "p": {}
       },
       "ejercicio": {
-       "motor": "primeros_x",
-       "p": {
-        "modo": "mult",
-        "que": "arreglo"
-       }
+       "motor": "contar_arreglo_x",
+       "p": {}
       }
      },
      {
-      "titulo": "MULTIPLICAR Y RESPONDER",
+      "titulo": "NO SUMAR FILAS Y COLUMNAS",
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "RESPONDER",
-        "texto": "MULTIPLICAMOS Y <b>RESPONDEMOS</b> CON UNA ORACIÓN."
+        "texto": "SI SUMAMOS LAS FILAS CON LAS COLUMNAS NO CONTAMOS LOS OBJETOS: PARA CONTARLOS HAY QUE MULTIPLICAR."
        },
        {
         "tipo": "lista",
         "items": [
-         "4 × 10 = 40: HAY 40 SILLAS.",
-         "NO SE SUMAN FILAS Y COLUMNAS."
+         "4 FILAS DE 5: NO ES 4 + 5.",
+         "ES 5 + 5 + 5 + 5.",
+         "4 × 5 = 20."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
-       "p": {
-        "modo": "mult",
-        "que": "girar"
-       }
+       "motor": "sumar_o_por",
+       "p": {}
       },
       "ejercicio": {
-       "motor": "primeros_x",
-       "p": {
-        "modo": "mult",
-        "que": "girar"
-       }
+       "motor": "fila_columna_x",
+       "p": {}
       }
      }
     ],
     "recuerda": [
      {
-      "concepto": "EL ARREGLO",
-      "definicion": "BUSCAMOS FILAS Y CUÁNTOS HAY EN CADA UNA.",
-      "ejemplo": "2 FILAS DE 6 HUEVOS"
+      "concepto": "PROBLEMA DE ARREGLO",
+      "definicion": "BUSCAMOS FILAS Y CUÁNTOS EN CADA FILA.",
+      "ejemplo": "3 FILAS DE 8."
      },
      {
-      "concepto": "RESPONDER",
-      "definicion": "MULTIPLICAMOS Y CONTESTAMOS CON UNA ORACIÓN.",
-      "ejemplo": "2 × 6 = 12: HAY 12 HUEVOS"
+      "concepto": "RESOLVER",
+      "definicion": "MULTIPLICAMOS Y RESPONDEMOS CON LA PALABRA DEL PROBLEMA.",
+      "ejemplo": "HAY 24 SILLAS."
+     },
+     {
+      "concepto": "NO SUMAR",
+      "definicion": "SUMAR FILAS Y COLUMNAS NO DA LA CANTIDAD DE OBJETOS.",
+      "ejemplo": "4 FILAS DE 5 NO SON 9."
      }
     ]
    }
@@ -886,196 +957,255 @@
  "act": {
   "1": [
    {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿CÓMO VA UNA FILA?",
+    "o": [
+     "ACOSTADA ↔",
+     "PARADA ↕"
+    ],
+    "r": {
+     "correcta": "ACOSTADA ↔"
+    },
+    "e": "LA FILA VA DE LADO A LADO.",
+    "n": "recordar"
+   },
+   {
     "t": "numeric",
-    "p": "UNA BANDEJA TIENE 3 FILAS Y 4 COLUMNAS. ¿CUÁNTAS FILAS?",
+    "p": "[[problema]] EN EL AULA HAY 4 FILAS DE 5 SILLAS. ¿CUÁNTAS COLUMNAS HAY?",
     "o": {},
     "r": {
      "acepta": [
-      3
+      5
      ]
-    },
-    "e": "LA FILA VA ACOSTADA.",
-    "n": "recordar"
-   },
-   {
-    "t": "true_false",
-    "p": "LA COLUMNA VA DE ARRIBA ABAJO.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "VERDADERO"
-    },
-    "e": "LA COLUMNA VA PARADA.",
-    "n": "recordar"
-   },
-   {
-    "t": "matching",
-    "p": "UNÍ CADA PALABRA CON SU FORMA.",
-    "o": {
-     "izquierda": [
-      "FILA",
-      "COLUMNA"
-     ],
-     "derecha": [
-      "PARADA",
-      "ACOSTADA"
-     ]
-    },
-    "r": {
-     "pares": {
-      "FILA": "ACOSTADA",
-      "COLUMNA": "PARADA"
-     }
-    },
-    "e": "FILA ACOSTADA, COLUMNA PARADA.",
-    "n": "analizar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "UNA BANDEJA TIENE 2 FILAS DE 5. TOMI DICE QUE TIENE 2 COLUMNAS. ¿CUÁNTAS COLUMNAS TIENE?",
-    "o": [
-     "5",
-     "2",
-     "10"
-    ],
-    "r": {
-     "correcta": "5"
     },
     "e": "CADA FILA TIENE 5: HAY 5 COLUMNAS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] UNA CAJA TIENE 2 FILAS DE 6 HUEVOS: TIENE ___ FILAS Y ___ COLUMNAS.",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "2"
+      ],
+      [
+       "6"
+      ]
+     ]
+    },
+    "e": "FILAS ACOSTADAS, COLUMNAS PARADAS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI DESCRIBIÓ UNA BANDEJA DE 4 FILAS DE 3. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "TIENE 4 FILAS",
+      "TIENE 4 COLUMNAS",
+      "CADA FILA TIENE 3"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "TIENE 3 COLUMNAS.",
     "n": "error"
    }
   ],
   "2": [
    {
-    "t": "numeric",
-    "p": "3 FILAS DE 5 ALFAJORES. ¿CUÁNTOS SON?",
-    "o": {},
-    "r": {
-     "acepta": [
-      15
+    "t": "classify",
+    "p": "[[esquema]] ¿ES UN ARREGLO RECTANGULAR?",
+    "o": {
+     "elementos": [
+      "FILAS DE 5, 5 Y 5",
+      "FILAS DE 4, 4, 4 Y 4",
+      "FILAS DE 6 Y 6",
+      "FILAS DE 5, 5 Y 4",
+      "FILAS DE 3, 2 Y 3",
+      "FILAS DE 6 Y 5"
+     ],
+     "categorias": [
+      "SÍ",
+      "NO"
      ]
     },
-    "e": "5, 10, 15.",
-    "n": "aplicar",
-    "neutro": {
-     "p": "3 FILAS DE 5 GALLETAS. ¿CUÁNTAS SON?"
-    }
-   },
-   {
-    "t": "true_false",
-    "p": "2 FILAS: UNA DE 6 Y OTRA DE 4. ES UN ARREGLO.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
     "r": {
-     "correcta": "FALSO"
+     "categorias": {
+      "FILAS DE 5, 5 Y 5": "SÍ",
+      "FILAS DE 4, 4, 4 Y 4": "SÍ",
+      "FILAS DE 6 Y 6": "SÍ",
+      "FILAS DE 5, 5 Y 4": "NO",
+      "FILAS DE 3, 2 Y 3": "NO",
+      "FILAS DE 6 Y 5": "NO"
+     }
     },
-    "e": "LAS FILAS TIENEN QUE SER IGUALES.",
+    "e": "TODAS LAS FILAS TIENEN QUE SER IGUALES.",
     "n": "analizar"
    },
    {
-    "t": "fill_blank",
-    "p": "COMPLETÁ: 4 FILAS DE 2 SON 2 + 2 + 2 + 2 = ___",
+    "t": "numeric",
+    "p": "[[problema]] ORDENO 10 BOTONES EN 2 FILAS IGUALES. ¿CUÁNTOS VAN EN CADA FILA?",
     "o": {},
     "r": {
-     "huecos": [
-      [
-       "8"
-      ]
+     "acepta": [
+      5
      ]
     },
-    "e": "2, 4, 6, 8.",
+    "e": "5 + 5 = 10.",
     "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "SOFI CONTÓ 3 FILAS DE 3 PELOTAS Y DIJO 6. ¿CUÁNTAS HAY?",
-    "o": [
-     "9",
-     "6",
-     "33"
-    ],
-    "r": {
-     "correcta": "9"
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA CANTIDAD CON UN ARREGLO QUE LE SIRVE.",
+    "o": {
+     "izquierda": [
+      "8",
+      "12",
+      "6"
+     ],
+     "derecha": [
+      "2 FILAS DE 4",
+      "3 FILAS DE 4",
+      "2 FILAS DE 3"
+     ]
     },
-    "e": "3 + 3 + 3 = 9.",
+    "r": {
+     "pares": {
+      "8": "2 FILAS DE 4",
+      "12": "3 FILAS DE 4",
+      "6": "2 FILAS DE 3"
+     }
+    },
+    "e": "FILAS × CADA FILA DA LA CANTIDAD.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] SOFI ARMÓ ARREGLOS DE 12. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "2 FILAS DE 6",
+      "3 FILAS DE 4",
+      "5 FILAS DE 2"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "5 FILAS DE 2 SON 10, NO 12.",
     "n": "error"
    }
   ],
   "3": [
    {
-    "t": "numeric",
-    "p": "¿CUÁNTOS HAY EN 4 FILAS DE 3?",
-    "o": {},
-    "r": {
-     "acepta": [
-      12
+    "t": "matching",
+    "p": "[[causas]] UNÍ CADA ARREGLO CON SU CUENTA.",
+    "o": {
+     "izquierda": [
+      "5 FILAS DE 2",
+      "3 FILAS DE 10",
+      "4 FILAS DE 5"
+     ],
+     "derecha": [
+      "5 × 2",
+      "3 × 10",
+      "4 × 5"
      ]
     },
-    "e": "4 × 3 = 12.",
+    "r": {
+     "pares": {
+      "5 FILAS DE 2": "5 × 2",
+      "3 FILAS DE 10": "3 × 10",
+      "4 FILAS DE 5": "4 × 5"
+     }
+    },
+    "e": "FILAS × CADA FILA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] 3 × 10 = ___ Y 10 × 3 = ___",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "30"
+      ],
+      [
+       "30"
+      ]
+     ]
+    },
+    "e": "GIRAR NO CAMBIA EL TOTAL.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "SI GIRO 3 FILAS DE 4, ¿QUÉ PASA CON EL TOTAL?",
+    "p": "[[comparar]] UNA BANDEJA DE 3 FILAS DE 4. SI LA GIRÁS, ¿CUÁNTOS HAY?",
     "o": [
-     "QUEDA IGUAL",
-     "AUMENTA",
-     "BAJA"
+     "12, LO MISMO",
+     "MÁS QUE ANTES"
     ],
     "r": {
-     "correcta": "QUEDA IGUAL"
+     "correcta": "12, LO MISMO"
     },
     "e": "4 × 3 = 3 × 4 = 12.",
     "n": "analizar"
    },
    {
-    "t": "matching",
-    "p": "UNÍ CADA ARREGLO CON SU TOTAL.",
+    "t": "tap_text",
+    "p": "[[error]] TOMI MULTIPLICÓ ARREGLOS. TOCÁ EL ERROR.",
     "o": {
-     "izquierda": [
-      "2 × 5",
-      "3 × 3",
-      "4 × 4"
+     "segmentos": [
+      "5 × 2 = 10",
+      "2 × 5 = 7",
+      "4 × 5 = 20"
      ],
-     "derecha": [
-      "16",
-      "10",
-      "9"
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
      ]
     },
-    "r": {
-     "pares": {
-      "2 × 5": "10",
-      "3 × 3": "9",
-      "4 × 4": "16"
-     }
-    },
-    "e": "FILAS × COLUMNAS.",
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "TOMI DICE QUE 2 × 5 = 7. ¿CUÁNTO ES?",
-    "o": [
-     "10",
-     "7",
-     "25"
-    ],
-    "r": {
-     "correcta": "10"
-    },
-    "e": "2 FILAS DE 5: 5 + 5 = 10.",
+    "e": "2 × 5 = 10.",
     "n": "error"
    }
   ],
   "4": [
    {
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ CÓMO RESOLVER: «UN PATIO TIENE 5 FILAS DE 4 BALDOSAS».",
+    "o": [
+     "RESPONDO: 20 BALDOSAS.",
+     "BUSCO LAS FILAS: 5.",
+     "BUSCO CUÁNTAS EN CADA FILA: 4.",
+     "MULTIPLICO: 5 × 4 = 20."
+    ],
+    "r": {
+     "orden": [
+      "BUSCO LAS FILAS: 5.",
+      "BUSCO CUÁNTAS EN CADA FILA: 4.",
+      "MULTIPLICO: 5 × 4 = 20.",
+      "RESPONDO: 20 BALDOSAS."
+     ]
+    },
+    "e": "FILAS, CADA FILA, CUENTA Y RESPUESTA.",
+    "n": "aplicar"
+   },
+   {
     "t": "numeric",
-    "p": "HAY 4 FILAS DE 10 SILLAS. ¿CUÁNTAS SILLAS?",
+    "p": "[[problema]] EN EL ACTO HAY 4 FILAS DE 10 SILLAS. ¿CUÁNTAS SILLAS HAY?",
     "o": {},
     "r": {
      "acepta": [
@@ -1086,290 +1216,99 @@
     "n": "aplicar"
    },
    {
-    "t": "numeric",
-    "p": "UNA CAJA TIENE 2 FILAS DE 6 HUEVOS. ¿CUÁNTOS HUEVOS?",
-    "o": {},
+    "t": "multiple_choice",
+    "p": "[[comparar]] UNA BARRA TIENE 3 FILAS DE 5 CUADRADITOS. ¿QUÉ CUENTA VA?",
+    "o": [
+     "3 × 5",
+     "3 + 5"
+    ],
     "r": {
-     "acepta": [
-      12
-     ]
+     "correcta": "3 × 5"
     },
-    "e": "2 × 6 = 12.",
-    "n": "aplicar"
-   },
-   {
-    "t": "numeric",
-    "p": "[[problema]] EN LA HUERTA HAY 5 FILAS DE LECHUGAS Y 4 EN CADA FILA. ¿CUÁNTAS LECHUGAS HAY?",
-    "o": {},
-    "r": {
-     "acepta": [
-      20
-     ]
-    },
-    "e": "5 × 4 = 20.",
+    "e": "SON 3 FILAS DE 5: 15 CUADRADITOS.",
     "n": "analizar"
    },
    {
-    "t": "multiple_choice",
-    "p": "PARA 2 FILAS DE 4 FLORES, SOFI CONTESTÓ 6. ¿QUÉ HIZO MAL?",
+    "t": "multi_select",
+    "p": "TOCÁ LAS CUENTAS QUE SIRVEN PARA 2 FILAS DE 6 HUEVOS.",
     "o": [
-     "SUMÓ EN VEZ DE MULTIPLICAR",
-     "NADA, ESTÁ BIEN",
-     "RESTÓ"
+     "2 × 6",
+     "6 × 2",
+     "2 + 6",
+     "6 + 6 + 6"
     ],
     "r": {
-     "correcta": "SUMÓ EN VEZ DE MULTIPLICAR"
+     "correctas": [
+      "2 × 6",
+      "6 × 2"
+     ]
     },
-    "e": "2 × 4 = 8.",
-    "n": "error"
+    "e": "2 × 6 = 6 × 2 = 12.",
+    "n": "analizar"
    }
   ],
   "5": [
    {
-    "t": "numeric",
-    "p": "RELÁMPAGO. 2 FILAS DE 5 = ___",
-    "o": {},
-    "r": {
-     "acepta": [
-      10
-     ]
-    },
-    "e": "2 × 5.",
-    "tiempo": 30,
-    "n": "aplicar"
-   },
-   {
-    "t": "numeric",
-    "p": "RELÁMPAGO. 3 FILAS DE 10 = ___",
-    "o": {},
-    "r": {
-     "acepta": [
-      30
-     ]
-    },
-    "e": "3 × 10.",
-    "tiempo": 30,
-    "n": "aplicar"
-   },
-   {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. LA FILA VA…",
+    "p": "[[escape]] ¿CUÁNTOS HAY EN 4 FILAS DE 5?",
     "o": [
-     "ACOSTADA",
-     "PARADA"
+     "20",
+     "9",
+     "45"
     ],
     "r": {
-     "correcta": "ACOSTADA"
+     "correcta": "20"
     },
-    "e": "DE LADO A LADO.",
-    "tiempo": 30,
+    "e": "4 × 5 = 20.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:0,0,h,4;6,2,h,7;0,3,v,7;3,8,v,5]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) VA ACOSTADA ___ 2) VA PARADA ___ 3) OBJETOS EN FILAS IGUALES ___ 4) DAR VUELTA EL ARREGLO ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "FILA",
+       "fila"
+      ],
+      [
+       "COLUMNA",
+       "columna"
+      ],
+      [
+       "ARREGLO",
+       "arreglo"
+      ],
+      [
+       "GIRAR",
+       "girar"
+      ]
+     ]
+    },
+    "e": "FILA, COLUMNA, ARREGLO Y GIRAR.",
     "n": "recordar"
    },
    {
-    "t": "numeric",
-    "p": "RELÁMPAGO. 5 FILAS DE 2 = ___",
+    "t": "short_answer",
+    "p": "[[armar:FILA:↔️]] LO QUE VA ACOSTADO EN UN ARREGLO ES UNA… ARMÁ LA PALABRA.",
     "o": {},
     "r": {
      "acepta": [
-      10
+      "FILA",
+      "fila",
+      "Fila",
+      "UNA FILA",
+      "una fila",
+      "Una fila"
      ]
-    },
-    "e": "5 × 2.",
-    "tiempo": 30,
-    "n": "aplicar"
-   }
-  ]
- },
- "examen": [
-  [
-   1,
-   {
-    "t": "numeric",
-    "p": "UN ARREGLO TIENE 2 FILAS Y 5 COLUMNAS. ¿CUÁNTAS COLUMNAS?",
-    "o": {},
-    "r": {
-     "acepta": [
-      5
-     ]
-    },
-    "e": "LA COLUMNA VA PARADA.",
-    "n": "recordar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "true_false",
-    "p": "TOMI DICE QUE LA FILA VA DE ARRIBA ABAJO.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "FALSO"
     },
     "e": "LA FILA VA ACOSTADA.",
-    "n": "error"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "numeric",
-    "p": "4 FILAS DE 5. ¿CUÁNTOS HAY?",
-    "o": {},
-    "r": {
-     "acepta": [
-      20
-     ]
-    },
-    "e": "5, 10, 15, 20.",
     "n": "aplicar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "12 ALFAJORES EN FILAS IGUALES. ¿CUÁL SIRVE?",
-    "o": [
-     "3 FILAS DE 4",
-     "3 FILAS DE 5",
-     "2 FILAS DE 5"
-    ],
-    "r": {
-     "correcta": "3 FILAS DE 4"
-    },
-    "e": "3 × 4 = 12.",
-    "n": "analizar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "true_false",
-    "p": "UNA FILA DE 5 Y OTRA DE 3 FORMAN UN ARREGLO.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "FALSO"
-    },
-    "e": "LAS FILAS TIENEN QUE SER IGUALES.",
-    "n": "analizar"
-   }
-  ],
-  [
-   3,
+   },
    {
     "t": "numeric",
-    "p": "¿CUÁNTOS HAY EN 3 FILAS DE 5?",
-    "o": {},
-    "r": {
-     "acepta": [
-      15
-     ]
-    },
-    "e": "3 × 5 = 15.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "numeric",
-    "p": "¿CUÁNTOS HAY EN 5 FILAS DE 10?",
-    "o": {},
-    "r": {
-     "acepta": [
-      50
-     ]
-    },
-    "e": "5 × 10 = 50.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "SOFI DICE 2 × 5 = 7. ¿QUÉ HIZO?",
-    "o": [
-     "SUMÓ 2 + 5",
-     "MULTIPLICÓ BIEN",
-     "RESTÓ"
-    ],
-    "r": {
-     "correcta": "SUMÓ 2 + 5"
-    },
-    "e": "2 × 5 = 10.",
-    "n": "error"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "numeric",
-    "p": "UN PATIO TIENE 5 FILAS DE 4 BALDOSAS. ¿CUÁNTAS BALDOSAS?",
-    "o": {},
-    "r": {
-     "acepta": [
-      20
-     ]
-    },
-    "e": "5 × 4 = 20.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "numeric",
-    "p": "UNA BARRA TIENE 3 FILAS DE 5 CUADRADITOS. ¿CUÁNTOS?",
-    "o": {},
-    "r": {
-     "acepta": [
-      15
-     ]
-    },
-    "e": "3 × 5 = 15.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "matching",
-    "p": "UNÍ CADA PROBLEMA CON SU CUENTA.",
-    "o": {
-     "izquierda": [
-      "2 FILAS DE 6 HUEVOS",
-      "4 FILAS DE 10 SILLAS",
-      "3 FILAS DE 5 FLORES"
-     ],
-     "derecha": [
-      "2 × 6",
-      "4 × 10",
-      "3 × 5"
-     ]
-    },
-    "r": {
-     "pares": {
-      "2 FILAS DE 6 HUEVOS": "2 × 6",
-      "4 FILAS DE 10 SILLAS": "4 × 10",
-      "3 FILAS DE 5 FLORES": "3 × 5"
-     }
-    },
-    "e": "FILAS POR COLUMNAS.",
-    "n": "analizar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "numeric",
-    "p": "HAY 2 FILAS DE 10 LIBROS. ¿CUÁNTOS LIBROS?",
+    "p": "EN UN ESTANTE HAY 2 FILAS DE 10 LIBROS. ¿CUÁNTOS LIBROS HAY?",
     "o": {},
     "r": {
      "acepta": [
@@ -1378,6 +1317,233 @@
     },
     "e": "2 × 10 = 20.",
     "n": "aplicar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "¿CÓMO VA UNA COLUMNA?",
+    "o": [
+     "PARADA, DE ARRIBA ABAJO",
+     "ACOSTADA, DE LADO A LADO",
+     "EN DIAGONAL"
+    ],
+    "r": {
+     "correcta": "PARADA, DE ARRIBA ABAJO"
+    },
+    "e": "LA FILA ES LA QUE VA ACOSTADA.",
+    "n": "recordar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "numeric",
+    "p": "UNA CAJA TIENE 2 FILAS DE 6 HUEVOS. ¿CUÁNTAS COLUMNAS TIENE?",
+    "o": {},
+    "r": {
+     "acepta": [
+      6
+     ]
+    },
+    "e": "CADA FILA TIENE 6.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE UNA BANDEJA DE 4 FILAS DE 3 TIENE 4 COLUMNAS. ¿CUÁNTAS TIENE?",
+    "o": [
+     "3",
+     "4",
+     "7"
+    ],
+    "r": {
+     "correcta": "3"
+    },
+    "e": "CONFUNDIÓ FILAS CON COLUMNAS.",
+    "n": "error"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "¿QUÉ TIENE UN ARREGLO RECTANGULAR?",
+    "o": [
+     "FILAS IGUALES",
+     "FILAS DISTINTAS",
+     "UNA SOLA FILA"
+    ],
+    "r": {
+     "correcta": "FILAS IGUALES"
+    },
+    "e": "FORMAN UN RECTÁNGULO.",
+    "n": "recordar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "numeric",
+    "p": "8 FIGURITAS EN 2 FILAS IGUALES. ¿CUÁNTAS VAN EN CADA FILA?",
+    "o": {},
+    "r": {
+     "acepta": [
+      4
+     ]
+    },
+    "e": "4 + 4 = 8.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "SOFI DICE QUE 4 FILAS DE 5 PELOTAS SON 9. ¿CUÁNTAS SON?",
+    "o": [
+     "20",
+     "9",
+     "45"
+    ],
+    "r": {
+     "correcta": "20"
+    },
+    "e": "NO SE SUMA: 4 × 5.",
+    "n": "error"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "numeric",
+    "p": "¿CUÁNTOS HAY EN 5 FILAS DE 2?",
+    "o": {},
+    "r": {
+     "acepta": [
+      10
+     ]
+    },
+    "e": "5 × 2 = 10.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ: 3 × 10 = ___ Y 10 × 3 = ___",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "30"
+      ],
+      [
+       "30"
+      ]
+     ]
+    },
+    "e": "GIRAR NO CAMBIA EL TOTAL.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "SI GIRÁS UN ARREGLO DE 3 × 4, ¿QUÉ PASA CON EL TOTAL?",
+    "o": [
+     "NO CAMBIA",
+     "AUMENTA",
+     "DISMINUYE"
+    ],
+    "r": {
+     "correcta": "NO CAMBIA"
+    },
+    "e": "4 × 3 = 12 TAMBIÉN.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "numeric",
+    "p": "UN PATIO TIENE 5 FILAS DE 4 BALDOSAS. ¿CUÁNTAS BALDOSAS HAY?",
+    "o": {},
+    "r": {
+     "acepta": [
+      20
+     ]
+    },
+    "e": "5 × 4 = 20.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "numeric",
+    "p": "EN EL ACTO HAY 4 FILAS DE 10 SILLAS. ¿CUÁNTAS SILLAS HAY?",
+    "o": {},
+    "r": {
+     "acepta": [
+      40
+     ]
+    },
+    "e": "4 × 10 = 40.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "SOFI CONTESTÓ 8 A «3 FILAS DE 5 FLORES». ¿QUÉ HIZO MAL?",
+    "o": [
+     "SUMÓ 3 + 5",
+     "MULTIPLICÓ BIEN",
+     "CONTÓ SOLO UNA FILA"
+    ],
+    "r": {
+     "correcta": "SUMÓ 3 + 5"
+    },
+    "e": "HAY QUE HACER 3 × 5 = 15.",
+    "n": "error"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "classify",
+    "p": "¿QUÉ CUENTA RESUELVE CADA ARREGLO?",
+    "o": {
+     "elementos": [
+      "2 FILAS DE 10 LIBROS",
+      "3 FILAS DE 5 FLORES",
+      "2 FILAS DE 6 HUEVOS"
+     ],
+     "categorias": [
+      "2 × 10",
+      "3 × 5",
+      "2 × 6"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "2 FILAS DE 10 LIBROS": "2 × 10",
+      "3 FILAS DE 5 FLORES": "3 × 5",
+      "2 FILAS DE 6 HUEVOS": "2 × 6"
+     }
+    },
+    "e": "FILAS × CADA FILA.",
+    "n": "analizar"
    }
   ]
  ]

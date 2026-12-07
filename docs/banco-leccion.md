@@ -409,6 +409,12 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Matemática (Medio) | `por_a_suma` / `suma_a_por_x` | Leer una multiplicación como grupos (p.cuentas). Práctica: escribir una suma repetida con ×. |
 | Matemática (Medio) | `problema_grupos` | Problema de grupos iguales: encontrar grupos y cantidad, dibujar y multiplicar. Solo ejemplo. |
 | Matemática (Medio) | `sumar_o_por` | Error típico: sumar grupos y cantidad en vez de multiplicar (p.casos). Solo ejemplo. |
+| Matemática (Medio) | `fila_columna` / `fila_columna_x` | Filas (acostadas) y columnas (paradas) en un arreglo (p.casos [[filas, columnas]]). Práctica: contar filas y columnas. |
+| Matemática (Medio) | `es_arreglo` / `es_arreglo_x` | Qué es un arreglo rectangular: filas iguales; si falta uno, no lo es (p.casos [[f, c, faltan]]). Práctica: ¿es o no es? |
+| Matemática (Medio) | `armar_arreglo` / `armar_arreglo_x` | Formas de ordenar una cantidad en filas iguales (p.nums). Práctica: elegir el arreglo que sirve. |
+| Matemática (Medio) | `contar_arreglo` / `contar_arreglo_x` | Contar un arreglo fila por fila y con filas × columnas (p.casos). Práctica: filas, columnas y total. |
+| Matemática (Medio) | `girar_x` | Girar un arreglo no cambia el total. Solo ejercicio. |
+| Matemática (Medio) | `arreglo_problema` | Problema de arreglo: filas, cada fila, dibujo y multiplicación. Solo ejemplo. |
 | Matemática (Medio) | (opción) | `encolumnar` / `encolumnar_x` aceptan `op: "resta"`. |
 | Matemática (Medio) | (opción) | `suma_cdu` acepta `u: true` para resolver desde las unidades. |
 | Matemática (Medio) | (opciones) | `falta_recta` y `pareja100`/`pareja100_x` aceptan `resta: true` (100 − n); `suma_cdu`/`suma_cdu_x` aceptan `op: "resta"`. |
