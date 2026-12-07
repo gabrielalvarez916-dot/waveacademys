@@ -136,33 +136,39 @@
     }
    ],
    "carpeta": [
-    "En la cuenta, ¿cuánto dan las unidades: 3 + 5?",
-    "¿Cuánto dan las decenas: 1 + 7?",
-    "Tomi puso el 75 debajo del 41. ¿Cuánto es 413 + 75?"
+    "ARMÁ EN COLUMNAS 234 + 52. ¿CUÁNTO DAN LAS UNIDADES?",
+    "EN 234 + 52, ¿CUÁNTO DAN LAS DECENAS? ¿Y EL RESULTADO?",
+    "ARMÁ Y RESOLVÉ 503 + 64. ¿POR QUÉ EL 64 VA CORRIDO A LA DERECHA?",
+    "TOMI PUSO EL 75 DEBAJO DEL 41 DE 413. ¿ESTÁ BIEN? ¿CUÁNTO ES 413 + 75?"
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
     [
-     "8"
+     "6"
     ],
     [
-     "8"
+     "286"
     ],
     [
-     "488"
+     "567"
+    ],
+    [
+     "NO, 488"
     ]
    ],
    "soluciones": {
     "incompleto": "7. 7. 177.",
     "solo": "567.",
     "carpeta": [
-     "8.",
-     "8.",
-     "488: el 75 va debajo del 13."
+     "4 + 2 = 6.",
+     "3 + 5 = 8. RESULTADO: 286.",
+     "567. PORQUE NO TIENE CENTENAS: SU 4 VA DEBAJO DEL 3.",
+     "NO. EL 5 VA DEBAJO DEL 3: 488."
     ]
    },
    "leccion": {
@@ -172,15 +178,39 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "EN COLUMNAS",
-        "texto": "PARA SUMAR EN COLUMNAS, PONEMOS <b>UNIDADES DEBAJO DE UNIDADES</b> Y DECENAS DEBAJO DE DECENAS."
+        "texto": "PARA SUMAR EN COLUMNAS PONEMOS UNIDADES DEBAJO DE UNIDADES Y DECENAS DEBAJO DE DECENAS, ALINEADAS A LA DERECHA."
        },
        {
         "tipo": "lista",
         "items": [
-         "EN 316 + 72, EL 7 VA DEBAJO DEL 1.",
-         "LOS NÚMEROS SE ALINEAN A LA DERECHA.",
-         "SUMAMOS PRIMERO LAS <b>UNIDADES</b>, DESPUÉS LAS DECENAS Y AL FINAL LAS CENTENAS."
+         "263 + 24: EL 4 VA DEBAJO DEL 3.",
+         "SI EL NÚMERO ES MÁS CORTO, VA CORRIDO A LA DERECHA.",
+         "MAL ARMADA, LA CUENTA DA MAL."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "encolumnar",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "encolumnar_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "EMPEZAMOS POR LAS UNIDADES",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA CUENTA EN COLUMNAS SE RESUELVE DE DERECHA A IZQUIERDA: PRIMERO LAS UNIDADES, DESPUÉS DECENAS Y CENTENAS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "UNIDADES CON UNIDADES.",
+         "DECENAS CON DECENAS.",
+         "CADA RESULTADO SE ESCRIBE ABAJO DE SU COLUMNA."
         ]
        }
       ],
@@ -201,13 +231,18 @@
     "recuerda": [
      {
       "concepto": "EN COLUMNAS",
-      "definicion": "CADA CIFRA VA DEBAJO DE OTRA DEL MISMO LUGAR.",
-      "ejemplo": "UNIDADES DEBAJO DE UNIDADES"
+      "definicion": "CADA CIFRA VA DEBAJO DE LA CIFRA DE SU MISMO LUGAR.",
+      "ejemplo": "UNIDADES DEBAJO DE UNIDADES."
+     },
+     {
+      "concepto": "A LA DERECHA",
+      "definicion": "EL NÚMERO MÁS CORTO SE ALINEA A LA DERECHA.",
+      "ejemplo": "24 DEBAJO DE 263: EL 4 DEBAJO DEL 3."
      },
      {
       "concepto": "EL ORDEN",
-      "definicion": "SUMAMOS DE DERECHA A IZQUIERDA, EMPEZANDO POR LAS UNIDADES.",
-      "ejemplo": "231 + 45 = 276"
+      "definicion": "RESOLVEMOS DE DERECHA A IZQUIERDA, EMPEZANDO POR LAS UNIDADES.",
+      "ejemplo": "UNIDADES, DECENAS Y CENTENAS."
      }
     ]
    }
@@ -338,13 +373,15 @@
     }
    ],
    "carpeta": [
-    "¿Cuánto dan las unidades: 1 + 3?",
-    "¿Cuánto es 621 + 253?",
-    "Sofi hizo 503 + 284 y le dio 7087. ¿Cuánto da?"
+    "EN 621 + 253, ¿CUÁNTO DAN LAS UNIDADES?",
+    "¿CUÁNTO ES 621 + 253?",
+    "RESOLVÉ 430 + 216. ¿QUÉ PASA EN LA COLUMNA DONDE HAY UN 0?",
+    "SOFI HIZO 503 + 284 Y LE DIO 7087. ¿ESTÁ BIEN? ¿CUÁNTO DA?"
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -355,16 +392,20 @@
      "874"
     ],
     [
-     "787"
+     "646"
+    ],
+    [
+     "NO, 787"
     ]
    ],
    "soluciones": {
     "incompleto": "7. 8. 8.",
     "solo": "579.",
     "carpeta": [
-     "4.",
+     "1 + 3 = 4.",
      "874.",
-     "787: cada resultado va en su columna."
+     "646. 0 + 6 = 6: SUMAR 0 NO CAMBIA NADA.",
+     "NO. ESCRIBIÓ DOS CIFRAS EN UNA COLUMNA. DA 787."
     ]
    },
    "leccion": {
@@ -374,42 +415,94 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "TRES CIFRAS",
-        "texto": "CON NÚMEROS DE <b>TRES CIFRAS</b> SUMAMOS TRES COLUMNAS: U, D Y C."
+        "texto": "CON DOS NÚMEROS DE TRES CIFRAS SUMAMOS LAS TRES COLUMNAS, UNA POR UNA, Y ESCRIBIMOS CADA RESULTADO ABAJO."
        },
        {
         "tipo": "lista",
         "items": [
-         "431 + 254 = 685.",
-         "CADA COLUMNA SE SUMA SOLA.",
-         "SI EN UNA COLUMNA HAY UN <b>0</b>, SUMAMOS IGUAL: 0 + 8 = 8."
+         "UNIDADES: 1 + 6 = 7.",
+         "DECENAS: 3 + 2 = 5. CENTENAS: 2 + 4 = 6.",
+         "231 + 426 = 657."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
+       "motor": "suma_cdu",
        "p": {
-        "modo": "columna"
+        "u": true,
+        "cuentas": [
+         [
+          231,
+          426
+         ],
+         [
+          413,
+          352
+         ],
+         [
+          125,
+          641
+         ],
+         [
+          306,
+          572
+         ]
+        ]
        }
       },
       "ejercicio": {
-       "motor": "primeros_x",
-       "p": {
-        "modo": "columna"
+       "motor": "suma_cdu_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "EL CERO EN LA CUENTA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "SUMAR CERO NO CAMBIA NADA: SI EN UNA COLUMNA HAY UN 0, EL RESULTADO ES LA OTRA CIFRA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "0 + 6 = 6.",
+         "EL CERO VALE CERO, PERO GUARDA SU LUGAR.",
+         "NO HAY QUE PEGAR NÚMEROS: CADA CIFRA EN SU COLUMNA."
+        ]
        }
+      ],
+      "ejemplo": {
+       "motor": "desarmar",
+       "p": {
+        "nums": [
+         406,
+         720,
+         503,
+         810
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "armar_num_x",
+       "p": {}
       }
      }
     ],
     "recuerda": [
      {
-      "concepto": "COLUMNA POR COLUMNA",
+      "concepto": "TRES COLUMNAS",
       "definicion": "SUMAMOS UNIDADES, DECENAS Y CENTENAS POR SEPARADO.",
-      "ejemplo": "621 + 253 = 874"
+      "ejemplo": "231 + 426 = 657."
      },
      {
-      "concepto": "EL CERO",
-      "definicion": "SUMAR CERO NO CAMBIA EL OTRO NÚMERO.",
-      "ejemplo": "0 + 8 = 8"
+      "concepto": "SUMAR CERO",
+      "definicion": "SUMAR 0 NO CAMBIA EL NÚMERO.",
+      "ejemplo": "0 + 8 = 8."
+     },
+     {
+      "concepto": "UNA CIFRA ABAJO",
+      "definicion": "EN CADA COLUMNA ESCRIBIMOS UNA SOLA CIFRA DEL RESULTADO.",
+      "ejemplo": "406 + 271 = 677, NO 6077."
      }
     ]
    }
@@ -544,13 +637,15 @@
     }
    ],
    "carpeta": [
-    "En 268 + 125, ¿cuánto dan las unidades: 8 + 5?",
-    "¿Cuánto es 268 + 125?",
-    "Tomi hizo 147 + 235 y le dio 3712. ¿Cuánto da?"
+    "EN 268 + 125, ¿CUÁNTO DAN LAS UNIDADES: 8 + 5?",
+    "¿CUÁNTO ES 268 + 125?",
+    "RESOLVÉ 239 + 145. EXPLICÁ QUÉ HICISTE CON EL 14 DE LAS UNIDADES.",
+    "TOMI HIZO 147 + 235 Y LE DIO 3712. ¿ESTÁ BIEN? ¿CUÁNTO DA?"
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -561,34 +656,62 @@
      "393"
     ],
     [
-     "382"
+     "384"
+    ],
+    [
+     "NO, 382"
     ]
    ],
    "soluciones": {
     "incompleto": "4. 8. 384.",
     "solo": "743.",
     "carpeta": [
-     "13: escribo 3 y me llevo 1.",
+     "13: ESCRIBO 3 Y ME LLEVO 1.",
      "393.",
-     "382: escribió el 12 entero."
+     "384. ESCRIBÍ 4 Y ME LLEVÉ 1 A LAS DECENAS.",
+     "NO. EN UNIDADES ESCRIBIÓ 12. DA 382."
     ]
    },
    "leccion": {
     "temas": [
      {
-      "titulo": "ME LLEVO 1",
+      "titulo": "DIEZ SUELTOS SON UN PAQUETE",
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "PASAR DE 9",
-        "texto": "SI UNA COLUMNA DA <b>10 O MÁS</b>, ESCRIBIMOS LAS UNIDADES Y NOS LLEVAMOS 1."
+        "texto": "SI EN LAS UNIDADES LA SUMA PASA DE 9, CON 10 SUELTOS ARMAMOS UN PAQUETE Y LO PASAMOS A LAS DECENAS: ME LLEVO 1."
        },
        {
         "tipo": "lista",
         "items": [
-         "8 + 5 = 13: ESCRIBO 3, ME LLEVO 1.",
-         "10 SUELTOS HACEN 1 PAQUETE.",
-         "EL 1 QUE NOS LLEVAMOS SE <b>SUMA</b> EN LA COLUMNA DE AL LADO."
+         "6 + 8 = 14 SUELTOS.",
+         "14 = 1 PAQUETE Y 4 SUELTOS.",
+         "ESCRIBO 4 Y ME LLEVO 1."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "canje10",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "canje10_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "LA CUENTA CON ME LLEVO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EL 1 QUE NOS LLEVAMOS SE ANOTA ARRIBA DE LAS DECENAS Y SE SUMA CON ELLAS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "UNIDADES: ESCRIBO UNA CIFRA Y ME LLEVO 1.",
+         "DECENAS: SUMO LAS CIFRAS Y EL 1.",
+         "NUNCA ESCRIBIMOS DOS CIFRAS EN UNA COLUMNA."
         ]
        }
       ],
@@ -611,13 +734,18 @@
     "recuerda": [
      {
       "concepto": "ME LLEVO 1",
-      "definicion": "SI UNA COLUMNA PASA DE 9, ESCRIBIMOS LA UNIDAD Y LLEVAMOS 1.",
-      "ejemplo": "6 + 8 = 14: ESCRIBO 4"
+      "definicion": "SI LAS UNIDADES PASAN DE 9, ARMAMOS UN PAQUETE Y LO PASAMOS A LAS DECENAS.",
+      "ejemplo": "6 + 8 = 14: ESCRIBO 4, ME LLEVO 1."
      },
      {
       "concepto": "SUMAR EL 1",
-      "definicion": "SE AGREGA EN LA COLUMNA DE LA IZQUIERDA.",
-      "ejemplo": "258 + 136 = 394"
+      "definicion": "EL 1 QUE NOS LLEVAMOS SE SUMA CON LAS DECENAS.",
+      "ejemplo": "5 + 2 + 1 = 8."
+     },
+     {
+      "concepto": "UNA CIFRA",
+      "definicion": "EN CADA COLUMNA DEL RESULTADO VA UNA SOLA CIFRA.",
+      "ejemplo": "156 + 327 = 483, NO 4713."
      }
     ]
    }
@@ -747,11 +875,13 @@
     }
    ],
    "carpeta": [
-    "199 + 302: ¿cuánto da más o menos?",
-    "¿Cuál de las tres cuentas está mal?",
-    "¿Cuánto da de verdad 410 + 290?"
+    "199 + 302: ¿CUÁNTO DA MÁS O MENOS?",
+    "¿CUÁNTO DA DE VERDAD 199 + 302?",
+    "ALGUIEN DICE QUE 301 + 299 = 900. ¿TIENE SENTIDO? EXPLICÁ.",
+    "LUCAS DICE QUE 410 + 290 = 1000. ¿TIENE RAZÓN? ¿CUÁNTO DA?"
    ],
    "carpeta_nivel": [
+    "aplicar",
     "aplicar",
     "analizar",
     "error"
@@ -761,21 +891,23 @@
      "500"
     ],
     [
-     "410 + 290",
-     "la del medio",
-     "la segunda"
+     "501"
     ],
     [
-     "700"
+     "NO, 600"
+    ],
+    [
+     "NO, 700"
     ]
    ],
    "soluciones": {
     "incompleto": "400. 300. 700.",
     "solo": "No: 300 + 300 = 600.",
     "carpeta": [
-     "500.",
-     "410 + 290: da 700, no 1100.",
-     "700."
+     "200 + 300 = 500.",
+     "501, CERCA DE 500.",
+     "NO. 300 + 300 = 600: 900 ESTÁ MUY LEJOS. DA 600.",
+     "NO. ESTIMO 400 + 300 = 700. DA 700."
     ]
    },
    "leccion": {
@@ -785,31 +917,24 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "ESTIMAR",
-        "texto": "ANTES DE SUMAR, PENSAMOS <b>MÁS O MENOS</b> CUÁNTO DA CON NÚMEROS REDONDOS."
+        "texto": "ESTIMAR ES CALCULAR MÁS O MENOS: CAMBIAMOS CADA NÚMERO POR EL REDONDO MÁS CERCANO Y SUMAMOS."
        },
        {
         "tipo": "lista",
         "items": [
-         "397 + 502: CERCA DE 400 + 500 = 900.",
-         "ASÍ SABEMOS QUÉ ESPERAR."
+         "192 ESTÁ CERCA DE 200.",
+         "507 ESTÁ CERCA DE 500.",
+         "200 + 500 = 700: DA MÁS O MENOS 700."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
-       "p": {
-        "modo": "mental",
-        "que": "chica",
-        "esc": 100
-       }
+       "motor": "estimar_suma",
+       "p": {}
       },
       "ejercicio": {
-       "motor": "primeros_x",
-       "p": {
-        "modo": "columna",
-        "que": "estimar"
-       }
+       "motor": "estimar_x",
+       "p": {}
       }
      },
      {
@@ -817,43 +942,42 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "CONTROLAR",
-        "texto": "SI EL RESULTADO ESTÁ <b>MUY LEJOS</b> DE LO QUE PENSAMOS, HAY UN ERROR."
+        "texto": "PARA CONTROLAR UNA CUENTA COMPARAMOS EL RESULTADO CON LO ESTIMADO: SI ESTÁ MUY LEJOS, HAY UN ERROR."
        },
        {
         "tipo": "lista",
         "items": [
-         "410 + 290 NO PUEDE DAR 1100.",
-         "REVISÁ COLUMNA POR COLUMNA."
+         "512 + 287 = 1099: ESTIMO 500 + 300 = 800.",
+         "1099 ESTÁ MUY LEJOS DE 800.",
+         "HAY UN ERROR: DA 799."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
-       "p": {
-        "modo": "columna",
-        "lleva": true
-       }
+       "motor": "control_suma",
+       "p": {}
       },
       "ejercicio": {
-       "motor": "primeros_x",
-       "p": {
-        "modo": "columna",
-        "que": "control"
-       }
+       "motor": "control_suma_x",
+       "p": {}
       }
      }
     ],
     "recuerda": [
      {
       "concepto": "ESTIMAR",
-      "definicion": "PENSAMOS EL RESULTADO CON NÚMEROS REDONDOS.",
-      "ejemplo": "199 + 302: CERCA DE 500"
+      "definicion": "ES CALCULAR MÁS O MENOS CON NÚMEROS REDONDOS.",
+      "ejemplo": "192 + 507: MÁS O MENOS 700."
      },
      {
       "concepto": "CONTROLAR",
-      "definicion": "SI DA MUY LEJOS DE LO PENSADO, BUSCAMOS EL ERROR.",
-      "ejemplo": "410 + 290 = 700"
+      "definicion": "COMPARAMOS EL RESULTADO CON LO ESTIMADO.",
+      "ejemplo": "699 ESTÁ CERCA DE 700: TIENE SENTIDO."
+     },
+     {
+      "concepto": "MUY LEJOS",
+      "definicion": "SI EL RESULTADO ESTÁ MUY LEJOS DE LO ESTIMADO, HAY UN ERROR.",
+      "ejemplo": "1099 ESTÁ LEJOS DE 800."
      }
     ]
    }
@@ -862,61 +986,444 @@
  "act": {
   "1": [
    {
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ LOS PASOS PARA SUMAR 321 + 46.",
+    "o": [
+     "CENTENAS: QUEDA 3.",
+     "ARMO LA CUENTA: EL 6 DEBAJO DEL 1.",
+     "UNIDADES: 1 + 6 = 7.",
+     "DECENAS: 2 + 4 = 6."
+    ],
+    "r": {
+     "orden": [
+      "ARMO LA CUENTA: EL 6 DEBAJO DEL 1.",
+      "UNIDADES: 1 + 6 = 7.",
+      "DECENAS: 2 + 4 = 6.",
+      "CENTENAS: QUEDA 3."
+     ]
+    },
+    "e": "ARMAR Y EMPEZAR POR LAS UNIDADES.",
+    "n": "aplicar"
+   },
+   {
     "t": "numeric",
-    "p": "SUMÁ EN COLUMNAS: 231 + 45",
+    "p": "[[problema]] ¿CUÁNTO ES 142 + 35?",
     "o": {},
     "r": {
      "acepta": [
-      276
+      177
      ]
     },
-    "e": "U: 1 + 5 = 6. D: 3 + 4 = 7. C: 2.",
+    "e": "2 + 5 = 7; 4 + 3 = 7; 1: 177.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "EN 234 + 52, ¿DEBAJO DE QUÉ VA EL 5?",
+    "p": "[[comparar]] ¿DÓNDE VA EL 4 DE 64 EN LA CUENTA 503 + 64?",
     "o": [
-     "DEL 3",
-     "DEL 2",
-     "DEL 4"
+     "DEBAJO DEL 3",
+     "DEBAJO DEL 5"
     ],
     "r": {
-     "correcta": "DEL 3"
+     "correcta": "DEBAJO DEL 3"
     },
-    "e": "DECENAS DEBAJO DE DECENAS.",
+    "e": "UNIDADES DEBAJO DE UNIDADES.",
     "n": "analizar"
    },
    {
-    "t": "fill_blank",
-    "p": "COMPLETÁ: 413 + 75 = ___",
-    "o": {},
+    "t": "tap_text",
+    "p": "[[error]] TOMI ARMÓ CUENTAS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "234 + 52: EL 2 DEBAJO DEL 4",
+      "413 + 75: EL 7 DEBAJO DEL 4",
+      "321 + 46: EL 6 DEBAJO DEL 1"
+     ],
+     "modo": "lineas"
+    },
     "r": {
-     "huecos": [
-      [
-       "488"
-      ]
+     "tocar": [
+      1
      ]
     },
-    "e": "U: 3 + 5 = 8. D: 1 + 7 = 8. C: 4.",
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "TOMI PUSO EL 75 DEBAJO DEL 41 Y LE DIO 1163. ¿CUÁNTO ES 413 + 75?",
-    "o": [
-     "488",
-     "1163",
-     "4175"
-    ],
-    "r": {
-     "correcta": "488"
-    },
-    "e": "EL 5 VA DEBAJO DEL 3: UNIDADES CON UNIDADES.",
+    "e": "EL 7 VA DEBAJO DEL 1: DECENAS CON DECENAS.",
     "n": "error"
    }
   ],
   "2": [
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA CUENTA CON SU RESULTADO.",
+    "o": {
+     "izquierda": [
+      "342 + 125",
+      "512 + 375",
+      "264 + 315"
+     ],
+     "derecha": [
+      "467",
+      "887",
+      "579"
+     ]
+    },
+    "r": {
+     "pares": {
+      "342 + 125": "467",
+      "512 + 375": "887",
+      "264 + 315": "579"
+     }
+    },
+    "e": "COLUMNA POR COLUMNA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] 430 + 216 → UNIDADES: 0 + 6 = ___ → DECENAS: 3 + 1 = ___ → RESULTADO: ___",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "6"
+      ],
+      [
+       "4"
+      ],
+      [
+       "646"
+      ]
+     ]
+    },
+    "e": "SUMAR 0 NO CAMBIA NADA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿EL RESULTADO ESTÁ BIEN ESCRITO?",
+    "o": {
+     "elementos": [
+      "621 + 253 = 874",
+      "342 + 125 = 467",
+      "430 + 216 = 646",
+      "503 + 284 = 7087",
+      "512 + 375 = 8187",
+      "264 + 315 = 5719"
+     ],
+     "categorias": [
+      "BIEN",
+      "MAL"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "621 + 253 = 874": "BIEN",
+      "342 + 125 = 467": "BIEN",
+      "430 + 216 = 646": "BIEN",
+      "503 + 284 = 7087": "MAL",
+      "512 + 375 = 8187": "MAL",
+      "264 + 315 = 5719": "MAL"
+     }
+    },
+    "e": "EN CADA COLUMNA VA UNA SOLA CIFRA.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] SOFI SUMÓ EN COLUMNAS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "621 + 253 = 874",
+      "503 + 284 = 7087",
+      "430 + 216 = 646"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "503 + 284 = 787.",
+    "n": "error"
+   }
+  ],
+  "3": [
+   {
+    "t": "numeric",
+    "p": "[[problema]] ¿CUÁNTO ES 356 + 128?",
+    "o": {},
+    "r": {
+     "acepta": [
+      484
+     ]
+    },
+    "e": "6 + 8 = 14: ESCRIBO 4, ME LLEVO 1. 5 + 2 + 1 = 8. 3 + 1 = 4.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] UNÍ CADA SUMA DE UNIDADES CON LO QUE ESCRIBÍS.",
+    "o": {
+     "izquierda": [
+      "8 + 5 = 13",
+      "9 + 5 = 14",
+      "7 + 5 = 12"
+     ],
+     "derecha": [
+      "ESCRIBO 3, ME LLEVO 1",
+      "ESCRIBO 4, ME LLEVO 1",
+      "ESCRIBO 2, ME LLEVO 1"
+     ]
+    },
+    "r": {
+     "pares": {
+      "8 + 5 = 13": "ESCRIBO 3, ME LLEVO 1",
+      "9 + 5 = 14": "ESCRIBO 4, ME LLEVO 1",
+      "7 + 5 = 12": "ESCRIBO 2, ME LLEVO 1"
+     }
+    },
+    "e": "10 SUELTOS FORMAN UN PAQUETE.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿QUIÉN RESOLVIÓ BIEN 147 + 235?",
+    "o": [
+     "SOFI: 382",
+     "TOMI: 3712"
+    ],
+    "r": {
+     "correcta": "SOFI: 382"
+    },
+    "e": "EN UNIDADES SE ESCRIBE 2 Y SE LLEVA 1.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI SUMÓ CON ME LLEVO. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "268 + 125 = 393",
+      "147 + 235 = 3712",
+      "239 + 145 = 384"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "147 + 235 = 382.",
+    "n": "error"
+   }
+  ],
+  "4": [
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA CUENTA CON LO QUE DA MÁS O MENOS.",
+    "o": {
+     "izquierda": [
+      "298 + 405",
+      "199 + 302",
+      "402 + 197"
+     ],
+     "derecha": [
+      "700",
+      "500",
+      "600"
+     ]
+    },
+    "r": {
+     "pares": {
+      "298 + 405": "700",
+      "199 + 302": "500",
+      "402 + 197": "600"
+     }
+    },
+    "e": "REDONDEÁ CADA NÚMERO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿TIENE SENTIDO EL RESULTADO?",
+    "o": {
+     "elementos": [
+      "196 + 503 = 699",
+      "298 + 405 = 703",
+      "199 + 302 = 501",
+      "301 + 299 = 900",
+      "410 + 290 = 1000",
+      "402 + 297 = 399"
+     ],
+     "categorias": [
+      "TIENE SENTIDO",
+      "HAY UN ERROR"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "196 + 503 = 699": "TIENE SENTIDO",
+      "298 + 405 = 703": "TIENE SENTIDO",
+      "199 + 302 = 501": "TIENE SENTIDO",
+      "301 + 299 = 900": "HAY UN ERROR",
+      "410 + 290 = 1000": "HAY UN ERROR",
+      "402 + 297 = 399": "HAY UN ERROR"
+     }
+    },
+    "e": "COMPARÁ CON LO ESTIMADO.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] 196 + 503 DA MÁS O MENOS…",
+    "o": [
+     "700",
+     "600"
+    ],
+    "r": {
+     "correcta": "700"
+    },
+    "e": "200 + 500 = 700.",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "LUCAS DICE QUE 410 + 290 = 1000. ¿CUÁNTO DA DE VERDAD?",
+    "o": {},
+    "r": {
+     "acepta": [
+      700
+     ]
+    },
+    "e": "ESTIMO 400 + 300 = 700: 1000 ESTÁ MUY LEJOS.",
+    "n": "error"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] ¿CUÁNTO ES 427 + 316?",
+    "o": [
+     "743",
+     "733",
+     "7313"
+    ],
+    "r": {
+     "correcta": "743"
+    },
+    "e": "7 + 6 = 13: ESCRIBO 3, ME LLEVO 1. 2 + 1 + 1 = 4. 4 + 3 = 7.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:0,0,v,7;1,6,v,5;0,2,v,7;3,0,h,8]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) DONDE VAN LAS CIFRAS DEL MISMO LUGAR ___ 2) ME ___ 1 CUANDO PASO DE 9 ___ 3) CALCULAR MÁS O MENOS ___ 4) LA PRIMERA COLUMNA QUE SUMAMOS ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "COLUMNA",
+       "columna"
+      ],
+      [
+       "LLEVO",
+       "llevo"
+      ],
+      [
+       "ESTIMAR",
+       "estimar"
+      ],
+      [
+       "UNIDADES",
+       "unidades"
+      ]
+     ]
+    },
+    "e": "COLUMNA, LLEVO, ESTIMAR Y UNIDADES.",
+    "n": "recordar"
+   },
+   {
+    "t": "short_answer",
+    "p": "[[armar:LLEVO:🎒]] SI LAS UNIDADES PASAN DE 9, ME… 1. ARMÁ LA PALABRA.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "LLEVO",
+      "llevo",
+      "Llevo",
+      "ME LLEVO",
+      "me llevo",
+      "Me llevo"
+     ]
+    },
+    "e": "ME LLEVO 1 A LAS DECENAS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "¿CUÁNTO ES 264 + 315?",
+    "o": {},
+    "r": {
+     "acepta": [
+      579
+     ]
+    },
+    "e": "4 + 5 = 9; 6 + 1 = 7; 2 + 3 = 5.",
+    "n": "aplicar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "EN 234 + 52, ¿DEBAJO DE QUÉ CIFRA VA EL 2?",
+    "o": [
+     "DEBAJO DEL 4",
+     "DEBAJO DEL 2",
+     "DEBAJO DEL 3"
+    ],
+    "r": {
+     "correcta": "DEBAJO DEL 4"
+    },
+    "e": "UNIDADES DEBAJO DE UNIDADES.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "numeric",
+    "p": "¿CUÁNTO ES 413 + 75?",
+    "o": {},
+    "r": {
+     "acepta": [
+      488
+     ]
+    },
+    "e": "3 + 5 = 8; 1 + 7 = 8; 4.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "¿POR DÓNDE EMPEZAMOS LA CUENTA EN COLUMNAS?",
+    "o": [
+     "POR LAS UNIDADES",
+     "POR LAS CENTENAS",
+     "POR CUALQUIERA"
+    ],
+    "r": {
+     "correcta": "POR LAS UNIDADES"
+    },
+    "e": "DE DERECHA A IZQUIERDA.",
+    "n": "recordar"
+   }
+  ],
+  [
+   2,
    {
     "t": "numeric",
     "p": "¿CUÁNTO ES 342 + 125?",
@@ -926,105 +1433,78 @@
       467
      ]
     },
-    "e": "COLUMNA POR COLUMNA.",
+    "e": "7, 6 Y 4.",
     "n": "aplicar"
-   },
-   {
-    "t": "matching",
-    "p": "UNÍ CADA SUMA CON SU RESULTADO.",
-    "o": {
-     "izquierda": [
-      "342 + 125",
-      "503 + 284",
-      "250 + 340"
-     ],
-     "derecha": [
-      "590",
-      "467",
-      "787"
-     ]
-    },
-    "r": {
-     "pares": {
-      "342 + 125": "467",
-      "503 + 284": "787",
-      "250 + 340": "590"
-     }
-    },
-    "e": "COLUMNA POR COLUMNA.",
-    "n": "aplicar"
-   },
+   }
+  ],
+  [
+   2,
    {
     "t": "multiple_choice",
     "p": "SOFI HIZO 503 + 284 Y LE DIO 7087. ¿CUÁNTO DA?",
     "o": [
      "787",
      "7087",
-     "707"
+     "777"
     ],
     "r": {
      "correcta": "787"
     },
-    "e": "CADA COLUMNA DA UNA SOLA CIFRA.",
+    "e": "UNA SOLA CIFRA POR COLUMNA.",
     "n": "error"
-   },
-   {
-    "t": "numeric",
-    "p": "[[problema]] UNA ESCUELA TIENE 321 CHICOS Y 456 CHICAS. ¿CUÁNTOS ALUMNOS SON EN TOTAL?",
-    "o": {},
-    "r": {
-     "acepta": [
-      777
-     ]
-    },
-    "e": "321 + 456 = 777.",
-    "n": "analizar",
-    "neutro": {
-     "p": "UNA ESCUELA TIENE 321 NIÑOS Y 456 NIÑAS. ¿CUÁNTOS ALUMNOS SON EN TOTAL?"
-    }
    }
   ],
-  "3": [
-   {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES 147 + 235?",
-    "o": {},
-    "r": {
-     "acepta": [
-      382
-     ]
-    },
-    "e": "7 + 5 = 12: ME LLEVO 1.",
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "EN 356 + 128, 6 + 8 = 14. ¿QUÉ ESCRIBO ABAJO?",
-    "o": [
-     "4",
-     "14",
-     "1"
-    ],
-    "r": {
-     "correcta": "4"
-    },
-    "e": "ESCRIBO 4 Y ME LLEVO 1.",
-    "n": "analizar"
-   },
+  [
+   2,
    {
     "t": "fill_blank",
-    "p": "COMPLETÁ: 268 + 125 = ___",
+    "p": "COMPLETÁ: EN 430 + 216, LAS UNIDADES SON 0 + 6 = ___",
     "o": {},
     "r": {
      "huecos": [
       [
-       "393"
+       "6"
       ]
      ]
     },
-    "e": "8 + 5 = 13: ESCRIBO 3 Y ME LLEVO 1.",
+    "e": "SUMAR 0 NO CAMBIA NADA.",
     "n": "aplicar"
-   },
+   }
+  ],
+  [
+   3,
+   {
+    "t": "numeric",
+    "p": "¿CUÁNTO ES 268 + 125?",
+    "o": {},
+    "r": {
+     "acepta": [
+      393
+     ]
+    },
+    "e": "8 + 5 = 13: ESCRIBO 3, ME LLEVO 1.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "9 + 5 = 14 EN LAS UNIDADES. ¿QUÉ HACÉS?",
+    "o": [
+     "ESCRIBO 4 Y ME LLEVO 1",
+     "ESCRIBO 14",
+     "ESCRIBO 1 Y ME LLEVO 4"
+    ],
+    "r": {
+     "correcta": "ESCRIBO 4 Y ME LLEVO 1"
+    },
+    "e": "14 = 1 PAQUETE Y 4 SUELTOS.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
    {
     "t": "multiple_choice",
     "p": "TOMI HIZO 147 + 235 Y LE DIO 3712. ¿CUÁNTO DA?",
@@ -1036,64 +1516,46 @@
     "r": {
      "correcta": "382"
     },
-    "e": "ESCRIBO 2, ME LLEVO 1 Y LO SUMO A LAS DECENAS.",
+    "e": "ESCRIBO 2 Y ME LLEVO 1.",
     "n": "error"
    }
   ],
-  "4": [
+  [
+   4,
    {
     "t": "multiple_choice",
     "p": "298 + 405 DA MÁS O MENOS…",
     "o": [
      "700",
      "600",
-     "900"
+     "800"
     ],
     "r": {
      "correcta": "700"
     },
     "e": "300 + 400 = 700.",
     "n": "aplicar"
-   },
+   }
+  ],
+  [
+   4,
    {
-    "t": "true_false",
-    "p": "410 + 290 = 1100 TIENE SENTIDO.",
+    "t": "multiple_choice",
+    "p": "¿TIENE SENTIDO 301 + 299 = 900?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "NO: DA MÁS O MENOS 600",
+     "SÍ, ESTÁ BIEN",
+     "NO: DA MÁS O MENOS 300"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correcta": "NO: DA MÁS O MENOS 600"
     },
-    "e": "400 + 300 = 700: ESTÁ MUY LEJOS.",
-    "n": "error"
-   },
-   {
-    "t": "classify",
-    "p": "¿TIENE SENTIDO EL RESULTADO?",
-    "o": {
-     "elementos": [
-      "199 + 302 = 501",
-      "410 + 290 = 1100",
-      "123 + 456 = 579",
-      "250 + 250 = 50"
-     ],
-     "categorias": [
-      "TIENE SENTIDO",
-      "ESTÁ MAL"
-     ]
-    },
-    "r": {
-     "categorias": {
-      "199 + 302 = 501": "TIENE SENTIDO",
-      "410 + 290 = 1100": "ESTÁ MAL",
-      "123 + 456 = 579": "TIENE SENTIDO",
-      "250 + 250 = 50": "ESTÁ MAL"
-     }
-    },
-    "e": "PENSÁ CON NÚMEROS REDONDOS.",
+    "e": "300 + 300 = 600.",
     "n": "analizar"
-   },
+   }
+  ],
+  [
+   4,
    {
     "t": "numeric",
     "p": "¿CUÁNTO DA DE VERDAD 410 + 290?",
@@ -1103,255 +1565,29 @@
       700
      ]
     },
-    "e": "10 + 90 = 100: 400 + 200 + 100 = 700.",
-    "n": "aplicar"
-   }
-  ],
-  "5": [
-   {
-    "t": "numeric",
-    "p": "RELÁMPAGO. 123 + 45 = ___",
-    "o": {},
-    "r": {
-     "acepta": [
-      168
-     ]
-    },
-    "e": "SIN LLEVARSE.",
-    "tiempo": 40,
-    "n": "aplicar"
-   },
-   {
-    "t": "numeric",
-    "p": "RELÁMPAGO. 210 + 360 = ___",
-    "o": {},
-    "r": {
-     "acepta": [
-      570
-     ]
-    },
-    "e": "COLUMNA POR COLUMNA.",
-    "tiempo": 40,
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. 8 + 6 = 14. ¿ME LLEVO 1?",
-    "o": [
-     "SÍ",
-     "NO"
-    ],
-    "r": {
-     "correcta": "SÍ"
-    },
-    "e": "PASA DE 10.",
-    "tiempo": 30,
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. 199 + 201 DA MÁS O MENOS…",
-    "o": [
-     "400",
-     "300"
-    ],
-    "r": {
-     "correcta": "400"
-    },
-    "e": "200 + 200.",
-    "tiempo": 30,
-    "n": "aplicar"
-   }
-  ]
- },
- "examen": [
-  [
-   1,
-   {
-    "t": "numeric",
-    "p": "SUMÁ EN COLUMNAS: 312 + 64",
-    "o": {},
-    "r": {
-     "acepta": [
-      376
-     ]
-    },
-    "e": "U: 2 + 4. D: 1 + 6. C: 3.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "multiple_choice",
-    "p": "¿POR QUÉ COLUMNA SE EMPIEZA?",
-    "o": [
-     "UNIDADES",
-     "CENTENAS",
-     "DECENAS"
-    ],
-    "r": {
-     "correcta": "UNIDADES"
-    },
-    "e": "DE DERECHA A IZQUIERDA.",
-    "n": "recordar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "multiple_choice",
-    "p": "TOMI PUSO EL 52 DEBAJO DEL 23 EN 234 + 52. ¿QUÉ PASÓ?",
-    "o": [
-     "NO LO ALINEÓ",
-     "ESTÁ BIEN",
-     "LE FALTA UN 0"
-    ],
-    "r": {
-     "correcta": "NO LO ALINEÓ"
-    },
-    "e": "EL 52 VA DEBAJO DEL 34.",
-    "n": "error"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES 421 + 356?",
-    "o": {},
-    "r": {
-     "acepta": [
-      777
-     ]
-    },
-    "e": "1 + 6, 2 + 5, 4 + 3.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES 608 + 130?",
-    "o": {},
-    "r": {
-     "acepta": [
-      738
-     ]
-    },
-    "e": "8 + 0, 0 + 3, 6 + 1.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES 250 + 340?",
-    "o": {},
-    "r": {
-     "acepta": [
-      590
-     ]
-    },
-    "e": "0 + 0, 5 + 4, 2 + 3.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES 238 + 145?",
-    "o": {},
-    "r": {
-     "acepta": [
-      383
-     ]
-    },
-    "e": "8 + 5 = 13: ME LLEVO 1.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES 459 + 236?",
-    "o": {},
-    "r": {
-     "acepta": [
-      695
-     ]
-    },
-    "e": "9 + 6 = 15: ME LLEVO 1.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "SOFI HIZO 147 + 235 = 372. ¿QUÉ SE OLVIDÓ?",
-    "o": [
-     "SUMAR EL 1 QUE SE LLEVÓ",
-     "SUMAR LAS UNIDADES",
-     "NADA"
-    ],
-    "r": {
-     "correcta": "SUMAR EL 1 QUE SE LLEVÓ"
-    },
-    "e": "4 + 3 + 1 = 8: DA 382.",
-    "n": "error"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "multiple_choice",
-    "p": "302 + 497 DA MÁS O MENOS…",
-    "o": [
-     "800",
-     "700",
-     "900"
-    ],
-    "r": {
-     "correcta": "800"
-    },
-    "e": "300 + 500 = 800.",
+    "e": "ESTIMO 400 + 300 = 700.",
     "n": "aplicar"
    }
   ],
   [
    4,
    {
-    "t": "true_false",
-    "p": "199 + 199 = 598 TIENE SENTIDO.",
+    "t": "ordering",
+    "p": "ORDENÁ LOS PASOS PARA CONTROLAR UNA CUENTA.",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "COMPARO EL RESULTADO CON LO ESTIMADO.",
+     "REDONDEO LOS NÚMEROS.",
+     "SUMO LOS REDONDOS."
     ],
     "r": {
-     "correcta": "FALSO"
+     "orden": [
+      "REDONDEO LOS NÚMEROS.",
+      "SUMO LOS REDONDOS.",
+      "COMPARO EL RESULTADO CON LO ESTIMADO."
+     ]
     },
-    "e": "200 + 200 = 400.",
+    "e": "ESTIMAR Y DESPUÉS COMPARAR.",
     "n": "analizar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES 298 + 405?",
-    "o": {},
-    "r": {
-     "acepta": [
-      703
-     ]
-    },
-    "e": "CERCA DE 700.",
-    "n": "aplicar"
    }
   ]
  ]
