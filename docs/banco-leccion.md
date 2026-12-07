@@ -379,6 +379,10 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Matemática (Medio) | `comparar_cifras` / `comparar_cifras_x` | Comparar dos números de tres cifras columna por columna (centenas, decenas, unidades) hasta encontrar el mayor; signos > y <. Práctica: elegir el signo. |
 | Matemática (Medio) | `desarmar` / `desarmar_x` | Desarmar un número de tres cifras en centenas + decenas + unidades (p.nums); el 0 no se suma. Práctica: escribir lo que vale cada parte (p.cero). |
 | Matemática (Medio) | `armar_num` / `armar_num_x` | Armar un número desde sus partes, aunque vengan desordenadas (p.sumas); si falta una parte va un 0. Práctica: escribir el número. |
+| Matemática (Medio) | `formar_monto` / `formar_monto_x` | Formar un monto con billetes empezando por el más grande (p.montos). Práctica: elegir el grupo de billetes que forma el monto. |
+| Matemática (Medio) | `vuelto_saltos` | Lo que te devuelven: saltos en la recta desde el precio hasta lo que se paga (p.casos [[precio, pago]]). Solo ejemplo. |
+| Matemática (Medio) | `vidriera` | Ordenar precios de una vidriera del más barato al más caro (p.precios). Solo ejemplo. |
+| Matemática (Medio) | `ticket` / `ticket_x` | Sumar dos precios en un ticket (centenas y lo que queda) y ver si alcanza (p.casos [[a, b, tengo]]). Práctica: ¿alcanza o no? |
 | Inglés | `vocab` / `vocab_x` | `tema`: numbers, colours, family, body, animals, food, clothes, house, weather, feelings, places, jobs; práctica `modo`: escuchar, leer. Con audio 🔊 |
 | Inglés | `rutina` / `rutina_x` | daily routine con reloj (o'clock) |
 | Inglés | `frase_en` / `frase_en_x` | quién + qué hace + el resto |

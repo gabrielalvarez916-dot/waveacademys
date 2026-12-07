@@ -137,35 +137,41 @@
     }
    ],
    "carpeta": [
-    "En la caja hay estos billetes de $100: 💵💵💵💵💵. ¿Cuántos billetes hay?",
-    "En la caja hay 5 billetes de $100. ¿Cuánto dinero hay en total?",
-    "Tomi dice que 5 billetes de $100 son $5. ¿Cuánto son?"
+    "EN LA CAJA HAY 5 BILLETES DE $100. ¿CUÁNTO DINERO HAY EN TOTAL?",
+    "¿CUÁNTO SON 3 BILLETES DE $200?",
+    "DIBUJÁ DOS FORMAS DISTINTAS DE TENER $300 CON BILLETES. ¿CUÁL USA MENOS BILLETES?",
+    "TOMI DICE QUE 5 BILLETES DE $100 SON $5. ¿TIENE RAZÓN? ¿CUÁNTO SON?"
    ],
    "carpeta_nivel": [
-    "recordar",
     "aplicar",
+    "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
     [
-     "5"
-    ],
-    [
      "500",
      "$500"
     ],
     [
-     "500",
-     "$500"
+     "600",
+     "$600"
+    ],
+    [
+     "MIS DIBUJOS"
+    ],
+    [
+     "NO, $500"
     ]
    ],
    "soluciones": {
     "incompleto": "$400. $400.",
     "solo": "$1.000.",
     "carpeta": [
-     "5.",
-     "500.",
-     "$500: cada billete vale 100."
+     "$500: 100, 200, 300, 400, 500.",
+     "$600: 200, 400, 600.",
+     "POR EJEMPLO: 3 DE $100, O $200 Y $100. LA SEGUNDA USA MENOS.",
+     "NO. CADA BILLETE VALE 100: SON $500."
     ]
    },
    "leccion": {
@@ -175,14 +181,14 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "EL DINERO",
-        "texto": "HAY BILLETES DE <b>$50, $100, $200 Y $500</b>. EL NÚMERO DICE CUÁNTO VALE."
+        "texto": "EL NÚMERO QUE TIENE CADA BILLETE O MONEDA DICE CUÁNTO DINERO VALE, NO SU TAMAÑO."
        },
        {
         "tipo": "lista",
         "items": [
-         "UN BILLETE DE $500 VALE 500.",
-         "NO IMPORTA EL TAMAÑO."
+         "LOS BILLETES SON DE PAPEL Y LAS MONEDAS DE METAL.",
+         "UN BILLETE DE $200 VALE 200.",
+         "PARA CONTAR, SUMAMOS LO QUE VALE CADA UNO."
         ]
        }
       ],
@@ -204,24 +210,26 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "CONTAR IGUALES",
-        "texto": "PARA CONTAR BILLETES <b>IGUALES</b>, SALTAMOS DE A LO QUE VALE CADA UNO."
+        "texto": "PARA CONTAR BILLETES IGUALES SALTAMOS DE A LO QUE VALE CADA UNO, COMO EN UNA ESCALERA."
        },
        {
         "tipo": "lista",
         "items": [
-         "3 DE $100: 100, 200, 300.",
-         "5 DE $100 SON $500, NO $5."
+         "BILLETES DE $100: 100, 200, 300…",
+         "4 BILLETES DE $100 SON $400.",
+         "¡NO SON $4!"
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
+       "motor": "escalera",
        "p": {
-        "modo": "serie",
         "de": 100,
-        "desde": 100,
-        "hasta": 100
+        "desde": [
+         100,
+         200,
+         300
+        ]
        }
       },
       "ejercicio": {
@@ -238,13 +246,18 @@
     "recuerda": [
      {
       "concepto": "EL VALOR",
-      "definicion": "EL NÚMERO DEL BILLETE DICE CUÁNTO VALE.",
-      "ejemplo": "UN BILLETE DE $200 VALE 200"
+      "definicion": "EL NÚMERO DEL BILLETE DICE CUÁNTO DINERO VALE.",
+      "ejemplo": "UN BILLETE DE $500 VALE 500."
      },
      {
-      "concepto": "IGUALES",
-      "definicion": "SALTAMOS DE A LO QUE VALE CADA BILLETE.",
-      "ejemplo": "2 DE $500 SON $1.000"
+      "concepto": "BILLETES IGUALES",
+      "definicion": "CONTAMOS SALTANDO DE A LO QUE VALE CADA BILLETE.",
+      "ejemplo": "3 DE $200: 200, 400, 600."
+     },
+     {
+      "concepto": "EL TOTAL",
+      "definicion": "EL TOTAL ES TODO EL DINERO JUNTO, SUMANDO CADA BILLETE.",
+      "ejemplo": "$100 + $50 = $150."
      }
     ]
    }
@@ -379,13 +392,15 @@
     }
    ],
    "carpeta": [
-    "Tomi tiene 8 billetes de $100 y 2 de $10. ¿Cuánto dinero tiene en total?",
-    "¿Cuánto son $200, $100 y $100?",
-    "Sofi contó $500 y $50 y dijo $50050. ¿Cuánto es?"
+    "TOMI TIENE 8 BILLETES DE $100 Y 2 DE $10. ¿CUÁNTO DINERO TIENE?",
+    "¿CUÁNTO SON $200, $100 Y $100?",
+    "¿CON QUÉ BILLETES FORMÁS $760? EMPEZÁ POR EL MÁS GRANDE.",
+    "SOFI JUNTÓ $500 Y $50 Y DIJO QUE TENÍA $50050. ¿ESTÁ BIEN? ¿CUÁNTO ES?"
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -398,35 +413,62 @@
      "$400"
     ],
     [
-     "550",
-     "$550"
+     "500 + 200 + 50 + 10"
+    ],
+    [
+     "NO, $550"
     ]
    ],
    "soluciones": {
     "incompleto": "600, 610. $610.",
     "solo": "$450.",
     "carpeta": [
-     "820.",
-     "$400.",
-     "$550."
+     "$820.",
+     "$400: 200, 300, 400.",
+     "$500 + $200 + $50 + $10.",
+     "NO. HAY QUE SUMAR: $550."
     ]
    },
    "leccion": {
     "temas": [
      {
-      "titulo": "EMPEZAR POR EL QUE MÁS VALE",
+      "titulo": "FORMAR UN MONTO",
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "EL ORDEN",
-        "texto": "PARA CONTAR DINERO, EMPEZÁ POR EL BILLETE QUE <b>MÁS VALE</b>."
+        "texto": "PARA FORMAR UN MONTO EMPEZAMOS POR EL BILLETE MÁS GRANDE QUE ENTRA Y SEGUIMOS CON LOS MÁS CHICOS."
        },
        {
         "tipo": "lista",
         "items": [
-         "$500, $200 Y $20: 500, 700, 720.",
-         "ASÍ NO TE PERDÉS.",
-         "EL MISMO MONTO SE PUEDE FORMAR CON <b>DISTINTOS</b> BILLETES."
+         "PARA $640: $500, $100, $20 Y $20.",
+         "VAMOS SUMANDO LO QUE LLEVAMOS.",
+         "PARAMOS AL LLEGAR AL MONTO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "formar_monto",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "formar_monto_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "SUMAR, NO PEGAR",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CUANDO JUNTAMOS BILLETES SUMAMOS SUS VALORES; NO PEGAMOS LOS NÚMEROS UNO AL LADO DEL OTRO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "$500 Y $50 SON $550.",
+         "NO SON $50050.",
+         "CADA CIFRA VA EN SU LUGAR."
         ]
        }
       ],
@@ -437,23 +479,26 @@
        }
       },
       "ejercicio": {
-       "motor": "primeros_x",
-       "p": {
-        "modo": "dinero2"
-       }
+       "motor": "armar_num_x",
+       "p": {}
       }
      }
     ],
     "recuerda": [
      {
-      "concepto": "EL ORDEN",
-      "definicion": "EMPEZAMOS POR EL BILLETE QUE MÁS VALE Y SEGUIMOS SUMANDO.",
-      "ejemplo": "500, 700, 750"
+      "concepto": "FORMAR UN MONTO",
+      "definicion": "EMPEZAMOS POR EL BILLETE MÁS GRANDE QUE ENTRA.",
+      "ejemplo": "$380 = $200 + $100 + $50 + $20 + $10."
      },
      {
-      "concepto": "OTRA FORMA",
-      "definicion": "UN MONTO SE PUEDE ARMAR CON BILLETES DISTINTOS.",
-      "ejemplo": "$300 = $200 + $100"
+      "concepto": "SUMAR",
+      "definicion": "AL JUNTAR BILLETES SUMAMOS LO QUE VALE CADA UNO.",
+      "ejemplo": "$500 Y $50 SON $550."
+     },
+     {
+      "concepto": "IR SUMANDO",
+      "definicion": "CONTAMOS LO QUE LLEVAMOS DESPUÉS DE CADA BILLETE.",
+      "ejemplo": "200, 300, 350."
      }
     ]
    }
@@ -597,14 +642,16 @@
     }
    ],
    "carpeta": [
-    "Pagás el caramelo con $100. ¿Cuánto te devuelven?",
-    "Pagás el vaso con $200. ¿Cuánto te devuelven?",
-    "Pagás la estrella con $500. ¿Cuánto te devuelven?"
+    "UN CARAMELO CUESTA $70 Y PAGÁS CON $100. ¿CUÁNTO TE DEVUELVEN?",
+    "UN VASO CUESTA $150 Y PAGÁS CON $200. ¿CUÁNTO TE DEVUELVEN?",
+    "UNA ESTRELLA CUESTA $350 Y PAGÁS CON $500. DIBUJÁ LOS SALTOS EN LA RECTA.",
+    "LUCAS PAGÓ $100 POR ALGO DE $60 Y DICE QUE LE DEVOLVIERON $60. ¿TIENE RAZÓN?"
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
-    "aplicar"
+    "analizar",
+    "error"
    ],
    "respuestas_carpeta": [
     [
@@ -618,15 +665,19 @@
     [
      "150",
      "$150"
+    ],
+    [
+     "NO, $40"
     ]
    ],
    "soluciones": {
     "incompleto": "160… 200. $50.",
     "solo": "$40.",
     "carpeta": [
-     "$30.",
-     "$50.",
-     "$150."
+     "$30: DE 70 A 100.",
+     "$50: DE 150 A 200.",
+     "350 → 400 (+50) → 500 (+100): TE DEVUELVEN $150.",
+     "NO. DE 60 A 100 HAY 40: LE DEVUELVEN $40."
     ]
    },
    "leccion": {
@@ -636,24 +687,20 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "DEVOLVER",
-        "texto": "SI PAGÁS CON <b>MÁS</b> DE LO QUE CUESTA, TE DEVUELVEN LA DIFERENCIA."
+        "texto": "SI PAGAMOS CON MÁS DINERO DEL QUE CUESTA ALGO, NOS DEVUELVEN LA DIFERENCIA ENTRE LO QUE PAGAMOS Y EL PRECIO."
        },
        {
         "tipo": "lista",
         "items": [
-         "CUESTA $80 Y PAGÁS $100: TE DEVUELVEN $20.",
-         "SI PAGÁS JUSTO, NO TE DEVUELVEN NADA.",
-         "PARA SABER CUÁNTO TE DEVUELVEN, CONTÁ <b>DESDE EL PRECIO</b> HASTA LO QUE PAGASTE."
+         "CUENTA $70 Y PAGO $100.",
+         "SALTO DE 70 A 100: +30.",
+         "ME DEVUELVEN $30."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
-       "p": {
-        "modo": "dinero2",
-        "que": "vuelto"
-       }
+       "motor": "vuelto_saltos",
+       "p": {}
       },
       "ejercicio": {
        "motor": "primeros_x",
@@ -662,18 +709,59 @@
         "que": "vuelto"
        }
       }
+     },
+     {
+      "titulo": "CONTAR HASTA EL REDONDO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA SABER CUÁNTO NOS DEVUELVEN CONTAMOS PARA ADELANTE, DE 10 EN 10, DESDE EL PRECIO HASTA LO QUE PAGAMOS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "DESDE 160: 170, 180, 190, 200.",
+         "SON 4 SALTOS DE 10: 40.",
+         "CUESTA 160, PAGO 200: ME DEVUELVEN 40."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "escalera",
+       "p": {
+        "de": 10,
+        "desde": [
+         160,
+         250,
+         430
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "escalera_x",
+       "p": {
+        "de": 10,
+        "min": 100,
+        "max": 900
+       }
+      }
      }
     ],
     "recuerda": [
      {
-      "concepto": "DEVOLVER",
+      "concepto": "LO QUE TE DEVUELVEN",
       "definicion": "ES LA DIFERENCIA ENTRE LO QUE PAGAMOS Y EL PRECIO.",
-      "ejemplo": "PAGO $100 POR $70: ME DAN $30"
+      "ejemplo": "CUESTA $80, PAGO $100: ME DEVUELVEN $20."
      },
      {
       "concepto": "CONTAR PARA ADELANTE",
-      "definicion": "CONTAMOS DESDE EL PRECIO HASTA LO QUE PAGAMOS.",
-      "ejemplo": "DE 150 A 200 HAY 50"
+      "definicion": "SALTAMOS DESDE EL PRECIO HASTA LO QUE PAGAMOS Y JUNTAMOS LOS SALTOS.",
+      "ejemplo": "DE 350 A 500: +50 Y +100 = 150."
+     },
+     {
+      "concepto": "EL CONTROL",
+      "definicion": "EL PRECIO MÁS LO QUE NOS DEVUELVEN DA LO QUE PAGAMOS.",
+      "ejemplo": "70 + 30 = 100."
      }
     ]
    }
@@ -806,19 +894,21 @@
     }
    ],
    "carpeta": [
-    "Precios: manzana $150 · vaso $500 · pelota $600. ¿Cuál es la cosa más cara?",
-    "Precios: manzana $150 · vaso $500 · pelota $600. ¿Cuánto cuestan juntas la manzana y el vaso?",
-    "Tenés $700. ¿Cuánto te sobra si comprás la pelota?"
+    "MANZANA $150 · VASO $500 · PELOTA $600. ¿CUÁL ES LA MÁS CARA?",
+    "¿CUÁNTO CUESTAN JUNTOS LA MANZANA DE $150 Y EL VASO DE $500?",
+    "TENÉS $700. ¿TE ALCANZA PARA LA PELOTA DE $600? ¿CUÁNTO TE SOBRA?",
+    "SOFI DICE: «$450 ES MÁS CARO QUE $540 PORQUE EMPIEZA CON 4 Y 5». ¿TIENE RAZÓN?"
    ],
    "carpeta_nivel": [
-    "recordar",
     "aplicar",
-    "aplicar"
+    "aplicar",
+    "analizar",
+    "error"
    ],
    "respuestas_carpeta": [
     [
-     "pelota",
-     "la pelota",
+     "PELOTA",
+     "LA PELOTA",
      "600",
      "$600"
     ],
@@ -829,15 +919,19 @@
     [
      "100",
      "$100"
+    ],
+    [
+     "NO, $540"
     ]
    ],
    "soluciones": {
     "incompleto": "$540. $200.",
     "solo": "Sí: 200 + 250 = 450.",
     "carpeta": [
-     "Pelota.",
-     "650.",
-     "$100."
+     "LA PELOTA: $600.",
+     "$650.",
+     "SÍ, ALCANZA. TE SOBRAN $100.",
+     "NO. MIRAMOS LAS CENTENAS: 5 ES MÁS QUE 4. $540 ES MÁS CARO."
     ]
    },
    "leccion": {
@@ -847,30 +941,24 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "COMPARAR",
-        "texto": "COMPARAMOS PRECIOS COMO NÚMEROS: PRIMERO LAS <b>CENTENAS</b>."
+        "texto": "EL PRECIO MÁS ALTO ES EL MÁS CARO Y EL MÁS BAJO ES EL MÁS BARATO; LOS COMPARAMOS COMO NÚMEROS."
        },
        {
         "tipo": "lista",
         "items": [
-         "$540 ES MÁS CARO QUE $450.",
-         "$702 ES MÁS BARATO QUE $720."
+         "PRIMERO MIRAMOS LAS CENTENAS.",
+         "SI SON IGUALES, MIRAMOS LAS DECENAS.",
+         "$480 ES MÁS BARATO QUE $840."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
-       "p": {
-        "modo": "dinero2",
-        "que": "caro"
-       }
+       "motor": "vidriera",
+       "p": {}
       },
       "ejercicio": {
-       "motor": "primeros_x",
-       "p": {
-        "modo": "dinero2",
-        "que": "caro"
-       }
+       "motor": "comparar_cifras_x",
+       "p": {}
       }
      },
      {
@@ -878,43 +966,42 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "JUNTOS",
-        "texto": "PARA SABER CUÁNTO CUESTAN <b>JUNTAS</b> DOS COSAS, SUMAMOS LOS PRECIOS."
+        "texto": "PARA SABER CUÁNTO GASTAMOS SUMAMOS LOS PRECIOS: PRIMERO LAS CENTENAS Y DESPUÉS LO QUE QUEDA."
        },
        {
         "tipo": "lista",
         "items": [
-         "$300 + $250 = $550.",
-         "SI TENÉS $500, NO TE ALCANZA."
+         "$230 + $340: 200 + 300 = 500.",
+         "30 + 40 = 70. TOTAL: $570.",
+         "SI TENEMOS MÁS QUE EL TOTAL, ALCANZA."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
-       "p": {
-        "modo": "dinero2",
-        "que": "sumar"
-       }
+       "motor": "ticket",
+       "p": {}
       },
       "ejercicio": {
-       "motor": "primeros_x",
-       "p": {
-        "modo": "dinero2",
-        "que": "sumar"
-       }
+       "motor": "ticket_x",
+       "p": {}
       }
      }
     ],
     "recuerda": [
      {
       "concepto": "MÁS CARO",
-      "definicion": "ES EL PRECIO MÁS GRANDE; MIRAMOS PRIMERO LAS CENTENAS.",
-      "ejemplo": "$720 ES MÁS CARO QUE $270"
+      "definicion": "ES EL PRECIO MÁS ALTO; LO BUSCAMOS MIRANDO PRIMERO LAS CENTENAS.",
+      "ejemplo": "$840 ES MÁS CARO QUE $480."
      },
      {
       "concepto": "SUMAR PRECIOS",
-      "definicion": "SUMAMOS PARA SABER CUÁNTO CUESTA TODO.",
-      "ejemplo": "$400 + $350 = $750"
+      "definicion": "SUMAMOS LAS CENTENAS Y DESPUÉS LO QUE QUEDA.",
+      "ejemplo": "$150 + $420 = $570."
+     },
+     {
+      "concepto": "¿ALCANZA?",
+      "definicion": "ALCANZA SI TENEMOS IGUAL O MÁS DINERO QUE EL TOTAL.",
+      "ejemplo": "TENGO $600 Y GASTO $570: SOBRAN $30."
      }
     ]
    }
@@ -923,205 +1010,243 @@
  "act": {
   "1": [
    {
-    "t": "numeric",
-    "p": "💵 3 BILLETES DE $100. ¿CUÁNTO DINERO ES?",
-    "o": {},
-    "r": {
-     "acepta": [
-      300
-     ]
-    },
-    "e": "100, 200, 300.",
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "¿CUÁNTO VALE UN BILLETE DE $500?",
-    "o": [
-     "500",
-     "5",
-     "50"
-    ],
-    "r": {
-     "correcta": "500"
-    },
-    "e": "EL NÚMERO DICE CUÁNTO VALE.",
-    "n": "recordar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "LEO DICE QUE 4 BILLETES DE $100 SON $4. ¿CUÁNTO SON DE VERDAD?",
-    "o": [
-     "$400",
-     "$4",
-     "$104"
-    ],
-    "r": {
-     "correcta": "$400"
-    },
-    "e": "100, 200, 300, 400.",
-    "n": "error"
-   },
-   {
     "t": "matching",
-    "p": "UNÍ CADA GRUPO DE BILLETES CON SU TOTAL.",
+    "p": "[[memorama]] UNÍ CADA GRUPO DE BILLETES CON CUÁNTO ES.",
     "o": {
      "izquierda": [
-      "2 DE $100",
+      "3 DE $100",
       "2 DE $200",
       "2 DE $500"
      ],
      "derecha": [
-      "$1.000",
-      "$200",
-      "$400"
+      "$300",
+      "$400",
+      "$1.000"
      ]
     },
     "r": {
      "pares": {
-      "2 DE $100": "$200",
+      "3 DE $100": "$300",
       "2 DE $200": "$400",
       "2 DE $500": "$1.000"
      }
     },
-    "e": "100 + 100, 200 + 200 Y 500 + 500.",
+    "e": "SALTAMOS DE A LO QUE VALE CADA BILLETE.",
     "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] CONTÁ BILLETES DE $100: 100 → 200 → ___ → 400",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "300"
+      ]
+     ]
+    },
+    "e": "SUMAMOS 100 CADA VEZ.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿QUIÉN TIENE MÁS DINERO?",
+    "o": [
+     "SOFI: UN BILLETE DE $500",
+     "TOMI: TRES BILLETES DE $100"
+    ],
+    "r": {
+     "correcta": "SOFI: UN BILLETE DE $500"
+    },
+    "e": "IMPORTA LO QUE VALE, NO CUÁNTOS BILLETES HAY: 500 ES MÁS QUE 300.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI CONTÓ BILLETES. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "2 DE $100 SON $200",
+      "5 DE $100 SON $5",
+      "3 DE $200 SON $600"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "5 DE $100 SON $500.",
+    "n": "error"
    }
   ],
   "2": [
    {
     "t": "numeric",
-    "p": "$200, $100 Y $50. ¿CUÁNTO ES?",
+    "p": "[[problema]] TOMI TIENE 8 BILLETES DE $100 Y 2 DE $10. ¿CUÁNTO DINERO TIENE?",
     "o": {},
     "r": {
      "acepta": [
-      350
+      820
      ]
     },
-    "e": "200, 300, 350.",
+    "e": "800 + 20 = 820.",
     "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "¿CON QUÉ BILLETES FORMÁS $600?",
-    "o": [
-     "$500 Y $100",
-     "$200 Y $200",
-     "$500 Y $50"
-    ],
-    "r": {
-     "correcta": "$500 Y $100"
+    "t": "matching",
+    "p": "[[causas]] UNÍ CADA MONTO CON LOS BILLETES QUE LO FORMAN.",
+    "o": {
+     "izquierda": [
+      "$720",
+      "$350",
+      "$610"
+     ],
+     "derecha": [
+      "$500 + $200 + $20",
+      "$200 + $100 + $50",
+      "$500 + $100 + $10"
+     ]
     },
-    "e": "500 + 100 = 600.",
-    "n": "analizar",
-    "neutro": {
-     "p": "¿CON QUÉ BILLETES FORMAS $600?"
-    }
+    "r": {
+     "pares": {
+      "$720": "$500 + $200 + $20",
+      "$350": "$200 + $100 + $50",
+      "$610": "$500 + $100 + $10"
+     }
+    },
+    "e": "SUMÁ CADA GRUPO.",
+    "n": "analizar"
    },
    {
     "t": "ordering",
-    "p": "ORDENÁ LOS BILLETES PARA CONTAR: PRIMERO EL QUE MÁS VALE.",
+    "p": "[[etapas]] ORDENÁ LOS PASOS PARA FORMAR $350.",
     "o": [
-     "$50",
-     "$500",
-     "$100",
-     "$200"
+     "SUMO $50: LLEGO A 350.",
+     "EMPIEZO POR EL BILLETE DE $200.",
+     "SUMO $100: LLEVO 300."
     ],
     "r": {
      "orden": [
-      "$500",
-      "$200",
-      "$100",
-      "$50"
+      "EMPIEZO POR EL BILLETE DE $200.",
+      "SUMO $100: LLEVO 300.",
+      "SUMO $50: LLEGO A 350."
      ]
     },
-    "e": "DEL QUE MÁS VALE AL QUE MENOS.",
+    "e": "PRIMERO EL MÁS GRANDE.",
     "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "SOFI CONTÓ $500 Y $50 Y DIJO $50050. ¿CUÁNTO ES?",
-    "o": [
-     "$550",
-     "$50050",
-     "$505"
-    ],
-    "r": {
-     "correcta": "$550"
+    "t": "tap_text",
+    "p": "[[error]] SOFI JUNTÓ BILLETES. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "$200 Y $200 SON $400",
+      "$500 Y $50 SON $50050",
+      "$100 Y $20 SON $120"
+     ],
+     "modo": "lineas"
     },
-    "e": "500 + 50 = 550.",
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "$500 Y $50 SON $550.",
     "n": "error"
    }
   ],
   "3": [
    {
     "t": "numeric",
-    "p": "ALGO CUESTA $80. PAGÁS CON $100. ¿CUÁNTO TE DEVUELVEN?",
+    "p": "[[problema]] UN CARAMELO CUESTA $70. PAGÁS CON $100. ¿CUÁNTO TE DEVUELVEN?",
     "o": {},
     "r": {
      "acepta": [
-      20
+      30
      ]
     },
-    "e": "DE 80 A 100 HAY 20.",
-    "n": "aplicar",
-    "neutro": {
-     "p": "ALGO CUESTA $80. PAGAS CON $100. ¿CUÁNTO TE DEVUELVEN?"
-    }
+    "e": "DE 70 A 100 HAY 30.",
+    "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "PAGÁS JUSTO. ¿CUÁNTO TE DEVUELVEN?",
-    "o": [
-     "NADA",
-     "TODO",
-     "LA MITAD"
-    ],
-    "r": {
-     "correcta": "NADA"
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA COMPRA CON LO QUE TE DEVUELVEN.",
+    "o": {
+     "izquierda": [
+      "CUESTA $80, PAGO $100",
+      "CUESTA $150, PAGO $200",
+      "CUESTA $300, PAGO $500"
+     ],
+     "derecha": [
+      "$20",
+      "$50",
+      "$200"
+     ]
     },
-    "e": "SI PAGÁS JUSTO, NO SOBRA.",
-    "n": "analizar",
-    "neutro": {
-     "p": "PAGAS JUSTO. ¿CUÁNTO TE DEVUELVEN?"
-    }
+    "r": {
+     "pares": {
+      "CUESTA $80, PAGO $100": "$20",
+      "CUESTA $150, PAGO $200": "$50",
+      "CUESTA $300, PAGO $500": "$200"
+     }
+    },
+    "e": "CONTÁ DESDE EL PRECIO HASTA LO QUE PAGÁS.",
+    "n": "aplicar"
    },
    {
     "t": "fill_blank",
-    "p": "COMPLETÁ: CUESTA $350 Y PAGÁS $500. TE DEVUELVEN $___",
+    "p": "[[secuencia]] CUESTA $160 Y PAGO $200: 160 → 170 → 180 → ___ → 200",
     "o": {},
     "r": {
      "huecos": [
       [
-       "150"
+       "190"
       ]
      ]
     },
-    "e": "DE 350 A 500 HAY 150.",
-    "n": "aplicar",
-    "neutro": {
-     "p": "COMPLETA: CUESTA $350 Y PAGAS $500. TE DEVUELVEN $___"
-    }
+    "e": "SALTOS DE 10: SON 4 SALTOS, $40.",
+    "n": "analizar"
    },
    {
     "t": "multiple_choice",
-    "p": "JUAN PAGÓ $200 POR ALGO DE $120 Y LE DIERON $180. ¿CUÁNTO LE TENÍAN QUE DAR?",
+    "p": "[[comparar]] ALGO CUESTA $60 Y PAGAN CON $100. ¿QUIÉN CALCULÓ BIEN LO QUE LE DEVUELVEN?",
     "o": [
-     "$80",
-     "$180",
-     "$120"
+     "SOFI: $40",
+     "LUCAS: $60"
     ],
     "r": {
-     "correcta": "$80"
+     "correcta": "SOFI: $40"
     },
-    "e": "DE 120 A 200 HAY 80.",
-    "n": "error"
+    "e": "DE 60 A 100 HAY 40. LUCAS REPITIÓ EL PRECIO.",
+    "n": "analizar"
    }
   ],
   "4": [
    {
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ LOS PRECIOS DEL MÁS BARATO AL MÁS CARO.",
+    "o": [
+     "$805",
+     "$450",
+     "$840",
+     "$480"
+    ],
+    "r": {
+     "orden": [
+      "$450",
+      "$480",
+      "$805",
+      "$840"
+     ]
+    },
+    "e": "PRIMERO LAS CENTENAS, DESPUÉS LAS DECENAS.",
+    "n": "aplicar"
+   },
+   {
     "t": "multiple_choice",
-    "p": "¿CUÁL ES MÁS CARO?",
+    "p": "[[comparar]] ¿CUÁL ES MÁS CARO?",
     "o": [
      "$540",
      "$450"
@@ -1130,112 +1255,130 @@
      "correcta": "$540"
     },
     "e": "5 CENTENAS ES MÁS QUE 4.",
-    "n": "analizar"
-   },
-   {
-    "t": "numeric",
-    "p": "UN ALFAJOR DE $300 Y UN JUGO DE $250. ¿CUÁNTO CUESTAN JUNTOS?",
-    "o": {},
-    "r": {
-     "acepta": [
-      550
-     ]
-    },
-    "e": "300 + 250 = 550.",
-    "n": "aplicar",
-    "neutro": {
-     "p": "UNA GALLETA DE $300 Y UN JUGO DE $250. ¿CUÁNTO CUESTAN JUNTOS?"
-    }
-   },
-   {
-    "t": "ordering",
-    "p": "ORDENÁ DEL MÁS BARATO AL MÁS CARO.",
-    "o": [
-     "$720",
-     "$270",
-     "$702"
-    ],
-    "r": {
-     "orden": [
-      "$270",
-      "$702",
-      "$720"
-     ]
-    },
-    "e": "270, 702 Y 720.",
     "n": "aplicar"
    },
    {
-    "t": "numeric",
-    "p": "[[problema]] TENÉS $700 Y COMPRÁS UNA PELOTA DE $450. ¿CUÁNTO DINERO TE SOBRA?",
-    "o": {},
-    "r": {
-     "acepta": [
-      250
+    "t": "classify",
+    "p": "[[esquema]] TENÉS $600. ¿TE ALCANZA?",
+    "o": {
+     "elementos": [
+      "$200 + $300",
+      "$150 + $400",
+      "$250 + $250",
+      "$400 + $300",
+      "$500 + $150",
+      "$350 + $350"
+     ],
+     "categorias": [
+      "ALCANZA",
+      "NO ALCANZA"
      ]
     },
-    "e": "DE 450 A 700 HAY 250.",
-    "n": "analizar",
-    "neutro": {
-     "p": "TIENES $700 Y COMPRAS UNA PELOTA DE $450. ¿CUÁNTO DINERO TE SOBRA?"
-    }
+    "r": {
+     "categorias": {
+      "$200 + $300": "ALCANZA",
+      "$150 + $400": "ALCANZA",
+      "$250 + $250": "ALCANZA",
+      "$400 + $300": "NO ALCANZA",
+      "$500 + $150": "NO ALCANZA",
+      "$350 + $350": "NO ALCANZA"
+     }
+    },
+    "e": "SUMÁ Y COMPARÁ CON 600.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] SOFI SUMÓ PRECIOS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "$200 + $450 = $650",
+      "$150 + $500 = $650",
+      "$230 + $340 = $370"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "200 + 300 = 500 Y 30 + 40 = 70: $570.",
+    "n": "error"
    }
   ],
   "5": [
    {
-    "t": "numeric",
-    "p": "RELÁMPAGO. 2 BILLETES DE $200. ¿CUÁNTO ES?",
-    "o": {},
-    "r": {
-     "acepta": [
-      400
-     ]
-    },
-    "e": "200, 400.",
-    "tiempo": 30,
-    "n": "aplicar"
-   },
-   {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CUÁL ES MÁS BARATO?",
+    "p": "[[escape]] TENÉS 2 BILLETES DE $200 Y 1 DE $100. ¿CUÁNTO DINERO TENÉS?",
     "o": [
-     "$200",
-     "$600"
+     "$500",
+     "$300",
+     "$5"
     ],
     "r": {
-     "correcta": "$200"
+     "correcta": "$500"
     },
-    "e": "200 ES MENOS QUE 600.",
-    "tiempo": 30,
+    "e": "200 + 200 + 100 = 500.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:4,0,h,7;1,4,v,6;0,1,v,6;6,3,h,4]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) DINERO DE PAPEL ___ 2) DINERO DE METAL ___ 3) LO QUE CUESTA ALGO ___ 4) TIENE EL PRECIO MÁS ALTO ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "BILLETE",
+       "billete"
+      ],
+      [
+       "MONEDA",
+       "moneda"
+      ],
+      [
+       "PRECIO",
+       "precio"
+      ],
+      [
+       "CARO",
+       "caro"
+      ]
+     ]
+    },
+    "e": "BILLETE, MONEDA, PRECIO Y CARO.",
+    "n": "recordar"
+   },
+   {
+    "t": "short_answer",
+    "p": "[[armar:BARATO:🏷️]] EL PRECIO MÁS BAJO ES EL MÁS… ARMÁ LA PALABRA.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "BARATO",
+      "barato",
+      "Barato",
+      "EL MAS BARATO",
+      "el mas barato",
+      "El mas barato",
+      "EL MÁS BARATO",
+      "el más barato",
+      "El más barato"
+     ]
+    },
+    "e": "EL PRECIO MÁS BAJO ES EL MÁS BARATO.",
     "n": "aplicar"
    },
    {
     "t": "numeric",
-    "p": "RELÁMPAGO. PAGÁS $100 POR $90. ¿VUELTO?",
+    "p": "UN JUGO CUESTA $350. PAGÁS CON $500. ¿CUÁNTO TE DEVUELVEN?",
     "o": {},
     "r": {
      "acepta": [
-      10
+      150
      ]
     },
-    "e": "DE 90 A 100 HAY 10.",
-    "tiempo": 30,
-    "n": "aplicar",
-    "neutro": {
-     "p": "RELÁMPAGO. PAGAS $100 POR $90. ¿CAMBIO?"
-    }
-   },
-   {
-    "t": "numeric",
-    "p": "RELÁMPAGO. $500 + $200 + $20 = ___",
-    "o": {},
-    "r": {
-     "acepta": [
-      720
-     ]
-    },
-    "e": "500, 700, 720.",
-    "tiempo": 40,
+    "e": "DE 350 A 500: +50 Y +100 = 150.",
     "n": "aplicar"
    }
   ]
@@ -1245,7 +1388,7 @@
    1,
    {
     "t": "numeric",
-    "p": "5 BILLETES DE $100. ¿CUÁNTO DINERO ES?",
+    "p": "¿CUÁNTO SON 5 BILLETES DE $100?",
     "o": {},
     "r": {
      "acepta": [
@@ -1260,16 +1403,16 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "¿CUÁNTO VALE UN BILLETE DE $200?",
+    "p": "¿QUÉ DICE EL NÚMERO DE UN BILLETE?",
     "o": [
-     "200",
-     "2",
-     "20"
+     "CUÁNTO VALE",
+     "QUÉ TAMAÑO TIENE",
+     "CUÁNTOS HAY"
     ],
     "r": {
-     "correcta": "200"
+     "correcta": "CUÁNTO VALE"
     },
-    "e": "EL NÚMERO DICE CUÁNTO VALE.",
+    "e": "EL NÚMERO ES SU VALOR.",
     "n": "recordar"
    }
   ],
@@ -1277,16 +1420,16 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "TOMI DICE: 2 BILLETES DE $500 SON $10. ¿CUÁNTO SON?",
+    "p": "TOMI DICE QUE 3 BILLETES DE $200 SON $3. ¿CUÁNTO SON?",
     "o": [
-     "$1.000",
-     "$10",
-     "$500"
+     "$600",
+     "$3",
+     "$300"
     ],
     "r": {
-     "correcta": "$1.000"
+     "correcta": "$600"
     },
-    "e": "TOMI SE EQUIVOCÓ: 500 + 500 = 1.000.",
+    "e": "200, 400, 600.",
     "n": "error"
    }
   ],
@@ -1294,14 +1437,14 @@
    2,
    {
     "t": "numeric",
-    "p": "$500, $200 Y $50. ¿CUÁNTO ES?",
+    "p": "¿CUÁNTO SON $200, $100 Y $100?",
     "o": {},
     "r": {
      "acepta": [
-      750
+      400
      ]
     },
-    "e": "500, 700, 750.",
+    "e": "200, 300, 400.",
     "n": "aplicar"
    }
   ],
@@ -1309,31 +1452,48 @@
    2,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ BILLETES FORMAN $300?",
+    "p": "¿CON QUÉ BILLETES FORMÁS $720?",
     "o": [
-     "$200 Y $100",
-     "$200 Y $200",
-     "$100 Y $20"
+     "$500 + $200 + $20",
+     "$500 + $100 + $20",
+     "$200 + $200 + $20"
     ],
     "r": {
-     "correcta": "$200 Y $100"
+     "correcta": "$500 + $200 + $20"
     },
-    "e": "200 + 100 = 300.",
+    "e": "500 + 200 + 20 = 720.",
     "n": "analizar"
    }
   ],
   [
    2,
    {
+    "t": "multiple_choice",
+    "p": "SOFI JUNTÓ $500 Y $50. ¿CUÁNTO TIENE?",
+    "o": [
+     "$550",
+     "$50050",
+     "$505"
+    ],
+    "r": {
+     "correcta": "$550"
+    },
+    "e": "SE SUMA: 500 + 50.",
+    "n": "error"
+   }
+  ],
+  [
+   3,
+   {
     "t": "numeric",
-    "p": "$100, $100, $100 Y $20. ¿CUÁNTO ES?",
+    "p": "ALGO CUESTA $80 Y PAGÁS CON $100. ¿CUÁNTO TE DEVUELVEN?",
     "o": {},
     "r": {
      "acepta": [
-      320
+      20
      ]
     },
-    "e": "100, 200, 300, 320.",
+    "e": "DE 80 A 100 HAY 20.",
     "n": "aplicar"
    }
   ],
@@ -1341,86 +1501,84 @@
    3,
    {
     "t": "numeric",
-    "p": "ALGO CUESTA $70. PAGÁS CON $100. ¿CUÁNTO TE DEVUELVEN?",
-    "o": {},
-    "r": {
-     "acepta": [
-      30
-     ]
-    },
-    "e": "DE 70 A 100 HAY 30.",
-    "n": "aplicar",
-    "neutro": {
-     "p": "ALGO CUESTA $70. PAGAS CON $100. ¿CUÁNTO TE DEVUELVEN?"
-    }
-   }
-  ],
-  [
-   3,
-   {
-    "t": "numeric",
-    "p": "UN JUGO CUESTA $300. PAGÁS CON $500. ¿CUÁNTO TE DEVUELVEN?",
+    "p": "ALGO CUESTA $300 Y PAGÁS CON $500. ¿CUÁNTO TE DEVUELVEN?",
     "o": {},
     "r": {
      "acepta": [
       200
      ]
     },
-    "e": "400, 500: DOS SALTOS DE 100.",
-    "n": "aplicar",
-    "neutro": {
-     "p": "UN JUGO CUESTA $300. PAGAS CON $500. ¿CUÁNTO TE DEVUELVEN?"
-    }
+    "e": "DE 300 A 500 HAY 200.",
+    "n": "aplicar"
    }
   ],
   [
    3,
    {
     "t": "multiple_choice",
-    "p": "PAGÁS $200 POR ALGO DE $150. ROSA TE DA $50. ¿ESTÁ BIEN?",
+    "p": "LUCAS PAGÓ $100 POR ALGO DE $60. ¿CUÁNTO LE DEVUELVEN?",
     "o": [
-     "SÍ",
-     "NO"
+     "$40",
+     "$60",
+     "$160"
     ],
     "r": {
-     "correcta": "SÍ"
+     "correcta": "$40"
     },
-    "e": "DE 150 A 200 HAY 50.",
-    "n": "analizar",
-    "neutro": {
-     "p": "PAGAS $200 POR ALGO DE $150. ROSA TE DA $50. ¿ESTÁ BIEN?"
-    }
+    "e": "DE 60 A 100 HAY 40.",
+    "n": "error"
    }
   ],
   [
    4,
    {
     "t": "multiple_choice",
-    "p": "¿CUÁL ES MÁS CARO?",
+    "p": "¿CUÁL ES MÁS BARATO?",
     "o": [
-     "$720",
-     "$270",
-     "$702"
+     "$450",
+     "$540",
+     "$504"
     ],
     "r": {
-     "correcta": "$720"
+     "correcta": "$450"
     },
-    "e": "TIENE MÁS CENTENAS Y MÁS DECENAS.",
-    "n": "analizar"
+    "e": "TIENE MENOS CENTENAS.",
+    "n": "aplicar"
    }
   ],
   [
    4,
    {
     "t": "numeric",
-    "p": "ALGO DE $400 Y ALGO DE $350. ¿CUÁNTO CUESTAN JUNTOS?",
+    "p": "¿CUÁNTO CUESTAN JUNTOS ALGO DE $200 Y ALGO DE $450?",
     "o": {},
     "r": {
      "acepta": [
-      750
+      650
      ]
     },
-    "e": "400 + 350 = 750.",
+    "e": "200 + 400 = 600 Y 600 + 50 = 650.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "ordering",
+    "p": "ORDENÁ DEL MÁS BARATO AL MÁS CARO.",
+    "o": [
+     "$900",
+     "$300",
+     "$630"
+    ],
+    "r": {
+     "orden": [
+      "$300",
+      "$630",
+      "$900"
+     ]
+    },
+    "e": "MIRÁ LAS CENTENAS.",
     "n": "aplicar"
    }
   ],
@@ -1428,19 +1586,17 @@
    4,
    {
     "t": "multiple_choice",
-    "p": "TENÉS $500. ¿TE ALCANZA PARA ALGO DE $300 Y ALGO DE $250?",
+    "p": "TENÉS $500. ¿TE ALCANZA PARA ALGO DE $200 Y ALGO DE $250?",
     "o": [
-     "SÍ",
-     "NO"
+     "SÍ, SOBRAN $50",
+     "NO ALCANZA",
+     "SÍ, JUSTO"
     ],
     "r": {
-     "correcta": "NO"
+     "correcta": "SÍ, SOBRAN $50"
     },
-    "e": "300 + 250 = 550: FALTAN $50.",
-    "n": "analizar",
-    "neutro": {
-     "p": "TIENES $500. ¿TE ALCANZA PARA ALGO DE $300 Y ALGO DE $250?"
-    }
+    "e": "200 + 250 = 450.",
+    "n": "analizar"
    }
   ]
  ]
