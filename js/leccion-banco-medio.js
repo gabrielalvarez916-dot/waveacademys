@@ -1474,15 +1474,15 @@
       return P; });
   } };
 
-  function cduSuma(a, b, k, res) { var A = String(a).padStart(3, ' '), B = String(b).padStart(3, ' '), r = res ? a - b : a + b, Rr = String(r).padStart(3, ' '), col = ['C', 'D', 'U'];
+  function cduSuma(a, b, k, res, du) { var A = String(a).padStart(3, ' '), B = String(b).padStart(3, ' '), r = res ? a - b : a + b, Rr = String(r).padStart(3, ' '), col = ['C', 'D', 'U'];
     var h = '<table class="md-cdus"><tr>' + col.map(function (c, i) { return '<th class="' + (k === i ? 'on' : '') + '">' + c + '</th>'; }).join('') + '<th></th></tr>';
     h += '<tr>' + A.split('').map(function (d, i) { return '<td class="' + (k === i ? 'on' : '') + '">' + d + '</td>'; }).join('') + '<td></td></tr>';
     h += '<tr>' + B.split('').map(function (d, i) { return '<td class="' + (k === i ? 'on' : '') + '">' + d + '</td>'; }).join('') + '<td>' + (res ? '−' : '+') + '</td></tr>';
-    h += '<tr class="t">' + Rr.split('').map(function (d, i) { return '<td class="' + (k === i ? 'on' : '') + '">' + (k != null && i <= k ? d : '') + '</td>'; }).join('') + '<td></td></tr></table>'; return h; }
+    h += '<tr class="t">' + Rr.split('').map(function (d, i) { return '<td class="' + (k === i ? 'on' : '') + '">' + (k != null && (du ? i >= k : i <= k) ? d : '') + '</td>'; }).join('') + '<td></td></tr></table>'; return h; }
   M.suma_cdu = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var L = p.cuentas || (p.op === 'resta' ? [[387, 54], [469, 26], [758, 43], [295, 81]] : [[216, 43], [325, 64], [421, 35], [506, 72]]);
     escena(el, sel('c', 'Cuenta', L.map(function (x, i) { return [i, x[0] + (p.op === 'resta' ? ' − ' : ' + ') + x[1]]; }), 0), function (o) { var c = L[+(o.c || 0)] || L[0], a = c[0], b = c[1], rs = p.op === 'resta', sg = rs ? ' − ' : ' + ', N = ['CENTENAS', 'DECENAS', 'UNIDADES'], V = [100, 10, 1], P = [{ vis: cduSuma(a, b, null, rs), txt: 'PONEMOS CADA CIFRA EN SU COLUMNA: <b>C</b>ENTENAS, <b>D</b>ECENAS Y <b>U</b>NIDADES.' }];
-      (p.u ? [2, 1, 0] : [0, 1, 2]).forEach(function (i) { var x = Math.floor(a / V[i]) % 10 * V[i], y = Math.floor(b / V[i]) % 10 * V[i]; P.push({ vis: cduSuma(a, b, i, rs), txt: 'LAS <b>' + N[i] + '</b>: ' + (y ? x + sg + y + ' = ' + (rs ? x - y : x + y) : 'QUEDA ' + x) + '.' }); });
-      P.push({ vis: cduSuma(a, b, 2, rs) + card('<b>' + a + sg + b + ' = ' + (rs ? a - b : a + b) + '</b>'), txt: 'JUNTAMOS LAS PARTES: <b>' + (rs ? a - b : a + b) + '</b>.' });
+      (p.u ? [2, 1, 0] : [0, 1, 2]).forEach(function (i) { var x = Math.floor(a / V[i]) % 10 * V[i], y = Math.floor(b / V[i]) % 10 * V[i]; P.push({ vis: cduSuma(a, b, i, rs, p.u), txt: 'LAS <b>' + N[i] + '</b>: ' + (y ? x + sg + y + ' = ' + (rs ? x - y : x + y) : 'QUEDA ' + x) + '.' }); });
+      P.push({ vis: cduSuma(a, b, p.u ? 0 : 2, rs, p.u) + card('<b>' + a + sg + b + ' = ' + (rs ? a - b : a + b) + '</b>'), txt: 'JUNTAMOS LAS PARTES: <b>' + (rs ? a - b : a + b) + '</b>.' });
       return P; });
   } };
   M.suma_cdu_x = { tipo: 'ejercicio', render: function (el, p, api) {
@@ -1523,20 +1523,20 @@
   } };
 
   // ============ SUMAS EN COLUMNAS (Matemática 2, misión 9): encolumnar, canje de 10 sueltos y estimar ============
-  function colT(a, b, mal, k, res) { var w = 3, A = String(a), B = String(b), r = res != null ? String(res) : '', pad = function (s) { return mal ? (s + '   ').slice(0, w) : ('   ' + s).slice(-w); };
+  function colT(a, b, mal, k, res, sg0) { var w = 3, A = String(a), B = String(b), r = res != null ? String(res) : '', pad = function (s) { return mal ? (s + '   ').slice(0, w) : ('   ' + s).slice(-w); };
     var fila = function (s, sg) { return '<tr>' + pad(s).split('').map(function (d, i) { return '<td class="' + (k === i ? 'on' : '') + '">' + d.replace(' ', '&nbsp;') + '</td>'; }).join('') + '<td>' + (sg || '') + '</td></tr>'; };
-    return '<table class="md-cdus"><tr><th>C</th><th>D</th><th>U</th><th></th></tr>' + fila(A) + fila(B, '+') + '<tr class="t">' + ('   ' + r).slice(-w).split('').map(function (d, i) { return '<td class="' + (k === i ? 'on' : '') + '">' + d.replace(' ', '&nbsp;') + '</td>'; }).join('') + '<td></td></tr></table>'; }
-  M.encolumnar = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var L = p.cuentas || [[263, 24], [418, 61], [705, 92], [531, 7]];
-    escena(el, sel('c', 'Cuenta', L.map(function (x, i) { return [i, x[0] + ' + ' + x[1]]; }), 0), function (o) { var c = L[+(o.c || 0)] || L[0], a = c[0], b = c[1], nb = String(b).length;
-      return [{ vis: card('<b>' + a + ' + ' + b + '</b>'), txt: 'VAMOS A ARMAR LA CUENTA <b>EN COLUMNAS</b>.' },
-        { vis: colT(a, b, true) + card('❌ ASÍ NO', 'mal'), txt: 'SI PONEMOS EL ' + b + ' A LA IZQUIERDA, SUS CIFRAS QUEDAN EN COLUMNAS QUE NO SON LAS SUYAS.' },
-        { vis: colT(a, b, false, 2), txt: 'LAS <b>UNIDADES</b> VAN DEBAJO DE LAS UNIDADES: ' + String(a).slice(-1) + ' Y ' + String(b).slice(-1) + '.' },
-        { vis: colT(a, b, false, 3 - nb), txt: nb > 1 ? 'LAS <b>DECENAS</b> DEBAJO DE LAS DECENAS. EL ' + b + ' NO TIENE CENTENAS: QUEDA CORRIDO A LA DERECHA.' : 'EL ' + b + ' SOLO TIENE UNIDADES: VA EN LA ÚLTIMA COLUMNA.' },
-        { vis: colT(a, b, false, null, a + b) + card('✅ ' + a + ' + ' + b + ' = ' + (a + b)), txt: 'BIEN ARMADA, SUMAMOS COLUMNA POR COLUMNA: <b>' + (a + b) + '</b>.' }]; });
+    return '<table class="md-cdus"><tr><th>C</th><th>D</th><th>U</th><th></th></tr>' + fila(A) + fila(B, sg0 || '+') + '<tr class="t">' + ('   ' + r).slice(-w).split('').map(function (d, i) { return '<td class="' + (k === i ? 'on' : '') + '">' + d.replace(' ', '&nbsp;') + '</td>'; }).join('') + '<td></td></tr></table>'; }
+  M.encolumnar = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var rs = p.op === 'resta', S = rs ? ' − ' : ' + ', sgn = rs ? '−' : '+', L = p.cuentas || (rs ? [[487, 35], [659, 42], [748, 6], [396, 71]] : [[263, 24], [418, 61], [705, 92], [531, 7]]);
+    escena(el, sel('c', 'Cuenta', L.map(function (x, i) { return [i, x[0] + S + x[1]]; }), 0), function (o) { var c = L[+(o.c || 0)] || L[0], a = c[0], b = c[1], nb = String(b).length, r = rs ? a - b : a + b;
+      return [{ vis: card('<b>' + a + S + b + '</b>'), txt: rs ? 'VAMOS A ARMAR LA RESTA <b>EN COLUMNAS</b>: EL NÚMERO MÁS GRANDE, ' + a + ', VA ARRIBA.' : 'VAMOS A ARMAR LA CUENTA <b>EN COLUMNAS</b>.' },
+        { vis: colT(a, b, true, null, null, sgn) + card('❌ ASÍ NO', 'mal'), txt: 'SI PONEMOS EL ' + b + ' A LA IZQUIERDA, SUS CIFRAS QUEDAN EN COLUMNAS QUE NO SON LAS SUYAS.' },
+        { vis: colT(a, b, false, 2, null, sgn), txt: 'LAS <b>UNIDADES</b> VAN DEBAJO DE LAS UNIDADES: ' + String(a).slice(-1) + ' Y ' + String(b).slice(-1) + '.' },
+        { vis: colT(a, b, false, 3 - nb, null, sgn), txt: nb > 1 ? 'LAS <b>DECENAS</b> DEBAJO DE LAS DECENAS. EL ' + b + ' NO TIENE CENTENAS: QUEDA CORRIDO A LA DERECHA.' : 'EL ' + b + ' SOLO TIENE UNIDADES: VA EN LA ÚLTIMA COLUMNA.' },
+        { vis: colT(a, b, false, null, r, sgn) + card('✅ ' + a + S + b + ' = ' + r), txt: 'BIEN ARMADA, ' + (rs ? 'RESTAMOS' : 'SUMAMOS') + ' COLUMNA POR COLUMNA: <b>' + r + '</b>.' }]; });
   } };
   M.encolumnar_x = { tipo: 'ejercicio', render: function (el, p, api) {
-    elegir(el, api, function () { var a = R(120, 899), b = R(11, 99), ok = Math.random() < .5;
-      return { cons: '¿ESTÁ BIEN ARMADA LA CUENTA <b>' + a + ' + ' + b + '</b>?', html: colT(a, b, !ok), ops: ['SÍ, BIEN ARMADA', 'NO, ESTÁ CORRIDA'], ok: ok ? 'SÍ, BIEN ARMADA' : 'NO, ESTÁ CORRIDA', ayuda: 'MIRÁ SI LAS UNIDADES DEL ' + b + ' ESTÁN DEBAJO DE LAS UNIDADES DEL ' + a + '.', bien: ok ? '¡MUY BIEN! CADA CIFRA ESTÁ EN SU COLUMNA.' : '¡MUY BIEN! EL ' + b + ' TIENE QUE IR A LA DERECHA.' }; });
+    elegir(el, api, function () { var rs = p.op === 'resta', S = rs ? ' − ' : ' + ', a = R(120, 899), b = R(11, 99), ok = Math.random() < .5;
+      return { cons: '¿ESTÁ BIEN ARMADA LA CUENTA <b>' + a + S + b + '</b>?', html: colT(a, b, !ok, null, null, rs ? '−' : '+'), ops: ['SÍ, BIEN ARMADA', 'NO, ESTÁ CORRIDA'], ok: ok ? 'SÍ, BIEN ARMADA' : 'NO, ESTÁ CORRIDA', ayuda: 'MIRÁ SI LAS UNIDADES DEL ' + b + ' ESTÁN DEBAJO DE LAS UNIDADES DEL ' + a + '.', bien: ok ? '¡MUY BIEN! CADA CIFRA ESTÁ EN SU COLUMNA.' : '¡MUY BIEN! EL ' + b + ' TIENE QUE IR A LA DERECHA.' }; });
   } };
 
   function canjeD(n, k) { var h = '<div class="md-canje">'; if (k >= 2) h += '<span class="paq">10</span>'; for (var i = (k >= 2 ? 10 : 0); i < n; i++) h += '<i class="' + (k === 1 && i < 10 ? 'g' : '') + '"></i>'; return h + '</div>'; }
@@ -1578,6 +1578,43 @@
   M.control_suma_x = { tipo: 'ejercicio', render: function (el, p, api) {
     elegir(el, api, function () { var a = 100 * R(1, 5) + pick([-2, -1, 1, 3, 4]), b = 100 * R(1, 4) + pick([-3, -1, 2, 5]), ok = Math.random() < .5, d = ok ? a + b : a + b + pick([300, -200, 400]);
       return { cons: '¿TIENE SENTIDO <b>' + a + ' + ' + b + ' = ' + d + '</b>?', html: '', ops: ['SÍ, TIENE SENTIDO', 'NO, ESTÁ MUY LEJOS'], ok: ok ? 'SÍ, TIENE SENTIDO' : 'NO, ESTÁ MUY LEJOS', ayuda: 'ESTIMÁ: ' + redC(a) + ' + ' + redC(b) + ' = ' + (redC(a) + redC(b)) + '.', bien: '¡MUY BIEN! DA ' + (a + b) + ', CERCA DE ' + (redC(a) + redC(b)) + '.' }; });
+  } };
+
+  // ============ RESTAS EN COLUMNAS (Matemática 2, misión 10): abrir un paquete y controlar con una suma ============
+  function canjeR(d, u, k) { var h = '<div class="md-canje">'; for (var i = 0; i < d - (k >= 1 ? 1 : 0); i++) h += '<span class="paq">10</span>'; var su = u + (k >= 1 ? 10 : 0); for (i = 0; i < su; i++) h += '<i class="' + (k >= 1 && i >= u ? 'g' : '') + '"></i>'; return h + '</div>'; }
+  M.canje_resta = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var L = p.cuentas || [[473, 258], [281, 154], [570, 326], [642, 418]];
+    escena(el, sel('c', 'Resta', L.map(function (x, i) { return [i, x[0] + ' − ' + x[1]]; }), 0), function (o) { var c = L[+(o.c || 0)] || L[0], a = c[0], b = c[1], d = Math.floor(a / 10) % 10, u = a % 10, bu = b % 10;
+      return [{ vis: colT(a, b, false, 2, null, '−'), txt: 'UNIDADES: <b>' + u + ' − ' + bu + '</b>. ¡NO ALCANZA! HAY ' + u + ' SUELTOS Y NECESITAMOS ' + bu + '.' },
+        { vis: canjeR(d, u, 0), txt: 'EN LAS DECENAS DE ARRIBA HAY <b>' + d + ' PAQUETES</b> Y ' + u + ' SUELTOS.' },
+        { vis: canjeR(d, u, 1), txt: '<b>ABRIMOS UN PAQUETE</b>: QUEDAN ' + (d - 1) + ' PAQUETES Y ' + (u + 10) + ' SUELTOS.' },
+        { vis: canjeR(d, u, 1) + card((u + 10) + ' − ' + bu + ' = <b>' + (u + 10 - bu) + '</b>'), txt: 'AHORA SÍ ALCANZA: <b>' + (u + 10) + ' − ' + bu + ' = ' + (u + 10 - bu) + '</b>.' },
+        { vis: colT(a, b, false, null, a - b, '−') + card('<b>' + a + ' − ' + b + ' = ' + (a - b) + '</b>'), txt: 'EN LAS DECENAS RESTAMOS CON ' + (d - 1) + ', NO CON ' + d + '. RESULTADO: <b>' + (a - b) + '</b>.' }]; });
+  } };
+  M.canje_resta_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    respuesta(el, api, function () { var d = R(2, 9), u = R(0, 7), bu = R(u + 1, 9), a = R(1, 8) * 100 + d * 10 + u, b = R(1, d - 1) * 10 + bu;
+      return { cons: 'EN <b>' + a + ' − ' + b + '</b>, ' + u + ' − ' + bu + ' NO ALCANZA. ABRÍ UN PAQUETE.', html: colT(a, b, false, 2, null, '−'), campos: [{ lab: 'PAQUETES QUE QUEDAN:', v: d - 1 }, { lab: 'SUELTOS:', v: u + 10 }, { lab: 'UNIDADES DEL RESULTADO:', v: u + 10 - bu }], ayuda: 'UN PAQUETE SON 10 SUELTOS: ' + u + ' + 10 = ' + (u + 10) + '.', bien: '¡MUY BIEN! ' + (u + 10) + ' − ' + bu + ' = ' + (u + 10 - bu) + '.' }; });
+  } };
+  M.control_resta = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var L = p.cuentas || [[783, 251], [740, 315], [925, 408], [531, 207]];
+    escena(el, sel('c', 'Resta', L.map(function (x, i) { return [i, x[0] + ' − ' + x[1]]; }), 0), function (o) { var c = L[+(o.c || 0)] || L[0], a = c[0], b = c[1], r = a - b;
+      return [{ vis: card('<b>' + a + ' − ' + b + ' = ' + r + '</b>'), txt: 'TENÍAMOS ' + a + ', SACAMOS ' + b + ' Y QUEDARON <b>' + r + '</b>.' },
+        { vis: card(r + ' + ' + b + ' = ?'), txt: 'PARA <b>CONTROLAR</b>, SUMAMOS LO QUE QUEDÓ Y LO QUE SACAMOS.' },
+        { vis: colT(r, b, false, null, r + b), txt: 'HACEMOS LA SUMA: ' + r + ' + ' + b + ' = <b>' + (r + b) + '</b>.' },
+        { vis: card('✅ VOLVIMOS AL <b>' + a + '</b>'), txt: '¡ES EL NÚMERO DE ARRIBA! LA SUMA <b>DESHACE</b> LA RESTA: ESTÁ BIEN.' }]; });
+  } };
+  M.deshace_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    respuesta(el, api, function () { var a = R(320, 980), b = R(110, a - 100), r = a - b;
+      return { cons: 'LA RESTA <b>' + a + ' − ' + b + ' = ' + r + '</b>. CONTROLÁ: ¿CUÁNTO ES <b>' + r + ' + ' + b + '</b>?', html: '', campos: [{ v: a }], ayuda: 'SUMÁ LO QUE QUEDÓ Y LO QUE SE SACÓ.', bien: '¡MUY BIEN! VOLVISTE AL ' + a + ': LA RESTA ESTÁ BIEN.' }; });
+  } };
+  M.error_resta = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var L = p.casos || [[572, 348, 236], [461, 129, 342], [850, 415, 445]];
+    escena(el, sel('c', 'Resta de Tomi', L.map(function (x, i) { return [i, x[0] + ' − ' + x[1] + ' = ' + x[2]]; }), 0), function (o) { var c = L[+(o.c || 0)] || L[0], a = c[0], b = c[1], d = c[2], s = d + b, ok = s === a;
+      return [{ vis: card('TOMI: <b>' + a + ' − ' + b + ' = ' + d + '</b>'), txt: '¿ESTÁ BIEN LA RESTA DE TOMI? LA CONTROLAMOS CON UNA SUMA.' },
+        { vis: colT(d, b, false, null, s), txt: 'SUMAMOS ' + d + ' + ' + b + ' = <b>' + s + '</b>.' },
+        { vis: card(ok ? '✅ ' + s + ' = ' + a : '❌ ' + s + ' NO ES ' + a, ok ? '' : 'mal'), txt: ok ? 'DA ' + a + ': ¡ESTÁ BIEN!' : 'NO VOLVIMOS AL ' + a + ': <b>HAY UN ERROR</b>.' },
+        { vis: colT(a, b, false, null, a - b, '−') + card('<b>' + a + ' − ' + b + ' = ' + (a - b) + '</b>'), txt: ok ? 'LA RESTA ES CORRECTA.' : 'LA HACEMOS DE NUEVO CON CUIDADO' + ((a % 10) < (b % 10) ? ', ABRIENDO UN PAQUETE' : '') + ': <b>' + (a - b) + '</b>.' }]; });
+  } };
+  M.control_resta_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    elegir(el, api, function () { var a = R(320, 980), b = R(110, a - 100), ok = Math.random() < .5, d = ok ? a - b : a - b + pick([10, -10, 100]);
+      return { cons: '¿ESTÁ BIEN <b>' + a + ' − ' + b + ' = ' + d + '</b>? CONTROLÁ CON UNA SUMA.', html: '', ops: ['SÍ, ESTÁ BIEN', 'NO, HAY UN ERROR'], ok: ok ? 'SÍ, ESTÁ BIEN' : 'NO, HAY UN ERROR', ayuda: 'SUMÁ ' + d + ' + ' + b + ': TIENE QUE DAR ' + a + '.', bien: '¡MUY BIEN! ' + d + ' + ' + b + ' = ' + (d + b) + (ok ? '.' : ', NO ' + a + '. DA ' + (a - b) + '.') }; });
   } };
 
   // ================================================== SOCIALES ==================================================

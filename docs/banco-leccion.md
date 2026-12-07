@@ -394,6 +394,10 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Matemática (Medio) | `canje10` / `canje10_x` | Me llevo 1: 10 sueltos forman un paquete que pasa a las decenas (p.cuentas de unidades). Práctica: qué escribo y cuánto me llevo. |
 | Matemática (Medio) | `estimar_suma` / `estimar_x` | Estimar una suma redondeando a los cienes en la recta (p.cuentas). Práctica: elegir el resultado aproximado. |
 | Matemática (Medio) | `control_suma` / `control_suma_x` | Controlar una suma comparándola con lo estimado (p.casos [[a, b, resultado]]). Práctica: ¿tiene sentido? |
+| Matemática (Medio) | `canje_resta` / `canje_resta_x` | Resta cuando no alcanza: abrir un paquete de 10 (p.cuentas). Práctica: paquetes que quedan, sueltos y unidades del resultado. |
+| Matemática (Medio) | `control_resta` / `deshace_x` | La suma deshace la resta: sumar lo que quedó y lo que se sacó (p.cuentas). Práctica: hacer la suma de control. |
+| Matemática (Medio) | `error_resta` / `control_resta_x` | Encontrar el error de una resta con la suma de control (p.casos [[a, b, resultado]]). Práctica: ¿está bien o hay error? |
+| Matemática (Medio) | (opción) | `encolumnar` / `encolumnar_x` aceptan `op: "resta"`. |
 | Matemática (Medio) | (opción) | `suma_cdu` acepta `u: true` para resolver desde las unidades. |
 | Matemática (Medio) | (opciones) | `falta_recta` y `pareja100`/`pareja100_x` aceptan `resta: true` (100 − n); `suma_cdu`/`suma_cdu_x` aceptan `op: "resta"`. |
 | Inglés | `vocab` / `vocab_x` | `tema`: numbers, colours, family, body, animals, food, clothes, house, weather, feelings, places, jobs; práctica `modo`: escuchar, leer. Con audio 🔊 |

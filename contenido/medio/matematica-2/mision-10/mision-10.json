@@ -132,24 +132,29 @@
     }
    ],
    "carpeta": [
-    "En la resta, ¿cuánto dan las unidades: 7 − 3?",
-    "¿Cuánto dan las decenas: 8 − 5?",
-    "¿Cuánto es 487 − 53?"
+    "ARMÁ 487 − 53 EN COLUMNAS. ¿CUÁNTO DAN LAS UNIDADES: 7 − 3?",
+    "¿CUÁNTO DAN LAS DECENAS: 8 − 5? ¿CUÁNTO ES 487 − 53?",
+    "ARMÁ Y RESOLVÉ 675 − 52. ¿QUÉ PASA CON EL 6 DE LAS CENTENAS?",
+    "TOMI PUSO EL 52 ARRIBA Y EL 675 ABAJO. ¿ESTÁ BIEN? ¿CÓMO SE ARMA?"
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
-    "aplicar"
+    "analizar",
+    "error"
    ],
    "respuestas_carpeta": [
     [
      "4"
     ],
     [
-     "3"
+     "434"
     ],
     [
-     "434"
+     "623"
+    ],
+    [
+     "NO, 675 ARRIBA"
     ]
    ],
    "soluciones": {
@@ -157,8 +162,9 @@
     "solo": "623.",
     "carpeta": [
      "4.",
-     "3.",
-     "434."
+     "3. RESULTADO: 434.",
+     "623. EL 6 BAJA PORQUE ABAJO NO HAY CENTENAS.",
+     "NO. EL NÚMERO MÁS GRANDE, 675, VA ARRIBA."
     ]
    },
    "leccion": {
@@ -168,15 +174,43 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "ARMAR LA RESTA",
-        "texto": "EN LA RESTA PONEMOS <b>ARRIBA EL MÁS GRANDE</b> Y ABAJO LO QUE SACAMOS."
+        "texto": "PARA RESTAR EN COLUMNAS EL NÚMERO MÁS GRANDE VA ARRIBA Y CADA CIFRA VA EN SU COLUMNA, ALINEADA A LA DERECHA."
        },
        {
         "tipo": "lista",
         "items": [
-         "UNIDADES DEBAJO DE UNIDADES.",
-         "687 − 352: EL 687 VA ARRIBA.",
-         "RESTAMOS PRIMERO LAS <b>UNIDADES</b>, DESPUÉS DECENAS Y CENTENAS."
+         "487 − 35: EL 487 VA ARRIBA.",
+         "EL 5 VA DEBAJO DEL 7.",
+         "MAL ARMADA, LA RESTA DA MAL."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "encolumnar",
+       "p": {
+        "op": "resta"
+       }
+      },
+      "ejercicio": {
+       "motor": "encolumnar_x",
+       "p": {
+        "op": "resta"
+       }
+      }
+     },
+     {
+      "titulo": "EMPEZAMOS POR LAS UNIDADES",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA RESTA EN COLUMNAS SE RESUELVE DE DERECHA A IZQUIERDA: UNIDADES, DESPUÉS DECENAS Y DESPUÉS CENTENAS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "A CADA CIFRA DE ARRIBA LE RESTAMOS LA DE ABAJO.",
+         "EL RESULTADO VA DEBAJO DE SU COLUMNA.",
+         "SI ABAJO NO HAY CIFRA, BAJA LA DE ARRIBA."
         ]
        }
       ],
@@ -198,14 +232,19 @@
     ],
     "recuerda": [
      {
-      "concepto": "ARRIBA EL GRANDE",
-      "definicion": "DEL NÚMERO DE ARRIBA SACAMOS EL DE ABAJO.",
-      "ejemplo": "687 − 352"
+      "concepto": "EL GRANDE ARRIBA",
+      "definicion": "EN LA RESTA EL NÚMERO MÁS GRANDE VA ARRIBA.",
+      "ejemplo": "487 − 35: EL 487 ARRIBA."
+     },
+     {
+      "concepto": "EN COLUMNAS",
+      "definicion": "CADA CIFRA VA DEBAJO DE LA DE SU MISMO LUGAR.",
+      "ejemplo": "UNIDADES DEBAJO DE UNIDADES."
      },
      {
       "concepto": "EL ORDEN",
-      "definicion": "RESTAMOS DE DERECHA A IZQUIERDA.",
-      "ejemplo": "687 − 352 = 335"
+      "definicion": "RESTAMOS DE DERECHA A IZQUIERDA, EMPEZANDO POR LAS UNIDADES.",
+      "ejemplo": "487 − 35 = 452."
      }
     ]
    }
@@ -336,13 +375,15 @@
     }
    ],
    "carpeta": [
-    "En 796 − 352, ¿cuánto dan las unidades?",
-    "¿Cuánto es 796 − 352?",
-    "Sofi hizo 579 − 274 y le dio 35. ¿Cuánto da?"
+    "EN 796 − 352, ¿CUÁNTO DAN LAS UNIDADES?",
+    "¿CUÁNTO ES 796 − 352?",
+    "RESOLVÉ 747 − 325. ¿EN QUÉ COLUMNA QUEDA CERO? ¿POR QUÉ?",
+    "SOFI HIZO 579 − 274 Y LE DIO 35. ¿ESTÁ BIEN? ¿CUÁNTO DA?"
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -353,16 +394,20 @@
      "444"
     ],
     [
-     "305"
+     "422"
+    ],
+    [
+     "NO, 305"
     ]
    ],
    "soluciones": {
     "incompleto": "2. 4. 6.",
     "solo": "422.",
     "carpeta": [
-     "4.",
+     "6 − 2 = 4.",
      "444.",
-     "305: se olvidó el 0 de las decenas."
+     "422. NO QUEDA CERO: 7 − 5, 4 − 2 Y 7 − 3.",
+     "NO. EN LAS DECENAS QUEDA 0 Y SE ESCRIBE: 305."
     ]
    },
    "leccion": {
@@ -372,44 +417,97 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "TRES CIFRAS",
-        "texto": "CON TRES CIFRAS RESTAMOS <b>TRES COLUMNAS</b>, CADA UNA POR SEPARADO."
+        "texto": "CON DOS NÚMEROS DE TRES CIFRAS RESTAMOS LAS TRES COLUMNAS, UNA POR UNA, Y ESCRIBIMOS CADA RESULTADO ABAJO."
        },
        {
         "tipo": "lista",
         "items": [
-         "796 − 352 = 444.",
-         "978 − 546 = 432.",
-         "SI UNA COLUMNA <b>DA 0</b>, ESCRIBIMOS EL 0 PARA GUARDAR EL LUGAR."
+         "UNIDADES: 7 − 2 = 5.",
+         "DECENAS: 8 − 5 = 3. CENTENAS: 6 − 1 = 5.",
+         "687 − 152 = 535."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
+       "motor": "suma_cdu",
        "p": {
-        "modo": "columna",
-        "op": "resta"
+        "op": "resta",
+        "u": true,
+        "cuentas": [
+         [
+          687,
+          152
+         ],
+         [
+          949,
+          316
+         ],
+         [
+          578,
+          243
+         ],
+         [
+          895,
+          461
+         ]
+        ]
        }
       },
       "ejercicio": {
-       "motor": "primeros_x",
+       "motor": "suma_cdu_x",
        "p": {
-        "modo": "columna",
         "op": "resta"
        }
+      }
+     },
+     {
+      "titulo": "CUANDO QUEDA CERO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "SI EN UNA COLUMNA LAS DOS CIFRAS SON IGUALES, QUEDA CERO Y ESE CERO SE ESCRIBE PARA GUARDAR EL LUGAR."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "6 − 6 = 0.",
+         "468 − 163 = 305.",
+         "SIN EL CERO SERÍA 35, ¡OTRO NÚMERO!"
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "desarmar",
+       "p": {
+        "nums": [
+         305,
+         620,
+         408,
+         710
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "armar_num_x",
+       "p": {}
       }
      }
     ],
     "recuerda": [
      {
-      "concepto": "COLUMNA POR COLUMNA",
+      "concepto": "TRES COLUMNAS",
       "definicion": "RESTAMOS UNIDADES, DECENAS Y CENTENAS POR SEPARADO.",
-      "ejemplo": "796 − 352 = 444"
+      "ejemplo": "687 − 152 = 535."
      },
      {
-      "concepto": "EL CERO",
-      "definicion": "SI UNA COLUMNA DA CERO, LO ESCRIBIMOS.",
-      "ejemplo": "698 − 395 = 303"
+      "concepto": "QUEDA CERO",
+      "definicion": "SI LAS DOS CIFRAS SON IGUALES, QUEDA 0.",
+      "ejemplo": "6 − 6 = 0."
+     },
+     {
+      "concepto": "EL CERO SE ESCRIBE",
+      "definicion": "EL CERO DEL RESULTADO GUARDA EL LUGAR DE SU COLUMNA.",
+      "ejemplo": "468 − 163 = 305, NO 35."
      }
     ]
    }
@@ -540,33 +638,39 @@
     }
    ],
    "carpeta": [
-    "En 463 − 247, ¿alcanza 3 para restar 7?",
-    "Después del canje, ¿cuánto es 13 − 7?",
-    "Tomi hizo 352 − 128 y le dio 236. ¿Cuánto da?"
+    "EN 463 − 247, ¿ALCANZA 3 PARA RESTAR 7?",
+    "DESPUÉS DEL CANJE, ¿CUÁNTO ES 13 − 7? ¿Y 463 − 247?",
+    "RESOLVÉ 650 − 234. EXPLICÁ QUÉ HICISTE CON EL 0.",
+    "TOMI HIZO 352 − 128 Y LE DIO 236. ¿ESTÁ BIEN? ¿CUÁNTO DA?"
    ],
    "carpeta_nivel": [
-    "analizar",
     "aplicar",
+    "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
     [
-     "no"
+     "NO"
     ],
     [
-     "6"
+     "216"
     ],
     [
-     "224"
+     "416"
+    ],
+    [
+     "NO, 224"
     ]
    ],
    "soluciones": {
     "incompleto": "6. 12. 7. 227.",
     "solo": "416.",
     "carpeta": [
-     "No: hay que abrir un paquete.",
-     "6. Resultado: 216.",
-     "224: Tomi dio vuelta 2 − 8."
+     "NO: HAY QUE ABRIR UN PAQUETE.",
+     "6. RESULTADO: 216.",
+     "416. 0 − 4 NO ALCANZA: ABRÍ UN PAQUETE, EL 0 PASÓ A 10 Y EL 5 A 4.",
+     "NO. HIZO 8 − 2 AL REVÉS. DA 224."
     ]
    },
    "leccion": {
@@ -576,15 +680,39 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "NO ALCANZA",
-        "texto": "SI ARRIBA HAY <b>MENOS</b> QUE ABAJO, NO PODEMOS RESTAR TODAVÍA."
+        "texto": "SI ARRIBA HAY MENOS QUE ABAJO, ABRIMOS UN PAQUETE DE 10: LAS DECENAS BAJAN UNO Y LOS SUELTOS SUMAN 10."
        },
        {
         "tipo": "lista",
         "items": [
-         "EN 461 − 237: 1 − 7 NO ALCANZA.",
-         "NO SE HACE 8 − 2.",
-         "<b>ABRIMOS UN PAQUETE</b> DE AL LADO: SON 10 SUELTOS MÁS, Y AL PAQUETE LE QUEDA UNO MENOS."
+         "473 − 258: 3 − 8 NO ALCANZA.",
+         "ABRO UN PAQUETE: QUEDAN 6 PAQUETES Y 13 SUELTOS.",
+         "13 − 8 = 5."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "canje_resta",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "canje_resta_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "LA RESTA CON CANJE",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "DESPUÉS DEL CANJE SEGUIMOS LA RESTA: EN LAS DECENAS RESTAMOS CON EL NÚMERO QUE QUEDÓ, QUE TIENE UNO MENOS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "473 − 258: DECENAS 6 − 5 = 1.",
+         "CENTENAS: 4 − 2 = 2.",
+         "RESULTADO: 215."
         ]
        }
       ],
@@ -608,14 +736,19 @@
     ],
     "recuerda": [
      {
-      "concepto": "NO ALCANZA",
-      "definicion": "SI ARRIBA HAY MENOS, NO RESTAMOS AL REVÉS.",
-      "ejemplo": "2 − 8 NO ALCANZA"
+      "concepto": "ABRIR UN PAQUETE",
+      "definicion": "SI NO ALCANZA, CAMBIAMOS UN PAQUETE DE 10 POR 10 SUELTOS.",
+      "ejemplo": "3 SUELTOS PASAN A 13."
      },
      {
-      "concepto": "EL CANJE",
-      "definicion": "UN PAQUETE SE CAMBIA POR 10 SUELTOS.",
-      "ejemplo": "463 − 247 = 216"
+      "concepto": "UNO MENOS",
+      "definicion": "LA DECENA QUE ABRIMOS YA NO ESTÁ: QUEDA UNO MENOS.",
+      "ejemplo": "EL 7 PASA A 6."
+     },
+     {
+      "concepto": "NO DAR VUELTA",
+      "definicion": "NUNCA RESTAMOS AL REVÉS LA CIFRA DE ABAJO MENOS LA DE ARRIBA.",
+      "ejemplo": "3 − 8 NO ES 8 − 3."
      }
     ]
    }
@@ -748,11 +881,13 @@
     }
    ],
    "carpeta": [
-    "Controlá 685 − 243 = 442. ¿Cuánto es 442 + 243?",
-    "¿Cuál de las restas está mal?",
-    "¿Cuánto es de verdad 530 − 210?"
+    "CONTROLÁ 685 − 243 = 442. ¿CUÁNTO ES 442 + 243?",
+    "¿CUÁNTO ES DE VERDAD 530 − 210?",
+    "ALGUIEN HIZO 700 − 300 = 300. CONTROLALO CON UNA SUMA Y EXPLICÁ.",
+    "TOMI HIZO 463 − 247 = 226. ¿ESTÁ BIEN? CONTROLÁ."
    ],
    "carpeta_nivel": [
+    "aplicar",
     "aplicar",
     "analizar",
     "error"
@@ -762,22 +897,23 @@
      "685"
     ],
     [
-     "530 − 210",
-     "530 - 210",
-     "la del medio",
-     "la segunda"
+     "320"
     ],
     [
-     "320"
+     "400"
+    ],
+    [
+     "NO, 216"
     ]
    ],
    "soluciones": {
     "incompleto": "865. Sí.",
     "solo": "Está mal: 300 + 300 = 600. Da 400.",
     "carpeta": [
-     "685: está bien.",
-     "530 − 210: 310 + 210 = 520.",
-     "320."
+     "685: VUELVE AL NÚMERO DE ARRIBA.",
+     "320.",
+     "300 + 300 = 600, NO 700. ESTÁ MAL: DA 400.",
+     "NO. 226 + 247 = 473. DA 216."
     ]
    },
    "leccion": {
@@ -787,31 +923,24 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "CONTROLAR",
-        "texto": "PARA <b>CONTROLAR</b> UNA RESTA, SUMAMOS EL RESULTADO Y LO QUE RESTAMOS."
+        "texto": "PARA CONTROLAR UNA RESTA SUMAMOS LO QUE QUEDÓ Y LO QUE SACAMOS: TENEMOS QUE VOLVER AL NÚMERO DE ARRIBA."
        },
        {
         "tipo": "lista",
         "items": [
-         "685 − 243 = 442.",
-         "442 + 243 = 685: ¡ESTÁ BIEN!"
+         "783 − 251 = 532.",
+         "532 + 251 = 783.",
+         "¡VOLVIMOS AL 783: ESTÁ BIEN!"
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
-       "p": {
-        "modo": "columna",
-        "lleva": false
-       }
+       "motor": "control_resta",
+       "p": {}
       },
       "ejercicio": {
-       "motor": "primeros_x",
-       "p": {
-        "modo": "columna",
-        "op": "resta",
-        "que": "control"
-       }
+       "motor": "deshace_x",
+       "p": {}
       }
      },
      {
@@ -819,45 +948,42 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "ERRORES",
-        "texto": "SI LA SUMA <b>NO DA</b> EL NÚMERO DE ARRIBA, LA RESTA ESTÁ MAL."
+        "texto": "SI LA SUMA DE CONTROL NO DA EL NÚMERO DE ARRIBA, LA RESTA TIENE UN ERROR Y HAY QUE HACERLA DE NUEVO."
        },
        {
         "tipo": "lista",
         "items": [
-         "582 − 365 = 227: 227 + 365 = 592.",
-         "NO DA 463: HAY UN ERROR."
+         "TOMI: 572 − 348 = 236.",
+         "236 + 348 = 584, NO 572.",
+         "HAY UN ERROR: DA 224."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
-       "p": {
-        "modo": "columna",
-        "op": "resta",
-        "lleva": true
-       }
+       "motor": "error_resta",
+       "p": {}
       },
       "ejercicio": {
-       "motor": "primeros_x",
-       "p": {
-        "modo": "columna",
-        "op": "resta",
-        "lleva": true
-       }
+       "motor": "control_resta_x",
+       "p": {}
       }
      }
     ],
     "recuerda": [
      {
       "concepto": "CONTROLAR",
-      "definicion": "SUMAMOS EL RESULTADO Y LO QUE RESTAMOS.",
-      "ejemplo": "224 + 237 = 461"
+      "definicion": "SUMAMOS LO QUE QUEDÓ Y LO QUE SACAMOS.",
+      "ejemplo": "532 + 251 = 783."
      },
      {
-      "concepto": "ERRORES",
-      "definicion": "SI LA SUMA NO DA EL NÚMERO DE ARRIBA, HAY UN ERROR.",
-      "ejemplo": "227 + 365 ≠ 582"
+      "concepto": "VOLVER ARRIBA",
+      "definicion": "SI LA SUMA DA EL NÚMERO DE ARRIBA, LA RESTA ESTÁ BIEN.",
+      "ejemplo": "783 − 251 = 532 ESTÁ BIEN."
+     },
+     {
+      "concepto": "HAY ERROR",
+      "definicion": "SI LA SUMA NO DA EL NÚMERO DE ARRIBA, HAY QUE RESTAR DE NUEVO.",
+      "ejemplo": "236 + 348 = 584, NO 572."
      }
     ]
    }
@@ -866,61 +992,446 @@
  "act": {
   "1": [
    {
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ LOS PASOS PARA RESTAR 368 − 45.",
+    "o": [
+     "CENTENAS: BAJA EL 3.",
+     "ARMO: 368 ARRIBA, EL 5 DEBAJO DEL 8.",
+     "UNIDADES: 8 − 5 = 3.",
+     "DECENAS: 6 − 4 = 2."
+    ],
+    "r": {
+     "orden": [
+      "ARMO: 368 ARRIBA, EL 5 DEBAJO DEL 8.",
+      "UNIDADES: 8 − 5 = 3.",
+      "DECENAS: 6 − 4 = 2.",
+      "CENTENAS: BAJA EL 3."
+     ]
+    },
+    "e": "ARMAR Y EMPEZAR POR LAS UNIDADES.",
+    "n": "aplicar"
+   },
+   {
     "t": "numeric",
-    "p": "RESTÁ EN COLUMNAS: 576 − 234",
+    "p": "[[problema]] ¿CUÁNTO ES 259 − 34?",
+    "o": {},
+    "r": {
+     "acepta": [
+      225
+     ]
+    },
+    "e": "9 − 4 = 5; 5 − 3 = 2; 2.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] EN 576 − 234, ¿QUÉ NÚMERO VA ARRIBA?",
+    "o": [
+     "576",
+     "234"
+    ],
+    "r": {
+     "correcta": "576"
+    },
+    "e": "EL MÁS GRANDE VA ARRIBA.",
+    "n": "recordar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI ARMÓ RESTAS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "368 − 45: EL 5 DEBAJO DEL 8",
+      "675 − 52: EL 52 ARRIBA",
+      "487 − 53: EL 3 DEBAJO DEL 7"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "EL MÁS GRANDE, 675, VA ARRIBA.",
+    "n": "error"
+   }
+  ],
+  "2": [
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA RESTA CON SU RESULTADO.",
+    "o": {
+     "izquierda": [
+      "865 − 432",
+      "958 − 316",
+      "747 − 325"
+     ],
+     "derecha": [
+      "433",
+      "642",
+      "422"
+     ]
+    },
+    "r": {
+     "pares": {
+      "865 − 432": "433",
+      "958 − 316": "642",
+      "747 − 325": "422"
+     }
+    },
+    "e": "COLUMNA POR COLUMNA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] 579 − 274 → UNIDADES: 9 − 4 = ___ → DECENAS: 7 − 7 = ___ → RESULTADO: ___",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "5"
+      ],
+      [
+       "0"
+      ],
+      [
+       "305"
+      ]
+     ]
+    },
+    "e": "EL CERO SE ESCRIBE.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿EL RESULTADO ESTÁ BIEN ESCRITO?",
+    "o": {
+     "elementos": [
+      "796 − 352 = 444",
+      "747 − 325 = 422",
+      "958 − 316 = 642",
+      "579 − 274 = 35",
+      "468 − 163 = 35",
+      "890 − 470 = 42"
+     ],
+     "categorias": [
+      "BIEN",
+      "MAL"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "796 − 352 = 444": "BIEN",
+      "747 − 325 = 422": "BIEN",
+      "958 − 316 = 642": "BIEN",
+      "579 − 274 = 35": "MAL",
+      "468 − 163 = 35": "MAL",
+      "890 − 470 = 42": "MAL"
+     }
+    },
+    "e": "SI UNA COLUMNA DA 0, EL CERO SE ESCRIBE.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] SOFI RESTÓ EN COLUMNAS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "796 − 352 = 444",
+      "579 − 274 = 35",
+      "747 − 325 = 422"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "579 − 274 = 305.",
+    "n": "error"
+   }
+  ],
+  "3": [
+   {
+    "t": "numeric",
+    "p": "[[problema]] ¿CUÁNTO ES 541 − 316?",
+    "o": {},
+    "r": {
+     "acepta": [
+      225
+     ]
+    },
+    "e": "1 − 6 NO ALCANZA: 11 − 6 = 5; 3 − 1 = 2; 5 − 3 = 2.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] UNÍ CADA UNIDAD DE ARRIBA CON LO QUE QUEDA AL ABRIR UN PAQUETE.",
+    "o": {
+     "izquierda": [
+      "2 SUELTOS",
+      "5 SUELTOS",
+      "0 SUELTOS"
+     ],
+     "derecha": [
+      "12 SUELTOS",
+      "15 SUELTOS",
+      "10 SUELTOS"
+     ]
+    },
+    "r": {
+     "pares": {
+      "2 SUELTOS": "12 SUELTOS",
+      "5 SUELTOS": "15 SUELTOS",
+      "0 SUELTOS": "10 SUELTOS"
+     }
+    },
+    "e": "UN PAQUETE SON 10 SUELTOS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿QUIÉN RESOLVIÓ BIEN 352 − 128?",
+    "o": [
+     "SOFI: 224",
+     "TOMI: 236"
+    ],
+    "r": {
+     "correcta": "SOFI: 224"
+    },
+    "e": "TOMI HIZO 8 − 2 AL REVÉS.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "EN 372 − 145: 2 − 5 NO ALCANZA. EL 7 PASA A ___ Y EL 2 PASA A ___",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "6"
+      ],
+      [
+       "12"
+      ]
+     ]
+    },
+    "e": "ABRO UN PAQUETE: 12 − 5 = 7. RESULTADO: 227.",
+    "n": "aplicar"
+   }
+  ],
+  "4": [
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA RESTA CON SU SUMA DE CONTROL.",
+    "o": {
+     "izquierda": [
+      "576 − 234 = 342",
+      "865 − 432 = 433",
+      "352 − 128 = 224"
+     ],
+     "derecha": [
+      "342 + 234",
+      "433 + 432",
+      "224 + 128"
+     ]
+    },
+    "r": {
+     "pares": {
+      "576 − 234 = 342": "342 + 234",
+      "865 − 432 = 433": "433 + 432",
+      "352 − 128 = 224": "224 + 128"
+     }
+    },
+    "e": "SUMO LO QUE QUEDÓ Y LO QUE SAQUÉ.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] CONTROLÁ CON UNA SUMA. ¿ESTÁ BIEN?",
+    "o": {
+     "elementos": [
+      "685 − 243 = 442",
+      "576 − 234 = 342",
+      "352 − 128 = 224",
+      "463 − 247 = 226",
+      "700 − 300 = 300",
+      "530 − 210 = 310"
+     ],
+     "categorias": [
+      "ESTÁ BIEN",
+      "HAY UN ERROR"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "685 − 243 = 442": "ESTÁ BIEN",
+      "576 − 234 = 342": "ESTÁ BIEN",
+      "352 − 128 = 224": "ESTÁ BIEN",
+      "463 − 247 = 226": "HAY UN ERROR",
+      "700 − 300 = 300": "HAY UN ERROR",
+      "530 − 210 = 310": "HAY UN ERROR"
+     }
+    },
+    "e": "LA SUMA TIENE QUE DAR EL NÚMERO DE ARRIBA.",
+    "n": "analizar"
+   },
+   {
+    "t": "numeric",
+    "p": "CONTROLÁ 685 − 243 = 442. ¿CUÁNTO ES 442 + 243?",
+    "o": {},
+    "r": {
+     "acepta": [
+      685
+     ]
+    },
+    "e": "VUELVE AL 685: ESTÁ BIEN.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI HIZO RESTAS. TOCÁ LA QUE ESTÁ MAL.",
+    "o": {
+     "segmentos": [
+      "576 − 234 = 342",
+      "463 − 247 = 226",
+      "865 − 432 = 433"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "226 + 247 = 473, NO 463. DA 216.",
+    "n": "error"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] ¿CUÁNTO ES 650 − 234?",
+    "o": [
+     "416",
+     "424",
+     "484"
+    ],
+    "r": {
+     "correcta": "416"
+    },
+    "e": "0 − 4 NO ALCANZA: 10 − 4 = 6; 4 − 3 = 1; 6 − 2 = 4.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:1,3,v,6;1,2,h,7;0,6,v,4;6,0,h,4]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) DONDE VA EL NÚMERO MÁS GRANDE ___ 2) LO ABRIMOS SI NO ALCANZA ___ 3) QUEDA SI LAS CIFRAS SON IGUALES ___ 4) CONTROLA LA RESTA ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "ARRIBA",
+       "arriba"
+      ],
+      [
+       "PAQUETE",
+       "paquete"
+      ],
+      [
+       "CERO",
+       "cero"
+      ],
+      [
+       "SUMA",
+       "suma"
+      ]
+     ]
+    },
+    "e": "ARRIBA, PAQUETE, CERO Y SUMA.",
+    "n": "recordar"
+   },
+   {
+    "t": "short_answer",
+    "p": "[[armar:PAQUETE:📦]] SI NO ALCANZA, ABRIMOS UN… ARMÁ LA PALABRA.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "PAQUETE",
+      "paquete",
+      "Paquete",
+      "UN PAQUETE",
+      "un paquete",
+      "Un paquete"
+     ]
+    },
+    "e": "ABRIMOS UN PAQUETE DE 10.",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "¿CUÁNTO ES 958 − 316?",
+    "o": {},
+    "r": {
+     "acepta": [
+      642
+     ]
+    },
+    "e": "8 − 6 = 2; 5 − 1 = 4; 9 − 3 = 6.",
+    "n": "aplicar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "EN UNA RESTA EN COLUMNAS, ¿QUÉ NÚMERO VA ARRIBA?",
+    "o": [
+     "EL MÁS GRANDE",
+     "EL MÁS CHICO",
+     "EL QUE TIENE MENOS CIFRAS"
+    ],
+    "r": {
+     "correcta": "EL MÁS GRANDE"
+    },
+    "e": "AL MÁS GRANDE SE LE RESTA EL MÁS CHICO.",
+    "n": "recordar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "numeric",
+    "p": "¿CUÁNTO ES 576 − 234?",
     "o": {},
     "r": {
      "acepta": [
       342
      ]
     },
-    "e": "U: 6 − 4. D: 7 − 3. C: 5 − 2.",
+    "e": "6 − 4 = 2; 7 − 3 = 4; 5 − 2 = 3.",
     "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "EN UNA RESTA, ¿QUÉ NÚMERO VA ARRIBA?",
-    "o": [
-     "EL MÁS GRANDE",
-     "EL MÁS CHICO",
-     "EL QUE SE VENDIÓ"
-    ],
-    "r": {
-     "correcta": "EL MÁS GRANDE"
-    },
-    "e": "DE ÉL SACAMOS.",
-    "n": "analizar"
-   },
-   {
-    "t": "fill_blank",
-    "p": "COMPLETÁ: 487 − 53 = ___",
-    "o": {},
-    "r": {
-     "huecos": [
-      [
-       "434"
-      ]
-     ]
-    },
-    "e": "7 − 3 = 4, 8 − 5 = 3, 4.",
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "LEO PUSO EL 53 DEBAJO DEL 48 EN 487 − 53. ¿QUÉ HIZO MAL?",
-    "o": [
-     "NO ALINEÓ LAS UNIDADES",
-     "NADA, ESTÁ BIEN",
-     "PUSO EL GRANDE ARRIBA"
-    ],
-    "r": {
-     "correcta": "NO ALINEÓ LAS UNIDADES"
-    },
-    "e": "EL 3 VA DEBAJO DEL 7.",
-    "n": "error"
    }
   ],
-  "2": [
+  [
+   1,
+   {
+    "t": "numeric",
+    "p": "¿CUÁNTO ES 675 − 52?",
+    "o": {},
+    "r": {
+     "acepta": [
+      623
+     ]
+    },
+    "e": "5 − 2 = 3; 7 − 5 = 2; BAJA EL 6.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
    {
     "t": "numeric",
     "p": "¿CUÁNTO ES 865 − 432?",
@@ -930,34 +1441,12 @@
       433
      ]
     },
-    "e": "COLUMNA POR COLUMNA.",
+    "e": "3, 3 Y 4.",
     "n": "aplicar"
-   },
-   {
-    "t": "matching",
-    "p": "UNÍ CADA RESTA CON SU RESULTADO.",
-    "o": {
-     "izquierda": [
-      "865 − 432",
-      "579 − 274",
-      "796 − 352"
-     ],
-     "derecha": [
-      "444",
-      "433",
-      "305"
-     ]
-    },
-    "r": {
-     "pares": {
-      "865 − 432": "433",
-      "579 − 274": "305",
-      "796 − 352": "444"
-     }
-    },
-    "e": "COLUMNA POR COLUMNA.",
-    "n": "aplicar"
-   },
+   }
+  ],
+  [
+   2,
    {
     "t": "multiple_choice",
     "p": "SOFI HIZO 579 − 274 Y LE DIO 35. ¿CUÁNTO DA?",
@@ -969,26 +1458,46 @@
     "r": {
      "correcta": "305"
     },
-    "e": "LAS DECENAS DAN 0: SE ESCRIBE.",
+    "e": "EL CERO DE LAS DECENAS SE ESCRIBE.",
     "n": "error"
-   },
-   {
-    "t": "numeric",
-    "p": "[[problema]] EN UN COLEGIO HABÍA 685 LIBROS Y SE PRESTARON 243. ¿CUÁNTOS LIBROS QUEDAN?",
-    "o": {},
-    "r": {
-     "acepta": [
-      442
-     ]
-    },
-    "e": "685 − 243 = 442.",
-    "n": "analizar",
-    "neutro": {
-     "p": "EN UNA ESCUELA HABÍA 685 LIBROS Y SE PRESTARON 243. ¿CUÁNTOS LIBROS QUEDAN?"
-    }
    }
   ],
-  "3": [
+  [
+   2,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ: EN 958 − 316, LAS DECENAS SON 5 − 1 = ___",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "4"
+      ]
+     ]
+    },
+    "e": "DECENAS CON DECENAS.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "EN 463 − 247, ¿ALCANZA 3 PARA RESTAR 7?",
+    "o": [
+     "NO, ABRO UN PAQUETE",
+     "SÍ, ALCANZA",
+     "HAGO 7 − 3"
+    ],
+    "r": {
+     "correcta": "NO, ABRO UN PAQUETE"
+    },
+    "e": "3 ES MENOS QUE 7.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
    {
     "t": "numeric",
     "p": "¿CUÁNTO ES 352 − 128?",
@@ -998,294 +1507,7 @@
       224
      ]
     },
-    "e": "ABRO UN PAQUETE: 12 − 8 = 4.",
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "EN 352 − 128, 2 − 8 NO ALCANZA. ¿QUÉ HAGO?",
-    "o": [
-     "ABRO UN PAQUETE",
-     "HAGO 8 − 2",
-     "PONGO 0"
-    ],
-    "r": {
-     "correcta": "ABRO UN PAQUETE"
-    },
-    "e": "CANJE: 1 PAQUETE POR 10 SUELTOS.",
-    "n": "analizar"
-   },
-   {
-    "t": "fill_blank",
-    "p": "COMPLETÁ: 463 − 247 = ___",
-    "o": {},
-    "r": {
-     "huecos": [
-      [
-       "216"
-      ]
-     ]
-    },
-    "e": "13 − 7 = 6, 5 − 4 = 1, 4 − 2 = 2.",
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "TOMI HIZO 352 − 128 Y LE DIO 236. ¿CUÁNTO DA?",
-    "o": [
-     "224",
-     "236",
-     "230"
-    ],
-    "r": {
-     "correcta": "224"
-    },
-    "e": "NO SE HACE 8 − 2: SE ABRE UN PAQUETE.",
-    "n": "error"
-   }
-  ],
-  "4": [
-   {
-    "t": "numeric",
-    "p": "224 + 128 = ___",
-    "o": {},
-    "r": {
-     "acepta": [
-      352
-     ]
-    },
-    "e": "VUELVE AL NÚMERO DE ARRIBA.",
-    "n": "aplicar"
-   },
-   {
-    "t": "true_false",
-    "p": "TOMI HIZO 463 − 247 = 226. ESTÁ BIEN.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "FALSO"
-    },
-    "e": "226 + 247 = 473, NO 463.",
-    "n": "error"
-   },
-   {
-    "t": "classify",
-    "p": "CONTROLÁ CON UNA SUMA. ¿ESTÁ BIEN O MAL?",
-    "o": {
-     "elementos": [
-      "685 − 243 = 442",
-      "530 − 210 = 310",
-      "796 − 352 = 444",
-      "463 − 247 = 226"
-     ],
-     "categorias": [
-      "BIEN",
-      "MAL"
-     ]
-    },
-    "r": {
-     "categorias": {
-      "685 − 243 = 442": "BIEN",
-      "530 − 210 = 310": "MAL",
-      "796 − 352 = 444": "BIEN",
-      "463 − 247 = 226": "MAL"
-     }
-    },
-    "e": "SUMÁ EL RESULTADO Y LO QUE RESTÁS.",
-    "n": "analizar"
-   },
-   {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES DE VERDAD 530 − 210?",
-    "o": {},
-    "r": {
-     "acepta": [
-      320
-     ]
-    },
-    "e": "320 + 210 = 530.",
-    "n": "aplicar"
-   }
-  ],
-  "5": [
-   {
-    "t": "numeric",
-    "p": "RELÁMPAGO. 759 − 314 = ___",
-    "o": {},
-    "r": {
-     "acepta": [
-      445
-     ]
-    },
-    "e": "SIN CANJE.",
-    "tiempo": 40,
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. 5 − 9: ¿ALCANZA?",
-    "o": [
-     "NO",
-     "SÍ"
-    ],
-    "r": {
-     "correcta": "NO"
-    },
-    "e": "HAY QUE ABRIR UN PAQUETE.",
-    "tiempo": 30,
-    "n": "aplicar"
-   },
-   {
-    "t": "numeric",
-    "p": "RELÁMPAGO. 15 − 9 = ___",
-    "o": {},
-    "r": {
-     "acepta": [
-      6
-     ]
-    },
-    "e": "DESPUÉS DEL CANJE.",
-    "tiempo": 30,
-    "n": "aplicar"
-   },
-   {
-    "t": "numeric",
-    "p": "RELÁMPAGO. 300 + 200 = ___ (CONTROL DE 500 − 200)",
-    "o": {},
-    "r": {
-     "acepta": [
-      500
-     ]
-    },
-    "e": "VUELVE AL PRINCIPIO.",
-    "tiempo": 30,
-    "n": "aplicar"
-   }
-  ]
- },
- "examen": [
-  [
-   1,
-   {
-    "t": "numeric",
-    "p": "RESTÁ EN COLUMNAS: 498 − 65",
-    "o": {},
-    "r": {
-     "acepta": [
-      433
-     ]
-    },
-    "e": "U: 8 − 5. D: 9 − 6. C: 4.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "multiple_choice",
-    "p": "¿POR QUÉ COLUMNA SE EMPIEZA A RESTAR?",
-    "o": [
-     "UNIDADES",
-     "CENTENAS",
-     "DECENAS"
-    ],
-    "r": {
-     "correcta": "UNIDADES"
-    },
-    "e": "DE DERECHA A IZQUIERDA.",
-    "n": "recordar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "true_false",
-    "p": "SOFI PUSO 234 ARRIBA Y 576 ABAJO. ESTÁ BIEN.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "FALSO"
-    },
-    "e": "EL MÁS GRANDE VA ARRIBA.",
-    "n": "error"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES 967 − 523?",
-    "o": {},
-    "r": {
-     "acepta": [
-      444
-     ]
-    },
-    "e": "7 − 3, 6 − 2, 9 − 5.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES 688 − 380?",
-    "o": {},
-    "r": {
-     "acepta": [
-      308
-     ]
-    },
-    "e": "8 − 0, 8 − 8, 6 − 3.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES 745 − 132?",
-    "o": {},
-    "r": {
-     "acepta": [
-      613
-     ]
-    },
-    "e": "COLUMNA POR COLUMNA.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES 463 − 247?",
-    "o": {},
-    "r": {
-     "acepta": [
-      216
-     ]
-    },
-    "e": "13 − 7 = 6. 5 − 4 = 1. 4 − 2 = 2.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES 541 − 316?",
-    "o": {},
-    "r": {
-     "acepta": [
-      225
-     ]
-    },
-    "e": "11 − 6 = 5. 3 − 1 = 2. 5 − 3 = 2.",
+    "e": "12 − 8 = 4; 4 − 2 = 2; 3 − 1 = 2.",
     "n": "aplicar"
    }
   ],
@@ -1293,16 +1515,16 @@
    3,
    {
     "t": "multiple_choice",
-    "p": "TOMI HIZO 352 − 128 = 236. ¿QUÉ HIZO MAL?",
+    "p": "TOMI HIZO 352 − 128 Y LE DIO 236. ¿QUÉ HIZO MAL?",
     "o": [
-     "DIO VUELTA 2 − 8",
-     "NADA",
-     "SUMÓ"
+     "RESTÓ 8 − 2 AL REVÉS",
+     "SUMÓ",
+     "NADA, ESTÁ BIEN"
     ],
     "r": {
-     "correcta": "DIO VUELTA 2 − 8"
+     "correcta": "RESTÓ 8 − 2 AL REVÉS"
     },
-    "e": "HAY QUE ABRIR UN PAQUETE.",
+    "e": "HABÍA QUE ABRIR UN PAQUETE.",
     "n": "error"
    }
   ],
@@ -1324,33 +1546,53 @@
   [
    4,
    {
-    "t": "true_false",
-    "p": "530 − 210 = 310 ESTÁ BIEN.",
+    "t": "multiple_choice",
+    "p": "ALGUIEN HIZO 700 − 300 = 300. ¿ESTÁ BIEN?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "NO: 300 + 300 = 600",
+     "SÍ, ESTÁ BIEN",
+     "NO: DA 100"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correcta": "NO: 300 + 300 = 600"
     },
-    "e": "310 + 210 = 520: DA 320.",
+    "e": "DA 400.",
     "n": "analizar"
    }
   ],
   [
    4,
    {
-    "t": "multiple_choice",
-    "p": "PARA CONTROLAR UNA RESTA, ¿QUÉ SUMO?",
+    "t": "numeric",
+    "p": "¿CUÁNTO ES DE VERDAD 530 − 210?",
+    "o": {},
+    "r": {
+     "acepta": [
+      320
+     ]
+    },
+    "e": "0 − 0 = 0; 3 − 1 = 2; 5 − 2 = 3.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "ordering",
+    "p": "ORDENÁ LOS PASOS PARA CONTROLAR UNA RESTA.",
     "o": [
-     "RESULTADO + LO QUE RESTÉ",
-     "LOS DOS DE ARRIBA",
-     "NADA"
+     "MIRO SI VOLVÍ AL NÚMERO DE ARRIBA.",
+     "HAGO LA RESTA.",
+     "SUMO LO QUE QUEDÓ Y LO QUE SAQUÉ."
     ],
     "r": {
-     "correcta": "RESULTADO + LO QUE RESTÉ"
+     "orden": [
+      "HAGO LA RESTA.",
+      "SUMO LO QUE QUEDÓ Y LO QUE SAQUÉ.",
+      "MIRO SI VOLVÍ AL NÚMERO DE ARRIBA."
+     ]
     },
-    "e": "ASÍ VUELVO AL PRINCIPIO.",
+    "e": "LA SUMA DESHACE LA RESTA.",
     "n": "analizar"
    }
   ]
