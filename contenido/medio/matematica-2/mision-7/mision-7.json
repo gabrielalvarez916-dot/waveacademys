@@ -130,14 +130,16 @@
     }
    ],
    "carpeta": [
-    "¿Cuánto es 200 + 600?",
-    "¿Cuánto es 50 + 40?",
-    "¿Cuánto es 250 + 100?"
+    "¿CUÁNTO ES 200 + 600?",
+    "¿CUÁNTO ES 50 + 40?",
+    "ESCRIBÍ TRES CUENTAS QUE SE RESUELVAN CON 3 + 4 = 7. ¿EN QUÉ SE PARECEN?",
+    "TOMI DICE QUE 300 + 500 = 80. ¿TIENE RAZÓN? ¿CUÁNTO DA?"
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
-    "aplicar"
+    "analizar",
+    "error"
    ],
    "respuestas_carpeta": [
     [
@@ -147,16 +149,20 @@
      "90"
     ],
     [
-     "350"
+     "MIS CUENTAS"
+    ],
+    [
+     "NO, 800"
     ]
    ],
    "soluciones": {
     "incompleto": "8. 80.",
     "solo": "800.",
     "carpeta": [
-     "800.",
-     "90.",
-     "350: sumamos una caja."
+     "800: 2 + 6 = 8 CAJAS.",
+     "90: 5 + 4 = 9 PAQUETES.",
+     "3 + 4 = 7, 30 + 40 = 70 Y 300 + 400 = 700. SE USA LA MISMA CUENTA CHICA.",
+     "NO. SON 8 CAJAS DE 100: 800."
     ]
    },
    "leccion": {
@@ -166,22 +172,20 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "CUENTA CHICA",
-        "texto": "PARA SUMAR <b>CENTENAS</b>, PENSAMOS LA CUENTA CHICA Y DESPUÉS PONEMOS LOS CEROS."
+        "texto": "PARA SUMAR CIENES PENSAMOS EN CAJAS DE 100: HACEMOS LA CUENTA CHICA Y DESPUÉS LE PONEMOS LOS DOS CEROS."
        },
        {
         "tipo": "lista",
         "items": [
-         "300 + 400: 3 + 4 = 7, SON 700.",
-         "SON CAJAS DE 100."
+         "200 + 500: SON 2 CAJAS Y 5 CAJAS.",
+         "2 + 5 = 7 CAJAS.",
+         "200 + 500 = 700."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
+       "motor": "cajas_suma",
        "p": {
-        "modo": "mental",
-        "que": "chica",
         "esc": 100
        }
       },
@@ -199,14 +203,14 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "DECENAS",
-        "texto": "CON LAS <b>DECENAS</b> ES IGUAL: SUMAMOS LOS PAQUETES."
+        "texto": "CON LOS DIECES PASA LO MISMO: SUMAMOS LOS PAQUETES DE 10 CON LA CUENTA CHICA Y AGREGAMOS UN CERO."
        },
        {
         "tipo": "lista",
         "items": [
-         "50 + 20: 5 + 2 = 7, SON 70.",
-         "NO ES 7 NI 700."
+         "50 + 20: 5 + 2 = 7 PAQUETES.",
+         "50 + 20 = 70.",
+         "SI SABÉS 3 + 4, SABÉS 30 + 40."
         ]
        }
       ],
@@ -219,25 +223,26 @@
        }
       },
       "ejercicio": {
-       "motor": "primeros_x",
-       "p": {
-        "modo": "mental",
-        "que": "chica",
-        "esc": 10
-       }
+       "motor": "cajas_suma_x",
+       "p": {}
       }
      }
     ],
     "recuerda": [
      {
-      "concepto": "SUMAR CENTENAS",
-      "definicion": "PENSAMOS LA CUENTA CHICA Y SON CAJAS DE CIEN.",
-      "ejemplo": "200 + 600 = 800"
+      "concepto": "CUENTA CHICA",
+      "definicion": "PENSAMOS LA SUMA SIN LOS CEROS Y DESPUÉS LOS AGREGAMOS.",
+      "ejemplo": "6 + 3 = 9, ENTONCES 600 + 300 = 900."
      },
      {
-      "concepto": "SUMAR DECENAS",
-      "definicion": "PENSAMOS LA CUENTA CHICA Y SON PAQUETES DE DIEZ.",
-      "ejemplo": "50 + 40 = 90"
+      "concepto": "CAJAS DE 100",
+      "definicion": "CADA CIEN ES UNA CAJA: CONTAMOS CAJAS.",
+      "ejemplo": "200 + 500 = 7 CAJAS = 700."
+     },
+     {
+      "concepto": "PAQUETES DE 10",
+      "definicion": "CADA DIEZ ES UN PAQUETE: CONTAMOS PAQUETES.",
+      "ejemplo": "50 + 20 = 7 PAQUETES = 70."
      }
     ]
    }
@@ -366,13 +371,15 @@
     }
    ],
    "carpeta": [
-    "En la recta, ¿cuánto le falta a 60 para 100?",
-    "¿Cuánto le falta a 90 para 100?",
-    "Tomi dice que a 70 le faltan 3 para 100. ¿Cuánto le falta?"
+    "EN LA RECTA, ¿CUÁNTO LE FALTA A 60 PARA 100?",
+    "¿CUÁNTO LE FALTA A 90 PARA 100?",
+    "¿CUÁNTO LE FALTA A 25 PARA 100? DIBUJÁ LOS SALTOS.",
+    "TOMI DICE QUE A 70 LE FALTAN 3 PARA 100. ¿TIENE RAZÓN?"
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -383,16 +390,20 @@
      "10"
     ],
     [
-     "30"
+     "75"
+    ],
+    [
+     "NO, 30"
     ]
    ],
    "soluciones": {
     "incompleto": "7. 70.",
     "solo": "10.",
     "carpeta": [
-     "40.",
+     "40: 6 + 4 = 10.",
      "10.",
-     "30: 70 + 30 = 100."
+     "25 → 30 (+5) → 100 (+70): LE FALTAN 75.",
+     "NO. FALTAN 3 PAQUETES DE 10: 30."
     ]
    },
    "leccion": {
@@ -402,24 +413,45 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "PAREJAS DEL 100",
-        "texto": "SI DOS DECENAS SUMAN 10 PAQUETES, JUNTAS DAN <b>100</b>."
+        "texto": "DOS NÚMEROS REDONDOS SON PAREJA DEL 100 SI SUS PAQUETES DE 10 FORMAN UNA PAREJA DEL 10."
        },
        {
         "tipo": "lista",
         "items": [
-         "3 + 7 = 10, ENTONCES 30 + 70 = 100.",
-         "80 + 20 = 100.",
-         "PARA SABER CUÁNTO <b>FALTA</b> PARA 100, CONTAMOS DE 10 EN 10."
+         "2 + 8 = 10, ENTONCES 20 + 80 = 100.",
+         "5 + 5 = 10, ENTONCES 50 + 50 = 100.",
+         "LA PAREJA ES LO QUE FALTA."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
-       "p": {
-        "modo": "mental",
-        "que": "falta100"
+       "motor": "pareja100",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "pareja100_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "CUÁNTO FALTA PARA 100",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "SI EL NÚMERO NO ES REDONDO, PRIMERO SALTAMOS HASTA EL REDONDO MÁS CERCANO Y DESPUÉS HASTA EL 100."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "DESDE 35: +5 HASTA 40.",
+         "DESDE 40: +60 HASTA 100.",
+         "5 + 60 = 65: LE FALTAN 65."
+        ]
        }
+      ],
+      "ejemplo": {
+       "motor": "falta_recta",
+       "p": {}
       },
       "ejercicio": {
        "motor": "primeros_x",
@@ -432,14 +464,19 @@
     ],
     "recuerda": [
      {
-      "concepto": "PAREJAS DEL 100",
-      "definicion": "SON DOS DECENAS QUE JUNTAS DAN CIEN.",
-      "ejemplo": "80 + 20 = 100"
+      "concepto": "PAREJA DEL 100",
+      "definicion": "SON DOS NÚMEROS QUE JUNTOS FORMAN 100.",
+      "ejemplo": "20 + 80 = 100."
      },
      {
       "concepto": "LO QUE FALTA",
-      "definicion": "CONTAMOS DE DIEZ EN DIEZ HASTA EL CIEN.",
-      "ejemplo": "A 90 LE FALTAN 10"
+      "definicion": "ES LO QUE HAY QUE SUMARLE A UN NÚMERO PARA LLEGAR A 100.",
+      "ejemplo": "A 50 LE FALTAN 50."
+     },
+     {
+      "concepto": "SALTAR AL REDONDO",
+      "definicion": "PRIMERO VAMOS AL REDONDO Y DESPUÉS AL 100.",
+      "ejemplo": "35 → 40 → 100: FALTAN 65."
      }
     ]
    }
@@ -571,13 +608,15 @@
     }
    ],
    "carpeta": [
-    "¿Cuánto es 123 + 45?",
-    "¿Cuánto es 310 + 26?",
-    "Sofi hizo 452 + 34 y le dio 792. ¿Cuánto da?"
+    "¿CUÁNTO ES 123 + 45?",
+    "¿CUÁNTO ES 310 + 26?",
+    "SUMÁ DESARMANDO 542 + 37. ESCRIBÍ CADA PARTE.",
+    "SOFI HIZO 452 + 34 Y LE DIO 792. ¿ESTÁ BIEN? ¿CUÁNTO DA?"
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -588,34 +627,62 @@
      "336"
     ],
     [
-     "486"
+     "579"
+    ],
+    [
+     "NO, 486"
     ]
    ],
    "soluciones": {
     "incompleto": "60. 7. 367.",
     "solo": "237.",
     "carpeta": [
-     "168.",
-     "336.",
-     "486: sumó 3 decenas como centenas."
+     "100; 20 + 40 = 60; 3 + 5 = 8: 168.",
+     "300; 10 + 20 = 30; 0 + 6 = 6: 336.",
+     "500; 40 + 30 = 70; 2 + 7 = 9: 579.",
+     "NO. SUMÓ EL 3 CON LAS CENTENAS. DA 486."
     ]
    },
    "leccion": {
     "temas": [
      {
-      "titulo": "SUMAR CADA PARTE",
+      "titulo": "CADA CIFRA EN SU COLUMNA",
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "DESARMAR",
-        "texto": "DESARMAMOS LOS NÚMEROS Y SUMAMOS <b>CADA PARTE</b> CON SU PARTE."
+        "texto": "PARA SUMAR DESARMANDO PONEMOS LAS CIFRAS EN COLUMNAS Y SUMAMOS CENTENAS, DECENAS Y UNIDADES POR SEPARADO."
        },
        {
         "tipo": "lista",
         "items": [
-         "CENTENAS CON CENTENAS.",
-         "DECENAS CON DECENAS Y UNIDADES CON UNIDADES.",
-         "AL FINAL <b>JUNTAMOS</b> LO QUE DIO CADA PARTE."
+         "216 + 43: CENTENAS: 200.",
+         "DECENAS: 10 + 40 = 50. UNIDADES: 6 + 3 = 9.",
+         "TOTAL: 259."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "suma_cdu",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "suma_cdu_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "JUNTAR LAS PARTES",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "DESPUÉS DE SUMAR CADA PARTE, LAS JUNTAMOS Y CADA RESULTADO QUEDA EN SU LUGAR DEL NÚMERO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "200 + 50 + 9 = 259.",
+         "LOS CIENES VAN EN LAS CENTENAS.",
+         "NO PEGAMOS LOS NÚMEROS: LOS SUMAMOS."
         ]
        }
       ],
@@ -627,24 +694,26 @@
        }
       },
       "ejercicio": {
-       "motor": "primeros_x",
-       "p": {
-        "modo": "mental",
-        "que": "desarmar"
-       }
+       "motor": "armar_num_x",
+       "p": {}
       }
      }
     ],
     "recuerda": [
      {
-      "concepto": "CADA PARTE",
+      "concepto": "SUMAR DESARMANDO",
       "definicion": "SUMAMOS CENTENAS, DECENAS Y UNIDADES POR SEPARADO.",
-      "ejemplo": "30 + 50 = 80 Y 4 + 2 = 6"
+      "ejemplo": "325 + 64: 300, 80 Y 9."
      },
      {
       "concepto": "JUNTAR",
-      "definicion": "AL FINAL UNIMOS LO QUE DIO CADA PARTE.",
-      "ejemplo": "200 + 80 + 6 = 286"
+      "definicion": "AL FINAL SUMAMOS LAS PARTES QUE QUEDARON.",
+      "ejemplo": "300 + 80 + 9 = 389."
+     },
+     {
+      "concepto": "CADA UNA EN SU LUGAR",
+      "definicion": "SOLO SE SUMAN CIFRAS DE LA MISMA COLUMNA.",
+      "ejemplo": "DECENAS CON DECENAS: 20 + 60 = 80."
      }
     ]
    }
@@ -773,14 +842,16 @@
     }
    ],
    "carpeta": [
-    "¿Cuánto es 365 + 10?",
-    "¿Cuánto es 400 + 400?",
-    "¿Cuánto es 75 + 25?"
+    "¿CUÁNTO ES 365 + 10?",
+    "¿CUÁNTO ES EL DOBLE DE 400?",
+    "¿CUÁNTO ES 75 + 25? ¿QUÉ TRUCO USASTE?",
+    "LUCAS DICE QUE 518 + 100 = 528. ¿TIENE RAZÓN?"
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
-    "analizar"
+    "analizar",
+    "error"
    ],
    "respuestas_carpeta": [
     [
@@ -791,15 +862,19 @@
     ],
     [
      "100"
+    ],
+    [
+     "NO, 618"
     ]
    ],
    "soluciones": {
     "incompleto": "618. Centenas.",
     "solo": "500.",
     "carpeta": [
-     "375.",
-     "800: doble de 400.",
-     "100: pareja de 100."
+     "375: CAMBIA LA CIFRA DE LAS DECENAS.",
+     "800: 4 + 4 = 8.",
+     "100: SON PAREJA DEL 100.",
+     "NO. SUMAR 100 CAMBIA LAS CENTENAS: 618."
     ]
    },
    "leccion": {
@@ -809,29 +884,32 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "UNA CIFRA",
-        "texto": "AL SUMAR <b>10</b> O <b>100</b> CAMBIA UNA SOLA CIFRA."
+        "texto": "SUMAR 10 CAMBIA SOLO LA CIFRA DE LAS DECENAS Y SUMAR 100 CAMBIA SOLO LA DE LAS CENTENAS."
        },
        {
         "tipo": "lista",
         "items": [
-         "365 + 10 = 375.",
-         "472 + 100 = 572."
+         "427 + 100 = 527.",
+         "427 + 10 = 437.",
+         "LAS OTRAS CIFRAS NO SE MUEVEN."
         ]
        }
       ],
       "ejemplo": {
        "motor": "primeros",
        "p": {
-        "modo": "mental",
-        "que": "truco"
+        "modo": "cambia",
+        "op": 100,
+        "max": 899,
+        "ini": 427
        }
       },
       "ejercicio": {
        "motor": "primeros_x",
        "p": {
-        "modo": "mental",
-        "que": "truco"
+        "modo": "cambia",
+        "op": 10,
+        "max": 989
        }
       }
      },
@@ -840,45 +918,42 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "DOBLES",
-        "texto": "LOS <b>DOBLES</b> QUE YA SABÉS SIRVEN CON CENTENAS: 4 + 4 = 8, ENTONCES 400 + 400 = 800."
+        "texto": "EL DOBLE DE UN NÚMERO ES SUMARLO CON ÉL MISMO; CON LOS DOBLES CHICOS SACAMOS LOS GRANDES."
        },
        {
         "tipo": "lista",
         "items": [
-         "300 + 300 = 600.",
-         "ELEGÍ EL TRUCO QUE TE SIRVA."
+         "4 + 4 = 8.",
+         "40 + 40 = 80 Y 400 + 400 = 800.",
+         "EL DOBLE DE 35 ES 70."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
-       "p": {
-        "modo": "mental",
-        "que": "chica",
-        "esc": 100
-       }
+       "motor": "dobles",
+       "p": {}
       },
       "ejercicio": {
-       "motor": "primeros_x",
-       "p": {
-        "modo": "mental",
-        "que": "chica",
-        "esc": 100
-       }
+       "motor": "dobles_x",
+       "p": {}
       }
      }
     ],
     "recuerda": [
      {
-      "concepto": "SUMAR 10 O 100",
-      "definicion": "CAMBIA SOLO UNA CIFRA DEL NÚMERO.",
-      "ejemplo": "365 + 10 = 375"
+      "concepto": "SUMAR 10",
+      "definicion": "CAMBIA SOLO LA CIFRA DE LAS DECENAS.",
+      "ejemplo": "427 + 10 = 437."
      },
      {
-      "concepto": "DOBLES",
-      "definicion": "USAMOS LOS DOBLES CHICOS PARA LAS CENTENAS.",
-      "ejemplo": "400 + 400 = 800"
+      "concepto": "SUMAR 100",
+      "definicion": "CAMBIA SOLO LA CIFRA DE LAS CENTENAS.",
+      "ejemplo": "427 + 100 = 527."
+     },
+     {
+      "concepto": "EL DOBLE",
+      "definicion": "ES SUMAR UN NÚMERO CON ÉL MISMO.",
+      "ejemplo": "EL DOBLE DE 150 ES 300."
      }
     ]
    }
@@ -886,6 +961,413 @@
  },
  "act": {
   "1": [
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA CUENTA CON SU RESULTADO.",
+    "o": {
+     "izquierda": [
+      "200 + 600",
+      "20 + 60",
+      "2 + 6"
+     ],
+     "derecha": [
+      "800",
+      "80",
+      "8"
+     ]
+    },
+    "r": {
+     "pares": {
+      "200 + 600": "800",
+      "20 + 60": "80",
+      "2 + 6": "8"
+     }
+    },
+    "e": "LA MISMA CUENTA CHICA: 2 + 6 = 8.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] COMPLETÁ: 4 + 3 = 7 → 40 + 30 = ___ → 400 + 300 = ___",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "70"
+      ],
+      [
+       "700"
+      ]
+     ]
+    },
+    "e": "AGREGAMOS LOS CEROS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿DA 900 O DA 90?",
+    "o": {
+     "elementos": [
+      "400 + 500",
+      "600 + 300",
+      "700 + 200",
+      "40 + 50",
+      "60 + 30",
+      "70 + 20"
+     ],
+     "categorias": [
+      "900",
+      "90"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "400 + 500": "900",
+      "600 + 300": "900",
+      "700 + 200": "900",
+      "40 + 50": "90",
+      "60 + 30": "90",
+      "70 + 20": "90"
+     }
+    },
+    "e": "CIENES DAN CIENES; DIECES DAN DIECES.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI HIZO SUMAS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "200 + 600 = 800",
+      "300 + 500 = 80",
+      "50 + 40 = 90"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "300 + 500 = 800.",
+    "n": "error"
+   }
+  ],
+  "2": [
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA NÚMERO CON SU PAREJA DEL 100.",
+    "o": {
+     "izquierda": [
+      "60",
+      "90",
+      "30"
+     ],
+     "derecha": [
+      "40",
+      "10",
+      "70"
+     ]
+    },
+    "r": {
+     "pares": {
+      "60": "40",
+      "90": "10",
+      "30": "70"
+     }
+    },
+    "e": "JUNTOS FORMAN 100.",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "[[problema]] ¿CUÁNTO LE FALTA A 25 PARA LLEGAR A 100?",
+    "o": {},
+    "r": {
+     "acepta": [
+      75
+     ]
+    },
+    "e": "25 → 30 (+5) → 100 (+70): 75.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿QUIÉN TIENE RAZÓN? A 70, ¿CUÁNTO LE FALTA PARA 100?",
+    "o": [
+     "SOFI: 30",
+     "TOMI: 3"
+    ],
+    "r": {
+     "correcta": "SOFI: 30"
+    },
+    "e": "FALTAN 3 PAQUETES DE 10: 30.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI BUSCÓ LO QUE FALTA PARA 100. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "A 80 LE FALTAN 20",
+      "A 70 LE FALTAN 3",
+      "A 50 LE FALTAN 50"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "A 70 LE FALTAN 30.",
+    "n": "error"
+   }
+  ],
+  "3": [
+   {
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ LOS PASOS PARA SUMAR 245 + 32.",
+    "o": [
+     "JUNTO: 200 + 70 + 7 = 277.",
+     "CENTENAS: QUEDA 200.",
+     "DECENAS: 40 + 30 = 70.",
+     "UNIDADES: 5 + 2 = 7."
+    ],
+    "r": {
+     "orden": [
+      "CENTENAS: QUEDA 200.",
+      "DECENAS: 40 + 30 = 70.",
+      "UNIDADES: 5 + 2 = 7.",
+      "JUNTO: 200 + 70 + 7 = 277."
+     ]
+    },
+    "e": "PARTE POR PARTE Y AL FINAL SE JUNTA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "[[problema]] ¿CUÁNTO ES 123 + 45?",
+    "o": {},
+    "r": {
+     "acepta": [
+      168
+     ]
+    },
+    "e": "100 + 60 + 8 = 168.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] UNÍ CADA SUMA CON SU RESULTADO.",
+    "o": {
+     "izquierda": [
+      "310 + 26",
+      "421 + 35",
+      "506 + 72"
+     ],
+     "derecha": [
+      "336",
+      "456",
+      "578"
+     ]
+    },
+    "r": {
+     "pares": {
+      "310 + 26": "336",
+      "421 + 35": "456",
+      "506 + 72": "578"
+     }
+    },
+    "e": "SUMÁ CADA COLUMNA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] SOFI SUMÓ DESARMANDO. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "123 + 45 = 168",
+      "452 + 34 = 792",
+      "310 + 26 = 336"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "452 + 34 = 486: EL 3 SON DECENAS.",
+    "n": "error"
+   }
+  ],
+  "4": [
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA NÚMERO CON SU DOBLE.",
+    "o": {
+     "izquierda": [
+      "40",
+      "250",
+      "35"
+     ],
+     "derecha": [
+      "80",
+      "500",
+      "70"
+     ]
+    },
+    "r": {
+     "pares": {
+      "40": "80",
+      "250": "500",
+      "35": "70"
+     }
+    },
+    "e": "EL DOBLE ES SUMARLO CON ÉL MISMO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿QUÉ TRUCO USÁS?",
+    "o": {
+     "elementos": [
+      "365 + 10",
+      "427 + 10",
+      "518 + 100",
+      "254 + 100",
+      "200 + 200",
+      "35 + 35"
+     ],
+     "categorias": [
+      "SUMAR 10",
+      "SUMAR 100",
+      "DOBLE"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "365 + 10": "SUMAR 10",
+      "427 + 10": "SUMAR 10",
+      "518 + 100": "SUMAR 100",
+      "254 + 100": "SUMAR 100",
+      "200 + 200": "DOBLE",
+      "35 + 35": "DOBLE"
+     }
+    },
+    "e": "MIRÁ QUÉ SE SUMA.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿CUÁNTO ES 518 + 100?",
+    "o": [
+     "618",
+     "528"
+    ],
+    "r": {
+     "correcta": "618"
+    },
+    "e": "SUMAR 100 CAMBIA LAS CENTENAS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LUCAS USÓ TRUCOS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "365 + 10 = 375",
+      "518 + 100 = 528",
+      "400 + 400 = 800"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "518 + 100 = 618.",
+    "n": "error"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] ¿CUÁNTO ES 700 + 200?",
+    "o": [
+     "900",
+     "90",
+     "720"
+    ],
+    "r": {
+     "correcta": "900"
+    },
+    "e": "7 + 2 = 9 CAJAS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:0,3,v,5;4,0,h,6;3,5,v,4;0,1,v,6]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) SUMAR UN NÚMERO CON ÉL MISMO ___ 2) DOS NÚMEROS QUE JUNTOS FORMAN 100 ___ 3) GUARDA 100 ___ 4) CÁLCULO QUE HACEMOS EN LA CABEZA ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "DOBLE",
+       "doble"
+      ],
+      [
+       "PAREJA",
+       "pareja"
+      ],
+      [
+       "CAJA",
+       "caja"
+      ],
+      [
+       "MENTAL",
+       "mental"
+      ]
+     ]
+    },
+    "e": "DOBLE, PAREJA, CAJA Y MENTAL.",
+    "n": "recordar"
+   },
+   {
+    "t": "short_answer",
+    "p": "[[armar:DOBLE:🪞]] SUMAR UN NÚMERO CON ÉL MISMO ES HACER EL… ARMÁ LA PALABRA.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "DOBLE",
+      "doble",
+      "Doble",
+      "EL DOBLE",
+      "el doble",
+      "El doble"
+     ]
+    },
+    "e": "EL DOBLE: 30 + 30 = 60.",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "¿CUÁNTO ES 214 + 53?",
+    "o": {},
+    "r": {
+     "acepta": [
+      267
+     ]
+    },
+    "e": "200; 10 + 50 = 60; 4 + 3 = 7: 267.",
+    "n": "aplicar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
    {
     "t": "numeric",
     "p": "¿CUÁNTO ES 300 + 400?",
@@ -895,326 +1377,7 @@
       700
      ]
     },
-    "e": "3 + 4 = 7: SON 7 CAJAS.",
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "SI 5 + 2 = 7, ¿CUÁNTO ES 50 + 20?",
-    "o": [
-     "70",
-     "7",
-     "700"
-    ],
-    "r": {
-     "correcta": "70"
-    },
-    "e": "SON 7 PAQUETES DE 10.",
-    "n": "analizar"
-   },
-   {
-    "t": "matching",
-    "p": "UNÍ CADA SUMA CON SU RESULTADO.",
-    "o": {
-     "izquierda": [
-      "200 + 300",
-      "20 + 30",
-      "2 + 3"
-     ],
-     "derecha": [
-      "50",
-      "5",
-      "500"
-     ]
-    },
-    "r": {
-     "pares": {
-      "200 + 300": "500",
-      "20 + 30": "50",
-      "2 + 3": "5"
-     }
-    },
-    "e": "LA MISMA CUENTA CHICA: 500, 50 Y 5.",
-    "n": "analizar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "LEO HIZO 60 + 30 Y LE DIO 9. ¿CUÁNTO DA DE VERDAD?",
-    "o": [
-     "90",
-     "9",
-     "900"
-    ],
-    "r": {
-     "correcta": "90"
-    },
-    "e": "SON 9 PAQUETES DE 10.",
-    "n": "error"
-   }
-  ],
-  "2": [
-   {
-    "t": "fill_blank",
-    "p": "COMPLETÁ: 70 + ___ = 100",
-    "o": {},
-    "r": {
-     "huecos": [
-      [
-       "30"
-      ]
-     ]
-    },
-    "e": "7 + 3 = 10.",
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "¿QUÉ PAREJA SUMA 100?",
-    "o": [
-     "60 + 40",
-     "60 + 30",
-     "50 + 40"
-    ],
-    "r": {
-     "correcta": "60 + 40"
-    },
-    "e": "6 + 4 = 10.",
-    "n": "aplicar"
-   },
-   {
-    "t": "matching",
-    "p": "UNÍ CADA NÚMERO CON LO QUE LE FALTA PARA 100.",
-    "o": {
-     "izquierda": [
-      "20",
-      "50",
-      "90"
-     ],
-     "derecha": [
-      "50",
-      "10",
-      "80"
-     ]
-    },
-    "r": {
-     "pares": {
-      "20": "80",
-      "50": "50",
-      "90": "10"
-     }
-    },
-    "e": "20 + 80, 50 + 50 Y 90 + 10.",
-    "n": "aplicar"
-   },
-   {
-    "t": "numeric",
-    "p": "[[problema]] UN ÁLBUM TIENE 100 FIGURITAS Y YA PEGASTE 60. ¿CUÁNTAS TE FALTAN?",
-    "o": {},
-    "r": {
-     "acepta": [
-      40
-     ]
-    },
-    "e": "DE 60 A 100: 4 SALTOS DE 10.",
-    "n": "analizar",
-    "neutro": {
-     "p": "UN ÁLBUM TIENE 100 ESTAMPAS Y YA PEGASTE 60. ¿CUÁNTAS TE FALTAN?"
-    }
-   }
-  ],
-  "3": [
-   {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES 234 + 52?",
-    "o": {},
-    "r": {
-     "acepta": [
-      286
-     ]
-    },
-    "e": "200; 30 + 50 = 80; 4 + 2 = 6.",
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "PARA SUMAR 245 + 32, ¿QUÉ JUNTAMOS CON EL 40?",
-    "o": [
-     "EL 30",
-     "EL 2",
-     "EL 200"
-    ],
-    "r": {
-     "correcta": "EL 30"
-    },
-    "e": "PAQUETES CON PAQUETES.",
-    "n": "analizar"
-   },
-   {
-    "t": "fill_blank",
-    "p": "COMPLETÁ: 123 + 45 = 100 + 60 + ___ = ___",
-    "o": {},
-    "r": {
-     "huecos": [
-      [
-       "8"
-      ],
-      [
-       "168"
-      ]
-     ]
-    },
-    "e": "20 + 40 = 60 Y 3 + 5 = 8.",
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "SOFI HIZO 452 + 34 Y LE DIO 792. ¿CUÁNTO DA?",
-    "o": [
-     "486",
-     "792",
-     "456"
-    ],
-    "r": {
-     "correcta": "486"
-    },
-    "e": "EL 3 ES DE DECENAS, NO DE CENTENAS.",
-    "n": "error"
-   }
-  ],
-  "4": [
-   {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES 472 + 100?",
-    "o": {},
-    "r": {
-     "acepta": [
-      572
-     ]
-    },
-    "e": "CAMBIAN LAS CENTENAS.",
-    "n": "aplicar"
-   },
-   {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES 300 + 300?",
-    "o": {},
-    "r": {
-     "acepta": [
-      600
-     ]
-    },
-    "e": "EL DOBLE DE 300.",
-    "n": "aplicar"
-   },
-   {
-    "t": "classify",
-    "p": "¿QUÉ TRUCO CONVIENE?",
-    "o": {
-     "elementos": [
-      "365 + 10",
-      "400 + 400",
-      "250 + 100",
-      "200 + 200"
-     ],
-     "categorias": [
-      "SUMAR 10 O 100",
-      "USAR UN DOBLE"
-     ]
-    },
-    "r": {
-     "categorias": {
-      "365 + 10": "SUMAR 10 O 100",
-      "400 + 400": "USAR UN DOBLE",
-      "250 + 100": "SUMAR 10 O 100",
-      "200 + 200": "USAR UN DOBLE"
-     }
-    },
-    "e": "SI SUMÁS 10 O 100 CAMBIA UNA CIFRA; SI SON IGUALES, ES UN DOBLE.",
-    "n": "analizar"
-   },
-   {
-    "t": "fill_blank",
-    "p": "COMPLETÁ: 75 + 25 = ___",
-    "o": {},
-    "r": {
-     "huecos": [
-      [
-       "100"
-      ]
-     ]
-    },
-    "e": "7 + 2 = 9 PAQUETES Y 5 + 5 = 10: 100.",
-    "n": "aplicar"
-   }
-  ],
-  "5": [
-   {
-    "t": "numeric",
-    "p": "RELÁMPAGO. 200 + 500 = ___",
-    "o": {},
-    "r": {
-     "acepta": [
-      700
-     ]
-    },
-    "e": "2 + 5 = 7.",
-    "tiempo": 30,
-    "n": "aplicar"
-   },
-   {
-    "t": "numeric",
-    "p": "RELÁMPAGO. 80 + ___ = 100",
-    "o": {},
-    "r": {
-     "acepta": [
-      20
-     ]
-    },
-    "e": "8 + 2 = 10.",
-    "tiempo": 30,
-    "n": "aplicar"
-   },
-   {
-    "t": "numeric",
-    "p": "RELÁMPAGO. 125 + 10 = ___",
-    "o": {},
-    "r": {
-     "acepta": [
-      135
-     ]
-    },
-    "e": "CAMBIAN LAS DECENAS.",
-    "tiempo": 30,
-    "n": "aplicar"
-   },
-   {
-    "t": "numeric",
-    "p": "RELÁMPAGO. 50 + 50 = ___",
-    "o": {},
-    "r": {
-     "acepta": [
-      100
-     ]
-    },
-    "e": "DOBLE DE 50.",
-    "tiempo": 40,
-    "n": "recordar"
-   }
-  ]
- },
- "examen": [
-  [
-   1,
-   {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES 600 + 300?",
-    "o": {},
-    "r": {
-     "acepta": [
-      900
-     ]
-    },
-    "e": "6 + 3 = 9.",
+    "e": "3 + 4 = 7 CAJAS.",
     "n": "aplicar"
    }
   ],
@@ -1222,14 +1385,14 @@
    1,
    {
     "t": "numeric",
-    "p": "¿CUÁNTO ES 30 + 50?",
+    "p": "¿CUÁNTO ES 20 + 50?",
     "o": {},
     "r": {
      "acepta": [
-      80
+      70
      ]
     },
-    "e": "3 + 5 = 8.",
+    "e": "2 + 5 = 7 PAQUETES.",
     "n": "aplicar"
    }
   ],
@@ -1237,16 +1400,16 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "TOMI DICE: 200 + 300 = 50. ¿CUÁNTO ES?",
+    "p": "TOMI DICE QUE 500 + 300 = 80. ¿CUÁNTO DA?",
     "o": [
-     "500",
-     "50",
-     "5.000"
+     "800",
+     "80",
+     "530"
     ],
     "r": {
-     "correcta": "500"
+     "correcta": "800"
     },
-    "e": "SON 5 CAJAS DE 100.",
+    "e": "SON 8 CAJAS DE 100.",
     "n": "error"
    }
   ],
@@ -1254,7 +1417,7 @@
    2,
    {
     "t": "numeric",
-    "p": "40 + ___ = 100",
+    "p": "¿CUÁNTO LE FALTA A 40 PARA LLEGAR A 100?",
     "o": {},
     "r": {
      "acepta": [
@@ -1269,33 +1432,31 @@
    2,
    {
     "t": "multiple_choice",
-    "p": "¿CUÁNTO LE FALTA A 85 PARA 100?",
+    "p": "¿CUÁL ES LA PAREJA DEL 100 DEL 90?",
     "o": [
-     "15",
-     "25",
-     "5"
+     "10",
+     "1",
+     "90"
     ],
     "r": {
-     "correcta": "15"
+     "correcta": "10"
     },
-    "e": "85 + 15 = 100.",
-    "n": "analizar"
+    "e": "90 + 10 = 100.",
+    "n": "recordar"
    }
   ],
   [
    2,
    {
-    "t": "multiple_choice",
-    "p": "¿CUÁL NO SUMA 100?",
-    "o": [
-     "70 + 20",
-     "70 + 30",
-     "90 + 10"
-    ],
+    "t": "numeric",
+    "p": "¿CUÁNTO LE FALTA A 45 PARA LLEGAR A 100?",
+    "o": {},
     "r": {
-     "correcta": "70 + 20"
+     "acepta": [
+      55
+     ]
     },
-    "e": "70 + 20 = 90.",
+    "e": "45 → 50 (+5) → 100 (+50): 55.",
     "n": "analizar"
    }
   ],
@@ -1303,29 +1464,14 @@
    3,
    {
     "t": "numeric",
-    "p": "¿CUÁNTO ES 143 + 25?",
+    "p": "¿CUÁNTO ES 321 + 46?",
     "o": {},
     "r": {
      "acepta": [
-      168
+      367
      ]
     },
-    "e": "100; 40 + 20 = 60; 3 + 5 = 8.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES 512 + 47?",
-    "o": {},
-    "r": {
-     "acepta": [
-      559
-     ]
-    },
-    "e": "500; 10 + 40 = 50; 2 + 7 = 9.",
+    "e": "300; 20 + 40 = 60; 1 + 6 = 7.",
     "n": "aplicar"
    }
   ],
@@ -1333,64 +1479,113 @@
    3,
    {
     "t": "multiple_choice",
-    "p": "¿CÓMO SE DESARMA 245 PARA SUMAR?",
+    "p": "SOFI HIZO 452 + 34 Y LE DIO 792. ¿CUÁNTO DA?",
     "o": [
-     "200 + 40 + 5",
-     "2 + 4 + 5",
-     "24 + 5"
+     "486",
+     "792",
+     "456"
     ],
     "r": {
-     "correcta": "200 + 40 + 5"
+     "correcta": "486"
     },
-    "e": "CAJAS, PAQUETES Y SUELTOS.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES 386 + 10?",
-    "o": {},
-    "r": {
-     "acepta": [
-      396
-     ]
-    },
-    "e": "CAMBIAN LAS DECENAS.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES EL DOBLE DE 200?",
-    "o": {},
-    "r": {
-     "acepta": [
-      400
-     ]
-    },
-    "e": "200 + 200 = 400.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "multiple_choice",
-    "p": "SOFI DICE: 365 + 10 = 465. ¿CUÁNTO ES?",
-    "o": [
-     "375",
-     "465",
-     "366"
-    ],
-    "r": {
-     "correcta": "375"
-    },
-    "e": "MÁS 10 CAMBIA LAS DECENAS.",
+    "e": "EL 3 DE 34 SON DECENAS.",
     "n": "error"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ: 213 + 24 → 200 + ___ + 7 = ___",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "30"
+      ],
+      [
+       "237"
+      ]
+     ]
+    },
+    "e": "10 + 20 = 30 Y 3 + 4 = 7.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "numeric",
+    "p": "¿CUÁNTO ES 254 + 10?",
+    "o": {},
+    "r": {
+     "acepta": [
+      264
+     ]
+    },
+    "e": "CAMBIA LA CIFRA DE LAS DECENAS.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "numeric",
+    "p": "¿CUÁNTO ES EL DOBLE DE 250?",
+    "o": {},
+    "r": {
+     "acepta": [
+      500
+     ]
+    },
+    "e": "250 + 250 = 500.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "classify",
+    "p": "¿QUÉ TRUCO USÁS?",
+    "o": {
+     "elementos": [
+      "60 + 40",
+      "75 + 25",
+      "300 + 300",
+      "400 + 400"
+     ],
+     "categorias": [
+      "PAREJA DEL 100",
+      "DOBLE"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "60 + 40": "PAREJA DEL 100",
+      "75 + 25": "PAREJA DEL 100",
+      "300 + 300": "DOBLE",
+      "400 + 400": "DOBLE"
+     }
+    },
+    "e": "PAREJAS: JUNTAS FORMAN 100. DOBLES: EL MISMO NÚMERO DOS VECES.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "¿CUÁNTO ES 518 + 100?",
+    "o": [
+     "618",
+     "528",
+     "519"
+    ],
+    "r": {
+     "correcta": "618"
+    },
+    "e": "CAMBIA LA CIFRA DE LAS CENTENAS.",
+    "n": "aplicar"
    }
   ]
  ]

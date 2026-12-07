@@ -3116,7 +3116,8 @@
       }
       if (md === 'mental') {
         var qm = p.que || 'chica', esc = p.esc || 100, Mm = p1Ment(qm, p.op, v.a, v.b, esc), cu = Mm.a + ' ' + Mm.sg + ' ' + Mm.b;
-        P.push({ vis: p1Big(cu + ' = ?'), txt: 'LO HACEMOS <b>EN LA CABEZA</b>, SIN CUENTA ESCRITA.' });
+        var f100 = qm === 'falta100' && p.op !== 'resta';
+        P.push({ vis: p1Big(f100 ? Mm.a + ' + ? = 100' : cu + ' = ?'), txt: f100 ? '¿CUÁNTO LE <b>FALTA</b> AL ' + Mm.a + ' PARA LLEGAR A 100? LO HACEMOS EN LA CABEZA.' : 'LO HACEMOS <b>EN LA CABEZA</b>, SIN CUENTA ESCRITA.' });
         if (qm === 'chica') {
           P.push({ vis: p1Big(Mm.ca + ' ' + Mm.sg + ' ' + Mm.cb + ' = ' + (Mm.r / esc)), txt: 'PENSAMOS LA <b>CUENTA CHICA</b>: ' + Mm.ca + ' ' + Mm.sg + ' ' + Mm.cb + ' = ' + (Mm.r / esc) + '.' });
           P.push({ vis: p1Big(cu + ' = ' + Mm.r), txt: 'SON ' + (Mm.r / esc) + ' ' + (esc === 100 ? 'CAJAS DE 100' : 'PAQUETES DE 10') + ': <b>' + Mm.r + '</b>.' });
@@ -3124,7 +3125,7 @@
         }
         if (qm === 'falta100') { var base = p.op === 'resta' ? Mm.b : Mm.a, Lf = []; for (i = base; i <= 100; i += 10) Lf.push(i);
           P.push({ vis: '<div class="lb-p1-tren">' + Lf.map(function (x, k) { return '<span class="lb-p1-vag' + (k ? ' sig' : ' on') + '">' + x + '</span>'; }).join('') + '</div>', txt: 'CONTAMOS DE 10 EN 10 DESDE EL <b>' + base + '</b> HASTA EL 100.' });
-          P.push({ vis: p1Big(cu + ' = ' + Mm.r), txt: 'SON ' + (Lf.length - 1) + ' SALTOS DE 10: <b>' + Mm.r + '</b>. ' + (Mm.r / 10) + ' + ' + (base / 10) + ' = 10.' });
+          P.push({ vis: p1Big(f100 ? cu + ' = 100' : cu + ' = ' + Mm.r), txt: 'SON ' + (Lf.length - 1) + ' SALTOS DE 10: ' + (f100 ? 'LE FALTAN ' : '') + '<b>' + Mm.r + '</b>. ' + (Mm.r / 10) + ' + ' + (base / 10) + ' = 10.' });
           return P; }
         if (qm === 'desarmar') {
           var NP = ['CENTENAS', 'DECENAS', 'UNIDADES'], acc = [];
@@ -3501,7 +3502,7 @@
       else if (qm === 'desarmar') M2 = p1Ment(qm, p.op, R(110, 489), R(11, 59));
       else if (qm === 'truco') { a = R(110, 889); b = pick([10, 100]); M2 = { a: a, b: b, sg: p.op === 'resta' ? '−' : '+', r: p.op === 'resta' ? a - b : a + b }; }
       else M2 = p1Ment('chica', p.op, R(1, 9), R(1, 9), p.esc || pick([10, 100]));
-      return { cons: '¿CUÁNTO ES <b>' + M2.a + ' ' + M2.sg + ' ' + M2.b + '</b>? HACELO EN LA CABEZA.', campos: [{ v: M2.r }], ayuda: qm === 'chica' ? 'PENSÁ LA CUENTA CHICA SIN LOS CEROS.' : qm === 'falta100' ? 'CONTÁ DE 10 EN 10 HASTA EL 100.' : qm === 'desarmar' ? 'HACÉ CENTENAS, DECENAS Y UNIDADES POR SEPARADO.' : 'CAMBIA UNA SOLA CIFRA.', bien: '¡MUY BIEN! ' + M2.a + ' ' + M2.sg + ' ' + M2.b + ' = ' + M2.r + '.' }; });
+      return { cons: qm === 'falta100' && p.op !== 'resta' ? '¿CUÁNTO LE FALTA A <b>' + M2.a + '</b> PARA LLEGAR A <b>100</b>? HACELO EN LA CABEZA.' : '¿CUÁNTO ES <b>' + M2.a + ' ' + M2.sg + ' ' + M2.b + '</b>? HACELO EN LA CABEZA.', campos: [{ v: M2.r }], ayuda: qm === 'chica' ? 'PENSÁ LA CUENTA CHICA SIN LOS CEROS.' : qm === 'falta100' ? 'CONTÁ DE 10 EN 10 HASTA EL 100.' : qm === 'desarmar' ? 'HACÉ CENTENAS, DECENAS Y UNIDADES POR SEPARADO.' : 'CAMBIA UNA SOLA CIFRA.', bien: qm === 'falta100' && p.op !== 'resta' ? '¡MUY BIEN! ' + M2.a + ' + ' + M2.r + ' = 100.' : '¡MUY BIEN! ' + M2.a + ' ' + M2.sg + ' ' + M2.b + ' = ' + M2.r + '.' }; });
     if (md === 'columna') { var rsC = p.op === 'resta', qq = p.que || 'cuenta';
       var C4 = p.cifras === 4, gen = function () { var a, b, ok = false, t = 0; while (!ok && t++ < 300) { a = C4 ? R(1200, 8999) : R(120, 899); b = C4 ? R(110, rsC ? a - 1 : 9999 - a) : R(11, rsC ? a - 1 : 999 - a); var A = String(a).padStart(4, '0'), B = String(b).padStart(4, '0'), lleva = rsC ? (+A[3] < +B[3] || +A[2] < +B[2] || +A[1] < +B[1]) : (+A[3] + +B[3] > 9 || +A[2] + +B[2] > 9 || +A[1] + +B[1] > 9); ok = b > 10 && (p.lleva ? lleva : !lleva) && (rsC || a + b < (C4 ? 10000 : 1000)) && (!C4 || b >= 1000 || Math.random() < 0.3); } return [a, b]; };
       if (qq === 'estimar') return p1Elegir(el, api, function () { var ab = gen(), r = rsC ? ab[0] - ab[1] : ab[0] + ab[1], ul = C4 ? 1000 : 100, cerca = Math.round(r / ul) * ul, ops = [cerca, cerca + 2 * ul, Math.max(ul, cerca - 3 * ul)];

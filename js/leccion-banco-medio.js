@@ -1434,6 +1434,74 @@
       return { cons: 'TENÉS <b>$' + t + '</b>. ¿TE ALCANZA PARA LAS DOS COSAS?', html: ticketD(a, b), ops: ['SÍ, ALCANZA', 'NO ALCANZA'], ok: r <= t ? 'SÍ, ALCANZA' : 'NO ALCANZA', ayuda: 'SUMÁ LOS DOS PRECIOS: PRIMERO LAS CENTENAS Y DESPUÉS LO QUE QUEDA.', bien: '¡MUY BIEN! CUESTAN $' + r + (r <= t ? ' Y TENÉS $' + t + '.' : ': ES MÁS QUE $' + t + '.') }; });
   } };
 
+  // ============ CÁLCULO MENTAL DE SUMAS (Matemática 2, misión 7): cajas, parejas del 100, saltos, columnas y dobles ============
+  function piezas(n, esc, cls) { var h = ''; for (var i = 0; i < n; i++) h += '<span class="md-pz ' + (esc === 100 ? 'c' : 'd') + ' ' + (cls || '') + '">' + esc + '</span>'; return h; }
+  M.cajas_suma = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var esc = p.esc || 100, L = p.cuentas || (esc === 100 ? [[2, 5], [6, 3], [1, 7], [4, 2]] : [[5, 2], [3, 6], [2, 4]]), nom = esc === 100 ? 'CAJAS' : 'PAQUETES';
+    escena(el, sel('c', 'Cuenta', L.map(function (x, i) { return [i, x[0] * esc + ' + ' + x[1] * esc]; }), 0), function (o) { var c = L[+(o.c || 0)] || L[0], a = c[0], b = c[1];
+      return [{ vis: card('<b>' + a * esc + ' + ' + b * esc + ' = ?</b>'), txt: 'VAMOS A SUMAR <b>' + a * esc + ' + ' + b * esc + '</b> SIN CUENTA ESCRITA.' },
+        { vis: '<div class="md-pzs">' + piezas(a, esc) + '</div>', txt: a * esc + ' SON <b>' + a + ' ' + nom + '</b> DE ' + esc + '.' },
+        { vis: '<div class="md-pzs">' + piezas(a, esc) + '<em>+</em>' + piezas(b, esc, 'n') + '</div>', txt: 'LLEGAN <b>' + b + ' ' + nom + '</b> MÁS: ' + b * esc + '.' },
+        { vis: '<div class="md-pzs">' + piezas(a, esc) + '<em>+</em>' + piezas(b, esc, 'n') + '</div>' + card(a + ' + ' + b + ' = ' + (a + b)), txt: 'PENSAMOS LA CUENTA CHICA: <b>' + a + ' + ' + b + ' = ' + (a + b) + '</b> ' + nom + '.' },
+        { vis: '<div class="md-pzs">' + piezas(a + b, esc) + '</div>' + card('<b>' + a * esc + ' + ' + b * esc + ' = ' + (a + b) * esc + '</b>'), txt: 'SON ' + (a + b) + ' ' + nom + ' DE ' + esc + ': <b>' + (a + b) * esc + '</b>.' }]; });
+  } };
+  M.cajas_suma_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    respuesta(el, api, function () { var esc = p.esc || pick([10, 100]), a = R(1, 6), b = R(1, 9 - a);
+      return { cons: '¿CUÁNTO ES <b>' + a * esc + ' + ' + b * esc + '</b>?', html: '<div class="md-pzs">' + piezas(a, esc) + '<em>+</em>' + piezas(b, esc, 'n') + '</div>', campos: [{ v: (a + b) * esc }], ayuda: 'CONTÁ ' + (esc === 100 ? 'CAJAS' : 'PAQUETES') + ': ' + a + ' + ' + b + ' = ' + (a + b) + '.', bien: '¡MUY BIEN! ' + (a + b) + ' ' + (esc === 100 ? 'CAJAS' : 'PAQUETES') + ': ' + (a + b) * esc + '.' }; });
+  } };
+
+  function tira100(a, falta) { var h = '<div class="md-tira">'; for (var i = 0; i < 10; i++) h += '<span class="' + (i < a / 10 ? 'a' : falta ? 'f' : '') + '">' + (i < a / 10 ? '' : falta ? '10' : '') + '</span>'; return h + '</div>'; }
+  M.pareja100 = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var L = p.nums || [20, 50, 10];
+    escena(el, sel('n', 'Número', L.map(function (x) { return [x, String(x)]; }), L[0]), function (o) { var a = +(o.n || L[0]), f = 100 - a;
+      return [{ vis: tira100(a) + card('<b>' + a + ' + ? = 100</b>'), txt: 'LA TIRA TIENE 10 PAQUETES DE 10. PINTAMOS <b>' + a + '</b>.' },
+        { vis: tira100(a) + card(a / 10 + ' + ? = 10'), txt: 'PENSAMOS LA PAREJA DEL 10: <b>' + a / 10 + ' + ' + f / 10 + ' = 10</b>.' },
+        { vis: tira100(a, true), txt: 'FALTAN <b>' + f / 10 + ' PAQUETES</b> DE 10.' },
+        { vis: tira100(a, true) + card('<b>' + a + ' + ' + f + ' = 100</b>'), txt: 'A ' + a + ' LE FALTAN <b>' + f + '</b> PARA LLEGAR A 100.' }]; });
+  } };
+  M.pareja100_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    elegir(el, api, function () { var a = 10 * R(1, 9), f = 100 - a, ops = [f, a, f === 10 ? 20 : f - 10, f + 10 > 90 ? 5 : f + 10].map(String).filter(function (x, i, A) { return A.indexOf(x) === i; }).slice(0, 3);
+      return { cons: '¿QUÉ NÚMERO FORMA PAREJA CON <b>' + a + '</b> PARA LLEGAR A 100?', html: tira100(a), ops: mezclar(ops), ok: String(f), ayuda: 'PENSÁ LA PAREJA DEL 10: ' + a / 10 + ' + ? = 10.', bien: '¡MUY BIEN! ' + a + ' + ' + f + ' = 100.' }; });
+  } };
+
+  function faltaD(a, h) { var nx = Math.ceil(a / 10) * 10, pts = nx === a ? [a, 100] : [a, nx, 100], W = 560, sx = function (v) { return 40 + (v - a) / (100 - a) * (W - 80); }, s = '<svg viewBox="0 0 ' + W + ' 120" class="md-svg"><line x1="25" y1="90" x2="' + (W - 25) + '" y2="90" stroke="#37474F" stroke-width="3"/>';
+    pts.forEach(function (v, i) { s += '<line x1="' + sx(v) + '" y1="82" x2="' + sx(v) + '" y2="98" stroke="#37474F" stroke-width="3"/><text x="' + sx(v) + '" y="116" text-anchor="middle" font-size="16" font-weight="900" fill="' + (i === 0 ? '#C62828' : v === 100 ? '#087E83' : '#37474F') + '">' + v + '</text>'; if (i > 0 && i <= h) { var m = (sx(pts[i - 1]) + sx(v)) / 2; s += '<path d="M' + sx(pts[i - 1]) + ' 82 Q' + m + ' 26 ' + sx(v) + ' 82" fill="none" stroke="#FB8C00" stroke-width="3"/><text x="' + m + '" y="42" text-anchor="middle" font-size="15" font-weight="900" fill="#E65100">+' + (v - pts[i - 1]) + '</text>'; } });
+    return { svg: s + '</svg>', pts: pts }; }
+  M.falta_recta = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var L = p.nums || [35, 62, 48, 74];
+    escena(el, sel('n', 'Desde', L.map(function (x) { return [x, String(x)]; }), L[0]), function (o) { var a = +(o.n || L[0]), D = faltaD(a, 0), P = [{ vis: D.svg, txt: '¿CUÁNTO LE FALTA AL <b>' + a + '</b> PARA LLEGAR A 100?' }];
+      for (var i = 1; i < D.pts.length; i++) P.push({ vis: faltaD(a, i).svg, txt: (D.pts[i] === 100 ? 'DESDE ' + D.pts[i - 1] + ' SALTAMOS HASTA EL 100: <b>+' : 'PRIMERO SALTAMOS AL REDONDO: <b>+') + (D.pts[i] - D.pts[i - 1]) + '</b>.' });
+      var J = D.pts.slice(1).map(function (v, i) { return v - D.pts[i]; });
+      P.push({ vis: faltaD(a, 9).svg + card((J.length > 1 ? J.join(' + ') + ' = ' : '') + '<b>LE FALTAN ' + (100 - a) + '</b>'), txt: 'JUNTAMOS LOS SALTOS: ' + a + ' + ' + (100 - a) + ' = 100.' });
+      return P; });
+  } };
+
+  function cduSuma(a, b, k) { var A = String(a).padStart(3, ' '), B = String(b).padStart(3, ' '), r = a + b, Rr = String(r).padStart(3, ' '), col = ['C', 'D', 'U'];
+    var h = '<table class="md-cdus"><tr>' + col.map(function (c, i) { return '<th class="' + (k === i ? 'on' : '') + '">' + c + '</th>'; }).join('') + '<th></th></tr>';
+    h += '<tr>' + A.split('').map(function (d, i) { return '<td class="' + (k === i ? 'on' : '') + '">' + d + '</td>'; }).join('') + '<td></td></tr>';
+    h += '<tr>' + B.split('').map(function (d, i) { return '<td class="' + (k === i ? 'on' : '') + '">' + d + '</td>'; }).join('') + '<td>+</td></tr>';
+    h += '<tr class="t">' + Rr.split('').map(function (d, i) { return '<td class="' + (k === i ? 'on' : '') + '">' + (k != null && i <= k ? d : '') + '</td>'; }).join('') + '<td></td></tr></table>'; return h; }
+  M.suma_cdu = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var L = p.cuentas || [[216, 43], [325, 64], [421, 35], [506, 72]];
+    escena(el, sel('c', 'Cuenta', L.map(function (x, i) { return [i, x[0] + ' + ' + x[1]]; }), 0), function (o) { var c = L[+(o.c || 0)] || L[0], a = c[0], b = c[1], N = ['CENTENAS', 'DECENAS', 'UNIDADES'], V = [100, 10, 1], P = [{ vis: cduSuma(a, b), txt: 'PONEMOS CADA CIFRA EN SU COLUMNA: <b>C</b>ENTENAS, <b>D</b>ECENAS Y <b>U</b>NIDADES.' }];
+      [0, 1, 2].forEach(function (i) { var x = Math.floor(a / V[i]) % 10 * V[i], y = Math.floor(b / V[i]) % 10 * V[i]; P.push({ vis: cduSuma(a, b, i), txt: 'LAS <b>' + N[i] + '</b>: ' + (y ? x + ' + ' + y + ' = ' + (x + y) : 'QUEDA ' + x) + '.' }); });
+      P.push({ vis: cduSuma(a, b, 2) + card('<b>' + a + ' + ' + b + ' = ' + (a + b) + '</b>'), txt: 'JUNTAMOS LAS PARTES: <b>' + (a + b) + '</b>.' });
+      return P; });
+  } };
+  M.suma_cdu_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    respuesta(el, api, function () { var c = R(1, 7), d = R(0, 6), u = R(0, 6), b = R(1, 9 - d) * 10 + R(0, 9 - u), a = c * 100 + d * 10 + u, r = a + b;
+      return { cons: 'SUMÁ DESARMANDO: <b>' + a + ' + ' + b + '</b>', html: cduSuma(a, b), campos: [{ lab: 'CENTENAS:', v: c * 100 }, { lab: 'DECENAS:', v: Math.floor(r / 10) % 10 * 10 }, { lab: 'UNIDADES:', v: r % 10 }, { lab: 'TOTAL:', v: r }], ayuda: 'SUMÁ CADA COLUMNA POR SEPARADO Y DESPUÉS JUNTÁ LAS PARTES.', bien: '¡MUY BIEN! ' + a + ' + ' + b + ' = ' + r + '.' }; });
+  } };
+
+  M.dobles = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var L = p.nums || [4, 40, 400, 35, 150];
+    escena(el, sel('n', 'Número', L.map(function (x) { return [x, String(x)]; }), L[0]), function (o) { var n = +(o.n || L[0]), ch = n % 100 === 0 ? n / 100 : n % 10 === 0 ? n / 10 : n, esc = n / ch;
+      var P = [{ vis: card('<b>EL DOBLE DE ' + n + '</b>'), txt: 'EL <b>DOBLE</b> ES SUMAR UN NÚMERO CON ÉL MISMO.' },
+        { vis: '<div class="md-dob"><span>' + n + '</span><i>🪞</i><span>' + n + '</span></div>', txt: 'COMO EN UN ESPEJO: <b>' + n + ' + ' + n + '</b>.' }];
+      if (esc > 1) P.push({ vis: '<div class="md-dob"><span>' + n + '</span><i>🪞</i><span>' + n + '</span></div>' + card(ch + ' + ' + ch + ' = ' + 2 * ch), txt: 'PENSAMOS LA CUENTA CHICA: ' + ch + ' + ' + ch + ' = ' + 2 * ch + '.' });
+      P.push({ vis: '<div class="md-dob"><span>' + n + '</span><i>🪞</i><span>' + n + '</span></div>' + card('<b>' + n + ' + ' + n + ' = ' + 2 * n + '</b>'), txt: 'EL DOBLE DE ' + n + ' ES <b>' + 2 * n + '</b>.' });
+      return P; });
+  } };
+  M.dobles_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    elegir(el, api, function () { var n = pick([R(1, 5), 10 * R(1, 5), 100 * R(1, 4), pick([15, 25, 35, 45, 150, 250])]), r = 2 * n, ops = [r, r + (n >= 100 ? 100 : 10), n + 2, r - (n >= 100 ? 100 : n >= 10 ? 10 : 1)].map(String).filter(function (x, i, A) { return A.indexOf(x) === i && +x > 0; }).slice(0, 3);
+      return { cons: '¿CUÁNTO ES EL DOBLE DE <b>' + n + '</b>?', html: '<div class="md-dob"><span>' + n + '</span><i>🪞</i><span>?</span></div>', ops: mezclar(ops), ok: String(r), ayuda: 'SUMÁ ' + n + ' + ' + n + '.', bien: '¡MUY BIEN! ' + n + ' + ' + n + ' = ' + r + '.' }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);
@@ -2738,6 +2806,7 @@
     '.md-cmp{border-collapse:separate;border-spacing:6px;margin:6px auto;font-weight:900}.md-cmp th{font-size:11px;color:#546E7A;padding:2px 6px}.md-cmp th.on{color:#087E83}.md-cmp td{min-width:46px;height:44px;text-align:center;font-size:24px;border:3px solid #CFD8DC;border-radius:8px;background:#fff}.md-cmp td:first-child{border:none;background:none;font-size:16px;color:#90A4AE}.md-cmp td.on{border-color:#087E83}.md-cmp td.emp{background:#ECEFF1;color:#78909C}.md-cmp td.gana{background:#C8E6C9;border-color:#2E7D32}',
     '.md-cdu{display:flex;gap:8px;justify-content:center;margin:6px 0}.md-cdu span{display:flex;flex-direction:column;align-items:center;min-width:86px;padding:6px;border:3px solid #CFD8DC;border-radius:10px;background:#fff;font-weight:900}.md-cdu small{font-size:10px;color:#546E7A}.md-cdu b{font-size:34px}.md-cdu i{font-style:normal;font-size:15px;color:#087E83}.md-cdu span.on{border-color:#087E83;background:#E0F2F1}.md-cdu span.ya{background:#F1F8E9}.md-armar{display:flex;gap:6px;align-items:center;justify-content:center;font-weight:900;margin:6px 0}.md-armar span{font-size:24px;padding:6px 12px;border:3px dashed #FFB74D;border-radius:10px;background:#FFF8E1}.md-armar span.ya{border-style:solid;border-color:#087E83;background:#E0F2F1}.md-armar em{font-style:normal;font-size:22px}',
     '.md-bills{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:6px 0}.md-bill{display:inline-flex;align-items:center;justify-content:center;min-width:74px;height:40px;padding:0 8px;border:3px solid #43A047;border-radius:6px;background:#E8F5E9;font-weight:900;font-size:18px;color:#1B5E20}.md-bill.mon{min-width:46px;height:46px;border-radius:50%;border-color:#F9A825;background:#FFF8E1;color:#795548;font-size:14px}.md-bill.on{box-shadow:0 0 0 3px #087E83}.md-vidr{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:6px 0}.md-vidr span{display:flex;flex-direction:column;align-items:center;width:96px;padding:6px;border:3px solid #CFD8DC;border-radius:10px;background:#fff}.md-vidr span.ya{border-color:#087E83;background:#E0F2F1}.md-vidr em{font-style:normal;font-size:30px}.md-vidr small{font-weight:900;font-size:11px;color:#546E7A}.md-vidr b{font-size:19px}.md-ticket{max-width:300px;margin:6px auto;padding:8px 12px;background:#FFFDE7;border:2px dashed #90A4AE;border-radius:6px;font-weight:900}.md-ticket p{margin:0 0 4px;text-align:center}.md-ticket div{display:flex;justify-content:space-between;gap:8px;padding:3px 0;font-size:15px}.md-ticket div.tl{border-top:2px solid #CFD8DC;color:#087E83}',
+    '.md-pzs{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;align-items:center;margin:6px 0;max-width:520px;margin-left:auto;margin-right:auto}.md-pzs em{font-style:normal;font-weight:900;font-size:24px;margin:0 4px}.md-pz{display:inline-flex;align-items:center;justify-content:center;font-weight:900;color:#fff;border-radius:5px}.md-pz.c{width:48px;height:48px;background:#1E88E5;font-size:15px}.md-pz.d{width:16px;height:58px;background:#43A047;font-size:9px;writing-mode:vertical-rl}.md-pz.n{background:#FB8C00}.md-tira{display:flex;width:100%;max-width:520px;box-sizing:border-box;margin:8px auto;border:3px solid #37474F;border-radius:6px;overflow:hidden}.md-tira span{flex:1;height:44px;border-right:2px solid #90A4AE;background:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:13px;color:#E65100}.md-tira span:last-child{border-right:0}.md-tira span.a{background:#1E88E5}.md-tira span.f{background:#FFE0B2}.md-cdus{margin:6px auto;border-collapse:collapse;font-weight:900;font-size:28px}.md-cdus th{font-size:15px;color:#546E7A;padding:2px 14px}.md-cdus td{text-align:center;padding:2px 14px;min-width:30px}.md-cdus .on{background:#E0F2F1;color:#087E83}.md-cdus tr.t td{border-top:3px solid #37474F}.md-dob{display:flex;gap:14px;justify-content:center;align-items:center;margin:8px 0}.md-dob span{font-size:34px;font-weight:900;padding:6px 16px;border:3px solid #1E88E5;border-radius:10px;background:#E3F2FD}.md-dob i{font-style:normal;font-size:30px}',
     '.md-mat{display:inline-block;padding:6px 12px;border-radius:10px;border:2px solid #9dbdb9;font-weight:900;font-size:.9rem;color:#253638}',
     '.md-lupa2{display:flex;align-items:center;justify-content:center;gap:6px}.md-lupa2 svg{width:62%;max-width:260px}.md-chico{font-size:2rem}.md-plato{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:8px auto;width:min(300px,100%);min-height:150px;padding:18px;border-radius:50%;background:radial-gradient(circle,#fff 55%,#E0F2F1 56%,#fff 70%);border:4px solid #9dbdb9}.md-plato span{display:flex;flex-direction:column;align-items:center}.md-plato i{font-style:normal;font-size:2.2rem}.md-plato b{font-size:.8rem}.md-plato small{font-size:.65rem;font-weight:900;padding:1px 5px;border-radius:8px}.md-plato small.pla{background:#C8E6C9}.md-plato small.ani{background:#FFCCBC}.md-plato em{font-style:normal;font-size:2.4rem;opacity:.35}',
     '.md-aros{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:6px 0}.md-aros>div{flex:1 1 120px;max-width:200px;min-height:110px;padding:8px;border:3px dashed #9dbdb9;border-radius:50px;display:flex;flex-wrap:wrap;gap:4px;justify-content:center;align-content:flex-start}.md-aros>div.on{border-style:solid;border-color:#087E83;background:#F3FBF7}.md-aros h4{width:100%;margin:0 0 4px;text-align:center;font-size:.85rem}.md-aros .md-f{min-width:0;padding:4px 6px}.md-aros .md-f i{font-size:1.6rem}.md-aros .md-f b{font-size:.7rem}',

@@ -383,6 +383,11 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Matemática (Medio) | `vuelto_saltos` | Lo que te devuelven: saltos en la recta desde el precio hasta lo que se paga (p.casos [[precio, pago]]). Solo ejemplo. |
 | Matemática (Medio) | `vidriera` | Ordenar precios de una vidriera del más barato al más caro (p.precios). Solo ejemplo. |
 | Matemática (Medio) | `ticket` / `ticket_x` | Sumar dos precios en un ticket (centenas y lo que queda) y ver si alcanza (p.casos [[a, b, tengo]]). Práctica: ¿alcanza o no? |
+| Matemática (Medio) | `cajas_suma` / `cajas_suma_x` | Sumar cienes o dieces con cajas de 100 o paquetes de 10 y la cuenta chica (p.esc, p.cuentas). Práctica: la suma con piezas. |
+| Matemática (Medio) | `pareja100` / `pareja100_x` | Parejas del 100 con una tira de 10 paquetes (p.nums). Práctica: elegir la pareja. |
+| Matemática (Medio) | `falta_recta` | Cuánto falta para 100 desde un número no redondo: salto al redondo y después al 100 (p.nums). Solo ejemplo. |
+| Matemática (Medio) | `suma_cdu` / `suma_cdu_x` | Sumar desarmando en columnas C, D y U, sin dificultad (p.cuentas). Práctica: cada parte y el total. |
+| Matemática (Medio) | `dobles` / `dobles_x` | El doble como espejo y con la cuenta chica (p.nums). Práctica: elegir el doble. |
 | Inglés | `vocab` / `vocab_x` | `tema`: numbers, colours, family, body, animals, food, clothes, house, weather, feelings, places, jobs; práctica `modo`: escuchar, leer. Con audio 🔊 |
 | Inglés | `rutina` / `rutina_x` | daily routine con reloj (o'clock) |
 | Inglés | `frase_en` / `frase_en_x` | quién + qué hace + el resto |
