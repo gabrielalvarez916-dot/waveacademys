@@ -401,6 +401,10 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Matemática (Medio) | `barras_comparar` / `barras_comparar_x` | Comparar dos cantidades con barras: quién tiene más y cuántos más (p.casos [[nombre, n, nombre, n]]). Práctica: la diferencia. |
 | Matemática (Medio) | `falta_hasta` | Cuánto falta de un número a otro con saltos hasta el cien y de 100 en 100 (p.casos [[tengo, quiero]]). Solo ejemplo. |
 | Matemática (Medio) | `dos_pasos` / `dos_pasos_x` | Problema de dos pasos en una cadena de cajas: el resultado de la primera cuenta se usa en la segunda (p.casos). Práctica: las dos cuentas. |
+| Matemática (Medio) | `contar_grande` / `contar_grande_x` | Dar vuelta la suma y contar desde el número grande (p.cuentas [[chico, grande]]). Práctica: la suma contando pasitos. |
+| Matemática (Medio) | `agrupar_suma` / `agrupar_suma_x` | Sumar tres números juntando primero la pareja amiga que da redondo (p.cuentas). Práctica: elegir la pareja. |
+| Matemática (Medio) | `casi_doble` / `casi_doble_x` | Casi dobles: el doble y uno más o uno menos (p.cuentas). Práctica: usar el doble dado. |
+| Matemática (Medio) | `familia` / `familia_x` | Familia de cuentas: con tres números, dos sumas y dos restas (p.familias). Práctica: la resta a partir de la suma. |
 | Matemática (Medio) | (opción) | `encolumnar` / `encolumnar_x` aceptan `op: "resta"`. |
 | Matemática (Medio) | (opción) | `suma_cdu` acepta `u: true` para resolver desde las unidades. |
 | Matemática (Medio) | (opciones) | `falta_recta` y `pareja100`/`pareja100_x` aceptan `resta: true` (100 − n); `suma_cdu`/`suma_cdu_x` aceptan `op: "resta"`. |

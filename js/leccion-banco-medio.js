@@ -1673,6 +1673,63 @@
       return { cons: 'HABÍA <b>' + a + '</b> ' + q + '. LLEGAN <b>' + b + '</b> Y DESPUÉS SE VAN <b>' + c + '</b>. ¿CUÁNTOS HAY?', html: pasosD(a, [['', '+', b], ['', '−', c]], 0), campos: [{ lab: 'PRIMERA CUENTA:', v: a + b }, { lab: 'RESPUESTA:', v: a + b - c }], ayuda: 'PRIMERO ' + a + ' + ' + b + '. DESPUÉS, A ESE RESULTADO LE RESTÁS ' + c + '.', bien: '¡MUY BIEN! ' + a + ' + ' + b + ' = ' + (a + b) + ' Y ' + (a + b) + ' − ' + c + ' = ' + (a + b - c) + '.' }; });
   } };
 
+  // ============ PROPIEDADES DE LA SUMA (Matemática 2, misión 12): contar desde el grande, agrupar, casi dobles y familias ============
+  function pasitos(g, c, k) { var s = '<div class="md-adel"><span class="on">' + g + '</span>'; for (var i = 1; i <= c; i++) s += '<i>→</i><span class="' + (i <= k ? '' : 'nada') + '">' + (i <= k ? g + i : '?') + '</span>'; return s + '</div>'; }
+  M.contar_grande = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var L = p.cuentas || [[3, 147], [5, 290], [2, 398], [4, 516]];
+    escena(el, sel('c', 'Suma', L.map(function (x, i) { return [i, x[0] + ' + ' + x[1]]; }), 0), function (o) { var c = L[+(o.c || 0)] || L[0], ch = c[0], g = c[1], P = [{ vis: card('<b>' + ch + ' + ' + g + '</b>'), txt: 'CONTAR ' + g + ' DESDE EL ' + ch + ' ES MUY LARGO.' },
+        { vis: card(ch + ' + ' + g + ' = <b>' + g + ' + ' + ch + '</b>'), txt: '<b>DAMOS VUELTA</b> LA SUMA: EL RESULTADO ES EL MISMO.' }];
+      for (var i = 1; i <= ch; i++) P.push({ vis: pasitos(g, ch, i), txt: i === 1 ? 'EMPEZAMOS EN EL <b>GRANDE</b>, ' + g + ', Y CONTAMOS ' + ch + ' MÁS: ' + (g + 1) + '…' : (g + i) + (i === ch ? '.' : '…') });
+      P.push({ vis: pasitos(g, ch, ch) + card('<b>' + ch + ' + ' + g + ' = ' + (g + ch) + '</b>'), txt: '¡LISTO! SOLO CONTAMOS ' + ch + ' PASITOS: <b>' + (g + ch) + '</b>.' });
+      return P; });
+  } };
+  M.contar_grande_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    respuesta(el, api, function () { var ch = R(2, 6), g = R(105, 895);
+      return { cons: '¿CUÁNTO ES <b>' + ch + ' + ' + g + '</b>? EMPEZÁ POR EL GRANDE.', html: pasitos(g, ch, 0), campos: [{ v: g + ch }], ayuda: 'DALE VUELTA: ' + g + ' + ' + ch + '. CONTÁ ' + ch + ' DESDE ' + g + '.', bien: '¡MUY BIEN! ' + g + ' + ' + ch + ' = ' + (g + ch) + '.' }; });
+  } };
+
+  function agrD(ns, par, k) { return '<div class="md-agr">' + ns.map(function (n, i) { var en = par.indexOf(i) >= 0; return '<span class="' + (k >= 1 && en ? 'par' : '') + (k >= 2 && en ? ' hecho' : '') + '">' + n + '</span>'; }).join('<em>+</em>') + '</div>'; }
+  function parRedondo(ns) { for (var i = 0; i < ns.length; i++) for (var j = i + 1; j < ns.length; j++) { var s = ns[i] + ns[j]; if (s % 10 === 0 && (ns[i] % 10 || s % 100 === 0)) return [i, j]; } return [0, 1]; }
+  M.agrupar_suma = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var L = p.cuentas || [[26, 18, 4], [80, 135, 20], [9, 47, 1], [250, 60, 50]];
+    escena(el, sel('c', 'Suma', L.map(function (x, i) { return [i, x.join(' + ')]; }), 0), function (o) { var ns = L[+(o.c || 0)] || L[0], pr = parRedondo(ns), a = ns[pr[0]], b = ns[pr[1]], ot = ns.filter(function (x, i) { return pr.indexOf(i) < 0; })[0], s = a + b;
+      return [{ vis: agrD(ns, pr, 0), txt: 'TENEMOS QUE SUMAR <b>TRES</b> NÚMEROS. ¿CUÁLES JUNTAMOS PRIMERO?' },
+        { vis: agrD(ns, pr, 1), txt: 'BUSCAMOS UNA <b>PAREJA AMIGA</b> QUE DÉ REDONDO: ' + a + ' Y ' + b + '.' },
+        { vis: agrD(ns, pr, 2) + card(a + ' + ' + b + ' = <b>' + s + '</b>'), txt: 'LOS JUNTAMOS PRIMERO: ' + a + ' + ' + b + ' = <b>' + s + '</b>.' },
+        { vis: card(s + ' + ' + ot + ' = <b>' + (s + ot) + '</b>'), txt: 'AHORA ES FÁCIL: ' + s + ' + ' + ot + ' = <b>' + (s + ot) + '</b>. EL ORDEN NO CAMBIA EL RESULTADO.' }]; });
+  } };
+  M.agrupar_suma_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    elegir(el, api, function () { var a, b, big, ns, rd = function (x) { return x % 10 === 0; }; do { a = R(1, 9); b = 10 - a; big = 10 * R(1, 8) + R(1, 9); ns = mezclar([a + 10 * R(1, 5), b, big]); } while (ns[0] === ns[1] || ns[0] === ns[2] || ns[1] === ns[2] || [rd(ns[0] + ns[1]), rd(ns[0] + ns[2]), rd(ns[1] + ns[2])].filter(Boolean).length !== 1); var pr = parRedondo(ns), ok = ns[pr[0]] + ' + ' + ns[pr[1]], ops = [ok];
+      [[0, 1], [0, 2], [1, 2]].forEach(function (q) { var t = ns[q[0]] + ' + ' + ns[q[1]]; if (ops.indexOf(t) < 0) ops.push(t); });
+      return { cons: 'PARA SUMAR <b>' + ns.join(' + ') + '</b>, ¿QUÉ PAREJA CONVIENE JUNTAR PRIMERO?', html: agrD(ns, [], 0), ops: mezclar(ops.slice(0, 3)), ok: ok, ayuda: 'BUSCÁ DOS NÚMEROS QUE JUNTOS DEN UN NÚMERO REDONDO.', bien: '¡MUY BIEN! ' + ok + ' = ' + (ns[pr[0]] + ns[pr[1]]) + '. EN TOTAL: ' + (ns[0] + ns[1] + ns[2]) + '.' }; });
+  } };
+
+  function cubos(n, k, cls) { var h = ''; for (var i = 0; i < n; i++) h += '<i class="' + (cls && i >= n - k ? cls : '') + '"></i>'; return h; }
+  M.casi_doble = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var L = p.cuentas || [[35, 36], [45, 44], [20, 21], [150, 151]];
+    escena(el, sel('c', 'Suma', L.map(function (x, i) { return [i, x[0] + ' + ' + x[1]]; }), 0), function (o) { var c = L[+(o.c || 0)] || L[0], a = c[0], b = c[1], d = b - a, vis = function (k) { return '<div class="md-casi"><div><b>' + a + '</b>' + cubos(5, 0) + '</div><div><b>' + b + '</b>' + cubos(5, d < 0 && k >= 2 ? 1 : 0, 'menos') + (k >= 2 && d > 0 ? '<i class="mas"></i>' : '') + '</div></div>'; };
+      return [{ vis: card('<b>' + a + ' + ' + b + '</b>'), txt: 'LOS DOS NÚMEROS SON <b>CASI IGUALES</b>: ' + a + ' Y ' + b + '.' },
+        { vis: vis(1) + card(a + ' + ' + a + ' = <b>' + 2 * a + '</b>'), txt: 'USAMOS UN DOBLE QUE YA SABEMOS: <b>' + a + ' + ' + a + ' = ' + 2 * a + '</b>.' },
+        { vis: vis(2), txt: b + ' ES <b>UNO ' + (d > 0 ? 'MÁS' : 'MENOS') + '</b> QUE ' + a + '.' },
+        { vis: vis(2) + card('<b>' + a + ' + ' + b + ' = ' + (a + b) + '</b>'), txt: 'ENTONCES EL RESULTADO ES UNO ' + (d > 0 ? 'MÁS' : 'MENOS') + ': <b>' + (a + b) + '</b>.' }]; });
+  } };
+  M.casi_doble_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    respuesta(el, api, function () { var a = pick([R(11, 49), 10 * R(2, 9), 100 * R(1, 4), pick([25, 35, 45, 150, 250])]), d = pick([1, -1]), b = a + d;
+      return { cons: 'SI <b>' + a + ' + ' + a + ' = ' + 2 * a + '</b>, ¿CUÁNTO ES <b>' + a + ' + ' + b + '</b>?', html: '', campos: [{ v: a + b }], ayuda: b + ' ES UNO ' + (d > 0 ? 'MÁS' : 'MENOS') + ' QUE ' + a + '.', bien: '¡MUY BIEN! ' + 2 * a + (d > 0 ? ' + 1' : ' − 1') + ' = ' + (a + b) + '.' }; });
+  } };
+
+  function famD(a, b, c, k) { var L = [a + ' + ' + b + ' = ' + c, b + ' + ' + a + ' = ' + c, c + ' − ' + b + ' = ' + a, c + ' − ' + a + ' = ' + b];
+    return '<div class="md-fam"><div class="tri"><span class="c">' + c + '</span><span>' + a + '</span><span>' + b + '</span></div><div class="cs">' + L.map(function (x, i) { return '<p class="' + (i < k ? 'on' : '') + '">' + (i < k ? x : '…') + '</p>'; }).join('') + '</div></div>'; }
+  M.familia = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var L = p.familias || [[7, 6, 13], [35, 65, 100], [400, 250, 650], [24, 16, 40]];
+    escena(el, sel('f', 'Familia', L.map(function (x, i) { return [i, x.join(', ')]; }), 0), function (o) { var f = L[+(o.f || 0)] || L[0], a = f[0], b = f[1], c = f[2];
+      return [{ vis: famD(a, b, c, 0), txt: 'TRES NÚMEROS FORMAN UNA <b>FAMILIA</b>: ' + a + ' Y ' + b + ' JUNTOS DAN ' + c + '.' },
+        { vis: famD(a, b, c, 1), txt: 'PRIMERA CUENTA: <b>' + a + ' + ' + b + ' = ' + c + '</b>.' },
+        { vis: famD(a, b, c, 2), txt: 'DAMOS VUELTA LA SUMA: <b>' + b + ' + ' + a + ' = ' + c + '</b>.' },
+        { vis: famD(a, b, c, 3), txt: 'SI AL ' + c + ' LE SACAMOS ' + b + ', QUEDA ' + a + ': <b>' + c + ' − ' + b + ' = ' + a + '</b>.' },
+        { vis: famD(a, b, c, 4), txt: 'Y SI LE SACAMOS ' + a + ', QUEDA ' + b + '. ¡CUATRO CUENTAS! EN LA RESTA, EL GRANDE VA PRIMERO.' }]; });
+  } };
+  M.familia_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    respuesta(el, api, function () { var esc = pick([1, 10, 100]), a = esc * R(2, esc === 100 ? 5 : 9), b = esc * R(2, esc === 100 ? 4 : 9), c = a + b, q = pick([[c + ' − ' + b, a], [c + ' − ' + a, b]]);
+      return { cons: 'SI <b>' + a + ' + ' + b + ' = ' + c + '</b>, ¿CUÁNTO ES <b>' + q[0] + '</b>?', html: famD(a, b, c, 1), campos: [{ v: q[1] }], ayuda: 'SON DE LA MISMA FAMILIA: SI AL ' + c + ' LE SACÁS UNA PARTE, QUEDA LA OTRA.', bien: '¡MUY BIEN! ' + q[0] + ' = ' + q[1] + '.' }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);
@@ -2981,6 +3038,7 @@
     '.md-pz.x{opacity:.35;text-decoration:line-through;position:relative}.md-pz.x::after{content:"✕";position:absolute;color:#C62828;font-size:26px}.md-adel{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;align-items:center;margin:8px 0;font-weight:900}.md-adel span{padding:6px 10px;border:3px solid #CFD8DC;border-radius:8px;font-size:20px;background:#fff}.md-adel span.on{border-color:#C62828}.md-adel i{font-style:normal;color:#FB8C00}',
     '.md-canje{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-items:center;max-width:420px;margin:8px auto}.md-canje i{width:26px;height:26px;border-radius:50%;background:#FFB74D;border:2px solid #E65100}.md-canje i.g{background:#81D4FA;border-color:#0277BD}.md-canje .paq{width:22px;height:90px;background:#0277BD;color:#fff;font-weight:900;font-size:11px;writing-mode:vertical-rl;display:flex;align-items:center;justify-content:center;border-radius:5px;margin-right:10px}.md-card.mal{border-color:#E57373;background:#FFEBEE}',
     '.md-hist{display:flex;flex-direction:column;gap:5px;max-width:460px;margin:6px auto;font-weight:800;font-size:17px}.md-hist span{padding:6px 10px;border-radius:8px;background:#ECEFF1}.md-hist span.ini{background:#E3F2FD}.md-hist span.on.mas{background:#C8E6C9}.md-hist span.on.menos{background:#FFCDD2}.md-barras{display:flex;flex-direction:column;gap:10px;width:100%;max-width:520px;margin:8px auto;box-sizing:border-box}.md-barras div{display:flex;align-items:center;gap:8px}.md-barras small{width:86px;font-weight:900;font-size:12px;text-align:right}.md-barras p{flex:1;margin:0}.md-barras span{position:relative;height:38px;background:#FFB74D;border-radius:6px;display:flex;align-items:center;justify-content:flex-end;padding-right:6px;box-sizing:border-box;min-width:60px}.md-barras em{position:absolute;left:0;top:0;bottom:0;background:#64B5F6;border-radius:6px 0 0 6px}.md-barras b{position:relative;font-size:18px}.md-dosp{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;margin:8px 0;font-weight:900}.md-dosp .b{font-size:26px;padding:8px 14px;border:3px solid #37474F;border-radius:10px;background:#fff;min-width:50px;text-align:center}.md-dosp i{font-style:normal;text-align:center;font-size:17px;line-height:1.1}.md-dosp i.mas{color:#2E7D32}.md-dosp i.menos{color:#C62828}',
+    '.md-adel span.nada{color:#B0BEC5;border-style:dashed}.md-agr{display:flex;gap:6px;justify-content:center;align-items:center;margin:8px 0;font-weight:900}.md-agr span{font-size:28px;padding:8px 14px;border:3px solid #CFD8DC;border-radius:10px;background:#fff}.md-agr span.par{border-color:#FB8C00;background:#FFF3E0}.md-agr span.hecho{border-color:#087E83;background:#E0F2F1}.md-agr em{font-style:normal;font-size:24px}.md-casi{display:flex;flex-direction:column;gap:8px;align-items:center;margin:8px 0}.md-casi div{display:flex;gap:4px;align-items:center}.md-casi b{width:56px;text-align:right;font-size:22px;margin-right:6px}.md-casi i{width:26px;height:26px;background:#64B5F6;border:2px solid #1E88E5;border-radius:4px}.md-casi i.mas{background:#FFB74D;border-color:#E65100}.md-casi i.menos{opacity:.2}.md-fam{display:flex;gap:16px;justify-content:center;align-items:center;flex-wrap:wrap;margin:8px 0}.md-fam .tri{display:grid;grid-template-columns:auto auto;gap:6px;justify-items:center}.md-fam .tri span{font-weight:900;font-size:22px;padding:6px 12px;border:3px solid #7E57C2;border-radius:50%;background:#EDE7F6;min-width:30px;text-align:center}.md-fam .tri span.c{grid-column:1/3;background:#7E57C2;color:#fff}.md-fam .cs p{margin:3px 0;font-weight:900;font-size:19px;color:#B0BEC5}.md-fam .cs p.on{color:#263238}',
     '.md-mat{display:inline-block;padding:6px 12px;border-radius:10px;border:2px solid #9dbdb9;font-weight:900;font-size:.9rem;color:#253638}',
     '.md-lupa2{display:flex;align-items:center;justify-content:center;gap:6px}.md-lupa2 svg{width:62%;max-width:260px}.md-chico{font-size:2rem}.md-plato{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:8px auto;width:min(300px,100%);min-height:150px;padding:18px;border-radius:50%;background:radial-gradient(circle,#fff 55%,#E0F2F1 56%,#fff 70%);border:4px solid #9dbdb9}.md-plato span{display:flex;flex-direction:column;align-items:center}.md-plato i{font-style:normal;font-size:2.2rem}.md-plato b{font-size:.8rem}.md-plato small{font-size:.65rem;font-weight:900;padding:1px 5px;border-radius:8px}.md-plato small.pla{background:#C8E6C9}.md-plato small.ani{background:#FFCCBC}.md-plato em{font-style:normal;font-size:2.4rem;opacity:.35}',
     '.md-aros{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:6px 0}.md-aros>div{flex:1 1 120px;max-width:200px;min-height:110px;padding:8px;border:3px dashed #9dbdb9;border-radius:50px;display:flex;flex-wrap:wrap;gap:4px;justify-content:center;align-content:flex-start}.md-aros>div.on{border-style:solid;border-color:#087E83;background:#F3FBF7}.md-aros h4{width:100%;margin:0 0 4px;text-align:center;font-size:.85rem}.md-aros .md-f{min-width:0;padding:4px 6px}.md-aros .md-f i{font-size:1.6rem}.md-aros .md-f b{font-size:.7rem}',

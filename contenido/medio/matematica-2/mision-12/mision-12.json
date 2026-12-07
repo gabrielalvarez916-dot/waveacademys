@@ -130,13 +130,15 @@
     }
    ],
    "carpeta": [
-    "¿Cuánto es 3 + 250?",
-    "¿Cuánto es 5 + 195?",
-    "Tomi dice que 8 − 3 es igual a 3 − 8. ¿Tiene razón? Escribí sí o no."
+    "¿CUÁNTO ES 3 + 250? EMPEZÁ POR EL GRANDE.",
+    "¿CUÁNTO ES 5 + 195?",
+    "ESCRIBÍ 50 + 300 DE OTRA FORMA QUE DÉ LO MISMO. ¿CUÁL ES MÁS FÁCIL DE CONTAR?",
+    "TOMI DICE QUE 8 − 3 ES IGUAL A 3 − 8. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -147,16 +149,20 @@
      "200"
     ],
     [
-     "no"
+     "350"
+    ],
+    [
+     "NO"
     ]
    ],
    "soluciones": {
     "incompleto": "50. 350.",
     "solo": "100.",
     "carpeta": [
-     "253.",
-     "200.",
-     "No: en la resta el orden importa."
+     "250, 251, 252, 253: DA 253.",
+     "195 + 5 = 200.",
+     "300 + 50 = 350. ES MÁS FÁCIL EMPEZAR POR EL 300.",
+     "NO. EN LA RESTA EL ORDEN SÍ IMPORTA."
     ]
    },
    "leccion": {
@@ -166,15 +172,14 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "EL ORDEN",
-        "texto": "EN LA SUMA, EL <b>ORDEN NO IMPORTA</b>: 3 + 250 DA LO MISMO QUE 250 + 3."
+        "texto": "EN LA SUMA EL ORDEN NO CAMBIA EL RESULTADO: PODEMOS DAR VUELTA LOS NÚMEROS Y DA LO MISMO."
        },
        {
         "tipo": "lista",
         "items": [
-         "CONVIENE EMPEZAR POR EL GRANDE.",
-         "EN LA RESTA NO SE PUEDE DAR VUELTA.",
-         "SI EMPEZAMOS POR EL <b>NÚMERO GRANDE</b>, CONTAMOS MENOS."
+         "20 + 50 = 70.",
+         "50 + 20 = 70.",
+         "EN LA RESTA NO PASA: 8 − 3 NO ES 3 − 8."
         ]
        }
       ],
@@ -192,18 +197,48 @@
         "que": "conmuta"
        }
       }
+     },
+     {
+      "titulo": "EMPEZAR POR EL GRANDE",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "COMO EL ORDEN NO IMPORTA, CONVIENE EMPEZAR POR EL NÚMERO GRANDE Y CONTAR DESDE AHÍ LO QUE SUMA EL CHICO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "3 + 147 ES LO MISMO QUE 147 + 3.",
+         "DESDE 147: 148, 149, 150.",
+         "SOLO TRES PASITOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "contar_grande",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "contar_grande_x",
+       "p": {}
+      }
      }
     ],
     "recuerda": [
      {
       "concepto": "EL ORDEN",
-      "definicion": "EN LA SUMA PODEMOS CAMBIAR EL ORDEN Y DA LO MISMO.",
-      "ejemplo": "20 + 60 = 60 + 20"
+      "definicion": "EN LA SUMA EL ORDEN DE LOS NÚMEROS NO CAMBIA EL RESULTADO.",
+      "ejemplo": "20 + 50 = 50 + 20."
      },
      {
-      "concepto": "EL GRANDE PRIMERO",
-      "definicion": "EMPEZAMOS POR EL GRANDE Y CONTAMOS MENOS.",
-      "ejemplo": "4 + 120: 121, 122, 123, 124"
+      "concepto": "DESDE EL GRANDE",
+      "definicion": "EMPEZAMOS POR EL GRANDE Y CONTAMOS EL CHICO.",
+      "ejemplo": "3 + 147: 148, 149, 150."
+     },
+     {
+      "concepto": "LA RESTA NO",
+      "definicion": "EN LA RESTA NO SE PUEDE DAR VUELTA EL ORDEN.",
+      "ejemplo": "8 − 3 = 5, PERO 3 − 8 NO."
      }
     ]
    }
@@ -336,13 +371,15 @@
     }
    ],
    "carpeta": [
-    "¿Cuánto es 8 + 45 + 2?",
-    "¿Cuánto es 70 + 18 + 30?",
-    "Sofi hizo 37 + 25 + 3 y le dio 62. ¿Cuánto da?"
+    "¿CUÁNTO ES 8 + 45 + 2?",
+    "¿CUÁNTO ES 70 + 18 + 30?",
+    "¿CUÁNTO ES 7 + 38 + 3? EXPLICÁ QUÉ PAREJA JUNTASTE.",
+    "SOFI HIZO 37 + 25 + 3 Y LE DIO 62. ¿ESTÁ BIEN? ¿CUÁNTO DA?"
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -353,16 +390,20 @@
      "118"
     ],
     [
-     "65"
+     "48"
+    ],
+    [
+     "NO, 65"
     ]
    ],
    "soluciones": {
     "incompleto": "100. 100 + 23 = 123.",
     "solo": "48.",
     "carpeta": [
-     "55.",
-     "118.",
-     "65: se olvidó del 3."
+     "8 + 2 = 10; 10 + 45 = 55.",
+     "70 + 30 = 100; 100 + 18 = 118.",
+     "7 + 3 = 10; 10 + 38 = 48.",
+     "NO. 37 + 3 = 40; 40 + 25 = 65. SE OLVIDÓ DEL 3."
     ]
    },
    "leccion": {
@@ -372,15 +413,14 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "AMIGOS",
-        "texto": "BUSCAMOS NÚMEROS QUE JUNTOS FORMAN UN <b>REDONDO</b> Y LOS SUMAMOS PRIMERO."
+        "texto": "DOS NÚMEROS SON UNA PAREJA AMIGA CUANDO JUNTOS DAN UN NÚMERO REDONDO, COMO 10, 20 O 100."
        },
        {
         "tipo": "lista",
         "items": [
-         "8 + 45 + 2: 8 + 2 = 10.",
-         "10 + 45 = 55.",
-         "AL REDONDO LE <b>SUMAMOS</b> LO QUE QUEDA."
+         "6 + 4 = 10.",
+         "28 + 2 = 30.",
+         "70 + 30 = 100."
         ]
        }
       ],
@@ -390,6 +430,31 @@
         "modo": "prop",
         "que": "amigos"
        }
+      },
+      "ejercicio": {
+       "motor": "agrupar_suma_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "JUNTAR PRIMERO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CUANDO SUMAMOS TRES NÚMEROS, JUNTAMOS PRIMERO LA PAREJA AMIGA Y DESPUÉS SUMAMOS EL QUE QUEDA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "26 + 18 + 4.",
+         "PRIMERO 26 + 4 = 30.",
+         "DESPUÉS 30 + 18 = 48."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "agrupar_suma",
+       "p": {}
       },
       "ejercicio": {
        "motor": "primeros_x",
@@ -402,14 +467,19 @@
     ],
     "recuerda": [
      {
-      "concepto": "PAREJAS AMIGAS",
-      "definicion": "SON NÚMEROS QUE JUNTOS FORMAN UN REDONDO.",
-      "ejemplo": "46 + 4 = 50"
+      "concepto": "PAREJA AMIGA",
+      "definicion": "SON DOS NÚMEROS QUE JUNTOS DAN UN REDONDO.",
+      "ejemplo": "6 + 4 = 10."
      },
      {
-      "concepto": "LO QUE QUEDA",
-      "definicion": "AL REDONDO LE SUMAMOS EL RESTO.",
-      "ejemplo": "50 + 23 = 73"
+      "concepto": "AGRUPAR",
+      "definicion": "SUMAMOS PRIMERO LA PAREJA AMIGA Y DESPUÉS EL RESTO.",
+      "ejemplo": "26 + 4 = 30; 30 + 18 = 48."
+     },
+     {
+      "concepto": "MISMO RESULTADO",
+      "definicion": "CAMBIAR CÓMO JUNTAMOS NO CAMBIA EL RESULTADO DE LA SUMA.",
+      "ejemplo": "9 + 47 + 1 = 57."
      }
     ]
    }
@@ -538,13 +608,15 @@
     }
    ],
    "carpeta": [
-    "¿Cuánto es 50 + 51?",
-    "¿Cuánto es 100 + 99?",
-    "Tomi sabe 30 + 30 = 60 y dice 30 + 40 = 61. ¿Cuánto es?"
+    "¿CUÁNTO ES 50 + 51?",
+    "¿CUÁNTO ES 100 + 99?",
+    "¿CUÁNTO ES 60 + 61? ¿QUÉ DOBLE USASTE?",
+    "TOMI SABE 30 + 30 = 60 Y DICE 30 + 40 = 61. ¿TIENE RAZÓN? ¿CUÁNTO ES?"
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -555,16 +627,20 @@
      "199"
     ],
     [
-     "70"
+     "121"
+    ],
+    [
+     "NO, 70"
     ]
    ],
    "soluciones": {
     "incompleto": "400. 399.",
     "solo": "121.",
     "carpeta": [
-     "101.",
-     "199.",
-     "70: subió 10, no 1."
+     "50 + 50 = 100; UNO MÁS: 101.",
+     "100 + 100 = 200; UNO MENOS: 199.",
+     "60 + 60 = 120; UNO MÁS: 121.",
+     "NO. 40 ES DIEZ MÁS, NO UNO MÁS: 70."
     ]
    },
    "leccion": {
@@ -574,44 +650,67 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "DOBLES",
-        "texto": "UN <b>DOBLE</b> QUE YA SABEMOS NOS AYUDA CON SUMAS PARECIDAS."
+        "texto": "LOS DOBLES SON SUMAS DE DOS NÚMEROS IGUALES QUE CONVIENE SABER DE MEMORIA PARA USARLAS EN OTRAS CUENTAS."
        },
        {
         "tipo": "lista",
         "items": [
          "35 + 35 = 70.",
-         "35 + 36 = 71: UNO MÁS.",
-         "SI UN NÚMERO CAMBIA <b>UNO</b>, EL RESULTADO CAMBIA UNO."
+         "70 + 70 = 140.",
+         "400 + 400 = 800."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
-       "p": {
-        "modo": "prop",
-        "que": "dobles"
-       }
+       "motor": "dobles",
+       "p": {}
       },
       "ejercicio": {
-       "motor": "primeros_x",
-       "p": {
-        "modo": "prop",
-        "que": "dobles"
+       "motor": "dobles_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "UNO MÁS, UNO MENOS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "SI LOS NÚMEROS SON CASI IGUALES, USAMOS EL DOBLE Y DESPUÉS SUMAMOS O RESTAMOS LO QUE CAMBIA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "35 + 36: SÉ 35 + 35 = 70.",
+         "36 ES UNO MÁS.",
+         "35 + 36 = 71."
+        ]
        }
+      ],
+      "ejemplo": {
+       "motor": "casi_doble",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "casi_doble_x",
+       "p": {}
       }
      }
     ],
     "recuerda": [
      {
-      "concepto": "USAR DOBLES",
-      "definicion": "PARTIMOS DE UN DOBLE QUE YA SABEMOS.",
-      "ejemplo": "50 + 50 = 100"
+      "concepto": "EL DOBLE",
+      "definicion": "ES SUMAR UN NÚMERO CON ÉL MISMO.",
+      "ejemplo": "45 + 45 = 90."
      },
      {
-      "concepto": "UNO MÁS O UNO MENOS",
-      "definicion": "EL RESULTADO CAMBIA LO MISMO QUE CAMBIÓ EL NÚMERO.",
-      "ejemplo": "50 + 51 = 101"
+      "concepto": "UNO MÁS",
+      "definicion": "SI UN NÚMERO ES UNO MÁS, EL RESULTADO ES UNO MÁS.",
+      "ejemplo": "20 + 21 = 41."
+     },
+     {
+      "concepto": "UNO MENOS",
+      "definicion": "SI UN NÚMERO ES UNO MENOS, EL RESULTADO ES UNO MENOS.",
+      "ejemplo": "45 + 44 = 89."
      }
     ]
    }
@@ -742,13 +841,15 @@
     }
    ],
    "carpeta": [
-    "Si 60 + 40 = 100, ¿cuánto es 100 − 40?",
-    "¿Cuánto es 100 − 60?",
-    "Sofi dice que 40 − 100 = 60. ¿Cómo se escribe bien la resta?"
+    "SI 60 + 40 = 100, ¿CUÁNTO ES 100 − 40?",
+    "¿CUÁNTO ES 100 − 60?",
+    "ESCRIBÍ LAS CUATRO CUENTAS DE LA FAMILIA 200, 300 Y 500.",
+    "SOFI ESCRIBIÓ 40 − 100 = 60. ¿ESTÁ BIEN? ¿CÓMO SE ESCRIBE?"
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -759,9 +860,12 @@
      "40"
     ],
     [
+     "MIS CUENTAS"
+    ],
+    [
      "100 − 40",
      "100 - 40",
-     "100 menos 40"
+     "NO, 100 − 40"
     ]
    ],
    "soluciones": {
@@ -770,7 +874,8 @@
     "carpeta": [
      "60.",
      "40.",
-     "100 − 40 = 60: el grande va primero."
+     "200 + 300 = 500; 300 + 200 = 500; 500 − 300 = 200; 500 − 200 = 300.",
+     "NO. EL GRANDE VA PRIMERO: 100 − 40 = 60."
     ]
    },
    "leccion": {
@@ -780,44 +885,67 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "LA FAMILIA",
-        "texto": "CON <b>TRES NÚMEROS</b> PODEMOS ARMAR DOS SUMAS Y DOS RESTAS."
+        "texto": "CON TRES NÚMEROS DE UNA MISMA FAMILIA ARMAMOS DOS SUMAS Y DOS RESTAS: SI SABEMOS UNA, SABEMOS LAS OTRAS."
        },
        {
         "tipo": "lista",
         "items": [
-         "60 + 40 = 100 Y 40 + 60 = 100.",
-         "100 − 40 = 60 Y 100 − 60 = 40.",
-         "LA RESTA <b>DESHACE</b> LA SUMA: SI SABEMOS UNA, SABEMOS LA OTRA."
+         "7 + 6 = 13 Y 6 + 7 = 13.",
+         "13 − 6 = 7.",
+         "13 − 7 = 6."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
-       "p": {
-        "modo": "prop",
-        "que": "familia"
-       }
+       "motor": "familia",
+       "p": {}
       },
       "ejercicio": {
-       "motor": "primeros_x",
-       "p": {
-        "modo": "prop",
-        "que": "familia"
+       "motor": "familia_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "LA SUMA AYUDA A RESTAR",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA RESTAR PODEMOS PENSAR UNA SUMA DE LA MISMA FAMILIA, Y CON UNA SUMA CONTROLAMOS SI LA RESTA ESTÁ BIEN."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "SI 35 + 65 = 100, ENTONCES 100 − 65 = 35.",
+         "PARA CONTROLAR: 35 + 65 = 100.",
+         "EN LA RESTA EL GRANDE VA PRIMERO."
+        ]
        }
+      ],
+      "ejemplo": {
+       "motor": "control_resta",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "deshace_x",
+       "p": {}
       }
      }
     ],
     "recuerda": [
      {
-      "concepto": "LA FAMILIA",
-      "definicion": "TRES NÚMEROS ARMAN DOS SUMAS Y DOS RESTAS.",
-      "ejemplo": "35 + 15 = 50 Y 50 − 15 = 35"
+      "concepto": "FAMILIA",
+      "definicion": "TRES NÚMEROS QUE FORMAN DOS SUMAS Y DOS RESTAS.",
+      "ejemplo": "7, 6 Y 13."
      },
      {
-      "concepto": "DESHACER",
-      "definicion": "LA RESTA DESHACE LO QUE HIZO LA SUMA.",
-      "ejemplo": "100 − 40 = 60"
+      "concepto": "SUMA Y RESTA",
+      "definicion": "SI SABEMOS LA SUMA, SABEMOS LAS RESTAS DE LA FAMILIA.",
+      "ejemplo": "400 + 250 = 650, ENTONCES 650 − 250 = 400."
+     },
+     {
+      "concepto": "EL GRANDE PRIMERO",
+      "definicion": "EN LA RESTA EL NÚMERO MÁS GRANDE SE ESCRIBE PRIMERO.",
+      "ejemplo": "13 − 7, NO 7 − 13."
      }
     ]
    }
@@ -826,8 +954,25 @@
  "act": {
   "1": [
    {
+    "t": "fill_blank",
+    "p": "[[secuencia]] COMPLETÁ: 50 + 300 = 300 + ___ = ___",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "50"
+      ],
+      [
+       "350"
+      ]
+     ]
+    },
+    "e": "EL ORDEN NO CAMBIA EL RESULTADO.",
+    "n": "aplicar"
+   },
+   {
     "t": "numeric",
-    "p": "¿CUÁNTO ES 4 + 120? EMPEZÁ POR EL GRANDE.",
+    "p": "[[problema]] ¿CUÁNTO ES 4 + 120? EMPEZÁ POR EL GRANDE.",
     "o": {},
     "r": {
      "acepta": [
@@ -838,47 +983,427 @@
     "n": "aplicar"
    },
    {
-    "t": "true_false",
-    "p": "30 + 40 DA LO MISMO QUE 40 + 30.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "VERDADERO"
-    },
-    "e": "EN LA SUMA EL ORDEN NO CAMBIA.",
-    "n": "analizar"
-   },
-   {
-    "t": "fill_blank",
-    "p": "COMPLETÁ: 5 + 195 = 195 + 5 = ___",
-    "o": {},
-    "r": {
-     "huecos": [
-      [
-       "200"
-      ]
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA SUMA CON SU COMPAÑERA DADA VUELTA.",
+    "o": {
+     "izquierda": [
+      "2 + 98",
+      "6 + 94",
+      "5 + 195"
+     ],
+     "derecha": [
+      "98 + 2",
+      "94 + 6",
+      "195 + 5"
      ]
     },
-    "e": "195… 196, 197, 198, 199, 200.",
+    "r": {
+     "pares": {
+      "2 + 98": "98 + 2",
+      "6 + 94": "94 + 6",
+      "5 + 195": "195 + 5"
+     }
+    },
+    "e": "DAN LO MISMO.",
     "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "TOMI DICE QUE 8 − 3 ES IGUAL A 3 − 8. ¿TIENE RAZÓN?",
-    "o": [
-     "NO",
-     "SÍ"
-    ],
+    "t": "tap_text",
+    "p": "[[error]] TOMI DIO VUELTA CUENTAS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "30 + 40 = 40 + 30",
+      "8 − 3 = 3 − 8",
+      "2 + 98 = 98 + 2"
+     ],
+     "modo": "lineas"
+    },
     "r": {
-     "correcta": "NO"
+     "tocar": [
+      1
+     ]
     },
     "e": "EN LA RESTA EL ORDEN SÍ IMPORTA.",
     "n": "error"
    }
   ],
   "2": [
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA NÚMERO CON SU PAREJA AMIGA PARA LLEGAR A UN REDONDO.",
+    "o": {
+     "izquierda": [
+      "37",
+      "16",
+      "60"
+     ],
+     "derecha": [
+      "3",
+      "4",
+      "40"
+     ]
+    },
+    "r": {
+     "pares": {
+      "37": "3",
+      "16": "4",
+      "60": "40"
+     }
+    },
+    "e": "37 + 3 = 40, 16 + 4 = 20, 60 + 40 = 100.",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "[[problema]] ¿CUÁNTO ES 16 + 9 + 4?",
+    "o": {},
+    "r": {
+     "acepta": [
+      29
+     ]
+    },
+    "e": "16 + 4 = 20; 20 + 9 = 29.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] 50 + 23 + 50 → 50 + 50 = ___ → ___ + 23 = ___",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "100"
+      ],
+      [
+       "100"
+      ],
+      [
+       "123"
+      ]
+     ]
+    },
+    "e": "PRIMERO LA PAREJA AMIGA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] SOFI AGRUPÓ SUMAS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "8 + 45 + 2 = 55",
+      "37 + 25 + 3 = 62",
+      "70 + 18 + 30 = 118"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "37 + 25 + 3 = 65.",
+    "n": "error"
+   }
+  ],
+  "3": [
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA SUMA CON SU RESULTADO.",
+    "o": {
+     "izquierda": [
+      "25 + 26",
+      "15 + 16",
+      "200 + 199"
+     ],
+     "derecha": [
+      "51",
+      "31",
+      "399"
+     ]
+    },
+    "r": {
+     "pares": {
+      "25 + 26": "51",
+      "15 + 16": "31",
+      "200 + 199": "399"
+     }
+    },
+    "e": "DOBLE Y UNO MÁS O UNO MENOS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿AL DOBLE LE SUMO 1 O LE RESTO 1?",
+    "o": {
+     "elementos": [
+      "40 + 41",
+      "25 + 26",
+      "300 + 301",
+      "200 + 199",
+      "100 + 99",
+      "50 + 49"
+     ],
+     "categorias": [
+      "SUMO 1",
+      "RESTO 1"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "40 + 41": "SUMO 1",
+      "25 + 26": "SUMO 1",
+      "300 + 301": "SUMO 1",
+      "200 + 199": "RESTO 1",
+      "100 + 99": "RESTO 1",
+      "50 + 49": "RESTO 1"
+     }
+    },
+    "e": "MIRÁ SI EL SEGUNDO ES UNO MÁS O UNO MENOS.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] SI 30 + 30 = 60, ¿CUÁNTO ES 30 + 40?",
+    "o": [
+     "70",
+     "61"
+    ],
+    "r": {
+     "correcta": "70"
+    },
+    "e": "40 ES DIEZ MÁS QUE 30.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI USÓ DOBLES. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "50 + 51 = 101",
+      "30 + 40 = 61",
+      "100 + 99 = 199"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "30 + 40 = 70.",
+    "n": "error"
+   }
+  ],
+  "4": [
+   {
+    "t": "matching",
+    "p": "[[causas]] SI 45 + 55 = 100, UNÍ CADA CUENTA CON SU RESULTADO.",
+    "o": {
+     "izquierda": [
+      "55 + 45",
+      "100 − 55",
+      "100 − 45"
+     ],
+     "derecha": [
+      "100",
+      "45",
+      "55"
+     ]
+    },
+    "r": {
+     "pares": {
+      "55 + 45": "100",
+      "100 − 55": "45",
+      "100 − 45": "55"
+     }
+    },
+    "e": "SON DE LA MISMA FAMILIA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] FAMILIA 200, 300 Y 500: 200 + 300 = ___ ; 500 − 300 = ___ ; 500 − 200 = ___",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "500"
+      ],
+      [
+       "200"
+      ],
+      [
+       "300"
+      ]
+     ]
+    },
+    "e": "CUATRO CUENTAS CON LOS MISMOS NÚMEROS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "TOCÁ LAS CUENTAS DE LA FAMILIA 8, 5 Y 13.",
+    "o": [
+     "8 + 5 = 13",
+     "13 − 5 = 8",
+     "13 − 8 = 5",
+     "8 − 5 = 3"
+    ],
+    "r": {
+     "correctas": [
+      "8 + 5 = 13",
+      "13 − 5 = 8",
+      "13 − 8 = 5"
+     ]
+    },
+    "e": "8 − 5 = 3 NO USA EL 13.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] SOFI ESCRIBIÓ CUENTAS DE LA FAMILIA 60, 40 Y 100. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "60 + 40 = 100",
+      "40 − 100 = 60",
+      "100 − 60 = 40"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "EL GRANDE VA PRIMERO: 100 − 40 = 60.",
+    "n": "error"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] ¿CUÁNTO ES 6 + 94?",
+    "o": [
+     "100",
+     "154",
+     "90"
+    ],
+    "r": {
+     "correcta": "100"
+    },
+    "e": "94 + 6 = 100.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:6,0,h,5;0,1,v,5;6,2,v,5;4,0,h,7]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) EN LA SUMA NO CAMBIA EL RESULTADO ___ 2) PAREJA QUE DA UN REDONDO ___ 3) SUMAR UN NÚMERO CON ÉL MISMO ___ 4) TRES NÚMEROS CON CUATRO CUENTAS ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "ORDEN",
+       "orden"
+      ],
+      [
+       "AMIGA",
+       "amiga"
+      ],
+      [
+       "DOBLE",
+       "doble"
+      ],
+      [
+       "FAMILIA",
+       "familia"
+      ]
+     ]
+    },
+    "e": "ORDEN, AMIGA, DOBLE Y FAMILIA.",
+    "n": "recordar"
+   },
+   {
+    "t": "short_answer",
+    "p": "[[armar:DOBLE:🪞]] 45 + 45 ES EL… DE 45. ARMÁ LA PALABRA.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "DOBLE",
+      "doble",
+      "Doble",
+      "EL DOBLE",
+      "el doble",
+      "El doble"
+     ]
+    },
+    "e": "EL DOBLE DE 45 ES 90.",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "¿CUÁNTO ES 60 + 75 + 40?",
+    "o": {},
+    "r": {
+     "acepta": [
+      175
+     ]
+    },
+    "e": "60 + 40 = 100; 100 + 75 = 175.",
+    "n": "aplicar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "¿30 + 40 DA LO MISMO QUE 40 + 30?",
+    "o": [
+     "SÍ, EL ORDEN NO IMPORTA",
+     "NO, DA DISTINTO",
+     "SOLO SI SON IGUALES"
+    ],
+    "r": {
+     "correcta": "SÍ, EL ORDEN NO IMPORTA"
+    },
+    "e": "EN LA SUMA SE PUEDE DAR VUELTA.",
+    "n": "recordar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "numeric",
+    "p": "¿CUÁNTO ES 2 + 98?",
+    "o": {},
+    "r": {
+     "acepta": [
+      100
+     ]
+    },
+    "e": "98, 99, 100.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE 8 − 3 ES IGUAL A 3 − 8. ¿QUÉ LE DECÍS?",
+    "o": [
+     "NO, EN LA RESTA EL ORDEN IMPORTA",
+     "SÍ, EL ORDEN NUNCA IMPORTA",
+     "SÍ, LAS DOS CUENTAS DAN 5"
+    ],
+    "r": {
+     "correcta": "NO, EN LA RESTA EL ORDEN IMPORTA"
+    },
+    "e": "SOLO LA SUMA SE PUEDE DAR VUELTA.",
+    "n": "error"
+   }
+  ],
+  [
+   2,
    {
     "t": "numeric",
     "p": "¿CUÁNTO ES 37 + 25 + 3?",
@@ -888,118 +1413,77 @@
       65
      ]
     },
-    "e": "37 + 3 = 40. 40 + 25 = 65.",
+    "e": "37 + 3 = 40; 40 + 25 = 65.",
     "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "EN 60 + 75 + 40, ¿QUÉ CONVIENE JUNTAR PRIMERO?",
-    "o": [
-     "60 Y 40",
-     "60 Y 75",
-     "75 Y 40"
-    ],
-    "r": {
-     "correcta": "60 Y 40"
-    },
-    "e": "DAN 100.",
-    "n": "analizar"
-   },
-   {
-    "t": "matching",
-    "p": "UNÍ CADA NÚMERO CON SU AMIGO PARA LLEGAR A UN REDONDO.",
-    "o": {
-     "izquierda": [
-      "37",
-      "54",
-      "81"
-     ],
-     "derecha": [
-      "9",
-      "3",
-      "6"
-     ]
-    },
-    "r": {
-     "pares": {
-      "37": "3",
-      "54": "6",
-      "81": "9"
-     }
-    },
-    "e": "37 + 3 = 40, 54 + 6 = 60, 81 + 9 = 90.",
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "SOFI HIZO 37 + 25 + 3 Y LE DIO 62. ¿CUÁNTO DA?",
-    "o": [
-     "65",
-     "62",
-     "55"
-    ],
-    "r": {
-     "correcta": "65"
-    },
-    "e": "SE OLVIDÓ DE SUMAR EL 3: 37 + 3 = 40 Y 40 + 25 = 65.",
-    "n": "error"
    }
   ],
-  "3": [
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "EN 8 + 45 + 2, ¿QUÉ PAREJA CONVIENE JUNTAR PRIMERO?",
+    "o": [
+     "8 + 2",
+     "8 + 45",
+     "45 + 2"
+    ],
+    "r": {
+     "correcta": "8 + 2"
+    },
+    "e": "8 + 2 = 10, UN REDONDO.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
    {
     "t": "numeric",
-    "p": "SI 25 + 25 = 50, ¿CUÁNTO ES 25 + 26?",
+    "p": "¿CUÁNTO ES 70 + 18 + 30?",
+    "o": {},
+    "r": {
+     "acepta": [
+      118
+     ]
+    },
+    "e": "70 + 30 = 100; 100 + 18 = 118.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "numeric",
+    "p": "¿CUÁNTO ES 25 + 26?",
     "o": {},
     "r": {
      "acepta": [
       51
      ]
     },
-    "e": "UNO MÁS.",
+    "e": "25 + 25 = 50; UNO MÁS.",
     "n": "aplicar"
-   },
+   }
+  ],
+  [
+   3,
    {
-    "t": "matching",
-    "p": "UNÍ CADA SUMA CON SU RESULTADO.",
-    "o": {
-     "izquierda": [
-      "40 + 40",
-      "40 + 41",
-      "40 + 39"
-     ],
-     "derecha": [
-      "79",
-      "80",
-      "81"
-     ]
-    },
-    "r": {
-     "pares": {
-      "40 + 40": "80",
-      "40 + 41": "81",
-      "40 + 39": "79"
-     }
-    },
-    "e": "UNO MÁS, UNO MENOS.",
-    "n": "analizar"
-   },
-   {
-    "t": "fill_blank",
-    "p": "COMPLETÁ: 100 + 100 = 200, ENTONCES 100 + 99 = ___",
+    "t": "numeric",
+    "p": "¿CUÁNTO ES 200 + 199?",
     "o": {},
     "r": {
-     "huecos": [
-      [
-       "199"
-      ]
+     "acepta": [
+      399
      ]
     },
-    "e": "UNO MENOS.",
+    "e": "200 + 200 = 400; UNO MENOS.",
     "n": "aplicar"
-   },
+   }
+  ],
+  [
+   3,
    {
     "t": "multiple_choice",
-    "p": "TOMI SABE QUE 30 + 30 = 60 Y DICE QUE 30 + 40 = 61. ¿CUÁNTO ES?",
+    "p": "TOMI SABE 30 + 30 = 60. ¿CUÁNTO ES 30 + 40?",
     "o": [
      "70",
      "61",
@@ -1008,11 +1492,12 @@
     "r": {
      "correcta": "70"
     },
-    "e": "EL 40 TIENE DIEZ MÁS QUE EL 30: DA DIEZ MÁS.",
+    "e": "40 ES DIEZ MÁS QUE 30.",
     "n": "error"
    }
   ],
-  "4": [
+  [
+   4,
    {
     "t": "numeric",
     "p": "SI 70 + 30 = 100, ¿CUÁNTO ES 100 − 30?",
@@ -1022,48 +1507,30 @@
       70
      ]
     },
-    "e": "LA RESTA DESHACE LA SUMA.",
+    "e": "SON DE LA MISMA FAMILIA.",
     "n": "aplicar"
-   },
+   }
+  ],
+  [
+   4,
    {
-    "t": "multiple_choice",
-    "p": "¿CUÁL ES DE LA FAMILIA DE 25, 15 Y 40?",
-    "o": [
-     "40 MENOS 15",
-     "40 MÁS 15",
-     "25 MENOS 40"
-    ],
+    "t": "numeric",
+    "p": "SI 300 + 200 = 500, ¿CUÁNTO ES 500 − 200?",
+    "o": {},
     "r": {
-     "correcta": "40 MENOS 15"
-    },
-    "e": "TRES NÚMEROS, CUATRO CUENTAS.",
-    "n": "analizar"
-   },
-   {
-    "t": "ordering",
-    "p": "ARMÁ LA RESTA DE LA FAMILIA 60, 40 Y 100.",
-    "o": [
-     "40",
-     "=",
-     "100",
-     "60",
-     "−"
-    ],
-    "r": {
-     "orden": [
-      "100",
-      "−",
-      "40",
-      "=",
-      "60"
+     "acepta": [
+      300
      ]
     },
-    "e": "EL GRANDE VA PRIMERO: 100 − 40 = 60.",
+    "e": "SON DE LA MISMA FAMILIA.",
     "n": "aplicar"
-   },
+   }
+  ],
+  [
+   4,
    {
     "t": "multiple_choice",
-    "p": "SOFI DICE QUE 40 − 100 = 60. ¿CÓMO SE ESCRIBE BIEN?",
+    "p": "¿CÓMO SE ESCRIBE BIEN LA RESTA?",
     "o": [
      "100 − 40 = 60",
      "40 − 100 = 60",
@@ -1072,265 +1539,30 @@
     "r": {
      "correcta": "100 − 40 = 60"
     },
-    "e": "EN LA RESTA EL GRANDE VA PRIMERO.",
-    "n": "error"
-   }
-  ],
-  "5": [
-   {
-    "t": "numeric",
-    "p": "RELÁMPAGO. 2 + 98 = ___",
-    "o": {},
-    "r": {
-     "acepta": [
-      100
-     ]
-    },
-    "e": "98 + 2.",
-    "tiempo": 30,
-    "n": "aplicar"
-   },
-   {
-    "t": "numeric",
-    "p": "RELÁMPAGO. 6 + 17 + 4 = ___",
-    "o": {},
-    "r": {
-     "acepta": [
-      27
-     ]
-    },
-    "e": "6 + 4 = 10.",
-    "tiempo": 40,
-    "n": "aplicar"
-   },
-   {
-    "t": "numeric",
-    "p": "RELÁMPAGO. 50 + 51 = ___",
-    "o": {},
-    "r": {
-     "acepta": [
-      101
-     ]
-    },
-    "e": "DOBLE + 1.",
-    "tiempo": 30,
-    "n": "aplicar"
-   },
-   {
-    "t": "numeric",
-    "p": "RELÁMPAGO. 500 − 200 = ___",
-    "o": {},
-    "r": {
-     "acepta": [
-      300
-     ]
-    },
-    "e": "300 + 200 = 500.",
-    "tiempo": 30,
-    "n": "aplicar"
-   }
-  ]
- },
- "examen": [
-  [
-   1,
-   {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES 7 + 300?",
-    "o": {},
-    "r": {
-     "acepta": [
-      307
-     ]
-    },
-    "e": "300 + 7.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "true_false",
-    "p": "EN LA RESTA TAMBIÉN SE PUEDE DAR VUELTA: 8 − 3 = 3 − 8.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "FALSO"
-    },
-    "e": "SOLO EN LA SUMA.",
-    "n": "error"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "multiple_choice",
-    "p": "¿CUÁL DA LO MISMO QUE 150 + 20?",
-    "o": [
-     "20 + 150",
-     "150 − 20",
-     "15 + 20"
-    ],
-    "r": {
-     "correcta": "20 + 150"
-    },
-    "e": "EL ORDEN NO CAMBIA LA SUMA.",
-    "n": "analizar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES 16 + 9 + 4?",
-    "o": {},
-    "r": {
-     "acepta": [
-      29
-     ]
-    },
-    "e": "16 + 4 = 20.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES 50 + 23 + 50?",
-    "o": {},
-    "r": {
-     "acepta": [
-      123
-     ]
-    },
-    "e": "50 + 50 = 100.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "EN 8 + 45 + 2, ¿QUÉ JUNTO PRIMERO?",
-    "o": [
-     "8 Y 2",
-     "8 Y 45",
-     "45 Y 2"
-    ],
-    "r": {
-     "correcta": "8 Y 2"
-    },
-    "e": "DAN 10.",
-    "n": "analizar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "numeric",
-    "p": "SI 15 + 15 = 30, ¿CUÁNTO ES 15 + 16?",
-    "o": {},
-    "r": {
-     "acepta": [
-      31
-     ]
-    },
-    "e": "UNO MÁS.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "numeric",
-    "p": "SI 200 + 200 = 400, ¿CUÁNTO ES 200 + 199?",
-    "o": {},
-    "r": {
-     "acepta": [
-      399
-     ]
-    },
-    "e": "UNO MENOS.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "true_false",
-    "p": "SI 30 + 30 = 60, ENTONCES 30 + 40 = 61.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "FALSO"
-    },
-    "e": "SUBE 10: DA 70.",
-    "n": "error"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "numeric",
-    "p": "SI 45 + 55 = 100, ¿CUÁNTO ES 100 − 55?",
-    "o": {},
-    "r": {
-     "acepta": [
-      45
-     ]
-    },
-    "e": "LA RESTA DESHACE LA SUMA.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "matching",
-    "p": "UNÍ CADA RESTA CON LA SUMA QUE LA AYUDA.",
-    "o": {
-     "izquierda": [
-      "100 − 30",
-      "500 − 200",
-      "13 − 5"
-     ],
-     "derecha": [
-      "70 + 30",
-      "300 + 200",
-      "8 + 5"
-     ]
-    },
-    "r": {
-     "pares": {
-      "100 − 30": "70 + 30",
-      "500 − 200": "300 + 200",
-      "13 − 5": "8 + 5"
-     }
-    },
-    "e": "MISMA FAMILIA.",
-    "n": "analizar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "multiple_choice",
-    "p": "CON 8, 5 Y 13, ¿CUÁNTAS CUENTAS ARMO?",
-    "o": [
-     "4",
-     "2",
-     "3"
-    ],
-    "r": {
-     "correcta": "4"
-    },
-    "e": "DOS SUMAS Y DOS RESTAS.",
+    "e": "EL GRANDE VA PRIMERO.",
     "n": "recordar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multi_select",
+    "p": "TOCÁ LAS CUENTAS DE LA FAMILIA 25, 15 Y 40.",
+    "o": [
+     "25 + 15 = 40",
+     "40 − 15 = 25",
+     "40 − 25 = 15",
+     "25 − 15 = 10"
+    ],
+    "r": {
+     "correctas": [
+      "25 + 15 = 40",
+      "40 − 15 = 25",
+      "40 − 25 = 15"
+     ]
+    },
+    "e": "25 − 15 NO USA EL 40.",
+    "n": "analizar"
    }
   ]
  ]
