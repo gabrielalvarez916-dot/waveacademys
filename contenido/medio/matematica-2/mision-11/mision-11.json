@@ -131,13 +131,15 @@
     }
    ],
    "carpeta": [
-    "Rosa tenía 250 alfajores y hizo 140 más. ¿Cuántos tiene?",
-    "Rosa tenía 470 y vendió 130. ¿Cuántos le quedan?",
-    "Tomi tenía que sumar 200 + 140 y escribió 300. ¿Cuánto da bien?"
+    "ROSA TENÍA 250 PANES Y HIZO 140 MÁS. ¿CUÁNTOS TIENE?",
+    "ROSA TENÍA 470 Y VENDIÓ 130. ¿CUÁNTOS LE QUEDAN?",
+    "INVENTÁ UN PROBLEMA QUE SE RESUELVA CON 300 + 200 Y OTRO CON 300 − 200.",
+    "TOMI TENÍA QUE SUMAR 200 + 140 Y ESCRIBIÓ 300. ¿ESTÁ BIEN? ¿CUÁNTO DA?"
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -148,16 +150,20 @@
      "340"
     ],
     [
-     "340"
+     "MIS PROBLEMAS"
+    ],
+    [
+     "NO, 340"
     ]
    ],
    "soluciones": {
     "incompleto": "Restar. 33.",
     "solo": "500.",
     "carpeta": [
-     "390.",
-     "340.",
-     "340."
+     "SUMAMOS: 250 + 140 = 390.",
+     "RESTAMOS: 470 − 130 = 340.",
+     "POR EJEMPLO: TENÍA 300, GANÓ 200 (500). TENÍA 300, PERDIÓ 200 (100).",
+     "NO. 200 + 140 = 340."
     ]
    },
    "leccion": {
@@ -167,14 +173,14 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "SUMAR",
-        "texto": "SI EN EL PROBLEMA <b>LLEGAN</b>, SE HACEN O SE JUNTAN MÁS, SUMAMOS."
+        "texto": "CUANDO EN UN PROBLEMA LLEGAN MÁS COSAS, NOS REGALAN O GANAMOS, LA CANTIDAD CRECE Y LO RESOLVEMOS SUMANDO."
        },
        {
         "tipo": "lista",
         "items": [
-         "TENÍA 250 Y HIZO 140 MÁS: 250 + 140.",
-         "PALABRAS QUE AYUDAN: LLEGAN, GANA, JUNTA."
+         "TENÍA 145, LE REGALAN 30.",
+         "LLEGAN MÁS: SUMAMOS.",
+         "145 + 30 = 175."
         ]
        }
       ],
@@ -200,45 +206,42 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "RESTAR",
-        "texto": "SI ALGO <b>SE VA</b>, SE VENDE O SE PIERDE, RESTAMOS."
+        "texto": "CUANDO SE VAN COSAS, SE VENDEN, SE PIERDEN O SE ROMPEN, LA CANTIDAD BAJA Y LO RESOLVEMOS RESTANDO."
        },
        {
         "tipo": "lista",
         "items": [
-         "TENÍA 470 Y VENDIÓ 130: 470 − 130.",
-         "PALABRAS QUE AYUDAN: VENDE, PIERDE, REGALA."
+         "HABÍA 260 SILLAS, SE ROMPEN 40.",
+         "SE VAN: RESTAMOS.",
+         "260 − 40 = 220."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
-       "p": {
-        "modo": "problema",
-        "tipo": "quitar",
-        "esc": 50
-       }
+       "motor": "historia_cuenta",
+       "p": {}
       },
       "ejercicio": {
-       "motor": "primeros_x",
-       "p": {
-        "modo": "problema",
-        "tipo": "operacion",
-        "esc": 50
-       }
+       "motor": "suma_o_resta_x",
+       "p": {}
       }
      }
     ],
     "recuerda": [
      {
       "concepto": "AGREGAR",
-      "definicion": "SI LLEGA O SE JUNTA MÁS, HACEMOS UNA SUMA.",
-      "ejemplo": "250 + 140 = 390"
+      "definicion": "SI LLEGAN MÁS O NOS DAN, SUMAMOS.",
+      "ejemplo": "145 + 30 = 175."
      },
      {
       "concepto": "QUITAR",
-      "definicion": "SI SE VA O SE VENDE, HACEMOS UNA RESTA.",
-      "ejemplo": "470 − 130 = 340"
+      "definicion": "SI SE VAN, SE VENDEN O SE PIERDEN, RESTAMOS.",
+      "ejemplo": "260 − 40 = 220."
+     },
+     {
+      "concepto": "LA PALABRA CLAVE",
+      "definicion": "LEEMOS QUÉ PASA: ESA PALABRA NOS DICE QUÉ CUENTA HACER.",
+      "ejemplo": "«VENDE» ES RESTAR."
      }
     ]
    }
@@ -367,34 +370,40 @@
     }
    ],
    "carpeta": [
-    "¿Cuál camión lleva más alfajores?",
-    "Un camión tiene que llevar 500 cajas y ya cargó 270. ¿Cuántas más lleva?",
-    "Sofi dice que lleva 930 más. ¿Cuántos más lleva de verdad?"
+    "UN CAMIÓN LLEVA 580 CAJAS Y OTRO 350. ¿CUÁL LLEVA MÁS?",
+    "UN CAMIÓN TIENE QUE LLEVAR 500 CAJAS Y YA CARGÓ 270. ¿CUÁNTAS MÁS LLEVA?",
+    "ROSA HIZO 300 Y ANA 200. ¿CUÁNTOS MÁS HIZO ROSA? ¿Y CUÁNTOS MENOS ANA?",
+    "SOFI DICE QUE 580 − 350 = 930. ¿TIENE RAZÓN? ¿CUÁNTOS MÁS LLEVA?"
    ],
    "carpeta_nivel": [
-    "recordar",
     "aplicar",
+    "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
     [
      "580",
-     "el de 580"
+     "EL DE 580"
     ],
     [
      "230"
     ],
     [
-     "230"
+     "100"
+    ],
+    [
+     "NO, 230"
     ]
    ],
    "soluciones": {
     "incompleto": "760. 220.",
     "solo": "100.",
     "carpeta": [
-     "El de 580.",
-     "230.",
-     "230: Sofi sumó en vez de restar."
+     "EL DE 580.",
+     "500 − 270 = 230.",
+     "ROSA HIZO 100 MÁS Y ANA 100 MENOS.",
+     "NO. SUMÓ EN VEZ DE RESTAR: 230."
     ]
    },
    "leccion": {
@@ -404,29 +413,24 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "COMPARAR",
-        "texto": "PARA SABER QUIÉN TIENE MÁS, <b>COMPARAMOS</b> LOS NÚMEROS: PRIMERO LAS CENTENAS."
+        "texto": "PARA COMPARAR DOS CANTIDADES MIRAMOS CUÁL ES MAYOR: LA BARRA MÁS LARGA ES LA QUE TIENE MÁS."
        },
        {
         "tipo": "lista",
         "items": [
-         "450 ES MÁS QUE 320.",
-         "EL CAMIÓN DE 450 LLEVA MÁS."
+         "ROSA 470, ANA 320.",
+         "470 ES MÁS QUE 320.",
+         "ROSA TIENE MÁS."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
-       "p": {
-        "modo": "dinero2",
-        "que": "caro"
-       }
+       "motor": "barras_comparar",
+       "p": {}
       },
       "ejercicio": {
-       "motor": "primeros_x",
-       "p": {
-        "modo": "comparar3"
-       }
+       "motor": "comparar_cifras_x",
+       "p": {}
       }
      },
      {
@@ -434,14 +438,14 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "LA DIFERENCIA",
-        "texto": "PARA SABER <b>CUÁNTOS MÁS</b>, RESTAMOS EL GRANDE MENOS EL CHICO."
+        "texto": "PARA SABER CUÁNTOS MÁS TIENE UNO QUE OTRO, RESTAMOS EL NÚMERO CHICO AL GRANDE."
        },
        {
         "tipo": "lista",
         "items": [
-         "680 − 450 = 230.",
-         "NO SE SUMA."
+         "470 − 320 = 150.",
+         "ROSA TIENE 150 MÁS.",
+         "ANA TIENE 150 MENOS."
         ]
        }
       ],
@@ -454,25 +458,26 @@
        }
       },
       "ejercicio": {
-       "motor": "primeros_x",
-       "p": {
-        "modo": "problema",
-        "tipo": "comparar",
-        "esc": 50
-       }
+       "motor": "barras_comparar_x",
+       "p": {}
       }
      }
     ],
     "recuerda": [
      {
-      "concepto": "QUIÉN TIENE MÁS",
-      "definicion": "PARA SABERLO COMPARAMOS PRIMERO LAS CENTENAS.",
-      "ejemplo": "450 ES MÁS QUE 320"
+      "concepto": "COMPARAR",
+      "definicion": "MIRAMOS CUÁL DE LAS DOS CANTIDADES ES MAYOR.",
+      "ejemplo": "470 ES MÁS QUE 320."
      },
      {
       "concepto": "CUÁNTOS MÁS",
-      "definicion": "RESTAMOS EL NÚMERO GRANDE MENOS EL CHICO.",
-      "ejemplo": "680 − 450 = 230"
+      "definicion": "RESTAMOS EL CHICO AL GRANDE PARA SABER LA DIFERENCIA.",
+      "ejemplo": "470 − 320 = 150."
+     },
+     {
+      "concepto": "MÁS Y MENOS",
+      "definicion": "SI UNO TIENE 150 MÁS, EL OTRO TIENE 150 MENOS.",
+      "ejemplo": "ROSA 150 MÁS, ANA 150 MENOS."
      }
     ]
    }
@@ -601,13 +606,15 @@
     }
    ],
    "carpeta": [
-    "Rosa tiene 600 y quiere 1.000. ¿Cuántos le faltan?",
-    "Tiene 750 y quiere 1.000. ¿Cuántos le faltan?",
-    "Tomi dice que de 600 a 1.000 faltan 1.600. ¿Cuántos faltan?"
+    "ROSA TIENE 600 Y QUIERE 1.000. ¿CUÁNTOS LE FALTAN?",
+    "TIENE 750 Y QUIERE 1.000. ¿CUÁNTOS LE FALTAN?",
+    "HICISTE 250 Y TENÉS QUE HACER 300. RESOLVELO DE DOS FORMAS.",
+    "TOMI DICE QUE DE 600 A 1.000 FALTAN 1.600. ¿TIENE RAZÓN?"
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -618,16 +625,20 @@
      "250"
     ],
     [
-     "400"
+     "50"
+    ],
+    [
+     "NO, 400"
     ]
    ],
    "soluciones": {
     "incompleto": "800. 300.",
     "solo": "50.",
     "carpeta": [
-     "400.",
-     "250.",
-     "400: Tomi sumó los dos."
+     "400: 700, 800, 900, 1.000.",
+     "750 → 800 (+50) → 1.000 (+200): 250.",
+     "CONTANDO DE 250 A 300 Y RESTANDO 300 − 250: FALTAN 50.",
+     "NO. SUMÓ. FALTAN 400."
     ]
    },
    "leccion": {
@@ -637,25 +648,20 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "LO QUE FALTA",
-        "texto": "SI QUEREMOS LLEGAR A UN NÚMERO, <b>CONTAMOS PARA ADELANTE</b> DESDE LO QUE TENEMOS."
+        "texto": "PARA SABER CUÁNTO FALTA CONTAMOS PARA ADELANTE DESDE LO QUE HAY HASTA LO QUE QUEREMOS Y JUNTAMOS LOS SALTOS."
        },
        {
         "tipo": "lista",
         "items": [
-         "DE 600 A 1.000: 700, 800, 900, 1.000.",
-         "FALTAN 400."
+         "TENGO 450, QUIERO 800.",
+         "450 → 500 → 600 → 700 → 800.",
+         "UN SALTO DE 50 Y TRES DE 100: FALTAN 350."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
-       "p": {
-        "modo": "serie",
-        "de": 100,
-        "desde": 100,
-        "hasta": 500
-       }
+       "motor": "falta_hasta",
+       "p": {}
       },
       "ejercicio": {
        "motor": "primeros_x",
@@ -671,45 +677,60 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "CON UNA RESTA",
-        "texto": "TAMBIÉN PODEMOS <b>RESTAR</b>: LO QUE QUIERO MENOS LO QUE TENGO."
+        "texto": "LO QUE FALTA TAMBIÉN SE CALCULA CON UNA RESTA: A LO QUE QUEREMOS LE RESTAMOS LO QUE YA TENEMOS."
        },
        {
         "tipo": "lista",
         "items": [
-         "1.000 − 750 = 250.",
-         "700 − 450 = 250."
+         "QUIERO 900, TENGO 600.",
+         "900 − 600 = 300.",
+         "FALTAN 300."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
+       "motor": "cajas_resta",
        "p": {
-        "modo": "problema",
-        "tipo": "falta_resta",
-        "esc": 50
+        "esc": 100,
+        "cuentas": [
+         [
+          9,
+          6
+         ],
+         [
+          7,
+          3
+         ],
+         [
+          8,
+          2
+         ]
+        ]
        }
       },
       "ejercicio": {
-       "motor": "primeros_x",
+       "motor": "contar_adelante_x",
        "p": {
-        "modo": "problema",
-        "tipo": "falta_resta",
-        "esc": 50
+        "esc": 100
        }
       }
      }
     ],
     "recuerda": [
      {
-      "concepto": "CONTAR PARA ADELANTE",
-      "definicion": "CONTAMOS DESDE LO QUE TENEMOS HASTA LO QUE QUEREMOS.",
-      "ejemplo": "DE 600 A 1.000 FALTAN 400"
+      "concepto": "CUÁNTO FALTA",
+      "definicion": "CONTAMOS DESDE LO QUE HAY HASTA LO QUE QUEREMOS.",
+      "ejemplo": "DE 450 A 800 FALTAN 350."
      },
      {
-      "concepto": "RESTAR",
-      "definicion": "LO QUE QUEREMOS MENOS LO QUE TENEMOS.",
-      "ejemplo": "100 − 70 = 30"
+      "concepto": "CON UNA RESTA",
+      "definicion": "A LO QUE QUEREMOS LE RESTAMOS LO QUE TENEMOS.",
+      "ejemplo": "900 − 600 = 300."
+     },
+     {
+      "concepto": "SALTOS",
+      "definicion": "PRIMERO SALTAMOS AL CIEN Y DESPUÉS DE 100 EN 100.",
+      "ejemplo": "450 → 500 → 600."
      }
     ]
    }
@@ -842,13 +863,15 @@
     }
    ],
    "carpeta": [
-    "Rosa tenía 150 y hizo 250. ¿Cuántos tiene?",
-    "Después vende 120. ¿Cuántos le quedan?",
-    "Sofi contestó 400. ¿Qué se olvidó?"
+    "ROSA TENÍA 150 Y HIZO 250. ¿CUÁNTOS TIENE?",
+    "DESPUÉS VENDE 120. ¿CUÁNTOS LE QUEDAN?",
+    "TOMI TENÍA 50 FIGURITAS, GANÓ 30 Y REGALÓ 10. ESCRIBÍ LAS DOS CUENTAS.",
+    "SOFI CONTESTÓ 400 AL PROBLEMA DE ROSA. ¿QUÉ SE OLVIDÓ?"
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -859,67 +882,94 @@
      "280"
     ],
     [
-     "restar",
-     "restar 120",
-     "la segunda cuenta"
+     "70"
+    ],
+    [
+     "RESTAR",
+     "RESTAR 120",
+     "LA SEGUNDA CUENTA"
     ]
    ],
    "soluciones": {
     "incompleto": "80. 80 − 10 = 70.",
     "solo": "150.",
     "carpeta": [
-     "400.",
-     "280.",
-     "Se olvidó de restar los 120."
+     "150 + 250 = 400.",
+     "400 − 120 = 280.",
+     "50 + 30 = 80; 80 − 10 = 70.",
+     "SE OLVIDÓ DE RESTAR LOS 120 QUE VENDIÓ: QUEDAN 280."
     ]
    },
    "leccion": {
     "temas": [
      {
-      "titulo": "LEER TODO EL PROBLEMA",
+      "titulo": "PROBLEMAS DE DOS PASOS",
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "DOS CUENTAS",
-        "texto": "ALGUNOS PROBLEMAS NECESITAN <b>DOS CUENTAS</b>. PRIMERO LEEMOS TODO."
+        "texto": "EN ALGUNOS PROBLEMAS PASAN DOS COSAS: HACEMOS UNA CUENTA Y CON ESE RESULTADO HACEMOS LA OTRA."
        },
        {
         "tipo": "lista",
         "items": [
-         "TENÍA 150, HIZO 250 Y VENDIÓ 120.",
-         "HAY QUE SUMAR Y DESPUÉS RESTAR.",
-         "CON EL RESULTADO DE LA <b>PRIMERA</b> CUENTA HACEMOS LA <b>SEGUNDA</b>."
+         "HAY 320, HACE 180: 500.",
+         "DESPUÉS VENDE 260: 500 − 260 = 240.",
+         "LA RESPUESTA ES 240."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
+       "motor": "dos_pasos",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "dos_pasos_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "LEER TODO EL PROBLEMA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "ANTES DE EMPEZAR LEEMOS TODO EL PROBLEMA Y ANOTAMOS QUÉ PASA PRIMERO Y QUÉ PASA DESPUÉS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL TREN LLEVA 240. SUBEN 110. BAJAN 80.",
+         "PRIMERO SUMAMOS, DESPUÉS RESTAMOS.",
+         "SI NOS SALTEAMOS UN PASO, LA RESPUESTA DA MAL."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "historia_cuenta",
        "p": {
-        "modo": "problema",
-        "tipo": "dospasos",
-        "esc": 50
+        "dos": true
        }
       },
       "ejercicio": {
-       "motor": "primeros_x",
-       "p": {
-        "modo": "problema",
-        "tipo": "dospasos",
-        "esc": 50
-       }
+       "motor": "suma_o_resta_x",
+       "p": {}
       }
      }
     ],
     "recuerda": [
      {
-      "concepto": "DOS CUENTAS",
-      "definicion": "LEEMOS TODO Y VEMOS QUÉ CUENTAS HACEN FALTA.",
-      "ejemplo": "SUMAR Y DESPUÉS RESTAR"
+      "concepto": "DOS PASOS",
+      "definicion": "HACEMOS UNA CUENTA Y CON SU RESULTADO, LA OTRA.",
+      "ejemplo": "320 + 180 = 500; 500 − 260 = 240."
      },
      {
-      "concepto": "PASO A PASO",
-      "definicion": "USAMOS EL PRIMER RESULTADO PARA LA SEGUNDA CUENTA.",
-      "ejemplo": "150 + 250 = 400 Y 400 − 120 = 280"
+      "concepto": "LEER TODO",
+      "definicion": "LEEMOS EL PROBLEMA ENTERO ANTES DE HACER CUENTAS.",
+      "ejemplo": "SUBEN 110 Y BAJAN 80."
+     },
+     {
+      "concepto": "NO OLVIDAR",
+      "definicion": "SI FALTA UNA CUENTA, LA RESPUESTA QUEDA INCOMPLETA.",
+      "ejemplo": "SOLO 240 + 110 NO ALCANZA."
      }
     ]
    }
@@ -928,77 +978,415 @@
  "act": {
   "1": [
    {
+    "t": "classify",
+    "p": "[[esquema]] ¿SUMÁS O RESTÁS?",
+    "o": {
+     "elementos": [
+      "LE REGALAN",
+      "GANA",
+      "HACE MÁS",
+      "VENDE",
+      "PIERDE",
+      "SE VAN"
+     ],
+     "categorias": [
+      "SUMO",
+      "RESTO"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "LE REGALAN": "SUMO",
+      "GANA": "SUMO",
+      "HACE MÁS": "SUMO",
+      "VENDE": "RESTO",
+      "PIERDE": "RESTO",
+      "SE VAN": "RESTO"
+     }
+    },
+    "e": "SI LLEGAN MÁS SUMO; SI SE VAN, RESTO.",
+    "n": "analizar"
+   },
+   {
     "t": "numeric",
-    "p": "ROSA TENÍA 230 ALFAJORES Y HIZO 150 MÁS. ¿CUÁNTOS TIENE?",
+    "p": "[[problema]] TOMI TENÍA 125 FIGURITAS. LE REGALARON 40. ¿CUÁNTAS TIENE?",
+    "o": {},
+    "r": {
+     "acepta": [
+      165
+     ]
+    },
+    "e": "125 + 40 = 165.",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "EN EL TREN IBAN 48 PERSONAS. BAJARON 15. ¿CUÁNTAS VAN?",
+    "o": {},
+    "r": {
+     "acepta": [
+      33
+     ]
+    },
+    "e": "48 − 15 = 33.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI ELIGIÓ CUENTAS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "TENÍA 230, HIZO 150: 230 + 150",
+      "TENÍA 380, VENDIÓ 120: 380 + 120",
+      "TENÍA 90, PERDIÓ 20: 90 − 20"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "VENDIÓ: SE VAN, HAY QUE RESTAR. 380 − 120 = 260.",
+    "n": "error"
+   }
+  ],
+  "2": [
+   {
+    "t": "numeric",
+    "p": "[[problema]] TOMI TIENE 85 FIGURITAS Y SOFI 60. ¿CUÁNTAS MENOS TIENE SOFI?",
+    "o": {},
+    "r": {
+     "acepta": [
+      25
+     ]
+    },
+    "e": "85 − 60 = 25.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] UN CAMIÓN LLEVA 760 Y OTRO 540. ¿CUÁL LLEVA MÁS?",
+    "o": [
+     "EL DE 760",
+     "EL DE 540"
+    ],
+    "r": {
+     "correcta": "EL DE 760"
+    },
+    "e": "7 CENTENAS ES MÁS QUE 5.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA COMPARACIÓN CON LA DIFERENCIA.",
+    "o": {
+     "izquierda": [
+      "760 Y 540",
+      "450 Y 320",
+      "300 Y 200"
+     ],
+     "derecha": [
+      "220",
+      "130",
+      "100"
+     ]
+    },
+    "r": {
+     "pares": {
+      "760 Y 540": "220",
+      "450 Y 320": "130",
+      "300 Y 200": "100"
+     }
+    },
+    "e": "RESTÁ EL CHICO AL GRANDE.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] SOFI COMPARÓ. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "450 Y 320: 130 MÁS",
+      "580 Y 350: 930 MÁS",
+      "300 Y 200: 100 MÁS"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "HAY QUE RESTAR: 580 − 350 = 230.",
+    "n": "error"
+   }
+  ],
+  "3": [
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] TENGO 500 Y QUIERO 800: 500 → 600 → ___ → 800. FALTAN ___",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "700"
+      ],
+      [
+       "300"
+      ]
+     ]
+    },
+    "e": "TRES SALTOS DE 100.",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "[[problema]] TOMI TIENE 70 FIGURITAS Y QUIERE 100. ¿CUÁNTAS LE FALTAN?",
+    "o": {},
+    "r": {
+     "acepta": [
+      30
+     ]
+    },
+    "e": "80, 90, 100: TRES SALTOS DE 10.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] UNÍ CADA PROBLEMA CON LO QUE FALTA.",
+    "o": {
+     "izquierda": [
+      "TENGO 350, QUIERO 500",
+      "TENGO 750, QUIERO 1.000",
+      "TENGO 250, QUIERO 300"
+     ],
+     "derecha": [
+      "150",
+      "250",
+      "50"
+     ]
+    },
+    "r": {
+     "pares": {
+      "TENGO 350, QUIERO 500": "150",
+      "TENGO 750, QUIERO 1.000": "250",
+      "TENGO 250, QUIERO 300": "50"
+     }
+    },
+    "e": "CONTÁ DESDE LO QUE HAY.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] TENGO 600 Y QUIERO 1.000. ¿QUIÉN TIENE RAZÓN?",
+    "o": [
+     "SOFI: FALTAN 400",
+     "TOMI: FALTAN 1.600"
+    ],
+    "r": {
+     "correcta": "SOFI: FALTAN 400"
+    },
+    "e": "TOMI SUMÓ EN VEZ DE CONTAR LO QUE FALTA.",
+    "n": "analizar"
+   }
+  ],
+  "4": [
+   {
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ CÓMO RESOLVER: «HABÍA 400, HIZO 200 Y VENDIÓ 350».",
+    "o": [
+     "RESPONDO: QUEDAN 250.",
+     "LEO TODO EL PROBLEMA.",
+     "SUMO: 400 + 200 = 600.",
+     "RESTO: 600 − 350 = 250."
+    ],
+    "r": {
+     "orden": [
+      "LEO TODO EL PROBLEMA.",
+      "SUMO: 400 + 200 = 600.",
+      "RESTO: 600 − 350 = 250.",
+      "RESPONDO: QUEDAN 250."
+     ]
+    },
+    "e": "PRIMERO LO QUE PASA PRIMERO.",
+    "n": "analizar"
+   },
+   {
+    "t": "numeric",
+    "p": "[[problema]] IBAN 30 PERSONAS. SUBIERON 15. BAJARON 20. ¿CUÁNTAS VAN?",
+    "o": {},
+    "r": {
+     "acepta": [
+      25
+     ]
+    },
+    "e": "30 + 15 = 45; 45 − 20 = 25.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "TOMI TENÍA 50, GANÓ 30 Y REGALÓ 10: 50 + 30 = ___ ; ___ − 10 = ___",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "80"
+      ],
+      [
+       "80"
+      ],
+      [
+       "70"
+      ]
+     ]
+    },
+    "e": "LA SEGUNDA CUENTA USA EL RESULTADO DE LA PRIMERA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] SOFI RESOLVIÓ: «TENÍA 150, HIZO 250, VENDIÓ 120». TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "150 + 250 = 400",
+      "RESPUESTA: 400",
+      "SE LEYÓ TODO EL PROBLEMA"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "FALTÓ RESTAR 120: QUEDAN 280.",
+    "n": "error"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] ROSA TENÍA 300, HIZO 100 Y VENDIÓ 250. ¿CUÁNTOS TIENE?",
+    "o": [
+     "150",
+     "400",
+     "650"
+    ],
+    "r": {
+     "correcta": "150"
+    },
+    "e": "300 + 100 = 400; 400 − 250 = 150.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:0,2,v,5;4,2,h,6;1,5,v,5;0,0,h,5]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) LO HACEMOS SI LLEGAN MÁS ___ 2) LO HACEMOS SI SE VAN ___ 3) LO QUE HAY QUE AGREGAR PARA LLEGAR ___ 4) ALGUNOS PROBLEMAS TIENEN DOS ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "SUMAR",
+       "sumar"
+      ],
+      [
+       "RESTAR",
+       "restar"
+      ],
+      [
+       "FALTA",
+       "falta"
+      ],
+      [
+       "PASOS",
+       "pasos"
+      ]
+     ]
+    },
+    "e": "SUMAR, RESTAR, FALTA Y PASOS.",
+    "n": "recordar"
+   },
+   {
+    "t": "short_answer",
+    "p": "[[armar:RESTAR:➖]] SI SE VENDEN O SE PIERDEN COSAS, HAY QUE… ARMÁ LA PALABRA.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "RESTAR",
+      "restar",
+      "Restar",
+      "RESTO",
+      "resto",
+      "Resto"
+     ]
+    },
+    "e": "SI SE VAN, RESTAMOS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "ROSA HIZO 300 Y ANA 200. ¿CUÁNTOS MÁS HIZO ROSA?",
+    "o": {},
+    "r": {
+     "acepta": [
+      100
+     ]
+    },
+    "e": "300 − 200 = 100.",
+    "n": "aplicar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "numeric",
+    "p": "ROSA TENÍA 230 Y HIZO 150 MÁS. ¿CUÁNTOS TIENE?",
     "o": {},
     "r": {
      "acepta": [
       380
      ]
     },
-    "e": "LLEGAN MÁS: SUMAMOS.",
-    "n": "aplicar",
-    "neutro": {
-     "p": "ROSA TENÍA 230 GALLETAS E HIZO 150 MÁS. ¿CUÁNTAS TIENE?"
-    }
-   },
-   {
-    "t": "classify",
-    "p": "¿SE SUMA O SE RESTA?",
-    "o": {
-     "elementos": [
-      "HIZO 100 MÁS",
-      "VENDIÓ 50",
-      "LE REGALARON 30",
-      "SE ROMPIERON 20"
-     ],
-     "categorias": [
-      "SUMA",
-      "RESTA"
-     ]
-    },
-    "r": {
-     "categorias": {
-      "HIZO 100 MÁS": "SUMA",
-      "VENDIÓ 50": "RESTA",
-      "LE REGALARON 30": "SUMA",
-      "SE ROMPIERON 20": "RESTA"
-     }
-    },
-    "e": "AGREGAR ES SUMAR, QUITAR ES RESTAR.",
-    "n": "analizar"
-   },
+    "e": "230 + 150 = 380.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
    {
     "t": "numeric",
-    "p": "[[problema]] ROSA TENÍA 470 ALFAJORES Y VENDIÓ 130. ¿CUÁNTOS LE QUEDAN?",
+    "p": "ROSA TENÍA 380 Y VENDIÓ 120. ¿CUÁNTOS LE QUEDAN?",
     "o": {},
     "r": {
      "acepta": [
-      340
+      260
      ]
     },
-    "e": "SE VAN: 470 − 130 = 340.",
-    "n": "aplicar",
-    "neutro": {
-     "p": "ROSA TENÍA 470 GALLETAS Y VENDIÓ 130. ¿CUÁNTAS LE QUEDAN?"
-    }
-   },
-   {
-    "t": "multiple_choice",
-    "p": "TOMI RESOLVIÓ «TENÍA 470 Y VENDIÓ 130» SUMANDO: 600. ¿CUÁNTO DA BIEN?",
-    "o": [
-     "340",
-     "600",
-     "470"
-    ],
-    "r": {
-     "correcta": "340"
-    },
-    "e": "SI VENDE, LE QUEDAN MENOS: RESTAMOS.",
-    "n": "error"
+    "e": "380 − 120 = 260.",
+    "n": "aplicar"
    }
   ],
-  "2": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "«PIERDE 20 BOLITAS». ¿QUÉ CUENTA HACÉS?",
+    "o": [
+     "UNA RESTA",
+     "UNA SUMA",
+     "NINGUNA"
+    ],
+    "r": {
+     "correcta": "UNA RESTA"
+    },
+    "e": "SE VAN: RESTAMOS.",
+    "n": "recordar"
+   }
+  ],
+  [
+   2,
    {
     "t": "numeric",
     "p": "ROSA HIZO 450 Y ANA 320. ¿CUÁNTOS MÁS HIZO ROSA?",
@@ -1010,92 +1398,77 @@
     },
     "e": "450 − 320 = 130.",
     "n": "aplicar"
-   },
-   {
-    "t": "true_false",
-    "p": "PARA SABER CUÁNTOS MÁS, SIEMPRE SE SUMA.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "FALSO"
-    },
-    "e": "SE RESTA EL CHICO AL GRANDE.",
-    "n": "error"
-   },
+   }
+  ],
+  [
+   2,
    {
     "t": "multiple_choice",
-    "p": "UN CAMIÓN LLEVA 380 CAJAS Y OTRO 250. ¿CUÁL LLEVA MÁS?",
+    "p": "PARA SABER CUÁNTOS MÁS TIENE UNO QUE OTRO…",
     "o": [
-     "EL DE 380",
-     "EL DE 250"
+     "RESTO EL CHICO AL GRANDE",
+     "SUMO LOS DOS",
+     "RESTO EL GRANDE AL CHICO"
     ],
     "r": {
-     "correcta": "EL DE 380"
+     "correcta": "RESTO EL CHICO AL GRANDE"
     },
-    "e": "3 CENTENAS ES MÁS QUE 2.",
-    "n": "aplicar"
-   },
+    "e": "ASÍ SALE LA DIFERENCIA.",
+    "n": "recordar"
+   }
+  ],
+  [
+   2,
    {
-    "t": "fill_blank",
-    "p": "COMPLETÁ: 380 − 250 = ___ CAJAS MÁS",
+    "t": "multiple_choice",
+    "p": "SOFI DICE QUE 760 − 540 = 1.300. ¿CUÁNTO DA?",
+    "o": [
+     "220",
+     "1.300",
+     "200"
+    ],
+    "r": {
+     "correcta": "220"
+    },
+    "e": "HAY QUE RESTAR, NO SUMAR.",
+    "n": "error"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "numeric",
+    "p": "TENGO 500 Y QUIERO 800. ¿CUÁNTO FALTA?",
     "o": {},
     "r": {
-     "huecos": [
-      [
-       "130"
-      ]
+     "acepta": [
+      300
      ]
     },
-    "e": "380 − 250 = 130.",
+    "e": "600, 700, 800: TRES SALTOS DE 100.",
     "n": "aplicar"
    }
   ],
-  "3": [
+  [
+   3,
    {
     "t": "numeric",
-    "p": "ROSA TIENE 350 Y QUIERE 500. ¿CUÁNTOS LE FALTAN?",
+    "p": "ROSA HIZO 350 Y TIENE QUE ENTREGAR 500. ¿CUÁNTOS LE FALTAN?",
     "o": {},
     "r": {
      "acepta": [
       150
      ]
     },
-    "e": "DE 350 A 500 HAY 150.",
+    "e": "350 → 400 → 500: 50 + 100.",
     "n": "aplicar"
-   },
+   }
+  ],
+  [
+   3,
    {
     "t": "multiple_choice",
-    "p": "TOMI TIENE 70 Y QUIERE 100. ¿QUÉ CUENTA SIRVE?",
-    "o": [
-     "RESTAR 100 MENOS 70",
-     "SUMAR 100 MÁS 70",
-     "RESTAR 70 MENOS 100"
-    ],
-    "r": {
-     "correcta": "RESTAR 100 MENOS 70"
-    },
-    "e": "LO QUE QUIERO MENOS LO QUE HAY.",
-    "n": "analizar"
-   },
-   {
-    "t": "fill_blank",
-    "p": "COMPLETÁ: TENGO 750 Y QUIERO 1.000. ME FALTAN ___",
-    "o": {},
-    "r": {
-     "huecos": [
-      [
-       "250"
-      ]
-     ]
-    },
-    "e": "750 + 250 = 1.000.",
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "TOMI DICE QUE DE 600 A 1.000 FALTAN 1.600. ¿CUÁNTOS FALTAN?",
+    "p": "TOMI DICE QUE DE 600 A 1.000 FALTAN 1.600. ¿CUÁNTO FALTA?",
     "o": [
      "400",
      "1.600",
@@ -1104,11 +1477,12 @@
     "r": {
      "correcta": "400"
     },
-    "e": "700, 800, 900, 1.000: FALTAN 400.",
+    "e": "CONTAMOS DESDE 600 HASTA 1.000.",
     "n": "error"
    }
   ],
-  "4": [
+  [
+   4,
    {
     "t": "numeric",
     "p": "ROSA TENÍA 400, HIZO 200 Y VENDIÓ 350. ¿CUÁNTOS TIENE?",
@@ -1118,294 +1492,65 @@
       250
      ]
     },
-    "e": "400 + 200 = 600. 600 − 350 = 250.",
+    "e": "400 + 200 = 600; 600 − 350 = 250.",
     "n": "aplicar"
-   },
+   }
+  ],
+  [
+   4,
    {
-    "t": "ordering",
-    "p": "ORDENÁ LOS PASOS DEL PROBLEMA.",
-    "o": [
-     "RESTO LO QUE VENDIÓ",
-     "LEO TODO",
-     "SUMO LO QUE HIZO"
-    ],
+    "t": "fill_blank",
+    "p": "TOMI TENÍA 50, GANÓ 30 Y REGALÓ 10. 50 + 30 = ___ Y DESPUÉS ___ − 10 = 70",
+    "o": {},
     "r": {
-     "orden": [
-      "LEO TODO",
-      "SUMO LO QUE HIZO",
-      "RESTO LO QUE VENDIÓ"
+     "huecos": [
+      [
+       "80"
+      ],
+      [
+       "80"
+      ]
      ]
     },
-    "e": "PRIMERO LEO, DESPUÉS CADA PASO.",
-    "n": "analizar"
-   },
+    "e": "LA SEGUNDA CUENTA USA EL PRIMER RESULTADO.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
    {
     "t": "multiple_choice",
-    "p": "SOFI RESOLVIÓ «TENÍA 150, HIZO 250 Y VENDIÓ 120» Y CONTESTÓ 400. ¿QUÉ SE OLVIDÓ?",
+    "p": "SOFI CONTESTÓ 400 A «TENÍA 150, HIZO 250, VENDIÓ 120». ¿QUÉ SE OLVIDÓ?",
     "o": [
-     "RESTAR LO QUE VENDIÓ",
-     "SUMAR LO QUE HIZO",
+     "RESTAR LOS 120",
+     "SUMAR LOS 150",
      "NADA"
     ],
     "r": {
-     "correcta": "RESTAR LO QUE VENDIÓ"
+     "correcta": "RESTAR LOS 120"
     },
-    "e": "400 − 120 = 280.",
-    "n": "error"
-   },
-   {
-    "t": "numeric",
-    "p": "[[problema]] EN LA FÁBRICA HABÍA 300 CAJAS, LLEGARON 200 Y SE LLEVARON 150. ¿CUÁNTAS QUEDAN?",
-    "o": {},
-    "r": {
-     "acepta": [
-      350
-     ]
-    },
-    "e": "300 + 200 = 500 Y 500 − 150 = 350.",
-    "n": "analizar"
-   }
-  ],
-  "5": [
-   {
-    "t": "numeric",
-    "p": "RELÁMPAGO. TENÍA 200 Y LLEGARON 300. ¿CUÁNTOS HAY?",
-    "o": {},
-    "r": {
-     "acepta": [
-      500
-     ]
-    },
-    "e": "200 + 300.",
-    "tiempo": 40,
-    "n": "aplicar"
-   },
-   {
-    "t": "numeric",
-    "p": "RELÁMPAGO. TENÍA 600 Y SE FUERON 200. ¿CUÁNTOS QUEDAN?",
-    "o": {},
-    "r": {
-     "acepta": [
-      400
-     ]
-    },
-    "e": "600 − 200.",
-    "tiempo": 40,
-    "n": "aplicar"
-   },
-   {
-    "t": "numeric",
-    "p": "RELÁMPAGO. HAY 80 Y QUIERO 100. ¿CUÁNTOS FALTAN?",
-    "o": {},
-    "r": {
-     "acepta": [
-      20
-     ]
-    },
-    "e": "80, 90, 100.",
-    "tiempo": 30,
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. «SE FUERON» ES…",
-    "o": [
-     "RESTAR",
-     "SUMAR"
-    ],
-    "r": {
-     "correcta": "RESTAR"
-    },
-    "e": "QUITAR ES RESTAR.",
-    "tiempo": 30,
-    "n": "recordar"
-   }
-  ]
- },
- "examen": [
-  [
-   1,
-   {
-    "t": "numeric",
-    "p": "EN LA FÁBRICA HAY 320 ALFAJORES. HACEN 250 MÁS. ¿CUÁNTOS HAY?",
-    "o": {},
-    "r": {
-     "acepta": [
-      570
-     ]
-    },
-    "e": "320 + 250 = 570.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "numeric",
-    "p": "HABÍA 680 ALFAJORES. SE VENDIERON 250. ¿CUÁNTOS QUEDAN?",
-    "o": {},
-    "r": {
-     "acepta": [
-      430
-     ]
-    },
-    "e": "680 − 250 = 430.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "multiple_choice",
-    "p": "«SE VENDIERON 250». ¿QUÉ CUENTA HAGO?",
-    "o": [
-     "RESTA",
-     "SUMA"
-    ],
-    "r": {
-     "correcta": "RESTA"
-    },
-    "e": "SE VAN: RESTAMOS.",
-    "n": "analizar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "numeric",
-    "p": "UN CAMIÓN LLEVA 760 Y OTRO 540. ¿CUÁNTOS MÁS LLEVA EL PRIMERO?",
-    "o": {},
-    "r": {
-     "acepta": [
-      220
-     ]
-    },
-    "e": "760 − 540 = 220.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "true_false",
-    "p": "SI ROSA HIZO 300 Y ANA 200, ROSA HIZO 500 MÁS.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "FALSO"
-    },
-    "e": "300 − 200 = 100 MÁS.",
-    "n": "error"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "TOMI TIENE 85 Y SOFI 60. ¿QUIÉN TIENE MÁS?",
-    "o": [
-     "TOMI",
-     "SOFI"
-    ],
-    "r": {
-     "correcta": "TOMI"
-    },
-    "e": "85 ES MÁS QUE 60.",
-    "n": "recordar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "numeric",
-    "p": "ROSA TIENE 750 Y QUIERE 1000. ¿CUÁNTOS LE FALTAN?",
-    "o": {},
-    "r": {
-     "acepta": [
-      250
-     ]
-    },
-    "e": "1000 − 750 = 250.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "numeric",
-    "p": "HAY 400 Y QUIERO 900. ¿CUÁNTOS FALTAN?",
-    "o": {},
-    "r": {
-     "acepta": [
-      500
-     ]
-    },
-    "e": "500, 600, 700, 800, 900.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "true_false",
-    "p": "TOMI DICE: DE 600 A 1000 FALTAN 1600.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "FALSO"
-    },
-    "e": "FALTAN 400.",
+    "e": "QUEDAN 280.",
     "n": "error"
    }
   ],
   [
    4,
    {
-    "t": "numeric",
-    "p": "IBAN 30 PERSONAS. SUBIERON 15 Y BAJARON 20. ¿CUÁNTAS VAN?",
-    "o": {},
-    "r": {
-     "acepta": [
-      25
-     ]
-    },
-    "e": "30 + 15 = 45. 45 − 20 = 25.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "numeric",
-    "p": "ROSA TENÍA 300, HIZO 100 Y VENDIÓ 250. ¿CUÁNTOS TIENE?",
-    "o": {},
-    "r": {
-     "acepta": [
-      150
-     ]
-    },
-    "e": "300 + 100 = 400. 400 − 250 = 150.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "multiple_choice",
-    "p": "EN UN PROBLEMA DE DOS PASOS, ¿QUÉ HACÉS CON EL PRIMER RESULTADO?",
+    "t": "ordering",
+    "p": "ORDENÁ LOS PASOS PARA RESOLVER UN PROBLEMA.",
     "o": [
-     "LO USO EN LA OTRA CUENTA",
-     "LO TACHO",
-     "ES LA RESPUESTA"
+     "RESPONDO LA PREGUNTA.",
+     "LEO TODO EL PROBLEMA.",
+     "HAGO LAS CUENTAS EN ORDEN."
     ],
     "r": {
-     "correcta": "LO USO EN LA OTRA CUENTA"
+     "orden": [
+      "LEO TODO EL PROBLEMA.",
+      "HAGO LAS CUENTAS EN ORDEN.",
+      "RESPONDO LA PREGUNTA."
+     ]
     },
-    "e": "PASO POR PASO.",
+    "e": "LEER, CALCULAR Y RESPONDER.",
     "n": "analizar"
    }
   ]

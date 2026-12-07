@@ -397,6 +397,10 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Matemática (Medio) | `canje_resta` / `canje_resta_x` | Resta cuando no alcanza: abrir un paquete de 10 (p.cuentas). Práctica: paquetes que quedan, sueltos y unidades del resultado. |
 | Matemática (Medio) | `control_resta` / `deshace_x` | La suma deshace la resta: sumar lo que quedó y lo que se sacó (p.cuentas). Práctica: hacer la suma de control. |
 | Matemática (Medio) | `error_resta` / `control_resta_x` | Encontrar el error de una resta con la suma de control (p.casos [[a, b, resultado]]). Práctica: ¿está bien o hay error? |
+| Matemática (Medio) | `historia_cuenta` / `suma_o_resta_x` | Problema contado como historia: la palabra clave dice si se suma o se resta (`dos: true` para problemas de dos pasos). Práctica: elegir la cuenta. |
+| Matemática (Medio) | `barras_comparar` / `barras_comparar_x` | Comparar dos cantidades con barras: quién tiene más y cuántos más (p.casos [[nombre, n, nombre, n]]). Práctica: la diferencia. |
+| Matemática (Medio) | `falta_hasta` | Cuánto falta de un número a otro con saltos hasta el cien y de 100 en 100 (p.casos [[tengo, quiero]]). Solo ejemplo. |
+| Matemática (Medio) | `dos_pasos` / `dos_pasos_x` | Problema de dos pasos en una cadena de cajas: el resultado de la primera cuenta se usa en la segunda (p.casos). Práctica: las dos cuentas. |
 | Matemática (Medio) | (opción) | `encolumnar` / `encolumnar_x` aceptan `op: "resta"`. |
 | Matemática (Medio) | (opción) | `suma_cdu` acepta `u: true` para resolver desde las unidades. |
 | Matemática (Medio) | (opciones) | `falta_recta` y `pareja100`/`pareja100_x` aceptan `resta: true` (100 − n); `suma_cdu`/`suma_cdu_x` aceptan `op: "resta"`. |
