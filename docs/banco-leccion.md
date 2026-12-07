@@ -388,6 +388,9 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Matemática (Medio) | `falta_recta` | Cuánto falta para 100 desde un número no redondo: salto al redondo y después al 100 (p.nums). Solo ejemplo. |
 | Matemática (Medio) | `suma_cdu` / `suma_cdu_x` | Sumar desarmando en columnas C, D y U, sin dificultad (p.cuentas). Práctica: cada parte y el total. |
 | Matemática (Medio) | `dobles` / `dobles_x` | El doble como espejo y con la cuenta chica (p.nums). Práctica: elegir el doble. |
+| Matemática (Medio) | `cajas_resta` / `cajas_resta_x` | Restar cienes o dieces sacando cajas de 100 o paquetes de 10 y la cuenta chica (p.esc, p.cuentas). Práctica: la resta con piezas tachadas. |
+| Matemática (Medio) | `contar_adelante_x` | Restar contando para adelante con saltos de 10 o de 100 (p.esc). Solo ejercicio. |
+| Matemática (Medio) | (opciones) | `falta_recta` y `pareja100`/`pareja100_x` aceptan `resta: true` (100 − n); `suma_cdu`/`suma_cdu_x` aceptan `op: "resta"`. |
 | Inglés | `vocab` / `vocab_x` | `tema`: numbers, colours, family, body, animals, food, clothes, house, weather, feelings, places, jobs; práctica `modo`: escuchar, leer. Con audio 🔊 |
 | Inglés | `rutina` / `rutina_x` | daily routine con reloj (o'clock) |
 | Inglés | `frase_en` / `frase_en_x` | quién + qué hace + el resto |

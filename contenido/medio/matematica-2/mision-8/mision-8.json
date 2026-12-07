@@ -134,13 +134,15 @@
     }
    ],
    "carpeta": [
-    "¿Cuánto es 700 − 400?",
-    "¿Cuánto es 90 − 60?",
-    "Tomi dice que 58 − 6 es 2. ¿Cuánto es?"
+    "¿CUÁNTO ES 700 − 400?",
+    "¿CUÁNTO ES 90 − 60?",
+    "ESCRIBÍ TRES RESTAS QUE SE RESUELVAN CON 8 − 5 = 3. ¿EN QUÉ SE PARECEN?",
+    "TOMI DICE QUE 58 − 6 ES 2. ¿TIENE RAZÓN? ¿CUÁNTO ES?"
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -151,16 +153,20 @@
      "30"
     ],
     [
-     "52"
+     "MIS RESTAS"
+    ],
+    [
+     "NO, 52"
     ]
    ],
    "soluciones": {
     "incompleto": "3. 30.",
     "solo": "35.",
     "carpeta": [
-     "300.",
-     "30.",
-     "52: el 5 de las decenas queda igual."
+     "300: 7 − 4 = 3 CAJAS.",
+     "30: 9 − 6 = 3 PAQUETES.",
+     "8 − 5 = 3, 80 − 50 = 30 Y 800 − 500 = 300. USAN LA MISMA CUENTA CHICA.",
+     "NO. SOLO SE RESTAN LOS SUELTOS: 8 − 6 = 2. QUEDA 52."
     ]
    },
    "leccion": {
@@ -170,33 +176,26 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "CUENTA CHICA",
-        "texto": "PARA RESTAR <b>CENTENAS</b> O <b>DECENAS</b>, PENSAMOS LA CUENTA CHICA."
+        "texto": "PARA RESTAR CIENES O DIECES SACAMOS CAJAS O PAQUETES: HACEMOS LA CUENTA CHICA Y DESPUÉS AGREGAMOS LOS CEROS."
        },
        {
         "tipo": "lista",
         "items": [
-         "900 − 400: 9 − 4 = 5, SON 500.",
-         "90 − 60: 9 − 6 = 3, SON 30."
+         "700 − 300: TENGO 7 CAJAS Y SACO 3.",
+         "7 − 3 = 4 CAJAS.",
+         "700 − 300 = 400."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
+       "motor": "cajas_resta",
        "p": {
-        "modo": "mental",
-        "que": "chica",
-        "esc": 100,
-        "op": "resta"
+        "esc": 100
        }
       },
       "ejercicio": {
-       "motor": "primeros_x",
-       "p": {
-        "modo": "mental",
-        "que": "chica",
-        "op": "resta"
-       }
+       "motor": "cajas_resta_x",
+       "p": {}
       }
      },
      {
@@ -204,14 +203,14 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "SOLO LAS UNIDADES",
-        "texto": "SI RESTAMOS <b>SUELTOS</b>, CAMBIAN SOLO LAS UNIDADES."
+        "texto": "SI RESTAMOS UN NÚMERO DE UNA CIFRA Y ALCANZAN LOS SUELTOS, SOLO CAMBIA LA CIFRA DE LAS UNIDADES."
        },
        {
         "tipo": "lista",
         "items": [
-         "68 − 6 = 62.",
-         "58 − 6 = 52, NO 2."
+         "68 − 3: 8 − 3 = 5.",
+         "LOS PAQUETES QUEDAN IGUAL.",
+         "68 − 3 = 65."
         ]
        }
       ],
@@ -227,8 +226,7 @@
        "motor": "primeros_x",
        "p": {
         "modo": "mental",
-        "que": "chica",
-        "esc": 10,
+        "que": "desarmar",
         "op": "resta"
        }
       }
@@ -237,13 +235,18 @@
     "recuerda": [
      {
       "concepto": "CUENTA CHICA",
-      "definicion": "PENSAMOS SIN LOS CEROS Y DESPUÉS LOS PONEMOS.",
-      "ejemplo": "700 − 400 = 300"
+      "definicion": "RESTAMOS SIN LOS CEROS Y DESPUÉS LOS AGREGAMOS.",
+      "ejemplo": "9 − 5 = 4, ENTONCES 900 − 500 = 400."
      },
      {
-      "concepto": "SUELTOS",
-      "definicion": "AL RESTAR SUELTOS CAMBIAN SOLO LAS UNIDADES.",
-      "ejemplo": "68 − 6 = 62"
+      "concepto": "SACAR CAJAS",
+      "definicion": "RESTAR CIENES ES SACAR CAJAS DE 100.",
+      "ejemplo": "700 − 300 = 4 CAJAS = 400."
+     },
+     {
+      "concepto": "RESTAR SUELTOS",
+      "definicion": "SI SOLO SE RESTAN SUELTOS, CAMBIAN LAS UNIDADES.",
+      "ejemplo": "68 − 3 = 65."
      }
     ]
    }
@@ -377,13 +380,15 @@
     }
    ],
    "carpeta": [
-    "En la recta, ¿cuánto es 100 − 40?",
-    "¿Cuánto es 600 − 400?",
-    "Sofi contó 70, 80, 90, 100 y dijo que 100 − 70 = 4. ¿Cuánto es?"
+    "EN LA RECTA, ¿CUÁNTO ES 100 − 40?",
+    "¿CUÁNTO ES 600 − 400?",
+    "¿CUÁNTO ES 100 − 55? DIBUJÁ LOS SALTOS.",
+    "SOFI CONTÓ 70, 80, 90, 100 Y DIJO QUE 100 − 70 = 4. ¿TIENE RAZÓN?"
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -394,16 +399,20 @@
      "200"
     ],
     [
-     "30"
+     "45"
+    ],
+    [
+     "NO, 30"
     ]
    ],
    "soluciones": {
     "incompleto": "700. 3. 300.",
     "solo": "20.",
     "carpeta": [
-     "60.",
-     "200.",
-     "30: contó los números en vez de los saltos."
+     "60: DESDE 40 HASTA 100 HAY 6 SALTOS DE 10.",
+     "200: 500, 600. DOS SALTOS DE 100.",
+     "55 → 60 (+5) → 100 (+40): 45.",
+     "NO. SON 3 SALTOS DE 10: 30. CONTÓ LOS NÚMEROS, NO LOS SALTOS."
     ]
    },
    "leccion": {
@@ -413,31 +422,27 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "DESDE EL CHICO",
-        "texto": "PARA RESTAR, PODEMOS CONTAR <b>DESDE EL CHICO</b> HASTA EL GRANDE."
+        "texto": "PARA RESTAR PODEMOS CONTAR PARA ADELANTE DESDE EL NÚMERO CHICO HASTA EL GRANDE Y JUNTAR LOS SALTOS."
        },
        {
         "tipo": "lista",
         "items": [
-         "100 − 60: 70, 80, 90, 100.",
-         "SON 3 SALTOS DE 10: 30."
+         "100 − 65: DESDE 65 SALTO A 70 (+5).",
+         "DE 70 A 100: +30.",
+         "5 + 30 = 35."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
+       "motor": "falta_recta",
        "p": {
-        "modo": "mental",
-        "que": "falta100",
-        "op": "resta"
+        "resta": true
        }
       },
       "ejercicio": {
-       "motor": "primeros_x",
+       "motor": "contar_adelante_x",
        "p": {
-        "modo": "mental",
-        "que": "falta100",
-        "op": "resta"
+        "esc": 10
        }
       }
      },
@@ -446,33 +451,32 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "SALTOS GRANDES",
-        "texto": "CON CENTENAS CONTAMOS <b>DE 100 EN 100</b>."
+        "texto": "CON LOS CIENES CONTAMOS SALTOS DE 100 DESDE EL CHICO HASTA EL GRANDE: CADA SALTO VALE 100."
        },
        {
         "tipo": "lista",
         "items": [
-         "700 − 500: 600, 700.",
-         "SON 2 SALTOS DE 100: 200."
+         "700 − 400: 500, 600, 700.",
+         "SON 3 SALTOS DE 100.",
+         "700 − 400 = 300."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
+       "motor": "escalera",
        "p": {
-        "modo": "mental",
-        "que": "chica",
-        "esc": 100,
-        "op": "resta"
+        "de": 100,
+        "desde": [
+         200,
+         100,
+         400
+        ]
        }
       },
       "ejercicio": {
-       "motor": "primeros_x",
+       "motor": "cajas_resta_x",
        "p": {
-        "modo": "mental",
-        "que": "chica",
-        "esc": 100,
-        "op": "resta"
+        "esc": 100
        }
       }
      }
@@ -480,13 +484,18 @@
     "recuerda": [
      {
       "concepto": "CONTAR PARA ADELANTE",
-      "definicion": "CONTAMOS DESDE EL CHICO HASTA EL GRANDE.",
-      "ejemplo": "100 − 40: 60 SALTANDO DE 10"
+      "definicion": "CONTAMOS DESDE EL CHICO HASTA EL GRANDE Y JUNTAMOS LOS SALTOS.",
+      "ejemplo": "90 − 70: 80, 90. SON 20."
      },
      {
       "concepto": "SALTOS DE 100",
-      "definicion": "CONTAMOS LAS CAJAS QUE HAY ENTRE LOS DOS.",
-      "ejemplo": "600 − 400 = 200"
+      "definicion": "CADA SALTO DE 100 SUMA UNA CAJA A LA RESTA.",
+      "ejemplo": "900 − 600: 3 SALTOS = 300."
+     },
+     {
+      "concepto": "AL REDONDO",
+      "definicion": "SI EL CHICO NO ES REDONDO, PRIMERO SALTAMOS AL REDONDO.",
+      "ejemplo": "100 − 65: +5 Y +30 = 35."
      }
     ]
    }
@@ -618,13 +627,15 @@
     }
    ],
    "carpeta": [
-    "¿Cuánto es 178 − 35?",
-    "¿Cuánto es 496 − 52?",
-    "Tomi hizo 259 − 27 y le dio 259. ¿Cuánto da?"
+    "¿CUÁNTO ES 178 − 35?",
+    "¿CUÁNTO ES 496 − 52?",
+    "RESTÁ DESARMANDO 687 − 45. ESCRIBÍ CADA PARTE.",
+    "TOMI HIZO 259 − 27 Y LE DIO 259. ¿ESTÁ BIEN? ¿CUÁNTO DA?"
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -635,16 +646,20 @@
      "444"
     ],
     [
-     "232"
+     "642"
+    ],
+    [
+     "NO, 232"
     ]
    ],
    "soluciones": {
     "incompleto": "40. 4. 244.",
     "solo": "124.",
     "carpeta": [
-     "143.",
-     "444.",
-     "232: Tomi no restó."
+     "100; 70 − 30 = 40; 8 − 5 = 3: 143.",
+     "400; 90 − 50 = 40; 6 − 2 = 4: 444.",
+     "600; 80 − 40 = 40; 7 − 5 = 2: 642.",
+     "NO. DA 232: 50 − 20 = 30 Y 9 − 7 = 2."
     ]
    },
    "leccion": {
@@ -654,15 +669,43 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "DESARMAR",
-        "texto": "DESARMAMOS EL NÚMERO QUE RESTAMOS Y <b>RESTAMOS CADA PARTE</b> DE SU PARTE."
+        "texto": "PARA RESTAR DESARMANDO RESTAMOS CENTENAS DE CENTENAS, DECENAS DE DECENAS Y UNIDADES DE UNIDADES."
        },
        {
         "tipo": "lista",
         "items": [
-         "478 − 53: 70 − 50 Y 8 − 3.",
-         "LAS CENTENAS QUEDAN IGUAL.",
-         "AL FINAL <b>JUNTAMOS</b> LO QUE QUEDÓ DE CADA PARTE."
+         "387 − 54: CENTENAS: QUEDA 300.",
+         "DECENAS: 80 − 50 = 30. UNIDADES: 7 − 4 = 3.",
+         "QUEDA 333."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "suma_cdu",
+       "p": {
+        "op": "resta"
+       }
+      },
+      "ejercicio": {
+       "motor": "suma_cdu_x",
+       "p": {
+        "op": "resta"
+       }
+      }
+     },
+     {
+      "titulo": "JUNTAR LO QUE QUEDA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "AL FINAL JUNTAMOS LO QUE QUEDÓ EN CADA COLUMNA Y CADA PARTE VA EN SU LUGAR DEL NÚMERO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "300 + 30 + 3 = 333.",
+         "NO SE RESTAN CIFRAS DE COLUMNAS DISTINTAS.",
+         "LAS DECENAS SOLO CON LAS DECENAS."
         ]
        }
       ],
@@ -675,25 +718,26 @@
        }
       },
       "ejercicio": {
-       "motor": "primeros_x",
-       "p": {
-        "modo": "mental",
-        "que": "desarmar",
-        "op": "resta"
-       }
+       "motor": "armar_num_x",
+       "p": {}
       }
      }
     ],
     "recuerda": [
      {
-      "concepto": "CADA PARTE",
-      "definicion": "RESTAMOS DECENAS DE DECENAS Y UNIDADES DE UNIDADES.",
-      "ejemplo": "70 − 30 = 40 Y 8 − 5 = 3"
+      "concepto": "RESTAR DESARMANDO",
+      "definicion": "RESTAMOS CADA COLUMNA POR SEPARADO.",
+      "ejemplo": "469 − 26: 400, 40 Y 3."
      },
      {
       "concepto": "JUNTAR",
-      "definicion": "AL FINAL UNIMOS LO QUE QUEDÓ.",
-      "ejemplo": "178 − 35 = 143"
+      "definicion": "AL FINAL SUMAMOS LAS PARTES QUE QUEDARON EN CADA COLUMNA.",
+      "ejemplo": "400 + 40 + 3 = 443."
+     },
+     {
+      "concepto": "CADA COLUMNA",
+      "definicion": "SOLO SE RESTAN CIFRAS DE LA MISMA COLUMNA.",
+      "ejemplo": "DECENAS: 60 − 20 = 40."
      }
     ]
    }
@@ -821,14 +865,16 @@
     }
    ],
    "carpeta": [
-    "¿Cuánto es 572 − 10?",
-    "¿Cuánto es 800 − 100?",
-    "¿Cuánto es 100 − 20?"
+    "¿CUÁNTO ES 572 − 10?",
+    "¿CUÁNTO ES 800 − 100?",
+    "¿CUÁNTO ES 100 − 20? ¿QUÉ PAREJA DEL 100 USASTE?",
+    "LUCAS DICE QUE 645 − 100 = 635. ¿TIENE RAZÓN?"
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
-    "analizar"
+    "analizar",
+    "error"
    ],
    "respuestas_carpeta": [
     [
@@ -839,15 +885,19 @@
     ],
     [
      "80"
+    ],
+    [
+     "NO, 545"
     ]
    ],
    "soluciones": {
     "incompleto": "545. Centenas.",
     "solo": "273.",
     "carpeta": [
-     "562.",
-     "700.",
-     "80: pareja de 100."
+     "562: CAMBIA LA CIFRA DE LAS DECENAS.",
+     "700: CAMBIA LA CIFRA DE LAS CENTENAS.",
+     "80, PORQUE 20 + 80 = 100.",
+     "NO. RESTAR 100 CAMBIA LAS CENTENAS: 545."
     ]
    },
    "leccion": {
@@ -857,31 +907,36 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "UNA CIFRA",
-        "texto": "AL RESTAR <b>10</b> O <b>100</b> CAMBIA UNA SOLA CIFRA."
+        "texto": "RESTAR 10 CAMBIA SOLO LA CIFRA DE LAS DECENAS Y RESTAR 100 CAMBIA SOLO LA DE LAS CENTENAS."
        },
        {
         "tipo": "lista",
         "items": [
-         "572 − 10 = 562.",
-         "483 − 100 = 383."
+         "463 − 10 = 453.",
+         "463 − 100 = 363.",
+         "LAS OTRAS CIFRAS NO SE MUEVEN."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
+       "motor": "escalera",
        "p": {
-        "modo": "mental",
-        "que": "truco",
-        "op": "resta"
+        "de": 10,
+        "dir": "baja",
+        "desde": [
+         463,
+         728,
+         391
+        ]
        }
       },
       "ejercicio": {
-       "motor": "primeros_x",
+       "motor": "escalera_x",
        "p": {
-        "modo": "mental",
-        "que": "truco",
-        "op": "resta"
+        "de": 10,
+        "dir": "baja",
+        "min": 300,
+        "max": 900
        }
       }
      },
@@ -890,45 +945,50 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "DESDE 100",
-        "texto": "PARA RESTAR <b>DESDE 100</b>, PENSAMOS QUÉ LE FALTA AL OTRO NÚMERO."
+        "texto": "PARA RESTAR DESDE 100 USAMOS LAS PAREJAS DEL 100: SI 50 + 50 = 100, ENTONCES 100 − 50 = 50."
        },
        {
         "tipo": "lista",
         "items": [
-         "100 − 40 = 60, PORQUE 40 + 60 = 100.",
-         "ELEGÍ EL TRUCO QUE TE SIRVA."
+         "10 + 90 = 100.",
+         "ENTONCES 100 − 10 = 90.",
+         "LA PAREJA ES LO QUE QUEDA."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
+       "motor": "pareja100",
        "p": {
-        "modo": "mental",
-        "que": "falta100",
-        "op": "resta"
+        "resta": true,
+        "nums": [
+         50,
+         10
+        ]
        }
       },
       "ejercicio": {
-       "motor": "primeros_x",
+       "motor": "pareja100_x",
        "p": {
-        "modo": "mental",
-        "que": "falta100",
-        "op": "resta"
+        "resta": true
        }
       }
      }
     ],
     "recuerda": [
      {
-      "concepto": "RESTAR 10 O 100",
-      "definicion": "CAMBIA SOLO UNA CIFRA DEL NÚMERO.",
-      "ejemplo": "800 − 100 = 700"
+      "concepto": "RESTAR 10",
+      "definicion": "CAMBIA SOLO LA CIFRA DE LAS DECENAS.",
+      "ejemplo": "463 − 10 = 453."
+     },
+     {
+      "concepto": "RESTAR 100",
+      "definicion": "CAMBIA SOLO LA CIFRA DE LAS CENTENAS.",
+      "ejemplo": "463 − 100 = 363."
      },
      {
       "concepto": "DESDE 100",
-      "definicion": "PENSAMOS LO QUE LE FALTA AL OTRO PARA LLEGAR A 100.",
-      "ejemplo": "100 − 20 = 80"
+      "definicion": "USAMOS LA PAREJA DEL 100 PARA SABER LO QUE QUEDA.",
+      "ejemplo": "100 − 10 = 90 PORQUE 10 + 90 = 100."
      }
     ]
    }
@@ -937,307 +997,410 @@
  "act": {
   "1": [
    {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES 800 − 300?",
-    "o": {},
-    "r": {
-     "acepta": [
-      500
-     ]
-    },
-    "e": "8 − 3 = 5: QUEDAN 5 CAJAS.",
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "¿CUÁNTO ES 47 − 5?",
-    "o": [
-     "42",
-     "2",
-     "37"
-    ],
-    "r": {
-     "correcta": "42"
-    },
-    "e": "SOLO CAMBIAN LOS SUELTOS.",
-    "n": "analizar"
-   },
-   {
     "t": "matching",
-    "p": "UNÍ CADA RESTA CON SU RESULTADO.",
+    "p": "[[memorama]] UNÍ CADA RESTA CON SU RESULTADO.",
     "o": {
      "izquierda": [
-      "900 − 200",
-      "90 − 20",
-      "9 − 2"
+      "900 − 400",
+      "90 − 40",
+      "9 − 4"
      ],
      "derecha": [
-      "70",
-      "7",
-      "700"
+      "500",
+      "50",
+      "5"
      ]
     },
     "r": {
      "pares": {
-      "900 − 200": "700",
-      "90 − 20": "70",
-      "9 − 2": "7"
+      "900 − 400": "500",
+      "90 − 40": "50",
+      "9 − 4": "5"
      }
     },
-    "e": "LA MISMA CUENTA CHICA: 700, 70 Y 7.",
+    "e": "LA MISMA CUENTA CHICA: 9 − 4 = 5.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] COMPLETÁ: 8 − 3 = 5 → 80 − 30 = ___ → 800 − 300 = ___",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "50"
+      ],
+      [
+       "500"
+      ]
+     ]
+    },
+    "e": "AGREGAMOS LOS CEROS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿QUÉ CIFRA CAMBIA?",
+    "o": {
+     "elementos": [
+      "47 − 5",
+      "68 − 3",
+      "39 − 4",
+      "70 − 40",
+      "90 − 60",
+      "80 − 20"
+     ],
+     "categorias": [
+      "UNIDADES",
+      "DECENAS"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "47 − 5": "UNIDADES",
+      "68 − 3": "UNIDADES",
+      "39 − 4": "UNIDADES",
+      "70 − 40": "DECENAS",
+      "90 − 60": "DECENAS",
+      "80 − 20": "DECENAS"
+     }
+    },
+    "e": "RESTAR SUELTOS CAMBIA LAS UNIDADES; RESTAR DIECES, LAS DECENAS.",
     "n": "analizar"
    },
    {
-    "t": "multiple_choice",
-    "p": "TOMI DICE QUE 58 − 6 ES 2. ¿CUÁNTO ES?",
-    "o": [
-     "52",
-     "2",
-     "12"
-    ],
-    "r": {
-     "correcta": "52"
+    "t": "tap_text",
+    "p": "[[error]] TOMI HIZO RESTAS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "700 − 400 = 300",
+      "58 − 6 = 2",
+      "90 − 60 = 30"
+     ],
+     "modo": "lineas"
     },
-    "e": "EL 6 SE RESTA DE LOS SUELTOS: 8 − 6 = 2. QUEDAN 52.",
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "58 − 6 = 52.",
     "n": "error"
    }
   ],
   "2": [
    {
-    "t": "numeric",
-    "p": "100 − 70 = ___",
-    "o": {},
-    "r": {
-     "acepta": [
-      30
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA RESTA CON SU RESULTADO.",
+    "o": {
+     "izquierda": [
+      "100 − 70",
+      "600 − 400",
+      "100 − 40"
+     ],
+     "derecha": [
+      "30",
+      "200",
+      "60"
      ]
     },
-    "e": "70, 80, 90, 100: 3 SALTOS DE 10.",
+    "r": {
+     "pares": {
+      "100 − 70": "30",
+      "600 − 400": "200",
+      "100 − 40": "60"
+     }
+    },
+    "e": "CONTÁ PARA ADELANTE.",
     "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "PARA HACER 500 − 300 CONTANDO, ¿DESDE DÓNDE EMPEZÁS?",
-    "o": [
-     "DESDE 300",
-     "DESDE 500",
-     "DESDE 0"
-    ],
-    "r": {
-     "correcta": "DESDE 300"
-    },
-    "e": "DESDE EL CHICO HASTA EL GRANDE.",
-    "n": "analizar",
-    "neutro": {
-     "p": "PARA HACER 500 − 300 CONTANDO, ¿DESDE DÓNDE EMPIEZAS?"
-    }
-   },
-   {
     "t": "fill_blank",
-    "p": "COMPLETÁ: 600 − 400 = ___",
+    "p": "[[secuencia]] 800 − 500: DESDE 500 → 600 → ___ → 800. SON ___ SALTOS DE 100.",
     "o": {},
     "r": {
      "huecos": [
       [
-       "200"
+       "700"
+      ],
+      [
+       "3"
       ]
      ]
     },
-    "e": "500, 600: 2 SALTOS DE 100.",
+    "e": "800 − 500 = 300.",
     "n": "aplicar"
    },
    {
-    "t": "numeric",
-    "p": "[[problema]] TENÍAS 100 FIGURITAS Y REGALASTE 30. ¿CUÁNTAS TE QUEDAN?",
-    "o": {},
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿QUIÉN TIENE RAZÓN? 100 − 70 =",
+    "o": [
+     "SOFI: 30",
+     "TOMI: 4"
+    ],
     "r": {
-     "acepta": [
-      70
+     "correcta": "SOFI: 30"
+    },
+    "e": "SON 3 SALTOS DE 10.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] SOFI CONTÓ PARA ADELANTE. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "90 − 60 = 30",
+      "100 − 70 = 4",
+      "500 − 300 = 200"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
      ]
     },
-    "e": "100 − 30 = 70.",
-    "n": "analizar",
-    "neutro": {
-     "p": "TENÍAS 100 ESTAMPAS Y REGALASTE 30. ¿CUÁNTAS TE QUEDAN?"
-    }
+    "e": "100 − 70 = 30.",
+    "n": "error"
    }
   ],
   "3": [
    {
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ LOS PASOS PARA RESTAR 365 − 42.",
+    "o": [
+     "JUNTO: 300 + 20 + 3 = 323.",
+     "CENTENAS: QUEDA 300.",
+     "DECENAS: 60 − 40 = 20.",
+     "UNIDADES: 5 − 2 = 3."
+    ],
+    "r": {
+     "orden": [
+      "CENTENAS: QUEDA 300.",
+      "DECENAS: 60 − 40 = 20.",
+      "UNIDADES: 5 − 2 = 3.",
+      "JUNTO: 300 + 20 + 3 = 323."
+     ]
+    },
+    "e": "PARTE POR PARTE Y AL FINAL SE JUNTA.",
+    "n": "aplicar"
+   },
+   {
     "t": "numeric",
-    "p": "¿CUÁNTO ES 365 − 42?",
+    "p": "[[problema]] ¿CUÁNTO ES 178 − 35?",
     "o": {},
     "r": {
      "acepta": [
-      323
+      143
      ]
     },
-    "e": "300; 60 − 40 = 20; 5 − 2 = 3.",
+    "e": "100 + 40 + 3 = 143.",
     "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "PARA RESTAR 365 − 42, ¿DE QUÉ RESTAMOS EL 40?",
-    "o": [
-     "DEL 60",
-     "DEL 5",
-     "DEL 300"
-    ],
-    "r": {
-     "correcta": "DEL 60"
-    },
-    "e": "PAQUETES DE PAQUETES.",
-    "n": "analizar"
-   },
-   {
-    "t": "fill_blank",
-    "p": "COMPLETÁ: 178 − 35 = 100 + 40 + ___ = ___",
-    "o": {},
-    "r": {
-     "huecos": [
-      [
-       "3"
-      ],
-      [
-       "143"
-      ]
+    "t": "matching",
+    "p": "[[causas]] UNÍ CADA RESTA CON SU RESULTADO.",
+    "o": {
+     "izquierda": [
+      "496 − 52",
+      "275 − 31",
+      "147 − 23"
+     ],
+     "derecha": [
+      "444",
+      "244",
+      "124"
      ]
     },
-    "e": "70 − 30 = 40 Y 8 − 5 = 3.",
+    "r": {
+     "pares": {
+      "496 − 52": "444",
+      "275 − 31": "244",
+      "147 − 23": "124"
+     }
+    },
+    "e": "RESTÁ CADA COLUMNA.",
     "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "JUAN HIZO 259 − 27 Y LE DIO 259. ¿CUÁNTO DA?",
-    "o": [
-     "232",
-     "259",
-     "286"
-    ],
-    "r": {
-     "correcta": "232"
+    "t": "tap_text",
+    "p": "[[error]] TOMI RESTÓ DESARMANDO. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "178 − 35 = 143",
+      "259 − 27 = 259",
+      "486 − 53 = 433"
+     ],
+     "modo": "lineas"
     },
-    "e": "50 − 20 = 30 Y 9 − 7 = 2: 232.",
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "259 − 27 = 232.",
     "n": "error"
    }
   ],
   "4": [
    {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES 483 − 100?",
-    "o": {},
-    "r": {
-     "acepta": [
-      383
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA RESTA CON SU RESULTADO.",
+    "o": {
+     "izquierda": [
+      "364 − 10",
+      "364 − 100",
+      "100 − 60"
+     ],
+     "derecha": [
+      "354",
+      "264",
+      "40"
      ]
     },
-    "e": "CAMBIAN LAS CENTENAS.",
-    "n": "aplicar"
-   },
-   {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES 100 − 40?",
-    "o": {},
     "r": {
-     "acepta": [
-      60
-     ]
+     "pares": {
+      "364 − 10": "354",
+      "364 − 100": "264",
+      "100 − 60": "40"
+     }
     },
-    "e": "60 + 40 = 100.",
+    "e": "CADA TRUCO CAMBIA UNA CIFRA O USA UNA PAREJA.",
     "n": "aplicar"
    },
    {
     "t": "classify",
-    "p": "¿QUÉ TRUCO CONVIENE?",
+    "p": "[[esquema]] ¿QUÉ TRUCO USÁS?",
     "o": {
      "elementos": [
       "572 − 10",
-      "100 − 20",
+      "283 − 10",
+      "645 − 100",
       "800 − 100",
-      "100 − 60"
+      "100 − 30",
+      "100 − 90"
      ],
      "categorias": [
-      "RESTAR 10 O 100",
-      "PENSAR CUÁNTO FALTA PARA 100"
+      "RESTAR 10",
+      "RESTAR 100",
+      "PAREJA DEL 100"
      ]
     },
     "r": {
      "categorias": {
-      "572 − 10": "RESTAR 10 O 100",
-      "100 − 20": "PENSAR CUÁNTO FALTA PARA 100",
-      "800 − 100": "RESTAR 10 O 100",
-      "100 − 60": "PENSAR CUÁNTO FALTA PARA 100"
+      "572 − 10": "RESTAR 10",
+      "283 − 10": "RESTAR 10",
+      "645 − 100": "RESTAR 100",
+      "800 − 100": "RESTAR 100",
+      "100 − 30": "PAREJA DEL 100",
+      "100 − 90": "PAREJA DEL 100"
      }
     },
-    "e": "SI RESTÁS 10 O 100 CAMBIA UNA CIFRA; DESDE 100 PENSÁS LO QUE FALTA.",
+    "e": "MIRÁ QUÉ SE RESTA.",
     "n": "analizar"
    },
    {
-    "t": "fill_blank",
-    "p": "COMPLETÁ: 572 − 10 = ___",
-    "o": {},
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿CUÁNTO ES 645 − 100?",
+    "o": [
+     "545",
+     "635"
+    ],
     "r": {
-     "huecos": [
-      [
-       "562"
-      ]
+     "correcta": "545"
+    },
+    "e": "RESTAR 100 CAMBIA LAS CENTENAS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LUCAS USÓ TRUCOS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "572 − 10 = 562",
+      "645 − 100 = 635",
+      "100 − 20 = 80"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
      ]
     },
-    "e": "CAMBIAN LAS DECENAS.",
-    "n": "aplicar"
+    "e": "645 − 100 = 545.",
+    "n": "error"
    }
   ],
   "5": [
    {
-    "t": "numeric",
-    "p": "RELÁMPAGO. 900 − 400 = ___",
+    "t": "multiple_choice",
+    "p": "[[escape]] ¿CUÁNTO ES 900 − 300?",
+    "o": [
+     "600",
+     "60",
+     "300"
+    ],
+    "r": {
+     "correcta": "600"
+    },
+    "e": "9 − 3 = 6 CAJAS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:4,0,h,5;4,2,v,5;0,4,v,5;10,0,h,5]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) CUENTA PARA SACAR ___ 2) LO QUE CONTAMOS EN LA RECTA ___ 3) LO QUE HAY DESPUÉS DE SACAR ___ 4) LA CUENTA SIN LOS CEROS ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "RESTA",
+       "resta"
+      ],
+      [
+       "SALTO",
+       "salto"
+      ],
+      [
+       "QUEDA",
+       "queda"
+      ],
+      [
+       "CHICA",
+       "chica"
+      ]
+     ]
+    },
+    "e": "RESTA, SALTO, QUEDA Y CHICA.",
+    "n": "recordar"
+   },
+   {
+    "t": "short_answer",
+    "p": "[[armar:SALTO:🦘]] EN LA RECTA CONTAMOS DE A UN… ARMÁ LA PALABRA.",
     "o": {},
     "r": {
      "acepta": [
-      500
+      "SALTO",
+      "salto",
+      "Salto",
+      "UN SALTO",
+      "un salto",
+      "Un salto"
      ]
     },
-    "e": "9 − 4 = 5.",
-    "tiempo": 30,
+    "e": "CONTAMOS SALTOS PARA ADELANTE.",
     "n": "aplicar"
    },
    {
     "t": "numeric",
-    "p": "RELÁMPAGO. 100 − 90 = ___",
+    "p": "¿CUÁNTO ES 387 − 54?",
     "o": {},
     "r": {
      "acepta": [
-      10
+      333
      ]
     },
-    "e": "90 + 10 = 100.",
-    "tiempo": 30,
-    "n": "aplicar"
-   },
-   {
-    "t": "numeric",
-    "p": "RELÁMPAGO. 256 − 10 = ___",
-    "o": {},
-    "r": {
-     "acepta": [
-      246
-     ]
-    },
-    "e": "CAMBIAN LAS DECENAS.",
-    "tiempo": 30,
-    "n": "aplicar"
-   },
-   {
-    "t": "numeric",
-    "p": "RELÁMPAGO. 68 − 5 = ___",
-    "o": {},
-    "r": {
-     "acepta": [
-      63
-     ]
-    },
-    "e": "8 − 5 = 3.",
-    "tiempo": 40,
+    "e": "300; 80 − 50 = 30; 7 − 4 = 3: 333.",
     "n": "aplicar"
    }
   ]
@@ -1247,14 +1410,14 @@
    1,
    {
     "t": "numeric",
-    "p": "¿CUÁNTO ES 700 − 200?",
+    "p": "¿CUÁNTO ES 600 − 200?",
     "o": {},
     "r": {
      "acepta": [
-      500
+      400
      ]
     },
-    "e": "7 − 2 = 5.",
+    "e": "6 − 2 = 4 CAJAS.",
     "n": "aplicar"
    }
   ],
@@ -1262,14 +1425,14 @@
    1,
    {
     "t": "numeric",
-    "p": "¿CUÁNTO ES 90 − 50?",
+    "p": "¿CUÁNTO ES 70 − 40?",
     "o": {},
     "r": {
      "acepta": [
-      40
+      30
      ]
     },
-    "e": "9 − 5 = 4.",
+    "e": "7 − 4 = 3 PAQUETES.",
     "n": "aplicar"
    }
   ],
@@ -1277,16 +1440,16 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "TOMI DICE: 600 − 400 = 2. ¿CUÁNTO ES?",
+    "p": "TOMI DICE QUE 39 − 4 ES 5. ¿CUÁNTO ES?",
     "o": [
-     "200",
-     "2",
-     "20"
+     "35",
+     "5",
+     "39"
     ],
     "r": {
-     "correcta": "200"
+     "correcta": "35"
     },
-    "e": "QUEDAN 2 CAJAS DE 100.",
+    "e": "SOLO SE RESTAN LOS SUELTOS.",
     "n": "error"
    }
   ],
@@ -1294,14 +1457,14 @@
    2,
    {
     "t": "numeric",
-    "p": "100 − 80 = ___",
+    "p": "¿CUÁNTO ES 100 − 80?",
     "o": {},
     "r": {
      "acepta": [
       20
      ]
     },
-    "e": "80, 90, 100: 2 SALTOS DE 10.",
+    "e": "DESDE 80: 90, 100. DOS SALTOS DE 10.",
     "n": "aplicar"
    }
   ],
@@ -1309,14 +1472,14 @@
    2,
    {
     "t": "numeric",
-    "p": "¿CUÁNTO ES 400 − 100?",
+    "p": "¿CUÁNTO ES 800 − 500?",
     "o": {},
     "r": {
      "acepta": [
       300
      ]
     },
-    "e": "DESDE 100: 200, 300, 400. 3 SALTOS.",
+    "e": "DESDE 500: 600, 700, 800.",
     "n": "aplicar"
    }
   ],
@@ -1324,46 +1487,51 @@
    2,
    {
     "t": "multiple_choice",
-    "p": "¿CUÁNTOS SALTOS DE 10 HAY DEL 60 AL 100?",
+    "p": "SOFI DICE QUE 100 − 70 = 4. ¿CUÁNTO ES?",
     "o": [
+     "30",
      "4",
-     "40",
-     "6"
+     "70"
     ],
     "r": {
-     "correcta": "4"
+     "correcta": "30"
     },
-    "e": "70, 80, 90, 100.",
-    "n": "analizar"
+    "e": "SON 3 SALTOS DE 10.",
+    "n": "error"
    }
   ],
   [
    3,
    {
     "t": "numeric",
-    "p": "¿CUÁNTO ES 287 − 45?",
+    "p": "¿CUÁNTO ES 486 − 53?",
     "o": {},
     "r": {
      "acepta": [
-      242
+      433
      ]
     },
-    "e": "200; 80 − 40 = 40; 7 − 5 = 2.",
+    "e": "400; 80 − 50 = 30; 6 − 3 = 3.",
     "n": "aplicar"
    }
   ],
   [
    3,
    {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES 659 − 34?",
+    "t": "fill_blank",
+    "p": "COMPLETÁ: 275 − 31 → 200 + ___ + 4 = ___",
     "o": {},
     "r": {
-     "acepta": [
-      625
+     "huecos": [
+      [
+       "40"
+      ],
+      [
+       "244"
+      ]
      ]
     },
-    "e": "600; 50 − 30 = 20; 9 − 4 = 5.",
+    "e": "70 − 30 = 40 Y 5 − 1 = 4.",
     "n": "aplicar"
    }
   ],
@@ -1371,31 +1539,31 @@
    3,
    {
     "t": "multiple_choice",
-    "p": "¿CÓMO SE DESARMA 42 PARA RESTAR?",
+    "p": "TOMI HIZO 259 − 27 Y LE DIO 259. ¿CUÁNTO DA?",
     "o": [
-     "40 + 2",
-     "4 + 2",
-     "400 + 2"
+     "232",
+     "259",
+     "286"
     ],
     "r": {
-     "correcta": "40 + 2"
+     "correcta": "232"
     },
-    "e": "UN PAQUETE ES 10.",
-    "n": "aplicar"
+    "e": "50 − 20 = 30 Y 9 − 7 = 2.",
+    "n": "error"
    }
   ],
   [
    4,
    {
     "t": "numeric",
-    "p": "¿CUÁNTO ES 538 − 10?",
+    "p": "¿CUÁNTO ES 283 − 10?",
     "o": {},
     "r": {
      "acepta": [
-      528
+      273
      ]
     },
-    "e": "CAMBIAN LAS DECENAS.",
+    "e": "CAMBIA LA CIFRA DE LAS DECENAS.",
     "n": "aplicar"
    }
   ],
@@ -1410,25 +1578,53 @@
       70
      ]
     },
-    "e": "70 + 30 = 100.",
+    "e": "PORQUE 70 + 30 = 100.",
     "n": "aplicar"
    }
   ],
   [
    4,
    {
+    "t": "classify",
+    "p": "¿QUÉ TRUCO USÁS?",
+    "o": {
+     "elementos": [
+      "364 − 10",
+      "364 − 100",
+      "100 − 60"
+     ],
+     "categorias": [
+      "RESTAR 10",
+      "RESTAR 100",
+      "PAREJA DEL 100"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "364 − 10": "RESTAR 10",
+      "364 − 100": "RESTAR 100",
+      "100 − 60": "PAREJA DEL 100"
+     }
+    },
+    "e": "MIRÁ QUÉ SE RESTA.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
     "t": "multiple_choice",
-    "p": "SOFI DICE: 364 − 10 = 264. ¿CUÁNTO ES?",
+    "p": "¿CUÁNTO ES 645 − 100?",
     "o": [
-     "354",
-     "264",
-     "363"
+     "545",
+     "635",
+     "644"
     ],
     "r": {
-     "correcta": "354"
+     "correcta": "545"
     },
-    "e": "MENOS 10 CAMBIA LAS DECENAS.",
-    "n": "error"
+    "e": "CAMBIA LA CIFRA DE LAS CENTENAS.",
+    "n": "recordar"
    }
   ]
  ]
