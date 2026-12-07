@@ -405,6 +405,10 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Matemática (Medio) | `agrupar_suma` / `agrupar_suma_x` | Sumar tres números juntando primero la pareja amiga que da redondo (p.cuentas). Práctica: elegir la pareja. |
 | Matemática (Medio) | `casi_doble` / `casi_doble_x` | Casi dobles: el doble y uno más o uno menos (p.cuentas). Práctica: usar el doble dado. |
 | Matemática (Medio) | `familia` / `familia_x` | Familia de cuentas: con tres números, dos sumas y dos restas (p.familias). Práctica: la resta a partir de la suma. |
+| Matemática (Medio) | `bandejas` / `bandejas_x` | Grupos iguales en bandejas: cuántos grupos, cuántos en cada uno y la suma repetida (p.casos [[grupos, cada uno]]). Práctica: grupos, en cada uno y total. |
+| Matemática (Medio) | `por_a_suma` / `suma_a_por_x` | Leer una multiplicación como grupos (p.cuentas). Práctica: escribir una suma repetida con ×. |
+| Matemática (Medio) | `problema_grupos` | Problema de grupos iguales: encontrar grupos y cantidad, dibujar y multiplicar. Solo ejemplo. |
+| Matemática (Medio) | `sumar_o_por` | Error típico: sumar grupos y cantidad en vez de multiplicar (p.casos). Solo ejemplo. |
 | Matemática (Medio) | (opción) | `encolumnar` / `encolumnar_x` aceptan `op: "resta"`. |
 | Matemática (Medio) | (opción) | `suma_cdu` acepta `u: true` para resolver desde las unidades. |
 | Matemática (Medio) | (opciones) | `falta_recta` y `pareja100`/`pareja100_x` aceptan `resta: true` (100 − n); `suma_cdu`/`suma_cdu_x` aceptan `op: "resta"`. |

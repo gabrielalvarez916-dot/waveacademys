@@ -134,33 +134,39 @@
     }
    ],
    "carpeta": [
-    "Hay estas bandejas: [🍬🍬🍬] [🍬🍬🍬] [🍬🍬🍬] [🍬🍬🍬]. ¿Cuántas bandejas hay?",
-    "Bandejas: [🍬🍬🍬] [🍬🍬🍬] [🍬🍬🍬] [🍬🍬🍬]. ¿Cuántos caramelos hay en cada bandeja?",
-    "Hay 4 bandejas con 3 caramelos cada una. ¿Cuántos caramelos hay en total?"
+    "HAY 4 BANDEJAS CON 3 CARAMELOS CADA UNA. ¿CUÁNTAS BANDEJAS HAY?",
+    "¿CUÁNTOS CARAMELOS HAY EN CADA BANDEJA? ¿Y EN TOTAL?",
+    "DIBUJÁ 2 CAJAS CON 10 LÁPICES CADA UNA. ¿CUÁNTOS LÁPICES HAY? ESCRIBÍ LA SUMA.",
+    "TOMI DICE QUE 5 BANDEJAS DE 2 SON 7. ¿TIENE RAZÓN? ¿CUÁNTOS SON?"
    ],
    "carpeta_nivel": [
-    "recordar",
-    "recordar",
-    "aplicar"
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
    ],
    "respuestas_carpeta": [
     [
      "4"
     ],
     [
-     "3"
+     "12"
     ],
     [
-     "12"
+     "20"
+    ],
+    [
+     "NO, 10"
     ]
    ],
    "soluciones": {
     "incompleto": "8. 8.",
     "solo": "20.",
     "carpeta": [
-     "4.",
-     "3.",
-     "12."
+     "4 BANDEJAS.",
+     "3 EN CADA UNA. EN TOTAL: 3 + 3 + 3 + 3 = 12.",
+     "10 + 10 = 20 LÁPICES.",
+     "NO. ES 2 + 2 + 2 + 2 + 2 = 10."
     ]
    },
    "leccion": {
@@ -170,15 +176,14 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "GRUPOS",
-        "texto": "SI TODOS LOS GRUPOS TIENEN <b>LO MISMO</b>, SUMAMOS ESE NÚMERO VARIAS VECES."
+        "texto": "HAY GRUPOS IGUALES CUANDO TODOS LOS GRUPOS TIENEN LA MISMA CANTIDAD DE COSAS ADENTRO."
        },
        {
         "tipo": "lista",
         "items": [
-         "3 BANDEJAS DE 4: 4 + 4 + 4.",
-         "CONTAMOS CUÁNTOS GRUPOS HAY.",
-         "SUMAR VARIAS VECES EL MISMO NÚMERO ES MÁS RÁPIDO QUE <b>CONTAR DE A UNO</b>."
+         "3 PLATOS CON 2 MANZANAS CADA UNO.",
+         "TODOS TIENEN 2: SON IGUALES.",
+         "2 + 2 + 2 = 6."
         ]
        }
       ],
@@ -196,18 +201,48 @@
         "que": "grupos"
        }
       }
+     },
+     {
+      "titulo": "CUÁNTOS GRUPOS Y CUÁNTOS EN CADA UNO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA CONTAR GRUPOS IGUALES MIRAMOS DOS COSAS: CUÁNTOS GRUPOS HAY Y CUÁNTOS HAY EN CADA UNO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "2 BANDEJAS CON 6 EN CADA UNA.",
+         "SUMAMOS 2 VECES EL 6.",
+         "6 + 6 = 12."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "bandejas",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "bandejas_x",
+       "p": {}
+      }
      }
     ],
     "recuerda": [
      {
       "concepto": "GRUPOS IGUALES",
-      "definicion": "TODOS TIENEN LA MISMA CANTIDAD.",
-      "ejemplo": "3 BANDEJAS DE 4 CARAMELOS"
+      "definicion": "TODOS LOS GRUPOS TIENEN LA MISMA CANTIDAD.",
+      "ejemplo": "3 PLATOS CON 2 CADA UNO."
      },
      {
-      "concepto": "SUMAR LO MISMO",
-      "definicion": "SUMAMOS EL NÚMERO TANTAS VECES COMO GRUPOS HAY.",
-      "ejemplo": "4 + 4 + 4 = 12"
+      "concepto": "DOS PREGUNTAS",
+      "definicion": "CUÁNTOS GRUPOS HAY Y CUÁNTOS HAY EN CADA UNO.",
+      "ejemplo": "2 BANDEJAS DE 6."
+     },
+     {
+      "concepto": "SUMA REPETIDA",
+      "definicion": "SUMAMOS EL MISMO NÚMERO TANTAS VECES COMO GRUPOS HAY.",
+      "ejemplo": "6 + 6 = 12."
      }
     ]
    }
@@ -335,13 +370,15 @@
     }
    ],
    "carpeta": [
-    "En el tren, ¿qué número falta después del 15?",
-    "¿Qué número falta después del 30?",
-    "Tomi contó de 5 en 5: 5, 10, 15, 21. ¿Qué número va?"
+    "CONTÁ DE 5 EN 5: 5, 10, 15… ¿QUÉ NÚMERO SIGUE?",
+    "DE 5 EN 5, ¿QUÉ NÚMERO VA DESPUÉS DEL 30?",
+    "CONTÁ DE 10 EN 10 DESDE 10 HASTA 100. ¿CUÁNTOS SALTOS HICISTE?",
+    "TOMI CONTÓ DE 5 EN 5: 5, 10, 15, 21. ¿QUÉ NÚMERO VA?"
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -350,6 +387,9 @@
     ],
     [
      "35"
+    ],
+    [
+     "9"
     ],
     [
      "20"
@@ -361,7 +401,8 @@
     "carpeta": [
      "20.",
      "35.",
-     "20: después del 15 viene el 20."
+     "10, 20, …, 100: 9 SALTOS.",
+     "VA 20: 15 + 5 = 20."
     ]
    },
    "leccion": {
@@ -371,14 +412,14 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "SALTOS",
-        "texto": "CONTAR <b>DE 2 EN 2</b> O <b>DE 5 EN 5</b> ES SUMAR EL MISMO NÚMERO CADA VEZ."
+        "texto": "UNA SERIE SALTA SIEMPRE LO MISMO; CONTAR DE 2 EN 2 O DE 5 EN 5 ES MÁS RÁPIDO QUE DE UNO EN UNO."
        },
        {
         "tipo": "lista",
         "items": [
-         "2, 4, 6, 8.",
-         "5, 10, 15, 20."
+         "DE 2 EN 2: 2, 4, 6, 8.",
+         "DE 5 EN 5: 5, 10, 15, 20.",
+         "CADA SALTO SUMA LO MISMO."
         ]
        }
       ],
@@ -387,37 +428,6 @@
        "p": {
         "modo": "saltos",
         "de": 5
-       }
-      },
-      "ejercicio": {
-       "motor": "primeros_x",
-       "p": {
-        "modo": "saltos",
-        "de": 5
-       }
-      }
-     },
-     {
-      "titulo": "DE 10 EN 10",
-      "explicacion": [
-       {
-        "tipo": "definicion",
-        "titulo": "DE 10",
-        "texto": "DE <b>10 EN 10</b> SUMAMOS UN PAQUETE CADA VEZ."
-       },
-       {
-        "tipo": "lista",
-        "items": [
-         "10, 20, 30, 40.",
-         "MIRÁ CUÁNTO SALTA LA SERIE."
-        ]
-       }
-      ],
-      "ejemplo": {
-       "motor": "primeros",
-       "p": {
-        "modo": "saltos",
-        "de": 10
        }
       },
       "ejercicio": {
@@ -427,18 +437,59 @@
         "de": 2
        }
       }
+     },
+     {
+      "titulo": "DE 10 EN 10",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "DE 10 EN 10 CAMBIA SOLO LA CIFRA DE LAS DECENAS: CADA SALTO ES UN PAQUETE MÁS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "10, 20, 30, 40.",
+         "TAMBIÉN DESDE OTRO NÚMERO: 40, 50, 60.",
+         "LA ÚLTIMA CIFRA SIGUE SIENDO 0."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "escalera",
+       "p": {
+        "de": 10,
+        "desde": [
+         10,
+         40,
+         50
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "escalera_x",
+       "p": {
+        "de": 10,
+        "min": 10,
+        "max": 90
+       }
+      }
      }
     ],
     "recuerda": [
      {
-      "concepto": "SALTOS",
-      "definicion": "ES SUMAR SIEMPRE EL MISMO NÚMERO, UNO DETRÁS DEL OTRO.",
-      "ejemplo": "5, 10, 15, 20"
+      "concepto": "SERIE",
+      "definicion": "UNA SERIE SALTA SIEMPRE LO MISMO.",
+      "ejemplo": "DE 5 EN 5: 5, 10, 15."
+     },
+     {
+      "concepto": "DE 2 EN 2",
+      "definicion": "SUMAMOS 2 EN CADA SALTO.",
+      "ejemplo": "2, 4, 6, 8, 10."
      },
      {
       "concepto": "DE 10 EN 10",
-      "definicion": "SUMAMOS UN PAQUETE DE DIEZ CADA VEZ.",
-      "ejemplo": "10, 20, 30"
+      "definicion": "CAMBIA SOLO LA CIFRA DE LAS DECENAS.",
+      "ejemplo": "40, 50, 60."
      }
     ]
    }
@@ -567,33 +618,41 @@
     }
    ],
    "carpeta": [
-    "Bandejas: [⚽⚽⚽⚽⚽] [⚽⚽⚽⚽⚽]. ¿Cuántas bandejas hay?",
-    "Hay 2 bandejas con 5 pelotas cada una. ¿Cuántas pelotas hay en total?",
-    "Sofi dice que 2 × 5 = 7. ¿Cuánto da?"
+    "HAY 2 BANDEJAS CON 5 PELOTAS CADA UNA. ¿CÓMO LO ESCRIBÍS CON ×?",
+    "¿CUÁNTO ES 2 × 5?",
+    "ESCRIBÍ 3 + 3 + 3 + 3 CON EL SIGNO × Y RESOLVELO.",
+    "SOFI DICE QUE 2 × 5 = 7. ¿TIENE RAZÓN? ¿CUÁNTO DA?"
    ],
    "carpeta_nivel": [
-    "recordar",
     "aplicar",
+    "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
     [
-     "2"
+     "2 × 5",
+     "2 X 5",
+     "2X5"
     ],
     [
      "10"
     ],
     [
-     "10"
+     "12"
+    ],
+    [
+     "NO, 10"
     ]
    ],
    "soluciones": {
     "incompleto": "4. 4 × 5 = 20.",
     "solo": "4 × 3 = 12.",
     "carpeta": [
-     "2.",
-     "10.",
-     "10: Sofi sumó 2 + 5."
+     "2 × 5.",
+     "5 + 5 = 10.",
+     "4 × 3 = 12.",
+     "NO. SUMÓ 2 + 5. 2 × 5 = 10."
     ]
    },
    "leccion": {
@@ -603,15 +662,14 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "POR",
-        "texto": "SUMAR VARIAS VECES LO MISMO SE ESCRIBE CON EL SIGNO <b>×</b>, QUE SE LEE POR."
+        "texto": "UNA SUMA DEL MISMO NÚMERO REPETIDO SE ESCRIBE MÁS CORTA CON EL SIGNO × , QUE SE LEE «POR»."
        },
        {
         "tipo": "lista",
         "items": [
-         "4 + 4 + 4 = 3 × 4.",
-         "SE LEE TRES POR CUATRO.",
-         "EL PRIMER NÚMERO DICE <b>CUÁNTAS VECES</b> Y EL SEGUNDO QUÉ SUMAMOS."
+         "5 + 5 + 5 SON 3 VECES 5.",
+         "SE ESCRIBE 3 × 5.",
+         "3 × 5 = 15."
         ]
        }
       ],
@@ -621,6 +679,31 @@
         "modo": "mult",
         "que": "signo"
        }
+      },
+      "ejercicio": {
+       "motor": "suma_a_por_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "LEER UNA MULTIPLICACIÓN",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EN UNA MULTIPLICACIÓN EL PRIMER NÚMERO DICE CUÁNTOS GRUPOS HAY Y EL SEGUNDO CUÁNTO HAY EN CADA UNO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "4 × 6: 4 GRUPOS DE 6.",
+         "ES 6 + 6 + 6 + 6.",
+         "4 × 6 = 24."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "por_a_suma",
+       "p": {}
       },
       "ejercicio": {
        "motor": "primeros_x",
@@ -634,13 +717,18 @@
     "recuerda": [
      {
       "concepto": "EL SIGNO ×",
-      "definicion": "SE LEE POR Y QUIERE DECIR SUMAR VARIAS VECES.",
-      "ejemplo": "3 × 4 = 12"
+      "definicion": "SE LEE «POR» Y REEMPLAZA UNA SUMA REPETIDA.",
+      "ejemplo": "5 + 5 + 5 = 3 × 5."
      },
      {
-      "concepto": "VECES",
-      "definicion": "EL PRIMER NÚMERO DICE CUÁNTAS VECES SUMAMOS.",
-      "ejemplo": "5 × 2 = 10"
+      "concepto": "PRIMER NÚMERO",
+      "definicion": "EL PRIMER NÚMERO DICE CUÁNTOS GRUPOS HAY.",
+      "ejemplo": "EN 4 × 6 HAY 4 GRUPOS."
+     },
+     {
+      "concepto": "SEGUNDO NÚMERO",
+      "definicion": "DICE CUÁNTO HAY EN CADA GRUPO.",
+      "ejemplo": "EN 4 × 6 HAY 6 EN CADA UNO."
      }
     ]
    }
@@ -773,13 +861,15 @@
     }
    ],
    "carpeta": [
-    "Bandejas de alfajores: [🍪🍪🍪🍪🍪] [🍪🍪🍪🍪🍪] [🍪🍪🍪🍪🍪]. ¿Cuántas bandejas hay?",
-    "Hay 3 bandejas con 5 alfajores cada una. ¿Cuántos alfajores hay en total?",
-    "Tomi dice que son 8. ¿Qué hizo mal?"
+    "HAY 3 BANDEJAS CON 5 GALLETITAS CADA UNA. ¿CUÁNTAS BANDEJAS HAY?",
+    "¿CUÁNTAS GALLETITAS HAY EN TOTAL?",
+    "HAY 5 MANOS. ¿CUÁNTOS DEDOS HAY? ESCRIBÍ LA MULTIPLICACIÓN.",
+    "TOMI DICE QUE SON 8 GALLETITAS. ¿QUÉ HIZO MAL?"
    ],
    "carpeta_nivel": [
-    "recordar",
     "aplicar",
+    "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -790,9 +880,12 @@
      "15"
     ],
     [
-     "sumó",
-     "sumó 3 + 5",
-     "sumo"
+     "25"
+    ],
+    [
+     "SUMÓ",
+     "SUMÓ 3 + 5",
+     "SUMO"
     ]
    ],
    "soluciones": {
@@ -800,8 +893,9 @@
     "solo": "25: 5 × 5.",
     "carpeta": [
      "3.",
-     "15.",
-     "Sumó 3 + 5 en vez de multiplicar."
+     "3 × 5 = 15.",
+     "5 × 5 = 25 DEDOS.",
+     "SUMÓ 3 + 5. HAY QUE HACER 3 × 5 = 15."
     ]
    },
    "leccion": {
@@ -811,74 +905,67 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "GRUPOS",
-        "texto": "EN UN PROBLEMA, BUSCAMOS <b>CUÁNTOS GRUPOS</b> HAY Y <b>CUÁNTOS EN CADA UNO</b>."
+        "texto": "EN UN PROBLEMA DE GRUPOS IGUALES BUSCAMOS CUÁNTOS GRUPOS HAY Y CUÁNTOS EN CADA UNO, Y DESPUÉS MULTIPLICAMOS."
        },
        {
         "tipo": "lista",
         "items": [
-         "4 CAJITAS CON 5: 4 GRUPOS DE 5.",
-         "3 MESAS CON 4 SILLAS: 3 × 4."
+         "4 MESAS CON 6 SILLAS.",
+         "4 GRUPOS DE 6: 4 × 6 = 24.",
+         "HAY 24 SILLAS."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
-       "p": {
-        "modo": "mult",
-        "que": "signo"
-       }
+       "motor": "problema_grupos",
+       "p": {}
       },
       "ejercicio": {
-       "motor": "primeros_x",
-       "p": {
-        "modo": "mult",
-        "que": "signo"
-       }
+       "motor": "bandejas_x",
+       "p": {}
       }
      },
      {
-      "titulo": "RESOLVER CON ×",
+      "titulo": "¿SUMAR O MULTIPLICAR?",
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "CON EL POR",
-        "texto": "CON LOS GRUPOS ARMAMOS LA <b>MULTIPLICACIÓN</b> Y LA RESOLVEMOS."
+        "texto": "SI SUMAMOS LA CANTIDAD DE GRUPOS CON LO QUE HAY EN UNO, NOS EQUIVOCAMOS: CON GRUPOS IGUALES MULTIPLICAMOS."
        },
        {
         "tipo": "lista",
         "items": [
-         "4 × 5 = 20.",
-         "NO SE SUMAN 4 + 5."
+         "4 BANDEJAS DE 5: NO ES 4 + 5.",
+         "ES 5 + 5 + 5 + 5.",
+         "4 × 5 = 20."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
-       "p": {
-        "modo": "mult",
-        "que": "grupos"
-       }
+       "motor": "sumar_o_por",
+       "p": {}
       },
       "ejercicio": {
-       "motor": "primeros_x",
-       "p": {
-        "modo": "mult",
-        "que": "grupos"
-       }
+       "motor": "suma_a_por_x",
+       "p": {}
       }
      }
     ],
     "recuerda": [
      {
-      "concepto": "LOS GRUPOS",
-      "definicion": "CONTAMOS LOS GRUPOS Y LO QUE HAY EN CADA UNO.",
-      "ejemplo": "4 CAJITAS DE 5"
+      "concepto": "PROBLEMA DE GRUPOS",
+      "definicion": "BUSCAMOS CUÁNTOS GRUPOS Y CUÁNTOS EN CADA UNO.",
+      "ejemplo": "4 MESAS CON 6 SILLAS."
      },
      {
-      "concepto": "RESOLVER",
-      "definicion": "MULTIPLICAMOS GRUPOS POR LO QUE HAY EN CADA UNO.",
-      "ejemplo": "4 × 5 = 20"
+      "concepto": "MULTIPLICAR",
+      "definicion": "CUANDO HAY GRUPOS IGUALES, LO RESOLVEMOS MULTIPLICANDO.",
+      "ejemplo": "4 × 6 = 24."
+     },
+     {
+      "concepto": "NO SUMAR",
+      "definicion": "NO SUMAMOS LOS GRUPOS CON LO QUE HAY EN UNO.",
+      "ejemplo": "4 BANDEJAS DE 5 NO SON 9."
      }
     ]
    }
@@ -888,317 +975,369 @@
   "1": [
    {
     "t": "numeric",
-    "p": "3 BANDEJAS CON 4 ALFAJORES CADA UNA. ¿CUÁNTOS SON?",
-    "o": {},
-    "r": {
-     "acepta": [
-      12
-     ]
-    },
-    "e": "4 + 4 + 4 = 12.",
-    "n": "aplicar",
-    "neutro": {
-     "p": "3 BANDEJAS CON 4 GALLETAS CADA UNA. ¿CUÁNTAS SON?"
-    }
-   },
-   {
-    "t": "true_false",
-    "p": "2 + 2 + 2 ES SUMAR VARIAS VECES LO MISMO.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "VERDADERO"
-    },
-    "e": "TRES VECES 2.",
-    "n": "recordar"
-   },
-   {
-    "t": "fill_blank",
-    "p": "COMPLETÁ: 5 + 5 + 5 + 5 = ___",
-    "o": {},
-    "r": {
-     "huecos": [
-      [
-       "20"
-      ]
-     ]
-    },
-    "e": "5, 10, 15, 20.",
-    "n": "aplicar"
-   },
-   {
-    "t": "classify",
-    "p": "¿SON GRUPOS IGUALES?",
-    "o": {
-     "elementos": [
-      "3 + 3 + 3",
-      "2 + 5 + 4",
-      "6 + 6",
-      "1 + 7"
-     ],
-     "categorias": [
-      "IGUALES",
-      "DISTINTOS"
-     ]
-    },
-    "r": {
-     "categorias": {
-      "3 + 3 + 3": "IGUALES",
-      "2 + 5 + 4": "DISTINTOS",
-      "6 + 6": "IGUALES",
-      "1 + 7": "DISTINTOS"
-     }
-    },
-    "e": "IGUALES CUANDO SE SUMA SIEMPRE EL MISMO NÚMERO.",
-    "n": "analizar"
-   }
-  ],
-  "2": [
-   {
-    "t": "numeric",
-    "p": "DE 5 EN 5: 5, 10, 15, ___",
-    "o": {},
-    "r": {
-     "acepta": [
-      20
-     ]
-    },
-    "e": "SUMAMOS 5.",
-    "n": "aplicar"
-   },
-   {
-    "t": "matching",
-    "p": "UNÍ CADA SERIE CON SU SALTO.",
-    "o": {
-     "izquierda": [
-      "2, 4, 6",
-      "5, 10, 15",
-      "10, 20, 30"
-     ],
-     "derecha": [
-      "DE 10 EN 10",
-      "DE 2 EN 2",
-      "DE 5 EN 5"
-     ]
-    },
-    "r": {
-     "pares": {
-      "2, 4, 6": "DE 2 EN 2",
-      "5, 10, 15": "DE 5 EN 5",
-      "10, 20, 30": "DE 10 EN 10"
-     }
-    },
-    "e": "MIRÁ CUÁNTO SALTA.",
-    "n": "analizar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "TOMI CONTÓ DE 5 EN 5: 5, 10, 15, 21. ¿QUÉ NÚMERO VA?",
-    "o": [
-     "20",
-     "21",
-     "16"
-    ],
-    "r": {
-     "correcta": "20"
-    },
-    "e": "15 Y 5 MÁS SON 20.",
-    "n": "error"
-   },
-   {
-    "t": "fill_blank",
-    "p": "COMPLETÁ DE 2 EN 2: 8, 10, ___, 14",
-    "o": {},
-    "r": {
-     "huecos": [
-      [
-       "12"
-      ]
-     ]
-    },
-    "e": "10 Y 2 MÁS SON 12.",
-    "n": "aplicar"
-   }
-  ],
-  "3": [
-   {
-    "t": "multiple_choice",
-    "p": "¿CÓMO SE ESCRIBE 4 + 4 + 4?",
-    "o": [
-     "3 × 4",
-     "4 × 4",
-     "3 + 4"
-    ],
-    "r": {
-     "correcta": "3 × 4"
-    },
-    "e": "TRES VECES 4.",
-    "n": "aplicar"
-   },
-   {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES 5 × 2?",
-    "o": {},
-    "r": {
-     "acepta": [
-      10
-     ]
-    },
-    "e": "2 + 2 + 2 + 2 + 2 = 10.",
-    "n": "aplicar"
-   },
-   {
-    "t": "matching",
-    "p": "UNÍ CADA SUMA CON SU MULTIPLICACIÓN.",
-    "o": {
-     "izquierda": [
-      "2 + 2 + 2",
-      "6 + 6",
-      "3 + 3 + 3 + 3"
-     ],
-     "derecha": [
-      "4 × 3",
-      "3 × 2",
-      "2 × 6"
-     ]
-    },
-    "r": {
-     "pares": {
-      "2 + 2 + 2": "3 × 2",
-      "6 + 6": "2 × 6",
-      "3 + 3 + 3 + 3": "4 × 3"
-     }
-    },
-    "e": "CONTÁ CUÁNTAS VECES SE SUMA.",
-    "n": "analizar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "SOFI DICE QUE 2 × 5 = 7. ¿CUÁNTO DA?",
-    "o": [
-     "10",
-     "7",
-     "25"
-    ],
-    "r": {
-     "correcta": "10"
-    },
-    "e": "2 × 5 ES 5 + 5 = 10, NO 2 + 5.",
-    "n": "error"
-   }
-  ],
-  "4": [
-   {
-    "t": "numeric",
-    "p": "ROSA ARMA 4 CAJITAS CON 5 ALFAJORES. ¿CUÁNTOS USA?",
-    "o": {},
-    "r": {
-     "acepta": [
-      20
-     ]
-    },
-    "e": "4 × 5 = 20.",
-    "n": "aplicar",
-    "neutro": {
-     "p": "ROSA ARMA 4 CAJITAS CON 5 GALLETAS. ¿CUÁNTAS USA?"
-    }
-   },
-   {
-    "t": "multiple_choice",
-    "p": "3 MESAS CON 4 SILLAS. ¿QUÉ CUENTA HAGO?",
-    "o": [
-     "3 × 4",
-     "3 + 4",
-     "4 − 3"
-    ],
-    "r": {
-     "correcta": "3 × 4"
-    },
-    "e": "3 GRUPOS DE 4.",
-    "n": "analizar"
-   },
-   {
-    "t": "numeric",
-    "p": "[[problema]] HAY 5 FLOREROS Y CADA UNO TIENE 3 FLORES. ¿CUÁNTAS FLORES HAY EN TOTAL?",
+    "p": "[[problema]] HAY 3 PLATOS CON 5 GALLETITAS CADA UNO. ¿CUÁNTAS GALLETITAS HAY?",
     "o": {},
     "r": {
      "acepta": [
       15
      ]
     },
-    "e": "5 × 3 = 15.",
-    "n": "analizar"
+    "e": "5 + 5 + 5 = 15.",
+    "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "PARA 2 BOLSAS DE 4 NARANJAS, TOMI SUMÓ 2 + 4 = 6. ¿QUÉ HIZO MAL?",
-    "o": [
-     "TENÍA QUE HACER 2 × 4",
-     "NADA, ESTÁ BIEN",
-     "TENÍA QUE RESTAR"
-    ],
+    "t": "fill_blank",
+    "p": "[[secuencia]] 4 BOLSITAS DE 2 CARAMELOS: 2 + 2 + 2 + 2 = ___",
+    "o": {},
     "r": {
-     "correcta": "TENÍA QUE HACER 2 × 4"
+     "huecos": [
+      [
+       "8"
+      ]
+     ]
     },
-    "e": "SON 2 GRUPOS DE 4: 8.",
+    "e": "SUMAMOS 4 VECES EL 2.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA DIBUJO CON SU SUMA.",
+    "o": {
+     "izquierda": [
+      "[🍎🍎] [🍎🍎] [🍎🍎]",
+      "[🍎🍎🍎] [🍎🍎🍎]",
+      "[🍎🍎🍎🍎] [🍎🍎🍎🍎] [🍎🍎🍎🍎]"
+     ],
+     "derecha": [
+      "2 + 2 + 2",
+      "3 + 3",
+      "4 + 4 + 4"
+     ]
+    },
+    "r": {
+     "pares": {
+      "[🍎🍎] [🍎🍎] [🍎🍎]": "2 + 2 + 2",
+      "[🍎🍎🍎] [🍎🍎🍎]": "3 + 3",
+      "[🍎🍎🍎🍎] [🍎🍎🍎🍎] [🍎🍎🍎🍎]": "4 + 4 + 4"
+     }
+    },
+    "e": "CADA GRUPO ES UN SUMANDO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI CONTÓ GRUPOS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "3 GRUPOS DE 2: 6",
+      "5 GRUPOS DE 2: 7",
+      "2 GRUPOS DE 10: 20"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "5 GRUPOS DE 2: 2 + 2 + 2 + 2 + 2 = 10.",
     "n": "error"
    }
   ],
-  "5": [
+  "2": [
    {
-    "t": "numeric",
-    "p": "RELÁMPAGO. 10 + 10 + 10 = ___",
+    "t": "fill_blank",
+    "p": "[[secuencia]] DE 10 EN 10: 10 → 20 → ___ → 40 → ___ → 60",
     "o": {},
     "r": {
-     "acepta": [
-      30
+     "huecos": [
+      [
+       "30"
+      ],
+      [
+       "50"
+      ]
      ]
     },
-    "e": "3 VECES 10.",
-    "tiempo": 30,
+    "e": "SUMAMOS 10 CADA VEZ.",
     "n": "aplicar"
    },
    {
     "t": "numeric",
-    "p": "RELÁMPAGO. DE 2 EN 2: 2, 4, 6, ___",
+    "p": "[[problema]] HAY 4 PARES DE ZAPATILLAS. CONTÁ DE 2 EN 2: ¿CUÁNTAS ZAPATILLAS SON?",
     "o": {},
     "r": {
      "acepta": [
       8
      ]
     },
-    "e": "SUMAMOS 2.",
-    "tiempo": 30,
+    "e": "2, 4, 6, 8.",
     "n": "aplicar"
    },
    {
-    "t": "numeric",
-    "p": "RELÁMPAGO. 2 × 5 = ___",
-    "o": {},
-    "r": {
-     "acepta": [
-      10
+    "t": "classify",
+    "p": "[[esquema]] ¿DE CUÁNTO EN CUÁNTO SALTA?",
+    "o": {
+     "elementos": [
+      "2, 4, 6, 8",
+      "12, 14, 16",
+      "5, 10, 15",
+      "25, 30, 35",
+      "10, 20, 30",
+      "40, 50, 60"
+     ],
+     "categorias": [
+      "DE 2 EN 2",
+      "DE 5 EN 5",
+      "DE 10 EN 10"
      ]
     },
-    "e": "5 + 5.",
-    "tiempo": 30,
+    "r": {
+     "categorias": {
+      "2, 4, 6, 8": "DE 2 EN 2",
+      "12, 14, 16": "DE 2 EN 2",
+      "5, 10, 15": "DE 5 EN 5",
+      "25, 30, 35": "DE 5 EN 5",
+      "10, 20, 30": "DE 10 EN 10",
+      "40, 50, 60": "DE 10 EN 10"
+     }
+    },
+    "e": "MIRÁ CUÁNTO SUMA CADA SALTO.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "TOMI CONTÓ DE 5 EN 5. TOCÁ EL NÚMERO QUE ESTÁ MAL.",
+    "o": {
+     "segmentos": [
+      "5",
+      "10",
+      "15",
+      "21"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      3
+     ]
+    },
+    "e": "DESPUÉS DE 15 VA 20.",
+    "n": "error"
+   }
+  ],
+  "3": [
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA SUMA CON SU MULTIPLICACIÓN.",
+    "o": {
+     "izquierda": [
+      "6 + 6",
+      "5 + 5 + 5 + 5",
+      "10 + 10 + 10"
+     ],
+     "derecha": [
+      "2 × 6",
+      "4 × 5",
+      "3 × 10"
+     ]
+    },
+    "r": {
+     "pares": {
+      "6 + 6": "2 × 6",
+      "5 + 5 + 5 + 5": "4 × 5",
+      "10 + 10 + 10": "3 × 10"
+     }
+    },
+    "e": "CONTÁ CUÁNTAS VECES SE REPITE.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] 5 + 5 + 5 + 5: SON ___ VECES 5. SE ESCRIBE ___ × 5 = ___",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "4"
+      ],
+      [
+       "4"
+      ],
+      [
+       "20"
+      ]
+     ]
+    },
+    "e": "CUATRO VECES CINCO.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. 3 × 4 SE LEE…",
+    "p": "[[comparar]] ¿CUÁNTO ES 2 × 5?",
     "o": [
-     "3 POR 4",
-     "3 MÁS 4"
+     "10",
+     "7"
     ],
     "r": {
-     "correcta": "3 POR 4"
+     "correcta": "10"
     },
-    "e": "EL × SE LEE POR.",
-    "tiempo": 30,
+    "e": "5 + 5 = 10. 7 SERÍA 2 + 5.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] SOFI MULTIPLICÓ. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "2 × 6 = 12",
+      "2 × 5 = 7",
+      "3 × 10 = 30"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "2 × 5 = 10.",
+    "n": "error"
+   }
+  ],
+  "4": [
+   {
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ LOS PASOS PARA RESOLVER: «HAY 3 MESAS CON 4 SILLAS».",
+    "o": [
+     "RESPONDO: HAY 12 SILLAS.",
+     "BUSCO LOS GRUPOS: 3.",
+     "BUSCO CUÁNTOS EN CADA UNO: 4.",
+     "MULTIPLICO: 3 × 4 = 12."
+    ],
+    "r": {
+     "orden": [
+      "BUSCO LOS GRUPOS: 3.",
+      "BUSCO CUÁNTOS EN CADA UNO: 4.",
+      "MULTIPLICO: 3 × 4 = 12.",
+      "RESPONDO: HAY 12 SILLAS."
+     ]
+    },
+    "e": "GRUPOS, CADA UNO, CUENTA Y RESPUESTA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "[[problema]] TOMI TIENE 4 BOLSAS CON 10 FIGURITAS. ¿CUÁNTAS FIGURITAS TIENE?",
+    "o": {},
+    "r": {
+     "acepta": [
+      40
+     ]
+    },
+    "e": "4 × 10 = 40.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] HAY 2 AUTOS CON 4 RUEDAS. ¿QUÉ CUENTA VA?",
+    "o": [
+     "2 × 4",
+     "2 + 4"
+    ],
+    "r": {
+     "correcta": "2 × 4"
+    },
+    "e": "SON 2 GRUPOS DE 4: 8 RUEDAS.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI RESOLVIÓ: «3 BANDEJAS DE 5». TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "HAY 3 GRUPOS",
+      "HAY 5 EN CADA UNO",
+      "HAY 3 + 5 = 8"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "HAY QUE MULTIPLICAR: 3 × 5 = 15.",
+    "n": "error"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] ¿CÓMO SE ESCRIBE 3 + 3 + 3 + 3 CON ×?",
+    "o": [
+     "4 × 3",
+     "3 × 3",
+     "3 + 4"
+    ],
+    "r": {
+     "correcta": "4 × 3"
+    },
+    "e": "SON 4 VECES 3.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:4,0,h,6;4,3,v,3;2,1,v,5;0,5,v,5]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) CONJUNTOS CON LA MISMA CANTIDAD ___ 2) ASÍ SE LEE EL SIGNO × ___ 3) SALTA SIEMPRE LO MISMO ___ 4) CUÁNTAS ___ SE REPITE UN NÚMERO ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "GRUPOS",
+       "grupos"
+      ],
+      [
+       "POR",
+       "por"
+      ],
+      [
+       "SERIE",
+       "serie"
+      ],
+      [
+       "VECES",
+       "veces"
+      ]
+     ]
+    },
+    "e": "GRUPOS, POR, SERIE Y VECES.",
     "n": "recordar"
+   },
+   {
+    "t": "short_answer",
+    "p": "[[armar:POR:✖️]] EL SIGNO × SE LEE… ARMÁ LA PALABRA.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "POR",
+      "por",
+      "Por"
+     ]
+    },
+    "e": "3 × 4 SE LEE «3 POR 4».",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "HAY 5 MANOS. ¿CUÁNTOS DEDOS HAY?",
+    "o": {},
+    "r": {
+     "acepta": [
+      25
+     ]
+    },
+    "e": "5 × 5 = 25.",
+    "n": "aplicar"
    }
   ]
  },
@@ -1207,108 +1346,115 @@
    1,
    {
     "t": "numeric",
-    "p": "5 BOLSITAS CON 2 CARAMELOS. ¿CUÁNTOS CARAMELOS?",
+    "p": "HAY 3 PLATOS CON 5 GALLETITAS. ¿CUÁNTAS HAY?",
     "o": {},
     "r": {
      "acepta": [
-      10
+      15
      ]
     },
-    "e": "2 + 2 + 2 + 2 + 2.",
+    "e": "5 + 5 + 5.",
     "n": "aplicar"
    }
   ],
   [
    1,
    {
-    "t": "true_false",
-    "p": "3 BANDEJAS DE 4 Y 3 BANDEJAS DE 5 SON GRUPOS IGUALES.",
+    "t": "multiple_choice",
+    "p": "¿QUÉ TIENEN LOS GRUPOS IGUALES?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "LA MISMA CANTIDAD",
+     "DISTINTO TAMAÑO",
+     "UNO SOLO"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correcta": "LA MISMA CANTIDAD"
     },
-    "e": "UNAS TIENEN 4 Y OTRAS 5.",
-    "n": "analizar"
+    "e": "TODOS TIENEN LO MISMO.",
+    "n": "recordar"
    }
   ],
   [
    1,
    {
     "t": "numeric",
-    "p": "4 PLATOS CON 3 GALLETITAS. ¿CUÁNTAS GALLETITAS?",
+    "p": "HAY 2 CAJAS CON 10 LÁPICES CADA UNA. ¿CUÁNTOS LÁPICES HAY?",
     "o": {},
     "r": {
      "acepta": [
-      12
+      20
      ]
     },
-    "e": "3 + 3 + 3 + 3 = 12.",
+    "e": "10 + 10 = 20.",
     "n": "aplicar"
    }
   ],
   [
    2,
    {
-    "t": "numeric",
-    "p": "DE 10 EN 10: 10, 20, 30, ___",
+    "t": "fill_blank",
+    "p": "COMPLETÁ DE 5 EN 5: 5, 10, ___, 20, ___",
     "o": {},
     "r": {
-     "acepta": [
-      40
+     "huecos": [
+      [
+       "15"
+      ],
+      [
+       "25"
+      ]
      ]
     },
-    "e": "SUMAMOS 10.",
+    "e": "SUMAMOS 5 CADA VEZ.",
     "n": "aplicar"
    }
   ],
   [
    2,
    {
-    "t": "numeric",
-    "p": "DE 2 EN 2: 10, 12, 14, ___",
-    "o": {},
-    "r": {
-     "acepta": [
-      16
-     ]
-    },
-    "e": "SUMAMOS 2.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "true_false",
-    "p": "TOMI CONTÓ DE 5 EN 5: 5, 10, 15, 21.",
+    "t": "multiple_choice",
+    "p": "TOMI CONTÓ 5, 10, 15, 21. ¿QUÉ NÚMERO VA EN LUGAR DE 21?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "20",
+     "16",
+     "25"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correcta": "20"
     },
-    "e": "DESPUÉS DEL 15 VIENE EL 20.",
+    "e": "15 + 5 = 20.",
     "n": "error"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "numeric",
+    "p": "DE 10 EN 10: 40, 50, ___. ¿QUÉ NÚMERO SIGUE?",
+    "o": {},
+    "r": {
+     "acepta": [
+      60
+     ]
+    },
+    "e": "50 + 10 = 60.",
+    "n": "aplicar"
    }
   ],
   [
    3,
    {
     "t": "multiple_choice",
-    "p": "¿CÓMO SE ESCRIBE 2 + 2 + 2 + 2?",
+    "p": "¿CÓMO SE ESCRIBE 5 + 5 + 5 + 5?",
     "o": [
-     "4 POR 2",
-     "2 POR 2",
-     "4 MÁS 2"
+     "4 × 5",
+     "5 × 5",
+     "4 + 5"
     ],
     "r": {
-     "correcta": "4 POR 2"
+     "correcta": "4 × 5"
     },
-    "e": "CUATRO VECES 2.",
+    "e": "SON 4 VECES 5.",
     "n": "aplicar"
    }
   ],
@@ -1331,16 +1477,16 @@
    3,
    {
     "t": "multiple_choice",
-    "p": "SOFI DICE: 2 × 5 = 7. ¿QUÉ HIZO?",
+    "p": "SOFI DICE QUE 2 × 5 = 7. ¿CUÁNTO DA?",
     "o": [
-     "SUMÓ 2 + 5",
-     "MULTIPLICÓ BIEN",
-     "RESTÓ"
+     "10",
+     "7",
+     "25"
     ],
     "r": {
-     "correcta": "SUMÓ 2 + 5"
+     "correcta": "10"
     },
-    "e": "2 × 5 = 10.",
+    "e": "ES 5 + 5.",
     "n": "error"
    }
   ],
@@ -1348,14 +1494,14 @@
    4,
    {
     "t": "numeric",
-    "p": "HAY 5 MANOS. ¿CUÁNTOS DEDOS?",
+    "p": "HAY 3 MESAS CON 4 SILLAS. ¿CUÁNTAS SILLAS HAY?",
     "o": {},
     "r": {
      "acepta": [
-      25
+      12
      ]
     },
-    "e": "5 × 5 = 25.",
+    "e": "3 × 4 = 12.",
     "n": "aplicar"
    }
   ],
@@ -1363,42 +1509,59 @@
    4,
    {
     "t": "numeric",
-    "p": "2 AUTOS CON 4 RUEDAS. ¿CUÁNTAS RUEDAS?",
+    "p": "ROSA ARMA 5 CAJITAS CON 2 GALLETITAS. ¿CUÁNTAS USA?",
     "o": {},
     "r": {
      "acepta": [
-      8
+      10
      ]
     },
-    "e": "2 × 4 = 8.",
+    "e": "5 × 2 = 10.",
     "n": "aplicar"
    }
   ],
   [
    4,
    {
-    "t": "matching",
-    "p": "UNÍ CADA PROBLEMA CON SU CUENTA.",
+    "t": "multiple_choice",
+    "p": "TOMI DIJO QUE 3 BANDEJAS DE 5 SON 8. ¿QUÉ HIZO MAL?",
+    "o": [
+     "SUMÓ 3 + 5",
+     "MULTIPLICÓ BIEN",
+     "CONTÓ DE 2 EN 2"
+    ],
+    "r": {
+     "correcta": "SUMÓ 3 + 5"
+    },
+    "e": "HAY QUE HACER 3 × 5 = 15.",
+    "n": "error"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "classify",
+    "p": "¿QUÉ CUENTA RESUELVE CADA PROBLEMA?",
     "o": {
-     "izquierda": [
-      "3 MESAS DE 4 SILLAS",
+     "elementos": [
+      "2 AUTOS DE 4 RUEDAS",
       "4 BOLSAS DE 10",
       "5 CAJITAS DE 2"
      ],
-     "derecha": [
-      "3 × 4",
+     "categorias": [
+      "2 × 4",
       "4 × 10",
       "5 × 2"
      ]
     },
     "r": {
-     "pares": {
-      "3 MESAS DE 4 SILLAS": "3 × 4",
+     "categorias": {
+      "2 AUTOS DE 4 RUEDAS": "2 × 4",
       "4 BOLSAS DE 10": "4 × 10",
       "5 CAJITAS DE 2": "5 × 2"
      }
     },
-    "e": "GRUPOS POR CANTIDAD.",
+    "e": "GRUPOS POR CANTIDAD EN CADA UNO.",
     "n": "analizar"
    }
   ]
