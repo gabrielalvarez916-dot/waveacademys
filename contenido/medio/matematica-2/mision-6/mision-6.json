@@ -1160,7 +1160,7 @@
   "3": [
    {
     "t": "numeric",
-    "p": "[[problema]] UN CARAMELO CUESTA $70. PAGÁS CON $100. ¿CUÁNTO TE DEVUELVEN?",
+    "p": "[[problema]] UN ALFAJOR CUESTA $70. PAGÁS CON $100. ¿CUÁNTO TE DAN DE VUELTO?",
     "o": {},
     "r": {
      "acepta": [
@@ -1168,7 +1168,10 @@
      ]
     },
     "e": "DE 70 A 100 HAY 30.",
-    "n": "aplicar"
+    "n": "aplicar",
+    "neutro": {
+     "p": "[[problema]] UNA GALLETA CUESTA $70. PAGAS CON $100. ¿CUÁNTO TE DAN DE CAMBIO?"
+    }
    },
    {
     "t": "matching",
@@ -1371,7 +1374,7 @@
    },
    {
     "t": "numeric",
-    "p": "UN JUGO CUESTA $350. PAGÁS CON $500. ¿CUÁNTO TE DEVUELVEN?",
+    "p": "UN JUGO CUESTA $350. PAGÁS CON $500. ¿CUÁNTO VUELTO TE DAN?",
     "o": {},
     "r": {
      "acepta": [
@@ -1379,7 +1382,10 @@
      ]
     },
     "e": "DE 350 A 500: +50 Y +100 = 150.",
-    "n": "aplicar"
+    "n": "aplicar",
+    "neutro": {
+     "p": "UN JUGO CUESTA $350. PAGAS CON $500. ¿CUÁNTO CAMBIO TE DAN?"
+    }
    }
   ]
  },
@@ -1388,7 +1394,7 @@
    1,
    {
     "t": "numeric",
-    "p": "¿CUÁNTO SON 5 BILLETES DE $100?",
+    "p": "¿CUÁNTOS PESOS SON 5 BILLETES DE $100?",
     "o": {},
     "r": {
      "acepta": [
@@ -1396,7 +1402,10 @@
      ]
     },
     "e": "100, 200, 300, 400, 500.",
-    "n": "aplicar"
+    "n": "aplicar",
+    "neutro": {
+     "p": "¿CUÁNTO DINERO SON 5 BILLETES DE $100?"
+    }
    }
   ],
   [
@@ -1486,7 +1495,7 @@
    3,
    {
     "t": "numeric",
-    "p": "ALGO CUESTA $80 Y PAGÁS CON $100. ¿CUÁNTO TE DEVUELVEN?",
+    "p": "ALGO CUESTA $80 Y PAGÁS CON $100. ¿CUÁNTO VUELTO TE DAN?",
     "o": {},
     "r": {
      "acepta": [
@@ -1494,7 +1503,10 @@
      ]
     },
     "e": "DE 80 A 100 HAY 20.",
-    "n": "aplicar"
+    "n": "aplicar",
+    "neutro": {
+     "p": "ALGO CUESTA $80 Y PAGAS CON $100. ¿CUÁNTO CAMBIO TE DAN?"
+    }
    }
   ],
   [
