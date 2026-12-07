@@ -1836,6 +1836,50 @@
         { vis: card('HAY <b>' + f * co + ' ' + c[3] + '</b>'), txt: 'RESPONDEMOS: HAY <b>' + f * co + ' ' + c[3] + '</b>.' }]; });
   } };
 
+  // ============ MULTIPLICAR POR 10 Y POR 100 (Matemática 2, misión 15): agregar ceros y correr las cifras ============
+  function cerosD(n, z, k) { var s = '<div class="md-ceros"><b>' + n + '</b>'; for (var i = 0; i < z; i++) s += '<em class="' + (i < k ? 'on' : '') + '">' + (i < k ? '0' : '') + '</em>'; return s + '</div>'; }
+  M.agrega_cero = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var de = p.de || 10, z = de === 100 ? 2 : 1, L = p.nums || (de === 100 ? [4, 9, 2] : [6, 4, 9, 12]), nom = de === 100 ? 'CAJAS DE 100' : 'PAQUETES DE 10';
+    escena(el, sel('n', 'Número', L.map(function (x) { return [x, x + ' × ' + de]; }), L[0]), function (o) { var n = +(o.n || L[0]), P = [{ vis: card('<b>' + n + ' × ' + de + '</b>'), txt: n + ' × ' + de + ' SON <b>' + n + ' ' + nom + '</b>.' },
+        { vis: '<div class="md-pzs">' + piezas(Math.min(n, 12), de) + '</div>', txt: 'CONTAMOS DE ' + de + ' EN ' + de + ': ' + [1, 2, 3].filter(function (x) { return x <= n; }).map(function (x) { return x * de; }).join(', ') + '… HASTA <b>' + n * de + '</b>.' },
+        { vis: cerosD(n, z, 0), txt: 'HAY UN ATAJO: MIRAMOS EL <b>' + n + '</b>.' }];
+      for (var i = 1; i <= z; i++) P.push({ vis: cerosD(n, z, i), txt: (z === 2 ? (i === 1 ? 'LE AGREGAMOS UN CERO…' : '…Y OTRO CERO MÁS: <b>DOS CEROS</b> POR 100.') : 'LE AGREGAMOS <b>UN CERO</b> AL FINAL.') });
+      P.push({ vis: cerosD(n, z, z) + card('<b>' + n + ' × ' + de + ' = ' + n * de + '</b>'), txt: '¡DA LO MISMO QUE CONTANDO! ' + n + ' × ' + de + ' = <b>' + n * de + '</b>.' });
+      return P; });
+  } };
+  M.agrega_cero_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    respuesta(el, api, function () { var de = p.de || pick([10, 100]), n = de === 100 ? R(2, 9) : pick([R(2, 9), R(11, 45)]);
+      return { cons: '¿CUÁNTO ES <b>' + n + ' × ' + de + '</b>?', html: cerosD(n, de === 100 ? 2 : 1, 0), campos: [{ v: n * de }], ayuda: 'AGREGÁ ' + (de === 100 ? 'DOS CEROS' : 'UN CERO') + ' AL FINAL DEL ' + n + '.', bien: '¡MUY BIEN! ' + n + ' × ' + de + ' = ' + n * de + '.' }; });
+  } };
+
+  function tabCorre(n, de, k) { var r = n * de, A = ('   ' + n).slice(-3), B = ('   ' + r).slice(-3), col = ['C', 'D', 'U'];
+    var fila = function (s, mk) { return '<tr>' + s.split('').map(function (d, i) { return '<td class="' + (mk && d !== ' ' ? 'on' : '') + '">' + d.replace(' ', '&nbsp;') + '</td>'; }).join('') + '</tr>'; };
+    return '<table class="md-cdus"><tr>' + col.map(function (c) { return '<th>' + c + '</th>'; }).join('') + '</tr>' + fila(A, k === 0) + (k >= 1 ? '<tr><td colspan="3" class="flecha">× ' + de + ' ← ' + (de === 100 ? 'DOS LUGARES' : 'UN LUGAR') + '</td></tr>' + fila(B, true) : '') + '</table>'; }
+  M.corre_cifras = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var de = p.de || 100, L = p.nums || (de === 100 ? [7, 3, 8] : [26, 57, 43]);
+    escena(el, sel('n', 'Número', L.map(function (x) { return [x, x + ' × ' + de]; }), L[0]), function (o) { var n = +(o.n || L[0]), s = String(n), z = de === 100 ? 2 : 1, U = ['UNIDADES', 'DECENAS', 'CENTENAS'];
+      return [{ vis: tabCorre(n, de, 0), txt: 'EL ' + n + ' EN EL TABLERO: EL ' + s[s.length - 1] + ' ESTÁ EN LAS <b>UNIDADES</b>.' },
+        { vis: tabCorre(n, de, 1), txt: 'AL MULTIPLICAR POR ' + de + ', CADA CIFRA SE CORRE <b>' + (z === 2 ? 'DOS LUGARES' : 'UN LUGAR') + '</b> A LA IZQUIERDA.' },
+        { vis: tabCorre(n, de, 1), txt: 'EL ' + s[s.length - 1] + ' PASA A LAS <b>' + U[z] + '</b>. LOS LUGARES VACÍOS SE LLENAN CON <b>' + (z === 2 ? 'DOS CEROS' : 'UN CERO') + '</b>.' },
+        { vis: tabCorre(n, de, 1) + card('<b>' + n + ' × ' + de + ' = ' + n * de + '</b>'), txt: n + ' × ' + de + ' = <b>' + n * de + '</b>.' }]; });
+  } };
+  M.corre_cifras_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    elegir(el, api, function () { var de = p.de || pick([10, 100]), n = de === 100 ? R(2, 9) : R(11, 89), r = n * de, ops = [String(r), String(n) + '0' + (de === 100 ? '' : '0'), String(n * (de === 100 ? 10 : 100))].filter(function (x, i, A) { return A.indexOf(x) === i; });
+      if (ops.length < 3) ops.push(String(n + de));
+      return { cons: '¿CUÁNTO ES <b>' + n + ' × ' + de + '</b>? LAS CIFRAS SE CORREN ' + (de === 100 ? 'DOS LUGARES' : 'UN LUGAR') + '.', html: tabCorre(n, de, 0), ops: mezclar(ops.slice(0, 3)), ok: String(r), ayuda: 'POR ' + de + ' VA' + (de === 100 ? 'N DOS CEROS' : ' UN CERO') + ' AL FINAL.', bien: '¡MUY BIEN! ' + n + ' × ' + de + ' = ' + r + '.' }; });
+  } };
+
+  var PROB10 = [['UNA CAJA DE LÁPICES TRAE 10. COMPRO 6 CAJAS.', 6, 10, 'LÁPICES'], ['CADA BOLSA TIENE 100 FIGURITAS. TENGO 3 BOLSAS.', 3, 100, 'FIGURITAS'], ['EN CADA PAQUETE VAN 10 GALLETITAS. HAY 9 PAQUETES.', 9, 10, 'GALLETITAS'], ['UN ROLLO TIENE 100 STICKERS. HAY 7 ROLLOS.', 7, 100, 'STICKERS']];
+  M.por10_o_100 = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('c', 'Problema', PROB10.map(function (x, i) { return [i, x[3]]; }), 0), function (o) { var c = PROB10[+(o.c || 0)] || PROB10[0], n = c[1], de = c[2];
+      return [{ vis: card(c[0] + ' ¿CUÁNTOS ' + c[3] + ' HAY?'), txt: 'LEEMOS: ¿CUÁNTO TRAE CADA UNO? ¿10 O 100?' },
+        { vis: card('CADA UNO TRAE <b>' + de + '</b> · HAY <b>' + n + '</b>'), txt: 'CADA UNO TRAE <b>' + de + '</b>: MULTIPLICAMOS POR ' + de + '.' },
+        { vis: cerosD(n, de === 100 ? 2 : 1, de === 100 ? 2 : 1) + card('<b>' + n + ' × ' + de + ' = ' + n * de + '</b>'), txt: (de === 100 ? 'DOS CEROS' : 'UN CERO') + ' AL FINAL: <b>' + n * de + '</b>.' },
+        { vis: card('HAY <b>' + n * de + ' ' + c[3] + '</b>'), txt: 'RESPONDEMOS CON LA PALABRA DEL PROBLEMA: <b>' + n * de + ' ' + c[3] + '</b>.' }]; });
+  } };
+  M.por10_o_100_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    elegir(el, api, function () { var de = pick([10, 100]), n = R(2, 9), q = pick([['PAQUETES', 'GALLETITAS'], ['CAJAS', 'LÁPICES'], ['BOLSAS', 'BOLITAS']]), ok = n + ' × ' + de;
+      return { cons: 'HAY <b>' + n + ' ' + q[0] + '</b> Y CADA UNA TRAE <b>' + de + '</b> ' + q[1] + '. ¿QUÉ CUENTA HACÉS?', html: '', ops: mezclar([ok, n + ' + ' + de, n + ' × ' + (de === 10 ? 100 : 10)]), ok: ok, ayuda: 'CADA UNO TRAE ' + de + ': MULTIPLICÁS POR ' + de + '.', bien: '¡MUY BIEN! ' + ok + ' = ' + n * de + ' ' + q[1] + '.' }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);
@@ -3147,6 +3191,7 @@
     '.md-adel span.nada{color:#B0BEC5;border-style:dashed}.md-agr{display:flex;gap:6px;justify-content:center;align-items:center;margin:8px 0;font-weight:900}.md-agr span{font-size:28px;padding:8px 14px;border:3px solid #CFD8DC;border-radius:10px;background:#fff}.md-agr span.par{border-color:#FB8C00;background:#FFF3E0}.md-agr span.hecho{border-color:#087E83;background:#E0F2F1}.md-agr em{font-style:normal;font-size:24px}.md-casi{display:flex;flex-direction:column;gap:8px;align-items:center;margin:8px 0}.md-casi div{display:flex;gap:4px;align-items:center}.md-casi b{width:56px;text-align:right;font-size:22px;margin-right:6px}.md-casi i{width:26px;height:26px;background:#64B5F6;border:2px solid #1E88E5;border-radius:4px}.md-casi i.mas{background:#FFB74D;border-color:#E65100}.md-casi i.menos{opacity:.2}.md-fam{display:flex;gap:16px;justify-content:center;align-items:center;flex-wrap:wrap;margin:8px 0}.md-fam .tri{display:grid;grid-template-columns:auto auto;gap:6px;justify-items:center}.md-fam .tri span{font-weight:900;font-size:22px;padding:6px 12px;border:3px solid #7E57C2;border-radius:50%;background:#EDE7F6;min-width:30px;text-align:center}.md-fam .tri span.c{grid-column:1/3;background:#7E57C2;color:#fff}.md-fam .cs p{margin:3px 0;font-weight:900;font-size:19px;color:#B0BEC5}.md-fam .cs p.on{color:#263238}',
     '.md-band{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:8px 0}.md-band span{position:relative;display:flex;flex-wrap:wrap;gap:2px;justify-content:center;align-content:center;max-width:120px;min-height:44px;padding:8px 8px 14px;border:3px solid #BCAAA4;border-radius:40% 40% 12px 12px / 20% 20% 12px 12px;background:#EFEBE9}.md-band span.on{border-color:#087E83;background:#E0F2F1}.md-band i{font-style:normal;font-size:20px}.md-band b{position:absolute;bottom:-12px;left:50%;transform:translateX(-50%);background:#FB8C00;color:#fff;border-radius:10px;padding:0 7px;font-size:13px}',
     '.md-grid{display:inline-grid;gap:4px;padding:8px;border:3px dashed #B0BEC5;border-radius:10px;background:#fff}.md-grid i{font-style:normal;font-size:22px;width:32px;height:32px;display:flex;align-items:center;justify-content:center;border-radius:6px}.md-grid i.fi{background:#FFCC80}.md-grid i.co{background:#81D4FA}.md-grid i.no{border:2px dashed #E57373}.md-gridw{display:flex;gap:8px;align-items:stretch;justify-content:center}.md-gnum{display:flex;flex-direction:column;justify-content:space-around;padding:8px 0}.md-gnum b{font-size:16px;color:#E65100;min-height:32px;display:flex;align-items:center}.md-gnum b.nada{color:transparent}div.md-grid,.md-gridw{margin:8px auto}',
+    '.md-ceros{display:flex;justify-content:center;align-items:center;gap:2px;margin:10px 0;font-weight:900;font-size:44px}.md-ceros em{font-style:normal;width:34px;height:50px;border:3px dashed #B0BEC5;border-radius:8px;display:flex;align-items:center;justify-content:center}.md-ceros em.on{border:3px solid #FB8C00;background:#FFF3E0;color:#E65100}.md-cdus td.flecha{font-size:15px;color:#E65100;text-align:center}',
     '.md-mat{display:inline-block;padding:6px 12px;border-radius:10px;border:2px solid #9dbdb9;font-weight:900;font-size:.9rem;color:#253638}',
     '.md-lupa2{display:flex;align-items:center;justify-content:center;gap:6px}.md-lupa2 svg{width:62%;max-width:260px}.md-chico{font-size:2rem}.md-plato{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:8px auto;width:min(300px,100%);min-height:150px;padding:18px;border-radius:50%;background:radial-gradient(circle,#fff 55%,#E0F2F1 56%,#fff 70%);border:4px solid #9dbdb9}.md-plato span{display:flex;flex-direction:column;align-items:center}.md-plato i{font-style:normal;font-size:2.2rem}.md-plato b{font-size:.8rem}.md-plato small{font-size:.65rem;font-weight:900;padding:1px 5px;border-radius:8px}.md-plato small.pla{background:#C8E6C9}.md-plato small.ani{background:#FFCCBC}.md-plato em{font-style:normal;font-size:2.4rem;opacity:.35}',
     '.md-aros{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:6px 0}.md-aros>div{flex:1 1 120px;max-width:200px;min-height:110px;padding:8px;border:3px dashed #9dbdb9;border-radius:50px;display:flex;flex-wrap:wrap;gap:4px;justify-content:center;align-content:flex-start}.md-aros>div.on{border-style:solid;border-color:#087E83;background:#F3FBF7}.md-aros h4{width:100%;margin:0 0 4px;text-align:center;font-size:.85rem}.md-aros .md-f{min-width:0;padding:4px 6px}.md-aros .md-f i{font-size:1.6rem}.md-aros .md-f b{font-size:.7rem}',

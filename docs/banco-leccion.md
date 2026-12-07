@@ -415,6 +415,9 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Matemática (Medio) | `contar_arreglo` / `contar_arreglo_x` | Contar un arreglo fila por fila y con filas × columnas (p.casos). Práctica: filas, columnas y total. |
 | Matemática (Medio) | `girar_x` | Girar un arreglo no cambia el total. Solo ejercicio. |
 | Matemática (Medio) | `arreglo_problema` | Problema de arreglo: filas, cada fila, dibujo y multiplicación. Solo ejemplo. |
+| Matemática (Medio) | `agrega_cero` / `agrega_cero_x` | Multiplicar por 10 o por 100: contar paquetes o cajas y el atajo de agregar uno o dos ceros (p.de, p.nums). Práctica: la cuenta. |
+| Matemática (Medio) | `corre_cifras` / `corre_cifras_x` | Al multiplicar por 10 o 100 las cifras se corren uno o dos lugares en el tablero (p.de, p.nums). Práctica: elegir el resultado. |
+| Matemática (Medio) | `por10_o_100` / `por10_o_100_x` | Problemas con paquetes de 10 y cajas de 100: qué cuenta hacer. Práctica: elegir la cuenta. |
 | Matemática (Medio) | (opción) | `encolumnar` / `encolumnar_x` aceptan `op: "resta"`. |
 | Matemática (Medio) | (opción) | `suma_cdu` acepta `u: true` para resolver desde las unidades. |
 | Matemática (Medio) | (opciones) | `falta_recta` y `pareja100`/`pareja100_x` aceptan `resta: true` (100 − n); `suma_cdu`/`suma_cdu_x` aceptan `op: "resta"`. |

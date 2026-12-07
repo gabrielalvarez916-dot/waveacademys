@@ -130,13 +130,15 @@
     }
    ],
    "carpeta": [
-    "¿Cuánto es 5 × 10?",
-    "¿Cuánto es 7 × 10?",
-    "Tomi dice que 2 × 10 = 12. ¿Cuánto es?"
+    "¿CUÁNTO ES 5 × 10?",
+    "¿CUÁNTO ES 7 × 10?",
+    "DIBUJÁ 3 PAQUETES DE 10 Y CONTÁ. ¿QUÉ ATAJO PODÉS USAR?",
+    "TOMI DICE QUE 2 × 10 = 12. ¿TIENE RAZÓN? ¿CUÁNTO ES?"
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -147,6 +149,10 @@
      "70"
     ],
     [
+     "30"
+    ],
+    [
+     "NO, 20",
      "20"
     ]
    ],
@@ -156,7 +162,8 @@
     "carpeta": [
      "50.",
      "70.",
-     "20: Tomi sumó 2 + 10."
+     "10, 20, 30. ATAJO: AL 3 LE AGREGO UN 0: 30.",
+     "NO. SUMÓ. 2 × 10 = 20."
     ]
    },
    "leccion": {
@@ -166,14 +173,14 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "POR 10",
-        "texto": "MULTIPLICAR <b>POR 10</b> ES ARMAR VARIOS PAQUETES DE 10 IGUALES."
+        "texto": "MULTIPLICAR POR 10 ES CONTAR PAQUETES DE 10: CADA PAQUETE SUMA DIEZ MÁS."
        },
        {
         "tipo": "lista",
         "items": [
-         "3 PAQUETES: 10, 20, 30.",
-         "3 × 10 = 30: AL 3 LE PONEMOS <b>UN 0</b> A LA DERECHA."
+         "UN PAQUETE: 10.",
+         "DOS PAQUETES: 10 + 10.",
+         "CONTAMOS DE 10 EN 10."
         ]
        }
       ],
@@ -191,18 +198,57 @@
         "de": 10
        }
       }
+     },
+     {
+      "titulo": "AGREGAR UN CERO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "HAY UN ATAJO PARA MULTIPLICAR POR 10: ESCRIBIMOS EL NÚMERO Y LE AGREGAMOS UN CERO AL FINAL."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "12 × 10 = 120.",
+         "15 × 10 = 150.",
+         "EL CERO VA AL FINAL, NO SE SUMA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "agrega_cero",
+       "p": {
+        "de": 10,
+        "nums": [
+         12,
+         15,
+         23
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "agrega_cero_x",
+       "p": {
+        "de": 10
+       }
+      }
      }
     ],
     "recuerda": [
      {
       "concepto": "POR 10",
-      "definicion": "ES JUNTAR PAQUETES DE DIEZ.",
-      "ejemplo": "4 × 10 = 40"
+      "definicion": "MULTIPLICAR POR 10 ES CONTAR PAQUETES DE 10.",
+      "ejemplo": "1 × 10 = 10."
      },
      {
-      "concepto": "EL TRUCO",
-      "definicion": "AGREGAMOS UN CERO AL FINAL DEL NÚMERO.",
-      "ejemplo": "9 × 10 = 90"
+      "concepto": "UN CERO",
+      "definicion": "PARA MULTIPLICAR POR 10 AGREGAMOS UN CERO AL FINAL.",
+      "ejemplo": "15 × 10 = 150."
+     },
+     {
+      "concepto": "NO SUMAR",
+      "definicion": "POR 10 NO ES SUMAR 10: ES AGREGAR UN CERO.",
+      "ejemplo": "12 × 10 = 120, NO 22."
      }
     ]
    }
@@ -331,13 +377,15 @@
     }
    ],
    "carpeta": [
-    "¿Cuánto es 4 × 100?",
-    "¿Cuánto es 9 × 100?",
-    "Sofi dice que 6 × 100 = 60. ¿Cuánto es?"
+    "¿CUÁNTO ES 4 × 100?",
+    "¿CUÁNTO ES 9 × 100?",
+    "¿CUÁNTO ES 5 × 10 Y CUÁNTO ES 5 × 100? ¿EN QUÉ SE DIFERENCIAN?",
+    "SOFI DICE QUE 6 × 100 = 60. ¿TIENE RAZÓN? ¿CUÁNTO ES?"
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -348,6 +396,10 @@
      "900"
     ],
     [
+     "500"
+    ],
+    [
+     "NO, 600",
      "600"
     ]
    ],
@@ -357,7 +409,8 @@
     "carpeta": [
      "400.",
      "900.",
-     "600: Sofi puso un solo cero."
+     "50 Y 500. POR 100 VAN DOS CEROS.",
+     "NO. PUSO UN SOLO CERO. ES 600."
     ]
    },
    "leccion": {
@@ -367,29 +420,62 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "POR 100",
-        "texto": "MULTIPLICAR <b>POR 100</b> ES JUNTAR CAJAS DE 100."
+        "texto": "MULTIPLICAR POR 100 ES CONTAR CAJAS DE 100: CADA CAJA SUMA CIEN MÁS."
        },
        {
         "tipo": "lista",
         "items": [
-         "3 CAJAS: 100, 200, 300.",
-         "3 × 100 = 300.",
-         "EL 100 TIENE DOS CEROS: ESOS <b>DOS CEROS</b> SE PEGAN DETRÁS DEL NÚMERO."
+         "UNA CAJA: 100.",
+         "DE CIEN EN CIEN: 100, 200, 300, 400.",
+         "CADA SALTO ES UNA CAJA."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
+       "motor": "escalera",
        "p": {
-        "modo": "por10",
+        "de": 100,
+        "desde": [
+         100,
+         200,
+         400
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "escalera_x",
+       "p": {
+        "de": 100,
+        "min": 100,
+        "max": 900
+       }
+      }
+     },
+     {
+      "titulo": "DOS CEROS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA MULTIPLICAR POR 100 ESCRIBIMOS EL NÚMERO Y LE AGREGAMOS DOS CEROS AL FINAL."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "1 × 100 = 100.",
+         "10 × 100 = 1.000.",
+         "POR 100 VAN DOS CEROS, NO UNO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "agrega_cero",
+       "p": {
         "de": 100
        }
       },
       "ejercicio": {
-       "motor": "primeros_x",
+       "motor": "agrega_cero_x",
        "p": {
-        "modo": "por10",
         "de": 100
        }
       }
@@ -398,13 +484,18 @@
     "recuerda": [
      {
       "concepto": "POR 100",
-      "definicion": "ES JUNTAR CAJAS DE CIEN.",
-      "ejemplo": "3 × 100 = 300"
+      "definicion": "MULTIPLICAR POR 100 ES CONTAR CAJAS DE 100.",
+      "ejemplo": "1 × 100 = 100."
      },
      {
       "concepto": "DOS CEROS",
-      "definicion": "AGREGAMOS DOS CEROS AL FINAL DEL NÚMERO.",
-      "ejemplo": "8 × 100 = 800"
+      "definicion": "PARA MULTIPLICAR POR 100 AGREGAMOS DOS CEROS.",
+      "ejemplo": "10 × 100 = 1.000."
+     },
+     {
+      "concepto": "UNO O DOS",
+      "definicion": "POR 10 VA UN CERO Y POR 100 VAN DOS CEROS.",
+      "ejemplo": "1 × 10 = 10; 1 × 100 = 100."
      }
     ]
    }
@@ -533,13 +624,15 @@
     }
    ],
    "carpeta": [
-    "¿Cuánto es 31 × 10?",
-    "¿Cuánto es 5 × 100?",
-    "Tomi dice que 24 × 10 = 2410. ¿Cuánto es?"
+    "¿CUÁNTO ES 31 × 10?",
+    "¿CUÁNTO ES 5 × 100?",
+    "ESCRIBÍ 41 EN EL TABLERO Y DESPUÉS 41 × 10. ¿A DÓNDE PASÓ EL 1?",
+    "TOMI DICE QUE 24 × 10 = 2410. ¿TIENE RAZÓN? ¿CUÁNTO ES?"
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -550,6 +643,10 @@
      "500"
     ],
     [
+     "410"
+    ],
+    [
+     "NO, 240",
      "240"
     ]
    ],
@@ -559,7 +656,8 @@
     "carpeta": [
      "310.",
      "500.",
-     "240: el cero va al final, no el 10."
+     "410. EL 1 PASÓ DE LAS UNIDADES A LAS DECENAS.",
+     "NO. AGREGÓ 10 EN VEZ DE UN CERO. ES 240."
     ]
    },
    "leccion": {
@@ -569,13 +667,13 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "UN LUGAR",
-        "texto": "POR 10, CADA CIFRA SE CORRE <b>UN LUGAR</b>. ATRÁS VA UN 0."
+        "texto": "AL MULTIPLICAR POR 10, CADA CIFRA SE CORRE UN LUGAR A LA IZQUIERDA Y EN LAS UNIDADES QUEDA UN CERO."
        },
        {
         "tipo": "lista",
         "items": [
-         "36 × 10 = 360.",
+         "26 × 10 = 260.",
+         "EL 6 PASA A LAS DECENAS.",
          "EL 2 PASA A LAS CENTENAS."
         ]
        }
@@ -602,45 +700,44 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "DOS LUGARES",
-        "texto": "CON EL 100, LAS CIFRAS SALTAN <b>DOS LUGARES</b> HACIA LA IZQUIERDA."
+        "texto": "SI EL NÚMERO SE MULTIPLICA POR 100, SUS CIFRAS AVANZAN DOS COLUMNAS HACIA LA IZQUIERDA Y LAS DOS ÚLTIMAS QUEDAN EN 0."
        },
        {
         "tipo": "lista",
         "items": [
-         "3 × 100 = 300.",
-         "36 × 10 NO ES 3610."
+         "7 × 100 = 700.",
+         "EL 7 PASA DE LAS UNIDADES A LAS CENTENAS.",
+         "DECENAS Y UNIDADES QUEDAN EN 0."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
+       "motor": "corre_cifras",
        "p": {
-        "modo": "por10",
-        "que": "cifras",
         "de": 100
        }
       },
       "ejercicio": {
-       "motor": "primeros_x",
-       "p": {
-        "modo": "por10",
-        "que": "cifras",
-        "de": 100
-       }
+       "motor": "corre_cifras_x",
+       "p": {}
       }
      }
     ],
     "recuerda": [
      {
-      "concepto": "POR 10",
-      "definicion": "LAS CIFRAS SE CORREN UN LUGAR Y VA UN CERO.",
-      "ejemplo": "35 × 10 = 350"
+      "concepto": "UN LUGAR",
+      "definicion": "POR 10, CADA CIFRA SE CORRE UN LUGAR A LA IZQUIERDA.",
+      "ejemplo": "26 × 10 = 260."
      },
      {
-      "concepto": "POR 100",
-      "definicion": "LAS CIFRAS SE CORREN DOS LUGARES Y VAN DOS CEROS.",
-      "ejemplo": "4 × 100 = 400"
+      "concepto": "DOS LUGARES",
+      "definicion": "POR 100, CADA CIFRA SE CORRE DOS LUGARES.",
+      "ejemplo": "7 × 100 = 700."
+     },
+     {
+      "concepto": "LOS CEROS",
+      "definicion": "LOS LUGARES QUE QUEDAN VACÍOS SE LLENAN CON CEROS.",
+      "ejemplo": "57 × 10 = 570."
      }
     ]
    }
@@ -769,13 +866,15 @@
     }
    ],
    "carpeta": [
-    "Rosa tiene 8 paquetes de 10. ¿Cuántos alfajores hay?",
-    "Hay 2 cajas de 100. ¿Cuántos alfajores hay?",
-    "Sofi tiene 5 paquetes de 10 y dice que son 15. ¿Cuántos son?"
+    "ROSA TIENE 8 PAQUETES DE 10 GALLETITAS. ¿CUÁNTAS HAY?",
+    "HAY 2 CAJAS DE 100. ¿CUÁNTAS GALLETITAS HAY?",
+    "EL CAMIÓN LLEVA 7 CAJAS DE 100. ESCRIBÍ LA CUENTA Y RESPONDÉ.",
+    "SOFI TIENE 5 PAQUETES DE 10 Y DICE QUE SON 15. ¿TIENE RAZÓN? ¿CUÁNTOS SON?"
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -786,6 +885,10 @@
      "200"
     ],
     [
+     "700"
+    ],
+    [
+     "NO, 50",
      "50"
     ]
    ],
@@ -793,9 +896,10 @@
     "incompleto": "700. 700.",
     "solo": "50.",
     "carpeta": [
-     "80.",
-     "200.",
-     "50: Sofi sumó en vez de multiplicar."
+     "8 × 10 = 80.",
+     "2 × 100 = 200.",
+     "7 × 100 = 700. LLEVA 700.",
+     "NO. SUMÓ 5 + 10. SON 5 × 10 = 50."
     ]
    },
    "leccion": {
@@ -805,74 +909,86 @@
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "MIRAR EL GRUPO",
-        "texto": "MIRAMOS SI HAY <b>PAQUETES DE 10</b> O <b>CAJAS DE 100</b>."
+        "texto": "EN UN PROBLEMA MIRAMOS CUÁNTO TRAE CADA PAQUETE O CAJA: SI TRAE 10 MULTIPLICAMOS POR 10, Y SI TRAE 100, POR 100."
        },
        {
         "tipo": "lista",
         "items": [
-         "6 PAQUETES DE 10: 6 × 10.",
-         "4 CAJAS DE 100: 4 × 100."
+         "6 CAJAS DE 10 LÁPICES: 6 × 10.",
+         "3 BOLSAS DE 100 FIGURITAS: 3 × 100.",
+         "RESPONDEMOS CON LA PALABRA DEL PROBLEMA."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
-       "p": {
-        "modo": "por10",
-        "de": 10
-       }
+       "motor": "por10_o_100",
+       "p": {}
       },
       "ejercicio": {
-       "motor": "primeros_x",
-       "p": {
-        "modo": "por10",
-        "que": "problema"
-       }
+       "motor": "por10_o_100_x",
+       "p": {}
       }
      },
      {
-      "titulo": "RESPONDER",
+      "titulo": "NO SUMAR",
       "explicacion": [
        {
         "tipo": "definicion",
-        "titulo": "LA RESPUESTA",
-        "texto": "DESPUÉS DE MULTIPLICAR, <b>RESPONDEMOS</b> CON UNA ORACIÓN."
+        "texto": "SI SUMAMOS LOS PAQUETES CON LO QUE TRAE CADA UNO NOS EQUIVOCAMOS: HAY QUE MULTIPLICAR."
        },
        {
         "tipo": "lista",
         "items": [
-         "8 × 10 = 80: HAY 80 ALFAJORES.",
-         "NO SE SUMA 8 + 10."
+         "4 PAQUETES DE 10: NO ES 4 + 10.",
+         "ES 10 + 10 + 10 + 10.",
+         "4 × 10 = 40."
         ]
        }
       ],
       "ejemplo": {
-       "motor": "primeros",
+       "motor": "sumar_o_por",
        "p": {
-        "modo": "por10",
-        "de": 100
+        "casos": [
+         [
+          4,
+          10
+         ],
+         [
+          3,
+          10
+         ],
+         [
+          2,
+          10
+         ]
+        ]
        }
       },
       "ejercicio": {
-       "motor": "primeros_x",
+       "motor": "escalera_x",
        "p": {
-        "modo": "por10",
-        "de": 100
+        "de": 10,
+        "min": 10,
+        "max": 90
        }
       }
      }
     ],
     "recuerda": [
      {
-      "concepto": "MIRAR EL GRUPO",
-      "definicion": "VEMOS SI LOS GRUPOS SON DE DIEZ O DE CIEN.",
-      "ejemplo": "6 PAQUETES DE 10 = 60"
+      "concepto": "MIRAR CUÁNTO TRAE",
+      "definicion": "SI CADA UNO TRAE 10 O 100, MULTIPLICAMOS POR ESE NÚMERO.",
+      "ejemplo": "6 CAJAS DE 10: 60."
      },
      {
       "concepto": "RESPONDER",
-      "definicion": "CONTESTAMOS LA PREGUNTA CON UNA ORACIÓN COMPLETA Y EL NÚMERO.",
-      "ejemplo": "HAY 400 ALFAJORES"
+      "definicion": "LA RESPUESTA LLEVA LA PALABRA DEL PROBLEMA.",
+      "ejemplo": "HAY 300 FIGURITAS."
+     },
+     {
+      "concepto": "NO SUMAR",
+      "definicion": "NO SUMAMOS PAQUETES CON LO QUE TRAE CADA UNO.",
+      "ejemplo": "4 PAQUETES DE 10 NO SON 14."
      }
     ]
    }
@@ -881,158 +997,284 @@
  "act": {
   "1": [
    {
-    "t": "numeric",
-    "p": "📦 4 PAQUETES DE 10. ¿CUÁNTOS ALFAJORES SON?",
-    "o": {},
-    "r": {
-     "acepta": [
-      40
-     ]
-    },
-    "e": "10, 20, 30, 40: 4 × 10 = 40.",
-    "n": "aplicar",
-    "neutro": {
-     "p": "📦 4 PAQUETES DE 10. ¿CUÁNTAS GALLETAS SON?"
-    }
-   },
-   {
-    "t": "fill_blank",
-    "p": "COMPLETÁ: 7 × 10 = ___",
-    "o": {},
-    "r": {
-     "huecos": [
-      [
-       "70"
-      ]
-     ]
-    },
-    "e": "AL 7 LE AGREGAMOS UN CERO.",
-    "n": "aplicar"
-   },
-   {
     "t": "matching",
-    "p": "UNÍ CADA CUENTA CON SU RESULTADO.",
+    "p": "[[memorama]] UNÍ CADA CUENTA CON SU RESULTADO.",
     "o": {
      "izquierda": [
-      "3 × 10",
-      "8 × 10",
-      "5 × 10"
+      "4 × 10",
+      "6 × 10",
+      "9 × 10"
      ],
      "derecha": [
-      "50",
-      "30",
-      "80"
+      "40",
+      "60",
+      "90"
      ]
     },
     "r": {
      "pares": {
-      "3 × 10": "30",
-      "8 × 10": "80",
-      "5 × 10": "50"
+      "4 × 10": "40",
+      "6 × 10": "60",
+      "9 × 10": "90"
      }
+    },
+    "e": "AGREGAMOS UN CERO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] COMPLETÁ: 5 × 10 = ___ ; 8 × 10 = ___",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "50"
+      ],
+      [
+       "80"
+      ]
+     ]
     },
     "e": "UN CERO AL FINAL.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "TOMI DICE QUE 2 × 10 = 12. ¿CUÁNTO ES?",
+    "p": "[[comparar]] ¿CUÁNTO ES 7 × 10?",
     "o": [
-     "20",
-     "12",
-     "210"
+     "70",
+     "17"
     ],
     "r": {
-     "correcta": "20"
+     "correcta": "70"
     },
     "e": "NO SE SUMA: SE AGREGA UN CERO.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI MULTIPLICÓ POR 10. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "3 × 10 = 30",
+      "2 × 10 = 12",
+      "9 × 10 = 90"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "2 × 10 = 20.",
     "n": "error"
    }
   ],
   "2": [
    {
-    "t": "numeric",
-    "p": "🗃️ 3 CAJAS DE 100. ¿CUÁNTOS ALFAJORES SON?",
-    "o": {},
-    "r": {
-     "acepta": [
-      300
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA CUENTA CON SU RESULTADO.",
+    "o": {
+     "izquierda": [
+      "3 × 100",
+      "8 × 100",
+      "5 × 100"
+     ],
+     "derecha": [
+      "300",
+      "800",
+      "500"
      ]
     },
-    "e": "100, 200, 300.",
-    "n": "aplicar",
-    "neutro": {
-     "p": "🗃️ 3 CAJAS DE 100. ¿CUÁNTAS GALLETAS SON?"
-    }
+    "r": {
+     "pares": {
+      "3 × 100": "300",
+      "8 × 100": "800",
+      "5 × 100": "500"
+     }
+    },
+    "e": "AGREGAMOS DOS CEROS.",
+    "n": "aplicar"
    },
    {
     "t": "fill_blank",
-    "p": "COMPLETÁ: 6 × 100 = ___",
+    "p": "[[secuencia]] COMPLETÁ: 2 × 100 = ___ ; 7 × 100 = ___",
     "o": {},
     "r": {
      "huecos": [
       [
-       "600"
+       "200"
+      ],
+      [
+       "700"
       ]
      ]
     },
-    "e": "AL 6 LE AGREGAMOS DOS CEROS.",
+    "e": "DOS CEROS AL FINAL.",
     "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "PARA HACER × 100, ¿CUÁNTOS CEROS AGREGÁS?",
-    "o": [
-     "DOS",
-     "UNO",
-     "TRES"
-    ],
-    "r": {
-     "correcta": "DOS"
+    "t": "classify",
+    "p": "[[esquema]] ¿UN CERO O DOS CEROS?",
+    "o": {
+     "elementos": [
+      "4 × 10",
+      "6 × 10",
+      "9 × 10",
+      "4 × 100",
+      "6 × 100",
+      "9 × 100"
+     ],
+     "categorias": [
+      "UN CERO",
+      "DOS CEROS"
+     ]
     },
-    "e": "100 TIENE DOS CEROS.",
-    "n": "recordar",
-    "neutro": {
-     "p": "PARA HACER × 100, ¿CUÁNTOS CEROS AGREGAS?"
-    }
+    "r": {
+     "categorias": {
+      "4 × 10": "UN CERO",
+      "6 × 10": "UN CERO",
+      "9 × 10": "UN CERO",
+      "4 × 100": "DOS CEROS",
+      "6 × 100": "DOS CEROS",
+      "9 × 100": "DOS CEROS"
+     }
+    },
+    "e": "POR 10 UNO, POR 100 DOS.",
+    "n": "analizar"
    },
    {
-    "t": "multiple_choice",
-    "p": "SOFI DICE QUE 6 × 100 = 60. ¿CUÁNTO ES?",
-    "o": [
-     "600",
-     "60",
-     "106"
-    ],
-    "r": {
-     "correcta": "600"
+    "t": "tap_text",
+    "p": "[[error]] SOFI MULTIPLICÓ POR 100. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "5 × 100 = 500",
+      "6 × 100 = 60",
+      "8 × 100 = 800"
+     ],
+     "modo": "lineas"
     },
-    "e": "POR 100 VAN DOS CEROS.",
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "6 × 100 = 600: DOS CEROS.",
     "n": "error"
    }
   ],
   "3": [
    {
     "t": "numeric",
-    "p": "¿CUÁNTO ES 24 × 10?",
+    "p": "[[problema]] ¿CUÁNTO ES 35 × 10?",
     "o": {},
     "r": {
      "acepta": [
-      240
+      350
      ]
     },
-    "e": "LAS CIFRAS SE CORREN UN LUGAR: 240.",
+    "e": "EL 3 Y EL 5 SE CORREN UN LUGAR.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] UNÍ CADA CUENTA CON SU RESULTADO.",
+    "o": {
+     "izquierda": [
+      "12 × 10",
+      "41 × 10",
+      "4 × 100"
+     ],
+     "derecha": [
+      "120",
+      "410",
+      "400"
+     ]
+    },
+    "r": {
+     "pares": {
+      "12 × 10": "120",
+      "41 × 10": "410",
+      "4 × 100": "400"
+     }
+    },
+    "e": "LAS CIFRAS SE CORREN.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] EN 24 × 10, ¿A DÓNDE PASA EL 4?",
+    "o": [
+     "A LAS DECENAS",
+     "A LAS CENTENAS"
+    ],
+    "r": {
+     "correcta": "A LAS DECENAS"
+    },
+    "e": "POR 10 SE CORRE UN LUGAR.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI CORRIÓ LAS CIFRAS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "31 × 10 = 310",
+      "24 × 10 = 2410",
+      "5 × 100 = 500"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "24 × 10 = 240.",
+    "n": "error"
+   }
+  ],
+  "4": [
+   {
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ CÓMO RESOLVER: «HAY 6 PAQUETES DE 10 GALLETITAS».",
+    "o": [
+     "RESPONDO: HAY 60 GALLETITAS.",
+     "MIRO CUÁNTO TRAE CADA PAQUETE: 10.",
+     "MULTIPLICO: 6 × 10 = 60."
+    ],
+    "r": {
+     "orden": [
+      "MIRO CUÁNTO TRAE CADA PAQUETE: 10.",
+      "MULTIPLICO: 6 × 10 = 60.",
+      "RESPONDO: HAY 60 GALLETITAS."
+     ]
+    },
+    "e": "MIRAR, MULTIPLICAR Y RESPONDER.",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "[[problema]] EL CAMIÓN LLEVA 7 CAJAS DE 100 LIBROS. ¿CUÁNTOS LIBROS LLEVA?",
+    "o": {},
+    "r": {
+     "acepta": [
+      700
+     ]
+    },
+    "e": "7 × 100 = 700.",
     "n": "aplicar"
    },
    {
     "t": "classify",
-    "p": "¿SE MULTIPLICÓ POR 10 O POR 100?",
+    "p": "[[esquema]] ¿POR 10 O POR 100?",
     "o": {
      "elementos": [
-      "3 → 300",
-      "3 → 30",
-      "12 → 120",
-      "7 → 700"
+      "PAQUETES DE 10 LÁPICES",
+      "BOLSAS DE 10 CARAMELOS",
+      "CAJAS DE 100 CLAVOS",
+      "ROLLOS DE 100 STICKERS"
      ],
      "categorias": [
       "POR 10",
@@ -1041,29 +1283,232 @@
     },
     "r": {
      "categorias": {
-      "3 → 300": "POR 100",
-      "3 → 30": "POR 10",
-      "12 → 120": "POR 10",
-      "7 → 700": "POR 100"
+      "PAQUETES DE 10 LÁPICES": "POR 10",
+      "BOLSAS DE 10 CARAMELOS": "POR 10",
+      "CAJAS DE 100 CLAVOS": "POR 100",
+      "ROLLOS DE 100 STICKERS": "POR 100"
      }
     },
-    "e": "CONTÁ LOS CEROS QUE SE AGREGARON.",
+    "e": "MIRÁ CUÁNTO TRAE CADA UNO.",
     "n": "analizar"
    },
    {
+    "t": "numeric",
+    "p": "SOFI TIENE 5 PAQUETES DE 10 Y DICE QUE SON 15. ¿CUÁNTOS SON?",
+    "o": {},
+    "r": {
+     "acepta": [
+      50
+     ]
+    },
+    "e": "SUMÓ 5 + 10. ES 5 × 10 = 50.",
+    "n": "error"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] ¿CUÁNTO ES 9 × 100?",
+    "o": [
+     "900",
+     "90",
+     "109"
+    ],
+    "r": {
+     "correcta": "900"
+    },
+    "e": "DOS CEROS AL FINAL.",
+    "n": "aplicar"
+   },
+   {
     "t": "fill_blank",
-    "p": "COMPLETÁ: 35 × 10 = ___",
+    "p": "[[crucigrama:2,4,v,4;2,4,h,4;4,0,h,5;0,6,v,4]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) SE AGREGA AL MULTIPLICAR POR 10 ___ 2) TRAE UNA CAJA GRANDE ___ 3) LAS CIFRAS SE CORREN UN ___ ___ 4) TRAE UN PAQUETE ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "CERO",
+       "cero"
+      ],
+      [
+       "CIEN",
+       "cien"
+      ],
+      [
+       "LUGAR",
+       "lugar"
+      ],
+      [
+       "DIEZ",
+       "diez"
+      ]
+     ]
+    },
+    "e": "CERO, CIEN, LUGAR Y DIEZ.",
+    "n": "recordar"
+   },
+   {
+    "t": "short_answer",
+    "p": "[[armar:CERO:0️⃣]] PARA MULTIPLICAR POR 10 AGREGAMOS UN… ARMÁ LA PALABRA.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "CERO",
+      "cero",
+      "Cero",
+      "UN CERO",
+      "un cero",
+      "Un cero"
+     ]
+    },
+    "e": "6 × 10 = 60.",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "HAY 8 PAQUETES DE 10. ¿CUÁNTOS HAY?",
+    "o": {},
+    "r": {
+     "acepta": [
+      80
+     ]
+    },
+    "e": "8 × 10 = 80.",
+    "n": "aplicar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "numeric",
+    "p": "¿CUÁNTO ES 3 × 10?",
+    "o": {},
+    "r": {
+     "acepta": [
+      30
+     ]
+    },
+    "e": "AL 3 LE AGREGO UN 0.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "PARA MULTIPLICAR POR 10…",
+    "o": [
+     "AGREGO UN CERO",
+     "SUMO 10",
+     "AGREGO DOS CEROS"
+    ],
+    "r": {
+     "correcta": "AGREGO UN CERO"
+    },
+    "e": "POR EJEMPLO 4 × 10 = 40.",
+    "n": "recordar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE 2 × 10 = 12. ¿CUÁNTO ES?",
+    "o": [
+     "20",
+     "12",
+     "200"
+    ],
+    "r": {
+     "correcta": "20"
+    },
+    "e": "NO SE SUMA: SE AGREGA UN CERO.",
+    "n": "error"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "numeric",
+    "p": "¿CUÁNTO ES 6 × 100?",
+    "o": {},
+    "r": {
+     "acepta": [
+      600
+     ]
+    },
+    "e": "DOS CEROS AL FINAL.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ: 3 × 100 = ___",
     "o": {},
     "r": {
      "huecos": [
       [
-       "350"
+       "300"
       ]
      ]
     },
-    "e": "EL 3 Y EL 5 SE CORREN: 350.",
+    "e": "100, 200, 300.",
     "n": "aplicar"
-   },
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "SOFI DICE QUE 6 × 100 = 60. ¿CUÁNTO ES?",
+    "o": [
+     "600",
+     "60",
+     "6.000"
+    ],
+    "r": {
+     "correcta": "600"
+    },
+    "e": "POR 100 VAN DOS CEROS.",
+    "n": "error"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "numeric",
+    "p": "¿CUÁNTO ES 12 × 10?",
+    "o": {},
+    "r": {
+     "acepta": [
+      120
+     ]
+    },
+    "e": "LAS CIFRAS SE CORREN UN LUGAR.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "numeric",
+    "p": "¿CUÁNTO ES 4 × 100?",
+    "o": {},
+    "r": {
+     "acepta": [
+      400
+     ]
+    },
+    "e": "EL 4 PASA A LAS CENTENAS.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
    {
     "t": "multiple_choice",
     "p": "TOMI DICE QUE 24 × 10 = 2410. ¿CUÁNTO ES?",
@@ -1075,14 +1520,15 @@
     "r": {
      "correcta": "240"
     },
-    "e": "SE AGREGA UN CERO, NO UN 10.",
+    "e": "SOLO SE AGREGA UN CERO.",
     "n": "error"
    }
   ],
-  "4": [
+  [
+   4,
    {
     "t": "numeric",
-    "p": "[[problema]] ROSA TIENE 8 PAQUETES DE 10 ALFAJORES. ¿CUÁNTOS ALFAJORES TIENE?",
+    "p": "ROSA TIENE 8 PAQUETES DE 10 GALLETITAS. ¿CUÁNTAS HAY?",
     "o": {},
     "r": {
      "acepta": [
@@ -1090,289 +1536,14 @@
      ]
     },
     "e": "8 × 10 = 80.",
-    "n": "aplicar",
-    "neutro": {
-     "p": "ROSA TIENE 8 PAQUETES DE 10 GALLETAS. ¿CUÁNTAS GALLETAS TIENE?"
-    }
-   },
-   {
-    "t": "numeric",
-    "p": "[[problema]] UN CAMIÓN LLEVA 5 CAJAS Y CADA CAJA TIENE 100 ALFAJORES. ¿CUÁNTOS LLEVA?",
-    "o": {},
-    "r": {
-     "acepta": [
-      500
-     ]
-    },
-    "e": "5 × 100 = 500.",
-    "n": "analizar",
-    "neutro": {
-     "p": "UN CAMIÓN LLEVA 5 CAJAS Y CADA CAJA TIENE 100 GALLETAS. ¿CUÁNTAS LLEVA?"
-    }
-   },
-   {
-    "t": "classify",
-    "p": "¿QUÉ CUENTA HACÉS?",
-    "o": {
-     "elementos": [
-      "6 PAQUETES DE 10",
-      "4 CAJAS DE 100",
-      "9 PAQUETES DE 10",
-      "2 CAJAS DE 100"
-     ],
-     "categorias": [
-      "POR 10",
-      "POR 100"
-     ]
-    },
-    "r": {
-     "categorias": {
-      "6 PAQUETES DE 10": "POR 10",
-      "4 CAJAS DE 100": "POR 100",
-      "9 PAQUETES DE 10": "POR 10",
-      "2 CAJAS DE 100": "POR 100"
-     }
-    },
-    "e": "PAQUETES DE 10, CAJAS DE 100.",
-    "n": "analizar",
-    "neutro": {
-     "p": "¿QUÉ CUENTA HACES?"
-    }
-   },
-   {
-    "t": "multiple_choice",
-    "p": "SOFI TIENE 5 PAQUETES DE 10 Y DICE QUE SON 15. ¿QUÉ HIZO MAL?",
-    "o": [
-     "SUMÓ EN VEZ DE MULTIPLICAR",
-     "NADA, ESTÁ BIEN",
-     "PUSO DOS CEROS"
-    ],
-    "r": {
-     "correcta": "SUMÓ EN VEZ DE MULTIPLICAR"
-    },
-    "e": "5 × 10 = 50.",
-    "n": "error"
-   }
-  ],
-  "5": [
-   {
-    "t": "numeric",
-    "p": "RELÁMPAGO. ¿CUÁNTO ES 9 × 10?",
-    "o": {},
-    "r": {
-     "acepta": [
-      90
-     ]
-    },
-    "e": "UN CERO AL FINAL.",
-    "tiempo": 30,
     "n": "aplicar"
-   },
-   {
-    "t": "numeric",
-    "p": "RELÁMPAGO. ¿CUÁNTO ES 4 × 100?",
-    "o": {},
-    "r": {
-     "acepta": [
-      400
-     ]
-    },
-    "e": "DOS CEROS AL FINAL.",
-    "tiempo": 30,
-    "n": "aplicar"
-   },
-   {
-    "t": "numeric",
-    "p": "RELÁMPAGO. ¿CUÁNTO ES 12 × 10?",
-    "o": {},
-    "r": {
-     "acepta": [
-      120
-     ]
-    },
-    "e": "LAS CIFRAS SE CORREN UN LUGAR.",
-    "tiempo": 30,
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿CUÁNTOS CEROS VAN EN × 10?",
-    "o": [
-     "UNO",
-     "DOS"
-    ],
-    "r": {
-     "correcta": "UNO"
-    },
-    "e": "10 TIENE UN CERO.",
-    "tiempo": 30,
-    "n": "recordar"
-   }
-  ]
- },
- "examen": [
-  [
-   1,
-   {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES 6 × 10?",
-    "o": {},
-    "r": {
-     "acepta": [
-      60
-     ]
-    },
-    "e": "UN CERO AL FINAL.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES 9 × 10?",
-    "o": {},
-    "r": {
-     "acepta": [
-      90
-     ]
-    },
-    "e": "UN CERO AL FINAL.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "multiple_choice",
-    "p": "LEO DICE QUE 7 × 10 = 17. ¿CUÁNTO ES?",
-    "o": [
-     "70",
-     "17",
-     "710"
-    ],
-    "r": {
-     "correcta": "70"
-    },
-    "e": "SE AGREGA UN CERO, NO SE SUMA.",
-    "n": "error"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES 5 × 100?",
-    "o": {},
-    "r": {
-     "acepta": [
-      500
-     ]
-    },
-    "e": "DOS CEROS AL FINAL.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "PARA MULTIPLICAR POR 100 AGREGAMOS…",
-    "o": [
-     "DOS CEROS",
-     "UN CERO",
-     "UN 100"
-    ],
-    "r": {
-     "correcta": "DOS CEROS"
-    },
-    "e": "100 TIENE DOS CEROS.",
-    "n": "recordar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES 8 × 100?",
-    "o": {},
-    "r": {
-     "acepta": [
-      800
-     ]
-    },
-    "e": "DOS CEROS AL FINAL.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "numeric",
-    "p": "¿CUÁNTO ES 41 × 10?",
-    "o": {},
-    "r": {
-     "acepta": [
-      410
-     ]
-    },
-    "e": "LAS CIFRAS SE CORREN UN LUGAR.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "true_false",
-    "p": "AL MULTIPLICAR POR 10, LAS CIFRAS SE CORREN UN LUGAR.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "VERDADERO"
-    },
-    "e": "Y ATRÁS VA UN CERO.",
-    "n": "recordar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "MICA DICE QUE 3 × 100 = 30. ¿CUÁNTO ES?",
-    "o": [
-     "300",
-     "30",
-     "103"
-    ],
-    "r": {
-     "correcta": "300"
-    },
-    "e": "POR 100 SON DOS CEROS.",
-    "n": "error"
    }
   ],
   [
    4,
    {
     "t": "numeric",
-    "p": "[[problema]] HAY 7 PAQUETES Y CADA UNO TIENE 10 CARAMELOS. ¿CUÁNTOS CARAMELOS HAY?",
-    "o": {},
-    "r": {
-     "acepta": [
-      70
-     ]
-    },
-    "e": "7 × 10 = 70.",
-    "n": "analizar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "numeric",
-    "p": "[[problema]] HAY 2 CAJAS Y CADA UNA TIENE 100 LÁPICES. ¿CUÁNTOS LÁPICES HAY?",
+    "p": "HAY 2 CAJAS DE 100. ¿CUÁNTOS HAY?",
     "o": {},
     "r": {
      "acepta": [
@@ -1380,6 +1551,23 @@
      ]
     },
     "e": "2 × 100 = 200.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "HAY 5 BOLSAS CON 100 FIGURITAS. ¿QUÉ CUENTA VA?",
+    "o": [
+     "5 × 100",
+     "5 + 100",
+     "5 × 10"
+    ],
+    "r": {
+     "correcta": "5 × 100"
+    },
+    "e": "CADA BOLSA TRAE 100.",
     "n": "analizar"
    }
   ],
@@ -1387,17 +1575,17 @@
    4,
    {
     "t": "multiple_choice",
-    "p": "6 CAJAS DE 100. ¿QUÉ CUENTA SIRVE?",
+    "p": "SOFI DICE QUE 5 PAQUETES DE 10 SON 15. ¿QUÉ HIZO MAL?",
     "o": [
-     "6 × 100",
-     "6 + 100",
-     "6 × 10"
+     "SUMÓ 5 + 10",
+     "MULTIPLICÓ BIEN",
+     "AGREGÓ DOS CEROS"
     ],
     "r": {
-     "correcta": "6 × 100"
+     "correcta": "SUMÓ 5 + 10"
     },
-    "e": "SON CAJAS DE 100.",
-    "n": "aplicar"
+    "e": "ES 5 × 10 = 50.",
+    "n": "error"
    }
   ]
  ]
