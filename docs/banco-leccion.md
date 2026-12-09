@@ -316,6 +316,10 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Naturales | `planta_seca` / `agua_planta_x` · `planta_humeda` / `planta_lugar_x` | Plantas de lugares secos (cactus) y húmedos (selva, camalote, helecho). Práctica: ¿mucha o poca agua? y ¿qué planta es? |
 | Naturales | `cuerpo_mueve` / `cuerpo_mueve_x` | La forma del cuerpo y cómo se mueve (salta, nada, vuela, corre, repta, trepa). Práctica: cómo se mueve según su cuerpo. |
 | Naturales | `ambientes_arg` / `ambientes_arg_x` · `comparar_amb` / `comparar_amb_x` | Ambientes de la Argentina (selva, montaña, mar, llanura) y comparación en tabla. Práctica: dónde vive y en qué ambiente pasa algo. |
+| Naturales | `calentar` / `calentar_x` | El calor cambia las cosas: chocolate, manteca, vela, helado. Práctica: qué le pasa con calor. |
+| Naturales | `derretir_congelar` / `derretir_x` | Derretir (hielo al sol) y solidificar (agua en el freezer) paso a paso. Práctica: ¿hubo calor o frío? |
+| Naturales | `evaporar` / `evap_cond_x` · `condensar` / `gotitas_x` | Evaporar (charco, olla) y condensar (tapa, espejo, vaso con hielo). Práctica: ¿evaporar o condensar? y ordenar cómo se forman las gotitas. |
+| Naturales | `cocinar` / `cocinar_x` · `vuelve_atras` / `vuelve_x` | Cocinar cambia la comida (huevo, pan, papa, fideos) y cambios que vuelven o no vuelven. Práctica: cómo queda y ¿vuelve atrás? |
 | Sociales | `tiempo` (agregado) | con `modo: dia` y `may: true`, todo en mayúscula |
 | Sociales | `plano` / `plano_x` | plano del barrio, puntos cardinales y recorridos |
 | Sociales | `campo_ciudad` / `campo_ciudad_x` | — |

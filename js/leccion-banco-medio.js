@@ -2149,6 +2149,59 @@
       return { cons: '¿EN QUÉ AMBIENTE ' + a[2].replace(/<\/?b>/g, '').replace('.', '?'), html: '<div class="md-emo">❓</div>', ops: mezclar(AMBA.map(function (x) { return x[0] + ' ' + x[1]; })), ok: a[0] + ' ' + a[1], ayuda: 'SELVA: CALOR Y LLUVIA. MONTAÑA: FRÍO. MAR: AGUA SALADA. LLANURA: PLANA.', bien: '¡SÍ! EN LA ' + a[1] + '.' }; });
   } };
 
+  // ============ EL CALOR CAMBIA LAS COSAS (Naturales 2, misión 5): calentar, derretir, congelar, evaporar, condensar y cocinar ============
+  var CALEN = [['🍫', 'CHOCOLATE', '☀️', 'AL SOL', 'SE PONE <b>BLANDITO</b> Y SE DERRITE'], ['🧈', 'MANTECA', '🍳', 'EN LA SARTÉN CALIENTE', 'SE <b>DERRITE</b> Y QUEDA LÍQUIDA'], ['🕯️', 'VELA', '🔥', 'CERCA DE LA LLAMA', 'LA CERA SE <b>DERRITE</b> Y CAE EN GOTAS'], ['🍦', 'HELADO', '🌞', 'UN DÍA DE CALOR', 'SE <b>DERRITE</b> Y CHORREA']];
+  M.calentar = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('c', 'Cosa', CALEN.map(function (x, i) { return [i, x[1]]; }), 0), function (o) { var c = CALEN[+(o.c || 0)] || CALEN[0];
+      return [{ vis: '<div class="md-emo">' + c[0] + '</div><p class="md-big">' + c[1] + '</p>', txt: 'TENEMOS ' + (c[1] === 'VELA' || c[1] === 'MANTECA' ? 'UNA ' : 'UN ') + '<b>' + c[1] + '</b> DURA.' },
+        { vis: '<div class="md-emo">' + c[0] + ' ' + c[2] + '</div>', txt: 'LO PONEMOS <b>' + c[3] + '</b>: RECIBE <b>CALOR</b>.' },
+        { vis: '<div class="md-emo">' + c[0] + ' ' + c[2] + ' ➜ 🫠</div>' + card(c[4].replace(/<\/?b>/g, '')), txt: c[4] + '. ¡EL CALOR LO CAMBIÓ!' }]; });
+  } };
+  M.calentar_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var c = CALEN[N.rot(CALEN.length, u)];
+      return { cons: '¿QUÉ LE PASA ' + (c[1] === 'VELA' || c[1] === 'MANTECA' ? 'A LA ' : 'AL ') + c[1] + ' ' + c[3] + '?', html: '<div class="md-emo">' + c[0] + ' ' + c[2] + '</div>', ops: ['SE DERRITE', 'SE PONE MÁS DURO', 'NO LE PASA NADA'], ok: 'SE DERRITE', ayuda: 'EL CALOR ABLANDA Y DERRITE ALGUNAS COSAS.', bien: '¡SÍ! ' + c[4].replace(/<\/?b>/g, '') + '.' }; });
+  } };
+  var DERCON = { derretir: [['🧊', 'UN CUBITO DE HIELO ES <b>SÓLIDO</b>: TIENE FORMA PROPIA.'], ['☀️', 'LO DEJAMOS AL SOL: RECIBE <b>CALOR</b>.'], ['💧', 'SE HACE <b>AGUA LÍQUIDA</b>: SE <b>DERRITIÓ</b>.']], congelar: [['💧', 'EN LA CUBETERA PONEMOS <b>AGUA LÍQUIDA</b>.'], ['❄️', 'LA PONEMOS EN EL FREEZER: HACE MUCHO <b>FRÍO</b>.'], ['🧊', 'AL OTRO DÍA ES <b>HIELO</b>: SE <b>SOLIDIFICÓ</b>.']] };
+  M.derretir_congelar = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    fichasP(el, [['💧', 'DERRETIR', DERCON.derretir, 'CON CALOR, LO SÓLIDO SE HACE LÍQUIDO.'], ['🧊', 'SOLIDIFICAR', DERCON.congelar, 'CON FRÍO, LO LÍQUIDO SE HACE SÓLIDO.']], 'Cambio', function (c) { return c[1] === 'DERRETIR' ? '🧊 + 🔥 = 💧' : '💧 + ❄️ = 🧊'; });
+  } };
+  var DERCX = [['🧊 ➜ 💧', 'UN CUBITO AL SOL SE HIZO AGUA.', 'CALOR'], ['💧 ➜ 🧊', 'EL AGUA EN EL FREEZER SE HIZO HIELO.', 'FRÍO'], ['🍦 ➜ 💧', 'EL HELADO SE DERRITIÓ.', 'CALOR'], ['🧃 ➜ 🧊', 'EL JUGO EN EL CONGELADOR SE HIZO HELADO DE PALITO.', 'FRÍO'], ['🧈 ➜ 💧', 'LA MANTECA SE DERRITIÓ EN LA SARTÉN.', 'CALOR']];
+  M.derretir_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var d = DERCX[N.rot(DERCX.length, u)];
+      return { cons: d[1] + ' ¿HUBO CALOR O FRÍO?', html: '<div class="md-emo">' + d[0] + '</div>', ops: ['🔥 CALOR', '❄️ FRÍO'], ok: d[2] === 'CALOR' ? '🔥 CALOR' : '❄️ FRÍO', ayuda: 'PARA DERRETIR HACE FALTA CALOR; PARA CONGELAR, FRÍO.', bien: '¡SÍ! HUBO ' + d[2] + '.' }; });
+  } };
+  var EVAP = [['🌧️', 'DESPUÉS DE LA LLUVIA QUEDA UN <b>CHARCO</b> EN EL PATIO.'], ['☀️', 'SALE EL SOL Y LO <b>CALIENTA</b>.'], ['〰️', 'EL AGUA SE HACE <b>VAPOR</b>, QUE NO SE VE, Y SUBE AL AIRE.'], ['🫥', 'A LA TARDE EL CHARCO <b>YA NO ESTÁ</b>: SE <b>EVAPORÓ</b>.']];
+  var OLLA = [['🍲', 'PONEMOS UNA OLLA CON AGUA AL FUEGO.'], ['🔥', 'EL AGUA SE CALIENTA MUCHO Y <b>HIERVE</b>.'], ['♨️', 'SALE <b>VAPOR</b> PARA ARRIBA.'], ['📉', 'SI LA DEJAMOS MUCHO, QUEDA <b>MENOS AGUA</b>: SE EVAPORÓ.']];
+  M.evaporar = { tipo: 'ejemplo', pasos: true, render: function (el, p) { fichasP(el, [['♨️', 'EL CHARCO', EVAP, 'EL AGUA NO DESAPARECE: SE HACE VAPOR Y VA AL AIRE.'], ['♨️', 'LA OLLA', OLLA, 'CON MUCHO CALOR EL AGUA SE HACE VAPOR.']], 'Ejemplo', function () { return '<b>EVAPORAR</b>: 💧 + 🔥 = ♨️ VAPOR'; }); } };
+  var COND = [['🍲', 'LA OLLA CON TAPA', [['♨️', 'EL AGUA HIERVE Y SALE <b>VAPOR</b>.'], ['🫕', 'EL VAPOR TOCA LA <b>TAPA</b>, QUE ESTÁ MÁS FRÍA.'], ['💦', 'EN LA TAPA APARECEN <b>GOTITAS</b>.']], 'EL VAPOR SE HIZO AGUA OTRA VEZ.'], ['🪞', 'EL ESPEJO DEL BAÑO', [['🚿', 'NOS DUCHAMOS CON AGUA CALIENTE Y SE LLENA DE <b>VAPOR</b>.'], ['🪞', 'EL VAPOR TOCA EL <b>ESPEJO FRÍO</b>.'], ['💦', 'EL ESPEJO SE EMPAÑA: TIENE <b>GOTITAS</b>.']], 'EL VAPOR SE CONDENSÓ EN EL ESPEJO.'], ['🥤', 'EL VASO CON HIELO', [['🧊', 'SERVIMOS AGUA CON HIELO EN UN VASO.'], ['🌬️', 'EL VAPOR DEL AIRE TOCA EL VASO <b>FRÍO</b>.'], ['💦', 'POR AFUERA DEL VASO APARECEN <b>GOTITAS</b>.']], 'NO SE SALIÓ: ES VAPOR DEL AIRE QUE SE CONDENSÓ.']];
+  M.condensar = { tipo: 'ejemplo', pasos: true, render: function (el, p) { fichasP(el, COND, 'Ejemplo', function () { return '<b>CONDENSAR</b>: ♨️ + ❄️ = 💦 GOTITAS'; }); } };
+  var ECX = [['💦', 'EL VIDRIO DEL BAÑO SE LLENÓ DE GOTITAS DESPUÉS DE LA DUCHA.', 'CONDENSAR'], ['🫥', 'EL CHARCO DESAPARECIÓ EN UN DÍA DE SOL.', 'EVAPORAR'], ['♨️', 'DE LA PAVA QUE HIERVE SALE VAPOR.', 'EVAPORAR'], ['🫕', 'LA TAPA DE LA OLLA TIENE GOTITAS.', 'CONDENSAR'], ['👕', 'LA ROPA MOJADA SE SECÓ AL SOL.', 'EVAPORAR'], ['🥤', 'EL VASO CON HIELO TIENE GOTITAS AFUERA.', 'CONDENSAR']];
+  M.evap_cond_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = ECX[N.rot(ECX.length, u)];
+      return { cons: q[1] + ' ¿ES EVAPORAR O CONDENSAR?', html: '<div class="md-emo">' + q[0] + '</div>', ops: ['EVAPORAR ♨️', 'CONDENSAR 💦'], ok: q[2] === 'EVAPORAR' ? 'EVAPORAR ♨️' : 'CONDENSAR 💦', ayuda: 'SI EL AGUA SE VA AL AIRE, SE EVAPORA. SI APARECEN GOTITAS EN ALGO FRÍO, SE CONDENSA.', bien: '¡SÍ! ES ' + q[2] + '.' }; });
+  } };
+  M.gotitas_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    ordenar(el, api, function () { return { cons: 'ORDENÁ CÓMO SE FORMAN LAS GOTITAS EN LA TAPA.', items: ['🔥 EL AGUA HIERVE', '♨️ SALE VAPOR', '🫕 EL VAPOR TOCA LA TAPA FRÍA', '💦 APARECEN GOTITAS'], bien: '¡MUY BIEN! EL VAPOR SE CONDENSÓ.' }; });
+  } };
+  var COCI = [['🥚', 'HUEVO', 'CRUDO ES <b>LÍQUIDO</b> Y TRANSPARENTE', '🍳', 'COCIDO ES <b>DURO</b> Y BLANCO'], ['🍞', 'PAN', 'ES <b>BLANDO</b>', '🍞🔥', 'TOSTADO ES <b>DURO Y CROCANTE</b>: UNA TOSTADA'], ['🥔', 'PAPA', 'CRUDA ES <b>DURA</b>', '🍲', 'HERVIDA ES <b>BLANDA</b>'], ['🍝', 'FIDEOS', 'SECOS SON <b>DUROS</b> Y SE QUIEBRAN', '♨️', 'HERVIDOS SON <b>BLANDOS</b> Y SE DOBLAN']];
+  M.cocinar = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('c', 'Alimento', COCI.map(function (x, i) { return [i, x[1]]; }), 0), function (o) { var c = COCI[+(o.c || 0)] || COCI[0];
+      return [{ vis: '<div class="md-emo">' + c[0] + '</div>' + card('ANTES: ' + c[2].replace(/<\/?b>/g, '')), txt: 'EL <b>' + c[1] + '</b> ' + c[2] + '.' }, { vis: '<div class="md-emo">' + c[0] + ' 🔥</div>', txt: 'LO <b>COCINAMOS</b>: RECIBE CALOR.' }, { vis: '<div class="md-emo">' + c[3] + '</div>' + card('DESPUÉS: ' + c[4].replace(/<\/?b>/g, '')), txt: 'AHORA ' + c[4] + '. ¡COCINAR CAMBIA LA COMIDA!' }]; });
+  } };
+  M.cocinar_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    elegir(el, api, function () { var c = pick(COCI), ok = c[4].replace(/<\/?b>/g, ''), ops = mezclar([ok].concat(mezclar(COCI.filter(function (x) { return x !== c; }).map(function (x) { return x[4].replace(/<\/?b>/g, ''); })).slice(0, 2)));
+      return { cons: '¿CÓMO QUEDA ' + (c[1] === 'PAPA' ? 'LA ' : c[1] === 'FIDEOS' ? 'LOS ' : 'EL ') + c[1] + ' AL COCINARLO?', html: '<div class="md-emo">' + c[0] + ' 🔥</div>', ops: ops, ok: ok, ayuda: 'PENSÁ CÓMO ES ANTES Y CÓMO LO COMEMOS.', bien: '¡SÍ! ' + ok + '.' }; });
+  } };
+  var VUELVE = [['🧊', 'HIELO QUE SE DERRITE', true, 'SI LO PONEMOS EN EL FREEZER, <b>VUELVE</b> A SER HIELO.'], ['💧', 'AGUA QUE SE CONGELA', true, 'SI LA SACAMOS AL SOL, <b>VUELVE</b> A SER AGUA.'], ['🍳', 'HUEVO FRITO', false, 'AUNQUE SE ENFRÍE, <b>NO VUELVE</b> A SER CRUDO.'], ['🍞', 'PAN TOSTADO', false, 'LA TOSTADA <b>NO VUELVE</b> A SER PAN.'], ['📄', 'PAPEL QUEMADO', false, 'LA CENIZA <b>NO VUELVE</b> A SER PAPEL.']];
+  M.vuelve_atras = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('c', 'Cambio', VUELVE.map(function (x, i) { return [i, x[1]]; }), 0), function (o) { var v = VUELVE[+(o.c || 0)] || VUELVE[0];
+      return [{ vis: '<div class="md-emo">' + v[0] + '</div><p class="md-big">' + v[1] + '</p>', txt: '¿ESTE CAMBIO PUEDE <b>VOLVER ATRÁS</b>?' }, { vis: '<div class="md-emo">' + v[0] + ' ' + (v[2] ? '🔄' : '🚫') + '</div>', txt: v[3] }, { vis: card(v[2] ? '🔄 <b>SÍ VUELVE</b> ATRÁS' : '🚫 <b>NO VUELVE</b> ATRÁS', v[2] ? '' : 'mal'), txt: v[2] ? 'DERRETIR Y CONGELAR SON CAMBIOS QUE <b>VUELVEN</b>.' : 'COCINAR Y QUEMAR SON CAMBIOS QUE <b>NO VUELVEN</b>.' }]; });
+  } };
+  M.vuelve_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var v = VUELVE[N.rot(VUELVE.length, u)];
+      return { cons: '<b>' + v[1] + '</b>: ¿PUEDE VOLVER ATRÁS?', html: '<div class="md-emo">' + v[0] + '</div>', ops: ['🔄 SÍ VUELVE', '🚫 NO VUELVE'], ok: v[2] ? '🔄 SÍ VUELVE' : '🚫 NO VUELVE', ayuda: 'DERRETIR Y CONGELAR VUELVEN. COCINAR Y QUEMAR NO.', bien: '¡SÍ! ' + v[3].replace(/<\/?b>/g, '') }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);

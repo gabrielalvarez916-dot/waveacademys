@@ -129,54 +129,114 @@
     }
    ],
    "carpeta": [
-    "¿Qué está más caliente: TÉ RECIÉN HECHO, HELADO o AGUA DE LA CANILLA?",
-    "¿Qué cosa está más fría?",
-    "Tomi quiere tocar la olla con agua hirviendo. ¿Está bien?"
+    "¿QUÉ ESTÁ MÁS CALIENTE: TÉ RECIÉN HECHO, HELADO O AGUA DE LA CANILLA?",
+    "¿QUÉ COSA ESTÁ MÁS FRÍA?",
+    "CON UN ADULTO, MIRÁ QUÉ PASA CON UN CUBITO AL SOL. DIBUJÁ EL ANTES Y EL DESPUÉS.",
+    "TOMI QUIERE TOCAR LA OLLA CON AGUA HIRVIENDO. ¿ESTÁ BIEN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
     [
-     "TÉ RECIÉN HECHO",
-     "té recién hecho",
-     "Té recién hecho",
-     "te recien hecho",
-     "te recien hecho",
-     "Te recien hecho",
-     "EL TÉ",
-     "el té",
-     "El té",
      "TÉ",
-     "té",
-     "Té",
-     "te",
-     "te",
-     "Te"
+     "EL TÉ",
+     "TE",
+     "TÉ RECIÉN HECHO"
     ],
     [
-     "HIELO",
-     "hielo",
-     "Hielo",
-     "EL HIELO",
-     "el hielo",
-     "El hielo"
+     "HELADO",
+     "EL HELADO"
     ],
     [
-     "NO",
-     "no",
-     "No"
+     "MI DIBUJO"
+    ],
+    [
+     "NO"
     ]
    ],
    "soluciones": {
     "incompleto": "CALIENTE.",
     "solo": "Lo que pasó con el cubito.",
     "carpeta": [
-     "TÉ RECIÉN HECHO.",
-     "El hielo.",
-     "No: quema. Siempre con un adulto."
+     "EL TÉ RECIÉN HECHO.",
+     "EL HELADO.",
+     "ANTES ERA HIELO Y DESPUÉS ES AGUA.",
+     "NO. ESTÁ MUY CALIENTE Y QUEMA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "EL CALOR CAMBIA LAS COSAS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CUANDO ALGO RECIBE CALOR PUEDE CAMBIAR: SE ABLANDA, SE DERRITE O CAMBIA SU FORMA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA VELA SE DERRITE CERCA DE LA LLAMA.",
+         "EL HELADO CHORREA EN UN DÍA DE CALOR.",
+         "EL CHOCOLATE AL SOL SE ABLANDA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "calentar",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "calentar_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "EL TERMÓMETRO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EL TERMÓMETRO ES UN INSTRUMENTO QUE MIDE LA TEMPERATURA: SI HACE CALOR, EL NÚMERO SUBE; SI HACE FRÍO, BAJA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "UN DÍA DE VERANO MARCA UN NÚMERO GRANDE.",
+         "UN DÍA DE INVIERNO MARCA UN NÚMERO CHICO.",
+         "LO LEEMOS JUNTO A UN ADULTO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "termometro",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "termometro_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "CALENTAR",
+      "definicion": "ES DARLE CALOR A ALGO, Y ESO LO PUEDE CAMBIAR.",
+      "ejemplo": "LA VELA 🕯️ SE DERRITE."
+     },
+     {
+      "concepto": "TERMÓMETRO",
+      "definicion": "ES EL INSTRUMENTO QUE MIDE SI ALGO ESTÁ FRÍO O CALIENTE.",
+      "ejemplo": "EN VERANO MARCA UN NÚMERO ALTO 🌡️."
+     },
+     {
+      "concepto": "CUIDADO",
+      "definicion": "LAS COSAS MUY CALIENTES NO SE TOCAN: QUEMAN.",
+      "ejemplo": "LA OLLA HIRVIENDO 🍲 LA AGARRA UN ADULTO."
+     }
     ]
    }
   },
@@ -300,33 +360,30 @@
     }
    ],
    "carpeta": [
-    "Un cubito de hielo se dejó al sol y se derritió. ¿Hubo calor o frío?",
-    "Agua en una cubetera se puso en el freezer y se hizo hielo. ¿Hubo calor o frío?",
-    "Tomi dice que el hielo derretido no se congela más. ¿Tiene razón?"
+    "UN CUBITO SE DEJÓ AL SOL Y SE DERRITIÓ. ¿HUBO CALOR O FRÍO?",
+    "AGUA EN LA CUBETERA SE PUSO EN EL FREEZER Y SE HIZO HIELO. ¿HUBO CALOR O FRÍO?",
+    "CON UN ADULTO, PONÉ JUGO EN EL CONGELADOR. ¿CÓMO ESTÁ AL OTRO DÍA?",
+    "TOMI DICE QUE EL HIELO DERRETIDO NO SE CONGELA MÁS. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
-    "analizar",
+    "aplicar",
+    "aplicar",
     "analizar",
     "error"
    ],
    "respuestas_carpeta": [
     [
-     "CALOR",
-     "calor",
-     "Calor"
+     "CALOR"
     ],
     [
      "FRÍO",
-     "frío",
-     "Frío",
-     "frio",
-     "frio",
-     "Frio"
+     "FRIO"
     ],
     [
-     "NO",
-     "no",
-     "No"
+     "MI OBSERVACIÓN"
+    ],
+    [
+     "NO"
     ]
    ],
    "soluciones": {
@@ -335,7 +392,81 @@
     "carpeta": [
      "CALOR.",
      "FRÍO.",
-     "No: se puede congelar otra vez."
+     "SE HIZO SÓLIDO: SE CONGELÓ.",
+     "NO. SI LO PONEMOS EN EL FREEZER SE VUELVE A CONGELAR."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "DERRETIR",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "DERRETIR ES CUANDO, CON CALOR, ALGO SÓLIDO SE HACE LÍQUIDO, COMO EL HIELO QUE SE HACE AGUA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL CUBITO AL SOL SE HACE AGUA.",
+         "LA MANTECA EN LA SARTÉN SE HACE LÍQUIDA.",
+         "SIN CALOR, NO SE DERRITE."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "derretir_congelar",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "calor_frio_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "SOLIDIFICAR",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "SOLIDIFICAR ES CUANDO, CON FRÍO, ALGO LÍQUIDO SE HACE SÓLIDO, COMO EL AGUA QUE SE HACE HIELO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL JUGO EN EL CONGELADOR SE HACE HELADO.",
+         "EL AGUA EN EL FREEZER SE HACE HIELO.",
+         "EL HIELO DERRETIDO SE PUEDE VOLVER A CONGELAR."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "calor_frio",
+       "p": {
+        "t": -10
+       }
+      },
+      "ejercicio": {
+       "motor": "derretir_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "DERRETIR",
+      "definicion": "CON CALOR, LO SÓLIDO SE HACE LÍQUIDO.",
+      "ejemplo": "EL HIELO 🧊 SE HACE AGUA 💧."
+     },
+     {
+      "concepto": "SOLIDIFICAR",
+      "definicion": "CON FRÍO, LO LÍQUIDO SE HACE SÓLIDO.",
+      "ejemplo": "EL AGUA 💧 SE HACE HIELO 🧊."
+     },
+     {
+      "concepto": "IDA Y VUELTA",
+      "definicion": "EL AGUA PUEDE PASAR DE HIELO A AGUA Y DE AGUA A HIELO.",
+      "ejemplo": "UN CUBITO DERRETIDO SE VUELVE A CONGELAR."
+     }
     ]
    }
   },
@@ -463,42 +594,29 @@
     }
    ],
    "carpeta": [
-    "El vidrio del baño se llenó de gotitas después de la ducha caliente. ¿Es evaporar o condensar?",
-    "El charco del patio desapareció en un día de sol. ¿Es evaporar o condensar?",
-    "Tomi dice que el agua del charco desaparece para siempre. ¿Tiene razón?"
+    "EL VIDRIO DEL BAÑO SE LLENÓ DE GOTITAS DESPUÉS DE LA DUCHA. ¿EVAPORAR O CONDENSAR?",
+    "EL CHARCO DEL PATIO DESAPARECIÓ EN UN DÍA DE SOL. ¿EVAPORAR O CONDENSAR?",
+    "DESPUÉS DE BAÑARTE, MIRÁ EL ESPEJO. ¿QUÉ TIENE? ¿POR QUÉ?",
+    "TOMI DICE QUE EL AGUA DEL CHARCO DESAPARECE PARA SIEMPRE. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
-    "analizar",
+    "aplicar",
+    "aplicar",
     "analizar",
     "error"
    ],
    "respuestas_carpeta": [
     [
-     "CONDENSAR",
-     "condensar",
-     "Condensar",
-     "CONDENSA",
-     "condensa",
-     "Condensa",
-     "SE CONDENSA",
-     "se condensa",
-     "Se condensa"
+     "CONDENSAR"
     ],
     [
-     "EVAPORAR",
-     "evaporar",
-     "Evaporar",
-     "EVAPORA",
-     "evapora",
-     "Evapora",
-     "SE EVAPORA",
-     "se evapora",
-     "Se evapora"
+     "EVAPORAR"
     ],
     [
-     "NO",
-     "no",
-     "No"
+     "GOTITAS"
+    ],
+    [
+     "NO"
     ]
    ],
    "soluciones": {
@@ -507,7 +625,79 @@
     "carpeta": [
      "CONDENSAR.",
      "EVAPORAR.",
-     "No: se hace vapor."
+     "TIENE GOTITAS: EL VAPOR SE CONDENSÓ EN EL ESPEJO FRÍO.",
+     "NO. SE HACE VAPOR Y VA AL AIRE."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "EVAPORAR",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EVAPORAR ES CUANDO, CON CALOR, EL AGUA SE HACE VAPOR Y SUBE AL AIRE, AUNQUE NO LA VEAMOS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA ROPA MOJADA SE SECA AL SOL.",
+         "EL AGUA QUE HIERVE LARGA VAPOR.",
+         "EL AGUA NO DESAPARECE: SE VA AL AIRE."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "evaporar",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "evap_cond_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "CONDENSAR",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CONDENSAR ES CUANDO EL VAPOR TOCA ALGO FRÍO Y SE HACE GOTITAS DE AGUA OTRA VEZ."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL ESPEJO DEL BAÑO SE EMPAÑA.",
+         "EL VASO CON HIELO SE MOJA POR AFUERA.",
+         "LAS GOTITAS VIENEN DEL VAPOR DEL AIRE."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "condensar",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "gotitas_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "EVAPORAR",
+      "definicion": "CON CALOR, EL AGUA SE HACE VAPOR Y SE VA AL AIRE.",
+      "ejemplo": "LA ROPA 👕 SE SECA AL SOL."
+     },
+     {
+      "concepto": "VAPOR",
+      "definicion": "ES AGUA HECHA GAS; CASI NO SE VE.",
+      "ejemplo": "SALE DE LA PAVA ♨️ CUANDO HIERVE."
+     },
+     {
+      "concepto": "CONDENSAR",
+      "definicion": "EL VAPOR TOCA ALGO FRÍO Y SE HACE GOTITAS.",
+      "ejemplo": "EL ESPEJO 🪞 SE EMPAÑA."
+     }
     ]
    }
   },
@@ -629,42 +819,112 @@
     }
    ],
    "carpeta": [
-    "Tarjetas: HIELO QUE SE DERRITE · HUEVO FRITO · PAPEL QUEMADO. ¿Cuál SÍ puede volver atrás?",
-    "¿La tostada puede volver a ser pan?",
-    "Tomi dice que el huevo duro, frío, vuelve a ser crudo. ¿Tiene razón?"
+    "TARJETAS: HIELO QUE SE DERRITE · HUEVO FRITO · PAPEL QUEMADO. ¿CUÁL PUEDE VOLVER ATRÁS?",
+    "¿LA TOSTADA PUEDE VOLVER A SER PAN?",
+    "CON UN ADULTO, MIRÁ CÓMO CAMBIA UN ALIMENTO AL COCINARLO. ¿CÓMO ERA Y CÓMO QUEDÓ?",
+    "TOMI DICE QUE EL HUEVO DURO, FRÍO, VUELVE A SER CRUDO. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
-    "analizar",
     "aplicar",
+    "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
     [
      "HIELO",
-     "hielo",
-     "Hielo",
      "EL HIELO",
-     "el hielo",
-     "El hielo"
+     "HIELO QUE SE DERRITE"
     ],
     [
-     "NO",
-     "no",
-     "No"
+     "NO"
     ],
     [
-     "NO",
-     "no",
-     "No"
+     "MI OBSERVACIÓN"
+    ],
+    [
+     "NO"
     ]
    ],
    "soluciones": {
     "incompleto": "TOSTADA.",
     "solo": "El cambio que viste.",
     "carpeta": [
-     "HIELO.",
-     "No.",
-     "No: el huevo cocido no vuelve."
+     "EL HIELO QUE SE DERRITE.",
+     "NO.",
+     "POR EJEMPLO: LA PAPA ERA DURA Y QUEDÓ BLANDA.",
+     "NO. COCINAR ES UN CAMBIO QUE NO VUELVE."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "COCINAR CAMBIA LA COMIDA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "AL COCINAR, EL CALOR CAMBIA LOS ALIMENTOS: ALGUNOS SE ENDURECEN Y OTROS SE ABLANDAN."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL HUEVO SE PONE DURO.",
+         "LOS FIDEOS SE PONEN BLANDOS.",
+         "EL PAN SE HACE TOSTADA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "cocinar",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "cocinar_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "¿VUELVE O NO VUELVE?",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "ALGUNOS CAMBIOS PUEDEN VOLVER ATRÁS, COMO DERRETIR Y CONGELAR; OTROS NO, COMO COCINAR O QUEMAR."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL AGUA CONGELADA VUELVE A SER AGUA.",
+         "EL HUEVO FRITO NO VUELVE A SER CRUDO.",
+         "LA CENIZA NO VUELVE A SER PAPEL."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "vuelve_atras",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "vuelve_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "COCINAR",
+      "definicion": "EL CALOR DE LA COCINA CAMBIA LOS ALIMENTOS.",
+      "ejemplo": "LA PAPA 🥔 HERVIDA SE ABLANDA."
+     },
+     {
+      "concepto": "VUELVE",
+      "definicion": "DERRETIR Y CONGELAR SON CAMBIOS QUE VUELVEN ATRÁS.",
+      "ejemplo": "HIELO 🧊 ➜ AGUA 💧 ➜ HIELO 🧊."
+     },
+     {
+      "concepto": "NO VUELVE",
+      "definicion": "COCINAR Y QUEMAR SON CAMBIOS QUE NO VUELVEN.",
+      "ejemplo": "LA TOSTADA 🍞 NO VUELVE A SER PAN."
+     }
     ]
    }
   }
@@ -672,182 +932,402 @@
  "act": {
   "1": [
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ LE PASA A LA MANTECA EN LA SARTÉN CALIENTE?",
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ DEL MÁS FRÍO AL MÁS CALIENTE.",
     "o": [
-     "SE DERRITE",
-     "SE CONGELA"
+     "☕ TÉ RECIÉN HECHO",
+     "🍦 HELADO",
+     "🚰 AGUA DE LA CANILLA"
     ],
     "r": {
-     "correcta": "SE DERRITE"
+     "orden": [
+      "🍦 HELADO",
+      "🚰 AGUA DE LA CANILLA",
+      "☕ TÉ RECIÉN HECHO"
+     ]
     },
-    "e": "RECIBE CALOR.",
+    "e": "EL HELADO ES LO MÁS FRÍO.",
     "n": "aplicar"
    },
    {
-    "t": "true_false",
-    "p": "EL TERMÓMETRO MIDE SI ALGO ESTÁ FRÍO O CALIENTE.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "VERDADERO"
-    },
-    "e": "MIDE LA TEMPERATURA.",
-    "n": "recordar"
-   }
-  ],
-  "2": [
-   {
     "t": "matching",
-    "p": "UNÍ CADA CAMBIO CON LO QUE LO CAUSA.",
+    "p": "[[causas]] UNÍ CADA COSA CON LO QUE LE PASA CON CALOR.",
     "o": {
      "izquierda": [
-      "HIELO A AGUA",
-      "AGUA A HIELO"
+      "🍫 CHOCOLATE AL SOL",
+      "🧈 MANTECA EN LA SARTÉN",
+      "🕯️ VELA ENCENDIDA"
      ],
      "derecha": [
-      "CALOR",
-      "FRÍO"
+      "SE ABLANDA",
+      "SE HACE LÍQUIDA",
+      "LA CERA CHORREA"
      ]
     },
     "r": {
      "pares": {
-      "HIELO A AGUA": "CALOR",
-      "AGUA A HIELO": "FRÍO"
+      "🍫 CHOCOLATE AL SOL": "SE ABLANDA",
+      "🧈 MANTECA EN LA SARTÉN": "SE HACE LÍQUIDA",
+      "🕯️ VELA ENCENDIDA": "LA CERA CHORREA"
+     }
+    },
+    "e": "EL CALOR CAMBIA LAS COSAS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] UN DÍA DE MUCHO CALOR, ¿CÓMO ESTÁ EL NÚMERO DEL TERMÓMETRO?",
+    "o": [
+     "ALTO",
+     "BAJO"
+    ],
+    "r": {
+     "correcta": "ALTO"
+    },
+    "e": "CON CALOR EL NÚMERO SUBE.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI HABLÓ DEL CALOR. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EL CHOCOLATE SE ABLANDA AL SOL",
+      "SE PUEDE TOCAR LA OLLA HIRVIENDO",
+      "EL TERMÓMETRO MIDE EL CALOR"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "LA OLLA HIRVIENDO QUEMA.",
+    "n": "error"
+   }
+  ],
+  "2": [
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿SE DERRITE O SE SOLIDIFICA?",
+    "o": {
+     "elementos": [
+      "🧊 HIELO AL SOL",
+      "🍦 HELADO EN VERANO",
+      "🧈 MANTECA EN LA SARTÉN",
+      "💧 AGUA EN EL FREEZER",
+      "🧃 JUGO EN EL CONGELADOR"
+     ],
+     "categorias": [
+      "SE DERRITE",
+      "SE SOLIDIFICA"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🧊 HIELO AL SOL": "SE DERRITE",
+      "🍦 HELADO EN VERANO": "SE DERRITE",
+      "🧈 MANTECA EN LA SARTÉN": "SE DERRITE",
+      "💧 AGUA EN EL FREEZER": "SE SOLIDIFICA",
+      "🧃 JUGO EN EL CONGELADOR": "SE SOLIDIFICA"
      }
     },
     "e": "CALOR DERRITE, FRÍO SOLIDIFICA.",
-    "n": "analizar"
+    "n": "aplicar"
    },
    {
-    "t": "short_answer",
-    "p": "EL AGUA EN EL CONGELADOR SE HACE…",
+    "t": "fill_blank",
+    "p": "[[secuencia]] CON CALOR EL HIELO SE HACE ___ ; CON FRÍO, EL AGUA SE HACE ___ .",
     "o": {},
     "r": {
-     "acepta": [
-      "HIELO",
-      "hielo",
-      "Hielo"
+     "huecos": [
+      [
+       "AGUA"
+      ],
+      [
+       "HIELO"
+      ]
      ]
     },
-    "e": "HIELO.",
+    "e": "IDA Y VUELTA.",
     "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿DÓNDE SE HACE HIELO EL AGUA?",
+    "o": [
+     "EN EL FREEZER",
+     "AL SOL"
+    ],
+    "r": {
+     "correcta": "EN EL FREEZER"
+    },
+    "e": "HACE FALTA FRÍO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI HABLÓ DEL HIELO. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EL HIELO AL SOL SE DERRITE",
+      "EL HIELO DERRETIDO NO SE CONGELA MÁS",
+      "EL AGUA EN EL FREEZER SE HACE HIELO"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "SE PUEDE VOLVER A CONGELAR.",
+    "n": "error"
    }
   ],
   "3": [
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ SALE CUANDO EL AGUA HIERVE?",
+    "t": "classify",
+    "p": "[[esquema]] ¿EVAPORAR O CONDENSAR?",
+    "o": {
+     "elementos": [
+      "👕 LA ROPA SE SECA AL SOL",
+      "🫥 EL CHARCO DESAPARECE",
+      "♨️ SALE VAPOR DE LA PAVA",
+      "🪞 EL ESPEJO SE EMPAÑA",
+      "🥤 EL VASO FRÍO TIENE GOTITAS"
+     ],
+     "categorias": [
+      "EVAPORAR",
+      "CONDENSAR"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "👕 LA ROPA SE SECA AL SOL": "EVAPORAR",
+      "🫥 EL CHARCO DESAPARECE": "EVAPORAR",
+      "♨️ SALE VAPOR DE LA PAVA": "EVAPORAR",
+      "🪞 EL ESPEJO SE EMPAÑA": "CONDENSAR",
+      "🥤 EL VASO FRÍO TIENE GOTITAS": "CONDENSAR"
+     }
+    },
+    "e": "EL AGUA SE VA AL AIRE O APARECEN GOTITAS.",
+    "n": "analizar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ CÓMO SE SECA EL CHARCO.",
     "o": [
-     "VAPOR",
-     "HIELO"
+     "〰️ EL AGUA SE HACE VAPOR",
+     "🌧️ QUEDA UN CHARCO",
+     "🫥 EL CHARCO YA NO ESTÁ",
+     "☀️ EL SOL LO CALIENTA"
     ],
     "r": {
-     "correcta": "VAPOR"
+     "orden": [
+      "🌧️ QUEDA UN CHARCO",
+      "☀️ EL SOL LO CALIENTA",
+      "〰️ EL AGUA SE HACE VAPOR",
+      "🫥 EL CHARCO YA NO ESTÁ"
+     ]
     },
-    "e": "EL AGUA SE EVAPORA.",
+    "e": "EL CALOR LO EVAPORA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] LAS GOTITAS DE LA TAPA SON ___ QUE SE CONDENSÓ.",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "VAPOR"
+      ]
+     ]
+    },
+    "e": "EL VAPOR TOCÓ LA TAPA FRÍA.",
     "n": "recordar"
    },
    {
-    "t": "multiple_choice",
-    "p": "¿POR QUÉ SE EMPAÑA EL ESPEJO DEL BAÑO?",
-    "o": [
-     "EL VAPOR SE CONDENSA",
-     "SE ROMPE"
-    ],
-    "r": {
-     "correcta": "EL VAPOR SE CONDENSA"
+    "t": "tap_text",
+    "p": "[[error]] TOMI HABLÓ DEL AGUA. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "LA ROPA SE SECA AL SOL",
+      "EL AGUA DEL CHARCO DESAPARECE PARA SIEMPRE",
+      "EL ESPEJO SE EMPAÑA"
+     ],
+     "modo": "lineas"
     },
-    "e": "SE HACEN GOTITAS.",
-    "n": "analizar"
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "SE HACE VAPOR Y VA AL AIRE.",
+    "n": "error"
    }
   ],
   "4": [
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ CAMBIO NO VUELVE ATRÁS?",
-    "o": [
-     "COCINAR UN HUEVO",
-     "DERRETIR HIELO"
-    ],
-    "r": {
-     "correcta": "COCINAR UN HUEVO"
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA ALIMENTO CON CÓMO QUEDA AL COCINARLO.",
+    "o": {
+     "izquierda": [
+      "🥚 HUEVO",
+      "🥔 PAPA",
+      "🍞 PAN"
+     ],
+     "derecha": [
+      "DURO",
+      "BLANDA",
+      "TOSTADA"
+     ]
     },
-    "e": "EL HUEVO COCIDO NO VUELVE A SER CRUDO.",
+    "r": {
+     "pares": {
+      "🥚 HUEVO": "DURO",
+      "🥔 PAPA": "BLANDA",
+      "🍞 PAN": "TOSTADA"
+     }
+    },
+    "e": "EL CALOR CAMBIA LA COMIDA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿PUEDE VOLVER ATRÁS?",
+    "o": {
+     "elementos": [
+      "🧊 HIELO QUE SE DERRITE",
+      "💧 AGUA QUE SE CONGELA",
+      "🍳 HUEVO FRITO",
+      "📄 PAPEL QUEMADO",
+      "🍞 PAN TOSTADO"
+     ],
+     "categorias": [
+      "SÍ VUELVE",
+      "NO VUELVE"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🧊 HIELO QUE SE DERRITE": "SÍ VUELVE",
+      "💧 AGUA QUE SE CONGELA": "SÍ VUELVE",
+      "🍳 HUEVO FRITO": "NO VUELVE",
+      "📄 PAPEL QUEMADO": "NO VUELVE",
+      "🍞 PAN TOSTADO": "NO VUELVE"
+     }
+    },
+    "e": "DERRETIR VUELVE; COCINAR NO.",
     "n": "analizar"
    },
    {
-    "t": "true_false",
-    "p": "LA TOSTADA PUEDE VOLVER A SER PAN.",
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿LA TOSTADA PUEDE VOLVER A SER PAN?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "NO",
+     "SÍ"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correcta": "NO"
     },
     "e": "ES UN CAMBIO QUE NO VUELVE.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "TOMI HABLÓ DE LOS CAMBIOS. TOCÁ LO QUE ESTÁ MAL.",
+    "o": {
+     "segmentos": [
+      "EL HIELO DERRETIDO SE PUEDE CONGELAR",
+      "EL HUEVO DURO VUELVE A SER CRUDO",
+      "LA CENIZA NO VUELVE A SER PAPEL"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "EL HUEVO COCIDO NO VUELVE.",
     "n": "error"
    }
   ],
   "5": [
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. EL HIELO CON CALOR…",
+    "p": "[[escape]] ¿QUÉ LE PASA AL HIELO AL SOL?",
     "o": [
      "SE DERRITE",
-     "CRECE"
+     "SE PONE MÁS DURO",
+     "SE QUEMA"
     ],
     "r": {
      "correcta": "SE DERRITE"
     },
-    "e": "SE HACE AGUA.",
-    "tiempo": 30,
+    "e": "CON CALOR SE HACE AGUA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:0,1,v,5;2,5,v,5;2,3,v,5;3,0,h,7]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) DERRITE EL HIELO ___ 2) AGUA QUE SUBE AL AIRE ___ 3) AGUA SÓLIDA ___ 4) APARECEN EN EL ESPEJO DEL BAÑO ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "CALOR",
+       "calor"
+      ],
+      [
+       "VAPOR",
+       "vapor"
+      ],
+      [
+       "HIELO",
+       "hielo"
+      ],
+      [
+       "GOTITAS",
+       "gotitas"
+      ]
+     ]
+    },
+    "e": "CALOR, VAPOR, HIELO Y GOTITAS.",
     "n": "recordar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. EL VAPOR EN LA TAPA FRÍA…",
-    "o": [
-     "SE CONDENSA",
-     "SE QUEMA"
-    ],
+    "t": "short_answer",
+    "p": "[[armar:VAPOR:♨️]] CUANDO EL AGUA HIERVE, SALE… ARMÁ LA PALABRA.",
+    "o": {},
     "r": {
-     "correcta": "SE CONDENSA"
+     "acepta": [
+      "VAPOR",
+      "vapor",
+      "Vapor",
+      "EL VAPOR",
+      "el vapor",
+      "El vapor"
+     ]
     },
-    "e": "SE HACE GOTITAS.",
-    "tiempo": 30,
+    "e": "EL AGUA SE HACE VAPOR.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. EL CHARCO AL SOL…",
+    "p": "¿QUÉ CAMBIO NO VUELVE ATRÁS?",
     "o": [
-     "SE EVAPORA",
-     "SE CONGELA"
+     "🍳 FREÍR UN HUEVO",
+     "🧊 DERRETIR HIELO",
+     "💧 CONGELAR AGUA"
     ],
     "r": {
-     "correcta": "SE EVAPORA"
+     "correcta": "🍳 FREÍR UN HUEVO"
     },
-    "e": "SE HACE VAPOR.",
-    "tiempo": 30,
+    "e": "COCINAR NO VUELVE.",
     "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. LA COCINA, SIEMPRE CON…",
-    "o": [
-     "UN ADULTO",
-     "NADIE"
-    ],
-    "r": {
-     "correcta": "UN ADULTO"
-    },
-    "e": "LAS COSAS CALIENTES QUEMAN.",
-    "tiempo": 30,
-    "n": "recordar"
    }
   ]
  },
@@ -856,13 +1336,14 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ INSTRUMENTO MIDE FRÍO Y CALOR?",
+    "p": "¿PARA QUÉ SIRVE EL TERMÓMETRO?",
     "o": [
-     "EL TERMÓMETRO",
-     "LA REGLA"
+     "PARA MEDIR LA TEMPERATURA",
+     "PARA PESAR LAS COSAS",
+     "PARA MEDIR EL LARGO"
     ],
     "r": {
-     "correcta": "EL TERMÓMETRO"
+     "correcta": "PARA MEDIR LA TEMPERATURA"
     },
     "e": "MIDE LA TEMPERATURA.",
     "n": "recordar"
@@ -871,215 +1352,223 @@
   [
    1,
    {
-    "t": "true_false",
-    "p": "SE PUEDE TOCAR LA OLLA CALIENTE.",
+    "t": "multiple_choice",
+    "p": "¿QUÉ LE PASA A LA MANTECA EN LA SARTÉN CALIENTE?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "SE DERRITE",
+     "SE CONGELA",
+     "NO CAMBIA"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correcta": "SE DERRITE"
     },
-    "e": "QUEMA.",
-    "n": "error"
+    "e": "EL CALOR LA HACE LÍQUIDA.",
+    "n": "aplicar"
    }
   ],
   [
    1,
    {
-    "t": "short_answer",
-    "p": "¿QUÉ LE PASA AL CHOCOLATE AL SOL?",
+    "t": "multiple_choice",
+    "p": "TOMI QUIERE TOCAR LA OLLA HIRVIENDO. ¿QUÉ LE DECÍS?",
+    "o": [
+     "QUE NO: QUEMA",
+     "QUE SÍ, NO PASA NADA",
+     "QUE LA TOQUE RÁPIDO"
+    ],
+    "r": {
+     "correcta": "QUE NO: QUEMA"
+    },
+    "e": "LA AGARRA UN ADULTO.",
+    "n": "error"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ: CON CALOR, LO SÓLIDO SE HACE ___ .",
     "o": {},
     "r": {
-     "acepta": [
-      "SE DERRITE",
-      "se derrite",
-      "Se derrite",
-      "SE ABLANDA",
-      "se ablanda",
-      "Se ablanda",
-      "SE PONE BLANDO",
-      "se pone blando",
-      "Se pone blando",
-      "SE HACE LÍQUIDO",
-      "se hace líquido",
-      "Se hace líquido"
+     "huecos": [
+      [
+       "LÍQUIDO",
+       "LIQUIDO"
+      ]
      ]
     },
-    "e": "SE ABLANDA Y SE DERRITE.",
+    "e": "ESO ES DERRETIR.",
+    "n": "recordar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "EL AGUA EN EL FREEZER SE HIZO HIELO. ¿HUBO CALOR O FRÍO?",
+    "o": [
+     "FRÍO",
+     "CALOR",
+     "NINGUNO"
+    ],
+    "r": {
+     "correcta": "FRÍO"
+    },
+    "e": "EL FRÍO SOLIDIFICA.",
     "n": "aplicar"
    }
   ],
   [
    2,
    {
-    "t": "ordering",
-    "p": "ORDENÁ: DEL HIELO AL AGUA.",
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE EL HIELO DERRETIDO NO SE CONGELA MÁS. ¿TIENE RAZÓN?",
     "o": [
-     "AGUA",
-     "HIELO",
-     "CALOR"
+     "NO, SE PUEDE CONGELAR",
+     "SÍ, NUNCA MÁS",
+     "NO, SE QUEMA"
+    ],
+    "r": {
+     "correcta": "NO, SE PUEDE CONGELAR"
+    },
+    "e": "ES UN CAMBIO QUE VUELVE.",
+    "n": "error"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ: EL CHARCO DESAPARECIÓ AL SOL PORQUE EL AGUA SE ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "EVAPORÓ",
+       "EVAPORO"
+      ]
+     ]
+    },
+    "e": "SE HIZO VAPOR.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "EL ESPEJO DEL BAÑO TIENE GOTITAS. ¿QUÉ PASÓ?",
+    "o": [
+     "EL VAPOR SE CONDENSÓ",
+     "EL AGUA SE EVAPORÓ",
+     "SE DERRITIÓ"
+    ],
+    "r": {
+     "correcta": "EL VAPOR SE CONDENSÓ"
+    },
+    "e": "TOCÓ EL ESPEJO FRÍO.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE EL AGUA DEL CHARCO DESAPARECE PARA SIEMPRE. ¿QUÉ LE DECÍS?",
+    "o": [
+     "QUE SE HACE VAPOR",
+     "QUE TIENE RAZÓN",
+     "QUE SE HACE HIELO"
+    ],
+    "r": {
+     "correcta": "QUE SE HACE VAPOR"
+    },
+    "e": "VA AL AIRE.",
+    "n": "error"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "ordering",
+    "p": "ORDENÁ LO QUE LE PASA AL HUEVO.",
+    "o": [
+     "SE PONE DURO",
+     "ESTÁ CRUDO Y LÍQUIDO",
+     "RECIBE CALOR"
     ],
     "r": {
      "orden": [
-      "HIELO",
-      "CALOR",
-      "AGUA"
+      "ESTÁ CRUDO Y LÍQUIDO",
+      "RECIBE CALOR",
+      "SE PONE DURO"
      ]
     },
-    "e": "CON CALOR SE DERRITE.",
-    "n": "analizar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "¿QUÉ HACE QUE EL AGUA SE HAGA HIELO?",
-    "o": [
-     "EL FRÍO",
-     "EL CALOR"
-    ],
-    "r": {
-     "correcta": "EL FRÍO"
-    },
-    "e": "SE SOLIDIFICA.",
+    "e": "EL CALOR LO ENDURECE.",
     "n": "aplicar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "true_false",
-    "p": "EL AGUA DE UN HIELO DERRETIDO SE PUEDE VOLVER A CONGELAR.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "VERDADERO"
-    },
-    "e": "ES IDA Y VUELTA.",
-    "n": "analizar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "¿QUÉ ES EL VAPOR?",
-    "o": [
-     "AGUA EN FORMA DE GAS",
-     "HIELO MOLIDO"
-    ],
-    "r": {
-     "correcta": "AGUA EN FORMA DE GAS"
-    },
-    "e": "SALE AL HERVIR.",
-    "n": "recordar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "short_answer",
-    "p": "LAS GOTITAS EN LA TAPA DE LA OLLA SON VAPOR QUE SE…",
-    "o": {},
-    "r": {
-     "acepta": [
-      "CONDENSÓ",
-      "condensó",
-      "Condensó",
-      "condenso",
-      "condenso",
-      "Condenso",
-      "CONDENSA",
-      "condensa",
-      "Condensa",
-      "CONDENSAR",
-      "condensar",
-      "Condensar"
-     ]
-    },
-    "e": "CONDENSÓ.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "true_false",
-    "p": "EL AGUA DEL CHARCO DESAPARECE PARA SIEMPRE.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "FALSO"
-    },
-    "e": "SE HACE VAPOR.",
-    "n": "error"
    }
   ],
   [
    4,
    {
-    "t": "multiple_choice",
-    "p": "¿CÓMO ES EL HUEVO CRUDO?",
-    "o": [
-     "LÍQUIDO",
-     "DURO"
-    ],
-    "r": {
-     "correcta": "LÍQUIDO"
-    },
-    "e": "AL COCINARLO SE PONE DURO.",
-    "n": "recordar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "matching",
-    "p": "UNÍ CADA ALIMENTO CON SU CAMBIO.",
+    "t": "classify",
+    "p": "¿PUEDE VOLVER ATRÁS?",
     "o": {
-     "izquierda": [
-      "PAN",
-      "HUEVO",
-      "PAPA"
+     "elementos": [
+      "🧊 HIELO DERRETIDO",
+      "🍞 PAN TOSTADO",
+      "📄 PAPEL QUEMADO"
      ],
-     "derecha": [
-      "TOSTADA",
-      "DURO",
-      "BLANDA"
+     "categorias": [
+      "SÍ",
+      "NO"
      ]
     },
     "r": {
-     "pares": {
-      "PAN": "TOSTADA",
-      "HUEVO": "DURO",
-      "PAPA": "BLANDA"
+     "categorias": {
+      "🧊 HIELO DERRETIDO": "SÍ",
+      "🍞 PAN TOSTADO": "NO",
+      "📄 PAPEL QUEMADO": "NO"
      }
     },
-    "e": "AL COCINAR CAMBIAN.",
+    "e": "DERRETIR VUELVE; TOSTAR Y QUEMAR NO.",
     "n": "analizar"
    }
   ],
   [
    4,
    {
-    "t": "true_false",
-    "p": "EL HUEVO DURO VUELVE A SER CRUDO SI SE ENFRÍA.",
+    "t": "multiple_choice",
+    "p": "¿LA TOSTADA PUEDE VOLVER A SER PAN?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "NO",
+     "SÍ, SI SE ENFRÍA",
+     "SÍ, CON AGUA"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correcta": "NO"
     },
-    "e": "NO VUELVE ATRÁS.",
+    "e": "ES UN CAMBIO QUE NO VUELVE.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE EL HUEVO DURO, FRÍO, VUELVE A SER CRUDO. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, NO VUELVE",
+     "SÍ, VUELVE",
+     "SÍ, SI LO CONGELO"
+    ],
+    "r": {
+     "correcta": "NO, NO VUELVE"
+    },
+    "e": "COCINAR ES UN CAMBIO QUE NO VUELVE.",
     "n": "error"
    }
   ]
- ]
+ ],
+ "actualizar_preguntas": true
 }
