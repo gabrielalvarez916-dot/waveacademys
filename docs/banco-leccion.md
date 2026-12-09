@@ -307,6 +307,11 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Naturales | `crias_solas` / `crias_solas_x` | Crías que se arreglan solas (tortuga marina, pez, rana). Práctica: ¿lo cuidan o se arregla solo? |
 | Naturales | `grupos_anim` / `grupos_anim_x` | Animales en grupo y el nombre del grupo (colmena, hormiguero, cardumen, rebaño, bandada). Práctica: cómo se llama el grupo. |
 | Naturales | `para_que_grupo` / `ventaja_grupo_x` | Para qué sirve vivir en grupo: defenderse, comida, crías, abrigo. Práctica: para qué les sirve en cada caso. |
+| Naturales | `flor_fruto` / `es_fruto_x` | De la flor al fruto (tomate, manzana, zapallo) paso a paso. Práctica: ¿es un fruto? |
+| Naturales | `abrir_fruto` | Abrir un fruto y ver sus semillas (manzana, tomate, naranja, zapallo, durazno). Solo ejemplo. |
+| Naturales | `viaje_semilla` / `viaje_semilla_x` | Cómo viajan las semillas: viento, animales, pájaros, agua. Práctica: cómo viaja cada una. |
+| Naturales | `gajo` / `gajo_x` · `brote_papa` / `sin_semilla_x` | Plantas nuevas sin semillas: gajo y brotes de papa. Práctica: ordenar los pasos del gajo; ¿de semilla, gajo o brote? |
+| Naturales | `semillero` / `semillero_x` · `registro_semillero` / `registro_semillero_x` | Armar un semillero y anotar en una tabla lo que pasa cada día. Práctica: cuidados del semillero; qué pasó tal día. |
 | Sociales | `tiempo` (agregado) | con `modo: dia` y `may: true`, todo en mayúscula |
 | Sociales | `plano` / `plano_x` | plano del barrio, puntos cardinales y recorridos |
 | Sociales | `campo_ciudad` / `campo_ciudad_x` | — |

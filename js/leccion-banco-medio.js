@@ -2020,6 +2020,69 @@
       return { cons: v[1] + ' ¿PARA QUÉ LES SIRVE ESTAR EN GRUPO?', html: '<div class="md-emo">' + v[0] + '</div>', ops: mezclar(ops), ok: v[2], ayuda: 'PENSÁ QUÉ CONSIGUEN JUNTOS QUE SOLOS NO PODRÍAN.', bien: '¡SÍ! ' + v[2] + '.' }; });
   } };
 
+  // ============ DE LA FLOR AL FRUTO (Naturales 2, misión 3): frutos, semillas que viajan, gajos, brotes y semillero ============
+  var FLORF = [['tomate', [['🌼', 'LA PLANTA DE TOMATE DA <b>FLORES</b> AMARILLAS.'], ['🥀', 'A LA FLOR SE LE CAEN LOS <b>PÉTALOS</b>.'], ['🟢', 'EN SU LUGAR APARECE UN <b>FRUTO</b> CHIQUITO Y VERDE.'], ['🍅', 'EL FRUTO CRECE Y MADURA: ¡ES UN <b>TOMATE</b>!']]], ['manzana', [['🌸', 'EL MANZANO SE LLENA DE <b>FLORES</b> BLANCAS.'], ['🥀', 'SE CAEN LOS <b>PÉTALOS</b>.'], ['🟢', 'CRECE UN <b>FRUTO</b> CHIQUITO.'], ['🍎', 'MADURA Y ES UNA <b>MANZANA</b>.']]], ['zapallo', [['🌼', 'LA PLANTA DE ZAPALLO DA <b>FLORES</b> GRANDES.'], ['🥀', 'LA FLOR SE <b>MARCHITA</b>.'], ['🟢', 'APARECE UN <b>FRUTO</b> CHIQUITO.'], ['🎃', 'CRECE MUCHO: ¡ES UN <b>ZAPALLO</b>!']]]];
+  M.flor_fruto = { tipo: 'ejemplo', pasos: true, render: function (el, p) { fichasP(el, FLORF.map(function (x) { return [x[1][3][0], x[0].toUpperCase(), x[1], 'EL FRUTO SE FORMA DE LA FLOR.']; }), 'Planta', function (c) { return 'DE LA <b>FLOR</b> SALE EL <b>FRUTO</b>'; }); } };
+  var ESFRU = [['🍅', 'TOMATE', true], ['🍎', 'MANZANA', true], ['🍊', 'NARANJA', true], ['🎃', 'ZAPALLO', true], ['🫑', 'MORRÓN', true], ['🥕', 'ZANAHORIA', false, 'ES UNA RAÍZ'], ['🥬', 'LECHUGA', false, 'SON HOJAS'], ['🥔', 'PAPA', false, 'ES UN TALLO']];
+  M.es_fruto_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var f = ESFRU[N.rot(ESFRU.length, u)];
+      return { cons: '¿EL ' + f[1] + ' ES UN FRUTO?', html: '<div class="md-emo">' + f[0] + '</div>', ops: ['SÍ, ES UN FRUTO', 'NO, NO ES UN FRUTO'], ok: f[2] ? 'SÍ, ES UN FRUTO' : 'NO, NO ES UN FRUTO', ayuda: 'UN FRUTO SALE DE LA FLOR Y GUARDA SEMILLAS ADENTRO.', bien: f[2] ? '¡SÍ! SALE DE LA FLOR Y TIENE SEMILLAS.' : '¡SÍ! NO ES FRUTO: ' + f[3] + '.' }; });
+  } };
+  var ABRIR = [['🍎', 'MANZANA', 'POCAS SEMILLAS NEGRAS EN EL CENTRO'], ['🍅', 'TOMATE', 'MUCHAS SEMILLAS CHIQUITAS'], ['🍊', 'NARANJA', 'ALGUNAS SEMILLAS BLANCAS (PEPITAS)'], ['🎃', 'ZAPALLO', 'MUCHAS SEMILLAS GRANDES Y CHATAS'], ['🍑', 'DURAZNO', 'UNA SOLA SEMILLA GRANDE: EL CAROZO']];
+  M.abrir_fruto = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('f', 'Fruto', ABRIR.map(function (x, i) { return [i, x[1]]; }), 0), function (o) { var f = ABRIR[+(o.f || 0)] || ABRIR[0];
+      return [{ vis: '<div class="md-emo">' + f[0] + '</div><p class="md-big">' + f[1] + '</p>', txt: 'CON UN ADULTO ABRIMOS UNA <b>' + f[1] + '</b>.' },
+        { vis: '<div class="md-emo">🔪 ' + f[0] + '</div>', txt: 'LA CORTAMOS AL MEDIO CON CUIDADO.' },
+        { vis: '<div class="md-emo">' + f[0] + ' 🌰</div>' + card(f[2]), txt: 'ADENTRO HAY <b>' + f[2] + '</b>.' },
+        { vis: card('EL FRUTO <b>GUARDA LAS SEMILLAS</b>'), txt: 'TODOS LOS FRUTOS GUARDAN <b>SEMILLAS</b>. DE CADA SEMILLA PUEDE NACER UNA PLANTA NUEVA.' }]; });
+  } };
+
+  var VIAJE = [['🌬️', 'EL VIENTO', 'EL PANADERO', 'ES MUY LIVIANO Y TIENE PELITOS: <b>EL VIENTO</b> LO LLEVA LEJOS.'], ['🐕', 'PEGADAS A LOS ANIMALES', 'EL ABROJO', 'TIENE <b>PINCHES</b> Y SE PEGA AL PELO DE LOS PERROS.'], ['🐦', 'LOS ANIMALES QUE COMEN FRUTOS', 'LA SEMILLA DE MORA', 'LOS <b>PÁJAROS</b> COMEN EL FRUTO Y DEJAN LA SEMILLA EN OTRO LUGAR.'], ['🌊', 'EL AGUA', 'EL COCO', 'FLOTA Y EL <b>AGUA</b> LO LLEVA A OTRA PLAYA.']];
+  M.viaje_semilla = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('v', 'Semilla', VIAJE.map(function (x, i) { return [i, x[2]]; }), 0), function (o) { var v = VIAJE[+(o.v || 0)] || VIAJE[0];
+      return [{ vis: card('LAS SEMILLAS <b>VIAJAN</b> LEJOS DE LA PLANTA'), txt: 'SI TODAS LAS SEMILLAS CAEN AL LADO DE LA PLANTA, NO TIENEN LUGAR PARA CRECER. POR ESO <b>VIAJAN</b>.' },
+        { vis: '<div class="md-emo">🌱</div><p class="md-big">' + v[2] + '</p>', txt: 'MIRAMOS ' + v[2] + '.' },
+        { vis: '<div class="md-emo">' + v[0] + ' ➜ 🌱</div>', txt: v[3] },
+        { vis: '<div class="md-emo">' + v[0] + ' ➜ 🌱</div>' + card('VIAJA CON <b>' + v[1] + '</b>'), txt: 'LLEGA A OTRO LUGAR Y ALLÍ PUEDE NACER UNA PLANTA NUEVA.' }]; });
+  } };
+  M.viaje_semilla_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var v = VIAJE[N.rot(VIAJE.length, u)];
+      return { cons: '¿CÓMO VIAJA ' + v[2] + '?', html: '<div class="md-emo">🌱</div>', ops: mezclar(VIAJE.map(function (x) { return x[0] + ' ' + x[1]; })).slice(0, 4), ok: v[0] + ' ' + v[1], ayuda: '¿ES LIVIANA? ¿TIENE PINCHES? ¿ESTÁ ADENTRO DE UN FRUTO? ¿FLOTA?', bien: '¡SÍ! ' + v[3].replace(/<\/?b>/g, '') }; });
+  } };
+
+  var GAJO = [['✂️', 'CON UN ADULTO <b>CORTAMOS UN GAJO</b>: UN PEDACITO DE TALLO.'], ['🥛', 'LO PONEMOS EN UN VASO CON <b>AGUA</b>.'], ['〰️', 'DESPUÉS DE UNOS DÍAS <b>ECHA RAÍCES</b>.'], ['🪴', 'LO <b>PLANTAMOS</b> EN UNA MACETA CON TIERRA.'], ['🌿', 'CRECE UNA <b>PLANTA NUEVA</b>, ¡SIN SEMILLAS!']];
+  M.gajo = { tipo: 'ejemplo', pasos: true, render: function (el, p) { fichasP(el, [['🌿', 'POTUS', GAJO, 'DE UN GAJO NACE UNA PLANTA NUEVA.']], 'Planta', function () { return 'PLANTA NUEVA <b>DE UN GAJO</b>'; }); } };
+  M.gajo_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    ordenar(el, api, function () { return { cons: 'ORDENÁ LOS PASOS PARA HACER UNA PLANTA DE UN GAJO.', items: ['✂️ CORTO UN GAJO', '🥛 LO PONGO EN AGUA', '〰️ ECHA RAÍCES', '🪴 LO PLANTO'], bien: '¡MUY BIEN! ASÍ NACE UNA PLANTA SIN SEMILLAS.' }; });
+  } };
+  var PAPA = [['🥔', 'UNA <b>PAPA</b> VIEJA QUEDÓ GUARDADA MUCHOS DÍAS.'], ['🌱', 'LE SALEN <b>BROTES</b>: PUNTITAS QUE CRECEN.'], ['🕳️', 'LA <b>PLANTAMOS</b> EN LA TIERRA.'], ['🌿', 'CRECE UNA <b>PLANTA DE PAPA</b> NUEVA.'], ['🥔', 'ABAJO DE LA TIERRA SE FORMAN <b>PAPAS NUEVAS</b>.']];
+  M.brote_papa = { tipo: 'ejemplo', pasos: true, render: function (el, p) { fichasP(el, [['🥔', 'PAPA', PAPA, 'LA PAPA NO NECESITA SEMILLAS PARA DAR UNA PLANTA NUEVA.']], 'Planta', function () { return 'PLANTA NUEVA <b>DE UN BROTE</b>'; }); } };
+  var NACEPL = [['🌻', 'EL GIRASOL', 'DE UNA SEMILLA'], ['🫘', 'EL POROTO', 'DE UNA SEMILLA'], ['🍅', 'EL TOMATE', 'DE UNA SEMILLA'], ['🌿', 'EL POTUS', 'DE UN GAJO'], ['🥔', 'LA PAPA', 'DE UN BROTE'], ['🌹', 'EL ROSAL', 'DE UN GAJO']];
+  M.sin_semilla_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var n = NACEPL[N.rot(NACEPL.length, u)];
+      return { cons: 'EN ESTE EJEMPLO, ¿DE DÓNDE NACE LA PLANTA NUEVA DE ' + n[1] + '?', html: '<div class="md-emo">' + n[0] + '</div>', ops: ['DE UNA SEMILLA', 'DE UN GAJO', 'DE UN BROTE'], ok: n[2], ayuda: 'ACORDATE: EL POTUS Y EL ROSAL DE GAJOS, LA PAPA DE BROTES.', bien: '¡SÍ! ' + n[1] + ': ' + n[2] + '.' }; });
+  } };
+
+  var SEMI = [['🥤', 'BUSCAMOS UN <b>VASO</b> Y LE PONEMOS ALGODÓN O TIERRA.'], ['🫘', 'PONEMOS UN <b>POROTO</b> CONTRA EL BORDE DEL VASO.'], ['💧', 'LE ECHAMOS <b>UN POQUITO DE AGUA</b>: QUE QUEDE HÚMEDO, NO INUNDADO.'], ['☀️', 'LO DEJAMOS EN UN LUGAR CON <b>LUZ</b>.'], ['📝', 'CADA DÍA LO <b>MIRAMOS</b> Y <b>ANOTAMOS</b> LO QUE PASA.']];
+  M.semillero = { tipo: 'ejemplo', pasos: true, render: function (el, p) { fichasP(el, [['🌱', 'SEMILLERO', SEMI, 'LA SEMILLA NECESITA AGUA, AIRE Y LUZ PARA CRECER.']], 'Semillero', function () { return '¡NUESTRO <b>SEMILLERO</b>!'; }); } };
+  var SEMQ = [['¿CUÁNTA AGUA LE PONEMOS?', 'UN POQUITO, QUE QUEDE HÚMEDO', ['MUCHA, HASTA INUNDARLO', 'NADA DE AGUA']], ['¿DÓNDE DEJAMOS EL SEMILLERO?', 'EN UN LUGAR CON LUZ', ['ADENTRO DE UN CAJÓN', 'EN LA HELADERA']], ['¿QUÉ HACEMOS CADA DÍA?', 'LO MIRAMOS Y ANOTAMOS', ['LO DAMOS VUELTA', 'LO TAPAMOS']], ['¿QUÉ SEMILLA PODEMOS USAR?', 'UN POROTO', ['UNA PIEDRITA', 'UN BOTÓN']]];
+  M.semillero_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = SEMQ[N.rot(SEMQ.length, u)];
+      return { cons: q[0], html: '<div class="md-emo">🥤🌱</div>', ops: mezclar([q[1]].concat(q[2])), ok: q[1], ayuda: 'LA SEMILLA NECESITA AGUA (POCA), AIRE Y LUZ.', bien: '¡SÍ! ' + q[1] + '.' }; });
+  } };
+  var REGSEM = [[1, '🫘', 'PUSE EL POROTO'], [3, '🫘💧', 'EL POROTO SE HINCHÓ'], [5, '〰️', 'LE SALIÓ UNA RAÍZ'], [7, '🌱', 'SALIÓ UN TALLITO'], [10, '🌿', 'TIENE DOS HOJAS']];
+  function regT(k) { return '<table class="md-reg"><tr><th>DÍA</th><th>DIBUJO</th><th>QUÉ PASÓ</th></tr>' + REGSEM.map(function (r, i) { return '<tr class="' + (i === k - 1 ? 'on' : '') + '"><td>' + r[0] + '</td><td>' + (i < k ? r[1] : '') + '</td><td>' + (i < k ? r[2] : '') + '</td></tr>'; }).join('') + '</table>'; }
+  M.registro_semillero = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: regT(0), txt: 'TOMI ANOTA EN UNA <b>TABLA</b> LO QUE VE EN SU SEMILLERO.' }];
+      REGSEM.forEach(function (r, i) { P.push({ vis: regT(i + 1), txt: 'DÍA ' + r[0] + ': <b>' + r[2] + '</b>.' }); });
+      P.push({ vis: regT(5) + card('ANOTANDO VEMOS <b>CÓMO CRECE</b>'), txt: 'CON LA TABLA VEMOS QUE PRIMERO SALE LA RAÍZ Y DESPUÉS EL TALLO Y LAS HOJAS.' });
+      return P; });
+  } };
+  M.registro_semillero_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var r = REGSEM[N.rot(REGSEM.length, u)];
+      return { cons: 'MIRÁ LA TABLA DE TOMI. ¿QUÉ PASÓ EL <b>DÍA ' + r[0] + '</b>?', html: regT(5).replace(/<td>[^<]*<\/td><\/tr>/g, '<td>?</td></tr>'), ops: mezclar([r[2]].concat(mezclar(REGSEM.filter(function (x) { return x !== r; }).map(function (x) { return x[2]; })).slice(0, 2))), ok: r[2], ayuda: 'MIRÁ EL DIBUJO DE ESE DÍA.', bien: '¡SÍ! EL DÍA ' + r[0] + ' ' + r[2] + '.' }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);
@@ -3334,6 +3397,7 @@
     '.md-ceros{display:flex;justify-content:center;align-items:center;gap:2px;margin:10px 0;font-weight:900;font-size:44px}.md-ceros em{font-style:normal;width:34px;height:50px;border:3px dashed #B0BEC5;border-radius:8px;display:flex;align-items:center;justify-content:center}.md-ceros em.on{border:3px solid #FB8C00;background:#FFF3E0;color:#E65100}.md-cdus td.flecha{font-size:15px;color:#E65100;text-align:center}',
     '.md-ba{max-width:520px;margin:6px auto;font-weight:800;font-size:15px}.md-ba .t{display:flex;justify-content:space-around;color:#546E7A}.md-ba div{display:flex;align-items:center;gap:6px;margin:4px 0}.md-ba span{flex:1;padding:6px 8px;border-radius:8px;background:#FFF3E0}.md-ba span.ya{background:#E0F2F1}.md-ba em{font-style:normal;color:#FB8C00}.md-alturas{display:flex;gap:18px;justify-content:center;align-items:flex-end;height:160px;margin:8px 0}.md-alturas div{display:flex;flex-direction:column;align-items:center;gap:4px}.md-alturas span{width:46px;background:#CFD8DC;border-radius:8px 8px 0 0;display:flex;justify-content:center;font-size:26px}.md-alturas span.on{background:#80CBC4}.md-alturas b{font-size:13px}.md-grupos{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:540px;margin:6px auto}.md-grupos div{padding:8px;border:3px solid #CFD8DC;border-radius:10px;background:#fff;font-size:13px}.md-grupos div.on{border-color:#087E83;background:#E0F2F1}.md-grupos b{display:block;font-size:14px;margin-bottom:4px}.md-plato{display:grid;grid-template-columns:1fr 1fr;gap:6px;width:180px;height:180px;margin:8px auto;padding:22px;border-radius:50%;background:#fff;border:8px solid #ECEFF1;box-shadow:0 2px 6px #0002}.md-plato span{display:flex;align-items:center;justify-content:center;font-size:38px;border-radius:50%}.md-plato span.on{background:#FAFAFA}',
     '.md-par{display:flex;gap:20px;justify-content:center;align-items:flex-end;margin:8px 0}.md-par span{display:flex;flex-direction:column;align-items:center;font-weight:900}.md-par i{font-style:normal;font-size:84px;line-height:1}.md-par span.ch i{font-size:46px}.md-muchos{font-size:2.2rem;letter-spacing:.1em;max-width:380px;margin:0 auto;word-break:break-all}',
+    '.md-reg{margin:6px auto;border-collapse:collapse;font-weight:800;font-size:15px}.md-reg th{background:#E0F2F1;padding:4px 10px;border:2px solid #B2DFDB}.md-reg td{border:2px solid #CFD8DC;padding:4px 10px;text-align:center;min-width:40px;height:30px}.md-reg tr.on td{background:#FFF3E0}',
     '.md-mat{display:inline-block;padding:6px 12px;border-radius:10px;border:2px solid #9dbdb9;font-weight:900;font-size:.9rem;color:#253638}',
     '.md-lupa2{display:flex;align-items:center;justify-content:center;gap:6px}.md-lupa2 svg{width:62%;max-width:260px}.md-chico{font-size:2rem}.md-plato{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:8px auto;width:min(300px,100%);min-height:150px;padding:18px;border-radius:50%;background:radial-gradient(circle,#fff 55%,#E0F2F1 56%,#fff 70%);border:4px solid #9dbdb9}.md-plato span{display:flex;flex-direction:column;align-items:center}.md-plato i{font-style:normal;font-size:2.2rem}.md-plato b{font-size:.8rem}.md-plato small{font-size:.65rem;font-weight:900;padding:1px 5px;border-radius:8px}.md-plato small.pla{background:#C8E6C9}.md-plato small.ani{background:#FFCCBC}.md-plato em{font-style:normal;font-size:2.4rem;opacity:.35}',
     '.md-aros{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:6px 0}.md-aros>div{flex:1 1 120px;max-width:200px;min-height:110px;padding:8px;border:3px dashed #9dbdb9;border-radius:50px;display:flex;flex-wrap:wrap;gap:4px;justify-content:center;align-content:flex-start}.md-aros>div.on{border-style:solid;border-color:#087E83;background:#F3FBF7}.md-aros h4{width:100%;margin:0 0 4px;text-align:center;font-size:.85rem}.md-aros .md-f{min-width:0;padding:4px 6px}.md-aros .md-f i{font-size:1.6rem}.md-aros .md-f b{font-size:.7rem}',

@@ -128,48 +128,112 @@
     }
    ],
    "carpeta": [
-    "Partes de la planta, de arriba hacia abajo: TALLO, RAÍZ, FLOR. ¿Cuál va primero?",
-    "¿Qué hay adentro del fruto?",
-    "Tomi dice que el tomate no es un fruto. ¿Tiene razón?"
+    "PARTES DE LA PLANTA, DE ARRIBA HACIA ABAJO: TALLO, RAÍZ, FLOR. ¿CUÁL VA PRIMERO?",
+    "¿QUÉ HAY ADENTRO DEL FRUTO?",
+    "CON UN ADULTO, ABRÍ UNA FRUTA Y CONTÁ SUS SEMILLAS. DIBUJALA.",
+    "TOMI DICE QUE EL TOMATE NO ES UN FRUTO. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
     "analizar",
-    "recordar",
     "error"
    ],
    "respuestas_carpeta": [
     [
      "FLOR",
-     "flor",
-     "Flor",
-     "LA FLOR",
-     "la flor",
-     "La flor"
+     "LA FLOR"
     ],
     [
      "SEMILLAS",
-     "semillas",
-     "Semillas",
-     "LAS SEMILLAS",
-     "las semillas",
-     "Las semillas",
-     "SEMILLA",
-     "semilla",
-     "Semilla"
+     "LAS SEMILLAS"
     ],
     [
-     "NO",
-     "no",
-     "No"
+     "MI DIBUJO"
+    ],
+    [
+     "NO"
     ]
    ],
    "soluciones": {
     "incompleto": "SEMILLAS.",
     "solo": "Las semillas que contaste.",
     "carpeta": [
-     "FLOR.",
-     "Semillas.",
-     "No: tiene semillas, es un fruto."
+     "LA FLOR.",
+     "SEMILLAS.",
+     "POR EJEMPLO: LA MANZANA TIENE 6 SEMILLAS.",
+     "NO. SALE DE LA FLOR Y TIENE SEMILLAS: ES UN FRUTO."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "DE LA FLOR AL FRUTO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EL FRUTO SE FORMA DE LA FLOR: SE CAEN LOS PÉTALOS Y EN SU LUGAR CRECE EL FRUTO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL MANZANO DA FLORES BLANCAS.",
+         "DESPUÉS APARECE UNA MANZANA CHIQUITA.",
+         "CRECE Y MADURA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "flor_fruto",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "es_fruto_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "EL FRUTO GUARDA SEMILLAS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "ADENTRO DE CADA FRUTO HAY SEMILLAS; DE CADA SEMILLA PUEDE NACER UNA PLANTA NUEVA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL DURAZNO TIENE UN CAROZO.",
+         "EL ZAPALLO TIENE MUCHAS SEMILLAS.",
+         "LA NARANJA TIENE PEPITAS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "abrir_fruto",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "planta_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "FRUTO",
+      "definicion": "SE FORMA DE LA FLOR Y GUARDA LAS SEMILLAS.",
+      "ejemplo": "LA MANZANA 🍎 SALE DE UNA FLOR DEL MANZANO."
+     },
+     {
+      "concepto": "SEMILLAS",
+      "definicion": "ESTÁN ADENTRO DEL FRUTO Y DE ELLAS NACEN PLANTAS NUEVAS.",
+      "ejemplo": "EL CAROZO DEL DURAZNO 🍑 ES UNA SEMILLA."
+     },
+     {
+      "concepto": "NO TODO ES FRUTO",
+      "definicion": "LAS RAÍCES Y LAS HOJAS QUE COMEMOS NO SON FRUTOS.",
+      "ejemplo": "LA ZANAHORIA 🥕 ES UNA RAÍZ."
+     }
     ]
    }
   },
@@ -291,54 +355,116 @@
     }
    ],
    "carpeta": [
-    "¿Cómo viaja la semilla 1?",
-    "¿Cómo viaja la semilla 2?",
-    "Tomi dice que todas las semillas viajan igual. ¿Tiene razón?"
+    "¿CÓMO VIAJA EL PANADERO?",
+    "¿CÓMO VIAJA EL ABROJO?",
+    "SI ENCONTRÁS UN PANADERO, SOPLALO. ¿QUÉ PASA CON LAS SEMILLAS?",
+    "TOMI DICE QUE TODAS LAS SEMILLAS VIAJAN IGUAL. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
-    "analizar",
+    "aplicar",
+    "aplicar",
     "analizar",
     "error"
    ],
    "respuestas_carpeta": [
     [
      "CON EL VIENTO",
-     "con el viento",
-     "Con el viento",
-     "VIENTO",
-     "viento",
-     "Viento",
      "EL VIENTO",
-     "el viento",
-     "El viento"
+     "VIENTO"
     ],
     [
-     "CON LOS ANIMALES",
-     "con los animales",
-     "Con los animales",
-     "ANIMALES",
-     "animales",
-     "Animales",
-     "PEGADA A LOS ANIMALES",
-     "pegada a los animales",
-     "Pegada a los animales",
-     "CON ANIMALES",
-     "con animales",
-     "Con animales"
+     "PEGADO A LOS ANIMALES",
+     "PEGADO",
+     "CON LOS ANIMALES"
     ],
     [
-     "NO",
-     "no",
-     "No"
+     "VUELAN"
+    ],
+    [
+     "NO"
     ]
    ],
    "soluciones": {
     "incompleto": "SEMILLAS.",
     "solo": "Cómo voló el panadero.",
     "carpeta": [
-     "Con el viento.",
-     "Con los animales.",
-     "No: viajan de distintas formas."
+     "CON EL VIENTO.",
+     "PEGADO AL PELO DE LOS ANIMALES.",
+     "VUELAN LEJOS CON EL AIRE.",
+     "NO. VIAJAN CON EL VIENTO, EL AGUA O LOS ANIMALES."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "CÓMO VIAJAN LAS SEMILLAS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LAS SEMILLAS VIAJAN LEJOS DE LA PLANTA: LAS LLEVA EL VIENTO, EL AGUA O LOS ANIMALES."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL PANADERO ES LIVIANO Y VUELA CON EL VIENTO.",
+         "EL ABROJO SE PEGA AL PELO DE LOS PERROS.",
+         "EL COCO FLOTA EN EL AGUA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "viaje_semilla",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "viaje_semilla_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "PARA QUÉ VIAJAN",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "SI LA SEMILLA CAE LEJOS, TIENE LUGAR, LUZ Y AGUA PARA CRECER Y DAR UNA PLANTA NUEVA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "AL LADO DE LA PLANTA HAY SOMBRA Y POCO LUGAR.",
+         "LEJOS PUEDE CRECER MEJOR.",
+         "LA PLANTA NUEVA DARÁ FLORES, FRUTOS Y SEMILLAS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "planta",
+       "p": {
+        "modo": "ciclo"
+       }
+      },
+      "ejercicio": {
+       "motor": "necesita_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "VIAJAR",
+      "definicion": "LAS SEMILLAS SE ALEJAN DE LA PLANTA PARA CRECER.",
+      "ejemplo": "EL PANADERO VUELA CON EL VIENTO 🌬️."
+     },
+     {
+      "concepto": "CON ANIMALES",
+      "definicion": "ALGUNAS SE PEGAN AL PELO O LAS LLEVAN LOS PÁJAROS.",
+      "ejemplo": "EL ABROJO SE PEGA AL PERRO 🐕."
+     },
+     {
+      "concepto": "LUGAR PARA CRECER",
+      "definicion": "LEJOS DE LA PLANTA TIENEN MÁS LUZ Y LUGAR.",
+      "ejemplo": "UNA SEMILLA DE MORA CRECE LEJOS DEL ÁRBOL."
+     }
     ]
    }
   },
@@ -461,39 +587,33 @@
     }
    ],
    "carpeta": [
-    "Pasos para hacer un gajo: PLANTO EL GAJO · CORTO UN GAJO · LO RIEGO. ¿Qué va primero?",
-    "Pasos del gajo: CORTO UN GAJO → LO PONGO EN AGUA → LE SALEN RAÍCES. ¿Qué va al final?",
-    "Tomi dice que todas las plantas nacen de semillas. ¿Tiene razón?"
+    "PASOS DEL GAJO: PLANTO EL GAJO · CORTO UN GAJO · LO RIEGO. ¿QUÉ VA PRIMERO?",
+    "CORTO UN GAJO → LO PONGO EN AGUA → … ¿QUÉ PASA AL FINAL?",
+    "CON UN ADULTO, PONÉ UN GAJO EN AGUA. DIBUJÁ CÓMO ESTÁ EL PRIMER DÍA Y A LA SEMANA.",
+    "TOMI DICE QUE TODAS LAS PLANTAS NACEN DE SEMILLAS. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
-    "analizar",
+    "aplicar",
+    "aplicar",
     "analizar",
     "error"
    ],
    "respuestas_carpeta": [
     [
      "CORTO UN GAJO",
-     "corto un gajo",
-     "Corto un gajo",
-     "CORTAR UN GAJO",
-     "cortar un gajo",
-     "Cortar un gajo"
+     "CORTAR UN GAJO"
     ],
     [
      "LE SALEN RAÍCES",
-     "le salen raíces",
-     "Le salen raíces",
-     "le salen raices",
-     "le salen raices",
-     "Le salen raices",
-     "SALEN RAÍCES",
-     "salen raíces",
-     "Salen raíces"
+     "ECHA RAÍCES",
+     "RAÍCES",
+     "RAICES"
     ],
     [
-     "NO",
-     "no",
-     "No"
+     "MI DIBUJO"
+    ],
+    [
+     "NO"
     ]
    ],
    "soluciones": {
@@ -502,7 +622,79 @@
     "carpeta": [
      "CORTO UN GAJO.",
      "LE SALEN RAÍCES.",
-     "No: algunas nacen de gajos."
+     "A LA SEMANA LE SALEN RAÍCES.",
+     "NO. ALGUNAS NACEN DE GAJOS O DE BROTES."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "PLANTAS DE UN GAJO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UN GAJO ES UN PEDACITO DE TALLO QUE, PUESTO EN AGUA O EN TIERRA, ECHA RAÍCES Y DA UNA PLANTA NUEVA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "CORTAMOS UN GAJO CON UN ADULTO.",
+         "LO PONEMOS EN AGUA Y ECHA RAÍCES.",
+         "LO PLANTAMOS EN UNA MACETA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "gajo",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "gajo_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "BROTES DE PAPA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "ALGUNAS PLANTAS NUEVAS SALEN DE BROTES: LA PAPA VIEJA ECHA PUNTITAS Y, SI LA PLANTAMOS, CRECE OTRA PLANTA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA PAPA ES UN TALLO QUE CRECE BAJO TIERRA.",
+         "SUS BROTES DAN PLANTAS NUEVAS.",
+         "NO TODAS LAS PLANTAS NACEN DE SEMILLAS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "brote_papa",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "sin_semilla_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "GAJO",
+      "definicion": "ES UN PEDACITO DE TALLO QUE ECHA RAÍCES.",
+      "ejemplo": "UN GAJO DE POTUS 🌿 EN UN VASO CON AGUA."
+     },
+     {
+      "concepto": "BROTE",
+      "definicion": "ES UNA PUNTITA QUE SALE Y PUEDE DAR UNA PLANTA NUEVA.",
+      "ejemplo": "LA PAPA VIEJA 🥔 ECHA BROTES."
+     },
+     {
+      "concepto": "SIN SEMILLAS",
+      "definicion": "NO TODAS LAS PLANTAS NACEN DE UNA SEMILLA.",
+      "ejemplo": "EL ROSAL PUEDE NACER DE UN GAJO."
+     }
     ]
    }
   },
@@ -620,54 +812,116 @@
     }
    ],
    "carpeta": [
-    "En la tabla de Tomi, ¿qué pasó el día 5?",
-    "¿Qué tenía la planta el día 10?",
-    "Tomi dice que hay que inundar el vaso de agua. ¿Tiene razón?"
+    "EN LA TABLA DE TOMI, ¿QUÉ PASÓ EL DÍA 5?",
+    "¿QUÉ TENÍA LA PLANTA EL DÍA 10?",
+    "ARMÁ TU SEMILLERO CON UN POROTO Y ANOTÁ EN UNA TABLA LO QUE PASA.",
+    "TOMI DICE QUE HAY QUE INUNDAR EL VASO DE AGUA. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
     [
-     "SALE UN BROTE",
-     "sale un brote",
-     "Sale un brote",
-     "SALIÓ UN BROTE",
-     "salió un brote",
-     "Salió un brote",
-     "salio un brote",
-     "salio un brote",
-     "Salio un brote",
-     "UN BROTE",
-     "un brote",
-     "Un brote"
+     "LE SALIÓ UNA RAÍZ",
+     "SALIÓ LA RAÍZ",
+     "UNA RAÍZ",
+     "RAÍZ",
+     "RAIZ"
     ],
     [
-     "HOJITAS",
-     "hojitas",
-     "Hojitas",
-     "TIENE HOJITAS",
-     "tiene hojitas",
-     "Tiene hojitas",
+     "DOS HOJAS",
      "HOJAS",
-     "hojas",
-     "Hojas"
+     "2 HOJAS"
     ],
     [
-     "NO",
-     "no",
-     "No"
+     "MI TABLA"
+    ],
+    [
+     "NO"
     ]
    ],
    "soluciones": {
     "incompleto": "LUZ.",
     "solo": "Lo que anotaste.",
     "carpeta": [
-     "Sale un brote.",
-     "Hojitas.",
-     "No: solo un poco de agua."
+     "LE SALIÓ UNA RAÍZ.",
+     "DOS HOJAS.",
+     "POR EJEMPLO: DÍA 1 POROTO, DÍA 4 RAÍZ, DÍA 8 HOJAS.",
+     "NO. SOLO UN POQUITO: QUE QUEDE HÚMEDO."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "ARMAR UN SEMILLERO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UN SEMILLERO ES UN LUGAR PREPARADO PARA QUE UNA SEMILLA GERMINE Y PODAMOS VERLA CRECER."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "UN VASO CON ALGODÓN O TIERRA Y UN POROTO.",
+         "UN POQUITO DE AGUA: HÚMEDO, NO INUNDADO.",
+         "UN LUGAR CON LUZ."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "semillero",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "semillero_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "MIRAR Y ANOTAR",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA SABER CÓMO CRECE, MIRAMOS EL SEMILLERO CADA DÍA Y ANOTAMOS EN UNA TABLA LO QUE PASA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "PRIMERO EL POROTO SE HINCHA.",
+         "DESPUÉS SALE LA RAÍZ.",
+         "MÁS TARDE EL TALLO Y LAS HOJAS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "registro_semillero",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "registro_semillero_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "SEMILLERO",
+      "definicion": "ES UN LUGAR PREPARADO PARA VER GERMINAR UNA SEMILLA.",
+      "ejemplo": "UN POROTO 🫘 EN UN VASO CON ALGODÓN."
+     },
+     {
+      "concepto": "CUIDADOS",
+      "definicion": "NECESITA UN POCO DE AGUA, AIRE Y LUZ.",
+      "ejemplo": "REGAMOS POQUITO Y LO PONEMOS AL SOL ☀️."
+     },
+     {
+      "concepto": "REGISTRO",
+      "definicion": "ANOTAMOS CADA DÍA LO QUE PASA EN UNA TABLA.",
+      "ejemplo": "DÍA 5: LE SALIÓ UNA RAÍZ."
+     }
     ]
    }
   }
@@ -676,192 +930,377 @@
   "1": [
    {
     "t": "ordering",
-    "p": "ORDENÁ: DE LA FLOR AL FRUTO.",
+    "p": "[[etapas]] ORDENÁ CÓMO SALE EL TOMATE.",
     "o": [
-     "FRUTO",
-     "FLOR",
-     "SEMILLAS ADENTRO"
+     "🍅 EL TOMATE MADURA",
+     "🌼 LA PLANTA DA UNA FLOR",
+     "🟢 CRECE UN FRUTO CHIQUITO"
     ],
     "r": {
      "orden": [
-      "FLOR",
-      "FRUTO",
-      "SEMILLAS ADENTRO"
+      "🌼 LA PLANTA DA UNA FLOR",
+      "🟢 CRECE UN FRUTO CHIQUITO",
+      "🍅 EL TOMATE MADURA"
      ]
     },
-    "e": "PRIMERO LA FLOR.",
+    "e": "EL FRUTO SALE DE LA FLOR.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿ES UN FRUTO?",
+    "o": {
+     "elementos": [
+      "🍅 TOMATE",
+      "🍊 NARANJA",
+      "🎃 ZAPALLO",
+      "🥕 ZANAHORIA",
+      "🥬 LECHUGA"
+     ],
+     "categorias": [
+      "ES FRUTO",
+      "NO ES FRUTO"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🍅 TOMATE": "ES FRUTO",
+      "🍊 NARANJA": "ES FRUTO",
+      "🎃 ZAPALLO": "ES FRUTO",
+      "🥕 ZANAHORIA": "NO ES FRUTO",
+      "🥬 LECHUGA": "NO ES FRUTO"
+     }
+    },
+    "e": "LOS FRUTOS SALEN DE LA FLOR Y TIENEN SEMILLAS.",
     "n": "analizar"
    },
    {
-    "t": "true_false",
-    "p": "EL TOMATE ES UN FRUTO.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
+    "t": "fill_blank",
+    "p": "[[secuencia]] EL FRUTO GUARDA LAS ___ .",
+    "o": {},
     "r": {
-     "correcta": "VERDADERO"
+     "huecos": [
+      [
+       "SEMILLAS"
+      ]
+     ]
     },
-    "e": "TIENE SEMILLAS ADENTRO.",
-    "n": "aplicar"
+    "e": "ADENTRO DEL FRUTO ESTÁN LAS SEMILLAS.",
+    "n": "recordar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI ESCRIBIÓ SOBRE LOS FRUTOS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "LA MANZANA ES UN FRUTO",
+      "EL TOMATE NO ES UN FRUTO",
+      "EL ZAPALLO TIENE SEMILLAS"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "EL TOMATE ES UN FRUTO.",
+    "n": "error"
    }
   ],
   "2": [
    {
     "t": "matching",
-    "p": "UNÍ CADA SEMILLA CON CÓMO VIAJA.",
+    "p": "[[memorama]] UNÍ CADA SEMILLA CON CÓMO VIAJA.",
     "o": {
      "izquierda": [
-      "PANADERO",
-      "SEMILLA CON PINCHES",
-      "COCO"
+      "🌼 PANADERO",
+      "🌰 ABROJO",
+      "🥥 COCO"
      ],
      "derecha": [
-      "VIENTO",
-      "ANIMALES",
-      "AGUA"
+      "CON EL VIENTO",
+      "PEGADO A LOS ANIMALES",
+      "CON EL AGUA"
      ]
     },
     "r": {
      "pares": {
-      "PANADERO": "VIENTO",
-      "SEMILLA CON PINCHES": "ANIMALES",
-      "COCO": "AGUA"
+      "🌼 PANADERO": "CON EL VIENTO",
+      "🌰 ABROJO": "PEGADO A LOS ANIMALES",
+      "🥥 COCO": "CON EL AGUA"
      }
     },
-    "e": "MIRÁ SU FORMA.",
-    "n": "analizar"
+    "e": "CADA SEMILLA VIAJA DISTINTO.",
+    "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ HACEN LOS PÁJAROS CON LAS SEMILLAS?",
+    "p": "[[comparar]] ¿POR QUÉ LOS PÁJAROS LLEVAN SEMILLAS?",
     "o": [
-     "LAS LLEVAN LEJOS",
-     "LAS ROMPEN TODAS"
+     "COMEN FRUTOS Y LAS DEJAN EN OTRO LUGAR",
+     "LAS JUNTAN PARA JUGAR"
     ],
     "r": {
-     "correcta": "LAS LLEVAN LEJOS"
+     "correcta": "COMEN FRUTOS Y LAS DEJAN EN OTRO LUGAR"
     },
-    "e": "COMEN FRUTOS Y LAS DEJAN EN OTRO LUGAR.",
+    "e": "ASÍ LAS SEMILLAS VIAJAN.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] EL PANADERO ES MUY LIVIANO Y LO LLEVA EL ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "VIENTO"
+      ]
+     ]
+    },
+    "e": "VUELA CON EL AIRE.",
     "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI HABLÓ DE LAS SEMILLAS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EL ABROJO SE PEGA AL PERRO",
+      "TODAS VIAJAN IGUAL",
+      "EL COCO FLOTA"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "VIAJAN DE FORMAS DISTINTAS.",
+    "n": "error"
    }
   ],
   "3": [
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ ES UN GAJO?",
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ LOS PASOS DEL GAJO.",
     "o": [
-     "UN PEDACITO DE TALLO",
-     "UNA SEMILLA"
+     "🪴 LO PLANTO",
+     "✂️ CORTO UN GAJO",
+     "〰️ ECHA RAÍCES",
+     "🥛 LO PONGO EN AGUA"
     ],
     "r": {
-     "correcta": "UN PEDACITO DE TALLO"
+     "orden": [
+      "✂️ CORTO UN GAJO",
+      "🥛 LO PONGO EN AGUA",
+      "〰️ ECHA RAÍCES",
+      "🪴 LO PLANTO"
+     ]
     },
-    "e": "ECHA RAÍCES.",
+    "e": "PRIMERO SE CORTA, AL FINAL SE PLANTA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] EN ESTOS EJEMPLOS, ¿DE DÓNDE NACE LA PLANTA NUEVA?",
+    "o": {
+     "elementos": [
+      "🌻 GIRASOL",
+      "🫘 POROTO",
+      "🌿 POTUS",
+      "🥔 PAPA"
+     ],
+     "categorias": [
+      "SEMILLA",
+      "GAJO O BROTE"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🌻 GIRASOL": "SEMILLA",
+      "🫘 POROTO": "SEMILLA",
+      "🌿 POTUS": "GAJO O BROTE",
+      "🥔 PAPA": "GAJO O BROTE"
+     }
+    },
+    "e": "NO TODAS NACEN DE SEMILLAS.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] LA PAPA VIEJA ECHA ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "BROTES"
+      ]
+     ]
+    },
+    "e": "DE LOS BROTES SALE UNA PLANTA NUEVA.",
     "n": "recordar"
    },
    {
-    "t": "true_false",
-    "p": "TODAS LAS PLANTAS NACEN DE SEMILLAS.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "FALSO"
+    "t": "tap_text",
+    "p": "[[error]] TOMI HABLÓ DE LAS PLANTAS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EL GAJO ECHA RAÍCES",
+      "TODAS NACEN DE SEMILLAS",
+      "LA PAPA ECHA BROTES"
+     ],
+     "modo": "lineas"
     },
-    "e": "ALGUNAS NACEN DE GAJOS.",
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "ALGUNAS NACEN DE GAJOS O BROTES.",
     "n": "error"
    }
   ],
   "4": [
    {
     "t": "ordering",
-    "p": "ORDENÁ LOS PASOS DEL SEMILLERO.",
+    "p": "[[etapas]] ORDENÁ LO QUE PASA EN EL SEMILLERO.",
     "o": [
-     "RIEGO",
-     "PONGO TIERRA",
-     "PONGO LA SEMILLA"
+     "🌿 TIENE HOJAS",
+     "🫘 PONGO EL POROTO",
+     "〰️ SALE LA RAÍZ",
+     "🌱 SALE EL TALLITO"
     ],
     "r": {
      "orden": [
-      "PONGO TIERRA",
-      "PONGO LA SEMILLA",
-      "RIEGO"
+      "🫘 PONGO EL POROTO",
+      "〰️ SALE LA RAÍZ",
+      "🌱 SALE EL TALLITO",
+      "🌿 TIENE HOJAS"
      ]
     },
-    "e": "TIERRA, SEMILLA, AGUA.",
-    "n": "analizar"
+    "e": "PRIMERO LA RAÍZ, DESPUÉS EL TALLO Y LAS HOJAS.",
+    "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "¿DÓNDE DEJO EL SEMILLERO?",
+    "p": "[[comparar]] ¿CUÁNTA AGUA LE PONEMOS AL SEMILLERO?",
     "o": [
-     "CON LUZ",
-     "EN UN CAJÓN OSCURO"
+     "UN POQUITO",
+     "HASTA INUNDARLO"
     ],
     "r": {
-     "correcta": "CON LUZ"
+     "correcta": "UN POQUITO"
     },
-    "e": "LA PLANTA NECESITA LUZ.",
+    "e": "QUE QUEDE HÚMEDO.",
     "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "TOCÁ LO QUE NECESITA EL SEMILLERO.",
+    "o": [
+     "💧 UN POCO DE AGUA",
+     "☀️ LUZ",
+     "🌬️ AIRE",
+     "🧊 HIELO"
+    ],
+    "r": {
+     "correctas": [
+      "💧 UN POCO DE AGUA",
+      "☀️ LUZ",
+      "🌬️ AIRE"
+     ]
+    },
+    "e": "EL HIELO NO LE SIRVE.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "LA PLANTA NECESITA AGUA, TIERRA Y ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "LUZ"
+      ]
+     ]
+    },
+    "e": "SIN LUZ NO CRECE BIEN.",
+    "n": "recordar"
    }
   ],
   "5": [
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. EL FRUTO SALE DE…",
+    "p": "[[escape]] ¿DE DÓNDE SALE EL FRUTO?",
     "o": [
-     "LA FLOR",
-     "LA RAÍZ"
+     "DE LA FLOR",
+     "DE LA RAÍZ",
+     "DE LA HOJA"
     ],
     "r": {
-     "correcta": "LA FLOR"
+     "correcta": "DE LA FLOR"
     },
-    "e": "LA FLOR SE CONVIERTE EN FRUTO.",
-    "tiempo": 30,
+    "e": "SE CAEN LOS PÉTALOS Y CRECE EL FRUTO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:4,0,h,5;2,2,h,7;1,8,v,4;0,3,v,6]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) SALE DE LA FLOR ___ 2) ESTÁ ADENTRO DEL FRUTO ___ 3) PEDACITO DE TALLO QUE ECHA RAÍCES ___ 4) LLEVA AL PANADERO ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "FRUTO",
+       "fruto"
+      ],
+      [
+       "SEMILLA",
+       "semilla"
+      ],
+      [
+       "GAJO",
+       "gajo"
+      ],
+      [
+       "VIENTO",
+       "viento"
+      ]
+     ]
+    },
+    "e": "FRUTO, SEMILLA, GAJO Y VIENTO.",
     "n": "recordar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. EL PANADERO VIAJA CON…",
-    "o": [
-     "EL VIENTO",
-     "EL AGUA"
-    ],
+    "t": "short_answer",
+    "p": "[[armar:BROTE:🌱]] LA PUNTITA QUE LE SALE A LA PAPA VIEJA ES UN… ARMÁ LA PALABRA.",
+    "o": {},
     "r": {
-     "correcta": "EL VIENTO"
+     "acepta": [
+      "BROTE",
+      "brote",
+      "Brote",
+      "UN BROTE",
+      "un brote",
+      "Un brote"
+     ]
     },
-    "e": "ES LIVIANO.",
-    "tiempo": 30,
-    "n": "recordar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. LA PAPA VIEJA ECHA…",
-    "o": [
-     "BROTES",
-     "FLORES DE PAPEL"
-    ],
-    "r": {
-     "correcta": "BROTES"
-    },
-    "e": "Y CRECE OTRA PLANTA.",
-    "tiempo": 30,
+    "e": "DE UN BROTE PUEDE NACER UNA PLANTA NUEVA.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. EL SEMILLERO SE RIEGA…",
+    "p": "¿CÓMO VIAJA EL COCO?",
     "o": [
-     "UN POCO",
-     "MUCHÍSIMO"
+     "FLOTANDO EN EL AGUA",
+     "CON EL VIENTO",
+     "PEGADO A UN PERRO"
     ],
     "r": {
-     "correcta": "UN POCO"
+     "correcta": "FLOTANDO EN EL AGUA"
     },
-    "e": "TIERRA HÚMEDA.",
-    "tiempo": 30,
+    "e": "EL AGUA LO LLEVA LEJOS.",
     "n": "aplicar"
    }
   ]
@@ -871,51 +1310,94 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ GUARDA EL FRUTO ADENTRO?",
+    "p": "¿DE DÓNDE SALE EL FRUTO?",
     "o": [
-     "SEMILLAS",
-     "PIEDRAS",
-     "HOJAS"
+     "DE LA FLOR",
+     "DE LA RAÍZ",
+     "DEL TALLO"
     ],
     "r": {
-     "correcta": "SEMILLAS"
+     "correcta": "DE LA FLOR"
     },
-    "e": "LAS SEMILLAS VAN ADENTRO.",
+    "e": "SE CAEN LOS PÉTALOS Y CRECE EL FRUTO.",
     "n": "recordar"
    }
   ],
   [
    1,
    {
-    "t": "ordering",
-    "p": "ORDENÁ.",
-    "o": [
-     "FRUTO",
-     "FLOR"
-    ],
+    "t": "fill_blank",
+    "p": "COMPLETÁ: ADENTRO DEL FRUTO HAY ___ .",
+    "o": {},
     "r": {
-     "orden": [
-      "FLOR",
-      "FRUTO"
+     "huecos": [
+      [
+       "SEMILLAS"
+      ]
      ]
     },
-    "e": "PRIMERO LA FLOR.",
-    "n": "analizar"
+    "e": "EL FRUTO GUARDA LAS SEMILLAS.",
+    "n": "aplicar"
    }
   ],
   [
    1,
    {
-    "t": "true_false",
-    "p": "LA MANZANA ES UN FRUTO.",
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE EL TOMATE NO ES UN FRUTO. ¿TIENE RAZÓN?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "NO, ES UN FRUTO",
+     "SÍ, NO ES FRUTO",
+     "NO, ES UNA RAÍZ"
     ],
     "r": {
-     "correcta": "VERDADERO"
+     "correcta": "NO, ES UN FRUTO"
     },
-    "e": "TIENE SEMILLAS.",
+    "e": "SALE DE LA FLOR Y TIENE SEMILLAS.",
+    "n": "error"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "¿CÓMO VIAJA EL PANADERO?",
+    "o": [
+     "CON EL VIENTO",
+     "CON EL AGUA",
+     "PEGADO A UN PERRO"
+    ],
+    "r": {
+     "correcta": "CON EL VIENTO"
+    },
+    "e": "ES MUY LIVIANO.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "classify",
+    "p": "¿CÓMO VIAJA?",
+    "o": {
+     "elementos": [
+      "🌰 ABROJO",
+      "🫐 SEMILLA DE MORA",
+      "🥥 COCO"
+     ],
+     "categorias": [
+      "CON ANIMALES",
+      "CON EL AGUA"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🌰 ABROJO": "CON ANIMALES",
+      "🫐 SEMILLA DE MORA": "CON ANIMALES",
+      "🥥 COCO": "CON EL AGUA"
+     }
+    },
+    "e": "SE PEGAN, LAS COMEN O FLOTAN.",
     "n": "aplicar"
    }
   ],
@@ -923,54 +1405,16 @@
    2,
    {
     "t": "multiple_choice",
-    "p": "¿CÓMO VIAJA UNA SEMILLA CON PINCHES?",
+    "p": "TOMI DICE QUE TODAS LAS SEMILLAS VIAJAN IGUAL. ¿TIENE RAZÓN?",
     "o": [
-     "PEGADA A LOS ANIMALES",
-     "CON EL AGUA"
+     "NO, VIAJAN DISTINTO",
+     "SÍ, TODAS IGUAL",
+     "NO, NINGUNA VIAJA"
     ],
     "r": {
-     "correcta": "PEGADA A LOS ANIMALES"
+     "correcta": "NO, VIAJAN DISTINTO"
     },
-    "e": "SE ENGANCHA EN EL PELO.",
-    "n": "analizar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "short_answer",
-    "p": "¿CON QUÉ VIAJA EL PANADERO?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "VIENTO",
-      "viento",
-      "Viento",
-      "EL VIENTO",
-      "el viento",
-      "El viento",
-      "CON EL VIENTO",
-      "con el viento",
-      "Con el viento"
-     ]
-    },
-    "e": "CON EL VIENTO.",
-    "n": "recordar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "true_false",
-    "p": "TODAS LAS SEMILLAS VIAJAN IGUAL.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "FALSO"
-    },
-    "e": "VIAJAN CON VIENTO, ANIMALES O AGUA.",
+    "e": "CON VIENTO, AGUA O ANIMALES.",
     "n": "error"
    }
   ],
@@ -978,81 +1422,109 @@
    3,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ LE SALE A UN GAJO EN AGUA?",
+    "p": "¿QUÉ ES UN GAJO?",
     "o": [
-     "RAÍCES",
-     "FRUTOS"
+     "UN PEDACITO DE TALLO",
+     "UNA SEMILLA",
+     "UN FRUTO"
     ],
     "r": {
-     "correcta": "RAÍCES"
+     "correcta": "UN PEDACITO DE TALLO"
     },
-    "e": "DESPUÉS SE PLANTA.",
-    "n": "aplicar"
+    "e": "ECHA RAÍCES EN AGUA O TIERRA.",
+    "n": "recordar"
    }
   ],
   [
    3,
    {
-    "t": "short_answer",
-    "p": "NOMBRÁ ALGO QUE NACE SIN SEMILLAS.",
-    "o": {},
+    "t": "ordering",
+    "p": "ORDENÁ LOS PASOS DEL GAJO.",
+    "o": [
+     "LO PLANTO",
+     "CORTO UN GAJO",
+     "LO PONGO EN AGUA"
+    ],
     "r": {
-     "acepta": [
-      "PAPA",
-      "papa",
-      "Papa",
-      "BATATA",
-      "batata",
-      "Batata",
-      "GAJO",
-      "gajo",
-      "Gajo",
-      "UN GAJO",
-      "un gajo",
-      "Un gajo",
-      "LA PAPA",
-      "la papa",
-      "La papa"
+     "orden": [
+      "CORTO UN GAJO",
+      "LO PONGO EN AGUA",
+      "LO PLANTO"
      ]
     },
-    "e": "POR EJEMPLO: LA PAPA.",
+    "e": "PRIMERO SE CORTA.",
     "n": "aplicar"
    }
   ],
   [
    3,
    {
-    "t": "true_false",
-    "p": "UNA PLANTA NUEVA PUEDE NACER DE UN GAJO.",
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE TODAS LAS PLANTAS NACEN DE SEMILLAS. ¿QUÉ LE DECÍS?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "QUE ALGUNAS NACEN DE GAJOS",
+     "QUE TIENE RAZÓN",
+     "QUE NACEN DE PIEDRAS"
     ],
     "r": {
-     "correcta": "VERDADERO"
+     "correcta": "QUE ALGUNAS NACEN DE GAJOS"
     },
-    "e": "SIN SEMILLAS.",
-    "n": "recordar"
+    "e": "O DE BROTES, COMO LA PAPA.",
+    "n": "error"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "¿CUÁNTA AGUA LE PONEMOS AL SEMILLERO?",
+    "o": [
+     "UN POQUITO",
+     "MUCHA",
+     "NADA"
+    ],
+    "r": {
+     "correcta": "UN POQUITO"
+    },
+    "e": "QUE QUEDE HÚMEDO.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "¿DÓNDE DEJAMOS EL SEMILLERO?",
+    "o": [
+     "EN UN LUGAR CON LUZ",
+     "EN LA HELADERA",
+     "EN UN CAJÓN"
+    ],
+    "r": {
+     "correcta": "EN UN LUGAR CON LUZ"
+    },
+    "e": "NECESITA LUZ PARA CRECER.",
+    "n": "aplicar"
    }
   ],
   [
    4,
    {
     "t": "ordering",
-    "p": "ORDENÁ LOS PASOS.",
+    "p": "ORDENÁ LO QUE PASA EN EL SEMILLERO.",
     "o": [
-     "RIEGO",
-     "HAGO UN POZITO",
-     "PONGO LAS SEMILLAS"
+     "SALEN HOJAS",
+     "SALE LA RAÍZ",
+     "EL POROTO SE HINCHA"
     ],
     "r": {
      "orden": [
-      "HAGO UN POZITO",
-      "PONGO LAS SEMILLAS",
-      "RIEGO"
+      "EL POROTO SE HINCHA",
+      "SALE LA RAÍZ",
+      "SALEN HOJAS"
      ]
     },
-    "e": "POZITO, SEMILLAS, AGUA.",
+    "e": "PRIMERO SE HINCHA Y SALE LA RAÍZ.",
     "n": "analizar"
    }
   ],
@@ -1060,33 +1532,19 @@
    4,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ HACE UN CIENTÍFICO CON SU SEMILLERO?",
+    "p": "TOMI DICE QUE HAY QUE INUNDAR EL VASO. ¿TIENE RAZÓN?",
     "o": [
-     "OBSERVA Y ANOTA",
-     "LO TIRA"
+     "NO, SOLO UN POQUITO",
+     "SÍ, CUANTO MÁS MEJOR",
+     "NO, NADA DE AGUA"
     ],
     "r": {
-     "correcta": "OBSERVA Y ANOTA"
+     "correcta": "NO, SOLO UN POQUITO"
     },
-    "e": "CADA DÍA.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "true_false",
-    "p": "HAY QUE INUNDAR EL SEMILLERO CON MUCHA AGUA.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "FALSO"
-    },
-    "e": "SOLO UN POCO.",
+    "e": "CON MUCHA AGUA SE PUDRE.",
     "n": "error"
    }
   ]
- ]
+ ],
+ "actualizar_preguntas": true
 }
