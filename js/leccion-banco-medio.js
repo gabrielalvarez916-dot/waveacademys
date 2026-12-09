@@ -2083,6 +2083,72 @@
       return { cons: 'MIRÁ LA TABLA DE TOMI. ¿QUÉ PASÓ EL <b>DÍA ' + r[0] + '</b>?', html: regT(5).replace(/<td>[^<]*<\/td><\/tr>/g, '<td>?</td></tr>'), ops: mezclar([r[2]].concat(mezclar(REGSEM.filter(function (x) { return x !== r; }).map(function (x) { return x[2]; })).slice(0, 2))), ok: r[2], ayuda: 'MIRÁ EL DIBUJO DE ESE DÍA.', bien: '¡SÍ! EL DÍA ' + r[0] + ' ' + r[2] + '.' }; });
   } };
 
+  // ============ EL CUERPO Y EL AMBIENTE (Naturales 2, misión 4): partes que ayudan, plantas de lugares secos y húmedos, ambientes ============
+  var ADAPT = [['🦆', 'PATO', '🦶', 'PATAS CON PIEL ENTRE LOS DEDOS', 'NADAR: LAS USA COMO REMOS'], ['🐦', 'HORNERO', '🥢', 'PICO FINO', 'COMER BICHITOS'], ['🐦', 'PICAFLOR', '📏', 'PICO LARGO Y FINITO', 'TOMAR EL NÉCTAR DE LAS FLORES'], ['🦅', 'CÓNDOR', '🪝', 'PICO EN GANCHO', 'DESGARRAR LA CARNE'], ['🐆', 'YAGUARETÉ', '🐾', 'GARRAS FILOSAS', 'ATRAPAR A SUS PRESAS'], ['🦙', 'GUANACO', '🧶', 'LANA GRUESA', 'ABRIGARSE DEL FRÍO']];
+  M.adaptacion = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('a', 'Animal', ADAPT.map(function (x, i) { return [i, x[1]]; }), 0), function (o) { var a = ADAPT[+(o.a || 0)] || ADAPT[0];
+      return [{ vis: '<div class="md-emo">' + a[0] + '</div><p class="md-big">' + a[1] + '</p>', txt: 'MIRAMOS EL CUERPO DEL <b>' + a[1] + '</b>.' },
+        { vis: '<div class="md-emo">' + a[0] + ' 🔍 ' + a[2] + '</div>', txt: 'TIENE <b>' + a[3] + '</b>.' },
+        { vis: '<div class="md-emo">' + a[0] + ' ' + a[2] + '</div>' + card('SIRVE PARA <b>' + a[4] + '</b>'), txt: 'LE SIRVE PARA <b>' + a[4] + '</b>. ¡SU CUERPO LO AYUDA A VIVIR DONDE VIVE!' }]; });
+  } };
+  M.adaptacion_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var i = N.rot(ADAPT.length, u), a = ADAPT[i], ops = mezclar([a[4]].concat(mezclar(ADAPT.filter(function (x, j) { return j !== i; }).map(function (x) { return x[4]; })).slice(0, 2)));
+      return { cons: 'EL ' + a[1] + ' TIENE <b>' + a[3] + '</b>. ¿PARA QUÉ LE SIRVE?', html: '<div class="md-emo">' + a[0] + ' ' + a[2] + '</div>', ops: ops, ok: a[4], ayuda: 'PENSÁ QUÉ HACE ESE ANIMAL Y DÓNDE VIVE.', bien: '¡SÍ! LE SIRVE PARA ' + a[4] + '.' }; });
+  } };
+  var PLSECA = [['🌵', 'TALLO GRUESO', 'GUARDA EL <b>AGUA</b> COMO UNA BOTELLA.'], ['📍', 'ESPINAS', 'EN VEZ DE HOJAS TIENE <b>ESPINAS</b>: ASÍ PIERDE MENOS AGUA Y NADIE LO COME.'], ['〰️', 'RAÍCES LARGAS', 'SUS <b>RAÍCES</b> BUSCAN EL AGUA EN LA TIERRA.']];
+  M.planta_seca = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🏜️</div><p class="md-big">DESIERTO</p>', txt: 'EN EL <b>DESIERTO</b> CASI NO LLUEVE. ¿CÓMO VIVE UNA PLANTA AHÍ?' }];
+      PLSECA.forEach(function (x, k) { P.push({ vis: '<div class="md-emo">🌵</div>' + card(PLSECA.slice(0, k + 1).map(function (q) { return q[0] + ' ' + q[1]; }).join(' · ')), txt: x[2] }); });
+      P.push({ vis: '<div class="md-emo">🌵</div>' + card('EL <b>CACTUS</b> AGUANTA MUCHO SIN LLUVIA'), txt: 'POR ESO EL CACTUS NECESITA <b>POCA AGUA</b>.' });
+      return P; });
+  } };
+  var AGUAPL = [['🌵', 'EL CACTUS', 'POCA AGUA'], ['🌱', 'LA SUCULENTA', 'POCA AGUA'], ['🌿', 'EL HELECHO', 'MUCHA AGUA'], ['🍃', 'EL CAMALOTE', 'MUCHA AGUA'], ['🌴', 'LA PALMERA DE LA SELVA', 'MUCHA AGUA']];
+  M.agua_planta_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var a = AGUAPL[N.rot(AGUAPL.length, u)];
+      return { cons: '¿' + a[1] + ' NECESITA MUCHA AGUA O POCA?', html: '<div class="md-emo">' + a[0] + '</div>', ops: ['MUCHA AGUA', 'POCA AGUA'], ok: a[2], ayuda: 'PENSÁ DÓNDE VIVE: ¿LLUEVE MUCHO O CASI NADA?', bien: '¡SÍ! ' + a[1] + ' NECESITA ' + a[2] + '.' }; });
+  } };
+  var PLHUM = [['🌴', 'SELVA', 'EN LA <b>SELVA</b> LLUEVE MUCHO Y HACE CALOR.', 'LAS PLANTAS TIENEN <b>HOJAS GRANDES</b> Y CRECEN MUY ALTAS PARA BUSCAR LA LUZ.'], ['🍃', 'RÍO', 'EN EL <b>RÍO</b> HAY AGUA TODO EL TIEMPO.', 'EL <b>CAMALOTE</b> TIENE HOJAS CON GLOBITOS DE AIRE Y <b>FLOTA</b>.'], ['🌿', 'BOSQUE HÚMEDO', 'EN EL <b>BOSQUE HÚMEDO</b> HAY SOMBRA Y MUCHA HUMEDAD.', 'LOS <b>HELECHOS</b> VIVEN A LA SOMBRA, EN LA TIERRA MOJADA.']];
+  M.planta_humeda = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('l', 'Lugar', PLHUM.map(function (x, i) { return [i, x[1]]; }), 0), function (o) { var l = PLHUM[+(o.l || 0)] || PLHUM[0];
+      return [{ vis: '<div class="md-emo">💧🌧️</div><p class="md-big">' + l[1] + '</p>', txt: l[2] }, { vis: '<div class="md-emo">' + l[0] + '</div>', txt: l[3] }, { vis: '<div class="md-emo">' + l[0] + '</div>' + card('PLANTA DE LUGAR <b>HÚMEDO</b>: NECESITA MUCHA AGUA'), txt: 'LAS PLANTAS DE LUGARES HÚMEDOS NECESITAN <b>MUCHA AGUA</b>.' }]; });
+  } };
+  var QPL = [['TIENE ESPINAS Y GUARDA AGUA EN SU TALLO.', 'CACTUS'], ['FLOTA EN EL RÍO CON HOJAS INFLADAS.', 'CAMALOTE'], ['VIVE A LA SOMBRA EN LA TIERRA MOJADA.', 'HELECHO'], ['VIVE EN EL DESIERTO Y CASI NO NECESITA AGUA.', 'CACTUS']];
+  M.planta_lugar_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = QPL[N.rot(QPL.length, u)];
+      return { cons: 'ESTA PLANTA ' + q[0] + ' ¿QUÉ PLANTA ES?', html: '', ops: ['🌵 CACTUS', '🍃 CAMALOTE', '🌿 HELECHO'], ok: { CACTUS: '🌵 CACTUS', CAMALOTE: '🍃 CAMALOTE', HELECHO: '🌿 HELECHO' }[q[1]], ayuda: 'PENSÁ SI VIVE EN UN LUGAR SECO O HÚMEDO.', bien: '¡SÍ! ES EL ' + q[1] + '.' }; });
+  } };
+  var CMUEVE = [['🐸', 'RANA', 'PATAS DE ATRÁS LARGAS Y FUERTES', 'SALTA'], ['🐟', 'PEZ', 'ALETAS Y COLA', 'NADA'], ['🐦', 'GOLONDRINA', 'ALAS Y PLUMAS', 'VUELA'], ['🦤', 'ÑANDÚ', 'PATAS LARGAS (SUS ALAS SON CORTITAS)', 'CORRE'], ['🐍', 'VÍBORA', 'CUERPO LARGO SIN PATAS', 'REPTA'], ['🐒', 'MONO', 'BRAZOS LARGOS Y COLA', 'TREPA']];
+  M.cuerpo_mueve = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('a', 'Animal', CMUEVE.map(function (x, i) { return [i, x[1]]; }), 0), function (o) { var a = CMUEVE[+(o.a || 0)] || CMUEVE[0];
+      return [{ vis: '<div class="md-emo">' + a[0] + '</div><p class="md-big">' + a[1] + '</p>', txt: '¿CÓMO SE MUEVE ' + (a[1] === 'RANA' || a[1] === 'GOLONDRINA' || a[1] === 'VÍBORA' ? 'LA ' : 'EL ') + a[1] + '?' },
+        { vis: '<div class="md-emo">' + a[0] + ' 🔍</div>' + card(a[2]), txt: 'MIRAMOS SU CUERPO: TIENE <b>' + a[2] + '</b>.' },
+        { vis: '<div class="md-emo">' + a[0] + ' 💨</div>' + card('<b>' + a[3] + '</b>'), txt: 'CON ESE CUERPO <b>' + a[3] + '</b>. CADA CUERPO SIRVE PARA MOVERSE DE UNA FORMA.' }]; });
+  } };
+  M.cuerpo_mueve_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var a = CMUEVE[N.rot(CMUEVE.length, u)], ops = mezclar([a[3]].concat(mezclar(['SALTA', 'NADA', 'VUELA', 'CORRE', 'REPTA', 'TREPA'].filter(function (x) { return x !== a[3]; })).slice(0, 2)));
+      return { cons: 'UN ANIMAL TIENE <b>' + a[2] + '</b>. ¿CÓMO SE MUEVE?', html: '', ops: ops, ok: a[3], ayuda: 'PENSÁ PARA QUÉ SIRVE ESA PARTE DEL CUERPO.', bien: '¡SÍ! ES ' + (a[1] === 'RANA' || a[1] === 'GOLONDRINA' || a[1] === 'VÍBORA' ? 'LA ' : 'EL ') + a[1] + ': ' + a[3] + '.' }; });
+  } };
+  var AMBA = [['🌴', 'SELVA', 'HACE <b>CALOR</b> Y LLUEVE MUCHO.', ['🦜 TUCÁN', '🐆 YAGUARETÉ', '🐒 MONO']], ['🏔️', 'MONTAÑA', 'HACE <b>FRÍO</b> Y HAY VIENTO.', ['🦅 CÓNDOR', '🦙 GUANACO', '🐁 CHINCHILLA']], ['🌊', 'MAR', 'HAY <b>AGUA SALADA</b> Y FRÍA EN EL SUR.', ['🐧 PINGÜINO', '🐋 BALLENA', '🦭 LOBO MARINO']], ['🌾', 'LLANURA', 'ES <b>PLANA</b>, CON PASTOS.', ['🦤 ÑANDÚ', '🦫 VIZCACHA', '🦉 LECHUCITA']]];
+  M.ambientes_arg = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('a', 'Ambiente', AMBA.map(function (x, i) { return [i, x[1]]; }), 0), function (o) { var a = AMBA[+(o.a || 0)] || AMBA[0];
+      return [{ vis: '<div class="md-emo">' + a[0] + '</div><p class="md-big">' + a[1] + '</p>', txt: 'UN <b>AMBIENTE</b> ES EL LUGAR DONDE VIVEN PLANTAS Y ANIMALES. ESTE ES LA <b>' + a[1] + '</b>.' },
+        { vis: '<div class="md-emo">' + a[0] + '</div>' + card(a[2]), txt: 'EN LA ' + a[1] + ' ' + a[2] },
+        { vis: '<div class="md-emo">' + a[0] + '</div>' + card(a[3].join(' · ')), txt: 'ALLÍ VIVEN ' + a[3].map(function (x) { return x.split(' ').slice(1).join(' '); }).join(', ') + '.' },
+        { vis: card('LA ARGENTINA TIENE <b>MUCHOS AMBIENTES</b>'), txt: 'CADA ANIMAL VIVE EN EL AMBIENTE QUE LE SIRVE.' }]; });
+  } };
+  M.ambientes_arg_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    elegir(el, api, function () { var a = pick(AMBA), an = pick(a[3]);
+      return { cons: '¿DÓNDE VIVE ' + an.split(' ').slice(1).join(' ') + '?', html: '<div class="md-emo">' + an.split(' ')[0] + '</div>', ops: mezclar(AMBA.map(function (x) { return x[1]; })), ok: a[1], ayuda: 'PENSÁ SI NECESITA CALOR, FRÍO, AGUA O PASTOS.', bien: '¡SÍ! VIVE EN LA ' + a[1] + '.' }; });
+  } };
+  M.comparar_amb = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var PARES = [[0, 1], [2, 3], [0, 2]];
+    escena(el, sel('c', 'Comparar', PARES.map(function (x, i) { return [i, AMBA[x[0]][1] + ' Y ' + AMBA[x[1]][1]]; }), 0), function (o) { var pr = PARES[+(o.c || 0)] || PARES[0], A = AMBA[pr[0]], B = AMBA[pr[1]], tab = function (k) { return '<table class="md-reg"><tr><th></th><th>' + A[0] + ' ' + A[1] + '</th><th>' + B[0] + ' ' + B[1] + '</th></tr>' + (k >= 1 ? '<tr><td>¿CÓMO ES?</td><td>' + A[2].replace(/<\/?b>/g, '') + '</td><td>' + B[2].replace(/<\/?b>/g, '') + '</td></tr>' : '') + (k >= 2 ? '<tr><td>ANIMALES</td><td>' + A[3].join('<br>') + '</td><td>' + B[3].join('<br>') + '</td></tr>' : '') + '</table>'; };
+      return [{ vis: tab(0), txt: 'VAMOS A <b>COMPARAR</b> DOS AMBIENTES.' }, { vis: tab(1), txt: 'PRIMERO, ¿CÓMO ES CADA LUGAR?' }, { vis: tab(2), txt: 'DESPUÉS, ¿QUÉ ANIMALES VIVEN?' }, { vis: tab(2) + card('<b>SON DISTINTOS</b> Y TIENEN ANIMALES DISTINTOS'), txt: 'CADA AMBIENTE ES DISTINTO, Y SUS ANIMALES TAMBIÉN.' }]; });
+  } };
+  M.comparar_amb_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var a = AMBA[N.rot(AMBA.length, u)];
+      return { cons: '¿EN QUÉ AMBIENTE ' + a[2].replace(/<\/?b>/g, '').replace('.', '?'), html: '<div class="md-emo">❓</div>', ops: mezclar(AMBA.map(function (x) { return x[0] + ' ' + x[1]; })), ok: a[0] + ' ' + a[1], ayuda: 'SELVA: CALOR Y LLUVIA. MONTAÑA: FRÍO. MAR: AGUA SALADA. LLANURA: PLANA.', bien: '¡SÍ! EN LA ' + a[1] + '.' }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);

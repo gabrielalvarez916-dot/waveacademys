@@ -312,6 +312,10 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Naturales | `viaje_semilla` / `viaje_semilla_x` | Cómo viajan las semillas: viento, animales, pájaros, agua. Práctica: cómo viaja cada una. |
 | Naturales | `gajo` / `gajo_x` · `brote_papa` / `sin_semilla_x` | Plantas nuevas sin semillas: gajo y brotes de papa. Práctica: ordenar los pasos del gajo; ¿de semilla, gajo o brote? |
 | Naturales | `semillero` / `semillero_x` · `registro_semillero` / `registro_semillero_x` | Armar un semillero y anotar en una tabla lo que pasa cada día. Práctica: cuidados del semillero; qué pasó tal día. |
+| Naturales | `adaptacion` / `adaptacion_x` | Partes del cuerpo que ayudan (patas del pato, picos, garras, lana). Práctica: para qué le sirve. |
+| Naturales | `planta_seca` / `agua_planta_x` · `planta_humeda` / `planta_lugar_x` | Plantas de lugares secos (cactus) y húmedos (selva, camalote, helecho). Práctica: ¿mucha o poca agua? y ¿qué planta es? |
+| Naturales | `cuerpo_mueve` / `cuerpo_mueve_x` | La forma del cuerpo y cómo se mueve (salta, nada, vuela, corre, repta, trepa). Práctica: cómo se mueve según su cuerpo. |
+| Naturales | `ambientes_arg` / `ambientes_arg_x` · `comparar_amb` / `comparar_amb_x` | Ambientes de la Argentina (selva, montaña, mar, llanura) y comparación en tabla. Práctica: dónde vive y en qué ambiente pasa algo. |
 | Sociales | `tiempo` (agregado) | con `modo: dia` y `may: true`, todo en mayúscula |
 | Sociales | `plano` / `plano_x` | plano del barrio, puntos cardinales y recorridos |
 | Sociales | `campo_ciudad` / `campo_ciudad_x` | — |
