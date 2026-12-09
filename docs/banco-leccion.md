@@ -301,6 +301,12 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Naturales | `plato_variado` / `plato_variado_x` | Plato con alimentos de varios grupos o no. Práctica: ¿es variado? |
 | Naturales | `vacunas` / `vacunas_x` | Centro de salud, vacuna que defiende al cuerpo y libreta. Práctica: preguntas sobre las vacunas. |
 | Naturales | `habitos_x` | ¿Este hábito cuida la salud? Solo ejercicio. |
+| Naturales | `nace_huevo` / `nace_panza` · `como_nace_x` / `cual_nace_x` | Cómo nacen: de huevo (gallina, tortuga, pato) o de la panza (perra, vaca, gata), paso a paso. Práctica: ¿de huevo o de la panza? y ¿cuál nace así? |
+| Naturales | `cria_padre` / `cria_padre_x` | La cría al lado de su mamá: se parecen. Práctica: quién es la mamá. |
+| Naturales | `cuidan_crias` / `cuidan_crias_x` | Cómo cuidan a sus crías la vaca, la gallina, el hornero y la perra. Práctica: preguntas sobre el cuidado. |
+| Naturales | `crias_solas` / `crias_solas_x` | Crías que se arreglan solas (tortuga marina, pez, rana). Práctica: ¿lo cuidan o se arregla solo? |
+| Naturales | `grupos_anim` / `grupos_anim_x` | Animales en grupo y el nombre del grupo (colmena, hormiguero, cardumen, rebaño, bandada). Práctica: cómo se llama el grupo. |
+| Naturales | `para_que_grupo` / `ventaja_grupo_x` | Para qué sirve vivir en grupo: defenderse, comida, crías, abrigo. Práctica: para qué les sirve en cada caso. |
 | Sociales | `tiempo` (agregado) | con `modo: dia` y `may: true`, todo en mayúscula |
 | Sociales | `plano` / `plano_x` | plano del barrio, puntos cardinales y recorridos |
 | Sociales | `campo_ciudad` / `campo_ciudad_x` | — |

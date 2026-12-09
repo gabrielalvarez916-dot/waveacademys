@@ -129,51 +129,112 @@
     }
    ],
    "carpeta": [
-    "¿Cómo nace la GALLINA: de huevo o de la panza?",
-    "¿Cómo nace la OVEJA?",
-    "Tomi dice que la tortuga nace de la panza. ¿Tiene razón?"
+    "¿CÓMO NACE LA GALLINA: DE HUEVO O DE LA PANZA?",
+    "¿CÓMO NACE LA OVEJA?",
+    "ELEGÍ UN ANIMAL, AVERIGUÁ CÓMO NACE Y DIBUJALO.",
+    "TOMI DICE QUE LA TORTUGA NACE DE LA PANZA. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
     [
      "DE HUEVO",
-     "de huevo",
-     "De huevo",
-     "HUEVO",
-     "huevo",
-     "Huevo",
-     "DE UN HUEVO",
-     "de un huevo",
-     "De un huevo"
+     "HUEVO"
     ],
     [
      "DE LA PANZA",
-     "de la panza",
-     "De la panza",
-     "PANZA",
-     "panza",
-     "Panza",
-     "DE LA PANZA DE LA MAMÁ",
-     "de la panza de la mamá",
-     "De la panza de la mamá"
+     "PANZA"
     ],
     [
-     "NO",
-     "no",
-     "No"
+     "MI DIBUJO"
+    ],
+    [
+     "NO"
     ]
    ],
    "soluciones": {
     "incompleto": "PANZA.",
     "solo": "Cómo nace tu animal.",
     "carpeta": [
-     "De huevo.",
-     "De la panza.",
-     "No: nace de un huevo."
+     "DE HUEVO.",
+     "DE LA PANZA DE SU MAMÁ.",
+     "POR EJEMPLO: EL PATO NACE DE HUEVO.",
+     "NO. LA TORTUGA NACE DE HUEVO."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "NACEN DE HUEVO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "ALGUNOS ANIMALES NACEN DE HUEVO: LA CRÍA CRECE ADENTRO DEL HUEVO Y DESPUÉS ROMPE LA CÁSCARA Y SALE."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA MAMÁ PONE LOS HUEVOS.",
+         "LA CRÍA CRECE ADENTRO.",
+         "ASÍ NACEN EL PATO, LA TORTUGA Y LA VÍBORA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "nace_huevo",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "como_nace_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "NACEN DE LA PANZA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "OTROS ANIMALES CRECEN ADENTRO DE LA PANZA DE SU MAMÁ Y, CUANDO ESTÁN LISTOS, NACEN."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "ASÍ NACEN EL PERRO, LA VACA Y EL CABALLO.",
+         "LAS PERSONAS TAMBIÉN.",
+         "AL NACER TOMAN LECHE DE SU MAMÁ."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "nace_panza",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "cual_nace_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "DE HUEVO",
+      "definicion": "LA CRÍA CRECE ADENTRO DE UN HUEVO Y DESPUÉS SALE.",
+      "ejemplo": "EL PATITO 🐤 NACE DE HUEVO."
+     },
+     {
+      "concepto": "DE LA PANZA",
+      "definicion": "LA CRÍA CRECE ADENTRO DE LA MAMÁ Y DESPUÉS NACE.",
+      "ejemplo": "EL TERNERO 🐮 NACE DE LA PANZA."
+     },
+     {
+      "concepto": "LECHE",
+      "definicion": "LAS CRÍAS QUE NACEN DE LA PANZA TOMAN LECHE DE SU MAMÁ.",
+      "ejemplo": "EL CACHORRO 🐶 TOMA LECHE."
+     }
     ]
    }
   },
@@ -295,48 +356,116 @@
     }
    ],
    "carpeta": [
-    "Crías: GATITO, ORUGA, POLLITO. ¿Cuál NO se parece a su mamá?",
-    "¿En qué se convierte la oruga?",
-    "Tomi dice que el renacuajo es un pez. ¿Tiene razón?"
+    "CRÍAS: GATITO, ORUGA, POLLITO. ¿CUÁL NO SE PARECE A SU MAMÁ?",
+    "¿EN QUÉ SE CONVIERTE LA ORUGA?",
+    "DIBUJÁ UN ANIMAL Y SU CRÍA. ¿SE PARECEN?",
+    "TOMI DICE QUE EL RENACUAJO ES UN PEZ. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
     "analizar",
-    "recordar",
     "error"
    ],
    "respuestas_carpeta": [
     [
      "ORUGA",
-     "oruga",
-     "Oruga",
-     "LA ORUGA",
-     "la oruga",
-     "La oruga"
+     "LA ORUGA"
     ],
     [
      "MARIPOSA",
-     "mariposa",
-     "Mariposa",
-     "EN MARIPOSA",
-     "en mariposa",
-     "En mariposa",
-     "EN UNA MARIPOSA",
-     "en una mariposa",
-     "En una mariposa"
+     "EN MARIPOSA"
     ],
     [
-     "NO",
-     "no",
-     "No"
+     "MI DIBUJO"
+    ],
+    [
+     "NO"
     ]
    ],
    "soluciones": {
     "incompleto": "MARIPOSA.",
     "solo": "Tu dibujo.",
     "carpeta": [
-     "ORUGA.",
-     "En mariposa.",
-     "No: es la cría de la rana."
+     "LA ORUGA.",
+     "EN MARIPOSA.",
+     "POR EJEMPLO: LA VACA Y EL TERNERO SE PARECEN.",
+     "NO. ES LA CRÍA DE LA RANA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "CRÍAS QUE SE PARECEN",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "MUCHAS CRÍAS SE PARECEN A SUS PADRES DESDE QUE NACEN: TIENEN LA MISMA FORMA, PERO SON MÁS CHICAS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL CORDERO SE PARECE A LA OVEJA.",
+         "EL GATITO SE PARECE A LA GATA.",
+         "CON EL TIEMPO CRECEN."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "cria_padre",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "cria_padre_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "CRÍAS QUE CAMBIAN",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "OTRAS CRÍAS NO SE PARECEN A SUS PADRES AL NACER: VAN CAMBIANDO MUCHO HASTA SER ADULTAS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL RENACUAJO TIENE COLA Y VIVE EN EL AGUA.",
+         "LE SALEN PATAS Y SE CONVIERTE EN RANA.",
+         "LA ORUGA SE CONVIERTE EN MARIPOSA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "crecer",
+       "p": {
+        "ser": "rana"
+       }
+      },
+      "ejercicio": {
+       "motor": "crecer_x",
+       "p": {
+        "ser": "mariposa"
+       }
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "SE PARECEN",
+      "definicion": "MUCHAS CRÍAS TIENEN LA MISMA FORMA QUE SUS PADRES.",
+      "ejemplo": "EL POTRILLO 🐴 Y LA YEGUA 🐎."
+     },
+     {
+      "concepto": "CAMBIAN",
+      "definicion": "ALGUNAS CRÍAS CAMBIAN MUCHO HASTA SER ADULTAS.",
+      "ejemplo": "EL RENACUAJO SE CONVIERTE EN RANA 🐸."
+     },
+     {
+      "concepto": "ORUGA",
+      "definicion": "LA ORUGA SE TRANSFORMA Y SE CONVIERTE EN MARIPOSA.",
+      "ejemplo": "LA ORUGA 🐛 COME HOJAS Y DESPUÉS ES MARIPOSA 🦋."
+     }
     ]
    }
   },
@@ -462,45 +591,112 @@
     }
    ],
    "carpeta": [
-    "¿Qué hace la vaca por su cría?",
-    "Mamás: GATA, TORTUGA, PERRA. ¿Cuál pone los huevos, se va y no cuida a sus crías?",
-    "Tomi dice que todas las crías tienen quien las cuide. ¿Tiene razón?"
+    "¿QUÉ HACE LA VACA POR SU CRÍA?",
+    "MAMÁS: GATA, TORTUGA, PERRA. ¿CUÁL PONE LOS HUEVOS Y SE VA?",
+    "MIRÁ UNA MASCOTA O UN PÁJARO CON CRÍAS. ¿CÓMO LAS CUIDA?",
+    "TOMI DICE QUE TODAS LAS CRÍAS TIENEN QUIEN LAS CUIDE. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
     [
-     "DA LECHE",
-     "da leche",
-     "Da leche",
      "LE DA LECHE",
-     "le da leche",
-     "Le da leche"
+     "DA LECHE"
     ],
     [
      "TORTUGA",
-     "tortuga",
-     "Tortuga",
-     "LA TORTUGA",
-     "la tortuga",
-     "La tortuga"
+     "LA TORTUGA"
     ],
     [
-     "NO",
-     "no",
-     "No"
+     "MI OBSERVACIÓN"
+    ],
+    [
+     "NO"
     ]
    ],
    "soluciones": {
     "incompleto": "ABRIGA.",
     "solo": "Lo que observaste.",
     "carpeta": [
-     "Le da leche.",
-     "TORTUGA.",
-     "No: la tortuga no cuida."
+     "LE DA LECHE.",
+     "LA TORTUGA.",
+     "POR EJEMPLO: LES TRAE COMIDA Y LAS ABRIGA.",
+     "NO. LAS TORTUGUITAS SE ARREGLAN SOLAS."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "QUIÉN CUIDA A LAS CRÍAS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "MUCHAS CRÍAS NECESITAN QUE SUS PADRES LAS ALIMENTEN, LAS ABRIGUEN Y LAS DEFIENDAN."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA PERRA LES DA LECHE A SUS CACHORROS.",
+         "LA GALLINA ABRIGA A LOS POLLITOS CON SUS ALAS.",
+         "LOS HORNEROS LLEVAN COMIDA AL NIDO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "cuidan_crias",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "cuidan_crias_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "CRÍAS QUE SE ARREGLAN SOLAS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "ALGUNAS MAMÁS PONEN LOS HUEVOS Y SE VAN: SUS CRÍAS SE ARREGLAN SOLAS DESDE QUE NACEN."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA TORTUGA MARINA DEJA LOS HUEVOS EN LA ARENA.",
+         "LAS TORTUGUITAS VAN SOLAS AL MAR.",
+         "MUCHOS PECES TAMPOCO CUIDAN A SUS CRÍAS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "crias_solas",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "crias_solas_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "CUIDAR",
+      "definicion": "ES ALIMENTAR, ABRIGAR Y DEFENDER A LAS CRÍAS.",
+      "ejemplo": "LA VACA 🐄 LE DA LECHE AL TERNERO."
+     },
+     {
+      "concepto": "PAPÁ Y MAMÁ",
+      "definicion": "EN ALGUNOS ANIMALES CUIDAN LOS DOS PADRES.",
+      "ejemplo": "LOS HORNEROS 🐦 LLEVAN COMIDA AL NIDO."
+     },
+     {
+      "concepto": "SOLAS",
+      "definicion": "ALGUNAS CRÍAS SE ARREGLAN SOLAS DESDE QUE NACEN.",
+      "ejemplo": "LAS TORTUGUITAS 🐢 VAN SOLAS AL MAR."
+     }
     ]
    }
   },
@@ -622,45 +818,112 @@
     }
    ],
    "carpeta": [
-    "¿Qué animales viven en una COLMENA?",
-    "¿Qué animales andan en CARDUMEN?",
-    "Tomi dice que vivir en grupo no sirve para nada. ¿Tiene razón?"
+    "¿QUÉ ANIMALES VIVEN EN UNA COLMENA?",
+    "¿QUÉ ANIMALES ANDAN EN CARDUMEN?",
+    "MIRÁ UN HORMIGUERO CON UN ADULTO. ¿QUÉ HACEN LAS HORMIGAS?",
+    "TOMI DICE QUE VIVIR EN GRUPO NO SIRVE PARA NADA. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
     [
      "ABEJAS",
-     "abejas",
-     "Abejas",
-     "LAS ABEJAS",
-     "las abejas",
-     "Las abejas"
+     "LAS ABEJAS"
     ],
     [
      "PECES",
-     "peces",
-     "Peces",
-     "LOS PECES",
-     "los peces",
-     "Los peces"
+     "LOS PECES"
     ],
     [
-     "NO",
-     "no",
-     "No"
+     "MI OBSERVACIÓN"
+    ],
+    [
+     "NO"
     ]
    ],
    "soluciones": {
     "incompleto": "REBAÑO.",
     "solo": "Lo que hacen las hormigas.",
     "carpeta": [
-     "Las abejas.",
-     "Los peces.",
-     "No: se cuidan y buscan comida juntos."
+     "LAS ABEJAS.",
+     "LOS PECES.",
+     "LLEVAN COMIDA ENTRE TODAS.",
+     "NO. SIRVE PARA DEFENDERSE Y BUSCAR COMIDA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "ANIMALES EN GRUPO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "ALGUNOS ANIMALES VIVEN O ANDAN JUNTOS, Y CADA GRUPO TIENE SU NOMBRE."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LAS ABEJAS VIVEN EN UNA COLMENA.",
+         "LOS PECES NADAN EN CARDUMEN.",
+         "LAS OVEJAS ANDAN EN REBAÑO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "grupos_anim",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "grupos_anim_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "PARA QUÉ SIRVE EL GRUPO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "VIVIR EN GRUPO LES SIRVE A LOS ANIMALES PARA AYUDARSE: SE DEFIENDEN, BUSCAN COMIDA Y CUIDAN A LAS CRÍAS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LAS HORMIGAS LLEVAN COMIDA ENTRE TODAS.",
+         "LOS PINGÜINOS SE JUNTAN PARA ABRIGARSE.",
+         "JUNTOS PUEDEN MÁS QUE SOLOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "para_que_grupo",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "ventaja_grupo_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "GRUPO",
+      "definicion": "ALGUNOS ANIMALES VIVEN O ANDAN JUNTOS SIEMPRE.",
+      "ejemplo": "LAS HORMIGAS 🐜 EN EL HORMIGUERO."
+     },
+     {
+      "concepto": "NOMBRES",
+      "definicion": "CADA GRUPO DE ANIMALES TIENE SU PROPIO NOMBRE.",
+      "ejemplo": "BANDADA DE PÁJAROS 🐦, REBAÑO DE OVEJAS 🐑."
+     },
+     {
+      "concepto": "PARA QUÉ",
+      "definicion": "EN GRUPO SE DEFIENDEN, BUSCAN COMIDA Y SE ABRIGAN.",
+      "ejemplo": "LOS PINGÜINOS 🐧 SE APRIETAN CUANDO HACE FRÍO."
+     }
     ]
    }
   }
@@ -668,201 +931,402 @@
  "act": {
   "1": [
    {
-    "t": "matching",
-    "p": "UNÍ CADA ANIMAL CON CÓMO NACE.",
+    "t": "classify",
+    "p": "[[esquema]] ¿CÓMO NACE?",
     "o": {
-     "izquierda": [
-      "GALLINA",
-      "PERRO",
-      "TORTUGA"
+     "elementos": [
+      "🐔 GALLINA",
+      "🐢 TORTUGA",
+      "🐍 VÍBORA",
+      "🐶 PERRO",
+      "🐄 VACA",
+      "🐑 OVEJA"
      ],
-     "derecha": [
+     "categorias": [
       "DE HUEVO",
-      "DE LA PANZA",
-      "DE UN HUEVITO"
+      "DE LA PANZA"
      ]
     },
     "r": {
-     "pares": {
-      "GALLINA": "DE HUEVO",
-      "PERRO": "DE LA PANZA",
-      "TORTUGA": "DE UN HUEVITO"
+     "categorias": {
+      "🐔 GALLINA": "DE HUEVO",
+      "🐢 TORTUGA": "DE HUEVO",
+      "🐍 VÍBORA": "DE HUEVO",
+      "🐶 PERRO": "DE LA PANZA",
+      "🐄 VACA": "DE LA PANZA",
+      "🐑 OVEJA": "DE LA PANZA"
      }
     },
-    "e": "HUEVO O PANZA.",
-    "n": "analizar"
+    "e": "LA MAMÁ PONE HUEVOS O LA CRÍA CRECE ADENTRO.",
+    "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ ANIMAL NACE DE UN HUEVO?",
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ CÓMO NACE UN POLLITO.",
     "o": [
-     "EL PATO",
-     "EL GATO",
-     "LA VACA"
+     "ROMPE LA CÁSCARA Y SALE.",
+     "LA GALLINA PONE UN HUEVO.",
+     "EL POLLITO CRECE ADENTRO."
     ],
     "r": {
-     "correcta": "EL PATO"
+     "orden": [
+      "LA GALLINA PONE UN HUEVO.",
+      "EL POLLITO CRECE ADENTRO.",
+      "ROMPE LA CÁSCARA Y SALE."
+     ]
     },
-    "e": "LOS PATOS NACEN DE HUEVOS.",
+    "e": "PRIMERO EL HUEVO.",
     "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] EL GATITO NACE DE LA ___ DE SU MAMÁ.",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "PANZA"
+      ]
+     ]
+    },
+    "e": "CRECE ADENTRO DE LA MAMÁ.",
+    "n": "recordar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI ESCRIBIÓ CÓMO NACEN. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EL PATO NACE DE HUEVO",
+      "LA TORTUGA NACE DE LA PANZA",
+      "LA VACA NACE DE LA PANZA"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "LA TORTUGA NACE DE HUEVO.",
+    "n": "error"
    }
   ],
   "2": [
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ CRÍA CAMBIA MUCHO AL CRECER?",
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA CRÍA CON SU MAMÁ.",
+    "o": {
+     "izquierda": [
+      "🐴 POTRILLO",
+      "🐮 TERNERO",
+      "🐑 CORDERO"
+     ],
+     "derecha": [
+      "🐎 YEGUA",
+      "🐄 VACA",
+      "🐑 OVEJA"
+     ]
+    },
+    "r": {
+     "pares": {
+      "🐴 POTRILLO": "🐎 YEGUA",
+      "🐮 TERNERO": "🐄 VACA",
+      "🐑 CORDERO": "🐑 OVEJA"
+     }
+    },
+    "e": "LA CRÍA SE PARECE A SU MAMÁ.",
+    "n": "aplicar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ CÓMO CAMBIA LA RANA.",
     "o": [
-     "EL RENACUAJO",
-     "EL PERRITO"
+     "🐸 RANA",
+     "🫧 HUEVOS",
+     "🦎 LE SALEN PATAS",
+     "🐟 RENACUAJO"
     ],
     "r": {
-     "correcta": "EL RENACUAJO"
+     "orden": [
+      "🫧 HUEVOS",
+      "🐟 RENACUAJO",
+      "🦎 LE SALEN PATAS",
+      "🐸 RANA"
+     ]
     },
-    "e": "SE CONVIERTE EN RANA.",
+    "e": "VA CAMBIANDO HASTA SER RANA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿QUÉ CRÍA NO SE PARECE A SU MAMÁ AL NACER?",
+    "o": [
+     "🐛 LA ORUGA",
+     "🐱 EL GATITO"
+    ],
+    "r": {
+     "correcta": "🐛 LA ORUGA"
+    },
+    "e": "SE CONVIERTE EN MARIPOSA.",
     "n": "analizar"
    },
    {
-    "t": "short_answer",
-    "p": "LA ORUGA SE CONVIERTE EN…",
-    "o": {},
+    "t": "tap_text",
+    "p": "[[error]] TOMI HABLÓ DE LAS CRÍAS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EL CORDERO SE PARECE A LA OVEJA",
+      "EL RENACUAJO ES UN PEZ",
+      "LA ORUGA SE HACE MARIPOSA"
+     ],
+     "modo": "lineas"
+    },
     "r": {
-     "acepta": [
-      "MARIPOSA",
-      "mariposa",
-      "Mariposa",
-      "UNA MARIPOSA",
-      "una mariposa",
-      "Una mariposa"
+     "tocar": [
+      1
      ]
     },
-    "e": "MARIPOSA.",
-    "n": "recordar"
+    "e": "EL RENACUAJO ES LA CRÍA DE LA RANA.",
+    "n": "error"
    }
   ],
   "3": [
    {
-    "t": "true_false",
-    "p": "LA TORTUGA CUIDA A SUS CRÍAS.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "FALSO"
+    "t": "matching",
+    "p": "[[causas]] UNÍ CADA ANIMAL CON CÓMO CUIDA A SU CRÍA.",
+    "o": {
+     "izquierda": [
+      "🐄 VACA",
+      "🐔 GALLINA",
+      "🐦 HORNERO"
+     ],
+     "derecha": [
+      "LE DA LECHE",
+      "LA ABRIGA CON LAS ALAS",
+      "LE LLEVA COMIDA AL NIDO"
+     ]
     },
-    "e": "DEJA LOS HUEVOS Y SE VA.",
+    "r": {
+     "pares": {
+      "🐄 VACA": "LE DA LECHE",
+      "🐔 GALLINA": "LA ABRIGA CON LAS ALAS",
+      "🐦 HORNERO": "LE LLEVA COMIDA AL NIDO"
+     }
+    },
+    "e": "CADA UNO CUIDA A SU MANERA.",
     "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ HACE LA VACA POR SU TERNERO?",
-    "o": [
-     "LE DA LECHE",
-     "LO DEJA SOLO"
-    ],
-    "r": {
-     "correcta": "LE DA LECHE"
+    "t": "classify",
+    "p": "[[esquema]] ¿LO CUIDAN O SE ARREGLA SOLO?",
+    "o": {
+     "elementos": [
+      "🐮 TERNERO",
+      "🐥 POLLITO",
+      "🐶 CACHORRO",
+      "🐢 TORTUGUITA",
+      "🐟 PECECITO"
+     ],
+     "categorias": [
+      "LO CUIDAN",
+      "SE ARREGLA SOLO"
+     ]
     },
-    "e": "LO ALIMENTA.",
+    "r": {
+     "categorias": {
+      "🐮 TERNERO": "LO CUIDAN",
+      "🐥 POLLITO": "LO CUIDAN",
+      "🐶 CACHORRO": "LO CUIDAN",
+      "🐢 TORTUGUITA": "SE ARREGLA SOLO",
+      "🐟 PECECITO": "SE ARREGLA SOLO"
+     }
+    },
+    "e": "ALGUNAS MAMÁS PONEN LOS HUEVOS Y SE VAN.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] LA GALLINA ___ A SUS POLLITOS CON SUS ALAS.",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "ABRIGA"
+      ]
+     ]
+    },
+    "e": "LOS PROTEGE DEL FRÍO.",
     "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI HABLÓ DEL CUIDADO. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "LA VACA LE DA LECHE AL TERNERO",
+      "TODAS LAS CRÍAS TIENEN QUIEN LAS CUIDE",
+      "LAS TORTUGUITAS VAN SOLAS AL MAR"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "ALGUNAS CRÍAS SE ARREGLAN SOLAS.",
+    "n": "error"
    }
   ],
   "4": [
    {
     "t": "matching",
-    "p": "UNÍ CADA ANIMAL CON SU GRUPO.",
+    "p": "[[memorama]] UNÍ CADA ANIMAL CON SU GRUPO.",
     "o": {
      "izquierda": [
-      "ABEJAS",
-      "OVEJAS",
-      "PECES"
+      "🐝 ABEJAS",
+      "🐟 PECES",
+      "🐑 OVEJAS"
      ],
      "derecha": [
       "COLMENA",
-      "REBAÑO",
-      "CARDUMEN"
+      "CARDUMEN",
+      "REBAÑO"
      ]
     },
     "r": {
      "pares": {
-      "ABEJAS": "COLMENA",
-      "OVEJAS": "REBAÑO",
-      "PECES": "CARDUMEN"
+      "🐝 ABEJAS": "COLMENA",
+      "🐟 PECES": "CARDUMEN",
+      "🐑 OVEJAS": "REBAÑO"
      }
     },
-    "e": "CADA GRUPO TIENE NOMBRE.",
-    "n": "analizar"
+    "e": "CADA GRUPO TIENE SU NOMBRE.",
+    "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "¿PARA QUÉ VIVEN EN GRUPO?",
+    "p": "[[comparar]] ¿POR QUÉ LOS PINGÜINOS SE JUNTAN CUANDO HACE FRÍO?",
     "o": [
-     "PARA CUIDARSE Y COMER",
+     "PARA ABRIGARSE",
      "PARA PELEAR"
     ],
     "r": {
-     "correcta": "PARA CUIDARSE Y COMER"
+     "correcta": "PARA ABRIGARSE"
     },
-    "e": "SE AYUDAN.",
+    "e": "JUNTOS TIENEN MÁS CALOR.",
+    "n": "analizar"
+   },
+   {
+    "t": "multi_select",
+    "p": "TOCÁ PARA QUÉ LES SIRVE A LOS ANIMALES VIVIR EN GRUPO.",
+    "o": [
+     "PARA DEFENDERSE",
+     "PARA BUSCAR COMIDA",
+     "PARA CUIDAR A LAS CRÍAS",
+     "PARA NO COMER"
+    ],
+    "r": {
+     "correctas": [
+      "PARA DEFENDERSE",
+      "PARA BUSCAR COMIDA",
+      "PARA CUIDAR A LAS CRÍAS"
+     ]
+    },
+    "e": "EN GRUPO SE AYUDAN.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "LAS OVEJAS ANDAN EN UN ___ Y LAS ABEJAS VIVEN EN UNA ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "REBAÑO"
+      ],
+      [
+       "COLMENA"
+      ]
+     ]
+    },
+    "e": "NOMBRES DE GRUPOS.",
     "n": "recordar"
    }
   ],
   "5": [
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. EL POLLITO NACE DE…",
+    "p": "[[escape]] ¿CÓMO NACE EL CABALLO?",
     "o": [
-     "UN HUEVO",
-     "LA PANZA"
+     "DE LA PANZA",
+     "DE HUEVO",
+     "DE UNA SEMILLA"
     ],
     "r": {
-     "correcta": "UN HUEVO"
+     "correcta": "DE LA PANZA"
     },
-    "e": "LA GALLINA PONE HUEVOS.",
-    "tiempo": 30,
+    "e": "EL POTRILLO CRECE ADENTRO DE LA YEGUA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:0,1,v,5;4,0,v,4;0,6,v,5;4,0,h,7]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) DE AHÍ NACE EL POLLITO ___ 2) HIJO DE UN ANIMAL ___ 3) SE CONVIERTE EN MARIPOSA ___ 4) CASA DE LAS ABEJAS ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "HUEVO",
+       "huevo"
+      ],
+      [
+       "CRIA",
+       "cria"
+      ],
+      [
+       "ORUGA",
+       "oruga"
+      ],
+      [
+       "COLMENA",
+       "colmena"
+      ]
+     ]
+    },
+    "e": "HUEVO, CRIA, ORUGA Y COLMENA.",
     "n": "recordar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. LA CRÍA DEL CABALLO ES…",
-    "o": [
-     "EL POTRILLO",
-     "EL TERNERO"
-    ],
+    "t": "short_answer",
+    "p": "[[armar:RANA:🐸]] EL RENACUAJO SE CONVIERTE EN… ARMÁ LA PALABRA.",
+    "o": {},
     "r": {
-     "correcta": "EL POTRILLO"
+     "acepta": [
+      "RANA",
+      "rana",
+      "Rana",
+      "UNA RANA",
+      "una rana",
+      "Una rana"
+     ]
     },
-    "e": "POTRILLO.",
-    "tiempo": 30,
-    "n": "recordar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. EL RENACUAJO SE CONVIERTE EN…",
-    "o": [
-     "RANA",
-     "PEZ"
-    ],
-    "r": {
-     "correcta": "RANA"
-    },
-    "e": "CAMBIA MUCHO.",
-    "tiempo": 30,
+    "e": "EL RENACUAJO ES LA CRÍA DE LA RANA.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. LAS ABEJAS VIVEN EN…",
+    "p": "¿QUÉ CRÍA SE ARREGLA SOLA DESDE QUE NACE?",
     "o": [
-     "COLMENA",
-     "NIDO"
+     "🐢 LA TORTUGUITA",
+     "🐮 EL TERNERO",
+     "🐶 EL CACHORRO"
     ],
     "r": {
-     "correcta": "COLMENA"
+     "correcta": "🐢 LA TORTUGUITA"
     },
-    "e": "TODAS JUNTAS.",
-    "tiempo": 30,
-    "n": "recordar"
+    "e": "SU MAMÁ DEJA LOS HUEVOS Y SE VA.",
+    "n": "aplicar"
    }
   ]
  },
@@ -871,229 +1335,221 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "¿CÓMO NACE EL GATO?",
+    "p": "¿CÓMO NACE EL POLLITO?",
     "o": [
-     "DE LA PANZA DE LA MAMÁ",
-     "DE UN HUEVO"
+     "DE HUEVO",
+     "DE LA PANZA",
+     "DE UNA SEMILLA"
     ],
     "r": {
-     "correcta": "DE LA PANZA DE LA MAMÁ"
+     "correcta": "DE HUEVO"
     },
-    "e": "CRECE ADENTRO DE LA MAMÁ.",
+    "e": "LA GALLINA PONE EL HUEVO.",
     "n": "aplicar"
    }
   ],
   [
    1,
    {
-    "t": "true_false",
-    "p": "LAS AVES NACEN DE HUEVOS.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "VERDADERO"
-    },
-    "e": "COMO EL POLLITO.",
-    "n": "recordar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "short_answer",
-    "p": "ESCRIBÍ UN ANIMAL QUE NACE DE UN HUEVO.",
-    "o": {},
-    "r": {
-     "acepta": [
-      "GALLINA",
-      "gallina",
-      "Gallina",
-      "POLLITO",
-      "pollito",
-      "Pollito",
-      "PATO",
-      "pato",
-      "Pato",
-      "TORTUGA",
-      "tortuga",
-      "Tortuga",
-      "PEZ",
-      "pez",
-      "Pez",
-      "HORNERO",
-      "hornero",
-      "Hornero",
-      "PÁJARO",
-      "pájaro",
-      "Pájaro",
-      "pajaro",
-      "pajaro",
-      "Pajaro",
-      "COCODRILO",
-      "cocodrilo",
-      "Cocodrilo",
-      "SERPIENTE",
-      "serpiente",
-      "Serpiente",
-      "RANA",
-      "rana",
-      "Rana"
-     ]
-    },
-    "e": "POR EJEMPLO: PATO.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "¿QUÉ CRÍA SE PARECE A SUS PADRES?",
-    "o": [
-     "EL PERRITO",
-     "LA ORUGA",
-     "EL RENACUAJO"
-    ],
-    "r": {
-     "correcta": "EL PERRITO"
-    },
-    "e": "ES COMO UN PERRO CHIQUITO.",
-    "n": "analizar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "true_false",
-    "p": "EL RENACUAJO ES UN PEZ.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "FALSO"
-    },
-    "e": "ES LA CRÍA DE LA RANA.",
-    "n": "error"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "short_answer",
-    "p": "¿CÓMO SE LLAMA LA CRÍA DE LA VACA?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "TERNERO",
-      "ternero",
-      "Ternero",
-      "EL TERNERO",
-      "el ternero",
-      "El ternero",
-      "TERNERITO",
-      "ternerito",
-      "Ternerito"
-     ]
-    },
-    "e": "TERNERO.",
-    "n": "recordar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "¿QUÉ HACE LA GALLINA CON SUS POLLITOS?",
-    "o": [
-     "LOS ABRIGA",
-     "SE VA"
-    ],
-    "r": {
-     "correcta": "LOS ABRIGA"
-    },
-    "e": "LES DA CALOR.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "true_false",
-    "p": "TODAS LAS CRÍAS TIENEN QUIEN LAS CUIDE.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "FALSO"
-    },
-    "e": "LAS TORTUGUITAS SE ARREGLAN SOLAS.",
-    "n": "error"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "short_answer",
-    "p": "¿QUIÉN LLEVA COMIDA AL NIDO DEL HORNERO?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "PAPÁ Y MAMÁ",
-      "papá y mamá",
-      "Papá y mamá",
-      "papa y mama",
-      "papa y mama",
-      "Papa y mama",
-      "LOS PADRES",
-      "los padres",
-      "Los padres",
-      "EL PAPÁ Y LA MAMÁ",
-      "el papá y la mamá",
-      "El papá y la mamá",
-      "la mamá y el papá",
-      "la mamá y el papá",
-      "La mamá y el papá",
-      "MAMÁ Y PAPÁ",
-      "mamá y papá",
-      "Mamá y papá",
-      "mama y papa",
-      "mama y papa",
-      "Mama y papa"
-     ]
-    },
-    "e": "PAPÁ Y MAMÁ.",
-    "n": "recordar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "matching",
-    "p": "UNÍ CADA GRUPO CON SUS ANIMALES.",
+    "t": "classify",
+    "p": "¿CÓMO NACE?",
     "o": {
-     "izquierda": [
-      "HORMIGUERO",
-      "REBAÑO",
-      "CARDUMEN"
+     "elementos": [
+      "🐍 VÍBORA",
+      "🦆 PATO",
+      "🐱 GATO",
+      "🐴 CABALLO"
      ],
-     "derecha": [
-      "HORMIGAS",
-      "OVEJAS",
-      "PECES"
+     "categorias": [
+      "DE HUEVO",
+      "DE LA PANZA"
      ]
     },
     "r": {
-     "pares": {
-      "HORMIGUERO": "HORMIGAS",
-      "REBAÑO": "OVEJAS",
-      "CARDUMEN": "PECES"
+     "categorias": {
+      "🐍 VÍBORA": "DE HUEVO",
+      "🦆 PATO": "DE HUEVO",
+      "🐱 GATO": "DE LA PANZA",
+      "🐴 CABALLO": "DE LA PANZA"
      }
     },
-    "e": "CADA GRUPO TIENE NOMBRE.",
+    "e": "HUEVO O PANZA.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE LA TORTUGA NACE DE LA PANZA. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, NACE DE HUEVO",
+     "SÍ, TIENE RAZÓN",
+     "NO, NACE DE UNA PLANTA"
+    ],
+    "r": {
+     "correcta": "NO, NACE DE HUEVO"
+    },
+    "e": "LA TORTUGA PONE HUEVOS EN LA ARENA.",
+    "n": "error"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "¿QUIÉN ES LA MAMÁ DEL POTRILLO?",
+    "o": [
+     "LA YEGUA",
+     "LA VACA",
+     "LA OVEJA"
+    ],
+    "r": {
+     "correcta": "LA YEGUA"
+    },
+    "e": "EL POTRILLO SE PARECE A LA YEGUA.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ: LA ORUGA SE CONVIERTE EN ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "MARIPOSA",
+       "UNA MARIPOSA"
+      ]
+     ]
+    },
+    "e": "🐛 ➜ 🦋.",
+    "n": "recordar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE EL RENACUAJO ES UN PEZ. ¿QUÉ LE DECÍS?",
+    "o": [
+     "QUE ES LA CRÍA DE LA RANA",
+     "QUE TIENE RAZÓN",
+     "QUE ES UN GUSANO"
+    ],
+    "r": {
+     "correcta": "QUE ES LA CRÍA DE LA RANA"
+    },
+    "e": "TIENE COLA, PERO VA A SER RANA.",
+    "n": "error"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "¿CÓMO CUIDA LA VACA AL TERNERO?",
+    "o": [
+     "LE DA LECHE",
+     "LO DEJA SOLO",
+     "LE TRAE GUSANOS"
+    ],
+    "r": {
+     "correcta": "LE DA LECHE"
+    },
+    "e": "TAMBIÉN LO LAME Y LO ACOMPAÑA.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "¿QUÉ MAMÁ PONE LOS HUEVOS Y SE VA?",
+    "o": [
+     "LA TORTUGA MARINA",
+     "LA GALLINA",
+     "LA PERRA"
+    ],
+    "r": {
+     "correcta": "LA TORTUGA MARINA"
+    },
+    "e": "LAS TORTUGUITAS SE ARREGLAN SOLAS.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE TODAS LAS CRÍAS TIENEN QUIEN LAS CUIDE. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, ALGUNAS VAN SOLAS",
+     "SÍ, LAS CUIDAN A TODAS",
+     "NO, NINGUNA TIENE"
+    ],
+    "r": {
+     "correcta": "NO, ALGUNAS VAN SOLAS"
+    },
+    "e": "COMO LAS TORTUGUITAS.",
+    "n": "error"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "¿QUÉ ANIMALES VIVEN EN UNA COLMENA?",
+    "o": [
+     "LAS ABEJAS",
+     "LAS HORMIGAS",
+     "LOS PECES"
+    ],
+    "r": {
+     "correcta": "LAS ABEJAS"
+    },
+    "e": "HACEN MIEL ENTRE TODAS.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ: UN GRUPO DE PECES SE LLAMA ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "CARDUMEN"
+      ]
+     ]
+    },
+    "e": "NADAN JUNTOS.",
+    "n": "recordar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multi_select",
+    "p": "¿PARA QUÉ LES SIRVE VIVIR EN GRUPO?",
+    "o": [
+     "DEFENDERSE",
+     "BUSCAR COMIDA",
+     "ABRIGARSE",
+     "ESTAR SOLOS"
+    ],
+    "r": {
+     "correctas": [
+      "DEFENDERSE",
+      "BUSCAR COMIDA",
+      "ABRIGARSE"
+     ]
+    },
+    "e": "JUNTOS PUEDEN MÁS.",
     "n": "analizar"
    }
   ],
@@ -1101,33 +1557,19 @@
    4,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ HACEN LAS HORMIGAS JUNTAS?",
+    "p": "TOMI DICE QUE VIVIR EN GRUPO NO SIRVE PARA NADA. ¿TIENE RAZÓN?",
     "o": [
-     "LLEVAN COMIDA",
-     "DUERMEN TODO EL DÍA"
+     "NO, SE AYUDAN",
+     "SÍ, NO SIRVE",
+     "SOLO SIRVE PARA JUGAR"
     ],
     "r": {
-     "correcta": "LLEVAN COMIDA"
+     "correcta": "NO, SE AYUDAN"
     },
-    "e": "TRABAJAN EN EQUIPO.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "true_false",
-    "p": "VIVIR EN GRUPO AYUDA A DEFENDERSE.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "VERDADERO"
-    },
-    "e": "JUNTOS SE CUIDAN.",
-    "n": "recordar"
+    "e": "SE DEFIENDEN Y BUSCAN COMIDA.",
+    "n": "error"
    }
   ]
- ]
+ ],
+ "actualizar_preguntas": true
 }
