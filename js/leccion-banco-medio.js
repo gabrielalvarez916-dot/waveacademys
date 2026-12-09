@@ -1880,6 +1880,78 @@
       return { cons: 'HAY <b>' + n + ' ' + q[0] + '</b> Y CADA UNA TRAE <b>' + de + '</b> ' + q[1] + '. ¿QUÉ CUENTA HACÉS?', html: '', ops: mezclar([ok, n + ' + ' + de, n + ' × ' + (de === 10 ? 100 : 10)]), ok: ok, ayuda: 'CADA UNO TRAE ' + de + ': MULTIPLICÁS POR ' + de + '.', bien: '¡MUY BIEN! ' + ok + ' = ' + n * de + ' ' + q[1] + '.' }; });
   } };
 
+  // ============ CRECEMOS Y NOS CUIDAMOS (Naturales 2, misión 1): antes y ahora, ritmos, necesidades, alimentos, vacunas y hábitos ============
+  var BEBEAHORA = [['🍼', 'TOMABA LA MAMADERA', '🍽️', 'COME SOLO CON CUBIERTOS'], ['🧸', 'GATEABA', '🏃', 'CORRE Y SALTA'], ['👶', 'USABA PAÑALES', '🚽', 'VA SOLO AL BAÑO'], ['😭', 'LLORABA PARA PEDIR', '🗣️', 'HABLA Y PIDE CON PALABRAS'], ['🛏️', 'DORMÍA EN LA CUNA', '📖', 'LEE CUENTOS']];
+  function baD(k) { return '<div class="md-ba"><div class="t"><b>BEBÉ</b><b>AHORA</b></div>' + BEBEAHORA.slice(0, k).map(function (x) { return '<div><span>' + x[0] + ' ' + x[1] + '</span><em>➜</em><span class="ya">' + x[2] + ' ' + x[3] + '</span></div>'; }).join('') + '</div>'; }
+  M.bebe_ahora = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">👶 ➜ 🧒</div>', txt: 'TOMI MIRA UNA FOTO DE CUANDO ERA BEBÉ. ¿QUÉ CAMBIÓ DESDE ENTONCES?' }];
+      [1, 2, 3, 4].forEach(function (k) { var x = BEBEAHORA[k - 1]; P.push({ vis: baD(k), txt: 'ANTES <b>' + x[1] + '</b>. AHORA <b>' + x[3] + '</b>.' }); });
+      P.push({ vis: baD(4) + card('<b>CRECER ES CAMBIAR</b>'), txt: 'EL CUERPO SE HIZO MÁS GRANDE Y TOMI APRENDIÓ COSAS NUEVAS: <b>CRECIÓ</b>.' });
+      return P; });
+  } };
+  M.bebe_ahora_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var x = BEBEAHORA[N.rot(BEBEAHORA.length, u)], ant = Math.random() < .5;
+      return { cons: '¿CUÁNDO LO HACÍA TOMI: DE <b>BEBÉ</b> O <b>AHORA</b>?', html: '<div class="md-emo">' + (ant ? x[0] : x[2]) + '</div><p class="md-big">' + (ant ? x[1].replace('ABA', 'AR').replace('ÍA', 'IR') : x[3]) + '</p>', ops: ['DE BEBÉ', 'AHORA'], ok: ant ? 'DE BEBÉ' : 'AHORA', ayuda: 'PENSÁ: ¿LO PUEDE HACER UN BEBÉ QUE RECIÉN NACIÓ?', bien: ant ? '¡SÍ! DE BEBÉ ' + x[1] + '.' : '¡SÍ! AHORA ' + x[3] + '.' }; });
+  } };
+  M.ritmo_crecer = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var CH = [['SOFI', 8], ['TOMI', 11], ['ANA', 9], ['LUCAS', 12]];
+    var barras = function (k) { return '<div class="md-alturas">' + CH.map(function (c, i) { return '<div><span style="height:' + c[1] * 11 + 'px" class="' + (i < k ? 'on' : '') + '">🧒</span><b>' + c[0] + '</b></div>'; }).join('') + '</div>'; };
+    escena(el, '', function () { return [{ vis: barras(0), txt: 'SOFI, TOMI, ANA Y LUCAS TIENEN LA <b>MISMA EDAD</b>: 7 AÑOS.' },
+      { vis: barras(4), txt: 'PERO NO MIDEN LO MISMO: UNOS SON MÁS ALTOS Y OTROS MÁS BAJOS.' },
+      { vis: barras(4) + card('CADA UNO CRECE <b>A SU RITMO</b>'), txt: 'TODOS CRECEN, PERO <b>CADA UNO A SU RITMO</b>. NO ESTÁ BIEN NI MAL.' }]; });
+  } };
+  var EDADES = [['👶', 'BEBÉ', ['QUE LO ALIMENTEN', 'QUE LO BAÑEN Y CAMBIEN', 'MUCHOS ABRAZOS']], ['🧒', 'NIÑO O NIÑA', ['IR A LA ESCUELA', 'JUGAR Y APRENDER', 'COMER BIEN Y DORMIR']], ['🧑', 'ADOLESCENTE', ['ESTUDIAR', 'HACER DEPORTE', 'ESTAR CON AMIGOS']], ['👩', 'ADULTO', ['TRABAJAR', 'CUIDAR A LA FAMILIA', 'DESCANSAR']], ['👵', 'ABUELA O ABUELO', ['CONTROLES DEL MÉDICO', 'CAMINAR TRANQUILO', 'COMPAÑÍA']]];
+  M.necesita_edad = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('e', 'Edad', EDADES.map(function (x, i) { return [i, x[1]]; }), 0), function (o) { var e = EDADES[+(o.e || 0)] || EDADES[0];
+      var P = [{ vis: '<div class="md-emo">' + e[0] + '</div><p class="md-big">' + e[1] + '</p>', txt: '¿QUÉ NECESITA UN <b>' + e[1] + '</b>?' }];
+      e[2].forEach(function (n, k) { P.push({ vis: '<div class="md-emo">' + e[0] + '</div>' + card(e[2].slice(0, k + 1).join(' · ')), txt: 'NECESITA <b>' + n + '</b>.' }); });
+      P.push({ vis: card('🍎 COMER · 😴 DORMIR · ⚽ JUGAR · ❤️ CARIÑO'), txt: 'EN TODAS LAS EDADES NECESITAMOS <b>COMER BIEN, DORMIR, MOVERNOS Y QUE NOS QUIERAN</b>.' });
+      return P; });
+  } };
+  M.necesita_edad_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var i = N.rot(EDADES.length, u), e = EDADES[i], n = pick(e[2]), ops = mezclar([e[1]].concat(mezclar(EDADES.filter(function (x, j) { return j !== i; }).map(function (x) { return x[1]; })).slice(0, 2)));
+      return { cons: '¿QUIÉN NECESITA <b>' + n + '</b> MÁS QUE NADIE?', html: '', ops: ops, ok: e[1], ayuda: 'PENSÁ QUÉ PUEDE HACER SOLO Y QUÉ NO EN CADA EDAD.', bien: '¡SÍ! UN ' + e[1] + ' NECESITA ' + n + '.' }; });
+  } };
+  var GRUPOS = [['🥕', 'FRUTAS Y VERDURAS', ['🍎 MANZANA', '🥕 ZANAHORIA', '🍌 BANANA', '🥬 LECHUGA', '🍅 TOMATE']], ['🥛', 'LECHE Y QUESOS', ['🥛 LECHE', '🧀 QUESO', '🥣 YOGUR']], ['🍗', 'CARNES Y HUEVOS', ['🍗 POLLO', '🥩 CARNE', '🥚 HUEVO', '🐟 PESCADO']], ['🍞', 'CEREALES Y LEGUMBRES', ['🍞 PAN', '🍚 ARROZ', '🍝 FIDEOS', '🫘 LENTEJAS']]];
+  M.grupos_alim = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var tab = function (k) { return '<div class="md-grupos">' + GRUPOS.map(function (g, i) { return '<div class="' + (i < k ? 'on' : '') + '"><b>' + g[0] + ' ' + g[1] + '</b><span>' + (i < k ? g[2].join(' · ') : '…') + '</span></div>'; }).join('') + '</div>'; };
+      var P = [{ vis: tab(0), txt: 'LOS ALIMENTOS SE JUNTAN EN <b>GRUPOS</b>. CADA GRUPO AYUDA AL CUERPO DE UNA MANERA.' }];
+      GRUPOS.forEach(function (g, i) { P.push({ vis: tab(i + 1), txt: '<b>' + g[1] + '</b>: ' + g[2].slice(0, 3).map(function (x) { return x.split(' ').slice(1).join(' '); }).join(', ') + '…' }); });
+      P.push({ vis: tab(4) + card('🍬 GOLOSINAS: DE VEZ EN CUANDO · 💧 AGUA: SIEMPRE'), txt: 'PARA CRECER SANOS COMEMOS <b>DE TODOS LOS GRUPOS</b> Y TOMAMOS AGUA.' });
+      return P; });
+  } };
+  M.grupos_alim_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    elegir(el, api, function () { var g = pick(GRUPOS), a = pick(g[2]), ops = mezclar(GRUPOS.map(function (x) { return x[1]; }));
+      return { cons: '¿DE QUÉ GRUPO ES?', html: '<div class="md-emo">' + a.split(' ')[0] + '</div><p class="md-big">' + a.split(' ').slice(1).join(' ') + '</p>', ops: ops, ok: g[1], ayuda: 'PENSÁ DE DÓNDE VIENE: DE UNA PLANTA, DE LA VACA, DE UN ANIMAL O DE UN GRANO.', bien: '¡SÍ! ES DEL GRUPO ' + g[1] + '.' }; });
+  } };
+  var PLATOS = [[['🍚', '🍗', '🥗', '💧'], true, 'ARROZ, POLLO, ENSALADA Y AGUA'], [['🍬', '🍭', '🍫', '🥤'], false, 'SOLO GOLOSINAS Y GASEOSA'], [['🍝', '🥚', '🍅', '🍎'], true, 'FIDEOS, HUEVO, TOMATE Y FRUTA'], [['🍟', '🍟', '🍔', '🥤'], false, 'SIEMPRE LO MISMO, SIN VERDURAS NI FRUTAS']];
+  function platoD(pl, k) { return '<div class="md-plato">' + pl[0].map(function (x, i) { return '<span class="' + (i < k ? 'on' : '') + '">' + (i < k ? x : '') + '</span>'; }).join('') + '</div>'; }
+  M.plato_variado = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('c', 'Plato', PLATOS.map(function (x, i) { return [i, 'PLATO ' + (i + 1)]; }), 0), function (o) { var pl = PLATOS[+(o.c || 0)] || PLATOS[0];
+      return [{ vis: platoD(pl, 0), txt: '¿QUÉ HAY EN ESTE PLATO?' },
+        { vis: platoD(pl, 4), txt: 'HAY <b>' + pl[2] + '</b>.' },
+        { vis: platoD(pl, 4) + card(pl[1] ? '✅ PLATO VARIADO' : '❌ NO ES VARIADO', pl[1] ? '' : 'mal'), txt: pl[1] ? 'TIENE ALIMENTOS DE <b>VARIOS GRUPOS</b>: ES UN PLATO VARIADO.' : 'LE FALTAN GRUPOS: ASÍ EL CUERPO NO RECIBE TODO LO QUE NECESITA.' }]; });
+  } };
+  M.plato_variado_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var pl = PLATOS[N.rot(PLATOS.length, u)];
+      return { cons: '¿ES UN PLATO VARIADO?', html: platoD(pl, 4), ops: ['SÍ, TIENE DE VARIOS GRUPOS', 'NO, LE FALTAN GRUPOS'], ok: pl[1] ? 'SÍ, TIENE DE VARIOS GRUPOS' : 'NO, LE FALTAN GRUPOS', ayuda: 'MIRÁ SI HAY FRUTAS O VERDURAS, CEREALES, CARNES O LECHE.', bien: pl[1] ? '¡SÍ! ' + pl[2] + '.' : '¡SÍ! ' + pl[2] + ': NO ES VARIADO.' }; });
+  } };
+  M.vacunas = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { return [{ vis: '<div class="md-emo">🏥</div><p class="md-big">CENTRO DE SALUD</p>', txt: 'TOMI VA CON SU MAMÁ AL <b>CENTRO DE SALUD</b>.' },
+      { vis: '<div class="md-emo">💉</div>', txt: 'LA ENFERMERA LE PONE UNA <b>VACUNA</b>. PICA UN POQUITO, ¡Y LISTO!' },
+      { vis: '<div class="md-emo">🛡️🧒</div>', txt: 'LA VACUNA AYUDA AL CUERPO A <b>DEFENDERSE</b> DE ALGUNAS ENFERMEDADES.' },
+      { vis: '<div class="md-emo">📒✅</div><p class="md-big">LIBRETA DE VACUNAS</p>', txt: 'LA VACUNA SE ANOTA EN LA <b>LIBRETA</b>. HAY VACUNAS PARA DISTINTAS EDADES.' }]; });
+  } };
+  var VACQ = [['¿DÓNDE NOS VACUNAMOS?', 'EN EL CENTRO DE SALUD', ['EN EL KIOSCO', 'EN LA PLAZA']], ['¿PARA QUÉ SIRVE UNA VACUNA?', 'PARA QUE EL CUERPO SE DEFIENDA', ['PARA CRECER MÁS ALTO', 'PARA DORMIR MEJOR']], ['¿DÓNDE SE ANOTAN LAS VACUNAS?', 'EN LA LIBRETA DE VACUNAS', ['EN EL CUADERNO DE CLASE', 'EN NINGÚN LADO']], ['¿QUIÉN PONE LAS VACUNAS?', 'LA ENFERMERA O EL ENFERMERO', ['UN AMIGO', 'LA MAESTRA']]];
+  M.vacunas_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = VACQ[N.rot(VACQ.length, u)];
+      return { cons: q[0], html: '<div class="md-emo">💉</div>', ops: mezclar([q[1]].concat(q[2])), ok: q[1], ayuda: 'ACORDATE DE LO QUE LE PASÓ A TOMI EN EL CENTRO DE SALUD.', bien: '¡SÍ! ' + q[1] + '.' }; });
+  } };
+  var HABITOS = [['🧼', 'LAVARSE LAS MANOS ANTES DE COMER', true], ['😴', 'DORMIR TEMPRANO', true], ['🪥', 'CEPILLARSE LOS DIENTES', true], ['💉', 'VACUNARSE', true], ['🍬', 'COMER SOLO GOLOSINAS', false], ['📱', 'MIRAR PANTALLAS HASTA TARDE', false], ['🚫', 'NO TOMAR AGUA EN TODO EL DÍA', false]];
+  M.habitos_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var h = HABITOS[N.rot(HABITOS.length, u)];
+      return { cons: '¿ESTE HÁBITO CUIDA LA SALUD?', html: '<div class="md-emo">' + h[0] + '</div><p class="md-big">' + h[1] + '</p>', ops: ['SÍ, CUIDA LA SALUD', 'NO CUIDA LA SALUD'], ok: h[2] ? 'SÍ, CUIDA LA SALUD' : 'NO CUIDA LA SALUD', ayuda: 'PENSÁ SI AYUDA AL CUERPO A ESTAR FUERTE Y SANO.', bien: h[2] ? '¡SÍ! ' + h[1] + ' NOS CUIDA.' : '¡SÍ! ' + h[1] + ' NO NOS CUIDA.' }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);
@@ -3192,6 +3264,7 @@
     '.md-band{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:8px 0}.md-band span{position:relative;display:flex;flex-wrap:wrap;gap:2px;justify-content:center;align-content:center;max-width:120px;min-height:44px;padding:8px 8px 14px;border:3px solid #BCAAA4;border-radius:40% 40% 12px 12px / 20% 20% 12px 12px;background:#EFEBE9}.md-band span.on{border-color:#087E83;background:#E0F2F1}.md-band i{font-style:normal;font-size:20px}.md-band b{position:absolute;bottom:-12px;left:50%;transform:translateX(-50%);background:#FB8C00;color:#fff;border-radius:10px;padding:0 7px;font-size:13px}',
     '.md-grid{display:inline-grid;gap:4px;padding:8px;border:3px dashed #B0BEC5;border-radius:10px;background:#fff}.md-grid i{font-style:normal;font-size:22px;width:32px;height:32px;display:flex;align-items:center;justify-content:center;border-radius:6px}.md-grid i.fi{background:#FFCC80}.md-grid i.co{background:#81D4FA}.md-grid i.no{border:2px dashed #E57373}.md-gridw{display:flex;gap:8px;align-items:stretch;justify-content:center}.md-gnum{display:flex;flex-direction:column;justify-content:space-around;padding:8px 0}.md-gnum b{font-size:16px;color:#E65100;min-height:32px;display:flex;align-items:center}.md-gnum b.nada{color:transparent}div.md-grid,.md-gridw{margin:8px auto}',
     '.md-ceros{display:flex;justify-content:center;align-items:center;gap:2px;margin:10px 0;font-weight:900;font-size:44px}.md-ceros em{font-style:normal;width:34px;height:50px;border:3px dashed #B0BEC5;border-radius:8px;display:flex;align-items:center;justify-content:center}.md-ceros em.on{border:3px solid #FB8C00;background:#FFF3E0;color:#E65100}.md-cdus td.flecha{font-size:15px;color:#E65100;text-align:center}',
+    '.md-ba{max-width:520px;margin:6px auto;font-weight:800;font-size:15px}.md-ba .t{display:flex;justify-content:space-around;color:#546E7A}.md-ba div{display:flex;align-items:center;gap:6px;margin:4px 0}.md-ba span{flex:1;padding:6px 8px;border-radius:8px;background:#FFF3E0}.md-ba span.ya{background:#E0F2F1}.md-ba em{font-style:normal;color:#FB8C00}.md-alturas{display:flex;gap:18px;justify-content:center;align-items:flex-end;height:160px;margin:8px 0}.md-alturas div{display:flex;flex-direction:column;align-items:center;gap:4px}.md-alturas span{width:46px;background:#CFD8DC;border-radius:8px 8px 0 0;display:flex;justify-content:center;font-size:26px}.md-alturas span.on{background:#80CBC4}.md-alturas b{font-size:13px}.md-grupos{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:540px;margin:6px auto}.md-grupos div{padding:8px;border:3px solid #CFD8DC;border-radius:10px;background:#fff;font-size:13px}.md-grupos div.on{border-color:#087E83;background:#E0F2F1}.md-grupos b{display:block;font-size:14px;margin-bottom:4px}.md-plato{display:grid;grid-template-columns:1fr 1fr;gap:6px;width:180px;height:180px;margin:8px auto;padding:22px;border-radius:50%;background:#fff;border:8px solid #ECEFF1;box-shadow:0 2px 6px #0002}.md-plato span{display:flex;align-items:center;justify-content:center;font-size:38px;border-radius:50%}.md-plato span.on{background:#FAFAFA}',
     '.md-mat{display:inline-block;padding:6px 12px;border-radius:10px;border:2px solid #9dbdb9;font-weight:900;font-size:.9rem;color:#253638}',
     '.md-lupa2{display:flex;align-items:center;justify-content:center;gap:6px}.md-lupa2 svg{width:62%;max-width:260px}.md-chico{font-size:2rem}.md-plato{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:8px auto;width:min(300px,100%);min-height:150px;padding:18px;border-radius:50%;background:radial-gradient(circle,#fff 55%,#E0F2F1 56%,#fff 70%);border:4px solid #9dbdb9}.md-plato span{display:flex;flex-direction:column;align-items:center}.md-plato i{font-style:normal;font-size:2.2rem}.md-plato b{font-size:.8rem}.md-plato small{font-size:.65rem;font-weight:900;padding:1px 5px;border-radius:8px}.md-plato small.pla{background:#C8E6C9}.md-plato small.ani{background:#FFCCBC}.md-plato em{font-style:normal;font-size:2.4rem;opacity:.35}',
     '.md-aros{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:6px 0}.md-aros>div{flex:1 1 120px;max-width:200px;min-height:110px;padding:8px;border:3px dashed #9dbdb9;border-radius:50px;display:flex;flex-wrap:wrap;gap:4px;justify-content:center;align-content:flex-start}.md-aros>div.on{border-style:solid;border-color:#087E83;background:#F3FBF7}.md-aros h4{width:100%;margin:0 0 4px;text-align:center;font-size:.85rem}.md-aros .md-f{min-width:0;padding:4px 6px}.md-aros .md-f i{font-size:1.6rem}.md-aros .md-f b{font-size:.7rem}',

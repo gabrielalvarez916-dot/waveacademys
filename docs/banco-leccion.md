@@ -294,6 +294,13 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Naturales | `mensaje` / `mensaje_x` | Mensaje largo vs. corto que dice qué hacer, escritura palabra por palabra y relectura. Práctica: armar el mensaje con las palabras en orden. |
 | Naturales | `repaso_anio` / `repaso_anio_x` | Los temas del año (cuerpo, animales, plantas, cielo) con ejemplos. Práctica: clasificar ejemplos por tema. |
 | Naturales | `tres_r` / `tres_r_x` | Usar menos, reutilizar y separar con una botella. Práctica: qué idea se usa en cada situación. |
+| Naturales | `bebe_ahora` / `bebe_ahora_x` | Tomi de bebé y ahora: crecer es cambiar. Práctica: ¿de bebé o ahora? |
+| Naturales | `ritmo_crecer` | Chicos de la misma edad con alturas distintas: cada uno crece a su ritmo. Solo ejemplo. |
+| Naturales | `necesita_edad` / `necesita_edad_x` | Qué necesita cada edad (bebé, niño, adolescente, adulto, mayor) y lo que necesitan todos. Práctica: quién lo necesita. |
+| Naturales | `grupos_alim` / `grupos_alim_x` | Los cuatro grupos de alimentos, golosinas a veces y agua siempre. Práctica: de qué grupo es. |
+| Naturales | `plato_variado` / `plato_variado_x` | Plato con alimentos de varios grupos o no. Práctica: ¿es variado? |
+| Naturales | `vacunas` / `vacunas_x` | Centro de salud, vacuna que defiende al cuerpo y libreta. Práctica: preguntas sobre las vacunas. |
+| Naturales | `habitos_x` | ¿Este hábito cuida la salud? Solo ejercicio. |
 | Sociales | `tiempo` (agregado) | con `modo: dia` y `may: true`, todo en mayúscula |
 | Sociales | `plano` / `plano_x` | plano del barrio, puntos cardinales y recorridos |
 | Sociales | `campo_ciudad` / `campo_ciudad_x` | — |

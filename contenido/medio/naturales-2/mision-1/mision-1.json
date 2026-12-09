@@ -125,36 +125,32 @@
     }
    ],
    "carpeta": [
-    "Tarjetas: GATEAR · ANDAR EN BICI · LEER. ¿Cuál hacías cuando eras bebé?",
-    "¿Qué tarjeta hacés ahora?",
-    "Tomi dice que todos crecen igual de rápido. ¿Tiene razón?"
+    "TARJETAS: GATEAR · ANDAR EN BICI · LEER. ¿CUÁL HACÍAS CUANDO ERAS BEBÉ?",
+    "¿QUÉ TARJETAS HACÉS AHORA?",
+    "DIBUJÁ ALGO QUE HACÍAS DE BEBÉ Y ALGO QUE HACÉS AHORA. ESCRIBÍ QUÉ CAMBIÓ.",
+    "TOMI DICE QUE TODOS CRECEN IGUAL DE RÁPIDO. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
     [
-     "GATEAR",
-     "gatear",
-     "Gatear",
-     "USAR PAÑALES",
-     "usar pañales",
-     "Usar pañales",
-     "usar panales",
-     "usar panales",
-     "Usar panales"
+     "GATEAR"
     ],
     [
+     "ANDAR EN BICI Y LEER",
+     "LEER Y ANDAR EN BICI",
      "LEER",
-     "leer",
-     "Leer"
+     "ANDAR EN BICI"
     ],
     [
-     "NO",
-     "no",
-     "No"
+     "MI DIBUJO"
+    ],
+    [
+     "NO"
     ]
    ],
    "soluciones": {
@@ -162,8 +158,80 @@
     "solo": "Lo que cambió en vos.",
     "carpeta": [
      "GATEAR.",
-     "LEER.",
-     "No: cada uno a su ritmo."
+     "ANDAR EN BICI Y LEER.",
+     "POR EJEMPLO: ANTES GATEABA, AHORA CORRO. CRECÍ.",
+     "NO. CADA UNO CRECE A SU RITMO."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "CRECEMOS Y CAMBIAMOS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CRECER ES CAMBIAR: EL CUERPO SE HACE MÁS GRANDE Y APRENDEMOS A HACER COSAS NUEVAS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "DE BEBÉ TOMI GATEABA; AHORA CORRE Y SALTA.",
+         "ANTES TOMABA LA MAMADERA; AHORA COME SOLO.",
+         "TODOS LOS DÍAS SEGUIMOS CRECIENDO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "bebe_ahora",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "bebe_ahora_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "CADA UNO A SU RITMO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "TODOS CRECEMOS, PERO CADA PERSONA CRECE A SU PROPIO RITMO: NO TODOS LO HACEMOS IGUAL DE RÁPIDO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "CHICOS DE LA MISMA EDAD PUEDEN MEDIR DISTINTO.",
+         "A UNOS SE LES CAEN ANTES LOS DIENTES.",
+         "NO ESTÁ BIEN NI MAL: CADA UNO TIENE SU TIEMPO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "ritmo_crecer",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "medir_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "CRECER",
+      "definicion": "CRECER ES CAMBIAR: EL CUERPO SE AGRANDA Y APRENDEMOS.",
+      "ejemplo": "DE BEBÉ GATEABA 🧸, AHORA CORRE 🏃."
+     },
+     {
+      "concepto": "ANTES Y AHORA",
+      "definicion": "COMPARANDO FOTOS VEMOS CUÁNTO CAMBIAMOS.",
+      "ejemplo": "ANTES MAMADERA 🍼, AHORA PLATO 🍽️."
+     },
+     {
+      "concepto": "A SU RITMO",
+      "definicion": "CADA PERSONA CRECE A SU PROPIO RITMO.",
+      "ejemplo": "SOFI Y LUCAS TIENEN 7 AÑOS Y MIDEN DISTINTO."
+     }
     ]
    }
   },
@@ -285,60 +353,122 @@
     }
    ],
    "carpeta": [
-    "¿Quién usa MAMADERA?",
-    "¿Quién va a la ESCUELA como vos?",
-    "Tomi ordenó: adulto, bebé, niño. ¿Está bien?"
+    "¿QUIÉN USA MAMADERA: EL BEBÉ, EL NIÑO O EL ADULTO?",
+    "¿QUIÉN VA A LA ESCUELA COMO VOS?",
+    "ESCRIBÍ TRES COSAS QUE NECESITAN TODAS LAS EDADES.",
+    "TOMI ORDENÓ: ADULTO, BEBÉ, NIÑO. ¿ESTÁ BIEN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
     [
      "EL BEBÉ",
-     "el bebé",
-     "El bebé",
      "BEBÉ",
-     "bebé",
-     "Bebé",
-     "bebe",
-     "bebe",
-     "Bebe",
-     "el bebe",
-     "el bebe",
-     "El bebe"
+     "BEBE",
+     "EL BEBE"
     ],
     [
      "EL NIÑO",
-     "el niño",
-     "El niño",
      "NIÑO",
-     "niño",
-     "Niño",
-     "nino",
-     "nino",
-     "Nino",
-     "LOS NIÑOS",
-     "los niños",
-     "Los niños",
-     "YO",
-     "yo",
-     "Yo"
+     "NINO",
+     "LA NIÑA",
+     "NIÑA",
+     "YO"
     ],
     [
-     "NO",
-     "no",
-     "No"
+     "COMER, DORMIR Y CARIÑO"
+    ],
+    [
+     "NO"
     ]
    ],
    "soluciones": {
     "incompleto": "ADOLESCENTE.",
     "solo": "Lo que necesita.",
     "carpeta": [
-     "El bebé.",
-     "El niño.",
-     "No: bebé, niño, adolescente, adulto."
+     "EL BEBÉ.",
+     "EL NIÑO O LA NIÑA.",
+     "COMER BIEN, DORMIR Y CARIÑO.",
+     "NO. EL ORDEN ES BEBÉ, NIÑO, ADOLESCENTE, ADULTO."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LAS ETAPAS DE LA VIDA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LAS PERSONAS PASAMOS POR ETAPAS: PRIMERO BEBÉS, DESPUÉS NIÑOS, ADOLESCENTES, ADULTOS Y MAYORES."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LAS ETAPAS VAN SIEMPRE EN ESE ORDEN.",
+         "EN CADA ETAPA EL CUERPO CAMBIA.",
+         "HOY ESTAMOS EN LA ETAPA DE NIÑOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "crecer",
+       "p": {
+        "ser": "personas"
+       }
+      },
+      "ejercicio": {
+       "motor": "crecer_x",
+       "p": {
+        "ser": "personas"
+       }
+      }
+     },
+     {
+      "titulo": "LO QUE NECESITA CADA EDAD",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EN CADA ETAPA NECESITAMOS COSAS DISTINTAS, PERO TODOS NECESITAMOS COMER, DORMIR, MOVERNOS Y CARIÑO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "UN BEBÉ NECESITA QUE LO ALIMENTEN Y LO BAÑEN.",
+         "UN NIÑO NECESITA IR A LA ESCUELA Y JUGAR.",
+         "UN ABUELO NECESITA CONTROLES Y COMPAÑÍA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "necesita_edad",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "necesita_edad_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "ETAPAS",
+      "definicion": "LAS ETAPAS DE LA VIDA SIEMPRE VAN EN EL MISMO ORDEN.",
+      "ejemplo": "BEBÉ, NIÑO, ADOLESCENTE, ADULTO Y MAYOR."
+     },
+     {
+      "concepto": "NECESIDADES",
+      "definicion": "CADA EDAD DE LA VIDA NECESITA CUIDADOS DISTINTOS.",
+      "ejemplo": "EL BEBÉ NECESITA QUE LO ALIMENTEN."
+     },
+     {
+      "concepto": "PARA TODOS",
+      "definicion": "TODAS LAS EDADES NECESITAN COMER, DORMIR Y CARIÑO.",
+      "ejemplo": "EL ABUELO Y EL BEBÉ NECESITAN DORMIR BIEN."
+     }
     ]
    }
   },
@@ -460,54 +590,115 @@
     }
    ],
    "carpeta": [
-    "¿De qué grupo es la ZANAHORIA?",
-    "¿De qué grupo es el YOGUR?",
-    "Tomi dice que puede comer solo golosinas. ¿Tiene razón?"
+    "¿DE QUÉ GRUPO ES LA ZANAHORIA?",
+    "¿DE QUÉ GRUPO ES EL YOGUR?",
+    "DIBUJÁ UN PLATO VARIADO Y ESCRIBÍ DE QUÉ GRUPO ES CADA ALIMENTO.",
+    "TOMI DICE QUE PUEDE COMER SOLO GOLOSINAS. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
     [
-     "VERDURAS",
-     "verduras",
-     "Verduras",
      "FRUTAS Y VERDURAS",
-     "frutas y verduras",
-     "Frutas y verduras",
-     "VERDURA",
-     "verdura",
-     "Verdura"
+     "VERDURAS",
+     "VERDURA"
     ],
     [
      "LECHE Y QUESOS",
-     "leche y quesos",
-     "Leche y quesos",
      "LECHE",
-     "leche",
-     "Leche",
      "LÁCTEOS",
-     "lácteos",
-     "Lácteos",
-     "lacteos",
-     "lacteos",
-     "Lacteos"
+     "LACTEOS"
     ],
     [
-     "NO",
-     "no",
-     "No"
+     "MI PLATO"
+    ],
+    [
+     "NO"
     ]
    ],
    "soluciones": {
     "incompleto": "AGUA.",
     "solo": "Tu plato con sus grupos.",
     "carpeta": [
-     "Verduras.",
-     "Leche y quesos.",
-     "No: hay que comer variado."
+     "FRUTAS Y VERDURAS.",
+     "LECHE Y QUESOS.",
+     "POR EJEMPLO: ARROZ (CEREALES), CARNE (CARNES), ENSALADA (VERDURAS).",
+     "NO. HAY QUE COMER DE TODOS LOS GRUPOS."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LOS GRUPOS DE ALIMENTOS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LOS ALIMENTOS SE ORDENAN EN GRUPOS; PARA CRECER SANOS COMEMOS DE TODOS LOS GRUPOS UN POCO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "FRUTAS Y VERDURAS, LECHE Y QUESOS.",
+         "CARNES Y HUEVOS, CEREALES Y LEGUMBRES.",
+         "LAS GOLOSINAS, SOLO DE VEZ EN CUANDO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "grupos_alim",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "grupos_alim_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "UN PLATO VARIADO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UN PLATO VARIADO TIENE ALIMENTOS DE DISTINTOS GRUPOS; Y PARA TOMAR, LO MEJOR ES EL AGUA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "FIDEOS, HUEVO, TOMATE Y FRUTA: ES VARIADO.",
+         "SOLO GOLOSINAS NO ES VARIADO.",
+         "EL AGUA ES LA MEJOR BEBIDA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "plato_variado",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "plato_variado_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "GRUPOS",
+      "definicion": "LOS ALIMENTOS SE ORDENAN EN GRUPOS QUE AYUDAN AL CUERPO.",
+      "ejemplo": "EL QUESO 🧀 ES DEL GRUPO LECHE Y QUESOS."
+     },
+     {
+      "concepto": "PLATO VARIADO",
+      "definicion": "TIENE ALIMENTOS DE DISTINTOS GRUPOS.",
+      "ejemplo": "ARROZ 🍚, POLLO 🍗 Y ENSALADA 🥗."
+     },
+     {
+      "concepto": "AGUA Y GOLOSINAS",
+      "definicion": "TOMAMOS MUCHA AGUA Y GOLOSINAS SOLO A VECES.",
+      "ejemplo": "💧 SIEMPRE · 🍬 DE VEZ EN CUANDO."
+     }
     ]
    }
   },
@@ -634,36 +825,31 @@
     }
    ],
    "carpeta": [
-    "Tarjetas: DORMIR BIEN · COMER SOLO GOLOSINAS · VACUNARSE. ¿Cuáles cuidan la salud?",
-    "¿Qué tarjeta NO cuida la salud?",
-    "Tomi dice que lavarse las manos no sirve. ¿Tiene razón?"
+    "TARJETAS: DORMIR BIEN · COMER SOLO GOLOSINAS · VACUNARSE. ¿CUÁLES CUIDAN LA SALUD?",
+    "¿QUÉ TARJETA NO CUIDA LA SALUD?",
+    "CON UN ADULTO, MIRÁ TU LIBRETA DE VACUNAS. ¿PARA QUÉ SIRVE?",
+    "TOMI DICE QUE LAVARSE LAS MANOS NO SIRVE. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
     [
      "DORMIR BIEN Y VACUNARSE",
-     "dormir bien y vacunarse",
-     "Dormir bien y vacunarse",
-     "VACUNARSE Y DORMIR BIEN",
-     "vacunarse y dormir bien",
-     "Vacunarse y dormir bien",
-     "DORMIR BIEN, VACUNARSE",
-     "dormir bien, vacunarse",
-     "Dormir bien, vacunarse"
+     "VACUNARSE Y DORMIR BIEN"
     ],
     [
-     "NO LAVARSE",
-     "no lavarse",
-     "No lavarse"
+     "COMER SOLO GOLOSINAS",
+     "GOLOSINAS"
     ],
     [
-     "NO",
-     "no",
-     "No"
+     "PARA ANOTAR LAS VACUNAS"
+    ],
+    [
+     "NO"
     ]
    ],
    "soluciones": {
@@ -671,8 +857,80 @@
     "solo": "Tu libreta, mirada con un adulto.",
     "carpeta": [
      "DORMIR BIEN Y VACUNARSE.",
-     "No lavarse.",
-     "No: lavarse las manos nos protege."
+     "COMER SOLO GOLOSINAS.",
+     "PARA ANOTAR LAS VACUNAS QUE NOS PUSIERON.",
+     "NO. SACA LOS MICROBIOS QUE NO SE VEN."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LAS VACUNAS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UNA VACUNA AYUDA AL CUERPO A DEFENDERSE DE ALGUNAS ENFERMEDADES; NOS LA PONEN EN EL CENTRO DE SALUD."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "HAY VACUNAS PARA DISTINTAS EDADES.",
+         "SE ANOTAN EN LA LIBRETA DE VACUNAS.",
+         "PICAN UN POQUITO, PERO NOS PROTEGEN."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "vacunas",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "vacunas_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "HÁBITOS QUE NOS CUIDAN",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UN HÁBITO ES ALGO QUE HACEMOS SEGUIDO; ALGUNOS HÁBITOS CUIDAN LA SALUD Y OTROS NO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LAVARNOS LAS MANOS SACA LOS MICROBIOS.",
+         "DORMIR BIEN NOS DA ENERGÍA.",
+         "CEPILLARNOS LOS DIENTES LOS CUIDA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "lavado",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "habitos_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "VACUNA",
+      "definicion": "AYUDA AL CUERPO A DEFENDERSE DE ALGUNAS ENFERMEDADES.",
+      "ejemplo": "💉 EN EL CENTRO DE SALUD 🏥."
+     },
+     {
+      "concepto": "LIBRETA",
+      "definicion": "ES DONDE SE ANOTAN LAS VACUNAS QUE NOS PUSIERON.",
+      "ejemplo": "📒 CON LAS VACUNAS DE CADA EDAD."
+     },
+     {
+      "concepto": "HÁBITOS",
+      "definicion": "SON COSAS QUE HACEMOS SEGUIDO Y PUEDEN CUIDAR LA SALUD.",
+      "ejemplo": "🧼 MANOS LIMPIAS · 😴 DORMIR BIEN."
+     }
     ]
    }
   }
@@ -680,192 +938,415 @@
  "act": {
   "1": [
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ HACÍAS CUANDO ERAS BEBÉ?",
-    "o": [
-     "GATEABA",
-     "LEÍA LIBROS",
-     "ANDABA EN BICI"
-    ],
-    "r": {
-     "correcta": "GATEABA"
+    "t": "classify",
+    "p": "[[esquema]] ¿LO HACÍA DE BEBÉ O LO HACE AHORA?",
+    "o": {
+     "elementos": [
+      "🍼 TOMAR LA MAMADERA",
+      "🧸 GATEAR",
+      "👶 USAR PAÑALES",
+      "🚲 ANDAR EN BICI",
+      "📖 LEER CUENTOS",
+      "🍽️ COMER SOLO"
+     ],
+     "categorias": [
+      "DE BEBÉ",
+      "AHORA"
+     ]
     },
-    "e": "LOS BEBÉS GATEAN.",
+    "r": {
+     "categorias": {
+      "🍼 TOMAR LA MAMADERA": "DE BEBÉ",
+      "🧸 GATEAR": "DE BEBÉ",
+      "👶 USAR PAÑALES": "DE BEBÉ",
+      "🚲 ANDAR EN BICI": "AHORA",
+      "📖 LEER CUENTOS": "AHORA",
+      "🍽️ COMER SOLO": "AHORA"
+     }
+    },
+    "e": "AL CRECER APRENDEMOS COSAS NUEVAS.",
     "n": "aplicar"
    },
    {
-    "t": "true_false",
-    "p": "CRECER ES CAMBIAR.",
+    "t": "matching",
+    "p": "[[memorama]] UNÍ LO QUE HACÍA DE BEBÉ CON LO QUE HACE AHORA.",
+    "o": {
+     "izquierda": [
+      "🍼 MAMADERA",
+      "🧸 GATEABA",
+      "😭 LLORABA PARA PEDIR"
+     ],
+     "derecha": [
+      "🍽️ COME SOLO",
+      "🏃 CORRE",
+      "🗣️ PIDE CON PALABRAS"
+     ]
+    },
+    "r": {
+     "pares": {
+      "🍼 MAMADERA": "🍽️ COME SOLO",
+      "🧸 GATEABA": "🏃 CORRE",
+      "😭 LLORABA PARA PEDIR": "🗣️ PIDE CON PALABRAS"
+     }
+    },
+    "e": "CADA COSA CAMBIÓ AL CRECER.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] SOFI Y LUCAS TIENEN 7 AÑOS PERO MIDEN DISTINTO. ¿QUÉ PASA?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "CADA UNO CRECE A SU RITMO",
+     "UNO DE LOS DOS NO CRECE"
     ],
     "r": {
-     "correcta": "VERDADERO"
+     "correcta": "CADA UNO CRECE A SU RITMO"
     },
-    "e": "EL CUERPO Y LO QUE SABEMOS CAMBIAN.",
-    "n": "recordar"
+    "e": "NO TODOS CRECEMOS IGUAL DE RÁPIDO.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI ESCRIBIÓ SOBRE CRECER. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "CRECER ES CAMBIAR",
+      "TODOS CRECEMOS IGUAL DE RÁPIDO",
+      "DE BEBÉ GATEABA"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "CADA UNO CRECE A SU RITMO.",
+    "n": "error"
    }
   ],
   "2": [
    {
     "t": "ordering",
-    "p": "ORDENÁ LAS ETAPAS.",
+    "p": "[[etapas]] ORDENÁ LAS ETAPAS DE LA VIDA.",
     "o": [
-     "ADULTO",
-     "BEBÉ",
-     "ADOLESCENTE",
-     "NIÑO"
+     "🧑 ADOLESCENTE",
+     "👶 BEBÉ",
+     "👵 MAYOR",
+     "🧒 NIÑO",
+     "👩 ADULTO"
     ],
     "r": {
      "orden": [
-      "BEBÉ",
-      "NIÑO",
-      "ADOLESCENTE",
-      "ADULTO"
+      "👶 BEBÉ",
+      "🧒 NIÑO",
+      "🧑 ADOLESCENTE",
+      "👩 ADULTO",
+      "👵 MAYOR"
      ]
     },
-    "e": "DE CHIQUITO A GRANDE.",
-    "n": "analizar"
+    "e": "SIEMPRE EN ESE ORDEN.",
+    "n": "aplicar"
    },
    {
-    "t": "multiple_choice",
-    "p": "¿QUIÉN NECESITA PAÑALES?",
-    "o": [
-     "EL BEBÉ",
-     "EL ADULTO"
-    ],
-    "r": {
-     "correcta": "EL BEBÉ"
-    },
-    "e": "TODAVÍA NO VA AL BAÑO SOLO.",
-    "n": "aplicar"
-   }
-  ],
-  "3": [
-   {
     "t": "matching",
-    "p": "UNÍ CADA ALIMENTO CON SU GRUPO.",
+    "p": "[[causas]] UNÍ CADA EDAD CON ALGO QUE NECESITA.",
     "o": {
      "izquierda": [
-      "MANZANA",
-      "QUESO",
-      "HUEVO"
+      "👶 BEBÉ",
+      "🧒 NIÑO",
+      "👵 ABUELO"
      ],
      "derecha": [
-      "FRUTAS",
-      "LÁCTEOS",
-      "CARNES Y HUEVOS"
+      "QUE LO ALIMENTEN",
+      "IR A LA ESCUELA",
+      "CONTROLES DEL MÉDICO"
      ]
     },
     "r": {
      "pares": {
-      "MANZANA": "FRUTAS",
-      "QUESO": "LÁCTEOS",
-      "HUEVO": "CARNES Y HUEVOS"
+      "👶 BEBÉ": "QUE LO ALIMENTEN",
+      "🧒 NIÑO": "IR A LA ESCUELA",
+      "👵 ABUELO": "CONTROLES DEL MÉDICO"
      }
     },
-    "e": "CADA UNO TIENE SU GRUPO.",
+    "e": "CADA EDAD NECESITA COSAS DISTINTAS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "TOCÁ LO QUE NECESITAN TODAS LAS EDADES.",
+    "o": [
+     "🍎 COMER BIEN",
+     "😴 DORMIR",
+     "❤️ CARIÑO",
+     "🍼 MAMADERA"
+    ],
+    "r": {
+     "correctas": [
+      "🍎 COMER BIEN",
+      "😴 DORMIR",
+      "❤️ CARIÑO"
+     ]
+    },
+    "e": "LA MAMADERA ES SOLO PARA BEBÉS.",
     "n": "analizar"
    },
    {
+    "t": "tap_text",
+    "p": "TOMI ORDENÓ LAS ETAPAS. TOCÁ LA QUE ESTÁ FUERA DE LUGAR.",
+    "o": {
+     "segmentos": [
+      "ADULTO",
+      "BEBÉ",
+      "NIÑO"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      0
+     ]
+    },
+    "e": "EL ORDEN ES BEBÉ, NIÑO, ADULTO.",
+    "n": "error"
+   }
+  ],
+  "3": [
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿DE QUÉ GRUPO ES?",
+    "o": {
+     "elementos": [
+      "🍎 MANZANA",
+      "🥬 LECHUGA",
+      "🧀 QUESO",
+      "🥣 YOGUR",
+      "🥚 HUEVO",
+      "🍗 POLLO"
+     ],
+     "categorias": [
+      "FRUTAS Y VERDURAS",
+      "LECHE Y QUESOS",
+      "CARNES Y HUEVOS"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🍎 MANZANA": "FRUTAS Y VERDURAS",
+      "🥬 LECHUGA": "FRUTAS Y VERDURAS",
+      "🧀 QUESO": "LECHE Y QUESOS",
+      "🥣 YOGUR": "LECHE Y QUESOS",
+      "🥚 HUEVO": "CARNES Y HUEVOS",
+      "🍗 POLLO": "CARNES Y HUEVOS"
+     }
+    },
+    "e": "CADA ALIMENTO TIENE SU GRUPO.",
+    "n": "aplicar"
+   },
+   {
     "t": "multiple_choice",
-    "p": "¿CUÁL ES LA MEJOR BEBIDA?",
+    "p": "[[comparar]] ¿CUÁL ES UN PLATO VARIADO?",
     "o": [
-     "EL AGUA",
-     "LA GASEOSA"
+     "🍝 FIDEOS, 🥚 HUEVO Y 🍅 TOMATE",
+     "🍬 CARAMELOS Y 🍫 CHOCOLATE"
     ],
     "r": {
-     "correcta": "EL AGUA"
+     "correcta": "🍝 FIDEOS, 🥚 HUEVO Y 🍅 TOMATE"
     },
-    "e": "EL AGUA ES SANA.",
+    "e": "TIENE ALIMENTOS DE VARIOS GRUPOS.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] LA MEJOR BEBIDA ES EL ___ . LAS GOLOSINAS, SOLO DE VEZ EN ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "AGUA"
+      ],
+      [
+       "CUANDO"
+      ]
+     ]
+    },
+    "e": "AGUA SIEMPRE, GOLOSINAS A VECES.",
     "n": "recordar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] SOFI ARMÓ GRUPOS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "🥕 ZANAHORIA: VERDURAS",
+      "🧀 QUESO: CARNES",
+      "🍞 PAN: CEREALES"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "EL QUESO ES DEL GRUPO LECHE Y QUESOS.",
+    "n": "error"
    }
   ],
   "4": [
    {
-    "t": "true_false",
-    "p": "LAS VACUNAS AYUDAN AL CUERPO A DEFENDERSE.",
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ LO QUE PASA CUANDO TOMI SE VACUNA.",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "LA ENFERMERA LE PONE LA VACUNA.",
+     "VA AL CENTRO DE SALUD.",
+     "LA ANOTAN EN LA LIBRETA."
     ],
     "r": {
-     "correcta": "VERDADERO"
+     "orden": [
+      "VA AL CENTRO DE SALUD.",
+      "LA ENFERMERA LE PONE LA VACUNA.",
+      "LA ANOTAN EN LA LIBRETA."
+     ]
     },
-    "e": "DE ALGUNAS ENFERMEDADES.",
-    "n": "recordar"
+    "e": "PRIMERO VA, DESPUÉS LO VACUNAN Y LO ANOTAN.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿CUIDA LA SALUD?",
+    "o": {
+     "elementos": [
+      "🧼 LAVARSE LAS MANOS",
+      "😴 DORMIR BIEN",
+      "🪥 CEPILLARSE LOS DIENTES",
+      "🍬 COMER SOLO GOLOSINAS",
+      "📱 PANTALLAS HASTA TARDE"
+     ],
+     "categorias": [
+      "CUIDA",
+      "NO CUIDA"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🧼 LAVARSE LAS MANOS": "CUIDA",
+      "😴 DORMIR BIEN": "CUIDA",
+      "🪥 CEPILLARSE LOS DIENTES": "CUIDA",
+      "🍬 COMER SOLO GOLOSINAS": "NO CUIDA",
+      "📱 PANTALLAS HASTA TARDE": "NO CUIDA"
+     }
+    },
+    "e": "LOS BUENOS HÁBITOS NOS CUIDAN.",
+    "n": "analizar"
    },
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ CUIDA LA SALUD?",
+    "p": "¿PARA QUÉ SIRVE UNA VACUNA?",
     "o": [
-     "LAVARSE LAS MANOS",
-     "NO DORMIR"
+     "PARA QUE EL CUERPO SE DEFIENDA",
+     "PARA CRECER MÁS ALTO",
+     "PARA NO IR A LA ESCUELA"
     ],
     "r": {
-     "correcta": "LAVARSE LAS MANOS"
+     "correcta": "PARA QUE EL CUERPO SE DEFIENDA"
     },
-    "e": "SACA LOS MICROBIOS.",
-    "n": "aplicar"
+    "e": "NOS PROTEGE DE ALGUNAS ENFERMEDADES.",
+    "n": "recordar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI HABLÓ DE LA SALUD. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "LAS VACUNAS NOS PROTEGEN",
+      "LAVARSE LAS MANOS NO SIRVE",
+      "DORMIR BIEN DA ENERGÍA"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "LAVARSE LAS MANOS SACA LOS MICROBIOS.",
+    "n": "error"
    }
   ],
   "5": [
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. CRECER ES…",
+    "p": "[[escape]] ¿QUÉ ETAPA VIENE DESPUÉS DE NIÑO?",
     "o": [
-     "CAMBIAR",
-     "QUEDARSE IGUAL"
-    ],
-    "r": {
-     "correcta": "CAMBIAR"
-    },
-    "e": "CAMBIAMOS.",
-    "tiempo": 30,
-    "n": "recordar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ¿QUÉ VA PRIMERO?",
-    "o": [
+     "ADOLESCENTE",
      "BEBÉ",
-     "ADULTO"
+     "MAYOR"
     ],
     "r": {
-     "correcta": "BEBÉ"
+     "correcta": "ADOLESCENTE"
     },
-    "e": "LA PRIMERA ETAPA.",
-    "tiempo": 30,
+    "e": "BEBÉ, NIÑO, ADOLESCENTE, ADULTO Y MAYOR.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:2,3,h,6;1,5,v,4;1,0,h,4;0,3,v,6]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) CAMBIAR Y HACERSE MÁS GRANDE ___ 2) PRIMERA ETAPA DE LA VIDA ___ 3) LA MEJOR BEBIDA ___ 4) AYUDA AL CUERPO A DEFENDERSE ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "CRECER",
+       "crecer"
+      ],
+      [
+       "BEBE",
+       "bebe"
+      ],
+      [
+       "AGUA",
+       "agua"
+      ],
+      [
+       "VACUNA",
+       "vacuna"
+      ]
+     ]
+    },
+    "e": "CRECER, BEBE, AGUA Y VACUNA.",
     "n": "recordar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. LAS GOLOSINAS SE COMEN…",
-    "o": [
-     "DE VEZ EN CUANDO",
-     "TODO EL DÍA"
-    ],
+    "t": "short_answer",
+    "p": "[[armar:AGUA:💧]] LA MEJOR BEBIDA PARA CRECER SANOS ES EL… ARMÁ LA PALABRA.",
+    "o": {},
     "r": {
-     "correcta": "DE VEZ EN CUANDO"
+     "acepta": [
+      "AGUA",
+      "agua",
+      "Agua",
+      "EL AGUA",
+      "el agua",
+      "El agua"
+     ]
     },
-    "e": "NO AYUDAN A CRECER.",
-    "tiempo": 30,
+    "e": "EL AGUA ES LA MEJOR BEBIDA.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. LAS VACUNAS SE ANOTAN EN LA…",
+    "p": "¿QUÉ HÁBITO CUIDA LA SALUD?",
     "o": [
-     "LIBRETA",
-     "HELADERA"
+     "🪥 CEPILLARSE LOS DIENTES",
+     "🍬 COMER SOLO GOLOSINAS",
+     "📱 DORMIR TARDE"
     ],
     "r": {
-     "correcta": "LIBRETA"
+     "correcta": "🪥 CEPILLARSE LOS DIENTES"
     },
-    "e": "LA LIBRETA DE VACUNAS.",
-    "tiempo": 30,
-    "n": "recordar"
+    "e": "LOS DIENTES LIMPIOS ESTÁN SANOS.",
+    "n": "aplicar"
    }
   ]
  },
@@ -874,71 +1355,63 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ CAMBIA CUANDO CRECEMOS?",
+    "p": "¿QUÉ ES CRECER?",
     "o": [
-     "EL CUERPO CRECE",
-     "EL NOMBRE",
-     "NADA DE NADA"
+     "CAMBIAR Y APRENDER",
+     "QUEDARSE SIEMPRE IGUAL",
+     "SOLO COMER MUCHO"
     ],
     "r": {
-     "correcta": "EL CUERPO CRECE"
+     "correcta": "CAMBIAR Y APRENDER"
     },
-    "e": "Y APRENDEMOS COSAS NUEVAS.",
+    "e": "EL CUERPO SE AGRANDA Y APRENDEMOS.",
     "n": "recordar"
    }
   ],
   [
    1,
    {
-    "t": "true_false",
-    "p": "TODOS CRECEMOS IGUAL DE RÁPIDO.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "FALSO"
+    "t": "classify",
+    "p": "¿DE BEBÉ O AHORA?",
+    "o": {
+     "elementos": [
+      "🧸 GATEAR",
+      "🍼 MAMADERA",
+      "🚲 ANDAR EN BICI",
+      "📖 LEER"
+     ],
+     "categorias": [
+      "DE BEBÉ",
+      "AHORA"
+     ]
     },
-    "e": "CADA UNO A SU RITMO.",
-    "n": "error"
+    "r": {
+     "categorias": {
+      "🧸 GATEAR": "DE BEBÉ",
+      "🍼 MAMADERA": "DE BEBÉ",
+      "🚲 ANDAR EN BICI": "AHORA",
+      "📖 LEER": "AHORA"
+     }
+    },
+    "e": "AL CRECER CAMBIAMOS.",
+    "n": "aplicar"
    }
   ],
   [
    1,
    {
-    "t": "short_answer",
-    "p": "ANTES GATEABA. AHORA… (ESCRIBÍ ALGO QUE HACÉS)",
-    "o": {},
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE TODOS CRECEN IGUAL DE RÁPIDO. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, CADA UNO A SU RITMO",
+     "SÍ, TODOS IGUAL",
+     "NO, NADIE CRECE"
+    ],
     "r": {
-     "acepta": [
-      "CORRO",
-      "corro",
-      "Corro",
-      "CAMINO",
-      "camino",
-      "Camino",
-      "LEO",
-      "leo",
-      "Leo",
-      "ESCRIBO",
-      "escribo",
-      "Escribo",
-      "SALTO",
-      "salto",
-      "Salto",
-      "JUEGO",
-      "juego",
-      "Juego",
-      "CORRE",
-      "corre",
-      "Corre",
-      "CAMINA",
-      "camina",
-      "Camina"
-     ]
+     "correcta": "NO, CADA UNO A SU RITMO"
     },
-    "e": "POR EJEMPLO: CORRO.",
-    "n": "aplicar"
+    "e": "CHICOS DE LA MISMA EDAD MIDEN DISTINTO.",
+    "n": "error"
    }
   ],
   [
@@ -947,107 +1420,93 @@
     "t": "ordering",
     "p": "ORDENÁ LAS ETAPAS.",
     "o": [
-     "NIÑO",
-     "ADULTO",
-     "BEBÉ"
+     "👩 ADULTO",
+     "🧒 NIÑO",
+     "👶 BEBÉ",
+     "🧑 ADOLESCENTE"
     ],
     "r": {
      "orden": [
-      "BEBÉ",
-      "NIÑO",
-      "ADULTO"
+      "👶 BEBÉ",
+      "🧒 NIÑO",
+      "🧑 ADOLESCENTE",
+      "👩 ADULTO"
      ]
     },
-    "e": "BEBÉ, NIÑO, ADULTO.",
-    "n": "analizar"
+    "e": "DE LA PRIMERA A LA ÚLTIMA.",
+    "n": "aplicar"
    }
   ],
   [
    2,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ NECESITAMOS TODOS?",
+    "p": "¿QUIÉN NECESITA QUE LO ALIMENTEN Y LO BAÑEN?",
     "o": [
-     "COMER, DORMIR Y JUGAR",
-     "SOLO MIRAR TELE"
+     "UN BEBÉ",
+     "UN ADULTO",
+     "UN ADOLESCENTE"
     ],
     "r": {
-     "correcta": "COMER, DORMIR Y JUGAR"
+     "correcta": "UN BEBÉ"
     },
-    "e": "Y QUE NOS QUIERAN.",
+    "e": "TODAVÍA NO PUEDE SOLO.",
     "n": "aplicar"
    }
   ],
   [
    2,
    {
-    "t": "short_answer",
-    "p": "¿QUIÉN USA MAMADERA?",
-    "o": {},
+    "t": "multi_select",
+    "p": "TOCÁ LO QUE NECESITAN TODAS LAS EDADES.",
+    "o": [
+     "COMER BIEN",
+     "DORMIR",
+     "CARIÑO",
+     "PAÑALES"
+    ],
     "r": {
-     "acepta": [
-      "EL BEBÉ",
-      "el bebé",
-      "El bebé",
-      "BEBÉ",
-      "bebé",
-      "Bebé",
-      "bebe",
-      "bebe",
-      "Bebe",
-      "el bebe",
-      "el bebe",
-      "El bebe",
-      "LOS BEBÉS",
-      "los bebés",
-      "Los bebés"
+     "correctas": [
+      "COMER BIEN",
+      "DORMIR",
+      "CARIÑO"
      ]
     },
-    "e": "EL BEBÉ.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "matching",
-    "p": "UNÍ CADA ALIMENTO CON SU GRUPO.",
-    "o": {
-     "izquierda": [
-      "ZANAHORIA",
-      "YOGUR",
-      "PAN"
-     ],
-     "derecha": [
-      "VERDURAS",
-      "LÁCTEOS",
-      "CEREALES"
-     ]
-    },
-    "r": {
-     "pares": {
-      "ZANAHORIA": "VERDURAS",
-      "YOGUR": "LÁCTEOS",
-      "PAN": "CEREALES"
-     }
-    },
-    "e": "CADA UNO TIENE SU GRUPO.",
+    "e": "LOS PAÑALES SON PARA BEBÉS.",
     "n": "analizar"
    }
   ],
   [
    3,
    {
-    "t": "true_false",
-    "p": "PARA CRECER SANOS HAY QUE COMER VARIADO.",
+    "t": "multiple_choice",
+    "p": "¿DE QUÉ GRUPO ES LA ZANAHORIA 🥕?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "FRUTAS Y VERDURAS",
+     "LECHE Y QUESOS",
+     "CARNES Y HUEVOS"
     ],
     "r": {
-     "correcta": "VERDADERO"
+     "correcta": "FRUTAS Y VERDURAS"
     },
-    "e": "DE TODO UN POCO.",
+    "e": "ES UNA VERDURA.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "¿CUÁL ES LA MEJOR BEBIDA?",
+    "o": [
+     "EL AGUA 💧",
+     "LA GASEOSA 🥤",
+     "EL JUGO EN POLVO"
+    ],
+    "r": {
+     "correcta": "EL AGUA 💧"
+    },
+    "e": "TOMAMOS MUCHA AGUA.",
     "n": "recordar"
    }
   ],
@@ -1055,15 +1514,16 @@
    3,
    {
     "t": "multiple_choice",
-    "p": "TOMI COME SOLO GOLOSINAS. ¿QUÉ LE FALTA?",
+    "p": "TOMI DICE QUE PUEDE COMER SOLO GOLOSINAS. ¿QUÉ LE DECÍS?",
     "o": [
-     "COMER VARIADO",
-     "MÁS GOLOSINAS"
+     "QUE COMA DE TODOS LOS GRUPOS",
+     "QUE TIENE RAZÓN",
+     "QUE COMA SOLO PAN"
     ],
     "r": {
-     "correcta": "COMER VARIADO"
+     "correcta": "QUE COMA DE TODOS LOS GRUPOS"
     },
-    "e": "FRUTAS, VERDURAS, LECHE…",
+    "e": "LAS GOLOSINAS, SOLO A VECES.",
     "n": "error"
    }
   ],
@@ -1071,80 +1531,80 @@
    4,
    {
     "t": "multiple_choice",
-    "p": "¿DÓNDE SE PONEN LAS VACUNAS?",
+    "p": "¿DÓNDE NOS PONEN LAS VACUNAS?",
     "o": [
      "EN EL CENTRO DE SALUD",
+     "EN EL KIOSCO",
      "EN LA PLAZA"
     ],
     "r": {
      "correcta": "EN EL CENTRO DE SALUD"
     },
-    "e": "LAS PONE EL PERSONAL DE SALUD.",
-    "n": "recordar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "short_answer",
-    "p": "ESCRIBÍ UN HÁBITO QUE CUIDA LA SALUD.",
-    "o": {},
-    "r": {
-     "acepta": [
-      "LAVARSE LAS MANOS",
-      "lavarse las manos",
-      "Lavarse las manos",
-      "LAVARME LAS MANOS",
-      "lavarme las manos",
-      "Lavarme las manos",
-      "DORMIR",
-      "dormir",
-      "Dormir",
-      "DORMIR BIEN",
-      "dormir bien",
-      "Dormir bien",
-      "COMER BIEN",
-      "comer bien",
-      "Comer bien",
-      "COMER VARIADO",
-      "comer variado",
-      "Comer variado",
-      "JUGAR",
-      "jugar",
-      "Jugar",
-      "VACUNARSE",
-      "vacunarse",
-      "Vacunarse",
-      "TOMAR AGUA",
-      "tomar agua",
-      "Tomar agua",
-      "BAÑARSE",
-      "bañarse",
-      "Bañarse",
-      "CEPILLARSE LOS DIENTES",
-      "cepillarse los dientes",
-      "Cepillarse los dientes"
-     ]
-    },
-    "e": "POR EJEMPLO: LAVARSE LAS MANOS.",
+    "e": "LAS PONE UNA ENFERMERA O UN ENFERMERO.",
     "n": "aplicar"
    }
   ],
   [
    4,
    {
-    "t": "true_false",
-    "p": "LAVARSE LAS MANOS NO SIRVE PARA NADA.",
+    "t": "multiple_choice",
+    "p": "¿DÓNDE SE ANOTAN LAS VACUNAS?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "EN LA LIBRETA DE VACUNAS",
+     "EN EL CUADERNO DE CLASE",
+     "EN NINGÚN LADO"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correcta": "EN LA LIBRETA DE VACUNAS"
     },
-    "e": "NOS PROTEGE DE MICROBIOS.",
+    "e": "ASÍ SABEMOS CUÁLES NOS PUSIERON.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "classify",
+    "p": "¿CUIDA LA SALUD?",
+    "o": {
+     "elementos": [
+      "🧼 LAVARSE LAS MANOS",
+      "😴 DORMIR BIEN",
+      "🍬 SOLO GOLOSINAS"
+     ],
+     "categorias": [
+      "CUIDA",
+      "NO CUIDA"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🧼 LAVARSE LAS MANOS": "CUIDA",
+      "😴 DORMIR BIEN": "CUIDA",
+      "🍬 SOLO GOLOSINAS": "NO CUIDA"
+     }
+    },
+    "e": "LOS BUENOS HÁBITOS NOS CUIDAN.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE LAVARSE LAS MANOS NO SIRVE. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, SACA LOS MICROBIOS",
+     "SÍ, NO SIRVE",
+     "SOLO SIRVE A LA NOCHE"
+    ],
+    "r": {
+     "correcta": "NO, SACA LOS MICROBIOS"
+    },
+    "e": "NOS LAVAMOS ANTES DE COMER Y DESPUÉS DEL BAÑO.",
     "n": "error"
    }
   ]
- ]
+ ],
+ "actualizar_preguntas": true
 }
