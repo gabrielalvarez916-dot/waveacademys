@@ -348,6 +348,10 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Sociales | `carga_transp` / `carga_transp_x` · `cuanta_carga` / `cuanta_carga_x` | Camión, tren y barco de carga: por dónde van y qué llevan; cuánta carga y el viaje combinado. Práctica: qué transporte es; ordenar por carga o el viaje. |
 | Sociales | `viaje_lechuga` / `viaje_lechuga_x` · `mercado_central` / `mercado_central_x` | De la quinta a la mesa y el mercado central con sus trabajadores. Práctica: ordenar el viaje; quién es. |
 | Sociales | `mapa_recorrido` / `mapa_recorrido_x` · `referencias_mapa` / `referencias_mapa_x` | Mapa visto desde arriba con recorridos (Lola, camión, Tomi) y cuadro de referencias. Práctica: por dónde pasa y dónde termina; qué lugar es cada dibujito. |
+| Sociales | `casa_colonial` / `casa_colonial_x` · `aljibe_patio` / `aljibe_patio_x` | Plano de la casa colonial que se arma (zaguán, patio, habitaciones, aljibe, tejas); el agua del aljibe y casas ricas / ranchos. Práctica: qué parte es; preguntas del aljibe. |
+| Sociales | `velas_sebo` / `velas_sebo_x` · `farolero` / `farolero_x` | Sin luz eléctrica: velas de sebo; el trabajo del farolero paso a paso. Práctica: antes / hoy; ordenar el trabajo. |
+| Sociales | `vendedores_col` / `vendedores_col_x` · `desiguales_col` / `desiguales_col_x` | Vendedores de la colonia (aguatero, lechero, mazamorrera, velero); no todos tenían los mismos derechos y hoy la ley dice que somos libres e iguales. Práctica: qué trabajo es; colonia u hoy. |
+| Sociales | `cambio_col` / `cambio_col_x` · `sigue_igual` / `sigue_igual_x` | Qué cambió (agua, luz, transporte) y qué sigue igual (comer en familia, rayuela, mancha, empanadas, mazamorra). Práctica: qué usamos hoy; cambió / sigue igual. |
 | Sociales | `tiempo` (agregado) | con `modo: dia` y `may: true`, todo en mayúscula |
 | Sociales | `plano` / `plano_x` | plano del barrio, puntos cardinales y recorridos |
 | Sociales | `campo_ciudad` / `campo_ciudad_x` | — |

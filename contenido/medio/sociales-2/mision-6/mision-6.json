@@ -139,13 +139,15 @@
     }
    ],
    "carpeta": [
-    "Pista: «Es el pasillo de entrada de la casa colonial, entre la puerta de calle y el patio». ¿Qué parte de la casa es?",
-    "Pista: «Es el pozo del patio donde se juntaba el agua de lluvia». ¿Qué parte de la casa es?",
-    "Lola dice que en la casa colonial había canillas. ¿Tiene razón?"
+    "PISTA: «ES EL PASILLO DE ENTRADA DE LA CASA COLONIAL, ENTRE LA PUERTA DE CALLE Y EL PATIO». ¿QUÉ PARTE DE LA CASA ES?",
+    "PISTA: «ES EL POZO DEL PATIO DONDE SE JUNTABA EL AGUA DE LLUVIA». ¿QUÉ PARTE DE LA CASA ES?",
+    "DIBUJÁ UNA CASA COLONIAL CON SU ZAGUÁN, SU PATIO Y SU ALJIBE.",
+    "LOLA DICE QUE EN LA CASA COLONIAL HABÍA CANILLAS. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -153,13 +155,13 @@
      "ZAGUÁN",
      "zaguán",
      "Zaguán",
-     "zaguan",
+     "ZAGUAN",
      "zaguan",
      "Zaguan",
      "EL ZAGUÁN",
      "el zaguán",
      "El zaguán",
-     "el zaguan",
+     "EL ZAGUAN",
      "el zaguan",
      "El zaguan"
     ],
@@ -172,6 +174,9 @@
      "El aljibe"
     ],
     [
+     "MI DIBUJO"
+    ],
+    [
      "NO",
      "no",
      "No"
@@ -181,9 +186,81 @@
     "incompleto": "ALJIBE.",
     "solo": "Tu dibujo.",
     "carpeta": [
-     "ZAGUÁN.",
-     "ALJIBE.",
-     "No: usaban el aljibe."
+     "EL ZAGUÁN.",
+     "EL ALJIBE.",
+     "EL ALJIBE VA EN EL PATIO.",
+     "NO. EL AGUA SALÍA DEL ALJIBE."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LA CASA COLONIAL",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA ÉPOCA COLONIAL FUE HACE MÁS DE DOSCIENTOS AÑOS; SUS CASAS TENÍAN ZAGUÁN, PATIO Y PAREDES MUY ANCHAS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "TECHOS DE TEJAS.",
+         "PAREDES DE ADOBE O LADRILLO.",
+         "CUARTOS ALREDEDOR DEL PATIO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "casa_colonial",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "casa_colonial_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "EL PATIO Y EL ALJIBE",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "COMO NO HABÍA CANILLAS, LA LLUVIA SE GUARDABA EN EL ALJIBE DEL PATIO Y SE SACABA CON BALDE."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL PATIO REUNÍA A LA FAMILIA.",
+         "LOS RICOS TENÍAN CASAS GRANDES.",
+         "LOS POBRES VIVÍAN EN RANCHOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "aljibe_patio",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "aljibe_patio_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "ÉPOCA COLONIAL",
+      "definicion": "FUE HACE MÁS DE DOSCIENTOS AÑOS, CON EL REY DE ESPAÑA.",
+      "ejemplo": "LA CASA DEL MUSEO 🏛️."
+     },
+     {
+      "concepto": "ZAGUÁN",
+      "definicion": "ES EL PASILLO ENTRE LA PUERTA DE CALLE Y EL PATIO.",
+      "ejemplo": "LA ENTRADA DE LA CASA 🚪."
+     },
+     {
+      "concepto": "ALJIBE",
+      "definicion": "ES EL POZO DEL PATIO QUE JUNTABA EL AGUA DE LLUVIA.",
+      "ejemplo": "SE SACABA CON BALDE 🪣."
+     }
     ]
    }
   },
@@ -318,13 +395,15 @@
     }
    ],
    "carpeta": [
-    "Tarjeta: «Se iluminaban con velas de sebo 🕯️». ¿Es de antes o de hoy?",
-    "Tarjeta: «Se ilumina con lamparitas eléctricas 💡». ¿Es de antes o de hoy?",
-    "Lola dice que en la época colonial había lamparitas. ¿Tiene razón?"
+    "TARJETA: «SE ILUMINABAN CON VELAS DE SEBO 🕯️». ¿ES DE ANTES O DE HOY?",
+    "TARJETA: «SE ILUMINA CON LAMPARITAS ELÉCTRICAS 💡». ¿ES DE ANTES O DE HOY?",
+    "ESCRIBÍ LOS PASOS DEL FAROLERO.",
+    "LOLA DICE QUE EN LA ÉPOCA COLONIAL HABÍA LAMPARITAS. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -342,10 +421,10 @@
      "Hoy",
      "DE HOY",
      "de hoy",
-     "De hoy",
-     "AHORA",
-     "ahora",
-     "Ahora"
+     "De hoy"
+    ],
+    [
+     "MI RESPUESTA"
     ],
     [
      "NO",
@@ -357,9 +436,81 @@
     "incompleto": "FAROLERO.",
     "solo": "Lo que harías.",
     "carpeta": [
-     "ANTES.",
-     "HOY.",
-     "No: usaban velas."
+     "DE ANTES.",
+     "DE HOY.",
+     "SALE AL ATARDECER, SUBE CON LA ESCALERA Y PRENDE EL FAROL.",
+     "NO. USABAN VELAS."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "SIN LUZ ELÉCTRICA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EN LA COLONIA NO EXISTÍA LA ELECTRICIDAD: DE NOCHE SE ALUMBRABAN CON VELAS HECHAS DE GRASA DE VACA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "ESA GRASA SE LLAMA SEBO.",
+         "TENÍAN OLOR FUERTE.",
+         "HACÍAN HUMO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "velas_sebo",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "velas_sebo_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "EL FAROLERO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EL FAROLERO ERA QUIEN, CADA ATARDECER, IBA POR LA CALLE ENCENDIENDO UNO POR UNO LOS FAROLES."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LLEVABA UNA ESCALERA.",
+         "SUBÍA A CADA FAROL.",
+         "A LA MAÑANA LOS APAGABA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "farolero",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "farolero_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "VELA DE SEBO",
+      "definicion": "ES UNA VELA HECHA CON GRASA DE VACA.",
+      "ejemplo": "ALUMBRABA DE NOCHE 🕯️."
+     },
+     {
+      "concepto": "FAROL",
+      "definicion": "ES UNA LUZ DE LA CALLE QUE SE PRENDÍA CON FUEGO.",
+      "ejemplo": "EL FAROL DE LA ESQUINA 🏮."
+     },
+     {
+      "concepto": "FAROLERO",
+      "definicion": "ERA QUIEN PRENDÍA Y APAGABA LOS FAROLES.",
+      "ejemplo": "IBA CON SU ESCALERA 🪜."
+     }
     ]
    }
   },
@@ -498,13 +649,15 @@
     }
    ],
    "carpeta": [
-    "Pista: «Vendía agua del río por las calles con una carreta y un barril». ¿Qué trabajo es?",
-    "Pista: «Vendía mazamorra caliente por las calles». ¿Qué trabajo es?",
-    "En la colonia, las personas esclavizadas no podían elegir dónde vivir ni trabajar. Lola dice que en la colonia todos tenían los mismos derechos. ¿Tiene razón?"
+    "PISTA: «VENDÍA AGUA DEL RÍO POR LAS CALLES CON UNA CARRETA Y UN BARRIL». ¿QUÉ TRABAJO ES?",
+    "PISTA: «VENDÍA MAZAMORRA CALIENTE POR LAS CALLES». ¿QUÉ TRABAJO ES?",
+    "INVENTÁ EL GRITO DE UN VENDEDOR DE LA COLONIA.",
+    "EN LA COLONIA, LAS PERSONAS ESCLAVIZADAS NO PODÍAN ELEGIR DÓNDE VIVIR NI TRABAJAR. LOLA DICE QUE EN LA COLONIA TODOS TENÍAN LOS MISMOS DERECHOS. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -522,7 +675,16 @@
      "Mazamorrera",
      "LA MAZAMORRERA",
      "la mazamorrera",
-     "La mazamorrera"
+     "La mazamorrera",
+     "MAZAMORRERO",
+     "mazamorrero",
+     "Mazamorrero",
+     "EL MAZAMORRERO",
+     "el mazamorrero",
+     "El mazamorrero"
+    ],
+    [
+     "MI RESPUESTA"
     ],
     [
      "NO",
@@ -534,9 +696,81 @@
     "incompleto": "CABALLO.",
     "solo": "Tu grito de vendedor.",
     "carpeta": [
-     "AGUATERO.",
-     "MAZAMORRERA.",
-     "NO."
+     "EL AGUATERO.",
+     "LA MAZAMORRERA.",
+     "POR EJEMPLO: «¡MAZAMORRA CALIENTE!».",
+     "NO. ERA MUY INJUSTO."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "VENDEDORES DE LA CALLE",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EN LA COLONIA, MUCHOS VENDEDORES RECORRÍAN LAS CALLES GRITANDO LO QUE OFRECÍAN DE CASA EN CASA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL AGUATERO LLEVABA AGUA.",
+         "EL LECHERO IBA A CABALLO.",
+         "LA MAZAMORRERA VENDÍA POSTRE."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "vendedores_col",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "vendedores_col_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "NO TODOS ERAN IGUALES",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EN LA COLONIA NO TODOS TENÍAN LOS MISMOS DERECHOS; HOY LA LEY DICE QUE TODOS SOMOS LIBRES E IGUALES."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "UNOS MANDABAN.",
+         "HABÍA PERSONAS ESCLAVIZADAS.",
+         "ERA MUY INJUSTO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "desiguales_col",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "desiguales_col_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "AGUATERO",
+      "definicion": "VENDÍA AGUA DEL RÍO EN UNA CARRETA CON BARRIL.",
+      "ejemplo": "PASABA POR LAS CASAS 🛢️."
+     },
+     {
+      "concepto": "MAZAMORRA",
+      "definicion": "ES UN POSTRE DE MAÍZ Y LECHE.",
+      "ejemplo": "LA VENDÍA LA MAZAMORRERA 🥣."
+     },
+     {
+      "concepto": "PERSONA ESCLAVIZADA",
+      "definicion": "ERA OBLIGADA A TRABAJAR SIN PAGO Y SIN LIBERTAD.",
+      "ejemplo": "HOY ESO ESTÁ PROHIBIDO POR LA LEY 📜."
+     }
     ]
    }
   },
@@ -670,12 +904,14 @@
     }
    ],
    "carpeta": [
-    "Tarjeta: «Antes se viajaba en carreta; hoy, en auto o colectivo». ¿Cambió o sigue igual?",
-    "Tarjeta: «Antes y hoy las familias festejan juntas los cumpleaños». ¿Cambió o sigue igual?",
-    "Lola dice que todo cambió desde la época colonial. ¿Tiene razón?"
+    "TARJETA: «ANTES SE VIAJABA EN CARRETA; HOY, EN AUTO O COLECTIVO». ¿CAMBIÓ O SIGUE IGUAL?",
+    "TARJETA: «ANTES Y HOY LAS FAMILIAS FESTEJAN JUNTAS LOS CUMPLEAÑOS». ¿CAMBIÓ O SIGUE IGUAL?",
+    "PREGUNTALE A UN ABUELO A QUÉ JUGABA DE CHICO. ¿TODAVÍA SE JUEGA?",
+    "LOLA DICE QUE TODO CAMBIÓ DESDE LA ÉPOCA COLONIAL. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
-    "analizar",
+    "aplicar",
+    "aplicar",
     "analizar",
     "error"
    ],
@@ -684,7 +920,7 @@
      "CAMBIÓ",
      "cambió",
      "Cambió",
-     "cambio",
+     "CAMBIO",
      "cambio",
      "Cambio"
     ],
@@ -695,6 +931,9 @@
      "IGUAL",
      "igual",
      "Igual"
+    ],
+    [
+     "MI RESPUESTA"
     ],
     [
      "NO",
@@ -708,7 +947,79 @@
     "carpeta": [
      "CAMBIÓ.",
      "SIGUE IGUAL.",
-     "No: algunas cosas siguen igual."
+     "POR EJEMPLO: A LA RAYUELA; SÍ, SIGUE IGUAL.",
+     "NO. ALGUNAS COSAS SIGUEN IGUAL."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "QUÉ CAMBIÓ",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "COMPARANDO LA COLONIA CON HOY, VEMOS QUE CAMBIARON EL AGUA, LA LUZ Y LA FORMA DE VIAJAR."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "DEL ALJIBE A LA CANILLA.",
+         "DE LA VELA A LA LAMPARITA.",
+         "DE LA CARRETA AL AUTO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "cambio_col",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "cambio_col_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "QUÉ SIGUE IGUAL",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "HAY COSTUMBRES QUE NO CAMBIARON DESDE LA COLONIA, COMO COMER EN FAMILIA O JUGAR A LA RAYUELA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "JUGAMOS A LA MANCHA.",
+         "COMEMOS EMPANADAS.",
+         "TAMBIÉN MAZAMORRA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "sigue_igual",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "sigue_igual_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "CAMBIO",
+      "definicion": "ES ALGO QUE ANTES ERA DE UNA FORMA Y HOY ES DE OTRA.",
+      "ejemplo": "ANTES VELA 🕯️, HOY LAMPARITA 💡."
+     },
+     {
+      "concepto": "SIGUE IGUAL",
+      "definicion": "ES ALGO QUE HACÍAN ANTES Y HACEMOS HOY.",
+      "ejemplo": "JUGAR A LA RAYUELA 🔢."
+     },
+     {
+      "concepto": "COMPARAR",
+      "definicion": "ES MIRAR QUÉ CAMBIÓ Y QUÉ NO.",
+      "ejemplo": "ALJIBE 🕳️ Y CANILLA 🚰."
+     }
     ]
    }
   }
@@ -716,213 +1027,406 @@
  "act": {
   "1": [
    {
-    "t": "multiple_choice",
-    "p": "UNA FAMILIA COLONIAL NECESITA AGUA PARA COCINAR. ¿ADÓNDE VA?",
-    "o": [
-     "AL ALJIBE",
-     "A LA CANILLA"
-    ],
-    "r": {
-     "correcta": "AL ALJIBE"
-    },
-    "e": "NO HABÍA CANILLAS.",
-    "n": "aplicar",
-    "neutro": {
-     "p": "UNA FAMILIA DE HACE DOSCIENTOS AÑOS NECESITA AGUA. ¿ADÓNDE VA?"
-    }
-   },
-   {
     "t": "matching",
-    "p": "UNÍ CADA PARTE DE LA CASA.",
+    "p": "[[memorama]] UNÍ CADA PARTE CON LO QUE ES.",
     "o": {
      "izquierda": [
-      "ZAGUÁN",
-      "PATIO",
-      "ALJIBE"
+      "🚪 ZAGUÁN",
+      "🌿 PATIO",
+      "🕳️ ALJIBE"
      ],
      "derecha": [
-      "ENTRADA",
-      "EN EL MEDIO",
-      "AGUA"
+      "PASILLO DE ENTRADA",
+      "LUGAR DE LA FAMILIA",
+      "POZO DE AGUA DE LLUVIA"
      ]
     },
     "r": {
      "pares": {
-      "ZAGUÁN": "ENTRADA",
-      "PATIO": "EN EL MEDIO",
-      "ALJIBE": "AGUA"
+      "🚪 ZAGUÁN": "PASILLO DE ENTRADA",
+      "🌿 PATIO": "LUGAR DE LA FAMILIA",
+      "🕳️ ALJIBE": "POZO DE AGUA DE LLUVIA"
      }
     },
-    "e": "ASÍ ERA LA CASA.",
-    "n": "analizar"
-   }
-  ],
-  "2": [
-   {
-    "t": "multiple_choice",
-    "p": "SE HIZO DE NOCHE EN LA ÉPOCA COLONIAL. ¿CON QUÉ SE ALUMBRAN?",
-    "o": [
-     "CON VELAS",
-     "CON LAMPARITAS"
-    ],
-    "r": {
-     "correcta": "CON VELAS"
-    },
-    "e": "NO HABÍA ELECTRICIDAD.",
+    "e": "ASÍ ERA LA CASA COLONIAL.",
     "n": "aplicar"
    },
    {
     "t": "ordering",
-    "p": "ORDENÁ EL TRABAJO DEL FAROLERO.",
+    "p": "[[secuencia]] ORDENÁ CÓMO LLEGABA EL AGUA AL BALDE.",
     "o": [
-     "PRENDE EL FAROL",
-     "LLEGA EL ATARDECER",
-     "APOYA LA ESCALERA"
+     "🪣 LA SACABAN CON UN BALDE",
+     "🌧️ LLOVÍA",
+     "🕳️ SE JUNTABA EN EL ALJIBE"
     ],
     "r": {
      "orden": [
-      "LLEGA EL ATARDECER",
-      "APOYA LA ESCALERA",
-      "PRENDE EL FAROL"
+      "🌧️ LLOVÍA",
+      "🕳️ SE JUNTABA EN EL ALJIBE",
+      "🪣 LA SACABAN CON UN BALDE"
      ]
     },
-    "e": "PRIMERO SE HACE DE NOCHE.",
-    "n": "analizar"
+    "e": "NO HABÍA CANILLAS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "EL POZO DEL PATIO QUE JUNTABA AGUA DE LLUVIA ES EL ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "ALJIBE"
+      ]
+     ]
+    },
+    "e": "ESTABA EN EL PATIO.",
+    "n": "recordar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LOLA HABLÓ DE LA CASA COLONIAL. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "TENÍA UN PATIO",
+      "TENÍA CANILLAS EN LA COCINA",
+      "LOS TECHOS ERAN DE TEJAS"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "EL AGUA SALÍA DEL ALJIBE.",
+    "n": "error"
+   }
+  ],
+  "2": [
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿ANTES O HOY?",
+    "o": {
+     "elementos": [
+      "🕯️ VELA DE SEBO",
+      "🏮 FAROLERO",
+      "💡 LAMPARITA",
+      "🔦 LINTERNA"
+     ],
+     "categorias": [
+      "ANTES",
+      "HOY"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🕯️ VELA DE SEBO": "ANTES",
+      "🏮 FAROLERO": "ANTES",
+      "💡 LAMPARITA": "HOY",
+      "🔦 LINTERNA": "HOY"
+     }
+    },
+    "e": "EN LA COLONIA NO HABÍA ELECTRICIDAD.",
+    "n": "aplicar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ EL TRABAJO DEL FAROLERO.",
+    "o": [
+     "🔥 ENCIENDE EL FAROL",
+     "🌇 SALE AL ATARDECER",
+     "🌅 A LA MAÑANA LO APAGA",
+     "🪜 SUBE CON LA ESCALERA"
+    ],
+    "r": {
+     "orden": [
+      "🌇 SALE AL ATARDECER",
+      "🪜 SUBE CON LA ESCALERA",
+      "🔥 ENCIENDE EL FAROL",
+      "🌅 A LA MAÑANA LO APAGA"
+     ]
+    },
+    "e": "¡TODOS LOS DÍAS!",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "¿DE QUÉ SE HACÍAN MUCHAS VELAS?",
+    "o": [
+     "DE SEBO, GRASA DE VACA",
+     "DE PLÁSTICO",
+     "DE VIDRIO"
+    ],
+    "r": {
+     "correcta": "DE SEBO, GRASA DE VACA"
+    },
+    "e": "TENÍAN OLOR FUERTE Y HUMO.",
+    "n": "recordar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LOLA HABLÓ DE LA LUZ EN LA COLONIA. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "USABAN VELAS",
+      "HABÍA LAMPARITAS ELÉCTRICAS",
+      "EL FAROLERO PRENDÍA LOS FAROLES"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "NO HABÍA ELECTRICIDAD.",
+    "n": "error"
    }
   ],
   "3": [
    {
     "t": "matching",
-    "p": "UNÍ CADA VENDEDOR CON LO QUE VENDÍA.",
+    "p": "[[causas]] UNÍ CADA VENDEDOR CON LO QUE VENDÍA.",
     "o": {
      "izquierda": [
-      "AGUATERO",
-      "LECHERO",
-      "MAZAMORRERA"
+      "🛢️ AGUATERO",
+      "🐴 LECHERO",
+      "🥣 MAZAMORRERA"
      ],
      "derecha": [
-      "AGUA",
+      "AGUA DEL RÍO",
       "LECHE",
       "MAZAMORRA"
      ]
     },
     "r": {
      "pares": {
-      "AGUATERO": "AGUA",
-      "LECHERO": "LECHE",
-      "MAZAMORRERA": "MAZAMORRA"
+      "🛢️ AGUATERO": "AGUA DEL RÍO",
+      "🐴 LECHERO": "LECHE",
+      "🥣 MAZAMORRERA": "MAZAMORRA"
      }
     },
-    "e": "EL NOMBRE AYUDA.",
+    "e": "ANUNCIABAN A LOS GRITOS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "¿ÉPOCA COLONIAL U HOY?",
+    "o": {
+     "elementos": [
+      "⛓️ PERSONAS ESCLAVIZADAS",
+      "👑 UNOS POCOS MANDABAN",
+      "📜 TODOS SOMOS LIBRES",
+      "🤝 TODOS SOMOS IGUALES"
+     ],
+     "categorias": [
+      "COLONIA",
+      "HOY"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "⛓️ PERSONAS ESCLAVIZADAS": "COLONIA",
+      "👑 UNOS POCOS MANDABAN": "COLONIA",
+      "📜 TODOS SOMOS LIBRES": "HOY",
+      "🤝 TODOS SOMOS IGUALES": "HOY"
+     }
+    },
+    "e": "HOY LO DICE LA LEY.",
     "n": "analizar"
    },
    {
-    "t": "true_false",
-    "p": "JUAN DICE QUE EN ESA ÉPOCA TODOS TENÍAN LOS MISMOS DERECHOS.",
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿QUÉ ERA LA MAZAMORRA?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "UN POSTRE DE MAÍZ Y LECHE",
+     "UNA BEBIDA CON GAS"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correcta": "UN POSTRE DE MAÍZ Y LECHE"
     },
-    "e": "NO ERAN IGUALES.",
+    "e": "TODAVÍA LA COMEMOS.",
+    "n": "recordar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LOLA HABLÓ DE LA COLONIA. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EL AGUATERO VENDÍA AGUA",
+      "TODOS TENÍAN LOS MISMOS DERECHOS",
+      "EL LECHERO LLEGABA A CABALLO"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "NO TODOS ERAN IGUALES.",
     "n": "error"
    }
   ],
   "4": [
    {
+    "t": "classify",
+    "p": "[[esquema]] ¿CAMBIÓ O SIGUE IGUAL?",
+    "o": {
+     "elementos": [
+      "🕳️ ALJIBE ➜ 🚰 CANILLA",
+      "🐴 CARRETA ➜ 🚗 AUTO",
+      "🔢 JUGAR A LA RAYUELA",
+      "🥟 COMER EMPANADAS"
+     ],
+     "categorias": [
+      "CAMBIÓ",
+      "SIGUE IGUAL"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🕳️ ALJIBE ➜ 🚰 CANILLA": "CAMBIÓ",
+      "🐴 CARRETA ➜ 🚗 AUTO": "CAMBIÓ",
+      "🔢 JUGAR A LA RAYUELA": "SIGUE IGUAL",
+      "🥟 COMER EMPANADAS": "SIGUE IGUAL"
+     }
+    },
+    "e": "ALGUNAS COSAS CAMBIAN Y OTRAS NO.",
+    "n": "analizar"
+   },
+   {
     "t": "matching",
-    "p": "UNÍ: ¿ANTES O HOY?",
+    "p": "[[memorama]] UNÍ LO DE ANTES CON LO DE HOY.",
     "o": {
      "izquierda": [
-      "ALJIBE",
-      "CANILLA"
+      "🕳️ ALJIBE",
+      "🕯️ VELA",
+      "🐴 CARRETA"
      ],
      "derecha": [
-      "ANTES",
-      "HOY"
+      "CANILLA",
+      "LAMPARITA",
+      "AUTO"
      ]
     },
     "r": {
      "pares": {
-      "ALJIBE": "ANTES",
-      "CANILLA": "HOY"
+      "🕳️ ALJIBE": "CANILLA",
+      "🕯️ VELA": "LAMPARITA",
+      "🐴 CARRETA": "AUTO"
      }
     },
-    "e": "COMPARÁ.",
-    "n": "analizar"
+    "e": "ESO CAMBIÓ.",
+    "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "LA FAMILIA DE LOLA COME EMPANADAS JUNTA. ¿ESO CAMBIÓ O SIGUE IGUAL?",
+    "p": "[[comparar]] ¿QUÉ SIGUE IGUAL DESDE LA COLONIA?",
     "o": [
-     "SIGUE IGUAL",
-     "CAMBIÓ"
+     "JUGAR A LA MANCHA",
+     "ALUMBRARSE CON VELAS DE SEBO"
     ],
     "r": {
-     "correcta": "SIGUE IGUAL"
+     "correcta": "JUGAR A LA MANCHA"
     },
-    "e": "SE HACE DESDE HACE MUCHO.",
+    "e": "LOS CHICOS SIGUEN JUGANDO.",
     "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "LO QUE HACÍAN ANTES Y HACEMOS HOY ___ IGUAL.",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "SIGUE"
+      ]
+     ]
+    },
+    "e": "COMO COMER EN FAMILIA.",
+    "n": "recordar"
    }
   ],
   "5": [
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. EL AGUA ESTABA EN EL…",
+    "p": "[[escape]] ¿QUIÉN PRENDÍA LOS FAROLES DE LA CALLE?",
     "o": [
-     "ALJIBE",
-     "LAVARROPAS"
+     "EL FAROLERO",
+     "EL AGUATERO",
+     "EL LECHERO"
     ],
     "r": {
-     "correcta": "ALJIBE"
+     "correcta": "EL FAROLERO"
     },
-    "e": "EN EL PATIO.",
-    "tiempo": 30,
+    "e": "IBA CON SU ESCALERA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:1,1,v,6;0,4,v,4;0,6,v,5;1,0,h,7]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) POZO DE AGUA DE LLUVIA ___ 2) ALUMBRABA DE NOCHE ___ 3) LUGAR DE LA FAMILIA ___ 4) JUEGO QUE SIGUE IGUAL ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "ALJIBE",
+       "aljibe"
+      ],
+      [
+       "VELA",
+       "vela"
+      ],
+      [
+       "PATIO",
+       "patio"
+      ],
+      [
+       "RAYUELA",
+       "rayuela"
+      ]
+     ]
+    },
+    "e": "ALJIBE, VELA, PATIO Y RAYUELA.",
     "n": "recordar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. LAS VELAS ERAN DE…",
-    "o": [
-     "SEBO",
-     "PLÁSTICO"
-    ],
+    "t": "short_answer",
+    "p": "[[armar:ZAGUAN:🚪]] ES EL PASILLO DE ENTRADA DE LA CASA COLONIAL. ES EL… ARMÁ LA PALABRA.",
+    "o": {},
     "r": {
-     "correcta": "SEBO"
+     "acepta": [
+      "ZAGUAN",
+      "zaguan",
+      "Zaguan",
+      "ZAGUÁN",
+      "zaguán",
+      "Zaguán",
+      "EL ZAGUAN",
+      "el zaguan",
+      "El zaguan",
+      "EL ZAGUÁN",
+      "el zaguán",
+      "El zaguán"
+     ]
     },
-    "e": "GRASA DE VACA.",
-    "tiempo": 30,
-    "n": "recordar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. VENDÍA AGUA EL…",
-    "o": [
-     "AGUATERO",
-     "FAROLERO"
-    ],
-    "r": {
-     "correcta": "AGUATERO"
-    },
-    "e": "CON SU CARRO.",
-    "tiempo": 30,
+    "e": "UNE LA CALLE CON EL PATIO.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. HOY LA LUZ ES…",
+    "p": "¿POR QUÉ HOY TODAS LAS PERSONAS SON LIBRES?",
     "o": [
-     "ELÉCTRICA",
-     "DE SEBO"
+     "PORQUE LO DICE LA LEY",
+     "PORQUE HAY CANILLAS",
+     "PORQUE HAY FAROLES"
     ],
     "r": {
-     "correcta": "ELÉCTRICA"
+     "correcta": "PORQUE LO DICE LA LEY"
     },
-    "e": "CON LAMPARITAS.",
-    "tiempo": 30,
-    "n": "aplicar"
+    "e": "TODOS SOMOS IGUALES.",
+    "n": "analizar"
    }
   ]
  },
@@ -931,232 +1435,253 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "ENTRÁS A UNA CASA COLONIAL. ¿POR DÓNDE PASÁS PRIMERO?",
+    "p": "¿CUÁNDO FUE LA ÉPOCA COLONIAL?",
     "o": [
-     "POR EL ZAGUÁN",
-     "POR EL ALJIBE"
+     "HACE MÁS DE 200 AÑOS",
+     "EL AÑO PASADO",
+     "AYER"
     ],
     "r": {
-     "correcta": "POR EL ZAGUÁN"
+     "correcta": "HACE MÁS DE 200 AÑOS"
     },
-    "e": "ES LA ENTRADA.",
+    "e": "DEPENDÍAMOS DEL REY DE ESPAÑA.",
+    "n": "recordar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "matching",
+    "p": "UNÍ CADA PARTE CON LO QUE ES.",
+    "o": {
+     "izquierda": [
+      "ZAGUÁN",
+      "PATIO",
+      "ALJIBE"
+     ],
+     "derecha": [
+      "PASILLO DE ENTRADA",
+      "CENTRO DE LA CASA",
+      "POZO DE AGUA"
+     ]
+    },
+    "r": {
+     "pares": {
+      "ZAGUÁN": "PASILLO DE ENTRADA",
+      "PATIO": "CENTRO DE LA CASA",
+      "ALJIBE": "POZO DE AGUA"
+     }
+    },
+    "e": "ASÍ ERA LA CASA COLONIAL.",
     "n": "aplicar"
    }
   ],
   [
    1,
    {
-    "t": "ordering",
-    "p": "ORDENÁ: CÓMO SACABAN AGUA DEL ALJIBE.",
+    "t": "multiple_choice",
+    "p": "LOLA DICE QUE EN LA CASA COLONIAL HABÍA CANILLAS. ¿TIENE RAZÓN?",
     "o": [
-     "SUBÍAN EL AGUA",
-     "IBAN AL PATIO",
-     "BAJABAN EL BALDE"
+     "NO, HABÍA ALJIBE",
+     "SÍ, HABÍA CANILLAS",
+     "NO, HABÍA DUCHAS"
+    ],
+    "r": {
+     "correcta": "NO, HABÍA ALJIBE"
+    },
+    "e": "JUNTABAN AGUA DE LLUVIA.",
+    "n": "error"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "TARJETA: «SE ILUMINABAN CON VELAS DE SEBO». ¿ES DE ANTES O DE HOY?",
+    "o": [
+     "DE ANTES",
+     "DE HOY",
+     "DE MAÑANA"
+    ],
+    "r": {
+     "correcta": "DE ANTES"
+    },
+    "e": "HOY USAMOS ELECTRICIDAD.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "ordering",
+    "p": "ORDENÁ EL TRABAJO DEL FAROLERO.",
+    "o": [
+     "ENCIENDE EL FAROL",
+     "SALE AL ATARDECER",
+     "SUBE LA ESCALERA"
     ],
     "r": {
      "orden": [
-      "IBAN AL PATIO",
-      "BAJABAN EL BALDE",
-      "SUBÍAN EL AGUA"
+      "SALE AL ATARDECER",
+      "SUBE LA ESCALERA",
+      "ENCIENDE EL FAROL"
      ]
     },
-    "e": "PRIMERO AL PATIO.",
-    "n": "analizar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "true_false",
-    "p": "SOFÍA DICE QUE TODAS LAS CASAS COLONIALES ERAN GRANDES.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "FALSO"
-    },
-    "e": "LOS POBRES VIVÍAN EN RANCHOS.",
-    "n": "error"
+    "e": "A LA MAÑANA LO APAGABA.",
+    "n": "aplicar"
    }
   ],
   [
    2,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ TRABAJO HACÍA EL FAROLERO AL ATARDECER?",
+    "p": "LOLA DICE QUE EN LA ÉPOCA COLONIAL HABÍA LAMPARITAS. ¿QUÉ LE DECÍS?",
     "o": [
-     "PRENDÍA LOS FAROLES",
-     "VENDÍA LECHE"
+     "QUE USABAN VELAS",
+     "QUE TIENE RAZÓN",
+     "QUE USABAN LINTERNAS"
     ],
     "r": {
-     "correcta": "PRENDÍA LOS FAROLES"
+     "correcta": "QUE USABAN VELAS"
     },
-    "e": "CON SU ESCALERA.",
-    "n": "recordar"
+    "e": "NO HABÍA ELECTRICIDAD.",
+    "n": "error"
    }
   ],
   [
-   2,
+   3,
    {
-    "t": "short_answer",
-    "p": "ERA DE NOCHE Y NO HABÍA ELECTRICIDAD. ¿QUÉ PRENDÍAN PARA VER?",
+    "t": "multiple_choice",
+    "p": "PISTA: «VENDÍA AGUA DEL RÍO CON UNA CARRETA». ¿QUIÉN ES?",
+    "o": [
+     "EL AGUATERO",
+     "EL FAROLERO",
+     "LA MAZAMORRERA"
+    ],
+    "r": {
+     "correcta": "EL AGUATERO"
+    },
+    "e": "LLEVABA UN BARRIL.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ: HOY LA LEY DICE QUE TODAS LAS PERSONAS SON ___ E IGUALES.",
     "o": {},
     "r": {
-     "acepta": [
-      "VELAS",
-      "velas",
-      "Velas",
-      "UNA VELA",
-      "una vela",
-      "Una vela",
-      "VELA",
-      "vela",
-      "Vela",
-      "LAS VELAS",
-      "las velas",
-      "Las velas",
-      "FAROLES",
-      "faroles",
-      "Faroles",
-      "CANDIL",
-      "candil",
-      "Candil"
+     "huecos": [
+      [
+       "LIBRES"
+      ]
      ]
     },
-    "e": "VELAS.",
-    "n": "aplicar"
+    "e": "ANTES NO ERA ASÍ.",
+    "n": "recordar"
    }
   ],
   [
-   2,
+   3,
    {
-    "t": "true_false",
-    "p": "MARCOS DICE QUE LAS VELAS COLONIALES ERAN ELÉCTRICAS.",
+    "t": "multiple_choice",
+    "p": "LOLA DICE QUE EN LA COLONIA TODOS TENÍAN LOS MISMOS DERECHOS. ¿TIENE RAZÓN?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "NO, ERA INJUSTO",
+     "SÍ, TODOS IGUALES",
+     "NO, NADIE TRABAJABA"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correcta": "NO, ERA INJUSTO"
     },
-    "e": "ERAN DE SEBO.",
+    "e": "HABÍA PERSONAS ESCLAVIZADAS.",
     "n": "error"
    }
   ],
   [
-   3,
-   {
-    "t": "matching",
-    "p": "UNÍ CADA TRABAJO.",
-    "o": {
-     "izquierda": [
-      "FAROLERO",
-      "AGUATERO"
-     ],
-     "derecha": [
-      "FAROLES",
-      "AGUA"
-     ]
-    },
-    "r": {
-     "pares": {
-      "FAROLERO": "FAROLES",
-      "AGUATERO": "AGUA"
-     }
-    },
-    "e": "¿QUÉ HACÍA CADA UNO?",
-    "n": "analizar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "¿QUÉ ERA UNA PERSONA ESCLAVIZADA?",
-    "o": [
-     "OBLIGADA A TRABAJAR SIN PAGO",
-     "UNA PERSONA DE VACACIONES"
-    ],
-    "r": {
-     "correcta": "OBLIGADA A TRABAJAR SIN PAGO"
-    },
-    "e": "ERA MUY INJUSTO.",
-    "n": "recordar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "true_false",
-    "p": "HOY LA LEY DICE QUE TODAS LAS PERSONAS SON LIBRES.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "VERDADERO"
-    },
-    "e": "Y TIENEN DERECHOS.",
-    "n": "recordar"
-   }
-  ],
-  [
    4,
    {
     "t": "multiple_choice",
-    "p": "ANTES EL AGUA SALÍA DEL ALJIBE. ¿Y HOY DE DÓNDE SALE?",
+    "p": "TARJETA: «ANTES SE VIAJABA EN CARRETA; HOY, EN AUTO». ¿CAMBIÓ O SIGUE IGUAL?",
     "o": [
-     "DE LA CANILLA",
-     "DEL FAROL"
+     "CAMBIÓ",
+     "SIGUE IGUAL",
+     "NO SE SABE"
     ],
     "r": {
-     "correcta": "DE LA CANILLA"
+     "correcta": "CAMBIÓ"
     },
-    "e": "CAMBIÓ.",
+    "e": "HOY HAY AUTOS Y TRENES.",
     "n": "aplicar"
    }
   ],
   [
    4,
    {
-    "t": "matching",
-    "p": "UNÍ: ¿CAMBIÓ O SIGUE IGUAL?",
-    "o": {
-     "izquierda": [
-      "LA LUZ",
-      "COMER EMPANADAS"
-     ],
-     "derecha": [
-      "CAMBIÓ",
-      "SIGUE IGUAL"
+    "t": "multi_select",
+    "p": "¿QUÉ SIGUE IGUAL DESDE LA COLONIA? ELEGÍ TODOS.",
+    "o": [
+     "COMER EMPANADAS",
+     "JUGAR A LA RAYUELA",
+     "USAR VELAS DE SEBO",
+     "SACAR AGUA DEL ALJIBE"
+    ],
+    "r": {
+     "correctas": [
+      "COMER EMPANADAS",
+      "JUGAR A LA RAYUELA"
      ]
     },
-    "r": {
-     "pares": {
-      "LA LUZ": "CAMBIÓ",
-      "COMER EMPANADAS": "SIGUE IGUAL"
-     }
-    },
-    "e": "PENSÁ EN ANTES Y HOY.",
+    "e": "ALGUNAS COSTUMBRES SIGUEN.",
     "n": "analizar"
    }
   ],
   [
    4,
    {
-    "t": "true_false",
-    "p": "LUCAS DICE QUE NADA CAMBIÓ DESDE LA ÉPOCA COLONIAL.",
+    "t": "matching",
+    "p": "UNÍ LO DE ANTES CON LO DE HOY.",
+    "o": {
+     "izquierda": [
+      "ALJIBE",
+      "VELA",
+      "CARRETA"
+     ],
+     "derecha": [
+      "CANILLA",
+      "LAMPARITA",
+      "AUTO"
+     ]
+    },
+    "r": {
+     "pares": {
+      "ALJIBE": "CANILLA",
+      "VELA": "LAMPARITA",
+      "CARRETA": "AUTO"
+     }
+    },
+    "e": "ESO CAMBIÓ.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "LOLA DICE QUE TODO CAMBIÓ DESDE LA ÉPOCA COLONIAL. ¿TIENE RAZÓN?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "NO, ALGO SIGUE IGUAL",
+     "SÍ, TODO CAMBIÓ",
+     "NO, NADA CAMBIÓ"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correcta": "NO, ALGO SIGUE IGUAL"
     },
-    "e": "CAMBIARON EL AGUA, LA LUZ Y LOS VIAJES.",
+    "e": "COMO LA RAYUELA Y LAS EMPANADAS.",
     "n": "error"
    }
   ]
- ]
+ ],
+ "actualizar_preguntas": true
 }

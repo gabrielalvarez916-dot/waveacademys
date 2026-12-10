@@ -2784,6 +2784,94 @@
     elegir(el, api, function () { var k = K[N.rot(K.length, u)], otros = mezclar(K.filter(function (x) { return x !== k; })).slice(0, 2); return { cons: 'MIRÁ LAS REFERENCIAS. ¿QUÉ LUGAR ES ' + MAPL[k][0] + ' EN EL MAPA?', html: mapaR(null, 0, false, k) + refBox(K.length), ops: mezclar([k].concat(otros)).map(function (x) { return MAPL[x][1]; }), ok: MAPL[k][1], ayuda: 'BUSCÁ EL DIBUJITO EN LAS REFERENCIAS.', bien: '¡SÍ! ES ' + MAPL[k][1] + '.' }; });
   } };
 
+  // ================= SOCIALES 2.º · misión 6: la época colonial =================
+  var CASAC = [['zaguan', 'ZAGUÁN', 'EL <b>ZAGUÁN</b>: EL PASILLO DE ENTRADA, ENTRE LA PUERTA DE CALLE Y EL PATIO.', 'ES EL PASILLO DE ENTRADA, ENTRE LA PUERTA DE CALLE Y EL PATIO.'], ['patio', 'PATIO', 'EL <b>PATIO</b>: EN EL MEDIO DE LA CASA. AHÍ SE JUNTABA LA FAMILIA.', 'ESTÁ EN EL MEDIO DE LA CASA Y AHÍ SE JUNTABA LA FAMILIA.'], ['hab', 'HABITACIONES', 'LAS <b>HABITACIONES</b>: ALREDEDOR DEL PATIO.', 'SON LOS CUARTOS QUE ESTÁN ALREDEDOR DEL PATIO.'], ['aljibe', 'ALJIBE', 'EL <b>ALJIBE</b>: EL POZO DONDE SE JUNTABA EL AGUA DE LLUVIA.', 'ES EL POZO DEL PATIO DONDE SE JUNTABA EL AGUA DE LLUVIA.'], ['techo', 'TECHO DE TEJAS', 'LOS <b>TECHOS DE TEJAS</b> Y LAS <b>PAREDES GRUESAS</b> DE ADOBE O LADRILLO.', 'ES LA PARTE DE ARRIBA, HECHA CON TEJAS DE BARRO.']];
+  function casaColD(n, on) { var s = '<svg viewBox="0 0 340 260" class="md-svg"><rect width="340" height="260" fill="#F1F8E9"/>', st = function (k) { return on === k ? ' stroke="#FB8C00" stroke-width="5"' : ' stroke="#6D4C41" stroke-width="3"'; };
+    s += '<rect x="40" y="20" width="260" height="210" fill="#EFEBE9" stroke="#6D4C41" stroke-width="10"/>';
+    if (n >= 3) { [[50, 30, 80, 60], [210, 30, 80, 60], [50, 160, 80, 60], [210, 160, 80, 60]].forEach(function (r) { s += '<rect x="' + r[0] + '" y="' + r[1] + '" width="' + r[2] + '" height="' + r[3] + '" fill="#FFE0B2"' + st('hab') + '/>'; }); s += '<text x="90" y="66" font-size="22" text-anchor="middle">🛏️</text><text x="250" y="66" font-size="22" text-anchor="middle">🍲</text><text x="90" y="196" font-size="22" text-anchor="middle">🛏️</text><text x="250" y="196" font-size="22" text-anchor="middle">🪑</text>'; }
+    if (n >= 2) s += '<rect x="138" y="70" width="64" height="120" fill="#C5E1A5"' + st('patio') + '/>' + '<rect x="130" y="80" width="80" height="100" fill="#C5E1A5"/>' + '<text x="170" y="100" font-size="18" text-anchor="middle">🌿</text>';
+    if (n >= 4) s += '<circle cx="170" cy="140" r="18" fill="#90A4AE"' + st('aljibe') + '/><circle cx="170" cy="140" r="9" fill="#4FC3F7"/>';
+    if (n >= 1) s += '<rect x="150" y="190" width="40" height="40" fill="#D7CCC8"' + st('zaguan') + '/><rect x="155" y="226" width="30" height="10" fill="#5D4037"/>';
+    if (n >= 5) s += '<rect x="40" y="20" width="260" height="10" fill="#C62828"/><rect x="40" y="220" width="260" height="10" fill="#C62828"/>' + (on === 'techo' ? '<rect x="36" y="16" width="268" height="218" fill="none" stroke="#FB8C00" stroke-width="5"/>' : '');
+    return s + '</svg>'; }
+  M.casa_colonial = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🏛️👑</div>' + card('ÉPOCA COLONIAL: HACE MÁS DE 200 AÑOS'), txt: 'LA <b>ÉPOCA COLONIAL</b> FUE HACE MÁS DE DOSCIENTOS AÑOS, CUANDO ESTAS TIERRAS DEPENDÍAN DEL REY DE ESPAÑA.' }];
+      CASAC.forEach(function (c, k) { P.push({ vis: casaColD(k + 1, c[0]), txt: c[2] }); }); return P; });
+  } };
+  M.casa_colonial_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var c = CASAC[N.rot(CASAC.length, u)]; return { cons: 'PISTA: «' + c[3] + '» ¿QUÉ PARTE DE LA CASA ES?', html: casaColD(5, ''), ops: mezclar([c].concat(mezclar(CASAC.filter(function (x) { return x !== c; })).slice(0, 2))).map(function (x) { return x[1]; }), ok: c[1], ayuda: 'MIRÁ EL PLANO: ZAGUÁN ABAJO, PATIO EN EL MEDIO Y ALJIBE EN EL PATIO.', bien: '¡SÍ! ' + c[1] + '.' }; });
+  } };
+  M.aljibe_patio = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { return [{ vis: '<div class="md-emo">🚰❌</div>', txt: 'EN LA ÉPOCA COLONIAL <b>NO HABÍA CANILLAS</b>.' },
+      { vis: '<div class="md-emo">🌧️ 🏠</div>', txt: 'CUANDO LLOVÍA, EL AGUA CORRÍA POR EL TECHO…' },
+      { vis: '<div class="md-emo">🌧️ ➜ 🕳️</div>' + card('ALJIBE: EL POZO DEL PATIO'), txt: '…Y SE JUNTABA EN EL <b>ALJIBE</b>, UN POZO DEL PATIO.' },
+      { vis: '<div class="md-emo">🪣 💧</div>', txt: 'PARA USARLA, SACABAN EL AGUA CON UN <b>BALDE</b> Y UNA SOGA.' },
+      { vis: dosCol('💰 FAMILIAS RICAS', '🪵 FAMILIAS POBRES', [['🏛️', 'CASA GRANDE'], ['🌿', 'VARIOS PATIOS']], [['🛖', 'RANCHO CHICO'], ['🧱', 'DE BARRO']]), txt: 'LAS FAMILIAS <b>RICAS</b> TENÍAN CASAS GRANDES. LAS FAMILIAS <b>POBRES</b> VIVÍAN EN RANCHOS CHICOS.' }]; });
+  } };
+  var ALJ = [['¿DE DÓNDE SACABAN EL AGUA EN LA CASA COLONIAL?', ['🕳️ DEL ALJIBE', '🚰 DE LA CANILLA'], 0], ['¿QUÉ AGUA SE JUNTABA EN EL ALJIBE?', ['🌧️ LA DE LLUVIA', '🚿 LA DE LA DUCHA'], 0], ['¿CON QUÉ SACABAN EL AGUA DEL ALJIBE?', ['🪣 CON UN BALDE', '⚙️ CON UNA BOMBA ELÉCTRICA'], 0], ['¿DÓNDE VIVÍAN LAS FAMILIAS POBRES?', ['🛖 EN RANCHOS CHICOS', '🏛️ EN CASAS CON PATIOS'], 0]];
+  M.aljibe_patio_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = ALJ[N.rot(ALJ.length, u)]; return { cons: q[0], html: '<div class="md-emo">🏛️</div>', ops: mezclar(q[1].slice()), ok: q[1][q[2]], ayuda: 'EN LA COLONIA NO HABÍA CANILLAS NI ELECTRICIDAD.', bien: '¡SÍ! ' + q[1][q[2]].replace(/^\S+ /, '') + '.' }; });
+  } };
+  M.velas_sebo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { return [{ vis: '<div class="md-emo">💡❌</div>', txt: 'EN LA ÉPOCA COLONIAL <b>NO HABÍA LUZ ELÉCTRICA</b>.' },
+      { vis: '<div class="md-emo" style="background:#263238;border-radius:12px">🌙🏠</div>', txt: 'CUANDO SE HACÍA DE NOCHE, TODO QUEDABA <b>OSCURO</b>.' },
+      { vis: '<div class="md-emo">🕯️</div>' + card('VELAS PARA VER'), txt: 'PARA VER, PRENDÍAN <b>VELAS</b>.' },
+      { vis: '<div class="md-emo">🐄 ➜ 🕯️</div>' + card('SEBO: GRASA DE LAS VACAS'), txt: 'MUCHAS VELAS SE HACÍAN CON <b>SEBO</b>, LA GRASA DE LAS VACAS.' },
+      { vis: '<div class="md-emo">🕯️ 💨 👃</div>' + card('OLOR FUERTE Y HUMO', 'mal'), txt: 'LAS VELAS DE SEBO TENÍAN <b>OLOR FUERTE</b> Y HACÍAN <b>HUMO</b>.' }]; });
+  } };
+  var VSX = [['🕯️ VELA DE SEBO', 0], ['🏮 FAROL CON VELA', 0], ['🪜 EL FAROLERO PRENDE LOS FAROLES', 0], ['💡 LAMPARITA ELÉCTRICA', 1], ['🔦 LINTERNA CON PILAS', 1], ['🔌 LUZ QUE SE PRENDE CON UNA LLAVE', 1]];
+  M.velas_sebo_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { return { tit: '¿ES DE ANTES O DE HOY?', cajas: ['🕯️ ANTES', '💡 HOY'], items: mezclar(VSX.slice()).map(function (x, i) { return { v: 'v' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+  var FAROL = [['🌇', 'ATARDECER', 'AL <b>ATARDECER</b> SALÍA EL FAROLERO'], ['🪜', 'ESCALERA', 'CAMINABA CON UNA <b>ESCALERA</b>'], ['⬆️', 'SUBE', '<b>SUBÍA</b> A CADA FAROL'], ['🔥', 'ENCIENDE', '<b>ENCENDÍA</b> EL FAROL'], ['🌙', 'NOCHE', 'LA CALLE QUEDABA <b>ILUMINADA</b> DE NOCHE'], ['🌅', 'APAGA', 'A LA MAÑANA VOLVÍA PARA <b>APAGARLOS</b>']];
+  M.farolero = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🏮</div>' + card('FAROLERO: PRENDÍA LOS FAROLES DE LA CALLE'), txt: 'EL <b>FAROLERO</b> ERA EL TRABAJADOR QUE PRENDÍA LOS FAROLES DE LA CALLE.' }];
+      FAROL.forEach(function (q, k) { P.push({ vis: lineaP(FAROL, k), txt: (k + 1) + '. ' + q[2] + '.' + (k === FAROL.length - 1 ? ' ¡TODOS LOS DÍAS!' : '') }); }); return P; });
+  } };
+  var FRX = [[0, 1, 3, 5], [0, 2, 3, 4], [1, 3, 4, 5]];
+  M.farolero_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    ordenar(el, api, function () { var v = FRX[N.rot(FRX.length, u)]; return { cons: 'ORDENÁ EL TRABAJO DEL FAROLERO.', items: v.map(function (i) { return FAROL[i][0] + ' ' + FAROL[i][2].replace(/<\/?b>/g, ''); }), bien: '¡ASÍ TRABAJABA EL FAROLERO!' }; });
+  } };
+  var VENDC = [['🛢️', 'AGUATERO', 'AGUA DEL RÍO', 'EN UNA CARRETA CON UN BARRIL', 'VENDÍA AGUA DEL RÍO POR LAS CALLES CON UNA CARRETA Y UN BARRIL.'], ['🐴', 'LECHERO', 'LECHE', 'A CABALLO, CON TARROS', 'LLEGABA A CABALLO CON TARROS DE LECHE.'], ['🥣', 'MAZAMORRERA', 'MAZAMORRA, UN POSTRE DE MAÍZ Y LECHE', 'CAMINANDO, CON UNA OLLA', 'VENDÍA MAZAMORRA CALIENTE POR LAS CALLES.'], ['🕯️', 'VELERO', 'VELAS', 'CAMINANDO, CON UNA CANASTA', 'VENDÍA VELAS PARA ALUMBRAR LAS CASAS.']];
+  M.vendedores_col = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('v', 'Vendedor', VENDC.map(function (x, i) { return [i, x[1]]; }), 0), function (o) { var v = VENDC[+(o.v || 0)] || VENDC[0];
+      return [{ vis: '<div class="md-emo">🏘️ 📢</div>', txt: 'POR LAS CALLES PASABAN VENDEDORES QUE <b>ANUNCIABAN A LOS GRITOS</b> LO QUE VENDÍAN.' },
+        { vis: '<div class="md-emo">' + v[0] + '</div><p class="md-big">' + v[1] + '</p>', txt: 'ESTE ERA ' + (/A$/.test(v[1]) ? 'LA' : 'EL') + ' <b>' + v[1] + '</b>.' },
+        { vis: '<div class="md-emo">' + v[0] + '</div>' + card('VENDÍA: ' + v[2]), txt: 'VENDÍA <b>' + v[2] + '</b>.' },
+        { vis: '<div class="md-emo">' + v[0] + ' 🏠</div>' + card('PASABA ' + v[3]), txt: 'PASABA POR LAS CASAS ' + v[3] + '.' }]; });
+  } };
+  M.vendedores_col_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var v = VENDC[N.rot(VENDC.length, u)]; return { cons: 'PISTA: «' + v[4] + '» ¿QUÉ TRABAJO ES?', html: '<div class="md-emo">📢</div>', ops: mezclar([v].concat(mezclar(VENDC.filter(function (x) { return x !== v; })).slice(0, 2))).map(function (x) { return x[0] + ' ' + x[1]; }), ok: v[0] + ' ' + v[1], ayuda: 'PENSÁ QUÉ VENDÍA CADA UNO.', bien: '¡SÍ! ' + v[1] + '.' }; });
+  } };
+  M.desiguales_col = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { return [{ vis: '<div class="md-emo">⚖️❌</div>', txt: 'EN LA ÉPOCA COLONIAL, LAS PERSONAS <b>NO TENÍAN LOS MISMOS DERECHOS</b>.' },
+      { vis: dosCol('💰 RICOS', '🪵 POBRES', [['👑', 'MANDABAN']], [['🧺', 'TRABAJABAN MUCHO']]), txt: 'ALGUNAS FAMILIAS ERAN <b>RICAS</b> Y MANDABAN. OTRAS ERAN <b>POBRES</b>.' },
+      { vis: '<div class="md-emo">⛓️</div>' + card('PERSONA ESCLAVIZADA: SIN PAGO Y SIN LIBERTAD', 'mal'), txt: 'HABÍA <b>PERSONAS ESCLAVIZADAS</b>: LAS OBLIGABAN A TRABAJAR SIN PAGO Y SIN LIBERTAD. ERA MUY <b>INJUSTO</b>.' },
+      { vis: '<div class="md-emo">📜🤝</div>' + card('HOY: TODAS LAS PERSONAS SON LIBRES E IGUALES'), txt: 'HOY LA <b>LEY</b> DICE QUE TODAS LAS PERSONAS SON <b>LIBRES E IGUALES</b>.' }]; });
+  } };
+  var DSX2 = [['TODAS LAS PERSONAS SON LIBRES E IGUALES.', 1], ['HABÍA PERSONAS OBLIGADAS A TRABAJAR SIN PAGO.', 0], ['ALGUNAS FAMILIAS MANDABAN Y OTRAS NO TENÍAN DERECHOS.', 0], ['LA LEY DICE QUE TODOS TENEMOS LOS MISMOS DERECHOS.', 1], ['LAS PERSONAS ESCLAVIZADAS NO PODÍAN ELEGIR DÓNDE VIVIR.', 0]];
+  M.desiguales_col_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = DSX2[N.rot(DSX2.length, u)]; return { cons: '«' + q[0] + '» ¿ES DE LA ÉPOCA COLONIAL O DE HOY?', html: '<div class="md-emo">⚖️</div>', ops: ['🏛️ ÉPOCA COLONIAL', '📅 HOY'], ok: q[1] ? '📅 HOY' : '🏛️ ÉPOCA COLONIAL', ayuda: 'HOY TODOS SOMOS LIBRES E IGUALES. EN LA COLONIA NO.', bien: '¡SÍ! ES DE ' + (q[1] ? 'HOY' : 'LA ÉPOCA COLONIAL') + '.' }; });
+  } };
+  var CAMC = [['🕳️', 'AGUA DEL ALJIBE', '🚰', 'AGUA DE LA CANILLA'], ['🕯️', 'LUZ DE VELAS', '💡', 'ELECTRICIDAD'], ['🐴', 'CABALLO Y CARRETA', '🚗', 'AUTOS Y TRENES']];
+  M.cambio_col = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: dosCol('🏛️ ANTES', '📅 HOY', [], []), txt: 'LOLA COMPARA LA VIDA DE LA ÉPOCA COLONIAL CON LA DE <b>HOY</b>.' }];
+      CAMC.forEach(function (q, k) { var S = CAMC.slice(0, k + 1); P.push({ vis: dosCol('🏛️ ANTES', '📅 HOY', S.map(function (x) { return [x[0], x[1]]; }), S.map(function (x) { return [x[2], x[3]]; })), txt: 'ANTES: <b>' + q[1] + '</b>. HOY: <b>' + q[3] + '</b>. ¡ESO <b>CAMBIÓ</b>!' }); }); return P; });
+  } };
+  M.cambio_col_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = CAMC[N.rot(CAMC.length, u)]; return { cons: 'ANTES SE USABA ' + q[0] + ' ' + q[1] + '. ¿QUÉ USAMOS HOY?', html: '<div class="md-emo">' + q[0] + ' ➜ ❓</div>', ops: mezclar(CAMC.map(function (x) { return x[2] + ' ' + x[3]; })), ok: q[2] + ' ' + q[3], ayuda: 'PENSÁ QUÉ USÁS VOS EN TU CASA.', bien: '¡SÍ! ' + q[3] + '.' }; });
+  } };
+  var SIGI = [['👨‍👩‍👧', 'COMER EN FAMILIA', 'LAS FAMILIAS SE <b>JUNTAN A COMER</b>'], ['🔢', 'RAYUELA', 'LOS CHICOS JUEGAN A LA <b>RAYUELA</b>'], ['🏃', 'MANCHA', 'Y A LA <b>MANCHA</b>'], ['🥟', 'EMPANADAS', 'SEGUIMOS COMIENDO <b>EMPANADAS</b>'], ['🥣', 'MAZAMORRA', 'Y <b>MAZAMORRA</b>']];
+  M.sigue_igual = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🏛️ = 📅</div>', txt: 'PERO NO TODO CAMBIÓ: ALGUNAS COSAS <b>SIGUEN IGUAL</b> DESDE HACE MUCHO.' }];
+      SIGI.forEach(function (q, k) { P.push({ vis: fila(SIGI.slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')), txt: 'ANTES Y HOY, ' + q[2] + '.' }); });
+      P.push({ vis: fila(SIGI.map(function (x) { return ficha(x[0], x[1]); }).join('')) + card('🔁 ALGUNAS COSAS CAMBIAN Y OTRAS SIGUEN IGUAL'), txt: 'CON EL TIEMPO, <b>ALGUNAS COSAS CAMBIAN</b> Y <b>OTRAS SIGUEN IGUAL</b>.' }); return P; });
+  } };
+  var SGX = [['🐴 ANTES CARRETA; HOY AUTO', 0], ['🕯️ ANTES VELAS; HOY LAMPARITAS', 0], ['🕳️ ANTES ALJIBE; HOY CANILLA', 0], ['🎂 ANTES Y HOY FESTEJAMOS EN FAMILIA', 1], ['🔢 ANTES Y HOY JUGAMOS A LA RAYUELA', 1], ['🥟 ANTES Y HOY COMEMOS EMPANADAS', 1]];
+  M.sigue_igual_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { return { tit: '¿CAMBIÓ O SIGUE IGUAL?', cajas: ['🔄 CAMBIÓ', '🔁 SIGUE IGUAL'], items: mezclar(SGX.slice()).map(function (x, i) { return { v: 's' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);
