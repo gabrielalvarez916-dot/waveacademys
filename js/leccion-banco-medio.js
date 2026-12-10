@@ -2202,6 +2202,96 @@
       return { cons: '<b>' + v[1] + '</b>: ¿PUEDE VOLVER ATRÁS?', html: '<div class="md-emo">' + v[0] + '</div>', ops: ['🔄 SÍ VUELVE', '🚫 NO VUELVE'], ok: v[2] ? '🔄 SÍ VUELVE' : '🚫 NO VUELVE', ayuda: 'DERRETIR Y CONGELAR VUELVEN. COCINAR Y QUEMAR NO.', bien: '¡SÍ! ' + v[3].replace(/<\/?b>/g, '') }; });
   } };
 
+  // ============ LAS FUERZAS Y LOS IMANES (Naturales 2, misión 6): empujar, tirar, fuerte y suave, rozamiento e imanes ============
+  function pistaF(obj, x, flecha, quien, piso) { var W = 520, s = '<svg viewBox="0 0 ' + W + ' 140" class="md-svg">' + '<rect x="0" y="100" width="' + W + '" height="40" fill="' + (piso || '#D7CCC8') + '"/>';
+    if (quien) s += '<text x="' + quien[0] + '" y="96" font-size="54" text-anchor="middle">' + quien[1] + '</text>';
+    s += '<text x="' + x + '" y="98" font-size="46" text-anchor="middle">' + obj + '</text>';
+    if (flecha) s += '<line x1="' + flecha[0] + '" y1="40" x2="' + flecha[1] + '" y2="40" stroke="#E65100" stroke-width="6" marker-end="url(#fl)"/><defs><marker id="fl" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#E65100"/></marker></defs>';
+    return s + '</svg>'; }
+  var ET = [['EMPUJAR', '🛒', 'EL CHANGUITO', [[200, 200, null, [130, '🧒'], 'TOMI ESTÁ ATRÁS DEL CHANGUITO.'], [200, 200, [200, 300], [130, '🧒'], 'LO <b>EMPUJA</b>: HACE FUERZA HACIA ADELANTE.'], [400, 400, null, [330, '🧒'], 'EL CHANGUITO <b>SE ALEJA</b> DE TOMI.']]], ['TIRAR', '📦', 'LA CAJA CON SOGA', [[380, 380, null, [130, '🧒'], 'TOMI TIENE UNA SOGA ATADA A UNA CAJA.'], [380, 380, [300, 200], [130, '🧒'], 'TIRA DE LA SOGA: HACE FUERZA HACIA ÉL.'], [220, 220, null, [130, '🧒'], 'LA CAJA <b>SE ACERCA</b> A TOMI.']]]];
+  M.empujar_tirar = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('c', 'Fuerza', ET.map(function (x, i) { return [i, x[0]]; }), 0), function (o) { var c = ET[+(o.c || 0)] || ET[0];
+      return c[3].map(function (s) { return { vis: pistaF(c[1], s[0], s[2], s[3]), txt: s[4] }; }).concat([{ vis: card(c[0] === 'EMPUJAR' ? '<b>EMPUJAR</b>: LO ALEJO DE MÍ' : '<b>TIRAR</b>: LO ACERCO A MÍ'), txt: 'EMPUJAR Y TIRAR SON <b>FUERZAS</b>: CON ELLAS MOVEMOS LAS COSAS.' }]); });
+  } };
+  var ETX = [['🚪', 'CERRÁS UNA PUERTA ALEJÁNDOLA CON LA MANO.', 'EMPUJAR'], ['🗄️', 'ABRÍS UN CAJÓN LLEVÁNDOLO HACIA VOS.', 'TIRAR'], ['🎠', 'MOVÉS LA HAMACA DESDE ATRÁS.', 'EMPUJAR'], ['🐕', 'LLEVÁS AL PERRO CON LA CORREA HACIA VOS.', 'TIRAR'], ['🛒', 'LLEVÁS EL CHANGUITO DEL SÚPER HACIA ADELANTE.', 'EMPUJAR'], ['🪢', 'JUGÁS A LA CINCHADA CON UNA SOGA.', 'TIRAR']];
+  M.empujar_tirar_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = ETX[N.rot(ETX.length, u)];
+      return { cons: q[1] + ' ¿EMPUJÁS O TIRÁS?', html: '<div class="md-emo">' + q[0] + '</div>', ops: ['👐 EMPUJO', '🤲 TIRO'], ok: q[2] === 'EMPUJAR' ? '👐 EMPUJO' : '🤲 TIRO', ayuda: 'SI LO ALEJÁS DE VOS, EMPUJÁS. SI LO ACERCÁS A VOS, TIRÁS.', bien: '¡SÍ! ' + (q[2] === 'EMPUJAR' ? 'LO ALEJÁS: EMPUJÁS.' : 'LO ACERCÁS: TIRÁS.') }; });
+  } };
+  M.fuerza_mueve = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { return [{ vis: pistaF('⚽', 220, null, null, '#A5D6A7'), txt: 'UNA PELOTA ESTÁ <b>QUIETA</b> EN EL PASTO.' },
+      { vis: pistaF('⚽', 220, null, null, '#A5D6A7') + card('⏳ PASA EL TIEMPO… SIGUE QUIETA'), txt: 'SI NADIE LA TOCA, <b>NO SE MUEVE</b> SOLA.' },
+      { vis: pistaF('⚽', 220, [150, 260], [150, '🦵'], '#A5D6A7'), txt: 'TOMI LE DA UNA <b>PATADA</b>: LE HACE FUERZA.' },
+      { vis: pistaF('⚽', 440, null, [150, '🧒'], '#A5D6A7'), txt: '¡AHORA SE MUEVE! PARA MOVER ALGO HACE FALTA UNA <b>FUERZA</b>.' },
+      { vis: card('🌬️ EL VIENTO TAMBIÉN EMPUJA'), txt: 'NO SOLO LAS PERSONAS: EL <b>VIENTO</b> Y EL <b>AGUA</b> TAMBIÉN HACEN FUERZA Y MUEVEN COSAS.' }]; });
+  } };
+  M.patada = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var NV = [['SUAVE', 170, 'DESPACIO', 'CERCA'], ['MEDIANA', 300, 'MÁS RÁPIDO', 'MÁS LEJOS'], ['FUERTE', 460, 'MUY RÁPIDO', 'MUY LEJOS']];
+    escena(el, sel('f', 'Patada', NV.map(function (x, i) { return [i, x[0]]; }), 0), function (o) { var n = NV[+(o.f || 0)] || NV[0];
+      return [{ vis: pistaF('⚽', 110, null, [60, '🧒'], '#A5D6A7'), txt: 'TOMI VA A PATEAR LA PELOTA CON FUERZA <b>' + n[0] + '</b>.' },
+        { vis: pistaF('⚽', 110, [110, 110 + (n[1] - 110) / 2], [60, '🦵'], '#A5D6A7'), txt: 'PATEA <b>' + n[0] + '</b>.' },
+        { vis: pistaF('⚽', n[1], null, [60, '🧒'], '#A5D6A7') + card('VA <b>' + n[2] + '</b> Y LLEGA <b>' + n[3] + '</b>'), txt: 'LA PELOTA VA <b>' + n[2] + '</b> Y LLEGA <b>' + n[3] + '</b>. CUANTA MÁS FUERZA, MÁS LEJOS.' }]; });
+  } };
+  var PATX = [['¿CON QUÉ PATADA LA PELOTA LLEGA MÁS LEJOS?', '💪 FUERTE', ['🪶 SUAVE', '😐 MEDIANA']], ['¿CON QUÉ EMPUJÓN LA HAMACA VA MÁS ALTO?', '💪 FUERTE', ['🪶 SUAVE', '😐 MEDIANO']], ['¿CON QUÉ EMPUJÓN LA HAMACA VA MÁS BAJITO?', '🪶 SUAVE', ['💪 FUERTE', '😐 MEDIANO']], ['¿CON QUÉ PATADA LA PELOTA VA MÁS DESPACIO?', '🪶 SUAVE', ['💪 FUERTE', '😐 MEDIANA']]];
+  M.patada_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = PATX[N.rot(PATX.length, u)];
+      return { cons: q[0], html: '<div class="md-emo">⚽🎠</div>', ops: mezclar([q[1]].concat(q[2])), ok: q[1], ayuda: 'CON MÁS FUERZA, MÁS RÁPIDO Y MÁS LEJOS. CON MENOS, MÁS DESPACIO.', bien: '¡SÍ! ' + q[1] + '.' }; });
+  } };
+  var FRENO = [['🧤', 'EL ARQUERO', 'LA PELOTA VIENE RÁPIDO HACIA EL ARCO.', 'EL ARQUERO LA <b>FRENA</b> CON LAS MANOS: HACE FUERZA PARA ATRÁS.'], ['🚲', 'LA BICI', 'TOMI VA EN BICI POR LA VEREDA.', 'APRIETA LOS <b>FRENOS</b> Y LA BICI SE DETIENE.'], ['🛝', 'EL TOBOGÁN', 'SOFI BAJA POR EL TOBOGÁN.', 'APOYA LOS PIES EN EL SUELO Y <b>FRENA</b>.']];
+  M.frenar = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('c', 'Caso', FRENO.map(function (x, i) { return [i, x[1]]; }), 0), function (o) { var c = FRENO[+(o.c || 0)] || FRENO[0];
+      return [{ vis: '<div class="md-emo">' + c[0] + ' 💨</div>', txt: c[2] }, { vis: '<div class="md-emo">' + c[0] + ' ✋</div>', txt: c[3] }, { vis: card('PARA <b>FRENAR</b> TAMBIÉN HACE FALTA <b>FUERZA</b>'), txt: 'UNA FUERZA PUEDE MOVER ALGO, PERO TAMBIÉN <b>FRENARLO</b>.' }]; });
+  } };
+  var FRX = [['🧤', 'EL ARQUERO ATAJA LA PELOTA. ¿QUÉ HACE SU FUERZA?', 'LA FRENA'], ['🦵', 'TOMI PATEA LA PELOTA QUIETA. ¿QUÉ HACE SU FUERZA?', 'LA MUEVE'], ['🚲', 'SOFI APRIETA LOS FRENOS DE LA BICI. ¿QUÉ HACE SU FUERZA?', 'LA FRENA'], ['🎠', 'LUCAS EMPUJA LA HAMACA QUIETA. ¿QUÉ HACE SU FUERZA?', 'LA MUEVE']];
+  M.frenar_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = FRX[N.rot(FRX.length, u)];
+      return { cons: q[1], html: '<div class="md-emo">' + q[0] + '</div>', ops: ['LA MUEVE', 'LA FRENA'], ok: q[2], ayuda: '¿ESTABA QUIETA Y EMPIEZA A MOVERSE, O SE MOVÍA Y SE DETIENE?', bien: '¡SÍ! ' + q[2] + '.' }; });
+  } };
+  var SUP = [['🧊', 'HIELO', 470, '#E1F5FE', 'POCO ROZAMIENTO: CASI NO LO FRENA'], ['⬜', 'CERÁMICA LISA', 340, '#ECEFF1', 'UN POCO DE ROZAMIENTO'], ['🟫', 'ALFOMBRA', 190, '#A1887F', 'MUCHO ROZAMIENTO: LO FRENA RÁPIDO']];
+  M.rozamiento = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: card('EMPUJAMOS EL AUTITO 🚗 CON LA MISMA FUERZA'), txt: 'VAMOS A HACER RODAR UN AUTITO EN TRES PISOS, SIEMPRE CON LA <b>MISMA FUERZA</b>.' }];
+      SUP.forEach(function (s) { P.push({ vis: pistaF('🚗', s[2], null, [50, '👉'], s[3]), txt: 'EN ' + (s[1] === 'ALFOMBRA' ? 'LA ' : 'EL ') + '<b>' + s[1] + '</b>: ' + s[4] + '.' }); });
+      P.push({ vis: card('<b>ROZAMIENTO</b>: EL PISO FRENA LO QUE SE ARRASTRA'), txt: 'ESO QUE FRENA SE LLAMA <b>ROZAMIENTO</b>. EN LA ALFOMBRA HAY MUCHO; EN EL HIELO, POQUITO.' });
+      return P; });
+  } };
+  var ROZX = [['¿DÓNDE LLEGA MÁS LEJOS EL AUTITO?', '🧊 HIELO'], ['¿DÓNDE FRENA MÁS RÁPIDO EL AUTITO?', '🟫 ALFOMBRA'], ['¿DÓNDE HAY MENOS ROZAMIENTO?', '🧊 HIELO'], ['¿DÓNDE HAY MÁS ROZAMIENTO?', '🟫 ALFOMBRA']];
+  M.rozamiento_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = ROZX[N.rot(ROZX.length, u)];
+      return { cons: q[0], html: '<div class="md-emo">🚗</div>', ops: mezclar(['🧊 HIELO', '⬜ CERÁMICA', '🟫 ALFOMBRA']), ok: q[1], ayuda: 'EN LA ALFOMBRA HAY MUCHO ROZAMIENTO; EN EL HIELO, MUY POCO.', bien: '¡SÍ! ' + q[1] + '.' }; });
+  } };
+  var NORES = [['👟', 'ZAPATILLAS', 'ABAJO TIENEN <b>DIBUJITOS</b> DE GOMA QUE SE AGARRAN AL PISO.'], ['🚗', 'RUEDAS DEL AUTO', 'LAS CUBIERTAS TIENEN <b>DIBUJO</b> PARA NO PATINAR CON LLUVIA.'], ['🧂', 'ARENA EN EL HIELO', 'EN LUGARES CON NIEVE TIRAN <b>ARENA</b> PARA QUE HAYA MÁS ROZAMIENTO.'], ['🧦', 'MEDIAS ANTIDESLIZANTES', 'TIENEN <b>PUNTITOS DE GOMA</b> PARA NO RESBALAR EN EL PISO.']];
+  M.no_resbalar = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('c', 'Ejemplo', NORES.map(function (x, i) { return [i, x[1]]; }), 0), function (o) { var c = NORES[+(o.c || 0)] || NORES[0];
+      return [{ vis: '<div class="md-emo">💦⬜</div>', txt: 'EN UN PISO MOJADO O CON HIELO HAY <b>POCO ROZAMIENTO</b>: ¡PODEMOS RESBALAR!' }, { vis: '<div class="md-emo">' + c[0] + '</div><p class="md-big">' + c[1] + '</p>', txt: c[2] }, { vis: card('MÁS ROZAMIENTO = <b>NO RESBALAMOS</b>'), txt: 'EL ROZAMIENTO NOS AYUDA A <b>NO RESBALAR</b>.' }]; });
+  } };
+  var RESX = [['🧊', 'CAMINAR SOBRE HIELO', 'RESBALA MUCHO'], ['💦', 'CORRER EN EL PISO MOJADO', 'RESBALA MUCHO'], ['🌱', 'CAMINAR EN EL PASTO CON ZAPATILLAS', 'RESBALA POCO'], ['🧦', 'CORRER EN MEDIAS LISAS SOBRE EL PISO ENCERADO', 'RESBALA MUCHO'], ['🟫', 'CAMINAR SOBRE UNA ALFOMBRA', 'RESBALA POCO']];
+  M.resbala_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = RESX[N.rot(RESX.length, u)];
+      return { cons: '<b>' + q[1] + '</b>: ¿SE RESBALA MUCHO O POCO?', html: '<div class="md-emo">' + q[0] + '</div>', ops: ['RESBALA MUCHO', 'RESBALA POCO'], ok: q[2], ayuda: 'DONDE HAY POCO ROZAMIENTO, SE RESBALA MUCHO.', bien: '¡SÍ! ' + q[2] + '.' }; });
+  } };
+  var OBJI = [['📎', 'CLIP', true], ['🔩', 'TORNILLO', true], ['🪙', 'TAPITA DE METAL', true], ['🔑', 'LLAVE', true], ['📄', 'PAPEL', false], ['✏️', 'LÁPIZ DE MADERA', false], ['🧽', 'GOMA', false], ['🥄', 'CUCHARA DE MADERA', false], ['🥛', 'VASO DE VIDRIO', false]];
+  M.iman_atrae = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('o', 'Objeto', OBJI.map(function (x, i) { return [i, x[1]]; }), 0), function (o) { var ob = OBJI[+(o.o || 0)] || OBJI[0];
+      return [{ vis: '<div class="md-iman"><span>🧲</span><i></i><span>' + ob[0] + '</span></div>', txt: 'TOMI TIENE UN <b>IMÁN</b> Y UN' + (ob[1].indexOf('TAPITA') === 0 || ob[1].indexOf('GOMA') === 0 || ob[1].indexOf('CUCHARA') === 0 || ob[1] === 'LLAVE' ? 'A ' : ' ') + '<b>' + ob[1] + '</b>.' },
+        { vis: '<div class="md-iman"><span>🧲</span><i class="cerca"></i><span>' + ob[0] + '</span></div>', txt: 'LO ACERCA DESPACIO…' },
+        { vis: '<div class="md-iman ' + (ob[2] ? 'pega' : '') + '"><span>🧲</span><i class="cerca"></i><span>' + ob[0] + '</span></div>' + card(ob[2] ? '✅ <b>LO ATRAE</b>: ¡SE PEGA!' : '❌ <b>NO LO ATRAE</b>', ob[2] ? '' : 'mal'), txt: ob[2] ? 'ES DE <b>METAL</b> Y EL IMÁN LO ATRAE.' : 'NO ES DE METAL: EL IMÁN <b>NO LO ATRAE</b>.' }]; });
+  } };
+  M.iman_atrae_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var ob = OBJI[N.rot(OBJI.length, u)];
+      return { cons: '¿EL IMÁN ATRAE ' + ob[1] + '?', html: '<div class="md-iman"><span>🧲</span><i></i><span>' + ob[0] + '</span></div>', ops: ['SÍ, LO ATRAE', 'NO LO ATRAE'], ok: ob[2] ? 'SÍ, LO ATRAE' : 'NO LO ATRAE', ayuda: 'EL IMÁN ATRAE ALGUNOS OBJETOS DE METAL. PAPEL, MADERA, PLÁSTICO Y VIDRIO, NO.', bien: ob[2] ? '¡SÍ! ES DE METAL.' : '¡SÍ! NO ES DE METAL.' }; });
+  } };
+  M.iman_distancia = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { return [{ vis: '<div class="md-iman"><span>🧲</span><i></i><span>📎</span></div>', txt: 'PONEMOS UN CLIP SOBRE LA MESA, UN POCO LEJOS DEL IMÁN.' },
+      { vis: '<div class="md-iman"><span>🧲</span><i class="cerca"></i><span>📎</span></div>', txt: 'ACERCAMOS EL IMÁN, <b>SIN TOCAR</b> EL CLIP…' },
+      { vis: '<div class="md-iman pega"><span>🧲</span><i class="cerca"></i><span>📎</span></div>', txt: '¡EL CLIP <b>SALTA</b> HACIA EL IMÁN! LO ATRAE <b>SIN TOCARLO</b>.' },
+      { vis: '<div class="md-emo">🧲 | 📄 | 📎</div>', txt: 'TAMBIÉN LO ATRAE <b>A TRAVÉS</b> DE UNA HOJA DE PAPEL.' },
+      { vis: card('🧲 USAMOS IMANES EN LA HELADERA, EN CARTUCHERAS Y EN JUGUETES'), txt: 'LOS IMANES SIRVEN PARA <b>SOSTENER Y CERRAR</b> COSAS.' }]; });
+  } };
+  var IMUX = [['¿EL IMÁN NECESITA TOCAR EL CLIP PARA ATRAERLO?', 'NO, LO ATRAE DE CERCA', ['SÍ, SIEMPRE LO TOCA', 'NO LO PUEDE ATRAER']], ['¿EL IMÁN ATRAE UN CLIP A TRAVÉS DE UNA HOJA DE PAPEL?', 'SÍ, A TRAVÉS DEL PAPEL', ['NO, EL PAPEL LO IMPIDE', 'SOLO SI LO MOJO']], ['¿DÓNDE USAMOS IMANES EN CASA?', 'EN LA PUERTA DE LA HELADERA', ['EN EL VASO DE VIDRIO', 'EN LA ALMOHADA']], ['¿QUÉ COSAS ATRAE UN IMÁN?', 'ALGUNOS OBJETOS DE METAL', ['TODO LO QUE TOCA', 'EL PAPEL Y LA MADERA']]];
+  M.iman_usos_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = IMUX[N.rot(IMUX.length, u)];
+      return { cons: q[0], html: '<div class="md-emo">🧲</div>', ops: mezclar([q[1]].concat(q[2])), ok: q[1], ayuda: 'EL IMÁN ATRAE ALGUNOS METALES, DE CERCA Y SIN TOCAR.', bien: '¡SÍ! ' + q[1] + '.' }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);
@@ -3517,6 +3607,7 @@
     '.md-ba{max-width:520px;margin:6px auto;font-weight:800;font-size:15px}.md-ba .t{display:flex;justify-content:space-around;color:#546E7A}.md-ba div{display:flex;align-items:center;gap:6px;margin:4px 0}.md-ba span{flex:1;padding:6px 8px;border-radius:8px;background:#FFF3E0}.md-ba span.ya{background:#E0F2F1}.md-ba em{font-style:normal;color:#FB8C00}.md-alturas{display:flex;gap:18px;justify-content:center;align-items:flex-end;height:160px;margin:8px 0}.md-alturas div{display:flex;flex-direction:column;align-items:center;gap:4px}.md-alturas span{width:46px;background:#CFD8DC;border-radius:8px 8px 0 0;display:flex;justify-content:center;font-size:26px}.md-alturas span.on{background:#80CBC4}.md-alturas b{font-size:13px}.md-grupos{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:540px;margin:6px auto}.md-grupos div{padding:8px;border:3px solid #CFD8DC;border-radius:10px;background:#fff;font-size:13px}.md-grupos div.on{border-color:#087E83;background:#E0F2F1}.md-grupos b{display:block;font-size:14px;margin-bottom:4px}.md-plato{display:grid;grid-template-columns:1fr 1fr;gap:6px;width:180px;height:180px;margin:8px auto;padding:22px;border-radius:50%;background:#fff;border:8px solid #ECEFF1;box-shadow:0 2px 6px #0002}.md-plato span{display:flex;align-items:center;justify-content:center;font-size:38px;border-radius:50%}.md-plato span.on{background:#FAFAFA}',
     '.md-par{display:flex;gap:20px;justify-content:center;align-items:flex-end;margin:8px 0}.md-par span{display:flex;flex-direction:column;align-items:center;font-weight:900}.md-par i{font-style:normal;font-size:84px;line-height:1}.md-par span.ch i{font-size:46px}.md-muchos{font-size:2.2rem;letter-spacing:.1em;max-width:380px;margin:0 auto;word-break:break-all}',
     '.md-reg{margin:6px auto;border-collapse:collapse;font-weight:800;font-size:15px}.md-reg th{background:#E0F2F1;padding:4px 10px;border:2px solid #B2DFDB}.md-reg td{border:2px solid #CFD8DC;padding:4px 10px;text-align:center;min-width:40px;height:30px}.md-reg tr.on td{background:#FFF3E0}',
+    '.md-iman{display:flex;align-items:center;justify-content:center;gap:0;margin:10px 0;font-size:54px}.md-iman i{display:block;width:180px;transition:width .5s}.md-iman i.cerca{width:70px}.md-iman.pega i{width:0}',
     '.md-mat{display:inline-block;padding:6px 12px;border-radius:10px;border:2px solid #9dbdb9;font-weight:900;font-size:.9rem;color:#253638}',
     '.md-lupa2{display:flex;align-items:center;justify-content:center;gap:6px}.md-lupa2 svg{width:62%;max-width:260px}.md-chico{font-size:2rem}.md-plato{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:8px auto;width:min(300px,100%);min-height:150px;padding:18px;border-radius:50%;background:radial-gradient(circle,#fff 55%,#E0F2F1 56%,#fff 70%);border:4px solid #9dbdb9}.md-plato span{display:flex;flex-direction:column;align-items:center}.md-plato i{font-style:normal;font-size:2.2rem}.md-plato b{font-size:.8rem}.md-plato small{font-size:.65rem;font-weight:900;padding:1px 5px;border-radius:8px}.md-plato small.pla{background:#C8E6C9}.md-plato small.ani{background:#FFCCBC}.md-plato em{font-style:normal;font-size:2.4rem;opacity:.35}',
     '.md-aros{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:6px 0}.md-aros>div{flex:1 1 120px;max-width:200px;min-height:110px;padding:8px;border:3px dashed #9dbdb9;border-radius:50px;display:flex;flex-wrap:wrap;gap:4px;justify-content:center;align-content:flex-start}.md-aros>div.on{border-style:solid;border-color:#087E83;background:#F3FBF7}.md-aros h4{width:100%;margin:0 0 4px;text-align:center;font-size:.85rem}.md-aros .md-f{min-width:0;padding:4px 6px}.md-aros .md-f i{font-size:1.6rem}.md-aros .md-f b{font-size:.7rem}',

@@ -132,57 +132,116 @@
     }
    ],
    "carpeta": [
-    "Abrís un cajón llevándolo hacia vos. ¿Empujás o tirás?",
-    "Cerrás una puerta alejándola de vos con la mano. ¿Empujás o tirás?",
-    "Tomi dice que una pelota se mueve sola, sin fuerza. ¿Tiene razón?"
+    "ABRÍS UN CAJÓN LLEVÁNDOLO HACIA VOS. ¿EMPUJÁS O TIRÁS?",
+    "CERRÁS UNA PUERTA ALEJÁNDOLA DE VOS CON LA MANO. ¿EMPUJÁS O TIRÁS?",
+    "BUSCÁ EN TU CASA ALGO QUE SE EMPUJA Y ALGO QUE SE TIRA. DIBUJALOS.",
+    "TOMI DICE QUE UNA PELOTA SE MUEVE SOLA, SIN FUERZA. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
     [
      "TIRO",
-     "tiro",
-     "Tiro",
-     "TIRAR",
-     "tirar",
-     "Tirar",
      "TIRÁS",
-     "tirás",
-     "Tirás",
-     "tiras",
-     "tiras",
-     "Tiras"
+     "TIRAS",
+     "TIRAR"
     ],
     [
      "EMPUJO",
-     "empujo",
-     "Empujo",
-     "EMPUJAR",
-     "empujar",
-     "Empujar",
      "EMPUJÁS",
-     "empujás",
-     "Empujás",
-     "empujas",
-     "empujas",
-     "Empujas"
+     "EMPUJAS",
+     "EMPUJAR"
     ],
     [
-     "NO",
-     "no",
-     "No"
+     "MI DIBUJO"
+    ],
+    [
+     "NO"
     ]
    ],
    "soluciones": {
     "incompleto": "TIRO.",
     "solo": "Algo para empujar y algo para tirar.",
     "carpeta": [
-     "TIRO.",
-     "EMPUJO.",
-     "No: necesita una fuerza."
+     "TIRÁS.",
+     "EMPUJÁS.",
+     "POR EJEMPLO: SE EMPUJA LA PUERTA Y SE TIRA DEL CAJÓN.",
+     "NO. PARA MOVERSE NECESITA UNA FUERZA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "EMPUJAR Y TIRAR",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EMPUJAR ES HACER FUERZA PARA ALEJAR ALGO DE NOSOTROS; TIRAR ES HACER FUERZA PARA ACERCARLO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EMPUJAMOS EL CHANGUITO DEL SÚPER.",
+         "TIRAMOS DE LA CORREA DEL PERRO.",
+         "LAS DOS SON FUERZAS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "empujar_tirar",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "empujar_tirar_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "SIN FUERZA NO SE MUEVE",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UNA COSA QUIETA NO SE MUEVE SOLA: PARA MOVERLA HACE FALTA UNA FUERZA, DE UNA PERSONA, DEL VIENTO O DEL AGUA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA PELOTA QUIETA SIGUE QUIETA SI NADIE LA TOCA.",
+         "CON UNA PATADA SE MUEVE.",
+         "EL VIENTO MUEVE LAS HOJAS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "fuerza_mueve",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "viento_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "FUERZA",
+      "definicion": "ES EMPUJAR O TIRAR; CON UNA FUERZA LAS COSAS SE MUEVEN.",
+      "ejemplo": "PATEAR LA PELOTA ⚽."
+     },
+     {
+      "concepto": "EMPUJAR",
+      "definicion": "ES HACER FUERZA PARA ALEJAR ALGO DE NOSOTROS.",
+      "ejemplo": "EMPUJAR LA HAMACA 🎠."
+     },
+     {
+      "concepto": "TIRAR",
+      "definicion": "ES HACER FUERZA PARA ACERCAR ALGO A NOSOTROS.",
+      "ejemplo": "ABRIR UN CAJÓN 🗄️."
+     }
     ]
    }
   },
@@ -308,53 +367,114 @@
     }
    ],
    "carpeta": [
-    "¿Con qué tarjeta la hamaca va más alto?",
-    "¿Con cuál va más bajito?",
-    "Tomi dice que con una patada suave la pelota llega más lejos. ¿Tiene razón?"
+    "TARJETAS: EMPUJÓN FUERTE · EMPUJÓN SUAVE. ¿CON CUÁL LA HAMACA VA MÁS ALTO?",
+    "¿CON CUÁL VA MÁS BAJITO?",
+    "EN EL PATIO, TIRÁ UNA PELOTA SUAVE Y FUERTE. ¿HASTA DÓNDE LLEGA CADA VEZ?",
+    "TOMI DICE QUE CON UNA PATADA SUAVE LA PELOTA LLEGA MÁS LEJOS. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
-    "analizar",
+    "aplicar",
+    "aplicar",
     "analizar",
     "error"
    ],
    "respuestas_carpeta": [
     [
-     "1",
-     "LA 1",
-     "la 1",
-     "La 1",
      "FUERTE",
-     "fuerte",
-     "Fuerte",
-     "CON LA 1",
-     "con la 1",
-     "Con la 1"
+     "EMPUJÓN FUERTE",
+     "EL FUERTE"
     ],
     [
-     "2",
-     "LA 2",
-     "la 2",
-     "La 2",
      "SUAVE",
-     "suave",
-     "Suave",
-     "CON LA 2",
-     "con la 2",
-     "Con la 2"
+     "EMPUJÓN SUAVE",
+     "EL SUAVE"
     ],
     [
-     "NO",
-     "no",
-     "No"
+     "MI OBSERVACIÓN"
+    ],
+    [
+     "NO"
     ]
    ],
    "soluciones": {
     "incompleto": "DESPACIO.",
     "solo": "Hasta dónde llegó.",
     "carpeta": [
-     "La 1.",
-     "La 2.",
-     "No: llega más lejos con fuerza."
+     "CON EL EMPUJÓN FUERTE.",
+     "CON EL EMPUJÓN SUAVE.",
+     "SUAVE LLEGA CERCA; FUERTE LLEGA LEJOS.",
+     "NO. CON MÁS FUERZA LLEGA MÁS LEJOS."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "FUERTE O SUAVE",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CON UNA FUERZA FUERTE LAS COSAS VAN MÁS RÁPIDO Y MÁS LEJOS; CON UNA FUERZA SUAVE, MÁS DESPACIO Y MÁS CERCA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "UN EMPUJÓN FUERTE LLEVA LA HAMACA ALTO.",
+         "UN EMPUJÓN SUAVE LA MUEVE POQUITO.",
+         "LA FUERZA SE PUEDE MEDIR A OJO: MÁS O MENOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "patada",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "patada_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "FRENAR TAMBIÉN ES FUERZA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA FRENAR ALGO QUE SE MUEVE TAMBIÉN HACEMOS FUERZA, EN CONTRA DE COMO VA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "APRETAMOS LOS FRENOS DE LA BICI.",
+         "APOYAMOS LOS PIES EN EL TOBOGÁN.",
+         "LAS MANOS DEL ARQUERO DETIENEN LA PELOTA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "frenar",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "frenar_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "FUERTE",
+      "definicion": "CON MÁS FUERZA, VA MÁS RÁPIDO Y MÁS LEJOS.",
+      "ejemplo": "UNA PATADA FUERTE ⚽💨."
+     },
+     {
+      "concepto": "SUAVE",
+      "definicion": "CON POCA FUERZA, VA DESPACIO Y CERCA.",
+      "ejemplo": "UN EMPUJONCITO A LA HAMACA 🎠."
+     },
+     {
+      "concepto": "FRENAR",
+      "definicion": "PARA FRENAR ALGO TAMBIÉN HACE FALTA FUERZA.",
+      "ejemplo": "LOS FRENOS DE LA BICI 🚲."
+     }
     ]
    }
   },
@@ -481,51 +601,114 @@
     }
    ],
    "carpeta": [
-    "¿Dónde frena MÁS el autito: cerámica, alfombra o hielo?",
-    "¿Dónde frena MENOS?",
-    "Tomi dice que en el hielo no se resbala. ¿Tiene razón?"
+    "¿DÓNDE FRENA MÁS EL AUTITO: CERÁMICA, ALFOMBRA O HIELO?",
+    "¿DÓNDE FRENA MENOS?",
+    "HACÉ RODAR UN AUTITO EN LA ALFOMBRA Y EN EL PISO. ¿DÓNDE LLEGA MÁS LEJOS?",
+    "TOMI DICE QUE EN EL HIELO NO SE RESBALA. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
-    "analizar",
+    "aplicar",
+    "aplicar",
     "analizar",
     "error"
    ],
    "respuestas_carpeta": [
     [
      "ALFOMBRA",
-     "alfombra",
-     "Alfombra",
      "EN LA ALFOMBRA",
-     "en la alfombra",
-     "En la alfombra",
-     "LA ALFOMBRA",
-     "la alfombra",
-     "La alfombra"
+     "LA ALFOMBRA"
     ],
     [
      "HIELO",
-     "hielo",
-     "Hielo",
      "EN EL HIELO",
-     "en el hielo",
-     "En el hielo",
-     "EL HIELO",
-     "el hielo",
-     "El hielo"
+     "EL HIELO"
     ],
     [
-     "NO",
-     "no",
-     "No"
+     "EN EL PISO"
+    ],
+    [
+     "NO"
     ]
    ],
    "soluciones": {
     "incompleto": "RESBALAMOS.",
     "solo": "Dónde llegó más lejos.",
     "carpeta": [
-     "En la alfombra.",
-     "En el hielo.",
-     "No: en el hielo se resbala."
+     "EN LA ALFOMBRA.",
+     "EN EL HIELO.",
+     "EN EL PISO LISO: HAY MENOS ROZAMIENTO.",
+     "NO. EN EL HIELO HAY POCO ROZAMIENTO Y SE RESBALA MUCHO."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "EL ROZAMIENTO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EL ROZAMIENTO ES LA FUERZA DEL PISO QUE FRENA LO QUE SE ARRASTRA O RUEDA SOBRE ÉL."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EN LA ALFOMBRA EL AUTITO FRENA ENSEGUIDA.",
+         "EN EL HIELO SIGUE Y SIGUE.",
+         "TODA PELOTA QUE RUEDA, AL FINAL PARA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "rozamiento",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "rozamiento_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "PARA NO RESBALAR",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "DONDE HAY POCO ROZAMIENTO RESBALAMOS; POR ESO USAMOS SUELAS CON DIBUJITOS Y RUEDAS CON DIBUJO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EN EL PISO MOJADO HAY POCO ROZAMIENTO.",
+         "LAS ZAPATILLAS SE AGARRAN AL PISO.",
+         "EN LA NIEVE TIRAN ARENA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "no_resbalar",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "resbala_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "ROZAMIENTO",
+      "definicion": "ES LA FUERZA DEL PISO QUE FRENA LO QUE SE ARRASTRA.",
+      "ejemplo": "LA ALFOMBRA 🟫 FRENA AL AUTITO."
+     },
+     {
+      "concepto": "POCO ROZAMIENTO",
+      "definicion": "EN EL HIELO O EN EL PISO MOJADO CASI NO HAY ROZAMIENTO.",
+      "ejemplo": "EN EL HIELO 🧊 RESBALAMOS."
+     },
+     {
+      "concepto": "DIBUJITOS",
+      "definicion": "LAS SUELAS CON DIBUJO DAN MÁS ROZAMIENTO.",
+      "ejemplo": "LAS ZAPATILLAS 👟 NO RESBALAN."
+     }
     ]
    }
   },
@@ -648,45 +831,112 @@
     }
    ],
    "carpeta": [
-    "Objetos: TAPITA DE METAL · GOMA · LÁPIZ DE MADERA. ¿Cuál atrae el imán?",
-    "¿Atrae la CUCHARA DE MADERA?",
-    "Tomi dice que el imán atrae el papel. ¿Tiene razón?"
+    "OBJETOS: TAPITA DE METAL · GOMA · LÁPIZ DE MADERA. ¿CUÁL ATRAE EL IMÁN?",
+    "¿ATRAE LA CUCHARA DE MADERA?",
+    "CON UN IMÁN DE LA HELADERA, PROBÁ QUÉ COSAS ATRAE. ANOTÁ DOS QUE SÍ Y DOS QUE NO.",
+    "TOMI DICE QUE EL IMÁN ATRAE EL PAPEL. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
     [
-     "TAPITA DE METAL",
-     "tapita de metal",
-     "Tapita de metal",
-     "LA TAPITA",
-     "la tapita",
-     "La tapita",
      "TAPITA",
-     "tapita",
-     "Tapita"
+     "LA TAPITA",
+     "TAPITA DE METAL"
     ],
     [
-     "NO",
-     "no",
-     "No"
+     "NO"
     ],
     [
-     "NO",
-     "no",
-     "No"
+     "MI LISTA"
+    ],
+    [
+     "NO"
     ]
    ],
    "soluciones": {
     "incompleto": "PAPEL (o plástico).",
     "solo": "Tus dos listas.",
     "carpeta": [
-     "TAPITA DE METAL.",
-     "No.",
-     "No: el papel no se pega."
+     "LA TAPITA DE METAL.",
+     "NO.",
+     "POR EJEMPLO: SÍ LOS CLIPS Y LA LLAVE; NO EL PAPEL Y EL LÁPIZ.",
+     "NO. EL IMÁN SOLO ATRAE ALGUNOS METALES."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "EL IMÁN",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UN IMÁN ATRAE ALGUNOS OBJETOS DE METAL; NO ATRAE EL PAPEL, LA MADERA, EL PLÁSTICO NI EL VIDRIO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL IMÁN ATRAE LOS CLIPS Y LOS TORNILLOS.",
+         "NO ATRAE LA GOMA DE BORRAR.",
+         "PROBAMOS CON LOS OBJETOS DEL AULA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "iman_atrae",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "iman_atrae_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "ATRAE SIN TOCAR",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EL IMÁN PUEDE ATRAER UN OBJETO DE METAL DE CERCA, SIN TOCARLO, Y HASTA A TRAVÉS DE UNA HOJA DE PAPEL."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL CLIP SALTA HACIA EL IMÁN.",
+         "LO MUEVE AUNQUE HAYA UN PAPEL EN EL MEDIO.",
+         "POR ESO SOSTIENE LOS PAPELES EN LA HELADERA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "iman_distancia",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "iman_usos_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "IMÁN",
+      "definicion": "ES UN OBJETO QUE ATRAE ALGUNOS METALES.",
+      "ejemplo": "EL IMÁN 🧲 ATRAE UN CLIP 📎."
+     },
+     {
+      "concepto": "NO ATRAE",
+      "definicion": "EL IMÁN NO ATRAE PAPEL, MADERA, PLÁSTICO NI VIDRIO.",
+      "ejemplo": "EL LÁPIZ DE MADERA ✏️ NO SE PEGA."
+     },
+     {
+      "concepto": "SIN TOCAR",
+      "definicion": "EL IMÁN ATRAE DE CERCA, SIN TOCAR EL OBJETO.",
+      "ejemplo": "EL CLIP SALTA HACIA EL IMÁN."
+     }
     ]
    }
   }
@@ -694,184 +944,395 @@
  "act": {
   "1": [
    {
-    "t": "multiple_choice",
-    "p": "PARA ABRIR UN CAJÓN…",
-    "o": [
-     "TIRO",
-     "EMPUJO"
-    ],
-    "r": {
-     "correcta": "TIRO"
+    "t": "classify",
+    "p": "[[esquema]] ¿EMPUJAR O TIRAR?",
+    "o": {
+     "elementos": [
+      "🎠 MOVER LA HAMACA DESDE ATRÁS",
+      "🛒 LLEVAR EL CHANGUITO",
+      "🚪 CERRAR LA PUERTA",
+      "🗄️ ABRIR UN CAJÓN",
+      "🐕 LLEVAR AL PERRO CON LA CORREA",
+      "🪢 JUGAR A LA CINCHADA"
+     ],
+     "categorias": [
+      "EMPUJAR",
+      "TIRAR"
+     ]
     },
-    "e": "LO ACERCO A MÍ.",
+    "r": {
+     "categorias": {
+      "🎠 MOVER LA HAMACA DESDE ATRÁS": "EMPUJAR",
+      "🛒 LLEVAR EL CHANGUITO": "EMPUJAR",
+      "🚪 CERRAR LA PUERTA": "EMPUJAR",
+      "🗄️ ABRIR UN CAJÓN": "TIRAR",
+      "🐕 LLEVAR AL PERRO CON LA CORREA": "TIRAR",
+      "🪢 JUGAR A LA CINCHADA": "TIRAR"
+     }
+    },
+    "e": "SI LO ALEJÁS, EMPUJÁS; SI LO ACERCÁS, TIRÁS.",
     "n": "aplicar"
    },
    {
-    "t": "true_false",
-    "p": "EMPUJAR Y TIRAR SON FUERZAS.",
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ CÓMO MUEVO LA HAMACA.",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "¡SE MUEVE!",
+     "ME PONGO ATRÁS.",
+     "LA EMPUJO."
     ],
     "r": {
-     "correcta": "VERDADERO"
+     "orden": [
+      "ME PONGO ATRÁS.",
+      "LA EMPUJO.",
+      "¡SE MUEVE!"
+     ]
     },
-    "e": "HACEN MOVER LAS COSAS.",
-    "n": "recordar"
+    "e": "PRIMERO ME UBICO Y DESPUÉS HAGO FUERZA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] PARA ABRIR UN CAJÓN, LO ___ HACIA MÍ.",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "TIRO"
+      ]
+     ]
+    },
+    "e": "LO ACERCO: TIRO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI HABLÓ DE LAS FUERZAS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EMPUJAMOS LA HAMACA",
+      "LA PELOTA SE MUEVE SOLA",
+      "TIRAMOS DE LA SOGA"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "NECESITA UNA FUERZA PARA MOVERSE.",
+    "n": "error"
    }
   ],
   "2": [
    {
-    "t": "multiple_choice",
-    "p": "¿CÓMO VA LA PELOTA CON UNA PATADA FUERTE?",
-    "o": [
-     "RÁPIDO Y LEJOS",
-     "DESPACIO Y CERCA"
-    ],
-    "r": {
-     "correcta": "RÁPIDO Y LEJOS"
-    },
-    "e": "MÁS FUERZA, MÁS LEJOS.",
-    "n": "aplicar"
-   },
-   {
-    "t": "true_false",
-    "p": "PARA FRENAR TAMBIÉN HACE FALTA FUERZA.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "VERDADERO"
-    },
-    "e": "COMO EL ARQUERO.",
-    "n": "analizar"
-   }
-  ],
-  "3": [
-   {
-    "t": "multiple_choice",
-    "p": "¿DÓNDE RESBALAMOS MÁS?",
-    "o": [
-     "EN EL HIELO",
-     "EN EL PASTO"
-    ],
-    "r": {
-     "correcta": "EN EL HIELO"
-    },
-    "e": "HAY POCO ROZAMIENTO.",
-    "n": "aplicar"
-   },
-   {
     "t": "matching",
-    "p": "UNÍ CADA SUPERFICIE CON LO QUE PASA.",
+    "p": "[[causas]] UNÍ CADA FUERZA CON LO QUE PASA.",
     "o": {
      "izquierda": [
-      "HIELO",
-      "ALFOMBRA",
-      "PISO LISO"
+      "💪 PATADA FUERTE",
+      "🪶 PATADA SUAVE",
+      "✋ EL ARQUERO ATAJA"
      ],
      "derecha": [
-      "RESBALA",
-      "FRENA MUCHO",
-      "SE DESLIZA"
+      "LLEGA LEJOS",
+      "LLEGA CERCA",
+      "LA PELOTA SE FRENA"
      ]
     },
     "r": {
      "pares": {
-      "HIELO": "RESBALA",
-      "ALFOMBRA": "FRENA MUCHO",
-      "PISO LISO": "SE DESLIZA"
+      "💪 PATADA FUERTE": "LLEGA LEJOS",
+      "🪶 PATADA SUAVE": "LLEGA CERCA",
+      "✋ EL ARQUERO ATAJA": "LA PELOTA SE FRENA"
      }
     },
-    "e": "LISO FRENA MENOS.",
+    "e": "MÁS FUERZA, MÁS LEJOS. TAMBIÉN SE PUEDE FRENAR.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿CON QUÉ EMPUJÓN LA HAMACA VA MÁS ALTO?",
+    "o": [
+     "💪 FUERTE",
+     "🪶 SUAVE"
+    ],
+    "r": {
+     "correcta": "💪 FUERTE"
+    },
+    "e": "CON MÁS FUERZA VA MÁS ALTO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] CON FUERZA SUAVE, LA PELOTA VA ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "DESPACIO"
+      ]
+     ]
+    },
+    "e": "Y LLEGA CERCA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI HABLÓ DE LA FUERZA. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "CON MÁS FUERZA VA MÁS LEJOS",
+      "CON UNA PATADA SUAVE LLEGA MÁS LEJOS",
+      "PARA FRENAR HACE FALTA FUERZA"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "CON MÁS FUERZA LLEGA MÁS LEJOS.",
+    "n": "error"
+   }
+  ],
+  "3": [
+   {
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ DONDE EL AUTITO LLEGA MÁS LEJOS A MÁS CERCA.",
+    "o": [
+     "🟫 ALFOMBRA",
+     "🧊 HIELO",
+     "⬜ CERÁMICA"
+    ],
+    "r": {
+     "orden": [
+      "🧊 HIELO",
+      "⬜ CERÁMICA",
+      "🟫 ALFOMBRA"
+     ]
+    },
+    "e": "MENOS ROZAMIENTO, MÁS LEJOS.",
     "n": "analizar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿SE RESBALA MUCHO O POCO?",
+    "o": {
+     "elementos": [
+      "🧊 HIELO",
+      "💦 PISO MOJADO",
+      "🧦 MEDIAS EN PISO ENCERADO",
+      "🌱 PASTO CON ZAPATILLAS",
+      "🟫 ALFOMBRA"
+     ],
+     "categorias": [
+      "MUCHO",
+      "POCO"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🧊 HIELO": "MUCHO",
+      "💦 PISO MOJADO": "MUCHO",
+      "🧦 MEDIAS EN PISO ENCERADO": "MUCHO",
+      "🌱 PASTO CON ZAPATILLAS": "POCO",
+      "🟫 ALFOMBRA": "POCO"
+     }
+    },
+    "e": "POCO ROZAMIENTO, MUCHO RESBALÓN.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] EN EL HIELO HAY POCO ROZAMIENTO Y ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "RESBALAMOS",
+       "RESBALO",
+       "NOS RESBALAMOS"
+      ]
+     ]
+    },
+    "e": "POR ESO HAY QUE IR DESPACIO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] SOFI HABLÓ DEL ROZAMIENTO. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EN LA ALFOMBRA EL AUTITO FRENA",
+      "EN EL HIELO NO SE RESBALA",
+      "LAS ZAPATILLAS TIENEN DIBUJITOS"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "EN EL HIELO SE RESBALA MUCHO.",
+    "n": "error"
    }
   ],
   "4": [
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ ATRAE EL IMÁN?",
-    "o": [
-     "UN CLIP",
-     "UNA GOMA",
-     "UN PAPEL"
-    ],
-    "r": {
-     "correcta": "UN CLIP"
+    "t": "classify",
+    "p": "[[esquema]] ¿EL IMÁN LO ATRAE?",
+    "o": {
+     "elementos": [
+      "📎 CLIP",
+      "🔩 TORNILLO",
+      "🔑 LLAVE",
+      "📄 PAPEL",
+      "✏️ LÁPIZ DE MADERA",
+      "🥛 VASO DE VIDRIO"
+     ],
+     "categorias": [
+      "SÍ",
+      "NO"
+     ]
     },
-    "e": "ES DE METAL.",
+    "r": {
+     "categorias": {
+      "📎 CLIP": "SÍ",
+      "🔩 TORNILLO": "SÍ",
+      "🔑 LLAVE": "SÍ",
+      "📄 PAPEL": "NO",
+      "✏️ LÁPIZ DE MADERA": "NO",
+      "🥛 VASO DE VIDRIO": "NO"
+     }
+    },
+    "e": "ATRAE ALGUNOS METALES.",
     "n": "aplicar"
    },
    {
-    "t": "true_false",
-    "p": "EL IMÁN ATRAE LA MADERA.",
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿EL IMÁN TIENE QUE TOCAR EL CLIP PARA ATRAERLO?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "NO, LO ATRAE DE CERCA",
+     "SÍ, SIEMPRE"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correcta": "NO, LO ATRAE DE CERCA"
     },
-    "e": "NO ATRAE MADERA.",
-    "n": "error"
+    "e": "ATRAE SIN TOCAR.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "EL IMÁN NO ATRAE EL ___ NI LA MADERA.",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "PAPEL",
+       "PLÁSTICO",
+       "PLASTICO",
+       "VIDRIO"
+      ]
+     ]
+    },
+    "e": "SOLO ALGUNOS METALES.",
+    "n": "recordar"
+   },
+   {
+    "t": "multi_select",
+    "p": "TOCÁ DÓNDE USAMOS IMANES.",
+    "o": [
+     "🧲 PUERTA DE LA HELADERA",
+     "🧲 CARTUCHERA QUE SE CIERRA SOLA",
+     "🧲 JUGUETES QUE SE PEGAN",
+     "🥛 VASO DE VIDRIO"
+    ],
+    "r": {
+     "correctas": [
+      "🧲 PUERTA DE LA HELADERA",
+      "🧲 CARTUCHERA QUE SE CIERRA SOLA",
+      "🧲 JUGUETES QUE SE PEGAN"
+     ]
+    },
+    "e": "EL VASO NO TIENE IMÁN.",
+    "n": "analizar"
    }
   ],
   "5": [
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. EMPUJAR…",
+    "p": "[[escape]] ¿QUÉ HACÉS PARA ABRIR UN CAJÓN?",
     "o": [
-     "ALEJA",
-     "ACERCA"
+     "TIRO",
+     "EMPUJO",
+     "NADA"
     ],
     "r": {
-     "correcta": "ALEJA"
+     "correcta": "TIRO"
     },
-    "e": "LO MANDO LEJOS.",
-    "tiempo": 30,
+    "e": "LO ACERCO HACIA MÍ.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:3,0,h,6;1,5,h,4;1,2,v,5;0,5,v,5]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) EMPUJAR O TIRAR ___ 2) ATRAE LOS CLIPS ___ 3) AHÍ RESBALAMOS MUCHO ___ 4) ACERCAR ALGO HACIA MÍ ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "FUERZA",
+       "fuerza"
+      ],
+      [
+       "IMAN",
+       "iman"
+      ],
+      [
+       "HIELO",
+       "hielo"
+      ],
+      [
+       "TIRAR",
+       "tirar"
+      ]
+     ]
+    },
+    "e": "FUERZA, IMAN, HIELO Y TIRAR.",
     "n": "recordar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. MÁS FUERZA…",
-    "o": [
-     "MÁS LEJOS",
-     "MÁS CERCA"
-    ],
+    "t": "short_answer",
+    "p": "[[armar:FRENAR:🛑]] PARA DETENER ALGO QUE SE MUEVE HAY QUE… ARMÁ LA PALABRA.",
+    "o": {},
     "r": {
-     "correcta": "MÁS LEJOS"
+     "acepta": [
+      "FRENAR",
+      "frenar",
+      "Frenar",
+      "FRENARLO",
+      "frenarlo",
+      "Frenarlo"
+     ]
     },
-    "e": "Y MÁS RÁPIDO.",
-    "tiempo": 30,
-    "n": "recordar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. LA ALFOMBRA…",
-    "o": [
-     "FRENA MÁS",
-     "FRENA MENOS"
-    ],
-    "r": {
-     "correcta": "FRENA MÁS"
-    },
-    "e": "ES ÁSPERA.",
-    "tiempo": 30,
+    "e": "PARA FRENAR TAMBIÉN HACE FALTA FUERZA.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. EL IMÁN ATRAE…",
+    "p": "¿QUÉ ATRAE EL IMÁN?",
     "o": [
-     "UN CLAVO",
-     "UN LÁPIZ"
+     "📎 UN CLIP",
+     "📄 UN PAPEL",
+     "✏️ UN LÁPIZ DE MADERA"
     ],
     "r": {
-     "correcta": "UN CLAVO"
+     "correcta": "📎 UN CLIP"
     },
     "e": "ES DE METAL.",
-    "tiempo": 30,
     "n": "aplicar"
    }
   ]
@@ -881,56 +1342,60 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ ES TIRAR?",
+    "p": "¿QUÉ ES UNA FUERZA?",
     "o": [
-     "ACERCAR ALGO",
-     "ALEJAR ALGO"
+     "EMPUJAR O TIRAR",
+     "QUEDARSE QUIETO",
+     "MIRAR ALGO"
     ],
     "r": {
-     "correcta": "ACERCAR ALGO"
+     "correcta": "EMPUJAR O TIRAR"
     },
-    "e": "COMO UNA SOGA.",
+    "e": "CON UNA FUERZA LAS COSAS SE MUEVEN.",
     "n": "recordar"
    }
   ],
   [
    1,
    {
-    "t": "matching",
-    "p": "UNÍ CADA ACCIÓN.",
+    "t": "classify",
+    "p": "¿EMPUJAR O TIRAR?",
     "o": {
-     "izquierda": [
-      "PUERTA QUE SE ABRE HACIA AFUERA",
-      "SOGA"
+     "elementos": [
+      "🎠 HAMACA",
+      "🗄️ CAJÓN QUE ABRO",
+      "🐕 CORREA DEL PERRO"
      ],
-     "derecha": [
+     "categorias": [
       "EMPUJAR",
       "TIRAR"
      ]
     },
     "r": {
-     "pares": {
-      "PUERTA QUE SE ABRE HACIA AFUERA": "EMPUJAR",
-      "SOGA": "TIRAR"
+     "categorias": {
+      "🎠 HAMACA": "EMPUJAR",
+      "🗄️ CAJÓN QUE ABRO": "TIRAR",
+      "🐕 CORREA DEL PERRO": "TIRAR"
      }
     },
-    "e": "¿SE ALEJA O SE ACERCA?",
-    "n": "analizar"
+    "e": "ALEJAR O ACERCAR.",
+    "n": "aplicar"
    }
   ],
   [
    1,
    {
-    "t": "true_false",
-    "p": "UNA PELOTA QUIETA SE MUEVE SOLA.",
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE LA PELOTA SE MUEVE SOLA. ¿TIENE RAZÓN?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "NO, NECESITA UNA FUERZA",
+     "SÍ, SE MUEVE SOLA",
+     "NO, NUNCA SE MUEVE"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correcta": "NO, NECESITA UNA FUERZA"
     },
-    "e": "NECESITA UNA FUERZA.",
+    "e": "ALGUIEN O ALGO LA TIENE QUE EMPUJAR.",
     "n": "error"
    }
   ],
@@ -938,10 +1403,11 @@
    2,
    {
     "t": "multiple_choice",
-    "p": "¿CON QUÉ PATADA LA PELOTA VA MÁS LEJOS?",
+    "p": "¿CON QUÉ PATADA LA PELOTA LLEGA MÁS LEJOS?",
     "o": [
      "FUERTE",
-     "SUAVE"
+     "SUAVE",
+     "NINGUNA"
     ],
     "r": {
      "correcta": "FUERTE"
@@ -953,169 +1419,133 @@
   [
    2,
    {
-    "t": "short_answer",
-    "p": "¿QUÉ HACE EL ARQUERO CON LA PELOTA?",
+    "t": "fill_blank",
+    "p": "COMPLETÁ: PARA FRENAR ALGO TAMBIÉN HACE FALTA ___ .",
     "o": {},
     "r": {
-     "acepta": [
-      "LA FRENA",
-      "la frena",
-      "La frena",
-      "FRENA",
-      "frena",
-      "Frena",
-      "LA ATAJA",
-      "la ataja",
-      "La ataja",
-      "ATAJA",
-      "ataja",
-      "Ataja",
-      "LA PARA",
-      "la para",
-      "La para"
+     "huecos": [
+      [
+       "FUERZA"
+      ]
      ]
     },
-    "e": "LA FRENA.",
-    "n": "aplicar"
+    "e": "COMO EL ARQUERO QUE ATAJA.",
+    "n": "recordar"
    }
   ],
   [
    2,
    {
-    "t": "true_false",
-    "p": "CON POCA FUERZA, ALGO SE MUEVE DESPACIO.",
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE CON UNA PATADA SUAVE LLEGA MÁS LEJOS. ¿QUÉ LE DECÍS?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "QUE CON FUERTE VA MÁS LEJOS",
+     "QUE TIENE TODA LA RAZÓN",
+     "QUE LA PELOTA NO SE MUEVE"
     ],
     "r": {
-     "correcta": "VERDADERO"
+     "correcta": "QUE CON FUERTE VA MÁS LEJOS"
     },
-    "e": "Y LLEGA CERCA.",
-    "n": "recordar"
+    "e": "SUAVE LLEGA CERCA.",
+    "n": "error"
    }
   ],
   [
    3,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ ES EL ROZAMIENTO?",
+    "p": "¿DÓNDE FRENA MÁS RÁPIDO EL AUTITO?",
     "o": [
-     "LO QUE FRENA AL ARRASTRAR",
-     "UN IMÁN"
+     "EN LA ALFOMBRA",
+     "EN EL HIELO",
+     "EN LA CERÁMICA"
     ],
     "r": {
-     "correcta": "LO QUE FRENA AL ARRASTRAR"
+     "correcta": "EN LA ALFOMBRA"
     },
-    "e": "EL PISO FRENA UN POCO.",
-    "n": "recordar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "short_answer",
-    "p": "¿POR QUÉ LAS ZAPATILLAS TIENEN DIBUJOS ABAJO?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "PARA NO RESBALAR",
-      "para no resbalar",
-      "Para no resbalar",
-      "NO RESBALAR",
-      "no resbalar",
-      "No resbalar",
-      "PARA NO RESBALARSE",
-      "para no resbalarse",
-      "Para no resbalarse",
-      "PARA AGARRAR",
-      "para agarrar",
-      "Para agarrar"
-     ]
-    },
-    "e": "PARA NO RESBALAR.",
+    "e": "HAY MUCHO ROZAMIENTO.",
     "n": "aplicar"
    }
   ],
   [
    3,
    {
-    "t": "true_false",
-    "p": "EN EL HIELO HAY MUCHO ROZAMIENTO.",
+    "t": "ordering",
+    "p": "ORDENÁ DE MÁS ROZAMIENTO A MENOS.",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "🧊 HIELO",
+     "🟫 ALFOMBRA",
+     "⬜ CERÁMICA"
     ],
     "r": {
-     "correcta": "FALSO"
+     "orden": [
+      "🟫 ALFOMBRA",
+      "⬜ CERÁMICA",
+      "🧊 HIELO"
+     ]
     },
-    "e": "HAY POCO: POR ESO RESBALAMOS.",
+    "e": "LA ALFOMBRA FRENA MÁS; EL HIELO, MENOS.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE EN EL HIELO NO SE RESBALA. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, SE RESBALA MUCHO",
+     "SÍ, NO SE RESBALA",
+     "NO, SE RESBALA POCO"
+    ],
+    "r": {
+     "correcta": "NO, SE RESBALA MUCHO"
+    },
+    "e": "HAY MUY POCO ROZAMIENTO.",
     "n": "error"
    }
   ],
   [
    4,
    {
-    "t": "matching",
-    "p": "UNÍ CADA OBJETO.",
-    "o": {
-     "izquierda": [
-      "CLIP",
-      "PAPEL"
-     ],
-     "derecha": [
-      "ATRAE",
-      "NO ATRAE"
-     ]
-    },
+    "t": "multiple_choice",
+    "p": "¿QUÉ ATRAE EL IMÁN?",
+    "o": [
+     "UN CLIP",
+     "UN PAPEL",
+     "UN VASO DE VIDRIO"
+    ],
     "r": {
-     "pares": {
-      "CLIP": "ATRAE",
-      "PAPEL": "NO ATRAE"
-     }
+     "correcta": "UN CLIP"
     },
-    "e": "PROBÁ CON UN IMÁN.",
-    "n": "analizar"
+    "e": "ES DE METAL.",
+    "n": "aplicar"
    }
   ],
   [
    4,
    {
-    "t": "short_answer",
-    "p": "ESCRIBÍ ALGO QUE EL IMÁN ATRAE.",
-    "o": {},
-    "r": {
-     "acepta": [
-      "CLIP",
-      "clip",
-      "Clip",
-      "CLAVO",
-      "clavo",
-      "Clavo",
-      "TORNILLO",
-      "tornillo",
-      "Tornillo",
-      "TAPITA",
-      "tapita",
-      "Tapita",
-      "ALFILER",
-      "alfiler",
-      "Alfiler",
-      "TUERCA",
-      "tuerca",
-      "Tuerca",
-      "LLAVE",
-      "llave",
-      "Llave",
-      "UN CLIP",
-      "un clip",
-      "Un clip",
-      "UN CLAVO",
-      "un clavo",
-      "Un clavo"
+    "t": "classify",
+    "p": "¿EL IMÁN LO ATRAE?",
+    "o": {
+     "elementos": [
+      "🔩 TORNILLO",
+      "🧽 GOMA",
+      "🥄 CUCHARA DE MADERA"
+     ],
+     "categorias": [
+      "SÍ",
+      "NO"
      ]
     },
-    "e": "POR EJEMPLO: UN CLIP.",
+    "r": {
+     "categorias": {
+      "🔩 TORNILLO": "SÍ",
+      "🧽 GOMA": "NO",
+      "🥄 CUCHARA DE MADERA": "NO"
+     }
+    },
+    "e": "SOLO ALGUNOS METALES.",
     "n": "aplicar"
    }
   ],
@@ -1123,17 +1553,36 @@
    4,
    {
     "t": "multiple_choice",
-    "p": "EL IMÁN ATRAE…",
+    "p": "¿EL IMÁN NECESITA TOCAR EL CLIP PARA ATRAERLO?",
     "o": [
-     "SIN TOCAR",
-     "SOLO SI LO TOCA"
+     "NO, ATRAE SIN TOCAR",
+     "SÍ, LO TIENE QUE TOCAR",
+     "NO LO PUEDE ATRAER"
     ],
     "r": {
-     "correcta": "SIN TOCAR"
+     "correcta": "NO, ATRAE SIN TOCAR"
     },
-    "e": "LOS CLIPS SALTAN HACIA EL IMÁN.",
-    "n": "recordar"
+    "e": "EL CLIP SALTA HACIA EL IMÁN.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE EL IMÁN ATRAE EL PAPEL. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, SOLO ALGUNOS METALES",
+     "SÍ, ATRAE EL PAPEL",
+     "SÍ, ATRAE TODO"
+    ],
+    "r": {
+     "correcta": "NO, SOLO ALGUNOS METALES"
+    },
+    "e": "EL PAPEL NO SE PEGA.",
+    "n": "error"
    }
   ]
- ]
+ ],
+ "actualizar_preguntas": true
 }

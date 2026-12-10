@@ -320,6 +320,10 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Naturales | `derretir_congelar` / `derretir_x` | Derretir (hielo al sol) y solidificar (agua en el freezer) paso a paso. Práctica: ¿hubo calor o frío? |
 | Naturales | `evaporar` / `evap_cond_x` · `condensar` / `gotitas_x` | Evaporar (charco, olla) y condensar (tapa, espejo, vaso con hielo). Práctica: ¿evaporar o condensar? y ordenar cómo se forman las gotitas. |
 | Naturales | `cocinar` / `cocinar_x` · `vuelve_atras` / `vuelve_x` | Cocinar cambia la comida (huevo, pan, papa, fideos) y cambios que vuelven o no vuelven. Práctica: cómo queda y ¿vuelve atrás? |
+| Naturales | `empujar_tirar` / `empujar_tirar_x` · `fuerza_mueve` | Empujar (alejar) y tirar (acercar) en una pista; sin fuerza no se mueve. Práctica: ¿empujás o tirás? |
+| Naturales | `patada` / `patada_x` · `frenar` / `frenar_x` | Fuerza fuerte o suave (llega lejos o cerca) y frenar también es fuerza. Práctica: con qué fuerza; ¿la mueve o la frena? |
+| Naturales | `rozamiento` / `rozamiento_x` · `no_resbalar` / `resbala_x` | El autito en hielo, cerámica y alfombra; suelas con dibujo para no resbalar. Práctica: dónde frena más; ¿resbala mucho o poco? |
+| Naturales | `iman_atrae` / `iman_atrae_x` · `iman_distancia` / `iman_usos_x` | Qué atrae el imán (metales sí; papel, madera, vidrio no) y que atrae sin tocar. Práctica: ¿lo atrae?; preguntas sobre imanes. |
 | Sociales | `tiempo` (agregado) | con `modo: dia` y `may: true`, todo en mayúscula |
 | Sociales | `plano` / `plano_x` | plano del barrio, puntos cardinales y recorridos |
 | Sociales | `campo_ciudad` / `campo_ciudad_x` | — |
