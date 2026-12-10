@@ -341,6 +341,9 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Sociales | `etiqueta_prod` / `etiqueta_prod_x` · `vencimiento_prod` / `vencimiento_prod_x` | Etiqueta con nombre, ingredientes, peso, vencimiento (día) y fabricante; comparar hoy con el día de vencimiento. Práctica: leer la etiqueta; ¿se puede comer? |
 | Sociales | `consumidor_der` / `consumidor_der_x` · `reclamar` / `reclamar_x` | Derechos del consumidor y cómo reclamar con respeto (también un sueldo sin pagar). Práctica: ¿se respetan?; ¿se puede reclamar? |
 | Sociales | `trabajo_antes` / `trabajo_antes_x` · `chicos_estudian` / `chicos_estudian_x` | El trabajo antes y ahora (horario, descanso, vacaciones, leyes) y los chicos no trabajan. Práctica: antes / ahora; ¿se respetan sus derechos? |
+| Sociales | `serv_todos` / `serv_todos_x` · `trab_herram` / `trab_herram_x` | Servicios para todos (colectivo, hospital, escuela, luces, recolección) y trabajadores de los servicios con su herramienta. Práctica: qué servicio es; quién es. |
+| Sociales | `normas_serv` / `normas_serv_x` · `semaforo_cruce` / `semaforo_cruce_x` | Qué pasa si no se cumple la norma de cada servicio y la norma correcta; semáforo dibujado con sus colores. Práctica: bien / mal; qué hacemos con cada color. |
+| Sociales | `ciudad_campo_serv` / `ciudad_campo_serv_x` · `campo_soluciones` / `campo_soluciones_x` | Servicios en la ciudad y en el campo; soluciones del campo (pozo, panel solar, viajar a la escuela). Práctica: ciudad / campo; cómo lo resuelven. |
 | Sociales | `tiempo` (agregado) | con `modo: dia` y `may: true`, todo en mayúscula |
 | Sociales | `plano` / `plano_x` | plano del barrio, puntos cardinales y recorridos |
 | Sociales | `campo_ciudad` / `campo_ciudad_x` | — |

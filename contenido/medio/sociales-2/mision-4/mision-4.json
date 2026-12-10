@@ -128,13 +128,15 @@
     }
    ],
    "carpeta": [
-    "Pista: «Sale por la canilla y llega a las casas por caños 🚰». ¿Qué servicio es?",
-    "Pista: «Pasa por la parada y lleva a muchas personas por la ciudad 🚌». ¿Qué servicio es?",
-    "Lola dice que la escuela no es un servicio. ¿Tiene razón?"
+    "PISTA: «SALE POR LA CANILLA Y LLEGA A LAS CASAS POR CAÑOS 🚰». ¿QUÉ SERVICIO ES?",
+    "PISTA: «PASA POR LA PARADA Y LLEVA A MUCHAS PERSONAS POR LA CIUDAD 🚌». ¿QUÉ SERVICIO ES?",
+    "DIBUJÁ TU CASA Y LOS SERVICIOS QUE LLEGAN A ELLA.",
+    "LOLA DICE QUE LA ESCUELA NO ES UN SERVICIO. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -144,7 +146,10 @@
      "Agua",
      "EL AGUA",
      "el agua",
-     "El agua"
+     "El agua",
+     "AGUA POTABLE",
+     "agua potable",
+     "Agua potable"
     ],
     [
      "COLECTIVO",
@@ -153,12 +158,12 @@
      "EL COLECTIVO",
      "el colectivo",
      "El colectivo",
-     "TRANSPORTE",
-     "transporte",
-     "Transporte",
-     "EL TRANSPORTE",
-     "el transporte",
-     "El transporte"
+     "BONDI",
+     "bondi",
+     "Bondi"
+    ],
+    [
+     "MI DIBUJO"
     ],
     [
      "NO",
@@ -170,9 +175,81 @@
     "incompleto": "CANILLA.",
     "solo": "Los servicios que usaste.",
     "carpeta": [
-     "AGUA.",
-     "COLECTIVO.",
-     "No: es un servicio."
+     "EL AGUA.",
+     "EL COLECTIVO.",
+     "POR EJEMPLO: AGUA, LUZ Y GAS.",
+     "NO. ES UN SERVICIO PARA TODOS."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "SERVICIOS DE LA CASA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UN SERVICIO ES ALGO QUE LA CIUDAD NOS DA PARA VIVIR MEJOR, COMO EL AGUA, LA LUZ Y EL GAS QUE LLEGAN A CASA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL AGUA VIAJA POR CAÑOS.",
+         "LA LUZ VIAJA POR CABLES.",
+         "EL GAS SIRVE PARA COCINAR."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "servicios",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "servicios_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "SERVICIOS PARA TODOS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "ALGUNOS SERVICIOS NO ESTÁN EN CADA CASA: LOS COMPARTIMOS TODOS, COMO EL COLECTIVO, EL HOSPITAL Y LA ESCUELA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL COLECTIVO NOS LLEVA.",
+         "EL HOSPITAL NOS CURA.",
+         "EN LA ESCUELA APRENDEMOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "serv_todos",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "serv_todos_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "SERVICIO",
+      "definicion": "ES ALGO QUE NOS DAN PARA VIVIR MEJOR.",
+      "ejemplo": "EL AGUA 🚰 QUE SALE DE LA CANILLA."
+     },
+     {
+      "concepto": "SERVICIOS DE LA CASA",
+      "definicion": "LLEGAN A CADA CASA POR CAÑOS O CABLES.",
+      "ejemplo": "AGUA, LUZ 💡 Y GAS."
+     },
+     {
+      "concepto": "SERVICIOS PARA TODOS",
+      "definicion": "LOS USAMOS Y LOS CUIDAMOS ENTRE TODOS.",
+      "ejemplo": "EL COLECTIVO 🚌 Y EL HOSPITAL 🏥."
+     }
     ]
    }
   },
@@ -298,13 +375,15 @@
     }
    ],
    "carpeta": [
-    "Pista: «Arregla los cables cuando se corta la luz 💡». ¿Quién es?",
-    "Pista: «Pasa con el camión y se lleva la basura 🗑️». ¿Quién es?",
-    "Lola dice que nadie trabaja de noche. ¿Tiene razón?"
+    "PISTA: «ARREGLA LOS CABLES CUANDO SE CORTA LA LUZ 💡». ¿QUIÉN ES?",
+    "PISTA: «PASA CON EL CAMIÓN Y SE LLEVA LA BASURA 🗑️». ¿QUIÉN ES?",
+    "PREGUNTÁ EN TU CASA: ¿QUIÉN CONOCE A ALGUIEN QUE TRABAJE DE NOCHE?",
+    "LOLA DICE QUE NADIE TRABAJA DE NOCHE. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -326,12 +405,21 @@
      "EL RECOLECTOR",
      "el recolector",
      "El recolector",
-     "LOS RECOLECTORES",
-     "los recolectores",
-     "Los recolectores",
+     "RECOLECTORA",
+     "recolectora",
+     "Recolectora",
      "LA RECOLECTORA",
      "la recolectora",
-     "La recolectora"
+     "La recolectora",
+     "BASURERO",
+     "basurero",
+     "Basurero",
+     "EL BASURERO",
+     "el basurero",
+     "El basurero"
+    ],
+    [
+     "MI RESPUESTA"
     ],
     [
      "NO",
@@ -343,9 +431,81 @@
     "incompleto": "TERMÓMETRO.",
     "solo": "Lo que te contaron.",
     "carpeta": [
-     "ELECTRICISTA.",
-     "RECOLECTOR.",
-     "No: algunos trabajan de noche."
+     "EL ELECTRICISTA.",
+     "EL RECOLECTOR.",
+     "POR EJEMPLO: UN ENFERMERO.",
+     "NO. LOS RECOLECTORES Y LOS MÉDICOS DE GUARDIA TRABAJAN DE NOCHE."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "QUIÉNES TRABAJAN",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "DETRÁS DE CADA SERVICIO HAY PERSONAS QUE TRABAJAN, Y CADA UNA USA SUS PROPIAS HERRAMIENTAS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL ELECTRICISTA USA ESCALERA.",
+         "LA ENFERMERA USA TERMÓMETRO.",
+         "EL CHOFER HACE SU RECORRIDO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "trab_herram",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "trab_herram_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "DE DÍA Y DE NOCHE",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "HAY TRABAJOS QUE SE HACEN DE NOCHE, MIENTRAS DORMIMOS, PARA QUE LA CIUDAD SIGA ANDANDO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LOS RECOLECTORES LIMPIAN.",
+         "LOS MÉDICOS DE GUARDIA CUIDAN.",
+         "A LA MAÑANA, TODO ESTÁ LISTO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "turnos",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "turnos_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "TRABAJADOR",
+      "definicion": "ES LA PERSONA QUE HACE FUNCIONAR UN SERVICIO.",
+      "ejemplo": "EL CHOFER 🧑‍✈️ DEL COLECTIVO."
+     },
+     {
+      "concepto": "HERRAMIENTA",
+      "definicion": "ES LO QUE CADA TRABAJADOR USA PARA SU TAREA.",
+      "ejemplo": "EL TERMÓMETRO 🌡️ DE LA ENFERMERA."
+     },
+     {
+      "concepto": "TRABAJO DE NOCHE",
+      "definicion": "ALGUNOS TRABAJAN MIENTRAS NOSOTROS DORMIMOS.",
+      "ejemplo": "EL RECOLECTOR 🚛 LIMPIA LA CALLE."
+     }
     ]
    }
   },
@@ -471,13 +631,15 @@
     }
    ],
    "carpeta": [
-    "Tarjeta: «Dejo la canilla abierta mientras me lavo los dientes». ¿Está bien o mal?",
-    "Tarjeta: «Saco la basura en el horario que pasa el camión». ¿Está bien o mal?",
-    "Lola dice que con rojo se cruza. ¿Tiene razón?"
+    "TARJETA: «DEJO LA CANILLA ABIERTA MIENTRAS ME LAVO LOS DIENTES». ¿ESTÁ BIEN O MAL?",
+    "TARJETA: «SACO LA BASURA EN EL HORARIO QUE PASA EL CAMIÓN». ¿ESTÁ BIEN O MAL?",
+    "DIBUJÁ UN SEMÁFORO Y ESCRIBÍ QUÉ HACEMOS CON CADA COLOR.",
+    "LOLA DICE QUE CON ROJO SE CRUZA. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -487,10 +649,7 @@
      "Mal",
      "ESTÁ MAL",
      "está mal",
-     "Está mal",
-     "esta mal",
-     "esta mal",
-     "Esta mal"
+     "Está mal"
     ],
     [
      "BIEN",
@@ -498,10 +657,10 @@
      "Bien",
      "ESTÁ BIEN",
      "está bien",
-     "Está bien",
-     "esta bien",
-     "esta bien",
-     "Esta bien"
+     "Está bien"
+    ],
+    [
+     "MI DIBUJO"
     ],
     [
      "NO",
@@ -515,7 +674,79 @@
     "carpeta": [
      "MAL.",
      "BIEN.",
-     "No: con rojo esperamos."
+     "VERDE CRUZAMOS, AMARILLO ATENCIÓN, ROJO ESPERAMOS.",
+     "NO. CON ROJO SE ESPERA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "NORMAS DE LOS SERVICIOS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LOS SERVICIOS ANDAN MEJOR CUANDO TODOS CUMPLIMOS SUS NORMAS, COMO SACAR LA BASURA EN HORARIO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "ESPERAR EN LA PARADA.",
+         "CERRAR LA CANILLA.",
+         "APAGAR LA LUZ."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "normas_serv",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "normas_serv_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "EL SEMÁFORO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EL SEMÁFORO USA TRES COLORES PARA ORDENAR QUIÉN PASA, ASÍ LAS PERSONAS Y LOS AUTOS NO SE CHOCAN."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "VERDE: SE CRUZA.",
+         "AMARILLO: CUIDADO.",
+         "ROJO: SE ESPERA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "semaforo_cruce",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "semaforo_cruce_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "NORMA",
+      "definicion": "ES UNA REGLA PARA QUE LOS SERVICIOS ANDEN BIEN.",
+      "ejemplo": "SACAR LA BASURA EN HORARIO 🗑️."
+     },
+     {
+      "concepto": "CUIDAR EL AGUA",
+      "definicion": "CERRAMOS LA CANILLA PARA NO GASTARLA.",
+      "ejemplo": "AL LAVARNOS LOS DIENTES 🚰."
+     },
+     {
+      "concepto": "SEMÁFORO",
+      "definicion": "SUS COLORES NOS DICEN CUÁNDO CRUZAR.",
+      "ejemplo": "ROJO ✋: ESPERAMOS EN LA VEREDA."
+     }
     ]
    }
   },
@@ -641,13 +872,15 @@
     }
    ],
    "carpeta": [
-    "Tarjeta: «Sacan el agua de un pozo con bomba y no pasa el colectivo». ¿Es de la ciudad o del campo?",
-    "Tarjeta: «Hay subte, semáforos y muchos colectivos». ¿Es de la ciudad o del campo?",
-    "Lola dice que en el campo hay un hospital en cada esquina. ¿Tiene razón?"
+    "TARJETA: «SACAN EL AGUA DE UN POZO CON BOMBA Y NO PASA EL COLECTIVO». ¿ES DE LA CIUDAD O DEL CAMPO?",
+    "TARJETA: «HAY SUBTE, SEMÁFOROS Y MUCHOS COLECTIVOS». ¿ES DE LA CIUDAD O DEL CAMPO?",
+    "¿QUÉ SERVICIOS HAY CERCA DE TU CASA? ESCRIBÍ DOS.",
+    "LOLA DICE QUE EN EL CAMPO HAY UN HOSPITAL EN CADA ESQUINA. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -674,6 +907,9 @@
      "La ciudad"
     ],
     [
+     "MI RESPUESTA"
+    ],
+    [
      "NO",
      "no",
      "No"
@@ -683,9 +919,81 @@
     "incompleto": "SOLAR.",
     "solo": "El servicio que elegiste.",
     "carpeta": [
-     "CAMPO.",
-     "CIUDAD.",
-     "No: queda lejos."
+     "DEL CAMPO.",
+     "DE LA CIUDAD.",
+     "POR EJEMPLO: ESCUELA Y COLECTIVO.",
+     "NO. EN EL CAMPO EL HOSPITAL QUEDA LEJOS."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "CIUDAD Y CAMPO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EN LA CIUDAD LOS SERVICIOS ESTÁN CERCA; EN EL CAMPO LAS CASAS QUEDAN LEJOS Y ALGUNOS SERVICIOS NO LLEGAN."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EN LA CIUDAD HAY SUBTE.",
+         "EN EL CAMPO NO PASA EL COLECTIVO.",
+         "EL HOSPITAL QUEDA LEJOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "ciudad_campo_serv",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "ciudad_campo_serv_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "OTRAS FORMAS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EN EL CAMPO LA GENTE BUSCA OTRAS FORMAS DE TENER AGUA, LUZ Y ESCUELA CUANDO LOS SERVICIOS NO LLEGAN."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "AGUA DE UN POZO.",
+         "LUZ DE UN PANEL SOLAR.",
+         "VIAJES LARGOS A LA ESCUELA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "campo_soluciones",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "campo_soluciones_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "EN LA CIUDAD",
+      "definicion": "HAY MUCHOS SERVICIOS CERCA DE LAS CASAS.",
+      "ejemplo": "COLECTIVOS 🚌 Y SEMÁFOROS 🚦."
+     },
+     {
+      "concepto": "EN EL CAMPO",
+      "definicion": "LAS CASAS ESTÁN LEJOS Y FALTAN SERVICIOS.",
+      "ejemplo": "NO PASA EL COLECTIVO 🚶."
+     },
+     {
+      "concepto": "PANEL SOLAR",
+      "definicion": "HACE LUZ CON EL SOL CUANDO NO HAY CABLES.",
+      "ejemplo": "UNA CASA DE CAMPO ☀️."
+     }
     ]
    }
   }
@@ -694,201 +1002,412 @@
   "1": [
    {
     "t": "matching",
-    "p": "UNÍ CADA SERVICIO.",
+    "p": "[[causas]] UNÍ CADA SERVICIO CON CÓMO LLEGA A CASA.",
     "o": {
      "izquierda": [
-      "AGUA",
-      "LUZ",
-      "GAS"
+      "🚰 AGUA",
+      "💡 LUZ",
+      "🔥 GAS"
      ],
      "derecha": [
-      "CANILLA",
-      "LÁMPARA",
-      "COCINA"
+      "POR CAÑOS",
+      "POR CABLES",
+      "POR CAÑOS O EN GARRAFA"
      ]
     },
     "r": {
      "pares": {
-      "AGUA": "CANILLA",
-      "LUZ": "LÁMPARA",
-      "GAS": "COCINA"
+      "🚰 AGUA": "POR CAÑOS",
+      "💡 LUZ": "POR CABLES",
+      "🔥 GAS": "POR CAÑOS O EN GARRAFA"
      }
     },
-    "e": "LOS USAMOS EN CASA.",
-    "n": "analizar"
+    "e": "LLEGAN A CADA CASA.",
+    "n": "aplicar"
    },
    {
-    "t": "true_false",
-    "p": "EL HOSPITAL ES UN SERVICIO PARA TODOS.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "VERDADERO"
+    "t": "classify",
+    "p": "[[esquema]] ¿SERVICIO DE LA CASA O PARA TODOS?",
+    "o": {
+     "elementos": [
+      "🚰 AGUA",
+      "💡 LUZ",
+      "🚌 COLECTIVO",
+      "🏥 HOSPITAL"
+     ],
+     "categorias": [
+      "DE LA CASA",
+      "PARA TODOS"
+     ]
     },
-    "e": "CUIDA LA SALUD.",
+    "r": {
+     "categorias": {
+      "🚰 AGUA": "DE LA CASA",
+      "💡 LUZ": "DE LA CASA",
+      "🚌 COLECTIVO": "PARA TODOS",
+      "🏥 HOSPITAL": "PARA TODOS"
+     }
+    },
+    "e": "ALGUNOS LOS COMPARTIMOS TODOS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "ALGO QUE LA CIUDAD NOS DA PARA VIVIR MEJOR ES UN ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "SERVICIO"
+      ]
+     ]
+    },
+    "e": "COMO EL AGUA O EL COLECTIVO.",
     "n": "recordar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LOLA HABLÓ DE LOS SERVICIOS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EL AGUA LLEGA POR CAÑOS",
+      "LA ESCUELA NO ES UN SERVICIO",
+      "EL COLECTIVO LLEVA PERSONAS"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "LA ESCUELA ES UN SERVICIO PARA TODOS.",
+    "n": "error"
    }
   ],
   "2": [
    {
-    "t": "multiple_choice",
-    "p": "¿QUIÉN JUNTA LA BASURA?",
-    "o": [
-     "EL RECOLECTOR",
-     "LA ENFERMERA"
-    ],
-    "r": {
-     "correcta": "EL RECOLECTOR"
-    },
-    "e": "CON EL CAMIÓN.",
-    "n": "aplicar"
-   },
-   {
     "t": "matching",
-    "p": "UNÍ CADA TRABAJADOR CON SU HERRAMIENTA.",
+    "p": "[[memorama]] UNÍ CADA TRABAJADOR CON SU HERRAMIENTA.",
     "o": {
      "izquierda": [
-      "ELECTRICISTA",
-      "ENFERMERA"
+      "🧑‍🔧 ELECTRICISTA",
+      "👩‍⚕️ ENFERMERA",
+      "🔧 PLOMERO"
      ],
      "derecha": [
-      "PINZA",
-      "TERMÓMETRO"
+      "ESCALERA Y CASCO",
+      "TERMÓMETRO",
+      "LLAVE"
      ]
     },
     "r": {
      "pares": {
-      "ELECTRICISTA": "PINZA",
-      "ENFERMERA": "TERMÓMETRO"
+      "🧑‍🔧 ELECTRICISTA": "ESCALERA Y CASCO",
+      "👩‍⚕️ ENFERMERA": "TERMÓMETRO",
+      "🔧 PLOMERO": "LLAVE"
      }
     },
-    "e": "CADA UNO LA SUYA.",
+    "e": "CADA UNO CON LO SUYO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "¿TRABAJA DE DÍA O DE NOCHE?",
+    "o": {
+     "elementos": [
+      "🚛 RECOLECTOR",
+      "👩‍⚕️ MÉDICA DE GUARDIA",
+      "👩‍🏫 MAESTRA",
+      "📮 CARTERO"
+     ],
+     "categorias": [
+      "DÍA",
+      "NOCHE"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🚛 RECOLECTOR": "NOCHE",
+      "👩‍⚕️ MÉDICA DE GUARDIA": "NOCHE",
+      "👩‍🏫 MAESTRA": "DÍA",
+      "📮 CARTERO": "DÍA"
+     }
+    },
+    "e": "LA CIUDAD NO PARA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿POR QUÉ A LA MAÑANA LA CALLE ESTÁ LIMPIA?",
+    "o": [
+     "LA LIMPIARON DE NOCHE",
+     "SE LIMPIÓ SOLITA"
+    ],
+    "r": {
+     "correcta": "LA LIMPIARON DE NOCHE"
+    },
+    "e": "TRABAJAN MIENTRAS DORMIMOS.",
     "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LOLA HABLÓ DE LOS TRABAJOS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "LA ENFERMERA MIDE LA FIEBRE",
+      "NADIE TRABAJA DE NOCHE",
+      "EL CHOFER HACE SU RECORRIDO"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "ALGUNOS TRABAJAN DE NOCHE.",
+    "n": "error"
    }
   ],
   "3": [
    {
-    "t": "multiple_choice",
-    "p": "CON EL SEMÁFORO EN VERDE…",
-    "o": [
-     "CRUZO",
-     "ESPERO"
-    ],
-    "r": {
-     "correcta": "CRUZO"
+    "t": "classify",
+    "p": "[[esquema]] ¿ESTÁ BIEN O ESTÁ MAL?",
+    "o": {
+     "elementos": [
+      "🚰 CIERRO LA CANILLA",
+      "🚏 ESPERO EN LA PARADA",
+      "🗑️ BASURA A CUALQUIER HORA",
+      "💡 LUCES PRENDIDAS SIN NADIE"
+     ],
+     "categorias": [
+      "BIEN",
+      "MAL"
+     ]
     },
-    "e": "CON CUIDADO.",
-    "n": "aplicar"
-   },
-   {
-    "t": "true_false",
-    "p": "EL COLECTIVO SE ESPERA EN LA PARADA.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
     "r": {
-     "correcta": "VERDADERO"
+     "categorias": {
+      "🚰 CIERRO LA CANILLA": "BIEN",
+      "🚏 ESPERO EN LA PARADA": "BIEN",
+      "🗑️ BASURA A CUALQUIER HORA": "MAL",
+      "💡 LUCES PRENDIDAS SIN NADIE": "MAL"
+     }
     },
-    "e": "ES UNA NORMA.",
-    "n": "recordar"
-   }
-  ],
-  "4": [
-   {
-    "t": "multiple_choice",
-    "p": "EN EL CAMPO, EL AGUA PUEDE SALIR DE…",
-    "o": [
-     "UN POZO",
-     "UN SEMÁFORO"
-    ],
-    "r": {
-     "correcta": "UN POZO"
-    },
-    "e": "SE SACA DE ABAJO.",
+    "e": "LAS NORMAS AYUDAN A LOS SERVICIOS.",
     "n": "aplicar"
    },
    {
     "t": "matching",
-    "p": "UNÍ: ¿CIUDAD O CAMPO?",
+    "p": "UNÍ CADA COLOR DEL SEMÁFORO CON LO QUE HACEMOS.",
     "o": {
      "izquierda": [
-      "HOSPITAL CERCA",
-      "PANEL SOLAR EN LA CASA"
+      "🟢 VERDE",
+      "🟡 AMARILLO",
+      "🔴 ROJO"
      ],
      "derecha": [
+      "CRUZAMOS",
+      "ATENCIÓN",
+      "ESPERAMOS"
+     ]
+    },
+    "r": {
+     "pares": {
+      "🟢 VERDE": "CRUZAMOS",
+      "🟡 AMARILLO": "ATENCIÓN",
+      "🔴 ROJO": "ESPERAMOS"
+     }
+    },
+    "e": "ASÍ NADIE SE CHOCA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] SI NO ESPERAMOS EN LA PARADA, ¿QUÉ PASA?",
+    "o": [
+     "EL COLECTIVO NO PARA",
+     "EL COLECTIVO VIENE A CASA"
+    ],
+    "r": {
+     "correcta": "EL COLECTIVO NO PARA"
+    },
+    "e": "HAY QUE ESPERAR EN LA PARADA.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LOLA HABLÓ DEL SEMÁFORO. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "CON VERDE CRUZAMOS",
+      "CON ROJO SE CRUZA",
+      "LOS AUTOS MIRAN EL SEMÁFORO"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "CON ROJO ESPERAMOS.",
+    "n": "error"
+   }
+  ],
+  "4": [
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿CIUDAD O CAMPO?",
+    "o": {
+     "elementos": [
+      "🚇 SUBTE",
+      "🚦 SEMÁFOROS",
+      "🪣 POZO DE AGUA",
+      "☀️ PANEL SOLAR"
+     ],
+     "categorias": [
       "CIUDAD",
       "CAMPO"
      ]
     },
     "r": {
-     "pares": {
-      "HOSPITAL CERCA": "CIUDAD",
-      "PANEL SOLAR EN LA CASA": "CAMPO"
+     "categorias": {
+      "🚇 SUBTE": "CIUDAD",
+      "🚦 SEMÁFOROS": "CIUDAD",
+      "🪣 POZO DE AGUA": "CAMPO",
+      "☀️ PANEL SOLAR": "CAMPO"
      }
     },
-    "e": "PENSÁ: CERCA O LEJOS.",
+    "e": "EN EL CAMPO HAY OTRAS FORMAS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] UNÍ CADA PROBLEMA DEL CAMPO CON SU SOLUCIÓN.",
+    "o": {
+     "izquierda": [
+      "🚰 NO HAY CAÑOS DE AGUA",
+      "💡 NO LLEGAN LOS CABLES",
+      "🏫 LA ESCUELA ESTÁ LEJOS"
+     ],
+     "derecha": [
+      "POZO CON BOMBA",
+      "PANEL SOLAR",
+      "VIAJAR LEJOS"
+     ]
+    },
+    "r": {
+     "pares": {
+      "🚰 NO HAY CAÑOS DE AGUA": "POZO CON BOMBA",
+      "💡 NO LLEGAN LOS CABLES": "PANEL SOLAR",
+      "🏫 LA ESCUELA ESTÁ LEJOS": "VIAJAR LEJOS"
+     }
+    },
+    "e": "SON OTRAS SOLUCIONES.",
     "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "¿POR QUÉ EN EL CAMPO ALGUNOS SERVICIOS NO LLEGAN?",
+    "o": [
+     "PORQUE LAS CASAS ESTÁN LEJOS",
+     "PORQUE NO VIVE NADIE",
+     "PORQUE LLUEVE"
+    ],
+    "r": {
+     "correcta": "PORQUE LAS CASAS ESTÁN LEJOS"
+    },
+    "e": "LOS CAÑOS Y CABLES NO LLEGAN.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "EN EL CAMPO, LA LUZ PUEDE SALIR DE UN PANEL ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "SOLAR"
+      ]
+     ]
+    },
+    "e": "HACE LUZ CON EL SOL.",
+    "n": "recordar"
    }
   ],
   "5": [
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. LA LUZ LLEGA POR…",
+    "p": "[[escape]] ¿QUÉ SERVICIO USAMOS PARA IR LEJOS POR LA CIUDAD?",
     "o": [
-     "CABLES",
-     "RÍOS"
+     "EL COLECTIVO",
+     "EL GAS",
+     "LA CANILLA"
     ],
     "r": {
-     "correcta": "CABLES"
+     "correcta": "EL COLECTIVO"
     },
-    "e": "HASTA LA CASA.",
-    "tiempo": 30,
+    "e": "LLEVA A MUCHAS PERSONAS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:5,0,h,4;0,2,v,4;1,1,h,4;3,0,h,6]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) LLEGA POR CAÑOS ___ 2) COLOR PARA ESPERAR ___ 3) DE AHÍ SALE EL AGUA EN EL CAMPO ___ 4) MANEJA EL COLECTIVO ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "AGUA",
+       "agua"
+      ],
+      [
+       "ROJO",
+       "rojo"
+      ],
+      [
+       "POZO",
+       "pozo"
+      ],
+      [
+       "CHOFER",
+       "chofer"
+      ]
+     ]
+    },
+    "e": "AGUA, ROJO, POZO Y CHOFER.",
     "n": "recordar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. LA ENFERMERA USA…",
-    "o": [
-     "TERMÓMETRO",
-     "PINZA"
-    ],
+    "t": "short_answer",
+    "p": "[[armar:LUZ:💡]] LLEGA POR CABLES Y PRENDE LAS LÁMPARAS. ES LA… ARMÁ LA PALABRA.",
+    "o": {},
     "r": {
-     "correcta": "TERMÓMETRO"
+     "acepta": [
+      "LUZ",
+      "luz",
+      "Luz",
+      "LA LUZ",
+      "la luz",
+      "La luz"
+     ]
     },
-    "e": "CUIDA LA SALUD.",
-    "tiempo": 30,
-    "n": "recordar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. CON ROJO…",
-    "o": [
-     "ESPERO",
-     "CRUZO"
-    ],
-    "r": {
-     "correcta": "ESPERO"
-    },
-    "e": "ES PELIGROSO CRUZAR.",
-    "tiempo": 30,
+    "e": "ES UN SERVICIO DE LA CASA.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. ESCUELA DEL CAMPO…",
+    "p": "¿POR QUÉ CERRAMOS LA CANILLA AL LAVARNOS LOS DIENTES?",
     "o": [
-     "RURAL",
-     "URBANA"
+     "PARA NO GASTAR AGUA",
+     "PARA QUE HAGA RUIDO",
+     "PARA QUE SE ROMPA"
     ],
     "r": {
-     "correcta": "RURAL"
+     "correcta": "PARA NO GASTAR AGUA"
     },
-    "e": "RURAL ES DEL CAMPO.",
-    "tiempo": 30,
-    "n": "aplicar"
+    "e": "CUIDAMOS LOS SERVICIOS.",
+    "n": "analizar"
    }
   ]
  },
@@ -900,61 +1419,56 @@
     "p": "¿QUÉ ES UN SERVICIO?",
     "o": [
      "ALGO PARA VIVIR MEJOR",
-     "UN JUGUETE"
+     "UN JUEGO DE LA PLAZA",
+     "UN TIPO DE COMIDA"
     ],
     "r": {
      "correcta": "ALGO PARA VIVIR MEJOR"
     },
-    "e": "COMO EL AGUA O LA LUZ.",
+    "e": "COMO EL AGUA Y LA LUZ.",
     "n": "recordar"
    }
   ],
   [
    1,
    {
-    "t": "short_answer",
-    "p": "NOMBRÁ UN SERVICIO DE TU CASA.",
-    "o": {},
-    "r": {
-     "acepta": [
+    "t": "matching",
+    "p": "UNÍ CADA SERVICIO CON CÓMO LLEGA.",
+    "o": {
+     "izquierda": [
       "AGUA",
-      "agua",
-      "Agua",
       "LUZ",
-      "luz",
-      "Luz",
-      "GAS",
-      "gas",
-      "Gas",
-      "EL AGUA",
-      "el agua",
-      "El agua",
-      "LA LUZ",
-      "la luz",
-      "La luz",
-      "EL GAS",
-      "el gas",
-      "El gas",
-      "INTERNET",
-      "internet",
-      "Internet"
+      "COLECTIVO"
+     ],
+     "derecha": [
+      "POR CAÑOS",
+      "POR CABLES",
+      "POR LA CALLE"
      ]
     },
-    "e": "POR EJEMPLO: EL AGUA.",
+    "r": {
+     "pares": {
+      "AGUA": "POR CAÑOS",
+      "LUZ": "POR CABLES",
+      "COLECTIVO": "POR LA CALLE"
+     }
+    },
+    "e": "CADA UNO LLEGA DISTINTO.",
     "n": "aplicar"
    }
   ],
   [
    1,
    {
-    "t": "true_false",
-    "p": "LA ESCUELA NO ES UN SERVICIO.",
+    "t": "multiple_choice",
+    "p": "LOLA DICE QUE LA ESCUELA NO ES UN SERVICIO. ¿TIENE RAZÓN?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "NO, ES UN SERVICIO",
+     "SÍ, NO LO ES",
+     "NO, ES UNA FÁBRICA"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correcta": "NO, ES UN SERVICIO"
     },
     "e": "ES UN SERVICIO PARA TODOS.",
     "n": "error"
@@ -963,122 +1477,110 @@
   [
    2,
    {
-    "t": "matching",
-    "p": "UNÍ CADA TRABAJO.",
-    "o": {
-     "izquierda": [
-      "RECOLECTOR",
-      "CHOFER"
-     ],
-     "derecha": [
-      "BASURA",
-      "COLECTIVO"
-     ]
-    },
+    "t": "multiple_choice",
+    "p": "PISTA: «ARREGLA LOS CABLES CUANDO SE CORTA LA LUZ». ¿QUIÉN ES?",
+    "o": [
+     "EL ELECTRICISTA",
+     "LA ENFERMERA",
+     "EL CHOFER"
+    ],
     "r": {
-     "pares": {
-      "RECOLECTOR": "BASURA",
-      "CHOFER": "COLECTIVO"
-     }
+     "correcta": "EL ELECTRICISTA"
     },
-    "e": "¿QUÉ HACE CADA UNO?",
-    "n": "analizar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "short_answer",
-    "p": "¿QUIÉN ARREGLA LOS CABLES DE LA LUZ?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "ELECTRICISTA",
-      "electricista",
-      "Electricista",
-      "EL ELECTRICISTA",
-      "el electricista",
-      "El electricista",
-      "LA ELECTRICISTA",
-      "la electricista",
-      "La electricista"
-     ]
-    },
-    "e": "EL ELECTRICISTA.",
+    "e": "USA ESCALERA Y CASCO.",
     "n": "aplicar"
    }
   ],
   [
    2,
    {
-    "t": "true_false",
-    "p": "ALGUNOS TRABAJAN DE NOCHE.",
+    "t": "multi_select",
+    "p": "¿QUIÉNES PUEDEN TRABAJAR DE NOCHE? ELEGÍ TODOS.",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "RECOLECTOR",
+     "MÉDICA DE GUARDIA",
+     "MAESTRA",
+     "CARTERO"
     ],
     "r": {
-     "correcta": "VERDADERO"
+     "correctas": [
+      "RECOLECTOR",
+      "MÉDICA DE GUARDIA"
+     ]
+    },
+    "e": "LA CIUDAD NO PARA.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "LOLA DICE QUE NADIE TRABAJA DE NOCHE. ¿QUÉ LE DECÍS?",
+    "o": [
+     "QUE ALGUNOS SÍ TRABAJAN",
+     "QUE TIENE RAZÓN",
+     "QUE SOLO LOS PERROS"
+    ],
+    "r": {
+     "correcta": "QUE ALGUNOS SÍ TRABAJAN"
     },
     "e": "COMO LOS RECOLECTORES.",
-    "n": "recordar"
+    "n": "error"
    }
   ],
   [
    3,
    {
     "t": "multiple_choice",
-    "p": "¿POR DÓNDE SE CRUZA LA CALLE?",
+    "p": "TARJETA: «DEJO LA CANILLA ABIERTA MIENTRAS ME LAVO LOS DIENTES». ¿CÓMO ESTÁ?",
     "o": [
-     "POR LA SENDA PEATONAL",
-     "POR EL MEDIO"
+     "MAL",
+     "BIEN",
+     "MUY BIEN"
     ],
     "r": {
-     "correcta": "POR LA SENDA PEATONAL"
+     "correcta": "MAL"
     },
-    "e": "LAS RAYAS BLANCAS.",
+    "e": "SE GASTA EL AGUA.",
     "n": "aplicar"
    }
   ],
   [
    3,
    {
-    "t": "short_answer",
-    "p": "CON EL SEMÁFORO EN ROJO, ¿QUÉ HACEMOS?",
-    "o": {},
+    "t": "ordering",
+    "p": "ORDENÁ LOS COLORES DEL SEMÁFORO DE ARRIBA HACIA ABAJO.",
+    "o": [
+     "VERDE",
+     "ROJO",
+     "AMARILLO"
+    ],
     "r": {
-     "acepta": [
-      "ESPERAMOS",
-      "esperamos",
-      "Esperamos",
-      "ESPERAR",
-      "esperar",
-      "Esperar",
-      "ESPERO",
-      "espero",
-      "Espero",
-      "NOS QUEDAMOS QUIETOS",
-      "nos quedamos quietos",
-      "Nos quedamos quietos"
+     "orden": [
+      "ROJO",
+      "AMARILLO",
+      "VERDE"
      ]
     },
-    "e": "ESPERAMOS.",
+    "e": "ROJO ARRIBA, VERDE ABAJO.",
     "n": "aplicar"
    }
   ],
   [
    3,
    {
-    "t": "true_false",
-    "p": "LA BASURA SE SACA A CUALQUIER HORA.",
+    "t": "multiple_choice",
+    "p": "LOLA DICE QUE CON ROJO SE CRUZA. ¿TIENE RAZÓN?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "NO, CON ROJO SE ESPERA",
+     "SÍ, SE CRUZA",
+     "NO, SE CORRE"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correcta": "NO, CON ROJO SE ESPERA"
     },
-    "e": "SE SACA EN SU HORARIO.",
+    "e": "CRUZAMOS CON VERDE.",
     "n": "error"
    }
   ],
@@ -1086,62 +1588,70 @@
    4,
    {
     "t": "multiple_choice",
-    "p": "¿DÓNDE ESTÁN LOS SERVICIOS MÁS CERCA?",
+    "p": "TARJETA: «HAY SUBTE, SEMÁFOROS Y MUCHOS COLECTIVOS». ¿DÓNDE ES?",
     "o": [
      "EN LA CIUDAD",
-     "EN EL CAMPO"
+     "EN EL CAMPO",
+     "EN EL MAR"
     ],
     "r": {
      "correcta": "EN LA CIUDAD"
     },
-    "e": "EN EL CAMPO, LEJOS.",
+    "e": "HAY MUCHOS SERVICIOS CERCA.",
     "n": "aplicar"
    }
   ],
   [
    4,
    {
-    "t": "short_answer",
-    "p": "EN EL CAMPO, ¿DE DÓNDE PUEDE VENIR LA LUZ?",
+    "t": "fill_blank",
+    "p": "COMPLETÁ: EN EL CAMPO, EL AGUA PUEDE SALIR DE UN ___ .",
     "o": {},
     "r": {
-     "acepta": [
-      "PANEL SOLAR",
-      "panel solar",
-      "Panel solar",
-      "UN PANEL SOLAR",
-      "un panel solar",
-      "Un panel solar",
-      "DEL PANEL SOLAR",
-      "del panel solar",
-      "Del panel solar",
-      "DEL SOL",
-      "del sol",
-      "Del sol",
-      "EL SOL",
-      "el sol",
-      "El sol"
+     "huecos": [
+      [
+       "POZO"
+      ]
      ]
     },
-    "e": "DE UN PANEL SOLAR.",
-    "n": "aplicar"
+    "e": "CON UNA BOMBA.",
+    "n": "recordar"
    }
   ],
   [
    4,
    {
-    "t": "true_false",
-    "p": "TODOS TIENEN DERECHO A LOS SERVICIOS.",
+    "t": "multiple_choice",
+    "p": "¿POR QUÉ LOS CHICOS DEL CAMPO VIAJAN LEJOS?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "LA ESCUELA ESTÁ LEJOS",
+     "LES GUSTA VIAJAR",
+     "NO HAY CHICOS"
     ],
     "r": {
-     "correcta": "VERDADERO"
+     "correcta": "LA ESCUELA ESTÁ LEJOS"
     },
-    "e": "EN LA CIUDAD Y EN EL CAMPO.",
-    "n": "recordar"
+    "e": "LAS CASAS ESTÁN LEJOS.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "LOLA DICE QUE EN EL CAMPO HAY UN HOSPITAL EN CADA ESQUINA. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, QUEDA LEJOS",
+     "SÍ, HAY MUCHOS",
+     "NO, NO HAY ESQUINAS"
+    ],
+    "r": {
+     "correcta": "NO, QUEDA LEJOS"
+    },
+    "e": "EN EL CAMPO FALTAN SERVICIOS.",
+    "n": "error"
    }
   ]
- ]
+ ],
+ "actualizar_preguntas": true
 }

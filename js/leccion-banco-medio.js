@@ -2623,6 +2623,74 @@
     elegir(el, api, function () { var q = CHX[N.rot(CHX.length, u)]; return { cons: '«' + q[0] + '» ¿SE RESPETAN SUS DERECHOS?', html: '<div class="md-emo">🧒</div>', ops: ['✅ SÍ', '❌ NO'], ok: q[1] ? '✅ SÍ' : '❌ NO', ayuda: 'LOS CHICOS TIENEN DERECHO A ESTUDIAR, JUGAR Y DESCANSAR. NO TRABAJAN.', bien: q[1] ? '¡SÍ! SE RESPETAN.' : '¡BIEN! LOS CHICOS NO TIENEN QUE TRABAJAR.' }; });
   } };
 
+  // ================= SOCIALES 2.º · misión 4: los servicios de la ciudad =================
+  var SERVT = [['🚌', 'COLECTIVO', 'LLEVA A MUCHAS PERSONAS POR LA CIUDAD'], ['🏥', 'HOSPITAL', 'NOS CURA Y NOS CUIDA LA SALUD'], ['🏫', 'ESCUELA', 'ES DONDE APRENDEMOS'], ['💡', 'LUCES DE LA CALLE', 'ILUMINAN DE NOCHE PARA QUE VEAMOS'], ['🚛', 'RECOLECCIÓN', 'SE LLEVA LA BASURA DE LAS VEREDAS']];
+  M.serv_todos = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🏙️</div>', txt: 'HAY SERVICIOS QUE NO SON DE UNA CASA: SON <b>PARA TODOS</b> LOS QUE VIVEN EN LA CIUDAD.' }];
+      SERVT.forEach(function (q, k) { P.push({ vis: fila(SERVT.slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')), txt: q[0] + ' EL SERVICIO DE <b>' + q[1] + '</b>: ' + q[2] + '.' }); });
+      P.push({ vis: fila(SERVT.map(function (x) { return ficha(x[0], x[1]); }).join('')) + card('🤝 LOS USAMOS Y LOS CUIDAMOS ENTRE TODOS'), txt: 'ESTOS SERVICIOS LOS <b>USAMOS TODOS</b>, POR ESO LOS CUIDAMOS ENTRE TODOS.' }); return P; });
+  } };
+  var SVX = [['SALE POR LA CANILLA Y LLEGA A LAS CASAS POR CAÑOS.', '🚰 AGUA'], ['PASA POR LA PARADA Y LLEVA A MUCHAS PERSONAS.', '🚌 COLECTIVO'], ['LLEGA POR CABLES Y PRENDE LAS LÁMPARAS.', '💡 LUZ'], ['AHÍ VAMOS CUANDO ESTAMOS ENFERMOS.', '🏥 HOSPITAL'], ['AHÍ APRENDEMOS A LEER Y A ESCRIBIR.', '🏫 ESCUELA'], ['PASA CON UN CAMIÓN Y SE LLEVA LA BASURA.', '🚛 RECOLECCIÓN']];
+  M.serv_todos_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, OPS = SVX.map(function (x) { return x[1]; });
+    elegir(el, api, function () { var q = SVX[N.rot(SVX.length, u)]; return { cons: 'PISTA: «' + q[0] + '» ¿QUÉ SERVICIO ES?', html: '<div class="md-emo">🔎</div>', ops: mezclar([q[1]].concat(mezclar(OPS.filter(function (x) { return x !== q[1]; })).slice(0, 2))), ok: q[1], ayuda: 'PENSÁ PARA QUÉ SIRVE CADA SERVICIO.', bien: '¡SÍ! ' + q[1].replace(/^\S+ /, '') + '.' }; });
+  } };
+  var TRHE = [['🧑‍🔧', 'ELECTRICISTA', '🪜 ⛑️', 'ESCALERA Y CASCO', 'SUBE A LOS POSTES Y ARREGLA LOS CABLES CUANDO SE CORTA LA LUZ'], ['👩‍⚕️', 'ENFERMERA', '🌡️', 'TERMÓMETRO', 'MIDE LA FIEBRE Y CUIDA A LOS PACIENTES'], ['🧑‍✈️', 'CHOFER', '🚌', 'COLECTIVO', 'MANEJA SIEMPRE POR EL MISMO RECORRIDO'], ['🧹', 'RECOLECTOR', '🚛', 'CAMIÓN', 'PASA CON EL CAMIÓN Y SE LLEVA LA BASURA'], ['🔧', 'PLOMERO', '🔧', 'LLAVE', 'ARREGLA LOS CAÑOS DEL AGUA']];
+  M.trab_herram = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('t', 'Trabajador', TRHE.map(function (x, i) { return [i, x[1]]; }), 0), function (o) { var t = TRHE[+(o.t || 0)] || TRHE[0];
+      return [{ vis: '<div class="md-emo">' + t[0] + '</div><p class="md-big">' + t[1] + '</p>', txt: 'CADA SERVICIO TIENE SUS <b>TRABAJADORES</b>. ESTE ES ' + (/A$/.test(t[1]) ? 'LA ' : 'EL ') + '<b>' + t[1] + '</b>.' },
+        { vis: '<div class="md-emo">' + t[0] + ' ' + t[2] + '</div>' + card('🧰 USA: ' + t[3]), txt: 'SU HERRAMIENTA: <b>' + t[3] + '</b>.' },
+        { vis: '<div class="md-emo">' + t[0] + ' ' + t[2] + '</div>' + card(t[4]), txt: 'SU TRABAJO: ' + t[4] + '.' }]; });
+  } };
+  M.trab_herram_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = TRHE[N.rot(TRHE.length, u)]; return { cons: 'PISTA: «' + q[4] + '». ¿QUIÉN ES?', html: '<div class="md-emo">' + q[2] + '</div>', ops: mezclar([q].concat(mezclar(TRHE.filter(function (x) { return x !== q; })).slice(0, 2))).map(function (x) { return x[0] + ' ' + x[1]; }), ok: q[0] + ' ' + q[1], ayuda: 'MIRÁ LA HERRAMIENTA Y PENSÁ QUIÉN LA USA.', bien: '¡SÍ! ' + q[1] + '.' }; });
+  } };
+  var NSERV = [['🗑️', 'SACAMOS LA BASURA A CUALQUIER HORA', 'LA CALLE SE ENSUCIA', 'SACARLA EN EL HORARIO DEL CAMIÓN'], ['🚏', 'NO ESPERAMOS EN LA PARADA', 'EL COLECTIVO NO PARA', 'ESPERAR EN LA PARADA'], ['🚰', 'DEJAMOS LA CANILLA ABIERTA', 'SE GASTA EL AGUA', 'CERRAR LA CANILLA'], ['💡', 'DEJAMOS LA LUZ PRENDIDA SIN NADIE', 'SE GASTA LA LUZ', 'APAGAR LA LUZ AL SALIR']];
+  M.normas_serv = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('n', 'Servicio', NSERV.map(function (x, i) { return [i, x[0] + ' ' + ['BASURA', 'COLECTIVO', 'AGUA', 'LUZ'][i]]; }), 0), function (o) { var n = NSERV[+(o.n || 0)] || NSERV[0];
+      return [{ vis: '<div class="md-emo">' + n[0] + '</div>', txt: 'LOS SERVICIOS FUNCIONAN MEJOR SI RESPETAMOS <b>NORMAS</b>.' },
+        { vis: '<div class="md-emo">' + n[0] + ' ❌</div>' + card(n[1], 'mal'), txt: 'SI ' + n[1] + '…' },
+        { vis: '<div class="md-emo">😟</div>' + card(n[2], 'mal'), txt: '…' + n[2] + '.' },
+        { vis: '<div class="md-emo">' + n[0] + ' ✅</div>' + card('NORMA: ' + n[3]), txt: 'LA NORMA ES <b>' + n[3] + '</b>. ASÍ EL SERVICIO FUNCIONA BIEN PARA TODOS.' }]; });
+  } };
+  var NSX = [['🚰 CIERRO LA CANILLA MIENTRAS ME LAVO LOS DIENTES', 0], ['🗑️ SACO LA BASURA EN EL HORARIO DEL CAMIÓN', 0], ['🚏 ESPERO EL COLECTIVO EN LA PARADA', 0], ['💡 APAGO LA LUZ AL SALIR', 0], ['🚿 DEJO LA CANILLA ABIERTA MIENTRAS ME LAVO LOS DIENTES', 1], ['🗑️ TIRO LA BASURA EN LA VEREDA A CUALQUIER HORA', 1], ['🚌 ESPERO EL COLECTIVO EN LA MITAD DE LA CUADRA', 1], ['🔦 DEJO TODAS LAS LUCES PRENDIDAS', 1]];
+  M.normas_serv_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(NSX.filter(function (x) { return !x[1]; })).slice(0, 3).concat(mezclar(NSX.filter(function (x) { return x[1]; })).slice(0, 3)); return { tit: '¿ESTÁ BIEN O ESTÁ MAL?', cajas: ['✅ BIEN', '❌ MAL'], items: mezclar(it).map(function (x, i) { return { v: 'n' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+  var SEMC = [['VERDE', '#43A047', 'CRUZAMOS', '🚶', 2], ['AMARILLO', '#FDD835', 'ATENCIÓN: VA A CAMBIAR', '⚠️', 1], ['ROJO', '#E53935', 'ESPERAMOS EN LA VEREDA', '✋', 0]];
+  function semD(on) { var s = '<svg viewBox="0 0 100 220" width="90" height="198"><rect x="18" y="6" width="64" height="200" rx="14" fill="#37474F"/>';
+    [['#E53935', 0], ['#FDD835', 1], ['#43A047', 2]].forEach(function (c) { s += '<circle cx="50" cy="' + (42 + c[1] * 64) + '" r="24" fill="' + (on === c[1] ? c[0] : '#607D8B') + '"/>'; }); return s + '</svg>'; }
+  M.semaforo_cruce = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('c', 'Color', SEMC.map(function (x, i) { return [i, x[0]]; }), 0), function (o) { var c = SEMC[+(o.c || 0)] || SEMC[0];
+      return [{ vis: '<div style="text-align:center">' + semD(-1) + '</div>', txt: 'EL <b>SEMÁFORO</b> ES UNA NORMA CON COLORES PARA CRUZAR LA CALLE SEGUROS.' },
+        { vis: '<div style="text-align:center">' + semD(c[4]) + '</div>' + card('LUZ ' + c[0]), txt: 'SE PRENDE LA LUZ <b>' + c[0] + '</b>.' },
+        { vis: '<div style="text-align:center">' + semD(c[4]) + '<span style="font-size:60px">' + c[3] + '</span></div>' + card(c[2]), txt: c[0] + ': <b>' + c[2] + '</b>.' },
+        { vis: '<div class="md-emo">🚗 🚦 🚶</div>' + card('🚗 LOS AUTOS TAMBIÉN MIRAN EL SEMÁFORO'), txt: 'LOS AUTOS TAMBIÉN LO RESPETAN. ASÍ <b>NADIE SE CHOCA</b>.' }]; });
+  } };
+  M.semaforo_cruce_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var c = SEMC[N.rot(SEMC.length, u)]; return { cons: 'EL SEMÁFORO ESTÁ ASÍ. ¿QUÉ HACEMOS?', html: '<div style="text-align:center">' + semD(c[4]) + '</div>', ops: mezclar(SEMC.map(function (x) { return x[3] + ' ' + x[2]; })), ok: c[3] + ' ' + c[2], ayuda: 'VERDE CRUZAMOS, AMARILLO ATENCIÓN, ROJO ESPERAMOS.', bien: '¡SÍ! ' + c[2] + '.' }; });
+  } };
+  var CCS = [['🚰', 'AGUA DE LA CANILLA', '🪣', 'AGUA DE POZO'], ['🔌', 'LUZ POR CABLES', '☀️', 'PANEL SOLAR'], ['🚌', 'MUCHOS COLECTIVOS', '🚶', 'EL COLECTIVO NO PASA'], ['🏥', 'HOSPITAL CERCA', '🛣️', 'HOSPITAL LEJOS'], ['🏫', 'ESCUELA A UNA CUADRA', '🚐', 'ESCUELA LEJOS']];
+  M.ciudad_campo_serv = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: dosCol('🏙️ CIUDAD', '🌾 CAMPO', [], []), txt: 'COMPAREMOS LOS SERVICIOS DE LA <b>CIUDAD</b> Y DEL <b>CAMPO</b>.' }];
+      CCS.forEach(function (q, k) { var S = CCS.slice(0, k + 1); P.push({ vis: dosCol('🏙️ CIUDAD', '🌾 CAMPO', S.map(function (x) { return [x[0], x[1]]; }), S.map(function (x) { return [x[2], x[3]]; })), txt: 'CIUDAD: <b>' + q[1] + '</b>. CAMPO: <b>' + q[3] + '</b>.' }); });
+      P.push({ vis: '<div class="md-emo">🏙️ 🏠🏠🏠 · 🌾 🏡 ··· 🏡</div>' + card('🏡 EN EL CAMPO LAS CASAS ESTÁN LEJOS'), txt: 'EN LA CIUDAD HAY MUCHOS SERVICIOS CERCA. EN EL CAMPO, LAS CASAS ESTÁN LEJOS Y ALGUNOS SERVICIOS <b>NO LLEGAN</b>.' }); return P; });
+  } };
+  var CCX = [['🚇 HAY SUBTE', 0], ['🚦 HAY MUCHOS SEMÁFOROS', 0], ['🚌 PASAN MUCHOS COLECTIVOS', 0], ['🪣 SACAN EL AGUA DE UN POZO', 1], ['☀️ LA LUZ SALE DE UN PANEL SOLAR', 1], ['🚐 VIAJAN LEJOS PARA IR A LA ESCUELA', 1]];
+  M.ciudad_campo_serv_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { return { tit: '¿ES DE LA CIUDAD O DEL CAMPO?', cajas: ['🏙️ CIUDAD', '🌾 CAMPO'], items: mezclar(CCX.slice()).map(function (x, i) { return { v: 'c' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+  var CSOL = [['🚰', 'AGUA', 'NO HAY CAÑOS', '🪣', 'UN POZO CON BOMBA SACA EL AGUA DE ABAJO DE LA TIERRA'], ['💡', 'LUZ', 'NO LLEGAN LOS CABLES', '☀️', 'UN PANEL SOLAR HACE LUZ CON EL SOL'], ['🏫', 'ESCUELA', 'LA ESCUELA ESTÁ LEJOS', '🚐', 'LOS CHICOS VIAJAN LEJOS EN UNA CAMIONETA O A CABALLO']];
+  M.campo_soluciones = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('s', 'Servicio', CSOL.map(function (x, i) { return [i, x[1]]; }), 0), function (o) { var s = CSOL[+(o.s || 0)] || CSOL[0];
+      return [{ vis: '<div class="md-emo">🌾 🏡</div>', txt: 'EN EL CAMPO HAY <b>OTRAS FORMAS</b> DE TENER LOS SERVICIOS.' },
+        { vis: '<div class="md-emo">' + s[0] + ' ❓</div>' + card('PROBLEMA: ' + s[2], 'mal'), txt: s[1] + ': EN EL CAMPO ' + s[2] + '.' },
+        { vis: '<div class="md-emo">' + s[3] + '</div>' + card('SOLUCIÓN: ' + s[4]), txt: 'LA SOLUCIÓN: ' + s[4] + '.' }]; });
+  } };
+  var CSX = [['¿DE DÓNDE SACAN EL AGUA EN EL CAMPO?', '🪣 DE UN POZO CON BOMBA'], ['¿CÓMO TIENEN LUZ SI NO LLEGAN LOS CABLES?', '☀️ CON UN PANEL SOLAR'], ['¿CÓMO VAN A LA ESCUELA LOS CHICOS DEL CAMPO?', '🚐 VIAJAN LEJOS']];
+  M.campo_soluciones_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, OPS = CSX.map(function (x) { return x[1]; });
+    elegir(el, api, function () { var q = CSX[N.rot(CSX.length, u)]; return { cons: q[0], html: '<div class="md-emo">🌾</div>', ops: mezclar(OPS.slice()), ok: q[1], ayuda: 'AGUA: POZO. LUZ: SOL. ESCUELA: VIAJAR.', bien: '¡SÍ! ' + q[1].replace(/^\S+ /, '') + '.' }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);
