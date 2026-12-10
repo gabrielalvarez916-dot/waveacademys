@@ -132,12 +132,14 @@
     }
    ],
    "carpeta": [
-    "Tarjetas del pan: VENDE EL PAN · HACE LA MASA · LO HORNEA. ¿Qué va primero?",
-    "Pasos del alfajor: HACE LA MASA → HORNEA LAS TAPITAS → PONE DULCE DE LECHE. ¿Qué va al final?",
-    "Lola dice que Doña Elsa hace miles de alfajores por día. ¿Tiene razón?"
+    "TARJETAS DEL PAN: VENDE EL PAN · HACE LA MASA · LO HORNEA. ¿QUÉ VA PRIMERO?",
+    "PASOS DEL ALFAJOR: HACE LA MASA ➜ HORNEA LAS TAPITAS ➜ PONE DULCE DE LECHE. ¿QUÉ VA AL FINAL?",
+    "¿EN TU CASA SE HACE ALGO A MANO? DIBUJALO.",
+    "LOLA DICE QUE DOÑA ELSA HACE MILES DE ALFAJORES POR DÍA. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
-    "analizar",
+    "aplicar",
+    "aplicar",
     "analizar",
     "error"
    ],
@@ -148,7 +150,10 @@
      "Hace la masa",
      "LA MASA",
      "la masa",
-     "La masa"
+     "La masa",
+     "MASA",
+     "masa",
+     "Masa"
     ],
     [
      "PONE DULCE DE LECHE",
@@ -162,6 +167,9 @@
      "El dulce de leche"
     ],
     [
+     "MI DIBUJO"
+    ],
+    [
      "NO",
      "no",
      "No"
@@ -173,7 +181,79 @@
     "carpeta": [
      "HACE LA MASA.",
      "PONE DULCE DE LECHE.",
-     "No: hace pocos."
+     "POR EJEMPLO: TORTAS FRITAS.",
+     "NO. HACE POCOS, A MANO."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "HECHO A MANO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "ALGO ES ARTESANAL CUANDO UNA O POCAS PERSONAS LO HACEN CON SUS MANOS, PASO A PASO Y SIN APURO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "DOÑA ELSA HACE ALFAJORES.",
+         "USA LA RECETA DE SU ABUELA.",
+         "TRABAJA CON SU HIJA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "alfajor_mano",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "alfajor_mano_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "POCOS Y DISTINTOS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EN LO ARTESANAL SE HACEN POCAS COSAS POR DÍA, Y CADA UNA QUEDA UN POQUITO DISTINTA DE LAS DEMÁS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "UNOS SALEN GRANDES Y OTROS CHICOS.",
+         "USA HERRAMIENTAS DE COCINA.",
+         "VENDE EN LA FERIA DEL BARRIO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "artesanal_pocos",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "artesanal_pocos_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "ARTESANAL",
+      "definicion": "ES LO QUE SE HACE A MANO, DE A POCO.",
+      "ejemplo": "LOS ALFAJORES DE DOÑA ELSA 👵🏻."
+     },
+     {
+      "concepto": "RECETA",
+      "definicion": "SON LOS PASOS E INGREDIENTES PARA COCINAR ALGO.",
+      "ejemplo": "HARINA, MANTECA, AZÚCAR Y HUEVOS 🥚."
+     },
+     {
+      "concepto": "DISTINTOS",
+      "definicion": "EN LO ARTESANAL, NINGUNO SALE IGUAL A OTRO.",
+      "ejemplo": "UN ALFAJOR MÁS GRANDE 🍪 Y OTRO MÁS CHICO."
+     }
     ]
    }
   },
@@ -304,13 +384,15 @@
     }
    ],
    "carpeta": [
-    "Tarjeta: «Una máquina hace 1.000 alfajores por hora en una fábrica». ¿Es artesanal o industrial?",
-    "Tarjeta: «Doña Marta hace 20 alfajores a mano en su cocina». ¿Es artesanal o industrial?",
-    "Lola dice que en la fábrica no trabaja ninguna persona. ¿Tiene razón?"
+    "TARJETA: «UNA MÁQUINA HACE 1.000 ALFAJORES POR HORA EN UNA FÁBRICA». ¿ES ARTESANAL O INDUSTRIAL?",
+    "TARJETA: «DOÑA MARTA HACE 20 ALFAJORES A MANO EN SU COCINA». ¿ES ARTESANAL O INDUSTRIAL?",
+    "MIRÁ UN ENVOLTORIO DE ALFAJOR DEL KIOSCO. ¿QUÉ FÁBRICA LO HIZO?",
+    "LOLA DICE QUE EN LA FÁBRICA NO TRABAJA NINGUNA PERSONA. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -318,20 +400,20 @@
      "INDUSTRIAL",
      "industrial",
      "Industrial",
-     "INDUSTRIA",
-     "industria",
-     "Industria",
-     "DE FÁBRICA",
-     "de fábrica",
-     "De fábrica"
+     "ES INDUSTRIAL",
+     "es industrial",
+     "Es industrial"
     ],
     [
      "ARTESANAL",
      "artesanal",
      "Artesanal",
-     "A MANO",
-     "a mano",
-     "A mano"
+     "ES ARTESANAL",
+     "es artesanal",
+     "Es artesanal"
+    ],
+    [
+     "MI RESPUESTA"
     ],
     [
      "NO",
@@ -345,7 +427,79 @@
     "carpeta": [
      "INDUSTRIAL.",
      "ARTESANAL.",
-     "No: trabajan personas."
+     "EL NOMBRE ESTÁ EN EL ENVOLTORIO.",
+     "NO. HAY PERSONAS QUE CONTROLAN LAS MÁQUINAS."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LA INDUSTRIA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA INDUSTRIA ES UNA FÁBRICA GRANDE QUE USA MÁQUINAS PARA HACER MUCHÍSIMOS PRODUCTOS IGUALES."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LAS MÁQUINAS VAN EN UNA CINTA.",
+         "UNAS PERSONAS LAS CONTROLAN.",
+         "OTRAS REVISAN Y CARGAN CAJAS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "fabrica_alf",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "fabrica_alf_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "ARTESANAL O INDUSTRIAL",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LO ARTESANAL Y LO INDUSTRIAL SE DIFERENCIAN EN CÓMO SE HACEN LAS COSAS, CUÁNTAS SALEN Y ADÓNDE VAN."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "ARTESANAL: POCOS Y A MANO.",
+         "INDUSTRIAL: MILES IGUALES.",
+         "LOS DE FÁBRICA VAN A TODO EL PAÍS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "art_ind",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "art_ind_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "INDUSTRIA",
+      "definicion": "ES UNA FÁBRICA QUE HACE MUCHOS PRODUCTOS IGUALES CON MÁQUINAS.",
+      "ejemplo": "LA FÁBRICA DE ALFAJORES 🏭."
+     },
+     {
+      "concepto": "CINTA",
+      "definicion": "LLEVA LOS PRODUCTOS DE UNA MÁQUINA A OTRA.",
+      "ejemplo": "LOS ALFAJORES VIAJAN EN LA CINTA ⚙️."
+     },
+     {
+      "concepto": "INDUSTRIAL",
+      "definicion": "SON MILES, IGUALES Y CON EL MISMO ENVOLTORIO.",
+      "ejemplo": "LOS ALFAJORES DEL KIOSCO 🎁."
+     }
     ]
    }
   },
@@ -477,13 +631,15 @@
     }
    ],
    "carpeta": [
-    "Pista: «Es un palo de amasar que se mueve con la mano». ¿Es herramienta o máquina?",
-    "Pista: «Es una amasadora eléctrica que funciona enchufada». ¿Es herramienta o máquina?",
-    "Lola dice que el martillo tiene motor. ¿Tiene razón?"
+    "PISTA: «ES UN PALO DE AMASAR QUE SE MUEVE CON LA MANO». ¿ES HERRAMIENTA O MÁQUINA?",
+    "PISTA: «ES UNA AMASADORA ELÉCTRICA QUE FUNCIONA ENCHUFADA». ¿ES HERRAMIENTA O MÁQUINA?",
+    "BUSCÁ EN TU CASA UNA HERRAMIENTA Y UNA MÁQUINA. DIBUJALAS.",
+    "LOLA DICE QUE EL MARTILLO TIENE MOTOR. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -494,23 +650,26 @@
      "UNA HERRAMIENTA",
      "una herramienta",
      "Una herramienta",
-     "ES HERRAMIENTA",
-     "es herramienta",
-     "Es herramienta"
+     "ES UNA HERRAMIENTA",
+     "es una herramienta",
+     "Es una herramienta"
     ],
     [
      "MÁQUINA",
      "máquina",
      "Máquina",
-     "maquina",
+     "MAQUINA",
      "maquina",
      "Maquina",
      "UNA MÁQUINA",
      "una máquina",
      "Una máquina",
-     "una maquina",
-     "una maquina",
-     "Una maquina"
+     "ES UNA MÁQUINA",
+     "es una máquina",
+     "Es una máquina"
+    ],
+    [
+     "MI DIBUJO"
     ],
     [
      "NO",
@@ -524,7 +683,79 @@
     "carpeta": [
      "HERRAMIENTA.",
      "MÁQUINA.",
-     "No: se usa a mano."
+     "POR EJEMPLO: CUCHARA Y LICUADORA.",
+     "NO. ES UNA HERRAMIENTA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "HERRAMIENTAS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UNA HERRAMIENTA ES UN OBJETO QUE MOVEMOS CON LA MANO PARA HACER UN TRABAJO; NO TIENE MOTOR."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "CON EL MARTILLO SE CLAVA.",
+         "CON LA AGUJA SE COSE.",
+         "NUESTRO BRAZO HACE EL ESFUERZO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "herramienta_mano",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "herramienta_mano_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "MÁQUINAS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UNA MÁQUINA ES UN APARATO QUE ANDA CON MOTOR O CON ELECTRICIDAD Y TERMINA EL TRABAJO MUY RÁPIDO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA BATIDORA ES UNA MÁQUINA.",
+         "SE ENCHUFA O TIENE MOTOR.",
+         "LAS MANEJAN PERSONAS QUE APRENDIERON."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "maquina_motor",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "maquina_motor_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "HERRAMIENTA",
+      "definicion": "SE USA CON LA MANO Y NO TIENE MOTOR.",
+      "ejemplo": "EL PALOTE 🪵 Y EL MARTILLO 🔨."
+     },
+     {
+      "concepto": "MÁQUINA",
+      "definicion": "FUNCIONA CON UN MOTOR O CON ELECTRICIDAD.",
+      "ejemplo": "LA BATIDORA 🌀 Y EL LAVARROPAS."
+     },
+     {
+      "concepto": "MÁS RÁPIDO",
+      "definicion": "CON LA MÁQUINA, EL TRABAJO SE TERMINA ENSEGUIDA.",
+      "ejemplo": "BATIR CON BATIDORA ⚡."
+     }
     ]
    }
   },
@@ -654,13 +885,15 @@
     }
    ],
    "carpeta": [
-    "Tarjeta: «El panadero del barrio hace pan en su horno de barro». ¿Es del pueblo o de la fábrica?",
-    "Tarjeta: «Cintas y máquinas embolsan miles de panes por día». ¿Es del pueblo o de la fábrica?",
-    "Lola dice que los alfajores son iguales en todos lados. ¿Tiene razón?"
+    "TARJETA: «EL PANADERO DEL BARRIO HACE PAN EN SU HORNO DE BARRO». ¿ES DEL PUEBLO O DE LA FÁBRICA?",
+    "TARJETA: «CINTAS Y MÁQUINAS EMBOLSAN MILES DE PANES POR DÍA». ¿ES DEL PUEBLO O DE LA FÁBRICA?",
+    "¿CUÁL ES TU ALFAJOR PREFERIDO? DIBUJALO.",
+    "LOLA DICE QUE LOS ALFAJORES SON IGUALES EN TODOS LADOS. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -679,18 +912,18 @@
      "FÁBRICA",
      "fábrica",
      "Fábrica",
-     "fabrica",
+     "FABRICA",
      "fabrica",
      "Fabrica",
      "DE LA FÁBRICA",
      "de la fábrica",
      "De la fábrica",
-     "de la fabrica",
-     "de la fabrica",
-     "De la fabrica",
      "LA FÁBRICA",
      "la fábrica",
      "La fábrica"
+    ],
+    [
+     "MI DIBUJO"
     ],
     [
      "NO",
@@ -702,9 +935,81 @@
     "incompleto": "FAMILIA.",
     "solo": "El alfajor favorito.",
     "carpeta": [
-     "PUEBLO.",
-     "FÁBRICA.",
-     "No: cada lugar los hace distinto."
+     "DEL PUEBLO.",
+     "DE LA FÁBRICA.",
+     "POR EJEMPLO: DE MAICENA.",
+     "NO. CADA LUGAR LOS HACE DISTINTO."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "ALFAJORES DE TODOS LADOS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EL MISMO PRODUCTO PUEDE SER DISTINTO SEGÚN EL LUGAR: CADA ZONA DEL PAÍS LE PONE SU SABOR."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "DE MAICENA CON COCO.",
+         "CUBIERTOS DE CHOCOLATE.",
+         "CON MERENGUE O FRUTA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "alfajores_pais",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "alfajores_pais_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "PUEBLO Y CIUDAD",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UN MISMO PRODUCTO SE HACE DE DOS FORMAS: EN EL PUEBLO, A MANO Y EN FAMILIA; EN LA CIUDAD, CON MÁQUINAS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EN EL PUEBLO SALEN POCOS.",
+         "EN LA FÁBRICA SALEN MILES.",
+         "LOS DOS SON RICOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "pueblo_fabrica",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "pueblo_fabrica_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "MISMO PRODUCTO",
+      "definicion": "SE PUEDE HACER DISTINTO EN CADA LUGAR.",
+      "ejemplo": "ALFAJOR DE MAICENA 🥥 O DE CHOCOLATE 🍫."
+     },
+     {
+      "concepto": "EN EL PUEBLO",
+      "definicion": "LO HACE UNA FAMILIA, A MANO, Y SALEN POCOS.",
+      "ejemplo": "PAN EN HORNO DE BARRO 🔥."
+     },
+     {
+      "concepto": "EN LA CIUDAD",
+      "definicion": "LO HACE UNA FÁBRICA, CON MÁQUINAS, Y SALEN MILES.",
+      "ejemplo": "CINTAS QUE EMBOLSAN PANES 🏭."
+     }
     ]
    }
   }
@@ -713,194 +1018,410 @@
   "1": [
    {
     "t": "ordering",
-    "p": "ORDENÁ: EL ALFAJOR DE DOÑA ELSA.",
+    "p": "[[etapas]] ORDENÁ CÓMO HACE DOÑA ELSA LOS ALFAJORES.",
     "o": [
-     "HORNEA",
-     "HACE LA MASA",
-     "PONE DULCE DE LECHE"
+     "🔥 HORNEA LAS TAPITAS",
+     "🥣 HACE LA MASA",
+     "🍯 PONE DULCE DE LECHE",
+     "🪵 CORTA LAS TAPITAS"
     ],
     "r": {
      "orden": [
-      "HACE LA MASA",
-      "HORNEA",
-      "PONE DULCE DE LECHE"
+      "🥣 HACE LA MASA",
+      "🪵 CORTA LAS TAPITAS",
+      "🔥 HORNEA LAS TAPITAS",
+      "🍯 PONE DULCE DE LECHE"
      ]
     },
-    "e": "PRIMERO LA MASA.",
-    "n": "analizar"
+    "e": "PASO A PASO, A MANO.",
+    "n": "aplicar"
    },
    {
-    "t": "true_false",
-    "p": "ARTESANAL QUIERE DECIR HECHO A MANO.",
+    "t": "multi_select",
+    "p": "¿CÓMO SON LOS ALFAJORES DE DOÑA ELSA? ELEGÍ TODOS.",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "✋ HECHOS A MANO",
+     "🤏 POCOS",
+     "🔀 DISTINTOS",
+     "⚙️ HECHOS CON MÁQUINAS"
     ],
     "r": {
-     "correcta": "VERDADERO"
+     "correctas": [
+      "✋ HECHOS A MANO",
+      "🤏 POCOS",
+      "🔀 DISTINTOS"
+     ]
     },
-    "e": "DE A POCO.",
+    "e": "ASÍ ES LO ARTESANAL.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] LO QUE SE HACE A MANO, DE A POCO, ES ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "ARTESANAL"
+      ]
+     ]
+    },
+    "e": "COMO LOS ALFAJORES DE DOÑA ELSA.",
     "n": "recordar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LOLA HABLÓ DE DOÑA ELSA. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "USA LA RECETA DE SU ABUELA",
+      "HACE MILES DE ALFAJORES POR DÍA",
+      "VENDE EN LA FERIA DEL BARRIO"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "HACE POCOS, A MANO.",
+    "n": "error"
    }
   ],
   "2": [
    {
-    "t": "multiple_choice",
-    "p": "EN LA FÁBRICA SE HACEN…",
-    "o": [
-     "MILES IGUALES",
-     "POCOS DISTINTOS"
-    ],
-    "r": {
-     "correcta": "MILES IGUALES"
+    "t": "classify",
+    "p": "[[esquema]] ¿ARTESANAL O INDUSTRIAL?",
+    "o": {
+     "elementos": [
+      "✋ A MANO",
+      "🤏 POCOS",
+      "⚙️ CON MÁQUINAS",
+      "🔢 MILES IGUALES"
+     ],
+     "categorias": [
+      "ARTESANAL",
+      "INDUSTRIAL"
+     ]
     },
-    "e": "CON MÁQUINAS.",
+    "r": {
+     "categorias": {
+      "✋ A MANO": "ARTESANAL",
+      "🤏 POCOS": "ARTESANAL",
+      "⚙️ CON MÁQUINAS": "INDUSTRIAL",
+      "🔢 MILES IGUALES": "INDUSTRIAL"
+     }
+    },
+    "e": "LA INDUSTRIA USA MÁQUINAS.",
     "n": "aplicar"
    },
    {
-    "t": "true_false",
-    "p": "EN LA FÁBRICA NO TRABAJAN PERSONAS.",
+    "t": "matching",
+    "p": "UNÍ CADA PERSONA DE LA FÁBRICA CON SU TAREA.",
+    "o": {
+     "izquierda": [
+      "🧑‍🔧 OPERARIO",
+      "🔍 REVISORA",
+      "📦 CARGADOR"
+     ],
+     "derecha": [
+      "CONTROLA LAS MÁQUINAS",
+      "MIRA QUE SALGAN BIEN",
+      "PONE LAS CAJAS EN EL CAMIÓN"
+     ]
+    },
+    "r": {
+     "pares": {
+      "🧑‍🔧 OPERARIO": "CONTROLA LAS MÁQUINAS",
+      "🔍 REVISORA": "MIRA QUE SALGAN BIEN",
+      "📦 CARGADOR": "PONE LAS CAJAS EN EL CAMIÓN"
+     }
+    },
+    "e": "EN LA FÁBRICA TAMBIÉN TRABAJAN PERSONAS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿DÓNDE SE HACEN MÁS ALFAJORES POR DÍA?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "EN LA FÁBRICA",
+     "EN LA COCINA DE DOÑA ELSA"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correcta": "EN LA FÁBRICA"
     },
-    "e": "TRABAJAN MUCHAS PERSONAS.",
+    "e": "LAS MÁQUINAS HACEN MILES.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LOLA HABLÓ DE LA FÁBRICA. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "LAS MÁQUINAS VAN EN UNA CINTA",
+      "EN LA FÁBRICA NO TRABAJA NINGUNA PERSONA",
+      "LOS ALFAJORES SALEN IGUALES"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "HAY PERSONAS QUE CONTROLAN Y REVISAN.",
     "n": "error"
    }
   ],
   "3": [
    {
-    "t": "matching",
-    "p": "UNÍ: ¿HERRAMIENTA O MÁQUINA?",
+    "t": "classify",
+    "p": "[[esquema]] ¿HERRAMIENTA O MÁQUINA?",
     "o": {
-     "izquierda": [
-      "PALOTE",
-      "BATIDORA"
+     "elementos": [
+      "🔨 MARTILLO",
+      "🪡 AGUJA",
+      "🌀 BATIDORA",
+      "🧺 LAVARROPAS"
      ],
-     "derecha": [
+     "categorias": [
       "HERRAMIENTA",
       "MÁQUINA"
      ]
     },
     "r": {
-     "pares": {
-      "PALOTE": "HERRAMIENTA",
-      "BATIDORA": "MÁQUINA"
+     "categorias": {
+      "🔨 MARTILLO": "HERRAMIENTA",
+      "🪡 AGUJA": "HERRAMIENTA",
+      "🌀 BATIDORA": "MÁQUINA",
+      "🧺 LAVARROPAS": "MÁQUINA"
      }
     },
-    "e": "¿TIENE MOTOR?",
-    "n": "analizar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "JUANA BATE CON BATIDORA Y PEDRO A MANO. ¿QUIÉN TERMINA PRIMERO?",
-    "o": [
-     "JUANA",
-     "PEDRO"
-    ],
-    "r": {
-     "correcta": "JUANA"
-    },
-    "e": "LA MÁQUINA ES MÁS RÁPIDA.",
-    "n": "analizar"
-   }
-  ],
-  "4": [
-   {
-    "t": "multiple_choice",
-    "p": "EN EL PUEBLO, LOS ALFAJORES LOS HACE…",
-    "o": [
-     "UNA FAMILIA",
-     "UNA CINTA"
-    ],
-    "r": {
-     "correcta": "UNA FAMILIA"
-    },
-    "e": "A MANO.",
+    "e": "LA MÁQUINA TIENE MOTOR.",
     "n": "aplicar"
    },
    {
     "t": "matching",
-    "p": "UNÍ CADA LUGAR.",
+    "p": "[[memorama]] UNÍ CADA PERSONA CON SU HERRAMIENTA.",
     "o": {
      "izquierda": [
-      "PUEBLO",
-      "CIUDAD"
+      "🧑‍🔧 CARPINTERO",
+      "🧵 COSTURERA",
+      "👩‍🍳 PANADERA"
      ],
      "derecha": [
-      "A MANO",
-      "CON MÁQUINAS"
+      "MARTILLO",
+      "AGUJA",
+      "PALOTE"
      ]
     },
     "r": {
      "pares": {
-      "PUEBLO": "A MANO",
-      "CIUDAD": "CON MÁQUINAS"
+      "🧑‍🔧 CARPINTERO": "MARTILLO",
+      "🧵 COSTURERA": "AGUJA",
+      "👩‍🍳 PANADERA": "PALOTE"
      }
     },
-    "e": "DOS FORMAS DE HACER.",
+    "e": "SE USAN CON LA MANO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿CON QUÉ SE BATE MÁS RÁPIDO?",
+    "o": [
+     "CON LA BATIDORA",
+     "CON LA CUCHARA"
+    ],
+    "r": {
+     "correcta": "CON LA BATIDORA"
+    },
+    "e": "LA MÁQUINA TERMINA ENSEGUIDA.",
     "n": "analizar"
+   },
+   {
+    "t": "multi_select",
+    "p": "¿CUÁLES TIENEN MOTOR O SE ENCHUFAN? ELEGÍ TODOS.",
+    "o": [
+     "🌀 BATIDORA",
+     "🧺 LAVARROPAS",
+     "🔨 MARTILLO",
+     "🪡 AGUJA"
+    ],
+    "r": {
+     "correctas": [
+      "🌀 BATIDORA",
+      "🧺 LAVARROPAS"
+     ]
+    },
+    "e": "SON MÁQUINAS.",
+    "n": "aplicar"
+   }
+  ],
+  "4": [
+   {
+    "t": "matching",
+    "p": "[[causas]] UNÍ CADA ALFAJOR CON CÓMO ES.",
+    "o": {
+     "izquierda": [
+      "🥥 DE MAICENA",
+      "🍫 DE CHOCOLATE",
+      "⚪ CON MERENGUE"
+     ],
+     "derecha": [
+      "COCO EN EL BORDE",
+      "CUBIERTO MARRÓN",
+      "CAPA BLANCA"
+     ]
+    },
+    "r": {
+     "pares": {
+      "🥥 DE MAICENA": "COCO EN EL BORDE",
+      "🍫 DE CHOCOLATE": "CUBIERTO MARRÓN",
+      "⚪ CON MERENGUE": "CAPA BLANCA"
+     }
+    },
+    "e": "CADA LUGAR LO HACE DISTINTO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "¿PUEBLO O FÁBRICA DE LA CIUDAD?",
+    "o": {
+     "elementos": [
+      "🔥 HORNO DE BARRO",
+      "👨‍👩‍👧 UNA FAMILIA",
+      "⚙️ CINTAS Y MÁQUINAS",
+      "🔢 MILES POR DÍA"
+     ],
+     "categorias": [
+      "PUEBLO",
+      "FÁBRICA"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🔥 HORNO DE BARRO": "PUEBLO",
+      "👨‍👩‍👧 UNA FAMILIA": "PUEBLO",
+      "⚙️ CINTAS Y MÁQUINAS": "FÁBRICA",
+      "🔢 MILES POR DÍA": "FÁBRICA"
+     }
+    },
+    "e": "CAMBIA LA FORMA DE HACERLOS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "EN EL PUEBLO Y EN LA CIUDAD SE HACEN ALFAJORES. ¿QUÉ CAMBIA?",
+    "o": [
+     "CÓMO Y CUÁNTOS SE HACEN",
+     "QUE UNO NO ES ALFAJOR",
+     "NADA"
+    ],
+    "r": {
+     "correcta": "CÓMO Y CUÁNTOS SE HACEN"
+    },
+    "e": "LOS DOS SON ALFAJORES RICOS.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LOLA HABLÓ DE ALFAJORES. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "HAY ALFAJORES DE MAICENA",
+      "LOS ALFAJORES SON IGUALES EN TODOS LADOS",
+      "HAY ALFAJORES CON MERENGUE"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "CADA LUGAR LOS HACE DISTINTO.",
+    "n": "error"
    }
   ],
   "5": [
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. HECHO A MANO ES…",
+    "p": "[[escape]] ¿CUÁL ES UNA MÁQUINA?",
     "o": [
-     "ARTESANAL",
-     "INDUSTRIAL"
+     "LA AMASADORA ELÉCTRICA",
+     "EL PALOTE",
+     "LA AGUJA"
     ],
     "r": {
-     "correcta": "ARTESANAL"
+     "correcta": "LA AMASADORA ELÉCTRICA"
     },
-    "e": "COMO DOÑA ELSA.",
-    "tiempo": 30,
+    "e": "FUNCIONA ENCHUFADA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:3,0,v,4;3,0,h,5;1,4,v,5;0,2,v,5]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) ASÍ SE HACE LO ARTESANAL ___ 2) LO TIENE LA MÁQUINA ___ 3) DONDE VENDE DOÑA ELSA ___ 4) LLEVA ALFAJORES EN LA FÁBRICA ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "MANO",
+       "mano"
+      ],
+      [
+       "MOTOR",
+       "motor"
+      ],
+      [
+       "FERIA",
+       "feria"
+      ],
+      [
+       "CINTA",
+       "cinta"
+      ]
+     ]
+    },
+    "e": "MANO, MOTOR, FERIA Y CINTA.",
     "n": "recordar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. LA FÁBRICA USA…",
-    "o": [
-     "MÁQUINAS",
-     "SOLO LAS MANOS"
-    ],
+    "t": "short_answer",
+    "p": "[[armar:FABRICA:🏭]] ALLÍ SE HACEN MILES DE ALFAJORES IGUALES. ES LA… ARMÁ LA PALABRA.",
+    "o": {},
     "r": {
-     "correcta": "MÁQUINAS"
+     "acepta": [
+      "FABRICA",
+      "fabrica",
+      "Fabrica",
+      "FÁBRICA",
+      "fábrica",
+      "Fábrica",
+      "LA FABRICA",
+      "la fabrica",
+      "La fabrica",
+      "LA FÁBRICA",
+      "la fábrica",
+      "La fábrica"
+     ]
     },
-    "e": "Y HACE MILES.",
-    "tiempo": 30,
-    "n": "recordar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. EL PALOTE ES…",
-    "o": [
-     "HERRAMIENTA",
-     "MÁQUINA"
-    ],
-    "r": {
-     "correcta": "HERRAMIENTA"
-    },
-    "e": "NO TIENE MOTOR.",
-    "tiempo": 30,
+    "e": "LA INDUSTRIA USA MÁQUINAS.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. EL MISMO PRODUCTO…",
+    "p": "¿POR QUÉ LOS ALFAJORES DE DOÑA ELSA NO SON IGUALES?",
     "o": [
-     "CAMBIA SEGÚN EL LUGAR",
-     "ES IGUAL EN TODOS LADOS"
+     "PORQUE LOS HACE A MANO",
+     "PORQUE USA MÁQUINAS",
+     "PORQUE SON DE FÁBRICA"
     ],
     "r": {
-     "correcta": "CAMBIA SEGÚN EL LUGAR"
+     "correcta": "PORQUE LOS HACE A MANO"
     },
-    "e": "CADA UNO CON SU RECETA.",
-    "tiempo": 30,
-    "n": "aplicar"
+    "e": "CADA UNO SALE DISTINTO.",
+    "n": "analizar"
    }
   ]
  },
@@ -911,55 +1432,52 @@
     "t": "multiple_choice",
     "p": "¿QUÉ QUIERE DECIR ARTESANAL?",
     "o": [
-     "HECHO A MANO",
-     "HECHO CON MOTOR"
+     "HECHO A MANO, DE A POCO",
+     "HECHO POR MÁQUINAS",
+     "HECHO EN OTRO PAÍS"
     ],
     "r": {
-     "correcta": "HECHO A MANO"
+     "correcta": "HECHO A MANO, DE A POCO"
     },
-    "e": "DE A POCO.",
+    "e": "COMO LOS ALFAJORES DE DOÑA ELSA.",
     "n": "recordar"
    }
   ],
   [
    1,
    {
-    "t": "short_answer",
-    "p": "¿CON QUÉ ESTIRA LA MASA DOÑA ELSA?",
-    "o": {},
+    "t": "ordering",
+    "p": "ORDENÁ LOS PASOS DEL ALFAJOR.",
+    "o": [
+     "PONE DULCE DE LECHE",
+     "HACE LA MASA",
+     "HORNEA LAS TAPITAS"
+    ],
     "r": {
-     "acepta": [
-      "PALOTE",
-      "palote",
-      "Palote",
-      "EL PALOTE",
-      "el palote",
-      "El palote",
-      "CON EL PALOTE",
-      "con el palote",
-      "Con el palote",
-      "UN PALOTE",
-      "un palote",
-      "Un palote"
+     "orden": [
+      "HACE LA MASA",
+      "HORNEA LAS TAPITAS",
+      "PONE DULCE DE LECHE"
      ]
     },
-    "e": "CON EL PALOTE.",
+    "e": "PASO A PASO.",
     "n": "aplicar"
    }
   ],
   [
    1,
    {
-    "t": "true_false",
-    "p": "DOÑA ELSA HACE MILES DE ALFAJORES POR DÍA.",
+    "t": "multiple_choice",
+    "p": "LOLA DICE QUE DOÑA ELSA HACE MILES DE ALFAJORES POR DÍA. ¿TIENE RAZÓN?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "NO, HACE POCOS",
+     "SÍ, HACE MILES",
+     "NO, NO HACE NINGUNO"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correcta": "NO, HACE POCOS"
     },
-    "e": "HACE POCOS.",
+    "e": "LOS HACE A MANO.",
     "n": "error"
    }
   ],
@@ -967,133 +1485,112 @@
    2,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ ES LA INDUSTRIA?",
+    "p": "TARJETA: «UNA MÁQUINA HACE 1.000 ALFAJORES POR HORA». ¿CÓMO ES?",
     "o": [
-     "FÁBRICA CON MÁQUINAS",
-     "UNA COCINA CHICA"
+     "INDUSTRIAL",
+     "ARTESANAL",
+     "CASERO"
     ],
     "r": {
-     "correcta": "FÁBRICA CON MÁQUINAS"
+     "correcta": "INDUSTRIAL"
     },
-    "e": "HACE MUCHOS IGUALES.",
+    "e": "SE HACE CON MÁQUINAS.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ: EN LA FÁBRICA, LOS ALFAJORES SALEN TODOS ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "IGUALES"
+      ]
+     ]
+    },
+    "e": "MISMO TAMAÑO Y MISMO ENVOLTORIO.",
     "n": "recordar"
    }
   ],
   [
    2,
    {
+    "t": "multiple_choice",
+    "p": "LOLA DICE QUE EN LA FÁBRICA NO TRABAJA NINGUNA PERSONA. ¿QUÉ LE DECÍS?",
+    "o": [
+     "QUE HAY PERSONAS",
+     "QUE TIENE RAZÓN",
+     "QUE TRABAJAN VACAS"
+    ],
+    "r": {
+     "correcta": "QUE HAY PERSONAS"
+    },
+    "e": "CONTROLAN LAS MÁQUINAS Y REVISAN.",
+    "n": "error"
+   }
+  ],
+  [
+   3,
+   {
     "t": "matching",
-    "p": "UNÍ CADA FORMA DE HACER.",
+    "p": "UNÍ CADA OBJETO CON LO QUE ES.",
     "o": {
      "izquierda": [
-      "A MANO",
-      "FÁBRICA"
+      "PALOTE",
+      "BATIDORA",
+      "MARTILLO"
      ],
      "derecha": [
-      "POCOS Y DISTINTOS",
-      "MILES E IGUALES"
+      "HERRAMIENTA SIN MOTOR",
+      "MÁQUINA CON MOTOR",
+      "HERRAMIENTA DE CARPINTERO"
      ]
     },
     "r": {
      "pares": {
-      "A MANO": "POCOS Y DISTINTOS",
-      "FÁBRICA": "MILES E IGUALES"
+      "PALOTE": "HERRAMIENTA SIN MOTOR",
+      "BATIDORA": "MÁQUINA CON MOTOR",
+      "MARTILLO": "HERRAMIENTA DE CARPINTERO"
      }
     },
-    "e": "COMPARÁ.",
+    "e": "LA MÁQUINA TIENE MOTOR.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "¿QUIÉN PONE LA FUERZA CUANDO USAMOS UNA HERRAMIENTA?",
+    "o": [
+     "LA PERSONA",
+     "EL MOTOR",
+     "LA ELECTRICIDAD"
+    ],
+    "r": {
+     "correcta": "LA PERSONA"
+    },
+    "e": "LA HERRAMIENTA NO TIENE MOTOR.",
     "n": "analizar"
    }
   ],
   [
-   2,
-   {
-    "t": "short_answer",
-    "p": "¿SOBRE QUÉ VIAJAN LOS ALFAJORES EN LA FÁBRICA?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "CINTA",
-      "cinta",
-      "Cinta",
-      "UNA CINTA",
-      "una cinta",
-      "Una cinta",
-      "LA CINTA",
-      "la cinta",
-      "La cinta"
-     ]
-    },
-    "e": "SOBRE UNA CINTA.",
-    "n": "aplicar"
-   }
-  ],
-  [
    3,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ TIENE UNA MÁQUINA?",
+    "p": "LOLA DICE QUE EL MARTILLO TIENE MOTOR. ¿TIENE RAZÓN?",
     "o": [
-     "MOTOR",
-     "PLUMAS"
+     "NO, ES HERRAMIENTA",
+     "SÍ, TIENE MOTOR",
+     "NO, ES MÁQUINA"
     ],
     "r": {
-     "correcta": "MOTOR"
+     "correcta": "NO, ES HERRAMIENTA"
     },
-    "e": "O ELECTRICIDAD.",
-    "n": "recordar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "short_answer",
-    "p": "PARA ESTIRAR LA MASA A MANO, ¿QUÉ HERRAMIENTA USÁS?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "PALOTE",
-      "palote",
-      "Palote",
-      "CUCHARA",
-      "cuchara",
-      "Cuchara",
-      "CUCHILLO",
-      "cuchillo",
-      "Cuchillo",
-      "BATIDOR",
-      "batidor",
-      "Batidor",
-      "TENEDOR",
-      "tenedor",
-      "Tenedor",
-      "EL PALOTE",
-      "el palote",
-      "El palote",
-      "LA CUCHARA",
-      "la cuchara",
-      "La cuchara",
-      "UNA CUCHARA",
-      "una cuchara",
-      "Una cuchara"
-     ]
-    },
-    "e": "EL PALOTE.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "true_false",
-    "p": "LUIS DICE QUE EL MARTILLO TIENE MOTOR.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "FALSO"
-    },
-    "e": "ES UNA HERRAMIENTA.",
+    "e": "SE USA CON LA MANO.",
     "n": "error"
    }
   ],
@@ -1101,49 +1598,78 @@
    4,
    {
     "t": "multiple_choice",
-    "p": "EN LA CIUDAD GRANDE, LOS ALFAJORES LOS HACE…",
+    "p": "¿CÓMO SON LOS ALFAJORES EN LA ARGENTINA?",
     "o": [
-     "UNA FÁBRICA",
-     "UNA ABUELA SOLA"
+     "DISTINTOS EN CADA LUGAR",
+     "IGUALES EN TODOS LADOS",
+     "SOLO DE CHOCOLATE"
     ],
     "r": {
-     "correcta": "UNA FÁBRICA"
+     "correcta": "DISTINTOS EN CADA LUGAR"
     },
-    "e": "CON MÁQUINAS.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "true_false",
-    "p": "CADA LUGAR TIENE SU RECETA.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "VERDADERO"
-    },
-    "e": "POR ESO SON DISTINTOS.",
+    "e": "DE MAICENA, CHOCOLATE O MERENGUE.",
     "n": "recordar"
    }
   ],
   [
    4,
    {
-    "t": "true_false",
-    "p": "LOS ALFAJORES SON IGUALES EN TODOS LADOS.",
+    "t": "multi_select",
+    "p": "EN EL PUEBLO, ¿CÓMO SE HACEN LOS ALFAJORES? ELEGÍ TODOS.",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "LOS HACE UNA FAMILIA",
+     "A MANO",
+     "MILES POR DÍA",
+     "CON MÁQUINAS"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correctas": [
+      "LOS HACE UNA FAMILIA",
+      "A MANO"
+     ]
     },
-    "e": "HAY DE MAICENA, DE CHOCOLATE…",
+    "e": "EN LA CIUDAD USAN MÁQUINAS.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "ordering",
+    "p": "ORDENÁ DEL QUE HACE MENOS AL QUE HACE MÁS ALFAJORES.",
+    "o": [
+     "LA FÁBRICA",
+     "DOÑA ELSA SOLA",
+     "LA FAMILIA DEL PUEBLO"
+    ],
+    "r": {
+     "orden": [
+      "DOÑA ELSA SOLA",
+      "LA FAMILIA DEL PUEBLO",
+      "LA FÁBRICA"
+     ]
+    },
+    "e": "LA FÁBRICA HACE MILES.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "LOLA DICE QUE LOS ALFAJORES SON IGUALES EN TODOS LADOS. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, SON DISTINTOS",
+     "SÍ, SON IGUALES",
+     "NO, NO HAY ALFAJORES"
+    ],
+    "r": {
+     "correcta": "NO, SON DISTINTOS"
+    },
+    "e": "CADA LUGAR LOS HACE A SU MANERA.",
     "n": "error"
    }
   ]
- ]
+ ],
+ "actualizar_preguntas": true
 }

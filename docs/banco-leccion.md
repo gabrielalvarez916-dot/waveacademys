@@ -333,6 +333,10 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Sociales | `tambo_leche` / `tambo_leche_x` · `prod_leche` / `prod_leche_x` | El viaje de la leche (tambo, tanque frío, camión, fábrica) y los productos de la leche. Práctica: preguntas del tambo; ¿viene de la leche? |
 | Sociales | `etapas_prod` / `etapas_prod_x` · `trigo_pan` / `trigo_pan_x` | Etapas campo, fábrica y negocio; del trigo al pan. Práctica: ordenar las etapas; dónde pasa cada cosa. |
 | Sociales | `trabajos_prod` / `trabajos_prod_x` · `cuidarse_trab` / `cuidarse_trab_x` | Quiénes trabajan para hacer un producto y la ropa de trabajo. Práctica: ¿quién es?; ¿se cuida? |
+| Sociales | `alfajor_mano` / `alfajor_mano_x` · `artesanal_pocos` / `artesanal_pocos_x` | Los pasos de Doña Elsa haciendo alfajores a mano; pocos, distintos y vendidos en el barrio. Práctica: ordenar pasos; preguntas de lo artesanal. |
+| Sociales | `fabrica_alf` / `fabrica_alf_x` · `art_ind` / `art_ind_x` | La fábrica de alfajores con máquinas y personas; cuadro artesanal / industrial. Práctica: ¿persona o máquina?; ¿artesanal o industrial? |
+| Sociales | `herramienta_mano` / `herramienta_mano_x` · `maquina_motor` / `maquina_motor_x` | Herramientas que se usan con la mano (palote, martillo, aguja, tijera, cuchara) y máquinas con motor. Práctica: qué herramienta usa; ¿herramienta o máquina? |
+| Sociales | `alfajores_pais` / `alfajores_pais_x` · `pueblo_fabrica` / `pueblo_fabrica_x` | Alfajores de maicena, chocolate, merengue y fruta dibujados; pueblo y ciudad. Práctica: qué alfajor es; ¿pueblo o fábrica? |
 | Sociales | `tiempo` (agregado) | con `modo: dia` y `may: true`, todo en mayúscula |
 | Sociales | `plano` / `plano_x` | plano del barrio, puntos cardinales y recorridos |
 | Sociales | `campo_ciudad` / `campo_ciudad_x` | — |

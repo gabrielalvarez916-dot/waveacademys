@@ -2443,6 +2443,93 @@
     cajas(el, api, function () { var it = mezclar(CTX.filter(function (x) { return !x[1]; })).slice(0, 3).concat(mezclar(CTX.filter(function (x) { return x[1]; })).slice(0, 3)); return { tit: '¿SE CUIDA AL TRABAJAR?', cajas: ['✅ SE CUIDA', '❌ NO SE CUIDA'], items: mezclar(it).map(function (x, i) { return { v: 't' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
   } };
 
+  // ================= SOCIALES 2.º · misión 2: artesanía e industria =================
+  function dosCol(ta, tb, A, B) { return '<div class="md-2esc"><div class="campo"><h4>' + ta + '</h4>' + A.map(function (c) { return ficha(c[0], c[1]); }).join('') + '</div><div class="ciudad"><h4>' + tb + '</h4>' + B.map(function (c) { return ficha(c[0], c[1]); }).join('') + '</div></div>'; }
+  var ALFM = [['🥚', 'JUNTA', 'JUNTA HARINA, MANTECA, AZÚCAR Y HUEVOS, Y MIDE TODO CON UNA <b>TAZA</b>'], ['🥣', 'MASA', 'MEZCLA CON LAS MANOS Y HACE LA <b>MASA</b>'], ['🪵', 'TAPITAS', 'ESTIRA CON EL PALOTE Y CORTA LAS <b>TAPITAS</b>'], ['🔥', 'HORNEA', '<b>HORNEA</b> LAS TAPITAS'], ['🍯', 'RELLENA', 'PONE <b>DULCE DE LECHE</b> Y JUNTA DOS TAPITAS']];
+  M.alfajor_mano = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">👵🏻 🏠</div>', txt: 'DOÑA ELSA HACE ALFAJORES EN SU COCINA, CON LA RECETA DE SU ABUELA.' }];
+      ALFM.forEach(function (q, k) { P.push({ vis: lineaP(ALFM, k), txt: (k + 1) + '. ' + q[2] + '.' }); });
+      P.push({ vis: lineaP(ALFM, 4) + card('✋ TODO A MANO: ES <b>ARTESANAL</b>'), txt: 'LO HACE <b>A MANO</b>, DE A POCO, SOLA O CON SU HIJA. ESO ES <b>ARTESANAL</b>.' }); return P; });
+  } };
+  var ALFX = [['DEL ALFAJOR', ['🥣 HACE LA MASA', '🔥 HORNEA LAS TAPITAS', '🍯 PONE DULCE DE LECHE']], ['DEL PAN', ['🥣 HACE LA MASA', '🔥 LO HORNEA', '🛍️ VENDE EL PAN']], ['DEL ALFAJOR', ['🪵 CORTA LAS TAPITAS', '🔥 LAS HORNEA', '🍯 LAS RELLENA']]];
+  M.alfajor_mano_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    ordenar(el, api, function () { var q = ALFX[N.rot(ALFX.length, u)]; return { cons: 'ORDENÁ LOS PASOS ' + q[0] + ' HECHO A MANO.', items: q[1], bien: '¡HECHO A MANO, PASO A PASO!' }; });
+  } };
+  M.artesanal_pocos = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    var alf = function (n) { var s = '<svg viewBox="0 0 380 120" class="md-svg">', T = [20, 27, 17, 24, 22, 29]; for (var i = 0; i < n; i++) { var r = T[i], x = 32 + i * 63; s += '<ellipse cx="' + x + '" cy="70" rx="' + r + '" ry="' + (r * 0.45) + '" fill="#D7A86E" stroke="#8D6E63" stroke-width="3"/><rect x="' + (x - r) + '" y="' + (62 - r * 0.1) + '" width="' + (2 * r) + '" height="8" fill="#8D4F2B"/>'; } return s + '</svg>'; };
+    escena(el, '', function () { return [{ vis: alf(3), txt: 'DOÑA ELSA HACE <b>POCOS</b> ALFAJORES POR DÍA.' },
+      { vis: alf(6), txt: '¡MIRÁ! <b>NINGUNO ES IGUAL</b>: ALGUNOS SALEN MÁS GRANDES Y OTROS MÁS CHICOS.' },
+      { vis: alf(6) + fila(ficha('☕', 'TAZA') + ficha('🪵', 'PALOTE') + ficha('🥄', 'CUCHARA')), txt: 'USA HERRAMIENTAS <b>SIMPLES</b>, DE COCINA.' },
+      { vis: alf(6) + fila(ficha('🏘️', 'VECINOS') + ficha('🎪', 'FERIA')), txt: 'LOS VENDE A SUS <b>VECINOS</b> Y EN LA <b>FERIA</b> DEL BARRIO.' },
+      { vis: alf(6) + card('✋ ARTESANAL: A MANO, POCOS Y DISTINTOS'), txt: 'ASÍ ES LO <b>ARTESANAL</b>: A MANO, POCOS Y CADA UNO DISTINTO.' }]; });
+  } };
+  var ARTX = [['¿CUÁNTOS ALFAJORES HACE DOÑA ELSA POR DÍA?', ['🤏 POCOS', '🏭 MILES'], 0], ['¿LOS ALFAJORES DE DOÑA ELSA SON TODOS IGUALES?', ['🔀 NO, SON DISTINTOS', '🟰 SÍ, IGUALITOS'], 0], ['¿DÓNDE VENDE SUS ALFAJORES?', ['🎪 EN LA FERIA DEL BARRIO', '🌎 EN TODO EL PAÍS'], 0], ['¿CON QUÉ MIDE LOS INGREDIENTES?', ['☕ CON UNA TAZA', '⚙️ CON UNA MÁQUINA'], 0]];
+  M.artesanal_pocos_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = ARTX[N.rot(ARTX.length, u)]; return { cons: q[0], html: '<div class="md-emo">👵🏻</div>', ops: mezclar(q[1].slice()), ok: q[1][q[2]], ayuda: 'LO ARTESANAL SE HACE A MANO, DE A POCO Y CON COSAS SIMPLES.', bien: '¡SÍ! ' + q[1][q[2]].replace(/^\S+ /, '') + '.' }; });
+  } };
+  var FALF = [['⚙️', 'TAPITAS', 'UNA MÁQUINA HACE Y CORTA MILES DE <b>TAPITAS</b>'], ['🍯', 'RELLENO', 'OTRA MÁQUINA PONE EL <b>DULCE DE LECHE</b>'], ['🧑‍🔧', 'CONTROLA', 'UNA PERSONA <b>CONTROLA</b> QUE LAS MÁQUINAS ANDEN BIEN'], ['🔍', 'REVISA', 'OTRA PERSONA <b>REVISA</b> QUE LOS ALFAJORES SALGAN BIEN'], ['📦', 'CAJAS', 'SE ENVUELVEN Y SE CARGAN EN <b>CAJAS</b> PARA LOS CAMIONES']];
+  M.fabrica_alf = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🏭</div>', txt: 'EN LA <b>FÁBRICA</b> DE ALFAJORES TRABAJAN MUCHAS PERSONAS Y MUCHAS MÁQUINAS, SOBRE UNA <b>CINTA</b>.' }];
+      FALF.forEach(function (q, k) { P.push({ vis: lineaP(FALF, k), txt: (k + 1) + '. ' + q[2] + '.' }); });
+      P.push({ vis: lineaP(FALF, 4) + card('🏭 INDUSTRIA: MÁQUINAS Y PERSONAS'), txt: 'ESO ES LA <b>INDUSTRIA</b>: MUCHOS PRODUCTOS IGUALES, HECHOS CON MÁQUINAS.' }); return P; });
+  } };
+  var FAX = [['⚙️ CORTA MILES DE TAPITAS', 1], ['🍯 PONE EL DULCE DE LECHE', 1], ['🎁 ENVUELVE LOS ALFAJORES', 1], ['🧑‍🔧 CONTROLA LAS MÁQUINAS', 0], ['🔍 REVISA QUE SALGAN BIEN', 0], ['📦 CARGA LAS CAJAS EN EL CAMIÓN', 0]];
+  M.fabrica_alf_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { return { tit: 'EN LA FÁBRICA, ¿QUIÉN LO HACE?', cajas: ['🧑 UNA PERSONA', '⚙️ UNA MÁQUINA'], items: mezclar(FAX.slice()).map(function (x, i) { return { v: 'f' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+  var ARTI = [['DÓNDE', ['🏠', 'EN UNA COCINA'], ['🏭', 'EN UNA FÁBRICA']], ['CÓMO', ['✋', 'A MANO'], ['⚙️', 'CON MÁQUINAS']], ['CUÁNTOS', ['🤏', 'POCOS'], ['🔢', 'MILES']], ['FORMA', ['🔀', 'TODOS DISTINTOS'], ['🟰', 'TODOS IGUALES']], ['ADÓNDE', ['🎪', 'AL BARRIO'], ['🌎', 'A TODO EL PAÍS']]];
+  M.art_ind = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: dosCol('✋ ARTESANAL', '🏭 INDUSTRIAL', [], []), txt: 'COMPAREMOS LOS ALFAJORES <b>ARTESANALES</b> Y LOS <b>INDUSTRIALES</b>.' }];
+      ARTI.forEach(function (q, k) { var S = ARTI.slice(0, k + 1); P.push({ vis: dosCol('✋ ARTESANAL', '🏭 INDUSTRIAL', S.map(function (x) { return x[1]; }), S.map(function (x) { return x[2]; })), txt: q[0] + ': ARTESANAL, <b>' + q[1][1] + '</b>; INDUSTRIAL, <b>' + q[2][1] + '</b>.' }); });
+      return P; });
+  } };
+  var AIX = [['UNA MÁQUINA HACE 1.000 ALFAJORES POR HORA.', 1], ['DOÑA MARTA HACE 20 ALFAJORES A MANO.', 0], ['TODOS TIENEN EL MISMO ENVOLTORIO Y VIAJAN A TODO EL PAÍS.', 1], ['CADA ALFAJOR SALE DE UN TAMAÑO DISTINTO.', 0], ['LOS VENDE EN LA FERIA DEL BARRIO.', 0], ['UNA CINTA LLEVA LOS ALFAJORES DE MÁQUINA EN MÁQUINA.', 1]];
+  M.art_ind_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = AIX[N.rot(AIX.length, u)]; return { cons: 'TARJETA: «' + q[0] + '» ¿ES ARTESANAL O INDUSTRIAL?', html: '<div class="md-emo">🍪</div>', ops: ['✋ ARTESANAL', '🏭 INDUSTRIAL'], ok: q[1] ? '🏭 INDUSTRIAL' : '✋ ARTESANAL', ayuda: 'A MANO Y POCOS: ARTESANAL. MÁQUINAS Y MILES IGUALES: INDUSTRIAL.', bien: '¡SÍ! ES ' + (q[1] ? 'INDUSTRIAL' : 'ARTESANAL') + '.' }; });
+  } };
+  var HERRM = [['🪵', 'PALOTE', '👩‍🍳', 'LA PANADERA', 'ESTIRA LA MASA'], ['🔨', 'MARTILLO', '🧑‍🔧', 'EL CARPINTERO', 'CLAVA LOS CLAVOS'], ['🪡', 'AGUJA', '🧵', 'LA COSTURERA', 'COSE LA ROPA'], ['✂️', 'TIJERA', '💇', 'LA PELUQUERA', 'CORTA EL PELO'], ['🥄', 'CUCHARA', '👵🏻', 'DOÑA ELSA', 'PONE EL DULCE DE LECHE']];
+  M.herramienta_mano = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('h', 'Herramienta', HERRM.map(function (x, i) { return [i, x[1]]; }), 0), function (o) { var h = HERRM[+(o.h || 0)] || HERRM[0];
+      return [{ vis: '<div class="md-emo">' + h[0] + '</div><p class="md-big">' + h[1] + '</p>', txt: 'ESTO ES ' + (/A$/.test(h[1]) ? 'UNA' : 'UN') + ' <b>' + h[1] + '</b>: UNA <b>HERRAMIENTA</b>.' },
+        { vis: '<div class="md-emo">' + h[2] + ' ' + h[0] + '</div>', txt: h[3] + ' LO USA CON LA MANO: ' + h[4] + '.' },
+        { vis: '<div class="md-emo">' + h[2] + ' ' + h[0] + '</div>' + card('💪 LA FUERZA LA PONE LA PERSONA'), txt: 'LA HERRAMIENTA AYUDA, PERO <b>LA FUERZA LA PONE LA PERSONA</b>. NO TIENE MOTOR.' }]; });
+  } };
+  M.herramienta_mano_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = HERRM[N.rot(HERRM.length, u)]; return { cons: '¿QUÉ HERRAMIENTA USA ' + q[3] + ' PARA ESTO: ' + q[4] + '?', html: '<div class="md-emo">' + q[2] + '</div>', ops: mezclar([q].concat(mezclar(HERRM.filter(function (x) { return x !== q; })).slice(0, 2))).map(function (x) { return x[0] + ' ' + x[1]; }), ok: q[0] + ' ' + q[1], ayuda: 'PENSÁ QUÉ OBJETO SE USA CON LA MANO PARA ESE TRABAJO.', bien: '¡SÍ! ' + q[1] + '.' }; });
+  } };
+  M.maquina_motor = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    var reloj = function (a, b) { return dosCol('✋ A MANO', '⚙️ CON MÁQUINA', a, b); };
+    escena(el, '', function () { return [{ vis: reloj([['🥄', 'BATIR'], ['⏰', 'MUCHO TIEMPO']], []), txt: 'BATIR A MANO LLEVA <b>MUCHO TIEMPO</b> Y CANSA LOS BRAZOS.' },
+      { vis: reloj([['🥄', 'BATIR'], ['⏰', 'MUCHO TIEMPO']], [['🌀', 'BATIDORA'], ['⚡', 'ENSEGUIDA']]), txt: 'CON UNA <b>BATIDORA</b> SE TERMINA <b>ENSEGUIDA</b>.' },
+      { vis: '<div class="md-emo">🌀 🔌</div>' + card('⚙️ LA MÁQUINA TIENE MOTOR O USA ELECTRICIDAD'), txt: 'LA BATIDORA ES UNA <b>MÁQUINA</b>: TIENE <b>MOTOR</b> Y FUNCIONA ENCHUFADA.' },
+      { vis: '<div class="md-emo">🏭 🧑‍🔧</div>', txt: 'EN LA FÁBRICA HAY MÁQUINAS ENORMES. LAS MANEJAN PERSONAS QUE <b>APRENDIERON</b> A USARLAS.' }]; });
+  } };
+  var MQX = [['🪵 PALOTE', 0], ['🔨 MARTILLO', 0], ['🪡 AGUJA', 0], ['✂️ TIJERA', 0], ['🌀 BATIDORA ELÉCTRICA', 1], ['🧺 LAVARROPAS', 1], ['🚜 TRACTOR', 1], ['⚙️ AMASADORA ENCHUFADA', 1]];
+  M.maquina_motor_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(MQX.filter(function (x) { return !x[1]; })).slice(0, 3).concat(mezclar(MQX.filter(function (x) { return x[1]; })).slice(0, 3)); return { tit: '¿HERRAMIENTA O MÁQUINA? PENSÁ: ¿TIENE MOTOR?', cajas: ['✋ HERRAMIENTA', '⚙️ MÁQUINA'], items: mezclar(it).map(function (x, i) { return { v: 'q' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+  var ALFP = [['MAICENA', '#FFF3E0', '#FFFFFF', 'DE <b>MAICENA</b>: TAPITAS SUAVES, DULCE DE LECHE Y <b>COCO</b> EN EL BORDE.', 'TIENE COCO RALLADO EN EL BORDE.'], ['CHOCOLATE', '#5D4037', '#3E2723', 'DE <b>CHOCOLATE</b>: TODO CUBIERTO DE CHOCOLATE.', 'ESTÁ CUBIERTO DE CHOCOLATE.'], ['MERENGUE', '#FAFAFA', '#E0E0E0', 'CON <b>MERENGUE</b>: UNA CAPA BLANCA, DULCE Y CROCANTE.', 'TIENE UNA CAPA BLANCA Y CROCANTE.'], ['FRUTA', '#D7A86E', '#C62828', 'CON <b>DULCE DE FRUTA</b> EN EL MEDIO, EN VEZ DE DULCE DE LECHE.', 'TIENE DULCE DE FRUTA ROJO EN EL MEDIO.']];
+  function alfD(q) { var borde = q[0] === 'MAICENA' ? '#FFFDE7' : q[1]; return '<svg viewBox="0 0 220 120" class="md-svg"><ellipse cx="110" cy="88" rx="80" ry="20" fill="' + q[1] + '" stroke="#8D6E63" stroke-width="3"/><rect x="30" y="56" width="160" height="30" fill="' + (q[0] === 'FRUTA' ? '#C62828' : q[0] === 'CHOCOLATE' ? '#3E2723' : '#8D4F2B') + '"/><ellipse cx="110" cy="50" rx="80" ry="20" fill="' + (q[0] === 'MERENGUE' ? '#FFFFFF' : q[1]) + '" stroke="#8D6E63" stroke-width="3"/>' + (q[0] === 'MAICENA' ? '<g fill="' + borde + '" stroke="#BCAAA4">' + [40, 70, 100, 130, 160, 185].map(function (x) { return '<circle cx="' + x + '" cy="' + (x < 60 || x > 170 ? 72 : 80) + '" r="6"/>'; }).join('') + '</g>' : '') + '</svg>'; }
+  M.alfajores_pais = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('a', 'Alfajor', ALFP.map(function (x, i) { return [i, x[0]]; }), 0), function (o) { var q = ALFP[+(o.a || 0)] || ALFP[0];
+      return [{ vis: '<div class="md-emo">🇦🇷</div>', txt: 'EN LA ARGENTINA SE HACEN ALFAJORES EN <b>MUCHOS LUGARES</b>.' },
+        { vis: alfD(q), txt: 'ESTE ES ' + q[3] },
+        { vis: '<div class="md-fila">' + ALFP.map(function (x) { return '<div style="width:24%">' + alfD(x) + '</div>'; }).join('') + '</div>' + card('🍪 EL MISMO PRODUCTO, DISTINTO EN CADA LUGAR'), txt: 'ES EL <b>MISMO PRODUCTO</b>, PERO CADA LUGAR LO HACE <b>DISTINTO</b>.' }]; });
+  } };
+  M.alfajores_pais_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = ALFP[N.rot(ALFP.length, u)]; return { cons: 'PISTA: «' + q[4] + '» ¿QUÉ ALFAJOR ES?', html: alfD(q), ops: ALFP.map(function (x) { return x[0]; }), ok: q[0], ayuda: 'COCO: MAICENA. CAPA BLANCA: MERENGUE. CAPA MARRÓN: CHOCOLATE.', bien: '¡SÍ! DE ' + q[0] + '.' }; });
+  } };
+  var PUEF = [['👨‍👩‍👧', 'UNA FAMILIA', '🏭', 'UNA FÁBRICA'], ['✋', 'A MANO', '⚙️', 'CON MÁQUINAS'], ['🔥', 'HORNO DE BARRO', '♨️', 'HORNOS ENORMES'], ['🤏', 'POCOS', '🔢', 'MILES']];
+  M.pueblo_fabrica = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: dosCol('🏘️ PUEBLO', '🌆 CIUDAD', [], []), txt: 'MIREMOS DÓNDE SE HACEN LOS ALFAJORES: EN UN <b>PUEBLO</b> Y EN UNA <b>CIUDAD GRANDE</b>.' }];
+      PUEF.forEach(function (q, k) { var S = PUEF.slice(0, k + 1); P.push({ vis: dosCol('🏘️ PUEBLO', '🌆 CIUDAD', S.map(function (x) { return [x[0], x[1]]; }), S.map(function (x) { return [x[2], x[3]]; })), txt: 'EN EL PUEBLO: <b>' + q[1] + '</b>. EN LA CIUDAD: <b>' + q[3] + '</b>.' }); });
+      P.push({ vis: dosCol('🏘️ PUEBLO', '🌆 CIUDAD', PUEF.map(function (x) { return [x[0], x[1]]; }), PUEF.map(function (x) { return [x[2], x[3]]; })) + card('😋 LOS DOS SON RICOS: CAMBIA LA FORMA DE HACERLOS'), txt: 'LOS DOS SON ALFAJORES RICOS. CAMBIA <b>CÓMO</b> SE HACEN Y <b>CUÁNTOS</b> SE HACEN.' }); return P; });
+  } };
+  var PFX = [['🔥 EL PANADERO HACE PAN EN SU HORNO DE BARRO', 0], ['👨‍👩‍👧 UNA FAMILIA AMASA A MANO', 0], ['🤏 HACEN POCOS PANES POR DÍA', 0], ['⚙️ CINTAS Y MÁQUINAS EMBOLSAN LOS PANES', 1], ['🔢 SALEN MILES DE PANES IGUALES', 1], ['🚚 LOS CAMIONES LOS LLEVAN A TODO EL PAÍS', 1]];
+  M.pueblo_fabrica_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { return { tit: '¿ES DEL PUEBLO O DE LA FÁBRICA?', cajas: ['🏘️ PUEBLO', '🏭 FÁBRICA'], items: mezclar(PFX.slice()).map(function (x, i) { return { v: 'p' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);
