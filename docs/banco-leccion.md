@@ -344,6 +344,10 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Sociales | `serv_todos` / `serv_todos_x` · `trab_herram` / `trab_herram_x` | Servicios para todos (colectivo, hospital, escuela, luces, recolección) y trabajadores de los servicios con su herramienta. Práctica: qué servicio es; quién es. |
 | Sociales | `normas_serv` / `normas_serv_x` · `semaforo_cruce` / `semaforo_cruce_x` | Qué pasa si no se cumple la norma de cada servicio y la norma correcta; semáforo dibujado con sus colores. Práctica: bien / mal; qué hacemos con cada color. |
 | Sociales | `ciudad_campo_serv` / `ciudad_campo_serv_x` · `campo_soluciones` / `campo_soluciones_x` | Servicios en la ciudad y en el campo; soluciones del campo (pozo, panel solar, viajar a la escuela). Práctica: ciudad / campo; cómo lo resuelven. |
+| Sociales | `caminos_tipo` / `caminos_tipo_x` · `lluvia_camino` / `lluvia_camino_x` | Ruta, camino de tierra y vías dibujados; qué pasa con la lluvia. Práctica: qué camino es; qué pasa cuando llueve. |
+| Sociales | `carga_transp` / `carga_transp_x` · `cuanta_carga` / `cuanta_carga_x` | Camión, tren y barco de carga: por dónde van y qué llevan; cuánta carga y el viaje combinado. Práctica: qué transporte es; ordenar por carga o el viaje. |
+| Sociales | `viaje_lechuga` / `viaje_lechuga_x` · `mercado_central` / `mercado_central_x` | De la quinta a la mesa y el mercado central con sus trabajadores. Práctica: ordenar el viaje; quién es. |
+| Sociales | `mapa_recorrido` / `mapa_recorrido_x` · `referencias_mapa` / `referencias_mapa_x` | Mapa visto desde arriba con recorridos (Lola, camión, Tomi) y cuadro de referencias. Práctica: por dónde pasa y dónde termina; qué lugar es cada dibujito. |
 | Sociales | `tiempo` (agregado) | con `modo: dia` y `may: true`, todo en mayúscula |
 | Sociales | `plano` / `plano_x` | plano del barrio, puntos cardinales y recorridos |
 | Sociales | `campo_ciudad` / `campo_ciudad_x` | — |

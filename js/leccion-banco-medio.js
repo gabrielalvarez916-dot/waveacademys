@@ -2691,6 +2691,99 @@
     elegir(el, api, function () { var q = CSX[N.rot(CSX.length, u)]; return { cons: q[0], html: '<div class="md-emo">🌾</div>', ops: mezclar(OPS.slice()), ok: q[1], ayuda: 'AGUA: POZO. LUZ: SOL. ESCUELA: VIAJAR.', bien: '¡SÍ! ' + q[1].replace(/^\S+ /, '') + '.' }; });
   } };
 
+  // ================= SOCIALES 2.º · misión 5: caminos y transportes =================
+  var CAMT = [['RUTA', '🚗', 'ES UN CAMINO DE <b>ASFALTO</b>, CON LÍNEAS PINTADAS Y BANQUINA A LOS COSTADOS.', 'TIENE ASFALTO Y LÍNEAS PINTADAS EN EL MEDIO.'], ['CAMINO DE TIERRA', '🚜', 'NO TIENE ASFALTO: ES DE <b>TIERRA</b>. SE USA EN EL CAMPO.', 'NO TIENE ASFALTO Y SE LLENA DE BARRO CON LA LLUVIA.'], ['VÍAS', '🚆', 'SON DOS <b>RIELES DE HIERRO</b> SOBRE DURMIENTES. POR AHÍ PASA EL TREN.', 'SON DOS RIELES DE HIERRO POR DONDE PASA EL TREN.']];
+  function caminoD(k, barro) { var s = '<svg viewBox="0 0 360 150" class="md-svg"><rect width="360" height="150" fill="#C5E1A5"/>';
+    if (k === 0) s += '<rect x="0" y="45" width="360" height="60" fill="#546E7A"/><rect x="0" y="38" width="360" height="7" fill="#BCAAA4"/><rect x="0" y="105" width="360" height="7" fill="#BCAAA4"/>' + [0, 1, 2, 3, 4, 5].map(function (i) { return '<rect x="' + (10 + i * 62) + '" y="72" width="36" height="6" fill="#FFF"/>'; }).join('') + '<text x="300" y="88" font-size="30">🚗</text>';
+    else if (k === 1) s += '<path d="M0,80 C90,50 180,110 360,70 L360,110 C180,150 90,90 0,120 Z" fill="' + (barro ? '#6D4C41' : '#D7B98E') + '"/>' + (barro ? '<text x="150" y="112" font-size="26">💧💧</text>' : '') + '<text x="40" y="108" font-size="30">🚜</text>';
+    else { for (var i = 0; i < 12; i++) s += '<rect x="' + (6 + i * 30) + '" y="52" width="14" height="52" fill="#8D6E63"/>'; s += '<rect x="0" y="60" width="360" height="6" fill="#455A64"/><rect x="0" y="90" width="360" height="6" fill="#455A64"/><text x="280" y="86" font-size="30">🚆</text>'; }
+    return s + '</svg>'; }
+  M.caminos_tipo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('c', 'Camino', CAMT.map(function (x, i) { return [i, x[0]]; }), 0), function (o) { var k = +(o.c || 0), c = CAMT[k] || CAMT[0];
+      return [{ vis: '<div class="md-emo">🌾 ↔️ 🏙️</div>', txt: 'EL CAMPO Y LA CIUDAD ESTÁN UNIDOS POR <b>CAMINOS</b>. POR AHÍ VIAJAN PERSONAS, ANIMALES Y MERCADERÍAS.' },
+        { vis: caminoD(k), txt: 'ESTE CAMINO ES ' + (k === 2 ? 'LA <b>VÍA</b> DEL TREN' : k === 0 ? 'UNA <b>RUTA</b>' : 'UN <b>CAMINO DE TIERRA</b>') + '.' },
+        { vis: caminoD(k) + card(c[1] + ' ' + c[0]), txt: c[2] },
+        { vis: caminoD(k) + card('🥬 SIN CAMINOS, LA COMIDA NO LLEGA A LA CIUDAD'), txt: 'SIN CAMINOS, LA COMIDA DEL CAMPO <b>NO LLEGARÍA</b> A LA CIUDAD.' }]; });
+  } };
+  M.caminos_tipo_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var k = N.rot(CAMT.length, u), c = CAMT[k]; return { cons: 'PISTA: «' + c[3] + '» ¿QUÉ CAMINO ES?', html: caminoD(k), ops: mezclar(CAMT.map(function (x) { return x[0]; })), ok: c[0], ayuda: 'RUTA: ASFALTO. TIERRA: BARRO. VÍAS: RIELES.', bien: '¡SÍ! ' + c[0] + '.' }; });
+  } };
+  M.lluvia_camino = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { return [{ vis: caminoD(0) + caminoD(1), txt: 'UN DÍA DE SOL: SE PUEDE ANDAR POR LA RUTA Y POR EL CAMINO DE TIERRA.' },
+      { vis: '<div class="md-emo">🌧️🌧️🌧️</div>', txt: 'PERO UN DÍA <b>LLUEVE MUCHO</b>…' },
+      { vis: caminoD(1, true) + card('🟫 EL CAMINO DE TIERRA SE LLENA DE BARRO', 'mal'), txt: 'EL CAMINO DE TIERRA SE LLENA DE <b>BARRO</b> Y LOS AUTOS SE ENTIERRAN.' },
+      { vis: caminoD(0) + card('✅ LA RUTA ASFALTADA SE USA IGUAL'), txt: 'LA <b>RUTA ASFALTADA</b> SE PUEDE USAR IGUAL.' },
+      { vis: '<div class="md-emo">🏡 🟫 🏫</div>' + card('🎒 ALGUNOS CHICOS DEL CAMPO NO LLEGAN A LA ESCUELA'), txt: 'CON MUCHA LLUVIA, ALGUNOS CHICOS DEL CAMPO <b>NO PUEDEN LLEGAR</b> A LA ESCUELA.' }]; });
+  } };
+  var LLC = [['LLOVIÓ MUCHO. ¿QUÉ CAMINO SE LLENA DE BARRO?', ['🟫 EL DE TIERRA', '🛣️ LA RUTA ASFALTADA'], 0], ['LLOVIÓ MUCHO. ¿POR DÓNDE PUEDE PASAR EL AUTO SIN ENTERRARSE?', ['🛣️ POR LA RUTA ASFALTADA', '🟫 POR EL DE TIERRA'], 0], ['JUAN VIVE EN EL CAMPO Y LLOVIÓ TODA LA NOCHE. ¿QUÉ PUEDE PASAR?', ['🏡 NO LLEGA A LA ESCUELA', '🏊 VA NADANDO'], 0], ['HAY SOL Y EL CAMINO DE TIERRA ESTÁ SECO. ¿SE PUEDE USAR?', ['✅ SÍ, SE PUEDE', '❌ NO, NUNCA'], 0]];
+  M.lluvia_camino_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = LLC[N.rot(LLC.length, u)]; return { cons: q[0], html: '<div class="md-emo">🌧️</div>', ops: mezclar(q[1].slice()), ok: q[1][q[2]], ayuda: 'LA LLUVIA HACE BARRO EN LA TIERRA, PERO NO EN EL ASFALTO.', bien: '¡SÍ! ' + q[1][q[2]].replace(/^\S+ /, '') + '.' }; });
+  } };
+  var CTR = [['🚚', 'CAMIÓN', 'POR LA <b>RUTA</b>', 'GRANOS, FRUTAS Y VACAS', 'LLEVA MERCADERÍA POR LA RUTA Y TIENE RUEDAS GRANDES.'], ['🚆', 'TREN DE CARGA', 'POR LAS <b>VÍAS</b>', 'MUCHOS VAGONES DE GRANOS', 'TIENE MUCHOS VAGONES Y VA POR LAS VÍAS.'], ['🚢', 'BARCO', 'POR EL <b>RÍO</b> O EL <b>MAR</b>', 'CONTENEDORES ENORMES', 'LLEVA MERCADERÍA POR EL RÍO O EL MAR.']];
+  M.carga_transp = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('t', 'Transporte', CTR.map(function (x, i) { return [i, x[1]]; }), 0), function (o) { var t = CTR[+(o.t || 0)] || CTR[0];
+      return [{ vis: '<div class="md-emo">📦🌽🍎</div>' + card('CARGA: LAS COSAS QUE LLEVA UN TRANSPORTE'), txt: 'LA <b>CARGA</b> SON LAS COSAS QUE LLEVA UN TRANSPORTE, COMO GRANOS O FRUTAS.' },
+        { vis: '<div class="md-emo">' + t[0] + '</div><p class="md-big">' + t[1] + '</p>', txt: 'ESTE TRANSPORTE DE CARGA ES ' + (t[1] === 'BARCO' ? 'UN <b>BARCO</b>' : t[1] === 'CAMIÓN' ? 'UN <b>CAMIÓN</b>' : 'UN <b>TREN DE CARGA</b>') + '.' },
+        { vis: '<div class="md-emo">' + t[0] + '</div>' + card('VA ' + t[2].replace(/<\/?b>/g, '')), txt: 'VA ' + t[2] + '.' },
+        { vis: '<div class="md-emo">' + t[0] + ' 📦</div>' + card('LLEVA: ' + t[3]), txt: 'PUEDE LLEVAR ' + t[3] + '.' }]; });
+  } };
+  M.carga_transp_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var t = CTR[N.rot(CTR.length, u)]; return { cons: 'PISTA: «' + t[4] + '» ¿QUÉ TRANSPORTE ES?', html: '<div class="md-emo">📦</div>', ops: mezclar(CTR.map(function (x) { return x[0] + ' ' + x[1]; })), ok: t[0] + ' ' + t[1], ayuda: 'CAMIÓN: RUTA. TREN: VÍAS. BARCO: AGUA.', bien: '¡SÍ! ' + t[1] + '.' }; });
+  } };
+  var CUC = [['🚚', 'CAMIÓN', 1, 'SACA LA CARGA DEL CAMPO'], ['🚆', 'TREN', 3, 'LA LLEVA LEJOS, HASTA EL PUERTO'], ['🚢', 'BARCO', 6, 'LA LLEVA A OTROS PAÍSES']];
+  function cajasCarga(n) { return '<div class="md-fila">' + CUC.slice(0, n).map(function (q) { return '<div style="text-align:center;margin:0 10px"><div style="font-size:42px">' + q[0] + '</div><div style="font-size:20px;line-height:1.1">' + new Array(q[2] + 1).join('📦') + '</div><b>' + q[1] + '</b></div>'; }).join('') + '</div>'; }
+  M.cuanta_carga = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: cajasCarga(1), txt: 'EL <b>CAMIÓN</b> LLEVA POCA CARGA, PERO LLEGA A MUCHOS LUGARES.' }, { vis: cajasCarga(2), txt: 'EL <b>TREN</b> LLEVA MÁS CARGA QUE EL CAMIÓN.' }, { vis: cajasCarga(3), txt: 'EL <b>BARCO</b> LLEVA MUCHÍSIMA, ¡Y CRUZA EL MAR!' }];
+      CUC.forEach(function (q, k) { P.push({ vis: lineaP(CUC, k), txt: 'MUCHAS VECES SE USAN LOS TRES. ' + (k + 1) + '. EL ' + q[1] + ' ' + q[3] + '.' }); }); return P; });
+  } };
+  M.cuanta_carga_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, V = [['ORDENÁ DEL QUE LLEVA MENOS CARGA AL QUE LLEVA MÁS.', CUC.map(function (q) { return q[0] + ' ' + q[1]; }), '¡CAMIÓN, TREN Y BARCO!'], ['ORDENÁ EL VIAJE DE LA CARGA DEL CAMPO A OTRO PAÍS.', CUC.map(function (q) { return q[0] + ' ' + q[3]; }), '¡LLEGÓ A OTRO PAÍS!']];
+    ordenar(el, api, function () { var v = V[N.rot(V.length, u)]; return { cons: v[0], items: v[1], bien: v[2] }; });
+  } };
+  var VLEC = [['🥬', 'QUINTA', 'LA <b>LECHUGA</b> CRECE EN UNA <b>QUINTA</b>, CERCA DE LA CIUDAD'], ['🌙', 'COSECHA', 'EL <b>QUINTERO</b> LA COSECHA DE <b>MADRUGADA</b>'], ['📦', 'CAJONES', 'LA PONE EN <b>CAJONES</b>'], ['🚚', 'CAMIÓN', 'UN <b>CAMIÓN</b> LA LLEVA ENSEGUIDA, PARA QUE LLEGUE FRESCA'], ['🏪', 'VERDULERÍA', 'LA VENDEN EN LA <b>VERDULERÍA</b>'], ['🍽️', 'MESA', '¡Y LLEGA A TU <b>MESA</b>!']];
+  M.viaje_lechuga = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { return VLEC.map(function (q, k) { return { vis: lineaP(VLEC, k), txt: (k + 1) + '. ' + q[2] + '.' }; }); });
+  } };
+  var VLX = [['DE LA LECHUGA', [0, 1, 3, 4]], ['DE LA LECHUGA', [1, 2, 3, 5]], ['DE LA LECHUGA', [0, 3, 4, 5]]];
+  M.viaje_lechuga_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    ordenar(el, api, function () { var v = VLX[N.rot(VLX.length, u)]; return { cons: 'ORDENÁ EL VIAJE ' + v[0] + '.', items: v[1].map(function (i) { return VLEC[i][0] + ' ' + VLEC[i][2].replace(/<\/?b>/g, ''); }), bien: '¡LLEGÓ FRESQUITA!' }; });
+  } };
+  var MERC = [['🧑‍🌾', 'QUINTERO', 'COSECHA LA LECHUGA DE MADRUGADA'], ['🧑‍✈️', 'CHOFER', 'MANEJA EL CAMIÓN HASTA EL MERCADO'], ['💪', 'CARGADOR', 'BAJA LOS CAJONES EN EL MERCADO'], ['🧑‍💼', 'VERDULERO', 'COMPRA EN EL MERCADO Y VENDE EN SU NEGOCIO']];
+  M.mercado_central = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🏬🚚🚚🚚</div>' + card('MERCADO CENTRAL'), txt: 'EL <b>MERCADO CENTRAL</b> ES UN LUGAR GRANDE: AHÍ LLEGAN LAS FRUTAS Y VERDURAS PARA VENDER.' },
+      { vis: '<div class="md-emo">🌅 🧑‍💼 🏬</div>', txt: 'LOS <b>VERDULEROS</b> COMPRAN AHÍ, <b>MUY TEMPRANO</b>.' },
+      { vis: '<div class="md-emo">🏬 ➜ 🏪</div>', txt: 'DESPUÉS LO LLEVAN A SU <b>NEGOCIO DEL BARRIO</b>.' }];
+      MERC.forEach(function (q, k) { P.push({ vis: fila(MERC.slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')), txt: 'TRABAJA EL <b>' + q[1] + '</b>: ' + q[2] + '.' }); }); return P; });
+  } };
+  M.mercado_central_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = MERC[N.rot(MERC.length, u)]; return { cons: 'PISTA: «' + q[2] + '». ¿QUIÉN ES?', html: '<div class="md-emo">🥬</div>', ops: mezclar([q].concat(mezclar(MERC.filter(function (x) { return x !== q; })).slice(0, 2))).map(function (x) { return x[0] + ' ' + x[1]; }), ok: q[0] + ' ' + q[1], ayuda: 'PENSÁ EN EL VIAJE: QUINTA, CAMIÓN, MERCADO Y VERDULERÍA.', bien: '¡SÍ! ' + q[1] + '.' }; });
+  } };
+  var MAPL = { casa: ['🏠', 'CASA', 40, 40], plaza: ['🌳', 'PLAZA', 160, 40], kiosco: ['🍬', 'KIOSCO', 280, 40], escuela: ['🏫', 'ESCUELA', 280, 160], quinta: ['🥬', 'QUINTA', 40, 160], mercado: ['🏬', 'MERCADO', 160, 160], verduleria: ['🏪', 'VERDULERÍA', 160, 250], hospital: ['🏥', 'HOSPITAL', 40, 250] };
+  var RECM = [['LOLA', ['casa', 'plaza', 'kiosco', 'escuela']], ['EL CAMIÓN', ['quinta', 'mercado', 'verduleria']], ['TOMI', ['hospital', 'quinta', 'casa', 'plaza']]];
+  function mapaR(ruta, hasta, ley, on) { var s = '<svg viewBox="0 0 330 300" class="md-svg"><rect width="330" height="300" rx="12" fill="#E8F5E9"/>';
+    [100, 220].forEach(function (x) { s += '<rect x="' + x + '" y="0" width="16" height="300" fill="#CFD8DC"/>'; }); [100, 205].forEach(function (y) { s += '<rect x="0" y="' + y + '" width="330" height="16" fill="#CFD8DC"/>'; });
+    if (ruta && hasta > 0) { var pts = ruta.slice(0, hasta + 1).map(function (k) { return MAPL[k][2] + ',' + MAPL[k][3]; }).join(' '); s += '<polyline points="' + pts + '" fill="none" stroke="#FB8C00" stroke-width="6" stroke-dasharray="12 7"/>'; var b = MAPL[ruta[hasta]]; s += '<circle cx="' + b[2] + '" cy="' + b[3] + '" r="34" fill="none" stroke="#FB8C00" stroke-width="4"/>'; }
+    Object.keys(MAPL).forEach(function (k) { var q = MAPL[k]; s += '<rect x="' + (q[2] - 26) + '" y="' + (q[3] - 26) + '" width="52" height="52" rx="10" fill="' + (on === k ? '#FFE082' : '#fff') + '" stroke="#90A4AE" stroke-width="2"/><text x="' + q[2] + '" y="' + (q[3] + 12) + '" font-size="32" text-anchor="middle">' + q[0] + '</text>' + (ley ? '<text x="' + q[2] + '" y="' + (q[3] + 40) + '" font-size="11" font-weight="800" text-anchor="middle">' + q[1] + '</text>' : ''); });
+    return s + '</svg>'; }
+  M.mapa_recorrido = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('r', 'Recorrido de', RECM.map(function (x, i) { return [i, x[0]]; }), 0), function (o) { var r = RECM[+(o.r || 0)] || RECM[0], P = [{ vis: mapaR(null, 0, true), txt: 'UN <b>MAPA</b> MUESTRA LOS LUGARES VISTOS <b>DESDE ARRIBA</b>, COMO SI VOLARAS.' }];
+      r[1].forEach(function (k, i) { P.push({ vis: mapaR(r[1], i, true, i === 0 ? k : ''), txt: i === 0 ? r[0] + ' SALE DE ' + MAPL[k][0] + ' ' + MAPL[k][1] + '.' : (i === r[1].length - 1 ? 'Y TERMINA EN ' : 'PASA POR ') + MAPL[k][0] + ' ' + MAPL[k][1] + '.' }); });
+      P.push({ vis: mapaR(r[1], r[1].length - 1, true), txt: 'ESA LÍNEA ES EL <b>RECORRIDO</b>: EL CAMINO QUE HACE ' + r[0] + ' DE UN LUGAR A OTRO.' }); return P; });
+  } };
+  M.mapa_recorrido_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, Q = [];
+    RECM.forEach(function (r) { for (var i = 0; i < r[1].length - 1; i++) Q.push([r, i]); Q.push([r, -1]); });
+    elegir(el, api, function () { var q = Q[N.rot(Q.length, u)], r = q[0], fin = q[1] < 0, ok = fin ? r[1][r[1].length - 1] : r[1][q[1] + 1], otros = Object.keys(MAPL).filter(function (k) { return k !== ok; });
+      return { cons: fin ? 'MIRÁ EL RECORRIDO DE ' + r[0] + '. ¿DÓNDE TERMINA?' : 'MIRÁ EL RECORRIDO DE ' + r[0] + '. DESPUÉS DE ' + MAPL[r[1][q[1]]][1] + ', ¿POR DÓNDE PASA?', html: mapaR(r[1], r[1].length - 1, true), ops: mezclar([ok].concat(mezclar(otros).slice(0, 2))).map(function (k) { return MAPL[k][0] + ' ' + MAPL[k][1]; }), ok: MAPL[ok][0] + ' ' + MAPL[ok][1], ayuda: 'SEGUÍ LA LÍNEA NARANJA DESDE EL PRINCIPIO.', bien: '¡SÍ! ' + MAPL[ok][1] + '.' }; });
+  } };
+  function refBox(n) { var K = Object.keys(MAPL).slice(0, n); return '<div class="md-fila" style="flex-wrap:wrap;justify-content:center">' + K.map(function (k) { return '<span style="margin:2px 6px;font-size:15px;font-weight:800">' + MAPL[k][0] + ' = ' + MAPL[k][1] + '</span>'; }).join('') + '</div>'; }
+  M.referencias_mapa = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var K = Object.keys(MAPL), P = [{ vis: mapaR(null, 0, false), txt: 'EN ESTE MAPA HAY DIBUJITOS. ¿QUÉ ES CADA UNO?' }];
+      [2, 4, 6, K.length].forEach(function (n) { P.push({ vis: mapaR(null, 0, false, K[n - 1]) + refBox(n), txt: 'LAS <b>REFERENCIAS</b> EXPLICAN QUÉ ES CADA DIBUJITO: ' + K.slice(n - 2, n).map(function (k) { return MAPL[k][0] + ' ES ' + MAPL[k][1]; }).join(', ') + '.' }); });
+      P.push({ vis: refBox(K.length) + card('🗺️ SIN REFERENCIAS NO ENTENDEMOS EL MAPA'), txt: 'SIN REFERENCIAS, <b>NO SABRÍAMOS</b> QUÉ ES CADA COSA DEL MAPA.' }); return P; });
+  } };
+  M.referencias_mapa_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, K = Object.keys(MAPL);
+    elegir(el, api, function () { var k = K[N.rot(K.length, u)], otros = mezclar(K.filter(function (x) { return x !== k; })).slice(0, 2); return { cons: 'MIRÁ LAS REFERENCIAS. ¿QUÉ LUGAR ES ' + MAPL[k][0] + ' EN EL MAPA?', html: mapaR(null, 0, false, k) + refBox(K.length), ops: mezclar([k].concat(otros)).map(function (x) { return MAPL[x][1]; }), ok: MAPL[k][1], ayuda: 'BUSCÁ EL DIBUJITO EN LAS REFERENCIAS.', bien: '¡SÍ! ES ' + MAPL[k][1] + '.' }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);

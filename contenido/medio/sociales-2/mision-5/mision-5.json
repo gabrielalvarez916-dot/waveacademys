@@ -131,13 +131,15 @@
     }
    ],
    "carpeta": [
-    "Pista: «Son dos rieles de hierro por donde pasa el tren 🚆». ¿Qué camino es?",
-    "Pista: «No tiene asfalto y cuando llueve se llena de barro». ¿Qué camino es?",
-    "Lola dice que el tren va por la ruta. ¿Tiene razón?"
+    "PISTA: «SON DOS RIELES DE HIERRO POR DONDE PASA EL TREN 🚆». ¿QUÉ CAMINO ES?",
+    "PISTA: «NO TIENE ASFALTO Y CUANDO LLUEVE SE LLENA DE BARRO». ¿QUÉ CAMINO ES?",
+    "¿POR QUÉ CAMINO LLEGÁS A LA ESCUELA? DIBUJALO.",
+    "LOLA DICE QUE EL TREN VA POR LA RUTA. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -145,15 +147,18 @@
      "VÍAS",
      "vías",
      "Vías",
-     "vias",
+     "VIAS",
      "vias",
      "Vias",
      "LAS VÍAS",
      "las vías",
      "Las vías",
+     "LAS VIAS",
      "las vias",
-     "las vias",
-     "Las vias"
+     "Las vias",
+     "VÍAS DEL TREN",
+     "vías del tren",
+     "Vías del tren"
     ],
     [
      "CAMINO DE TIERRA",
@@ -167,6 +172,9 @@
      "Tierra"
     ],
     [
+     "MI DIBUJO"
+    ],
+    [
      "NO",
      "no",
      "No"
@@ -176,9 +184,81 @@
     "incompleto": "VÍAS.",
     "solo": "Cómo es tu calle.",
     "carpeta": [
-     "VÍAS.",
-     "CAMINO DE TIERRA.",
-     "No: va por las vías."
+     "LAS VÍAS.",
+     "EL CAMINO DE TIERRA.",
+     "POR EJEMPLO: UNA CALLE DE ASFALTO.",
+     "NO. VA POR LAS VÍAS."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LOS CAMINOS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LOS CAMINOS UNEN EL CAMPO CON LA CIUDAD: HAY RUTAS DE ASFALTO, CAMINOS DE TIERRA Y VÍAS DE TREN."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "POR ELLOS VIAJAN PERSONAS.",
+         "TAMBIÉN ANIMALES Y MERCADERÍAS.",
+         "SIN CAMINOS NO LLEGA LA COMIDA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "caminos_tipo",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "caminos_tipo_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "CUANDO LLUEVE",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CON MUCHA LLUVIA, EL CAMINO DE TIERRA SE VUELVE BARRO; EN CAMBIO, POR LA RUTA ASFALTADA SE SIGUE VIAJANDO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LOS AUTOS SE ENTIERRAN.",
+         "LA RUTA SE USA IGUAL.",
+         "HAY CHICOS QUE FALTAN A LA ESCUELA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "lluvia_camino",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "lluvia_camino_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "RUTA",
+      "definicion": "ES UN CAMINO DE ASFALTO CON LÍNEAS PINTADAS.",
+      "ejemplo": "LOS AUTOS 🚗 VAN POR LA RUTA."
+     },
+     {
+      "concepto": "CAMINO DE TIERRA",
+      "definicion": "NO TIENE ASFALTO Y CON LLUVIA SE HACE BARRO.",
+      "ejemplo": "EL TRACTOR 🚜 EN EL CAMPO."
+     },
+     {
+      "concepto": "VÍAS",
+      "definicion": "SON DOS RIELES DE HIERRO POR DONDE PASA EL TREN.",
+      "ejemplo": "EL TREN 🚆 VA POR LAS VÍAS."
+     }
     ]
    }
   },
@@ -305,13 +385,15 @@
     }
    ],
    "carpeta": [
-    "Pista: «Lleva mercadería por el río o el mar 🚢». ¿Qué transporte es?",
-    "Pista: «Lleva mercadería por la ruta y tiene ruedas grandes 🚚». ¿Qué transporte es?",
-    "Lola dice que el camión cruza el mar. ¿Tiene razón?"
+    "PISTA: «LLEVA MERCADERÍA POR EL RÍO O EL MAR 🚢». ¿QUÉ TRANSPORTE ES?",
+    "PISTA: «LLEVA MERCADERÍA POR LA RUTA Y TIENE RUEDAS GRANDES 🚚». ¿QUÉ TRANSPORTE ES?",
+    "ORDENÁ DE MENOS A MÁS CARGA: BARCO · CAMIÓN · TREN.",
+    "LOLA DICE QUE EL CAMIÓN CRUZA EL MAR. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -330,18 +412,18 @@
      "CAMIÓN",
      "camión",
      "Camión",
-     "camion",
+     "CAMION",
      "camion",
      "Camion",
      "EL CAMIÓN",
      "el camión",
      "El camión",
-     "el camion",
-     "el camion",
-     "El camion",
      "UN CAMIÓN",
      "un camión",
      "Un camión"
+    ],
+    [
+     "MI RESPUESTA"
     ],
     [
      "NO",
@@ -353,9 +435,81 @@
     "incompleto": "MAR.",
     "solo": "Lo que llevaba.",
     "carpeta": [
-     "BARCO.",
-     "CAMIÓN.",
-     "No: el barco cruza el mar."
+     "EL BARCO.",
+     "EL CAMIÓN.",
+     "CAMIÓN, TREN Y BARCO.",
+     "NO. EL QUE CRUZA EL MAR ES EL BARCO."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "TRANSPORTES DE CARGA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LOS TRANSPORTES DE CARGA LLEVAN MERCADERÍAS, COMO GRANOS O FRUTAS, Y CADA UNO VA POR SU CAMINO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL CAMIÓN VA POR LA RUTA.",
+         "EL TREN VA POR LAS VÍAS.",
+         "EL BARCO VA POR EL AGUA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "carga_transp",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "carga_transp_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "¿CUÁL LLEVA MÁS?",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EL CAMIÓN LLEVA POCO PERO LLEGA A TODOS LADOS; EL TREN LLEVA MÁS, Y EL BARCO LLEVA MUCHÍSIMO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL CAMIÓN SALE DEL CAMPO.",
+         "EL TREN VA LEJOS.",
+         "EL BARCO VA A OTROS PAÍSES."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "cuanta_carga",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "cuanta_carga_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "CARGA",
+      "definicion": "SON LAS COSAS QUE LLEVA UN TRANSPORTE.",
+      "ejemplo": "GRANOS 🌽 Y FRUTAS 🍎."
+     },
+     {
+      "concepto": "TRANSPORTE DE CARGA",
+      "definicion": "LLEVA MERCADERÍAS DE UN LUGAR A OTRO.",
+      "ejemplo": "EL CAMIÓN 🚚 Y EL TREN 🚆."
+     },
+     {
+      "concepto": "BARCO",
+      "definicion": "LLEVA MUCHÍSIMA CARGA Y CRUZA EL MAR.",
+      "ejemplo": "VA A OTROS PAÍSES 🚢."
+     }
     ]
    }
   },
@@ -486,12 +640,14 @@
     }
    ],
    "carpeta": [
-    "Tarjetas de la lechuga: LA VENDEN EN LA VERDULERÍA · LA COSECHAN EN LA QUINTA · LA LLEVAN EN CAMIÓN. ¿Qué va primero?",
-    "Pasos de la lechuga: LA COSECHAN EN LA QUINTA → LA LLEVAN EN CAMIÓN → LA VENDEN EN LA VERDULERÍA. ¿Qué va al final?",
-    "Lola dice que la lechuga crece en la verdulería. ¿Tiene razón?"
+    "TARJETAS DE LA LECHUGA: LA VENDEN EN LA VERDULERÍA · LA COSECHAN EN LA QUINTA · LA LLEVAN EN CAMIÓN. ¿QUÉ VA PRIMERO?",
+    "¿Y QUÉ VA AL FINAL?",
+    "DIBUJÁ EL VIAJE DE UNA FRUTA QUE TE GUSTE, CON FLECHAS.",
+    "LOLA DICE QUE LA LECHUGA CRECE EN LA VERDULERÍA. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
-    "analizar",
+    "aplicar",
+    "aplicar",
     "analizar",
     "error"
    ],
@@ -505,7 +661,10 @@
      "La quinta",
      "QUINTA",
      "quinta",
-     "Quinta"
+     "Quinta",
+     "LA COSECHAN",
+     "la cosechan",
+     "La cosechan"
     ],
     [
      "LA VENDEN EN LA VERDULERÍA",
@@ -514,12 +673,18 @@
      "LA VERDULERÍA",
      "la verdulería",
      "La verdulería",
-     "verduleria",
+     "VERDULERÍA",
+     "verdulería",
+     "Verdulería",
+     "VERDULERIA",
      "verduleria",
      "Verduleria",
-     "la verduleria",
-     "la verduleria",
-     "La verduleria"
+     "LA VENDEN",
+     "la venden",
+     "La venden"
+    ],
+    [
+     "MI DIBUJO"
     ],
     [
      "NO",
@@ -533,7 +698,79 @@
     "carpeta": [
      "LA COSECHAN EN LA QUINTA.",
      "LA VENDEN EN LA VERDULERÍA.",
-     "No: crece en la quinta."
+     "QUINTA ➜ CAMIÓN ➜ MERCADO ➜ VERDULERÍA.",
+     "NO. CRECE EN LA QUINTA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "EL VIAJE DE LA LECHUGA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA LECHUGA HACE UN VIAJE CORTO Y RÁPIDO DESDE LA QUINTA HASTA NUESTRA MESA, PARA LLEGAR FRESCA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "SE COSECHA DE MADRUGADA.",
+         "VIAJA EN CAJONES.",
+         "EL CAMIÓN LA LLEVA ENSEGUIDA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "viaje_lechuga",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "viaje_lechuga_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "EL MERCADO CENTRAL",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EL MERCADO CENTRAL ES UN LUGAR ENORME ADONDE LLEGAN FRUTAS Y VERDURAS, Y DONDE COMPRAN LOS VERDULEROS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "COMPRAN MUY TEMPRANO.",
+         "DESPUÉS VAN A SU NEGOCIO.",
+         "TRABAJAN MUCHAS PERSONAS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "mercado_central",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "mercado_central_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "QUINTA",
+      "definicion": "ES UN LUGAR CERCA DE LA CIUDAD DONDE CRECEN VERDURAS.",
+      "ejemplo": "LA LECHUGA 🥬 CRECE EN LA QUINTA."
+     },
+     {
+      "concepto": "QUINTERO",
+      "definicion": "ES QUIEN CULTIVA Y COSECHA EN LA QUINTA.",
+      "ejemplo": "COSECHA DE MADRUGADA 🌙."
+     },
+     {
+      "concepto": "MERCADO CENTRAL",
+      "definicion": "ES DONDE LLEGAN FRUTAS Y VERDURAS PARA VENDER.",
+      "ejemplo": "EL VERDULERO 🧑‍💼 COMPRA AHÍ."
+     }
     ]
    }
   },
@@ -661,13 +898,15 @@
     }
    ],
    "carpeta": [
-    "Recorrido de Lola: CASA → PLAZA → KIOSCO → ESCUELA. ¿Por dónde pasa después de la plaza?",
-    "¿Dónde termina?",
-    "Lola dice que un mapa no necesita referencias. ¿Tiene razón?"
+    "RECORRIDO DE LOLA: CASA ➜ PLAZA ➜ KIOSCO ➜ ESCUELA. ¿POR DÓNDE PASA DESPUÉS DE LA PLAZA?",
+    "¿DÓNDE TERMINA?",
+    "DIBUJÁ EL MAPA DE TU RECORRIDO DE LA CASA A LA ESCUELA, CON REFERENCIAS.",
+    "LOLA DICE QUE UN MAPA NO NECESITA REFERENCIAS. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
-    "analizar",
     "aplicar",
+    "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -686,12 +925,15 @@
      "ESCUELA",
      "escuela",
      "Escuela",
-     "EN LA ESCUELA",
-     "en la escuela",
-     "En la escuela",
      "LA ESCUELA",
      "la escuela",
-     "La escuela"
+     "La escuela",
+     "EN LA ESCUELA",
+     "en la escuela",
+     "En la escuela"
+    ],
+    [
+     "MI DIBUJO"
     ],
     [
      "NO",
@@ -703,9 +945,81 @@
     "incompleto": "REFERENCIAS.",
     "solo": "Tu recorrido.",
     "carpeta": [
-     "KIOSCO.",
-     "En la escuela.",
-     "No: las referencias explican el mapa."
+     "POR EL KIOSCO.",
+     "EN LA ESCUELA.",
+     "CON UNA LÍNEA Y SUS DIBUJITOS.",
+     "NO. SIN REFERENCIAS NO SE ENTIENDE."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "EL RECORRIDO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UN RECORRIDO ES EL CAMINO QUE ALGUIEN HACE DE UN LUGAR A OTRO; EN EL MAPA LO MARCAMOS CON UNA LÍNEA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL MAPA SE VE DESDE ARRIBA.",
+         "LA LÍNEA EMPIEZA EN LA SALIDA.",
+         "TERMINA EN LA LLEGADA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "mapa_recorrido",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "mapa_recorrido_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "LAS REFERENCIAS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LAS REFERENCIAS SON UN CUADRITO QUE EXPLICA QUÉ SIGNIFICA CADA DIBUJITO DEL MAPA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "🏠 ES UNA CASA.",
+         "🌳 ES UNA PLAZA.",
+         "🏫 ES UNA ESCUELA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "referencias_mapa",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "referencias_mapa_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "MAPA",
+      "definicion": "MUESTRA LOS LUGARES VISTOS DESDE ARRIBA.",
+      "ejemplo": "CALLES, PLAZAS Y CASAS 🗺️."
+     },
+     {
+      "concepto": "RECORRIDO",
+      "definicion": "ES EL CAMINO DE UN LUGAR A OTRO.",
+      "ejemplo": "DE LA CASA 🏠 A LA ESCUELA 🏫."
+     },
+     {
+      "concepto": "REFERENCIAS",
+      "definicion": "EXPLICAN QUÉ ES CADA DIBUJITO DEL MAPA.",
+      "ejemplo": "EL DIBUJITO 🌳 QUIERE DECIR PLAZA."
+     }
     ]
    }
   }
@@ -714,57 +1028,483 @@
   "1": [
    {
     "t": "matching",
-    "p": "UNÍ CADA CAMINO.",
+    "p": "[[memorama]] UNÍ CADA CAMINO CON QUIÉN VA POR AHÍ.",
     "o": {
      "izquierda": [
-      "RUTA",
-      "VÍAS",
-      "RÍO"
+      "🛣️ RUTA",
+      "🛤️ VÍAS",
+      "🟫 CAMINO DE TIERRA"
      ],
      "derecha": [
-      "ASFALTADA",
+      "AUTOS Y CAMIONES",
       "TREN",
-      "BARCO"
+      "TRACTOR"
      ]
     },
     "r": {
      "pares": {
-      "RUTA": "ASFALTADA",
-      "VÍAS": "TREN",
-      "RÍO": "BARCO"
+      "🛣️ RUTA": "AUTOS Y CAMIONES",
+      "🛤️ VÍAS": "TREN",
+      "🟫 CAMINO DE TIERRA": "TRACTOR"
      }
     },
-    "e": "CADA UNO TIENE SU TRANSPORTE.",
+    "e": "CADA UNO ES DISTINTO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] CON MUCHA LLUVIA, ¿SE PUEDE USAR?",
+    "o": {
+     "elementos": [
+      "🛣️ RUTA ASFALTADA",
+      "🛤️ VÍAS DEL TREN",
+      "🟫 CAMINO DE TIERRA",
+      "🐄 HUELLA DEL CAMPO"
+     ],
+     "categorias": [
+      "SE PUEDE",
+      "SE HACE BARRO"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🛣️ RUTA ASFALTADA": "SE PUEDE",
+      "🛤️ VÍAS DEL TREN": "SE PUEDE",
+      "🟫 CAMINO DE TIERRA": "SE HACE BARRO",
+      "🐄 HUELLA DEL CAMPO": "SE HACE BARRO"
+     }
+    },
+    "e": "LA TIERRA SE HACE BARRO.",
     "n": "analizar"
    },
    {
-    "t": "true_false",
-    "p": "LLOVIÓ TODA LA NOCHE: EL CAMINO DE TIERRA TIENE BARRO.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
+    "t": "fill_blank",
+    "p": "UN CAMINO CON ASFALTO Y LÍNEAS PINTADAS ES UNA ___ .",
+    "o": {},
     "r": {
-     "correcta": "VERDADERO"
+     "huecos": [
+      [
+       "RUTA"
+      ]
+     ]
     },
-    "e": "POR ESO ES PELIGROSO.",
-    "n": "aplicar"
+    "e": "POR AHÍ VAN AUTOS Y CAMIONES.",
+    "n": "recordar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LOLA HABLÓ DE LOS CAMINOS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "LA RUTA TIENE ASFALTO",
+      "EL TREN VA POR LA RUTA",
+      "LA TIERRA SE HACE BARRO"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "EL TREN VA POR LAS VÍAS.",
+    "n": "error"
    }
   ],
   "2": [
    {
-    "t": "multiple_choice",
-    "p": "UNA FÁBRICA QUIERE MANDAR AUTOS A OTRO PAÍS POR MAR. ¿QUÉ USA?",
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ DEL QUE LLEVA MENOS CARGA AL QUE LLEVA MÁS.",
     "o": [
-     "EL BARCO",
-     "EL CAMIÓN"
+     "🚢 BARCO",
+     "🚚 CAMIÓN",
+     "🚆 TREN"
     ],
     "r": {
-     "correcta": "EL BARCO"
+     "orden": [
+      "🚚 CAMIÓN",
+      "🚆 TREN",
+      "🚢 BARCO"
+     ]
     },
-    "e": "VA POR EL AGUA.",
+    "e": "EL BARCO LLEVA MUCHÍSIMO.",
+    "n": "analizar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] UNÍ CADA TRANSPORTE CON SU CAMINO.",
+    "o": {
+     "izquierda": [
+      "🚚 CAMIÓN",
+      "🚆 TREN",
+      "🚢 BARCO"
+     ],
+     "derecha": [
+      "RUTA",
+      "VÍAS",
+      "RÍO O MAR"
+     ]
+    },
+    "r": {
+     "pares": {
+      "🚚 CAMIÓN": "RUTA",
+      "🚆 TREN": "VÍAS",
+      "🚢 BARCO": "RÍO O MAR"
+     }
+    },
+    "e": "CADA UNO POR SU CAMINO.",
     "n": "aplicar"
    },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿CUÁL LLEGA A MÁS LUGARES?",
+    "o": [
+     "EL CAMIÓN",
+     "EL BARCO"
+    ],
+    "r": {
+     "correcta": "EL CAMIÓN"
+    },
+    "e": "VA POR RUTAS Y CALLES.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LOLA HABLÓ DE LOS TRANSPORTES. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EL TREN VA POR LAS VÍAS",
+      "EL CAMIÓN CRUZA EL MAR",
+      "EL BARCO LLEVA MUCHA CARGA"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "EL QUE CRUZA EL MAR ES EL BARCO.",
+    "n": "error"
+   }
+  ],
+  "3": [
+   {
+    "t": "ordering",
+    "p": "[[secuencia]] ORDENÁ EL VIAJE DE LA LECHUGA.",
+    "o": [
+     "🏪 LA VENDEN EN LA VERDULERÍA",
+     "🥬 LA COSECHAN EN LA QUINTA",
+     "🚚 LA LLEVAN EN CAMIÓN",
+     "🏬 LLEGA AL MERCADO"
+    ],
+    "r": {
+     "orden": [
+      "🥬 LA COSECHAN EN LA QUINTA",
+      "🚚 LA LLEVAN EN CAMIÓN",
+      "🏬 LLEGA AL MERCADO",
+      "🏪 LA VENDEN EN LA VERDULERÍA"
+     ]
+    },
+    "e": "Y LLEGA A TU MESA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA PERSONA CON SU TRABAJO.",
+    "o": {
+     "izquierda": [
+      "🧑‍🌾 QUINTERO",
+      "🧑‍✈️ CHOFER",
+      "🧑‍💼 VERDULERO"
+     ],
+     "derecha": [
+      "COSECHA LA LECHUGA",
+      "MANEJA EL CAMIÓN",
+      "VENDE EN SU NEGOCIO"
+     ]
+    },
+    "r": {
+     "pares": {
+      "🧑‍🌾 QUINTERO": "COSECHA LA LECHUGA",
+      "🧑‍✈️ CHOFER": "MANEJA EL CAMIÓN",
+      "🧑‍💼 VERDULERO": "VENDE EN SU NEGOCIO"
+     }
+    },
+    "e": "TRABAJAN MUCHAS PERSONAS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿POR QUÉ EL CAMIÓN LLEVA LA LECHUGA ENSEGUIDA?",
+    "o": [
+     "PARA QUE LLEGUE FRESCA",
+     "PARA QUE SE SEQUE"
+    ],
+    "r": {
+     "correcta": "PARA QUE LLEGUE FRESCA"
+    },
+    "e": "LA VERDURA SE ECHA A PERDER RÁPIDO.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LOLA HABLÓ DE LA LECHUGA. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "SE COSECHA DE MADRUGADA",
+      "LA LECHUGA CRECE EN LA VERDULERÍA",
+      "VIAJA EN CAJONES"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "CRECE EN LA QUINTA.",
+    "n": "error"
+   }
+  ],
+  "4": [
+   {
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ EL RECORRIDO DE LOLA.",
+    "o": [
+     "🏫 ESCUELA",
+     "🌳 PLAZA",
+     "🏠 CASA",
+     "🍬 KIOSCO"
+    ],
+    "r": {
+     "orden": [
+      "🏠 CASA",
+      "🌳 PLAZA",
+      "🍬 KIOSCO",
+      "🏫 ESCUELA"
+     ]
+    },
+    "e": "DE LA CASA A LA ESCUELA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA REFERENCIA CON SU LUGAR.",
+    "o": {
+     "izquierda": [
+      "🌳",
+      "🏥",
+      "🏪"
+     ],
+     "derecha": [
+      "PLAZA",
+      "HOSPITAL",
+      "VERDULERÍA"
+     ]
+    },
+    "r": {
+     "pares": {
+      "🌳": "PLAZA",
+      "🏥": "HOSPITAL",
+      "🏪": "VERDULERÍA"
+     }
+    },
+    "e": "LAS REFERENCIAS EXPLICAN EL MAPA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "¿CÓMO SE VEN LOS LUGARES EN UN MAPA?",
+    "o": [
+     "DESDE ARRIBA",
+     "DESDE ABAJO",
+     "DE COSTADO"
+    ],
+    "r": {
+     "correcta": "DESDE ARRIBA"
+    },
+    "e": "COMO SI VOLARAS.",
+    "n": "recordar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "EL CAMINO DE UN LUGAR A OTRO SE LLAMA ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "RECORRIDO"
+      ]
+     ]
+    },
+    "e": "EN EL MAPA SE MARCA CON UNA LÍNEA.",
+    "n": "recordar"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] ¿QUÉ CAMINO SE LLENA DE BARRO CUANDO LLUEVE?",
+    "o": [
+     "EL CAMINO DE TIERRA",
+     "LA RUTA ASFALTADA",
+     "LAS VÍAS DEL TREN"
+    ],
+    "r": {
+     "correcta": "EL CAMINO DE TIERRA"
+    },
+    "e": "NO TIENE ASFALTO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:0,3,v,4;2,5,v,5;3,0,h,6;8,0,h,4]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) VA POR LAS VÍAS ___ 2) CRUZA EL MAR ___ 3) DONDE CRECE LA LECHUGA ___ 4) MUESTRA LUGARES DESDE ARRIBA ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "TREN",
+       "tren"
+      ],
+      [
+       "BARCO",
+       "barco"
+      ],
+      [
+       "QUINTA",
+       "quinta"
+      ],
+      [
+       "MAPA",
+       "mapa"
+      ]
+     ]
+    },
+    "e": "TREN, BARCO, QUINTA Y MAPA.",
+    "n": "recordar"
+   },
+   {
+    "t": "short_answer",
+    "p": "[[armar:CAMION:🚚]] LLEVA LA CARGA POR LA RUTA. ES EL… ARMÁ LA PALABRA.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "CAMION",
+      "camion",
+      "Camion",
+      "CAMIÓN",
+      "camión",
+      "Camión",
+      "EL CAMION",
+      "el camion",
+      "El camion",
+      "EL CAMIÓN",
+      "el camión",
+      "El camión"
+     ]
+    },
+    "e": "SACA LA CARGA DEL CAMPO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "¿PARA QUÉ SIRVEN LAS REFERENCIAS DE UN MAPA?",
+    "o": [
+     "PARA SABER QUÉ ES CADA DIBUJO",
+     "PARA PINTAR EL MAPA",
+     "PARA HACERLO MÁS GRANDE"
+    ],
+    "r": {
+     "correcta": "PARA SABER QUÉ ES CADA DIBUJO"
+    },
+    "e": "EXPLICAN EL MAPA.",
+    "n": "analizar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "PISTA: «SON DOS RIELES DE HIERRO». ¿QUÉ CAMINO ES?",
+    "o": [
+     "LAS VÍAS",
+     "LA RUTA",
+     "EL RÍO"
+    ],
+    "r": {
+     "correcta": "LAS VÍAS"
+    },
+    "e": "POR AHÍ PASA EL TREN.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "¿QUÉ PASA CON EL CAMINO DE TIERRA CUANDO LLUEVE?",
+    "o": [
+     "SE LLENA DE BARRO",
+     "SE HACE DE ASFALTO",
+     "SE SECA"
+    ],
+    "r": {
+     "correcta": "SE LLENA DE BARRO"
+    },
+    "e": "LOS AUTOS SE ENTIERRAN.",
+    "n": "recordar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "LOLA DICE QUE EL TREN VA POR LA RUTA. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, VA POR LAS VÍAS",
+     "SÍ, POR LA RUTA",
+     "NO, VA POR EL MAR"
+    ],
+    "r": {
+     "correcta": "NO, VA POR LAS VÍAS"
+    },
+    "e": "LA RUTA ES PARA AUTOS.",
+    "n": "error"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "matching",
+    "p": "UNÍ CADA TRANSPORTE CON SU CAMINO.",
+    "o": {
+     "izquierda": [
+      "CAMIÓN",
+      "TREN",
+      "BARCO"
+     ],
+     "derecha": [
+      "RUTA",
+      "VÍAS",
+      "MAR"
+     ]
+    },
+    "r": {
+     "pares": {
+      "CAMIÓN": "RUTA",
+      "TREN": "VÍAS",
+      "BARCO": "MAR"
+     }
+    },
+    "e": "CADA UNO POR SU CAMINO.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
    {
     "t": "ordering",
     "p": "ORDENÁ DE MENOS A MÁS CARGA.",
@@ -780,315 +1520,96 @@
       "BARCO"
      ]
     },
-    "e": "EL BARCO LLEVA MÁS.",
+    "e": "EL BARCO LLEVA MUCHÍSIMO.",
     "n": "analizar"
    }
   ],
-  "3": [
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "LOLA DICE QUE EL CAMIÓN CRUZA EL MAR. ¿QUÉ LE DECÍS?",
+    "o": [
+     "QUE ESO LO HACE EL BARCO",
+     "QUE TIENE RAZÓN",
+     "QUE LO HACE EL TREN"
+    ],
+    "r": {
+     "correcta": "QUE ESO LO HACE EL BARCO"
+    },
+    "e": "EL CAMIÓN VA POR LA RUTA.",
+    "n": "error"
+   }
+  ],
+  [
+   3,
    {
     "t": "ordering",
     "p": "ORDENÁ EL VIAJE DE LA LECHUGA.",
     "o": [
-     "MERCADO",
-     "VERDULERÍA",
-     "QUINTA"
+     "LA VENDEN EN LA VERDULERÍA",
+     "LA COSECHAN EN LA QUINTA",
+     "LA LLEVAN EN CAMIÓN"
     ],
     "r": {
      "orden": [
-      "QUINTA",
-      "MERCADO",
-      "VERDULERÍA"
+      "LA COSECHAN EN LA QUINTA",
+      "LA LLEVAN EN CAMIÓN",
+      "LA VENDEN EN LA VERDULERÍA"
      ]
     },
-    "e": "PRIMERO SE COSECHA.",
-    "n": "analizar"
-   },
-   {
-    "t": "true_false",
-    "p": "LA LECHUGA CRECE EN LA VERDULERÍA.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "FALSO"
-    },
-    "e": "CRECE EN LA QUINTA.",
-    "n": "error"
-   }
-  ],
-  "4": [
-   {
-    "t": "multiple_choice",
-    "p": "¿QUÉ EXPLICAN LAS REFERENCIAS?",
-    "o": [
-     "QUÉ ES CADA COSA DEL MAPA",
-     "LA HORA"
-    ],
-    "r": {
-     "correcta": "QUÉ ES CADA COSA DEL MAPA"
-    },
-    "e": "SON DIBUJITOS.",
-    "n": "recordar"
-   },
-   {
-    "t": "short_answer",
-    "p": "CASA, PLAZA, KIOSCO, ESCUELA. ¿QUÉ VA DESPUÉS DE LA PLAZA?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "KIOSCO",
-      "kiosco",
-      "Kiosco",
-      "EL KIOSCO",
-      "el kiosco",
-      "El kiosco"
-     ]
-    },
-    "e": "EL KIOSCO.",
-    "n": "analizar"
-   }
-  ],
-  "5": [
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. EL TREN VA POR…",
-    "o": [
-     "LAS VÍAS",
-     "EL RÍO"
-    ],
-    "r": {
-     "correcta": "LAS VÍAS"
-    },
-    "e": "SOBRE RIELES.",
-    "tiempo": 30,
-    "n": "recordar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. LLEVA MÁS CARGA…",
-    "o": [
-     "EL BARCO",
-     "EL CAMIÓN"
-    ],
-    "r": {
-     "correcta": "EL BARCO"
-    },
-    "e": "MUCHÍSIMA.",
-    "tiempo": 30,
-    "n": "recordar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. LA VERDURA LLEGA AL…",
-    "o": [
-     "MERCADO",
-     "PUERTO"
-    ],
-    "r": {
-     "correcta": "MERCADO"
-    },
-    "e": "Y DE AHÍ A LA VERDULERÍA.",
-    "tiempo": 30,
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. EL RECORRIDO SE MARCA CON…",
-    "o": [
-     "UNA LÍNEA",
-     "UN SELLO"
-    ],
-    "r": {
-     "correcta": "UNA LÍNEA"
-    },
-    "e": "O FLECHAS.",
-    "tiempo": 30,
-    "n": "aplicar"
-   }
-  ]
- },
- "examen": [
-  [
-   1,
-   {
-    "t": "multiple_choice",
-    "p": "¿CÓMO ES UNA RUTA?",
-    "o": [
-     "ASFALTADA",
-     "DE AGUA"
-    ],
-    "r": {
-     "correcta": "ASFALTADA"
-    },
-    "e": "PARA AUTOS Y CAMIONES.",
-    "n": "recordar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "short_answer",
-    "p": "¿POR DÓNDE VA EL TREN?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "VÍAS",
-      "vías",
-      "Vías",
-      "vias",
-      "vias",
-      "Vias",
-      "LAS VÍAS",
-      "las vías",
-      "Las vías",
-      "las vias",
-      "las vias",
-      "Las vias",
-      "POR LAS VÍAS",
-      "por las vías",
-      "Por las vías",
-      "por las vias",
-      "por las vias",
-      "Por las vias"
-     ]
-    },
-    "e": "POR LAS VÍAS.",
-    "n": "recordar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "true_false",
-    "p": "EL CAMPO Y LA CIUDAD ESTÁN UNIDOS POR CAMINOS.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "VERDADERO"
-    },
-    "e": "RUTAS, VÍAS Y RÍOS.",
-    "n": "recordar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "matching",
-    "p": "UNÍ CADA TRANSPORTE.",
-    "o": {
-     "izquierda": [
-      "CAMIÓN",
-      "BARCO"
-     ],
-     "derecha": [
-      "RUTA",
-      "MAR"
-     ]
-    },
-    "r": {
-     "pares": {
-      "CAMIÓN": "RUTA",
-      "BARCO": "MAR"
-     }
-    },
-    "e": "¿POR DÓNDE VA?",
-    "n": "analizar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "short_answer",
-    "p": "UN CAMPO TIENE MUCHÍSIMA SOJA PARA OTRO PAÍS. ¿QUÉ TRANSPORTE LLEVA MÁS?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "BARCO",
-      "barco",
-      "Barco",
-      "EL BARCO",
-      "el barco",
-      "El barco"
-     ]
-    },
-    "e": "EL BARCO.",
+    "e": "DE LA QUINTA A LA MESA.",
     "n": "aplicar"
    }
   ],
   [
-   2,
+   3,
    {
-    "t": "true_false",
-    "p": "TOMÁS DICE QUE EL CAMIÓN CRUZA EL MAR.",
+    "t": "fill_blank",
+    "p": "COMPLETÁ: LOS VERDULEROS COMPRAN EN EL MERCADO ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "CENTRAL"
+      ]
+     ]
+    },
+    "e": "AHÍ LLEGAN FRUTAS Y VERDURAS.",
+    "n": "recordar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "LOLA DICE QUE LA LECHUGA CRECE EN LA VERDULERÍA. ¿TIENE RAZÓN?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "NO, CRECE EN LA QUINTA",
+     "SÍ, EN LA VERDULERÍA",
+     "NO, EN EL CAMIÓN"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correcta": "NO, CRECE EN LA QUINTA"
     },
-    "e": "LO CRUZA EL BARCO.",
+    "e": "EN LA VERDULERÍA SE VENDE.",
     "n": "error"
    }
   ],
   [
-   3,
+   4,
    {
     "t": "multiple_choice",
-    "p": "UN VERDULERO NECESITA COMPRAR TOMATES MUY TEMPRANO. ¿ADÓNDE VA?",
+    "p": "RECORRIDO: CASA ➜ PLAZA ➜ KIOSCO ➜ ESCUELA. ¿QUÉ VA DESPUÉS DE LA PLAZA?",
     "o": [
-     "EN EL MERCADO",
-     "EN LA ESCUELA"
+     "EL KIOSCO",
+     "LA ESCUELA",
+     "LA CASA"
     ],
     "r": {
-     "correcta": "EN EL MERCADO"
+     "correcta": "EL KIOSCO"
     },
-    "e": "MUY TEMPRANO.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "short_answer",
-    "p": "¿CÓMO SE LLAMA EL CAMPO DONDE CRECEN VERDURAS?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "QUINTA",
-      "quinta",
-      "Quinta",
-      "LA QUINTA",
-      "la quinta",
-      "La quinta",
-      "HUERTA",
-      "huerta",
-      "Huerta",
-      "LA HUERTA",
-      "la huerta",
-      "La huerta"
-     ]
-    },
-    "e": "LA QUINTA.",
-    "n": "recordar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "¿POR QUÉ LA VERDURA VIAJA RÁPIDO?",
-    "o": [
-     "PARA ESTAR FRESCA",
-     "PARA JUGAR"
-    ],
-    "r": {
-     "correcta": "PARA ESTAR FRESCA"
-    },
-    "e": "SI NO, SE ECHA A PERDER.",
+    "e": "SEGUÍ LAS FLECHAS.",
     "n": "aplicar"
    }
   ],
@@ -1096,54 +1617,53 @@
    4,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ ES UN RECORRIDO?",
+    "p": "EN ESE RECORRIDO, ¿DÓNDE TERMINA?",
     "o": [
-     "UN CAMINO ENTRE DOS LUGARES",
-     "UN JUEGO DE MESA CHICO"
+     "EN LA ESCUELA",
+     "EN LA CASA",
+     "EN LA PLAZA"
     ],
     "r": {
-     "correcta": "UN CAMINO ENTRE DOS LUGARES"
+     "correcta": "EN LA ESCUELA"
     },
-    "e": "SE MARCA EN EL MAPA.",
+    "e": "ES EL ÚLTIMO LUGAR.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "¿QUÉ SON LAS REFERENCIAS DE UN MAPA?",
+    "o": [
+     "DIBUJITOS QUE SE EXPLICAN",
+     "LAS CALLES MÁS LARGAS",
+     "LOS COLORES DEL CIELO"
+    ],
+    "r": {
+     "correcta": "DIBUJITOS QUE SE EXPLICAN"
+    },
+    "e": "DICEN QUÉ ES CADA COSA.",
     "n": "recordar"
    }
   ],
   [
    4,
    {
-    "t": "ordering",
-    "p": "ORDENÁ EL RECORRIDO DE LOLA.",
+    "t": "multiple_choice",
+    "p": "LOLA DICE QUE UN MAPA NO NECESITA REFERENCIAS. ¿TIENE RAZÓN?",
     "o": [
-     "ESCUELA",
-     "CASA",
-     "PLAZA"
+     "NO, SIN ELLAS NO SE ENTIENDE",
+     "SÍ, NO HACEN FALTA",
+     "NO, NECESITA FOTOS"
     ],
     "r": {
-     "orden": [
-      "CASA",
-      "PLAZA",
-      "ESCUELA"
-     ]
+     "correcta": "NO, SIN ELLAS NO SE ENTIENDE"
     },
-    "e": "EMPIEZA EN LA CASA.",
-    "n": "analizar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "true_false",
-    "p": "LUCÍA DICE QUE UN MAPA NO NECESITA REFERENCIAS.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "FALSO"
-    },
-    "e": "LAS REFERENCIAS LO EXPLICAN.",
+    "e": "EXPLICAN CADA DIBUJO.",
     "n": "error"
    }
   ]
- ]
+ ],
+ "actualizar_preguntas": true
 }
