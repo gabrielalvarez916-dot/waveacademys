@@ -140,13 +140,15 @@
     }
    ],
    "carpeta": [
-    "Tarjeta: «Dos vecinos quieren usar la misma plaza a la misma hora: uno para un partido y otro para una feria». ¿Hay conflicto? ¿Por qué?",
-    "Tarjeta: «Los vecinos se juntan a plantar árboles y todos están de acuerdo». ¿Hay conflicto?",
-    "Lola dice que antes nadie vivía en estas tierras. ¿Tiene razón?"
+    "TARJETA: «DOS VECINOS QUIEREN USAR LA MISMA PLAZA A LA MISMA HORA: UNO PARA UN PARTIDO Y OTRO PARA UNA FERIA». ¿HAY CONFLICTO? ¿POR QUÉ?",
+    "TARJETA: «LOS VECINOS SE JUNTAN A PLANTAR ÁRBOLES Y TODOS ESTÁN DE ACUERDO». ¿HAY CONFLICTO?",
+    "CONTÁ UN CONFLICTO QUE HAYAS VISTO EN LA ESCUELA. ¿QUÉ QUERÍA CADA UNO?",
+    "LOLA DICE QUE ANTES NADIE VIVÍA EN ESTAS TIERRAS. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
-    "analizar",
     "aplicar",
+    "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -154,20 +156,17 @@
      "SÍ",
      "sí",
      "Sí",
+     "SI",
      "si",
-     "si",
-     "Si",
-     "SÍ, QUIEREN LO MISMO",
-     "sí, quieren lo mismo",
-     "Sí, quieren lo mismo",
-     "si, quieren lo mismo",
-     "si, quieren lo mismo",
-     "Si, quieren lo mismo"
+     "Si"
     ],
     [
      "NO",
      "no",
      "No"
+    ],
+    [
+     "MI RESPUESTA"
     ],
     [
      "NO",
@@ -179,9 +178,81 @@
     "incompleto": "TERRITORIO.",
     "solo": "Tu desacuerdo.",
     "carpeta": [
-     "SÍ.",
+     "SÍ. QUIEREN COSAS DISTINTAS EN EL MISMO LUGAR.",
      "NO.",
-     "No: vivían los pueblos originarios."
+     "POR EJEMPLO: DOS QUERÍAN LA MISMA HAMACA.",
+     "NO. VIVÍAN LOS PUEBLOS ORIGINARIOS."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "QUÉ ES UN CONFLICTO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "HAY UN CONFLICTO CUANDO DOS PERSONAS O DOS GRUPOS NO ESTÁN DE ACUERDO PORQUE QUIEREN COSAS DISTINTAS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "PASA EN LA ESCUELA.",
+         "PASA EN LA FAMILIA.",
+         "PASA ENTRE PUEBLOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "conflicto_que",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "conflicto_que_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "UN CONFLICTO POR LA TIERRA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "HACE MUCHO, LOS PUEBLOS ORIGINARIOS VIVÍAN AQUÍ; LOS ESPAÑOLES LLEGARON Y QUISIERON ESAS MISMAS TIERRAS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL TERRITORIO ES LA TIERRA PARA VIVIR.",
+         "HUBO LUCHAS.",
+         "MUCHOS PUEBLOS PERDIERON SU LUGAR."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "territorio_orig",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "territorio_orig_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "CONFLICTO",
+      "definicion": "ES CUANDO DOS PERSONAS O GRUPOS NO ESTÁN DE ACUERDO.",
+      "ejemplo": "DOS CHICOS QUIEREN LA MISMA PELOTA ⚽."
+     },
+     {
+      "concepto": "TERRITORIO",
+      "definicion": "ES LA TIERRA QUE UN GRUPO USA PARA VIVIR Y SEMBRAR.",
+      "ejemplo": "DONDE VIVÍAN LOS PUEBLOS ORIGINARIOS 🏕️."
+     },
+     {
+      "concepto": "PUEBLOS ORIGINARIOS",
+      "definicion": "SON LOS QUE VIVÍAN AQUÍ ANTES QUE LLEGARAN LOS ESPAÑOLES.",
+      "ejemplo": "CAZABAN Y SEMBRABAN 🏹."
+     }
     ]
    }
   },
@@ -317,13 +388,15 @@
     }
    ],
    "carpeta": [
-    "Pista: «Los trabajadores dejan de trabajar un día para reclamar un sueldo mejor». ¿Huelga o sindicato?",
-    "Pista: «Es la organización que reúne a los trabajadores y los representa». ¿Huelga o sindicato?",
-    "Lola dice que los trabajadores de antes tenían vacaciones. ¿Tiene razón?"
+    "PISTA: «LOS TRABAJADORES DEJAN DE TRABAJAR UN DÍA PARA RECLAMAR UN SUELDO MEJOR». ¿HUELGA O SINDICATO?",
+    "PISTA: «ES LA ORGANIZACIÓN QUE REÚNE A LOS TRABAJADORES Y LOS REPRESENTA». ¿HUELGA O SINDICATO?",
+    "DIBUJÁ UN CARTEL CON UN RECLAMO JUSTO DE LOS TRABAJADORES.",
+    "LOLA DICE QUE LOS TRABAJADORES DE ANTES TENÍAN VACACIONES. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -334,20 +407,23 @@
      "UNA HUELGA",
      "una huelga",
      "Una huelga",
-     "LA HUELGA",
-     "la huelga",
-     "La huelga"
+     "ES UNA HUELGA",
+     "es una huelga",
+     "Es una huelga"
     ],
     [
      "SINDICATO",
      "sindicato",
      "Sindicato",
-     "UN SINDICATO",
-     "un sindicato",
-     "Un sindicato",
      "EL SINDICATO",
      "el sindicato",
-     "El sindicato"
+     "El sindicato",
+     "UN SINDICATO",
+     "un sindicato",
+     "Un sindicato"
+    ],
+    [
+     "MI DIBUJO"
     ],
     [
      "NO",
@@ -361,7 +437,79 @@
     "carpeta": [
      "HUELGA.",
      "SINDICATO.",
-     "No: no tenían descanso."
+     "POR EJEMPLO: «QUEREMOS DESCANSO».",
+     "NO. NO TENÍAN DESCANSO NI VACACIONES."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LOS RECLAMOS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "HACE MUCHO, LOS TRABAJADORES TENÍAN JORNADAS LARGUÍSIMAS Y POCA PAGA, ASÍ QUE EMPEZARON A RECLAMAR."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "NO TENÍAN DESCANSO.",
+         "NO TENÍAN VACACIONES.",
+         "PEDÍAN ALGO JUSTO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "reclamo_trab",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "reclamo_trab_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "LA HUELGA Y EL SINDICATO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA RECLAMAR SE UNIERON EN SINDICATOS Y HACÍAN HUELGAS; ASÍ CONSIGUIERON LEYES QUE HOY LOS CUIDAN."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "HACÍAN CARTELES.",
+         "MARCHABAN POR LA CALLE.",
+         "JUNTOS SE ESCUCHA MÁS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "huelga_sind",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "huelga_sind_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "RECLAMO",
+      "definicion": "ES PEDIR ALGO JUSTO QUE NO SE ESTÁ CUMPLIENDO.",
+      "ejemplo": "PEDIR VACACIONES 🏖️."
+     },
+     {
+      "concepto": "HUELGA",
+      "definicion": "ES CUANDO TODOS DEJAN DE TRABAJAR JUNTOS PARA RECLAMAR.",
+      "ejemplo": "UN DÍA SIN TRABAJAR ✋."
+     },
+     {
+      "concepto": "SINDICATO",
+      "definicion": "ES LA ORGANIZACIÓN QUE REÚNE A LOS TRABAJADORES.",
+      "ejemplo": "LOS REPRESENTA AL RECLAMAR 🤝."
+     }
     ]
    }
   },
@@ -494,12 +642,14 @@
     }
    ],
    "carpeta": [
-    "Tarjeta: «En la fábrica, a las mujeres les pagan menos que a los hombres por el mismo trabajo». ¿Es justa o injusta?",
-    "Tarjeta: «Todos los que hacen el mismo trabajo cobran lo mismo». ¿Es justa o injusta?",
-    "Lola dice que ganar por ser fuerte da la razón. ¿Tiene razón?"
+    "TARJETA: «EN LA FÁBRICA, A LAS MUJERES LES PAGAN MENOS QUE A LOS HOMBRES POR EL MISMO TRABAJO». ¿ES JUSTA O INJUSTA?",
+    "TARJETA: «TODOS LOS QUE HACEN EL MISMO TRABAJO COBRAN LO MISMO». ¿ES JUSTA O INJUSTA?",
+    "ESCRIBÍ POR QUÉ NO ES JUSTO QUE GANE SIEMPRE EL MÁS FUERTE.",
+    "LOLA DICE QUE GANAR POR SER FUERTE DA LA RAZÓN. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
-    "analizar",
+    "aplicar",
+    "aplicar",
     "analizar",
     "error"
    ],
@@ -527,6 +677,9 @@
      "Justo"
     ],
     [
+     "MI RESPUESTA"
+    ],
+    [
      "NO",
      "no",
      "No"
@@ -538,7 +691,79 @@
     "carpeta": [
      "INJUSTA.",
      "JUSTA.",
-     "No: la fuerza no da la razón."
+     "PORQUE PUEDE NO TENER RAZÓN.",
+     "NO. SER FUERTE NO ES TENER RAZÓN."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "CÓMO SE RESOLVÍA ANTES",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "HACE MUCHO, LOS CONFLICTOS TERMINABAN CON PELEAS O GUERRAS, O CON LO QUE MANDABA UN REY."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "GANABA EL MÁS FUERTE.",
+         "AUNQUE NO TUVIERA RAZÓN.",
+         "NO PREGUNTABAN A NADIE."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "resolver_antes",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "resolver_antes_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "NO TODOS OPINABAN",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "ANTES, A LAS MUJERES, A LOS POBRES Y A LOS PUEBLOS ORIGINARIOS CASI NO SE LOS ESCUCHABA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "SUS IDEAS NO CONTABAN.",
+         "LAS SOLUCIONES ERAN INJUSTAS.",
+         "HOY TODOS OPINAMOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "no_opinaban",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "no_opinaban_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "INJUSTO",
+      "definicion": "ES CUANDO NO SE TRATA A TODOS POR IGUAL.",
+      "ejemplo": "GANAR SOLO POR SER EL MÁS FUERTE 💪."
+     },
+     {
+      "concepto": "OPINAR",
+      "definicion": "ES DECIR LO QUE PENSAMOS SOBRE ALGO.",
+      "ejemplo": "TODOS DAMOS NUESTRA IDEA 🗣️."
+     },
+     {
+      "concepto": "ANTES",
+      "definicion": "HACE MUCHO TIEMPO, LOS CONFLICTOS SE RESOLVÍAN PELEANDO.",
+      "ejemplo": "CON GUERRAS ⚔️."
+     }
     ]
    }
   },
@@ -669,12 +894,14 @@
     }
    ],
    "carpeta": [
-    "Pasos para hacer un reclamo: PIDO UNA SOLUCIÓN · DIGO LO QUE PASA · SALUDO. Después de saludar, ¿qué va primero?",
-    "Pasos para resolver un conflicto: DECIMOS LO QUE PASA → ESCUCHAMOS AL OTRO → HACEMOS UN ACUERDO. ¿Qué va al final?",
-    "Lola dice que la mejor forma de resolver es pelear. ¿Tiene razón?"
+    "PASOS PARA HACER UN RECLAMO: PIDO UNA SOLUCIÓN · DIGO LO QUE PASA · SALUDO. DESPUÉS DE SALUDAR, ¿QUÉ VA PRIMERO?",
+    "PASOS: DECIMOS LO QUE PASA ➜ ESCUCHAMOS AL OTRO ➜ HACEMOS UN ACUERDO. ¿QUÉ VA AL FINAL?",
+    "EN TU GRADO, VOTEN A QUÉ JUGAR EN EL RECREO. ANOTÁ LOS VOTOS Y QUÉ GANÓ.",
+    "LOLA DICE QUE LA MEJOR FORMA DE RESOLVER ES PELEAR. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
-    "analizar",
+    "aplicar",
+    "aplicar",
     "analizar",
     "error"
    ],
@@ -683,9 +910,9 @@
      "DIGO LO QUE PASA",
      "digo lo que pasa",
      "Digo lo que pasa",
-     "DECIR LO QUE PASA",
-     "decir lo que pasa",
-     "Decir lo que pasa"
+     "LO QUE PASA",
+     "lo que pasa",
+     "Lo que pasa"
     ],
     [
      "HACEMOS UN ACUERDO",
@@ -694,9 +921,12 @@
      "UN ACUERDO",
      "un acuerdo",
      "Un acuerdo",
-     "EL ACUERDO",
-     "el acuerdo",
-     "El acuerdo"
+     "ACUERDO",
+     "acuerdo",
+     "Acuerdo"
+    ],
+    [
+     "MI RESPUESTA"
     ],
     [
      "NO",
@@ -710,7 +940,79 @@
     "carpeta": [
      "DIGO LO QUE PASA.",
      "HACEMOS UN ACUERDO.",
-     "No: hablando y escuchando."
+     "POR EJEMPLO: MANCHA 12, RAYUELA 8. GANÓ LA MANCHA.",
+     "NO. SE RESUELVE HABLANDO."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "HABLAR Y ESCUCHAR",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "HOY LOS CONFLICTOS SE RESUELVEN CONVERSANDO: CADA UNO HABLA, ESCUCHA AL OTRO Y JUNTOS BUSCAN UN ACUERDO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "NO SE INTERRUMPE.",
+         "SE PIENSAN SOLUCIONES.",
+         "SIN PELEAR."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "resolver_hoy",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "resolver_hoy_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "VOTAR",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CUANDO SOMOS MUCHOS PODEMOS VOTAR, Y GANA LA IDEA QUE ELIGE LA MAYORÍA DE LAS PERSONAS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "CADA UNO DA SU VOTO.",
+         "SE CUENTAN LOS VOTOS.",
+         "LEYES Y JUECES AYUDAN TAMBIÉN."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "votar_idea",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "votar_idea_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "ACUERDO",
+      "definicion": "ES CUANDO TODOS ACEPTAN UNA SOLUCIÓN DESPUÉS DE HABLAR.",
+      "ejemplo": "UN RATO CADA UNO CON LA PELOTA 🤝."
+     },
+     {
+      "concepto": "ESCUCHAR",
+      "definicion": "ES PRESTAR ATENCIÓN AL OTRO SIN INTERRUMPIR.",
+      "ejemplo": "SOFI HABLA Y TOMI ESCUCHA 👂."
+     },
+     {
+      "concepto": "VOTAR",
+      "definicion": "ES ELEGIR UNA IDEA; GANA LA QUE TIENE MÁS VOTOS.",
+      "ejemplo": "FÚTBOL CON 7 VOTOS GANA ⚽."
+     }
     ]
    }
   }
@@ -718,30 +1020,78 @@
  "act": {
   "1": [
    {
-    "t": "multiple_choice",
-    "p": "ANA Y LUIS QUIEREN USAR LA MISMA HAMACA A LA VEZ. ¿QUÉ PASA?",
-    "o": [
-     "HAY UN CONFLICTO",
-     "NO PASA NADA"
-    ],
-    "r": {
-     "correcta": "HAY UN CONFLICTO"
+    "t": "classify",
+    "p": "[[esquema]] ¿HAY CONFLICTO?",
+    "o": {
+     "elementos": [
+      "⚽ DOS QUIEREN LA MISMA PELOTA",
+      "📺 DOS QUIEREN VER COSAS DISTINTAS EN LA TELE",
+      "🌳 TODOS PLANTAN ÁRBOLES JUNTOS",
+      "🎂 TODOS FESTEJAN UN CUMPLE"
+     ],
+     "categorias": [
+      "SÍ",
+      "NO"
+     ]
     },
-    "e": "QUIEREN LO MISMO.",
-    "n": "aplicar",
-    "neutro": {
-     "p": "ANA Y LUIS QUIEREN USAR LA MISMA HAMACA A LA VEZ. ¿QUÉ PASA?"
-    }
+    "r": {
+     "categorias": {
+      "⚽ DOS QUIEREN LA MISMA PELOTA": "SÍ",
+      "📺 DOS QUIEREN VER COSAS DISTINTAS EN LA TELE": "SÍ",
+      "🌳 TODOS PLANTAN ÁRBOLES JUNTOS": "NO",
+      "🎂 TODOS FESTEJAN UN CUMPLE": "NO"
+     }
+    },
+    "e": "HAY CONFLICTO SI NO ESTÁN DE ACUERDO.",
+    "n": "aplicar"
    },
    {
-    "t": "true_false",
-    "p": "SOFÍA DICE QUE ANTES NADIE VIVÍA EN ESTAS TIERRAS.",
+    "t": "ordering",
+    "p": "[[secuencia]] ORDENÁ LO QUE PASÓ CON LAS TIERRAS.",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "⛵ LLEGARON LOS ESPAÑOLES",
+     "⚔️ HUBO LUCHAS",
+     "🏕️ VIVÍAN LOS PUEBLOS ORIGINARIOS"
     ],
     "r": {
-     "correcta": "FALSO"
+     "orden": [
+      "🏕️ VIVÍAN LOS PUEBLOS ORIGINARIOS",
+      "⛵ LLEGARON LOS ESPAÑOLES",
+      "⚔️ HUBO LUCHAS"
+     ]
+    },
+    "e": "QUERÍAN LAS MISMAS TIERRAS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "LA TIERRA QUE UN GRUPO USA PARA VIVIR Y SEMBRAR ES SU ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "TERRITORIO"
+      ]
+     ]
+    },
+    "e": "LOS PUEBLOS ORIGINARIOS TENÍAN SU TERRITORIO.",
+    "n": "recordar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LOLA HABLÓ DEL PASADO. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "LOS PUEBLOS ORIGINARIOS SEMBRABAN",
+      "ANTES NADIE VIVÍA EN ESTAS TIERRAS",
+      "LOS ESPAÑOLES QUERÍAN LAS TIERRAS"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
     },
     "e": "VIVÍAN LOS PUEBLOS ORIGINARIOS.",
     "n": "error"
@@ -750,160 +1100,291 @@
   "2": [
    {
     "t": "matching",
-    "p": "UNÍ CADA PALABRA.",
+    "p": "[[memorama]] UNÍ CADA PALABRA CON LO QUE ES.",
     "o": {
      "izquierda": [
-      "HUELGA",
-      "SINDICATO",
-      "RECLAMO"
+      "✋ HUELGA",
+      "🤝 SINDICATO",
+      "📢 RECLAMO"
      ],
      "derecha": [
-      "DEJAR DE TRABAJAR",
-      "TRABAJADORES UNIDOS",
-      "PEDIR LO JUSTO"
+      "DEJAR DE TRABAJAR JUNTOS",
+      "REÚNE A LOS TRABAJADORES",
+      "PEDIR ALGO JUSTO"
      ]
     },
     "r": {
      "pares": {
-      "HUELGA": "DEJAR DE TRABAJAR",
-      "SINDICATO": "TRABAJADORES UNIDOS",
-      "RECLAMO": "PEDIR LO JUSTO"
+      "✋ HUELGA": "DEJAR DE TRABAJAR JUNTOS",
+      "🤝 SINDICATO": "REÚNE A LOS TRABAJADORES",
+      "📢 RECLAMO": "PEDIR ALGO JUSTO"
      }
     },
-    "e": "PENSÁ EN LOS TRABAJADORES.",
-    "n": "analizar"
+    "e": "ASÍ RECLAMABAN LOS TRABAJADORES.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "¿QUÉ PEDÍAN LOS TRABAJADORES? ELEGÍ TODOS.",
+    "o": [
+     "😌 DESCANSO",
+     "🏖️ VACACIONES",
+     "💰 MEJOR SUELDO",
+     "🍭 CARAMELOS"
+    ],
+    "r": {
+     "correctas": [
+      "😌 DESCANSO",
+      "🏖️ VACACIONES",
+      "💰 MEJOR SUELDO"
+     ]
+    },
+    "e": "ERAN RECLAMOS JUSTOS.",
+    "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "UNOS OBREROS TRABAJAN TODO EL DÍA SIN DESCANSO. ¿QUÉ PUEDEN HACER?",
+    "p": "[[comparar]] ¿POR QUÉ RECLAMABAN JUNTOS?",
     "o": [
-     "RECLAMAR JUNTOS",
-     "QUEDARSE CALLADOS"
+     "JUNTOS SE ESCUCHA MÁS",
+     "SOLOS SE ESCUCHA MÁS"
     ],
     "r": {
-     "correcta": "RECLAMAR JUNTOS"
+     "correcta": "JUNTOS SE ESCUCHA MÁS"
     },
-    "e": "ES SU DERECHO.",
-    "n": "aplicar"
+    "e": "POR ESO SE UNÍAN EN SINDICATOS.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LOLA HABLÓ DE LOS TRABAJADORES. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "TRABAJABAN MUCHAS HORAS",
+      "ANTES TENÍAN VACACIONES",
+      "HACÍAN HUELGAS PARA RECLAMAR"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "NO TENÍAN DESCANSO NI VACACIONES.",
+    "n": "error"
    }
   ],
   "3": [
    {
-    "t": "multiple_choice",
-    "p": "ANTES, DOS GRUPOS QUERÍAN UN RÍO Y SE PELEARON. ¿QUIÉN GANABA?",
-    "o": [
-     "EL MÁS FUERTE",
-     "EL QUE TENÍA RAZÓN"
-    ],
-    "r": {
-     "correcta": "EL MÁS FUERTE"
+    "t": "classify",
+    "p": "[[esquema]] ¿JUSTO O INJUSTO?",
+    "o": {
+     "elementos": [
+      "🟰 IGUAL SUELDO POR IGUAL TRABAJO",
+      "🗣️ TODOS OPINAN",
+      "💪 GANA EL MÁS FUERTE",
+      "🙉 NO ESCUCHAN A LAS MUJERES"
+     ],
+     "categorias": [
+      "JUSTO",
+      "INJUSTO"
+     ]
     },
-    "e": "NO SIEMPRE ERA JUSTO.",
+    "r": {
+     "categorias": {
+      "🟰 IGUAL SUELDO POR IGUAL TRABAJO": "JUSTO",
+      "🗣️ TODOS OPINAN": "JUSTO",
+      "💪 GANA EL MÁS FUERTE": "INJUSTO",
+      "🙉 NO ESCUCHAN A LAS MUJERES": "INJUSTO"
+     }
+    },
+    "e": "LO JUSTO ES PARA TODOS IGUAL.",
     "n": "analizar"
    },
    {
-    "t": "true_false",
-    "p": "MARCOS DICE QUE ANTES TODOS PODÍAN OPINAR.",
+    "t": "multi_select",
+    "p": "¿QUIÉNES CASI NO PODÍAN OPINAR ANTES? ELEGÍ TODOS.",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "👩 LAS MUJERES",
+     "🧑‍🌾 LOS POBRES",
+     "🏕️ LOS PUEBLOS ORIGINARIOS",
+     "👑 EL REY"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correctas": [
+      "👩 LAS MUJERES",
+      "🧑‍🌾 LOS POBRES",
+      "🏕️ LOS PUEBLOS ORIGINARIOS"
+     ]
     },
-    "e": "MUCHOS NO PODÍAN.",
+    "e": "EL REY SÍ DECIDÍA.",
+    "n": "recordar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿CÓMO SE RESOLVÍAN MUCHOS CONFLICTOS ANTES?",
+    "o": [
+     "CON PELEAS O GUERRAS",
+     "CON VOTACIONES"
+    ],
+    "r": {
+     "correcta": "CON PELEAS O GUERRAS"
+    },
+    "e": "NO SIEMPRE ERA JUSTO.",
+    "n": "recordar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LOLA HABLÓ DE LOS CONFLICTOS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "ANTES DECIDÍA EL REY",
+      "GANAR POR SER FUERTE DA LA RAZÓN",
+      "HOY TODOS OPINAMOS"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "SER FUERTE NO ES TENER RAZÓN.",
     "n": "error"
    }
   ],
   "4": [
    {
     "t": "ordering",
-    "p": "ORDENÁ: CÓMO RESOLVEMOS UN CONFLICTO.",
+    "p": "[[etapas]] ORDENÁ CÓMO RESOLVEMOS UN CONFLICTO.",
     "o": [
-     "HACEMOS UN ACUERDO",
-     "DIGO LO QUE PASA",
-     "ESCUCHO AL OTRO"
+     "🤝 HACEMOS UN ACUERDO",
+     "🗣️ DECIMOS LO QUE PASA",
+     "👂 ESCUCHAMOS AL OTRO"
     ],
     "r": {
      "orden": [
-      "DIGO LO QUE PASA",
-      "ESCUCHO AL OTRO",
-      "HACEMOS UN ACUERDO"
+      "🗣️ DECIMOS LO QUE PASA",
+      "👂 ESCUCHAMOS AL OTRO",
+      "🤝 HACEMOS UN ACUERDO"
      ]
     },
-    "e": "PRIMERO HABLO.",
-    "n": "analizar"
+    "e": "¡SIN PELEAR!",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "[[problema]] VOTARON: MANCHA 12, RAYUELA 8. ¿CUÁNTOS VOTOS TIENE LA QUE GANA?",
+    "o": {},
+    "r": {
+     "acepta": [
+      12
+     ]
+    },
+    "e": "GANA LA MANCHA CON 12.",
+    "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "EL GRADO NO SE PONE DE ACUERDO EN EL NOMBRE DEL EQUIPO. ¿QUÉ HACEN?",
+    "p": "[[comparar]] SI DOS CHICOS QUIEREN LA MISMA HAMACA, ¿QUÉ HACEMOS?",
     "o": [
-     "VOTAN",
-     "SE PELEAN"
+     "HABLAMOS Y NOS TURNAMOS",
+     "NOS PELEAMOS POR ELLA"
     ],
     "r": {
-     "correcta": "VOTAN"
+     "correcta": "HABLAMOS Y NOS TURNAMOS"
     },
-    "e": "GANA LA IDEA MÁS ELEGIDA.",
-    "n": "aplicar"
+    "e": "ASÍ HACEMOS UN ACUERDO.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "CUANDO TODOS ACEPTAN UNA SOLUCIÓN HAY UN ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "ACUERDO"
+      ]
+     ]
+    },
+    "e": "SE LOGRA HABLANDO.",
+    "n": "recordar"
    }
   ],
   "5": [
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. NO ESTAR DE ACUERDO ES UN…",
+    "p": "[[escape]] ¿CÓMO RESOLVEMOS LOS CONFLICTOS HOY?",
     "o": [
-     "CONFLICTO",
-     "JUEGO"
+     "HABLANDO Y ESCUCHANDO",
+     "PELEANDO",
+     "GANANDO POR FUERZA"
     ],
     "r": {
-     "correcta": "CONFLICTO"
+     "correcta": "HABLANDO Y ESCUCHANDO"
     },
-    "e": "QUIEREN COSAS DISTINTAS.",
-    "tiempo": 30,
+    "e": "Y HACEMOS UN ACUERDO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:0,4,v,6;1,7,v,5;2,0,v,7;3,0,h,9]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) DEJAR DE TRABAJAR JUNTOS ___ 2) ELEGIR UNA IDEA ___ 3) SOLUCIÓN QUE TODOS ACEPTAN ___ 4) NO ESTAR DE ACUERDO ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "HUELGA",
+       "huelga"
+      ],
+      [
+       "VOTAR",
+       "votar"
+      ],
+      [
+       "ACUERDO",
+       "acuerdo"
+      ],
+      [
+       "CONFLICTO",
+       "conflicto"
+      ]
+     ]
+    },
+    "e": "HUELGA, VOTAR, ACUERDO Y CONFLICTO.",
     "n": "recordar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. DEJAR DE TRABAJAR JUNTOS ES…",
-    "o": [
-     "HUELGA",
-     "VACACIONES"
-    ],
+    "t": "short_answer",
+    "p": "[[armar:VOTO:🗳️]] LO DAMOS PARA ELEGIR UNA IDEA. ES EL… ARMÁ LA PALABRA.",
+    "o": {},
     "r": {
-     "correcta": "HUELGA"
+     "acepta": [
+      "VOTO",
+      "voto",
+      "Voto",
+      "EL VOTO",
+      "el voto",
+      "El voto"
+     ]
     },
-    "e": "PARA RECLAMAR.",
-    "tiempo": 30,
-    "n": "recordar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ANTES, MUCHAS VECES GANABA…",
-    "o": [
-     "EL MÁS FUERTE",
-     "EL MÁS CHICO"
-    ],
-    "r": {
-     "correcta": "EL MÁS FUERTE"
-    },
-    "e": "NO ERA JUSTO.",
-    "tiempo": 30,
+    "e": "GANA LA IDEA CON MÁS VOTOS.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. HOY RESOLVEMOS…",
+    "p": "¿POR QUÉ ANTES MUCHAS SOLUCIONES ERAN INJUSTAS?",
     "o": [
-     "HABLANDO",
-     "PELEANDO"
+     "NO ESCUCHABAN A TODOS",
+     "HABÍA MUCHOS VOTOS",
+     "TODOS OPINABAN"
     ],
     "r": {
-     "correcta": "HABLANDO"
+     "correcta": "NO ESCUCHABAN A TODOS"
     },
-    "e": "Y ESCUCHANDO.",
-    "tiempo": 30,
-    "n": "aplicar"
+    "e": "HOY TODOS OPINAMOS.",
+    "n": "analizar"
    }
   ]
  },
@@ -914,45 +1395,52 @@
     "t": "multiple_choice",
     "p": "¿QUÉ ES UN CONFLICTO?",
     "o": [
-     "UN DESACUERDO",
-     "UNA FIESTA"
+     "CUANDO NO ESTÁN DE ACUERDO",
+     "CUANDO TODOS ESTÁN FELICES",
+     "CUANDO SE JUEGA EN EQUIPO"
     ],
     "r": {
-     "correcta": "UN DESACUERDO"
+     "correcta": "CUANDO NO ESTÁN DE ACUERDO"
     },
-    "e": "QUIEREN COSAS DISTINTAS.",
+    "e": "DOS PERSONAS O GRUPOS QUIEREN COSAS DISTINTAS.",
     "n": "recordar"
    }
   ],
   [
    1,
    {
-    "t": "multiple_choice",
-    "p": "LOS ESPAÑOLES QUERÍAN LAS TIERRAS DE LOS PUEBLOS ORIGINARIOS. ¿QUÉ HUBO?",
+    "t": "ordering",
+    "p": "ORDENÁ LO QUE PASÓ CON LAS TIERRAS.",
     "o": [
-     "UN CONFLICTO",
-     "UN ACUERDO DE TODOS"
+     "HUBO LUCHAS",
+     "VIVÍAN LOS PUEBLOS ORIGINARIOS",
+     "LLEGARON LOS ESPAÑOLES"
     ],
     "r": {
-     "correcta": "UN CONFLICTO"
+     "orden": [
+      "VIVÍAN LOS PUEBLOS ORIGINARIOS",
+      "LLEGARON LOS ESPAÑOLES",
+      "HUBO LUCHAS"
+     ]
     },
-    "e": "HUBO LUCHAS.",
-    "n": "analizar"
+    "e": "QUERÍAN LAS MISMAS TIERRAS.",
+    "n": "aplicar"
    }
   ],
   [
    1,
    {
-    "t": "true_false",
-    "p": "TOMÁS DICE QUE UN CONFLICTO SIEMPRE TERMINA EN PELEA.",
+    "t": "multiple_choice",
+    "p": "LOLA DICE QUE ANTES NADIE VIVÍA EN ESTAS TIERRAS. ¿TIENE RAZÓN?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "NO, VIVÍAN PUEBLOS ORIGINARIOS",
+     "SÍ, NO VIVÍA NADIE",
+     "NO, VIVÍAN LOS REYES"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correcta": "NO, VIVÍAN PUEBLOS ORIGINARIOS"
     },
-    "e": "SE PUEDE RESOLVER HABLANDO.",
+    "e": "CAZABAN Y SEMBRABAN.",
     "n": "error"
    }
   ],
@@ -960,179 +1448,180 @@
    2,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ ES UN SINDICATO?",
+    "p": "PISTA: «DEJAN DE TRABAJAR TODOS JUNTOS PARA RECLAMAR». ¿QUÉ ES?",
     "o": [
-     "TRABAJADORES UNIDOS",
-     "UNA FÁBRICA"
+     "UNA HUELGA",
+     "UN SINDICATO",
+     "UNAS VACACIONES"
     ],
     "r": {
-     "correcta": "TRABAJADORES UNIDOS"
+     "correcta": "UNA HUELGA"
     },
-    "e": "RECLAMAN JUNTOS.",
-    "n": "recordar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "short_answer",
-    "p": "LOS TRABAJADORES DEJAN DE TRABAJAR JUNTOS PARA RECLAMAR. ¿CÓMO SE LLAMA?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "HUELGA",
-      "huelga",
-      "Huelga",
-      "UNA HUELGA",
-      "una huelga",
-      "Una huelga",
-      "LA HUELGA",
-      "la huelga",
-      "La huelga",
-      "PARO",
-      "paro",
-      "Paro",
-      "UN PARO",
-      "un paro",
-      "Un paro"
-     ]
-    },
-    "e": "HUELGA.",
+    "e": "ES UNA FORMA DE RECLAMAR.",
     "n": "aplicar"
    }
   ],
   [
    2,
    {
-    "t": "true_false",
-    "p": "LUCÍA DICE QUE LOS TRABAJADORES DE ANTES TENÍAN VACACIONES.",
+    "t": "multi_select",
+    "p": "¿QUÉ PEDÍAN LOS TRABAJADORES DE ANTES?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "DESCANSO",
+     "VACACIONES",
+     "TRABAJAR MÁS HORAS",
+     "GANAR MENOS"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correctas": [
+      "DESCANSO",
+      "VACACIONES"
+     ]
     },
-    "e": "NO TENÍAN DESCANSO.",
+    "e": "ERAN RECLAMOS JUSTOS.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "LOLA DICE QUE LOS TRABAJADORES DE ANTES TENÍAN VACACIONES. ¿QUÉ LE DECÍS?",
+    "o": [
+     "QUE NO TENÍAN",
+     "QUE TIENE RAZÓN",
+     "QUE TENÍAN DOS"
+    ],
+    "r": {
+     "correcta": "QUE NO TENÍAN"
+    },
+    "e": "POR ESO RECLAMARON.",
     "n": "error"
    }
   ],
   [
    3,
    {
-    "t": "matching",
-    "p": "UNÍ: ¿ANTES O HOY?",
-    "o": {
-     "izquierda": [
-      "GANABA EL MÁS FUERTE",
-      "SE VOTA"
-     ],
-     "derecha": [
-      "ANTES",
-      "HOY"
+    "t": "multiple_choice",
+    "p": "TARJETA: «A LAS MUJERES LES PAGAN MENOS POR EL MISMO TRABAJO». ¿CÓMO ES?",
+    "o": [
+     "INJUSTO",
+     "JUSTO",
+     "DIVERTIDO"
+    ],
+    "r": {
+     "correcta": "INJUSTO"
+    },
+    "e": "IGUAL TRABAJO, IGUAL SUELDO.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ: ANTES, MUCHAS VECES GANABA EL MÁS ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "FUERTE"
+      ]
      ]
     },
-    "r": {
-     "pares": {
-      "GANABA EL MÁS FUERTE": "ANTES",
-      "SE VOTA": "HOY"
-     }
-    },
-    "e": "COMPARÁ.",
-    "n": "analizar"
+    "e": "AUNQUE NO TUVIERA RAZÓN.",
+    "n": "recordar"
    }
   ],
   [
    3,
    {
     "t": "multiple_choice",
-    "p": "ANTES DECIDÍA SOLO EL REY. ¿ESO ERA JUSTO PARA TODOS?",
+    "p": "LOLA DICE QUE GANAR POR SER FUERTE DA LA RAZÓN. ¿TIENE RAZÓN?",
     "o": [
-     "NO, NO ESCUCHABA A TODOS",
-     "SÍ, SIEMPRE"
+     "NO, NO DA LA RAZÓN",
+     "SÍ, LA DA",
+     "NO, LA DA EL REY"
     ],
     "r": {
-     "correcta": "NO, NO ESCUCHABA A TODOS"
+     "correcta": "NO, NO DA LA RAZÓN"
     },
-    "e": "MUCHOS NO OPINABAN.",
-    "n": "analizar",
-    "neutro": {
-     "p": "ANTES DECIDÍA SOLO UN JEFE. ¿ESO ERA JUSTO PARA TODOS?"
-    }
-   }
-  ],
-  [
-   3,
-   {
-    "t": "true_false",
-    "p": "ANTES LAS MUJERES CASI NO PODÍAN OPINAR.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "VERDADERO"
-    },
-    "e": "HOY SÍ OPINAN.",
-    "n": "recordar"
+    "e": "HAY QUE ESCUCHAR A TODOS.",
+    "n": "error"
    }
   ],
   [
    4,
    {
     "t": "ordering",
-    "p": "ORDENÁ: EL CONFLICTO DEL RECREO.",
+    "p": "ORDENÁ LOS PASOS PARA RESOLVER UN CONFLICTO.",
     "o": [
-     "ACUERDAN",
-     "CADA GRUPO EXPLICA",
-     "SE ESCUCHAN"
+     "HACEMOS UN ACUERDO",
+     "DECIMOS LO QUE PASA",
+     "ESCUCHAMOS AL OTRO"
     ],
     "r": {
      "orden": [
-      "CADA GRUPO EXPLICA",
-      "SE ESCUCHAN",
-      "ACUERDAN"
+      "DECIMOS LO QUE PASA",
+      "ESCUCHAMOS AL OTRO",
+      "HACEMOS UN ACUERDO"
      ]
     },
-    "e": "PRIMERO HABLAN.",
-    "n": "analizar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "short_answer",
-    "p": "CUANDO TODOS ACEPTAN UNA SOLUCIÓN DESPUÉS DE HABLAR, HAY UN…",
-    "o": {},
-    "r": {
-     "acepta": [
-      "ACUERDO",
-      "acuerdo",
-      "Acuerdo",
-      "UN ACUERDO",
-      "un acuerdo",
-      "Un acuerdo"
-     ]
-    },
-    "e": "UN ACUERDO.",
+    "e": "SIN PELEAR.",
     "n": "aplicar"
    }
   ],
   [
    4,
    {
-    "t": "true_false",
-    "p": "JUAN DICE QUE PELEAR ES LA MEJOR FORMA DE RESOLVER.",
+    "t": "multiple_choice",
+    "p": "VOTARON: FÚTBOL 7, BÁSQUET 4, VÓLEY 3. ¿QUÉ GANA?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "FÚTBOL",
+     "BÁSQUET",
+     "VÓLEY"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correcta": "FÚTBOL"
     },
-    "e": "HABLAR Y ESCUCHAR ES MEJOR.",
+    "e": "TIENE MÁS VOTOS.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "¿QUIÉNES AYUDAN CON LOS CONFLICTOS GRANDES?",
+    "o": [
+     "LEYES Y JUECES",
+     "LOS MÁS FUERTES",
+     "NADIE"
+    ],
+    "r": {
+     "correcta": "LEYES Y JUECES"
+    },
+    "e": "ASÍ NADIE GANA POR FUERZA.",
+    "n": "recordar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "LOLA DICE QUE LA MEJOR FORMA DE RESOLVER ES PELEAR. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, HABLANDO",
+     "SÍ, PELEANDO",
+     "NO, GRITANDO"
+    ],
+    "r": {
+     "correcta": "NO, HABLANDO"
+    },
+    "e": "Y HACIENDO UN ACUERDO.",
     "n": "error"
    }
   ]
- ]
+ ],
+ "actualizar_preguntas": true
 }

@@ -2872,6 +2872,92 @@
     cajas(el, api, function () { return { tit: '¿CAMBIÓ O SIGUE IGUAL?', cajas: ['🔄 CAMBIÓ', '🔁 SIGUE IGUAL'], items: mezclar(SGX.slice()).map(function (x, i) { return { v: 's' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
   } };
 
+  // ================= SOCIALES 2.º · misión 7: conflictos del pasado =================
+  var CONFQ = [['ESCUELA', '⚽', 'TOMI', 'JUGAR A LA PELOTA', 'SOFI', 'JUGAR CON LA MISMA PELOTA A OTRA COSA'], ['FAMILIA', '📺', 'JUAN', 'VER DIBUJITOS', 'SU HERMANA', 'VER UNA PELÍCULA EN LA MISMA TELE'], ['BARRIO', '🌳', 'UN VECINO', 'HACER UN PARTIDO EN LA PLAZA', 'OTRA VECINA', 'ARMAR UNA FERIA EN LA PLAZA A LA MISMA HORA']];
+  M.conflicto_que = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('c', 'Dónde', CONFQ.map(function (x, i) { return [i, x[0]]; }), 0), function (o) { var c = CONFQ[+(o.c || 0)] || CONFQ[0];
+      return [{ vis: '<div class="md-emo">' + c[1] + '</div><p class="md-big">EN ' + (c[0] === 'BARRIO' ? 'EL ' : 'LA ') + c[0] + '</p>', txt: 'MIREMOS QUÉ PASA EN ' + (c[0] === 'BARRIO' ? 'EL ' : 'LA ') + c[0] + '.' },
+        { vis: '<div class="md-emo">🙋 ' + c[1] + '</div>' + card(c[2] + ' QUIERE ' + c[3]), txt: c[2] + ' QUIERE <b>' + c[3] + '</b>.' },
+        { vis: '<div class="md-emo">🙋 ' + c[1] + ' 🙋</div>' + card(c[4] + ' QUIERE ' + c[5]), txt: c[4] + ' QUIERE <b>' + c[5] + '</b>.' },
+        { vis: '<div class="md-emo">😠 ' + c[1] + ' 😠</div>' + card('⚡ CONFLICTO: NO ESTÁN DE ACUERDO'), txt: 'NO ESTÁN DE ACUERDO: ESO ES UN <b>CONFLICTO</b>. HAY CONFLICTOS EN LA ESCUELA, EN LA FAMILIA Y ENTRE PUEBLOS.' }]; });
+  } };
+  var CQX = [['DOS VECINOS QUIEREN USAR LA PLAZA A LA MISMA HORA PARA COSAS DISTINTAS.', 1], ['LOS VECINOS PLANTAN ÁRBOLES Y TODOS ESTÁN DE ACUERDO.', 0], ['DOS HERMANOS QUIEREN EL MISMO JUGUETE AL MISMO TIEMPO.', 1], ['LA FAMILIA ELIGE JUNTA LA COMIDA Y A TODOS LES GUSTA.', 0], ['DOS GRUPOS QUIEREN USAR LA MISMA TIERRA PARA COSAS DISTINTAS.', 1]];
+  M.conflicto_que_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = CQX[N.rot(CQX.length, u)]; return { cons: 'TARJETA: «' + q[0] + '» ¿HAY CONFLICTO?', html: '<div class="md-emo">🤔</div>', ops: ['⚡ SÍ', '🤝 NO'], ok: q[1] ? '⚡ SÍ' : '🤝 NO', ayuda: 'HAY CONFLICTO CUANDO NO ESTÁN DE ACUERDO.', bien: q[1] ? '¡SÍ! NO ESTÁN DE ACUERDO.' : '¡BIEN! TODOS ESTÁN DE ACUERDO.' }; });
+  } };
+  var TERR = [['🏕️', 'PUEBLOS ORIGINARIOS', 'HACE MUCHO TIEMPO, AQUÍ VIVÍAN LOS <b>PUEBLOS ORIGINARIOS</b>'], ['🏹', 'CAZABAN', 'CAZABAN, SEMBRABAN Y TENÍAN SUS CASAS'], ['⛵', 'ESPAÑOLES', 'UN DÍA LLEGARON LOS <b>ESPAÑOLES</b>'], ['🗺️', 'MISMA TIERRA', 'Y QUISIERON <b>ESAS MISMAS TIERRAS</b>'], ['⚔️', 'LUCHAS', 'HUBO <b>LUCHAS</b> Y MUCHOS PUEBLOS PERDIERON SU LUGAR']];
+  M.territorio_orig = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🌾🏠🌳</div>' + card('TERRITORIO: LA TIERRA PARA VIVIR Y SEMBRAR'), txt: 'UN <b>TERRITORIO</b> ES LA TIERRA QUE UN GRUPO USA PARA VIVIR Y SEMBRAR.' }];
+      TERR.forEach(function (q, k) { P.push({ vis: lineaP(TERR, k), txt: (k + 1) + '. ' + q[2] + '.' }); });
+      P.push({ vis: lineaP(TERR, 4) + card('⚡ UN CONFLICTO POR LA TIERRA'), txt: 'DOS GRUPOS QUERÍAN LO MISMO: FUE UN <b>CONFLICTO POR LA TIERRA</b>.' }); return P; });
+  } };
+  M.territorio_orig_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, V = [[0, 2, 3, 4], [0, 1, 2, 4], [1, 2, 3, 4]];
+    ordenar(el, api, function () { var v = V[N.rot(V.length, u)]; return { cons: 'ORDENÁ LO QUE PASÓ CON LAS TIERRAS.', items: v.map(function (i) { return TERR[i][0] + ' ' + TERR[i][2].replace(/<\/?b>/g, ''); }), bien: '¡ASÍ FUE EL CONFLICTO POR LA TIERRA!' }; });
+  } };
+  var RECLT = [['⏰', 'MUCHAS HORAS', 'TRABAJABAN <b>MUCHAS HORAS</b>'], ['🪙', 'POCO DINERO', 'COBRABAN <b>POCO DINERO</b>'], ['😩', 'SIN DESCANSO', 'NO TENÍAN <b>DESCANSO</b>'], ['🚫', 'SIN VACACIONES', 'NO TENÍAN <b>VACACIONES</b>']];
+  M.reclamo_trab = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🏭👷</div>', txt: 'HACE MUCHO TIEMPO, MUCHOS TRABAJADORES LA PASABAN MAL EN SU TRABAJO.' }];
+      RECLT.forEach(function (q, k) { P.push({ vis: fila(RECLT.slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')), txt: q[2] + '.' }); });
+      P.push({ vis: '<div class="md-emo">📢✊</div>' + card('RECLAMO: PEDIR ALGO JUSTO QUE NO SE CUMPLE'), txt: 'POR ESO EMPEZARON A <b>RECLAMAR</b>: PEDIR ALGO QUE ES JUSTO Y NO SE ESTABA CUMPLIENDO.' }); return P; });
+  } };
+  var RTX = [['¿POR QUÉ RECLAMABAN LOS TRABAJADORES?', ['⏰ TRABAJABAN DEMASIADO', '🎉 TENÍAN MUCHAS FIESTAS'], 0], ['¿QUÉ PEDÍAN LOS TRABAJADORES?', ['😌 DESCANSO Y VACACIONES', '🍭 CARAMELOS GRATIS'], 0], ['¿CÓMO ERA EL SUELDO DE ANTES?', ['🪙 POCO DINERO', '💰 MUCHÍSIMO DINERO'], 0], ['¿QUÉ ES UN RECLAMO?', ['📢 PEDIR ALGO JUSTO', '😤 GRITARLE A ALGUIEN'], 0]];
+  M.reclamo_trab_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = RTX[N.rot(RTX.length, u)]; return { cons: q[0], html: '<div class="md-emo">👷</div>', ops: mezclar(q[1].slice()), ok: q[1][q[2]], ayuda: 'ANTES TRABAJABAN MUCHAS HORAS, POR POCO DINERO Y SIN DESCANSO.', bien: '¡SÍ! ' + q[1][q[2]].replace(/^\S+ /, '') + '.' }; });
+  } };
+  var HUES = [['🤝', 'SINDICATO', 'SE JUNTABAN EN UN <b>SINDICATO</b>: LA ORGANIZACIÓN QUE REÚNE A LOS TRABAJADORES Y LOS REPRESENTA'], ['🪧', 'CARTELES', 'HACÍAN <b>CARTELES</b> CON LO QUE PEDÍAN'], ['🚶‍♀️', 'MARCHA', '<b>MARCHABAN</b> POR LA CALLE'], ['✋', 'HUELGA', 'HACÍAN <b>HUELGA</b>: DEJABAN DE TRABAJAR TODOS JUNTOS PARA RECLAMAR'], ['📜', 'LEYES', 'ASÍ, DE A POCO, CONSIGUIERON <b>LEYES</b> QUE LOS CUIDAN']];
+  M.huelga_sind = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = HUES.map(function (q, k) { return { vis: lineaP(HUES, k), txt: q[2] + '.' }; });
+      P.push({ vis: lineaP(HUES, 4) + card('✊ JUNTOS SE ESCUCHA MÁS'), txt: 'RECLAMANDO <b>JUNTOS</b>, SE ESCUCHA MÁS.' }); return P; });
+  } };
+  var HSX = [['LOS TRABAJADORES DEJAN DE TRABAJAR UN DÍA PARA RECLAMAR UN SUELDO MEJOR.', '✋ HUELGA'], ['ES LA ORGANIZACIÓN QUE REÚNE A LOS TRABAJADORES Y LOS REPRESENTA.', '🤝 SINDICATO'], ['CAMINAN TODOS JUNTOS POR LA CALLE CON CARTELES.', '🚶‍♀️ MARCHA'], ['SON NORMAS QUE HOY CUIDAN A LOS TRABAJADORES.', '📜 LEYES']];
+  M.huelga_sind_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, OPS = HSX.map(function (x) { return x[1]; });
+    elegir(el, api, function () { var q = HSX[N.rot(HSX.length, u)]; return { cons: 'PISTA: «' + q[0] + '» ¿QUÉ ES?', html: '<div class="md-emo">🔎</div>', ops: mezclar([q[1]].concat(mezclar(OPS.filter(function (x) { return x !== q[1]; })).slice(0, 2))), ok: q[1], ayuda: 'HUELGA: DEJAR DE TRABAJAR. SINDICATO: LA ORGANIZACIÓN.', bien: '¡SÍ! ' + q[1].replace(/^\S+ /, '') + '.' }; });
+  } };
+  var RESA = [['⚔️', 'PELEAS Y GUERRAS', 'MUCHOS CONFLICTOS SE RESOLVÍAN CON <b>PELEAS O GUERRAS</b>'], ['💪', 'EL MÁS FUERTE', 'MUCHAS VECES GANABA <b>EL MÁS FUERTE</b>, AUNQUE NO TUVIERA RAZÓN'], ['👑', 'EL REY DECIDÍA', 'OTRAS VECES DECIDÍA <b>EL REY O UN JEFE</b>, SIN PREGUNTAR A NADIE']];
+  M.resolver_antes = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">⏳</div>', txt: '¿CÓMO SE RESOLVÍAN LOS CONFLICTOS HACE MUCHO TIEMPO?' }];
+      RESA.forEach(function (q, k) { P.push({ vis: fila(RESA.slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')), txt: q[2] + '.' }); });
+      P.push({ vis: fila(RESA.map(function (x) { return ficha(x[0], x[1]); }).join('')) + card('⚖️ NO SIEMPRE ERA JUSTO', 'mal'), txt: 'ESAS FORMAS <b>NO SIEMPRE ERAN JUSTAS</b>.' }); return P; });
+  } };
+  var RAX = [['DOS PUEBLOS QUERÍAN LA MISMA TIERRA. ¿CÓMO LO RESOLVÍAN MUCHAS VECES?', ['⚔️ CON UNA GUERRA', '🗳️ VOTANDO'], 0], ['GANABA EL MÁS FUERTE, AUNQUE NO TUVIERA RAZÓN. ¿ERA JUSTO?', ['❌ NO, NO ERA JUSTO', '✅ SÍ, ERA JUSTO'], 0], ['¿QUIÉN DECIDÍA MUCHAS VECES, SIN PREGUNTAR A NADIE?', ['👑 EL REY O UN JEFE', '🧒 LOS CHICOS'], 0]];
+  M.resolver_antes_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = RAX[N.rot(RAX.length, u)]; return { cons: q[0], html: '<div class="md-emo">⏳</div>', ops: mezclar(q[1].slice()), ok: q[1][q[2]], ayuda: 'ANTES GANABA EL MÁS FUERTE O DECIDÍA EL REY.', bien: '¡SÍ! ' + q[1][q[2]].replace(/^\S+ /, '') + '.' }; });
+  } };
+  var NOOP = [['👩', 'LAS MUJERES'], ['🧑‍🌾', 'LOS POBRES'], ['🏕️', 'LOS PUEBLOS ORIGINARIOS']];
+  M.no_opinaban = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🗣️❌</div>', txt: 'HACE MUCHO TIEMPO, NO TODOS PODÍAN <b>OPINAR</b>.' }];
+      NOOP.forEach(function (q, k) { P.push({ vis: fila(NOOP.slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')), txt: q[1] + ' CASI <b>NO PODÍAN OPINAR</b>.' }); });
+      P.push({ vis: fila(NOOP.map(function (x) { return ficha(x[0], x[1]); }).join('')) + card('🙉 SUS IDEAS NO SE ESCUCHABAN: SOLUCIONES INJUSTAS', 'mal'), txt: 'SUS IDEAS NO SE ESCUCHABAN. POR ESO MUCHAS SOLUCIONES ERAN <b>INJUSTAS</b>.' });
+      P.push({ vis: '<div class="md-emo">🙋‍♀️🙋🙋‍♂️</div>' + card('✅ HOY TODOS OPINAMOS'), txt: 'HOY <b>TODOS</b> PODEMOS OPINAR.' }); return P; });
+  } };
+  var NOX = [['💸 A LAS MUJERES LES PAGAN MENOS POR EL MISMO TRABAJO', 1], ['🙉 SOLO EL JEFE OPINA Y A LOS DEMÁS NO LOS ESCUCHAN', 1], ['💪 GANA EL MÁS FUERTE AUNQUE NO TENGA RAZÓN', 1], ['🟰 TODOS COBRAN LO MISMO POR EL MISMO TRABAJO', 0], ['🗣️ TODOS PUEDEN DAR SU OPINIÓN', 0], ['👂 SE ESCUCHA A TODOS ANTES DE DECIDIR', 0]];
+  M.no_opinaban_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { return { tit: '¿ES JUSTO O INJUSTO?', cajas: ['✅ JUSTO', '❌ INJUSTO'], items: mezclar(NOX.slice()).map(function (x, i) { return { v: 'j' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+  var RESH = [['🗣️', 'DECIMOS', 'CADA UNO <b>DICE LO QUE QUIERE</b> O LO QUE LE PASA'], ['👂', 'ESCUCHAMOS', '<b>ESCUCHAMOS AL OTRO</b>, SIN INTERRUMPIR'], ['💡', 'PROPONEMOS', '<b>PENSAMOS SOLUCIONES</b> ENTRE TODOS'], ['🤝', 'ACUERDO', 'HACEMOS UN <b>ACUERDO</b>: TODOS ACEPTAN LA SOLUCIÓN']];
+  M.resolver_hoy = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('c', 'Conflicto', CONFQ.map(function (x, i) { return [i, x[1] + ' ' + x[0]]; }), 0), function (o) { var c = CONFQ[+(o.c || 0)] || CONFQ[0], sol = ['UN RATO CADA UNO CON LA PELOTA', 'HOY DIBUJITOS Y MAÑANA PELÍCULA', 'EL PARTIDO A LA MAÑANA Y LA FERIA A LA TARDE'][+(o.c || 0)] || '';
+      var P = [{ vis: '<div class="md-emo">😠 ' + c[1] + ' 😠</div>', txt: 'HOY RESOLVEMOS LOS CONFLICTOS <b>HABLANDO</b>. ¿CÓMO?' }];
+      RESH.forEach(function (q, k) { P.push({ vis: lineaP(RESH, k), txt: (k + 1) + '. ' + q[2] + '.' }); });
+      P.push({ vis: '<div class="md-emo">😊 ' + c[1] + ' 😊</div>' + card('🤝 ACUERDO: ' + sol), txt: 'POR EJEMPLO: <b>' + sol + '</b>. ¡SIN PELEAR!' }); return P; });
+  } };
+  var RHX = [[0, 1, 3], [0, 1, 2, 3], [1, 2, 3], [0, 2, 3]];
+  M.resolver_hoy_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    ordenar(el, api, function () { var v = RHX[N.rot(RHX.length, u)]; return { cons: 'ORDENÁ LOS PASOS PARA RESOLVER UN CONFLICTO.', items: v.map(function (i) { return RESH[i][0] + ' ' + RESH[i][2].replace(/<\/?b>/g, ''); }), bien: '¡ASÍ SE RESUELVE SIN PELEAR!' }; });
+  } };
+  var VOTI = [['⚽ FÚTBOL', '🏀 BÁSQUET', '🏐 VÓLEY'], ['🍕 PIZZA', '🍔 HAMBURGUESAS', '🥟 EMPANADAS'], ['🌳 PLAZA', '🏊 PILETA', '📚 BIBLIOTECA']];
+  function votosD(I, V, hasta) { return '<div class="md-fila" style="align-items:flex-end;justify-content:center">' + I.map(function (t, i) { var on = hasta > i; return '<div style="text-align:center;margin:0 10px"><div style="font-size:17px;line-height:1.1;min-height:20px">' + (on ? new Array(V[i] + 1).join('✋') : '') + '</div><div style="font-size:28px;font-weight:900">' + (on ? V[i] : '?') + '</div><b>' + t + '</b></div>'; }).join('') + '</div>'; }
+  M.votar_idea = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('v', 'Votamos', VOTI.map(function (x, i) { return [i, x.map(function (y) { return y.split(' ')[1]; }).join(', ')]; }), 0), function (o) { var I = VOTI[+(o.v || 0)] || VOTI[0], V = [[7, 4, 3], [5, 3, 8], [4, 9, 2]][+(o.v || 0)] || [7, 4, 3], mx = Math.max.apply(null, V), g = I[V.indexOf(mx)];
+      var P = [{ vis: votosD(I, V, 0), txt: 'SI SOMOS MUCHOS Y NO NOS PONEMOS DE ACUERDO, PODEMOS <b>VOTAR</b>.' }];
+      I.forEach(function (t, k) { P.push({ vis: votosD(I, V, k + 1), txt: t + ': <b>' + V[k] + '</b> VOTOS.' }); });
+      P.push({ vis: votosD(I, V, 3) + card('🏆 GANA: ' + g), txt: 'GANA LA IDEA QUE ELIGEN <b>MÁS PERSONAS</b>: ' + g + ', CON ' + mx + ' VOTOS.' });
+      P.push({ vis: '<div class="md-emo">📜⚖️</div>' + card('PARA CONFLICTOS GRANDES: LEYES Y JUECES'), txt: 'PARA LOS CONFLICTOS GRANDES TAMBIÉN HAY <b>LEYES Y JUECES</b> QUE AYUDAN A RESOLVERLOS.' }); return P; });
+  } };
+  M.votar_idea_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var I = VOTI[N.rot(VOTI.length, u)], V = mezclar([R(2, 4), R(5, 7), R(8, 10)]), g = I[V.indexOf(Math.max.apply(null, V))]; return { cons: 'EN EL GRADO VOTARON. ¿QUÉ IDEA GANA?', html: votosD(I, V, 3), ops: mezclar(I.slice()), ok: g, ayuda: 'GANA LA QUE TIENE MÁS VOTOS: EL NÚMERO MÁS GRANDE.', bien: '¡SÍ! GANA ' + g.replace(/^\S+ /, '') + '.' }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);

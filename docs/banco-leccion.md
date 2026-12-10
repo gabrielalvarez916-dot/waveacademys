@@ -352,6 +352,10 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Sociales | `velas_sebo` / `velas_sebo_x` · `farolero` / `farolero_x` | Sin luz eléctrica: velas de sebo; el trabajo del farolero paso a paso. Práctica: antes / hoy; ordenar el trabajo. |
 | Sociales | `vendedores_col` / `vendedores_col_x` · `desiguales_col` / `desiguales_col_x` | Vendedores de la colonia (aguatero, lechero, mazamorrera, velero); no todos tenían los mismos derechos y hoy la ley dice que somos libres e iguales. Práctica: qué trabajo es; colonia u hoy. |
 | Sociales | `cambio_col` / `cambio_col_x` · `sigue_igual` / `sigue_igual_x` | Qué cambió (agua, luz, transporte) y qué sigue igual (comer en familia, rayuela, mancha, empanadas, mazamorra). Práctica: qué usamos hoy; cambió / sigue igual. |
+| Sociales | `conflicto_que` / `conflicto_que_x` · `territorio_orig` / `territorio_orig_x` | Qué es un conflicto (escuela, familia, barrio) y el conflicto por la tierra entre pueblos originarios y españoles. Práctica: ¿hay conflicto?; ordenar lo que pasó. |
+| Sociales | `reclamo_trab` / `reclamo_trab_x` · `huelga_sind` / `huelga_sind_x` | Por qué reclamaban los trabajadores; sindicato, carteles, marcha, huelga y leyes. Práctica: preguntas del reclamo; qué es cada cosa. |
+| Sociales | `resolver_antes` / `resolver_antes_x` · `no_opinaban` / `no_opinaban_x` | Cómo se resolvían antes los conflictos (guerra, el más fuerte, el rey) y quiénes no podían opinar. Práctica: preguntas de antes; justo / injusto. |
+| Sociales | `resolver_hoy` / `resolver_hoy_x` · `votar_idea` / `votar_idea_x` | Pasos para resolver un conflicto hablando, con un acuerdo de ejemplo; votar y contar votos, leyes y jueces. Práctica: ordenar los pasos; qué idea gana. |
 | Sociales | `tiempo` (agregado) | con `modo: dia` y `may: true`, todo en mayúscula |
 | Sociales | `plano` / `plano_x` | plano del barrio, puntos cardinales y recorridos |
 | Sociales | `campo_ciudad` / `campo_ciudad_x` | — |
