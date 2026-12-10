@@ -129,13 +129,15 @@
     }
    ],
    "carpeta": [
-    "Tarjeta: «LECHE recién ordeñada de la vaca». ¿Es materia prima o producto?",
-    "Tarjeta: «QUESO en su envase, listo para vender». ¿Es materia prima o producto?",
-    "Lola dice que la salsa sale sola de la planta. ¿Tiene razón?"
+    "TARJETA: «LECHE RECIÉN ORDEÑADA DE LA VACA». ¿ES MATERIA PRIMA O PRODUCTO?",
+    "TARJETA: «QUESO EN SU ENVASE, LISTO PARA VENDER». ¿ES MATERIA PRIMA O PRODUCTO?",
+    "DIBUJÁ UNA MATERIA PRIMA Y EL PRODUCTO QUE SE HACE CON ELLA.",
+    "LOLA DICE QUE LA SALSA SALE SOLA DE LA PLANTA. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -159,6 +161,9 @@
      "Un producto"
     ],
     [
+     "MI DIBUJO"
+    ],
+    [
      "NO",
      "no",
      "No"
@@ -170,7 +175,79 @@
     "carpeta": [
      "MATERIA PRIMA.",
      "PRODUCTO.",
-     "No: la hacen en una fábrica."
+     "POR EJEMPLO: NARANJA ➜ JUGO.",
+     "NO. LA HACEN LAS PERSONAS EN LA FÁBRICA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "MATERIA PRIMA Y PRODUCTO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA MATERIA PRIMA VIENE DE LA NATURALEZA; CUANDO LAS PERSONAS LA TRANSFORMAN, SE CONVIERTE EN UN PRODUCTO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL TOMATE ES MATERIA PRIMA.",
+         "LA SALSA ES UN PRODUCTO.",
+         "PRIMERO VA LA MATERIA PRIMA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "mp_producto",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "mp_producto_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "DEL TOMATE A LA SALSA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EN LA FÁBRICA DE SALSA, EL TOMATE PASA POR VARIOS PASOS HASTA QUEDAR ENVASADO EN UN FRASCO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LLEGAN LOS CAJONES.",
+         "SE LAVAN Y SE COCINAN.",
+         "SE ENVASAN Y SE VENDEN."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "salsa_fabrica",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "salsa_fabrica_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "MATERIA PRIMA",
+      "definicion": "ES LO QUE VIENE DE LA NATURALEZA PARA HACER COSAS.",
+      "ejemplo": "EL TOMATE 🍅 DE LA HUERTA."
+     },
+     {
+      "concepto": "PRODUCTO",
+      "definicion": "ES LO QUE LAS PERSONAS HACEN CON LA MATERIA PRIMA.",
+      "ejemplo": "LA SALSA 🥫 EN SU FRASCO."
+     },
+     {
+      "concepto": "TRANSFORMAR",
+      "definicion": "ES CAMBIAR LA MATERIA PRIMA HASTA HACER EL PRODUCTO.",
+      "ejemplo": "COCINAR LOS TOMATES 🍲."
+     }
     ]
    }
   },
@@ -297,13 +374,15 @@
     }
    ],
    "carpeta": [
-    "Lista: QUESO · YOGUR · MERMELADA · MANTECA. ¿Qué producto NO viene de la leche?",
-    "Nombrá uno que SÍ viene de la leche.",
-    "Lola dice que el helado viene del tomate. ¿Tiene razón?"
+    "LISTA: QUESO · YOGUR · MERMELADA · MANTECA. ¿QUÉ PRODUCTO NO VIENE DE LA LECHE?",
+    "NOMBRÁ UNO QUE SÍ VIENE DE LA LECHE.",
+    "MIRÁ EN TU HELADERA: ¿QUÉ PRODUCTOS DE LA LECHE HAY?",
+    "LOLA DICE QUE EL HELADO VIENE DEL TOMATE. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -322,12 +401,33 @@
      "LA MANTECA",
      "la manteca",
      "La manteca",
+     "QUESO",
+     "queso",
+     "Queso",
+     "EL QUESO",
+     "el queso",
+     "El queso",
+     "YOGUR",
+     "yogur",
+     "Yogur",
+     "EL YOGUR",
+     "el yogur",
+     "El yogur",
+     "HELADO",
+     "helado",
+     "Helado",
+     "EL HELADO",
+     "el helado",
+     "El helado",
      "DULCE DE LECHE",
      "dulce de leche",
      "Dulce de leche",
      "EL DULCE DE LECHE",
      "el dulce de leche",
      "El dulce de leche"
+    ],
+    [
+     "MI RESPUESTA"
     ],
     [
      "NO",
@@ -339,9 +439,81 @@
     "incompleto": "VACAS.",
     "solo": "Los productos de tu heladera.",
     "carpeta": [
-     "MERMELADA.",
-     "Manteca o dulce de leche.",
-     "No: viene de la leche."
+     "LA MERMELADA.",
+     "POR EJEMPLO: MANTECA.",
+     "POR EJEMPLO: QUESO Y YOGUR.",
+     "NO. VIENE DE LA LECHE."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "EL TAMBO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EL TAMBO ES EL LUGAR DEL CAMPO DONDE SE SACA LA LECHE DE LAS VACAS PARA MANDARLA A LA FÁBRICA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "ORDEÑAR ES SACAR LA LECHE.",
+         "SE GUARDA EN UN TANQUE FRÍO.",
+         "VIAJA EN CAMIÓN."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "tambo_leche",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "tambo_leche_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "PRODUCTOS DE LA LECHE",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CON UNA SOLA MATERIA PRIMA, LA LECHE, LAS FÁBRICAS HACEN MUCHOS PRODUCTOS DISTINTOS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "QUESO Y YOGUR.",
+         "HELADO Y MANTECA.",
+         "DULCE DE LECHE."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "prod_leche",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "prod_leche_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "TAMBO",
+      "definicion": "ES EL LUGAR DEL CAMPO DONDE ORDEÑAN LAS VACAS.",
+      "ejemplo": "LA VACA 🐄 DA LA LECHE."
+     },
+     {
+      "concepto": "ORDEÑAR",
+      "definicion": "ES SACAR LA LECHE DE LA VACA.",
+      "ejemplo": "LA LECHE VA A UN TANQUE FRÍO ❄️."
+     },
+     {
+      "concepto": "PRODUCTOS DE LA LECHE",
+      "definicion": "SON LAS COSAS QUE SE HACEN CON LA LECHE.",
+      "ejemplo": "QUESO 🧀, HELADO 🍦 Y YOGUR."
+     }
     ]
    }
   },
@@ -467,12 +639,14 @@
     }
    ],
    "carpeta": [
-    "Tarjetas: SE VENDE EN EL SUPER · SE OBTIENE EN EL CAMPO · SE ELABORA EN LA FÁBRICA. ¿Qué va primero?",
-    "Pasos: SE OBTIENE EN EL CAMPO → SE ELABORA EN LA FÁBRICA → SE VENDE EN EL NEGOCIO. ¿Qué va al final?",
-    "Lola dice que el pan se vende antes de hacerse. ¿Tiene razón?"
+    "TARJETAS: SE VENDE EN EL SUPER · SE OBTIENE EN EL CAMPO · SE ELABORA EN LA FÁBRICA. ¿QUÉ VA PRIMERO?",
+    "¿Y QUÉ VA AL FINAL?",
+    "DIBUJÁ LAS ETAPAS DEL PAN CON FLECHAS.",
+    "LOLA DICE QUE EL PAN SE VENDE ANTES DE HACERSE. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
-    "analizar",
+    "aplicar",
+    "aplicar",
     "analizar",
     "error"
    ],
@@ -489,15 +663,24 @@
      "Campo"
     ],
     [
-     "SE VENDE EN EL NEGOCIO",
-     "se vende en el negocio",
-     "Se vende en el negocio",
+     "SE VENDE EN EL SUPER",
+     "se vende en el super",
+     "Se vende en el super",
+     "EL SUPER",
+     "el super",
+     "El super",
+     "SUPER",
+     "super",
+     "Super",
+     "SE VENDE",
+     "se vende",
+     "Se vende",
      "EL NEGOCIO",
      "el negocio",
-     "El negocio",
-     "NEGOCIO",
-     "negocio",
-     "Negocio"
+     "El negocio"
+    ],
+    [
+     "MI DIBUJO"
     ],
     [
      "NO",
@@ -510,8 +693,80 @@
     "solo": "Tu dibujo de las etapas.",
     "carpeta": [
      "SE OBTIENE EN EL CAMPO.",
-     "SE VENDE EN EL NEGOCIO.",
-     "No: primero se hace."
+     "SE VENDE EN EL SUPER.",
+     "CAMPO ➜ MOLINO ➜ PANADERÍA.",
+     "NO. PRIMERO SE HACE Y DESPUÉS SE VENDE."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LAS ETAPAS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LAS ETAPAS SON LAS PARTES DE UNA PRODUCCIÓN: OBTENER EN EL CAMPO, ELABORAR EN LA FÁBRICA Y VENDER EN EL NEGOCIO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "PRIMERO, EL CAMPO.",
+         "DESPUÉS, LA FÁBRICA.",
+         "AL FINAL, EL NEGOCIO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "etapas_prod",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "etapas_prod_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "DEL TRIGO AL PAN",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA QUE TENGAMOS PAN, EL TRIGO PASA POR EL CAMPO, EL MOLINO Y LA PANADERÍA, Y LOS CAMIONES LO LLEVAN."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EN EL MOLINO SE HACE HARINA.",
+         "EN LA PANADERÍA SE HORNEA.",
+         "SI FALTA UNA ETAPA, NO HAY PAN."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "trigo_pan",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "trigo_pan_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "ETAPA",
+      "definicion": "ES CADA PARTE DEL CAMINO DE UN PRODUCTO.",
+      "ejemplo": "CAMPO 🌾, FÁBRICA 🏭 Y NEGOCIO 🏪."
+     },
+     {
+      "concepto": "MOLINO",
+      "definicion": "ES EL LUGAR DONDE EL TRIGO SE HACE HARINA.",
+      "ejemplo": "TRIGO 🌾 ➜ HARINA."
+     },
+     {
+      "concepto": "EN ORDEN",
+      "definicion": "LAS ETAPAS VAN UNA DESPUÉS DE LA OTRA, SIN SALTEAR.",
+      "ejemplo": "EL PAN 🍞 SE VENDE DESPUÉS DE HACERSE."
+     }
     ]
    }
   },
@@ -637,13 +892,15 @@
     }
    ],
    "carpeta": [
-    "Pista: «Maneja el camión que lleva la leche del campo a la fábrica 🚚». ¿Quién es?",
-    "Pista: «Siembra y cosecha en el campo 🌾». ¿Quién es?",
-    "Lola dice que un producto lo hace una sola persona. ¿Tiene razón?"
+    "PISTA: «MANEJA EL CAMIÓN QUE LLEVA LA LECHE DEL CAMPO A LA FÁBRICA 🚚». ¿QUIÉN ES?",
+    "PISTA: «SIEMBRA Y COSECHA EN EL CAMPO 🌾». ¿QUIÉN ES?",
+    "PREGUNTALE A UN ADULTO EN QUÉ TRABAJA Y SI USA ROPA ESPECIAL.",
+    "LOLA DICE QUE UN PRODUCTO LO HACE UNA SOLA PERSONA. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -662,7 +919,13 @@
      "Camionero",
      "EL CAMIONERO",
      "el camionero",
-     "El camionero"
+     "El camionero",
+     "CAMIONERA",
+     "camionera",
+     "Camionera",
+     "LA CAMIONERA",
+     "la camionera",
+     "La camionera"
     ],
     [
      "AGRICULTOR",
@@ -679,6 +942,9 @@
      "La agricultora"
     ],
     [
+     "MI RESPUESTA"
+    ],
+    [
      "NO",
      "no",
      "No"
@@ -688,9 +954,81 @@
     "incompleto": "CAMIÓN.",
     "solo": "Lo que te contaron.",
     "carpeta": [
-     "CHOFER.",
-     "AGRICULTOR.",
-     "No: trabajan muchas personas."
+     "EL CHOFER.",
+     "EL AGRICULTOR.",
+     "POR EJEMPLO: ES COCINERA Y USA GORRO.",
+     "NO. TRABAJAN MUCHAS PERSONAS."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "MUCHOS TRABAJOS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA HACER UN PRODUCTO TRABAJAN MUCHAS PERSONAS, Y CADA UNA SE OCUPA DE UNA PARTE DEL CAMINO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL AGRICULTOR SIEMBRA.",
+         "EL CHOFER MANEJA EL CAMIÓN.",
+         "LA OPERARIA USA LAS MÁQUINAS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "trabajos_prod",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "trabajos_prod_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "CUIDARSE AL TRABAJAR",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EN LAS FÁBRICAS DE ALIMENTOS, QUIENES TRABAJAN SE PONEN ROPA ESPECIAL PARA CUIDARSE Y CUIDAR LA COMIDA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "GORRO, BARBIJO Y GUANTES.",
+         "TRABAJAN CON HORARIOS.",
+         "DESCANSAN PARA COMER."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "cuidarse_trab",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "cuidarse_trab_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "TRABAJO",
+      "definicion": "ES LO QUE HACE CADA PERSONA EN UNA PARTE DEL CAMINO.",
+      "ejemplo": "EL CHOFER 🚚 LLEVA LA LECHE."
+     },
+     {
+      "concepto": "ROPA DE TRABAJO",
+      "definicion": "ES LO QUE SE PONEN PARA CUIDARSE Y CUIDAR LA COMIDA.",
+      "ejemplo": "GORRO 🧢, BARBIJO 😷 Y GUANTES 🧤."
+     },
+     {
+      "concepto": "DESCANSO",
+      "definicion": "LAS PERSONAS TRABAJAN CON HORARIOS Y PARAN PARA COMER.",
+      "ejemplo": "OTRA PERSONA SIGUE CON LA MÁQUINA ⏰."
+     }
     ]
    }
   }
@@ -698,206 +1036,415 @@
  "act": {
   "1": [
    {
-    "t": "multiple_choice",
-    "p": "EL TOMATE ES…",
-    "o": [
-     "MATERIA PRIMA",
-     "PRODUCTO"
-    ],
-    "r": {
-     "correcta": "MATERIA PRIMA"
+    "t": "classify",
+    "p": "[[esquema]] ¿MATERIA PRIMA O PRODUCTO?",
+    "o": {
+     "elementos": [
+      "🍅 TOMATE",
+      "🌳 MADERA",
+      "🥫 SALSA",
+      "🪑 SILLA"
+     ],
+     "categorias": [
+      "MATERIA PRIMA",
+      "PRODUCTO"
+     ]
     },
-    "e": "SALE DE LA NATURALEZA.",
+    "r": {
+     "categorias": {
+      "🍅 TOMATE": "MATERIA PRIMA",
+      "🌳 MADERA": "MATERIA PRIMA",
+      "🥫 SALSA": "PRODUCTO",
+      "🪑 SILLA": "PRODUCTO"
+     }
+    },
+    "e": "LA MATERIA PRIMA VIENE DE LA NATURALEZA.",
     "n": "aplicar"
    },
    {
-    "t": "ordering",
-    "p": "ORDENÁ: DEL TOMATE A LA SALSA.",
-    "o": [
-     "LOS COCINAN",
-     "COSECHAN LOS TOMATES",
-     "LOS ENVASAN"
-    ],
-    "r": {
-     "orden": [
-      "COSECHAN LOS TOMATES",
-      "LOS COCINAN",
-      "LOS ENVASAN"
-     ]
-    },
-    "e": "PRIMERO SE COSECHA.",
-    "n": "analizar"
-   }
-  ],
-  "2": [
-   {
     "t": "matching",
-    "p": "UNÍ CADA LUGAR CON LO QUE PASA.",
+    "p": "[[memorama]] UNÍ CADA MATERIA PRIMA CON SU PRODUCTO.",
     "o": {
      "izquierda": [
-      "TAMBO",
-      "CAMIÓN",
-      "FÁBRICA"
+      "🍊 NARANJA",
+      "🌾 TRIGO",
+      "🐑 LANA"
      ],
      "derecha": [
-      "ORDEÑAN",
-      "VIAJA LA LECHE",
-      "HACEN QUESO"
+      "JUGO",
+      "PAN",
+      "BUFANDA"
      ]
     },
     "r": {
      "pares": {
-      "TAMBO": "ORDEÑAN",
-      "CAMIÓN": "VIAJA LA LECHE",
-      "FÁBRICA": "HACEN QUESO"
+      "🍊 NARANJA": "JUGO",
+      "🌾 TRIGO": "PAN",
+      "🐑 LANA": "BUFANDA"
      }
     },
-    "e": "EL VIAJE DE LA LECHE.",
+    "e": "LAS PERSONAS LA TRANSFORMAN.",
+    "n": "aplicar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ LA FÁBRICA DE SALSA.",
+    "o": [
+     "🍲 SE COCINAN",
+     "🧺 LLEGAN LOS TOMATES",
+     "🚿 SE LAVAN",
+     "🫙 SE ENVASAN"
+    ],
+    "r": {
+     "orden": [
+      "🧺 LLEGAN LOS TOMATES",
+      "🚿 SE LAVAN",
+      "🍲 SE COCINAN",
+      "🫙 SE ENVASAN"
+     ]
+    },
+    "e": "PASO A PASO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LOLA HABLÓ DE LA SALSA. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EL TOMATE VIENE DE LA HUERTA",
+      "LA SALSA SALE SOLA DE LA PLANTA",
+      "LA SALSA SE ENVASA EN FRASCOS"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "LA HACEN LAS PERSONAS EN LA FÁBRICA.",
+    "n": "error"
+   }
+  ],
+  "2": [
+   {
+    "t": "ordering",
+    "p": "[[secuencia]] ORDENÁ EL VIAJE DE LA LECHE.",
+    "o": [
+     "🚚 CAMIÓN",
+     "🏭 FÁBRICA",
+     "🐄 TAMBO"
+    ],
+    "r": {
+     "orden": [
+      "🐄 TAMBO",
+      "🚚 CAMIÓN",
+      "🏭 FÁBRICA"
+     ]
+    },
+    "e": "DEL TAMBO A LA FÁBRICA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "¿CUÁLES VIENEN DE LA LECHE? ELEGÍ TODOS.",
+    "o": [
+     "🧀 QUESO",
+     "🍦 HELADO",
+     "🍓 MERMELADA",
+     "🥣 YOGUR",
+     "🍞 PAN"
+    ],
+    "r": {
+     "correctas": [
+      "🧀 QUESO",
+      "🍦 HELADO",
+      "🥣 YOGUR"
+     ]
+    },
+    "e": "LA MERMELADA Y EL PAN NO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] UNÍ CADA PRODUCTO CON CÓMO SE HACE.",
+    "o": {
+     "izquierda": [
+      "🧀 QUESO",
+      "🍦 HELADO",
+      "🍯 DULCE DE LECHE"
+     ],
+     "derecha": [
+      "SE CUAJA Y SE APRIETA",
+      "SE CONGELA CON AZÚCAR",
+      "SE COCINA CON AZÚCAR"
+     ]
+    },
+    "r": {
+     "pares": {
+      "🧀 QUESO": "SE CUAJA Y SE APRIETA",
+      "🍦 HELADO": "SE CONGELA CON AZÚCAR",
+      "🍯 DULCE DE LECHE": "SE COCINA CON AZÚCAR"
+     }
+    },
+    "e": "TODOS EMPIEZAN CON LECHE.",
     "n": "analizar"
    },
    {
-    "t": "true_false",
-    "p": "LA MERMELADA VIENE DE LA LECHE.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "FALSO"
+    "t": "tap_text",
+    "p": "[[error]] LOLA HABLÓ DE LA LECHE. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EN EL TAMBO ORDEÑAN LAS VACAS",
+      "EL HELADO VIENE DEL TOMATE",
+      "LA LECHE VIAJA BIEN FRÍA"
+     ],
+     "modo": "lineas"
     },
-    "e": "VIENE DE LA FRUTA.",
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "EL HELADO VIENE DE LA LECHE.",
     "n": "error"
    }
   ],
   "3": [
    {
     "t": "ordering",
-    "p": "ORDENÁ LAS ETAPAS.",
+    "p": "[[etapas]] ORDENÁ LAS ETAPAS.",
     "o": [
-     "NEGOCIO",
-     "CAMPO",
-     "FÁBRICA"
+     "🏪 SE VENDE EN EL NEGOCIO",
+     "🌾 SE OBTIENE EN EL CAMPO",
+     "🏭 SE ELABORA EN LA FÁBRICA"
     ],
     "r": {
      "orden": [
-      "CAMPO",
-      "FÁBRICA",
-      "NEGOCIO"
+      "🌾 SE OBTIENE EN EL CAMPO",
+      "🏭 SE ELABORA EN LA FÁBRICA",
+      "🏪 SE VENDE EN EL NEGOCIO"
      ]
     },
-    "e": "PRIMERO EL CAMPO.",
-    "n": "analizar"
+    "e": "SIEMPRE EN ESE ORDEN.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "UNÍ CADA LUGAR CON LO QUE PASA AHÍ.",
+    "o": {
+     "izquierda": [
+      "🌾 CAMPO",
+      "⚙️ MOLINO",
+      "🥖 PANADERÍA"
+     ],
+     "derecha": [
+      "CRECE EL TRIGO",
+      "SE HACE HARINA",
+      "SE HORNEA EL PAN"
+     ]
+    },
+    "r": {
+     "pares": {
+      "🌾 CAMPO": "CRECE EL TRIGO",
+      "⚙️ MOLINO": "SE HACE HARINA",
+      "🥖 PANADERÍA": "SE HORNEA EL PAN"
+     }
+    },
+    "e": "DEL TRIGO AL PAN.",
+    "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "¿DÓNDE SE HACE LA HARINA?",
+    "p": "[[comparar]] SI EL MOLINO NO TRABAJA, ¿QUÉ PASA?",
     "o": [
-     "EN EL MOLINO",
-     "EN EL NEGOCIO"
+     "NO HAY HARINA NI PAN",
+     "HAY MÁS PAN"
     ],
     "r": {
-     "correcta": "EN EL MOLINO"
+     "correcta": "NO HAY HARINA NI PAN"
     },
-    "e": "SE MUELE EL TRIGO.",
-    "n": "aplicar"
+    "e": "SI FALTA UNA ETAPA, EL PAN NO LLEGA.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "EN EL MOLINO, EL TRIGO SE HACE ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "HARINA"
+      ]
+     ]
+    },
+    "e": "CON LA HARINA SE HACE EL PAN.",
+    "n": "recordar"
    }
   ],
   "4": [
    {
     "t": "matching",
-    "p": "UNÍ CADA TRABAJO.",
+    "p": "[[memorama]] UNÍ CADA PERSONA CON SU TRABAJO.",
     "o": {
      "izquierda": [
-      "AGRICULTOR",
-      "CHOFER",
-      "VENDEDORA"
+      "🧑‍🌾 AGRICULTOR",
+      "🧑‍✈️ CHOFER",
+      "🧑‍💼 VENDEDOR"
      ],
      "derecha": [
-      "COSECHA",
-      "MANEJA",
-      "ATIENDE"
+      "SIEMBRA Y COSECHA",
+      "MANEJA EL CAMIÓN",
+      "VENDE EN EL NEGOCIO"
      ]
     },
     "r": {
      "pares": {
-      "AGRICULTOR": "COSECHA",
-      "CHOFER": "MANEJA",
-      "VENDEDORA": "ATIENDE"
+      "🧑‍🌾 AGRICULTOR": "SIEMBRA Y COSECHA",
+      "🧑‍✈️ CHOFER": "MANEJA EL CAMIÓN",
+      "🧑‍💼 VENDEDOR": "VENDE EN EL NEGOCIO"
      }
     },
     "e": "CADA UNO HACE UNA PARTE.",
-    "n": "analizar"
+    "n": "aplicar"
    },
    {
-    "t": "true_false",
-    "p": "EN LA FÁBRICA USAN GUANTES Y GORRO.",
+    "t": "classify",
+    "p": "[[esquema]] ¿SE CUIDA AL TRABAJAR?",
+    "o": {
+     "elementos": [
+      "🧤 USA GUANTES",
+      "🧢 SE PONE GORRO",
+      "✋ TOCA LA COMIDA CON LAS MANOS SUCIAS",
+      "😫 NO DESCANSA NUNCA"
+     ],
+     "categorias": [
+      "SE CUIDA",
+      "NO SE CUIDA"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🧤 USA GUANTES": "SE CUIDA",
+      "🧢 SE PONE GORRO": "SE CUIDA",
+      "✋ TOCA LA COMIDA CON LAS MANOS SUCIAS": "NO SE CUIDA",
+      "😫 NO DESCANSA NUNCA": "NO SE CUIDA"
+     }
+    },
+    "e": "ASÍ LOS ALIMENTOS QUEDAN LIMPIOS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "¿QUÉ SE PONEN EN LA FÁBRICA DE ALIMENTOS? ELEGÍ TODOS.",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "🧢 GORRO",
+     "😷 BARBIJO",
+     "🧤 GUANTES",
+     "🩱 MALLA"
     ],
     "r": {
-     "correcta": "VERDADERO"
+     "correctas": [
+      "🧢 GORRO",
+      "😷 BARBIJO",
+      "🧤 GUANTES"
+     ]
     },
-    "e": "PARA CUIDARSE.",
+    "e": "LA MALLA ES PARA LA PILETA.",
     "n": "recordar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LOLA HABLÓ DEL TRABAJO. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EL CHOFER LLEVA LA LECHE",
+      "UN PRODUCTO LO HACE UNA SOLA PERSONA",
+      "LAS OPERARIAS USAN GUANTES"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "TRABAJAN MUCHAS PERSONAS.",
+    "n": "error"
    }
   ],
   "5": [
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. LA SALSA ES…",
+    "p": "[[escape]] ¿CUÁL ES MATERIA PRIMA?",
     "o": [
-     "PRODUCTO",
-     "MATERIA PRIMA"
+     "EL TOMATE",
+     "LA SALSA",
+     "EL FRASCO"
     ],
     "r": {
-     "correcta": "PRODUCTO"
+     "correcta": "EL TOMATE"
     },
-    "e": "SE HACE EN LA FÁBRICA.",
-    "tiempo": 30,
+    "e": "VIENE DE LA NATURALEZA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:2,0,v,5;0,5,v,5;4,0,h,6;2,2,v,5]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) DONDE ORDEÑAN LAS VACAS ___ 2) PRODUCTO DE LA LECHE ___ 3) DONDE SE HACE LA HARINA ___ 4) PRODUCTO DEL TOMATE ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "TAMBO",
+       "tambo"
+      ],
+      [
+       "QUESO",
+       "queso"
+      ],
+      [
+       "MOLINO",
+       "molino"
+      ],
+      [
+       "SALSA",
+       "salsa"
+      ]
+     ]
+    },
+    "e": "TAMBO, QUESO, MOLINO Y SALSA.",
     "n": "recordar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. EL QUESO VIENE DE…",
-    "o": [
-     "LA LECHE",
-     "EL TOMATE"
-    ],
+    "t": "short_answer",
+    "p": "[[armar:PAN:🍞]] SE HACE CON HARINA EN LA PANADERÍA. ES EL… ARMÁ LA PALABRA.",
+    "o": {},
     "r": {
-     "correcta": "LA LECHE"
+     "acepta": [
+      "PAN",
+      "pan",
+      "Pan",
+      "EL PAN",
+      "el pan",
+      "El pan"
+     ]
     },
-    "e": "DEL TAMBO.",
-    "tiempo": 30,
-    "n": "recordar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. PRIMERA ETAPA…",
-    "o": [
-     "EL CAMPO",
-     "EL NEGOCIO"
-    ],
-    "r": {
-     "correcta": "EL CAMPO"
-    },
-    "e": "SE OBTIENE.",
-    "tiempo": 30,
+    "e": "DEL TRIGO AL PAN.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. MANEJA EL CAMIÓN…",
+    "p": "¿POR QUÉ USAN GORRO EN LA FÁBRICA?",
     "o": [
-     "EL CHOFER",
-     "LA VENDEDORA"
+     "PARA QUE NO CAIGA PELO",
+     "PARA TENER CALOR",
+     "PARA VERSE LINDOS"
     ],
     "r": {
-     "correcta": "EL CHOFER"
+     "correcta": "PARA QUE NO CAIGA PELO"
     },
-    "e": "LLEVA LOS PRODUCTOS.",
-    "tiempo": 30,
-    "n": "aplicar"
+    "e": "ASÍ LOS ALIMENTOS QUEDAN LIMPIOS.",
+    "n": "analizar"
    }
   ]
  },
@@ -908,11 +1455,12 @@
     "t": "multiple_choice",
     "p": "¿QUÉ ES LA MATERIA PRIMA?",
     "o": [
-     "LO QUE SALE DE LA NATURALEZA",
+     "LO QUE VIENE DE LA NATURALEZA",
+     "LO QUE SE VENDE EN UN FRASCO",
      "LO QUE SE HACE EN LA FÁBRICA"
     ],
     "r": {
-     "correcta": "LO QUE SALE DE LA NATURALEZA"
+     "correcta": "LO QUE VIENE DE LA NATURALEZA"
     },
     "e": "COMO EL TOMATE.",
     "n": "recordar"
@@ -921,45 +1469,40 @@
   [
    1,
    {
-    "t": "short_answer",
-    "p": "¿QUÉ PRODUCTO SE HACE CON TOMATE?",
-    "o": {},
+    "t": "ordering",
+    "p": "ORDENÁ LA FÁBRICA DE SALSA.",
+    "o": [
+     "SE COCINAN",
+     "LLEGAN LOS TOMATES",
+     "SE ENVASAN",
+     "SE LAVAN"
+    ],
     "r": {
-     "acepta": [
-      "SALSA",
-      "salsa",
-      "Salsa",
-      "LA SALSA",
-      "la salsa",
-      "La salsa",
-      "PURÉ DE TOMATE",
-      "puré de tomate",
-      "Puré de tomate",
-      "KÉTCHUP",
-      "kétchup",
-      "Kétchup",
-      "ketchup",
-      "ketchup",
-      "Ketchup"
+     "orden": [
+      "LLEGAN LOS TOMATES",
+      "SE LAVAN",
+      "SE COCINAN",
+      "SE ENVASAN"
      ]
     },
-    "e": "LA SALSA.",
+    "e": "PASO A PASO.",
     "n": "aplicar"
    }
   ],
   [
    1,
    {
-    "t": "true_false",
-    "p": "LA SALSA SALE SOLA DE LA PLANTA.",
+    "t": "multiple_choice",
+    "p": "LOLA DICE QUE LA SALSA SALE SOLA DE LA PLANTA. ¿TIENE RAZÓN?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "NO, LA HACEN LAS PERSONAS",
+     "SÍ, SALE SOLA",
+     "NO, SALE DEL ÁRBOL"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correcta": "NO, LA HACEN LAS PERSONAS"
     },
-    "e": "LA HACEN EN UNA FÁBRICA.",
+    "e": "EN LA FÁBRICA.",
     "n": "error"
    }
   ],
@@ -967,203 +1510,191 @@
    2,
    {
     "t": "multiple_choice",
-    "p": "¿DÓNDE SE ORDEÑAN LAS VACAS?",
+    "p": "¿DÓNDE ORDEÑAN LAS VACAS?",
     "o": [
      "EN EL TAMBO",
-     "EN EL NEGOCIO"
+     "EN EL MOLINO",
+     "EN LA PANADERÍA"
     ],
     "r": {
      "correcta": "EN EL TAMBO"
     },
-    "e": "EN EL CAMPO.",
+    "e": "ES UN LUGAR DEL CAMPO.",
     "n": "recordar"
    }
   ],
   [
    2,
    {
-    "t": "short_answer",
-    "p": "NOMBRÁ UN PRODUCTO DE LA LECHE.",
-    "o": {},
+    "t": "multi_select",
+    "p": "¿CUÁLES VIENEN DE LA LECHE?",
+    "o": [
+     "QUESO",
+     "YOGUR",
+     "MERMELADA",
+     "JUGO"
+    ],
     "r": {
-     "acepta": [
+     "correctas": [
       "QUESO",
-      "queso",
-      "Queso",
-      "YOGUR",
-      "yogur",
-      "Yogur",
-      "HELADO",
-      "helado",
-      "Helado",
-      "MANTECA",
-      "manteca",
-      "Manteca",
-      "DULCE DE LECHE",
-      "dulce de leche",
-      "Dulce de leche",
-      "EL QUESO",
-      "el queso",
-      "El queso",
-      "EL YOGUR",
-      "el yogur",
-      "El yogur",
-      "EL HELADO",
-      "el helado",
-      "El helado",
-      "LA MANTECA",
-      "la manteca",
-      "La manteca"
+      "YOGUR"
      ]
     },
-    "e": "POR EJEMPLO: QUESO.",
+    "e": "LA MERMELADA Y EL JUGO NO.",
     "n": "aplicar"
    }
   ],
   [
    2,
    {
-    "t": "true_false",
-    "p": "CON LA LECHE SE HACEN MUCHOS PRODUCTOS.",
+    "t": "multiple_choice",
+    "p": "LOLA DICE QUE EL HELADO VIENE DEL TOMATE. ¿QUÉ LE DECÍS?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "QUE VIENE DE LA LECHE",
+     "QUE TIENE RAZÓN",
+     "QUE VIENE DEL TRIGO"
     ],
     "r": {
-     "correcta": "VERDADERO"
+     "correcta": "QUE VIENE DE LA LECHE"
     },
-    "e": "QUESO, YOGUR, HELADO.",
-    "n": "recordar"
+    "e": "SE MEZCLA CON AZÚCAR Y SE CONGELA.",
+    "n": "error"
    }
   ],
   [
    3,
    {
     "t": "ordering",
-    "p": "ORDENÁ: DEL TRIGO AL PAN.",
+    "p": "ORDENÁ LAS ETAPAS.",
     "o": [
-     "PANADERÍA",
-     "CAMPO",
-     "MOLINO"
+     "SE VENDE EN EL NEGOCIO",
+     "SE OBTIENE EN EL CAMPO",
+     "SE ELABORA EN LA FÁBRICA"
     ],
     "r": {
      "orden": [
-      "CAMPO",
-      "MOLINO",
-      "PANADERÍA"
+      "SE OBTIENE EN EL CAMPO",
+      "SE ELABORA EN LA FÁBRICA",
+      "SE VENDE EN EL NEGOCIO"
      ]
     },
-    "e": "TRIGO, HARINA, PAN.",
-    "n": "analizar"
+    "e": "SIEMPRE EN ORDEN.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ: EN EL MOLINO SE HACE LA ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "HARINA"
+      ]
+     ]
+    },
+    "e": "CON ELLA SE HACE EL PAN.",
+    "n": "recordar"
    }
   ],
   [
    3,
    {
     "t": "multiple_choice",
-    "p": "EN LA FÁBRICA, LA MATERIA PRIMA SE…",
+    "p": "LOLA DICE QUE EL PAN SE VENDE ANTES DE HACERSE. ¿TIENE RAZÓN?",
     "o": [
-     "TRANSFORMA",
-     "COSECHA"
+     "NO, PRIMERO SE HACE",
+     "SÍ, SE VENDE ANTES",
+     "NO, NUNCA SE VENDE"
     ],
     "r": {
-     "correcta": "TRANSFORMA"
+     "correcta": "NO, PRIMERO SE HACE"
     },
-    "e": "CAMBIA EN PRODUCTO.",
-    "n": "aplicar"
+    "e": "LAS ETAPAS VAN EN ORDEN.",
+    "n": "error"
    }
   ],
   [
-   3,
+   4,
    {
-    "t": "true_false",
-    "p": "EL PAN SE VENDE ANTES DE HACERSE.",
+    "t": "multiple_choice",
+    "p": "PISTA: «MANEJA EL CAMIÓN DE LA LECHE». ¿QUIÉN ES?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "EL CHOFER",
+     "EL AGRICULTOR",
+     "EL VENDEDOR"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correcta": "EL CHOFER"
     },
-    "e": "PRIMERO SE HACE.",
-    "n": "error"
+    "e": "LLEVA LA LECHE A LA FÁBRICA.",
+    "n": "aplicar"
    }
   ],
   [
    4,
    {
     "t": "matching",
-    "p": "UNÍ CADA LUGAR CON QUIÉN TRABAJA.",
+    "p": "UNÍ CADA COSA CON PARA QUÉ SIRVE.",
     "o": {
      "izquierda": [
-      "CAMPO",
-      "FÁBRICA"
+      "GORRO",
+      "GUANTES",
+      "BARBIJO"
      ],
      "derecha": [
-      "AGRICULTOR",
-      "OPERARIA"
+      "QUE NO CAIGA PELO",
+      "NO TOCAR LA COMIDA",
+      "CUBRIR LA BOCA"
      ]
     },
     "r": {
      "pares": {
-      "CAMPO": "AGRICULTOR",
-      "FÁBRICA": "OPERARIA"
+      "GORRO": "QUE NO CAIGA PELO",
+      "GUANTES": "NO TOCAR LA COMIDA",
+      "BARBIJO": "CUBRIR LA BOCA"
      }
     },
-    "e": "CADA UNO EN SU LUGAR.",
-    "n": "analizar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "short_answer",
-    "p": "¿QUÉ SE PONEN EN LA FÁBRICA PARA CUIDARSE?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "GUANTES",
-      "guantes",
-      "Guantes",
-      "GORRO",
-      "gorro",
-      "Gorro",
-      "BARBIJO",
-      "barbijo",
-      "Barbijo",
-      "GUANTES Y GORRO",
-      "guantes y gorro",
-      "Guantes y gorro",
-      "LOS GUANTES",
-      "los guantes",
-      "Los guantes",
-      "EL GORRO",
-      "el gorro",
-      "El gorro",
-      "EL BARBIJO",
-      "el barbijo",
-      "El barbijo"
-     ]
-    },
-    "e": "GUANTES, GORRO Y BARBIJO.",
+    "e": "ASÍ SE CUIDAN.",
     "n": "aplicar"
    }
   ],
   [
    4,
    {
-    "t": "true_false",
-    "p": "UN PRODUCTO LO HACE UNA SOLA PERSONA.",
+    "t": "multiple_choice",
+    "p": "¿POR QUÉ LAS PERSONAS DESCANSAN EN EL TRABAJO?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "PARA COMER Y CUIDARSE",
+     "PORQUE NO LES GUSTA",
+     "PORQUE SE ROMPE TODO"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correcta": "PARA COMER Y CUIDARSE"
     },
-    "e": "TRABAJAN MUCHAS PERSONAS.",
+    "e": "TRABAJAN CON HORARIOS.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "LOLA DICE QUE UN PRODUCTO LO HACE UNA SOLA PERSONA. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, TRABAJAN MUCHAS",
+     "SÍ, UNA SOLA",
+     "NO, LO HACE UNA VACA"
+    ],
+    "r": {
+     "correcta": "NO, TRABAJAN MUCHAS"
+    },
+    "e": "CADA UNA HACE UNA PARTE.",
     "n": "error"
    }
   ]
- ]
+ ],
+ "actualizar_preguntas": true
 }

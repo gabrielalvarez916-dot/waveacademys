@@ -328,6 +328,11 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Naturales | `aguas` / `aguas_x` · `dulce_salada` / `dulce_salada_x` | Río, lago, laguna y mar (corre, quieta, olas) y agua dulce o salada. Práctica: por la pista, qué es; ¿dulce o salada? |
 | Naturales | `ciclo_agua` / `ciclo_agua_x` | El ciclo del agua en un círculo con flechas: sol, vapor, nubes, lluvia, río y mar. Práctica: ordenar el viaje del agua. |
 | Naturales | `pluviometro` / `pluviometro_x` · `tabla_lluvia` / `tabla_lluvia_x` | Pluviómetro con regla (leer los cm) y tabla de lluvia de la semana con barras. Práctica: cuántos cm; qué día llovió más o no llovió. |
+| Sociales | `mp_producto` / `mp_producto_x` | Materia prima de la naturaleza que se transforma en producto (tomate, leche, trigo, madera, lana, naranja). Práctica: ¿materia prima o producto? |
+| Sociales | `salsa_fabrica` / `salsa_fabrica_x` | Los pasos de la fábrica de salsa. Práctica: ordenar los pasos. |
+| Sociales | `tambo_leche` / `tambo_leche_x` · `prod_leche` / `prod_leche_x` | El viaje de la leche (tambo, tanque frío, camión, fábrica) y los productos de la leche. Práctica: preguntas del tambo; ¿viene de la leche? |
+| Sociales | `etapas_prod` / `etapas_prod_x` · `trigo_pan` / `trigo_pan_x` | Etapas campo, fábrica y negocio; del trigo al pan. Práctica: ordenar las etapas; dónde pasa cada cosa. |
+| Sociales | `trabajos_prod` / `trabajos_prod_x` · `cuidarse_trab` / `cuidarse_trab_x` | Quiénes trabajan para hacer un producto y la ropa de trabajo. Práctica: ¿quién es?; ¿se cuida? |
 | Sociales | `tiempo` (agregado) | con `modo: dia` y `may: true`, todo en mayúscula |
 | Sociales | `plano` / `plano_x` | plano del barrio, puntos cardinales y recorridos |
 | Sociales | `campo_ciudad` / `campo_ciudad_x` | — |

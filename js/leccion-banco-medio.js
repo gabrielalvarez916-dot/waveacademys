@@ -2360,6 +2360,89 @@
       return { cons: q === 'MAS' ? '¿QUÉ DÍA LLOVIÓ MÁS?' : q === 'CERO' ? '¿QUÉ DÍA NO LLOVIÓ?' : '¿QUÉ DÍA LLOVIÓ MENOS, SIN CONTAR EL QUE NO LLOVIÓ?', html: tablaLl(v, 5), ops: DIASLL, ok: DIASLL[idx], ayuda: 'MIRÁ LA ALTURA DE LAS BARRAS Y LOS NÚMEROS.', bien: '¡SÍ! EL ' + DIASLL[idx] + ' (' + v[idx] + ' CM).' }; });
   } };
 
+  // ================= SOCIALES 2.º · misión 1: de la materia prima al producto =================
+  function lineaP(L, k) { return '<div class="md-ciclo linea">' + L.map(function (x, j) { return '<span class="' + (j <= k ? 'on' : '') + '"><i>' + (j <= k ? x[0] : '?') + '</i><b>' + (j <= k ? x[1] : '') + '</b></span>'; }).join('<em>➜</em>') + '</div>'; }
+  var MPP = [['🍅', 'TOMATE', '🥫', 'SALSA'], ['🥛', 'LECHE', '🧀', 'QUESO'], ['🌾', 'TRIGO', '🍞', 'PAN'], ['🌳', 'MADERA', '🪑', 'SILLA'], ['🐑', 'LANA', '🧣', 'BUFANDA'], ['🍊', 'NARANJA', '🧃', 'JUGO']];
+  M.mp_producto = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('m', 'Materia prima', MPP.map(function (x, i) { return [i, x[1]]; }), 0), function (o) { var m = MPP[+(o.m || 0)] || MPP[0];
+      return [{ vis: '<div class="md-emo">' + m[0] + '</div>' + card('🌱 ' + m[1] + ': SALE DE LA NATURALEZA'), txt: 'EL <b>' + m[1] + '</b> SALE DE LA NATURALEZA. ES <b>MATERIA PRIMA</b>.'.replace('EL <b>LECHE', 'LA <b>LECHE').replace('EL <b>MADERA', 'LA <b>MADERA').replace('EL <b>LANA', 'LA <b>LANA').replace('EL <b>NARANJA', 'LA <b>NARANJA') },
+        { vis: '<div class="md-emo">' + m[0] + ' ➜ 🏭</div>', txt: 'LAS PERSONAS LA <b>TRANSFORMAN</b>: LA LLEVAN A UN TALLER O UNA FÁBRICA.' },
+        { vis: '<div class="md-emo">' + m[0] + ' ➜ 🏭 ➜ ' + m[2] + '</div>' + card(m[2] + ' ' + m[3] + ': PRODUCTO'), txt: 'ASÍ SE HACE EL <b>PRODUCTO</b>: ' + m[3] + '.' },
+        { vis: '<div class="md-emo">' + m[0] + ' ➜ ' + m[2] + '</div>' + card('MATERIA PRIMA ➜ PRODUCTO'), txt: 'PRIMERO ESTÁ LA MATERIA PRIMA Y DESPUÉS, EL PRODUCTO.' }]; });
+  } };
+  M.mp_producto_x = { tipo: 'ejercicio', render: function (el, p, api) { var L = [], u = {}; MPP.forEach(function (m) { L.push([m[0], m[1], 0]); L.push([m[2], m[3], 1]); });
+    elegir(el, api, function () { var q = L[N.rot(L.length, u)];
+      return { cons: '¿' + q[1] + ' ES MATERIA PRIMA O PRODUCTO?', html: '<div class="md-emo">' + q[0] + '</div>', ops: ['🌱 MATERIA PRIMA', '🏭 PRODUCTO'], ok: q[2] ? '🏭 PRODUCTO' : '🌱 MATERIA PRIMA', ayuda: 'SI SALE DE LA NATURALEZA ES MATERIA PRIMA; SI LO HICIERON LAS PERSONAS ES PRODUCTO.', bien: '¡SÍ! ES ' + (q[2] ? 'UN PRODUCTO' : 'MATERIA PRIMA') + '.' }; });
+  } };
+  var SALSAP = [['🧺', 'LLEGAN', 'LOS TOMATES LLEGAN EN CAJONES DESDE LA HUERTA'], ['🚿', 'LAVAN', 'UNA MÁQUINA LOS LAVA CON AGUA'], ['🍲', 'COCINAN', 'SE COCINAN EN OLLAS GIGANTES'], ['🫙', 'ENVASAN', 'LA SALSA SE PONE EN FRASCOS'], ['🛒', 'VENDEN', 'LOS FRASCOS VIAJAN AL SUPERMERCADO']];
+  M.salsa_fabrica = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = SALSAP.map(function (q, k) { return { vis: lineaP(SALSAP, k), txt: (k + 1) + '. ' + q[2] + '.' }; });
+      P.push({ vis: lineaP(SALSAP, 4) + card('🍅 ➜ 🥫 ¡DEL TOMATE A LA SALSA!'), txt: 'EN LA FÁBRICA, EL TOMATE SE TRANSFORMA EN <b>SALSA</b>, PASO A PASO.' }); return P; });
+  } };
+  M.salsa_fabrica_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, V = [[0, 4], [1, 5], [0, 5]];
+    ordenar(el, api, function () { var r = V[N.rot(V.length, u)]; return { cons: 'ORDENÁ LOS PASOS DE LA FÁBRICA DE SALSA.', items: SALSAP.slice(r[0], r[1]).map(function (q) { return q[0] + ' ' + q[2]; }), bien: '¡LA SALSA ESTÁ LISTA!' }; });
+  } };
+  var TAMBOP = [['🐄', 'TAMBO', 'EN EL <b>TAMBO</b>, UN LUGAR DEL CAMPO, ORDEÑAN LAS VACAS.'], ['❄️', 'TANQUE FRÍO', 'LA LECHE SE GUARDA EN UN TANQUE <b>BIEN FRÍO</b> PARA QUE NO SE ECHE A PERDER.'], ['🚚', 'CAMIÓN', 'UN <b>CAMIÓN</b> CON TANQUE LA LLEVA, SIEMPRE FRÍA.'], ['🏭', 'FÁBRICA', 'LLEGA A LA <b>FÁBRICA</b>, DONDE LA TRANSFORMAN.']];
+  M.tambo_leche = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = TAMBOP.map(function (q, k) { return { vis: lineaP(TAMBOP, k), txt: q[2] }; });
+      P.push({ vis: lineaP(TAMBOP, 3) + card('🐄 ➜ 🏭 EL VIAJE DE LA LECHE'), txt: 'ASÍ VIAJA LA LECHE: DEL TAMBO A LA FÁBRICA.' }); return P; });
+  } };
+  var TAMBX = [['¿DÓNDE ORDEÑAN LAS VACAS?', ['🐄 EN EL TAMBO', '🏭 EN LA FÁBRICA', '🏪 EN EL ALMACÉN'], 0, '🐄'], ['¿CÓMO VIAJA LA LECHE?', ['❄️ BIEN FRÍA', '🔥 CALIENTE', '☀️ AL SOL'], 0, '🚚'], ['¿ADÓNDE LLEVA EL CAMIÓN LA LECHE DEL TAMBO?', ['🏭 A LA FÁBRICA', '🌳 A LA PLAZA', '🏫 A LA ESCUELA'], 0, '🚚'], ['¿QUÉ SE HACE EN EL TAMBO?', ['🥛 ORDEÑAR VACAS', '🍦 HACER HELADO', '🛒 VENDER QUESO'], 0, '🐄']];
+  M.tambo_leche_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = TAMBX[N.rot(TAMBX.length, u)]; return { cons: q[0], html: '<div class="md-emo">' + q[3] + '</div>', ops: mezclar(q[1].slice()), ok: q[1][q[2]], ayuda: 'TAMBO ➜ TANQUE FRÍO ➜ CAMIÓN ➜ FÁBRICA.', bien: '¡SÍ! ' + q[1][q[2]].replace(/^\S+ /, '') + '.' }; });
+  } };
+  var PLECHE = [['🧀', 'QUESO', 'LA LECHE SE <b>CUAJA</b> (SE PONE ESPESA) Y SE <b>APRIETA</b>.'], ['🍦', 'HELADO', 'SE MEZCLA CON <b>AZÚCAR</b> Y SE <b>CONGELA</b>.'], ['🥣', 'YOGUR', 'SE DEJA <b>ESPESAR</b> TIBIA Y SE LE PUEDE PONER FRUTA.'], ['🧈', 'MANTECA', 'SE <b>BATE</b> LA CREMA DE LA LECHE MUCHO RATO.'], ['🍯', 'DULCE DE LECHE', 'SE <b>COCINA</b> CON AZÚCAR MUCHAS HORAS.']];
+  M.prod_leche = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('q', 'Producto', PLECHE.map(function (x, i) { return [i, x[1]]; }), 0), function (o) { var q = PLECHE[+(o.q || 0)] || PLECHE[0];
+      return [{ vis: '<div class="md-emo">🥛</div>', txt: 'TODO EMPIEZA CON LA <b>LECHE</b>, LA MATERIA PRIMA.' },
+        { vis: '<div class="md-emo">🥛 ➜ 🏭</div>' + card(q[2].replace(/<\/?b>/g, '')), txt: 'PARA HACER ' + q[1] + ': ' + q[2] },
+        { vis: '<div class="md-emo">🥛 ➜ ' + q[0] + '</div>' + card(q[0] + ' ' + q[1]), txt: '¡LISTO EL <b>' + q[1] + '</b>!' },
+        { vis: '<div class="md-emo">' + PLECHE.map(function (x) { return x[0]; }).join(' ') + '</div>' + card('🥛 UNA MATERIA PRIMA, MUCHOS PRODUCTOS'), txt: 'CON <b>UNA SOLA</b> MATERIA PRIMA, LA LECHE, SE HACEN <b>MUCHOS</b> PRODUCTOS.' }]; });
+  } };
+  var PLX = [['🧀 QUESO', 0], ['🍦 HELADO', 0], ['🥣 YOGUR', 0], ['🧈 MANTECA', 0], ['🍯 DULCE DE LECHE', 0], ['🍓 MERMELADA', 1], ['🥫 SALSA DE TOMATE', 1], ['🧃 JUGO DE NARANJA', 1], ['🍞 PAN', 1]];
+  M.prod_leche_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(PLX.filter(function (x) { return !x[1]; })).slice(0, 3).concat(mezclar(PLX.filter(function (x) { return x[1]; })).slice(0, 3)); return { tit: '¿VIENE DE LA LECHE?', cajas: ['🥛 SÍ', '❌ NO'], items: mezclar(it).map(function (x, i) { return { v: 'l' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+  var ETAPP = [['SALSA', '🍅', 'LOS TOMATES SE COSECHAN EN LA HUERTA', '🏭', 'SE HACE LA SALSA EN LA FÁBRICA', '🛒', 'SE VENDE EN EL SUPERMERCADO'], ['QUESO', '🐄', 'SE ORDEÑAN LAS VACAS EN EL TAMBO', '🏭', 'SE HACE EL QUESO EN LA FÁBRICA', '🏪', 'SE VENDE EN EL ALMACÉN'], ['JUGO', '🍊', 'SE COSECHAN LAS NARANJAS EN EL CAMPO', '🏭', 'SE EXPRIME Y ENVASA EN LA FÁBRICA', '🛒', 'SE VENDE EN EL SUPERMERCADO']];
+  M.etapas_prod = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('e', 'Producto', ETAPP.map(function (x, i) { return [i, x[0]]; }), 0), function (o) { var e = ETAPP[+(o.e || 0)] || ETAPP[0], L = [[e[1], 'CAMPO'], [e[3], 'FÁBRICA'], [e[5], 'NEGOCIO']];
+      return [{ vis: lineaP(L, -1), txt: 'PARA HACER UN PRODUCTO HAY <b>ETAPAS</b>, UNA DESPUÉS DE LA OTRA.' },
+        { vis: lineaP(L, 0), txt: '1. <b>SE OBTIENE</b>: ' + e[2] + '.' },
+        { vis: lineaP(L, 1), txt: '2. <b>SE ELABORA</b>: ' + e[4] + '.' },
+        { vis: lineaP(L, 2), txt: '3. <b>SE VENDE</b>: ' + e[6] + '.' },
+        { vis: lineaP(L, 2) + card('🌾 CAMPO ➜ 🏭 FÁBRICA ➜ 🏪 NEGOCIO'), txt: 'LAS ETAPAS VAN <b>SIEMPRE EN ORDEN</b>: NO SE PUEDE VENDER ALGO QUE TODAVÍA NO SE HIZO.' }]; });
+  } };
+  M.etapas_prod_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    ordenar(el, api, function () { var e = ETAPP[N.rot(ETAPP.length, u)]; return { cons: 'ORDENÁ LAS ETAPAS DEL ' + e[0] + '.', items: [e[1] + ' ' + e[2], e[3] + ' ' + e[4], e[5] + ' ' + e[6]], bien: '¡CAMPO, FÁBRICA Y NEGOCIO!' }; });
+  } };
+  var TPAN = [['🌾', 'CAMPO', 'EL <b>TRIGO</b> CRECE EN EL CAMPO Y SE COSECHA.'], ['🚚', 'CAMIÓN', 'UN CAMIÓN LO LLEVA AL MOLINO.'], ['⚙️', 'MOLINO', 'EN EL <b>MOLINO</b> MUELEN EL TRIGO Y SE HACE <b>HARINA</b>.'], ['🥖', 'PANADERÍA', 'EN LA <b>PANADERÍA</b> AMASAN Y HORNEAN EL PAN.'], ['🧒', 'COMPRAMOS', 'Y NOSOTROS LO <b>COMPRAMOS</b>.']];
+  M.trigo_pan = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = TPAN.map(function (q, k) { return { vis: lineaP(TPAN, k), txt: q[2] }; });
+      P.push({ vis: lineaP(TPAN, 4) + card('⚠️ SI FALTA UNA ETAPA, EL PAN NO LLEGA'), txt: 'CADA ETAPA NECESITA PERSONAS QUE TRABAJEN. SI FALTA UNA, EL PAN NO LLEGA.' }); return P; });
+  } };
+  var TPX = [['¿DÓNDE SE HACE LA HARINA?', '⚙️ EN EL MOLINO'], ['¿DÓNDE CRECE EL TRIGO?', '🌾 EN EL CAMPO'], ['¿DÓNDE SE HORNEA EL PAN?', '🥖 EN LA PANADERÍA'], ['¿QUÉ LLEVA EL TRIGO HASTA EL MOLINO?', '🚚 UN CAMIÓN']];
+  M.trigo_pan_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, OPS = TPX.map(function (x) { return x[1]; });
+    elegir(el, api, function () { var q = TPX[N.rot(TPX.length, u)]; return { cons: q[0], html: '<div class="md-emo">🍞</div>', ops: mezclar([q[1]].concat(mezclar(OPS.filter(function (x) { return x !== q[1]; })).slice(0, 2))), ok: q[1], ayuda: 'CAMPO ➜ CAMIÓN ➜ MOLINO ➜ PANADERÍA.', bien: '¡SÍ! ' + q[1].replace(/^\S+ /, '') + '.' }; });
+  } };
+  var TPROD = [['🧑‍🌾', 'AGRICULTOR', 'SIEMBRA Y COSECHA EN EL CAMPO'], ['🤠', 'TAMBERA', 'ORDEÑA LAS VACAS EN EL TAMBO'], ['🧑‍✈️', 'CHOFER', 'MANEJA EL CAMIÓN QUE LLEVA LA LECHE'], ['👷', 'OPERARIA', 'MANEJA LAS MÁQUINAS DE LA FÁBRICA'], ['🧑‍💼', 'VENDEDOR', 'VENDE EL PRODUCTO EN EL NEGOCIO']];
+  M.trabajos_prod = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = TPROD.map(function (q, k) { return { vis: fila(TPROD.slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')), txt: 'LA PERSONA <b>' + q[1] + '</b> ' + q[2] + '.' }; });
+      P.push({ vis: fila(TPROD.map(function (x) { return ficha(x[0], x[1]); }).join('')) + card('🤝 ' + TPROD.length + ' TRABAJOS PARA UN SOLO PRODUCTO'), txt: 'UN PRODUCTO LO HACEN <b>MUCHAS PERSONAS</b>: CADA UNA HACE UNA PARTE.' }); return P; });
+  } };
+  M.trabajos_prod_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = TPROD[N.rot(TPROD.length, u)]; return { cons: 'PISTA: «' + q[2] + '». ¿QUIÉN ES?', html: '<div class="md-emo">🔎</div>', ops: mezclar([q].concat(mezclar(TPROD.filter(function (x) { return x !== q; })).slice(0, 2))).map(function (x) { return x[0] + ' ' + x[1]; }), ok: q[0] + ' ' + q[1], ayuda: 'PENSÁ DÓNDE TRABAJA: CAMPO, TAMBO, CAMIÓN, FÁBRICA O NEGOCIO.', bien: '¡SÍ! ES ' + q[1] + '.' }; });
+  } };
+  var CUIDT = [['🧢', 'GORRO', 'EL <b>GORRO</b>: ASÍ EL PELO NO CAE EN LA COMIDA.'], ['😷', 'BARBIJO', 'EL <b>BARBIJO</b>: CUBRE LA BOCA Y LA NARIZ.'], ['🧤', 'GUANTES', 'LOS <b>GUANTES</b>: LAS MANOS NO TOCAN LOS ALIMENTOS.'], ['⏰', 'HORARIOS', 'TRABAJAN CON <b>HORARIOS</b> Y DESCANSAN PARA COMER.']];
+  M.cuidarse_trab = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">👷</div>', txt: 'EN LA FÁBRICA DE ALIMENTOS, LAS PERSONAS SE PREPARAN ANTES DE TRABAJAR.' }];
+      CUIDT.forEach(function (q, k) { P.push({ vis: '<div class="md-emo">👷</div>' + fila(CUIDT.slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')), txt: q[2] }); });
+      P.push({ vis: '<div class="md-emo">👷</div>' + fila(CUIDT.map(function (x) { return ficha(x[0], x[1]); }).join('')) + card('🛡️ SE CUIDAN ELLAS Y LOS ALIMENTOS QUEDAN LIMPIOS'), txt: 'ASÍ <b>SE CUIDAN</b> Y LOS ALIMENTOS QUEDAN <b>LIMPIOS</b>.' }); return P; });
+  } };
+  var CTX = [['🧤 USA GUANTES', 0], ['🧢 SE PONE EL GORRO', 0], ['😷 USA BARBIJO', 0], ['🍽️ DESCANSA PARA COMER', 0], ['✋ TOCA LA COMIDA CON LAS MANOS SUCIAS', 1], ['💇 TRABAJA CON EL PELO SUELTO SOBRE LA OLLA', 1], ['😫 NO DESCANSA NUNCA', 1], ['🤧 ESTORNUDA SOBRE LOS ALIMENTOS', 1]];
+  M.cuidarse_trab_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(CTX.filter(function (x) { return !x[1]; })).slice(0, 3).concat(mezclar(CTX.filter(function (x) { return x[1]; })).slice(0, 3)); return { tit: '¿SE CUIDA AL TRABAJAR?', cajas: ['✅ SE CUIDA', '❌ NO SE CUIDA'], items: mezclar(it).map(function (x, i) { return { v: 't' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);
