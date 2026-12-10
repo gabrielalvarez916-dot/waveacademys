@@ -2530,6 +2530,99 @@
     cajas(el, api, function () { return { tit: '¿ES DEL PUEBLO O DE LA FÁBRICA?', cajas: ['🏘️ PUEBLO', '🏭 FÁBRICA'], items: mezclar(PFX.slice()).map(function (x, i) { return { v: 'p' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
   } };
 
+  // ================= SOCIALES 2.º · misión 3: normas que nos protegen =================
+  var PROTT = [['🧱', 'ALBAÑIL', 'TRABAJA EN UNA OBRA', [['⛑️', 'CASCO', 'LA CABEZA, SI CAE ALGO'], ['🥾', 'BOTAS FUERTES', 'LOS PIES']]], ['🍳', 'COCINERA', 'COCINA PARA MUCHAS PERSONAS', [['🧢', 'GORRO', 'LA COMIDA: EL PELO NO CAE'], ['🧤', 'GUANTES', 'LAS MANOS Y LA COMIDA']]], ['💡', 'ELECTRICISTA', 'ARREGLA CABLES', [['🧤', 'GUANTES ESPECIALES', 'LAS MANOS DE LA ELECTRICIDAD'], ['🥾', 'BOTAS DE GOMA', 'LOS PIES']]], ['🚒', 'BOMBERA', 'APAGA INCENDIOS', [['⛑️', 'CASCO', 'LA CABEZA'], ['🧥', 'TRAJE ESPECIAL', 'EL CUERPO DEL FUEGO']]]];
+  M.proteger_trab = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('t', 'Trabajo', PROTT.map(function (x, i) { return [i, x[1]]; }), 0), function (o) { var t = PROTT[+(o.t || 0)] || PROTT[0], P = [{ vis: '<div class="md-emo">📋</div>' + card('NORMA: UNA REGLA QUE TODOS CUMPLEN'), txt: 'UNA <b>NORMA</b> ES UNA REGLA. EN EL TRABAJO, LAS <b>NORMAS DE SEGURIDAD</b> CUIDAN A LAS PERSONAS.' },
+        { vis: '<div class="md-emo">' + t[0] + '</div><p class="md-big">' + t[1] + '</p>', txt: 'ESTA PERSONA ES ' + t[1] + ': ' + t[2] + '.' }];
+      t[3].forEach(function (q, k) { P.push({ vis: '<div class="md-emo">' + t[0] + '</div>' + fila(t[3].slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')), txt: 'SE PONE <b>' + q[1] + '</b>: CUIDA ' + q[2] + '.' }); });
+      P.push({ vis: '<div class="md-emo">' + t[0] + '</div>' + fila(t[3].map(function (x) { return ficha(x[0], x[1]); }).join('')) + card('🛡️ CADA TRABAJO SE PROTEGE'), txt: 'CADA TRABAJO TIENE SU FORMA DE <b>PROTEGERSE</b>.' }); return P; });
+  } };
+  var PTX = [['EL ALBAÑIL QUIERE CUIDARSE LA CABEZA EN LA OBRA.', '⛑️ CASCO'], ['LA COCINERA SE TAPA EL PELO PARA QUE NO CAIGA EN LA COMIDA.', '🧢 GORRO'], ['EL ALBAÑIL QUIERE CUIDARSE LOS PIES.', '🥾 BOTAS'], ['EL ELECTRICISTA SE CUIDA LAS MANOS DE LA ELECTRICIDAD.', '🧤 GUANTES'], ['LA BOMBERA CUIDA SU CUERPO DEL FUEGO.', '🧥 TRAJE ESPECIAL']];
+  M.proteger_trab_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, OPS = ['⛑️ CASCO', '🧢 GORRO', '🥾 BOTAS', '🧤 GUANTES', '🧥 TRAJE ESPECIAL'];
+    elegir(el, api, function () { var q = PTX[N.rot(PTX.length, u)]; return { cons: 'PISTA: «' + q[0] + '» ¿QUÉ SE PONE?', html: '<div class="md-emo">🛡️</div>', ops: mezclar([q[1]].concat(mezclar(OPS.filter(function (x) { return x !== q[1]; })).slice(0, 2))), ok: q[1], ayuda: 'PENSÁ QUÉ PARTE DEL CUERPO QUIERE CUIDAR.', bien: '¡SÍ! ' + q[1].replace(/^\S+ /, '') + '.' }; });
+  } };
+  var CARTT = [['peligro', '⚡', 'PELIGRO', 'AVISA QUE HAY UN <b>PELIGRO</b>, COMO ELECTRICIDAD.', 'triangulo', '#FDD835'], ['salida', '🚪', 'SALIDA', 'MUESTRA POR DÓNDE <b>SALIR</b> SI HAY UNA EMERGENCIA.', 'rect', '#43A047'], ['matafuego', '🧯', 'MATAFUEGO', 'MUESTRA DÓNDE ESTÁ EL <b>MATAFUEGO</b> PARA APAGAR UN FUEGO.', 'rect', '#E53935'], ['casco', '⛑️', 'USAR CASCO', 'DICE QUE ES <b>OBLIGATORIO</b> PONERSE CASCO.', 'circulo', '#1E88E5'], ['prohibido', '🚶', 'NO PASAR', 'DICE QUE ESTÁ <b>PROHIBIDO</b> PASAR.', 'prohibido', '#E53935']];
+  function cartelT(c, w) { w = w || 120; var s = '<svg viewBox="0 0 120 120" width="' + w + '" height="' + w + '">';
+    if (c[4] === 'triangulo') s += '<polygon points="60,8 114,108 6,108" fill="' + c[5] + '" stroke="#212121" stroke-width="5"/><text x="60" y="92" font-size="44" text-anchor="middle">' + c[1] + '</text>';
+    else if (c[4] === 'rect') s += '<rect x="8" y="20" width="104" height="80" rx="8" fill="' + c[5] + '"/><text x="60" y="76" font-size="44" text-anchor="middle">' + c[1] + '</text>';
+    else if (c[4] === 'circulo') s += '<circle cx="60" cy="60" r="52" fill="' + c[5] + '"/><text x="60" y="76" font-size="46" text-anchor="middle">' + c[1] + '</text>';
+    else s += '<circle cx="60" cy="60" r="50" fill="#fff" stroke="' + c[5] + '" stroke-width="10"/><text x="60" y="76" font-size="44" text-anchor="middle">' + c[1] + '</text><line x1="25" y1="25" x2="95" y2="95" stroke="' + c[5] + '" stroke-width="10"/>';
+    return s + '</svg>'; }
+  M.carteles_trab = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🏭</div>', txt: 'EN LOS LUGARES DE TRABAJO HAY <b>CARTELES</b> QUE AVISAN Y CUIDAN.' }];
+      CARTT.forEach(function (c) { P.push({ vis: '<div style="text-align:center">' + cartelT(c, 130) + '</div><p class="md-big">' + c[2] + '</p>', txt: 'ESTE CARTEL ' + c[3] }); });
+      P.push({ vis: '<div style="text-align:center">' + CARTT.map(function (c) { return cartelT(c, 64); }).join(' ') + '</div>' + card('👀 LEEMOS LOS CARTELES Y LOS RESPETAMOS'), txt: 'LOS CARTELES TAMBIÉN SON <b>NORMAS</b>: LOS LEEMOS Y LOS <b>RESPETAMOS</b>.' }); return P; });
+  } };
+  M.carteles_trab_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var c = CARTT[N.rot(CARTT.length, u)]; return { cons: '¿QUÉ AVISA ESTE CARTEL?', html: '<div style="text-align:center">' + cartelT(c, 110) + '</div>', ops: mezclar([c].concat(mezclar(CARTT.filter(function (x) { return x !== c; })).slice(0, 2))).map(function (x) { return x[2]; }), ok: c[2], ayuda: 'MIRÁ EL DIBUJO DEL MEDIO Y EL COLOR DEL CARTEL.', bien: '¡SÍ! ' + c[2] + '.' }; });
+  } };
+  var ETQ = [{ nom: 'YOGUR DE FRUTILLA', ing: 'LECHE, FRUTILLA Y AZÚCAR', peso: '190 G', vence: 20, fab: 'LÁCTEOS DEL SUR', e: '🥣' }, { nom: 'GALLETITAS DE AVENA', ing: 'HARINA, AVENA Y MIEL', peso: '150 G', vence: 28, fab: 'DULCE HORNO', e: '🍪' }, { nom: 'MERMELADA DE DURAZNO', ing: 'DURAZNO Y AZÚCAR', peso: '400 G', vence: 15, fab: 'LA CHACRA', e: '🍑' }];
+  var ETR = [['nom', '🏷️ NOMBRE', 'EL <b>NOMBRE</b> DEL PRODUCTO.'], ['ing', '📝 INGREDIENTES', 'LOS <b>INGREDIENTES</b>: DE QUÉ ESTÁ HECHO.'], ['peso', '⚖️ PESO', 'CUÁNTO <b>PESA</b>.'], ['vence', '📅 VENCE', 'LA <b>FECHA DE VENCIMIENTO</b>: HASTA CUÁNDO SE PUEDE COMER.'], ['fab', '🏭 LO HIZO', 'QUIÉN LO <b>FABRICÓ</b>.']];
+  function etqD(q, on) { return '<div class="md-etq"><h4>' + q.e + ' ' + q.nom + '</h4>' + ETR.slice(1).map(function (r) { return '<p class="' + (on === r[0] ? 'on' : '') + '"><b>' + r[1].replace(/^\S+ /, '') + ':</b> ' + (r[0] === 'vence' ? 'DÍA ' + q.vence : q[r[0]]) + '</p>'; }).join('') + '</div>'; }
+  M.etiqueta_prod = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('q', 'Producto', ETQ.map(function (x, i) { return [i, x.nom]; }), 0), function (o) { var q = ETQ[+(o.q || 0)] || ETQ[0];
+      var P = [{ vis: etqD(q, ''), txt: 'LOS PRODUCTOS TIENEN UNA <b>ETIQUETA</b> CON INFORMACIÓN. LEAMOS CADA RENGLÓN.' }];
+      ETR.forEach(function (r) { P.push({ vis: etqD(q, r[0]).replace('<h4>', r[0] === 'nom' ? '<h4 class="on">' : '<h4>'), txt: r[1] + ': ' + r[2] }); }); return P; });
+  } };
+  M.etiqueta_prod_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, PR = [];
+    ETQ.forEach(function (q) { PR.push([q, '¿CÓMO SE LLAMA EL PRODUCTO?', q.nom, ETQ.map(function (x) { return x.nom; })]); PR.push([q, '¿QUIÉN LO FABRICÓ?', q.fab, ETQ.map(function (x) { return x.fab; })]); PR.push([q, '¿CUÁNTO PESA?', q.peso, ETQ.map(function (x) { return x.peso; })]); });
+    elegir(el, api, function () { var r = PR[N.rot(PR.length, u)]; return { cons: 'LEÉ LA ETIQUETA. ' + r[1], html: etqD(r[0], ''), ops: mezclar(r[3].slice()), ok: r[2], ayuda: 'BUSCÁ EL RENGLÓN QUE CORRESPONDE.', bien: '¡SÍ! ' + r[2] + '.' }; });
+  } };
+  var VENC = [[10, 20], [25, 20], [5, 12], [18, 9], [14, 14]];
+  M.vencimiento_prod = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('v', 'Caso', VENC.map(function (x, i) { return [i, 'HOY ' + x[0] + ' · VENCE ' + x[1]]; }), 0), function (o) { var v = VENC[+(o.v || 0)] || VENC[0], ok = v[0] <= v[1];
+      return [{ vis: '<div class="md-emo">🥣</div>' + card('📅 VENCE: DÍA ' + v[1]), txt: 'EL YOGUR DICE: <b>VENCE EL DÍA ' + v[1] + '</b>. HASTA ESE DÍA SE PUEDE COMER SIN PELIGRO.' },
+        { vis: '<div class="md-emo">📆</div>' + card('HOY ES EL DÍA ' + v[0]), txt: 'HOY ES EL DÍA <b>' + v[0] + '</b>. ¿YA PASÓ LA FECHA?' },
+        { vis: '<div class="md-emo">' + (ok ? '✅' : '🚫') + '</div>' + card(ok ? 'TODAVÍA NO PASÓ: SE PUEDE COMER' : 'YA PASÓ: ESTÁ VENCIDO'), txt: ok ? v[0] + ' NO PASÓ A ' + v[1] + ': <b>SE PUEDE COMER</b>.' : v[0] + ' YA PASÓ A ' + v[1] + ': ESTÁ <b>VENCIDO</b>. ¡NO SE COME!' },
+        { vis: '<div class="md-emo">🛒 👀</div>' + card('MIRÁ LA FECHA ANTES DE COMPRAR'), txt: 'EN EL SÚPER MIRAMOS LA FECHA. SI ESTÁ VENCIDO, LE AVISAMOS A UN ADULTO.' }]; });
+  } };
+  M.vencimiento_prod_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    elegir(el, api, function () { var v = R(8, 28), h = R(3, 30); if (h === v) h++; return { cons: 'LA ETIQUETA DICE «VENCE: DÍA ' + v + '». HOY ES EL DÍA ' + h + '. ¿SE PUEDE COMER?', html: '<div class="md-emo">🥛</div>', ops: ['✅ SÍ, SE PUEDE', '🚫 NO, ESTÁ VENCIDO'], ok: h <= v ? '✅ SÍ, SE PUEDE' : '🚫 NO, ESTÁ VENCIDO', ayuda: 'SI HOY ES UN NÚMERO MÁS GRANDE QUE EL DE VENCIMIENTO, YA PASÓ.', bien: h <= v ? '¡SÍ! TODAVÍA NO VENCIÓ.' : '¡BIEN! YA ESTÁ VENCIDO.' }; });
+  } };
+  var CONSU = [['💲', 'SABER EL PRECIO', 'LOS PRECIOS TIENEN QUE ESTAR <b>A LA VISTA</b> ANTES DE COMPRAR.'], ['📦', 'PRODUCTO SANO', 'EL PRODUCTO TIENE QUE ESTAR <b>SANO</b>: NO ROTO NI VENCIDO.'], ['🏷️', 'INFORMACIÓN', 'TENER LA <b>ETIQUETA</b> PARA SABER QUÉ COMPRAMOS.'], ['🤝', 'BUEN TRATO', 'QUE NOS ATIENDAN CON <b>RESPETO</b>.']];
+  M.consumidor_der = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🧑‍🦱🛒</div>' + card('CONSUMIDOR: QUIEN COMPRA Y USA'), txt: 'UN <b>CONSUMIDOR</b> ES LA PERSONA QUE COMPRA Y USA UN PRODUCTO. ¡VOS TAMBIÉN!' }];
+      CONSU.forEach(function (c, k) { P.push({ vis: fila(CONSU.slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')), txt: 'DERECHO ' + (k + 1) + ': ' + c[2] }); });
+      P.push({ vis: fila(CONSU.map(function (x) { return ficha(x[0], x[1]); }).join('')) + card('⚖️ LOS DERECHOS SE TIENEN QUE RESPETAR'), txt: 'LOS <b>DERECHOS</b> DEL CONSUMIDOR SON COSAS QUE SE TIENEN QUE RESPETAR.' }); return P; });
+  } };
+  var CNX = [['💲 LAS GALLETITAS TIENEN EL PRECIO A LA VISTA', 0], ['🤝 EL VENDEDOR ATIENDE CON RESPETO', 0], ['🏷️ LA LECHE TIENE SU ETIQUETA', 0], ['❓ NO HAY NINGÚN PRECIO EN EL NEGOCIO', 1], ['💔 TE VENDEN UN JUGUETE ROTO', 1], ['📅 VENDEN UN YOGUR VENCIDO', 1]];
+  M.consumidor_der_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { return { tit: '¿SE RESPETAN LOS DERECHOS DEL CONSUMIDOR?', cajas: ['✅ SE RESPETAN', '❌ NO SE RESPETAN'], items: mezclar(CNX.slice()).map(function (x, i) { return { v: 'c' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+  var RECL = [['💔', 'UN JUGUETE VINO ROTO', 'QUE LO CAMBIEN', 'JUGUETE ROTO'], ['📅', 'EL YOGUR ESTABA VENCIDO', 'QUE LO CAMBIEN', 'YOGUR VENCIDO'], ['💰', 'A UN TRABAJADOR NO LE PAGARON EL SUELDO', 'QUE LE PAGUEN', 'SUELDO SIN PAGAR']];
+  M.reclamar = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('r', 'Problema', RECL.map(function (x, i) { return [i, x[3]]; }), 0), function (o) { var r = RECL[+(o.r || 0)] || RECL[0];
+      return [{ vis: '<div class="md-emo">' + r[0] + '</div>' + card(r[1]), txt: 'PROBLEMA: ' + r[1] + '. ¿QUÉ HACEMOS?' },
+        { vis: '<div class="md-emo">🗣️</div>' + card('📢 PODEMOS RECLAMAR'), txt: 'TENEMOS DERECHO A <b>RECLAMAR</b>: PEDIR QUE SE ARREGLE.' },
+        { vis: '<div class="md-emo">🙂🗣️</div>' + card('🤝 CON RESPETO, SIN GRITAR'), txt: 'LO DECIMOS <b>CON RESPETO</b>: EXPLICAMOS QUÉ PASÓ, SIN GRITAR.' },
+        { vis: '<div class="md-emo">✅</div>' + card(r[2]), txt: 'Y LO TIENEN QUE SOLUCIONAR: <b>' + r[2] + '</b>.' }]; });
+  } };
+  var RCX = [['UN JUGUETE VINO ROTO DE LA FÁBRICA.', 1], ['UN TRABAJADOR NO COBRÓ SU SUELDO DEL MES.', 1], ['EL ARROZ ESTÁ VENCIDO EN EL ESTANTE.', 1], ['A UN TRABAJADOR LE PAGARON TODO A TIEMPO.', 0], ['COMPRÉ UN YOGUR SANO Y CON SU PRECIO A LA VISTA.', 0], ['EL VENDEDOR ME ATENDIÓ CON RESPETO.', 0]];
+  M.reclamar_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = RCX[N.rot(RCX.length, u)]; return { cons: 'TARJETA: «' + q[0] + '» ¿SE PUEDE RECLAMAR?', html: '<div class="md-emo">📢</div>', ops: ['✅ SÍ', '❌ NO'], ok: q[1] ? '✅ SÍ' : '❌ NO', ayuda: 'SE RECLAMA CUANDO ALGO ESTÁ MAL: ROTO, VENCIDO O SIN PAGAR.', bien: q[1] ? '¡SÍ! SE RECLAMA CON RESPETO.' : '¡BIEN! ESTÁ TODO EN ORDEN.' }; });
+  } };
+  var TANT = [['⏰', 'TODO EL DÍA', '🕘', 'CON HORARIO'], ['😩', 'SIN DESCANSO', '☕', 'CON DESCANSO'], ['🚫', 'SIN VACACIONES', '🏖️', 'CON VACACIONES'], ['🧺', 'LAVAR EN EL RÍO', '🌀', 'LAVARROPAS']];
+  M.trabajo_antes = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: dosCol('⏳ ANTES', '📅 AHORA', [], []), txt: 'MIREMOS CÓMO <b>CAMBIÓ</b> EL TRABAJO.' }];
+      TANT.forEach(function (q, k) { var S = TANT.slice(0, k + 1); P.push({ vis: dosCol('⏳ ANTES', '📅 AHORA', S.map(function (x) { return [x[0], x[1]]; }), S.map(function (x) { return [x[2], x[3]]; })), txt: 'ANTES: <b>' + q[1] + '</b>. AHORA: <b>' + q[3] + '</b>.' }); });
+      P.push({ vis: '<div class="md-emo">🧑‍🤝‍🧑📜</div>' + card('📜 LOS TRABAJADORES PIDIERON Y SE HICIERON LEYES'), txt: 'LOS TRABAJADORES SE JUNTARON A PEDIR ESTOS DERECHOS. CON EL TIEMPO SE HICIERON <b>LEYES</b> QUE HOY SE RESPETAN.' }); return P; });
+  } };
+  var TAX = [['🧺 SE LAVABA LA ROPA A MANO EN EL RÍO', 0], ['😩 SE TRABAJABA TODO EL DÍA SIN DESCANSO', 0], ['🚫 NO HABÍA VACACIONES', 0], ['🌀 SE LAVA LA ROPA CON LAVARROPAS', 1], ['🕘 SE TRABAJA CON HORARIO', 1], ['🏖️ LOS TRABAJADORES TIENEN VACACIONES', 1]];
+  M.trabajo_antes_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { return { tit: '¿ES DE ANTES O DE AHORA?', cajas: ['⏳ ANTES', '📅 AHORA'], items: mezclar(TAX.slice()).map(function (x, i) { return { v: 'a' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+  var CHIE = [['📚', 'ESTUDIAR', 'IR A LA ESCUELA Y APRENDER'], ['⚽', 'JUGAR', 'JUGAR CON AMIGOS'], ['😴', 'DESCANSAR', 'DORMIR Y DESCANSAR BIEN']];
+  M.chicos_estudian = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🧒👧</div>' + card('🚫🏭 LOS CHICOS NO TRABAJAN'), txt: 'HOY HAY UNA LEY: <b>LOS CHICOS NO TRABAJAN</b>.' }];
+      CHIE.forEach(function (c, k) { P.push({ vis: '<div class="md-emo">🧒👧</div>' + fila(CHIE.slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')), txt: 'TIENEN DERECHO A <b>' + c[1] + '</b>: ' + c[2] + '.' }); });
+      P.push({ vis: fila(CHIE.map(function (x) { return ficha(x[0], x[1]); }).join('')) + card('👨‍👩‍👧 TRABAJAR ES COSA DE ADULTOS'), txt: 'EL TRABAJO ES COSA DE <b>ADULTOS</b>. LOS CHICOS ESTUDIAN, JUEGAN Y DESCANSAN.' }); return P; });
+  } };
+  var CHX = [['TOMI VA A LA ESCUELA A APRENDER.', 1], ['SOFI JUEGA EN LA PLAZA CON SUS AMIGAS.', 1], ['UN NENE TRABAJA TODO EL DÍA EN UNA FÁBRICA.', 0], ['UNA NENA NO VA A LA ESCUELA PORQUE TIENE QUE TRABAJAR.', 0], ['LOLA DUERME Y DESCANSA BIEN.', 1]];
+  M.chicos_estudian_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = CHX[N.rot(CHX.length, u)]; return { cons: '«' + q[0] + '» ¿SE RESPETAN SUS DERECHOS?', html: '<div class="md-emo">🧒</div>', ops: ['✅ SÍ', '❌ NO'], ok: q[1] ? '✅ SÍ' : '❌ NO', ayuda: 'LOS CHICOS TIENEN DERECHO A ESTUDIAR, JUGAR Y DESCANSAR. NO TRABAJAN.', bien: q[1] ? '¡SÍ! SE RESPETAN.' : '¡BIEN! LOS CHICOS NO TIENEN QUE TRABAJAR.' }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);
@@ -3847,6 +3940,7 @@
     '.md-reg{margin:6px auto;border-collapse:collapse;font-weight:800;font-size:15px}.md-reg th{background:#E0F2F1;padding:4px 10px;border:2px solid #B2DFDB}.md-reg td{border:2px solid #CFD8DC;padding:4px 10px;text-align:center;min-width:40px;height:30px}.md-reg tr.on td{background:#FFF3E0}',
     '.md-iman{display:flex;align-items:center;justify-content:center;gap:0;margin:10px 0;font-size:54px}.md-iman i{display:block;width:180px;transition:width .5s}.md-iman i.cerca{width:70px}.md-iman.pega i{width:0}',
     '.md-tll{display:flex;gap:10px;justify-content:center;align-items:flex-end;height:170px;margin:8px auto;padding:6px;border-bottom:3px solid #37474F}.md-tll div{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;width:56px;border-radius:8px}.md-tll div.on{background:#FFF3E0}.md-tll span{width:34px;background:#4FC3F7;border-radius:6px 6px 0 0}.md-tll b{font-size:16px}.md-tll small{font-weight:900;font-size:12px}',
+    '.md-etq{max-width:320px;margin:6px auto;background:#fff;border:3px solid #087E83;border-radius:12px;padding:8px 12px;text-align:left}.md-etq h4{margin:0 0 6px;font-size:17px;border-radius:6px;padding:2px 4px}.md-etq p{margin:3px 0;font-size:14px;border-radius:6px;padding:2px 4px}.md-etq .on{background:#FFE082;outline:2px solid #FB8C00}' +
     '.md-mat{display:inline-block;padding:6px 12px;border-radius:10px;border:2px solid #9dbdb9;font-weight:900;font-size:.9rem;color:#253638}',
     '.md-lupa2{display:flex;align-items:center;justify-content:center;gap:6px}.md-lupa2 svg{width:62%;max-width:260px}.md-chico{font-size:2rem}.md-plato{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:8px auto;width:min(300px,100%);min-height:150px;padding:18px;border-radius:50%;background:radial-gradient(circle,#fff 55%,#E0F2F1 56%,#fff 70%);border:4px solid #9dbdb9}.md-plato span{display:flex;flex-direction:column;align-items:center}.md-plato i{font-style:normal;font-size:2.2rem}.md-plato b{font-size:.8rem}.md-plato small{font-size:.65rem;font-weight:900;padding:1px 5px;border-radius:8px}.md-plato small.pla{background:#C8E6C9}.md-plato small.ani{background:#FFCCBC}.md-plato em{font-style:normal;font-size:2.4rem;opacity:.35}',
     '.md-aros{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:6px 0}.md-aros>div{flex:1 1 120px;max-width:200px;min-height:110px;padding:8px;border:3px dashed #9dbdb9;border-radius:50px;display:flex;flex-wrap:wrap;gap:4px;justify-content:center;align-content:flex-start}.md-aros>div.on{border-style:solid;border-color:#087E83;background:#F3FBF7}.md-aros h4{width:100%;margin:0 0 4px;text-align:center;font-size:.85rem}.md-aros .md-f{min-width:0;padding:4px 6px}.md-aros .md-f i{font-size:1.6rem}.md-aros .md-f b{font-size:.7rem}',

@@ -337,6 +337,10 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Sociales | `fabrica_alf` / `fabrica_alf_x` · `art_ind` / `art_ind_x` | La fábrica de alfajores con máquinas y personas; cuadro artesanal / industrial. Práctica: ¿persona o máquina?; ¿artesanal o industrial? |
 | Sociales | `herramienta_mano` / `herramienta_mano_x` · `maquina_motor` / `maquina_motor_x` | Herramientas que se usan con la mano (palote, martillo, aguja, tijera, cuchara) y máquinas con motor. Práctica: qué herramienta usa; ¿herramienta o máquina? |
 | Sociales | `alfajores_pais` / `alfajores_pais_x` · `pueblo_fabrica` / `pueblo_fabrica_x` | Alfajores de maicena, chocolate, merengue y fruta dibujados; pueblo y ciudad. Práctica: qué alfajor es; ¿pueblo o fábrica? |
+| Sociales | `proteger_trab` / `proteger_trab_x` · `carteles_trab` / `carteles_trab_x` | Normas de seguridad: qué se pone cada trabajador y qué cuida; carteles de peligro, salida, matafuego, uso de casco y prohibido. Práctica: qué se pone; qué avisa el cartel. |
+| Sociales | `etiqueta_prod` / `etiqueta_prod_x` · `vencimiento_prod` / `vencimiento_prod_x` | Etiqueta con nombre, ingredientes, peso, vencimiento (día) y fabricante; comparar hoy con el día de vencimiento. Práctica: leer la etiqueta; ¿se puede comer? |
+| Sociales | `consumidor_der` / `consumidor_der_x` · `reclamar` / `reclamar_x` | Derechos del consumidor y cómo reclamar con respeto (también un sueldo sin pagar). Práctica: ¿se respetan?; ¿se puede reclamar? |
+| Sociales | `trabajo_antes` / `trabajo_antes_x` · `chicos_estudian` / `chicos_estudian_x` | El trabajo antes y ahora (horario, descanso, vacaciones, leyes) y los chicos no trabajan. Práctica: antes / ahora; ¿se respetan sus derechos? |
 | Sociales | `tiempo` (agregado) | con `modo: dia` y `may: true`, todo en mayúscula |
 | Sociales | `plano` / `plano_x` | plano del barrio, puntos cardinales y recorridos |
 | Sociales | `campo_ciudad` / `campo_ciudad_x` | — |

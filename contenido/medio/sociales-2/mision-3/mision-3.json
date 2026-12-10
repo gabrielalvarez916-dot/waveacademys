@@ -128,13 +128,15 @@
     }
    ],
    "carpeta": [
-    "Pista: «El albañil trabaja en una obra y se cuida la cabeza ⛑️». ¿Qué se pone?",
-    "Pista: «La cocinera se tapa el pelo para que no caiga en la comida». ¿Qué se pone?",
-    "Lola dice que las normas no sirven para nada. ¿Tiene razón?"
+    "PISTA: «EL ALBAÑIL TRABAJA EN UNA OBRA Y SE CUIDA LA CABEZA ⛑️». ¿QUÉ SE PONE?",
+    "PISTA: «LA COCINERA SE TAPA EL PELO PARA QUE NO CAIGA EN LA COMIDA». ¿QUÉ SE PONE?",
+    "BUSCÁ UN CARTEL EN TU ESCUELA O TU BARRIO. DIBUJALO Y ESCRIBÍ QUÉ AVISA.",
+    "LOLA DICE QUE LAS NORMAS NO SIRVEN PARA NADA. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -142,29 +144,29 @@
      "CASCO",
      "casco",
      "Casco",
-     "UN CASCO",
-     "un casco",
-     "Un casco",
      "EL CASCO",
      "el casco",
-     "El casco"
+     "El casco",
+     "UN CASCO",
+     "un casco",
+     "Un casco"
     ],
     [
      "GORRO",
      "gorro",
      "Gorro",
+     "EL GORRO",
+     "el gorro",
+     "El gorro",
      "UN GORRO",
      "un gorro",
      "Un gorro",
-     "GORRO Y DELANTAL",
-     "gorro y delantal",
-     "Gorro y delantal",
-     "DELANTAL",
-     "delantal",
-     "Delantal",
-     "EL GORRO",
-     "el gorro",
-     "El gorro"
+     "COFIA",
+     "cofia",
+     "Cofia"
+    ],
+    [
+     "MI DIBUJO"
     ],
     [
      "NO",
@@ -178,7 +180,79 @@
     "carpeta": [
      "CASCO.",
      "GORRO.",
-     "No: cuidan a las personas."
+     "POR EJEMPLO: SALIDA.",
+     "NO. NOS CUIDAN."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "NORMAS QUE CUIDAN",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UNA NORMA ES UNA REGLA QUE TODOS CUMPLEN; LAS NORMAS DE SEGURIDAD PROTEGEN A QUIENES TRABAJAN."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL CASCO CUIDA LA CABEZA.",
+         "LOS GUANTES CUIDAN LAS MANOS.",
+         "LAS BOTAS CUIDAN LOS PIES."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "proteger_trab",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "proteger_trab_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "CARTELES DEL TRABAJO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EN LOS LUGARES DE TRABAJO HAY CARTELES CON DIBUJOS Y COLORES QUE AVISAN PELIGROS Y MUESTRAN SALIDAS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "AMARILLO: PELIGRO.",
+         "VERDE: SALIDA.",
+         "ROJO: MATAFUEGO O PROHIBIDO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "carteles_trab",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "carteles_trab_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "NORMA",
+      "definicion": "ES UNA REGLA QUE TODOS TIENEN QUE CUMPLIR.",
+      "ejemplo": "USAR CASCO EN LA OBRA ⛑️."
+     },
+     {
+      "concepto": "PROTEGERSE",
+      "definicion": "ES PONERSE LO NECESARIO PARA NO LASTIMARSE.",
+      "ejemplo": "GUANTES 🧤 Y BOTAS 🥾."
+     },
+     {
+      "concepto": "CARTEL",
+      "definicion": "AVISA UN PELIGRO O MUESTRA POR DÓNDE SALIR.",
+      "ejemplo": "EL CARTEL VERDE DE SALIDA 🚪."
+     }
     ]
    }
   },
@@ -305,13 +379,15 @@
     }
    ],
    "carpeta": [
-    "En la etiqueta, ¿cómo se llama el producto?",
-    "¿Qué ingrediente tiene además de harina?",
-    "Lola dice que un producto vencido se puede comer igual. ¿Tiene razón?"
+    "EN LA ETIQUETA, ¿CÓMO SE LLAMA EL PRODUCTO?",
+    "¿QUÉ INGREDIENTE TIENE ADEMÁS DE HARINA?",
+    "BUSCÁ UN PRODUCTO EN TU CASA Y COPIÁ SU FECHA DE VENCIMIENTO.",
+    "LOLA DICE QUE UN PRODUCTO VENCIDO SE PUEDE COMER IGUAL. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -332,7 +408,16 @@
      "Avena",
      "LA AVENA",
      "la avena",
-     "La avena"
+     "La avena",
+     "MIEL",
+     "miel",
+     "Miel",
+     "AVENA Y MIEL",
+     "avena y miel",
+     "Avena y miel"
+    ],
+    [
+     "MI RESPUESTA"
     ],
     [
      "NO",
@@ -344,9 +429,81 @@
     "incompleto": "INGREDIENTES.",
     "solo": "La fecha que copiaste.",
     "carpeta": [
-     "Galletitas de avena.",
-     "Avena.",
-     "No: puede hacer mal."
+     "GALLETITAS DE AVENA.",
+     "AVENA.",
+     "POR EJEMPLO: VENCE EL DÍA 20.",
+     "NO. ES PELIGROSO."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LA ETIQUETA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA ETIQUETA ES EL PAPEL DEL ENVASE QUE NOS DICE QUÉ PRODUCTO ES, DE QUÉ ESTÁ HECHO Y QUIÉN LO HIZO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "TIENE EL NOMBRE.",
+         "TIENE LOS INGREDIENTES.",
+         "TIENE EL PESO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "etiqueta_prod",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "etiqueta_prod_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "LA FECHA DE VENCIMIENTO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA FECHA DE VENCIMIENTO MARCA EL ÚLTIMO DÍA EN QUE UN ALIMENTO SE PUEDE COMER SIN PELIGRO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "SI YA PASÓ, NO SE COME.",
+         "LA MIRAMOS ANTES DE COMPRAR.",
+         "SI ESTÁ VENCIDO, AVISAMOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "vencimiento_prod",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "vencimiento_prod_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "ETIQUETA",
+      "definicion": "ES LA INFORMACIÓN QUE TRAE CADA PRODUCTO.",
+      "ejemplo": "NOMBRE, INGREDIENTES Y PESO 🏷️."
+     },
+     {
+      "concepto": "INGREDIENTES",
+      "definicion": "SON LAS COSAS CON LAS QUE SE HIZO EL PRODUCTO.",
+      "ejemplo": "HARINA, AVENA Y MIEL 🍪."
+     },
+     {
+      "concepto": "VENCIDO",
+      "definicion": "YA PASÓ SU FECHA Y NO SE PUEDE COMER.",
+      "ejemplo": "VENCE EL DÍA 20 Y HOY ES 25 🚫."
+     }
     ]
    }
   },
@@ -477,13 +634,15 @@
     }
    ],
    "carpeta": [
-    "Tarjeta: «A un trabajador no le pagaron el sueldo del mes». ¿Se puede reclamar?",
-    "Tarjeta: «A un trabajador le pagaron todo a tiempo y tiene sus vacaciones». ¿Se puede reclamar?",
-    "Lola dice que para reclamar hay que gritar. ¿Tiene razón?"
+    "TARJETA: «A UN TRABAJADOR NO LE PAGARON EL SUELDO DEL MES». ¿SE PUEDE RECLAMAR?",
+    "TARJETA: «A UN TRABAJADOR LE PAGARON TODO A TIEMPO Y TIENE SUS VACACIONES». ¿SE PUEDE RECLAMAR?",
+    "ESCRIBÍ CÓMO RECLAMARÍAS SI TE VENDEN UN JUGUETE ROTO.",
+    "LOLA DICE QUE PARA RECLAMAR HAY QUE GRITAR. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -491,17 +650,17 @@
      "SÍ",
      "sí",
      "Sí",
+     "SI",
      "si",
-     "si",
-     "Si",
-     "SE PUEDE",
-     "se puede",
-     "Se puede"
+     "Si"
     ],
     [
      "NO",
      "no",
      "No"
+    ],
+    [
+     "MI RESPUESTA"
     ],
     [
      "NO",
@@ -515,7 +674,79 @@
     "carpeta": [
      "SÍ.",
      "NO.",
-     "No: con respeto."
+     "POR EJEMPLO: «HOLA, VINO ROTO. ¿ME LO CAMBIA?».",
+     "NO. SE RECLAMA CON RESPETO."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "EL CONSUMIDOR",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EL CONSUMIDOR ES QUIEN COMPRA Y USA LAS COSAS, Y TIENE DERECHOS QUE LOS NEGOCIOS DEBEN RESPETAR."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "VER EL PRECIO ANTES.",
+         "RECIBIR ALGO SANO.",
+         "QUE NOS TRATEN BIEN."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "consumidor_der",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "consumidor_der_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "RECLAMAR",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "RECLAMAR ES PEDIR QUE SE ARREGLE ALGO QUE ESTÁ MAL, COMO UN PRODUCTO ROTO O UN SUELDO QUE NO SE PAGÓ."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "SE EXPLICA QUÉ PASÓ.",
+         "SE HABLA SIN GRITAR.",
+         "LO TIENEN QUE SOLUCIONAR."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "reclamar",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "reclamar_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "CONSUMIDOR",
+      "definicion": "ES LA PERSONA QUE COMPRA Y USA UN PRODUCTO.",
+      "ejemplo": "MAMÁ COMPRA LECHE EN EL ALMACÉN 🛒."
+     },
+     {
+      "concepto": "DERECHO",
+      "definicion": "ES ALGO QUE SE TIENE QUE RESPETAR SIEMPRE.",
+      "ejemplo": "VER EL PRECIO ANTES DE COMPRAR 💲."
+     },
+     {
+      "concepto": "RECLAMO",
+      "definicion": "ES PEDIR CON RESPETO QUE ARREGLEN UN PROBLEMA.",
+      "ejemplo": "CAMBIAR UN JUGUETE ROTO 💔."
+     }
     ]
    }
   },
@@ -641,13 +872,15 @@
     }
    ],
    "carpeta": [
-    "Tarjeta: «Se lavaba la ropa a mano en el río». ¿Es de antes o de ahora?",
-    "Tarjeta: «Se lava la ropa con lavarropas automático». ¿Es de antes o de ahora?",
-    "Lola dice que los chicos tienen que trabajar. ¿Tiene razón?"
+    "TARJETA: «SE LAVABA LA ROPA A MANO EN EL RÍO». ¿ES DE ANTES O DE AHORA?",
+    "TARJETA: «SE LAVA LA ROPA CON LAVARROPAS AUTOMÁTICO». ¿ES DE ANTES O DE AHORA?",
+    "PREGUNTALE A UN ADULTO: ¿TIENE VACACIONES EN SU TRABAJO?",
+    "LOLA DICE QUE LOS CHICOS TIENEN QUE TRABAJAR. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -665,10 +898,10 @@
      "Ahora",
      "DE AHORA",
      "de ahora",
-     "De ahora",
-     "HOY",
-     "hoy",
-     "Hoy"
+     "De ahora"
+    ],
+    [
+     "MI RESPUESTA"
     ],
     [
      "NO",
@@ -680,9 +913,81 @@
     "incompleto": "VACACIONES.",
     "solo": "Lo que te contaron.",
     "carpeta": [
-     "ANTES.",
-     "AHORA.",
-     "No: estudian y juegan."
+     "DE ANTES.",
+     "DE AHORA.",
+     "POR EJEMPLO: SÍ, EN VERANO.",
+     "NO. TIENEN DERECHO A ESTUDIAR Y JUGAR."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "EL TRABAJO CAMBIÓ",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "HACE MUCHO TIEMPO SE TRABAJABA SIN HORARIO NI VACACIONES; HOY LAS LEYES CUIDAN A LOS TRABAJADORES."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "ANTES: TODO EL DÍA.",
+         "AHORA: HORARIO Y DESCANSO.",
+         "LO PIDIERON LOS TRABAJADORES."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "trabajo_antes",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "trabajo_antes_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "LOS CHICOS NO TRABAJAN",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA LEY DICE QUE LOS CHICOS NO TRABAJAN: SU DERECHO ES IR A LA ESCUELA, JUGAR Y DESCANSAR."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "ESTUDIAR.",
+         "JUGAR.",
+         "DESCANSAR."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "chicos_estudian",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "chicos_estudian_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LEY",
+      "definicion": "ES UNA NORMA DEL PAÍS QUE TODOS RESPETAN.",
+      "ejemplo": "TRABAJAR CON HORARIO 🕘."
+     },
+     {
+      "concepto": "VACACIONES",
+      "definicion": "SON DÍAS PARA DESCANSAR DEL TRABAJO.",
+      "ejemplo": "IR DE PASEO EN VERANO 🏖️."
+     },
+     {
+      "concepto": "DERECHOS DE LOS CHICOS",
+      "definicion": "LOS CHICOS ESTUDIAN, JUEGAN Y DESCANSAN.",
+      "ejemplo": "TOMI VA A LA ESCUELA 📚."
+     }
     ]
    }
   }
@@ -691,197 +996,396 @@
   "1": [
    {
     "t": "matching",
-    "p": "UNÍ CADA TRABAJO CON SU PROTECCIÓN.",
+    "p": "[[memorama]] UNÍ CADA COSA CON LO QUE CUIDA.",
     "o": {
      "izquierda": [
-      "ALBAÑIL",
-      "BOMBERA",
-      "COCINERO"
+      "⛑️ CASCO",
+      "🧤 GUANTES",
+      "🥾 BOTAS"
      ],
      "derecha": [
-      "CASCO",
-      "TRAJE ESPECIAL",
-      "GORRO"
+      "LA CABEZA",
+      "LAS MANOS",
+      "LOS PIES"
      ]
     },
     "r": {
      "pares": {
-      "ALBAÑIL": "CASCO",
-      "BOMBERA": "TRAJE ESPECIAL",
-      "COCINERO": "GORRO"
+      "⛑️ CASCO": "LA CABEZA",
+      "🧤 GUANTES": "LAS MANOS",
+      "🥾 BOTAS": "LOS PIES"
      }
     },
-    "e": "CADA UNO SE CUIDA.",
-    "n": "analizar"
+    "e": "CADA TRABAJO SE PROTEGE.",
+    "n": "aplicar"
    },
    {
-    "t": "true_false",
-    "p": "EN LA OBRA, PEDRO SE PONE CASCO: CUMPLE UNA NORMA.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "VERDADERO"
+    "t": "matching",
+    "p": "[[causas]] UNÍ CADA CARTEL CON LO QUE AVISA.",
+    "o": {
+     "izquierda": [
+      "🟨 TRIÁNGULO AMARILLO",
+      "🟩 CARTEL VERDE",
+      "🟥 CARTEL ROJO CON 🧯"
+     ],
+     "derecha": [
+      "PELIGRO",
+      "SALIDA",
+      "MATAFUEGO"
+     ]
     },
-    "e": "LA NORMA LO CUIDA.",
+    "r": {
+     "pares": {
+      "🟨 TRIÁNGULO AMARILLO": "PELIGRO",
+      "🟩 CARTEL VERDE": "SALIDA",
+      "🟥 CARTEL ROJO CON 🧯": "MATAFUEGO"
+     }
+    },
+    "e": "LOS CARTELES NOS CUIDAN.",
     "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "UNA REGLA QUE TODOS TIENEN QUE CUMPLIR ES UNA ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "NORMA"
+      ]
+     ]
+    },
+    "e": "LAS NORMAS DE SEGURIDAD NOS CUIDAN.",
+    "n": "recordar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LOLA HABLÓ DE LAS NORMAS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EL CASCO CUIDA LA CABEZA",
+      "LAS NORMAS NO SIRVEN PARA NADA",
+      "EL CARTEL VERDE MUESTRA LA SALIDA"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "LAS NORMAS NOS CUIDAN.",
+    "n": "error"
    }
   ],
   "2": [
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ DICE LA FECHA DE VENCIMIENTO?",
+    "t": "multi_select",
+    "p": "¿QUÉ TRAE UNA ETIQUETA? ELEGÍ TODOS.",
     "o": [
-     "HASTA CUÁNDO SE COME",
-     "CUÁNTO CUESTA"
+     "🏷️ EL NOMBRE",
+     "📝 LOS INGREDIENTES",
+     "📅 EL VENCIMIENTO",
+     "🎵 UNA CANCIÓN"
     ],
     "r": {
-     "correcta": "HASTA CUÁNDO SE COME"
+     "correctas": [
+      "🏷️ EL NOMBRE",
+      "📝 LOS INGREDIENTES",
+      "📅 EL VENCIMIENTO"
+     ]
     },
-    "e": "MIRALA SIEMPRE.",
+    "e": "LA ETIQUETA DA INFORMACIÓN.",
     "n": "recordar"
    },
    {
-    "t": "true_false",
-    "p": "UN PRODUCTO VENCIDO SE PUEDE COMER.",
+    "t": "classify",
+    "p": "[[esquema]] VENCE EL DÍA 15. ¿SE PUEDE COMER?",
+    "o": {
+     "elementos": [
+      "HOY ES 10",
+      "HOY ES 3",
+      "HOY ES 20",
+      "HOY ES 28"
+     ],
+     "categorias": [
+      "SE PUEDE",
+      "VENCIDO"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "HOY ES 10": "SE PUEDE",
+      "HOY ES 3": "SE PUEDE",
+      "HOY ES 20": "VENCIDO",
+      "HOY ES 28": "VENCIDO"
+     }
+    },
+    "e": "DESPUÉS DEL 15 YA ESTÁ VENCIDO.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] EN EL SÚPER, ¿QUÉ MIRAMOS ANTES DE COMPRAR?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "LA FECHA DE VENCIMIENTO",
+     "EL COLOR DEL CARRITO"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correcta": "LA FECHA DE VENCIMIENTO"
     },
-    "e": "PUEDE HACER MAL.",
+    "e": "ASÍ NO COMPRAMOS ALGO VENCIDO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LOLA HABLÓ DE LOS ALIMENTOS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "LA ETIQUETA DICE EL NOMBRE",
+      "UN PRODUCTO VENCIDO SE PUEDE COMER IGUAL",
+      "MIRAMOS LA FECHA ANTES DE COMPRAR"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "VENCIDO, NO SE COME.",
     "n": "error"
    }
   ],
   "3": [
    {
-    "t": "multiple_choice",
-    "p": "ANA COMPRA UN JUGO EN EL KIOSCO. ¿QUÉ ES ANA?",
-    "o": [
-     "CONSUMIDORA",
-     "FABRICANTE"
-    ],
-    "r": {
-     "correcta": "CONSUMIDORA"
+    "t": "classify",
+    "p": "[[esquema]] ¿SE PUEDE RECLAMAR?",
+    "o": {
+     "elementos": [
+      "💔 JUGUETE ROTO",
+      "📅 YOGUR VENCIDO",
+      "💲 PRECIO A LA VISTA",
+      "🤝 ME ATENDIERON BIEN"
+     ],
+     "categorias": [
+      "SÍ",
+      "NO"
+     ]
     },
-    "e": "COMPRA Y USA EL PRODUCTO.",
+    "r": {
+     "categorias": {
+      "💔 JUGUETE ROTO": "SÍ",
+      "📅 YOGUR VENCIDO": "SÍ",
+      "💲 PRECIO A LA VISTA": "NO",
+      "🤝 ME ATENDIERON BIEN": "NO"
+     }
+    },
+    "e": "SE RECLAMA CUANDO ALGO ESTÁ MAL.",
     "n": "aplicar"
    },
    {
     "t": "ordering",
-    "p": "ORDENÁ: CÓMO RECLAMO.",
+    "p": "[[secuencia]] ORDENÁ CÓMO SE RECLAMA.",
     "o": [
-     "ME LO CAMBIAN",
-     "VUELVO CON EL TICKET",
-     "EXPLICO CON RESPETO"
+     "✅ LO SOLUCIONAN",
+     "💔 ALGO VINO ROTO",
+     "🗣️ LO DECIMOS CON RESPETO"
     ],
     "r": {
      "orden": [
-      "VUELVO CON EL TICKET",
-      "EXPLICO CON RESPETO",
-      "ME LO CAMBIAN"
+      "💔 ALGO VINO ROTO",
+      "🗣️ LO DECIMOS CON RESPETO",
+      "✅ LO SOLUCIONAN"
      ]
     },
-    "e": "PRIMERO VUELVO.",
-    "n": "analizar"
+    "e": "SIN GRITAR.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "¿QUIÉN ES EL CONSUMIDOR?",
+    "o": [
+     "LA PERSONA QUE COMPRA Y USA",
+     "LA MÁQUINA DE LA FÁBRICA",
+     "EL CAMIÓN"
+    ],
+    "r": {
+     "correcta": "LA PERSONA QUE COMPRA Y USA"
+    },
+    "e": "¡VOS TAMBIÉN SOS CONSUMIDOR!",
+    "n": "recordar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LOLA HABLÓ DE RECLAMAR. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "SE PUEDE RECLAMAR UN JUGUETE ROTO",
+      "PARA RECLAMAR HAY QUE GRITAR",
+      "LOS PRECIOS DEBEN ESTAR A LA VISTA"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "SE RECLAMA CON RESPETO.",
+    "n": "error"
    }
   ],
   "4": [
    {
-    "t": "matching",
-    "p": "UNÍ: ¿ANTES O AHORA?",
+    "t": "classify",
+    "p": "[[esquema]] ¿ANTES O AHORA?",
     "o": {
-     "izquierda": [
-      "SIN DESCANSO",
-      "CON VACACIONES"
+     "elementos": [
+      "🧺 LAVAR EN EL RÍO",
+      "😩 TRABAJAR SIN DESCANSO",
+      "🏖️ TENER VACACIONES",
+      "🕘 TRABAJAR CON HORARIO"
      ],
-     "derecha": [
+     "categorias": [
       "ANTES",
       "AHORA"
      ]
     },
     "r": {
-     "pares": {
-      "SIN DESCANSO": "ANTES",
-      "CON VACACIONES": "AHORA"
+     "categorias": {
+      "🧺 LAVAR EN EL RÍO": "ANTES",
+      "😩 TRABAJAR SIN DESCANSO": "ANTES",
+      "🏖️ TENER VACACIONES": "AHORA",
+      "🕘 TRABAJAR CON HORARIO": "AHORA"
      }
     },
-    "e": "EL TRABAJO CAMBIÓ.",
+    "e": "LAS LEYES CAMBIARON EL TRABAJO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "¿A QUÉ TIENEN DERECHO LOS CHICOS? ELEGÍ TODOS.",
+    "o": [
+     "📚 ESTUDIAR",
+     "⚽ JUGAR",
+     "😴 DESCANSAR",
+     "🏭 TRABAJAR EN UNA FÁBRICA"
+    ],
+    "r": {
+     "correctas": [
+      "📚 ESTUDIAR",
+      "⚽ JUGAR",
+      "😴 DESCANSAR"
+     ]
+    },
+    "e": "LOS CHICOS NO TRABAJAN.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿CÓMO SE CONSIGUIERON LAS LEYES DEL TRABAJO?",
+    "o": [
+     "LOS TRABAJADORES LAS PIDIERON",
+     "APARECIERON SOLAS"
+    ],
+    "r": {
+     "correcta": "LOS TRABAJADORES LAS PIDIERON"
+    },
+    "e": "SE JUNTARON Y CON EL TIEMPO SE HICIERON LEYES.",
     "n": "analizar"
    },
    {
-    "t": "true_false",
-    "p": "LOS CHICOS TIENEN DERECHO A JUGAR.",
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ CÓMO SE HICIERON LAS LEYES.",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "📜 SE HICIERON LEYES",
+     "😩 SE TRABAJABA SIN DESCANSO",
+     "🧑‍🤝‍🧑 LOS TRABAJADORES SE JUNTARON"
     ],
     "r": {
-     "correcta": "VERDADERO"
+     "orden": [
+      "😩 SE TRABAJABA SIN DESCANSO",
+      "🧑‍🤝‍🧑 LOS TRABAJADORES SE JUNTARON",
+      "📜 SE HICIERON LEYES"
+     ]
     },
-    "e": "Y A ESTUDIAR.",
-    "n": "recordar"
+    "e": "HOY TODOS LAS RESPETAN.",
+    "n": "analizar"
    }
   ],
   "5": [
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. EL ALBAÑIL USA…",
+    "p": "[[escape]] VENCE EL DÍA 12 Y HOY ES 18. ¿QUÉ HACEMOS?",
     "o": [
-     "CASCO",
-     "MALLA"
+     "NO LO COMEMOS",
+     "LO COMEMOS",
+     "LO GUARDAMOS"
     ],
     "r": {
-     "correcta": "CASCO"
+     "correcta": "NO LO COMEMOS"
     },
-    "e": "PARA CUIDAR LA CABEZA.",
-    "tiempo": 30,
+    "e": "YA ESTÁ VENCIDO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:0,7,v,5;1,3,h,5;3,0,v,3;4,0,h,8]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) REGLA QUE TODOS CUMPLEN ___ 2) CUIDA LA CABEZA ___ 3) NORMA DEL PAÍS ___ 4) TIENE EL NOMBRE Y EL VENCIMIENTO ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "NORMA",
+       "norma"
+      ],
+      [
+       "CASCO",
+       "casco"
+      ],
+      [
+       "LEY",
+       "ley"
+      ],
+      [
+       "ETIQUETA",
+       "etiqueta"
+      ]
+     ]
+    },
+    "e": "NORMA, CASCO, LEY Y ETIQUETA.",
     "n": "recordar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. ANTES DE COMER, MIRO…",
-    "o": [
-     "EL VENCIMIENTO",
-     "EL COLOR"
-    ],
+    "t": "short_answer",
+    "p": "[[armar:GUANTES:🧤]] CUIDAN LAS MANOS AL TRABAJAR. SON LOS… ARMÁ LA PALABRA.",
+    "o": {},
     "r": {
-     "correcta": "EL VENCIMIENTO"
+     "acepta": [
+      "GUANTES",
+      "guantes",
+      "Guantes",
+      "LOS GUANTES",
+      "los guantes",
+      "Los guantes"
+     ]
     },
-    "e": "PARA COMER SANO.",
-    "tiempo": 30,
+    "e": "ES UNA NORMA DE SEGURIDAD.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. RECLAMO CON…",
+    "p": "¿CÓMO SE RECLAMA?",
     "o": [
-     "RESPETO",
-     "GRITOS"
+     "CON RESPETO",
+     "GRITANDO",
+     "ROMPIENDO COSAS"
     ],
     "r": {
-     "correcta": "RESPETO"
+     "correcta": "CON RESPETO"
     },
-    "e": "SIEMPRE.",
-    "tiempo": 30,
+    "e": "Y LO TIENEN QUE SOLUCIONAR.",
     "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. LOS CHICOS…",
-    "o": [
-     "ESTUDIAN Y JUEGAN",
-     "TRABAJAN"
-    ],
-    "r": {
-     "correcta": "ESTUDIAN Y JUEGAN"
-    },
-    "e": "ES SU DERECHO.",
-    "tiempo": 30,
-    "n": "recordar"
    }
   ]
  },
@@ -892,231 +1396,246 @@
     "t": "multiple_choice",
     "p": "¿QUÉ ES UNA NORMA?",
     "o": [
-     "UNA REGLA",
-     "UN JUEGO"
+     "UNA REGLA QUE TODOS CUMPLEN",
+     "UN JUEGO DE LA PLAZA",
+     "UNA MÁQUINA DE LA FÁBRICA"
     ],
     "r": {
-     "correcta": "UNA REGLA"
+     "correcta": "UNA REGLA QUE TODOS CUMPLEN"
     },
-    "e": "QUE TODOS CUMPLEN.",
+    "e": "LAS NORMAS NOS CUIDAN.",
     "n": "recordar"
    }
   ],
   [
    1,
    {
-    "t": "short_answer",
-    "p": "¿QUÉ SE PONE EL ALBAÑIL EN LA CABEZA?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "CASCO",
-      "casco",
-      "Casco",
-      "UN CASCO",
-      "un casco",
-      "Un casco",
-      "EL CASCO",
-      "el casco",
-      "El casco"
-     ]
-    },
-    "e": "UN CASCO.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "true_false",
-    "p": "LAS NORMAS DE SEGURIDAD NO SIRVEN.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "FALSO"
-    },
-    "e": "CUIDAN A LAS PERSONAS.",
-    "n": "error"
-   }
-  ],
-  [
-   2,
-   {
     "t": "matching",
-    "p": "UNÍ CADA PARTE DE LA ETIQUETA.",
+    "p": "UNÍ CADA TRABAJO CON LO QUE SE PONE.",
     "o": {
      "izquierda": [
-      "INGREDIENTES",
-      "VENCIMIENTO"
+      "ALBAÑIL",
+      "COCINERA",
+      "ELECTRICISTA"
      ],
      "derecha": [
-      "LO QUE TIENE",
-      "HASTA CUÁNDO SE COME"
+      "CASCO",
+      "GORRO",
+      "GUANTES ESPECIALES"
      ]
     },
     "r": {
      "pares": {
-      "INGREDIENTES": "LO QUE TIENE",
-      "VENCIMIENTO": "HASTA CUÁNDO SE COME"
+      "ALBAÑIL": "CASCO",
+      "COCINERA": "GORRO",
+      "ELECTRICISTA": "GUANTES ESPECIALES"
      }
     },
-    "e": "LEÉ LA ETIQUETA.",
+    "e": "CADA TRABAJO SE PROTEGE.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "LOLA DICE QUE LAS NORMAS NO SIRVEN PARA NADA. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, NOS CUIDAN",
+     "SÍ, NO SIRVEN",
+     "NO, SON JUEGOS"
+    ],
+    "r": {
+     "correcta": "NO, NOS CUIDAN"
+    },
+    "e": "NOS PROTEGEN EN EL TRABAJO.",
+    "n": "error"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multi_select",
+    "p": "¿QUÉ DICE UNA ETIQUETA? ELEGÍ TODOS.",
+    "o": [
+     "EL NOMBRE",
+     "LOS INGREDIENTES",
+     "EL VENCIMIENTO",
+     "TU NOMBRE"
+    ],
+    "r": {
+     "correctas": [
+      "EL NOMBRE",
+      "LOS INGREDIENTES",
+      "EL VENCIMIENTO"
+     ]
+    },
+    "e": "TRAE INFORMACIÓN DEL PRODUCTO.",
+    "n": "recordar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "VENCE EL DÍA 20 Y HOY ES EL DÍA 25. ¿SE PUEDE COMER?",
+    "o": [
+     "NO, ESTÁ VENCIDO",
+     "SÍ, ESTÁ BIEN",
+     "SÍ, SI TENÉS HAMBRE"
+    ],
+    "r": {
+     "correcta": "NO, ESTÁ VENCIDO"
+    },
+    "e": "25 YA PASÓ AL 20.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "LOLA DICE QUE UN PRODUCTO VENCIDO SE PUEDE COMER IGUAL. ¿QUÉ LE DECÍS?",
+    "o": [
+     "QUE NO, ES PELIGROSO",
+     "QUE TIENE RAZÓN",
+     "QUE SOLO LOS LUNES"
+    ],
+    "r": {
+     "correcta": "QUE NO, ES PELIGROSO"
+    },
+    "e": "VENCIDO, NO SE COME.",
+    "n": "error"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ: LA PERSONA QUE COMPRA Y USA UN PRODUCTO ES EL ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "CONSUMIDOR"
+      ]
+     ]
+    },
+    "e": "TIENE DERECHOS.",
+    "n": "recordar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "ordering",
+    "p": "ORDENÁ CÓMO SE RECLAMA.",
+    "o": [
+     "LO SOLUCIONAN",
+     "ALGO VINO ROTO",
+     "LO DECIMOS CON RESPETO"
+    ],
+    "r": {
+     "orden": [
+      "ALGO VINO ROTO",
+      "LO DECIMOS CON RESPETO",
+      "LO SOLUCIONAN"
+     ]
+    },
+    "e": "SIN GRITAR.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "LOLA DICE QUE PARA RECLAMAR HAY QUE GRITAR. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, CON RESPETO",
+     "SÍ, GRITANDO",
+     "NO, NO SE RECLAMA"
+    ],
+    "r": {
+     "correcta": "NO, CON RESPETO"
+    },
+    "e": "EXPLICAMOS QUÉ PASÓ.",
+    "n": "error"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "TARJETA: «SE LAVABA LA ROPA A MANO EN EL RÍO». ¿ES DE ANTES O DE AHORA?",
+    "o": [
+     "DE ANTES",
+     "DE AHORA",
+     "DE MAÑANA"
+    ],
+    "r": {
+     "correcta": "DE ANTES"
+    },
+    "e": "HOY USAMOS LAVARROPAS.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "¿POR QUÉ HOY LOS TRABAJADORES TIENEN VACACIONES?",
+    "o": [
+     "PORQUE LO DICE LA LEY",
+     "PORQUE NO HAY TRABAJO",
+     "PORQUE LLUEVE"
+    ],
+    "r": {
+     "correcta": "PORQUE LO DICE LA LEY"
+    },
+    "e": "LOS TRABAJADORES LO PIDIERON.",
     "n": "analizar"
    }
   ],
   [
-   2,
-   {
-    "t": "short_answer",
-    "p": "¿QUÉ FECHA HAY QUE MIRAR ANTES DE COMER?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "VENCIMIENTO",
-      "vencimiento",
-      "Vencimiento",
-      "LA DE VENCIMIENTO",
-      "la de vencimiento",
-      "La de vencimiento",
-      "LA FECHA DE VENCIMIENTO",
-      "la fecha de vencimiento",
-      "La fecha de vencimiento",
-      "EL VENCIMIENTO",
-      "el vencimiento",
-      "El vencimiento"
-     ]
-    },
-    "e": "LA DE VENCIMIENTO.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "SI LA FECHA YA PASÓ, EL PRODUCTO…",
-    "o": [
-     "NO SE COME",
-     "SE COME IGUAL"
-    ],
-    "r": {
-     "correcta": "NO SE COME"
-    },
-    "e": "ESTÁ VENCIDO.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "SI EL JUGUETE VINO ROTO…",
-    "o": [
-     "PUEDO RECLAMAR",
-     "ME LO QUEDO ASÍ"
-    ],
-    "r": {
-     "correcta": "PUEDO RECLAMAR"
-    },
-    "e": "ES MI DERECHO.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "short_answer",
-    "p": "¿QUÉ PAPEL MUESTRA QUE LO COMPRASTE AHÍ?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "TICKET",
-      "ticket",
-      "Ticket",
-      "EL TICKET",
-      "el ticket",
-      "El ticket",
-      "LA FACTURA",
-      "la factura",
-      "La factura",
-      "FACTURA",
-      "factura",
-      "Factura"
-     ]
-    },
-    "e": "EL TICKET.",
-    "n": "recordar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "true_false",
-    "p": "MATEO DICE QUE PARA RECLAMAR HAY QUE GRITAR.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "FALSO"
-    },
-    "e": "SE RECLAMA CON RESPETO.",
-    "n": "error"
-   }
-  ],
-  [
    4,
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ TIENEN HOY LOS TRABAJADORES?",
+    "t": "multi_select",
+    "p": "¿QUÉ HACEN LOS CHICOS? ELEGÍ TODOS.",
     "o": [
-     "HORARIO Y DESCANSO",
-     "NADA"
+     "ESTUDIAN",
+     "JUEGAN",
+     "DESCANSAN",
+     "TRABAJAN EN UNA FÁBRICA"
     ],
     "r": {
-     "correcta": "HORARIO Y DESCANSO"
+     "correctas": [
+      "ESTUDIAN",
+      "JUEGAN",
+      "DESCANSAN"
+     ]
     },
-    "e": "LO DICEN LAS LEYES.",
+    "e": "ES SU DERECHO.",
     "n": "recordar"
    }
   ],
   [
    4,
    {
-    "t": "short_answer",
-    "p": "¿QUÉ DÍAS SON PARA DESCANSAR DEL TRABAJO?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "VACACIONES",
-      "vacaciones",
-      "Vacaciones",
-      "LAS VACACIONES",
-      "las vacaciones",
-      "Las vacaciones"
-     ]
-    },
-    "e": "LAS VACACIONES.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "true_false",
-    "p": "JULIA DICE QUE LOS CHICOS TIENEN QUE TRABAJAR.",
+    "t": "multiple_choice",
+    "p": "LOLA DICE QUE LOS CHICOS TIENEN QUE TRABAJAR. ¿TIENE RAZÓN?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "NO, ESTUDIAN Y JUEGAN",
+     "SÍ, TODO EL DÍA",
+     "SÍ, EN LA FÁBRICA"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correcta": "NO, ESTUDIAN Y JUEGAN"
     },
-    "e": "ESTUDIAN Y JUEGAN.",
+    "e": "EL TRABAJO ES DE ADULTOS.",
     "n": "error"
    }
   ]
- ]
+ ],
+ "actualizar_preguntas": true
 }
