@@ -2292,6 +2292,74 @@
       return { cons: q[0], html: '<div class="md-emo">🧲</div>', ops: mezclar([q[1]].concat(q[2])), ok: q[1], ayuda: 'EL IMÁN ATRAE ALGUNOS METALES, DE CERCA Y SIN TOCAR.', bien: '¡SÍ! ' + q[1] + '.' }; });
   } };
 
+  // ============ EL AGUA Y LA LLUVIA (Naturales 2, misión 7): lluvia, granizo y nieve, ríos y mar, ciclo del agua y pluviómetro ============
+  var PRECX = [['🌧️', 'CAEN GOTAS DE AGUA DE LAS NUBES.', 'LLUVIA'], ['🧊', 'CAEN PIEDRITAS DE HIELO QUE GOLPEAN LOS TECHOS.', 'GRANIZO'], ['❄️', 'CAEN COPITOS BLANCOS Y TODO QUEDA BLANCO.', 'NIEVE'], ['☔', 'NECESITAMOS PARAGUAS Y SE FORMAN CHARCOS.', 'LLUVIA'], ['⛄', 'HACE MUCHO FRÍO Y PODEMOS ARMAR UN MUÑECO.', 'NIEVE']];
+  M.precip_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = PRECX[N.rot(PRECX.length, u)];
+      return { cons: q[1] + ' ¿QUÉ ES?', html: '<div class="md-emo">' + q[0] + '</div>', ops: ['🌧️ LLUVIA', '🧊 GRANIZO', '❄️ NIEVE'], ok: { LLUVIA: '🌧️ LLUVIA', GRANIZO: '🧊 GRANIZO', NIEVE: '❄️ NIEVE' }[q[2]], ayuda: 'LLUVIA: GOTAS. GRANIZO: PIEDRITAS DE HIELO. NIEVE: COPITOS BLANCOS.', bien: '¡SÍ! ES ' + q[2] + '.' }; });
+  } };
+  var AGUAS = [['🏞️', 'RÍO', 'DULCE', 'EL AGUA <b>CORRE</b> ENTRE DOS ORILLAS Y VA HACIA EL MAR.', 'EL RÍO PARANÁ'], ['🛶', 'LAGO', 'DULCE', 'EL AGUA ESTÁ <b>QUIETA</b>, RODEADA DE TIERRA. ES GRANDE Y PROFUNDO.', 'EL LAGO NAHUEL HUAPI'], ['🦆', 'LAGUNA', 'DULCE', 'COMO UN LAGO, PERO <b>MÁS CHICA</b> Y POCO PROFUNDA.', 'LAS LAGUNAS DE LA LLANURA'], ['🌊', 'MAR', 'SALADA', 'ES <b>ENORME</b> Y TIENE <b>OLAS</b>.', 'EL MAR ARGENTINO']];
+  M.aguas = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('a', 'Lugar', AGUAS.map(function (x, i) { return [i, x[1]]; }), 0), function (o) { var a = AGUAS[+(o.a || 0)] || AGUAS[0];
+      return [{ vis: '<div class="md-emo">' + a[0] + '</div><p class="md-big">' + a[1] + '</p>', txt: 'ESTO ES ' + (a[1] === 'RÍO' || a[1] === 'LAGO' || a[1] === 'MAR' ? 'UN ' : 'UNA ') + '<b>' + a[1] + '</b>.' },
+        { vis: '<div class="md-emo">' + a[0] + '</div>' + card(a[3].replace(/<\/?b>/g, '')), txt: a[3] },
+        { vis: '<div class="md-emo">' + a[0] + ' ' + (a[2] === 'DULCE' ? '🚰' : '🧂') + '</div>' + card('AGUA <b>' + a[2] + '</b>'), txt: 'SU AGUA ES <b>' + a[2] + '</b>. EN LA ARGENTINA TENEMOS ' + a[4] + '.' }]; });
+  } };
+  var AGX = [['SU AGUA ES DULCE Y CORRE ENTRE DOS ORILLAS.', 'RÍO'], ['SU AGUA ES SALADA Y TIENE OLAS GRANDES.', 'MAR'], ['SU AGUA DULCE ESTÁ QUIETA Y ES MUY GRANDE Y PROFUNDA.', 'LAGO'], ['ES ENORME, SALADA Y LLEGA HASTA LA PLAYA.', 'MAR'], ['LLEVA AGUA DULCE QUE VA HACIA EL MAR.', 'RÍO']];
+  M.aguas_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = AGX[N.rot(AGX.length, u)];
+      return { cons: 'PISTA: «' + q[0] + '» ¿QUÉ ES?', html: '<div class="md-emo">🔎</div>', ops: ['🏞️ RÍO', '🛶 LAGO', '🌊 MAR'], ok: { 'RÍO': '🏞️ RÍO', LAGO: '🛶 LAGO', MAR: '🌊 MAR' }[q[1]], ayuda: 'EL RÍO CORRE, EL LAGO ESTÁ QUIETO Y EL MAR ES SALADO CON OLAS.', bien: '¡SÍ! ES ' + (q[1] === 'MAR' ? 'EL MAR' : q[1] === 'LAGO' ? 'UN LAGO' : 'UN RÍO') + '.' }; });
+  } };
+  M.dulce_salada = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { return [{ vis: '<div class="md-emo">🏞️ 🌊</div>', txt: 'EL AGUA DEL RÍO Y LA DEL MAR <b>NO SON IGUALES</b>.' },
+      { vis: '<div class="md-emo">🏞️ 🚰</div>' + card('RÍO, LAGO Y LAGUNA: AGUA <b>DULCE</b>'), txt: 'EL AGUA DE RÍOS, LAGOS Y LAGUNAS ES <b>DULCE</b>: NO TIENE SAL. LIMPIA EN UNA PLANTA, ES LA QUE TOMAMOS.' },
+      { vis: '<div class="md-emo">🌊 🧂</div>' + card('MAR: AGUA <b>SALADA</b>'), txt: 'EL AGUA DEL MAR ES <b>SALADA</b>: TIENE MUCHA SAL. <b>NO</b> SE PUEDE TOMAR.' },
+      { vis: '<div class="md-emo">🐟 🐬</div>', txt: 'POR ESO HAY PECES DE RÍO, COMO EL DORADO, Y ANIMALES DE MAR, COMO LA BALLENA Y EL DELFÍN.' }]; });
+  } };
+  var DSX = [['🏞️', 'EL RÍO PARANÁ', 'DULCE'], ['🌊', 'EL MAR ARGENTINO', 'SALADA'], ['🛶', 'UN LAGO DEL SUR', 'DULCE'], ['🦆', 'UNA LAGUNA', 'DULCE'], ['🏖️', 'EL AGUA DE LA PLAYA DE MAR', 'SALADA']];
+  M.dulce_salada_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = DSX[N.rot(DSX.length, u)];
+      return { cons: '¿EL AGUA DE ' + q[1] + ' ES DULCE O SALADA?', html: '<div class="md-emo">' + q[0] + '</div>', ops: ['🚰 DULCE', '🧂 SALADA'], ok: q[2] === 'DULCE' ? '🚰 DULCE' : '🧂 SALADA', ayuda: 'SOLO EL MAR TIENE AGUA SALADA.', bien: '¡SÍ! ES ' + q[2] + '.' }; });
+  } };
+  var CICLOAG = [['☀️', 'EL <b>SOL</b> CALIENTA EL AGUA DEL MAR, LOS RÍOS Y LOS CHARCOS.'], ['♨️', 'EL AGUA SE <b>EVAPORA</b>: SE HACE VAPOR Y SUBE.'], ['☁️', 'ARRIBA HACE FRÍO: EL VAPOR SE <b>CONDENSA</b> Y FORMA <b>NUBES</b>.'], ['🌧️', 'LAS GOTITAS SE JUNTAN, PESAN Y <b>LLUEVE</b>.'], ['🏞️', 'EL AGUA CORRE POR LOS RÍOS Y LLEGA AL <b>MAR</b>.']];
+  function cicloD(k) { var pos = [[260, 40], [420, 120], [340, 230], [180, 230], [100, 120]], s = '<svg viewBox="0 0 520 280" class="md-svg">';
+    CICLOAG.forEach(function (c, i) { var q = pos[i], on = i < k; s += '<circle cx="' + q[0] + '" cy="' + q[1] + '" r="38" fill="' + (on ? (i === k - 1 ? '#FFE0B2' : '#E0F2F1') : '#ECEFF1') + '" stroke="' + (on ? '#087E83' : '#CFD8DC') + '" stroke-width="3"/><text x="' + q[0] + '" y="' + (q[1] + 14) + '" font-size="38" text-anchor="middle" opacity="' + (on ? 1 : .25) + '">' + c[0] + '</text>'; if (i < k - 1 || (k === 6 && i === 4)) { var n = pos[(i + 1) % 5], dx = n[0] - q[0], dy = n[1] - q[1], d = Math.sqrt(dx * dx + dy * dy), x1 = q[0] + dx / d * 44, y1 = q[1] + dy / d * 44, x2 = n[0] - dx / d * 46, y2 = n[1] - dy / d * 46; s += '<line x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '" stroke="#FB8C00" stroke-width="5"/><circle cx="' + x2 + '" cy="' + y2 + '" r="6" fill="#FB8C00"/>'; } });
+    return s + '</svg>'; }
+  M.ciclo_agua = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = CICLOAG.map(function (c, i) { return { vis: cicloD(i + 1), txt: c[1] }; }); P.push({ vis: cicloD(6) + card('<b>CICLO DEL AGUA</b>: ¡Y VUELVE A EMPEZAR!'), txt: 'DESDE EL MAR, EL SOL LA VUELVE A CALENTAR. ESE VIAJE SIN FIN SE LLAMA <b>CICLO DEL AGUA</b>.' }); return P; });
+  } };
+  M.ciclo_agua_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    ordenar(el, api, function () { return { cons: 'ORDENÁ EL VIAJE DEL AGUA.', items: ['☀️ EL SOL CALIENTA EL AGUA', '♨️ EL VAPOR SUBE', '☁️ SE FORMAN NUBES', '🌧️ LLUEVE'], bien: '¡MUY BIEN! Y DESPUÉS VUELVE A EMPEZAR.' }; });
+  } };
+  function pluvio(cm, k) { var s = '<svg viewBox="0 0 260 260" class="md-svg"><path d="M70 40 L190 40 L170 70 L90 70 Z" fill="#B3E5FC" stroke="#0277BD" stroke-width="3"/><rect x="90" y="70" width="80" height="170" fill="#E1F5FE" stroke="#0277BD" stroke-width="3" rx="6"/>';
+    if (k >= 1) s += '<rect x="92" y="' + (238 - cm * 14) + '" width="76" height="' + cm * 14 + '" fill="#4FC3F7"/>';
+    s += '<rect x="176" y="70" width="30" height="170" fill="#FFF59D" stroke="#F9A825" stroke-width="2"/>'; for (var i = 0; i <= 10; i++) s += '<line x1="176" y1="' + (238 - i * 14) + '" x2="' + (i % 5 ? 186 : 192) + '" y2="' + (238 - i * 14) + '" stroke="#5D4037" stroke-width="2"/>' + (i % 2 === 0 ? '<text x="200" y="' + (242 - i * 14) + '" font-size="12" font-weight="900">' + i + '</text>' : '');
+    if (k >= 2) s += '<line x1="80" y1="' + (238 - cm * 14) + '" x2="210" y2="' + (238 - cm * 14) + '" stroke="#E65100" stroke-width="3" stroke-dasharray="6 4"/>';
+    return s + '</svg>'; }
+  M.pluviometro = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var L = [4, 7, 2, 9];
+    escena(el, sel('c', 'Lluvia', L.map(function (x) { return [x, 'LLOVIÓ ' + x + ' CM']; }), L[0]), function (o) { var c = +(o.c || L[0]);
+      return [{ vis: pluvio(c, 0), txt: 'EL <b>PLUVIÓMETRO</b> ES UN FRASCO QUE <b>JUNTA LA LLUVIA</b>. TOMI LO ARMÓ CON UNA BOTELLA Y UNA REGLA.' },
+        { vis: pluvio(c, 1), txt: 'LLOVIÓ Y LA BOTELLA SE LLENÓ UN POCO DE AGUA.' },
+        { vis: pluvio(c, 2), txt: 'MIRAMOS HASTA DÓNDE LLEGA EL AGUA EN LA REGLA: AL <b>' + c + '</b>.' },
+        { vis: pluvio(c, 2) + card('LLOVIÓ <b>' + c + ' CM</b> · ¡LO ANOTAMOS!'), txt: 'LLOVIÓ <b>' + c + ' CENTÍMETROS</b>. TOMI LO ANOTA Y VACÍA LA BOTELLA.' }]; });
+  } };
+  M.pluviometro_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    respuesta(el, api, function () { var c = R(1, 10); return { cons: '¿CUÁNTOS CENTÍMETROS LLOVIÓ? MIRÁ LA REGLA.', html: pluvio(c, 2), campos: [{ v: c }], ayuda: 'SEGUÍ LA LÍNEA NARANJA HASTA LA REGLA Y CONTÁ LAS RAYITAS.', bien: '¡MUY BIEN! LLOVIÓ ' + c + ' CM.' }; });
+  } };
+  var DIASLL = ['LUNES', 'MARTES', 'MIÉRCOLES', 'JUEVES', 'VIERNES'], TLL = [[3, 0, 8, 5, 1], [6, 2, 0, 9, 4], [0, 7, 3, 0, 10]];
+  function tablaLl(v, k, hi) { return '<div class="md-tll">' + v.map(function (x, i) { return '<div class="' + (hi === i ? 'on' : '') + '"><span style="height:' + (i < k ? x * 12 : 0) + 'px"></span><b>' + (i < k ? x : '') + '</b><small>' + DIASLL[i].slice(0, 3) + '</small></div>'; }).join('') + '</div>'; }
+  M.tabla_lluvia = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('s', 'Semana', TLL.map(function (x, i) { return [i, 'SEMANA ' + (i + 1)]; }), 0), function (o) { var v = TLL[+(o.s || 0)] || TLL[0], mx = v.indexOf(Math.max.apply(null, v)), cero = v.indexOf(0), P = [{ vis: tablaLl(v, 0), txt: 'TOMI ANOTA CADA DÍA CUÁNTO LLOVIÓ, EN CENTÍMETROS.' }];
+      [1, 3, 5].forEach(function (k) { P.push({ vis: tablaLl(v, k), txt: 'VA COMPLETANDO LA TABLA: ' + DIASLL.slice(0, k).map(function (d, i) { return d + ' ' + v[i]; }).join(', ') + '.' }); });
+      P.push({ vis: tablaLl(v, 5, mx), txt: 'LA BARRA MÁS ALTA ES LA DEL <b>' + DIASLL[mx] + '</b>: ESE DÍA LLOVIÓ MÁS.' });
+      P.push({ vis: tablaLl(v, 5, cero) + card('0 = <b>NO LLOVIÓ</b>'), txt: 'EL <b>' + DIASLL[cero] + '</b> MARCÓ 0: <b>NO LLOVIÓ</b>.' });
+      return P; });
+  } };
+  M.tabla_lluvia_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    elegir(el, api, function () { var v = mezclar([0, R(1, 3), R(4, 6), R(7, 8), 10]), q = pick(['MAS', 'CERO', 'MENOS']), idx = q === 'MAS' ? v.indexOf(10) : q === 'CERO' ? v.indexOf(0) : v.indexOf(Math.min.apply(null, v.filter(function (x) { return x > 0; })));
+      return { cons: q === 'MAS' ? '¿QUÉ DÍA LLOVIÓ MÁS?' : q === 'CERO' ? '¿QUÉ DÍA NO LLOVIÓ?' : '¿QUÉ DÍA LLOVIÓ MENOS, SIN CONTAR EL QUE NO LLOVIÓ?', html: tablaLl(v, 5), ops: DIASLL, ok: DIASLL[idx], ayuda: 'MIRÁ LA ALTURA DE LAS BARRAS Y LOS NÚMEROS.', bien: '¡SÍ! EL ' + DIASLL[idx] + ' (' + v[idx] + ' CM).' }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);
@@ -3608,6 +3676,7 @@
     '.md-par{display:flex;gap:20px;justify-content:center;align-items:flex-end;margin:8px 0}.md-par span{display:flex;flex-direction:column;align-items:center;font-weight:900}.md-par i{font-style:normal;font-size:84px;line-height:1}.md-par span.ch i{font-size:46px}.md-muchos{font-size:2.2rem;letter-spacing:.1em;max-width:380px;margin:0 auto;word-break:break-all}',
     '.md-reg{margin:6px auto;border-collapse:collapse;font-weight:800;font-size:15px}.md-reg th{background:#E0F2F1;padding:4px 10px;border:2px solid #B2DFDB}.md-reg td{border:2px solid #CFD8DC;padding:4px 10px;text-align:center;min-width:40px;height:30px}.md-reg tr.on td{background:#FFF3E0}',
     '.md-iman{display:flex;align-items:center;justify-content:center;gap:0;margin:10px 0;font-size:54px}.md-iman i{display:block;width:180px;transition:width .5s}.md-iman i.cerca{width:70px}.md-iman.pega i{width:0}',
+    '.md-tll{display:flex;gap:10px;justify-content:center;align-items:flex-end;height:170px;margin:8px auto;padding:6px;border-bottom:3px solid #37474F}.md-tll div{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;width:56px;border-radius:8px}.md-tll div.on{background:#FFF3E0}.md-tll span{width:34px;background:#4FC3F7;border-radius:6px 6px 0 0}.md-tll b{font-size:16px}.md-tll small{font-weight:900;font-size:12px}',
     '.md-mat{display:inline-block;padding:6px 12px;border-radius:10px;border:2px solid #9dbdb9;font-weight:900;font-size:.9rem;color:#253638}',
     '.md-lupa2{display:flex;align-items:center;justify-content:center;gap:6px}.md-lupa2 svg{width:62%;max-width:260px}.md-chico{font-size:2rem}.md-plato{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:8px auto;width:min(300px,100%);min-height:150px;padding:18px;border-radius:50%;background:radial-gradient(circle,#fff 55%,#E0F2F1 56%,#fff 70%);border:4px solid #9dbdb9}.md-plato span{display:flex;flex-direction:column;align-items:center}.md-plato i{font-style:normal;font-size:2.2rem}.md-plato b{font-size:.8rem}.md-plato small{font-size:.65rem;font-weight:900;padding:1px 5px;border-radius:8px}.md-plato small.pla{background:#C8E6C9}.md-plato small.ani{background:#FFCCBC}.md-plato em{font-style:normal;font-size:2.4rem;opacity:.35}',
     '.md-aros{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:6px 0}.md-aros>div{flex:1 1 120px;max-width:200px;min-height:110px;padding:8px;border:3px dashed #9dbdb9;border-radius:50px;display:flex;flex-wrap:wrap;gap:4px;justify-content:center;align-content:flex-start}.md-aros>div.on{border-style:solid;border-color:#087E83;background:#F3FBF7}.md-aros h4{width:100%;margin:0 0 4px;text-align:center;font-size:.85rem}.md-aros .md-f{min-width:0;padding:4px 6px}.md-aros .md-f i{font-size:1.6rem}.md-aros .md-f b{font-size:.7rem}',

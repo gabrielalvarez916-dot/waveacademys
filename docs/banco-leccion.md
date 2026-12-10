@@ -324,6 +324,10 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Naturales | `patada` / `patada_x` · `frenar` / `frenar_x` | Fuerza fuerte o suave (llega lejos o cerca) y frenar también es fuerza. Práctica: con qué fuerza; ¿la mueve o la frena? |
 | Naturales | `rozamiento` / `rozamiento_x` · `no_resbalar` / `resbala_x` | El autito en hielo, cerámica y alfombra; suelas con dibujo para no resbalar. Práctica: dónde frena más; ¿resbala mucho o poco? |
 | Naturales | `iman_atrae` / `iman_atrae_x` · `iman_distancia` / `iman_usos_x` | Qué atrae el imán (metales sí; papel, madera, vidrio no) y que atrae sin tocar. Práctica: ¿lo atrae?; preguntas sobre imanes. |
+| Naturales | `precip_x` | ¿Lluvia, granizo o nieve? Solo ejercicio. |
+| Naturales | `aguas` / `aguas_x` · `dulce_salada` / `dulce_salada_x` | Río, lago, laguna y mar (corre, quieta, olas) y agua dulce o salada. Práctica: por la pista, qué es; ¿dulce o salada? |
+| Naturales | `ciclo_agua` / `ciclo_agua_x` | El ciclo del agua en un círculo con flechas: sol, vapor, nubes, lluvia, río y mar. Práctica: ordenar el viaje del agua. |
+| Naturales | `pluviometro` / `pluviometro_x` · `tabla_lluvia` / `tabla_lluvia_x` | Pluviómetro con regla (leer los cm) y tabla de lluvia de la semana con barras. Práctica: cuántos cm; qué día llovió más o no llovió. |
 | Sociales | `tiempo` (agregado) | con `modo: dia` y `may: true`, todo en mayúscula |
 | Sociales | `plano` / `plano_x` | plano del barrio, puntos cardinales y recorridos |
 | Sociales | `campo_ciudad` / `campo_ciudad_x` | — |

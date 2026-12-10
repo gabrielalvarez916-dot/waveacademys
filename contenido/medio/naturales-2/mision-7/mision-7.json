@@ -128,33 +128,32 @@
     }
    ],
    "carpeta": [
-    "Tarjetas de la lluvia: LLUEVE · GOTITAS EN LA NUBE · CHARCOS. ¿Qué pasa primero?",
-    "¿Qué pasa al final?",
-    "Tomi dice que las nubes son de algodón. ¿Tiene razón?"
+    "TARJETAS: LLUEVE · GOTITAS EN LA NUBE · CHARCOS. ¿QUÉ PASA PRIMERO?",
+    "¿QUÉ PASA AL FINAL?",
+    "MIRÁ EL CIELO HOY. DIBUJÁ LAS NUBES. ¿SON BLANCAS O GRISES?",
+    "TOMI DICE QUE LAS NUBES SON DE ALGODÓN. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
-    "analizar",
+    "aplicar",
+    "aplicar",
     "analizar",
     "error"
    ],
    "respuestas_carpeta": [
     [
      "GOTITAS EN LA NUBE",
-     "gotitas en la nube",
-     "Gotitas en la nube",
-     "LAS GOTITAS EN LA NUBE",
-     "las gotitas en la nube",
-     "Las gotitas en la nube"
+     "GOTITAS",
+     "LAS GOTITAS"
     ],
     [
-     "LLUEVE",
-     "llueve",
-     "Llueve"
+     "CHARCOS",
+     "LOS CHARCOS"
     ],
     [
-     "NO",
-     "no",
-     "No"
+     "MI DIBUJO"
+    ],
+    [
+     "NO"
     ]
    ],
    "soluciones": {
@@ -162,8 +161,80 @@
     "solo": "Cómo eran las nubes.",
     "carpeta": [
      "GOTITAS EN LA NUBE.",
-     "Llueve.",
-     "No: son gotitas de agua."
+     "CHARCOS.",
+     "SI SON GRISES, PUEDE LLOVER.",
+     "NO. SON GOTITAS DE AGUA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LAS NUBES",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UNA NUBE ES UN MONTÓN DE GOTITAS DE AGUA MUY CHIQUITAS QUE FLOTAN JUNTAS EN EL CIELO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LAS NUBES BLANCAS TIENEN POCA AGUA.",
+         "LAS NUBES GRISES ESTÁN CARGADAS DE AGUA.",
+         "NO SON DE ALGODÓN NI DE HUMO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "nubes",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "nubes_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "LLUVIA, GRANIZO Y NIEVE",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CUANDO LAS GOTITAS DE LA NUBE SE JUNTAN Y PESAN, CAEN COMO LLUVIA; SI ARRIBA HACE MUCHO FRÍO, CAEN COMO GRANIZO O NIEVE."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA LLUVIA SON GOTAS DE AGUA.",
+         "EL GRANIZO SON PIEDRITAS DE HIELO.",
+         "LA NIEVE SON COPITOS BLANCOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "lluvia",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "precip_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "NUBE",
+      "definicion": "ES UN MONTÓN DE GOTITAS DE AGUA JUNTAS EN EL CIELO.",
+      "ejemplo": "UNA NUBE GRIS ☁️ ESTÁ CARGADA DE AGUA."
+     },
+     {
+      "concepto": "LLUVIA",
+      "definicion": "LAS GOTITAS SE JUNTAN, PESAN Y CAEN.",
+      "ejemplo": "DESPUÉS DE LLOVER 🌧️ QUEDAN CHARCOS."
+     },
+     {
+      "concepto": "GRANIZO Y NIEVE",
+      "definicion": "SI ARRIBA HACE MUCHO FRÍO, EL AGUA CAE CONGELADA.",
+      "ejemplo": "LA NIEVE ❄️ CAE EN COPITOS."
+     }
     ]
    }
   },
@@ -290,51 +361,32 @@
     }
    ],
    "carpeta": [
-    "Pista: «Su agua es dulce y corre entre dos orillas». ¿Río o mar?",
-    "Pista: «Su agua es salada y tiene olas grandes». ¿Río o mar?",
-    "Tomi dice que el agua del río es salada. ¿Tiene razón?"
+    "PISTA: «SU AGUA ES DULCE Y CORRE ENTRE DOS ORILLAS». ¿RÍO O MAR?",
+    "PISTA: «SU AGUA ES SALADA Y TIENE OLAS GRANDES». ¿RÍO O MAR?",
+    "¿HAY UN RÍO, LAGO O LAGUNA CERCA DE DONDE VIVÍS? ¿CÓMO SE LLAMA?",
+    "TOMI DICE QUE EL AGUA DEL RÍO ES SALADA. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
-    "analizar",
+    "aplicar",
+    "aplicar",
     "analizar",
     "error"
    ],
    "respuestas_carpeta": [
     [
      "RÍO",
-     "río",
-     "Río",
-     "rio",
-     "rio",
-     "Rio",
-     "UN RÍO",
-     "un río",
-     "Un río",
-     "un rio",
-     "un rio",
-     "Un rio",
-     "EL RÍO",
-     "el río",
-     "El río",
-     "el rio",
-     "el rio",
-     "El rio"
+     "RIO",
+     "EL RÍO"
     ],
     [
      "MAR",
-     "mar",
-     "Mar",
-     "EL MAR",
-     "el mar",
-     "El mar",
-     "UN MAR",
-     "un mar",
-     "Un mar"
+     "EL MAR"
     ],
     [
-     "NO",
-     "no",
-     "No"
+     "MI RESPUESTA"
+    ],
+    [
+     "NO"
     ]
    ],
    "soluciones": {
@@ -343,7 +395,79 @@
     "carpeta": [
      "RÍO.",
      "MAR.",
-     "No: es dulce."
+     "POR EJEMPLO: EL RÍO PARANÁ.",
+     "NO. ES DULCE; LA SALADA ES LA DEL MAR."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "RÍOS, LAGOS Y LAGUNAS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EN LA TIERRA HAY AGUA EN RÍOS, LAGOS Y LAGUNAS: EN EL RÍO EL AGUA CORRE Y EN EL LAGO Y LA LAGUNA ESTÁ QUIETA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL PARANÁ ES UN RÍO MUY LARGO.",
+         "EL NAHUEL HUAPI ES UN LAGO DEL SUR.",
+         "LA LAGUNA ES MÁS CHICA QUE EL LAGO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "aguas",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "aguas_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "AGUA DULCE Y AGUA SALADA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EL AGUA DE RÍOS, LAGOS Y LAGUNAS ES DULCE; LA DEL MAR ES SALADA Y NO SE PUEDE TOMAR."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL MAR ARGENTINO TIENE AGUA SALADA.",
+         "EL DORADO VIVE EN EL RÍO.",
+         "LA BALLENA VIVE EN EL MAR."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "dulce_salada",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "dulce_salada_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "RÍO",
+      "definicion": "SU AGUA DULCE CORRE ENTRE DOS ORILLAS.",
+      "ejemplo": "EL RÍO PARANÁ 🏞️."
+     },
+     {
+      "concepto": "LAGO Y LAGUNA",
+      "definicion": "TIENEN AGUA DULCE QUIETA, RODEADA DE TIERRA.",
+      "ejemplo": "EL LAGO NAHUEL HUAPI 🛶."
+     },
+     {
+      "concepto": "MAR",
+      "definicion": "ES ENORME, CON OLAS Y AGUA SALADA.",
+      "ejemplo": "EL MAR ARGENTINO 🌊."
+     }
     ]
    }
   },
@@ -470,33 +594,32 @@
     }
    ],
    "carpeta": [
-    "Tarjetas del ciclo del agua: EL VAPOR SUBE · EL SOL CALIENTA EL AGUA · SE FORMAN NUBES. ¿Qué va primero?",
-    "¿Qué va después de SE FORMAN NUBES?",
-    "Tomi dice que el agua del charco se pierde para siempre. ¿Tiene razón?"
+    "TARJETAS: EL VAPOR SUBE · EL SOL CALIENTA EL AGUA · SE FORMAN NUBES. ¿QUÉ VA PRIMERO?",
+    "¿QUÉ VA DESPUÉS DE «SE FORMAN NUBES»?",
+    "DIBUJÁ EL CICLO DEL AGUA CON FLECHAS.",
+    "TOMI DICE QUE EL AGUA DEL CHARCO SE PIERDE PARA SIEMPRE. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
-    "analizar",
+    "aplicar",
+    "aplicar",
     "analizar",
     "error"
    ],
    "respuestas_carpeta": [
     [
      "EL SOL CALIENTA EL AGUA",
-     "el sol calienta el agua",
-     "El sol calienta el agua",
-     "EL SOL CALIENTA",
-     "el sol calienta",
-     "El sol calienta"
+     "EL SOL"
     ],
     [
      "LLUEVE",
-     "llueve",
-     "Llueve"
+     "LLUVIA",
+     "LA LLUVIA"
     ],
     [
-     "NO",
-     "no",
-     "No"
+     "MI DIBUJO"
+    ],
+    [
+     "NO"
     ]
    ],
    "soluciones": {
@@ -504,8 +627,80 @@
     "solo": "Tu dibujo del ciclo.",
     "carpeta": [
      "EL SOL CALIENTA EL AGUA.",
-     "Llueve.",
-     "No: sube y vuelve a caer."
+     "LLUEVE.",
+     "SOL ➜ VAPOR ➜ NUBES ➜ LLUVIA ➜ RÍO ➜ MAR.",
+     "NO. SE EVAPORA Y VUELVE CON LA LLUVIA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "EL AGUA SUBE AL CIELO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CON EL CALOR DEL SOL EL AGUA SE EVAPORA: SE HACE VAPOR Y SUBE AL AIRE, AUNQUE NO LA VEAMOS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL SOL CALIENTA EL MAR Y LOS CHARCOS.",
+         "EL VAPOR SUBE.",
+         "ARRIBA HACE FRÍO Y SE CONDENSA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "evaporar",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "evap_cond_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "EL CICLO DEL AGUA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EL CICLO DEL AGUA ES SU VIAJE SIN FIN: SE EVAPORA, FORMA NUBES, LLUEVE, CORRE AL MAR Y VUELVE A EMPEZAR."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL AGUA NUNCA SE PIERDE.",
+         "SIEMPRE ESTÁ VIAJANDO.",
+         "EL SOL LA HACE SUBIR."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "ciclo_agua",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "ciclo_agua_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "EVAPORAR",
+      "definicion": "CON EL CALOR DEL SOL, EL AGUA SE HACE VAPOR Y SUBE.",
+      "ejemplo": "EL CHARCO ☀️ SE SECA."
+     },
+     {
+      "concepto": "CONDENSAR",
+      "definicion": "ARRIBA HACE FRÍO Y EL VAPOR FORMA NUBES.",
+      "ejemplo": "EL VAPOR ♨️ SE HACE NUBE ☁️."
+     },
+     {
+      "concepto": "CICLO DEL AGUA",
+      "definicion": "ES EL VIAJE DEL AGUA QUE SIEMPRE VUELVE A EMPEZAR.",
+      "ejemplo": "MAR ➜ NUBE ➜ LLUVIA ➜ RÍO ➜ MAR."
+     }
     ]
    }
   },
@@ -628,51 +823,113 @@
     }
    ],
    "carpeta": [
-    "Tabla de lluvia de Tomi: lunes 2 mm, martes 0 mm, miércoles 15 mm, jueves 5 mm. ¿Qué día llovió más?",
-    "Lluvia de la semana: lunes 2 mm, martes 5 mm, miércoles 15 mm, jueves 3 mm, viernes 0 mm. ¿Qué día no llovió?",
-    "Tomi dice que el lunes llovió más que el miércoles. ¿Tiene razón?"
+    "TABLA DE TOMI: LUNES 2, MARTES 0, MIÉRCOLES 15, JUEVES 5. ¿QUÉ DÍA LLOVIÓ MÁS?",
+    "EN ESA TABLA, ¿QUÉ DÍA NO LLOVIÓ?",
+    "CON UN ADULTO, ARMÁ TU PLUVIÓMETRO Y ANOTÁ LA PRÓXIMA LLUVIA.",
+    "TOMI DICE QUE EL LUNES (2) LLOVIÓ MÁS QUE EL MIÉRCOLES (15). ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
-    "analizar",
     "aplicar",
+    "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
     [
      "MIÉRCOLES",
-     "miércoles",
-     "Miércoles",
-     "miercoles",
-     "miercoles",
-     "Miercoles",
-     "EL MIÉRCOLES",
-     "el miércoles",
-     "El miércoles",
-     "el miercoles",
-     "el miercoles",
-     "El miercoles"
+     "MIERCOLES",
+     "EL MIÉRCOLES"
     ],
     [
-     "VIERNES",
-     "viernes",
-     "Viernes",
-     "EL VIERNES",
-     "el viernes",
-     "El viernes"
+     "MARTES",
+     "EL MARTES"
     ],
     [
-     "NO",
-     "no",
-     "No"
+     "MI MEDICIÓN"
+    ],
+    [
+     "NO"
     ]
    ],
    "soluciones": {
     "incompleto": "LLOVIÓ.",
     "solo": "Lo que anotaste.",
     "carpeta": [
-     "MIÉRCOLES.",
-     "VIERNES.",
-     "No: el miércoles llovió más."
+     "EL MIÉRCOLES.",
+     "EL MARTES.",
+     "POR EJEMPLO: LLOVIÓ 3 CM.",
+     "NO. 15 ES MÁS QUE 2."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "EL PLUVIÓMETRO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA SABER CUÁNTA AGUA CAYÓ USAMOS UN PLUVIÓMETRO: UN RECIPIENTE QUE LA RECOGE Y UNA REGLA QUE MARCA SU ALTURA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "SE PUEDE ARMAR CON UNA BOTELLA CORTADA.",
+         "SE DEJA AFUERA, LEJOS DE LOS TECHOS.",
+         "DESPUÉS DE LEER, SE VACÍA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "pluviometro",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "pluviometro_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "LA TABLA DE LLUVIA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EN UNA TABLA ANOTAMOS CUÁNTO LLUEVE CADA DÍA; ASÍ COMPARAMOS QUÉ DÍA LLOVIÓ MÁS Y CUÁL NO LLOVIÓ."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA BARRA MÁS ALTA ES EL DÍA QUE MÁS LLOVIÓ.",
+         "UN CERO QUIERE DECIR QUE NO LLOVIÓ.",
+         "ANOTAMOS TODOS LOS DÍAS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "tabla_lluvia",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "tabla_lluvia_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "PLUVIÓMETRO",
+      "definicion": "ES UN FRASCO QUE JUNTA LA LLUVIA PARA MEDIRLA.",
+      "ejemplo": "UNA BOTELLA CON UNA REGLA 📏."
+     },
+     {
+      "concepto": "MEDIR",
+      "definicion": "MIRAMOS HASTA DÓNDE LLEGA EL AGUA EN LA REGLA.",
+      "ejemplo": "LLEGA AL 4: LLOVIÓ 4 CM."
+     },
+     {
+      "concepto": "TABLA",
+      "definicion": "ANOTAMOS LA LLUVIA DE CADA DÍA PARA COMPARAR.",
+      "ejemplo": "EL DÍA CON 0 NO LLOVIÓ."
+     }
     ]
    }
   }
@@ -681,65 +938,137 @@
   "1": [
    {
     "t": "ordering",
-    "p": "ORDENÁ: CÓMO LLUEVE.",
+    "p": "[[etapas]] ORDENÁ CÓMO LLUEVE.",
     "o": [
-     "LLUEVE",
-     "GOTITAS EN LA NUBE",
-     "SE HACEN PESADAS"
+     "💧 CHARCOS EN EL PATIO",
+     "☁️ GOTITAS EN LA NUBE",
+     "🌧️ LLUEVE"
     ],
     "r": {
      "orden": [
-      "GOTITAS EN LA NUBE",
-      "SE HACEN PESADAS",
-      "LLUEVE"
+      "☁️ GOTITAS EN LA NUBE",
+      "🌧️ LLUEVE",
+      "💧 CHARCOS EN EL PATIO"
      ]
     },
-    "e": "PRIMERO LAS GOTITAS.",
-    "n": "analizar"
+    "e": "PRIMERO LAS GOTITAS, AL FINAL LOS CHARCOS.",
+    "n": "aplicar"
    },
    {
-    "t": "true_false",
-    "p": "LAS NUBES SON DE GOTITAS DE AGUA.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "VERDADERO"
-    },
-    "e": "MUCHAS GOTITAS JUNTAS.",
-    "n": "recordar"
-   }
-  ],
-  "2": [
-   {
     "t": "matching",
-    "p": "UNÍ CADA LUGAR CON CÓMO ES.",
+    "p": "[[memorama]] UNÍ CADA UNO CON LO QUE ES.",
     "o": {
      "izquierda": [
-      "RÍO",
-      "LAGO",
-      "MAR"
+      "🌧️ LLUVIA",
+      "🧊 GRANIZO",
+      "❄️ NIEVE"
      ],
      "derecha": [
-      "CORRE",
-      "QUIETO",
-      "SALADO"
+      "GOTAS DE AGUA",
+      "PIEDRITAS DE HIELO",
+      "COPITOS BLANCOS"
      ]
     },
     "r": {
      "pares": {
-      "RÍO": "CORRE",
-      "LAGO": "QUIETO",
-      "MAR": "SALADO"
+      "🌧️ LLUVIA": "GOTAS DE AGUA",
+      "🧊 GRANIZO": "PIEDRITAS DE HIELO",
+      "❄️ NIEVE": "COPITOS BLANCOS"
      }
     },
-    "e": "CADA UNO ES DISTINTO.",
-    "n": "analizar"
+    "e": "SI HACE MUCHO FRÍO, CAE CONGELADA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] LA NUBE TIENE MUCHAS ___ DE AGUA.",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "GOTITAS",
+       "GOTAS"
+      ]
+     ]
+    },
+    "e": "SON MUY CHIQUITAS.",
+    "n": "recordar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI HABLÓ DE LAS NUBES. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "LAS NUBES GRISES TRAEN LLUVIA",
+      "LAS NUBES SON DE ALGODÓN",
+      "LA NIEVE CAE CON FRÍO"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "SON GOTITAS DE AGUA.",
+    "n": "error"
+   }
+  ],
+  "2": [
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿AGUA DULCE O SALADA?",
+    "o": {
+     "elementos": [
+      "🏞️ RÍO",
+      "🛶 LAGO",
+      "🦆 LAGUNA",
+      "🌊 MAR"
+     ],
+     "categorias": [
+      "DULCE",
+      "SALADA"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🏞️ RÍO": "DULCE",
+      "🛶 LAGO": "DULCE",
+      "🦆 LAGUNA": "DULCE",
+      "🌊 MAR": "SALADA"
+     }
+    },
+    "e": "SOLO EL MAR ES SALADO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] UNÍ CADA LUGAR CON CÓMO ES SU AGUA.",
+    "o": {
+     "izquierda": [
+      "🏞️ RÍO",
+      "🛶 LAGO",
+      "🌊 MAR"
+     ],
+     "derecha": [
+      "CORRE",
+      "ESTÁ QUIETA",
+      "TIENE OLAS"
+     ]
+    },
+    "r": {
+     "pares": {
+      "🏞️ RÍO": "CORRE",
+      "🛶 LAGO": "ESTÁ QUIETA",
+      "🌊 MAR": "TIENE OLAS"
+     }
+    },
+    "e": "CADA LUGAR ES DISTINTO.",
+    "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "¿DÓNDE HAY AGUA SALADA?",
+    "p": "[[comparar]] ¿DÓNDE VIVE LA BALLENA?",
     "o": [
      "EN EL MAR",
      "EN EL RÍO"
@@ -747,136 +1076,234 @@
     "r": {
      "correcta": "EN EL MAR"
     },
-    "e": "SOLO EL MAR ES SALADO.",
+    "e": "ES UN ANIMAL DE AGUA SALADA.",
     "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] SOFI HABLÓ DEL AGUA. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EL MAR TIENE OLAS",
+      "EL AGUA DEL RÍO ES SALADA",
+      "EL LAGO TIENE AGUA QUIETA"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "EL AGUA DEL RÍO ES DULCE.",
+    "n": "error"
    }
   ],
   "3": [
    {
     "t": "ordering",
-    "p": "ORDENÁ EL CICLO.",
+    "p": "[[etapas]] ORDENÁ EL CICLO DEL AGUA.",
     "o": [
-     "SE FORMAN NUBES",
-     "LLUEVE",
-     "EL SOL CALIENTA EL AGUA"
+     "🌧️ LLUEVE",
+     "☀️ EL SOL CALIENTA EL MAR",
+     "☁️ SE FORMAN NUBES",
+     "♨️ EL VAPOR SUBE"
     ],
     "r": {
      "orden": [
-      "EL SOL CALIENTA EL AGUA",
-      "SE FORMAN NUBES",
-      "LLUEVE"
+      "☀️ EL SOL CALIENTA EL MAR",
+      "♨️ EL VAPOR SUBE",
+      "☁️ SE FORMAN NUBES",
+      "🌧️ LLUEVE"
      ]
     },
-    "e": "EMPIEZA EL SOL.",
+    "e": "Y VUELVE A EMPEZAR.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] DESPUÉS DE LAS NUBES… ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "LLUEVE",
+       "LLUVIA"
+      ]
+     ]
+    },
+    "e": "LAS GOTITAS PESAN Y CAEN.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿ADÓNDE VA EL AGUA DEL CHARCO AL SOL?",
+    "o": [
+     "SUBE COMO VAPOR",
+     "DESAPARECE PARA SIEMPRE"
+    ],
+    "r": {
+     "correcta": "SUBE COMO VAPOR"
+    },
+    "e": "Y DESPUÉS FORMA NUBES.",
     "n": "analizar"
    },
    {
-    "t": "true_false",
-    "p": "EL AGUA DEL CHARCO SE PIERDE PARA SIEMPRE.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "FALSO"
+    "t": "tap_text",
+    "p": "[[error]] TOMI HABLÓ DEL CICLO DEL AGUA. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EL SOL CALIENTA EL AGUA",
+      "EL AGUA DEL CHARCO SE PIERDE PARA SIEMPRE",
+      "EL VAPOR FORMA NUBES"
+     ],
+     "modo": "lineas"
     },
-    "e": "SUBE Y VUELVE A CAER.",
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "EL AGUA VUELVE CON LA LLUVIA.",
     "n": "error"
    }
   ],
   "4": [
    {
-    "t": "multiple_choice",
-    "p": "¿PARA QUÉ SIRVE EL PLUVIÓMETRO?",
-    "o": [
-     "PARA MEDIR LA LLUVIA",
-     "PARA REGAR"
-    ],
-    "r": {
-     "correcta": "PARA MEDIR LA LLUVIA"
-    },
-    "e": "JUNTA EL AGUA.",
-    "n": "recordar"
-   },
-   {
-    "t": "short_answer",
-    "p": "LUNES 2 CM, MIÉRCOLES 5 CM. ¿QUÉ DÍA LLOVIÓ MÁS?",
+    "t": "numeric",
+    "p": "[[problema]] EL AGUA DEL PLUVIÓMETRO LLEGA AL 6 DE LA REGLA. ¿CUÁNTOS CM LLOVIÓ?",
     "o": {},
     "r": {
      "acepta": [
-      "MIÉRCOLES",
-      "miércoles",
-      "Miércoles",
-      "miercoles",
-      "miercoles",
-      "Miercoles",
-      "EL MIÉRCOLES",
-      "el miércoles",
-      "El miércoles",
-      "el miercoles",
-      "el miercoles",
-      "El miercoles"
+      6
      ]
     },
-    "e": "EL MIÉRCOLES.",
+    "e": "LLOVIÓ 6 CM.",
+    "n": "aplicar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ LOS DÍAS DEL QUE LLOVIÓ MENOS AL QUE LLOVIÓ MÁS: LUNES 5, MARTES 0, MIÉRCOLES 9.",
+    "o": [
+     "MIÉRCOLES",
+     "LUNES",
+     "MARTES"
+    ],
+    "r": {
+     "orden": [
+      "MARTES",
+      "LUNES",
+      "MIÉRCOLES"
+     ]
+    },
+    "e": "0, 5 Y 9.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "LUNES 3 · MARTES 8 · MIÉRCOLES 0. ¿QUÉ DÍA NO LLOVIÓ?",
+    "o": [
+     "MIÉRCOLES",
+     "MARTES",
+     "LUNES"
+    ],
+    "r": {
+     "correcta": "MIÉRCOLES"
+    },
+    "e": "EL 0 QUIERE DECIR QUE NO LLOVIÓ.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] LUNES 2 · MIÉRCOLES 15. ¿QUÉ DÍA LLOVIÓ MÁS?",
+    "o": [
+     "MIÉRCOLES",
+     "LUNES"
+    ],
+    "r": {
+     "correcta": "MIÉRCOLES"
+    },
+    "e": "15 ES MÁS QUE 2.",
     "n": "analizar"
    }
   ],
   "5": [
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. LA LLUVIA CAE DE…",
+    "p": "[[escape]] ¿QUÉ AGUA ES SALADA?",
     "o": [
-     "LAS NUBES",
-     "LOS ÁRBOLES"
+     "LA DEL MAR",
+     "LA DEL RÍO",
+     "LA DEL LAGO"
     ],
     "r": {
-     "correcta": "LAS NUBES"
+     "correcta": "LA DEL MAR"
     },
-    "e": "GOTITAS QUE CAEN.",
-    "tiempo": 30,
+    "e": "RÍOS Y LAGOS SON DE AGUA DULCE.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:0,0,h,4;1,4,v,3;3,0,h,5;0,0,v,5]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) GOTITAS JUNTAS EN EL CIELO ___ 2) AGUA SALADA CON OLAS ___ 3) AGUA QUE SUBE AL AIRE ___ 4) COPITOS BLANCOS ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "NUBE",
+       "nube"
+      ],
+      [
+       "MAR",
+       "mar"
+      ],
+      [
+       "VAPOR",
+       "vapor"
+      ],
+      [
+       "NIEVE",
+       "nieve"
+      ]
+     ]
+    },
+    "e": "NUBE, MAR, VAPOR Y NIEVE.",
     "n": "recordar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. EL MAR ES…",
-    "o": [
-     "SALADO",
-     "DULCE"
-    ],
+    "t": "short_answer",
+    "p": "[[armar:RIO:🏞️]] SU AGUA DULCE CORRE ENTRE DOS ORILLAS. ES UN… ARMÁ LA PALABRA.",
+    "o": {},
     "r": {
-     "correcta": "SALADO"
+     "acepta": [
+      "RIO",
+      "rio",
+      "Rio",
+      "RÍO",
+      "río",
+      "Río",
+      "UN RIO",
+      "un rio",
+      "Un rio",
+      "UN RÍO",
+      "un río",
+      "Un río"
+     ]
     },
-    "e": "AGUA SALADA.",
-    "tiempo": 30,
-    "n": "recordar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. EL CICLO EMPIEZA CON…",
-    "o": [
-     "EL SOL",
-     "LA LUNA"
-    ],
-    "r": {
-     "correcta": "EL SOL"
-    },
-    "e": "CALIENTA EL AGUA.",
-    "tiempo": 30,
+    "e": "EL RÍO TIENE AGUA QUE CORRE.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. LA LLUVIA SE MIDE CON…",
+    "p": "¿PARA QUÉ SIRVE EL PLUVIÓMETRO?",
     "o": [
-     "PLUVIÓMETRO",
-     "TERMÓMETRO"
+     "PARA MEDIR LA LLUVIA",
+     "PARA MEDIR EL CALOR",
+     "PARA VER LAS NUBES"
     ],
     "r": {
-     "correcta": "PLUVIÓMETRO"
+     "correcta": "PARA MEDIR LA LLUVIA"
     },
-    "e": "JUNTA LA LLUVIA.",
-    "tiempo": 30,
+    "e": "JUNTA EL AGUA QUE CAE.",
     "n": "aplicar"
    }
   ]
@@ -886,51 +1313,88 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ HAY EN UNA NUBE?",
+    "p": "¿DE QUÉ ESTÁN HECHAS LAS NUBES?",
     "o": [
-     "GOTITAS DE AGUA",
-     "ALGODÓN"
+     "DE GOTITAS DE AGUA",
+     "DE ALGODÓN",
+     "DE HUMO"
     ],
     "r": {
-     "correcta": "GOTITAS DE AGUA"
+     "correcta": "DE GOTITAS DE AGUA"
     },
-    "e": "MUCHAS JUNTAS.",
+    "e": "MUCHAS GOTITAS JUNTAS.",
     "n": "recordar"
    }
   ],
   [
    1,
    {
-    "t": "short_answer",
-    "p": "SI HACE MUCHO FRÍO, EL AGUA CAE COMO NIEVE O…",
-    "o": {},
+    "t": "ordering",
+    "p": "ORDENÁ CÓMO LLUEVE.",
+    "o": [
+     "CHARCOS",
+     "GOTITAS EN LA NUBE",
+     "LLUEVE"
+    ],
     "r": {
-     "acepta": [
-      "GRANIZO",
-      "granizo",
-      "Granizo",
-      "EL GRANIZO",
-      "el granizo",
-      "El granizo"
+     "orden": [
+      "GOTITAS EN LA NUBE",
+      "LLUEVE",
+      "CHARCOS"
      ]
     },
-    "e": "GRANIZO.",
+    "e": "DE LA NUBE A LOS CHARCOS.",
     "n": "aplicar"
    }
   ],
   [
    1,
    {
-    "t": "true_false",
-    "p": "LAS NUBES GRISES PUEDEN TRAER LLUVIA.",
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE LAS NUBES SON DE ALGODÓN. ¿TIENE RAZÓN?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "NO, SON GOTITAS DE AGUA",
+     "SÍ, SON DE ALGODÓN",
+     "NO, SON DE HUMO"
     ],
     "r": {
-     "correcta": "VERDADERO"
+     "correcta": "NO, SON GOTITAS DE AGUA"
     },
-    "e": "ESTÁN LLENAS DE GOTITAS.",
+    "e": "POR ESO PUEDEN DAR LLUVIA.",
+    "n": "error"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "PISTA: «CORRE ENTRE DOS ORILLAS Y SU AGUA ES DULCE». ¿QUÉ ES?",
+    "o": [
+     "UN RÍO",
+     "EL MAR",
+     "UNA NUBE"
+    ],
+    "r": {
+     "correcta": "UN RÍO"
+    },
+    "e": "EL AGUA DEL RÍO CORRE.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ: EL AGUA DEL MAR ES ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "SALADA"
+      ]
+     ]
+    },
+    "e": "TIENE MUCHA SAL.",
     "n": "recordar"
    }
   ],
@@ -938,56 +1402,16 @@
    2,
    {
     "t": "multiple_choice",
-    "p": "¿CÓMO ES EL AGUA DEL RÍO?",
+    "p": "TOMI DICE QUE EL AGUA DEL RÍO ES SALADA. ¿QUÉ LE DECÍS?",
     "o": [
-     "DULCE",
-     "SALADA"
+     "QUE ES DULCE",
+     "QUE TIENE RAZÓN",
+     "QUE ES DE HIELO"
     ],
     "r": {
-     "correcta": "DULCE"
+     "correcta": "QUE ES DULCE"
     },
-    "e": "SOLO EL MAR ES SALADO.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "matching",
-    "p": "UNÍ CADA UNO.",
-    "o": {
-     "izquierda": [
-      "RÍO PARANÁ",
-      "MAR ARGENTINO"
-     ],
-     "derecha": [
-      "AGUA DULCE",
-      "AGUA SALADA"
-     ]
-    },
-    "r": {
-     "pares": {
-      "RÍO PARANÁ": "AGUA DULCE",
-      "MAR ARGENTINO": "AGUA SALADA"
-     }
-    },
-    "e": "DULCE O SALADA.",
-    "n": "analizar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "true_false",
-    "p": "SE PUEDE TOMAR AGUA DEL MAR.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "FALSO"
-    },
-    "e": "ES SALADA.",
+    "e": "LA SALADA ES LA DEL MAR.",
     "n": "error"
    }
   ],
@@ -995,56 +1419,71 @@
    3,
    {
     "t": "ordering",
-    "p": "ORDENÁ EL CICLO.",
+    "p": "ORDENÁ EL CICLO DEL AGUA.",
     "o": [
+     "SE FORMAN NUBES",
+     "EL SOL CALIENTA EL AGUA",
      "LLUEVE",
-     "EL VAPOR SUBE",
-     "SE FORMAN NUBES"
+     "EL VAPOR SUBE"
     ],
     "r": {
      "orden": [
+      "EL SOL CALIENTA EL AGUA",
       "EL VAPOR SUBE",
       "SE FORMAN NUBES",
       "LLUEVE"
      ]
     },
-    "e": "SUBE, NUBES, LLUVIA.",
-    "n": "analizar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "short_answer",
-    "p": "¿QUÉ CALIENTA EL AGUA PARA QUE SUBA?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "EL SOL",
-      "el sol",
-      "El sol",
-      "SOL",
-      "sol",
-      "Sol"
-     ]
-    },
-    "e": "EL SOL.",
-    "n": "recordar"
+    "e": "Y VUELVE A EMPEZAR.",
+    "n": "aplicar"
    }
   ],
   [
    3,
    {
     "t": "multiple_choice",
-    "p": "¿EL CICLO DEL AGUA TERMINA?",
+    "p": "¿QUÉ HACE SUBIR EL AGUA AL CIELO?",
     "o": [
-     "NO, VUELVE A EMPEZAR",
-     "SÍ, UNA VEZ Y LISTO"
+     "EL CALOR DEL SOL",
+     "EL VIENTO FRÍO",
+     "LA LUNA"
     ],
     "r": {
-     "correcta": "NO, VUELVE A EMPEZAR"
+     "correcta": "EL CALOR DEL SOL"
     },
-    "e": "ES UN CÍRCULO.",
+    "e": "EL AGUA SE EVAPORA.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE EL AGUA DEL CHARCO SE PIERDE PARA SIEMPRE. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, VUELVE CON LA LLUVIA",
+     "SÍ, SE PIERDE",
+     "NO, SE HACE PIEDRA"
+    ],
+    "r": {
+     "correcta": "NO, VUELVE CON LA LLUVIA"
+    },
+    "e": "ES EL CICLO DEL AGUA.",
+    "n": "error"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "numeric",
+    "p": "EL AGUA DEL PLUVIÓMETRO LLEGA AL 4. ¿CUÁNTOS CM LLOVIÓ?",
+    "o": {},
+    "r": {
+     "acepta": [
+      4
+     ]
+    },
+    "e": "LLOVIÓ 4 CM.",
     "n": "aplicar"
    }
   ],
@@ -1052,53 +1491,53 @@
    4,
    {
     "t": "multiple_choice",
-    "p": "¿CON QUÉ SE ARMA UN PLUVIÓMETRO CASERO?",
+    "p": "LUNES 2 · MARTES 0 · MIÉRCOLES 15. ¿QUÉ DÍA LLOVIÓ MÁS?",
     "o": [
-     "BOTELLA Y REGLA",
-     "PELOTA Y SOGA"
+     "MIÉRCOLES",
+     "LUNES",
+     "MARTES"
     ],
     "r": {
-     "correcta": "BOTELLA Y REGLA"
+     "correcta": "MIÉRCOLES"
     },
-    "e": "JUNTA Y MIDE.",
-    "n": "recordar"
+    "e": "15 ES EL NÚMERO MÁS GRANDE.",
+    "n": "aplicar"
    }
   ],
   [
    4,
    {
-    "t": "short_answer",
-    "p": "MARTES 3 CM, JUEVES 1 CM. ¿QUÉ DÍA LLOVIÓ MENOS?",
-    "o": {},
+    "t": "multiple_choice",
+    "p": "EN LA TABLA, UN DÍA DICE 0. ¿QUÉ QUIERE DECIR?",
+    "o": [
+     "QUE NO LLOVIÓ",
+     "QUE LLOVIÓ MUCHO",
+     "QUE NEVÓ"
+    ],
     "r": {
-     "acepta": [
-      "JUEVES",
-      "jueves",
-      "Jueves",
-      "EL JUEVES",
-      "el jueves",
-      "El jueves"
-     ]
+     "correcta": "QUE NO LLOVIÓ"
     },
-    "e": "EL JUEVES.",
+    "e": "CERO ES NADA DE LLUVIA.",
     "n": "analizar"
    }
   ],
   [
    4,
    {
-    "t": "true_false",
-    "p": "DESPUÉS DE MEDIR, HAY QUE VACIAR LA BOTELLA.",
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE EL LUNES (2) LLOVIÓ MÁS QUE EL MIÉRCOLES (15). ¿TIENE RAZÓN?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "NO, 15 ES MÁS",
+     "SÍ, 2 ES MÁS",
+     "LLOVIÓ IGUAL"
     ],
     "r": {
-     "correcta": "VERDADERO"
+     "correcta": "NO, 15 ES MÁS"
     },
-    "e": "PARA LA PRÓXIMA LLUVIA.",
-    "n": "aplicar"
+    "e": "EL MIÉRCOLES LLOVIÓ MÁS.",
+    "n": "error"
    }
   ]
- ]
+ ],
+ "actualizar_preguntas": true
 }
