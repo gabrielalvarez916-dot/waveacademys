@@ -3396,6 +3396,97 @@
     elegir(el, api, function () { var q = PRX[N.rot(PRX.length, u)]; return { cons: q[0], html: '<div style="text-align:center">' + poroD(2) + '</div>', ops: mezclar(q[1].slice()), ok: q[1][q[2]], ayuda: 'MIRÁ CUÁL CRECIÓ MÁS ALTO.', bien: '¡SÍ! ' + q[1][q[2]].replace(/^\S+ /, '') + '.' }; });
   } };
 
+  // ================= NATURALES 2.º · misión 10: museo de ciencias =================
+  var TEMU = [['🧒', 'CÓMO CRECEMOS', 'NUESTRO CUERPO CAMBIA Y CRECE', 'PRIMERO SOMOS BEBÉS, DESPUÉS NIÑOS'], ['🐣', 'LAS CRÍAS', 'ALGUNAS NACEN DE HUEVOS', 'OTRAS TOMAN LA LECHE DE SU MAMÁ'], ['🌸', 'DE LA FLOR AL FRUTO', 'LA FLOR SE CONVIERTE EN FRUTO', 'ADENTRO DEL FRUTO HAY SEMILLAS'], ['🌧️', 'EL CICLO DEL AGUA', 'SUBE EL VAPOR Y SE FORMAN NUBES', 'DE LAS NUBES CAE LA LLUVIA'], ['🧲', 'LOS IMANES', 'ATRAEN CLIPS Y CLAVOS', 'NO ATRAEN EL PAPEL NI LA MADERA'], ['🪨', 'EL SUELO', 'TIENE PIEDRITAS, ARENA Y HOJAS', 'EN ÉL VIVEN LAS LOMBRICES']];
+  M.museo_aula = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🏛️</div>' + card('MUSEO: UN LUGAR PARA MIRAR Y APRENDER'), txt: 'EN UN <b>MUSEO</b> SE MUESTRAN COSAS PARA QUE TODOS APRENDAN.' },
+      { vis: '<div class="md-emo">🏫🔬</div>', txt: 'TOMI Y SUS COMPAÑEROS ARMAN UN <b>MUSEO DE CIENCIAS</b> EN EL AULA.' }];
+      [0, 2, 4].forEach(function (k) { P.push({ vis: fila(TEMU.slice(0, k + 2).map(function (x, j) { return ficha(x[0], x[1], j >= k ? 'on' : ''); }).join('')), txt: 'CADA UNO ARMA UN <b>PUESTO</b> CON UN TEMA: ' + TEMU[k][1] + ', ' + TEMU[k + 1][1] + '.' }); });
+      P.push({ vis: fila(TEMU.map(function (x) { return ficha(x[0], x[1]); }).join('')) + card('🏛️ CADA PUESTO MUESTRA UN TEMA DEL AÑO'), txt: '¡ASÍ LAS FAMILIAS Y LOS COMPAÑEROS <b>APRENDEN</b> LO QUE VIMOS!' }); return P; });
+  } };
+  var MUSX = [['👀 MIRAR CON CUIDADO', 0], ['📚 APRENDER ALGO NUEVO', 0], ['🔬 MOSTRAR LO QUE SABEMOS', 0], ['👂 ESCUCHAR AL QUE EXPLICA', 0], ['😴 DORMIR LA SIESTA', 1], ['⚽ JUGAR A LA PELOTA', 1], ['🍕 COMER UNA PIZZA', 1], ['🛁 BAÑARSE', 1]];
+  M.museo_aula_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(MUSX.filter(function (x) { return !x[1]; })).slice(0, 3).concat(mezclar(MUSX.filter(function (x) { return x[1]; })).slice(0, 3)); return { tit: '¿ESTO SE HACE EN UN MUSEO?', cajas: ['🏛️ SÍ', '❌ NO'], items: mezclar(it).map(function (x, i) { return { v: 'm' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+  M.temas_pista = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('t', 'Tema', TEMU.map(function (x, i) { return [i, x[1]]; }), 4), function (o) { var t = TEMU[+(o.t === undefined ? 4 : o.t)] || TEMU[4];
+      return [{ vis: fila(TEMU.map(function (x) { return ficha(x[0], x[1], x === t ? 'on' : ''); }).join('')), txt: 'PARA EL MUSEO, CADA UNO ELIGE <b>UN TEMA</b> DEL AÑO.' },
+        { vis: '<div class="md-emo">' + t[0] + '</div><p class="md-big">' + t[1] + '</p>', txt: 'MIRAMOS EL TEMA: <b>' + t[1] + '</b>.' },
+        { vis: '<div class="md-emo">' + t[0] + '</div>' + card('🔎 PISTA 1: ' + t[2]), txt: 'UNA PISTA DEL TEMA: ' + t[2] + '.' },
+        { vis: '<div class="md-emo">' + t[0] + '</div>' + card('🔎 PISTA 2: ' + t[3]), txt: 'OTRA PISTA: ' + t[3] + '.' },
+        { vis: '<div class="md-emo">' + t[0] + '💛</div>' + card('ELEGÍ EL TEMA QUE MÁS TE GUSTE EXPLICAR'), txt: 'SI ES EL QUE MÁS TE GUSTA, <b>¡ELEGILO!</b>' }]; });
+  } };
+  M.temas_pista_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var t = TEMU[N.rot(TEMU.length, u)], q = t[2 + R(0, 1)]; return { cons: 'PISTA: «' + q + '». ¿QUÉ TEMA ES?', html: '<div class="md-emo">🔎</div>', ops: mezclar([t].concat(mezclar(TEMU.filter(function (x) { return x !== t; })).slice(0, 2))).map(function (x) { return x[0] + ' ' + x[1]; }), ok: t[0] + ' ' + t[1], ayuda: 'ACORDATE DE LOS TEMAS QUE VIMOS ESTE AÑO.', bien: '¡SÍ! ' + t[1] + '.' }; });
+  } };
+  var PUEM = [['🏷️', 'TÍTULO', 'LOS IMANES', 'DICE EL NOMBRE DEL TEMA, ARRIBA Y GRANDE'], ['🖼️', 'DIBUJO', 'UN IMÁN CON CLIPS', 'MUESTRA EL TEMA CON COLORES Y FLECHAS'], ['📎', 'OBJETOS', 'CLIPS Y CLAVOS', 'SON COSAS DE VERDAD PARA MIRAR DE CERCA'], ['🧪', 'PARA PROBAR', '¿QUÉ ATRAE EL IMÁN?', 'ES UNA PRUEBA QUE EL VISITANTE HACE CON SUS MANOS']];
+  function puestoMD(k) { var h = '<div style="max-width:300px;margin:0 auto;border:4px solid #8D6E63;border-radius:14px;background:#FFF8E1;padding:8px;text-align:center">';
+    if (k >= 0) h += '<div style="font-weight:900;font-size:22px;color:#BF360C">LOS IMANES</div>';
+    if (k >= 1) h += '<div style="font-size:40px;line-height:1.1">🧲📎📎</div>';
+    if (k >= 2) h += '<div style="font-size:28px;background:#ECEFF1;border-radius:10px;margin-top:4px">📎 🔩 📎</div>';
+    if (k >= 3) h += '<div style="font-weight:900;font-size:14px;background:#C8E6C9;border-radius:10px;margin-top:4px;padding:4px">🧪 ¡PROBÁ! ¿QUÉ ATRAE?</div>';
+    return h + '<div style="height:10px;background:#8D6E63;border-radius:4px;margin-top:6px"></div></div>'; }
+  M.puesto_partes = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = PUEM.map(function (q, k) { return { vis: puestoMD(k), txt: (k + 1) + '. <b>' + q[1] + '</b>: ' + q[2] + '.' }; });
+      P.push({ vis: puestoMD(3) + card('🏷️🖼️📎🧪 UN PUESTO COMPLETO'), txt: 'EL PUESTO DE TOMI TIENE <b>TÍTULO, DIBUJO, OBJETOS</b> Y ALGO <b>PARA PROBAR</b>.' }); return P; });
+  } };
+  M.puesto_partes_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = PUEM[N.rot(PUEM.length, u)]; return { cons: 'PISTA: «' + q[3] + '». ¿QUÉ PARTE DEL PUESTO ES?', html: puestoMD(3), ops: PUEM.map(function (x) { return x[0] + ' ' + x[1]; }), ok: q[0] + ' ' + q[1], ayuda: 'TÍTULO, DIBUJO, OBJETOS Y ALGO PARA PROBAR.', bien: '¡SÍ! ' + q[1] + '.' }; });
+  } };
+  function cartelMD(f, et) { var tit = '<div style="font-weight:900;font-size:' + (f === 2 ? '10px' : '22px') + ';color:#1565C0">EL CICLO DEL AGUA</div>', dib = '<div style="font-size:34px">☁️🌧️💧</div>', txt = f === 1 ? '<div style="font-size:7px;line-height:1.2;color:#555">EL AGUA DEL MAR Y DE LOS RÍOS SE CALIENTA CON EL SOL Y SE VUELVE VAPOR, EL VAPOR SUBE Y SUBE MUCHO, ARRIBA HACE FRÍO Y SE JUNTA EN GOTITAS QUE FORMAN LAS NUBES, Y CUANDO LAS GOTITAS SON PESADAS CAEN COMO LLUVIA Y VUELVEN AL MAR…</div>' : '<div style="font-size:13px;font-weight:700">EL AGUA SUBE Y BAJA</div>';
+    return '<div style="display:inline-block;width:150px;vertical-align:top;border:3px solid #90A4AE;border-radius:10px;background:#fff;padding:6px;margin:3px;text-align:center">' + (et ? '<div style="font-weight:900;font-size:12px;color:#455A64">' + et + '</div>' : '') + (f === 3 ? dib + txt + tit : tit + dib + txt) + '</div>'; }
+  var CMAL = [[1, 'TIENE <b>MUCHAS PALABRAS</b> CHIQUITAS: NADIE LAS LEE'], [2, 'EL TÍTULO ES <b>CHIQUITO</b>: NO SE LEE DE LEJOS'], [3, 'EL TÍTULO ESTÁ <b>ABAJO</b>: HAY QUE BUSCARLO']];
+  M.cartel_bueno = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('c', 'Cartel de Ana', CMAL.map(function (x, i) { return [i, ['MUCHAS PALABRAS', 'TÍTULO CHIQUITO', 'TÍTULO ABAJO'][i]]; }), 0), function (o) { var m = CMAL[+(o.c || 0)] || CMAL[0];
+      return [{ vis: '<div style="text-align:center">' + cartelMD(0, 'TOMI') + '</div>', txt: 'EL CARTEL DE TOMI: EL <b>TÍTULO</b> VA ARRIBA, GRANDE Y CLARO.' },
+        { vis: '<div style="text-align:center">' + cartelMD(0, 'TOMI') + '</div>' + card('🖼️ UN DIBUJO Y POCAS PALABRAS'), txt: 'ABAJO, UN <b>DIBUJO</b> Y <b>POCAS PALABRAS</b>.' },
+        { vis: '<div style="text-align:center">' + cartelMD(0, 'TOMI') + cartelMD(m[0], 'ANA') + '</div>', txt: 'MIRÁ EL CARTEL DE ANA: ' + m[1] + '.' },
+        { vis: '<div style="text-align:center">' + cartelMD(0, 'TOMI ✅') + cartelMD(m[0], 'ANA ❌') + '</div>' + card('👀 SI SE LEE DE LEJOS, EL CARTEL ESTÁ BIEN'), txt: 'EL DE TOMI <b>SE LEE DE LEJOS</b>. ¡ESE ESTÁ BIEN!' }]; });
+  } };
+  M.cartel_bueno_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var m = CMAL[N.rot(CMAL.length, u)], a = R(0, 1); return { cons: '¿QUÉ CARTEL SE LEE MEJOR DE LEJOS?', html: '<div style="text-align:center">' + (a ? cartelMD(m[0], 'A') + cartelMD(0, 'B') : cartelMD(0, 'A') + cartelMD(m[0], 'B')) + '</div>', ops: ['CARTEL A', 'CARTEL B'], ok: a ? 'CARTEL B' : 'CARTEL A', ayuda: 'TÍTULO ARRIBA Y GRANDE, UN DIBUJO Y POCAS PALABRAS.', bien: '¡SÍ! EL OTRO ' + m[1].replace(/<\/?b>/g, '').replace('TIENE', 'TENÍA').replace(' ES ', ' ERA ').replace(' ESTÁ ', ' ESTABA ') + '.' }; });
+  } };
+  var EXPLI = [['👋', 'SALUDO', '«¡HOLA! BIENVENIDOS A MI PUESTO»'], ['👉', 'SEÑALO EL DIBUJO', '«MIREN ESTE DIBUJO»'], ['💬', 'DIGO UN DATO', '«EL IMÁN ATRAE CLIPS SIN TOCARLOS»']];
+  M.explicar_pasos = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🧒🧲</div>', txt: 'LLEGA UN VISITANTE AL PUESTO DE TOMI. ¿CÓMO LE <b>EXPLICA</b>?' }];
+      EXPLI.forEach(function (q, k) { P.push({ vis: lineaP(EXPLI, k) + card(q[0] + ' ' + q[2]), txt: (k + 1) + '. <b>' + q[1] + '</b>: ' + q[2] + '.' }); });
+      P.push({ vis: lineaP(EXPLI, 2) + card('👋 👉 💬 PRIMERO SALUDO, AL FINAL EL DATO'), txt: 'PRIMERO <b>SALUDA</b>, DESPUÉS <b>SEÑALA</b> Y AL FINAL DICE UN <b>DATO</b>.' }); return P; });
+  } };
+  var EXDT = ['«EL IMÁN ATRAE CLIPS»', '«EL VAPOR SUBE Y FORMA NUBES»', '«LA FLOR SE VUELVE FRUTO»', '«LAS LOMBRICES AYUDAN AL SUELO»'];
+  M.explicar_pasos_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    ordenar(el, api, function () { var d = EXDT[N.rot(EXDT.length, u)]; return { cons: 'ORDENÁ CÓMO EXPLICA TOMI SU PUESTO.', items: ['👋 SALUDO: «¡HOLA!»', '👉 SEÑALO EL DIBUJO', '💬 DIGO UN DATO: ' + d], bien: '¡MUY BIEN! PRIMERO SALUDO Y AL FINAL EL DATO.' }; });
+  } };
+  var HABM = [['🐢', 'DESPACIO', 'HABLO <b>DESPACIO</b>, SIN APURARME'], ['📢', 'FUERTE', 'HABLO <b>FUERTE</b>, PARA QUE ME ESCUCHEN'], ['👀', 'MIRANDO', 'MIRO A QUIEN ME ESCUCHA'], ['✅', 'DATOS VERDADEROS', 'DIGO SOLO <b>DATOS VERDADEROS</b>, NO INVENTO']];
+  M.hablar_claro = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🧒🗣️</div>', txt: '¿CÓMO SE HABLA PARA QUE TODOS <b>ENTIENDAN</b>?' }];
+      HABM.forEach(function (q, k) { P.push({ vis: fila(HABM.slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')), txt: q[2] + '.' }); });
+      P.push({ vis: fila(HABM.map(function (x) { return ficha(x[0], x[1]); }).join('')) + card('🤔 SI NO SÉ ALGO, DIGO «NO SÉ»'), txt: 'Y SI NO SÉ ALGO, DIGO <b>«NO SÉ»</b>. ¡NO SE INVENTA!' }); return P; });
+  } };
+  var HBX = [['🐢 HABLAR DESPACIO', 0], ['👀 MIRAR A QUIEN ESCUCHA', 0], ['✅ DECIR UN DATO VERDADERO', 0], ['🤔 DECIR «NO SÉ» SI NO SÉ', 0], ['🐇 HABLAR RAPIDÍSIMO', 1], ['🙈 HABLAR MIRANDO EL PISO', 1], ['🤥 INVENTAR UN DATO', 1], ['🤫 HABLAR MUY BAJITO', 1]];
+  M.hablar_claro_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(HBX.filter(function (x) { return !x[1]; })).slice(0, 3).concat(mezclar(HBX.filter(function (x) { return x[1]; })).slice(0, 3)); return { tit: 'PARA EXPLICAR, ¿ESTÁ BIEN O MAL?', cajas: ['👍 BIEN', '👎 MAL'], items: mezclar(it).map(function (x, i) { return { v: 'h' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+  var VISM = [['👀', 'MIRO', 'MIRO CON <b>CUIDADO</b> CADA PUESTO'], ['👂', 'ESCUCHO', '<b>ESCUCHO</b> AL QUE EXPLICA'], ['✋', 'ESPERO MI TURNO', 'PARA HABLAR, <b>ESPERO MI TURNO</b>'], ['🙋', 'PREGUNTO ANTES', 'ANTES DE TOCAR, <b>PREGUNTO</b> SI PUEDO']];
+  M.buen_visitante = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🚶🏛️</div>', txt: 'AHORA TOMI ES <b>VISITANTE</b>: RECORRE LOS PUESTOS DE SUS COMPAÑEROS.' }];
+      VISM.forEach(function (q, k) { P.push({ vis: fila(VISM.slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')), txt: (k + 1) + '. ' + q[2] + '.' }); });
+      P.push({ vis: fila(VISM.map(function (x) { return ficha(x[0], x[1]); }).join('')) + card('🤫 EN EL MUSEO SE HABLA BAJITO'), txt: 'Y EN EL MUSEO SE HABLA <b>BAJITO</b>, ASÍ TODOS ESCUCHAN.' }); return P; });
+  } };
+  var VISX = [['✋ ESPERAR MI TURNO', 0], ['👂 ESCUCHAR AL QUE EXPLICA', 0], ['🙋 PREGUNTAR ANTES DE TOCAR', 0], ['🤫 HABLAR BAJITO', 0], ['🖐️ TOCAR TODO SIN PREGUNTAR', 1], ['📣 GRITAR EN EL MUSEO', 1], ['🗣️ INTERRUMPIR AL QUE HABLA', 1], ['🏃 CORRER ENTRE LOS PUESTOS', 1]];
+  M.buen_visitante_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(VISX.filter(function (x) { return !x[1]; })).slice(0, 3).concat(mezclar(VISX.filter(function (x) { return x[1]; })).slice(0, 3)); return { tit: 'EN EL MUSEO, ¿ESTÁ BIEN O MAL?', cajas: ['👍 BIEN', '👎 MAL'], items: mezclar(it).map(function (x, i) { return { v: 'v' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+  var PAMM = [['🙋', 'PREGUNTO', '«¿CÓMO LO DESCUBRISTE?»', 'PARA <b>APRENDER MÁS</b>, HAGO UNA PREGUNTA'], ['🙏', 'AGRADEZCO', '«¡GRACIAS POR EXPLICARME!»', 'CUANDO ME EXPLICAN, <b>AGRADEZCO</b>'], ['👏', 'FELICITO', '«¡QUÉ BUEN PUESTO!»', 'AL IRME, <b>FELICITO</b> A MI COMPAÑERO']];
+  M.palabras_amables = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🧒💬🧒</div>', txt: 'EN CADA PUESTO, TOMI USA <b>PALABRAS AMABLES</b>.' }];
+      PAMM.forEach(function (q, k) { P.push({ vis: '<div class="md-emo">' + q[0] + '</div>' + card(q[2]), txt: (k + 1) + '. ' + q[3] + ': ' + q[2] + '.' }); });
+      P.push({ vis: fila(PAMM.map(function (x) { return ficha(x[0], x[1]); }).join('')) + card('💛 DECIR ALGO LINDO ALEGRA A TUS COMPAÑEROS'), txt: 'DECIR ALGO <b>LINDO</b> ALEGRA A TUS COMPAÑEROS.' }); return P; });
+  } };
+  var PMX = [['TE VAS DE UN PUESTO QUE TE GUSTÓ.', '👏 «¡QUÉ BUEN PUESTO!»', ['😒 «¡QUÉ ABURRIDO!»', '🙄 «YA ME LO SABÍA»']], ['QUERÉS SABER MÁS SOBRE UN TEMA.', '🙋 «¿CÓMO LO DESCUBRISTE?»', ['😴 «¿YA TERMINASTE?»', '🙄 «NO ME INTERESA»']], ['TU COMPAÑERO TE EXPLICÓ SU EXPERIMENTO.', '🙏 «¡GRACIAS POR EXPLICARME!»', ['😒 «QUÉ LARGO QUE FUE»', '🏃 «ME VOY CORRIENDO»']]];
+  M.palabras_amables_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = PMX[N.rot(PMX.length, u)]; return { cons: q[0] + ' ¿QUÉ DECÍS?', html: '<div class="md-emo">🏛️</div>', ops: mezclar([q[1]].concat(q[2])), ok: q[1], ayuda: 'ELEGÍ LAS PALABRAS AMABLES.', bien: '¡SÍ! ESO ALEGRA A TU COMPAÑERO.' }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);

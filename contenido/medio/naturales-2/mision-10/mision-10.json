@@ -124,13 +124,15 @@
     }
    ],
    "carpeta": [
-    "Pista: «Hablaré de cómo el agua se evapora, forma nubes y vuelve a caer como lluvia». ¿Qué tema es?",
-    "Pista: «Voy a mostrar qué objetos atrae un imán y cuáles no». ¿Qué tema es?",
-    "Tomi dice que en un museo no se aprende nada. ¿Tiene razón?"
+    "MIRÁ LA PISTA 1: «LLUEVE, SUBE EL VAPOR, SE FORMAN NUBES». ¿QUÉ TEMA ES?",
+    "MIRÁ LA PISTA 2: «ATRAEN CLIPS Y CLAVOS». ¿QUÉ TEMA ES?",
+    "¿QUÉ TEMA DEL AÑO ELEGÍS PARA TU PUESTO? ESCRIBILO Y DIBUJALO.",
+    "TOMI DICE QUE EN UN MUSEO NO SE APRENDE NADA. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -160,6 +162,9 @@
      "Imán"
     ],
     [
+     "MI TEMA"
+    ],
+    [
      "NO",
      "no",
      "No"
@@ -171,7 +176,79 @@
     "carpeta": [
      "EL CICLO DEL AGUA.",
      "LOS IMANES.",
-     "No: es para aprender."
+     "POR EJEMPLO: EL SUELO.",
+     "NO. ES PARA APRENDER."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "NUESTRO MUSEO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UN MUSEO ES UN LUGAR DONDE SE EXHIBEN COSAS PARA QUE LA GENTE MIRE Y APRENDA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL GRADO ARMA UN MUSEO DE CIENCIAS.",
+         "CADA UNO TIENE UN PUESTO.",
+         "LOS VISITANTES APRENDEN."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "museo_aula",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "museo_aula_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "ELIJO MI TEMA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA EL MUSEO, CADA CHICO ELIGE UNO DE LOS TEMAS QUE ESTUDIAMOS DURANTE EL AÑO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LAS PISTAS AYUDAN A RECORDAR.",
+         "HAY MUCHOS TEMAS.",
+         "ELEGÍ EL QUE MÁS TE GUSTA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "temas_pista",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "temas_pista_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "MUSEO",
+      "definicion": "ES UN LUGAR DONDE SE MUESTRAN COSAS PARA APRENDER.",
+      "ejemplo": "EL MUSEO DE CIENCIAS DEL GRADO 🏛️."
+     },
+     {
+      "concepto": "PUESTO",
+      "definicion": "ES EL LUGAR DONDE CADA UNO MUESTRA SU TEMA.",
+      "ejemplo": "EL PUESTO DE LOS IMANES 🧲."
+     },
+     {
+      "concepto": "ELEGIR EL TEMA",
+      "definicion": "ELIJO EL TEMA DEL AÑO QUE MÁS ME GUSTA EXPLICAR.",
+      "ejemplo": "TOMI ELIGE LOS IMANES 💛."
+     }
     ]
    }
   },
@@ -293,13 +370,15 @@
     }
    ],
    "carpeta": [
-    "En un puesto de feria de ciencias, el cartel grande de arriba dice «LOS IMANES». ¿Qué parte del puesto es: título u objetos?",
-    "En el puesto de los imanes, sobre la mesa hay clips, una tapita y una goma para probar. ¿Qué parte del puesto son: título u objetos?",
-    "Para su puesto de la feria, Tomi dice que el cartel tiene que tener muchas palabras. ¿Tiene razón?"
+    "MIRÁ LA TARJETA 1: «VA ARRIBA, GRANDE Y CLARO». ¿QUÉ PARTE DEL PUESTO ES?",
+    "MIRÁ LA TARJETA 2: «LOS VISITANTES LO PUEDEN TOCAR». ¿QUÉ PARTE ES?",
+    "DIBUJÁ EL CARTEL DE TU PUESTO: TÍTULO ARRIBA Y UN DIBUJO.",
+    "TOMI DICE QUE EL CARTEL TIENE QUE TENER MUCHAS PALABRAS. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -307,13 +386,13 @@
      "TÍTULO",
      "título",
      "Título",
-     "titulo",
-     "titulo",
-     "Titulo",
      "EL TÍTULO",
      "el título",
      "El título",
-     "el titulo",
+     "TITULO",
+     "titulo",
+     "Titulo",
+     "EL TITULO",
      "el titulo",
      "El titulo"
     ],
@@ -335,6 +414,9 @@
      "Experimento"
     ],
     [
+     "MI CARTEL"
+    ],
+    [
      "NO",
      "no",
      "No"
@@ -344,9 +426,81 @@
     "incompleto": "ARRIBA.",
     "solo": "Tu cartel.",
     "carpeta": [
-     "TÍTULO.",
-     "OBJETOS.",
-     "NO."
+     "EL TÍTULO.",
+     "LOS OBJETOS PARA PROBAR.",
+     "TU CARTEL.",
+     "NO. POCAS SE LEEN MEJOR."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LAS PARTES DEL PUESTO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UN PUESTO COMPLETO TIENE CUATRO PARTES QUE AYUDAN A ENTENDER EL TEMA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "TÍTULO Y DIBUJO.",
+         "OBJETOS PARA MIRAR.",
+         "ALGO PARA PROBAR."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "puesto_partes",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "puesto_partes_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "UN BUEN CARTEL",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EL CARTEL DEL PUESTO TIENE QUE PODER LEERSE BIEN DESDE LEJOS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL TÍTULO, ARRIBA Y GRANDE.",
+         "UN DIBUJO QUE MUESTRE EL TEMA.",
+         "POCAS PALABRAS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "cartel_bueno",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "cartel_bueno_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "TÍTULO",
+      "definicion": "ES EL NOMBRE DEL TEMA Y VA ARRIBA, GRANDE Y CLARO.",
+      "ejemplo": "«LOS IMANES» 🏷️."
+     },
+     {
+      "concepto": "OBJETOS",
+      "definicion": "SON COSAS DE VERDAD QUE LOS VISITANTES PUEDEN MIRAR.",
+      "ejemplo": "CLIPS Y CLAVOS 📎."
+     },
+     {
+      "concepto": "PARA PROBAR",
+      "definicion": "ES UNA PRUEBA QUE HACE EL VISITANTE CON SUS MANOS.",
+      "ejemplo": "¿QUÉ ATRAE EL IMÁN? 🧪."
+     }
     ]
    }
   },
@@ -468,13 +622,15 @@
     }
    ],
    "carpeta": [
-    "Partes de una exposición: CIERRE · SALUDO · TEMA. ¿Qué va primero?",
-    "Para explicar en la feria: DIGO UN DATO · SALUDO · DIGO EL TEMA. Ordenalo. ¿Qué va al final?",
-    "Tomi dice que hay que hablar rapidísimo. ¿Tiene razón?"
+    "MIRÁ LAS TARJETAS DESORDENADAS. ¿QUÉ VA PRIMERO?",
+    "¿Y QUÉ VA AL FINAL?",
+    "ESCRIBÍ UN DATO VERDADERO DE TU TEMA PARA CONTAR EN EL MUSEO.",
+    "TOMI DICE QUE PARA EXPLICAR HAY QUE HABLAR RAPIDÍSIMO. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "analizar",
     "analizar",
+    "aplicar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -487,7 +643,10 @@
      "El saludo",
      "SALUDAR",
      "saludar",
-     "Saludar"
+     "Saludar",
+     "SALUDO A LOS VISITANTES",
+     "saludo a los visitantes",
+     "Saludo a los visitantes"
     ],
     [
      "DIGO UN DATO",
@@ -498,7 +657,13 @@
      "Un dato",
      "EL DATO",
      "el dato",
-     "El dato"
+     "El dato",
+     "DATO",
+     "dato",
+     "Dato"
+    ],
+    [
+     "MI DATO"
     ],
     [
      "NO",
@@ -510,9 +675,81 @@
     "incompleto": "DESPACIO.",
     "solo": "Tu dato.",
     "carpeta": [
-     "SALUDO.",
+     "EL SALUDO.",
      "DIGO UN DATO.",
-     "No: despacio y claro."
+     "POR EJEMPLO: EL IMÁN ATRAE CLIPS.",
+     "NO. DESPACIO Y CLARO."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "CÓMO EXPLICO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CUANDO LLEGA UN VISITANTE, LE CUENTO MI TEMA SIGUIENDO TRES PASOS EN ORDEN."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "PRIMERO SALUDO.",
+         "DESPUÉS SEÑALO EL DIBUJO.",
+         "AL FINAL DIGO UN DATO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "explicar_pasos",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "explicar_pasos_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "HABLAR CLARO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA QUE TODOS ENTIENDAN, IMPORTA CÓMO HABLO Y LO QUE DIGO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "DESPACIO Y FUERTE.",
+         "MIRANDO A QUIEN ESCUCHA.",
+         "CON DATOS VERDADEROS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "hablar_claro",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "hablar_claro_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "EXPLICAR",
+      "definicion": "ES CONTARLE A OTRO LO QUE SÉ PARA QUE LO ENTIENDA.",
+      "ejemplo": "SALUDO, SEÑALO Y DIGO UN DATO 👋."
+     },
+     {
+      "concepto": "DATO",
+      "definicion": "ES ALGO VERDADERO QUE SABEMOS SOBRE EL TEMA.",
+      "ejemplo": "«EL IMÁN ATRAE CLIPS» 💬."
+     },
+     {
+      "concepto": "NO SÉ",
+      "definicion": "SI NO SÉ ALGO, LO DIGO Y NO LO INVENTO.",
+      "ejemplo": "«NO SÉ, LO VOY A AVERIGUAR» 🤔."
+     }
     ]
    }
   },
@@ -638,13 +875,15 @@
     }
    ],
    "carpeta": [
-    "Tarjeta: «El imán atrae la goma de borrar». ¿Está bien o mal?",
-    "Tarjeta: «El imán atrae los clips de metal». ¿Está bien o mal?",
-    "Tomi dice que en el museo se grita. ¿Tiene razón?"
+    "MIRÁ LA TARJETA 1: «TOCAR TODO SIN PREGUNTAR». ¿ESTÁ BIEN O MAL?",
+    "MIRÁ LA TARJETA 2: «ESPERAR MI TURNO PARA HABLAR». ¿ESTÁ BIEN O MAL?",
+    "ESCRIBÍ UNA PREGUNTA PARA HACERLE A UN COMPAÑERO EN EL MUSEO.",
+    "TOMI DICE QUE EN EL MUSEO SE GRITA. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -655,7 +894,7 @@
      "ESTÁ MAL",
      "está mal",
      "Está mal",
-     "esta mal",
+     "ESTA MAL",
      "esta mal",
      "Esta mal"
     ],
@@ -666,9 +905,12 @@
      "ESTÁ BIEN",
      "está bien",
      "Está bien",
-     "esta bien",
+     "ESTA BIEN",
      "esta bien",
      "Esta bien"
+    ],
+    [
+     "MI PREGUNTA"
     ],
     [
      "NO",
@@ -682,7 +924,79 @@
     "carpeta": [
      "MAL.",
      "BIEN.",
-     "No: se habla bajito."
+     "POR EJEMPLO: ¿CÓMO LO DESCUBRISTE?",
+     "NO. SE HABLA BAJITO."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "BUEN VISITANTE",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CUANDO RECORRO LOS PUESTOS DE MIS COMPAÑEROS, ME PORTO COMO UN BUEN VISITANTE."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "MIRO Y ESCUCHO.",
+         "ESPERO MI TURNO.",
+         "PREGUNTO ANTES DE TOCAR."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "buen_visitante",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "buen_visitante_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "PALABRAS AMABLES",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EN CADA PUESTO PUEDO PREGUNTAR, AGRADECER Y FELICITAR A MI COMPAÑERO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "UNA PREGUNTA PARA APRENDER.",
+         "UN GRACIAS.",
+         "UNA FELICITACIÓN AL IRME."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "palabras_amables",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "palabras_amables_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "VISITANTE",
+      "definicion": "ES QUIEN RECORRE EL MUSEO PARA MIRAR Y APRENDER.",
+      "ejemplo": "TOMI RECORRE LOS PUESTOS 🚶."
+     },
+     {
+      "concepto": "TURNO",
+      "definicion": "ES ESPERAR QUE EL OTRO TERMINE PARA HABLAR YO.",
+      "ejemplo": "LEVANTO LA MANO ✋."
+     },
+     {
+      "concepto": "FELICITAR",
+      "definicion": "ES DECIRLE ALGO LINDO AL COMPAÑERO POR SU TRABAJO.",
+      "ejemplo": "«¡QUÉ BUEN PUESTO!» 👏."
+     }
     ]
    }
   }
@@ -690,81 +1004,522 @@
  "act": {
   "1": [
    {
-    "t": "multiple_choice",
-    "p": "¿PARA QUÉ SIRVE UN MUSEO?",
+    "t": "multi_select",
+    "p": "¿QUÉ SE HACE EN UN MUSEO? ELEGÍ TODOS.",
     "o": [
-     "PARA APRENDER",
-     "PARA DORMIR"
+     "👀 MIRAR",
+     "📚 APRENDER",
+     "👂 ESCUCHAR",
+     "😴 DORMIR"
     ],
     "r": {
-     "correcta": "PARA APRENDER"
+     "correctas": [
+      "👀 MIRAR",
+      "📚 APRENDER",
+      "👂 ESCUCHAR"
+     ]
     },
-    "e": "MOSTRAMOS LO QUE SABEMOS.",
+    "e": "UN MUSEO ES PARA APRENDER.",
     "n": "recordar"
    },
    {
     "t": "matching",
-    "p": "UNÍ CADA PISTA CON SU TEMA.",
+    "p": "[[memorama]] UNÍ CADA PISTA CON SU TEMA.",
     "o": {
      "izquierda": [
-      "ATRAE CLIPS",
+      "ATRAEN CLIPS",
       "SUBE EL VAPOR",
-      "LOMBRICES"
+      "VIVEN LAS LOMBRICES"
      ],
      "derecha": [
-      "IMANES",
-      "CICLO DEL AGUA",
-      "EL SUELO"
+      "🧲 LOS IMANES",
+      "🌧️ EL CICLO DEL AGUA",
+      "🪨 EL SUELO"
      ]
     },
     "r": {
      "pares": {
-      "ATRAE CLIPS": "IMANES",
-      "SUBE EL VAPOR": "CICLO DEL AGUA",
-      "LOMBRICES": "EL SUELO"
+      "ATRAEN CLIPS": "🧲 LOS IMANES",
+      "SUBE EL VAPOR": "🌧️ EL CICLO DEL AGUA",
+      "VIVEN LAS LOMBRICES": "🪨 EL SUELO"
      }
     },
     "e": "PENSÁ EN LO QUE VIMOS.",
     "n": "analizar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿ES UN TEMA DE CIENCIAS NATURALES DEL AÑO?",
+    "o": {
+     "elementos": [
+      "🧲 LOS IMANES",
+      "🌸 DE LA FLOR AL FRUTO",
+      "⚽ EL FÚTBOL",
+      "🎂 LOS CUMPLEAÑOS"
+     ],
+     "categorias": [
+      "SÍ",
+      "NO"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🧲 LOS IMANES": "SÍ",
+      "🌸 DE LA FLOR AL FRUTO": "SÍ",
+      "⚽ EL FÚTBOL": "NO",
+      "🎂 LOS CUMPLEAÑOS": "NO"
+     }
+    },
+    "e": "ELEGIMOS TEMAS QUE ESTUDIAMOS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI HABLÓ DEL MUSEO. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EN EL MUSEO SE MUESTRAN COSAS",
+      "EN UN MUSEO NO SE APRENDE NADA",
+      "CADA UNO ELIGE UN TEMA"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "EL MUSEO ES PARA APRENDER.",
+    "n": "error"
    }
   ],
   "2": [
    {
     "t": "ordering",
-    "p": "ORDENÁ EL CARTEL, DE ARRIBA ABAJO.",
+    "p": "[[etapas]] ORDENÁ EL CARTEL, DE ARRIBA ABAJO.",
     "o": [
-     "DIBUJO",
-     "TÍTULO",
-     "POCAS PALABRAS"
+     "🖼️ DIBUJO",
+     "🏷️ TÍTULO",
+     "✏️ POCAS PALABRAS"
     ],
     "r": {
      "orden": [
-      "TÍTULO",
-      "DIBUJO",
-      "POCAS PALABRAS"
+      "🏷️ TÍTULO",
+      "🖼️ DIBUJO",
+      "✏️ POCAS PALABRAS"
      ]
     },
     "e": "EL TÍTULO VA ARRIBA.",
     "n": "analizar"
    },
    {
-    "t": "true_false",
-    "p": "EL CARTEL TIENE QUE TENER MUCHAS PALABRAS.",
+    "t": "matching",
+    "p": "UNÍ CADA PARTE DEL PUESTO CON LO QUE ES.",
+    "o": {
+     "izquierda": [
+      "🏷️ TÍTULO",
+      "📎 OBJETOS",
+      "🧪 PARA PROBAR"
+     ],
+     "derecha": [
+      "EL NOMBRE DEL TEMA",
+      "COSAS PARA MIRAR",
+      "UNA PRUEBA CON LAS MANOS"
+     ]
+    },
+    "r": {
+     "pares": {
+      "🏷️ TÍTULO": "EL NOMBRE DEL TEMA",
+      "📎 OBJETOS": "COSAS PARA MIRAR",
+      "🧪 PARA PROBAR": "UNA PRUEBA CON LAS MANOS"
+     }
+    },
+    "e": "UN PUESTO TIENE VARIAS PARTES.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿QUÉ CARTEL SE LEE MEJOR DE LEJOS?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "LETRA GRANDE Y POCAS PALABRAS",
+     "LETRA CHICA Y MUCHAS PALABRAS"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correcta": "LETRA GRANDE Y POCAS PALABRAS"
     },
-    "e": "POCAS SE LEEN MEJOR.",
+    "e": "ASÍ SE LEE DE LEJOS.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI HABLÓ DEL CARTEL. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EL TÍTULO VA ARRIBA",
+      "EL CARTEL LLEVA MUCHAS PALABRAS",
+      "EL CARTEL LLEVA UN DIBUJO"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "POCAS PALABRAS SE LEEN MEJOR.",
     "n": "error"
    }
   ],
   "3": [
    {
     "t": "ordering",
-    "p": "ORDENÁ: CÓMO EXPLICO.",
+    "p": "[[etapas]] ORDENÁ CÓMO EXPLICO MI PUESTO.",
+    "o": [
+     "💬 DIGO UN DATO",
+     "👋 SALUDO",
+     "👉 SEÑALO EL DIBUJO"
+    ],
+    "r": {
+     "orden": [
+      "👋 SALUDO",
+      "👉 SEÑALO EL DIBUJO",
+      "💬 DIGO UN DATO"
+     ]
+    },
+    "e": "PRIMERO SALUDO.",
+    "n": "analizar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] PARA EXPLICAR, ¿ESTÁ BIEN O MAL?",
+    "o": {
+     "elementos": [
+      "🐢 HABLAR DESPACIO",
+      "👀 MIRAR AL QUE ESCUCHA",
+      "🐇 HABLAR RAPIDÍSIMO",
+      "🤥 INVENTAR UN DATO"
+     ],
+     "categorias": [
+      "BIEN",
+      "MAL"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🐢 HABLAR DESPACIO": "BIEN",
+      "👀 MIRAR AL QUE ESCUCHA": "BIEN",
+      "🐇 HABLAR RAPIDÍSIMO": "MAL",
+      "🤥 INVENTAR UN DATO": "MAL"
+     }
+    },
+    "e": "DESPACIO, FUERTE Y CON DATOS VERDADEROS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿CUÁL ES UN DATO VERDADERO?",
+    "o": [
+     "EL IMÁN ATRAE CLIPS",
+     "EL IMÁN ATRAE NUBES"
+    ],
+    "r": {
+     "correcta": "EL IMÁN ATRAE CLIPS"
+    },
+    "e": "UN DATO ES ALGO VERDADERO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI HABLÓ DE CÓMO EXPLICAR. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "PRIMERO SALUDO",
+      "HAY QUE HABLAR RAPIDÍSIMO",
+      "DIGO UN DATO VERDADERO"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "DESPACIO Y CLARO.",
+    "n": "error"
+   }
+  ],
+  "4": [
+   {
+    "t": "matching",
+    "p": "[[causas]] UNÍ CADA MOMENTO CON LO QUE DIGO.",
+    "o": {
+     "izquierda": [
+      "QUIERO SABER MÁS",
+      "ME EXPLICARON",
+      "ME VOY DEL PUESTO"
+     ],
+     "derecha": [
+      "«¿CÓMO LO DESCUBRISTE?»",
+      "«¡GRACIAS!»",
+      "«¡QUÉ BUEN PUESTO!»"
+     ]
+    },
+    "r": {
+     "pares": {
+      "QUIERO SABER MÁS": "«¿CÓMO LO DESCUBRISTE?»",
+      "ME EXPLICARON": "«¡GRACIAS!»",
+      "ME VOY DEL PUESTO": "«¡QUÉ BUEN PUESTO!»"
+     }
+    },
+    "e": "SON PALABRAS AMABLES.",
+    "n": "aplicar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ LA VISITA A UN PUESTO.",
+    "o": [
+     "👏 FELICITO AL IRME",
+     "👀 MIRO CON CUIDADO",
+     "🙋 HAGO UNA PREGUNTA",
+     "👂 ESCUCHO LA EXPLICACIÓN"
+    ],
+    "r": {
+     "orden": [
+      "👀 MIRO CON CUIDADO",
+      "👂 ESCUCHO LA EXPLICACIÓN",
+      "🙋 HAGO UNA PREGUNTA",
+      "👏 FELICITO AL IRME"
+     ]
+    },
+    "e": "ASÍ VISITA UN BUEN VISITANTE.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[problema]] ANA QUIERE TOCAR UN EXPERIMENTO. ¿QUÉ HACE PRIMERO?",
+    "o": [
+     "PREGUNTA SI PUEDE",
+     "LO AGARRA SOLA"
+    ],
+    "r": {
+     "correcta": "PREGUNTA SI PUEDE"
+    },
+    "e": "ANTES DE TOCAR, SE PREGUNTA.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "EN EL MUSEO SE HABLA ___ , ASÍ TODOS ESCUCHAN.",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "BAJITO",
+       "bajito",
+       "Bajito"
+      ]
+     ]
+    },
+    "e": "SIN GRITAR.",
+    "n": "recordar"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] ¿DÓNDE VA EL TÍTULO DEL CARTEL?",
+    "o": [
+     "ARRIBA",
+     "ABAJO",
+     "ATRÁS"
+    ],
+    "r": {
+     "correcta": "ARRIBA"
+    },
+    "e": "GRANDE Y CLARO.",
+    "n": "recordar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:0,5,v,5;5,0,h,4;3,1,h,6;1,3,v,5]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) LUGAR PARA MIRAR Y APRENDER ___ 2) ALGO VERDADERO DEL TEMA ___ 3) LLEVA EL TÍTULO Y UN DIBUJO ___ 4) LO ESPERO PARA HABLAR ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "MUSEO",
+       "museo"
+      ],
+      [
+       "DATO",
+       "dato"
+      ],
+      [
+       "CARTEL",
+       "cartel"
+      ],
+      [
+       "TURNO",
+       "turno"
+      ]
+     ]
+    },
+    "e": "MUSEO, DATO, CARTEL Y TURNO.",
+    "n": "recordar"
+   },
+   {
+    "t": "short_answer",
+    "p": "[[armar:DATO:💬]] ES ALGO VERDADERO QUE CUENTO DE MI TEMA. ES UN… ARMÁ LA PALABRA.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "DATO",
+      "dato",
+      "Dato",
+      "UN DATO",
+      "un dato",
+      "Un dato"
+     ]
+    },
+    "e": "COMO: EL IMÁN ATRAE CLIPS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "AL IRTE DE UN PUESTO, ¿QUÉ DECÍS?",
+    "o": [
+     "¡QUÉ BUEN PUESTO!",
+     "¡QUÉ ABURRIDO!",
+     "¡ME VOY YA!"
+    ],
+    "r": {
+     "correcta": "¡QUÉ BUEN PUESTO!"
+    },
+    "e": "FELICITAMOS A LOS COMPAÑEROS.",
+    "n": "aplicar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "¿QUÉ ES UN MUSEO?",
+    "o": [
+     "UN LUGAR PARA APRENDER",
+     "UN LUGAR PARA DORMIR",
+     "UN LUGAR PARA CORRER"
+    ],
+    "r": {
+     "correcta": "UN LUGAR PARA APRENDER"
+    },
+    "e": "COMO EL DEL GRADO.",
+    "n": "recordar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "PISTA: «ATRAEN CLIPS Y CLAVOS». ¿QUÉ TEMA ES?",
+    "o": [
+     "LOS IMANES",
+     "EL SUELO",
+     "LAS CRÍAS"
+    ],
+    "r": {
+     "correcta": "LOS IMANES"
+    },
+    "e": "LO VIMOS ESTE AÑO.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE EN UN MUSEO NO SE APRENDE. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, SE APRENDE",
+     "SÍ, NO SE APRENDE",
+     "NO, SE DUERME"
+    ],
+    "r": {
+     "correcta": "NO, SE APRENDE"
+    },
+    "e": "SE MUESTRA PARA APRENDER.",
+    "n": "error"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "matching",
+    "p": "UNÍ CADA PARTE DEL PUESTO.",
+    "o": {
+     "izquierda": [
+      "TÍTULO",
+      "OBJETOS",
+      "DIBUJO"
+     ],
+     "derecha": [
+      "ARRIBA Y GRANDE",
+      "PARA MIRAR",
+      "MUESTRA EL TEMA"
+     ]
+    },
+    "r": {
+     "pares": {
+      "TÍTULO": "ARRIBA Y GRANDE",
+      "OBJETOS": "PARA MIRAR",
+      "DIBUJO": "MUESTRA EL TEMA"
+     }
+    },
+    "e": "PENSÁ EN EL PUESTO.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ: EL TÍTULO DEL CARTEL VA ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "ARRIBA",
+       "arriba",
+       "Arriba"
+      ]
+     ]
+    },
+    "e": "GRANDE Y CLARO.",
+    "n": "recordar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE EL CARTEL LLEVA MUCHAS PALABRAS. ¿QUÉ LE DECÍS?",
+    "o": [
+     "QUE POCAS SE LEEN MEJOR",
+     "QUE TIENE TODA LA RAZÓN",
+     "QUE NO LLEVA NI UNA"
+    ],
+    "r": {
+     "correcta": "QUE POCAS SE LEEN MEJOR"
+    },
+    "e": "SE LEE DE LEJOS.",
+    "n": "error"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "ordering",
+    "p": "ORDENÁ CÓMO SE EXPLICA.",
     "o": [
      "DIGO UN DATO",
      "SALUDO",
@@ -779,226 +1534,6 @@
     },
     "e": "PRIMERO SALUDO.",
     "n": "analizar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "¿CÓMO HABLO PARA EXPLICAR?",
-    "o": [
-     "DESPACIO Y FUERTE",
-     "RAPIDÍSIMO"
-    ],
-    "r": {
-     "correcta": "DESPACIO Y FUERTE"
-    },
-    "e": "ASÍ ME ENTIENDEN.",
-    "n": "aplicar"
-   }
-  ],
-  "4": [
-   {
-    "t": "multiple_choice",
-    "p": "¿QUÉ HACE UN BUEN VISITANTE?",
-    "o": [
-     "ESPERA SU TURNO",
-     "GRITA"
-    ],
-    "r": {
-     "correcta": "ESPERA SU TURNO"
-    },
-    "e": "Y ESCUCHA.",
-    "n": "aplicar"
-   },
-   {
-    "t": "true_false",
-    "p": "ANTES DE TOCAR, HAY QUE PREGUNTAR.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "VERDADERO"
-    },
-    "e": "ES DE BUEN VISITANTE.",
-    "n": "recordar"
-   }
-  ],
-  "5": [
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. EL TÍTULO VA…",
-    "o": [
-     "ARRIBA",
-     "ABAJO"
-    ],
-    "r": {
-     "correcta": "ARRIBA"
-    },
-    "e": "GRANDE Y CLARO.",
-    "tiempo": 30,
-    "n": "recordar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. PRIMERO…",
-    "o": [
-     "SALUDO",
-     "ME VOY"
-    ],
-    "r": {
-     "correcta": "SALUDO"
-    },
-    "e": "DOY LA BIENVENIDA.",
-    "tiempo": 30,
-    "n": "recordar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. UN DATO ES…",
-    "o": [
-     "VERDADERO",
-     "INVENTADO"
-    ],
-    "r": {
-     "correcta": "VERDADERO"
-    },
-    "e": "ALGO QUE SABEMOS.",
-    "tiempo": 30,
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. AL IRME…",
-    "o": [
-     "FELICITO",
-     "ME QUEJO"
-    ],
-    "r": {
-     "correcta": "FELICITO"
-    },
-    "e": "¡QUÉ BUEN PUESTO!",
-    "tiempo": 30,
-    "n": "aplicar"
-   }
-  ]
- },
- "examen": [
-  [
-   1,
-   {
-    "t": "multiple_choice",
-    "p": "¿QUÉ ES UN MUSEO?",
-    "o": [
-     "UN LUGAR PARA APRENDER",
-     "UN LUGAR PARA DORMIR"
-    ],
-    "r": {
-     "correcta": "UN LUGAR PARA APRENDER"
-    },
-    "e": "COMO EL DEL GRADO.",
-    "n": "recordar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "short_answer",
-    "p": "¿QUÉ TEMA ELIGIÓ TOMI?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "IMANES",
-      "imanes",
-      "Imanes",
-      "LOS IMANES",
-      "los imanes",
-      "Los imanes",
-      "EL IMÁN",
-      "el imán",
-      "El imán",
-      "IMÁN",
-      "imán",
-      "Imán"
-     ]
-    },
-    "e": "LOS IMANES.",
-    "n": "recordar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "true_false",
-    "p": "CADA UNO ELIGE UN TEMA DEL AÑO.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "VERDADERO"
-    },
-    "e": "EL QUE MÁS LE GUSTA.",
-    "n": "recordar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "matching",
-    "p": "UNÍ CADA PARTE DEL PUESTO.",
-    "o": {
-     "izquierda": [
-      "TÍTULO",
-      "OBJETOS"
-     ],
-     "derecha": [
-      "ARRIBA Y GRANDE",
-      "PARA PROBAR"
-     ]
-    },
-    "r": {
-     "pares": {
-      "TÍTULO": "ARRIBA Y GRANDE",
-      "OBJETOS": "PARA PROBAR"
-     }
-    },
-    "e": "PENSÁ EN EL CARTEL.",
-    "n": "analizar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "short_answer",
-    "p": "¿DÓNDE VA EL TÍTULO DEL CARTEL?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "ARRIBA",
-      "arriba",
-      "Arriba",
-      "EN LA PARTE DE ARRIBA",
-      "en la parte de arriba",
-      "En la parte de arriba"
-     ]
-    },
-    "e": "ARRIBA.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "multiple_choice",
-    "p": "¿CÓMO TIENE QUE SER LA LETRA DEL CARTEL?",
-    "o": [
-     "GRANDE Y CLARA",
-     "CHIQUITA"
-    ],
-    "r": {
-     "correcta": "GRANDE Y CLARA"
-    },
-    "e": "SE LEE DE LEJOS.",
-    "n": "aplicar"
    }
   ],
   [
@@ -1008,7 +1543,8 @@
     "p": "¿QUÉ ES UN DATO?",
     "o": [
      "ALGO VERDADERO",
-     "ALGO INVENTADO"
+     "ALGO INVENTADO",
+     "ALGO DIBUJADO"
     ],
     "r": {
      "correcta": "ALGO VERDADERO"
@@ -1020,43 +1556,64 @@
   [
    3,
    {
-    "t": "short_answer",
-    "p": "SI NO SABÉS ALGO, ¿QUÉ DECÍS?",
-    "o": {},
+    "t": "multiple_choice",
+    "p": "SI NO SABÉS ALGO DE TU TEMA, ¿QUÉ HACÉS?",
+    "o": [
+     "DIGO «NO SÉ»",
+     "LO INVENTO",
+     "ME ESCONDO"
+    ],
     "r": {
-     "acepta": [
-      "NO SÉ",
-      "no sé",
-      "No sé",
-      "no se",
-      "no se",
-      "No se",
-      "NO LO SÉ",
-      "no lo sé",
-      "No lo sé",
-      "no lo se",
-      "no lo se",
-      "No lo se"
-     ]
+     "correcta": "DIGO «NO SÉ»"
     },
-    "e": "«NO SÉ».",
+    "e": "NO SE INVENTA.",
     "n": "aplicar"
    }
   ],
   [
    3,
    {
-    "t": "true_false",
-    "p": "PARA EXPLICAR HAY QUE HABLAR RAPIDÍSIMO.",
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE HAY QUE HABLAR RAPIDÍSIMO. ¿TIENE RAZÓN?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "NO, DESPACIO Y CLARO",
+     "SÍ, BIEN RAPIDÍSIMO",
+     "NO, SIN HABLAR NADA"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correcta": "NO, DESPACIO Y CLARO"
     },
-    "e": "DESPACIO Y CLARO.",
+    "e": "ASÍ TODOS ENTIENDEN.",
     "n": "error"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "classify",
+    "p": "¿ESTÁ BIEN O MAL EN EL MUSEO?",
+    "o": {
+     "elementos": [
+      "ESPERAR MI TURNO",
+      "ESCUCHAR",
+      "GRITAR",
+      "TOCAR SIN PREGUNTAR"
+     ],
+     "categorias": [
+      "BIEN",
+      "MAL"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "ESPERAR MI TURNO": "BIEN",
+      "ESCUCHAR": "BIEN",
+      "GRITAR": "MAL",
+      "TOCAR SIN PREGUNTAR": "MAL"
+     }
+    },
+    "e": "PENSÁ EN LOS DEMÁS.",
+    "n": "analizar"
    }
   ],
   [
@@ -1066,7 +1623,8 @@
     "p": "¿QUÉ SE DICE AL IRSE DE UN PUESTO?",
     "o": [
      "¡QUÉ BUEN PUESTO!",
-     "¡QUÉ ABURRIDO!"
+     "¡QUÉ ABURRIDO!",
+     "¡QUÉ LARGO FUE!"
     ],
     "r": {
      "correcta": "¡QUÉ BUEN PUESTO!"
@@ -1078,43 +1636,20 @@
   [
    4,
    {
-    "t": "matching",
-    "p": "UNÍ: ¿ESTÁ BIEN O MAL?",
-    "o": {
-     "izquierda": [
-      "ESPERAR MI TURNO",
-      "GRITAR EN EL MUSEO"
-     ],
-     "derecha": [
-      "BIEN",
-      "MAL"
-     ]
-    },
-    "r": {
-     "pares": {
-      "ESPERAR MI TURNO": "BIEN",
-      "GRITAR EN EL MUSEO": "MAL"
-     }
-    },
-    "e": "PENSÁ EN LOS DEMÁS.",
-    "n": "analizar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "true_false",
-    "p": "EN EL MUSEO SE HABLA BAJITO.",
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE EN EL MUSEO SE GRITA. ¿TIENE RAZÓN?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "NO, SE HABLA BAJITO",
+     "SÍ, SE GRITA FUERTE",
+     "NO, SE CANTA ALTO"
     ],
     "r": {
-     "correcta": "VERDADERO"
+     "correcta": "NO, SE HABLA BAJITO"
     },
     "e": "ASÍ TODOS ESCUCHAN.",
-    "n": "recordar"
+    "n": "error"
    }
   ]
- ]
+ ],
+ "actualizar_preguntas": true
 }
