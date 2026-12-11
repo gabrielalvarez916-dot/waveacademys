@@ -128,13 +128,15 @@
     }
    ],
    "carpeta": [
-    "Esta noche la luna se ve como un círculo entero iluminado 🌕. ¿Qué fase es: llena o nueva?",
-    "Esta noche la luna casi no se ve 🌑. ¿Qué fase es: llena o nueva?",
-    "Tomi dice que la luna tiene luz propia. ¿Tiene razón?"
+    "ESTA NOCHE LA LUNA SE VE COMO UN CÍRCULO ENTERO ILUMINADO 🌕. ¿QUÉ FASE ES: LLENA O NUEVA?",
+    "ESTA NOCHE LA LUNA CASI NO SE VE 🌑. ¿QUÉ FASE ES: LLENA O NUEVA?",
+    "MIRÁ LA LUNA ESTA NOCHE Y DIBUJALA. ¿QUÉ FASE ES?",
+    "TOMI DICE QUE LA LUNA TIENE LUZ PROPIA. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -144,10 +146,7 @@
      "Llena",
      "LUNA LLENA",
      "luna llena",
-     "Luna llena",
-     "LA LUNA LLENA",
-     "la luna llena",
-     "La luna llena"
+     "Luna llena"
     ],
     [
      "NUEVA",
@@ -155,10 +154,10 @@
      "Nueva",
      "LUNA NUEVA",
      "luna nueva",
-     "Luna nueva",
-     "LA LUNA NUEVA",
-     "la luna nueva",
-     "La luna nueva"
+     "Luna nueva"
+    ],
+    [
+     "MI DIBUJO"
     ],
     [
      "NO",
@@ -172,7 +171,79 @@
     "carpeta": [
      "LLENA.",
      "NUEVA.",
-     "No: la ilumina el sol."
+     "POR EJEMPLO: CRECIENTE.",
+     "NO. LA ILUMINA EL SOL."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LA LUZ DE LA LUNA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA LUNA NO PRODUCE LUZ: BRILLA PORQUE EL SOL LA ALUMBRA, COMO UNA PELOTA BAJO UNA LINTERNA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "ES DE PIEDRA.",
+         "GIRA ALREDEDOR DE LA TIERRA.",
+         "A VECES SE VE DE DÍA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "luna_luz",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "luna_propia_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "LAS FASES DE LA LUNA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "NOCHE A NOCHE VEMOS UNA PARTE DISTINTA DE LA LUNA ILUMINADA: ESAS FORMAS SON SUS FASES."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "NUEVA: CASI NO SE VE.",
+         "LLENA: REDONDA Y ENTERA.",
+         "SE REPITEN SIEMPRE."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "fases",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "fases_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "LUNA",
+      "definicion": "NO TIENE LUZ PROPIA: LA ILUMINA EL SOL.",
+      "ejemplo": "BRILLA DE NOCHE 🌕."
+     },
+     {
+      "concepto": "FASES",
+      "definicion": "SON LAS FORMAS QUE VEMOS DE LA LUNA, QUE CAMBIAN DE A POCO.",
+      "ejemplo": "NUEVA, CRECIENTE, LLENA Y MENGUANTE 🌗."
+     },
+     {
+      "concepto": "LUNA LLENA",
+      "definicion": "ES CUANDO LA VEMOS REDONDA Y ENTERA.",
+      "ejemplo": "UN CÍRCULO BLANCO 🌕."
+     }
     ]
    }
   },
@@ -290,13 +361,15 @@
     }
    ],
    "carpeta": [
-    "Pista: «Florecen los árboles y empieza a hacer calorcito 🌸». ¿Qué estación es?",
-    "Pista: «Hace mucho frío y usamos campera y bufanda 🧣». ¿Qué estación es?",
-    "Tomi dice que en verano se usa bufanda. ¿Tiene razón?"
+    "PISTA: «FLORECEN LOS ÁRBOLES Y EMPIEZA A HACER CALORCITO 🌸». ¿QUÉ ESTACIÓN ES?",
+    "PISTA: «HACE MUCHO FRÍO Y USAMOS CAMPERA Y BUFANDA 🧣». ¿QUÉ ESTACIÓN ES?",
+    "¿CUÁL ES TU ESTACIÓN PREFERIDA? DIBUJÁ QUÉ ROPA TE PONÉS.",
+    "TOMI DICE QUE EN VERANO SE USA BUFANDA. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -306,10 +379,7 @@
      "Primavera",
      "LA PRIMAVERA",
      "la primavera",
-     "La primavera",
-     "EN PRIMAVERA",
-     "en primavera",
-     "En primavera"
+     "La primavera"
     ],
     [
      "INVIERNO",
@@ -317,10 +387,10 @@
      "Invierno",
      "EL INVIERNO",
      "el invierno",
-     "El invierno",
-     "EN INVIERNO",
-     "en invierno",
-     "En invierno"
+     "El invierno"
+    ],
+    [
+     "MI DIBUJO"
     ],
     [
      "NO",
@@ -334,7 +404,79 @@
     "carpeta": [
      "PRIMAVERA.",
      "INVIERNO.",
-     "No: en verano hace calor."
+     "POR EJEMPLO: VERANO, CON SHORT.",
+     "NO. EN VERANO HACE CALOR."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "CADA ESTACIÓN",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EN CADA ESTACIÓN CAMBIAN EL CALOR O EL FRÍO, LAS PLANTAS Y LA ROPA QUE NOS PONEMOS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "VERANO: CALOR Y PILETA.",
+         "INVIERNO: FRÍO Y BUFANDA.",
+         "PRIMAVERA: FLORES."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "estaciones_4",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "estaciones_4_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "LA RUEDA DEL AÑO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LAS CUATRO ESTACIONES VAN SIEMPRE EN EL MISMO ORDEN Y, AL TERMINAR, VUELVEN A EMPEZAR."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "VERANO, OTOÑO, INVIERNO, PRIMAVERA.",
+         "DESPUÉS VUELVE EL VERANO.",
+         "PASA TODOS LOS AÑOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "ciclo_estaciones",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "ciclo_estaciones_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "ESTACIONES",
+      "definicion": "SON LAS CUATRO PARTES DEL AÑO, CADA UNA CON SU TIEMPO.",
+      "ejemplo": "VERANO, OTOÑO, INVIERNO Y PRIMAVERA 🗓️."
+     },
+     {
+      "concepto": "OTOÑO",
+      "definicion": "EMPIEZA EL FRESCO Y SE CAEN LAS HOJAS.",
+      "ejemplo": "HOJAS AMARILLAS EN EL PISO 🍂."
+     },
+     {
+      "concepto": "ROPA",
+      "definicion": "NOS VESTIMOS SEGÚN EL CALOR O EL FRÍO.",
+      "ejemplo": "BUFANDA EN INVIERNO 🧣."
+     }
     ]
    }
   },
@@ -457,13 +599,15 @@
     }
    ],
    "carpeta": [
-    "Pista: «Por este punto cardinal sale el sol a la mañana». ¿Qué punto es?",
-    "Pista: «Por este punto cardinal se esconde el sol a la tarde». ¿Qué punto es?",
-    "Tomi dice que el sol sale por el oeste. ¿Tiene razón?"
+    "PISTA: «POR ESTE PUNTO CARDINAL SALE EL SOL A LA MAÑANA». ¿QUÉ PUNTO ES?",
+    "PISTA: «POR ESTE PUNTO CARDINAL SE ESCONDE EL SOL A LA TARDE». ¿QUÉ PUNTO ES?",
+    "DIBUJÁ UNA ROSA DE LOS VIENTOS CON LOS CUATRO PUNTOS.",
+    "TOMI DICE QUE EL SOL SALE POR EL OESTE. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -484,6 +628,9 @@
      "El oeste"
     ],
     [
+     "MI DIBUJO"
+    ],
+    [
      "NO",
      "no",
      "No"
@@ -493,9 +640,81 @@
     "incompleto": "ESTE.",
     "solo": "Por dónde sale el sol.",
     "carpeta": [
-     "ESTE.",
-     "OESTE.",
-     "No: sale por el este."
+     "EL ESTE.",
+     "EL OESTE.",
+     "N ARRIBA, S ABAJO, E A LA DERECHA Y O A LA IZQUIERDA.",
+     "NO. SALE POR EL ESTE."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "NORTE, SUR, ESTE Y OESTE",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LOS PUNTOS CARDINALES SON CUATRO DIRECCIONES QUE USAMOS PARA SABER HACIA DÓNDE ESTÁ CADA COSA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL SOL SALE POR EL ESTE.",
+         "SE ESCONDE POR EL OESTE.",
+         "NORTE Y SUR ESTÁN ENFRENTADOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "puntos_card",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "puntos_card_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "LA BRÚJULA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA BRÚJULA TIENE UNA AGUJA QUE, AUNQUE LA DEMOS VUELTA, SIEMPRE SEÑALA EL NORTE."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA PUNTA ROJA MARCA EL NORTE.",
+         "ENFRENTE ESTÁ EL SUR.",
+         "SIRVE PARA NO PERDERSE."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "brujula_n",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "brujula_n_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "PUNTOS CARDINALES",
+      "definicion": "SON NORTE, SUR, ESTE Y OESTE, Y SIRVEN PARA UBICARNOS.",
+      "ejemplo": "LA ROSA DE LOS VIENTOS 🧭."
+     },
+     {
+      "concepto": "ESTE",
+      "definicion": "ES EL LADO POR DONDE SALE EL SOL A LA MAÑANA.",
+      "ejemplo": "EL AMANECER 🌅."
+     },
+     {
+      "concepto": "BRÚJULA",
+      "definicion": "SU AGUJA SIEMPRE APUNTA AL NORTE.",
+      "ejemplo": "LA USAN LOS EXPLORADORES 🥾."
+     }
     ]
    }
   },
@@ -621,13 +840,15 @@
     }
    ],
    "carpeta": [
-    "Son las 8 de la mañana y el sol está saliendo 🌅. ¿Hacia qué lado está el sol: este u oeste?",
-    "Son las 7 de la tarde y el sol se está escondiendo 🌇. ¿Hacia qué lado está el sol: este u oeste?",
-    "Tomi dice que con la derecha al este, adelante está el sur. ¿Tiene razón?"
+    "SON LAS 8 DE LA MAÑANA Y EL SOL ESTÁ SALIENDO 🌅. ¿HACIA QUÉ LADO ESTÁ EL SOL: ESTE U OESTE?",
+    "SON LAS 7 DE LA TARDE Y EL SOL SE ESTÁ ESCONDIENDO 🌇. ¿HACIA QUÉ LADO ESTÁ EL SOL: ESTE U OESTE?",
+    "EN EL PATIO, HACÉ EL TRUCO DEL BRAZO. ¿QUÉ HAY HACIA TU NORTE?",
+    "TOMI DICE QUE CON LA DERECHA AL ESTE, ADELANTE ESTÁ EL SUR. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -635,9 +856,6 @@
      "ESTE",
      "este",
      "Este",
-     "AL ESTE",
-     "al este",
-     "Al este",
      "EL ESTE",
      "el este",
      "El este"
@@ -646,12 +864,12 @@
      "OESTE",
      "oeste",
      "Oeste",
-     "AL OESTE",
-     "al oeste",
-     "Al oeste",
      "EL OESTE",
      "el oeste",
      "El oeste"
+    ],
+    [
+     "MI RESPUESTA"
     ],
     [
      "NO",
@@ -665,7 +883,79 @@
     "carpeta": [
      "ESTE.",
      "OESTE.",
-     "No: adelante está el norte."
+     "POR EJEMPLO: EL ARENERO.",
+     "NO. ADELANTE ESTÁ EL NORTE."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "EL SOL DURANTE EL DÍA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "MIRANDO EL CIELO VEMOS QUE EL SOL ARRANCA BAJO EN EL ESTE, SUBE AL MEDIODÍA Y BAJA HACIA EL OESTE."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "A LA MAÑANA: ESTE.",
+         "AL MEDIODÍA: ARRIBA.",
+         "A LA TARDE: OESTE."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "sol_camino",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "sol_camino_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "EL TRUCO DEL BRAZO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "SI SEÑALAMOS CON EL BRAZO DERECHO DONDE SALE EL SOL, PODEMOS SABER DÓNDE QUEDA CADA PUNTO CARDINAL."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA MANO DERECHA MARCA EL ESTE.",
+         "LA IZQUIERDA, EL OESTE.",
+         "LA ESPALDA MIRA AL SUR."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "truco_brazo",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "truco_brazo_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "MAÑANA",
+      "definicion": "EL SOL ESTÁ BAJO, DEL LADO DEL ESTE.",
+      "ejemplo": "CUANDO VAMOS A LA ESCUELA 🌅."
+     },
+     {
+      "concepto": "MEDIODÍA",
+      "definicion": "EL SOL ESTÁ ALTO EN EL CIELO.",
+      "ejemplo": "LA HORA DEL ALMUERZO ☀️."
+     },
+     {
+      "concepto": "TRUCO DEL BRAZO",
+      "definicion": "CON LA DERECHA AL ESTE, ADELANTE QUEDA EL NORTE.",
+      "ejemplo": "MI CUERPO, MI BRÚJULA 🧍."
+     }
     ]
    }
   }
@@ -674,7 +964,439 @@
   "1": [
    {
     "t": "ordering",
-    "p": "ORDENÁ LAS FASES.",
+    "p": "[[etapas]] ORDENÁ LAS FASES DE LA LUNA.",
+    "o": [
+     "🌕 LLENA",
+     "🌑 NUEVA",
+     "🌗 MENGUANTE",
+     "🌓 CRECIENTE"
+    ],
+    "r": {
+     "orden": [
+      "🌑 NUEVA",
+      "🌓 CRECIENTE",
+      "🌕 LLENA",
+      "🌗 MENGUANTE"
+     ]
+    },
+    "e": "Y VUELVE A EMPEZAR.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA FASE CON CÓMO SE VE.",
+    "o": {
+     "izquierda": [
+      "🌑 NUEVA",
+      "🌕 LLENA",
+      "🌓 CRECIENTE"
+     ],
+     "derecha": [
+      "CASI NO SE VE",
+      "REDONDA Y ENTERA",
+      "MITAD QUE CRECE"
+     ]
+    },
+    "r": {
+     "pares": {
+      "🌑 NUEVA": "CASI NO SE VE",
+      "🌕 LLENA": "REDONDA Y ENTERA",
+      "🌓 CRECIENTE": "MITAD QUE CRECE"
+     }
+    },
+    "e": "LA LUNA NO CAMBIA: CAMBIA LO QUE VEMOS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "LA LUNA BRILLA PORQUE LA ILUMINA EL ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "SOL"
+      ]
+     ]
+    },
+    "e": "NO TIENE LUZ PROPIA.",
+    "n": "recordar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI HABLÓ DE LA LUNA. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "LA LUNA TIENE FASES",
+      "LA LUNA TIENE LUZ PROPIA",
+      "A VECES SE VE DE DÍA"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "LA ILUMINA EL SOL.",
+    "n": "error"
+   }
+  ],
+  "2": [
+   {
+    "t": "matching",
+    "p": "[[causas]] UNÍ CADA ESTACIÓN CON LO QUE PASA.",
+    "o": {
+     "izquierda": [
+      "☀️ VERANO",
+      "🍂 OTOÑO",
+      "🌸 PRIMAVERA"
+     ],
+     "derecha": [
+      "MUCHO CALOR",
+      "SE CAEN LAS HOJAS",
+      "FLORECEN LAS PLANTAS"
+     ]
+    },
+    "r": {
+     "pares": {
+      "☀️ VERANO": "MUCHO CALOR",
+      "🍂 OTOÑO": "SE CAEN LAS HOJAS",
+      "🌸 PRIMAVERA": "FLORECEN LAS PLANTAS"
+     }
+    },
+    "e": "CADA ESTACIÓN ES DISTINTA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[secuencia]] ORDENÁ LAS ESTACIONES EMPEZANDO POR EL VERANO.",
+    "o": [
+     "❄️ INVIERNO",
+     "☀️ VERANO",
+     "🌸 PRIMAVERA",
+     "🍂 OTOÑO"
+    ],
+    "r": {
+     "orden": [
+      "☀️ VERANO",
+      "🍂 OTOÑO",
+      "❄️ INVIERNO",
+      "🌸 PRIMAVERA"
+     ]
+    },
+    "e": "DESPUÉS VUELVE EL VERANO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿ROPA DE VERANO O DE INVIERNO?",
+    "o": {
+     "elementos": [
+      "🩳 SHORT",
+      "🩴 OJOTAS",
+      "🧣 BUFANDA",
+      "🧤 GUANTES"
+     ],
+     "categorias": [
+      "VERANO",
+      "INVIERNO"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🩳 SHORT": "VERANO",
+      "🩴 OJOTAS": "VERANO",
+      "🧣 BUFANDA": "INVIERNO",
+      "🧤 GUANTES": "INVIERNO"
+     }
+    },
+    "e": "NOS VESTIMOS SEGÚN EL TIEMPO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI HABLÓ DE LAS ESTACIONES. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EN INVIERNO HACE FRÍO",
+      "EN VERANO SE USA BUFANDA",
+      "EN OTOÑO SE CAEN LAS HOJAS"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "EN VERANO HACE CALOR.",
+    "n": "error"
+   }
+  ],
+  "3": [
+   {
+    "t": "classify",
+    "p": "¿POR DÓNDE ANDA EL SOL?",
+    "o": {
+     "elementos": [
+      "🌅 SALE A LA MAÑANA",
+      "🐓 AMANECE",
+      "🌇 SE ESCONDE A LA TARDE",
+      "🌆 ATARDECE"
+     ],
+     "categorias": [
+      "ESTE",
+      "OESTE"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🌅 SALE A LA MAÑANA": "ESTE",
+      "🐓 AMANECE": "ESTE",
+      "🌇 SE ESCONDE A LA TARDE": "OESTE",
+      "🌆 ATARDECE": "OESTE"
+     }
+    },
+    "e": "SALE POR EL ESTE Y SE ESCONDE POR EL OESTE.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿ADÓNDE APUNTA SIEMPRE LA AGUJA DE LA BRÚJULA?",
+    "o": [
+     "AL NORTE",
+     "AL SUR"
+    ],
+    "r": {
+     "correcta": "AL NORTE"
+    },
+    "e": "AUNQUE LA DEMOS VUELTA.",
+    "n": "recordar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA LETRA CON SU PUNTO CARDINAL.",
+    "o": {
+     "izquierda": [
+      "N",
+      "S",
+      "E",
+      "O"
+     ],
+     "derecha": [
+      "NORTE",
+      "SUR",
+      "ESTE",
+      "OESTE"
+     ]
+    },
+    "r": {
+     "pares": {
+      "N": "NORTE",
+      "S": "SUR",
+      "E": "ESTE",
+      "O": "OESTE"
+     }
+    },
+    "e": "SON LOS CUATRO PUNTOS.",
+    "n": "recordar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI HABLÓ DEL SOL. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "LA BRÚJULA MARCA EL NORTE",
+      "EL SOL SALE POR EL OESTE",
+      "EL SOL SE ESCONDE POR EL OESTE"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "SALE POR EL ESTE.",
+    "n": "error"
+   }
+  ],
+  "4": [
+   {
+    "t": "ordering",
+    "p": "ORDENÁ EL CAMINO DEL SOL EN EL DÍA.",
+    "o": [
+     "🌇 BAJO, AL OESTE",
+     "🌅 BAJO, AL ESTE",
+     "☀️ ALTO EN EL CIELO"
+    ],
+    "r": {
+     "orden": [
+      "🌅 BAJO, AL ESTE",
+      "☀️ ALTO EN EL CIELO",
+      "🌇 BAJO, AL OESTE"
+     ]
+    },
+    "e": "DEL ESTE AL OESTE.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] TRUCO DEL BRAZO: UNÍ CADA LADO CON SU PUNTO.",
+    "o": {
+     "izquierda": [
+      "👉 DERECHA",
+      "⬆️ ADELANTE",
+      "⬇️ ATRÁS"
+     ],
+     "derecha": [
+      "ESTE",
+      "NORTE",
+      "SUR"
+     ]
+    },
+    "r": {
+     "pares": {
+      "👉 DERECHA": "ESTE",
+      "⬆️ ADELANTE": "NORTE",
+      "⬇️ ATRÁS": "SUR"
+     }
+    },
+    "e": "MI CUERPO, MI BRÚJULA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ES EL MEDIODÍA. ¿DÓNDE ESTÁ EL SOL?",
+    "o": [
+     "ALTO EN EL CIELO",
+     "ESCONDIDO"
+    ],
+    "r": {
+     "correcta": "ALTO EN EL CIELO"
+    },
+    "e": "A LA MAÑANA Y A LA TARDE ESTÁ BAJO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "CON LA DERECHA AL ESTE, A LA IZQUIERDA QUEDA EL ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "OESTE"
+      ]
+     ]
+    },
+    "e": "ADELANTE EL NORTE Y ATRÁS EL SUR.",
+    "n": "aplicar"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] ¿QUÉ ESTACIÓN VIENE DESPUÉS DEL OTOÑO?",
+    "o": [
+     "INVIERNO",
+     "VERANO",
+     "PRIMAVERA"
+    ],
+    "r": {
+     "correcta": "INVIERNO"
+    },
+    "e": "VERANO, OTOÑO, INVIERNO, PRIMAVERA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:1,3,v,4;6,0,h,4;0,1,v,5;4,0,h,6]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) LA ILUMINA EL SOL ___ 2) POR AHÍ SALE EL SOL ___ 3) LO MARCA LA BRÚJULA ___ 4) ESTACIÓN DE MUCHO CALOR ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "LUNA",
+       "luna"
+      ],
+      [
+       "ESTE",
+       "este"
+      ],
+      [
+       "NORTE",
+       "norte"
+      ],
+      [
+       "VERANO",
+       "verano"
+      ]
+     ]
+    },
+    "e": "LUNA, ESTE, NORTE Y VERANO.",
+    "n": "recordar"
+   },
+   {
+    "t": "short_answer",
+    "p": "[[armar:BRUJULA:🧭]] SU AGUJA SIEMPRE APUNTA AL NORTE. ES LA… ARMÁ LA PALABRA.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "BRUJULA",
+      "brujula",
+      "Brujula",
+      "BRÚJULA",
+      "brújula",
+      "Brújula",
+      "LA BRUJULA",
+      "la brujula",
+      "La brujula",
+      "LA BRÚJULA",
+      "la brújula",
+      "La brújula"
+     ]
+    },
+    "e": "SIRVE PARA NO PERDERSE.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "¿POR QUÉ VEMOS BRILLAR LA LUNA DE NOCHE?",
+    "o": [
+     "PORQUE LA ILUMINA EL SOL",
+     "PORQUE TIENE LUZ PROPIA",
+     "PORQUE TIENE LAMPARITAS"
+    ],
+    "r": {
+     "correcta": "PORQUE LA ILUMINA EL SOL"
+    },
+    "e": "LA LUZ REBOTA EN LA LUNA.",
+    "n": "analizar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "¿POR QUÉ BRILLA LA LUNA?",
+    "o": [
+     "LA ILUMINA EL SOL",
+     "TIENE LUZ PROPIA",
+     "TIENE FUEGO ADENTRO"
+    ],
+    "r": {
+     "correcta": "LA ILUMINA EL SOL"
+    },
+    "e": "NO TIENE LUZ PROPIA.",
+    "n": "recordar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "ordering",
+    "p": "ORDENÁ LAS FASES DE LA LUNA.",
     "o": [
      "LLENA",
      "NUEVA",
@@ -687,243 +1409,49 @@
       "LLENA"
      ]
     },
-    "e": "PRIMERO NO SE VE.",
-    "n": "analizar"
-   },
+    "e": "DESPUÉS VIENE LA MENGUANTE.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
    {
-    "t": "true_false",
-    "p": "LA LUNA TIENE LUZ PROPIA.",
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE LA LUNA TIENE LUZ PROPIA. ¿TIENE RAZÓN?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "NO, LA ILUMINA EL SOL",
+     "SÍ, TIENE LUZ",
+     "NO, LA ILUMINA UNA NUBE"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correcta": "NO, LA ILUMINA EL SOL"
     },
-    "e": "LA ILUMINA EL SOL.",
+    "e": "ES COMO UNA PELOTA CON LINTERNA.",
     "n": "error"
    }
   ],
-  "2": [
-   {
-    "t": "matching",
-    "p": "UNÍ CADA ESTACIÓN.",
-    "o": {
-     "izquierda": [
-      "VERANO",
-      "OTOÑO",
-      "PRIMAVERA"
-     ],
-     "derecha": [
-      "CALOR",
-      "CAEN LAS HOJAS",
-      "FLORES"
-     ]
-    },
-    "r": {
-     "pares": {
-      "VERANO": "CALOR",
-      "OTOÑO": "CAEN LAS HOJAS",
-      "PRIMAVERA": "FLORES"
-     }
-    },
-    "e": "CADA UNA TIENE LO SUYO.",
-    "n": "analizar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "¿QUÉ USAMOS EN INVIERNO?",
-    "o": [
-     "BUFANDA",
-     "MALLA"
-    ],
-    "r": {
-     "correcta": "BUFANDA"
-    },
-    "e": "PARA EL FRÍO.",
-    "n": "aplicar"
-   }
-  ],
-  "3": [
-   {
-    "t": "multiple_choice",
-    "p": "¿POR DÓNDE SALE EL SOL?",
-    "o": [
-     "POR EL ESTE",
-     "POR EL OESTE"
-    ],
-    "r": {
-     "correcta": "POR EL ESTE"
-    },
-    "e": "Y SE ESCONDE POR EL OESTE.",
-    "n": "recordar"
-   },
-   {
-    "t": "short_answer",
-    "p": "¿A QUÉ PUNTO APUNTA LA BRÚJULA?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "NORTE",
-      "norte",
-      "Norte",
-      "AL NORTE",
-      "al norte",
-      "Al norte",
-      "EL NORTE",
-      "el norte",
-      "El norte"
-     ]
-    },
-    "e": "AL NORTE.",
-    "n": "recordar"
-   }
-  ],
-  "4": [
-   {
-    "t": "multiple_choice",
-    "p": "A LA TARDE, EL SOL ESTÁ…",
-    "o": [
-     "HACIA EL OESTE",
-     "HACIA EL ESTE"
-    ],
-    "r": {
-     "correcta": "HACIA EL OESTE"
-    },
-    "e": "SE VA A ESCONDER.",
-    "n": "aplicar"
-   },
-   {
-    "t": "true_false",
-    "p": "CON LA DERECHA AL ESTE, ADELANTE ESTÁ EL NORTE.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "VERDADERO"
-    },
-    "e": "ES EL TRUCO DEL BRAZO.",
-    "n": "analizar"
-   }
-  ],
-  "5": [
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. LA LUNA REDONDA ES…",
-    "o": [
-     "LLENA",
-     "NUEVA"
-    ],
-    "r": {
-     "correcta": "LLENA"
-    },
-    "e": "SE VE TODA.",
-    "tiempo": 30,
-    "n": "recordar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. CAEN LAS HOJAS EN…",
-    "o": [
-     "OTOÑO",
-     "VERANO"
-    ],
-    "r": {
-     "correcta": "OTOÑO"
-    },
-    "e": "LAS HOJAS SE SECAN.",
-    "tiempo": 30,
-    "n": "recordar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. EL SOL SE ESCONDE POR…",
-    "o": [
-     "EL OESTE",
-     "EL NORTE"
-    ],
-    "r": {
-     "correcta": "EL OESTE"
-    },
-    "e": "AL ATARDECER.",
-    "tiempo": 30,
-    "n": "aplicar"
-   },
-   {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. LA SOMBRA MÁS CORTA ES…",
-    "o": [
-     "AL MEDIODÍA",
-     "A LA TARDE"
-    ],
-    "r": {
-     "correcta": "AL MEDIODÍA"
-    },
-    "e": "EL SOL ESTÁ ALTO.",
-    "tiempo": 30,
-    "n": "aplicar"
-   }
-  ]
- },
- "examen": [
   [
-   1,
+   2,
    {
     "t": "multiple_choice",
-    "p": "¿QUIÉN ILUMINA LA LUNA?",
+    "p": "PISTA: «FLORECEN LOS ÁRBOLES Y HACE CALORCITO». ¿QUÉ ESTACIÓN ES?",
     "o": [
-     "EL SOL",
-     "LAS ESTRELLAS"
+     "PRIMAVERA",
+     "INVIERNO",
+     "OTOÑO"
     ],
     "r": {
-     "correcta": "EL SOL"
+     "correcta": "PRIMAVERA"
     },
-    "e": "NO TIENE LUZ PROPIA.",
-    "n": "recordar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "short_answer",
-    "p": "¿CÓMO SE LLAMA LA LUNA QUE SE ACHICA?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "MENGUANTE",
-      "menguante",
-      "Menguante",
-      "LUNA MENGUANTE",
-      "luna menguante",
-      "Luna menguante"
-     ]
-    },
-    "e": "MENGUANTE.",
-    "n": "recordar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "true_false",
-    "p": "LAS FASES DE LA LUNA SE REPITEN.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "VERDADERO"
-    },
-    "e": "ES UN CICLO.",
-    "n": "recordar"
+    "e": "FLORECEN LAS PLANTAS.",
+    "n": "aplicar"
    }
   ],
   [
    2,
    {
     "t": "ordering",
-    "p": "ORDENÁ LAS ESTACIONES.",
+    "p": "ORDENÁ LAS ESTACIONES EMPEZANDO POR EL VERANO.",
     "o": [
      "INVIERNO",
      "VERANO",
@@ -937,43 +1465,21 @@
      ]
     },
     "e": "DESPUÉS VIENE LA PRIMAVERA.",
-    "n": "analizar"
-   }
-  ],
-  [
-   2,
-   {
-    "t": "short_answer",
-    "p": "¿EN QUÉ ESTACIÓN HAY MÁS FLORES?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "PRIMAVERA",
-      "primavera",
-      "Primavera",
-      "EN PRIMAVERA",
-      "en primavera",
-      "En primavera",
-      "LA PRIMAVERA",
-      "la primavera",
-      "La primavera"
-     ]
-    },
-    "e": "EN PRIMAVERA.",
     "n": "aplicar"
    }
   ],
   [
    2,
    {
-    "t": "true_false",
-    "p": "EN VERANO USAMOS CAMPERA Y BUFANDA.",
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE EN VERANO SE USA BUFANDA. ¿QUÉ LE DECÍS?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "QUE ES PARA EL INVIERNO",
+     "QUE TIENE RAZÓN",
+     "QUE ES PARA LA PILETA"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correcta": "QUE ES PARA EL INVIERNO"
     },
     "e": "EN VERANO HACE CALOR.",
     "n": "error"
@@ -982,57 +1488,51 @@
   [
    3,
    {
-    "t": "matching",
-    "p": "UNÍ CADA PUNTO.",
-    "o": {
-     "izquierda": [
-      "ESTE",
-      "OESTE"
-     ],
-     "derecha": [
-      "SALE EL SOL",
-      "SE ESCONDE EL SOL"
+    "t": "multiple_choice",
+    "p": "¿POR DÓNDE SALE EL SOL A LA MAÑANA?",
+    "o": [
+     "POR EL ESTE",
+     "POR EL OESTE",
+     "POR EL SUR"
+    ],
+    "r": {
+     "correcta": "POR EL ESTE"
+    },
+    "e": "Y SE ESCONDE POR EL OESTE.",
+    "n": "recordar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ: LA AGUJA DE LA BRÚJULA SIEMPRE APUNTA AL ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "NORTE"
+      ]
      ]
     },
-    "r": {
-     "pares": {
-      "ESTE": "SALE EL SOL",
-      "OESTE": "SE ESCONDE EL SOL"
-     }
-    },
-    "e": "PENSÁ EN EL SOL.",
-    "n": "analizar"
+    "e": "AUNQUE LA DEMOS VUELTA.",
+    "n": "recordar"
    }
   ],
   [
    3,
    {
     "t": "multiple_choice",
-    "p": "¿CUÁL ES EL OPUESTO DEL NORTE?",
+    "p": "TOMI DICE QUE EL SOL SALE POR EL OESTE. ¿TIENE RAZÓN?",
     "o": [
-     "EL SUR",
-     "EL ESTE"
+     "NO, SALE POR EL ESTE",
+     "SÍ, POR EL OESTE",
+     "NO, SALE POR EL NORTE"
     ],
     "r": {
-     "correcta": "EL SUR"
+     "correcta": "NO, SALE POR EL ESTE"
     },
-    "e": "ESTÁN DE LADOS CONTRARIOS.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "true_false",
-    "p": "LA AGUJA DE LA BRÚJULA APUNTA AL SUR.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "FALSO"
-    },
-    "e": "APUNTA AL NORTE.",
+    "e": "POR EL OESTE SE ESCONDE.",
     "n": "error"
    }
   ],
@@ -1040,53 +1540,81 @@
    4,
    {
     "t": "multiple_choice",
-    "p": "A LA MAÑANA, EL SOL ESTÁ…",
+    "p": "SON LAS 8 DE LA MAÑANA. ¿HACIA QUÉ LADO ESTÁ EL SOL?",
     "o": [
-     "HACIA EL ESTE",
-     "HACIA EL OESTE"
+     "ESTE",
+     "OESTE",
+     "SUR"
     ],
     "r": {
-     "correcta": "HACIA EL ESTE"
+     "correcta": "ESTE"
     },
-    "e": "RECIÉN SALIÓ.",
+    "e": "A LA MAÑANA ESTÁ BAJO, AL ESTE.",
     "n": "aplicar"
    }
   ],
   [
    4,
    {
-    "t": "short_answer",
-    "p": "CON LA DERECHA AL ESTE, ¿QUÉ TENÉS ATRÁS?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "SUR",
-      "sur",
-      "Sur",
-      "EL SUR",
-      "el sur",
-      "El sur"
+    "t": "matching",
+    "p": "TRUCO DEL BRAZO: UNÍ CADA LADO CON SU PUNTO.",
+    "o": {
+     "izquierda": [
+      "DERECHA",
+      "ADELANTE",
+      "ATRÁS"
+     ],
+     "derecha": [
+      "ESTE",
+      "NORTE",
+      "SUR"
      ]
     },
-    "e": "EL SUR.",
+    "r": {
+     "pares": {
+      "DERECHA": "ESTE",
+      "ADELANTE": "NORTE",
+      "ATRÁS": "SUR"
+     }
+    },
+    "e": "MI CUERPO, MI BRÚJULA.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "¿DÓNDE ESTÁ EL SOL AL MEDIODÍA?",
+    "o": [
+     "ALTO EN EL CIELO",
+     "BAJO, AL OESTE",
+     "ESCONDIDO"
+    ],
+    "r": {
+     "correcta": "ALTO EN EL CIELO"
+    },
+    "e": "DESPUÉS BAJA HACIA EL OESTE.",
     "n": "analizar"
    }
   ],
   [
    4,
    {
-    "t": "true_false",
-    "p": "NO HAY QUE MIRAR EL SOL DIRECTO.",
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE CON LA DERECHA AL ESTE, ADELANTE ESTÁ EL SUR. ¿TIENE RAZÓN?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "NO, ADELANTE ESTÁ EL NORTE",
+     "SÍ, ESTÁ EL SUR",
+     "NO, ESTÁ EL OESTE"
     ],
     "r": {
-     "correcta": "VERDADERO"
+     "correcta": "NO, ADELANTE ESTÁ EL NORTE"
     },
-    "e": "LASTIMA LOS OJOS.",
-    "n": "recordar"
+    "e": "ATRÁS QUEDA EL SUR.",
+    "n": "error"
    }
   ]
- ]
+ ],
+ "actualizar_preguntas": true
 }

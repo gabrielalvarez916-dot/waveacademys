@@ -3218,6 +3218,90 @@
     elegir(el, api, function () { var q = AHX[N.rot(AHX.length, u)]; return { cons: 'EN LA ESCUELA: «' + q[0] + '». ¿ES DE ANTES, DE HOY O DE LAS DOS?', html: '<div class="md-emo">🏫</div>', ops: ['⏳ ANTES', '📅 HOY', '🔁 EN LAS DOS'], ok: q[1], ayuda: 'ALGUNAS COSAS CAMBIARON Y OTRAS SIGUEN IGUAL.', bien: '¡SÍ! ' + q[1].replace(/^\S+ /, '') + '.' }; });
   } };
 
+  // ================= NATURALES 2.º · misión 8: estaciones y orientación =================
+  var LUPX = [['LA LUNA TIENE LUZ PROPIA, COMO UNA LAMPARITA.', 0], ['EL SOL ILUMINA A LA LUNA Y POR ESO LA VEMOS.', 1], ['LA LUNA BRILLA SOLA, SIN AYUDA DEL SOL.', 0], ['LA LUNA ES COMO UNA PELOTA QUE ILUMINA UNA LINTERNA.', 1], ['A VECES LA LUNA TAMBIÉN SE VE DE DÍA.', 1]];
+  M.luna_propia_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = LUPX[N.rot(LUPX.length, u)]; return { cons: 'TOMI DICE: «' + q[0] + '» ¿TIENE RAZÓN?', html: '<div class="md-emo">☀️ ➜ 🌕</div>', ops: ['✅ SÍ', '❌ NO'], ok: q[1] ? '✅ SÍ' : '❌ NO', ayuda: 'LA LUNA NO TIENE LUZ PROPIA: LA ILUMINA EL SOL.', bien: q[1] ? '¡SÍ! TIENE RAZÓN.' : '¡BIEN! LA LUNA NO TIENE LUZ PROPIA.' }; });
+  } };
+  var ESTC = [['☀️', 'VERANO', 'HACE MUCHO CALOR Y LOS DÍAS SON LARGOS', '🌳', 'LOS ÁRBOLES ESTÁN VERDES Y LLENOS DE HOJAS', '🩳', 'ROPA LIVIANA: SHORT Y REMERA', 'HACE MUCHO CALOR Y VAMOS A LA PILETA.'], ['🍂', 'OTOÑO', 'EMPIEZA A HACER FRESCO', '🍁', 'LAS HOJAS SE PONEN AMARILLAS Y SE CAEN', '🧥', 'UN BUZO O UNA CAMPERA LIVIANA', 'LAS HOJAS AMARILLAS SE CAEN DE LOS ÁRBOLES.'], ['❄️', 'INVIERNO', 'HACE MUCHO FRÍO Y LOS DÍAS SON CORTOS', '🪵', 'MUCHOS ÁRBOLES QUEDAN SIN HOJAS', '🧣', 'CAMPERA, GORRO Y BUFANDA', 'HACE MUCHO FRÍO Y USAMOS BUFANDA.'], ['🌸', 'PRIMAVERA', 'EMPIEZA EL CALORCITO', '🌷', 'FLORECEN LAS PLANTAS', '👕', 'REMERA Y, A LA NOCHE, UN BUZO', 'FLORECEN LOS ÁRBOLES Y EMPIEZA EL CALORCITO.']];
+  M.estaciones_4 = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('e', 'Estación', ESTC.map(function (x, i) { return [i, x[1]]; }), 0), function (o) { var e = ESTC[+(o.e || 0)] || ESTC[0];
+      return [{ vis: '<div class="md-emo">' + e[0] + '</div><p class="md-big">' + e[1] + '</p>', txt: 'EL AÑO TIENE CUATRO <b>ESTACIONES</b>. ESTA ES ' + (e[1] === 'PRIMAVERA' ? 'LA' : 'EL') + ' <b>' + e[1] + '</b>.' },
+        { vis: '<div class="md-emo">' + e[0] + '🌡️</div>' + card(e[2]), txt: 'EL TIEMPO: ' + e[2] + '.' },
+        { vis: '<div class="md-emo">' + e[3] + '</div>' + card(e[4]), txt: 'LAS PLANTAS: ' + e[4] + '.' },
+        { vis: '<div class="md-emo">' + e[5] + '</div>' + card('NOS PONEMOS: ' + e[6]), txt: 'NOS VESTIMOS CON <b>' + e[6] + '</b>.' }]; });
+  } };
+  M.estaciones_4_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var e = ESTC[N.rot(ESTC.length, u)]; return { cons: 'PISTA: «' + e[7] + '» ¿QUÉ ESTACIÓN ES?', html: '<div class="md-emo">🗓️</div>', ops: ESTC.map(function (x) { return x[0] + ' ' + x[1]; }), ok: e[0] + ' ' + e[1], ayuda: 'CALOR: VERANO. HOJAS QUE CAEN: OTOÑO. FRÍO: INVIERNO. FLORES: PRIMAVERA.', bien: '¡SÍ! ' + e[1] + '.' }; });
+  } };
+  function ruedaEst(k) { var P = [[150, 40], [260, 120], [150, 200], [40, 120]], s = '<svg viewBox="0 0 300 240" class="md-svg" style="max-width:320px"><circle cx="150" cy="120" r="80" fill="none" stroke="#B0BEC5" stroke-width="4" stroke-dasharray="8 6"/>';
+    ESTC.forEach(function (e, j) { var on = j <= k; s += '<circle cx="' + P[j][0] + '" cy="' + P[j][1] + '" r="34" fill="' + (j === k ? '#FFE082' : on ? '#fff' : '#ECEFF1') + '" stroke="#90A4AE" stroke-width="3"/>' + (on ? '<text x="' + P[j][0] + '" y="' + (P[j][1] + 6) + '" font-size="26" text-anchor="middle">' + e[0] + '</text><text x="' + P[j][0] + '" y="' + (P[j][1] + 50) + '" font-size="12" font-weight="900" text-anchor="middle">' + e[1] + '</text>' : '<text x="' + P[j][0] + '" y="' + (P[j][1] + 8) + '" font-size="22" text-anchor="middle">?</text>'); });
+    return s + '<text x="150" y="128" font-size="26" text-anchor="middle">🔁</text></svg>'; }
+  M.ciclo_estaciones = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = ESTC.map(function (e, k) { return { vis: '<div style="text-align:center">' + ruedaEst(k) + '</div>', txt: (k === 0 ? 'PRIMERO, EL ' : k === 3 ? 'Y DESPUÉS, LA ' : 'DESPUÉS, EL ') + '<b>' + e[1] + '</b>.' }; });
+      P.push({ vis: '<div style="text-align:center">' + ruedaEst(3) + '</div>' + card('🔁 DESPUÉS DE LA PRIMAVERA VUELVE EL VERANO'), txt: 'DESPUÉS DE LA PRIMAVERA <b>VUELVE EL VERANO</b>: LAS ESTACIONES SE REPITEN TODOS LOS AÑOS.' }); return P; });
+  } };
+  M.ciclo_estaciones_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var k = N.rot(4, u), sig = ESTC[(k + 1) % 4]; return { cons: 'AHORA ES ' + (ESTC[k][1] === 'PRIMAVERA' ? 'PRIMAVERA' : ESTC[k][1]) + '. ¿QUÉ ESTACIÓN VIENE DESPUÉS?', html: '<div style="text-align:center">' + ruedaEst(3) + '</div>', ops: ESTC.filter(function (x, j) { return j !== k; }).map(function (x) { return x[0] + ' ' + x[1]; }), ok: sig[0] + ' ' + sig[1], ayuda: 'SEGUÍ LA RUEDA: VERANO, OTOÑO, INVIERNO, PRIMAVERA.', bien: '¡SÍ! ' + sig[1] + '.' }; });
+  } };
+  function rosaD(k, flecha) { var L = [['N', 150, 30], ['E', 270, 128], ['S', 150, 228], ['O', 30, 128]], s = '<svg viewBox="0 0 300 250" class="md-svg" style="max-width:300px"><circle cx="150" cy="125" r="70" fill="#E3F2FD" stroke="#90A4AE" stroke-width="3"/><polygon points="150,60 162,125 150,190 138,125" fill="#B0BEC5"/><polygon points="85,125 150,113 215,125 150,137" fill="#CFD8DC"/>';
+    L.forEach(function (q, j) { if (j < k) s += '<text x="' + q[1] + '" y="' + q[2] + '" font-size="28" font-weight="900" text-anchor="middle" fill="' + (flecha === j ? '#E65100' : '#1E3A5F') + '">' + q[0] + '</text>'; });
+    if (k >= 5) s += '<text x="268" y="96" font-size="24" text-anchor="middle">🌅</text>'; if (k >= 6) s += '<text x="32" y="96" font-size="24" text-anchor="middle">🌇</text>';
+    if (flecha !== undefined && flecha >= 0) { var a = [[150, 120, 150, 70], [155, 125, 205, 125], [150, 130, 150, 180], [145, 125, 95, 125]][flecha]; s += '<line x1="' + a[0] + '" y1="' + a[1] + '" x2="' + a[2] + '" y2="' + a[3] + '" stroke="#E65100" stroke-width="8" stroke-linecap="round"/><circle cx="' + a[2] + '" cy="' + a[3] + '" r="9" fill="#E65100"/>'; }
+    return s + '</svg>'; }
+  var CARD4 = [['NORTE', 'N'], ['ESTE', 'E'], ['SUR', 'S'], ['OESTE', 'O']];
+  M.puntos_card = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div style="text-align:center">' + rosaD(0) + '</div>' + card('PUNTOS CARDINALES: SIRVEN PARA UBICARNOS'), txt: 'LOS <b>PUNTOS CARDINALES</b> SON CUATRO Y SIRVEN PARA UBICARNOS.' }];
+      CARD4.forEach(function (q, k) { P.push({ vis: '<div style="text-align:center">' + rosaD(k + 1, k) + '</div>', txt: (k + 1) + '. <b>' + q[0] + '</b> (' + q[1] + ').' }); });
+      P.push({ vis: '<div style="text-align:center">' + rosaD(5) + '</div>', txt: 'POR EL <b>ESTE</b> SALE EL SOL A LA MAÑANA 🌅.' });
+      P.push({ vis: '<div style="text-align:center">' + rosaD(6) + '</div>', txt: 'Y POR EL <b>OESTE</b> SE ESCONDE A LA TARDE 🌇.' }); return P; });
+  } };
+  M.puntos_card_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var k = N.rot(6, u); if (k < 4) return { cons: '¿QUÉ PUNTO CARDINAL MARCA LA FLECHA?', html: '<div style="text-align:center">' + rosaD(0, k) + '</div>', ops: CARD4.map(function (x) { return x[0]; }), ok: CARD4[k][0], ayuda: 'ARRIBA NORTE, ABAJO SUR, A LA DERECHA ESTE Y A LA IZQUIERDA OESTE.', bien: '¡SÍ! ' + CARD4[k][0] + '.' };
+      var sale = k === 4; return { cons: sale ? '¿POR QUÉ PUNTO CARDINAL SALE EL SOL?' : '¿POR QUÉ PUNTO CARDINAL SE ESCONDE EL SOL?', html: '<div class="md-emo">' + (sale ? '🌅' : '🌇') + '</div>', ops: CARD4.map(function (x) { return x[0]; }), ok: sale ? 'ESTE' : 'OESTE', ayuda: 'EL SOL SALE POR EL ESTE Y SE ESCONDE POR EL OESTE.', bien: '¡SÍ! ' + (sale ? 'ESTE' : 'OESTE') + '.' }; });
+  } };
+  function brujD(giro) { var s = '<svg viewBox="0 0 220 220" class="md-svg" style="max-width:220px"><circle cx="110" cy="110" r="96" fill="#5D4037"/><circle cx="110" cy="110" r="84" fill="#FFF8E1"/>';
+    s += '<g transform="rotate(' + giro + ' 110 110)">' + [['N', 110, 44], ['E', 178, 118], ['S', 110, 190], ['O', 42, 118]].map(function (q) { return '<text x="' + q[1] + '" y="' + q[2] + '" font-size="22" font-weight="900" text-anchor="middle" fill="#1E3A5F">' + q[0] + '</text>'; }).join('') + '</g>';
+    return s + '<polygon points="110,50 120,110 100,110" fill="#E53935"/><polygon points="110,170 120,110 100,110" fill="#90A4AE"/><circle cx="110" cy="110" r="8" fill="#37474F"/></svg>'; }
+  M.brujula_n = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { return [{ vis: '<div style="text-align:center">' + brujD(0) + '</div>', txt: 'ESTA ES UNA <b>BRÚJULA</b>: SIRVE PARA UBICARNOS.' },
+      { vis: '<div style="text-align:center">' + brujD(0) + '</div>' + card('🔴 LA AGUJA ROJA APUNTA AL NORTE'), txt: 'TIENE UNA <b>AGUJA</b>. LA PUNTA ROJA <b>SIEMPRE</b> APUNTA AL NORTE.' },
+      { vis: '<div style="text-align:center">' + brujD(0) + '</div>' + card('🔄 SI DOY VUELTA LA BRÚJULA…'), txt: 'SI DOY VUELTA LA BRÚJULA…' },
+      { vis: '<div style="text-align:center">' + brujD(0) + '</div>' + card('🔴 ¡LA AGUJA SIGUE APUNTANDO AL NORTE!'), txt: '…¡LA AGUJA SIGUE APUNTANDO AL <b>NORTE</b>! ASÍ SABEMOS DÓNDE ESTÁ CADA PUNTO.' },
+      { vis: '<div class="md-emo">🧭🥾⛺</div>' + card('LA USAN LOS EXPLORADORES Y LOS MARINEROS'), txt: 'LA USAN LOS <b>EXPLORADORES</b> Y LOS MARINEROS PARA NO PERDERSE.' }]; });
+  } };
+  var BRX = [['LA AGUJA ROJA APUNTA AL NORTE. ¿QUÉ PUNTO ESTÁ DEL LADO CONTRARIO?', 'SUR'], ['¿ADÓNDE APUNTA SIEMPRE LA AGUJA ROJA DE LA BRÚJULA?', 'NORTE'], ['MIRÁS AL NORTE. EL SOL SALE A TU DERECHA. ¿QUÉ PUNTO ES?', 'ESTE'], ['MIRÁS AL NORTE. A TU IZQUIERDA SE ESCONDE EL SOL. ¿QUÉ PUNTO ES?', 'OESTE']];
+  M.brujula_n_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = BRX[N.rot(BRX.length, u)]; return { cons: q[0], html: '<div style="text-align:center">' + brujD(0) + '</div>', ops: CARD4.map(function (x) { return x[0]; }), ok: q[1], ayuda: 'LA AGUJA ROJA MARCA EL NORTE. ENFRENTE ESTÁ EL SUR.', bien: '¡SÍ! ' + q[1] + '.' }; });
+  } };
+  var SOLC = [['MAÑANA', 50, 150, 'BAJO, DEL LADO DEL <b>ESTE</b>', '🌅'], ['MEDIODÍA', 170, 45, '<b>ALTO</b> EN EL CIELO', '☀️'], ['TARDE', 290, 150, 'BAJO, DEL LADO DEL <b>OESTE</b>', '🌇']];
+  function cieloD(k) { var s = '<svg viewBox="0 0 340 210" class="md-svg" style="max-width:340px"><rect width="340" height="175" fill="#BBDEFB"/><rect y="175" width="340" height="35" fill="#A5D6A7"/><path d="M50,150 Q170,-40 290,150" fill="none" stroke="#FFB300" stroke-width="3" stroke-dasharray="8 6"/><text x="20" y="200" font-size="15" font-weight="900" fill="#1E3A5F">ESTE</text><text x="270" y="200" font-size="15" font-weight="900" fill="#1E3A5F">OESTE</text>';
+    SOLC.forEach(function (q, j) { if (j <= k) s += '<circle cx="' + q[1] + '" cy="' + q[2] + '" r="' + (j === k ? 22 : 14) + '" fill="#FDD835" opacity="' + (j === k ? 1 : .45) + '"/><text x="' + q[1] + '" y="' + (q[2] + (j === 1 ? 40 : -28)) + '" font-size="12" font-weight="900" text-anchor="middle">' + q[0] + '</text>'; });
+    return s + '</svg>'; }
+  M.sol_camino = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = SOLC.map(function (q, k) { return { vis: '<div style="text-align:center">' + cieloD(k) + '</div>', txt: 'A LA ' + (k === 1 ? '' : '') + '<b>' + q[0] + '</b>, EL SOL ESTÁ ' + q[3] + '.' }; });
+      P[1].txt = 'AL <b>MEDIODÍA</b>, EL SOL ESTÁ ' + SOLC[1][3] + '.';
+      P.push({ vis: '<div style="text-align:center">' + cieloD(2) + '</div>' + card('🌍 EL SOL PARECE MOVERSE DEL ESTE AL OESTE'), txt: 'DURANTE EL DÍA, EL SOL <b>PARECE MOVERSE</b> DEL ESTE AL OESTE.' }); return P; });
+  } };
+  var SCX = [['SON LAS 8 DE LA MAÑANA. ¿DÓNDE ESTÁ EL SOL?', 0], ['ES EL MEDIODÍA. ¿DÓNDE ESTÁ EL SOL?', 1], ['SON LAS 7 DE LA TARDE. ¿DÓNDE ESTÁ EL SOL?', 2]];
+  M.sol_camino_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, OPS = ['🌅 BAJO, AL ESTE', '☀️ ALTO EN EL CIELO', '🌇 BAJO, AL OESTE'];
+    elegir(el, api, function () { var q = SCX[N.rot(SCX.length, u)]; return { cons: q[0], html: '<div class="md-emo">🕗</div>', ops: OPS.slice(), ok: OPS[q[1]], ayuda: 'MAÑANA: ESTE. MEDIODÍA: ARRIBA. TARDE: OESTE.', bien: '¡SÍ! ' + OPS[q[1]].replace(/^\S+ /, '') + '.' }; });
+  } };
+  var BRAZ = [['👉', 'DERECHA', 'ESTE', 'BRAZO DERECHO HACIA DONDE <b>SALE EL SOL</b>: ESE ES EL <b>ESTE</b>'], ['👈', 'IZQUIERDA', 'OESTE', 'A TU <b>IZQUIERDA</b> QUEDA EL <b>OESTE</b>'], ['⬆️', 'ADELANTE', 'NORTE', '<b>ADELANTE</b> TENÉS EL <b>NORTE</b>'], ['⬇️', 'ATRÁS', 'SUR', '<b>ATRÁS</b> TENÉS EL <b>SUR</b>']];
+  function brazoD(k) { var s = '<svg viewBox="0 0 300 250" class="md-svg" style="max-width:300px"><text x="150" y="150" font-size="80" text-anchor="middle">🧍</text>';
+    var pos = [[250, 125], [50, 125], [150, 40], [150, 235]];
+    BRAZ.forEach(function (q, j) { if (j < k) s += '<text x="' + pos[j][0] + '" y="' + pos[j][1] + '" font-size="18" font-weight="900" text-anchor="middle" fill="' + (j === k - 1 ? '#E65100' : '#1E3A5F') + '">' + q[0] + ' ' + q[2] + '</text>'; });
+    if (k >= 1) s += '<text x="262" y="95" font-size="24" text-anchor="middle">🌅</text>';
+    return s + '</svg>'; }
+  M.truco_brazo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div style="text-align:center">' + brazoD(0) + '</div>', txt: 'TU CUERPO PUEDE SER UNA <b>BRÚJULA</b>. ¡PROBEMOS EL TRUCO DEL BRAZO!' }];
+      BRAZ.forEach(function (q, k) { P.push({ vis: '<div style="text-align:center">' + brazoD(k + 1) + '</div>', txt: (k + 1) + '. ' + q[3] + '.' }); });
+      P.push({ vis: '<div style="text-align:center">' + brazoD(4) + '</div>' + card('🧭 MI CUERPO, MI BRÚJULA'), txt: '¡LISTO! YA SABÉS DÓNDE ESTÁ CADA PUNTO CARDINAL.' }); return P; });
+  } };
+  M.truco_brazo_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = BRAZ[1 + N.rot(3, u)]; return { cons: 'SEÑALÁS CON EL BRAZO DERECHO DONDE SALE EL SOL (ESTE). ¿QUÉ PUNTO TENÉS ' + (q[1] === 'IZQUIERDA' ? 'A TU IZQUIERDA' : q[1]) + '?', html: '<div style="text-align:center">' + brazoD(1) + '</div>', ops: ['NORTE', 'SUR', 'OESTE'], ok: q[2], ayuda: 'DERECHA ESTE, IZQUIERDA OESTE, ADELANTE NORTE, ATRÁS SUR.', bien: '¡SÍ! ' + q[2] + '.' }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);
