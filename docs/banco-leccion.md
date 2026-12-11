@@ -364,6 +364,10 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Sociales | `vivienda_digna` / `vivienda_digna_x` · `salud_derecho` / `salud_derecho_x` | Qué tiene una vivienda digna; el derecho a la salud (salita, vacunas, controles, sin pagar). Práctica: ¿es digna?; preguntas de salud. |
 | Sociales | `solidaridad_que` / `solidaridad_que_x` · `juntos_ayudar` / `juntos_ayudar_x` | Problema del barrio y la ayuda solidaria (comedor, ropero, útiles, arreglar una casa); juntos se puede más (bolsas que se suman). Práctica: qué es; solidario / no. |
 | Sociales | `propuesta_pasos` / `propuesta_pasos_x` · `problema_propuesta` / `problema_propuesta_x` | Pasos para mejorar el barrio con un problema elegido; cada problema con su propuesta. Práctica: ordenar los pasos; qué propuesta sirve. |
+| Sociales | `preguntas_test` / `preguntas_test_x` · `entrevista_abuelo` / `entrevista_abuelo_x` | Palabras para preguntar (dónde, cuándo, quién, cómo, qué) con pregunta y respuesta del abuelo; pasos de la entrevista. Práctica: con qué palabra empieza; ordenar la entrevista. |
+| Sociales | `fuente_foto` / `fuente_foto_x` · `foto_pistas` / `foto_pistas_x` | Foto antigua dibujada que va mostrando sus pistas (fuente); qué nos dice cada pista. Práctica: ¿foto vieja o nueva?; qué nos dice. |
+| Sociales | `objeto_antiguo` / `objeto_antiguo_x` · `museo_cuidar` / `museo_cuidar_x` | Objetos del baúl (plancha de hierro, teléfono de disco, máquina de escribir, radio): cómo se usaban y qué usamos hoy; la visita al museo. Práctica: qué objeto es; se hace / no se hace. |
+| Sociales | `linea_epocas` / `linea_epocas_x` · `antes_hoy_esc` / `antes_hoy_esc_x` | Línea de tiempo abuelos, papás, hoy (escribir, comunicarse, música); la escuela antes y hoy y lo que sigue igual. Práctica: ordenar del más viejo al más nuevo; antes, hoy o en las dos. |
 | Sociales | `tiempo` (agregado) | con `modo: dia` y `may: true`, todo en mayúscula |
 | Sociales | `plano` / `plano_x` | plano del barrio, puntos cardinales y recorridos |
 | Sociales | `campo_ciudad` / `campo_ciudad_x` | — |

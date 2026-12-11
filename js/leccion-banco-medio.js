@@ -3130,6 +3130,94 @@
     elegir(el, api, function () { var q = PRPB[N.rot(PRPB.length, u)], malas = { 0: '🎢 SACAR LOS JUEGOS', 1: '🎨 PINTAR LAS CASAS', 2: '🎵 PONER MÚSICA', 3: '🌳 PLANTAR UN ÁRBOL' }; return { cons: 'PROBLEMA: «' + q[1] + '». ¿QUÉ PROPUESTA SIRVE?', html: '<div class="md-emo">' + q[0] + '</div>', ops: mezclar([q[2] + ' ' + q[3], malas[PRPB.indexOf(q)]]), ok: q[2] + ' ' + q[3], ayuda: 'LA PROPUESTA TIENE QUE ARREGLAR ESE PROBLEMA.', bien: '¡SÍ! ' + q[3] + '.' }; });
   } };
 
+  // ================= SOCIALES 2.º · misión 10: cómo conocemos el pasado =================
+  var PREGT = [['📍', '¿DÓNDE?', 'UN LUGAR', '¿DÓNDE VIVÍAS DE CHICO?', 'EN UNA CASA CON PATIO, CERCA DE LA ESTACIÓN.'], ['⏰', '¿CUÁNDO?', 'UN MOMENTO', '¿CUÁNDO EMPEZASTE LA ESCUELA?', 'CUANDO TENÍA SEIS AÑOS.'], ['🧑', '¿QUIÉN?', 'UNA PERSONA', '¿QUIÉN ERA TU MEJOR AMIGO?', 'MI VECINO PEDRO.'], ['🛠️', '¿CÓMO?', 'LA MANERA', '¿CÓMO IBAS A LA ESCUELA?', 'CAMINANDO, POR UNA CALLE DE TIERRA.'], ['🎁', '¿QUÉ?', 'UNA COSA', '¿QUÉ JUGUETE TENÍAS?', 'UN TROMPO DE MADERA.']];
+  M.preguntas_test = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('q', 'Palabra', PREGT.map(function (x, i) { return [i, x[1]]; }), 0), function (o) { var q = PREGT[+(o.q || 0)] || PREGT[0];
+      return [{ vis: '<div class="md-emo">' + q[0] + '</div><p class="md-big">' + q[1] + '</p>', txt: 'LA PALABRA <b>' + q[1] + '</b> SIRVE PARA EMPEZAR UNA PREGUNTA.' },
+        { vis: '<div class="md-emo">' + q[0] + '</div>' + card(q[1] + ' PREGUNTA POR ' + q[2]), txt: 'PREGUNTA POR <b>' + q[2] + '</b>.' },
+        { vis: '<div class="md-emo">👧🎤</div>' + card('LOLA: ' + q[3]), txt: 'LOLA LE PREGUNTA AL ABUELO: <b>' + q[3] + '</b>' },
+        { vis: '<div class="md-emo">👴💬</div>' + card('ABUELO: ' + q[4]), txt: 'EL ABUELO RESPONDE: ' + q[4] + ' ¡ESO ES SU <b>TESTIMONIO</b>!' }]; });
+  } };
+  M.preguntas_test_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = PREGT[N.rot(PREGT.length, u)]; return { cons: 'LOLA QUIERE SABER ' + q[2] + '. ¿CON QUÉ PALABRA EMPIEZA SU PREGUNTA?', html: '<div class="md-emo">👧🎤</div>', ops: mezclar([q].concat(mezclar(PREGT.filter(function (x) { return x !== q; })).slice(0, 2))).map(function (x) { return x[1]; }), ok: q[1], ayuda: 'DÓNDE: LUGAR. CUÁNDO: MOMENTO. QUIÉN: PERSONA. CÓMO: MANERA. QUÉ: COSA.', bien: '¡SÍ! POR EJEMPLO: ' + q[3] }; });
+  } };
+  var ENTA = [['📝', 'PREPARA', 'LOLA <b>PREPARA</b> SUS PREGUNTAS'], ['🎤', 'PREGUNTA', 'LE <b>PREGUNTA</b> AL ABUELO'], ['👂', 'ESCUCHA', '<b>ESCUCHA</b> CON ATENCIÓN, SIN INTERRUMPIR'], ['✍️', 'ANOTA', '<b>ANOTA</b> LO QUE LE CUENTA'], ['📰', 'CUENTA', 'Y DESPUÉS LO <b>CUENTA</b> EN EL GRADO']];
+  M.entrevista_abuelo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">👧🎤👴</div>' + card('ENTREVISTA: PREGUNTAR Y ESCUCHAR'), txt: 'LOLA VA A HACER UNA <b>ENTREVISTA</b> PARA CONOCER EL PASADO.' }];
+      ENTA.forEach(function (q, k) { P.push({ vis: lineaP(ENTA, k), txt: (k + 1) + '. ' + q[2] + '.' }); }); return P; });
+  } };
+  var EAX = [[0, 1, 2, 3], [1, 2, 3, 4], [0, 1, 3, 4], [0, 2, 3, 4]];
+  M.entrevista_abuelo_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    ordenar(el, api, function () { var v = EAX[N.rot(EAX.length, u)]; return { cons: 'ORDENÁ LOS PASOS DE LA ENTREVISTA.', items: v.map(function (i) { return ENTA[i][0] + ' ' + ENTA[i][2].replace(/<\/?b>/g, ''); }), bien: '¡ASÍ SE HACE UNA ENTREVISTA!' }; });
+  } };
+  function fotoD(vieja, hasta) { var c = vieja ? ['#9E9E9E', '#BDBDBD', '#757575', '#E0E0E0'] : ['#64B5F6', '#81C784', '#546E7A', '#FFFFFF']; hasta = hasta === undefined ? 9 : hasta;
+    var s = '<svg viewBox="0 0 300 200" class="md-svg" style="max-width:300px"><rect x="4" y="4" width="292" height="192" rx="6" fill="' + (vieja ? '#EFEBE9' : '#fff') + '" stroke="#8D6E63" stroke-width="6"/><rect x="14" y="14" width="272" height="110" fill="' + c[0] + '"/>';
+    s += '<rect x="14" y="124" width="272" height="62" fill="' + (vieja ? '#A1887F' : '#78909C') + '"/>';
+    if (vieja) { if (hasta >= 1) s += '<text x="30" y="170" font-size="12" fill="#5D4037">TIERRA</text>'; if (hasta >= 2) s += '<g style="filter:grayscale(1)"><text x="150" y="160" font-size="44">🐴</text><text x="200" y="160" font-size="40">🛞</text></g>'; if (hasta >= 3) s += '<g style="filter:grayscale(1)"><text x="60" y="140" font-size="44">🧍</text><text x="66" y="96" font-size="24">🎩</text></g>'; }
+    else { s += '<rect x="14" y="150" width="272" height="6" fill="#fff"/><text x="40" y="150" font-size="40">🚗</text><text x="200" y="140" font-size="42">🧍</text><text x="236" y="120" font-size="22">📱</text>'; }
+    return s + '</svg>'; }
+  M.fuente_foto = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { return [{ vis: '<div style="text-align:center">' + fotoD(true, 0) + '</div>', txt: 'EL ABUELO LE MUESTRA A LOLA UNA <b>FOTO ANTIGUA</b>. ES EN <b>BLANCO Y NEGRO</b>.' },
+      { vis: '<div style="text-align:center">' + fotoD(true, 1) + '</div>', txt: 'PISTA 1: LA CALLE ES DE <b>TIERRA</b>.' },
+      { vis: '<div style="text-align:center">' + fotoD(true, 2) + '</div>', txt: 'PISTA 2: PASA UN <b>CARRO CON CABALLO</b>.' },
+      { vis: '<div style="text-align:center">' + fotoD(true, 3) + '</div>', txt: 'PISTA 3: UN SEÑOR USA <b>SOMBRERO</b>.' },
+      { vis: '<div style="text-align:center">' + fotoD(true, 3) + '</div>' + card('🔎 FUENTE: ALGO QUE NOS DA PISTAS DEL PASADO'), txt: 'LA FOTO ES UNA <b>FUENTE</b>: NOS DA PISTAS DE CÓMO ERA EL BARRIO ANTES.' }]; });
+  } };
+  M.fuente_foto_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var v = N.rot(2, u) === 0; return { cons: 'MIRÁ LA FOTO. ¿ES VIEJA O NUEVA?', html: '<div style="text-align:center">' + fotoD(v) + '</div>', ops: ['📜 VIEJA', '✨ NUEVA'], ok: v ? '📜 VIEJA' : '✨ NUEVA', ayuda: 'BLANCO Y NEGRO, CARRO Y TIERRA: VIEJA. COLORES, AUTOS Y CELULARES: NUEVA.', bien: v ? '¡SÍ! ES VIEJA: TIENE PISTAS DE ANTES.' : '¡SÍ! ES NUEVA: HAY AUTOS Y CELULARES.' }; });
+  } };
+  var FOTP = [['🛤️', 'LA CALLE ES DE TIERRA', 'TODAVÍA NO HABÍA ASFALTO'], ['🐴', 'HAY UN CARRO CON CABALLO', 'ASÍ SE VIAJABA Y SE LLEVABAN COSAS'], ['🎩', 'LOS SEÑORES USAN SOMBRERO', 'ESA ERA LA ROPA DE LA ÉPOCA'], ['⚫', 'ES EN BLANCO Y NEGRO', 'ES UNA FOTO DE HACE MUCHO']];
+  M.foto_pistas = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: dosCol('🔎 LO QUE VEO', '💭 LO QUE NOS DICE', [], []), txt: 'CADA PISTA DE LA FOTO NOS <b>DICE ALGO</b> DEL PASADO.' }];
+      FOTP.forEach(function (q, k) { var S2 = FOTP.slice(0, k + 1); P.push({ vis: dosCol('🔎 LO QUE VEO', '💭 LO QUE NOS DICE', S2.map(function (x) { return [x[0], x[1]]; }), S2.map(function (x) { return ['💡', x[2]]; })), txt: 'VEO QUE ' + q[1] + ': ' + q[2] + '.' }); }); return P; });
+  } };
+  M.foto_pistas_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = FOTP[N.rot(FOTP.length, u)]; return { cons: 'EN LA FOTO VIEJA: «' + q[1] + '». ¿QUÉ NOS DICE?', html: '<div class="md-emo">' + q[0] + '</div>', ops: mezclar([q].concat(mezclar(FOTP.filter(function (x) { return x !== q; })).slice(0, 2))).map(function (x) { return x[2]; }), ok: q[2], ayuda: 'PENSÁ QUÉ CAMBIÓ DESDE ESA ÉPOCA.', bien: '¡SÍ! ' + q[2] + '.' }; });
+  } };
+  var OBJA = [['🔥', 'PLANCHA DE HIERRO', 'SE CALENTABA CON BRASAS', 'PLANCHA ELÉCTRICA', 'SE CALENTABA CON BRASAS PARA PLANCHAR LA ROPA.'], ['☎️', 'TELÉFONO DE DISCO', 'SE GIRABA UN DISCO CON EL DEDO PARA LLAMAR', 'CELULAR', 'SE GIRABA UN DISCO CON EL DEDO PARA LLAMAR.'], ['⌨️', 'MÁQUINA DE ESCRIBIR', 'SE APRETABAN TECLAS Y LAS LETRAS SALÍAN EN EL PAPEL', 'COMPUTADORA', 'SE APRETABAN TECLAS Y LAS LETRAS SALÍAN DIRECTO EN EL PAPEL.'], ['📻', 'RADIO', 'LA FAMILIA SE JUNTABA A ESCUCHAR NOTICIAS Y CUENTOS', 'TELE Y CELULAR', 'LA FAMILIA SE JUNTABA A ESCUCHAR NOTICIAS, PORQUE NO HABÍA TELE.']];
+  M.objeto_antiguo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('o', 'Objeto', OBJA.map(function (x, i) { return [i, x[1]]; }), 0), function (o) { var q = OBJA[+(o.o || 0)] || OBJA[0];
+      return [{ vis: '<div class="md-emo">🧳</div>', txt: 'LA ABUELA SACA UN OBJETO DEL BAÚL.' },
+        { vis: '<div class="md-emo" style="filter:sepia(.6)">' + q[0] + '</div><p class="md-big">' + q[1] + '</p>', txt: 'ES ' + (/A$/.test(q[1].split(' ')[0]) ? 'UNA' : 'UN') + ' <b>' + q[1] + '</b>.' },
+        { vis: '<div class="md-emo" style="filter:sepia(.6)">' + q[0] + '</div>' + card('¿CÓMO SE USABA? ' + q[2]), txt: '¿CÓMO SE USABA? ' + q[2] + '.' },
+        { vis: '<div class="md-emo">' + q[0] + ' ➜ ' + ['🔌', '📱', '💻', '📺'][OBJA.indexOf(q)] + '</div>' + card('HOY USAMOS: ' + q[3]), txt: 'HOY USAMOS <b>' + q[3] + '</b>. ¡EL OBJETO NOS CUENTA CÓMO SE VIVÍA ANTES!' }]; });
+  } };
+  M.objeto_antiguo_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = OBJA[N.rot(OBJA.length, u)]; return { cons: 'PISTA: «' + q[4] + '» ¿QUÉ OBJETO ES?', html: '<div class="md-emo">🧳</div>', ops: mezclar([q].concat(mezclar(OBJA.filter(function (x) { return x !== q; })).slice(0, 2))).map(function (x) { return x[0] + ' ' + x[1]; }), ok: q[0] + ' ' + q[1], ayuda: 'PENSÁ PARA QUÉ SERVÍA CADA OBJETO.', bien: '¡SÍ! ' + q[1] + '.' }; });
+  } };
+  var MUSC = [['🚪', 'ENTRAMOS', 'ENTRAMOS AL <b>MUSEO</b> EN SILENCIO'], ['👀', 'MIRAMOS', '<b>MIRAMOS</b> LOS OBJETOS CON ATENCIÓN'], ['🏷️', 'LEEMOS', '<b>LEEMOS</b> EL CARTELITO QUE DICE QUÉ ES'], ['❓', 'PREGUNTAMOS', '<b>PREGUNTAMOS</b> A LA GUÍA LO QUE NO SABEMOS'], ['🚫✋', 'NO TOCAMOS', '<b>NO TOCAMOS</b>: ASÍ LOS OBJETOS DURAN MUCHO']];
+  M.museo_cuidar = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🏛️</div>' + card('MUSEO: DONDE SE GUARDAN Y SE MUESTRAN OBJETOS'), txt: 'EL GRADO DE LOLA VISITA EL <b>MUSEO</b> DEL BARRIO.' }];
+      MUSC.forEach(function (q, k) { P.push({ vis: fila(MUSC.slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')), txt: q[2] + '.' }); }); return P; });
+  } };
+  var MCX = [['👀 MIRO CON ATENCIÓN', 0], ['🏷️ LEO EL CARTELITO', 0], ['❓ LE PREGUNTO A LA GUÍA', 0], ['✋ TOCO TODOS LOS OBJETOS', 1], ['🏃 CORRO ENTRE LAS VITRINAS', 1], ['📢 GRITO FUERTE', 1]];
+  M.museo_cuidar_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { return { tit: 'EN EL MUSEO, ¿SE HACE O NO SE HACE?', cajas: ['✅ SE HACE', '❌ NO SE HACE'], items: mezclar(MCX.slice()).map(function (x, i) { return { v: 'm' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+  var LEPO = [['ESCRIBIR', [['✒️', 'PLUMA Y TINTA'], ['🖊️', 'LAPICERA'], ['💻', 'COMPUTADORA']]], ['COMUNICARSE', [['✉️', 'CARTA'], ['☎️', 'TELÉFONO FIJO'], ['📱', 'CELULAR']]], ['ESCUCHAR MÚSICA', [['📻', 'RADIO'], ['💿', 'DISCO'], ['🎧', 'CELULAR CON AURICULARES']]]];
+  var EPOC = ['ABUELOS', 'PAPÁS', 'HOY'];
+  M.linea_epocas = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('t', 'Para', LEPO.map(function (x, i) { return [i, x[0]]; }), 0), function (o) { var t = LEPO[+(o.t || 0)] || LEPO[0], L = t[1].map(function (x, i) { return [x[0], EPOC[i]]; });
+      var P = t[1].map(function (x, k) { return { vis: lineaP(L, k) + card(EPOC[k] + ': ' + x[1]), txt: (k === 2 ? '¡' : '') + (k === 0 ? 'CUANDO LOS ABUELOS ERAN CHICOS' : k === 1 ? 'CUANDO LOS PAPÁS ERAN CHICOS' : 'HOY') + ', PARA ' + t[0] + ' SE USABA' + (k === 2 ? '' : '') + ': <b>' + x[1] + '</b>' + (k === 2 ? '!' : '.') }; });
+      P[2].txt = '¡HOY, PARA ' + t[0] + ', USAMOS: <b>' + t[1][2][1] + '</b>!';
+      P.push({ vis: lineaP(L, 2) + card('⏳ ASÍ CAMBIARON LAS COSAS CON EL TIEMPO'), txt: 'UNA <b>LÍNEA DE TIEMPO</b> MUESTRA CÓMO CAMBIARON LAS COSAS.' }); return P; });
+  } };
+  M.linea_epocas_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    ordenar(el, api, function () { var t = LEPO[N.rot(LEPO.length, u)]; return { cons: 'ORDENÁ DEL MÁS VIEJO AL MÁS NUEVO: PARA ' + t[0] + '.', items: t[1].map(function (x) { return x[0] + ' ' + x[1]; }), bien: '¡DE LOS ABUELOS A HOY!' }; });
+  } };
+  var AHES = [['✒️', 'PLUMA Y TINTA', '💻', 'COMPUTADORA'], ['✉️', 'CARTAS', '📱', 'MENSAJES'], ['⚫', 'PIZARRÓN CON TIZA', '⬜', 'PIZARRÓN BLANCO']];
+  var IGES = [['🥼', 'GUARDAPOLVO'], ['⚽', 'RECREO'], ['📚', 'APRENDER']];
+  M.antes_hoy_esc = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: dosCol('⏳ ESCUELA DE ANTES', '📅 ESCUELA DE HOY', [], []), txt: '<b>COMPARAMOS</b> LA ESCUELA DEL ABUELO CON LA DE HOY.' }];
+      AHES.forEach(function (q, k) { var S2 = AHES.slice(0, k + 1); P.push({ vis: dosCol('⏳ ESCUELA DE ANTES', '📅 ESCUELA DE HOY', S2.map(function (x) { return [x[0], x[1]]; }), S2.map(function (x) { return [x[2], x[3]]; })), txt: 'ANTES: <b>' + q[1] + '</b>. HOY: <b>' + q[3] + '</b>. ¡CAMBIÓ!' }); });
+      P.push({ vis: fila(IGES.map(function (x) { return ficha(x[0], x[1]); }).join('')) + card('🔁 EN LAS DOS: SIGUE IGUAL'), txt: 'PERO EL <b>GUARDAPOLVO</b>, EL <b>RECREO</b> Y LAS GANAS DE APRENDER <b>SIGUEN IGUAL</b>.' }); return P; });
+  } };
+  var AHX = [['✒️ ESCRIBIR CON PLUMA Y TINTA', '⏳ ANTES'], ['✉️ MANDAR CARTAS EN PAPEL', '⏳ ANTES'], ['💻 USAR LA COMPUTADORA', '📅 HOY'], ['📱 MANDAR UN MENSAJE', '📅 HOY'], ['⚽ JUGAR EN EL RECREO', '🔁 EN LAS DOS'], ['🥼 USAR GUARDAPOLVO', '🔁 EN LAS DOS']];
+  M.antes_hoy_esc_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = AHX[N.rot(AHX.length, u)]; return { cons: 'EN LA ESCUELA: «' + q[0] + '». ¿ES DE ANTES, DE HOY O DE LAS DOS?', html: '<div class="md-emo">🏫</div>', ops: ['⏳ ANTES', '📅 HOY', '🔁 EN LAS DOS'], ok: q[1], ayuda: 'ALGUNAS COSAS CAMBIARON Y OTRAS SIGUEN IGUAL.', bien: '¡SÍ! ' + q[1].replace(/^\S+ /, '') + '.' }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);
