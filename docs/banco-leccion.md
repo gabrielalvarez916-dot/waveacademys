@@ -356,6 +356,10 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Sociales | `reclamo_trab` / `reclamo_trab_x` · `huelga_sind` / `huelga_sind_x` | Por qué reclamaban los trabajadores; sindicato, carteles, marcha, huelga y leyes. Práctica: preguntas del reclamo; qué es cada cosa. |
 | Sociales | `resolver_antes` / `resolver_antes_x` · `no_opinaban` / `no_opinaban_x` | Cómo se resolvían antes los conflictos (guerra, el más fuerte, el rey) y quiénes no podían opinar. Práctica: preguntas de antes; justo / injusto. |
 | Sociales | `resolver_hoy` / `resolver_hoy_x` · `votar_idea` / `votar_idea_x` | Pasos para resolver un conflicto hablando, con un acuerdo de ejemplo; votar y contar votos, leyes y jueces. Práctica: ordenar los pasos; qué idea gana. |
+| Sociales | `cultura_que` / `cultura_que_x` · `comidas_respeto` / `comidas_respeto_x` | Familias del barrio con su comida, ropa, cómo llevan al bebé e idioma; comidas de muchos lugares, ninguna es mejor. Práctica: qué es (aguayo, poncho, arepa…); respeta / no respeta. |
+| Sociales | `historia_vida` / `historia_vida_x` · `cuento_heredado` / `cuento_heredado_x` | La historia de vida de Doña Rosa y el cuento que pasa de abuela a nieta. Práctica: ordenar su vida; preguntas de heredar y entrevistar. |
+| Sociales | `prejuicio_conocer` / `prejuicio_conocer_x` · `discriminar_no` / `discriminar_no_x` | Casos de prejuicio que se desarman al conocer a la persona; qué es discriminar y qué hacemos. Práctica: ¿es prejuicio?; bien / mal. |
+| Sociales | `carnaval_fiesta` / `carnaval_fiesta_x` · `fiestas_culturas` / `fiestas_culturas_x` | El carnaval (música, disfraces, murga, comparsa, espuma) y fiestas de otras culturas (año nuevo chino, Pachamama). Práctica: qué es; qué fiesta es. |
 | Sociales | `tiempo` (agregado) | con `modo: dia` y `may: true`, todo en mayúscula |
 | Sociales | `plano` / `plano_x` | plano del barrio, puntos cardinales y recorridos |
 | Sociales | `campo_ciudad` / `campo_ciudad_x` | — |

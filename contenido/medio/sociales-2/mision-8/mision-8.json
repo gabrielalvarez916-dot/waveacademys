@@ -136,12 +136,14 @@
     }
    ],
    "carpeta": [
-    "Tarjeta: «Es una tela de colores que en el norte se usa para cargar cosas o al bebé en la espalda». ¿Es un aguayo o un poncho?",
-    "Tarjeta: «Es una prenda de lana con un agujero para la cabeza que abriga en el campo». ¿Es un aguayo o un poncho?",
-    "Lola dice que una comida es mejor que todas las otras. ¿Tiene razón?"
+    "TARJETA: «ES UNA TELA DE COLORES QUE EN EL NORTE SE USA PARA CARGAR COSAS O AL BEBÉ EN LA ESPALDA». ¿ES UN AGUAYO O UN PONCHO?",
+    "TARJETA: «ES UNA PRENDA DE LANA CON UN AGUJERO PARA LA CABEZA QUE ABRIGA EN EL CAMPO». ¿ES UN AGUAYO O UN PONCHO?",
+    "¿QUÉ COMIDA SE COME EN TU CASA EN LAS FIESTAS? DIBUJALA.",
+    "LOLA DICE QUE UNA COMIDA ES MEJOR QUE TODAS LAS OTRAS. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
-    "analizar",
+    "aplicar",
+    "aplicar",
     "analizar",
     "error"
    ],
@@ -153,9 +155,9 @@
      "UN AGUAYO",
      "un aguayo",
      "Un aguayo",
-     "ES UN AGUAYO",
-     "es un aguayo",
-     "Es un aguayo"
+     "EL AGUAYO",
+     "el aguayo",
+     "El aguayo"
     ],
     [
      "PONCHO",
@@ -164,9 +166,12 @@
      "UN PONCHO",
      "un poncho",
      "Un poncho",
-     "ES UN PONCHO",
-     "es un poncho",
-     "Es un poncho"
+     "EL PONCHO",
+     "el poncho",
+     "El poncho"
+    ],
+    [
+     "MI DIBUJO"
     ],
     [
      "NO",
@@ -178,9 +183,81 @@
     "incompleto": "CULTURA.",
     "solo": "Tu comida especial.",
     "carpeta": [
-     "AGUAYO.",
-     "PONCHO.",
-     "No: son distintas, no mejores."
+     "UN AGUAYO.",
+     "UN PONCHO.",
+     "POR EJEMPLO: EMPANADAS.",
+     "NO. SON DISTINTAS."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "DISTINTAS CULTURAS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA CULTURA ES LA FORMA DE VIVIR DE UN GRUPO: LO QUE COME, CÓMO SE VISTE, SUS FIESTAS Y SU IDIOMA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LOLA TIENE VECINOS DE OTROS PAÍSES.",
+         "CADA HOGAR HACE LAS COSAS A SU MODO.",
+         "NADIE VALE MÁS QUE OTRO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "cultura_que",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "cultura_que_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "NINGUNA ES MEJOR",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LAS COMIDAS, LA ROPA Y LAS FIESTAS CAMBIAN DE UNA FAMILIA A OTRA, Y NINGUNA COSTUMBRE VALE MÁS QUE OTRA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EMPANADAS, AREPAS O ARROZ.",
+         "PONCHOS O VESTIDOS BORDADOS.",
+         "LAS RESPETAMOS A TODAS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "comidas_respeto",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "comidas_respeto_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "CULTURA",
+      "definicion": "ES LA FORMA DE VIVIR DE UN GRUPO DE PERSONAS.",
+      "ejemplo": "SUS COMIDAS 🥟, SU ROPA Y SUS FIESTAS."
+     },
+     {
+      "concepto": "COSTUMBRE",
+      "definicion": "ES ALGO QUE UNA FAMILIA HACE SIEMPRE, DE LA MISMA MANERA.",
+      "ejemplo": "LLEVAR AL BEBÉ EN UN AGUAYO 👶."
+     },
+     {
+      "concepto": "RESPETAR",
+      "definicion": "ES TRATAR BIEN LO QUE ES DISTINTO A LO NUESTRO.",
+      "ejemplo": "PROBAR LA AREPA DE MATEO 🫓."
+     }
     ]
    }
   },
@@ -316,12 +393,14 @@
     }
    ],
    "carpeta": [
-    "Vida de Doña Rosa: SE MUDÓ A LA CIUDAD · NACIÓ EN EL CAMPO · TUVO SU PUESTO EN LA FERIA. ¿Qué pasó primero?",
-    "¿Qué pasó al final?",
-    "Lola dice que los cuentos de la abuela no sirven para nada. ¿Tiene razón?"
+    "VIDA DE DOÑA ROSA: SE MUDÓ A LA CIUDAD · NACIÓ EN EL CAMPO · TUVO SU PUESTO EN LA FERIA. ¿QUÉ PASÓ PRIMERO?",
+    "DE ESAS TRES TARJETAS, ¿QUÉ PASÓ AL FINAL?",
+    "PREGUNTALE A UN ABUELO O A UNA ABUELA UN CUENTO QUE LE CONTARON DE CHICO.",
+    "LOLA DICE QUE LOS CUENTOS DE LA ABUELA NO SIRVEN PARA NADA. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
-    "analizar",
+    "aplicar",
+    "aplicar",
     "analizar",
     "error"
    ],
@@ -330,17 +409,29 @@
      "NACIÓ EN EL CAMPO",
      "nació en el campo",
      "Nació en el campo",
+     "NACIO EN EL CAMPO",
      "nacio en el campo",
-     "nacio en el campo",
-     "Nacio en el campo"
+     "Nacio en el campo",
+     "EL CAMPO",
+     "el campo",
+     "El campo"
     ],
     [
-     "HOY ES ABUELA",
-     "hoy es abuela",
-     "Hoy es abuela",
-     "ES ABUELA",
-     "es abuela",
-     "Es abuela"
+     "TUVO SU PUESTO EN LA FERIA",
+     "tuvo su puesto en la feria",
+     "Tuvo su puesto en la feria",
+     "EL PUESTO EN LA FERIA",
+     "el puesto en la feria",
+     "El puesto en la feria",
+     "LA FERIA",
+     "la feria",
+     "La feria",
+     "PUESTO EN LA FERIA",
+     "puesto en la feria",
+     "Puesto en la feria"
+    ],
+    [
+     "MI RESPUESTA"
     ],
     [
      "NO",
@@ -353,8 +444,80 @@
     "solo": "El cuento del abuelo.",
     "carpeta": [
      "NACIÓ EN EL CAMPO.",
-     "Hoy es abuela.",
-     "No: enseñan y se heredan."
+     "TUVO SU PUESTO EN LA FERIA.",
+     "ESCRIBÍ EL NOMBRE DEL CUENTO.",
+     "NO. SON UN TESORO DE LA FAMILIA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "HISTORIAS DE VIDA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UNA HISTORIA DE VIDA CUENTA LO QUE LE FUE PASANDO A UNA PERSONA A LO LARGO DE LOS AÑOS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA VECINA MÁS GRANDE DEL BARRIO RESPONDE.",
+         "LOLA PREGUNTA DE A UNA COSA.",
+         "ANOTA LO QUE OYE."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "historia_vida",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "historia_vida_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "CUENTOS QUE SE HEREDAN",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LOS CUENTOS, LAS CANCIONES Y LAS RECETAS SE HEREDAN: LOS ABUELOS SE LOS DEJAN A HIJOS Y NIETOS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA ABUELA LE CONTÓ A LA MAMÁ.",
+         "LA MAMÁ LE CUENTA A LOLA.",
+         "SON UN TESORO DE LA FAMILIA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "cuento_heredado",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "cuento_heredado_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "HISTORIA DE VIDA",
+      "definicion": "ES LO QUE LE PASÓ A UNA PERSONA CON LOS AÑOS.",
+      "ejemplo": "DOÑA ROSA LLEGÓ EN TREN 🚆."
+     },
+     {
+      "concepto": "ENTREVISTA",
+      "definicion": "ES HACERLE PREGUNTAS A ALGUIEN Y ESCUCHAR.",
+      "ejemplo": "LOLA ENTREVISTA A SU VECINA 🎤."
+     },
+     {
+      "concepto": "HEREDAR",
+      "definicion": "ES RECIBIR ALGO DE LOS MAYORES.",
+      "ejemplo": "UN CUENTO DE LA ABUELA 📖."
+     }
     ]
    }
   },
@@ -490,12 +653,14 @@
     }
    ],
    "carpeta": [
-    "Tarjeta: «Me burlo de un compañero porque habla con otra tonada». ¿Está bien o mal?",
-    "Tarjeta: «Le pregunto a mi compañera cómo festejan en su provincia». ¿Está bien o mal?",
-    "Lola dice: «Dejemos afuera al que habla otro idioma». ¿Tiene razón?"
+    "TARJETA: «ME BURLO DE UN COMPAÑERO PORQUE HABLA CON OTRA TONADA». ¿ESTÁ BIEN O MAL?",
+    "TARJETA: «LE PREGUNTO A MI COMPAÑERA CÓMO FESTEJAN EN SU PROVINCIA». ¿ESTÁ BIEN O MAL?",
+    "ESCRIBÍ QUÉ HARÍAS PARA QUE UN CHICO NUEVO SE SIENTA BIEN.",
+    "LOLA DICE: «DEJEMOS AFUERA AL QUE HABLA OTRO IDIOMA». ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
-    "analizar",
+    "aplicar",
+    "aplicar",
     "analizar",
     "error"
    ],
@@ -506,10 +671,7 @@
      "Mal",
      "ESTÁ MAL",
      "está mal",
-     "Está mal",
-     "esta mal",
-     "esta mal",
-     "Esta mal"
+     "Está mal"
     ],
     [
      "BIEN",
@@ -517,10 +679,10 @@
      "Bien",
      "ESTÁ BIEN",
      "está bien",
-     "Está bien",
-     "esta bien",
-     "esta bien",
-     "Esta bien"
+     "Está bien"
+    ],
+    [
+     "MI RESPUESTA"
     ],
     [
      "NO",
@@ -534,7 +696,79 @@
     "carpeta": [
      "MAL.",
      "BIEN.",
-     "No: es discriminar."
+     "POR EJEMPLO: LO INVITO A JUGAR.",
+     "NO. ESO ES DISCRIMINAR."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "EL PREJUICIO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UN PREJUICIO ES CREER ALGO DE ALGUIEN ANTES DE CONOCERLO, Y CASI SIEMPRE NOS EQUIVOCAMOS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "PRIMERO CONOCEMOS.",
+         "DESPUÉS OPINAMOS.",
+         "ASÍ HACEMOS AMIGOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "prejuicio_conocer",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "prejuicio_conocer_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "NO DISCRIMINAR",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "DISCRIMINAR ES DEJAR AFUERA O TRATAR MAL A ALGUIEN SOLO PORQUE ES DISTINTO; NADIE PUEDE HACERLO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "NI POR SU COLOR NI SU IDIOMA.",
+         "INVITAMOS A JUGAR.",
+         "AVISAMOS A UN ADULTO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "discriminar_no",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "discriminar_no_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "PREJUICIO",
+      "definicion": "ES PENSAR ALGO DE UNA PERSONA SIN CONOCERLA.",
+      "ejemplo": "«NO VA A SABER JUGAR» 🚫."
+     },
+     {
+      "concepto": "DISCRIMINAR",
+      "definicion": "ES TRATAR MAL O DEJAR AFUERA A ALGUIEN POR SER DISTINTO.",
+      "ejemplo": "BURLARSE DE UNA TONADA 😢."
+     },
+     {
+      "concepto": "INCLUIR",
+      "definicion": "ES INVITAR A TODOS A PARTICIPAR.",
+      "ejemplo": "JUGAR CON EL CHICO NUEVO 🙋."
+     }
     ]
    }
   },
@@ -669,13 +903,15 @@
     }
    ],
    "carpeta": [
-    "Pista: «Es una fiesta con comparsas, disfraces, música y espuma 🎭». ¿Qué fiesta es?",
-    "Pista: «En agosto se agradece a la Madre Tierra con comida y bebida». ¿Qué fiesta es?",
-    "Lola dice que solo vale la fiesta de su familia. ¿Tiene razón?"
+    "PISTA: «ES UNA FIESTA CON COMPARSAS, DISFRACES, MÚSICA Y ESPUMA 🎭». ¿QUÉ FIESTA ES?",
+    "PISTA: «SE AGRADECE A LA MADRE TIERRA CON COMIDA Y BEBIDA». ¿QUÉ FIESTA ES?",
+    "DIBUJÁ UN DISFRAZ PARA EL CARNAVAL.",
+    "LOLA DICE QUE SOLO VALE LA FIESTA DE SU FAMILIA. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -699,6 +935,9 @@
      "Fiesta de la pachamama"
     ],
     [
+     "MI DIBUJO"
+    ],
+    [
      "NO",
      "no",
      "No"
@@ -708,9 +947,81 @@
     "incompleto": "MURGA.",
     "solo": "Tu dibujo.",
     "carpeta": [
-     "CARNAVAL.",
-     "PACHAMAMA.",
-     "No: todas valen."
+     "EL CARNAVAL.",
+     "LA PACHAMAMA.",
+     "CON COLORES Y MÁSCARA.",
+     "NO. TODAS LAS FIESTAS VALEN."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "EL CARNAVAL",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "DURANTE EL CARNAVAL LAS CALLES SE LLENAN DE GENTE DISFRAZADA QUE CANTA, BAILA Y JUEGA CON AGUA Y ESPUMA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "SE BAILA EN LA CALLE.",
+         "SE TOCAN BOMBOS FUERTE.",
+         "HAY GRUPOS CON TRAJES IGUALES."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "carnaval_fiesta",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "carnaval_fiesta_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "FIESTAS DE MUCHAS CULTURAS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CADA CULTURA CELEBRA SUS PROPIAS FIESTAS, Y COMPARTIRLAS NOS AYUDA A CONOCERNOS MEJOR."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL AÑO NUEVO CHINO TIENE DRAGONES.",
+         "A LA PACHAMAMA SE LE AGRADECE.",
+         "TODAS LAS FIESTAS VALEN."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "fiestas_culturas",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "fiestas_culturas_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "CARNAVAL",
+      "definicion": "ES UNA FIESTA CON MÚSICA, BAILE Y DISFRACES.",
+      "ejemplo": "MURGAS Y ESPUMA 🎉."
+     },
+     {
+      "concepto": "MURGA",
+      "definicion": "ES UN GRUPO QUE CANTA Y BAILA POR LA CALLE CON BOMBOS.",
+      "ejemplo": "SE ESCUCHAN LOS BOMBOS 🥁."
+     },
+     {
+      "concepto": "PACHAMAMA",
+      "definicion": "ES LA MADRE TIERRA; SE LE AGRADECE CON COMIDA Y MÚSICA.",
+      "ejemplo": "UNA FIESTA DEL NORTE 🌄."
+     }
     ]
    }
   }
@@ -718,69 +1029,188 @@
  "act": {
   "1": [
    {
-    "t": "multiple_choice",
-    "p": "YANINA LLEVA A SU HERMANITO EN UNA TELA A LA ESPALDA. ¿CÓMO SE LLAMA?",
-    "o": [
-     "AGUAYO",
-     "PONCHO"
-    ],
-    "r": {
-     "correcta": "AGUAYO"
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA COSA CON LO QUE ES.",
+    "o": {
+     "izquierda": [
+      "🎒 AGUAYO",
+      "🧣 PONCHO",
+      "🫓 AREPA"
+     ],
+     "derecha": [
+      "TELA PARA CARGAR AL BEBÉ",
+      "PRENDA DE LANA QUE ABRIGA",
+      "COMIDA DE MAÍZ"
+     ]
     },
-    "e": "ES UNA TELA DE COLORES.",
+    "r": {
+     "pares": {
+      "🎒 AGUAYO": "TELA PARA CARGAR AL BEBÉ",
+      "🧣 PONCHO": "PRENDA DE LANA QUE ABRIGA",
+      "🫓 AREPA": "COMIDA DE MAÍZ"
+     }
+    },
+    "e": "SON COSTUMBRES DE DISTINTAS CULTURAS.",
     "n": "aplicar"
    },
    {
-    "t": "true_false",
-    "p": "MATEO DICE QUE UNA CULTURA ES MEJOR QUE OTRA.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "FALSO"
+    "t": "classify",
+    "p": "[[esquema]] ¿RESPETA O NO RESPETA?",
+    "o": {
+     "elementos": [
+      "😋 PRUEBO UNA COMIDA NUEVA",
+      "❓ PREGUNTO CÓMO SE HACE",
+      "🤢 DIGO QUE ES FEA",
+      "😂 ME RÍO DE SU ROPA"
+     ],
+     "categorias": [
+      "RESPETA",
+      "NO RESPETA"
+     ]
     },
-    "e": "SON DISTINTAS.",
+    "r": {
+     "categorias": {
+      "😋 PRUEBO UNA COMIDA NUEVA": "RESPETA",
+      "❓ PREGUNTO CÓMO SE HACE": "RESPETA",
+      "🤢 DIGO QUE ES FEA": "NO RESPETA",
+      "😂 ME RÍO DE SU ROPA": "NO RESPETA"
+     }
+    },
+    "e": "NINGUNA COSTUMBRE ES MEJOR.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "LA FORMA DE VIVIR DE UN GRUPO ES SU ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "CULTURA"
+      ]
+     ]
+    },
+    "e": "COMIDAS, ROPA, FIESTAS E IDIOMA.",
+    "n": "recordar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LOLA HABLÓ DE LAS COMIDAS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EN CADA CASA SE COME DISTINTO",
+      "MI COMIDA ES MEJOR QUE TODAS",
+      "HAY AREPAS Y EMPANADAS"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "SON DISTINTAS, NINGUNA ES MEJOR.",
     "n": "error"
    }
   ],
   "2": [
    {
     "t": "ordering",
-    "p": "ORDENÁ LA VIDA DE DOÑA ROSA.",
+    "p": "[[etapas]] ORDENÁ LA VIDA DE DOÑA ROSA.",
     "o": [
-     "HOY ES ABUELA",
-     "NACIÓ EN EL CAMPO",
-     "VIAJÓ EN TREN"
+     "🧵 TRABAJÓ DE COSTURERA",
+     "🌾 NACIÓ EN EL CAMPO",
+     "👵 HOY ES ABUELA",
+     "🚆 LLEGÓ EN TREN A LA CIUDAD"
     ],
     "r": {
      "orden": [
-      "NACIÓ EN EL CAMPO",
-      "VIAJÓ EN TREN",
-      "HOY ES ABUELA"
+      "🌾 NACIÓ EN EL CAMPO",
+      "🚆 LLEGÓ EN TREN A LA CIUDAD",
+      "🧵 TRABAJÓ DE COSTURERA",
+      "👵 HOY ES ABUELA"
      ]
     },
-    "e": "PRIMERO NACIÓ.",
-    "n": "analizar"
+    "e": "ES SU HISTORIA DE VIDA.",
+    "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "LA ABUELA CONTÓ UN CUENTO. HOY LOLA LO SABE. ¿QUÉ PASÓ CON EL CUENTO?",
+    "p": "[[comparar]] ¿QUIÉN LE CONTÓ EL CUENTO A LA MAMÁ DE LOLA?",
     "o": [
-     "SE HEREDÓ",
-     "SE PERDIÓ"
+     "LA ABUELA",
+     "LA VECINA"
     ],
     "r": {
-     "correcta": "SE HEREDÓ"
+     "correcta": "LA ABUELA"
     },
-    "e": "PASÓ DE UNA A OTRA.",
-    "n": "analizar"
+    "e": "EL CUENTO PASA DE ABUELA A NIETA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "¿QUÉ SE PUEDE HEREDAR? ELEGÍ TODOS.",
+    "o": [
+     "📖 UN CUENTO",
+     "🎵 UNA CANCIÓN",
+     "🍲 UNA RECETA",
+     "🚦 UN SEMÁFORO"
+    ],
+    "r": {
+     "correctas": [
+      "📖 UN CUENTO",
+      "🎵 UNA CANCIÓN",
+      "🍲 UNA RECETA"
+     ]
+    },
+    "e": "PASAN DE ABUELOS A NIETOS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "CUANDO LE HACEMOS PREGUNTAS A ALGUIEN Y ESCUCHAMOS, HACEMOS UNA ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "ENTREVISTA"
+      ]
+     ]
+    },
+    "e": "COMO LOLA CON DOÑA ROSA.",
+    "n": "recordar"
    }
   ],
   "3": [
    {
+    "t": "classify",
+    "p": "[[esquema]] ¿ESTÁ BIEN O ESTÁ MAL?",
+    "o": {
+     "elementos": [
+      "🙋 INVITO AL CHICO NUEVO",
+      "❓ PREGUNTO POR SUS FIESTAS",
+      "😂 ME BURLO DE SU TONADA",
+      "🚪 LO DEJO AFUERA"
+     ],
+     "categorias": [
+      "BIEN",
+      "MAL"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🙋 INVITO AL CHICO NUEVO": "BIEN",
+      "❓ PREGUNTO POR SUS FIESTAS": "BIEN",
+      "😂 ME BURLO DE SU TONADA": "MAL",
+      "🚪 LO DEJO AFUERA": "MAL"
+     }
+    },
+    "e": "NADIE PUEDE SER DISCRIMINADO.",
+    "n": "aplicar"
+   },
+   {
     "t": "multiple_choice",
-    "p": "LLEGA UNA NENA NUEVA Y ALGUIEN DICE «NO SABE JUGAR». ¿QUÉ ES ESO?",
+    "p": "[[comparar]] «EL CHICO NUEVO NO VA A SABER JUGAR», DICE ALGUIEN SIN CONOCERLO. ¿QUÉ ES ESO?",
     "o": [
      "UN PREJUICIO",
      "UN ACUERDO"
@@ -788,128 +1218,204 @@
     "r": {
      "correcta": "UN PREJUICIO"
     },
-    "e": "NO LA CONOCE.",
-    "n": "aplicar"
+    "e": "PIENSA ALGO SIN CONOCERLO.",
+    "n": "analizar"
    },
    {
     "t": "matching",
-    "p": "UNÍ: ¿ESTÁ BIEN O MAL?",
+    "p": "[[causas]] UNÍ CADA PALABRA CON LO QUE ES.",
     "o": {
      "izquierda": [
-      "INVITAR A JUGAR",
-      "DEJAR AFUERA"
+      "🚫 PREJUICIO",
+      "🚪 DISCRIMINAR",
+      "🙋 INCLUIR"
      ],
      "derecha": [
-      "BIEN",
-      "MAL"
+      "PENSAR SIN CONOCER",
+      "DEJAR AFUERA",
+      "INVITAR A TODOS"
      ]
     },
     "r": {
      "pares": {
-      "INVITAR A JUGAR": "BIEN",
-      "DEJAR AFUERA": "MAL"
+      "🚫 PREJUICIO": "PENSAR SIN CONOCER",
+      "🚪 DISCRIMINAR": "DEJAR AFUERA",
+      "🙋 INCLUIR": "INVITAR A TODOS"
      }
     },
-    "e": "PENSÁ EN EL OTRO.",
-    "n": "analizar"
+    "e": "PRIMERO CONOCEMOS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LOLA HABLÓ DE SUS COMPAÑEROS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "INVITEMOS AL CHICO NUEVO",
+      "DEJEMOS AFUERA AL QUE HABLA OTRO IDIOMA",
+      "PREGUNTEMOS CÓMO FESTEJAN"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "ESO ES DISCRIMINAR.",
+    "n": "error"
    }
   ],
   "4": [
    {
     "t": "matching",
-    "p": "UNÍ CADA FIESTA.",
+    "p": "[[memorama]] UNÍ CADA FIESTA CON LO QUE TIENE.",
     "o": {
      "izquierda": [
-      "CARNAVAL",
-      "AÑO NUEVO CHINO",
-      "PACHAMAMA"
+      "🎉 CARNAVAL",
+      "🐉 AÑO NUEVO CHINO",
+      "🌄 PACHAMAMA"
      ],
      "derecha": [
-      "MURGAS",
-      "DRAGONES",
-      "MADRE TIERRA"
+      "MURGAS Y DISFRACES",
+      "DRAGONES DE TELA",
+      "AGRADECER A LA TIERRA"
      ]
     },
     "r": {
      "pares": {
-      "CARNAVAL": "MURGAS",
-      "AÑO NUEVO CHINO": "DRAGONES",
-      "PACHAMAMA": "MADRE TIERRA"
+      "🎉 CARNAVAL": "MURGAS Y DISFRACES",
+      "🐉 AÑO NUEVO CHINO": "DRAGONES DE TELA",
+      "🌄 PACHAMAMA": "AGRADECER A LA TIERRA"
      }
     },
-    "e": "CADA CULTURA, SU FIESTA.",
+    "e": "CADA CULTURA TIENE SUS FIESTAS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "¿QUÉ HAY EN EL CARNAVAL? ELEGÍ TODOS.",
+    "o": [
+     "🎵 MÚSICA",
+     "🎭 DISFRACES",
+     "🥁 MURGAS",
+     "📚 EXÁMENES"
+    ],
+    "r": {
+     "correctas": [
+      "🎵 MÚSICA",
+      "🎭 DISFRACES",
+      "🥁 MURGAS"
+     ]
+    },
+    "e": "ES UNA FIESTA ALEGRE.",
+    "n": "recordar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿PARA QUÉ SIRVE COMPARTIR LAS FIESTAS DE OTROS?",
+    "o": [
+     "PARA CONOCERNOS",
+     "PARA BURLARNOS"
+    ],
+    "r": {
+     "correcta": "PARA CONOCERNOS"
+    },
+    "e": "TODAS LAS FIESTAS VALEN.",
     "n": "analizar"
    },
    {
-    "t": "true_false",
-    "p": "JULIA DICE QUE SOLO VALE LA FIESTA DE SU FAMILIA.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "FALSO"
+    "t": "tap_text",
+    "p": "[[error]] LOLA HABLÓ DE LAS FIESTAS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EN EL CARNAVAL HAY MURGAS",
+      "SOLO VALE LA FIESTA DE MI FAMILIA",
+      "EN EL AÑO NUEVO CHINO HAY DRAGONES"
+     ],
+     "modo": "lineas"
     },
-    "e": "TODAS VALEN.",
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "TODAS LAS FIESTAS VALEN.",
     "n": "error"
    }
   ],
   "5": [
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. LA FORMA DE VIVIR ES LA…",
+    "p": "[[escape]] ¿QUÉ ES UN PREJUICIO?",
     "o": [
-     "CULTURA",
-     "PLAZA"
+     "PENSAR ALGO SIN CONOCER",
+     "UNA FIESTA CON BOMBOS",
+     "UNA COMIDA DE MAÍZ"
     ],
     "r": {
-     "correcta": "CULTURA"
+     "correcta": "PENSAR ALGO SIN CONOCER"
     },
-    "e": "COMIDA, ROPA, FIESTAS.",
-    "tiempo": 30,
+    "e": "PRIMERO HAY QUE CONOCER.",
     "n": "recordar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. RECIBIR DE LOS MAYORES ES…",
-    "o": [
-     "HEREDAR",
-     "PERDER"
-    ],
+    "t": "fill_blank",
+    "p": "[[crucigrama:3,0,h,7;0,0,v,6;6,1,h,5;1,5,v,7]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) FORMA DE VIVIR DE UN GRUPO ___ 2) PRENDA DE LANA QUE ABRIGA ___ 3) CANTA CON BOMBOS ___ 4) RECIBIR DE LOS MAYORES ___",
+    "o": [],
     "r": {
-     "correcta": "HEREDAR"
+     "huecos": [
+      [
+       "CULTURA",
+       "cultura"
+      ],
+      [
+       "PONCHO",
+       "poncho"
+      ],
+      [
+       "MURGA",
+       "murga"
+      ],
+      [
+       "HEREDAR",
+       "heredar"
+      ]
+     ]
     },
-    "e": "COMO UN CUENTO.",
-    "tiempo": 30,
+    "e": "CULTURA, PONCHO, MURGA Y HEREDAR.",
     "n": "recordar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. OPINAR SIN CONOCER ES…",
-    "o": [
-     "PREJUICIO",
-     "RESPETO"
-    ],
+    "t": "short_answer",
+    "p": "[[armar:AREPA:🫓]] ES UNA COMIDA REDONDA DE MAÍZ. ES LA… ARMÁ LA PALABRA.",
+    "o": {},
     "r": {
-     "correcta": "PREJUICIO"
+     "acepta": [
+      "AREPA",
+      "arepa",
+      "Arepa",
+      "LA AREPA",
+      "la arepa",
+      "La arepa"
+     ]
     },
-    "e": "PRIMERO CONOCÉ.",
-    "tiempo": 30,
+    "e": "SE COME MUCHO EN VENEZUELA.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. CANTA Y BAILA EN CARNAVAL…",
+    "p": "¿POR QUÉ RESPETAMOS LAS COSTUMBRES DE OTRAS FAMILIAS?",
     "o": [
-     "LA MURGA",
-     "EL TREN"
+     "PORQUE TODAS VALEN",
+     "PORQUE SON IGUALES",
+     "PORQUE NO IMPORTAN"
     ],
     "r": {
-     "correcta": "LA MURGA"
+     "correcta": "PORQUE TODAS VALEN"
     },
-    "e": "CON BOMBOS.",
-    "tiempo": 30,
-    "n": "aplicar"
+    "e": "TODOS TENEMOS LOS MISMOS DERECHOS.",
+    "n": "analizar"
    }
   ]
  },
@@ -921,209 +1427,240 @@
     "p": "¿QUÉ ES LA CULTURA?",
     "o": [
      "LA FORMA DE VIVIR DE UN GRUPO",
-     "UN JUEGO DEL RECREO"
+     "UN TIPO DE COMIDA",
+     "UN JUEGO DE LA PLAZA"
     ],
     "r": {
      "correcta": "LA FORMA DE VIVIR DE UN GRUPO"
     },
-    "e": "COMIDAS, ROPA, FIESTAS.",
+    "e": "COMIDAS, ROPA, FIESTAS E IDIOMA.",
     "n": "recordar"
    }
   ],
   [
    1,
    {
-    "t": "multiple_choice",
-    "p": "EN UNA CASA COMEN AREPAS Y EN OTRA EMPANADAS. ¿CUÁL ES MEJOR?",
-    "o": [
-     "NINGUNA: SON DISTINTAS",
-     "SOLO LAS EMPANADAS"
-    ],
-    "r": {
-     "correcta": "NINGUNA: SON DISTINTAS"
-    },
-    "e": "CADA COSTUMBRE VALE.",
-    "n": "analizar"
-   }
-  ],
-  [
-   1,
-   {
-    "t": "short_answer",
-    "p": "HACE FRÍO. DON JUAN SE PONE UN ABRIGO DE LANA. ¿QUÉ ES?",
-    "o": {},
-    "r": {
-     "acepta": [
+    "t": "matching",
+    "p": "UNÍ CADA COSA CON LO QUE ES.",
+    "o": {
+     "izquierda": [
+      "AGUAYO",
       "PONCHO",
-      "poncho",
-      "Poncho",
-      "UN PONCHO",
-      "un poncho",
-      "Un poncho",
-      "EL PONCHO",
-      "el poncho",
-      "El poncho"
+      "AREPA"
+     ],
+     "derecha": [
+      "TELA PARA CARGAR",
+      "ROPA DE LANA",
+      "COMIDA DE MAÍZ"
      ]
     },
-    "e": "UN PONCHO.",
+    "r": {
+     "pares": {
+      "AGUAYO": "TELA PARA CARGAR",
+      "PONCHO": "ROPA DE LANA",
+      "AREPA": "COMIDA DE MAÍZ"
+     }
+    },
+    "e": "SON COSTUMBRES DISTINTAS.",
     "n": "aplicar"
    }
   ],
   [
-   2,
+   1,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ ES UNA HISTORIA DE VIDA?",
+    "p": "LOLA DICE QUE UNA COMIDA ES MEJOR QUE TODAS. ¿TIENE RAZÓN?",
     "o": [
-     "LO QUE LE PASÓ A ALGUIEN",
-     "UN CUENTO DE MAGIA"
+     "NO, SON DISTINTAS",
+     "SÍ, HAY UNA MEJOR",
+     "NO, TODAS SON FEAS"
     ],
     "r": {
-     "correcta": "LO QUE LE PASÓ A ALGUIEN"
+     "correcta": "NO, SON DISTINTAS"
     },
-    "e": "A LO LARGO DE LOS AÑOS.",
-    "n": "recordar"
+    "e": "NINGUNA ES MEJOR QUE OTRA.",
+    "n": "error"
    }
   ],
   [
    2,
    {
     "t": "ordering",
-    "p": "ORDENÁ: CÓMO ARMO UNA HISTORIA DE VIDA.",
+    "p": "ORDENÁ LA VIDA DE DOÑA ROSA.",
     "o": [
-     "ORDENO LO QUE ME CONTÓ",
-     "PREGUNTO DÓNDE NACIÓ",
-     "PREGUNTO EN QUÉ TRABAJÓ"
+     "TRABAJÓ DE COSTURERA",
+     "NACIÓ EN EL CAMPO",
+     "LLEGÓ EN TREN A LA CIUDAD"
     ],
     "r": {
      "orden": [
-      "PREGUNTO DÓNDE NACIÓ",
-      "PREGUNTO EN QUÉ TRABAJÓ",
-      "ORDENO LO QUE ME CONTÓ"
+      "NACIÓ EN EL CAMPO",
+      "LLEGÓ EN TREN A LA CIUDAD",
+      "TRABAJÓ DE COSTURERA"
      ]
     },
-    "e": "PRIMERO PREGUNTO.",
-    "n": "analizar"
+    "e": "ES SU HISTORIA DE VIDA.",
+    "n": "aplicar"
    }
   ],
   [
    2,
    {
-    "t": "true_false",
-    "p": "LUCAS DICE QUE LOS CUENTOS DE LOS ABUELOS NO SIRVEN.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "FALSO"
-    },
-    "e": "ENSEÑAN Y SE HEREDAN.",
-    "n": "error"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "¿QUÉ ES DISCRIMINAR?",
-    "o": [
-     "DEJAR AFUERA POR SER DISTINTO",
-     "INVITAR A JUGAR"
-    ],
-    "r": {
-     "correcta": "DEJAR AFUERA POR SER DISTINTO"
-    },
-    "e": "ESTÁ MAL.",
-    "n": "recordar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "multiple_choice",
-    "p": "VES QUE NO DEJAN JUGAR A UN COMPAÑERO POR SU IDIOMA. ¿QUÉ HACÉS?",
-    "o": [
-     "AVISO A UN ADULTO",
-     "ME RÍO"
-    ],
-    "r": {
-     "correcta": "AVISO A UN ADULTO"
-    },
-    "e": "Y LO INVITO A JUGAR.",
-    "n": "aplicar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "true_false",
-    "p": "TOMÁS DICE QUE SE PUEDE DEJAR AFUERA A ALGUIEN POR SU COLOR.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
-    "r": {
-     "correcta": "FALSO"
-    },
-    "e": "ES DISCRIMINAR.",
-    "n": "error"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "short_answer",
-    "p": "EN EL CARNAVAL, UN GRUPO CANTA Y BAILA CON BOMBOS. ¿CÓMO SE LLAMA?",
+    "t": "fill_blank",
+    "p": "COMPLETÁ: RECIBIR UN CUENTO DE LOS ABUELOS ES ___ .",
     "o": {},
     "r": {
-     "acepta": [
-      "MURGA",
-      "murga",
-      "Murga",
-      "LA MURGA",
-      "la murga",
-      "La murga",
-      "UNA MURGA",
-      "una murga",
-      "Una murga"
+     "huecos": [
+      [
+       "HEREDAR",
+       "HEREDARLO"
+      ]
      ]
     },
-    "e": "LA MURGA.",
+    "e": "PASA DE ABUELOS A NIETOS.",
+    "n": "recordar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "LOLA DICE QUE LOS CUENTOS DE LA ABUELA NO SIRVEN. ¿QUÉ LE DECÍS?",
+    "o": [
+     "QUE SON UN TESORO",
+     "QUE TIENE RAZÓN",
+     "QUE SON ABURRIDOS"
+    ],
+    "r": {
+     "correcta": "QUE SON UN TESORO"
+    },
+    "e": "SE HEREDAN EN LA FAMILIA.",
+    "n": "error"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "TARJETA: «ME BURLO DE UN COMPAÑERO POR SU TONADA». ¿CÓMO ESTÁ?",
+    "o": [
+     "MAL",
+     "BIEN",
+     "MUY BIEN"
+    ],
+    "r": {
+     "correcta": "MAL"
+    },
+    "e": "ES DISCRIMINAR.",
     "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "«NO VA A SABER JUGAR», DICE ALGUIEN QUE NO LO CONOCE. ¿QUÉ ES?",
+    "o": [
+     "UN PREJUICIO",
+     "UN ACUERDO",
+     "UNA FIESTA"
+    ],
+    "r": {
+     "correcta": "UN PREJUICIO"
+    },
+    "e": "PIENSA SIN CONOCER.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "LOLA DICE: «DEJEMOS AFUERA AL QUE HABLA OTRO IDIOMA». ¿TIENE RAZÓN?",
+    "o": [
+     "NO, ES DISCRIMINAR",
+     "SÍ, HAY QUE DEJARLO",
+     "NO, HAY QUE GRITARLE"
+    ],
+    "r": {
+     "correcta": "NO, ES DISCRIMINAR"
+    },
+    "e": "LO INVITAMOS A JUGAR.",
+    "n": "error"
    }
   ],
   [
    4,
    {
     "t": "multiple_choice",
-    "p": "UNA FAMILIA FESTEJA CON DRAGONES DE COLORES. ¿QUÉ FIESTA ES?",
+    "p": "PISTA: «TIENE COMPARSAS, DISFRACES Y ESPUMA». ¿QUÉ FIESTA ES?",
     "o": [
-     "AÑO NUEVO CHINO",
-     "PACHAMAMA"
+     "EL CARNAVAL",
+     "LA PACHAMAMA",
+     "EL AÑO NUEVO CHINO"
     ],
     "r": {
-     "correcta": "AÑO NUEVO CHINO"
+     "correcta": "EL CARNAVAL"
     },
-    "e": "CON DRAGONES.",
+    "e": "SE FESTEJA EN MUCHOS LUGARES.",
     "n": "aplicar"
    }
   ],
   [
    4,
    {
-    "t": "true_false",
-    "p": "COMPARTIR FIESTAS NOS AYUDA A CONOCERNOS.",
+    "t": "multi_select",
+    "p": "¿QUÉ FIESTAS SON DE OTRAS CULTURAS? ELEGÍ TODAS.",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "AÑO NUEVO CHINO",
+     "PACHAMAMA",
+     "UN DÍA DE CLASES",
+     "IR AL MÉDICO"
     ],
     "r": {
-     "correcta": "VERDADERO"
+     "correctas": [
+      "AÑO NUEVO CHINO",
+      "PACHAMAMA"
+     ]
     },
-    "e": "Y A RESPETARNOS.",
+    "e": "CADA CULTURA TIENE SUS FIESTAS.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ: LA ___ CANTA Y BAILA POR LA CALLE CON BOMBOS.",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "MURGA"
+      ]
+     ]
+    },
+    "e": "ESTÁ EN EL CARNAVAL.",
     "n": "recordar"
    }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "LOLA DICE QUE SOLO VALE LA FIESTA DE SU FAMILIA. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, TODAS VALEN",
+     "SÍ, SOLO LA SUYA",
+     "NO, NINGUNA VALE"
+    ],
+    "r": {
+     "correcta": "NO, TODAS VALEN"
+    },
+    "e": "COMPARTIRLAS NOS AYUDA.",
+    "n": "error"
+   }
   ]
- ]
+ ],
+ "actualizar_preguntas": true
 }

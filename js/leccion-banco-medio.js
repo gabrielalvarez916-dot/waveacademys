@@ -2828,9 +2828,9 @@
     escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🏮</div>' + card('FAROLERO: PRENDÍA LOS FAROLES DE LA CALLE'), txt: 'EL <b>FAROLERO</b> ERA EL TRABAJADOR QUE PRENDÍA LOS FAROLES DE LA CALLE.' }];
       FAROL.forEach(function (q, k) { P.push({ vis: lineaP(FAROL, k), txt: (k + 1) + '. ' + q[2] + '.' + (k === FAROL.length - 1 ? ' ¡TODOS LOS DÍAS!' : '') }); }); return P; });
   } };
-  var FRX = [[0, 1, 3, 5], [0, 2, 3, 4], [1, 3, 4, 5]];
+  var FAROX = [[0, 1, 3, 5], [0, 2, 3, 4], [1, 3, 4, 5]];
   M.farolero_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
-    ordenar(el, api, function () { var v = FRX[N.rot(FRX.length, u)]; return { cons: 'ORDENÁ EL TRABAJO DEL FAROLERO.', items: v.map(function (i) { return FAROL[i][0] + ' ' + FAROL[i][2].replace(/<\/?b>/g, ''); }), bien: '¡ASÍ TRABAJABA EL FAROLERO!' }; });
+    ordenar(el, api, function () { var v = FAROX[N.rot(FAROX.length, u)]; return { cons: 'ORDENÁ EL TRABAJO DEL FAROLERO.', items: v.map(function (i) { return FAROL[i][0] + ' ' + FAROL[i][2].replace(/<\/?b>/g, ''); }), bien: '¡ASÍ TRABAJABA EL FAROLERO!' }; });
   } };
   var VENDC = [['🛢️', 'AGUATERO', 'AGUA DEL RÍO', 'EN UNA CARRETA CON UN BARRIL', 'VENDÍA AGUA DEL RÍO POR LAS CALLES CON UNA CARRETA Y UN BARRIL.'], ['🐴', 'LECHERO', 'LECHE', 'A CABALLO, CON TARROS', 'LLEGABA A CABALLO CON TARROS DE LECHE.'], ['🥣', 'MAZAMORRERA', 'MAZAMORRA, UN POSTRE DE MAÍZ Y LECHE', 'CAMINANDO, CON UNA OLLA', 'VENDÍA MAZAMORRA CALIENTE POR LAS CALLES.'], ['🕯️', 'VELERO', 'VELAS', 'CAMINANDO, CON UNA CANASTA', 'VENDÍA VELAS PARA ALUMBRAR LAS CASAS.']];
   M.vendedores_col = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
@@ -2956,6 +2956,94 @@
   } };
   M.votar_idea_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
     elegir(el, api, function () { var I = VOTI[N.rot(VOTI.length, u)], V = mezclar([R(2, 4), R(5, 7), R(8, 10)]), g = I[V.indexOf(Math.max.apply(null, V))]; return { cons: 'EN EL GRADO VOTARON. ¿QUÉ IDEA GANA?', html: votosD(I, V, 3), ops: mezclar(I.slice()), ok: g, ayuda: 'GANA LA QUE TIENE MÁS VOTOS: EL NÚMERO MÁS GRANDE.', bien: '¡SÍ! GANA ' + g.replace(/^\S+ /, '') + '.' }; });
+  } };
+
+  // ================= SOCIALES 2.º · misión 8: distintas costumbres, mismos derechos =================
+  var CULQ = [['LUCÍA', 'VINO DEL NORTE', ['🥟', 'EMPANADAS'], ['🧣', 'PONCHO'], ['👶', 'LLEVAN AL BEBÉ EN UN AGUAYO EN LA ESPALDA'], ['🗣️', 'HABLAN CASTELLANO Y QUECHUA']], ['MATEO', 'VINO DE VENEZUELA', ['🫓', 'AREPAS'], ['👕', 'CAMISA BLANCA'], ['👶', 'LLEVAN AL BEBÉ EN BRAZOS'], ['🗣️', 'HABLAN CASTELLANO']], ['LI', 'VINO DE CHINA', ['🍚', 'ARROZ'], ['🧧', 'ROPA ROJA EN LAS FIESTAS'], ['👶', 'LLEVAN AL BEBÉ EN UN COCHECITO'], ['🗣️', 'HABLAN CHINO Y CASTELLANO']], ['ANA', 'VINO DE MÉXICO', ['🌮', 'TORTILLAS'], ['👗', 'VESTIDO BORDADO'], ['👶', 'LLEVAN AL BEBÉ EN UN REBOZO'], ['🗣️', 'HABLAN CASTELLANO']]];
+  M.cultura_que = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('f', 'Familia de', CULQ.map(function (x, i) { return [i, x[0]]; }), 0), function (o) { var f = CULQ[+(o.f || 0)] || CULQ[0], L = [f[2], f[3], f[4], f[5]];
+      var P = [{ vis: '<div class="md-emo">🏘️👨‍👩‍👧👨‍👩‍👦</div>' + card('CULTURA: LA FORMA DE VIVIR DE UN GRUPO'), txt: 'EN EL BARRIO DE LOLA VIVEN FAMILIAS DE DISTINTOS LUGARES. CADA UNA TIENE SU <b>CULTURA</b>: SU FORMA DE VIVIR.' },
+        { vis: '<div class="md-emo">👨‍👩‍👧</div><p class="md-big">FAMILIA DE ' + f[0] + '</p>', txt: 'LA FAMILIA DE <b>' + f[0] + '</b> ' + f[1] + '.' }];
+      ['COMEN', 'SE PONEN', '', ''].forEach(function (v, k) { P.push({ vis: fila(L.slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1].split(' ').slice(0, 3).join(' '), j === k ? 'on' : ''); }).join('')), txt: (v ? v + ' <b>' + L[k][1] + '</b>' : '<b>' + L[k][1] + '</b>') + '.' }); });
+      P.push({ vis: '<div class="md-emo">' + CULQ.map(function (x) { return x[2][0]; }).join(' ') + '</div>' + card('🤝 CADA FAMILIA TIENE SUS COSTUMBRES Y TODAS TIENEN LOS MISMOS DERECHOS'), txt: 'CADA FAMILIA TIENE SUS <b>COSTUMBRES</b>. ¡Y TODAS TIENEN LOS <b>MISMOS DERECHOS</b>!' }); return P; });
+  } };
+  var CULX = [['ES UNA TELA DE COLORES QUE EN EL NORTE SE USA PARA CARGAR COSAS O AL BEBÉ EN LA ESPALDA.', '🎒 AGUAYO'], ['ES UNA PRENDA DE LANA CON UN AGUJERO PARA LA CABEZA QUE ABRIGA EN EL CAMPO.', '🧣 PONCHO'], ['ES UNA COMIDA REDONDA DE MAÍZ QUE SE COME MUCHO EN VENEZUELA.', '🫓 AREPA'], ['ES UNA MASA RELLENA Y CERRADA, AL HORNO O FRITA.', '🥟 EMPANADA'], ['ES UNA MASA FINA Y REDONDA DE MAÍZ QUE SE COME MUCHO EN MÉXICO.', '🌮 TORTILLA']];
+  M.cultura_que_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, OPS = CULX.map(function (x) { return x[1]; });
+    elegir(el, api, function () { var q = CULX[N.rot(CULX.length, u)]; return { cons: 'PISTA: «' + q[0] + '» ¿QUÉ ES?', html: '<div class="md-emo">🔎</div>', ops: mezclar([q[1]].concat(mezclar(OPS.filter(function (x) { return x !== q[1]; })).slice(0, 2))), ok: q[1], ayuda: 'LEÉ LA PISTA CON ATENCIÓN: ¿ES ROPA O COMIDA?', bien: '¡SÍ! ' + q[1].replace(/^\S+ /, '') + '.' }; });
+  } };
+  var COMR = [['🥟', 'EMPANADAS'], ['🫓', 'AREPAS'], ['🌮', 'TORTILLAS'], ['🍚', 'ARROZ'], ['🍲', 'LOCRO']];
+  M.comidas_respeto = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🍽️</div>', txt: 'EN CADA CASA SE COMEN COSAS DISTINTAS.' }];
+      COMR.forEach(function (q, k) { P.push({ vis: fila(COMR.slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')), txt: 'EN UNA CASA COMEN <b>' + q[1] + '</b>.' }); });
+      P.push({ vis: fila(COMR.map(function (x) { return ficha(x[0], x[1]); }).join('')) + card('🟰 NINGUNA ES MEJOR QUE OTRA: SON DISTINTAS'), txt: '¿CUÁL ES LA MEJOR? <b>NINGUNA</b>: SON DISTINTAS, Y TODAS SON RICAS PARA ALGUIEN.' });
+      P.push({ vis: '<div class="md-emo">😋🤝</div>' + card('RESPETAR: TRATAR BIEN LO QUE ES DISTINTO'), txt: 'LO MISMO PASA CON LA ROPA Y LAS FIESTAS: LAS <b>RESPETAMOS</b>.' }); return P; });
+  } };
+  var CRX = [['😋 PRUEBO UNA COMIDA NUEVA DE MI COMPAÑERA', 0], ['❓ PREGUNTO CÓMO SE HACE LA AREPA', 0], ['👏 ME GUSTA EL PONCHO DE MI AMIGO', 0], ['🤢 DIGO QUE LA COMIDA DE OTRO ES FEA', 1], ['😂 ME RÍO DE LA ROPA DE UN COMPAÑERO', 1], ['🙅 DIGO QUE MI COMIDA ES LA ÚNICA BUENA', 1]];
+  M.comidas_respeto_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { return { tit: '¿RESPETA O NO RESPETA?', cajas: ['🤝 RESPETA', '❌ NO RESPETA'], items: mezclar(CRX.slice()).map(function (x, i) { return { v: 'r' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+  var HVID = [['🌾', 'NACIÓ', 'DOÑA ROSA <b>NACIÓ EN EL CAMPO</b>'], ['🚆', 'TREN', 'DE JOVEN <b>LLEGÓ EN TREN</b> A LA CIUDAD, DESDE OTRA PROVINCIA'], ['🧵', 'COSTURERA', '<b>TRABAJÓ DE COSTURERA</b>'], ['🏪', 'FERIA', 'TUVO SU <b>PUESTO EN LA FERIA</b>'], ['👨‍👩‍👧', 'HIJOS', '<b>CRIÓ A SUS HIJOS</b> EN EL BARRIO'], ['👵', 'ABUELA', 'HOY <b>ES ABUELA</b> Y LE CUENTA SU VIDA A LOLA']];
+  M.historia_vida = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">👧🎤👵</div>' + card('HISTORIA DE VIDA: LO QUE LE PASÓ A ALGUIEN CON LOS AÑOS'), txt: 'LOLA <b>ENTREVISTA</b> A DOÑA ROSA: LE HACE PREGUNTAS Y ESCUCHA SU <b>HISTORIA DE VIDA</b>.' }];
+      HVID.forEach(function (q, k) { P.push({ vis: lineaP(HVID, k), txt: (k + 1) + '. ' + q[2] + '.' }); }); return P; });
+  } };
+  var HVX = [[0, 1, 3, 5], [0, 2, 4, 5], [1, 2, 3, 5], [0, 1, 2, 4]];
+  M.historia_vida_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    ordenar(el, api, function () { var v = HVX[N.rot(HVX.length, u)]; return { cons: 'ORDENÁ LA VIDA DE DOÑA ROSA.', items: v.map(function (i) { return HVID[i][0] + ' ' + HVID[i][2].replace(/<\/?b>/g, '').replace('DOÑA ROSA ', ''); }), bien: '¡ESA ES SU HISTORIA DE VIDA!' }; });
+  } };
+  var CHER = [['👵', 'ABUELA', 'LA ABUELA LE CONTÓ UN CUENTO A LA MAMÁ'], ['👩', 'MAMÁ', 'LA MAMÁ SE LO CUENTA A LOLA'], ['👧', 'LOLA', 'Y UN DÍA LOLA SE LO VA A CONTAR A SUS HIJOS']];
+  M.cuento_heredado = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">📖</div>' + card('HEREDAR: RECIBIR ALGO DE LOS MAYORES'), txt: '<b>HEREDAR</b> ES RECIBIR ALGO DE LOS MAYORES, COMO UN CUENTO, UNA CANCIÓN O UNA RECETA.' }];
+      CHER.forEach(function (q, k) { P.push({ vis: lineaP(CHER, k), txt: q[2] + '.' }); });
+      P.push({ vis: '<div class="md-emo">📖 🎵 🍲</div>' + card('PASAN DE ABUELOS A NIETOS'), txt: 'ASÍ, CUENTOS, CANCIONES Y RECETAS <b>PASAN DE ABUELOS A NIETOS</b>. ¡SON UN TESORO DE LA FAMILIA!' }); return P; });
+  } };
+  var HERX = [['¿QUÉ ES HEREDAR UN CUENTO?', ['📖 RECIBIRLO DE LOS MAYORES', '🛒 COMPRARLO EN UN NEGOCIO'], 0], ['EN UNA ENTREVISTA, ¿QUÉ HACEMOS?', ['🎤 PREGUNTAMOS Y ESCUCHAMOS', '🙉 HABLAMOS SIN ESCUCHAR'], 0], ['¿QUIÉN LE CONTÓ EL CUENTO A LA MAMÁ DE LOLA?', ['👵 LA ABUELA', '📺 LA TELE'], 0], ['¿QUÉ SE PUEDE HEREDAR DE LOS ABUELOS?', ['🍲 UNA RECETA', '🚗 UN SEMÁFORO'], 0]];
+  M.cuento_heredado_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = HERX[N.rot(HERX.length, u)]; return { cons: q[0], html: '<div class="md-emo">👵➜👩➜👧</div>', ops: mezclar(q[1].slice()), ok: q[1][q[2]], ayuda: 'LOS CUENTOS PASAN DE ABUELOS A NIETOS.', bien: '¡SÍ! ' + q[1][q[2]].replace(/^\S+ /, '') + '.' }; });
+  } };
+  var PREJ = [['UN CHICO NUEVO HABLA OTRO IDIOMA', '«NO VA A SABER JUGAR»', 'JUEGA MUY BIEN AL FÚTBOL'], ['UNA NENA LLEGÓ DE OTRA PROVINCIA', '«VA A SER ABURRIDA»', 'SABE CUENTOS DIVERTIDÍSIMOS'], ['UN ABUELO VIVE AL LADO', '«NO SABE USAR LA COMPU»', 'LE ENSEÑA A LOLA A ARMAR UN BARRILETE']];
+  M.prejuicio_conocer = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('c', 'Caso', PREJ.map(function (x, i) { return [i, 'CASO ' + (i + 1)]; }), 0), function (o) { var c = PREJ[+(o.c || 0)] || PREJ[0];
+      return [{ vis: '<div class="md-emo">🧒❓</div>' + card(c[0]), txt: c[0] + '.' },
+        { vis: '<div class="md-emo">🗯️</div>' + card('ALGUIEN DICE: ' + c[1], 'mal'), txt: 'ALGUIEN DICE: ' + c[1] + '. ¡PERO TODAVÍA NO LO CONOCE!' },
+        { vis: '<div class="md-emo">🚫🧠</div>' + card('PREJUICIO: PENSAR ALGO SIN CONOCER'), txt: 'ESO ES UN <b>PREJUICIO</b>: PENSAR ALGO DE UNA PERSONA SIN CONOCERLA.' },
+        { vis: '<div class="md-emo">🤝😊</div>' + card('AL CONOCERLO: ' + c[2]), txt: 'CUANDO LO CONOCEMOS, DESCUBRIMOS QUE ' + c[2] + '. <b>PRIMERO CONOCEMOS</b>, DESPUÉS OPINAMOS.' }]; });
+  } };
+  var PJX = [['«ESA NENA ES DE OTRO PAÍS, SEGURO NO ES BUENA ALUMNA», DICE ALGUIEN QUE NO LA CONOCE.', 1], ['«JUGUÉ CON TOMI Y ES MUY BUEN COMPAÑERO», DICE SOFI DESPUÉS DE CONOCERLO.', 0], ['«EL CHICO NUEVO NO VA A SABER JUGAR», DICE ALGUIEN SIN VERLO JUGAR.', 1], ['«LE PREGUNTÉ A LI Y ME CONTÓ CÓMO FESTEJAN», DICE LOLA.', 0]];
+  M.prejuicio_conocer_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = PJX[N.rot(PJX.length, u)]; return { cons: 'TARJETA: ' + q[0] + ' ¿ES UN PREJUICIO?', html: '<div class="md-emo">🤔</div>', ops: ['🚫 SÍ, ES PREJUICIO', '🤝 NO, LO CONOCE'], ok: q[1] ? '🚫 SÍ, ES PREJUICIO' : '🤝 NO, LO CONOCE', ayuda: 'ES PREJUICIO SI OPINA SIN CONOCER A LA PERSONA.', bien: q[1] ? '¡SÍ! OPINA SIN CONOCER.' : '¡BIEN! PRIMERO LO CONOCIÓ.' }; });
+  } };
+  var DISC = [['🎨', 'SU COLOR'], ['🗣️', 'SU IDIOMA O SU TONADA'], ['🙏', 'SU RELIGIÓN'], ['🌎', 'EL LUGAR DE DONDE VIENE']];
+  var DISI = [['🙋', 'LO INVITAMOS A JUGAR'], ['❓', 'LE PREGUNTAMOS POR SUS COSTUMBRES'], ['🧑‍🏫', 'SI LO TRATAN MAL, AVISAMOS A UN ADULTO']];
+  M.discriminar_no = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🚪🚫🧒</div>' + card('DISCRIMINAR: TRATAR MAL O DEJAR AFUERA A ALGUIEN POR SER DISTINTO', 'mal'), txt: '<b>DISCRIMINAR</b> ES TRATAR MAL O DEJAR AFUERA A ALGUIEN POR SER DISTINTO.' },
+      { vis: fila(DISC.map(function (x) { return ficha(x[0], x[1]); }).join('')), txt: '<b>NADIE</b> PUEDE SER DISCRIMINADO POR SU COLOR, SU IDIOMA, SU RELIGIÓN O DE DÓNDE VIENE.' }];
+      DISI.forEach(function (q, k) { P.push({ vis: fila(DISI.slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')), txt: 'LO QUE SÍ HACEMOS: <b>' + q[1] + '</b>.' }); }); return P; });
+  } };
+  var DISX = [['🙋 INVITO A JUGAR AL CHICO NUEVO', 0], ['❓ LE PREGUNTO A MI COMPAÑERA CÓMO FESTEJAN EN SU PROVINCIA', 0], ['🧑‍🏫 AVISO A LA MAESTRA SI TRATAN MAL A ALGUIEN', 0], ['😂 ME BURLO DE UN COMPAÑERO POR SU TONADA', 1], ['🚪 DEJO AFUERA AL QUE HABLA OTRO IDIOMA', 1], ['🙊 NO JUEGO CON ALGUIEN POR SU COLOR', 1]];
+  M.discriminar_no_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { return { tit: '¿ESTÁ BIEN O ESTÁ MAL?', cajas: ['✅ BIEN', '❌ MAL'], items: mezclar(DISX.slice()).map(function (x, i) { return { v: 'd' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+  var CARN = [['🎵', 'MÚSICA', 'HAY <b>MÚSICA</b> Y <b>BAILE</b>'], ['🎭', 'DISFRACES', 'LA GENTE SE PONE <b>DISFRACES</b> Y MÁSCARAS'], ['🥁', 'MURGA', 'LA <b>MURGA</b> CANTA Y BAILA POR LA CALLE, CON BOMBOS'], ['💃', 'COMPARSA', 'LA <b>COMPARSA</b> DESFILA BAILANDO, CON TRAJES IGUALES'], ['🫧', 'ESPUMA', 'Y HAY MUCHA <b>ESPUMA</b> Y PAPELITOS']];
+  M.carnaval_fiesta = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🎉</div>' + card('CARNAVAL: UNA FIESTA CON MÚSICA, BAILE Y DISFRACES'), txt: 'EL <b>CARNAVAL</b> ES UNA FIESTA QUE SE FESTEJA EN MUCHOS LUGARES DE AMÉRICA.' }];
+      CARN.forEach(function (q, k) { P.push({ vis: fila(CARN.slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')), txt: q[2] + '.' }); });
+      P.push({ vis: fila(CARN.map(function (x) { return ficha(x[0], x[1]); }).join('')) + card('🌎 CADA LUGAR LO FESTEJA A SU MANERA'), txt: 'CADA LUGAR LO FESTEJA <b>A SU MANERA</b>.' }); return P; });
+  } };
+  var CARX = [['GRUPO QUE CANTA Y BAILA POR LA CALLE, TOCANDO BOMBOS.', '🥁 MURGA'], ['GRUPO QUE DESFILA BAILANDO, TODOS CON TRAJES IGUALES.', '💃 COMPARSA'], ['ROPA Y MÁSCARA PARA PARECER OTRA PERSONA O UN ANIMAL.', '🎭 DISFRAZ'], ['FIESTA CON MÚSICA, BAILE, DISFRACES Y ESPUMA.', '🎉 CARNAVAL']];
+  M.carnaval_fiesta_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, OPS = CARX.map(function (x) { return x[1]; });
+    elegir(el, api, function () { var q = CARX[N.rot(CARX.length, u)]; return { cons: 'PISTA: «' + q[0] + '» ¿QUÉ ES?', html: '<div class="md-emo">🎉</div>', ops: mezclar([q[1]].concat(mezclar(OPS.filter(function (x) { return x !== q[1]; })).slice(0, 2))), ok: q[1], ayuda: 'MURGA: BOMBOS. COMPARSA: TRAJES IGUALES.', bien: '¡SÍ! ' + q[1].replace(/^\S+ /, '') + '.' }; });
+  } };
+  var FIEC = [['🎉', 'CARNAVAL', 'CON MÚSICA, MURGAS, COMPARSAS Y DISFRACES', 'TIENE COMPARSAS, DISFRACES, MÚSICA Y ESPUMA.'], ['🐉', 'AÑO NUEVO CHINO', 'CON DRAGONES DE TELA QUE BAILAN POR LA CALLE', 'BAILAN DRAGONES DE TELA POR LA CALLE.'], ['🌄', 'PACHAMAMA', 'SE AGRADECE A LA MADRE TIERRA CON COMIDA Y MÚSICA', 'SE AGRADECE A LA MADRE TIERRA CON COMIDA Y BEBIDA.']];
+  M.fiestas_culturas = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('f', 'Fiesta', FIEC.map(function (x, i) { return [i, x[1]]; }), 0), function (o) { var f = FIEC[+(o.f || 0)] || FIEC[0];
+      return [{ vis: '<div class="md-emo">🎊</div>', txt: 'CADA CULTURA TIENE SUS <b>FIESTAS</b>.' },
+        { vis: '<div class="md-emo">' + f[0] + '</div><p class="md-big">' + f[1] + '</p>', txt: 'ESTA FIESTA ES ' + (f[1] === 'PACHAMAMA' ? 'LA FIESTA DE LA <b>PACHAMAMA</b>' : 'EL <b>' + f[1] + '</b>') + '.' },
+        { vis: '<div class="md-emo">' + f[0] + '</div>' + card(f[2]), txt: 'SE FESTEJA ' + f[2] + '.' },
+        { vis: fila(FIEC.map(function (x) { return ficha(x[0], x[1]); }).join('')) + card('🤝 COMPARTIR LAS FIESTAS NOS AYUDA A CONOCERNOS'), txt: 'TODAS LAS FIESTAS VALEN. <b>COMPARTIRLAS</b> NOS AYUDA A CONOCERNOS.' }]; });
+  } };
+  M.fiestas_culturas_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var f = FIEC[N.rot(FIEC.length, u)]; return { cons: 'PISTA: «' + f[3] + '» ¿QUÉ FIESTA ES?', html: '<div class="md-emo">🎊</div>', ops: mezclar(FIEC.map(function (x) { return x[0] + ' ' + x[1]; })), ok: f[0] + ' ' + f[1], ayuda: 'DRAGONES: AÑO NUEVO CHINO. MADRE TIERRA: PACHAMAMA.', bien: '¡SÍ! ' + f[1] + '.' }; });
   } };
 
   // ================================================== SOCIALES ==================================================
