@@ -360,6 +360,10 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Sociales | `historia_vida` / `historia_vida_x` · `cuento_heredado` / `cuento_heredado_x` | La historia de vida de Doña Rosa y el cuento que pasa de abuela a nieta. Práctica: ordenar su vida; preguntas de heredar y entrevistar. |
 | Sociales | `prejuicio_conocer` / `prejuicio_conocer_x` · `discriminar_no` / `discriminar_no_x` | Casos de prejuicio que se desarman al conocer a la persona; qué es discriminar y qué hacemos. Práctica: ¿es prejuicio?; bien / mal. |
 | Sociales | `carnaval_fiesta` / `carnaval_fiesta_x` · `fiestas_culturas` / `fiestas_culturas_x` | El carnaval (música, disfraces, murga, comparsa, espuma) y fiestas de otras culturas (año nuevo chino, Pachamama). Práctica: qué es; qué fiesta es. |
+| Sociales | `bien_servicio` / `bien_servicio_x` · `dos_barrios` / `dos_barrios_x` | Bienes (se compran) y servicios (nos los dan); dos barrios con servicios distintos: desigual. Práctica: ¿bien o servicio?; ¿lo tienen o no? |
+| Sociales | `vivienda_digna` / `vivienda_digna_x` · `salud_derecho` / `salud_derecho_x` | Qué tiene una vivienda digna; el derecho a la salud (salita, vacunas, controles, sin pagar). Práctica: ¿es digna?; preguntas de salud. |
+| Sociales | `solidaridad_que` / `solidaridad_que_x` · `juntos_ayudar` / `juntos_ayudar_x` | Problema del barrio y la ayuda solidaria (comedor, ropero, útiles, arreglar una casa); juntos se puede más (bolsas que se suman). Práctica: qué es; solidario / no. |
+| Sociales | `propuesta_pasos` / `propuesta_pasos_x` · `problema_propuesta` / `problema_propuesta_x` | Pasos para mejorar el barrio con un problema elegido; cada problema con su propuesta. Práctica: ordenar los pasos; qué propuesta sirve. |
 | Sociales | `tiempo` (agregado) | con `modo: dia` y `may: true`, todo en mayúscula |
 | Sociales | `plano` / `plano_x` | plano del barrio, puntos cardinales y recorridos |
 | Sociales | `campo_ciudad` / `campo_ciudad_x` | — |

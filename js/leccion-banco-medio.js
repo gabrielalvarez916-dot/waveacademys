@@ -3046,6 +3046,90 @@
     elegir(el, api, function () { var f = FIEC[N.rot(FIEC.length, u)]; return { cons: 'PISTA: «' + f[3] + '» ¿QUÉ FIESTA ES?', html: '<div class="md-emo">🎊</div>', ops: mezclar(FIEC.map(function (x) { return x[0] + ' ' + x[1]; })), ok: f[0] + ' ' + f[1], ayuda: 'DRAGONES: AÑO NUEVO CHINO. MADRE TIERRA: PACHAMAMA.', bien: '¡SÍ! ' + f[1] + '.' }; });
   } };
 
+  // ================= SOCIALES 2.º · misión 9: acceso desigual a bienes y servicios =================
+  var BSV = [['👕', 'ROPA', 0], ['🍞', 'PAN', 0], ['🧸', 'JUGUETE', 0], ['👟', 'ZAPATILLAS', 0], ['🚰', 'AGUA DE LA CANILLA', 1], ['💡', 'LUZ', 1], ['🚌', 'COLECTIVO', 1], ['🏥', 'HOSPITAL', 1]];
+  M.bien_servicio = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var B = BSV.filter(function (x) { return !x[2]; }), S2 = BSV.filter(function (x) { return x[2]; });
+      return [{ vis: '<div class="md-emo">👧🎤</div>', txt: 'LOLA MIRA LO QUE USAN LAS FAMILIAS TODOS LOS DÍAS.' },
+        { vis: fila(B.map(function (x) { return ficha(x[0], x[1]); }).join('')) + card('🛍️ BIENES: COSAS QUE SE COMPRAN'), txt: 'LA ROPA, EL PAN Y LOS JUGUETES SON <b>BIENES</b>: COSAS QUE SE COMPRAN Y SE USAN.' },
+        { vis: fila(S2.map(function (x) { return ficha(x[0], x[1]); }).join('')) + card('🚰 SERVICIOS: NOS LOS DAN PARA VIVIR MEJOR'), txt: 'EL AGUA, LA LUZ Y EL COLECTIVO SON <b>SERVICIOS</b>: NOS LOS DAN PARA VIVIR MEJOR.' },
+        { vis: card('🛍️ BIEN = SE COMPRA') + card('🚰 SERVICIO = NOS LO DAN'), txt: 'LOS DOS SON NECESARIOS PARA VIVIR BIEN.' }]; });
+  } };
+  M.bien_servicio_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = BSV[N.rot(BSV.length, u)]; return { cons: '¿' + q[1] + ' ES UN BIEN O UN SERVICIO?', html: '<div class="md-emo">' + q[0] + '</div>', ops: ['🛍️ BIEN', '🚰 SERVICIO'], ok: q[2] ? '🚰 SERVICIO' : '🛍️ BIEN', ayuda: 'SI SE COMPRA Y SE GUARDA, ES UN BIEN. SI NOS LO DAN PARA VIVIR MEJOR, ES UN SERVICIO.', bien: '¡SÍ! ES ' + (q[2] ? 'UN SERVICIO' : 'UN BIEN') + '.' }; });
+  } };
+  var DBAR = [['🚰', 'AGUA DE LA CANILLA', '🪣', 'AGUA CON BALDES'], ['💡', 'CALLES CON LUZ', '🌑', 'CALLES OSCURAS'], ['🛣️', 'CALLES DE ASFALTO', '🟫', 'CALLES DE TIERRA'], ['🚌', 'PASA EL COLECTIVO', '🚶', 'NO PASA EL COLECTIVO']];
+  M.dos_barrios = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: dosCol('🏘️ LAS FLORES', '🏚️ EL MONTE', [], []), txt: 'LOLA COMPARA DOS BARRIOS: <b>LAS FLORES</b> Y <b>EL MONTE</b>.' }];
+      DBAR.forEach(function (q, k) { var S2 = DBAR.slice(0, k + 1); P.push({ vis: dosCol('🏘️ LAS FLORES', '🏚️ EL MONTE', S2.map(function (x) { return [x[0], x[1]]; }), S2.map(function (x) { return [x[2], x[3]]; })), txt: 'LAS FLORES: <b>' + q[1] + '</b>. EL MONTE: <b>' + q[3] + '</b>.' }); });
+      P.push({ vis: '<div class="md-emo">🏘️ ≠ 🏚️</div>' + card('⚖️ DESIGUAL: NO TODOS TIENEN LO MISMO', 'mal'), txt: 'NO TIENEN LO MISMO: ES <b>DESIGUAL</b>. ¡LOS DOS BARRIOS MERECEN LOS SERVICIOS!' }); return P; });
+  } };
+  var DBX = [['🚰 SALE AGUA DE LA CANILLA', 0], ['💡 LAS CALLES TIENEN LUZ', 0], ['🚌 PASA EL COLECTIVO', 0], ['🪣 BUSCAN EL AGUA CON BALDES', 1], ['🌑 LAS CALLES ESTÁN OSCURAS', 1], ['🚶 NO PASA EL COLECTIVO', 1]];
+  M.dos_barrios_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { return { tit: '¿TIENEN EL SERVICIO O NO?', cajas: ['✅ LO TIENEN', '❌ NO LO TIENEN'], items: mezclar(DBX.slice()).map(function (x, i) { return { v: 'b' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+  var VIVD = [['🧱', 'PAREDES FIRMES', 'TIENE <b>PAREDES FIRMES</b> QUE NO SE CAEN'], ['🏠', 'TECHO SIN GOTERAS', 'TIENE UN <b>TECHO</b> QUE NO DEJA PASAR LA LLUVIA'], ['🚰', 'AGUA', 'TIENE <b>AGUA</b> PARA TOMAR Y LAVARSE'], ['🚽', 'BAÑO', 'TIENE <b>BAÑO</b>'], ['💡', 'LUZ', 'Y TIENE <b>LUZ</b>']];
+  M.vivienda_digna = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🏠❓</div>' + card('VIVIENDA DIGNA: UNA CASA SEGURA'), txt: '¿QUÉ TIENE UNA <b>VIVIENDA DIGNA</b>? VAMOS A ARMARLA.' }];
+      VIVD.forEach(function (q, k) { P.push({ vis: fila(VIVD.slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')), txt: q[2] + '.' }); });
+      P.push({ vis: fila(VIVD.map(function (x) { return ficha(x[0], x[1]); }).join('')) + card('🤝 TODAS LAS FAMILIAS TIENEN DERECHO A UNA'), txt: 'TODAS LAS FAMILIAS TIENEN <b>DERECHO</b> A UNA VIVIENDA DIGNA.' }); return P; });
+  } };
+  var VDX = [['TIENE TECHO, PAREDES FIRMES, AGUA, BAÑO Y LUZ.', 1], ['SE LLUEVE EL TECHO CADA VEZ QUE LLUEVE.', 0], ['NO TIENE BAÑO NI AGUA.', 0], ['TIENE PAREDES FIRMES, AGUA Y LUZ, Y EL TECHO NO SE LLUEVE.', 1], ['LAS PAREDES SE ESTÁN CAYENDO.', 0]];
+  M.vivienda_digna_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = VDX[N.rot(VDX.length, u)]; return { cons: 'TARJETA: «' + q[0] + '» ¿ES UNA VIVIENDA DIGNA?', html: '<div class="md-emo">🏠</div>', ops: ['✅ SÍ', '❌ NO'], ok: q[1] ? '✅ SÍ' : '❌ NO', ayuda: 'UNA VIVIENDA DIGNA TIENE TECHO, PAREDES FIRMES, AGUA, BAÑO Y LUZ.', bien: q[1] ? '¡SÍ! ES UNA CASA SEGURA.' : '¡BIEN! LE FALTA ALGO PARA SER DIGNA.' }; });
+  } };
+  var SALD = [['🏥', 'SALITA Y HOSPITAL', 'EN LA <b>SALITA</b> Y EN EL <b>HOSPITAL PÚBLICO</b> NOS ATIENDEN SIN PAGAR'], ['💉', 'VACUNAS', 'NOS DAN LAS <b>VACUNAS</b> QUE NOS CUIDAN DE ENFERMEDADES'], ['🩺', 'CONTROLES', 'NOS HACEN <b>CONTROLES</b> PARA VER QUE CRECEMOS BIEN']];
+  M.salud_derecho = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🤒➜😊</div>' + card('DERECHO A LA SALUD: QUE NOS CUREN Y NOS CUIDEN'), txt: 'TODAS LAS PERSONAS TIENEN <b>DERECHO A LA SALUD</b>.' }];
+      SALD.forEach(function (q, k) { P.push({ vis: fila(SALD.slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')), txt: q[2] + '.' }); });
+      P.push({ vis: fila(SALD.map(function (x) { return ficha(x[0], x[1]); }).join('')) + card('💛 ES PARA TODOS, SIN PAGAR'), txt: 'ES PARA <b>TODOS</b>, TENGAN O NO TENGAN DINERO.' }); return P; });
+  } };
+  var SDX = [['¿HAY QUE PAGAR EN EL HOSPITAL PÚBLICO?', ['🆓 NO, ES GRATIS', '💰 SÍ, ES CARO'], 0], ['¿PARA QUÉ SIRVEN LAS VACUNAS?', ['💉 PARA CUIDARNOS DE ENFERMEDADES', '🍭 PARA QUE NOS DEN CARAMELOS'], 0], ['¿QUIÉN TIENE DERECHO A LA SALUD?', ['👨‍👩‍👧 TODAS LAS PERSONAS', '💰 SOLO LOS QUE TIENEN DINERO'], 0], ['¿ADÓNDE VAMOS SI ESTAMOS ENFERMOS?', ['🏥 A LA SALITA O AL HOSPITAL', '🛒 AL SUPERMERCADO'], 0]];
+  M.salud_derecho_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = SDX[N.rot(SDX.length, u)]; return { cons: q[0], html: '<div class="md-emo">🩺</div>', ops: mezclar(q[1].slice()), ok: q[1][q[2]], ayuda: 'LA SALUD ES UN DERECHO DE TODAS LAS PERSONAS.', bien: '¡SÍ! ' + q[1][q[2]].replace(/^\S+ /, '') + '.' }; });
+  } };
+  var SOLQ = [['🍲', 'COMEDOR COMUNITARIO', 'FALTA COMIDA EN ALGUNAS CASAS', 'LOS VECINOS COCINAN JUNTOS Y COMPARTEN LA COMIDA'], ['🧥', 'ROPERO SOLIDARIO', 'LLEGA EL FRÍO Y FALTAN ABRIGOS', 'LOS VECINOS JUNTAN ROPA Y LA REGALAN'], ['✏️', 'JUNTAR ÚTILES', 'A ALGUNOS CHICOS LES FALTAN ÚTILES', 'EN LA ESCUELA JUNTAN LÁPICES Y CUADERNOS'], ['🔨', 'ARREGLAR UNA CASA', 'SE ROMPIÓ EL TECHO DE UNA VECINA', 'LOS VECINOS VAN A AYUDAR A ARREGLARLO']];
+  M.solidaridad_que = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('s', 'Ayuda', SOLQ.map(function (x, i) { return [i, x[1]]; }), 0), function (o) { var s = SOLQ[+(o.s || 0)] || SOLQ[0];
+      return [{ vis: '<div class="md-emo">😟</div>' + card('PROBLEMA: ' + s[2], 'mal'), txt: 'EN EL BARRIO HAY UN PROBLEMA: ' + s[2] + '.' },
+        { vis: '<div class="md-emo">👩‍👦 👨‍👧 👵</div>', txt: 'LOS VECINOS SE JUNTAN.' },
+        { vis: '<div class="md-emo">' + s[0] + '</div>' + card(s[1] + ': ' + s[3]), txt: 'ARMAN ' + (s[1].indexOf('JUNTAR') === 0 || s[1].indexOf('ARREGLAR') === 0 ? 'UNA AYUDA: <b>' + s[1] + '</b>' : 'UN <b>' + s[1] + '</b>') + ': ' + s[3] + '.' },
+        { vis: '<div class="md-emo">' + s[0] + ' 💛</div>' + card('🤝 SOLIDARIDAD: AYUDAR SIN ESPERAR NADA A CAMBIO'), txt: 'ESO ES LA <b>SOLIDARIDAD</b>: AYUDAR SIN ESPERAR NADA A CAMBIO.' }]; });
+  } };
+  M.solidaridad_que_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var s = SOLQ[N.rot(SOLQ.length, u)]; return { cons: 'PISTA: «' + s[3] + '». ¿QUÉ ES?', html: '<div class="md-emo">🤝</div>', ops: mezclar([s].concat(mezclar(SOLQ.filter(function (x) { return x !== s; })).slice(0, 2))).map(function (x) { return x[0] + ' ' + x[1]; }), ok: s[0] + ' ' + s[1], ayuda: 'COMIDA: COMEDOR. ROPA: ROPERO.', bien: '¡SÍ! ' + s[1] + '.' }; });
+  } };
+  function bolsas(n) { return '<div style="text-align:center;font-size:30px;line-height:1.2">' + new Array(n + 1).join('🛍️') + '</div>'; }
+  M.juntos_ayudar = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { return [{ vis: '<div class="md-emo">🧑</div>' + bolsas(1), txt: 'SI UN VECINO TRAE UNA BOLSA DE COMIDA, AYUDA UN POCO.' },
+      { vis: '<div class="md-emo">🧑👩</div>' + bolsas(2), txt: 'SI SON DOS, YA HAY <b>2</b> BOLSAS.' },
+      { vis: '<div class="md-emo">🧑👩👵👦👨</div>' + bolsas(5), txt: 'SI SON CINCO, ¡HAY <b>5</b> BOLSAS!' },
+      { vis: '<div class="md-emo">👨‍👩‍👧‍👦👨‍👩‍👧‍👦</div>' + bolsas(10), txt: 'Y SI AYUDA TODO EL BARRIO, ¡HAY <b>10</b> O MÁS!' },
+      { vis: bolsas(10) + card('🤝 SOLOS SE PUEDE POCO, JUNTOS SE PUEDE MUCHO'), txt: 'SOLOS SE PUEDE POCO. <b>JUNTOS</b>, SE PUEDE MUCHO MÁS.' }]; });
+  } };
+  var JAX = [['🍲 COCINO PARA EL COMEDOR DEL BARRIO', 0], ['🧥 DONO UN ABRIGO QUE ME QUEDA CHICO', 0], ['✏️ COMPARTO MIS LÁPICES', 0], ['🙈 NO AYUDO AUNQUE PUEDO HACERLO', 1], ['😂 ME RÍO DEL QUE NO TIENE ABRIGO', 1], ['💰 SOLO AYUDO SI ME PAGAN', 1]];
+  M.juntos_ayudar_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { return { tit: '¿ES SOLIDARIO O NO?', cajas: ['🤝 SOLIDARIO', '❌ NO SOLIDARIO'], items: mezclar(JAX.slice()).map(function (x, i) { return { v: 'j' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+  var PRPA = [['👀', 'VEMOS', 'VEMOS EL <b>PROBLEMA</b>'], ['💡', 'PROPONEMOS', 'PENSAMOS UNA <b>PROPUESTA</b>'], ['🗳️', 'VOTAMOS', 'LA CHARLAMOS CON LOS VECINOS Y LA <b>VOTAMOS</b>'], ['✉️', 'CARTA', 'ESCRIBIMOS UNA <b>CARTA</b> AL MUNICIPIO PARA PEDIRLA']];
+  var PRPB = [['🌑', 'LA PLAZA ESTÁ A OSCURAS', '💡', 'PONER LUCES'], ['🕳️', 'LA CALLE TIENE POZOS', '🚧', 'ARREGLAR LA CALLE'], ['⚠️', 'LA ESQUINA ES PELIGROSA', '🚦', 'PONER UN SEMÁFORO'], ['🗑️', 'HAY BASURA EN LA VEREDA', '🗑️', 'PONER CESTOS DE BASURA']];
+  M.propuesta_pasos = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('q', 'Problema', PRPB.map(function (x, i) { return [i, x[1]]; }), 0), function (o) { var q = PRPB[+(o.q || 0)] || PRPB[0], ex = [q[0] + ' ' + q[1], q[2] + ' ' + q[3], '✋ GANA LA PROPUESTA', '✉️ «PEDIMOS ' + q[3] + '»'];
+      return PRPA.map(function (s, k) { return { vis: lineaP(PRPA, k) + card(ex[k]), txt: (k + 1) + '. ' + s[2] + '.' }; }).concat([{ vis: lineaP(PRPA, 3) + card('🏘️ ¡ASÍ MEJORAMOS EL BARRIO!'), txt: 'ASÍ, ENTRE TODOS, <b>MEJORAMOS EL BARRIO</b>.' }]); });
+  } };
+  var PPX = [[0, 1, 2, 3], [0, 1, 3], [0, 2, 3], [1, 2, 3]];
+  M.propuesta_pasos_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    ordenar(el, api, function () { var v = PPX[N.rot(PPX.length, u)]; return { cons: 'ORDENÁ LOS PASOS PARA MEJORAR EL BARRIO.', items: v.map(function (i) { return PRPA[i][0] + ' ' + PRPA[i][2].replace(/<\/?b>/g, ''); }), bien: '¡ASÍ SE HACE UNA PROPUESTA!' }; });
+  } };
+  M.problema_propuesta = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: dosCol('😟 PROBLEMA', '💡 PROPUESTA', [], []), txt: 'UNA <b>PROPUESTA</b> TIENE QUE SERVIR PARA ARREGLAR EL PROBLEMA.' }];
+      PRPB.forEach(function (q, k) { var S2 = PRPB.slice(0, k + 1); P.push({ vis: dosCol('😟 PROBLEMA', '💡 PROPUESTA', S2.map(function (x) { return [x[0], x[1]]; }), S2.map(function (x) { return [x[2], x[3]]; })), txt: q[1] + ': <b>' + q[3] + '</b>.' }); });
+      P.push({ vis: '<div class="md-emo">🧒💡</div>' + card('🙋 LOS CHICOS TAMBIÉN PUEDEN PROPONER'), txt: '¡LOS CHICOS TAMBIÉN PUEDEN <b>PROPONER</b> IDEAS!' }); return P; });
+  } };
+  M.problema_propuesta_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = PRPB[N.rot(PRPB.length, u)], malas = { 0: '🎢 SACAR LOS JUEGOS', 1: '🎨 PINTAR LAS CASAS', 2: '🎵 PONER MÚSICA', 3: '🌳 PLANTAR UN ÁRBOL' }; return { cons: 'PROBLEMA: «' + q[1] + '». ¿QUÉ PROPUESTA SIRVE?', html: '<div class="md-emo">' + q[0] + '</div>', ops: mezclar([q[2] + ' ' + q[3], malas[PRPB.indexOf(q)]]), ok: q[2] + ' ' + q[3], ayuda: 'LA PROPUESTA TIENE QUE ARREGLAR ESE PROBLEMA.', bien: '¡SÍ! ' + q[3] + '.' }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);
