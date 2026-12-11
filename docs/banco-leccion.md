@@ -329,6 +329,14 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Naturales | `ciclo_agua` / `ciclo_agua_x` | El ciclo del agua en un círculo con flechas: sol, vapor, nubes, lluvia, río y mar. Práctica: ordenar el viaje del agua. |
 | Naturales | `pluviometro` / `pluviometro_x` · `tabla_lluvia` / `tabla_lluvia_x` | Pluviómetro con regla (leer los cm) y tabla de lluvia de la semana con barras. Práctica: cuántos cm; qué día llovió más o no llovió. |
 | Naturales | `luna_propia_x` · `estaciones_4` / `estaciones_4_x` · `ciclo_estaciones` / `ciclo_estaciones_x` | Práctica de luna_luz (¿tiene razón Tomi?); las cuatro estaciones (tiempo, plantas, ropa); la rueda de las estaciones. Práctica: qué estación es; cuál viene después. |
+| Naturales | `suelo_lupa` / `suelo_lupa_x` | 2.º m9: suelo y rocas | sí |
+| Naturales | `frasco_capas` / `frasco_capas_x` | 2.º m9: suelo y rocas | sí |
+| Naturales | `rocas_dureza` / `rocas_dureza_x` | 2.º m9: suelo y rocas | sí |
+| Naturales | `canto_rodado` / `canto_rodado_x` | 2.º m9: suelo y rocas | sí |
+| Naturales | `bichos_suelo` / `bichos_suelo_x` | 2.º m9: suelo y rocas | sí |
+| Naturales | `lombriz_ayuda` / `lombriz_ayuda_x` | 2.º m9: suelo y rocas | sí |
+| Naturales | `tres_suelos` / `tres_suelos_x` | 2.º m9: suelo y rocas | sí |
+| Naturales | `sembrar_porotos` / `sembrar_porotos_x` | 2.º m9: suelo y rocas | sí |
 | Naturales | `puntos_card` / `puntos_card_x` · `brujula_n` / `brujula_n_x` | Rosa de los vientos que se arma (sol que sale por el este y se esconde por el oeste); la brújula y su aguja al norte. Práctica: qué punto marca la flecha; preguntas de la brújula. |
 | Naturales | `sol_camino` / `sol_camino_x` · `truco_brazo` / `truco_brazo_x` | El camino del sol en el cielo (mañana, mediodía, tarde) y el truco del brazo (derecha al este). Práctica: dónde está el sol según la hora; qué punto queda adelante, atrás o a la izquierda. |
 | Sociales | `mp_producto` / `mp_producto_x` | Materia prima de la naturaleza que se transforma en producto (tomate, leche, trigo, madera, lana, naranja). Práctica: ¿materia prima o producto? |

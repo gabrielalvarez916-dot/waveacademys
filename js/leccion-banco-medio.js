@@ -3302,6 +3302,100 @@
     elegir(el, api, function () { var q = BRAZ[1 + N.rot(3, u)]; return { cons: 'SEÑALÁS CON EL BRAZO DERECHO DONDE SALE EL SOL (ESTE). ¿QUÉ PUNTO TENÉS ' + (q[1] === 'IZQUIERDA' ? 'A TU IZQUIERDA' : q[1]) + '?', html: '<div style="text-align:center">' + brazoD(1) + '</div>', ops: ['NORTE', 'SUR', 'OESTE'], ok: q[2], ayuda: 'DERECHA ESTE, IZQUIERDA OESTE, ADELANTE NORTE, ATRÁS SUR.', bien: '¡SÍ! ' + q[2] + '.' }; });
   } };
 
+  // ================= NATURALES 2.º · misión 9: el suelo y las rocas =================
+  var SUEL = [['🪨', 'PIEDRITAS'], ['⏳', 'ARENA'], ['🍂', 'RESTOS DE HOJAS'], ['💧', 'AGUA'], ['🫧', 'AIRE'], ['🐛', 'BICHITOS']];
+  M.suelo_lupa = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🟫🔍</div>' + card('SUELO: LA CAPA DE TIERRA QUE PISAMOS'), txt: 'TOMI JUNTA UN POCO DE <b>SUELO</b> Y LO MIRA CON LA LUPA. ¿QUÉ TIENE?' }];
+      SUEL.forEach(function (q, k) { P.push({ vis: '<div class="md-emo">🔍</div>' + fila(SUEL.slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')), txt: 'EL SUELO TIENE <b>' + q[1] + '</b>.' }); });
+      P.push({ vis: fila(SUEL.map(function (x) { return ficha(x[0], x[1]); }).join('')) + card('🟫 EL SUELO NO ES SOLO TIERRA: TIENE MUCHAS COSAS'), txt: 'EL SUELO <b>NO ES SOLO TIERRA</b>: TIENE MUCHAS COSAS MEZCLADAS.' }); return P; });
+  } };
+  var SLX = [['🪨 PIEDRITAS', 0], ['⏳ ARENA', 0], ['🍂 RESTOS DE HOJAS', 0], ['💧 AGUA', 0], ['🧸 JUGUETES', 1], ['🍬 CARAMELOS', 1], ['📱 CELULARES', 1], ['🧦 MEDIAS', 1]];
+  M.suelo_lupa_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(SLX.filter(function (x) { return !x[1]; })).slice(0, 3).concat(mezclar(SLX.filter(function (x) { return x[1]; })).slice(0, 3)); return { tit: '¿FORMA PARTE DEL SUELO?', cajas: ['🟫 SÍ', '❌ NO'], items: mezclar(it).map(function (x, i) { return { v: 's' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+  function frascoD(k) { var s = '<svg viewBox="0 0 200 240" class="md-svg" style="max-width:200px"><rect x="45" y="20" width="110" height="14" rx="4" fill="#90A4AE"/><path d="M50,34 L50,220 Q50,230 60,230 L140,230 Q150,230 150,220 L150,34 Z" fill="#E3F2FD" stroke="#78909C" stroke-width="4"/>';
+    if (k === 1) s += '<rect x="54" y="150" width="92" height="76" fill="#8D6E63"/>';
+    if (k === 2) s += '<rect x="54" y="60" width="92" height="166" fill="#A1887F"/>' + [70, 100, 130, 85, 115].map(function (x, i) { return '<circle cx="' + x + '" cy="' + (90 + i * 25) + '" r="4" fill="#5D4037"/>'; }).join('');
+    if (k >= 3) { s += '<rect x="54" y="60" width="92" height="96" fill="#BBDEFB"/><rect x="54" y="156" width="92" height="20" fill="#A1887F"/><rect x="54" y="176" width="92" height="22" fill="#FFE082"/><rect x="54" y="198" width="92" height="28" fill="#90A4AE"/>' + [62, 82, 104, 126].map(function (x) { return '<ellipse cx="' + (x + 6) + '" cy="210" rx="9" ry="7" fill="#607D8B"/>'; }).join('');
+      if (k >= 4) s += '<text x="70" y="72" font-size="16">🍂</text><text x="110" y="70" font-size="14">🍃</text>';
+      if (k >= 5) s += '<text x="160" y="72" font-size="11" font-weight="900">HOJITAS</text><text x="160" y="170" font-size="11" font-weight="900">TIERRA</text><text x="160" y="190" font-size="11" font-weight="900">ARENA</text><text x="160" y="214" font-size="11" font-weight="900">PIEDRAS</text>'; }
+    return s.replace('viewBox="0 0 200 240"', k >= 5 ? 'viewBox="0 0 230 240"' : 'viewBox="0 0 200 240"') + '</svg>'; }
+  M.frasco_capas = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var T = ['TOMI BUSCA UN <b>FRASCO</b> VACÍO.', 'PONE UN POCO DE <b>TIERRA</b> ADENTRO.', 'LE AGREGA <b>AGUA</b>, LO TAPA Y LO SACUDE. ¡QUEDA TODO MEZCLADO!', 'LO DEJA <b>QUIETO</b> UN RATO. ABAJO SE JUNTAN LAS <b>PIEDRITAS</b>, QUE SON LAS MÁS PESADAS.', 'ARRIBA <b>FLOTAN</b> LAS HOJITAS, QUE SON LIVIANAS.', 'EL SUELO SE SEPARÓ EN <b>CAPAS</b>: PIEDRAS, ARENA, TIERRA Y HOJITAS.'];
+      return T.map(function (t, k) { return { vis: '<div style="text-align:center">' + frascoD(k) + '</div>', txt: t }; }); });
+  } };
+  var FRX2 = [['LAS PIEDRITAS', 'ABAJO', 'SON LAS MÁS PESADAS'], ['LAS HOJITAS', 'ARRIBA', 'SON LIVIANAS Y FLOTAN'], ['LA ARENA', 'ABAJO', 'ES PESADA, CERCA DE LAS PIEDRITAS'], ['LOS PALITOS SECOS', 'ARRIBA', 'SON LIVIANOS Y FLOTAN']];
+  M.frasco_capas_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = FRX2[N.rot(FRX2.length, u)]; return { cons: 'EN EL FRASCO DE TOMI, ¿DÓNDE QUEDARON ' + q[0] + '?', html: '<div style="text-align:center">' + frascoD(4) + '</div>', ops: ['⬆️ ARRIBA', '⬇️ ABAJO'], ok: q[1] === 'ARRIBA' ? '⬆️ ARRIBA' : '⬇️ ABAJO', ayuda: 'LO PESADO SE VA ABAJO. LO LIVIANO FLOTA ARRIBA.', bien: '¡SÍ! ' + q[1] + ': ' + q[2] + '.' }; });
+  } };
+  var ROCD = [['🪨', 'GRANITO', 'MUY DURA', 'EL CLAVO NO LA RAYA', 'SE USA EN ESCALERAS Y MESADAS', 0], ['🖍️', 'TIZA', 'BLANDA', 'SE RAYA HASTA CON LA UÑA', 'SE USA PARA ESCRIBIR EN EL PIZARRÓN', 1], ['⬜', 'MÁRMOL', 'DURA', 'EL CLAVO CASI NO LA RAYA', 'SE USA EN PISOS Y ESTATUAS', 0], ['🧽', 'PIEDRA PÓMEZ', 'BLANDA Y LIVIANA', 'SE RAYA FÁCIL Y ¡FLOTA EN EL AGUA!', 'SE USA PARA LIMPIAR LOS PIES', 1]];
+  M.rocas_dureza = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('r', 'Roca', ROCD.map(function (x, i) { return [i, x[1]]; }), 0), function (o) { var r = ROCD[+(o.r || 0)] || ROCD[0];
+      return [{ vis: '<div class="md-emo">' + r[0] + '</div><p class="md-big">' + r[1] + '</p>', txt: 'LAS <b>ROCAS</b> SON PEDAZOS DUROS DE LA TIERRA. ESTA ES ' + (r[1] === 'GRANITO' || r[1] === 'MÁRMOL' ? 'EL' : 'LA') + ' <b>' + r[1] + '</b>.' },
+        { vis: '<div class="md-emo">' + r[0] + ' 🔩</div>' + card('PRUEBA: ' + r[3]), txt: 'HACEMOS LA PRUEBA DE <b>RAYARLA</b>: ' + r[3] + '.' },
+        { vis: '<div class="md-emo">' + r[0] + '</div>' + card(r[5] ? '🧈 ES ' + r[2] : '💪 ES ' + r[2], r[5] ? '' : ''), txt: 'ENTONCES ES <b>' + r[2] + '</b>.' },
+        { vis: '<div class="md-emo">' + r[0] + '</div>' + card(r[4]), txt: 'PARA QUÉ SE USA: ' + r[4] + '.' }]; });
+  } };
+  M.rocas_dureza_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { return { tit: '¿ROCA DURA O BLANDA?', cajas: ['💪 DURA', '🧈 BLANDA'], items: mezclar(ROCD.slice()).map(function (x, i) { return { v: 'r' + i, t: x[0] + ' ' + x[1] + ': ' + x[3], c: x[5] }; }) }; }); otro(el);
+  } };
+  function cantoD(k) { var pts = ['20,60 50,10 95,25 110,70 70,105 25,95', '25,55 48,18 92,30 105,68 70,98 30,90', '30,55 55,25 90,35 100,65 70,92 35,85'], s = '<svg viewBox="0 0 130 120" width="130" height="120">';
+    s += k < 3 ? '<polygon points="' + pts[k] + '" fill="#90A4AE" stroke="#546E7A" stroke-width="3"' + (k === 2 ? ' stroke-linejoin="round"' : '') + '/>' : '<ellipse cx="65" cy="60" rx="42" ry="32" fill="#90A4AE" stroke="#546E7A" stroke-width="3"/><ellipse cx="55" cy="48" rx="12" ry="6" fill="#CFD8DC"/>';
+    return s + '</svg>'; }
+  var CANT = [['UNA ROCA CON <b>PUNTAS</b> SE CAE AL RÍO', '🪨'], ['EL <b>AGUA</b> LA EMPUJA Y LA HACE RODAR', '🌊'], ['CHOCA CONTRA OTRAS PIEDRAS Y SE VAN <b>GASTANDO</b> LAS PUNTAS', '💥'], ['¡QUEDA <b>REDONDA Y LISA</b>! ES UN <b>CANTO RODADO</b>', '✨']];
+  M.canto_rodado = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { return CANT.map(function (q, k) { return { vis: '<div style="text-align:center;background:#E1F5FE;border-radius:14px;padding:6px">' + cantoD(k) + '<div style="font-size:30px">' + q[1] + '</div></div>', txt: (k + 1) + '. ' + q[0] + '.' }; }).concat([{ vis: '<div style="text-align:center">' + [0, 1, 2, 3].map(cantoD).join(' ➜ ') + '</div>' + card('⏳ EL AGUA TARDA MUCHÍSIMOS AÑOS'), txt: 'ESTO TARDA <b>MUCHÍSIMO TIEMPO</b>: EL AGUA GASTA LA ROCA DE A POQUITO.' }]); });
+  } };
+  M.canto_rodado_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, V = [[0, 1, 2, 3], [0, 2, 3], [1, 2, 3], [0, 1, 3]];
+    ordenar(el, api, function () { var v = V[N.rot(V.length, u)]; return { cons: 'ORDENÁ CÓMO SE FORMA UN CANTO RODADO.', items: v.map(function (i) { return CANT[i][1] + ' ' + CANT[i][0].replace(/<\/?b>/g, ''); }), bien: '¡ASÍ SE FORMA UN CANTO RODADO!' }; });
+  } };
+  var BICS = [['🪱', 'LOMBRIZ', 'ES LARGA Y NO TIENE PATAS', 'HACE TÚNELES EN LA TIERRA HÚMEDA', 'ES LARGA, SIN PATAS, Y HACE TÚNELES EN LA TIERRA HÚMEDA.'], ['🐜', 'HORMIGA', 'TIENE 6 PATAS Y VIVE CON MUCHAS OTRAS', 'ARMA HORMIGUEROS Y LLEVA PEDACITOS DE HOJAS', 'VIVE EN UN HORMIGUERO Y LLEVA PEDACITOS DE HOJAS.'], ['🪲', 'BICHO BOLITA', 'ES GRIS Y TIENE MUCHAS PATITAS', 'SE HACE UNA BOLITA CUANDO LO TOCÁS', 'ES UN BICHITO GRIS QUE SE HACE UNA BOLITA CUANDO LO TOCÁS.'], ['🐌', 'CARACOL', 'TIENE UNA CASITA EN LA ESPALDA', 'SALE CUANDO HAY HUMEDAD Y DEJA UN CAMINITO BRILLANTE', 'LLEVA SU CASITA EN LA ESPALDA Y SALE CUANDO HAY HUMEDAD.']];
+  M.bichos_suelo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('b', 'Bichito', BICS.map(function (x, i) { return [i, x[1]]; }), 0), function (o) { var b = BICS[+(o.b || 0)] || BICS[0];
+      return [{ vis: '<div class="md-emo">🟫🔍</div>', txt: 'EN EL SUELO VIVEN MUCHOS <b>SERES VIVOS</b>. ¡VAMOS A CONOCER UNO!' },
+        { vis: '<div class="md-emo">' + b[0] + '</div><p class="md-big">' + b[1] + '</p>', txt: 'ES ' + (b[1] === 'HORMIGA' || b[1] === 'LOMBRIZ' ? 'LA' : 'EL') + ' <b>' + b[1] + '</b>.' },
+        { vis: '<div class="md-emo">' + b[0] + '</div>' + card('CÓMO ES: ' + b[2]), txt: 'CÓMO ES: ' + b[2] + '.' },
+        { vis: '<div class="md-emo">' + b[0] + '🟫</div>' + card('QUÉ HACE: ' + b[3]), txt: 'QUÉ HACE: ' + b[3] + '.' }]; });
+  } };
+  M.bichos_suelo_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var b = BICS[N.rot(BICS.length, u)]; return { cons: 'PISTA: «' + b[4] + '» ¿QUIÉN ES?', html: '<div class="md-emo">🔍</div>', ops: mezclar([b].concat(mezclar(BICS.filter(function (x) { return x !== b; })).slice(0, 2))).map(function (x) { return x[0] + ' ' + x[1]; }), ok: b[0] + ' ' + b[1], ayuda: 'PENSÁ CÓMO ES Y QUÉ HACE CADA BICHITO.', bien: '¡SÍ! ' + b[1] + '.' }; });
+  } };
+  var LOMB = [['🪱', 'TÚNELES', 'LAS LOMBRICES HACEN <b>TÚNELES</b> EN LA TIERRA'], ['💧', 'AIRE Y AGUA', 'POR LOS TÚNELES ENTRAN EL <b>AIRE</b> Y EL <b>AGUA</b>'], ['🍂', 'COMEN HOJAS', '<b>COMEN</b> HOJAS SECAS'], ['🟫', 'TIERRA RICA', 'Y DEJAN LA TIERRA MÁS <b>RICA</b> Y BUENA'], ['🌱', 'PLANTAS', 'ASÍ LAS <b>PLANTAS</b> CRECEN MEJOR']];
+  M.lombriz_ayuda = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = LOMB.map(function (q, k) { return { vis: lineaP(LOMB, k), txt: (k + 1) + '. ' + q[2] + '.' }; });
+      P.push({ vis: lineaP(LOMB, 4) + card('🪱💚 LAS LOMBRICES AYUDAN AL SUELO'), txt: '¡LAS LOMBRICES SON <b>AMIGAS</b> DEL SUELO Y DE LAS PLANTAS!' }); return P; });
+  } };
+  var LBX = [['¿LAS LOMBRICES LE HACEN BIEN O MAL AL SUELO?', ['💚 BIEN', '💔 MAL'], 0], ['¿QUÉ ENTRA POR LOS TÚNELES DE LAS LOMBRICES?', ['💧 AIRE Y AGUA', '🔥 FUEGO'], 0], ['¿QUÉ COMEN LAS LOMBRICES?', ['🍂 HOJAS SECAS', '🍫 CHOCOLATE'], 0], ['¿CÓMO CRECEN LAS PLANTAS DONDE HAY LOMBRICES?', ['🌱 MEJOR', '🥀 PEOR'], 0]];
+  M.lombriz_ayuda_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = LBX[N.rot(LBX.length, u)]; return { cons: q[0], html: '<div class="md-emo">🪱</div>', ops: mezclar(q[1].slice()), ok: q[1][q[2]], ayuda: 'LAS LOMBRICES HACEN TÚNELES Y DEJAN LA TIERRA MÁS RICA.', bien: '¡SÍ! ' + q[1][q[2]].replace(/^\S+ /, '') + '.' }; });
+  } };
+  var TSUE = [['ARENA', '#FFE082', 'EL AGUA <b>PASA MUY RÁPIDO</b> Y SE VA', 'TIENE GRANITOS SUELTOS Y EL AGUA PASA MUY RÁPIDO.', 0], ['ARCILLA', '#BCAAA4', 'EL AGUA <b>QUEDA ARRIBA</b>, COMO UN CHARCO', 'SE PONE DURA Y CASI NO DEJA PASAR EL AGUA.', 2], ['TIERRA NEGRA', '#5D4037', 'GUARDA EL AGUA <b>JUSTA</b>: QUEDA HÚMEDA', 'ES OSCURA, HÚMEDA Y TIENE RESTOS DE HOJAS.', 1]];
+  function macetaD(k, agua) { var s = '<svg viewBox="0 0 330 170" class="md-svg" style="max-width:330px">';
+    TSUE.forEach(function (t, j) { var x = 15 + j * 108; if (j > k) return; s += '<path d="M' + x + ',40 L' + (x + 90) + ',40 L' + (x + 80) + ',120 L' + (x + 10) + ',120 Z" fill="#D7CCC8" stroke="#8D6E63" stroke-width="3"/><rect x="' + (x + 6) + '" y="48" width="78" height="40" fill="' + t[1] + '"/>' + (agua ? (t[4] === 2 ? '<rect x="' + (x + 6) + '" y="40" width="78" height="10" fill="#64B5F6"/>' : t[4] === 0 ? '<text x="' + (x + 45) + '" y="145" font-size="18" text-anchor="middle">💧💧💧</text>' : '<text x="' + (x + 45) + '" y="145" font-size="14" text-anchor="middle">💧</text>') : '') + '<text x="' + (x + 45) + '" y="166" font-size="12" font-weight="900" text-anchor="middle">' + t[0] + '</text>'; });
+    return s + '</svg>'; }
+  M.tres_suelos = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div style="text-align:center">' + macetaD(2, false) + '</div>', txt: 'TOMI PONE TRES SUELOS EN TRES MACETAS Y LES ECHA LA <b>MISMA AGUA</b>.' }];
+      TSUE.forEach(function (t, k) { P.push({ vis: '<div style="text-align:center">' + macetaD(2, false).replace('</svg>', '') + '</svg><div style="text-align:center">' + macetaD(k, true) + '</div>', txt: '<b>' + t[0] + '</b>: ' + t[2] + '.' }); });
+      P[1].vis = '<div style="text-align:center">' + macetaD(0, true) + '</div>'; P[2].vis = '<div style="text-align:center">' + macetaD(1, true) + '</div>'; P[3].vis = '<div style="text-align:center">' + macetaD(2, true) + '</div>';
+      P.push({ vis: '<div style="text-align:center">' + macetaD(2, true) + '</div>' + card('🟫 CADA SUELO GUARDA EL AGUA DISTINTO'), txt: 'CADA SUELO GUARDA EL AGUA <b>DISTINTO</b>.' }); return P; });
+  } };
+  M.tres_suelos_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var t = TSUE[N.rot(TSUE.length, u)]; return { cons: 'PISTA: «' + t[3] + '» ¿QUÉ SUELO ES?', html: '<div style="text-align:center">' + macetaD(2, true) + '</div>', ops: TSUE.map(function (x) { return x[0]; }), ok: t[0], ayuda: 'ARENA: EL AGUA PASA. ARCILLA: QUEDA ARRIBA. TIERRA NEGRA: HÚMEDA JUSTA.', bien: '¡SÍ! ' + t[0] + '.' }; });
+  } };
+  var PORO = [['ARENA', 2, 'SE SECA ENSEGUIDA'], ['ARCILLA', 3, 'QUEDA DEMASIADO MOJADA Y DURA'], ['TIERRA NEGRA', 9, 'TIENE AGUA JUSTA Y RESTOS DE HOJAS']];
+  function poroD(k) { var s = '<svg viewBox="0 0 330 205" class="md-svg" style="max-width:330px"><line x1="10" y1="170" x2="320" y2="170" stroke="#8D6E63" stroke-width="4"/>';
+    PORO.forEach(function (q, j) { var x = 60 + j * 105, h = j <= k ? q[1] * 14 : 0; s += '<rect x="' + (x - 42) + '" y="172" width="84" height="30" rx="4" fill="' + TSUE[j][1] + '"/>'; if (h) s += '<line x1="' + x + '" y1="170" x2="' + x + '" y2="' + (170 - h) + '" stroke="#43A047" stroke-width="6"/><text x="' + x + '" y="' + (176 - h) + '" font-size="' + (q[1] > 5 ? 30 : 18) + '" text-anchor="middle">🌱</text>'; s += '<text x="' + x + '" y="192" font-size="10" font-weight="900" text-anchor="middle" fill="' + (j === 2 ? '#fff' : '#3E2723') + '">' + q[0] + '</text>'; });
+    return s + '</svg>'; }
+  M.sembrar_porotos = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div style="text-align:center">' + poroD(-1) + '</div>', txt: 'TOMI <b>SIEMBRA</b> UN POROTO EN CADA SUELO Y LOS RIEGA IGUAL.' }];
+      PORO.forEach(function (q, k) { P.push({ vis: '<div style="text-align:center">' + poroD(k) + '</div>', txt: 'EN LA <b>' + q[0] + '</b> CRECE ' + (q[1] > 5 ? '<b>MUCHO</b>' : 'POCO') + ': ' + q[2] + '.' }); });
+      P.push({ vis: '<div style="text-align:center">' + poroD(2) + '</div>' + card('🏆 LA TIERRA NEGRA ES LA MEJOR PARA SEMBRAR'), txt: '¡GANA LA <b>TIERRA NEGRA</b>! ES LA MEJOR PARA LA HUERTA.' }); return P; });
+  } };
+  var PRX = [['¿EN QUÉ SUELO CRECIÓ MÁS EL POROTO?', ['🟫 TIERRA NEGRA', '🏖️ ARENA', '🧱 ARCILLA'], 0], ['¿POR QUÉ EL POROTO CRECE POCO EN LA ARENA?', ['💨 SE SECA ENSEGUIDA', '🍫 TIENE CHOCOLATE', '❄️ ESTÁ CONGELADA'], 0], ['¿QUÉ SUELO USARÍAS PARA LA HUERTA?', ['🟫 TIERRA NEGRA', '🏖️ ARENA DE LA PLAYA', '🪨 PIEDRAS'], 0]];
+  M.sembrar_porotos_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = PRX[N.rot(PRX.length, u)]; return { cons: q[0], html: '<div style="text-align:center">' + poroD(2) + '</div>', ops: mezclar(q[1].slice()), ok: q[1][q[2]], ayuda: 'MIRÁ CUÁL CRECIÓ MÁS ALTO.', bien: '¡SÍ! ' + q[1][q[2]].replace(/^\S+ /, '') + '.' }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);

@@ -128,13 +128,15 @@
     }
    ],
    "carpeta": [
-    "En el frasco, ¿qué quedó arriba?",
-    "¿Qué quedó abajo?",
-    "Tomi dice que el suelo es solo tierra, sin nada más. ¿Tiene razón?"
+    "TOMI MEZCLA TIERRA Y AGUA EN UN FRASCO Y ESPERA. ¿QUÉ QUEDA ARRIBA, FLOTANDO: LAS HOJITAS O LAS PIEDRITAS?",
+    "EN ESE FRASCO, ¿QUÉ QUEDA ABAJO, EN EL FONDO?",
+    "MIRÁ UN POCO DE TIERRA CON UNA LUPA Y DIBUJÁ LO QUE VES.",
+    "TOMI DICE QUE EL SUELO ES SOLO TIERRA, SIN NADA MÁS. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -161,7 +163,13 @@
      "Las piedritas",
      "PIEDRAS",
      "piedras",
-     "Piedras"
+     "Piedras",
+     "LAS PIEDRAS",
+     "las piedras",
+     "Las piedras"
+    ],
+    [
+     "MI DIBUJO"
     ],
     [
      "NO",
@@ -173,9 +181,81 @@
     "incompleto": "PIEDRITAS.",
     "solo": "Cómo quedó tu frasco.",
     "carpeta": [
-     "Las hojitas.",
-     "Las piedritas.",
-     "No: tiene piedritas, hojas, agua y aire."
+     "LAS HOJITAS.",
+     "LAS PIEDRITAS.",
+     "POR EJEMPLO: PIEDRITAS Y HOJITAS.",
+     "NO. TIENE MUCHAS COSAS."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "QUÉ TIENE EL SUELO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EL SUELO ES LA CAPA DE TIERRA DONDE CRECEN LAS PLANTAS, Y ESTÁ HECHO DE MUCHAS COSAS MEZCLADAS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "TIENE PIEDRITAS Y ARENA.",
+         "TIENE RESTOS DE HOJAS.",
+         "TIENE AGUA, AIRE Y BICHITOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "suelo_lupa",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "suelo_lupa_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "EL FRASCO DE TOMI",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "SI MEZCLAMOS SUELO CON AGUA EN UN FRASCO Y ESPERAMOS, SUS PARTES SE ACOMODAN EN CAPAS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LO PESADO SE VA AL FONDO.",
+         "LO LIVIANO FLOTA.",
+         "ASÍ VEMOS SUS PARTES."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "frasco_capas",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "frasco_capas_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "SUELO",
+      "definicion": "ES LA CAPA DE TIERRA QUE PISAMOS, DONDE CRECEN LAS PLANTAS.",
+      "ejemplo": "LA TIERRA DEL PATIO 🟫."
+     },
+     {
+      "concepto": "PARTES DEL SUELO",
+      "definicion": "TIENE PIEDRITAS, ARENA, HOJAS, AGUA Y AIRE.",
+      "ejemplo": "LO VEMOS CON LA LUPA 🔍."
+     },
+     {
+      "concepto": "CAPAS",
+      "definicion": "EN EL FRASCO, LO PESADO QUEDA ABAJO Y LO LIVIANO ARRIBA.",
+      "ejemplo": "LAS HOJITAS FLOTAN 🍂."
+     }
     ]
    }
   },
@@ -297,13 +377,15 @@
     }
    ],
    "carpeta": [
-    "Pista: «Es una roca blanca y blanda; con ella se escribe en el pizarrón». ¿Qué roca es?",
-    "Pista: «Es una piedra redonda y lisa que el río fue gastando». ¿Qué roca es?",
-    "Tomi dice que todas las rocas son igual de duras. ¿Tiene razón?"
+    "PISTA: «ES UNA ROCA BLANCA Y BLANDA; CON ELLA SE ESCRIBE EN EL PIZARRÓN». ¿QUÉ ROCA ES?",
+    "PISTA: «ES UNA PIEDRA REDONDA Y LISA QUE EL RÍO FUE GASTANDO». ¿QUÉ ROCA ES?",
+    "JUNTÁ DOS PIEDRAS Y COMPARALAS. ¿CUÁL ES MÁS LISA?",
+    "TOMI DICE QUE TODAS LAS ROCAS SON IGUAL DE DURAS. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -327,6 +409,9 @@
      "El canto rodado"
     ],
     [
+     "MI RESPUESTA"
+    ],
+    [
      "NO",
      "no",
      "No"
@@ -336,9 +421,81 @@
     "incompleto": "REDONDAS.",
     "solo": "En qué se parecen tus piedras.",
     "carpeta": [
-     "TIZA.",
-     "CANTO RODADO.",
-     "No: hay duras y blandas."
+     "LA TIZA.",
+     "UN CANTO RODADO.",
+     "POR EJEMPLO: LA DEL RÍO.",
+     "NO. HAY DURAS Y BLANDAS."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "ROCAS DURAS Y BLANDAS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LAS ROCAS SON PEDAZOS DUROS DE LA TIERRA; SI LAS RAYAMOS, DESCUBRIMOS CUÁLES SON MÁS DURAS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL GRANITO ES MUY DURO.",
+         "LA TIZA ES BLANDA.",
+         "LAS CHIQUITAS SON PIEDRAS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "rocas_dureza",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "rocas_dureza_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "EL CANTO RODADO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EN EL RÍO, EL AGUA HACE RODAR LAS PIEDRAS Y LES VA GASTANDO LAS PUNTAS HASTA DEJARLAS REDONDAS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "CHOCAN UNAS CON OTRAS.",
+         "QUEDAN LISAS.",
+         "TARDA MUCHÍSIMO TIEMPO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "canto_rodado",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "canto_rodado_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "ROCA",
+      "definicion": "ES UN PEDAZO DURO DE LA TIERRA.",
+      "ejemplo": "EL GRANITO DE LA ESCALERA 🪨."
+     },
+     {
+      "concepto": "BLANDA",
+      "definicion": "UNA ROCA BLANDA SE RAYA FÁCIL.",
+      "ejemplo": "LA TIZA DEL PIZARRÓN 🖍️."
+     },
+     {
+      "concepto": "CANTO RODADO",
+      "definicion": "ES UNA PIEDRA REDONDA Y LISA QUE GASTÓ EL RÍO.",
+      "ejemplo": "LAS PIEDRAS DE LA ORILLA 🌊."
+     }
     ]
    }
   },
@@ -460,13 +617,15 @@
     }
    ],
    "carpeta": [
-    "Pista: «Es un bichito gris que se hace una bolita cuando lo tocás». ¿Quién es?",
-    "Pista: «Es largo, sin patas, y hace túneles en la tierra húmeda». ¿Quién es?",
-    "Tomi dice que las lombrices le hacen mal al suelo. ¿Tiene razón?"
+    "PISTA: «ES UN BICHITO GRIS QUE SE HACE UNA BOLITA CUANDO LO TOCÁS». ¿QUIÉN ES?",
+    "PISTA: «ES LARGO, SIN PATAS, Y HACE TÚNELES EN LA TIERRA HÚMEDA». ¿QUIÉN ES?",
+    "BUSCÁ BICHITOS DEBAJO DE UNA MACETA. DIBUJÁ LOS QUE ENCONTRÁS.",
+    "TOMI DICE QUE LAS LOMBRICES LE HACEN MAL AL SUELO. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -493,6 +652,9 @@
      "Una lombriz"
     ],
     [
+     "MI DIBUJO"
+    ],
+    [
      "NO",
      "no",
      "No"
@@ -502,9 +664,81 @@
     "incompleto": "SECAS.",
     "solo": "Los bichitos que viste.",
     "carpeta": [
-     "BICHO BOLITA.",
-     "LOMBRIZ.",
-     "No: lo ayudan."
+     "EL BICHO BOLITA.",
+     "LA LOMBRIZ.",
+     "POR EJEMPLO: HORMIGAS Y BICHOS BOLITA.",
+     "NO. LO AYUDAN."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "BICHITOS DEL SUELO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "ADEMÁS DE TIERRA Y PIEDRAS, EN EL SUELO VIVEN MUCHOS SERES VIVOS PEQUEÑOS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA LOMBRIZ NO TIENE PATAS.",
+         "LA HORMIGA VIVE EN HORMIGUEROS.",
+         "EL BICHO BOLITA SE ENROLLA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "bichos_suelo",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "bichos_suelo_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "LAS LOMBRICES AYUDAN",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LAS LOMBRICES SON MUY ÚTILES: ABREN CAMINOS BAJO TIERRA Y LA DEJAN MÁS RICA PARA LAS PLANTAS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "POR SUS TÚNELES ENTRA AIRE.",
+         "COMEN HOJAS SECAS.",
+         "LAS PLANTAS CRECEN MEJOR."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "lombriz_ayuda",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "lombriz_ayuda_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "SERES VIVOS DEL SUELO",
+      "definicion": "SON LOS BICHITOS QUE VIVEN BAJO TIERRA.",
+      "ejemplo": "LOMBRICES Y HORMIGAS 🐜."
+     },
+     {
+      "concepto": "LOMBRIZ",
+      "definicion": "ES LARGA, NO TIENE PATAS Y HACE TÚNELES.",
+      "ejemplo": "LA VEMOS EN LA TIERRA HÚMEDA 🪱."
+     },
+     {
+      "concepto": "BICHO BOLITA",
+      "definicion": "ES GRIS Y SE HACE BOLITA SI LO TOCAMOS.",
+      "ejemplo": "VIVE BAJO LAS MACETAS 🐞."
+     }
     ]
    }
   },
@@ -630,13 +864,15 @@
     }
    ],
    "carpeta": [
-    "Este suelo tiene granitos sueltos y el agua pasa muy rápido, como en la playa 🏖️. ¿Qué suelo es: arena o tierra negra?",
-    "Este suelo es oscuro, húmedo y muy bueno para la huerta 🌱. ¿Qué suelo es: arena o tierra negra?",
-    "Tomi dice que la arena sola es la mejor para sembrar. ¿Tiene razón?"
+    "ESTE SUELO TIENE GRANITOS SUELTOS Y EL AGUA PASA MUY RÁPIDO, COMO EN LA PLAYA 🏖️. ¿QUÉ SUELO ES: ARENA O TIERRA NEGRA?",
+    "ESTE SUELO ES OSCURO, HÚMEDO Y MUY BUENO PARA LA HUERTA 🌱. ¿QUÉ SUELO ES: ARENA O TIERRA NEGRA?",
+    "SEMBRÁ UN POROTO EN UN VASITO CON TIERRA NEGRA Y ANOTÁ CUÁNTO CRECE.",
+    "TOMI DICE QUE LA ARENA SOLA ES LA MEJOR PARA SEMBRAR. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
    ],
    "carpeta_nivel": [
     "aplicar",
     "aplicar",
+    "analizar",
     "error"
    ],
    "respuestas_carpeta": [
@@ -657,6 +893,9 @@
      "La tierra negra"
     ],
     [
+     "MI RESPUESTA"
+    ],
+    [
      "NO",
      "no",
      "No"
@@ -668,7 +907,79 @@
     "carpeta": [
      "ARENA.",
      "TIERRA NEGRA.",
-     "No: es mejor la tierra negra."
+     "POR EJEMPLO: 5 CM EN UNA SEMANA.",
+     "NO. LA MEJOR ES LA TIERRA NEGRA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "TRES SUELOS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA ARENA, LA ARCILLA Y LA TIERRA NEGRA SON SUELOS DISTINTOS: CADA UNO GUARDA EL AGUA A SU MANERA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EN LA ARENA EL AGUA SE VA.",
+         "EN LA ARCILLA QUEDA ARRIBA.",
+         "LA TIERRA NEGRA QUEDA HÚMEDA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "tres_suelos",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "tres_suelos_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "EL MEJOR PARA SEMBRAR",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "TOMI PRUEBA SEMBRAR POROTOS EN LOS TRES SUELOS PARA VER DÓNDE CRECEN MÁS ALTOS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EN LA ARENA, POCO.",
+         "EN LA ARCILLA, POCO.",
+         "EN LA TIERRA NEGRA, MUCHO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "sembrar_porotos",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "sembrar_porotos_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "ARENA",
+      "definicion": "TIENE GRANITOS SUELTOS Y EL AGUA PASA RÁPIDO.",
+      "ejemplo": "LA ARENA DE LA PLAYA 🏖️."
+     },
+     {
+      "concepto": "ARCILLA",
+      "definicion": "SE PONE DURA Y CASI NO DEJA PASAR EL AGUA.",
+      "ejemplo": "CON ELLA SE HACEN LADRILLOS 🧱."
+     },
+     {
+      "concepto": "TIERRA NEGRA",
+      "definicion": "GUARDA AGUA JUSTA Y ES LA MEJOR PARA SEMBRAR.",
+      "ejemplo": "LA TIERRA DE LA HUERTA 🌱."
+     }
     ]
    }
   }
@@ -676,67 +987,163 @@
  "act": {
   "1": [
    {
-    "t": "multiple_choice",
-    "p": "¿QUÉ QUEDA ABAJO EN EL FRASCO?",
+    "t": "multi_select",
+    "p": "¿QUÉ TIENE EL SUELO? ELEGÍ TODOS.",
     "o": [
-     "LAS PIEDRITAS",
-     "LAS HOJITAS"
+     "🪨 PIEDRITAS",
+     "⏳ ARENA",
+     "🍂 RESTOS DE HOJAS",
+     "🧸 JUGUETES"
     ],
     "r": {
-     "correcta": "LAS PIEDRITAS"
+     "correctas": [
+      "🪨 PIEDRITAS",
+      "⏳ ARENA",
+      "🍂 RESTOS DE HOJAS"
+     ]
     },
-    "e": "SON MÁS PESADAS.",
+    "e": "EL SUELO NO ES SOLO TIERRA.",
     "n": "aplicar"
    },
    {
-    "t": "true_false",
-    "p": "EL SUELO TIENE AGUA Y AIRE.",
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ EL EXPERIMENTO DEL FRASCO.",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "⏳ LO DEJA QUIETO",
+     "🫙 PONE TIERRA",
+     "💧 AGREGA AGUA Y SACUDE",
+     "👀 MIRA LAS CAPAS"
     ],
     "r": {
-     "correcta": "VERDADERO"
+     "orden": [
+      "🫙 PONE TIERRA",
+      "💧 AGREGA AGUA Y SACUDE",
+      "⏳ LO DEJA QUIETO",
+      "👀 MIRA LAS CAPAS"
+     ]
     },
-    "e": "ENTRE LAS PIEDRITAS.",
-    "n": "recordar"
+    "e": "ASÍ SE SEPARA EL SUELO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] EN EL FRASCO, ¿ARRIBA O ABAJO?",
+    "o": {
+     "elementos": [
+      "🍂 HOJITAS",
+      "🪵 PALITOS SECOS",
+      "🪨 PIEDRITAS",
+      "⏳ ARENA"
+     ],
+     "categorias": [
+      "ARRIBA",
+      "ABAJO"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🍂 HOJITAS": "ARRIBA",
+      "🪵 PALITOS SECOS": "ARRIBA",
+      "🪨 PIEDRITAS": "ABAJO",
+      "⏳ ARENA": "ABAJO"
+     }
+    },
+    "e": "LO PESADO SE VA AL FONDO.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI HABLÓ DEL SUELO. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EL SUELO TIENE PIEDRITAS",
+      "EL SUELO ES SOLO TIERRA",
+      "EL SUELO TIENE AGUA Y AIRE"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "TIENE MUCHAS COSAS MEZCLADAS.",
+    "n": "error"
    }
   ],
   "2": [
    {
-    "t": "matching",
-    "p": "UNÍ CADA ROCA.",
+    "t": "classify",
+    "p": "[[esquema]] ¿ROCA DURA O BLANDA?",
     "o": {
-     "izquierda": [
-      "GRANITO",
-      "TIZA",
-      "CANTO RODADO"
+     "elementos": [
+      "🪨 GRANITO",
+      "⬜ MÁRMOL",
+      "🖍️ TIZA",
+      "🧽 PIEDRA PÓMEZ"
      ],
-     "derecha": [
-      "MUY DURO",
-      "BLANDA",
-      "REDONDO"
+     "categorias": [
+      "DURA",
+      "BLANDA"
      ]
     },
     "r": {
-     "pares": {
-      "GRANITO": "MUY DURO",
-      "TIZA": "BLANDA",
-      "CANTO RODADO": "REDONDO"
+     "categorias": {
+      "🪨 GRANITO": "DURA",
+      "⬜ MÁRMOL": "DURA",
+      "🖍️ TIZA": "BLANDA",
+      "🧽 PIEDRA PÓMEZ": "BLANDA"
      }
     },
-    "e": "CADA ROCA ES DISTINTA.",
+    "e": "LA BLANDA SE RAYA FÁCIL.",
+    "n": "aplicar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[secuencia]] ORDENÁ CÓMO SE FORMA UN CANTO RODADO.",
+    "o": [
+     "✨ QUEDA REDONDA Y LISA",
+     "🪨 UNA ROCA CON PUNTAS CAE AL RÍO",
+     "🌊 EL AGUA LA HACE RODAR"
+    ],
+    "r": {
+     "orden": [
+      "🪨 UNA ROCA CON PUNTAS CAE AL RÍO",
+      "🌊 EL AGUA LA HACE RODAR",
+      "✨ QUEDA REDONDA Y LISA"
+     ]
+    },
+    "e": "TARDA MUCHÍSIMO TIEMPO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿CÓMO SABEMOS SI UNA ROCA ES BLANDA?",
+    "o": [
+     "SE RAYA FÁCIL",
+     "BRILLA MUCHO"
+    ],
+    "r": {
+     "correcta": "SE RAYA FÁCIL"
+    },
+    "e": "COMO LA TIZA.",
     "n": "analizar"
    },
    {
-    "t": "true_false",
-    "p": "TODAS LAS ROCAS SON IGUALES.",
-    "o": [
-     "VERDADERO",
-     "FALSO"
-    ],
+    "t": "tap_text",
+    "p": "[[error]] TOMI HABLÓ DE LAS ROCAS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "LA TIZA ES BLANDA",
+      "TODAS LAS ROCAS SON IGUAL DE DURAS",
+      "EL RÍO GASTA LAS PIEDRAS"
+     ],
+     "modo": "lineas"
+    },
     "r": {
-     "correcta": "FALSO"
+     "tocar": [
+      1
+     ]
     },
     "e": "HAY DURAS Y BLANDAS.",
     "n": "error"
@@ -744,44 +1151,132 @@
   ],
   "3": [
    {
-    "t": "multiple_choice",
-    "p": "¿QUIÉN HACE TÚNELES EN EL SUELO?",
-    "o": [
-     "LA LOMBRIZ",
-     "LA MARIPOSA"
-    ],
-    "r": {
-     "correcta": "LA LOMBRIZ"
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA BICHITO CON LO QUE HACE.",
+    "o": {
+     "izquierda": [
+      "🪱 LOMBRIZ",
+      "🐜 HORMIGA",
+      "🪲 BICHO BOLITA"
+     ],
+     "derecha": [
+      "HACE TÚNELES",
+      "ARMA HORMIGUEROS",
+      "SE HACE BOLITA"
+     ]
     },
-    "e": "ASÍ ENTRA EL AIRE.",
+    "r": {
+     "pares": {
+      "🪱 LOMBRIZ": "HACE TÚNELES",
+      "🐜 HORMIGA": "ARMA HORMIGUEROS",
+      "🪲 BICHO BOLITA": "SE HACE BOLITA"
+     }
+    },
+    "e": "TODOS VIVEN EN EL SUELO.",
     "n": "aplicar"
    },
    {
     "t": "ordering",
-    "p": "ORDENÁ: CÓMO AYUDA LA LOMBRIZ.",
+    "p": "ORDENÁ CÓMO AYUDA LA LOMBRIZ.",
     "o": [
-     "LA TIERRA MEJORA",
-     "HACE TÚNELES",
-     "ENTRA AIRE Y AGUA"
+     "🌱 LAS PLANTAS CRECEN MEJOR",
+     "🪱 HACE TÚNELES",
+     "💧 ENTRAN AIRE Y AGUA"
     ],
     "r": {
      "orden": [
-      "HACE TÚNELES",
-      "ENTRA AIRE Y AGUA",
-      "LA TIERRA MEJORA"
+      "🪱 HACE TÚNELES",
+      "💧 ENTRAN AIRE Y AGUA",
+      "🌱 LAS PLANTAS CRECEN MEJOR"
      ]
     },
-    "e": "PRIMERO LOS TÚNELES.",
+    "e": "LAS LOMBRICES SON AMIGAS DEL SUELO.",
     "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿LAS LOMBRICES LE HACEN BIEN O MAL AL SUELO?",
+    "o": [
+     "BIEN",
+     "MAL"
+    ],
+    "r": {
+     "correcta": "BIEN"
+    },
+    "e": "DEJAN LA TIERRA MÁS RICA.",
+    "n": "recordar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] TOMI HABLÓ DE LOS BICHITOS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "LA LOMBRIZ NO TIENE PATAS",
+      "LAS LOMBRICES LE HACEN MAL AL SUELO",
+      "LA HORMIGA VIVE EN HORMIGUEROS"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "LO AYUDAN.",
+    "n": "error"
    }
   ],
   "4": [
    {
+    "t": "matching",
+    "p": "[[causas]] UNÍ CADA SUELO CON LO QUE PASA CON EL AGUA.",
+    "o": {
+     "izquierda": [
+      "🏖️ ARENA",
+      "🧱 ARCILLA",
+      "🟫 TIERRA NEGRA"
+     ],
+     "derecha": [
+      "PASA MUY RÁPIDO",
+      "QUEDA ARRIBA",
+      "QUEDA HÚMEDA"
+     ]
+    },
+    "r": {
+     "pares": {
+      "🏖️ ARENA": "PASA MUY RÁPIDO",
+      "🧱 ARCILLA": "QUEDA ARRIBA",
+      "🟫 TIERRA NEGRA": "QUEDA HÚMEDA"
+     }
+    },
+    "e": "CADA SUELO ES DISTINTO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ DONDE EL POROTO CRECIÓ MENOS A DONDE CRECIÓ MÁS.",
+    "o": [
+     "🟫 TIERRA NEGRA",
+     "🏖️ ARENA",
+     "🧱 ARCILLA"
+    ],
+    "r": {
+     "orden": [
+      "🏖️ ARENA",
+      "🧱 ARCILLA",
+      "🟫 TIERRA NEGRA"
+     ]
+    },
+    "e": "GANA LA TIERRA NEGRA.",
+    "n": "analizar"
+   },
+   {
     "t": "multiple_choice",
-    "p": "¿DÓNDE CRECE MEJOR EL POROTO?",
+    "p": "¿QUÉ SUELO USARÍAS PARA LA HUERTA?",
     "o": [
      "TIERRA NEGRA",
-     "ARENA"
+     "ARENA DE LA PLAYA",
+     "PIEDRAS"
     ],
     "r": {
      "correcta": "TIERRA NEGRA"
@@ -790,79 +1285,92 @@
     "n": "aplicar"
    },
    {
-    "t": "short_answer",
-    "p": "¿QUÉ SUELO SE PONE DURO AL SECARSE?",
+    "t": "fill_blank",
+    "p": "EL MEJOR SUELO PARA SEMBRAR ES LA TIERRA ___ .",
     "o": {},
     "r": {
-     "acepta": [
-      "ARCILLA",
-      "arcilla",
-      "Arcilla",
-      "LA ARCILLA",
-      "la arcilla",
-      "La arcilla"
+     "huecos": [
+      [
+       "NEGRA"
+      ]
      ]
     },
-    "e": "LA ARCILLA.",
+    "e": "TIENE RESTOS DE HOJAS Y AGUA JUSTA.",
     "n": "recordar"
    }
   ],
   "5": [
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. SE VE CON LUPA…",
+    "p": "[[escape]] ¿QUÉ ES UN CANTO RODADO?",
     "o": [
-     "EL SUELO",
-     "LA LUNA"
+     "UNA PIEDRA QUE GASTÓ EL RÍO",
+     "UN BICHITO DEL SUELO",
+     "UNA PLANTA"
     ],
     "r": {
-     "correcta": "EL SUELO"
+     "correcta": "UNA PIEDRA QUE GASTÓ EL RÍO"
     },
-    "e": "MIRAMOS DE CERCA.",
-    "tiempo": 30,
+    "e": "ES REDONDA Y LISA.",
     "n": "recordar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. LA TIZA ES…",
-    "o": [
-     "BLANDA",
-     "MUY DURA"
-    ],
+    "t": "fill_blank",
+    "p": "[[crucigrama:1,6,v,4;2,4,v,5;3,0,h,7;0,0,v,5]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) ROCA BLANDA DEL PIZARRÓN ___ 2) EL AGUA PASA MUY RÁPIDO ___ 3) HACE TÚNELES ___ 4) CAPA DE TIERRA QUE PISAMOS ___",
+    "o": [],
     "r": {
-     "correcta": "BLANDA"
+     "huecos": [
+      [
+       "TIZA",
+       "tiza"
+      ],
+      [
+       "ARENA",
+       "arena"
+      ],
+      [
+       "LOMBRIZ",
+       "lombriz"
+      ],
+      [
+       "SUELO",
+       "suelo"
+      ]
+     ]
     },
-    "e": "SE RAYA.",
-    "tiempo": 30,
+    "e": "TIZA, ARENA, LOMBRIZ Y SUELO.",
     "n": "recordar"
    },
    {
-    "t": "multiple_choice",
-    "p": "RELÁMPAGO. EL BICHO BOLITA…",
-    "o": [
-     "SE HACE BOLITA",
-     "VUELA"
-    ],
+    "t": "short_answer",
+    "p": "[[armar:ROCA:🪨]] ES UN PEDAZO DURO DE LA TIERRA. ES UNA… ARMÁ LA PALABRA.",
+    "o": {},
     "r": {
-     "correcta": "SE HACE BOLITA"
+     "acepta": [
+      "ROCA",
+      "roca",
+      "Roca",
+      "UNA ROCA",
+      "una roca",
+      "Una roca"
+     ]
     },
-    "e": "SI LO TOCÁS.",
-    "tiempo": 30,
+    "e": "HAY DURAS Y BLANDAS.",
     "n": "aplicar"
    },
    {
     "t": "multiple_choice",
-    "p": "RELÁMPAGO. EL AGUA SE VA RÁPIDO EN…",
+    "p": "¿POR QUÉ EN EL FRASCO LAS PIEDRITAS QUEDAN ABAJO?",
     "o": [
-     "LA ARENA",
-     "LA ARCILLA"
+     "PORQUE SON PESADAS",
+     "PORQUE SON LIVIANAS",
+     "PORQUE FLOTAN"
     ],
     "r": {
-     "correcta": "LA ARENA"
+     "correcta": "PORQUE SON PESADAS"
     },
-    "e": "NO LA GUARDA.",
-    "tiempo": 30,
-    "n": "aplicar"
+    "e": "LO LIVIANO QUEDA ARRIBA.",
+    "n": "analizar"
    }
   ]
  },
@@ -873,11 +1381,12 @@
     "t": "multiple_choice",
     "p": "¿QUÉ ES EL SUELO?",
     "o": [
-     "LA TIERRA QUE PISAMOS",
-     "EL CIELO"
+     "LA CAPA DE TIERRA QUE PISAMOS",
+     "EL CIELO DE NOCHE",
+     "EL AGUA DEL MAR"
     ],
     "r": {
-     "correcta": "LA TIERRA QUE PISAMOS"
+     "correcta": "LA CAPA DE TIERRA QUE PISAMOS"
     },
     "e": "DONDE CRECEN LAS PLANTAS.",
     "n": "recordar"
@@ -886,42 +1395,39 @@
   [
    1,
    {
-    "t": "short_answer",
-    "p": "EN EL FRASCO, ¿QUÉ FLOTA ARRIBA?",
-    "o": {},
+    "t": "multi_select",
+    "p": "¿QUÉ TIENE EL SUELO? ELEGÍ TODOS.",
+    "o": [
+     "PIEDRITAS",
+     "RESTOS DE HOJAS",
+     "AGUA",
+     "JUGUETES"
+    ],
     "r": {
-     "acepta": [
-      "HOJITAS",
-      "hojitas",
-      "Hojitas",
-      "LAS HOJITAS",
-      "las hojitas",
-      "Las hojitas",
-      "HOJAS",
-      "hojas",
-      "Hojas",
-      "LAS HOJAS",
-      "las hojas",
-      "Las hojas"
+     "correctas": [
+      "PIEDRITAS",
+      "RESTOS DE HOJAS",
+      "AGUA"
      ]
     },
-    "e": "LAS HOJITAS.",
+    "e": "NO ES SOLO TIERRA.",
     "n": "aplicar"
    }
   ],
   [
    1,
    {
-    "t": "true_false",
-    "p": "EL SUELO ES SOLO TIERRA, SIN NADA MÁS.",
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE EL SUELO ES SOLO TIERRA. ¿TIENE RAZÓN?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "NO, TIENE MUCHAS COSAS",
+     "SÍ, SOLO TIERRA",
+     "NO, ES SOLO AGUA"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correcta": "NO, TIENE MUCHAS COSAS"
     },
-    "e": "TIENE PIEDRITAS, HOJAS, AGUA Y AIRE.",
+    "e": "PIEDRITAS, HOJAS, AGUA Y AIRE.",
     "n": "error"
    }
   ],
@@ -929,108 +1435,105 @@
    2,
    {
     "t": "multiple_choice",
-    "p": "¿CÓMO SON LAS PIEDRAS DEL RÍO?",
+    "p": "PISTA: «ES BLANCA Y BLANDA; SE ESCRIBE CON ELLA EN EL PIZARRÓN». ¿QUÉ ROCA ES?",
     "o": [
-     "REDONDAS Y LISAS",
-     "CON PUNTAS"
+     "LA TIZA",
+     "EL GRANITO",
+     "EL MÁRMOL"
     ],
     "r": {
-     "correcta": "REDONDAS Y LISAS"
+     "correcta": "LA TIZA"
     },
-    "e": "EL AGUA LAS GASTA.",
+    "e": "SE RAYA FÁCIL.",
     "n": "aplicar"
    }
   ],
   [
    2,
    {
-    "t": "short_answer",
-    "p": "¿QUÉ ROCA BLANDA SE USA EN EL PIZARRÓN?",
-    "o": {},
+    "t": "ordering",
+    "p": "ORDENÁ CÓMO SE FORMA UN CANTO RODADO.",
+    "o": [
+     "QUEDA REDONDA Y LISA",
+     "CAE AL RÍO CON PUNTAS",
+     "EL AGUA LA HACE RODAR"
+    ],
     "r": {
-     "acepta": [
-      "TIZA",
-      "tiza",
-      "Tiza",
-      "LA TIZA",
-      "la tiza",
-      "La tiza"
+     "orden": [
+      "CAE AL RÍO CON PUNTAS",
+      "EL AGUA LA HACE RODAR",
+      "QUEDA REDONDA Y LISA"
      ]
     },
-    "e": "LA TIZA.",
-    "n": "recordar"
+    "e": "TARDA MUCHÍSIMO.",
+    "n": "aplicar"
    }
   ],
   [
    2,
    {
-    "t": "true_false",
-    "p": "EL GRANITO ES UNA ROCA MUY DURA.",
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE TODAS LAS ROCAS SON IGUAL DE DURAS. ¿QUÉ LE DECÍS?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "QUE HAY DURAS Y BLANDAS",
+     "QUE TIENE RAZÓN",
+     "QUE TODAS SON BLANDAS"
     ],
     "r": {
-     "correcta": "VERDADERO"
+     "correcta": "QUE HAY DURAS Y BLANDAS"
     },
-    "e": "CUESTA RAYARLO.",
-    "n": "recordar"
-   }
-  ],
-  [
-   3,
-   {
-    "t": "matching",
-    "p": "UNÍ CADA BICHITO.",
-    "o": {
-     "izquierda": [
-      "LOMBRIZ",
-      "BICHO BOLITA"
-     ],
-     "derecha": [
-      "HACE TÚNELES",
-      "SE HACE BOLITA"
-     ]
-    },
-    "r": {
-     "pares": {
-      "LOMBRIZ": "HACE TÚNELES",
-      "BICHO BOLITA": "SE HACE BOLITA"
-     }
-    },
-    "e": "PENSÁ QUÉ HACE CADA UNO.",
-    "n": "analizar"
+    "e": "COMO EL GRANITO Y LA TIZA.",
+    "n": "error"
    }
   ],
   [
    3,
    {
     "t": "multiple_choice",
-    "p": "¿QUÉ COMEN LAS LOMBRICES?",
+    "p": "PISTA: «ES LARGA, SIN PATAS, Y HACE TÚNELES». ¿QUIÉN ES?",
     "o": [
-     "HOJAS SECAS",
-     "PIEDRAS"
+     "LA LOMBRIZ",
+     "LA HORMIGA",
+     "EL CARACOL"
     ],
     "r": {
-     "correcta": "HOJAS SECAS"
+     "correcta": "LA LOMBRIZ"
     },
-    "e": "Y MEJORAN LA TIERRA.",
+    "e": "VIVE EN LA TIERRA HÚMEDA.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ: POR LOS TÚNELES DE LAS LOMBRICES ENTRAN EL AIRE Y EL ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "AGUA"
+      ]
+     ]
+    },
+    "e": "ASÍ AYUDAN AL SUELO.",
     "n": "recordar"
    }
   ],
   [
    3,
    {
-    "t": "true_false",
-    "p": "LAS LOMBRICES LE HACEN MAL AL SUELO.",
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE LAS LOMBRICES LE HACEN MAL AL SUELO. ¿TIENE RAZÓN?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "NO, LO AYUDAN",
+     "SÍ, LE HACEN MAL",
+     "NO, NO HACEN NADA"
     ],
     "r": {
-     "correcta": "FALSO"
+     "correcta": "NO, LO AYUDAN"
     },
-    "e": "LO AYUDAN.",
+    "e": "DEJAN LA TIERRA MÁS RICA.",
     "n": "error"
    }
   ],
@@ -1038,7 +1541,7 @@
    4,
    {
     "t": "matching",
-    "p": "UNÍ CADA SUELO.",
+    "p": "UNÍ CADA SUELO CON LO QUE PASA CON EL AGUA.",
     "o": {
      "izquierda": [
       "ARENA",
@@ -1046,57 +1549,73 @@
       "TIERRA NEGRA"
      ],
      "derecha": [
-      "EL AGUA SE VA",
-      "EL AGUA QUEDA",
-      "JUSTO"
+      "PASA RÁPIDO",
+      "QUEDA ARRIBA",
+      "QUEDA HÚMEDA"
      ]
     },
     "r": {
      "pares": {
-      "ARENA": "EL AGUA SE VA",
-      "ARCILLA": "EL AGUA QUEDA",
-      "TIERRA NEGRA": "JUSTO"
+      "ARENA": "PASA RÁPIDO",
+      "ARCILLA": "QUEDA ARRIBA",
+      "TIERRA NEGRA": "QUEDA HÚMEDA"
      }
     },
-    "e": "PENSÁ EN EL AGUA.",
-    "n": "analizar"
-   }
-  ],
-  [
-   4,
-   {
-    "t": "short_answer",
-    "p": "¿QUÉ SUELO ES MEJOR PARA SEMBRAR?",
-    "o": {},
-    "r": {
-     "acepta": [
-      "TIERRA NEGRA",
-      "tierra negra",
-      "Tierra negra",
-      "LA TIERRA NEGRA",
-      "la tierra negra",
-      "La tierra negra"
-     ]
-    },
-    "e": "LA TIERRA NEGRA.",
+    "e": "CADA SUELO ES DISTINTO.",
     "n": "aplicar"
    }
   ],
   [
    4,
    {
-    "t": "true_false",
-    "p": "PARA COMPARAR, HAY QUE REGAR IGUAL A TODAS.",
+    "t": "multiple_choice",
+    "p": "¿EN QUÉ SUELO CRECIÓ MÁS EL POROTO DE TOMI?",
     "o": [
-     "VERDADERO",
-     "FALSO"
+     "TIERRA NEGRA",
+     "ARENA",
+     "ARCILLA"
     ],
     "r": {
-     "correcta": "VERDADERO"
+     "correcta": "TIERRA NEGRA"
     },
-    "e": "ASÍ ES JUSTO.",
+    "e": "GUARDA AGUA JUSTA.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "¿POR QUÉ EL POROTO CRECE POCO EN LA ARENA?",
+    "o": [
+     "SE SECA ENSEGUIDA",
+     "TIENE DEMASIADA AGUA",
+     "ES MUY OSCURA"
+    ],
+    "r": {
+     "correcta": "SE SECA ENSEGUIDA"
+    },
+    "e": "EL AGUA PASA MUY RÁPIDO.",
     "n": "analizar"
    }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "TOMI DICE QUE LA ARENA SOLA ES LA MEJOR PARA SEMBRAR. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, LA TIERRA NEGRA",
+     "SÍ, LA ARENA",
+     "NO, LAS PIEDRAS"
+    ],
+    "r": {
+     "correcta": "NO, LA TIERRA NEGRA"
+    },
+    "e": "ES LA MEJOR PARA LA HUERTA.",
+    "n": "error"
+   }
   ]
- ]
+ ],
+ "actualizar_preguntas": true
 }
