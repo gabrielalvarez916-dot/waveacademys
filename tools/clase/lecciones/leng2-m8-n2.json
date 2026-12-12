@@ -1,0 +1,237 @@
+{
+ "slug": "leng2-m8-n2",
+ "step_id": "3df56695-47c4-4273-81fc-80e4442ffcee",
+ "materia": "Lengua y Literatura II",
+ "titulo": "Verbos de decir: la intención",
+ "sub": "Lengua y Literatura II · Misión 8 · Nivel 2",
+ "escenas": [
+  {
+   "t": "historia",
+   "voz": [
+    "Lucho contó en el grupo lo que había pasado con una vecina.",
+    "Primero escribió que ella dijo que no había roto el vidrio. Después escribió que ella confesó que lo había roto.",
+    "Un solo verbo cambió la historia entera. Los *verbos de decir* no son todos iguales."
+   ],
+   "personaje": {
+    "nombre": "Lucho",
+    "emoji": "🧑"
+   },
+   "lugar": "💬",
+   "lineas": [
+    "«La vecina dijo…»",
+    "«La vecina confesó…»"
+   ],
+   "titulo": "VERBOS DE DECIR",
+   "sub": "elegir es opinar"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Decir sirve para todo, por eso no informa casi nada.",
+    "Un *verbo de decir* preciso cuenta si la persona preguntó, pidió, prometió, advirtió o negó."
+   ],
+   "palabra": "Verbo de decir",
+   "texto": "Verbo que presenta las palabras ajenas y muestra con qué intención se dijeron",
+   "emoji": "🎯"
+  },
+  {
+   "t": "escala",
+   "voz": [
+    "Algunos verbos son *neutros*: dijo, comentó. Cuentan las palabras sin opinar.",
+    "Otros marcan la *intención*: preguntó, pidió, prometió. Informan para qué se habló.",
+    "Y otros dejan ver la *opinión* de quien cuenta: reconoció, presumió, pretextó."
+   ],
+   "titulo": "¿CUÁNTO OPINA EL VERBO?",
+   "items": [
+    {
+     "txt": "dijo, comentó",
+     "emoji": "⚪",
+     "valor": 1
+    },
+    {
+     "txt": "preguntó, pidió",
+     "emoji": "🟡",
+     "valor": 2
+    },
+    {
+     "txt": "presumió, pretextó",
+     "emoji": "🔴",
+     "valor": 3
+    }
+   ]
+  },
+  {
+   "t": "bloques",
+   "voz": [
+    "Ordenémoslos por familia según la intención.",
+    "Para informar: explicó, anunció, señaló.",
+    "Para que el otro haga algo: pidió, ordenó, sugirió.",
+    "Para comprometerse: prometió, juró.",
+    "Y para aceptar o rechazar algo: admitió, negó."
+   ],
+   "titulo": "FAMILIAS DE VERBOS",
+   "items": [
+    {
+     "cab": "INFORMAR",
+     "txt": "explicó, anunció, señaló"
+    },
+    {
+     "cab": "PEDIR",
+     "txt": "pidió, ordenó, sugirió"
+    },
+    {
+     "cab": "JURAR",
+     "txt": "prometió, juró"
+    },
+    {
+     "cab": "ADMITIR",
+     "txt": "admitió, negó"
+    }
+   ]
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "Atención a lo que viene después del verbo.",
+    "Si el verbo informa, sigue un verbo en indicativo: explicó que el tren salía tarde.",
+    "Si pide u ordena, sigue subjuntivo: pidió que esperáramos.",
+    "Si pregunta, se usa si o la palabra interrogativa: preguntó dónde estaba."
+   ],
+   "titulo": "DESPUÉS DEL VERBO",
+   "columnas": [
+    "Verbo",
+    "Cómo sigue"
+   ],
+   "filas": [
+    [
+     "explicó",
+     "que el tren salía tarde"
+    ],
+    [
+     "pidió",
+     "que esperáramos"
+    ],
+    [
+     "preguntó",
+     "dónde estaba el andén"
+    ]
+   ]
+  },
+  {
+   "t": "dilema",
+   "voz": [
+    "Tenés que escribir una nota sobre un jugador que aceptó haber llegado tarde.",
+    "Si ponés presumió, parece que está orgulloso de la demora.",
+    "Si ponés admitió, se entiende que lo reconoce como una falta. Ese es el verbo justo."
+   ],
+   "situacion": "El jugador dice: «Sí, llegué tarde. Fue mi error».",
+   "emoji": "⚽",
+   "a": {
+    "txt": "presumió",
+    "consecuencia": "Parece orgulloso",
+    "emoji": "😎"
+   },
+   "b": {
+    "txt": "admitió",
+    "consecuencia": "Reconoce la falta",
+    "emoji": "🙇"
+   }
+  },
+  {
+   "t": "contrarreloj",
+   "voz": [
+    "Contrarreloj de intenciones.",
+    "No toques el horno. La intención es advertir.",
+    "Te ayudo mañana, seguro. Acá alguien promete.",
+    "Podrías probar otra talla. Eso es sugerir."
+   ],
+   "titulo": "¿QUÉ VERBO VA?",
+   "segundos": 5,
+   "items": [
+    {
+     "p": "«No toques el horno.»",
+     "r": "advirtió"
+    },
+    {
+     "p": "«Mañana te ayudo, seguro.»",
+     "r": "prometió"
+    },
+    {
+     "p": "«Probá con otra talla.»",
+     "r": "sugirió"
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores para cuidar.",
+    "Repetir dijo en cada oración: el texto pierde información.",
+    "Usar indicativo después de un pedido: se dice pidió que vinieras.",
+    "Y poner un verbo que acusa, como confesó, cuando la persona solo comentó algo."
+   ],
+   "items": [
+    {
+     "mal": "Repetir «dijo» en todo el texto",
+     "bien": "Elegir según la intención"
+    },
+    {
+     "mal": "«Pidió que venís»",
+     "bien": "«Pidió que vinieras»"
+    },
+    {
+     "mal": "Usar un verbo que acusa sin pruebas",
+     "bien": "Contar sin opinar de más"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Última pregunta.",
+    "¿Qué verbo cuenta mejor lo que dijo la médica?",
+    "Aconsejó: propone algo por el bien de la otra persona."
+   ],
+   "pregunta": "Una médica dice: «Conviene que descanses». ¿Qué verbo la cuenta mejor?",
+   "opciones": [
+    "aconsejó",
+    "confesó",
+    "presumió"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Cerremos.",
+    "Los verbos *neutros* cuentan sin opinar.",
+    "Los de *intención* dicen para qué se habló.",
+    "Algunos muestran lo que piensa quien cuenta: usalos con cuidado.",
+    "Y después de pedir u ordenar va subjuntivo.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "NEUTROS",
+     "dijo, comentó"
+    ],
+    [
+     "INTENCIÓN",
+     "preguntó, pidió, prometió"
+    ],
+    [
+     "OPINIÓN",
+     "presumió, pretextó"
+    ],
+    [
+     "CONSTRUCCIÓN",
+     "pidió que + subjuntivo"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

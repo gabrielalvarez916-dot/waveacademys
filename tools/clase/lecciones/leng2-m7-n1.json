@@ -1,0 +1,242 @@
+{
+ "slug": "leng2-m7-n1",
+ "step_id": "2f0b62b0-c3f9-43e5-b6b8-5e608ac0ecbc",
+ "materia": "Lengua y Literatura II",
+ "titulo": "La coma que cambia el sentido",
+ "sub": "Lengua y Literatura II · Misión 7 · Nivel 1",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Tomi y su compañera discuten por un mensaje sobre la prueba.",
+    "Él escribió que aprobaron los que estudiaron.",
+    "Ella leyó que todos los alumnos estudiaron y aprobaron.",
+    "Las palabras son casi las mismas, pero dos comas cambian *quiénes* aprobaron."
+   ],
+   "contacto": {
+    "nombre": "Tomi",
+    "emoji": "🧑"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "El profe dijo: «Los que estudiaron, aprobaron»."
+    },
+    {
+     "yo": true,
+     "txt": "Yo entendí: «Los alumnos, que estudiaron, aprobaron»."
+    },
+    {
+     "yo": false,
+     "txt": "¿Y no es lo mismo? 🤔"
+    }
+   ],
+   "titulo": "LA COMA",
+   "sub": "dos comas, otra historia"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Ya sabés usar la coma en una lista y con el nombre de la persona a la que le hablás.",
+    "Hoy vamos más allá: tres usos en los que la *coma* cambia lo que se entiende o reemplaza palabras que no se escriben."
+   ],
+   "palabra": "Coma",
+   "texto": "Signo que delimita partes dentro de la oración y, a veces, decide su sentido",
+   "emoji": "✒️"
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "Mirá la primera: los jugadores que entrenaron ganaron. Sin comas, la frase señala *solo a algunos*: hubo otros que no entrenaron.",
+    "Ahora con comas: los jugadores, que entrenaron, ganaron. Se habla de *todos*, y de paso se agrega que entrenaron.",
+    "La pregunta para decidir es siempre: ¿estoy eligiendo a algunos o comentando algo de todos?",
+    "Si elige, va sin comas y se llama especificativa. Si comenta, va entre comas y se llama explicativa."
+   ],
+   "a": {
+    "cab": "SIN COMAS",
+    "texto": "Los jugadores que entrenaron ganaron.",
+    "emoji": "👥",
+    "estilo": "piedra"
+   },
+   "b": {
+    "cab": "CON COMAS",
+    "texto": "Los jugadores, que entrenaron, ganaron.",
+    "emoji": "👨‍👩‍👧‍👦"
+   },
+   "signo": "≠",
+   "def": {
+    "cab": "LA PRUEBA",
+    "texto": "¿Selecciona a algunos o comenta sobre todos?"
+   }
+  },
+  {
+   "t": "texto",
+   "voz": [
+    "Segundo uso. En esta oración falta una palabra y sin embargo se entiende.",
+    "Primero hay una oración completa: Ana trajo las bebidas.",
+    "Después de Bruno, la coma ocupa el lugar del verbo trajo, para no repetirlo.",
+    "Se llama *coma elíptica*: lo que se calla ya se dijo antes, y la coma avisa dónde estaba."
+   ],
+   "oracion": "Ana trajo las bebidas; Bruno, los sándwiches.",
+   "marcas": [
+    {
+     "desde": 0,
+     "hasta": 3,
+     "etiqueta": "oración completa",
+     "color": "#A98BFF"
+    },
+    {
+     "desde": 4,
+     "hasta": 4,
+     "etiqueta": "la coma ocupa el lugar de «trajo»",
+     "color": "#FFD166"
+    },
+    {
+     "desde": 5,
+     "hasta": 6,
+     "etiqueta": "lo que trajo",
+     "color": "#7DC95D"
+    }
+   ]
+  },
+  {
+   "t": "transforma",
+   "voz": [
+    "Tercer uso, con un ejemplo paso a paso. Partimos de una oración en el orden habitual: suspendemos el paseo si llueve fuerte.",
+    "Primer paso: llevamos la condición al principio.",
+    "Segundo paso: como la condición se adelantó, marcamos con una coma dónde termina. Si llueve fuerte, coma, suspendemos el paseo."
+   ],
+   "titulo": "ADELANTAR LA CONDICIÓN",
+   "pasos": [
+    {
+     "txt": "Suspendemos el paseo si llueve fuerte."
+    },
+    {
+     "txt": "Si llueve fuerte suspendemos el paseo.",
+     "nota": "la condición pasó adelante"
+    },
+    {
+     "txt": "Si llueve fuerte, suspendemos el paseo.",
+     "nota": "coma al terminar la condición"
+    }
+   ]
+  },
+  {
+   "t": "corrige",
+   "voz": [
+    "Revisemos errores reales en un mensaje de la escuela.",
+    "Primero: cuando termine el recreo volvemos al aula. La parte que va adelantada necesita su coma antes de volvemos.",
+    "Segundo: Julia pidió té y Marcos café. Falta la coma que reemplaza a pidió.",
+    "Tercero: mi hermano Pablo, que vive en Salta llega hoy. La aclaración se abre y también se *cierra*: falta la segunda coma."
+   ],
+   "titulo": "CORREGIMOS",
+   "cambios": [
+    {
+     "antes": "Cuando termine el recreo volvemos",
+     "despues": "Cuando termine el recreo, volvemos",
+     "motivo": "parte adelantada"
+    },
+    {
+     "antes": "Marcos café",
+     "despues": "Marcos, café",
+     "motivo": "verbo callado"
+    },
+    {
+     "antes": "Pablo, que vive en Salta llega",
+     "despues": "Pablo, que vive en Salta, llega",
+     "motivo": "aclaración sin cerrar"
+    }
+   ]
+  },
+  {
+   "t": "prediccion",
+   "voz": [
+    "Tenés un caso para pensar: el guía dijo que los turistas que estaban cansados volvieron al micro.",
+    "¿Volvieron todos o solo una parte? Pensalo antes de que termine la cuenta.",
+    "Volvió solo una parte: sin comas, la frase selecciona a los que estaban cansados."
+   ],
+   "pregunta": "«Los turistas que estaban cansados volvieron al micro.» ¿Quiénes volvieron?",
+   "a": {
+    "txt": "Todos",
+    "emoji": "🚌"
+   },
+   "b": {
+    "txt": "Solo algunos",
+    "emoji": "🥱"
+   },
+   "correcta": "b",
+   "resultado": "Sin comas, elige a los cansados."
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores para evitar.",
+    "Abrir una aclaración y olvidarse de cerrarla: las comas van en pareja.",
+    "Encerrar entre comas algo que selecciona a algunos, porque pasa a referirse a todos.",
+    "Y ponerla donde respirás: la coma organiza el sentido, no la respiración."
+   ],
+   "items": [
+    {
+     "mal": "Abrir la aclaración y no cerrarla",
+     "bien": "Van dos comas: una a cada lado"
+    },
+    {
+     "mal": "Poner comas a lo que selecciona",
+     "bien": "Si elige a algunos, va sin comas"
+    },
+    {
+     "mal": "Creer que la coma es solo una pausa",
+     "bien": "Marca relaciones de sentido"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Última pregunta.",
+    "¿Cuál de estas oraciones dice que todos los perros ladraban?",
+    "La primera: la aclaración entre comas comenta algo sobre *todos* los perros."
+   ],
+   "pregunta": "¿Qué oración dice que todos los perros ladraban?",
+   "opciones": [
+    "Los perros, que tenían hambre, ladraban.",
+    "Los perros que tenían hambre ladraban.",
+    "Los perros que ladraban tenían hambre."
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos lo nuevo.",
+    "La aclaración *explicativa* va entre comas y habla de todo el grupo.",
+    "La *especificativa* va sin comas y elige a una parte.",
+    "La coma *elíptica* ocupa el lugar de un verbo que no se repite.",
+    "Y cuando una condición o un momento van adelante, se cierran con coma.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "EXPLICATIVA",
+     "entre comas: habla de todos"
+    ],
+    [
+     "ESPECIFICATIVA",
+     "sin comas: elige algunos"
+    ],
+    [
+     "ELÍPTICA",
+     "reemplaza un verbo callado"
+    ],
+    [
+     "PARTE ADELANTADA",
+     "coma donde termina"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

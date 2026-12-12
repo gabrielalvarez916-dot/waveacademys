@@ -1,0 +1,253 @@
+{
+ "slug": "leng2-m8-n1",
+ "step_id": "b92b3358-b897-435f-bcd3-804fc37f314a",
+ "materia": "Lengua y Literatura II",
+ "titulo": "Contar lo que otro dijo",
+ "sub": "Lengua y Literatura II · Misión 8 · Nivel 1",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Cami le reenvía a su compañero lo que dijo la profesora.",
+    "Ella copió las palabras exactas, entre comillas.",
+    "Él leyó yo traigo como si hablara de sí mismo y entendió todo al revés.",
+    "Para contar lo que otro dijo hay que saber acomodar las palabras. Eso es el *discurso referido*."
+   ],
+   "contacto": {
+    "nombre": "Cami",
+    "emoji": "👩"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "La profe dijo: «Mañana traigo sus trabajos»."
+    },
+    {
+     "yo": true,
+     "txt": "¿O sea que tengo que traer mi trabajo?"
+    },
+    {
+     "yo": false,
+     "txt": "¡No! Ella trae los nuestros 😅"
+    }
+   ],
+   "titulo": "DISCURSO REFERIDO",
+   "sub": "cuando repetimos palabras ajenas"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Cada vez que contás lo que alguien dijo, metés una voz dentro de la tuya.",
+    "Hay dos caminos: copiar sus palabras tal cual o contarlas con las tuyas. El primero es el *discurso directo* y el segundo, el *indirecto*."
+   ],
+   "palabra": "Discurso referido",
+   "texto": "Es incluir en lo que digo las palabras que dijo otra voz",
+   "emoji": "🗣️"
+  },
+  {
+   "t": "historieta",
+   "voz": [
+    "Mirá la escena. El entrenador habla con el equipo.",
+    "Un jugador que no estaba pide que le cuenten.",
+    "Una compañera le responde citando: el entrenador dijo, dos puntos, yo confío en ustedes.",
+    "Otro lo cuenta a su manera: el entrenador dijo que él confiaba en nosotros."
+   ],
+   "titulo": "DOS MANERAS DE CONTARLO",
+   "vinetas": [
+    {
+     "emojis": [
+      "🧢"
+     ],
+     "quien": "Entrenador",
+     "txt": "Yo confío en ustedes."
+    },
+    {
+     "emojis": [
+      "🙋"
+     ],
+     "quien": "Nico",
+     "txt": "¿Qué dijo?"
+    },
+    {
+     "emojis": [
+      "👧"
+     ],
+     "quien": "Sol",
+     "txt": "Dijo: «Yo confío en ustedes»."
+    },
+    {
+     "emojis": [
+      "👦"
+     ],
+     "quien": "Teo",
+     "txt": "Dijo que él confiaba en nosotros."
+    }
+   ]
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "En el discurso directo se repiten las palabras exactas, con dos puntos y comillas, o con raya en un relato.",
+    "En el indirecto no hay comillas: se une con que y las palabras se adaptan a quien las cuenta.",
+    "La diferencia no es solo de signos.",
+    "Cambia el punto de vista: en el directo yo es el que habló; en el indirecto, yo soy quien cuenta."
+   ],
+   "a": {
+    "cab": "DIRECTO",
+    "texto": "Lía dijo: «Yo pierdo mis llaves».",
+    "emoji": "📣",
+    "estilo": "piedra"
+   },
+   "b": {
+    "cab": "INDIRECTO",
+    "texto": "Lía dijo que ella perdía sus llaves.",
+    "emoji": "🔁"
+   },
+   "signo": "→",
+   "def": {
+    "cab": "CLAVE",
+    "texto": "Cambia desde dónde se mira"
+   }
+  },
+  {
+   "t": "transforma",
+   "voz": [
+    "Hagamos la conversión paso a paso. Partimos de: Bruno dijo, dos puntos, yo cuido mi perro.",
+    "Paso uno: sacamos los dos puntos y las comillas, y unimos con que.",
+    "Paso dos: yo pasa a él, y mi pasa a su, porque ahora lo cuenta otra persona.",
+    "Paso tres: como dijo está en pasado, cuido pasa a cuidaba."
+   ],
+   "titulo": "DE DIRECTO A INDIRECTO",
+   "pasos": [
+    {
+     "txt": "Bruno dijo: «Yo cuido mi perro»."
+    },
+    {
+     "txt": "Bruno dijo que yo cuido mi perro.",
+     "nota": "entra «que», salen las comillas"
+    },
+    {
+     "txt": "Bruno dijo que él cuido su perro.",
+     "nota": "yo → él · mi → su"
+    },
+    {
+     "txt": "Bruno dijo que él cuidaba a su perro.",
+     "nota": "el verbo acompaña a «dijo»"
+    }
+   ]
+  },
+  {
+   "t": "texto",
+   "voz": [
+    "Un indirecto tiene tres partes. Mirá esta oración.",
+    "Primero, quién habló y un verbo de decir: mi abuelo contó.",
+    "Después, el nexo que.",
+    "Y al final, lo que dijo, ya adaptado: él había plantado ese árbol, porque él había dicho yo planté."
+   ],
+   "oracion": "Mi abuelo contó que él había plantado ese árbol.",
+   "marcas": [
+    {
+     "desde": 0,
+     "hasta": 2,
+     "etiqueta": "quién habló y verbo de decir",
+     "color": "#A98BFF"
+    },
+    {
+     "desde": 3,
+     "hasta": 3,
+     "etiqueta": "nexo",
+     "color": "#FFD166"
+    },
+    {
+     "desde": 4,
+     "hasta": 8,
+     "etiqueta": "sus palabras, adaptadas",
+     "color": "#7DC95D"
+    }
+   ]
+  },
+  {
+   "t": "vof",
+   "voz": [
+    "Verdadero o falso.",
+    "En el discurso indirecto se conservan las palabras exactas. Tres, dos, uno: pensá.",
+    "Falso: se conserva la idea, pero se cambian personas, verbos y otras palabras para que se entienda desde quien cuenta."
+   ],
+   "afirmacion": "El indirecto conserva las palabras exactas.",
+   "emoji": "🤔",
+   "verdadero": false,
+   "explicacion": "Conserva la idea y adapta las palabras."
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores típicos.",
+    "Mezclar los dos caminos: dijo que, y después comillas con yo.",
+    "Dejar yo y mi como estaban: el oyente cree que hablás de vos.",
+    "Y olvidar quién lo dijo: la información queda sin dueño."
+   ],
+   "items": [
+    {
+     "mal": "Dejar las comillas y sumar «que»",
+     "bien": "Elegí un camino: citar o contar"
+    },
+    {
+     "mal": "No cambiar «yo» ni «mi»",
+     "bien": "Las personas se adaptan a quien cuenta"
+    },
+    {
+     "mal": "No decir quién habló",
+     "bien": "Siempre nombrá la voz ajena"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Cuál de estas tres oraciones está en indirecto?",
+    "La primera: usa que, no lleva comillas y el verbo se adaptó."
+   ],
+   "pregunta": "¿Cuál está en discurso indirecto?",
+   "opciones": [
+    "Ema contó que ella vivía lejos.",
+    "Ema contó: «Vivo lejos».",
+    "—Vivo lejos —contó Ema."
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos.",
+    "El *directo* copia las palabras exactas.",
+    "El *indirecto* las cuenta con que.",
+    "Al contar, cambian las personas según quién habla ahora.",
+    "Y siempre conviene decir de quién son las palabras.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "DIRECTO",
+     "palabras exactas, con comillas o raya"
+    ],
+    [
+     "INDIRECTO",
+     "nexo «que» y palabras adaptadas"
+    ],
+    [
+     "PERSONAS",
+     "yo → él o ella · mi → su"
+    ],
+    [
+     "VOZ",
+     "decir siempre quién habló"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "slug": "leng2-m7-n3",
+ "step_id": "1fe64bc9-5d35-4b6f-9c87-3388c60d5551",
+ "materia": "Lengua y Literatura II",
+ "titulo": "Raya y comillas: quién habla y qué se cita",
+ "sub": "Lengua y Literatura II · Misión 7 · Nivel 3",
+ "escenas": [
+  {
+   "t": "historia",
+   "voz": [
+    "Vera copió en su cuaderno una escena de una obra de teatro leída en clase.",
+    "Escribió todo seguido: las voces, las acotaciones y sus propios comentarios.",
+    "Al releer no supo quién decía cada cosa. Le faltaban dos signos: la *raya* y las *comillas*."
+   ],
+   "personaje": {
+    "nombre": "Vera",
+    "emoji": "👧"
+   },
+   "lugar": "📓",
+   "lineas": [
+    "Vera copió una escena de corrido.",
+    "Después no supo quién hablaba."
+   ],
+   "titulo": "RAYA Y COMILLAS",
+   "sub": "separar las voces"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "La *raya* es más larga que el guion que corta palabras.",
+    "Sirve para dos cosas: abrir lo que dice alguien en un diálogo y encerrar un comentario dentro de una oración."
+   ],
+   "palabra": "Raya",
+   "texto": "Trazo largo que introduce lo que dice un personaje o encierra un inciso",
+   "emoji": "➖"
+  },
+  {
+   "t": "parrafo",
+   "voz": [
+    "Mirá este diálogo. La primera línea abre con raya, pegada a la primera palabra: así sabemos que habla un personaje.",
+    "El comentario del narrador, preguntó Iván, va con su propia raya y empieza en minúscula porque es un verbo de decir.",
+    "Cuando otra persona contesta, va en una línea nueva con su raya.",
+    "Y si el comentario no es un verbo de decir, como cerró la puerta, va con mayúscula y aparte del parlamento."
+   ],
+   "titulo": "EL DIÁLOGO CON RAYA",
+   "lineas": [
+    "—¿Trajiste el mapa? —preguntó Iván—. Lo necesitamos.",
+    "—Está en la mochila.",
+    "—Perfecto. —Cerró la puerta y salió."
+   ],
+   "marcas": [
+    {
+     "linea": 0,
+     "pos": "inicio",
+     "txt": "abre el parlamento"
+    },
+    {
+     "linea": 0,
+     "pos": "fin",
+     "txt": "«preguntó» en minúscula"
+    },
+    {
+     "linea": 2,
+     "pos": "fin",
+     "txt": "acción: mayúscula"
+    }
+   ]
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "Ahora las comillas. Tienen varios trabajos distintos.",
+    "El primero: copiar palabras textuales de alguien.",
+    "El segundo: nombrar una parte de una obra mayor, como un cuento dentro de un libro.",
+    "El tercero: avisar que una palabra va con ironía o con un sentido especial.",
+    "El cuarto: señalar que se habla de la palabra misma, no de la cosa."
+   ],
+   "titulo": "PARA QUÉ SIRVEN LAS COMILLAS",
+   "columnas": [
+    "Uso",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "Cita textual",
+     "El cartel decía «No pasar»."
+    ],
+    [
+     "Parte de una obra",
+     "Leímos el capítulo «La huida»."
+    ],
+    [
+     "Ironía",
+     "Qué «puntual» llegaste."
+    ],
+    [
+     "La palabra misma",
+     "«Rayo» tiene dos sílabas."
+    ]
+   ]
+  },
+  {
+   "t": "flujo",
+   "voz": [
+    "¿Y si dentro de una cita hay otra cita? Hay un orden.",
+    "Primero se usan las comillas angulares, con forma de flechitas.",
+    "Dentro de ellas van las comillas inglesas, las de arriba.",
+    "Y en un tercer nivel, las comillas simples."
+   ],
+   "titulo": "COMILLAS DENTRO DE COMILLAS",
+   "items": [
+    "Citar una frase que trae otra",
+    "Afuera: « »",
+    "Adentro: “ ”",
+    "Más adentro: ‘ ’"
+   ]
+  },
+  {
+   "t": "quiz4",
+   "voz": [
+    "Desafío rápido con colores.",
+    "¿En cuál de estas oraciones las comillas indican que se dice lo contrario de lo que se piensa?",
+    "La de la siesta: el trabajo entre comillas sugiere que en realidad no trabajó nada."
+   ],
+   "pregunta": "¿Dónde hay ironía?",
+   "opciones": [
+    "Su «trabajo» fue dormir la siesta.",
+    "Cantó «Arroz con leche».",
+    "Dijo «ya voy».",
+    "«Pan» es un monosílabo."
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "dialogo",
+   "voz": [
+    "Dos chicos conversan, y cada turno se escribe con su raya. Nora cuenta que leyó el poema.",
+    "Fede pregunta cuál.",
+    "Nora nombra el título, y ese título va entre comillas porque es parte de un libro."
+   ],
+   "personas": [
+    {
+     "nombre": "Nora",
+     "emoji": "👩"
+    },
+    {
+     "nombre": "Fede",
+     "emoji": "👦"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": 0,
+     "txt": "—Ya leí el poema."
+    },
+    {
+     "quien": 1,
+     "txt": "—¿Cuál de todos?"
+    },
+    {
+     "quien": 0,
+     "txt": "—«El puerto», el último."
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores de diálogo.",
+    "Usar el guion corto en lugar de la raya.",
+    "Separar la raya de la palabra que la sigue: van juntas.",
+    "Y escribir dijo con mayúscula después de un parlamento: los verbos de decir van en minúscula."
+   ],
+   "items": [
+    {
+     "mal": "Usar el guion corto en los diálogos",
+     "bien": "Va la raya (—)"
+    },
+    {
+     "mal": "Dejar espacio después de la raya",
+     "bien": "La raya va pegada a la palabra"
+    },
+    {
+     "mal": "«—Dijo Ana—» con mayúscula",
+     "bien": "«—dijo Ana—» en minúscula"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Última pregunta.",
+    "¿Cuál está bien escrita?",
+    "La primera: raya antes del comentario y el verbo en minúscula."
+   ],
+   "pregunta": "En un diálogo, ¿cómo se escribe el comentario del narrador con un verbo de decir?",
+   "opciones": [
+    "—Vamos —dijo Leo.",
+    "—Vamos —Dijo Leo.",
+    "—Vamos, «dijo Leo»."
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos.",
+    "La *raya* abre cada parlamento y va pegada a la primera palabra.",
+    "También encierra incisos y comentarios del narrador.",
+    "Las *comillas* copian palabras, nombran partes de obras o marcan ironía.",
+    "Si hay una cita dentro de otra, se alternan los tipos de comillas.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "RAYA",
+     "abre lo que dice un personaje"
+    ],
+    [
+     "INCISO",
+     "dos rayas encierran un comentario"
+    ],
+    [
+     "COMILLAS",
+     "citan, titulan partes, marcan ironía"
+    ],
+    [
+     "ORDEN",
+     "« » “ ” ‘ ’"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

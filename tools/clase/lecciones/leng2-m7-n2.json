@@ -1,0 +1,215 @@
+{
+ "slug": "leng2-m7-n2",
+ "step_id": "8a391497-071c-4f32-b5d8-864d08b3c600",
+ "materia": "Lengua y Literatura II",
+ "titulo": "Punto y punto y coma: ordenar ideas largas",
+ "sub": "Lengua y Literatura II · Misión 7 · Nivel 2",
+ "escenas": [
+  {
+   "t": "noticia",
+   "voz": [
+    "Último momento en la redacción de la revista escolar.",
+    "Un párrafo de ocho líneas tiene una sola puntuación: el punto del final. Nadie logra entenderlo.",
+    "Hoy vas a aprender a partirlo y a ordenarlo con *punto* y *punto y coma*."
+   ],
+   "cinta": "ÚLTIMO MOMENTO",
+   "titular": "Párrafo de 8 líneas sin un solo punto",
+   "bajada": "Los lectores piden auxilio",
+   "emoji": "📰",
+   "titulo": "PUNTO Y PUNTO Y COMA",
+   "sub": "jerarquizar ideas"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "La puntuación funciona por niveles. No todos los signos separan con la misma fuerza.",
+    "Elegir bien es decidir qué tan unidas están dos ideas: la *jerarquía* le muestra al lector cómo se agrupan."
+   ],
+   "palabra": "Jerarquía de signos",
+   "texto": "Cada signo marca una separación de distinta fuerza dentro del texto",
+   "emoji": "🪜"
+  },
+  {
+   "t": "escala",
+   "voz": [
+    "El nivel más chico es la *coma*: separa elementos que viven dentro de una misma parte de la oración.",
+    "En el medio está el *punto y coma*: separa bloques que ya tienen comas adentro o ideas completas muy ligadas.",
+    "El nivel mayor es el *punto*: cierra la oración y deja lista la idea para pasar a la siguiente."
+   ],
+   "titulo": "DE MENOR A MAYOR PAUSA",
+   "items": [
+    {
+     "txt": "Coma",
+     "emoji": "🔹",
+     "valor": 1
+    },
+    {
+     "txt": "Punto y coma",
+     "emoji": "🔷",
+     "valor": 2
+    },
+    {
+     "txt": "Punto",
+     "emoji": "🛑",
+     "valor": 3
+    }
+   ]
+  },
+  {
+   "t": "pasos",
+   "voz": [
+    "Ejemplo resuelto. Tenemos esta frase: para la feria llevamos mesas, sillas, para decorar, telas, globos.",
+    "Paso uno: encontrá los grupos. Hay dos: lo que sirve para sentarse y lo que sirve para decorar.",
+    "Paso dos: dentro de cada grupo, los elementos se separan con comas.",
+    "Paso tres: entre un grupo y el otro va punto y coma, para que no se mezclen.",
+    "Resultado: para sentarnos, mesas, sillas; para decorar, telas, globos."
+   ],
+   "titulo": "ORDENAR UNA SERIE CON GRUPOS",
+   "items": [
+    "Encontrar los grupos",
+    "Comas dentro de cada grupo",
+    "Punto y coma entre grupos",
+    "«Para sentarnos, mesas, sillas; para decorar, telas, globos.»"
+   ]
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "El punto convive con otros signos, y acá hay cuatro casos para mirar con atención.",
+    "Con comillas: el punto va *después* de la comilla que cierra.",
+    "Con paréntesis pasa lo mismo: primero se cierra el paréntesis y después va el punto.",
+    "Después de un signo de pregunta o de exclamación no se agrega punto.",
+    "Y los títulos de un texto o de un capítulo se escriben sin punto final."
+   ],
+   "titulo": "EL PUNTO Y SUS VECINOS",
+   "celdas": [
+    {
+     "cab": "COMILLAS",
+     "txt": "Dijo «ya está»."
+    },
+    {
+     "cab": "PARÉNTESIS",
+     "txt": "Volvió tarde (muy tarde)."
+    },
+    {
+     "cab": "PREGUNTA",
+     "txt": "¿Venís? (sin punto)"
+    },
+    {
+     "cab": "TÍTULOS",
+     "txt": "El viaje (sin punto)"
+    }
+   ]
+  },
+  {
+   "t": "completa",
+   "voz": [
+    "Probemos con un conector largo: el equipo entrenó toda la semana, sin embargo perdió el partido.",
+    "¿Qué signo conviene antes de sin embargo cuando las dos partes son largas? Pensá.",
+    "El punto y coma: marca el corte entre las dos ideas sin separarlas del todo."
+   ],
+   "antes": "El equipo entrenó toda la semana, de lunes a viernes",
+   "despues": "sin embargo, perdió.",
+   "opciones": [
+    ";",
+    ",",
+    "."
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "jefe",
+   "voz": [
+    "Aparece el jefe final: el párrafo interminable. Para vencerlo hay que responder dos preguntas.",
+    "Primera: ¿qué signo separa dos grupos que ya tienen comas adentro? El punto y coma.",
+    "Segunda: ¿dónde va el punto si la oración termina entre comillas? Después de cerrar las comillas.",
+    "¡Jefe derrotado! El párrafo ya se puede leer."
+   ],
+   "jefe": {
+    "nombre": "Párrafo sin fin",
+    "emoji": "👾"
+   },
+   "preguntas": [
+    {
+     "p": "¿Qué separa grupos con comas adentro?",
+     "r": "El punto y coma"
+    },
+    {
+     "p": "Con comillas, ¿dónde va el punto?",
+     "r": "Después de cerrarlas"
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores muy comunes.",
+    "Meter el punto antes de la comilla de cierre: en castellano va afuera.",
+    "Agregar un punto después de un signo de pregunta: sobra.",
+    "Y separar todo con comas cuando hay grupos: el lector no sabe dónde termina cada uno."
+   ],
+   "items": [
+    {
+     "mal": "Poner punto dentro de las comillas",
+     "bien": "El punto va después"
+    },
+    {
+     "mal": "Escribir «¿Vamos?.»",
+     "bien": "El signo de pregunta ya cierra"
+    },
+    {
+     "mal": "Usar solo comas en series con grupos",
+     "bien": "Punto y coma entre grupos"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Cuál de las tres ordena bien quién ganó cada medalla?",
+    "La primera: la coma une a cada persona con su medalla y el punto y coma separa las parejas."
+   ],
+   "pregunta": "¿Qué oración ordena bien los dos grupos?",
+   "opciones": [
+    "Ganaron: Ana, oro; Luis, plata.",
+    "Ganaron: Ana, oro, Luis, plata.",
+    "Ganaron: Ana; oro, Luis; plata."
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Cerramos con lo importante.",
+    "La *coma* ordena dentro de cada grupo.",
+    "El *punto y coma* separa grupos y frena antes de un conector en oraciones largas.",
+    "El *punto* cierra la idea completa.",
+    "Con comillas o paréntesis, el punto queda afuera.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "COMA",
+     "dentro del grupo"
+    ],
+    [
+     "PUNTO Y COMA",
+     "entre grupos o antes de un conector en oraciones largas"
+    ],
+    [
+     "PUNTO",
+     "cierra la idea"
+    ],
+    [
+     "COMILLAS Y PARÉNTESIS",
+     "el punto va después"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}
