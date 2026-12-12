@@ -1,0 +1,242 @@
+{
+ "slug": "leng2-m10-n3",
+ "step_id": "361b73ac-9855-4e7f-a486-212373025f67",
+ "materia": "Lengua y Literatura II",
+ "titulo": "Entrevistar a un testigo",
+ "sub": "Lengua y Literatura II · Misión 10 · Nivel 3",
+ "escenas": [
+  {
+   "t": "noticia",
+   "voz": [
+    "Último momento: un carpincho paseó por la avenida.",
+    "El problema es que vos no estabas ahí.",
+    "Para contarlo necesitás a alguien que sí estuvo: un *testigo*. Hoy vas a aprender a preguntarle."
+   ],
+   "cinta": "ÚLTIMO MOMENTO",
+   "titular": "Un carpincho paseó por la avenida",
+   "bajada": "Nadie de la redacción lo vio",
+   "emoji": "🐾",
+   "titulo": "EL TESTIMONIO",
+   "sub": "reconstruir lo que no viste"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Un *testigo* presenció el hecho.",
+    "Su relato vale por lo que vio y oyó, y hay que separarlo de lo que supone o de lo que le contaron."
+   ],
+   "palabra": "Testigo",
+   "texto": "Persona que presenció un hecho y puede contar lo que percibió",
+   "emoji": "👁️"
+  },
+  {
+   "t": "dialogo",
+   "voz": [
+    "Mirá el comienzo de esta entrevista. La cronista pregunta dónde estaba.",
+    "El testigo ubica su lugar: la parada.",
+    "Ella pide que cuente qué vio primero.",
+    "Y él responde con algo concreto, que se puede imaginar."
+   ],
+   "personas": [
+    {
+     "nombre": "Cronista",
+     "emoji": "🎤"
+    },
+    {
+     "nombre": "Testigo",
+     "emoji": "🧓"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": 0,
+     "txt": "¿Dónde estaba usted?"
+    },
+    {
+     "quien": 1,
+     "txt": "En la parada de la esquina."
+    },
+    {
+     "quien": 0,
+     "txt": "¿Qué vio primero?"
+    },
+    {
+     "quien": 1,
+     "txt": "Frenaron tres autos juntos."
+    }
+   ]
+  },
+  {
+   "t": "escala",
+   "voz": [
+    "No todo lo que dice un testigo pesa lo mismo. Lo que le contaron es lo más débil: habrá que confirmarlo.",
+    "Lo que supone es una interpretación.",
+    "Lo que vio y oyó directamente es lo más firme."
+   ],
+   "titulo": "¿CUÁNTO PESA?",
+   "items": [
+    {
+     "txt": "Me contaron",
+     "emoji": "🗣️",
+     "valor": 1
+    },
+    {
+     "txt": "Me parece",
+     "emoji": "🤔",
+     "valor": 2
+    },
+    {
+     "txt": "Lo vi",
+     "emoji": "👁️",
+     "valor": 3
+    }
+   ]
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "Las buenas preguntas reconstruyen la escena desde cuatro lados.",
+    "Ubicar: dónde estaba parado.",
+    "Ordenar: qué pasó antes y qué después.",
+    "Percibir: qué se escuchaba, qué se veía.",
+    "Y comprobar: quién más lo vio."
+   ],
+   "titulo": "CUATRO LLAVES",
+   "celdas": [
+    {
+     "cab": "UBICAR",
+     "txt": "¿Dónde estaba?"
+    },
+    {
+     "cab": "ORDENAR",
+     "txt": "¿Y después?"
+    },
+    {
+     "cab": "PERCIBIR",
+     "txt": "¿Qué se oía?"
+    },
+    {
+     "cab": "COMPROBAR",
+     "txt": "¿Quién más lo vio?"
+    }
+   ]
+  },
+  {
+   "t": "versus",
+   "voz": [
+    "Dos preguntas, cara a cara.",
+    "A la izquierda: ¿se asustó mucho, no? Ya trae la respuesta adentro.",
+    "A la derecha: ¿qué hizo la gente? Deja que el testigo cuente.",
+    "Gana la segunda, porque no empuja."
+   ],
+   "titulo": "¿CUÁL PREGUNTA MEJOR?",
+   "a": {
+    "txt": "«¿Se asustó, no?»",
+    "emoji": "👉",
+    "datos": [
+     "empuja la respuesta"
+    ]
+   },
+   "b": {
+    "txt": "«¿Qué hizo la gente?»",
+    "emoji": "🔓",
+    "datos": [
+     "deja contar"
+    ]
+   },
+   "gana": "b",
+   "veredicto": "Preguntar sin sugerir"
+  },
+  {
+   "t": "escape",
+   "voz": [
+    "Escape de la redacción: dos candados.",
+    "Primer candado: cómo se anota una frase exacta del testigo. Entre comillas.",
+    "Segundo candado: qué se hace con un dato que le contaron. Se confirma con otra persona.",
+    "¡Puerta abierta! Ya tenés material confiable."
+   ],
+   "titulo": "ESCAPE DE LA REDACCIÓN",
+   "candados": [
+    {
+     "p": "¿Cómo anoto sus palabras exactas?",
+     "r": "Entre comillas"
+    },
+    {
+     "p": "¿Y un «me contaron»?",
+     "r": "Lo confirmo"
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores al entrevistar.",
+    "Hacer preguntas que se contestan con sí o no: te quedás sin relato.",
+    "Meter tu opinión en la pregunta.",
+    "Y anotar todo junto, sin distinguir lo que vio de lo que se imaginó."
+   ],
+   "items": [
+    {
+     "mal": "Preguntar solo por sí o no",
+     "bien": "Pedí que describa"
+    },
+    {
+     "mal": "Sugerir la respuesta",
+     "bien": "Preguntar sin opinar"
+    },
+    {
+     "mal": "Mezclar lo visto con lo supuesto",
+     "bien": "Anotarlos por separado"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Última pregunta.",
+    "¿Cuál de estas respuestas es la más firme?",
+    "La primera: cuenta algo que el testigo vio con sus ojos."
+   ],
+   "pregunta": "¿Qué respuesta es un dato firme?",
+   "opciones": [
+    "«Vi que cruzó despacio.»",
+    "«Dicen que era enorme.»",
+    "«Para mí estaba perdido.»"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos.",
+    "El *testigo* aporta lo que percibió.",
+    "Las preguntas abiertas lo dejan contar.",
+    "Separá lo que vio de lo que supone o le contaron.",
+    "Y sus palabras exactas van entre comillas.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "TESTIGO",
+     "presenció el hecho"
+    ],
+    [
+     "PREGUNTAS",
+     "abiertas y sin empujar"
+    ],
+    [
+     "SEPARAR",
+     "visto, supuesto, contado"
+    ],
+    [
+     "CITAR",
+     "palabras exactas entre comillas"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

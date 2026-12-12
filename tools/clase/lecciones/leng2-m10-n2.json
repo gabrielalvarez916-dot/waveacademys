@@ -1,0 +1,251 @@
+{
+ "slug": "leng2-m10-n2",
+ "step_id": "7ca2dfae-76cd-496d-8f4d-625c227af960",
+ "materia": "Lengua y Literatura II",
+ "titulo": "Leer una crónica como un detective",
+ "sub": "Lengua y Literatura II · Misión 10 · Nivel 2",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Dani pregunta por la crónica del apagón.",
+    "Le responden que fue terrible.",
+    "Pero Dani quiere saber si eso ocurrió o si es una opinión.",
+    "Leer bien una crónica es *separar* lo que pasó de cómo lo sintió quien escribe."
+   ],
+   "contacto": {
+    "nombre": "Dani",
+    "emoji": "👦"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "¿Leíste lo del apagón?"
+    },
+    {
+     "yo": true,
+     "txt": "Sí, dice que fue terrible 😱"
+    },
+    {
+     "yo": false,
+     "txt": "¿Eso pasó o lo opina quien escribe?"
+    }
+   ],
+   "titulo": "LEO UNA CRÓNICA",
+   "sub": "hechos, opiniones y pistas"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Una crónica se disfruta y también se *investiga*.",
+    "Conviene preguntarse quién cuenta, qué pasó, cuándo y qué opina sobre lo que cuenta."
+   ],
+   "palabra": "Lectura atenta",
+   "texto": "Leer buscando quién cuenta, qué pasó, en qué orden y con qué mirada",
+   "emoji": "🔎"
+  },
+  {
+   "t": "documental",
+   "voz": [
+    "Escuchá el comienzo de esta crónica. A las ocho, el barrio entero quedó a oscuras.",
+    "En las veredas, las linternas de los celulares parecían luciérnagas.",
+    "Don Raúl sacó una silla y se puso a contar historias.",
+    "Fue, sin duda, la mejor noche del verano."
+   ],
+   "emojis": [
+    "🌃",
+    "🔦",
+    "🪑"
+   ],
+   "lugar": "El apagón",
+   "rotulos": [
+    {
+     "txt": "A las ocho, todo a oscuras."
+    },
+    {
+     "txt": "Linternas como luciérnagas."
+    },
+    {
+     "txt": "Don Raúl sacó una silla."
+    },
+    {
+     "txt": "La mejor noche del verano."
+    }
+   ]
+  },
+  {
+   "t": "parrafo",
+   "voz": [
+    "Volvamos al texto y marquemos pistas.",
+    "La hora sitúa el comienzo: es una marca de tiempo.",
+    "La comparación con luciérnagas hace ver la escena.",
+    "Y la frase final no es un hecho: es la opinión de quien cuenta."
+   ],
+   "titulo": "PISTAS EN EL TEXTO",
+   "lineas": [
+    "A las ocho quedó a oscuras.",
+    "Linternas como luciérnagas.",
+    "Fue la mejor noche."
+   ],
+   "marcas": [
+    {
+     "linea": 0,
+     "pos": "inicio",
+     "txt": "tiempo"
+    },
+    {
+     "linea": 1,
+     "pos": "fin",
+     "txt": "comparación"
+    },
+    {
+     "linea": 2,
+     "pos": "fin",
+     "txt": "opinión"
+    }
+   ]
+  },
+  {
+   "t": "pasos",
+   "voz": [
+    "Para leer a fondo conviene un método de cuatro pasos. Vamos con el apagón.",
+    "Paso uno, el hecho: el barrio se quedó sin luz.",
+    "Paso dos, el orden: primero la oscuridad, después las linternas y al final las historias.",
+    "Paso tres, los detalles: la silla en la vereda.",
+    "Paso cuatro, la mirada: para quien cuenta, fue una gran noche."
+   ],
+   "titulo": "CUATRO PASOS",
+   "items": [
+    "El hecho",
+    "El orden",
+    "Los detalles",
+    "La mirada"
+   ]
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "Juntemos las pistas en un cuadro.",
+    "Qué pasó: se cortó la luz en el barrio.",
+    "Cuándo: empezó a las ocho.",
+    "Cómo se ve: linternas como luciérnagas.",
+    "Qué opina quien narra: que fue la mejor noche del verano."
+   ],
+   "titulo": "MAPA DE LECTURA",
+   "celdas": [
+    {
+     "cab": "QUÉ",
+     "txt": "apagón"
+    },
+    {
+     "cab": "CUÁNDO",
+     "txt": "a las ocho"
+    },
+    {
+     "cab": "CÓMO SE VE",
+     "txt": "linternas"
+    },
+    {
+     "cab": "OPINIÓN",
+     "txt": "«la mejor noche»"
+    }
+   ]
+  },
+  {
+   "t": "contrarreloj",
+   "voz": [
+    "Contrarreloj: ¿hecho u opinión?",
+    "El barrio quedó sin luz. Eso se puede comprobar.",
+    "Fue la noche más linda. Es una apreciación.",
+    "Don Raúl sacó una silla. Otra vez, un hecho."
+   ],
+   "titulo": "¿HECHO U OPINIÓN?",
+   "segundos": 5,
+   "items": [
+    {
+     "p": "«El barrio quedó sin luz.»",
+     "r": "hecho"
+    },
+    {
+     "p": "«Fue la noche más linda.»",
+     "r": "opinión"
+    },
+    {
+     "p": "«Raúl sacó una silla.»",
+     "r": "hecho"
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores de lectura.",
+    "Creer que todo lo escrito es un dato.",
+    "Quedarse con el título y suponer el resto.",
+    "Y saltear las comparaciones, que dicen mucho sobre cómo vivió el hecho quien escribe."
+   ],
+   "items": [
+    {
+     "mal": "Tomar una opinión como dato",
+     "bien": "Preguntá si se puede comprobar"
+    },
+    {
+     "mal": "Leer solo el título",
+     "bien": "El sentido está en el recorrido"
+    },
+    {
+     "mal": "Pasar por alto las comparaciones",
+     "bien": "Muestran la mirada"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Cuál de las tres muestra la opinión de quien narra?",
+    "La primera: desastre encantador es una valoración, no un dato."
+   ],
+   "pregunta": "¿Qué frase es una opinión de quien narra?",
+   "opciones": [
+    "El festival resultó un desastre encantador.",
+    "El festival empezó a las seis.",
+    "Tocaron tres bandas."
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos.",
+    "Un *hecho* se puede comprobar.",
+    "Una *opinión* valora.",
+    "Las marcas de tiempo ordenan el recorrido.",
+    "Y los detalles muestran la mirada de quien cuenta.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "HECHO",
+     "se puede comprobar"
+    ],
+    [
+     "OPINIÓN",
+     "valora o siente"
+    ],
+    [
+     "TIEMPO",
+     "marcas que ordenan"
+    ],
+    [
+     "MIRADA",
+     "en detalles y comparaciones"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

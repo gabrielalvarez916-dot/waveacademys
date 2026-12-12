@@ -1,0 +1,1853 @@
+{
+ "subject_id": "a29bde14-2609-4d6f-b3c6-2562ea53f6bc",
+ "tema": 10,
+ "practica": "Actividades generales",
+ "examen_titulo": "Nivel jefe: la crónica",
+ "niveles": {
+  "1": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Noticia y crónica",
+      "ejemplo": {
+       "motor": "formato",
+       "p": {
+        "items": [
+         {
+          "tipo": "el mismo hecho contado de dos maneras",
+          "partes": [
+           [
+            "Noticia",
+            "El club inauguró ayer su huerta comunitaria.",
+            "",
+            "Va directo al dato principal."
+           ],
+           [
+            "Crónica: comienzo",
+            "Todavía había tierra en las uñas cuando sonó el primer aplauso.",
+            "",
+            "Arranca con una escena."
+           ],
+           [
+            "Crónica: desarrollo",
+            "Primero llegaron los chicos; después, las regaderas.",
+            "",
+            "Sigue el orden del tiempo."
+           ],
+           [
+            "Crónica: cierre",
+            "Nadie quería irse sin regar una vez más.",
+            "",
+            "Deja una impresión."
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿A qué género se parece más cada frase?",
+        "items": [
+         [
+          "La escuela suspendió las clases por un corte de luz.",
+          0
+         ],
+         [
+          "El pasillo se llenó de susurros y linternas.",
+          1
+         ],
+         [
+          "El torneo reunió a doce equipos.",
+          0
+         ],
+         [
+          "Cuando cayó la primera pelota, contuvimos el aire.",
+          1
+         ],
+         [
+          "La muestra abrirá de lunes a viernes.",
+          0
+         ],
+         [
+          "Entre cuadro y cuadro, olía a pintura fresca.",
+          1
+         ]
+        ],
+        "cajas": [
+         "Noticia",
+         "Crónica"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Crónica",
+        "texto": "La crónica es un relato de hechos reales que sigue el orden del tiempo y deja ver la mirada de quien los cuenta."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Comparte con la noticia el compromiso con lo que ocurrió de verdad. Se diferencia en la forma: la noticia adelanta lo más importante y mantiene distancia, mientras la crónica reconstruye el recorrido con escenas, detalles e impresiones que acercan al lector."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Hechos reales.",
+         "Orden temporal.",
+         "Mirada personal."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Detalles que hacen ver",
+      "ejemplo": {
+       "motor": "clases",
+       "p": {
+        "items": [
+         {
+          "nombre": "La vista",
+          "texto": "El mantel {{a cuadros rojos|detalle que se ve}} flameaba en la mesa."
+         },
+         {
+          "nombre": "El oído",
+          "texto": "Desde el fondo llegaba {{el golpeteo de los tambores|detalle que se oye}}."
+         },
+         {
+          "nombre": "El olfato",
+          "texto": "La cocina olía {{a pan recién horneado|detalle que se huele}}."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "marcar_x",
+       "p": {
+        "consigna": "Tocá las frases que muestran con los sentidos en lugar de calificar.",
+        "items": [
+         {
+          "texto": "[[Las zapatillas rechinaban sobre el piso.|1]] [[El partido fue muy bueno.|0]] [[El aire olía a lluvia.|1]] [[La gente estaba bien.|0]]"
+         },
+         {
+          "texto": "[[Las banderines verdes chocaban entre sí.|1]] [[Todo resultó lindo.|0]] [[Un nene gritaba desde los hombros de su papá.|1]] [[Fue interesante.|0]]"
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Detalle sensorial",
+        "texto": "Es un dato concreto que se percibe con la vista, el oído, el olfato, el tacto o el gusto y ayuda a imaginar."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Decir que algo fue lindo entrega una conclusión sin pruebas. En cambio, contar qué se veía o sonaba permite que el lector llegue solo a esa sensación. No hace falta llenar el texto: uno o dos detalles bien elegidos alcanzan para cada momento."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Mostrar antes que calificar.",
+         "Usar más de un sentido.",
+         "Elegir pocos y precisos."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "El esqueleto temporal",
+      "ejemplo": {
+       "motor": "oracion",
+       "p": {
+        "items": [
+         {
+          "partes": [
+           [
+            "Antes de que abrieran,",
+            "momento inicial"
+           ],
+           [
+            "ya había cola.",
+            "hecho"
+           ]
+          ],
+          "cierre": "Las marcas ubican al lector."
+         },
+         {
+          "partes": [
+           [
+            "Al rato,",
+            "momento intermedio"
+           ],
+           [
+            "se largó a llover;",
+            "hecho"
+           ],
+           [
+            "al final,",
+            "momento de cierre"
+           ],
+           [
+            "salió el sol.",
+            "hecho"
+           ]
+          ],
+          "cierre": "Cada marca hace avanzar el relato."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "armar_x",
+       "p": {
+        "consigna": "Armá cada oración de la crónica con la marca de tiempo adelante.",
+        "items": [
+         {
+          "cons": "El comienzo.",
+          "piezas": [
+           "Muy temprano,",
+           "los feriantes",
+           "armaron",
+           "sus mesas."
+          ]
+         },
+         {
+          "cons": "El medio.",
+          "piezas": [
+           "Cerca del mediodía,",
+           "llegó",
+           "la banda",
+           "del barrio."
+          ]
+         },
+         {
+          "cons": "El cierre.",
+          "piezas": [
+           "Cuando oscureció,",
+           "quedaron",
+           "solo",
+           "los barrenderos."
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Marcadores temporales",
+        "texto": "Son palabras o expresiones que indican cuándo ocurre cada cosa y permiten seguir el orden en que avanzan los hechos."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Sin ellos, los sucesos parecen amontonados. «Primero», «mientras tanto», «un rato después» o «al anochecer» funcionan como carteles en un camino. Conviene variarlos para que el texto no repita «después» en cada oración y el ritmo se sienta."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "antes, mientras, después.",
+         "al rato, al final, al anochecer.",
+         "Variar las marcas."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Crónica",
+      "definicion": "Relato de hechos reales ordenados en el tiempo desde la mirada de quien narra.",
+      "ejemplo": "la inauguración de una huerta"
+     },
+     {
+      "concepto": "Diferencia con noticia",
+      "definicion": "La noticia adelanta lo principal y la crónica reconstruye el recorrido con escenas.",
+      "ejemplo": "dato primero o escena primero"
+     },
+     {
+      "concepto": "Detalle sensorial",
+      "definicion": "Dato que se percibe con los sentidos y permite imaginar el momento.",
+      "ejemplo": "olía a pan"
+     },
+     {
+      "concepto": "Marcadores",
+      "definicion": "Expresiones que ubican cada hecho en el tiempo y ordenan el relato.",
+      "ejemplo": "al rato, al final"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿En qué se parecen y en qué se diferencian una noticia y una crónica?",
+    "¿Por qué un cronista no puede inventar un hecho aunque el texto quede más entretenido?",
+    "Frase: «El sábado hubo una maratón solidaria y participaron muchas personas».\n\nUn compañero quiere usarla para abrir su crónica. ¿Qué le falta para serlo? Deducí qué detalles tendría que averiguar.",
+    "Escribí una noticia de tres oraciones sobre un hecho real de tu semana y después un comienzo de crónica sobre el mismo hecho."
+   ],
+   "carpeta_nivel": [
+    "analizar",
+    "analizar",
+    "analizar",
+    "aplicar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "inferir",
+    "escritura"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Las dos cuentan hechos reales; la noticia adelanta lo principal y la crónica reconstruye con escenas y mirada.",
+     "Porque el lector confía en que todo ocurrió; inventar la convierte en ficción.",
+     "Faltan escena, detalles de los sentidos, marcas de tiempo y mirada. Habría que averiguar qué se veía y oía, cómo empezó y qué pasó después.",
+     "Ejemplo posible: noticia con el dato adelante y crónica que empiece por un sonido. Revisá: ¿son hechos reales? ¿La crónica muestra una escena? ¿Se nota la diferencia?"
+    ]
+   }
+  },
+  "2": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Hecho u opinión",
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "Fragmento",
+        "items": [
+         {
+          "nombre": "El concurso de barriletes",
+          "texto": "{{Se presentaron quince barriletes|hecho: se puede contar}}. {{El azul era una maravilla|opinión: valora}}.",
+          "cierre": "Una se comprueba; la otra se comparte o se discute."
+         },
+         {
+          "nombre": "La función",
+          "texto": "{{La obra duró cuarenta minutos|hecho}}. {{Se pasaron volando|opinión o sensación}}.",
+          "cierre": "El reloj no vive igual que el público."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí cuál es la opinión de quien narra.",
+        "items": [
+         {
+          "cons": "Sobre una kermés.",
+          "ops": [
+           "Los juegos daban una alegría contagiosa",
+           "Hubo siete juegos",
+           "La entrada costaba un alimento"
+          ],
+          "ayuda": "Buscá la que valora."
+         },
+         {
+          "cons": "Sobre una corrida.",
+          "ops": [
+           "El último tramo fue heroico",
+           "Corrieron ochenta personas",
+           "La largada fue en la plaza"
+          ],
+          "ayuda": "¿Se puede medir «heroico»?"
+         },
+         {
+          "cons": "Sobre un recital escolar.",
+          "ops": [
+           "La voz de Lara erizaba la piel",
+           "Lara cantó dos temas",
+           "El recital fue en el patio"
+          ],
+          "ayuda": "Es una impresión."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Hecho y opinión",
+        "texto": "Un hecho es algo que ocurrió y puede comprobarse; una opinión es la valoración que alguien hace sobre eso que ocurrió."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En la crónica conviven sin problema, siempre que se puedan distinguir. Los números, nombres, lugares y acciones suelen ser hechos. Los adjetivos que califican, las comparaciones y las frases como «sin duda» suelen mostrar lo que piensa quien escribe."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Hecho: se comprueba.",
+         "Opinión: se valora.",
+         "Conviven, pero se distinguen."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Quién mira y desde dónde",
+      "ejemplo": {
+       "motor": "formato",
+       "p": {
+        "items": [
+         {
+          "tipo": "dos cronistas en el mismo torneo",
+          "partes": [
+           [
+            "Adentro",
+            "Desde el banco, me temblaban las rodillas.",
+            "",
+            "Narra en primera persona: participó."
+           ],
+           [
+            "Afuera",
+            "Desde la tribuna, el arquero parecía diminuto.",
+            "",
+            "Observó sin jugar."
+           ],
+           [
+            "Reconstruye",
+            "Según los jugadores, el vestuario estaba en silencio.",
+            "",
+            "No estuvo: usa testimonios."
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "etiquetar_x",
+       "p": {
+        "consigna": "Etiquetá desde dónde cuenta cada cronista.",
+        "items": [
+         {
+          "texto": "[[Cuando me tocó patear, no sentía las piernas|participó]]. [[Desde la vereda vimos pasar la carroza|observó]]."
+         },
+         {
+          "texto": "[[Los vecinos recuerdan que el agua llegó a la puerta|reconstruyó]]. [[Yo cargaba las bolsas con los demás|participó]]."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Punto de vista",
+        "texto": "Es el lugar desde el que cuenta quien escribe: como protagonista, como observador presente o como alguien que reconstruye después."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Ese lugar decide qué se puede saber. Quien participó conoce sus sensaciones, pero no lo que pasó en la otra punta. Quien reconstruye depende de lo que le contaron y conviene que lo aclare. Reconocerlo ayuda a leer con criterio."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Participó: «yo», «nosotros».",
+         "Observó: estuvo y miró.",
+         "Reconstruyó: cita a otros."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Las partes de una crónica",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Cómo está armada",
+          "cols": [
+           "Parte",
+           "Qué hace"
+          ],
+          "filas": [
+           [
+            "título",
+            "despierta curiosidad"
+           ],
+           [
+            "comienzo",
+            "mete en una escena"
+           ],
+           [
+            "desarrollo",
+            "avanza en el tiempo"
+           ],
+           [
+            "cierre",
+            "deja una impresión"
+           ]
+          ],
+          "cierre": "Cada parte tiene un trabajo."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada fragmento con la parte a la que pertenece.",
+        "items": [
+         {
+          "pares": [
+           [
+            "«La tarde en que volaron las sillas»",
+            "título"
+           ],
+           [
+            "«El primer trueno nos agarró con el mate en la mano»",
+            "comienzo"
+           ],
+           [
+            "«Media hora más tarde, el toldo no aguantó»",
+            "desarrollo"
+           ],
+           [
+            "«Desde ese día, miro el cielo antes de salir»",
+            "cierre"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "«Cien narices rojas»",
+            "título"
+           ],
+           [
+            "«El telón todavía olía a humedad»",
+            "comienzo"
+           ],
+           [
+            "«Entre número y número, los payasos improvisaban»",
+            "desarrollo"
+           ],
+           [
+            "«Me fui con la cara dolorida de reír»",
+            "cierre"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Estructura de la crónica",
+        "texto": "Suele tener un título atractivo, un comienzo que sitúa, un desarrollo que avanza en el tiempo y un cierre con impresión."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "No es un molde rígido: algunas crónicas empiezan por el final y vuelven atrás. Lo que no puede faltar es que el lector sepa dónde está y qué está pasando. Al leer, identificar las partes permite ver las decisiones de quien escribió."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "El título invita.",
+         "El comienzo sitúa.",
+         "El cierre deja huella."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Hecho",
+      "definicion": "Algo que ocurrió y que puede comprobarse con datos o testigos.",
+      "ejemplo": "Corrieron ochenta personas."
+     },
+     {
+      "concepto": "Opinión",
+      "definicion": "Es la valoración personal de quien escribe sobre aquello que está contando.",
+      "ejemplo": "El tramo fue heroico."
+     },
+     {
+      "concepto": "Punto de vista",
+      "definicion": "Es el lugar desde donde se narra: participando, observando o reconstruyendo después.",
+      "ejemplo": "desde la tribuna"
+     },
+     {
+      "concepto": "Partes",
+      "definicion": "Título, comienzo, desarrollo y cierre cumplen trabajos distintos en el texto.",
+      "ejemplo": "el cierre deja una impresión"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Cómo te das cuenta de si quien narra una crónica participó del hecho? Explicalo.",
+    "¿Qué función cumple el cierre en una crónica?",
+    "Fragmentos desordenados: «Al final, el gato bajó solo» / «La siesta que trepó a un árbol» / «Los bomberos apoyaron la escalera» / «Un maullido despertó a toda la cuadra».\n\nOrganizalos como crónica y justificá qué parte es cada uno.",
+    "Escribí una crónica breve de seis oraciones desde el lugar de alguien que observó un partido, con dos hechos y dos opiniones."
+   ],
+   "carpeta_nivel": [
+    "analizar",
+    "recordar",
+    "analizar",
+    "aplicar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "organizar",
+    "escritura"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Usa primera persona y cuenta sensaciones o acciones propias.",
+     "Dejar una impresión o imagen sobre lo vivido.",
+     "Título: «La siesta que trepó a un árbol»; comienzo: el maullido; desarrollo: la escalera; cierre: el gato bajó solo.",
+     "Ejemplo posible: «Desde la grada vi entrar a los equipos...». Revisá: ¿se nota que observaste? ¿Hay dos hechos y dos opiniones? ¿Tiene cierre?"
+    ]
+   }
+  },
+  "3": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Preguntas que abren",
+      "ejemplo": {
+       "motor": "transformar",
+       "p": {
+        "rotulo": "Pregunta",
+        "items": [
+         {
+          "nombre": "Sobre una inundación",
+          "antes": "¿Tuvo miedo?",
+          "inicio": "Se responde con sí o no.",
+          "pasos": [
+           {
+            "v": "¿{{Qué}} hizo cuando vio el agua?",
+            "txt": "Pide contar acciones."
+           },
+           {
+            "v": "¿Qué hizo {{primero}} cuando vio entrar el agua?",
+            "txt": "Además ordena el relato."
+           }
+          ],
+          "cierre": "La pregunta abierta trae un relato."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "transformar_x",
+       "p": {
+        "consigna": "Convertí cada pregunta cerrada en una abierta.",
+        "items": [
+         {
+          "cons": "Empezá con «Qué».",
+          "texto": "¿Hubo mucho ruido?",
+          "pide": [
+           [
+            "qué"
+           ],
+           [
+            "oyó|escuchó|se oía|se escuchaba"
+           ]
+          ],
+          "modelo": "¿Qué se escuchaba en ese momento?",
+          "ayuda": "Pedí que describa."
+         },
+         {
+          "cons": "Empezá con «Cómo».",
+          "texto": "¿La gente ayudó?",
+          "pide": [
+           [
+            "cómo"
+           ],
+           [
+            "gente|vecinos|personas"
+           ],
+           [
+            "ayud|reaccion|actu"
+           ]
+          ],
+          "modelo": "¿Cómo ayudó la gente?",
+          "ayuda": "Pedí una manera."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Pregunta abierta",
+        "texto": "Es la que no puede contestarse con un sí o un no y por eso invita al testigo a describir y relatar."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Las preguntas cerradas sirven para confirmar un dato puntual, como una hora o un lugar. Para reconstruir una escena hacen falta las que empiezan con qué, cómo, dónde o qué pasó después. Conviene escuchar la respuesta antes de pasar a la siguiente."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Abiertas para relatar.",
+         "Cerradas para confirmar.",
+         "Repreguntar lo que falte."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Visto, supuesto, contado",
+      "ejemplo": {
+       "motor": "clases",
+       "p": {
+        "items": [
+         {
+          "nombre": "Lo que vio",
+          "texto": "{{Vi salir humo del galpón|percibido por el testigo}}."
+         },
+         {
+          "nombre": "Lo que supone",
+          "texto": "{{Para mí fue un cortocircuito|interpretación del testigo}}."
+         },
+         {
+          "nombre": "Lo que le contaron",
+          "texto": "{{Mi primo dice que explotó algo|dato de otra persona}}."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿De dónde sale cada dato?",
+        "items": [
+         [
+          "Escuché dos bocinazos",
+          0
+         ],
+         [
+          "Creo que iba apurado",
+          1
+         ],
+         [
+          "Dice mi vecina que era rojo",
+          2
+         ],
+         [
+          "Vi la rueda pinchada",
+          0
+         ],
+         [
+          "Seguro se quedó dormido",
+          1
+         ],
+         [
+          "Me dijeron que llamaron a la grúa",
+          2
+         ]
+        ],
+        "cajas": [
+         "Lo vio u oyó",
+         "Lo supone",
+         "Se lo contaron"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Confiabilidad del testimonio",
+        "texto": "Un testimonio es más firme cuando cuenta lo que la persona percibió y más débil cuando supone o repite a otros."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "No significa que la persona mienta: cada uno vio desde un lugar y completa huecos sin notarlo. Por eso conviene preguntar cómo lo sabe y buscar a alguien más. En el texto, lo que no se pudo confirmar se presenta como versión."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Preguntar: ¿cómo lo sabe?",
+         "Comparar testimonios.",
+         "Presentar las versiones como tales."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Del testimonio al texto",
+      "ejemplo": {
+       "motor": "citar",
+       "p": {
+        "items": [
+         {
+          "original": "El agua subió tan rápido que apenas pude levantar la heladera sobre dos ladrillos.",
+          "cita": "El agua subió tan rápido",
+          "parafrasis": "La vecina contó que casi no tuvo tiempo de proteger la heladera",
+          "f": {
+           "autor": "Testimonio",
+           "anio": 2024,
+           "titulo": "Entrevista a una vecina",
+           "editorial": "Revista escolar"
+          }
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "armar_x",
+       "p": {
+        "consigna": "Armá la oración que incorpora el testimonio.",
+        "items": [
+         {
+          "cons": "Cita textual después de la atribución.",
+          "piezas": [
+           "Según el kiosquero,",
+           "el ruido",
+           "fue",
+           "«como un trueno seco»."
+          ]
+         },
+         {
+          "cons": "Testimonio contado.",
+          "piezas": [
+           "Una alumna",
+           "recordó",
+           "que todos",
+           "salieron en fila."
+          ]
+         },
+         {
+          "cons": "Cita al comienzo.",
+          "piezas": [
+           "«Nunca vi algo así»,",
+           "repetía",
+           "el portero",
+           "en la puerta."
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Incorporar testimonios",
+        "texto": "Consiste en sumar la voz de un testigo al texto, citando sus palabras exactas o contándolas y diciendo quién habló."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Se citan las frases que tienen fuerza o una forma de decir particular. Los datos y las explicaciones largas se cuentan con palabras propias. En los dos casos el lector tiene que saber de quién es la información y qué relación tiene con el hecho."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Citar lo expresivo.",
+         "Contar lo informativo.",
+         "Siempre decir quién habló."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Pregunta abierta",
+      "definicion": "No admite un sí o un no y le pide al testigo que relate.",
+      "ejemplo": "¿Qué pasó después?"
+     },
+     {
+      "concepto": "Lo percibido",
+      "definicion": "Lo que el testigo vio u oyó por sí mismo es el dato más firme.",
+      "ejemplo": "Vi salir humo."
+     },
+     {
+      "concepto": "Versiones",
+      "definicion": "Lo que no pudo confirmarse se presenta como lo que alguien cuenta o supone.",
+      "ejemplo": "Según su primo..."
+     },
+     {
+      "concepto": "Atribución",
+      "definicion": "Cada testimonio entra al texto diciendo quién lo dio y cómo lo sabe.",
+      "ejemplo": "Según el kiosquero"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Para qué conviene preguntarle a un testigo cómo sabe lo que cuenta?",
+    "¿Cuándo sirve una pregunta cerrada en una entrevista a un testigo?",
+    "«Testigo A: Vi que la moto frenó antes del cruce. Testigo B: Seguro venía rapidísimo, me contó mi hermano.»\n\nEn tu opinión, ¿cuál es más confiable para una crónica? Justificá y escribí cómo incluirías cada uno.",
+    "Prepará cinco preguntas abiertas para alguien de tu casa sobre un día que recuerde y escribí un párrafo con sus respuestas."
+   ],
+   "carpeta_nivel": [
+    "analizar",
+    "aplicar",
+    "analizar",
+    "aplicar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "opinar",
+    "escritura"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Para distinguir lo que percibió de lo que supone o le contaron.",
+     "Para confirmar un dato puntual, como la hora o el lugar.",
+     "Ejemplo posible: A es más firme porque vio; B supone y repite. «Un testigo vio frenar la moto. Otro cree, por lo que le contaron, que venía rápido.»",
+     "Ejemplo posible: «Mi tía recordó que aquel día...». Revisá: ¿las preguntas son abiertas? ¿Se sabe quién habla? ¿Separaste lo que vio de lo que supone?"
+    ]
+   }
+  },
+  "4": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Del apunte al borrador",
+      "ejemplo": {
+       "motor": "revision",
+       "p": {
+        "items": [
+         {
+          "nombre": "Primer borrador sobre la visita al vivero",
+          "borrador": "Fuimos al vivero. Había plantas. Nos explicaron cosas. Volvimos.",
+          "criterios": [
+           [
+            "Se entiende el recorrido",
+            true
+           ],
+           [
+            "Hay marcas de tiempo",
+            false,
+            "faltan «al llegar», «después»"
+           ],
+           [
+            "Aparece algún detalle de los sentidos",
+            false,
+            "no se ve ni se huele nada"
+           ],
+           [
+            "Entra alguna voz",
+            false,
+            "falta quién explicó y qué dijo"
+           ]
+          ],
+          "final": "Al llegar al vivero nos envolvió el olor a tierra húmeda. Después, Rosa, la encargada, nos mostró cómo separar un gajo: «Sin apuro», repetía. Volvimos con las manos verdes."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "escribir_x",
+       "p": {
+        "consigna": "Escribí un comienzo de crónica cumpliendo la lista.",
+        "items": [
+         {
+          "cons": "Contá la llegada a una excursión en dos oraciones.",
+          "criterios": [
+           {
+            "txt": "Al menos 20 palabras",
+            "min": 20
+           },
+           {
+            "txt": "Una marca de tiempo (cuando, apenas, al llegar, temprano)",
+            "re": "cuando|apenas|al llegar|temprano|a las"
+           },
+           {
+            "txt": "Un detalle que se huela, se oiga o se vea",
+            "re": "ol[ií]|ruido|son|ve[ií]|color|voz|grit"
+           }
+          ],
+          "modelo": "Apenas bajamos del micro, el olor a eucalipto nos despabiló. A lo lejos se oía el grito de unos teros que no querían visitas."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Borrador",
+        "texto": "Es la primera versión completa de un texto, pensada para leerla, detectar lo que falta y mejorarla antes de publicarla."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Intentar que salga perfecto de una sola vez paraliza. Conviene escribir el recorrido entero a partir de los apuntes y después mejorar por partes: primero las marcas de tiempo, luego los detalles y finalmente las voces. Así cada relectura tiene un objetivo."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Primero completo, después mejor.",
+         "Una mejora por vuelta.",
+         "Releer con ojos de lector."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Narrar y describir",
+      "ejemplo": {
+       "motor": "formato",
+       "p": {
+        "items": [
+         {
+          "tipo": "una escena de una kermés",
+          "partes": [
+           [
+            "Narración",
+            "Mateo tiró la pelota y la torre de latas cayó.",
+            "",
+            "Verbos en pasado que hacen avanzar."
+           ],
+           [
+            "Descripción",
+            "Las latas, abolladas y sin etiqueta, brillaban al sol.",
+            "",
+            "Detiene el tiempo para mostrar."
+           ],
+           [
+            "Combinadas",
+            "La torre de latas abolladas cayó con un estruendo.",
+            "",
+            "Avanza y muestra a la vez."
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_x",
+       "p": {
+        "consigna": "Elegí la forma verbal que corresponde en cada caso.",
+        "items": [
+         {
+          "texto": "De repente, el globo [[explotó/explotaba/explotará]] y todos saltaron."
+         },
+         {
+          "texto": "El patio [[estaba/estuvo/estará]] lleno de guirnaldas mientras esperábamos."
+         },
+         {
+          "texto": "Primero [[sonó/sonaba/suena]] la campana y entramos."
+         },
+         {
+          "texto": "Las paredes [[olían/olieron/olerán]] a pintura durante toda la muestra."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Narración y descripción",
+        "texto": "La narración cuenta acciones que hacen avanzar el tiempo, mientras que la descripción detiene la mirada en cómo era algo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En pasado se apoyan en tiempos distintos. Para las acciones puntuales que se suceden se usa el pretérito perfecto simple: llegó, saltó. Para el escenario y lo que duraba, el imperfecto: había, olía. Alternarlos le da ritmo a la crónica."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Acciones: llegó, cayó.",
+         "Escenario: había, brillaba.",
+         "Alternar para dar ritmo."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Un cierre que quede",
+      "ejemplo": {
+       "motor": "oracion",
+       "p": {
+        "items": [
+         {
+          "partes": [
+           [
+            "Cuando apagaron las luces,",
+            "momento"
+           ],
+           [
+            "el último globo",
+            "imagen"
+           ],
+           [
+            "seguía flotando.",
+            "impresión"
+           ]
+          ],
+          "cierre": "Termina con una imagen."
+         },
+         {
+          "partes": [
+           [
+            "Volvimos en silencio,",
+            "acción"
+           ],
+           [
+            "con las rodillas sucias",
+            "detalle"
+           ],
+           [
+            "y ganas de repetir.",
+            "mirada"
+           ]
+          ],
+          "cierre": "Deja ver lo que significó."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená los momentos de una crónica sobre una siembra en la escuela.",
+        "items": [
+         {
+          "lista": [
+           "El título: «Manos en la tierra»",
+           "Llegamos con las palas todavía limpias",
+           "A media mañana ya había veinte pozos",
+           "Nos fuimos mirando atrás, por si algo ya asomaba"
+          ]
+         },
+         {
+          "lista": [
+           "Título que invita",
+           "Escena de comienzo",
+           "Desarrollo en el tiempo",
+           "Cierre con impresión"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Cierre",
+        "texto": "Es la última parte de la crónica, donde se deja una imagen, una frase o una reflexión breve sobre lo vivido."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "No conviene resumir todo lo que ya se contó ni terminar con «y eso fue todo». Funcionan mejor una imagen final, la frase de un testigo o una idea que el hecho despertó. Tiene que ser corta para que resuene en quien lee."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "No repetir el resumen.",
+         "Imagen, voz o idea.",
+         "Breve."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Borrador",
+      "definicion": "Primera versión completa que se relee y se mejora antes de publicar.",
+      "ejemplo": "mejorar por vueltas"
+     },
+     {
+      "concepto": "Narrar",
+      "definicion": "Contar las acciones que se suceden y hacen avanzar el tiempo del relato.",
+      "ejemplo": "llegó, tiró, cayó"
+     },
+     {
+      "concepto": "Describir",
+      "definicion": "Mostrar cómo era el lugar, las personas o las cosas en ese momento.",
+      "ejemplo": "había guirnaldas"
+     },
+     {
+      "concepto": "Buen cierre",
+      "definicion": "Termina con una imagen, una voz o una idea breve sin resumir.",
+      "ejemplo": "el globo seguía flotando"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Qué diferencia hay entre narrar y describir? Da un ejemplo de cada uno.",
+    "¿Por qué conviene mejorar un borrador de a una cosa por vez?",
+    "Comienzo A: «Fuimos a la granja y estuvo bueno».\nComienzo B: «El primer ganso nos recibió a los gritos».\n\nCompará los dos comienzos y explicá cuál invita más a seguir leyendo y por qué.",
+    "Escribí tu crónica de diez a doce oraciones sobre un hecho que hayas vivido, con título, marcas de tiempo, detalles, una voz y un cierre."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "analizar",
+    "analizar",
+    "aplicar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "comparar",
+    "escritura"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Narrar es contar acciones («saltó»); describir es mostrar cómo era («el piso brillaba»).",
+     "Porque la atención se concentra y se detectan mejor las fallas.",
+     "El B: arranca con una escena, un sonido y un personaje; el A califica sin mostrar.",
+     "Ejemplo posible: título, comienzo en escena, desarrollo ordenado, una cita y una imagen final. Revisá: ¿los hechos son reales? ¿Hay marcas de tiempo, detalles y una voz? ¿El cierre deja algo?"
+    ]
+   }
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "classify",
+    "p": "[[esquema]] Ubicá cada rasgo en el género al que caracteriza.",
+    "o": {
+     "elementos": [
+      "Trabaja con hechos reales",
+      "Dice dónde y cuándo ocurrió",
+      "Sigue el recorrido en el tiempo",
+      "Evita contar impresiones",
+      "Se detiene en sonidos y olores",
+      "Adelanta el dato principal"
+     ],
+     "categorias": [
+      "Noticia",
+      "Crónica",
+      "Los dos"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Adelanta el dato principal": "Noticia",
+      "Sigue el recorrido en el tiempo": "Crónica",
+      "Trabaja con hechos reales": "Los dos",
+      "Evita contar impresiones": "Noticia",
+      "Se detiene en sonidos y olores": "Crónica",
+      "Dice dónde y cuándo ocurrió": "Los dos"
+     }
+    },
+    "e": "Comparten lo real y difieren en la forma.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿Cuál es un comienzo de crónica?",
+    "o": [
+     "B: | «La murga del barrio | actuó el sábado.»",
+     "C: | «La murga es un género | popular.»",
+     "A: | «El piso vibraba | antes de que entrara la murga.»"
+    ],
+    "r": {
+     "correcta": "A: | «El piso vibraba | antes de que entrara la murga.»"
+    },
+    "e": "Abre con una escena y un detalle.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] En esta crónica real hay una línea que no corresponde. Tocala.",
+    "o": {
+     "segmentos": [
+      "A las tres empezó a llegar gente al puente.",
+      "Un dragón bajó a saludar al intendente.",
+      "Después, la orquesta tocó dos valses."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "La crónica no inventa hechos.",
+    "n": "error"
+   },
+   {
+    "t": "fill_blank",
+    "p": "Completá: la crónica cuenta hechos ___ y los ordena según el ___.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "reales"
+      ],
+      [
+       "tiempo"
+      ]
+     ]
+    },
+    "e": "Son sus dos rasgos centrales.",
+    "n": "aplicar"
+   }
+  ],
+  "2": [
+   {
+    "t": "classify",
+    "p": "[[esquema]] Ubicá cada frase de una crónica sobre una nevada.",
+    "o": {
+     "elementos": [
+      "Fue la tarde más mágica.",
+      "Daba gusto escuchar ese silencio.",
+      "Los bomberos repartieron sal.",
+      "El paisaje parecía un regalo.",
+      "Nevó durante tres horas.",
+      "Se cortó la ruta vieja."
+     ],
+     "categorias": [
+      "Hecho",
+      "Opinión"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Nevó durante tres horas.": "Hecho",
+      "El paisaje parecía un regalo.": "Opinión",
+      "Se cortó la ruta vieja.": "Hecho",
+      "Fue la tarde más mágica.": "Opinión",
+      "Los bomberos repartieron sal.": "Hecho",
+      "Daba gusto escuchar ese silencio.": "Opinión"
+     }
+    },
+    "e": "Lo que se comprueba frente a lo que se valora.",
+    "n": "analizar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] Uní cada frase con el lugar desde el que se cuenta.",
+    "o": {
+     "izquierda": [
+      "Me tocó sostener la soga",
+      "Desde el balcón vi la caravana",
+      "Según mi abuela, hubo fuegos"
+     ],
+     "derecha": [
+      "observó",
+      "reconstruyó",
+      "participó"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Me tocó sostener la soga": "participó",
+      "Desde el balcón vi la caravana": "observó",
+      "Según mi abuela, hubo fuegos": "reconstruyó"
+     }
+    },
+    "e": "El punto de vista cambia lo que se puede saber.",
+    "n": "analizar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Ordená las partes de una crónica.",
+    "o": [
+     "«El día que el río visitó la cancha»",
+     "«Desayunábamos cuando vimos brillar el pasto»",
+     "«Todavía hoy, al llover, miramos el río»",
+     "«A las dos horas, el agua tapaba los arcos»"
+    ],
+    "r": {
+     "orden": [
+      "«El día que el río visitó la cancha»",
+      "«Desayunábamos cuando vimos brillar el pasto»",
+      "«A las dos horas, el agua tapaba los arcos»",
+      "«Todavía hoy, al llover, miramos el río»"
+     ]
+    },
+    "e": "Título, comienzo, desarrollo y cierre.",
+    "n": "analizar"
+   },
+   {
+    "t": "true_false",
+    "p": "Si una crónica incluye una opinión de quien narra, deja de ser confiable.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "La mirada es parte del género, siempre que los hechos sean reales.",
+    "n": "error"
+   }
+  ],
+  "3": [
+   {
+    "t": "multi_select",
+    "p": "Marcá las preguntas que invitan al testigo a relatar.",
+    "o": [
+     "¿Estaba ahí?",
+     "¿Cómo reaccionó la gente de la fila?",
+     "¿Qué pasó cuando se apagaron las luces?",
+     "¿Eran las cinco?"
+    ],
+    "r": {
+     "correctas": [
+      "¿Qué pasó cuando se apagaron las luces?",
+      "¿Cómo reaccionó la gente de la fila?"
+     ]
+    },
+    "e": "Las abiertas no se contestan con sí o no.",
+    "n": "analizar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] Ubicá cada dato de un testigo.",
+    "o": {
+     "elementos": [
+      "Habrá sido el viento.",
+      "Oí un crujido.",
+      "Me dijo el diariero que hubo heridos.",
+      "Vi caer la rama."
+     ],
+     "categorias": [
+      "Percibido",
+      "Supuesto",
+      "Contado por otro"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Vi caer la rama.": "Percibido",
+      "Habrá sido el viento.": "Supuesto",
+      "Me dijo el diariero que hubo heridos.": "Contado por otro",
+      "Oí un crujido.": "Percibido"
+     }
+    },
+    "e": "El origen del dato indica cuánto pesa.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] El testigo dijo: «Me parece que eran dos perros». Tocá la línea que lo cuenta mal.",
+    "o": {
+     "segmentos": [
+      "El vecino cree haber visto dos perros.",
+      "Se confirmó que fueron dos perros.",
+      "«Me parece que eran dos», comentó."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "Una suposición no se presenta como dato confirmado.",
+    "n": "error"
+   },
+   {
+    "t": "tokens",
+    "p": "[[oracion:Fuente,Verbo,Testimonio]] Armá la oración que atribuye el testimonio.",
+    "o": {
+     "fichas": [
+      "que escuchó",
+      "aseguró",
+      "una frenada.",
+      "La panadera"
+     ]
+    },
+    "r": {
+     "soluciones": [
+      [
+       "La panadera",
+       "aseguró",
+       "que escuchó",
+       "una frenada."
+      ]
+     ]
+    },
+    "e": "Primero quién, después cómo lo dijo y qué.",
+    "n": "aplicar"
+   }
+  ],
+  "4": [
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿Qué versión muestra en lugar de calificar?",
+    "o": [
+     "Tres: | «Estuvo todo | realmente bien.»",
+     "Dos: | «La función fue | muy emocionante.»",
+     "Uno: | «A mi lado, un señor | aplaudía de pie y lloraba.»"
+    ],
+    "r": {
+     "correcta": "Uno: | «A mi lado, un señor | aplaudía de pie y lloraba.»"
+    },
+    "e": "El lector deduce la emoción por lo que ve.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] Completá con los verbos: «El sol ___ fuerte (pegar, escenario) cuando de golpe ___ un trueno (sonar, acción)».",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "pegaba"
+      ],
+      [
+       "sonó"
+      ]
+     ]
+    },
+    "e": "Imperfecto para el escenario y pretérito simple para la acción.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Tocá el cierre que conviene cambiar.",
+    "o": {
+     "segmentos": [
+      "«La última silla quedó mirando al escenario vacío.»",
+      "«Y bueno, eso fue todo lo que pasó, fin.»",
+      "«“Volvemos el año que viene”, gritó alguien.»"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "No deja ninguna imagen ni idea.",
+    "n": "error"
+   },
+   {
+    "t": "keywords",
+    "p": "Te dan estos apuntes: «campaña de abrigos, gimnasio, muchas bolsas, una nena trajo su campera». Escribí dos oraciones de crónica con una marca de tiempo y un detalle de los sentidos.",
+    "o": {
+     "ayuda": "Escribí dos o tres oraciones."
+    },
+    "r": "Ejemplo: «A las diez, el gimnasio ya olía a ropa guardada. Un rato después, una nena dejó su campera sobre la montaña de bolsas y la alisó con las dos manos».",
+    "e": "Se valoran dos oraciones con hechos de los apuntes, una marca temporal y un detalle sensorial, sin inventar hechos importantes.",
+    "n": "aplicar"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] Relámpago. ¿Cómo ordena los hechos una crónica?",
+    "o": [
+     "Por orden alfabético",
+     "De menor a mayor tamaño",
+     "Según el tiempo"
+    ],
+    "r": {
+     "correcta": "Según el tiempo"
+    },
+    "e": "Sigue el recorrido.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Relámpago. Uní cada término con su ejemplo.",
+    "o": {
+     "izquierda": [
+      "hecho",
+      "opinión",
+      "testigo",
+      "marcador"
+     ],
+     "derecha": [
+      "sonó el timbre",
+      "fue genial",
+      "yo lo vi",
+      "al rato"
+     ]
+    },
+    "r": {
+     "pares": {
+      "hecho": "sonó el timbre",
+      "opinión": "fue genial",
+      "testigo": "yo lo vi",
+      "marcador": "al rato"
+     }
+    },
+    "e": "Los conceptos de la misión.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "[[sopa]] Encontrá seis palabras de la crónica.",
+    "o": [
+     "CRONICA",
+     "TESTIGO",
+     "DETALLE",
+     "TIEMPO",
+     "CIERRE",
+     "MIRADA"
+    ],
+    "r": {
+     "correctas": [
+      "CRONICA",
+      "TESTIGO",
+      "DETALLE",
+      "TIEMPO",
+      "CIERRE",
+      "MIRADA"
+     ]
+    },
+    "e": "Son sus ingredientes.",
+    "n": "recordar"
+   },
+   {
+    "t": "true_false",
+    "p": "Relámpago. Lo que un testigo supone vale lo mismo que lo que vio.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "Lo percibido es más firme.",
+    "n": "error"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "¿Qué distingue a una crónica de un cuento?",
+    "o": [
+     "Tiene un narrador que cuenta",
+     "Cuenta hechos que ocurrieron de verdad",
+     "Ordena las acciones en el tiempo"
+    ],
+    "r": {
+     "correcta": "Cuenta hechos que ocurrieron de verdad"
+    },
+    "e": "Lo demás puede estar en los dos.",
+    "n": "analizar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "fill_blank",
+    "p": "Completá: «Las hojas crujían bajo las botas» es un detalle que se percibe con el ___.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "oído",
+       "oido"
+      ]
+     ]
+    },
+    "e": "El crujido se oye.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "ordering",
+    "p": "Ordená una mini crónica usando las marcas de tiempo.",
+    "o": [
+     "Ya de noche, volvimos agotados.",
+     "Al amanecer cargamos el camión.",
+     "Más tarde repartimos las cajas.",
+     "A media mañana llegamos al comedor."
+    ],
+    "r": {
+     "orden": [
+      "Al amanecer cargamos el camión.",
+      "A media mañana llegamos al comedor.",
+      "Más tarde repartimos las cajas.",
+      "Ya de noche, volvimos agotados."
+     ]
+    },
+    "e": "Las marcas guían el orden.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "tap_text",
+    "p": "Tocá la oración que es una opinión.",
+    "o": {
+     "segmentos": [
+      "La cola llegaba hasta la esquina.",
+      "Valió cada minuto de espera.",
+      "Abrieron a las cuatro."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "Valora la experiencia.",
+    "n": "error"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "«Según quienes estaban adentro, hubo aplausos». ¿Desde dónde cuenta quien escribe?",
+    "o": [
+     "Participó del hecho",
+     "Reconstruye con testimonios",
+     "Lo vio desde primera fila"
+    ],
+    "r": {
+     "correcta": "Reconstruye con testimonios"
+    },
+    "e": "Se apoya en otros.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "classify",
+    "p": "Ubicá cada fragmento en su parte.",
+    "o": {
+     "elementos": [
+      "«Nadie sopló la última vela.»",
+      "«Recién colgaban el primer farol.»",
+      "«Desde entonces guardo la entrada.»",
+      "«El micro frenó y todos miramos.»"
+     ],
+     "categorias": [
+      "Comienzo",
+      "Cierre"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "«Recién colgaban el primer farol.»": "Comienzo",
+      "«Nadie sopló la última vela.»": "Cierre",
+      "«El micro frenó y todos miramos.»": "Comienzo",
+      "«Desde entonces guardo la entrada.»": "Cierre"
+     }
+    },
+    "e": "Uno sitúa y el otro deja huella.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "¿Cuál conviene preguntarle a quien vio un choque de bicicletas?",
+    "o": [
+     "¿La culpa fue del más chico, no?",
+     "¿Fue grave o no?",
+     "¿Qué vio desde donde estaba?"
+    ],
+    "r": {
+     "correcta": "¿Qué vio desde donde estaba?"
+    },
+    "e": "Es abierta y no sugiere.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multi_select",
+    "p": "Marcá los datos que el testigo percibió por sí mismo.",
+    "o": [
+     "Cuentan que ya pasó antes.",
+     "Para mí venía distraído.",
+     "Sentí olor a goma quemada.",
+     "Vi que el semáforo estaba apagado."
+    ],
+    "r": {
+     "correctas": [
+      "Sentí olor a goma quemada.",
+      "Vi que el semáforo estaba apagado."
+     ]
+    },
+    "e": "Lo demás es suposición o versión ajena.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "true_false",
+    "p": "Las palabras exactas de un testigo se escriben entre comillas.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Verdadero"
+    },
+    "e": "Las comillas marcan la cita textual.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "¿Qué oración usa bien los tiempos?",
+    "o": [
+     "«Llovía sin parar cuando llegó el colectivo.»",
+     "«Llovió sin parar cuando llegaba mañana.»",
+     "«Lloverá sin parar cuando llegó el colectivo.»"
+    ],
+    "r": {
+     "correcta": "«Llovía sin parar cuando llegó el colectivo.»"
+    },
+    "e": "Escenario en imperfecto, acción en pretérito simple.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "fill_blank",
+    "p": "Completá: antes de publicar, la primera versión completa de una crónica se llama ___.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "borrador"
+      ]
+     ]
+    },
+    "e": "Se relee y se mejora.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "keywords",
+    "p": "Explicá por qué «El acto fue lindo» no alcanza en una crónica y cómo lo mejorarías.",
+    "o": {
+     "ayuda": "Escribí una o dos frases."
+    },
+    "r": {
+     "grupos": [
+      [
+       "muestr*",
+       "detalle*",
+       "sentido*",
+       "ve",
+       "oy*",
+       "escena"
+      ],
+      [
+       "califica*",
+       "opini*",
+       "agreg*",
+       "cont*",
+       "describ*",
+       "mejor*"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "Califica sin mostrar; conviene agregar qué se vio u oyó.",
+    "n": "analizar"
+   }
+  ]
+ ],
+ "actualizar_preguntas": true
+}

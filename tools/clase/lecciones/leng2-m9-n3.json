@@ -1,0 +1,251 @@
+{
+ "slug": "leng2-m9-n3",
+ "step_id": "58864c6d-31be-468a-a3fa-eb98d78b3e0b",
+ "materia": "Lengua y Literatura II",
+ "titulo": "Voz activa y voz pasiva: quién va adelante",
+ "sub": "Lengua y Literatura II · Misión 9 · Nivel 3",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Bruno pregunta qué pasó con la ventana del aula.",
+    "La respuesta: la ventana fue rota.",
+    "Y Bruno quiere saber por quién.",
+    "Esa forma de contar permite dejar escondido al responsable. Se llama *voz pasiva*."
+   ],
+   "contacto": {
+    "nombre": "Bruno",
+    "emoji": "🧑"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "¿Qué pasó con la ventana?"
+    },
+    {
+     "yo": true,
+     "txt": "La ventana fue rota… 😬"
+    },
+    {
+     "yo": false,
+     "txt": "¿Rota por quién? 🤨"
+    }
+   ],
+   "titulo": "VOZ PASIVA",
+   "sub": "contar sin decir quién"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "El mismo hecho se puede contar de dos maneras.",
+    "En la voz *activa*, el sujeto hace la acción. En la voz *pasiva*, el sujeto la recibe."
+   ],
+   "palabra": "Voz",
+   "texto": "Forma de la oración que decide si el sujeto hace la acción o la recibe",
+   "emoji": "🎙️"
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "En la activa decimos: el jardinero podó los rosales. El sujeto es quien poda.",
+    "En la pasiva decimos: los rosales fueron podados por el jardinero. El sujeto son los rosales, que no hacen nada.",
+    "El hecho es exactamente el mismo.",
+    "Lo que cambia es en quién ponemos la atención."
+   ],
+   "a": {
+    "cab": "ACTIVA",
+    "texto": "El jardinero podó los rosales.",
+    "emoji": "✂️",
+    "estilo": "piedra"
+   },
+   "b": {
+    "cab": "PASIVA",
+    "texto": "Los rosales fueron podados por el jardinero.",
+    "emoji": "🌹"
+   },
+   "signo": "=",
+   "def": {
+    "cab": "CAMBIA",
+    "texto": "Quién ocupa el lugar de sujeto"
+   }
+  },
+  {
+   "t": "partes",
+   "voz": [
+    "La pasiva tiene piezas propias.",
+    "Primera: el sujeto paciente, que recibe la acción: el mural.",
+    "Segunda: el verbo ser conjugado: fue.",
+    "Tercera: el participio, que concuerda con el sujeto: pintado.",
+    "Cuarta: el complemento agente, que dice quién lo hizo: por los de sexto."
+   ],
+   "emoji": "🖼️",
+   "titulo": "PIEZAS DE LA PASIVA",
+   "partes": [
+    {
+     "txt": "El mural",
+     "x": -0.8,
+     "y": -0.6
+    },
+    {
+     "txt": "fue",
+     "x": 0.8,
+     "y": -0.6
+    },
+    {
+     "txt": "pintado",
+     "x": -0.8,
+     "y": 0.7
+    },
+    {
+     "txt": "por los de sexto",
+     "x": 0.7,
+     "y": 0.7
+    }
+   ]
+  },
+  {
+   "t": "fichas",
+   "voz": [
+    "Armá una pasiva con estas piezas sueltas.",
+    "Primero buscá quién recibe la acción y después el verbo ser con su participio.",
+    "Las entradas fueron vendidas por la cooperadora. Vendidas está en femenino plural, como entradas."
+   ],
+   "consigna": "Armá la oración pasiva",
+   "fichas": [
+    "Las entradas",
+    "fueron",
+    "vendidas",
+    "por la cooperadora."
+   ],
+   "traduccion": "participio en femenino plural"
+  },
+  {
+   "t": "personaje",
+   "voz": [
+    "Ojo, porque el agente no siempre aparece. El parque fue cerrado.",
+    "No sabemos quién lo cerró, y la oración está completa.",
+    "Por eso la usan muchas noticias: cuando no se sabe o no se quiere decir quién fue.",
+    "Si el autor importa, conviene volver a la activa."
+   ],
+   "personaje": {
+    "nombre": "Profe Nico",
+    "emoji": "🧑‍🏫"
+   },
+   "lineas": [
+    {
+     "txt": "«El parque fue cerrado.»",
+     "animo": "piensa"
+    },
+    {
+     "txt": "¿Quién lo cerró? No lo dice.",
+     "animo": "sorpresa"
+    },
+    {
+     "txt": "Sirve si no se sabe o no importa.",
+     "animo": "ojo"
+    },
+    {
+     "txt": "Si importa quién, usá la activa.",
+     "animo": "feliz"
+    }
+   ]
+  },
+  {
+   "t": "escala",
+   "voz": [
+    "Ordenemos cuánto muestra cada versión al responsable. La que menos lo muestra es la pasiva sin agente: lo oculta.",
+    "En el medio, la pasiva con por, que lo deja para el final.",
+    "Y la que más lo muestra es la activa, que lo pone adelante de todo."
+   ],
+   "titulo": "¿CUÁNTO SE VE QUIÉN FUE?",
+   "items": [
+    {
+     "txt": "Pasiva sin agente",
+     "emoji": "🙈",
+     "valor": 1
+    },
+    {
+     "txt": "Pasiva con agente",
+     "emoji": "👉",
+     "valor": 2
+    },
+    {
+     "txt": "Activa",
+     "emoji": "👀",
+     "valor": 3
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores para cuidar.",
+    "Pensar que pasiva es pasado: será entregado es pasiva en futuro.",
+    "Olvidar que el participio concuerda: las cartas fueron enviadas.",
+    "Y confundir al agente con el sujeto: el agente entra con la palabra por."
+   ],
+   "items": [
+    {
+     "mal": "Creer que pasiva significa pasado",
+     "bien": "Puede estar en presente o futuro"
+    },
+    {
+     "mal": "No concordar el participio",
+     "bien": "Sigue al sujeto paciente"
+    },
+    {
+     "mal": "Llamar sujeto al agente",
+     "bien": "El agente va con «por»"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Última pregunta.",
+    "¿Cuál de las tres oraciones está en voz pasiva?",
+    "La primera: tiene sujeto que recibe, verbo ser, participio y agente."
+   ],
+   "pregunta": "¿Cuál está en voz pasiva?",
+   "opciones": [
+    "La obra fue aplaudida por todos.",
+    "Todos aplaudieron la obra.",
+    "La obra duró una hora."
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos.",
+    "En la *activa* el sujeto hace la acción.",
+    "En la *pasiva* la recibe.",
+    "Se forma con ser más participio.",
+    "El agente va con por y puede faltar.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "ACTIVA",
+     "el sujeto hace"
+    ],
+    [
+     "PASIVA",
+     "el sujeto recibe"
+    ],
+    [
+     "FÓRMULA",
+     "ser + participio"
+    ],
+    [
+     "AGENTE",
+     "con «por»; puede faltar"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}
