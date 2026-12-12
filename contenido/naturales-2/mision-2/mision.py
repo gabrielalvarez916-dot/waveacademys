@@ -1,0 +1,1 @@
+"""Ciencias Naturales Integradas II · Misión 2 · Nutrición humana. Contenido escrito en tools/interactiva/rehacer/naturales2_1_2.py; este archivo solo identifica la misión para el control de clases."""

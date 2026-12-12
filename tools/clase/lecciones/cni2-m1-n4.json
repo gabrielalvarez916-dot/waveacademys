@@ -1,0 +1,217 @@
+{
+ "slug": "cni2-m1-n4",
+ "step_id": "cfd9894e-b973-4f4e-9e3d-6c20c99d0ad4",
+ "materia": "Ciencias Naturales Integradas II",
+ "titulo": "Leer un texto científico sin perderse",
+ "sub": "Ciencias Naturales Integradas II · Misión 1 · Nivel 4",
+ "escenas": [
+  {
+   "t": "reto",
+   "voz": [
+    "Reto: un cartel dice que las lombrices mejoran el suelo.",
+    "¿Qué le falta para ser un resultado científico? Pensalo.",
+    "Le faltan datos: cuánto, comparado con qué y cómo se midió."
+   ],
+   "texto": "«Las lombrices mejoran el suelo.» ¿Qué le falta a esta frase para ser un resultado?",
+   "segundos": 8,
+   "respuesta": "Datos: cuánto, comparado con qué y cómo se midió.",
+   "emoji": "🪱",
+   "titulo": "LEER CIENCIA",
+   "sub": "datos, interpretación y conclusión"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "La ciencia se comparte por escrito para que otros la revisen.",
+    "El *artículo científico* tiene partes fijas, y saberlas permite ir directo a lo que buscás."
+   ],
+   "palabra": "Artículo científico",
+   "texto": "Texto que comunica una investigación contando qué se preguntó, cómo se hizo y qué se encontró",
+   "emoji": "📄"
+  },
+  {
+   "t": "flujo",
+   "voz": [
+    "Sus partes siguen un orden.",
+    "El resumen adelanta todo en pocas líneas.",
+    "La introducción explica por qué importa la pregunta.",
+    "El método cuenta cómo se hizo.",
+    "Los resultados muestran los datos, y la discusión dice qué significan."
+   ],
+   "titulo": "LAS PARTES",
+   "items": [
+    "Resumen",
+    "Introducción",
+    "Método",
+    "Resultados",
+    "Discusión"
+   ]
+  },
+  {
+   "t": "parrafo",
+   "voz": [
+    "Leamos un fragmento sobre lombrices.",
+    "La primera línea cuenta el método: cómo se armó la prueba.",
+    "La segunda da un resultado, con números.",
+    "La tercera empieza con esto sugiere: ahí los autores interpretan."
+   ],
+   "titulo": "TRES LÍNEAS",
+   "lineas": [
+    "Usamos seis macetas iguales.",
+    "Con lombrices: 14 cm; sin: 11 cm.",
+    "Esto sugiere un suelo más aireado."
+   ],
+   "marcas": [
+    {
+     "linea": 0,
+     "pos": "inicio",
+     "txt": "método"
+    },
+    {
+     "linea": 1,
+     "pos": "fin",
+     "txt": "resultado"
+    },
+    {
+     "linea": 2,
+     "pos": "fin",
+     "txt": "interpretación"
+    }
+   ]
+  },
+  {
+   "t": "barras",
+   "voz": [
+    "Las figuras resumen los resultados. Primero se leen el título, los ejes y las unidades.",
+    "Las macetas con lombrices llegaron a catorce centímetros de altura.",
+    "Las macetas sin lombrices, a once. La diferencia es de tres centímetros."
+   ],
+   "titulo": "ALTURA DE LAS PLANTAS",
+   "unidad": "cm",
+   "items": [
+    {
+     "txt": "con lombrices",
+     "valor": 14
+    },
+    {
+     "txt": "sin lombrices",
+     "valor": 11
+    }
+   ]
+  },
+  {
+   "t": "quiz4",
+   "voz": [
+    "Desafío rápido.",
+    "¿En qué parte buscarías cuántas macetas usaron?",
+    "En el método: ahí se cuenta cómo se hizo, para que otros puedan repetirlo."
+   ],
+   "pregunta": "¿Dónde dice cuántas macetas usaron?",
+   "opciones": [
+    "Método",
+    "Discusión",
+    "Título",
+    "Agradecimientos"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "corrige",
+   "voz": [
+    "Corrijamos lecturas apuradas.",
+    "Uno: las lombrices siempre hacen crecer las plantas. En realidad, el estudio probó seis macetas; no habla de todos los casos.",
+    "Dos: está demostrado que airean el suelo. El texto dice sugiere, y eso es menos seguro.",
+    "Tres: crecieron muchísimo. Mejor decir tres centímetros más."
+   ],
+   "titulo": "LEEMOS MEJOR",
+   "cambios": [
+    {
+     "antes": "siempre crecen más",
+     "despues": "en este ensayo crecieron más",
+     "motivo": "alcance"
+    },
+    {
+     "antes": "está demostrado",
+     "despues": "los datos sugieren",
+     "motivo": "grado de certeza"
+    },
+    {
+     "antes": "muchísimo",
+     "despues": "3 cm más",
+     "motivo": "dato"
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores de lectura.",
+    "Quedarse con el resumen y no mirar cómo se hizo.",
+    "Tomar una interpretación como si fuera un dato.",
+    "Y leer un gráfico sin fijarse en las unidades."
+   ],
+   "items": [
+    {
+     "mal": "Leer solo el resumen",
+     "bien": "Mirar método y datos"
+    },
+    {
+     "mal": "Confundir dato con opinión",
+     "bien": "Buscar «sugiere» o «creemos»"
+    },
+    {
+     "mal": "Ignorar las unidades",
+     "bien": "Leer ejes y medidas"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Última pregunta.",
+    "¿Cuál de estas frases es un resultado?",
+    "La primera: informa un dato obtenido."
+   ],
+   "pregunta": "¿Cuál es un resultado?",
+   "opciones": [
+    "El 80 % de las semillas germinó.",
+    "Creemos que el frío influye.",
+    "Este tema nos apasiona."
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos.",
+    "El *método* cuenta cómo se hizo.",
+    "Los *resultados* muestran datos.",
+    "La *discusión* los interpreta.",
+    "Y una buena lectura no exagera.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "MÉTODO",
+     "cómo se hizo"
+    ],
+    [
+     "RESULTADOS",
+     "qué se encontró"
+    ],
+    [
+     "DISCUSIÓN",
+     "qué significa"
+    ],
+    [
+     "ALCANCE",
+     "no decir más que los datos"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

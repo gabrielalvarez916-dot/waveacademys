@@ -1,0 +1,1930 @@
+{
+ "subject_id": "82e444b5-d2a1-481b-b874-f437d7c9449e",
+ "tema": 1,
+ "practica": "Actividades generales",
+ "examen_titulo": "Nivel jefe: volver a la investigación",
+ "niveles": {
+  "1": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Saber, creer, preguntar",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "El bebedero del curso",
+          "cols": [
+           "Frase",
+           "Tipo",
+           "Por qué"
+          ],
+          "filas": [
+           [
+            "El agua sale tibia al mediodía: 26 °C medidos.",
+            "Dato",
+            "Hay una medición."
+           ],
+           [
+            "Seguro que el caño pasa al sol.",
+            "Suposición",
+            "Nadie lo revisó."
+           ],
+           [
+            "¿A qué hora empieza a entibiarse?",
+            "Pregunta abierta",
+            "Todavía no se midió."
+           ]
+          ],
+          "cierre": "Antes de investigar, cada frase va a su lugar."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "Ubicá cada frase sobre la biblioteca del colegio.",
+        "items": [
+         [
+          "Ayer se prestaron 14 libros, según la planilla",
+          0
+         ],
+         [
+          "El termómetro marcó 29 grados a las 15",
+          0
+         ],
+         [
+          "Los de primero leen menos, me imagino",
+          1
+         ],
+         [
+          "Debe haber humedad por la ventana",
+          1
+         ],
+         [
+          "¿Qué estante junta más polvo?",
+          2
+         ],
+         [
+          "¿Cuánta luz llega a las mesas?",
+          2
+         ]
+        ],
+        "cajas": [
+         "Dato comprobado",
+         "Suposición",
+         "Pregunta abierta"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Estado del conocimiento",
+        "texto": "Es el resumen de lo que ya está respaldado por pruebas sobre un tema y de lo que todavía falta averiguar."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Antes de empezar una investigación conviene ordenar lo que circula. Un dato tiene una observación o una medición detrás. Una suposición suena lógica, pero nadie la comprobó. Lo que no se sabe se escribe como pregunta, y esa pregunta guía el trabajo."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Dato: tiene pruebas.",
+         "Suposición: falta comprobar.",
+         "Pregunta abierta: se investiga."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Preguntas que se pueden responder",
+      "ejemplo": {
+       "motor": "clases",
+       "p": {
+        "items": [
+         {
+          "nombre": "Sombra",
+          "texto": "{{¿Cuántos grados de diferencia hay|se responde midiendo}} {{entre el patio al sol y a la sombra|dice qué se compara}}?"
+         },
+         {
+          "nombre": "Ruido",
+          "texto": "{{¿En qué recreo|delimita el momento}} {{se registran más decibeles|se puede medir}}?"
+         },
+         {
+          "nombre": "Gusto",
+          "texto": "{{¿Es lindo|es una opinión}} {{el patio de la escuela|no hay instrumento que lo mida}}?"
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "marcar_x",
+       "p": {
+        "consigna": "Tocá las preguntas que se pueden responder observando o midiendo.",
+        "items": [
+         {
+          "texto": "[[¿Cuánta agua pierde la canilla en una hora?|1]] [[¿Está bien gastar agua?|0]] [[¿Qué maceta se seca antes?|1]] [[¿Es la planta más linda?|0]]"
+         },
+         {
+          "texto": "[[¿A qué temperatura está el aula a las ocho?|1]] [[¿Debería gustarnos el frío?|0]] [[¿Cuántas aves llegan al comedero?|1]] [[¿Quién tiene razón siempre?|0]]"
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Pregunta investigable",
+        "texto": "Es la que puede responderse con observaciones o mediciones, porque dice qué se quiere comparar, contar o medir."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Las preguntas de gusto o de valor son importantes, pero no se resuelven con un instrumento. Para volver investigable una duda general conviene precisar qué se mide, dónde y cuándo. Así cualquiera puede repetir la búsqueda y comparar resultados."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Dice qué se mide.",
+         "Indica dónde o cuándo.",
+         "No pide una opinión."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Buscar y anotar fuentes",
+      "ejemplo": {
+       "motor": "ciclo",
+       "p": {
+        "items": [
+         {
+          "nombre": "Saber",
+          "et": [
+           [
+            "Pregunta",
+            "❓",
+            "se escribe lo que no se sabe"
+           ],
+           [
+            "Búsqueda",
+            "📚",
+            "se consultan textos con autor y personas que conocen el tema"
+           ],
+           [
+            "Contraste",
+            "⚖️",
+            "se comparan las fuentes entre sí y con las propias observaciones"
+           ],
+           [
+            "Nueva duda",
+            "💡",
+            "la respuesta abre otra pregunta"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí la opción que mejor cuida la información.",
+        "items": [
+         {
+          "cons": "Querés saber cuándo se plantó el árbol de la plaza.",
+          "ops": [
+           "Consultar el archivo municipal y anotar el origen.",
+           "Usar lo primero que aparezca sin autor.",
+           "Inventar una fecha probable."
+          ],
+          "ayuda": "Buscá una fuente identificable."
+         },
+         {
+          "cons": "Dos páginas dan cifras distintas sobre la altura de un cerro.",
+          "ops": [
+           "Buscar una tercera fuente oficial y registrar las dos.",
+           "Quedarte con la cifra más grande.",
+           "Promediar sin decir nada."
+          ],
+          "ayuda": "Se contrasta antes de elegir."
+         },
+         {
+          "cons": "Un vecino recuerda inundaciones de hace años.",
+          "ops": [
+           "Anotar que es su recuerdo y buscar registros.",
+           "Darlo por comprobado.",
+           "Descartarlo sin escucharlo."
+          ],
+          "ayuda": "Es útil, pero se contrasta."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Fuente confiable",
+        "texto": "Es la que permite saber quién produjo la información, cuándo lo hizo y en qué se basó para afirmarlo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Cualquier fuente, incluso una seria, puede tener errores o datos viejos. Por eso se contrastan varias y se anota el origen de cada dato, para que otra persona pueda revisarlo. El conocimiento no queda cerrado: cada respuesta suele abrir preguntas nuevas."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Autor o institución identificable.",
+         "Fecha de la información.",
+         "Se contrasta con otras."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Estado del conocimiento",
+      "definicion": "Resume lo que ya tiene pruebas sobre un tema y lo que falta averiguar.",
+      "ejemplo": "El bebedero sale a 26 °C."
+     },
+     {
+      "concepto": "Suposición",
+      "definicion": "Es una explicación posible que todavía nadie puso a prueba con datos.",
+      "ejemplo": "El caño pasa al sol."
+     },
+     {
+      "concepto": "Pregunta investigable",
+      "definicion": "Es la que se puede responder observando, contando o midiendo algo concreto.",
+      "ejemplo": "¿Qué maceta se seca antes?"
+     },
+     {
+      "concepto": "Contraste de fuentes",
+      "definicion": "Consiste en comparar varios orígenes antes de dar un dato por bueno.",
+      "ejemplo": "Archivo y testimonio."
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Qué diferencia hay entre un dato y una suposición? Escribí un ejemplo propio de cada uno.",
+    "Elegí un problema de tu casa y armá una tabla con tres columnas: sé, creo y no sé.",
+    "En el aula del primer piso hay 24 °C a las ocho y 29 °C a las catorce. Luz dice que la causa es el techo de chapa. Explicá qué está comprobado, qué no y cómo lo averiguarías.",
+    "Dos compañeras discuten si las plantas del pasillo crecen poco. Una midió 2 cm en un mes; la otra dice que se nota a simple vista. Compará las dos afirmaciones y justificá cuál aporta más."
+   ],
+   "carpeta_nivel": [
+    "recordar",
+    "aplicar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "caso",
+    "caso"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "El dato tiene una observación o medición; la suposición todavía no se comprobó.",
+     "Ejemplo posible: sé que la canilla gotea; creo que es la junta; no sé cuánta agua se pierde.",
+     "Están comprobadas las dos temperaturas. La causa es una suposición: habría que comparar con un aula de otro techo a las mismas horas.",
+     "Aporta más la medición, porque dice cuánto y cuándo y otra persona puede repetirla; la impresión visual no se puede comparar."
+    ]
+   }
+  },
+  "2": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Objetivos claros",
+      "ejemplo": {
+       "motor": "transformar",
+       "p": {
+        "rotulo": "Objetivo",
+        "items": [
+         {
+          "nombre": "El comedero",
+          "antes": "Ver lo de los pájaros.",
+          "inicio": "No dice qué se quiere saber.",
+          "pasos": [
+           {
+            "v": "{{Contar}} las aves que visitan el comedero.",
+            "txt": "Ahora hay una acción que se puede cumplir."
+           },
+           {
+            "v": "Contar las aves que visitan el comedero {{a la mañana y a la tarde}}.",
+            "txt": "Se suma qué se va a comparar."
+           }
+          ],
+          "cierre": "Un buen objetivo se puede comprobar al final."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "escribir_x",
+       "p": {
+        "consigna": "Reescribí el objetivo para que sea claro y se pueda cumplir.",
+        "items": [
+         {
+          "cons": "«Hacer algo con el ruido del aula.»",
+          "criterios": [
+           {
+            "txt": "Usás un verbo de acción (medir, contar, comparar)",
+            "re": "medir|contar|comparar|registrar|averiguar"
+           },
+           {
+            "txt": "Decís qué se mide o cuándo",
+            "min": 8
+           }
+          ],
+          "modelo": "Medir el nivel de ruido del aula en la primera y en la última hora durante una semana."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Objetivo de investigación",
+        "texto": "Es la frase que dice qué se quiere averiguar, con un verbo que permita saber después si se logró."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Un objetivo vago no orienta: cada integrante entiende algo distinto. Conviene empezar con verbos como medir, comparar o registrar, y aclarar sobre qué y en qué momento. Con eso ya se puede pensar qué tareas hacen falta."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Verbo de acción.",
+         "Qué se estudia.",
+         "Se puede comprobar."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "El cronograma",
+      "ejemplo": {
+       "motor": "recorrido",
+       "p": {
+        "items": [
+         {
+          "nombre": "Cronograma para medir el ruido",
+          "ficha": "🔊",
+          "est": [
+           [
+            "Preparar",
+            "📋",
+            "armar la planilla y probar el medidor",
+            "semana 1"
+           ],
+           [
+            "Medir",
+            "📏",
+            "registrar a la misma hora cada día",
+            "semana 2"
+           ],
+           [
+            "Ordenar",
+            "🗂️",
+            "pasar los datos a una tabla",
+            "semana 3"
+           ],
+           [
+            "Analizar",
+            "📊",
+            "comparar promedios entre horarios",
+            "semana 4"
+           ],
+           [
+            "Compartir",
+            "📢",
+            "contar resultados y límites",
+            "semana 5"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená las tareas de cada investigación.",
+        "items": [
+         {
+          "lista": [
+           "Elegir los dos rincones",
+           "Poner los termómetros",
+           "Anotar cada hora",
+           "Comparar los registros",
+           "Contar la conclusión"
+          ]
+         },
+         {
+          "lista": [
+           "Armar la planilla de aves",
+           "Colocar el comedero",
+           "Observar diez días",
+           "Sumar las visitas",
+           "Presentar al curso"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Cronograma",
+        "texto": "Es la distribución de las tareas en el tiempo, con lo que se hace primero, lo que sigue y el plazo de cada parte."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Algunas tareas dependen de otras: no se puede analizar lo que todavía no se registró. El cronograma muestra ese orden y permite notar atrasos a tiempo. También conviene dejar un margen para repetir una medición que haya fallado."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Orden de las tareas.",
+         "Plazo de cada una.",
+         "Margen para imprevistos."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Revisar el plan antes de empezar",
+      "ejemplo": {
+       "motor": "revision",
+       "p": {
+        "items": [
+         {
+          "nombre": "Plan de Sol",
+          "borrador": "Objetivo: ver las plantas. Vamos a regar cuando nos acordemos y alguien anota.",
+          "criterios": [
+           [
+            "¿El objetivo dice qué se va a averiguar?",
+            false,
+            "«Ver las plantas» no dice qué se compara."
+           ],
+           [
+            "¿El método se mantiene igual?",
+            false,
+            "Regar «cuando nos acordemos» cambia las condiciones."
+           ],
+           [
+            "¿Hay responsable de anotar?",
+            false,
+            "«Alguien» no es un responsable."
+           ]
+          ],
+          "final": "Objetivo: comparar el crecimiento de porotos con riego diario y día por medio. Riega Sol, a las 9, la misma cantidad; anota Bruno."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada imprevisto con la solución que mantiene el método.",
+        "items": [
+         {
+          "pares": [
+           [
+            "Falta quien mide",
+            "Reemplazo que sabe el procedimiento"
+           ],
+           [
+            "Se rompe el termómetro",
+            "Otro igual, anotando el cambio"
+           ],
+           [
+            "Un día no hay clases",
+            "Dejar el hueco registrado"
+           ],
+           [
+            "Se moja la planilla",
+            "Usar la foto del día anterior"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Control del plan",
+        "texto": "Antes de empezar se revisa que el objetivo sea claro, que el método no cambie y que cada tarea tenga responsable."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Los imprevistos aparecen en cualquier trabajo. Lo importante es decidir de antemano qué hacer y anotar todo cambio, porque un dato tomado de otra manera puede no ser comparable con los demás. Inventar el dato que falta nunca es una opción."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Mismo método siempre.",
+         "Cambios anotados.",
+         "Responsables con nombre."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Objetivo",
+      "definicion": "Indica con un verbo de acción lo que se quiere averiguar.",
+      "ejemplo": "Comparar el ruido de dos horas."
+     },
+     {
+      "concepto": "Cronograma",
+      "definicion": "Ordena las tareas en el tiempo y fija un plazo para cada una.",
+      "ejemplo": "Semana 2: medir."
+     },
+     {
+      "concepto": "Método constante",
+      "definicion": "La forma de medir se mantiene igual para que los datos se puedan comparar.",
+      "ejemplo": "Misma hora, mismo aparato."
+     },
+     {
+      "concepto": "Imprevisto",
+      "definicion": "Se resuelve sin inventar datos y dejando anotado lo que cambió.",
+      "ejemplo": "Un día sin registro."
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Qué partes tiene un plan de trabajo? Nombrá cada una con un ejemplo.",
+    "Escribí un objetivo y un cronograma de tres semanas para averiguar cuánto crece un brote.",
+    "Un grupo midió el ruido el lunes a las ocho en el aula A y el viernes a las doce en el aula B. Explicá por qué no puede concluir cuál es más ruidosa y cómo corregirías el plan.",
+    "Para estudiar la basura del recreo, un equipo no eligió responsables y al cuarto día faltaban dos registros. Explicá qué consecuencia tiene ese hueco y compará dos formas de resolverlo."
+   ],
+   "carpeta_nivel": [
+    "recordar",
+    "aplicar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "caso",
+    "caso"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Objetivo, tareas, recursos, roles y cronograma, cada uno con un ejemplo coherente.",
+     "Ejemplo: comparar la altura del brote cada semana; semana 1 sembrar, semana 2 medir, semana 3 analizar.",
+     "Cambiaron el aula, el día y la hora a la vez, así que no se sabe qué produjo la diferencia; hay que medir ambas aulas en los mismos momentos.",
+     "Inventar los datos falsea el resultado; dejarlos vacíos y anotarlo es honesto, y conviene sumar días para completar la muestra."
+    ]
+   }
+  },
+  "3": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Tipos de modelos",
+      "ejemplo": {
+       "motor": "clases",
+       "p": {
+        "items": [
+         {
+          "nombre": "Maqueta",
+          "texto": "Una {{maqueta del esqueleto|modelo físico: se puede tocar}} muestra {{la posición de los huesos|lo que representa}}."
+         },
+         {
+          "nombre": "Dibujo",
+          "texto": "El {{esquema de un volcán cortado al medio|modelo gráfico}} deja ver {{el interior|algo que no se observa directamente}}."
+         },
+         {
+          "nombre": "Cuenta",
+          "texto": "La {{fórmula distancia = velocidad × tiempo|modelo matemático}} sirve para {{predecir cuándo llega un colectivo|para qué se usa}}."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí qué modelo conviene en cada caso.",
+        "items": [
+         {
+          "cons": "Querés calcular cuánto tarda un tren en recorrer un tramo.",
+          "ops": [
+           "Un modelo matemático",
+           "Una maqueta del tren",
+           "Un dibujo de la estación"
+          ],
+          "ayuda": "Hay que calcular."
+         },
+         {
+          "cons": "Querés mostrar cómo encajan las piezas de una articulación.",
+          "ops": [
+           "Un modelo físico que se mueva",
+           "Una fórmula",
+           "Una lista de nombres"
+          ],
+          "ayuda": "Conviene ver y tocar."
+         },
+         {
+          "cons": "Querés explicar las capas del suelo en una hoja.",
+          "ops": [
+           "Un modelo gráfico",
+           "Un modelo matemático",
+           "Un cronómetro"
+          ],
+          "ayuda": "En una hoja se dibuja."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Tipos de modelos",
+        "texto": "Los modelos pueden ser físicos, como una maqueta, gráficos, como un esquema, o matemáticos, como una fórmula que predice."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Ninguno reproduce la realidad completa, con todos sus detalles. Cada tipo responde mejor ciertas preguntas: la maqueta muestra formas y posiciones, el esquema aclara partes ocultas y la fórmula permite anticipar cantidades. Elegir bien depende de lo que se quiera averiguar."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Físico: se toca.",
+         "Gráfico: se dibuja.",
+         "Matemático: se calcula."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Órdenes de tamaño",
+      "ejemplo": {
+       "motor": "tamanos",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "tamanos_x",
+       "p": {
+        "consigna": "Ordená de mayor a menor tamaño."
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Orden de magnitud",
+        "texto": "Es una forma de comparar tamaños muy distintos, pensando cuántas veces más grande es una cosa que otra."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Entre una persona y un átomo hay muchísimos saltos de tamaño. Por eso se usan unidades como el milímetro o el micrómetro, y por eso casi ningún dibujo puede respetar el tamaño real de todo lo que muestra junto."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Cada salto multiplica o divide.",
+         "Cambia la unidad que conviene.",
+         "El dibujo se agranda o achica."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Leer una escala",
+      "ejemplo": {
+       "motor": "grafico",
+       "p": {
+        "items": [
+         {
+          "nombre": "Plano a escala 1:200",
+          "x": "medida en el plano (cm)",
+          "y": "medida real (m)",
+          "series": [
+           {
+            "n": "real",
+            "pts": [
+             [
+              0,
+              0
+             ],
+             [
+              1,
+              2
+             ],
+             [
+              2,
+              4
+             ],
+             [
+              3,
+              6
+             ],
+             [
+              4,
+              8
+             ],
+             [
+              5,
+              10
+             ]
+            ]
+           }
+          ],
+          "marcas": [
+           [
+            3,
+            6,
+            "3 cm son 6 m"
+           ]
+          ],
+          "cierre": "Cada centímetro del plano representa 200 cm, o sea 2 m reales."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "grafico_x",
+       "p": {
+        "consigna": "Leé la escala en el gráfico y escribí la medida real.",
+        "items": [
+         {
+          "nombre": "Mapa del barrio",
+          "x": "cm en el mapa",
+          "y": "metros reales",
+          "series": [
+           {
+            "n": "real",
+            "pts": [
+             [
+              0,
+              0
+             ],
+             [
+              1,
+              50
+             ],
+             [
+              2,
+              100
+             ],
+             [
+              3,
+              150
+             ],
+             [
+              4,
+              200
+             ],
+             [
+              5,
+              250
+             ]
+            ]
+           }
+          ],
+          "marcas": [],
+          "cierre": "Cada centímetro son 50 m."
+         },
+         {
+          "nombre": "Dibujo de una hoja ampliada",
+          "x": "mm en el dibujo",
+          "y": "mm reales",
+          "series": [
+           {
+            "n": "real",
+            "pts": [
+             [
+              0,
+              0
+             ],
+             [
+              10,
+              2
+             ],
+             [
+              20,
+              4
+             ],
+             [
+              30,
+              6
+             ],
+             [
+              40,
+              8
+             ]
+            ]
+           }
+          ],
+          "marcas": [],
+          "cierre": "El dibujo está ampliado cinco veces."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Escala",
+        "texto": "Es la relación entre la medida de un modelo y la medida real, y dice cuántas veces se achicó o agrandó."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En una escala 1:200, una unidad del plano vale doscientas unidades reales. Para pasar al tamaño real se multiplica. Cuando el objeto es diminuto, el modelo lo agranda, y entonces la cuenta se hace al revés, dividiendo."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "1:200 achica 200 veces.",
+         "Real = dibujo × escala.",
+         "Siempre se aclara la unidad."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Modelo",
+      "definicion": "Representa de forma simplificada algo que se quiere explicar o predecir.",
+      "ejemplo": "Maqueta, esquema, fórmula."
+     },
+     {
+      "concepto": "Límite de un modelo",
+      "definicion": "Es lo que el modelo deja afuera o muestra distinto de la realidad.",
+      "ejemplo": "Colores inventados."
+     },
+     {
+      "concepto": "Orden de magnitud",
+      "definicion": "Permite comparar tamaños muy distintos según cuántas veces uno supera al otro.",
+      "ejemplo": "Célula, bacteria, átomo."
+     },
+     {
+      "concepto": "Escala",
+      "definicion": "Indica cuántas veces se agrandó o achicó lo representado en el modelo.",
+      "ejemplo": "1:200: 1 cm son 2 m."
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Qué es un modelo científico y por qué siempre tiene límites?",
+    "Dibujá tu habitación a escala 1:50 y anotá dos medidas reales y sus medidas en el dibujo.",
+    "En una maqueta a escala 1:100 una torre mide 30 cm y un árbol 8 cm. Calculá las alturas reales, compará las dos y explicá qué muestra la maqueta y qué deja afuera.",
+    "Un libro dibuja el núcleo de un átomo tan grande como sus electrones separados apenas unos milímetros. Explicá qué muestra bien ese modelo y qué puede hacer entender mal."
+   ],
+   "carpeta_nivel": [
+    "recordar",
+    "aplicar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "caso",
+    "caso"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Es una representación simplificada; deja afuera detalles porque se centra en una pregunta.",
+     "Ejemplo: una pared de 3 m se dibuja de 6 cm y una cama de 2 m, de 4 cm.",
+     "La torre mide 30 m y el árbol 8 m; la torre es casi cuatro veces más alta. Muestra formas y proporciones, pero no materiales ni funcionamiento.",
+     "Muestra que hay un núcleo y electrones, pero hace creer que las distancias y tamaños son así, cuando el átomo real es casi todo espacio vacío."
+    ]
+   }
+  },
+  "4": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Método, resultado o interpretación",
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "Fragmento",
+        "items": [
+         {
+          "nombre": "Hielo",
+          "texto": "{{Pusimos tres cubos iguales en platos de distinto material|Método: cómo se hizo.}}. {{En el plato de metal el cubo tardó 9 minutos y en el de madera 21|Resultado: dato medido.}}. {{Esto podría deberse a que el metal transfiere calor más rápido|Interpretación: explicación propuesta.}}.",
+          "cierre": "Las tres oraciones cumplen funciones distintas."
+         },
+         {
+          "nombre": "Semillas",
+          "texto": "{{Colocamos 20 semillas en cada frasco|Método.}}. {{Germinaron 17 en el cálido y 6 en el frío|Resultado.}}. {{Creemos que la temperatura influye en la germinación|Interpretación.}}.",
+          "cierre": "El verbo «creemos» avisa que no es un dato."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿Qué parte de un informe es cada frase?",
+        "items": [
+         [
+          "Medimos cada mañana a las ocho",
+          0
+         ],
+         [
+          "Usamos dos frascos de un litro",
+          0
+         ],
+         [
+          "El agua perdió 40 mililitros en tres días",
+          1
+         ],
+         [
+          "Aparecieron 12 caracoles en la zona húmeda",
+          1
+         ],
+         [
+          "Quizá el viento aceleró la pérdida",
+          2
+         ],
+         [
+          "Esto sugiere que prefieren la humedad",
+          2
+         ]
+        ],
+        "cajas": [
+         "Método",
+         "Resultado",
+         "Interpretación"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Partes de un artículo",
+        "texto": "Un informe científico separa el método, que cuenta cómo se hizo, de los resultados y de su interpretación."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Distinguir esas tres partes permite juzgar con criterio cualquier trabajo. Los datos son lo que se obtuvo, y la interpretación es lo que los autores piensan que significan. Palabras como sugiere, podría o creemos muestran que todavía hay margen de duda."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Método: cómo.",
+         "Resultado: qué se obtuvo.",
+         "Discusión: qué significa."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Leer una figura",
+      "ejemplo": {
+       "motor": "grafico",
+       "p": {
+        "items": [
+         {
+          "nombre": "Cubos de hielo que se derriten",
+          "x": "minutos",
+          "y": "hielo que queda (g)",
+          "series": [
+           {
+            "n": "metal",
+            "pts": [
+             [
+              0,
+              30
+             ],
+             [
+              3,
+              20
+             ],
+             [
+              6,
+              9
+             ],
+             [
+              9,
+              0
+             ]
+            ]
+           },
+           {
+            "n": "madera",
+            "pts": [
+             [
+              0,
+              30
+             ],
+             [
+              3,
+              26
+             ],
+             [
+              6,
+              21
+             ],
+             [
+              9,
+              17
+             ]
+            ]
+           }
+          ],
+          "marcas": [
+           [
+            9,
+            0,
+            "metal: ya no queda"
+           ]
+          ],
+          "cierre": "El hielo se derrite antes sobre metal que sobre madera."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "grafico_x",
+       "p": {
+        "consigna": "Leé los datos en el gráfico.",
+        "items": [
+         {
+          "nombre": "Semillas germinadas en frasco cálido",
+          "x": "día",
+          "y": "semillas",
+          "series": [
+           {
+            "n": "germinadas",
+            "pts": [
+             [
+              1,
+              0
+             ],
+             [
+              2,
+              3
+             ],
+             [
+              3,
+              9
+             ],
+             [
+              4,
+              14
+             ],
+             [
+              5,
+              17
+             ]
+            ]
+           }
+          ],
+          "marcas": [],
+          "cierre": "La mayoría germina entre el día 3 y el 4."
+         },
+         {
+          "nombre": "Agua que queda en un vaso al sol",
+          "x": "día",
+          "y": "mililitros",
+          "series": [
+           {
+            "n": "agua",
+            "pts": [
+             [
+              0,
+              200
+             ],
+             [
+              1,
+              170
+             ],
+             [
+              2,
+              145
+             ],
+             [
+              3,
+              120
+             ]
+            ]
+           }
+          ],
+          "marcas": [],
+          "cierre": "El agua disminuye por evaporación."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Figura o gráfico",
+        "texto": "Resume resultados de manera visual, y se entiende leyendo primero el título, los ejes y las unidades."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Un gráfico bien leído dice cuánto, cuándo y respecto de qué. Antes de comentar una subida o una bajada hay que mirar qué mide cada eje y desde qué valor empieza, porque una escala distinta puede agrandar visualmente una diferencia chica."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Título: de qué trata.",
+         "Ejes y unidades.",
+         "Comparar valores, no dibujos."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Qué se cambió y qué se midió",
+      "ejemplo": {
+       "motor": "experimento",
+       "p": {
+        "items": [
+         {
+          "nombre": "¿El material del plato cambia cuánto tarda en derretirse el hielo?",
+          "hip": "Sobre metal el hielo se derretirá antes que sobre madera.",
+          "ind": "el material del plato",
+          "dep": "los minutos que tarda en derretirse",
+          "ctl": "el mismo tamaño de cubo y el mismo lugar",
+          "a": [
+           "🍽️🧊",
+           "plato de metal",
+           9
+          ],
+          "b": [
+           "🪵🧊",
+           "tabla de madera",
+           21
+          ],
+          "u": "min",
+          "conc": "En este ensayo el metal aceleró el derretimiento."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "experimento_x",
+       "p": {
+        "consigna": "Reconocé las variables de cada estudio.",
+        "items": [
+         {
+          "nombre": "¿La temperatura influye en cuántas semillas germinan?",
+          "hip": "",
+          "ind": "la temperatura",
+          "dep": "la cantidad de semillas germinadas",
+          "ctl": "la misma especie, cantidad de agua y frasco",
+          "a": [
+           "",
+           "",
+           0
+          ],
+          "b": [
+           "",
+           "",
+           0
+          ],
+          "u": "",
+          "conc": ""
+         },
+         {
+          "nombre": "¿El viento cambia cuánta agua se evapora?",
+          "hip": "",
+          "ind": "la presencia de viento",
+          "dep": "los mililitros que se pierden",
+          "ctl": "el mismo recipiente y la misma cantidad inicial",
+          "a": [
+           "",
+           "",
+           0
+          ],
+          "b": [
+           "",
+           "",
+           0
+          ],
+          "u": "",
+          "conc": ""
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Alcance de un resultado",
+        "texto": "Un estudio permite afirmar algo sobre las condiciones que probó, sin generalizar a todos los casos posibles."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Para evaluar un artículo conviene identificar qué se cambió, qué se midió y qué se mantuvo igual. Si la prueba fue pequeña o se hizo una sola vez, la conclusión es provisoria y hace falta repetirla antes de darla por firme."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Variable que se cambia.",
+         "Variable que se mide.",
+         "Lo demás queda igual."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Resultado",
+      "definicion": "Es el dato que se obtuvo al observar o medir durante el estudio.",
+      "ejemplo": "Germinaron 17 de 20."
+     },
+     {
+      "concepto": "Interpretación",
+      "definicion": "Es la explicación que los autores proponen a partir de sus datos.",
+      "ejemplo": "La temperatura influiría."
+     },
+     {
+      "concepto": "Ejes de un gráfico",
+      "definicion": "Indican qué magnitud se representa y en qué unidad se mide.",
+      "ejemplo": "Minutos y gramos."
+     },
+     {
+      "concepto": "Alcance",
+      "definicion": "Señala hasta dónde se puede extender lo que un estudio encontró.",
+      "ejemplo": "Vale para lo probado."
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Qué cuenta cada parte de un artículo científico?",
+    "Buscá en un diario o revista una noticia sobre un estudio y separá un dato de una opinión.",
+    "Un estudio regó diez plantas con agua y diez con té: a los quince días midieron en promedio 12 cm y 11 cm. Explicá qué se puede concluir, con qué alcance y qué harías después.",
+    "Un aviso dice que un jabón elimina más bacterias porque se probó en una sola mano durante un día. Compará esa prueba con una bien diseñada y justificá tus cambios."
+   ],
+   "carpeta_nivel": [
+    "recordar",
+    "aplicar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "caso",
+    "caso"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Introducción: por qué; método: cómo; resultados: qué datos; discusión: qué significan.",
+     "El dato es una cifra o hecho comprobable; la opinión es una valoración del autor.",
+     "La diferencia es de 1 cm y puede deberse al azar: en este ensayo no se ve un efecto claro; habría que repetir con más plantas.",
+     "Una sola mano no permite comparar: hacen falta varias personas, otro jabón como control, el mismo lavado y repetir la medición."
+    ]
+   }
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "classify",
+    "p": "[[esquema]] Ubicá cada frase sobre la huerta.",
+    "o": {
+     "elementos": [
+      "El suelo está a 18 grados según el termómetro.",
+      "La lechuga midió 9 centímetros el lunes.",
+      "Seguro que las hormigas comen las hojas.",
+      "¿Qué horas de sol recibe la huerta?",
+      "¿Cuánta agua retiene cada cantero?",
+      "El cantero del fondo debe ser peor."
+     ],
+     "categorias": [
+      "Dato",
+      "Suposición",
+      "Pregunta abierta"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "La lechuga midió 9 centímetros el lunes.": "Dato",
+      "El suelo está a 18 grados según el termómetro.": "Dato",
+      "Seguro que las hormigas comen las hojas.": "Suposición",
+      "El cantero del fondo debe ser peor.": "Suposición",
+      "¿Cuánta agua retiene cada cantero?": "Pregunta abierta",
+      "¿Qué horas de sol recibe la huerta?": "Pregunta abierta"
+     }
+    },
+    "e": "Solo los datos tienen una medición detrás.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿Cuál es la pregunta que se puede investigar?",
+    "o": [
+     "B: | «¿Cuántas hojas caen del laurel | por semana en otoño?»",
+     "A: | «¿Es lindo | el laurel del patio?»",
+     "C: | «¿Merece el laurel | que lo cuiden?»"
+    ],
+    "r": {
+     "correcta": "B: | «¿Cuántas hojas caen del laurel | por semana en otoño?»"
+    },
+    "e": "Se puede contar.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Tocá la anotación que presenta una suposición como si fuera un dato.",
+    "o": {
+     "segmentos": [
+      "El martes había 3 centímetros de agua en el balde.",
+      "Está comprobado que anoche llovió fuerte porque lo imagino.",
+      "La foto del lunes muestra el balde vacío."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "Imaginar no comprueba nada.",
+    "n": "error"
+   },
+   {
+    "t": "keywords",
+    "p": "Un compañero dice: «Todos saben que el aula del fondo es la más fría, no hace falta medir». Respondele explicando qué falta.",
+    "o": {
+     "ayuda": "Escribí dos o tres oraciones."
+    },
+    "r": "Falta comprobarlo con datos: medir la temperatura de las aulas a la misma hora y varios días. Que muchos lo repitan no lo demuestra.",
+    "e": "Se valora que pida mediciones comparables y aclare que repetir no prueba.",
+    "n": "analizar"
+   }
+  ],
+  "2": [
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Ordená el plan para saber qué rincón del patio junta más calor.",
+    "o": [
+     "Escribir qué se quiere averiguar",
+     "Medir a la misma hora cinco días",
+     "Contar la conclusión y sus límites",
+     "Comparar los promedios",
+     "Elegir los rincones y el termómetro"
+    ],
+    "r": {
+     "orden": [
+      "Escribir qué se quiere averiguar",
+      "Elegir los rincones y el termómetro",
+      "Medir a la misma hora cinco días",
+      "Comparar los promedios",
+      "Contar la conclusión y sus límites"
+     ]
+    },
+    "e": "Primero el objetivo, al final la comunicación.",
+    "n": "analizar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] Uní cada falla del plan con su consecuencia.",
+    "o": {
+     "izquierda": [
+      "Medir un rincón a las 8 y otro a las 15",
+      "No repartir las tareas",
+      "No fijar plazos",
+      "No escribir el objetivo"
+     ],
+     "derecha": [
+      "El trabajo se atrasa sin que se note",
+      "Cada uno busca algo distinto",
+      "Algo queda sin hacer",
+      "Los datos no se pueden comparar"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Medir un rincón a las 8 y otro a las 15": "Los datos no se pueden comparar",
+      "No repartir las tareas": "Algo queda sin hacer",
+      "No fijar plazos": "El trabajo se atrasa sin que se note",
+      "No escribir el objetivo": "Cada uno busca algo distinto"
+     }
+    },
+    "e": "Cada falla rompe una parte del plan.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "¿Qué objetivo está mejor escrito?",
+    "o": [
+     "Comparar cuánta basura hay en dos cestos al final del día.",
+     "Hacer un buen trabajo sobre los cestos.",
+     "Ocuparse del tema de la basura de la escuela."
+    ],
+    "r": {
+     "correcta": "Comparar cuánta basura hay en dos cestos al final del día."
+    },
+    "e": "Tiene verbo, objeto y momento.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "La distribución de las tareas en el tiempo se llama ___ y la frase que dice qué se quiere averiguar es el ___.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "cronograma"
+      ],
+      [
+       "objetivo"
+      ]
+     ]
+    },
+    "e": "Las dos piezas centrales del plan.",
+    "n": "aplicar"
+   }
+  ],
+  "3": [
+   {
+    "t": "classify",
+    "p": "[[esquema]] Clasificá cada modelo.",
+    "o": {
+     "elementos": [
+      "Dibujo de las capas de la Tierra",
+      "Ecuación que predice el costo de la luz",
+      "Maqueta de un puente con palitos",
+      "Fórmula del área de un terreno",
+      "Torso desarmable del laboratorio",
+      "Diagrama de una pila"
+     ],
+     "categorias": [
+      "Físico",
+      "Gráfico",
+      "Matemático"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Maqueta de un puente con palitos": "Físico",
+      "Torso desarmable del laboratorio": "Físico",
+      "Dibujo de las capas de la Tierra": "Gráfico",
+      "Diagrama de una pila": "Gráfico",
+      "Fórmula del área de un terreno": "Matemático",
+      "Ecuación que predice el costo de la luz": "Matemático"
+     }
+    },
+    "e": "Se toca, se dibuja o se calcula.",
+    "n": "analizar"
+   },
+   {
+    "t": "numeric",
+    "p": "[[graficar:0,0;1,4;2,8;3,12|cm en el plano|m reales]] En este plano cada centímetro vale 4 metros. ¿Cuántos metros son 6 cm?",
+    "o": {},
+    "r": {
+     "acepta": [
+      "24"
+     ]
+    },
+    "e": "6 × 4 = 24.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] Un dibujo muestra un glóbulo rojo del tamaño de una moneda. ¿Qué indica?",
+    "o": [
+     "B: | «El glóbulo mide | lo mismo que una moneda.»",
+     "A: | «El modelo está ampliado | para poder verlo.»",
+     "C: | «El dibujo está reducido | para que entre.»"
+    ],
+    "r": {
+     "correcta": "A: | «El modelo está ampliado | para poder verlo.»"
+    },
+    "e": "Lo diminuto se representa agrandado.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Tocá la afirmación equivocada sobre los modelos.",
+    "o": {
+     "segmentos": [
+      "Un modelo deja detalles afuera.",
+      "Un buen modelo es idéntico a la realidad en todo.",
+      "Un modelo puede servir para predecir."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "Siempre simplifica.",
+    "n": "error"
+   }
+  ],
+  "4": [
+   {
+    "t": "classify",
+    "p": "[[experimento]] Un equipo quiere saber si el color de una botella cambia cuánto se calienta el agua. Ubicá cada elemento.",
+    "o": {
+     "elementos": [
+      "Temperatura del agua",
+      "Color de la botella",
+      "Cantidad de agua",
+      "Lugar donde se apoyan",
+      "Tiempo al sol"
+     ],
+     "categorias": [
+      "Cambia",
+      "Se mide",
+      "Queda igual"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Color de la botella": "Cambia",
+      "Temperatura del agua": "Se mide",
+      "Cantidad de agua": "Queda igual",
+      "Tiempo al sol": "Queda igual",
+      "Lugar donde se apoyan": "Queda igual"
+     }
+    },
+    "e": "Se cambia una sola cosa.",
+    "n": "analizar"
+   },
+   {
+    "t": "matching",
+    "p": "[[secuencia]] Uní cada parte del informe con la pregunta que responde.",
+    "o": {
+     "izquierda": [
+      "Introducción",
+      "Método",
+      "Resultados",
+      "Discusión"
+     ],
+     "derecha": [
+      "¿Qué se obtuvo?",
+      "¿Cómo se hizo?",
+      "¿Qué significa?",
+      "¿Por qué se investigó?"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Introducción": "¿Por qué se investigó?",
+      "Método": "¿Cómo se hizo?",
+      "Resultados": "¿Qué se obtuvo?",
+      "Discusión": "¿Qué significa?"
+     }
+    },
+    "e": "Cada parte tiene su función.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "[[graficar:0,20;5,27;10,33;15,41|minutos|temperatura (°C)]] Ubicá los datos de la botella negra al sol. Después marcá las frases que son resultados.",
+    "o": [
+     "La botella negra llegó a 41 °C.",
+     "La botella blanca llegó a 33 °C.",
+     "Llenamos las dos botellas con medio litro.",
+     "Creemos que el negro absorbe más luz."
+    ],
+    "r": {
+     "correctas": [
+      "La botella negra llegó a 41 °C.",
+      "La botella blanca llegó a 33 °C."
+     ]
+    },
+    "e": "Los resultados son datos medidos.",
+    "n": "analizar"
+   },
+   {
+    "t": "keywords",
+    "p": "Un informe probó dos botellas un solo día y concluye: «Todas las cosas negras siempre se calientan más». Explicá el problema y reescribí la conclusión.",
+    "o": {
+     "ayuda": "Escribí dos o tres oraciones."
+    },
+    "r": "Exagera el alcance: solo probó dos botellas un día. Mejor: en este ensayo, la botella negra se calentó más que la blanca.",
+    "e": "Se valora que señale la generalización y la limite a lo probado.",
+    "n": "error"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] Relámpago. ¿Qué parte del informe cuenta cómo se hizo?",
+    "o": [
+     "El método",
+     "La discusión",
+     "El resumen"
+    ],
+    "r": {
+     "correcta": "El método"
+    },
+    "e": "Permite repetir el trabajo.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Relámpago. Uní cada término con su ejemplo.",
+    "o": {
+     "izquierda": [
+      "dato",
+      "suposición",
+      "modelo",
+      "escala"
+     ],
+     "derecha": [
+      "midió 9 cm",
+      "debe ser el viento",
+      "una maqueta",
+      "1:100"
+     ]
+    },
+    "r": {
+     "pares": {
+      "dato": "midió 9 cm",
+      "suposición": "debe ser el viento",
+      "modelo": "una maqueta",
+      "escala": "1:100"
+     }
+    },
+    "e": "Las ideas de la misión.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "[[sopa]] Encontrá seis palabras de la misión.",
+    "o": [
+     "DATO",
+     "MODELO",
+     "ESCALA",
+     "METODO",
+     "FUENTE",
+     "PLAN"
+    ],
+    "r": {
+     "correctas": [
+      "DATO",
+      "MODELO",
+      "ESCALA",
+      "METODO",
+      "FUENTE",
+      "PLAN"
+     ]
+    },
+    "e": "Investigación.",
+    "n": "recordar"
+   },
+   {
+    "t": "true_false",
+    "p": "Relámpago. Si una explicación la repite todo el curso, ya está comprobada.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "Hace falta evidencia.",
+    "n": "error"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "¿Cuál de estas frases es un dato?",
+    "o": [
+     "El cantero recibió 5 horas de sol el jueves.",
+     "El cantero es el más lindo.",
+     "El cantero debe recibir poco sol."
+    ],
+    "r": {
+     "correcta": "El cantero recibió 5 horas de sol el jueves."
+    },
+    "e": "Hay una medición.",
+    "n": "analizar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "true_false",
+    "p": "Una fuente sin autor ni fecha es igual de confiable que un informe firmado.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "No se puede revisar su origen.",
+    "n": "analizar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "short_answer",
+    "p": "Ema cree que su planta se seca por el sol, pero todavía no comparó nada. ¿Cómo se llama esa explicación sin comprobar? (una palabra)",
+    "o": {},
+    "r": {
+     "acepta": [
+      "suposición",
+      "suposicion",
+      "hipótesis",
+      "hipotesis"
+     ]
+    },
+    "e": "Falta ponerla a prueba.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "ordering",
+    "p": "Ordená las tareas de una investigación.",
+    "o": [
+     "Analizarlos",
+     "Registrar los datos",
+     "Preparar la planilla",
+     "Definir el objetivo"
+    ],
+    "r": {
+     "orden": [
+      "Definir el objetivo",
+      "Preparar la planilla",
+      "Registrar los datos",
+      "Analizarlos"
+     ]
+    },
+    "e": "Sin registro no hay análisis.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "Un equipo cambia de instrumento a mitad del trabajo. ¿Qué corresponde?",
+    "o": [
+     "Borrar la planilla completa.",
+     "No decir nada y seguir.",
+     "Anotar el cambio y revisar si los datos se comparan."
+    ],
+    "r": {
+     "correcta": "Anotar el cambio y revisar si los datos se comparan."
+    },
+    "e": "El método debe mantenerse.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "fill_blank",
+    "p": "El documento que ordena las tareas por fecha es el ___.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "cronograma"
+      ]
+     ]
+    },
+    "e": "Organiza el tiempo.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "numeric",
+    "p": "En un plano a escala 1:100, un pasillo mide 12 cm. ¿Cuántos metros mide en la realidad?",
+    "o": {},
+    "r": {
+     "acepta": [
+      "12"
+     ]
+    },
+    "e": "12 × 100 = 1200 cm = 12 m.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "classify",
+    "p": "Clasificá.",
+    "o": {
+     "elementos": [
+      "Plano de una casa",
+      "Fórmula de la velocidad",
+      "Ecuación del consumo",
+      "Esquema de una flor"
+     ],
+     "categorias": [
+      "Modelo gráfico",
+      "Modelo matemático"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Plano de una casa": "Modelo gráfico",
+      "Fórmula de la velocidad": "Modelo matemático",
+      "Esquema de una flor": "Modelo gráfico",
+      "Ecuación del consumo": "Modelo matemático"
+     }
+    },
+    "e": "Se dibuja o se calcula.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "true_false",
+    "p": "Ningún modelo representa todos los detalles de la realidad.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Verdadero"
+    },
+    "e": "Todos simplifican.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "«Los datos sugieren que el viento acelera el secado.» ¿Qué parte del informe es?",
+    "o": [
+     "Título",
+     "Método",
+     "Interpretación"
+    ],
+    "r": {
+     "correcta": "Interpretación"
+    },
+    "e": "Propone un significado.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "matching",
+    "p": "Uní cada elemento de un estudio sobre secado de ropa.",
+    "o": {
+     "izquierda": [
+      "Se cambia",
+      "Se mide",
+      "Queda igual"
+     ],
+     "derecha": [
+      "tipo de tela",
+      "minutos hasta secarse",
+      "haber o no viento"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Se cambia": "haber o no viento",
+      "Se mide": "minutos hasta secarse",
+      "Queda igual": "tipo de tela"
+     }
+    },
+    "e": "Las tres clases de variables.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "fill_blank",
+    "p": "Antes de leer los valores de un gráfico hay que mirar qué dice cada ___ y en qué unidad está.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "eje"
+      ]
+     ]
+    },
+    "e": "Los ejes dicen qué se mide.",
+    "n": "aplicar"
+   }
+  ]
+ ],
+ "actualizar_preguntas": true
+}

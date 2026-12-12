@@ -1,0 +1,1715 @@
+{
+ "subject_id": "82e444b5-d2a1-481b-b874-f437d7c9449e",
+ "tema": 2,
+ "practica": "Actividades generales",
+ "examen_titulo": "Nivel jefe: nutrición humana",
+ "niveles": {
+  "1": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Cuánto se necesita de cada uno",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Dos grupos de nutrientes",
+          "cols": [
+           "Grupo",
+           "Incluye",
+           "Cantidad"
+          ],
+          "filas": [
+           [
+            "Macronutrientes",
+            "hidratos, proteínas, grasas",
+            "grande"
+           ],
+           [
+            "Micronutrientes",
+            "vitaminas y minerales",
+            "muy pequeña"
+           ],
+           [
+            "Agua",
+            "bebidas y alimentos",
+            "grande y diaria"
+           ]
+          ],
+          "cierre": "La cantidad no indica la importancia: todos hacen falta."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿Macronutriente o micronutriente?",
+        "items": [
+         [
+          "Glucosa de una fruta",
+          0
+         ],
+         [
+          "Proteínas de la carne",
+          0
+         ],
+         [
+          "Aceite de girasol",
+          0
+         ],
+         [
+          "Hierro de las lentejas",
+          1
+         ],
+         [
+          "Calcio del queso",
+          1
+         ],
+         [
+          "Vitamina A de la zanahoria",
+          1
+         ]
+        ],
+        "cajas": [
+         "Macronutriente",
+         "Micronutriente"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Macronutrientes y micronutrientes",
+        "texto": "Los primeros se necesitan en cantidades grandes y los segundos en cantidades muy pequeñas, pero ambos son imprescindibles."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Hidratos, proteínas y grasas aportan la mayor parte del material y la energía. Vitaminas y minerales no dan energía, pero permiten que muchas reacciones ocurran. El agua no entra en esas dos listas y también es indispensable."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Macro: mucho.",
+         "Micro: poco.",
+         "Agua: todos los días."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Qué hace cada nutriente",
+      "ejemplo": {
+       "motor": "clases",
+       "p": {
+        "items": [
+         {
+          "nombre": "Energía",
+          "texto": "El {{pan|alimento}} aporta {{almidón|hidrato de carbono}}, que se usa como {{combustible|función energética}}."
+         },
+         {
+          "nombre": "Construcción",
+          "texto": "El {{huevo|alimento}} aporta {{proteínas|nutriente}} para {{reparar tejidos|función estructural}}."
+         },
+         {
+          "nombre": "Regulación",
+          "texto": "Las {{frutas|alimento}} aportan {{vitaminas|nutriente}} que {{regulan procesos|función reguladora}}."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada nutriente con su función principal.",
+        "items": [
+         {
+          "pares": [
+           [
+            "Hidratos de carbono",
+            "dar energía rápida"
+           ],
+           [
+            "Proteínas",
+            "construir y reparar"
+           ],
+           [
+            "Grasas",
+            "reserva y membranas"
+           ],
+           [
+            "Vitaminas",
+            "regular reacciones"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "Calcio",
+            "formar huesos"
+           ],
+           [
+            "Hierro",
+            "transportar oxígeno"
+           ],
+           [
+            "Agua",
+            "transportar sustancias"
+           ],
+           [
+            "Fibra",
+            "ayudar al intestino"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Funciones de los nutrientes",
+        "texto": "Los nutrientes cumplen funciones energéticas, estructurales y reguladoras, y muchas veces uno participa en más de una."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Las proteínas, por ejemplo, forman parte de los músculos y además muchas actúan como enzimas. El calcio participa en huesos y dientes. Las grasas guardan energía y arman las membranas celulares. Por eso conviene pensar en el conjunto y no en un nutriente aislado."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Energética.",
+         "Estructural.",
+         "Reguladora."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Micronutrientes en alimentos",
+      "ejemplo": {
+       "motor": "revision",
+       "p": {
+        "items": [
+         {
+          "nombre": "Lo que anotó Nico",
+          "borrador": "El hierro da energía porque te sentís fuerte. La vitamina C sirve solo para no resfriarse. El calcio está únicamente en la leche.",
+          "criterios": [
+           [
+            "¿El hierro aporta energía como un macronutriente?",
+            false,
+            "No da energía: participa en el transporte de oxígeno."
+           ],
+           [
+            "¿La vitamina C tiene una sola función?",
+            false,
+            "También ayuda a absorber hierro y a formar colágeno."
+           ],
+           [
+            "¿El calcio está solo en la leche?",
+            false,
+            "También hay en quesos, yogur, sardinas y algunas verduras."
+           ]
+          ],
+          "final": "El hierro participa en el transporte de oxígeno; la vitamina C ayuda a absorberlo; el calcio está en lácteos y en otros alimentos."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "marcar_x",
+       "p": {
+        "consigna": "Tocá las combinaciones que aportan hierro y ayudan a aprovecharlo.",
+        "items": [
+         {
+          "texto": "[[Lentejas con tomate y naranja|1]] [[Gaseosa con caramelos|0]] [[Garbanzos con pimiento crudo|1]] [[Pan blanco solo|0]]"
+         },
+         {
+          "texto": "[[Espinaca con jugo de limón|1]] [[Agua sola|0]] [[Porotos con ensalada y kiwi|1]] [[Azúcar en el mate|0]]"
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Hierro y vitamina C",
+        "texto": "El hierro de los vegetales se absorbe mejor cuando en la misma comida hay alimentos ricos en vitamina C."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Legumbres y verduras de hoja tienen hierro, pero el cuerpo aprovecha solo una parte. Sumar tomate crudo, pimiento o un cítrico mejora esa absorción. Es un ejemplo de cómo los nutrientes trabajan juntos."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Legumbres aportan hierro.",
+         "Cítricos aportan vitamina C.",
+         "Juntos se aprovecha más."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Nutriente",
+      "definicion": "Sustancia de los alimentos que el cuerpo usa para vivir y crecer.",
+      "ejemplo": "almidón, hierro, agua"
+     },
+     {
+      "concepto": "Macronutrientes",
+      "definicion": "Son los hidratos, las proteínas y las grasas, que se necesitan en cantidades grandes.",
+      "ejemplo": "arroz, huevo, aceite"
+     },
+     {
+      "concepto": "Micronutrientes",
+      "definicion": "Son las vitaminas y los minerales, que se necesitan en cantidades muy pequeñas.",
+      "ejemplo": "hierro, calcio"
+     },
+     {
+      "concepto": "Función reguladora",
+      "definicion": "Es el trabajo que permite que las reacciones del cuerpo ocurran de manera adecuada.",
+      "ejemplo": "la vitamina K ayuda a coagular"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Qué diferencia hay entre macronutrientes y micronutrientes? Da dos ejemplos de cada uno.",
+    "Anotá lo que comiste en una merienda y señalá qué nutriente principal aporta cada alimento.",
+    "El almuerzo A es arroz blanco con manteca; el B es arroz con lentejas, zanahoria y una naranja. Compará qué nutrientes aporta cada uno y justificá cuál es más completo.",
+    "Una huerta escolar cosecha acelga, porotos y tomates. Explicá qué nutrientes aportan y qué relación hay entre comer el tomate crudo junto con los porotos."
+   ],
+   "carpeta_nivel": [
+    "recordar",
+    "aplicar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "caso",
+    "caso"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Macro en gran cantidad, como proteínas y grasas; micro en poca, como hierro y vitamina C.",
+     "Ejemplo: pan, hidratos; queso, proteínas y calcio; banana, hidratos y minerales.",
+     "A aporta sobre todo hidratos y grasa; B suma proteínas, fibra, hierro y vitaminas, por eso es más completo y aprovecha mejor el hierro.",
+     "La acelga aporta vitaminas y minerales, los porotos proteínas y hierro; la vitamina C del tomate ayuda a absorber ese hierro."
+    ]
+   }
+  },
+  "2": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "El recorrido del alimento",
+      "ejemplo": {
+       "motor": "recorrido",
+       "p": {
+        "recorrido": "digestion"
+       }
+      },
+      "ejercicio": {
+       "motor": "recorrido_x",
+       "p": {
+        "recorrido": "digestion",
+        "consigna": "Ordená el recorrido del alimento."
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Digestión",
+        "texto": "Es el conjunto de procesos que transforma los alimentos en moléculas pequeñas que el cuerpo puede incorporar."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Tiene una parte mecánica, como masticar y mezclar, y una parte química, hecha por enzimas. La mecánica aumenta la superficie y la química rompe las moléculas. Las dos trabajan juntas a lo largo del tubo digestivo."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Mecánica: trocea y mezcla.",
+         "Química: rompe moléculas.",
+         "Cada órgano aporta algo."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Enzimas y condiciones",
+      "ejemplo": {
+       "motor": "enzima",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "enzima_x",
+       "p": {
+        "consigna": "Predecí la actividad de la enzima."
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Actividad enzimática",
+        "texto": "Es la rapidez con la que una enzima transforma su sustrato, y depende de la temperatura y del pH."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Cada enzima tiene condiciones en las que trabaja mejor. Con temperaturas muy bajas trabaja mucho más lento, sin romperse. Con demasiado calor o con un pH muy distinto cambia de forma y deja de funcionar, porque el sustrato ya no encaja en ella."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Tiene un óptimo.",
+         "El frío la enlentece.",
+         "El calor la deforma."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Poner a prueba una enzima",
+      "ejemplo": {
+       "motor": "experimento",
+       "p": {
+        "items": [
+         {
+          "nombre": "¿El ananá fresco impide que cuaje la gelatina?",
+          "hip": "El ananá fresco, que tiene enzimas que cortan proteínas, impedirá que cuaje.",
+          "ind": "si el ananá está crudo o cocido",
+          "dep": "cuánta gelatina queda líquida",
+          "ctl": "la misma cantidad de gelatina, agua y fruta, y la misma heladera",
+          "a": [
+           "🍍",
+           "ananá crudo",
+           90
+          ],
+          "b": [
+           "🍲",
+           "ananá cocido",
+           5
+          ],
+          "u": "% líquida",
+          "conc": "La enzima del ananá crudo corta la proteína; al cocinarlo se desnaturaliza."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "experimento_x",
+       "p": {
+        "consigna": "Reconocé las variables de cada prueba.",
+        "items": [
+         {
+          "nombre": "¿El pH influye en cuánto digiere la pepsina una clara de huevo?",
+          "hip": "",
+          "ind": "el pH del líquido",
+          "dep": "cuánta clara queda sin digerir",
+          "ctl": "la misma cantidad de clara, enzima y temperatura",
+          "a": [
+           "",
+           "",
+           0
+          ],
+          "b": [
+           "",
+           "",
+           0
+          ],
+          "u": "",
+          "conc": ""
+         },
+         {
+          "nombre": "¿La temperatura cambia el trabajo de la amilasa?",
+          "hip": "",
+          "ind": "la temperatura",
+          "dep": "el tiempo que tarda en desaparecer el almidón",
+          "ctl": "la misma cantidad de saliva y de almidón",
+          "a": [
+           "",
+           "",
+           0
+          ],
+          "b": [
+           "",
+           "",
+           0
+          ],
+          "u": "",
+          "conc": ""
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Desnaturalización",
+        "texto": "Es el cambio de forma de una proteína, por calor o por pH, que le hace perder su función."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La gelatina está formada por proteínas que arman una red. Ciertas frutas crudas traen enzimas que la cortan y no la dejan cuajar. Al cocinar la fruta, la enzima pierde su forma, y entonces la gelatina se arma con normalidad."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Las enzimas son proteínas.",
+         "Pierden la forma con calor.",
+         "Sin forma no actúan."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Digestión química",
+      "definicion": "Es la ruptura de moléculas grandes en otras pequeñas por acción de enzimas.",
+      "ejemplo": "almidón → glucosa"
+     },
+     {
+      "concepto": "Amilasa",
+      "definicion": "Enzima presente en la saliva que empieza a cortar el almidón.",
+      "ejemplo": "pan en la boca"
+     },
+     {
+      "concepto": "Pepsina",
+      "definicion": "Enzima del estómago que corta proteínas y trabaja en un medio ácido.",
+      "ejemplo": "pH cercano a 2"
+     },
+     {
+      "concepto": "Bilis",
+      "definicion": "Líquido que separa las grasas en gotitas sin ser una enzima.",
+      "ejemplo": "facilita las lipasas"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Qué diferencia hay entre digestión mecánica y digestión química?",
+    "Hacé un esquema del tubo digestivo y anotá qué enzima o líquido actúa en tres lugares.",
+    "Dos vasos tienen gelatina: a uno le pusieron kiwi crudo y quedó líquido; al otro, kiwi hervido, y cuajó. Explicá qué muestra la prueba y por qué pasó eso.",
+    "Una persona mastica muy poco y traga trozos grandes. Explicá qué consecuencia tiene sobre el trabajo de las enzimas y compará con masticar bien."
+   ],
+   "carpeta_nivel": [
+    "recordar",
+    "aplicar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "caso",
+    "caso"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "La mecánica trocea y mezcla; la química rompe moléculas con enzimas.",
+     "Boca: amilasa; estómago: pepsina y ácido; intestino delgado: bilis y jugos con enzimas.",
+     "El kiwi crudo tiene enzimas que cortan la proteína de la gelatina; el calor las desnaturaliza y entonces puede cuajar.",
+     "Los trozos grandes ofrecen menos superficie y las enzimas tardan más; al masticar bien aumenta el contacto y la digestión es más eficaz."
+    ]
+   }
+  },
+  "3": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "El viaje después de absorberse",
+      "ejemplo": {
+       "motor": "recorrido",
+       "p": {
+        "items": [
+         {
+          "nombre": "Camino de la glucosa de una banana",
+          "ficha": "🍌",
+          "est": [
+           [
+            "Intestino delgado",
+            "〰️",
+            "la glucosa queda libre y toca las vellosidades",
+            "en la luz intestinal"
+           ],
+           [
+            "Vellosidad",
+            "🖐️",
+            "la célula la toma y la pasa al otro lado",
+            "atraviesa la pared"
+           ],
+           [
+            "Capilar",
+            "🩸",
+            "entra en la sangre",
+            "en la sangre"
+           ],
+           [
+            "Hígado",
+            "🟤",
+            "guarda una parte como glucógeno y deja seguir otra",
+            "regulada"
+           ],
+           [
+            "Célula muscular",
+            "💪",
+            "la usa para obtener energía",
+            "en uso"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená cada recorrido.",
+        "items": [
+         {
+          "lista": [
+           "Intestino delgado",
+           "Vellosidad",
+           "Capilar",
+           "Hígado",
+           "Célula muscular"
+          ]
+         },
+         {
+          "lista": [
+           "Grasa digerida",
+           "Célula de la vellosidad",
+           "Vaso linfático",
+           "Sangre",
+           "Tejido que la almacena"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Vías de absorción",
+        "texto": "La glucosa y los aminoácidos pasan a la sangre, mientras que la mayoría de las grasas entra primero en la linfa."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Lo que va por la sangre desde el intestino llega antes al hígado, que regula cuánto sigue hacia el resto del cuerpo. Las grasas toman otro camino: viajan por los vasos linfáticos y recién después se incorporan a la sangre."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Azúcares y aminoácidos: sangre.",
+         "Grasas: primero linfa.",
+         "El hígado regula."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Romper y construir",
+      "ejemplo": {
+       "motor": "clases",
+       "p": {
+        "items": [
+         {
+          "nombre": "Correr",
+          "texto": "Al correr, el cuerpo {{rompe glucosa|catabolismo}} y {{libera energía|para qué sirve}}."
+         },
+         {
+          "nombre": "Crecer",
+          "texto": "Al crecer, las células {{unen aminoácidos|anabolismo}} y {{gastan energía|lo que requiere}}."
+         },
+         {
+          "nombre": "Reserva",
+          "texto": "Después de comer, el hígado {{arma glucógeno|anabolismo}} que luego {{vuelve a romper|catabolismo}}."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿Catabolismo o anabolismo?",
+        "items": [
+         [
+          "Degradar glucosa en la mitocondria",
+          0
+         ],
+         [
+          "Usar grasas de reserva en una caminata",
+          0
+         ],
+         [
+          "Separar glucógeno en glucosas",
+          0
+         ],
+         [
+          "Fabricar proteínas de un músculo",
+          1
+         ],
+         [
+          "Formar tejido para cerrar una herida",
+          1
+         ],
+         [
+          "Unir glucosas en glucógeno",
+          1
+         ]
+        ],
+        "cajas": [
+         "Catabolismo",
+         "Anabolismo"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Metabolismo",
+        "texto": "Es el conjunto de reacciones químicas de las células, formado por el catabolismo y el anabolismo, que ocurren a la vez."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "El catabolismo rompe moléculas grandes y libera energía. El anabolismo arma moléculas grandes a partir de otras chicas y usa energía. No son momentos separados: en este instante el cuerpo hace las dos cosas en distintos lugares."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Catabolismo: rompe.",
+         "Anabolismo: construye.",
+         "Ocurren juntos."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Respiración celular",
+      "ejemplo": {
+       "motor": "transformar",
+       "p": {
+        "rotulo": "Ecuación",
+        "items": [
+         {
+          "nombre": "En palabras",
+          "antes": "Glucosa + oxígeno",
+          "inicio": "¿Qué se obtiene?",
+          "pasos": [
+           {
+            "v": "Glucosa + oxígeno → {{dióxido de carbono}}",
+            "txt": "El carbono sale en este gas."
+           },
+           {
+            "v": "Glucosa + oxígeno → dióxido de carbono + {{agua}}",
+            "txt": "El hidrógeno queda en el agua."
+           },
+           {
+            "v": "Glucosa + oxígeno → dióxido de carbono + agua + {{energía}}",
+            "txt": "La célula guarda parte para usarla."
+           }
+          ],
+          "cierre": "Así se obtiene energía utilizable en las mitocondrias."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_banco_x",
+       "p": {
+        "consigna": "Completá sobre la respiración celular.",
+        "items": [
+         {
+          "texto": "Ocurre en gran parte en las [[mitocondrias]] y necesita [[oxígeno]]."
+         },
+         {
+          "texto": "Produce agua y [[dióxido de carbono]], que la sangre lleva a los [[pulmones]]."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Respiración celular",
+        "texto": "Es el proceso por el que las células obtienen energía de la glucosa usando oxígeno, principalmente en las mitocondrias."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "No es lo mismo que respirar aire. Los pulmones toman oxígeno y expulsan dióxido de carbono, pero la transformación ocurre dentro de cada célula. La sangre comunica las dos cosas llevando y trayendo gases."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Entra glucosa y oxígeno.",
+         "Sale CO₂ y agua.",
+         "Se obtiene energía."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Vellosidades",
+      "definicion": "Son pliegues diminutos del intestino que aumentan la superficie de absorción.",
+      "ejemplo": "como dedos"
+     },
+     {
+      "concepto": "Catabolismo",
+      "definicion": "Reúne todas las reacciones que rompen moléculas grandes y liberan energía utilizable.",
+      "ejemplo": "degradar glucosa"
+     },
+     {
+      "concepto": "Anabolismo",
+      "definicion": "Reúne todas las reacciones que construyen moléculas grandes a partir de otras chicas.",
+      "ejemplo": "armar proteínas"
+     },
+     {
+      "concepto": "Respiración celular",
+      "definicion": "Obtiene energía de la glucosa con oxígeno dentro de las células.",
+      "ejemplo": "en las mitocondrias de las células"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Qué es el metabolismo y cuáles son sus dos partes?",
+    "Dibujá una vellosidad y explicá con flechas qué pasa a la sangre y qué a la linfa.",
+    "Durante un partido, Tomi usa mucha glucosa y respira más rápido. Explicá qué relación hay entre esas dos cosas y qué función cumple la sangre.",
+    "Después de una lesión, el cuerpo repara un músculo y a la vez camina y piensa. Compará qué reacciones serían anabólicas y cuáles catabólicas, y justificá."
+   ],
+   "carpeta_nivel": [
+    "recordar",
+    "aplicar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "caso",
+    "caso"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Es el conjunto de reacciones celulares: catabolismo, que rompe, y anabolismo, que construye.",
+     "A la sangre pasan azúcares y aminoácidos; a la linfa, la mayoría de las grasas.",
+     "Las células obtienen energía de la glucosa usando oxígeno; la sangre lleva ambos y retira el dióxido de carbono, por eso se respira más rápido.",
+     "Reparar fibras une aminoácidos y gasta energía, es anabólico; obtener esa energía rompiendo glucosa es catabólico; ocurren a la vez."
+    ]
+   }
+  },
+  "4": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Armar el plato",
+      "ejemplo": {
+       "motor": "plato",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "plato_x",
+       "p": {
+        "consigna": "Ubicá cada alimento en su grupo."
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Plato saludable",
+        "texto": "Es una guía visual que muestra en qué proporción conviene incluir cada grupo de alimentos en lo habitual."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "No es una receta ni una medida exacta: sirve para mirar el conjunto. Las verduras y frutas ocupan la mayor porción, acompañadas por cereales y legumbres, y por una parte menor de lácteos, carnes, huevos y aceites. El agua es la bebida principal."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Variedad de grupos.",
+         "Más verduras y frutas.",
+         "Agua para tomar."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Leer el envase",
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "Envase",
+        "items": [
+         {
+          "nombre": "Galletitas",
+          "texto": "{{Harina de trigo|Primer lugar: es lo que más hay.}}, {{azúcar|Segundo lugar: también hay bastante.}}, aceite, {{sal|Hacia el final: hay poca.}}.",
+          "cierre": "El orden va de mayor a menor cantidad."
+         },
+         {
+          "nombre": "Jugo en caja",
+          "texto": "{{Agua|Es el componente principal.}}, {{azúcar|Aparece antes que la fruta.}}, {{jugo de naranja|Hay menos jugo que azúcar.}}, aromatizante.",
+          "cierre": "El dibujo de naranjas del frente no dice cuánta fruta hay."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí la conclusión correcta sobre cada envase.",
+        "items": [
+         {
+          "cons": "«Ingredientes: azúcar, cacao, leche en polvo.»",
+          "ops": [
+           "Lo que más hay es azúcar.",
+           "Lo que más hay es cacao.",
+           "Hay partes iguales."
+          ],
+          "ayuda": "Mirá el primero."
+         },
+         {
+          "cons": "El frente dice «con frutas» y la fruta figura última en la lista.",
+          "ops": [
+           "Tiene muy poca fruta.",
+           "Es casi todo fruta.",
+           "No tiene otros ingredientes."
+          ],
+          "ayuda": "El último es el que menos hay."
+         },
+         {
+          "cons": "Un paquete tiene un sello de exceso en sodio.",
+          "ops": [
+           "Tiene mucho sodio.",
+           "No tiene nada de sal.",
+           "Es el más nutritivo."
+          ],
+          "ayuda": "El sello avisa un exceso."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Etiquetado",
+        "texto": "La lista de ingredientes y los sellos informan qué tiene un producto envasado y ayudan a compararlo con otros."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "El frente del envase busca llamar la atención. La información útil está en la lista, ordenada de mayor a menor, y en los sellos de advertencia. Comparar dos productos parecidos permite elegir con datos."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Primer ingrediente: el principal.",
+         "Sellos: excesos.",
+         "Comparar parecidos."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Planear con variedad",
+      "ejemplo": {
+       "motor": "ciclo",
+       "p": {
+        "items": [
+         {
+          "nombre": "Menú",
+          "et": [
+           [
+            "Mirar",
+            "👀",
+            "se revisa qué hay en casa y qué está de estación"
+           ],
+           [
+            "Elegir",
+            "📝",
+            "se arman comidas con distintos grupos"
+           ],
+           [
+            "Variar",
+            "🔄",
+            "se alternan legumbres, verduras, carnes y cereales"
+           ],
+           [
+            "Revisar",
+            "✅",
+            "se nota qué grupo faltó y se ajusta la semana siguiente"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "escribir_x",
+       "p": {
+        "consigna": "Proponé una comida variada.",
+        "items": [
+         {
+          "cons": "Escribí una cena con al menos tres grupos de alimentos y decí cuáles son.",
+          "criterios": [
+           {
+            "txt": "Nombrás al menos tres alimentos",
+            "min": 12
+           },
+           {
+            "txt": "Decís a qué grupo pertenecen",
+            "re": "verdura|fruta|cereal|legumbre|lácteo|lacteo|carne|huevo|aceite"
+           }
+          ],
+          "modelo": "Tarta de acelga (verduras), con huevo (huevo y carnes) y una masa integral (cereales), y agua para tomar."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Variedad",
+        "texto": "Significa incluir a lo largo de los días alimentos de distintos grupos y colores, para cubrir distintos nutrientes."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "No existe un alimento que aporte por sí solo todos los nutrientes. Alternar lo que se come permite que lo que falta en una comida aparezca en otra. La cultura, los gustos, la estación y lo que hay disponible también forman parte de esas elecciones."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Distintos grupos.",
+         "Alternar en la semana.",
+         "Frutas de estación."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Dieta equilibrada",
+      "definicion": "Es la alimentación habitual variada, en proporciones adecuadas y con agua.",
+      "ejemplo": "mirar la semana"
+     },
+     {
+      "concepto": "Lista de ingredientes",
+      "definicion": "Ordena los componentes de un envasado de mayor a menor cantidad.",
+      "ejemplo": "primero: el que más hay"
+     },
+     {
+      "concepto": "Sello de advertencia",
+      "definicion": "Avisa que un producto tiene exceso de algún componente.",
+      "ejemplo": "exceso en sodio"
+     },
+     {
+      "concepto": "Variedad",
+      "definicion": "Permite cubrir nutrientes distintos al alternar los grupos de alimentos en la semana.",
+      "ejemplo": "legumbres y verduras"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Qué muestra el plato saludable y para qué sirve?",
+    "Copiá la lista de ingredientes de un envase de tu casa y marcá los tres primeros.",
+    "Yogur A: leche, fermentos. Yogur B: leche, azúcar, colorante, fermentos. Compará las dos listas y explicá qué indica el orden para elegir uno de todos los días.",
+    "En el kiosco de la escuela solo hay gaseosas y alfajores. Explicá qué problema trae si es la merienda habitual y compará dos propuestas para mejorarlo."
+   ],
+   "carpeta_nivel": [
+    "recordar",
+    "aplicar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "caso",
+    "caso"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Muestra la proporción aproximada de cada grupo de alimentos y el agua como bebida.",
+     "Los tres primeros son los ingredientes que están en mayor cantidad.",
+     "El A tiene solo leche y fermentos; el B suma azúcar en segundo lugar, o sea en buena cantidad, y colorante: para todos los días conviene el A.",
+     "Si es habitual aporta mucha azúcar y poca variedad; sumar fruta y agua o yogur sin azúcar mejora el aporte de vitaminas y calcio."
+    ]
+   }
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "classify",
+    "p": "[[plato]] Ubicá cada alimento en su grupo.",
+    "o": {
+     "elementos": [
+      "merluza",
+      "brócoli",
+      "arvejas",
+      "avena",
+      "ricota",
+      "mandarina"
+     ],
+     "categorias": [
+      "Verduras y frutas",
+      "Legumbres y cereales",
+      "Lácteos, carnes y huevos"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "brócoli": "Verduras y frutas",
+      "mandarina": "Verduras y frutas",
+      "avena": "Legumbres y cereales",
+      "arvejas": "Legumbres y cereales",
+      "ricota": "Lácteos, carnes y huevos",
+      "merluza": "Lácteos, carnes y huevos"
+     }
+    },
+    "e": "Cada grupo aporta distintos nutrientes.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] Uní cada falta con el problema que puede traer.",
+    "o": {
+     "izquierda": [
+      "Muy poco hierro",
+      "Muy poco calcio",
+      "Muy poca fibra",
+      "Muy poca agua"
+     ],
+     "derecha": [
+      "intestino más lento",
+      "huesos más débiles",
+      "menos transporte de oxígeno",
+      "deshidratación"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Muy poco hierro": "menos transporte de oxígeno",
+      "Muy poco calcio": "huesos más débiles",
+      "Muy poca fibra": "intestino más lento",
+      "Muy poca agua": "deshidratación"
+     }
+    },
+    "e": "Cada nutriente sostiene una función.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Tocá la afirmación equivocada.",
+    "o": {
+     "segmentos": [
+      "Las proteínas sirven para construir tejidos.",
+      "Las vitaminas son la principal fuente de energía.",
+      "Las grasas forman parte de las membranas."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "Las vitaminas regulan; no aportan energía.",
+    "n": "error"
+   },
+   {
+    "t": "keywords",
+    "p": "Una amiga come lentejas porque tienen hierro, pero toma siempre té junto con ellas. Proponé un cambio y explicá por qué ayuda.",
+    "o": {
+     "ayuda": "Escribí dos o tres oraciones."
+    },
+    "r": "Sumar un alimento con vitamina C, como tomate crudo o una naranja, mejora la absorción del hierro vegetal; el té conviene tomarlo lejos de la comida.",
+    "e": "Se valora que sume vitamina C y lo relacione con la absorción del hierro.",
+    "n": "analizar"
+   }
+  ],
+  "2": [
+   {
+    "t": "ordering",
+    "p": "[[recorrido:digestion]] Ordená el camino del alimento.",
+    "o": [
+     "Ano",
+     "Esófago",
+     "Estómago",
+     "Intestino grueso",
+     "Boca",
+     "Intestino delgado"
+    ],
+    "r": {
+     "orden": [
+      "Boca",
+      "Esófago",
+      "Estómago",
+      "Intestino delgado",
+      "Intestino grueso",
+      "Ano"
+     ]
+    },
+    "e": "El recorrido del tubo digestivo.",
+    "n": "analizar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] Ubicá cada acción según el tipo de digestión.",
+    "o": {
+     "elementos": [
+      "La lipasa corta grasas",
+      "La amilasa corta almidón",
+      "Triturar con los dientes",
+      "Mezclar en el estómago",
+      "La pepsina corta proteínas"
+     ],
+     "categorias": [
+      "Mecánica",
+      "Química"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Triturar con los dientes": "Mecánica",
+      "Mezclar en el estómago": "Mecánica",
+      "La amilasa corta almidón": "Química",
+      "La pepsina corta proteínas": "Química",
+      "La lipasa corta grasas": "Química"
+     }
+    },
+    "e": "Una trocea; la otra rompe moléculas.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿En qué tubo desaparece antes el almidón?",
+    "o": [
+     "B: | «Saliva | hervida antes.»",
+     "C: | «Saliva | casi congelada.»",
+     "A: | «Saliva | a 37 °C.»"
+    ],
+    "r": {
+     "correcta": "A: | «Saliva | a 37 °C.»"
+    },
+    "e": "La amilasa trabaja mejor a la temperatura del cuerpo.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "El huevo del almuerzo llega al estómago: allí lo empieza a cortar la enzima ___, que trabaja en un medio ___.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "pepsina"
+      ],
+      [
+       "ácido"
+      ]
+     ]
+    },
+    "e": "Necesita pH bajo.",
+    "n": "aplicar"
+   }
+  ],
+  "3": [
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Ordená el camino de un aminoácido desde un pedazo de queso.",
+    "o": [
+     "El aminoácido atraviesa la vellosidad",
+     "Pasa por el hígado",
+     "La proteína se digiere",
+     "Viaja por la sangre",
+     "Una célula arma su propia proteína"
+    ],
+    "r": {
+     "orden": [
+      "La proteína se digiere",
+      "El aminoácido atraviesa la vellosidad",
+      "Viaja por la sangre",
+      "Pasa por el hígado",
+      "Una célula arma su propia proteína"
+     ]
+    },
+    "e": "Digestión, absorción, transporte y uso.",
+    "n": "analizar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] Clasificá cada proceso.",
+    "o": {
+     "elementos": [
+      "Degradar grasas de reserva",
+      "Armar glucógeno",
+      "Construir tejido muscular",
+      "Romper glucosa"
+     ],
+     "categorias": [
+      "Catabolismo",
+      "Anabolismo"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Degradar grasas de reserva": "Catabolismo",
+      "Romper glucosa": "Catabolismo",
+      "Construir tejido muscular": "Anabolismo",
+      "Armar glucógeno": "Anabolismo"
+     }
+    },
+    "e": "Romper libera; construir gasta.",
+    "n": "analizar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Uní cada parte con su tarea.",
+    "o": {
+     "izquierda": [
+      "vellosidad",
+      "mitocondria",
+      "hígado",
+      "linfa"
+     ],
+     "derecha": [
+      "obtiene energía",
+      "absorbe",
+      "lleva grasas",
+      "regula la glucosa"
+     ]
+    },
+    "r": {
+     "pares": {
+      "vellosidad": "absorbe",
+      "mitocondria": "obtiene energía",
+      "hígado": "regula la glucosa",
+      "linfa": "lleva grasas"
+     }
+    },
+    "e": "Cada una cumple una función.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "Una persona tiene dañadas muchas vellosidades. ¿Qué cabe esperar?",
+    "o": [
+     "Digiere el almidón solo en la boca.",
+     "Absorbe menos nutrientes aunque coma variado.",
+     "Respira menos aire por minuto."
+    ],
+    "r": {
+     "correcta": "Absorbe menos nutrientes aunque coma variado."
+    },
+    "e": "Hay menos superficie para absorber.",
+    "n": "analizar"
+   }
+  ],
+  "4": [
+   {
+    "t": "classify",
+    "p": "[[plato]] Armá el plato de un almuerzo escolar.",
+    "o": {
+     "elementos": [
+      "ensalada de repollo",
+      "durazno",
+      "huevo duro",
+      "polenta",
+      "garbanzos",
+      "aceite de oliva"
+     ],
+     "categorias": [
+      "Verduras y frutas",
+      "Legumbres y cereales",
+      "Lácteos, carnes y huevos",
+      "Aceites y semillas"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "ensalada de repollo": "Verduras y frutas",
+      "durazno": "Verduras y frutas",
+      "polenta": "Legumbres y cereales",
+      "garbanzos": "Legumbres y cereales",
+      "huevo duro": "Lácteos, carnes y huevos",
+      "aceite de oliva": "Aceites y semillas"
+     }
+    },
+    "e": "Variedad de grupos en una comida.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tokens",
+    "p": "[[oracion:Dato,Conclusión]] Armá la idea correcta sobre las etiquetas.",
+    "o": {
+     "fichas": [
+      "El primer ingrediente",
+      "más cantidad tiene.",
+      "es el que"
+     ]
+    },
+    "r": {
+     "soluciones": [
+      [
+       "El primer ingrediente",
+       "es el que",
+       "más cantidad tiene."
+      ]
+     ]
+    },
+    "e": "La lista va de mayor a menor.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "¿Qué conviene mirar para comparar dos cereales de desayuno?",
+    "o": [
+     "Los sellos de advertencia.",
+     "El personaje dibujado en la caja.",
+     "La lista de ingredientes.",
+     "El color del envase."
+    ],
+    "r": {
+     "correctas": [
+      "La lista de ingredientes.",
+      "Los sellos de advertencia."
+     ]
+    },
+    "e": "El dibujo y el color no informan.",
+    "n": "analizar"
+   },
+   {
+    "t": "keywords",
+    "p": "Un video asegura que hay que dejar de comer todos los cereales y legumbres para estar sano. Evaluá esa idea.",
+    "o": {
+     "ayuda": "Escribí dos o tres oraciones."
+    },
+    "r": "No conviene eliminar grupos enteros: cereales y legumbres aportan energía, fibra, proteínas y minerales; los cambios grandes se consultan con profesionales de salud.",
+    "e": "Se valora que rechace eliminar grupos, diga qué aportan y sugiera consultar.",
+    "n": "analizar"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] Relámpago. ¿Qué enzima empieza a actuar en la boca?",
+    "o": [
+     "Pepsina",
+     "Tripsina",
+     "Amilasa"
+    ],
+    "r": {
+     "correcta": "Amilasa"
+    },
+    "e": "Corta el almidón.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Relámpago. En el almuerzo del comedor hay varios alimentos. Uní cada nutriente con un alimento que lo aporta.",
+    "o": {
+     "izquierda": [
+      "proteína",
+      "grasa",
+      "calcio",
+      "fibra"
+     ],
+     "derecha": [
+      "huevo",
+      "aceite",
+      "queso",
+      "acelga"
+     ]
+    },
+    "r": {
+     "pares": {
+      "proteína": "huevo",
+      "grasa": "aceite",
+      "calcio": "queso",
+      "fibra": "acelga"
+     }
+    },
+    "e": "Fuentes habituales.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "[[sopa]] Encontrá seis palabras de la misión.",
+    "o": [
+     "ENZIMA",
+     "HIERRO",
+     "CALCIO",
+     "PLATO",
+     "BILIS",
+     "LINFA"
+    ],
+    "r": {
+     "correctas": [
+      "ENZIMA",
+      "HIERRO",
+      "CALCIO",
+      "PLATO",
+      "BILIS",
+      "LINFA"
+     ]
+    },
+    "e": "Nutrición.",
+    "n": "recordar"
+   },
+   {
+    "t": "true_false",
+    "p": "Relámpago. La bilis es una enzima que corta las grasas.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "Las separa en gotitas, pero no es enzima.",
+    "n": "error"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "Un deportista quiere reparar sus músculos después de entrenar. ¿Qué macronutriente cumple esa función?",
+    "o": [
+     "Vitamina C",
+     "Proteína",
+     "Hierro"
+    ],
+    "r": {
+     "correcta": "Proteína"
+    },
+    "e": "Se necesita en cantidad grande.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "classify",
+    "p": "Ubicá cada nutriente según su función principal.",
+    "o": {
+     "elementos": [
+      "almidón",
+      "azúcar",
+      "vitamina A",
+      "yodo"
+     ],
+     "categorias": [
+      "Energía",
+      "Regulación"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "almidón": "Energía",
+      "vitamina A": "Regulación",
+      "azúcar": "Energía",
+      "yodo": "Regulación"
+     }
+    },
+    "e": "Unos dan energía; otros regulan.",
+    "n": "analizar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "fill_blank",
+    "p": "En un análisis le dicen a Ana que su sangre lleva poco oxígeno porque le falta el mineral de la hemoglobina: el ___.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "hierro"
+      ]
+     ]
+    },
+    "e": "Lleva oxígeno.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "ordering",
+    "p": "Ordená las estaciones que recorre un bocado de tarta.",
+    "o": [
+     "Estómago",
+     "Intestino delgado",
+     "Boca",
+     "Esófago"
+    ],
+    "r": {
+     "orden": [
+      "Boca",
+      "Esófago",
+      "Estómago",
+      "Intestino delgado"
+     ]
+    },
+    "e": "Camino del alimento.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "¿Qué le pasa a una enzima que se hierve?",
+    "o": [
+     "Trabaja el doble de rápido.",
+     "Cambia de forma y deja de actuar.",
+     "Se convierte en glucosa."
+    ],
+    "r": {
+     "correcta": "Cambia de forma y deja de actuar."
+    },
+    "e": "Se desnaturaliza.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "true_false",
+    "p": "Después de cortar una molécula de almidón, la amilasa queda gastada y no puede volver a actuar.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "Pueden actuar muchas veces.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "short_answer",
+    "p": "Al mirar el intestino con lupa se ven miles de salientes como deditos que aumentan el contacto. ¿Cómo se llaman? (una palabra)",
+    "o": {},
+    "r": {
+     "acepta": [
+      "vellosidades",
+      "las vellosidades",
+      "microvellosidades"
+     ]
+    },
+    "e": "Aumentan el contacto.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "matching",
+    "p": "Uní cada concepto.",
+    "o": {
+     "izquierda": [
+      "catabolismo",
+      "anabolismo",
+      "absorción"
+     ],
+     "derecha": [
+      "construye moléculas",
+      "pasa a la sangre o linfa",
+      "libera energía"
+     ]
+    },
+    "r": {
+     "pares": {
+      "catabolismo": "libera energía",
+      "anabolismo": "construye moléculas",
+      "absorción": "pasa a la sangre o linfa"
+     }
+    },
+    "e": "Procesos distintos.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "Mientras una célula muscular trabaja con glucosa y oxígeno, ¿qué desechos produce además de energía?",
+    "o": [
+     "Dióxido de carbono y agua",
+     "Grasa y nitrógeno",
+     "Oxígeno y almidón"
+    ],
+    "r": {
+     "correcta": "Dióxido de carbono y agua"
+    },
+    "e": "Son sus desechos.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "En la lista «azúcar, harina, cacao», ¿qué hay en mayor cantidad?",
+    "o": [
+     "Harina",
+     "Azúcar",
+     "Cacao"
+    ],
+    "r": {
+     "correcta": "Azúcar"
+    },
+    "e": "El primero es el principal.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "true_false",
+    "p": "Una alimentación equilibrada se evalúa por lo habitual y no por una sola comida.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Verdadero"
+    },
+    "e": "Importa el conjunto.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "fill_blank",
+    "p": "En el recreo hace calor y querés hidratarte sin sumar azúcar: la bebida más conveniente es el ___.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "agua"
+      ]
+     ]
+    },
+    "e": "Hidrata sin agregados.",
+    "n": "aplicar"
+   }
+  ]
+ ],
+ "actualizar_preguntas": true
+}

@@ -1,0 +1,237 @@
+{
+ "slug": "cni2-m1-n3",
+ "step_id": "a185252a-7b1c-4af5-9018-6c4b040148f8",
+ "materia": "Ciencias Naturales Integradas II",
+ "titulo": "Modelos y escalas: representar lo que no entra",
+ "sub": "Ciencias Naturales Integradas II · Misión 1 · Nivel 3",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Teo mandó una foto de la maqueta del sistema solar.",
+    "Los planetas quedaban pegados unos a otros.",
+    "Le preguntaron si en el cielo es así.",
+    "No: la maqueta es un *modelo*, y muestra algunas cosas y otras no."
+   ],
+   "contacto": {
+    "nombre": "Teo",
+    "emoji": "👦"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "En la maqueta, Júpiter está al lado de la Tierra."
+    },
+    {
+     "yo": true,
+     "txt": "¿Y en el cielo también? 🤔"
+    },
+    {
+     "yo": false,
+     "txt": "Ni cerca. Es un modelo."
+    }
+   ],
+   "titulo": "MODELOS Y ESCALAS",
+   "sub": "lo que muestran y lo que no"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "La ciencia usa modelos para estudiar lo enorme, lo diminuto o lo lento.",
+    "Un *modelo* simplifica: se queda con lo que importa para una pregunta."
+   ],
+   "palabra": "Modelo científico",
+   "texto": "Representación simplificada que ayuda a explicar o predecir algo de la realidad",
+   "emoji": "🌐"
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "Un globo terráqueo muestra bien la forma de los continentes.",
+    "Un mapa plano deja ver todo el mundo de un vistazo, pero deforma algunos tamaños.",
+    "Ninguno es la Tierra.",
+    "Cada uno sirve para preguntas distintas."
+   ],
+   "a": {
+    "cab": "GLOBO",
+    "texto": "Respeta mejor las formas.",
+    "emoji": "🌍",
+    "estilo": "piedra"
+   },
+   "b": {
+    "cab": "MAPA PLANO",
+    "texto": "Se ve todo, con deformaciones.",
+    "emoji": "🗺️"
+   },
+   "signo": "≠",
+   "def": {
+    "cab": "CLAVE",
+    "texto": "Cada modelo tiene límites"
+   }
+  },
+  {
+   "t": "escala",
+   "voz": [
+    "Para comparar tamaños conviene ordenar de menor a mayor. Una bacteria se mide en millonésimas de metro.",
+    "Una hormiga, en milímetros.",
+    "Una persona, en metros.",
+    "Cada paso cambia muchísimo de tamaño."
+   ],
+   "titulo": "ÓRDENES DE MAGNITUD",
+   "items": [
+    {
+     "txt": "bacteria",
+     "emoji": "🦠",
+     "valor": 1
+    },
+    {
+     "txt": "hormiga",
+     "emoji": "🐜",
+     "valor": 2
+    },
+    {
+     "txt": "persona",
+     "emoji": "🧍",
+     "valor": 3
+    },
+    {
+     "txt": "cerro",
+     "emoji": "⛰️",
+     "valor": 4
+    }
+   ]
+  },
+  {
+   "t": "zoom",
+   "voz": [
+    "La escala dice cuántas veces se achicó o agrandó algo. Probemos con un plano a escala uno en cien.",
+    "En el plano, el aula mide ocho centímetros.",
+    "Cada centímetro vale cien centímetros reales, o sea un metro. Por eso el aula mide ocho metros."
+   ],
+   "niveles": [
+    {
+     "emoji": "📐",
+     "txt": "Escala 1:100"
+    },
+    {
+     "emoji": "📄",
+     "txt": "Plano: 8 cm"
+    },
+    {
+     "emoji": "🏫",
+     "txt": "Real: 8 m"
+    }
+   ]
+  },
+  {
+   "t": "balanza",
+   "voz": [
+    "Todo modelo gana algo y pierde algo.",
+    "A favor: permite ver lo que no se ve y hacer pruebas sin riesgo.",
+    "En contra: deja detalles afuera y puede confundir si se toma al pie de la letra."
+   ],
+   "izq": {
+    "cab": "AYUDA",
+    "items": [
+     "deja ver",
+     "deja probar"
+    ]
+   },
+   "der": {
+    "cab": "LIMITA",
+    "items": [
+     "omite cosas",
+     "confunde"
+    ]
+   },
+   "gana": "izq"
+  },
+  {
+   "t": "completa",
+   "voz": [
+    "Probemos con un dibujo a escala uno en diez. Una rama mide tres centímetros en el papel.",
+    "¿Cuánto mide de verdad? Multiplicá por diez.",
+    "Treinta centímetros: cada centímetro del dibujo vale diez reales."
+   ],
+   "antes": "Dibujo 1:10: 3 cm en el papel son",
+   "despues": "reales.",
+   "opciones": [
+    "30 cm",
+    "3 m",
+    "13 cm"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores con modelos.",
+    "Pensar que las cosas son tal cual el dibujo, con esos colores y distancias.",
+    "Comparar dos tamaños sin leer la escala.",
+    "Y pedirle a un modelo respuestas para las que no fue hecho."
+   ],
+   "items": [
+    {
+     "mal": "Creer que el modelo es la cosa real",
+     "bien": "Es una representación"
+    },
+    {
+     "mal": "Comparar sin mirar la escala",
+     "bien": "Leerla antes de medir"
+    },
+    {
+     "mal": "Usar un modelo para todo",
+     "bien": "Cada uno responde algo"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "Si el plano está a escala uno en cien, ¿cuánto son cinco centímetros?",
+    "Cinco metros: cinco por cien da quinientos centímetros."
+   ],
+   "pregunta": "En un plano 1:100, 5 cm equivalen a…",
+   "opciones": [
+    "5 metros",
+    "50 metros",
+    "5 centímetros"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos.",
+    "Un *modelo* representa una parte de la realidad.",
+    "Siempre deja algo afuera.",
+    "La *escala* dice cuánto cambió el tamaño.",
+    "Para la medida real, se multiplica.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "MODELO",
+     "representa y simplifica"
+    ],
+    [
+     "LÍMITES",
+     "omite cosas"
+    ],
+    [
+     "ESCALA",
+     "cuánto se achicó o agrandó"
+    ],
+    [
+     "CÁLCULO",
+     "medida × escala"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

@@ -1,0 +1,245 @@
+{
+ "slug": "cni2-m2-n3",
+ "step_id": "8340b6fd-dc5b-4066-a0fb-a15710281a9c",
+ "materia": "Ciencias Naturales Integradas II",
+ "titulo": "Absorción y metabolismo: a dónde va lo digerido",
+ "sub": "Ciencias Naturales Integradas II · Misión 2 · Nivel 3",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Lu dice que ya digirió el almuerzo.",
+    "Pero su amigo pregunta cómo llega eso a los músculos.",
+    "Las piezas todavía están dentro del tubo digestivo.",
+    "Falta que lo atraviesen: eso es la *absorción*."
+   ],
+   "contacto": {
+    "nombre": "Lu",
+    "emoji": "👩"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "Ya terminé de digerir 😎"
+    },
+    {
+     "yo": true,
+     "txt": "¿Y a tus músculos cómo llega?"
+    },
+    {
+     "yo": false,
+     "txt": "Eh… buena pregunta"
+    }
+   ],
+   "titulo": "ABSORCIÓN",
+   "sub": "del intestino a las células"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Digerir es cortar; absorber es *pasar* al interior del cuerpo.",
+    "La mayor parte ocurre en el intestino delgado."
+   ],
+   "palabra": "Absorción",
+   "texto": "Paso de los nutrientes desde el intestino hacia la sangre o la linfa",
+   "emoji": "🚪"
+  },
+  {
+   "t": "zoom",
+   "voz": [
+    "Acerquémonos a la pared del intestino delgado.",
+    "Primero se ven pliegues.",
+    "Sobre los pliegues hay vellosidades, como deditos con vasos adentro.",
+    "Y cada célula tiene microvellosidades. Todo eso multiplica la superficie de contacto."
+   ],
+   "niveles": [
+    {
+     "emoji": "🌀",
+     "txt": "Intestino delgado"
+    },
+    {
+     "emoji": "〰️",
+     "txt": "Pliegues"
+    },
+    {
+     "emoji": "🖐️",
+     "txt": "Vellosidades"
+    },
+    {
+     "emoji": "🔬",
+     "txt": "Microvellosidades"
+    }
+   ]
+  },
+  {
+   "t": "sistema",
+   "voz": [
+    "Veamos la célula como un sistema.",
+    "Entra glucosa, que trae energía química.",
+    "Entra oxígeno, que llega desde los pulmones.",
+    "Sale energía que la célula puede usar.",
+    "Y salen dióxido de carbono y agua."
+   ],
+   "titulo": "RESPIRACIÓN CELULAR",
+   "proceso": {
+    "txt": "Célula",
+    "emoji": "⚙️"
+   },
+   "entradas": [
+    {
+     "tipo": "materia",
+     "txt": "glucosa"
+    },
+    {
+     "tipo": "materia",
+     "txt": "oxígeno"
+    }
+   ],
+   "salidas": [
+    {
+     "tipo": "energia",
+     "txt": "energía útil"
+    },
+    {
+     "tipo": "materia",
+     "txt": "CO₂ y agua"
+    }
+   ]
+  },
+  {
+   "t": "pasos",
+   "voz": [
+    "El camino completo de un aminoácido.",
+    "Primero, una enzima lo separa de una proteína.",
+    "Segundo, atraviesa la célula de una vellosidad.",
+    "Tercero, viaja por la sangre hasta el hígado.",
+    "Cuarto, llega a una célula que lo usa para armar sus propias proteínas."
+   ],
+   "titulo": "VIAJE DE UN AMINOÁCIDO",
+   "items": [
+    "Se libera",
+    "Se absorbe",
+    "Pasa por el hígado",
+    "Arma proteínas"
+   ]
+  },
+  {
+   "t": "balanza",
+   "voz": [
+    "El metabolismo es el conjunto de reacciones de las células, y tiene dos lados.",
+    "El catabolismo rompe moléculas y libera energía.",
+    "El anabolismo arma moléculas grandes y gasta energía. Los dos ocurren a la vez."
+   ],
+   "izq": {
+    "cab": "CATABOLISMO",
+    "items": [
+     "rompe",
+     "libera energía"
+    ]
+   },
+   "der": {
+    "cab": "ANABOLISMO",
+    "items": [
+     "construye",
+     "usa energía"
+    ]
+   },
+   "gana": "empate"
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "No todo toma el mismo camino.",
+    "Los azúcares y los aminoácidos pasan de la vellosidad directo a la sangre.",
+    "La mayoría de las grasas entra primero en la linfa.",
+    "Más adelante, la linfa se vuelca en la sangre."
+   ],
+   "a": {
+    "cab": "SANGRE",
+    "texto": "Azúcares y aminoácidos.",
+    "emoji": "🩸"
+   },
+   "b": {
+    "cab": "LINFA",
+    "texto": "La mayoría de las grasas.",
+    "emoji": "💧"
+   },
+   "signo": "≠",
+   "def": {
+    "cab": "CLAVE",
+    "texto": "Dos vías de entrada"
+   }
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores comunes.",
+    "Usar digestión y absorción como sinónimos.",
+    "Olvidar la vía de la linfa para las grasas.",
+    "Y creer que la respiración termina en los pulmones, cuando la celular ocurre en cada célula."
+   ],
+   "items": [
+    {
+     "mal": "Confundir digerir con absorber",
+     "bien": "Cortar no es lo mismo que pasar"
+    },
+    {
+     "mal": "Creer que las grasas van directo a la sangre",
+     "bien": "La mayoría pasa primero por la linfa"
+    },
+    {
+     "mal": "Pensar que respirar es solo de pulmones",
+     "bien": "Las células también respiran"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Qué aumenta la superficie para absorber?",
+    "Las vellosidades del intestino delgado."
+   ],
+   "pregunta": "¿Qué aumenta la superficie de absorción?",
+   "opciones": [
+    "Las vellosidades",
+    "El esófago",
+    "La saliva"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos.",
+    "*Absorber* es pasar al interior.",
+    "Las vellosidades agrandan la superficie.",
+    "El catabolismo libera energía.",
+    "Y el anabolismo la usa para construir.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "ABSORCIÓN",
+     "del intestino al cuerpo"
+    ],
+    [
+     "VELLOSIDADES",
+     "más superficie"
+    ],
+    [
+     "CATABOLISMO",
+     "rompe y libera"
+    ],
+    [
+     "ANABOLISMO",
+     "construye y usa"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

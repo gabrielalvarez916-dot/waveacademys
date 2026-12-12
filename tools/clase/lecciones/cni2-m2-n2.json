@@ -1,0 +1,220 @@
+{
+ "slug": "cni2-m2-n2",
+ "step_id": "79a9f017-d722-4cdd-b348-fec353ac6071",
+ "materia": "Ciencias Naturales Integradas II",
+ "titulo": "Digestión química: tijeras moleculares",
+ "sub": "Ciencias Naturales Integradas II · Misión 2 · Nivel 2",
+ "escenas": [
+  {
+   "t": "noticia",
+   "voz": [
+    "Noticia desde tu boca: un pan se vuelve dulce.",
+    "Si lo masticás un rato largo, cambia el sabor sin agregar nada.",
+    "Ahí están trabajando las *enzimas*."
+   ],
+   "cinta": "CUERPO EN VIVO",
+   "titular": "Un pan empieza a saber dulce",
+   "bajada": "Pasa sin salir de la boca",
+   "emoji": "🍞",
+   "titulo": "ENZIMAS",
+   "sub": "romper moléculas grandes"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Las moléculas de la comida son demasiado grandes para pasar a la sangre.",
+    "Las *enzimas* las cortan en piezas chicas y quedan listas para volver a actuar."
+   ],
+   "palabra": "Enzima",
+   "texto": "Proteína que acelera una reacción química sin gastarse en ella",
+   "emoji": "✂️"
+  },
+  {
+   "t": "flujo",
+   "voz": [
+    "Sigamos el recorrido de las enzimas. En la boca, la amilasa de la saliva empieza a cortar el almidón.",
+    "En el estómago, la pepsina empieza con las proteínas, en un medio muy ácido.",
+    "En el intestino delgado, los jugos del páncreas y del intestino terminan el trabajo con todos."
+   ],
+   "titulo": "QUIÉN CORTA QUÉ",
+   "items": [
+    "Boca: almidón",
+    "Estómago: proteínas",
+    "Intestino delgado: todo"
+   ]
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "Cada corte deja piezas distintas.",
+    "El almidón termina como azúcares simples, como la glucosa.",
+    "Las proteínas terminan como aminoácidos.",
+    "Las grasas quedan como ácidos grasos y otras moléculas chicas, gracias a las lipasas."
+   ],
+   "titulo": "DE GRANDE A CHICO",
+   "columnas": [
+    "Molécula grande",
+    "Queda como"
+   ],
+   "filas": [
+    [
+     "almidón",
+     "glucosa"
+    ],
+    [
+     "proteína",
+     "aminoácidos"
+    ],
+    [
+     "grasa",
+     "ácidos grasos"
+    ]
+   ]
+  },
+  {
+   "t": "causas",
+   "voz": [
+    "Las enzimas son exigentes con el ambiente.",
+    "La temperatura muy alta las deforma.",
+    "El pH tiene que ser el de su zona: la pepsina prefiere ácido.",
+    "Y cada una actúa sobre un tipo de molécula, como una llave en su cerradura."
+   ],
+   "causa": {
+    "txt": "De qué depende",
+    "emoji": "⚙️"
+   },
+   "items": [
+    {
+     "txt": "temperatura",
+     "emoji": "🌡️"
+    },
+    {
+     "txt": "pH",
+     "emoji": "🧪"
+    },
+    {
+     "txt": "forma que encaja",
+     "emoji": "🔑"
+    }
+   ]
+  },
+  {
+   "t": "experimento",
+   "voz": [
+    "Se puede probar con saliva y almidón, usando yodo, que se pone azul oscuro si queda almidón.",
+    "En un tubo a temperatura del cuerpo, el color azul desaparece.",
+    "En otro, con saliva hervida antes, el azul se mantiene: la enzima ya no funciona."
+   ],
+   "titulo": "SALIVA Y ALMIDÓN",
+   "variable": "¿La saliva fue hervida?",
+   "a": {
+    "cab": "SIN HERVIR",
+    "emojis": "🧪",
+    "txt": "saliva + almidón",
+    "res": "se va el azul"
+   },
+   "b": {
+    "cab": "HERVIDA",
+    "emojis": "🔥",
+    "txt": "saliva + almidón",
+    "res": "sigue azul"
+   }
+  },
+  {
+   "t": "contrarreloj",
+   "voz": [
+    "Contrarreloj.",
+    "¿Dónde actúa la pepsina? En el estómago.",
+    "¿Qué corta la amilasa? El almidón.",
+    "¿Quién ayuda a mezclar las grasas sin ser enzima? La bilis."
+   ],
+   "titulo": "RESPUESTA RÁPIDA",
+   "segundos": 5,
+   "items": [
+    {
+     "p": "¿Dónde actúa la pepsina?",
+     "r": "estómago"
+    },
+    {
+     "p": "¿Qué corta la amilasa?",
+     "r": "almidón"
+    },
+    {
+     "p": "¿Quién dispersa grasas?",
+     "r": "la bilis"
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores para evitar.",
+    "Llamar enzima a la bilis, que ayuda pero no corta.",
+    "Creer que una enzima se consume al usarla.",
+    "Y pensar que la digestión termina en el estómago."
+   ],
+   "items": [
+    {
+     "mal": "Decir que la bilis es una enzima",
+     "bien": "Solo separa las grasas en gotitas"
+    },
+    {
+     "mal": "Creer que la enzima se gasta",
+     "bien": "Vuelve a actuar"
+    },
+    {
+     "mal": "Pensar que todo se digiere en el estómago",
+     "bien": "Termina en el intestino"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Última pregunta.",
+    "¿Cuál empieza con el almidón?",
+    "La amilasa de la saliva, en la boca."
+   ],
+   "pregunta": "¿Qué enzima empieza a digerir el almidón?",
+   "opciones": [
+    "La amilasa",
+    "La pepsina",
+    "La lipasa"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos.",
+    "Las *enzimas* aceleran los cortes.",
+    "La amilasa empieza con el almidón.",
+    "La pepsina, con las proteínas.",
+    "Y en el intestino delgado se completa.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "ENZIMA",
+     "acelera y no se gasta"
+    ],
+    [
+     "BOCA",
+     "amilasa: almidón"
+    ],
+    [
+     "ESTÓMAGO",
+     "pepsina: proteínas"
+    ],
+    [
+     "INTESTINO",
+     "termina la digestión"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

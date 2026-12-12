@@ -1,0 +1,228 @@
+{
+ "slug": "cni2-m2-n4",
+ "step_id": "9e64ff6c-524d-4057-a12a-2b27bbd50665",
+ "materia": "Ciencias Naturales Integradas II",
+ "titulo": "Una dieta equilibrada y las etiquetas",
+ "sub": "Ciencias Naturales Integradas II · Misión 2 · Nivel 4",
+ "escenas": [
+  {
+   "t": "reto",
+   "voz": [
+    "Reto: dos yogures con envases casi iguales.",
+    "¿Cómo sabés cuál trae azúcar agregada? Pensalo.",
+    "Con la lista de ingredientes y los sellos del envase."
+   ],
+   "texto": "Dos yogures parecen iguales. ¿Cómo sabés cuál tiene azúcar agregada?",
+   "segundos": 8,
+   "respuesta": "Leyendo la lista de ingredientes y los sellos del envase.",
+   "emoji": "🔎",
+   "titulo": "COMER VARIADO",
+   "sub": "elegir con información"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "En ciencia, *dieta* es lo que se come habitualmente, no un régimen.",
+    "Es equilibrada cuando hay variedad, proporciones razonables y agua."
+   ],
+   "palabra": "Dieta equilibrada",
+   "texto": "Forma habitual de comer que combina variedad de alimentos en proporciones adecuadas, con agua",
+   "emoji": "🥙"
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "Una comida sola no define la alimentación.",
+    "Lo que se repite todos los días pesa mucho más que un festejo.",
+    "Un alfajor en un cumpleaños no cambia un hábito.",
+    "La mirada tiene que ser de la semana, no de un bocado."
+   ],
+   "a": {
+    "cab": "UN DÍA",
+    "texto": "Torta en un cumpleaños.",
+    "emoji": "🎂",
+    "estilo": "piedra"
+   },
+   "b": {
+    "cab": "EL HÁBITO",
+    "texto": "Lo que se come casi siempre.",
+    "emoji": "📅"
+   },
+   "signo": "≠",
+   "def": {
+    "cab": "CLAVE",
+    "texto": "Importa lo habitual"
+   }
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "El plato saludable agrupa los alimentos.",
+    "Verduras y frutas ocupan la mayor parte.",
+    "Legumbres, cereales, papa y pastas aportan energía.",
+    "Leche, carnes y huevos aportan proteínas y minerales.",
+    "Aceites y frutas secas van en poca cantidad."
+   ],
+   "titulo": "GRUPOS DEL PLATO",
+   "celdas": [
+    {
+     "cab": "VERDURAS Y FRUTAS",
+     "txt": "la mayor parte"
+    },
+    {
+     "cab": "CEREALES Y LEGUMBRES",
+     "txt": "energía"
+    },
+    {
+     "cab": "LÁCTEOS, CARNES, HUEVO",
+     "txt": "proteínas"
+    },
+    {
+     "cab": "ACEITES Y SEMILLAS",
+     "txt": "poca cantidad"
+    }
+   ]
+  },
+  {
+   "t": "texto",
+   "voz": [
+    "Leamos una lista de ingredientes. Van ordenados de mayor a menor cantidad.",
+    "Si azúcar aparece primero, es lo que más hay.",
+    "La leche viene después.",
+    "Y el fermento está en una cantidad mucho menor."
+   ],
+   "oracion": "Ingredientes: azúcar, leche, fermento.",
+   "marcas": [
+    {
+     "desde": 1,
+     "hasta": 1,
+     "etiqueta": "lo que más hay",
+     "color": "#FFD166"
+    },
+    {
+     "desde": 2,
+     "hasta": 2,
+     "etiqueta": "en segundo lugar",
+     "color": "#A98BFF"
+    },
+    {
+     "desde": 3,
+     "hasta": 3,
+     "etiqueta": "lo que menos hay",
+     "color": "#7DC95D"
+    }
+   ]
+  },
+  {
+   "t": "dilema",
+   "voz": [
+    "Tenés sed después de jugar.",
+    "Una gaseosa calma la sed, pero suma mucha azúcar si se vuelve costumbre.",
+    "El agua hidrata sin agregar nada. Es la bebida de todos los días."
+   ],
+   "situacion": "¿Qué tomo todos los días?",
+   "emoji": "🥤",
+   "a": {
+    "txt": "Gaseosa",
+    "consecuencia": "Mucha azúcar seguida",
+    "emoji": "🍬"
+   },
+   "b": {
+    "txt": "Agua",
+    "consecuencia": "Hidrata sin agregados",
+    "emoji": "💧"
+   }
+  },
+  {
+   "t": "escape",
+   "voz": [
+    "Escape de la cocina: dos candados.",
+    "Primer candado: ¿en qué orden se listan los ingredientes? De mayor a menor.",
+    "Segundo candado: ¿qué indica un sello negro? Que hay exceso de algo, como azúcares o sodio.",
+    "¡Puerta abierta!"
+   ],
+   "titulo": "ESCAPE DE LA COCINA",
+   "candados": [
+    {
+     "p": "¿Orden de los ingredientes?",
+     "r": "De mayor a menor"
+    },
+    {
+     "p": "¿Qué avisa un sello negro?",
+     "r": "Un exceso"
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores a evitar.",
+    "Copiar dietas de internet: cada persona es distinta y eso lo ve un profesional.",
+    "Eliminar grupos enteros.",
+    "Y decidir por los dibujos del frente."
+   ],
+   "items": [
+    {
+     "mal": "Seguir dietas de moda",
+     "bien": "Consultar a profesionales de salud"
+    },
+    {
+     "mal": "Saltear grupos enteros",
+     "bien": "La variedad importa"
+    },
+    {
+     "mal": "Mirar solo el frente del envase",
+     "bien": "Leer ingredientes y sellos"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Última pregunta.",
+    "¿Qué indica el primero de la lista?",
+    "Que es el ingrediente que hay en mayor cantidad."
+   ],
+   "pregunta": "¿Qué indica el primer ingrediente de una lista?",
+   "opciones": [
+    "Que es el que hay en mayor cantidad",
+    "Que es el más sano",
+    "Que se agregó al final"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos.",
+    "Comer equilibrado es comer *variado*.",
+    "Importa lo habitual.",
+    "El agua es la bebida principal.",
+    "Y la etiqueta da información para elegir.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "VARIEDAD",
+     "todos los grupos"
+    ],
+    [
+     "HÁBITO",
+     "lo de todos los días"
+    ],
+    [
+     "AGUA",
+     "la bebida principal"
+    ],
+    [
+     "ETIQUETA",
+     "ingredientes y sellos"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}
