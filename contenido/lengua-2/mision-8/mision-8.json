@@ -1,0 +1,1851 @@
+{
+ "subject_id": "a29bde14-2609-4d6f-b3c6-2562ea53f6bc",
+ "tema": 8,
+ "practica": "Actividades generales",
+ "examen_titulo": "Nivel jefe: el discurso referido",
+ "niveles": {
+  "1": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Citar o contar",
+      "ejemplo": {
+       "motor": "clases",
+       "p": {
+        "items": [
+         {
+          "nombre": "En directo",
+          "texto": "El chofer avisó: {{«El micro sale en cinco minutos»|palabras exactas, entre comillas}}."
+         },
+         {
+          "nombre": "En indirecto",
+          "texto": "El chofer avisó {{que|nexo que une}} {{el micro salía en cinco minutos|la idea contada por otro}}."
+         },
+         {
+          "nombre": "Otro caso",
+          "texto": "La guardavidas gritó: {{«Salgan del agua»|palabras exactas}}."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿Discurso directo o indirecto?",
+        "items": [
+         [
+          "«Ya llegué», avisó Beto.",
+          0
+         ],
+         [
+          "Beto avisó que ya había llegado.",
+          1
+         ],
+         [
+          "Mía dijo: «Me aburro».",
+          0
+         ],
+         [
+          "Mía dijo que se aburría.",
+          1
+         ],
+         [
+          "El cartero explicó que no había nadie.",
+          1
+         ],
+         [
+          "—Falta sal —opinó el cocinero.",
+          0
+         ]
+        ],
+        "cajas": [
+         "Directo",
+         "Indirecto"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Directo e indirecto",
+        "texto": "El discurso directo reproduce las palabras tal como se dijeron y el indirecto las incorpora a la voz de quien cuenta, unidas por un nexo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Elegir una forma u otra cambia el efecto. El directo acerca al lector a la escena y conserva el tono de quien habló, por eso aparece en cuentos y entrevistas. El indirecto resume y ordena, por eso es habitual en informes y noticias."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Directo: comillas o raya y palabras exactas.",
+         "Indirecto: nexo «que» y sin comillas.",
+         "No mezclar las dos formas en la misma cita."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Quién es «yo» ahora",
+      "ejemplo": {
+       "motor": "transformar",
+       "p": {
+        "rotulo": "Frase",
+        "items": [
+         {
+          "nombre": "Las zapatillas",
+          "antes": "Rocco dijo: «Yo lavo mis zapatillas».",
+          "inicio": "«Yo» y «mis» se refieren a Rocco.",
+          "pasos": [
+           {
+            "v": "Rocco dijo que {{él}} lavaba mis zapatillas.",
+            "txt": "La primera persona pasa a tercera."
+           },
+           {
+            "v": "Rocco dijo que él lavaba {{sus}} zapatillas.",
+            "txt": "El posesivo también cambia: si no, parecerían las mías."
+           }
+          ],
+          "cierre": "Persona y posesivo cambian juntos."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_x",
+       "p": {
+        "consigna": "Elegí la palabra que mantiene el sentido original.",
+        "items": [
+         {
+          "texto": "Elena dijo: «Me gusta mi barrio». → Elena dijo que [[le/me/te]] gustaba su barrio."
+         },
+         {
+          "texto": "Abel me dijo: «Te presto mi regla». → Abel me dijo que me prestaba [[su/mi/tu]] regla."
+         },
+         {
+          "texto": "Las chicas dijeron: «Nosotras ganamos». → Las chicas dijeron que [[ellas/nosotras/ustedes]] habían ganado."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Cambio de persona",
+        "texto": "Al pasar al indirecto, los pronombres y posesivos se ajustan según quién cuenta y a quién se refería la persona que habló."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "No alcanza con reemplazar siempre yo por él. Hay que preguntarse a quién señalaba cada palabra en la situación original. Si me hablaron a mí, el «te» de quien hablaba se convierte en «me» cuando yo lo cuento. El verbo concuerda con la nueva persona."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "yo → él o ella (si habla otro).",
+         "te → me (si me lo dijeron a mí).",
+         "mi → su; el verbo acompaña."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Cuidar la ambigüedad",
+      "ejemplo": {
+       "motor": "formato",
+       "p": {
+        "items": [
+         {
+          "tipo": "una cita que se puede confundir",
+          "partes": [
+           [
+            "Lo que pasó",
+            "Flor le dijo a Pía: «Tu gata está en mi patio».",
+            "",
+            "Partimos de las palabras exactas."
+           ],
+           [
+            "Paso apurado",
+            "Flor le dijo a Pía que su gata estaba en su patio.",
+            "",
+            "¿De quién es la gata? ¿De quién es el patio?"
+           ],
+           [
+            "Aclaramos",
+            "Flor le dijo a Pía que la gata de Pía estaba en el patio de Flor.",
+            "",
+            "Se nombra a la persona en lugar de usar «su»."
+           ],
+           [
+            "Más natural",
+            "Flor le avisó a Pía que tenía a su gata en el patio de casa.",
+            "",
+            "Se reacomoda la frase para que no haya dudas."
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí la versión que no deja dudas.",
+        "items": [
+         {
+          "cons": "Juli le dijo a Ramiro: «Perdí tu gorra».",
+          "ops": [
+           "Juli le dijo a Ramiro que había perdido la gorra de él",
+           "Juli le dijo a Ramiro que perdí tu gorra",
+           "Juli dijo que su gorra se perdió"
+          ],
+          "ayuda": "La gorra es de Ramiro y la perdió Juli."
+         },
+         {
+          "cons": "Omar le contó a Sergio: «Mi hermano te busca».",
+          "ops": [
+           "Omar le contó a Sergio que el hermano de Omar lo buscaba",
+           "Omar le contó a Sergio que su hermano su buscaba",
+           "Sergio contó que mi hermano te busca"
+          ],
+          "ayuda": "Hay que aclarar de quién es el hermano."
+         },
+         {
+          "cons": "Ada le dijo a su tía: «Te extraño».",
+          "ops": [
+           "Ada le dijo a su tía que la extrañaba",
+           "Ada le dijo a su tía que te extraño",
+           "La tía le dijo a Ada que se extrañaba"
+          ],
+          "ayuda": "El «te» señalaba a la tía."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Ambigüedad",
+        "texto": "Hay ambigüedad cuando una palabra como «su» puede referirse a más de una persona y el lector no sabe a cuál de ellas señala."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "El indirecto junta en una sola voz personas que antes estaban bien separadas por el yo y el tú. Cuando hay dos personas del mismo tipo, conviene nombrarlas o cambiar la construcción. Releer pensando en alguien que no estuvo presente ayuda a detectar el problema."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "«su» puede ser de varias personas.",
+         "Nombrar a quien corresponde.",
+         "Releer como quien no estuvo."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Discurso directo",
+      "definicion": "Reproduce las palabras tal cual se dijeron, marcadas con comillas o con raya.",
+      "ejemplo": "«Salgan del agua»"
+     },
+     {
+      "concepto": "Discurso indirecto",
+      "definicion": "Cuenta lo dicho desde la voz de quien narra, unido con un nexo.",
+      "ejemplo": "Avisó que el micro salía."
+     },
+     {
+      "concepto": "Personas",
+      "definicion": "Pronombres y posesivos se ajustan según quién cuenta y a quién señalaban.",
+      "ejemplo": "te presto mi regla → me prestaba su regla"
+     },
+     {
+      "concepto": "Evitar ambigüedad",
+      "definicion": "Si «su» puede ser de dos personas, hay que nombrar a la que corresponde.",
+      "ejemplo": "la gata de Pía"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Qué diferencia hay entre discurso directo e indirecto? Explicala con un ejemplo tuyo.",
+    "¿Por qué «su» puede generar confusión al contar lo que dijo alguien? Explicalo con un caso.",
+    "«Nahuel le dijo a su hermana: “Yo guardé tus auriculares en mi mochila”.»\n\nContalo en discurso indirecto de modo que no queden dudas sobre de quién es cada cosa.",
+    "Escribí una anécdota de cinco o seis oraciones en la que aparezcan dos cosas que alguien dijo: una en directo y otra en indirecto."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "analizar",
+    "aplicar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "transformar",
+    "escritura"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "El directo copia las palabras exactas; el indirecto las cuenta con un nexo. Ej.: «Vuelvo», dijo Ema / Ema dijo que volvía.",
+     "Porque puede referirse a él, a ella o a otra persona. Ej.: «Juan le dijo a Pedro que su perro ladraba».",
+     "Nahuel le dijo a su hermana que él había guardado los auriculares de ella en su propia mochila.",
+     "Ejemplo posible: «Ayer perdí el colectivo. El chofer me gritó: “¡Corré!”. Después mi mamá me dijo que ya estaba acostumbrada a mis demoras.» Revisá: ¿hay una cita y un indirecto? ¿Cambiaste personas y tiempos? ¿Se sabe quién habla?"
+    ]
+   }
+  },
+  "2": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Verbos que muestran la intención",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Intención y verbo",
+          "cols": [
+           "Qué hace quien habla",
+           "Verbo que conviene"
+          ],
+          "filas": [
+           [
+            "da un dato",
+            "informó, señaló"
+           ],
+           [
+            "quiere que otro haga algo",
+            "pidió, exigió, sugirió"
+           ],
+           [
+            "se compromete",
+            "prometió, aseguró"
+           ],
+           [
+            "rechaza algo",
+            "negó, desmintió"
+           ]
+          ],
+          "cierre": "Primero se piensa la intención y después se elige el verbo."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada frase con el verbo que mejor la presenta.",
+        "items": [
+         {
+          "pares": [
+           [
+            "«Les juro que devuelvo la pelota»",
+            "prometió"
+           ],
+           [
+            "«¿Falta mucho para llegar?»",
+            "preguntó"
+           ],
+           [
+            "«Cierren las ventanas ya»",
+            "ordenó"
+           ],
+           [
+            "«Eso que dicen es falso»",
+            "desmintió"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "«Yo que vos probaría con menos sal»",
+            "sugirió"
+           ],
+           [
+            "«El museo abre a las nueve»",
+            "informó"
+           ],
+           [
+            "«Por favor, no se vayan»",
+            "rogó"
+           ],
+           [
+            "«Ojo, el piso está mojado»",
+            "advirtió"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Intención comunicativa",
+        "texto": "La intención comunicativa es aquello que una persona busca lograr al hablar, como informar, pedir, prometer, advertir o rechazar."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "El mismo contenido puede decirse con propósitos distintos, y el verbo elegido le permite al lector reconocerlos sin haber estado allí. Por eso, antes de escribir «dijo», vale la pena preguntarse para qué habló esa persona. La respuesta suele señalar un verbo más preciso."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Preguntarse para qué habló.",
+         "Un verbo preciso ahorra explicaciones.",
+         "«Dijo» queda para cuando no hay otra intención."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Verbos que opinan",
+      "ejemplo": {
+       "motor": "clases",
+       "p": {
+        "items": [
+         {
+          "nombre": "Sin opinar",
+          "texto": "El capitán {{comentó|solo presenta las palabras}} que el equipo estaba listo."
+         },
+         {
+          "nombre": "Con duda",
+          "texto": "El capitán {{alegó|sugiere que es una excusa}} que no había escuchado el silbato."
+         },
+         {
+          "nombre": "Con aprobación",
+          "texto": "El capitán {{aclaró|presenta lo dicho como algo que despeja dudas}} que nadie fue expulsado."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "marcar_x",
+       "p": {
+        "consigna": "Tocá los verbos que dejan ver la opinión de quien cuenta.",
+        "items": [
+         {
+          "texto": "La vendedora [[dijo|0]] el precio, el cliente [[se quejó de|1]] la cuenta y el dueño [[pretextó|1]] un error."
+         },
+         {
+          "texto": "El alumno [[alardeó de|1]] su nota, su amiga [[preguntó|0]] cuál era y él [[respondió|0]] que un nueve."
+         },
+         {
+          "texto": "El vecino [[insinuó|1]] algo, la portera [[explicó|0]] el horario y él [[despotricó contra|1]] los cambios."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Verbo valorativo",
+        "texto": "Un verbo valorativo es el que, además de presentar las palabras ajenas, deja ver lo que piensa sobre ellas quien las está contando."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En una noticia o en un informe, esta elección no es inocente. Escribir que alguien «alardeó» o «pretextó» invita al lector a desconfiar antes de conocer los hechos. Cuando se busca informar con equilibrio, conviene un verbo neutro y dejar que las pruebas hablen."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "alardeó, pretextó, insinuó: opinan.",
+         "dijo, explicó, comentó: casi no opinan.",
+         "Al informar, usar los valorativos con pruebas."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Cómo sigue la oración",
+      "ejemplo": {
+       "motor": "conectores",
+       "p": {
+        "items": [
+         {
+          "relacion": "pedido",
+          "a": "El árbitro exigió",
+          "b": "se ubicaran detrás de la línea",
+          "ok": [
+           "que",
+           "que todos"
+          ],
+          "mal": [
+           "si",
+           "qué"
+          ],
+          "porque_mal": "Después de un pedido va «que» y subjuntivo."
+         },
+         {
+          "relacion": "pregunta de sí o no",
+          "a": "Mi mamá quiso saber",
+          "b": "había comido",
+          "ok": [
+           "si"
+          ],
+          "mal": [
+           "que sí",
+           "qué"
+          ],
+          "porque_mal": "Una pregunta de sí o no entra con «si»."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_banco_x",
+       "p": {
+        "consigna": "Llevá cada forma verbal al hueco que le corresponde.",
+        "items": [
+         {
+          "texto": "La enfermera explicó que la vacuna [[era]] gratuita y pidió que [[hiciéramos]] fila."
+         },
+         {
+          "texto": "El guía avisó que la cueva [[estaba]] cerrada y sugirió que [[volviéramos]] otro día."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Construcción del verbo",
+        "texto": "Cada verbo de decir admite cierta construcción: indicativo para informar, subjuntivo para pedir y «si» para las preguntas de sí o no."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La forma que sigue al verbo cambia el significado. «Me dijo que venía» informa; «me dijo que viniera» es un pedido, aunque el verbo principal sea el mismo. Por eso hay que mirar el par completo y no solo la primera palabra."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Informar: que + indicativo.",
+         "Pedir: que + subjuntivo.",
+         "Preguntar sí o no: si."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Intención",
+      "definicion": "Es lo que la persona busca al hablar y ayuda a elegir el verbo de decir.",
+      "ejemplo": "prometió, rogó, advirtió"
+     },
+     {
+      "concepto": "Verbo neutro",
+      "definicion": "Presenta las palabras ajenas sin juzgarlas y conviene para informar.",
+      "ejemplo": "comentó que estaba listo"
+     },
+     {
+      "concepto": "Verbo valorativo",
+      "definicion": "Deja ver la opinión de quien cuenta sobre lo que se dijo.",
+      "ejemplo": "alardeó de su nota"
+     },
+     {
+      "concepto": "Informar o pedir",
+      "definicion": "El indicativo informa un dato y el subjuntivo transmite un pedido.",
+      "ejemplo": "dijo que venía / dijo que viniera"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Por qué no conviene usar siempre «dijo»? Dá dos verbos que lo reemplacen y explicá cuándo van.",
+    "¿Qué cambia entre «me dijo que estudiaba» y «me dijo que estudiara»?",
+    "Noticia A: «El dirigente explicó que hubo un error en las cuentas.»\nNoticia B: «El dirigente pretextó un error en las cuentas.»\n\nCompará las dos versiones: qué piensa el lector del dirigente en cada una y cuál usarías para informar.",
+    "Escribí una crónica de seis oraciones sobre una reunión de curso usando cuatro verbos de decir distintos."
+   ],
+   "carpeta_nivel": [
+    "analizar",
+    "analizar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "comparar",
+    "escritura"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Porque no muestra la intención. Ej.: «prometió» si se compromete y «advirtió» si avisa de un peligro.",
+     "La primera informa que esa persona estudiaba; la segunda me pide que yo estudie.",
+     "En A se presenta una explicación; en B parece una excusa y el lector desconfía. Para informar conviene A, salvo que haya pruebas.",
+     "Ejemplo posible: «La delegada anunció que habría feria. Mateo preguntó la fecha y Luz propuso el patio.» Revisá: ¿usaste cuatro verbos distintos? ¿Cada uno coincide con la intención? ¿Alguno opina sin pruebas?"
+    ]
+   }
+  },
+  "3": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "La cita dentro de mi oración",
+      "ejemplo": {
+       "motor": "citar",
+       "p": {
+        "items": [
+         {
+          "original": "Los chicos que caminan a la escuela conocen mejor su barrio y sus peligros.",
+          "cita": "conocen mejor su barrio",
+          "parafrasis": "Para el autor, ir a pie enseña a reconocer el entorno y sus riesgos",
+          "f": {
+           "autor": "Sosa, Darío",
+           "anio": 2023,
+           "titulo": "Caminar la ciudad",
+           "editorial": "Aula"
+          }
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "armar_x",
+       "p": {
+        "consigna": "Armá la oración con la cita integrada.",
+        "items": [
+         {
+          "cons": "La cita completa la idea.",
+          "piezas": [
+           "Según Sosa,",
+           "caminar permite",
+           "conocer",
+           "«mejor su barrio»."
+          ]
+         },
+         {
+          "cons": "La cita va después del verbo.",
+          "piezas": [
+           "La entrenadora",
+           "describió el partido",
+           "como «una fiesta»."
+          ]
+         },
+         {
+          "cons": "La cita explica la causa.",
+          "piezas": [
+           "El club cerró",
+           "porque, según su nota,",
+           "«falta un sereno»."
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Cita integrada",
+        "texto": "Una cita integrada es un fragmento textual breve que forma parte de la oración de quien escribe y respeta su sintaxis."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "No siempre hace falta copiar una frase entera. Elegir las pocas palabras que tienen fuerza propia y meterlas en la oración hace el texto más fluido. La condición es que el resultado se lea bien y que dentro de las comillas no se cambie nada."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Citar solo lo que vale la pena.",
+         "La oración completa debe leerse bien.",
+         "Lo entrecomillado no se toca."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Atribuir sin verbo de decir",
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "Texto",
+        "items": [
+         {
+          "nombre": "Según",
+          "texto": "{{Según la encargada|introduce la postura de otra persona}}, la sala se usa poco.",
+          "cierre": "No necesita verbo de decir."
+         },
+         {
+          "nombre": "Para",
+          "texto": "{{Para los de sexto|presenta el punto de vista de un grupo}}, el recreo es corto.",
+          "cierre": "También marca de quién es la opinión."
+         },
+         {
+          "nombre": "De acuerdo con",
+          "texto": "{{De acuerdo con el reglamento|remite a un documento}}, no se entra con comida.",
+          "cierre": "Sirve para fuentes escritas."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "transformar_x",
+       "p": {
+        "consigna": "Reescribí la frase atribuyendo la idea a quien corresponde.",
+        "items": [
+         {
+          "cons": "Atribuí la idea al bibliotecario con «según».",
+          "texto": "El bibliotecario dijo: «Faltan estantes».",
+          "pide": [
+           [
+            "según"
+           ],
+           [
+            "bibliotecario"
+           ],
+           [
+            "estantes"
+           ]
+          ],
+          "modelo": "Según el bibliotecario, faltan estantes.",
+          "ayuda": "Empezá con «Según»."
+         },
+         {
+          "cons": "Atribuí la opinión a las familias con «para».",
+          "texto": "Las familias dicen: «El horario es cómodo».",
+          "pide": [
+           [
+            "para"
+           ],
+           [
+            "familias"
+           ],
+           [
+            "horario"
+           ]
+          ],
+          "modelo": "Para las familias, el horario es cómodo.",
+          "ayuda": "Empezá con «Para»."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Fórmulas de atribución",
+        "texto": "Expresiones como «según», «para» o «de acuerdo con» indican de quién es una idea sin necesidad de usar un verbo de decir."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Son útiles cuando se resumen posturas y no interesa la escena en la que se dijeron. Además evitan repetir «dijo que» una y otra vez. Hay que ubicarlas cerca de la idea que atribuyen, para que no se entienda que alcanzan a todo el párrafo."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Según, para, de acuerdo con.",
+         "No necesitan comillas.",
+         "Cerca de la idea que atribuyen."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Voces que se enfrentan",
+      "ejemplo": {
+       "motor": "oracion",
+       "p": {
+        "items": [
+         {
+          "partes": [
+           [
+            "La delegada propone más bancos,",
+            "primera voz"
+           ],
+           [
+            "mientras que",
+            "conector de contraste"
+           ],
+           [
+            "el portero prefiere más sombra.",
+            "segunda voz"
+           ]
+          ],
+          "cierre": "El conector avisa que las posturas son distintas."
+         },
+         {
+          "partes": [
+           [
+            "El club pide silencio;",
+            "primera voz"
+           ],
+           [
+            "en cambio,",
+            "conector de contraste"
+           ],
+           [
+            "los vecinos quieren música.",
+            "segunda voz"
+           ]
+          ],
+          "cierre": "Cada voz queda con su dueño."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená las partes de un párrafo que presenta dos posturas.",
+        "items": [
+         {
+          "lista": [
+           "Presentar el tema en discusión",
+           "Exponer la primera voz con su dueño",
+           "Introducir la otra voz con un conector de contraste",
+           "Cerrar con la idea propia"
+          ]
+         },
+         {
+          "lista": [
+           "Anunciar de qué se discute",
+           "Contar qué opina una parte",
+           "Contar qué opina la otra",
+           "Dar mi conclusión"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Contraste de voces",
+        "texto": "Contrastar voces es presentar dos posturas sobre un mismo tema, cada una con su dueño, unidas por un conector que muestre la diferencia."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Un texto informativo gana claridad cuando no mezcla opiniones. Conectores como «en cambio», «mientras que» o «por su parte» señalan el paso de una voz a otra. La conclusión propia se escribe aparte, para que nadie la confunda con la de las personas consultadas."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Cada postura con su dueño.",
+         "en cambio, mientras que, por su parte.",
+         "La voz propia va aparte."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Cita integrada",
+      "definicion": "Fragmento textual breve que se acomoda dentro de la oración de quien escribe.",
+      "ejemplo": "caminar permite conocer «mejor su barrio»"
+     },
+     {
+      "concepto": "Atribución",
+      "definicion": "Las fórmulas como «según» muestran de quién es una idea sin verbo de decir.",
+      "ejemplo": "Según la encargada, se usa poco."
+     },
+     {
+      "concepto": "Contraste de voces",
+      "definicion": "Dos posturas sobre un tema se unen con un conector que marca la diferencia.",
+      "ejemplo": "bancos, mientras que sombra"
+     },
+     {
+      "concepto": "Voz propia",
+      "definicion": "La conclusión de quien escribe se separa claramente de las voces citadas.",
+      "ejemplo": "Por eso propongo un turno."
+     }
+    ]
+   },
+   "carpeta": [
+    "Un periodista tiene una frase muy expresiva de una vecina y una explicación larga de un técnico. ¿Cuál conviene citar textualmente y cuál contar con sus palabras? ¿Por qué?",
+    "¿Para qué sirven fórmulas como «según» o «de acuerdo con»?",
+    "«Entrevista. Vecina: “La esquina es un desastre, de noche no se ve nada”. Comerciante: “Desde que pusieron el semáforo está mucho mejor”.»\n\nEn tu opinión, ¿cuál de las dos frases conviene citar textualmente en una nota y cuál contar? Justificá y escribí las dos.",
+    "Escribí un párrafo de seis o siete oraciones que presente las dos posturas de la entrevista y termine con tu propia conclusión."
+   ],
+   "carpeta_nivel": [
+    "analizar",
+    "aplicar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "opinar",
+    "escritura"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Se cita cuando las palabras tienen fuerza propia; se cuenta cuando importa la idea.",
+     "Para indicar de quién es una idea sin usar un verbo de decir.",
+     "Ejemplo posible: conviene citar «un desastre» por su fuerza y contar la del comerciante: según él, la esquina mejoró desde el semáforo.",
+     "Ejemplo posible: «Según una vecina, la esquina es “un desastre”. El comerciante, en cambio, sostiene que mejoró. Creo que falta luz.» Revisá: ¿cada voz tiene dueño? ¿Usaste un conector de contraste? ¿Se distingue tu opinión?"
+    ]
+   }
+  },
+  "4": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Los tiempos retroceden",
+      "ejemplo": {
+       "motor": "formato",
+       "p": {
+        "items": [
+         {
+          "tipo": "un diálogo que se cuenta después",
+          "partes": [
+           [
+            "Presente",
+            "«Busco mi campera», dijo Luca. → Dijo que buscaba su campera.",
+            "",
+            "El presente pasa a imperfecto."
+           ],
+           [
+            "Pasado",
+            "«Rompí un vaso», dijo. → Dijo que había roto un vaso.",
+            "",
+            "El pasado simple pasa a pluscuamperfecto."
+           ],
+           [
+            "Futuro",
+            "«Volveré temprano», dijo. → Dijo que volvería temprano.",
+            "",
+            "El futuro pasa a condicional."
+           ],
+           [
+            "Sigue siendo cierto",
+            "«El Sol es una estrella», explicó. → Explicó que el Sol es una estrella.",
+            "",
+            "Una verdad permanente puede quedar en presente."
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_x",
+       "p": {
+        "consigna": "Elegí el tiempo que corresponde al contarlo después.",
+        "items": [
+         {
+          "texto": "«Tengo sueño» → Dijo que [[tenía/tiene/tendrá]] sueño."
+         },
+         {
+          "texto": "«Perdimos el tren» → Contaron que [[habían perdido/pierden/perderían]] el tren."
+         },
+         {
+          "texto": "«Te ayudaré» → Prometió que me [[ayudaría/ayuda/ayudó]]."
+         },
+         {
+          "texto": "«Estoy pintando» → Comentó que [[estaba/estará/esté]] pintando."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Correlación de tiempos",
+        "texto": "La correlación es el ajuste de los tiempos verbales al momento desde el que se cuenta, cuando el verbo de decir está en pasado."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Si el verbo principal está en presente, como «dice que», los tiempos se mantienen. El retroceso aparece cuando se narra con «dijo», «contaba» o «había avisado». Así el lector entiende que las palabras pertenecen a un momento anterior al del relato."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Presente → imperfecto.",
+         "Pasado simple → pluscuamperfecto.",
+         "Futuro → condicional."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Aquí y ahora se mudan",
+      "ejemplo": {
+       "motor": "clases",
+       "p": {
+        "items": [
+         {
+          "nombre": "El mensaje",
+          "texto": "El lunes, Vera escribió: «{{Hoy|ese día}} entreno {{acá|allí}}»."
+         },
+         {
+          "nombre": "Contado el viernes",
+          "texto": "Vera escribió que {{ese día|reemplaza a «hoy»}} entrenaba {{allí|reemplaza a «acá»}}."
+         },
+         {
+          "nombre": "Otro mensaje",
+          "texto": "Gino escribió: «{{Ayer|el día anterior}} vine con {{este|ese}} bolso»."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "El diálogo fue hace un mes y en otro lugar. Elegí cómo contarlo.",
+        "items": [
+         {
+          "cons": "«Mañana rindo».",
+          "ops": [
+           "Dijo que al día siguiente rendía",
+           "Dijo que mañana rindo",
+           "Dijo que ayer rendía"
+          ],
+          "ayuda": "«Mañana» se mide desde aquel día."
+         },
+         {
+          "cons": "«Anoche dormí acá».",
+          "ops": [
+           "Contó que la noche anterior había dormido allí",
+           "Contó que anoche dormí acá",
+           "Contó que esta noche dormiría allá"
+          ],
+          "ayuda": "Cambian el momento y el lugar."
+         },
+         {
+          "cons": "«Este año viajo».",
+          "ops": [
+           "Comentó que ese año viajaba",
+           "Comentó que este año viajo",
+           "Comentó que el año anterior viajará"
+          ],
+          "ayuda": "«Este» pasa a «ese»."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Deícticos",
+        "texto": "Los deícticos son palabras que señalan tiempo, lugar o personas según la situación en que se habla y por eso se actualizan al contar."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Si el relato ocurre el mismo día y en el mismo sitio, muchas pueden quedar igual. El cambio es necesario cuando pasó tiempo o hubo un traslado. Antes de reemplazar, conviene preguntarse desde dónde y cuándo se está contando ahora."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "hoy → ese día; ayer → el día anterior.",
+         "acá → allí; este → ese.",
+         "Depende de cuándo y dónde se cuente."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Un diálogo entero",
+      "ejemplo": {
+       "motor": "revision",
+       "p": {
+        "items": [
+         {
+          "nombre": "Relato de una charla en el kiosco",
+          "borrador": "El kiosquero preguntó que qué quería y yo le dije que dame un alfajor y él dijo que ahora no tengo.",
+          "criterios": [
+           [
+            "Se nombra quién habla",
+            true
+           ],
+           [
+            "La pregunta entra sin «que» de más",
+            false,
+            "va «preguntó qué quería»"
+           ],
+           [
+            "El pedido usa subjuntivo",
+            false,
+            "va «que me diera»"
+           ],
+           [
+            "Persona y tiempo adaptados",
+            false,
+            "va «no tenía en ese momento»"
+           ]
+          ],
+          "final": "El kiosquero preguntó qué quería, yo le pedí que me diera un alfajor y él respondió que en ese momento no tenía."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "transformar_x",
+       "p": {
+        "consigna": "Contá en indirecto, con «me».",
+        "items": [
+         {
+          "cons": "Usá «preguntó» y «si».",
+          "texto": "Ayer una señora me dijo: «¿Sabés dónde queda el correo?».",
+          "pide": [
+           [
+            "preguntó"
+           ],
+           [
+            " si "
+           ],
+           [
+            "sabía"
+           ],
+           [
+            "correo"
+           ]
+          ],
+          "modelo": "Ayer una señora me preguntó si sabía dónde quedaba el correo.",
+          "ayuda": "Pregunta de sí o no: «si» + imperfecto."
+         },
+         {
+          "cons": "Usá «pidió que».",
+          "texto": "Ayer mi tío me dijo: «Regá las plantas».",
+          "pide": [
+           [
+            "pidió"
+           ],
+           [
+            "que"
+           ],
+           [
+            "regara|regase"
+           ],
+           [
+            "plantas"
+           ]
+          ],
+          "modelo": "Ayer mi tío me pidió que regara las plantas.",
+          "ayuda": "El pedido pasa a subjuntivo."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Transformar un diálogo",
+        "texto": "Transformar un diálogo es contarlo en indirecto, adaptando personas, tiempos, lugares, preguntas y pedidos, y resumiendo lo que no aporta."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "No se trata de pasar cada línea por separado. Saludos y muletillas se resumen con verbos como «saludó» o «dudó», y las intervenciones se enlazan con conectores. El resultado tiene que leerse como un relato continuo y fiel a lo que pasó."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Resumir saludos y muletillas.",
+         "Preguntas: si, qué, dónde. Pedidos: que + subjuntivo.",
+         "Enlazar para que sea un relato."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Correlación",
+      "definicion": "Con un verbo de decir en pasado, los tiempos de la cita retroceden un paso.",
+      "ejemplo": "tengo → tenía; iré → iría"
+     },
+     {
+      "concepto": "Deícticos",
+      "definicion": "Las palabras de tiempo y lugar se actualizan según cuándo y dónde se cuenta.",
+      "ejemplo": "hoy acá → ese día allí"
+     },
+     {
+      "concepto": "Preguntas",
+      "definicion": "Entran con «si» o con la palabra interrogativa y sin signos de pregunta.",
+      "ejemplo": "preguntó si sabía"
+     },
+     {
+      "concepto": "Pedidos",
+      "definicion": "Se cuentan con un verbo como «pidió», la palabra «que» y el subjuntivo.",
+      "ejemplo": "pidió que regara"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Qué tiempos cambian al contar con «dijo» un presente, un pasado y un futuro?",
+    "¿Por qué «mañana» no siempre puede quedar igual al contar un diálogo?",
+    "«La semana pasada Fabi me contó que mañana voy a la cancha y me preguntó que si quiero ir con él, y yo le dije que dale.»\n\nRevisá el relato, corregilo y explicá cada error.",
+    "Inventá un diálogo de seis líneas en una verdulería y después contalo en un párrafo en indirecto, como si hubiera pasado hace una semana."
+   ],
+   "carpeta_nivel": [
+    "recordar",
+    "analizar",
+    "error",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "revisar",
+    "escritura"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Presente a imperfecto, pasado simple a pluscuamperfecto y futuro a condicional.",
+     "Porque se mide desde el día en que se habló; si pasó tiempo, va «al día siguiente».",
+     "«La semana pasada Fabi me contó que al día siguiente iba a la cancha y me preguntó si quería ir con él, y yo acepté.» Errores: el tiempo y «mañana», el «que» antes de «si» y la muletilla «dale».",
+     "Ejemplo posible: «El verdulero preguntó qué llevaba. Le pedí que me diera un kilo de peras.» Revisá: ¿adaptaste personas, tiempos y lugares? ¿Las preguntas quedaron sin signos? ¿Resumiste los saludos?"
+    ]
+   }
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "classify",
+    "p": "[[esquema]] Ubicá cada oración según cómo incluye las palabras ajenas.",
+    "o": {
+     "elementos": [
+      "Lisa protestó que «no encuentro mi buzo».",
+      "El profesor anunció: «Hay recreo doble».",
+      "El profesor anunció que «yo doy recreo doble».",
+      "El profesor anunció que había recreo doble.",
+      "«No encuentro mi buzo», protestó Lisa.",
+      "Lisa protestó que no encontraba su buzo."
+     ],
+     "categorias": [
+      "Directo",
+      "Indirecto",
+      "Mezcla mal hecha"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "El profesor anunció: «Hay recreo doble».": "Directo",
+      "El profesor anunció que había recreo doble.": "Indirecto",
+      "El profesor anunció que «yo doy recreo doble».": "Mezcla mal hecha",
+      "«No encuentro mi buzo», protestó Lisa.": "Directo",
+      "Lisa protestó que no encontraba su buzo.": "Indirecto",
+      "Lisa protestó que «no encuentro mi buzo».": "Mezcla mal hecha"
+     }
+    },
+    "e": "No se combina el nexo «que» con la primera persona entre comillas.",
+    "n": "analizar"
+   },
+   {
+    "t": "tokens",
+    "p": "[[oracion:Quién,Nexo,Qué contó]] Armá en indirecto lo que dijo Camilo: «Yo cocino los domingos».",
+    "o": {
+     "fichas": [
+      "los domingos.",
+      "que",
+      "Camilo contó",
+      "él cocinaba"
+     ]
+    },
+    "r": {
+     "soluciones": [
+      [
+       "Camilo contó",
+       "que",
+       "él cocinaba",
+       "los domingos."
+      ]
+     ]
+    },
+    "e": "Quién habló, el nexo y sus palabras adaptadas.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Tocá el paso en el que se comete el error al pasar «Amo a mi perro», dicho por Irma.",
+    "o": {
+     "segmentos": [
+      "1. Elijo el verbo: Irma contó",
+      "2. Agrego el nexo: que",
+      "3. Dejo «amo a mi perro» sin cambiar",
+      "4. Cierro con punto"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "Faltó adaptar persona, posesivo y tiempo: «que amaba a su perro».",
+    "n": "error"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "Noelia le dijo a su prima: «Usé tu bicicleta». ¿Qué versión deja claro de quién es la bicicleta?",
+    "o": [
+     "Noelia le dijo a su prima que había usado su bicicleta nueva",
+     "Noelia dijo que la prima usó su propia bicicleta",
+     "Noelia le dijo a su prima que había usado la bicicleta de ella, la de la prima"
+    ],
+    "r": {
+     "correcta": "Noelia le dijo a su prima que había usado la bicicleta de ella, la de la prima"
+    },
+    "e": "«Su bicicleta» podría ser de cualquiera de las dos.",
+    "n": "analizar"
+   }
+  ],
+  "2": [
+   {
+    "t": "matching",
+    "p": "[[causas]] Uní cada verbo con la impresión que deja sobre quien habló.",
+    "o": {
+     "izquierda": [
+      "alardeó",
+      "pretextó",
+      "insinuó",
+      "explicó"
+     ],
+     "derecha": [
+      "se está luciendo",
+      "no lo dijo de frente",
+      "quiso que se entendiera",
+      "puso una excusa"
+     ]
+    },
+    "r": {
+     "pares": {
+      "alardeó": "se está luciendo",
+      "pretextó": "puso una excusa",
+      "insinuó": "no lo dijo de frente",
+      "explicó": "quiso que se entendiera"
+     }
+    },
+    "e": "El verbo elegido orienta la lectura.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] Una nota debe informar sin opinar que un comerciante negó haber subido los precios. ¿Cuál lo logra?",
+    "o": [
+     "C: | «El comerciante juró y perjuró | que no subió nada.»",
+     "A: | «El comerciante negó | haber subido los precios.»",
+     "B: | «El comerciante pretextó | que no subió nada.»"
+    ],
+    "r": {
+     "correcta": "A: | «El comerciante negó | haber subido los precios.»"
+    },
+    "e": "«Negó» informa; las otras sugieren que miente o exagera.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[secuencia]] Completá el recorrido: «Apaguen la música» → la intención es un pedido → La celadora ___ que ___ la música.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "pidió",
+       "ordenó",
+       "exigió"
+      ],
+      [
+       "apagáramos",
+       "apagaran",
+       "apagásemos"
+      ]
+     ]
+    },
+    "e": "Un pedido lleva un verbo de pedir y subjuntivo.",
+    "n": "aplicar"
+   },
+   {
+    "t": "true_false",
+    "p": "«Mi hermano me dijo que salía» y «mi hermano me dijo que saliera» significan lo mismo porque usan el verbo «decir».",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "El primero informa que él salía; el segundo me pide que yo salga.",
+    "n": "error"
+   }
+  ],
+  "3": [
+   {
+    "t": "multi_select",
+    "p": "Marcá las oraciones que atribuyen bien la idea a alguien.",
+    "o": [
+     "Según el médico de la salita, conviene tomar agua.",
+     "Para las chicas del coro, el escenario es chico.",
+     "Es así y punto, lo sabe cualquiera.",
+     "Se dice por ahí que van a cerrar todo."
+    ],
+    "r": {
+     "correctas": [
+      "Según el médico de la salita, conviene tomar agua.",
+      "Para las chicas del coro, el escenario es chico."
+     ]
+    },
+    "e": "Las otras no dicen de quién es la información.",
+    "n": "analizar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Ordená los pasos para sumar a tu informe lo que dijo una vecina.",
+    "o": [
+     "Revisar que las comillas cierren",
+     "Decidir si conviene citar o contar",
+     "Escribirla nombrando a la vecina",
+     "Escuchar la opinión completa",
+     "Elegir la idea principal"
+    ],
+    "r": {
+     "orden": [
+      "Escuchar la opinión completa",
+      "Elegir la idea principal",
+      "Decidir si conviene citar o contar",
+      "Escribirla nombrando a la vecina",
+      "Revisar que las comillas cierren"
+     ]
+    },
+    "e": "Primero se comprende y después se escribe.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] El original decía «La plaza necesita luz». Tocá la línea que traiciona la cita.",
+    "o": {
+     "segmentos": [
+      "La vecina Dora opinó sobre la plaza.",
+      "Sostuvo que «la plaza necesita mucha luz y guardias».",
+      "La comisión anotó el reclamo."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "Entre comillas no se agregan palabras que no se dijeron.",
+    "n": "error"
+   },
+   {
+    "t": "keywords",
+    "p": "Un informe dice: «Los alumnos quieren jugar. Los preceptores no quieren. Es peligroso». Explicá por qué no se sabe quién opina la última oración y cómo lo arreglarías.",
+    "o": {
+     "ayuda": "Escribí dos o tres oraciones."
+    },
+    "r": "La última oración no está atribuida: no se sabe si la opinión es de los preceptores, de los alumnos o de quien escribe. Se arregla diciendo de quién es, por ejemplo «según los preceptores, es peligroso», o uniéndola con un verbo de decir.",
+    "e": "Se valora que diga que falta el dueño de la opinión y proponga una atribución concreta.",
+    "n": "analizar"
+   }
+  ],
+  "4": [
+   {
+    "t": "classify",
+    "p": "[[esquema]] Al contar días después, ¿por qué se reemplaza cada expresión? Ubicala.",
+    "o": {
+     "elementos": [
+      "«hoy» → ese día",
+      "«mi» → su",
+      "«yo» → él",
+      "«acá» → allí",
+      "«mañana» → al día siguiente",
+      "«este rincón» → aquel rincón"
+     ],
+     "categorias": [
+      "Tiempo",
+      "Lugar",
+      "Persona"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "«hoy» → ese día": "Tiempo",
+      "«acá» → allí": "Lugar",
+      "«yo» → él": "Persona",
+      "«mañana» → al día siguiente": "Tiempo",
+      "«este rincón» → aquel rincón": "Lugar",
+      "«mi» → su": "Persona"
+     }
+    },
+    "e": "Los deícticos señalan tiempo, lugar o persona.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] Hace una semana, Santi dijo: «Mañana traeré la pelota». ¿Cuál lo cuenta bien?",
+    "o": [
+     "Tres: | «Santi dijo que al día anterior | había traído la pelota.»",
+     "Dos: | «Santi dijo que mañana | traeré la pelota.»",
+     "Uno: | «Santi dijo que al día siguiente | traería la pelota.»"
+    ],
+    "r": {
+     "correcta": "Uno: | «Santi dijo que al día siguiente | traería la pelota.»"
+    },
+    "e": "El futuro pasa a condicional y «mañana» a «al día siguiente».",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "Completá el relato de «¿Comiste? Vení a la mesa», dicho por el abuelo a Nina: «El abuelo le preguntó ___ había comido y le pidió que ___ a la mesa».",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "si"
+      ],
+      [
+       "fuera",
+       "fuese",
+       "viniera",
+       "viniese"
+      ]
+     ]
+    },
+    "e": "Pregunta de sí o no con «si»; pedido con subjuntivo.",
+    "n": "aplicar"
+   },
+   {
+    "t": "short_answer",
+    "p": "Pasá a indirecto y escribí la oración completa: Una turista preguntó: «¿Dónde está la terminal?».",
+    "o": {},
+    "r": {
+     "acepta": [
+      "Una turista preguntó dónde estaba la terminal.",
+      "Una turista preguntó dónde estaba la terminal",
+      "La turista preguntó dónde estaba la terminal.",
+      "La turista preguntó dónde estaba la terminal"
+     ]
+    },
+    "e": "Se conserva «dónde», el verbo retrocede y se sacan los signos.",
+    "n": "aplicar"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] Relámpago. ¿Qué nexo introduce una pregunta de sí o no en el discurso indirecto?",
+    "o": [
+     "porque",
+     "si",
+     "que sí"
+    ],
+    "r": {
+     "correcta": "si"
+    },
+    "e": "Se dice «preguntó si».",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Relámpago. Uní cada palabra del diálogo con su versión contada después.",
+    "o": {
+     "izquierda": [
+      "hoy",
+      "ayer",
+      "acá",
+      "iré"
+     ],
+     "derecha": [
+      "ese día",
+      "el día anterior",
+      "allí",
+      "iría"
+     ]
+    },
+    "r": {
+     "pares": {
+      "hoy": "ese día",
+      "ayer": "el día anterior",
+      "acá": "allí",
+      "iré": "iría"
+     }
+    },
+    "e": "Tiempos y lugares se actualizan.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "[[sopa]] Encontrá seis palabras clave del discurso referido.",
+    "o": [
+     "CITA",
+     "VERBO",
+     "NEXO",
+     "VOZ",
+     "DIALOGO",
+     "RELATO"
+    ],
+    "r": {
+     "correctas": [
+      "CITA",
+      "VERBO",
+      "NEXO",
+      "VOZ",
+      "DIALOGO",
+      "RELATO"
+     ]
+    },
+    "e": "Son las ideas de la misión.",
+    "n": "recordar"
+   },
+   {
+    "t": "true_false",
+    "p": "Relámpago. En el discurso indirecto se conservan los signos de pregunta de quien habló.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "La pregunta indirecta se escribe sin signos.",
+    "n": "error"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "classify",
+    "p": "Ubicá cada oración en discurso directo o indirecto.",
+    "o": {
+     "elementos": [
+      "El locutor anunció: «Se suspende el partido».",
+      "El locutor anunció que se suspendía el partido.",
+      "Ian murmuró que tenía hambre.",
+      "—Tengo hambre —murmuró Ian."
+     ],
+     "categorias": [
+      "Directo",
+      "Indirecto"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "El locutor anunció: «Se suspende el partido».": "Directo",
+      "El locutor anunció que se suspendía el partido.": "Indirecto",
+      "—Tengo hambre —murmuró Ian.": "Directo",
+      "Ian murmuró que tenía hambre.": "Indirecto"
+     }
+    },
+    "e": "El indirecto usa nexo y adapta.",
+    "n": "analizar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "fill_blank",
+    "p": "Completá: Zoe me dijo «Te espero en mi casa». → Zoe me dijo que ___ esperaba en ___ casa.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "me"
+      ],
+      [
+       "su"
+      ]
+     ]
+    },
+    "e": "«Te» pasa a «me» y «mi» a «su».",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "Un abogado le dice a su cliente: «Revisé mi agenda». ¿Qué versión es fiel?",
+    "o": [
+     "El cliente dijo que había revisado la agenda del abogado",
+     "El abogado le dijo al cliente que había revisado su propia agenda",
+     "El abogado le dijo al cliente que revisé mi agenda"
+    ],
+    "r": {
+     "correcta": "El abogado le dijo al cliente que había revisado su propia agenda"
+    },
+    "e": "«Propia» evita la duda sobre de quién es.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "Un chico dice: «Por favor, no tiren mi dibujo». ¿Qué verbo muestra mejor su intención?",
+    "o": [
+     "alardeó",
+     "rogó",
+     "informó"
+    ],
+    "r": {
+     "correcta": "rogó"
+    },
+    "e": "Es un pedido insistente.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multi_select",
+    "p": "Marcá los verbos que dejan ver la opinión de quien cuenta.",
+    "o": [
+     "preguntó",
+     "pretextó",
+     "alardeó",
+     "comentó"
+    ],
+    "r": {
+     "correctas": [
+      "pretextó",
+      "alardeó"
+     ]
+    },
+    "e": "Los dos sugieren un juicio sobre lo dicho.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "tap_text",
+    "p": "Tocá la oración que está mal construida.",
+    "o": {
+     "segmentos": [
+      "El vecino explicó que el gas estaba cortado.",
+      "La jueza ordenó que se sientan.",
+      "El nene preguntó si había torta."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "Con «ordenó» en pasado va «que se sentaran».",
+    "n": "error"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "ordering",
+    "p": "Ordená un párrafo con dos posturas sobre un kiosco.",
+    "o": [
+     "En cambio, el kiosquero sostiene que la fruta se echa a perder.",
+     "Según la nutricionista, conviene ofrecer fruta.",
+     "Por eso, quizá convenga probar una vez por semana.",
+     "En la escuela se discute qué vender en el kiosco."
+    ],
+    "r": {
+     "orden": [
+      "En la escuela se discute qué vender en el kiosco.",
+      "Según la nutricionista, conviene ofrecer fruta.",
+      "En cambio, el kiosquero sostiene que la fruta se echa a perder.",
+      "Por eso, quizá convenga probar una vez por semana."
+     ]
+    },
+    "e": "Tema, primera voz, contraste y voz propia.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "true_false",
+    "p": "En «Según Martín, la feria fue un éxito», la opinión es de quien escribe el texto.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "«Según Martín» la atribuye a él.",
+    "n": "error"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "short_answer",
+    "p": "Reescribí con «según»: La encargada dijo: «Hay goteras».",
+    "o": {},
+    "r": {
+     "acepta": [
+      "Según la encargada, hay goteras.",
+      "Según la encargada, hay goteras",
+      "Según la encargada había goteras.",
+      "Según la encargada, había goteras."
+     ]
+    },
+    "e": "La fórmula atribuye sin verbo de decir.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "fill_blank",
+    "p": "Completá al contar un mes después «Ayer gané»: Pilar dijo que ___ ___ había ganado.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "el"
+      ],
+      [
+       "día anterior"
+      ]
+     ]
+    },
+    "e": "«Ayer» pasa a «el día anterior».",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "Hace días, el profesor avisó: «Acá tomaremos la prueba». ¿Cómo se cuenta desde otro lugar?",
+    "o": [
+     "Avisó que allí habían tomado la prueba ayer",
+     "Avisó que allí tomarían la prueba",
+     "Avisó que acá tomaremos la prueba"
+    ],
+    "r": {
+     "correcta": "Avisó que allí tomarían la prueba"
+    },
+    "e": "«Acá» pasa a «allí» y el futuro a condicional.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "keywords",
+    "p": "Un compañero escribió: «Me preguntó que si yo quiero ir mañana». Fue la semana pasada. Explicá dos errores.",
+    "o": {
+     "ayuda": "Escribí una o dos frases."
+    },
+    "r": {
+     "grupos": [
+      [
+       "que si",
+       "«que»",
+       "de más",
+       "sobra"
+      ],
+      [
+       "quería",
+       "queria",
+       "siguiente",
+       "tiempo",
+       "mañana"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "Sobra «que» antes de «si», y deben cambiar «quiero» por «quería» y «mañana» por «al día siguiente».",
+    "n": "error"
+   }
+  ]
+ ],
+ "actualizar_preguntas": true
+}

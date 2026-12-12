@@ -1,0 +1,1809 @@
+{
+ "subject_id": "a29bde14-2609-4d6f-b3c6-2562ea53f6bc",
+ "tema": 7,
+ "practica": "Actividades generales",
+ "examen_titulo": "Nivel jefe: ortografía y puntuación",
+ "niveles": {
+  "1": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "¿Algunos o todos?",
+      "ejemplo": {
+       "motor": "clases",
+       "p": {
+        "items": [
+         {
+          "nombre": "La biblioteca",
+          "texto": "Los libros {{que estaban mojados|sin comas: solo una parte de los libros}} fueron a secarse."
+         },
+         {
+          "nombre": "La biblioteca, con comas",
+          "texto": "Los libros, {{que estaban mojados|entre comas: todos los libros estaban mojados}}, fueron a secarse."
+         },
+         {
+          "nombre": "El club",
+          "texto": "Los socios {{que pagaron la cuota|selecciona a algunos socios}} entran gratis."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí qué entiende quien lee cada oración.",
+        "items": [
+         {
+          "cons": "«Las plantas que están junto a la ventana crecieron más».",
+          "ops": [
+           "Solo crecieron más las de la ventana",
+           "Todas las plantas están junto a la ventana",
+           "Ninguna planta creció"
+          ],
+          "ayuda": "Sin comas, la frase elige un grupo."
+         },
+         {
+          "cons": "«Las plantas, que están junto a la ventana, crecieron más».",
+          "ops": [
+           "Todas están junto a la ventana",
+           "Solo algunas están junto a la ventana",
+           "La ventana creció"
+          ],
+          "ayuda": "Entre comas, comenta algo de todas."
+         },
+         {
+          "cons": "«Mi único hermano, que vive lejos, vendrá».",
+          "ops": [
+           "Tengo un solo hermano y vive lejos",
+           "Tengo varios hermanos y viene uno",
+           "Nadie vive lejos"
+          ],
+          "ayuda": "«Único» no deja elegir: la aclaración solo comenta."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Aclaración explicativa",
+        "texto": "Una aclaración explicativa va entre comas y agrega un comentario sobre todo lo nombrado; la especificativa, sin comas, selecciona una parte."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La diferencia no está en las palabras sino en la intención. Cuando se quiere identificar de cuáles se habla, la información es necesaria y no se encierra. Cuando ya se sabe de quiénes se habla y solo se suma un dato, ese dato podría quitarse y por eso va entre dos comas."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Sin comas: elige a algunos.",
+         "Entre comas: comenta sobre todos.",
+         "Las comas de la aclaración van de a dos."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "La coma que reemplaza un verbo",
+      "ejemplo": {
+       "motor": "transformar",
+       "p": {
+        "rotulo": "Oración",
+        "items": [
+         {
+          "nombre": "El reparto de tareas",
+          "antes": "Sofía barre el aula y Dante barre el pasillo.",
+          "inicio": "El verbo aparece dos veces.",
+          "pasos": [
+           {
+            "v": "Sofía barre el aula y Dante {{el pasillo}}.",
+            "txt": "Se calla el verbo repetido."
+           },
+           {
+            "v": "Sofía barre el aula; Dante{{,}} el pasillo.",
+            "txt": "La coma ocupa el lugar de «barre» y el punto y coma separa las dos ideas."
+           }
+          ],
+          "cierre": "La coma elíptica evita repetir sin perder claridad."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "puntuar_x",
+       "p": {
+        "consigna": "Tocá entre las palabras y poné la coma o el punto y coma que falta.",
+        "signos": [
+         "",
+         ",",
+         ";"
+        ],
+        "items": [
+         {
+          "texto": "Los lunes ensayamos teatro[[;]] los viernes[[,]] coro.",
+          "ayuda": "La coma ocupa el lugar de «ensayamos»."
+         },
+         {
+          "texto": "Mi primo juega al vóley[[;]] mi prima[[,]] al hockey.",
+          "ayuda": "Falta un verbo en la segunda parte."
+         },
+         {
+          "texto": "En el norte hace calor[[;]] en el sur[[,]] frío.",
+          "ayuda": "El verbo «hace» no se repite."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Coma elíptica",
+        "texto": "La coma elíptica es la que ocupa el lugar de un verbo que ya se dijo antes y que no se quiere repetir en la segunda parte."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Funciona porque el lector todavía recuerda el verbo de la primera parte y lo repone sin esfuerzo. Suele acompañarse de un punto y coma que separa las dos ideas, para que las comas no se confundan. Si el verbo de la segunda parte es distinto, hay que escribirlo."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Reemplaza un verbo ya dicho.",
+         "Se apoya en el paralelismo de las partes.",
+         "Si cambia la acción, el verbo se escribe."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Cuando algo pasa al principio",
+      "ejemplo": {
+       "motor": "oracion",
+       "p": {
+        "items": [
+         {
+          "partes": [
+           [
+            "Cuando sonó la alarma,",
+            "momento adelantado"
+           ],
+           [
+            "todos salieron",
+            "oración principal"
+           ],
+           [
+            "en orden.",
+            "modo"
+           ]
+          ],
+          "cierre": "La coma marca dónde termina la parte que se adelantó."
+         },
+         {
+          "partes": [
+           [
+            "Si traés tu cuaderno,",
+            "condición adelantada"
+           ],
+           [
+            "te explico",
+            "oración principal"
+           ],
+           [
+            "el ejercicio.",
+            "qué cosa"
+           ]
+          ],
+          "cierre": "Primero la condición, coma, y después lo principal."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "armar_x",
+       "p": {
+        "consigna": "Armá la oración empezando por la parte que indica el momento o la condición.",
+        "items": [
+         {
+          "cons": "Empezá por la condición.",
+          "piezas": [
+           "Si terminás temprano,",
+           "podemos",
+           "jugar",
+           "un partido."
+          ]
+         },
+         {
+          "cons": "Empezá por el momento.",
+          "piezas": [
+           "Cuando bajó el río,",
+           "los vecinos",
+           "volvieron",
+           "a sus casas."
+          ]
+         },
+         {
+          "cons": "Empezá por la concesión.",
+          "piezas": [
+           "Aunque estaba cansada,",
+           "Irene",
+           "siguió",
+           "estudiando."
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Parte adelantada",
+        "texto": "Cuando una condición, un momento o una concesión se escribe antes de la oración principal, se separa de ella con una coma."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En el orden habitual lo principal va primero y no hace falta ninguna marca. Al invertir el orden, el lector necesita saber dónde termina la introducción y dónde empieza lo central. La coma hace ese trabajo, sobre todo cuando la parte adelantada es larga o empieza con «si», «cuando» o «aunque»."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Si, cuando, aunque: atención al orden.",
+         "La coma cierra la parte adelantada.",
+         "En el orden habitual suele no hacer falta."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Explicativa",
+      "definicion": "Va entre dos comas y comenta algo sobre todo el grupo que se nombra.",
+      "ejemplo": "Los libros, que estaban mojados, se secaron."
+     },
+     {
+      "concepto": "Especificativa",
+      "definicion": "No lleva comas porque elige de qué parte del grupo se está hablando.",
+      "ejemplo": "Los socios que pagaron entran gratis."
+     },
+     {
+      "concepto": "Coma elíptica",
+      "definicion": "Ocupa el lugar de un verbo dicho antes para no tener que repetirlo.",
+      "ejemplo": "Los viernes, coro."
+     },
+     {
+      "concepto": "Parte adelantada",
+      "definicion": "La condición o el momento escrito al principio se cierra con una coma.",
+      "ejemplo": "Cuando sonó la alarma, todos salieron."
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Qué diferencia de sentido hay entre «Los árboles que estaban secos se podaron» y la misma oración con comas? Explicalo.",
+    "¿Qué es una coma elíptica? Dalo con un ejemplo tuyo.",
+    "«Las entradas que no se retiren se venderán en la puerta. Mi tía que es fanática, ya retiró la suya. Si sobran lugares habrá una segunda función.»\n\nReescribí las tres oraciones con la puntuación corregida y explicá cada cambio.",
+    "Escribí una invitación de cinco o seis oraciones que use una aclaración entre comas, una coma elíptica y una condición adelantada."
+   ],
+   "carpeta_nivel": [
+    "analizar",
+    "recordar",
+    "aplicar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "transformar",
+    "escritura"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Sin comas, solo se podaron los que estaban secos. Con comas, todos estaban secos y todos se podaron.",
+     "Es la coma que reemplaza un verbo ya dicho. Ej.: «Yo llevo pan; Ana, queso».",
+     "«Las entradas que no se retiren se venderán en la puerta» (sin comas: elige cuáles). «Mi tía, que es fanática, ya retiró la suya» (falta cerrar y abrir la aclaración). «Si sobran lugares, habrá una segunda función» (condición adelantada).",
+     "Ejemplo posible: «Si querés venir, avisá antes del viernes. La fiesta, que es en mi patio, empieza a las seis. Yo pongo la música; vos, las ganas.» Revisá: ¿usaste los tres casos? ¿Las comas de la aclaración son dos? ¿Se entiende a quiénes te referís?"
+    ]
+   }
+  },
+  "2": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Series que tienen comas adentro",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Cómo ordenar una serie compleja",
+          "cols": [
+           "Paso",
+           "Qué se hace"
+          ],
+          "filas": [
+           [
+            "1",
+            "encontrar los grupos"
+           ],
+           [
+            "2",
+            "comas dentro de cada grupo"
+           ],
+           [
+            "3",
+            "punto y coma entre grupos"
+           ]
+          ],
+          "cierre": "Fueron al museo Ana, Luz y Pedro; al río, Simón y Vera."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "puntuar_x",
+       "p": {
+        "consigna": "Separá los grupos: coma dentro, punto y coma entre ellos.",
+        "signos": [
+         "",
+         ",",
+         ";"
+        ],
+        "items": [
+         {
+          "texto": "Pintan el mural Rita[[,]] Joel y Uma[[;]] barren el patio Ian y Sol.",
+          "ayuda": "Primero los que pintan, después los que barren."
+         },
+         {
+          "texto": "Para la sopa usamos zapallo[[,]] puerro y apio[[;]] para el postre[[,]] peras y miel.",
+          "ayuda": "Hay dos comidas: dos grupos."
+         },
+         {
+          "texto": "El tren para en Lobos[[,]] los martes[[;]] en Roque Pérez[[,]] los jueves.",
+          "ayuda": "Cada pueblo va con su día."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Serie compleja",
+        "texto": "Una serie compleja es una enumeración cuyos elementos ya tienen comas en su interior y por eso se separan entre sí con punto y coma."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Si todo se separa con comas, el lector no sabe dónde termina un grupo y empieza el otro. El punto y coma funciona como una pared entre habitaciones: adentro de cada una los elementos siguen separados por comas. Así una oración larga se lee de una sola vez."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Comas adentro del grupo.",
+         "Punto y coma entre grupos.",
+         "El punto cierra toda la serie."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Antes de un conector, en oraciones largas",
+      "ejemplo": {
+       "motor": "conectores",
+       "p": {
+        "items": [
+         {
+          "relacion": "oposición",
+          "a": "Ensayamos la obra durante semanas, incluso los sábados",
+          "b": "la función salió con varios olvidos",
+          "ok": [
+           "; sin embargo,",
+           "; no obstante,"
+          ],
+          "mal": [
+           ", por eso,",
+           "; además,"
+          ],
+          "porque_mal": "Esos conectores no marcan oposición."
+         },
+         {
+          "relacion": "consecuencia",
+          "a": "Cortaron la calle principal, la de la estación, por las obras",
+          "b": "el colectivo cambió su recorrido",
+          "ok": [
+           "; por lo tanto,",
+           "; en consecuencia,"
+          ],
+          "mal": [
+           "; aunque,",
+           ", pero,"
+          ],
+          "porque_mal": "Acá un hecho provoca el otro, no lo contradice."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_banco_x",
+       "p": {
+        "consigna": "Completá con los signos y el conector en su lugar.",
+        "items": [
+         {
+          "texto": "Estudiamos el mapa, las rutas y los horarios[[;]] sin embargo[[,]] nos perdimos."
+         },
+         {
+          "texto": "El club cerró la pileta, la más grande[[;]] por lo tanto[[,]] las clases pasan al gimnasio."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Punto y coma ante conector",
+        "texto": "Cuando las dos ideas son largas o ya tienen comas, el conector que las une lleva punto y coma antes y coma después."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En oraciones cortas alcanza con una coma o con un punto. El problema aparece cuando cada idea trae sus propias comas: hace falta un signo más fuerte para marcar dónde empieza la segunda. El punto también es posible, pero el punto y coma muestra que las dos ideas siguen muy ligadas."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Punto y coma antes del conector.",
+         "Coma después del conector.",
+         "Sirve para sin embargo, por lo tanto, en consecuencia."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "El punto y los otros signos",
+      "ejemplo": {
+       "motor": "formato",
+       "p": {
+        "items": [
+         {
+          "tipo": "un cartel con signos combinados",
+          "partes": [
+           [
+            "Comillas",
+            "La portera avisó: «Hoy se sale por atrás».",
+            "",
+            "El punto va después de la comilla de cierre."
+           ],
+           [
+            "Paréntesis",
+            "La salida es a las cinco (no a las seis).",
+            "",
+            "Primero se cierra el paréntesis y después va el punto."
+           ],
+           [
+            "Pregunta",
+            "¿Trajiste la autorización?",
+            "",
+            "El signo de cierre ya termina la oración: no se agrega punto."
+           ],
+           [
+            "Título",
+            "Aviso a las familias",
+            "",
+            "Los títulos no llevan punto final."
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "marcar_x",
+       "p": {
+        "consigna": "Tocá las oraciones que están bien puntuadas.",
+        "items": [
+         {
+          "texto": "[[El cartel decía «Cerrado».|1]] [[El cartel decía «Cerrado.»|0]] [[¿Quién tiene la llave?.|0]] [[Llegamos tarde (otra vez).|1]]"
+         },
+         {
+          "texto": "[[¡Qué susto!|1]] [[¡Qué susto!.|0]] [[Volvió sin nada (ni las zapatillas.)|0]] [[Gritó «¡gol!».|1]]"
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Punto con otros signos",
+        "texto": "El punto se escribe después de las comillas y del paréntesis de cierre, y nunca se agrega detrás de un signo de pregunta o exclamación."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Estos casos generan dudas porque dos signos quedan juntos. La regla general en castellano es que el punto cierra toda la oración, así que queda por fuera de lo que encierran comillas y paréntesis. Los signos de pregunta y de exclamación, en cambio, ya funcionan como cierre."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Comillas y paréntesis: punto afuera.",
+         "Después de ? o ! no va punto.",
+         "Los títulos van sin punto."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Serie compleja",
+      "definicion": "Los grupos que ya tienen comas se separan entre sí con punto y coma.",
+      "ejemplo": "Rita, Joel y Uma; Ian y Sol"
+     },
+     {
+      "concepto": "Conector en oración larga",
+      "definicion": "Lleva punto y coma antes y una coma después para marcar el corte.",
+      "ejemplo": "ensayamos; sin embargo, nos olvidamos"
+     },
+     {
+      "concepto": "Comillas y punto",
+      "definicion": "El punto se escribe siempre después de la comilla que cierra la cita.",
+      "ejemplo": "Avisó: «Hoy no»."
+     },
+     {
+      "concepto": "Signos de cierre",
+      "definicion": "Después de un signo de pregunta o exclamación no se agrega otro punto.",
+      "ejemplo": "¿Venís temprano?"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Cuándo conviene usar punto y coma en una enumeración? Explicá con un ejemplo.",
+    "¿Dónde va el punto cuando una oración termina entre paréntesis o entre comillas?",
+    "Datos sueltos: Grupo A, lunes, sala de música. Grupo B, miércoles, patio. Grupo C, viernes, biblioteca. Los tres grupos ensayan de tarde, pero el B suspende si llueve.\n\nOrganizá toda la información en dos oraciones usando comas, punto y coma y punto.",
+    "Escribí un aviso escolar de cinco o seis oraciones sobre el reparto de tareas de un festival, con al menos una serie de grupos y un conector precedido por punto y coma."
+   ],
+   "carpeta_nivel": [
+    "recordar",
+    "recordar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "organizar",
+    "escritura"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Cuando los elementos ya tienen comas adentro. Ej.: «Vinieron Ana, de Junín; Leo, de Azul».",
+     "Después del signo que cierra.",
+     "Ejemplo posible: «Los grupos ensayan de tarde: el A, los lunes, en la sala de música; el B, los miércoles, en el patio; el C, los viernes, en la biblioteca. El B, si llueve, suspende.»",
+     "Ejemplo posible: «Para el festival, Rocío y Amir arman el escenario; Tiago, el sonido. Faltan sillas; por lo tanto, cada curso trae diez.» Revisá: ¿separaste los grupos? ¿El conector tiene punto y coma antes y coma después?"
+    ]
+   }
+  },
+  "3": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "La raya en un diálogo",
+      "ejemplo": {
+       "motor": "formato",
+       "p": {
+        "items": [
+         {
+          "tipo": "un diálogo de cuento",
+          "partes": [
+           [
+            "Parlamento",
+            "—La puerta está trabada.",
+            "",
+            "La raya abre y va pegada a la primera palabra."
+           ],
+           [
+            "Verbo de decir",
+            "—La puerta está trabada —avisó Gael.",
+            "",
+            "El inciso del narrador empieza con raya y en minúscula."
+           ],
+           [
+            "Sigue hablando",
+            "—La puerta está trabada —avisó Gael—. Probemos la ventana.",
+            "",
+            "Se cierra el inciso con otra raya y el punto va después."
+           ],
+           [
+            "Responde otro",
+            "—Voy yo.",
+            "",
+            "Cada cambio de hablante va en una línea nueva."
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "armar_x",
+       "p": {
+        "consigna": "Armá la línea de diálogo bien puntuada.",
+        "items": [
+         {
+          "cons": "El narrador usa un verbo de decir.",
+          "piezas": [
+           "—No hay luz",
+           "—susurró",
+           "Olga."
+          ]
+         },
+         {
+          "cons": "El parlamento sigue después del inciso.",
+          "piezas": [
+           "—Esperen",
+           "—pidió Juan—.",
+           "Falta uno."
+          ]
+         },
+         {
+          "cons": "Es una acción, no un verbo de decir.",
+          "piezas": [
+           "—Listo.",
+           "—Guardó",
+           "la linterna."
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Raya de diálogo",
+        "texto": "En un relato, la raya introduce cada intervención de un personaje y separa lo que dice de las palabras que agrega el narrador."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "El lector distingue dos voces gracias a la raya. Lo que dice el narrador con verbos como «avisó» o «susurró» va en minúscula porque completa la misma oración. Si el narrador cuenta una acción distinta, como guardar una linterna, se cierra la oración y se empieza con mayúscula."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Una línea nueva por cada hablante.",
+         "Verbo de decir: minúscula.",
+         "Otra acción: punto y mayúscula."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "La raya que encierra un inciso",
+      "ejemplo": {
+       "motor": "clases",
+       "p": {
+        "items": [
+         {
+          "nombre": "Inciso",
+          "texto": "El puente —{{el único que cruza el arroyo|dato intercalado que se quiere destacar}}— está en obra."
+         },
+         {
+          "nombre": "Comparemos",
+          "texto": "El puente, {{el único que cruza el arroyo|con comas el inciso llama menos la atención}}, está en obra."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "puntuar_x",
+       "p": {
+        "consigna": "Encerrá el inciso con dos rayas.",
+        "signos": [
+         "",
+         "—"
+        ],
+        "items": [
+         {
+          "texto": "La directora[[—]] y nadie más[[—]] tiene esa llave.",
+          "ayuda": "El inciso es «y nadie más»."
+         },
+         {
+          "texto": "Aquel verano[[—]] el más caluroso que recuerdo[[—]] aprendí a nadar.",
+          "ayuda": "El inciso describe el verano."
+         },
+         {
+          "texto": "Su respuesta[[—]] un simple gesto[[—]] bastó.",
+          "ayuda": "El inciso aclara cuál fue la respuesta."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Inciso con rayas",
+        "texto": "Dos rayas pueden encerrar un comentario intercalado dentro de una oración para destacarlo más de lo que lo harían las comas."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Comas, rayas y paréntesis sirven para intercalar información, pero no suenan igual. Las comas integran el dato, el paréntesis lo deja en segundo plano y la raya lo pone de relieve. En los incisos, la raya de apertura va separada de la palabra anterior y pegada a la que sigue."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Siempre de a dos dentro de la oración.",
+         "Destacan el dato intercalado.",
+         "Si se quita el inciso, la oración sigue entera."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Citar con comillas",
+      "ejemplo": {
+       "motor": "citar",
+       "p": {
+        "items": [
+         {
+          "original": "Los humedales filtran el agua y frenan las crecidas.",
+          "cita": "filtran el agua y frenan las crecidas",
+          "parafrasis": "Según la autora, estos ambientes limpian el agua y reducen las inundaciones",
+          "f": {
+           "autor": "Ríos, Marta",
+           "anio": 2024,
+           "titulo": "Cuadernos del delta",
+           "editorial": "Escolar"
+          }
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada oración con el uso de sus comillas.",
+        "items": [
+         {
+          "pares": [
+           [
+            "Su cartel decía «Se busca gato»",
+            "copia palabras textuales"
+           ],
+           [
+            "Me gustó el poema «La siesta»",
+            "nombra una parte de un libro"
+           ],
+           [
+            "Qué «ordenado» dejaste todo",
+            "marca ironía"
+           ],
+           [
+            "«Sol» tiene tres letras",
+            "habla de la palabra misma"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "El jurado dictaminó «empate»",
+            "copia palabras textuales"
+           ],
+           [
+            "Leé el capítulo «El regreso»",
+            "nombra una parte de un libro"
+           ],
+           [
+            "Fue un viaje «cortito» de doce horas",
+            "marca ironía"
+           ],
+           [
+            "«Ayer» es un adverbio",
+            "habla de la palabra misma"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Comillas",
+        "texto": "Las comillas señalan que un fragmento tiene un estatus especial: es de otra persona, es un título parcial, es irónico o nombra una palabra."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Quien lee interpreta las comillas según el contexto. Por eso conviene no usarlas para resaltar cualquier cosa: una palabra entrecomillada sin motivo se entiende como burla o duda. Cuando se cita, lo que queda adentro debe copiarse exactamente como estaba en el original."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Cita, título parcial, ironía o la palabra misma.",
+         "La cita no se modifica.",
+         "No sirven para dar énfasis."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Raya de diálogo",
+      "definicion": "Abre cada intervención de un personaje y va pegada a la primera palabra.",
+      "ejemplo": "—Voy yo."
+     },
+     {
+      "concepto": "Verbo de decir",
+      "definicion": "El comentario del narrador con ese tipo de verbo se escribe en minúscula.",
+      "ejemplo": "—No hay luz —susurró Olga."
+     },
+     {
+      "concepto": "Inciso",
+      "definicion": "Dos rayas destacan un comentario intercalado que podría quitarse de la oración.",
+      "ejemplo": "La directora —y nadie más— la tiene."
+     },
+     {
+      "concepto": "Usos de comillas",
+      "definicion": "Marcan citas, títulos de partes, ironías o la mención de una palabra.",
+      "ejemplo": "el poema «La siesta»"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿En qué casos el comentario del narrador va en minúscula después de la raya?",
+    "Nombrá tres usos de las comillas y da un ejemplo de cada uno.",
+    "«-Se cortó la soga- Gritó Pedro.- Traigan otra.\n-No hay otra- dijo Luz.»\n\nRevisá el diálogo: copialo corregido y explicá qué errores tenía.",
+    "Escribí una escena de seis u ocho líneas entre dos personas que encuentran algo perdido. Usá raya, un inciso del narrador y una cita entre comillas."
+   ],
+   "carpeta_nivel": [
+    "recordar",
+    "aplicar",
+    "error",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "revisar",
+    "escritura"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Cuando usa un verbo de decir (dijo, preguntó, gritó).",
+     "Ejemplos: cita textual, título de una parte de una obra, ironía o mención de una palabra.",
+     "«—Se cortó la soga —gritó Pedro—. Traigan otra.\n—No hay otra —dijo Luz.» Iban rayas y no guiones, pegadas a las palabras; el verbo de decir en minúscula y el punto después de la segunda raya.",
+     "Ejemplo posible: «—Mirá lo que había en el banco —dijo Teo—. Es un cuaderno.\n—Tiene escrito «Privado» en la tapa.» Revisá: ¿cada hablante tiene su línea? ¿Las rayas van pegadas? ¿La cita está copiada entre comillas?"
+    ]
+   }
+  },
+  "4": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Revisar en capas",
+      "ejemplo": {
+       "motor": "revision",
+       "p": {
+        "items": [
+         {
+          "nombre": "Aviso de la kermés",
+          "borrador": "la kermes es el sabado si llueve se pasa al salon traigan su vaso",
+          "criterios": [
+           [
+            "Se entiende qué, cuándo y dónde",
+            true
+           ],
+           [
+            "Cada oración termina con punto",
+            false,
+            "están todas pegadas"
+           ],
+           [
+            "La condición adelantada lleva coma",
+            false,
+            "falta después de «llueve»"
+           ],
+           [
+            "Tildes puestas",
+            false,
+            "kermés, sábado, salón"
+           ]
+          ],
+          "final": "La kermés es el sábado. Si llueve, se pasa al salón. Traigan su vaso."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená las vueltas de una revisión.",
+        "items": [
+         {
+          "lista": [
+           "Comprobar que se entiende la idea",
+           "Marcar dónde termina cada oración",
+           "Revisar tildes y homófonos",
+           "Releer en voz alta"
+          ]
+         },
+         {
+          "lista": [
+           "Ver que no falte información",
+           "Ordenar la puntuación",
+           "Corregir las tildes",
+           "Hacer una lectura final"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Revisión por capas",
+        "texto": "Revisar por capas consiste en releer un texto varias veces, atendiendo en cada vuelta a un solo tipo de problema."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "El orden importa: si primero se corrigen las tildes y después se cambian oraciones enteras, hay que volver a empezar. Por eso se va de lo grande a lo chico: sentido, puntuación, ortografía y lectura final. Cada vuelta es corta porque se busca una sola cosa."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "De lo grande a lo chico.",
+         "Una sola búsqueda por vuelta.",
+         "Cerrar leyendo en voz alta."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "La tilde que distingue",
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "Par",
+        "items": [
+         {
+          "nombre": "Té y te",
+          "texto": "Ella {{te|pronombre, sin tilde}} preparó un {{té|bebida, con tilde}}.",
+          "cierre": "Misma forma, distinta función."
+         },
+         {
+          "nombre": "De y dé",
+          "texto": "Quiere que le {{dé|verbo dar}} una mano {{de|preposición}} pintura.",
+          "cierre": "La tilde señala al verbo."
+         },
+         {
+          "nombre": "Mí y mi",
+          "texto": "Para {{mí|pronombre}}, {{mi|posesivo}} barrio es el mejor.",
+          "cierre": "Delante de un sustantivo, mi no lleva tilde."
+         },
+         {
+          "nombre": "Sí y si",
+          "texto": "Dijo que {{sí|afirmación}}, {{si|condición}} no llovía.",
+          "cierre": "La afirmación lleva tilde."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_x",
+       "p": {
+        "consigna": "Elegí la forma correcta.",
+        "items": [
+         {
+          "texto": "¿Querés un [[té/te]] o preferís jugo?"
+         },
+         {
+          "texto": "Guardá esto para [[mí/mi]]."
+         },
+         {
+          "texto": "No creo que [[él/el]] lo sepa."
+         },
+         {
+          "texto": "Ojalá me [[dé/de]] permiso."
+         },
+         {
+          "texto": "Claro que [[sí/si]] voy."
+         },
+         {
+          "texto": "Yo no [[sé/se]] andar en bici."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Tilde diacrítica",
+        "texto": "La tilde diacrítica es la que diferencia dos palabras que se escriben igual pero cumplen funciones distintas en la oración."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "No depende de las reglas de agudas y graves: casi todas estas palabras tienen una sola sílaba. Para decidir hay que mirar qué hace la palabra. Si nombra una bebida, reemplaza a una persona o es un verbo, suele llevar tilde; si acompaña o conecta, no."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Mirar la función, no el sonido.",
+         "té, dé, mí, sí, sé, él, tú, más.",
+         "El corrector automático no siempre las distingue."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Los cuatro porqués",
+      "ejemplo": {
+       "motor": "clases",
+       "p": {
+        "items": [
+         {
+          "nombre": "Pregunta",
+          "texto": "¿{{Por qué|pregunta por la causa}} cerraron?"
+         },
+         {
+          "nombre": "Respuesta",
+          "texto": "Cerraron {{porque|da la causa}} están pintando."
+         },
+         {
+          "nombre": "Sustantivo",
+          "texto": "Nadie explicó el {{porqué|el motivo: lleva artículo}}."
+         },
+         {
+          "nombre": "Por el cual",
+          "texto": "Ese es el motivo {{por que|equivale a «por el cual»}} luchamos."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿Qué forma corresponde en cada hueco?",
+        "items": [
+         [
+          "No entiendo ___ gritan",
+          0
+         ],
+         [
+          "¿___ no avisaste?",
+          0
+         ],
+         [
+          "Faltó ___ tenía fiebre",
+          1
+         ],
+         [
+          "Me río ___ es gracioso",
+          1
+         ],
+         [
+          "Quiero saber el ___",
+          2
+         ],
+         [
+          "Cada ___ tiene respuesta",
+          2
+         ]
+        ],
+        "cajas": [
+         "por qué",
+         "porque",
+         "porqué"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Porqués",
+        "texto": "La familia del porqué tiene formas que suenan igual y se escriben distinto según pregunten, respondan o nombren un motivo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Para elegir la forma correcta conviene probar un reemplazo: si se puede agregar «razón», como en «por qué razón», va separado y con tilde. Si se puede cambiar por «ya que», va junto y sin tilde. Si lleva «el» o «un» delante, es un sustantivo y va junto y con tilde."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "por qué: pregunta, directa o indirecta.",
+         "porque: da la causa.",
+         "el porqué: el motivo."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Revisión por capas",
+      "definicion": "Cada relectura atiende un solo problema, empezando por el sentido del texto.",
+      "ejemplo": "idea, puntos, tildes, voz alta"
+     },
+     {
+      "concepto": "Tilde diacrítica",
+      "definicion": "Distingue palabras de igual escritura que cumplen funciones diferentes en la oración.",
+      "ejemplo": "mi barrio / para mí"
+     },
+     {
+      "concepto": "Por qué y porque",
+      "definicion": "El primero pregunta por la causa y el segundo la responde en la oración.",
+      "ejemplo": "¿Por qué? Porque sí."
+     },
+     {
+      "concepto": "El porqué",
+      "definicion": "Es un sustantivo que significa motivo y suele llevar un artículo delante.",
+      "ejemplo": "el porqué del retraso"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Por qué conviene revisar el sentido antes que las tildes?",
+    "Explicá la diferencia entre «por qué», «porque» y «el porqué» con tres oraciones tuyas.",
+    "«Lucas escribió: No te dije porque estaba enojado. Su amiga le contestó preguntando: porque.»\n\n¿Qué quiso preguntar la amiga y cómo debió escribirlo? ¿Qué podría entender mal Lucas? Justificá.",
+    "Escribí un mensaje de seis oraciones para pedir disculpas por una demora. Después revisalo en cuatro vueltas y anotá qué cambiaste en cada una."
+   ],
+   "carpeta_nivel": [
+    "analizar",
+    "aplicar",
+    "analizar",
+    "aplicar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "inferir",
+    "escritura"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Porque si después se cambian oraciones, las correcciones de tildes se pierden o hay que repetirlas.",
+     "Ejemplos: «¿Por qué lloviste?», «Me fui porque era tarde», «No sé el porqué».",
+     "Quiso preguntar la causa: «¿Por qué?». Escrito «porque» parece una respuesta que empieza y queda cortada.",
+     "Ejemplo posible: «Perdón por llegar tarde. Si te parece, mañana salgo antes.» Revisá: ¿hiciste las cuatro vueltas? ¿Anotaste los cambios? ¿Usaste bien los porqués?"
+    ]
+   }
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] Un cartel avisa a un curso de treinta chicos que solo algunos deben volver. ¿Cuál lo dice bien?",
+    "o": [
+     "A: | «Los chicos que deben materias | vuelven en febrero.»",
+     "C: | «Los chicos que, deben materias | vuelven en febrero.»",
+     "B: | «Los chicos, que deben materias, | vuelven en febrero.»"
+    ],
+    "r": {
+     "correcta": "A: | «Los chicos que deben materias | vuelven en febrero.»"
+    },
+    "e": "Sin comas, la aclaración selecciona a una parte del curso.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] En este mensaje hay una línea mal puntuada. Tocala.",
+    "o": {
+     "segmentos": [
+      "Si refresca, llevá un abrigo.",
+      "Mi mamá, que cocina muy bien hará una tarta.",
+      "Yo llevo los vasos; Lara, los platos."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "La aclaración se abre con coma y hay que cerrarla después de «bien».",
+    "n": "error"
+   },
+   {
+    "t": "fill_blank",
+    "p": "Completá la regla con las dos palabras: en «Los sábados voy al club; los domingos, a la plaza», la coma ocupa el lugar del verbo «___» y se llama coma ___.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "voy"
+      ],
+      [
+       "elíptica",
+       "eliptica"
+      ]
+     ]
+    },
+    "e": "El verbo no se repite y la coma lo reemplaza.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "Marcá las oraciones en las que la coma después de la primera parte es necesaria y está bien puesta.",
+    "o": [
+     "Los chicos del barrio, juegan en la cancha.",
+     "Aunque había viento, armaron la carpa.",
+     "Cuando llegó el micro, subimos todos.",
+     "El perro de mi vecina, ladra de noche."
+    ],
+    "r": {
+     "correctas": [
+      "Cuando llegó el micro, subimos todos.",
+      "Aunque había viento, armaron la carpa."
+     ]
+    },
+    "e": "La coma cierra una parte adelantada; nunca separa el sujeto de su verbo.",
+    "n": "analizar"
+   }
+  ],
+  "2": [
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Ordená las partes para formar una serie bien organizada que empieza por los que atienden.",
+    "o": [
+     "y arman las bolsas",
+     "En el puesto atienden Noa y Bruno;",
+     "cobran Iris y Valentín;",
+     "los chicos de primero."
+    ],
+    "r": {
+     "orden": [
+      "En el puesto atienden Noa y Bruno;",
+      "cobran Iris y Valentín;",
+      "y arman las bolsas",
+      "los chicos de primero."
+     ]
+    },
+    "e": "Cada tarea queda separada por punto y coma.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿Cuál organiza bien los horarios de dos talleres?",
+    "o": [
+     "Tres: | «Teatro; lunes y jueves, | huerta; martes.»",
+     "Uno: | «Teatro, lunes y jueves; | huerta, martes.»",
+     "Dos: | «Teatro, lunes y jueves, | huerta, martes.»"
+    ],
+    "r": {
+     "correcta": "Uno: | «Teatro, lunes y jueves; | huerta, martes.»"
+    },
+    "e": "La coma une cada taller con sus días y el punto y coma separa los talleres.",
+    "n": "analizar"
+   },
+   {
+    "t": "true_false",
+    "p": "En «Mi abuela repite «despacio se llega lejos.»» el punto está bien ubicado dentro de las comillas.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "El punto va después de la comilla de cierre.",
+    "n": "error"
+   },
+   {
+    "t": "fill_blank",
+    "p": "Completá los dos signos que faltan: «Regamos la huerta todos los días del verano___ sin embargo___ las acelgas se secaron».",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       ";"
+      ],
+      [
+       ","
+      ]
+     ]
+    },
+    "e": "Antes del conector va punto y coma y después, coma.",
+    "n": "aplicar"
+   }
+  ],
+  "3": [
+   {
+    "t": "tap_text",
+    "p": "[[error]] Tocá la línea del diálogo que está mal escrita.",
+    "o": {
+     "segmentos": [
+      "—¿Viste la luna? —preguntó Ciro.",
+      "—Está enorme —Respondió Alma.",
+      "—Saquemos una foto."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "«Respondió» es un verbo de decir: va en minúscula.",
+    "n": "error"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] Ubicá cada oración según para qué usa las comillas.",
+    "o": {
+     "elementos": [
+      "El folleto promete «entrada libre».",
+      "Tu «puntualidad» nos dejó media hora esperando.",
+      "El árbitro escribió «conducta antideportiva» en el informe.",
+      "Qué «silencioso» tu ensayo de batería.",
+      "La canción «Río abajo» cierra el disco.",
+      "El cuento «La tormenta» abre la antología."
+     ],
+     "categorias": [
+      "Cita textual",
+      "Ironía",
+      "Parte de una obra"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "El árbitro escribió «conducta antideportiva» en el informe.": "Cita textual",
+      "Tu «puntualidad» nos dejó media hora esperando.": "Ironía",
+      "El cuento «La tormenta» abre la antología.": "Parte de una obra",
+      "El folleto promete «entrada libre».": "Cita textual",
+      "Qué «silencioso» tu ensayo de batería.": "Ironía",
+      "La canción «Río abajo» cierra el disco.": "Parte de una obra"
+     }
+    },
+    "e": "El contexto indica qué función cumplen las comillas.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "En «Nuestra profesora —la que canta en el coro— organizó el acto», ¿qué función cumplen las dos rayas?",
+    "o": [
+     "Indican que habla un personaje del relato",
+     "Encierran un comentario intercalado y lo destacan",
+     "Separan los elementos de una lista larga"
+    ],
+    "r": {
+     "correcta": "Encierran un comentario intercalado y lo destacan"
+    },
+    "e": "Es un inciso: si se quita, la oración sigue completa.",
+    "n": "analizar"
+   },
+   {
+    "t": "tokens",
+    "p": "Ordená las piezas para escribir una línea de diálogo correcta, con el verbo de decir después de lo que dice el personaje.",
+    "o": {
+     "fichas": [
+      "olvidé",
+      "—Me",
+      "las llaves",
+      "—confesó",
+      "Renata."
+     ]
+    },
+    "r": {
+     "soluciones": [
+      [
+       "—Me",
+       "olvidé",
+       "las llaves",
+       "—confesó",
+       "Renata."
+      ]
+     ]
+    },
+    "e": "Primero el parlamento con su raya y después el inciso en minúscula.",
+    "n": "aplicar"
+   }
+  ],
+  "4": [
+   {
+    "t": "classify",
+    "p": "[[esquema]] Cada error se detecta en una vuelta distinta de revisión. Ubicalo.",
+    "o": {
+     "elementos": [
+      "«Avia» en lugar de «había»",
+      "No se dice a qué hora es el encuentro",
+      "Falta la coma después de una condición larga",
+      "«Tambien» quedó sin tilde",
+      "El segundo párrafo contradice al primero",
+      "Dos oraciones quedaron pegadas sin punto"
+     ],
+     "categorias": [
+      "Sentido",
+      "Puntuación",
+      "Ortografía"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "No se dice a qué hora es el encuentro": "Sentido",
+      "Dos oraciones quedaron pegadas sin punto": "Puntuación",
+      "«Tambien» quedó sin tilde": "Ortografía",
+      "El segundo párrafo contradice al primero": "Sentido",
+      "Falta la coma después de una condición larga": "Puntuación",
+      "«Avia» en lugar de «había»": "Ortografía"
+     }
+    },
+    "e": "Cada capa busca un tipo de problema.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Tocá la línea con un error de tilde o de porqué.",
+    "o": {
+     "segmentos": [
+      "Para mí, el recreo es lo mejor.",
+      "No entiendo porque no atiende.",
+      "Él tomó un té con leche."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "Es una pregunta indirecta: se escribe «por qué».",
+    "n": "error"
+   },
+   {
+    "t": "fill_blank",
+    "p": "Completá con la forma correcta: «Todavía no sé el ___ de su enojo, ___ no me contó nada».",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "porqué"
+      ],
+      [
+       "porque"
+      ]
+     ]
+    },
+    "e": "Con artículo es «porqué»; para dar la causa, «porque».",
+    "n": "aplicar"
+   },
+   {
+    "t": "short_answer",
+    "p": "Corregí esta oración y escribila completa: «Si queres mas te lo doy».",
+    "o": {},
+    "r": {
+     "acepta": [
+      "Si querés más, te lo doy.",
+      "Si querés más, te lo doy",
+      "Si quieres más, te lo doy.",
+      "Si quieres más, te lo doy"
+     ]
+    },
+    "e": "«Más» indica cantidad y la condición adelantada lleva coma.",
+    "n": "aplicar"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] Relámpago. ¿Qué signo separa dos grupos que ya tienen comas en su interior?",
+    "o": [
+     "La raya",
+     "El punto y coma",
+     "Las comillas"
+    ],
+    "r": {
+     "correcta": "El punto y coma"
+    },
+    "e": "Marca una separación mayor que la coma.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Relámpago. Uní cada signo o marca con su trabajo.",
+    "o": {
+     "izquierda": [
+      "Coma elíptica",
+      "Raya",
+      "Comillas",
+      "Tilde diacrítica"
+     ],
+     "derecha": [
+      "reemplaza un verbo",
+      "abre un parlamento",
+      "copian palabras",
+      "distingue él de el"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Coma elíptica": "reemplaza un verbo",
+      "Raya": "abre un parlamento",
+      "Comillas": "copian palabras",
+      "Tilde diacrítica": "distingue él de el"
+     }
+    },
+    "e": "Cada marca con su función.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "[[sopa]] Encontrá seis palabras de la puntuación y la ortografía.",
+    "o": [
+     "COMA",
+     "PUNTO",
+     "RAYA",
+     "COMILLAS",
+     "TILDE",
+     "INCISO"
+    ],
+    "r": {
+     "correctas": [
+      "COMA",
+      "PUNTO",
+      "RAYA",
+      "COMILLAS",
+      "TILDE",
+      "INCISO"
+     ]
+    },
+    "e": "Son las marcas de la misión.",
+    "n": "recordar"
+   },
+   {
+    "t": "true_false",
+    "p": "Relámpago. Después de un signo de exclamación que cierra la oración hay que agregar un punto.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "El signo de cierre ya termina la oración.",
+    "n": "error"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "Un club tiene diez canchas y todas se inundaron. ¿Qué oración lo cuenta correctamente?",
+    "o": [
+     "«Las canchas, que se inundaron, están cerradas.»",
+     "«Las canchas que, se inundaron están cerradas.»",
+     "«Las canchas que se inundaron están cerradas.»"
+    ],
+    "r": {
+     "correcta": "«Las canchas, que se inundaron, están cerradas.»"
+    },
+    "e": "Entre comas, el comentario vale para todas.",
+    "n": "analizar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "fill_blank",
+    "p": "Completá: en «Julián estudia música; su hermana, danza», la coma reemplaza al verbo ___ para no repetirlo.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "estudia"
+      ]
+     ]
+    },
+    "e": "Es una coma elíptica.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "tap_text",
+    "p": "Tocá la oración que tiene una coma de más.",
+    "o": {
+     "segmentos": [
+      "Cuando aclaró, seguimos viaje.",
+      "La maestra de mi hermano, vive enfrente.",
+      "Dani trae hielo; Pili, limones."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "No se separa el sujeto de su verbo.",
+    "n": "error"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "ordering",
+    "p": "Ordená los pasos para puntuar una enumeración con varios grupos.",
+    "o": [
+     "Separar con comas lo que está dentro de cada grupo",
+     "Poner punto y coma entre los grupos",
+     "Cerrar la oración con punto",
+     "Identificar cuántos grupos hay"
+    ],
+    "r": {
+     "orden": [
+      "Identificar cuántos grupos hay",
+      "Separar con comas lo que está dentro de cada grupo",
+      "Poner punto y coma entre los grupos",
+      "Cerrar la oración con punto"
+     ]
+    },
+    "e": "De adentro hacia afuera.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multi_select",
+    "p": "Marcá las oraciones que tienen bien combinados el punto y los otros signos.",
+    "o": [
+     "¿Quién viene?.",
+     "El aviso dice «No correr».",
+     "Cerramos el viernes (feriado).",
+     "La nota decía «Volvé.»"
+    ],
+    "r": {
+     "correctas": [
+      "El aviso dice «No correr».",
+      "Cerramos el viernes (feriado)."
+     ]
+    },
+    "e": "El punto queda fuera de comillas y paréntesis.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "¿Qué puntuación conviene en «Juntamos tapitas, papel y vidrio todo el año___ sin embargo, no llegamos a la meta»?",
+    "o": [
+     "Una coma sola",
+     "Punto y coma",
+     "Ningún signo"
+    ],
+    "r": {
+     "correcta": "Punto y coma"
+    },
+    "e": "La primera idea ya tiene comas y el conector inicia la segunda.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "short_answer",
+    "p": "Escribí bien esta línea de cuento: «-Apuren -Dijo el guía.»",
+    "o": {},
+    "r": {
+     "acepta": [
+      "—Apuren —dijo el guía.",
+      "—Apuren —dijo el guía",
+      "—¡Apuren! —dijo el guía."
+     ]
+    },
+    "e": "Raya larga y verbo de decir en minúscula.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "classify",
+    "p": "Ubicá cada caso según el signo que necesita.",
+    "o": {
+     "elementos": [
+      "Copiar una frase de un folleto dentro de una nota",
+      "Abrir lo que dice un personaje en un cuento",
+      "Destacar un comentario intercalado",
+      "Mostrar que una palabra se usa con burla"
+     ],
+     "categorias": [
+      "Raya",
+      "Comillas"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Abrir lo que dice un personaje en un cuento": "Raya",
+      "Copiar una frase de un folleto dentro de una nota": "Comillas",
+      "Destacar un comentario intercalado": "Raya",
+      "Mostrar que una palabra se usa con burla": "Comillas"
+     }
+    },
+    "e": "Cada signo tiene sus trabajos.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "true_false",
+    "p": "En «Su «ayuda» consistió en mirar cómo trabajábamos», las comillas indican ironía.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Verdadero"
+    },
+    "e": "Se dice «ayuda» para señalar lo contrario.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "¿Qué oración usa bien las tildes que distinguen palabras?",
+    "o": [
+     "«El quiere que le de mas te.»",
+     "«Él quiere que le de más te.»",
+     "«Él quiere que le dé más té.»"
+    ],
+    "r": {
+     "correcta": "«Él quiere que le dé más té.»"
+    },
+    "e": "Pronombre, verbo, cantidad y bebida llevan tilde.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "fill_blank",
+    "p": "Completá: «¿___ volviste tan tarde? ___ se rompió la cadena de la bici».",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "Por qué"
+      ],
+      [
+       "Porque"
+      ]
+     ]
+    },
+    "e": "El primero pregunta y el segundo responde.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "keywords",
+    "p": "Un compañero corrige solo las tildes y entrega. Explicá qué le falta revisar antes.",
+    "o": {
+     "ayuda": "Escribí una o dos frases."
+    },
+    "r": {
+     "grupos": [
+      [
+       "sentido",
+       "idea*",
+       "entien*",
+       "informaci*"
+      ],
+      [
+       "puntua*",
+       "punto*",
+       "coma*",
+       "oracion*"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "Antes de las tildes conviene revisar que el texto se entienda y que la puntuación esté bien.",
+    "n": "error"
+   }
+  ]
+ ],
+ "actualizar_preguntas": true
+}
