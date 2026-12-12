@@ -1,0 +1,251 @@
+{
+ "slug": "cni2-m4-n4",
+ "step_id": "cf8b5ddc-2c10-47ed-9c65-f55d6410ee9b",
+ "materia": "Ciencias Naturales Integradas II",
+ "titulo": "Estrés y ritmos: el reloj y la alarma",
+ "sub": "Ciencias Naturales Integradas II · Misión 4 · Nivel 4",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Eli tiene que exponer mañana y siente la panza revuelta.",
+    "Su cuerpo activó una alarma ante el desafío.",
+    "Y pregunta si se apaga sola.",
+    "Entendamos cómo funciona."
+   ],
+   "contacto": {
+    "nombre": "Eli",
+    "emoji": "🧑"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "Mañana expongo y tengo la panza revuelta 😖"
+    },
+    {
+     "yo": true,
+     "txt": "Tu cuerpo activó la alarma."
+    },
+    {
+     "yo": false,
+     "txt": "¿Y se apaga sola?"
+    }
+   ],
+   "titulo": "ALARMA Y RELOJ",
+   "sub": "cómo responde el cuerpo"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "No es una falla: es un mecanismo para reaccionar.",
+    "El *estrés* prepara al cuerpo para actuar, y conviene que después se apague."
+   ],
+   "palabra": "Estrés",
+   "texto": "Respuesta del cuerpo ante una situación que percibe como un desafío o una amenaza",
+   "emoji": "🚨"
+  },
+  {
+   "t": "causas",
+   "voz": [
+    "Cuando suena la alarma ocurren varios cambios.",
+    "El corazón late más rápido.",
+    "La respiración se acelera.",
+    "Los músculos se tensan.",
+    "La digestión se frena por un rato."
+   ],
+   "causa": {
+    "txt": "Alarma",
+    "emoji": "🚨"
+   },
+   "items": [
+    {
+     "txt": "sube el pulso",
+     "emoji": "❤️"
+    },
+    {
+     "txt": "respiración rápida",
+     "emoji": "💨"
+    },
+    {
+     "txt": "tensión muscular",
+     "emoji": "💪"
+    },
+    {
+     "txt": "digestión lenta",
+     "emoji": "🍽️"
+    }
+   ]
+  },
+  {
+   "t": "versus",
+   "voz": [
+    "La adrenalina actúa en segundos.",
+    "El cortisol llega un poco después y sostiene la energía disponible.",
+    "Las dos salen de las glándulas suprarrenales.",
+    "Son parte normal de la respuesta."
+   ],
+   "titulo": "DOS MENSAJEROS",
+   "a": {
+    "txt": "Adrenalina",
+    "emoji": "⚡",
+    "datos": [
+     "segundos"
+    ]
+   },
+   "b": {
+    "txt": "Cortisol",
+    "emoji": "⏳",
+    "datos": [
+     "minutos"
+    ]
+   },
+   "gana": "empate",
+   "veredicto": "Se complementan"
+  },
+  {
+   "t": "linea",
+   "voz": [
+    "El cuerpo también tiene un reloj de unas veinticuatro horas: el ritmo circadiano.",
+    "A la mañana aumenta el estado de alerta.",
+    "A la tarde suele subir la temperatura. De noche aparece melatonina.",
+    "Y durante el sueño el cuerpo se repara."
+   ],
+   "titulo": "UN DÍA DEL RELOJ",
+   "eventos": [
+    {
+     "fecha": "mañana",
+     "txt": "alerta",
+     "emoji": "🌅"
+    },
+    {
+     "fecha": "tarde",
+     "txt": "más temperatura",
+     "emoji": "🌤️"
+    },
+    {
+     "fecha": "noche",
+     "txt": "melatonina",
+     "emoji": "🌙"
+    },
+    {
+     "fecha": "sueño",
+     "txt": "reparación",
+     "emoji": "😴"
+    }
+   ]
+  },
+  {
+   "t": "antesdespues",
+   "voz": [
+    "Las pantallas brillantes a la noche pueden atrasar el reloj.",
+    "Bajar la luz y dejar el celular un rato antes ayuda a conciliar el sueño."
+   ],
+   "antes": {
+    "cab": "PANTALLA TARDE",
+    "txt": "cuesta dormir",
+    "emoji": "📱"
+   },
+   "despues": {
+    "cab": "LUZ BAJA",
+    "txt": "llega el sueño",
+    "emoji": "🛏️"
+   }
+  },
+  {
+   "t": "contrarreloj",
+   "voz": [
+    "Contrarreloj.",
+    "¿Qué hormona actúa en segundos? La adrenalina.",
+    "¿Cuánto dura aproximadamente el ritmo circadiano? Un día.",
+    "¿Qué ayuda a dormir de noche? Bajar la luz."
+   ],
+   "titulo": "RESPUESTA RÁPIDA",
+   "segundos": 5,
+   "items": [
+    {
+     "p": "¿Actúa en segundos?",
+     "r": "adrenalina"
+    },
+    {
+     "p": "¿Cuánto dura el ciclo?",
+     "r": "un día"
+    },
+    {
+     "p": "¿Qué ayuda a dormir?",
+     "r": "menos luz"
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores comunes.",
+    "Pensar que todo estrés es dañino.",
+    "Callarse cuando el malestar se sostiene: conviene hablar con alguien de confianza.",
+    "Y quitarle horas al sueño para estudiar."
+   ],
+   "items": [
+    {
+     "mal": "Creer que todo estrés es malo",
+     "bien": "Puntual, ayuda a responder"
+    },
+    {
+     "mal": "Aguantar solo un malestar que dura",
+     "bien": "Hablar con un adulto de confianza"
+    },
+    {
+     "mal": "Recortar sueño para rendir",
+     "bien": "Dormir ayuda a aprender"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Qué es el ritmo circadiano?",
+    "Un ciclo del cuerpo que dura cerca de un día."
+   ],
+   "pregunta": "¿Qué es el ritmo circadiano?",
+   "opciones": [
+    "Un ciclo de cerca de un día",
+    "El latido del corazón",
+    "La respiración al correr"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos.",
+    "El estrés es una *alarma* útil.",
+    "Adrenalina y cortisol participan.",
+    "El reloj interno marca el día.",
+    "Y dormir y pedir ayuda cuidan el equilibrio. Vas a ver qué pasa adentro del cuerpo, por qué no se trata de una falla y qué podés hacer para que la alarma no quede encendida más de la cuenta.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "ALARMA",
+     "prepara para actuar"
+    ],
+    [
+     "HORMONAS",
+     "adrenalina y cortisol"
+    ],
+    [
+     "RELOJ",
+     "ciclo diario"
+    ],
+    [
+     "CUIDADO",
+     "sueño y ayuda"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

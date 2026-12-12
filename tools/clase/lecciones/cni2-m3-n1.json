@@ -1,0 +1,210 @@
+{
+ "slug": "cni2-m3-n1",
+ "step_id": "660d56f8-e583-4d82-8079-55653c73eceb",
+ "materia": "Ciencias Naturales Integradas II",
+ "titulo": "Intercambio de gases: la puerta del oxígeno",
+ "sub": "Ciencias Naturales Integradas II · Misión 3 · Nivel 1",
+ "escenas": [
+  {
+   "t": "historia",
+   "voz": [
+    "Caro pedalea cuesta arriba y de pronto respira mucho más rápido.",
+    "No lo decidió: el cuerpo lo hizo solo.",
+    "Sus músculos necesitan más oxígeno. Sigamos el camino de ese *gas* hasta la sangre."
+   ],
+   "personaje": {
+    "nombre": "Caro",
+    "emoji": "👧"
+   },
+   "lugar": "🚴",
+   "lineas": [
+    "Caro sube una cuesta en bici.",
+    "Respira cada vez más rápido sin proponérselo."
+   ],
+   "titulo": "RESPIRAR",
+   "sub": "por dónde entra el oxígeno"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "En los pulmones ocurren dos viajes a la vez.",
+    "El *intercambio de gases* mete oxígeno en la sangre y saca dióxido de carbono hacia afuera."
+   ],
+   "palabra": "Intercambio de gases",
+   "texto": "Paso de oxígeno del aire a la sangre y de dióxido de carbono de la sangre al aire",
+   "emoji": "🫁"
+  },
+  {
+   "t": "flujo",
+   "voz": [
+    "El aire entra por la nariz, que lo filtra, lo entibia y lo humedece.",
+    "Baja por la faringe y la laringe.",
+    "Sigue por la tráquea hacia los bronquios.",
+    "Y termina en los alvéolos, unas bolsitas diminutas."
+   ],
+   "titulo": "EL CAMINO DEL AIRE",
+   "items": [
+    "Nariz",
+    "Faringe y laringe",
+    "Tráquea y bronquios",
+    "Alvéolos"
+   ]
+  },
+  {
+   "t": "zoom",
+   "voz": [
+    "Acerquémonos a un alvéolo.",
+    "Primero vemos el pulmón entero, esponjoso.",
+    "Después, racimos de alvéolos al final de los tubos más finos.",
+    "Y alrededor de cada uno, capilares de pared delgadísima, donde los gases cruzan."
+   ],
+   "niveles": [
+    {
+     "emoji": "🫁",
+     "txt": "Pulmón"
+    },
+    {
+     "emoji": "🍇",
+     "txt": "Racimo de alvéolos"
+    },
+    {
+     "emoji": "🫧",
+     "txt": "Alvéolo"
+    },
+    {
+     "emoji": "🩸",
+     "txt": "Capilar"
+    }
+   ]
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "Los gases se mueven de donde hay más a donde hay menos: eso se llama difusión.",
+    "El oxígeno está más concentrado en el aire del alvéolo y pasa a la sangre.",
+    "El dióxido de carbono está más concentrado en la sangre y pasa al alvéolo.",
+    "Nadie los empuja uno por uno."
+   ],
+   "a": {
+    "cab": "OXÍGENO",
+    "texto": "Del alvéolo a la sangre.",
+    "emoji": "➡️"
+   },
+   "b": {
+    "cab": "CO₂",
+    "texto": "De la sangre al alvéolo.",
+    "emoji": "⬅️"
+   },
+   "signo": "⇄",
+   "def": {
+    "cab": "CLAVE",
+    "texto": "De más a menos concentrado"
+   }
+  },
+  {
+   "t": "medidor",
+   "voz": [
+    "Probemos contar. En reposo, Caro cuenta catorce respiraciones en un minuto.",
+    "Después de la cuesta cuenta treinta y dos.",
+    "El medidor muestra ese salto: más respiraciones traen más aire a los alvéolos en el mismo tiempo."
+   ],
+   "titulo": "RESPIRACIONES POR MINUTO",
+   "tipo": "termometro",
+   "min": 0,
+   "max": 40,
+   "valor": 32,
+   "unidad": "",
+   "nota": "En reposo: 14"
+  },
+  {
+   "t": "prediccion",
+   "voz": [
+    "Pensá antes de mirar: si un humo daña las paredes de muchos alvéolos, ¿qué pasa con el intercambio?",
+    "¿Mejora o empeora? Pensalo.",
+    "Empeora: queda menos superficie para que crucen los gases, y cuesta más respirar."
+   ],
+   "pregunta": "Si se dañan muchos alvéolos, ¿qué pasa con el intercambio?",
+   "a": {
+    "txt": "Mejora",
+    "emoji": "📈"
+   },
+   "b": {
+    "txt": "Empeora",
+    "emoji": "📉"
+   },
+   "correcta": "b",
+   "resultado": "Menos superficie, menos gases que cruzan."
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres confusiones comunes.",
+    "Pensar que al exhalar sale solo dióxido de carbono, cuando todavía queda oxígeno.",
+    "Creer que el pulmón se infla solo: lo mueve el diafragma.",
+    "Y mezclar respirar aire con la respiración de las células."
+   ],
+   "items": [
+    {
+     "mal": "Decir que exhalamos solo CO₂",
+     "bien": "El aire que sale aún tiene oxígeno"
+    },
+    {
+     "mal": "Creer que el pulmón se infla solo",
+     "bien": "Trabaja sobre todo el diafragma"
+    },
+    {
+     "mal": "Confundir respirar con la respiración celular",
+     "bien": "Una mueve aire; otra ocurre en células"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿En qué lugar cruza el oxígeno hacia la sangre?",
+    "En los alvéolos, rodeados de capilares."
+   ],
+   "pregunta": "¿Dónde pasa el oxígeno a la sangre?",
+   "opciones": [
+    "En los alvéolos",
+    "En la tráquea",
+    "En la faringe"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos.",
+    "El aire recorre las vías hasta los *alvéolos*.",
+    "Allí los gases cruzan por difusión.",
+    "El oxígeno entra en la sangre.",
+    "Y el dióxido de carbono sale.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "CAMINO",
+     "nariz, tráquea, bronquios, alvéolos"
+    ],
+    [
+     "DIFUSIÓN",
+     "de más a menos"
+    ],
+    [
+     "OXÍGENO",
+     "entra a la sangre"
+    ],
+    [
+     "CO₂",
+     "sale al aire"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

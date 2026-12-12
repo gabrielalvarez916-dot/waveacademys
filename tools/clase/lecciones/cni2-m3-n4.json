@@ -1,0 +1,212 @@
+{
+ "slug": "cni2-m3-n4",
+ "step_id": "b74ab3f9-c96f-4c46-bbc6-612152ab81d1",
+ "materia": "Ciencias Naturales Integradas II",
+ "titulo": "Coordinación entre sistemas: un equipo que se ajusta",
+ "sub": "Ciencias Naturales Integradas II · Misión 3 · Nivel 4",
+ "escenas": [
+  {
+   "t": "reto",
+   "voz": [
+    "Reto: cuando corrés cambian el pulso, la respiración y la transpiración a la vez.",
+    "¿Por qué todo junto? Pensalo.",
+    "Porque los músculos piden más y varios sistemas responden en equipo."
+   ],
+   "texto": "¿Por qué al correr cambian a la vez el pulso, la respiración y la transpiración?",
+   "segundos": 8,
+   "respuesta": "Porque los músculos piden más y varios sistemas responden juntos.",
+   "emoji": "🏃",
+   "titulo": "TRABAJO EN EQUIPO",
+   "sub": "ningún sistema actúa solo"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "El cuerpo necesita que su interior no varíe demasiado.",
+    "La *homeostasis* mantiene a raya la temperatura, el agua y el azúcar de la sangre."
+   ],
+   "palabra": "Homeostasis",
+   "texto": "Capacidad del cuerpo de mantener bastante estables sus condiciones internas aunque el exterior cambie",
+   "emoji": "⚖️"
+  },
+  {
+   "t": "causas",
+   "voz": [
+    "Al correr, los músculos gastan más energía.",
+    "El corazón late más rápido para llevar oxígeno.",
+    "La respiración se acelera para traerlo y sacar dióxido de carbono.",
+    "Y la piel transpira para soltar calor."
+   ],
+   "causa": {
+    "txt": "Correr",
+    "emoji": "🏃"
+   },
+   "items": [
+    {
+     "txt": "sube el pulso",
+     "emoji": "❤️"
+    },
+    {
+     "txt": "respirás más",
+     "emoji": "🫁"
+    },
+    {
+     "txt": "transpirás",
+     "emoji": "💦"
+    }
+   ]
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "Cada sistema aporta algo distinto.",
+    "El digestivo entrega nutrientes.",
+    "El respiratorio, oxígeno.",
+    "El circulatorio los reparte.",
+    "Y el excretor retira desechos y ajusta el agua."
+   ],
+   "titulo": "QUIÉN APORTA QUÉ",
+   "celdas": [
+    {
+     "cab": "DIGESTIVO",
+     "txt": "nutrientes"
+    },
+    {
+     "cab": "RESPIRATORIO",
+     "txt": "oxígeno"
+    },
+    {
+     "cab": "CIRCULATORIO",
+     "txt": "reparto"
+    },
+    {
+     "cab": "EXCRETOR",
+     "txt": "desechos y agua"
+    }
+   ]
+  },
+  {
+   "t": "ciclo",
+   "voz": [
+    "La temperatura se controla en una vuelta.",
+    "Sube el calor interno.",
+    "El cerebro lo detecta.",
+    "La piel transpira y sus vasos se dilatan.",
+    "La temperatura baja y el control se relaja."
+   ],
+   "titulo": "CUIDAR LA TEMPERATURA",
+   "items": [
+    "Sube el calor",
+    "Se detecta",
+    "Transpiración",
+    "Baja"
+   ]
+  },
+  {
+   "t": "jefe",
+   "voz": [
+    "Jefe final: el maratón.",
+    "Primera: ¿qué sistema lleva el oxígeno hasta el músculo? El circulatorio.",
+    "Segunda: ¿quién ayuda a soltar el calor? La piel, con el sudor.",
+    "¡Jefe derrotado! Todo el equipo llegó."
+   ],
+   "jefe": {
+    "nombre": "Maratón",
+    "emoji": "🏅"
+   },
+   "preguntas": [
+    {
+     "p": "¿Quién reparte el oxígeno?",
+     "r": "El circulatorio"
+    },
+    {
+     "p": "¿Cómo se suelta calor?",
+     "r": "Transpirando"
+    }
+   ]
+  },
+  {
+   "t": "vof",
+   "voz": [
+    "Verdadero o falso: cuando dormís, los sistemas dejan de coordinarse. Pensalo.",
+    "Falso: el corazón,",
+    "los pulmones y los riñones siguen trabajando juntos, a otro ritmo."
+   ],
+   "afirmacion": "Al dormir, los sistemas dejan de coordinarse.",
+   "emoji": "😴",
+   "verdadero": false,
+   "explicacion": "Siguen trabajando a otro ritmo."
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores comunes.",
+    "Pensar que cada sistema funciona por su cuenta.",
+    "Creer que estable significa quieto: el cuerpo corrige todo el tiempo.",
+    "Y olvidar reponer el agua que se pierde al transpirar."
+   ],
+   "items": [
+    {
+     "mal": "Estudiar cada sistema como isla",
+     "bien": "Trabajan conectados"
+    },
+    {
+     "mal": "Creer que la homeostasis es no cambiar nada",
+     "bien": "Ajusta todo el tiempo"
+    },
+    {
+     "mal": "Ignorar la sed al ejercitarse",
+     "bien": "El agua perdida se repone"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Qué cuida la homeostasis?",
+    "Que las condiciones de adentro no se salgan de rango."
+   ],
+   "pregunta": "¿Qué mantiene la homeostasis?",
+   "opciones": [
+    "Condiciones internas estables",
+    "El peso siempre igual",
+    "El pulso sin cambios"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos.",
+    "Los sistemas trabajan en *equipo*.",
+    "La homeostasis cuida el interior.",
+    "La sangre los comunica.",
+    "Y los ajustes ocurren todo el tiempo. En esta clase vas a ver cómo se avisan entre sí el corazón, los pulmones, la piel y los riñones para que todo siga en equilibrio mientras te movés, descansás o cambia la temperatura de afuera.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "EQUIPO",
+     "los sistemas se conectan"
+    ],
+    [
+     "HOMEOSTASIS",
+     "interior estable"
+    ],
+    [
+     "SANGRE",
+     "comunica"
+    ],
+    [
+     "AJUSTE",
+     "respuesta continua"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

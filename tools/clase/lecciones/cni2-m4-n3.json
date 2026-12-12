@@ -1,0 +1,222 @@
+{
+ "slug": "cni2-m4-n3",
+ "step_id": "4e8e661d-efd9-4499-8f91-479f2fa99968",
+ "materia": "Ciencias Naturales Integradas II",
+ "titulo": "Hormonas y glándulas: mensajes por la sangre",
+ "sub": "Ciencias Naturales Integradas II · Misión 4 · Nivel 3",
+ "escenas": [
+  {
+   "t": "noticia",
+   "voz": [
+    "Noticia: el cuerpo también manda mensajes sin usar nervios.",
+    "Los envía por la sangre y llegan a lugares lejanos.",
+    "Esos mensajeros son las *hormonas*. Veamos quién las fabrica."
+   ],
+   "cinta": "CUERPO EN VIVO",
+   "titular": "Mensajes que viajan sin cables",
+   "bajada": "Las hormonas van por la sangre",
+   "emoji": "✉️",
+   "titulo": "HORMONAS",
+   "sub": "control a distancia"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Las glándulas endocrinas vuelcan sus productos en la sangre.",
+    "Una *hormona* viaja por todo el cuerpo, pero solo responden las células que tienen su receptor."
+   ],
+   "palabra": "Hormona",
+   "texto": "Sustancia que una glándula libera a la sangre y que actúa sobre células con receptores",
+   "emoji": "✉️"
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "Algunas glándulas y sus mensajes.",
+    "La hipófisis, en la base del encéfalo, dirige a otras.",
+    "La tiroides regula el ritmo del metabolismo.",
+    "El páncreas produce insulina.",
+    "Y las suprarrenales liberan adrenalina."
+   ],
+   "titulo": "QUIÉN ENVÍA QUÉ",
+   "columnas": [
+    "Glándula",
+    "Participa en"
+   ],
+   "filas": [
+    [
+     "Hipófisis",
+     "crecimiento y control"
+    ],
+    [
+     "Tiroides",
+     "ritmo del metabolismo"
+    ],
+    [
+     "Páncreas",
+     "azúcar en sangre"
+    ],
+    [
+     "Suprarrenales",
+     "respuesta de alerta"
+    ]
+   ]
+  },
+  {
+   "t": "balanza",
+   "voz": [
+    "El azúcar de la sangre se cuida con dos hormonas opuestas.",
+    "Después de comer, la insulina ayuda a que las células la tomen y baja su nivel.",
+    "Entre comidas, el glucagón hace que el hígado libere azúcar y lo sube."
+   ],
+   "izq": {
+    "cab": "INSULINA",
+    "items": [
+     "baja",
+     "guarda"
+    ]
+   },
+   "der": {
+    "cab": "GLUCAGÓN",
+    "items": [
+     "sube",
+     "libera"
+    ]
+   },
+   "gana": "empate"
+  },
+  {
+   "t": "ciclo",
+   "voz": [
+    "Muchas hormonas se regulan en una vuelta de control.",
+    "Sube la glucosa después de comer.",
+    "El páncreas libera insulina.",
+    "Las células toman glucosa.",
+    "El nivel baja y la insulina disminuye."
+   ],
+   "titulo": "RETROALIMENTACIÓN",
+   "items": [
+    "Sube la glucosa",
+    "Sale insulina",
+    "Las células la toman",
+    "Baja el nivel"
+   ]
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "El sistema nervioso y el endocrino coordinan el cuerpo de formas distintas.",
+    "El nervioso es muy rápido y va directo a un lugar.",
+    "El endocrino es más lento,",
+    "pero su efecto suele durar más y llega a muchas células."
+   ],
+   "a": {
+    "cab": "NERVIOSO",
+    "texto": "Rápido y puntual.",
+    "emoji": "⚡"
+   },
+   "b": {
+    "cab": "ENDOCRINO",
+    "texto": "Lento y duradero.",
+    "emoji": "✉️"
+   },
+   "signo": "≠",
+   "def": {
+    "cab": "CLAVE",
+    "texto": "Trabajan juntos"
+   }
+  },
+  {
+   "t": "corrige",
+   "voz": [
+    "Corrijamos frases.",
+    "Uno: las hormonas viajan por los nervios. En realidad viajan por la sangre.",
+    "Dos: afectan a todas las células igual. Solo responden las que tienen receptor."
+   ],
+   "titulo": "FRASES A REVISAR",
+   "cambios": [
+    {
+     "antes": "viajan por nervios",
+     "despues": "viajan por la sangre",
+     "motivo": "vía"
+    },
+    {
+     "antes": "actúan en todas",
+     "despues": "en las que tienen receptor",
+     "motivo": "blanco"
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores a evitar.",
+    "Cruzar insulina y glucagón.",
+    "Pensar que las hormonas aparecen recién en la adolescencia, cuando actúan toda la vida.",
+    "Y usar hormonas sin indicación médica."
+   ],
+   "items": [
+    {
+     "mal": "Confundir insulina con glucagón",
+     "bien": "Una baja y otro sube la glucosa"
+    },
+    {
+     "mal": "Creer que solo hay hormonas en la adolescencia",
+     "bien": "Actúan toda la vida"
+    },
+    {
+     "mal": "Tomar hormonas sin indicación",
+     "bien": "Solo con control médico"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Cuál hace bajar el azúcar de la sangre?",
+    "La insulina, que produce el páncreas."
+   ],
+   "pregunta": "¿Qué hormona baja la glucosa en sangre?",
+   "opciones": [
+    "La insulina",
+    "El glucagón",
+    "La adrenalina"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos.",
+    "Las *glándulas* liberan hormonas.",
+    "Viajan por la sangre.",
+    "Responden las células con receptor.",
+    "Y el sistema se regula solo en ciclos.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "GLÁNDULA",
+     "fabrica y libera"
+    ],
+    [
+     "HORMONA",
+     "viaja por la sangre"
+    ],
+    [
+     "RECEPTOR",
+     "quién responde"
+    ],
+    [
+     "CONTROL",
+     "se regula en ciclo"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

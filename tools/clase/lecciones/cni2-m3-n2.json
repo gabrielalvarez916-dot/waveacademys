@@ -1,0 +1,240 @@
+{
+ "slug": "cni2-m3-n2",
+ "step_id": "e9bfd473-195f-475a-b4f5-c3aaa07dc45b",
+ "materia": "Ciencias Naturales Integradas II",
+ "titulo": "Circulación doble: dos vueltas en una",
+ "sub": "Ciencias Naturales Integradas II · Misión 3 · Nivel 2",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Bruno asegura que la sangre da una sola vuelta.",
+    "Le preguntan cuántas veces pasa por el corazón en ese viaje.",
+    "Duda, y hace bien:",
+    "pasa *dos veces*. Veamos por qué."
+   ],
+   "contacto": {
+    "nombre": "Bruno",
+    "emoji": "👦"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "La sangre da una vuelta y listo."
+    },
+    {
+     "yo": true,
+     "txt": "¿Y pasa una sola vez por el corazón? 🤨"
+    },
+    {
+     "yo": false,
+     "txt": "Creo que pasa dos…"
+    }
+   ],
+   "titulo": "CIRCULACIÓN DOBLE",
+   "sub": "dos circuitos conectados"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "En las personas hay dos circuitos unidos por el corazón.",
+    "La *circulación doble* lleva la sangre primero a los pulmones y después a todo el cuerpo."
+   ],
+   "palabra": "Circulación doble",
+   "texto": "Recorrido en el que la sangre pasa dos veces por el corazón en cada vuelta completa",
+   "emoji": "❤️"
+  },
+  {
+   "t": "partes",
+   "voz": [
+    "El corazón tiene cuatro cavidades.",
+    "Las dos aurículas reciben la sangre que llega.",
+    "Los dos ventrículos la impulsan hacia afuera.",
+    "Y un tabique separa la mitad derecha de la izquierda, para que no se mezclen."
+   ],
+   "emoji": "🫀",
+   "titulo": "EL CORAZÓN",
+   "partes": [
+    {
+     "txt": "Aurículas: reciben",
+     "x": -0.6,
+     "y": -0.5
+    },
+    {
+     "txt": "Ventrículos: impulsan",
+     "x": 0.6,
+     "y": 0.3
+    },
+    {
+     "txt": "Tabique: separa",
+     "x": 0.0,
+     "y": 0.75
+    }
+   ]
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "El circuito menor va del corazón a los pulmones y vuelve:",
+    "ahí la sangre toma oxígeno.",
+    "El circuito mayor va del corazón a todo el cuerpo y regresa: ahí lo entrega.",
+    "Los dos funcionan al mismo tiempo, con cada latido."
+   ],
+   "a": {
+    "cab": "MENOR",
+    "texto": "Corazón y pulmones.",
+    "emoji": "🫁"
+   },
+   "b": {
+    "cab": "MAYOR",
+    "texto": "Corazón y todo el cuerpo.",
+    "emoji": "🧍"
+   },
+   "signo": "+",
+   "def": {
+    "cab": "CLAVE",
+    "texto": "Laten a la vez"
+   }
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "La sangre tiene partes con trabajos distintos.",
+    "El plasma es el líquido que transporta nutrientes y desechos.",
+    "Los glóbulos rojos llevan oxígeno.",
+    "Los glóbulos blancos defienden.",
+    "Y las plaquetas ayudan a formar el coágulo."
+   ],
+   "titulo": "QUÉ HAY EN LA SANGRE",
+   "columnas": [
+    "Componente",
+    "Función"
+   ],
+   "filas": [
+    [
+     "Plasma",
+     "transporta"
+    ],
+    [
+     "Glóbulos rojos",
+     "oxígeno"
+    ],
+    [
+     "Glóbulos blancos",
+     "defensa"
+    ],
+    [
+     "Plaquetas",
+     "coagulación"
+    ]
+   ]
+  },
+  {
+   "t": "unir",
+   "voz": [
+    "Uní cada vaso con su tarea.",
+    "Las arterias sacan la sangre del corazón, con presión alta.",
+    "Las venas la traen de regreso y tienen válvulas.",
+    "Los capilares, finísimos, permiten el intercambio con las células."
+   ],
+   "titulo": "TRES TIPOS DE VASOS",
+   "pares": [
+    [
+     "arterias",
+     "salen del corazón"
+    ],
+    [
+     "venas",
+     "vuelven al corazón"
+    ],
+    [
+     "capilares",
+     "intercambian"
+    ]
+   ]
+  },
+  {
+   "t": "vof",
+   "voz": [
+    "Verdadero o falso: todas las arterias llevan sangre rica en oxígeno. Pensalo bien.",
+    "Falso: la arteria pulmonar lleva sangre pobre en oxígeno hacia los pulmones.",
+    "Arteria se define por salir del corazón."
+   ],
+   "afirmacion": "Todas las arterias llevan sangre rica en oxígeno.",
+   "emoji": "🩸",
+   "verdadero": false,
+   "explicacion": "La arteria pulmonar va pobre en oxígeno."
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores frecuentes.",
+    "Imaginar que en las venas la sangre es azul: siempre es roja, solo cambia el tono.",
+    "Pensar que las dos mitades del corazón se mezclan.",
+    "Y definir los vasos por el oxígeno en lugar de la dirección."
+   ],
+   "items": [
+    {
+     "mal": "Pintar las venas como sangre azul",
+     "bien": "La sangre siempre es roja"
+    },
+    {
+     "mal": "Creer que la derecha y la izquierda se mezclan",
+     "bien": "El tabique las separa"
+    },
+    {
+     "mal": "Definir arteria por el oxígeno",
+     "bien": "Se define por salir del corazón"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Quién lleva casi todo el oxígeno?",
+    "Los glóbulos rojos, gracias a la hemoglobina."
+   ],
+   "pregunta": "¿Qué componente transporta la mayor parte del oxígeno?",
+   "opciones": [
+    "Los glóbulos rojos",
+    "Las plaquetas",
+    "Los glóbulos blancos"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos.",
+    "Hay dos *circuitos* que trabajan a la vez.",
+    "El corazón tiene cuatro cavidades.",
+    "Arterias, venas y capilares forman la red.",
+    "Y cada parte de la sangre cumple su tarea.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "DOS CIRCUITOS",
+     "menor y mayor"
+    ],
+    [
+     "CORAZÓN",
+     "cuatro cavidades"
+    ],
+    [
+     "VASOS",
+     "arterias, venas, capilares"
+    ],
+    [
+     "SANGRE",
+     "plasma, glóbulos, plaquetas"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+"""Ciencias Naturales Integradas II · Misión 4 · Sistema nervioso y endocrino. Contenido escrito en tools/interactiva/rehacer/naturales2_3_4.py; este archivo solo identifica la misión para el control de clases."""

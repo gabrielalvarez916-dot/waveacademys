@@ -1,0 +1,207 @@
+{
+ "slug": "cni2-m4-n1",
+ "step_id": "550d30aa-4ad1-4dbd-a6eb-900732b76f58",
+ "materia": "Ciencias Naturales Integradas II",
+ "titulo": "Neuronas y sinapsis: el mensaje que salta",
+ "sub": "Ciencias Naturales Integradas II · Misión 4 · Nivel 1",
+ "escenas": [
+  {
+   "t": "reto",
+   "voz": [
+    "Reto: tocás algo caliente y la mano se retira antes de que lo pienses.",
+    "¿Cómo viaja tan rápido ese aviso? Pensalo.",
+    "Por neuronas, que pasan señales eléctricas y químicas."
+   ],
+   "texto": "Tocás algo caliente y sacás la mano antes de pensar. ¿Cómo viaja tan rápido el aviso?",
+   "segundos": 8,
+   "respuesta": "Por neuronas que transmiten señales eléctricas y químicas.",
+   "emoji": "⚡",
+   "titulo": "NEURONAS",
+   "sub": "mensajes veloces"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "El sistema nervioso está hecho de una red enorme de células.",
+    "La *neurona* recibe un mensaje, lo conduce y se lo pasa a la siguiente."
+   ],
+   "palabra": "Neurona",
+   "texto": "Célula especializada en recibir, conducir y transmitir señales a otras células",
+   "emoji": "🧠"
+  },
+  {
+   "t": "partes",
+   "voz": [
+    "Una neurona tiene tres zonas.",
+    "Las dendritas reciben las señales.",
+    "El cuerpo celular, con el núcleo, las integra.",
+    "Y el axón las conduce hasta sus terminales, a veces muy lejos."
+   ],
+   "emoji": "🌿",
+   "titulo": "LA NEURONA",
+   "partes": [
+    {
+     "txt": "Dendritas: reciben",
+     "x": -0.6,
+     "y": -0.5
+    },
+    {
+     "txt": "Cuerpo: integra",
+     "x": 0.0,
+     "y": -0.75
+    },
+    {
+     "txt": "Axón: conduce",
+     "x": 0.6,
+     "y": 0.4
+    }
+   ]
+  },
+  {
+   "t": "escala",
+   "voz": [
+    "El axón puede estar envuelto en mielina, que acelera la señal.",
+    "Sin mielina, algunas fibras conducen a cerca de un metro por segundo.",
+    "Con mielina fina, a unas decenas. Y con mielina gruesa pueden superar los cien metros por segundo."
+   ],
+   "titulo": "VELOCIDAD DEL IMPULSO",
+   "items": [
+    {
+     "txt": "sin mielina",
+     "emoji": "🐢",
+     "valor": 1
+    },
+    {
+     "txt": "mielina fina",
+     "emoji": "🚲",
+     "valor": 3
+    },
+    {
+     "txt": "mielina gruesa",
+     "emoji": "🚄",
+     "valor": 5
+    }
+   ]
+  },
+  {
+   "t": "flujo",
+   "voz": [
+    "Entre dos neuronas hay un espacio mínimo: la sinapsis.",
+    "El impulso llega al extremo del axón.",
+    "Se liberan neurotransmisores. Cruzan el espacio.",
+    "Y se unen a receptores de la célula siguiente."
+   ],
+   "titulo": "LA SINAPSIS",
+   "items": [
+    "Llega el impulso",
+    "Se liberan mensajeros",
+    "Cruzan",
+    "Se unen a receptores"
+   ]
+  },
+  {
+   "t": "antesdespues",
+   "voz": [
+    "Dentro de la neurona la señal es eléctrica.",
+    "En la sinapsis química se transforma en sustancias que cruzan, y del otro lado puede volver a generar un impulso."
+   ],
+   "antes": {
+    "cab": "EN EL AXÓN",
+    "txt": "señal eléctrica",
+    "emoji": "⚡"
+   },
+   "despues": {
+    "cab": "EN LA SINAPSIS",
+    "txt": "señal química",
+    "emoji": "🧪"
+   }
+  },
+  {
+   "t": "quiz4",
+   "voz": [
+    "Desafío rápido.",
+    "¿Qué parte de la neurona recibe señales de otras?",
+    "Las dendritas, que se ramifican para captar muchos mensajes."
+   ],
+   "pregunta": "¿Qué parte recibe las señales?",
+   "opciones": [
+    "Dendritas",
+    "Axón",
+    "Vaina de mielina",
+    "Terminales"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres ideas equivocadas.",
+    "Imaginar neuronas pegadas entre sí: hay un pequeño espacio.",
+    "Pensar que todo es electricidad.",
+    "Y repetir que usamos solo una parte mínima del cerebro, algo que las imágenes no respaldan."
+   ],
+   "items": [
+    {
+     "mal": "Creer que las neuronas se tocan",
+     "bien": "Hay un espacio: la sinapsis"
+    },
+    {
+     "mal": "Pensar que la señal es solo electricidad",
+     "bien": "También hay sustancias químicas"
+    },
+    {
+     "mal": "Creer que solo usamos una parte mínima del cerebro",
+     "bien": "Distintas áreas trabajan siempre"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Qué pasa de una neurona a otra en la sinapsis química?",
+    "Los neurotransmisores."
+   ],
+   "pregunta": "¿Qué cruza la sinapsis química?",
+   "opciones": [
+    "Neurotransmisores",
+    "Glóbulos rojos",
+    "Enzimas digestivas"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos.",
+    "La *neurona* recibe y conduce.",
+    "La mielina acelera el impulso.",
+    "La sinapsis separa una célula de otra.",
+    "Y los neurotransmisores llevan el mensaje. Vamos a mirar de cerca la célula que hace posible cada uno de tus movimientos.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "NEURONA",
+     "recibe, integra, conduce"
+    ],
+    [
+     "MIELINA",
+     "acelera"
+    ],
+    [
+     "SINAPSIS",
+     "espacio entre células"
+    ],
+    [
+     "NEUROTRANSMISOR",
+     "mensajero químico"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

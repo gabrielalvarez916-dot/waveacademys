@@ -1,0 +1,1768 @@
+{
+ "subject_id": "82e444b5-d2a1-481b-b874-f437d7c9449e",
+ "tema": 3,
+ "practica": "Actividades generales",
+ "examen_titulo": "Nivel jefe: respiración, circulación y excreción",
+ "niveles": {
+  "1": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "El recorrido del aire",
+      "ejemplo": {
+       "motor": "recorrido",
+       "p": {
+        "recorrido": "aire"
+       }
+      },
+      "ejercicio": {
+       "motor": "recorrido_x",
+       "p": {
+        "recorrido": "aire",
+        "consigna": "Ordená el camino del aire."
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Vías respiratorias",
+        "texto": "Son los conductos que llevan el aire desde la nariz hasta los alvéolos, donde ocurre el intercambio de gases."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En el camino el aire se filtra, se entibia y se humedece, para llegar en buenas condiciones a los pulmones. Los bronquios se dividen muchas veces, como las ramas de un árbol, hasta terminar en bolsitas diminutas."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "La nariz filtra y entibia.",
+         "La tráquea conduce.",
+         "Los alvéolos intercambian."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Cómo entra y sale el aire",
+      "ejemplo": {
+       "motor": "clases",
+       "p": {
+        "items": [
+         {
+          "nombre": "Inspirar",
+          "texto": "Al inspirar, el {{diafragma baja|movimientos}} y la {{caja torácica se agranda|cambios de volumen}}, por eso {{entra aire|resultados}}."
+         },
+         {
+          "nombre": "Espirar",
+          "texto": "Al espirar, el {{diafragma sube|movimientos}} y el {{espacio se achica|cambios de volumen}}, entonces {{sale aire|resultados}}."
+         },
+         {
+          "nombre": "Ejercicio",
+          "texto": "Al correr, los {{músculos entre las costillas|movimientos}} trabajan con fuerza y {{entra más aire|resultados}}."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_banco_x",
+       "p": {
+        "consigna": "Completá sobre la ventilación.",
+        "items": [
+         {
+          "texto": "Cuando inspiramos, el [[diafragma]] se contrae y [[baja]]."
+         },
+         {
+          "texto": "Con más espacio dentro del [[tórax]], el aire [[entra]] en los pulmones."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Ventilación pulmonar",
+        "texto": "Es la entrada y la salida de aire de los pulmones, producida por los cambios de tamaño de la caja torácica."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Los pulmones no tienen músculos para inflarse por su cuenta. El diafragma y los músculos de las costillas agrandan el espacio, y el aire entra. Al relajarse, el espacio disminuye y el aire sale sin esfuerzo en reposo."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Inspirar: el diafragma baja.",
+         "Espirar: el diafragma sube.",
+         "Cambia el volumen del tórax."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Qué hay en el aire que sale",
+      "ejemplo": {
+       "motor": "experimento",
+       "p": {
+        "items": [
+         {
+          "nombre": "¿El aire que soplamos tiene más dióxido de carbono que el del aula?",
+          "hip": "El aire espirado enturbiará antes el agua de cal.",
+          "ind": "el origen del aire",
+          "dep": "los segundos que tarda en enturbiarse el agua de cal",
+          "ctl": "la misma cantidad de agua de cal y el mismo vaso",
+          "a": [
+           "😮‍💨",
+           "aire soplado",
+           10
+          ],
+          "b": [
+           "🎈",
+           "aire del aula",
+           90
+          ],
+          "u": "s",
+          "conc": "El aire espirado trae más dióxido de carbono, por eso enturbia antes."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "experimento_x",
+       "p": {
+        "consigna": "Reconocé las variables de cada prueba.",
+        "items": [
+         {
+          "nombre": "¿Subir escaleras cambia cuántas veces respiramos por minuto?",
+          "hip": "",
+          "ind": "haber subido o no la escalera",
+          "dep": "las respiraciones por minuto",
+          "ctl": "la misma persona y el mismo tiempo de conteo",
+          "a": [
+           "",
+           "",
+           0
+          ],
+          "b": [
+           "",
+           "",
+           0
+          ],
+          "u": "",
+          "conc": ""
+         },
+         {
+          "nombre": "¿El tamaño de la bolsa de aire cambia cuánto dura el soplido?",
+          "hip": "",
+          "ind": "el tamaño de la bolsa",
+          "dep": "los segundos que dura el soplido",
+          "ctl": "la misma persona y la misma boquilla",
+          "a": [
+           "",
+           "",
+           0
+          ],
+          "b": [
+           "",
+           "",
+           0
+          ],
+          "u": "",
+          "conc": ""
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Aire inspirado y espirado",
+        "texto": "El aire que sale de los pulmones tiene menos oxígeno y más dióxido de carbono que el aire que entra."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "El aire no se transforma por completo al pasar por los pulmones: el que sale todavía contiene bastante oxígeno. Por eso sirve la respiración de rescate. El agua de cal permite notar la diferencia de dióxido de carbono."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Entra más oxígeno.",
+         "Sale más dióxido de carbono.",
+         "El agua de cal lo delata."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Alvéolo",
+      "definicion": "Es la bolsita del pulmón donde los gases pasan entre el aire y la sangre.",
+      "ejemplo": "rodeado de capilares"
+     },
+     {
+      "concepto": "Diafragma",
+      "definicion": "Es el músculo que al bajar agranda el tórax y permite que entre aire.",
+      "ejemplo": "debajo de los pulmones"
+     },
+     {
+      "concepto": "Difusión",
+      "definicion": "Es el movimiento de una sustancia desde donde hay más hacia donde hay menos.",
+      "ejemplo": "el oxígeno cruza"
+     },
+     {
+      "concepto": "Aire espirado",
+      "definicion": "Contiene menos oxígeno y más dióxido de carbono que el aire que entra.",
+      "ejemplo": "enturbia el agua de cal"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Qué diferencia hay entre respirar aire y la respiración celular?",
+    "Dibujá el camino del aire desde la nariz hasta un alvéolo y rotulá cada parte.",
+    "Pedro cuenta 15 respiraciones por minuto sentado y 34 después de jugar al fútbol. Explicá qué relación hay entre ese cambio y lo que necesitan sus músculos.",
+    "Un modelo usa una botella cortada, un globo adentro y una membrana abajo que se puede tirar. Compará cada pieza con el cuerpo y explicá qué muestra y qué no."
+   ],
+   "carpeta_nivel": [
+    "recordar",
+    "aplicar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "caso",
+    "caso"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Respirar mueve aire en los pulmones; la respiración celular obtiene energía dentro de las células.",
+     "Nariz, faringe, laringe, tráquea, bronquios, bronquiolos y alvéolos, en ese orden.",
+     "Los músculos gastan más energía, necesitan más oxígeno y producen más dióxido de carbono; respirar más seguido cubre las dos cosas.",
+     "La botella es el tórax, el globo un pulmón y la membrana el diafragma; muestra el cambio de volumen, pero no los alvéolos ni el intercambio."
+    ]
+   }
+  },
+  "2": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "El corazón por dentro",
+      "ejemplo": {
+       "motor": "partes",
+       "p": {
+        "figura": "corazon"
+       }
+      },
+      "ejercicio": {
+       "motor": "partes_x",
+       "p": {
+        "figura": "corazon",
+        "consigna": "Señalá cada parte del corazón."
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Corazón",
+        "texto": "Es un órgano muscular con cuatro cavidades que impulsa la sangre por los vasos en dos circuitos a la vez."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Las aurículas reciben la sangre y los ventrículos la empujan hacia afuera. El ventrículo izquierdo tiene una pared más gruesa, porque envía sangre a todo el cuerpo. Unas válvulas impiden que vuelva hacia atrás."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Aurículas: reciben.",
+         "Ventrículos: impulsan.",
+         "Válvulas: un solo sentido."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Una vuelta completa",
+      "ejemplo": {
+       "motor": "recorrido",
+       "p": {
+        "recorrido": "sangre"
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená cada tramo de la circulación.",
+        "items": [
+         {
+          "lista": [
+           "Ventrículo derecho",
+           "Arteria pulmonar",
+           "Pulmones",
+           "Venas pulmonares",
+           "Aurícula izquierda"
+          ]
+         },
+         {
+          "lista": [
+           "Ventrículo izquierdo",
+           "Aorta",
+           "Órganos del cuerpo",
+           "Venas cavas",
+           "Aurícula derecha"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Circuitos menor y mayor",
+        "texto": "El circuito menor lleva la sangre a los pulmones y el mayor la distribuye por el resto del cuerpo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En el circuito menor la sangre suelta dióxido de carbono y carga oxígeno. En el mayor entrega oxígeno y nutrientes a las células y recoge sus desechos. Después regresa al corazón y el recorrido empieza otra vez."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Menor: carga oxígeno.",
+         "Mayor: lo entrega.",
+         "Siempre pasa por el corazón."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "La sangre por dentro",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Un tubo de sangre en reposo",
+          "cols": [
+           "Capa",
+           "Qué contiene",
+           "Aspecto"
+          ],
+          "filas": [
+           [
+            "Arriba",
+            "plasma: agua, nutrientes y desechos",
+            "amarillento"
+           ],
+           [
+            "Medio",
+            "glóbulos blancos y plaquetas",
+            "una línea clara"
+           ],
+           [
+            "Abajo",
+            "glóbulos rojos",
+            "rojo oscuro"
+           ]
+          ],
+          "cierre": "La sangre es un líquido con células que se pueden separar por su peso."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada componente con lo que hace.",
+        "items": [
+         {
+          "pares": [
+           [
+            "Glóbulos rojos",
+            "llevan oxígeno"
+           ],
+           [
+            "Glóbulos blancos",
+            "defienden"
+           ],
+           [
+            "Plaquetas",
+            "forman coágulos"
+           ],
+           [
+            "Plasma",
+            "transporta nutrientes"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "Hemoglobina",
+            "proteína que une oxígeno"
+           ],
+           [
+            "Arterias",
+            "salen del corazón"
+           ],
+           [
+            "Venas",
+            "regresan al corazón"
+           ],
+           [
+            "Capilares",
+            "permiten el intercambio"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Componentes de la sangre",
+        "texto": "La sangre está formada por plasma, que es líquido, y por glóbulos rojos, glóbulos blancos y plaquetas."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Cada componente tiene una tarea distinta y por eso un análisis los cuenta por separado. Si faltan glóbulos rojos o hemoglobina, llega menos oxígeno a los tejidos y la persona puede sentirse cansada. El diagnóstico lo hace un médico."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Plasma: líquido.",
+         "Rojos: oxígeno.",
+         "Plaquetas: coágulos."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Aurículas",
+      "definicion": "Son las dos cavidades de arriba del corazón, que reciben la sangre.",
+      "ejemplo": "derecha e izquierda"
+     },
+     {
+      "concepto": "Ventrículos",
+      "definicion": "Son las dos cavidades de abajo, que impulsan la sangre hacia los vasos.",
+      "ejemplo": "el izquierdo es más grueso"
+     },
+     {
+      "concepto": "Arterias y venas",
+      "definicion": "Las arterias salen del corazón y las venas devuelven la sangre a él.",
+      "ejemplo": "aorta y venas cavas"
+     },
+     {
+      "concepto": "Plasma",
+      "definicion": "Es la parte líquida de la sangre, que transporta nutrientes y desechos.",
+      "ejemplo": "un líquido amarillento"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Por qué se dice que la circulación humana es doble?",
+    "Hacé un esquema del corazón con sus cuatro cavidades y marcá con flechas el sentido de la sangre.",
+    "El ventrículo izquierdo tiene una pared mucho más gruesa que el derecho. Explicá por qué, comparando hasta dónde envía la sangre cada uno.",
+    "Un análisis muestra hemoglobina baja en una chica que se cansa al subir escaleras. Explicá qué relación puede haber entre ambos datos y qué debería hacer."
+   ],
+   "carpeta_nivel": [
+    "recordar",
+    "aplicar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "caso",
+    "caso"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Porque la sangre pasa dos veces por el corazón en cada vuelta: circuito menor y circuito mayor.",
+     "Dos aurículas arriba y dos ventrículos abajo; la sangre entra por las aurículas y sale por los ventrículos.",
+     "El derecho solo envía a los pulmones, que están cerca; el izquierdo empuja hacia todo el cuerpo y necesita más fuerza.",
+     "Con menos hemoglobina llega menos oxígeno a los músculos y aparece cansancio; conviene consultar a un médico para estudiar la causa."
+    ]
+   }
+  },
+  "3": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "De la sangre a la orina",
+      "ejemplo": {
+       "motor": "recorrido",
+       "p": {
+        "recorrido": "orina"
+       }
+      },
+      "ejercicio": {
+       "motor": "recorrido_x",
+       "p": {
+        "recorrido": "orina",
+        "consigna": "Ordená el camino de la orina."
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Sistema urinario",
+        "texto": "Está formado por los riñones, los uréteres, la vejiga y la uretra, que producen y eliminan la orina."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La sangre entra a cada riñón por la arteria renal. Allí se filtra y sale más limpia por la vena renal. La orina baja por los uréteres, se acumula en la vejiga y se elimina por la uretra."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Riñones: filtran.",
+         "Vejiga: almacena.",
+         "Uretra: elimina."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Lo que se recupera",
+      "ejemplo": {
+       "motor": "transformar",
+       "p": {
+        "rotulo": "Nefrona",
+        "items": [
+         {
+          "nombre": "Primer paso",
+          "antes": "Sangre que llega al riñón",
+          "inicio": "¿Qué se filtra?",
+          "pasos": [
+           {
+            "v": "Pasan al tubo {{agua, sales, glucosa y urea}}",
+            "txt": "Las células y las proteínas grandes se quedan en la sangre."
+           },
+           {
+            "v": "Vuelven a la sangre {{la glucosa y casi toda el agua}}",
+            "txt": "Se llama reabsorción."
+           },
+           {
+            "v": "Queda en el tubo {{urea con un poco de agua y sales}}",
+            "txt": "Eso es la orina."
+           }
+          ],
+          "cierre": "Filtrar y recuperar permite limpiar sin perder lo útil."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿Qué le pasa normalmente a cada cosa en el riñón?",
+        "items": [
+         [
+          "Glucosa",
+          0
+         ],
+         [
+          "La mayor parte del agua",
+          0
+         ],
+         [
+          "Urea en exceso",
+          1
+         ],
+         [
+          "Sales sobrantes",
+          1
+         ],
+         [
+          "Glóbulos rojos",
+          2
+         ],
+         [
+          "Proteínas grandes",
+          2
+         ]
+        ],
+        "cajas": [
+         "Vuelve a la sangre",
+         "Sale con la orina",
+         "No llega a filtrarse"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Filtración y reabsorción",
+        "texto": "La filtración separa líquido de la sangre y la reabsorción devuelve a ella lo que el cuerpo necesita."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Si el riñón eliminara todo lo que filtra, perderíamos en minutos muchísima agua y alimento. Por eso la mayor parte regresa. Que aparezca glucosa o sangre en la orina es una señal que un profesional tiene que estudiar."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Primero se filtra.",
+         "Después se recupera.",
+         "Lo que sobra es orina."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Agua que entra y agua que sale",
+      "ejemplo": {
+       "motor": "grafico",
+       "p": {
+        "items": [
+         {
+          "nombre": "Agua tomada y orina en un día templado",
+          "x": "agua tomada (vasos)",
+          "y": "orina (litros)",
+          "series": [
+           {
+            "n": "orina",
+            "pts": [
+             [
+              2,
+              0.6
+             ],
+             [
+              4,
+              0.9
+             ],
+             [
+              6,
+              1.3
+             ],
+             [
+              8,
+              1.7
+             ],
+             [
+              10,
+              2.1
+             ]
+            ]
+           }
+          ],
+          "marcas": [
+           [
+            8,
+            1.7,
+            "más agua, más orina"
+           ]
+          ],
+          "cierre": "Cuando entra más agua, el riñón elimina más."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "grafico_x",
+       "p": {
+        "consigna": "Leé los datos en el gráfico.",
+        "items": [
+         {
+          "nombre": "Orina según la temperatura del día",
+          "x": "temperatura (°C)",
+          "y": "orina (ml)",
+          "series": [
+           {
+            "n": "orina",
+            "pts": [
+             [
+              15,
+              1800
+             ],
+             [
+              20,
+              1600
+             ],
+             [
+              25,
+              1400
+             ],
+             [
+              30,
+              1100
+             ],
+             [
+              35,
+              900
+             ]
+            ]
+           }
+          ],
+          "marcas": [],
+          "cierre": "Con calor se pierde agua por el sudor y se orina menos."
+         },
+         {
+          "nombre": "Sudor durante una caminata",
+          "x": "minutos",
+          "y": "sudor (ml)",
+          "series": [
+           {
+            "n": "sudor",
+            "pts": [
+             [
+              0,
+              0
+             ],
+             [
+              15,
+              120
+             ],
+             [
+              30,
+              260
+             ],
+             [
+              45,
+              390
+             ],
+             [
+              60,
+              500
+             ]
+            ]
+           }
+          ],
+          "marcas": [],
+          "cierre": "Cuanto más dura la actividad, más agua se pierde."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Balance de agua",
+        "texto": "Es el equilibrio entre el agua que entra al cuerpo y la que sale por la orina, el sudor y la respiración."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "El riñón ajusta la cantidad de orina según lo que haga falta. Con calor o ejercicio se pierde más agua por la piel, y conviene reponerla. El color muy oscuro de la orina suele avisar que se está tomando poco."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Entra por bebidas y comidas.",
+         "Sale por varias vías.",
+         "El riñón ajusta."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Nefrona",
+      "definicion": "Es la unidad microscópica del riñón que filtra la sangre y forma orina.",
+      "ejemplo": "alrededor de un millón"
+     },
+     {
+      "concepto": "Urea",
+      "definicion": "Es un desecho de las proteínas que la sangre lleva hasta los riñones.",
+      "ejemplo": "sale con la orina"
+     },
+     {
+      "concepto": "Reabsorción",
+      "definicion": "Es el regreso a la sangre de sustancias útiles que se habían filtrado.",
+      "ejemplo": "glucosa y agua"
+     },
+     {
+      "concepto": "Vejiga",
+      "definicion": "Es el órgano que guarda la orina hasta que se elimina del cuerpo.",
+      "ejemplo": "se estira al llenarse"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Qué tarea cumple cada parte del sistema urinario?",
+    "Anotá durante un día qué líquidos tomaste y en qué momentos tuviste sed.",
+    "Los riñones filtran muchos litros de líquido por día, pero solo se elimina alrededor de uno y medio de orina. Explicá qué pasa con el resto y por qué importa.",
+    "En un día de 34 grados, Marcos jugó toda la tarde, tomó poco y orinó escaso y oscuro. Explicá qué muestra eso sobre el trabajo del riñón y qué le aconsejás."
+   ],
+   "carpeta_nivel": [
+    "recordar",
+    "aplicar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "caso",
+    "caso"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Riñones filtran, uréteres conducen, vejiga almacena y uretra elimina.",
+     "Ejemplo: mate a la mañana, agua en el recreo, sed después de educación física.",
+     "El resto vuelve a la sangre por reabsorción; sin eso el cuerpo perdería enseguida agua, sales y glucosa que necesita.",
+     "El riñón está ahorrando agua porque se perdió mucha por el sudor; conviene tomar agua seguido y descansar a la sombra."
+    ]
+   }
+  },
+  "4": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Cuando el cuerpo hace ejercicio",
+      "ejemplo": {
+       "motor": "clases",
+       "p": {
+        "items": [
+         {
+          "nombre": "Músculo",
+          "texto": "El músculo {{gasta más energía|pedidos}} y por eso {{el corazón late más rápido|ajustes}}."
+         },
+         {
+          "nombre": "Pulmones",
+          "texto": "Sube el {{dióxido de carbono|avisos}} y {{la respiración se acelera|ajustes}}."
+         },
+         {
+          "nombre": "Piel",
+          "texto": "Se junta {{calor|problemas}} y {{aparece el sudor|ajustes}}."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿Qué sistema da cada respuesta?",
+        "items": [
+         [
+          "El corazón late más veces",
+          0
+         ],
+         [
+          "La sangre va más a los músculos",
+          0
+         ],
+         [
+          "Se respira más hondo",
+          1
+         ],
+         [
+          "Entra más aire por minuto",
+          1
+         ],
+         [
+          "Se transpira",
+          2
+         ],
+         [
+          "El riñón guarda agua",
+          2
+         ]
+        ],
+        "cajas": [
+         "Circulatorio",
+         "Respiratorio",
+         "Excretor o piel"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Respuesta coordinada",
+        "texto": "Ante un cambio, varios sistemas modifican su trabajo al mismo tiempo para cubrir una misma necesidad."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Durante una carrera los músculos piden oxígeno y producen calor y dióxido de carbono. No existe un sistema que pueda resolver todo eso por su cuenta. La sangre conecta a todos, llevando lo que hace falta y retirando lo que sobra."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "El músculo pide.",
+         "Varios sistemas responden.",
+         "La sangre conecta."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Mantener el equilibrio",
+      "ejemplo": {
+       "motor": "ciclo",
+       "p": {
+        "items": [
+         {
+          "nombre": "Calor",
+          "et": [
+           [
+            "Cambio",
+            "🌡️",
+            "la temperatura interna sube por el ejercicio o el ambiente"
+           ],
+           [
+            "Detección",
+            "🧠",
+            "el cerebro registra que hay más calor del adecuado"
+           ],
+           [
+            "Respuesta",
+            "💦",
+            "la piel transpira y sus vasos se dilatan"
+           ],
+           [
+            "Vuelta",
+            "✅",
+            "la temperatura baja y la respuesta se apaga"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí la respuesta que ayuda a volver al equilibrio.",
+        "items": [
+         {
+          "cons": "Hace mucho frío y la temperatura interna empieza a bajar.",
+          "ops": [
+           "El cuerpo tirita y achica los vasos de la piel.",
+           "El cuerpo transpira mucho.",
+           "Los vasos de la piel se abren."
+          ],
+          "ayuda": "Hay que producir y conservar calor."
+         },
+         {
+          "cons": "Pasaste horas sin tomar nada en un día caluroso.",
+          "ops": [
+           "Aparece la sed y el riñón guarda agua.",
+           "El riñón elimina más agua.",
+           "La sed desaparece."
+          ],
+          "ayuda": "Falta agua."
+         },
+         {
+          "cons": "Los músculos producen mucho dióxido de carbono.",
+          "ops": [
+           "La respiración se hace más rápida.",
+           "La respiración se detiene.",
+           "El corazón late menos."
+          ],
+          "ayuda": "Hay que sacarlo."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Homeostasis",
+        "texto": "Es la capacidad de mantener las condiciones internas dentro de un rango, ajustando el funcionamiento cuando algo cambia."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Mantenerse estable no significa que el cuerpo se quede quieto. El cuerpo mide, compara y corrige todo el tiempo. Cuando la corrección logra su efecto, la respuesta disminuye. Así se cuidan la temperatura, el agua y la glucosa de la sangre."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Se detecta el cambio.",
+         "Se responde.",
+         "Se apaga la respuesta."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Explicar con datos",
+      "ejemplo": {
+       "motor": "revision",
+       "p": {
+        "items": [
+         {
+          "nombre": "Informe de Mía",
+          "borrador": "Después de saltar me latía rapidísimo el corazón porque los pulmones bombean más sangre. Lo sé porque lo sentí.",
+          "criterios": [
+           [
+            "¿El órgano que bombea es el correcto?",
+            false,
+            "La sangre la bombea el corazón, no los pulmones."
+           ],
+           [
+            "¿Hay datos medidos?",
+            false,
+            "«Rapidísimo» no es una medición."
+           ],
+           [
+            "¿Explica para qué sirve el cambio?",
+            false,
+            "Falta decir que llega más oxígeno a los músculos."
+           ]
+          ],
+          "final": "Mi pulso pasó de 72 a 130 latidos por minuto al saltar: el corazón bombea más seguido y lleva más oxígeno a los músculos."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "escribir_x",
+       "p": {
+        "consigna": "Explicá lo que muestran los datos.",
+        "items": [
+         {
+          "cons": "Leo en reposo: 15 respiraciones por minuto. Después de subir escaleras: 28. ¿Por qué cambió?",
+          "criterios": [
+           {
+            "txt": "Usás los dos datos",
+            "re": "15.*28|28.*15"
+           },
+           {
+            "txt": "Relacionás con el oxígeno o el dióxido de carbono",
+            "re": "ox[ií]geno|di[óo]xido|co2"
+           }
+          ],
+          "modelo": "Pasó de 15 a 28 porque los músculos necesitaban más oxígeno y había que sacar más dióxido de carbono."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Explicación con evidencia",
+        "texto": "Es la que une un dato medido con un mecanismo del cuerpo que permite entender por qué ocurrió."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Una sensación ayuda a empezar, pero no alcanza. Conviene medir antes y después, en las mismas condiciones, y después relacionar el cambio con lo que se sabe de cada sistema. Así otra persona puede revisar el razonamiento."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Dato antes y después.",
+         "Mecanismo.",
+         "Conclusión prudente."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Pulso",
+      "definicion": "Es el latido de las arterias que se siente cuando el corazón impulsa sangre.",
+      "ejemplo": "en la muñeca"
+     },
+     {
+      "concepto": "Termorregulación",
+      "definicion": "Es el control de la temperatura del cuerpo mediante respuestas como sudar o tiritar.",
+      "ejemplo": "sudor con calor"
+     },
+     {
+      "concepto": "Integración",
+      "definicion": "Significa que los sistemas trabajan conectados para resolver una misma necesidad.",
+      "ejemplo": "correr los activa"
+     },
+     {
+      "concepto": "Evidencia",
+      "definicion": "Es el dato observado o medido que respalda una explicación sobre el cuerpo.",
+      "ejemplo": "pulso de 72 a 130"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Qué significa que el cuerpo mantiene la homeostasis?",
+    "Armá una red con los sistemas digestivo, respiratorio, circulatorio y excretor, con flechas que digan qué se pasan.",
+    "Al correr, una persona respira más, su pulso sube y transpira. Explicá qué necesidad resuelve cada cambio y cómo se relacionan entre sí.",
+    "Dos estudiantes miden el pulso: una apenas termina de correr y el otro diez minutos después. Comparan y sacan conclusiones. Explicá por qué la comparación falla y cómo hacerla bien."
+   ],
+   "carpeta_nivel": [
+    "recordar",
+    "aplicar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "caso",
+    "caso"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Que conserva sus condiciones internas dentro de un rango, ajustando su funcionamiento ante los cambios.",
+     "Digestivo entrega nutrientes a la sangre, respiratorio oxígeno, excretor retira desechos; circulatorio los comunica.",
+     "Respirar más trae oxígeno, el pulso lo reparte y el sudor libera el calor; las tres respuestas sirven al trabajo de los músculos.",
+     "Midieron en momentos distintos, así que no se sabe qué produce la diferencia; los dos deben medir a la misma cantidad de tiempo después de correr."
+    ]
+   }
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "ordering",
+    "p": "[[recorrido:aire]] Ordená el camino que hace el aire.",
+    "o": [
+     "Alvéolos",
+     "Fosas nasales",
+     "Laringe",
+     "Tráquea",
+     "Bronquios y bronquiolos",
+     "Faringe"
+    ],
+    "r": {
+     "orden": [
+      "Fosas nasales",
+      "Faringe",
+      "Laringe",
+      "Tráquea",
+      "Bronquios y bronquiolos",
+      "Alvéolos"
+     ]
+    },
+    "e": "De la nariz a los alvéolos.",
+    "n": "analizar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] Ubicá cada hecho según el momento de la ventilación.",
+    "o": {
+     "elementos": [
+      "Sale aire",
+      "Entra aire",
+      "El diafragma sube",
+      "El tórax se achica",
+      "El tórax se agranda",
+      "El diafragma baja"
+     ],
+     "categorias": [
+      "Inspiración",
+      "Espiración"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "El diafragma baja": "Inspiración",
+      "El tórax se agranda": "Inspiración",
+      "Entra aire": "Inspiración",
+      "El diafragma sube": "Espiración",
+      "El tórax se achica": "Espiración",
+      "Sale aire": "Espiración"
+     }
+    },
+    "e": "Son movimientos opuestos.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Tocá la afirmación equivocada.",
+    "o": {
+     "segmentos": [
+      "El oxígeno pasa del alvéolo a la sangre.",
+      "El aire que soplamos ya no tiene nada de oxígeno.",
+      "La nariz entibia el aire."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "Todavía tiene bastante oxígeno.",
+    "n": "error"
+   },
+   {
+    "t": "keywords",
+    "p": "En un aviso dice que respirar por la boca es igual que por la nariz. Explicá qué hace la nariz que la boca no hace tan bien.",
+    "o": {
+     "ayuda": "Escribí dos o tres oraciones."
+    },
+    "r": "La nariz filtra partículas, entibia y humedece el aire antes de que llegue a los pulmones.",
+    "e": "Se valora que nombre filtrar y entibiar o humedecer.",
+    "n": "analizar"
+   }
+  ],
+  "2": [
+   {
+    "t": "matching",
+    "p": "[[rotular:corazon]] Rotulá las partes del corazón numeradas.",
+    "o": {
+     "izquierda": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "derecha": [
+      "Ventrículo izquierdo",
+      "Ventrículo derecho",
+      "Aurícula izquierda",
+      "Aurícula derecha"
+     ]
+    },
+    "r": {
+     "pares": {
+      "1": "Aurícula derecha",
+      "2": "Ventrículo derecho",
+      "3": "Aurícula izquierda",
+      "4": "Ventrículo izquierdo"
+     }
+    },
+    "e": "Aurículas arriba, ventrículos abajo.",
+    "n": "aplicar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[recorrido:sangre]] Ordená la vuelta completa de la sangre desde el ventrículo derecho.",
+    "o": [
+     "Venas cavas",
+     "Pulmones",
+     "Aorta",
+     "Ventrículo izquierdo",
+     "Ventrículo derecho",
+     "Órganos y tejidos",
+     "Venas pulmonares",
+     "Arteria pulmonar"
+    ],
+    "r": {
+     "orden": [
+      "Ventrículo derecho",
+      "Arteria pulmonar",
+      "Pulmones",
+      "Venas pulmonares",
+      "Ventrículo izquierdo",
+      "Aorta",
+      "Órganos y tejidos",
+      "Venas cavas"
+     ]
+    },
+    "e": "Primero pulmones, después el cuerpo.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "Un análisis de Juli muestra pocas plaquetas. ¿Qué se puede complicar?",
+    "o": [
+     "Que no pueda digerir almidón.",
+     "Que el aire no llegue a la nariz.",
+     "Que la sangre tarde más en coagular."
+    ],
+    "r": {
+     "correcta": "Que la sangre tarde más en coagular."
+    },
+    "e": "Las plaquetas ayudan a formar el coágulo.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "La sangre que vuelve de los pulmones entra al corazón por la aurícula ___ y sale hacia el cuerpo por la arteria ___.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "izquierda"
+      ],
+      [
+       "aorta"
+      ]
+     ]
+    },
+    "e": "Circuito mayor.",
+    "n": "aplicar"
+   }
+  ],
+  "3": [
+   {
+    "t": "ordering",
+    "p": "[[recorrido:orina]] Ordená la formación y salida de la orina.",
+    "o": [
+     "Uretra",
+     "Arteria renal",
+     "Riñón (nefronas)",
+     "Uréteres",
+     "Vejiga"
+    ],
+    "r": {
+     "orden": [
+      "Arteria renal",
+      "Riñón (nefronas)",
+      "Uréteres",
+      "Vejiga",
+      "Uretra"
+     ]
+    },
+    "e": "De la sangre al exterior.",
+    "n": "analizar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] Ubicá cada sustancia según su destino normal.",
+    "o": {
+     "elementos": [
+      "urea sobrante",
+      "exceso de sales",
+      "glucosa",
+      "gran parte del agua"
+     ],
+     "categorias": [
+      "Vuelve a la sangre",
+      "Se elimina"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "glucosa": "Vuelve a la sangre",
+      "gran parte del agua": "Vuelve a la sangre",
+      "urea sobrante": "Se elimina",
+      "exceso de sales": "Se elimina"
+     }
+    },
+    "e": "El riñón recupera lo útil.",
+    "n": "analizar"
+   },
+   {
+    "t": "numeric",
+    "p": "[[graficar:2,0.6;4,0.9;6,1.3;8,1.7|vasos de agua|litros de orina]] Según los datos, ¿cuántos litros más se orinan con 8 vasos que con 4?",
+    "o": {},
+    "r": {
+     "acepta": [
+      "0.8",
+      "0,8"
+     ]
+    },
+    "e": "1,7 − 0,9 = 0,8.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿En qué día esperás orina más oscura y escasa?",
+    "o": [
+     "B: | «Mucho calor y casi sin | tomar nada.»",
+     "C: | «Templado y con sopa | y frutas.»",
+     "A: | «Fresco y tomando agua | seguido.»"
+    ],
+    "r": {
+     "correcta": "B: | «Mucho calor y casi sin | tomar nada.»"
+    },
+    "e": "El riñón ahorra agua.",
+    "n": "analizar"
+   }
+  ],
+  "4": [
+   {
+    "t": "matching",
+    "p": "[[causas]] Uní cada cambio con la respuesta del cuerpo.",
+    "o": {
+     "izquierda": [
+      "Los músculos gastan más",
+      "Sube el dióxido de carbono",
+      "Sube la temperatura",
+      "Falta agua"
+     ],
+     "derecha": [
+      "se respira más",
+      "aparece la sed",
+      "el corazón late más rápido",
+      "aparece el sudor"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Los músculos gastan más": "el corazón late más rápido",
+      "Sube el dióxido de carbono": "se respira más",
+      "Sube la temperatura": "aparece el sudor",
+      "Falta agua": "aparece la sed"
+     }
+    },
+    "e": "Cada cambio tiene su ajuste.",
+    "n": "analizar"
+   },
+   {
+    "t": "classify",
+    "p": "[[experimento]] Se quiere saber si trotar cambia el pulso. Ubicá cada elemento.",
+    "o": {
+     "elementos": [
+      "La misma persona",
+      "Latidos por minuto",
+      "El mismo tiempo de conteo",
+      "Trotar o estar quieto"
+     ],
+     "categorias": [
+      "Cambia",
+      "Se mide",
+      "Queda igual"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Trotar o estar quieto": "Cambia",
+      "Latidos por minuto": "Se mide",
+      "La misma persona": "Queda igual",
+      "El mismo tiempo de conteo": "Queda igual"
+     }
+    },
+    "e": "Una sola variable se cambia.",
+    "n": "analizar"
+   },
+   {
+    "t": "multi_select",
+    "p": "¿Cuáles son ejemplos de homeostasis?",
+    "o": [
+     "Transpirar cuando hace calor.",
+     "Que se gaste la suela de una zapatilla.",
+     "Que crezca el pelo.",
+     "Sentir sed cuando falta agua."
+    ],
+    "r": {
+     "correctas": [
+      "Transpirar cuando hace calor.",
+      "Sentir sed cuando falta agua."
+     ]
+    },
+    "e": "Corrigen una condición interna.",
+    "n": "analizar"
+   },
+   {
+    "t": "keywords",
+    "p": "Explicá cómo trabajan juntos los sistemas respiratorio y circulatorio cuando subís corriendo una escalera.",
+    "o": {
+     "ayuda": "Escribí dos o tres oraciones."
+    },
+    "r": "El respiratorio mete más oxígeno y saca dióxido de carbono; el circulatorio late más rápido y lleva ese oxígeno a los músculos.",
+    "e": "Se valora que nombre los dos sistemas y qué transporta cada uno.",
+    "n": "analizar"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] Relámpago. ¿Dónde cruza el oxígeno hacia la sangre?",
+    "o": [
+     "Tráquea",
+     "Alvéolos",
+     "Laringe"
+    ],
+    "r": {
+     "correcta": "Alvéolos"
+    },
+    "e": "Rodeados de capilares.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Relámpago. Uní cada órgano con su tarea en el cuerpo humano.",
+    "o": {
+     "izquierda": [
+      "corazón",
+      "riñón",
+      "pulmón",
+      "vejiga"
+     ],
+     "derecha": [
+      "bombea",
+      "filtra",
+      "intercambia gases",
+      "almacena"
+     ]
+    },
+    "r": {
+     "pares": {
+      "corazón": "bombea",
+      "riñón": "filtra",
+      "pulmón": "intercambia gases",
+      "vejiga": "almacena"
+     }
+    },
+    "e": "Los órganos de la misión.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "[[sopa]] Encontrá seis palabras de la misión.",
+    "o": [
+     "ALVEOLO",
+     "ARTERIA",
+     "VENA",
+     "NEFRONA",
+     "PLASMA",
+     "UREA"
+    ],
+    "r": {
+     "correctas": [
+      "ALVEOLO",
+      "ARTERIA",
+      "VENA",
+      "NEFRONA",
+      "PLASMA",
+      "UREA"
+     ]
+    },
+    "e": "Tres sistemas.",
+    "n": "recordar"
+   },
+   {
+    "t": "true_false",
+    "p": "Relámpago. Todas las arterias llevan sangre rica en oxígeno.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "La arteria pulmonar lleva sangre pobre en oxígeno.",
+    "n": "error"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "Sofi infla un globo y nota que su tórax se achica al soplar. ¿Qué hace el diafragma al espirar?",
+    "o": [
+     "Se queda totalmente quieto.",
+     "Se relaja y sube.",
+     "Se contrae y baja."
+    ],
+    "r": {
+     "correcta": "Se relaja y sube."
+    },
+    "e": "Disminuye el espacio.",
+    "n": "analizar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "ordering",
+    "p": "Ordená el camino de una bocanada de aire al inspirar.",
+    "o": [
+     "Bronquios",
+     "Tráquea",
+     "Nariz",
+     "Alvéolos"
+    ],
+    "r": {
+     "orden": [
+      "Nariz",
+      "Tráquea",
+      "Bronquios",
+      "Alvéolos"
+     ]
+    },
+    "e": "Hacia adentro.",
+    "n": "analizar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "true_false",
+    "p": "El aire que sale de los pulmones tiene más dióxido de carbono que el que entra.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Verdadero"
+    },
+    "e": "Lo recibe de la sangre.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "A una persona le hacen una transfusión de glóbulos rojos porque los tejidos reciben poco oxígeno. ¿Por qué ayuda?",
+    "o": [
+     "Porque digieren los nutrientes.",
+     "Porque filtran la urea.",
+     "Porque los glóbulos rojos transportan oxígeno."
+    ],
+    "r": {
+     "correcta": "Porque los glóbulos rojos transportan oxígeno."
+    },
+    "e": "Llevan hemoglobina.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "classify",
+    "p": "Ubicá cada tramo en su circuito.",
+    "o": {
+     "elementos": [
+      "aorta",
+      "arteria pulmonar",
+      "venas cavas",
+      "venas pulmonares"
+     ],
+     "categorias": [
+      "Circuito menor",
+      "Circuito mayor"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "arteria pulmonar": "Circuito menor",
+      "venas pulmonares": "Circuito menor",
+      "aorta": "Circuito mayor",
+      "venas cavas": "Circuito mayor"
+     }
+    },
+    "e": "Menor: pulmones.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "fill_blank",
+    "p": "En un corte del corazón, la cavidad de pared más gruesa, que impulsa sangre a todo el cuerpo, es el ventrículo ___.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "izquierdo"
+      ]
+     ]
+    },
+    "e": "Hace más fuerza.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "ordering",
+    "p": "Ordená lo que le pasa al líquido en una nefrona y después.",
+    "o": [
+     "La orina baja por el uréter",
+     "Se junta en la vejiga",
+     "Se recupera lo útil",
+     "Se filtra de la sangre"
+    ],
+    "r": {
+     "orden": [
+      "Se filtra de la sangre",
+      "Se recupera lo útil",
+      "La orina baja por el uréter",
+      "Se junta en la vejiga"
+     ]
+    },
+    "e": "Filtrar, recuperar, eliminar.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "En un análisis de orina aparece glucosa. ¿Qué es lo correcto pensar?",
+    "o": [
+     "Que el pulmón funciona mejor.",
+     "Que es lo esperable en cualquiera.",
+     "Que conviene que lo estudie un profesional."
+    ],
+    "r": {
+     "correcta": "Que conviene que lo estudie un profesional."
+    },
+    "e": "Normalmente se recupera.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "true_false",
+    "p": "Todo el líquido que filtran los riñones termina en la vejiga.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "La mayor parte se reabsorbe.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "Dani corre y su cara se pone colorada y transpira. ¿Qué está regulando el cuerpo?",
+    "o": [
+     "La temperatura",
+     "El color de los ojos",
+     "La estatura"
+    ],
+    "r": {
+     "correcta": "La temperatura"
+    },
+    "e": "Libera calor.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "matching",
+    "p": "Uní cada sistema con su aporte durante una carrera.",
+    "o": {
+     "izquierda": [
+      "respiratorio",
+      "circulatorio",
+      "excretor"
+     ],
+     "derecha": [
+      "cuida el agua",
+      "trae oxígeno",
+      "lo reparte"
+     ]
+    },
+    "r": {
+     "pares": {
+      "respiratorio": "trae oxígeno",
+      "circulatorio": "lo reparte",
+      "excretor": "cuida el agua"
+     }
+    },
+    "e": "Trabajan juntos.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "fill_blank",
+    "p": "El cuerpo sube la frecuencia del pulso y la respiración y luego los baja: así cuida su equilibrio interno, llamado ___.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "homeostasis"
+      ]
+     ]
+    },
+    "e": "Ajuste continuo.",
+    "n": "aplicar"
+   }
+  ]
+ ],
+ "actualizar_preguntas": true
+}
