@@ -1,0 +1,226 @@
+{
+ "slug": "cni2-m7-n1",
+ "step_id": "5485a967-2894-4b31-9ac7-c8283f7ca471",
+ "materia": "Ciencias Naturales Integradas II",
+ "titulo": "ADN y genes: las instrucciones",
+ "sub": "Ciencias Naturales Integradas II · Misión 7 · Nivel 1",
+ "escenas": [
+  {
+   "t": "historia",
+   "voz": [
+    "A Ivo le dicen que tiene los mismos hoyuelos que su papá.",
+    "Se pregunta cómo pasa un rasgo de una persona a otra.",
+    "La respuesta está dentro de sus células, en una molécula llamada *ADN*."
+   ],
+   "personaje": {
+    "nombre": "Ivo",
+    "emoji": "👦"
+   },
+   "lugar": "👨‍👦",
+   "lineas": [
+    "Ivo tiene los hoyuelos de su papá.",
+    "Se pregunta cómo viaja ese rasgo."
+   ],
+   "titulo": "HERENCIA",
+   "sub": "dónde está la información"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Casi todas tus células tienen un núcleo.",
+    "Allí está el *ADN*, una molécula muy larga que guarda la información hereditaria."
+   ],
+   "palabra": "ADN",
+   "texto": "Molécula que guarda en la secuencia de sus bases la información para construir y mantener un ser vivo",
+   "emoji": "🧬"
+  },
+  {
+   "t": "zoom",
+   "voz": [
+    "Vamos acercándonos.",
+    "Primero una célula. Dentro, el núcleo.",
+    "Allí los cromosomas, que son ADN muy enrollado.",
+    "Y si lo desenrollamos, aparece la doble hélice."
+   ],
+   "niveles": [
+    {
+     "emoji": "🦠",
+     "txt": "Célula"
+    },
+    {
+     "emoji": "🟣",
+     "txt": "Núcleo"
+    },
+    {
+     "emoji": "✖️",
+     "txt": "Cromosoma"
+    },
+    {
+     "emoji": "🧬",
+     "txt": "Doble hélice"
+    }
+   ]
+  },
+  {
+   "t": "unir",
+   "voz": [
+    "El ADN tiene cuatro bases.",
+    "La adenina se une con la timina.",
+    "La citosina se une con la guanina.",
+    "Por eso, si se conoce una cadena, se puede deducir la otra."
+   ],
+   "titulo": "BASES QUE SE APAREAN",
+   "pares": [
+    [
+     "adenina",
+     "timina"
+    ],
+    [
+     "citosina",
+     "guanina"
+    ],
+    [
+     "dos cadenas",
+     "doble hélice"
+    ]
+   ]
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Si el ADN es como un gran recetario, un *gen* es una de sus recetas.",
+    "Las personas tenemos alrededor de veinte mil."
+   ],
+   "palabra": "Gen",
+   "texto": "Fragmento de ADN que contiene la instrucción para fabricar una proteína o una molécula de ARN",
+   "emoji": "📜"
+  },
+  {
+   "t": "flujo",
+   "voz": [
+    "La receta no sale del núcleo.",
+    "Primero se copia a una molécula de ARN mensajero.",
+    "El mensaje viaja a un ribosoma.",
+    "Y allí se arma la proteína, que cumple una tarea en la célula."
+   ],
+   "titulo": "DEL GEN A LA PROTEÍNA",
+   "items": [
+    "ADN",
+    "ARN mensajero",
+    "Ribosoma",
+    "Proteína"
+   ]
+  },
+  {
+   "t": "dato",
+   "voz": [
+    "Las células de la piel y las del hígado tienen el mismo ADN.",
+    "Son distintas porque cada una usa genes diferentes. No leen todo el recetario, solo lo que necesitan."
+   ],
+   "numero": "46",
+   "antes": "cromosomas",
+   "despues": "en casi todas tus células",
+   "emoji": "🧬"
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "Ordenemos los términos.",
+    "El cromosoma es ADN empaquetado.",
+    "El gen es una instrucción.",
+    "El alelo es una versión de ese gen.",
+    "Y el genoma es el conjunto completo."
+   ],
+   "titulo": "QUIÉN ES QUIÉN",
+   "celdas": [
+    {
+     "cab": "CROMOSOMA",
+     "txt": "ADN empaquetado"
+    },
+    {
+     "cab": "GEN",
+     "txt": "una instrucción"
+    },
+    {
+     "cab": "ALELO",
+     "txt": "versión de un gen"
+    },
+    {
+     "cab": "GENOMA",
+     "txt": "todo el ADN"
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores frecuentes.",
+    "Pensar que cada tejido tiene un ADN propio.",
+    "Creer que un solo gen explica cualquier rasgo, cuando el ambiente también pesa.",
+    "Y equivocar las parejas de bases."
+   ],
+   "items": [
+    {
+     "mal": "Creer que cada célula tiene distinto ADN",
+     "bien": "Usan genes distintos"
+    },
+    {
+     "mal": "Decir que un gen decide todo",
+     "bien": "Influye también el ambiente"
+    },
+    {
+     "mal": "Aparear adenina con guanina",
+     "bien": "Adenina va con timina"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Con quién se une la citosina?",
+    "Con la guanina."
+   ],
+   "pregunta": "¿Con qué base se aparea la citosina?",
+   "opciones": [
+    "Con la guanina",
+    "Con la timina",
+    "Con la adenina"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos.",
+    "El *ADN* guarda la información.",
+    "Sus bases se aparean de a dos.",
+    "Un gen es una instrucción.",
+    "Y todo se empaqueta en cromosomas.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "ADN",
+     "doble hélice"
+    ],
+    [
+     "BASES",
+     "A con T, C con G"
+    ],
+    [
+     "GEN",
+     "una instrucción"
+    ],
+    [
+     "CROMOSOMAS",
+     "46 en humanos"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

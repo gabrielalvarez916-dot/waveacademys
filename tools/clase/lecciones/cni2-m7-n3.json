@@ -1,0 +1,253 @@
+{
+ "slug": "cni2-m7-n3",
+ "step_id": "623d3c87-cf87-46aa-8419-bcbd0f9a11e9",
+ "materia": "Ciencias Naturales Integradas II",
+ "titulo": "Mendel: cómo se reparten los rasgos",
+ "sub": "Ciencias Naturales Integradas II · Misión 7 · Nivel 3",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Lara cuenta que sus padres tienen ojos oscuros y ella claros.",
+    "¿Es posible?",
+    "Sí, puede pasar. El color de ojos depende de varios genes,",
+    "pero la idea clave la descubrió un monje que estudiaba *arvejas*."
+   ],
+   "contacto": {
+    "nombre": "Lara",
+    "emoji": "👧"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "Mis papás tienen ojos oscuros."
+    },
+    {
+     "yo": true,
+     "txt": "¿Y vos?"
+    },
+    {
+     "yo": false,
+     "txt": "Claros. ¿Se puede? 🤔"
+    }
+   ],
+   "titulo": "MENDEL",
+   "sub": "reglas de la herencia"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Por cada gen recibís una copia de cada progenitor.",
+    "Cada versión se llama *alelo*, y pueden ser iguales o distintas."
+   ],
+   "palabra": "Alelo",
+   "texto": "Cada una de las versiones que puede tener un mismo gen",
+   "emoji": "🔤"
+  },
+  {
+   "t": "linea",
+   "voz": [
+    "Gregor Mendel cruzó arvejas de flor violeta con otras de flor blanca.",
+    "En la primera generación todas salieron violetas.",
+    "Al cruzarlas entre sí, el blanco reapareció en una de cada cuatro, aproximadamente."
+   ],
+   "titulo": "EL EXPERIMENTO",
+   "eventos": [
+    {
+     "fecha": "cruces",
+     "txt": "Flores violetas y blancas",
+     "emoji": "🌸"
+    },
+    {
+     "fecha": "1ª",
+     "txt": "Todas violetas",
+     "emoji": "🟣"
+    },
+    {
+     "fecha": "2ª",
+     "txt": "Vuelve el blanco",
+     "emoji": "⚪"
+    }
+   ]
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "Comparemos los dos tipos.",
+    "Un alelo dominante se nota con una sola copia.",
+    "Uno recesivo solo se nota si están las dos.",
+    "Esto no significa que uno sea mejor que otro ni más común."
+   ],
+   "a": {
+    "cab": "DOMINANTE",
+    "texto": "Se expresa con una copia.",
+    "emoji": "💪"
+   },
+   "b": {
+    "cab": "RECESIVO",
+    "texto": "Necesita dos copias.",
+    "emoji": "🤫"
+   },
+   "signo": "≠",
+   "def": {
+    "cab": "CLAVE",
+    "texto": "Recesivo no es peor"
+   }
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "Cuatro palabras para entender un cruce.",
+    "El genotipo son los alelos.",
+    "El fenotipo, lo que se observa.",
+    "Homocigota tiene dos iguales.",
+    "Y heterocigota, dos distintos."
+   ],
+   "titulo": "PALABRAS CLAVE",
+   "celdas": [
+    {
+     "cab": "GENOTIPO",
+     "txt": "qué alelos hay"
+    },
+    {
+     "cab": "FENOTIPO",
+     "txt": "qué se ve"
+    },
+    {
+     "cab": "HOMOCIGOTA",
+     "txt": "dos iguales"
+    },
+    {
+     "cab": "HETEROCIGOTA",
+     "txt": "dos distintos"
+    }
+   ]
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "Armemos el cuadro de Punnett. Cada progenitor heterocigota forma gametos con A o con a.",
+    "Al combinarlos aparecen cuatro casilleros.",
+    "Uno es doble A, dos son mixtos y uno es doble a."
+   ],
+   "titulo": "CRUCE Aa × Aa",
+   "columnas": [
+    "Gametos",
+    "A",
+    "a"
+   ],
+   "filas": [
+    [
+     "A",
+     "AA",
+     "Aa"
+    ],
+    [
+     "a",
+     "Aa",
+     "aa"
+    ]
+   ]
+  },
+  {
+   "t": "medidor",
+   "voz": [
+    "Leamos el resultado. De cada cuatro combinaciones, tres muestran el rasgo dominante.",
+    "Una muestra el recesivo.",
+    "Es una probabilidad para cada hijo, no una cuota de la familia."
+   ],
+   "titulo": "PROBABILIDAD DOMINANTE",
+   "tipo": "termometro",
+   "min": 0,
+   "max": 100,
+   "valor": 75,
+   "unidad": "%",
+   "nota": "Recesivo: 25%"
+  },
+  {
+   "t": "mazo",
+   "voz": [
+    "Mendel resumió sus resultados en ideas.",
+    "Al cruzar dos líneas puras distintas, la primera generación es uniforme.",
+    "Los dos alelos se separan al formar gametos. Y genes en distintos cromosomas se reparten por separado."
+   ],
+   "titulo": "LAS TRES LEYES",
+   "items": [
+    "Uniformidad",
+    "Segregación",
+    "Distribución independiente"
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Confundir dominante con frecuente.",
+    "Esperar que cuatro hijos salgan exactamente tres y uno.",
+    "Y sacar conclusiones sobre una familia por un solo rasgo."
+   ],
+   "items": [
+    {
+     "mal": "Creer que dominante es más frecuente",
+     "bien": "Dominar no es abundar"
+    },
+    {
+     "mal": "Esperar exacto 3 a 1",
+     "bien": "Es una probabilidad"
+    },
+    {
+     "mal": "Juzgar parentesco por un rasgo",
+     "bien": "Muchos rasgos usan varios genes"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Con qué genotipo se ve el rasgo recesivo?",
+    "Con dos copias, a a."
+   ],
+   "pregunta": "¿Qué genotipo muestra un rasgo recesivo?",
+   "opciones": [
+    "aa",
+    "AA",
+    "Aa"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos.",
+    "Los genes tienen *alelos*.",
+    "El dominante se nota con una copia.",
+    "El recesivo necesita dos.",
+    "Y el cuadro da probabilidades.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "ALELOS",
+     "versiones"
+    ],
+    [
+     "DOMINANTE",
+     "basta una"
+    ],
+    [
+     "RECESIVO",
+     "hacen falta dos"
+    ],
+    [
+     "PUNNETT",
+     "probabilidades"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

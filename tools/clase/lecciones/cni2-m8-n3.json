@@ -1,0 +1,273 @@
+{
+ "slug": "cni2-m8-n3",
+ "step_id": "14da8903-4224-433d-9595-16fe3b3855e5",
+ "materia": "Ciencias Naturales Integradas II",
+ "titulo": "Las huellas de la evolución",
+ "sub": "Ciencias Naturales Integradas II · Misión 8 · Nivel 3",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Teo dice que su brazo no se parece en nada al ala de un murciélago.",
+    "Le piden que mire los huesos por dentro.",
+    "Son los mismos, en otro tamaño.",
+    "Eso es una pista de un *antepasado común*."
+   ],
+   "contacto": {
+    "nombre": "Teo",
+    "emoji": "👦"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "El ala de un murciélago no se parece a mi brazo."
+    },
+    {
+     "yo": true,
+     "txt": "Mirá los huesos por dentro 👀"
+    },
+    {
+     "yo": false,
+     "txt": "¡Tiene los mismos!"
+    }
+   ],
+   "titulo": "EVIDENCIAS",
+   "sub": "parentescos escondidos"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "La evolución no se acepta porque sí.",
+    "Cada *evidencia* es un dato que se puede revisar, y muchas de distinto tipo apuntan a lo mismo."
+   ],
+   "palabra": "Evidencia",
+   "texto": "Dato observable que apoya o pone a prueba una explicación científica",
+   "emoji": "🔍"
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "Comparemos cuatro miembros.",
+    "La persona agarra.",
+    "El murciélago vuela.",
+    "La ballena nada. El perro corre.",
+    "Por dentro comparten el mismo esquema de huesos."
+   ],
+   "titulo": "UN MISMO PLAN",
+   "columnas": [
+    "Animal",
+    "Para qué usa el miembro"
+   ],
+   "filas": [
+    [
+     "Persona",
+     "agarrar"
+    ],
+    [
+     "Murciélago",
+     "volar"
+    ],
+    [
+     "Ballena",
+     "nadar"
+    ],
+    [
+     "Perro",
+     "correr"
+    ]
+   ]
+  },
+  {
+   "t": "venn",
+   "voz": [
+    "Cuidado con los parecidos.",
+    "Los órganos homólogos tienen el mismo origen aunque sirvan para otra cosa.",
+    "Los análogos cumplen una función parecida con origen distinto,",
+    "como el ala de un ave y la de una mosca."
+   ],
+   "a": "Homólogos",
+   "b": "Análogos",
+   "itemsA": [
+    "mismo origen",
+    "distinta función"
+   ],
+   "itemsB": [
+    "distinto origen",
+    "función parecida"
+   ],
+   "ambos": [
+    "se comparan"
+   ]
+  },
+  {
+   "t": "orden",
+   "voz": [
+    "Un fósil se forma así. Un ser vivo muere.",
+    "Queda enterrado pronto. Sus partes duras se mineralizan.",
+    "Mucho después la erosión lo deja a la vista."
+   ],
+   "titulo": "LOS FÓSILES",
+   "items": [
+    {
+     "txt": "Muere un ser vivo",
+     "emoji": "🐚"
+    },
+    {
+     "txt": "Queda enterrado",
+     "emoji": "🪨"
+    },
+    {
+     "txt": "Se mineraliza",
+     "emoji": "⛏️"
+    },
+    {
+     "txt": "Sale a la luz",
+     "emoji": "🔎"
+    }
+   ],
+   "relato": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "t": "bloques",
+   "voz": [
+    "Hay más pistas.",
+    "Los embriones de vertebrados muestran etapas parecidas.",
+    "Algunas estructuras quedan como vestigios.",
+    "Y en la geografía, las especies emparentadas suelen vivir cerca."
+   ],
+   "titulo": "OTRAS PISTAS",
+   "items": [
+    {
+     "cab": "EMBRIONES",
+     "txt": "etapas parecidas"
+    },
+    {
+     "cab": "VESTIGIOS",
+     "txt": "restos sin uso principal"
+    },
+    {
+     "cab": "GEOGRAFÍA",
+     "txt": "especies emparentadas cerca"
+    }
+   ]
+  },
+  {
+   "t": "escala",
+   "voz": [
+    "El ADN permite comparar en detalle.",
+    "Compartimos algunos genes con una banana. Muchos más con un ratón.",
+    "Y muchísimos con un chimpancé, nuestro pariente más cercano."
+   ],
+   "titulo": "PARECIDO DEL ADN CON EL NUESTRO",
+   "items": [
+    {
+     "txt": "Banana",
+     "emoji": "🍌",
+     "valor": 1
+    },
+    {
+     "txt": "Ratón",
+     "emoji": "🐁",
+     "valor": 2
+    },
+    {
+     "txt": "Chimpancé",
+     "emoji": "🐒",
+     "valor": 3
+    }
+   ]
+  },
+  {
+   "t": "completa",
+   "voz": [
+    "Completá: el brazo humano y la aleta de ballena son órganos con el mismo origen.",
+    "¿Cómo se llaman?",
+    "Homólogos."
+   ],
+   "antes": "El brazo humano y la aleta de ballena son órganos",
+   "despues": ".",
+   "opciones": [
+    "homólogos",
+    "análogos",
+    "iguales"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Decir que venimos del chimpancé: compartimos un antepasado.",
+    "Exigir un fósil para cada paso, cuando hay más evidencias.",
+    "Y suponer parentesco solo por la forma exterior."
+   ],
+   "items": [
+    {
+     "mal": "Creer que descendemos del chimpancé",
+     "bien": "Compartimos un antepasado"
+    },
+    {
+     "mal": "Pensar que faltan fósiles, no vale",
+     "bien": "Hay muchas otras pruebas"
+    },
+    {
+     "mal": "Confundir parecido con parentesco",
+     "bien": "Ver el origen"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Qué comparten los órganos homólogos?",
+    "El origen."
+   ],
+   "pregunta": "¿Qué son los órganos homólogos?",
+   "opciones": [
+    "Con un origen común",
+    "Con la misma función",
+    "Sin ninguna relación"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos. Antes de practicar, recordá que una sola pista puede engañar, pero cuando varias distintas coinciden la explicación gana fuerza.",
+    "Los *fósiles* muestran el pasado.",
+    "La anatomía revela homologías.",
+    "El ADN mide parentescos.",
+    "Y todas coinciden.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "FÓSILES",
+     "vida pasada"
+    ],
+    [
+     "ANATOMÍA",
+     "homologías"
+    ],
+    [
+     "ADN",
+     "parentesco"
+    ],
+    [
+     "JUNTAS",
+     "coinciden"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

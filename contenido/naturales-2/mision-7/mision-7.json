@@ -1,0 +1,1619 @@
+{
+ "subject_id": "82e444b5-d2a1-481b-b874-f437d7c9449e",
+ "tema": 7,
+ "practica": "Actividades generales",
+ "examen_titulo": "Nivel jefe: genética básica",
+ "niveles": {
+  "1": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Dónde se guarda el ADN",
+      "ejemplo": {
+       "motor": "partes",
+       "p": {
+        "figura": "celula_animal"
+       }
+      },
+      "ejercicio": {
+       "motor": "partes_x",
+       "p": {
+        "figura": "celula_animal",
+        "consigna": "Señalá cada parte de la célula."
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Núcleo celular",
+        "texto": "Es el compartimento de la célula animal que guarda la mayor parte del material hereditario."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Dentro del núcleo el ADN está empaquetado en cromosomas. Una pequeña porción aparte se encuentra en las mitocondrias. En las bacterias no existe núcleo, y por eso su ADN flota en el citoplasma junto con los ribosomas."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "El núcleo guarda el ADN.",
+         "Se organiza en cromosomas.",
+         "Las mitocondrias tienen un poco."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "De una cadena a otra",
+      "ejemplo": {
+       "motor": "adn",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "adn_x",
+       "p": {
+        "que": "complementaria"
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Complementariedad",
+        "texto": "Es la regla por la cual la adenina se une con la timina y la citosina con la guanina."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Gracias a esta regla una cadena sirve de molde para fabricar la otra. Antes de que una célula se divida, el ADN se copia así. Cuando ocurre un error al copiar aparece una mutación, que puede no tener ningún efecto visible."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "A se une con T.",
+         "C se une con G.",
+         "Una cadena es molde."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Del gen a la proteína",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Tres moléculas y lo que hacen",
+          "cols": [
+           "Molécula",
+           "Dónde actúa",
+           "Tarea"
+          ],
+          "filas": [
+           [
+            "ADN",
+            "núcleo",
+            "guarda la información"
+           ],
+           [
+            "ARN mensajero",
+            "del núcleo al ribosoma",
+            "lleva una copia"
+           ],
+           [
+            "Proteína",
+            "en toda la célula",
+            "cumple funciones"
+           ]
+          ],
+          "cierre": "La información pasa de guardada a puesta en acción."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená el camino de la información.",
+        "items": [
+         {
+          "lista": [
+           "Gen en el ADN",
+           "Se copia a ARN mensajero",
+           "Sale del núcleo",
+           "Llega al ribosoma",
+           "Se arma la proteína"
+          ]
+         },
+         {
+          "lista": [
+           "Célula por dividirse",
+           "Se abre la doble hélice",
+           "Se aparean bases nuevas",
+           "Quedan dos moléculas",
+           "Se reparten en las hijas"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Expresión de un gen",
+        "texto": "Es el proceso por el que la información de un gen se usa para fabricar una proteína o un ARN."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Cada tipo de célula expresa un grupo distinto de genes, aunque todas tengan el mismo ADN. Así una neurona y una célula muscular terminan siendo muy diferentes. El ambiente también puede influir en cuáles se encienden y cuáles se apagan."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Primero se copia.",
+         "Después se traduce.",
+         "No todos los genes se usan."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "ADN",
+      "definicion": "Es la molécula en forma de doble hélice que guarda la información hereditaria.",
+      "ejemplo": "en el núcleo"
+     },
+     {
+      "concepto": "Gen",
+      "definicion": "Es un fragmento de ADN con la instrucción para fabricar una proteína o un ARN.",
+      "ejemplo": "como una receta"
+     },
+     {
+      "concepto": "Cromosoma",
+      "definicion": "Es una molécula de ADN enrollada y empaquetada junto con proteínas.",
+      "ejemplo": "46 en humanos"
+     },
+     {
+      "concepto": "Mutación",
+      "definicion": "Es un cambio en la secuencia de bases que puede pasar desapercibido o tener efectos.",
+      "ejemplo": "error de copia"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Qué relación hay entre ADN, gen y cromosoma?",
+    "Dibujá una doble hélice corta, escribí seis parejas de bases y señalá cuál de las dos cadenas usaste como molde.",
+    "Una célula de la piel y una del corazón tienen el mismo ADN pero trabajan distinto. Explicá qué permite que eso ocurra.",
+    "Al copiar una cadena T A C G, una célula pone una base equivocada. Explicá qué muestra la regla de las parejas y qué puede pasar después."
+   ],
+   "carpeta_nivel": [
+    "recordar",
+    "aplicar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "caso",
+    "caso"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "El cromosoma es ADN empaquetado y un gen es un fragmento de ese ADN con una instrucción.",
+     "Dos cadenas enrolladas con parejas A con T y C con G.",
+     "Cada célula usa genes distintos: unas fabrican unas proteínas y otras otras, aunque el ADN sea el mismo.",
+     "La cadena correcta sería A T G C; una base cambiada es una mutación, que puede no notarse o alterar una proteína."
+    ]
+   }
+  },
+  "2": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Fases de la división",
+      "ejemplo": {
+       "motor": "mitosis",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "mitosis_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Ciclo celular",
+        "texto": "Es la serie de etapas en las que una célula crece, copia su ADN y finalmente se divide."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La mayor parte del tiempo la célula no se está dividiendo, sino creciendo y trabajando. La división tiene controles que la detienen si el ADN está dañado. Cuando esos controles fallan, pueden formarse tumores, que requieren atención médica."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Crece.",
+         "Copia el ADN.",
+         "Se divide con controles."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Para qué sirve cada división",
+      "ejemplo": {
+       "motor": "clases",
+       "p": {
+        "items": [
+         {
+          "nombre": "Raspón",
+          "texto": "Para cerrar un raspón, las células de la piel hacen {{mitosis|divisiones}} y dan {{dos células iguales|resultados}}."
+         },
+         {
+          "nombre": "Gametos",
+          "texto": "Para formar óvulos ocurre {{meiosis|divisiones}} y quedan {{células con la mitad de cromosomas|resultados}}."
+         },
+         {
+          "nombre": "Planta",
+          "texto": "Un gajo que echa raíces crece por {{mitosis|divisiones}} y produce {{una planta genéticamente igual|resultados}}."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿Qué división interviene en cada caso?",
+        "items": [
+         [
+          "Crecer un hueso",
+          0
+         ],
+         [
+          "Renovar el intestino",
+          0
+         ],
+         [
+          "Regenerar la cola de una lagartija",
+          0
+         ],
+         [
+          "Formar polen",
+          1
+         ],
+         [
+          "Formar espermatozoides",
+          1
+         ],
+         [
+          "Formar óvulos",
+          1
+         ]
+        ],
+        "cajas": [
+         "Mitosis",
+         "Meiosis"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Célula haploide",
+        "texto": "Es la que tiene un solo juego de cromosomas, como ocurre en los óvulos y en los espermatozoides."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Las células del cuerpo tienen dos juegos, uno de cada progenitor, y se llaman diploides. Al unirse dos gametos se recupera ese número. Si la meiosis no redujera a la mitad, la cantidad de cromosomas se duplicaría en cada generación."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Cuerpo: dos juegos.",
+         "Gametos: uno.",
+         "La fecundación los suma."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "El ADN a lo largo del ciclo",
+      "ejemplo": {
+       "motor": "grafico",
+       "p": {
+        "items": [
+         {
+          "nombre": "Cantidad de ADN en una célula que hace mitosis",
+          "x": "momento",
+          "y": "ADN (unidades)",
+          "series": [
+           {
+            "n": "ADN",
+            "pts": [
+             [
+              0,
+              2
+             ],
+             [
+              1,
+              2
+             ],
+             [
+              2,
+              4
+             ],
+             [
+              3,
+              4
+             ],
+             [
+              4,
+              2
+             ],
+             [
+              5,
+              2
+             ]
+            ]
+           }
+          ],
+          "marcas": [],
+          "cierre": "Se duplica al copiar y vuelve a la mitad al dividirse."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "grafico_x",
+       "p": {
+        "consigna": "Leé las células en el gráfico.",
+        "items": [
+         {
+          "nombre": "Células a partir de una que se divide",
+          "x": "rondas",
+          "y": "células",
+          "series": [
+           {
+            "n": "células",
+            "pts": [
+             [
+              0,
+              1
+             ],
+             [
+              1,
+              2
+             ],
+             [
+              2,
+              4
+             ],
+             [
+              3,
+              8
+             ],
+             [
+              4,
+              16
+             ]
+            ]
+           }
+          ],
+          "marcas": [],
+          "cierre": "En cada ronda se duplica la cantidad."
+         },
+         {
+          "nombre": "Cromosomas por célula en la meiosis humana",
+          "x": "etapa",
+          "y": "cromosomas",
+          "series": [
+           {
+            "n": "cromosomas",
+            "pts": [
+             [
+              0,
+              46
+             ],
+             [
+              1,
+              23
+             ],
+             [
+              2,
+              23
+             ]
+            ]
+           }
+          ],
+          "marcas": [],
+          "cierre": "Se reducen en la primera división."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Duplicación del ADN",
+        "texto": "Es la copia completa del material genético que una célula realiza antes de empezar a dividirse."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Sin esa copia las células hijas quedarían con la mitad de las instrucciones. En la mitosis hay una copia y una división. En la meiosis hay una sola copia seguida de dos divisiones, y por eso el resultado final queda reducido."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Primero se copia.",
+         "Mitosis: una división.",
+         "Meiosis: dos."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Mitosis",
+      "definicion": "Es la división que produce dos células con los mismos cromosomas que la original.",
+      "ejemplo": "crecer y reparar"
+     },
+     {
+      "concepto": "Meiosis",
+      "definicion": "Es la división que produce cuatro células con la mitad de los cromosomas.",
+      "ejemplo": "óvulos y espermatozoides"
+     },
+     {
+      "concepto": "Diploide",
+      "definicion": "Es la célula que tiene dos juegos de cromosomas, uno de cada progenitor.",
+      "ejemplo": "46 en humanos"
+     },
+     {
+      "concepto": "Entrecruzamiento",
+      "definicion": "Es el intercambio de fragmentos entre cromosomas de un par durante la meiosis.",
+      "ejemplo": "genera variedad"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿En qué se diferencian la mitosis y la meiosis?",
+    "Armá un esquema que muestre cuántas células salen de cada división y cuántos cromosomas tiene cada una en las personas.",
+    "Una mosca tiene 8 cromosomas en sus células y sus gametos tienen 4. Explicá qué pasaría si los gametos tuvieran 8.",
+    "Dos hermanos de los mismos padres no son iguales entre sí. Explicá qué relación tiene eso con la meiosis y la fecundación."
+   ],
+   "carpeta_nivel": [
+    "recordar",
+    "aplicar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "caso",
+    "caso"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "La mitosis da dos células iguales; la meiosis, cuatro con la mitad de cromosomas y distintas.",
+     "Mitosis: una célula a dos; meiosis: una célula a cuatro en dos divisiones.",
+     "La cría tendría 16 y el número se duplicaría en cada generación; por eso la meiosis reduce a la mitad.",
+     "La meiosis mezcla y reparte distinto en cada gameto, y la unión de dos gametos al azar da combinaciones nuevas."
+    ]
+   }
+  },
+  "3": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "El cuadro de Punnett",
+      "ejemplo": {
+       "motor": "punnett",
+       "p": {
+        "rasgo": "arveja"
+       }
+      },
+      "ejercicio": {
+       "motor": "punnett_x",
+       "p": {
+        "rasgos": [
+         "arveja"
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Cuadro de Punnett",
+        "texto": "Es una tabla que combina los gametos posibles de dos progenitores para estimar sus descendientes."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En los costados se anotan los alelos que puede aportar cada uno, y en los casilleros, las combinaciones. Lo que muestra cada casillero se lee siempre como una probabilidad. Con pocos descendientes los números reales pueden alejarse bastante de lo que indica el cuadro."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Gametos afuera.",
+         "Combinaciones adentro.",
+         "Son probabilidades."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Genotipo y fenotipo",
+      "ejemplo": {
+       "motor": "transformar",
+       "p": {
+        "rotulo": "Semillas",
+        "items": [
+         {
+          "nombre": "Cruce",
+          "antes": "Dos plantas de semillas amarillas, ambas Aa.",
+          "inicio": "¿Qué puede salir?",
+          "pasos": [
+           {
+            "v": "Pueden salir plantas {{AA}}",
+            "txt": "Amarillas, con dos alelos dominantes."
+           },
+           {
+            "v": "Pueden salir plantas {{Aa}}",
+            "txt": "Amarillas, portadoras del alelo verde."
+           },
+           {
+            "v": "Pueden salir plantas {{aa}}",
+            "txt": "Verdes: el recesivo aparece."
+           }
+          ],
+          "cierre": "Dos que se ven iguales pueden esconder un alelo distinto."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_banco_x",
+       "p": {
+        "consigna": "Completá sobre los cruces.",
+        "items": [
+         {
+          "texto": "El [[genotipo]] son los alelos y el [[fenotipo]] es lo que se observa."
+         },
+         {
+          "texto": "Quien tiene dos alelos distintos es [[heterocigota]] para ese [[gen]]."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Fenotipo",
+        "texto": "Es el conjunto de características observables, que depende de los alelos y también del ambiente."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Dos individuos con el mismo genotipo pueden verse algo distintos si crecen en condiciones diferentes. Una planta con poca luz queda baja aunque tenga alelos para ser alta. Los genes marcan posibilidades, y el ambiente influye en el resultado."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Genotipo: alelos.",
+         "Fenotipo: lo visible.",
+         "El ambiente influye."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Cuando no hay dominancia",
+      "ejemplo": {
+       "motor": "punnett",
+       "p": {
+        "rasgo": "flor"
+       }
+      },
+      "ejercicio": {
+       "motor": "punnett_x",
+       "p": {
+        "rasgos": [
+         "flor"
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Dominancia incompleta",
+        "texto": "Ocurre cuando el individuo heterocigota muestra un rasgo intermedio entre los de los dos homocigotas."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "No todos los genes siguen el modelo de Mendel. En la flor boca de dragón, al cruzar una roja con una blanca salen flores rosadas. Los alelos no se mezclan para siempre, porque al cruzar dos rosadas reaparecen el rojo y el blanco."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Aparece un intermedio.",
+         "Los alelos se conservan.",
+         "Reaparecen los colores."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Alelo dominante",
+      "definicion": "Es el que se expresa aunque esté presente una sola copia en el individuo.",
+      "ejemplo": "se escribe en mayúscula"
+     },
+     {
+      "concepto": "Alelo recesivo",
+      "definicion": "Es el que solo se expresa cuando el individuo tiene las dos copias.",
+      "ejemplo": "se escribe en minúscula"
+     },
+     {
+      "concepto": "Homocigota",
+      "definicion": "Es el individuo que tiene dos alelos iguales para un mismo gen.",
+      "ejemplo": "AA o aa"
+     },
+     {
+      "concepto": "Segregación",
+      "definicion": "Es la separación de los dos alelos de un gen al formarse los gametos.",
+      "ejemplo": "primera idea de Mendel"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Qué significa que un alelo sea recesivo?",
+    "Hacé el cuadro de Punnett del cruce entre una planta Aa y una aa e indicá qué porcentaje de cada genotipo aparece.",
+    "Dos plantas de semillas amarillas tienen una descendiente verde. Explicá qué genotipo tenían los padres y por qué.",
+    "En un cruce de dos heterocigotas salen 4 descendientes y los 4 tienen el rasgo dominante. Explicá si eso contradice la proporción esperada."
+   ],
+   "carpeta_nivel": [
+    "recordar",
+    "aplicar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "caso",
+    "caso"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Que solo se expresa cuando están las dos copias; con una sola queda oculto.",
+     "Dos casilleros Aa y dos aa, o sea la mitad de cada uno.",
+     "Los dos eran Aa, porque la verde necesitó recibir un alelo a de cada progenitor.",
+     "No la contradice: la proporción es una probabilidad para cada uno y con pocos casos puede no cumplirse exacto."
+    ]
+   }
+  },
+  "4": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Leer una historia familiar",
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "Texto",
+        "items": [
+         {
+          "nombre": "Familia Sol",
+          "texto": "{{Los abuelos no tienen el rasgo|Generación uno.}}. {{Su hija tampoco, pero tuvo un hijo que sí|Salto de generación.}}. {{Entonces la madre es portadora de un alelo recesivo|Conclusión.}}.",
+          "cierre": "Datos, salto y conclusión."
+         },
+         {
+          "nombre": "Familia Luna",
+          "texto": "{{Un padre tiene el rasgo|Dato.}} y {{dos de sus tres hijos también, en cada generación|Patrón.}}. {{Es compatible con un alelo dominante|Conclusión prudente.}}.",
+          "cierre": "Si aparece en todas las generaciones, puede ser dominante."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí la conclusión que se puede sostener.",
+        "items": [
+         {
+          "cons": "Una pareja sin el rasgo tiene una hija que sí lo tiene.",
+          "ops": [
+           "El rasgo es recesivo y ambos son portadores",
+           "El rasgo es dominante",
+           "La hija no es pariente"
+          ],
+          "ayuda": "Cada uno aportó un alelo oculto."
+         },
+         {
+          "cons": "Un rasgo aparece en abuelo, madre y nieto.",
+          "ops": [
+           "Podría ser dominante, falta revisar más casos",
+           "Es seguro que es recesivo",
+           "No es hereditario"
+          ],
+          "ayuda": "No se concluye con certeza."
+         },
+         {
+          "cons": "Un rasgo cambia según cuánto sol recibe la persona.",
+          "ops": [
+           "El ambiente influye en él",
+           "Depende de un solo alelo",
+           "Se hereda igual siempre"
+          ],
+          "ayuda": "Como el tostado de la piel."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Patrón de herencia",
+        "texto": "Es la forma en que un rasgo se distribuye entre los parientes a lo largo de las generaciones."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Un rasgo recesivo puede saltar generaciones porque los portadores no lo muestran. Uno dominante suele aparecer en todas. Para sostener una conclusión conviene revisar a todos los integrantes y reconocer cuándo los datos todavía no alcanzan."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Recesivo: puede saltar.",
+         "Dominante: suele verse.",
+         "Revisar a todos."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Muchos genes y ambiente",
+      "ejemplo": {
+       "motor": "clases",
+       "p": {
+        "items": [
+         {
+          "nombre": "Estatura",
+          "texto": "La estatura depende de {{muchos genes|causas}} y de {{la alimentación|causas}}, por eso muestra {{una gran variedad|resultados}}."
+         },
+         {
+          "nombre": "Piel",
+          "texto": "El color de piel depende de {{varios genes|causas}} y del {{sol|causas}}, con {{muchos tonos intermedios|resultados}}."
+         },
+         {
+          "nombre": "Grupo",
+          "texto": "El grupo sanguíneo depende de {{un solo gen|causas}} y da {{cuatro grupos posibles|resultados}}."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada rasgo con de qué depende.",
+        "items": [
+         {
+          "pares": [
+           [
+            "Grupo sanguíneo",
+            "un gen"
+           ],
+           [
+            "Estatura",
+            "muchos genes y ambiente"
+           ],
+           [
+            "Idioma que se habla",
+            "aprendizaje"
+           ],
+           [
+            "Cicatriz",
+            "una herida"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "Portador",
+            "lleva sin mostrar"
+           ],
+           [
+            "Afectado",
+            "muestra el rasgo"
+           ],
+           [
+            "Cuadrado",
+            "varón"
+           ],
+           [
+            "Círculo",
+            "mujer"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Herencia poligénica",
+        "texto": "Es la de los rasgos que dependen de varios genes a la vez y muestran una variación continua."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En estos casos no hay dos o tres opciones sino una gradación. Por eso no sirve un cuadro de Punnett sencillo para predecirlos. Además, no todo lo que se repite en una familia se hereda, porque también se comparten costumbres."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Varios genes.",
+         "Variación continua.",
+         "La familia comparte más que genes."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Revisar lo que se afirma",
+      "ejemplo": {
+       "motor": "revision",
+       "p": {
+        "items": [
+         {
+          "nombre": "Publicidad de un test",
+          "borrador": "Con una gota de saliva te decimos qué profesión vas a tener. Todo está escrito en tus genes.",
+          "criterios": [
+           [
+            "¿Una profesión depende solo de genes?",
+            false,
+            "Influyen la historia, las oportunidades y los gustos."
+           ],
+           [
+            "¿Muestra estudios que lo respalden?",
+            false,
+            "No cita ninguno."
+           ],
+           [
+            "¿Cuida tus datos genéticos?",
+            false,
+            "No dice qué hará con ellos."
+           ]
+          ],
+          "final": "Un análisis genético puede informar sobre algunos rasgos, pero no decide tu futuro, y conviene saber quién guarda los datos."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "escribir_x",
+       "p": {
+        "consigna": "Escribí una respuesta con argumentos.",
+        "items": [
+         {
+          "cons": "Un compañero dice que como sus padres no son buenos en deportes, él no puede serlo. ¿Qué le respondés?",
+          "criterios": [
+           {
+            "txt": "Mencionás ambiente o práctica",
+            "re": "pr[áa]ctic|entren|ambiente|aprend"
+           },
+           {
+            "txt": "No negás que los genes influyan",
+            "re": "gen|hered|influ"
+           }
+          ],
+          "modelo": "Los genes influyen en algunas cosas, pero la práctica, el ambiente y las ganas también cuentan, así que podés mejorar mucho."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Determinismo genético",
+        "texto": "Es la idea equivocada de que los genes deciden por completo lo que una persona será."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La investigación muestra que casi siempre los genes actúan junto con el ambiente. Creer lo contrario puede desanimar o justificar discriminaciones. Los datos genéticos son información sensible, y cada persona tiene derecho a decidir quién puede conocerlos."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Genes y ambiente.",
+         "Sin destinos fijos.",
+         "Datos protegidos."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Genealogía",
+      "definicion": "Es el diagrama que muestra los parientes y quiénes presentan un rasgo.",
+      "ejemplo": "árbol familiar"
+     },
+     {
+      "concepto": "Portador",
+      "definicion": "Es quien lleva un alelo recesivo sin mostrar el rasgo en su cuerpo.",
+      "ejemplo": "genotipo heterocigota Aa"
+     },
+     {
+      "concepto": "Poligénico",
+      "definicion": "Es el rasgo que depende de varios genes que actúan al mismo tiempo.",
+      "ejemplo": "la estatura"
+     },
+     {
+      "concepto": "Ambiente",
+      "definicion": "Es todo lo externo que influye en cómo se expresa lo que se hereda.",
+      "ejemplo": "sol y alimentación"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Qué información muestra una genealogía?",
+    "Dibujá el árbol de una familia inventada de tres generaciones con sus símbolos.",
+    "En una familia inventada, los padres no tienen un rasgo y su hija sí. Explicá qué relación tiene eso con ser portador.",
+    "Dos gemelos con los mismos genes crecen en ambientes distintos y uno es más alto. Explicá qué muestra ese caso."
+   ],
+   "carpeta_nivel": [
+    "recordar",
+    "aplicar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "caso",
+    "caso"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Los vínculos de parentesco y quiénes presentan un rasgo en cada generación.",
+     "Un árbol con cuadrados, círculos, líneas de pareja e hijos, y algunos símbolos rellenos.",
+     "Los padres son portadores de un alelo recesivo sin mostrarlo, y la hija recibió una copia de cada uno.",
+     "Que la estatura no depende solo de los genes: la alimentación y la salud también influyen."
+    ]
+   }
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "matching",
+    "p": "[[rotular:celula_animal]] Rotulá las partes numeradas de la célula.",
+    "o": {
+     "izquierda": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "derecha": [
+      "Núcleo",
+      "Mitocondria",
+      "Citoplasma",
+      "Membrana plasmática"
+     ]
+    },
+    "r": {
+     "pares": {
+      "1": "Membrana plasmática",
+      "2": "Citoplasma",
+      "3": "Núcleo",
+      "4": "Mitocondria"
+     }
+    },
+    "e": "El ADN está sobre todo en el núcleo.",
+    "n": "aplicar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Ordená desde el gen hasta la proteína.",
+    "o": [
+     "ARN mensajero",
+     "Gen",
+     "Ribosoma",
+     "Proteína"
+    ],
+    "r": {
+     "orden": [
+      "Gen",
+      "ARN mensajero",
+      "Ribosoma",
+      "Proteína"
+     ]
+    },
+    "e": "Se copia y se traduce.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "La cadena complementaria de A T G es ___ ___ ___.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "T"
+      ],
+      [
+       "A"
+      ],
+      [
+       "C"
+      ]
+     ]
+    },
+    "e": "A con T y G con C.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Tocá la afirmación equivocada.",
+    "o": {
+     "segmentos": [
+      "Todas las células del cuerpo tienen casi el mismo ADN.",
+      "La neurona usa exactamente los mismos genes que el músculo.",
+      "Un gen es un fragmento de ADN."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "Cada tipo expresa genes distintos.",
+    "n": "error"
+   }
+  ],
+  "2": [
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Ordená las fases de la mitosis.",
+    "o": [
+     "Telofase",
+     "Metafase",
+     "Anafase",
+     "Profase"
+    ],
+    "r": {
+     "orden": [
+      "Profase",
+      "Metafase",
+      "Anafase",
+      "Telofase"
+     ]
+    },
+    "e": "De condensar a separar.",
+    "n": "analizar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] Ubicá cada característica.",
+    "o": {
+     "elementos": [
+      "mitad de cromosomas",
+      "cuatro células",
+      "dos células hijas",
+      "mismo número de cromosomas"
+     ],
+     "categorias": [
+      "Mitosis",
+      "Meiosis"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "dos células hijas": "Mitosis",
+      "mismo número de cromosomas": "Mitosis",
+      "cuatro células": "Meiosis",
+      "mitad de cromosomas": "Meiosis"
+     }
+    },
+    "e": "Copiar o reducir.",
+    "n": "analizar"
+   },
+   {
+    "t": "numeric",
+    "p": "Una célula de un perro tiene 78 cromosomas. ¿Cuántos tendrá cada uno de sus gametos?",
+    "o": {},
+    "r": {
+     "acepta": [
+      "39"
+     ]
+    },
+    "e": "La mitad: 39.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿Cuál describe a las células que salen de una mitosis?",
+    "o": [
+     "A: | «Dos iguales | entre sí.»",
+     "C: | «Una sola más | grande.»",
+     "B: | «Cuatro distintas | entre sí.»"
+    ],
+    "r": {
+     "correcta": "A: | «Dos iguales | entre sí.»"
+    },
+    "e": "Conservan la información.",
+    "n": "analizar"
+   }
+  ],
+  "3": [
+   {
+    "t": "numeric",
+    "p": "Se cruzan dos plantas Aa. ¿Qué porcentaje de descendientes se espera que sea aa?",
+    "o": {},
+    "r": {
+     "acepta": [
+      "25",
+      "25%"
+     ]
+    },
+    "e": "Uno de cada cuatro casilleros.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] Uní cada genotipo de flor boca de dragón con su color.",
+    "o": {
+     "izquierda": [
+      "RR",
+      "RB",
+      "BB"
+     ],
+     "derecha": [
+      "rosada",
+      "blanca",
+      "roja"
+     ]
+    },
+    "r": {
+     "pares": {
+      "RR": "roja",
+      "RB": "rosada",
+      "BB": "blanca"
+     }
+    },
+    "e": "Dominancia incompleta.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "Una arveja de semilla amarilla se cruza con una verde y salen algunas verdes. ¿Cómo era la amarilla?",
+    "o": [
+     "Homocigota dominante",
+     "Heterocigota",
+     "Sin ningún alelo"
+    ],
+    "r": {
+     "correcta": "Heterocigota"
+    },
+    "e": "Tenía un alelo recesivo oculto.",
+    "n": "analizar"
+   },
+   {
+    "t": "classify",
+    "p": "[[experimento]] Se quiere ver si la luz cambia la altura de plantas con el mismo genotipo. Ubicá cada elemento.",
+    "o": {
+     "elementos": [
+      "Genotipo",
+      "Horas de luz",
+      "Cantidad de agua",
+      "Altura de la planta"
+     ],
+     "categorias": [
+      "Cambia",
+      "Se mide",
+      "Queda igual"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Horas de luz": "Cambia",
+      "Altura de la planta": "Se mide",
+      "Genotipo": "Queda igual",
+      "Cantidad de agua": "Queda igual"
+     }
+    },
+    "e": "Solo cambia la luz.",
+    "n": "analizar"
+   }
+  ],
+  "4": [
+   {
+    "t": "classify",
+    "p": "[[esquema]] Ubicá cada rasgo.",
+    "o": {
+     "elementos": [
+      "estatura",
+      "grupo sanguíneo",
+      "peso corporal",
+      "color de semilla de arveja"
+     ],
+     "categorias": [
+      "Depende de un gen",
+      "Varios genes y ambiente"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "grupo sanguíneo": "Depende de un gen",
+      "color de semilla de arveja": "Depende de un gen",
+      "estatura": "Varios genes y ambiente",
+      "peso corporal": "Varios genes y ambiente"
+     }
+    },
+    "e": "No todos siguen un cuadro simple.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Tocá la afirmación equivocada sobre genealogías.",
+    "o": {
+     "segmentos": [
+      "El cuadrado representa un varón.",
+      "Un portador siempre muestra el rasgo.",
+      "El relleno indica que tiene el rasgo."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "No lo muestra.",
+    "n": "error"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "Dos personas sin un rasgo recesivo son portadoras. ¿Qué probabilidad tiene cada hijo de mostrarlo?",
+    "o": [
+     "100 %",
+     "25 %",
+     "75 %"
+    ],
+    "r": {
+     "correcta": "25 %"
+    },
+    "e": "Necesita los dos alelos recesivos.",
+    "n": "aplicar"
+   },
+   {
+    "t": "keywords",
+    "p": "Un test promete predecir tu carácter leyendo tus genes. Explicá por qué hay que desconfiar.",
+    "o": {
+     "ayuda": "Escribí dos o tres oraciones."
+    },
+    "r": "El carácter depende de muchos genes y del ambiente, así que ningún análisis puede predecirlo por completo, y además son datos privados.",
+    "e": "Se valora que nombre ambiente o muchos genes.",
+    "n": "error"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] Relámpago. ¿Con qué base se une la adenina en el ADN?",
+    "o": [
+     "Citosina",
+     "Guanina",
+     "Timina"
+    ],
+    "r": {
+     "correcta": "Timina"
+    },
+    "e": "A con T.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Relámpago. Uní cada palabra de genética con su pista.",
+    "o": {
+     "izquierda": [
+      "gen",
+      "alelo",
+      "gameto",
+      "portador"
+     ],
+     "derecha": [
+      "instrucción",
+      "versión",
+      "mitad",
+      "oculto"
+     ]
+    },
+    "r": {
+     "pares": {
+      "gen": "instrucción",
+      "alelo": "versión",
+      "gameto": "mitad",
+      "portador": "oculto"
+     }
+    },
+    "e": "Vocabulario clave.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "[[sopa]] Encontrá seis palabras de la misión.",
+    "o": [
+     "GENOTIPO",
+     "ALELO",
+     "MITOSIS",
+     "MEIOSIS",
+     "MENDEL",
+     "NUCLEO"
+    ],
+    "r": {
+     "correctas": [
+      "GENOTIPO",
+      "ALELO",
+      "MITOSIS",
+      "MEIOSIS",
+      "MENDEL",
+      "NUCLEO"
+     ]
+    },
+    "e": "Genética.",
+    "n": "recordar"
+   },
+   {
+    "t": "true_false",
+    "p": "Relámpago. Un alelo dominante es siempre el más frecuente.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "Dominar no es abundar.",
+    "n": "error"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "En un análisis se lee la cadena C G A. ¿Cuál es su complementaria?",
+    "o": [
+     "A T G",
+     "G C T",
+     "C G A"
+    ],
+    "r": {
+     "correcta": "G C T"
+    },
+    "e": "C con G, A con T.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "matching",
+    "p": "Uní cada término con su significado.",
+    "o": {
+     "izquierda": [
+      "ADN",
+      "gen",
+      "cromosoma"
+     ],
+     "derecha": [
+      "ADN empaquetado",
+      "guarda la información",
+      "una instrucción"
+     ]
+    },
+    "r": {
+     "pares": {
+      "ADN": "guarda la información",
+      "gen": "una instrucción",
+      "cromosoma": "ADN empaquetado"
+     }
+    },
+    "e": "De lo grande a lo chico.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "true_false",
+    "p": "Las proteínas se arman en los ribosomas.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Verdadero"
+    },
+    "e": "Con el ARN mensajero.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "A Pipe se le cura una raspadura. ¿Qué división repone la piel?",
+    "o": [
+     "Meiosis",
+     "Mitosis",
+     "Ninguna división"
+    ],
+    "r": {
+     "correcta": "Mitosis"
+    },
+    "e": "Da células iguales.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "fill_blank",
+    "p": "Un óvulo humano tiene ___ cromosomas.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "23"
+      ]
+     ]
+    },
+    "e": "La mitad de 46.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "true_false",
+    "p": "Antes de dividirse, la célula copia su ADN.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Verdadero"
+    },
+    "e": "Para no perder información.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "Se cruzan una planta AA y una aa. ¿Cómo serán todos los descendientes?",
+    "o": [
+     "Heterocigotas",
+     "Homocigotas recesivos",
+     "Homocigotas dominantes"
+    ],
+    "r": {
+     "correcta": "Heterocigotas"
+    },
+    "e": "Uno de cada progenitor.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "classify",
+    "p": "Clasificá cada genotipo.",
+    "o": {
+     "elementos": [
+      "aa",
+      "Bb",
+      "Aa",
+      "AA"
+     ],
+     "categorias": [
+      "Homocigota",
+      "Heterocigota"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "AA": "Homocigota",
+      "aa": "Homocigota",
+      "Aa": "Heterocigota",
+      "Bb": "Heterocigota"
+     }
+    },
+    "e": "Iguales o distintos.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "fill_blank",
+    "p": "Lo que se observa de un individuo se llama ___.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "fenotipo"
+      ]
+     ]
+    },
+    "e": "No el genotipo.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "En una familia un rasgo saltea una generación. ¿Qué es más probable?",
+    "o": [
+     "Que no exista",
+     "Que sea dominante",
+     "Que sea recesivo"
+    ],
+    "r": {
+     "correcta": "Que sea recesivo"
+    },
+    "e": "Los portadores no lo muestran.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "true_false",
+    "p": "Los genes deciden por completo la vida de una persona.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "Influye el ambiente.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "ordering",
+    "p": "Ordená cómo se lee una genealogía.",
+    "o": [
+     "Buscar quiénes tienen el rasgo",
+     "Verificar con toda la familia",
+     "Proponer el tipo de herencia",
+     "Comparar padres e hijos"
+    ],
+    "r": {
+     "orden": [
+      "Buscar quiénes tienen el rasgo",
+      "Comparar padres e hijos",
+      "Proponer el tipo de herencia",
+      "Verificar con toda la familia"
+     ]
+    },
+    "e": "Con método.",
+    "n": "analizar"
+   }
+  ]
+ ],
+ "actualizar_preguntas": true
+}
