@@ -1,0 +1,1685 @@
+{
+ "subject_id": "6d524570-8953-4105-9fc4-f937d67f13b3",
+ "tema": 1,
+ "estilo": "primeros",
+ "practica": "Práctica general: volver a investigar",
+ "examen_titulo": "Nivel jefe: volver a investigar",
+ "niveles": {
+  "1": {
+   "estilo": "primeros",
+   "objetivo": "Vas a aprender a hacer preguntas para investigar.",
+   "vas_a_ver": [
+    "Lo que ya sabemos",
+    "Preguntas para investigar",
+    "Lo que creemos que pasará"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Lo que ya sabemos",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Nina mira las plantas de su ventana."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Están <b>torcidas</b>: todas apuntan hacia el vidrio."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Nina ya sabe que las plantas necesitan luz y agua."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Lo que sabe Nina",
+       "texto": "Lo anota en su cuaderno.",
+       "png_base64": "iVBORw0KGgoAAAANSUhEUgAAAa4AAAHvCAMAAAA7L8thAAAAYFBMVEX////+/v7//fL++/Hx9vTv7eTQ3tve0tHDwrulvb54rqn/o5L/nI2Zo594p9Nqo99fqKdmoNxbmtr/iHb/fGh6io1KkNkykI4OfHv/e2f/emZkc3NSZGQ8UFMpQEMkOz+o2PZTAAAUNUlEQVR42u2c22KbuBZAbQuBlERpmkRtp9z+/y8PuoHAuDO4J6ap13qYMTdB97KkLSHncAAAAAAAAAAAAAAAAAAAAAAAgGs5FvDhHP8fpgr98P37D7gF3190+TvSjhpTN1cmr7VVImsPHorrbE3GXx7gg3l5eUm143txta3vuhQnuA1ySBSu9CX9dSUxvC3Fg4v7y2ZdL86WJH43Rztf5TVNIbb28vV9Y0Lv6qQmdHsgXP+1LZ0/ukvIMfarXnpzW/hC4HZKEDcnG5q2cEdc03bcmheSaOzFw9bc8IWua+fOa7MuwvZpdA2t53fCthdqa2qIrj0p0YUuQBegC12ALkAXugBdgC50AboAXegCdAG60AXoAnShC9AF6EIXoAvQhS5AF6ALXYAuQBe6AF2ALnQRNnQButCFrjvXpeu6NrM9dthTV2mrMHXbtU1tVP7nckwdsFqO18z+hGnpj8aNym0o/9HvFfUMvTx/uMI27q7WVLNHk6aJDzPu8E9n42myHv817onE36fL9H1v8x1V32e7ZNsn8j9G1Yx7Ox8dd9YsstYfjLuU+9z64LkPJ9HPsMvzT7pLx+q8UDXubuPDT+f5p5P+iWR6QnkHukLgWrH0ckFX3+sVXaLNpXtdvfmFrvn51Whhpiv76rTjsycamXSFUu5EVwxcr8aq1lSFkMq2S11GKdNGs0tdqs+lh622GHVph7vGug/V8nz3jbGlENXQUuftttNXCVFq24zFDjukr2R21NWV96PLxaAev9Yq1YrBo1joUqnlLM912ViKyuWZpGtexvn57lO8m1gUWmW7/WOKJNJJklOVvBNdPiZN6gHU2C3MSaEWXQjhQpccdjflTHobilzXtTjfeTBi/VGn3TLr7ZrwbXC72s7vvQ9dLnCt32nSZt81KQH8r7VL++tn0m3j77Oua3G+75O6RTIaK2lXWyXHzS6vnUFXY/3H+9AVAuf/2Vni4fuIpS6rdOi7zlONxkscpXtdystY17U4f8wpOptHXDSz3Xp8yPCvaKIu9xVTd6KrCXGvU/jFmCt36kJmqM50ySx4oy5Xpl3XtTx/GD+NCV+Rp4Y2PYzLe8wFXW6juQ9dKWLZXqltkNOs6mr1+bgrVZPoPuqqXDqwqmt5vgvNMP6d0v9snFyPKb/OyjJZY+grp7oLXW6rHeYDmmzo5b/Wi4GXO15ba1P3MtfltpqhlDaWHXS56lWv6lqeH9u+qlmOk+McSfjuVNkz1eHK+G1z1esudLX9vJUT+QF5nmrkh6vFoGsaSkVdZZfPSExlnJ0v8kFF1ndlTUAbR4hmTJBcWVFXGjv+7bqq2WzDEKmqCTmhi0cn/qMu2y+kq9lM05mus/NtnANc9KumDnVZZS2271Flagzytvzv1dUF6jCdoDydT+Qqn8bbuls0S2u6YinajcW6UEjsUpIuXwnOdJ2fb12LPNy1n9/FxN1drFWF70GHPe3oLeqK1esv1ZVqkx/0Zr2ByatbV/2LrjSFqCe1MkhPukI9Wuo6P9/mz7T6qGFGTGYzzTrPlHyZf72uvK8ILc7wxiJl1NXpP+qq47TvJH3U5avXUtf5+ZVt0wArz+PLcXeaaJGmjTuqWWIbh2h/oS65JPXr6bMcRsNayfOrxHopRX4slDiWdcrvkM47P9+Fxt+1OHva5cOISmU7FjcSvE3mbTK60AXoQhe60AXoQtdn0SV2vHqtBCHQdWkcbZqud0svtYtR1Yy4eQodPtbWxEWhdjpehlcv6epsImU4mDaVL0i688PFKjvJxBWirgQ7TqL4OY9umD1U6Dp/xvm6UDWbsM+nsMzyNXM1XzF4mq25aLJZJx1WyYwvGcf1c0MJYpo/jDNP05LRBl2ntTVPw3e5+1ddYQ5xrivMjHftXJeYXrfEOd2oK27lSsMqAH/7vhHjrH7XoWv1EePsrqhMk3S14W1HlV66V5Vf4lln60UdMr5fLP3V7WntHZuZ3gL3s9leG+qrn1kfFtIU48pPE3YMs4e2RteSbF2o7/DV/FttsiA251P1etoSi+9AWFrQTG+B+/z1sQjLEkU7E+tqnp1m2gW61nTl704u6NJ57Zrr+tWq0jJ7C9ynZlJO3rLlGP6QjguyJYn8hbwwvACuTfZjki5kfmrSJcZWzImYEscy9Dxj3rhWKc1p0pXawNQq5mvTbLgmrA09X6iKrvnry2a5DCbpapumHZdDT6lGM1uGMX+7mZZ+tGEN8KSriusF4/EsVUyfx7Whq9WWcZducz8ruuLLd3Fa0SVMu7aqNNaeKp026opLDfPat9C1WBuKrrMpBWXqcU1MlhnKWSIfdWSZYbraDXOXaXfom+y4ynrUFUSl9aErjWG+UNWi64IyEzv9tVRD+oWarVxbxBEnRrJfH5ymzK9Nw6xJl19DKNOKDt9TitmPTFKR9e0HXp9A1zg711zWFTsUe65rXC3RTb/Ymv+gqz7NdYUfbSUzohsdVXHkLfMBIboWVK0JS11i5+91xTU0WYqn0m+CvS6ZFraoeHWVLYCaL0BVS1169tNam5rZMg3ETRN6SbO6IPvudfk0floXmqUaXT4/kapXM5tE9HLj1XZlciutw890FV3+m+Tw06EmlOB/xGpcGl+Hzkuja0VXvi70kq5Uvc51XUjjTJ4sZLpi7p9MlNlvXdRiXWQj0LWgiFnhsPKyPP1CV8oE5rr8y5fz39VN4+/qXJea/thCeIA2jrVlXBsab9HagnHXWrZRufncNE+XkTanA2fH09XFWhIjpreMy8+zelO6ErI9slrsQBegC12ALkAXugBdgC50AboAXegCdAG60AXoAnShC13oAnShC13oAnShC13ogv+O3qrrZbiAsO2pq9yqSxC3z6LrwV1A3HbCVRa5RZfr7B6I2z6IIfjfj1t0FT/INXZNDB8Oh42p4Q9J5HbhYWvXdTi43u6FyO2BHEL/o9imy7WGPzSxuz3Fy/a2MFQvfO1Qt16uqFyHw9H1Xj9eSkZfN61a2oddHzZT+At/fH/QpSwEfDRSltrXrKtsjb7g1lxla2gPNcJuz4s8XEuhXzB2S74/lMfD73As9cPDC3w4Dw9aFwcAAAAAAAAAAAAAAAAAAAAA+DQc5ePT29s7fDhvb0+PlfgtWfLx/SfckrfHq42JR8J3e96r61Yayliz3t+enh7hoxn6nCjs6Xi1rbfHit+g3OzHQlXofK7wJdyFb7i6tTHfAT1u1uUue+PXybenGgL/z9afNUjXaWFrD1xFebqicj0Sul3+rIZLOTam88Ml7/Rb+zWH1bZEg8q1Y7qxOdnwggncTrim7bi16yLR2DPZkBt1/UPXtWfntUnX0zDoImyfJtdA16fS9YYudAG60IUudAG60IUudAG60IUudAG60IUudAG60IUudAG60IUudAG60IUudAG60IUudAG60IUudAG60IUudAG60IUudAG60IUudAG60IUudAG60IUudAG60IUudAG60IUudF2B1AOl/+g+pT0BlU5SxtbW+D+1XU2Hq1jCcMwa5f+ys3D7xUnpHJVK1/HPCRfT1WraOwZnOpqe0brbhzv4gmR69PiE/rb6DnSpfqDxH7u+b4f/lf1IG2JhurjdDGEy02Hrjo4Hexc64T7IU9vn1Ok+fYyu9IV7S40/f0aTrokn23SHzu90ZVfp0ZvsX9FXd6IrhPGCLtlMO6ozXWra1L/SZftMgtfVm3Vd8f5pZ5WV1V3SVU9fn3vQ1Yi5rq72uH+/8KGojdK2TbracFjHcNdaadPkuqw77OLauA+DFxFqSCczXa1c1RW/DyaabdPtTd1d0iVD6a24E10+1Lmu6QQ9xU64Ts7MvsYiqzLlpMtjp6D7Upp4n6TLHzzTJQYdbZsaYl9vutjKSXNBl4mlq7vQ1YUv5rquZtaRLHUVqWpm+tZ0uahX3Vgbwk1dXTvT5R7I2qRE9qPjxIquxildPOffq2to5Vxcc11j6ufbGbXQ1YTDMgavtUr+Wpf0ppyzMkloaq/9TJc3pdJ3Qp+3cee6gqlmbGv/dl3ax+Q81TAhFH1x3rWkTCxttlb+QpfxH3Xa4XVVPrxLXdJXdd8iinhhnRL+kN6f67K+BpqsMv/duoSvXhd1dafLuoQd0zZ1WVeQImOrG3SdfPVa6tKhXtlYp23S1Yy535ku9/RdEQu9B13uv608zwzVhdoVM8MQ5srGTL8tLulK/UodJYTIur3VUlcdZKh4hfkPutK5zYcNvf40Xe6falZTDdmv9F3LAY5UdTxtXZevI8aYOl4bK8Kwu17o8knIcKaJmcjYdw3jiKUunQ3pbFb6HehSPlW7lBnaf9EVa4W+oEvko+ah2Uq6XH3u5rpMPrw2s29LSj/GjD0+ieyySz5m6PXH6YrzApfGXTGVVvJMl60mXZdql5rNcehRV5zqyHXNpkOaWG5b5U+aujPRhPL1rHR1H7qqua567J1EmMLTSg0TF/NZDevH1o1VStkY9lVdLuTDLLAjhDrpihVj0lX5HNMT27zSndKlW4xPWmtd99PILVxSf9TQ68/TFarXIjP0gbw8Z9iEqZB8CnFNl+zGEZFvFuWUxJmFrkXu7ycl87bOnqY6mTWXsQnMbvTX66q6C7pOhb0wI+8bqzGatbigy2Rf+rBv1BVmBGU+AZW2yqShrMdur/at4jh26IyYN871Bw29/qD3XUNKFbvy4ZOOexJifOFUu/ddbrOajqrxXVh6GTa8bJmucgVW2f+9BH9ZMbupEfnDjDNOetiIQ4Vwh3HqZDjP75CphDKFdSyXt8m8TUYXugBd6EIXugBd6EIXugBdgC50AboAXegCdAG60AXoAnShC9AF6EIXoAvQhS5AF6ALXYAuQBe6AF2ALnQBugBd6ILPoesJXZ9M1zth21OX3KLrcbhAELedeLxGlyRun0WXq46PxG0fhEv0jlt0iX9+/nwicPsgXV05HLbmGnRe+7WF1TZdj7SGu1Wu958//xHbdAl3TUXsdui5Hre3haF6veNrH1vvYquu45CeDJbJ5m8rq/Jhrw6bEf7Cn2+PUpBz3MKUkNVjiPnj8XC1L8f7G3ww7+8p2P9cZWtoD6uxCLgZT/JwLaJ6wtgteXusjoff4SgfHx+f4MMZwlzJ33MFAAAAAAAAAAAAAAAAAAAAALfkWJTPz19e4cP5+uX5uSx+S1b5/PoNbsmX640Vz4Tv9ryW161eK1LNGuopfDxjQ/Z8vNrW69Ce8nODG/2oodRfrvUVbJX8+OTGP530HZDerMtd9sqvu25fxbTztTXfKNxF2NrL1/NGXe4aTez2wHdDG6uX6/PIMfahdEnD5rbwmcDtlG5sbg29YAK3U+/1dcjyjlvzQhKNvXje2nm5CxhyfZrOa9D1Stg+ja4hMfxK2NAF6EIXutAF6EIXutAF6EIXutAF6EIXutAF6EIXutAF6EIXutAF6EIXutAF6EIXutAF6EIXutAF6EIXutAF6EIXutAF6EIXutAF6EIXutAF6EIXutAF6EIXutAF6EIXutAF96JLqgH/95mF+5T2ROJJQhlrjfanVdPRyh8swsFKZIWoGVU6oPKbhr/hne31MRqLnW3Eh6yWpd6dLt0PWB/D4UPjfPQjTZBl2rhdDyEz02HjC+jiVqdiId3p1PY5tQu4/xRD7G/ReL+tP3/EpKeZb7ThWrss9T51+TBe0iWbace5LjVt/lJXiLTNdPUaXVfqqhe6usbjYiVqL85oY7ukqw2HXbydy9odbHNdtTvcpjMHrTLUwVZkuvzGJl0m3NeX3Ov71eVCnetqFyeY2CrKRUD9RfFrXpWTLk89XhhKaWMNHCuw2aor3bSdPcO96eq8pwu6mkVoLuoat9d0uVLUeG4Vbuqq1xW6hK/R4m51Da3c8LWf6QrJlwzx76tFQOtweIiY6HxLqeSvdQWrQ5g7mXTVjT96hS7Xg7XydL+6jMvTVlINHSuCWAR0SjxS7981Rv5Cl/GFmbTD61I+6Nt1+c6zPN2xLtcZ6HVdat40nukq6rTVVpd1tb5epTsEXSdfvTbrUmnMcL+6XGDalcxQxegsdcXMMDRIqo5pu+uK1nVVsddqYtTDtnIOt+qquqxHvFddYoiHWU01fN9VXkw14r/MNLGLW9flWkw7dHZ1vDbqGzbtv+mq57pukxT+6brc/9r1zLD9ZWY4SyDVBV2iy0a3rg5GXcP/uu4XunRqPH0B8nZJ4R+vSzTjNMZCl8n6CnU27jpZObm5pEvP5jjU1DiGfu+irrKPqeTYgd4oKfzjdcXJpLHvsgERm5/OqqoaWryoqwlHnYu+q42qlI2RXdXlPtT+itgaJl2+IzrTNZXuvkONVqaLD+nTnDo+m71nXT40y8ywd81O1V6aM3QRz062FzJDNwEVxwL+oxx1hWFAt553NrMJSV+nZlOR7V3rUpd0nWSdx2yha5r/9V3Kmq68gav98GDU5acSL+s6qS4fJaDrVBljQs80fDBu2lSaCZEyv7puauumMU5qOuonWUtthwnd2saXX25/LNqd6fbq+P/pdjJdHErLHmdZujR2vHN4xAneJgO60AXoAnShC9AF6EIXoAvQhS5AF6ALXYAuQBe6AF2ALnQBugBd6AJ0AbrQhS50AbrQhS50AbrQhS50AbrQhS50AbrQha7Pq+uVsH0aXc/o+mS6vgni9pl0SeK2Ey76xRZd3i9x2wfxOnRFxy26ikHXM4HbB+mCfzhsTA2/FURuF/TWrutwcJdoIrcHxevWriu0hvReu/Rcz9vbwlC9XvG1j62tlWuoXq5KftP0Xzcecn3xYT8crvP17bmUjJdvU6+KUn8NMT8ervblGsXXr/DRjNG+ztbhcNTf4OZ8LQ/XUugvxO+WvD6Xx8PvUJTPz89f4ON5fta/6QoAAAAAAAAAAAAAAAAAAAAAAOAz8D9MZvlV37kjIgAAAABJRU5ErkJggg=="
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Preguntas para investigar",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Pregunta investigable",
+       "texto": "Una pregunta que se responde observando o probando."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "¿Las plantas crecen hacia la luz? <b>Se puede probar</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "¿Cuál es la planta más linda? Es un gusto: <b>no se prueba</b>."
+      },
+      {
+       "tipo": "definicion",
+       "titulo": "Anticipación",
+       "texto": "Lo que creemos que va a pasar antes de probar."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Nina se pregunta",
+       "texto": "Y anota lo que cree.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Para practicar",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Mirá las tarjetas. Las vas a usar en la carpeta."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "¿Se puede investigar?",
+       "texto": "Pensá en cada una.",
+       "png_base64": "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"
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "La planta torcida",
+    "planteo": "¿Cómo empieza Nina?",
+    "pasos": [
+     "Pregunta: ¿crece hacia la luz?",
+     "Cree que sí.",
+     "Lo va a probar."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "Lo que creemos que va a pasar es una…",
+    "pasos": [
+     "…___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "Tu pregunta",
+    "planteo": "Escribí una pregunta que puedas probar."
+   },
+   "tip": {
+    "titulo": "Preguntá como científico",
+    "texto": "Una buena pregunta se puede probar."
+   },
+   "ojo": [
+    "Un gusto no se investiga.",
+    "Anotamos lo que creemos antes de probar."
+   ],
+   "resumen": [
+    {
+     "titulo": "Lo que sabemos",
+     "texto": "Es el punto de partida."
+    },
+    {
+     "titulo": "Pregunta",
+     "texto": "Se responde probando."
+    },
+    {
+     "titulo": "Anticipación",
+     "texto": "Lo que creemos."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Investigar",
+     "significado": "Buscar respuestas probando y mirando."
+    },
+    {
+     "palabra": "Torcido",
+     "significado": "Que no está derecho."
+    }
+   ],
+   "carpeta": [
+    "TARJETA 1: «¿EL HIELO SE DERRITE MÁS RÁPIDO AL SOL?». ¿SE PUEDE INVESTIGAR? ESCRIBÍ SÍ O NO.",
+    "TARJETA 2: «¿CUÁL ES EL COLOR MÁS LINDO?». ¿SE PUEDE INVESTIGAR? ESCRIBÍ SÍ O NO.",
+    "ESCRIBÍ UNA PREGUNTA QUE PUEDAS PROBAR Y LO QUE CREÉS QUE VA A PASAR.",
+    "NINA DICE QUE UN CIENTÍFICO YA SABE TODAS LAS RESPUESTAS. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "SÍ",
+     "sí",
+     "Sí",
+     "SI",
+     "si",
+     "Si"
+    ],
+    [
+     "NO",
+     "no",
+     "No"
+    ],
+    [
+     "MI PREGUNTA"
+    ],
+    [
+     "NO",
+     "no",
+     "No"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "ANTICIPACIÓN.",
+    "solo": "Tu pregunta.",
+    "carpeta": [
+     "SÍ: SE PUEDE PROBAR.",
+     "NO: ES UN GUSTO.",
+     "POR EJEMPLO: ¿LA PLANTA SE SECA SIN AGUA? CREO QUE SÍ.",
+     "NO: INVESTIGA PARA SABER."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "¿SE PUEDE INVESTIGAR?",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "NINA EMPIEZA POR LO QUE YA SABE Y DESPUÉS ANOTA PREGUNTAS; SOLO SE INVESTIGAN LAS QUE SE PUEDEN PROBAR U OBSERVAR."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "UN GUSTO NO SE PRUEBA.",
+         "UNA OPINIÓN TAMPOCO.",
+         "LO QUE PASA SÍ SE OBSERVA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "pregunta_inv",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "pregunta_inv_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "CREO QUE…",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "ANTES DE PROBAR, NINA ESCRIBE LO QUE CREE QUE VA A PASAR; DESPUÉS LO COMPARA CON LO QUE DE VERDAD PASÓ."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "PRIMERO LA PREGUNTA.",
+         "DESPUÉS «CREO QUE…».",
+         "AL FINAL, LO QUE PASÓ."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "anticipa_maceta",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "anticipa_maceta_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "PREGUNTA INVESTIGABLE",
+      "definicion": "ES UNA PREGUNTA QUE SE RESPONDE OBSERVANDO O PROBANDO.",
+      "ejemplo": "¿LA PLANTA BUSCA LA LUZ? 🪴."
+     },
+     {
+      "concepto": "ANTICIPACIÓN",
+      "definicion": "ES LO QUE CREEMOS QUE VA A PASAR, ANTES DE PROBAR.",
+      "ejemplo": "«CREO QUE SÍ, PORQUE ESTÁ TORCIDA» 💭."
+     },
+     {
+      "concepto": "LO QUE SABEMOS",
+      "definicion": "ES EL PUNTO DE PARTIDA PARA INVESTIGAR ALGO NUEVO.",
+      "ejemplo": "LAS PLANTAS NECESITAN LUZ Y AGUA 🌱."
+     }
+    ]
+   }
+  },
+  "2": {
+   "estilo": "primeros",
+   "objetivo": "Vas a observar con atención, con la lupa y con los sentidos.",
+   "vas_a_ver": [
+    "Observar",
+    "La lupa",
+    "El dibujo científico"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Observar",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Observar",
+       "texto": "Mirar con mucha atención para descubrir detalles."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Para observar usamos los <b>sentidos</b>: vista, tacto, oído y olfato."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Nina toca una hoja: es <b>áspera</b>. La huele: tiene olor a pasto."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Los sentidos",
+       "texto": "Nos dan información.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "La lupa",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Lupa",
+       "texto": "Instrumento que hace ver más grande lo pequeño."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Con la lupa, Nina ve las <b>patas</b> de una hormiga."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Después hace un <b>dibujo científico</b>: con detalles y nombres."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "El dibujo científico",
+       "texto": "Tiene partes.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Para practicar",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Mirá las pistas. Las vas a usar en la carpeta."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "¿Qué usa Nina?",
+       "texto": "Pensá en cada pista.",
+       "png_base64": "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"
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "La hormiga",
+    "planteo": "¿Qué ve Nina con la lupa?",
+    "pasos": [
+     "Seis patas.",
+     "Dos antenas.",
+     "El cuerpo en tres partes."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "El instrumento que agranda lo pequeño es la…",
+    "pasos": [
+     "…___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "Tu observación",
+    "planteo": "Mirá una hoja con atención. Dibujala con sus partes."
+   },
+   "tip": {
+    "titulo": "Tomate tu tiempo",
+    "texto": "Observar es mirar despacio."
+   },
+   "ojo": [
+    "Nunca probamos algo desconocido.",
+    "En el dibujo científico no van adornos."
+   ],
+   "resumen": [
+    {
+     "titulo": "Observar",
+     "texto": "Mirar con atención."
+    },
+    {
+     "titulo": "Sentidos",
+     "texto": "Vista, tacto, oído y olfato."
+    },
+    {
+     "titulo": "Lupa",
+     "texto": "Agranda lo pequeño."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Detalle",
+     "significado": "Una parte chiquita de algo."
+    },
+    {
+     "palabra": "Áspero",
+     "significado": "Que no es suave al tocarlo."
+    }
+   ],
+   "carpeta": [
+    "PISTA 1: NINA QUIERE VER LAS PATAS DE UNA HORMIGA. ¿QUÉ INSTRUMENTO USA?",
+    "PISTA 2: NINA QUIERE SABER SI UNA HOJA ES ÁSPERA. ¿QUÉ SENTIDO USA?",
+    "MIRÁ UNA HOJA CON ATENCIÓN. HACÉ SU DIBUJO CIENTÍFICO CON TÍTULO Y NOMBRES.",
+    "NINA DICE QUE PARA OBSERVAR ALCANZA CON MIRAR UN SEGUNDO. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "LUPA",
+     "lupa",
+     "Lupa",
+     "LA LUPA",
+     "la lupa",
+     "La lupa",
+     "UNA LUPA",
+     "una lupa",
+     "Una lupa"
+    ],
+    [
+     "TACTO",
+     "tacto",
+     "Tacto",
+     "EL TACTO",
+     "el tacto",
+     "El tacto",
+     "LAS MANOS",
+     "las manos",
+     "Las manos",
+     "LA MANO",
+     "la mano",
+     "La mano"
+    ],
+    [
+     "MI DIBUJO"
+    ],
+    [
+     "NO",
+     "no",
+     "No"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "LUPA.",
+    "solo": "Tu dibujo.",
+    "carpeta": [
+     "LA LUPA.",
+     "EL TACTO.",
+     "TU DIBUJO.",
+     "NO: SE MIRA DESPACIO."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "MIRAR CON LUPA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "OBSERVAR ES USAR LOS SENTIDOS CON CALMA; CUANDO ALGO ES MUY CHIQUITO, LA LUPA LO MUESTRA MÁS GRANDE."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "VISTA Y TACTO.",
+         "OÍDO Y OLFATO.",
+         "LA LUPA PARA LO PEQUEÑO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "lupa_agranda",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "lupa_agranda_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "EL DIBUJO CIENTÍFICO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LO QUE NINA OBSERVA LO GUARDA EN UN DIBUJO ESPECIAL, HECHO CON CUIDADO Y SIN INVENTAR NADA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LLEVA UN TÍTULO.",
+         "MUESTRA LOS DETALLES.",
+         "NOMBRA CADA PARTE."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "dibujo_cient",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "dibujo_cient_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "OBSERVAR",
+      "definicion": "ES MIRAR CON MUCHA ATENCIÓN PARA DESCUBRIR DETALLES.",
+      "ejemplo": "LAS PATAS DE LA HORMIGA 🐜."
+     },
+     {
+      "concepto": "LUPA",
+      "definicion": "ES UN INSTRUMENTO QUE HACE VER MÁS GRANDE LO PEQUEÑO.",
+      "ejemplo": "LOS NERVIOS DE UNA HOJA 🔍."
+     },
+     {
+      "concepto": "DIBUJO CIENTÍFICO",
+      "definicion": "TIENE TÍTULO, DETALLES Y LOS NOMBRES DE LAS PARTES.",
+      "ejemplo": "LA HORMIGA CON SUS ANTENAS ✏️."
+     }
+    ]
+   }
+  },
+  "3": {
+   "estilo": "primeros",
+   "objetivo": "Vas a medir y anotar datos en una tabla.",
+   "vas_a_ver": [
+    "Medir con la regla",
+    "Otros instrumentos",
+    "La tabla de datos"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Medir",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Medir",
+       "texto": "Saber cuánto mide algo usando un instrumento."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Nina mide su planta con una <b>regla</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Apoya el <b>cero</b> en la tierra y mira hasta dónde llega."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Para saber si algo está frío o caliente usa el <b>termómetro</b>."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Instrumentos para medir",
+       "texto": "Cada uno mide algo.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Anotar datos",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Dato",
+       "texto": "Lo que medimos u observamos, anotado."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Nina anota cada día cuánto mide la planta."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Los datos van en una <b>tabla</b>: así no se olvidan."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "La tabla de Nina",
+       "texto": "La planta crece.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Para practicar",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Mirá las tarjetas. Las vas a usar en la carpeta."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "¿Qué instrumento uso?",
+       "texto": "Pensá en cada una.",
+       "png_base64": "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"
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "La planta crece",
+    "planteo": "¿Cuánto creció?",
+    "pasos": [
+     "El lunes medía 2 cm.",
+     "El viernes medía 5 cm.",
+     "Creció 3 cm."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "Lo que medimos y anotamos es un…",
+    "pasos": [
+     "…___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "Tu medida",
+    "planteo": "Medí tu lápiz con la regla. ¿Cuánto mide?"
+   },
+   "tip": {
+    "titulo": "Empezá en cero",
+    "texto": "La regla se apoya en el cero."
+   },
+   "ojo": [
+    "Siempre anotamos la unidad: cm.",
+    "Los datos se escriben en el momento."
+   ],
+   "resumen": [
+    {
+     "titulo": "Medir",
+     "texto": "Con un instrumento."
+    },
+    {
+     "titulo": "Regla",
+     "texto": "Cuánto mide algo."
+    },
+    {
+     "titulo": "Tabla",
+     "texto": "Guarda los datos."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Centímetro",
+     "significado": "Una medida chiquita de largo: cm."
+    },
+    {
+     "palabra": "Instrumento",
+     "significado": "Herramienta para medir u observar."
+    }
+   ],
+   "carpeta": [
+    "TARJETA 1: QUIERO SABER CUÁNTO CRECIÓ LA PLANTA. ¿QUÉ INSTRUMENTO USO?",
+    "TARJETA 2: QUIERO SABER SI EL AGUA ESTÁ FRÍA O CALIENTE. ¿QUÉ INSTRUMENTO USO?",
+    "MEDÍ TU LÁPIZ CON LA REGLA, EMPEZANDO EN EL CERO. ANOTÁ CUÁNTO MIDE.",
+    "NINA DICE QUE LOS DATOS SE RECUERDAN Y NO HACE FALTA ANOTARLOS. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "REGLA",
+     "regla",
+     "Regla",
+     "LA REGLA",
+     "la regla",
+     "La regla",
+     "UNA REGLA",
+     "una regla",
+     "Una regla"
+    ],
+    [
+     "TERMÓMETRO",
+     "termómetro",
+     "Termómetro",
+     "TERMOMETRO",
+     "termometro",
+     "Termometro",
+     "EL TERMÓMETRO",
+     "el termómetro",
+     "El termómetro",
+     "EL TERMOMETRO",
+     "el termometro",
+     "El termometro"
+    ],
+    [
+     "MI MEDIDA"
+    ],
+    [
+     "NO",
+     "no",
+     "No"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "DATO.",
+    "solo": "Tu medida en cm.",
+    "carpeta": [
+     "LA REGLA.",
+     "EL TERMÓMETRO.",
+     "POR EJEMPLO: 15 CM.",
+     "NO: SE ANOTAN EN UNA TABLA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "MEDIR CON LA REGLA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA SABER CUÁNTO MIDE ALGO USAMOS UN INSTRUMENTO; LA REGLA MIDE EL LARGO EN CENTÍMETROS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA REGLA EMPIEZA EN CERO.",
+         "SE ANOTA EL NÚMERO Y CM.",
+         "EL TERMÓMETRO MIDE EL CALOR."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "medir_regla",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "medir_regla_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "LA TABLA DE DATOS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CADA MEDIDA ANOTADA ES UN DATO; EN UNA TABLA LOS DATOS QUEDAN ORDENADOS Y NO SE PIERDEN."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "UNA COLUMNA PARA EL DÍA.",
+         "OTRA PARA LA MEDIDA.",
+         "UNA FILA POR DÍA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "tabla_datos",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "tabla_datos_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "MEDIR",
+      "definicion": "ES SABER CUÁNTO MIDE ALGO USANDO UN INSTRUMENTO.",
+      "ejemplo": "LA PLANTA MIDE 5 CM 📏."
+     },
+     {
+      "concepto": "TERMÓMETRO",
+      "definicion": "ES EL INSTRUMENTO QUE MIDE SI ALGO ESTÁ FRÍO O CALIENTE.",
+      "ejemplo": "EL AGUA DEL VASO 🌡️."
+     },
+     {
+      "concepto": "DATO",
+      "definicion": "ES LO QUE MEDIMOS U OBSERVAMOS, ANOTADO.",
+      "ejemplo": "LUNES: 2 CM 📝."
+     }
+    ]
+   }
+  },
+  "4": {
+   "estilo": "primeros",
+   "objetivo": "Vas a contar a otros lo que descubriste.",
+   "vas_a_ver": [
+    "El gráfico de barras",
+    "La conclusión",
+    "El afiche"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Mostrar los datos",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Nina pasa los datos de su tabla a un <b>gráfico de barras</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Cada barra muestra cuánto medía la planta un día."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "La barra <b>más alta</b> es el día que más medía."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Del cuadro a las barras",
+       "texto": "Se ve de un vistazo.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "La conclusión",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Conclusión",
+       "texto": "Lo que aprendimos al terminar de investigar."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Nina compara lo que <b>creía</b> con lo que <b>pasó</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Arma un <b>afiche</b> y lo cuenta a sus compañeros."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "El afiche de Nina",
+       "texto": "Tiene partes.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Para practicar",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Mirá las tarjetas. Las vas a usar en la carpeta."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "El gráfico de Nina",
+       "texto": "Pensá en cada una.",
+       "png_base64": "iVBORw0KGgoAAAANSUhEUgAAAa4AAAFSCAMAAACde8vKAAAAYFBMVEX////+/v7//fL69+7r7OPs3tPM2dHb0MjJxr63vrijv7z/mYj/kYGdpqJapKCNmJVHm5r/jnv/hnR/jIpkhoQghYMSfn0PfXwOfHv/e2f/emZkdHNOYGE6T1EqQEQkOz9mqpKYAAAVUElEQVR42u2di3bbqraGE4OIiEuUBqdtNiC//1se7jdJiZ2e2HHX/4+xs2wLITQ/LlOTqe67OwiCIAiCIAiCIAiCIAiCIAiCIAiCIAiCIAiCoH9d9+zx+fn1F/Tlen19fnqkfwWLPb3+gS6p588To08w3+X1+nj/uaEVR9YvO0qhL5ddcyKwp/tP03p9YmQHXUb08enXJ3nRVz8wYcMLE/ML0NPZuNxprxT2u7gereF/s3OnQtC6Jq/nTwwuzIRXEXHL0JnuvD3lFT7G9YbX43mOhlvvYLgruRtnOxuPmAuvKDe13Z+7dMHRuJaezl287Am/YbZrLl5nufLPdjjCbMAFnSB2rmsIXMAFARdwARdwQcAFXMAFXBBwARdwARcEXMAFXMAFARdwARdwQcAFXMAFXBBwARdwARcEXMAFXMAFARdwARdwQcAFXMAFXBBwARdwARcEXMAFXMD1D4pooyhw3YrkUVOMrlvReK2xBVz/3bWLjkJKOa0fHOpDNH/h9tMY/yt9l2X2A3ddWGbx0FKpjVYHMdb/mCIZJ+V+FovuTrjUWquJ+dnLiYUDolS5vjD5wkNXmK83i8fPdauoOLgmTSyZ2DZRa8ljiXTLQVOpj4Zm+/uRgn0xLnn0Mhvdoj5UvriTRDpZ+pkmfhDHLFlVb1WbWqUfTXd7wtRnz+6DCsacc5Ubva5cczf4z65nTevNOuRvJiEQc/pJ+Or6JqZbDtKlPnd4yN/nb49rptu4qq89rtnbx9CVxiRKwYJ+xIjjSbh8W2I1J+GKZ5QOFArQisc8foirfP1qXJOa+PxXuPz91bj05DWG+5gFowOXpsGl7TRIxLExQTSq5gNlkym4/PxrTsPlqyPzKq6qWQ7XgQuZGzD5HmKvPE5Gpv4kBsp1IrrEJUN9NBjGN1uo+QKuhvk7XDNrcR3KgpInsx2ph1H8fx5QLQHimCgSV7eAy/Uk+wv3nz7CFbudCIV7XKVZHpeI/5Vpqo2VExbu9OgHFTXxyBLX2HSz2Bvpd8dlPJFtXGbbe57S2ImreZmbgpz5lb+S/Ss/xqW1N6IOhU/AlRrgDhvSTsqqoDAn4JLkYo78X+FyazRrJ8PiMvm5RE98HZlqbro2UsFlK9buyvPY4WKc19V6XMJVYAsavjYZlmYlXKkB3TD3zRbVJDus4VLBuYyGsR2r9X6/KS4uo436NX2IAyZ4DuOycm/Djt7U43KNG+0lJOtMKuMyX+Ny0+ngxiPfdjWGiMvS02nM6W4RNZVrNIfrbLkaunZUZvntJ0PuJv5xA1flmYs1Ws1MqfpSHpcbMfbDcAouh0e5GfUEXMEhFtn6vL1wHvYmfH4XFy0VDt8dl7OJXvEMaXruNbXH3CxcbQxvfXTR+PR1Eq4hOpB82zOkjSMf4lLvjC6yOboOvrr42yDUfDz2s/lVcQ35ueLQ4HLek1xf01PAYO66744cFrQCwAWu4H6OC1xCKTX0uMK0xFZxda6GZNwk8/arZtVx/LpE33c1krHU1oPXVXCR2PIyeQRcyXPexJULFuOq4rOXGOyxM0LAxQIIdoJnGOpQu1NwWdsPqRd5n3To5mmSW653J+EKI/GiuJQxtUfb4PKNnKoelygQ04QxKrtoQdZ8QB80WNpel5jPOGVcu+DLn4bL1cFPxZXHs78BHXhxUT+HjXPtBG/g4tGRGrbCQ/9/uFzo0j2OxuCna0eHazZBJCzYanLlyyTCmxCRKCeEuMSsJjF5f550QSjt1fjmrmJ3gvXZVMFFmXusPhGXLbxbx1U1K+GiaXiN4cpC2IU2uyZ6En5u1SQ9YgZNsWMFhc5hDpPwi/Thi4NQxWea1nElEbsde2w9oIQrDK/OBdM5jLTwDFUbG6y2pPqYoWmacgKu8sS94RnqCldZLvm8FZqOK6xsgoq6uS9eBRiH74PL7lLEu4qLfF6S+AauKd3XLHYn4LJ7NPECml8EF80u+3BIVw4TG48tnyey+wjXcEjdTH/1BoqdPJJcLxoYq69IytHwM+ViEnyoTg7eXTqfLk4YhfV2u+f9oRTqeyMZywVY3RiyUrhvaXNXtPtv1awht7t86m7NhU1E1fChsRNrrRYLc4bdZOwmQ8AFARdwQcAFfU9cLrC6yK5kkzaz0T7ni6qqhHSfx03f2x1NjrIrakOz9q/wYZ0snq6q1GFKaWTu29REemU5w1+chjapaVw036vfzxmlK68mV9foL0ZidFP5lt0kLh8mOraPP2WzJ4X2Ujh7XN/oap6WeZVqQdYea6c20YznDamwfaIWyUj+KzOruUmyjV20IeegMUUpeEn3OY43iStGoRpctH3CD7hCmFh9gIu3KRFy9zGuGOUpGYjruIg5noNrKMULLr0rKVi3iWsKOyXDIqAkGSFMmIzLd83h+AEut+EQdy11MHOznSi8WNqfGvmUwuMxFjl2uKZwBg3jWts2Ubs52uHS3Iv1vXCeBnsPk8m4jilWfKu47FSoVIdrrIiQIcbw8xbR/C6usivBUoyxwiWXGx45G2rO/b/GtZpKRroLqvWkkTmeTGnc/gpXUuEebhGX7YQz7XHJbgvYGV4ZZ0I3duT7uMZ0sqw2oN7BlTPd3LA0nsg2rgNd7R/aBffIYp9NdpO0jTXbge9SsA43imty9ulx9WkOHpdw+z4ifGjzdK12XVJEWmpoh8sUPy/iIjo5GC5WL/wSWeMKJ+QN1Nm+kEBXU8zbDQLSjx8fzz+4S7oULHmbuJifSHpcprsZj4u6run2dXtculv643AZk+PwXqKZUiaPAp/ca1zdS1ejTSVTw4euBs1JDTUu5vK0XArWbeKyXdulmfW45jVcfo2IWWfv4orb5Xnf7MNEM15lcbhNXLKBK+/M+ZTwgsvuEHOhj00W1bCKy9Wo4r3cIK4pWHRtdPEFLhZ9wo9whSXHe4ikx6Wzn1c58jF5yuNyc6OocUl/QnqSSxlztW9Biic4taOLLXDx6BPeJi5lJxYVJiRdRSr6fOWAaxff3OhxudfYFk6Z5LmOd1yNaRh1Nn7YZ+Yhh37F1chvE66nkomWoulaGXCFfJvdzeI6riVeiC7jk5XMMblb4FqIxtcWokHe9wxzJkxKC9DtK1ZjN4rik916xsOhXdHq/K+YOjCFq/5TuKqcLypExkW8L/8xrjTPmd0JuEomTMQ1buHiOvjqbeLdbgipxf4toCpf2OcbxlCjHDMu5zCRW8XFRi+fETrStivaeVJKm3VccNn3uejuFFzjsQoytq7G7LWaaJaSblSDK5wwh9yk2KQGO/PJaZPpU5ZEugc9Hwsu+8ickinHW91AUYsQb5XzVeEqdngfV4zuDSu43kk0S7jYyvumXSqZoauJXWIrH6zCVabKfwiXXdADsPkwnI8rWErvTsOVhldOaVPruKhM35vnLhqdxZSdVue3h3swkv5TuOwEQckya4wLHnK8CA1TSHrFdaV0dy6tzkifw480fS0Xjb/kU0g6VJ0QS46uTYtA1MBFnZ1WZ8zZ8mzlHujH94DdZOwmw2zABQEXcAEXcEHABVzABVwQcAEXcAEXBFzABVzABQEXcAEXcEHABVzABVwQcAEXcAEXBFz/CT0C163hYufgerInENjtlnAx2O1Kctan5+DysyfsdiW92qXo/hxc5PefP8+w2/Ucw6e7uzN9jV8UlrsNxzDMhk+w3DVE7Vz4m5yHi/6y58DZuILI0/lzYRhev8DrOrRe6bm47u3qZSlj/bqwm/H65/yVy0+H/sQ/z4+M4oH5IuOKPj4Fmz/e332Clx9fXr9eoa/Wr2Ts35+iZefDx9c/0KX1zO4+Kzs8f8GAF9TrE7u/+xvds8enp6dn6KtlrfxI/44VBEEQBEEQBEEQBEEQBEEQBEEQBEEQBEEQdEndk4f9/scL9OX6ud/vh91fwRr2L/+DLqi3/cOniZE97Hd5vQyfy16jaWS9/Pyxh75aP17eor3395+m9bIf8ELDpTQ87N8+yYs4Wm8PYHXhVyf9ArQ/G9feT6Ow38XlDP9Gzp0K7ah8A61r8dp/YnA9wHRXeS3PLUNnDq8fbkTCdFfRg8U1nOdouAEJw13J3Th7NhwwF15RP62Xd3/u0oWX/q/pbJBzccFsN7N4WVwvMNvVohvn4rKO4U+YDbgg4AIu4AIuCLiAC7iACwIu4AIu4IKAC7iAC7gg4AIu4AIuCLiAC7iACwIu4AIu4IKAC7iAC7gg4AIu4AIuCLiAC7iACwIu4AIu4IKAC7iAC7gg4AIu4PqP4qJ8OiitJnZK2cmq+YW5X3gpIGxVSgpG+jJWYgy/js0pTsIdHqovwn/i/lc+1RKL8rZCaa96mPji324cJ6W1EiyfY8/ntLqXqk5nYuEsIX0zWTk8xqZMJN3NeDVc7JgkT8Bli83NL8qdabLZ51SZqMrwfInZ3/HUX4z601I/MO6Lt7C0H8bd4VjLLMoTlQ+2/wTWqOtby1+OyhcbSp06tOKQWm9sAVEOuwsd8k3x6tLXxNWY+ERcwXDH2NvG9bp4ZW25hksca+gel3oPV1u+Ok6XtWYeusPT4xpM+YGt4zLkG+BSnBLfEc35uOJNHcpQkyNjXJoelxZi0tESC1zRkmOFy38JuLi0clUb92Hqy7s2GcHYKNRc4xrndGAyCZeMjRgjrll6ucYS7b/b1guVcOlwmOc+MV0dF2VlkNGzcdl7nN3/aDK0jhMU7XC50UJMuNMel7u2LtBN7vGyMBRpxC3Kj2UsU9L1AR2aQXj8PsZGiIjLtB1vjivqGCfDqpEBl7vP6+JKmrdxUdc6KldwOcMdRLaXCdN+L15PbnKJy1Nx0EmqZbat4Zu42vKu9gNZn+RZh2+MUwBf4tJdo1ZwGf/Lt8DF8oq70OjmEmbMCi5nOE7zqc4Ss5pGsoFLr+Jy/d0QEa0YcAlf5Tqurrxfg4wUnWcr+huqRpefDPxkGFw/Fu6soevPD4dpxCX8md8Bl5+5+eqhabZ2ErM3VofL3zrxlIbap5jVuMA1DMxZ312kw8X91yHz8JUaV3IdV18+OYZG0q4nLRZIOUmdrD00fpEfjGTdURkiLqZcld8AF1VbbXBHpP9DlriC4fydhZP5/JFnqMkClwpQdILucLk6DVnH1Zcn2TU0rJ291vwZWyp0yxbXuOFENbgs05ldHxfVm49dwq2/3M5Oa65GNJzz5k1+TDblHpe4/Nrf4kpnZ+gelxteYhXXorx7ctWhn6h2dB1Wcc1TxhU9w3FjdEXPME2GzP1VV8fFzPZDl3CkbAvDE32Lyz90ucndFLO6hk5zW5+7wVnb8IIM/brFlRYJmZZ+j8udZA5ruBblw7w8qtbgon8ycbgEL21rXQ0yN/ew6mqw3WBLySvjcg8oM99a1KSLAsgYCmhxiWP3/JuXuyUu1R2Wy16fHogCLv+MsIZrUX5XPV6X1Ws4dqtxdDX4sXI1Os9QfYTLjdn5urjcejOX257sMKDdceX+6AWuxnDOqz5wkieiU3ENxx56xMUbIBnXojw7sOz31NOZKovZMFWOfJr4O1y8xLWIGLZwxSjOlYNQNizrxGK72lDpoLX7kxz5ow6i/n6FV/QrtfUJBRdqZe3qcZlQifRfVKhlDtAjrtgbelyL8sytMfaquvPc3cR1nA92/lM5CDXGx2o3vIY4RevYP32r9cSFNCmqkRuZcfnLXxPX2E0tS1y2t6U/tCo8TKXdEUg13A6793GlaKufwlgZD7zgGldxLcqzjbnRPi8uYoZj6gZTO0xpGynuYoa6wkXNt8fVBqEyrspwJMREpmSgWZITcY3VmIjlEq7Q3ztcy/JUza2HXlqbQuzer8244urV47Id0lQh+w1c4fcrxgzHItdqZv+7+X9LROrC7k+eUuPZA59sFJbTxSXqgMFQKmFDdYyEGnO9NLWpqmOl/I4wYa8qVppNeTlQKguf6nuJZ/qKYuvrRlY3GE4bsJuM3WTgAi4IuIALuIALAi7gAi7g2ooRx2Sh+lP4LKswA+FSG6OlfwIW9lh62J1cwe65c4zpSVWAXFanpGfzmBgVzJO/iLCDNcpKE3Dtqo3AaRFqN8cm5FoCeCl+x+uI/LRMtFDLfMbDMn6m61C1ybEr0W3vGOB6F9eYY6X91phpcU1r5lzgEjlvDLi+Apc81qMmpmgOlAnd4TIrsfQlLr2WZ/w+LhZ2WcJ2Dgeu93C5EL02MU25SdHcjQ0uZ3K1mOd6XD7tae5T697HlaZRc1oE/T+Ny+ef5MyY1RRNnk9mup/nxMqWC1f91s4puEjZ1PcpMnIArpQzVBKqvGlZGjWraS48jUKzE/081+PyqYeLFKRTcKmYLOcu6vbD9MyBq0+xiYm9KWF2WluKeHn7Zugzbjtco+dO5g76Cbh8nsGQyU0uU0gS4GpxxeGSMqJWc/54Mi2rUjzXcclQXHUuyce4/MZxOoVMbgG1GR56+K/jUj6ZXCVcOmyop8T7zdGV0utFN8+1uEjMueFdftyHuFiX8GgdVO6eAAVcjdrVYClBdg6jhh/z6yUtrpQqq7rFrcXF47tdh66ad3Dx7BTKNmeSuzEGXA2uZnqcYkxCrODaSvFscam6FN/ARTPLlEMTnEJSJeDZHBuXXz4R4KpwEdMHFGR5143JgosdN/KAG1x0rkupDVy7lDme8giDx0rrPmKzRO2fcYfnrhqXf7mVe8WeHrLz9CSsr19FNfxLPaHg3Mxz/lVG46UCu1CqzaseSykTg05q8slqhxS3SofdW4La5aN1KcrAVS0eJXV50CsxQ1JZXzXzXJPkp8szdvs6QZUiOce5r7y5372B7lZQvw6SHXA1uGg1UvKKQlLKqBEZV50u2qaO1rhY5Ya073i2uKwnMdf/EMMCF4JQ8WV0xmj1idi/2Tr2c/wnUYiLufL4joEvWE7c+ZNYU2XUQNerS+dExdxRUf0zJ6wWAS4IuIALAi4IuIALAi4IuIALuIALAi7gAi7ggoALuIALuCDgAi7gAi4IuIALuIALAi7gAq5bxvUCs90Mrj1w3Riu/8Fs19LDZ3ANsNuV5KxPzsHlhuMD7HYlvdil6P4cXMTi2sNu11u69nd3Z7qGbwSWu42lKyxeGF5XEXk5d+mys+GbHV5wNq7laJw5F4bh9QJe16H1Rs7FtfvpTttj/bqwm2GdBuuU350tP4VaYA8YYpdatIa9GyN2Kry/+wSvcK5j9vIT+mq9vCVzf4qWnQ/3uQboYvo53H1W5OEH7HdJveyH+7u/kZ1Q9/sf0JfLmvnhL1lBEARBEARBEARBEARBEARBEARBEARBEARBEATdgv4Pr3vIqtYYO0YAAAAASUVORK5CYII="
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "El afiche",
+    "planteo": "¿Qué cuenta Nina?",
+    "pasos": [
+     "Su pregunta.",
+     "Sus datos en barras.",
+     "Su conclusión."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "Lo que aprendimos al final es la…",
+    "pasos": [
+     "…___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "Tu afiche",
+    "planteo": "Dibujá un afiche con tu pregunta y lo que encontraste."
+   },
+   "tip": {
+    "titulo": "Contalo claro",
+    "texto": "Pocas palabras y un buen dibujo."
+   },
+   "ojo": [
+    "Si pasó otra cosa, también aprendemos.",
+    "Las barras se comparan por su altura."
+   ],
+   "resumen": [
+    {
+     "titulo": "Gráfico",
+     "texto": "Muestra los datos."
+    },
+    {
+     "titulo": "Conclusión",
+     "texto": "Lo que aprendimos."
+    },
+    {
+     "titulo": "Afiche",
+     "texto": "Para contar a otros."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Comunicar",
+     "significado": "Contarles a otros."
+    },
+    {
+     "palabra": "Afiche",
+     "significado": "Cartel grande con dibujos y textos."
+    }
+   ],
+   "carpeta": [
+    "TARJETA 1: LUNES 2 CM, MIÉRCOLES 4 CM, VIERNES 5 CM. ¿QUÉ DÍA LA BARRA ES MÁS ALTA?",
+    "TARJETA 2: «LAS PLANTAS CRECEN HACIA LA LUZ». ¿ES UNA PREGUNTA O UNA CONCLUSIÓN?",
+    "DIBUJÁ UN AFICHE CON TU PREGUNTA, TUS DATOS Y TU CONCLUSIÓN.",
+    "NINA DICE QUE SI PASÓ OTRA COSA, LA INVESTIGACIÓN SALIÓ MAL. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "analizar",
+    "analizar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "VIERNES",
+     "viernes",
+     "Viernes",
+     "EL VIERNES",
+     "el viernes",
+     "El viernes"
+    ],
+    [
+     "CONCLUSIÓN",
+     "conclusión",
+     "Conclusión",
+     "CONCLUSION",
+     "conclusion",
+     "Conclusion",
+     "UNA CONCLUSIÓN",
+     "una conclusión",
+     "Una conclusión",
+     "UNA CONCLUSION",
+     "una conclusion",
+     "Una conclusion"
+    ],
+    [
+     "MI AFICHE"
+    ],
+    [
+     "NO",
+     "no",
+     "No"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "CONCLUSIÓN.",
+    "solo": "Tu afiche.",
+    "carpeta": [
+     "EL VIERNES.",
+     "UNA CONCLUSIÓN.",
+     "TU AFICHE.",
+     "NO: TAMBIÉN APRENDEMOS."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "EL GRÁFICO DE BARRAS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LOS DATOS DE LA TABLA SE PUEDEN DIBUJAR COMO BARRAS; CUANTO MÁS ALTA LA BARRA, MÁS GRANDE EL NÚMERO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "ABAJO VAN LOS DÍAS.",
+         "AL COSTADO, LOS CM.",
+         "SE COMPARAN LAS ALTURAS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "barras_planta",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "barras_planta_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "EL AFICHE Y LA CONCLUSIÓN",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA CONTARLES A OTROS LO QUE DESCUBRIÓ, NINA ARMA UN AFICHE QUE TERMINA CON LO QUE APRENDIÓ."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LA PREGUNTA Y LO QUE CREÍA.",
+         "LOS DATOS.",
+         "LA CONCLUSIÓN."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "afiche_partes",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "afiche_partes_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "GRÁFICO DE BARRAS",
+      "definicion": "MUESTRA LOS DATOS CON BARRAS QUE SE COMPARAN POR SU ALTURA.",
+      "ejemplo": "LA BARRA DEL VIERNES ES LA MÁS ALTA 📊."
+     },
+     {
+      "concepto": "CONCLUSIÓN",
+      "definicion": "ES LO QUE APRENDIMOS AL TERMINAR DE INVESTIGAR.",
+      "ejemplo": "«LAS PLANTAS CRECEN HACIA LA LUZ» 💡."
+     },
+     {
+      "concepto": "COMUNICAR",
+      "definicion": "ES CONTARLES A OTROS LO QUE ENCONTRAMOS.",
+      "ejemplo": "EL AFICHE DE NINA 📣."
+     }
+    ]
+   }
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿SE PUEDE INVESTIGAR?",
+    "o": {
+     "elementos": [
+      "🪴 ¿LA PLANTA BUSCA LA LUZ?",
+      "🧊 ¿EL HIELO SE DERRITE AL SOL?",
+      "🌸 ¿CUÁL ES LA FLOR MÁS LINDA?",
+      "🍎 ¿QUÉ FRUTA ES MÁS RICA?"
+     ],
+     "categorias": [
+      "SE PUEDE PROBAR",
+      "ES UN GUSTO"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🪴 ¿LA PLANTA BUSCA LA LUZ?": "SE PUEDE PROBAR",
+      "🧊 ¿EL HIELO SE DERRITE AL SOL?": "SE PUEDE PROBAR",
+      "🌸 ¿CUÁL ES LA FLOR MÁS LINDA?": "ES UN GUSTO",
+      "🍎 ¿QUÉ FRUTA ES MÁS RICA?": "ES UN GUSTO"
+     }
+    },
+    "e": "SOLO SE INVESTIGA LO QUE SE PRUEBA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ LA INVESTIGACIÓN DE NINA.",
+    "o": [
+     "🧪 LO PRUEBA",
+     "❓ SE PREGUNTA",
+     "👀 MIRA QUÉ PASÓ",
+     "💭 ANOTA LO QUE CREE"
+    ],
+    "r": {
+     "orden": [
+      "❓ SE PREGUNTA",
+      "💭 ANOTA LO QUE CREE",
+      "🧪 LO PRUEBA",
+      "👀 MIRA QUÉ PASÓ"
+     ]
+    },
+    "e": "LA ANTICIPACIÓN VA ANTES DE PROBAR.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "LO QUE CREEMOS QUE VA A PASAR, ANTES DE PROBAR, ES UNA ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "ANTICIPACIÓN",
+       "ANTICIPACION",
+       "anticipación",
+       "anticipacion"
+      ]
+     ]
+    },
+    "e": "SE ESCRIBE CON «CREO QUE…».",
+    "n": "recordar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] NINA HABLÓ DE INVESTIGAR. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EMPIEZO POR LO QUE SÉ",
+      "UN CIENTÍFICO YA SABE TODO",
+      "HAGO UNA PREGUNTA QUE SE PRUEBA"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "INVESTIGA PARA SABER.",
+    "n": "error"
+   }
+  ],
+  "2": [
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA SENTIDO CON LO QUE DESCUBRE.",
+    "o": {
+     "izquierda": [
+      "👀 VISTA",
+      "✋ TACTO",
+      "👃 OLFATO"
+     ],
+     "derecha": [
+      "EL COLOR",
+      "SI ES ÁSPERO",
+      "EL OLOR"
+     ]
+    },
+    "r": {
+     "pares": {
+      "👀 VISTA": "EL COLOR",
+      "✋ TACTO": "SI ES ÁSPERO",
+      "👃 OLFATO": "EL OLOR"
+     }
+    },
+    "e": "OBSERVAMOS CON LOS SENTIDOS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "¿QUÉ LLEVA UN DIBUJO CIENTÍFICO? ELEGÍ TODOS.",
+    "o": [
+     "🏷️ TÍTULO",
+     "🔍 DETALLES",
+     "✏️ NOMBRES DE LAS PARTES",
+     "💖 CORAZONES"
+    ],
+    "r": {
+     "correctas": [
+      "🏷️ TÍTULO",
+      "🔍 DETALLES",
+      "✏️ NOMBRES DE LAS PARTES"
+     ]
+    },
+    "e": "SIN ADORNOS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿PARA QUÉ SIRVE LA LUPA?",
+    "o": [
+     "PARA VER MÁS GRANDE LO PEQUEÑO",
+     "PARA MEDIR EL LARGO DE ALGO"
+    ],
+    "r": {
+     "correcta": "PARA VER MÁS GRANDE LO PEQUEÑO"
+    },
+    "e": "COMO LAS PATAS DE LA HORMIGA.",
+    "n": "recordar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] NINA HABLÓ DE OBSERVAR. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "USO LOS SENTIDOS",
+      "ALCANZA CON MIRAR UN SEGUNDO",
+      "LA LUPA AGRANDA LO PEQUEÑO"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "SE MIRA DESPACIO.",
+    "n": "error"
+   }
+  ],
+  "3": [
+   {
+    "t": "matching",
+    "p": "[[causas]] UNÍ CADA INSTRUMENTO CON LO QUE MIDE.",
+    "o": {
+     "izquierda": [
+      "📏 REGLA",
+      "🌡️ TERMÓMETRO"
+     ],
+     "derecha": [
+      "CUÁNTO MIDE DE LARGO",
+      "SI ESTÁ FRÍO O CALIENTE"
+     ]
+    },
+    "r": {
+     "pares": {
+      "📏 REGLA": "CUÁNTO MIDE DE LARGO",
+      "🌡️ TERMÓMETRO": "SI ESTÁ FRÍO O CALIENTE"
+     }
+    },
+    "e": "CADA INSTRUMENTO MIDE ALGO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ CÓMO SE MIDE LA PLANTA.",
+    "o": [
+     "🔢 LEO EL NÚMERO",
+     "📏 APOYO EL CERO EN LA TIERRA",
+     "📝 ANOTO: NÚMERO Y CM",
+     "👀 MIRO DÓNDE LLEGA LA PUNTA"
+    ],
+    "r": {
+     "orden": [
+      "📏 APOYO EL CERO EN LA TIERRA",
+      "👀 MIRO DÓNDE LLEGA LA PUNTA",
+      "🔢 LEO EL NÚMERO",
+      "📝 ANOTO: NÚMERO Y CM"
+     ]
+    },
+    "e": "ASÍ SE MIDE BIEN.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[problema]] LA TABLA DICE: LUNES 2 CM, VIERNES 6 CM. ¿CUÁNTO CRECIÓ?",
+    "o": [
+     "4 CM",
+     "8 CM",
+     "2 CM"
+    ],
+    "r": {
+     "correcta": "4 CM"
+    },
+    "e": "DE 2 A 6 HAY 4.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] NINA HABLÓ DE LOS DATOS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "LA REGLA EMPIEZA EN CERO",
+      "LOS DATOS NO HACE FALTA ANOTARLOS",
+      "LOS DATOS VAN EN UNA TABLA"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "SE ANOTAN PARA NO OLVIDARLOS.",
+    "n": "error"
+   }
+  ],
+  "4": [
+   {
+    "t": "ordering",
+    "p": "[[linea]] ORDENÁ EL AFICHE DE ARRIBA ABAJO.",
+    "o": [
+     "💡 CONCLUSIÓN",
+     "❓ PREGUNTA",
+     "📊 DATOS"
+    ],
+    "r": {
+     "orden": [
+      "❓ PREGUNTA",
+      "📊 DATOS",
+      "💡 CONCLUSIÓN"
+     ]
+    },
+    "e": "LA CONCLUSIÓN VA AL FINAL.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] EN UN GRÁFICO DE BARRAS, ¿QUÉ MUESTRA LA BARRA MÁS ALTA?",
+    "o": [
+     "EL NÚMERO MÁS GRANDE",
+     "EL NÚMERO MÁS CHICO"
+    ],
+    "r": {
+     "correcta": "EL NÚMERO MÁS GRANDE"
+    },
+    "e": "SE COMPARAN LAS ALTURAS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿PREGUNTA O CONCLUSIÓN?",
+    "o": {
+     "elementos": [
+      "❓ ¿LA PLANTA BUSCA LA LUZ?",
+      "❓ ¿EL HIELO SE DERRITE AL SOL?",
+      "💡 LAS PLANTAS CRECEN HACIA LA LUZ",
+      "💡 EL SOL DERRITE EL HIELO MÁS RÁPIDO"
+     ],
+     "categorias": [
+      "PREGUNTA",
+      "CONCLUSIÓN"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "❓ ¿LA PLANTA BUSCA LA LUZ?": "PREGUNTA",
+      "❓ ¿EL HIELO SE DERRITE AL SOL?": "PREGUNTA",
+      "💡 LAS PLANTAS CRECEN HACIA LA LUZ": "CONCLUSIÓN",
+      "💡 EL SOL DERRITE EL HIELO MÁS RÁPIDO": "CONCLUSIÓN"
+     }
+    },
+    "e": "LA CONCLUSIÓN ES LO QUE APRENDIMOS.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "SI PASÓ OTRA COSA DE LO QUE CREÍAMOS, IGUAL ___ ALGO NUEVO.",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "APRENDEMOS",
+       "aprendemos",
+       "Aprendemos"
+      ]
+     ]
+    },
+    "e": "LA INVESTIGACIÓN NO SALIÓ MAL.",
+    "n": "error"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] ¿QUÉ VA PRIMERO AL INVESTIGAR?",
+    "o": [
+     "LA PREGUNTA",
+     "LA CONCLUSIÓN",
+     "EL AFICHE"
+    ],
+    "r": {
+     "correcta": "LA PREGUNTA"
+    },
+    "e": "DESPUÉS VIENE LO DEMÁS.",
+    "n": "recordar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:6,0,h,4;0,0,v,5;8,0,h,4;4,0,h,6]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) AGRANDA LO PEQUEÑO ___ 2) MIDE EL LARGO ___ 3) LO QUE MEDIMOS Y ANOTAMOS ___ 4) CARTEL PARA CONTAR LO QUE ENCONTRAMOS ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "LUPA",
+       "lupa"
+      ],
+      [
+       "REGLA",
+       "regla"
+      ],
+      [
+       "DATO",
+       "dato"
+      ],
+      [
+       "AFICHE",
+       "afiche"
+      ]
+     ]
+    },
+    "e": "LUPA, REGLA, DATO Y AFICHE.",
+    "n": "recordar"
+   },
+   {
+    "t": "short_answer",
+    "p": "[[armar:LUPA:🔍]] HACE VER MÁS GRANDE LO PEQUEÑO. ES LA… ARMÁ LA PALABRA.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "LUPA",
+      "lupa",
+      "Lupa",
+      "LA LUPA",
+      "la lupa",
+      "La lupa"
+     ]
+    },
+    "e": "SIRVE PARA OBSERVAR.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "UNA PLANTA MIDE 3 CM EL LUNES Y 7 CM EL VIERNES. ¿QUÉ PASÓ?",
+    "o": [
+     "CRECIÓ 4 CM",
+     "SE ACHICÓ",
+     "NO CAMBIÓ"
+    ],
+    "r": {
+     "correcta": "CRECIÓ 4 CM"
+    },
+    "e": "DE 3 A 7 HAY 4.",
+    "n": "analizar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "¿CUÁL ES UNA PREGUNTA INVESTIGABLE?",
+    "o": [
+     "¿LA PLANTA SE SECA SIN AGUA?",
+     "¿CUÁL ES LA FLOR MÁS LINDA?",
+     "¿QUÉ COLOR ES MÁS BONITO?"
+    ],
+    "r": {
+     "correcta": "¿LA PLANTA SE SECA SIN AGUA?"
+    },
+    "e": "SE PUEDE PROBAR.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "ordering",
+    "p": "ORDENÁ LA INVESTIGACIÓN.",
+    "o": [
+     "LO PRUEBO",
+     "ME PREGUNTO",
+     "ANOTO LO QUE CREO"
+    ],
+    "r": {
+     "orden": [
+      "ME PREGUNTO",
+      "ANOTO LO QUE CREO",
+      "LO PRUEBO"
+     ]
+    },
+    "e": "LA ANTICIPACIÓN VA ANTES.",
+    "n": "analizar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "NINA DICE QUE UN CIENTÍFICO YA SABE TODO. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, INVESTIGA PARA SABER",
+     "SÍ, YA LO SABE TODO",
+     "NO, NO SABE NADA NUNCA"
+    ],
+    "r": {
+     "correcta": "NO, INVESTIGA PARA SABER"
+    },
+    "e": "POR ESO SE PREGUNTA.",
+    "n": "error"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "matching",
+    "p": "UNÍ CADA SENTIDO CON LO QUE DESCUBRE.",
+    "o": {
+     "izquierda": [
+      "VISTA",
+      "TACTO",
+      "OÍDO"
+     ],
+     "derecha": [
+      "EL COLOR",
+      "SI ES ÁSPERO",
+      "EL SONIDO"
+     ]
+    },
+    "r": {
+     "pares": {
+      "VISTA": "EL COLOR",
+      "TACTO": "SI ES ÁSPERO",
+      "OÍDO": "EL SONIDO"
+     }
+    },
+    "e": "OBSERVAMOS CON LOS SENTIDOS.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "¿QUÉ USÁS PARA VER LAS PATAS DE UNA HORMIGA?",
+    "o": [
+     "LA LUPA",
+     "LA REGLA",
+     "EL TERMÓMETRO"
+    ],
+    "r": {
+     "correcta": "LA LUPA"
+    },
+    "e": "AGRANDA LO PEQUEÑO.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "¿QUÉ NO VA EN UN DIBUJO CIENTÍFICO?",
+    "o": [
+     "ADORNOS",
+     "DETALLES",
+     "NOMBRES"
+    ],
+    "r": {
+     "correcta": "ADORNOS"
+    },
+    "e": "SOLO LO QUE OBSERVAMOS.",
+    "n": "error"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "¿DÓNDE SE APOYA LA REGLA PARA MEDIR LA PLANTA?",
+    "o": [
+     "EN EL CERO",
+     "EN EL CINCO",
+     "EN EL DIEZ"
+    ],
+    "r": {
+     "correcta": "EN EL CERO"
+    },
+    "e": "EN LA TIERRA.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ: PARA SABER SI EL AGUA ESTÁ CALIENTE USO EL ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "TERMÓMETRO",
+       "TERMOMETRO",
+       "termómetro",
+       "termometro"
+      ]
+     ]
+    },
+    "e": "MIDE EL CALOR.",
+    "n": "recordar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "NINA DICE QUE LOS DATOS NO SE ANOTAN. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, VAN EN UNA TABLA",
+     "SÍ, SE RECUERDAN",
+     "NO, SE BORRAN"
+    ],
+    "r": {
+     "correcta": "NO, VAN EN UNA TABLA"
+    },
+    "e": "ASÍ NO SE OLVIDAN.",
+    "n": "error"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "EN UN GRÁFICO DE BARRAS, LA BARRA MÁS ALTA ES…",
+    "o": [
+     "LA QUE MÁS MIDE",
+     "LA QUE MENOS MIDE",
+     "LA DEL PRIMER DÍA"
+    ],
+    "r": {
+     "correcta": "LA QUE MÁS MIDE"
+    },
+    "e": "SE COMPARAN LAS ALTURAS.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "«LAS PLANTAS CRECEN HACIA LA LUZ». ¿QUÉ PARTE DEL AFICHE ES?",
+    "o": [
+     "LA CONCLUSIÓN",
+     "LA PREGUNTA",
+     "LOS DATOS"
+    ],
+    "r": {
+     "correcta": "LA CONCLUSIÓN"
+    },
+    "e": "ES LO QUE APRENDIMOS.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "classify",
+    "p": "¿PREGUNTA O CONCLUSIÓN?",
+    "o": {
+     "elementos": [
+      "¿EL HIELO SE DERRITE AL SOL?",
+      "¿LA PLANTA BUSCA LA LUZ?",
+      "EL SOL DERRITE EL HIELO",
+      "LAS PLANTAS NECESITAN AGUA"
+     ],
+     "categorias": [
+      "PREGUNTA",
+      "CONCLUSIÓN"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "¿EL HIELO SE DERRITE AL SOL?": "PREGUNTA",
+      "¿LA PLANTA BUSCA LA LUZ?": "PREGUNTA",
+      "EL SOL DERRITE EL HIELO": "CONCLUSIÓN",
+      "LAS PLANTAS NECESITAN AGUA": "CONCLUSIÓN"
+     }
+    },
+    "e": "LA PREGUNTA LLEVA ¿?.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "NINA DICE QUE SI PASÓ OTRA COSA, SALIÓ MAL. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, TAMBIÉN APRENDEMOS",
+     "SÍ, SALIÓ TODO MAL",
+     "NO, HAY QUE BORRARLO"
+    ],
+    "r": {
+     "correcta": "NO, TAMBIÉN APRENDEMOS"
+    },
+    "e": "IGUAL ES UNA CONCLUSIÓN.",
+    "n": "error"
+   }
+  ]
+ ],
+ "actualizar_preguntas": true
+}

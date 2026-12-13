@@ -1,0 +1,170 @@
+{
+ "slug": "medio-nat3-m1-n3",
+ "step_id": "340616b7-f23f-4bde-8121-0fe00ec3338b",
+ "materia": "Ciencias Naturales 3",
+ "titulo": "Medir y anotar datos",
+ "sub": "Ciencias Naturales 3 · Misión 1 · Nivel 3",
+ "estilo": "primeros",
+ "escenas": [
+  {
+   "t": "chat",
+   "contacto": {
+    "nombre": "Abuela",
+    "emoji": "👵"
+   },
+   "mensajes": [
+    {
+     "yo": true,
+     "txt": "¡Abu, mi planta creció!"
+    },
+    {
+     "yo": false,
+     "txt": "¿Cuánto creció? 😊"
+    },
+    {
+     "yo": true,
+     "txt": "Mmm… ¡no sé! 🤔"
+    }
+   ],
+   "titulo": "MEDIR",
+   "sub": "y anotar datos",
+   "voz": [
+    "Nina le escribe a la abuela: ¡mi planta creció!",
+    "La abuela pregunta: ¿*cuánto* creció?",
+    "Nina no sabe. ¡Tiene que *medir*!",
+    "Hoy: *medir y anotar datos*."
+   ]
+  },
+  {
+   "t": "definicion",
+   "palabra": "MEDIR",
+   "texto": "Saber cuánto mide algo con un instrumento",
+   "emoji": "📏",
+   "voz": [
+    "*Medir* es saber cuánto mide algo.",
+    "Para eso usamos un *instrumento*."
+   ]
+  },
+  {
+   "t": "medidor",
+   "titulo": "LA PLANTA Y LA REGLA",
+   "tipo": "regla",
+   "min": 0,
+   "max": 10,
+   "valor": 5,
+   "unidad": "cm",
+   "nota": "Mide 5 cm",
+   "voz": [
+    "Nina apoya el *cero* de la regla en la tierra.",
+    "Mira hasta dónde llega la punta de la planta.",
+    "Llega al *cinco*: mide 5 centímetros."
+   ]
+  },
+  {
+   "t": "medidor",
+   "titulo": "EL AGUA DEL VASO",
+   "tipo": "termometro",
+   "min": 0,
+   "max": 50,
+   "valor": 40,
+   "unidad": "°C",
+   "nota": "Está caliente",
+   "voz": [
+    "Para saber si algo está *caliente*, usamos el termómetro.",
+    "La raya roja sube mucho.",
+    "¡El agua del vaso está *caliente*!"
+   ]
+  },
+  {
+   "t": "definicion",
+   "palabra": "DATO",
+   "texto": "Lo que medimos u observamos, anotado",
+   "emoji": "📝",
+   "voz": [
+    "Cada medida que anotamos es un *dato*.",
+    "Los datos no se *olvidan* si los anotamos."
+   ]
+  },
+  {
+   "t": "tabla",
+   "titulo": "LA TABLA DE NINA",
+   "columnas": [
+    "DÍA",
+    "MIDE"
+   ],
+   "filas": [
+    [
+     "LUNES",
+     "2 cm"
+    ],
+    [
+     "MIÉRCOLES",
+     "4 cm"
+    ],
+    [
+     "VIERNES",
+     "5 cm"
+    ]
+   ],
+   "voz": [
+    "Nina anota los datos en una *tabla*.",
+    "El *lunes* medía 2 centímetros.",
+    "El *miércoles*, 4 centímetros.",
+    "¡El *viernes*, 5 centímetros!"
+   ]
+  },
+  {
+   "t": "pregunta",
+   "pregunta": "Para saber si el agua está fría, ¿qué usás?",
+   "opciones": [
+    "EL TERMÓMETRO",
+    "LA REGLA"
+   ],
+   "correcta": 0,
+   "voz": [
+    "Ahora vos: ¿cómo sabés si el agua está fría?",
+    "Pensá en la raya roja.",
+    "¡Con el *termómetro*!"
+   ]
+  },
+  {
+   "t": "datoloco",
+   "texto": "Hay bambúes que crecen casi esto en un solo día",
+   "emoji": "🎋",
+   "numero": 90,
+   "unidad": "cm",
+   "voz": [
+    "¿Sabías qué? Hay *bambúes* que crecen rapidísimo.",
+    "¡Casi *90 centímetros* en un solo día!"
+   ]
+  },
+  {
+   "t": "resumen",
+   "items": [
+    [
+     "MEDIR",
+     "con un instrumento"
+    ],
+    [
+     "REGLA",
+     "cuánto mide"
+    ],
+    [
+     "TABLA",
+     "guarda los datos"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   },
+   "voz": [
+    "Repasemos lo que aprendimos.",
+    "*Medimos* con un instrumento.",
+    "La *regla* dice cuánto mide algo.",
+    "La *tabla* guarda los datos.",
+    "¡Muy bien! Ahora, *a practicar*."
+   ]
+  }
+ ]
+}

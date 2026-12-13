@@ -3487,6 +3487,117 @@
     elegir(el, api, function () { var q = PMX[N.rot(PMX.length, u)]; return { cons: q[0] + ' ¿QUÉ DECÍS?', html: '<div class="md-emo">🏛️</div>', ops: mezclar([q[1]].concat(q[2])), ok: q[1], ayuda: 'ELEGÍ LAS PALABRAS AMABLES.', bien: '¡SÍ! ESO ALEGRA A TU COMPAÑERO.' }; });
   } };
 
+  // ================= NATURALES 3.º · misión 1: volver a investigar =================
+  var PRIN = [['¿LA PLANTA BUSCA LA LUZ?', 0, 'PONEMOS LA MACETA JUNTO A LA VENTANA Y MIRAMOS'], ['¿CUÁL ES LA FLOR MÁS LINDA?', 1, 'CADA UNO PIENSA DISTINTO: NO SE PRUEBA'], ['¿EL HIELO SE DERRITE MÁS RÁPIDO AL SOL?', 0, 'PONEMOS UN HIELO AL SOL Y OTRO A LA SOMBRA'], ['¿CUÁL ES EL MEJOR ANIMAL?', 1, 'ES UNA OPINIÓN: NO SE PRUEBA'], ['¿LA PLANTA SE SECA SIN AGUA?', 0, 'DEJAMOS UNA PLANTA SIN REGAR Y MIRAMOS'], ['¿QUÉ FRUTA ES MÁS RICA?', 1, 'DEPENDE DEL GUSTO DE CADA UNO'], ['¿EL AZÚCAR SE DISUELVE EN AGUA?', 0, 'PONEMOS AZÚCAR EN UN VASO CON AGUA'], ['¿CUÁL ES EL COLOR MÁS LINDO?', 1, 'ES UN GUSTO: NO SE PRUEBA']];
+  M.pregunta_inv = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">👩‍🔬📓</div>', txt: 'NINA ANOTA SUS PREGUNTAS. ¿CUÁLES SE PUEDEN <b>INVESTIGAR</b>?' }];
+      PRIN.slice(0, 4).forEach(function (q, k) { P.push({ vis: card(q[0]) + fila(PRIN.slice(0, k + 1).map(function (x, j) { return ficha(x[1] ? '💛' : '🧪', x[1] ? 'ES UN GUSTO' : 'SE PUEDE PROBAR', j === k ? 'on' : ''); }).join('')), txt: q[0] + ' ' + (q[1] ? '<b>ES UN GUSTO</b>' : '<b>SE PUEDE PROBAR</b>') + ': ' + q[2] + '.' }); });
+      P.push({ vis: fila(ficha('🧪', 'SE PUEDE PROBAR', 'on') + ficha('💛', 'ES UN GUSTO')) + card('🧪 SOLO SE INVESTIGA LO QUE SE PUEDE PROBAR U OBSERVAR'), txt: 'NINA INVESTIGA LAS PREGUNTAS QUE <b>SE PUEDEN PROBAR</b>.' }); return P; });
+  } };
+  M.pregunta_inv_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(PRIN.filter(function (x) { return !x[1]; })).slice(0, 3).concat(mezclar(PRIN.filter(function (x) { return x[1]; })).slice(0, 3)); return { tit: '¿SE PUEDE INVESTIGAR?', cajas: ['🧪 SE PUEDE PROBAR', '💛 ES UN GUSTO'], items: mezclar(it).map(function (x, i) { return { v: 'q' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+  var INVN = [['🪴', '¿LA PLANTA BUSCA LA LUZ?', 'CREO QUE SÍ, PORQUE ESTÁ TORCIDA', 'GIRO LA MACETA Y ESPERO UNOS DÍAS', '¡SE VUELVE A TORCER HACIA LA LUZ!'], ['🧊', '¿EL HIELO SE DERRITE MÁS RÁPIDO AL SOL?', 'CREO QUE SÍ, PORQUE EL SOL CALIENTA', 'PONGO UN HIELO AL SOL Y OTRO A LA SOMBRA', '¡EL DEL SOL SE DERRITE PRIMERO!'], ['🌱', '¿LA PLANTA SE SECA SIN AGUA?', 'CREO QUE SÍ, PORQUE ES UN SER VIVO', 'DEJO UNA PLANTA SIN REGAR', '¡LA PLANTA SIN AGUA SE SECA!'], ['🍬', '¿EL AZÚCAR SE DISUELVE EN AGUA?', 'CREO QUE SÍ, COMO EN EL MATE COCIDO', 'PONGO AZÚCAR EN AGUA Y REVUELVO', '¡EL AZÚCAR YA NO SE VE!']];
+  M.anticipa_maceta = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('i', 'Investigación', [[0, '🪴 LA PLANTA'], [1, '🧊 EL HIELO'], [2, '🌱 SIN AGUA'], [3, '🍬 EL AZÚCAR']], 0), function (o) { var q = INVN[+(o.i || 0)] || INVN[0], L = [['❓', 'PREGUNTA'], ['💭', 'CREO QUE…'], ['🧪', 'PRUEBO'], ['👀', 'PASÓ']];
+      return [{ vis: lineaP(L, 0) + '<div class="md-emo">' + q[0] + '</div>' + card('❓ ' + q[1]), txt: '1. LA <b>PREGUNTA</b>: ' + q[1] },
+        { vis: lineaP(L, 1) + card('💭 ' + q[2]), txt: '2. ANTES DE PROBAR, NINA ANOTA SU <b>ANTICIPACIÓN</b>: ' + q[2] + '.' },
+        { vis: lineaP(L, 2) + card('🧪 ' + q[3]), txt: '3. LO <b>PRUEBA</b>: ' + q[3] + '.' },
+        { vis: lineaP(L, 3) + card('👀 ' + q[4]), txt: '4. MIRA QUÉ <b>PASÓ</b>: ' + q[4] },
+        { vis: fila(ficha('💭', 'CREÍA') + '<b style="font-size:34px">=</b>' + ficha('👀', 'PASÓ', 'on')) + card('✅ ¡SU ANTICIPACIÓN ERA CORRECTA!'), txt: 'NINA COMPARA LO QUE <b>CREÍA</b> CON LO QUE <b>PASÓ</b>.' }]; });
+  } };
+  M.anticipa_maceta_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, PT = [['LA PREGUNTA', 1], ['LA ANTICIPACIÓN', 2], ['LO QUE PASÓ', 4]];
+    elegir(el, api, function () { var q = INVN[N.rot(INVN.length, u)], t = pick(PT); return { cons: 'NINA INVESTIGA. ¿CUÁL ES <b>' + t[0] + '</b>?', html: '<div class="md-emo">' + q[0] + '</div>', ops: mezclar([q[1], q[2], q[4]]), ok: q[t[1]], ayuda: 'LA PREGUNTA LLEVA ¿?; LA ANTICIPACIÓN DICE «CREO QUE…»; LO QUE PASÓ SE VE DESPUÉS DE PROBAR.', bien: '¡SÍ! ESA ES ' + t[0] + '.' }; });
+  } };
+  var LUPN = [['🐜', 'UNA HORMIGA', [['🦵', '6 PATAS'], ['📡', '2 ANTENAS'], ['🔵', 'CUERPO EN 3 PARTES']]], ['🍃', 'UNA HOJA', [['〰️', 'NERVIOS COMO CAMINITOS'], ['🪚', 'BORDE CON DIENTITOS'], ['🟩', 'VERDE CLARO Y OSCURO']]], ['🐞', 'UNA VAQUITA DE SAN ANTONIO', [['⚫', 'PUNTOS NEGROS'], ['🦵', '6 PATAS'], ['📡', '2 ANTENAS']]]];
+  function lupaD(e, k) { return '<svg viewBox="0 0 300 170" class="md-svg" style="max-width:300px"><text x="40" y="120" font-size="22">' + e + '</text>' + (k ? '<line x1="58" y1="112" x2="118" y2="95" stroke="#90A4AE" stroke-width="3" stroke-dasharray="5 4"/><circle cx="190" cy="80" r="70" fill="#E3F2FD" stroke="#5D4037" stroke-width="9"/><line x1="240" y1="130" x2="285" y2="165" stroke="#5D4037" stroke-width="14" stroke-linecap="round"/><text x="190" y="112" font-size="88" text-anchor="middle">' + e + '</text>' : '') + '</svg>'; }
+  M.lupa_agranda = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('o', 'Qué mira', LUPN.map(function (x, i) { return [i, x[1]]; }), 0), function (o) { var q = LUPN[+(o.o || 0)] || LUPN[0];
+      var P = [{ vis: lupaD(q[0], 0), txt: 'NINA ENCUENTRA ' + q[1] + '. ¡ES MUY CHIQUITA! CASI NO SE VEN LOS DETALLES.' },
+        { vis: lupaD(q[0], 1), txt: 'ACERCA LA <b>LUPA</b>: AHORA SE VE MUCHO MÁS GRANDE.' }];
+      q[2].forEach(function (d, k) { P.push({ vis: lupaD(q[0], 1) + fila(q[2].slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')), txt: 'MIRA CON ATENCIÓN Y DESCUBRE: <b>' + d[1] + '</b>.' }); });
+      P.push({ vis: lupaD(q[0], 1) + card('🔍 LA LUPA AGRANDA LO PEQUEÑO'), txt: 'NINA ANOTA CADA <b>DETALLE</b> EN SU CUADERNO.' }); return P; });
+  } };
+  var SENX = [['VER LAS PATAS DE UNA HORMIGA', '🔍 LA LUPA'], ['SABER SI UNA HOJA ES ÁSPERA', '✋ EL TACTO'], ['SENTIR EL OLOR DE UNA FLOR', '👃 EL OLFATO'], ['ESCUCHAR EL CANTO DE UN PÁJARO', '👂 EL OÍDO'], ['VER DE QUÉ COLOR ES UNA PIEDRA', '👀 LA VISTA'], ['VER LOS NERVIOS DE UNA HOJA CHIQUITA', '🔍 LA LUPA']];
+  M.lupa_agranda_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = SENX[N.rot(SENX.length, u)], otros = mezclar(SENX.map(function (x) { return x[1]; }).filter(function (x, i, a) { return x !== q[1] && a.indexOf(x) === i; })).slice(0, 2); return { cons: 'NINA QUIERE <b>' + q[0] + '</b>. ¿QUÉ USA?', html: '<div class="md-emo">👩‍🔬</div>', ops: mezclar([q[1]].concat(otros)), ok: q[1], ayuda: 'PENSÁ: ¿CON QUÉ PARTE DEL CUERPO SE DESCUBRE ESO? SI ES MUY CHIQUITO, LA LUPA.', bien: '¡SÍ! ' + q[1] + '.' }; });
+  } };
+  function hormD(k, f, et) { var s = '<svg viewBox="0 0 220 170" class="md-svg" style="max-width:220px;background:#fff;border:3px solid #B0BEC5;border-radius:10px;margin:3px">';
+    if (et) s += '<text x="12" y="22" font-size="15" font-weight="900" fill="#455A64">' + et + '</text>';
+    if (k >= 1 && f !== 3) s += '<text x="110" y="24" font-size="15" font-weight="900" text-anchor="middle" fill="#1565C0">HORMIGA</text>';
+    if (k >= 2) s += '<ellipse cx="60" cy="95" rx="18" ry="15" fill="#5D4037"/><ellipse cx="100" cy="95" rx="14" ry="12" fill="#5D4037"/><ellipse cx="145" cy="95" rx="26" ry="18" fill="#5D4037"/>';
+    if (k >= 3 && f !== 2) s += '<path d="M90 102 L72 135 M100 104 L100 140 M110 102 L128 135 M90 88 L72 60 M110 88 L130 62 M100 86 L100 58" stroke="#5D4037" stroke-width="3" fill="none"/><path d="M52 84 L36 52 M60 82 L62 48" stroke="#5D4037" stroke-width="3" fill="none"/>';
+    if (k >= 4 && f !== 1) s += '<text x="20" y="46" font-size="11" font-weight="900" fill="#C62828">ANTENAS</text><text x="132" y="150" font-size="11" font-weight="900" fill="#C62828">PATAS</text><text x="128" y="66" font-size="11" font-weight="900" fill="#C62828">CUERPO</text>';
+    if (f === 3) s += '<text x="185" y="40" font-size="30">☀️</text><text x="22" y="150" font-size="22">💖</text><text x="180" y="150" font-size="22">⭐</text>';
+    return s + '</svg>'; }
+  var DMAL = [[1, 'NO TIENE LOS <b>NOMBRES</b> DE LAS PARTES'], [2, 'LE FALTAN <b>DETALLES</b>: NO TIENE PATAS NI ANTENAS'], [3, 'TIENE <b>ADORNOS</b> Y NO TIENE TÍTULO']];
+  M.dibujo_cient = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var T = [[1, 'PRIMERO, EL <b>TÍTULO</b>: QUÉ ESTOY DIBUJANDO.'], [2, 'DESPUÉS, LA <b>FORMA</b>: EL CUERPO EN TRES PARTES.'], [3, 'LOS <b>DETALLES</b> QUE VI CON LA LUPA: PATAS Y ANTENAS.'], [4, 'AL FINAL, LOS <b>NOMBRES</b> DE LAS PARTES, CON LETRA CLARA.']];
+      var P = T.map(function (t) { return { vis: '<div style="text-align:center">' + hormD(t[0], 0) + '</div>', txt: t[0] + '. ' + t[1] }; });
+      P.push({ vis: '<div style="text-align:center">' + hormD(4, 0, '✅') + hormD(4, 3, '❌') + '</div>' + card('🔬 DETALLES Y NOMBRES, SIN ADORNOS'), txt: 'UN DIBUJO CIENTÍFICO NO LLEVA <b>ADORNOS</b>: LLEVA LO QUE OBSERVAMOS.' }); return P; });
+  } };
+  M.dibujo_cient_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var m = DMAL[N.rot(DMAL.length, u)], a = R(0, 1); return { cons: '¿CUÁL ES EL <b>DIBUJO CIENTÍFICO</b> BIEN HECHO?', html: '<div style="text-align:center">' + (a ? hormD(4, m[0], 'A') + hormD(4, 0, 'B') : hormD(4, 0, 'A') + hormD(4, m[0], 'B')) + '</div>', ops: ['DIBUJO A', 'DIBUJO B'], ok: a ? 'DIBUJO B' : 'DIBUJO A', ayuda: 'TÍTULO, DETALLES Y NOMBRES DE LAS PARTES, SIN ADORNOS.', bien: '¡SÍ! AL OTRO ' + m[1].replace(/<\/?b>/g, '').replace('TIENE ADORNOS Y NO TIENE', 'LE SOBRAN ADORNOS Y LE FALTA EL') + '.' }; });
+  } };
+  function reglaD(h, k, mal) { var y0 = 190, u = 16, s = '<svg viewBox="0 0 260 245" class="md-svg" style="max-width:260px"><rect x="40" y="220" width="150" height="20" fill="#8D6E63"/><path d="M60 190 L118 190 L106 220 L72 220 Z" fill="#E64A19"/><rect x="60" y="186" width="58" height="8" rx="3" fill="#5D4037"/>';
+    s += '<line x1="95" y1="190" x2="95" y2="' + (y0 - h * u) + '" stroke="#2E7D32" stroke-width="5"/><ellipse cx="82" cy="' + (y0 - h * u + 16) + '" rx="12" ry="6" fill="#43A047"/><ellipse cx="108" cy="' + (y0 - h * u + 26) + '" rx="12" ry="6" fill="#43A047"/><circle cx="95" cy="' + (y0 - h * u) + '" r="5" fill="#66BB6A"/>';
+    if (k >= 1) { var b = mal ? -2 : 0; s += '<rect x="150" y="' + (y0 - 10 * u - 8 + b * u) + '" width="44" height="' + (10 * u + 16) + '" fill="#FFF59D" stroke="#F9A825" stroke-width="2"/>';
+      for (var i = 0; i <= 10; i++) { var yy = y0 - i * u + b * u; s += '<line x1="150" y1="' + yy + '" x2="' + (i % 5 ? 162 : 168) + '" y2="' + yy + '" stroke="#333" stroke-width="2"/><text x="172" y="' + (yy + 5) + '" font-size="13" font-weight="700">' + i + '</text>'; }
+      if (!mal) s += '<circle cx="152" cy="' + y0 + '" r="7" fill="none" stroke="#C62828" stroke-width="3"/>'; }
+    if (k >= 2) s += '<line x1="100" y1="' + (y0 - h * u) + '" x2="150" y2="' + (y0 - h * u) + '" stroke="#C62828" stroke-width="2" stroke-dasharray="5 4"/>';
+    if (k >= 3) s += '<circle cx="178" cy="' + (y0 - h * u) + '" r="11" fill="none" stroke="#C62828" stroke-width="3"/>';
+    return s + '</svg>'; }
+  M.medir_regla = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('h', 'Alto de la planta', [[3, '3 CM'], [5, '5 CM'], [7, '7 CM'], [9, '9 CM']], 5), function (o) { var h = +(o.h || 5);
+      return [{ vis: reglaD(h, 0), txt: 'NINA QUIERE SABER CUÁNTO MIDE SU PLANTA. USA UNA <b>REGLA</b>.' },
+        { vis: reglaD(h, 1), txt: '1. APOYA EL <b>CERO</b> DE LA REGLA JUSTO EN LA TIERRA.' },
+        { vis: reglaD(h, 2), txt: '2. MIRA HASTA DÓNDE LLEGA LA <b>PUNTA</b> DE LA PLANTA.' },
+        { vis: reglaD(h, 3), txt: '3. LEE EL NÚMERO DE LA REGLA: <b>' + h + '</b>.' },
+        { vis: reglaD(h, 3) + card('📏 LA PLANTA MIDE ' + h + ' CM'), txt: '4. ANOTA EL NÚMERO CON LA UNIDAD: <b>' + h + ' CM</b> (CENTÍMETROS).' }]; });
+  } };
+  M.medir_regla_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, HS = [2, 3, 4, 5, 6, 7, 8, 9];
+    elegir(el, api, function () { var h = HS[N.rot(HS.length, u)], ot = mezclar([h - 1, h + 1, h + 2, h - 2].filter(function (x) { return x >= 1 && x <= 10; })).slice(0, 2); return { cons: '¿CUÁNTO MIDE LA PLANTA?', html: reglaD(h, 2), ops: mezclar([h].concat(ot)).map(function (x) { return x + ' CM'; }), ok: h + ' CM', ayuda: 'LA REGLA EMPIEZA EN 0, EN LA TIERRA. SEGUÍ LA LÍNEA ROJA HASTA EL NÚMERO.', bien: '¡SÍ! MIDE ' + h + ' CM.' }; });
+  } };
+  var DIASN3 = ['LUNES', 'MARTES', 'MIÉRCOLES', 'JUEVES', 'VIERNES'];
+  function tablaD(D, k, on) { return '<table style="margin:0 auto;border-collapse:collapse;font-size:18px;font-weight:800;background:#fff"><tr><th style="border:3px solid #455A64;padding:6px 14px;background:#C8E6C9">DÍA</th><th style="border:3px solid #455A64;padding:6px 14px;background:#C8E6C9">MIDE</th></tr>' + D.map(function (d, j) { return '<tr' + (j === on ? ' style="background:#FFF59D"' : '') + '><td style="border:3px solid #455A64;padding:6px 14px">' + d[0] + '</td><td style="border:3px solid #455A64;padding:6px 14px">' + (j < k ? d[1] + ' CM' : '') + '</td></tr>'; }).join('') + '</table>'; }
+  var TDAT = [[['LUNES', 2], ['MIÉRCOLES', 4], ['VIERNES', 5]], [['LUNES', 1], ['MIÉRCOLES', 3], ['VIERNES', 6]], [['LUNES', 3], ['MIÉRCOLES', 4], ['VIERNES', 7]]];
+  M.tabla_datos = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('t', 'Semana', TDAT.map(function (x, i) { return [i, 'SEMANA ' + (i + 1)]; }), 0), function (o) { var D = TDAT[+(o.t || 0)] || TDAT[0];
+      var P = [{ vis: tablaD(D, 0), txt: 'NINA ARMA UNA <b>TABLA</b>: UNA COLUMNA PARA EL DÍA Y OTRA PARA LO QUE MIDE.' }];
+      D.forEach(function (d, k) { P.push({ vis: tablaD(D, k + 1, k), txt: 'EL <b>' + d[0] + '</b> MIDE LA PLANTA Y ANOTA EL DATO: ' + d[1] + ' CM.' }); });
+      P.push({ vis: tablaD(D, 3, 2) + card('📝 CRECIÓ DE ' + D[0][1] + ' CM A ' + D[2][1] + ' CM'), txt: 'CON LOS DATOS ANOTADOS, NINA VE QUE LA PLANTA <b>CRECIÓ</b>. ¡NO SE OLVIDA DE NADA!' }); return P; });
+  } };
+  M.tabla_datos_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    elegir(el, api, function () { var v = mezclar([1, 2, 3, 4, 5, 6, 7, 8]).slice(0, 3), dd = mezclar(DIASN3.slice()).slice(0, 3).sort(function (a, b) { return DIASN3.indexOf(a) - DIASN3.indexOf(b); }), D = dd.map(function (d, j) { return [d, v[j]]; }), m = R(0, 2);
+      if (R(0, 1)) return { cons: '¿CUÁNTO MEDÍA LA PLANTA EL <b>' + D[m][0] + '</b>?', html: tablaD(D, 3), ops: mezclar(D.map(function (d) { return d[1] + ' CM'; })), ok: D[m][1] + ' CM', ayuda: 'BUSCÁ LA FILA DE ESE DÍA Y MIRÁ AL LADO.', bien: '¡SÍ! ' + D[m][1] + ' CM.' };
+      var mx = D.slice().sort(function (a, b) { return b[1] - a[1]; })[0]; return { cons: '¿QUÉ DÍA LA PLANTA MEDÍA <b>MÁS</b>?', html: tablaD(D, 3), ops: D.map(function (d) { return d[0]; }), ok: mx[0], ayuda: 'BUSCÁ EL NÚMERO MÁS GRANDE DE LA COLUMNA «MIDE».', bien: '¡SÍ! EL ' + mx[0] + ': ' + mx[1] + ' CM.' }; });
+  } };
+  function barD(D, k, on) { var s = '<svg viewBox="0 0 300 220" class="md-svg" style="max-width:300px"><line x1="40" y1="180" x2="290" y2="180" stroke="#333" stroke-width="3"/><line x1="40" y1="180" x2="40" y2="20" stroke="#333" stroke-width="3"/>';
+    for (var i = 0; i <= 8; i += 2) s += '<line x1="34" y1="' + (180 - i * 19) + '" x2="40" y2="' + (180 - i * 19) + '" stroke="#333" stroke-width="2"/><text x="28" y="' + (185 - i * 19) + '" font-size="13" text-anchor="end">' + i + '</text>';
+    s += '<text x="10" y="14" font-size="12" font-weight="700">CM</text>';
+    var w = 250 / D.length; D.forEach(function (d, j) { var x = 40 + j * w + w * 0.2; s += '<text x="' + (x + w * 0.3) + '" y="200" font-size="' + (D.length > 3 ? 11 : 13) + '" font-weight="800" text-anchor="middle">' + d[0] + '</text>'; if (j < k) s += '<rect x="' + x + '" y="' + (180 - d[1] * 19) + '" width="' + (w * 0.6) + '" height="' + (d[1] * 19) + '" fill="' + (j === on ? '#FFB300' : '#42A5F5') + '" stroke="#1565C0" stroke-width="2"/>'; });
+    return s + '</svg>'; }
+  M.barras_planta = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('t', 'Semana', TDAT.map(function (x, i) { return [i, 'SEMANA ' + (i + 1)]; }), 0), function (o) { var D = TDAT[+(o.t || 0)] || TDAT[0];
+      var P = [{ vis: tablaD(D, 3), txt: 'NINA TIENE SU TABLA CON LOS DATOS DE LA PLANTA.' }, { vis: barD(D, 0), txt: 'DIBUJA DOS LÍNEAS: ABAJO, LOS <b>DÍAS</b>; AL COSTADO, LOS <b>CENTÍMETROS</b>.' }];
+      D.forEach(function (d, k) { P.push({ vis: barD(D, k + 1, k), txt: 'EL ' + d[0] + ' MEDÍA ' + d[1] + ' CM: LA <b>BARRA</b> SUBE HASTA EL ' + d[1] + '.' }); });
+      P.push({ vis: barD(D, 3, 2) + card('📊 LA BARRA MÁS ALTA ES LA QUE MÁS MIDE'), txt: 'DE UN VISTAZO SE VE: LA BARRA <b>MÁS ALTA</b> ES EL ' + D[2][0] + '.' }); return P; });
+  } };
+  M.barras_planta_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    elegir(el, api, function () { var v = mezclar([1, 2, 3, 4, 5, 6, 7, 8]).slice(0, 4), D = ['LUNES', 'MARTES', 'MIÉRC.', 'JUEVES'].map(function (d, j) { return [d, v[j]]; }), alta = R(0, 1), srt = D.slice().sort(function (a, b) { return b[1] - a[1]; }), ok = alta ? srt[0] : srt[3];
+      return { cons: '¿QUÉ DÍA LA BARRA ES <b>' + (alta ? 'MÁS ALTA' : 'MÁS CORTA') + '</b>?', html: barD(D, 4), ops: D.map(function (d) { return d[0]; }), ok: ok[0], ayuda: 'COMPARÁ LA ALTURA DE LAS BARRAS.', bien: '¡SÍ! EL ' + ok[0] + ' MEDÍA ' + ok[1] + ' CM.' }; });
+  } };
+  var AFIN = [['❓', 'PREGUNTA', '¿LA PLANTA BUSCA LA LUZ?'], ['💭', 'LO QUE CREÍA', 'CREO QUE SÍ, PORQUE ESTÁ TORCIDA'], ['📊', 'DATOS', 'GIRÉ LA MACETA 3 VECES: LAS 3 VECES VOLVIÓ HACIA LA VENTANA'], ['💡', 'CONCLUSIÓN', 'LAS PLANTAS CRECEN HACIA LA LUZ']];
+  function afD(k) { return '<div style="max-width:300px;margin:0 auto;border:4px solid #7E57C2;border-radius:12px;background:#F3E5F5;padding:6px">' + AFIN.slice(0, k + 1).map(function (q, j) { return '<div style="background:#fff;border-radius:8px;margin:4px 0;padding:5px;text-align:left;font-size:13px;font-weight:700' + (j === k ? ';outline:3px solid #FFB300' : '') + '"><b style="color:#6A1B9A">' + q[0] + ' ' + q[1] + ':</b> ' + q[2] + '</div>'; }).join('') + '</div>'; }
+  M.afiche_partes = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = AFIN.map(function (q, k) { return { vis: afD(k), txt: (k + 1) + '. <b>' + q[1] + '</b>: ' + q[2] + '.' }; });
+      P.push({ vis: afD(3) + card('📣 CON EL AFICHE, NINA LES CUENTA A TODOS'), txt: 'LA <b>CONCLUSIÓN</b> VA AL FINAL: ES LO QUE NINA APRENDIÓ.' }); return P; });
+  } };
+  var AFX = [['«¿EL HIELO SE DERRITE MÁS RÁPIDO AL SOL?»', '❓ PREGUNTA'], ['«CREO QUE SÍ, PORQUE EL SOL CALIENTA»', '💭 LO QUE CREÍA'], ['«EL DEL SOL TARDÓ 10 MINUTOS; EL DE LA SOMBRA, 30»', '📊 DATOS'], ['«EL SOL HACE QUE EL HIELO SE DERRITA MÁS RÁPIDO»', '💡 CONCLUSIÓN'], ['«¿LA PLANTA SE SECA SIN AGUA?»', '❓ PREGUNTA'], ['«LA PLANTA SIN AGUA SE SECÓ EN 5 DÍAS»', '📊 DATOS'], ['«LAS PLANTAS NECESITAN AGUA PARA VIVIR»', '💡 CONCLUSIÓN']];
+  M.afiche_partes_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = AFX[N.rot(AFX.length, u)]; return { cons: 'ESTO ESTÁ EN UN AFICHE: ' + q[0] + '. ¿QUÉ PARTE ES?', html: '<div class="md-emo">📋</div>', ops: ['❓ PREGUNTA', '💭 LO QUE CREÍA', '📊 DATOS', '💡 CONCLUSIÓN'], ok: q[1], ayuda: 'LA PREGUNTA LLEVA ¿?; LO QUE CREÍA DICE «CREO QUE»; LOS DATOS TIENEN NÚMEROS; LA CONCLUSIÓN ES LO QUE APRENDIMOS.', bien: '¡SÍ! ES ' + q[1].slice(q[1].indexOf(' ') + 1) + '.' }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);
