@@ -1,0 +1,280 @@
+{
+ "slug": "geo1-m3-n2",
+ "step_id": "9a85e237-c3d2-4407-8e78-ba64291c6638",
+ "materia": "Geografía I",
+ "titulo": "Transportes, comunicaciones y finanzas",
+ "sub": "Geografía I · Misión 3 · Nivel 2",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Fede cuenta que compró algo que viene de China.",
+    "Su amiga le pregunta si ya salió.",
+    "Él puede seguir el recorrido desde su celular.",
+    "Hace pocas décadas eso habría parecido imposible."
+   ],
+   "contacto": {
+    "nombre": "Fede",
+    "emoji": "🧑"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "Pedí algo que viene de China"
+    },
+    {
+     "yo": true,
+     "txt": "¿Y ya salió? 📦"
+    },
+    {
+     "yo": false,
+     "txt": "Lo sigo en el mapa, mirá"
+    }
+   ],
+   "titulo": "UN PEDIDO",
+   "sub": "que cruza medio mundo"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Una de las causas es la *revolución del transporte*.",
+    "Hoy se mueven cargas gigantes a gran distancia, y llevar cada unidad cuesta muy poco."
+   ],
+   "palabra": "Revolución del transporte",
+   "texto": "Conjunto de cambios que permitieron mover cargas enormes, más lejos, más rápido y a un costo mucho menor por unidad",
+   "emoji": "🚢"
+  },
+  {
+   "t": "orden",
+   "voz": [
+    "Sigamos un envío. Primero, el vendedor lo empaca y lo registra con un código.",
+    "Después viaja en camión hasta un puerto. Allí sube a un barco que cruza el océano junto con miles de cajas metálicas.",
+    "Al final, otro transporte lo lleva a tu puerta."
+   ],
+   "titulo": "UN ENVÍO",
+   "items": [
+    {
+     "txt": "Se empaca",
+     "emoji": "📦"
+    },
+    {
+     "txt": "Va al puerto",
+     "emoji": "🚚"
+    },
+    {
+     "txt": "Cruza el mar",
+     "emoji": "🚢"
+    },
+    {
+     "txt": "Llega a casa",
+     "emoji": "🏠"
+    }
+   ],
+   "relato": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "t": "pasos",
+   "voz": [
+    "Las comunicaciones hacen el resto.",
+    "Primero, elegís en una pantalla.",
+    "Segundo, el pago viaja en segundos entre bancos.",
+    "Tercero, un depósito recibe el pedido y lo prepara.",
+    "Cuarto, un sistema permite saber por dónde va el paquete."
+   ],
+   "titulo": "UNA ORDEN DE COMPRA",
+   "items": [
+    "Elegís en pantalla",
+    "El pago viaja",
+    "El depósito prepara",
+    "Se rastrea en vivo"
+   ]
+  },
+  {
+   "t": "venn",
+   "voz": [
+    "Los cables submarinos llevan por el fondo del mar casi todos los datos entre continentes.",
+    "Los satélites llegan a lugares aislados donde no hay cables.",
+    "Los dos cumplen la misma función.",
+    "Sirven para conectar personas y empresas."
+   ],
+   "a": "CABLES",
+   "b": "SATÉLITES",
+   "itemsA": [
+    "bajo el mar",
+    "muchísimos datos"
+   ],
+   "itemsB": [
+    "en el espacio",
+    "zonas aisladas"
+   ],
+   "ambos": [
+    "conectan"
+   ]
+  },
+  {
+   "t": "clasificar",
+   "voz": [
+    "Ordenemos las causas. Un puerto profundo permite recibir barcos grandes.",
+    "Un préstamo adelanta dinero para producir. Un avión de carga lleva rápido lo urgente.",
+    "Y en la bolsa se compran partes de empresas de cualquier lugar."
+   ],
+   "cajas": [
+    {
+     "cab": "TRANSPORTE",
+     "emoji": "🚢"
+    },
+    {
+     "cab": "FINANZAS",
+     "emoji": "💳"
+    }
+   ],
+   "fichas": [
+    {
+     "txt": "Puerto profundo",
+     "caja": 0
+    },
+    {
+     "txt": "Préstamo bancario",
+     "caja": 1
+    },
+    {
+     "txt": "Avión de carga",
+     "caja": 0
+    },
+    {
+     "txt": "Bolsa de valores",
+     "caja": 1
+    }
+   ]
+  },
+  {
+   "t": "balanza",
+   "voz": [
+    "¿Qué pesa más al elegir cómo enviar algo?",
+    "El barco cuesta poco pero tarda semanas. El avión tarda horas pero es caro.",
+    "Por eso casi todo lo pesado viaja por mar y solo lo urgente o valioso vuela."
+   ],
+   "izq": {
+    "cab": "BARCO",
+    "items": [
+     "barato y lento"
+    ]
+   },
+   "der": {
+    "cab": "AVIÓN",
+    "items": [
+     "rápido y caro"
+    ]
+   },
+   "gana": "izq"
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "Ordenemos las tres causas.",
+    "El transporte creció con barcos enormes y bajó el costo.",
+    "La comunicación por internet permite controlar fábricas lejanas.",
+    "Y las finanzas, con pagos veloces, facilitan invertir en otros países."
+   ],
+   "titulo": "TRES CAUSAS",
+   "columnas": [
+    "Causa",
+    "Cambio",
+    "Efecto"
+   ],
+   "filas": [
+    [
+     "Transporte",
+     "barcos grandes",
+     "costo bajo"
+    ],
+    [
+     "Comunicación",
+     "internet",
+     "control lejano"
+    ],
+    [
+     "Finanzas",
+     "pagos veloces",
+     "más inversión"
+    ]
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Imaginar internet como algo sin cuerpo, cuando depende de cables y centros de datos.",
+    "Creer que un envío gratis no cuesta nada.",
+    "Y no ver el combustible que gasta mover mercaderías."
+   ],
+   "items": [
+    {
+     "mal": "Creer que la red flota en el aire",
+     "bien": "Usa cables reales"
+    },
+    {
+     "mal": "Pensar que enviar es gratis",
+     "bien": "Alguien paga el viaje"
+    },
+    {
+     "mal": "Olvidar la energía",
+     "bien": "Mover carga la gasta"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Cuál es el camino?",
+    "Los cables del fondo del mar."
+   ],
+   "pregunta": "¿Por dónde viajan casi todos los datos entre continentes?",
+   "opciones": [
+    "Por cables submarinos",
+    "Por palomas mensajeras",
+    "Por las rutas de camiones"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos. Antes de practicar, pensá qué parte de tu día dejaría de funcionar si se cortara la conexión con otros países.",
+    "Los *barcos* llevan cargas enormes.",
+    "Los cables transmiten datos.",
+    "El sistema financiero mueve capital.",
+    "Y bajan los costos.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "BARCOS",
+     "cargas enormes"
+    ],
+    [
+     "CABLES",
+     "datos al instante"
+    ],
+    [
+     "BANCOS",
+     "mueven capital"
+    ],
+    [
+     "COSTO",
+     "más bajo"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

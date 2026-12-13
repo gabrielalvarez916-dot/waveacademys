@@ -1,0 +1,224 @@
+{
+ "slug": "geo1-m4-n2",
+ "step_id": "3ddb8d0a-a861-4762-a8a8-3f8c26b51ebd",
+ "materia": "Geografía I",
+ "titulo": "Precios de las materias primas",
+ "sub": "Geografía I · Misión 4 · Nivel 2",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Juli escuchó que subió el precio de la soja.",
+    "Su amiga pregunta si eso les afecta.",
+    "Cuando un país vende mucho de un producto,",
+    "su precio internacional se siente en toda la economía."
+   ],
+   "contacto": {
+    "nombre": "Juli",
+    "emoji": "🧑"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "Mi tío dice: subió la soja"
+    },
+    {
+     "yo": true,
+     "txt": "¿Eso nos afecta? 🤔"
+    },
+    {
+     "yo": false,
+     "txt": "Parece que a todo el país"
+    }
+   ],
+   "titulo": "UNA NOTICIA",
+   "sub": "en la mesa"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Una *materia prima* es lo que se obtiene de la naturaleza casi sin transformar.",
+    "Con ella se fabrican otros bienes: con trigo harina, con hierro acero."
+   ],
+   "palabra": "Materia prima",
+   "texto": "Producto obtenido de la naturaleza que todavía no pasó por una transformación importante y sirve para fabricar otros bienes",
+   "emoji": "🌾"
+  },
+  {
+   "t": "texto",
+   "voz": [
+    "Leamos esta relación. Primero, la causa: baja un precio internacional.",
+    "Después, quién lo sufre: el país que vende.",
+    "Por último, el efecto:",
+    "entra menos dinero para pagar gastos e importaciones."
+   ],
+   "oracion": "Cuando baja el precio del cobre el país recibe menos dinero",
+   "marcas": [
+    {
+     "desde": 1,
+     "hasta": 3,
+     "etiqueta": "causa",
+     "color": "coral"
+    },
+    {
+     "desde": 6,
+     "hasta": 7,
+     "etiqueta": "quién",
+     "color": "teal"
+    },
+    {
+     "desde": 9,
+     "hasta": 10,
+     "etiqueta": "efecto",
+     "color": "lila"
+    }
+   ]
+  },
+  {
+   "t": "escala",
+   "voz": [
+    "Comparemos riesgos. Un país que vende muchos productos resiste mejor una caída.",
+    "Si vende pocos, ya corre más peligro.",
+    "Y si depende casi de uno solo, un cambio de precio puede desarmar su presupuesto."
+   ],
+   "titulo": "UNA CANASTA DE DEPENDENCIA",
+   "items": [
+    {
+     "txt": "Vende muchas cosas",
+     "emoji": "🟢",
+     "valor": 1
+    },
+    {
+     "txt": "Vende pocas",
+     "emoji": "🟡",
+     "valor": 2
+    },
+    {
+     "txt": "Casi una sola",
+     "emoji": "🔴",
+     "valor": 3
+    }
+   ]
+  },
+  {
+   "t": "ciclo",
+   "voz": [
+    "Los precios suelen moverse en ciclos.",
+    "Sube la demanda y el precio trepa.",
+    "Entonces muchos producen más.",
+    "Aparece una sobra de producto.",
+    "Y el precio cae, hasta que la producción baja y todo vuelve a empezar."
+   ],
+   "titulo": "SUBIDAS Y BAJADAS",
+   "items": [
+    "Precio alto",
+    "Más producción",
+    "Sobra",
+    "Precio bajo"
+   ]
+  },
+  {
+   "t": "completa",
+   "voz": [
+    "Completemos. Imaginá un producto que muchos buscan y del que hay poco.",
+    "¿Qué pasará con su precio?",
+    "Lo más probable es que suba."
+   ],
+   "antes": "Si mucha gente quiere un producto escaso, su precio suele",
+   "despues": " .",
+   "opciones": [
+    "subir",
+    "bajar",
+    "desaparecer"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "quiz4",
+   "voz": [
+    "Elegí la respuesta. Zambia, en África,",
+    "depende mucho de un metal que se usa en cables.",
+    "Es el cobre, y por eso su economía siente cada cambio de precio."
+   ],
+   "pregunta": "¿Qué mineral es central en las exportaciones de Zambia?",
+   "opciones": [
+    "Cobre",
+    "Café",
+    "Petróleo",
+    "Sal"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Dar por seguro que los buenos tiempos siguen.",
+    "Gastar todo cuando entra mucho dinero, en vez de ahorrar para las caídas.",
+    "Y no buscar transformar el producto antes de venderlo."
+   ],
+   "items": [
+    {
+     "mal": "Creer que un precio alto dura",
+     "bien": "Puede caer"
+    },
+    {
+     "mal": "Gastar todo en la bonanza",
+     "bien": "Conviene guardar"
+    },
+    {
+     "mal": "Vender solo en bruto",
+     "bien": "Agregar valor ayuda"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Quién sufre más?",
+    "El que depende casi solo de él."
+   ],
+   "pregunta": "¿Qué país corre más riesgo si cae el precio del cobre?",
+   "opciones": [
+    "Uno que casi solo exporta cobre",
+    "Uno que vende muchísimas cosas",
+    "Uno que no vende cobre"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos. Antes de practicar, buscá en el noticiero el precio de algún producto del campo o de una mina y anotá si subió o bajó.",
+    "La materia prima casi no está *transformada*.",
+    "Su precio cambia.",
+    "Depender de una sola es riesgoso.",
+    "Y conviene ahorrar.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "MATERIA PRIMA",
+     "sin transformar"
+    ],
+    [
+     "PRECIO",
+     "sube y baja"
+    ],
+    [
+     "UNO SOLO",
+     "más riesgo"
+    ],
+    [
+     "AHORRAR",
+     "en bonanza"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

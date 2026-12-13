@@ -1,0 +1,1633 @@
+{
+ "subject_id": "76131433-cbc8-49c7-a25a-a4565f0907dc",
+ "tema": 4,
+ "practica": "Actividades generales",
+ "examen_titulo": "Nivel jefe: recursos entre centro y periferia",
+ "niveles": {
+  "1": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Dónde están los minerales",
+      "ejemplo": {
+       "motor": "minerales_mapa",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "minerales_mapa_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Yacimiento",
+        "texto": "Lugar donde un mineral o un combustible está concentrado en cantidad suficiente como para extraerlo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La naturaleza no repartió los minerales de manera pareja. Algunos países tienen mucho de un recurso y nada de otro, así que necesitan comerciar. Pero tener un yacimiento no significa usar lo que sale de él. Con frecuencia el mineral se extrae en un país, se procesa en otro y termina en productos que se venden sobre todo en los países más ricos."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "El reparto es desigual.",
+         "Extraer no es consumir.",
+         "El comercio conecta las etapas."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "De elemento a recurso",
+      "ejemplo": {
+       "motor": "recurso_natural",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "Ubicá cada caso según ya sea un recurso aprovechado o solo un elemento.",
+        "items": [
+         [
+          "El agua de un río usada para regar",
+          0
+         ],
+         [
+          "Un mineral que nadie sabe todavía separar",
+          1
+         ],
+         [
+          "El sol captado por paneles",
+          0
+         ],
+         [
+          "Una roca en una montaña sin uso conocido",
+          1
+         ]
+        ],
+        "cajas": [
+         "Recurso que se aprovecha",
+         "Elemento sin aprovechar"
+        ],
+        "cuantos": 4
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Recurso natural",
+        "texto": "Elemento de la naturaleza que una sociedad aprovecha con sus conocimientos para satisfacer alguna necesidad."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Un elemento natural se convierte en recurso cuando hay una necesidad y una técnica para usarlo. Por eso la lista cambia con el tiempo: el litio existía desde siempre, pero se volvió muy buscado al difundirse las baterías recargables. Quien tiene la tecnología para transformar un material suele obtener más beneficio que quien solo lo tiene bajo sus pies."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Hace falta necesidad y técnica.",
+         "La lista cambia con la historia.",
+         "La tecnología da ventaja."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Por qué el consumo no es parejo",
+      "ejemplo": {
+       "motor": "causas",
+       "p": {
+        "items": [
+         [
+          "Consumo desigual",
+          [
+           [
+            "Los ingresos de las familias son muy distintos",
+            "económica"
+           ],
+           [
+            "Hay países con mucha más industria y transporte",
+            "tecnológica"
+           ],
+           [
+            "Las costumbres de compra cambian según el lugar",
+            "social"
+           ],
+           [
+            "Las reglas de comercio favorecen a algunos",
+            "política"
+           ]
+          ],
+          [
+           "Más materiales en pocos países",
+           "Residuos concentrados",
+           "Presión sobre quienes extraen"
+          ]
+         ]
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí la respuesta correcta.",
+        "items": [
+         {
+          "cons": "¿Quién suele usar más energía por habitante?",
+          "ops": [
+           "Un país muy industrializado",
+           "Un país sin electricidad en el campo",
+           "Una isla deshabitada"
+          ],
+          "ayuda": "La industria y el transporte gastan mucho."
+         },
+         {
+          "cons": "Una mina exporta todo su cobre. ¿Qué indica?",
+          "ops": [
+           "Que se consume lejos de donde sale",
+           "Que el país no tiene cobre",
+           "Que el cobre no se usa"
+          ],
+          "ayuda": "Extracción y consumo se separan."
+         },
+         {
+          "cons": "¿Qué pasa con el consumo cuando suben los ingresos?",
+          "ops": [
+           "Suele aumentar",
+           "Desaparece",
+           "Nunca cambia"
+          ],
+          "ayuda": "Hay más capacidad de compra."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Huella de materiales",
+        "texto": "Cantidad total de recursos que se necesitan para producir todo lo que consume una persona o un país."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Un habitante de un país rico usa, en promedio, muchísimos más materiales y energía que uno de un país pobre. Parte de ese uso no se ve, porque la extracción y la contaminación ocurren lejos, donde están las minas y las fábricas. Contar la huella completa permite mirar quién se beneficia de los recursos y quién soporta los costos."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "El consumo es desigual.",
+         "Parte del impacto queda lejos.",
+         "La huella lo hace visible."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Yacimiento",
+      "definicion": "Lugar donde un mineral o combustible está concentrado y se puede extraer.",
+      "ejemplo": "Una mina de cobre."
+     },
+     {
+      "concepto": "Recurso natural",
+      "definicion": "Elemento de la naturaleza que una sociedad aprovecha para satisfacer una necesidad.",
+      "ejemplo": "El litio de las baterías."
+     },
+     {
+      "concepto": "Huella de materiales",
+      "definicion": "Total de recursos necesarios para producir lo que consume una persona o país.",
+      "ejemplo": "Lo que hay detrás de un auto."
+     },
+     {
+      "concepto": "Materia prima",
+      "definicion": "Producto de la naturaleza casi sin transformar, que sirve para fabricar otros bienes.",
+      "ejemplo": "El mineral de hierro."
+     }
+    ]
+   },
+   "carpeta": [
+    "Un país extrae litio pero importa las baterías. Explicá qué etapas quedan afuera y qué efecto tiene.",
+    "Anotá tres objetos de tu casa y averiguá de qué recurso natural puede venir cada uno.",
+    "Compará el consumo de energía de tu casa con el de una vivienda sin electricidad y anotá dos diferencias.",
+    "Un yacimiento estuvo sin usarse durante siglos y hoy tres empresas quieren explotarlo. Explicá qué pudo cambiar para que ahora sea un recurso."
+   ],
+   "carpeta_nivel": [
+    "recordar",
+    "aplicar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "caso",
+    "caso"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Quedan afuera la transformación y el armado, que suman más valor, así que el país gana menos.",
+     "Por ejemplo: olla de aluminio, de la bauxita; cable, del cobre; cuaderno, de la madera.",
+     "Cambian los aparatos que se pueden usar y la forma de cocinar, iluminar o conservar alimentos.",
+     "Apareció una necesidad o una técnica nueva que permite extraerlo y usarlo con ganancia."
+    ]
+   }
+  },
+  "2": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Por qué sube y baja un precio",
+      "ejemplo": {
+       "motor": "mercado",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "mercado_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Mercado internacional",
+        "texto": "Conjunto de compras y ventas entre países, donde se forma el precio de muchos productos."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "El precio de productos como el trigo, el petróleo o el cobre no lo decide cada país productor por su cuenta. Depende de cuánto se ofrece y cuánto se pide en todo el mundo, y también de guerras, sequías o decisiones de grandes compradores. Un país puede producir igual que el año anterior y recibir mucho menos dinero solo porque cambió el precio."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Se forma a escala mundial.",
+         "Influyen oferta y demanda.",
+         "El productor no lo controla solo."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Un país en dos momentos",
+      "ejemplo": {
+       "motor": "periodos",
+       "p": {
+        "items": [
+         [
+          "Con precios altos",
+          "Con precios bajos",
+          [
+           [
+            "🪙",
+            "Dinero que entra",
+            "mucho",
+            "bastante menos",
+            "c"
+           ],
+           [
+            "🏗️",
+            "Obras públicas",
+            "se inician muchas",
+            "varias se frenan",
+            "c"
+           ],
+           [
+            "⛏️",
+            "Producto exportado",
+            "el mismo mineral",
+            "el mismo mineral",
+            "p"
+           ],
+           [
+            "🌍",
+            "Quién fija el precio",
+            "el mercado mundial",
+            "el mercado mundial",
+            "p"
+           ]
+          ]
+         ]
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "periodos_x",
+       "p": {
+        "items": [
+         [
+          "Un país que vende un solo producto",
+          "El mismo país diez años después, con varias industrias",
+          [
+           [
+            "📦",
+            "Exportaciones",
+            "casi un solo producto",
+            "productos variados",
+            "c"
+           ],
+           [
+            "🛡️",
+            "Ante una caída de precio",
+            "sufre muchísimo",
+            "resiste mejor",
+            "c"
+           ],
+           [
+            "🗺️",
+            "Ubicación",
+            "la misma",
+            "la misma",
+            "p"
+           ],
+           [
+            "⛰️",
+            "Recursos del subsuelo",
+            "siguen allí",
+            "siguen allí",
+            "p"
+           ]
+          ]
+         ]
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Diversificación",
+        "texto": "Proceso de sumar distintos productos y actividades para no depender de una sola fuente de ingresos."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Los países que venden sobre todo una materia prima viven épocas muy distintas. Cuando el precio está alto entra mucho dinero y todo parece sencillo; cuando cae, faltan fondos para sueldos, obras e importaciones. Ahorrar en los buenos años y apoyar otras actividades son formas de no quedar a merced de un solo precio."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Hay épocas de auge y de caída.",
+         "Depender de uno es riesgoso.",
+         "Diversificar protege."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Medir el desarrollo",
+      "ejemplo": {
+       "motor": "idh",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí la opción que corresponde.",
+        "items": [
+         {
+          "cons": "¿Qué tres dimensiones mira el Índice de Desarrollo Humano?",
+          "ops": [
+           "Salud, educación e ingreso",
+           "Clima, relieve y ríos",
+           "Ejército, bandera y moneda"
+          ],
+          "ayuda": "Son tres aspectos de la vida."
+         },
+         {
+          "cons": "Un país exporta mucho pero su población estudia pocos años. ¿Qué pasa con su índice?",
+          "ops": [
+           "La educación lo hace bajar",
+           "No tiene ninguna relación",
+           "Sube automáticamente"
+          ],
+          "ayuda": "No todo es dinero."
+         },
+         {
+          "cons": "¿Para qué sirve comparar el índice de dos países?",
+          "ops": [
+           "Para ver algo más que la riqueza",
+           "Para saber su superficie",
+           "Para conocer sus límites"
+          ],
+          "ayuda": "Mira la vida de las personas."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Desarrollo",
+        "texto": "Mejora sostenida de las condiciones de vida de una población, que incluye salud, educación, ingresos y derechos."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Vender muchos recursos puede aumentar el dinero total sin que la vida de la mayoría mejore. Por eso se miran otros datos además de las exportaciones. Si la ganancia se invierte en escuelas, hospitales e industria, un recurso puede ser un impulso; si se concentra en pocas manos o se gasta sin plan, puede dejar muy poco cuando se agote."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "No todo es crecimiento.",
+         "Se miran salud y educación.",
+         "Importa cómo se usa el dinero."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Mercado internacional",
+      "definicion": "Compras y ventas entre países donde se forma el precio de muchos productos.",
+      "ejemplo": "La cotización del cobre."
+     },
+     {
+      "concepto": "Diversificación",
+      "definicion": "Sumar distintos productos y actividades para no depender de una sola fuente.",
+      "ejemplo": "Industria además de minería."
+     },
+     {
+      "concepto": "Desarrollo",
+      "definicion": "Mejora sostenida de las condiciones de vida, con salud, educación e ingresos.",
+      "ejemplo": "Más años de escuela."
+     },
+     {
+      "concepto": "Dependencia",
+      "definicion": "Situación en la que la economía de un país queda sujeta a decisiones externas.",
+      "ejemplo": "Vivir de un solo comprador."
+     }
+    ]
+   },
+   "carpeta": [
+    "El precio del cobre cae a la mitad en un país que vive de él. Explicá qué puede pasar con las familias.",
+    "Buscá el precio de un producto del campo en dos fechas distintas y anotá si subió o bajó.",
+    "Compará un país con muchas actividades y uno con una sola frente a una sequía.",
+    "Durante cinco años entra mucho dinero por el petróleo y el gobierno lo gasta todo. Explicá qué riesgo corre y proponé otra decisión."
+   ],
+   "carpeta_nivel": [
+    "recordar",
+    "aplicar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "caso",
+    "caso"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Entra menos dinero, pueden frenarse obras, bajar sueldos o perderse empleos ligados a la mina.",
+     "La respuesta debe anotar el producto, las dos fechas, los precios y el cambio observado.",
+     "El diversificado compensa con otras ventas; el que depende de una pierde casi todo su ingreso.",
+     "Si el precio baja no habrá reservas; conviene ahorrar una parte e invertir en otras actividades."
+    ]
+   }
+  },
+  "3": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Cómo se instala una explotación",
+      "ejemplo": {
+       "motor": "recorrido",
+       "p": {
+        "items": [
+         {
+          "nombre": "Un proyecto minero paso a paso",
+          "ficha": "La mina",
+          "est": [
+           [
+            "Exploración",
+            "🔎",
+            "la empresa estudia dónde hay mineral y cuánto",
+            "un dato"
+           ],
+           [
+            "Permiso",
+            "📋",
+            "el Estado evalúa el impacto y decide si autoriza",
+            "una autorización"
+           ],
+           [
+            "Explotación",
+            "⛏️",
+            "se extrae el mineral durante años",
+            "una mina activa"
+           ],
+           [
+            "Cierre",
+            "🌱",
+            "al agotarse hay que restaurar el terreno",
+            "una deuda"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená las etapas de un proyecto minero.",
+        "items": [
+         {
+          "lista": [
+           "Explorar el terreno",
+           "Pedir la autorización",
+           "Extraer el mineral",
+           "Cerrar y restaurar"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Concesión",
+        "texto": "Permiso que un Estado otorga a una empresa para explotar un recurso durante un plazo y con ciertas condiciones."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En muchos países los recursos del subsuelo pertenecen al Estado, que decide quién puede extraerlos y bajo qué reglas. Las empresas transnacionales suelen tener el capital y la tecnología para grandes obras. El resultado para el país depende de lo que se acuerde: cuántos impuestos se pagan, cuánto empleo local se crea y quién se hace cargo de los daños."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "El Estado autoriza.",
+         "La empresa aporta capital.",
+         "Las condiciones definen el resultado."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Inversión extranjera en debate",
+      "ejemplo": {
+       "motor": "balanza_argumentos",
+       "p": {
+        "items": [
+         [
+          "¿Conviene que una empresa extranjera explote un yacimiento?",
+          [
+           [
+            "Aporta dinero y tecnología difíciles de conseguir",
+            "favor",
+            2
+           ],
+           [
+            "Paga impuestos y genera empleo",
+            "favor",
+            1
+           ],
+           [
+            "Gran parte de la ganancia sale del país",
+            "contra",
+            2
+           ],
+           [
+            "El daño ambiental puede quedar para la zona",
+            "contra",
+            2
+           ]
+          ]
+         ]
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "balanza_argumentos_x",
+       "p": {
+        "items": [
+         [
+          "¿Conviene que una empresa estatal explote el petróleo?",
+          [
+           [
+            "La ganancia puede quedar en el país",
+            "favor",
+            2
+           ],
+           [
+            "El gobierno puede planificar a largo plazo",
+            "favor",
+            1
+           ],
+           [
+            "Necesita muchísimo dinero para invertir",
+            "contra",
+            2
+           ],
+           [
+            "Puede administrarse mal y sin controles",
+            "contra",
+            1
+           ]
+          ]
+         ]
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Impacto ambiental",
+        "texto": "Cambio que una actividad produce en el agua, el suelo, el aire o los seres vivos de un lugar."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "No existe un único modelo que sirva para todos los casos. Algunos países tienen empresas estatales, otros dan concesiones a privadas y muchos combinan las dos cosas. Noruega guarda parte de lo que gana con el petróleo en un fondo pensado para el futuro. Comparar casos muestra que las reglas y los controles pueden pesar tanto como la nacionalidad de la empresa."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Hay distintos modelos.",
+         "Los controles importan.",
+         "Se puede ahorrar para el futuro."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Leer dos versiones",
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "Un conflicto por el agua",
+        "items": [
+         {
+          "nombre": "Comunicado de la empresa",
+          "texto": "{{Invertiremos en la región|promesa}} y {{usaremos el agua con total cuidado|afirmación sin datos}}.",
+          "cierre": "Prometer no es lo mismo que demostrar."
+         },
+         {
+          "nombre": "Carta de vecinos",
+          "texto": "{{El arroyo baja con menos caudal|observación}}; {{pedimos una medición independiente|pedido concreto}}.",
+          "cierre": "Un pedido de medición permite comprobar."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "marcar_x",
+       "p": {
+        "consigna": "Tocá lo que se puede comprobar con datos.",
+        "items": [
+         {
+          "texto": "[[El caudal del arroyo en litros por segundo|1]] [[Somos la mejor empresa del mundo|0]] [[La cantidad de empleos contratados|1]] [[Los vecinos siempre exageran|0]] [[El monto de impuestos pagado|1]]"
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Licencia social",
+        "texto": "Aceptación que una comunidad da a un proyecto cuando confía en que se la escucha y se cuidan sus intereses."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Cuando hay un conflicto por recursos, cada parte cuenta la historia desde sus intereses. Antes de tomar posición conviene separar promesas, opiniones y datos que se puedan verificar, y preguntar quién hizo las mediciones. En muchos lugares las comunidades tienen derecho a ser consultadas, y los pueblos indígenas cuentan con normas internacionales que lo respaldan."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Separar datos de opiniones.",
+         "Preguntar quién mide.",
+         "La consulta es importante."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Concesión",
+      "definicion": "Permiso del Estado para explotar un recurso durante un plazo y con condiciones.",
+      "ejemplo": "Un contrato minero."
+     },
+     {
+      "concepto": "Empresa transnacional",
+      "definicion": "Compañía con sede en un país y filiales que operan en otros países.",
+      "ejemplo": "Una petrolera internacional."
+     },
+     {
+      "concepto": "Impacto ambiental",
+      "definicion": "Cambio que una actividad produce en el agua, el suelo, el aire o la vida.",
+      "ejemplo": "Menos caudal en un arroyo."
+     },
+     {
+      "concepto": "Licencia social",
+      "definicion": "Aceptación que una comunidad da a un proyecto cuando confía y es escuchada.",
+      "ejemplo": "Una audiencia pública."
+     }
+    ]
+   },
+   "carpeta": [
+    "Una empresa extranjera quiere explotar una mina cerca de un pueblo. Explicá tres condiciones que pediría el municipio.",
+    "Armá un cuadro con lo que ganan y lo que arriesgan la empresa, el Estado y los vecinos.",
+    "Compará una empresa estatal con una privada extranjera para explotar un recurso.",
+    "La empresa asegura que no afecta el agua y los vecinos dicen que el río bajó. Explicá cómo se podría saber quién tiene razón."
+   ],
+   "carpeta_nivel": [
+    "recordar",
+    "aplicar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "caso",
+    "caso"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Por ejemplo: estudio de impacto previo, controles del agua, empleo local y plan de cierre.",
+     "Debe mostrar para cada actor un beneficio y un riesgo concretos y distintos.",
+     "La estatal puede retener más ganancia pero necesita mucho dinero; la privada aporta capital y se lleva parte.",
+     "Hace falta medir el caudal y la calidad con un organismo independiente y comparar con datos anteriores."
+    ]
+   }
+  },
+  "4": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Dos formas de vender",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Comercio habitual y comercio justo",
+          "cols": [
+           "Aspecto",
+           "Habitual",
+           "Justo"
+          ],
+          "filas": [
+           [
+            "Intermediarios",
+            "varios",
+            "menos"
+           ],
+           [
+            "Precio al productor",
+            "según el mercado",
+            "con un mínimo"
+           ],
+           [
+            "Controles",
+            "los legales",
+            "además, del sello"
+           ]
+          ],
+          "cierre": "El comercio justo intenta repartir mejor, aunque es una parte pequeña del total."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "Ubicá cada rasgo en la forma de comercio que corresponde.",
+        "items": [
+         [
+          "Precio mínimo para quien produce",
+          0
+         ],
+         [
+          "Trabajo infantil en la cosecha",
+          1
+         ],
+         [
+          "Organización en cooperativas",
+          0
+         ],
+         [
+          "Pagos demorados sin aviso",
+          1
+         ]
+        ],
+        "cajas": [
+         "Comercio justo",
+         "No es propio de él"
+        ],
+        "cuantos": 4
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Sello de certificación",
+        "texto": "Marca que indica que un tercero controló que un producto cumple ciertas condiciones sociales o ambientales."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "El comercio justo nació para que pequeños productores pudieran vivir de su trabajo. Propone precios mínimos, pagos a tiempo, condiciones seguras y un premio para proyectos de la comunidad. No reemplaza al comercio mundial y sus productos suelen costar más, por lo que no todas las personas pueden elegirlos. Es una alternativa, con alcances y límites."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Busca un precio digno.",
+         "Se controla con sellos.",
+         "Tiene un alcance limitado."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Unirse para tener más fuerza",
+      "ejemplo": {
+       "motor": "recorrido",
+       "p": {
+        "items": [
+         {
+          "nombre": "Una cooperativa de yerba",
+          "ficha": "El grupo",
+          "est": [
+           [
+            "Reunión",
+            "👥",
+            "varias familias deciden trabajar juntas",
+            "un grupo"
+           ],
+           [
+            "Secadero",
+            "🔥",
+            "entre todas compran equipos para secar la hoja",
+            "una planta propia"
+           ],
+           [
+            "Marca",
+            "🏷️",
+            "envasan con nombre propio y buscan compradores",
+            "una marca"
+           ],
+           [
+            "Asamblea",
+            "🗳️",
+            "cada socio vota cómo repartir lo ganado",
+            "un acuerdo"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada paso de la cooperativa con lo que permite.",
+        "items": [
+         {
+          "pares": [
+           [
+            "Comprar equipos entre todos",
+            "procesar la hoja"
+           ],
+           [
+            "Envasar con marca propia",
+            "vender con más valor"
+           ],
+           [
+            "Votar en asamblea",
+            "decidir el reparto"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Cooperativa",
+        "texto": "Organización formada por personas que se asocian para producir o consumir, y que toman sus decisiones de manera democrática."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Un productor chico tiene poco poder para discutir precios con grandes compradores. Al asociarse, varias familias pueden comprar máquinas, almacenar la cosecha, esperar un mejor momento para vender y repartir los resultados. No es un camino fácil: exige acuerdos, administración y confianza, pero permite que una parte mayor del valor quede en el lugar."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Juntos negocian mejor.",
+         "Pueden agregar valor.",
+         "Las decisiones son compartidas."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Usar sin agotar",
+      "ejemplo": {
+       "motor": "reserva",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "reserva_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Desarrollo sostenible",
+        "texto": "Forma de desarrollo que satisface las necesidades actuales sin impedir que las generaciones futuras satisfagan las suyas."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Las alternativas no tratan solo sobre quién gana dinero, sino también sobre cuánto duran los recursos. Un bosque o un banco de peces se renuevan si se los usa a un ritmo menor que el de su recuperación. Un mineral no vuelve a formarse en tiempos humanos, así que conviene usarlo con cuidado, reciclar y pensar qué quedará cuando se termine."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Algunos recursos se renuevan.",
+         "Otros se agotan.",
+         "Hay que pensar en el futuro."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Comercio justo",
+      "definicion": "Intercambio que busca un precio digno, trabajo seguro y cuidado del ambiente.",
+      "ejemplo": "Un chocolate con sello."
+     },
+     {
+      "concepto": "Cooperativa",
+      "definicion": "Organización de personas asociadas que deciden de forma democrática cómo trabajar.",
+      "ejemplo": "Una planta de yerba."
+     },
+     {
+      "concepto": "Sello de certificación",
+      "definicion": "Marca de un control externo sobre condiciones sociales o ambientales del producto.",
+      "ejemplo": "Un sello en el envase."
+     },
+     {
+      "concepto": "Desarrollo sostenible",
+      "definicion": "Cubrir necesidades actuales sin quitar posibilidades a las generaciones futuras.",
+      "ejemplo": "Pescar sin agotar."
+     }
+    ]
+   },
+   "carpeta": [
+    "Dos chocolates iguales tienen distinto precio y uno lleva sello justo. Explicá qué podría pagar esa diferencia.",
+    "Diseñá una cooperativa para tu barrio: qué produciría, quiénes participan y cómo deciden.",
+    "Compará un recurso renovable con uno que no lo es y anotá cómo conviene usar cada uno.",
+    "Un pueblo pesca cada año más de lo que los peces logran reproducir y ahora gana bien. Explicá qué pasará y qué regla propondrías."
+   ],
+   "carpeta_nivel": [
+    "recordar",
+    "aplicar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "caso",
+    "caso"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Un mejor pago al productor, controles de trabajo y ambiente, y a veces fondos para la comunidad.",
+     "La propuesta debe decir el producto, los socios y que cada uno tiene voz y voto.",
+     "El renovable se usa sin superar su recuperación; el no renovable se ahorra y se recicla.",
+     "La población de peces caerá y el trabajo también; conviene fijar un límite anual y épocas sin pesca."
+    ]
+   }
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "classify",
+    "p": "[[esquema]] Clasificá cada actividad según la etapa del recurso.",
+    "o": {
+     "elementos": [
+      "fundir el hierro para hacer acero",
+      "usar una bicicleta nueva",
+      "bombear petróleo de un pozo",
+      "sacar hierro de una mina",
+      "refinar combustible"
+     ],
+     "categorias": [
+      "Extraer",
+      "Transformar",
+      "Consumir"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "sacar hierro de una mina": "Extraer",
+      "fundir el hierro para hacer acero": "Transformar",
+      "usar una bicicleta nueva": "Consumir",
+      "bombear petróleo de un pozo": "Extraer",
+      "refinar combustible": "Transformar"
+     }
+    },
+    "e": "Las etapas pueden estar lejos.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿Cuál explica mejor cuándo algo es un recurso?",
+    "o": [
+     "B: | «Cuando hay necesidad | y técnica.»",
+     "A: | «Cuando existe, | aunque no se use.»",
+     "C: | «Solo si es un | metal precioso.»"
+    ],
+    "r": {
+     "correcta": "B: | «Cuando hay necesidad | y técnica.»"
+    },
+    "e": "La sociedad define su uso.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "El lugar donde un mineral se concentra y puede extraerse se llama ___.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "yacimiento"
+      ]
+     ]
+    },
+    "e": "Allí se instala la mina.",
+    "n": "aplicar"
+   },
+   {
+    "t": "keywords",
+    "p": "Alguien dice que un país con muchos minerales es siempre rico. Respondele.",
+    "o": {
+     "ayuda": "Escribí dos o tres oraciones."
+    },
+    "r": "Tener recursos no asegura riqueza: depende de quién los explota, cuánto queda en el país y si se agrega valor.",
+    "e": "Se valora que dé al menos una razón por la que no alcanza con tenerlos.",
+    "n": "analizar"
+   }
+  ],
+  "2": [
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Ordená cómo una caída de precio afecta a un país minero.",
+    "o": [
+     "Entra menos dinero por exportaciones",
+     "Baja el precio mundial del mineral",
+     "Se frenan obras y gastos",
+     "El Estado recauda menos"
+    ],
+    "r": {
+     "orden": [
+      "Baja el precio mundial del mineral",
+      "Entra menos dinero por exportaciones",
+      "El Estado recauda menos",
+      "Se frenan obras y gastos"
+     ]
+    },
+    "e": "El efecto se encadena.",
+    "n": "analizar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] Uní cada hecho con su efecto probable en el precio.",
+    "o": {
+     "izquierda": [
+      "Una sequía arruina cosechas",
+      "Se descubren grandes yacimientos",
+      "Crece mucho la demanda"
+     ],
+     "derecha": [
+      "El mineral puede abaratarse",
+      "El grano se encarece",
+      "El producto sube"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Una sequía arruina cosechas": "El grano se encarece",
+      "Se descubren grandes yacimientos": "El mineral puede abaratarse",
+      "Crece mucho la demanda": "El producto sube"
+     }
+    },
+    "e": "La oferta y la demanda influyen.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "Un país vende casi solo café y el precio se derrumba. ¿Qué le habría ayudado?",
+    "o": [
+     "No ahorrar en los años buenos",
+     "Producir solamente más café",
+     "Tener actividades variadas"
+    ],
+    "r": {
+     "correcta": "Tener actividades variadas"
+    },
+    "e": "Diversificar reduce el riesgo.",
+    "n": "aplicar"
+   },
+   {
+    "t": "true_false",
+    "p": "El Índice de Desarrollo Humano mide únicamente cuánto dinero exporta un país.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "Incluye salud, educación e ingreso.",
+    "n": "analizar"
+   }
+  ],
+  "3": [
+   {
+    "t": "tap_text",
+    "p": "[[error]] Tocá la anotación equivocada sobre los recursos.",
+    "o": {
+     "segmentos": [
+      "El Estado puede poner condiciones a una empresa.",
+      "Una mina nunca deja efectos cuando cierra.",
+      "Algunos países ahorran parte de lo que ganan."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "El cierre requiere restaurar el terreno.",
+    "n": "error"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] Separá datos comprobables de opiniones.",
+    "o": {
+     "elementos": [
+      "los vecinos no entienden nada",
+      "la empresa contrató 80 personas",
+      "el arroyo lleva menos litros que antes",
+      "es un proyecto maravilloso"
+     ],
+     "categorias": [
+      "Dato",
+      "Opinión"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "la empresa contrató 80 personas": "Dato",
+      "es un proyecto maravilloso": "Opinión",
+      "el arroyo lleva menos litros que antes": "Dato",
+      "los vecinos no entienden nada": "Opinión"
+     }
+    },
+    "e": "Los datos se pueden verificar.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "Un Estado permite a una compañía extraer gas durante veinte años con ciertas reglas. ¿Qué otorgó?",
+    "o": [
+     "Una ciudadanía",
+     "Una concesión",
+     "Un arancel"
+    ],
+    "r": {
+     "correcta": "Una concesión"
+    },
+    "e": "Es un permiso con condiciones.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "La aceptación que una comunidad da a un proyecto se conoce como licencia ___.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "social"
+      ]
+     ]
+    },
+    "e": "Se construye escuchando.",
+    "n": "aplicar"
+   }
+  ],
+  "4": [
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿Qué frase sobre el comercio justo es más precisa?",
+    "o": [
+     "C: | «Es igual a | regalar dinero.»",
+     "A: | «Elimina toda | la desigualdad.»",
+     "B: | «Mejora condiciones, | con límites.»"
+    ],
+    "r": {
+     "correcta": "B: | «Mejora condiciones, | con límites.»"
+    },
+    "e": "Ayuda, pero no resuelve todo.",
+    "n": "analizar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] Uní cada práctica con su consecuencia.",
+    "o": {
+     "izquierda": [
+      "Pescar más rápido de lo que se reproducen",
+      "Reciclar metales",
+      "Asociarse en cooperativa"
+     ],
+     "derecha": [
+      "La población de peces cae",
+      "Se negocia con más fuerza",
+      "Se necesita extraer menos"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Pescar más rápido de lo que se reproducen": "La población de peces cae",
+      "Reciclar metales": "Se necesita extraer menos",
+      "Asociarse en cooperativa": "Se negocia con más fuerza"
+     }
+    },
+    "e": "Las decisiones tienen efectos.",
+    "n": "aplicar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Ordená cómo un producto llega a tener un sello justo.",
+    "o": [
+     "Venden con el sello",
+     "Cumplen las condiciones pedidas",
+     "Un tercero los controla",
+     "Los productores se organizan"
+    ],
+    "r": {
+     "orden": [
+      "Los productores se organizan",
+      "Cumplen las condiciones pedidas",
+      "Un tercero los controla",
+      "Venden con el sello"
+     ]
+    },
+    "e": "El control viene antes del sello.",
+    "n": "analizar"
+   },
+   {
+    "t": "keywords",
+    "p": "Proponé dos acciones para que un pueblo productor reciba más por su cosecha.",
+    "o": {
+     "ayuda": "Escribí dos o tres oraciones."
+    },
+    "r": "Podrían formar una cooperativa para negociar juntos y procesar o envasar el producto para venderlo con marca propia.",
+    "e": "Se valora que proponga acciones concretas relacionadas con agregar valor u organizarse.",
+    "n": "analizar"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] Relámpago. ¿Qué metal se usa mucho en los cables eléctricos?",
+    "o": [
+     "El carbón",
+     "El cobre",
+     "La sal"
+    ],
+    "r": {
+     "correcta": "El cobre"
+    },
+    "e": "Conduce muy bien.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Relámpago. Uní cada país con un recurso destacado.",
+    "o": {
+     "izquierda": [
+      "Chile",
+      "Congo",
+      "Venezuela",
+      "Guinea"
+     ],
+     "derecha": [
+      "cobre",
+      "cobalto",
+      "petróleo",
+      "bauxita"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Chile": "cobre",
+      "Congo": "cobalto",
+      "Venezuela": "petróleo",
+      "Guinea": "bauxita"
+     }
+    },
+    "e": "Recursos en el mundo.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "[[sopa]] Encontrá seis palabras de la misión.",
+    "o": [
+     "COBRE",
+     "PRECIO",
+     "MINA",
+     "SELLO",
+     "SOCIO",
+     "LITIO"
+    ],
+    "r": {
+     "correctas": [
+      "COBRE",
+      "PRECIO",
+      "MINA",
+      "SELLO",
+      "SOCIO",
+      "LITIO"
+     ]
+    },
+    "e": "Recursos.",
+    "n": "recordar"
+   },
+   {
+    "t": "true_false",
+    "p": "Relámpago. Un mineral extraído vuelve a formarse en pocos años.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "Tarda millones de años.",
+    "n": "error"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "El cobalto de una mina africana termina en teléfonos vendidos en Europa. ¿Qué muestra?",
+    "o": [
+     "Que el metal no viaja",
+     "Que todos consumen igual",
+     "Que extracción y consumo se separan"
+    ],
+    "r": {
+     "correcta": "Que extracción y consumo se separan"
+    },
+    "e": "El recurso recorre el mundo.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "classify",
+    "p": "Ubicá cada ejemplo.",
+    "o": {
+     "elementos": [
+      "agua para potabilizar",
+      "mineral sin técnica para extraerlo",
+      "viento que mueve aerogeneradores",
+      "roca sin utilidad conocida"
+     ],
+     "categorias": [
+      "Recurso aprovechado",
+      "Elemento sin uso todavía"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "viento que mueve aerogeneradores": "Recurso aprovechado",
+      "mineral sin técnica para extraerlo": "Elemento sin uso todavía",
+      "agua para potabilizar": "Recurso aprovechado",
+      "roca sin utilidad conocida": "Elemento sin uso todavía"
+     }
+    },
+    "e": "Depende de la necesidad y la técnica.",
+    "n": "analizar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "fill_blank",
+    "p": "El total de recursos que hay detrás de lo que consumimos se llama huella de ___.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "materiales"
+      ]
+     ]
+    },
+    "e": "Incluye lo que no se ve.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "ordering",
+    "p": "Ordená el ciclo de un precio, empezando por una gran demanda.",
+    "o": [
+     "Muchos producen más",
+     "Baja el precio",
+     "Sube el precio",
+     "Sobra producto"
+    ],
+    "r": {
+     "orden": [
+      "Sube el precio",
+      "Muchos producen más",
+      "Sobra producto",
+      "Baja el precio"
+     ]
+    },
+    "e": "Los precios van y vienen.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "short_answer",
+    "p": "Un país suma industrias y turismo para no vivir de un solo mineral. ¿Cómo se llama ese proceso?",
+    "o": {},
+    "r": {
+     "acepta": [
+      "diversificación",
+      "diversificacion",
+      "la diversificación"
+     ]
+    },
+    "e": "Reparte el riesgo.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "true_false",
+    "p": "Un país puede exportar igual cantidad que antes y recibir menos dinero.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Verdadero"
+    },
+    "e": "Puede haber bajado el precio.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "matching",
+    "p": "Uní cada actor con lo que suele aportar.",
+    "o": {
+     "izquierda": [
+      "empresa transnacional",
+      "Estado",
+      "comunidad"
+     ],
+     "derecha": [
+      "permisos y controles",
+      "capital y tecnología",
+      "conocimiento del lugar"
+     ]
+    },
+    "r": {
+     "pares": {
+      "empresa transnacional": "capital y tecnología",
+      "Estado": "permisos y controles",
+      "comunidad": "conocimiento del lugar"
+     }
+    },
+    "e": "Intervienen varios.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "¿Qué decisión ayuda a que la ganancia del petróleo sirva a futuro?",
+    "o": [
+     "No controlar a las empresas",
+     "Guardar una parte en un fondo",
+     "Gastar todo apenas entra"
+    ],
+    "r": {
+     "correcta": "Guardar una parte en un fondo"
+    },
+    "e": "El recurso se agota.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "fill_blank",
+    "p": "Los cambios que una actividad produce en el agua o el suelo son su impacto ___.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "ambiental"
+      ]
+     ]
+    },
+    "e": "Hay que medirlo.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "matching",
+    "p": "Uní cada término con su significado.",
+    "o": {
+     "izquierda": [
+      "cooperativa",
+      "sello",
+      "sostenible"
+     ],
+     "derecha": [
+      "control externo",
+      "pensar en el futuro",
+      "socios que deciden juntos"
+     ]
+    },
+    "r": {
+     "pares": {
+      "cooperativa": "socios que deciden juntos",
+      "sello": "control externo",
+      "sostenible": "pensar en el futuro"
+     }
+    },
+    "e": "Alternativas y cuidado.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "Una familia quiere saber si un producto cumple condiciones justas. ¿Qué conviene mirar?",
+    "o": [
+     "El color del envoltorio",
+     "El tamaño de la letra",
+     "Quién otorga el sello que lleva"
+    ],
+    "r": {
+     "correcta": "Quién otorga el sello que lleva"
+    },
+    "e": "El control debe ser verificable.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "classify",
+    "p": "Clasificá cada recurso.",
+    "o": {
+     "elementos": [
+      "carbón",
+      "oro",
+      "bosque bien manejado",
+      "energía solar"
+     ],
+     "categorias": [
+      "Renovable",
+      "No renovable"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "bosque bien manejado": "Renovable",
+      "carbón": "No renovable",
+      "energía solar": "Renovable",
+      "oro": "No renovable"
+     }
+    },
+    "e": "La diferencia importa para planificar.",
+    "n": "analizar"
+   }
+  ]
+ ],
+ "actualizar_preguntas": true
+}
