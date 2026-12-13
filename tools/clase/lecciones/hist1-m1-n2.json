@@ -1,0 +1,277 @@
+{
+ "slug": "hist1-m1-n2",
+ "step_id": "edc2f002-f739-4b91-a06e-16402aa88875",
+ "materia": "Historia I",
+ "titulo": "Revueltas campesinas y ciudades en ascenso",
+ "sub": "Historia I · Misión 1 · Nivel 2",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Bruno cuenta que, al faltar trabajadores,",
+    "los campesinos pidieron mejor paga.",
+    "Muchos señores y reyes quisieron frenar esos pedidos con leyes.",
+    "De ese choque nacieron fuertes protestas."
+   ],
+   "contacto": {
+    "nombre": "Bruno",
+    "emoji": "👦"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "Después de la peste faltaban trabajadores."
+    },
+    {
+     "yo": true,
+     "txt": "¿Entonces pagaron más? 💰"
+    },
+    {
+     "yo": false,
+     "txt": "Los señores quisieron frenarlo."
+    }
+   ],
+   "titulo": "REVUELTAS",
+   "sub": "cuando los de abajo protestan"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Para entender el enojo hay que saber qué era un *siervo*:",
+    "un campesino atado a la tierra, que entregaba parte de su trabajo y de su cosecha."
+   ],
+   "palabra": "Siervo",
+   "texto": "Campesino que no podía abandonar la tierra de su señor y le debía trabajo y pagos",
+   "emoji": "🌾"
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "Dos levantamientos famosos. En Francia, en 1358,",
+    "estalló la Jacquerie, muy violenta y sofocada con dureza.",
+    "En Inglaterra, en 1381, los rebeldes marcharon hasta Londres contra un impuesto.",
+    "Los dos fueron derrotados, pero mostraron un malestar profundo."
+   ],
+   "a": {
+    "cab": "FRANCIA 1358",
+    "texto": "La Jacquerie.",
+    "emoji": "🔥"
+   },
+   "b": {
+    "cab": "INGLATERRA 1381",
+    "texto": "Marcha a Londres.",
+    "emoji": "🚶"
+   },
+   "signo": "≠",
+   "def": {
+    "cab": "CLAVE",
+    "texto": "Protestas contra cargas pesadas"
+   }
+  },
+  {
+   "t": "pasos",
+   "voz": [
+    "Se puede seguir como una cadena. Primero,",
+    "después de la peste faltan trabajadores.",
+    "Segundo, los campesinos exigen mejores condiciones.",
+    "Tercero, los señores intentan frenar los cambios.",
+    "Cuarto, estalla la protesta."
+   ],
+   "titulo": "CÓMO ESTALLA UNA REVUELTA",
+   "items": [
+    "Faltan trabajadores",
+    "Se exigen mejoras",
+    "Los señores frenan",
+    "Estalla la protesta"
+   ]
+  },
+  {
+   "t": "historieta",
+   "voz": [
+    "Mientras tanto las ciudades crecían. En el campo las obligaciones pesaban mucho.",
+    "Algunas personas se iban a una ciudad.",
+    "Allí podían aprender un oficio. En ciertos lugares, quien vivía un año y un día sin ser reclamado quedaba libre."
+   ],
+   "titulo": "LA CIUDAD ATRAE",
+   "vinetas": [
+    {
+     "emojis": [
+      "🌾",
+      "😟"
+     ],
+     "txt": "En el campo pesan las cargas",
+     "quien": "Antes"
+    },
+    {
+     "emojis": [
+      "🚶",
+      "🏰"
+     ],
+     "txt": "Algunos se van a la ciudad",
+     "quien": "Viaje"
+    },
+    {
+     "emojis": [
+      "🔨",
+      "🙂"
+     ],
+     "txt": "Aprenden un oficio",
+     "quien": "Después"
+    }
+   ]
+  },
+  {
+   "t": "causas",
+   "voz": [
+    "¿Qué les dio fuerza a las ciudades?",
+    "El crecimiento del comercio.",
+    "Los gremios que organizaban cada oficio.",
+    "El permiso para gobernarse en parte.",
+    "Y la llegada de habitantes nuevos."
+   ],
+   "causa": {
+    "txt": "Ciudades fuertes",
+    "emoji": "🏙️"
+   },
+   "items": [
+    {
+     "txt": "más comercio",
+     "emoji": "💱"
+    },
+    {
+     "txt": "gremios de oficios",
+     "emoji": "🔨"
+    },
+    {
+     "txt": "gobierno propio",
+     "emoji": "🏛️"
+    },
+    {
+     "txt": "nuevos habitantes",
+     "emoji": "🚶"
+    }
+   ]
+  },
+  {
+   "t": "texto",
+   "voz": [
+    "Miremos una frase.",
+    "El gremio de panaderos fijaba cómo se hacía el pan.",
+    "También decidía quién podía venderlo.",
+    "Así cuidaba a sus miembros y limitaba la competencia."
+   ],
+   "oracion": "El gremio fijaba la calidad y decidía quién podía vender.",
+   "marcas": [
+    {
+     "desde": 0,
+     "hasta": 1,
+     "etiqueta": "quién",
+     "color": "#00897B"
+    },
+    {
+     "desde": 2,
+     "hasta": 4,
+     "etiqueta": "regla",
+     "color": "#E65100"
+    },
+    {
+     "desde": 7,
+     "hasta": 9,
+     "etiqueta": "control",
+     "color": "#1565C0"
+    }
+   ]
+  },
+  {
+   "t": "dilema",
+   "voz": [
+    "Ponete en ese lugar. Sos una campesina y te suben las obligaciones.",
+    "Quedarte asegura una parcela, pero con cargas pesadas.",
+    "Irte a la ciudad da otra oportunidad, con riesgo de no conseguir trabajo."
+   ],
+   "situacion": "Te suben las cargas en el campo",
+   "emoji": "🌾",
+   "a": {
+    "txt": "Quedarte",
+    "consecuencia": "Tierra, pero cargas",
+    "emoji": "🏚️"
+   },
+   "b": {
+    "txt": "Ir a la ciudad",
+    "consecuencia": "Libertad y riesgo",
+    "emoji": "🏰"
+   }
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Imaginar triunfos rápidos, cuando muchas fueron reprimidas.",
+    "Pintar la ciudad como un lugar sin desigualdades.",
+    "Y creer que la servidumbre desapareció en un día."
+   ],
+   "items": [
+    {
+     "mal": "Creer que las revueltas ganaron enseguida",
+     "bien": "Muchas fueron aplastadas"
+    },
+    {
+     "mal": "Pensar que en la ciudad todos eran iguales",
+     "bien": "Había ricos y pobres"
+    },
+    {
+     "mal": "Decir que la servidumbre terminó de golpe",
+     "bien": "Cambió de a poco"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿A quién llamamos siervo?",
+    "Al campesino atado a la tierra."
+   ],
+   "pregunta": "¿Qué era un siervo?",
+   "opciones": [
+    "Un campesino atado a la tierra",
+    "Un comerciante libre",
+    "Un rey"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos. Antes de practicar, fijate que una derrota no significa que nada haya cambiado: con el tiempo muchas obligaciones se aflojaron.",
+    "Faltaban *trabajadores*.",
+    "Hubo revueltas.",
+    "Las ciudades crecieron.",
+    "Y los gremios ordenaban los oficios.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "PEDIDOS",
+     "mejor paga"
+    ],
+    [
+     "REVUELTAS",
+     "1358 y 1381"
+    ],
+    [
+     "CIUDADES",
+     "crecen"
+    ],
+    [
+     "GREMIOS",
+     "ordenan oficios"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

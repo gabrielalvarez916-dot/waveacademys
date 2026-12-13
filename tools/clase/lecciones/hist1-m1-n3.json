@@ -1,0 +1,259 @@
+{
+ "slug": "hist1-m1-n3",
+ "step_id": "a9b65a60-dbd5-4450-860d-c3b0ea79de8e",
+ "materia": "Historia I",
+ "titulo": "Rutas entre Oriente y Occidente",
+ "sub": "Historia I · Misión 1 · Nivel 3",
+ "escenas": [
+  {
+   "t": "noticia",
+   "voz": [
+    "Noticia de mercado: en las ciudades europeas se venden seda y especias traídas de muy lejos.",
+    "¿Cómo llegaban?",
+    "Por una red de caminos terrestres y marítimos."
+   ],
+   "cinta": "COMERCIO",
+   "titular": "Seda y especias en los mercados europeos",
+   "bajada": "Llegan desde miles de kilómetros y valen una fortuna",
+   "emoji": "🌶️",
+   "titulo": "LAS RUTAS",
+   "sub": "cómo se conectaban los mundos"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Esa red se conoce como *Ruta de la seda*.",
+    "No era un solo camino, sino muchos tramos por tierra y por mar."
+   ],
+   "palabra": "Ruta de la seda",
+   "texto": "Red de caminos que unía China con el Mediterráneo y por la que circulaban productos e ideas",
+   "emoji": "🐫"
+  },
+  {
+   "t": "flujo",
+   "voz": [
+    "Los productos pasaban de mano en mano. Salían de talleres o campos de Asia.",
+    "Las caravanas los llevaban por largos tramos.",
+    "Llegaban a puertos del Mediterráneo oriental.",
+    "Y barcos italianos los distribuían por Europa."
+   ],
+   "titulo": "DE MANO EN MANO",
+   "items": [
+    "Productor en Asia",
+    "Caravanas",
+    "Puerto del Mediterráneo",
+    "Mercado europeo"
+   ]
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "El intercambio iba en los dos sentidos.",
+    "La seda viajaba hacia Europa.",
+    "La pimienta también.",
+    "Y desde Europa salían tejidos de lana y metales como la plata."
+   ],
+   "titulo": "QUÉ IBA Y QUÉ VENÍA",
+   "columnas": [
+    "Producto",
+    "Sentido habitual"
+   ],
+   "filas": [
+    [
+     "Seda",
+     "hacia Europa"
+    ],
+    [
+     "Pimienta",
+     "hacia Europa"
+    ],
+    [
+     "Lana y plata",
+     "hacia Oriente"
+    ]
+   ]
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "Algunos protagonistas. Venecia dominaba buena parte del comercio por mar.",
+    "Génova competía con ella.",
+    "El mundo islámico controlaba tramos clave.",
+    "Y en el norte,",
+    "una liga de ciudades llamada Hansa comerciaba por el Báltico."
+   ],
+   "titulo": "QUIÉNES COMERCIABAN",
+   "celdas": [
+    {
+     "cab": "VENECIA",
+     "txt": "mar y especias"
+    },
+    {
+     "cab": "GÉNOVA",
+     "txt": "gran rival"
+    },
+    {
+     "cab": "ISLAM",
+     "txt": "tramos clave"
+    },
+    {
+     "cab": "HANSA",
+     "txt": "mar Báltico"
+    }
+   ]
+  },
+  {
+   "t": "texto",
+   "voz": [
+    "Leamos una frase sobre los viajeros.",
+    "Marco Polo, un veneciano, contó su viaje por Asia.",
+    "Su relato despertó curiosidad.",
+    "Muchos lectores imaginaron riquezas lejanas."
+   ],
+   "oracion": "Marco Polo contó su viaje por Asia y despertó curiosidad.",
+   "marcas": [
+    {
+     "desde": 0,
+     "hasta": 1,
+     "etiqueta": "autor",
+     "color": "#00897B"
+    },
+    {
+     "desde": 3,
+     "hasta": 6,
+     "etiqueta": "tema",
+     "color": "#E65100"
+    },
+    {
+     "desde": 8,
+     "hasta": 9,
+     "etiqueta": "efecto",
+     "color": "#1565C0"
+    }
+   ]
+  },
+  {
+   "t": "orden",
+   "voz": [
+    "Sigamos una bolsa de pimienta. Se cosecha en la India.",
+    "Cruza el océano Índico en barco. Atraviesa tierras de Egipto.",
+    "Y termina en Venecia, donde se vende mucho más cara."
+   ],
+   "titulo": "UN CARGAMENTO DE PIMIENTA",
+   "items": [
+    {
+     "txt": "Cosecha en India",
+     "emoji": "🌿"
+    },
+    {
+     "txt": "Cruza el océano",
+     "emoji": "⛵"
+    },
+    {
+     "txt": "Pasa por Egipto",
+     "emoji": "🏜️"
+    },
+    {
+     "txt": "Llega a Venecia",
+     "emoji": "🏛️"
+    }
+   ],
+   "relato": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "t": "antesdespues",
+   "voz": [
+    "No solo viajaban mercancías. También circulaban saberes: el papel,",
+    "los números que hoy usamos y distintas técnicas llegaron a Europa a través de estos contactos. La peste usó los mismos caminos."
+   ],
+   "titulo": "LO QUE VIAJABA SIN CAJAS",
+   "sub": "ideas y saberes",
+   "antes": {
+    "cab": "ANTES",
+    "txt": "saberes lejanos desconocidos",
+    "emoji": "❓"
+   },
+   "despues": {
+    "cab": "DESPUÉS",
+    "txt": "números, papel y técnicas",
+    "emoji": "📜"
+   }
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Dibujar una única ruta.",
+    "Suponer que la misma persona llevaba la mercancía de punta a punta.",
+    "Y olvidar que junto con los productos viajaban conocimientos."
+   ],
+   "items": [
+    {
+     "mal": "Imaginar un solo camino",
+     "bien": "Era una red"
+    },
+    {
+     "mal": "Creer que un mercader hacía todo el viaje",
+     "bien": "Pasaba de mano en mano"
+    },
+    {
+     "mal": "Pensar que solo se llevaban cosas",
+     "bien": "También ideas"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Qué explica su precio?",
+    "La distancia y los muchos intermediarios."
+   ],
+   "pregunta": "¿Por qué las especias eran caras?",
+   "opciones": [
+    "Venían de lejos y pasaban por muchas manos",
+    "Crecían en todas las huertas",
+    "Las regalaba el rey"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos. Antes de practicar, recordá que comerciar es también conocerse: por las rutas pasaban lenguas, religiones y saberes.",
+    "Fue una *red*.",
+    "Llevaba productos en los dos sentidos.",
+    "Enriqueció a varias ciudades.",
+    "Y movió ideas.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "RED",
+     "tierra y mar"
+    ],
+    [
+     "PRODUCTOS",
+     "seda, pimienta, plata"
+    ],
+    [
+     "CIUDADES",
+     "Venecia y Génova"
+    ],
+    [
+     "IDEAS",
+     "también viajan"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

@@ -1,0 +1,261 @@
+{
+ "slug": "hist1-m2-n1",
+ "step_id": "b38c234f-10d8-4e9c-8962-2c0c975e3510",
+ "materia": "Historia I",
+ "titulo": "Humanismo: una nueva mirada",
+ "sub": "Historia I · Misión 2 · Nivel 1",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Sara pregunta si humanismo quiere decir ser solidario.",
+    "Su amigo sospecha que en historia significa otra cosa.",
+    "Ella quiere saber qué estudiaban.",
+    "Era un movimiento que puso el foco en las capacidades humanas y en los textos antiguos."
+   ],
+   "contacto": {
+    "nombre": "Sara",
+    "emoji": "👩"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "¿El humanismo es ser solidario?"
+    },
+    {
+     "yo": true,
+     "txt": "En historia es otra cosa 🤔"
+    },
+    {
+     "yo": false,
+     "txt": "¿Qué estudiaban?"
+    }
+   ],
+   "titulo": "HUMANISMO",
+   "sub": "volver a leer a los antiguos"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "El *humanismo* nació en ciudades italianas.",
+    "Sus autores buscaban, copiaban y comparaban textos griegos y latinos, y confiaban en la educación."
+   ],
+   "palabra": "Humanismo",
+   "texto": "Movimiento intelectual que desde Italia revalorizó al ser humano y el estudio de griegos y romanos",
+   "emoji": "📚"
+  },
+  {
+   "t": "venn",
+   "voz": [
+    "Comparemos sin caricaturas.",
+    "En gran parte del pensamiento medieval la autoridad y la religión ordenaban el saber.",
+    "Los humanistas sumaron el interés por lo humano y por revisar las fuentes.",
+    "Ambos valoraban leer y enseñar, y muchos humanistas eran creyentes."
+   ],
+   "a": "Pensar medieval",
+   "b": "Humanismo",
+   "itemsA": [
+    "la autoridad pesa mucho",
+    "Dios en el centro"
+   ],
+   "itemsB": [
+    "revisar las fuentes",
+    "interés por lo humano"
+   ],
+   "ambos": [
+    "leer y enseñar"
+   ]
+  },
+  {
+   "t": "bloques",
+   "voz": [
+    "Proponían una formación llamada estudios humanos.",
+    "La gramática, para leer y escribir con precisión.",
+    "La retórica, para expresarse y convencer.",
+    "Y la historia, la poesía y la moral, para vivir mejor."
+   ],
+   "titulo": "LO QUE ESTUDIABAN",
+   "items": [
+    {
+     "cab": "GRAMÁTICA",
+     "txt": "escribir bien"
+    },
+    {
+     "cab": "RETÓRICA",
+     "txt": "convencer"
+    },
+    {
+     "cab": "HISTORIA",
+     "txt": "aprender del pasado"
+    }
+   ]
+  },
+  {
+   "t": "unir",
+   "voz": [
+    "Algunos nombres.",
+    "Petrarca buscó manuscritos antiguos y es considerado un iniciador.",
+    "Erasmo criticó abusos y pidió volver a las fuentes.",
+    "Tomás Moro imaginó una sociedad distinta en Utopía.",
+    "Pico della Mirandola defendió la dignidad humana."
+   ],
+   "titulo": "QUIÉN ES QUIÉN",
+   "pares": [
+    [
+     "Petrarca",
+     "busca manuscritos"
+    ],
+    [
+     "Erasmo",
+     "critica abusos"
+    ],
+    [
+     "Moro",
+     "escribe Utopía"
+    ],
+    [
+     "Pico",
+     "dignidad humana"
+    ]
+   ]
+  },
+  {
+   "t": "transforma",
+   "voz": [
+    "Veamos el método con un ejemplo.",
+    "Primero se junta más de una copia del mismo texto.",
+    "Después se comparan las diferencias. Y por último se propone la versión más fiel."
+   ],
+   "titulo": "COMO TRABAJABAN",
+   "pasos": [
+    {
+     "txt": "Juntar copias"
+    },
+    {
+     "txt": "Comparar",
+     "nota": "hallar errores"
+    },
+    {
+     "txt": "Corregir",
+     "nota": "versión fiel"
+    }
+   ]
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "Un caso célebre.",
+    "Durante siglos se citó un documento según el cual el emperador Constantino había entregado poder al papa.",
+    "En 1440 Lorenzo Valla estudió su latín y demostró que era falso,",
+    "escrito mucho después."
+   ],
+   "a": {
+    "cab": "SE CREÍA",
+    "texto": "Documento antiguo.",
+    "emoji": "📜"
+   },
+   "b": {
+    "cab": "SE PROBÓ",
+    "texto": "Falsificación.",
+    "emoji": "🔍"
+   },
+   "signo": "≠",
+   "def": {
+    "cab": "CLAVE",
+    "texto": "El idioma delata la época"
+   }
+  },
+  {
+   "t": "corrige",
+   "voz": [
+    "Cuidado con dos frases comunes. Los humanistas no rechazaban toda religión.",
+    "Y la Edad Media no fue una época sin saber:",
+    "allí se copiaron muchos de los textos que ellos leyeron."
+   ],
+   "titulo": "PRECISEMOS",
+   "cambios": [
+    {
+     "antes": "Negaban a Dios",
+     "despues": "Muchos eran creyentes",
+     "motivo": "No eran ateos"
+    },
+    {
+     "antes": "Antes no se leía",
+     "despues": "Se copiaban libros",
+     "motivo": "En monasterios"
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Mezclar el sentido actual con el histórico.",
+    "Imaginar escuelas para todas las personas, cuando estudiaban pocas.",
+    "Y buscar una fecha exacta de comienzo."
+   ],
+   "items": [
+    {
+     "mal": "Confundir humanismo con solidaridad",
+     "bien": "Es un movimiento intelectual"
+    },
+    {
+     "mal": "Creer que todos podían estudiar",
+     "bien": "Era para pocos"
+    },
+    {
+     "mal": "Pensar que empezó en un solo día",
+     "bien": "Fue un proceso"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Qué hacían con esos textos?",
+    "Estudiarlos con cuidado."
+   ],
+   "pregunta": "¿Qué buscaban los humanistas en los textos antiguos?",
+   "opciones": [
+    "Aprender y leerlos con cuidado",
+    "Quemarlos",
+    "Venderlos como leña"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos. Antes de practicar, fijate que revisar de dónde sale un texto sigue siendo útil cuando hoy circula un mensaje dudoso.",
+    "El *humanismo* miró lo humano.",
+    "Volvió a las fuentes.",
+    "Comparó copias.",
+    "Y confió en la educación.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "ITALIA",
+     "donde surge"
+    ],
+    [
+     "FUENTES",
+     "griegos y romanos"
+    ],
+    [
+     "MÉTODO",
+     "comparar textos"
+    ],
+    [
+     "VALLA",
+     "prueba una falsedad"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

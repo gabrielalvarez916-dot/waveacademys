@@ -1,0 +1,253 @@
+{
+ "slug": "hist1-m1-n4",
+ "step_id": "51365e11-a570-41b6-ac63-e0b106c64843",
+ "materia": "Historia I",
+ "titulo": "Mercaderes, banqueros y una sociedad que cambia",
+ "sub": "Historia I · Misión 1 · Nivel 4",
+ "escenas": [
+  {
+   "t": "reto",
+   "voz": [
+    "Un reto. Un mercader tiene que pagar lejos y los caminos están llenos de ladrones.",
+    "¿Cómo evita llevar una bolsa de monedas?",
+    "Con un documento que ordena a otra persona que pague allá."
+   ],
+   "texto": "Un mercader tiene que pagar en otra ciudad y los caminos son peligrosos. ¿Cómo lo hace sin llevar monedas?",
+   "segundos": 8,
+   "respuesta": "Con un papel que ordena pagar",
+   "emoji": "📜",
+   "titulo": "NUEVOS NEGOCIOS",
+   "sub": "dinero que viaja en papel"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "En las ciudades tomó fuerza la *burguesía*.",
+    "Su riqueza venía del comercio, del crédito y de los talleres, no de las tierras."
+   ],
+   "palabra": "Burguesía",
+   "texto": "Grupo de habitantes de las ciudades dedicado al comercio, a la banca y a los oficios",
+   "emoji": "🏘️"
+  },
+  {
+   "t": "linea",
+   "voz": [
+    "Aparecieron herramientas nuevas. En 1202 un libro difundió los números que hoy usamos.",
+    "En 1252 Florencia acuñó el florín de oro.",
+    "En 1397 nació el banco de los Médici.",
+    "En 1494 se publicó la explicación de la contabilidad por partida doble."
+   ],
+   "titulo": "NUEVAS HERRAMIENTAS",
+   "eventos": [
+    {
+     "fecha": "1202",
+     "txt": "Números indoarábigos",
+     "emoji": "🔢"
+    },
+    {
+     "fecha": "1252",
+     "txt": "Florín de oro",
+     "emoji": "🪙"
+    },
+    {
+     "fecha": "1397",
+     "txt": "Banco Médici",
+     "emoji": "🏦"
+    },
+    {
+     "fecha": "1494",
+     "txt": "Partida doble",
+     "emoji": "📒"
+    }
+   ]
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "Comparemos dos fuentes de poder.",
+    "El señor feudal basaba su poder en la tierra y en las armas.",
+    "El mercader, en el dinero, los barcos y las redes de confianza.",
+    "Muchas veces se necesitaban entre sí."
+   ],
+   "a": {
+    "cab": "SEÑOR FEUDAL",
+    "texto": "Tierra y armas.",
+    "emoji": "🏰"
+   },
+   "b": {
+    "cab": "MERCADER",
+    "texto": "Dinero y barcos.",
+    "emoji": "⛵"
+   },
+   "signo": "≠",
+   "def": {
+    "cab": "CLAVE",
+    "texto": "El dinero gana peso"
+   }
+  },
+  {
+   "t": "orden",
+   "voz": [
+    "Así funcionaba la letra de cambio. El mercader deja dinero a un banquero de Florencia.",
+    "Recibe un documento. Viaja sin cargar monedas.",
+    "Y cobra en otra ciudad, en la moneda de ese lugar."
+   ],
+   "titulo": "LA LETRA DE CAMBIO",
+   "items": [
+    {
+     "txt": "Deja el dinero",
+     "emoji": "🪙"
+    },
+    {
+     "txt": "Recibe un documento",
+     "emoji": "📜"
+    },
+    {
+     "txt": "Viaja sin monedas",
+     "emoji": "🚶"
+    },
+    {
+     "txt": "Cobra en otra ciudad",
+     "emoji": "💰"
+    }
+   ],
+   "relato": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "t": "antesdespues",
+   "voz": [
+    "El cambio fue lento. La tierra siguió siendo muy importante,",
+    "pero el dinero permitió comprar cargos, prestar a reyes y financiar obras y artistas."
+   ],
+   "titulo": "DE LA TIERRA AL DINERO",
+   "sub": "un cambio lento",
+   "antes": {
+    "cab": "ANTES",
+    "txt": "la riqueza es sobre todo tierra",
+    "emoji": "🌾"
+   },
+   "despues": {
+    "cab": "DESPUÉS",
+    "txt": "el dinero abre puertas",
+    "emoji": "🪙"
+   }
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "Cuatro figuras de la ciudad. El mercader compra y vende.",
+    "El banquero presta y cambia monedas.",
+    "El artesano fabrica en su taller.",
+    "Y el jornalero trabaja por una paga,",
+    "con muy poca seguridad."
+   ],
+   "titulo": "QUIÉN ES QUIÉN",
+   "celdas": [
+    {
+     "cab": "MERCADER",
+     "txt": "compra y vende"
+    },
+    {
+     "cab": "BANQUERO",
+     "txt": "presta y cambia"
+    },
+    {
+     "cab": "ARTESANO",
+     "txt": "fabrica"
+    },
+    {
+     "cab": "JORNALERO",
+     "txt": "cobra por día"
+    }
+   ]
+  },
+  {
+   "t": "vof",
+   "voz": [
+    "Verdadero o falso:",
+    "todos los habitantes de las ciudades eran ricos. Pensalo.",
+    "Falso: junto a mercaderes y banqueros había muchísimos trabajadores pobres."
+   ],
+   "afirmacion": "Todos los habitantes de las ciudades eran ricos.",
+   "emoji": "🏘️",
+   "verdadero": false,
+   "explicacion": "Había grandes desigualdades dentro de cada ciudad."
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Imaginar un final repentino del mundo feudal.",
+    "Pensar en aquellos bancos como los actuales.",
+    "Y confundir a la burguesía con la nobleza."
+   ],
+   "items": [
+    {
+     "mal": "Creer que el feudalismo terminó de golpe",
+     "bien": "Convivió con lo nuevo"
+    },
+    {
+     "mal": "Pensar que el banco era como hoy",
+     "bien": "Era más chico y familiar"
+    },
+    {
+     "mal": "Decir que burgués significa rey",
+     "bien": "Es habitante urbano"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Qué permitía ese documento?",
+    "Pagar en otra ciudad sin transportar monedas."
+   ],
+   "pregunta": "¿Para qué servía una letra de cambio?",
+   "opciones": [
+    "Para pagar lejos sin llevar monedas",
+    "Para fabricar telas",
+    "Para declarar una guerra"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos. Antes de practicar, pensá que las novedades no borran lo viejo de un día para otro: conviven durante mucho tiempo.",
+    "La *burguesía* creció.",
+    "Nacieron bancos y documentos de pago.",
+    "El dinero ganó peso.",
+    "Y las ciudades tenían fuertes diferencias.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "BURGUESÍA",
+     "comercio y banca"
+    ],
+    [
+     "LETRA",
+     "paga a distancia"
+    ],
+    [
+     "PODER",
+     "tierra y dinero"
+    ],
+    [
+     "CIUDAD",
+     "desigual"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}
