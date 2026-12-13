@@ -1,0 +1,245 @@
+{
+ "slug": "cni2-m9-n4",
+ "step_id": "5808871c-70d4-4897-a520-38230341804e",
+ "materia": "Ciencias Naturales Integradas II",
+ "titulo": "El camino humano",
+ "sub": "Ciencias Naturales Integradas II · Misión 9 · Nivel 4",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Mateo pregunta si venimos del chimpancé.",
+    "Es una duda muy común.",
+    "Le responden que no: somos como primos.",
+    "Compartimos un antepasado que vivió hace unos seis o siete millones de años."
+   ],
+   "contacto": {
+    "nombre": "Mateo",
+    "emoji": "👦"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "¿Venimos del chimpancé?"
+    },
+    {
+     "yo": true,
+     "txt": "No. Somos como primos 🐒"
+    },
+    {
+     "yo": false,
+     "txt": "¿Y el abuelo común?"
+    }
+   ],
+   "titulo": "EVOLUCIÓN HUMANA",
+   "sub": "una historia con ramas"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Nuestra rama tiene nombre.",
+    "Cada *homínino* pertenece al grupo humano y sus parientes extintos más próximos."
+   ],
+   "palabra": "Homínino",
+   "texto": "Integrante del grupo que incluye a nuestra especie y a sus parientes extintos más cercanos",
+   "emoji": "🦴"
+  },
+  {
+   "t": "unir",
+   "voz": [
+    "Algunas paradas conocidas.",
+    "Lucy es un fósil que ya caminaba erguida.",
+    "Homo habilis se asocia a herramientas de piedra.",
+    "Homo erectus salió de África.",
+    "Y Homo sapiens es nuestra especie."
+   ],
+   "titulo": "QUIÉN ES QUIÉN",
+   "pares": [
+    [
+     "Lucy",
+     "caminaba erguida"
+    ],
+    [
+     "Homo habilis",
+     "herramientas"
+    ],
+    [
+     "Homo erectus",
+     "salió de África"
+    ],
+    [
+     "Homo sapiens",
+     "nuestra especie"
+    ]
+   ]
+  },
+  {
+   "t": "causas",
+   "voz": [
+    "Caminar en dos patas trajo cambios.",
+    "Dejó las manos libres.",
+    "Permitió ver más lejos entre los pastos.",
+    "Ayudó a cargar alimentos.",
+    "Y a recorrer grandes distancias."
+   ],
+   "causa": {
+    "txt": "Caminar erguido",
+    "emoji": "🚶"
+   },
+   "items": [
+    {
+     "txt": "manos libres",
+     "emoji": "✋"
+    },
+    {
+     "txt": "ver más lejos",
+     "emoji": "👀"
+    },
+    {
+     "txt": "cargar cosas",
+     "emoji": "🎒"
+    },
+    {
+     "txt": "recorrer distancias",
+     "emoji": "🗺️"
+    }
+   ]
+  },
+  {
+   "t": "medidor",
+   "voz": [
+    "El cerebro también cambió. El de Lucy rondaba los cuatrocientos centímetros cúbicos.",
+    "El de Homo erectus, cerca de novecientos.",
+    "El nuestro, alrededor de mil trescientos cincuenta. Caminar fue antes que tener un cerebro grande, y eso lo sabemos comparando cráneos y huesos de la cadera."
+   ],
+   "titulo": "CEREBRO: VOLUMEN APROXIMADO",
+   "tipo": "termometro",
+   "min": 0,
+   "max": 1500,
+   "valor": 1350,
+   "unidad": " cm³",
+   "nota": "Nuestra especie, en promedio"
+  },
+  {
+   "t": "antesdespues",
+   "voz": [
+    "Los neandertales vivieron en Europa y Asia y convivieron con los primeros sapiens.",
+    "Hoy muchas personas conservan una pequeña parte de su ADN."
+   ],
+   "titulo": "NEANDERTALES Y NOSOTROS",
+   "sub": "convivimos",
+   "antes": {
+    "cab": "NEANDERTALES",
+    "txt": "vivían en Europa y Asia",
+    "emoji": "🧔"
+   },
+   "despues": {
+    "cab": "HOY",
+    "txt": "parte de su ADN sigue en muchas personas",
+    "emoji": "🧬"
+   }
+  },
+  {
+   "t": "corrige",
+   "voz": [
+    "Ordenemos las ideas. La imagen de una fila de monos que se van parando confunde.",
+    "Fue un árbol con muchas ramas,",
+    "y varias especies humanas vivieron al mismo tiempo."
+   ],
+   "titulo": "NO ES UNA ESCALERA",
+   "cambios": [
+    {
+     "antes": "Una fila en orden",
+     "despues": "Un árbol con ramas",
+     "motivo": "Hubo especies a la vez"
+    },
+    {
+     "antes": "Venimos del chimpancé",
+     "despues": "Antepasado común",
+     "motivo": "Somos primos"
+    }
+   ]
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Los humanos además heredamos *cultura*: idiomas,",
+    "herramientas y arte que se aprenden de otras personas."
+   ],
+   "palabra": "Cultura",
+   "texto": "Conjunto de conocimientos y costumbres que se aprenden y se transmiten sin pasar por los genes",
+   "emoji": "🎨"
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Dividir a las personas en razas biológicas: somos una sola especie muy parecida entre sí.",
+    "Creer que ya no evolucionamos.",
+    "Y sacar conclusiones de un único hueso."
+   ],
+   "items": [
+    {
+     "mal": "Decir que hay razas humanas biológicas",
+     "bien": "Somos una sola especie"
+    },
+    {
+     "mal": "Pensar que la evolución terminó",
+     "bien": "Las poblaciones siguen cambiando"
+    },
+    {
+     "mal": "Creer que un fósil cuenta todo",
+     "bien": "Se suman muchas pruebas"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Qué llegó antes?",
+    "Caminar erguido."
+   ],
+   "pregunta": "¿Qué rasgo apareció primero en nuestra rama?",
+   "opciones": [
+    "Caminar erguido",
+    "El cerebro grande",
+    "La escritura"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos. Antes de practicar, pensá que cada hallazgo nuevo puede acomodar una rama del árbol.",
+    "Compartimos un *antepasado*.",
+    "Caminar erguido fue temprano.",
+    "Hubo muchas ramas.",
+    "Y la cultura se aprende.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "ANTEPASADO",
+     "común con chimpancés"
+    ],
+    [
+     "BIPEDISMO",
+     "primero"
+    ],
+    [
+     "ÁRBOL",
+     "con muchas ramas"
+    ],
+    [
+     "CULTURA",
+     "se aprende"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

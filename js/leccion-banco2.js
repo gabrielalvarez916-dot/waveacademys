@@ -1579,7 +1579,7 @@
     escena(el, selItems(items), function (o) { var it = items[+(o.i || 0)] || items[0], cls = orden.length ? orden : [], re = /\{\{([^|}]+)\|([^}]+)\}\}/g, m;
       if (!cls.length) while ((m = re.exec(it.texto))) if (cls.indexOf(m[2]) < 0) cls.push(m[2]);
       var vis = function (h) { return caja(it.texto.replace(/\{\{([^|}]+)\|([^}]+)\}\}/g, function (_, w, c) { var j = cls.indexOf(c); return j < h ? '<span style="color:' + CL[j % CL.length] + ';font-weight:700;border-bottom:3px solid ' + CL[j % CL.length] + '">' + w + '</span>' : w; })) + '<p class="lb-ayuda">' + cls.slice(0, h).map(function (c, j) { return '<b style="color:' + CL[j % CL.length] + '">■ ' + c + '</b>'; }).join(' · ') + '</p>'; };
-      var P = [{ vis: vis(0), txt: 'Leemos la oración.' }]; cls.forEach(function (c, j) { P.push({ vis: vis(j + 1), txt: (it.expl && it.expl[c]) || ('Marcamos los <b>' + c + '</b>.') }); }); return P; });
+      var P = [{ vis: vis(0), txt: 'Leemos la oración.' }]; cls.forEach(function (c, j) { P.push({ vis: vis(j + 1), txt: (it.expl && it.expl[c]) || ('Marcamos: <b>' + c + '</b>.') }); }); return P; });
   } };
   M.formacion = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var items = p.items || [];
     escena(el, selItems(items.map(function (x) { return { nombre: x.palabra }; }), 'Palabra'), function (o) { var it = items[+(o.i || 0)] || items[0], P = [], acc = [];

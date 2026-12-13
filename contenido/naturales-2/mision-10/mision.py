@@ -1,0 +1,1 @@
+"""Ciencias Naturales Integradas II · Misión 10 · Estructura atómica y enlaces. Contenido escrito en tools/interactiva/rehacer/naturales2_9_10.py; este archivo solo identifica la misión para el control de clases."""

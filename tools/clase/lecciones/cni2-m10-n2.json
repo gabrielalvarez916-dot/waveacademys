@@ -1,0 +1,234 @@
+{
+ "slug": "cni2-m10-n2",
+ "step_id": "3c659701-b47b-43f4-9490-e4809121f98e",
+ "materia": "Ciencias Naturales Integradas II",
+ "titulo": "Enlace iónico: dar y recibir",
+ "sub": "Ciencias Naturales Integradas II · Misión 10 · Nivel 2",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Cami dice que la sal de mesa tiene sodio y cloro.",
+    "Le preguntan si el cloro no es tóxico.",
+    "Como gas sí, pero unido al sodio forma una sustancia distinta.",
+    "Veamos cómo se unen."
+   ],
+   "contacto": {
+    "nombre": "Cami",
+    "emoji": "👩"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "La sal tiene sodio y cloro."
+    },
+    {
+     "yo": true,
+     "txt": "¿Y el cloro no era tóxico? 😳"
+    },
+    {
+     "yo": false,
+     "txt": "Unidos son otra cosa."
+    }
+   ],
+   "titulo": "ENLACE IÓNICO",
+   "sub": "átomos que se atraen"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Si un átomo pierde o gana electrones queda cargado.",
+    "Ese átomo con carga se llama *ion*."
+   ],
+   "palabra": "Ion",
+   "texto": "Átomo que quedó con carga eléctrica porque perdió o ganó uno o más electrones",
+   "emoji": "➕"
+  },
+  {
+   "t": "pasos",
+   "voz": [
+    "Con el sodio y el cloro pasa esto.",
+    "El sodio tiene un electrón externo.",
+    "Se lo cede al cloro.",
+    "El sodio queda positivo y el cloro negativo.",
+    "Y las cargas opuestas se atraen."
+   ],
+   "titulo": "CÓMO SE FORMA",
+   "items": [
+    "Sodio: 1 externo",
+    "Lo cede al cloro",
+    "Quedan Na+ y Cl-",
+    "Se atraen"
+   ]
+  },
+  {
+   "t": "venn",
+   "voz": [
+    "Los dos iones tienen nombre propio.",
+    "El catión es positivo porque perdió electrones.",
+    "El anión es negativo porque los ganó.",
+    "Y los dos son átomos con carga, o sea iones."
+   ],
+   "a": "Catión",
+   "b": "Anión",
+   "itemsA": [
+    "carga positiva",
+    "perdió electrones"
+   ],
+   "itemsB": [
+    "carga negativa",
+    "ganó electrones"
+   ],
+   "ambos": [
+    "son iones"
+   ]
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "¿Por qué lo hacen?",
+    "La *regla del octeto* dice que muchos átomos quedan más estables con ocho electrones externos."
+   ],
+   "palabra": "Regla del octeto",
+   "texto": "Tendencia de muchos átomos a quedar con ocho electrones en su última capa al unirse",
+   "emoji": "8️⃣"
+  },
+  {
+   "t": "orden",
+   "voz": [
+    "No se forma una pareja aislada. Primero pasa un electrón de un átomo al otro.",
+    "Aparecen iones positivos y negativos. Cada uno atrae a varios del signo opuesto.",
+    "Así se arma una red ordenada: el cristal de sal."
+   ],
+   "titulo": "DE ÁTOMOS A CRISTAL",
+   "items": [
+    {
+     "txt": "Pasa un electrón",
+     "emoji": "📤"
+    },
+    {
+     "txt": "Se forman iones",
+     "emoji": "➕"
+    },
+    {
+     "txt": "Se atraen",
+     "emoji": "🔗"
+    },
+    {
+     "txt": "Red ordenada",
+     "emoji": "🧂"
+    }
+   ],
+   "relato": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "t": "balanza",
+   "voz": [
+    "El cristal en conjunto no tiene carga.",
+    "Lo positivo y lo negativo se compensan.",
+    "Por eso la sal no da electricidad al tocarla."
+   ],
+   "izq": {
+    "cab": "CARGAS +",
+    "items": [
+     "Na+"
+    ]
+   },
+   "der": {
+    "cab": "CARGAS -",
+    "items": [
+     "Cl-"
+    ]
+   },
+   "gana": "igual"
+  },
+  {
+   "t": "vof",
+   "voz": [
+    "Verdadero o falso: el calcio, que es un metal, tiende a ganar electrones. Pensalo un momento.",
+    "Falso: los metales suelen ceder y quedar positivos,",
+    "mientras que los no metales, como el oxígeno, reciben."
+   ],
+   "afirmacion": "El calcio, que es un metal, tiende a ganar electrones.",
+   "emoji": "🦴",
+   "verdadero": false,
+   "explicacion": "Los metales suelen ceder electrones y quedar positivos."
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Creer que el ion positivo ganó algo.",
+    "Dibujar la sal como moléculas separadas.",
+    "Y confundir transferir con compartir."
+   ],
+   "items": [
+    {
+     "mal": "Decir que el catión ganó electrones",
+     "bien": "Los perdió"
+    },
+    {
+     "mal": "Imaginar moléculas sueltas de sal",
+     "bien": "Es una red"
+    },
+    {
+     "mal": "Pensar que se comparten electrones",
+     "bien": "En el iónico se transfieren"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "Si pierde uno, ¿qué carga tiene?",
+    "Positiva."
+   ],
+   "pregunta": "¿Cómo queda un átomo que pierde un electrón?",
+   "opciones": [
+    "Positivo",
+    "Negativo",
+    "Neutro"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos. Antes de practicar, pensá que el enlace iónico nace de una atracción entre cargas opuestas.",
+    "El metal *cede* electrones.",
+    "El no metal los recibe.",
+    "Se forman iones.",
+    "Y se ordenan en un cristal.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "METAL",
+     "cede"
+    ],
+    [
+     "NO METAL",
+     "recibe"
+    ],
+    [
+     "IONES",
+     "se atraen"
+    ],
+    [
+     "CRISTAL",
+     "red ordenada"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

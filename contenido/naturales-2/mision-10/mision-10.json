@@ -1,0 +1,1702 @@
+{
+ "subject_id": "82e444b5-d2a1-481b-b874-f437d7c9449e",
+ "tema": 10,
+ "practica": "Actividades generales",
+ "examen_titulo": "Nivel jefe: átomos y enlaces",
+ "niveles": {
+  "1": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Llenar las capas",
+      "ejemplo": {
+       "motor": "atomo",
+       "p": {
+        "z": 15
+       }
+      },
+      "ejercicio": {
+       "motor": "atomo_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Número atómico",
+        "texto": "Es la cantidad de protones del núcleo y define de qué elemento se trata cada átomo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En un átomo neutro hay tantos electrones como protones. Para ubicarlos se llenan primero las capas cercanas al núcleo y después las externas. La primera recibe dos y la segunda hasta ocho. Los neutrones se calculan restando el número atómico al número másico."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Z son los protones.",
+         "Neutro: igual de electrones.",
+         "De adentro hacia afuera."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Leer la tabla periódica",
+      "ejemplo": {
+       "motor": "tabla_periodica",
+       "p": {
+        "z": 19
+       }
+      },
+      "ejercicio": {
+       "motor": "tabla_periodica_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Grupo",
+        "texto": "Es cada columna de la tabla periódica y reúne elementos con comportamientos químicos muy parecidos."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La tabla está ordenada por número atómico. Las filas, llamadas períodos, indican cuántas capas están ocupadas. Las columnas reúnen elementos con la misma cantidad de electrones externos en los primeros veinte, salvo el helio. Por eso quienes comparten columna suelen reaccionar de forma parecida."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Filas: capas.",
+         "Columnas: electrones externos.",
+         "Se parecen entre sí."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Estables e inestables",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Cuatro átomos comparados",
+          "cols": [
+           "Elemento",
+           "Electrones por capa",
+           "Qué tiende a hacer"
+          ],
+          "filas": [
+           [
+            "Litio",
+            "2 y 1",
+            "ceder uno"
+           ],
+           [
+            "Flúor",
+            "2 y 7",
+            "ganar uno"
+           ],
+           [
+            "Neón",
+            "2 y 8",
+            "casi no reacciona"
+           ],
+           [
+            "Aluminio",
+            "2, 8 y 3",
+            "ceder tres"
+           ]
+          ],
+          "cierre": "La última capa explica cómo se comporta cada uno."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_banco_x",
+       "p": {
+        "consigna": "Completá sobre las capas.",
+        "items": [
+         {
+          "texto": "Los electrones de la última capa se llaman de [[valencia]] y el [[neón]] la tiene completa."
+         },
+         {
+          "texto": "En la primera capa entran [[dos]] y en la segunda hasta [[ocho]]."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Gas noble",
+        "texto": "Es un elemento de la última columna que casi no reacciona porque su capa externa está completa."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Los gases nobles casi no forman uniones porque ya tienen su última capa llena. Los demás átomos suelen ganar, perder o compartir electrones hasta quedar parecidos a ellos. Mirando cuántos hay afuera se puede anticipar qué hará cada elemento cuando se encuentre con otro."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Última capa llena: estable.",
+         "Pocos afuera: ceden.",
+         "Casi llena: ganan."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Protón",
+      "definicion": "Es la partícula con carga positiva que se encuentra en el núcleo del átomo.",
+      "ejemplo": "15 en el fósforo"
+     },
+     {
+      "concepto": "Neutrón",
+      "definicion": "Es la partícula sin carga que acompaña a los protones en el núcleo.",
+      "ejemplo": "16 en el fósforo"
+     },
+     {
+      "concepto": "Período",
+      "definicion": "Es cada fila de la tabla y señala cuántas capas de electrones hay ocupadas.",
+      "ejemplo": "el potasio, cuatro"
+     },
+     {
+      "concepto": "Número másico",
+      "definicion": "Es la suma de protones y neutrones que hay en el núcleo de un átomo.",
+      "ejemplo": "A = Z + n"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Qué partículas forman un átomo y dónde está cada una?",
+    "Dibujá las capas de un átomo de azufre, que tiene dieciséis electrones, y señalá los de valencia.",
+    "Un átomo tiene 11 protones, 12 neutrones y 11 electrones. Explicá cuál es su número másico y si tiene carga.",
+    "El litio y el potasio tienen un solo electrón en su última capa. Explicá qué relación hay entre ese dato y que reaccionen de forma parecida."
+   ],
+   "carpeta_nivel": [
+    "recordar",
+    "aplicar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "caso",
+    "caso"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Protones y neutrones en el núcleo y electrones alrededor.",
+     "Tres capas con 2, 8 y 6 electrones; los 6 externos son de valencia.",
+     "Número másico 23, porque suma protones y neutrones; es neutro porque iguala protones y electrones.",
+     "Los dos tienen un solo electrón externo y tienden a cederlo, por eso se comportan parecido."
+    ]
+   }
+  },
+  "2": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Ceder y recibir",
+      "ejemplo": {
+       "motor": "clases",
+       "p": {
+        "items": [
+         {
+          "nombre": "Magnesio y oxígeno",
+          "texto": "El magnesio {{cede dos electrones|acciones}}, el oxígeno {{los recibe|acciones}} y se forma {{óxido de magnesio|resultados}}."
+         },
+         {
+          "nombre": "Potasio y flúor",
+          "texto": "El potasio {{cede uno|acciones}}, el flúor {{lo gana|acciones}} y queda {{fluoruro de potasio|resultados}}."
+         },
+         {
+          "nombre": "Calcio y cloro",
+          "texto": "El calcio {{entrega dos|acciones}}, cada cloro {{toma uno|acciones}} y resulta {{cloruro de calcio|resultados}}."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada átomo con el ion que forma.",
+        "items": [
+         {
+          "pares": [
+           [
+            "Litio",
+            "Li⁺"
+           ],
+           [
+            "Magnesio",
+            "Mg²⁺"
+           ],
+           [
+            "Flúor",
+            "F⁻"
+           ],
+           [
+            "Oxígeno",
+            "O²⁻"
+           ]
+          ]
+         },
+         {
+          "pares": [
+           [
+            "Potasio",
+            "K⁺"
+           ],
+           [
+            "Calcio",
+            "Ca²⁺"
+           ],
+           [
+            "Aluminio",
+            "Al³⁺"
+           ],
+           [
+            "Azufre",
+            "S²⁻"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Enlace iónico",
+        "texto": "Es la unión que resulta de la atracción entre iones de carga opuesta después de transferir electrones."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Cuando un metal se encuentra con un no metal, el primero suele entregar electrones y el segundo recibirlos. La cantidad que se entrega tiene que coincidir con la que se recibe. Por eso un átomo de calcio, que da dos, necesita dos de cloro para quedar equilibrado."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Metal entrega.",
+         "No metal recibe.",
+         "Las cargas se compensan."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "El átomo que quedó cargado",
+      "ejemplo": {
+       "motor": "atomo",
+       "p": {
+        "z": 12,
+        "q": 2
+       }
+      },
+      "ejercicio": {
+       "motor": "atomo_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Catión",
+        "texto": "Es el ion con carga positiva que se forma cuando un átomo pierde uno o más electrones."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Al perder electrones el núcleo no cambia: sigue teniendo los mismos protones, así que el elemento es el mismo. Lo que cambia es el balance de cargas. El magnesio, con doce protones y diez electrones, queda con dos cargas positivas y una última capa completa."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "El núcleo no cambia.",
+         "Cambian los electrones.",
+         "Queda la carga."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Armar la fórmula",
+      "ejemplo": {
+       "motor": "marcar",
+       "p": {
+        "rotulo": "Texto",
+        "items": [
+         {
+          "nombre": "Cloruro de calcio",
+          "texto": "{{El calcio tiene carga dos positiva|Primer dato.}}, {{cada cloruro tiene una negativa|Segundo dato.}}, así que {{la fórmula es CaCl₂|Se compensan.}}.",
+          "cierre": "Las cargas tienen que sumar cero."
+         },
+         {
+          "nombre": "Óxido de litio",
+          "texto": "{{El litio tiene una carga positiva|Primer dato.}}, {{el óxido tiene dos negativas|Segundo dato.}}, así que {{la fórmula es Li₂O|Se compensan.}}.",
+          "cierre": "Hacen falta dos de litio."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí la fórmula que queda sin carga.",
+        "items": [
+         {
+          "cons": "Se unen K⁺ y Br⁻.",
+          "ops": [
+           "KBr",
+           "K₂Br",
+           "KBr₂"
+          ],
+          "ayuda": "Una carga con una carga."
+         },
+         {
+          "cons": "Se unen Mg²⁺ y F⁻.",
+          "ops": [
+           "MgF₂",
+           "MgF",
+           "Mg₂F"
+          ],
+          "ayuda": "Hacen falta dos fluoruros."
+         },
+         {
+          "cons": "Se unen Al³⁺ y Cl⁻.",
+          "ops": [
+           "AlCl₃",
+           "AlCl",
+           "Al₃Cl"
+          ],
+          "ayuda": "Tres cloruros compensan."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Fórmula iónica",
+        "texto": "Es la escritura que indica en qué proporción se combinan los iones para que la carga total sea cero."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En un compuesto iónico los números pequeños no describen una molécula aislada sino la proporción dentro del cristal. Para encontrarlos se cuentan las cargas de cada ion y se buscan cantidades que se anulen. Se escribe primero el ion positivo y después el negativo."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Carga total cero.",
+         "Primero el positivo.",
+         "Indica proporción."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Anión",
+      "definicion": "Es el ion con carga negativa que se forma cuando un átomo gana electrones.",
+      "ejemplo": "el fluoruro F⁻"
+     },
+     {
+      "concepto": "Red cristalina",
+      "definicion": "Es el orden repetido de iones que forma un sólido con enlace iónico.",
+      "ejemplo": "un cristal de sal"
+     },
+     {
+      "concepto": "Octeto",
+      "definicion": "Es la situación de tener ocho electrones en la última capa ocupada.",
+      "ejemplo": "como el neón"
+     },
+     {
+      "concepto": "Transferencia",
+      "definicion": "Es el paso de electrones de un átomo a otro en la unión iónica.",
+      "ejemplo": "del potasio al flúor"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Cómo se forma un enlace iónico?",
+    "Representá con puntos cómo un magnesio entrega sus electrones a un oxígeno y qué carga queda en cada uno.",
+    "El aluminio pierde tres electrones y el flúor gana uno. Explicá cuántos átomos de flúor hacen falta y por qué.",
+    "Un átomo de potasio pierde un electrón y queda con 19 protones y 18 electrones. Explicá por qué sigue siendo potasio."
+   ],
+   "carpeta_nivel": [
+    "recordar",
+    "aplicar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "caso",
+    "caso"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Un átomo cede electrones, otro los recibe y los iones opuestos se atraen.",
+     "Dos electrones pasan del magnesio al oxígeno: Mg²⁺ y O²⁻.",
+     "Tres, porque las tres cargas positivas se compensan con tres negativas: AlF₃.",
+     "El elemento lo definen los protones, que no cambiaron; solo quedó con carga positiva."
+    ]
+   }
+  },
+  "3": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Compartir pares",
+      "ejemplo": {
+       "motor": "enlace",
+       "p": {
+        "i": 3
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená cómo se forma un enlace covalente.",
+        "items": [
+         {
+          "lista": [
+           "Dos no metales se acercan",
+           "Cada uno aporta un electrón",
+           "El par queda en común",
+           "Los dos completan su capa"
+          ]
+         },
+         {
+          "lista": [
+           "Se cuentan los electrones externos",
+           "Se ve cuántos faltan",
+           "Se comparten esos pares",
+           "Se escribe la fórmula"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Par compartido",
+        "texto": "Son los dos electrones que pertenecen a la vez a los dos átomos unidos por el enlace."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En el dióxido de carbono el carbono está en el centro y tiene cuatro electrones externos. A cada oxígeno le faltan dos. Comparten dos pares con cada uno, así que se forman dos enlaces dobles. Contando los compartidos, los tres átomos quedan con ocho alrededor."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Carbono al centro.",
+         "Dos enlaces dobles.",
+         "Todos completan ocho."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Cuántos enlaces forma cada uno",
+      "ejemplo": {
+       "motor": "recorrido",
+       "p": {
+        "items": [
+         {
+          "nombre": "Cómo se arma el amoníaco",
+          "ficha": "🧪",
+          "est": [
+           [
+            "Nitrógeno",
+            "🔵",
+            "tiene cinco electrones externos",
+            "le faltan 3"
+           ],
+           [
+            "Primer H",
+            "⚪",
+            "comparten un par",
+            "le faltan 2"
+           ],
+           [
+            "Segundo H",
+            "⚪",
+            "comparten otro par",
+            "le falta 1"
+           ],
+           [
+            "Tercer H",
+            "⚪",
+            "comparten el último",
+            "NH₃ completo"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿Cuántos enlaces simples suele formar cada átomo?",
+        "items": [
+         [
+          "Hidrógeno",
+          0
+         ],
+         [
+          "Flúor",
+          0
+         ],
+         [
+          "Cloro",
+          0
+         ],
+         [
+          "Oxígeno",
+          1
+         ],
+         [
+          "Nitrógeno",
+          1
+         ],
+         [
+          "Carbono",
+          1
+         ]
+        ],
+        "cajas": [
+         "Uno",
+         "Dos o más"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Valencia",
+        "texto": "Es la cantidad de enlaces que un átomo suele formar para completar su última capa de electrones."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Cuántos pares comparte un átomo depende de cuántos electrones le faltan. Al hidrógeno le falta uno, al oxígeno dos, al nitrógeno tres y al carbono le faltan cuatro. Con ese dato se puede anticipar la fórmula de muchas moléculas sencillas antes de dibujarlas."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "H forma uno.",
+         "N forma tres.",
+         "C forma cuatro."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Moléculas de todos los días",
+      "ejemplo": {
+       "motor": "clases",
+       "p": {
+        "items": [
+         {
+          "nombre": "Amoníaco",
+          "texto": "El amoníaco tiene {{un nitrógeno|átomos}} y {{tres hidrógenos|átomos}} unidos por {{enlaces simples|enlaces}}."
+         },
+         {
+          "nombre": "Oxígeno",
+          "texto": "El gas que respiramos tiene {{dos oxígenos|átomos}} unidos por {{un enlace doble|enlaces}}."
+         },
+         {
+          "nombre": "Alcohol",
+          "texto": "El alcohol común tiene {{carbonos, hidrógenos y oxígeno|átomos}} unidos por {{enlaces covalentes|enlaces}}."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "escribir_x",
+       "p": {
+        "consigna": "Explicá con tus palabras.",
+        "items": [
+         {
+          "cons": "Dos átomos de cloro forman Cl₂. ¿Por qué comparten en lugar de pasarse un electrón?",
+          "criterios": [
+           {
+            "txt": "Decís que a los dos les falta un electrón",
+            "re": "falta|necesita|busca"
+           },
+           {
+            "txt": "Usás la idea de compartir",
+            "re": "compart"
+           }
+          ],
+          "modelo": "A los dos les falta un electrón y ninguno lo entrega, así que comparten un par y ambos completan ocho."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Fórmula molecular",
+        "texto": "Es la escritura que indica qué átomos forman una molécula y cuántos hay de cada elemento."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Las moléculas pueden tener desde dos átomos hasta miles. En todas, los enlaces covalentes mantienen juntos a los átomos de cada una. Entre una molécula y otra las atracciones son mucho más débiles, y por eso muchas sustancias moleculares son gases o líquidos a temperatura ambiente."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Dos o miles de átomos.",
+         "Fuerte adentro.",
+         "Débil entre moléculas."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Enlace simple",
+      "definicion": "Es la unión en la que dos átomos comparten solamente un par de electrones.",
+      "ejemplo": "en el cloro Cl₂"
+     },
+     {
+      "concepto": "Enlace doble",
+      "definicion": "Es la unión en la que dos átomos comparten dos pares de electrones.",
+      "ejemplo": "en el oxígeno O₂"
+     },
+     {
+      "concepto": "Amoníaco",
+      "definicion": "Es una molécula formada por un nitrógeno unido a tres átomos de hidrógeno.",
+      "ejemplo": "su fórmula NH₃"
+     },
+     {
+      "concepto": "No metal",
+      "definicion": "Es un elemento que suele ganar o compartir electrones cuando se une con otro.",
+      "ejemplo": "carbono u oxígeno"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿En qué se diferencia compartir electrones de transferirlos?",
+    "Dibujá con puntos la molécula de flúor F₂, donde cada átomo tiene siete electrones externos.",
+    "El fósforo tiene cinco electrones externos y se une con hidrógenos. Explicá qué fórmula esperás y justificá tu respuesta.",
+    "El agua es líquida y el cuarzo es un sólido muy duro, aunque ambos tienen uniones covalentes. Compará cómo están organizados sus átomos."
+   ],
+   "carpeta_nivel": [
+    "recordar",
+    "aplicar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "caso",
+    "caso"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Al compartir el par pertenece a los dos; al transferir uno cede y quedan iones.",
+     "Dos átomos con un par en común y seis electrones propios cada uno.",
+     "PH₃: le faltan tres electrones, así que forma tres enlaces simples.",
+     "El agua forma moléculas separadas con atracciones débiles entre ellas; el cuarzo es una red unida por completo."
+    ]
+   }
+  },
+  "4": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Probar si conduce",
+      "ejemplo": {
+       "motor": "experimento",
+       "p": {
+        "items": [
+         {
+          "nombre": "¿Qué materiales dejan pasar la corriente de una pila a una lamparita?",
+          "hip": "Los metales encenderán la lamparita.",
+          "ind": "el material que cierra el circuito",
+          "dep": "si la lamparita enciende",
+          "ctl": "la misma pila, cables y lamparita",
+          "a": [
+           "🪙",
+           "moneda",
+           10
+          ],
+          "b": [
+           "🕯️",
+           "cera",
+           0
+          ],
+          "u": "brillo",
+          "conc": "El metal conduce y la cera no."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "experimento_x",
+       "p": {
+        "consigna": "Reconocé las variables de cada ensayo.",
+        "items": [
+         {
+          "nombre": "¿Qué sólido se derrite antes sobre la misma plancha tibia?",
+          "hip": "",
+          "ind": "el sólido que se apoya",
+          "dep": "los segundos hasta fundir",
+          "ctl": "la misma plancha y la misma cantidad",
+          "a": [
+           "",
+           "",
+           0
+          ],
+          "b": [
+           "",
+           "",
+           0
+          ],
+          "u": "",
+          "conc": ""
+         },
+         {
+          "nombre": "¿El material de una cuchara cambia cuánto se calienta su mango?",
+          "hip": "",
+          "ind": "el material de la cuchara",
+          "dep": "la temperatura del mango",
+          "ctl": "el mismo agua y el mismo tiempo",
+          "a": [
+           "",
+           "",
+           0
+          ],
+          "b": [
+           "",
+           "",
+           0
+          ],
+          "u": "",
+          "conc": ""
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Conductividad",
+        "texto": "Es la capacidad de un material para dejar pasar la corriente eléctrica o el calor a través suyo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Para saber cómo están unidas las partículas de una sustancia conviene observar cómo se comporta. Con una pila de baja tensión, cables y una lamparita se puede probar si conduce. Estas pruebas nunca se hacen con la corriente de la pared, porque es muy peligrosa."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Se prueba con pila.",
+         "Nunca con el enchufe.",
+         "El resultado da pistas."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Curvas de calentamiento",
+      "ejemplo": {
+       "motor": "grafico",
+       "p": {
+        "items": [
+         {
+          "nombre": "Calentar hielo hasta derretirlo y seguir",
+          "x": "minutos",
+          "y": "temperatura (°C)",
+          "series": [
+           {
+            "n": "agua",
+            "pts": [
+             [
+              0,
+              -10
+             ],
+             [
+              2,
+              0
+             ],
+             [
+              4,
+              0
+             ],
+             [
+              6,
+              0
+             ],
+             [
+              8,
+              20
+             ]
+            ]
+           }
+          ],
+          "marcas": [],
+          "cierre": "Mientras se funde, la temperatura queda en 0 °C."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "grafico_x",
+       "p": {
+        "consigna": "Leé cada curva de calentamiento.",
+        "items": [
+         {
+          "nombre": "Calentar una parafina",
+          "x": "minutos",
+          "y": "temperatura (°C)",
+          "series": [
+           {
+            "n": "parafina",
+            "pts": [
+             [
+              0,
+              20
+             ],
+             [
+              2,
+              55
+             ],
+             [
+              4,
+              55
+             ],
+             [
+              6,
+              70
+             ],
+             [
+              8,
+              90
+             ]
+            ]
+           }
+          ],
+          "marcas": [],
+          "cierre": "Se funde cerca de 55 °C."
+         },
+         {
+          "nombre": "Calentar estaño",
+          "x": "minutos",
+          "y": "temperatura (°C)",
+          "series": [
+           {
+            "n": "estaño",
+            "pts": [
+             [
+              0,
+              150
+             ],
+             [
+              3,
+              232
+             ],
+             [
+              6,
+              232
+             ],
+             [
+              9,
+              300
+             ]
+            ]
+           }
+          ],
+          "marcas": [],
+          "cierre": "El tramo plano marca la fusión, a 232 °C."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Fusión",
+        "texto": "Es el cambio de estado de sólido a líquido que ocurre cuando las partículas reciben suficiente energía."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Al calentar un sólido la temperatura sube, pero cuando empieza a fundirse se mantiene un rato sin cambiar. En ese tramo la energía se usa para aflojar las uniones entre partículas. La altura del tramo plano es el punto de fusión y sirve para reconocer sustancias."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Sube la temperatura.",
+         "Hay un tramo plano.",
+         "Ese valor identifica."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Elegir un material",
+      "ejemplo": {
+       "motor": "revision",
+       "p": {
+        "items": [
+         {
+          "nombre": "Informe de un alumno",
+          "borrador": "Toqué el cuarzo y es duro, así que es un metal y conduce.",
+          "criterios": [
+           [
+            "¿La dureza alcanza para saber que es metal?",
+            false,
+            "El cuarzo es duro y no es metal."
+           ],
+           [
+            "¿Probó si conduce?",
+            false,
+            "Lo supuso sin medir."
+           ],
+           [
+            "¿Menciona más de una propiedad?",
+            false,
+            "Solo la dureza."
+           ]
+          ],
+          "final": "El cuarzo es duro, pero al probarlo con una pila no conduce; para saber su tipo de enlace conviene comparar varias propiedades."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_banco_x",
+       "p": {
+        "consigna": "Completá sobre materiales.",
+        "items": [
+         {
+          "texto": "Un cable se hace de [[cobre]] porque conduce, y se cubre con [[plástico]] porque aísla."
+         },
+         {
+          "texto": "Para una olla conviene un [[metal]] y para su mango un material que no transmita [[calor]]."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Aislante",
+        "texto": "Es el material que casi no deja pasar la corriente eléctrica o que transmite muy poco el calor."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Las propiedades que nacen del enlace deciden para qué sirve cada material. Los metales llevan la corriente por los cables, mientras los plásticos y las gomas la frenan y protegen a las personas. Al elegir se mira más de una característica: si conduce, cuánto resiste y a qué temperatura cambia."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Metales conducen.",
+         "Plásticos aíslan.",
+         "Se miran varias propiedades."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Dureza",
+      "definicion": "Es la resistencia que ofrece un material a ser rayado por otro.",
+      "ejemplo": "el diamante, muchísima"
+     },
+     {
+      "concepto": "Ductilidad",
+      "definicion": "Es la capacidad de un metal para estirarse y formar hilos sin romperse.",
+      "ejemplo": "un cable de cobre"
+     },
+     {
+      "concepto": "Fragilidad",
+      "definicion": "Es la tendencia de un material a romperse de golpe en lugar de doblarse.",
+      "ejemplo": "un cristal iónico"
+     },
+     {
+      "concepto": "Red covalente",
+      "definicion": "Es un sólido enorme en el que todos los átomos están unidos compartiendo electrones.",
+      "ejemplo": "diamante o cuarzo"
+     }
+    ]
+   },
+   "carpeta": [
+    "¿Qué propiedades ayudan a reconocer un metal?",
+    "Armá una ficha de tres objetos de tu casa indicando material, si conduce y para qué sirve cada uno.",
+    "Una sustancia blanca se funde a 80 grados y no conduce ni disuelta. Explicá qué tipo de partículas puede tener y justificá.",
+    "Para el mango de una sartén se proponen acero o madera. Elegí uno y justificá tu decisión comparando cómo transmiten el calor."
+   ],
+   "carpeta_nivel": [
+    "recordar",
+    "aplicar",
+    "analizar",
+    "analizar"
+   ],
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "caso",
+    "caso"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Brillo, conducción de calor y corriente, y capacidad de doblarse o estirarse.",
+     "Tres objetos con material, predicción de conducción y uso coherente, sin probar con el enchufe.",
+     "Probablemente moléculas: funde bajo y no forma iones que transporten la corriente.",
+     "La madera, porque transmite poco el calor y protege la mano, mientras el acero se calienta rápido."
+    ]
+   }
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "numeric",
+    "p": "Un átomo tiene número atómico 13 y número másico 27. ¿Cuántos neutrones tiene?",
+    "o": {},
+    "r": {
+     "acepta": [
+      "14"
+     ]
+    },
+    "e": "27 − 13 = 14.",
+    "n": "aplicar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Ordená cómo se completan las capas del cloro.",
+    "o": [
+     "Tercera capa con 7",
+     "Falta uno para ocho",
+     "Segunda capa con 8",
+     "Primera capa con 2"
+    ],
+    "r": {
+     "orden": [
+      "Primera capa con 2",
+      "Segunda capa con 8",
+      "Tercera capa con 7",
+      "Falta uno para ocho"
+     ]
+    },
+    "e": "De adentro hacia afuera.",
+    "n": "analizar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] Uní cada partícula con su carga y lugar.",
+    "o": {
+     "izquierda": [
+      "protón",
+      "neutrón",
+      "electrón"
+     ],
+     "derecha": [
+      "negativo alrededor",
+      "positivo en el núcleo",
+      "sin carga en el núcleo"
+     ]
+    },
+    "r": {
+     "pares": {
+      "protón": "positivo en el núcleo",
+      "neutrón": "sin carga en el núcleo",
+      "electrón": "negativo alrededor"
+     }
+    },
+    "e": "Tres partículas.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Tocá la afirmación equivocada.",
+    "o": {
+     "segmentos": [
+      "La primera capa admite dos electrones.",
+      "El número atómico cuenta neutrones.",
+      "Un átomo neutro iguala protones y electrones."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "Cuenta protones.",
+    "n": "error"
+   }
+  ],
+  "2": [
+   {
+    "t": "classify",
+    "p": "[[esquema]] Ubicá cada ion.",
+    "o": {
+     "elementos": [
+      "Ca²⁺",
+      "O²⁻",
+      "Cl⁻",
+      "Na⁺"
+     ],
+     "categorias": [
+      "Catión",
+      "Anión"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Na⁺": "Catión",
+      "Ca²⁺": "Catión",
+      "Cl⁻": "Anión",
+      "O²⁻": "Anión"
+     }
+    },
+    "e": "Según el signo.",
+    "n": "analizar"
+   },
+   {
+    "t": "numeric",
+    "p": "Un ion tiene 20 protones y 18 electrones. ¿Cuál es el número de su carga positiva?",
+    "o": {},
+    "r": {
+     "acepta": [
+      "2",
+      "+2",
+      "2+"
+     ]
+    },
+    "e": "20 − 18 = 2.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿Qué pareja formará un compuesto iónico?",
+    "o": [
+     "B: | «Carbono e | hidrógeno.»",
+     "C: | «Dos átomos | de cloro.»",
+     "A: | «Potasio y | flúor.»"
+    ],
+    "r": {
+     "correcta": "A: | «Potasio y | flúor.»"
+    },
+    "e": "Metal con no metal.",
+    "n": "analizar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Ordená la formación del fluoruro de potasio.",
+    "o": [
+     "Se atraen en una red",
+     "El potasio tiene un electrón externo",
+     "Quedan dos iones",
+     "Lo entrega al flúor"
+    ],
+    "r": {
+     "orden": [
+      "El potasio tiene un electrón externo",
+      "Lo entrega al flúor",
+      "Quedan dos iones",
+      "Se atraen en una red"
+     ]
+    },
+    "e": "Transferir y atraer.",
+    "n": "analizar"
+   }
+  ],
+  "3": [
+   {
+    "t": "classify",
+    "p": "[[esquema]] Ubicá cada sustancia.",
+    "o": {
+     "elementos": [
+      "MgO",
+      "O₂",
+      "NH₃",
+      "KBr"
+     ],
+     "categorias": [
+      "Covalente",
+      "Iónico"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "NH₃": "Covalente",
+      "O₂": "Covalente",
+      "MgO": "Iónico",
+      "KBr": "Iónico"
+     }
+    },
+    "e": "Por los elementos.",
+    "n": "analizar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] Uní cada átomo con los enlaces que suele formar.",
+    "o": {
+     "izquierda": [
+      "hidrógeno",
+      "oxígeno",
+      "nitrógeno",
+      "carbono"
+     ],
+     "derecha": [
+      "dos",
+      "uno",
+      "cuatro",
+      "tres"
+     ]
+    },
+    "r": {
+     "pares": {
+      "hidrógeno": "uno",
+      "oxígeno": "dos",
+      "nitrógeno": "tres",
+      "carbono": "cuatro"
+     }
+    },
+    "e": "Según lo que le falta.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "Un átomo tiene seis electrones externos y se une solo con hidrógenos. ¿Cuántos necesita?",
+    "o": [
+     "Seis",
+     "Uno",
+     "Dos"
+    ],
+    "r": {
+     "correcta": "Dos"
+    },
+    "e": "Le faltan dos para ocho.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "En el dióxido de carbono hay ___ enlaces dobles.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "dos"
+      ]
+     ]
+    },
+    "e": "Uno con cada oxígeno.",
+    "n": "aplicar"
+   }
+  ],
+  "4": [
+   {
+    "t": "classify",
+    "p": "[[experimento]] Se prueba si distintos materiales conducen. Ubicá cada elemento.",
+    "o": {
+     "elementos": [
+      "Material probado",
+      "Pila usada",
+      "Cables usados",
+      "Si enciende la lamparita"
+     ],
+     "categorias": [
+      "Cambia",
+      "Se mide",
+      "Queda igual"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Material probado": "Cambia",
+      "Si enciende la lamparita": "Se mide",
+      "Pila usada": "Queda igual",
+      "Cables usados": "Queda igual"
+     }
+    },
+    "e": "Solo cambia el material.",
+    "n": "analizar"
+   },
+   {
+    "t": "numeric",
+    "p": "[[graficar:0,20;2,55;4,55;6,70|minutos|temperatura]] ¿A qué temperatura se funde el sólido?",
+    "o": {},
+    "r": {
+     "acepta": [
+      "55",
+      "55 °C",
+      "55°C"
+     ]
+    },
+    "e": "Es el tramo plano.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "¿Cuáles son propiedades típicas de un metal?",
+    "o": [
+     "Se puede estirar en hilos.",
+     "Nunca brilla.",
+     "Conduce la corriente.",
+     "Se rompe en granos al golpearlo."
+    ],
+    "r": {
+     "correctas": [
+      "Conduce la corriente.",
+      "Se puede estirar en hilos."
+     ]
+    },
+    "e": "Sus electrones se mueven.",
+    "n": "analizar"
+   },
+   {
+    "t": "keywords",
+    "p": "Explicá por qué los cables son de cobre pero van cubiertos de plástico.",
+    "o": {
+     "ayuda": "Escribí dos o tres oraciones."
+    },
+    "r": "El cobre conduce porque sus electrones se mueven, y el plástico aísla y evita que la corriente toque a las personas.",
+    "e": "Se valora que nombre conducir y aislar.",
+    "n": "analizar"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] Relámpago. ¿Qué partícula del átomo tiene carga negativa?",
+    "o": [
+     "Neutrón",
+     "Electrón",
+     "Protón"
+    ],
+    "r": {
+     "correcta": "Electrón"
+    },
+    "e": "Rodea al núcleo.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Relámpago. Uní cada palabra con su pista.",
+    "o": {
+     "izquierda": [
+      "catión",
+      "anión",
+      "covalente",
+      "metal"
+     ],
+     "derecha": [
+      "positivo",
+      "negativo",
+      "compartir",
+      "conduce"
+     ]
+    },
+    "r": {
+     "pares": {
+      "catión": "positivo",
+      "anión": "negativo",
+      "covalente": "compartir",
+      "metal": "conduce"
+     }
+    },
+    "e": "Vocabulario de química.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "[[sopa]] Encontrá seis palabras de la misión.",
+    "o": [
+     "ATOMO",
+     "NUCLEO",
+     "IONICO",
+     "METAL",
+     "OCTETO",
+     "PROTON"
+    ],
+    "r": {
+     "correctas": [
+      "ATOMO",
+      "NUCLEO",
+      "IONICO",
+      "METAL",
+      "OCTETO",
+      "PROTON"
+     ]
+    },
+    "e": "Átomos y enlaces.",
+    "n": "recordar"
+   },
+   {
+    "t": "true_false",
+    "p": "Relámpago. En un enlace covalente un átomo le regala sus protones al otro.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "Se comparten electrones.",
+    "n": "error"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "Un átomo neutro tiene 16 protones. ¿Cuántos electrones van en su última capa?",
+    "o": [
+     "Seis",
+     "Ocho",
+     "Dos"
+    ],
+    "r": {
+     "correcta": "Seis"
+    },
+    "e": "2, 8 y 6.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "fill_blank",
+    "p": "Los elementos de una misma columna de la tabla forman un ___.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "grupo"
+      ]
+     ]
+    },
+    "e": "Se comportan parecido.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "ordering",
+    "p": "Ordená por número atómico, de menor a mayor.",
+    "o": [
+     "Neón",
+     "Potasio",
+     "Carbono",
+     "Helio"
+    ],
+    "r": {
+     "orden": [
+      "Helio",
+      "Carbono",
+      "Neón",
+      "Potasio"
+     ]
+    },
+    "e": "2, 6, 10 y 19.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "classify",
+    "p": "Clasificá cada átomo según lo que suele hacer.",
+    "o": {
+     "elementos": [
+      "litio",
+      "flúor",
+      "azufre",
+      "aluminio"
+     ],
+     "categorias": [
+      "Cede",
+      "Recibe"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "litio": "Cede",
+      "aluminio": "Cede",
+      "flúor": "Recibe",
+      "azufre": "Recibe"
+     }
+    },
+    "e": "Metales y no metales.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "Se unen Ca²⁺ y Br⁻. ¿Cuál es la fórmula?",
+    "o": [
+     "Ca₂Br",
+     "CaBr₃",
+     "CaBr₂"
+    ],
+    "r": {
+     "correcta": "CaBr₂"
+    },
+    "e": "Dos bromuros compensan.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "true_false",
+    "p": "Un catión tiene menos electrones que protones.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Verdadero"
+    },
+    "e": "Por eso es positivo.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "matching",
+    "p": "Uní cada molécula con su unión.",
+    "o": {
+     "izquierda": [
+      "Cl₂",
+      "O₂",
+      "N₂"
+     ],
+     "derecha": [
+      "dos pares",
+      "un par",
+      "tres pares"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Cl₂": "un par",
+      "O₂": "dos pares",
+      "N₂": "tres pares"
+     }
+    },
+    "e": "Simple, doble, triple.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "¿Qué fórmula tendrá la molécula de un carbono con hidrógenos?",
+    "o": [
+     "C₄H",
+     "CH₂",
+     "CH₄"
+    ],
+    "r": {
+     "correcta": "CH₄"
+    },
+    "e": "El carbono forma cuatro enlaces.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "fill_blank",
+    "p": "Al unirse dos no metales suelen ___ electrones.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "compartir"
+      ]
+     ]
+    },
+    "e": "Enlace covalente.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "classify",
+    "p": "Clasificá cada material.",
+    "o": {
+     "elementos": [
+      "alambre de aluminio",
+      "goma",
+      "clavo de hierro",
+      "madera seca"
+     ],
+     "categorias": [
+      "Conduce",
+      "Aísla"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "alambre de aluminio": "Conduce",
+      "clavo de hierro": "Conduce",
+      "goma": "Aísla",
+      "madera seca": "Aísla"
+     }
+    },
+    "e": "Por sus electrones.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "Un sólido es duro, se quiebra al golpearlo y conduce solo disuelto en agua. ¿Qué enlace tiene?",
+    "o": [
+     "Ninguno",
+     "Metálico",
+     "Iónico"
+    ],
+    "r": {
+     "correcta": "Iónico"
+    },
+    "e": "Propiedades de la red de iones.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "true_false",
+    "p": "La temperatura queda casi constante mientras una sustancia pura se funde.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Verdadero"
+    },
+    "e": "Tramo plano.",
+    "n": "analizar"
+   }
+  ]
+ ],
+ "actualizar_preguntas": true
+}

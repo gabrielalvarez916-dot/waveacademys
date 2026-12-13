@@ -1,0 +1,232 @@
+{
+ "slug": "cni2-m9-n2",
+ "step_id": "76e68359-8892-4846-8dd0-c761d1fa7d80",
+ "materia": "Ciencias Naturales Integradas II",
+ "titulo": "El reloj de la Tierra",
+ "sub": "Ciencias Naturales Integradas II · Misión 9 · Nivel 2",
+ "escenas": [
+  {
+   "t": "noticia",
+   "voz": [
+    "Noticia que cuesta imaginar: la Tierra tiene unos cuatro mil seiscientos millones de años.",
+    "¿Cómo se ordena tanto tiempo?",
+    "Con una escala que se lee en las rocas."
+   ],
+   "cinta": "GEOLOGÍA",
+   "titular": "Un planeta con una edad enorme",
+   "bajada": "Las rocas permiten calcular unos 4.600 millones de años",
+   "emoji": "🌍",
+   "titulo": "TIEMPO PROFUNDO",
+   "sub": "cómo se ordena"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Los sedimentos se acumulan en capas.",
+    "Cada *estrato* guarda señales del momento en que se formó."
+   ],
+   "palabra": "Estrato",
+   "texto": "Capa de roca formada por sedimentos que se depositaron en un mismo período",
+   "emoji": "🪨"
+  },
+  {
+   "t": "clasificar",
+   "voz": [
+    "En capas sin deformar, la de abajo se formó antes.",
+    "El hueso de la capa honda es más antiguo. El caracol de la capa alta es más reciente.",
+    "La ceniza enterrada también es antigua, y la tierra de la superficie es de ahora."
+   ],
+   "cajas": [
+    {
+     "cab": "MÁS ANTIGUO",
+     "emoji": "⬇️"
+    },
+    {
+     "cab": "MÁS RECIENTE",
+     "emoji": "⬆️"
+    }
+   ],
+   "fichas": [
+    {
+     "txt": "hueso hondo",
+     "caja": 0
+    },
+    {
+     "txt": "caracol arriba",
+     "caja": 1
+    },
+    {
+     "txt": "ceniza enterrada",
+     "caja": 0
+    },
+    {
+     "txt": "tierra superficial",
+     "caja": 1
+    }
+   ]
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Para poner números se usa la *datación radiométrica*.",
+    "Algunos átomos se transforman a un ritmo constante, como un reloj."
+   ],
+   "palabra": "Datación radiométrica",
+   "texto": "Método que calcula la edad de una roca midiendo elementos que se transforman a ritmo conocido",
+   "emoji": "⏱️"
+  },
+  {
+   "t": "zoom",
+   "voz": [
+    "La escala tiene niveles, como cajas dentro de cajas. El más grande es el eón.",
+    "Cada eón se divide en eras.",
+    "Cada era, en períodos.",
+    "Y cada período, en épocas."
+   ],
+   "niveles": [
+    {
+     "emoji": "🌌",
+     "txt": "Eón"
+    },
+    {
+     "emoji": "🗺️",
+     "txt": "Era"
+    },
+    {
+     "emoji": "📖",
+     "txt": "Período"
+    },
+    {
+     "emoji": "📄",
+     "txt": "Época"
+    }
+   ]
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "Miremos las eras más conocidas.",
+    "La paleozoica vio expandirse peces y anfibios.",
+    "La mesozoica fue la de los dinosaurios.",
+    "La cenozoica, la de los mamíferos.",
+    "Y antes dominó la vida microscópica."
+   ],
+   "titulo": "LAS ERAS CON ANIMALES",
+   "celdas": [
+    {
+     "cab": "PALEOZOICA",
+     "txt": "peces y anfibios"
+    },
+    {
+     "cab": "MESOZOICA",
+     "txt": "dinosaurios"
+    },
+    {
+     "cab": "CENOZOICA",
+     "txt": "mamíferos"
+    },
+    {
+     "cab": "ANTES",
+     "txt": "vida microscópica"
+    }
+   ]
+  },
+  {
+   "t": "medidor",
+   "voz": [
+    "Imaginá que toda la historia de la Tierra es un camino de cien pasos. La vida microscópica aparece cerca del paso diecisiete.",
+    "Los animales recién llegan en el paso ochenta y ocho.",
+    "Y nuestra especie entra en la punta del último paso."
+   ],
+   "titulo": "LA HISTORIA EN 100 PASOS",
+   "tipo": "termometro",
+   "min": 0,
+   "max": 100,
+   "valor": 88,
+   "unidad": "",
+   "nota": "Paso en que aparecen los animales"
+  },
+  {
+   "t": "dato",
+   "voz": [
+    "Un dato enorme. Casi el ochenta y ocho por ciento de la historia del planeta transcurrió sin animales.",
+    "Los primeros habitantes fueron microorganismos. Ellos llenaron el aire de oxígeno."
+   ],
+   "numero": "88",
+   "antes": "casi el",
+   "despues": "por ciento del tiempo fue antes de los animales",
+   "emoji": "⌛"
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Imaginar personas junto a dinosaurios.",
+    "Leer las capas sin mirar si se plegaron.",
+    "Y pensar en una era como si fuera poco tiempo."
+   ],
+   "items": [
+    {
+     "mal": "Creer que personas y dinosaurios convivieron",
+     "bien": "Hay millones de años en medio"
+    },
+    {
+     "mal": "Pensar que toda capa baja es antigua sin revisar",
+     "bien": "Las rocas pueden plegarse"
+    },
+    {
+     "mal": "Confundir era con año",
+     "bien": "Dura millones"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿En cuál vivieron los dinosaurios?",
+    "En la mesozoica."
+   ],
+   "pregunta": "¿Qué era fue la de los dinosaurios?",
+   "opciones": [
+    "Mesozoica",
+    "Cenozoica",
+    "Paleozoica"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos. Antes de practicar, pensá que la escala no se inventó de golpe: se corrige cuando aparecen rocas nuevas.",
+    "Los *estratos* ordenan.",
+    "La radiometría pone números.",
+    "La escala agrupa.",
+    "Y somos recién llegados.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "ESTRATOS",
+     "orden de las capas"
+    ],
+    [
+     "RADIOMETRÍA",
+     "edad en años"
+    ],
+    [
+     "ESCALA",
+     "eón, era, período"
+    ],
+    [
+     "HUMANOS",
+     "recién llegados"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

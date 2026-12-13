@@ -1,0 +1,235 @@
+{
+ "slug": "cni2-m10-n1",
+ "step_id": "b37e6a2b-1c02-499e-be4c-adb45d3b16db",
+ "materia": "Ciencias Naturales Integradas II",
+ "titulo": "Electrones: dónde están y qué hacen",
+ "sub": "Ciencias Naturales Integradas II · Misión 10 · Nivel 1",
+ "escenas": [
+  {
+   "t": "historia",
+   "voz": [
+    "Juli ve fuegos artificiales rojos, verdes y amarillos.",
+    "¿De dónde salen los colores?",
+    "De los electrones de distintos metales cuando reciben energía. Para entenderlo hay que mirar dentro del átomo."
+   ],
+   "personaje": {
+    "nombre": "Juli",
+    "emoji": "👧"
+   },
+   "lugar": "🎆",
+   "lineas": [
+    "Juli mira fuegos artificiales.",
+    "Cada uno tiene un color."
+   ],
+   "titulo": "ÁTOMOS",
+   "sub": "colores que salen de adentro"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "El átomo tiene un núcleo y, alrededor, *electrones*.",
+    "Son muchísimo más livianos que los protones y tienen carga negativa."
+   ],
+   "palabra": "Electrón",
+   "texto": "Partícula con carga negativa que se mueve en la zona que rodea al núcleo del átomo",
+   "emoji": "⚡"
+  },
+  {
+   "t": "escala",
+   "voz": [
+    "Miremos las partículas. El electrón es muy liviano.",
+    "El protón pesa casi dos mil veces más.",
+    "Y el átomo entero suma protones, neutrones y electrones, aunque casi toda la masa está en el núcleo."
+   ],
+   "titulo": "DEL MÁS LIVIANO AL MÁS PESADO",
+   "items": [
+    {
+     "txt": "Electrón",
+     "emoji": "🔵",
+     "valor": 1
+    },
+    {
+     "txt": "Protón",
+     "emoji": "🔴",
+     "valor": 2
+    },
+    {
+     "txt": "Átomo entero",
+     "emoji": "⚛️",
+     "valor": 3
+    }
+   ]
+  },
+  {
+   "t": "bloques",
+   "voz": [
+    "En el modelo de capas cada nivel tiene un cupo, como filas de asientos.",
+    "La primera, la más cercana al núcleo, admite dos electrones.",
+    "La segunda admite hasta ocho.",
+    "En la tercera, para los primeros veinte elementos, usamos ocho."
+   ],
+   "titulo": "CUPO DE CADA CAPA",
+   "items": [
+    {
+     "cab": "CAPA 1",
+     "txt": "hasta 2"
+    },
+    {
+     "cab": "CAPA 2",
+     "txt": "hasta 8"
+    },
+    {
+     "cab": "CAPA 3",
+     "txt": "8 por ahora"
+    }
+   ]
+  },
+  {
+   "t": "completa",
+   "voz": [
+    "Probemos con el carbono, que tiene seis electrones.",
+    "Completá:",
+    "en la primera capa van dos y en la segunda, cuatro."
+   ],
+   "antes": "El carbono tiene 2 electrones en la primera capa y",
+   "despues": "en la segunda.",
+   "opciones": [
+    "4",
+    "8",
+    "6"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Los más importantes para unirse son los *electrones de valencia*,",
+    "los de la capa de más afuera."
+   ],
+   "palabra": "Electrones de valencia",
+   "texto": "Los que están en la última capa ocupada y participan cuando el átomo se une con otro",
+   "emoji": "🤝"
+  },
+  {
+   "t": "ciclo",
+   "voz": [
+    "Volvamos a los colores.",
+    "Un electrón recibe energía.",
+    "Salta a un nivel más alto.",
+    "Enseguida vuelve.",
+    "Y devuelve la energía como luz de cierto color."
+   ],
+   "titulo": "LUZ DE COLORES",
+   "items": [
+    "Recibe energía",
+    "Sube de nivel",
+    "Vuelve a bajar",
+    "Emite luz"
+   ]
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "La tabla periódica ayuda.",
+    "El sodio tiene un electrón externo.",
+    "El magnesio, dos.",
+    "El cloro, siete.",
+    "Y el neón tiene la capa completa."
+   ],
+   "titulo": "ÚLTIMA CAPA",
+   "columnas": [
+    "Elemento",
+    "Electrones externos"
+   ],
+   "filas": [
+    [
+     "Sodio",
+     "1"
+    ],
+    [
+     "Magnesio",
+     "2"
+    ],
+    [
+     "Cloro",
+     "7"
+    ],
+    [
+     "Neón",
+     "8"
+    ]
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Confundir neutrones con electrones.",
+    "Llenar la primera capa con ocho.",
+    "Y pensar que en un enlace se toca el núcleo, cuando participan los de afuera."
+   ],
+   "items": [
+    {
+     "mal": "Sumar neutrones como electrones",
+     "bien": "En un átomo neutro igualan a protones"
+    },
+    {
+     "mal": "Poner 8 en la primera capa",
+     "bien": "Entran solo 2"
+    },
+    {
+     "mal": "Creer que el núcleo se comparte",
+     "bien": "Participan los externos"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Cuál es el cupo de la primera?",
+    "Dos."
+   ],
+   "pregunta": "¿Cuántos electrones entran en la primera capa?",
+   "opciones": [
+    "Dos",
+    "Ocho",
+    "Cuatro"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos. Antes de practicar, recordá que casi todo lo que hace un elemento depende de su última capa.",
+    "Los *electrones* rodean el núcleo.",
+    "Se ordenan en capas.",
+    "Los de valencia participan en los enlaces.",
+    "Y un átomo neutro equilibra cargas.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "ELECTRONES",
+     "carga negativa"
+    ],
+    [
+     "CAPAS",
+     "2 y 8"
+    ],
+    [
+     "VALENCIA",
+     "los de afuera"
+    ],
+    [
+     "NEUTRO",
+     "igual que protones"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

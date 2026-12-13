@@ -78,16 +78,16 @@
     cs.forEach(function (n, k) { if (k >= hasta) return; var rr = 42 + k * 24; b += ci(cx, cy, rr, 'none', C.gris); for (var j = 0; j < n; j++) { var a = -Math.PI / 2 + j * 2 * Math.PI / n; b += ci(cx + rr * Math.cos(a), cy + rr * Math.sin(a), 5, C.azul); } });
     return b; }
   M.atomo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
-    escena(el, sel('z', 'Elemento', EL.map(function (x, i) { return [i + 1, (i + 1) + ' · ' + x[1]]; }), p.z || 11) + sel('q', 'Carga', [[0, 'átomo neutro'], [1, 'catión +1 (pierde 1 e⁻)'], [2, 'catión +2'], [-1, 'anión −1 (gana 1 e⁻)'], [-2, 'anión −2']], 0), function (o) { var Z = +(o.z || 11), x = EL[Z - 1], A = x[2], q = +(o.q || 0), e = Z - q, P = [], cs = capas(e);
+    escena(el, sel('z', 'Elemento', EL.map(function (x, i) { return [i + 1, (i + 1) + ' · ' + x[1]]; }), p.z || 11) + sel('q', 'Carga', [[0, 'átomo neutro'], [1, 'catión +1 (pierde 1 e⁻)'], [2, 'catión +2'], [-1, 'anión −1 (gana 1 e⁻)'], [-2, 'anión −2']], p.q || 0), function (o) { var Z = +(o.z || 11), x = EL[Z - 1], A = x[2], q = +(o.q || 0), e = Z - q, P = [], cs = capas(e);
       var ficha = function () { return rc(320, 40, 120, 130, '#fff', C.teal, 12) + tx(380, 70, A, { a: 'end', s: 12, w: 800 }) + tx(380, 140, Z, { a: 'end', s: 12, w: 800 }) + tx(385, 115, x[0] + (q ? '<tspan font-size="14" dy="-18">' + (Math.abs(q) > 1 ? Math.abs(q) : '') + (q > 0 ? '+' : '−') + '</tspan>' : ''), { s: 40, w: 900 }) + tx(380, 162, x[1], { a: 'middle', s: 11 }); };
       P.push({ vis: S(470, 240, bohr(Z, A, e, 0) + ficha()), txt: '<b>' + x[1] + '</b>: número atómico Z = ' + Z + ' → tiene <b>' + Z + ' protones</b> en el núcleo.' });
       P.push({ vis: S(470, 240, bohr(Z, A, e, 0) + ficha()), txt: 'Número másico A = ' + A + ' → neutrones = A − Z = ' + A + ' − ' + Z + ' = <b>' + (A - Z) + '</b>.' });
       cs.forEach(function (n, k) { P.push({ vis: S(470, 240, bohr(Z, A, e, k + 1) + ficha()), txt: 'Capa ' + (k + 1) + ': <b>' + n + ' electrones</b>' + (k === 0 ? ' (en la primera entran como máximo 2).' : k === 1 ? ' (en la segunda, hasta 8).' : '.') }); });
-      P.push({ vis: S(470, 240, bohr(Z, A, e, 9) + ficha()), txt: q ? 'Como es un ion ' + (q > 0 ? 'positivo, perdió ' + q : 'negativo, ganó ' + (-q)) + ' electrón' + (Math.abs(q) > 1 ? 'es' : '') + ': tiene ' + e + ' electrones y ' + Z + ' protones.' : 'Átomo neutro: tantos electrones como protones (' + Z + '). Tiene <b>' + cs[cs.length - 1] + ' electr' + (cs[cs.length - 1] === 1 ? 'ón' : 'ones') + ' en la última capa</b>.' });
+      P.push({ vis: S(470, 240, bohr(Z, A, e, 9) + ficha()), txt: q ? 'Como es un ion ' + (q > 0 ? 'positivo, perdió ' + q : 'negativo, ganó ' + (-q)) + (Math.abs(q) > 1 ? ' electrones' : ' electrón') + ': tiene ' + e + ' electrones y ' + Z + ' protones.' : 'Átomo neutro: tantos electrones como protones (' + Z + '). Tiene <b>' + cs[cs.length - 1] + ' electr' + (cs[cs.length - 1] === 1 ? 'ón' : 'ones') + ' en la última capa</b>.' });
       return P; });
   } };
   M.atomo_x = { tipo: 'ejercicio', render: function (el, p, api) {
-    respuesta(el, api, function () { var Z = R(1, 20), x = EL[Z - 1], A = x[2], q = pick([0, 0, 1, -1, 2]); if (Z < 3) q = 0; var e = Z - q;
+    respuesta(el, api, function () { var Z = R(1, 20), x = EL[Z - 1], A = x[2], q = pick([0, 0, 1]); q = !q ? 0 : ({ 3: 1, 11: 1, 19: 1, 4: 2, 12: 2, 20: 2, 13: 3, 9: -1, 17: -1, 8: -2, 16: -2, 7: -3 })[Z] || 0; var e = Z - q;
       return { cons: 'El ' + (q ? 'ion ' : 'átomo de ') + x[1].toLowerCase() + ' <b>' + x[0] + (q ? (Math.abs(q) > 1 ? Math.abs(q) : '') + (q > 0 ? '+' : '−') : '') + '</b> tiene Z = ' + Z + ' y A = ' + A + '. ¿Cuántos protones, neutrones y electrones tiene?', campos: [{ lab: 'Protones', v: Z }, { lab: 'Neutrones', v: A - Z }, { lab: 'Electrones', v: e }], ayuda: 'Protones = Z; neutrones = A − Z; electrones = Z menos la carga.', bien: '¡Bien! ' + Z + ' p⁺, ' + (A - Z) + ' n, ' + e + ' e⁻.' }; });
   } };
 
@@ -126,7 +126,7 @@
     for (var i = 0; i < n; i++) { var d = pos[k % pos.length], par = Math.floor(i / pos.length); var ox = d[0] * 24 + (d[1] ? (par ? 5 : -5) : 0), oy = d[1] * 24 + (d[0] ? (par ? 5 : -5) : 0); s += ci(x + ox, y + oy, 3, C.azul); k++; } return s; }
   function atomoL(x, y, sim, col) { return ci(x, y, 17, col || '#fff', C.osc) + tx(x, y + 6, sim, { a: 'middle', s: 16, w: 900 }); }
   M.enlace = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
-    escena(el, sel('i', 'Sustancia', MOL.map(function (m, i) { return [i, m[0]]; }), 0), function (o) { var m = MOL[+(o.i || 0)], P = [];
+    escena(el, sel('i', 'Sustancia', MOL.map(function (m, i) { return [i, m[0]]; }), p.i || 0), function (o) { var m = MOL[+(o.i || 0)], P = [];
       if (m[1] === 'ionico') { var a = m[2], b = m[3];
         P.push({ vis: S(470, 140, atomoL(150, 70, a[0], '#FFE0B2') + puntosL(150, 70, a[1]) + atomoL(320, 70, b[0], '#C8E6C9') + puntosL(320, 70, b[1])), txt: 'Electrones de valencia: ' + a[0] + ' tiene ' + a[1] + ' y ' + b[0] + ' tiene ' + b[1] + '. Los dos buscan completar 8 (regla del octeto).' });
         P.push({ vis: S(470, 140, atomoL(150, 70, a[0], '#FFE0B2') + atomoL(320, 70, b[0], '#C8E6C9') + puntosL(320, 70, b[1]) + '<path d="M170,50 C220,10 260,10 300,48" fill="none" stroke="' + C.coral + '" stroke-width="2.5" marker-end="url(#natfl)"/>' + ci(296, 47, 3.5, C.coral)), txt: 'El ' + a[0] + ' <b>cede</b> su electrón y el ' + b[0] + ' lo <b>recibe</b>.' });

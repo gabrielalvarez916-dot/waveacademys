@@ -1,0 +1,241 @@
+{
+ "slug": "cni2-m10-n3",
+ "step_id": "06928789-f6f0-4466-b42e-afc8ab700881",
+ "materia": "Ciencias Naturales Integradas II",
+ "titulo": "Enlace covalente: compartir",
+ "sub": "Ciencias Naturales Integradas II · Misión 10 · Nivel 3",
+ "escenas": [
+  {
+   "t": "reto",
+   "voz": [
+    "Un reto.",
+    "Dos átomos necesitan un electrón y ninguno quiere cederlo.",
+    "¿Qué pueden hacer? Compartir un par entre los dos."
+   ],
+   "texto": "Dos átomos quieren un electrón más y ninguno quiere soltar el suyo. ¿Cómo lo resuelven?",
+   "segundos": 8,
+   "respuesta": "Comparten un par",
+   "emoji": "🤲",
+   "titulo": "ENLACE COVALENTE",
+   "sub": "usar entre dos"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Esa solución es el *enlace covalente*.",
+    "Es típico entre no metales."
+   ],
+   "palabra": "Enlace covalente",
+   "texto": "Unión en la que dos átomos comparten uno o más pares de electrones",
+   "emoji": "🔗"
+  },
+  {
+   "t": "historieta",
+   "voz": [
+    "Cada hidrógeno tiene un solo electrón y le falta uno para completar su capa.",
+    "Entonces juntan los dos en un par común.",
+    "Así cada uno cuenta dos electrones y queda con la capa completa."
+   ],
+   "titulo": "DOS HIDRÓGENOS",
+   "vinetas": [
+    {
+     "emojis": [
+      "⚪",
+      "⚪"
+     ],
+     "txt": "Cada uno con un electrón",
+     "quien": "Antes"
+    },
+    {
+     "emojis": [
+      "🤝"
+     ],
+     "txt": "Juntan los dos",
+     "quien": "Acuerdo"
+    },
+    {
+     "emojis": [
+      "🔗"
+     ],
+     "txt": "Cada uno cuenta dos",
+     "quien": "Unidos"
+    }
+   ]
+  },
+  {
+   "t": "escala",
+   "voz": [
+    "Según cuántos pares se comparten cambia el nombre. Con un par el enlace es simple.",
+    "Con dos pares es doble.",
+    "Con tres es triple, como en el nitrógeno del aire, que por eso cuesta mucho separar."
+   ],
+   "titulo": "PARES COMPARTIDOS",
+   "items": [
+    {
+     "txt": "Simple: un par",
+     "emoji": "➖",
+     "valor": 1
+    },
+    {
+     "txt": "Doble: dos pares",
+     "emoji": "🟰",
+     "valor": 2
+    },
+    {
+     "txt": "Triple: tres pares",
+     "emoji": "≡",
+     "valor": 3
+    }
+   ]
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Los átomos unidos así forman una *molécula*.",
+    "El agua es una molécula con un oxígeno y dos hidrógenos."
+   ],
+   "palabra": "Molécula",
+   "texto": "Grupo de átomos unidos por enlaces covalentes que se comporta como una unidad",
+   "emoji": "💧"
+  },
+  {
+   "t": "quiz4",
+   "voz": [
+    "Pregunta de colores sobre el agua. El oxígeno tiene seis electrones externos y le faltan dos.",
+    "¿Cuántos enlaces forma?",
+    "Dos, uno con cada hidrógeno, y por eso la fórmula es H dos O."
+   ],
+   "pregunta": "¿Cuántos enlaces forma el oxígeno en el agua?",
+   "opciones": [
+    "Dos",
+    "Uno",
+    "Seis",
+    "Ocho"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "texto",
+   "voz": [
+    "Leamos una fórmula de arriba hacia abajo.",
+    "En C H cuatro hay un carbono.",
+    "Y hay cuatro hidrógenos.",
+    "El número chico indica cuántos átomos hay del elemento que está antes."
+   ],
+   "oracion": "La fórmula CH4 tiene un carbono y cuatro hidrógenos.",
+   "marcas": [
+    {
+     "desde": 2,
+     "hasta": 2,
+     "etiqueta": "fórmula",
+     "color": "#00897B"
+    },
+    {
+     "desde": 4,
+     "hasta": 5,
+     "etiqueta": "uno",
+     "color": "#E65100"
+    },
+    {
+     "desde": 7,
+     "hasta": 8,
+     "etiqueta": "cuatro",
+     "color": "#1565C0"
+    }
+   ]
+  },
+  {
+   "t": "transforma",
+   "voz": [
+    "Armemos la molécula paso a paso. Primero está el oxígeno solo, al que le faltan dos.",
+    "Llega un hidrógeno y comparten un par.",
+    "Llega otro hidrógeno y comparten otro par. Atención: la sal no se arma así, porque es una red de iones."
+   ],
+   "titulo": "CÓMO SE ARMA EL AGUA",
+   "pasos": [
+    {
+     "txt": "O solo: le faltan 2"
+    },
+    {
+     "txt": "Se acerca un H",
+     "nota": "comparte un par"
+    },
+    {
+     "txt": "Se acerca otro H",
+     "nota": "H2O completa"
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Llamar covalente a la unión de un metal con un no metal.",
+    "Leer mal el número chico.",
+    "Y pedirle ocho electrones al hidrógeno."
+   ],
+   "items": [
+    {
+     "mal": "Unir un metal y un no metal como covalente",
+     "bien": "Suele ser iónico"
+    },
+    {
+     "mal": "Leer el 2 como dos moléculas",
+     "bien": "Son dos átomos"
+    },
+    {
+     "mal": "Creer que el hidrógeno busca ocho",
+     "bien": "Se completa con dos"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Qué hacen con los electrones?",
+    "Los comparten."
+   ],
+   "pregunta": "¿Qué hacen los átomos en un enlace covalente?",
+   "opciones": [
+    "Comparten electrones",
+    "Ceden protones",
+    "Se vuelven iones"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos. Antes de practicar, fijate que cada átomo cuenta como propios los electrones compartidos.",
+    "En el enlace *covalente* se comparten pares.",
+    "Ocurre entre no metales.",
+    "Puede ser simple, doble o triple.",
+    "Y forma moléculas.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "COVALENTE",
+     "se comparte"
+    ],
+    [
+     "NO METALES",
+     "lo usan"
+    ],
+    [
+     "SIMPLE A TRIPLE",
+     "uno a tres pares"
+    ],
+    [
+     "MOLÉCULA",
+     "unidad"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}
