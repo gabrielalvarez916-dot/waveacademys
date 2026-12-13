@@ -1,0 +1,255 @@
+{
+ "slug": "geo1-m5-n1",
+ "step_id": "f90b786a-37cf-4512-b067-1f4c75da29e9",
+ "materia": "Geografía I",
+ "titulo": "Densidad y distribución de la población",
+ "sub": "Geografía I · Misión 5 · Nivel 1",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Sofi cuenta que en la ruta pasó horas sin ver casi a nadie.",
+    "Su amigo le pregunta cómo era la ciudad.",
+    "Allá, en cambio,",
+    "había gente por todas partes."
+   ],
+   "contacto": {
+    "nombre": "Sofi",
+    "emoji": "🧑"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "En mi viaje vi kilómetros vacíos"
+    },
+    {
+     "yo": true,
+     "txt": "¿Y en la ciudad? 🏙️"
+    },
+    {
+     "yo": false,
+     "txt": "Allá no entraba un alfiler"
+    }
+   ],
+   "titulo": "DOS PAISAJES",
+   "sub": "en el mismo viaje"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Para comparar usamos la *densidad de población*.",
+    "Es el promedio de habitantes que hay por cada kilómetro cuadrado de un territorio."
+   ],
+   "palabra": "Densidad de población",
+   "texto": "Cantidad promedio de habitantes por cada kilómetro cuadrado de un territorio",
+   "emoji": "🧍"
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "Comparemos tres países.",
+    "Mongolia tiene una densidad bajísima, con enormes estepas.",
+    "Argentina tiene densidad baja y un reparto muy desigual.",
+    "Bangladesh supera los mil habitantes por kilómetro cuadrado en sus llanuras."
+   ],
+   "titulo": "TRES CASOS",
+   "columnas": [
+    "País",
+    "Densidad",
+    "Cómo es"
+   ],
+   "filas": [
+    [
+     "Mongolia",
+     "muy baja",
+     "estepa"
+    ],
+    [
+     "Argentina",
+     "baja",
+     "desigual"
+    ],
+    [
+     "Bangladesh",
+     "muy alta",
+     "llanuras"
+    ]
+   ]
+  },
+  {
+   "t": "zoom",
+   "voz": [
+    "¿Qué atrae población? Empecemos por el agua para beber y regar.",
+    "Sigue el suelo que permite cultivar.",
+    "Los puertos y caminos facilitan el comercio.",
+    "Y las ciudades ofrecen empleo."
+   ],
+   "niveles": [
+    {
+     "emoji": "💧",
+     "txt": "Agua disponible"
+    },
+    {
+     "emoji": "🌾",
+     "txt": "Suelo fértil"
+    },
+    {
+     "emoji": "⚓",
+     "txt": "Puertos y caminos"
+    },
+    {
+     "emoji": "🏭",
+     "txt": "Trabajo en la ciudad"
+    }
+   ]
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "También hay lugares difíciles para vivir.",
+    "Los desiertos tienen muy poca agua.",
+    "Las montañas altas tienen pendientes y aire pobre.",
+    "Las zonas polares son heladas.",
+    "Y las selvas muy densas complican los caminos."
+   ],
+   "titulo": "DONDE VIVE POCA GENTE",
+   "celdas": [
+    {
+     "cab": "DESIERTO",
+     "txt": "poca agua"
+    },
+    {
+     "cab": "MONTAÑA",
+     "txt": "pendientes"
+    },
+    {
+     "cab": "POLOS",
+     "txt": "mucho frío"
+    },
+    {
+     "cab": "SELVA",
+     "txt": "difícil acceso"
+    }
+   ]
+  },
+  {
+   "t": "clasificar",
+   "voz": [
+    "Clasifiquemos. El valle del Nilo concentra muchísima gente junto al río.",
+    "El Sahara está casi vacío. La costa de China está muy poblada.",
+    "Y la Antártida no tiene habitantes permanentes."
+   ],
+   "cajas": [
+    {
+     "cab": "ALTA",
+     "emoji": "🏙️"
+    },
+    {
+     "cab": "BAJA",
+     "emoji": "🏜️"
+    }
+   ],
+   "fichas": [
+    {
+     "txt": "Valle del Nilo",
+     "caja": 0
+    },
+    {
+     "txt": "Desierto de Sahara",
+     "caja": 1
+    },
+    {
+     "txt": "Costa de China",
+     "caja": 0
+    },
+    {
+     "txt": "Antártida",
+     "caja": 1
+    }
+   ]
+  },
+  {
+   "t": "vof",
+   "voz": [
+    "Verdadero o falso: la densidad dice dónde vive cada persona.",
+    "Es falso: es un promedio,",
+    "y dentro de un mismo país puede haber zonas repletas y otras vacías."
+   ],
+   "afirmacion": "La densidad muestra dónde está cada persona.",
+   "emoji": "📍",
+   "verdadero": false,
+   "explicacion": "Es solo un promedio."
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Un país con millones de personas puede tener baja densidad si es enorme.",
+    "El promedio esconde contrastes.",
+    "Y la distribución no se explica solo por la naturaleza."
+   ],
+   "items": [
+    {
+     "mal": "Confundir muchos habitantes con alta densidad",
+     "bien": "Depende del tamaño"
+    },
+    {
+     "mal": "Creer que el promedio es parejo",
+     "bien": "Hay contrastes"
+    },
+    {
+     "mal": "Culpar solo al clima",
+     "bien": "También pesa la historia"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Qué se divide?",
+    "La cantidad de habitantes."
+   ],
+   "pregunta": "¿Qué se divide por la superficie para hallar la densidad?",
+   "opciones": [
+    "La cantidad de habitantes",
+    "La cantidad de ríos",
+    "La cantidad de ciudades"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos. Antes de practicar, pensá en el lugar donde vivís y anotá dos razones por las que se pobló y una dificultad que tenga para recibir más gente.",
+    "La *densidad* es un promedio por kilómetro cuadrado.",
+    "El agua y el trabajo atraen.",
+    "El frío y la sequía frenan.",
+    "Y hay contrastes.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "DENSIDAD",
+     "habitantes por km²"
+    ],
+    [
+     "ATRAE",
+     "agua y trabajo"
+    ],
+    [
+     "FRENA",
+     "frío o sequía"
+    ],
+    [
+     "PROMEDIO",
+     "oculta contrastes"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

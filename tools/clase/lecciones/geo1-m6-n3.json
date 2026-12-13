@@ -1,0 +1,235 @@
+{
+ "slug": "geo1-m6-n3",
+ "step_id": "b0c268c4-c7b6-4f48-a285-faa2d7c7c438",
+ "materia": "Geografía I",
+ "titulo": "Políticas migratorias",
+ "sub": "Geografía I · Misión 6 · Nivel 3",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Leo cuenta que su prima quiere estudiar en otro país.",
+    "Su amiga pregunta si puede entrar y listo.",
+    "Él le explica que necesita un permiso.",
+    "Cada Estado decide cuáles exige y cuánto tiempo permite quedarse."
+   ],
+   "contacto": {
+    "nombre": "Leo",
+    "emoji": "🧑"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "Mi prima quiere estudiar afuera"
+    },
+    {
+     "yo": true,
+     "txt": "¿Puede entrar y listo?"
+    },
+    {
+     "yo": false,
+     "txt": "No, necesita un permiso"
+    }
+   ],
+   "titulo": "REGLAS DE ENTRADA",
+   "sub": "cambian según el país"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "La *política migratoria* es el conjunto de reglas con las que un Estado decide quién puede entrar,",
+    "quedarse y trabajar."
+   ],
+   "palabra": "Política migratoria",
+   "texto": "Conjunto de reglas y acciones con las que un Estado ordena quién entra, se queda o trabaja",
+   "emoji": "📜"
+  },
+  {
+   "t": "escala",
+   "voz": [
+    "Hay distintos grados. En algunas regiones los ciudadanos se mueven casi libremente, como en buena parte de Europa.",
+    "Lo más común es pedir requisitos.",
+    "En otros casos la entrada está muy limitada."
+   ],
+   "titulo": "UNA ESCALA DE APERTURA",
+   "items": [
+    {
+     "txt": "Libre circulación",
+     "emoji": "🟢",
+     "valor": 1
+    },
+    {
+     "txt": "Con requisitos",
+     "emoji": "🟡",
+     "valor": 2
+    },
+    {
+     "txt": "Muy restringida",
+     "emoji": "🔴",
+     "valor": 3
+    }
+   ]
+  },
+  {
+   "t": "dilema",
+   "voz": [
+    "Un gobierno tiene que decidir qué hacer con personas que ya viven en el país sin papeles.",
+    "Puede regularizarlas, y así trabajan con derechos e impuestos.",
+    "O puede expulsarlas, con costos humanos y económicos."
+   ],
+   "situacion": "Personas sin papeles",
+   "emoji": "🗂️",
+   "a": {
+    "txt": "Regularizar",
+    "consecuencia": "Trabajo con derechos",
+    "emoji": "📝"
+   },
+   "b": {
+    "txt": "Expulsar",
+    "consecuencia": "Costos humanos",
+    "emoji": "🚫"
+   }
+  },
+  {
+   "t": "linea",
+   "voz": [
+    "Las reglas cambian con el tiempo. En 1951 se firmó la convención sobre los refugiados.",
+    "En 1967 Canadá empezó a elegir migrantes con un sistema de puntos, que suma estudios, idioma y experiencia.",
+    "En 1995 varios países europeos empezaron a quitar controles entre sus fronteras."
+   ],
+   "titulo": "CAMBIOS EN LAS REGLAS",
+   "eventos": [
+    {
+     "fecha": "1951",
+     "txt": "Refugio",
+     "emoji": "🛟"
+    },
+    {
+     "fecha": "1967",
+     "txt": "Puntos",
+     "emoji": "🍁"
+    },
+    {
+     "fecha": "1995",
+     "txt": "Schengen",
+     "emoji": "🇪🇺"
+    }
+   ]
+  },
+  {
+   "t": "pasos",
+   "voz": [
+    "Muchas veces se necesita una visa.",
+    "Primero se averiguan los requisitos.",
+    "Segundo, se juntan documentos como el pasaporte.",
+    "Tercero, se presentan ante el consulado.",
+    "Cuarto, se espera la respuesta, que puede ser positiva o negativa."
+   ],
+   "titulo": "CÓMO SE PIDE UNA VISA",
+   "items": [
+    "Averiguar requisitos",
+    "Juntar papeles",
+    "Presentarlos",
+    "Esperar respuesta"
+   ]
+  },
+  {
+   "t": "corrige",
+   "voz": [
+    "Revisemos tres ideas. Cerrar no frena todos los cruces,",
+    "a veces cambia las rutas por otras más peligrosas.",
+    "Abrir también exige planificar servicios.",
+    "Y además del permiso, importa la integración."
+   ],
+   "titulo": "MÁS PRECISIÓN",
+   "cambios": [
+    {
+     "antes": "cerrar frena todo cruce",
+     "despues": "cambia las rutas",
+     "motivo": "Puede haber riesgos"
+    },
+    {
+     "antes": "abrir no tiene costos",
+     "despues": "exige servicios",
+     "motivo": "Hay que planificar"
+    },
+    {
+     "antes": "solo importa el permiso",
+     "despues": "también la integración",
+     "motivo": "Escuela e idioma"
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Presentar el debate como si hubiera una única salida.",
+    "Suponer que las reglas son idénticas en todo el mundo.",
+    "Y discutir solo con impresiones, sin datos."
+   ],
+   "items": [
+    {
+     "mal": "Creer que hay una sola política posible",
+     "bien": "Hay varias"
+    },
+    {
+     "mal": "Pensar que es igual en todos lados",
+     "bien": "Cada Estado decide"
+    },
+    {
+     "mal": "Opinar sin datos",
+     "bien": "Conviene mirar cifras"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Quién las fija?",
+    "El Estado."
+   ],
+   "pregunta": "¿Quién decide las reglas de ingreso a un país?",
+   "opciones": [
+    "El Estado de ese país",
+    "Cada viajero",
+    "La aerolínea"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos. Antes de practicar, buscá qué requisitos pide un país que te gustaría conocer y anotá uno.",
+    "El Estado pone las *reglas*.",
+    "La visa es un permiso.",
+    "Integrar importa.",
+    "Y el debate tiene varias miradas.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "REGLAS",
+     "las fija el Estado"
+    ],
+    [
+     "VISA",
+     "permiso de entrada"
+    ],
+    [
+     "INTEGRAR",
+     "idioma y escuela"
+    ],
+    [
+     "DEBATE",
+     "varias miradas"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

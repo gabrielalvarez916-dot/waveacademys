@@ -1,0 +1,240 @@
+{
+ "slug": "geo1-m5-n4",
+ "step_id": "af6d8eff-c7d3-4b74-9245-f90c9090566a",
+ "materia": "Geografía I",
+ "titulo": "Envejecimiento y bono demográfico",
+ "sub": "Geografía I · Misión 5 · Nivel 4",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Nico cuenta que su club abrió un gimnasio para personas mayores.",
+    "Su amiga se sorprende.",
+    "Él le responde que cada vez hay más gente grande.",
+    "Y no pasa solo en su barrio: ocurre en muchas ciudades del mundo."
+   ],
+   "contacto": {
+    "nombre": "Nico",
+    "emoji": "🧑"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "En el club ahora hay gym para mayores"
+    },
+    {
+     "yo": true,
+     "txt": "¿Tantos abuelos hay? 👵"
+    },
+    {
+     "yo": false,
+     "txt": "Cada vez más"
+    }
+   ],
+   "titulo": "UN CAMBIO",
+   "sub": "que se ve en el barrio"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Eso se llama *envejecimiento demográfico*.",
+    "Significa que las personas mayores son una parte cada vez más grande del total."
+   ],
+   "palabra": "Envejecimiento demográfico",
+   "texto": "Aumento de la proporción de personas mayores dentro del total de una población",
+   "emoji": "👵"
+  },
+  {
+   "t": "venn",
+   "voz": [
+    "La niñez necesita sobre todo escuelas y vacunas.",
+    "La vejez requiere cuidados y jubilaciones.",
+    "Las dos tienen algo en común.",
+    "Ambas necesitan atención de la salud."
+   ],
+   "a": "NIÑEZ",
+   "b": "VEJEZ",
+   "itemsA": [
+    "escuelas",
+    "vacunas"
+   ],
+   "itemsB": [
+    "cuidados",
+    "jubilaciones"
+   ],
+   "ambos": [
+    "salud"
+   ]
+  },
+  {
+   "t": "causas",
+   "voz": [
+    "¿Por qué envejece una población?",
+    "Porque nacen menos bebés.",
+    "Porque las personas viven más años.",
+    "A veces porque se van muchos jóvenes.",
+    "Y porque mejora la atención médica."
+   ],
+   "causa": {
+    "txt": "Población que envejece",
+    "emoji": "👵"
+   },
+   "items": [
+    {
+     "txt": "nacen menos",
+     "emoji": "👶"
+    },
+    {
+     "txt": "se vive más",
+     "emoji": "🩺"
+    },
+    {
+     "txt": "emigran jóvenes",
+     "emoji": "🧳"
+    },
+    {
+     "txt": "mejor salud",
+     "emoji": "💊"
+    }
+   ]
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "Ese cambio trae desafíos y oportunidades.",
+    "Hacen falta más servicios de cuidado.",
+    "Las ciudades tienen que ser accesibles.",
+    "El sistema de jubilaciones recibe más presión.",
+    "Y las personas mayores aportan experiencia y tiempo."
+   ],
+   "titulo": "QUÉ CAMBIA",
+   "celdas": [
+    {
+     "cab": "CUIDADOS",
+     "txt": "más demanda"
+    },
+    {
+     "cab": "CIUDAD",
+     "txt": "accesible"
+    },
+    {
+     "cab": "JUBILACIÓN",
+     "txt": "más presión"
+    },
+    {
+     "cab": "APORTE",
+     "txt": "experiencia"
+    }
+   ]
+  },
+  {
+   "t": "balanza",
+   "voz": [
+    "¿Qué es el bono demográfico?",
+    "Es una etapa con muchas personas en edad de trabajar.",
+    "Y relativamente pocos niños y mayores que dependen de ellas."
+   ],
+   "izq": {
+    "cab": "TRABAJAN",
+    "items": [
+     "muchos"
+    ]
+   },
+   "der": {
+    "cab": "DEPENDEN",
+    "items": [
+     "pocos"
+    ]
+   },
+   "gana": "izq"
+  },
+  {
+   "t": "pistas",
+   "voz": [
+    "¿Qué país es? Primera pista,",
+    "está en Asia y es un conjunto de islas.",
+    "Segunda, su gente vive muchos años.",
+    "Tercera,",
+    "casi tres de cada diez habitantes tienen sesenta y cinco o más."
+   ],
+   "problema": "¿Qué país es?",
+   "pistas": [
+    "Islas de Asia",
+    "Vida muy larga",
+    "Casi 3 de cada 10"
+   ],
+   "respuesta": "Japón"
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Mirar a las personas mayores solo como un gasto.",
+    "Creer que el bono produce riqueza solo, sin empleo ni educación.",
+    "Y olvidar que esa ventana se cierra."
+   ],
+   "items": [
+    {
+     "mal": "Ver a los mayores como carga",
+     "bien": "También aportan"
+    },
+    {
+     "mal": "Creer que el bono es automático",
+     "bien": "Hace falta empleo"
+    },
+    {
+     "mal": "Pensar que dura para siempre",
+     "bien": "Es una etapa"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Cuándo ocurre?",
+    "Cuando hay muchas personas en edad de trabajar."
+   ],
+   "pregunta": "¿Cuándo hay bono demográfico?",
+   "opciones": [
+    "Muchos en edad de trabajar",
+    "Muchos bebés y pocos adultos",
+    "Casi todos jubilados"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos. Antes de practicar, conversá con una persona mayor sobre qué le haría más fácil la vida en tu barrio.",
+    "Hay más *mayores*.",
+    "Se necesitan cuidados.",
+    "El bono es una etapa con muchos trabajadores.",
+    "Y se aprovecha con empleo.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "MAYORES",
+     "cada vez más"
+    ],
+    [
+     "CUIDADOS",
+     "nuevas tareas"
+    ],
+    [
+     "BONO",
+     "muchos trabajan"
+    ],
+    [
+     "OPORTUNIDAD",
+     "con empleo"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}
