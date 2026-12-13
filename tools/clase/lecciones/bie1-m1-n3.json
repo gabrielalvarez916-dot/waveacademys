@@ -1,0 +1,389 @@
+{
+ "slug": "bie1-m1-n3",
+ "step_id": "20728589-ab05-4e34-a078-ced0c57fdd5f",
+ "materia": "Bienestar I",
+ "titulo": "Del lugar donde vivo al planeta",
+ "sub": "Bienestar I · Misión 1 · Nivel 3",
+ "escenas": [
+  {
+   "t": "historia",
+   "voz": [
+    "Tobías cambia la pila del control remoto.",
+    "La vieja ya no sirve.",
+    "Piensa en tirarla con el resto de la basura.",
+    "Antes quiere saber hasta dónde puede llegar."
+   ],
+   "personaje": {
+    "nombre": "Tobías",
+    "emoji": "🧑"
+   },
+   "lugar": "en la cocina de su casa",
+   "lineas": [
+    "Se agotó la pila del control",
+    "¿La tiro con la basura?",
+    "¿A dónde va a parar?"
+   ],
+   "titulo": "UNA PILA",
+   "sub": "y un viaje muy largo"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "La escala es desde qué distancia observamos.",
+    "Cambia lo que vemos y también quién tiene herramientas para actuar."
+   ],
+   "palabra": "Escala",
+   "texto": "El tamaño del espacio que elegimos mirar para entender un problema",
+   "emoji": "🔭"
+  },
+  {
+   "t": "escalazoom",
+   "voz": [
+    "Empezamos en la casa, donde decide la familia.",
+    "Si va a la basura común, llega a un depósito a cielo abierto.",
+    "Desde allí puede pasar al suelo y al agua de toda una región.",
+    "Y la fabricación y el descarte conectan países enteros."
+   ],
+   "titulo": "EL VIAJE DE UNA PILA",
+   "escalas": [
+    {
+     "nombre": "casa",
+     "fondo": "barrio",
+     "objetos": [
+      [
+       "🏠",
+       90,
+       152,
+       56
+      ],
+      [
+       "🚶",
+       200,
+       168,
+       42
+      ],
+      [
+       "🗑️",
+       262,
+       176,
+       36
+      ]
+     ],
+     "ve": "Una pila usada en el cesto de la cocina",
+     "actua": "La familia: puede guardarla aparte"
+    },
+    {
+     "nombre": "basural",
+     "fondo": "campo",
+     "objetos": [
+      [
+       "🗑️",
+       90,
+       170,
+       40
+      ],
+      [
+       "🚌",
+       190,
+       160,
+       44
+      ],
+      [
+       "🏘️",
+       300,
+       128,
+       40
+      ],
+      [
+       "🛍️",
+       196,
+       206,
+       30
+      ]
+     ],
+     "ve": "Las pilas se oxidan entre los residuos a cielo abierto",
+     "actua": "El municipio: recolección especial"
+    },
+    {
+     "nombre": "región",
+     "fondo": "sierra",
+     "objetos": [
+      [
+       "🪣",
+       120,
+       180,
+       40
+      ],
+      [
+       "🌾",
+       200,
+       140,
+       40
+      ],
+      [
+       "🏘️",
+       305,
+       170,
+       40
+      ]
+     ],
+     "ve": "Sustancias que pasan al suelo y al agua subterránea",
+     "actua": "La provincia: reglas sobre residuos peligrosos"
+    },
+    {
+     "nombre": "planeta",
+     "fondo": "espacio",
+     "objetos": [
+      [
+       "🌍",
+       180,
+       120,
+       120
+      ],
+      [
+       "🏭",
+       310,
+       180,
+       40
+      ]
+     ],
+     "ve": "Se extraen metales en un país y se desechan en otro",
+     "actua": "Los países: acuerdos sobre fabricación y desecho"
+    }
+   ]
+  },
+  {
+   "t": "paisaje",
+   "voz": [
+    "El agua une lugares que parecen separados.",
+    "Arriba hay una cantera que deja tierra suelta.",
+    "Más abajo están las huertas.",
+    "El barrio recibe el barro.",
+    "Y en el puente todo se acumula. Eso es compartir una cuenca."
+   ],
+   "titulo": "AGUAS ARRIBA Y ABAJO",
+   "fondo": "sierra",
+   "items": [
+    {
+     "o": [
+      "⛰️",
+      "Cantera",
+      46,
+      82,
+      42
+     ],
+     "cab": "Cantera",
+     "txt": "Arriba remueve piedra y afloja el terreno"
+    },
+    {
+     "o": [
+      "🌾",
+      "Huertas",
+      130,
+      140,
+      40
+     ],
+     "cab": "Huertas",
+     "txt": "En el medio toman agua para regar"
+    },
+    {
+     "o": [
+      "🏘️",
+      "Barrio",
+      225,
+      165,
+      42
+     ],
+     "cab": "Barrio",
+     "txt": "Abajo recibe el barro tras las tormentas"
+    },
+    {
+     "o": [
+      "🌉",
+      "Puente",
+      300,
+      196,
+      44
+     ],
+     "cab": "Puente",
+     "txt": "El sedimento se junta y sube el nivel"
+    }
+   ]
+  },
+  {
+   "t": "linea",
+   "voz": [
+    "En el cesto parece algo mínimo.",
+    "En el basural se suman miles.",
+    "El agua reparte los restos.",
+    "Y lo que hacemos millones termina siendo un tema mundial."
+   ],
+   "titulo": "CÓMO SE AGRANDA UN PROBLEMA",
+   "eventos": [
+    {
+     "fecha": "1",
+     "txt": "Un cesto en casa",
+     "emoji": "🗑️"
+    },
+    {
+     "fecha": "2",
+     "txt": "Un basural del pueblo",
+     "emoji": "🚚"
+    },
+    {
+     "fecha": "3",
+     "txt": "El agua de la región",
+     "emoji": "💧"
+    },
+    {
+     "fecha": "4",
+     "txt": "Un tema del mundo",
+     "emoji": "🌍"
+    }
+   ]
+  },
+  {
+   "t": "clasificar",
+   "voz": [
+    "Cada acción tiene su escala. En lo local caben un punto de recolección y una charla.",
+    "En lo global, un tratado entre países.",
+    "También reglas para las fábricas que venden en todo el mundo."
+   ],
+   "cajas": [
+    {
+     "cab": "Local",
+     "emoji": "🏘️"
+    },
+    {
+     "cab": "Global",
+     "emoji": "🌍"
+    }
+   ],
+   "fichas": [
+    {
+     "txt": "Recolectar pilas",
+     "caja": 0
+    },
+    {
+     "txt": "Charla escolar",
+     "caja": 0
+    },
+    {
+     "txt": "Tratado mundial",
+     "caja": 1
+    },
+    {
+     "txt": "Norma a fábricas",
+     "caja": 1
+    }
+   ]
+  },
+  {
+   "t": "causas",
+   "voz": [
+    "Una pila es un residuo especial. Adentro guarda metales.",
+    "Con la humedad, su cubierta se oxida y se abre.",
+    "La lluvia arrastra lo que sale hacia abajo.",
+    "Y esas sustancias permanecen durante muchos años.",
+    "Por eso conviene juntarla aparte."
+   ],
+   "causa": {
+    "txt": "Pila en la basura",
+    "emoji": "🔋"
+   },
+   "items": [
+    {
+     "txt": "Tiene metales",
+     "emoji": "⚙️"
+    },
+    {
+     "txt": "Se corroe la cubierta",
+     "emoji": "🟤"
+    },
+    {
+     "txt": "La lluvia la lava",
+     "emoji": "🌧️"
+    },
+    {
+     "txt": "Tarda muchísimo",
+     "emoji": "⏳"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Hay agua afectada y ninguna fuente a la vista.",
+    "Pensá en el recorrido del río.",
+    "El origen puede estar lejos, en un lugar más alto de la misma cuenca."
+   ],
+   "pregunta": "Un pueblo encuentra metales en el agua y no tiene basural propio. ¿Dónde conviene mirar?",
+   "opciones": [
+    "En toda la cuenca, sobre todo aguas arriba",
+    "Solo en sus propias cocinas",
+    "En ningún lado"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos frases que escuchamos mucho.",
+    "Lo pequeño se multiplica por la cantidad de gente.",
+    "Y los problemas del planeta se arman con decisiones de cada lugar."
+   ],
+   "items": [
+    {
+     "mal": "Una pila no cambia nada",
+     "bien": "Se suma a millones de otras"
+    },
+    {
+     "mal": "Lo global no me toca",
+     "bien": "Empieza con decisiones cercanas"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Hacé el mismo viaje con otro objeto.",
+    "Empezá cerca y andá tomando distancia.",
+    "En cada parada preguntate quién puede hacer algo."
+   ],
+   "texto": "Elegí un objeto que vayas a descartar y contá su viaje en tres escalas, con alguien que pueda actuar en cada una.",
+   "segundos": 25,
+   "respuesta": "Una botella: la cuadra con los vecinos, el río con el municipio y el mar con los países",
+   "emoji": "🧭",
+   "titulo": "TU TURNO",
+   "sub": "seguir un objeto"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Tobías ya no la tira sin pensar.",
+    "La escala local es lo cercano.",
+    "La regional comparte ríos y suelos.",
+    "La global reúne a todo el planeta.",
+    "Actuar bien pide mirar las tres."
+   ],
+   "items": [
+    [
+     "LOCAL",
+     "mi entorno"
+    ],
+    [
+     "REGIONAL",
+     "una cuenca"
+    ],
+    [
+     "GLOBAL",
+     "el planeta"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

@@ -1,0 +1,371 @@
+{
+ "slug": "bie1-m2-n4",
+ "step_id": "53b3ffb5-5909-4b9e-b13b-d7b1783dd523",
+ "materia": "Bienestar I",
+ "titulo": "Cómo cambió el ambiente de mi lugar",
+ "sub": "Bienestar I · Misión 2 · Nivel 4",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "En el grupo familiar aparece una foto antigua.",
+    "Cuesta reconocer el lugar.",
+    "Alguien pregunta si es ahí mismo.",
+    "No hay un solo edificio.",
+    "Donde hoy se camina por cemento antes había arena y plantas."
+   ],
+   "contacto": {
+    "nombre": "Familia",
+    "emoji": "👨‍👩‍👧"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "Encontré una foto de la playa"
+    },
+    {
+     "yo": false,
+     "txt": "¿Eso es acá?"
+    },
+    {
+     "yo": true,
+     "txt": "No se ve ni un edificio"
+    },
+    {
+     "yo": false,
+     "txt": "Eran todos médanos"
+    }
+   ],
+   "titulo": "UNA FOTO VIEJA",
+   "sub": "y muchas preguntas"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Un cambio ambiental se nota al comparar el mismo sitio en momentos distintos.",
+    "Puede venir de procesos naturales, de decisiones humanas o de ambos."
+   ],
+   "palabra": "Cambio ambiental",
+   "texto": "Modificación de un lugar en el tiempo, en su naturaleza o sus construcciones",
+   "emoji": "⏳"
+  },
+  {
+   "t": "cortina",
+   "voz": [
+    "Hace ochenta años había médanos con vegetación y animales.",
+    "Cuarenta años después aparecen casillas y botes.",
+    "Hoy hay torres, avenida y visitantes, y la playa es más angosta."
+   ],
+   "titulo": "EL MISMO PUNTO DE LA COSTA",
+   "fondo": "costa",
+   "epocas": [
+    {
+     "nombre": "hace 80 años",
+     "objetos": [
+      [
+       "🌳",
+       "Arbustos",
+       52,
+       166,
+       40
+      ],
+      [
+       "🌳",
+       "Arbustos",
+       270,
+       176,
+       34
+      ],
+      [
+       "🐢",
+       "Tortugas",
+       160,
+       196,
+       34
+      ],
+      [
+       "🕊️",
+       "Aves",
+       240,
+       58,
+       32
+      ]
+     ],
+     "cab": "Solo médanos",
+     "txt": "Plantas que sujetan la arena y fauna en la playa"
+    },
+    {
+     "nombre": "hace 40 años",
+     "objetos": [
+      [
+       "🌳",
+       "Arbustos",
+       52,
+       166,
+       40
+      ],
+      [
+       "🏠",
+       "Casillas",
+       176,
+       170,
+       38
+      ],
+      [
+       "⛵",
+       "Botes",
+       110,
+       112,
+       36
+      ],
+      [
+       "🕊️",
+       "Aves",
+       240,
+       58,
+       32
+      ]
+     ],
+     "cab": "Primeras casas",
+     "txt": "Llegan pescadores y se abre un camino"
+    },
+    {
+     "nombre": "hoy",
+     "objetos": [
+      [
+       "🏙️",
+       "Torres",
+       70,
+       152,
+       56
+      ],
+      [
+       "🚗",
+       "Avenida",
+       180,
+       182,
+       38
+      ],
+      [
+       "🚶",
+       "Turistas",
+       286,
+       190,
+       36
+      ],
+      [
+       "🛍️",
+       "Bolsas",
+       130,
+       206,
+       22
+      ]
+     ],
+     "cab": "Balneario",
+     "txt": "Torres, asfalto y mucha gente en verano"
+    }
+   ]
+  },
+  {
+   "t": "venn",
+   "voz": [
+    "Comparemos sin apurar conclusiones. Se fueron los médanos y las tortugas.",
+    "Llegaron torres y asfalto.",
+    "Siguen el mar y el viento.",
+    "Mirar lo que permanece también informa."
+   ],
+   "a": "Antes",
+   "b": "Hoy",
+   "itemsA": [
+    "médanos",
+    "tortugas"
+   ],
+   "itemsB": [
+    "torres",
+    "asfalto"
+   ],
+   "ambos": [
+    "mar",
+    "viento"
+   ]
+  },
+  {
+   "t": "bloques",
+   "voz": [
+    "El pasado se arma con varias fuentes.",
+    "Las fotos muestran la imagen.",
+    "Los planos, las parcelas.",
+    "Los diarios registran hechos.",
+    "Y los vecinos cuentan la vida cotidiana."
+   ],
+   "titulo": "CON QUÉ RECONSTRUIRLO",
+   "items": [
+    {
+     "cab": "FOTOS",
+     "txt": "cómo se veía"
+    },
+    {
+     "cab": "PLANOS",
+     "txt": "qué se loteó"
+    },
+    {
+     "cab": "DIARIOS",
+     "txt": "qué pasó"
+    },
+    {
+     "cab": "VECINOS",
+     "txt": "cómo se vivía"
+    }
+   ]
+  },
+  {
+   "t": "balanza",
+   "voz": [
+    "Todo cambio tiene dos platos. De un lado hay trabajo y servicios.",
+    "Del otro, médanos y playa.",
+    "Quién ganó y quién perdió no es igual para todos."
+   ],
+   "izq": {
+    "cab": "SE GANÓ",
+    "items": [
+     "empleo",
+     "servicios"
+    ]
+   },
+   "der": {
+    "cab": "SE PERDIÓ",
+    "items": [
+     "médanos",
+     "playa ancha"
+    ]
+   },
+   "gana": "eq"
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "Para explicar esta playa hay que mirar dos motores. El viento y las mareas siempre movieron la arena de un lado a otro.",
+    "Las construcciones tapan médanos y frenan ese movimiento.",
+    "Sumados, explican por qué hoy la franja de arena es más angosta."
+   ],
+   "a": {
+    "cab": "NATURAL",
+    "texto": "viento y mareas mueven la arena",
+    "emoji": "🌬️"
+   },
+   "b": {
+    "cab": "HUMANO",
+    "texto": "obras que tapan y frenan",
+    "emoji": "🏗️"
+   },
+   "signo": "+"
+  },
+  {
+   "t": "linea",
+   "voz": [
+    "Ordenemos lo que contaron las fuentes. Primero hubo médanos sin construcciones.",
+    "Después llegaron las casillas de los pescadores.",
+    "Más tarde se trazó la avenida frente al mar.",
+    "Y al final aparecieron las torres y el turismo de verano."
+   ],
+   "titulo": "LA HISTORIA EN ORDEN",
+   "eventos": [
+    {
+     "fecha": "1",
+     "txt": "Médanos libres",
+     "emoji": "🏜️"
+    },
+    {
+     "fecha": "2",
+     "txt": "Primeras casillas",
+     "emoji": "🏠"
+    },
+    {
+     "fecha": "3",
+     "txt": "Se abre la avenida",
+     "emoji": "🛣️"
+    },
+    {
+     "fecha": "4",
+     "txt": "Torres y veraneo",
+     "emoji": "🏙️"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Hay que sostener lo que se dice.",
+    "Pensá qué pruebas servirían.",
+    "La comparación del mismo sitio con fuentes distintas es la más firme."
+   ],
+   "pregunta": "¿Qué permite afirmar mejor que un lugar cambió?",
+   "opciones": [
+    "Comparar imágenes y relatos del mismo punto",
+    "Una sola impresión de hoy",
+    "Suponer cómo debió ser"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos frases para revisar.",
+    "Lo que conocemos puede tener pocas décadas.",
+    "Y transformar no es siempre destruir: conviene mirar qué trajo y qué quitó."
+   ],
+   "items": [
+    {
+     "mal": "Siempre fue así",
+     "bien": "Muchos paisajes son recientes"
+    },
+    {
+     "mal": "Todo cambio es malo",
+     "bien": "Hay mejoras y pérdidas"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Hacé tu propia comparación.",
+    "Elegí un punto que puedas visitar.",
+    "Tres columnas alcanzan para empezar a contar la historia del lugar."
+   ],
+   "texto": "Buscá una foto antigua de tu zona o pedí que te describan una, y anotá qué apareció, qué desapareció y qué sigue.",
+   "segundos": 25,
+   "respuesta": "Apareció el asfalto, desapareció el baldío y sigue el árbol de la esquina",
+   "emoji": "📷",
+   "titulo": "TU TURNO",
+   "sub": "antes y ahora"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "La foto del grupo familiar abrió una investigación.",
+    "Se compara el mismo punto.",
+    "Se usan varias fuentes.",
+    "Y se mira qué se ganó, qué se perdió y para quién.",
+    "Así un recuerdo se vuelve historia del lugar."
+   ],
+   "items": [
+    [
+     "COMPARAR",
+     "el mismo punto"
+    ],
+    [
+     "FUENTES",
+     "más de una"
+    ],
+    [
+     "BALANCE",
+     "ganancias y pérdidas"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

@@ -1,0 +1,296 @@
+{
+ "slug": "bie1-m1-n1",
+ "step_id": "8630bb2f-030c-4a06-a428-a8a4fd853797",
+ "materia": "Bienestar I",
+ "titulo": "Naturaleza y ambiente",
+ "sub": "Bienestar I · Misión 1 · Nivel 1",
+ "escenas": [
+  {
+   "t": "noticia",
+   "voz": [
+    "En un balneario la playa se achicó de golpe.",
+    "Unos culpan al mar y otros a la rambla.",
+    "Para entenderlo hay que distinguir dos palabras que solemos mezclar."
+   ],
+   "cinta": "EN LA COSTA",
+   "titular": "Se quedaron sin playa en el balneario",
+   "bajada": "El mar avanzó justo donde se levantó la nueva rambla",
+   "emoji": "🏖️",
+   "titulo": "DOS PALABRAS",
+   "sub": "naturaleza y ambiente"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Naturaleza es lo que está y funciona sin que nadie lo fabrique.",
+    "Las olas, la arena, las gaviotas y el viento entran en este grupo."
+   ],
+   "palabra": "Naturaleza",
+   "texto": "Todo lo que existe y funciona sin que las personas lo hayan creado",
+   "emoji": "🌿"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Ambiente suma algo más: las personas.",
+    "Es la trama que se arma cuando la sociedad usa, modifica y sufre lo que pasa en un lugar."
+   ],
+   "palabra": "Ambiente",
+   "texto": "La relación entre la naturaleza y la sociedad, que se transforman una a otra",
+   "emoji": "🧩"
+  },
+  {
+   "t": "capasvivas",
+   "voz": [
+    "Miremos ese pueblo por partes.",
+    "Primero lo natural: la corriente, las tortugas y las gaviotas.",
+    "Después lo social: las casas, la rambla y la gente que llega.",
+    "Y entre una capa y otra aparecen relaciones. Ahí está el ambiente."
+   ],
+   "titulo": "UN PUEBLO JUNTO AL MAR",
+   "fondo": "costa",
+   "natural": [
+    [
+     "🌊",
+     "Corriente",
+     80,
+     116,
+     34
+    ],
+    [
+     "🐢",
+     "Tortugas",
+     136,
+     196,
+     32
+    ],
+    [
+     "🕊️",
+     "Gaviotas",
+     150,
+     56,
+     34
+    ]
+   ],
+   "social": [
+    [
+     "🏠",
+     "Casas",
+     48,
+     168,
+     38
+    ],
+    [
+     "🚗",
+     "Rambla",
+     236,
+     182,
+     36
+    ],
+    [
+     "🚶",
+     "Turistas",
+     312,
+     190,
+     34
+    ]
+   ],
+   "lazos": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "juntas": "La playa es las dos cosas a la vez"
+  },
+  {
+   "t": "paisaje",
+   "voz": [
+    "Cada intervención deja una huella.",
+    "Los edificios tapan el sol y suman desagües.",
+    "La rambla corta el camino de la arena.",
+    "Las plantas del médano la retienen.",
+    "Y los visitantes traen empleo, pero también basura."
+   ],
+   "titulo": "LO QUE TRAE CADA OBRA",
+   "fondo": "costa",
+   "items": [
+    {
+     "o": [
+      "🏙️",
+      "Edificios",
+      52,
+      168,
+      46
+     ],
+     "cab": "Edificios",
+     "txt": "Dan sombra a la arena y suman desagües al mar"
+    },
+    {
+     "o": [
+      "🚗",
+      "Rambla",
+      142,
+      184,
+      36
+     ],
+     "cab": "Rambla",
+     "txt": "Frena la arena que el viento movía"
+    },
+    {
+     "o": [
+      "🌳",
+      "Médano",
+      236,
+      172,
+      36
+     ],
+     "cab": "Médano fijo",
+     "txt": "Las plantas sujetan la arena y protegen"
+    },
+    {
+     "o": [
+      "🚶",
+      "Visitantes",
+      312,
+      192,
+      34
+     ],
+     "cab": "Visitantes",
+     "txt": "Dan trabajo al pueblo y dejan residuos"
+    }
+   ]
+  },
+  {
+   "t": "venn",
+   "voz": [
+    "Ordenemos en dos círculos. A un lado queda lo que ocurre solo.",
+    "Al otro, lo que organizan las personas.",
+    "En el medio, los lugares que comparten.",
+    "Ese cruce es justamente el ambiente."
+   ],
+   "a": "Naturaleza",
+   "b": "Sociedad",
+   "itemsA": [
+    "mareas",
+    "especies"
+   ],
+   "itemsB": [
+    "leyes",
+    "oficios"
+   ],
+   "ambos": [
+    "playa",
+    "río usado"
+   ]
+  },
+  {
+   "t": "contrarreloj",
+   "voz": [
+    "Probemos rápido, con cinco segundos por caso.",
+    "Un cometa lejano es naturaleza.",
+    "Una acequia que riega huertas ya es ambiente.",
+    "Un bosque desmontado para cultivar, también."
+   ],
+   "titulo": "¿NATURALEZA O AMBIENTE?",
+   "segundos": 5,
+   "items": [
+    {
+     "p": "Un cometa que pasa lejos",
+     "r": "naturaleza"
+    },
+    {
+     "p": "Una acequia que riega huertas",
+     "r": "ambiente"
+    },
+    {
+     "p": "Un bosque talado para sembrar",
+     "r": "ambiente"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "La pregunta parece fácil.",
+    "Pensalo un momento antes de elegir.",
+    "Sí hay ambiente: en la ciudad se respira, se toma agua y se decide qué hacer con cada cosa."
+   ],
+   "pregunta": "En una ciudad llena de cemento, ¿hay ambiente?",
+   "opciones": [
+    "Sí, porque hay personas, aire, agua y decisiones",
+    "No, solo existe en el campo",
+    "Solo si queda un árbol"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos ideas para revisar.",
+    "El ambiente incluye veredas, viviendas y reglas.",
+    "Y la naturaleza se modifica por sus propios procesos, además de por nosotros."
+   ],
+   "items": [
+    {
+     "mal": "Ambiente es lo verde",
+     "bien": "También son calles, casas y normas"
+    },
+    {
+     "mal": "La naturaleza no cambia",
+     "bien": "Cambia sola y también por nuestra acción"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Ahora mirá tu propia cuadra.",
+    "Buscá dos cosas naturales y dos construidas, sin apuro.",
+    "La relación entre ellas es lo más interesante: ahí empieza el ambiente."
+   ],
+   "texto": "Elegí un rincón de tu cuadra y nombrá dos cosas naturales, dos sociales y una relación entre ellas.",
+   "segundos": 25,
+   "respuesta": "Por ejemplo: la lluvia y el desagüe se cruzan cuando la calle se inunda",
+   "emoji": "🔎",
+   "titulo": "TU TURNO",
+   "sub": "mirar tu cuadra"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "La playa perdida ya se entiende mejor.",
+    "La naturaleza funciona por sí misma.",
+    "La sociedad usa, construye y decide.",
+    "El ambiente es la relación entre las dos.",
+    "Por eso para cuidarlo hay que mirar ambas."
+   ],
+   "items": [
+    [
+     "NATURALEZA",
+     "existe sola"
+    ],
+    [
+     "SOCIEDAD",
+     "usa y decide"
+    ],
+    [
+     "AMBIENTE",
+     "la relación"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

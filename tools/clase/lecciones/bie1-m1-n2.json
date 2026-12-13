@@ -1,0 +1,255 @@
+{
+ "slug": "bie1-m1-n2",
+ "step_id": "fb30042d-4cbe-46fe-b304-4ad1e90b42d3",
+ "materia": "Bienestar I",
+ "titulo": "Lo natural y lo social entrelazados",
+ "sub": "Bienestar I · Misión 1 · Nivel 2",
+ "escenas": [
+  {
+   "t": "gancho",
+   "voz": [
+    "En una zona de chacras los pozos empezaron a secarse.",
+    "La respuesta rápida fue bombear desde más hondo.",
+    "Lo que vino después sorprendió a todos."
+   ],
+   "grande": "EL POZO SECO",
+   "emoji": "💧",
+   "final": "y la bomba sigue encendida",
+   "titulo": "TODO UNIDO",
+   "sub": "cómo se encadenan los cambios"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Un sistema complejo tiene piezas unidas entre sí.",
+    "Si movés una, las demás responden, a veces de formas que nadie esperaba."
+   ],
+   "palabra": "Sistema complejo",
+   "texto": "Partes conectadas donde un cambio provoca efectos en muchas otras",
+   "emoji": "🕸️"
+  },
+  {
+   "t": "telarana",
+   "voz": [
+    "Sigamos el hilo desde el comienzo.",
+    "Con pocas lluvias aumenta la sequedad del suelo.",
+    "El suelo seco reduce las cosechas.",
+    "Para salvarlas crece el bombeo.",
+    "Ese bombeo baja el agua del pozo.",
+    "Y con menos agua hay que bombear todavía más."
+   ],
+   "titulo": "UNA SEQUÍA LARGA",
+   "nodos": [
+    [
+     "🌧️",
+     "Falta de lluvia"
+    ],
+    [
+     "🏜️",
+     "Suelo seco"
+    ],
+    [
+     "🌾",
+     "Cosechas"
+    ],
+    [
+     "🚜",
+     "Bombeo"
+    ],
+    [
+     "🪣",
+     "Agua en el pozo"
+    ]
+   ],
+   "lazos": [
+    [
+     0,
+     1,
+     "sube"
+    ],
+    [
+     1,
+     2,
+     "baja"
+    ],
+    [
+     2,
+     3,
+     "sube"
+    ],
+    [
+     3,
+     4,
+     "baja"
+    ],
+    [
+     4,
+     3,
+     "sube"
+    ]
+   ]
+  },
+  {
+   "t": "ciclo",
+   "voz": [
+    "Lo último forma una rueda que gira sola.",
+    "Primero el agua baja.",
+    "Entonces las familias cavan más hondo.",
+    "Sacan más cantidad.",
+    "Y el nivel vuelve a caer. A eso se lo llama realimentación."
+   ],
+   "titulo": "LA RUEDA QUE SE ALIMENTA",
+   "items": [
+    "Baja el agua",
+    "Se cava más",
+    "Se saca más",
+    "Baja otra vez"
+   ]
+  },
+  {
+   "t": "causas",
+   "voz": [
+    "El problema no tiene una sola causa.",
+    "Llovió menos que antes.",
+    "Creció la superficie con riego.",
+    "Nadie fija cuánto puede sacar cada uno.",
+    "Y los canales pierden agua por el camino."
+   ],
+   "causa": {
+    "txt": "Pozos secos",
+    "emoji": "🪣"
+   },
+   "items": [
+    {
+     "txt": "Menos lluvias",
+     "emoji": "🌦️"
+    },
+    {
+     "txt": "Más superficie regada",
+     "emoji": "🌾"
+    },
+    {
+     "txt": "Sin reglas de extracción",
+     "emoji": "📜"
+    },
+    {
+     "txt": "Canales que pierden",
+     "emoji": "🚰"
+    }
+   ]
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "No todos sufren igual.",
+    "Quien tiene un pozo poco profundo y pocos ahorros queda más expuesto que quien puede pagar una perforación nueva."
+   ],
+   "palabra": "Vulnerabilidad",
+   "texto": "Poca capacidad para resistir un daño y recuperarse",
+   "emoji": "🛖"
+  },
+  {
+   "t": "balanza",
+   "voz": [
+    "Comparemos dos salidas. Cavar más trae alivio inmediato.",
+    "Acordar turnos tarda, pero cuida el agua de todos.",
+    "A largo plazo pesa mucho más la segunda."
+   ],
+   "izq": {
+    "cab": "SOLO CAVAR MÁS",
+    "items": [
+     "alivia hoy",
+     "es rápido"
+    ]
+   },
+   "der": {
+    "cab": "ACORDAR EL USO",
+    "items": [
+     "cuida la napa",
+     "sirve a todos"
+    ]
+   },
+   "gana": "der"
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Atención a la cadena.",
+    "Tomate unos segundos para seguirla.",
+    "La solución elegida termina empeorando aquello que quería resolver."
+   ],
+   "pregunta": "Si se riega más para compensar la sequía y el pozo baja, ¿qué está pasando?",
+   "opciones": [
+    "La respuesta agrava el problema inicial",
+    "No hay ninguna conexión",
+    "La lluvia vuelve sola"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Cuidado con dos atajos.",
+    "Casi siempre hay más de una causa.",
+    "Y detrás de un fenómeno natural suele haber decisiones que cambian su impacto."
+   ],
+   "items": [
+    {
+     "mal": "Un problema, una causa",
+     "bien": "Suelen combinarse varias"
+    },
+    {
+     "mal": "Todo es culpa del clima",
+     "bien": "También pesan decisiones humanas"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Buscá un cambio conocido y seguí sus consecuencias.",
+    "Cada una lleva a la siguiente.",
+    "Si el final empuja de nuevo al comienzo, encontraste una realimentación."
+   ],
+   "texto": "Armá una cadena de tres eslabones a partir de un cambio en tu zona y marcá si vuelve al principio.",
+   "segundos": 25,
+   "respuesta": "Más autos, más demoras, menos colectivos y otra vez más autos",
+   "emoji": "🔗",
+   "titulo": "TU TURNO",
+   "sub": "encadenar efectos"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Volvamos a las chacras.",
+    "Todo forma un sistema.",
+    "Los efectos se encadenan.",
+    "Algunos regresan y refuerzan el origen.",
+    "No todos tienen la misma capacidad de aguantar.",
+    "Por eso las salidas se piensan en conjunto."
+   ],
+   "items": [
+    [
+     "SISTEMA",
+     "partes unidas"
+    ],
+    [
+     "CADENA",
+     "un efecto lleva a otro"
+    ],
+    [
+     "REALIMENTA",
+     "el final vuelve"
+    ],
+    [
+     "VULNERABLE",
+     "le cuesta más"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

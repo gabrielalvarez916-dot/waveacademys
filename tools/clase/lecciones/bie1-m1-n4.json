@@ -1,0 +1,381 @@
+{
+ "slug": "bie1-m1-n4",
+ "step_id": "8c2aa33f-6fcf-4826-894f-78e0d78c2842",
+ "materia": "Bienestar I",
+ "titulo": "Quién decide sobre el ambiente",
+ "sub": "Bienestar I · Misión 1 · Nivel 4",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "En el grupo de la laguna llega un mensaje.",
+    "Van a entrar máquinas en la orilla.",
+    "Parece que quieren construir.",
+    "Alguien pregunta quién dio el permiso.",
+    "La respuesta preocupa: a ellos no los consultaron."
+   ],
+   "contacto": {
+    "nombre": "Vecinos de la laguna",
+    "emoji": "🦆"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "Vienen máquinas al bajo"
+    },
+    {
+     "yo": false,
+     "txt": "Dicen que harán un barrio cerrado"
+    },
+    {
+     "yo": true,
+     "txt": "¿Quién lo aprobó?"
+    },
+    {
+     "yo": false,
+     "txt": "Nadie nos avisó"
+    }
+   ],
+   "titulo": "QUIÉN DECIDE",
+   "sub": "intereses y poder"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Actor social es quien gana o pierde con la decisión y trata de influir.",
+    "Puede ser una empresa, un gremio, una familia o el propio municipio."
+   ],
+   "palabra": "Actor social",
+   "texto": "Persona, grupo o institución que tiene algo en juego y quiere influir",
+   "emoji": "🧑‍🤝‍🧑"
+  },
+  {
+   "t": "paisaje",
+   "voz": [
+    "En la misma orilla hay deseos distintos.",
+    "La empresa quiere vender terrenos.",
+    "Los pescadores necesitan llegar al agua.",
+    "El barrio teme inundarse.",
+    "Y el municipio mira los ingresos."
+   ],
+   "titulo": "QUÉ QUIERE CADA UNO",
+   "fondo": "arroyo",
+   "items": [
+    {
+     "o": [
+      "🏙️",
+      "Desarrolladora",
+      300,
+      128,
+      42
+     ],
+     "cab": "Desarrolladora",
+     "txt": "Quiere vender lotes con vista al agua"
+    },
+    {
+     "o": [
+      "⛵",
+      "Pescadores",
+      140,
+      192,
+      32
+     ],
+     "cab": "Pescadores",
+     "txt": "Necesitan acceso a la orilla"
+    },
+    {
+     "o": [
+      "🏘️",
+      "Barrio vecino",
+      65,
+      136,
+      44
+     ],
+     "cab": "Barrio vecino",
+     "txt": "Teme que el agua entre en sus casas"
+    },
+    {
+     "o": [
+      "🏫",
+      "Municipio",
+      190,
+      110,
+      40
+     ],
+     "cab": "Municipio",
+     "txt": "Busca obras y más recaudación"
+    }
+   ]
+  },
+  {
+   "t": "mesa",
+   "voz": [
+    "No todos pesan lo mismo. La desarrolladora tiene dinero y abogados.",
+    "El municipio firma los permisos y ve ingresos.",
+    "Los pescadores son pocos y tienen poca llegada.",
+    "Los vecinos suman algo más por ser varios.",
+    "Contado así, gana el proyecto, aunque lo apoyen menos grupos."
+   ],
+   "titulo": "LA MESA DE DECISIÓN",
+   "opciones": [
+    [
+     "🏙️",
+     "Barrio cerrado"
+    ],
+    [
+     "🦆",
+     "Reserva pública"
+    ]
+   ],
+   "actores": [
+    [
+     "🏗️",
+     "Desarrolladora",
+     0,
+     5
+    ],
+    [
+     "🏫",
+     "Municipio",
+     0,
+     3
+    ],
+    [
+     "🎣",
+     "Pescadores",
+     1,
+     1
+    ],
+    [
+     "🏘️",
+     "Vecinos",
+     1,
+     2
+    ]
+   ]
+  },
+  {
+   "t": "dilema",
+   "voz": [
+    "Ahora les toca elegir. Pueden enojarse cada uno desde su casa.",
+    "O pedir una audiencia y llevar pruebas.",
+    "Con datos y aliados el equilibrio puede moverse."
+   ],
+   "situacion": "Los vecinos se enteran tarde y falta poco para aprobar",
+   "emoji": "⚖️",
+   "a": {
+    "txt": "Quejarse en redes",
+    "consecuencia": "Se descarga la bronca, pero nada cambia",
+    "emoji": "📱"
+   },
+   "b": {
+    "txt": "Pedir audiencia con datos",
+    "consecuencia": "Se suma información y aliados",
+    "emoji": "🗂️"
+   }
+  },
+  {
+   "t": "unir",
+   "voz": [
+    "Para analizar conviene separar las piezas.",
+    "Querer vender es un interés.",
+    "Una ley que protege es una norma.",
+    "Pagar estudios es una forma de poder.",
+    "Y la audiencia es un canal para participar."
+   ],
+   "titulo": "TRES PIEZAS DE UN CONFLICTO",
+   "pares": [
+    [
+     "Vender lotes",
+     "interés"
+    ],
+    [
+     "Ley de humedales",
+     "norma"
+    ],
+    [
+     "Plata para estudios",
+     "poder"
+    ],
+    [
+     "Audiencia abierta",
+     "participación"
+    ]
+   ]
+  },
+  {
+   "t": "orden",
+   "voz": [
+    "Un reclamo fuerte tiene un orden.",
+    "Primero reunir a los afectados, después informarse.",
+    "Luego presentar un pedido claro y controlar qué contestan."
+   ],
+   "titulo": "PARA QUE TE ESCUCHEN",
+   "items": [
+    {
+     "txt": "Juntarse",
+     "emoji": "🤝"
+    },
+    {
+     "txt": "Informarse",
+     "emoji": "📚"
+    },
+    {
+     "txt": "Presentar el pedido",
+     "emoji": "📝"
+    },
+    {
+     "txt": "Seguir la respuesta",
+     "emoji": "🔔"
+    }
+   ],
+   "relato": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "t": "causas",
+   "voz": [
+    "Ese peso desigual tiene explicación. El dinero paga estudios y publicidad.",
+    "La información permite discutir con argumentos.",
+    "La organización suma voces que solas no se oyen.",
+    "Y un cargo público permite firmar la decisión.",
+    "Quien combina varios, pesa más."
+   ],
+   "causa": {
+    "txt": "Poder para decidir",
+    "emoji": "💪"
+   },
+   "items": [
+    {
+     "txt": "Dinero",
+     "emoji": "💰"
+    },
+    {
+     "txt": "Información",
+     "emoji": "📚"
+    },
+    {
+     "txt": "Organización",
+     "emoji": "🤝"
+    },
+    {
+     "txt": "Cargo público",
+     "emoji": "🖊️"
+    }
+   ]
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "Hay distintas vías. En una audiencia cada persona expone ante la autoridad.",
+    "En una consulta se recoge la opinión de muchos.",
+    "Una nota deja constancia escrita del pedido.",
+    "Y en la asamblea el grupo acuerda qué va a sostener.",
+    "Se pueden usar varias a la vez."
+   ],
+   "titulo": "CUATRO CAMINOS PARA PARTICIPAR",
+   "celdas": [
+    {
+     "cab": "AUDIENCIA",
+     "txt": "exponer en público"
+    },
+    {
+     "cab": "CONSULTA",
+     "txt": "dar la opinión"
+    },
+    {
+     "cab": "NOTA",
+     "txt": "pedir por escrito"
+    },
+    {
+     "cab": "ASAMBLEA",
+     "txt": "acordar en grupo"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Mirá otra vez la mesa.",
+    "Sumá en silencio antes de responder.",
+    "El peso de cada actor es desigual, y eso inclina la decisión."
+   ],
+   "pregunta": "¿Por qué puede ganar la opción que apoyan menos grupos?",
+   "opciones": [
+    "Porque algunos tienen mucho más poder para influir",
+    "Porque los números no sirven",
+    "Porque siempre gana la primera idea"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos errores frecuentes.",
+    "El daño no otorga por sí solo capacidad de decidir.",
+    "Y tampoco conviene rendirse: un grupo informado consigue más."
+   ],
+   "items": [
+    {
+     "mal": "Decide quien más sufre",
+     "bien": "Suele pesar quien tiene más recursos"
+    },
+    {
+     "mal": "Participar es inútil",
+     "bien": "Organizado y a tiempo puede cambiar"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Armá tu propia mesa de decisión.",
+    "Elegí un cambio real o imaginado.",
+    "Preguntate quién quiere qué y con qué medios puede lograrlo."
+   ],
+   "texto": "Pensá en una obra de tu zona y anotá dos actores, lo que quiere cada uno y cuál tiene más poder.",
+   "segundos": 25,
+   "respuesta": "Un estacionamiento: comerciantes que quieren clientes y vecinos que quieren árboles",
+   "emoji": "🏛️",
+   "titulo": "TU TURNO",
+   "sub": "armar tu mesa"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "La laguna todavía puede discutirse.",
+    "Primero se identifican los actores.",
+    "Después, sus intereses.",
+    "Luego, cuánto poder tiene cada uno.",
+    "Y participar es la forma de cambiar el equilibrio.",
+    "Informarse a tiempo hace la diferencia."
+   ],
+   "items": [
+    [
+     "ACTORES",
+     "quiénes están"
+    ],
+    [
+     "INTERESES",
+     "qué buscan"
+    ],
+    [
+     "PODER",
+     "cuánto pesan"
+    ],
+    [
+     "PARTICIPAR",
+     "hacerse oír"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

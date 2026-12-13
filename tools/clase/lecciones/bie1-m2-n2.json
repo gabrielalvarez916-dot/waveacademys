@@ -1,0 +1,286 @@
+{
+ "slug": "bie1-m2-n2",
+ "step_id": "e97cca37-b7d0-4908-8559-b9efb37c91f3",
+ "materia": "Bienestar I",
+ "titulo": "Agua, suelo y aire",
+ "sub": "Bienestar I · Misión 2 · Nivel 2",
+ "escenas": [
+  {
+   "t": "gancho",
+   "voz": [
+    "Alguien muestra un vaso de agua clarísima.",
+    "Dice que entonces está perfecta para beber.",
+    "Vamos a ver por qué esa conclusión va demasiado lejos."
+   ],
+   "grande": "SE VE LIMPIA",
+   "emoji": "🫙",
+   "final": "pero nadie la analizó",
+   "titulo": "MIRAR BIEN",
+   "sub": "observar sin adivinar"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Observar es anotar lo que se ve, se oye o se huele.",
+    "La explicación de por qué pasa se escribe aparte y se comprueba después."
+   ],
+   "palabra": "Observación",
+   "texto": "Registro atento de lo que los sentidos captan, sin agregar explicaciones",
+   "emoji": "👁️"
+  },
+  {
+   "t": "frascos",
+   "voz": [
+    "Se juntan tres frascos iguales y se miran a la misma luz.",
+    "El de lluvia deja leer las letras de atrás.",
+    "El de la acequia apenas las muestra.",
+    "En el del estero casi desaparecen. Y aun así, ninguno está probado como potable."
+   ],
+   "titulo": "TRES AGUAS DEL PARAJE",
+   "muestras": [
+    {
+     "nombre": "lluvia",
+     "turbia": 0,
+     "anota": "clara, sin partículas"
+    },
+    {
+     "nombre": "acequia",
+     "turbia": 2,
+     "anota": "turbia, con restos"
+    },
+    {
+     "nombre": "estero",
+     "turbia": 3,
+     "anota": "marrón, muy opaca"
+    }
+   ],
+   "aviso": "Clara no significa potable"
+  },
+  {
+   "t": "venn",
+   "voz": [
+    "Separemos dos tipos de frases. El color y el olor se observan.",
+    "La causa y el origen se infieren.",
+    "Las dos se anotan y se discuten.",
+    "Pero solo la primera sale directo de los sentidos."
+   ],
+   "a": "Se observa",
+   "b": "Se infiere",
+   "itemsA": [
+    "color",
+    "olor"
+   ],
+   "itemsB": [
+    "causa",
+    "origen"
+   ],
+   "ambos": [
+    "se anota",
+    "se discute"
+   ]
+  },
+  {
+   "t": "paisaje",
+   "voz": [
+    "El suelo y el aire también dan señales.",
+    "Las grietas indican sequedad.",
+    "Las manchas claras pueden ser sales.",
+    "El polvo aparece con viento y tierra sin plantas.",
+    "Y el humo se registra con su horario."
+   ],
+   "titulo": "PISTAS EN EL SUELO Y EL AIRE",
+   "fondo": "campo",
+   "items": [
+    {
+     "o": [
+      "🏜️",
+      "Grietas",
+      66,
+      132,
+      46
+     ],
+     "cab": "Grietas",
+     "txt": "Suelo que perdió humedad y se abrió"
+    },
+    {
+     "o": [
+      "🧂",
+      "Manchas",
+      148,
+      142,
+      46
+     ],
+     "cab": "Manchas blancas",
+     "txt": "Puede haber sales: hay que analizar"
+    },
+    {
+     "o": [
+      "💨",
+      "Polvo",
+      230,
+      116,
+      44
+     ],
+     "cab": "Polvo en suspensión",
+     "txt": "Se ve con viento sobre tierra desnuda"
+    },
+    {
+     "o": [
+      "🔥",
+      "Humo",
+      310,
+      134,
+      34
+     ],
+     "cab": "Humo",
+     "txt": "Se percibe el olor y se anota la hora"
+    }
+   ]
+  },
+  {
+   "t": "pasos",
+   "voz": [
+    "Para comparar hay que repetir las condiciones.",
+    "Se usa el mismo tipo de frasco.",
+    "La misma cantidad.",
+    "La misma iluminación.",
+    "Y se escribe en el momento, sin confiar en la memoria."
+   ],
+   "titulo": "UNA COMPARACIÓN JUSTA",
+   "items": [
+    {
+     "txt": "Igual frasco",
+     "emoji": "🫙"
+    },
+    {
+     "txt": "Igual cantidad",
+     "emoji": "📏"
+    },
+    {
+     "txt": "Igual luz",
+     "emoji": "💡"
+    },
+    {
+     "txt": "Anotar enseguida",
+     "emoji": "📝"
+    }
+   ]
+  },
+  {
+   "t": "vof",
+   "voz": [
+    "Una afirmación para juzgar: sin olor, se puede beber.",
+    "Pensá un momento.",
+    "Es falso: hay riesgos que no se perciben y solo aparecen en un análisis."
+   ],
+   "afirmacion": "Si el agua no tiene olor, se puede tomar",
+   "emoji": "👃",
+   "verdadero": false,
+   "explicacion": "Muchas sustancias y microorganismos no huelen"
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "Cada elemento pide su mirada. Del agua se mira el color y se confirma en laboratorio.",
+    "Del suelo, la dureza, y se prueba con ensayos.",
+    "Del aire, el humo o el polvo, y se mide con equipos.",
+    "En los tres casos se anota cuándo y dónde.",
+    "Sin eso, el dato no se puede comparar."
+   ],
+   "titulo": "QUÉ MIRAR Y CÓMO CONFIRMAR",
+   "celdas": [
+    {
+     "cab": "AGUA",
+     "txt": "color · laboratorio"
+    },
+    {
+     "cab": "SUELO",
+     "txt": "dureza · ensayo"
+    },
+    {
+     "cab": "AIRE",
+     "txt": "humo · medidor"
+    },
+    {
+     "cab": "SIEMPRE",
+     "txt": "fecha y lugar"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Tres frases parecidas.",
+    "Elegí la que sale directo de mirar.",
+    "La arena del fondo se ve. Las otras dos explican o acusan sin pruebas."
+   ],
+   "pregunta": "¿Cuál de estas frases es una observación?",
+   "opciones": [
+    "En el fondo del frasco hay arena",
+    "La acequia está contaminada",
+    "Los vecinos ensucian el estero"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos errores que conviene evitar.",
+    "La vista sirve para comparar, no para certificar.",
+    "Y las muestras no se prueban: puede ser peligroso."
+   ],
+   "items": [
+    {
+     "mal": "Ver es demostrar",
+     "bien": "Ver orienta, el análisis demuestra"
+    },
+    {
+     "mal": "Probar el agua ayuda",
+     "bien": "Nunca se prueban las muestras"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Salí con una libreta y un adulto.",
+    "En una columna va lo que ves.",
+    "En otra, lo que te preguntás. No las mezcles."
+   ],
+   "texto": "Mirá el agua, el suelo y el aire cerca de tu casa y escribí una observación y una duda para cada uno.",
+   "segundos": 25,
+   "respuesta": "Suelo: hay un charco desde ayer. Duda: ¿es tierra apretada?",
+   "emoji": "🧪",
+   "titulo": "TU TURNO",
+   "sub": "anotar sin adivinar"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "El vaso cristalino ya no engaña.",
+    "Primero se observa.",
+    "Después se proponen explicaciones.",
+    "Y se comprueban con métodos adecuados.",
+    "Así nadie acusa ni se confía de más."
+   ],
+   "items": [
+    [
+     "OBSERVO",
+     "lo que percibo"
+    ],
+    [
+     "INFIERO",
+     "lo que supongo"
+    ],
+    [
+     "COMPRUEBO",
+     "con pruebas"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

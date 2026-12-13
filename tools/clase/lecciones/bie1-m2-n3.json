@@ -1,0 +1,282 @@
+{
+ "slug": "bie1-m2-n3",
+ "step_id": "59c43022-d8f3-4a9f-accc-9420e099210d",
+ "materia": "Bienestar I",
+ "titulo": "Entrevistar a quienes conocen el lugar",
+ "sub": "Bienestar I · Misión 2 · Nivel 3",
+ "escenas": [
+  {
+   "t": "historia",
+   "voz": [
+    "Lara busca datos sobre su zona y no encuentra nada escrito.",
+    "Una vecina menciona un monte que ya no existe.",
+    "Lara pregunta cuándo desapareció.",
+    "Y la charla se vuelve una fuente valiosísima."
+   ],
+   "personaje": {
+    "nombre": "Lara",
+    "emoji": "👧"
+   },
+   "lugar": "en la puerta de una vecina",
+   "lineas": [
+    "Acá había un monte entero",
+    "¿Y cuándo lo sacaron?",
+    "Sentate que te cuento"
+   ],
+   "titulo": "LA MEMORIA",
+   "sub": "de quienes viven hace años"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Un testimonio es lo que cuenta quien estuvo ahí.",
+    "Guarda detalles que no figuran en planos ni en documentos."
+   ],
+   "palabra": "Testimonio",
+   "texto": "Relato de alguien sobre algo que vivió, hizo o vio",
+   "emoji": "🎙️"
+  },
+  {
+   "t": "bloques",
+   "voz": [
+    "Una entrevista se prepara.",
+    "Se explica para qué se va a usar.",
+    "Se pide permiso para anotar o grabar.",
+    "Se llevan preguntas pensadas.",
+    "Y se escucha sin interrumpir."
+   ],
+   "titulo": "ANTES DE PREGUNTAR",
+   "items": [
+    {
+     "cab": "AVISAR",
+     "txt": "para qué es"
+    },
+    {
+     "cab": "PERMISO",
+     "txt": "se pide"
+    },
+    {
+     "cab": "GUION",
+     "txt": "preguntas pensadas"
+    },
+    {
+     "cab": "ESCUCHAR",
+     "txt": "sin cortar"
+    }
+   ]
+  },
+  {
+   "t": "dialogo",
+   "voz": [
+    "Lara entrevista a un antiguo ferroviario.",
+    "Él describe un monte y un zanjón.",
+    "Ella repregunta por algo que él mencionó.",
+    "Y aparece un dato clave sobre las inundaciones."
+   ],
+   "personas": [
+    {
+     "nombre": "Lara",
+     "emoji": "👧"
+    },
+    {
+     "nombre": "Don Eusebio",
+     "emoji": "👴"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": 0,
+     "txt": "¿Cómo era la zona de la estación?"
+    },
+    {
+     "quien": 1,
+     "txt": "Puro monte, con un zanjón hondo"
+    },
+    {
+     "quien": 0,
+     "txt": "¿Qué pasó con el zanjón?"
+    },
+    {
+     "quien": 1,
+     "txt": "Lo taparon y desde ahí se junta agua"
+    }
+   ]
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "Las dos sirven. La cerrada confirma algo puntual.",
+    "La abierta invita a narrar y trae detalles.",
+    "Conviene empezar por las abiertas y precisar después."
+   ],
+   "a": {
+    "cab": "CERRADA",
+    "texto": "¿Había monte?",
+    "emoji": "🔒"
+   },
+   "b": {
+    "cab": "ABIERTA",
+    "texto": "¿Cómo era el monte?",
+    "emoji": "🔓"
+   },
+   "signo": "+"
+  },
+  {
+   "t": "vof",
+   "voz": [
+    "Pensemos en esta consulta: qué desastre hicieron, ¿no?",
+    "Imaginá qué contestaría cualquiera.",
+    "No es buena: empuja al otro a repetir lo que opina quien pregunta."
+   ],
+   "afirmacion": "«Qué desastre hicieron, ¿no?» es una buena pregunta",
+   "emoji": "💬",
+   "verdadero": false,
+   "explicacion": "Sugiere la respuesta y la opinión"
+  },
+  {
+   "t": "clasificar",
+   "voz": [
+    "Al revisar las notas se ordena cada frase.",
+    "Que el tren paraba y que taparon el zanjón son datos a verificar.",
+    "Que antes era mejor o que deberían plantar son opiniones."
+   ],
+   "cajas": [
+    {
+     "cab": "Dato",
+     "emoji": "📏"
+    },
+    {
+     "cab": "Opinión",
+     "emoji": "🗣️"
+    }
+   ],
+   "fichas": [
+    {
+     "txt": "El tren paraba ahí",
+     "caja": 0
+    },
+    {
+     "txt": "Se tapó el zanjón",
+     "caja": 0
+    },
+    {
+     "txt": "Antes era mejor",
+     "caja": 1
+    },
+    {
+     "txt": "Deberían plantar",
+     "caja": 1
+    }
+   ]
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "En una charla aparecen cosas distintas. Un dato se puede comprobar.",
+    "Un recuerdo es algo que la persona vivió.",
+    "Un relato heredado se lo transmitió otro.",
+    "Y una opinión muestra cómo valora lo que pasó.",
+    "Cada una se usa de manera distinta."
+   ],
+   "titulo": "CUATRO CLASES DE INFORMACIÓN",
+   "celdas": [
+    {
+     "cab": "DATO",
+     "txt": "se verifica"
+    },
+    {
+     "cab": "RECUERDO",
+     "txt": "lo vivió"
+    },
+    {
+     "cab": "HEREDADO",
+     "txt": "se lo contaron"
+    },
+    {
+     "cab": "OPINIÓN",
+     "txt": "lo valora"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Dos fuentes no coinciden.",
+    "Pensá qué haría un buen investigador.",
+    "Se registran ambas y se busca algo más que permita comparar."
+   ],
+   "pregunta": "Don Eusebio recuerda una fecha que no coincide con un documento. ¿Qué hacés?",
+   "opciones": [
+    "Anotás las dos y buscás una tercera fuente",
+    "Borrás lo que él dijo",
+    "Cambiás el documento"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos cosas para cuidar.",
+    "Nadie cuenta bien si se siente apurado o acusado.",
+    "Y los recuerdos valen mucho, aunque pueden mezclar momentos."
+   ],
+   "items": [
+    {
+     "mal": "Entrevistar es interrogar",
+     "bien": "Es conversar con respeto"
+    },
+    {
+     "mal": "La memoria nunca falla",
+     "bien": "Se contrasta con otras fuentes"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Prepará tu guion de preguntas.",
+    "Empezá cada una con cómo o qué.",
+    "Leelas en voz alta y fijate que ninguna traiga la respuesta adentro."
+   ],
+   "texto": "Escribí tres preguntas abiertas para alguien que conozca tu zona desde hace mucho.",
+   "segundos": 25,
+   "respuesta": "¿Cómo era esta cuadra cuando llegaste? ¿Qué se hacía acá? ¿Qué fue lo que más cambió?",
+   "emoji": "📝",
+   "titulo": "TU TURNO",
+   "sub": "tu guion"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Lara volvió con una historia entera.",
+    "Se empieza pidiendo permiso.",
+    "Las preguntas abiertas hacen contar.",
+    "Las repreguntas aclaran.",
+    "Y después se compara con otras fuentes.",
+    "Así la memoria se vuelve información."
+   ],
+   "items": [
+    [
+     "PERMISO",
+     "primero"
+    ],
+    [
+     "ABIERTAS",
+     "para narrar"
+    ],
+    [
+     "REPREGUNTAR",
+     "para precisar"
+    ],
+    [
+     "CONTRASTAR",
+     "con fuentes"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

@@ -1,0 +1,326 @@
+{
+ "slug": "bie1-m2-n1",
+ "step_id": "db74e446-3426-42e8-bc9f-0d32c545520f",
+ "materia": "Bienestar I",
+ "titulo": "Un mapa ambiental de mi lugar",
+ "sub": "Bienestar I · Misión 2 · Nivel 1",
+ "escenas": [
+  {
+   "t": "noticia",
+   "voz": [
+    "En el paraje El Ombú hay muchas quejas sueltas.",
+    "Cada persona habla de un rincón distinto.",
+    "Alguien propone dibujarlas todas en un mismo papel."
+   ],
+   "cinta": "REUNIÓN EN EL CLUB",
+   "titular": "Todos se quejan y nadie sabe dónde",
+   "bajada": "En el paraje quieren ordenar los reclamos antes de ir al municipio",
+   "emoji": "🗺️",
+   "titulo": "DIBUJAR EL LUGAR",
+   "sub": "el mapa ambiental"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Un mapa ambiental muestra el lugar desde arriba.",
+    "Con signos sencillos indica qué hay de valioso, qué está dañado y dónde queda cada cosa."
+   ],
+   "palabra": "Mapa ambiental",
+   "texto": "Plano que ubica con símbolos los recursos y problemas de un lugar",
+   "emoji": "🗺️"
+  },
+  {
+   "t": "plano",
+   "voz": [
+    "Partimos del plano con la escuela, el almacén y el puente.",
+    "Se marca la canilla que abastece a varias casas.",
+    "Aparecen unos tambores abandonados.",
+    "Se suman las colmenas de una familia.",
+    "Y el punto donde el canal se desborda."
+   ],
+   "titulo": "EL PARAJE EL OMBÚ",
+   "fijos": [
+    [
+     0,
+     0,
+     "🌳",
+     "ombú"
+    ],
+    [
+     2,
+     0,
+     "🏫",
+     "escuela"
+    ],
+    [
+     4,
+     1,
+     "🏠",
+     "almacén"
+    ],
+    [
+     5,
+     2,
+     "🌉",
+     "puente"
+    ]
+   ],
+   "marcas": [
+    [
+     1,
+     2,
+     "🚰",
+     "Canilla comunitaria",
+     "#2a7ab8"
+    ],
+    [
+     4,
+     3,
+     "🛢️",
+     "Tambores abandonados",
+     "#C2552E"
+    ],
+    [
+     0,
+     1,
+     "🐝",
+     "Colmenas",
+     "#3c8d2f"
+    ],
+    [
+     5,
+     3,
+     "💦",
+     "Desborde del canal",
+     "#7a3fa0"
+    ]
+   ]
+  },
+  {
+   "t": "paisaje",
+   "voz": [
+    "Una recorrida se prepara antes de salir.",
+    "Los grupos se reparten los sectores.",
+    "Cada hallazgo se ubica respecto de algo conocido.",
+    "Se describe en qué estado está.",
+    "Y ante un objeto extraño, se mira de lejos y se avisa."
+   ],
+   "titulo": "ANTES DE SALIR",
+   "fondo": "campo",
+   "items": [
+    {
+     "o": [
+      "🚶",
+      "Equipos",
+      60,
+      130,
+      40
+     ],
+     "cab": "Equipos",
+     "txt": "Cada grupo toma un sector y va acompañado"
+    },
+    {
+     "o": [
+      "📍",
+      "Puntos",
+      160,
+      134,
+      38
+     ],
+     "cab": "Ubicación",
+     "txt": "Se anota junto a qué lugar conocido está"
+    },
+    {
+     "o": [
+      "🌳",
+      "Estado",
+      250,
+      116,
+      40
+     ],
+     "cab": "Estado",
+     "txt": "Se escribe cómo se ve ese día"
+    },
+    {
+     "o": [
+      "🛢️",
+      "Cuidado",
+      308,
+      134,
+      36
+     ],
+     "cab": "Seguridad",
+     "txt": "No se toca ni se abre nada desconocido"
+    }
+   ]
+  },
+  {
+   "t": "clasificar",
+   "voz": [
+    "Las anotaciones se agrupan. Son recursos el monte y la canilla.",
+    "Lo que puede dañar va como problema.",
+    "Los tambores y el desborde entran en esa caja."
+   ],
+   "cajas": [
+    {
+     "cab": "Recurso",
+     "emoji": "🎁"
+    },
+    {
+     "cab": "Problema",
+     "emoji": "⚠️"
+    }
+   ],
+   "fichas": [
+    {
+     "txt": "Monte de sauces",
+     "caja": 0
+    },
+    {
+     "txt": "Canilla segura",
+     "caja": 0
+    },
+    {
+     "txt": "Tambores oxidados",
+     "caja": 1
+    },
+    {
+     "txt": "Canal desbordado",
+     "caja": 1
+    }
+   ]
+  },
+  {
+   "t": "bloques",
+   "voz": [
+    "Para que otros lo lean hacen falta cuatro cosas.",
+    "Un título claro.",
+    "Un símbolo distinto para cada cosa.",
+    "Las referencias que los explican.",
+    "Y la flecha del norte para orientarlo."
+   ],
+   "titulo": "UN MAPA QUE SE ENTIENDE",
+   "items": [
+    {
+     "cab": "TÍTULO",
+     "txt": "de qué trata"
+    },
+    {
+     "cab": "SÍMBOLOS",
+     "txt": "uno por cosa"
+    },
+    {
+     "cab": "REFERENCIAS",
+     "txt": "qué significan"
+    },
+    {
+     "cab": "NORTE",
+     "txt": "cómo orientarlo"
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos tentaciones.",
+    "Llenar el plano de dibujos lo vuelve ilegible.",
+    "Y lo que alguien imagina no se marca hasta ir a verlo."
+   ],
+   "items": [
+    {
+     "mal": "Más signos es mejor",
+     "bien": "Pocos y claros se leen mejor"
+    },
+    {
+     "mal": "Marco lo que sospecho",
+     "bien": "Solo va lo que comprobé"
+    }
+   ]
+  },
+  {
+   "t": "flujo",
+   "voz": [
+    "El plano es parte de un camino más largo: primero se recorre el paraje.",
+    "Después cada hallazgo pasa al papel.",
+    "Entre todos se revisa que no haya errores ni repetidos.",
+    "Y recién entonces se lleva a la reunión para pedir soluciones."
+   ],
+   "titulo": "DEL PAPEL AL MUNICIPIO",
+   "items": [
+    {
+     "txt": "Recorrer",
+     "emoji": "🚶"
+    },
+    {
+     "txt": "Volcar al plano",
+     "emoji": "📌"
+    },
+    {
+     "txt": "Revisar juntos",
+     "emoji": "👀"
+    },
+    {
+     "txt": "Presentar",
+     "emoji": "🏛️"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Dos marcas quedaron muy juntas.",
+    "Pensá qué se puede afirmar y qué no.",
+    "El plano revela una vecindad riesgosa; para saber si el agua se afectó hay que analizarla."
+   ],
+   "pregunta": "Los tambores están junto a la canilla comunitaria. ¿Qué aporta el mapa?",
+   "opciones": [
+    "Muestra una cercanía que puede ser peligrosa",
+    "Demuestra que el agua está contaminada",
+    "No aporta nada nuevo"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Empezá chico: con un recorrido corto alcanza.",
+    "Elegí tus signos y explicalos al costado.",
+    "Mostrale el dibujo a alguien para ver si lo entiende."
+   ],
+   "texto": "Dibujá el camino de tu casa a un lugar cercano y marcá un recurso y un problema con símbolos propios.",
+   "segundos": 25,
+   "respuesta": "Una gota para una canilla pública y un triángulo para una vereda rota",
+   "emoji": "✏️",
+   "titulo": "TU TURNO",
+   "sub": "tu primer plano"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "El paraje ya tiene sus reclamos en una sola hoja.",
+    "El mapa ubica cada cosa.",
+    "Los símbolos la representan.",
+    "Las referencias permiten que cualquiera lo lea.",
+    "Ahora sí se puede discutir qué atender primero."
+   ],
+   "items": [
+    [
+     "MAPA",
+     "ubica"
+    ],
+    [
+     "SÍMBOLOS",
+     "representan"
+    ],
+    [
+     "REFERENCIAS",
+     "explican"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}
