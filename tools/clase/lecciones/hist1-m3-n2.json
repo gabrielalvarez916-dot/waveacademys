@@ -1,0 +1,249 @@
+{
+ "slug": "hist1-m3-n2",
+ "step_id": "bd1e3e60-503d-4d49-95e4-b2323741f009",
+ "materia": "Historia I",
+ "titulo": "Calvino, el anglicanismo y las nuevas iglesias",
+ "sub": "Historia I · Misión 3 · Nivel 2",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Tomás pregunta si todos los protestantes pensaban igual.",
+    "Su amiga le dice que había varios grupos.",
+    "Él quiere saber en qué se diferenciaban.",
+    "Compartían críticas a Roma, pero no formaron una sola iglesia."
+   ],
+   "contacto": {
+    "nombre": "Tomás",
+    "emoji": "🧑"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "¿Protestantes son todos iguales?"
+    },
+    {
+     "yo": true,
+     "txt": "Creo que hay varios grupos 🤔"
+    },
+    {
+     "yo": false,
+     "txt": "¿Y qué los diferencia?"
+    }
+   ],
+   "titulo": "NUEVAS IGLESIAS",
+   "sub": "una protesta, varios caminos"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Juan Calvino defendió la *predestinación*.",
+    "Según esta idea, la salvación está decidida por Dios, y una vida ordenada y trabajadora se veía como una buena señal."
+   ],
+   "palabra": "Predestinación",
+   "texto": "Creencia según la cual Dios ya decidió desde siempre quiénes se salvarán, sin que las obras humanas puedan cambiarlo",
+   "emoji": "⏳"
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "Cuatro caminos.",
+    "Los luteranos se extendieron por Alemania y Escandinavia.",
+    "Los calvinistas, por Suiza, Francia, Países Bajos y Escocia.",
+    "La iglesia anglicana surgió en Inglaterra.",
+    "Y los anabautistas bautizaban a personas adultas."
+   ],
+   "titulo": "CUATRO CAMINOS",
+   "celdas": [
+    {
+     "cab": "LUTERANOS",
+     "txt": "Alemania y norte"
+    },
+    {
+     "cab": "CALVINISTAS",
+     "txt": "Suiza y Escocia"
+    },
+    {
+     "cab": "ANGLICANOS",
+     "txt": "Inglaterra"
+    },
+    {
+     "cab": "ANABAUTISTAS",
+     "txt": "bautizan adultos"
+    }
+   ]
+  },
+  {
+   "t": "orden",
+   "voz": [
+    "En Inglaterra el camino fue distinto. El rey Enrique octavo pidió anular su matrimonio.",
+    "El papa se negó. El Parlamento inglés apoyó al monarca.",
+    "Y en 1534 el rey quedó como cabeza de la iglesia del país."
+   ],
+   "titulo": "ENRIQUE OCTAVO ROMPE CON ROMA",
+   "items": [
+    {
+     "txt": "Pide anular su boda",
+     "emoji": "💍"
+    },
+    {
+     "txt": "El papa se niega",
+     "emoji": "✋"
+    },
+    {
+     "txt": "El Parlamento actúa",
+     "emoji": "🏛️"
+    },
+    {
+     "txt": "El rey es la cabeza",
+     "emoji": "👑"
+    }
+   ],
+   "relato": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "Comparemos los motivos. En el continente,",
+    "Lutero y Calvino partieron de discusiones sobre la fe.",
+    "En Inglaterra, el detonante fue un problema del rey,",
+    "con fuerte interés político; los cambios de doctrina llegaron más tarde."
+   ],
+   "a": {
+    "cab": "CALVINO",
+    "texto": "Parte de la fe.",
+    "emoji": "📖"
+   },
+   "b": {
+    "cab": "ENRIQUE",
+    "texto": "Parte del poder.",
+    "emoji": "👑"
+   },
+   "signo": "≠",
+   "def": {
+    "cab": "CLAVE",
+    "texto": "Motivos distintos"
+   }
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "Calvino organizó la vida en Ginebra.",
+    "Pastores y laicos mayores dirigían la iglesia.",
+    "Las costumbres se controlaban con severidad.",
+    "Y se daba gran importancia a aprender a leer."
+   ],
+   "titulo": "GINEBRA SEGÚN CALVINO",
+   "columnas": [
+    "Aspecto",
+    "Cómo era"
+   ],
+   "filas": [
+    [
+     "Gobierno",
+     "pastores y ancianos"
+    ],
+    [
+     "Costumbres",
+     "muy vigiladas"
+    ],
+    [
+     "Educación",
+     "muy valorada"
+    ]
+   ]
+  },
+  {
+   "t": "completa",
+   "voz": [
+    "Completá la frase sobre la iglesia de Inglaterra.",
+    "Pensá quién quedó como su cabeza.",
+    "La iglesia que reconoce al monarca como máxima autoridad se llama anglicana."
+   ],
+   "antes": "La iglesia que tiene por cabeza al monarca de Inglaterra se llama",
+   "despues": ".",
+   "opciones": [
+    "anglicana",
+    "ortodoxa",
+    "luterana"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Imaginar un protestantismo unificado.",
+    "Confundir el caso inglés con el alemán.",
+    "Y creer que las nuevas iglesias toleraban a quienes pensaban distinto."
+   ],
+   "items": [
+    {
+     "mal": "Creer que era un solo bloque",
+     "bien": "Había disputas entre ellos"
+    },
+    {
+     "mal": "Pensar que Inglaterra siguió a Lutero",
+     "bien": "Tuvo su propio camino"
+    },
+    {
+     "mal": "Suponer libertad religiosa",
+     "bien": "También persiguieron"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Quién pasó a dirigirla?",
+    "El propio rey."
+   ],
+   "pregunta": "¿Quién quedó como cabeza de la iglesia inglesa en 1534?",
+   "opciones": [
+    "El rey",
+    "El papa",
+    "Calvino"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos. Antes de practicar, pensá que detrás de cada cambio religioso conviene preguntar quién ganaba autoridad con él.",
+    "*Calvino* actuó en Ginebra.",
+    "El rey inglés rompió con Roma.",
+    "Surgieron varias iglesias.",
+    "Y no siempre se toleraban.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "CALVINO",
+     "predestinación"
+    ],
+    [
+     "GINEBRA",
+     "su ciudad"
+    ],
+    [
+     "INGLATERRA",
+     "rey al mando"
+    ],
+    [
+     "VARIEDAD",
+     "muchas iglesias"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}
