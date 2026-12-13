@@ -1,0 +1,253 @@
+{
+ "slug": "arte2-m5-n3",
+ "step_id": "978c0a04-6d15-4c2f-9c65-21294644a4fa",
+ "materia": "Arte y Comunicación II",
+ "titulo": "Componer una canción original",
+ "sub": "Arte y Comunicación II · Misión 5 · Nivel 3",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Pili quiere hacer una canción para el cumple de su abuela.",
+    "Mira la hoja y no aparece nada.",
+    "Cree que tiene que salir perfecta de una.",
+    "Vamos a mostrarle que se construye por partes.",
+    "Primero se junta material."
+   ],
+   "contacto": {
+    "nombre": "Pili",
+    "emoji": "👧"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "Quiero hacer una canción y no me sale nada"
+    },
+    {
+     "yo": false,
+     "txt": "La hoja está en blanco 😩"
+    },
+    {
+     "yo": true,
+     "txt": "No empieces por el final"
+    },
+    {
+     "yo": true,
+     "txt": "Juntemos palabras primero"
+    }
+   ],
+   "titulo": "COMPONER",
+   "sub": "de la hoja en blanco al borrador"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Componer es crear tomando decisiones.",
+    "Se prueba, se escucha y se corrige: nadie necesita acertar en el primer intento."
+   ],
+   "palabra": "Componer",
+   "texto": "Crear una obra musical tomando decisiones, probándolas y corrigiéndolas",
+   "emoji": "✍️"
+  },
+  {
+   "t": "transforma",
+   "voz": [
+    "Miremos cómo crece la idea de Pili. Arranca con algo enorme: su abuela.",
+    "Lo achica a un lugar, la cocina de los domingos.",
+    "Encuentra un detalle, el olor a tuco.",
+    "Y de ahí nace una frase para cantar."
+   ],
+   "titulo": "LA IDEA DE PILI CRECE",
+   "pasos": [
+    {
+     "txt": "La abuela"
+    },
+    {
+     "txt": "Su cocina los domingos"
+    },
+    {
+     "txt": "El olor a tuco"
+    },
+    {
+     "txt": "«Domingo huele a vos»"
+    }
+   ]
+  },
+  {
+   "t": "corrige",
+   "voz": [
+    "Pili prueba cantar sus primeras frases y se traba. La primera es larguísima y queda sin aire.",
+    "La acorta a cuatro palabras. La segunda suena a informe.",
+    "La cambia por algo que diría de verdad."
+   ],
+   "titulo": "DE FRASE TRABADA A FRASE CANTABLE",
+   "cambios": [
+    {
+     "antes": "Los días domingo en los que cocinás yo me pongo muy contenta",
+     "despues": "Domingo en tu cocina",
+     "motivo": ""
+    },
+    {
+     "antes": "Siento una sensación de gran felicidad familiar",
+     "despues": "Acá me siento en casa",
+     "motivo": ""
+    }
+   ]
+  },
+  {
+   "t": "dilema",
+   "voz": [
+    "En el colectivo a Pili le aparece una melodía. Puede confiar en que la va a recordar.",
+    "O puede grabarla bajito en el teléfono.",
+    "Grabar cuesta diez segundos y salva la idea."
+   ],
+   "situacion": "La melodía que inventó en el colectivo se le está olvidando.",
+   "emoji": "🚌",
+   "a": {
+    "txt": "Confiar en la memoria",
+    "consecuencia": "mañana casi no la recuerda",
+    "emoji": "🤞"
+   },
+   "b": {
+    "txt": "Grabarla bajito",
+    "consecuencia": "la tiene para trabajar",
+    "emoji": "📱"
+   }
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "Espiemos su cuaderno.",
+    "Arriba anota el tema elegido.",
+    "Debajo junta palabras sueltas que tengan que ver.",
+    "Marca la frase que va a repetirse.",
+    "Y apunta lo que falta, para saber por dónde seguir."
+   ],
+   "titulo": "EL CUADERNO DE PILI",
+   "columnas": [
+    "Paso",
+    "Lo que anota"
+   ],
+   "filas": [
+    [
+     "Tema",
+     "la cocina de la abuela"
+    ],
+    [
+     "Palabras",
+     "olla, mantel, risa"
+    ],
+    [
+     "Estribillo",
+     "Domingo huele a vos"
+    ],
+    [
+     "Falta",
+     "la segunda estrofa"
+    ]
+   ]
+  },
+  {
+   "t": "zoom",
+   "voz": [
+    "Para corregir conviene mirar de lejos y de cerca. Primero escuchá la canción entera.",
+    "Después concentrate solo en el estribillo.",
+    "Y al final buscá esa palabra que no calza y probá otra en su lugar."
+   ],
+   "niveles": [
+    {
+     "emoji": "📜",
+     "txt": "Toda la canción"
+    },
+    {
+     "emoji": "🎯",
+     "txt": "El estribillo"
+    },
+    {
+     "emoji": "🔤",
+     "txt": "Una palabra que no calza"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pili ahora tiene material de sobra.",
+    "Si lo mete todo junto, la canción no se entiende.",
+    "Elegir una sola escena le da un centro y el resto puede esperar."
+   ],
+   "pregunta": "Pili tiene veinte palabras sobre su abuela y no sabe por dónde seguir. ¿Qué le sirve?",
+   "opciones": [
+    "Elegir una escena y centrarse ahí",
+    "Meter las veinte en un verso",
+    "Tirar la hoja"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos ideas que frenan a cualquiera.",
+    "Las canciones no suelen salir terminadas: pasan por borradores.",
+    "Y la rima puede ayudar, pero nadie está obligado a usarla en cada línea."
+   ],
+   "items": [
+    {
+     "mal": "La canción sale lista de una vez",
+     "bien": "Se arma con borradores"
+    },
+    {
+     "mal": "Hay que rimar siempre",
+     "bien": "La rima es una opción, no una obligación"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Ahora ayudá a Pili. Necesita una línea corta que use la palabra mantel.",
+    "Probala en voz alta para ver si sale cómoda.",
+    "Por ejemplo: en tu mantel cabe todo el domingo."
+   ],
+   "texto": "Ayudá a Pili: inventá una línea corta para su estribillo con la palabra «mantel».",
+   "segundos": 25,
+   "respuesta": "«En tu mantel cabe todo el domingo»",
+   "emoji": "🍝",
+   "titulo": "TU TURNO",
+   "sub": "una línea que se cante"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "La hoja de Pili ya no está en blanco.",
+    "Eligió una sola idea.",
+    "Juntó palabras antes de ordenar.",
+    "Probó cantando.",
+    "Y grabó para no perder nada.",
+    "La abuela la va a escuchar el domingo."
+   ],
+   "items": [
+    [
+     "TEMA",
+     "una sola idea"
+    ],
+    [
+     "PALABRAS",
+     "juntar antes"
+    ],
+    [
+     "PROBAR",
+     "cantar en voz alta"
+    ],
+    [
+     "GRABAR",
+     "no perderla"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

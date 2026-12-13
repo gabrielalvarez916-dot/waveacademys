@@ -1,0 +1,257 @@
+{
+ "slug": "arte2-m6-n4",
+ "step_id": "ce4948c5-7887-4159-ac8f-22334dc4db37",
+ "materia": "Arte y Comunicación II",
+ "titulo": "Instrumentos caseros",
+ "sub": "Arte y Comunicación II · Misión 6 · Nivel 4",
+ "escenas": [
+  {
+   "t": "historia",
+   "voz": [
+    "Nico quiere sumarse a la banda del curso.",
+    "No tiene ningún instrumento en casa.",
+    "Hasta que mira los tachos,",
+    "las botellas y las cajas, y se le ocurre una idea."
+   ],
+   "personaje": {
+    "nombre": "Nico",
+    "emoji": "🧒"
+   },
+   "lugar": "la cocina de casa",
+   "lineas": [
+    "No tengo instrumentos",
+    "La banda ensaya hoy",
+    "¿Y estos tachos?"
+   ],
+   "titulo": "CASEROS",
+   "sub": "hacer música con lo que hay"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Reciclar es darle otra función a lo que se iba a tirar.",
+    "Una botella vacía puede pasar del tacho a la banda en diez minutos."
+   ],
+   "palabra": "Reciclar",
+   "texto": "Volver a usar un objeto que se iba a tirar, dándole otra función",
+   "emoji": "♻️"
+  },
+  {
+   "t": "venn",
+   "voz": [
+    "Nico compara sus dos candidatos.",
+    "El balde se golpea y suena seco y grave.",
+    "La botella con semillas se sacude y suena como un susurro.",
+    "Los dos son plásticos y los dos pueden marcar el pulso."
+   ],
+   "a": "Balde",
+   "b": "Botella con semillas",
+   "itemsA": [
+    "se golpea"
+   ],
+   "itemsB": [
+    "se sacude"
+   ],
+   "ambos": [
+    "marcan el pulso",
+    "son plásticos"
+   ]
+  },
+  {
+   "t": "tarjetas",
+   "voz": [
+    "Mirá lo que va encontrando. Un tubo de cartón le sirve para soplar y cambiar su voz.",
+    "Dos cucharas de madera chocan como claves.",
+    "Y una caja de zapatos cerrada hace de tambor."
+   ],
+   "titulo": "EL TALLER DE NICO",
+   "items": [
+    {
+     "en": "Tubo de cartón",
+     "es": "trompeta de juguete",
+     "emoji": "📯"
+    },
+    {
+     "en": "Dos cucharas de madera",
+     "es": "claves",
+     "emoji": "🥄"
+    },
+    {
+     "en": "Caja de zapatos",
+     "es": "tambor",
+     "emoji": "📦"
+    }
+   ]
+  },
+  {
+   "t": "escala",
+   "voz": [
+    "Antes del ensayo prueba qué tan fuerte suenan. El papel arrugado es apenas un murmullo.",
+    "La botella con semillas se oye a media distancia.",
+    "El tacho se impone sobre todo, así que habrá que medirlo."
+   ],
+   "titulo": "CUÁNTO SE ESCUCHA CADA UNO",
+   "items": [
+    {
+     "txt": "Papel que se arruga",
+     "emoji": "📄",
+     "valor": 1
+    },
+    {
+     "txt": "Botella con semillas",
+     "emoji": "🫙",
+     "valor": 3
+    },
+    {
+     "txt": "Tacho dado vuelta",
+     "emoji": "🗑️",
+     "valor": 5
+    }
+   ]
+  },
+  {
+   "t": "bloques",
+   "voz": [
+    "Antes de estrenar, Nico revisa la seguridad.",
+    "Nada de vidrio, porque se puede romper.",
+    "Ningún borde filoso sin cubrir.",
+    "Y cada recipiente con relleno queda bien cerrado."
+   ],
+   "titulo": "REGLAS DEL TALLER",
+   "items": [
+    {
+     "cab": "SIN VIDRIO",
+     "txt": "nada que se rompa"
+    },
+    {
+     "cab": "SIN FILOS",
+     "txt": "bordes cubiertos"
+    },
+    {
+     "cab": "BIEN CERRADO",
+     "txt": "que no se escape nada"
+    }
+   ]
+  },
+  {
+   "t": "dato",
+   "voz": [
+    "Nico quiere mejorar su maraca y tiene un truco.",
+    "Cambia una sola cosa por vez, primero el relleno y después la botella. Así sabe qué fue lo que cambió el sonido."
+   ],
+   "numero": "1",
+   "antes": "Cambio",
+   "despues": "a la vez para saber qué modificó el sonido",
+   "texto": "el método del taller",
+   "emoji": "🔬"
+  },
+  {
+   "t": "flujo",
+   "voz": [
+    "Con todo listo, inventa una escena. El papel arrugado parece una fogata.",
+    "Las semillas traen la lluvia.",
+    "El tacho suena como un trueno.",
+    "Y el silencio final deja imaginar que salió el sol."
+   ],
+   "titulo": "UNA ESCENA CON SUS OBJETOS",
+   "items": [
+    {
+     "txt": "Arruga papel",
+     "emoji": "🔥"
+    },
+    {
+     "txt": "Sacude semillas",
+     "emoji": "🌧️"
+    },
+    {
+     "txt": "Golpea el tacho",
+     "emoji": "⛈️"
+    },
+    {
+     "txt": "Silencio",
+     "emoji": "🌈"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "La banda va a tocar algo tranquilo.",
+    "Nico necesita un fondo suave que no se corte.",
+    "La botella con semillas, movida despacio, es la mejor opción."
+   ],
+   "pregunta": "Nico quiere un sonido suave y continuo para acompañar. ¿Qué objeto elige?",
+   "opciones": [
+    "La botella con semillas",
+    "El tacho metálico",
+    "Dos tapas de olla"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos prejuicios para dejar afuera.",
+    "Los objetos cotidianos también hacen música: hay grupos enteros que tocan así.",
+    "Pero no todo sirve, porque lo primero es que sea seguro."
+   ],
+   "items": [
+    {
+     "mal": "Lo casero no es música de verdad",
+     "bien": "Muchos grupos tocan con objetos"
+    },
+    {
+     "mal": "Cualquier objeto sirve",
+     "bien": "Primero tiene que ser seguro"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Hacé como Nico. Mirá alrededor y elegí dos objetos que no se rompan.",
+    "Imaginá cómo sonarían antes de tocarlos.",
+    "Por ejemplo, una cartuchera da un golpe apagado y una hoja, un susurro."
+   ],
+   "texto": "Buscá con la vista dos objetos seguros cerca tuyo y decí qué sonido haría cada uno.",
+   "segundos": 25,
+   "respuesta": "Una cartuchera: golpe apagado. Una hoja: susurro",
+   "emoji": "👀",
+   "titulo": "TU TURNO",
+   "sub": "escuchar con la imaginación"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Nico llegó al ensayo con su propio equipo.",
+    "Usó lo que había en casa.",
+    "Revisó que todo fuera seguro.",
+    "Probó de a un cambio.",
+    "Y hasta contó una historia solo con sonidos.",
+    "Ahora te toca practicar."
+   ],
+   "items": [
+    [
+     "CASERO",
+     "lo que hay"
+    ],
+    [
+     "SEGURO",
+     "sin filos"
+    ],
+    [
+     "PROBAR",
+     "de a un cambio"
+    ],
+    [
+     "CONTAR",
+     "con sonidos"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "slug": "arte2-m5-n2",
+ "step_id": "8a148542-fe02-4146-9fdd-35de50276714",
+ "materia": "Arte y Comunicación II",
+ "titulo": "Formas de una canción",
+ "sub": "Arte y Comunicación II · Misión 5 · Nivel 2",
+ "escenas": [
+  {
+   "t": "noticia",
+   "voz": [
+    "Noticia del festival imaginario del pueblo: se cortó la luz en medio del show.",
+    "El público siguió cantando solo, a oscuras.",
+    "Lo curioso es que todos cantaban la misma parte. ¿Sabés cuál era?"
+   ],
+   "cinta": "DE ÚLTIMO MOMENTO",
+   "titular": "El festival se quedó sin luz",
+   "bajada": "El público siguió cantando una sola parte de la canción",
+   "emoji": "🔦",
+   "titulo": "EL ESTRIBILLO",
+   "sub": "la parte que todos saben"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Una sección es un tramo de la canción.",
+    "Como las habitaciones de una casa, cada una cumple una función y juntas arman el plano."
+   ],
+   "palabra": "Sección",
+   "texto": "Cada uno de los tramos en que se puede dividir una canción",
+   "emoji": "🧩"
+  },
+  {
+   "t": "linea",
+   "voz": [
+    "Inventemos una canción llamada Barrio Sur. Empieza con la guitarra sola, sin voz.",
+    "Después una estrofa cuenta una historia.",
+    "Llega el estribillo y canta todo el mundo.",
+    "Más adelante, el puente gira hacia otro lado."
+   ],
+   "titulo": "EL VIAJE DE «BARRIO SUR»",
+   "eventos": [
+    {
+     "fecha": "1",
+     "txt": "Suena la guitarra sola",
+     "emoji": "🎸"
+    },
+    {
+     "fecha": "2",
+     "txt": "Cuenta su historia",
+     "emoji": "📖"
+    },
+    {
+     "fecha": "3",
+     "txt": "Canta todo el mundo",
+     "emoji": "🙌"
+    },
+    {
+     "fecha": "4",
+     "txt": "Gira hacia otro lado",
+     "emoji": "🌉"
+    }
+   ]
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "Recorramos el plano completo.",
+    "La intro presenta el clima antes de que alguien cante.",
+    "La estrofa cuenta y hace avanzar el relato.",
+    "El estribillo vuelve con las mismas palabras.",
+    "Y el puente aparece una sola vez para cambiar el paisaje."
+   ],
+   "titulo": "CUATRO HABITACIONES",
+   "celdas": [
+    {
+     "cab": "INTRO",
+     "txt": "presenta el clima"
+    },
+    {
+     "cab": "ESTROFA",
+     "txt": "cuenta y avanza"
+    },
+    {
+     "cab": "ESTRIBILLO",
+     "txt": "vuelve igual"
+    },
+    {
+     "cab": "PUENTE",
+     "txt": "aparece una vez"
+    }
+   ]
+  },
+  {
+   "t": "mazo",
+   "voz": [
+    "Estas pistas sirven con cualquier canción. Si aparece letra nueva, seguramente sea una estrofa.",
+    "Si la corea la gente, es el estribillo.",
+    "Y si suena distinto y no regresa, estás cruzando el puente."
+   ],
+   "titulo": "PISTAS PARA ORIENTARTE",
+   "items": [
+    {
+     "frente": "¿Letra nueva?",
+     "dorso": "estrofa",
+     "emoji": "📝"
+    },
+    {
+     "frente": "¿La corean todos?",
+     "dorso": "estribillo",
+     "emoji": "📣"
+    },
+    {
+     "frente": "¿Suena distinto y no vuelve?",
+     "dorso": "puente",
+     "emoji": "🌉"
+    }
+   ]
+  },
+  {
+   "t": "versus",
+   "voz": [
+    "Enfrentemos a las dos protagonistas.",
+    "La estrofa trae letra nueva y hace avanzar el relato.",
+    "El estribillo conserva sus palabras y resume la idea central.",
+    "No compiten: una cuenta y el otro fija lo importante."
+   ],
+   "a": {
+    "txt": "Estrofa",
+    "emoji": "📖",
+    "datos": [
+     "letra nueva",
+     "avanza el relato",
+     "se canta menos"
+    ]
+   },
+   "b": {
+    "txt": "Estribillo",
+    "emoji": "📣",
+    "datos": [
+     "misma letra",
+     "resume la idea",
+     "lo corean"
+    ]
+   },
+   "gana": "empate",
+   "veredicto": "Se necesitan: una cuenta y el otro fija"
+  },
+  {
+   "t": "orden",
+   "voz": [
+    "Ordenemos una canción típica. Primero la intro prepara el oído.",
+    "Luego la estrofa empieza a contar.",
+    "Aparece el estribillo. Después el puente cambia el aire. Y el final despide la canción."
+   ],
+   "titulo": "ARMÁ EL PLANO",
+   "items": [
+    {
+     "txt": "Intro",
+     "emoji": "🎬"
+    },
+    {
+     "txt": "Primera estrofa",
+     "emoji": "📖"
+    },
+    {
+     "txt": "Estribillo",
+     "emoji": "📣"
+    },
+    {
+     "txt": "Puente",
+     "emoji": "🌉"
+    },
+    {
+     "txt": "Final",
+     "emoji": "🏁"
+    }
+   ],
+   "relato": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Volvamos a Barrio Sur. Hay un tramo distinto que aparece una sola vez.",
+    "Está justo antes del último estribillo.",
+    "Es el puente, que prepara el regreso para que se sienta más fuerte."
+   ],
+   "pregunta": "En Barrio Sur hay un tramo que suena una vez, justo antes del último estribillo. ¿Qué es?",
+   "opciones": [
+    "Un puente",
+    "Una intro",
+    "Una estrofa repetida"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Cuidado con dos ideas rígidas.",
+    "No todas las canciones tienen puente.",
+    "Y el estribillo tampoco tiene un lugar obligado: algunas empiezan con él y otras lo hacen esperar."
+   ],
+   "items": [
+    {
+     "mal": "Todas las canciones tienen puente",
+     "bien": "Muchas no lo tienen"
+    },
+    {
+     "mal": "El estribillo va siempre primero",
+     "bien": "Cada canción elige su orden"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Diseñá el plano de una canción sobre el recreo. Pensá tres secciones y en qué orden irían.",
+    "Contá qué pasa en cada una.",
+    "Una opción: intro con palmas, estrofa en la fila del kiosco y estribillo con el timbre."
+   ],
+   "texto": "Imaginá una canción sobre el recreo y decí en orden tres secciones que tendría.",
+   "segundos": 25,
+   "respuesta": "Intro con palmas, estrofa sobre la fila del kiosco y estribillo «suena el timbre»",
+   "emoji": "🔔",
+   "titulo": "TU TURNO",
+   "sub": "dibujar el plano"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Ya podés leer el plano de una canción.",
+    "La intro abre la puerta.",
+    "La estrofa cuenta.",
+    "El estribillo regresa.",
+    "Y el puente cambia el aire antes del cierre.",
+    "Ahora te toca practicar."
+   ],
+   "items": [
+    [
+     "INTRO",
+     "abre"
+    ],
+    [
+     "ESTROFA",
+     "cuenta"
+    ],
+    [
+     "ESTRIBILLO",
+     "vuelve"
+    ],
+    [
+     "PUENTE",
+     "cambia"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

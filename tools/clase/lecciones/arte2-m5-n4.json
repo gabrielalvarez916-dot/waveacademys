@@ -1,0 +1,252 @@
+{
+ "slug": "arte2-m5-n4",
+ "step_id": "90aa6024-3382-442f-8a91-5b81214da5f7",
+ "materia": "Arte y Comunicación II",
+ "titulo": "Improvisar con la voz y otros sonidos",
+ "sub": "Arte y Comunicación II · Misión 5 · Nivel 4",
+ "escenas": [
+  {
+   "t": "historia",
+   "voz": [
+    "Fede está en el patio del club con sus amigos.",
+    "El que iba a cantar no llegó.",
+    "Todos lo miran a él, que no preparó nada.",
+    "Vamos a ver cómo sale del paso improvisando."
+   ],
+   "personaje": {
+    "nombre": "Fede",
+    "emoji": "🧑‍🎤"
+   },
+   "lugar": "el patio del club",
+   "lineas": [
+    "Falta el cantante",
+    "Todos me miran",
+    "¿Invento algo?"
+   ],
+   "titulo": "IMPROVISAR",
+   "sub": "crear mientras está sonando"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "La base es un patrón que se repite.",
+    "Es el piso donde se para quien improvisa: mientras no se rompa, se puede jugar con tranquilidad."
+   ],
+   "palabra": "Base",
+   "texto": "Un patrón sencillo que se repite y sostiene a quien inventa encima",
+   "emoji": "🧱"
+  },
+  {
+   "t": "dialogo",
+   "voz": [
+    "Fede confiesa que no sabe qué cantar.",
+    "Su amiga Luz le ofrece una base pareja en el cajón.",
+    "Él pregunta qué le toca entonces.",
+    "Ella le propone algo mínimo: un sonido corto y después silencio."
+   ],
+   "personas": [
+    {
+     "nombre": "Fede",
+     "emoji": "🧑‍🎤"
+    },
+    {
+     "nombre": "Luz",
+     "emoji": "👩"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": 0,
+     "txt": "No sé qué cantar"
+    },
+    {
+     "quien": 1,
+     "txt": "Yo golpeo el cajón parejo"
+    },
+    {
+     "quien": 0,
+     "txt": "¿Y yo qué hago?"
+    },
+    {
+     "quien": 1,
+     "txt": "Un sonido corto, y esperá"
+    }
+   ]
+  },
+  {
+   "t": "causas",
+   "voz": [
+    "Fede descubre que callarse un momento también sirve.",
+    "El silencio deja oír la base.",
+    "Le da tiempo para que aparezca la próxima idea.",
+    "Y abre un hueco para que otra persona le conteste."
+   ],
+   "causa": {
+    "txt": "Dejar silencios",
+    "emoji": "🤫"
+   },
+   "items": [
+    {
+     "txt": "Se escucha la base",
+     "emoji": "🥁"
+    },
+    {
+     "txt": "Aparece la próxima idea",
+     "emoji": "💡"
+    },
+    {
+     "txt": "Otro puede contestar",
+     "emoji": "💬"
+    }
+   ]
+  },
+  {
+   "t": "flujo",
+   "voz": [
+    "Sin decir una sola palabra, Fede tiene un montón de recursos. Puede marcar ritmo con sílabas.",
+    "Puede soplar como si hubiera viento.",
+    "Puede sostener un zumbido de fondo.",
+    "Y puede chasquear la lengua como un reloj."
+   ],
+   "titulo": "LA CAJA DE SONIDOS DE FEDE",
+   "items": [
+    {
+     "txt": "Sílabas: «tum, pa»",
+     "emoji": "🥁"
+    },
+    {
+     "txt": "Soplido largo",
+     "emoji": "🌬️"
+    },
+    {
+     "txt": "Zumbido grave",
+     "emoji": "🐝"
+    },
+    {
+     "txt": "Chasquido de lengua",
+     "emoji": "👅"
+    }
+   ]
+  },
+  {
+   "t": "balanza",
+   "voz": [
+    "Pesemos dos maneras de entrar en la ronda. Escuchar permite contestar lo que acaba de sonar y respetar turnos.",
+    "Querer lucirse todo el tiempo tapa a otros y desarma la base.",
+    "Para improvisar en grupo pesa mucho más escuchar."
+   ],
+   "izq": {
+    "cab": "ESCUCHAR",
+    "items": [
+     "contesta",
+     "espera"
+    ]
+   },
+   "der": {
+    "cab": "LUCIRSE",
+    "items": [
+     "tapa",
+     "se adelanta"
+    ]
+   },
+   "gana": "izq"
+  },
+  {
+   "t": "memoria",
+   "voz": [
+    "La ronda ya tiene su orden. Primero el cajón, después soplido, zumbido y chasquido.",
+    "Uno se va a esconder.",
+    "El que faltaba era el soplido, que venía justo después del cajón."
+   ],
+   "titulo": "LA RONDA DE HOY",
+   "items": [
+    "cajón",
+    "soplido",
+    "zumbido",
+    "chasquido"
+   ],
+   "falta": 1
+  },
+  {
+   "t": "quiz4",
+   "voz": [
+    "Llega el momento de cerrar.",
+    "Si cada uno corta cuando quiere, el final se desarma.",
+    "Con una señal acordada de antemano todos terminan juntos."
+   ],
+   "pregunta": "Luz sostiene la base y Fede quiere avisar que la ronda termina. ¿Qué les conviene?",
+   "opciones": [
+    "Usar una señal acordada",
+    "Dejar de golpe sin mirar",
+    "Sonar mucho más fuerte",
+    "Irse del patio"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos malentendidos para sacar del medio.",
+    "Improvisar no es hacer cualquier ruido: se crea escuchando.",
+    "Y tampoco obliga a llenar cada segundo, porque los silencios también cuentan."
+   ],
+   "items": [
+    {
+     "mal": "Improvisar es hacer ruido sin pensar",
+     "bien": "Es crear escuchando lo que suena"
+    },
+    {
+     "mal": "Hay que sonar sin parar",
+     "bien": "Los silencios también forman parte"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Probalo vos como Fede. Marcá una base pareja en tu pierna.",
+    "Encima inventá algo con la voz, sin usar palabras.",
+    "Por ejemplo, dos palmadas de base y un pararu seguido de un soplido suave."
+   ],
+   "texto": "Golpeá una base pareja en la pierna e inventá encima una respuesta con la voz, sin palabras.",
+   "segundos": 25,
+   "respuesta": "Base: dos palmadas. Voz: «pa-ra-ru… shh»",
+   "emoji": "🦵",
+   "titulo": "TU TURNO",
+   "sub": "jugar sobre una base"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Fede salió del paso y hasta se divirtió.",
+    "La base sostiene.",
+    "Los turnos ordenan.",
+    "El silencio deja respirar.",
+    "Y una señal permite terminar juntos.",
+    "Ahora te toca practicar."
+   ],
+   "items": [
+    [
+     "BASE",
+     "sostiene"
+    ],
+    [
+     "TURNO",
+     "uno por vez"
+    ],
+    [
+     "SILENCIO",
+     "también suena"
+    ],
+    [
+     "SEÑAL",
+     "cierra juntos"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

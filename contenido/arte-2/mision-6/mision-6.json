@@ -1,0 +1,1836 @@
+{
+ "subject_id": "2f89a21c-f6a3-4e59-a456-42200a22c287",
+ "tema": 6,
+ "practica": "Actividades generales",
+ "examen_titulo": "Nivel jefe: instrumentos y ensambles",
+ "niveles": {
+  "1": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Cómo nace el sonido",
+      "ejemplo": {
+       "motor": "instrumentos",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "instrumentos_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Familia de instrumentos",
+        "texto": "Grupo de instrumentos que producen el sonido de manera parecida, por ejemplo soplando, frotando o golpeando."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Para saber a qué familia pertenece un instrumento conviene preguntarse qué es lo que vibra. Puede ser una cuerda, el aire de un tubo o un parche. La manera de hacerlo vibrar también cambia el resultado."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Cuerdas que vibran.",
+         "Aire dentro de un tubo.",
+         "Golpes y sacudidas."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Tamaño y sonido",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "El tamaño cambia la altura",
+          "cols": [
+           "Instrumento",
+           "Cómo suena"
+          ],
+          "filas": [
+           [
+            "Cuerda larga y gruesa",
+            "Más grave"
+           ],
+           [
+            "Cuerda corta y fina",
+            "Más agudo"
+           ],
+           [
+            "Tubo largo",
+            "Más grave"
+           ],
+           [
+            "Tambor chico",
+            "Más agudo"
+           ]
+          ],
+          "cierre": "Lo grande suele sonar más grave."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿Suele sonar más grave o más agudo?",
+        "items": [
+         [
+          "Un bombo grande",
+          0
+         ],
+         [
+          "Un silbato pequeño",
+          1
+         ],
+         [
+          "Un contrabajo",
+          0
+         ],
+         [
+          "Un triángulo chico",
+          1
+         ],
+         [
+          "Una tuba",
+          0
+         ],
+         [
+          "Una flautita",
+          1
+         ]
+        ],
+        "cajas": [
+         "Más grave",
+         "Más agudo"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Caja de resonancia",
+        "texto": "Parte hueca de un instrumento que hace que la vibración se escuche con más fuerza y color."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Una cuerda tensada en el aire casi no se oye. Cuando está sobre una caja hueca, la madera y el aire vibran con ella. Por eso una guitarra criolla suena mucho más que una gomita estirada entre los dedos."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Amplifica sin electricidad.",
+         "Aporta color al sonido.",
+         "Cambia según el material."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Instrumentos del mundo cercano",
+      "ejemplo": {
+       "motor": "recorrido",
+       "p": {
+        "items": [
+         {
+          "nombre": "Mirar un instrumento",
+          "ficha": "🔎",
+          "est": [
+           [
+            "Forma",
+            "👀",
+            "observar de qué está hecho y qué partes tiene",
+            "una primera pista"
+           ],
+           [
+            "Acción",
+            "✋",
+            "ver si se sopla, se frota o se golpea",
+            "cómo se toca"
+           ],
+           [
+            "Vibración",
+            "〰️",
+            "descubrir qué parte se mueve",
+            "la fuente"
+           ],
+           [
+            "Uso",
+            "🎉",
+            "preguntar en qué ocasiones suena",
+            "su contexto"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí la respuesta que corresponde.",
+        "items": [
+         {
+          "cons": "El charango tiene cuerdas que se hacen sonar con los dedos. ¿De qué familia es?",
+          "ops": [
+           "De cuerda",
+           "De viento",
+           "De percusión"
+          ],
+          "ayuda": "Pensá qué vibra."
+         },
+         {
+          "cons": "En la quena el aire vibra dentro de un tubo. ¿De qué familia es?",
+          "ops": [
+           "De viento",
+           "De cuerda",
+           "De percusión"
+          ],
+          "ayuda": "Se sopla."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Instrumento tradicional",
+        "texto": "Instrumento que una comunidad usa desde hace mucho tiempo y que suele acompañar sus fiestas y costumbres."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En cada región hay instrumentos que la gente reconoce como propios. El bombo legüero, el charango y la quena suenan en muchas músicas de nuestro continente. Conocer su uso ayuda a entender por qué suenan en ciertos momentos."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Tiene historia en un lugar.",
+         "Acompaña costumbres.",
+         "Se aprende de otras personas."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Cuerda",
+      "definicion": "Es la familia en la que vibran cuerdas frotadas, pulsadas o golpeadas.",
+      "ejemplo": "Guitarra y violín."
+     },
+     {
+      "concepto": "Viento",
+      "definicion": "Es la familia en la que vibra el aire que está dentro de un tubo.",
+      "ejemplo": "Quena y trompeta."
+     },
+     {
+      "concepto": "Percusión",
+      "definicion": "Es la familia que suena al golpear, sacudir o raspar un objeto.",
+      "ejemplo": "Bombo y maracas."
+     },
+     {
+      "concepto": "Resonancia",
+      "definicion": "Es el refuerzo que da una parte hueca a la vibración de un instrumento.",
+      "ejemplo": "La caja de guitarra."
+     }
+    ]
+   },
+   "carpeta": [
+    "En el acto suenan una quena, un charango y un bombo. ¿Qué vibra en cada uno y de qué familia es?",
+    "Gael estira una gomita entre sus dedos y casi no se oye. ¿Qué podría agregar y por qué?",
+    {
+     "tipo": "produccion",
+     "dificultad": 21,
+     "titulo": "Familias de tu casa",
+     "que_vas_a_crear": "Una muestra sonora con un objeto o instrumento de cada familia: cuerda, viento y percusión.",
+     "consigna": "Reuní un ejemplo de cada familia, hacelo sonar y explicá qué vibra en cada caso.",
+     "desafio": "Encontrar algo de cuerda armado por vos, como una gomita sobre una caja.",
+     "materiales": [
+      "Una caja de cartón y una gomita ancha",
+      "un tubo de cartón",
+      "un tacho plástico"
+     ],
+     "pasos": [
+      {
+       "titulo": "Percusión",
+       "texto": "Buscá un tacho o una caja firme y probá golpearlo suave con la mano en el centro y cerca del borde.",
+       "imagen": "/assets/producciones/arte-2/m6-1-paso1.svg?v=b8b8e60a"
+      },
+      {
+       "titulo": "Cuerda",
+       "texto": "Con ayuda de una persona adulta, estirá una gomita ancha alrededor de una caja abierta y pulsala con un dedo.",
+       "imagen": "/assets/producciones/arte-2/m6-1-paso2.svg?v=91bf6af0"
+      },
+      {
+       "titulo": "Viento",
+       "texto": "Soplá a través de un tubo de cartón haciendo distintos sonidos con la boca y notá cómo cambia al pasar por el tubo.",
+       "imagen": "/assets/producciones/arte-2/m6-1-paso3.svg?v=0167136c"
+      },
+      {
+       "titulo": "Presentar",
+       "texto": "Mostrá los tres a alguien, hacé sonar cada uno y explicá qué parte vibra y a qué familia representa.",
+       "imagen": "/assets/producciones/arte-2/m6-1-paso4.svg?v=e56e820c"
+      }
+     ],
+     "tu_version": "Elegís los objetos y el orden de la muestra.",
+     "revisa": [
+      "Hay un ejemplo de cada familia.",
+      "Explicaste qué vibra.",
+      "Los objetos son seguros."
+     ],
+     "detalle": "¿Cuál de los tres sonó más fuerte y por qué creés que fue?",
+     "ejemplo_alt": "Ilustración del proyecto: Familias de tu casa",
+     "ejemplo_pie": "Es una ilustración del último paso: tu proyecto lleva tus propias decisiones."
+    }
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Quena: aire, viento. Charango: cuerdas, cuerda. Bombo: parche, percusión.",
+     "Una caja hueca: resuena y hace que la vibración se escuche más.",
+     "No hay una única solución. Revisá tu obra con la lista «Revisá antes de entregar»."
+    ]
+   },
+   "carpeta_nivel": [
+    "aplicar",
+    "analizar",
+    "aplicar"
+   ]
+  },
+  "2": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Cada uno con su parte",
+      "ejemplo": {
+       "motor": "causas",
+       "p": {
+        "items": [
+         [
+          "Repartir funciones",
+          [
+           [
+            "Una persona sostiene el pulso",
+            "base"
+           ],
+           [
+            "Otra lleva la melodía",
+            "voz"
+           ],
+           [
+            "Otra suma apoyo suave",
+            "fondo"
+           ],
+           [
+            "Alguien marca las entradas",
+            "guía"
+           ]
+          ],
+          [
+           "Menos choques",
+           "Se escucha cada parte",
+           "El grupo suena ordenado"
+          ]
+         ]
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada función de un ensamble con su ejemplo.",
+        "items": [
+         {
+          "pares": [
+           [
+            "Sostener el pulso",
+            "golpear un balde parejo"
+           ],
+           [
+            "Llevar la melodía",
+            "cantar la canción"
+           ],
+           [
+            "Acompañar",
+            "rasguear suave de fondo"
+           ],
+           [
+            "Dirigir",
+            "marcar la entrada con la mano"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Ensamble",
+        "texto": "Grupo que toca o canta en conjunto, donde cada integrante cumple una función distinta y necesaria."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Un grupo no necesita que todos hagan lo mismo para sonar bien. Repartir funciones permite que cada persona se concentre en lo suyo. Quien tiene un papel sencillo es tan importante como quien canta adelante."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Funciones claras.",
+         "Ninguna parte sobra.",
+         "Cada uno escucha al resto."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Empezar y terminar juntos",
+      "ejemplo": {
+       "motor": "recorrido",
+       "p": {
+        "items": [
+         {
+          "nombre": "Coordinar un grupo",
+          "ficha": "🤝",
+          "est": [
+           [
+            "Mirada",
+            "👀",
+            "todos miran a quien dirige antes de empezar",
+            "atención compartida"
+           ],
+           [
+            "Cuenta",
+            "🔢",
+            "se cuenta en voz alta a la misma velocidad",
+            "un arranque parejo"
+           ],
+           [
+            "Escucha",
+            "👂",
+            "cada uno sigue el pulso común",
+            "un grupo unido"
+           ],
+           [
+            "Corte",
+            "✋",
+            "un gesto claro indica el final",
+            "un cierre prolijo"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Tu grupo va a tocar en el recreo largo. Ordená el arranque.",
+        "items": [
+         {
+          "lista": [
+           "Acomodarse para verse",
+           "Acordar la señal",
+           "Contar juntos",
+           "Empezar a tocar"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Señal",
+        "texto": "Gesto o palabra acordada de antemano que avisa a todo el grupo cuándo entrar, cambiar o cortar."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La mayoría de los tropiezos aparece al empezar y al terminar. Contar en voz alta antes de arrancar fija la velocidad. Un gesto grande y visible evita que alguien quede sonando solo al final."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Verse entre sí.",
+         "Contar antes de empezar.",
+         "Acordar el corte."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Escucharse",
+      "ejemplo": {
+       "motor": "varias_voces",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "varias_voces_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Escucha grupal",
+        "texto": "Atención que cada integrante presta a las demás partes mientras sostiene la suya sin perderse."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Tocar en grupo pide hacer dos cosas a la vez. Hay que cuidar la propia parte y al mismo tiempo oír el conjunto. Si alguien no logra escuchar a los demás, probablemente esté sonando demasiado fuerte."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Volumen que deje oír.",
+         "Atención al conjunto.",
+         "Ajustar sin frenar."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Ensamble",
+      "definicion": "Es un grupo que hace música junto, con funciones distintas repartidas entre todos.",
+      "ejemplo": "Una banda escolar."
+     },
+     {
+      "concepto": "Director",
+      "definicion": "Es quien guía al grupo con gestos para entrar, cambiar y terminar.",
+      "ejemplo": "Levanta la mano."
+     },
+     {
+      "concepto": "Pulso común",
+      "definicion": "Es el latido parejo que todo el grupo sigue para mantenerse unido.",
+      "ejemplo": "Contar de cuatro."
+     },
+     {
+      "concepto": "Balance",
+      "definicion": "Es el reparto de volumen que permite oír cada parte del grupo.",
+      "ejemplo": "Bajar el bombo."
+     }
+    ]
+   },
+   "carpeta": [
+    "En el ensayo, el bombo suena tan fuerte que no se entiende la letra. ¿Qué cambios le proponés al grupo?",
+    "Tu grupo termina siempre desparejo y alguien queda tocando solo. ¿Qué pueden acordar antes de empezar?",
+    {
+     "tipo": "produccion",
+     "dificultad": 22,
+     "titulo": "Tu ensamble de tres",
+     "que_vas_a_crear": "Una canción conocida interpretada en grupo con una función distinta para cada persona.",
+     "consigna": "Armá un grupo de dos o tres, repartan funciones y toquen juntos con un comienzo y un final claros.",
+     "desafio": "Que la voz se entienda aunque el acompañamiento siga sonando.",
+     "materiales": [
+      "Una canción que sepan",
+      "objetos para percutir",
+      "un teléfono"
+     ],
+     "pasos": [
+      {
+       "titulo": "Repartir",
+       "texto": "Decidan quién canta, quién marca el pulso y quién suma un sonido suave, y anotenlo en una hoja.",
+       "imagen": "/assets/producciones/arte-2/m6-2-paso1.svg?v=3a10ad44"
+      },
+      {
+       "titulo": "Señales",
+       "texto": "Acuerden cómo van a contar antes de empezar y qué gesto van a usar para cortar todos al mismo tiempo.",
+       "imagen": "/assets/producciones/arte-2/m6-2-paso2.svg?v=e8ff3dec"
+      },
+      {
+       "titulo": "Ensayar",
+       "texto": "Toquen la canción una vez, detengan donde se desarme y vuelvan a probar solamente esa parte más despacio.",
+       "imagen": "/assets/producciones/arte-2/m6-2-paso3.svg?v=833d25b1"
+      },
+      {
+       "titulo": "Grabar",
+       "texto": "Graben la versión completa, escúchenla y ajusten el volumen de quien esté tapando a las demás personas.",
+       "imagen": "/assets/producciones/arte-2/m6-2-paso4.svg?v=a3b337fc"
+      }
+     ],
+     "tu_version": "Eligen la canción, las funciones y las señales.",
+     "revisa": [
+      "Empezaron juntos.",
+      "Se entiende la letra.",
+      "Terminaron con la señal."
+     ],
+     "detalle": "¿Qué fue más difícil: empezar, sostener o terminar?",
+     "ejemplo_alt": "Ilustración del proyecto: Tu ensamble de tres",
+     "ejemplo_pie": "Es una ilustración del último paso: tu proyecto lleva tus propias decisiones."
+    }
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Bajar el volumen de la percusión, repartir funciones y escucharse entre todos.",
+     "Un gesto, mirada o palabra clara para cortar y quién la marca.",
+     "No hay una única solución. Revisá tu obra con la lista «Revisá antes de entregar»."
+    ]
+   },
+   "carpeta_nivel": [
+    "aplicar",
+    "analizar",
+    "aplicar"
+   ]
+  },
+  "3": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Qué es un arreglo",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "La misma canción, otro traje",
+          "cols": [
+           "Cambio",
+           "Efecto"
+          ],
+          "filas": [
+           [
+            "Ir más lento",
+            "Se vuelve íntima"
+           ],
+           [
+            "Sumar percusión",
+            "Gana energía"
+           ],
+           [
+            "Cantar a dos voces",
+            "Suena más llena"
+           ],
+           [
+            "Quitar instrumentos",
+            "La letra resalta"
+           ]
+          ],
+          "cierre": "La canción se reconoce igual."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿Cada cambio da más energía o más calma?",
+        "items": [
+         [
+          "Acelerar y sumar bombo",
+          0
+         ],
+         [
+          "Bajar la velocidad",
+          1
+         ],
+         [
+          "Palmas en todo el estribillo",
+          0
+         ],
+         [
+          "Dejar solo una voz suave",
+          1
+         ],
+         [
+          "Cantar más fuerte todos juntos",
+          0
+         ],
+         [
+          "Acompañar con pocos sonidos",
+          1
+         ]
+        ],
+        "cajas": [
+         "Más energía",
+         "Más calma"
+        ],
+        "cuantos": 6
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Arreglo",
+        "texto": "Nueva versión de una canción en la que se cambian instrumentos, velocidad o voces sin dejar de reconocerla."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Muchas canciones se hicieron famosas en versiones distintas de la original. Quien arregla decide qué conservar para que se reconozca. Todo lo demás puede cambiar para decir algo nuevo a quienes la escuchan."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Conserva la melodía.",
+         "Cambia el acompañamiento.",
+         "Propone otro clima."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Sumar y sacar capas",
+      "ejemplo": {
+       "motor": "estudio",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "estudio_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Capa",
+        "texto": "Cada parte que suena al mismo tiempo que las demás, como la voz, la percusión o el fondo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Un arreglo se puede pensar como una pila de capas. Empezar con pocas y sumar de a una hace crecer la canción. Sacarlas de golpe genera un momento de sorpresa antes del final."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Se suman de a una.",
+         "Sacar también es decidir.",
+         "Ninguna debe tapar la letra."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Elegir con un motivo",
+      "ejemplo": {
+       "motor": "balanza_argumentos",
+       "p": {
+        "items": [
+         [
+          "¿Conviene hacer lenta una canción de cancha para un acto de despedida?",
+          [
+           [
+            "El clima se vuelve emotivo",
+            "favor",
+            3
+           ],
+           [
+            "La letra se entiende mejor",
+            "favor",
+            2
+           ],
+           [
+            "Puede perder la energía que la distingue",
+            "contra",
+            2
+           ],
+           [
+            "Algunos tal vez no la reconozcan",
+            "contra",
+            1
+           ]
+          ]
+         ]
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí la decisión mejor justificada.",
+        "items": [
+         {
+          "cons": "Quieren que una canción de cuna sirva para un festejo. ¿Qué cambio ayuda?",
+          "ops": [
+           "Acelerarla y sumar palmas",
+           "Cantarla casi en secreto",
+           "Dejar largas pausas"
+          ],
+          "ayuda": "Un festejo pide energía."
+         },
+         {
+          "cons": "En la nueva versión no se entiende la letra. ¿Qué conviene?",
+          "ops": [
+           "Sacar capas de fondo",
+           "Sumar otro bombo",
+           "Acelerar más"
+          ],
+          "ayuda": "La letra necesita lugar."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Intención",
+        "texto": "Motivo por el que se toma una decisión artística, pensando en lo que se quiere transmitir y a quién."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Cambiar por cambiar rara vez mejora una canción. Conviene preguntarse para qué ocasión es la nueva versión. Con esa respuesta, elegir velocidad, voces e instrumentos resulta mucho más fácil para todo el grupo."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Pensar para quién.",
+         "Elegir el clima.",
+         "Probar y comparar."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Arreglo",
+      "definicion": "Es una versión nueva que cambia el acompañamiento y mantiene reconocible la canción.",
+      "ejemplo": "Un tango en rock."
+     },
+     {
+      "concepto": "Versión",
+      "definicion": "Es cada manera distinta de interpretar una misma canción ya conocida.",
+      "ejemplo": "Lenta o rápida."
+     },
+     {
+      "concepto": "Capa",
+      "definicion": "Es cada una de las partes que suenan a la vez en una música.",
+      "ejemplo": "Voz y bombo."
+     },
+     {
+      "concepto": "Intención",
+      "definicion": "Es lo que se busca transmitir y que orienta las decisiones del arreglo.",
+      "ejemplo": "Emocionar en un acto."
+     }
+    ]
+   },
+   "carpeta": [
+    "Quieren que una canción tranquila sirva para un festejo del curso. ¿Qué cambiarían y qué dejarían igual?",
+    "En la nueva versión sumaron muchas capas y ya no se entiende la canción. ¿Qué harías y por qué?",
+    {
+     "tipo": "produccion",
+     "dificultad": 23,
+     "titulo": "La misma canción, otro clima",
+     "que_vas_a_crear": "Dos versiones de un estribillo conocido: una para un festejo y otra para un momento tranquilo.",
+     "consigna": "Cantá el mismo estribillo de dos maneras y explicá qué cambiaste en cada una.",
+     "desafio": "Lograr dos climas distintos sin cambiar la letra.",
+     "materiales": [
+      "Un estribillo que sepas",
+      "tus manos",
+      "un teléfono"
+     ],
+     "pasos": [
+      {
+       "titulo": "Elegir",
+       "texto": "Elegí un estribillo que sepas de memoria y cantalo una vez como suena normalmente para tenerlo presente.",
+       "imagen": "/assets/producciones/arte-2/m6-3-paso1.svg?v=ea033f83"
+      },
+      {
+       "titulo": "Festejo",
+       "texto": "Hacé una versión con más energía: probá ir más rápido, cantar más fuerte o acompañarte con palmas parejas.",
+       "imagen": "/assets/producciones/arte-2/m6-3-paso2.svg?v=89e156d4"
+      },
+      {
+       "titulo": "Calma",
+       "texto": "Hacé otra versión tranquila: probá ir más despacio, cantar suave y dejar pausas entre una frase y otra.",
+       "imagen": "/assets/producciones/arte-2/m6-3-paso3.svg?v=48b6dbdc"
+      },
+      {
+       "titulo": "Comparar",
+       "texto": "Grabá las dos, escuchalas seguidas y anotá qué cambio influyó más para que el clima fuera distinto.",
+       "imagen": "/assets/producciones/arte-2/m6-3-paso4.svg?v=40792fa1"
+      }
+     ],
+     "tu_version": "Elegís el estribillo y los cambios de cada versión.",
+     "revisa": [
+      "Se reconoce la canción en las dos.",
+      "Los climas son distintos.",
+      "Explicaste los cambios."
+     ],
+     "detalle": "¿Cuál cambio transformó más la canción?",
+     "ejemplo_alt": "Ilustración del proyecto: La misma canción, otro clima",
+     "ejemplo_pie": "Es una ilustración del último paso: tu proyecto lleva tus propias decisiones."
+    }
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Cambian velocidad, fuerza o instrumentos; conservan la melodía para que se reconozca.",
+     "Sacar capas de fondo y sumarlas de a una para que la letra tenga lugar.",
+     "No hay una única solución. Revisá tu obra con la lista «Revisá antes de entregar»."
+    ]
+   },
+   "carpeta_nivel": [
+    "aplicar",
+    "analizar",
+    "aplicar"
+   ]
+  },
+  "4": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Objetos que suenan",
+      "ejemplo": {
+       "motor": "recorrido",
+       "p": {
+        "items": [
+         {
+          "nombre": "Del objeto al instrumento",
+          "ficha": "♻️",
+          "est": [
+           [
+            "Buscar",
+            "🔍",
+            "elegir objetos irrompibles que haya en casa",
+            "material seguro"
+           ],
+           [
+            "Probar",
+            "✋",
+            "golpear, sacudir o raspar suave cada uno",
+            "sus sonidos"
+           ],
+           [
+            "Ajustar",
+            "🔧",
+            "cambiar relleno, tensión o tamaño",
+            "el sonido buscado"
+           ],
+           [
+            "Tocar",
+            "🎶",
+            "darle una función dentro de una canción",
+            "un instrumento"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená cómo convertir una lata en un tambor seguro.",
+        "items": [
+         {
+          "lista": [
+           "Lavarla y revisar los bordes",
+           "Cubrir los bordes con cinta",
+           "Tensar el parche",
+           "Probar el golpe"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Instrumento casero",
+        "texto": "Objeto cotidiano preparado para producir sonido a propósito y usado como parte de una música."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Muchas agrupaciones hacen música con tachos, tubos y botellas plásticas. No hace falta comprar nada para empezar a explorar sonidos nuevos en casa o en la escuela. Sí conviene revisar que no haya filos ni partes que puedan romperse."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Objetos irrompibles.",
+         "Bordes protegidos.",
+         "Un papel en la música."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Cambiar su sonido",
+      "ejemplo": {
+       "motor": "sonido_param",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "sonido_param_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Timbre",
+        "texto": "Cualidad que permite distinguir de dónde viene un sonido aunque otro suene igual de fuerte."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "El mismo envase suena distinto con arroz, con porotos o con botones. El material, el tamaño y la forma de tocarlo cambian el color del sonido. Probar de a un cambio permite saber cuál hizo la diferencia."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "El relleno cambia el color.",
+         "El tamaño influye.",
+         "La manera de tocar también."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Usarlos en grupo",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Un lugar para cada objeto",
+          "cols": [
+           "Objeto",
+           "Función posible"
+          ],
+          "filas": [
+           [
+            "Balde dado vuelta",
+            "Marcar el pulso"
+           ],
+           [
+            "Frasco plástico con arroz",
+            "Sonido continuo"
+           ],
+           [
+            "Palitos de madera",
+            "Aviso de entrada"
+           ],
+           [
+            "Papel arrugado",
+            "Efecto de clima"
+           ]
+          ],
+          "cierre": "Elegir por el sonido que aporta."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada objeto con el efecto que puede crear.",
+        "items": [
+         {
+          "pares": [
+           [
+            "Papel arrugado",
+            "fuego que crepita"
+           ],
+           [
+            "Arroz que cae",
+            "lluvia suave"
+           ],
+           [
+            "Cartón golpeado",
+            "un paso pesado"
+           ],
+           [
+            "Soplar un tubo",
+            "viento"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Efecto sonoro",
+        "texto": "Sonido creado a propósito para que quien escucha imagine un lugar, una acción o un clima."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Además de acompañar canciones, los objetos sirven para contar. Un grupo puede crear una tormenta sin mostrar ninguna imagen. El secreto está en ordenar muy bien cuándo aparece cada sonido y cuánto dura."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Sirve para narrar.",
+         "Se ensaya el orden.",
+         "El silencio también cuenta."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Casero",
+      "definicion": "Es un instrumento armado con objetos de todos los días que ya había.",
+      "ejemplo": "Un balde tambor."
+     },
+     {
+      "concepto": "Timbre",
+      "definicion": "Es lo que distingue una fuente de otra aunque suenen con igual fuerza.",
+      "ejemplo": "Arroz o porotos."
+     },
+     {
+      "concepto": "Efecto",
+      "definicion": "Es un sonido pensado para que se imagine una acción o un lugar.",
+      "ejemplo": "Lluvia con arroz."
+     },
+     {
+      "concepto": "Seguridad",
+      "definicion": "Es revisar que no haya filos, vidrio ni partes que puedan lastimar.",
+      "ejemplo": "Cinta en bordes."
+     }
+    ]
+   },
+   "carpeta": [
+    "Para la clase, Uma quiere llevar un frasco de vidrio con piedras como maraca. ¿Qué le aconsejás cambiar?",
+    "Una botella con arroz suena distinto que la misma botella con porotos. ¿Cómo lo explicarías a tu compañero?",
+    {
+     "tipo": "produccion",
+     "dificultad": 24,
+     "titulo": "El cuento de los objetos",
+     "que_vas_a_crear": "Un instrumento casero y una escena corta contada solamente con sonidos.",
+     "consigna": "Armá un instrumento seguro y usalo con otros objetos para contar una escena de lluvia, viaje o fiesta.",
+     "desafio": "Que alguien adivine la escena con los ojos cerrados.",
+     "materiales": [
+      "Una botella plástica y arroz",
+      "papel",
+      "una caja de cartón"
+     ],
+     "pasos": [
+      {
+       "titulo": "Armar",
+       "texto": "Lavá y secá una botella plástica, ponele un puñado de arroz y asegurá bien la tapa antes de sacudirla.",
+       "imagen": "/assets/producciones/arte-2/m6-4-paso1.svg?v=702b9c33"
+      },
+      {
+       "titulo": "Explorar",
+       "texto": "Probá tres objetos de tu casa que no se rompan y anotá qué cosa te hace imaginar cada uno de sus sonidos.",
+       "imagen": "/assets/producciones/arte-2/m6-4-paso2.svg?v=f6c8624c"
+      },
+      {
+       "titulo": "Ordenar",
+       "texto": "Escribí en orden tres momentos de tu escena y elegí qué sonido va a contar cada uno y cuánto va a durar.",
+       "imagen": "/assets/producciones/arte-2/m6-4-paso3.svg?v=10b21b1f"
+      },
+      {
+       "titulo": "Representar",
+       "texto": "Pedile a alguien que cierre los ojos, hacé sonar tu escena completa y preguntale qué imaginó al escucharla.",
+       "imagen": "/assets/producciones/arte-2/m6-4-paso4.svg?v=51e087ef"
+      }
+     ],
+     "tu_version": "Elegís la escena, los objetos y el orden.",
+     "revisa": [
+      "Los objetos son seguros.",
+      "La escena tiene tres momentos.",
+      "Alguien pudo imaginar lo que pasaba."
+     ],
+     "detalle": "¿Qué sonido fue el más fácil de reconocer?",
+     "ejemplo_alt": "Ilustración del proyecto: El cuento de los objetos",
+     "ejemplo_pie": "Es una ilustración del último paso: tu proyecto lleva tus propias decisiones."
+    }
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Usar un envase irrompible, sin filos y bien cerrado.",
+     "Cambia el material que choca, y con eso cambia el timbre.",
+     "No hay una única solución. Revisá tu obra con la lista «Revisá antes de entregar»."
+    ]
+   },
+   "carpeta_nivel": [
+    "aplicar",
+    "analizar",
+    "aplicar"
+   ]
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "classify",
+    "p": "[[balanza]] Para cantar en el patio sin electricidad, ¿conviene llevar una guitarra criolla? Pesá cada argumento.",
+    "o": {
+     "elementos": [
+      "Puede acompañar el canto",
+      "Con viento o mucho ruido se oye poco",
+      "Hay que cuidarla de golpes",
+      "Su caja amplifica sola"
+     ],
+     "categorias": [
+      "A favor",
+      "En contra"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Su caja amplifica sola": "A favor",
+      "Puede acompañar el canto": "A favor",
+      "Con viento o mucho ruido se oye poco": "En contra",
+      "Hay que cuidarla de golpes": "En contra"
+     }
+    },
+    "e": "La caja de resonancia ayuda, con límites.",
+    "n": "analizar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Uní cada instrumento con lo que vibra.",
+    "o": {
+     "izquierda": [
+      "Quena",
+      "Guitarra",
+      "Bombo",
+      "Maracas"
+     ],
+     "derecha": [
+      "el aire del tubo",
+      "las cuerdas",
+      "el parche",
+      "semillas que chocan"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Quena": "el aire del tubo",
+      "Guitarra": "las cuerdas",
+      "Bombo": "el parche",
+      "Maracas": "semillas que chocan"
+     }
+    },
+    "e": "La fuente define la familia.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "[[chequeo]] ¿Cuáles pertenecen a la percusión?",
+    "o": [
+     "Bombo",
+     "Violín",
+     "Trompeta",
+     "Maracas"
+    ],
+    "r": {
+     "correctas": [
+      "Bombo",
+      "Maracas"
+     ]
+    },
+    "e": "Se golpean o se sacuden.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "Estirás una gomita en el aire y casi no se oye. ¿Qué la ayudaría a sonar más?",
+    "o": [
+     "Envolverla en una manta",
+     "Ponerla sobre una caja hueca",
+     "Guardarla en un bolsillo"
+    ],
+    "r": {
+     "correcta": "Ponerla sobre una caja hueca"
+    },
+    "e": "La caja resuena.",
+    "n": "aplicar"
+   }
+  ],
+  "2": [
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Ordená cómo arranca y termina un ensayo de tu grupo.",
+    "o": [
+     "Acomodarse para verse",
+     "Mirar el gesto de corte",
+     "Contar en voz alta",
+     "Tocar la canción"
+    ],
+    "r": {
+     "orden": [
+      "Acomodarse para verse",
+      "Contar en voz alta",
+      "Tocar la canción",
+      "Mirar el gesto de corte"
+     ]
+    },
+    "e": "Se empieza y se termina juntos.",
+    "n": "analizar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] Uní cada problema del ensamble con su causa probable.",
+    "o": {
+     "izquierda": [
+      "El final queda desparejo",
+      "No se oye la voz",
+      "Cada uno va a otra velocidad",
+      "Alguien entra tarde"
+     ],
+     "derecha": [
+      "nadie acordó el corte",
+      "no contaron antes",
+      "no miraba a quien dirige",
+      "la percusión suena muy fuerte"
+     ]
+    },
+    "r": {
+     "pares": {
+      "El final queda desparejo": "nadie acordó el corte",
+      "No se oye la voz": "la percusión suena muy fuerte",
+      "Cada uno va a otra velocidad": "no contaron antes",
+      "Alguien entra tarde": "no miraba a quien dirige"
+     }
+    },
+    "e": "Cada acuerdo evita un problema.",
+    "n": "aplicar"
+   },
+   {
+    "t": "table_fill",
+    "p": "[[comparativa]] Completá con PULSO o MELODÍA lo que sostiene cada integrante.",
+    "o": {
+     "columnas": [
+      "Integrante",
+      "Sostiene"
+     ],
+     "filas": [
+      [
+       "Quien golpea un balde parejo",
+       ""
+      ],
+      [
+       "Quien canta la canción",
+       ""
+      ]
+     ]
+    },
+    "r": {
+     "celdas": {
+      "1|Sostiene": [
+       "pulso"
+      ],
+      "2|Sostiene": [
+       "melodía"
+      ]
+     }
+    },
+    "e": "Las funciones se reparten.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Lisandro explica cómo tocar en grupo. Tocá la frase equivocada.",
+    "o": {
+     "segmentos": [
+      "Contamos antes de empezar.",
+      "Miramos a quien dirige.",
+      "Cada uno toca tan fuerte como puede.",
+      "Acordamos una señal de corte."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "El volumen tiene que dejar oír.",
+    "n": "error"
+   }
+  ],
+  "3": [
+   {
+    "t": "multiple_choice",
+    "p": "[[forma:ABA]] Escuchá este arreglo completo y elegí cómo se ordenan sus partes.",
+    "o": [
+     "ABA",
+     "AB",
+     "ABACA"
+    ],
+    "r": {
+     "correcta": "ABA"
+    },
+    "e": "La primera idea regresa.",
+    "n": "analizar"
+   },
+   {
+    "t": "classify",
+    "p": "[[balanza]] ¿Conviene sumar percusión fuerte a una canción de despedida? Pesá cada argumento.",
+    "o": {
+     "elementos": [
+      "Invita a acompañar con palmas",
+      "Puede tapar la letra",
+      "Puede dar un final enérgico",
+      "Se pierde el clima emotivo"
+     ],
+     "categorias": [
+      "A favor",
+      "En contra"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Puede dar un final enérgico": "A favor",
+      "Invita a acompañar con palmas": "A favor",
+      "Puede tapar la letra": "En contra",
+      "Se pierde el clima emotivo": "En contra"
+     }
+    },
+    "e": "La intención decide.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "Tu grupo quiere que una canción conocida suene íntima. ¿Qué arreglo conviene?",
+    "o": [
+     "Más rápida con mucho bombo",
+     "Todos cantando a los gritos",
+     "Más lenta y con pocas capas"
+    ],
+    "r": {
+     "correcta": "Más lenta y con pocas capas"
+    },
+    "e": "Menos capas dan calma.",
+    "n": "aplicar"
+   },
+   {
+    "t": "keywords",
+    "p": "Elegí una canción y contá qué dos cambios le harías para otra ocasión, y por qué.",
+    "o": {
+     "ayuda": "Escribí dos o tres oraciones."
+    },
+    "r": "Debe nombrar una canción, dos cambios concretos (velocidad, instrumentos, voces o fuerza) y el motivo ligado a la ocasión.",
+    "e": "Un arreglo tiene una intención.",
+    "n": "analizar"
+   }
+  ],
+  "4": [
+   {
+    "t": "matching",
+    "p": "[[causas]] Uní cada cambio en un envase con su resultado.",
+    "o": {
+     "izquierda": [
+      "Cambiar arroz por porotos",
+      "Sacudir con más fuerza",
+      "No cerrar bien la tapa",
+      "Dejarlo quieto"
+     ],
+     "derecha": [
+      "se cae el relleno",
+      "suena más fuerte",
+      "suena con otro timbre",
+      "no suena"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Cambiar arroz por porotos": "suena con otro timbre",
+      "Sacudir con más fuerza": "suena más fuerte",
+      "No cerrar bien la tapa": "se cae el relleno",
+      "Dejarlo quieto": "no suena"
+     }
+    },
+    "e": "Probar de a un cambio enseña.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "[[chequeo]] Antes de usar un instrumento casero, ¿qué hay que revisar?",
+    "o": [
+     "Que tenga partes sueltas filosas",
+     "Que no tenga filos",
+     "Que la tapa cierre bien",
+     "Que sea de vidrio"
+    ],
+    "r": {
+     "correctas": [
+      "Que no tenga filos",
+      "Que la tapa cierre bien"
+     ]
+    },
+    "e": "La seguridad va primero.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Uní cada objeto con el efecto que puede contar.",
+    "o": {
+     "izquierda": [
+      "Papel arrugado",
+      "Arroz cayendo",
+      "Soplo en un tubo",
+      "Cartón golpeado"
+     ],
+     "derecha": [
+      "fogata",
+      "llovizna",
+      "viento",
+      "pasos"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Papel arrugado": "fogata",
+      "Arroz cayendo": "llovizna",
+      "Soplo en un tubo": "viento",
+      "Cartón golpeado": "pasos"
+     }
+    },
+    "e": "Los objetos también narran.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "Lo que permite distinguir un sonido de otro aunque suenen igual de fuerte es el ___.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "timbre"
+      ]
+     ]
+    },
+    "e": "Es el color del sonido.",
+    "n": "aplicar"
+   }
+  ],
+  "5": [
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Ordená el armado de una maraca con una botella plástica.",
+    "o": [
+     "Cerrar y asegurar la tapa",
+     "Poner semillas o arroz",
+     "Lavar y secar la botella",
+     "Probar cómo suena"
+    ],
+    "r": {
+     "orden": [
+      "Lavar y secar la botella",
+      "Poner semillas o arroz",
+      "Cerrar y asegurar la tapa",
+      "Probar cómo suena"
+     ]
+    },
+    "e": "Primero se prepara, después se prueba.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[forma:ABACA]] Escuchá lo que toca el ensamble y elegí su forma.",
+    "o": [
+     "ABACA",
+     "ABA",
+     "AB"
+    ],
+    "r": {
+     "correcta": "ABACA"
+    },
+    "e": "La primera parte vuelve entre partes distintas.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Sofía cuenta cómo hizo su arreglo. Tocá la decisión que no conviene.",
+    "o": {
+     "segmentos": [
+      "Conservé la melodía.",
+      "Sumé las capas de a una.",
+      "Tapé la letra con todos los objetos.",
+      "Probé y escuché la grabación."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "La letra necesita lugar.",
+    "n": "error"
+   },
+   {
+    "t": "short_answer",
+    "p": "¿Cómo se llama la nueva versión de una canción con otros instrumentos o velocidad?",
+    "o": {},
+    "r": {
+     "acepta": [
+      "arreglo",
+      "un arreglo",
+      "versión",
+      "una versión"
+     ]
+    },
+    "e": "Cambia el traje, no la canción.",
+    "n": "recordar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "¿A qué familia pertenece un instrumento donde vibra el aire dentro de un tubo?",
+    "o": [
+     "Cuerda",
+     "Percusión",
+     "Viento"
+    ],
+    "r": {
+     "correcta": "Viento"
+    },
+    "e": "Se sopla.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "classify",
+    "p": "Ubicá cada instrumento en su familia.",
+    "o": {
+     "elementos": [
+      "Maracas",
+      "Charango",
+      "Violín",
+      "Bombo"
+     ],
+     "categorias": [
+      "Cuerda",
+      "Percusión"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Charango": "Cuerda",
+      "Violín": "Cuerda",
+      "Bombo": "Percusión",
+      "Maracas": "Percusión"
+     }
+    },
+    "e": "Depende de qué vibra.",
+    "n": "analizar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "true_false",
+    "p": "En general, un tambor grande suena más grave que uno chico.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Verdadero"
+    },
+    "e": "Lo grande suele sonar grave.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "¿Qué hace quien dirige un ensamble?",
+    "o": [
+     "Toca más fuerte que todos",
+     "Marca entradas y cortes",
+     "Elige la ropa"
+    ],
+    "r": {
+     "correcta": "Marca entradas y cortes"
+    },
+    "e": "Coordina al grupo.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "ordering",
+    "p": "Ordená lo que se hace para empezar juntos.",
+    "o": [
+     "Contar",
+     "Acordar la señal",
+     "Empezar",
+     "Verse entre todos"
+    ],
+    "r": {
+     "orden": [
+      "Verse entre todos",
+      "Acordar la señal",
+      "Contar",
+      "Empezar"
+     ]
+    },
+    "e": "El arranque se prepara.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "keywords",
+    "p": "Explicá por qué cada integrante tiene que escuchar a los demás.",
+    "o": {
+     "ayuda": "Escribí una o dos frases."
+    },
+    "r": {
+     "grupos": [
+      [
+       "junt",
+       "grupo",
+       "conjunto",
+       "coordin"
+      ],
+      [
+       "volumen",
+       "fuerte",
+       "tapar",
+       "velocidad",
+       "pulso",
+       "oir",
+       "oír",
+       "escuche",
+       "desarm"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "Así el grupo suena unido y nadie tapa a otro.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "¿Qué es un arreglo?",
+    "o": [
+     "Una guitarra reparada",
+     "El silencio final",
+     "Una versión nueva de una canción"
+    ],
+    "r": {
+     "correcta": "Una versión nueva de una canción"
+    },
+    "e": "Cambia instrumentos, velocidad o voces.",
+    "n": "recordar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "true_false",
+    "p": "En un arreglo hay que cambiar todo para que no se reconozca la canción.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "Algo se conserva.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "short_answer",
+    "p": "¿Cómo se llama cada parte que suena al mismo tiempo que las demás?",
+    "o": {},
+    "r": {
+     "acepta": [
+      "capa",
+      "una capa"
+     ]
+    },
+    "e": "Las capas se suman.",
+    "n": "recordar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multi_select",
+    "p": "¿Qué puede cambiar el sonido de un envase con relleno?",
+    "o": [
+     "La forma de sacudirlo",
+     "El tamaño del envase",
+     "El material del relleno",
+     "El día de la semana"
+    ],
+    "r": {
+     "correctas": [
+      "El material del relleno",
+      "El tamaño del envase",
+      "La forma de sacudirlo"
+     ]
+    },
+    "e": "Material, tamaño y manera de tocar.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "fill_blank",
+    "p": "Un sonido creado para que imaginemos una tormenta es un ___ sonoro.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "efecto"
+      ]
+     ]
+    },
+    "e": "Ayuda a contar.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "matching",
+    "p": "Uní cada objeto con su función posible.",
+    "o": {
+     "izquierda": [
+      "Balde dado vuelta",
+      "Palitos",
+      "Frasco con arroz"
+     ],
+     "derecha": [
+      "avisar una entrada",
+      "marcar el pulso",
+      "sonido continuo"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Balde dado vuelta": "marcar el pulso",
+      "Palitos": "avisar una entrada",
+      "Frasco con arroz": "sonido continuo"
+     }
+    },
+    "e": "Se eligen por lo que aportan.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "Querés un tambor casero seguro. ¿Qué objeto conviene?",
+    "o": [
+     "Una lata con filos",
+     "Una botella de vidrio",
+     "Un tacho plástico"
+    ],
+    "r": {
+     "correcta": "Un tacho plástico"
+    },
+    "e": "Tiene que ser irrompible y sin filos.",
+    "n": "aplicar"
+   }
+  ]
+ ],
+ "actualizar_preguntas": true
+}
