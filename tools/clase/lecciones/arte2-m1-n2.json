@@ -1,0 +1,257 @@
+{
+ "slug": "arte2-m1-n2",
+ "step_id": "328e268d-d222-4a23-9d86-d20f1cbafbe2",
+ "materia": "Arte y Comunicación II",
+ "titulo": "Los cuatro parámetros",
+ "sub": "Arte y Comunicación II · Misión 1 · Nivel 2",
+ "escenas": [
+  {
+   "t": "noticia",
+   "voz": [
+    "Noticia desde un garaje: una banda lleva media hora discutiendo.",
+    "El baterista pide más, la cantante pide menos, y nadie entiende más de qué.",
+    "Para salir del lío necesitan cuatro palabras precisas."
+   ],
+   "cinta": "ENSAYO",
+   "titular": "La banda no logra ponerse de acuerdo",
+   "bajada": "Uno pide más, otro pide menos, y nadie sabe de qué",
+   "emoji": "🥁",
+   "titulo": "LOS PARÁMETROS",
+   "sub": "palabras para describir sonidos"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Un parámetro es una propiedad que podés comparar entre dos sonidos.",
+    "Con cuatro de ellos describís casi cualquier cosa que llegue a tus oídos."
+   ],
+   "palabra": "Parámetro",
+   "texto": "Cada una de las propiedades que se pueden medir o comparar en un sonido",
+   "emoji": "📏"
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "Cada parámetro responde una pregunta distinta. La altura pregunta si es grave o agudo.",
+    "La duración pregunta cuánto se sostiene.",
+    "La intensidad pregunta con cuánta fuerza llega.",
+    "Y el timbre pregunta quién lo está produciendo.",
+    "Cuatro preguntas, cuatro respuestas independientes."
+   ],
+   "titulo": "CUATRO PREGUNTAS",
+   "celdas": [
+    {
+     "cab": "ALTURA",
+     "txt": "¿Es grave o agudo?"
+    },
+    {
+     "cab": "DURACIÓN",
+     "txt": "¿Cuánto se sostiene?"
+    },
+    {
+     "cab": "INTENSIDAD",
+     "txt": "¿Con cuánta fuerza llega?"
+    },
+    {
+     "cab": "TIMBRE",
+     "txt": "¿Quién lo produce?"
+    }
+   ]
+  },
+  {
+   "t": "escala",
+   "voz": [
+    "Ordenemos sonidos conocidos por su altura. Un trueno lejano retumba abajo de todo, bien grave.",
+    "Una voz hablando queda en el medio.",
+    "El canto de un canario va arriba, muy agudo. Fijate que no dijimos nada del volumen."
+   ],
+   "titulo": "DE GRAVE A AGUDO",
+   "items": [
+    {
+     "txt": "Trueno lejano",
+     "emoji": "⛈️",
+     "valor": 1
+    },
+    {
+     "txt": "Voz hablando",
+     "emoji": "🗣️",
+     "valor": 3
+    },
+    {
+     "txt": "Canto de un canario",
+     "emoji": "🐤",
+     "valor": 5
+    }
+   ]
+  },
+  {
+   "t": "versus",
+   "voz": [
+    "Comparemos una alarma de auto con una gota que cae en la pileta.",
+    "La alarma es aguda, insiste un largo rato y atraviesa paredes.",
+    "La gota también es aguda, pero dura un instante y apenas se siente.",
+    "Misma zona de altura, y sin embargo nadie las confunde."
+   ],
+   "a": {
+    "txt": "Alarma de auto",
+    "emoji": "🚗",
+    "datos": [
+     "aguda",
+     "larga",
+     "muy fuerte"
+    ]
+   },
+   "b": {
+    "txt": "Gota en la pileta",
+    "emoji": "💧",
+    "datos": [
+     "aguda",
+     "cortísima",
+     "suave"
+    ]
+   },
+   "gana": "empate",
+   "veredicto": "Parecidas en altura, muy distintas en lo demás"
+  },
+  {
+   "t": "clasificar",
+   "voz": [
+    "Practiquemos separar dos que suelen mezclarse. Para cada caso, pensá qué rasgo llama la atención.",
+    "El timbre interminable y el chasquido fugaz hablan de la duración.",
+    "El portazo tremendo y el secreto al oído hablan de la intensidad. Uno mide tiempo; el otro, fuerza."
+   ],
+   "cajas": [
+    {
+     "cab": "DURACIÓN",
+     "emoji": "⏳"
+    },
+    {
+     "cab": "INTENSIDAD",
+     "emoji": "🔊"
+    }
+   ],
+   "fichas": [
+    {
+     "txt": "Timbre interminable",
+     "caja": 0
+    },
+    {
+     "txt": "Portazo tremendo",
+     "caja": 1
+    },
+    {
+     "txt": "Chasquido fugaz",
+     "caja": 0
+    },
+    {
+     "txt": "Un secreto al oído",
+     "caja": 1
+    }
+   ]
+  },
+  {
+   "t": "unir",
+   "voz": [
+    "El timbre es como la huella digital del sonido. Con los ojos cerrados, escuchás un ladrido.",
+    "Sabés que es un perro.",
+    "Una campanilla te avisa que viene una bici, y esa sirena te dice ambulancia.",
+    "Nadie te explicó nada: el color del sonido alcanzó."
+   ],
+   "titulo": "QUIÉN SUENA",
+   "pares": [
+    [
+     "Ladrido",
+     "un perro"
+    ],
+    [
+     "Campanilla",
+     "una bicicleta"
+    ],
+    [
+     "Sirena",
+     "una ambulancia"
+    ]
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Atención a la trampa: tu hermana habla bajito, con una voz muy aguda.",
+    "En el habla de todos los días, bajito se refiere al volumen.",
+    "Es un sonido agudo y de poca intensidad."
+   ],
+   "pregunta": "Tu hermana habla bajito pero con voz muy aguda. ¿Cómo la describís?",
+   "opciones": [
+    "Aguda y de poca intensidad",
+    "Grave y de poca intensidad",
+    "Aguda y de mucha intensidad"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Volvamos al garaje y sus malentendidos.",
+    "Si decís subilo, el otro puede girar la perilla del volumen en lugar de cambiar la nota: conviene pedir más agudo.",
+    "Y un sonido fuerte puede ser grave o agudo, porque fuerza y altura no dependen entre sí."
+   ],
+   "items": [
+    {
+     "mal": "«Subilo» para pedir una nota más aguda",
+     "bien": "Pedí «más agudo»; subir se presta a confusión"
+    },
+    {
+     "mal": "Un sonido fuerte siempre es grave",
+     "bien": "Fuerza y altura van por separado"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Ahora te toca. Acordate del pitido que hace el microondas cuando la comida está lista.",
+    "Respondé las cuatro preguntas, una por una.",
+    "Una buena descripción: agudo, corto, de intensidad media y con un timbre electrónico."
+   ],
+   "texto": "Describí con los cuatro parámetros el pitido del microondas cuando termina.",
+   "segundos": 20,
+   "respuesta": "Agudo, corto, de intensidad media y con timbre electrónico",
+   "emoji": "🍲",
+   "titulo": "TU TURNO",
+   "sub": "las cuatro preguntas"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Cerramos el ensayo con un acuerdo.",
+    "La altura ubica el sonido entre grave y agudo.",
+    "La duración dice si es largo o corto.",
+    "La intensidad, si es fuerte o suave.",
+    "Y el timbre revela quién suena.",
+    "Ahora la banda ya sabe qué pedirse."
+   ],
+   "items": [
+    [
+     "ALTURA",
+     "grave o agudo"
+    ],
+    [
+     "DURACIÓN",
+     "largo o corto"
+    ],
+    [
+     "INTENSIDAD",
+     "fuerte o suave"
+    ],
+    [
+     "TIMBRE",
+     "quién suena"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

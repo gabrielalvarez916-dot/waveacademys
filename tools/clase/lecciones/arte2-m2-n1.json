@@ -1,0 +1,248 @@
+{
+ "slug": "arte2-m2-n1",
+ "step_id": "8861175b-9b46-42aa-8f01-6462e36a0000",
+ "materia": "Arte y Comunicación II",
+ "titulo": "Pulso, compás y acentos",
+ "sub": "Arte y Comunicación II · Misión 2 · Nivel 1",
+ "escenas": [
+  {
+   "t": "noticia",
+   "voz": [
+    "Última hora: miles de personas aplauden juntas en una tribuna.",
+    "No ensayaron, y nadie está contando en voz alta.",
+    "Todas sienten el mismo latido, y hoy vamos a ponerle nombre."
+   ],
+   "cinta": "EN VIVO",
+   "titular": "Una tribuna entera aplaude a la vez",
+   "bajada": "Nadie ensayó y nadie cuenta en voz alta",
+   "emoji": "👏",
+   "titulo": "PULSO Y COMPÁS",
+   "sub": "el latido de la música"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "El tempo es la rapidez del latido.",
+    "Se puede contar en latidos por minuto, igual que el corazón cuando corrés."
+   ],
+   "palabra": "Tempo",
+   "texto": "La rapidez o lentitud con la que avanzan los latidos de una música",
+   "emoji": "⏱️"
+  },
+  {
+   "t": "barras",
+   "voz": [
+    "Comparemos tres velocidades aproximadas.",
+    "Una canción para dormir puede andar por los sesenta latidos por minuto, uno por segundo.",
+    "Una caminata tranquila ronda los noventa.",
+    "Y un tema bailable llega cerca de ciento veinte: dos golpes por segundo."
+   ],
+   "titulo": "LATIDOS POR MINUTO",
+   "unidad": "ppm",
+   "items": [
+    {
+     "txt": "Canción para dormir",
+     "valor": 60
+    },
+    {
+     "txt": "Caminata tranquila",
+     "valor": 90
+    },
+    {
+     "txt": "Tema para bailar",
+     "valor": 120
+    }
+   ]
+  },
+  {
+   "t": "pasos",
+   "voz": [
+    "Para encontrarlo, probá así.",
+    "Primero dejá que la música avance unos segundos.",
+    "Después golpeá la mesa con suavidad, buscando golpes parejos.",
+    "Sostenelo aunque el cantante se adelante o se quede.",
+    "Y si querés el número, contá cuántos golpes entran en un minuto."
+   ],
+   "titulo": "CAZAR EL LATIDO",
+   "items": [
+    {
+     "txt": "Escuchá unos segundos",
+     "emoji": "👂"
+    },
+    {
+     "txt": "Golpeá suave la mesa",
+     "emoji": "✋"
+    },
+    {
+     "txt": "Sostené aunque cambie la voz",
+     "emoji": "🎤"
+    },
+    {
+     "txt": "Contá en un minuto",
+     "emoji": "🔢"
+    }
+   ]
+  },
+  {
+   "t": "orden",
+   "voz": [
+    "Ahora veamos cómo se arma un compás. Empezamos con golpes todos iguales, como un reloj.",
+    "Reforzamos uno. Ese refuerzo vuelve cada cierta cantidad.",
+    "Y de golpe el oído ya no escucha una fila interminable, sino grupos del mismo tamaño."
+   ],
+   "titulo": "CÓMO NACE UN COMPÁS",
+   "items": [
+    {
+     "txt": "Golpes iguales",
+     "emoji": "⚪"
+    },
+    {
+     "txt": "Uno se refuerza",
+     "emoji": "🔴"
+    },
+    {
+     "txt": "Se repite cada tanto",
+     "emoji": "🔁"
+    },
+    {
+     "txt": "Aparecen grupos",
+     "emoji": "📦"
+    }
+   ],
+   "relato": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "t": "contrarreloj",
+   "voz": [
+    "Ronda rápida: decidí si se agrupa de a dos o de a cuatro.",
+    "El primer caso es el de un reloj.",
+    "Segundo caso, cuatro sílabas distintas antes de volver.",
+    "Y el último alterna fuerte y suave. La clave está en cada cuánto regresa el golpe marcado."
+   ],
+   "titulo": "¿DE DOS O DE CUATRO?",
+   "segundos": 5,
+   "items": [
+    {
+     "p": "TAC toc TAC toc",
+     "r": "De dos"
+    },
+    {
+     "p": "PUM pa pim pa",
+     "r": "De cuatro"
+    },
+    {
+     "p": "SI no SI no",
+     "r": "De dos"
+    }
+   ]
+  },
+  {
+   "t": "balanza",
+   "voz": [
+    "Pesemos dos cosas que se confunden. De un lado, el pulso: parejo y presente todo el tiempo.",
+    "Del otro, las sílabas de la letra, que se estiran, se amontonan o hacen silencio.",
+    "Para guiar al grupo pesa más el pulso, porque nunca se corre."
+   ],
+   "izq": {
+    "cab": "PULSO",
+    "items": [
+     "parejo",
+     "siempre está"
+    ]
+   },
+   "der": {
+    "cab": "LETRA",
+    "items": [
+     "se estira",
+     "a veces calla"
+    ]
+   },
+   "gana": "izq"
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "En el recreo, dos chicas giran una soga y cantan siempre a la misma velocidad.",
+    "Pensá qué gana con eso la que está por entrar.",
+    "Le dan un pulso común, y así calcula el momento justo."
+   ],
+   "pregunta": "Dos chicas giran una soga y cantan para que otra entre. ¿Qué le dan?",
+   "opciones": [
+    "Un pulso común",
+    "La letra del canto",
+    "El timbre de la soga"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos confusiones frecuentes.",
+    "Podés golpear muy fuerte y muy lento a la vez, porque la fuerza no cambia la velocidad.",
+    "Y el acento que ordena el compás no aparece al azar: regresa en el mismo lugar de cada grupo."
+   ],
+   "items": [
+    {
+     "mal": "Tocar fuerte es tocar rápido",
+     "bien": "Fuerza y velocidad son cosas distintas"
+    },
+    {
+     "mal": "El acento puede caer en cualquier lado",
+     "bien": "En un compás vuelve siempre en el mismo lugar"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Ahora probá con las manos algo menos común: grupos de cinco golpes.",
+    "Decidí dónde va el golpe fuerte para que se note dónde arranca cada grupo.",
+    "Lo más claro es ponerlo en el primero de cada cinco."
+   ],
+   "texto": "Con las manos: hacé grupos de cinco golpes. ¿Dónde pondrías el acento para que se entienda?",
+   "segundos": 20,
+   "respuesta": "En el primero de cada grupo de cinco",
+   "emoji": "🖐️",
+   "titulo": "TU TURNO",
+   "sub": "armá tu grupo"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repaso final. El pulso es el latido que no se corta.",
+    "El tempo, su velocidad.",
+    "El acento destaca un golpe.",
+    "Y el compás arma grupos iguales.",
+    "La próxima vez que aplauda una tribuna,",
+    "vas a saber qué está pasando."
+   ],
+   "items": [
+    [
+     "PULSO",
+     "latido parejo"
+    ],
+    [
+     "TEMPO",
+     "su velocidad"
+    ],
+    [
+     "ACENTO",
+     "golpe destacado"
+    ],
+    [
+     "COMPÁS",
+     "grupos iguales"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

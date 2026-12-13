@@ -1,0 +1,240 @@
+{
+ "slug": "arte2-m2-n4",
+ "step_id": "5aa41c90-d18c-4280-81b0-76ac879f35b2",
+ "materia": "Arte y Comunicación II",
+ "titulo": "Leer y escribir ritmos",
+ "sub": "Arte y Comunicación II · Misión 2 · Nivel 4",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Fede inventó ayer un ritmo que le encantó.",
+    "Se fue a dormir contento.",
+    "Hoy quiso mostrarlo y se le borró por completo.",
+    "No lo había anotado.",
+    "Vamos a ver varias maneras de escribir un ritmo para que no se escape nunca más."
+   ],
+   "contacto": {
+    "nombre": "Fede",
+    "emoji": "🧑"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "Ayer inventé un ritmo genial"
+    },
+    {
+     "yo": false,
+     "txt": "Hoy no me acuerdo cómo era 😩"
+    },
+    {
+     "yo": true,
+     "txt": "¿No lo anotaste?"
+    },
+    {
+     "yo": true,
+     "txt": "Vamos a ver cómo se escribe"
+    }
+   ],
+   "titulo": "ESCRIBIR RITMOS",
+   "sub": "para que no se pierdan"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "La notación es un código para guardar sonidos en un papel.",
+    "Funciona cuando quien escribe y quien lee comparten las reglas."
+   ],
+   "palabra": "Notación",
+   "texto": "Conjunto de signos con reglas claras para dejar escrito un sonido",
+   "emoji": "✍️"
+  },
+  {
+   "t": "tarjetas",
+   "voz": [
+    "La escritura tradicional usa figuras. La redonda dura cuatro pulsos.",
+    "La blanca, dos.",
+    "La negra, uno, como un paso al caminar.",
+    "Y la corchea, medio: entran dos en cada paso. Cada figura vale la mitad de la anterior."
+   ],
+   "titulo": "LAS CUATRO FIGURAS",
+   "items": [
+    {
+     "en": "Redonda",
+     "es": "cuatro pulsos",
+     "emoji": "⚪"
+    },
+    {
+     "en": "Blanca",
+     "es": "dos pulsos",
+     "emoji": "🤍"
+    },
+    {
+     "en": "Negra",
+     "es": "un pulso",
+     "emoji": "⚫"
+    },
+    {
+     "en": "Corchea",
+     "es": "medio pulso",
+     "emoji": "🎵"
+    }
+   ]
+  },
+  {
+   "t": "dato",
+   "voz": [
+    "Si seguís partiendo a la mitad aparece la semicorchea.",
+    "En el tiempo de una sola redonda entran dieciséis. Todo sale de dividir en dos una y otra vez."
+   ],
+   "numero": "16",
+   "antes": "En una redonda entran",
+   "despues": "semicorcheas, la figura que le sigue a la corchea",
+   "texto": "partir siempre en dos",
+   "emoji": "➗"
+  },
+  {
+   "t": "escala",
+   "voz": [
+    "No todas las maneras guardan la misma información. Decir tum taca tum ayuda a recordar, pero cambia según quién lo diga.",
+    "Una grilla muestra en qué momento cae cada golpe.",
+    "Y las figuras precisan además cuánto dura cada sonido."
+   ],
+   "titulo": "DE MÁS LIBRE A MÁS PRECISA",
+   "items": [
+    {
+     "txt": "Contarlo con sílabas",
+     "emoji": "🗣️",
+     "valor": 1
+    },
+    {
+     "txt": "Grilla de casilleros",
+     "emoji": "🔲",
+     "valor": 3
+    },
+    {
+     "txt": "Figuras tradicionales",
+     "emoji": "🎼",
+     "valor": 5
+    }
+   ]
+  },
+  {
+   "t": "quiz4",
+   "voz": [
+    "Fede anotó en su celular: golpe, golpe, raspado.",
+    "Con eso sabe el orden, pero no puede repetirlo igual.",
+    "Le falta saber cuánto dura cada uno."
+   ],
+   "pregunta": "¿Qué le falta a «golpe, golpe, raspado» para poder repetirlo igual?",
+   "opciones": [
+    "Cuánto dura cada uno",
+    "El nombre del autor",
+    "El color de la hoja",
+    "Un dibujo del aula"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "corrige",
+   "voz": [
+    "Corrijamos la hoja de Fede.",
+    "Un mismo signo no puede querer decir dos cosas: la equis queda para la palma y el círculo para el pie.",
+    "Y una pausa por ahí no sirve; el casillero vacío muestra exactamente dónde esperar."
+   ],
+   "titulo": "ARREGLANDO LA NOTA",
+   "cambios": [
+    {
+     "antes": "X quiere decir palma… o pie",
+     "despues": "X es palma y O es pie",
+     "motivo": ""
+    },
+    {
+     "antes": "Hago una pausa por ahí",
+     "despues": "Casillero vacío en el tercer pulso",
+     "motivo": ""
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Querés que una amiga que nunca vio figuras toque tu ritmo mañana.",
+    "Pensá qué puede leer sola.",
+    "Los casilleros con una leyenda le muestran cuándo golpear y con qué."
+   ],
+   "pregunta": "Tu amiga no conoce las figuras. ¿Cómo le pasás el ritmo?",
+   "opciones": [
+    "Con casilleros y una leyenda",
+    "Solo con redondas",
+    "Sin explicarle los signos"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos errores para no repetir la historia de Fede.",
+    "Que vos lo entiendas hoy no alcanza: probalo con alguien que no estuvo.",
+    "Y los silencios se escriben, porque ocupan tiempo igual que los golpes."
+   ],
+   "items": [
+    {
+     "mal": "Si yo lo entiendo, está bien escrito",
+     "bien": "La prueba es que lo entienda otra persona"
+    },
+    {
+     "mal": "Los silencios no se anotan",
+     "bien": "Se anotan porque también duran"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Te toca escribir. Decí en voz alta: dale, vamos ya.",
+    "Inventá signos para las sílabas cortas y la larga.",
+    "Podrían ser puntos para dale y vamos, y una raya larga para el ya."
+   ],
+   "texto": "Anotá con tus propios signos el ritmo de la frase «dale, vamos ya». ¿Qué signos usarías?",
+   "segundos": 25,
+   "respuesta": "Por ejemplo: dos puntos para da-le, dos para va-mos y una raya larga para ya",
+   "emoji": "🗒️",
+   "titulo": "TU TURNO",
+   "sub": "tu propia grafía"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Cerramos.",
+    "Las figuras tradicionales se dividen siempre a la mitad.",
+    "También podés crear tus propios signos.",
+    "La leyenda explica el código.",
+    "Y la prueba final es que otra persona lo toque.",
+    "Ahora el ritmo de Fede queda guardado."
+   ],
+   "items": [
+    [
+     "FIGURAS",
+     "cada una, la mitad"
+    ],
+    [
+     "GRAFÍA",
+     "signos propios"
+    ],
+    [
+     "LEYENDA",
+     "explica el código"
+    ],
+    [
+     "PRUEBA",
+     "que otro lo toque"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

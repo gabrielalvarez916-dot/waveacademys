@@ -1,0 +1,256 @@
+{
+ "slug": "arte2-m1-n3",
+ "step_id": "4d728906-551c-49f1-be85-28ae20e64976",
+ "materia": "Arte y Comunicación II",
+ "titulo": "Mapas de escucha",
+ "sub": "Arte y Comunicación II · Misión 1 · Nivel 3",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "A Juli le pidieron dibujar lo que suena en un tema.",
+    "Se preocupó porque no sabe leer partituras.",
+    "La buena noticia es que no le hace falta.",
+    "Un mapa de escucha se arma con signos que inventás vos,",
+    "y cualquiera puede aprender."
+   ],
+   "contacto": {
+    "nombre": "Juli",
+    "emoji": "🙋"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "Me pidieron dibujar un tema"
+    },
+    {
+     "yo": false,
+     "txt": "No sé leer música 😬"
+    },
+    {
+     "yo": true,
+     "txt": "No hace falta"
+    },
+    {
+     "yo": true,
+     "txt": "Te muestro cómo se arma un mapa"
+    }
+   ],
+   "titulo": "MAPAS DE ESCUCHA",
+   "sub": "dibujar el sonido"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Un mapa de escucha es un gráfico que avanza junto con la música.",
+    "Muestra qué aparece, cuándo aparece y cuánto se queda."
+   ],
+   "palabra": "Mapa de escucha",
+   "texto": "Representación gráfica que sigue en el tiempo lo que va sonando en una obra",
+   "emoji": "🗺️"
+  },
+  {
+   "t": "linea",
+   "voz": [
+    "Primera regla: el papel representa el tiempo, y se lee de izquierda a derecha. Imaginá la grabación de una tormenta.",
+    "Arranca con lluvia suave. Después llegan los truenos.",
+    "Más tarde vuelve la calma.",
+    "Y al final cantan los pájaros. Cada cosa ocupa su lugar en la fila."
+   ],
+   "titulo": "EL TIEMPO VA EN FILA",
+   "eventos": [
+    {
+     "fecha": "1",
+     "txt": "Lluvia suave",
+     "emoji": "🌧️"
+    },
+    {
+     "fecha": "2",
+     "txt": "Truenos",
+     "emoji": "⛈️"
+    },
+    {
+     "fecha": "3",
+     "txt": "Calma",
+     "emoji": "🌤️"
+    },
+    {
+     "fecha": "4",
+     "txt": "Pájaros",
+     "emoji": "🐦"
+    }
+   ]
+  },
+  {
+   "t": "pasos",
+   "voz": [
+    "Nadie dibuja todo de una vez. En la primera vuelta solo escuchás.",
+    "En la segunda marcás rayas donde algo cambia.",
+    "En la tercera inventás un signo para cada cosa que se destaca.",
+    "Y en la cuarta recorrés el dibujo con el dedo mientras suena,",
+    "para ver si aguanta."
+   ],
+   "titulo": "CUATRO VUELTAS",
+   "items": [
+    {
+     "txt": "Escuchar sin lápiz",
+     "emoji": "👂"
+    },
+    {
+     "txt": "Cortar en partes",
+     "emoji": "✂️"
+    },
+    {
+     "txt": "Inventar los signos",
+     "emoji": "✏️"
+    },
+    {
+     "txt": "Seguirlo con el dedo",
+     "emoji": "👆"
+    }
+   ]
+  },
+  {
+   "t": "patron",
+   "voz": [
+    "Cuando una parte regresa, dibujala igual: así el mapa muestra la forma. Mirá esta secuencia de círculos y cuadrados.",
+    "Alternan uno y uno. Antes de ver la respuesta, pensá qué viene.",
+    "Vuelve el círculo, porque la primera idea regresa después de cada contraste."
+   ],
+   "titulo": "UNA IDEA QUE VUELVE",
+   "items": [
+    "🔵",
+    "🟧",
+    "🔵",
+    "🟧"
+   ],
+   "falta": "🔵",
+   "regla": "la primera idea regresa después de cada contraste"
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "Comparemos dos mapas de la misma tormenta.",
+    "En el claro, la gota es lluvia, el zigzag es trueno y nunca se cambian.",
+    "En el confuso, un garabato quiere decir cualquier cosa, y ni su autor lo entiende al otro día."
+   ],
+   "a": {
+    "cab": "MAPA CLARO",
+    "texto": "Cada signo quiere decir una sola cosa",
+    "emoji": "✅"
+   },
+   "b": {
+    "cab": "MAPA CONFUSO",
+    "texto": "El mismo garabato sirve para todo",
+    "emoji": "🌀"
+   },
+   "signo": "vs"
+  },
+  {
+   "t": "mazo",
+   "voz": [
+    "Algunas ideas para tu caja de signos, todas inventadas.",
+    "Puntitos para las gotas sueltas. Un zigzag grueso para el trueno que sacude.",
+    "Y un espacio en blanco para ese silencio que aparece justo antes de que canten los pájaros. El vacío también informa."
+   ],
+   "titulo": "SIGNOS POSIBLES",
+   "items": [
+    {
+     "frente": "Puntitos",
+     "dorso": "gotas que caen sueltas",
+     "emoji": "💧"
+    },
+    {
+     "frente": "Zigzag grueso",
+     "dorso": "un trueno que sacude",
+     "emoji": "⚡"
+    },
+    {
+     "frente": "Renglón en blanco",
+     "dorso": "silencio antes del canto",
+     "emoji": "🤫"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Cambiamos de escena: una estación, y un tren que se acerca.",
+    "Cada vez suena más fuerte, y el signo tiene que contar eso.",
+    "La mejor opción es una raya que se va engrosando a medida que avanza."
+   ],
+   "pregunta": "En el mapa de una estación, el tren se acerca. ¿Qué signo lo muestra mejor?",
+   "opciones": [
+    "Una raya que se va engrosando",
+    "Un punto suelto",
+    "Una raya siempre igual de fina"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos miedos para dejar atrás.",
+    "No hace falta dibujar lindo: alcanza con que alguien pueda seguirlo mientras escucha.",
+    "Y llenar la hoja de signos marea; conviene quedarse con lo que más se destaca."
+   ],
+   "items": [
+    {
+     "mal": "Hay que dibujar bien para que sirva",
+     "bien": "Sirve si se puede seguir"
+    },
+    {
+     "mal": "Cuantos más signos, mejor",
+     "bien": "Elegí los que se destacan"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Te toca inventar. Pensá en tu cocina a la hora de comer.",
+    "Elegí tres sonidos y un signo para cada uno.",
+    "Podrían ser burbujas para la olla, marquitas para los cubiertos y una onda para la radio prendida."
+   ],
+   "texto": "Cerrá los ojos y pensá en tu cocina a la hora de comer. ¿Qué tres signos pondrías en el mapa?",
+   "segundos": 25,
+   "respuesta": "Por ejemplo: burbujas para la olla, golpes para los cubiertos y una onda para la radio",
+   "emoji": "🍳",
+   "titulo": "TU TURNO",
+   "sub": "tu primer mapa"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Juli ya tiene todo.",
+    "El tiempo corre de izquierda a derecha.",
+    "Una raya separa cada cambio.",
+    "Cada cosa recibe su propio signo.",
+    "Y la prueba final es seguirlo con el dedo.",
+    "Si el dedo no se pierde, el mapa funciona."
+   ],
+   "items": [
+    [
+     "TIEMPO",
+     "de izquierda a derecha"
+    ],
+    [
+     "PARTES",
+     "una raya en cada cambio"
+    ],
+    [
+     "SIGNOS",
+     "uno para cada cosa"
+    ],
+    [
+     "PRUEBA",
+     "seguirlo con el dedo"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}
