@@ -1,0 +1,287 @@
+{
+ "slug": "tec2-m5-n1",
+ "step_id": "02af7ded-5894-4331-a9ab-7030f9ff4ca0",
+ "materia": "Tecnología II",
+ "titulo": "Digitalizar texto, imagen y sonido",
+ "sub": "Tecnología II · Misión 5 · Nivel 1",
+ "escenas": [
+  {
+   "t": "historia",
+   "voz": [
+    "En la plaza armaron un mural.",
+    "De cerca solo se ven cuadraditos de colores.",
+    "Desde la esquina aparece un pájaro.",
+    "Las fotos del teléfono usan el mismo truco."
+   ],
+   "personaje": {
+    "nombre": "El mural de azulejos",
+    "emoji": "🧱"
+   },
+   "lugar": "La plaza del barrio",
+   "lineas": [
+    "Un grupo arma un mural con azulejos.",
+    "De cerca se ve cada cuadradito.",
+    "Desde la esquina aparece un pájaro."
+   ],
+   "titulo": "NÚMEROS",
+   "sub": "cómo se guarda el mundo"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Digitalizar es pasar algo del mundo a números.",
+    "Así un aparato puede guardarlo, copiarlo y enviarlo."
+   ],
+   "palabra": "Digitalizar",
+   "texto": "Convertir un texto, una imagen o un sonido en números que un aparato puede guardar",
+   "emoji": "🔢"
+  },
+  {
+   "t": "pasos",
+   "voz": [
+    "Sigamos el camino de un dibujo.",
+    "Primero se lo cubre con una grilla.",
+    "Después se mira casillero por casillero.",
+    "A cada color se le anota un número.",
+    "Y la lista completa se guarda."
+   ],
+   "titulo": "DE UN DIBUJO A NÚMEROS",
+   "items": [
+    {
+     "txt": "Cuadricular",
+     "emoji": "🔲"
+    },
+    {
+     "txt": "Mirar cada casillero",
+     "emoji": "👀"
+    },
+    {
+     "txt": "Anotar su color",
+     "emoji": "✍️"
+    },
+    {
+     "txt": "Guardar la lista",
+     "emoji": "💾"
+    }
+   ]
+  },
+  {
+   "t": "escala",
+   "voz": [
+    "El detalle depende de la grilla. Con ocho por ocho apenas se adivina la figura.",
+    "Con cien por cien ya se reconocen las formas.",
+    "Con millones de píxeles parece una foto, y el archivo pesa mucho más."
+   ],
+   "titulo": "CUÁNTO DETALLE QUEDA",
+   "items": [
+    {
+     "txt": "Grilla de 8 por 8",
+     "emoji": "🧩",
+     "valor": 1
+    },
+    {
+     "txt": "Grilla de 100 por 100",
+     "emoji": "🖼️",
+     "valor": 3
+    },
+    {
+     "txt": "Millones de píxeles",
+     "emoji": "📷",
+     "valor": 5
+    }
+   ]
+  },
+  {
+   "t": "clasificar",
+   "voz": [
+    "Ahora separemos. Cada ficha se convierte en números de una manera.",
+    "En las imágenes se anota el color de cada punto.",
+    "En los sonidos se mide la onda muchas veces."
+   ],
+   "cajas": [
+    {
+     "cab": "IMAGEN",
+     "emoji": "🖼️"
+    },
+    {
+     "cab": "SONIDO",
+     "emoji": "🔊"
+    }
+   ],
+   "fichas": [
+    {
+     "txt": "Sello escaneado",
+     "caja": 0
+    },
+    {
+     "txt": "Timbre grabado",
+     "caja": 1
+    },
+    {
+     "txt": "Plano del club",
+     "caja": 0
+    },
+    {
+     "txt": "Canto de un gallo",
+     "caja": 1
+    }
+   ]
+  },
+  {
+   "t": "linea",
+   "voz": [
+    "Grabar un saludo también es digitalizar. La voz hace vibrar el aire.",
+    "El micrófono convierte esa vibración en electricidad.",
+    "El aparato la mide una y otra vez.",
+    "Con esas medidas arma el archivo."
+   ],
+   "titulo": "GRABAR UN SALUDO",
+   "eventos": [
+    {
+     "fecha": "1",
+     "txt": "La voz mueve el aire",
+     "emoji": "🗣️"
+    },
+    {
+     "fecha": "2",
+     "txt": "El micrófono capta",
+     "emoji": "🎙️"
+    },
+    {
+     "fecha": "3",
+     "txt": "Se toman medidas",
+     "emoji": "📏"
+    },
+    {
+     "fecha": "4",
+     "txt": "Queda un archivo",
+     "emoji": "📁"
+    }
+   ]
+  },
+  {
+   "t": "antesdespues",
+   "voz": [
+    "Cada medida se llama muestra. Con pocas muestras la copia suena áspera.",
+    "Con muchas se parece al original, aunque ocupa más lugar."
+   ],
+   "antes": {
+    "cab": "POCAS MEDIDAS",
+    "emoji": "📉",
+    "texto": "suena áspero y distinto"
+   },
+   "despues": {
+    "cab": "MUCHAS MEDIDAS",
+    "emoji": "📈",
+    "texto": "se parece al original"
+   }
+  },
+  {
+   "t": "causas",
+   "voz": [
+    "Qué pasa al estirar una foto pequeña. La grilla sigue siendo la misma.",
+    "No aparece ningún detalle nuevo.",
+    "Cada cuadradito se agranda y se nota.",
+    "Los bordes quedan como escaleras."
+   ],
+   "causa": {
+    "txt": "Se agranda una imagen chica",
+    "emoji": "🔍"
+   },
+   "items": [
+    {
+     "txt": "No aparece detalle nuevo",
+     "emoji": "🚫"
+    },
+    {
+     "txt": "Se ven los cuadrados",
+     "emoji": "🟦"
+    },
+    {
+     "txt": "El borde queda escalonado",
+     "emoji": "📶"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "El escudo va a medir dos metros.",
+    "La imagen disponible tiene muy pocos puntos.",
+    "Conviene buscar una versión con más píxeles, porque estirarla no agrega detalle."
+   ],
+   "pregunta": "El club quiere imprimir su escudo en una bandera enorme y solo tiene una imagen diminuta. ¿Qué conviene?",
+   "opciones": [
+    "Conseguir una con más píxeles",
+    "Estirar la que hay",
+    "Subir el volumen"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos ideas para corregir.",
+    "Una copia digital puede tener poco detalle si se midió poco.",
+    "Y el texto no es un dibujo: cada letra tiene su número."
+   ],
+   "items": [
+    {
+     "mal": "Digital quiere decir perfecto",
+     "bien": "Depende de cuántas medidas se tomaron"
+    },
+    {
+     "mal": "El texto se guarda como dibujo",
+     "bien": "Cada letra se guarda como un número"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Probalo en el cuaderno. Acordá antes qué significa cada cifra.",
+    "Se dicta fila por fila,",
+    "con uno para pintar y cero para dejar en blanco."
+   ],
+   "texto": "Dibujá en una grilla de 5 por 5 la inicial de tu nombre y dictásela a otra persona usando solo unos y ceros.",
+   "segundos": 25,
+   "respuesta": "Fila por fila: 1 para pintar y 0 para dejar en blanco",
+   "emoji": "✏️",
+   "titulo": "TU TURNO",
+   "sub": "dibujar con números"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "El mural de la plaza mostró la idea.",
+    "Una imagen son píxeles.",
+    "Cada letra tiene su código.",
+    "El sonido se toma por muestras.",
+    "Más datos dan más detalle.",
+    "Y todo termina guardado como números."
+   ],
+   "items": [
+    [
+     "PÍXEL",
+     "punto de color"
+    ],
+    [
+     "CÓDIGO",
+     "letra con número"
+    ],
+    [
+     "MUESTRA",
+     "medida del sonido"
+    ],
+    [
+     "DETALLE",
+     "más datos"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

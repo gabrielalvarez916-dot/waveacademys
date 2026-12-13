@@ -1,0 +1,1614 @@
+{
+ "subject_id": "0a3624aa-6be7-4523-b4ba-75abb6e613a4",
+ "tema": 5,
+ "practica": "Actividades generales",
+ "examen_titulo": "Nivel jefe: información digital",
+ "niveles": {
+  "1": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Una imagen hecha de puntos",
+      "ejemplo": {
+       "motor": "info_digital",
+       "p": {
+        "modo": "pixeles"
+       }
+      },
+      "ejercicio": {
+       "motor": "info_digital_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Píxel",
+        "texto": "Un píxel es cada uno de los cuadraditos de color que, todos juntos, forman una imagen digital."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Para guardar una foto, el aparato la divide en una grilla muy fina y anota con un número el color de cada cuadradito. Cuantos más píxeles tiene la grilla, más detalle se conserva y más espacio ocupa el archivo. Por eso una foto chica ampliada en un cartel se ve cuadriculada."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "La imagen se divide en una grilla.",
+         "Cada color se anota con un número.",
+         "Más píxeles: más detalle y más peso."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "El texto también son números",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Una tabla de códigos para letras",
+          "cols": [
+           "Letra",
+           "Número",
+           "En 8 bits"
+          ],
+          "filas": [
+           [
+            "H",
+            "72",
+            "01001000"
+           ],
+           [
+            "O",
+            "79",
+            "01001111"
+           ],
+           [
+            "L",
+            "76",
+            "01001100"
+           ],
+           [
+            "A",
+            "65",
+            "01000001"
+           ]
+          ],
+          "cierre": "La palabra HOLA se guarda como 72, 79, 76, 65."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada contenido con lo que el aparato anota para guardarlo.",
+        "items": [
+         {
+          "pares": [
+           [
+            "Un mensaje escrito",
+            "un número por cada letra"
+           ],
+           [
+            "Una fotografía",
+            "un color por cada píxel"
+           ],
+           [
+            "Una canción",
+            "medidas de la onda en el tiempo"
+           ],
+           [
+            "Un video",
+            "muchas imágenes seguidas y su sonido"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Digitalizar",
+        "texto": "Digitalizar es convertir un texto, una imagen o un sonido en números que un aparato puede guardar."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Un teclado no le manda a la computadora el dibujo de la letra, sino su número dentro de una tabla acordada. Esa tabla la usan todos los aparatos, y por eso un mensaje escrito en un teléfono se lee igual en otro. Las mayúsculas, las minúsculas y el espacio tienen cada uno su propio número."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Cada carácter tiene un número.",
+         "La tabla es un acuerdo común.",
+         "El mismo número, la misma letra."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "El sonido por muestras",
+      "ejemplo": {
+       "motor": "info_digital",
+       "p": {
+        "modo": "sonido"
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená lo que ocurre al grabar un audio con el teléfono.",
+        "items": [
+         {
+          "lista": [
+           "La voz hace vibrar el aire",
+           "El micrófono produce una señal eléctrica",
+           "Se mide la señal muchas veces por segundo",
+           "Cada medida se anota como número",
+           "Los números se guardan en un archivo"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Muestreo",
+        "texto": "El muestreo es medir una señal continua cada cierto tiempo para representarla con una lista de números."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "El sonido es una onda continua y no se puede guardar entera, así que se toman fotografías muy rápidas de su altura. Si se toman pocas, la copia pierde detalles y suena distinta. La música suele medirse más de cuarenta mil veces cada segundo, por eso el oído no nota los saltos."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Se mide a intervalos.",
+         "Pocas muestras: peor calidad.",
+         "Muchas muestras: más peso."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Resolución",
+      "definicion": "La resolución indica cuántos píxeles tiene una imagen a lo ancho y a lo alto.",
+      "ejemplo": "1920 por 1080."
+     },
+     {
+      "concepto": "Código",
+      "definicion": "Un código es un acuerdo sobre qué significa cada señal o cada número que se usa.",
+      "ejemplo": "El 65 es la A."
+     },
+     {
+      "concepto": "Analógico",
+      "definicion": "Una información analógica varía de forma continua y puede tomar valores intermedios.",
+      "ejemplo": "La voz en el aire."
+     },
+     {
+      "concepto": "Archivo",
+      "definicion": "Un archivo es un conjunto de números guardados con un nombre y un formato.",
+      "ejemplo": "El archivo foto.jpg."
+     }
+    ]
+   },
+   "carpeta": [
+    "Una foto de 4000 por 3000 píxeles y otra de 400 por 300 muestran lo mismo. ¿Cuál conviene para un afiche y por qué?",
+    "¿Por qué una grabación de voz no puede guardar la onda completa, punto por punto y sin saltos?",
+    "Representá una imagen con números.\n\nEn una grilla de 8 por 8 dibujá una figura simple. Debajo escribí cada fila como una tira de unos (negro) y ceros (blanco). Calculá cuántos bits necesitó la imagen.",
+    "Desafío de diseño: un código de imágenes para otra persona\n\n1. Dibujá en secreto una figura en una grilla de 10 por 10.\n2. Traducí cada fila a ceros y unos.\n3. Escribí las instrucciones de lectura, con el significado de cada cifra.\n4. Entregá solo los números y las instrucciones a otra persona para que dibuje.\n5. Compará los dos dibujos y corregí la instrucción que haya fallado.\n6. Probá de nuevo con una grilla de 16 por 16 y anotá cuántos números más hicieron falta."
+   ],
+   "soluciones": {
+    "carpeta": [
+     "La de 4000 por 3000, porque tiene muchos más píxeles y no se ve cuadriculada al ampliarla.",
+     "Porque habría infinitos valores; se toman muestras cada cierto tiempo y se anotan como números.",
+     "Una figura en 8 por 8 usa 64 píxeles; en blanco y negro alcanza un bit por píxel, o sea 64 bits.",
+     "No hay una única solución. Un diseño posible: una casita de 10 por 10 con la regla 1 pintar y 0 dejar en blanco.\nRevisá: ¿La otra persona pudo dibujarla? ¿Las instrucciones dicen por dónde empezar? ¿Coinciden las filas?"
+    ]
+   },
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "representar",
+    "diseno"
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "aplicar"
+   ],
+   "carpeta_dificultad": 17
+  },
+  "2": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Dos estados alcanzan",
+      "ejemplo": {
+       "motor": "senal_codigo",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí qué permite entender el mensaje en cada caso.",
+        "items": [
+         {
+          "cons": "Dos amigos acordaron que una toalla roja en el balcón significa «bajo en cinco».",
+          "ops": [
+           "El código acordado entre ellos",
+           "El color por sí mismo",
+           "El tamaño de la toalla"
+          ],
+          "ayuda": "Sin acuerdo no hay mensaje."
+         },
+         {
+          "cons": "Una luz de tablero parpadea y el conductor no sabe qué significa.",
+          "ops": [
+           "Le falta conocer el código",
+           "La luz no es una señal",
+           "La señal no llegó"
+          ],
+          "ayuda": "Ve la señal, no la entiende."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Bit",
+        "texto": "Un bit es la unidad mínima de información digital y solo puede valer cero o uno."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Las máquinas trabajan con dos estados porque son muy fáciles de distinguir: pasa corriente o no pasa, hay luz o no hay. Con un solo bit se contestan dos cosas. Al sumar más bits, las combinaciones se duplican: dos bits dan cuatro, tres dan ocho y ocho bits dan doscientas cincuenta y seis."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Solo existen 0 y 1.",
+         "Cada bit duplica las opciones.",
+         "Ocho bits forman un byte."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Cuánto vale cada lugar",
+      "ejemplo": {
+       "motor": "binario_lamparas",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "binario_lugares_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Sistema binario",
+        "texto": "El sistema binario es la forma de escribir números usando solamente las cifras cero y uno."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En los números de todos los días cada lugar vale diez veces más que el de su derecha. En binario cada lugar vale el doble: uno, dos, cuatro, ocho y así sigue. Para saber qué número está escrito, se suman solamente los valores de los lugares que tienen un uno y se ignoran los que tienen cero."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "El lugar de la derecha vale 1.",
+         "Cada lugar vale el doble.",
+         "Se suman los lugares con 1."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Del número de siempre al binario",
+      "ejemplo": {
+       "motor": "binario_pasar",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "binario_conv",
+       "p": {
+        "modo": "a_binario"
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Byte",
+        "texto": "Un byte es un grupo de ocho bits y permite representar doscientas cincuenta y seis combinaciones."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Para escribir en binario un número conocido se lo divide por dos, una y otra vez, anotando lo que sobra en cada división. El resto siempre es cero o uno, porque al dividir por dos no puede sobrar otra cosa. Cuando el cociente llega a cero, los restos se leen de abajo hacia arriba."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Dividir por 2 y anotar el resto.",
+         "Seguir hasta cociente 0.",
+         "Leer los restos de abajo hacia arriba."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Combinación",
+      "definicion": "Una combinación es cada forma distinta de ordenar ceros y unos en un grupo.",
+      "ejemplo": "101 es una."
+     },
+     {
+      "concepto": "Cociente",
+      "definicion": "El cociente es el resultado de una división, sin contar lo que sobra de ella.",
+      "ejemplo": "13 ÷ 2 da 6."
+     },
+     {
+      "concepto": "Resto",
+      "definicion": "El resto es lo que sobra de una división cuando no se puede repartir más.",
+      "ejemplo": "Sobra 1."
+     },
+     {
+      "concepto": "Valor de posición",
+      "definicion": "El valor de posición es cuánto vale una cifra según el lugar que ocupa.",
+      "ejemplo": "En 100₂ el 1 vale 4."
+     }
+    ]
+   },
+   "carpeta": [
+    "Un tablero tiene cuatro luces que pueden estar prendidas o apagadas. ¿Cuántos mensajes distintos puede mostrar?",
+    "¿Qué número representa 11001 en binario y cómo lo calculaste a partir del valor de cada lugar?",
+    "Calculá en los dos sentidos.\n\nPasá a binario 9, 18 y 40 mostrando las divisiones por dos. Después pasá a decimal 1111 y 100100 mostrando el valor de cada lugar.",
+    "Desafío de diseño: una pulsera o tarjeta con tus iniciales en binario\n\n1. Armá una tabla de letras con un número para cada una, empezando con A igual a 1.\n2. Buscá los números de tus iniciales.\n3. Pasá cada número a cinco bits.\n4. Elegí dos colores de cuentas o marcas, uno para el cero y otro para el uno.\n5. Armala y pedí a alguien que la decodifique con tu tabla.\n6. Calculá cuántos bits usó tu pieza y cuántos necesitaría tu nombre completo."
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Dieciséis, porque cada luz duplica las combinaciones: 2, 4, 8 y 16.",
+     "Representa 25, porque se suman 16, 8 y 1, que son los lugares con un uno.",
+     "9 es 1001, 18 es 10010 y 40 es 101000. 1111 vale 15 y 100100 vale 36.",
+     "No hay una única solución. Un diseño posible: una tira de papel con cuadrados pintados y vacíos para las iniciales.\nRevisá: ¿Cada letra usa cinco lugares? ¿La tabla está completa? ¿Otra persona llegó a tus iniciales?"
+    ]
+   },
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "calcular",
+    "diseno"
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "aplicar"
+   ],
+   "carpeta_dificultad": 18
+  },
+  "3": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Copiar sin perder calidad",
+      "ejemplo": {
+       "motor": "info_digital",
+       "p": {
+        "modo": "copias"
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿La copia sale idéntica o pierde calidad respecto del original?",
+        "cajas": [
+         "Idéntica",
+         "Pierde calidad"
+        ],
+        "items": [
+         [
+          "Copiar una foto a un pendrive",
+          0
+         ],
+         [
+          "Mandar el archivo original por cable",
+          0
+         ],
+         [
+          "Duplicar una carpeta en la computadora",
+          0
+         ],
+         [
+          "Fotocopiar una fotocopia",
+          1
+         ],
+         [
+          "Grabar con el teléfono otra pantalla",
+          1
+         ],
+         [
+          "Comprimir muchas veces una misma foto",
+          1
+         ]
+        ],
+        "cuantos": 5
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Copia digital",
+        "texto": "Una copia digital repite exactamente los mismos números del archivo original, sin agregar ni quitar nada."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Al copiar un archivo no se vuelve a dibujar la imagen ni a grabar la canción: se transcriben sus números. Si todos llegan bien, la copia número cien es igual a la primera. Cambia cuando se vuelve a capturar, por ejemplo sacando una foto a otra foto, porque ahí se mide todo de nuevo."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Se copian los números.",
+         "Volver a capturar degrada.",
+         "Los soportes pueden fallar."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "El ruido en el camino",
+      "ejemplo": {
+       "motor": "ruido_senal",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada problema al enviar datos con la forma de resolverlo.",
+        "items": [
+         {
+          "pares": [
+           [
+            "Llega un paquete dañado",
+            "pedir que se envíe otra vez"
+           ],
+           [
+            "No se sabe si llegó",
+            "esperar una confirmación"
+           ],
+           [
+            "Hay interferencia en un canal",
+            "cambiar de canal"
+           ],
+           [
+            "El archivo es demasiado grande",
+            "partirlo en partes"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Ruido",
+        "texto": "El ruido es cualquier alteración que se mete en la señal mientras viaja y la deforma."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En el viaje, una señal puede mezclarse con interferencias y algún cero llegar convertido en uno. Los sistemas digitales lo descubren porque envían, junto con los datos, una cuenta de control. Si la cuenta no coincide al llegar, se pide esa parte de nuevo y el archivo termina completo."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "La señal se puede alterar.",
+         "Se revisa con una cuenta de control.",
+         "La parte dañada se vuelve a pedir."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Cuánto pesa lo que guardamos",
+      "ejemplo": {
+       "motor": "planilla_calculo",
+       "p": {
+        "caso": {
+         "cols": [
+          "Contenido",
+          "Cantidad",
+          "MB cada uno"
+         ],
+         "filas": [
+          [
+           "fotos",
+           "200",
+           "3"
+          ],
+          [
+           "videos",
+           "4",
+           "500"
+          ]
+         ],
+         "formulas": [
+          {
+           "col": "MB",
+           "fila": 0,
+           "f": "=B2*C2",
+           "v": "600",
+           "txt": "Doscientas fotos de 3 MB."
+          },
+          {
+           "col": "MB",
+           "fila": 1,
+           "f": "=B3*C3",
+           "v": "2000",
+           "txt": "Cuatro videos de 500 MB."
+          },
+          {
+           "col": "Total MB",
+           "fila": 1,
+           "f": "=D2+D3",
+           "v": "2600",
+           "txt": "Todo junto: unos 2,6 GB."
+          }
+         ]
+        }
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí la mejor decisión de almacenamiento en cada situación.",
+        "items": [
+         {
+          "cons": "Quedan 1000 MB libres y hay que guardar 300 fotos de 4 MB cada una.",
+          "ops": [
+           "No entran todas: hacen falta 1200 MB",
+           "Entran sobradas",
+           "Entran justas"
+          ],
+          "ayuda": "300 por 4."
+         },
+         {
+          "cons": "Un trabajo importante está guardado solamente en el teléfono.",
+          "ops": [
+           "Hacer una copia en otro lugar",
+           "Borrarlo para que no ocupe",
+           "No hacer nada"
+          ],
+          "ayuda": "Un solo soporte es un riesgo."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Capacidad de almacenamiento",
+        "texto": "La capacidad de almacenamiento es la cantidad de datos que un soporte puede guardar como máximo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "El tamaño de los archivos se mide en bytes: mil kilobytes forman aproximadamente un megabyte y mil megabytes un gigabyte. Un video ocupa muchísimo más que una foto porque son muchas imágenes por segundo. Antes de guardar conviene multiplicar la cantidad por el peso de cada uno y compararlo con el espacio libre."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "KB, MB y GB miden el tamaño.",
+         "El video es lo más pesado.",
+         "Comparar con el espacio libre."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Comprimir",
+      "definicion": "Comprimir es achicar un archivo, a veces descartando detalles que casi no se notan.",
+      "ejemplo": "Un MP3."
+     },
+     {
+      "concepto": "Copia de seguridad",
+      "definicion": "La copia de seguridad es un duplicado guardado en otro lugar por si falla el original.",
+      "ejemplo": "En la nube."
+     },
+     {
+      "concepto": "Gigabyte",
+      "definicion": "Un gigabyte es una unidad de tamaño que equivale aproximadamente a mil megabytes.",
+      "ejemplo": "Unas 300 fotos."
+     },
+     {
+      "concepto": "Soporte",
+      "definicion": "Un soporte es el objeto o equipo físico donde quedan guardados los datos.",
+      "ejemplo": "Un pendrive."
+     }
+    ]
+   },
+   "carpeta": [
+    "Un pendrive de 8000 MB tiene ocupados 6500. ¿Entra un video de 2000 MB? Mostrá la cuenta.",
+    "Fotocopiar una fotocopia empeora la imagen, pero copiar un archivo no. ¿A qué se debe?",
+    "Compará dos soportes.\n\nElegí un pendrive y un servicio en la nube. Armá una tabla con dónde quedan los datos, si hace falta internet, qué pasa si se pierde el aparato y quién puede verlos.",
+    "Desafío de diseño: un plan de copias de seguridad\n\n1. Hacé una lista de los archivos que no querrías perder.\n2. Estimá cuánto pesa cada grupo y sumá.\n3. Elegí dos lugares distintos para guardar las copias.\n4. Definí cada cuánto se copian y quién lo hace.\n5. Probá recuperar un archivo y anotá si abrió bien.\n6. Escribí qué parte del plan fallaría sin internet y cómo lo resolverías."
+   ],
+   "soluciones": {
+    "carpeta": [
+     "No entra: quedan 1500 MB libres y el video necesita 2000.",
+     "La fotocopia vuelve a capturar la imagen; la copia digital repite exactamente los mismos números.",
+     "El pendrive guarda en un objeto propio y no necesita internet, pero se puede perder; la nube está en servidores, pide conexión y una buena clave.",
+     "No hay una única solución. Un diseño posible: fotos y trabajos en la computadora y en la nube, el primer domingo de cada mes.\nRevisá: ¿Hay copias en lugares distintos? ¿Entran en el espacio? ¿Probaste que se puedan abrir?"
+    ]
+   },
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "comparar",
+    "diseno"
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "aplicar"
+   ],
+   "carpeta_dificultad": 19
+  },
+  "4": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Un aparato, muchos medios",
+      "ejemplo": {
+       "motor": "antes_despues",
+       "p": {
+        "caso": "Contarle a la familia cómo estuvo un viaje",
+        "filas": [
+         [
+          "Sacar fotos",
+          "cámara y rollo",
+          "teléfono",
+          "La foto se ve en el momento y no hay que revelarla."
+         ],
+         [
+          "Contar lo que pasó",
+          "carta por correo",
+          "audio o mensaje",
+          "El relato llega en segundos en vez de días."
+         ],
+         [
+          "Mostrar el lugar",
+          "mapa de papel",
+          "mapa en pantalla",
+          "Además se puede compartir el recorrido hecho."
+         ]
+        ],
+        "fin": [
+         "Tres tareas, un solo aparato.",
+         "Se ganó rapidez, pero todo depende ahora de la batería y la señal."
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿Qué función del teléfono reemplaza a cada aparato de antes?",
+        "cajas": [
+         "Imagen",
+         "Sonido"
+        ],
+        "items": [
+         [
+          "La cámara de rollo",
+          0
+         ],
+         [
+          "El álbum de fotos",
+          0
+         ],
+         [
+          "El proyector de diapositivas",
+          0
+         ],
+         [
+          "La radio portátil",
+          1
+         ],
+         [
+          "El grabador de casetes",
+          1
+         ],
+         [
+          "El tocadiscos",
+          1
+         ]
+        ],
+        "cuantos": 5
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Convergencia",
+        "texto": "La convergencia es la unión de funciones de distintos medios en un mismo aparato o red."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Antes cada medio necesitaba su propio aparato y su propio soporte: rollo para la foto, casete para el audio, papel para la carta. Como hoy todo se convierte en bits, un mismo equipo puede capturar, guardar, mostrar y enviar cualquiera de esos contenidos sin cambiar de máquina."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Todo se vuelve bits.",
+         "Un equipo hace varias tareas.",
+         "Los medios se combinan."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Seguir una videollamada",
+      "ejemplo": {
+       "motor": "recorrido",
+       "p": {
+        "items": [
+         {
+          "nombre": "Una videollamada con una abuela",
+          "ficha": "📱",
+          "est": [
+           [
+            "Capturar",
+            "🎥",
+            "la cámara y el micrófono toman imagen y voz",
+            "señales"
+           ],
+           [
+            "Convertir",
+            "🔢",
+            "se transforman en números y se comprimen",
+            "bits"
+           ],
+           [
+            "Enviar",
+            "📡",
+            "viajan en paquetes por la red",
+            "transmisión"
+           ],
+           [
+            "Reproducir",
+            "🖥️",
+            "el otro equipo arma imagen y sonido",
+            "pantalla y parlante"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená el camino de una foto desde que se saca hasta que la ve un amigo.",
+        "items": [
+         {
+          "lista": [
+           "La cámara capta la luz",
+           "Se convierte en píxeles numerados",
+           "Se comprime el archivo",
+           "Viaja por la red",
+           "El otro teléfono la muestra"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Multimedia",
+        "texto": "Se llama multimedia al contenido que combina texto, imagen, sonido y video en una misma presentación."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En una videollamada ocurren a la vez casi todas las cosas que estudiamos: se capturan imagen y sonido, se convierten en números, se comprimen para que pesen menos y se envían en paquetes. Si la conexión es lenta, el sistema baja la calidad de la imagen para que la conversación no se corte."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Capturar y convertir.",
+         "Comprimir y enviar.",
+         "Reconstruir del otro lado."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Lo que se gana y lo que se arriesga",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Todo en el teléfono",
+          "cols": [
+           "Ventaja",
+           "Riesgo"
+          ],
+          "filas": [
+           [
+            "Se lleva un solo aparato",
+            "si se pierde, se pierde todo"
+           ],
+           [
+            "Se comparte al instante",
+            "algo privado puede difundirse"
+           ],
+           [
+            "Ocupa poco lugar",
+            "depende de la batería"
+           ],
+           [
+            "Se actualiza solo",
+            "un equipo viejo queda afuera"
+           ]
+          ],
+          "cierre": "Conviene decidir qué se guarda y dónde."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada riesgo de tener todo en un aparato con una medida razonable.",
+        "items": [
+         {
+          "pares": [
+           [
+            "Perder el teléfono",
+            "tener copia de las fotos"
+           ],
+           [
+            "Quedarse sin batería",
+            "anotar los teléfonos urgentes"
+           ],
+           [
+            "Que otra persona lo abra",
+            "bloquear la pantalla"
+           ],
+           [
+            "Distraerse todo el tiempo",
+            "silenciar avisos al estudiar"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Dependencia tecnológica",
+        "texto": "Hay dependencia tecnológica cuando una actividad no puede hacerse si falla un aparato o un servicio."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Reunir todo en un equipo es cómodo, pero concentra los riesgos. Una batería agotada deja al mismo tiempo sin mapa, sin dinero digital y sin forma de avisar. Por eso es razonable pensar de antemano qué información conviene tener también en otro lugar o anotada en papel."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Comodidad y riesgo juntos.",
+         "Proteger el acceso.",
+         "Tener un plan alternativo."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Dispositivo",
+      "definicion": "Un dispositivo es un aparato que recibe, procesa, guarda o muestra información digital.",
+      "ejemplo": "Una tableta."
+     },
+     {
+      "concepto": "Medio",
+      "definicion": "Un medio es la forma en que se comunica un contenido, como la radio o la prensa.",
+      "ejemplo": "La televisión."
+     },
+     {
+      "concepto": "Sincronizar",
+      "definicion": "Sincronizar es mantener iguales los datos guardados en dos o más aparatos.",
+      "ejemplo": "La agenda compartida."
+     },
+     {
+      "concepto": "Capturar",
+      "definicion": "Capturar es tomar información del mundo mediante un sensor, una cámara o un micrófono.",
+      "ejemplo": "Grabar un audio."
+     }
+    ]
+   },
+   "carpeta": [
+    "Nombrá dos aparatos que un teléfono reemplaza en un viaje y un problema que puede traer eso.",
+    "Un diario se lee ahora en la pantalla. ¿Qué cambió y qué sigue siendo igual?",
+    "Analizá un día con tu dispositivo o el de tu familia.\n\nAnotá seis usos, qué aparato de antes reemplaza cada uno y qué pasaría si ese día no funcionara. Marcá los dos usos que más te complicarían.",
+    "Desafío de diseño: una pieza multimedia sobre un lugar de tu barrio\n\n1. Elegí el lugar y qué querés contar de él.\n2. Escribí un texto corto y hacé un dibujo o una foto.\n3. Grabá o escribí el guion de un audio de treinta segundos.\n4. Ordená las partes en una hoja como si fuera una pantalla.\n5. Mostrala a alguien y anotá qué parte le informó más.\n6. Anotá qué perdería la pieza si solo pudiera circular impresa en papel."
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Reemplaza la cámara y el mapa; si se agota la batería se pierden las dos funciones a la vez.",
+     "Cambió el soporte y puede sumar video; sigue siendo un medio que informa noticias.",
+     "Reloj despertador, mapa, radio, cámara, agenda y calculadora; lo que más complica es quedarse sin avisos ni mapa.",
+     "No hay una única solución. Un diseño posible: una ficha de la plaza con dibujo, tres datos y el relato de una vecina.\nRevisá: ¿Combina al menos tres formas de contar? ¿Se entiende el orden? ¿Pediste permiso antes de grabar a alguien?"
+    ]
+   },
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "analizar",
+    "diseno"
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "aplicar"
+   ],
+   "carpeta_dificultad": 20
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "multiple_choice",
+    "p": "[[pixeles:0110/1001/1001/0110]] Mirá la imagen de píxeles. Si se amplía mucho, ¿qué se va a notar?",
+    "o": [
+     "Los cuadraditos que la forman",
+     "Colores nuevos",
+     "Más detalles que antes"
+    ],
+    "r": {
+     "correcta": "Los cuadraditos que la forman"
+    },
+    "e": "No hay más información que esa grilla.",
+    "n": "analizar"
+   },
+   {
+    "t": "numeric",
+    "p": "[[esquema]] Un dibujo de píxeles mide 20 de ancho por 15 de alto. ¿Cuántos píxeles tiene en total?",
+    "o": {},
+    "r": {
+     "acepta": [
+      "300"
+     ]
+    },
+    "e": "20 por 15 es 300.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] En la radio de la escuela graban un programa. Uní cada cosa que hacen con lo que ocurre con la voz.",
+    "o": {
+     "izquierda": [
+      "Hablar frente al micrófono",
+      "Medirla muchas veces por segundo",
+      "Medirla muy pocas veces",
+      "Guardar la lista"
+     ],
+     "derecha": [
+      "se forma un archivo de audio",
+      "la copia suena distinta",
+      "la voz se vuelve señal eléctrica",
+      "queda una lista de números"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Hablar frente al micrófono": "la voz se vuelve señal eléctrica",
+      "Medirla muchas veces por segundo": "queda una lista de números",
+      "Medirla muy pocas veces": "la copia suena distinta",
+      "Guardar la lista": "se forma un archivo de audio"
+     }
+    },
+    "e": "De una onda continua a un archivo.",
+    "n": "analizar"
+   },
+   {
+    "t": "keywords",
+    "p": "Una imagen chiquita bajada de internet se imprime para un cartel y sale borrosa. Explicá por qué y qué harías.",
+    "o": {
+     "ayuda": "Escribí dos o tres oraciones."
+    },
+    "r": "Debe explicar que la imagen tiene pocos píxeles y al agrandarla no aparece detalle nuevo, y que hay que usar una con más resolución.",
+    "e": "Falta resolución: conviene una imagen con más píxeles.",
+    "n": "analizar"
+   }
+  ],
+  "2": [
+   {
+    "t": "multiple_choice",
+    "p": "[[binario:6]] Mirá los ocho bits encendidos y apagados. ¿Qué número representan?",
+    "o": [
+     "6",
+     "3",
+     "12"
+    ],
+    "r": {
+     "correcta": "6"
+    },
+    "e": "4 más 2 es 6.",
+    "n": "aplicar"
+   },
+   {
+    "t": "short_answer",
+    "p": "[[armar_bits:21]] Prendé los bits necesarios para formar el número 21 en binario.",
+    "r": {
+     "acepta": [
+      "21"
+     ]
+    },
+    "e": "16 más 4 más 1 es 21.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Tocá la frase equivocada sobre el sistema binario.",
+    "o": {
+     "segmentos": [
+      "Solo usa las cifras 0 y 1.",
+      "Cada lugar vale el doble que el de su derecha.",
+      "Con tres bits hay ocho combinaciones.",
+      "El número 102 está escrito en binario."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      3
+     ]
+    },
+    "e": "El 2 no existe en binario.",
+    "n": "error"
+   },
+   {
+    "t": "multi_select",
+    "p": "[[chequeo]] ¿Cuáles de estos números binarios valen más que cuatro?",
+    "o": [
+     "110",
+     "1000",
+     "011",
+     "101"
+    ],
+    "r": {
+     "correctas": [
+      "101",
+      "110",
+      "1000"
+     ]
+    },
+    "e": "Valen 5, 6 y 8; el otro vale 3.",
+    "n": "analizar"
+   }
+  ],
+  "3": [
+   {
+    "t": "numeric",
+    "p": "[[esquema]] Quedan 800 MB libres. Se guardan 100 fotos de 3 MB. ¿Cuántos MB quedan?",
+    "o": {},
+    "r": {
+     "acepta": [
+      "500"
+     ]
+    },
+    "e": "800 menos 300 es 500.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[grafico_barras:texto=1,foto=4,canción=5,video=90,valores]] El gráfico muestra MB de cuatro archivos. ¿Cuál conviene mover primero para liberar espacio?",
+    "o": [
+     "video",
+     "texto",
+     "canción"
+    ],
+    "r": {
+     "correcta": "video"
+    },
+    "e": "Es, por lejos, el más pesado.",
+    "n": "analizar"
+   },
+   {
+    "t": "classify",
+    "p": "[[balanza]] Para entregar un video por mensaje, el grupo duda entre comprimirlo o no. Pesá cada argumento.",
+    "o": {
+     "elementos": [
+      "La imagen puede perder nitidez",
+      "Ocupa menos lugar en el teléfono",
+      "El archivo se envía más rápido",
+      "Los textos chicos pueden no leerse"
+     ],
+     "categorias": [
+      "A favor",
+      "En contra"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "El archivo se envía más rápido": "A favor",
+      "Ocupa menos lugar en el teléfono": "A favor",
+      "La imagen puede perder nitidez": "En contra",
+      "Los textos chicos pueden no leerse": "En contra"
+     }
+    },
+    "e": "Comprimir es un intercambio.",
+    "n": "analizar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] Uní cada situación con lo que pasó con los datos.",
+    "o": {
+     "izquierda": [
+      "La foto llegó más borrosa",
+      "El audio se entrecorta",
+      "El archivo no abre",
+      "No entra en el pendrive"
+     ],
+     "derecha": [
+      "la copia quedó incompleta",
+      "pesa más que la capacidad",
+      "la aplicación la comprimió",
+      "se perdieron paquetes"
+     ]
+    },
+    "r": {
+     "pares": {
+      "La foto llegó más borrosa": "la aplicación la comprimió",
+      "El audio se entrecorta": "se perdieron paquetes",
+      "El archivo no abre": "la copia quedó incompleta",
+      "No entra en el pendrive": "pesa más que la capacidad"
+     }
+    },
+    "e": "Cada síntoma tiene su causa.",
+    "n": "analizar"
+   }
+  ],
+  "4": [
+   {
+    "t": "matching",
+    "p": "[[memorama]] Uní cada tarea de un periodista actual con la función del teléfono que usa.",
+    "o": {
+     "izquierda": [
+      "Entrevistar a una vecina",
+      "Registrar la inundación",
+      "Escribir la nota",
+      "Llegar al lugar"
+     ],
+     "derecha": [
+      "cámara",
+      "mapa",
+      "grabador de voz",
+      "editor de texto"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Entrevistar a una vecina": "grabador de voz",
+      "Registrar la inundación": "cámara",
+      "Escribir la nota": "editor de texto",
+      "Llegar al lugar": "mapa"
+     }
+    },
+    "e": "Un aparato reúne varias herramientas.",
+    "n": "aplicar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Ordená cómo se publica un video de la feria en el canal de la escuela.",
+    "o": [
+     "Comprimir el archivo final",
+     "Filmar los puestos",
+     "Verlo desde otro aparato",
+     "Recortar y unir las tomas",
+     "Subirlo al canal"
+    ],
+    "r": {
+     "orden": [
+      "Filmar los puestos",
+      "Recortar y unir las tomas",
+      "Comprimir el archivo final",
+      "Subirlo al canal",
+      "Verlo desde otro aparato"
+     ]
+    },
+    "e": "Cada paso usa lo que dejó el anterior.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿Es una ventaja o un riesgo de reunir todo en una tableta escolar?",
+    "o": {
+     "elementos": [
+      "Si se rompe no hay apuntes",
+      "Los avisos interrumpen la lectura",
+      "Los apuntes y los libros van juntos",
+      "Se pueden buscar palabras al instante"
+     ],
+     "categorias": [
+      "Ventaja",
+      "Riesgo"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Los apuntes y los libros van juntos": "Ventaja",
+      "Se pueden buscar palabras al instante": "Ventaja",
+      "Si se rompe no hay apuntes": "Riesgo",
+      "Los avisos interrumpen la lectura": "Riesgo"
+     }
+    },
+    "e": "La convergencia tiene las dos caras.",
+    "n": "analizar"
+   },
+   {
+    "t": "keywords",
+    "p": "Alguien dice que la radio desapareció porque ahora se escucha en el teléfono. ¿Estás de acuerdo? Justificá.",
+    "o": {
+     "ayuda": "Escribí dos o tres oraciones."
+    },
+    "r": "Debe distinguir el medio del aparato: la radio como medio sigue existiendo, cambió el dispositivo y la forma de recibirla.",
+    "e": "Cambió el aparato, no el medio.",
+    "n": "analizar"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[morse:SOL]] Mirá la palabra escrita en puntos y rayas. ¿Qué dice?",
+    "o": [
+     "SAL",
+     "SOL",
+     "SUR"
+    ],
+    "r": {
+     "correcta": "SOL"
+    },
+    "e": "Se lee letra por letra con la tabla.",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "[[etapas]] Con un bit hay dos combinaciones y cada bit más las duplica. ¿Cuántas hay con cinco bits?",
+    "o": {},
+    "r": {
+     "acepta": [
+      "32"
+     ]
+    },
+    "e": "2, 4, 8, 16 y 32.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "Para el álbum digital del curso, ubicá cada archivo según lo que guarda.",
+    "o": {
+     "elementos": [
+      "paseo.jpg",
+      "saludo.mp3",
+      "mapa.png",
+      "coro.wav"
+     ],
+     "categorias": [
+      "Imagen",
+      "Sonido"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "paseo.jpg": "Imagen",
+      "mapa.png": "Imagen",
+      "saludo.mp3": "Sonido",
+      "coro.wav": "Sonido"
+     }
+    },
+    "e": "La extensión indica el formato.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "[[chequeo]] Antes de borrar las fotos del teléfono para liberar espacio, ¿qué conviene hacer?",
+    "o": [
+     "Revisar cuáles se quieren conservar",
+     "Copiarlas a otro soporte",
+     "Borrar primero y mirar después",
+     "Comprobar que la copia abre"
+    ],
+    "r": {
+     "correctas": [
+      "Copiarlas a otro soporte",
+      "Comprobar que la copia abre",
+      "Revisar cuáles se quieren conservar"
+     ]
+    },
+    "e": "Primero se asegura y después se borra.",
+    "n": "analizar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "Una foto de un paisaje se ve cuadriculada al proyectarla en la pared. ¿Qué le falta?",
+    "o": [
+     "Más batería",
+     "Más píxeles",
+     "Más volumen"
+    ],
+    "r": {
+     "correcta": "Más píxeles"
+    },
+    "e": "Falta resolución.",
+    "n": "analizar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "matching",
+    "p": "Uní cada contenido con la forma en que se convierte en números.",
+    "o": {
+     "izquierda": [
+      "Una carta",
+      "Un dibujo",
+      "Un canto"
+     ],
+     "derecha": [
+      "un color por cuadradito",
+      "medidas repetidas en el tiempo",
+      "un número por carácter"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Una carta": "un número por carácter",
+      "Un dibujo": "un color por cuadradito",
+      "Un canto": "medidas repetidas en el tiempo"
+     }
+    },
+    "e": "Todo termina en números.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "true_false",
+    "p": "Medir un sonido muy pocas veces por segundo lo representa mejor que medirlo muchas veces.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "Con pocas muestras se pierde detalle.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "numeric",
+    "p": "¿Qué número decimal representa el número binario 1010? Escribilo con cifras comunes.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "10"
+     ]
+    },
+    "e": "8 más 2 es 10.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "short_answer",
+    "p": "Escribí en binario el número siete, usando solamente ceros y unos.",
+    "r": {
+     "acepta": [
+      "111",
+      "0111",
+      "00000111"
+     ]
+    },
+    "e": "4 más 2 más 1 es 7.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "Con cuatro bits, ¿cuántas combinaciones distintas de ceros y unos se pueden formar?",
+    "o": [
+     "4",
+     "16",
+     "8"
+    ],
+    "r": {
+     "correcta": "16"
+    },
+    "e": "Cada bit duplica.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "Se copia cinco veces seguidas el mismo archivo de texto sin errores. ¿Cómo es la quinta copia?",
+    "o": [
+     "La mitad de grande",
+     "Igual al original",
+     "Un poco más borrosa"
+    ],
+    "r": {
+     "correcta": "Igual al original"
+    },
+    "e": "Se copian los números.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "numeric",
+    "p": "Hay que guardar 50 canciones de 4 MB cada una. ¿Cuántos MB hacen falta?",
+    "o": {},
+    "r": {
+     "acepta": [
+      "200"
+     ]
+    },
+    "e": "50 por 4 es 200.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "keywords",
+    "p": "Explicá qué hace un sistema cuando una parte del archivo llega alterada por el ruido.",
+    "o": {
+     "ayuda": "Pensá en cómo se entera y qué pide."
+    },
+    "r": {
+     "grupos": [
+      [
+       "control",
+       "revis*",
+       "compar*",
+       "detect*",
+       "verific*",
+       "cuenta"
+      ],
+      [
+       "pide",
+       "reenv*",
+       "vuelve*",
+       "otra vez",
+       "de nuevo",
+       "repet*"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "Detecta el error y pide la parte otra vez.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "¿Cuál de estos casos muestra convergencia de medios en un solo aparato?",
+    "o": [
+     "Escuchar la radio en una radio a pilas",
+     "Escribir una carta con lapicera",
+     "Ver una película y leer el diario en la misma tableta"
+    ],
+    "r": {
+     "correcta": "Ver una película y leer el diario en la misma tableta"
+    },
+    "e": "Reúne varios medios.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "ordering",
+    "p": "Ordená el recorrido de la voz en una llamada entre dos teléfonos.",
+    "o": [
+     "Reconstruir el sonido en el parlante",
+     "Hablar al micrófono",
+     "Convertir la voz en números",
+     "Enviar los datos por la red"
+    ],
+    "r": {
+     "orden": [
+      "Hablar al micrófono",
+      "Convertir la voz en números",
+      "Enviar los datos por la red",
+      "Reconstruir el sonido en el parlante"
+     ]
+    },
+    "e": "De la voz a los bits y de vuelta.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "true_false",
+    "p": "Guardar todo en un único aparato hace que una sola falla afecte muchas actividades.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Verdadero"
+    },
+    "e": "Los riesgos se concentran.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "keywords",
+    "p": "Una familia guarda sus fotos solamente en un teléfono. Proponé qué deberían hacer y por qué.",
+    "o": {
+     "ayuda": "Pensá en pérdidas y copias."
+    },
+    "r": {
+     "grupos": [
+      [
+       "copia*",
+       "respald*",
+       "otro",
+       "nube",
+       "pendrive",
+       "disco",
+       "computadora"
+      ],
+      [
+       "perd*",
+       "rompe*",
+       "roba*",
+       "falla*",
+       "borr*",
+       "recuper*",
+       "segur*"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "Una copia en otro lugar protege los recuerdos.",
+    "n": "aplicar"
+   }
+  ]
+ ],
+ "actualizar_preguntas": true
+}

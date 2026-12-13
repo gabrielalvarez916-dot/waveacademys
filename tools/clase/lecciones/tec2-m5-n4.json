@@ -1,0 +1,301 @@
+{
+ "slug": "tec2-m5-n4",
+ "step_id": "b2d52ebf-98b6-438d-b32f-697dd0f11369",
+ "materia": "Tecnología II",
+ "titulo": "Convergencia de medios en un mismo dispositivo",
+ "sub": "Tecnología II · Misión 5 · Nivel 4",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "La tía pregunta dónde quedó la radio.",
+    "Su sobrino contesta que está en el teléfono.",
+    "Ella pregunta entonces por la cámara.",
+    "También está ahí, junto con el diario.",
+    "Cómo entraron tantas cosas en un aparato tan chico."
+   ],
+   "contacto": {
+    "nombre": "Tía Rosa",
+    "emoji": "👵"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "¿Dónde quedó la radio?"
+    },
+    {
+     "yo": true,
+     "txt": "Está en mi teléfono"
+    },
+    {
+     "yo": false,
+     "txt": "¿Y la cámara?"
+    },
+    {
+     "yo": true,
+     "txt": "También, y el diario"
+    }
+   ],
+   "titulo": "UN SOLO APARATO",
+   "sub": "muchos medios juntos"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Convergencia es juntar en un solo lugar lo que antes estaba separado.",
+    "Se puede porque todo se convierte en bits."
+   ],
+   "palabra": "Convergencia",
+   "texto": "La unión de funciones de distintos medios en un mismo aparato o red",
+   "emoji": "🧲"
+  },
+  {
+   "t": "venn",
+   "voz": [
+    "Comparemos. Antes la mesa tenía radio,",
+    "cámara y mapa.",
+    "Hoy un aparato del bolsillo hace ese trabajo.",
+    "En los dos casos se puede oír, ver y ubicarse."
+   ],
+   "a": "Antes",
+   "b": "Hoy",
+   "itemsA": [
+    "varios aparatos",
+    "más bultos"
+   ],
+   "itemsB": [
+    "un solo aparato",
+    "una batería"
+   ],
+   "ambos": [
+    "oír, ver y ubicarse"
+   ]
+  },
+  {
+   "t": "orden",
+   "voz": [
+    "Un mensaje de voz combina todo lo que vimos. Primero se graba.",
+    "Después se comprime para pesar menos.",
+    "Viaja por la red en paquetes. Y al llegar vuelve a ser sonido."
+   ],
+   "titulo": "UN AUDIO QUE CRUZA LA CIUDAD",
+   "items": [
+    {
+     "txt": "Se graba la voz",
+     "emoji": "🎙️"
+    },
+    {
+     "txt": "Se comprime",
+     "emoji": "🗜️"
+    },
+    {
+     "txt": "Viaja en paquetes",
+     "emoji": "📦"
+    },
+    {
+     "txt": "Se escucha",
+     "emoji": "🔊"
+    }
+   ],
+   "relato": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "t": "clasificar",
+   "voz": [
+    "El teléfono tiene partes que toman información y partes que la entregan.",
+    "La cámara y el micrófono capturan.",
+    "La pantalla y el parlante muestran."
+   ],
+   "cajas": [
+    {
+     "cab": "CAPTURA",
+     "emoji": "📥"
+    },
+    {
+     "cab": "MUESTRA",
+     "emoji": "📤"
+    }
+   ],
+   "fichas": [
+    {
+     "txt": "Cámara",
+     "caja": 0
+    },
+    {
+     "txt": "Pantalla",
+     "caja": 1
+    },
+    {
+     "txt": "Micrófono",
+     "caja": 0
+    },
+    {
+     "txt": "Parlante",
+     "caja": 1
+    }
+   ]
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "Una misma noticia puede juntar varios lenguajes.",
+    "El texto explica.",
+    "La foto muestra el lugar.",
+    "El audio trae una voz.",
+    "Y el video deja ver lo que pasó. Eso es multimedia."
+   ],
+   "titulo": "UN DIARIO EN LA PANTALLA",
+   "celdas": [
+    {
+     "cab": "TEXTO",
+     "txt": "la noticia"
+    },
+    {
+     "cab": "FOTO",
+     "txt": "el lugar"
+    },
+    {
+     "cab": "AUDIO",
+     "txt": "una entrevista"
+    },
+    {
+     "cab": "VIDEO",
+     "txt": "lo que pasó"
+    }
+   ]
+  },
+  {
+   "t": "balanza",
+   "voz": [
+    "Juntar todo tiene su precio. Un solo aparato es cómodo y liviano.",
+    "Varios separados pesan más, pero no fallan todos a la vez.",
+    "La comodidad suele ganar, si hay un plan de reserva."
+   ],
+   "izq": {
+    "cab": "JUNTOS",
+    "items": [
+     "cómodo",
+     "liviano"
+    ]
+   },
+   "der": {
+    "cab": "SEPARADOS",
+    "items": [
+     "reserva",
+     "bultos"
+    ]
+   },
+   "gana": "izq"
+  },
+  {
+   "t": "contrarreloj",
+   "voz": [
+    "Juguemos rápido con las partes.",
+    "La foto la toma la cámara.",
+    "La voz entra por el micrófono.",
+    "El sonido sale por el parlante."
+   ],
+   "titulo": "¿QUÉ PARTE DEL TELÉFONO?",
+   "segundos": 5,
+   "items": [
+    {
+     "p": "Saca la foto",
+     "r": "la cámara"
+    },
+    {
+     "p": "Toma la voz",
+     "r": "el micrófono"
+    },
+    {
+     "p": "Hace sonar",
+     "r": "el parlante"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "El viaje dura todo el día.",
+    "Si el aparato falla, se pierden tres cosas juntas.",
+    "Conviene llevar la dirección y los teléfonos anotados."
+   ],
+   "pregunta": "En un viaje largo el teléfono es mapa, boleto y única agenda. ¿Qué conviene preparar antes?",
+   "opciones": [
+    "Anotar lo importante en papel",
+    "Subir el brillo",
+    "Borrar la agenda"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos ideas para revisar.",
+    "El medio sigue vivo aunque cambie el aparato.",
+    "Y sumar funciones no da seguridad: reúne los riesgos en un solo lugar."
+   ],
+   "items": [
+    {
+     "mal": "La radio ya no existe",
+     "bien": "Cambió el aparato con que se escucha"
+    },
+    {
+     "mal": "Más funciones, más seguro",
+     "bien": "Todo junto también concentra el riesgo"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Pensalo en serio. Qué necesitarías tener a mano.",
+    "Un plan de reserva puede ser un papel,",
+    "un reloj o avisar antes de salir."
+   ],
+   "texto": "Elegí una actividad de tu día que dependa del teléfono y pensá cómo la harías si hoy no encendiera.",
+   "segundos": 25,
+   "respuesta": "Un plan de reserva: papel, reloj o avisar antes",
+   "emoji": "🧭",
+   "titulo": "TU TURNO",
+   "sub": "plan sin teléfono"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "La radio de la tía no desapareció.",
+    "Los bits son el idioma común.",
+    "Un aparato reúne muchos medios.",
+    "La multimedia combina lenguajes.",
+    "Y conviene un plan de reserva.",
+    "Comodidad y cuidado van juntos."
+   ],
+   "items": [
+    [
+     "BITS",
+     "idioma común"
+    ],
+    [
+     "CONVERGE",
+     "un aparato"
+    ],
+    [
+     "MULTIMEDIA",
+     "varios lenguajes"
+    ],
+    [
+     "RESERVA",
+     "plan sin batería"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

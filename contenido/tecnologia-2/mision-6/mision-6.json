@@ -1,0 +1,1635 @@
+{
+ "subject_id": "0a3624aa-6be7-4523-b4ba-75abb6e613a4",
+ "tema": 6,
+ "practica": "Actividades generales",
+ "examen_titulo": "Nivel jefe: transmisión y seguridad",
+ "niveles": {
+  "1": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Por dónde viajan los datos",
+      "ejemplo": {
+       "motor": "redes_datos",
+       "p": {
+        "modo": "medios"
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada medio de transmisión con lo que viaja por él.",
+        "items": [
+         {
+          "pares": [
+           [
+            "Cable de cobre",
+            "señales eléctricas"
+           ],
+           [
+            "Fibra óptica",
+            "pulsos de luz"
+           ],
+           [
+            "Wifi",
+            "ondas de radio"
+           ],
+           [
+            "Cable coaxil",
+            "señal eléctrica protegida por una malla"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Medio de transmisión",
+        "texto": "El medio de transmisión es el camino físico por el que viaja la señal desde un punto a otro."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Los datos siempre viajan por algún camino. En un cable de cobre van como señales eléctricas; el coaxil agrega una malla que protege de interferencias. La fibra óptica guía luz por un hilo de vidrio y llega muy lejos. La radio no necesita cable y permite moverse, pero las paredes la debilitan."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Cobre y coaxil: electricidad.",
+         "Fibra: luz.",
+         "Radio: ondas sin cable."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "La señal se debilita",
+      "ejemplo": {
+       "motor": "repetidora",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "repetidora_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Repetidor",
+        "texto": "Un repetidor es un equipo que recibe una señal debilitada y la vuelve a enviar con fuerza."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Ninguna señal viaja para siempre: con la distancia pierde fuerza, y los obstáculos la debilitan todavía más. Si llega demasiado débil, el receptor no puede distinguir los ceros de los unos. Por eso se colocan antenas o repetidores antes de ese punto, como cuando el wifi no alcanza el fondo de la casa."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Con la distancia se pierde fuerza.",
+         "Los obstáculos debilitan.",
+         "El repetidor va donde todavía se entiende."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Elegir el medio",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Qué conviene en cada lugar",
+          "cols": [
+           "Necesidad",
+           "Medio"
+          ],
+          "filas": [
+           [
+            "Unir dos ciudades con muchos datos",
+            "fibra óptica"
+           ],
+           [
+            "Moverse por la casa con el celular",
+            "wifi"
+           ],
+           [
+            "Campo aislado sin cableado",
+            "enlace de radio o satélite"
+           ],
+           [
+            "Computadora fija junto al módem",
+            "cable de red"
+           ]
+          ],
+          "cierre": "Se mira distancia, cantidad de datos, movilidad y costo."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí el medio que resuelve mejor cada situación.",
+        "items": [
+         {
+          "cons": "Una biblioteca quiere que las personas se conecten desde cualquier mesa.",
+          "ops": [
+           "Wifi",
+           "Un cable por persona",
+           "Una antena de televisión"
+          ],
+          "ayuda": "Hace falta moverse."
+         },
+         {
+          "cons": "Dos hospitales lejanos necesitan intercambiar estudios muy pesados.",
+          "ops": [
+           "Fibra óptica",
+           "Señales de humo",
+           "Un parlante"
+          ],
+          "ayuda": "Mucha capacidad y distancia."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Cobertura",
+        "texto": "La cobertura es la zona donde una señal llega con fuerza suficiente como para poder usarse."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "No existe un medio que sea el mejor para todo. El cable es estable pero ata el equipo a un lugar; la radio da libertad y se ve afectada por paredes y otras señales; la fibra transporta muchísimo, aunque instalarla cuesta. La decisión sale de comparar lo que se necesita con lo que se puede pagar."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Distancia y cantidad de datos.",
+         "Movilidad.",
+         "Costo de instalación."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Interferencia",
+      "definicion": "La interferencia es otra señal o fuente que se mezcla y perturba la transmisión.",
+      "ejemplo": "Un microondas cerca."
+     },
+     {
+      "concepto": "Antena",
+      "definicion": "Una antena es el elemento que emite o recibe ondas de radio por el aire.",
+      "ejemplo": "La del módem."
+     },
+     {
+      "concepto": "Módem",
+      "definicion": "El módem es el equipo que conecta la red de la casa con la del proveedor.",
+      "ejemplo": "La caja de internet."
+     },
+     {
+      "concepto": "Inalámbrico",
+      "definicion": "Un enlace inalámbrico transmite datos sin cables, usando ondas que viajan por el aire.",
+      "ejemplo": "El bluetooth."
+     }
+    ]
+   },
+   "carpeta": [
+    "En una escuela rural no llegan cables. ¿Qué medio propondrías y qué dificultad puede tener?",
+    "¿Por qué una repetidora no se coloca justo en el punto donde la señal ya no llega?",
+    "Dibujá la red de tu casa o de tu aula.\n\nUbicá el módem o router y los aparatos. Uní con línea continua los que usan cable y con línea de puntos los inalámbricos. Marcá las paredes que atraviesa la señal.",
+    "Desafío de diseño: una mejora de la señal en un plano\n\n1. Dibujá el plano de un lugar con sus paredes.\n2. Marcá dónde está el equipo que emite.\n3. Probá la señal en cuatro puntos y puntuala del 1 al 5.\n4. Proponé dónde mover el equipo o poner un repetidor.\n5. Dibujá el plano nuevo y explicá por qué elegiste ese lugar.\n6. Escribí qué cambiaría en tu propuesta si el lugar tuviera un piso más."
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Un enlace de radio o satelital; puede verse afectado por la distancia, el clima o los obstáculos.",
+     "Porque ahí no recibe nada entendible; debe ir antes, donde todavía puede leer el mensaje.",
+     "Módem en el comedor, computadora por cable, dos celulares y una tele por wifi; la pieza del fondo tiene dos paredes en el medio.",
+     "No hay una única solución. Un diseño posible: mover el router a un estante alto en el centro del pasillo.\nRevisá: ¿Probaste varios puntos? ¿La propuesta evita paredes? ¿No movés cables eléctricos sin un adulto?"
+    ]
+   },
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "diagrama",
+    "diseno"
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "aplicar"
+   ],
+   "carpeta_dificultad": 21
+  },
+  "2": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Redes cercanas y lejanas",
+      "ejemplo": {
+       "motor": "redes_datos",
+       "p": {
+        "modo": "alcance"
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿Es una red local o una red de gran alcance?",
+        "cajas": [
+         "Red local",
+         "Gran alcance"
+        ],
+        "items": [
+         [
+          "Las computadoras de un aula",
+          0
+         ],
+         [
+          "La impresora y la notebook de casa",
+          0
+         ],
+         [
+          "Los equipos de una biblioteca",
+          0
+         ],
+         [
+          "Internet",
+          1
+         ],
+         [
+          "La red que une sucursales de dos países",
+          1
+         ],
+         [
+          "Los cables submarinos entre continentes",
+          1
+         ]
+        ],
+        "cuantos": 5
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Alcance",
+        "texto": "El alcance es la distancia hasta la que una red o una señal puede comunicar equipos."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Cuando los equipos están en una misma casa o escuela forman una red local, rápida y administrada por quien la armó. Para unir lugares muy distantes se usan redes grandes, con cables submarinos, fibra y satélites. Internet es la unión de una enorme cantidad de redes, cada una con sus responsables."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Local: casa o escuela.",
+         "Gran alcance: ciudades y países.",
+         "Internet une muchas redes."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Calcular cuánto tarda",
+      "ejemplo": {
+       "motor": "planilla_calculo",
+       "p": {
+        "caso": {
+         "cols": [
+          "Archivo",
+          "Tamaño MB",
+          "MB por segundo"
+         ],
+         "filas": [
+          [
+           "apunte",
+           "20",
+           "10"
+          ],
+          [
+           "video",
+           "600",
+           "10"
+          ]
+         ],
+         "formulas": [
+          {
+           "col": "Segundos",
+           "fila": 0,
+           "f": "=B2/C2",
+           "v": "2",
+           "txt": "Se divide el tamaño por lo que pasa cada segundo."
+          },
+          {
+           "col": "Segundos",
+           "fila": 1,
+           "f": "=B3/C3",
+           "v": "60",
+           "txt": "El video tarda un minuto."
+          }
+         ],
+         "cambio": {
+          "fila": 1,
+          "col": 2,
+          "nuevo": "30",
+          "v": [
+           "2",
+           "20"
+          ],
+          "txt": "Con una conexión de <b>30</b> MB por segundo, el mismo video tarda <b>20 segundos</b>."
+         }
+        }
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí el tiempo que tarda cada descarga.",
+        "items": [
+         {
+          "cons": "Un archivo de 90 MB baja a 3 MB cada segundo sin interrupciones.",
+          "ops": [
+           "30 segundos",
+           "270 segundos",
+           "3 segundos"
+          ],
+          "ayuda": "90 dividido 3."
+         },
+         {
+          "cons": "Un juego de 1200 MB baja a 20 MB cada segundo.",
+          "ops": [
+           "60 segundos",
+           "24000 segundos",
+           "12 segundos"
+          ],
+          "ayuda": "1200 dividido 20."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Velocidad de transmisión",
+        "texto": "La velocidad de transmisión es la cantidad de datos que pasan por una conexión en cada segundo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Para estimar una descarga se divide el tamaño del archivo por la velocidad. Hay que mirar las unidades: los proveedores anuncian megabits y los archivos se miden en megabytes, que son ocho veces más grandes. Una conexión de 80 megabits mueve, como mucho, 10 megabytes por segundo."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Tiempo: tamaño dividido velocidad.",
+         "MB no es lo mismo que Mb.",
+         "8 bits forman 1 byte."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Capacidad compartida",
+      "ejemplo": {
+       "motor": "antes_despues",
+       "p": {
+        "caso": "La misma conexión, antes y después de que lleguen tres primos",
+        "filas": [
+         [
+          "Videollamada",
+          "se ve nítida",
+          "se congela a ratos",
+          "La llamada ahora comparte la conexión con otros."
+         ],
+         [
+          "Bajar un apunte",
+          "tarda 5 segundos",
+          "tarda 20 segundos",
+          "Cada aparato recibe una parte más chica."
+         ],
+         [
+          "Jugar en línea",
+          "responde al instante",
+          "responde con retraso",
+          "La demora aparece cuando todos piden datos a la vez."
+         ]
+        ],
+        "fin": [
+         "La conexión es la misma; cambió cuántos la usan.",
+         "Para mejorar se puede turnar lo pesado o priorizar la llamada."
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada característica de una conexión con lo que se nota al usarla.",
+        "items": [
+         {
+          "pares": [
+           [
+            "Poco alcance",
+            "sin señal en el patio"
+           ],
+           [
+            "Poca velocidad",
+            "las descargas tardan mucho"
+           ],
+           [
+            "Poca capacidad",
+            "se traba cuando todos se conectan"
+           ],
+           [
+            "Mucha demora",
+            "en una llamada se pisan al hablar"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Capacidad",
+        "texto": "La capacidad de un canal es la cantidad máxima de datos que puede transportar a la vez."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Una conexión puede imaginarse como una calle: la velocidad es lo que avanza cada auto y la capacidad, cuántos carriles hay. Cuando muchos aparatos usan la misma red, se reparten esos carriles y cada uno recibe menos. Por eso una videollamada se traba si al mismo tiempo se descargan juegos."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "La red se comparte.",
+         "Más usuarios, menos para cada uno.",
+         "Priorizar ayuda."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Megabit",
+      "definicion": "El megabit es una unidad de datos que se usa para anunciar velocidades de conexión.",
+      "ejemplo": "100 Mb por segundo."
+     },
+     {
+      "concepto": "Megabyte",
+      "definicion": "El megabyte se usa para medir archivos y equivale a ocho megabits.",
+      "ejemplo": "Una foto de 3 MB."
+     },
+     {
+      "concepto": "Latencia",
+      "definicion": "La latencia es la demora que tarda un dato en llegar de un punto a otro.",
+      "ejemplo": "El eco en una llamada."
+     },
+     {
+      "concepto": "Router",
+      "definicion": "El router es el equipo que decide por dónde seguir enviando cada paquete de datos.",
+      "ejemplo": "El de casa."
+     }
+    ]
+   },
+   "carpeta": [
+    "Un archivo de 500 MB baja a 25 MB por segundo. ¿Cuánto tarda y qué pasaría con la mitad de velocidad?",
+    "Un proveedor ofrece 200 megabits por segundo. ¿Cuántos megabytes por segundo son como máximo?",
+    "Calculá y decidí.\n\nHay que enviar 1800 MB de fotos. La conexión A mueve 3 MB por segundo y la B mueve 12. Calculá cuántos minutos tarda cada una y elegí una si la B cuesta el doble.",
+    "Desafío de diseño: una guía para compartir la conexión sin peleas\n\n1. Listá quiénes usan la conexión en tu casa o grupo.\n2. Anotá qué hace cada uno y si consume poco o mucho.\n3. Detectá las horas en que coinciden.\n4. Escribí tres acuerdos para repartir la capacidad.\n5. Ponelos a prueba un día y anotá qué cambiarías.\n6. Compartí la guía con quienes usan la conexión y sumá la opinión de cada uno."
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Tarda 20 segundos; con la mitad de velocidad tardaría el doble, 40 segundos.",
+     "Son 25 megabytes por segundo, porque se divide por ocho.",
+     "A tarda 600 segundos, o sea 10 minutos; B tarda 150 segundos, 2 minutos y medio. La elección depende del apuro.",
+     "No hay una única solución. Un diseño posible: descargas grandes de noche y prioridad para las clases en línea.\nRevisá: ¿Los acuerdos se pueden cumplir? ¿Tienen en cuenta a todos? ¿Se basan en lo que observaste?"
+    ]
+   },
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "calcular",
+    "diseno"
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "aplicar"
+   ],
+   "carpeta_dificultad": 22
+  },
+  "3": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Sin reglas no hay mensaje",
+      "ejemplo": {
+       "motor": "redes_datos",
+       "p": {
+        "modo": "protocolos"
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí qué regla falta en cada comunicación.",
+        "items": [
+         {
+          "cons": "En una radio, dos personas hablan a la vez y ninguna escucha a la otra.",
+          "ops": [
+           "Cómo tomar turnos para hablar",
+           "Un equipo más caro",
+           "Hablar más fuerte"
+          ],
+          "ayuda": "Falta acordar turnos."
+         },
+         {
+          "cons": "Un equipo manda datos en un formato que el otro no sabe leer.",
+          "ops": [
+           "Acordar un formato común",
+           "Repetir muchas veces",
+           "Apagar y prender"
+          ],
+          "ayuda": "Deben compartir el código."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Protocolo",
+        "texto": "Un protocolo es un conjunto de reglas acordadas que permite que dos equipos se entiendan al comunicarse."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Para conversar hacen falta acuerdos: en qué idioma, quién empieza, cómo avisar que se terminó y qué hacer si algo no se oyó. Los equipos necesitan lo mismo, escrito con precisión. Gracias a que fabricantes distintos respetan los mismos protocolos, un teléfono puede comunicarse con una computadora de otra marca."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Un idioma común.",
+         "Turnos y avisos.",
+         "Qué hacer ante un error."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Los pasos de un envío",
+      "ejemplo": {
+       "motor": "recorrido",
+       "p": {
+        "items": [
+         {
+          "nombre": "Mandar un archivo grande",
+          "ficha": "📨",
+          "est": [
+           [
+            "Saludar",
+            "👋",
+            "un equipo pregunta si el otro está listo",
+            "conexión"
+           ],
+           [
+            "Partir",
+            "✂️",
+            "el archivo se divide en paquetes numerados",
+            "orden"
+           ],
+           [
+            "Enviar",
+            "🚚",
+            "cada paquete lleva la dirección de destino",
+            "viaje"
+           ],
+           [
+            "Confirmar",
+            "✅",
+            "el receptor avisa cuáles llegaron bien",
+            "control"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená cómo se envían los paquetes siguiendo un protocolo.",
+        "items": [
+         {
+          "lista": [
+           "Pedir conexión",
+           "Recibir la respuesta de que está listo",
+           "Enviar los paquetes numerados",
+           "Confirmar los que llegaron",
+           "Reenviar el que faltó"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Paquete",
+        "texto": "Un paquete es una porción de los datos que viaja con su dirección y su número de orden."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Los archivos grandes no viajan enteros por la red. Se cortan en paquetes que pueden seguir caminos distintos y llegar desordenados. Como cada uno está numerado, el destino los acomoda y detecta si falta alguno. Entonces pide solo ese, en lugar de empezar todo de nuevo, y así se ahorra tiempo y capacidad."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Se parte y se numera.",
+         "Cada uno viaja con dirección.",
+         "Se reordena al llegar."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Cuando algo no llega",
+      "ejemplo": {
+       "motor": "ruido_senal",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿La frase describe un protocolo que respeta las reglas o un problema?",
+        "cajas": [
+         "Cumple la regla",
+         "Problema"
+        ],
+        "items": [
+         [
+          "El receptor confirma lo recibido",
+          0
+         ],
+         [
+          "Se pide de nuevo el paquete perdido",
+          0
+         ],
+         [
+          "Cada paquete lleva su número",
+          0
+         ],
+         [
+          "Nadie avisa que faltó una parte",
+          1
+         ],
+         [
+          "Los dos equipos transmiten a la vez sin turnos",
+          1
+         ],
+         [
+          "Se envía sin dirección de destino",
+          1
+         ]
+        ],
+        "cuantos": 5
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Confirmación",
+        "texto": "La confirmación es el aviso que devuelve el receptor para informar qué parte llegó correctamente."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Un buen protocolo prevé que algo puede salir mal. Si quien envía no recibe la confirmación en cierto tiempo, supone que el paquete se perdió y lo manda otra vez. Es lo mismo que repetir un número por teléfono para que la otra persona verifique que lo anotó bien."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Sin confirmación, se reenvía.",
+         "Se verifica lo entendido.",
+         "El error se corrige a tiempo."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Dirección IP",
+      "definicion": "La dirección IP es el número que identifica a un equipo dentro de una red.",
+      "ejemplo": "La impresora tiene la 192.168.0.10."
+     },
+     {
+      "concepto": "Servidor",
+      "definicion": "Un servidor es una computadora o programa que responde los pedidos de otros equipos.",
+      "ejemplo": "El de un correo."
+     },
+     {
+      "concepto": "HTTPS",
+      "definicion": "HTTPS es un protocolo para navegar que además cifra lo que se envía y recibe.",
+      "ejemplo": "El candado del navegador."
+     },
+     {
+      "concepto": "Navegador",
+      "definicion": "El navegador es el programa que pide páginas web y las muestra en pantalla.",
+      "ejemplo": "El de la computadora."
+     }
+    ]
+   },
+   "carpeta": [
+    "Dos chicos se mandan mensajes con golpes en la pared y se confunden siempre. ¿Qué reglas les faltan?",
+    "¿Para qué se numeran los paquetes si todos forman parte del mismo archivo?",
+    "Encontrá las fallas.\n\nProtocolo de un grupo: cualquiera habla cuando quiere; los mensajes no dicen para quién son; nunca se responde si llegó.\n\nReescribilo corregido y explicá cada cambio.",
+    "Desafío de diseño: un protocolo de señas para tu equipo\n\n1. Elegí una situación donde no se pueda hablar.\n2. Definí al menos cinco señas y su significado.\n3. Agregá cómo se empieza y cómo se termina un mensaje.\n4. Agregá qué hacer si no se entendió.\n5. Probalo con otra persona y corregí las señas que se confundan.\n6. Escribí el protocolo final en una ficha para que otro equipo pueda usarlo sin explicaciones."
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Acordar qué significa cada golpe, cómo marcar el final y cómo pedir que se repita.",
+     "Para ordenarlos al llegar y descubrir cuál falta, así se pide solamente ese.",
+     "Hablar por turnos, empezar nombrando al destinatario y contestar «recibido» o pedir que se repita.",
+     "No hay una única solución. Un diseño posible: señas para un juego: levantar la mano para empezar, palma abierta para repetir.\nRevisá: ¿Cada seña tiene un solo significado? ¿Hay forma de pedir repetición? ¿Funcionó en la prueba?"
+    ]
+   },
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "falla",
+    "diseno"
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "aplicar"
+   ],
+   "carpeta_dificultad": 23
+  },
+  "4": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Escribir para que solo lea quien debe",
+      "ejemplo": {
+       "motor": "cifrado_claves",
+       "p": {
+        "modo": "cifrado"
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená lo que pasa cuando dos amigos se mandan un mensaje cifrado.",
+        "items": [
+         {
+          "lista": [
+           "Acordar en privado la clave",
+           "Escribir el mensaje",
+           "Cifrarlo con la clave",
+           "Enviar los signos cifrados",
+           "Descifrarlo con la misma clave"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Cifrado",
+        "texto": "El cifrado transforma un mensaje para que solo pueda leerlo quien tiene la clave correcta."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Como los paquetes pasan por equipos ajenos, alguien podría mirarlos en el camino. Cifrar no impide que los vean, pero hace que solo vean signos sin sentido. El ejemplo de correr letras sirve para entender la idea; los cifrados reales usan cálculos muchísimo más difíciles de romper."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Se transforma el mensaje.",
+         "La clave permite volver atrás.",
+         "Sin clave no se entiende."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Reconocer un engaño",
+      "ejemplo": {
+       "motor": "seguridad_diaria",
+       "p": {
+        "modo": "phishing"
+       }
+      },
+      "ejercicio": {
+       "motor": "seguridad_diaria_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Phishing",
+        "texto": "El phishing es un engaño que imita a alguien confiable para conseguir contraseñas, datos o dinero."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La mejor cerradura no sirve si la persona entrega la llave. Muchos ataques no rompen ningún cifrado: mandan un mensaje urgente, con un premio o una amenaza, para que la víctima escriba su contraseña en una página falsa. Ante la duda, se entra al sitio por el camino habitual y se consulta con una persona adulta."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Apura o promete premios.",
+         "Pide datos o claves.",
+         "Se verifica por otro camino."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Contraseñas que resisten",
+      "ejemplo": {
+       "motor": "cifrado_claves",
+       "p": {
+        "modo": "claves"
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada hábito con el riesgo que evita.",
+        "items": [
+         {
+          "pares": [
+           [
+            "Usar una clave distinta en cada sitio",
+            "que una filtración abra todo"
+           ],
+           [
+            "Elegir una frase larga",
+            "que la adivinen probando"
+           ],
+           [
+            "Activar un segundo paso",
+            "que alcance con robar la clave"
+           ],
+           [
+            "No compartirla por chat",
+            "que quede guardada en otro teléfono"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Contraseña",
+        "texto": "Una contraseña es una clave secreta que demuestra que la cuenta le pertenece a quien la escribe."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La longitud pesa más que los símbolos raros: cada carácter agregado multiplica las combinaciones que un atacante tendría que probar. Una frase inventada de varias palabras es fácil de recordar y difícil de adivinar. El nombre de la mascota o la fecha de cumpleaños no sirven, porque otras personas los conocen."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Larga y distinta en cada sitio.",
+         "Sin datos personales.",
+         "Con segundo paso si se puede."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Clave",
+      "definicion": "La clave es el dato secreto que permite cifrar un mensaje o volver a leerlo.",
+      "ejemplo": "Correr 3 letras."
+     },
+     {
+      "concepto": "Verificación en dos pasos",
+      "definicion": "La verificación en dos pasos pide una segunda prueba además de la contraseña.",
+      "ejemplo": "Un código al teléfono."
+     },
+     {
+      "concepto": "Actualización",
+      "definicion": "Una actualización es una versión nueva de un programa que suele corregir fallas de seguridad.",
+      "ejemplo": "La del sistema."
+     },
+     {
+      "concepto": "Dato personal",
+      "definicion": "Un dato personal es información que permite identificar o ubicar a una persona.",
+      "ejemplo": "La dirección."
+     }
+    ]
+   },
+   "carpeta": [
+    "Con un corrimiento de dos letras, ¿cómo se escribe SOL y cómo lo recupera quien recibe?",
+    "¿Por qué conviene desconfiar de un mensaje que apura y pide una contraseña?",
+    "Analizá un mensaje sospechoso inventado.\n\n«Atención: tu cuenta del juego se borra hoy. Entrá a este enlace y escribí tu clave para salvarla.»\n\nMarcá tres señales de alerta y escribí qué harías.",
+    "Desafío de diseño: una rueda de cifrado de cartón\n\n1. Recortá dos círculos de distinto tamaño.\n2. Escribí el alfabeto alrededor de cada uno.\n3. Uní los centros para que puedan girar.\n4. Elegí un corrimiento y cifrá una frase corta.\n5. Pasale la frase y la clave a otra persona para que la descifre.\n6. Explicá por escrito por qué alguien podría romper este cifrado probando claves."
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Se escribe UQN; quien recibe corre cada letra dos lugares hacia atrás.",
+     "Porque es la forma típica de un engaño: la urgencia busca que no se verifique.",
+     "Apura, amenaza y pide la clave por un enlace. No se entra: se revisa desde la aplicación oficial y se avisa a un adulto.",
+     "No hay una única solución. Un diseño posible: rueda con clave 4 para cifrar «nos vemos».\nRevisá: ¿Las letras de los dos círculos coinciden? ¿La otra persona pudo leer? ¿No usaste una clave real de ninguna cuenta?"
+    ]
+   },
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "analizar",
+    "diseno"
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "aplicar"
+   ],
+   "carpeta_dificultad": 24
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "matching",
+    "p": "[[memorama]] Uní cada situación del club con el medio de transmisión que usa.",
+    "o": {
+     "izquierda": [
+      "La cámara conectada al grabador",
+      "El celular en la cancha",
+      "El enlace que llega desde la ciudad",
+      "El teléfono fijo de la secretaría"
+     ],
+     "derecha": [
+      "cable de cobre",
+      "fibra óptica",
+      "cable coaxil",
+      "ondas de radio"
+     ]
+    },
+    "r": {
+     "pares": {
+      "La cámara conectada al grabador": "cable coaxil",
+      "El celular en la cancha": "ondas de radio",
+      "El enlace que llega desde la ciudad": "fibra óptica",
+      "El teléfono fijo de la secretaría": "cable de cobre"
+     }
+    },
+    "e": "Cada lugar pide su camino.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[balanza]] En la sala de computación discuten si usar cable o wifi. Pesá cada argumento para el cable.",
+    "o": {
+     "elementos": [
+      "No deja mover las máquinas",
+      "Hay que tender cables por el piso",
+      "La conexión es más estable",
+      "Las paredes no lo afectan"
+     ],
+     "categorias": [
+      "A favor del cable",
+      "En contra del cable"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "La conexión es más estable": "A favor del cable",
+      "Las paredes no lo afectan": "A favor del cable",
+      "No deja mover las máquinas": "En contra del cable",
+      "Hay que tender cables por el piso": "En contra del cable"
+     }
+    },
+    "e": "Se elige según el uso.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Tocá la frase equivocada sobre los medios de transmisión.",
+    "o": {
+     "segmentos": [
+      "La fibra óptica lleva pulsos de luz.",
+      "El cobre lleva señales eléctricas.",
+      "El wifi necesita un cable hasta el celular.",
+      "Una pared puede debilitar la señal de radio."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "El wifi usa ondas, sin cable.",
+    "n": "error"
+   },
+   {
+    "t": "keywords",
+    "p": "En el fondo de una casa la señal de wifi casi no llega. Explicá la causa y proponé dos soluciones.",
+    "o": {
+     "ayuda": "Escribí dos o tres oraciones."
+    },
+    "r": "Debe mencionar la distancia o las paredes, y proponer mover el router, sumar un repetidor o usar un cable.",
+    "e": "La señal se debilita: se acorta el camino o se la retransmite.",
+    "n": "analizar"
+   }
+  ],
+  "2": [
+   {
+    "t": "numeric",
+    "p": "[[esquema]] Un archivo de 240 MB se descarga a 8 MB por segundo. ¿Cuántos segundos tarda?",
+    "o": {},
+    "r": {
+     "acepta": [
+      "30"
+     ]
+    },
+    "e": "240 dividido 8 es 30.",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "[[etapas]] Una conexión anuncia 40 megabits por segundo. ¿Cuántos megabytes mueve, como máximo, cada segundo?",
+    "o": {},
+    "r": {
+     "acepta": [
+      "5"
+     ]
+    },
+    "e": "40 dividido 8 es 5.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[grafico_barras:solo=50,dos=25,cinco=10,valores]] El gráfico muestra la velocidad que recibe cada aparato según cuántos se conectan. ¿Qué se concluye?",
+    "o": [
+     "La capacidad se reparte entre los conectados",
+     "Cada aparato nuevo acelera la red",
+     "La velocidad no depende de nada"
+    ],
+    "r": {
+     "correcta": "La capacidad se reparte entre los conectados"
+    },
+    "e": "A más aparatos, menos para cada uno.",
+    "n": "analizar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] Uní cada queja de una familia con lo que conviene revisar.",
+    "o": {
+     "izquierda": [
+      "En el patio no hay señal",
+      "La película tarda en bajar",
+      "Anda mal solo de noche",
+      "En el juego hay retraso"
+     ],
+     "derecha": [
+      "la demora de la conexión",
+      "cuántos aparatos la usan",
+      "la velocidad",
+      "el alcance"
+     ]
+    },
+    "r": {
+     "pares": {
+      "En el patio no hay señal": "el alcance",
+      "La película tarda en bajar": "la velocidad",
+      "Anda mal solo de noche": "cuántos aparatos la usan",
+      "En el juego hay retraso": "la demora de la conexión"
+     }
+    },
+    "e": "Cada problema mira una característica distinta.",
+    "n": "analizar"
+   }
+  ],
+  "3": [
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Ordená el pedido de una página web desde el navegador.",
+    "o": [
+     "El navegador la muestra",
+     "El servidor responde con la página",
+     "El pedido viaja al servidor",
+     "Escribir la dirección"
+    ],
+    "r": {
+     "orden": [
+      "Escribir la dirección",
+      "El pedido viaja al servidor",
+      "El servidor responde con la página",
+      "El navegador la muestra"
+     ]
+    },
+    "e": "Primero se pide, después se responde.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿Cada regla indica cómo empezar, cómo seguir o qué hacer ante un error?",
+    "o": {
+     "elementos": [
+      "Saludar antes de transmitir",
+      "Volver a enviar lo perdido",
+      "Avisar que llegó dañado",
+      "Preguntar si el otro está listo"
+     ],
+     "categorias": [
+      "Empezar",
+      "Ante un error"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Preguntar si el otro está listo": "Empezar",
+      "Saludar antes de transmitir": "Empezar",
+      "Volver a enviar lo perdido": "Ante un error",
+      "Avisar que llegó dañado": "Ante un error"
+     }
+    },
+    "e": "Un protocolo prevé cada momento.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[cadena:sana]] Tres bloques con sus huellas viajan juntos. ¿Para qué sirve comprobar la huella al recibir datos?",
+    "o": [
+     "Para que pesen menos",
+     "Para saber si cambiaron en el camino",
+     "Para que viajen más rápido"
+    ],
+    "r": {
+     "correcta": "Para saber si cambiaron en el camino"
+    },
+    "e": "La huella permite verificar.",
+    "n": "analizar"
+   },
+   {
+    "t": "multi_select",
+    "p": "[[chequeo]] Dos grupos inventan un protocolo para mandarse mensajes con linternas. ¿Qué tienen que acordar?",
+    "o": [
+     "La marca de las linternas",
+     "Qué significa cada destello",
+     "Qué hacer si no se entendió",
+     "Cómo avisar que terminó el mensaje"
+    ],
+    "r": {
+     "correctas": [
+      "Qué significa cada destello",
+      "Cómo avisar que terminó el mensaje",
+      "Qué hacer si no se entendió"
+     ]
+    },
+    "e": "Las reglas importan, no la marca.",
+    "n": "analizar"
+   }
+  ],
+  "4": [
+   {
+    "t": "short_answer",
+    "p": "[[cesar:3]] Con estas dos filas de alfabeto corrido tres lugares, escribí cifrada la palabra MAR.",
+    "r": {
+     "acepta": [
+      "pdu",
+      "PDU"
+     ]
+    },
+    "e": "M pasa a P, A a D y R a U.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[riesgo:3,3]] La estrella ubica el riesgo de usar la misma clave en todos lados. ¿Qué indica esa posición?",
+    "o": [
+     "Es casi imposible",
+     "Es probable y haría mucho daño",
+     "No tendría consecuencias"
+    ],
+    "r": {
+     "correcta": "Es probable y haría mucho daño"
+    },
+    "e": "Alta probabilidad e impacto alto.",
+    "n": "analizar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] Separá los mensajes que llegan a un grupo de estudio.",
+    "o": {
+     "elementos": [
+      "«Mañana llevamos la maqueta»",
+      "«Tu cuenta se borra en 1 hora»",
+      "«Ganaste, cargá tu clave ya»",
+      "«Te paso el apunte de clase»"
+     ],
+     "categorias": [
+      "Sospechoso",
+      "Normal"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "«Ganaste, cargá tu clave ya»": "Sospechoso",
+      "«Tu cuenta se borra en 1 hora»": "Sospechoso",
+      "«Mañana llevamos la maqueta»": "Normal",
+      "«Te paso el apunte de clase»": "Normal"
+     }
+    },
+    "e": "La urgencia y el pedido de datos alertan.",
+    "n": "analizar"
+   },
+   {
+    "t": "keywords",
+    "p": "Un amigo recibe un mensaje de un «banco» que le pide la clave con urgencia. Aconsejale qué hacer.",
+    "o": {
+     "ayuda": "Escribí dos o tres oraciones."
+    },
+    "r": "Debe aconsejar no responder ni entrar al enlace, verificar por un canal oficial y avisar a un adulto, explicando que es un posible engaño.",
+    "e": "No entregar la clave y verificar por otro camino.",
+    "n": "analizar"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[matriz_modelo:18,2,5,75]] Un filtro separa correos engañosos. La tabla muestra aciertos y errores. ¿Qué conviene recordar?",
+    "o": [
+     "El filtro ayuda, pero también se equivoca",
+     "No sirve para nada",
+     "El filtro nunca falla"
+    ],
+    "r": {
+     "correcta": "El filtro ayuda, pero también se equivoca"
+    },
+    "e": "Hay aciertos y errores.",
+    "n": "analizar"
+   },
+   {
+    "t": "short_answer",
+    "p": "La porción de un archivo que viaja por la red con su dirección y su número se llama ___.",
+    "r": {
+     "acepta": [
+      "paquete",
+      "un paquete",
+      "el paquete"
+     ]
+    },
+    "e": "Es un paquete.",
+    "n": "recordar"
+   },
+   {
+    "t": "classify",
+    "p": "[[balanza]] La escuela piensa activar la verificación en dos pasos en sus cuentas. Pesá cada argumento.",
+    "o": {
+     "elementos": [
+      "Hace falta tener el teléfono a mano",
+      "Se protegen las notas del alumnado",
+      "Entrar lleva un momento más",
+      "Una clave robada no alcanza para entrar"
+     ],
+     "categorias": [
+      "A favor",
+      "En contra"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Una clave robada no alcanza para entrar": "A favor",
+      "Se protegen las notas del alumnado": "A favor",
+      "Entrar lleva un momento más": "En contra",
+      "Hace falta tener el teléfono a mano": "En contra"
+     }
+    },
+    "e": "Más seguridad a cambio de un paso.",
+    "n": "analizar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Uní cada elemento de una red con la función que cumple en ella.",
+    "o": {
+     "izquierda": [
+      "Router",
+      "Servidor",
+      "Repetidor",
+      "Cifrado"
+     ],
+     "derecha": [
+      "refuerza la señal",
+      "elige el camino de los paquetes",
+      "oculta el contenido",
+      "responde pedidos"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Router": "elige el camino de los paquetes",
+      "Servidor": "responde pedidos",
+      "Repetidor": "refuerza la señal",
+      "Cifrado": "oculta el contenido"
+     }
+    },
+    "e": "Cada parte resuelve algo distinto.",
+    "n": "aplicar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "Se quiere llevar internet entre dos pueblos lejanos con mucho tráfico. ¿Qué medio conviene?",
+    "o": [
+     "Fibra óptica",
+     "Bluetooth",
+     "Un cable de auriculares"
+    ],
+    "r": {
+     "correcta": "Fibra óptica"
+    },
+    "e": "Distancia y capacidad.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "true_false",
+    "p": "Una señal de radio mantiene la misma fuerza sin importar la distancia que recorra.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "Se debilita con la distancia.",
+    "n": "analizar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "matching",
+    "p": "Uní cada medio con su característica principal.",
+    "o": {
+     "izquierda": [
+      "Fibra",
+      "Radio",
+      "Coaxil"
+     ],
+     "derecha": [
+      "permite moverse",
+      "tiene una malla protectora",
+      "transporta luz"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Fibra": "transporta luz",
+      "Radio": "permite moverse",
+      "Coaxil": "tiene una malla protectora"
+     }
+    },
+    "e": "Cada uno tiene su fortaleza.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "numeric",
+    "p": "Un video de 150 MB baja a 5 MB por segundo. ¿Cuántos segundos tarda en completarse?",
+    "o": {},
+    "r": {
+     "acepta": [
+      "30"
+     ]
+    },
+    "e": "150 dividido 5 es 30.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "En una casa se conectan seis aparatos a la vez y la videollamada se corta. ¿Qué pasa?",
+    "o": [
+     "El archivo está cifrado",
+     "Se reparten la capacidad de la conexión",
+     "La pantalla es muy chica"
+    ],
+    "r": {
+     "correcta": "Se reparten la capacidad de la conexión"
+    },
+    "e": "A más usuarios, menos para cada uno.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "classify",
+    "p": "Clasificá cada red según la distancia que une.",
+    "o": {
+     "elementos": [
+      "Las cajas de un supermercado",
+      "Los equipos de una oficina",
+      "Dos universidades de continentes distintos",
+      "Cajeros de todo el país"
+     ],
+     "categorias": [
+      "Local",
+      "Gran alcance"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Las cajas de un supermercado": "Local",
+      "Los equipos de una oficina": "Local",
+      "Cajeros de todo el país": "Gran alcance",
+      "Dos universidades de continentes distintos": "Gran alcance"
+     }
+    },
+    "e": "La distancia marca la diferencia.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "ordering",
+    "p": "Ordená el envío de un documento por paquetes.",
+    "o": [
+     "Reordenar al llegar",
+     "Dividir el documento",
+     "Numerar cada parte",
+     "Enviar con la dirección"
+    ],
+    "r": {
+     "orden": [
+      "Dividir el documento",
+      "Numerar cada parte",
+      "Enviar con la dirección",
+      "Reordenar al llegar"
+     ]
+    },
+    "e": "Se parte, se envía y se rearma.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "Llegaron los paquetes 1, 2 y 4 de un archivo. ¿Qué hace el protocolo?",
+    "o": [
+     "Pide otra vez el paquete 3",
+     "Inventa el paquete que falta",
+     "Borra todo y termina"
+    ],
+    "r": {
+     "correcta": "Pide otra vez el paquete 3"
+    },
+    "e": "Solo se reenvía lo que falta.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "keywords",
+    "p": "Explicá por qué dos equipos de marcas distintas pueden comunicarse entre sí.",
+    "o": {
+     "ayuda": "Pensá en las reglas comunes."
+    },
+    "r": {
+     "grupos": [
+      [
+       "protocolo*",
+       "regla*",
+       "acuerdo*",
+       "estándar*",
+       "estandar*"
+      ],
+      [
+       "mismo*",
+       "comparten",
+       "respetan",
+       "común",
+       "comun",
+       "entend*"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "Ambos respetan los mismos protocolos.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "Si cada letra se corre un lugar hacia adelante, ¿qué palabra se cifra como MBT?",
+    "o": [
+     "MAS",
+     "LAS",
+     "NCU"
+    ],
+    "r": {
+     "correcta": "LAS"
+    },
+    "e": "Se vuelve un lugar hacia atrás.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multi_select",
+    "p": "¿Cuáles son señales de que un mensaje puede ser un engaño?",
+    "o": [
+     "El enlace tiene una dirección rara",
+     "Pide la contraseña",
+     "Menciona la tarea de mañana",
+     "Apura para actuar ya"
+    ],
+    "r": {
+     "correctas": [
+      "Apura para actuar ya",
+      "Pide la contraseña",
+      "El enlace tiene una dirección rara"
+     ]
+    },
+    "e": "Urgencia, pedido de datos y dirección extraña.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "true_false",
+    "p": "Una frase larga e inventada suele resistir mejor que una fecha de cumpleaños.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Verdadero"
+    },
+    "e": "Es larga y nadie la conoce.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "keywords",
+    "p": "Una compañera usa la misma clave corta en todas sus cuentas. Explicale el riesgo y proponé un cambio.",
+    "o": {
+     "ayuda": "Pensá qué pasa si se filtra."
+    },
+    "r": {
+     "grupos": [
+      [
+       "filtr*",
+       "rob*",
+       "todas",
+       "adivin*",
+       "entrar*",
+       "acced*",
+       "riesgo"
+      ],
+      [
+       "larga",
+       "distinta*",
+       "diferente*",
+       "dos pasos",
+       "frase",
+       "cambi*",
+       "gestor"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "Claves largas, distintas y con segundo paso.",
+    "n": "aplicar"
+   }
+  ]
+ ],
+ "actualizar_preguntas": true
+}

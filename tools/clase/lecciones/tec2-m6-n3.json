@@ -1,0 +1,293 @@
+{
+ "slug": "tec2-m6-n3",
+ "step_id": "8fa9aab2-5b60-4d2b-b687-24ffd1ef0ad6",
+ "materia": "Tecnología II",
+ "titulo": "Protocolos: las reglas de la comunicación",
+ "sub": "Tecnología II · Misión 6 · Nivel 3",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "En el grupo del torneo alguien avisa que cambió la cancha.",
+    "Otra persona pregunta cuál.",
+    "Una tercera no sabe de qué hablan.",
+    "Así nadie entiende nada.",
+    "Faltan reglas, y a las máquinas les pasa lo mismo."
+   ],
+   "contacto": {
+    "nombre": "Grupo del torneo",
+    "emoji": "🏐"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "Cambió la cancha"
+    },
+    {
+     "yo": false,
+     "txt": "¿Cuál?"
+    },
+    {
+     "yo": true,
+     "txt": "¿Cambió qué?"
+    },
+    {
+     "yo": false,
+     "txt": "No se entiende nada"
+    }
+   ],
+   "titulo": "REGLAS",
+   "sub": "para entenderse"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Un protocolo es un acuerdo sobre cómo hablar.",
+    "Dice el formato, el orden y qué hacer si algo falla."
+   ],
+   "palabra": "Protocolo",
+   "texto": "Un conjunto de reglas acordadas para que dos equipos se entiendan al comunicarse",
+   "emoji": "📜"
+  },
+  {
+   "t": "orden",
+   "voz": [
+    "Un envío ordenado sigue estos pasos. Primero un equipo saluda al otro.",
+    "Después parte el archivo. Envía los paquetes.",
+    "Y espera la confirmación."
+   ],
+   "titulo": "MANDAR CON REGLAS",
+   "items": [
+    {
+     "txt": "Saludar",
+     "emoji": "👋"
+    },
+    {
+     "txt": "Partir en paquetes",
+     "emoji": "✂️"
+    },
+    {
+     "txt": "Enviar",
+     "emoji": "🚚"
+    },
+    {
+     "txt": "Confirmar",
+     "emoji": "✅"
+    }
+   ],
+   "relato": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "t": "bloques",
+   "voz": [
+    "Cada paquete es como un sobre.",
+    "Lleva a quién va.",
+    "Quién lo manda.",
+    "Qué número de parte es.",
+    "Y adentro, una porción de los datos."
+   ],
+   "titulo": "QUÉ LLEVA UN PAQUETE",
+   "items": [
+    {
+     "cab": "DESTINO",
+     "txt": "a quién va"
+    },
+    {
+     "cab": "ORIGEN",
+     "txt": "quién lo manda"
+    },
+    {
+     "cab": "NÚMERO",
+     "txt": "qué lugar ocupa"
+    },
+    {
+     "cab": "DATOS",
+     "txt": "una porción"
+    }
+   ]
+  },
+  {
+   "t": "transforma",
+   "voz": [
+    "Los paquetes pueden tomar rutas diferentes. Salen en orden.",
+    "Cada uno sigue su camino.",
+    "Llegan mezclados.",
+    "El número permite acomodarlos."
+   ],
+   "titulo": "LLEGAN DESORDENADOS",
+   "pasos": [
+    {
+     "txt": "Salen 1, 2, 3, 4"
+    },
+    {
+     "txt": "Toman caminos distintos"
+    },
+    {
+     "txt": "Llegan 3, 1, 4, 2"
+    },
+    {
+     "txt": "Se reordenan"
+    }
+   ]
+  },
+  {
+   "t": "dialogo",
+   "voz": [
+    "Así conversan dos equipos. Uno avisa que mandó la parte cinco.",
+    "El otro responde que no llegó.",
+    "El primero la reenvía.",
+    "Llega la confirmación y el envío continúa."
+   ],
+   "personas": [
+    {
+     "nombre": "Emisor",
+     "emoji": "💻"
+    },
+    {
+     "nombre": "Receptor",
+     "emoji": "🖥️"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": 0,
+     "txt": "Te mandé la parte 5"
+    },
+    {
+     "quien": 1,
+     "txt": "No llegó"
+    },
+    {
+     "quien": 0,
+     "txt": "Va de nuevo"
+    },
+    {
+     "quien": 1,
+     "txt": "Recibida, seguí"
+    }
+   ]
+  },
+  {
+   "t": "patron",
+   "voz": [
+    "Mirá la secuencia. Un envío y una señal.",
+    "Otro envío y otra señal.",
+    "Después de cada envío corresponde la confirmación."
+   ],
+   "titulo": "UN RITMO DE MENSAJES",
+   "items": [
+    "📤",
+    "✅",
+    "📤",
+    "✅",
+    "📤"
+   ],
+   "falta": "✅",
+   "regla": "Después de cada envío viene una confirmación"
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "Dos protocolos que ves a diario. El primero pide y entrega páginas.",
+    "El segundo hace lo mismo y además cifra lo que viaja.",
+    "El candado no asegura que el sitio sea honesto."
+   ],
+   "a": {
+    "cab": "HTTP",
+    "texto": "pide y entrega páginas",
+    "emoji": "🌐"
+   },
+   "b": {
+    "cab": "HTTPS",
+    "texto": "lo mismo, pero cifrado",
+    "emoji": "🔒"
+   },
+   "signo": "+"
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Los dos están conectados.",
+    "Los datos llegan, pero no se entienden.",
+    "Falta que compartan las mismas reglas."
+   ],
+   "pregunta": "Dos equipos mandan datos, pero uno usa un formato que el otro no conoce. ¿Qué falta?",
+   "opciones": [
+    "Acordar el mismo protocolo",
+    "Un cable más largo",
+    "Más volumen"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos ideas para corregir.",
+    "Los archivos grandes se parten.",
+    "Y cuando falta una parte, se pide únicamente esa."
+   ],
+   "items": [
+    {
+     "mal": "El archivo viaja entero",
+     "bien": "Viaja partido en paquetes numerados"
+    },
+    {
+     "mal": "Si falta uno se manda todo",
+     "bien": "Se pide solo el paquete que falta"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Ordená ese grupo. Qué regla evitaría la mezcla.",
+    "Un tema por mensaje,",
+    "nombrar a quién y pedir confirmación ya cambia mucho."
+   ],
+   "texto": "Inventá tres reglas para que el grupo del torneo pueda avisar cambios sin confusiones.",
+   "segundos": 25,
+   "respuesta": "Un tema por mensaje, decir a quién y pedir que confirmen",
+   "emoji": "📋",
+   "titulo": "TU TURNO",
+   "sub": "escribir un protocolo"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Ya sabemos cómo se entienden las máquinas.",
+    "El protocolo fija las reglas.",
+    "El paquete es una parte numerada.",
+    "La dirección indica el destino.",
+    "La confirmación avisa que llegó.",
+    "Sin acuerdo, hay ruido y nada más."
+   ],
+   "items": [
+    [
+     "PROTOCOLO",
+     "reglas"
+    ],
+    [
+     "PAQUETE",
+     "parte numerada"
+    ],
+    [
+     "DIRECCIÓN",
+     "destino"
+    ],
+    [
+     "ACUSE",
+     "confirmación"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

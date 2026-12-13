@@ -1,0 +1,267 @@
+{
+ "slug": "tec2-m5-n2",
+ "step_id": "82005935-920a-44f8-b716-0aac5bda46b6",
+ "materia": "Tecnología II",
+ "titulo": "Código binario: ceros y unos",
+ "sub": "Tecnología II · Misión 5 · Nivel 2",
+ "escenas": [
+  {
+   "t": "gancho",
+   "voz": [
+    "Tenés un solo interruptor.",
+    "Puede estar prendido o apagado, nada más.",
+    "Con muchos iguales a ese se guardan canciones, fotos y libros enteros."
+   ],
+   "grande": "SOLO DOS",
+   "emoji": "💡",
+   "final": "¿alcanza para todo?",
+   "titulo": "BINARIO",
+   "sub": "escribir con ceros y unos"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Un bit es la pieza más chica.",
+    "Vale cero o vale uno, como una llave apagada o prendida."
+   ],
+   "palabra": "Bit",
+   "texto": "La unidad mínima de información digital, que solo puede valer cero o uno",
+   "emoji": "0️⃣"
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "Mirá cómo crecen las opciones.",
+    "Con un bit hay dos.",
+    "Con dos bits hay cuatro.",
+    "Con tres son ocho.",
+    "Y con cuatro ya son dieciséis."
+   ],
+   "titulo": "CADA BIT DUPLICA",
+   "celdas": [
+    {
+     "cab": "1 BIT",
+     "txt": "2 opciones"
+    },
+    {
+     "cab": "2 BITS",
+     "txt": "4 opciones"
+    },
+    {
+     "cab": "3 BITS",
+     "txt": "8 opciones"
+    },
+    {
+     "cab": "4 BITS",
+     "txt": "16 opciones"
+    }
+   ]
+  },
+  {
+   "t": "mazo",
+   "voz": [
+    "Cada lugar tiene su valor. El de la derecha vale uno.",
+    "El siguiente vale dos.",
+    "Después viene el cuatro.",
+    "Y luego el ocho: siempre el doble."
+   ],
+   "titulo": "LOS LUGARES VALEN EL DOBLE",
+   "items": [
+    {
+     "frente": "Primero por la derecha",
+     "dorso": "vale 1",
+     "emoji": "1️⃣"
+    },
+    {
+     "frente": "Segundo",
+     "dorso": "vale 2",
+     "emoji": "2️⃣"
+    },
+    {
+     "frente": "Tercero",
+     "dorso": "vale 4",
+     "emoji": "4️⃣"
+    },
+    {
+     "frente": "Cuarto",
+     "dorso": "vale 8",
+     "emoji": "8️⃣"
+    }
+   ]
+  },
+  {
+   "t": "pasos",
+   "voz": [
+    "Leamos juntos el uno uno cero uno.",
+    "Miramos qué lugares tienen un uno.",
+    "Son los de ocho, cuatro y uno.",
+    "Sumamos esos tres valores.",
+    "El resultado es trece."
+   ],
+   "titulo": "LEER EL NÚMERO 1101",
+   "items": [
+    {
+     "txt": "Ver qué lugares tienen 1",
+     "emoji": "🔎"
+    },
+    {
+     "txt": "Tomar 8, 4 y 1",
+     "emoji": "🧮"
+    },
+    {
+     "txt": "Sumar esos valores",
+     "emoji": "➕"
+    },
+    {
+     "txt": "El resultado es 13",
+     "emoji": "✅"
+    }
+   ]
+  },
+  {
+   "t": "tarjetas",
+   "voz": [
+    "Tres palabras para no perderse. Un bit es un cero o un uno.",
+    "Un byte junta ocho bits.",
+    "Binario es el sistema que usa solo dos cifras."
+   ],
+   "titulo": "PALABRAS DEL SISTEMA",
+   "items": [
+    {
+     "en": "bit",
+     "es": "un 0 o un 1",
+     "emoji": "⚪"
+    },
+    {
+     "en": "byte",
+     "es": "ocho bits juntos",
+     "emoji": "📦"
+    },
+    {
+     "en": "binario",
+     "es": "solo dos cifras",
+     "emoji": "🔁"
+    }
+   ]
+  },
+  {
+   "t": "balanza",
+   "voz": [
+    "Por qué las máquinas usan dos estados y no diez. Con dos es fácil saber cuál es cuál.",
+    "Con diez niveles de corriente sería muy fácil confundirse.",
+    "Gana la opción segura, aunque haya que escribir más cifras."
+   ],
+   "izq": {
+    "cab": "DOS",
+    "items": [
+     "claro",
+     "firme"
+    ]
+   },
+   "der": {
+    "cab": "DIEZ",
+    "items": [
+     "corto",
+     "confuso"
+    ]
+   },
+   "gana": "izq"
+  },
+  {
+   "t": "quiz4",
+   "voz": [
+    "Mirá las cuatro opciones.",
+    "Recordá cuáles son las únicas cifras permitidas.",
+    "El que usa un dos no pertenece al sistema binario."
+   ],
+   "pregunta": "¿Cuál de estos números no puede ser binario?",
+   "opciones": [
+    "120",
+    "101",
+    "111",
+    "1000"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "El portero quiere avisar cosas con tres luces.",
+    "Cada una tiene dos estados.",
+    "Son dos por dos por dos, o sea ocho avisos distintos."
+   ],
+   "pregunta": "Un cartel tiene tres lamparitas que pueden estar prendidas o apagadas. ¿Cuántos avisos distintos puede dar?",
+   "opciones": [
+    "8",
+    "3",
+    "6"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos confusiones frecuentes.",
+    "Uno cero cero cero en binario no es mil: es ocho.",
+    "Y el cero importa, porque ocupa un lugar y corre a los demás."
+   ],
+   "items": [
+    {
+     "mal": "1000 en binario es mil",
+     "bien": "Es el número ocho"
+    },
+    {
+     "mal": "El cero no sirve para nada",
+     "bien": "Marca un lugar que no se suma"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Ahora te toca.",
+    "Elegí una edad y pasala a ceros y unos.",
+    "Dividí por dos y leé los restos de abajo hacia arriba."
+   ],
+   "texto": "Escribí en binario la edad de una persona de tu casa y pedile a alguien que la descubra.",
+   "segundos": 25,
+   "respuesta": "Se divide por 2 y se leen los restos de abajo hacia arriba",
+   "emoji": "🕵️",
+   "titulo": "TU TURNO",
+   "sub": "pasar a binario"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Con dos estados alcanza para todo.",
+    "Un bit vale cero o uno.",
+    "Los lugares valen el doble cada vez.",
+    "Para leer se suman los lugares con uno.",
+    "Para escribir se divide por dos.",
+    "Así los números de siempre pasan a binario."
+   ],
+   "items": [
+    [
+     "BIT",
+     "0 o 1"
+    ],
+    [
+     "LUGARES",
+     "1, 2, 4, 8"
+    ],
+    [
+     "LEER",
+     "sumar los unos"
+    ],
+    [
+     "ESCRIBIR",
+     "dividir por 2"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

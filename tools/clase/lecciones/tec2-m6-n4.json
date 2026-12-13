@@ -1,0 +1,259 @@
+{
+ "slug": "tec2-m6-n4",
+ "step_id": "37b4345b-3d49-4f20-b0e2-a4f685aa5607",
+ "materia": "Tecnología II",
+ "titulo": "Cifrado y contraseñas: proteger la información",
+ "sub": "Tecnología II · Misión 6 · Nivel 4",
+ "escenas": [
+  {
+   "t": "historia",
+   "voz": [
+    "Dos amigas se mandan una nota en el patio.",
+    "Pasa por cuatro manos antes de llegar.",
+    "Quien la abre ve letras sin sentido.",
+    "Ellas escribieron con una clave."
+   ],
+   "personaje": {
+    "nombre": "La carta del recreo",
+    "emoji": "✉️"
+   },
+   "lugar": "Un banco del patio",
+   "lineas": [
+    "Dos amigas se mandan una nota.",
+    "Pasa por cuatro manos.",
+    "Quien espía ve letras sin sentido."
+   ],
+   "titulo": "SECRETOS",
+   "sub": "proteger lo que viaja"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Cifrar es transformar el mensaje.",
+    "Quien no tiene la clave ve signos que no dicen nada."
+   ],
+   "palabra": "Cifrado",
+   "texto": "Transformar un mensaje para que solo pueda leerlo quien tiene la clave",
+   "emoji": "🔐"
+  },
+  {
+   "t": "transforma",
+   "voz": [
+    "Cifremos luz corriendo tres letras. La ele pasa a la o.",
+    "La u pasa a la equis.",
+    "La zeta vuelve a empezar y queda ce.",
+    "El mensaje viaja como o equis ce."
+   ],
+   "titulo": "LA PALABRA LUZ, CLAVE 3",
+   "pasos": [
+    {
+     "txt": "L pasa a O"
+    },
+    {
+     "txt": "U pasa a X"
+    },
+    {
+     "txt": "Z pasa a C"
+    },
+    {
+     "txt": "Queda OXC"
+    }
+   ]
+  },
+  {
+   "t": "flujo",
+   "voz": [
+    "El recorrido completo. Se escribe el mensaje.",
+    "Se cifra con la clave.",
+    "Se envía.",
+    "Del otro lado se descifra."
+   ],
+   "titulo": "EL CAMINO PROTEGIDO",
+   "items": [
+    {
+     "txt": "Escribir",
+     "emoji": "📝"
+    },
+    {
+     "txt": "Cifrar",
+     "emoji": "🔐"
+    },
+    {
+     "txt": "Enviar",
+     "emoji": "📨"
+    },
+    {
+     "txt": "Descifrar",
+     "emoji": "🔓"
+    }
+   ]
+  },
+  {
+   "t": "dilema",
+   "voz": [
+    "Una situación muy común. Un aviso promete un premio y apura.",
+    "Entrar y escribir la clave puede entregar la cuenta.",
+    "Revisar por el camino de siempre la mantiene a salvo."
+   ],
+   "situacion": "Llega un aviso: ganaste, entrá ya y poné tu clave",
+   "emoji": "🎁",
+   "a": {
+    "txt": "Entrar al enlace",
+    "consecuencia": "Pueden robar la cuenta",
+    "emoji": "⚠️"
+   },
+   "b": {
+    "txt": "Verificar aparte",
+    "consecuencia": "La cuenta queda a salvo",
+    "emoji": "🛡️"
+   }
+  },
+  {
+   "t": "versus",
+   "voz": [
+    "Dos contraseñas de ejemplo. La primera es corta y la prueban enseguida.",
+    "La segunda es una frase inventada.",
+    "Tiene muchos más caracteres.",
+    "La longitud es lo que más protege."
+   ],
+   "a": {
+    "txt": "gato123",
+    "emoji": "🐱",
+    "datos": [
+     "corta",
+     "muy usada"
+    ]
+   },
+   "b": {
+    "txt": "mi-bici-azul-vuela",
+    "emoji": "🚲",
+    "datos": [
+     "larga",
+     "inventada"
+    ]
+   },
+   "gana": "empate",
+   "veredicto": "La frase larga resiste mucho más"
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "Tres hábitos útiles.",
+    "Usar claves distintas evita que una filtración abra todo.",
+    "El segundo paso frena a quien robó la clave.",
+    "Actualizar corrige fallas ya conocidas."
+   ],
+   "titulo": "HÁBITOS QUE PROTEGEN",
+   "columnas": [
+    "Hábito",
+    "Evita"
+   ],
+   "filas": [
+    [
+     "clave distinta",
+     "que se abra todo"
+    ],
+    [
+     "segundo paso",
+     "el robo de clave"
+    ],
+    [
+     "actualizar",
+     "fallas conocidas"
+    ]
+   ]
+  },
+  {
+   "t": "vof",
+   "voz": [
+    "Verdadero o falso: una sola contraseña para todo es segura si no la contás.",
+    "Pensá qué pasa si un sitio se filtra.",
+    "Es falso: quien la consigue prueba en todos lados."
+   ],
+   "afirmacion": "Si nadie más la sabe, una sola contraseña para todo es segura",
+   "emoji": "🗝️",
+   "verdadero": false,
+   "explicacion": "Basta que un sitio se filtre para que abran los demás"
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "El código llegó recién.",
+    "Quien lo pide dice que es para ayudarte.",
+    "No se entrega a nadie: con ese código pueden entrar a tu cuenta."
+   ],
+   "pregunta": "Una persona que se presenta como soporte te pide por chat el código que llegó a tu teléfono. ¿Qué hacés?",
+   "opciones": [
+    "No lo doy y aviso a un adulto",
+    "Se lo dicto",
+    "Mando una foto"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos ideas para revisar.",
+    "El cifrado no esconde que hubo un mensaje.",
+    "Y un signo extraño no compensa una clave corta."
+   ],
+   "items": [
+    {
+     "mal": "Cifrar oculta que envié algo",
+     "bien": "Se ve el envío, no su contenido"
+    },
+    {
+     "mal": "Un símbolo raro ya la hace fuerte",
+     "bien": "La longitud pesa mucho más"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Practiquemos sin revelar nada propio.",
+    "Elegí palabras que no tengan que ver con vos.",
+    "Una frase rara y larga se recuerda bien y se adivina mal."
+   ],
+   "texto": "Inventá una frase de cuatro palabras que te sirva de modelo, sin datos tuyos y sin usarla después en ninguna cuenta.",
+   "segundos": 25,
+   "respuesta": "Por ejemplo: farol-naranja-nada-despacio",
+   "emoji": "🔑",
+   "titulo": "TU TURNO",
+   "sub": "crear una frase clave"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "La nota del patio llegó a salvo.",
+    "Cifrar oculta el contenido.",
+    "La clave permite leerlo.",
+    "Las contraseñas van largas y distintas.",
+    "Ante la duda se verifica por otro lado.",
+    "Y nunca se dicta un código."
+   ],
+   "items": [
+    [
+     "CIFRAR",
+     "ocultar el contenido"
+    ],
+    [
+     "CLAVE",
+     "permite leer"
+    ],
+    [
+     "LARGA",
+     "y distinta"
+    ],
+    [
+     "DUDA",
+     "verificar aparte"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

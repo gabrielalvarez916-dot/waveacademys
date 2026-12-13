@@ -1,0 +1,238 @@
+{
+ "slug": "tec2-m6-n2",
+ "step_id": "da427610-2fac-4e18-a024-21b2a6658a10",
+ "materia": "Tecnología II",
+ "titulo": "Alcance, velocidad y capacidad",
+ "sub": "Tecnología II · Misión 6 · Nivel 2",
+ "escenas": [
+  {
+   "t": "gancho",
+   "voz": [
+    "De día la película anda perfecta.",
+    "A las nueve de la noche se traba.",
+    "El cable es el mismo: cambió algo que no se ve."
+   ],
+   "grande": "SE TRABA",
+   "emoji": "⏳",
+   "final": "justo a las nueve de la noche",
+   "titulo": "LA RED",
+   "sub": "alcance, velocidad y capacidad"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "La capacidad es cuánto puede pasar a la vez.",
+    "Se parece a la cantidad de carriles de una avenida."
+   ],
+   "palabra": "Capacidad",
+   "texto": "La cantidad máxima de datos que un canal puede transportar a la vez",
+   "emoji": "🚦"
+  },
+  {
+   "t": "venn",
+   "voz": [
+    "Hay redes chicas y redes enormes.",
+    "La local une lo que hay en una casa.",
+    "Internet une redes de todo el mundo.",
+    "Las dos conectan equipos y mandan paquetes."
+   ],
+   "a": "Red local",
+   "b": "Internet",
+   "itemsA": [
+    "una casa",
+    "la administra la familia"
+   ],
+   "itemsB": [
+    "el mundo",
+    "muchos responsables"
+   ],
+   "ambos": [
+    "conectan equipos",
+    "mandan paquetes"
+   ]
+  },
+  {
+   "t": "barras",
+   "voz": [
+    "Valores de ejemplo de una conexión que mueve doce.",
+    "Con un aparato recibe todo.",
+    "Con tres, a cada uno le toca cuatro.",
+    "Con seis, apenas dos."
+   ],
+   "titulo": "MB POR SEGUNDO PARA CADA UNO",
+   "unidad": "MB",
+   "items": [
+    {
+     "txt": "1 aparato",
+     "valor": 12
+    },
+    {
+     "txt": "3 aparatos",
+     "valor": 4
+    },
+    {
+     "txt": "6 aparatos",
+     "valor": 2
+    }
+   ]
+  },
+  {
+   "t": "dato",
+   "voz": [
+    "Un número que conviene recordar. Un byte tiene ocho bits.",
+    "La velocidad se anuncia en megabits y los archivos en megabytes."
+   ],
+   "numero": "8",
+   "antes": "Un byte son",
+   "despues": "bits",
+   "texto": "Por eso 80 megabits son 10 megabytes",
+   "emoji": "📏"
+  },
+  {
+   "t": "ciclo",
+   "voz": [
+    "Así se arma el problema de las nueve.",
+    "Llega la familia.",
+    "Todos se conectan.",
+    "La capacidad se reparte.",
+    "Y a alguno se le traba lo que miraba."
+   ],
+   "titulo": "UNA NOCHE EN LA CASA",
+   "items": [
+    "Llegan todos",
+    "Se conectan",
+    "La red se reparte",
+    "Algo se traba"
+   ]
+  },
+  {
+   "t": "dilema",
+   "voz": [
+    "Un caso para pensar. Alguien tiene clase en línea y otro quiere bajar un juego.",
+    "Si baja ahora, la clase se corta.",
+    "Si espera a la noche, los dos consiguen lo suyo."
+   ],
+   "situacion": "Hay una sola conexión y dos quieren usarla fuerte",
+   "emoji": "⚖️",
+   "a": {
+    "txt": "Bajar un juego ya",
+    "consecuencia": "La clase en línea se corta",
+    "emoji": "🎮"
+   },
+   "b": {
+    "txt": "Bajarlo de noche",
+    "consecuencia": "La clase se ve bien",
+    "emoji": "🌙"
+   }
+  },
+  {
+   "t": "unir",
+   "voz": [
+    "Cuatro quejas y cuatro causas.",
+    "Si no llega al patio, es alcance.",
+    "Si tarda en bajar, es velocidad.",
+    "Si se cae con muchos, capacidad.",
+    "Y si hay eco, es demora."
+   ],
+   "titulo": "CADA PROBLEMA, SU NOMBRE",
+   "pares": [
+    [
+     "No llega al patio",
+     "alcance"
+    ],
+    [
+     "Tarda en bajar",
+     "velocidad"
+    ],
+    [
+     "Se cae con muchos",
+     "capacidad"
+    ],
+    [
+     "Hay eco al hablar",
+     "demora"
+    ]
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "El archivo pesa cien.",
+    "Cada segundo pasan cinco.",
+    "Cien dividido cinco son veinte segundos."
+   ],
+   "pregunta": "Un archivo de 100 MB baja a 5 MB por segundo. ¿Cuánto tarda en llegar?",
+   "opciones": [
+    "20 segundos",
+    "500 segundos",
+    "5 segundos"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos confusiones.",
+    "Se puede tener señal completa y una conexión lenta.",
+    "Y el wifi es la entrada sin cables a la red de casa, no internet."
+   ],
+   "items": [
+    {
+     "mal": "Más señal es más velocidad",
+     "bien": "La señal llena no garantiza rapidez"
+    },
+    {
+     "mal": "Wifi e internet son lo mismo",
+     "bien": "El wifi puede andar sin salida a internet"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Pensá como administrador de la red.",
+    "Quién necesita qué y a qué hora.",
+    "Turnar lo pesado y dar prioridad a las clases suele resolverlo."
+   ],
+   "texto": "Proponé dos acuerdos para que en tu casa la conexión alcance para todos en la hora más usada.",
+   "segundos": 25,
+   "respuesta": "Turnar las descargas grandes y dar prioridad a las clases",
+   "emoji": "🤝",
+   "titulo": "TU TURNO",
+   "sub": "repartir la red"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "El misterio de las nueve está resuelto.",
+    "El alcance dice hasta dónde llega.",
+    "La velocidad, cuánto pasa por segundo.",
+    "La capacidad, cuánto entra a la vez.",
+    "La demora, cuánto tarda cada dato.",
+    "Si muchos comparten, a cada uno le toca menos."
+   ],
+   "items": [
+    [
+     "ALCANCE",
+     "hasta dónde"
+    ],
+    [
+     "VELOCIDAD",
+     "cuánto por segundo"
+    ],
+    [
+     "CAPACIDAD",
+     "cuánto a la vez"
+    ],
+    [
+     "DEMORA",
+     "cuánto tarda"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

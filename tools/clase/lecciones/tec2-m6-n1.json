@@ -1,0 +1,278 @@
+{
+ "slug": "tec2-m6-n1",
+ "step_id": "40bcdf5c-1370-4c7e-b45d-fbe61090fc59",
+ "materia": "Tecnología II",
+ "titulo": "Cobre, coaxil, radio y fibra óptica",
+ "sub": "Tecnología II · Misión 6 · Nivel 1",
+ "escenas": [
+  {
+   "t": "noticia",
+   "voz": [
+    "Están cavando en la cuadra para tender un hilo de vidrio.",
+    "Varios vecinos preguntan para qué.",
+    "Cada camino de datos tiene algo que hace mejor."
+   ],
+   "cinta": "OBRA EN LA CUADRA",
+   "titular": "Cavan para pasar un hilo de vidrio",
+   "bajada": "El vecindario pregunta por qué no alcanza con los cables de antes",
+   "emoji": "🚧",
+   "titulo": "CAMINOS",
+   "sub": "por dónde van los datos"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "El medio es el camino de la señal.",
+    "Puede ser un cable, un hilo de vidrio o el aire."
+   ],
+   "palabra": "Medio de transmisión",
+   "texto": "El camino físico por el que viaja una señal desde un punto hasta otro",
+   "emoji": "🛣️"
+  },
+  {
+   "t": "transforma",
+   "voz": [
+    "Cada medio lleva algo distinto. El cobre conduce electricidad.",
+    "El coaxil la protege con una malla.",
+    "La fibra guía pulsos de luz.",
+    "La radio manda ondas por el aire."
+   ],
+   "titulo": "LO QUE VIAJA EN CADA UNO",
+   "pasos": [
+    {
+     "txt": "Cobre: electricidad"
+    },
+    {
+     "txt": "Coaxil: con malla"
+    },
+    {
+     "txt": "Fibra: pulsos de luz"
+    },
+    {
+     "txt": "Radio: ondas"
+    }
+   ]
+  },
+  {
+   "t": "venn",
+   "voz": [
+    "Comparemos cable y radio.",
+    "El cable es estable pero te ata a un lugar.",
+    "La radio deja moverse, aunque las paredes la frenan.",
+    "Los dos llevan datos y los dos pueden fallar."
+   ],
+   "a": "Cable",
+   "b": "Radio",
+   "itemsA": [
+    "estable",
+    "te ata al lugar"
+   ],
+   "itemsB": [
+    "libre",
+    "la frenan paredes"
+   ],
+   "ambos": [
+    "llevan datos",
+    "pueden fallar"
+   ]
+  },
+  {
+   "t": "versus",
+   "voz": [
+    "Fibra contra cobre. La fibra mueve muchísimos datos a gran distancia.",
+    "El cobre muchas veces ya está tendido.",
+    "Instalar fibra cuesta, pero rinde más.",
+    "La elección depende de la distancia y del dinero."
+   ],
+   "a": {
+    "txt": "FIBRA",
+    "emoji": "🔆",
+    "datos": [
+     "mucha capacidad",
+     "llega lejos"
+    ]
+   },
+   "b": {
+    "txt": "COBRE",
+    "emoji": "🔌",
+    "datos": [
+     "ya instalado",
+     "más barato"
+    ]
+   },
+   "gana": "empate",
+   "veredicto": "Depende de la distancia y del presupuesto"
+  },
+  {
+   "t": "bloques",
+   "voz": [
+    "Para elegir se miran cuatro cosas.",
+    "La distancia a cubrir.",
+    "La cantidad de datos.",
+    "Si los equipos se mueven.",
+    "Y cuánto cuesta instalarlo."
+   ],
+   "titulo": "QUÉ MIRAR PARA ELEGIR",
+   "items": [
+    {
+     "cab": "DISTANCIA",
+     "txt": "cuán lejos"
+    },
+    {
+     "cab": "CANTIDAD",
+     "txt": "cuántos datos"
+    },
+    {
+     "cab": "MOVILIDAD",
+     "txt": "si hay que moverse"
+    },
+    {
+     "cab": "COSTO",
+     "txt": "cuánto sale"
+    }
+   ]
+  },
+  {
+   "t": "dialogo",
+   "voz": [
+    "Un vecino se queja de que en el fondo no tiene señal.",
+    "La técnica pregunta por las paredes.",
+    "Son tres.",
+    "Ella propone un repetidor donde la señal todavía llega bien."
+   ],
+   "personas": [
+    {
+     "nombre": "Vecino",
+     "emoji": "👨"
+    },
+    {
+     "nombre": "Técnica",
+     "emoji": "👩‍🔧"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": 0,
+     "txt": "En el fondo no anda el wifi"
+    },
+    {
+     "quien": 1,
+     "txt": "¿Cuántas paredes hay?"
+    },
+    {
+     "quien": 0,
+     "txt": "Tres, y una gruesa"
+    },
+    {
+     "quien": 1,
+     "txt": "Pongamos un repetidor a mitad de camino"
+    }
+   ]
+  },
+  {
+   "t": "contrarreloj",
+   "voz": [
+    "Juguemos rápido.",
+    "Unos auriculares sin cable usan radio.",
+    "La bajada de la antena suele ser coaxil.",
+    "Los cables submarinos actuales son de fibra."
+   ],
+   "titulo": "¿QUÉ MEDIO USA?",
+   "segundos": 5,
+   "items": [
+    {
+     "p": "Un control de auriculares",
+     "r": "radio"
+    },
+    {
+     "p": "El cable de la antena",
+     "r": "coaxil"
+    },
+    {
+     "p": "El cable submarino nuevo",
+     "r": "fibra"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "La gente está en movimiento.",
+    "No se puede atar un cable a cada uno.",
+    "Las ondas de radio llegan sin cables a quien tenga un receptor."
+   ],
+   "pregunta": "Una radio comunitaria quiere avisar a quienes van caminando por el barrio. ¿Qué medio le sirve?",
+   "opciones": [
+    "Ondas de radio",
+    "Fibra hasta cada persona",
+    "Un cable de cobre largo"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos errores comunes.",
+    "Lo inalámbrico también tiene un medio.",
+    "Y la fibra no conduce corriente: guía luz."
+   ],
+   "items": [
+    {
+     "mal": "Sin cable no hay medio",
+     "bien": "El aire es el camino de las ondas"
+    },
+    {
+     "mal": "La fibra lleva electricidad",
+     "bien": "Lleva luz por un hilo de vidrio"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Hacé un censo en tu casa. Anotá cada aparato y su camino.",
+    "Lo que no se mueve puede ir por cable y lo que se traslada,",
+    "por ondas."
+   ],
+   "texto": "Contá cuántos aparatos de tu casa usan cable y cuántos ondas, y decí cuál cambiarías de camino.",
+   "segundos": 25,
+   "respuesta": "El que está fijo puede usar cable; el que se mueve, ondas",
+   "emoji": "🏠",
+   "titulo": "TU TURNO",
+   "sub": "mirar tu casa"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "La obra de la cuadra ya tiene explicación.",
+    "El cobre lleva electricidad.",
+    "El coaxil la protege.",
+    "La fibra usa luz.",
+    "La radio viaja por el aire.",
+    "Cada camino sirve para algo distinto."
+   ],
+   "items": [
+    [
+     "COBRE",
+     "electricidad"
+    ],
+    [
+     "COAXIL",
+     "con malla"
+    ],
+    [
+     "FIBRA",
+     "luz"
+    ],
+    [
+     "RADIO",
+     "ondas"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

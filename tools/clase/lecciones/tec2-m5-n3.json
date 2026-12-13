@@ -1,0 +1,263 @@
+{
+ "slug": "tec2-m5-n3",
+ "step_id": "729e6e44-4d27-44dd-b24c-50c47c007f44",
+ "materia": "Tecnología II",
+ "titulo": "Almacenar y transferir sin perder calidad",
+ "sub": "Tecnología II · Misión 5 · Nivel 3",
+ "escenas": [
+  {
+   "t": "noticia",
+   "voz": [
+    "Noticia del barrio: se mojó el cuaderno de recetas de una familia.",
+    "Era el único ejemplar.",
+    "Si hubiera copias, hoy no faltaría ninguna página."
+   ],
+   "cinta": "EN LA BIBLIOTECA",
+   "titular": "Se mojó el único cuaderno de recetas",
+   "bajada": "Una vecina pide ayuda para que no vuelva a pasar",
+   "emoji": "📒",
+   "titulo": "GUARDAR",
+   "sub": "copiar sin perder"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Una copia digital repite los números del original.",
+    "Si llegan todos bien, queda idéntica."
+   ],
+   "palabra": "Copia digital",
+   "texto": "Un duplicado que repite exactamente los mismos números del archivo original",
+   "emoji": "📄"
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "Comparemos dos formas de copiar.",
+    "Una fotocopia de otra fotocopia se va borroneando.",
+    "Un archivo copiado cien veces sigue igual, porque se transcriben sus números."
+   ],
+   "a": {
+    "cab": "FOTOCOPIA DE COPIA",
+    "texto": "cada vez más borrosa",
+    "emoji": "🖨️"
+   },
+   "b": {
+    "cab": "COPIA DE ARCHIVO",
+    "texto": "igual en cada vuelta",
+    "emoji": "💾"
+   },
+   "signo": "+"
+  },
+  {
+   "t": "corrige",
+   "voz": [
+    "Comprimir achica el archivo, pero puede descartar detalles.",
+    "Mejor conservar aparte el original completo.",
+    "Y si hay que comprimir, hacerlo una sola vez y desde ese original."
+   ],
+   "titulo": "COMPRIMIR CON CUIDADO",
+   "cambios": [
+    {
+     "antes": "Guardar el original muy comprimido",
+     "despues": "Guardar aparte el original completo",
+     "motivo": ""
+    },
+    {
+     "antes": "Comprimir varias veces la misma foto",
+     "despues": "Comprimir una sola vez desde el original",
+     "motivo": ""
+    }
+   ]
+  },
+  {
+   "t": "flujo",
+   "voz": [
+    "Cómo se descubre una falla en el camino. Salen los datos del archivo.",
+    "Junto a ellos viaja una cuenta de control.",
+    "El destino vuelve a hacer la cuenta.",
+    "Si no coincide, pide esa parte otra vez."
+   ],
+   "titulo": "UN ENVÍO CON CONTROL",
+   "items": [
+    {
+     "txt": "Salen los datos",
+     "emoji": "📤"
+    },
+    {
+     "txt": "Viaja una cuenta",
+     "emoji": "🧮"
+    },
+    {
+     "txt": "El destino la revisa",
+     "emoji": "🔎"
+    },
+    {
+     "txt": "Pide lo dañado",
+     "emoji": "🔁"
+    }
+   ]
+  },
+  {
+   "t": "bloques",
+   "voz": [
+    "Cada soporte tiene ventajas y límites.",
+    "El pendrive es cómodo y fácil de perder.",
+    "Un disco guarda muchísimo.",
+    "La nube necesita conexión.",
+    "Y algunas cosas conviene tenerlas también en papel."
+   ],
+   "titulo": "DÓNDE GUARDAR",
+   "items": [
+    {
+     "cab": "PENDRIVE",
+     "txt": "se lleva, se pierde"
+    },
+    {
+     "cab": "DISCO",
+     "txt": "mucho lugar en casa"
+    },
+    {
+     "cab": "NUBE",
+     "txt": "pide internet"
+    },
+    {
+     "cab": "PAPEL",
+     "txt": "para lo esencial"
+    }
+   ]
+  },
+  {
+   "t": "escala",
+   "voz": [
+    "No todos los archivos pesan igual. Una carta escrita ocupa muy poco.",
+    "Una foto ocupa bastante más.",
+    "Una película es la más pesada, porque son muchísimas imágenes."
+   ],
+   "titulo": "DE MENOS A MÁS PESADO",
+   "items": [
+    {
+     "txt": "Una carta escrita",
+     "emoji": "📝",
+     "valor": 1
+    },
+    {
+     "txt": "Una foto",
+     "emoji": "🖼️",
+     "valor": 3
+    },
+    {
+     "txt": "Una película",
+     "emoji": "🎬",
+     "valor": 5
+    }
+   ]
+  },
+  {
+   "t": "causas",
+   "voz": [
+    "El peligro de tener una sola copia. Cualquier accidente la puede borrar.",
+    "El aparato se rompe.",
+    "Alguien toca borrar sin querer.",
+    "O el pendrive queda en algún colectivo."
+   ],
+   "causa": {
+    "txt": "Hay una sola copia",
+    "emoji": "1️⃣"
+   },
+   "items": [
+    {
+     "txt": "Se rompe el aparato",
+     "emoji": "📱"
+    },
+    {
+     "txt": "Se borra sin querer",
+     "emoji": "🗑️"
+    },
+    {
+     "txt": "Se pierde el pendrive",
+     "emoji": "🕳️"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Quieren llevarse el video del acto.",
+    "Necesita más lugar del que queda.",
+    "No entra completo: hay que liberar espacio o usar otro soporte."
+   ],
+   "pregunta": "Quedan 2000 MB libres y el acto de la escuela pesa 3500 MB. ¿Qué pasa al copiarlo?",
+   "opciones": [
+    "No entra completo",
+    "Entra igual",
+    "Se copia mejor"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos ideas para ajustar.",
+    "Copiar un archivo no lo desgasta.",
+    "Y guardar en la nube pide una buena clave, porque los archivos quedan en computadoras ajenas."
+   ],
+   "items": [
+    {
+     "mal": "Cada copia empeora un poco",
+     "bien": "La copia digital queda igual"
+    },
+    {
+     "mal": "En la nube no hace falta clave",
+     "bien": "Sin clave segura cualquiera podría entrar"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Armá un plan para tu casa.",
+    "Pensá qué no se podría volver a hacer.",
+    "Con dos soportes separados, un accidente no borra todo."
+   ],
+   "texto": "Elegí tres cosas que tu familia no querría perder y decí en qué dos lugares distintos guardarías cada una.",
+   "segundos": 25,
+   "respuesta": "Dos soportes separados, por ejemplo un disco y la nube",
+   "emoji": "🗂️",
+   "titulo": "TU TURNO",
+   "sub": "plan de copias"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Ya sabemos cuidar lo guardado.",
+    "Una copia digital repite los números.",
+    "La cuenta de control descubre fallas.",
+    "El tamaño se mide antes de guardar.",
+    "El respaldo va en dos lugares.",
+    "Así un cuaderno mojado no se lleva las recetas."
+   ],
+   "items": [
+    [
+     "COPIA",
+     "mismos números"
+    ],
+    [
+     "CONTROL",
+     "detecta fallas"
+    ],
+    [
+     "TAMAÑO",
+     "KB, MB y GB"
+    ],
+    [
+     "RESPALDO",
+     "dos lugares"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}
