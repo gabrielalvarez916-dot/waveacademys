@@ -1,0 +1,257 @@
+{
+ "slug": "arte2-m3-n3",
+ "step_id": "68b839e9-2b20-466d-958b-efbc30705593",
+ "materia": "Arte y Comunicación II",
+ "titulo": "Canto acompañado",
+ "sub": "Arte y Comunicación II · Misión 3 · Nivel 3",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Dani canta mañana en el centro cultural.",
+    "Está nerviosa y entusiasmada.",
+    "Su tío la va a acompañar con la guitarra.",
+    "Todavía no ensayaron juntos.",
+    "Y hay varias decisiones que conviene tomar antes de salir a escena."
+   ],
+   "contacto": {
+    "nombre": "Dani",
+    "emoji": "🧑‍🎤"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "Mañana canto en el centro cultural"
+    },
+    {
+     "yo": false,
+     "txt": "Mi tío lleva la guitarra 🎸"
+    },
+    {
+     "yo": true,
+     "txt": "¿Ya ensayaron juntos?"
+    },
+    {
+     "yo": true,
+     "txt": "Hay cosas para acordar antes"
+    }
+   ],
+   "titulo": "CANTO ACOMPAÑADO",
+   "sub": "voz y fondo en equipo"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "La tonalidad es la escala de base de una canción.",
+    "Si queda muy aguda o muy grave para quien canta, la guitarra puede tocarla en otra."
+   ],
+   "palabra": "Tonalidad",
+   "texto": "La escala de base en la que está armada una canción",
+   "emoji": "🔑"
+  },
+  {
+   "t": "dialogo",
+   "voz": [
+    "Escuchá el primer ensayo. Dani avisa que la parte alta no le sale.",
+    "El tío no le pide que empuje: propone tocar más abajo.",
+    "Y ella nota que ahora canta sin esfuerzo. El acompañamiento se adapta a la voz."
+   ],
+   "personas": [
+    {
+     "nombre": "Dani",
+     "emoji": "🧑‍🎤"
+    },
+    {
+     "nombre": "Tío",
+     "emoji": "🧔"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": 0,
+     "txt": "La parte alta no me sale"
+    },
+    {
+     "quien": 1,
+     "txt": "Probemos un poco más abajo"
+    },
+    {
+     "quien": 0,
+     "txt": "Así la canto sin esfuerzo"
+    }
+   ]
+  },
+  {
+   "t": "transforma",
+   "voz": [
+    "La misma canción puede vestirse de varias maneras. Con palmas queda desnuda y juguetona.",
+    "Rasgueada, tiene empuje.",
+    "Pulsando cuerda por cuerda se vuelve íntima.",
+    "Y con bombo gana fuerza de festival. La melodía es la misma."
+   ],
+   "titulo": "UNA CANCIÓN, CUATRO VESTIDOS",
+   "pasos": [
+    {
+     "txt": "Solo palmas"
+    },
+    {
+     "txt": "Guitarra rasgueada"
+    },
+    {
+     "txt": "Cuerdas pulsadas de a una"
+    },
+    {
+     "txt": "Guitarra y bombo"
+    }
+   ]
+  },
+  {
+   "t": "balanza",
+   "voz": [
+    "Para mañana tienen dos caminos. La guitarra sola deja la letra bien clara y se coordina rápido.",
+    "Una banda suena potente, pero pide más ensayo y puede tapar la voz.",
+    "Con un día de tiempo, pesa más lo simple."
+   ],
+   "izq": {
+    "cab": "GUITARRA SOLA",
+    "items": [
+     "deja oír la letra",
+     "fácil de coordinar"
+    ]
+   },
+   "der": {
+    "cab": "BANDA ENTERA",
+    "items": [
+     "mucho volumen",
+     "más ensayo"
+    ]
+   },
+   "gana": "izq"
+  },
+  {
+   "t": "orden",
+   "voz": [
+    "Armemos la agenda del día. Primero se afina la guitarra.",
+    "Después se prueba el sonido desde el lugar del público.",
+    "Se acuerda cómo empiezan. Y recién ahí salen a escena."
+   ],
+   "titulo": "EL DÍA DEL SHOW",
+   "items": [
+    {
+     "txt": "Afinar la guitarra",
+     "emoji": "🎸"
+    },
+    {
+     "txt": "Probar el sonido",
+     "emoji": "🔊"
+    },
+    {
+     "txt": "Acordar el comienzo",
+     "emoji": "🤝"
+    },
+    {
+     "txt": "Salir a cantar",
+     "emoji": "🌟"
+    }
+   ],
+   "relato": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "En pleno show, Dani se saltea un verso.",
+    "Pensá qué haría un buen acompañante.",
+    "Lo mejor es seguir y acomodarse a ella con suavidad, sin cortar la canción."
+   ],
+   "pregunta": "Dani se saltea un verso en pleno show. ¿Qué le conviene hacer al tío?",
+   "opciones": [
+    "Seguir y alcanzarla con suavidad",
+    "Frenar y retarla",
+    "Tocar más fuerte"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos malentendidos frecuentes.",
+    "Acompañar no es mandar: ambos se escuchan y se ajustan mutuamente.",
+    "Y el micrófono no resuelve todo, porque una guitarra muy alta también puede comerse las palabras."
+   ],
+   "items": [
+    {
+     "mal": "El que acompaña marca todo y la voz obedece",
+     "bien": "Se escuchan y se acomodan los dos"
+    },
+    {
+     "mal": "Si hay micrófono no importa el volumen",
+     "bien": "El balance igual hay que cuidarlo"
+    }
+   ]
+  },
+  {
+   "t": "vof",
+   "voz": [
+    "Verdadero o falso: callar la guitarra puede destacar una palabra.",
+    "Imaginá ese instante.",
+    "Es verdadero, porque al frenar el fondo toda la atención va a la voz."
+   ],
+   "afirmacion": "Los silencios del acompañamiento pueden hacer que una palabra importante se destaque",
+   "emoji": "🤫",
+   "verdadero": true,
+   "explicacion": "Cuando el fondo se calla, la atención va a la voz"
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Te toca ser productor. Falta decidir el final.",
+    "Pensá una manera de que el público entienda que terminó.",
+    "Podrían ir frenando de a poco y cerrar con un acorde largo."
+   ],
+   "texto": "Proponé cómo terminar la canción de Dani para que se note que se acabó.",
+   "segundos": 20,
+   "respuesta": "Por ejemplo: bajar la velocidad y cerrar con un último acorde largo",
+   "emoji": "🎬",
+   "titulo": "TU TURNO",
+   "sub": "un final claro"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Ya están listos.",
+    "La tonalidad se elige para la voz.",
+    "El fondo sostiene sin tapar.",
+    "El ensayo evita sustos.",
+    "Y los dos se escuchan.",
+    "Mañana Dani sube tranquila."
+   ],
+   "items": [
+    [
+     "TONALIDAD",
+     "cómoda para la voz"
+    ],
+    [
+     "FONDO",
+     "sostiene sin tapar"
+    ],
+    [
+     "ENSAYO",
+     "antes del show"
+    ],
+    [
+     "ESCUCHA",
+     "en las dos direcciones"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

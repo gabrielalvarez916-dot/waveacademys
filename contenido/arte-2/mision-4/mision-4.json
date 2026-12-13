@@ -1,0 +1,1648 @@
+{
+ "subject_id": "2f89a21c-f6a3-4e59-a456-42200a22c287",
+ "tema": 4,
+ "practica": "Actividades generales",
+ "examen_titulo": "Nivel jefe: melodía y armonía",
+ "niveles": {
+  "1": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "La escala",
+      "ejemplo": {
+       "motor": "teclado",
+       "p": {
+        "modo": "escala"
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí la respuesta que corresponde.",
+        "items": [
+         {
+          "cons": "Tocás las teclas blancas en orden desde un do hasta el siguiente. ¿Qué armaste?",
+          "ops": [
+           "Una escala",
+           "Un silencio",
+           "Un compás"
+          ],
+          "ayuda": "Son notas ordenadas por altura."
+         },
+         {
+          "cons": "Al subir por una escala, cada nota suena respecto de la anterior",
+          "ops": [
+           "más aguda",
+           "más larga",
+           "más fuerte"
+          ],
+          "ayuda": "Pensá en la altura."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Escala",
+        "texto": "Serie de notas ordenadas por altura que sirve como reserva de sonidos para construir melodías y acordes."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Una escala funciona como una caja de colores: de ahí se eligen las notas de una canción. No hace falta usarlas todas ni en orden. La nota de partida se siente como el lugar de reposo, al que la melodía suele regresar."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Notas ordenadas.",
+         "Hay una nota de reposo.",
+         "De ella salen las melodías."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Mayor y menor",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Dos maneras de ordenar",
+          "cols": [
+           "Modo",
+           "Cómo suele percibirse"
+          ],
+          "filas": [
+           [
+            "Mayor, por ejemplo desde do",
+            "Más luminoso"
+           ],
+           [
+            "Menor, por ejemplo desde la",
+            "Más sombrío"
+           ],
+           [
+            "Mismas teclas blancas",
+            "Cambia la nota de reposo"
+           ],
+           [
+            "Misma canción, otro modo",
+            "Cambia el carácter"
+           ]
+          ],
+          "cierre": "La impresión depende también de la velocidad y la costumbre."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿A qué modo se refiere cada frase?",
+        "items": [
+         [
+          "Escala que descansa en do, con teclas blancas",
+          0
+         ],
+         [
+          "Escala que descansa en la, con teclas blancas",
+          1
+         ],
+         [
+          "Suele sentirse más luminosa",
+          0
+         ],
+         [
+          "Suele sentirse más sombría",
+          1
+         ]
+        ],
+        "cajas": [
+         "Modo mayor",
+         "Modo menor"
+        ],
+        "cuantos": 4
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Modo",
+        "texto": "Manera particular de ordenar las distancias de una escala, que le da un carácter reconocible a la música."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Las mismas teclas pueden producir climas distintos según en cuál se descansa. Decir que mayor es alegre y menor es triste es una simplificación útil al principio, pero hay canciones rápidas en modo menor que invitan a bailar."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Cambia el reposo, cambia el clima.",
+         "Mayor: más luminoso.",
+         "No es una regla fija."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Tonos y semitonos",
+      "ejemplo": {
+       "motor": "recorrido",
+       "p": {
+        "items": [
+         {
+          "nombre": "Recorrer la escala de do",
+          "ficha": "🪜",
+          "est": [
+           [
+            "De do a mi",
+            "🎹",
+            "subir do, re y mi",
+            "dos pasos de un tono"
+           ],
+           [
+            "De mi a fa",
+            "🔸",
+            "pasar de mi a fa sin tecla negra",
+            "un semitono"
+           ],
+           [
+            "De fa a si",
+            "🎹",
+            "subir fa, sol, la y si",
+            "tres pasos de un tono"
+           ],
+           [
+            "De si a do",
+            "🔸",
+            "cerrar en el do agudo",
+            "el segundo semitono"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "completar_banco_x",
+       "p": {
+        "consigna": "Completá sobre la escala de do mayor.",
+        "items": [
+         {
+          "texto": "Entre mi y fa hay un [[semitono|tono|silencio]]."
+         },
+         {
+          "texto": "Entre do y re hay un [[tono|semitono|compás]]."
+         },
+         {
+          "texto": "La escala termina otra vez en [[do|fa|la]]."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Semitono",
+        "texto": "Distancia más pequeña entre dos teclas vecinas de un teclado, contando tanto blancas como negras."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Un tono equivale a dos semitonos. En el teclado se ve: entre do y re hay una tecla negra en el medio, así que es un tono; entre mi y fa no hay ninguna, así que es un semitono. Ese orden de distancias es el que define cada escala."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Un tono son dos semitonos.",
+         "Mi-fa y si-do: semitonos.",
+         "El orden arma la escala mayor."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Escala",
+      "definicion": "Es una sucesión ordenada de notas que se usa como base para componer música.",
+      "ejemplo": "Do, re, mi."
+     },
+     {
+      "concepto": "Modo mayor",
+      "definicion": "Es un orden de distancias que suele percibirse con un carácter más luminoso.",
+      "ejemplo": "Desde el do."
+     },
+     {
+      "concepto": "Modo menor",
+      "definicion": "Es un orden de distancias que suele percibirse con un carácter más sombrío.",
+      "ejemplo": "Desde el la."
+     },
+     {
+      "concepto": "Semitono",
+      "definicion": "Es la distancia más corta entre una tecla del piano y su vecina inmediata.",
+      "ejemplo": "De mi a fa."
+     }
+    ]
+   },
+   "carpeta": [
+    "Tenés una melodía en do mayor y la querés con un clima más sombrío. ¿Qué probarías y qué escucharías para decidir?",
+    "¿Por qué entre do y re se habla de un tono y entre mi y fa de un semitono? Usá el teclado para explicarlo.",
+    {
+     "tipo": "produccion",
+     "dificultad": 13,
+     "titulo": "Una escala hecha con botellas y agua",
+     "que_vas_a_crear": "Ocho recipientes afinados con agua que forman una escala y sirven para tocar una melodía corta.",
+     "consigna": "Cargá ocho botellas o vasos con distintas cantidades de agua hasta conseguir una escala y marcá sus distancias.",
+     "desafio": "Ajustar el agua de oído hasta ordenar ocho alturas y reconocer dónde quedan los semitonos.",
+     "materiales": [
+      "Ocho botellas o vasos iguales",
+      "agua",
+      "una cuchara de madera",
+      "cinta de papel y fibra",
+      "un teclado o aplicación de referencia"
+     ],
+     "pasos": [
+      {
+       "titulo": "La fila",
+       "texto": "Poné ocho recipientes iguales sobre una mesa firme, separados, lejos del borde y de cualquier aparato eléctrico.",
+       "imagen": "/assets/producciones/arte-2/m4-1-paso1.svg?v=098e99ce"
+      },
+      {
+       "titulo": "El agua",
+       "texto": "Cargá cantidades que vayan cambiando de a poco y golpeá suave cada uno para comparar sus alturas.",
+       "imagen": "/assets/producciones/arte-2/m4-1-paso2.svg?v=0e0643fa"
+      },
+      {
+       "titulo": "Las notas",
+       "texto": "Ajustá de oído con la referencia y pegá una etiqueta con el nombre de cada nota conseguida.",
+       "imagen": "/assets/producciones/arte-2/m4-1-paso3.svg?v=e3d7cc8d"
+      },
+      {
+       "titulo": "El palillo",
+       "texto": "Probá con la cuchara golpear siempre en el mismo lugar y con la misma fuerza para comparar bien.",
+       "imagen": "/assets/producciones/arte-2/m4-1-paso4.svg?v=085ca6f3"
+      },
+      {
+       "titulo": "Las distancias",
+       "texto": "Dibujá arriba arcos que muestren dónde hay un tono y dónde un semitono en tu escala.",
+       "imagen": "/assets/producciones/arte-2/m4-1-paso5.svg?v=a8be2c32"
+      },
+      {
+       "titulo": "La melodía",
+       "texto": "Poné un título, tocá una melodía de cinco notas y anotala para poder repetirla mañana.",
+       "imagen": "/assets/producciones/arte-2/m4-1-paso6.svg?v=fc126a38"
+      }
+     ],
+     "tu_version": "Elegís los recipientes, la melodía y cómo presentás tu escala.",
+     "revisa": [
+      "Las ocho alturas están ordenadas.",
+      "Cada recipiente tiene su etiqueta.",
+      "Los semitonos están marcados.",
+      "Tocaste y anotaste una melodía."
+     ],
+     "detalle": "¿Qué descubriste sobre la relación entre la cantidad de agua y la altura?",
+     "ejemplo_alt": "Ejemplo terminado: Una escala hecha con botellas y agua",
+     "ejemplo_pie": "Es un ejemplo para entender el proceso: tu obra lleva tus propias decisiones."
+    }
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "analizar",
+    "aplicar"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Probar que repose en la, en modo menor, y comparar escuchando si el clima cambió; también se puede bajar la velocidad.",
+     "Entre do y re hay una tecla negra en el medio, son dos semitonos; entre mi y fa no hay ninguna.",
+     "No hay una única solución. Revisá tu obra con la lista «Revisá antes de entregar»."
+    ]
+   }
+  },
+  "2": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Qué hace una melodía",
+      "ejemplo": {
+       "motor": "teclado",
+       "p": {
+        "modo": "melodia"
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí la respuesta que corresponde.",
+        "items": [
+         {
+          "cons": "Una idea musical avanza de nota en nota vecina. ¿Cómo se mueve?",
+          "ops": [
+           "Por grados",
+           "Por saltos grandes",
+           "No se mueve"
+          ],
+          "ayuda": "Son notas una al lado de la otra."
+         },
+         {
+          "cons": "Tu frase termina en una nota que deja ganas de seguir. ¿Qué probarías para cerrarla?",
+          "ops": [
+           "Volver a la nota de reposo",
+           "Cantarla más fuerte",
+           "Cambiar de instrumento"
+          ],
+          "ayuda": "Pensá dónde descansa la escala."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Frase musical",
+        "texto": "Tramo de melodía con sentido propio, parecido a una oración, que suele terminar con una pequeña pausa."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Para inventar una melodía no hace falta muchas notas. Se elige una idea de tres o cuatro, se la canta y se decide hacia dónde va. Los movimientos por notas vecinas resultan fáciles de cantar; un salto llama la atención."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Ideas cortas.",
+         "Pasos y saltos.",
+         "Un final que descansa."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Dibujar el contorno",
+      "ejemplo": {
+       "motor": "mapa_escucha",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "mapa_escucha_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Contorno melódico",
+        "texto": "Dibujo que forma una melodía según sube, baja o se mantiene a lo largo del tiempo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Antes de pensar en nombres de notas se puede dibujar la forma que querés: una subida suave, un salto y una bajada. Después se buscan en el instrumento los sonidos que la cumplen. Es una manera práctica de empezar a componer."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Arco: sube y baja.",
+         "Escalera: avanza de a poco.",
+         "Línea recta: repite la nota."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Repetir y variar",
+      "ejemplo": {
+       "motor": "forma_musical",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "forma_musical_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Motivo",
+        "texto": "Idea musical muy breve y reconocible que puede repetirse o transformarse para construir una melodía."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Una melodía sin repeticiones cuesta recordarla, y una que solo repite aburre. El equilibrio está en presentar un motivo, volver a él y cambiar algo: el final, la altura o el ritmo. Así quien escucha reconoce y a la vez se sorprende."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Presentar la idea.",
+         "Repetirla.",
+         "Cambiar un detalle."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Frase",
+      "definicion": "Es un tramo de la melodía que tiene sentido y se cierra con una pausa.",
+      "ejemplo": "Un verso cantado."
+     },
+     {
+      "concepto": "Grado conjunto",
+      "definicion": "Es el movimiento de una melodía entre notas que están una al lado de otra.",
+      "ejemplo": "Do, re, mi."
+     },
+     {
+      "concepto": "Salto",
+      "definicion": "Es el paso de una nota a otra alejada, que suele llamar la atención.",
+      "ejemplo": "De do a sol."
+     },
+     {
+      "concepto": "Motivo",
+      "definicion": "Es una idea breve que reaparece igual o cambiada a lo largo de una obra.",
+      "ejemplo": "Cuatro notas que vuelven."
+     }
+    ]
+   },
+   "carpeta": [
+    "Tu melodía suena como una escala sin gracia. Proponé dos cambios concretos para que se recuerde.",
+    "Dibujaste un contorno que sube de a poco y cae de golpe. ¿Qué sensación puede producir y por qué?",
+    {
+     "tipo": "produccion",
+     "dificultad": 14,
+     "titulo": "Tu melodía dibujada y tocada",
+     "que_vas_a_crear": "Una lámina con una melodía propia de dos frases, con su contorno a la vista y probada en un instrumento.",
+     "consigna": "Inventá una idea de cuatro notas, repetila con otro final y mostrá su forma en una lámina.",
+     "desafio": "Componer con motivo, variación y reposo, y lograr que el dibujo coincida con lo que se oye.",
+     "materiales": [
+      "Hoja",
+      "regla",
+      "fibras",
+      "un teclado, una flauta o las botellas de la lección anterior"
+     ],
+     "pasos": [
+      {
+       "titulo": "Los renglones",
+       "texto": "Trazá cinco renglones parejos, uno por cada nota que vas a usar en tu composición.",
+       "imagen": "/assets/producciones/arte-2/m4-2-paso1.svg?v=cb2c9df2"
+      },
+      {
+       "titulo": "Los nombres",
+       "texto": "Escribí a la izquierda do, re, mi, fa y sol, desde el renglón de abajo hacia arriba.",
+       "imagen": "/assets/producciones/arte-2/m4-2-paso2.svg?v=13037772"
+      },
+      {
+       "titulo": "La idea",
+       "texto": "Probá en el instrumento una idea de cuatro notas y marcá un punto por cada una, en orden.",
+       "imagen": "/assets/producciones/arte-2/m4-2-paso3.svg?v=411e0ee1"
+      },
+      {
+       "titulo": "La variación",
+       "texto": "Volvé a escribir el comienzo de la idea a la derecha y cambiá la última nota por otra.",
+       "imagen": "/assets/producciones/arte-2/m4-2-paso4.svg?v=57ee722d"
+      },
+      {
+       "titulo": "El reposo",
+       "texto": "Uní los puntos para ver el contorno y agregá al final la nota de descanso en otro color.",
+       "imagen": "/assets/producciones/arte-2/m4-2-paso5.svg?v=3a21bdda"
+      },
+      {
+       "titulo": "La presentación",
+       "texto": "Poné el título, separá las dos frases con una línea y tocalas para alguien sin frenar.",
+       "imagen": "/assets/producciones/arte-2/m4-2-paso6.svg?v=2eeee5a3"
+      }
+     ],
+     "tu_version": "Elegís las notas, el ritmo y el nombre de tu melodía.",
+     "revisa": [
+      "Hay una idea que se repite.",
+      "El segundo final es distinto.",
+      "Termina en reposo.",
+      "El dibujo coincide con lo que suena."
+     ],
+     "detalle": "¿Qué nota cambiaste después de escucharla y por qué?",
+     "ejemplo_alt": "Ejemplo terminado: Tu melodía dibujada y tocada",
+     "ejemplo_pie": "Es un ejemplo para entender el proceso: tu obra lleva tus propias decisiones."
+    }
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "analizar",
+    "aplicar"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Armar un motivo corto que se repita y agregar un salto o variar el final de la segunda repetición.",
+     "Puede dar la idea de tensión que crece y de un final sorpresivo, por el salto hacia abajo.",
+     "No hay una única solución. Revisá tu obra con la lista «Revisá antes de entregar»."
+    ]
+   }
+  },
+  "3": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Armar un acorde",
+      "ejemplo": {
+       "motor": "acordes",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "acordes_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Fundamental",
+        "texto": "Nota sobre la que se construye un acorde y que habitualmente le da su nombre."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Para formar una tríada se toma una nota, se saltea la siguiente de la escala y se agrega la que viene, dos veces. Desde do quedan do, mi y sol. La distancia entre las dos primeras decide si el acorde es mayor o menor."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Tres notas alternadas.",
+         "La fundamental le da nombre.",
+         "La tercera define mayor o menor."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Los intervalos",
+      "ejemplo": {
+       "motor": "teclado",
+       "p": {
+        "modo": "intervalo"
+       }
+      },
+      "ejercicio": {
+       "motor": "teclado_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Intervalo",
+        "texto": "Distancia de altura entre dos notas, que se cuenta incluyendo tanto la primera como la última."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "De do a mi hay una tercera porque se cuentan do, re y mi. De do a sol, una quinta. De do a re es una segunda, de do a fa una cuarta y de un do al siguiente, una octava. Con terceras se arman los acordes."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Se cuentan las dos puntas.",
+         "Tercera: tres nombres de nota.",
+         "Octava: la misma nota más aguda."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Encadenar acordes",
+      "ejemplo": {
+       "motor": "recorrido",
+       "p": {
+        "items": [
+         {
+          "nombre": "Una vuelta de tres acordes",
+          "ficha": "🔗",
+          "est": [
+           [
+            "Do",
+            "🏠",
+            "empezar en el acorde de reposo",
+            "sensación de casa"
+           ],
+           [
+            "Fa",
+            "🚶",
+            "pasar al acorde de fa",
+            "una salida"
+           ],
+           [
+            "Sol",
+            "⚡",
+            "seguir con el acorde de sol",
+            "tensión que pide volver"
+           ],
+           [
+            "Do",
+            "🏠",
+            "regresar al primero",
+            "sensación de cierre"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Querés una vuelta que salga de casa y regrese. Ordená los acordes en do mayor.",
+        "items": [
+         {
+          "lista": [
+           "Do para empezar",
+           "Fa para salir",
+           "Sol para generar tensión",
+           "Do para cerrar"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Progresión",
+        "texto": "Sucesión de acordes en un orden determinado, que genera sensaciones de movimiento, tensión y descanso."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Los acordes no suenan aislados: cada uno prepara al siguiente. Con los construidos sobre la primera, cuarta y quinta nota de la escala se acompañan muchísimas canciones populares. Probar otro orden cambia la historia que cuentan."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Reposo, salida, tensión, regreso.",
+         "En do: do, fa y sol.",
+         "El orden importa."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Tríada",
+      "definicion": "Es un acorde de tres notas tomadas de la escala salteando una entre cada una.",
+      "ejemplo": "Do, mi, sol."
+     },
+     {
+      "concepto": "Tercera",
+      "definicion": "Es el intervalo que abarca tres nombres de nota contando la de partida.",
+      "ejemplo": "De do a mi."
+     },
+     {
+      "concepto": "Quinta",
+      "definicion": "Es el intervalo que abarca cinco nombres de nota contando las dos puntas.",
+      "ejemplo": "De do a sol."
+     },
+     {
+      "concepto": "Progresión",
+      "definicion": "Es una cadena ordenada de acordes que se repite para sostener una canción.",
+      "ejemplo": "Do, fa, sol, do."
+     }
+    ]
+   },
+   "carpeta": [
+    "Explicá cómo armás el acorde de sol usando las notas de la escala de do mayor.",
+    "Una vuelta termina en sol y el público queda esperando. ¿Qué pasa y cómo lo resolverías?",
+    {
+     "tipo": "produccion",
+     "dificultad": 15,
+     "titulo": "Un teclado de cartón para armar acordes",
+     "que_vas_a_crear": "Un teclado de cartón a escala con tres acordes marcados por color y una tarjeta con su vuelta.",
+     "consigna": "Construí una octava de teclado, ubicá los acordes de do, fa y sol y explicale la vuelta a otra persona.",
+     "desafio": "Reproducir la disposición real de las teclas y construir tres tríadas salteando notas de la escala.",
+     "materiales": [
+      "Cartón",
+      "regla",
+      "fibra negra",
+      "fibras de tres colores",
+      "tijera"
+     ],
+     "pasos": [
+      {
+       "titulo": "La base",
+       "texto": "Cortá un rectángulo de cartón lo bastante ancho para que entren ocho teclas blancas iguales.",
+       "imagen": "/assets/producciones/arte-2/m4-3-paso1.svg?v=0b9ae066"
+      },
+      {
+       "titulo": "Las teclas",
+       "texto": "Dibujá las ocho blancas y agregá las negras de a dos y de a tres, como en un piano.",
+       "imagen": "/assets/producciones/arte-2/m4-3-paso2.svg?v=a5fa46b5"
+      },
+      {
+       "titulo": "Los nombres",
+       "texto": "Escribí el nombre de cada tecla blanca, empezando en do, y controlá que no falte ninguna.",
+       "imagen": "/assets/producciones/arte-2/m4-3-paso3.svg?v=8e7b7692"
+      },
+      {
+       "titulo": "El primer acorde",
+       "texto": "Marcá en rojo do, mi y sol, salteando siempre una tecla blanca entre nota y nota.",
+       "imagen": "/assets/producciones/arte-2/m4-3-paso4.svg?v=d2439d2d"
+      },
+      {
+       "titulo": "Los otros dos",
+       "texto": "Con azul marcá fa, la y do; con verde sol, si y re, siguiendo la misma regla.",
+       "imagen": "/assets/producciones/arte-2/m4-3-paso5.svg?v=eb8d30dc"
+      },
+      {
+       "titulo": "La vuelta",
+       "texto": "Armá una tarjeta con el orden do, fa, sol y do, y enseñá a tocarla señalando los colores.",
+       "imagen": "/assets/producciones/arte-2/m4-3-paso6.svg?v=a17b9963"
+      }
+     ],
+     "tu_version": "Elegís el tamaño, los colores y el orden de tu vuelta.",
+     "revisa": [
+      "Las negras están bien ubicadas.",
+      "Cada acorde tiene tres notas.",
+      "La tarjeta muestra el orden.",
+      "Otra persona pudo seguirla."
+     ],
+     "detalle": "¿Qué orden de acordes te dio más sensación de final?",
+     "ejemplo_alt": "Ejemplo terminado: Un teclado de cartón para armar acordes",
+     "ejemplo_pie": "Es un ejemplo para entender el proceso: tu obra lleva tus propias decisiones."
+    }
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "analizar",
+    "aplicar"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Desde sol se toma sol, se saltea la, se toma si, se saltea do y se toma re: sol, si, re.",
+     "Sol genera tensión; se resuelve agregando el acorde de do, que es el reposo.",
+     "No hay una única solución. Revisá tu obra con la lista «Revisá antes de entregar»."
+    ]
+   }
+  },
+  "4": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Un patrón para acompañar",
+      "ejemplo": {
+       "motor": "ostinato",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "ostinato_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Patrón de acompañamiento",
+        "texto": "Figura rítmica que se repite mientras cambian los acordes y da estabilidad a la melodía."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Elegir un patrón evita que cada acorde suene de una forma distinta. Conviene empezar por uno simple, sostenerlo sin apurarse y recién después sumar golpes. En una grilla se ve en qué momento cae cada uno antes de tocarlo."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Simple y parejo.",
+         "No cambia con el acorde.",
+         "Se practica solo antes."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "En bloque o desarmado",
+      "ejemplo": {
+       "motor": "acordes",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí la respuesta que corresponde.",
+        "items": [
+         {
+          "cons": "Tocás do, mi y sol una después de otra, en vez de juntas. ¿Cómo estás tocando el acorde?",
+          "ops": [
+           "Arpegiado",
+           "En bloque",
+           "En silencio"
+          ],
+          "ayuda": "Las notas van de a una."
+         },
+         {
+          "cons": "Para un estribillo con mucha fuerza, ¿qué manera suele sumar más peso?",
+          "ops": [
+           "Las tres notas juntas",
+           "Una sola nota muy bajita",
+           "No tocar nada"
+          ],
+          "ayuda": "Pensá en cuántas suenan a la vez."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Arpegio",
+        "texto": "Manera de tocar un acorde haciendo sonar sus notas una después de otra en lugar de juntas."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "El mismo acorde acompaña distinto según cómo se toque. En bloque suena firme y marca el pulso; desarmado en arpegio resulta más fluido y suave. Se puede usar uno en las estrofas y el otro en el estribillo para diferenciarlos."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Bloque: firme.",
+         "Arpegio: fluido.",
+         "Elegir según la sección."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "El compás del acompañamiento",
+      "ejemplo": {
+       "motor": "ritmo",
+       "p": {
+        "compas": "3"
+       }
+      },
+      "ejercicio": {
+       "motor": "ritmo_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Compás ternario",
+        "texto": "Agrupación de tres pulsos en la que el primero se siente más fuerte, como ocurre en un vals."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "El acompañamiento tiene que respetar el compás de la melodía. En un vals suele tocarse el bajo en el primer tiempo y el acorde en los otros dos. Si el patrón agrupa de otra manera, la voz y el instrumento parecen ir por caminos separados."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Tres pulsos por compás.",
+         "El primero es fuerte.",
+         "El acorde cambia al empezar un compás."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Patrón",
+      "definicion": "Es una figura que se repite igual y sirve de sostén al acompañar.",
+      "ejemplo": "Bajo y dos acordes."
+     },
+     {
+      "concepto": "Acorde en bloque",
+      "definicion": "Es hacer sonar todas las notas de un acorde exactamente al mismo tiempo.",
+      "ejemplo": "Un rasgueo seco."
+     },
+     {
+      "concepto": "Arpegio",
+      "definicion": "Es tocar las notas de un acorde separadas, una detrás de la otra.",
+      "ejemplo": "Do, mi, sol subiendo."
+     },
+     {
+      "concepto": "Cambio de acorde",
+      "definicion": "Es el momento en que se pasa a otro acorde, normalmente al iniciar un compás.",
+      "ejemplo": "En el tiempo uno."
+     }
+    ]
+   },
+   "carpeta": [
+    "Compará un acompañamiento en bloque con uno en arpegio para una canción de cuna. ¿Cuál elegís?",
+    "En un vals, tu patrón agrupa de a cuatro. ¿Qué problema aparece y cómo lo corregís?",
+    {
+     "tipo": "produccion",
+     "dificultad": 16,
+     "titulo": "Tu canción corta con acompañamiento",
+     "que_vas_a_crear": "Una partitura propia de cuatro compases de vals con acordes, melodía y patrón, tocada entre dos.",
+     "consigna": "Uní lo aprendido: componé cuatro compases, elegí sus acordes y definí cómo acompañarlos.",
+     "desafio": "Coordinar melodía, acordes y patrón en el mismo compás y comprobar que funcionen tocando juntos.",
+     "materiales": [
+      "Hoja apaisada",
+      "regla",
+      "fibras",
+      "tu teclado de cartón o uno real",
+      "otra persona"
+     ],
+     "pasos": [
+      {
+       "titulo": "Los compases",
+       "texto": "Trazá tres barras para obtener cuatro compases del mismo ancho, pensados en tres pulsos cada uno.",
+       "imagen": "/assets/producciones/arte-2/m4-4-paso1.svg?v=7805b0fb"
+      },
+      {
+       "titulo": "Los acordes",
+       "texto": "Escribí arriba de cada compás un acorde, empezando y terminando en do para que cierre.",
+       "imagen": "/assets/producciones/arte-2/m4-4-paso2.svg?v=a632b614"
+      },
+      {
+       "titulo": "La melodía",
+       "texto": "Inventá la voz eligiendo para el primer pulso una nota que pertenezca al acorde de ese compás.",
+       "imagen": "/assets/producciones/arte-2/m4-4-paso3.svg?v=7e1a478b"
+      },
+      {
+       "titulo": "El patrón",
+       "texto": "Dibujá tres casilleros por compás y pintá el primero, que es donde cae el golpe fuerte.",
+       "imagen": "/assets/producciones/arte-2/m4-4-paso4.svg?v=50584132"
+      },
+      {
+       "titulo": "La manera",
+       "texto": "Anotá debajo de cada compás si el acorde va en bloque o en arpegio, buscando que haya algún contraste.",
+       "imagen": "/assets/producciones/arte-2/m4-4-paso5.svg?v=bb992687"
+      },
+      {
+       "titulo": "La interpretación",
+       "texto": "Poné el título y el compás, y tocala entre dos: una persona hace la melodía y la otra acompaña. Después corregí.",
+       "imagen": "/assets/producciones/arte-2/m4-4-paso6.svg?v=f48a057c"
+      }
+     ],
+     "tu_version": "Elegís los acordes del medio, la melodía y la manera de acompañar.",
+     "revisa": [
+      "Hay cuatro compases de tres pulsos.",
+      "Empieza y termina en do.",
+      "El patrón está indicado.",
+      "La tocaron entre dos."
+     ],
+     "detalle": "¿Qué compás cambiaste después de tocarlo juntos?",
+     "ejemplo_alt": "Ejemplo terminado: Tu canción corta con acompañamiento",
+     "ejemplo_pie": "Es un ejemplo para entender el proceso: tu obra lleva tus propias decisiones."
+    }
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "analizar",
+    "aplicar"
+   ],
+   "soluciones": {
+    "carpeta": [
+     "El arpegio, porque las notas sueltas suenan más suaves y fluidas; el bloque marca demasiado.",
+     "El acento no coincide con la melodía; hay que agrupar de a tres con el primero más fuerte.",
+     "No hay una única solución. Revisá tu obra con la lista «Revisá antes de entregar»."
+    ]
+   }
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "table_fill",
+    "p": "[[comparativa]] Completá con TONO o SEMITONO la distancia entre cada par de teclas.",
+    "o": {
+     "columnas": [
+      "De",
+      "Distancia"
+     ],
+     "filas": [
+      [
+       "mi a fa",
+       ""
+      ],
+      [
+       "fa a sol",
+       ""
+      ]
+     ]
+    },
+    "r": {
+     "celdas": {
+      "1|Distancia": [
+       "semitono"
+      ],
+      "2|Distancia": [
+       "tono"
+      ]
+     }
+    },
+    "e": "Depende de si hay tecla negra en medio.",
+    "n": "aplicar"
+   },
+   {
+    "t": "short_answer",
+    "p": "[[melodia:60,62,64,65]] Escuchá el comienzo de una escala y tocalo en el teclado.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "Do Re Mi Fa"
+     ]
+    },
+    "e": "Cuatro notas vecinas.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Uní cada idea sobre escalas con su ejemplo.",
+    "o": {
+     "izquierda": [
+      "Reposo en do mayor",
+      "Un semitono",
+      "Un tono",
+      "Reposo en la menor"
+     ],
+     "derecha": [
+      "la nota do",
+      "de si a do",
+      "de do a re",
+      "la nota la"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Reposo en do mayor": "la nota do",
+      "Un semitono": "de si a do",
+      "Un tono": "de do a re",
+      "Reposo en la menor": "la nota la"
+     }
+    },
+    "e": "Cada ejemplo muestra un concepto.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "Sofía toca las teclas blancas y siempre descansa en la. ¿Qué escala está usando?",
+    "o": [
+     "La menor",
+     "Ninguna",
+     "Do mayor"
+    ],
+    "r": {
+     "correcta": "La menor"
+    },
+    "e": "El reposo define el modo.",
+    "n": "analizar"
+   }
+  ],
+  "2": [
+   {
+    "t": "tap_text",
+    "p": "[[error]] Nahuel da consejos para inventar una melodía. Tocá el consejo que no ayuda.",
+    "o": {
+     "segmentos": [
+      "Empezá con una idea de pocas notas.",
+      "Repetila y cambiá el final.",
+      "Usá una nota distinta cada vez y nunca repitas nada.",
+      "Cerrá en la nota de reposo."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "Sin repetición cuesta recordar.",
+    "n": "error"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] Uní cada decisión al componer con su efecto probable.",
+    "o": {
+     "izquierda": [
+      "Terminar en la nota de reposo",
+      "Dar un salto grande",
+      "Avanzar por notas vecinas",
+      "Repetir el motivo"
+     ],
+     "derecha": [
+      "llama la atención",
+      "resulta fácil de cantar",
+      "ayuda a recordarlo",
+      "sensación de final"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Terminar en la nota de reposo": "sensación de final",
+      "Dar un salto grande": "llama la atención",
+      "Avanzar por notas vecinas": "resulta fácil de cantar",
+      "Repetir el motivo": "ayuda a recordarlo"
+     }
+    },
+    "e": "Cada recurso produce algo.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "En el cuaderno de una compañera hay varias frases. ¿Cada movimiento es por grado o por salto?",
+    "o": {
+     "elementos": [
+      "De do a re",
+      "De fa a mi",
+      "De mi a si",
+      "De do a la"
+     ],
+     "categorias": [
+      "Por grado",
+      "Por salto"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "De do a re": "Por grado",
+      "De do a la": "Por salto",
+      "De fa a mi": "Por grado",
+      "De mi a si": "Por salto"
+     }
+    },
+    "e": "Vecinas o alejadas.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "Una idea de cuatro notas que vuelve varias veces en una canción se llama ___.",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "motivo",
+       "un motivo",
+       "el motivo"
+      ]
+     ]
+    },
+    "e": "Es la semilla de la melodía.",
+    "n": "aplicar"
+   }
+  ],
+  "3": [
+   {
+    "t": "multi_select",
+    "p": "[[chequeo]] Lautaro dice que armó el acorde de do. ¿Qué notas tienen que estar?",
+    "o": [
+     "Fa",
+     "Mi",
+     "Sol",
+     "Do"
+    ],
+    "r": {
+     "correctas": [
+      "Do",
+      "Mi",
+      "Sol"
+     ]
+    },
+    "e": "Se salta una nota de la escala.",
+    "n": "aplicar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Ordená cómo construir una tríada desde una nota cualquiera de la escala.",
+    "o": [
+     "Tocar las tres juntas",
+     "Elegir la fundamental",
+     "Saltear una y sumar la tercera",
+     "Saltear otra y sumar la quinta"
+    ],
+    "r": {
+     "orden": [
+      "Elegir la fundamental",
+      "Saltear una y sumar la tercera",
+      "Saltear otra y sumar la quinta",
+      "Tocar las tres juntas"
+     ]
+    },
+    "e": "Siempre salteando una.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[forma:ABA]] Escuchá la pieza: la vuelta de acordes cambia y después regresa. ¿Cuál es su forma?",
+    "o": [
+     "AB",
+     "ABACA",
+     "ABA"
+    ],
+    "r": {
+     "correcta": "ABA"
+    },
+    "e": "La primera idea vuelve.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "Tu canción en do suena en tensión sobre el acorde de sol y querés cerrarla. ¿A cuál vas?",
+    "o": [
+     "A sol otra vez",
+     "A do",
+     "A ninguno"
+    ],
+    "r": {
+     "correcta": "A do"
+    },
+    "e": "El reposo está en la casa.",
+    "n": "aplicar"
+   }
+  ],
+  "4": [
+   {
+    "t": "classify",
+    "p": "[[balanza]] ¿Conviene un patrón muy complicado para acompañar a alguien que recién aprende a cantar? Pesá cada argumento.",
+    "o": {
+     "elementos": [
+      "Quien toca practica coordinación",
+      "La voz puede perder el pulso",
+      "Suena más variado",
+      "Cuesta sostenerlo parejo"
+     ],
+     "categorias": [
+      "A favor",
+      "En contra"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Suena más variado": "A favor",
+      "Quien toca practica coordinación": "A favor",
+      "La voz puede perder el pulso": "En contra",
+      "Cuesta sostenerlo parejo": "En contra"
+     }
+    },
+    "e": "El apoyo tiene que ser claro.",
+    "n": "analizar"
+   },
+   {
+    "t": "short_answer",
+    "p": "[[dictado:1,1,1]] Escuchá el compás de vals y armalo con las figuras.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "negra negra negra"
+     ]
+    },
+    "e": "Tres pulsos iguales.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "En una balada querés un fondo fluido y suave para la estrofa. ¿Cómo tocás los acordes?",
+    "o": [
+     "En bloques muy fuertes",
+     "Sin ningún orden",
+     "Arpegiados"
+    ],
+    "r": {
+     "correcta": "Arpegiados"
+    },
+    "e": "Las notas sueltas suavizan.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tokens",
+    "p": "Armá la regla sobre cuándo cambiar de acorde al acompañar.",
+    "o": {
+     "fichas": [
+      "compás",
+      "suele cambiar",
+      "al empezar",
+      "El acorde",
+      "un nuevo"
+     ]
+    },
+    "r": {
+     "soluciones": [
+      [
+       "El acorde",
+       "suele cambiar",
+       "al empezar",
+       "un nuevo",
+       "compás"
+      ]
+     ]
+    },
+    "e": "El tiempo uno organiza.",
+    "n": "aplicar"
+   }
+  ],
+  "5": [
+   {
+    "t": "short_answer",
+    "p": "[[dictado:2,1]] Escuchá este compás de acompañamiento ternario y escribilo con figuras.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "blanca negra"
+     ]
+    },
+    "e": "Dos pulsos y uno.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Uní cada momento de una composición propia con la herramienta que usás.",
+    "o": {
+     "izquierda": [
+      "Elegir las notas",
+      "Dar forma a la idea",
+      "Sostenerla por debajo",
+      "Ordenar los golpes"
+     ],
+     "derecha": [
+      "escala",
+      "melodía",
+      "acordes",
+      "patrón rítmico"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Elegir las notas": "escala",
+      "Dar forma a la idea": "melodía",
+      "Sostenerla por debajo": "acordes",
+      "Ordenar los golpes": "patrón rítmico"
+     }
+    },
+    "e": "Cada herramienta tiene su momento.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "Una melodía suena desordenada sobre los acordes. ¿Qué conviene revisar?",
+    "o": [
+     "La marca del instrumento",
+     "Que ambas usen el mismo compás",
+     "Que las notas de los tiempos fuertes combinen",
+     "El color de la partitura"
+    ],
+    "r": {
+     "correctas": [
+      "Que ambas usen el mismo compás",
+      "Que las notas de los tiempos fuertes combinen"
+     ]
+    },
+    "e": "Ritmo y notas tienen que encontrarse.",
+    "n": "analizar"
+   },
+   {
+    "t": "keywords",
+    "p": "Un amigo dice que toda canción en modo menor es triste. Respondele con un argumento.",
+    "o": {
+     "ayuda": "Escribí dos o tres oraciones."
+    },
+    "r": "Debe decir que el modo influye pero no alcanza: la velocidad, el ritmo, la letra y la costumbre también cambian lo que se percibe.",
+    "e": "El carácter depende de varios factores.",
+    "n": "analizar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "Tocás todas las teclas blancas de do a do en orden. ¿Qué escala es?",
+    "o": [
+     "Una octava de silencios",
+     "Do mayor",
+     "La menor"
+    ],
+    "r": {
+     "correcta": "Do mayor"
+    },
+    "e": "Empieza y reposa en do.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "true_false",
+    "p": "Entre mi y fa hay un semitono porque no existe tecla negra entre ellas.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Verdadero"
+    },
+    "e": "Son teclas vecinas.",
+    "n": "analizar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "short_answer",
+    "p": "En el teclado vas de do a re pasando por la tecla negra, dos semitonos en total. ¿Cómo se llama esa distancia?",
+    "o": {},
+    "r": {
+     "acepta": [
+      "tono",
+      "un tono",
+      "el tono"
+     ]
+    },
+    "e": "Dos semitonos suman un tono.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "Dibujaste un arco para tu melodía. ¿Qué tienen que hacer las notas?",
+    "o": [
+     "Callarse",
+     "Repetir una sola",
+     "Subir y después bajar"
+    ],
+    "r": {
+     "correcta": "Subir y después bajar"
+    },
+    "e": "El contorno guía las notas.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "matching",
+    "p": "Uní cada recurso de composición con lo que logra.",
+    "o": {
+     "izquierda": [
+      "Repetir el motivo",
+      "Variar el final",
+      "Pausa al final",
+      "Nota de reposo"
+     ],
+     "derecha": [
+      "cerrar la idea",
+      "que se recuerde",
+      "separar frases",
+      "que sorprenda"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Repetir el motivo": "que se recuerde",
+      "Variar el final": "que sorprenda",
+      "Pausa al final": "separar frases",
+      "Nota de reposo": "cerrar la idea"
+     }
+    },
+    "e": "Cada recurso aporta.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "true_false",
+    "p": "Para inventar una melodía es obligatorio usar todas las notas de la escala.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "Alcanza con pocas.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "¿Qué intervalo hay de do a sol contando las dos puntas?",
+    "o": [
+     "Una quinta",
+     "Una octava",
+     "Una tercera"
+    ],
+    "r": {
+     "correcta": "Una quinta"
+    },
+    "e": "Do, re, mi, fa, sol.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "ordering",
+    "p": "Ordená esta vuelta que sale del reposo, genera tensión y regresa.",
+    "o": [
+     "Fa",
+     "Do",
+     "Sol",
+     "Do"
+    ],
+    "r": {
+     "orden": [
+      "Do",
+      "Fa",
+      "Sol",
+      "Do"
+     ]
+    },
+    "e": "La tensión va antes del regreso.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multi_select",
+    "p": "¿Cuáles de estas notas forman el acorde de fa?",
+    "o": [
+     "Do",
+     "Fa",
+     "Sol",
+     "La"
+    ],
+    "r": {
+     "correctas": [
+      "Fa",
+      "La",
+      "Do"
+     ]
+    },
+    "e": "Salteando una desde fa.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "Las notas del acorde suenan de a una, subiendo. ¿Cómo se llama esa manera?",
+    "o": [
+     "Canon",
+     "Bloque",
+     "Arpegio"
+    ],
+    "r": {
+     "correcta": "Arpegio"
+    },
+    "e": "Desarmado.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "short_answer",
+    "p": "En un vals, ¿cuántos pulsos tiene cada compás?",
+    "o": {},
+    "r": {
+     "acepta": [
+      "3",
+      "tres"
+     ]
+    },
+    "e": "Es ternario.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "keywords",
+    "p": "Vas a acompañar a una cantante. Explicá cómo elegirías el patrón.",
+    "o": {
+     "ayuda": "Escribí una o dos frases."
+    },
+    "r": {
+     "grupos": [
+      [
+       "compas",
+       "compás",
+       "pulso"
+      ],
+      [
+       "simple",
+       "parejo",
+       "voz",
+       "tapar",
+       "suave"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "Respetar compás y voz.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "true_false",
+    "p": "El patrón de acompañamiento puede cambiar entre la estrofa y el estribillo para diferenciarlos.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Verdadero"
+    },
+    "e": "Ayuda a marcar la forma.",
+    "n": "analizar"
+   }
+  ]
+ ],
+ "actualizar_preguntas": true
+}

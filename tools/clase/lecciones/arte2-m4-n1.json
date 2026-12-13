@@ -1,0 +1,253 @@
+{
+ "slug": "arte2-m4-n1",
+ "step_id": "e0624528-d997-429b-a917-a13ae6bd2b94",
+ "materia": "Arte y Comunicación II",
+ "titulo": "Escalas y modos",
+ "sub": "Arte y Comunicación II · Misión 4 · Nivel 1",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Santi encontró un teclado olvidado en el placard.",
+    "Lo enchufa y prueba.",
+    "Aprieta teclas al azar y le suena a cualquier cosa.",
+    "Lo que le falta es elegir un grupo de notas.",
+    "Para eso existen las escalas."
+   ],
+   "contacto": {
+    "nombre": "Santi",
+    "emoji": "🧑"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "Encontré un teclado viejo en casa"
+    },
+    {
+     "yo": false,
+     "txt": "Toco cualquier cosa y suena raro 😅"
+    },
+    {
+     "yo": true,
+     "txt": "Falta elegir las notas"
+    },
+    {
+     "yo": true,
+     "txt": "Te presento las escalas"
+    }
+   ],
+   "titulo": "ESCALAS Y MODOS",
+   "sub": "elegir de dónde salen las notas"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "La tónica es la nota centro de una escala.",
+    "Cuando una melodía llega a ella, se siente que volvió a casa."
+   ],
+   "palabra": "Tónica",
+   "texto": "La nota que hace de centro y de descanso en una escala",
+   "emoji": "🏠"
+  },
+  {
+   "t": "pasos",
+   "voz": [
+    "Guiemos a Santi.",
+    "Primero busca un par de teclas negras.",
+    "La blanca que queda justo a la izquierda es el do.",
+    "Desde ahí sube tocando una blanca tras otra.",
+    "Y frena cuando aparece el próximo do."
+   ],
+   "titulo": "LA PRIMERA ESCALA DE SANTI",
+   "items": [
+    {
+     "txt": "Buscar dos negras juntas",
+     "emoji": "⚫"
+    },
+    {
+     "txt": "Ubicar el do a su izquierda",
+     "emoji": "👈"
+    },
+    {
+     "txt": "Subir de blanca en blanca",
+     "emoji": "🪜"
+    },
+    {
+     "txt": "Frenar en el siguiente do",
+     "emoji": "🛑"
+    }
+   ]
+  },
+  {
+   "t": "escala",
+   "voz": [
+    "Santi descubre además cómo está ordenado el instrumento. Las teclas de la izquierda suenan graves.",
+    "Las del centro quedan en una zona media.",
+    "Hacia la derecha se vuelven cada vez más agudas."
+   ],
+   "titulo": "CUANTO MÁS A LA DERECHA",
+   "items": [
+    {
+     "txt": "Primera tecla",
+     "emoji": "⬅️",
+     "valor": 1
+    },
+    {
+     "txt": "Teclas del medio",
+     "emoji": "⏺️",
+     "valor": 3
+    },
+    {
+     "txt": "Última tecla",
+     "emoji": "➡️",
+     "valor": 5
+    }
+   ]
+  },
+  {
+   "t": "antesdespues",
+   "voz": [
+    "Compará el antes y el después. Antes apretaba de los doce sonidos posibles sin ningún centro.",
+    "Ahora usa siete notas elegidas y tiene un lugar donde aterrizar. De golpe, lo que improvisa suena a música."
+   ],
+   "antes": {
+    "cab": "TECLAS AL AZAR",
+    "emoji": "🎲",
+    "texto": "doce sonidos mezclados sin centro"
+   },
+   "despues": {
+    "cab": "CON UNA ESCALA",
+    "emoji": "🧭",
+    "texto": "siete notas elegidas y un lugar de llegada"
+   }
+  },
+  {
+   "t": "clasificar",
+   "voz": [
+    "Ahora probemos el oído para el centro. Para cada melodía fijate dónde descansa.",
+    "Las que cierran en do giran alrededor de esa nota.",
+    "Las que vuelven al la toman el la como casa, aunque usen las mismas teclas blancas."
+   ],
+   "cajas": [
+    {
+     "cab": "CENTRO EN DO",
+     "emoji": "☀️"
+    },
+    {
+     "cab": "CENTRO EN LA",
+     "emoji": "🌙"
+    }
+   ],
+   "fichas": [
+    {
+     "txt": "Termina en do",
+     "caja": 0
+    },
+    {
+     "txt": "Termina en la",
+     "caja": 1
+    },
+    {
+     "txt": "Abre y cierra en do",
+     "caja": 0
+    },
+    {
+     "txt": "Siempre vuelve a la",
+     "caja": 1
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Santi termina en re y siente que algo quedó sin decir.",
+    "Si su centro es el do, pensá qué le falta.",
+    "Agregar un do al final le da el descanso que buscaba."
+   ],
+   "pregunta": "Santi toca blancas y su melodía queda «en el aire» al terminar en re. ¿Qué prueba?",
+   "opciones": [
+    "Agregar un do al final",
+    "Apretar más fuerte",
+    "Tocar todo más rápido"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos aclaraciones para Santi.",
+    "La escala todavía no es la canción, sino el depósito de donde salen las notas.",
+    "Y después se pueden usar en cualquier orden, saltando y repitiendo."
+   ],
+   "items": [
+    {
+     "mal": "Una escala es una canción",
+     "bien": "Es el grupo de notas del que salen canciones"
+    },
+    {
+     "mal": "Hay que usar las notas en orden",
+     "bien": "Se pueden saltar y repetir"
+    }
+   ]
+  },
+  {
+   "t": "vof",
+   "voz": [
+    "Verdadero o falso: todas las blancas vecinas están a igual distancia.",
+    "Mirá el dibujo del teclado en tu cabeza.",
+    "Es falso: hay dos pares sin negra en el medio, y están más cerca."
+   ],
+   "afirmacion": "En el teclado, entre dos blancas vecinas siempre hay la misma distancia",
+   "emoji": "🎹",
+   "verdadero": false,
+   "explicacion": "Entre mi y fa, y entre si y do, no hay negra en el medio"
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Ayudá a Santi a componer algo chiquito. Cuatro notas, usando teclas blancas.",
+    "La condición es que termine descansando.",
+    "Una posibilidad: mi, sol, re y do."
+   ],
+   "texto": "Inventá para Santi una mini melodía de cuatro notas que termine descansando en do.",
+   "segundos": 25,
+   "respuesta": "Por ejemplo: mi, sol, re y do",
+   "emoji": "🎼",
+   "titulo": "TU TURNO",
+   "sub": "volver a casa"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Santi ya no toca al azar.",
+    "La escala elige las notas.",
+    "La tónica marca el centro.",
+    "El teclado va de grave a agudo.",
+    "Y cambiar de modo cambia el clima.",
+    "El teclado viejo tiene una nueva vida."
+   ],
+   "items": [
+    [
+     "ESCALA",
+     "notas elegidas"
+    ],
+    [
+     "TÓNICA",
+     "el centro"
+    ],
+    [
+     "TECLADO",
+     "grave a agudo"
+    ],
+    [
+     "MODO",
+     "cambia el clima"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}
