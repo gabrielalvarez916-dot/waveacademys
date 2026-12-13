@@ -1,0 +1,255 @@
+{
+ "slug": "tec2-m2-n2",
+ "step_id": "5e727653-90bb-4d30-ad17-331d7230b487",
+ "materia": "Tecnología II",
+ "titulo": "Elegir según el producto",
+ "sub": "Tecnología II · Misión 2 · Nivel 2",
+ "escenas": [
+  {
+   "t": "noticia",
+   "voz": [
+    "Noticia del barrio: un taller de cerámica recibió un pedido enorme.",
+    "Hacía diez tazas por semana y ahora le piden mil.",
+    "¿Puede seguir trabajando igual? Tienen que decidir cómo producir."
+   ],
+   "cinta": "EMPRENDIMIENTO",
+   "titular": "Un taller de cerámica recibe un pedido gigante",
+   "bajada": "Pasó de vender diez tazas a tener que entregar mil",
+   "emoji": "☕",
+   "titulo": "ELEGIR",
+   "sub": "decidir con datos"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "La capacidad es lo máximo que se puede producir en un tiempo dado.",
+    "Antes de aceptar un pedido conviene compararla con lo que piden."
+   ],
+   "palabra": "Capacidad",
+   "texto": "Cantidad máxima que un sistema puede producir en cierto tiempo",
+   "emoji": "📊"
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "Antes de decidir juntan datos.",
+    "Cuánto les piden: mil tazas.",
+    "Cuántos modelos: uno solo.",
+    "Para cuándo: dos meses.",
+    "Y con qué cuentan: un horno y tres personas."
+   ],
+   "titulo": "CUATRO PREGUNTAS",
+   "celdas": [
+    {
+     "cab": "¿CUÁNTO?",
+     "txt": "mil tazas"
+    },
+    {
+     "cab": "¿CUÁNTOS MODELOS?",
+     "txt": "uno solo"
+    },
+    {
+     "cab": "¿PARA CUÁNDO?",
+     "txt": "dos meses"
+    },
+    {
+     "cab": "¿CON QUÉ?",
+     "txt": "un horno y tres personas"
+    }
+   ]
+  },
+  {
+   "t": "versus",
+   "voz": [
+    "Comparan dos caminos. En el primero cada persona hace la taza entera,",
+    "y salen todas un poco distintas.",
+    "En el segundo moldean una tanda, después la hornean y después la pintan.",
+    "Para mil iguales conviene agrupar."
+   ],
+   "a": {
+    "txt": "Cada taza entera",
+    "emoji": "🏺",
+    "datos": [
+     "una persona hace todo",
+     "más variada",
+     "lenta"
+    ]
+   },
+   "b": {
+    "txt": "Por tandas",
+    "emoji": "📦",
+    "datos": [
+     "pasos agrupados",
+     "piezas parecidas",
+     "más rápida"
+    ]
+   },
+   "gana": "empate",
+   "veredicto": "Para mil iguales convienen las tandas"
+  },
+  {
+   "t": "dilema",
+   "voz": [
+    "Alguien propone comprar una máquina enorme. El problema es que el pedido es uno solo.",
+    "Los moldes de yeso cuestan poco y también aceleran.",
+    "Invertir de más es un riesgo que hay que mirar."
+   ],
+   "situacion": "Comprar una máquina de moldeo carísima para este único pedido.",
+   "emoji": "🤖",
+   "a": {
+    "txt": "Comprarla",
+    "consecuencia": "queda deuda y quizás sin uso",
+    "emoji": "💸"
+   },
+   "b": {
+    "txt": "Usar moldes de yeso",
+    "consecuencia": "suben la velocidad con poco gasto",
+    "emoji": "🧱"
+   }
+  },
+  {
+   "t": "balanza",
+   "voz": [
+    "Ponen las razones en la balanza. Con tandas llegan a la fecha y las tazas salen parejas.",
+    "Seguir como siempre es más cómodo, pero no les alcanza el tiempo.",
+    "El plazo inclina la decisión."
+   ],
+   "izq": {
+    "cab": "CAMBIAR A TANDAS",
+    "items": [
+     "llegan a la fecha",
+     "piezas parejas"
+    ]
+   },
+   "der": {
+    "cab": "SEGUIR IGUAL",
+    "items": [
+     "cómodo",
+     "no alcanza el tiempo"
+    ]
+   },
+   "gana": "izq"
+  },
+  {
+   "t": "contrarreloj",
+   "voz": [
+    "Ronda rápida para decidir. Primero, una fuente única de regalo.",
+    "Segundo, cien tazas iguales.",
+    "Y tercero, agua envasada sin pausa.",
+    "Cada caso pide otra forma de trabajar."
+   ],
+   "titulo": "¿QUÉ CONVIENE?",
+   "segundos": 5,
+   "items": [
+    {
+     "p": "Una fuente única de regalo",
+     "r": "Pieza por pieza"
+    },
+    {
+     "p": "Cien tazas iguales",
+     "r": "Por tandas"
+    },
+    {
+     "p": "Agua envasada sin pausa",
+     "r": "Continua"
+    }
+   ]
+  },
+  {
+   "t": "memoria",
+   "voz": [
+    "Repasemos qué miraron antes de elegir: cantidad, modelos, plazo y recursos.",
+    "Uno se va a ocultar, prestá atención.",
+    "Faltaba el plazo, que en este pedido fue decisivo."
+   ],
+   "titulo": "LOS DATOS DEL TALLER",
+   "items": [
+    "cantidad",
+    "modelos",
+    "plazo",
+    "recursos"
+   ],
+   "falta": 2
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Termina el pedido grande.",
+    "Ahora son cinco tazas, todas diferentes.",
+    "La organización se elige otra vez, y conviene volver a trabajar cada pieza."
+   ],
+   "pregunta": "El mes que viene les piden cinco tazas distintas, cada una con un nombre. ¿Qué hacen?",
+   "opciones": [
+    "Volver a trabajar pieza por pieza",
+    "Armar una línea fija",
+    "Producir sin parar"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos ideas que hacen perder plata.",
+    "La forma de producir no queda fija para siempre.",
+    "Y lo más nuevo no siempre conviene: importa que se ajuste al pedido."
+   ],
+   "items": [
+    {
+     "mal": "Se elige una vez para siempre",
+     "bien": "Cambia con cada producto y pedido"
+    },
+    {
+     "mal": "Lo más moderno es lo mejor",
+     "bien": "Lo mejor es lo que se ajusta"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Ahora aconsejás vos. Tu amigo necesita doscientas invitaciones idénticas.",
+    "Pensá si conviene terminarlas de a una o por pasos.",
+    "Una buena respuesta: imprimir todas, después cortar y al final armar."
+   ],
+   "texto": "Un amigo quiere hacer doscientas invitaciones iguales. Recomendale cómo organizarse y por qué.",
+   "segundos": 25,
+   "respuesta": "Por tandas: imprimir todas, cortar todas y armar todas",
+   "emoji": "✉️",
+   "titulo": "TU TURNO",
+   "sub": "asesorar a alguien"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "El taller entregó sus mil tazas.",
+    "Miraron cuánto les pedían.",
+    "Contaron los modelos.",
+    "Respetaron el plazo.",
+    "Y usaron bien sus recursos.",
+    "Ahora te toca practicar."
+   ],
+   "items": [
+    [
+     "CANTIDAD",
+     "cuánto"
+    ],
+    [
+     "VARIEDAD",
+     "cuántos modelos"
+    ],
+    [
+     "PLAZO",
+     "para cuándo"
+    ],
+    [
+     "RECURSOS",
+     "con qué"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

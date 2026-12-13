@@ -1,0 +1,272 @@
+{
+ "slug": "tec2-m2-n3",
+ "step_id": "12ef4829-6e4e-4ba1-88a9-12673cc6dea8",
+ "materia": "Tecnología II",
+ "titulo": "Escala de producción y costos",
+ "sub": "Tecnología II · Misión 2 · Nivel 3",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Luz quiere vender stickers en el recreo.",
+    "Hizo la cuenta de uno solo y le dio carísimo.",
+    "Le preguntamos qué cosas paga una sola vez.",
+    "Porque ahí está la clave.",
+    "Vamos a sacar la cuenta juntos."
+   ],
+   "contacto": {
+    "nombre": "Luz",
+    "emoji": "👩"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "Quiero vender stickers"
+    },
+    {
+     "yo": false,
+     "txt": "Hacer uno me sale carísimo 😓"
+    },
+    {
+     "yo": true,
+     "txt": "¿Contaste lo que pagás una sola vez?"
+    },
+    {
+     "yo": true,
+     "txt": "Probemos hacer la cuenta"
+    }
+   ],
+   "titulo": "ESCALA",
+   "sub": "cuánto cuesta cada unidad"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Una inversión es plata que se pone antes de empezar.",
+    "Se recupera de a poco, con cada unidad que se logra vender."
+   ],
+   "palabra": "Inversión",
+   "texto": "Dinero que se gasta al comienzo para poder producir después",
+   "emoji": "💰"
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "El diseño cuesta mil pesos y el papel diez por sticker.",
+    "Con diez unidades, cada uno sale ciento diez.",
+    "Con cien, baja a veinte.",
+    "Y con quinientos queda en doce, porque el diseño se repartió."
+   ],
+   "titulo": "LA CUENTA DE LUZ",
+   "columnas": [
+    "Stickers",
+    "Diseño",
+    "Papel",
+    "Cada uno"
+   ],
+   "filas": [
+    [
+     "10",
+     "$ 1000",
+     "$ 100",
+     "$ 110"
+    ],
+    [
+     "100",
+     "$ 1000",
+     "$ 1000",
+     "$ 20"
+    ],
+    [
+     "500",
+     "$ 1000",
+     "$ 5000",
+     "$ 12"
+    ]
+   ]
+  },
+  {
+   "t": "causas",
+   "voz": [
+    "Miremos qué trae producir más.",
+    "El gasto inicial se divide entre muchas unidades.",
+    "A veces el material sale más barato por cantidad.",
+    "Pero también crece el riesgo de que sobren."
+   ],
+   "causa": {
+    "txt": "Producir más cantidad",
+    "emoji": "📈"
+   },
+   "items": [
+    {
+     "txt": "El gasto inicial se reparte",
+     "emoji": "➗"
+    },
+    {
+     "txt": "Se compra material al por mayor",
+     "emoji": "🛒"
+    },
+    {
+     "txt": "Aparece riesgo de sobrantes",
+     "emoji": "📦"
+    }
+   ]
+  },
+  {
+   "t": "barras",
+   "voz": [
+    "Dibujado en barras se ve clarísimo. Con diez unidades la barra es enorme.",
+    "Con cien se achica muchísimo.",
+    "Con quinientas baja un poco más,",
+    "aunque nunca llega a cero porque el papel se paga siempre."
+   ],
+   "titulo": "COSTO DE CADA STICKER",
+   "unidad": "$",
+   "items": [
+    {
+     "txt": "10 unidades",
+     "valor": 110
+    },
+    {
+     "txt": "100 unidades",
+     "valor": 20
+    },
+    {
+     "txt": "500 unidades",
+     "valor": 12
+    }
+   ]
+  },
+  {
+   "t": "zoom",
+   "voz": [
+    "Conviene mirar de afuera hacia adentro. Primero todo lo que se gastó.",
+    "Después qué parte crece con cada unidad.",
+    "Y al final cuánto le toca a un solo sticker, que es el número para poner precio."
+   ],
+   "niveles": [
+    {
+     "emoji": "💵",
+     "txt": "El gasto total"
+    },
+    {
+     "emoji": "📄",
+     "txt": "Lo que cuesta el papel"
+    },
+    {
+     "emoji": "🏷️",
+     "txt": "El costo de un sticker"
+    }
+   ]
+  },
+  {
+   "t": "antesdespues",
+   "voz": [
+    "Compará las dos maneras. Antes Luz ponía un precio al azar.",
+    "Ahora sabe cuánto le cuesta cada sticker y recién ahí decide cuánto sumar de ganancia."
+   ],
+   "antes": {
+    "cab": "PRECIO A OJO",
+    "emoji": "🎲",
+    "texto": "vende sin saber si gana o pierde"
+   },
+   "despues": {
+    "cab": "PRECIO CON CUENTA",
+    "emoji": "🧮",
+    "texto": "conoce el costo y suma ganancia"
+   }
+  },
+  {
+   "t": "dato",
+   "voz": [
+    "Un dato que no conviene olvidar.",
+    "Fabricar barato no sirve si nadie compra: la ganancia es cero y lo gastado no vuelve. Antes de producir mucho hay que preguntar cuántos querrían."
+   ],
+   "numero": "0",
+   "antes": "Si no vende ninguno, gana",
+   "despues": "y además pierde lo invertido",
+   "texto": "por eso importa la demanda",
+   "emoji": "📉"
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Encuestó al curso y estima cien compradores.",
+    "Producir miles bajaría el costo, pero quedarían guardados.",
+    "Lo sensato es fabricar cerca de lo que espera vender."
+   ],
+   "pregunta": "Luz calcula que venderá unos cien stickers. ¿Cuántos le conviene producir?",
+   "opciones": [
+    "Cerca de cien",
+    "Cinco mil",
+    "Solo dos"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos errores de la primera venta.",
+    "El costo es lo que se gasta y el precio es lo que se cobra.",
+    "Y lo que se paga una sola vez también entra en la cuenta."
+   ],
+   "items": [
+    {
+     "mal": "Costo y precio son lo mismo",
+     "bien": "El precio se decide sabiendo el costo"
+    },
+    {
+     "mal": "El diseño no se cuenta",
+     "bien": "Es un gasto aunque se pague una vez"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Hacé la cuenta con jabones. Tenés un molde que se paga una vez y material por cada uno.",
+    "Repartí el molde entre veinte y sumá el material.",
+    "El resultado es cuarenta pesos por jabón."
+   ],
+   "texto": "Un molde sale $ 200 y cada jabón $ 30 de material. ¿Cuánto cuesta cada uno si hacés 20?",
+   "segundos": 30,
+   "respuesta": "200 dividido 20 es 10, más 30: cuarenta pesos",
+   "emoji": "🧼",
+   "titulo": "TU TURNO",
+   "sub": "hacer la cuenta"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Luz ya sabe poner precio.",
+    "Lo fijo se reparte.",
+    "Lo variable crece con cada unidad.",
+    "El costo unitario es el total dividido la cantidad.",
+    "Y la demanda marca hasta dónde producir.",
+    "Ahora te toca practicar."
+   ],
+   "items": [
+    [
+     "FIJO",
+     "se reparte"
+    ],
+    [
+     "VARIABLE",
+     "crece"
+    ],
+    [
+     "UNITARIO",
+     "total ÷ cantidad"
+    ],
+    [
+     "DEMANDA",
+     "pone el límite"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

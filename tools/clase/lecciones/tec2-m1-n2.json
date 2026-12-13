@@ -1,0 +1,252 @@
+{
+ "slug": "tec2-m1-n2",
+ "step_id": "93ab4f8c-ec76-47bb-bab5-d5e6aca13be9",
+ "materia": "Tecnología II",
+ "titulo": "Del campo a la mesa",
+ "sub": "Tecnología II · Misión 1 · Nivel 2",
+ "escenas": [
+  {
+   "t": "noticia",
+   "voz": [
+    "Noticia del campo: una familia presenta su primer aceite de oliva.",
+    "Dicen que antes de la botella hubo un año entero de trabajo.",
+    "Vamos a recorrer ese camino desde la raíz."
+   ],
+   "cinta": "NOTICIA RURAL",
+   "titular": "El aceite que nació en un árbol",
+   "bajada": "Una familia cuenta cómo cuida sus olivos todo el año",
+   "emoji": "🫒",
+   "titulo": "ALIMENTOS",
+   "sub": "producir desde el origen"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "La cosecha es el momento de recoger lo que se cultivó.",
+    "Si se hace antes o después de tiempo, la calidad del producto cambia."
+   ],
+   "palabra": "Cosecha",
+   "texto": "Recolección de lo cultivado cuando llega a su punto justo",
+   "emoji": "🧺"
+  },
+  {
+   "t": "linea",
+   "voz": [
+    "Este es el calendario de la familia. Empiezan podando los árboles.",
+    "Más adelante aparecen las flores.",
+    "Cuando la aceituna está lista, se cosecha.",
+    "Se muele enseguida para que no se arruine.",
+    "Y el aceite termina embotellado."
+   ],
+   "titulo": "UN AÑO CON LOS OLIVOS",
+   "eventos": [
+    {
+     "fecha": "1",
+     "txt": "Poda",
+     "emoji": "✂️"
+    },
+    {
+     "fecha": "2",
+     "txt": "Floración",
+     "emoji": "🌼"
+    },
+    {
+     "fecha": "3",
+     "txt": "Cosecha",
+     "emoji": "🧺"
+    },
+    {
+     "fecha": "4",
+     "txt": "Molienda",
+     "emoji": "⚙️"
+    },
+    {
+     "fecha": "5",
+     "txt": "Botella",
+     "emoji": "🍶"
+    }
+   ]
+  },
+  {
+   "t": "venn",
+   "voz": [
+    "Comparemos dos actividades del campo.",
+    "La agricultura trabaja con plantas que se siembran o se cuidan.",
+    "La ganadería se ocupa de criar animales.",
+    "Las dos necesitan tierra, agua y muchísima atención al clima."
+   ],
+   "a": "Agricultura",
+   "b": "Ganadería",
+   "itemsA": [
+    "cultiva plantas"
+   ],
+   "itemsB": [
+    "cría animales"
+   ],
+   "ambos": [
+    "usan campo y agua"
+   ]
+  },
+  {
+   "t": "mazo",
+   "voz": [
+    "Juguemos a rastrear el origen. Los huevos salen de una granja de aves.",
+    "Las manzanas se juntan en una chacra frutal.",
+    "Y la lana viene de la cría de ovejas, aunque no se coma."
+   ],
+   "titulo": "¿DE DÓNDE VIENE?",
+   "items": [
+    {
+     "frente": "Huevos",
+     "dorso": "granja de aves",
+     "emoji": "🥚"
+    },
+    {
+     "frente": "Manzanas",
+     "dorso": "chacra frutal",
+     "emoji": "🍎"
+    },
+    {
+     "frente": "Lana",
+     "dorso": "cría de ovejas",
+     "emoji": "🐑"
+    }
+   ]
+  },
+  {
+   "t": "transforma",
+   "voz": [
+    "Mirá cómo cambia el material en la planta. Entra la aceituna entera.",
+    "El molino la vuelve una pasta.",
+    "Una máquina separa el líquido de los restos.",
+    "Y el filtrado deja un aceite limpio."
+   ],
+   "titulo": "LA ACEITUNA SE CONVIERTE",
+   "pasos": [
+    {
+     "txt": "Aceituna entera"
+    },
+    {
+     "txt": "Pasta molida"
+    },
+    {
+     "txt": "Jugo y restos separados"
+    },
+    {
+     "txt": "Aceite filtrado"
+    }
+   ]
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "El recorrido tiene dos grandes momentos. En el campo se obtiene la materia prima cuidando los árboles.",
+    "En la industria esa materia se transforma y se envasa.",
+    "Uno depende del otro para que la botella llegue."
+   ],
+   "a": {
+    "cab": "EN EL CAMPO",
+    "texto": "se cultiva y se cosecha",
+    "emoji": "🌳"
+   },
+   "b": {
+    "cab": "EN LA INDUSTRIA",
+    "texto": "se muele, separa y envasa",
+    "emoji": "🏭"
+   },
+   "signo": "→"
+  },
+  {
+   "t": "dato",
+   "voz": [
+    "Un dato de la familia: intentan moler dentro de las veinticuatro horas.",
+    "Si la aceituna espera amontonada más tiempo, empieza a fermentar y el sabor se echa a perder."
+   ],
+   "numero": "24",
+   "antes": "Lo ideal es moler",
+   "despues": "horas como máximo después de cosechar",
+   "texto": "en este ejemplo",
+   "emoji": "⏱️"
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Juntaron muchísima aceituna de una vez.",
+    "Pero el molino recién la recibe en una semana.",
+    "La materia prima amontonada se arruina, así que hay que coordinar antes."
+   ],
+   "pregunta": "La cosecha es grande y el molino solo abre dentro de una semana. ¿Qué problema aparece?",
+   "opciones": [
+    "La materia prima se arruina",
+    "El aceite sale más rico",
+    "Los árboles crecen más"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos ideas para revisar.",
+    "El estante del supermercado es la última parada, no el comienzo.",
+    "Y la industria no reemplaza al campo, porque necesita su materia prima."
+   ],
+   "items": [
+    {
+     "mal": "Los alimentos nacen en el supermercado",
+     "bien": "Tienen un origen y varios procesos"
+    },
+    {
+     "mal": "La industria reemplaza al campo",
+     "bien": "Depende de lo que el campo produce"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Armá tu propio recorrido. Elegí una fruta cualquiera.",
+    "Pensá cómo se obtiene, cómo se transforma y cómo se guarda.",
+    "Por ejemplo: cosechar ciruelas, secarlas y envasarlas."
+   ],
+   "texto": "Elegí una fruta y contá en tres pasos cómo podría convertirse en un producto envasado.",
+   "segundos": 25,
+   "respuesta": "Cosechar ciruelas, secarlas al sol y envasarlas como pasas de ciruela",
+   "emoji": "🍑",
+   "titulo": "TU TURNO",
+   "sub": "del árbol al envase"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Del olivo a la mesa hay muchos pasos.",
+    "El campo entrega la materia prima.",
+    "La industria la transforma.",
+    "Los tiempos cuidan la calidad.",
+    "Y el envase la protege hasta que se usa.",
+    "Ahora te toca practicar."
+   ],
+   "items": [
+    [
+     "CAMPO",
+     "materia prima"
+    ],
+    [
+     "INDUSTRIA",
+     "transforma"
+    ],
+    [
+     "TIEMPO",
+     "cuida la calidad"
+    ],
+    [
+     "ENVASE",
+     "protege"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

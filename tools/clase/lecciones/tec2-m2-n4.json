@@ -1,0 +1,280 @@
+{
+ "slug": "tec2-m2-n4",
+ "step_id": "f4f3f805-c99e-40bd-a679-8e9bff7dccf9",
+ "materia": "Tecnología II",
+ "titulo": "Excedentes, energía y desechos",
+ "sub": "Tecnología II · Misión 2 · Nivel 4",
+ "escenas": [
+  {
+   "t": "historia",
+   "voz": [
+    "Don Raúl barre su carpintería al final del día.",
+    "Mira el piso un momento.",
+    "Junta bolsas de aserrín y una pila de recortes.",
+    "Antes de sacarlos a la calle se pregunta si de verdad son basura."
+   ],
+   "personaje": {
+    "nombre": "Don Raúl",
+    "emoji": "👨‍🔧"
+   },
+   "lugar": "su carpintería",
+   "lineas": [
+    "El piso está lleno de aserrín",
+    "Sobran recortes de madera",
+    "¿Todo esto es basura?"
+   ],
+   "titulo": "LO QUE SOBRA",
+   "sub": "mirar de nuevo los restos"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Un subproducto es un resto que todavía sirve.",
+    "Lo que para un taller sobra puede ser justo lo que otro necesita."
+   ],
+   "palabra": "Subproducto",
+   "texto": "Resto de un proceso que todavía puede aprovecharse como insumo",
+   "emoji": "🔄"
+  },
+  {
+   "t": "flujo",
+   "voz": [
+    "Raúl arma un recorrido para sus restos. Primero los separa por tamaño.",
+    "Después mira cuáles sirven enteros.",
+    "Con esos hace juguetes.",
+    "Los pedacitos van a moler.",
+    "Y el aserrín lo retira una granja para las camas de los animales."
+   ],
+   "titulo": "EL CAMINO DE UN RECORTE",
+   "items": [
+    {
+     "txt": "Separar por tamaño",
+     "emoji": "📏"
+    },
+    {
+     "txt": "¿Sirve entero?",
+     "emoji": "🔎"
+    },
+    {
+     "txt": "Hacer juguetes",
+     "emoji": "🧩"
+    },
+    {
+     "txt": "Moler lo chico",
+     "emoji": "⚙️"
+    },
+    {
+     "txt": "Entregar el aserrín",
+     "emoji": "🚜"
+    }
+   ]
+  },
+  {
+   "t": "transforma",
+   "voz": [
+    "Seguí a un pedacito de madera. Empieza tirado en el piso.",
+    "Una lijada le saca las astillas.",
+    "Con pintura se vuelve un cubo de colores.",
+    "Y junto a otros termina en un juego."
+   ],
+   "titulo": "UN RESTO CON OTRA VIDA",
+   "pasos": [
+    {
+     "txt": "Recorte en el piso"
+    },
+    {
+     "txt": "Recorte lijado"
+    },
+    {
+     "txt": "Cubo de colores"
+    },
+    {
+     "txt": "Juego de encastre"
+    }
+   ]
+  },
+  {
+   "t": "clasificar",
+   "voz": [
+    "No todo se aprovecha igual. Mirá si el resto está limpio y es seguro.",
+    "La madera y el aserrín limpios tienen destino.",
+    "La lija gastada y el trapo con solvente se descartan con cuidado."
+   ],
+   "cajas": [
+    {
+     "cab": "SE APROVECHA",
+     "emoji": "♻️"
+    },
+    {
+     "cab": "SE DESCARTA",
+     "emoji": "🗑️"
+    }
+   ],
+   "fichas": [
+    {
+     "txt": "Recorte limpio",
+     "caja": 0
+    },
+    {
+     "txt": "Aserrín limpio",
+     "caja": 0
+    },
+    {
+     "txt": "Lija gastada",
+     "caja": 1
+    },
+    {
+     "txt": "Trapo con solvente",
+     "caja": 1
+    }
+   ]
+  },
+  {
+   "t": "tarjetas",
+   "voz": [
+    "Conviene no mezclar tres ideas. Un excedente es producto terminado que sobra.",
+    "Un residuo es un resto de la fabricación.",
+    "Y la pérdida es energía que se fue sin hacer trabajo útil."
+   ],
+   "titulo": "TRES PALABRAS PARA DISTINGUIR",
+   "items": [
+    {
+     "en": "Excedente",
+     "es": "producto de más",
+     "emoji": "📦"
+    },
+    {
+     "en": "Residuo",
+     "es": "resto del proceso",
+     "emoji": "🪵"
+    },
+    {
+     "en": "Pérdida",
+     "es": "energía no usada",
+     "emoji": "🔥"
+    }
+   ]
+  },
+  {
+   "t": "contrarreloj",
+   "voz": [
+    "También revisa la energía del taller.",
+    "La sierra que espera el próximo corte conviene apagarla.",
+    "La luz sobre la mesa se necesita para trabajar seguro.",
+    "Y una lijadora olvidada gasta, hace ruido y es un peligro."
+   ],
+   "titulo": "¿APAGAR O DEJAR?",
+   "segundos": 5,
+   "items": [
+    {
+     "p": "Sierra esperando el corte",
+     "r": "Apagar"
+    },
+    {
+     "p": "Luz sobre la mesa de trabajo",
+     "r": "Dejar prendida"
+    },
+    {
+     "p": "Lijadora olvidada andando",
+     "r": "Apagar"
+    }
+   ]
+  },
+  {
+   "t": "memoria",
+   "voz": [
+    "No todas las salidas valen lo mismo, y Raúl tiene su orden. No generar, reutilizar, reciclar y descartar.",
+    "Una se va a ocultar.",
+    "La que faltaba era reutilizar, que va antes que reciclar."
+   ],
+   "titulo": "EL ORDEN DE RAÚL",
+   "items": [
+    "no generar",
+    "reutilizar",
+    "reciclar",
+    "descartar"
+   ],
+   "falta": 1
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Antes de cortar, dibuja cómo entran las piezas en cada tabla.",
+    "Así aprovecha mejor la superficie.",
+    "El resultado es menos restos desde el comienzo."
+   ],
+   "pregunta": "Raúl planifica los cortes en papel antes de usar la sierra. ¿Qué logra?",
+   "opciones": [
+    "Generar menos restos",
+    "Gastar más madera",
+    "Hacer más ruido"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos ideas a medias.",
+    "No todo sobrante va al tacho: muchos vuelven a ser materia prima.",
+    "Y reciclar ayuda, pero es mejor evitar que se produzca el resto."
+   ],
+   "items": [
+    {
+     "mal": "Todo lo que sobra es basura",
+     "bien": "Muchos restos pueden ser insumos"
+    },
+    {
+     "mal": "Reciclar resuelve todo",
+     "bien": "Primero conviene no generar"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Ahora te toca mirar tus propios restos. Elegí algo limpio que suela ir a la basura.",
+    "Pensá un uso nuevo que no sea peligroso.",
+    "Por ejemplo, un frasco lavado para guardar botones."
+   ],
+   "texto": "Elegí algo que se tira en tu casa e inventale un segundo uso seguro.",
+   "segundos": 25,
+   "respuesta": "Un frasco de vidrio lavado para guardar botones",
+   "emoji": "🫙",
+   "titulo": "TU TURNO",
+   "sub": "dar otra vida"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "La carpintería de Raúl ahora tira mucho menos.",
+    "Primero evita.",
+    "Después reutiliza.",
+    "Recicla lo que queda.",
+    "Y apaga lo que no está usando.",
+    "Ahora te toca practicar."
+   ],
+   "items": [
+    [
+     "EVITAR",
+     "primero"
+    ],
+    [
+     "REUTILIZAR",
+     "después"
+    ],
+    [
+     "RECICLAR",
+     "si hace falta"
+    ],
+    [
+     "ENERGÍA",
+     "apagar lo ocioso"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

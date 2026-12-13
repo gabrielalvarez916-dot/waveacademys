@@ -1,0 +1,317 @@
+{
+ "slug": "tec2-m2-n1",
+ "step_id": "9616505d-9c85-42f6-add9-31adbbe9964b",
+ "materia": "Tecnología II",
+ "titulo": "Cinco formas de organizar la producción",
+ "sub": "Tecnología II · Misión 2 · Nivel 1",
+ "escenas": [
+  {
+   "t": "gancho",
+   "voz": [
+    "Una escultora tarda un año en hacer una estatua para la plaza.",
+    "Una máquina hace miles de broches en una mañana.",
+    "Las dos producen, pero se organizan de formas totalmente distintas."
+   ],
+   "grande": "¿UNA O UN MILLÓN?",
+   "emoji": "🏭",
+   "final": "no se fabrica igual",
+   "titulo": "ORGANIZACIÓN",
+   "sub": "la cantidad cambia todo"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Producir es transformar insumos en algo que sirve.",
+    "Puede ser un objeto, como una silla, o un servicio, como un viaje."
+   ],
+   "palabra": "Producción",
+   "texto": "Actividad que transforma insumos en bienes o servicios",
+   "emoji": "🏗️"
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "Ubiquemos cuatro casos.",
+    "Una represa se hace una sola vez.",
+    "Una herrería trabaja piezas pocas y distintas.",
+    "La pintura se fabrica por tandas de cada color.",
+    "Y los clavos salen iguales por millones."
+   ],
+   "titulo": "CANTIDAD Y VARIEDAD",
+   "celdas": [
+    {
+     "cab": "UNA SOLA",
+     "txt": "una represa"
+    },
+    {
+     "cab": "POCAS Y VARIADAS",
+     "txt": "una herrería"
+    },
+    {
+     "cab": "TANDAS",
+     "txt": "pintura por color"
+    },
+    {
+     "cab": "MUCHÍSIMAS",
+     "txt": "clavos iguales"
+    }
+   ]
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "Ahora ponemos nombre.",
+    "La represa es producción por proyecto.",
+    "La herrería es intermitente.",
+    "La pintura, por lotes.",
+    "Las zapatillas salen en línea.",
+    "Y el cemento se produce de forma continua."
+   ],
+   "titulo": "NOMBRE Y EJEMPLO",
+   "columnas": [
+    "Forma",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "Proyecto",
+     "represa"
+    ],
+    [
+     "Intermitente",
+     "herrería"
+    ],
+    [
+     "Lotes",
+     "pintura"
+    ],
+    [
+     "En línea",
+     "zapatillas"
+    ],
+    [
+     "Continua",
+     "cemento"
+    ]
+   ]
+  },
+  {
+   "t": "clasificar",
+   "voz": [
+    "Separemos según qué pesa más. En unos casos importa adaptarse a cada pedido.",
+    "Las rejas y los trofeos cambian cada vez.",
+    "Los broches y tornillos buscan salir iguales y en cantidad."
+   ],
+   "cajas": [
+    {
+     "cab": "VARIEDAD",
+     "emoji": "🎭"
+    },
+    {
+     "cab": "CANTIDAD",
+     "emoji": "🔢"
+    }
+   ],
+   "fichas": [
+    {
+     "txt": "Rejas a medida",
+     "caja": 0
+    },
+    {
+     "txt": "Trofeos únicos",
+     "caja": 0
+    },
+    {
+     "txt": "Broches iguales",
+     "caja": 1
+    },
+    {
+     "txt": "Tornillos iguales",
+     "caja": 1
+    }
+   ]
+  },
+  {
+   "t": "versus",
+   "voz": [
+    "Enfrentemos dos extremos.",
+    "La herrería hace piezas distintas con herramientas que sirven para muchas cosas.",
+    "La fábrica de clavos usa máquinas especiales y no para de repetir.",
+    "Ninguna es mejor: responden a necesidades diferentes."
+   ],
+   "a": {
+    "txt": "Herrería",
+    "emoji": "⚒️",
+    "datos": [
+     "cada pieza distinta",
+     "máquinas generales",
+     "más lenta"
+    ]
+   },
+   "b": {
+    "txt": "Fábrica de clavos",
+    "emoji": "📌",
+    "datos": [
+     "todo igual",
+     "máquinas especiales",
+     "rapidísima"
+    ]
+   },
+   "gana": "empate",
+   "veredicto": "Cada una resuelve una necesidad distinta"
+  },
+  {
+   "t": "escala",
+   "voz": [
+    "Si ordenamos por cantidad, en un extremo está la obra única.",
+    "En el medio, una línea que arma muchos pares.",
+    "Y en la otra punta, un horno de cemento que no se apaga."
+   ],
+   "titulo": "DE ÚNICO A SIN PARAR",
+   "items": [
+    {
+     "txt": "Represa",
+     "emoji": "🌊",
+     "valor": 1
+    },
+    {
+     "txt": "Zapatillas",
+     "emoji": "👟",
+     "valor": 3
+    },
+    {
+     "txt": "Cemento",
+     "emoji": "🧱",
+     "valor": 5
+    }
+   ]
+  },
+  {
+   "t": "antesdespues",
+   "voz": [
+    "Mirá cómo cambia el trabajo. Antes una persona hacía el par completo, de principio a fin.",
+    "En la línea cada puesto cose, pega o revisa. Se gana velocidad y cada uno repite su tarea."
+   ],
+   "antes": {
+    "cab": "UNA ARTESANA",
+    "emoji": "🧵",
+    "texto": "cose cada par de zapatillas entero"
+   },
+   "despues": {
+    "cab": "UNA LÍNEA",
+    "emoji": "👟",
+    "texto": "cada puesto hace un solo paso"
+   }
+  },
+  {
+   "t": "barras",
+   "voz": [
+    "Comparemos con números inventados. Sola, una artesana termina dos pares.",
+    "Un taller por tandas llega a cuarenta.",
+    "Una línea completa alcanza cuatrocientos,",
+    "aunque cambiar de modelo le cueste mucho."
+   ],
+   "titulo": "PARES POR DÍA (EJEMPLO)",
+   "unidad": "pares",
+   "items": [
+    {
+     "txt": "Artesana",
+     "valor": 2
+    },
+    {
+     "txt": "Taller por tandas",
+     "valor": 40
+    },
+    {
+     "txt": "Línea",
+     "valor": 400
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "El club quiere una pieza especial.",
+    "No habrá otra igual.",
+    "Se trata como un proyecto, pensado y hecho solo para ese pedido."
+   ],
+   "pregunta": "Un club pide un único trofeo con forma de su escudo. ¿Qué forma de producir corresponde?",
+   "opciones": [
+    "Por proyecto",
+    "Continua",
+    "En línea"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos prejuicios.",
+    "La línea no es la solución universal: rinde cuando todo se repite.",
+    "Y lo artesanal no es desorden, porque también sigue pasos bien pensados."
+   ],
+   "items": [
+    {
+     "mal": "La línea sirve para todo",
+     "bien": "Conviene con muchas unidades iguales"
+    },
+    {
+     "mal": "Artesanal es desorganizado",
+     "bien": "También tiene pasos y orden"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Elegí algo que tengas cerca. Imaginá cuántos iguales existen.",
+    "Con esa pista, decidí cómo lo habrán fabricado.",
+    "Por ejemplo, una lapicera sale en línea porque hay millones iguales."
+   ],
+   "texto": "Mirá a tu alrededor: elegí un objeto y decí si creés que se hizo en línea o a pedido, y por qué.",
+   "segundos": 25,
+   "respuesta": "Una lapicera: en línea, porque hay millones iguales",
+   "emoji": "🖊️",
+   "titulo": "TU TURNO",
+   "sub": "descubrir cómo se hizo"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Cinco formas para cinco necesidades.",
+    "El proyecto hace una obra.",
+    "La intermitente acepta variedad.",
+    "Por lotes trabaja en tandas.",
+    "La línea ordena puestos.",
+    "Y la continua no se detiene.",
+    "Ahora te toca practicar."
+   ],
+   "items": [
+    [
+     "PROYECTO",
+     "una obra"
+    ],
+    [
+     "INTERMITENTE",
+     "variedad"
+    ],
+    [
+     "LOTES",
+     "tandas"
+    ],
+    [
+     "LÍNEA",
+     "puestos"
+    ],
+    [
+     "CONTINUA",
+     "sin parar"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

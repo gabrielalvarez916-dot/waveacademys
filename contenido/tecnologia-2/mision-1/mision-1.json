@@ -1,0 +1,1798 @@
+{
+ "subject_id": "0a3624aa-6be7-4523-b4ba-75abb6e613a4",
+ "tema": 1,
+ "practica": "Actividades generales",
+ "examen_titulo": "Nivel jefe: procesos productivos",
+ "niveles": {
+  "1": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Las cinco operaciones",
+      "ejemplo": {
+       "motor": "operaciones_proceso",
+       "p": {
+        "modo": "simbolos",
+        "fijo": true
+       }
+      },
+      "ejercicio": {
+       "motor": "operaciones_proceso_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Proceso productivo",
+        "texto": "Un proceso productivo es una secuencia ordenada de operaciones que convierte insumos en un producto útil para alguien."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Cuando se mira un proceso de cerca aparecen cinco tipos de paso. Algunos cambian el material y otros solo lo mueven, lo hacen esperar, lo controlan o lo guardan. Distinguirlos ayuda a descubrir dónde se pierde tiempo."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Transformar cambia el material.",
+         "Transportar y demorar no lo cambian.",
+         "Inspeccionar controla y almacenar guarda."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Seguir lo que pasa de un paso a otro",
+      "ejemplo": {
+       "motor": "proceso_en_cadena",
+       "p": {
+        "caso": {
+         "nombre": "hacer jugo en una fábrica",
+         "b": [
+          [
+           "lavar",
+           [
+            [
+             "m",
+             "naranjas"
+            ],
+            [
+             "m",
+             "agua"
+            ]
+           ],
+           [
+            [
+             "m",
+             "agua sucia"
+            ]
+           ]
+          ],
+          [
+           "exprimir",
+           [
+            [
+             "e",
+             "electricidad"
+            ]
+           ],
+           [
+            [
+             "m",
+             "cáscaras"
+            ]
+           ]
+          ],
+          [
+           "envasar",
+           [
+            [
+             "m",
+             "botellas"
+            ],
+            [
+             "i",
+             "medida"
+            ]
+           ],
+           []
+          ]
+         ],
+         "entre": [
+          "fruta limpia",
+          "jugo"
+         ],
+         "fin": "botellas de jugo"
+        }
+       }
+      },
+      "ejercicio": {
+       "motor": "proceso_en_cadena_x",
+       "p": {
+        "caso": {
+         "nombre": "hacer jugo en una fábrica",
+         "b": [
+          [
+           "lavar",
+           [
+            [
+             "m",
+             "naranjas"
+            ],
+            [
+             "m",
+             "agua"
+            ]
+           ],
+           [
+            [
+             "m",
+             "agua sucia"
+            ]
+           ]
+          ],
+          [
+           "exprimir",
+           [
+            [
+             "e",
+             "electricidad"
+            ]
+           ],
+           [
+            [
+             "m",
+             "cáscaras"
+            ]
+           ]
+          ],
+          [
+           "envasar",
+           [
+            [
+             "m",
+             "botellas"
+            ],
+            [
+             "i",
+             "medida"
+            ]
+           ],
+           []
+          ]
+         ],
+         "entre": [
+          "fruta limpia",
+          "jugo"
+         ],
+         "fin": "botellas de jugo"
+        }
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Operación",
+        "texto": "Una operación es un paso en el que el material cambia de forma, de tamaño o de composición."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En una fábrica lo que sale de un puesto suele entrar en el siguiente. Además, cada paso puede pedir energía o información y puede dejar restos. Dibujarlo en bloques muestra todo eso de una sola mirada."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Cada bloque es un paso.",
+         "La salida de uno entra al otro.",
+         "También se anotan los restos."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Procesos distintos, pasos parecidos",
+      "ejemplo": {
+       "motor": "operaciones_proceso",
+       "p": {
+        "modo": "iguales",
+        "fijo": true
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿El paso cambia el material o no lo cambia?",
+        "cajas": [
+         "Lo cambia",
+         "No lo cambia"
+        ],
+        "items": [
+         [
+          "Amasar harina con agua",
+          0
+         ],
+         [
+          "Cortar una tabla de madera",
+          0
+         ],
+         [
+          "Hornear las galletitas",
+          0
+         ],
+         [
+          "Llevar cajas en un carro",
+          1
+         ],
+         [
+          "Contar las piezas guardadas",
+          1
+         ],
+         [
+          "Esperar turno para el horno",
+          1
+         ]
+        ],
+        "cuantos": 5
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Inspección",
+        "texto": "La inspección es el paso en el que se revisa si algo cumple lo esperado, sin transformarlo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Hacer harina y preparar tablas parecen trabajos sin nada en común. Sin embargo, en los dos hay que mover, guardar y dividir en partes. Reconocer esa estructura permite aprovechar ideas de un proceso en otro."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Cambian los materiales.",
+         "Se repiten muchos pasos.",
+         "Las ideas pueden viajar entre procesos."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Transformar",
+      "definicion": "Transformar es cambiar el material, por ejemplo cortándolo, mezclándolo, doblándolo o cocinándolo.",
+      "ejemplo": "Hornear el pan."
+     },
+     {
+      "concepto": "Transportar",
+      "definicion": "Transportar es mover el material de un lugar a otro sin modificar lo que es.",
+      "ejemplo": "Una cinta con cajas."
+     },
+     {
+      "concepto": "Demorar",
+      "definicion": "Demorar es una espera en la que el material no cambia ni avanza hacia el paso siguiente.",
+      "ejemplo": "Cola frente al horno."
+     },
+     {
+      "concepto": "Almacenar",
+      "definicion": "Almacenar es guardar a propósito hasta que haga falta usar o entregar ese material.",
+      "ejemplo": "Harina en el depósito."
+     }
+    ]
+   },
+   "carpeta": [
+    "En una fábrica de sillas, la madera espera dos días antes de cortarse. ¿Qué tipo de paso es y por qué conviene mirarlo?",
+    "Antes de cerrar las cajas, alguien revisa cada frasco. ¿Qué paso es y qué problema evita?",
+    "Analizá cómo se prepara una merienda en tu casa.\n\nAnotá en tu carpeta cinco pasos en orden y clasificá cada uno como transformación, transporte, inspección, demora o almacenamiento. Marcá cuál podrías acortar y explicá por qué.",
+    "Desafío de diseño: una mesa de trabajo sin traslados de más\n\n1. Elegí una tarea manual, como armar un regalo.\n2. Listá los materiales y herramientas que usás.\n3. Dibujá tu mesa vista desde arriba y ubicá cada cosa en el orden en que se usa.\n4. Marcá con flechas el recorrido de tus manos y cambiá algo para acortarlo."
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Es una demora: no transforma el material y alarga el proceso, por eso conviene reducirla.",
+     "Es una inspección: evita que lleguen al cliente frascos mal llenados o mal tapados.",
+     "Ejemplo: sacar la leche de la heladera (transporte), calentarla (transformación), esperar (demora), probar la temperatura (inspección) y guardar la leche (almacenamiento). Se puede acortar la demora preparando la taza mientras se calienta.",
+     "No hay una única solución. Un diseño posible: materiales a la izquierda en orden de uso, herramientas al frente y lo terminado a la derecha.\nRevisá: ¿El recorrido no se cruza? ¿Lo que más usás está cerca? ¿Las herramientas filosas quedaron seguras?"
+    ]
+   },
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "analizar",
+    "diseno"
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "aplicar"
+   ],
+   "carpeta_dificultad": 1
+  },
+  "2": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Del campo a la mesa",
+      "ejemplo": {
+       "motor": "rutas_industria",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "rutas_industria_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Materia prima",
+        "texto": "La materia prima es el material que se obtiene de la naturaleza y se transforma para fabricar otra cosa."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Muchos alimentos empiezan en el campo, con un cultivo o con la cría de animales. Después pasan por una industria que los limpia, los transforma y los envasa. Cada etapa agrega trabajo antes de llegar a la mesa."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Agricultura: cultivar y cosechar.",
+         "Ganadería: criar y cuidar animales.",
+         "Industria: transformar y envasar."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Un proceso alimentario por dentro",
+      "ejemplo": {
+       "motor": "proceso_en_cadena",
+       "p": {
+        "caso": {
+         "nombre": "hacer yogur casero",
+         "b": [
+          [
+           "calentar",
+           [
+            [
+             "m",
+             "leche"
+            ],
+            [
+             "e",
+             "calor"
+            ]
+           ],
+           []
+          ],
+          [
+           "fermentar",
+           [
+            [
+             "m",
+             "fermento"
+            ],
+            [
+             "i",
+             "tiempo"
+            ]
+           ],
+           []
+          ],
+          [
+           "enfriar",
+           [
+            [
+             "e",
+             "frío"
+            ]
+           ],
+           [
+            [
+             "e",
+             "calor que sale"
+            ]
+           ]
+          ]
+         ],
+         "entre": [
+          "leche tibia",
+          "leche cuajada"
+         ],
+         "fin": "yogur"
+        }
+       }
+      },
+      "ejercicio": {
+       "motor": "proceso_en_cadena_x",
+       "p": {
+        "caso": {
+         "nombre": "hacer yogur casero",
+         "b": [
+          [
+           "calentar",
+           [
+            [
+             "m",
+             "leche"
+            ],
+            [
+             "e",
+             "calor"
+            ]
+           ],
+           []
+          ],
+          [
+           "fermentar",
+           [
+            [
+             "m",
+             "fermento"
+            ],
+            [
+             "i",
+             "tiempo"
+            ]
+           ],
+           []
+          ],
+          [
+           "enfriar",
+           [
+            [
+             "e",
+             "frío"
+            ]
+           ],
+           [
+            [
+             "e",
+             "calor que sale"
+            ]
+           ]
+          ]
+         ],
+         "entre": [
+          "leche tibia",
+          "leche cuajada"
+         ],
+         "fin": "yogur"
+        }
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Insumo",
+        "texto": "Un insumo es todo lo que se necesita para producir, como materiales, energía o ingredientes."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Para hacer yogur no alcanza con tener leche. Hace falta calor, un fermento, tiempo medido y después frío. Si uno de esos insumos falta o llega en mal momento, el resultado cambia o se echa a perder."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "La materia se transforma.",
+         "La energía calienta y enfría.",
+         "La información indica tiempos y medidas."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Conservar y trasladar alimentos",
+      "ejemplo": {
+       "motor": "almacenar_transportar",
+       "p": {
+        "modo": "guardar"
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada producto con la forma de cuidarlo.",
+        "items": [
+         {
+          "pares": [
+           [
+            "Leche recién ordeñada",
+            "tanque con frío"
+           ],
+           [
+            "Trigo cosechado",
+            "silo seco"
+           ],
+           [
+            "Agua para la granja",
+            "cisterna tapada"
+           ],
+           [
+            "Tablas recién cortadas",
+            "depósito ventilado"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Cadena de frío",
+        "texto": "La cadena de frío es el cuidado que mantiene un alimento refrigerado en cada tramo hasta que se consume."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Un alimento puede estar muy bien elaborado y arruinarse después por guardarlo mal. Por eso cada producto pide un recipiente, una temperatura y un transporte adecuados. Cortar el frío aunque sea un rato ya es un riesgo."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Lo fresco necesita frío.",
+         "Los granos necesitan sequedad.",
+         "Los líquidos necesitan envases limpios."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Agricultura",
+      "definicion": "La agricultura es la producción de vegetales mediante la siembra, el cuidado y la cosecha.",
+      "ejemplo": "Cultivar trigo."
+     },
+     {
+      "concepto": "Ganadería",
+      "definicion": "La ganadería es la cría de animales para obtener alimentos, fibras y otros materiales.",
+      "ejemplo": "Ordeñar en un tambo."
+     },
+     {
+      "concepto": "Envasar",
+      "definicion": "Envasar es colocar el producto en un recipiente que lo proteja e informe qué contiene.",
+      "ejemplo": "Un pote con fecha."
+     },
+     {
+      "concepto": "Frío",
+      "definicion": "El frío frena el desarrollo de microorganismos y por eso conserva muchos alimentos frescos.",
+      "ejemplo": "Camión refrigerado."
+     }
+    ]
+   },
+   "carpeta": [
+    "Un productor cosecha duraznos maduros y el camión sin frío tarda dos días. ¿Qué puede pasar y qué cambiarías?",
+    "En un tambo ordeñan leche y en una planta hacen queso. ¿Qué parte es ganadería y cuál industria?",
+    "Dibujá el diagrama de bloques de cómo se hace el pan.\n\nUsá tres bloques: amasar, leudar y hornear. En cada uno marcá qué entra (materia, energía, información) y qué sale.",
+    "Desafío de diseño: la ficha de producción de un alimento casero\n\n1. Elegí una preparación sencilla y sin fuego, como una ensalada de frutas.\n2. Escribí de dónde viene cada ingrediente: cultivo, cría o industria.\n3. Armá el diagrama con al menos tres pasos y sus entradas y salidas.\n4. Indicá cómo se conserva y durante cuánto tiempo conviene comerla."
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Se pueden echar a perder: conviene refrigerar, acortar el viaje o procesarlos cerca.",
+     "Criar y ordeñar es ganadería; transformar la leche en queso es industria.",
+     "Amasar: entran harina, agua, levadura y la fuerza de las manos; sale masa. Leudar: entra tiempo como información y calor suave; sale masa crecida. Hornear: entra calor; sale pan y calor que se pierde.",
+     "No hay una única solución. Un diseño posible: ficha de ensalada: fruta de cultivo, lavar, cortar y mezclar; salen cáscaras para compost y va a la heladera.\nRevisá: ¿Cada ingrediente tiene origen? ¿Anotaste los restos? ¿La conservación es segura?"
+    ]
+   },
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "diagrama",
+    "diseno"
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "aplicar"
+   ],
+   "carpeta_dificultad": 2
+  },
+  "3": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Un evento también tiene entradas y salidas",
+      "ejemplo": {
+       "motor": "recorrido",
+       "p": {
+        "items": [
+         {
+          "nombre": "Organizar la feria del curso",
+          "ficha": "🎪",
+          "est": [
+           [
+            "Objetivo",
+            "🎯",
+            "acordar para qué se hace y para quién",
+            "una meta clara"
+           ],
+           [
+            "Recursos",
+            "📦",
+            "juntar mesas, materiales, dinero y personas",
+            "lo que entra"
+           ],
+           [
+            "Tareas",
+            "🛠️",
+            "armar, atender, cobrar y limpiar",
+            "la transformación"
+           ],
+           [
+            "Cierre",
+            "✅",
+            "contar lo logrado y anotar mejoras",
+            "lo que sale"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "En la feria del curso, ¿es algo que entra o algo que sale?",
+        "cajas": [
+         "Entra",
+         "Sale"
+        ],
+        "items": [
+         [
+          "Las mesas prestadas",
+          0
+         ],
+         [
+          "La harina para las tortas",
+          0
+         ],
+         [
+          "Las horas de trabajo",
+          0
+         ],
+         [
+          "La plata recaudada",
+          1
+         ],
+         [
+          "Los vasos usados",
+          1
+         ],
+         [
+          "Las familias contentas",
+          1
+         ]
+        ],
+        "cuantos": 5
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Evento como proceso",
+        "texto": "Organizar un evento es un proceso porque usa recursos, sigue pasos ordenados y entrega un resultado."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "No solo las fábricas tienen procesos. Una feria, un torneo o un acto necesitan insumos, tareas en orden y controles. Pensarlos así ayuda a no olvidar nada y a corregir a tiempo."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Entradas: lo que se necesita.",
+         "Tareas: lo que se hace.",
+         "Salidas: resultado y residuos."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Repartir tareas y medios",
+      "ejemplo": {
+       "motor": "organizacion_produccion",
+       "p": {
+        "modo": "tareas",
+        "fijo": true
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí la mejor decisión de organización.",
+        "items": [
+         {
+          "cons": "En la feria, una sola persona cobra, cocina y sirve, y se arma fila.",
+          "ops": [
+           "Repartir las tres tareas",
+           "Pedirle que corra más",
+           "Cerrar el puesto"
+          ],
+          "ayuda": "Cada tarea necesita a alguien."
+         },
+         {
+          "cons": "Hay dos equipos que quieren usar la única mesa larga a la misma hora.",
+          "ops": [
+           "Acordar turnos antes del evento",
+           "Usarla los dos juntos sin hablar",
+           "Dejar la mesa afuera"
+          ],
+          "ayuda": "El recurso es uno solo."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Recurso",
+        "texto": "Un recurso es algo disponible para hacer una tarea, como personas, tiempo, dinero, herramientas o lugar."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Organizar es decidir quién hace cada cosa, con qué, dónde y cuándo. A la tarea que más tarda conviene sumarle ayuda. También hay que revisar que las herramientas alcancen y que el lugar sea seguro."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Quién se hace cargo.",
+         "Con qué herramientas.",
+         "Dónde y en qué momento."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "El tiempo del evento",
+      "ejemplo": {
+       "motor": "ruta_critica",
+       "p": {
+        "modo": "diagrama"
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená la preparación de un torneo de ajedrez escolar.",
+        "items": [
+         {
+          "lista": [
+           "Acordar la fecha y el lugar",
+           "Anotar a las personas inscriptas",
+           "Armar el cruce de partidas",
+           "Jugar las partidas",
+           "Entregar los reconocimientos"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Diagrama de tiempo",
+        "texto": "Un diagrama de tiempo muestra con barras cuándo empieza, cuánto dura y cuándo termina cada una de las tareas."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Algunas tareas pueden hacerse a la vez y otras tienen que esperar. Los carteles se pintan mientras alguien pide permiso, pero no se pueden colgar antes de pintarlos. Un diagrama deja ver esas esperas antes de que aparezcan."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Sucesivas: una después de otra.",
+         "Simultáneas: al mismo tiempo.",
+         "Dependientes: una espera a la otra."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Entradas",
+      "definicion": "Las entradas de un evento son los recursos que hacen falta para poder realizarlo.",
+      "ejemplo": "Mesas y voluntarios."
+     },
+     {
+      "concepto": "Salidas",
+      "definicion": "Las salidas son lo que el evento deja, tanto el resultado buscado como los residuos.",
+      "ejemplo": "Recaudación y basura."
+     },
+     {
+      "concepto": "Responsable",
+      "definicion": "La persona responsable responde por que una tarea se haga bien y a tiempo.",
+      "ejemplo": "Quien cuida la caja."
+     },
+     {
+      "concepto": "Dependencia",
+      "definicion": "Hay dependencia cuando una tarea no puede empezar hasta que otra haya terminado.",
+      "ejemplo": "Colgar tras pintar."
+     }
+    ]
+   },
+   "carpeta": [
+    "Para la feria del curso hay tres mesas y cinco puestos anotados. ¿Qué decisión hay que tomar antes del día?",
+    "Los carteles tardan en secarse y hay que colgarlos. ¿Qué dependencia hay y qué se puede hacer mientras?",
+    "Armá un diagrama de tiempo.\n\nTareas de un festival: pedir permiso (2 días), pintar carteles (2 días, sin esperar el permiso), pegarlos (1 día, después de pintar y con permiso). Dibujá las barras y decí cuántos días dura todo.",
+    "Desafío de diseño: el plan de un evento de tu curso\n\n1. Definí el evento, el objetivo y para quién es.\n2. Listá los recursos que hacen falta.\n3. Escribí al menos cinco tareas y quién hace cada una.\n4. Dibujá un diagrama de tiempo marcando lo simultáneo y lo que depende de otra tarea."
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Acordar turnos o compartir mesas, y repartirlas según la prioridad de cada puesto.",
+     "Colgar depende de que estén secos; mientras se pueden armar mesas o preparar la caja.",
+     "Pedir permiso y pintar van a la vez (días 1 y 2); pegar va el día 3. En total son 3 días.",
+     "No hay una única solución. Un diseño posible: una maratón de lectura: reservar el aula, invitar, juntar libros, armar el rincón y recibir, con dos tareas a la vez.\nRevisá: ¿Cada tarea tiene responsable? ¿Ninguna empieza antes de lo que necesita? ¿Hay plan si algo falla?"
+    ]
+   },
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "representar",
+    "diseno"
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "aplicar"
+   ],
+   "carpeta_dificultad": 3
+  },
+  "4": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Los símbolos del diagrama",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Figuras de un diagrama de flujo",
+          "cols": [
+           "Figura",
+           "Qué indica"
+          ],
+          "filas": [
+           [
+            "Óvalo",
+            "inicio o fin"
+           ],
+           [
+            "Rectángulo",
+            "una acción"
+           ],
+           [
+            "Rombo",
+            "una pregunta de sí o no"
+           ],
+           [
+            "Flecha",
+            "el orden a seguir"
+           ]
+          ],
+          "cierre": "Cada figura tiene un solo significado."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada paso de una merienda con su figura.",
+        "items": [
+         {
+          "pares": [
+           [
+            "Empieza la preparación",
+            "óvalo de inicio"
+           ],
+           [
+            "Calentar la leche",
+            "rectángulo"
+           ],
+           [
+            "¿Está tibia?",
+            "rombo"
+           ],
+           [
+            "Pasar al paso siguiente",
+            "flecha"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Diagrama de flujo",
+        "texto": "Un diagrama de flujo es un dibujo que muestra con figuras y flechas el orden de un proceso."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Explicar un proceso solo con palabras puede dejar dudas sobre el orden. El diagrama usa siempre las mismas figuras, así cualquiera lo puede leer. Se recorre desde el inicio siguiendo las flechas hasta el final."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Óvalo para empezar y terminar.",
+         "Rectángulo para hacer algo.",
+         "Rombo para decidir."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Decisiones y repeticiones",
+      "ejemplo": {
+       "motor": "operaciones_proceso",
+       "p": {
+        "modo": "flujo",
+        "fijo": true
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená el diagrama para regar una planta.",
+        "items": [
+         {
+          "lista": [
+           "Inicio",
+           "Tocar la tierra",
+           "¿Está seca?",
+           "Agregar un poco de agua",
+           "Fin"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Decisión",
+        "texto": "Una decisión es un punto del diagrama donde el camino cambia según la respuesta sea sí o no."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "No todos los procesos van en línea recta. Con una pregunta, el camino se abre en dos salidas y a veces vuelve atrás. Ese regreso sirve para repetir una acción hasta que se cumpla la condición."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Siempre tiene dos salidas.",
+         "Cada salida se rotula.",
+         "Puede volver a un paso anterior."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Revisar un diagrama",
+      "ejemplo": {
+       "motor": "flujos_bloques",
+       "p": {
+        "modo": "lavado"
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí cómo corregir cada diagrama.",
+        "items": [
+         {
+          "cons": "En un diagrama, el rombo «¿hirvió?» tiene solamente la salida «sí».",
+          "ops": [
+           "Agregar la salida «no»",
+           "Borrar el rombo",
+           "Cambiarlo por un óvalo"
+          ],
+          "ayuda": "Toda pregunta necesita dos caminos."
+         },
+         {
+          "cons": "Un diagrama de preparar mate no tiene dónde termina.",
+          "ops": [
+           "Sumar un óvalo de fin",
+           "Agregar otro inicio",
+           "Quitar las flechas"
+          ],
+          "ayuda": "El recorrido tiene que cerrar."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Prueba de escritorio",
+        "texto": "La prueba de escritorio es recorrer el diagrama paso por paso para descubrir errores antes de aplicarlo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Antes de dar por bueno un diagrama conviene seguirlo con el dedo. Hay que probar el camino del sí y también el del no. Además, el diagrama de bloques ayuda a revisar qué entra y qué sale del proceso."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Probar todos los caminos.",
+         "Buscar pasos que falten.",
+         "Verificar que termine."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Óvalo",
+      "definicion": "El óvalo marca dónde empieza y dónde termina el recorrido de un proceso.",
+      "ejemplo": "Inicio y fin."
+     },
+     {
+      "concepto": "Rectángulo",
+      "definicion": "El rectángulo representa una acción concreta que se realiza dentro del proceso.",
+      "ejemplo": "Lavar la taza."
+     },
+     {
+      "concepto": "Rombo",
+      "definicion": "El rombo plantea una pregunta que se responde con sí o con no.",
+      "ejemplo": "¿Ya hirvió?"
+     },
+     {
+      "concepto": "Flecha",
+      "definicion": "La flecha indica en qué dirección se avanza de una figura a la siguiente.",
+      "ejemplo": "Del paso al otro."
+     }
+    ]
+   },
+   "carpeta": [
+    "Un diagrama tiene el rombo «¿está limpio?» con una sola salida. ¿Qué le falta y adónde iría?",
+    "Tu hermano sigue un diagrama y no sabe dónde empezar. ¿Qué figura debería buscar y qué indica?",
+    "Encontrá las fallas.\n\nDiagrama para preparar una taza de cacao: inicio → revolver → poner leche en la taza → poner cacao → ¿está mezclado? (sí: fin; no: fin).\n\nReescribilo corregido y explicá cada cambio.",
+    "Desafío de diseño: un diagrama de flujo para una rutina propia\n\n1. Elegí una rutina con al menos una decisión, como prepararte para salir.\n2. Escribí los pasos en orden.\n3. Dibujá el diagrama con óvalos, rectángulos, rombos y flechas.\n4. Pedile a otra persona que lo siga y corregí donde se confunda."
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Falta la salida «no», que vuelve al paso de limpiar.",
+     "El óvalo de inicio: marca dónde comienza el recorrido.",
+     "Orden correcto: inicio, poner leche, poner cacao, revolver, ¿está mezclado? Si sí, fin; si no, volver a revolver. Las fallas eran revolver antes de tener ingredientes y que el «no» terminara igual.",
+     "No hay una única solución. Un diseño posible: preparar la mochila: inicio, mirar el horario, ¿falta algo?, guardarlo y revisar de nuevo, fin.\nRevisá: ¿Empieza y termina? ¿Cada rombo tiene dos salidas? ¿La otra persona pudo seguirlo sin preguntar?"
+    ]
+   },
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "falla",
+    "diseno"
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "aplicar"
+   ],
+   "carpeta_dificultad": 4
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "multiple_choice",
+    "p": "[[simbolo_proceso:d]] En la panadería, las bandejas quedan esperando turno frente al horno ocupado. ¿Qué tipo de paso marca este símbolo?",
+    "o": [
+     "Almacenamiento",
+     "Operación",
+     "Transporte",
+     "Demora",
+     "Inspección"
+    ],
+    "r": {
+     "correcta": "Demora"
+    },
+    "e": "La espera no transforma ni mueve nada.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] En un taller de dulces, ¿cada paso cambia la fruta o no la cambia?",
+    "o": {
+     "elementos": [
+      "Revisar que las tapas cierren",
+      "Llevar los frascos al estante",
+      "Cocinar con azúcar",
+      "Pelar los duraznos"
+     ],
+     "categorias": [
+      "La cambia",
+      "No la cambia"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Pelar los duraznos": "La cambia",
+      "Cocinar con azúcar": "La cambia",
+      "Llevar los frascos al estante": "No la cambia",
+      "Revisar que las tapas cierren": "No la cambia"
+     }
+    },
+    "e": "Solo transformar modifica el material.",
+    "n": "analizar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Ordená el recorrido de las naranjas en una fábrica de jugo.",
+    "o": [
+     "Lavar",
+     "Envasar",
+     "Recibir la fruta",
+     "Guardar en frío",
+     "Exprimir"
+    ],
+    "r": {
+     "orden": [
+      "Recibir la fruta",
+      "Lavar",
+      "Exprimir",
+      "Envasar",
+      "Guardar en frío"
+     ]
+    },
+    "e": "Cada paso prepara el siguiente.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "[[chequeo]] En un aserradero quieren ahorrar tiempo sin cambiar el producto. ¿Qué pasos conviene revisar primero?",
+    "o": [
+     "Las esperas entre máquina y máquina",
+     "El corte que da forma a la tabla",
+     "Los traslados de ida y vuelta",
+     "El cepillado que alisa la madera"
+    ],
+    "r": {
+     "correctas": [
+      "Las esperas entre máquina y máquina",
+      "Los traslados de ida y vuelta"
+     ]
+    },
+    "e": "Esperar y trasladar no agregan valor al material.",
+    "n": "analizar"
+   }
+  ],
+  "2": [
+   {
+    "t": "matching",
+    "p": "[[memorama]] Uní cada etapa de la leche con la actividad a la que pertenece.",
+    "o": {
+     "izquierda": [
+      "Ordeñar las vacas",
+      "Sembrar la alfalfa",
+      "Hacer queso en la planta",
+      "Llevar el queso al almacén"
+     ],
+     "derecha": [
+      "distribución",
+      "industria",
+      "ganadería",
+      "agricultura"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Ordeñar las vacas": "ganadería",
+      "Sembrar la alfalfa": "agricultura",
+      "Hacer queso en la planta": "industria",
+      "Llevar el queso al almacén": "distribución"
+     }
+    },
+    "e": "Cada actividad hace una parte del recorrido.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[bloques_proceso:fermentar|m:leche|m:fermento|i:tiempo>m:yogur]] Mirá el bloque: ¿qué flujo entra para avisar cuándo terminar?",
+    "o": [
+     "El yogur, que es el producto",
+     "La leche, que es materia",
+     "El tiempo, que es información"
+    ],
+    "r": {
+     "correcta": "El tiempo, que es información"
+    },
+    "e": "La información ordena cuándo actuar.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Tocá la frase equivocada sobre la producción de alimentos.",
+    "o": {
+     "segmentos": [
+      "La cosecha da la materia prima.",
+      "La industria la limpia y la transforma.",
+      "La leche puede viajar sin frío aunque sea lejos.",
+      "El envase protege y lleva la fecha."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "La leche necesita cadena de frío.",
+    "n": "error"
+   },
+   {
+    "t": "keywords",
+    "p": "Un camión con carne se quedó sin refrigeración durante horas y la quieren vender igual. Explicá qué problema hay y qué harías.",
+    "o": {
+     "ayuda": "Escribí dos o tres oraciones."
+    },
+    "r": "Debe explicar que se cortó la cadena de frío, que los microorganismos crecen y es un riesgo para la salud, y que no corresponde venderla sin control.",
+    "e": "Sin frío los microorganismos crecen y es un riesgo para la salud.",
+    "n": "analizar"
+   }
+  ],
+  "3": [
+   {
+    "t": "multiple_choice",
+    "p": "[[gantt:pintar carteles,0,3|colgarlos,3,1|armar mesas,0,2]] Mirá el diagrama de la feria. ¿Cuándo se puede empezar a colgar los carteles?",
+    "o": [
+     "Al mismo tiempo que se pintan",
+     "Antes de armar las mesas",
+     "Después de pintarlos"
+    ],
+    "r": {
+     "correcta": "Después de pintarlos"
+    },
+    "e": "Colgar depende de haber pintado.",
+    "n": "analizar"
+   },
+   {
+    "t": "classify",
+    "p": "[[balanza]] El curso piensa poner un solo puesto grande en la feria en lugar de tres chicos. Pesá cada argumento.",
+    "o": {
+     "elementos": [
+      "Se comparten las herramientas",
+      "Se necesita una sola caja",
+      "Se puede armar una fila larga",
+      "Muchas personas se chocan en poco espacio"
+     ],
+     "categorias": [
+      "A favor",
+      "En contra"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Se necesita una sola caja": "A favor",
+      "Se comparten las herramientas": "A favor",
+      "Se puede armar una fila larga": "En contra",
+      "Muchas personas se chocan en poco espacio": "En contra"
+     }
+    },
+    "e": "Organizar es pesar ventajas y costos.",
+    "n": "analizar"
+   },
+   {
+    "t": "table_fill",
+    "p": "[[comparativa]] Escribí ENTRADA o SALIDA para cada elemento del torneo de fútbol del barrio.",
+    "o": {
+     "columnas": [
+      "Elemento",
+      "Tipo"
+     ],
+     "filas": [
+      [
+       "Las pelotas y los conos",
+       ""
+      ],
+      [
+       "La tabla de resultados final",
+       ""
+      ]
+     ]
+    },
+    "r": {
+     "celdas": {
+      "1|Tipo": [
+       "entrada"
+      ],
+      "2|Tipo": [
+       "salida"
+      ]
+     }
+    },
+    "e": "Lo que se usa entra; lo que queda sale.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] Uní cada olvido en un acto escolar con su consecuencia.",
+    "o": {
+     "izquierda": [
+      "Nadie probó el micrófono",
+      "No se contaron las sillas",
+      "No se repartieron turnos",
+      "No hubo cestos"
+     ],
+     "derecha": [
+      "hay gente de pie",
+      "no se escucha el discurso",
+      "queda el patio sucio",
+      "dos hacen lo mismo"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Nadie probó el micrófono": "no se escucha el discurso",
+      "No se contaron las sillas": "hay gente de pie",
+      "No se repartieron turnos": "dos hacen lo mismo",
+      "No hubo cestos": "queda el patio sucio"
+     }
+    },
+    "e": "Cada tarea evita un problema.",
+    "n": "analizar"
+   }
+  ],
+  "4": [
+   {
+    "t": "multiple_choice",
+    "p": "[[red_tareas:2,5,3,1]] Mirá la red de tareas de un proyecto. ¿Cuál es la duración mínima en días?",
+    "o": [
+     "6",
+     "8",
+     "11"
+    ],
+    "r": {
+     "correcta": "8"
+    },
+    "e": "Se suma el camino más largo: 2, 5 y 1.",
+    "n": "analizar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Ordená el diagrama de flujo para preparar un té.",
+    "o": [
+     "Fin",
+     "Servir sobre el saquito",
+     "Calentar el agua",
+     "¿Ya está caliente?",
+     "Inicio"
+    ],
+    "r": {
+     "orden": [
+      "Inicio",
+      "Calentar el agua",
+      "¿Ya está caliente?",
+      "Servir sobre el saquito",
+      "Fin"
+     ]
+    },
+    "e": "La pregunta va antes de servir.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Uní cada figura del diagrama de flujo con un ejemplo de lavar la bici.",
+    "o": {
+     "izquierda": [
+      "Óvalo",
+      "Rectángulo",
+      "Rombo",
+      "Flecha"
+     ],
+     "derecha": [
+      "¿quedó barro?",
+      "empiezo o termino",
+      "y después sigo",
+      "paso la esponja"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Óvalo": "empiezo o termino",
+      "Rectángulo": "paso la esponja",
+      "Rombo": "¿quedó barro?",
+      "Flecha": "y después sigo"
+     }
+    },
+    "e": "Cada figura significa algo distinto.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Tocá la línea mal hecha de este diagrama para inflar una rueda.",
+    "o": {
+     "segmentos": [
+      "Inicio",
+      "Conectar el inflador",
+      "Rombo «¿está firme?» con una sola salida",
+      "Fin"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "Una decisión necesita salida sí y salida no.",
+    "n": "error"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[simbolo_proceso:i]] Antes de guardar las cajas, alguien pesa una para ver que esté completa. ¿Qué tipo de paso es?",
+    "o": [
+     "Operación",
+     "Inspección",
+     "Demora",
+     "Almacenamiento",
+     "Transporte"
+    ],
+    "r": {
+     "correcta": "Inspección"
+    },
+    "e": "Controlar no transforma el producto.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] Clasificá lo que ocurre en la preparación de la fiesta del barrio.",
+    "o": {
+     "elementos": [
+      "Las personas voluntarias",
+      "Los tablones",
+      "Armar el escenario",
+      "Cobrar las entradas"
+     ],
+     "categorias": [
+      "Tarea",
+      "Recurso"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Armar el escenario": "Tarea",
+      "Cobrar las entradas": "Tarea",
+      "Los tablones": "Recurso",
+      "Las personas voluntarias": "Recurso"
+     }
+    },
+    "e": "Las tareas se hacen con recursos.",
+    "n": "aplicar"
+   },
+   {
+    "t": "keywords",
+    "p": "Un compañero dice que su proceso no tiene demoras porque nadie las escribió en el diagrama. ¿Qué le respondés?",
+    "o": {
+     "ayuda": "Escribí dos o tres oraciones."
+    },
+    "r": "Debe explicar que las esperas existen aunque no se anoten, y que conviene observarlas y marcarlas en el diagrama para reducirlas.",
+    "e": "El diagrama tiene que mostrar lo que pasa de verdad.",
+    "n": "analizar"
+   },
+   {
+    "t": "multi_select",
+    "p": "¿Qué muestra un buen diagrama de bloques de un molino de harina?",
+    "o": [
+     "La energía que usa la máquina",
+     "El grano que entra",
+     "La harina que sale",
+     "El color de las paredes"
+    ],
+    "r": {
+     "correctas": [
+      "El grano que entra",
+      "La energía que usa la máquina",
+      "La harina que sale"
+     ]
+    },
+    "e": "Se muestran entradas y salidas del proceso.",
+    "n": "analizar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "Las latas viajan por una cinta hasta el depósito. ¿Qué operación es?",
+    "o": [
+     "Inspección",
+     "Transporte",
+     "Transformación"
+    ],
+    "r": {
+     "correcta": "Transporte"
+    },
+    "e": "Se mueven sin cambiar.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "true_false",
+    "p": "Una demora transforma el material aunque nadie lo toque.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "Esperar no lo cambia.",
+    "n": "analizar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "classify",
+    "p": "En un taller de velas, ubicá cada paso.",
+    "o": {
+     "elementos": [
+      "Contar las velas",
+      "Guardarlas en cajas",
+      "Derretir la cera",
+      "Volcar en moldes"
+     ],
+     "categorias": [
+      "Transforma",
+      "No transforma"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Derretir la cera": "Transforma",
+      "Volcar en moldes": "Transforma",
+      "Contar las velas": "No transforma",
+      "Guardarlas en cajas": "No transforma"
+     }
+    },
+    "e": "Contar y guardar no cambian la vela.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "matching",
+    "p": "Uní cada producto con su materia prima.",
+    "o": {
+     "izquierda": [
+      "Harina",
+      "Queso",
+      "Pulóver"
+     ],
+     "derecha": [
+      "leche",
+      "lana",
+      "trigo"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Harina": "trigo",
+      "Queso": "leche",
+      "Pulóver": "lana"
+     }
+    },
+    "e": "Todos salen del campo o de la cría.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "ordering",
+    "p": "Ordená el camino de la harina hasta tu casa.",
+    "o": [
+     "Guardar en el silo",
+     "Moler",
+     "Cosechar el trigo",
+     "Repartir a los comercios",
+     "Envasar"
+    ],
+    "r": {
+     "orden": [
+      "Cosechar el trigo",
+      "Guardar en el silo",
+      "Moler",
+      "Envasar",
+      "Repartir a los comercios"
+     ]
+    },
+    "e": "Primero se obtiene, después se transforma y se distribuye.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "keywords",
+    "p": "Explicá por qué la leche necesita frío durante todo el recorrido.",
+    "o": {
+     "ayuda": "Pensá en lo que pasa si se corta."
+    },
+    "r": {
+     "grupos": [
+      [
+       "frío",
+       "frio",
+       "refriger*",
+       "temperatura"
+      ],
+      [
+       "microb*",
+       "bacteri*",
+       "echa*",
+       "pudr*",
+       "descompon*",
+       "conserv*",
+       "salud"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "El frío frena a los microorganismos.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "En la feria, ¿cuál es una salida del proceso?",
+    "o": [
+     "Las mesas prestadas",
+     "La basura que queda",
+     "La receta"
+    ],
+    "r": {
+     "correcta": "La basura que queda"
+    },
+    "e": "Las salidas incluyen residuos.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multi_select",
+    "p": "¿Qué hay que decidir al repartir una tarea?",
+    "o": [
+     "Con qué la hace",
+     "Quién la hace",
+     "Qué signo tiene",
+     "Cuándo la hace"
+    ],
+    "r": {
+     "correctas": [
+      "Quién la hace",
+      "Con qué la hace",
+      "Cuándo la hace"
+     ]
+    },
+    "e": "Persona, medios y momento.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "fill_blank",
+    "p": "Las tareas que se hacen al mismo tiempo se llaman ___.",
+    "r": {
+     "huecos": [
+      [
+       "simultáneas",
+       "simultaneas"
+      ]
+     ]
+    },
+    "e": "Las otras son sucesivas.",
+    "n": "recordar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "¿Qué figura se usa para una pregunta de sí o no?",
+    "o": [
+     "Óvalo",
+     "Rectángulo",
+     "Rombo"
+    ],
+    "r": {
+     "correcta": "Rombo"
+    },
+    "e": "El rombo abre dos caminos.",
+    "n": "recordar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "ordering",
+    "p": "Ordená un diagrama para lavarse las manos.",
+    "o": [
+     "Enjuagar",
+     "Fin",
+     "Mojar las manos",
+     "Inicio",
+     "Poner jabón",
+     "Frotar"
+    ],
+    "r": {
+     "orden": [
+      "Inicio",
+      "Mojar las manos",
+      "Poner jabón",
+      "Frotar",
+      "Enjuagar",
+      "Fin"
+     ]
+    },
+    "e": "Empieza y termina con óvalos.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "true_false",
+    "p": "Probar el diagrama siguiendo sus dos salidas ayuda a encontrar errores.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Verdadero"
+    },
+    "e": "Es la prueba de escritorio.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "keywords",
+    "p": "Un diagrama repite para siempre «calentar» porque nunca llega al fin. Proponé cómo arreglarlo.",
+    "o": {
+     "ayuda": "Pensá en la pregunta."
+    },
+    "r": {
+     "grupos": [
+      [
+       "rombo",
+       "decisión",
+       "decision",
+       "pregunta",
+       "condición",
+       "condicion"
+      ],
+      [
+       "salida",
+       "sí",
+       "fin",
+       "termin*",
+       "cortar*",
+       "salir"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "Se agrega una decisión con una salida que lleve al fin.",
+    "n": "analizar"
+   }
+  ]
+ ],
+ "actualizar_preguntas": true
+}

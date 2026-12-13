@@ -1,0 +1,320 @@
+{
+ "slug": "tec2-m1-n3",
+ "step_id": "33657d49-d23d-4e6a-aba5-5460d8d698fb",
+ "materia": "Tecnología II",
+ "titulo": "Organizar un evento como un proceso",
+ "sub": "Tecnología II · Misión 1 · Nivel 3",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Vera tiene que organizar el campamento del club.",
+    "Le parece un lío imposible.",
+    "Le proponemos mirarlo como se mira una fábrica.",
+    "Primero lo que entra.",
+    "Después lo que se hace y lo que sale."
+   ],
+   "contacto": {
+    "nombre": "Vera",
+    "emoji": "👧"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "Me toca organizar el campamento"
+    },
+    {
+     "yo": false,
+     "txt": "No sé por dónde empezar 😰"
+    },
+    {
+     "yo": true,
+     "txt": "Pensalo como un proceso"
+    },
+    {
+     "yo": true,
+     "txt": "Qué entra, qué se hace y qué sale"
+    }
+   ],
+   "titulo": "UN EVENTO",
+   "sub": "también es un proceso"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Planificar es decidir por adelantado.",
+    "Así los problemas aparecen en el papel, cuando todavía son fáciles de arreglar."
+   ],
+   "palabra": "Planificar",
+   "texto": "Decidir antes qué se va a hacer, cómo, cuándo y con qué",
+   "emoji": "🗺️"
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "Vera dibuja cuatro casilleros.",
+    "En uno anota lo que entra: carpas, comida y personas.",
+    "En otro, las tareas.",
+    "En el tercero, qué va a controlar.",
+    "Y en el último, lo que queda al terminar."
+   ],
+   "titulo": "EL MAPA DEL CAMPAMENTO",
+   "celdas": [
+    {
+     "cab": "ENTRA",
+     "txt": "carpas, comida, gente"
+    },
+    {
+     "cab": "SE HACE",
+     "txt": "armar, cocinar, cuidar"
+    },
+    {
+     "cab": "SE CONTROLA",
+     "txt": "lista y horarios"
+    },
+    {
+     "cab": "SALE",
+     "txt": "recuerdos y residuos"
+    }
+   ]
+  },
+  {
+   "t": "pasos",
+   "voz": [
+    "Ahora ordena la llegada.",
+    "Primero cuentan que estén todos.",
+    "Con luz de día arman las carpas.",
+    "Después juntan agua en los bidones.",
+    "Y recién entonces preparan la cena."
+   ],
+   "titulo": "EL PRIMER DÍA",
+   "items": [
+    {
+     "txt": "Llegar y contar",
+     "emoji": "🧍"
+    },
+    {
+     "txt": "Armar las carpas",
+     "emoji": "⛺"
+    },
+    {
+     "txt": "Juntar agua",
+     "emoji": "💧"
+    },
+    {
+     "txt": "Preparar la cena",
+     "emoji": "🍲"
+    }
+   ]
+  },
+  {
+   "t": "dilema",
+   "voz": [
+    "Aparece un imprevisto: pronostican lluvia. Vera puede cruzar los dedos y salir igual.",
+    "O puede preparar un juego bajo techo como alternativa.",
+    "Un buen plan tiene previsto qué hacer si algo falla."
+   ],
+   "situacion": "Se anuncia lluvia para el sábado de la caminata.",
+   "emoji": "🌧️",
+   "a": {
+    "txt": "Ir igual sin plan",
+    "consecuencia": "todos mojados y apurados",
+    "emoji": "😬"
+   },
+   "b": {
+    "txt": "Tener una actividad bajo techo",
+    "consecuencia": "el día sigue en pie",
+    "emoji": "🏠"
+   }
+  },
+  {
+   "t": "dialogo",
+   "voz": [
+    "Vera comenta que todos quieren cocinar.",
+    "Su amigo Teo pregunta quién va a lavar.",
+    "Ella admite que no lo pensó.",
+    "Entonces proponen turnos anotados, para que ninguna tarea quede sin dueño."
+   ],
+   "personas": [
+    {
+     "nombre": "Vera",
+     "emoji": "👧"
+    },
+    {
+     "nombre": "Teo",
+     "emoji": "👦"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": 0,
+     "txt": "Todos quieren cocinar"
+    },
+    {
+     "quien": 1,
+     "txt": "¿Y quién lava?"
+    },
+    {
+     "quien": 0,
+     "txt": "No lo había pensado"
+    },
+    {
+     "quien": 1,
+     "txt": "Hagamos turnos en una lista"
+    }
+   ]
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "Todo queda en una planilla.",
+    "Las carpas son del equipo rojo apenas llegan.",
+    "La cena le toca al azul al atardecer.",
+    "Y la basura la junta el verde antes de dormir."
+   ],
+   "titulo": "LA PLANILLA DE VERA",
+   "columnas": [
+    "Tarea",
+    "Responsable",
+    "Momento"
+   ],
+   "filas": [
+    [
+     "Carpas",
+     "equipo rojo",
+     "al llegar"
+    ],
+    [
+     "Cena",
+     "equipo azul",
+     "al atardecer"
+    ],
+    [
+     "Basura",
+     "equipo verde",
+     "antes de dormir"
+    ]
+   ]
+  },
+  {
+   "t": "balanza",
+   "voz": [
+    "Pesemos dos maneras de organizarse. Un solo jefe decide rápido, pero termina saturado.",
+    "Los equipos reparten el trabajo y piden coordinación.",
+    "Para un campamento largo conviene la segunda."
+   ],
+   "izq": {
+    "cab": "UN SOLO JEFE",
+    "items": [
+     "decide rápido",
+     "se satura"
+    ]
+   },
+   "der": {
+    "cab": "EQUIPOS",
+    "items": [
+     "reparten tareas",
+     "se coordinan"
+    ]
+   },
+   "gana": "der"
+  },
+  {
+   "t": "ciclo",
+   "voz": [
+    "Al volver, Vera no tira la planilla.",
+    "Primero se planea.",
+    "Después se hace.",
+    "Luego se revisa qué salió mal.",
+    "Y se cambia para la próxima salida."
+   ],
+   "titulo": "MEJORAR PARA LA PRÓXIMA",
+   "items": [
+    "Planear",
+    "Hacer",
+    "Revisar",
+    "Cambiar"
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "A las nueve de la noche todavía no había agua.",
+    "La cocina no podía empezar.",
+    "Faltó anotar esa tarea antes de la cena y ponerle un responsable."
+   ],
+   "pregunta": "La cena se atrasó porque nadie había ido a buscar agua. ¿Qué faltó en el plan?",
+   "opciones": [
+    "Poner esa tarea antes y con responsable",
+    "Cocinar más rápido",
+    "Llevar menos gente"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos errores de organizador novato.",
+    "Los procesos no viven solo en las fábricas.",
+    "Y el entusiasmo ayuda, pero no reemplaza repartir tareas y controlarlas."
+   ],
+   "items": [
+    {
+     "mal": "Los procesos son solo de fábricas",
+     "bien": "Un evento también tiene pasos"
+    },
+    {
+     "mal": "Con ganas alcanza",
+     "bien": "Hace falta repartir y controlar"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Ahora planificá vos una tarde de juegos. Pensá qué necesitás conseguir.",
+    "Elegí una tarea y quién la hace, y algo que quede al terminar.",
+    "Por ejemplo: una soga, Leo arma equipos y los restos van a una bolsa."
+   ],
+   "texto": "Organizá una tarde de juegos: decí un recurso, una tarea con responsable y una salida.",
+   "segundos": 25,
+   "respuesta": "Recurso: una soga. Tarea: Leo arma los equipos. Salida: residuos en una bolsa",
+   "emoji": "🪢",
+   "titulo": "TU TURNO",
+   "sub": "planear en tres datos"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Vera llegó tranquila al campamento.",
+    "Sabía qué recursos necesitaba.",
+    "Cada tarea tenía nombre.",
+    "Controlaba con su planilla.",
+    "Y previó qué hacer con los restos.",
+    "Ahora te toca practicar."
+   ],
+   "items": [
+    [
+     "ENTRADAS",
+     "recursos"
+    ],
+    [
+     "TAREAS",
+     "con responsable"
+    ],
+    [
+     "CONTROL",
+     "listas y horarios"
+    ],
+    [
+     "SALIDAS",
+     "resultado y restos"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

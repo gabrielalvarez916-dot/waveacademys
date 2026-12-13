@@ -1,0 +1,270 @@
+{
+ "slug": "tec2-m1-n4",
+ "step_id": "c20b43c6-7453-44f7-aed0-6a4f55bfffa8",
+ "materia": "Tecnología II",
+ "titulo": "Diagramas de flujo",
+ "sub": "Tecnología II · Misión 1 · Nivel 4",
+ "escenas": [
+  {
+   "t": "historia",
+   "voz": [
+    "Bruno se queda un rato a cargo de la biblioteca.",
+    "Llega una nena con un libro y él no sabe qué hacer.",
+    "En la pared hay un dibujo con figuras y flechas.",
+    "Vamos a aprender a leerlo."
+   ],
+   "personaje": {
+    "nombre": "Bruno",
+    "emoji": "🧑"
+   },
+   "lugar": "la biblioteca del barrio",
+   "lineas": [
+    "Me quedo a cargo hoy",
+    "¿Cómo presto un libro?",
+    "La bibliotecaria dejó un dibujo"
+   ],
+   "titulo": "DIAGRAMAS",
+   "sub": "leer un proceso de un vistazo"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Un algoritmo es una lista de pasos sin dudas posibles.",
+    "El diagrama de flujo es una de las maneras de dibujarlo."
+   ],
+   "palabra": "Algoritmo",
+   "texto": "Lista ordenada de pasos para resolver una tarea sin ambigüedades",
+   "emoji": "🧮"
+  },
+  {
+   "t": "bloques",
+   "voz": [
+    "Cada figura dice algo distinto.",
+    "El óvalo marca el arranque o el cierre.",
+    "El cuadro indica una acción.",
+    "El rombo hace una pregunta.",
+    "Y la flecha muestra para dónde seguir."
+   ],
+   "titulo": "LAS PIEZAS DEL DIBUJO",
+   "items": [
+    {
+     "cab": "ÓVALO",
+     "txt": "arranca o cierra"
+    },
+    {
+     "cab": "CUADRO",
+     "txt": "hace algo"
+    },
+    {
+     "cab": "ROMBO",
+     "txt": "pregunta"
+    },
+    {
+     "cab": "FLECHA",
+     "txt": "manda el orden"
+    }
+   ]
+  },
+  {
+   "t": "flujo",
+   "voz": [
+    "Este es el dibujo de la pared. Todo empieza en el inicio.",
+    "Se pide el carné.",
+    "Una pregunta averigua si debe algún libro.",
+    "Si no debe nada, se anota el préstamo.",
+    "Y ahí termina."
+   ],
+   "titulo": "PRESTAR UN LIBRO",
+   "items": [
+    {
+     "txt": "Inicio",
+     "emoji": "🟢"
+    },
+    {
+     "txt": "Pedir el carné",
+     "emoji": "🪪"
+    },
+    {
+     "txt": "¿Debe algún libro?",
+     "emoji": "❓"
+    },
+    {
+     "txt": "Anotar el préstamo",
+     "emoji": "✍️"
+    },
+    {
+     "txt": "Fin",
+     "emoji": "🔴"
+    }
+   ]
+  },
+  {
+   "t": "causas",
+   "voz": [
+    "Bruno nota que un rombo tiene una sola salida. Si la respuesta es la otra, no hay camino.",
+    "Quien atiende no sabe qué hacer.",
+    "El proceso se traba.",
+    "Y cada persona improvisa a su manera."
+   ],
+   "causa": {
+    "txt": "Falta la salida «no»",
+    "emoji": "🚫"
+   },
+   "items": [
+    {
+     "txt": "Nadie sabe qué hacer",
+     "emoji": "🤷"
+    },
+    {
+     "txt": "El proceso se traba",
+     "emoji": "🧱"
+    },
+    {
+     "txt": "Se improvisa distinto",
+     "emoji": "🎲"
+    }
+   ]
+  },
+  {
+   "t": "corrige",
+   "voz": [
+    "Arreglemos dos fallas. Anotar antes de saber quién es no tiene sentido.",
+    "Se da vuelta el orden. Y el rombo recibe sus dos salidas,",
+    "una para cada respuesta."
+   ],
+   "titulo": "CORREGIR EL DIBUJO",
+   "cambios": [
+    {
+     "antes": "Anotar y después pedir el carné",
+     "despues": "Pedir el carné y después anotar",
+     "motivo": ""
+    },
+    {
+     "antes": "Rombo con una salida",
+     "despues": "Rombo con sí y no",
+     "motivo": ""
+    }
+   ]
+  },
+  {
+   "t": "patron",
+   "voz": [
+    "A veces el diagrama vuelve atrás. Se pregunta y después se arregla algo.",
+    "Se vuelve a preguntar y a arreglar. Pensá qué viene.",
+    "Otra vez la pregunta, hasta que la respuesta permita salir."
+   ],
+   "titulo": "UN CAMINO QUE SE REPITE",
+   "items": [
+    "❓",
+    "🔧",
+    "❓",
+    "🔧"
+   ],
+   "falta": "❓",
+   "regla": "se vuelve a preguntar después de cada arreglo"
+  },
+  {
+   "t": "zoom",
+   "voz": [
+    "Para revisar conviene mirar en tres niveles. Primero el dibujo completo, del inicio al fin.",
+    "Después cada pregunta y sus salidas.",
+    "Y al final las flechas que regresan, para asegurarse de que no giren sin parar."
+   ],
+   "niveles": [
+    {
+     "emoji": "🗺️",
+     "txt": "Todo el diagrama"
+    },
+    {
+     "emoji": "🔀",
+     "txt": "La pregunta que divide"
+    },
+    {
+     "emoji": "➡️",
+     "txt": "La flecha que vuelve"
+    }
+   ]
+  },
+  {
+   "t": "quiz4",
+   "voz": [
+    "El sistema muestra que debe un libro.",
+    "La pregunta del rombo se responde que sí.",
+    "Entonces Bruno sigue esa salida, que pide devolverlo antes."
+   ],
+   "pregunta": "La nena tiene un libro sin devolver. Según el dibujo, ¿qué camino toma Bruno?",
+   "opciones": [
+    "La salida «sí» del rombo",
+    "El óvalo de inicio",
+    "Anotar el préstamo igual",
+    "Ninguno"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos cosas que conviene evitar.",
+    "Las figuras no son adorno: cada una dice algo preciso.",
+    "Y un diagrama se prueba recorriendo todos los caminos antes de usarlo."
+   ],
+   "items": [
+    {
+     "mal": "Cualquier figura sirve",
+     "bien": "Cada forma tiene un significado"
+    },
+    {
+     "mal": "Un diagrama no se prueba",
+     "bien": "Hay que recorrer todos sus caminos"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Ahora dictá un diagrama vos. La tarea es cargar un celular.",
+    "Tiene que empezar, incluir una pregunta y terminar.",
+    "Por ejemplo: conectar, preguntar si está lleno, esperar o desconectar."
+   ],
+   "texto": "Dictá en voz alta el diagrama para cargar un celular, con una pregunta incluida.",
+   "segundos": 25,
+   "respuesta": "Inicio, conectar, ¿está lleno? Si no, esperar. Si sí, desconectar y fin",
+   "emoji": "🔋",
+   "titulo": "TU TURNO",
+   "sub": "armar tu algoritmo"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Bruno prestó el libro sin equivocarse.",
+    "El óvalo abre y cierra.",
+    "El cuadro actúa.",
+    "El rombo siempre tiene dos salidas.",
+    "Y antes de confiar en el dibujo se lo recorre entero.",
+    "Ahora te toca practicar."
+   ],
+   "items": [
+    [
+     "ÓVALO",
+     "inicio y fin"
+    ],
+    [
+     "CUADRO",
+     "acción"
+    ],
+    [
+     "ROMBO",
+     "dos salidas"
+    ],
+    [
+     "PRUEBA",
+     "recorrerlo todo"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}
