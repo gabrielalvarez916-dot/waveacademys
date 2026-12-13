@@ -1487,22 +1487,22 @@
    1,
    {
     "t": "ordering",
-    "p": "Ordená las figuras de la que dura más a la que dura menos, como para armar una lámina.",
+    "p": "Armás una lámina para que otra persona toque tu ritmo. Ordená lo que hacés.",
     "o": [
-     "Corchea",
-     "Redonda",
-     "Blanca",
-     "Negra"
+     "Escribir los signos en orden",
+     "Probar que alguien lo toque",
+     "Elegir un signo para cada golpe",
+     "Explicar qué significa cada uno"
     ],
     "r": {
      "orden": [
-      "Redonda",
-      "Blanca",
-      "Negra",
-      "Corchea"
+      "Elegir un signo para cada golpe",
+      "Escribir los signos en orden",
+      "Explicar qué significa cada uno",
+      "Probar que alguien lo toque"
      ]
     },
-    "e": "Cada una vale la mitad.",
+    "e": "Primero se acuerdan los signos.",
     "n": "analizar"
    }
   ],
@@ -1510,16 +1510,16 @@
    1,
    {
     "t": "short_answer",
-    "p": "En un compás de 4/4 hay dos negras; falta una sola figura para completarlo. ¿Cuál es?",
+    "p": "Un ritmo tiene un golpe, un hueco sin sonido y otro golpe. ¿Cómo se llama ese hueco en música?",
     "o": {},
     "r": {
      "acepta": [
-      "blanca",
-      "una blanca",
-      "la blanca"
+      "silencio",
+      "un silencio",
+      "el silencio"
      ]
     },
-    "e": "Dos más dos son cuatro.",
+    "e": "El silencio también es parte del ritmo.",
     "n": "aplicar"
    }
   ],
@@ -1561,15 +1561,15 @@
    2,
    {
     "t": "true_false",
-    "p": "En la clave de son 3-2 los cinco golpes están separados siempre por la misma distancia.",
+    "p": "Un patrón con golpes separados de manera despareja puede repetirse igual en cada vuelta.",
     "o": [
      "Verdadero",
      "Falso"
     ],
     "r": {
-     "correcta": "Falso"
+     "correcta": "Verdadero"
     },
-    "e": "No se reparten parejo.",
+    "e": "Lo que importa es que vuelva siempre igual.",
     "n": "analizar"
    }
   ],
@@ -1663,13 +1663,13 @@
    4,
    {
     "t": "classify",
-    "p": "¿Cada anotación indica que se toca o que se espera?",
+    "p": "En una hoja de casilleros, ¿cada anotación indica que se toca o que se espera?",
     "o": {
      "elementos": [
-      "Una negra",
+      "Un casillero con una cruz",
       "Un casillero pintado",
-      "Un silencio de negra",
-      "Un casillero vacío"
+      "Un casillero vacío",
+      "Un guion"
      ],
      "categorias": [
       "Se toca",
@@ -1678,13 +1678,13 @@
     },
     "r": {
      "categorias": {
-      "Una negra": "Se toca",
-      "Un silencio de negra": "Se espera",
+      "Un casillero con una cruz": "Se toca",
       "Un casillero pintado": "Se toca",
-      "Un casillero vacío": "Se espera"
+      "Un casillero vacío": "Se espera",
+      "Un guion": "Se espera"
      }
     },
-    "e": "El silencio también ocupa tiempo.",
+    "e": "Lo marcado suena.",
     "n": "analizar"
    }
   ],
@@ -1692,7 +1692,7 @@
    4,
    {
     "t": "keywords",
-    "p": "Le diste tu partitura a un compañero y tocó algo muy distinto de lo que pensabas. Explicá qué revisarías.",
+    "p": "Le diste tu ritmo anotado a un compañero y tocó algo muy distinto de lo que pensabas. Explicá qué revisarías.",
     "o": {
      "ayuda": "Escribí una o dos frases."
     },
@@ -1721,7 +1721,7 @@
    4,
    {
     "t": "true_false",
-    "p": "Una hoja puede combinar figuras tradicionales con signos propios si la leyenda lo explica.",
+    "p": "Una hoja puede combinar dibujos conocidos con signos propios si la leyenda lo explica.",
     "o": [
      "Verdadero",
      "Falso"

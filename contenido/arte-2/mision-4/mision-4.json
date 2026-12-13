@@ -1366,16 +1366,16 @@
    1,
    {
     "t": "multiple_choice",
-    "p": "Tocás todas las teclas blancas de do a do en orden. ¿Qué escala es?",
+    "p": "Una melodía va subiendo de a pasos, un sonido después del otro, como una escalera. ¿Qué está recorriendo?",
     "o": [
-     "Una octava de silencios",
-     "Do mayor",
-     "La menor"
+     "Una escala",
+     "Un silencio",
+     "Un timbre"
     ],
     "r": {
-     "correcta": "Do mayor"
+     "correcta": "Una escala"
     },
-    "e": "Empieza y reposa en do.",
+    "e": "La escala avanza paso a paso.",
     "n": "aplicar"
    }
   ],
@@ -1383,7 +1383,7 @@
    1,
    {
     "t": "true_false",
-    "p": "Entre mi y fa hay un semitono porque no existe tecla negra entre ellas.",
+    "p": "Cambiar la velocidad y la fuerza puede cambiar el clima de una misma melodía.",
     "o": [
      "Verdadero",
      "Falso"
@@ -1391,7 +1391,7 @@
     "r": {
      "correcta": "Verdadero"
     },
-    "e": "Son teclas vecinas.",
+    "e": "El clima depende de cómo se la hace sonar.",
     "n": "analizar"
    }
   ],
@@ -1399,16 +1399,16 @@
    1,
    {
     "t": "short_answer",
-    "p": "En el teclado vas de do a re pasando por la tecla negra, dos semitonos en total. ¿Cómo se llama esa distancia?",
+    "p": "Una canción te suena triste y lenta. ¿Cómo se llama la sensación que produce una música?",
     "o": {},
     "r": {
      "acepta": [
-      "tono",
-      "un tono",
-      "el tono"
+      "clima",
+      "el clima",
+      "un clima"
      ]
     },
-    "e": "Dos semitonos suman un tono.",
+    "e": "El clima es lo que la música transmite.",
     "n": "aplicar"
    }
   ],
@@ -1416,7 +1416,7 @@
    2,
    {
     "t": "multiple_choice",
-    "p": "Dibujaste un arco para tu melodía. ¿Qué tienen que hacer las notas?",
+    "p": "Dibujaste un arco para tu melodía. ¿Qué tienen que hacer los sonidos?",
     "o": [
      "Callarse",
      "Repetir una sola",
@@ -1425,7 +1425,7 @@
     "r": {
      "correcta": "Subir y después bajar"
     },
-    "e": "El contorno guía las notas.",
+    "e": "El contorno guía los sonidos.",
     "n": "aplicar"
    }
   ],
@@ -1439,7 +1439,7 @@
       "Repetir el motivo",
       "Variar el final",
       "Pausa al final",
-      "Nota de reposo"
+      "Final que descansa"
      ],
      "derecha": [
       "cerrar la idea",
@@ -1453,7 +1453,7 @@
       "Repetir el motivo": "que se recuerde",
       "Variar el final": "que sorprenda",
       "Pausa al final": "separar frases",
-      "Nota de reposo": "cerrar la idea"
+      "Final que descansa": "cerrar la idea"
      }
     },
     "e": "Cada recurso aporta.",
@@ -1464,7 +1464,7 @@
    2,
    {
     "t": "true_false",
-    "p": "Para inventar una melodía es obligatorio usar todas las notas de la escala.",
+    "p": "Para inventar una melodía es obligatorio usar todos los sonidos que tenés.",
     "o": [
      "Verdadero",
      "Falso"
@@ -1480,16 +1480,16 @@
    3,
    {
     "t": "multiple_choice",
-    "p": "¿Qué intervalo hay de do a sol contando las dos puntas?",
+    "p": "Querés acompañar una canción y apretás varias teclas a la vez. ¿Qué estás tocando?",
     "o": [
-     "Una quinta",
-     "Una octava",
-     "Una tercera"
+     "Un acorde",
+     "Una melodía",
+     "Un silencio"
     ],
     "r": {
-     "correcta": "Una quinta"
+     "correcta": "Un acorde"
     },
-    "e": "Do, re, mi, fa, sol.",
+    "e": "Varios sonidos juntos forman un acorde.",
     "n": "aplicar"
    }
   ],
@@ -1497,22 +1497,22 @@
    3,
    {
     "t": "ordering",
-    "p": "Ordená esta vuelta que sale del reposo, genera tensión y regresa.",
+    "p": "Ordená lo que le pasa al que escucha cuando una canción sale del reposo y vuelve.",
     "o": [
-     "Fa",
-     "Do",
-     "Sol",
-     "Do"
+     "Siente que llegó",
+     "Arranca tranquilo",
+     "Queda esperando",
+     "Siente que algo cambia"
     ],
     "r": {
      "orden": [
-      "Do",
-      "Fa",
-      "Sol",
-      "Do"
+      "Arranca tranquilo",
+      "Siente que algo cambia",
+      "Queda esperando",
+      "Siente que llegó"
      ]
     },
-    "e": "La tensión va antes del regreso.",
+    "e": "Tensión y regreso.",
     "n": "analizar"
    }
   ],
@@ -1520,21 +1520,20 @@
    3,
    {
     "t": "multi_select",
-    "p": "¿Cuáles de estas notas forman el acorde de fa?",
+    "p": "¿En cuáles de estas situaciones hay varios sonidos a la vez acompañando?",
     "o": [
-     "Do",
-     "Fa",
-     "Sol",
-     "La"
+     "Una voz que canta sola sin nada detrás",
+     "Una guitarra rasgueada",
+     "Varias teclas apretadas juntas",
+     "Una palmada sola"
     ],
     "r": {
      "correctas": [
-      "Fa",
-      "La",
-      "Do"
+      "Una guitarra rasgueada",
+      "Varias teclas apretadas juntas"
      ]
     },
-    "e": "Salteando una desde fa.",
+    "e": "El acompañamiento suma sonidos.",
     "n": "aplicar"
    }
   ],
@@ -1542,7 +1541,7 @@
    4,
    {
     "t": "multiple_choice",
-    "p": "Las notas del acorde suenan de a una, subiendo. ¿Cómo se llama esa manera?",
+    "p": "Los sonidos del acorde suenan de a una, subiendo. ¿Cómo se llama esa manera?",
     "o": [
      "Canon",
      "Bloque",
@@ -1559,7 +1558,7 @@
    4,
    {
     "t": "short_answer",
-    "p": "En un vals, ¿cuántos pulsos tiene cada compás?",
+    "p": "Un vals se baila contando siempre igual. ¿De a cuántos golpes se cuenta?",
     "o": {},
     "r": {
      "acepta": [
@@ -1596,7 +1595,7 @@
      ],
      "minimo": 2
     },
-    "e": "Respetar compás y voz.",
+    "e": "Respetar el pulso y la voz.",
     "n": "analizar"
    }
   ],

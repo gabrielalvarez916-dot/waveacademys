@@ -1421,7 +1421,7 @@
    1,
    {
     "t": "short_answer",
-    "p": "Cantaste una nota apenas más abajo que la flauta. ¿Qué habilidad vas a ajustar?",
+    "p": "Tu voz no coincide con la flauta que suena de referencia. ¿Qué habilidad vas a ajustar?",
     "o": {},
     "r": {
      "acepta": [
@@ -1500,7 +1500,7 @@
      "izquierda": [
       "Introducción",
       "Interludio",
-      "Acordes",
+      "Guitarra de fondo",
       "Palmas"
      ],
      "derecha": [
@@ -1514,7 +1514,7 @@
      "pares": {
       "Introducción": "anticipar el tono",
       "Interludio": "dar descanso a las voces",
-      "Acordes": "sostener la melodía",
+      "Guitarra de fondo": "sostener la melodía",
       "Palmas": "marcar el pulso"
      }
     },
@@ -1543,7 +1543,7 @@
    3,
    {
     "t": "multi_select",
-    "p": "¿Cuáles pueden tocar varias notas a la vez para acompañar?",
+    "p": "¿Cuáles pueden tocar varios sonidos a la vez para acompañar?",
     "o": [
      "Bombo",
      "Guitarra",
@@ -1564,7 +1564,7 @@
    4,
    {
     "t": "multiple_choice",
-    "p": "Tres grupos cantan do, mi y sol al mismo tiempo. ¿Qué forman?",
+    "p": "Tres grupos cantan sonidos distintos que combinan bien, todos a la vez. ¿Qué forman?",
     "o": [
      "Un acorde",
      "Un silencio",
@@ -1573,7 +1573,7 @@
     "r": {
      "correcta": "Un acorde"
     },
-    "e": "Tres notas juntas.",
+    "e": "Varios sonidos juntos.",
     "n": "aplicar"
    }
   ],
@@ -1584,8 +1584,8 @@
     "p": "¿Cada situación corresponde a unísono o a dos voces?",
     "o": {
      "elementos": [
-      "Todos entonan las mismas notas",
-      "Un grupo sostiene notas más graves distintas",
+      "Todos entonan lo mismo",
+      "Un grupo sostiene algo distinto y más grave",
       "Hay dos líneas que avanzan juntas",
       "Suena una sola melodía reforzada"
      ],
@@ -1596,8 +1596,8 @@
     },
     "r": {
      "categorias": {
-      "Un grupo sostiene notas más graves distintas": "Dos voces",
-      "Todos entonan las mismas notas": "Unísono",
+      "Un grupo sostiene algo distinto y más grave": "Dos voces",
+      "Todos entonan lo mismo": "Unísono",
       "Hay dos líneas que avanzan juntas": "Dos voces",
       "Suena una sola melodía reforzada": "Unísono"
      }
