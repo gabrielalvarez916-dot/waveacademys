@@ -1,0 +1,260 @@
+{
+ "slug": "hist1-m5-n2",
+ "step_id": "ba588a51-5fbd-410e-8f04-a6181ddfde12",
+ "materia": "Historia I",
+ "titulo": "Brújulas, carabelas y mapas nuevos",
+ "sub": "Historia I · Misión 5 · Nivel 2",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Nico pregunta cómo hacían para no perderse.",
+    "Su amiga le recuerda que no había satélites.",
+    "Él quiere saber qué usaban.",
+    "Combinaban instrumentos, observación del cielo y mucha experiencia."
+   ],
+   "contacto": {
+    "nombre": "Nico",
+    "emoji": "🧑"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "¿Cómo no se perdían en el mar?"
+    },
+    {
+     "yo": true,
+     "txt": "Sin satélites, difícil 🛰️"
+    },
+    {
+     "yo": false,
+     "txt": "¿Qué usaban entonces?"
+    }
+   ],
+   "titulo": "NAVEGAR",
+   "sub": "instrumentos y saberes"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "La nave emblemática fue la *carabela*.",
+    "Era pequeña y ágil, y sus velas triangulares permitían avanzar en zigzag contra el viento."
+   ],
+   "palabra": "Carabela",
+   "texto": "Barco ligero y maniobrable, con velas que permitían avanzar aun con viento en contra, usado en las exploraciones",
+   "emoji": "⛵"
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "Cuatro aliados.",
+    "La brújula señalaba el norte.",
+    "El astrolabio medía la altura del sol o de una estrella.",
+    "Los portulanos dibujaban costas y puertos.",
+    "Y el timón de popa permitía dirigir mejor."
+   ],
+   "titulo": "EL EQUIPO",
+   "celdas": [
+    {
+     "cab": "BRÚJULA",
+     "txt": "marca el norte"
+    },
+    {
+     "cab": "ASTROLABIO",
+     "txt": "mide alturas"
+    },
+    {
+     "cab": "PORTULANO",
+     "txt": "dibuja costas"
+    },
+    {
+     "cab": "TIMÓN",
+     "txt": "dirige la nave"
+    }
+   ]
+  },
+  {
+   "t": "flujo",
+   "voz": [
+    "Así estimaban la latitud. Elegían una estrella o el sol.",
+    "Medían su altura sobre el horizonte.",
+    "Consultaban tablas preparadas por astrónomos.",
+    "Y calculaban cuán al norte o al sur estaban."
+   ],
+   "titulo": "CÓMO SABÍAN CUÁN AL NORTE IBAN",
+   "items": [
+    "Mirar una estrella",
+    "Medir su altura",
+    "Comparar con tablas",
+    "Calcular la latitud"
+   ]
+  },
+  {
+   "t": "medidor",
+   "voz": [
+    "En 1492 las naves salieron de las islas Canarias y tardaron unos treinta y seis días en ver tierra.",
+    "Fue un tramo muy largo sin saber qué había adelante."
+   ],
+   "titulo": "DÍAS DE CANARIAS A AMÉRICA EN 1492",
+   "tipo": "termometro",
+   "min": 0,
+   "max": 60,
+   "valor": 36,
+   "unidad": " días",
+   "nota": "El primer viaje de Colón"
+  },
+  {
+   "t": "antesdespues",
+   "voz": [
+    "Cada viaje corregía los mapas. Antes los océanos lejanos se imaginaban.",
+    "Después, los cartógrafos fueron sumando costas medidas por los pilotos."
+   ],
+   "titulo": "LOS MAPAS CAMBIAN",
+   "sub": "costas cada vez mejor dibujadas",
+   "antes": {
+    "cab": "ANTES",
+    "txt": "océanos casi en blanco",
+    "emoji": "❓"
+   },
+   "despues": {
+    "cab": "DESPUÉS",
+    "txt": "costas y continentes nuevos",
+    "emoji": "🗺️"
+   }
+  },
+  {
+   "t": "orden",
+   "voz": [
+    "Antes de partir había tareas. Revisar y sellar el casco.",
+    "Cargar agua y comida que aguantara.",
+    "Embarcar a la tripulación. Y recién entonces soltar amarras."
+   ],
+   "titulo": "PREPARAR LA NAVE",
+   "items": [
+    {
+     "txt": "Revisar el casco",
+     "emoji": "🛠️"
+    },
+    {
+     "txt": "Cargar agua",
+     "emoji": "🛢️"
+    },
+    {
+     "txt": "Subir la tripulación",
+     "emoji": "🧑‍✈️"
+    },
+    {
+     "txt": "Soltar amarras",
+     "emoji": "⚓"
+    }
+   ],
+   "relato": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "t": "texto",
+   "voz": [
+    "Leamos una frase.",
+    "El piloto anotaba cada día el rumbo y la distancia.",
+    "Ese registro ayudaba a volver.",
+    "También servía a quienes navegaban después."
+   ],
+   "oracion": "El piloto anotaba cada día el rumbo y la distancia.",
+   "marcas": [
+    {
+     "desde": 0,
+     "hasta": 1,
+     "etiqueta": "quién",
+     "color": "#00897B"
+    },
+    {
+     "desde": 3,
+     "hasta": 4,
+     "etiqueta": "cuándo",
+     "color": "#E65100"
+    },
+    {
+     "desde": 5,
+     "hasta": 9,
+     "etiqueta": "qué",
+     "color": "#1565C0"
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Olvidar que la brújula y el astrolabio venían de saberes de otros pueblos.",
+    "Imaginar viajes cómodos.",
+    "Y creer que la brújula dice dónde estás."
+   ],
+   "items": [
+    {
+     "mal": "Creer que todo fue invento europeo",
+     "bien": "Hubo aportes árabes y chinos"
+    },
+    {
+     "mal": "Pensar que era viajar seguro",
+     "bien": "Había hambre y tormentas"
+    },
+    {
+     "mal": "Confundir brújula con mapa",
+     "bien": "Solo marca el norte"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Qué medía?",
+    "La altura de los astros."
+   ],
+   "pregunta": "¿Para qué servía el astrolabio?",
+   "opciones": [
+    "Para medir la altura de los astros",
+    "Para cargar agua",
+    "Para pescar"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos. Antes de practicar, pensá que la tecnología ayuda, pero sin personas que sepan interpretarla no lleva a ningún lado.",
+    "La *carabela* avanzaba contra el viento.",
+    "La brújula orientaba.",
+    "Se medía el cielo.",
+    "Y los mapas mejoraban.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "CARABELA",
+     "ágil"
+    ],
+    [
+     "BRÚJULA",
+     "el norte"
+    ],
+    [
+     "ASTROLABIO",
+     "latitud"
+    ],
+    [
+     "MAPAS",
+     "se corrigen"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

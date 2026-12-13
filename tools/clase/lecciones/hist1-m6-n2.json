@@ -1,0 +1,223 @@
+{
+ "slug": "hist1-m6-n2",
+ "step_id": "89ed3eff-dad5-415d-a3ed-a7852ac4ca53",
+ "materia": "Historia I",
+ "titulo": "Conquistadores y aliados indígenas",
+ "sub": "Historia I · Misión 6 · Nivel 2",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Juli pregunta cómo pudieron vencer unos pocos soldados a estados con muchísima gente.",
+    "Su amigo le advierte que no estaban solos.",
+    "Ella quiere saber quiénes los ayudaron.",
+    "Muchos pueblos indígenas se sumaron como aliados."
+   ],
+   "contacto": {
+    "nombre": "Juli",
+    "emoji": "👩"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "¿Cómo ganaron tan pocos soldados?"
+    },
+    {
+     "yo": true,
+     "txt": "No estaban solos 🤔"
+    },
+    {
+     "yo": false,
+     "txt": "¿Quiénes los ayudaron?"
+    }
+   ],
+   "titulo": "ALIANZAS",
+   "sub": "pocos europeos, muchos aliados"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "La clave fue la *alianza*.",
+    "Varios pueblos vieron en los recién llegados una oportunidad contra quienes los dominaban."
+   ],
+   "palabra": "Alianza",
+   "texto": "Acuerdo entre grupos que unen fuerzas contra un rival o para lograr un objetivo que les conviene a ambos",
+   "emoji": "🤝"
+  },
+  {
+   "t": "dato",
+   "voz": [
+    "Cuando Hernán Cortés llegó a México en 1519 llevaba unos quinientos soldados.",
+    "En el asedio final a Tenochtitlan peleaban con él decenas de miles de indígenas, que conocían el terreno y aportaban comida y canoas."
+   ],
+   "numero": "500",
+   "antes": "unos",
+   "despues": "soldados españoles al desembarcar",
+   "emoji": "⚔️"
+  },
+  {
+   "t": "transforma",
+   "voz": [
+    "Así se comunicaban al principio. Cortés hablaba en castellano.",
+    "Un náufrago español lo pasaba al maya.",
+    "Y Malintzin lo llevaba al náhuatl. Con el tiempo ella aprendió castellano y tradujo directamente."
+   ],
+   "titulo": "LA CADENA",
+   "pasos": [
+    {
+     "txt": "Castellano"
+    },
+    {
+     "txt": "Maya",
+     "nota": "Aguilar"
+    },
+    {
+     "txt": "Náhuatl",
+     "nota": "Malintzin"
+    }
+   ]
+  },
+  {
+   "t": "escala",
+   "voz": [
+    "La caída fue un proceso. Primero Cortés sumó aliados como los tlaxcaltecas.",
+    "Luego una epidemia de viruela golpeó la ciudad.",
+    "Y en 1521, tras un asedio de varios meses, sin agua ni alimentos, la capital cayó."
+   ],
+   "titulo": "CÓMO CAYÓ TENOCHTITLAN",
+   "items": [
+    {
+     "txt": "Alianzas",
+     "emoji": "🤝",
+     "valor": 1
+    },
+    {
+     "txt": "Viruela",
+     "emoji": "🦠",
+     "valor": 2
+    },
+    {
+     "txt": "Asedio en 1521",
+     "emoji": "🏹",
+     "valor": 3
+    }
+   ]
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "En los Andes pasó algo parecido y distinto.",
+    "En 1532 Francisco Pizarro capturó al Inca Atahualpa en Cajamarca.",
+    "El imperio venía de una guerra entre hermanos.",
+    "En los dos casos las divisiones previas ayudaron a quienes llegaban."
+   ],
+   "a": {
+    "cab": "MÉXICO",
+    "texto": "Aliados y asedio.",
+    "emoji": "🌵"
+   },
+   "b": {
+    "cab": "PERÚ",
+    "texto": "Captura del Inca.",
+    "emoji": "🏔️"
+   },
+   "signo": "≠",
+   "def": {
+    "cab": "CLAVE",
+    "texto": "Divisiones previas"
+   }
+  },
+  {
+   "t": "balanza",
+   "voz": [
+    "Pesemos los factores militares.",
+    "De un lado, el acero, los caballos y las armas de fuego.",
+    "Del otro, las alianzas, las divisiones internas y las enfermedades. Lo segundo pesó muchísimo."
+   ],
+   "izq": {
+    "cab": "ARMAS",
+    "items": [
+     "acero y caballos"
+    ]
+   },
+   "der": {
+    "cab": "OTROS",
+    "items": [
+     "aliados y viruela"
+    ]
+   },
+   "gana": "der"
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Contar la conquista como hazaña de unos pocos.",
+    "Juzgar a los aliados como si todos fueran un mismo pueblo.",
+    "Y olvidar resistencias que duraron décadas, como la de los incas refugiados en Vilcabamba."
+   ],
+   "items": [
+    {
+     "mal": "Creer que ganaron solos",
+     "bien": "Hubo miles de aliados"
+    },
+    {
+     "mal": "Llamar traidores a los aliados",
+     "bien": "No eran una sola nación"
+    },
+    {
+     "mal": "Pensar que terminó en un año",
+     "bien": "Hubo largas resistencias"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Qué tarea cumplió?",
+    "Fue intérprete."
+   ],
+   "pregunta": "¿Quién fue Malintzin?",
+   "opciones": [
+    "Una intérprete indígena",
+    "Una reina de Castilla",
+    "Una navegante portuguesa"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos. Antes de practicar, pensá que cada grupo actuó según sus intereses, sin saber lo que vendría después.",
+    "Las *alianzas* fueron centrales.",
+    "Cayó Tenochtitlan.",
+    "Pizarro capturó al Inca.",
+    "Y hubo resistencia.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "ALIADOS",
+     "decisivos"
+    ],
+    [
+     "1521",
+     "cae Tenochtitlan"
+    ],
+    [
+     "1532",
+     "Cajamarca"
+    ],
+    [
+     "RESISTENCIA",
+     "larga"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}
