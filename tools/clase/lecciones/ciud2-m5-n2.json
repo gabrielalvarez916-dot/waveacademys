@@ -1,0 +1,248 @@
+{
+ "slug": "ciud2-m5-n2",
+ "step_id": "9a1b2a74-8298-4717-8c16-09c6936eb134",
+ "materia": "Ciudadanía II",
+ "titulo": "Niveles de gobierno y competencias",
+ "sub": "Ciudadanía II · Misión 5 · Nivel 2",
+ "escenas": [
+  {
+   "t": "historia",
+   "voz": [
+    "Lautaro va a patinar y encuentra la pista rota.",
+    "Quiere pedir el arreglo, pero no sabe a quién.",
+    "Si golpea la puerta equivocada, el pedido puede quedar dando vueltas durante meses."
+   ],
+   "personaje": {
+    "nombre": "Lautaro",
+    "emoji": "🛹"
+   },
+   "lugar": "en la plaza de su barrio",
+   "lineas": [
+    "La pista de skate está rota",
+    "No sé a quién pedirle que la arregle"
+   ],
+   "titulo": "UN PEDIDO",
+   "sub": "que necesita destinatario"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Una *competencia* es el conjunto de asuntos sobre los que un nivel de gobierno puede decidir.",
+    "Es un permiso, pero también una responsabilidad."
+   ],
+   "palabra": "Competencia",
+   "texto": "Conjunto de asuntos sobre los que un nivel de gobierno tiene permiso y responsabilidad para decidir y actuar",
+   "emoji": "🔑"
+  },
+  {
+   "t": "zoom",
+   "voz": [
+    "En Argentina hay tres niveles principales. La Nación se ocupa de asuntos de todo el país, como las relaciones exteriores.",
+    "Cada provincia administra, entre otras cosas, sus escuelas y hospitales.",
+    "El municipio atiende lo cercano, como plazas, veredas y alumbrado."
+   ],
+   "niveles": [
+    {
+     "emoji": "🇦🇷",
+     "txt": "Nación"
+    },
+    {
+     "emoji": "🏞️",
+     "txt": "Provincia"
+    },
+    {
+     "emoji": "🏘️",
+     "txt": "Municipio"
+    }
+   ],
+   "neutro": {
+    "voz": [
+     "Muchos países tienen tres niveles de gobierno. El central se ocupa de asuntos generales, como las relaciones exteriores.",
+     "El intermedio, en estados o regiones, puede administrar escuelas y hospitales.",
+     "El local atiende lo cercano, como plazas, veredas y alumbrado."
+    ],
+    "niveles": [
+     {
+      "emoji": "🌎",
+      "txt": "Nivel central"
+     },
+     {
+      "emoji": "🏞️",
+      "txt": "Nivel intermedio"
+     },
+     {
+      "emoji": "🏘️",
+      "txt": "Nivel local"
+     }
+    ]
+   }
+  },
+  {
+   "t": "bloques",
+   "voz": [
+    "No todo se reparte igual. Una competencia exclusiva pertenece a un solo nivel,",
+    "y los demás no deben meterse.",
+    "Una compartida la ejercen varios, que necesitan coordinarse, como suele pasar con el ambiente.",
+    "Una delegada se encarga a otro nivel para que la cumpla."
+   ],
+   "titulo": "TRES MODOS DE REPARTIR",
+   "items": [
+    {
+     "cab": "EXCLUSIVA",
+     "txt": "de un solo nivel"
+    },
+    {
+     "cab": "COMPARTIDA",
+     "txt": "de varios a la vez"
+    },
+    {
+     "cab": "DELEGADA",
+     "txt": "encargada a otro"
+    }
+   ]
+  },
+  {
+   "t": "unir",
+   "voz": [
+    "Unamos cada asunto. El pasaporte lo entrega un organismo nacional.",
+    "El cuidado de la plaza del barrio suele ser local.",
+    "Y un pacto entre países lo negocia el gobierno central,",
+    "porque representa a todos."
+   ],
+   "titulo": "QUIÉN SE OCUPA",
+   "pares": [
+    [
+     "Pasaporte",
+     "nivel nacional"
+    ],
+    [
+     "Plaza del barrio",
+     "nivel local"
+    ],
+    [
+     "Pacto entre países",
+     "gobierno central"
+    ]
+   ]
+  },
+  {
+   "t": "flujo",
+   "voz": [
+    "El reparto no es improvisado. La Constitución nacional fija qué se delega al gobierno federal.",
+    "Las provinciales organizan su propio gobierno.",
+    "Las cartas orgánicas y las ordenanzas precisan lo local.",
+    "Recién entonces llegan las obras y los servicios."
+   ],
+   "titulo": "DE DÓNDE SALE CADA PODER",
+   "items": [
+    "Constitución nacional",
+    "Constituciones provinciales",
+    "Cartas u ordenanzas",
+    "Acciones concretas"
+   ],
+   "neutro": {
+    "voz": [
+     "El reparto no es improvisado. La constitución del país fija las bases de cada nivel.",
+     "Las leyes regionales organizan sus propios asuntos, donde existen.",
+     "Las normas locales precisan lo cercano.",
+     "Recién entonces llegan las obras y los servicios."
+    ],
+    "titulo": "DE DÓNDE SALE CADA PODER",
+    "items": [
+     "Constitución del país",
+     "Leyes regionales",
+     "Normas locales",
+     "Acciones concretas"
+    ]
+   }
+  },
+  {
+   "t": "pasos",
+   "voz": [
+    "Volvamos a la pista rota. Primero, Lautaro describe qué está mal.",
+    "Segundo, mira si afecta a una cuadra, a una ciudad o a todo el país.",
+    "Tercero, consulta qué nivel tiene ese asunto a cargo.",
+    "Cuarto, presenta el pedido en la oficina que corresponde,",
+    "en este caso la municipal."
+   ],
+   "titulo": "CÓMO ENCONTRAR AL RESPONSABLE",
+   "items": [
+    "Describir el problema",
+    "Ver a quién afecta",
+    "Consultar la norma",
+    "Presentar el pedido"
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Pensar que el presidente resuelve hasta un bache.",
+    "Suponer que cada tema tiene un único dueño.",
+    "Y entregar una tarea a un nivel sin darle dinero para cumplirla."
+   ],
+   "items": [
+    {
+     "mal": "Pedirle todo al presidente",
+     "bien": "Cada nivel tiene tareas"
+    },
+    {
+     "mal": "Creer que nadie se superpone",
+     "bien": "Hay temas compartidos"
+    },
+    {
+     "mal": "Olvidar quién paga",
+     "bien": "Competencia pide recursos"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Quién la cuida?",
+    "El gobierno local, que está más cerca."
+   ],
+   "pregunta": "¿Quién suele cuidar una plaza de barrio?",
+   "opciones": [
+    "El gobierno local",
+    "El gobierno de otro país",
+    "Un tribunal"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos. Antes de practicar, mirá tu camino a la escuela y pensá qué cosas dependen del gobierno local.",
+    "Hay varios *niveles*.",
+    "Cada competencia da permiso y deber.",
+    "Lo compartido se coordina.",
+    "Y cada pedido tiene destino.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "NIVELES",
+     "tres escalas"
+    ],
+    [
+     "COMPETENCIA",
+     "permiso y deber"
+    ],
+    [
+     "COMPARTIDAS",
+     "coordinar"
+    ],
+    [
+     "PEDIDO",
+     "a quien toca"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

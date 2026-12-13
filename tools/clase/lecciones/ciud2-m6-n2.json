@@ -1,0 +1,242 @@
+{
+ "slug": "ciud2-m6-n2",
+ "step_id": "99560532-50bd-4674-a1d5-11e81dbef446",
+ "materia": "Ciudadanía II",
+ "titulo": "Sistemas regionales de protección",
+ "sub": "Ciudadanía II · Misión 6 · Nivel 2",
+ "escenas": [
+  {
+   "t": "historia",
+   "voz": [
+    "Elena perdió su trabajo por sumarse a una protesta pacífica.",
+    "Reclamó en los tribunales argentinos y apeló, sin resultado.",
+    "Cree que todavía se violó su derecho. ¿Se terminó el camino?"
+   ],
+   "personaje": {
+    "nombre": "Elena",
+    "emoji": "👩‍🌾"
+   },
+   "lugar": "en la puerta de un juzgado",
+   "lineas": [
+    "Me sacaron mi puesto por protestar",
+    "Los jueces no me escucharon"
+   ],
+   "titulo": "ÚLTIMA PUERTA",
+   "sub": "o quizás queda otra"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "La *protección regional* usa tratados y órganos compartidos por países de una misma parte del mundo.",
+    "Actúa como un respaldo cuando lo interno falla."
+   ],
+   "palabra": "Protección regional",
+   "texto": "Defensa de los derechos humanos mediante tratados y órganos compartidos por los países de una misma parte del mundo",
+   "emoji": "🗺️"
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "Miremos los tres grandes sistemas. En América,",
+    "la Convención Americana y una corte en San José.",
+    "En Europa, un convenio y un tribunal en Estrasburgo.",
+    "En África, una carta y una corte en Arusha, que no todos los países aceptaron por completo."
+   ],
+   "titulo": "TRES SISTEMAS",
+   "columnas": [
+    "Región",
+    "Texto base",
+    "Tribunal"
+   ],
+   "filas": [
+    [
+     "América",
+     "Convención",
+     "San José"
+    ],
+    [
+     "Europa",
+     "Convenio",
+     "Estrasburgo"
+    ],
+    [
+     "África",
+     "Carta",
+     "Arusha"
+    ]
+   ]
+  },
+  {
+   "t": "texto",
+   "voz": [
+    "En el caso de Elena, si su país integra el sistema americano,",
+    "el primer paso fuera de casa es claro. Primero, quien reclama es ella.",
+    "Segundo, lo que entrega es una petición escrita con pruebas.",
+    "Y la recibe la Comisión, no la Corte."
+   ],
+   "oracion": "Elena presenta su petición ante la Comisión",
+   "marcas": [
+    {
+     "desde": 0,
+     "hasta": 0,
+     "etiqueta": "quién reclama",
+     "color": "coral"
+    },
+    {
+     "desde": 2,
+     "hasta": 3,
+     "etiqueta": "qué presenta",
+     "color": "teal"
+    },
+    {
+     "desde": 4,
+     "hasta": 6,
+     "etiqueta": "dónde",
+     "color": "lila"
+    }
+   ]
+  },
+  {
+   "t": "transforma",
+   "voz": [
+    "Así se ordena un reclamo. Al comienzo solo hay una sensación de injusticia.",
+    "Después se cuenta el hecho, con fechas y pruebas.",
+    "Luego se señala qué derecho se afectó.",
+    "Por último se pide una reparación concreta."
+   ],
+   "titulo": "DE LA QUEJA AL PEDIDO SERIO",
+   "pasos": [
+    {
+     "txt": "Fue injusto",
+     "nota": "una sensación"
+    },
+    {
+     "txt": "Me despidieron por protestar",
+     "nota": "un hecho"
+    },
+    {
+     "txt": "Se afectó mi libertad de reunión",
+     "nota": "un derecho"
+    },
+    {
+     "txt": "Pido volver a mi puesto",
+     "nota": "una reparación"
+    }
+   ]
+  },
+  {
+   "t": "historieta",
+   "voz": [
+    "Hay algo que conviene saber antes. Elena envía su petición.",
+    "La Comisión revisa si cumple los requisitos, como haber agotado las vías internas.",
+    "El trámite puede durar años, por eso hacen falta paciencia, pruebas guardadas y acompañamiento."
+   ],
+   "titulo": "LO QUE PUEDE TARDAR",
+   "vinetas": [
+    {
+     "emojis": "📨",
+     "txt": "Envié la petición",
+     "quien": "Elena"
+    },
+    {
+     "emojis": "🔎",
+     "txt": "Estamos estudiando los requisitos",
+     "quien": "Comisión"
+    },
+    {
+     "emojis": "⏳",
+     "txt": "Pasaron años, sigo esperando",
+     "quien": "Elena"
+    }
+   ]
+  },
+  {
+   "t": "quiz4",
+   "voz": [
+    "Elegí la respuesta. El sistema regional no es el primer mostrador.",
+    "Se llega cuando las vías del propio país no dieron una respuesta suficiente,",
+    "salvo excepciones previstas."
+   ],
+   "pregunta": "¿Cuándo puede actuar la instancia regional?",
+   "opciones": [
+    "Cuando falló la vía del propio país",
+    "Antes de cualquier reclamo",
+    "Solo si lo pide otro gobierno",
+    "Nunca para personas"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Imaginar que la corte regional vuelve a juzgar todo, cuando mira si se respetó el tratado.",
+    "Saltearse a los jueces del país.",
+    "Y olvidar que cada Estado decide qué tratados y qué competencias acepta."
+   ],
+   "items": [
+    {
+     "mal": "Creer que es otra apelación más",
+     "bien": "Mira derechos del tratado"
+    },
+    {
+     "mal": "Ir sin reclamar antes",
+     "bien": "Agotar recursos"
+    },
+    {
+     "mal": "Pensar que todo país participa",
+     "bien": "Depende de aceptar"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Dónde está?",
+    "En San José de Costa Rica."
+   ],
+   "pregunta": "¿Dónde tiene su sede la Corte Interamericana?",
+   "opciones": [
+    "En San José",
+    "En Estrasburgo",
+    "En Arusha"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos. Antes de practicar, buscá en un mapa las tres sedes y pensá cuál corresponde a tu continente.",
+    "Hay *tres sistemas*.",
+    "Primero se reclama en el país.",
+    "La petición lleva pruebas.",
+    "Y el camino es largo.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "TRES",
+     "sistemas"
+    ],
+    [
+     "INTERNO",
+     "primero"
+    ],
+    [
+     "PETICIÓN",
+     "con pruebas"
+    ],
+    [
+     "TIEMPO",
+     "y apoyo"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ],
+ "alternativa": "ciud2-m6-n2-alt"
+}

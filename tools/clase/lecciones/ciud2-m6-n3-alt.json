@@ -1,0 +1,223 @@
+{
+ "slug": "ciud2-m6-n3-alt",
+ "materia": "Ciudadanía II",
+ "titulo": "Cortes y tribunales internacionales",
+ "sub": "Ciudadanía II · Misión 6 · Nivel 3",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Bruno comenta una noticia con una amiga.",
+    "Un tribunal internacional pidió detener a un gobernante.",
+    "Ella duda de que eso sea posible.",
+    "Para entenderlo hay que distinguir a quién juzga cada corte."
+   ],
+   "contacto": {
+    "nombre": "Bruno",
+    "emoji": "🧑"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "Vi que un tribunal pidió arrestar a un jefe de Estado"
+    },
+    {
+     "yo": true,
+     "txt": "¿Puede hacer eso?"
+    },
+    {
+     "yo": false,
+     "txt": "Creo que no es el mismo que juzga países"
+    }
+   ],
+   "titulo": "DOS CORTES",
+   "sub": "un mismo lugar"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Un *tribunal internacional* está formado por jueces que resuelven según tratados aceptados por varios países.",
+    "Fuera de eso no puede actuar."
+   ],
+   "palabra": "Tribunal internacional",
+   "texto": "Órgano integrado por jueces que resuelve casos según normas aceptadas por varios Estados en un tratado",
+   "emoji": "⚖️"
+  },
+  {
+   "t": "pasos",
+   "voz": [
+    "En la Corte Penal Internacional hay etapas.",
+    "Primero, una fiscalía investiga los hechos.",
+    "Segundo, formula una acusación con pruebas.",
+    "Tercero, la persona acusada se defiende con abogados.",
+    "Cuarto, los jueces deciden. Mientras tanto se la presume inocente."
+   ],
+   "titulo": "CÓMO SE JUZGA A UNA PERSONA",
+   "items": [
+    "Se investiga",
+    "La fiscalía acusa",
+    "La defensa responde",
+    "Los jueces deciden"
+   ]
+  },
+  {
+   "t": "escala",
+   "voz": [
+    "No todos tienen la misma fuerza. Un relator observa e informa. Un comité recomienda cambios al Estado.",
+    "Un tribunal dicta sentencias que las partes aceptaron cumplir.",
+    "Saberlo evita esperar de un órgano algo que no puede hacer."
+   ],
+   "titulo": "QUÉ TAN LEJOS LLEGA CADA ÓRGANO",
+   "items": [
+    {
+     "txt": "Informa",
+     "emoji": "📝",
+     "valor": 1
+    },
+    {
+     "txt": "Recomienda",
+     "emoji": "💬",
+     "valor": 2
+    },
+    {
+     "txt": "Condena",
+     "emoji": "⚖️",
+     "valor": 3
+    }
+   ]
+  },
+  {
+   "t": "pistas",
+   "voz": [
+    "Adivina de cuál hablamos. Primera pista:",
+    "juzga a personas y no a países.",
+    "Segunda: trata crímenes muy graves, como el genocidio.",
+    "Tercera: nació del Estatuto de Roma.",
+    "Es la Corte Penal Internacional."
+   ],
+   "problema": "¿Qué corte es?",
+   "pistas": [
+    "Juzga a personas, no a países",
+    "Trata crímenes como el genocidio",
+    "Nació del Estatuto de Roma"
+   ],
+   "respuesta": "La Corte Penal Internacional"
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "Las dos tienen sede en La Haya y por eso se confunden.",
+    "La Corte Internacional de Justicia resuelve disputas entre Estados, como una frontera.",
+    "La Corte Penal Internacional juzga individuos acusados.",
+    "No se reemplazan entre sí."
+   ],
+   "a": {
+    "cab": "JUSTICIA",
+    "texto": "Disputas entre Estados.",
+    "emoji": "🗺️"
+   },
+   "b": {
+    "cab": "PENAL",
+    "texto": "Personas acusadas.",
+    "emoji": "🧍"
+   },
+   "signo": "≠",
+   "def": {
+    "cab": "CLAVE",
+    "texto": "Distinto acusado"
+   }
+  },
+  {
+   "t": "dilema",
+   "voz": [
+    "Un gobierno recibe un fallo en contra que le cuesta caro. Si lo ignora,",
+    "evita el gasto, pero pierde credibilidad y las víctimas quedan sin respuesta.",
+    "Si lo cumple, paga el costo y demuestra que sus compromisos valen."
+   ],
+   "situacion": "Un fallo que cuesta cumplir",
+   "emoji": "🏛️",
+   "a": {
+    "txt": "Ignorarlo",
+    "consecuencia": "Pierde credibilidad",
+    "emoji": "📉"
+   },
+   "b": {
+    "txt": "Cumplirlo",
+    "consecuencia": "Repara el daño",
+    "emoji": "✅"
+   }
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Suponer que cualquier hecho puede llegar a estas cortes.",
+    "Imaginar que salen a arrestar con fuerzas propias, cuando necesitan la cooperación de los países.",
+    "Y dar por culpable a quien solo está acusado."
+   ],
+   "items": [
+    {
+     "mal": "Creer que actúan en todo caso",
+     "bien": "Necesitan competencia"
+    },
+    {
+     "mal": "Pensar que tienen policía",
+     "bien": "Dependen de los Estados"
+    },
+    {
+     "mal": "Confundir acusación con condena",
+     "bien": "Falta el juicio"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿A quién?",
+    "A personas acusadas de crímenes muy graves."
+   ],
+   "pregunta": "¿A quién juzga la Corte Penal Internacional?",
+   "opciones": [
+    "A personas",
+    "A países enteros",
+    "A empresas de transporte"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos. Antes de practicar, piensa una noticia internacional y pregúntate quién era el acusado.",
+    "Hace falta *competencia* aceptada.",
+    "Una corte mira a los Estados.",
+    "Otra juzga personas.",
+    "Y cumplir es lo difícil.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "COMPETENCIA",
+     "aceptada"
+    ],
+    [
+     "ESTADOS",
+     "una corte"
+    ],
+    [
+     "PERSONAS",
+     "otra corte"
+    ],
+    [
+     "CUMPLIR",
+     "el desafío"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ],
+ "alternativa_de": "ciud2-m6-n3"
+}

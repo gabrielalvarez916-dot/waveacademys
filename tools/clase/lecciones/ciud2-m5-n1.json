@@ -1,0 +1,323 @@
+{
+ "slug": "ciud2-m5-n1",
+ "step_id": "799e6ec6-ddea-4b4f-8597-2daeaf8d35aa",
+ "materia": "Ciudadanía II",
+ "titulo": "Estados unitarios y federales",
+ "sub": "Ciudadanía II · Misión 5 · Nivel 1",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Tomi charla con una prima que vive en otra provincia.",
+    "Descubren que sus clases no empiezan el mismo día.",
+    "La prima se sorprende, porque pensaba que todo se decidía en un solo lugar.",
+    "La explicación está en cómo se reparte el poder dentro del país."
+   ],
+   "contacto": {
+    "nombre": "Tomi",
+    "emoji": "🧒"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "En mi provincia las clases empiezan antes"
+    },
+    {
+     "yo": true,
+     "txt": "¿No es igual en todo el país?"
+    },
+    {
+     "yo": false,
+     "txt": "Parece que cada provincia decide"
+    }
+   ],
+   "titulo": "DOS CALENDARIOS",
+   "sub": "en un mismo país"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "La *forma de Estado* es la manera en que un país reparte el poder en su territorio.",
+    "Puede concentrarlo en un centro o compartirlo con sus partes."
+   ],
+   "palabra": "Forma de Estado",
+   "texto": "Manera en que un país reparte el poder dentro de su territorio, entre un centro y sus distintas partes",
+   "emoji": "🗺️"
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "Hay dos modelos principales. En un Estado unitario, el poder político nace de un gobierno central que organiza el territorio.",
+    "En un Estado federal, las partes tienen gobiernos y poderes propios.",
+    "Además comparten un gobierno común para todo el país.",
+    "La diferencia está en quién puede decidir y de dónde sale ese permiso."
+   ],
+   "a": {
+    "cab": "UNITARIO",
+    "texto": "Un centro decide.",
+    "emoji": "🎯"
+   },
+   "b": {
+    "cab": "FEDERAL",
+    "texto": "Se comparte el poder.",
+    "emoji": "🧩"
+   },
+   "signo": "≠",
+   "def": {
+    "cab": "CLAVE",
+    "texto": "Quién decide"
+   }
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "Miremos países de la región. Argentina es federal y está formada por provincias,",
+    "además de la Ciudad de Buenos Aires.",
+    "Brasil también es federal y se divide en estados.",
+    "Uruguay es unitario y se organiza en departamentos.",
+    "Chile, también unitario, tiene regiones."
+   ],
+   "titulo": "EJEMPLOS DE CADA MODELO",
+   "columnas": [
+    "País",
+    "Forma",
+    "Sus partes"
+   ],
+   "filas": [
+    [
+     "Argentina",
+     "federal",
+     "provincias"
+    ],
+    [
+     "Brasil",
+     "federal",
+     "estados"
+    ],
+    [
+     "Uruguay",
+     "unitario",
+     "departamentos"
+    ],
+    [
+     "Chile",
+     "unitario",
+     "regiones"
+    ]
+   ],
+   "neutro": {
+    "voz": [
+     "Miremos algunos países. México es federal y está formado por estados,",
+     "cada uno con su propio gobierno.",
+     "Alemania también es federal y se divide en estados.",
+     "Francia es unitaria y se organiza en regiones.",
+     "Uruguay, también unitario, tiene departamentos."
+    ],
+    "titulo": "EJEMPLOS DE CADA MODELO",
+    "columnas": [
+     "País",
+     "Forma",
+     "Sus partes"
+    ],
+    "filas": [
+     [
+      "México",
+      "federal",
+      "estados"
+     ],
+     [
+      "Alemania",
+      "federal",
+      "estados"
+     ],
+     [
+      "Francia",
+      "unitario",
+      "regiones"
+     ],
+     [
+      "Uruguay",
+      "unitario",
+      "departamentos"
+     ]
+    ]
+   }
+  },
+  {
+   "t": "venn",
+   "voz": [
+    "Comparemos lo que tienen.",
+    "El modelo unitario suele dar reglas más parejas desde el centro.",
+    "El federal permite que cada parte adapte normas a su realidad.",
+    "Los dos forman un solo país, con una constitución y una ciudadanía común."
+   ],
+   "a": "UNITARIO",
+   "b": "FEDERAL",
+   "itemsA": [
+    "un solo origen",
+    "reglas parejas"
+   ],
+   "itemsB": [
+    "poderes propios",
+    "reglas diversas"
+   ],
+   "ambos": [
+    "un país"
+   ]
+  },
+  {
+   "t": "clasificar",
+   "voz": [
+    "Practiquemos con el caso argentino. Emitir la moneda le corresponde a la Nación.",
+    "Organizar la policía local es tarea de cada provincia.",
+    "Firmar tratados de paz también es nacional. Y cada provincia dicta su propia constitución."
+   ],
+   "cajas": [
+    {
+     "cab": "NACIÓN",
+     "emoji": "🏛️"
+    },
+    {
+     "cab": "PROVINCIA",
+     "emoji": "🏞️"
+    }
+   ],
+   "fichas": [
+    {
+     "txt": "Emitir la moneda",
+     "caja": 0
+    },
+    {
+     "txt": "Tener su policía",
+     "caja": 1
+    },
+    {
+     "txt": "Firmar la paz",
+     "caja": 0
+    },
+    {
+     "txt": "Su constitución",
+     "caja": 1
+    }
+   ],
+   "neutro": {
+    "voz": [
+     "Practiquemos con un país federal. Emitir la moneda suele corresponder al nivel central.",
+     "Organizar la policía local es tarea de cada estado. Firmar tratados de paz también es asunto central.",
+     "Y en muchos casos cada estado dicta su propia constitución."
+    ],
+    "cajas": [
+     {
+      "cab": "NIVEL CENTRAL",
+      "emoji": "🏛️"
+     },
+     {
+      "cab": "CADA ESTADO",
+      "emoji": "🏞️"
+     }
+    ],
+    "fichas": [
+     {
+      "txt": "Emitir la moneda",
+      "caja": 0
+     },
+     {
+      "txt": "Tener su policía",
+      "caja": 1
+     },
+     {
+      "txt": "Firmar la paz",
+      "caja": 0
+     },
+     {
+      "txt": "Su constitución",
+      "caja": 1
+     }
+    ]
+   }
+  },
+  {
+   "t": "vof",
+   "voz": [
+    "Verdadero o falso: un país unitario no tiene gobiernos locales.",
+    "Es falso: también tiene municipios o regiones,",
+    "pero lo que pueden hacer se lo otorga el centro y puede modificarlo con más facilidad."
+   ],
+   "afirmacion": "En un Estado unitario no existen gobiernos locales.",
+   "emoji": "🏘️",
+   "verdadero": false,
+   "explicacion": "Existen, pero sus poderes vienen del centro."
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores frecuentes.",
+    "Imaginar que cada parte de un país federal es independiente.",
+    "Confundir unitario con autoritario, cuando hay muchas democracias unitarias.",
+    "Y declarar un modelo superior sin mirar la historia y el territorio de cada caso."
+   ],
+   "items": [
+    {
+     "mal": "Creer que federal es varios países",
+     "bien": "Es un solo país"
+    },
+    {
+     "mal": "Pensar que unitario es dictadura",
+     "bien": "Puede ser democrático"
+    },
+    {
+     "mal": "Suponer que un modelo es mejor",
+     "bien": "Depende del contexto"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Qué lo define?",
+    "Que sus partes tienen poderes propios."
+   ],
+   "pregunta": "¿Qué define a un Estado federal?",
+   "opciones": [
+    "Las partes tienen poderes propios",
+    "Un solo gobierno decide todo",
+    "No hay constitución"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos. Antes de practicar, pensá una regla que sea distinta en otra región de tu país y quién la decidió.",
+    "El *unitario* concentra.",
+    "El federal comparte.",
+    "Los dos son un país.",
+    "Y la historia explica la elección.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "UNITARIO",
+     "un centro"
+    ],
+    [
+     "FEDERAL",
+     "poder compartido"
+    ],
+    [
+     "UNIDAD",
+     "un país"
+    ],
+    [
+     "CONTEXTO",
+     "historia"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}
