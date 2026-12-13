@@ -1,0 +1,244 @@
+{
+ "slug": "ciud2-m3-n1",
+ "step_id": "0d9edcbc-98bc-4e8a-8e59-212b4331bd36",
+ "materia": "Ciudadanía II",
+ "titulo": "Qué hace un tribunal",
+ "sub": "Ciudadanía II · Misión 3 · Nivel 1",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Mora cuenta que el árbol de su vecino le rompió una pared.",
+    "Hablaron varias veces y no llegaron a un acuerdo.",
+    "Él dice que no tiene la culpa.",
+    "Cuando un conflicto queda trabado, alguien imparcial puede decidir."
+   ],
+   "contacto": {
+    "nombre": "Mora",
+    "emoji": "👩"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "El árbol del vecino rompió mi pared"
+    },
+    {
+     "yo": true,
+     "txt": "¿Y no lo arregla?"
+    },
+    {
+     "yo": false,
+     "txt": "Dice que no es su culpa"
+    }
+   ],
+   "titulo": "UN CONFLICTO",
+   "sub": "que no se resuelve hablando"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Se llama *jurisdicción* a la facultad de los jueces de resolver conflictos aplicando las normas.",
+    "Lo que deciden tiene que cumplirse."
+   ],
+   "palabra": "Jurisdicción",
+   "texto": "Facultad que tienen los jueces de resolver conflictos aplicando las normas, con decisiones que deben cumplirse",
+   "emoji": "⚖️"
+  },
+  {
+   "t": "pasos",
+   "voz": [
+    "Un juicio tiene pasos ordenados. Primero,",
+    "alguien presenta su reclamo por escrito.",
+    "Segundo, la otra parte conoce ese reclamo y puede responder.",
+    "Tercero, las dos muestran pruebas, como fotos, documentos o testigos.",
+    "Cuarto, el juez analiza todo y dicta una sentencia explicando sus razones."
+   ],
+   "titulo": "UN PROCESO PASO A PASO",
+   "items": [
+    "Se presenta el reclamo",
+    "La otra parte responde",
+    "Se muestran las pruebas",
+    "El juez dicta sentencia"
+   ]
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "Los tribunales suelen dividirse por temas.",
+    "El fuero civil trata contratos, familia y daños entre particulares.",
+    "El penal investiga y juzga delitos.",
+    "Y el laboral resuelve conflictos entre quienes trabajan y quienes emplean."
+   ],
+   "titulo": "CADA TEMA, SU FUERO",
+   "columnas": [
+    "Fuero",
+    "Trata",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "Civil",
+     "acuerdos y daños",
+     "una deuda"
+    ],
+    [
+     "Penal",
+     "delitos",
+     "un robo"
+    ],
+    [
+     "Laboral",
+     "el trabajo",
+     "un despido"
+    ]
+   ]
+  },
+  {
+   "t": "zoom",
+   "voz": [
+    "En un juicio cada persona tiene un papel. El juez conduce y decide sin tomar partido.",
+    "Las partes son quienes tienen el conflicto.",
+    "Los abogados asesoran y defienden a cada parte.",
+    "Y los testigos cuentan lo que vieron o saben."
+   ],
+   "niveles": [
+    {
+     "emoji": "🧑‍⚖️",
+     "txt": "El juez"
+    },
+    {
+     "emoji": "🙋",
+     "txt": "Las partes"
+    },
+    {
+     "emoji": "💼",
+     "txt": "Abogados"
+    },
+    {
+     "emoji": "👀",
+     "txt": "Testigos"
+    }
+   ]
+  },
+  {
+   "t": "clasificar",
+   "voz": [
+    "Practiquemos. Una deuda entre vecinos va al fuero civil.",
+    "El robo de un celular es un delito y va al penal.",
+    "Un alquiler sin pagar es un conflicto civil. Y una estafa con engaños pertenece al penal."
+   ],
+   "cajas": [
+    {
+     "cab": "FUERO CIVIL",
+     "emoji": "📄"
+    },
+    {
+     "cab": "FUERO PENAL",
+     "emoji": "🚨"
+    }
+   ],
+   "fichas": [
+    {
+     "txt": "Deuda entre vecinos",
+     "caja": 0
+    },
+    {
+     "txt": "Robo de un celular",
+     "caja": 1
+    },
+    {
+     "txt": "Alquiler sin pagar",
+     "caja": 0
+    },
+    {
+     "txt": "Estafa con engaños",
+     "caja": 1
+    }
+   ]
+  },
+  {
+   "t": "vof",
+   "voz": [
+    "Verdadero o falso: un juez puede abrir un juicio cuando se le ocurre.",
+    "Es falso: en general actúa cuando una persona o un fiscal le lleva un caso,",
+    "y debe limitarse a lo que se le plantea."
+   ],
+   "afirmacion": "Un juez puede empezar cualquier juicio cuando quiere.",
+   "emoji": "🔨",
+   "verdadero": false,
+   "explicacion": "Necesita que alguien lo pida."
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Imaginar que el juez inventa las normas, cuando las aplica.",
+    "Creer que decide escuchando a un solo lado.",
+    "Y pensar que una sentencia no se puede revisar, porque existe la apelación."
+   ],
+   "items": [
+    {
+     "mal": "Creer que el juez hace las leyes",
+     "bien": "Las aplica a casos"
+    },
+    {
+     "mal": "Pensar que juzga sin escuchar",
+     "bien": "Oye a las partes"
+    },
+    {
+     "mal": "Suponer que todo termina ahí",
+     "bien": "Se puede apelar"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Qué significa?",
+    "Es la decisión del juez, con sus razones."
+   ],
+   "pregunta": "¿Qué es una sentencia?",
+   "opciones": [
+    "La decisión fundada del juez",
+    "El reclamo de una parte",
+    "Una prueba"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos. Antes de practicar, pensá una pelea que hayas visto y quién hizo de tercero imparcial para resolverla.",
+    "Un *tribunal* decide conflictos.",
+    "El proceso tiene pasos.",
+    "Las dos partes prueban.",
+    "Y la sentencia se explica.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "CONFLICTO",
+     "alguien decide"
+    ],
+    [
+     "PROCESO",
+     "con pasos"
+    ],
+    [
+     "PRUEBAS",
+     "ambas partes"
+    ],
+    [
+     "SENTENCIA",
+     "con razones"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ],
+ "sin_variante": true
+}

@@ -1,0 +1,244 @@
+{
+ "slug": "ciud2-m4-n1",
+ "step_id": "935bcaa6-2565-4ad9-90ec-b73081b76dc1",
+ "materia": "Ciudadanía II",
+ "titulo": "Representantes y representados",
+ "sub": "Ciudadanía II · Misión 4 · Nivel 1",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Juli cuenta que su curso eligió una delegada.",
+    "Su amiga le pregunta si está llevando los pedidos del grupo.",
+    "Juli no lo sabe, porque nadie volvió a preguntar.",
+    "Representar es un vínculo que sigue después de elegir."
+   ],
+   "contacto": {
+    "nombre": "Juli",
+    "emoji": "🧑"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "Voté a alguien para delegada"
+    },
+    {
+     "yo": true,
+     "txt": "¿Y hace lo que pediste?"
+    },
+    {
+     "yo": false,
+     "txt": "No sé, nunca preguntamos"
+    }
+   ],
+   "titulo": "ELEGIR",
+   "sub": "no es el final"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "La *representación política* es la relación por la que personas elegidas deciden en nombre de quienes las eligieron.",
+    "Es la base de las democracias actuales."
+   ],
+   "palabra": "Representación política",
+   "texto": "Relación por la que algunas personas elegidas toman decisiones en nombre de quienes las eligieron",
+   "emoji": "🏛️"
+  },
+  {
+   "t": "ciclo",
+   "voz": [
+    "La representación funciona como un ciclo.",
+    "La ciudadanía elige.",
+    "Los representantes deciden y gobiernan.",
+    "La sociedad observa y reclama.",
+    "Y en la próxima elección evalúa con su voto."
+   ],
+   "titulo": "UN VÍNCULO QUE GIRA",
+   "items": [
+    "Elegir",
+    "Decidir",
+    "Observar",
+    "Evaluar"
+   ]
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "Entre una elección y otra hay muchas formas de participar. Votar es una, y ocurre cada cierto tiempo.",
+    "También se puede escribir a los representantes para plantear un problema.",
+    "Las audiencias permiten exponer una opinión antes de que se decida.",
+    "Y organizarse con otros ayuda a sostener un reclamo."
+   ],
+   "titulo": "CÓMO HACERSE OÍR",
+   "columnas": [
+    "Vía",
+    "Sirve para",
+    "Cuándo"
+   ],
+   "filas": [
+    [
+     "Voto",
+     "elegir",
+     "elecciones"
+    ],
+    [
+     "Carta",
+     "pedir",
+     "siempre"
+    ],
+    [
+     "Audiencia",
+     "opinar",
+     "antes de decidir"
+    ]
+   ]
+  },
+  {
+   "t": "dilema",
+   "voz": [
+    "Una representante prometió apoyar una obra, pero nuevos estudios muestran riesgos.",
+    "Si cumple a ciegas, respeta la promesa y puede causar un daño.",
+    "Si cambia de postura, debe explicar muy bien por qué."
+   ],
+   "situacion": "La promesa y los datos",
+   "emoji": "🚧",
+   "a": {
+    "txt": "Cumplir igual",
+    "consecuencia": "Puede dañar",
+    "emoji": "⚠️"
+   },
+   "b": {
+    "txt": "Cambiar",
+    "consecuencia": "Debe explicarlo",
+    "emoji": "🗣️"
+   }
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "De un buen representante se esperan varias cosas.",
+    "Que escuche a quienes representa, también a quienes no lo votaron.",
+    "Que decida explicando sus razones.",
+    "Que informe qué hizo con su cargo.",
+    "Y que respete las reglas que limitan su poder."
+   ],
+   "titulo": "QUÉ SE ESPERA",
+   "celdas": [
+    {
+     "cab": "ESCUCHAR",
+     "txt": "a la gente"
+    },
+    {
+     "cab": "DECIDIR",
+     "txt": "con razones"
+    },
+    {
+     "cab": "INFORMAR",
+     "txt": "lo hecho"
+    },
+    {
+     "cab": "RESPETAR",
+     "txt": "los límites"
+    }
+   ]
+  },
+  {
+   "t": "historieta",
+   "voz": [
+    "Miremos a una concejala imaginaria. Por la mañana escucha reclamos de vecinos, incluso de quienes no la votaron.",
+    "Luego estudia propuestas antes de decidir.",
+    "Al final informa qué apoyó y por qué."
+   ],
+   "titulo": "UN DÍA DE TRABAJO",
+   "vinetas": [
+    {
+     "emojis": "👂",
+     "txt": "Recibe reclamos",
+     "quien": "escuchar"
+    },
+    {
+     "emojis": "📑",
+     "txt": "Estudia propuestas",
+     "quien": "decidir"
+    },
+    {
+     "emojis": "📣",
+     "txt": "Cuenta lo hecho",
+     "quien": "informar"
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Desaparecer hasta la elección siguiente.",
+    "Entregar todas las decisiones sin mirar qué se hace con ellas.",
+    "Y creer que cambiar de postura nunca es válido, cuando lo importante es justificarlo."
+   ],
+   "items": [
+    {
+     "mal": "Creer que votar es lo único",
+     "bien": "También se participa"
+    },
+    {
+     "mal": "Pensar que todo se delega",
+     "bien": "Se puede controlar"
+    },
+    {
+     "mal": "Suponer que no pueden cambiar",
+     "bien": "Deben explicarlo"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Qué significa?",
+    "Decidir en nombre de quienes eligieron."
+   ],
+   "pregunta": "¿Qué es la representación política?",
+   "opciones": [
+    "Decidir en nombre de quienes eligieron",
+    "Gobernar sin elecciones",
+    "Votar cada día"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos. Antes de practicar, averiguá quién te representa en tu curso o tu barrio y cómo se le puede hablar.",
+    "Elegir *comienza* el vínculo.",
+    "Representar es escuchar.",
+    "También es informar.",
+    "Y participar no termina.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "ELEGIR",
+     "comienza el vínculo"
+    ],
+    [
+     "ESCUCHAR",
+     "a todos"
+    ],
+    [
+     "INFORMAR",
+     "dar razones"
+    ],
+    [
+     "PARTICIPAR",
+     "siempre"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ],
+ "sin_variante": true
+}

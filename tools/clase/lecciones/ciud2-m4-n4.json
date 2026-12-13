@@ -1,0 +1,241 @@
+{
+ "slug": "ciud2-m4-n4",
+ "step_id": "456f4eff-eaa0-4c0d-989a-aae2dfbe0f6d",
+ "materia": "Ciudadanía II",
+ "titulo": "Control ciudadano y acceso a la información",
+ "sub": "Ciudadanía II · Misión 4 · Nivel 4",
+ "escenas": [
+  {
+   "t": "historia",
+   "voz": [
+    "Rosa nota que el agua de su barrio sale turbia.",
+    "Quiere conocer los análisis que hizo el municipio.",
+    "Puede pedirlos, sin tener que explicar para qué los quiere."
+   ],
+   "personaje": {
+    "nombre": "Rosa",
+    "emoji": "👵"
+   },
+   "lugar": "preocupada por el agua de su barrio",
+   "lineas": [
+    "El agua sale turbia",
+    "Quiero ver los análisis"
+   ],
+   "titulo": "UN PEDIDO",
+   "sub": "por escrito"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "El *acceso a la información* es el derecho de cualquier persona a buscar, pedir y recibir datos que tiene el Estado.",
+    "Permite controlar."
+   ],
+   "palabra": "Acceso a la información",
+   "texto": "Derecho de cualquier persona a buscar, pedir y recibir datos que están en poder del Estado",
+   "emoji": "🔎"
+  },
+  {
+   "t": "orden",
+   "voz": [
+    "Un pedido se arma con orden. Primero, identificar qué dato se necesita y quién lo tiene.",
+    "Después, escribirlo de forma clara y concreta.",
+    "Luego presentarlo y guardar la constancia. Por último, revisar la respuesta."
+   ],
+   "titulo": "CÓMO PEDIR UN DATO",
+   "items": [
+    {
+     "txt": "Identificar",
+     "emoji": "🎯"
+    },
+    {
+     "txt": "Escribir",
+     "emoji": "✍️"
+    },
+    {
+     "txt": "Presentar",
+     "emoji": "📨"
+    },
+    {
+     "txt": "Revisar",
+     "emoji": "🔍"
+    }
+   ],
+   "relato": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "t": "flujo",
+   "voz": [
+    "En Argentina hay una ley de acceso a la información pública. Cualquier persona puede presentar un pedido.",
+    "El organismo tiene quince días hábiles para contestar, con posibilidad de prórroga.",
+    "Debe responder o justificar la negativa.",
+    "Y si no cumple, se puede reclamar. El pedido no obliga a explicar para qué se quieren los datos."
+   ],
+   "titulo": "EN ARGENTINA",
+   "items": [
+    "Pedido",
+    "15 días hábiles",
+    "Respuesta",
+    "Reclamo"
+   ],
+   "neutro": {
+    "voz": [
+     "Muchos países tienen leyes de acceso a la información. Cualquier persona puede presentar un pedido.",
+     "El organismo tiene un plazo para contestar.",
+     "Debe responder o justificar la negativa.",
+     "Y si no cumple, se puede reclamar ante otra autoridad. Las reglas y los plazos cambian según cada país."
+    ],
+    "titulo": "CÓMO SUELE SEGUIR",
+    "items": [
+     "Pedido",
+     "Plazo legal",
+     "Respuesta",
+     "Reclamo"
+    ]
+   }
+  },
+  {
+   "t": "balanza",
+   "voz": [
+    "El derecho es amplio, pero tiene límites.",
+    "Publicar información permite controlar y participar.",
+    "A la vez, hay datos que se protegen, como los personales, y cada negativa debe justificarse."
+   ],
+   "izq": {
+    "cab": "PUBLICAR",
+    "items": [
+     "control",
+     "participar"
+    ]
+   },
+   "der": {
+    "cab": "PROTEGER",
+    "items": [
+     "privacidad"
+    ]
+   },
+   "gana": "izq"
+  },
+  {
+   "t": "texto",
+   "voz": [
+    "Volvamos a Rosa. Primero, quién ejerce el derecho: una vecina.",
+    "Después, qué hace: pedir los análisis.",
+    "Y por último, comparte el dato,",
+    "para que el control sea de varios."
+   ],
+   "oracion": "Rosa pidió los análisis y los compartió con sus vecinos",
+   "marcas": [
+    {
+     "desde": 0,
+     "hasta": 0,
+     "etiqueta": "quién",
+     "color": "coral"
+    },
+    {
+     "desde": 1,
+     "hasta": 3,
+     "etiqueta": "acción",
+     "color": "teal"
+    },
+    {
+     "desde": 6,
+     "hasta": 9,
+     "etiqueta": "control",
+     "color": "lila"
+    }
+   ]
+  },
+  {
+   "t": "completa",
+   "voz": [
+    "Completemos la frase. Una negativa no puede ser un simple no.",
+    "¿Qué debe hacer el organismo?",
+    "Justificar su decisión."
+   ],
+   "antes": "Si un organismo niega un dato, tiene que",
+   "despues": " su decisión.",
+   "opciones": [
+    "justificar",
+    "ocultar",
+    "olvidar"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Pensar que el derecho es solo para periodistas.",
+    "Hacer un pedido tan amplio que nadie sepa qué se busca.",
+    "Y difundir una respuesta sin entenderla ni comprobarla."
+   ],
+   "items": [
+    {
+     "mal": "Creer que solo pide la prensa",
+     "bien": "Cualquiera puede"
+    },
+    {
+     "mal": "Pedir todo sin precisar",
+     "bien": "Ser concreto"
+    },
+    {
+     "mal": "Compartir datos sin leerlos",
+     "bien": "Verificar antes"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Quién puede?",
+    "Cualquier persona."
+   ],
+   "pregunta": "¿Quién puede pedir información pública?",
+   "opciones": [
+    "Cualquier persona",
+    "Solo los jueces",
+    "Solo quien gobierna"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos. Antes de practicar, escribí en una frase qué dato público te gustaría conocer sobre tu barrio.",
+    "Es un *derecho* de todos.",
+    "El pedido debe ser claro.",
+    "Hay plazos.",
+    "Y los límites se justifican.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "DERECHO",
+     "de todos"
+    ],
+    [
+     "PEDIDO",
+     "claro"
+    ],
+    [
+     "PLAZO",
+     "para responder"
+    ],
+    [
+     "LÍMITES",
+     "justificados"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

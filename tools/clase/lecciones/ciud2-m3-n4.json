@@ -1,0 +1,235 @@
+{
+ "slug": "ciud2-m3-n4",
+ "step_id": "b67c1aed-e5d4-466e-a4e9-a85616066aed",
+ "materia": "Ciudadanía II",
+ "titulo": "Justicia restaurativa y reparación",
+ "sub": "Ciudadanía II · Misión 3 · Nivel 4",
+ "escenas": [
+  {
+   "t": "historia",
+   "voz": [
+    "Nico rayó un mural que los vecinos habían pintado entre todos.",
+    "Un castigo solo no devuelve el mural.",
+    "¿Y si escucha a quienes lo hicieron y ayuda a repararlo?"
+   ],
+   "personaje": {
+    "nombre": "Nico",
+    "emoji": "🧢"
+   },
+   "lugar": "frente a una pared recién pintada",
+   "lineas": [
+    "Rayé el mural del barrio",
+    "No sabía cuánto les importaba"
+   ],
+   "titulo": "UN DAÑO",
+   "sub": "y una oportunidad de reparar"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "La *justicia restaurativa* reúne a quienes fueron afectados por un daño.",
+    "Se escuchan y acuerdan cómo repararlo."
+   ],
+   "palabra": "Justicia restaurativa",
+   "texto": "Enfoque que reúne a quienes fueron afectados por un daño para escucharse y acordar cómo repararlo",
+   "emoji": "🤝"
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "Cambia la pregunta central. Una respuesta solo punitiva mira qué norma se rompió y qué pena corresponde.",
+    "La restaurativa agrega a quién se dañó y qué necesita.",
+    "Y busca cómo reparar y evitar que se repita.",
+    "Ninguna de las dos pretende humillar a nadie."
+   ],
+   "a": {
+    "cab": "SOLO CASTIGO",
+    "texto": "¿Qué pena corresponde?",
+    "emoji": "🔒"
+   },
+   "b": {
+    "cab": "RESTAURATIVA",
+    "texto": "¿Cómo reparar?",
+    "emoji": "🤝"
+   },
+   "signo": "≠",
+   "def": {
+    "cab": "CLAVE",
+    "texto": "Cambia la pregunta"
+   }
+  },
+  {
+   "t": "orden",
+   "voz": [
+    "Un encuentro restaurativo se ordena así. Primero, cada persona se prepara y decide si quiere participar.",
+    "Después se escuchan con alguien que facilita. Luego acuerdan qué hacer.",
+    "Por último, se controla que lo pactado se cumpla, porque un acuerdo sin seguimiento puede quedar solo en palabras."
+   ],
+   "titulo": "UN ENCUENTRO",
+   "items": [
+    {
+     "txt": "Prepararse",
+     "emoji": "🧭"
+    },
+    {
+     "txt": "Escuchar",
+     "emoji": "👂"
+    },
+    {
+     "txt": "Acordar",
+     "emoji": "✍️"
+    },
+    {
+     "txt": "Cumplir",
+     "emoji": "✅"
+    }
+   ],
+   "relato": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "t": "balanza",
+   "voz": [
+    "Este camino tiene ventajas y límites.",
+    "Permite que la víctima hable y que quien dañó entienda las consecuencias.",
+    "Pero requiere voluntad, preparación y cuidado, y no sirve para todos los casos."
+   ],
+   "izq": {
+    "cab": "APORTA",
+    "items": [
+     "escucha",
+     "reparación"
+    ]
+   },
+   "der": {
+    "cab": "EXIGE",
+    "items": [
+     "voluntad"
+    ]
+   },
+   "gana": "izq"
+  },
+  {
+   "t": "texto",
+   "voz": [
+    "Volvamos al mural. Primero,",
+    "quién asume su parte: Nico.",
+    "Después, la acción que repara: ayudar a pintar.",
+    "Y por último, con quiénes reconstruye la confianza."
+   ],
+   "oracion": "Nico ayudó a pintar otra vez el mural con los vecinos",
+   "marcas": [
+    {
+     "desde": 0,
+     "hasta": 0,
+     "etiqueta": "quién",
+     "color": "coral"
+    },
+    {
+     "desde": 1,
+     "hasta": 3,
+     "etiqueta": "reparación",
+     "color": "teal"
+    },
+    {
+     "desde": 8,
+     "hasta": 10,
+     "etiqueta": "con quiénes",
+     "color": "lila"
+    }
+   ]
+  },
+  {
+   "t": "completa",
+   "voz": [
+    "Completemos la frase. Nadie debería ser forzado a encontrarse con quien lo dañó.",
+    "¿Cómo tiene que ser la participación?",
+    "Voluntaria."
+   ],
+   "antes": "Para que un encuentro restaurativo sea justo, participar debe ser",
+   "despues": " .",
+   "opciones": [
+    "voluntario",
+    "obligatorio",
+    "secreto"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Confundir reparar con olvidar.",
+    "Presionar a la persona dañada para que se siente a hablar.",
+    "Y aplicarlo sin mirar si hay riesgos o desigualdades de poder."
+   ],
+   "items": [
+    {
+     "mal": "Creer que es perdonar y listo",
+     "bien": "Exige reparar"
+    },
+    {
+     "mal": "Obligar a la víctima a participar",
+     "bien": "Ella decide"
+    },
+    {
+     "mal": "Usarlo en cualquier caso",
+     "bien": "Hay que evaluar"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Qué busca?",
+    "Reparar el daño."
+   ],
+   "pregunta": "¿Qué intenta lograr la justicia restaurativa?",
+   "opciones": [
+    "Reparar el daño y la relación",
+    "Aumentar el castigo",
+    "Ocultar lo ocurrido"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos. Antes de practicar, recordá un conflicto que se haya resuelto reparando algo y qué hizo cada persona.",
+    "Se *escucha* a quienes sufrieron.",
+    "Se repara.",
+    "Participar es voluntario.",
+    "Y no sirve para todo.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "ESCUCHAR",
+     "a los afectados"
+    ],
+    [
+     "REPARAR",
+     "el daño"
+    ],
+    [
+     "VOLUNTAD",
+     "necesaria"
+    ],
+    [
+     "LÍMITES",
+     "no siempre"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ],
+ "sin_variante": true
+}
