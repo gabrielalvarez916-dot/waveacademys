@@ -1,0 +1,1666 @@
+{
+ "subject_id": "0a3624aa-6be7-4523-b4ba-75abb6e613a4",
+ "tema": 4,
+ "practica": "Actividades generales",
+ "examen_titulo": "Nivel jefe: control automático",
+ "niveles": {
+  "1": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Mandar por reloj o por medición",
+      "ejemplo": {
+       "motor": "sistemas_control",
+       "p": {
+        "modo": "tiempo"
+       }
+      },
+      "ejercicio": {
+       "motor": "sistemas_control_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Control automático",
+        "texto": "El control automático es el que hace funcionar un aparato sin que una persona intervenga cada vez."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Un aparato automático necesita alguna regla para saber cuándo actuar. Puede guiarse por un horario fijado de antemano o por lo que mide un sensor en ese momento. La diferencia aparece cuando las condiciones cambian."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Por tiempo: sigue el reloj.",
+         "Por sensores: sigue una medición.",
+         "Muchos combinan las dos."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Automatismos que repiten un horario",
+      "ejemplo": {
+       "motor": "recorrido",
+       "p": {
+        "items": [
+         {
+          "nombre": "El timbre de la escuela",
+          "ficha": "🔔",
+          "est": [
+           [
+            "Programar",
+            "⌨️",
+            "cargar los horarios de cada recreo",
+            "una sola vez"
+           ],
+           [
+            "Esperar",
+            "⏳",
+            "el reloj avanza hasta la hora cargada",
+            "sin medir nada"
+           ],
+           [
+            "Actuar",
+            "🔊",
+            "suena el timbre durante unos segundos",
+            "la acción"
+           ],
+           [
+            "Repetir",
+            "🔁",
+            "al día siguiente vuelve a hacer lo mismo",
+            "siempre igual"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿Este aparato se manda por tiempo o por un sensor?",
+        "cajas": [
+         "Por tiempo",
+         "Por sensor"
+        ],
+        "items": [
+         [
+          "Timbre que suena a las diez",
+          0
+         ],
+         [
+          "Microondas que corta a los dos minutos",
+          0
+         ],
+         [
+          "Luces del patio programadas a las veinte",
+          0
+         ],
+         [
+          "Puerta que abre al detectar a alguien",
+          1
+         ],
+         [
+          "Ventilador que arranca al hacer calor",
+          1
+         ],
+         [
+          "Canilla que corre al acercar las manos",
+          1
+         ]
+        ],
+        "cuantos": 5
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Control por tiempo",
+        "texto": "El control por tiempo enciende o apaga según un horario o una duración fijada de antemano."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Es simple, barato y predecible, por eso se usa mucho. Su punto débil es que no mira lo que pasa alrededor. El timbre suena en su horario aunque ese día no haya clases ni nadie en la escuela."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Horario o duración.",
+         "No mide el entorno.",
+         "Simple y predecible."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Elegir el control adecuado",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Qué conviene en cada caso",
+          "cols": [
+           "Situación",
+           "Conviene"
+          ],
+          "filas": [
+           [
+            "Luz de un pasillo poco usado",
+            "sensor de movimiento"
+           ],
+           [
+            "Recreos siempre a la misma hora",
+            "horario"
+           ],
+           [
+            "Tanque de agua que no debe rebalsar",
+            "sensor de nivel"
+           ],
+           [
+            "Riego de noche en verano",
+            "horario y sensor"
+           ]
+          ],
+          "cierre": "Se elige según lo que cambia y lo que se repite."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí el control que resuelve mejor cada problema.",
+        "items": [
+         {
+          "cons": "Las luces del baño quedan prendidas porque todos se olvidan de apagarlas.",
+          "ops": [
+           "Un sensor de presencia",
+           "Un horario a medianoche",
+           "Un cartel más grande"
+          ],
+          "ayuda": "Importa si hay alguien."
+         },
+         {
+          "cons": "Una bomba tiene que dejar de llenar cuando el tanque está lleno.",
+          "ops": [
+           "Un sensor de nivel",
+           "Un horario fijo",
+           "Mirar cada tanto"
+          ],
+          "ayuda": "Hay que medir el agua."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Sensor",
+        "texto": "Un sensor es la parte que mide algo del entorno y avisa al sistema lo que detecta."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Antes de elegir conviene preguntarse si lo que hay que controlar ocurre siempre igual o si cambia. Lo que se repite se resuelve con un reloj. Lo que varía pide un sensor que lo mida."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "¿Se repite igual?",
+         "¿Depende de algo que cambia?",
+         "¿Qué pasa si falla?"
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Automatismo",
+      "definicion": "Un automatismo es un mecanismo o sistema que realiza una acción sin ayuda constante.",
+      "ejemplo": "El portón eléctrico."
+     },
+     {
+      "concepto": "Temporizador",
+      "definicion": "Un temporizador cuenta un tiempo fijado y al cumplirse enciende o apaga algo.",
+      "ejemplo": "El del horno."
+     },
+     {
+      "concepto": "Medición",
+      "definicion": "Medir es obtener un valor de una cosa, como la temperatura, la luz o el nivel.",
+      "ejemplo": "Veinte grados."
+     },
+     {
+      "concepto": "Actuador",
+      "definicion": "El actuador es la parte que ejecuta la acción, como un motor, una válvula o una lámpara.",
+      "ejemplo": "La bomba de agua."
+     }
+    ]
+   },
+   "carpeta": [
+    "El riego de un club arranca a las seis aunque haya llovido toda la noche. ¿Qué tipo de control tiene y qué cambiarías?",
+    "Una canilla de un baño público corta a los pocos segundos. ¿Qué la controla y qué ventaja tiene?",
+    "Compará dos luces de pasillo.\n\nLa primera se prende de 20 a 6. La segunda se prende cuando detecta a alguien.\n\nArmá una tabla con qué decide cada una, cuándo gasta más, qué pasa si falla y cuál elegirías.",
+    "Desafío de diseño: el relevamiento de automatismos de tu casa o tu escuela\n\n1. Buscá cinco aparatos que actúen solos, sin abrirlos ni tocar cables.\n2. Anotá qué hace cada uno.\n3. Clasificalos en control por tiempo o por sensor.\n4. Elegí uno y escribí qué mejorarías.\n5. Dibujá tu versión mejorada con sus partes señaladas."
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Es un control por tiempo; conviene sumar un sensor de humedad para que no riegue con la tierra mojada.",
+     "Un temporizador o mecanismo que mide la duración; ahorra agua porque nadie la deja abierta.",
+     "La primera decide con el reloj y gasta toda la noche; la segunda decide con un sensor y gasta solo si pasa alguien, pero puede no detectar.",
+     "No hay una única solución. Un diseño posible: microondas, timbre, heladera, luz con sensor y alarma; mejorar la luz para que no se apague con alguien adentro.\nRevisá: ¿Distinguiste reloj de sensor? ¿No tocaste nada eléctrico? ¿La mejora resuelve un problema real?"
+    ]
+   },
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "comparar",
+    "diseno"
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "aplicar"
+   ],
+   "carpeta_dificultad": 13
+  },
+  "2": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Abierto y cerrado",
+      "ejemplo": {
+       "motor": "sistemas_control",
+       "p": {
+        "modo": "lazo"
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada parte del lazo de una heladera con su función.",
+        "items": [
+         {
+          "pares": [
+           [
+            "Sensor",
+            "medir la temperatura interior"
+           ],
+           [
+            "Controlador",
+            "comparar con la temperatura buscada"
+           ],
+           [
+            "Actuador",
+            "encender o apagar el compresor"
+           ],
+           [
+            "Realimentación",
+            "devolver el dato al controlador"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Realimentación",
+        "texto": "La realimentación es la información del resultado que vuelve al controlador para corregir lo que hace."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "En un lazo abierto se da la orden y nadie comprueba qué pasó. En un lazo cerrado hay un sensor que mira el resultado y lo devuelve. Con ese dato el controlador decide si sigue, corta o corrige."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Abierto: no comprueba.",
+         "Cerrado: mide y corrige.",
+         "El sensor cierra el lazo."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "El termo que se regula",
+      "ejemplo": {
+       "motor": "recorrido",
+       "p": {
+        "items": [
+         {
+          "nombre": "Mantener cálida una pecera",
+          "ficha": "🐠",
+          "est": [
+           [
+            "Medir",
+            "🌡️",
+            "el sensor lee la temperatura del agua",
+            "dato real"
+           ],
+           [
+            "Comparar",
+            "⚖️",
+            "el controlador mira cuánto falta",
+            "con lo buscado"
+           ],
+           [
+            "Actuar",
+            "🔥",
+            "prende el calefactor si hace falta",
+            "corrección"
+           ],
+           [
+            "Volver a medir",
+            "🔁",
+            "revisa otra vez y apaga al llegar",
+            "el ciclo"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "sistemas_control_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Controlador",
+        "texto": "El controlador es la parte que recibe la información, la compara y decide qué orden enviar."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "El ciclo de medir, comparar y actuar no ocurre una sola vez, sino que se repite mientras el aparato está encendido. Si alguien abre la ventana en invierno, el agua de la pecera se enfría, el sensor lo detecta y el calefactor vuelve a prender. Nadie programó ese momento: el sistema responde porque mira el resultado."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Medir.",
+         "Comparar.",
+         "Actuar y volver a medir."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Reconocer un lazo",
+      "ejemplo": {
+       "motor": "versiones",
+       "p": {
+        "rotulo": "Aparato",
+        "items": [
+         {
+          "nombre": "Secarropas",
+          "texto": "{{Gira cuarenta minutos.|Solo cuenta el tiempo.}} → {{Si sigue húmeda la ropa,|No lo sabe.}} {{igual se apaga:|Nadie mide el resultado.}} {{es lazo abierto.|Conclusión.}}"
+         },
+         {
+          "nombre": "Aire acondicionado",
+          "texto": "{{Arranca y enfría.|Primer paso.}} → {{Mide la temperatura de la pieza,|Hay sensor.}} {{compara con la elegida y corta al llegar:|Corrige.}} {{es lazo cerrado.|Conclusión.}}"
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená lo que hace un tanque automático de agua en lazo cerrado.",
+        "items": [
+         {
+          "lista": [
+           "El sensor detecta poco nivel",
+           "El controlador da la orden",
+           "La bomba carga el tanque",
+           "El sensor detecta lleno",
+           "El controlador apaga la bomba"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Lazo cerrado",
+        "texto": "En un lazo cerrado el sistema mide lo que logró y usa ese dato para ajustar."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Para reconocer el tipo de lazo sirve imaginar que algo sale mal. Si la ropa sigue húmeda al terminar el tiempo, ese secarropas no lo sabe y se detiene igual: es abierto. Si el aire acondicionado mide que la pieza sigue calurosa, continúa enfriando: es cerrado. Tener reloj, luces o muchos botones no cambia eso."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "¿Se entera del resultado?",
+         "Sí: lazo cerrado.",
+         "No: lazo abierto."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Lazo abierto",
+      "definicion": "En un lazo abierto se ejecuta la orden sin comprobar después cuál fue el resultado.",
+      "ejemplo": "Una tostadora con reloj."
+     },
+     {
+      "concepto": "Valor buscado",
+      "definicion": "El valor buscado es la medida que queremos que el sistema alcance y mantenga.",
+      "ejemplo": "Veinticuatro grados."
+     },
+     {
+      "concepto": "Corrección",
+      "definicion": "La corrección es el cambio que hace el sistema cuando mide una diferencia.",
+      "ejemplo": "Encender el calefactor."
+     },
+     {
+      "concepto": "Perturbación",
+      "definicion": "Una perturbación es un cambio de afuera que aparta al sistema de lo buscado.",
+      "ejemplo": "Una ventana abierta."
+     }
+    ]
+   },
+   "carpeta": [
+    "Una estufa con termostato apaga al llegar a veinte grados. ¿Por qué se dice que trabaja en lazo cerrado?",
+    "Un molinillo muele treinta segundos y para, esté como esté el café. ¿Qué lazo es?",
+    "Dibujá el lazo de un tanque de agua.\n\nUsá estos bloques: valor buscado, controlador, bomba, tanque y sensor de nivel. Uní con flechas y marcá la que lleva la realimentación.",
+    "Desafío de diseño: un juego de rol que simule un lazo cerrado\n\n1. Repartí los papeles de sensor, controlador y actuador con otra persona o con muñecos.\n2. Elegí qué van a controlar, como el nivel de un vaso con porotos.\n3. Escribí la regla del controlador.\n4. Jugá tres rondas y anotá cada medición.\n5. Sacá porotos a mitad del juego y registrá cómo se corrige."
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Porque mide la temperatura que logró y usa ese dato para decidir si sigue o corta.",
+     "Lazo abierto, porque no comprueba el resultado y solo cuenta el tiempo.",
+     "El valor buscado entra al controlador, que manda a la bomba; la bomba llena el tanque; el sensor mide y devuelve el dato al controlador.",
+     "No hay una única solución. Un diseño posible: mantener diez porotos en un frasco: el sensor cuenta, el controlador compara y el actuador agrega.\nRevisá: ¿La regla es clara? ¿Se midió antes de actuar? ¿El sistema volvió al valor buscado?"
+    ]
+   },
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "diagrama",
+    "diseno"
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "aplicar"
+   ],
+   "carpeta_dificultad": 14
+  },
+  "3": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Dos clases de señales",
+      "ejemplo": {
+       "motor": "sistemas_control",
+       "p": {
+        "modo": "senal"
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿La señal es discreta o analógica?",
+        "cajas": [
+         "Discreta",
+         "Analógica"
+        ],
+        "items": [
+         [
+          "La luz está prendida o apagada",
+          0
+         ],
+         [
+          "El botón del ascensor está pulsado o no",
+          0
+         ],
+         [
+          "La puerta figura abierta o cerrada",
+          0
+         ],
+         [
+          "La temperatura del agua sube de a poco",
+          1
+         ],
+         [
+          "El volumen de una perilla giratoria",
+          1
+         ],
+         [
+          "La altura del agua en un tanque",
+          1
+         ]
+        ],
+        "cuantos": 5
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Señal discreta",
+        "texto": "Una señal discreta solo toma estados separados y sin intermedios, como encendido o apagado en una llave."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La información que usa un control puede ser de dos clases. Algunas preguntas se responden con sí o no, sin nada en el medio. Otras magnitudes cambian de a poco y pueden tomar muchísimos valores."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Discreta: pocos estados.",
+         "Analógica: valores continuos.",
+         "Depende de qué se quiere saber."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Un sensor de sí o no",
+      "ejemplo": {
+       "motor": "electromecanico",
+       "p": {
+        "modo": "magnetico"
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí la opción que corresponde a cada situación de control.",
+        "items": [
+         {
+          "cons": "Una alarma solo necesita saber si la ventana está abierta o cerrada.",
+          "ops": [
+           "Alcanza una señal discreta",
+           "Hace falta un valor continuo",
+           "No hace falta sensor"
+          ],
+          "ayuda": "Son dos estados."
+         },
+         {
+          "cons": "Un invernadero quiere abrir más la ventana cuanto más calor haga.",
+          "ops": [
+           "Conviene una medición analógica",
+           "Alcanza con sí o no",
+           "Alcanza un horario"
+          ],
+          "ayuda": "Importa cuánto calor hay."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Señal analógica",
+        "texto": "Una señal analógica varía de forma continua y puede tomar cualquier valor dentro de un rango."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Muchos sensores sencillos funcionan como una llave: tocan o no tocan. Son baratos y claros, pero no dicen cuánto. Cuando importa la cantidad exacta hace falta una señal que varíe junto con lo medido."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "El imán junta las láminas.",
+         "Solo informa dos estados.",
+         "No mide cantidades."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "De la perilla al número",
+      "ejemplo": {
+       "motor": "recorrido",
+       "p": {
+        "items": [
+         {
+          "nombre": "Cómo lee la luz un sistema digital",
+          "ficha": "💡",
+          "est": [
+           [
+            "Medir",
+            "🌤️",
+            "el sensor recibe la luz de la tarde",
+            "magnitud real"
+           ],
+           [
+            "Convertir",
+            "🔢",
+            "la placa la pasa a un número",
+            "de 0 a 1023"
+           ],
+           [
+            "Comparar",
+            "⚖️",
+            "mira si es menor que 300",
+            "el límite"
+           ],
+           [
+            "Decidir",
+            "💡",
+            "enciende o deja apagada la lámpara",
+            "sí o no"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada dato de un sistema de luces con su clase.",
+        "items": [
+         {
+          "pares": [
+           [
+            "Interruptor de la pared",
+            "dos estados posibles"
+           ],
+           [
+            "Sensor de claridad",
+            "muchos valores intermedios"
+           ],
+           [
+            "Número que guarda la placa",
+            "una cifra dentro de un rango"
+           ],
+           [
+            "Límite programado",
+            "el valor para decidir"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Umbral",
+        "texto": "Un umbral es el valor límite a partir del cual el sistema cambia lo que está haciendo."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Una placa no entiende la frase «hay poca luz», porque solo trabaja con números. El sensor entrega una señal que cambia con la claridad y la placa la convierte en un valor, por ejemplo entre 0 y 1023. Si el número baja de 300, enciende. Cambiando ese límite, la misma lámpara se prende más temprano o más tarde."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Se mide.",
+         "Se convierte en número.",
+         "Se compara con un límite."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Señal",
+      "definicion": "Una señal es la forma en que viaja la información de un sensor al controlador.",
+      "ejemplo": "Un pulso eléctrico."
+     },
+     {
+      "concepto": "Estado",
+      "definicion": "Un estado es cada situación posible en la que puede encontrarse un sistema.",
+      "ejemplo": "Motor detenido."
+     },
+     {
+      "concepto": "Rango",
+      "definicion": "El rango es el conjunto de valores que va desde el mínimo hasta el máximo.",
+      "ejemplo": "De 0 a 100."
+     },
+     {
+      "concepto": "Digitalizar",
+      "definicion": "Digitalizar es convertir una medida continua en números que se puedan procesar.",
+      "ejemplo": "Luz convertida en cifra."
+     }
+    ]
+   },
+   "carpeta": [
+    "Un sensor avisa solamente si la tapa está puesta. ¿Qué clase de señal entrega y por qué?",
+    "Una balanza informa gramo por gramo. ¿Por qué no alcanza con una señal de sí o no?",
+    "Representá las dos señales.\n\nDurante una tarde anotaron la temperatura cada hora (18, 21, 23, 22, 19) y si la ventana estaba abierta (no, sí, sí, sí, no). Hacé un gráfico para cada dato y explicá la diferencia.",
+    "Desafío de diseño: un indicador casero de claridad y umbral\n\n1. Elegí una ventana y observala en cinco momentos del día.\n2. Puntuá la claridad del 0 al 10 en cada momento.\n3. Dibujá una escala de cartulina con una flecha móvil.\n4. Marcá el umbral a partir del cual prenderías una lámpara.\n5. Armá la tabla que muestre la decisión de cada momento."
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Discreta, porque solo tiene dos estados posibles: puesta o no puesta.",
+     "Porque importa cuánto pesa, y eso pide una señal que pueda tomar muchos valores.",
+     "La temperatura es una línea que sube y baja pasando por valores intermedios; la ventana es un gráfico escalonado de solo dos niveles.",
+     "No hay una única solución. Un diseño posible: escala de cartulina con un broche como flecha y el umbral en 4.\nRevisá: ¿La escala tiene un mínimo y un máximo? ¿El umbral se entiende? ¿Cada decisión respeta la regla?"
+    ]
+   },
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "representar",
+    "diseno"
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "aplicar"
+   ],
+   "carpeta_dificultad": 15
+  },
+  "4": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Cuánto se delega",
+      "ejemplo": {
+       "motor": "quien_controla",
+       "p": {
+        "modo": "grados"
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená estas formas de cortar pasto, de menor a mayor automatización.",
+        "items": [
+         {
+          "lista": [
+           "Con una tijera, a mano",
+           "Con una bordeadora y una guía de altura",
+           "Con una máquina que repite un recorrido fijo",
+           "Con un robot que mide y esquiva obstáculos"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Automatización",
+        "texto": "Automatizar es pasar a un sistema tareas de fuerza o de decisión que antes hacía una persona."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Automatizar no es todo o nada. A veces la persona conserva las decisiones y solo recibe una ayuda. Otras veces el sistema mide, decide y actúa, mientras alguien se ocupa de vigilar que todo marche."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Quién pone la fuerza.",
+         "Quién decide.",
+         "Quién vigila."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Quien programa",
+      "ejemplo": {
+       "motor": "electromecanico",
+       "p": {
+        "modo": "interfaz"
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿La tarea es de quien programa o de quien supervisa el sistema?",
+        "cajas": [
+         "Programar",
+         "Supervisar"
+        ],
+        "items": [
+         [
+          "Escribir la regla si hace calor, encender",
+          0
+         ],
+         [
+          "Elegir el umbral de temperatura",
+          0
+         ],
+         [
+          "Probar el programa antes de usarlo",
+          0
+         ],
+         [
+          "Mirar que la planta siga funcionando bien",
+          1
+         ],
+         [
+          "Detener la cinta ante un atasco",
+          1
+         ],
+         [
+          "Avisar que un sensor mide raro",
+          1
+         ]
+        ],
+        "cuantos": 5
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Programador",
+        "texto": "La persona que programa escribe las reglas que el sistema va a seguir para decidir."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Un sistema automático no sabe qué queremos si nadie se lo dice. Alguien define las condiciones, los límites y las acciones. Si la regla está mal pensada, la máquina la cumple igual y se equivoca."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Define las reglas.",
+         "Fija los límites.",
+         "Prueba antes de usar."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Quien supervisa",
+      "ejemplo": {
+       "motor": "versiones",
+       "p": {
+        "rotulo": "Informe",
+        "items": [
+         {
+          "nombre": "La envasadora",
+          "texto": "{{Anda rara.|No ayuda a corregir.}} → {{Desde las diez las botellas salen a medio llenar.|Qué y desde cuándo.}} {{Detuve la cinta y avisé|Qué hizo.}} {{para revisar el sensor de nivel.|Qué revisar.}}"
+         },
+         {
+          "nombre": "El riego",
+          "texto": "{{El riego no sirve.|Opinión sin datos.}} → {{Hoy regó con la tierra mojada.|Hecho observado.}} {{Lo pasé a manual|Medida segura.}} {{y pido revisar el umbral programado.|Posible causa.}}"
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí cómo debe actuar la persona que supervisa.",
+        "items": [
+         {
+          "cons": "Una puerta automática empieza a cerrarse mientras pasa gente.",
+          "ops": [
+           "Detenerla y avisar de inmediato",
+           "Esperar a ver si se arregla",
+           "Seguir con otra cosa"
+          ],
+          "ayuda": "Primero la seguridad."
+         },
+         {
+          "cons": "El sistema de riego funciona, pero las plantas se ven secas.",
+          "ops": [
+           "Revisar el sensor y la regla",
+           "Confiar porque es automático",
+           "Apagarlo para siempre"
+          ],
+          "ayuda": "Automático no significa infalible."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Supervisor",
+        "texto": "La persona que supervisa compara lo que hace el sistema con lo esperado, interviene ante fallas y avisa."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Que un sistema trabaje solo no quiere decir que siempre acierte. Si el sensor de humedad queda tapado de barro, puede informar tierra mojada mientras las plantas se secan, y el programa le va a creer. Quien supervisa compara lo que dice la máquina con lo que ve, detiene si hay riesgo y anota lo ocurrido para corregirlo."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Observa y registra.",
+         "Detiene si hay riesgo.",
+         "Informa con datos."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Programa",
+      "definicion": "Un programa es la lista ordenada de reglas que le indica al sistema cómo actuar.",
+      "ejemplo": "Si llueve, no regar."
+     },
+     {
+      "concepto": "Falla",
+      "definicion": "Una falla es un funcionamiento distinto del esperado que puede tener varias causas.",
+      "ejemplo": "Un sensor sucio."
+     },
+     {
+      "concepto": "Modo manual",
+      "definicion": "En modo manual la persona maneja el aparato sin que decida el sistema.",
+      "ejemplo": "Abrir la canilla."
+     },
+     {
+      "concepto": "Parada de emergencia",
+      "definicion": "La parada de emergencia corta el funcionamiento rápidamente para proteger a las personas.",
+      "ejemplo": "El botón rojo."
+     }
+    ]
+   },
+   "carpeta": [
+    "Una cinta automática se detiene sola y no hay nada trabado. ¿Qué haría quien supervisa antes de volver a encenderla?",
+    "¿Qué debe decidir quien programa la puerta automática de un supermercado?",
+    "Encontrá las fallas.\n\nRegla de un invernadero: si la temperatura es menor que 30, abrir la ventana; si llueve, abrir la ventana; nadie revisa los sensores.\n\nReescribila corregida y explicá cada cambio.",
+    "Desafío de diseño: el manual de un sistema automático inventado\n\n1. Inventá un sistema para un problema de tu casa o tu escuela.\n2. Escribí al menos tres reglas con «si… entonces…».\n3. Indicá qué hace quien programa y qué hace quien supervisa.\n4. Anotá dos fallas posibles y cómo detenerlo en forma segura.\n5. Pedile a otra persona que actúe el sistema siguiendo tu manual y corregí lo confuso."
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Revisar la causa sin tocar partes en movimiento, avisar y registrar lo ocurrido antes de reiniciar.",
+     "Cuándo abrir, cuánto tiempo quedar abierta y que no cierre si detecta a alguien.",
+     "Abrir si la temperatura es mayor que 30, cerrar si llueve y revisar los sensores cada semana.",
+     "No hay una única solución. Un diseño posible: un recordatorio de regar con luces de colores, simulado con tarjetas.\nRevisá: ¿Las reglas no se contradicen? ¿Se puede detener? ¿La otra persona entendió sin explicaciones?"
+    ]
+   },
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "falla",
+    "diseno"
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "aplicar"
+   ],
+   "carpeta_dificultad": 16
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "multiple_choice",
+    "p": "[[termostato:12,18]] La estufa del salón se guía por este sensor y este límite. ¿Qué tiene que hacer ahora?",
+    "o": [
+     "Encenderse",
+     "Quedar apagada",
+     "Apagarse por la hora"
+    ],
+    "r": {
+     "correcta": "Encenderse"
+    },
+    "e": "12 es menor que 18.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] En una casa, ¿cada aparato decide por horario o por algo que mide?",
+    "o": {
+     "elementos": [
+      "Alarma que suena si hay humo",
+      "Farol que prende cuando oscurece",
+      "Calefón programado para la madrugada",
+      "Filtro de pileta que arranca a las ocho"
+     ],
+     "categorias": [
+      "Por horario",
+      "Por medición"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Filtro de pileta que arranca a las ocho": "Por horario",
+      "Calefón programado para la madrugada": "Por horario",
+      "Farol que prende cuando oscurece": "Por medición",
+      "Alarma que suena si hay humo": "Por medición"
+     }
+    },
+    "e": "Se mira qué dispara la acción.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Tocá la frase equivocada sobre el riego de la plaza del barrio.",
+    "o": {
+     "segmentos": [
+      "Con horario, riega a la hora cargada.",
+      "Con sensor, mide la humedad de la tierra.",
+      "El horario sabe solo cuándo llovió.",
+      "Se pueden combinar las dos formas."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      3
+     ]
+    },
+    "e": "Un reloj no mide la lluvia.",
+    "n": "error"
+   },
+   {
+    "t": "keywords",
+    "p": "En la escalera de un edificio la luz se apaga a los diez segundos y la gente queda a oscuras. Proponé una mejora.",
+    "o": {
+     "ayuda": "Escribí dos o tres oraciones."
+    },
+    "r": "Debe proponer cambiar el tiempo del temporizador o usar un sensor de presencia, explicando por qué así la luz dura lo necesario.",
+    "e": "Se ajusta el tiempo o se mide la presencia.",
+    "n": "analizar"
+   }
+  ],
+  "2": [
+   {
+    "t": "multiple_choice",
+    "p": "[[lazo:abierto]] Un horno de juguete sigue este diagrama para cocinar. ¿Qué no puede hacer el sistema?",
+    "o": [
+     "Recibir una orden",
+     "Corregir si se pasa de temperatura",
+     "Mover el actuador"
+    ],
+    "r": {
+     "correcta": "Corregir si se pasa de temperatura"
+    },
+    "e": "No mide el resultado.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[lazo:cerrado]] Mirá el diagrama de un invernadero. ¿Qué pieza permite que el sistema se corrija solo?",
+    "o": [
+     "El sensor que devuelve la medición",
+     "La orden inicial",
+     "El actuador que se mueve"
+    ],
+    "r": {
+     "correcta": "El sensor que devuelve la medición"
+    },
+    "e": "Cierra el lazo.",
+    "n": "aplicar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Ordená el ciclo con que un aire acondicionado mantiene fresca la sala.",
+    "o": [
+     "Volver a medir",
+     "Medir la temperatura",
+     "Apagar al llegar",
+     "Compararla con la elegida",
+     "Encender el compresor"
+    ],
+    "r": {
+     "orden": [
+      "Medir la temperatura",
+      "Compararla con la elegida",
+      "Encender el compresor",
+      "Volver a medir",
+      "Apagar al llegar"
+     ]
+    },
+    "e": "Es un lazo cerrado.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "[[chequeo]] Se abre la puerta de un freezer con control en lazo cerrado. ¿Qué hace el sistema?",
+    "o": [
+     "Mide que subió la temperatura",
+     "Ignora lo que pasó",
+     "Enciende para volver a enfriar",
+     "Compara con el valor buscado"
+    ],
+    "r": {
+     "correctas": [
+      "Mide que subió la temperatura",
+      "Compara con el valor buscado",
+      "Enciende para volver a enfriar"
+     ]
+    },
+    "e": "Responde a la perturbación.",
+    "n": "analizar"
+   }
+  ],
+  "3": [
+   {
+    "t": "multiple_choice",
+    "p": "[[senal:discreta]] Este gráfico registra un sensor de una fábrica. ¿Qué podría estar informando?",
+    "o": [
+     "El peso de cada bolsa",
+     "La temperatura exacta del horno",
+     "Si una caja está o no en la cinta"
+    ],
+    "r": {
+     "correcta": "Si una caja está o no en la cinta"
+    },
+    "e": "Solo tiene dos niveles.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[senal:analogica]] Mirá la curva que dibuja este sensor. ¿Qué magnitud puede estar midiendo?",
+    "o": [
+     "La temperatura a lo largo del día",
+     "Si la tapa está puesta",
+     "Si un botón está apretado"
+    ],
+    "r": {
+     "correcta": "La temperatura a lo largo del día"
+    },
+    "e": "Cambia de forma continua.",
+    "n": "analizar"
+   },
+   {
+    "t": "table_fill",
+    "p": "[[comparativa]] Escribí DISCRETA o ANALÓGICA según la información que necesita cada sistema.",
+    "o": {
+     "columnas": [
+      "Sistema",
+      "Señal"
+     ],
+     "filas": [
+      [
+       "Contar si alguien tocó el timbre",
+       ""
+      ],
+      [
+       "Seguir cuánto combustible queda",
+       ""
+      ]
+     ]
+    },
+    "r": {
+     "celdas": {
+      "1|Señal": [
+       "discreta"
+      ],
+      "2|Señal": [
+       "analógica",
+       "analogica"
+      ]
+     }
+    },
+    "e": "Sí o no frente a cuánto.",
+    "n": "aplicar"
+   },
+   {
+    "t": "numeric",
+    "p": "[[esquema]] Una placa enciende la luz si la claridad es menor que 450. El sensor marca 380, ¿cuánto falta para el umbral?",
+    "o": {},
+    "r": {
+     "acepta": [
+      "70"
+     ]
+    },
+    "e": "450 menos 380 es 70.",
+    "n": "aplicar"
+   }
+  ],
+  "4": [
+   {
+    "t": "multiple_choice",
+    "p": "[[rele:cerrada]] Quien supervisa ve el relé así, con la llave de control cerrada. ¿Qué debería ocurrir?",
+    "o": [
+     "La pila se desconecta",
+     "La lámpara queda apagada",
+     "La lámpara se enciende"
+    ],
+    "r": {
+     "correcta": "La lámpara se enciende"
+    },
+    "e": "La bobina atrae el contacto.",
+    "n": "analizar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Uní cada rol en una planta embotelladora con lo que hace.",
+    "o": {
+     "izquierda": [
+      "Quien programa",
+      "Quien supervisa",
+      "El sensor",
+      "El actuador"
+     ],
+     "derecha": [
+      "detecta la botella",
+      "escribe las reglas",
+      "abre la válvula",
+      "vigila y detiene"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Quien programa": "escribe las reglas",
+      "Quien supervisa": "vigila y detiene",
+      "El sensor": "detecta la botella",
+      "El actuador": "abre la válvula"
+     }
+    },
+    "e": "Personas y partes cumplen funciones distintas.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[balanza]] Un kiosco piensa automatizar el riego de sus macetas. Pesá cada argumento antes de decidir.",
+    "o": {
+     "elementos": [
+      "Hay que comprar y mantener equipos",
+      "Usa solo el agua necesaria",
+      "Riega aunque nadie esté el fin de semana",
+      "Un sensor sucio puede engañar al sistema"
+     ],
+     "categorias": [
+      "A favor",
+      "En contra"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Riega aunque nadie esté el fin de semana": "A favor",
+      "Usa solo el agua necesaria": "A favor",
+      "Hay que comprar y mantener equipos": "En contra",
+      "Un sensor sucio puede engañar al sistema": "En contra"
+     }
+    },
+    "e": "Delegar tiene ventajas y costos.",
+    "n": "analizar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] Uní cada problema de un sistema automático con su causa más probable.",
+    "o": {
+     "izquierda": [
+      "Riega con la tierra mojada",
+      "Nunca enciende la estufa",
+      "La puerta no detecta gente",
+      "El motor no gira"
+     ],
+     "derecha": [
+      "sensor tapado con un cartel",
+      "sensor de humedad sucio",
+      "cable desconectado",
+      "umbral puesto muy bajo"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Riega con la tierra mojada": "sensor de humedad sucio",
+      "Nunca enciende la estufa": "umbral puesto muy bajo",
+      "La puerta no detecta gente": "sensor tapado con un cartel",
+      "El motor no gira": "cable desconectado"
+     }
+    },
+    "e": "Se busca la causa antes de cambiar piezas.",
+    "n": "analizar"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[tarjeta:3]] Una máquina de tejer antigua lee esta tarjeta. ¿Qué parte la convierte en programable?",
+    "o": [
+     "El color del cartón",
+     "El dibujo de agujeros que da las órdenes",
+     "El peso de la máquina"
+    ],
+    "r": {
+     "correcta": "El dibujo de agujeros que da las órdenes"
+    },
+    "e": "Cambiar la tarjeta cambia lo que hace.",
+    "n": "aplicar"
+   },
+   {
+    "t": "short_answer",
+    "p": "El valor límite con el que una placa decide si enciende o no un aparato se llama ___.",
+    "r": {
+     "acepta": [
+      "umbral",
+      "el umbral",
+      "límite",
+      "limite"
+     ]
+    },
+    "e": "Es el umbral.",
+    "n": "recordar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] Para la cortina automática de un aula, ubicá cada elemento en su función dentro del sistema.",
+    "o": {
+     "elementos": [
+      "Luz que avisa el movimiento",
+      "Detector de viento",
+      "Medidor de claridad",
+      "Motor que sube la tela"
+     ],
+     "categorias": [
+      "Sensor",
+      "Actuador"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Medidor de claridad": "Sensor",
+      "Detector de viento": "Sensor",
+      "Motor que sube la tela": "Actuador",
+      "Luz que avisa el movimiento": "Actuador"
+     }
+    },
+    "e": "Uno mide y el otro actúa.",
+    "n": "aplicar"
+   },
+   {
+    "t": "keywords",
+    "p": "Alguien dice que un sistema automático no necesita supervisión porque nunca se equivoca. Respondé con un ejemplo.",
+    "o": {
+     "ayuda": "Escribí dos o tres oraciones."
+    },
+    "r": "Debe explicar que los sistemas pueden fallar por sensores sucios, cables flojos o reglas mal programadas, con un ejemplo concreto, y que hace falta supervisarlos.",
+    "e": "Automático no quiere decir infalible.",
+    "n": "analizar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "Un cartel luminoso se prende todas las noches a las nueve. ¿Cómo está controlado?",
+    "o": [
+     "Por tiempo",
+     "Por sensores",
+     "A mano cada vez"
+    ],
+    "r": {
+     "correcta": "Por tiempo"
+    },
+    "e": "Sigue el horario.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "classify",
+    "p": "En una estación de servicio, clasificá cada automatismo según qué lo activa.",
+    "o": {
+     "elementos": [
+      "Riego del cantero a las siete",
+      "Cartel que se apaga a medianoche",
+      "Puerta que abre al acercarse",
+      "Surtidor que corta al llenar"
+     ],
+     "categorias": [
+      "Horario",
+      "Sensor"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Riego del cantero a las siete": "Horario",
+      "Cartel que se apaga a medianoche": "Horario",
+      "Surtidor que corta al llenar": "Sensor",
+      "Puerta que abre al acercarse": "Sensor"
+     }
+    },
+    "e": "Reloj o medición.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "true_false",
+    "p": "Un sistema que solo sigue un horario se entera de que afuera está lloviendo.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Falso"
+    },
+    "e": "No mide nada.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "Una pava eléctrica corta sola cuando detecta que el agua hierve. ¿Qué tipo de lazo es?",
+    "o": [
+     "Cerrado",
+     "No tiene control",
+     "Abierto"
+    ],
+    "r": {
+     "correcta": "Cerrado"
+    },
+    "e": "Mide el resultado.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "ordering",
+    "p": "Ordená cómo actúa un sistema que mantiene tibia la jaula de unos pollitos.",
+    "o": [
+     "Prender la lámpara de calor",
+     "Volver a medir",
+     "Comparar con la buscada",
+     "Medir la temperatura"
+    ],
+    "r": {
+     "orden": [
+      "Medir la temperatura",
+      "Comparar con la buscada",
+      "Prender la lámpara de calor",
+      "Volver a medir"
+     ]
+    },
+    "e": "Medir, comparar y actuar.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "keywords",
+    "p": "Explicá la diferencia entre un lazo abierto y uno cerrado usando un aparato de tu casa.",
+    "o": {
+     "ayuda": "Pensá si mide el resultado."
+    },
+    "r": {
+     "grupos": [
+      [
+       "mide",
+       "medir",
+       "sensor*",
+       "comprueba*",
+       "entera*"
+      ],
+      [
+       "corrig*",
+       "corrige*",
+       "ajust*",
+       "apaga*",
+       "resultado",
+       "abierto",
+       "cerrado"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "El cerrado mide y corrige.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "Un tanque necesita saber exactamente cuánta agua tiene. ¿Qué clase de señal conviene?",
+    "o": [
+     "Analógica",
+     "Ninguna",
+     "Discreta"
+    ],
+    "r": {
+     "correcta": "Analógica"
+    },
+    "e": "Varía de forma continua.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "matching",
+    "p": "Uní cada dato de un auto con la clase de señal que corresponde.",
+    "o": {
+     "izquierda": [
+      "Puerta abierta",
+      "Velocidad",
+      "Número que guarda la computadora"
+     ],
+     "derecha": [
+      "valor que varía de a poco",
+      "medida digitalizada",
+      "sí o no"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Puerta abierta": "sí o no",
+      "Velocidad": "valor que varía de a poco",
+      "Número que guarda la computadora": "medida digitalizada"
+     }
+    },
+    "e": "Cada dato es distinto.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "fill_blank",
+    "p": "El valor a partir del cual el sistema cambia su acción se llama ___.",
+    "r": {
+     "huecos": [
+      [
+       "umbral",
+       "límite",
+       "limite"
+      ]
+     ]
+    },
+    "e": "Sirve para comparar.",
+    "n": "recordar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "En una panadería automatizada, ¿quién decide a qué temperatura debe cortar el horno?",
+    "o": [
+     "Quien programa el sistema",
+     "El propio calor",
+     "La puerta del horno"
+    ],
+    "r": {
+     "correcta": "Quien programa el sistema"
+    },
+    "e": "Fija las reglas.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multi_select",
+    "p": "Una cinta transportadora se traba con gente cerca. ¿Qué tiene que hacer quien supervisa?",
+    "o": [
+     "Usar la parada de emergencia",
+     "Avisar a quien corresponde",
+     "Meter la mano con la cinta andando",
+     "Registrar lo que pasó"
+    ],
+    "r": {
+     "correctas": [
+      "Usar la parada de emergencia",
+      "Avisar a quien corresponde",
+      "Registrar lo que pasó"
+     ]
+    },
+    "e": "Primero la seguridad.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "true_false",
+    "p": "Si la regla está mal programada, el sistema la cumple igual y se equivoca.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Verdadero"
+    },
+    "e": "La máquina no adivina la intención.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "keywords",
+    "p": "Un ventilador automático arranca aunque haga frío. Proponé qué revisar y cómo comprobarlo.",
+    "o": {
+     "ayuda": "Pensá en sensor y regla."
+    },
+    "r": {
+     "grupos": [
+      [
+       "sensor*",
+       "regla*",
+       "umbral",
+       "programa*",
+       "cable*",
+       "límite",
+       "limite"
+      ],
+      [
+       "revis*",
+       "prob*",
+       "compar*",
+       "termómetro",
+       "termometro",
+       "cambi*",
+       "med*",
+       "limpi*"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "Se revisa el sensor y el umbral, y se prueba.",
+    "n": "aplicar"
+   }
+  ]
+ ],
+ "actualizar_preguntas": true
+}

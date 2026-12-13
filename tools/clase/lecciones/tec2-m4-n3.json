@@ -1,0 +1,264 @@
+{
+ "slug": "tec2-m4-n3",
+ "step_id": "441b91fb-6da5-49a8-9d3b-9ec5788c7918",
+ "materia": "Tecnología II",
+ "titulo": "Control discreto y analógico",
+ "sub": "Tecnología II · Misión 4 · Nivel 3",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Mora mira dos tableros en la sala de máquinas de su escuela.",
+    "En uno la puerta figura abierta o cerrada.",
+    "En otro el tanque muestra cuánta agua queda.",
+    "Le llama la atención.",
+    "Son dos clases de señal distintas."
+   ],
+   "contacto": {
+    "nombre": "Mora",
+    "emoji": "👧"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "La puerta del cole avisa abierta o cerrada"
+    },
+    {
+     "yo": false,
+     "txt": "Pero el tanque dice cuánta agua hay"
+    },
+    {
+     "yo": false,
+     "txt": "¿Por qué no miden igual? 🤔"
+    },
+    {
+     "yo": true,
+     "txt": "Porque son dos clases de señal"
+    }
+   ],
+   "titulo": "SEÑALES",
+   "sub": "sí o no, o cuánto"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Una señal discreta salta de un estado a otro.",
+    "La puerta del tablero está abierta o cerrada, sin puntos medios."
+   ],
+   "palabra": "Señal discreta",
+   "texto": "Información que solo puede tomar estados separados, sin valores intermedios",
+   "emoji": "🔘"
+  },
+  {
+   "t": "versus",
+   "voz": [
+    "Pongámoslas lado a lado.",
+    "La discreta responde si algo ocurre o no.",
+    "La analógica responde cuánto hay,",
+    "porque puede tomar cualquier valor entre un mínimo y un máximo."
+   ],
+   "a": {
+    "txt": "Discreta",
+    "emoji": "🔘",
+    "datos": [
+     "dos o pocos estados",
+     "botón, tapa, puerta",
+     "responde sí o no"
+    ]
+   },
+   "b": {
+    "txt": "Analógica",
+    "emoji": "🎚️",
+    "datos": [
+     "valores continuos",
+     "nivel, calor, luz",
+     "responde cuánto"
+    ]
+   },
+   "gana": "empate",
+   "veredicto": "Se elige según la pregunta"
+  },
+  {
+   "t": "unir",
+   "voz": [
+    "Ubiquemos tres preguntas.",
+    "Saber si hay alguien se responde con sí o no.",
+    "El peso puede ser cualquier número dentro de un rango.",
+    "Y el volumen del sonido también varía de a poco."
+   ],
+   "titulo": "CADA DATO CON SU SEÑAL",
+   "pares": [
+    [
+     "¿Hay alguien?",
+     "Discreta"
+    ],
+    [
+     "¿Cuánto pesa?",
+     "Analógica"
+    ],
+    [
+     "¿Qué tan fuerte suena?",
+     "Analógica"
+    ]
+   ]
+  },
+  {
+   "t": "bloques",
+   "voz": [
+    "Las computadoras no guardan ondas,",
+    "guardan números. El sonido llega continuo.",
+    "El micrófono lo vuelve una señal eléctrica.",
+    "Se la mide muchísimas veces por segundo.",
+    "Y cada medida queda como número."
+   ],
+   "titulo": "DE LA ONDA AL NÚMERO",
+   "items": [
+    {
+     "cab": "SONIDO",
+     "txt": "llega continuo"
+    },
+    {
+     "cab": "MICRÓFONO",
+     "txt": "lo vuelve señal"
+    },
+    {
+     "cab": "MUESTREO",
+     "txt": "mide seguido"
+    },
+    {
+     "cab": "NÚMEROS",
+     "txt": "se guardan"
+    }
+   ]
+  },
+  {
+   "t": "dato",
+   "voz": [
+    "El tablero del tanque va de cero a cien.",
+    "Entre vacío y lleno hay muchos valores distintos. Una llave de puerta, en cambio, solo puede informar dos."
+   ],
+   "numero": "100",
+   "antes": "Niveles posibles",
+   "despues": "de 0 a 100 en el tanque del ejemplo",
+   "texto": "una llave tendría solo dos",
+   "emoji": "💧"
+  },
+  {
+   "t": "dilema",
+   "voz": [
+    "Aparece una decisión real.",
+    "El flotante es una señal discreta: avisa lleno y nada más.",
+    "Para saber si queda un cuarto o la mitad hace falta una señal analógica."
+   ],
+   "situacion": "El tanque solo tiene un flotante que avisa cuando está lleno.",
+   "emoji": "🛢️",
+   "a": {
+    "txt": "Dejarlo así",
+    "consecuencia": "nadie sabe cuánto queda",
+    "emoji": "🙈"
+   },
+   "b": {
+    "txt": "Sumar un medidor de nivel",
+    "consecuencia": "se ve el agua en cada momento",
+    "emoji": "📏"
+   }
+  },
+  {
+   "t": "patron",
+   "voz": [
+    "Con el nivel del tanque se puede fijar un umbral y avisar con una luz roja que parpadea.",
+    "Prendida, apagada, prendida, apagada.",
+    "La luz es discreta, aunque el nivel que la dispara sea analógico."
+   ],
+   "titulo": "LA LUZ QUE AVISA",
+   "items": [
+    "🔴",
+    "⚫",
+    "🔴",
+    "⚫"
+   ],
+   "falta": "🔴",
+   "regla": "solo conoce dos estados, prendida y apagada"
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "La profesora pesa muestras de tierra.",
+    "Cada una puede pesar cualquier cantidad de gramos.",
+    "Como importa cuánto, la balanza necesita una señal analógica."
+   ],
+   "pregunta": "Una balanza del aula debe informar cuántos gramos pesa cada muestra. ¿Qué señal necesita?",
+   "opciones": [
+    "Analógica",
+    "Discreta",
+    "Ninguna"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos ideas para afinar.",
+    "Una placa digital puede leer una señal analógica si antes la convierte.",
+    "Y pedir detalle donde no hace falta encarece sin mejorar nada."
+   ],
+   "items": [
+    {
+     "mal": "Digital es lo mismo que discreta",
+     "bien": "La placa convierte valores continuos en números"
+    },
+    {
+     "mal": "Más detalle siempre es mejor",
+     "bien": "Para una puerta alcanza con sí o no"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Buscá las dos clases en un celular. Una tiene que ser de sí o no.",
+    "La otra tiene que ir cambiando de a poco.",
+    "Por ejemplo, el modo avión y el nivel de batería."
+   ],
+   "texto": "Nombrá una información de tu celular que sea discreta y otra que varíe de a poco.",
+   "segundos": 25,
+   "respuesta": "Modo avión activado o no; nivel de batería de 0 a 100",
+   "emoji": "📱",
+   "titulo": "TU TURNO",
+   "sub": "buscar señales cerca"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Mora ya entiende sus tableros. La discreta informa estados.",
+    "La analógica informa cantidades.",
+    "La placa las pasa a números.",
+    "Y un umbral decide cuándo hay que actuar.",
+    "Antes de elegir un sensor,",
+    "conviene preguntar qué hace falta saber."
+   ],
+   "items": [
+    [
+     "DISCRETA",
+     "sí o no"
+    ],
+    [
+     "ANALÓGICA",
+     "cuánto"
+    ],
+    [
+     "DIGITAL",
+     "números"
+    ],
+    [
+     "UMBRAL",
+     "marca cuándo actuar"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

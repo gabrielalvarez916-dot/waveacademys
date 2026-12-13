@@ -1,0 +1,295 @@
+{
+ "slug": "tec2-m3-n2",
+ "step_id": "21bde69c-8c95-4df7-8c9d-15a41d04a0c0",
+ "materia": "Tecnología II",
+ "titulo": "Ruta crítica: cómo calcularla",
+ "sub": "Tecnología II · Misión 3 · Nivel 2",
+ "escenas": [
+  {
+   "t": "gancho",
+   "voz": [
+    "Un grupo suma los días de todas sus tareas y promete entregar en catorce.",
+    "Terminan en nueve y no entienden por qué.",
+    "Varias cosas se hacían al mismo tiempo. Veamos cómo se calcula bien."
+   ],
+   "grande": "¿CUÁNTO TARDA DE VERDAD?",
+   "emoji": "🧮",
+   "final": "sumar todo da mal",
+   "titulo": "RUTA CRÍTICA",
+   "sub": "calcular antes de prometer"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "La ruta crítica es el camino más largo del principio al final.",
+    "Marca el menor tiempo en que se puede terminar todo el proyecto."
+   ],
+   "palabra": "Ruta crítica",
+   "texto": "Camino de tareas que suma más tiempo y fija la duración del proyecto",
+   "emoji": "🛣️"
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "Tomemos un corto filmado en la escuela.",
+    "El guion lleva dos días.",
+    "El vestuario, tres, y espera al guion.",
+    "Filmar lleva cinco y también espera al guion.",
+    "Editar lleva dos y necesita las dos anteriores."
+   ],
+   "titulo": "UN CORTO ESCOLAR",
+   "columnas": [
+    "Tarea",
+    "Días",
+    "Espera a"
+   ],
+   "filas": [
+    [
+     "A guion",
+     "2",
+     "nada"
+    ],
+    [
+     "B vestuario",
+     "3",
+     "A"
+    ],
+    [
+     "C filmar",
+     "5",
+     "A"
+    ],
+    [
+     "D editar",
+     "2",
+     "B y C"
+    ]
+   ]
+  },
+  {
+   "t": "pasos",
+   "voz": [
+    "Ahora se recorre cada camino.",
+    "El primero pasa por el vestuario.",
+    "Sumando dos, tres y dos da siete días.",
+    "El segundo pasa por la filmación.",
+    "Sumando dos, cinco y dos da nueve. Ese es el que manda."
+   ],
+   "titulo": "LOS DOS CAMINOS",
+   "items": [
+    {
+     "txt": "Guion, vestuario y edición",
+     "emoji": "👗"
+    },
+    {
+     "txt": "2 + 3 + 2 = 7 días",
+     "emoji": "➕"
+    },
+    {
+     "txt": "Guion, filmación y edición",
+     "emoji": "🎬"
+    },
+    {
+     "txt": "2 + 5 + 2 = 9 días",
+     "emoji": "🏁"
+    }
+   ]
+  },
+  {
+   "t": "barras",
+   "voz": [
+    "Puesto en barras se ve el error. Un camino mide siete y el otro nueve.",
+    "Sumar todas las tareas daría doce,",
+    "pero eso supone que nadie trabaja a la vez.",
+    "La respuesta correcta es nueve."
+   ],
+   "titulo": "DÍAS DE CADA CAMINO",
+   "unidad": "días",
+   "items": [
+    {
+     "txt": "Por el vestuario",
+     "valor": 7
+    },
+    {
+     "txt": "Por la filmación",
+     "valor": 9
+    },
+    {
+     "txt": "Sumando todo",
+     "valor": 12
+    }
+   ]
+  },
+  {
+   "t": "causas",
+   "voz": [
+    "Mirá lo que ocurre donde los caminos se juntan.",
+    "La edición no puede empezar hasta tener ambos.",
+    "Entonces decide el más largo.",
+    "Y quien hace el vestuario tiene dos días de sobra."
+   ],
+   "causa": {
+    "txt": "Dos caminos llegan a editar",
+    "emoji": "🔀"
+   },
+   "items": [
+    {
+     "txt": "Editar espera a los dos",
+     "emoji": "⏳"
+    },
+    {
+     "txt": "El más largo decide",
+     "emoji": "📏"
+    },
+    {
+     "txt": "El corto queda con tiempo libre",
+     "emoji": "🛋️"
+    }
+   ]
+  },
+  {
+   "t": "escala",
+   "voz": [
+    "Comparemos cuánto puede demorarse cada tarea. Filmar no tiene ningún día libre.",
+    "El guion tampoco.",
+    "El vestuario puede demorarse hasta dos días sin mover la entrega."
+   ],
+   "titulo": "TIEMPO LIBRE DE CADA TAREA",
+   "items": [
+    {
+     "txt": "Filmar",
+     "emoji": "🎬",
+     "valor": 0.3
+    },
+    {
+     "txt": "Guion",
+     "emoji": "✍️",
+     "valor": 0.3
+    },
+    {
+     "txt": "Vestuario",
+     "emoji": "👗",
+     "valor": 2
+    }
+   ]
+  },
+  {
+   "t": "orden",
+   "voz": [
+    "Este es el método para cualquier proyecto. Se listan las tareas.",
+    "Se estima cuánto tarda cada una. Se unen según dependencias.",
+    "Se suma cada camino. Y se elige el más largo."
+   ],
+   "titulo": "CÓMO SE CALCULA",
+   "items": [
+    {
+     "txt": "Listar",
+     "emoji": "📝"
+    },
+    {
+     "txt": "Medir días",
+     "emoji": "⏱️"
+    },
+    {
+     "txt": "Unir",
+     "emoji": "🔗"
+    },
+    {
+     "txt": "Sumar",
+     "emoji": "➕"
+    },
+    {
+     "txt": "Elegir",
+     "emoji": "🏆"
+    }
+   ],
+   "relato": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Los dos caminos avanzan a la vez.",
+    "El de ocho termina antes y espera.",
+    "Recién a los once días está todo listo, así que ese es el mínimo."
+   ],
+   "pregunta": "En otro corto, un camino suma once días y otro ocho. ¿En cuántos días puede entregarse como mínimo?",
+   "opciones": [
+    "En once",
+    "En diecinueve",
+    "En ocho"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos cuidados al calcular.",
+    "La suma total engaña porque ignora lo simultáneo.",
+    "Y un camino corto hay que vigilarlo: si crece demasiado, se vuelve el crítico."
+   ],
+   "items": [
+    {
+     "mal": "Se suman todas las tareas",
+     "bien": "Se suma camino por camino"
+    },
+    {
+     "mal": "El camino corto no importa",
+     "bien": "Si se alarga mucho pasa a mandar"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Calculá tu propia mañana. Vestirte y desayunar van en fila.",
+    "El agua se calienta al mismo tiempo.",
+    "Sumá cada camino y quedate con el mayor: son quince minutos."
+   ],
+   "texto": "Vestirse lleva 5 minutos y después desayunar 10. Mientras tanto se calienta el agua 8 minutos. Luego salís. ¿Cuánto tardás?",
+   "segundos": 30,
+   "respuesta": "El camino largo es 5 más 10: quince minutos. El agua queda lista antes",
+   "emoji": "⏰",
+   "titulo": "TU TURNO",
+   "sub": "tu mañana en caminos"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Ahora el grupo promete fechas con fundamento.",
+    "Dibuja la red.",
+    "Suma cada camino por separado.",
+    "Toma el más largo como duración.",
+    "Y sabe dónde le sobra tiempo.",
+    "Si alguien se enferma, ya sabe qué tarea puede esperar."
+   ],
+   "items": [
+    [
+     "RED",
+     "quién espera a quién"
+    ],
+    [
+     "CAMINOS",
+     "se suman aparte"
+    ],
+    [
+     "CRÍTICA",
+     "el más largo"
+    ],
+    [
+     "LIBRE",
+     "lo que sobra"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

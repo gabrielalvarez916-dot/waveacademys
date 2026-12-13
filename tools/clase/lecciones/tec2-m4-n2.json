@@ -1,0 +1,231 @@
+{
+ "slug": "tec2-m4-n2",
+ "step_id": "e601b4f8-efe2-4024-b1bf-9b7968511275",
+ "materia": "Tecnología II",
+ "titulo": "Lazo abierto y realimentación",
+ "sub": "Tecnología II · Misión 4 · Nivel 2",
+ "escenas": [
+  {
+   "t": "gancho",
+   "voz": [
+    "Imaginá que abrís la ducha y no podés sentir el agua.",
+    "Girás la canilla una vez y ya no la tocás más.",
+    "Podría salir helada o hirviendo y no habría forma de corregir."
+   ],
+   "grande": "DUCHA A CIEGAS",
+   "emoji": "🚿",
+   "final": "¿y si sale hirviendo?",
+   "titulo": "LAZOS",
+   "sub": "medir para corregir"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "La realimentación es el dato que regresa desde el resultado.",
+    "En la ducha es tu piel, que avisa si el agua está como querías."
+   ],
+   "palabra": "Realimentación",
+   "texto": "Información del resultado que vuelve al sistema para corregir lo que está haciendo",
+   "emoji": "🔁"
+  },
+  {
+   "t": "ciclo",
+   "voz": [
+    "Cuando te duchás hacés esto sin pensarlo.",
+    "Sentís la temperatura.",
+    "La comparás con la que querés.",
+    "Girás la canilla.",
+    "Y volvés a sentir, hasta quedar conforme."
+   ],
+   "titulo": "LA DUCHA EN LAZO CERRADO",
+   "items": [
+    "Sentir",
+    "Comparar",
+    "Girar",
+    "Sentir de nuevo"
+   ]
+  },
+  {
+   "t": "transforma",
+   "voz": [
+    "El lazo abierto funciona así. Se da una orden.",
+    "El aparato la ejecuta.",
+    "Cuando se cumple el tiempo se detiene.",
+    "Y nadie comprueba si el resultado quedó bien."
+   ],
+   "titulo": "SIN VOLVER A MEDIR",
+   "pasos": [
+    {
+     "txt": "Se da la orden"
+    },
+    {
+     "txt": "El aparato actúa"
+    },
+    {
+     "txt": "Se cumple el tiempo"
+    },
+    {
+     "txt": "Nadie comprueba"
+    }
+   ]
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "La diferencia es un camino de vuelta. El lazo abierto va en un solo sentido.",
+    "Al cerrado se le agrega un sensor que lleva el resultado de regreso.",
+    "Con eso puede corregir."
+   ],
+   "a": {
+    "cab": "LAZO ABIERTO",
+    "texto": "orden y acción, sin control",
+    "emoji": "➡️"
+   },
+   "b": {
+    "cab": "LAZO CERRADO",
+    "texto": "mide el resultado y corrige",
+    "emoji": "🔁"
+   },
+   "signo": "+"
+  },
+  {
+   "t": "vof",
+   "voz": [
+    "Verdadero o falso: el ventilador común se entera de que ya refrescó.",
+    "Pensá si mide algo.",
+    "Es falso: sigue soplando igual, en lazo abierto. Una heladera, en cambio, mide su interior y corta."
+   ],
+   "afirmacion": "Un ventilador común se entera de que ya refrescó",
+   "emoji": "🌀",
+   "verdadero": false,
+   "explicacion": "No mide nada, así que sigue soplando igual"
+  },
+  {
+   "t": "barras",
+   "voz": [
+    "Miremos una incubadora de huevos con valores de ejemplo.",
+    "Busca treinta y ocho grados.",
+    "Alguien abre la tapa y baja a treinta y uno.",
+    "El sensor lo nota, el calor se enciende y vuelve a treinta y ocho."
+   ],
+   "titulo": "TEMPERATURA DE UNA INCUBADORA",
+   "unidad": "°C",
+   "items": [
+    {
+     "txt": "Buscada",
+     "valor": 38
+    },
+    {
+     "txt": "Al abrir la tapa",
+     "valor": 31
+    },
+    {
+     "txt": "Corregida",
+     "valor": 38
+    }
+   ]
+  },
+  {
+   "t": "zoom",
+   "voz": [
+    "Veamos sus partes de afuera hacia adentro. La incubadora guarda los huevos.",
+    "El sensor mide el aire que los rodea.",
+    "Y la lámpara da calor solo cuando la medición queda por debajo."
+   ],
+   "niveles": [
+    {
+     "emoji": "🐣",
+     "txt": "La incubadora entera"
+    },
+    {
+     "emoji": "🌡️",
+     "txt": "El sensor adentro"
+    },
+    {
+     "emoji": "💡",
+     "txt": "La lámpara que calienta"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "La máquina cuenta tres minutos y corta.",
+    "No mira ni mide cómo quedaron los granos.",
+    "Como no comprueba el resultado, trabaja en lazo abierto."
+   ],
+   "pregunta": "Una máquina de pochoclos calienta tres minutos exactos, se quemen o queden crudos. ¿Qué sistema es?",
+   "opciones": [
+    "Lazo abierto",
+    "Lazo cerrado",
+    "No es un sistema"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos confusiones comunes.",
+    "Un reloj cuenta tiempo, pero no informa cómo salió la cosa.",
+    "Y el lazo cerrado depende del sensor: con un dato falso corrige para el lado equivocado."
+   ],
+   "items": [
+    {
+     "mal": "Tener reloj cierra el lazo",
+     "bien": "Hace falta medir el resultado"
+    },
+    {
+     "mal": "El lazo cerrado no falla",
+     "bien": "Si el sensor mide mal, corrige mal"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Mejorá esa máquina. Pensá qué señal indica que los pochoclos están listos.",
+    "Y qué tiene que hacer el sistema al recibirla.",
+    "Una idea: escuchar las explosiones y cortar cuando casi no suenan."
+   ],
+   "texto": "Contá cómo cerrarías el lazo de la máquina de pochoclos: qué medirías y qué haría con ese dato.",
+   "segundos": 30,
+   "respuesta": "Un micrófono que escuche las explosiones y corte cuando se espacian",
+   "emoji": "🍿",
+   "titulo": "TU TURNO",
+   "sub": "agregar la vuelta"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "La próxima ducha te va a sonar distinta.",
+    "El lazo abierto no comprueba.",
+    "El cerrado mide y corrige.",
+    "El sensor es quien trae el dato.",
+    "Y hay que cuidar que mida bien.",
+    "Buscá en tu casa un aparato que corrija solo y vas a reconocerlo."
+   ],
+   "items": [
+    [
+     "ABIERTO",
+     "no comprueba"
+    ],
+    [
+     "CERRADO",
+     "mide y corrige"
+    ],
+    [
+     "SENSOR",
+     "da la vuelta"
+    ],
+    [
+     "OJO",
+     "si mide mal, falla"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

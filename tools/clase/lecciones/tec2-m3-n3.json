@@ -1,0 +1,249 @@
+{
+ "slug": "tec2-m3-n3",
+ "step_id": "0044e5f1-8cf0-4068-9e04-e413a3196085",
+ "materia": "Tecnología II",
+ "titulo": "Tareas críticas y atrasos",
+ "sub": "Tecnología II · Misión 3 · Nivel 3",
+ "escenas": [
+  {
+   "t": "noticia",
+   "voz": [
+    "Noticia del club: el salón nuevo podría no inaugurarse a tiempo.",
+    "La pintura se demoró.",
+    "Pero también se demoraron los carteles, y eso a nadie le preocupa. ¿Por qué?"
+   ],
+   "cinta": "OBRA DEL CLUB",
+   "titular": "El salón no llega a la inauguración",
+   "bajada": "La pintura se demoró y peligra la fecha anunciada",
+   "emoji": "🏗️",
+   "titulo": "ATRASOS",
+   "sub": "no todos pesan igual"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "El margen es el colchón que tiene una tarea.",
+    "Si es cero, la tarea es crítica y cualquier demora se traslada a la entrega."
+   ],
+   "palabra": "Margen",
+   "texto": "Tiempo que una tarea puede atrasarse sin cambiar la fecha final",
+   "emoji": "🕓"
+  },
+  {
+   "t": "linea",
+   "voz": [
+    "Este es el camino principal de la obra. Primero se revocan las paredes.",
+    "Sobre el revoque seco se pinta.",
+    "Después se colocan los muebles.",
+    "Y recién ahí se inaugura. Ningún paso puede saltearse."
+   ],
+   "titulo": "EL PLAN DEL SALÓN",
+   "eventos": [
+    {
+     "fecha": "1",
+     "txt": "Revocar",
+     "emoji": "🧱"
+    },
+    {
+     "fecha": "2",
+     "txt": "Pintar",
+     "emoji": "🎨"
+    },
+    {
+     "fecha": "3",
+     "txt": "Amoblar",
+     "emoji": "🪑"
+    },
+    {
+     "fecha": "4",
+     "txt": "Inaugurar",
+     "emoji": "🎉"
+    }
+   ]
+  },
+  {
+   "t": "versus",
+   "voz": [
+    "Comparemos los dos atrasos. La pintura no tiene margen:",
+    "un día tarde corre la inauguración un día.",
+    "Los carteles tienen cuatro días de margen,",
+    "así que ese día se absorbe sin consecuencias."
+   ],
+   "a": {
+    "txt": "Pintura",
+    "emoji": "🎨",
+    "datos": [
+     "margen cero",
+     "1 día tarde",
+     "mueve la fiesta"
+    ]
+   },
+   "b": {
+    "txt": "Carteles",
+    "emoji": "🪧",
+    "datos": [
+     "margen de 4 días",
+     "1 día tarde",
+     "no cambia nada"
+    ]
+   },
+   "gana": "empate",
+   "veredicto": "El mismo atraso, distinto efecto"
+  },
+  {
+   "t": "dilema",
+   "voz": [
+    "El margen no es infinito. Los carteles se pasaron dos días de su colchón.",
+    "Si nadie hace nada, ahora ellos corren la fecha.",
+    "Conviene sumar ayuda: la tarea cambió de categoría."
+   ],
+   "situacion": "Los carteles ya llevan seis días de atraso y tenían cuatro de margen.",
+   "emoji": "🪧",
+   "a": {
+    "txt": "Seguir igual",
+    "consecuencia": "la fiesta se corre dos días",
+    "emoji": "📅"
+   },
+   "b": {
+    "txt": "Reforzar los carteles",
+    "consecuencia": "se intenta recuperar tiempo",
+    "emoji": "🤝"
+   }
+  },
+  {
+   "t": "ciclo",
+   "voz": [
+    "Para no enterarse tarde, el club revisa cada semana.",
+    "Compara lo hecho con el plan.",
+    "Detecta qué se atrasó.",
+    "Decide una medida.",
+    "Y actualiza el plan antes de volver a empezar."
+   ],
+   "titulo": "SEGUIMIENTO SEMANAL",
+   "items": [
+    "Comparar",
+    "Detectar",
+    "Decidir",
+    "Actualizar"
+   ]
+  },
+  {
+   "t": "tarjetas",
+   "voz": [
+    "Ante un atraso crítico hay opciones. Sumar manos a esa tarea, si entran sin estorbarse.",
+    "Adelantar otra que no dependa de ella.",
+    "Y si no alcanza, avisar la nueva fecha cuanto antes."
+   ],
+   "titulo": "TRES MEDIDAS POSIBLES",
+   "items": [
+    {
+     "en": "Sumar manos",
+     "es": "a la tarea crítica",
+     "emoji": "🧑‍🤝‍🧑"
+    },
+    {
+     "en": "Adelantar",
+     "es": "otra que no dependa",
+     "emoji": "⏩"
+    },
+    {
+     "en": "Avisar",
+     "es": "la nueva fecha",
+     "emoji": "📣"
+    }
+   ]
+  },
+  {
+   "t": "dato",
+   "voz": [
+    "Este es el número clave: cero.",
+    "Toda tarea de la ruta crítica tiene cero días de margen. Por eso se controla antes que las demás y se le dan los recursos primero."
+   ],
+   "numero": "0",
+   "antes": "Días de margen",
+   "despues": "tiene una tarea crítica",
+   "texto": "por eso se vigila primero",
+   "emoji": "🚨"
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "El camión de los muebles avisa que llegará tres días después.",
+    "Amoblar está en el camino principal.",
+    "Sin margen, la inauguración se corre esos tres días."
+   ],
+   "pregunta": "Los muebles, que son críticos, llegan tres días tarde. ¿Qué sucede con la inauguración si nada cambia?",
+   "opciones": [
+    "Se corre tres días",
+    "No cambia",
+    "Se adelanta"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos formas de equivocarse.",
+    "Correr por cada demora cansa al equipo y no siempre hace falta.",
+    "Y gastar el margen en silencio deja sin reacción cuando se termina."
+   ],
+   "items": [
+    {
+     "mal": "Todo atraso es una emergencia",
+     "bien": "Depende del margen de la tarea"
+    },
+    {
+     "mal": "El margen se puede gastar sin avisar",
+     "bien": "Si se agota, la tarea pasa a ser crítica"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Te toca decidir a vos. Tenés que elegir entre la tapa y el informe.",
+    "Mirá cuál tiene colchón y cuál no.",
+    "Conviene el informe, porque cualquier demora ahí llega directo a la entrega."
+   ],
+   "texto": "Tu trabajo práctico vence el viernes. La tapa tiene dos días de margen y el informe ninguno. Si hoy solo podés uno, ¿cuál hacés?",
+   "segundos": 25,
+   "respuesta": "El informe: no tiene margen y su atraso corre la entrega",
+   "emoji": "📄",
+   "titulo": "TU TURNO",
+   "sub": "decidir con el margen"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "En el club ya saben a qué prestar atención.",
+    "Las críticas no tienen margen.",
+    "Las otras absorben pequeñas demoras.",
+    "El avance se revisa seguido.",
+    "Y los cambios se avisan a tiempo.",
+    "Así la inauguración deja de depender de la suerte."
+   ],
+   "items": [
+    [
+     "CRÍTICA",
+     "margen cero"
+    ],
+    [
+     "CON MARGEN",
+     "absorbe demoras"
+    ],
+    [
+     "SEGUIMIENTO",
+     "cada semana"
+    ],
+    [
+     "AVISO",
+     "a tiempo"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

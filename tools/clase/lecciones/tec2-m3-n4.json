@@ -1,0 +1,290 @@
+{
+ "slug": "tec2-m3-n4",
+ "step_id": "b60fbb4f-d491-4f4a-a108-09a286e7ed40",
+ "materia": "Tecnología II",
+ "titulo": "Planillas de cálculo para tiempos y costos",
+ "sub": "Tecnología II · Misión 3 · Nivel 4",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Santi organiza el viaje de egresados de su curso.",
+    "Cada vez que cambia un precio rehace todas las cuentas a mano.",
+    "Le proponemos otra cosa.",
+    "Armar una planilla de cálculo.",
+    "Ahí las cuentas se actualizan solas."
+   ],
+   "contacto": {
+    "nombre": "Santi",
+    "emoji": "👦"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "Se me mezclaron las cuentas del viaje"
+    },
+    {
+     "yo": false,
+     "txt": "Cambió el micro y sumé todo de nuevo 😵"
+    },
+    {
+     "yo": true,
+     "txt": "Probá con una planilla"
+    },
+    {
+     "yo": true,
+     "txt": "Las cuentas se rehacen solas"
+    }
+   ],
+   "titulo": "PLANILLAS",
+   "sub": "que la cuenta la haga la tabla"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Una celda se nombra con su letra y su número.",
+    "La B2 está en la columna B, fila dos, igual que en la batalla naval."
+   ],
+   "palabra": "Celda",
+   "texto": "Casillero donde se cruzan una columna con letra y una fila con número",
+   "emoji": "🔲"
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "Santi escribe los títulos en la primera fila.",
+    "En la segunda anota los pasajes: treinta, a ochocientos cada uno.",
+    "En la tercera, las entradas: treinta,",
+    "a doscientos. Un dato en cada celda."
+   ],
+   "titulo": "LA PLANILLA DE SANTI",
+   "columnas": [
+    "",
+    "A",
+    "B",
+    "C"
+   ],
+   "filas": [
+    [
+     "1",
+     "Gasto",
+     "Cantidad",
+     "Precio"
+    ],
+    [
+     "2",
+     "pasajes",
+     "30",
+     "800"
+    ],
+    [
+     "3",
+     "entradas",
+     "30",
+     "200"
+    ]
+   ]
+  },
+  {
+   "t": "flujo",
+   "voz": [
+    "Para el total de pasajes se ubica en la celda D2.",
+    "Escribe el signo igual, que avisa que viene una cuenta.",
+    "Pone B2 por C2.",
+    "Y la planilla muestra veinticuatro mil."
+   ],
+   "titulo": "NACE UNA FÓRMULA",
+   "items": [
+    {
+     "txt": "Pararse en D2",
+     "emoji": "🖱️"
+    },
+    {
+     "txt": "Escribir =",
+     "emoji": "🟰"
+    },
+    {
+     "txt": "Poner B2*C2",
+     "emoji": "✖️"
+    },
+    {
+     "txt": "Ver 24000",
+     "emoji": "✅"
+    }
+   ]
+  },
+  {
+   "t": "mazo",
+   "voz": [
+    "Estas son las fórmulas que más va a usar. Con el asterisco multiplica dos celdas.",
+    "Con el más suma dos subtotales.",
+    "Y con la función suma agrega un rango entero de una vez."
+   ],
+   "titulo": "¿QUÉ HACE CADA UNA?",
+   "items": [
+    {
+     "frente": "=B2*C2",
+     "dorso": "multiplica",
+     "emoji": "✖️"
+    },
+    {
+     "frente": "=D2+D3",
+     "dorso": "suma dos celdas",
+     "emoji": "➕"
+    },
+    {
+     "frente": "=SUMA(D2:D9)",
+     "dorso": "suma un rango",
+     "emoji": "📚"
+    }
+   ]
+  },
+  {
+   "t": "antesdespues",
+   "voz": [
+    "La diferencia aparece cuando algo cambia. A mano hay que volver a sumar todo y es fácil equivocarse.",
+    "Con fórmulas Santi cambia un solo número y los totales se corrigen."
+   ],
+   "antes": {
+    "cab": "CUENTA A MANO",
+    "emoji": "✏️",
+    "texto": "si cambia un precio, se rehace todo"
+   },
+   "despues": {
+    "cab": "CON FÓRMULA",
+    "emoji": "📊",
+    "texto": "se cambia una celda y se actualiza"
+   }
+  },
+  {
+   "t": "corrige",
+   "voz": [
+    "Un compañero le armó una versión con fallas.",
+    "Un total escrito a mano no se actualiza.",
+    "Poner los números dentro de la fórmula tampoco sirve.",
+    "Y mezclar datos en una celda impide calcular."
+   ],
+   "titulo": "ARREGLAR LA PLANILLA",
+   "cambios": [
+    {
+     "antes": "Total escrito: 30000",
+     "despues": "Total: =D2+D3",
+     "motivo": ""
+    },
+    {
+     "antes": "=800*30",
+     "despues": "=B2*C2",
+     "motivo": ""
+    },
+    {
+     "antes": "Dos datos en una celda",
+     "despues": "Un dato por celda",
+     "motivo": ""
+    }
+   ]
+  },
+  {
+   "t": "balanza",
+   "voz": [
+    "Santi pesa las dos opciones. La planilla recalcula sola,",
+    "ordena los datos y deja probar opciones.",
+    "El papel sirve para una cuenta rápida, pero no para algo que cambia todas las semanas."
+   ],
+   "izq": {
+    "cab": "PLANILLA",
+    "items": [
+     "recalcula sola",
+     "ordena datos",
+     "compara"
+    ]
+   },
+   "der": {
+    "cab": "PAPEL",
+    "items": [
+     "a mano"
+    ]
+   },
+   "gana": "izq"
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "La empresa avisa que el pasaje subió.",
+    "Santi busca la celda del precio de los pasajes.",
+    "La cambia, y los subtotales y el total se actualizan sin que haga nada más."
+   ],
+   "pregunta": "El micro sube de 800 a 900 por persona. ¿Qué hace Santi en su planilla?",
+   "opciones": [
+    "Cambia la celda del precio",
+    "Rehace toda la planilla",
+    "Escribe el total nuevo a mano"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos sorpresas frecuentes.",
+    "Si falta el signo igual, la planilla lo toma como letras.",
+    "Y si se carga mal un precio, hará la cuenta perfecta con un dato equivocado."
+   ],
+   "items": [
+    {
+     "mal": "La fórmula puede ir sin el igual",
+     "bien": "Sin igual queda como texto"
+    },
+    {
+     "mal": "La planilla nunca se equivoca",
+     "bien": "Calcula bien lo que se cargó, aunque esté mal"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Ahora escribila vos. Hay cuatro cuadernos en B2 y el precio en C2.",
+    "Empezá con el signo igual y multiplicá las dos celdas.",
+    "La planilla va a mostrar dos mil."
+   ],
+   "texto": "B2 tiene 4 cuadernos y C2 el precio 500. Decí la fórmula del subtotal y cuánto muestra.",
+   "segundos": 25,
+   "respuesta": "=B2*C2 muestra 2000",
+   "emoji": "📓",
+   "titulo": "TU TURNO",
+   "sub": "escribir tu fórmula"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Santi llegó al viaje con las cuentas claras.",
+    "Cada dato está en su celda.",
+    "Las fórmulas empiezan con igual.",
+    "Los rangos se suman de una vez.",
+    "Y un cambio ya no lo asusta.",
+    "Hasta probó cuánto costaría sumar cinco compañeros más."
+   ],
+   "items": [
+    [
+     "CELDA",
+     "letra y número"
+    ],
+    [
+     "FÓRMULA",
+     "empieza con ="
+    ],
+    [
+     "SUMA",
+     "rango completo"
+    ],
+    [
+     "CAMBIO",
+     "se recalcula"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "slug": "tec2-m4-n4",
+ "step_id": "61bbaab9-b6fe-460e-8104-d7f0148e3fb5",
+ "materia": "Tecnología II",
+ "titulo": "Programadores y supervisores",
+ "sub": "Tecnología II · Misión 4 · Nivel 4",
+ "escenas": [
+  {
+   "t": "historia",
+   "voz": [
+    "Nadia visita una fábrica donde el horno trabaja solo.",
+    "Esa mañana las galletitas salen quemadas.",
+    "El horno no está roto.",
+    "Hizo exactamente lo que alguien le indicó."
+   ],
+   "personaje": {
+    "nombre": "Nadia",
+    "emoji": "👩‍💼"
+   },
+   "lugar": "una planta de galletitas",
+   "lineas": [
+    "El horno anda solo",
+    "Hoy salen todas quemadas",
+    "La máquina hizo lo que le dijeron"
+   ],
+   "titulo": "ROLES",
+   "sub": "personas detrás de la máquina"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Programar es dejar escrito qué hacer en cada situación.",
+    "La máquina no adivina lo que quisimos decir: cumple lo que está escrito."
+   ],
+   "palabra": "Programar",
+   "texto": "Escribir las reglas que el sistema va a seguir para decidir y actuar",
+   "emoji": "⌨️"
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "Estas son las reglas que escribió el programador.",
+    "Si hay menos de ciento ochenta grados, calienta.",
+    "Al llegar, corta.",
+    "A los doce minutos saca la bandeja.",
+    "Y con la puerta abierta se detiene."
+   ],
+   "titulo": "LAS REGLAS DEL HORNO",
+   "columnas": [
+    "Si pasa esto",
+    "Hace esto"
+   ],
+   "filas": [
+    [
+     "menos de 180",
+     "calentar"
+    ],
+    [
+     "llega a 180",
+     "cortar"
+    ],
+    [
+     "pasan 12 min",
+     "sacar la bandeja"
+    ],
+    [
+     "puerta abierta",
+     "detener"
+    ]
+   ]
+  },
+  {
+   "t": "vof",
+   "voz": [
+    "La falla estaba en una cifra: cargaron veintidós minutos en lugar de doce.",
+    "¿El horno podía darse cuenta solo?",
+    "No: cumplió lo escrito y las galletitas quedaron diez minutos de más."
+   ],
+   "afirmacion": "El horno se dio cuenta solo de que la cifra estaba mal",
+   "emoji": "🍪",
+   "verdadero": false,
+   "explicacion": "Cumplió veintidós minutos porque eso decía la regla"
+  },
+  {
+   "t": "venn",
+   "voz": [
+    "En la planta hay dos roles.",
+    "Quien programa escribe las reglas y fija los límites.",
+    "Quien supervisa mira lo que ocurre de verdad y detiene si hace falta.",
+    "Los dos prueban y se informan lo que encuentran."
+   ],
+   "a": "Programa",
+   "b": "Supervisa",
+   "itemsA": [
+    "escribe reglas",
+    "fija límites"
+   ],
+   "itemsB": [
+    "mira el proceso",
+    "detiene a tiempo"
+   ],
+   "ambos": [
+    "prueban",
+    "informan"
+   ]
+  },
+  {
+   "t": "orden",
+   "voz": [
+    "Así actúa el equipo ante la falla. La supervisora nota el olor a quemado.",
+    "Detiene la línea. Anota qué pasó y a qué hora.",
+    "El programador corrige la cifra. Y prueban con una bandeja."
+   ],
+   "titulo": "CUANDO ALGO SALE MAL",
+   "items": [
+    {
+     "txt": "Notar",
+     "emoji": "👀"
+    },
+    {
+     "txt": "Detener",
+     "emoji": "🛑"
+    },
+    {
+     "txt": "Anotar",
+     "emoji": "📝"
+    },
+    {
+     "txt": "Corregir",
+     "emoji": "🔧"
+    },
+    {
+     "txt": "Probar",
+     "emoji": "✅"
+    }
+   ],
+   "relato": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "t": "memoria",
+   "voz": [
+    "No todos los hornos delegan lo mismo. En el de barro decide la persona, el de reloj corta solo y el programado mide y actúa.",
+    "Uno de la lista se va a ocultar.",
+    "Faltaba la persona que mira: ningún horno la reemplaza."
+   ],
+   "titulo": "TRES HORNOS Y UNA PERSONA",
+   "items": [
+    "horno de barro",
+    "horno con reloj",
+    "horno programado",
+    "persona que mira"
+   ],
+   "falta": 3
+  },
+  {
+   "t": "contrarreloj",
+   "voz": [
+    "Repartamos tareas.",
+    "Elegir los grados es de quien programa.",
+    "Notar el olor a quemado le toca a quien supervisa.",
+    "Y parar la cinta también, porque está ahí mirando."
+   ],
+   "titulo": "¿DE QUIÉN ES LA TAREA?",
+   "segundos": 5,
+   "items": [
+    {
+     "p": "Elegir los grados",
+     "r": "Quien programa"
+    },
+    {
+     "p": "Sentir olor a quemado",
+     "r": "Quien supervisa"
+    },
+    {
+     "p": "Parar la cinta",
+     "r": "Quien supervisa"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "La pantalla dice que está todo bien.",
+    "Las bandejas muestran otra cosa.",
+    "Conviene frenar y revisar el sensor, porque puede estar midiendo mal."
+   ],
+   "pregunta": "El horno informa que está a 180, pero las galletitas salen crudas. ¿Qué hace quien supervisa?",
+   "opciones": [
+    "Frenar y revisar el sensor",
+    "Confiar en la pantalla",
+    "Subir la velocidad de la cinta"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos riesgos para recordar.",
+    "El sistema no corrige solo una regla mal pensada.",
+    "Y dejarlo sin vigilancia permite que un error se repita cientos de veces."
+   ],
+   "items": [
+    {
+     "mal": "La máquina entiende la intención",
+     "bien": "Cumple la regla escrita, aunque esté mal"
+    },
+    {
+     "mal": "Si es automático nadie mira",
+     "bien": "Siempre hace falta supervisión"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Ahora programá vos. La puerta no tiene que cerrarse sobre una persona.",
+    "Escribí la condición y lo que debe hacer.",
+    "Por ejemplo: si el sensor detecta a alguien, entonces la puerta no se cierra."
+   ],
+   "texto": "Escribí una regla con «si… entonces» para una puerta automática que no aplaste a nadie.",
+   "segundos": 30,
+   "respuesta": "Si el sensor detecta a alguien, entonces no cerrar",
+   "emoji": "🚪",
+   "titulo": "TU TURNO",
+   "sub": "pensar como programador"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "En la fábrica volvieron las galletitas doradas.",
+    "Alguien escribe las reglas.",
+    "Las prueba antes de usarlas.",
+    "Alguien observa el proceso.",
+    "Y entre los dos corrigen lo que falle.",
+    "El horno es rápido, pero las decisiones siguen siendo de personas."
+   ],
+   "items": [
+    [
+     "PROGRAMA",
+     "reglas"
+    ],
+    [
+     "PRUEBA",
+     "antes de usar"
+    ],
+    [
+     "SUPERVISA",
+     "observa"
+    ],
+    [
+     "CORRIGE",
+     "regla o sensor"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

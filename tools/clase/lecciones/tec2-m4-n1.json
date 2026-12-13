@@ -1,0 +1,279 @@
+{
+ "slug": "tec2-m4-n1",
+ "step_id": "0c940f39-748b-4627-819d-6f23d4744748",
+ "materia": "Tecnología II",
+ "titulo": "Control por tiempo y por sensores",
+ "sub": "Tecnología II · Misión 4 · Nivel 1",
+ "escenas": [
+  {
+   "t": "noticia",
+   "voz": [
+    "Noticia curiosa: los aspersores de la plaza se encendieron en plena tormenta.",
+    "Nadie los prendió.",
+    "Funcionan solos. ¿Por qué no se dieron cuenta de que llovía?"
+   ],
+   "cinta": "PASÓ EN EL BARRIO",
+   "titular": "Los aspersores regaron bajo la lluvia",
+   "bajada": "El sistema de la plaza se activó igual, en plena tormenta",
+   "emoji": "🌧️",
+   "titulo": "CONTROL",
+   "sub": "quién decide cuándo actuar"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Un control automático decide cuándo un aparato arranca o se detiene.",
+    "Lo hace siguiendo una regla que alguien preparó antes."
+   ],
+   "palabra": "Control automático",
+   "texto": "Sistema que hace actuar un aparato sin que una persona intervenga cada vez",
+   "emoji": "⚙️"
+  },
+  {
+   "t": "venn",
+   "voz": [
+    "Hay dos grandes maneras de decidir.",
+    "El control por tiempo mira el reloj y repite siempre lo mismo.",
+    "El control por sensor mide algo del entorno y se adapta.",
+    "Los dos actúan solos, siguiendo una regla."
+   ],
+   "a": "Por tiempo",
+   "b": "Por sensor",
+   "itemsA": [
+    "mira el reloj",
+    "repite igual"
+   ],
+   "itemsB": [
+    "mide algo",
+    "se adapta"
+   ],
+   "ambos": [
+    "actúan solos",
+    "siguen una regla"
+   ]
+  },
+  {
+   "t": "transforma",
+   "voz": [
+    "Reconstruyamos lo que pasó. Empezó a llover fuerte.",
+    "El reloj marcó las siete.",
+    "El sistema abrió el agua como todos los días.",
+    "Y el cantero quedó anegado. El reloj nunca preguntó por la lluvia."
+   ],
+   "titulo": "LA NOCHE DE LA TORMENTA",
+   "pasos": [
+    {
+     "txt": "Llueve fuerte"
+    },
+    {
+     "txt": "El reloj marca las siete"
+    },
+    {
+     "txt": "Se abre el agua"
+    },
+    {
+     "txt": "El cantero se anega"
+    }
+   ]
+  },
+  {
+   "t": "flujo",
+   "voz": [
+    "La solución combina las dos cosas. A las siete el sistema despierta.",
+    "Antes de regar mide la humedad de la tierra.",
+    "Se pregunta si está seca.",
+    "Solo en ese caso abre el agua."
+   ],
+   "titulo": "CON UN SENSOR DE HUMEDAD",
+   "items": [
+    {
+     "txt": "Dan las siete",
+     "emoji": "🕖"
+    },
+    {
+     "txt": "Medir la tierra",
+     "emoji": "💧"
+    },
+    {
+     "txt": "¿Está seca?",
+     "emoji": "❓"
+    },
+    {
+     "txt": "Regar o no",
+     "emoji": "🚿"
+    }
+   ]
+  },
+  {
+   "t": "contrarreloj",
+   "voz": [
+    "Veamos aparatos conocidos. El despertador suena a la hora cargada.",
+    "La escalera arranca cuando alguien pisa.",
+    "El secador sopla al detectar las manos.",
+    "El primero mira el reloj y los otros miden."
+   ],
+   "titulo": "¿QUÉ LO ACTIVA?",
+   "segundos": 5,
+   "items": [
+    {
+     "p": "El despertador",
+     "r": "La hora cargada"
+    },
+    {
+     "p": "La escalera mecánica",
+     "r": "Alguien que pisa"
+    },
+    {
+     "p": "El secador de manos",
+     "r": "Las manos cerca"
+    }
+   ]
+  },
+  {
+   "t": "bloques",
+   "voz": [
+    "Todo control con sensor se arma con estas piezas.",
+    "El sensor detecta lo que pasa.",
+    "El controlador decide.",
+    "El actuador es el que hace: abre, mueve o enciende.",
+    "Y la regla dice en qué caso."
+   ],
+   "titulo": "PARTES DE UN CONTROL",
+   "items": [
+    {
+     "cab": "SENSOR",
+     "txt": "detecta"
+    },
+    {
+     "cab": "CONTROLADOR",
+     "txt": "decide"
+    },
+    {
+     "cab": "ACTUADOR",
+     "txt": "hace"
+    },
+    {
+     "cab": "REGLA",
+     "txt": "indica cuándo"
+    }
+   ]
+  },
+  {
+   "t": "dialogo",
+   "voz": [
+    "El sensor también tiene sus riesgos. Una vecina cuenta que el sistema volvió a regar con la tierra mojada.",
+    "El placero le pregunta por el sensor.",
+    "Estaba cubierto de hojas.",
+    "Con un dato falso decide mal, así que hay que revisarlo."
+   ],
+   "personas": [
+    {
+     "nombre": "Vecina",
+     "emoji": "👩"
+    },
+    {
+     "nombre": "Placero",
+     "emoji": "👨‍🌾"
+    }
+   ],
+   "lineas": [
+    {
+     "quien": 0,
+     "txt": "Puse el sensor y riega mojado"
+    },
+    {
+     "quien": 1,
+     "txt": "¿Miraste si está tapado?"
+    },
+    {
+     "quien": 0,
+     "txt": "Está lleno de hojas"
+    },
+    {
+     "quien": 1,
+     "txt": "Entonces mide cualquier cosa"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "La familia se fue de vacaciones una semana.",
+    "El termotanque siguió calentando cada tarde.",
+    "Se guía solo por el horario, por eso no notó que no había nadie."
+   ],
+   "pregunta": "El termotanque se calienta todos los días a las cinco, aunque nadie esté en la casa. ¿Cómo se controla?",
+   "opciones": [
+    "Por tiempo",
+    "Por sensor de presencia",
+    "A mano"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos ideas para ajustar.",
+    "Un sistema automático no piensa: cumple su regla.",
+    "Y no siempre hace falta un sensor: el timbre de la escuela anda muy bien con horario."
+   ],
+   "items": [
+    {
+     "mal": "Automático significa inteligente",
+     "bien": "Solo sigue la regla que le dieron"
+    },
+    {
+     "mal": "El sensor siempre es mejor",
+     "bien": "Para algo fijo alcanza con un horario"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Diseñá una solución para el quincho.",
+    "Pensá si la luz debe depender de la hora o de que haya gente.",
+    "Una buena opción es un sensor de presencia que la apague cuando queda vacío."
+   ],
+   "texto": "Proponé cómo controlar la luz de un quincho que siempre queda prendida, y decí qué tendría que detectar o medir.",
+   "segundos": 25,
+   "respuesta": "Un sensor de presencia que la apague cuando no hay nadie",
+   "emoji": "💡",
+   "titulo": "TU TURNO",
+   "sub": "elegir el control"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Ya sabemos por qué regaron bajo la lluvia.",
+    "El control por tiempo mira el reloj.",
+    "El sensor mide el entorno.",
+    "El controlador decide.",
+    "Y el actuador ejecuta la orden.",
+    "Con un sensor de humedad, la plaza no vuelve a regarse bajo la lluvia."
+   ],
+   "items": [
+    [
+     "TIEMPO",
+     "mira el reloj"
+    ],
+    [
+     "SENSOR",
+     "mide"
+    ],
+    [
+     "CONTROLADOR",
+     "decide"
+    ],
+    [
+     "ACTUADOR",
+     "hace"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

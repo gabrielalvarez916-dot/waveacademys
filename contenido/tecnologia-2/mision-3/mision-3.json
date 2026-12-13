@@ -1,0 +1,1744 @@
+{
+ "subject_id": "0a3624aa-6be7-4523-b4ba-75abb6e613a4",
+ "tema": 3,
+ "practica": "Actividades generales",
+ "examen_titulo": "Nivel jefe: planificar proyectos",
+ "niveles": {
+  "1": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Partir un proyecto en tareas",
+      "ejemplo": {
+       "motor": "recorrido",
+       "p": {
+        "items": [
+         {
+          "nombre": "Pintar un mural en el patio",
+          "ficha": "🎨",
+          "est": [
+           [
+            "Definir",
+            "🎯",
+            "acordar el tema y la pared",
+            "qué se quiere lograr"
+           ],
+           [
+            "Preparar",
+            "🧽",
+            "limpiar la pared y juntar pinturas",
+            "antes de pintar"
+           ],
+           [
+            "Pintar",
+            "🖌️",
+            "trazar el dibujo y darle color",
+            "la obra en sí"
+           ],
+           [
+            "Cerrar",
+            "🧹",
+            "lavar pinceles y mostrar el resultado",
+            "fin del proyecto"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "En el proyecto del mural, ¿es el objetivo o es una tarea?",
+        "cajas": [
+         "Objetivo",
+         "Tarea"
+        ],
+        "items": [
+         [
+          "Tener un patio con un mural terminado",
+          0
+         ],
+         [
+          "Que el curso deje su marca en la escuela",
+          0
+         ],
+         [
+          "Lijar la pared",
+          1
+         ],
+         [
+          "Comprar los pinceles",
+          1
+         ],
+         [
+          "Dibujar el boceto",
+          1
+         ],
+         [
+          "Lavar los rodillos",
+          1
+         ]
+        ],
+        "cuantos": 5
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Proyecto",
+        "texto": "Un proyecto es un trabajo con principio y final que se hace para lograr un resultado concreto."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Un trabajo grande asusta cuando se lo mira entero. Si se lo divide en tareas chicas, cada una se puede repartir, medir y controlar. Una buena tarea se nombra con un verbo y tiene un final que se puede comprobar."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Un objetivo claro primero.",
+         "Tareas chicas y concretas.",
+         "Cada tarea termina en algo visible."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Escribir tareas que se entiendan",
+      "ejemplo": {
+       "motor": "versiones",
+       "p": {
+        "rotulo": "Tarea",
+        "items": [
+         {
+          "nombre": "La huerta",
+          "texto": "{{Huerta.|No dice qué hay que hacer.}} → {{Remover la tierra del cantero|Verbo y objeto concreto.}} {{del fondo del patio,|Dice dónde.}} {{lo hace el equipo verde en dos días.|Responsable y duración.}}"
+         },
+         {
+          "nombre": "La invitación",
+          "texto": "{{Ver lo de las familias.|Nadie sabe cuándo está terminado.}} → {{Enviar la invitación a las familias|Acción que se puede comprobar.}} {{antes del viernes,|Plazo.}} {{a cargo de Nico.|Responsable.}}"
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada tarea mal escrita con su versión clara.",
+        "items": [
+         {
+          "pares": [
+           [
+            "Cosas del sonido",
+            "probar el micrófono del acto"
+           ],
+           [
+            "La comida",
+            "comprar pan para veinte personas"
+           ],
+           [
+            "El tema de las sillas",
+            "colocar cuarenta sillas en el patio"
+           ],
+           [
+            "Fotos",
+            "sacar fotos de cada puesto"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Tarea",
+        "texto": "Una tarea es una acción concreta del proyecto que alguien realiza y que tiene un comienzo y un final."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Si una tarea se anota con una sola palabra, cada persona imagina algo distinto. Conviene escribir qué se hace, quién lo hace y cuánto tarda. Así se puede saber sin discutir si ya está terminada."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Empieza con un verbo.",
+         "Tiene responsable.",
+         "Tiene duración estimada."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Quién espera a quién",
+      "ejemplo": {
+       "motor": "ruta_critica",
+       "p": {
+        "modo": "dependencias"
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí cuál tarea tiene que esperar en cada situación.",
+        "items": [
+         {
+          "cons": "Hay que comprar harina y después hornear bizcochuelos para vender.",
+          "ops": [
+           "Hornear espera a comprar",
+           "Comprar espera a hornear",
+           "Ninguna espera"
+          ],
+          "ayuda": "Sin harina no hay horno."
+         },
+         {
+          "cons": "Un grupo escribe el guion mientras otro busca los disfraces de la obra.",
+          "ops": [
+           "Ninguna espera a la otra",
+           "El guion espera a los disfraces",
+           "Los disfraces esperan al final"
+          ],
+          "ayuda": "No se usan entre sí."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Dependencia",
+        "texto": "Hay dependencia cuando una tarea no puede empezar hasta que otra tarea anterior esté terminada."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "No todas las tareas pueden empezar el primer día. Algunas necesitan lo que produce otra, como una medida o un permiso. Las que no se necesitan entre sí se pueden repartir para trabajar al mismo tiempo."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Sucesivas: una tras otra.",
+         "Simultáneas: a la vez.",
+         "Anotar siempre la anterior."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Objetivo",
+      "definicion": "El objetivo es el resultado que se quiere lograr cuando el proyecto llegue a su final.",
+      "ejemplo": "Un mural terminado."
+     },
+     {
+      "concepto": "Duración",
+      "definicion": "La duración es el tiempo que se calcula que va a llevar terminar una tarea.",
+      "ejemplo": "Lijar: un día."
+     },
+     {
+      "concepto": "Predecesora",
+      "definicion": "Una tarea predecesora es la que tiene que terminar antes de que empiece otra.",
+      "ejemplo": "Medir antes de cortar."
+     },
+     {
+      "concepto": "Simultáneas",
+      "definicion": "Las tareas simultáneas se hacen al mismo tiempo porque ninguna necesita a la otra.",
+      "ejemplo": "Pintar y escribir."
+     }
+    ]
+   },
+   "carpeta": [
+    "Para hacer un periódico mural hay que escribir notas, imprimirlas y pegarlas. ¿Qué tarea depende de cuál y por qué?",
+    "En una lista figura solamente la palabra «bebidas». ¿Qué problema trae y cómo la reescribirías?",
+    "Dibujá la red de tareas de un picnic.\n\nTareas: elegir el lugar, comprar la comida (después de elegir), avisar a las familias (después de elegir) y preparar las canastas (después de comprar y avisar). Usá cuadros y flechas.",
+    "Desafío de diseño: el plan de tareas para ordenar tu rincón de estudio\n\n1. Elegí qué querés lograr y escribilo en una oración.\n2. Listá al menos seis tareas que empiecen con un verbo.\n3. Anotá cuánto tarda cada una.\n4. Marcá cuál espera a cuál.\n5. Dibujá la red y hacé las dos primeras tareas."
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Imprimir depende de escribir y pegar depende de imprimir, porque cada una usa lo que produce la anterior.",
+     "No dice qué hacer, quién ni cuándo; por ejemplo: comprar diez jugos antes del viernes, a cargo de Sol.",
+     "Elegir el lugar va primero y de él salen dos flechas, hacia comprar y avisar; las dos llegan a preparar las canastas.",
+     "No hay una única solución. Un diseño posible: vaciar el escritorio, limpiar, separar útiles, descartar, ubicar y etiquetar cajas.\nRevisá: ¿Cada tarea empieza con un verbo? ¿Las flechas respetan el orden real? ¿El objetivo se cumplió?"
+    ]
+   },
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "diagrama",
+    "diseno"
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "aplicar"
+   ],
+   "carpeta_dificultad": 9
+  },
+  "2": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Calcular sobre la red",
+      "ejemplo": {
+       "motor": "ruta_critica",
+       "p": {
+        "modo": "calcular"
+       }
+      },
+      "ejercicio": {
+       "motor": "ruta_critica_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Ruta crítica",
+        "texto": "La ruta crítica es el camino de tareas que suma más tiempo desde el inicio hasta el final."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La red dibuja cada tarea y une con flechas las que dependen. Para saber cuánto dura el proyecto se suman las duraciones de cada camino. Cuando dos caminos se juntan, la tarea siguiente espera al que termina más tarde."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Sumar cada camino.",
+         "Quedarse con el más largo.",
+         "Ese marca la duración mínima."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Comparar los caminos",
+      "ejemplo": {
+       "motor": "comparar_caminos",
+       "p": {
+        "caso": {
+         "caminos": [
+          {
+           "nombre": "Camino de los títeres",
+           "tareas": [
+            [
+             "guion",
+             2
+            ],
+            [
+             "títeres",
+             4
+            ],
+            [
+             "ensayo",
+             2
+            ]
+           ]
+          },
+          {
+           "nombre": "Camino del telón",
+           "tareas": [
+            [
+             "guion",
+             2
+            ],
+            [
+             "telón",
+             1
+            ],
+            [
+             "ensayo",
+             2
+            ]
+           ]
+          }
+         ]
+        }
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená los pasos para encontrar la ruta crítica de un proyecto.",
+        "items": [
+         {
+          "lista": [
+           "Hacer la lista de tareas",
+           "Anotar cuánto dura cada una",
+           "Marcar qué tarea espera a cuál",
+           "Sumar cada camino de punta a punta",
+           "Elegir el camino más largo"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Camino",
+        "texto": "Un camino es una cadena de tareas unidas por dependencias que va desde el comienzo hasta el final."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Un proyecto puede tener varios caminos que avanzan a la vez. Sumar todas las tareas juntas da un número demasiado grande, porque algunas se hacen al mismo tiempo. Lo correcto es sumar camino por camino."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "No se suman todas las tareas.",
+         "Cada camino se calcula solo.",
+         "Gana el más largo."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Verlo en barras",
+      "ejemplo": {
+       "motor": "organizacion_produccion",
+       "p": {
+        "modo": "tiempo",
+        "fijo": true
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "En un proyecto de 2, 4, 2 y 1 días, ¿la tarea está en la ruta crítica o tiene tiempo libre?",
+        "cajas": [
+         "Ruta crítica",
+         "Con tiempo libre"
+        ],
+        "items": [
+         [
+          "Los títeres, que tardan cuatro días",
+          0
+         ],
+         [
+          "El guion, del que dependen todos",
+          0
+         ],
+         [
+          "El ensayo, que cierra el proyecto",
+          0
+         ],
+         [
+          "El telón, que tarda solo un día",
+          1
+         ],
+         [
+          "Los carteles, listos antes de necesitarse",
+          1
+         ],
+         [
+          "Las entradas, hechas con varios días de sobra",
+          1
+         ]
+        ],
+        "cuantos": 5
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Diagrama de Gantt",
+        "texto": "El diagrama de Gantt representa cada tarea con una barra ubicada en los días en que se hace."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La red muestra bien quién depende de quién, pero no deja ver el calendario. Las barras muestran cuándo arranca cada tarea y cuáles se superponen. Los dos dibujos se completan y conviene revisarlos juntos."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Una barra por tarea.",
+         "El largo es la duración.",
+         "Se ve qué va a la vez."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Red de tareas",
+      "definicion": "La red de tareas es un dibujo que muestra cuáles dependen de cuáles usando flechas.",
+      "ejemplo": "A lleva a B."
+     },
+     {
+      "concepto": "Duración mínima",
+      "definicion": "La duración mínima es el menor tiempo en que puede terminarse todo el proyecto.",
+      "ejemplo": "Ocho días."
+     },
+     {
+      "concepto": "Margen",
+      "definicion": "El margen es el tiempo que una tarea puede atrasarse sin mover la fecha final.",
+      "ejemplo": "Dos días de sobra."
+     },
+     {
+      "concepto": "Barra",
+      "definicion": "En un diagrama de tiempo la barra indica cuándo empieza y termina una tarea.",
+      "ejemplo": "Del día 2 al 4."
+     }
+    ]
+   },
+   "carpeta": [
+    "Un camino de tareas suma siete días y otro que termina en la misma tarea suma cuatro. ¿Cuándo puede empezar esa tarea?",
+    "Un equipo quiere entregar antes y acorta una tarea que no está en la ruta crítica. ¿Qué logra?",
+    "Calculá la duración de la mudanza del aula.\n\nA: vaciar estantes, 1 día. B: pintar, 3 días, después de A. C: forrar cajas, 2 días, después de A. D: acomodar todo, 1 día, después de B y C.\n\nSumá cada camino y marcá la ruta crítica.",
+    "Desafío de diseño: la ruta crítica de una preparación de tu casa\n\n1. Elegí algo con varias tareas, como preparar una merienda para visitas.\n2. Listá las tareas y su duración en minutos.\n3. Marcá las dependencias con flechas.\n4. Calculá cada camino y pintá el más largo.\n5. Hacelo de verdad y compará los minutos reales con tu cálculo."
+   ],
+   "soluciones": {
+    "carpeta": [
+     "Cuando termina el más largo, o sea después de siete días, porque necesita los dos.",
+     "No adelanta la entrega, porque la duración la marca el camino crítico.",
+     "A-B-D suma 5 días y A-C-D suma 4; la ruta crítica es A-B-D y el proyecto dura 5 días.",
+     "No hay una única solución. Un diseño posible: lavar frutas, cortar, poner la mesa y servir; la mesa se pone mientras otra persona corta.\nRevisá: ¿Sumaste por caminos y no todo junto? ¿El camino pintado es el más largo? ¿Anotaste los minutos reales?"
+    ]
+   },
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "calcular",
+    "diseno"
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "aplicar"
+   ],
+   "carpeta_dificultad": 10
+  },
+  "3": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "Cuando se atrasa una tarea",
+      "ejemplo": {
+       "motor": "ruta_critica",
+       "p": {
+        "modo": "atraso"
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí qué le pasa a la fecha final en cada atraso.",
+        "items": [
+         {
+          "cons": "En una obra, el techo está en la ruta crítica y se atrasa dos días.",
+          "ops": [
+           "La obra termina dos días después",
+           "No cambia nada",
+           "Termina antes"
+          ],
+          "ayuda": "Las críticas no tienen margen."
+         },
+         {
+          "cons": "Los carteles tienen tres días de margen y se atrasan un solo día.",
+          "ops": [
+           "La fecha final no se mueve",
+           "Todo se atrasa tres días",
+           "Hay que cancelar"
+          ],
+          "ayuda": "El atraso entra en el margen."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Tarea crítica",
+        "texto": "Una tarea crítica es la que no tiene margen, porque su atraso mueve el final del proyecto."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "No todos los atrasos pesan igual. Si la tarea tiene margen, el proyecto puede absorber la demora. Si no lo tiene, cada día perdido corre la entrega. Además, un atraso grande puede cambiar cuál es la ruta crítica."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Sin margen: mueve el final.",
+         "Con margen: se absorbe.",
+         "Si supera el margen, cambia la ruta."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Reaccionar a tiempo",
+      "ejemplo": {
+       "motor": "recorrido",
+       "p": {
+        "items": [
+         {
+          "nombre": "Se atrasó una tarea de la kermés",
+          "ficha": "⏰",
+          "est": [
+           [
+            "Detectar",
+            "👀",
+            "comparar el avance real con el plan",
+            "a tiempo"
+           ],
+           [
+            "Revisar",
+            "🔎",
+            "ver si la tarea tiene margen",
+            "cuánto pesa"
+           ],
+           [
+            "Decidir",
+            "🤝",
+            "sumar ayuda o cambiar el orden posible",
+            "una medida"
+           ],
+           [
+            "Actualizar",
+            "📝",
+            "corregir el plan y avisar a todos",
+            "plan al día"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ruta_critica_x",
+       "p": {}
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Seguimiento",
+        "texto": "El seguimiento es comparar cada cierto tiempo lo que se hizo con lo que estaba planificado."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Un plan no sirve si queda guardado en un cajón. Revisarlo seguido permite descubrir la demora cuando todavía es chica. Ahí se puede reforzar la tarea crítica con más personas o empezar otra mientras tanto."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Mirar el avance seguido.",
+         "Reforzar primero lo crítico.",
+         "Avisar cambios al equipo."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Avisar lo que pasa",
+      "ejemplo": {
+       "motor": "versiones",
+       "p": {
+        "rotulo": "Aviso",
+        "items": [
+         {
+          "nombre": "Atraso en la obra",
+          "texto": "{{Venimos mal.|No dice qué ni cuánto.}} → {{La pintura se atrasó dos días|Qué tarea y cuánto.}} {{y es crítica, así que la entrega se corre.|Qué efecto tiene.}} {{Proponemos pintar entre cuatro.|Qué se puede hacer.}}"
+         },
+         {
+          "nombre": "Atraso sin apuro",
+          "texto": "{{No llegamos con nada.|Exagera y confunde.}} → {{El cartel se demora un día,|El dato concreto.}} {{tiene tres de margen|Por qué no preocupa.}} {{y la fecha se mantiene.|La conclusión.}}"
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "unir_x",
+       "p": {
+        "consigna": "Uní cada problema de un proyecto con una respuesta razonable.",
+        "items": [
+         {
+          "pares": [
+           [
+            "Se atrasa una tarea crítica",
+            "sumar personas a esa tarea"
+           ],
+           [
+            "Se atrasa una con mucho margen",
+            "seguir y controlarla"
+           ],
+           [
+            "Falta un material clave",
+            "adelantar otra que no lo use"
+           ],
+           [
+            "Nadie sabe el estado",
+            "revisar el plan en una reunión"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Plan actualizado",
+        "texto": "Un plan actualizado es el que incorpora los atrasos y cambios que ya ocurrieron en el proyecto."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Cuando una tarea se demora, el resto del equipo necesita saberlo para reorganizarse. Por ejemplo, si quien monta las luces no se entera de que la pintura sigue fresca, va a perder la tarde esperando. Un buen aviso dice qué tarea es, cuántos días se corre, si mueve la fecha final y qué se propone hacer."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Qué se atrasó.",
+         "Cuánto afecta.",
+         "Qué se propone."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Atraso",
+      "definicion": "Un atraso es la diferencia entre el día planificado y el día real en que termina.",
+      "ejemplo": "Terminó dos días tarde."
+     },
+     {
+      "concepto": "Reforzar",
+      "definicion": "Reforzar una tarea es sumarle personas o herramientas para que termine antes.",
+      "ejemplo": "Dos pintores más."
+     },
+     {
+      "concepto": "Holgura",
+      "definicion": "La holgura es otro nombre para el margen de tiempo que tiene una tarea.",
+      "ejemplo": "Tres días libres."
+     },
+     {
+      "concepto": "Entrega",
+      "definicion": "La entrega es el momento en que el resultado del proyecto queda terminado y disponible.",
+      "ejemplo": "El día del acto."
+     }
+    ]
+   },
+   "carpeta": [
+    "En la maqueta, el pegamento tarda en secar y es parte de la ruta crítica. ¿Qué pasa si se atrasa un día?",
+    "Los carteles tienen dos días de margen y ya llevan tres de atraso. ¿Qué cambia ahora?",
+    "Analizá un atraso.\n\nUn grupo debía filmar el lunes y filmó el miércoles. La edición dura dos días y la entrega es el viernes.\n\nExplicá en tu carpeta si llegan, qué tarea revisarías y qué medida tomarías.",
+    "Desafío de diseño: un tablero de seguimiento\n\n1. Elegí un proyecto corto de tu semana.\n2. Dibujá tres columnas: pendiente, en curso y terminado.\n3. Escribí cada tarea en un papelito con su fecha.\n4. Marcá con un color las que no tienen margen.\n5. Movelas durante tres días y anotá qué cambiaste en el plan."
+   ],
+   "soluciones": {
+    "carpeta": [
+     "La entrega se atrasa un día, porque una tarea crítica no tiene margen.",
+     "Superan su margen: la entrega se corre un día y los carteles pasan a ser críticos.",
+     "Filman miércoles y editan jueves y viernes: llegan justo. No queda margen, así que conviene repartir la edición y avisar.",
+     "No hay una única solución. Un diseño posible: tablero en una hoja para preparar una exposición, con los papelitos críticos marcados en rojo.\nRevisá: ¿Cada tarea tiene fecha? ¿Se ve qué es crítico? ¿Actualizaste el plan cuando algo cambió?"
+    ]
+   },
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "analizar",
+    "diseno"
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "aplicar"
+   ],
+   "carpeta_dificultad": 11
+  },
+  "4": {
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "La planilla ordena los datos",
+      "ejemplo": {
+       "motor": "esquema",
+       "p": {
+        "items": [
+         {
+          "nombre": "Planilla del campeonato de vóley",
+          "cols": [
+           "Columna",
+           "Qué guarda"
+          ],
+          "filas": [
+           [
+            "A: Tarea",
+            "qué hay que hacer"
+           ],
+           [
+            "B: Días",
+            "cuánto tarda"
+           ],
+           [
+            "C: Costo",
+            "cuánto se gasta"
+           ],
+           [
+            "Celda B2",
+            "los días de la primera tarea"
+           ]
+          ],
+          "cierre": "Una fila por tarea y una columna por dato."
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "ordenar_x",
+       "p": {
+        "consigna": "Ordená cómo armar una planilla para el campeonato.",
+        "items": [
+         {
+          "lista": [
+           "Escribir los títulos de las columnas",
+           "Cargar una tarea por fila",
+           "Completar días y costos",
+           "Escribir la fórmula del total",
+           "Revisar que los números tengan sentido"
+          ]
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Celda",
+        "texto": "Una celda es el casillero donde se cruzan una columna con letra y una fila con número."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Una planilla de cálculo es una tabla que además sabe hacer cuentas. Cada dato va en su casillero y se lo llama por su dirección. Si los datos están ordenados, después es fácil sumar, comparar y corregir."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Las columnas llevan letras.",
+         "Las filas llevan números.",
+         "Un dato en cada celda."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Las fórmulas calculan solas",
+      "ejemplo": {
+       "motor": "planilla_calculo",
+       "p": {
+        "caso": {
+         "cols": [
+          "Material",
+          "Cantidad",
+          "Precio"
+         ],
+         "filas": [
+          [
+           "pintura",
+           "3",
+           "900"
+          ],
+          [
+           "pinceles",
+           "5",
+           "200"
+          ]
+         ],
+         "formulas": [
+          {
+           "col": "Subtotal",
+           "fila": 0,
+           "f": "=B2*C2",
+           "v": "2700",
+           "txt": "Multiplica cantidad por precio de la pintura."
+          },
+          {
+           "col": "Subtotal",
+           "fila": 1,
+           "f": "=B3*C3",
+           "v": "1000",
+           "txt": "La misma cuenta para los pinceles."
+          },
+          {
+           "col": "Total",
+           "fila": 1,
+           "f": "=D2+D3",
+           "v": "3700",
+           "txt": "Suma los dos subtotales."
+          }
+         ],
+         "cambio": {
+          "fila": 0,
+          "col": 2,
+          "nuevo": "1000",
+          "v": [
+           "3000",
+           "1000",
+           "4000"
+          ],
+          "txt": "Sube la pintura a <b>1000</b>: cambiamos <b>una sola celda</b> y el subtotal y el total se rehacen solos."
+         }
+        }
+       }
+      },
+      "ejercicio": {
+       "motor": "clasificar_x",
+       "p": {
+        "consigna": "¿Es un dato que se carga a mano o una fórmula que calcula?",
+        "cajas": [
+         "Dato",
+         "Fórmula"
+        ],
+        "items": [
+         [
+          "El precio de un tarro de pintura",
+          0
+         ],
+         [
+          "La cantidad de rollos comprados",
+          0
+         ],
+         [
+          "El nombre de la persona responsable",
+          0
+         ],
+         [
+          "=B2*C2",
+          1
+         ],
+         [
+          "=SUMA(C2:C9)",
+          1
+         ],
+         [
+          "=B7-B3",
+          1
+         ]
+        ],
+        "cuantos": 5
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Fórmula",
+        "texto": "Una fórmula es una instrucción que empieza con igual y calcula a partir de otras celdas."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "La gran ventaja de la planilla es que rehace las cuentas cuando cambia un dato. Por eso no conviene escribir a mano un total. La fórmula usa las direcciones de las celdas y siempre toma el valor nuevo."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Empieza con igual.",
+         "Usa direcciones de celdas.",
+         "Se recalcula sola."
+        ]
+       }
+      ]
+     },
+     {
+      "titulo": "Tiempos y costos juntos",
+      "ejemplo": {
+       "motor": "recorrido",
+       "p": {
+        "items": [
+         {
+          "nombre": "Revisar el presupuesto de la peña",
+          "ficha": "💰",
+          "est": [
+           [
+            "Cargar",
+            "⌨️",
+            "cada gasto en una fila",
+            "datos"
+           ],
+           [
+            "Multiplicar",
+            "✖️",
+            "cantidad por precio de cada cosa",
+            "subtotales"
+           ],
+           [
+            "Sumar",
+            "➕",
+            "todos los subtotales con una fórmula",
+            "total"
+           ],
+           [
+            "Comparar",
+            "⚖️",
+            "el total con el dinero disponible",
+            "decidir"
+           ]
+          ]
+         }
+        ]
+       }
+      },
+      "ejercicio": {
+       "motor": "elegir_x",
+       "p": {
+        "consigna": "Elegí la mejor forma de resolverlo con una planilla.",
+        "items": [
+         {
+          "cons": "El precio de las empanadas cambió y hay veinte gastos cargados.",
+          "ops": [
+           "Cambiar esa celda y dejar que recalcule",
+           "Sumar todo otra vez a mano",
+           "Borrar la planilla"
+          ],
+          "ayuda": "Las fórmulas se actualizan."
+         },
+         {
+          "cons": "Hay que saber cuánto cuesta en total lo anotado de C2 a C9.",
+          "ops": [
+           "=SUMA(C2:C9)",
+           "=C2*C9",
+           "Escribir un número estimado"
+          ],
+          "ayuda": "Se suma el rango completo."
+         }
+        ]
+       }
+      },
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "titulo": "Presupuesto",
+        "texto": "Un presupuesto es el cálculo anticipado de lo que va a costar hacer todo un proyecto."
+       },
+       {
+        "tipo": "parrafo",
+        "texto": "Planificar también es saber si el dinero alcanza antes de empezar. Con la planilla se prueba qué pasa si un material sube o si se compra menos. Esas pruebas evitan sorpresas a mitad del trabajo."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "Cantidad por precio.",
+         "Total con una fórmula.",
+         "Comparar con lo disponible."
+        ]
+       }
+      ]
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "Columna",
+      "definicion": "Una columna es una tira vertical de celdas que se identifica con una letra.",
+      "ejemplo": "La columna B."
+     },
+     {
+      "concepto": "Fila",
+      "definicion": "Una fila es una tira horizontal de celdas que se identifica con un número.",
+      "ejemplo": "La fila 2."
+     },
+     {
+      "concepto": "Rango",
+      "definicion": "Un rango es un grupo de celdas seguidas que se nombra con la primera y la última.",
+      "ejemplo": "Las celdas B2 a B5."
+     },
+     {
+      "concepto": "Total",
+      "definicion": "El total es el resultado de sumar todos los valores parciales de una lista.",
+      "ejemplo": "El gasto completo."
+     }
+    ]
+   },
+   "carpeta": [
+    "En una planilla, B2 es la cantidad de panes y C2 el precio de cada uno. ¿Qué fórmula da el gasto?",
+    "¿Por qué conviene que el total de la feria salga de una fórmula y no de un número escrito a mano?",
+    "Representá una planilla en tu carpeta.\n\nDibujá columnas A (material), B (cantidad), C (precio) y D (subtotal) con tres materiales. Escribí la fórmula de cada subtotal y la del total.",
+    "Desafío de diseño: el presupuesto de un juego de mesa casero\n\n1. Elegí el juego que vas a fabricar y listá sus materiales.\n2. Armá la tabla con cantidad y precio estimado de cada uno.\n3. Calculá subtotales y total escribiendo al lado la fórmula.\n4. Sumá una columna con los minutos de cada tarea.\n5. Fabricá una pieza de muestra y corregí los datos que hayan fallado."
+   ],
+   "soluciones": {
+    "carpeta": [
+     "La fórmula =B2*C2, que multiplica la cantidad por el precio de cada pan.",
+     "Porque si cambia un dato, la fórmula lo recalcula sola y se evitan errores.",
+     "D2 es =B2*C2, D3 es =B3*C3, D4 es =B4*C4 y el total es =SUMA(D2:D4).",
+     "No hay una única solución. Un diseño posible: un memotest de cartón: cartulina, marcadores y pegamento reutilizado, con una ficha de muestra.\nRevisá: ¿Las fórmulas usan celdas? ¿El total coincide? ¿Corregiste los minutos después de probar?"
+    ]
+   },
+   "carpeta_tipo": [
+    "pregunta",
+    "pregunta",
+    "representar",
+    "diseno"
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "aplicar"
+   ],
+   "carpeta_dificultad": 12
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "matching",
+    "p": "[[memorama]] Uní cada tarea del acampe con lo que necesita tener terminado antes.",
+    "o": {
+     "izquierda": [
+      "Armar la carpa",
+      "Encender la cocina",
+      "Repartir las viandas",
+      "Volver a casa"
+     ],
+     "derecha": [
+      "haber desarmado todo",
+      "haber cocinado la comida",
+      "haber elegido el lugar",
+      "haber comprado el gas"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Armar la carpa": "haber elegido el lugar",
+      "Encender la cocina": "haber comprado el gas",
+      "Repartir las viandas": "haber cocinado la comida",
+      "Volver a casa": "haber desarmado todo"
+     }
+    },
+    "e": "Cada una espera a una predecesora.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] Para la revista digital del curso, ¿qué tareas pueden empezar ya y cuáles tienen que esperar?",
+    "o": {
+     "elementos": [
+      "Elegir los temas",
+      "Publicar el número terminado",
+      "Corregir las notas escritas",
+      "Formar los equipos"
+     ],
+     "categorias": [
+      "Pueden empezar ya",
+      "Tienen que esperar"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Elegir los temas": "Pueden empezar ya",
+      "Formar los equipos": "Pueden empezar ya",
+      "Corregir las notas escritas": "Tienen que esperar",
+      "Publicar el número terminado": "Tienen que esperar"
+     }
+    },
+    "e": "Sin texto no hay nada que corregir.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] Tocá la frase mal hecha de la lista de tareas para organizar un bingo.",
+    "o": {
+     "segmentos": [
+      "Conseguir los cartones antes del viernes, a cargo de Juli.",
+      "Premios y esas cosas.",
+      "Invitar a las familias con un mensaje el lunes.",
+      "Probar el micrófono una hora antes del comienzo."
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      2
+     ]
+    },
+    "e": "No dice qué hacer ni quién.",
+    "n": "error"
+   },
+   {
+    "t": "multi_select",
+    "p": "[[chequeo]] Antes de repartir las tareas de una maqueta grupal, ¿qué conviene anotar de cada una?",
+    "o": [
+     "Qué tarea tiene que terminar antes",
+     "El color favorito de quien la hace",
+     "Quién la hace",
+     "Cuánto tarda"
+    ],
+    "r": {
+     "correctas": [
+      "Quién la hace",
+      "Cuánto tarda",
+      "Qué tarea tiene que terminar antes"
+     ]
+    },
+    "e": "Responsable, duración y dependencia.",
+    "n": "analizar"
+   }
+  ],
+  "2": [
+   {
+    "t": "numeric",
+    "p": "[[red_tareas:3,2,6,1]] Mirá la red de un proyecto de huerta. ¿Cuántos días dura como mínimo?",
+    "o": {},
+    "r": {
+     "acepta": [
+      "10"
+     ]
+    },
+    "e": "El camino más largo es 3 + 6 + 1.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[red_tareas:4,5,2,3]] En la red de un taller de radio, ¿cuál es la ruta crítica del proyecto?",
+    "o": [
+     "Solo A → D",
+     "A → B → D",
+     "A → C → D"
+    ],
+    "r": {
+     "correcta": "A → B → D"
+    },
+    "e": "B dura más que C.",
+    "n": "analizar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Ordená las tareas de un desayuno solidario según sus dependencias.",
+    "o": [
+     "Entregar a las familias",
+     "Preparar las bolsas",
+     "Juntar las donaciones",
+     "Contar lo que llegó"
+    ],
+    "r": {
+     "orden": [
+      "Juntar las donaciones",
+      "Contar lo que llegó",
+      "Preparar las bolsas",
+      "Entregar a las familias"
+     ]
+    },
+    "e": "Cada tarea necesita la anterior.",
+    "n": "aplicar"
+   },
+   {
+    "t": "keywords",
+    "p": "Un compañero suma las cuatro tareas de un proyecto y dice que dura quince días, aunque dos se hacen a la vez. Explicá su error.",
+    "o": {
+     "ayuda": "Escribí dos o tres oraciones."
+    },
+    "r": "Debe explicar que las tareas simultáneas no se suman entre sí: se calcula cada camino y la duración es la del camino más largo.",
+    "e": "Se suma camino por camino y gana el más largo.",
+    "n": "analizar"
+   }
+  ],
+  "3": [
+   {
+    "t": "multiple_choice",
+    "p": "[[gantt:cortar,0,2|pintar,2,3|etiquetar,2,1|armar,5,1]] Mirá el diagrama. Etiquetar se atrasa un día, ¿qué pasa?",
+    "o": [
+     "Todo termina un día después",
+     "El final no se mueve",
+     "El proyecto termina antes"
+    ],
+    "r": {
+     "correcta": "El final no se mueve"
+    },
+    "e": "Etiquetar tiene margen.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[gantt:excavar,0,4|comprar caños,0,2|colocarlos,4,2|tapar,6,1]] En esta obra, ¿qué tarea moviliza la fecha final si se atrasa?",
+    "o": [
+     "comprar caños",
+     "ninguna de las dos",
+     "excavar"
+    ],
+    "r": {
+     "correcta": "excavar"
+    },
+    "e": "Excavar no tiene margen.",
+    "n": "analizar"
+   },
+   {
+    "t": "classify",
+    "p": "[[balanza]] La fiesta se atrasa y proponen que todo el equipo trabaje en la tarea crítica. Pesá cada argumento.",
+    "o": {
+     "elementos": [
+      "Las otras tareas quedan sin nadie",
+      "Muchas personas pueden estorbarse entre sí",
+      "Se protege la fecha de la fiesta",
+      "Esa tarea terminaría antes"
+     ],
+     "categorias": [
+      "A favor",
+      "En contra"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Esa tarea terminaría antes": "A favor",
+      "Se protege la fecha de la fiesta": "A favor",
+      "Las otras tareas quedan sin nadie": "En contra",
+      "Muchas personas pueden estorbarse entre sí": "En contra"
+     }
+    },
+    "e": "Reforzar ayuda, pero tiene costos.",
+    "n": "analizar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] Uní cada descuido del seguimiento con lo que termina pasando.",
+    "o": {
+     "izquierda": [
+      "No revisar el avance",
+      "No avisar el cambio",
+      "No actualizar el plan",
+      "Ignorar la tarea crítica"
+     ],
+     "derecha": [
+      "se decide con datos viejos",
+      "la demora se nota tarde",
+      "se corre la entrega",
+      "otro equipo espera en vano"
+     ]
+    },
+    "r": {
+     "pares": {
+      "No revisar el avance": "la demora se nota tarde",
+      "No avisar el cambio": "otro equipo espera en vano",
+      "No actualizar el plan": "se decide con datos viejos",
+      "Ignorar la tarea crítica": "se corre la entrega"
+     }
+    },
+    "e": "El seguimiento evita sorpresas.",
+    "n": "analizar"
+   }
+  ],
+  "4": [
+   {
+    "t": "numeric",
+    "p": "[[esquema]] En una planilla, B2 vale 12 rollos y C2 vale 50 pesos. ¿Qué número muestra la fórmula =B2*C2?",
+    "o": {},
+    "r": {
+     "acepta": [
+      "600"
+     ]
+    },
+    "e": "12 por 50 es 600.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[grafico_barras:diseño=2,compra=1,armado=5,pruebas=3,valores]] El gráfico muestra días por tarea. ¿Cuál conviene revisar primero para ahorrar tiempo?",
+    "o": [
+     "armado",
+     "diseño",
+     "compra"
+    ],
+    "r": {
+     "correcta": "armado"
+    },
+    "e": "Es la tarea más larga del gráfico.",
+    "n": "analizar"
+   },
+   {
+    "t": "table_fill",
+    "p": "[[comparativa]] Escribí DATO o FÓRMULA para cada celda de la planilla de la rifa.",
+    "o": {
+     "columnas": [
+      "Contenido",
+      "Tipo"
+     ],
+     "filas": [
+      [
+       "El precio de cada número",
+       ""
+      ],
+      [
+       "=SUMA(D2:D30)",
+       ""
+      ]
+     ]
+    },
+    "r": {
+     "celdas": {
+      "1|Tipo": [
+       "dato"
+      ],
+      "2|Tipo": [
+       "fórmula",
+       "formula"
+      ]
+     }
+    },
+    "e": "La fórmula empieza con igual.",
+    "n": "aplicar"
+   },
+   {
+    "t": "keywords",
+    "p": "En la planilla de la peña escribieron el total a mano y después subió el precio del pan. Explicá qué pasa y cómo arreglarlo.",
+    "o": {
+     "ayuda": "Escribí dos o tres oraciones."
+    },
+    "r": "Debe explicar que el total escrito a mano no se actualiza y queda mal, y que hay que usar una fórmula de suma sobre las celdas.",
+    "e": "Con una fórmula el total se recalcula solo.",
+    "n": "analizar"
+   }
+  ],
+  "5": [
+   {
+    "t": "classify",
+    "p": "Para la feria de ciencias, clasificá cada anotación según lo que informa del proyecto.",
+    "o": {
+     "elementos": [
+      "Pegar el afiche espera a imprimirlo",
+      "Imprimir el afiche tarda un día",
+      "Armar el stand lleva dos horas",
+      "Exponer espera a armar el stand"
+     ],
+     "categorias": [
+      "Duración",
+      "Dependencia"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Armar el stand lleva dos horas": "Duración",
+      "Imprimir el afiche tarda un día": "Duración",
+      "Pegar el afiche espera a imprimirlo": "Dependencia",
+      "Exponer espera a armar el stand": "Dependencia"
+     }
+    },
+    "e": "Una cosa es cuánto tarda y otra a quién espera.",
+    "n": "aplicar"
+   },
+   {
+    "t": "short_answer",
+    "p": "El tiempo que una tarea puede demorarse sin correr la entrega del proyecto se llama ___.",
+    "r": {
+     "acepta": [
+      "margen",
+      "el margen",
+      "holgura",
+      "la holgura"
+     ]
+    },
+    "e": "Es el margen u holgura.",
+    "n": "recordar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] Ordená qué hacer cuando se detecta que una tarea del festival viene atrasada.",
+    "o": [
+     "Decidir una medida",
+     "Avisar y actualizar el plan",
+     "Ver si la tarea tiene margen",
+     "Comparar el avance con el plan"
+    ],
+    "r": {
+     "orden": [
+      "Comparar el avance con el plan",
+      "Ver si la tarea tiene margen",
+      "Decidir una medida",
+      "Avisar y actualizar el plan"
+     ]
+    },
+    "e": "Primero se mide y después se actúa.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] Uní cada herramienta de planificación con lo que mejor permite ver.",
+    "o": {
+     "izquierda": [
+      "Lista de tareas",
+      "Red de tareas",
+      "Diagrama de Gantt",
+      "Planilla de cálculo"
+     ],
+     "derecha": [
+      "totales de tiempo y costo",
+      "cuándo va cada tarea",
+      "quién depende de quién",
+      "todo lo que hay que hacer"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Lista de tareas": "todo lo que hay que hacer",
+      "Red de tareas": "quién depende de quién",
+      "Diagrama de Gantt": "cuándo va cada tarea",
+      "Planilla de cálculo": "totales de tiempo y costo"
+     }
+    },
+    "e": "Cada una muestra algo distinto.",
+    "n": "aplicar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "Un curso quiere armar un cine al aire libre. ¿Cuál de estas anotaciones es una tarea bien escrita?",
+    "o": [
+     "Un cine que quede lindo",
+     "Pedir el proyector el lunes",
+     "El proyector de la escuela"
+    ],
+    "r": {
+     "correcta": "Pedir el proyector el lunes"
+    },
+    "e": "Tiene acción y plazo.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "true_false",
+    "p": "Dos tareas que no se necesitan entre sí pueden repartirse y hacerse al mismo tiempo.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Verdadero"
+    },
+    "e": "Son simultáneas.",
+    "n": "analizar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "ordering",
+    "p": "Ordená la preparación de una venta de plantines según lo que necesita cada paso.",
+    "o": [
+     "Sembrar en macetas",
+     "Conseguir semillas",
+     "Vender los plantines",
+     "Regar hasta que broten"
+    ],
+    "r": {
+     "orden": [
+      "Conseguir semillas",
+      "Sembrar en macetas",
+      "Regar hasta que broten",
+      "Vender los plantines"
+     ]
+    },
+    "e": "Cada paso depende del anterior.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "numeric",
+    "p": "Un proyecto tiene A de 1 día, luego B de 4 y C de 2 a la vez, y al final D de 2. ¿Cuántos días dura?",
+    "o": {},
+    "r": {
+     "acepta": [
+      "7"
+     ]
+    },
+    "e": "1 + 4 + 2 es el camino más largo.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "En una red hay un camino de nueve días y otro de seis. ¿Cuál marca la duración del proyecto?",
+    "o": [
+     "El de seis días",
+     "El de nueve días",
+     "La suma de quince"
+    ],
+    "r": {
+     "correcta": "El de nueve días"
+    },
+    "e": "Manda el más largo.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "matching",
+    "p": "Uní cada representación de un proyecto con su dibujo característico.",
+    "o": {
+     "izquierda": [
+      "Red de tareas",
+      "Diagrama de Gantt",
+      "Planilla"
+     ],
+     "derecha": [
+      "barras sobre los días",
+      "filas y columnas",
+      "cuadros unidos con flechas"
+     ]
+    },
+    "r": {
+     "pares": {
+      "Red de tareas": "cuadros unidos con flechas",
+      "Diagrama de Gantt": "barras sobre los días",
+      "Planilla": "filas y columnas"
+     }
+    },
+    "e": "Cada una organiza distinto.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "Una tarea con cuatro días de margen se atrasa dos. ¿Qué le pasa a la entrega final?",
+    "o": [
+     "Se atrasa cuatro días",
+     "No cambia",
+     "Se atrasa dos días"
+    ],
+    "r": {
+     "correcta": "No cambia"
+    },
+    "e": "El margen absorbe la demora.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "keywords",
+    "p": "Se atrasó la única tarea crítica de la muestra escolar. Proponé qué harías para no correr la fecha.",
+    "o": {
+     "ayuda": "Pensá en personas y orden."
+    },
+    "r": {
+     "grupos": [
+      [
+       "ayud*",
+       "persona*",
+       "refor*",
+       "sum*",
+       "equipo",
+       "herramient*"
+      ],
+      [
+       "plan",
+       "avis*",
+       "orden",
+       "tarea*",
+       "adelant*",
+       "horas",
+       "tiempo"
+      ]
+     ],
+     "minimo": 2
+    },
+    "e": "Reforzar la tarea y avisar el cambio.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "fill_blank",
+    "p": "Comparar lo hecho con lo planificado cada cierto tiempo se llama hacer un ___.",
+    "r": {
+     "huecos": [
+      [
+       "seguimiento"
+      ]
+     ]
+    },
+    "e": "Permite reaccionar a tiempo.",
+    "n": "recordar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "En la planilla del torneo hay que sumar los costos de las celdas C2 a C6. ¿Qué escribís?",
+    "o": [
+     "SUMAR TODO",
+     "=SUMA(C2:C6)",
+     "=C2*C6"
+    ],
+    "r": {
+     "correcta": "=SUMA(C2:C6)"
+    },
+    "e": "Se usa el rango.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "numeric",
+    "p": "En la planilla, B3 vale 8 cajas y C3 vale 250 pesos. ¿Qué muestra =B3*C3?",
+    "o": {},
+    "r": {
+     "acepta": [
+      "2000"
+     ]
+    },
+    "e": "8 por 250 es 2000.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "classify",
+    "p": "En la planilla del viaje, clasificá cada contenido según sea dato o fórmula.",
+    "o": {
+     "elementos": [
+      "=B2*C2",
+      "=SUMA(D2:D5)",
+      "Cantidad de pasajeros",
+      "Precio del pasaje"
+     ],
+     "categorias": [
+      "Dato",
+      "Fórmula"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "Cantidad de pasajeros": "Dato",
+      "Precio del pasaje": "Dato",
+      "=B2*C2": "Fórmula",
+      "=SUMA(D2:D5)": "Fórmula"
+     }
+    },
+    "e": "La fórmula empieza con igual.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "true_false",
+    "p": "Si cambia un dato usado por una fórmula, la planilla vuelve a calcular el resultado.",
+    "o": [
+     "Verdadero",
+     "Falso"
+    ],
+    "r": {
+     "correcta": "Verdadero"
+    },
+    "e": "Esa es su ventaja.",
+    "n": "analizar"
+   }
+  ]
+ ],
+ "actualizar_preguntas": true
+}

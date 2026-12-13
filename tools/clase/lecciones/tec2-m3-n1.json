@@ -1,0 +1,270 @@
+{
+ "slug": "tec2-m3-n1",
+ "step_id": "97bcdf25-b699-456d-acd4-02792e9451cc",
+ "materia": "Tecnología II",
+ "titulo": "Tareas y dependencias de un proyecto",
+ "sub": "Tecnología II · Misión 3 · Nivel 1",
+ "escenas": [
+  {
+   "t": "historia",
+   "voz": [
+    "Ailén quiere sacar al aire un programa de radio en la escuela.",
+    "En su cuaderno anotó solamente «hacer la radio».",
+    "Pasan los días y nadie arranca, porque nadie sabe qué le toca.",
+    "Vamos a convertir esa idea en tareas."
+   ],
+   "personaje": {
+    "nombre": "Ailén",
+    "emoji": "👩"
+   },
+   "lugar": "la radio de la escuela",
+   "lineas": [
+    "Quiero un programa de radio",
+    "Anoté «hacer la radio»",
+    "¿Y por dónde empiezo?"
+   ],
+   "titulo": "PROYECTOS",
+   "sub": "partir algo grande en partes"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Un proyecto tiene un principio, un final y un resultado que se quiere lograr.",
+    "El de Ailén es emitir un programa de quince minutos el último viernes del mes."
+   ],
+   "palabra": "Proyecto",
+   "texto": "Trabajo con comienzo y final que se organiza para lograr un resultado concreto",
+   "emoji": "📌"
+  },
+  {
+   "t": "corrige",
+   "voz": [
+    "Cada anotación vaga se vuelve una tarea.",
+    "El guion pasa a ser escribirlo antes del lunes.",
+    "La música es elegir tres canciones.",
+    "Y lo técnico es probar el micrófono en el aula donde se graba."
+   ],
+   "titulo": "DE IDEA A TAREA",
+   "cambios": [
+    {
+     "antes": "El guion",
+     "despues": "Escribir el guion antes del lunes",
+     "motivo": ""
+    },
+    {
+     "antes": "Música",
+     "despues": "Elegir tres canciones de fondo",
+     "motivo": ""
+    },
+    {
+     "antes": "Lo técnico",
+     "despues": "Probar el micrófono en el aula",
+     "motivo": ""
+    }
+   ]
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "De cada tarea conviene anotar cuatro cosas.",
+    "Qué se hace: grabar la entrevista.",
+    "Quién se encarga.",
+    "Cuánto tarda.",
+    "Y qué tiene que estar terminado antes, que son las preguntas."
+   ],
+   "titulo": "CUATRO DATOS POR TAREA",
+   "celdas": [
+    {
+     "cab": "QUÉ",
+     "txt": "grabar la entrevista"
+    },
+    {
+     "cab": "QUIÉN",
+     "txt": "Ailén y Bruno"
+    },
+    {
+     "cab": "CUÁNTO",
+     "txt": "dos días"
+    },
+    {
+     "cab": "DESPUÉS DE",
+     "txt": "escribir las preguntas"
+    }
+   ]
+  },
+  {
+   "t": "flujo",
+   "voz": [
+    "Algunas tareas forman una cadena. Primero se escriben las preguntas.",
+    "Con ellas se graba la entrevista.",
+    "Lo grabado se edita.",
+    "Y recién el audio editado puede salir al aire. No se puede invertir."
+   ],
+   "titulo": "UNA CADENA NECESARIA",
+   "items": [
+    {
+     "txt": "Escribir preguntas",
+     "emoji": "✍️"
+    },
+    {
+     "txt": "Grabar entrevista",
+     "emoji": "🎙️"
+    },
+    {
+     "txt": "Editar el audio",
+     "emoji": "🎧"
+    },
+    {
+     "txt": "Emitir",
+     "emoji": "📻"
+    }
+   ]
+  },
+  {
+   "t": "versus",
+   "voz": [
+    "No todo va en fila. Grabar y editar son sucesivas,",
+    "porque editar necesita el audio.",
+    "Elegir la música y dibujar el afiche no se necesitan entre sí.",
+    "Pueden hacerse al mismo tiempo y así se gana tiempo."
+   ],
+   "a": {
+    "txt": "Sucesivas",
+    "emoji": "➡️",
+    "datos": [
+     "una espera a la otra",
+     "grabar y después editar",
+     "el tiempo se suma"
+    ]
+   },
+   "b": {
+    "txt": "Simultáneas",
+    "emoji": "↔️",
+    "datos": [
+     "no se necesitan",
+     "música y afiche",
+     "van a la vez"
+    ]
+   },
+   "gana": "empate",
+   "veredicto": "Lo que va a la vez acorta el proyecto"
+  },
+  {
+   "t": "clasificar",
+   "voz": [
+    "Mirá el primer día del proyecto.",
+    "Pensar el nombre e invitar al director no dependen de nada.",
+    "Editar la nota y subir el programa todavía no se pueden, porque falta lo anterior."
+   ],
+   "cajas": [
+    {
+     "cab": "PUEDE EMPEZAR YA",
+     "emoji": "🟢"
+    },
+    {
+     "cab": "TIENE QUE ESPERAR",
+     "emoji": "⏳"
+    }
+   ],
+   "fichas": [
+    {
+     "txt": "Pensar el nombre",
+     "caja": 0
+    },
+    {
+     "txt": "Invitar al director",
+     "caja": 0
+    },
+    {
+     "txt": "Editar la nota",
+     "caja": 1
+    },
+    {
+     "txt": "Subir el programa",
+     "caja": 1
+    }
+   ]
+  },
+  {
+   "t": "quiz4",
+   "voz": [
+    "Ailén quiere imprimir el afiche ya mismo.",
+    "Pero el afiche dice a qué hora sale el programa.",
+    "Si la hora cambia habrá que imprimir de nuevo, así que imprimir depende de confirmarla."
+   ],
+   "pregunta": "El afiche anuncia la hora del programa, que todavía no está confirmada. ¿Qué pasa con la tarea de imprimirlo?",
+   "opciones": [
+    "Depende de confirmar la hora",
+    "Puede hacerse primero",
+    "No tiene relación",
+    "Es la primera tarea"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Dos errores del primer plan.",
+    "Una palabra suelta no le dice a nadie qué hacer.",
+    "Y esperar para todo alarga el proyecto sin necesidad."
+   ],
+   "items": [
+    {
+     "mal": "Una palabra alcanza como tarea",
+     "bien": "Hace falta acción, responsable y plazo"
+    },
+    {
+     "mal": "Todo se hace en fila",
+     "bien": "Lo que no depende va en paralelo"
+    }
+   ]
+  },
+  {
+   "t": "reto",
+   "voz": [
+    "Probalo con una cena de fideos. Buscá dos pasos que tengan un orden obligado.",
+    "Después buscá dos que puedan hacerse al mismo tiempo.",
+    "Por ejemplo, el agua hierve antes de los fideos, y mientras tanto se pone la mesa."
+   ],
+   "texto": "Para cocinar fideos para tu familia, decí dos tareas que dependan entre sí y dos que puedan ir a la vez.",
+   "segundos": 30,
+   "respuesta": "Hervir el agua antes de poner los fideos. A la vez: preparar la salsa y poner la mesa",
+   "emoji": "🍝",
+   "titulo": "TU TURNO",
+   "sub": "mirar una cena como proyecto"
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Ailén ya tiene su lista.",
+    "Cada tarea empieza con un verbo.",
+    "Tiene responsable y duración.",
+    "Sabe qué espera a qué.",
+    "Y reparte en paralelo todo lo que puede.",
+    "El primer programa salió al aire el viernes previsto."
+   ],
+   "items": [
+    [
+     "TAREA",
+     "verbo claro"
+    ],
+    [
+     "DATOS",
+     "quién y cuánto"
+    ],
+    [
+     "DEPENDENCIA",
+     "qué va antes"
+    ],
+    [
+     "PARALELO",
+     "lo que va a la vez"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}
