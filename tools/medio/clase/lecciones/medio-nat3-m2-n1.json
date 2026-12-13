@@ -1,0 +1,166 @@
+{
+ "slug": "medio-nat3-m2-n1",
+ "step_id": "5922f939-dce6-4222-a173-fa5fa6efe116",
+ "materia": "Ciencias Naturales 3",
+ "titulo": "Elegir un criterio",
+ "sub": "Ciencias Naturales 3 · Misión 2 · Nivel 1",
+ "estilo": "primeros",
+ "escenas": [
+  {
+   "t": "gancho",
+   "grande": "🐕🕊️🐟🦋",
+   "final": "¿Cómo los ordenamos?",
+   "titulo": "CLASIFICAR",
+   "sub": "seres vivos",
+   "voz": [
+    "Nina tiene fotos de muchos animales.",
+    "¡Están todas mezcladas! ¿Cómo las ordena?",
+    "Hoy aprendemos a *clasificar* seres vivos."
+   ]
+  },
+  {
+   "t": "definicion",
+   "palabra": "CLASIFICAR",
+   "texto": "Armar grupos con lo que se parece",
+   "emoji": "🗂️",
+   "voz": [
+    "*Clasificar* es armar grupos.",
+    "En cada grupo va lo que se *parece*."
+   ]
+  },
+  {
+   "t": "definicion",
+   "palabra": "CRITERIO",
+   "texto": "Lo que elegimos mirar para agrupar",
+   "emoji": "🔎",
+   "voz": [
+    "Primero elegimos un *criterio*.",
+    "Es la característica que vamos a mirar."
+   ]
+  },
+  {
+   "t": "clasificar",
+   "cajas": [
+    {
+     "cab": "VUELAN",
+     "emoji": "🪽"
+    },
+    {
+     "cab": "CAMINAN",
+     "emoji": "🦶"
+    },
+    {
+     "cab": "NADAN",
+     "emoji": "🌊"
+    }
+   ],
+   "fichas": [
+    {
+     "txt": "🕊️ Paloma",
+     "caja": 0
+    },
+    {
+     "txt": "🐕 Perro",
+     "caja": 1
+    },
+    {
+     "txt": "🐟 Pez",
+     "caja": 2
+    }
+   ],
+   "voz": [
+    "Criterio: *cómo se mueven*.",
+    "La *paloma* vuela.",
+    "El *perro* camina.",
+    "Y el *pez* nada."
+   ]
+  },
+  {
+   "t": "prediccion",
+   "pregunta": "Si cambio el criterio, ¿los grupos cambian?",
+   "a": {
+    "txt": "Sí, cambian",
+    "emoji": "🔄"
+   },
+   "b": {
+    "txt": "No, quedan iguales",
+    "emoji": "🟰"
+   },
+   "correcta": "a",
+   "resultado": "¡Cambian! Otro criterio, otros grupos",
+   "voz": [
+    "¿Qué pasa si cambiamos el criterio?",
+    "¿Los grupos cambian o quedan iguales?",
+    "¡*Cambian*! Con otro criterio, salen otros grupos."
+   ]
+  },
+  {
+   "t": "venn",
+   "a": "VUELAN",
+   "b": "VIVEN EN EL AGUA",
+   "itemsA": [
+    "🕊️ Paloma",
+    "🦋 Mariposa"
+   ],
+   "itemsB": [
+    "🐟 Pez",
+    "🐙 Pulpo"
+   ],
+   "ambos": [
+    "🦆 Pato"
+   ],
+   "voz": [
+    "Ahora miramos *dos* criterios juntos.",
+    "La paloma y la mariposa *vuelan*.",
+    "El pez y el pulpo viven en el *agua*.",
+    "¡El *pato* vuela y también nada!"
+   ],
+   "sticker": {
+    "txt": "🦆✨",
+    "paso": 3
+   }
+  },
+  {
+   "t": "pregunta",
+   "pregunta": "Con el criterio «dónde vive», ¿dónde va la ballena?",
+   "opciones": [
+    "EN EL AGUA",
+    "EN LA TIERRA"
+   ],
+   "correcta": 0,
+   "voz": [
+    "Ahora vos: ¿dónde va la *ballena*?",
+    "Pensá dónde vive.",
+    "¡En el *agua*!"
+   ]
+  },
+  {
+   "t": "resumen",
+   "items": [
+    [
+     "CLASIFICAR",
+     "armar grupos"
+    ],
+    [
+     "CRITERIO",
+     "lo que miramos"
+    ],
+    [
+     "GRUPOS",
+     "cambian con el criterio"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   },
+   "voz": [
+    "Repasemos lo que aprendimos.",
+    "*Clasificar* es armar grupos.",
+    "El *criterio* es lo que miramos.",
+    "Con otro criterio, los *grupos* cambian.",
+    "¡Muy bien! Ahora, *a practicar*."
+   ]
+  }
+ ]
+}

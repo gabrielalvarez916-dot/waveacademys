@@ -3598,6 +3598,106 @@
     elegir(el, api, function () { var q = AFX[N.rot(AFX.length, u)]; return { cons: 'ESTO ESTÁ EN UN AFICHE: ' + q[0] + '. ¿QUÉ PARTE ES?', html: '<div class="md-emo">📋</div>', ops: ['❓ PREGUNTA', '💭 LO QUE CREÍA', '📊 DATOS', '💡 CONCLUSIÓN'], ok: q[1], ayuda: 'LA PREGUNTA LLEVA ¿?; LO QUE CREÍA DICE «CREO QUE»; LOS DATOS TIENEN NÚMEROS; LA CONCLUSIÓN ES LO QUE APRENDIMOS.', bien: '¡SÍ! ES ' + q[1].slice(q[1].indexOf(' ') + 1) + '.' }; });
   } };
 
+  // ================= NATURALES 3.º · misión 2: clasificar seres vivos =================
+  var ANI3 = { PALOMA: ['🕊️', 'VUELA', 'TIERRA', 1, 'SÍ'], MARIPOSA: ['🦋', 'VUELA', 'TIERRA', 0, 'SÍ'], PERRO: ['🐕', 'CAMINA', 'TIERRA', 1, 'NO'], HORMIGA: ['🐜', 'CAMINA', 'TIERRA', 0, 'NO'], PEZ: ['🐟', 'NADA', 'AGUA', 1, 'NO'], PULPO: ['🐙', 'NADA', 'AGUA', 0, 'NO'], VACA: ['🐄', 'CAMINA', 'TIERRA', 1, 'NO'], ARAÑA: ['🕷️', 'CAMINA', 'TIERRA', 0, 'NO'], BALLENA: ['🐋', 'NADA', 'AGUA', 1, 'NO'], CARACOL: ['🐌', 'SE ARRASTRA', 'TIERRA', 0, 'NO'], GALLINA: ['🐔', 'CAMINA', 'TIERRA', 1, 'SÍ'], ABEJA: ['🐝', 'VUELA', 'TIERRA', 0, 'SÍ'], LOMBRIZ: ['🪱', 'SE ARRASTRA', 'TIERRA', 0, 'NO'], CANGREJO: ['🦀', 'CAMINA', 'AGUA', 0, 'NO'], SERPIENTE: ['🐍', 'SE ARRASTRA', 'TIERRA', 1, 'NO'], MURCIÉLAGO: ['🦇', 'VUELA', 'TIERRA', 1, 'SÍ'] };
+  var CRI3 = [['CÓMO SE MUEVE', 1, ['VUELA', 'CAMINA', 'NADA']], ['DÓNDE VIVE', 2, ['AGUA', 'TIERRA']], ['¿TIENE ALAS?', 4, ['SÍ', 'NO']]];
+  var SEIS3 = ['PALOMA', 'PERRO', 'PEZ', 'MARIPOSA', 'HORMIGA', 'PULPO'];
+  function grupos3(nn, c, k) { return '<div style="display:flex;gap:6px;justify-content:center;flex-wrap:wrap">' + c[2].map(function (g) { return '<div style="min-width:86px;border:3px solid #26A69A;border-radius:10px;background:#E0F2F1;padding:4px;text-align:center"><div style="font-weight:900;font-size:13px">' + g + '</div><div style="font-size:30px;min-height:38px">' + nn.slice(0, k).filter(function (n) { return ANI3[n][c[1]] === g; }).map(function (n) { return ANI3[n][0]; }).join('') + '</div></div>'; }).join('') + '</div>'; }
+  M.criterio_cambia = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('c', 'Criterio', CRI3.map(function (x, i) { return [i, x[0]]; }), 0), function (o) { var c = CRI3[+(o.c || 0)] || CRI3[0];
+      var P = [{ vis: fila(SEIS3.map(function (n) { return ficha(ANI3[n][0], n); }).join('')), txt: 'NINA TIENE SEIS SERES VIVOS Y LOS QUIERE <b>CLASIFICAR</b>.' }, { vis: grupos3(SEIS3, c, 0) + card('🔎 CRITERIO: ' + c[0]), txt: 'ELIGE UN <b>CRITERIO</b>: ' + c[0] + '. ARMA UN GRUPO POR CADA RESPUESTA.' }];
+      [2, 4, 6].forEach(function (k) { P.push({ vis: grupos3(SEIS3, c, k), txt: SEIS3.slice(k - 2, k).map(function (n) { return n + ': <b>' + ANI3[n][c[1]] + '</b>'; }).join(' · ') + '.' }); });
+      P.push({ vis: grupos3(SEIS3, c, 6) + card('🔄 CON OTRO CRITERIO, LOS GRUPOS CAMBIAN'), txt: 'PROBÁ OTRO CRITERIO ARRIBA: ¡LOS MISMOS SERES VIVOS FORMAN <b>OTROS GRUPOS</b>!' }); return P; });
+  } };
+  M.criterio_cambia_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    cajas(el, api, function () { var c = CRI3[N.rot(CRI3.length, u)], nn = mezclar(Object.keys(ANI3)).slice(0, 6); return { tit: 'CRITERIO: ' + c[0], cajas: c[2], items: nn.map(function (n, i) { return { v: 'a' + i, t: ANI3[n][0] + ' ' + n, c: c[2].indexOf(ANI3[n][c[1]]) }; }).filter(function (x) { return x.c >= 0; }) }; }); otro(el);
+  } };
+  var GRU3 = [[['PALOMA', 'MARIPOSA', 'MURCIÉLAGO'], 'TODOS VUELAN'], [['PEZ', 'PULPO', 'BALLENA'], 'TODOS VIVEN EN EL AGUA'], [['LOMBRIZ', 'CARACOL', 'SERPIENTE'], 'TODOS SE ARRASTRAN'], [['ABEJA', 'MARIPOSA', 'PALOMA'], 'TODOS TIENEN ALAS'], [['PERRO', 'VACA', 'GALLINA'], 'TODOS CAMINAN']];
+  M.agrupar_comun = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('g', 'Grupo', GRU3.map(function (x, i) { return [i, 'GRUPO ' + (i + 1)]; }), 0), function (o) { var g = GRU3[+(o.g || 0)] || GRU3[0];
+      var P = [{ vis: fila(g[0].map(function (n) { return ficha(ANI3[n][0], n); }).join('')), txt: 'LEO ARMÓ ESTE GRUPO. ¿QUÉ <b>CRITERIO</b> USÓ? NINA LOS MIRA UNO POR UNO.' }];
+      g[0].forEach(function (n, k) { P.push({ vis: fila(g[0].map(function (m, j) { return ficha(ANI3[m][0], m, j <= k ? 'on' : ''); }).join('')), txt: n + ': ' + ({ 'TODOS VUELAN': 'VUELA', 'TODOS VIVEN EN EL AGUA': 'VIVE EN EL AGUA', 'TODOS SE ARRASTRAN': 'SE ARRASTRA', 'TODOS TIENEN ALAS': 'TIENE ALAS', 'TODOS CAMINAN': 'CAMINA' })[g[1]] + '. ✅' }); });
+      P.push({ vis: fila(g[0].map(function (m) { return ficha(ANI3[m][0], m, 'on'); }).join('')) + card('🔎 ' + g[1]), txt: 'LO QUE TIENEN <b>TODOS</b> EN COMÚN ES EL CRITERIO: ' + g[1] + '.' }); return P; });
+  } };
+  M.agrupar_comun_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var g = GRU3[N.rot(GRU3.length, u)], ot = mezclar(GRU3.filter(function (x) { return x !== g && !g[0].every(function (n) { return x[0].indexOf(n) >= 0 || ({ 'TODOS VUELAN': ANI3[n][1] === 'VUELA', 'TODOS VIVEN EN EL AGUA': ANI3[n][2] === 'AGUA', 'TODOS SE ARRASTRAN': ANI3[n][1] === 'SE ARRASTRA', 'TODOS TIENEN ALAS': ANI3[n][4] === 'SÍ', 'TODOS CAMINAN': ANI3[n][1] === 'CAMINA' })[x[1]]; }); })).slice(0, 2).map(function (x) { return x[1]; });
+      return { cons: '¿QUÉ CRITERIO USÓ LEO PARA ARMAR ESTE GRUPO?', html: fila(g[0].map(function (n) { return ficha(ANI3[n][0], n); }).join('')), ops: mezclar([g[1]].concat(ot)), ok: g[1], ayuda: 'BUSCÁ LO QUE TIENEN LOS TRES, SIN QUE FALTE NINGUNO.', bien: '¡SÍ! ' + g[1] + '.' }; });
+  } };
+  var CLAV3 = { q1: ['¿TIENE PATAS?', 'q3', 'q2'], q2: ['¿VIVE EN EL AGUA?', 'PEZ', 'LOMBRIZ'], q3: ['¿TIENE 6 PATAS?', 'HORMIGA', 'q4'], q4: ['¿TIENE PLUMAS?', 'GALLINA', 'PERRO'] };
+  function camino3(a) { var r = [], q = 'q1'; while (CLAV3[q]) { var c = CLAV3[q], si = (function (n) { return n === a || (CLAV3[n] && camino3.sub(n, a)); })(c[1]); r.push([c[0], si ? 'SÍ' : 'NO']); q = si ? c[1] : c[2]; } return r; }
+  camino3.sub = function (q, a) { var c = CLAV3[q]; return c[1] === a || c[2] === a || (CLAV3[c[1]] && camino3.sub(c[1], a)) || (CLAV3[c[2]] && camino3.sub(c[2], a)); };
+  var HOJ3 = ['PEZ', 'LOMBRIZ', 'HORMIGA', 'GALLINA', 'PERRO'];
+  function claveD3(a, k) { var c = camino3(a); return '<div style="max-width:320px;margin:0 auto">' + c.slice(0, k).map(function (x, j) { return '<div style="background:#fff;border:3px solid ' + (j === k - 1 ? '#FFB300' : '#90A4AE') + ';border-radius:10px;padding:5px 8px;margin:4px 0;font-weight:800;font-size:15px;display:flex;justify-content:space-between"><span>' + (j + 1) + '. ' + x[0] + '</span><span style="color:' + (x[1] === 'SÍ' ? '#2E7D32' : '#C62828') + '">' + x[1] + '</span></div>'; }).join('') + '</div>'; }
+  M.clave_dico = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('a', 'Ser vivo', HOJ3.map(function (x) { return [x, ANI3[x][0] + ' ' + x]; }), 'HORMIGA'), function (o) { var a = HOJ3.indexOf(o.a) >= 0 ? o.a : 'HORMIGA', c = camino3(a);
+      var P = [{ vis: '<div class="md-emo">❔</div>' + card('NINA ENCONTRÓ UN SER VIVO. ¿QUÉ ES?'), txt: 'NINA USA UNA <b>CLAVE</b>: PREGUNTAS DE SÍ O NO, UNA DETRÁS DE OTRA.' }];
+      c.forEach(function (x, k) { P.push({ vis: claveD3(a, k + 1), txt: 'PREGUNTA ' + (k + 1) + ': ' + x[0] + ' <b>' + x[1] + '</b>. ' + (k < c.length - 1 ? 'SIGUE A LA PRÓXIMA PREGUNTA.' : 'ESA RESPUESTA LLEVA AL NOMBRE.') }); });
+      P.push({ vis: claveD3(a, c.length) + '<div class="md-emo">' + ANI3[a][0] + '</div>' + card('🔑 ¡ES ' + (a === 'PEZ' || a === 'PERRO' ? 'UN ' : 'UNA ') + a + '!'), txt: 'SIGUIENDO LA CLAVE, NINA LLEGA AL NOMBRE: <b>' + a + '</b>.' }); return P; });
+  } };
+  M.clave_dico_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var a = HOJ3[N.rot(HOJ3.length, u)]; return { cons: 'NINA RESPONDIÓ ASÍ LA CLAVE. ¿A QUÉ SER VIVO LLEGÓ?', html: claveD3(a, 9), ops: mezclar([a].concat(mezclar(HOJ3.filter(function (x) { return x !== a; })).slice(0, 2))).map(function (x) { return ANI3[x][0] + ' ' + x; }), ok: ANI3[a][0] + ' ' + a, ayuda: 'LEÉ CADA RESPUESTA Y PENSÁ QUÉ SER VIVO RESPONDE IGUAL.', bien: '¡SÍ! ' + a + '.' }; });
+  } };
+  var PAR3 = [['PALOMA', 'PERRO', '¿TIENE PLUMAS?'], ['HORMIGA', 'ARAÑA', '¿TIENE 6 PATAS?'], ['PEZ', 'LOMBRIZ', '¿VIVE EN EL AGUA?'], ['ABEJA', 'HORMIGA', '¿TIENE ALAS?'], ['CARACOL', 'LOMBRIZ', '¿TIENE CARACOL?']];
+  var MAL3 = ['¿ES UN SER VIVO?', '¿RESPIRA?', '¿SE ALIMENTA?'];
+  M.clave_pregunta = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('p', 'Pareja', PAR3.map(function (x, i) { return [i, x[0] + ' Y ' + x[1]]; }), 0), function (o) { var q = PAR3[+(o.p || 0)] || PAR3[0], fa = function (x, y) { return fila(ficha(ANI3[q[0]][0], q[0] + (x ? ': ' + x : '')) + ficha(ANI3[q[1]][0], q[1] + (y ? ': ' + y : ''))); };
+      return [{ vis: fa(), txt: 'PARA ARMAR UNA CLAVE, NINA BUSCA UNA PREGUNTA QUE <b>SEPARE</b> A ESTOS DOS.' },
+        { vis: fa('SÍ', 'SÍ') + card('❌ ' + MAL3[0]), txt: 'PRUEBA: ' + MAL3[0] + ' LOS DOS DICEN <b>SÍ</b>. ESA PREGUNTA NO LOS SEPARA.' },
+        { vis: fa('SÍ', 'NO') + card('✅ ' + q[2]), txt: 'PRUEBA: ' + q[2] + ' ' + q[0] + ' DICE <b>SÍ</b> Y ' + q[1] + ' DICE <b>NO</b>.' },
+        { vis: fa('SÍ', 'NO') + card('🔑 UNA BUENA PREGUNTA: UNO DICE SÍ Y EL OTRO NO'), txt: '¡ESA SIRVE! UNA BUENA PREGUNTA DE CLAVE TIENE <b>RESPUESTAS DISTINTAS</b>.' }]; });
+  } };
+  M.clave_pregunta_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = PAR3[N.rot(PAR3.length, u)]; return { cons: '¿QUÉ PREGUNTA SEPARA A ' + q[0] + ' DE ' + q[1] + '?', html: fila(ficha(ANI3[q[0]][0], q[0]) + ficha(ANI3[q[1]][0], q[1])), ops: mezclar([q[2]].concat(mezclar(MAL3).slice(0, 2))), ok: q[2], ayuda: 'BUSCÁ LA PREGUNTA QUE UNO RESPONDE SÍ Y EL OTRO NO.', bien: '¡SÍ! ' + q[0] + ' DICE SÍ Y ' + q[1] + ' DICE NO.' }; });
+  } };
+  function espinaD(k) { var s = '<svg viewBox="0 0 300 90" class="md-svg" style="max-width:300px"><circle cx="34" cy="45" r="22" fill="#ECEFF1" stroke="#78909C" stroke-width="3"/>';
+    for (var i = 0; i < 9; i++) s += '<rect x="' + (62 + i * 25) + '" y="36" width="20" height="18" rx="5" fill="' + (k ? '#FFE082' : '#ECEFF1') + '" stroke="#78909C" stroke-width="3"/>';
+    return s + (k ? '<text x="170" y="84" font-size="14" font-weight="900" text-anchor="middle" fill="#E65100">COLUMNA VERTEBRAL</text>' : '') + '</svg>'; }
+  var VERT3 = ['PERRO', 'PEZ', 'GALLINA', 'SERPIENTE', 'BALLENA'];
+  M.esqueleto_vert = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('a', 'Animal', VERT3.map(function (x) { return [x, ANI3[x][0] + ' ' + x]; }), 'PERRO'), function (o) { var a = VERT3.indexOf(o.a) >= 0 ? o.a : 'PERRO';
+      return [{ vis: '<div class="md-emo">' + ANI3[a][0] + '</div>', txt: 'POR FUERA VEMOS ' + (a === 'PERRO' || a === 'PEZ' ? 'AL ' : 'A LA ') + a + '. ¿QUÉ TIENE <b>POR DENTRO</b>?' },
+        { vis: '<div class="md-emo">' + ANI3[a][0] + '🦴</div>' + espinaD(0), txt: 'POR DENTRO TIENE <b>HUESOS</b>: SU ESQUELETO SOSTIENE EL CUERPO.' },
+        { vis: '<div class="md-emo">' + ANI3[a][0] + '🦴</div>' + espinaD(1), txt: 'A LO LARGO DE LA ESPALDA TIENE UNA FILA DE HUESITOS: LA <b>COLUMNA VERTEBRAL</b>.' },
+        { vis: espinaD(1) + card('🦴 ' + a + ': VERTEBRADO'), txt: 'LOS ANIMALES CON COLUMNA VERTEBRAL SON <b>VERTEBRADOS</b>.' },
+        { vis: fila(['LOMBRIZ', 'MARIPOSA', 'CARACOL'].map(function (n) { return ficha(ANI3[n][0], n); }).join('')) + card('🚫🦴 SIN HUESOS: INVERTEBRADOS'), txt: 'LOS QUE NO TIENEN HUESOS NI COLUMNA SON <b>INVERTEBRADOS</b>.' }]; });
+  } };
+  M.esqueleto_vert_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var K = Object.keys(ANI3), it = mezclar(K.filter(function (n) { return ANI3[n][3]; })).slice(0, 3).concat(mezclar(K.filter(function (n) { return !ANI3[n][3]; })).slice(0, 3)); return { tit: '¿VERTEBRADO O INVERTEBRADO?', cajas: ['🦴 VERTEBRADO', '🚫 INVERTEBRADO'], items: mezclar(it).map(function (n, i) { return { v: 'v' + i, t: ANI3[n][0] + ' ' + n, c: ANI3[n][3] ? 0 : 1 }; }) }; }); otro(el);
+  } };
+  var SOS3 = [['LOMBRIZ', '🫧 CUERPO BLANDO', 'SU CUERPO ES <b>BLANDO</b>: NO TIENE NADA DURO'], ['PULPO', '🫧 CUERPO BLANDO', 'ES <b>BLANDO</b>: POR ESO PASA POR LUGARES CHIQUITOS'], ['CARACOL', '🐚 CAPARAZÓN', 'SE PROTEGE CON UN <b>CAPARAZÓN</b> QUE LLEVA ENCIMA'], ['HORMIGA', '🛡️ CUBIERTA DURA', 'TIENE UNA <b>CUBIERTA DURA</b> POR FUERA, COMO UNA ARMADURA'], ['ARAÑA', '🛡️ CUBIERTA DURA', 'TIENE UNA <b>CUBIERTA DURA</b> POR FUERA Y 8 PATAS']];
+  M.invert_sosten = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var E = [SOS3[0], SOS3[2], SOS3[3]], P = [{ vis: fila(E.map(function (x) { return ficha(ANI3[x[0]][0], x[0]); }).join('')), txt: 'LOS <b>INVERTEBRADOS</b> NO TIENEN HUESOS. ¿CÓMO SE SOSTIENEN Y SE PROTEGEN?' }];
+      E.forEach(function (x, k) { P.push({ vis: fila(E.map(function (y, j) { return ficha(ANI3[y[0]][0], j <= k ? y[1] : y[0], j === k ? 'on' : ''); }).join('')), txt: x[0] + ': ' + x[2] + '.' }); });
+      P.push({ vis: fila(E.map(function (y) { return ficha(ANI3[y[0]][0], y[1]); }).join('')) + card('🚫🦴 NINGUNO TIENE COLUMNA VERTEBRAL'), txt: 'SON DISTINTOS, PERO <b>NINGUNO</b> TIENE HUESOS POR DENTRO.' }); return P; });
+  } };
+  M.invert_sosten_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = SOS3[N.rot(SOS3.length, u)]; return { cons: '¿CÓMO SE PROTEGE ' + (q[0] === 'PULPO' || q[0] === 'CARACOL' ? 'EL ' : 'LA ') + q[0] + '?', html: '<div class="md-emo">' + ANI3[q[0]][0] + '</div>', ops: ['🫧 CUERPO BLANDO', '🐚 CAPARAZÓN', '🛡️ CUBIERTA DURA'], ok: q[1], ayuda: 'NINGUNO TIENE HUESOS: PENSÁ SI ES BLANDO, SI LLEVA UNA CASITA O SI TIENE UNA ARMADURA POR FUERA.', bien: '¡SÍ! ' + q[1].slice(q[1].indexOf(' ') + 1) + '.' }; });
+  } };
+  function cuadroN3(c, nn, k, mal) { return '<table style="margin:0 auto;border-collapse:collapse;background:#fff;font-weight:800"><tr>' + c[2].map(function (g) { return '<th style="border:3px solid #455A64;padding:5px 10px;background:#B2DFDB;font-size:14px">' + g + '</th>'; }).join('') + '</tr><tr>' + c[2].map(function (g) { return '<td style="border:3px solid #455A64;padding:5px;vertical-align:top;min-width:80px;text-align:center;font-size:13px">' + nn.slice(0, k).filter(function (n) { var v = ANI3[n][c[1]]; if (n === mal) v = c[2].filter(function (x) { return x !== v; })[0]; return v === g; }).map(function (n) { return '<div>' + ANI3[n][0] + ' ' + n + '</div>'; }).join('') + '</td>'; }).join('') + '</tr></table>'; }
+  var CUA3 = [['DÓNDE VIVE', 2, ['AGUA', 'TIERRA']], ['¿TIENE HUESOS?', 5, ['VERTEBRADO', 'INVERTEBRADO']]];
+  function cri3(i) { return CUA3[i]; }
+  Object.keys(ANI3).forEach(function (n) { ANI3[n][5] = ANI3[n][3] ? 'VERTEBRADO' : 'INVERTEBRADO'; });
+  var MIS3 = ['BALLENA', 'ARAÑA', 'PALOMA', 'CANGREJO', 'VACA', 'PULPO'];
+  M.mi_cuadro = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('c', 'Criterio', [[0, 'DÓNDE VIVE'], [1, 'VERTEBRADO O NO']], 0), function (o) { var c = cri3(+(o.c || 0));
+      var P = [{ vis: fila(MIS3.map(function (n) { return ficha(ANI3[n][0], n); }).join('')), txt: '1. NINA ELIGE LOS SERES VIVOS QUE VA A CLASIFICAR.' }, { vis: card('🔎 CRITERIO: ' + (c[2][0] === 'AGUA' ? 'DÓNDE VIVE' : 'VERTEBRADO O INVERTEBRADO')), txt: '2. ELIGE <b>UN SOLO CRITERIO</b>.' }, { vis: cuadroN3(c, MIS3, 0), txt: '3. ARMA UN <b>CUADRO</b> CON UNA COLUMNA POR GRUPO, CADA UNA CON SU NOMBRE.' }];
+      [2, 4, 6].forEach(function (k) { P.push({ vis: cuadroN3(c, MIS3, k), txt: '4. UBICA A ' + MIS3.slice(k - 2, k).join(' Y A ') + ' EN SU COLUMNA.' }); });
+      P.push({ vis: cuadroN3(c, MIS3, 6) + card('✅ CADA SER VIVO, EN UN SOLO GRUPO'), txt: '¡LISTO! CADA SER VIVO QUEDÓ EN <b>UN SOLO GRUPO</b>.' }); return P; });
+  } };
+  M.mi_cuadro_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var c = cri3(N.rot(2, u)), n = pick(Object.keys(ANI3).filter(function (x) { return MIS3.indexOf(x) < 0; })); return { cons: '¿EN QUÉ COLUMNA VA ' + (/^(PERRO|PEZ|PULPO|CARACOL|CANGREJO|MURCIÉLAGO)$/.test(n) ? 'EL ' : 'LA ') + n + '?', html: '<div class="md-emo">' + ANI3[n][0] + '</div>' + cuadroN3(c, MIS3, 6), ops: c[2], ok: ANI3[n][c[1]], ayuda: 'MIRÁ EL NOMBRE DE CADA COLUMNA Y PENSÁ CÓMO ES ESE SER VIVO.', bien: '¡SÍ! VA EN ' + ANI3[n][c[1]] + '.' }; });
+  } };
+  M.revisar_cuadro = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var c = cri3(0), nn = ['PEZ', 'VACA', 'PULPO', 'HORMIGA'], mal = 'PULPO';
+      var P = [{ vis: cuadroN3(c, nn, 4, mal), txt: 'LEO ARMÓ ESTE CUADRO. NINA LO <b>REVISA</b> UNO POR UNO.' }];
+      nn.forEach(function (n) { P.push({ vis: cuadroN3(c, nn, 4, mal) + card((n === mal ? '❌ ' : '✅ ') + ANI3[n][0] + ' ' + n + (n === mal ? ': ¡VIVE EN EL AGUA!' : ': BIEN UBICADO')), txt: n + ' VIVE EN ' + (ANI3[n][2] === 'AGUA' ? 'EL AGUA' : 'LA TIERRA') + (n === mal ? ', PERO ESTÁ EN «TIERRA». <b>¡ERROR!</b>' : ': ESTÁ BIEN.') }); });
+      P.push({ vis: cuadroN3(c, nn, 4) + card('🔧 NINA LO PASA A SU COLUMNA'), txt: 'NINA MUEVE AL PULPO A <b>AGUA</b>. AHORA TODOS CUMPLEN EL CRITERIO.' }); return P; });
+  } };
+  M.revisar_cuadro_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var c = cri3(N.rot(2, u)), K = Object.keys(ANI3), nn = mezclar(K.filter(function (x) { return ANI3[x][c[1]] === c[2][0]; })).slice(0, 2).concat(mezclar(K.filter(function (x) { return ANI3[x][c[1]] === c[2][1]; })).slice(0, 2)), mal = pick(nn);
+      return { cons: 'UN SER VIVO ESTÁ EN EL <b>GRUPO EQUIVOCADO</b>. ¿CUÁL ES?', html: cuadroN3(c, nn, 4, mal), ops: mezclar(nn.slice()).map(function (n) { return ANI3[n][0] + ' ' + n; }), ok: ANI3[mal][0] + ' ' + mal, ayuda: 'REVISÁ UNO POR UNO: ¿CUMPLE EL NOMBRE DE SU COLUMNA?', bien: '¡SÍ! ' + mal + ' VA EN ' + ANI3[mal][c[1]] + '.' }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);
