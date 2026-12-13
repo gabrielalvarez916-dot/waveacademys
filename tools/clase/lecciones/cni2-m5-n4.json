@@ -1,0 +1,254 @@
+{
+ "slug": "cni2-m5-n4",
+ "step_id": "5e1912c2-93fe-4265-b8ee-52b64d2ad3ec",
+ "materia": "Ciencias Naturales Integradas II",
+ "titulo": "Salud pública: cuidar a muchas personas a la vez",
+ "sub": "Ciencias Naturales Integradas II · Misión 5 · Nivel 4",
+ "escenas": [
+  {
+   "t": "reto",
+   "voz": [
+    "Un reto.",
+    "El lunes faltan dos estudiantes con vómitos, y el miércoles son veinticinco.",
+    "¿Qué harías primero? Averiguar qué tienen en común: el agua, una comida o un aula."
+   ],
+   "texto": "En una escuela, el lunes faltan 2 con vómitos. El miércoles faltan 25. ¿Qué harías primero?",
+   "segundos": 8,
+   "respuesta": "Averiguar qué tienen en común",
+   "emoji": "🔎",
+   "titulo": "EPIDEMIOLOGÍA",
+   "sub": "investigar en grupo"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Un médico atiende a una persona.",
+    "La *epidemiología* mira a toda una población para encontrar patrones y prevenir."
+   ],
+   "palabra": "Epidemiología",
+   "texto": "Ciencia que estudia cuántas personas enferman, dónde, cuándo y por qué",
+   "emoji": "📊"
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "Cuatro palabras que se confunden.",
+    "Brote: varios casos relacionados en un lugar.",
+    "Epidemia: muchos más casos de lo esperado en una región.",
+    "Pandemia: una epidemia que se extiende por muchos países.",
+    "Endemia: una enfermedad que está siempre presente en una zona."
+   ],
+   "titulo": "CÓMO SE NOMBRA",
+   "columnas": [
+    "Término",
+    "Significa"
+   ],
+   "filas": [
+    [
+     "Brote",
+     "casos juntos en un lugar"
+    ],
+    [
+     "Epidemia",
+     "muchos más de lo esperado"
+    ],
+    [
+     "Pandemia",
+     "se extiende por el mundo"
+    ],
+    [
+     "Endemia",
+     "presente de forma habitual"
+    ]
+   ]
+  },
+  {
+   "t": "linea",
+   "voz": [
+    "En Londres, un médico llamado John Snow investigó un brote de cólera.",
+    "Marcó en un mapa dónde vivían los enfermos y vio que se juntaban cerca de una bomba de agua.",
+    "Pidió sacar la manija, y eso ayudó a frenar los contagios."
+   ],
+   "titulo": "UN CASO FAMOSO",
+   "eventos": [
+    {
+     "fecha": "1854",
+     "txt": "Cólera en Londres",
+     "emoji": "🏙️"
+    },
+    {
+     "fecha": "mapa",
+     "txt": "Casos cerca de una bomba",
+     "emoji": "🗺️"
+    },
+    {
+     "fecha": "acción",
+     "txt": "Quitan la manija",
+     "emoji": "🚰"
+    }
+   ]
+  },
+  {
+   "t": "medidor",
+   "voz": [
+    "Para comparar lugares no alcanza con contar casos.",
+    "Si hay treinta casos en un pueblo de mil habitantes, son tres de cada cien.",
+    "Esa proporción permite comparar con una ciudad mucho más grande."
+   ],
+   "titulo": "CASOS CADA 100 HABITANTES",
+   "tipo": "termometro",
+   "min": 0,
+   "max": 10,
+   "valor": 3,
+   "unidad": "",
+   "nota": "30 casos en 1000"
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "La prevención tiene momentos.",
+    "Antes: vacunas y agua segura.",
+    "Temprano: controles que detectan a tiempo.",
+    "Después: tratamiento y rehabilitación.",
+    "Y siempre, información clara para decidir."
+   ],
+   "titulo": "TRES NIVELES DE CUIDADO",
+   "celdas": [
+    {
+     "cab": "ANTES",
+     "txt": "evitar que aparezca"
+    },
+    {
+     "cab": "TEMPRANO",
+     "txt": "detectar a tiempo"
+    },
+    {
+     "cab": "DESPUÉS",
+     "txt": "tratar y rehabilitar"
+    },
+    {
+     "cab": "SIEMPRE",
+     "txt": "informar bien"
+    }
+   ]
+  },
+  {
+   "t": "dato",
+   "voz": [
+    "El mosquito que transmite el dengue pone sus huevos en recipientes con agua.",
+    "Una simple tapita puede servir de criadero. Por eso descacharrar es una medida de salud pública."
+   ],
+   "numero": "1",
+   "antes": "tapita con agua",
+   "despues": "ya es un criadero",
+   "emoji": "🦟"
+  },
+  {
+   "t": "clasificar",
+   "voz": [
+    "Algunas medidas dependen de cada uno y otras de la comunidad.",
+    "Lavarse las manos y usar repelente son personales.",
+    "La red de agua y las campañas necesitan organización colectiva."
+   ],
+   "cajas": [
+    {
+     "cab": "PERSONAL",
+     "emoji": "🧍"
+    },
+    {
+     "cab": "COLECTIVA",
+     "emoji": "🏘️"
+    }
+   ],
+   "fichas": [
+    {
+     "txt": "lavarse las manos",
+     "caja": 0
+    },
+    {
+     "txt": "red de agua segura",
+     "caja": 1
+    },
+    {
+     "txt": "usar repelente",
+     "caja": 0
+    },
+    {
+     "txt": "campaña de vacunas",
+     "caja": 1
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Comparar números sin saber cuánta gente vive en cada lugar.",
+    "Difundir mensajes sin fuente.",
+    "Y olvidar que el agua, la vivienda y el trabajo también influyen en la salud."
+   ],
+   "items": [
+    {
+     "mal": "Contar casos sin mirar la población",
+     "bien": "Calcular la proporción"
+    },
+    {
+     "mal": "Creer un rumor de cadena",
+     "bien": "Buscar la fuente oficial"
+    },
+    {
+     "mal": "Pensar que la salud es solo individual",
+     "bien": "También depende del entorno"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Qué es una pandemia?",
+    "Una epidemia que se extiende por muchos países."
+   ],
+   "pregunta": "¿Qué es una pandemia?",
+   "opciones": [
+    "Una epidemia en muchos países",
+    "Un caso aislado",
+    "Una vacuna nueva"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos.",
+    "La *epidemiología* mira poblaciones.",
+    "Cada término tiene su alcance.",
+    "Los datos y los mapas orientan.",
+    "Y prevenir es tarea compartida.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "MIRADA",
+     "toda la población"
+    ],
+    [
+     "PALABRAS",
+     "brote, epidemia, pandemia"
+    ],
+    [
+     "DATOS",
+     "proporciones y mapas"
+    ],
+    [
+     "PREVENIR",
+     "entre todos"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

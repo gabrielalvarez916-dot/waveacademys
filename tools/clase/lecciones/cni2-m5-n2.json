@@ -1,0 +1,229 @@
+{
+ "slug": "cni2-m5-n2",
+ "step_id": "c0b6dd10-898f-4b92-986f-a0a8d488bcf9",
+ "materia": "Ciencias Naturales Integradas II",
+ "titulo": "Anticuerpos y vacunas: aprender sin enfermar",
+ "sub": "Ciencias Naturales Integradas II · Misión 5 · Nivel 2",
+ "escenas": [
+  {
+   "t": "noticia",
+   "voz": [
+    "Noticia de salud: el cuerpo puede aprender a reconocer un microbio sin pasar la enfermedad.",
+    "Para eso existen las vacunas.",
+    "¿Qué ocurre adentro cuando te aplican una? Vamos a verlo."
+   ],
+   "cinta": "SALUD HOY",
+   "titular": "El cuerpo que recuerda",
+   "bajada": "Una vacuna entrena las defensas antes del contagio",
+   "emoji": "💉",
+   "titulo": "VACUNAS",
+   "sub": "entrenar las defensas"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Cada invasor lleva marcas propias llamadas antígenos.",
+    "El *anticuerpo* se une a una de ellas y la señala para que otras defensas actúen."
+   ],
+   "palabra": "Anticuerpo",
+   "texto": "Proteína que fabrican los linfocitos B y que se une a un antígeno en particular",
+   "emoji": "🔗"
+  },
+  {
+   "t": "partes",
+   "voz": [
+    "Un anticuerpo tiene forma de letra Y.",
+    "Las puntas de arriba reconocen al antígeno, como una llave con su cerradura.",
+    "El tallo de abajo avisa a otras células que hay algo para eliminar."
+   ],
+   "emoji": "🧬",
+   "titulo": "LA FORMA EN Y",
+   "partes": [
+    {
+     "txt": "Puntas: reconocen",
+     "x": -0.6,
+     "y": -0.5
+    },
+    {
+     "txt": "Tallo: avisa",
+     "x": 0.0,
+     "y": 0.75
+    }
+   ]
+  },
+  {
+   "t": "pasos",
+   "voz": [
+    "Mirá los pasos.",
+    "La vacuna trae el antígeno en una forma que no produce la enfermedad.",
+    "Las defensas lo reconocen como algo ajeno.",
+    "Los linfocitos B fabrican anticuerpos.",
+    "Y quedan células de memoria para la próxima vez."
+   ],
+   "titulo": "QUÉ HACE UNA VACUNA",
+   "items": [
+    "Entra un antígeno inofensivo",
+    "El cuerpo lo reconoce",
+    "Fabrica anticuerpos",
+    "Guarda células de memoria"
+   ]
+  },
+  {
+   "t": "medidor",
+   "voz": [
+    "La segunda vez la respuesta es mucho más fuerte.",
+    "Imaginá que en el primer contacto se fabrican diez unidades de anticuerpos.",
+    "Ante el segundo, con memoria, se llega a noventa, y en menos días.",
+    "Por eso el germen suele frenarse antes de enfermar."
+   ],
+   "titulo": "ANTICUERPOS EN EL 2º CONTACTO",
+   "tipo": "termometro",
+   "min": 0,
+   "max": 100,
+   "valor": 90,
+   "unidad": "",
+   "nota": "En el 1º: 10"
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "No confundamos vacuna con suero.",
+    "Con la vacuna, el cuerpo aprende y la protección dura.",
+    "Con el suero, los anticuerpos llegan fabricados y actúan enseguida,",
+    "por ejemplo ante una picadura venenosa, pero no quedan."
+   ],
+   "a": {
+    "cab": "VACUNA",
+    "texto": "El cuerpo fabrica sus anticuerpos.",
+    "emoji": "💉"
+   },
+   "b": {
+    "cab": "SUERO",
+    "texto": "Llegan anticuerpos ya hechos.",
+    "emoji": "🧪"
+   },
+   "signo": "≠",
+   "def": {
+    "cab": "CLAVE",
+    "texto": "Una dura; el otro actúa ya"
+   }
+  },
+  {
+   "t": "antesdespues",
+   "voz": [
+    "Cuando casi toda una comunidad está vacunada, el germen encuentra pocas personas para contagiar.",
+    "Así también quedan cuidados los bebés y quienes no pueden vacunarse."
+   ],
+   "titulo": "PROTECCIÓN DE TODOS",
+   "sub": "inmunidad colectiva",
+   "antes": {
+    "cab": "POCOS VACUNADOS",
+    "txt": "circula fácil",
+    "emoji": "🦠"
+   },
+   "despues": {
+    "cab": "CASI TODOS",
+    "txt": "se corta la cadena",
+    "emoji": "🛡️"
+   }
+  },
+  {
+   "t": "corrige",
+   "voz": [
+    "Corrijamos tres frases.",
+    "Las vacunas pueden dar dolor en el brazo o algo de fiebre, que pasan pronto.",
+    "El calendario tiene dosis para chicos, adolescentes y adultos.",
+    "Y aunque casi no se vea una enfermedad, dejar de vacunar permite que regrese."
+   ],
+   "titulo": "MITOS Y DATOS",
+   "cambios": [
+    {
+     "antes": "las vacunas enferman",
+     "despues": "pueden dar molestias leves",
+     "motivo": "efectos"
+    },
+    {
+     "antes": "es cosa de bebés",
+     "despues": "hay dosis toda la vida",
+     "motivo": "calendario"
+    },
+    {
+     "antes": "si nadie la tiene, sobra",
+     "despues": "el germen puede volver",
+     "motivo": "prevención"
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores frecuentes.",
+    "Pensar que un mismo anticuerpo ataca cualquier cosa.",
+    "Saltear los refuerzos, que mantienen viva la memoria.",
+    "Y no guardar el carnet, donde queda anotado lo que ya recibiste."
+   ],
+   "items": [
+    {
+     "mal": "Creer que un anticuerpo sirve para todo",
+     "bien": "Cada uno reconoce un antígeno"
+    },
+    {
+     "mal": "Saltear el refuerzo",
+     "bien": "El refuerzo reaviva la memoria"
+    },
+    {
+     "mal": "Perder el carnet de vacunas",
+     "bien": "Conviene guardarlo siempre"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Qué queda guardado después de vacunarse?",
+    "Las células de memoria."
+   ],
+   "pregunta": "¿Qué deja una vacuna para la próxima vez?",
+   "opciones": [
+    "Células de memoria",
+    "Más glóbulos rojos",
+    "Más jugo gástrico"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos.",
+    "El antígeno es la marca.",
+    "El *anticuerpo* la reconoce.",
+    "La vacuna entrena y deja memoria.",
+    "Y vacunarse también cuida a otros.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "ANTÍGENO",
+     "la marca ajena"
+    ],
+    [
+     "ANTICUERPO",
+     "la reconoce"
+    ],
+    [
+     "VACUNA",
+     "deja memoria"
+    ],
+    [
+     "COMUNIDAD",
+     "protege a todos"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

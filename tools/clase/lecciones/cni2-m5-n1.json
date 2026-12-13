@@ -1,0 +1,245 @@
+{
+ "slug": "cni2-m5-n1",
+ "step_id": "789be1d9-a54a-4d11-a79c-6491d6a876bb",
+ "materia": "Ciencias Naturales Integradas II",
+ "titulo": "Defensas: barreras y respuesta inmune",
+ "sub": "Ciencias Naturales Integradas II · Misión 5 · Nivel 1",
+ "escenas": [
+  {
+   "t": "historia",
+   "voz": [
+    "Teo se cae y se raspa la rodilla.",
+    "Un rato después la zona se pone roja, tibia y algo hinchada.",
+    "No es que algo ande mal: sus *defensas* ya están trabajando. Veamos quiénes son."
+   ],
+   "personaje": {
+    "nombre": "Teo",
+    "emoji": "👦"
+   },
+   "lugar": "🛹",
+   "lineas": [
+    "Teo se raspa la rodilla en la vereda.",
+    "Al rato la zona está roja y tibia."
+   ],
+   "titulo": "DEFENSAS",
+   "sub": "quién cuida la herida"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "El cuerpo convive con millones de microorganismos.",
+    "El *sistema inmune* reconoce lo que puede dañar y actúa para frenarlo o eliminarlo."
+   ],
+   "palabra": "Sistema inmune",
+   "texto": "Conjunto de células, tejidos y sustancias que defienden al cuerpo de lo que puede dañarlo",
+   "emoji": "🛡️"
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "La primera defensa son las barreras.",
+    "La piel entera no deja pasar.",
+    "Los mocos atrapan partículas en la nariz.",
+    "Las lágrimas lavan y tienen sustancias que rompen bacterias.",
+    "Y el ácido del estómago destruye muchas de las que tragamos."
+   ],
+   "titulo": "PRIMERA LÍNEA",
+   "columnas": [
+    "Barrera",
+    "Cómo protege"
+   ],
+   "filas": [
+    [
+     "Piel",
+     "no deja pasar"
+    ],
+    [
+     "Mocos",
+     "atrapan"
+    ],
+    [
+     "Lágrimas",
+     "lavan y atacan"
+    ],
+    [
+     "Jugo gástrico",
+     "ácido que destruye"
+    ]
+   ]
+  },
+  {
+   "t": "flujo",
+   "voz": [
+    "Con la piel raspada, algunos microbios entran.",
+    "Los vasos se agrandan y llega más sangre, por eso el rojo y el calor.",
+    "Unos glóbulos blancos, los fagocitos, se los comen.",
+    "Después el tejido se repara."
+   ],
+   "titulo": "SI LA BARRERA SE ROMPE",
+   "items": [
+    "Entran microbios",
+    "Llega más sangre",
+    "Actúan fagocitos",
+    "Se repara"
+   ]
+  },
+  {
+   "t": "zoom",
+   "voz": [
+    "Miremos cómo come un fagocito.",
+    "Primero vemos la herida a simple vista.",
+    "Después, los glóbulos blancos saliendo del capilar.",
+    "Uno rodea a la bacteria. Y la encierra para digerirla por dentro."
+   ],
+   "niveles": [
+    {
+     "emoji": "🦵",
+     "txt": "Herida"
+    },
+    {
+     "emoji": "🩸",
+     "txt": "Capilar"
+    },
+    {
+     "emoji": "⚪",
+     "txt": "Fagocito"
+    },
+    {
+     "emoji": "🦠",
+     "txt": "Bacteria atrapada"
+    }
+   ]
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "Hay dos formas de responder.",
+    "La innata actúa enseguida y del mismo modo contra muchos invasores.",
+    "La adquirida tarda unos días, pero apunta a uno en particular y lo recuerda.",
+    "Trabajan juntas."
+   ],
+   "a": {
+    "cab": "INNATA",
+    "texto": "Rápida y general.",
+    "emoji": "⚡"
+   },
+   "b": {
+    "cab": "ADQUIRIDA",
+    "texto": "Más lenta y específica.",
+    "emoji": "🎯"
+   },
+   "signo": "+",
+   "def": {
+    "cab": "CLAVE",
+    "texto": "La segunda guarda memoria"
+   }
+  },
+  {
+   "t": "unir",
+   "voz": [
+    "En la respuesta específica mandan los linfocitos.",
+    "Los B fabrican anticuerpos.",
+    "Los T ayudantes organizan a los demás.",
+    "Y los T citotóxicos destruyen células del cuerpo que ya fueron infectadas."
+   ],
+   "titulo": "LOS LINFOCITOS",
+   "pares": [
+    [
+     "linfocito B",
+     "fabrica anticuerpos"
+    ],
+    [
+     "T ayudante",
+     "coordina"
+    ],
+    [
+     "T citotóxico",
+     "elimina infectadas"
+    ]
+   ]
+  },
+  {
+   "t": "vof",
+   "voz": [
+    "Verdadero o falso: la fiebre siempre es una falla. Pensalo.",
+    "Falso: suele ser parte de la defensa.",
+    "Si es muy alta o no baja, hay que consultar."
+   ],
+   "afirmacion": "La fiebre siempre es una falla del cuerpo.",
+   "emoji": "🌡️",
+   "verdadero": false,
+   "explicacion": "Suele ser parte de la defensa; si es alta o dura, se consulta."
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores comunes.",
+    "Pensar que todo microbio enferma: muchos viven con nosotros y ayudan.",
+    "Sacar la costra, que protege mientras el tejido se repara.",
+    "Y creer que toda inflamación es una infección."
+   ],
+   "items": [
+    {
+     "mal": "Creer que todos los microbios enferman",
+     "bien": "Muchos conviven y protegen"
+    },
+    {
+     "mal": "Arrancar la costra para curar",
+     "bien": "La costra protege mientras repara"
+    },
+    {
+     "mal": "Tomar la inflamación como infección",
+     "bien": "Puede ser solo la respuesta normal"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Quién fabrica los anticuerpos?",
+    "El linfocito B."
+   ],
+   "pregunta": "¿Qué célula fabrica anticuerpos?",
+   "opciones": [
+    "El linfocito B",
+    "El glóbulo rojo",
+    "La plaqueta"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos.",
+    "Primero están las *barreras*.",
+    "La respuesta innata llega enseguida.",
+    "La adquirida es específica y recuerda.",
+    "Y los linfocitos B y T la dirigen.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "BARRERAS",
+     "piel, mocos, ácido"
+    ],
+    [
+     "INNATA",
+     "rápida y general"
+    ],
+    [
+     "ADQUIRIDA",
+     "específica y con memoria"
+    ],
+    [
+     "LINFOCITOS",
+     "B y T"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

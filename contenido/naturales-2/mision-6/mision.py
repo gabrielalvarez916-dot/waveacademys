@@ -1,0 +1,1 @@
+"""Ciencias Naturales Integradas II · Misión 6 · Reproducción humana y sexualidad. Contenido escrito en tools/interactiva/rehacer/naturales2_5_6.py; este archivo solo identifica la misión para el control de clases."""

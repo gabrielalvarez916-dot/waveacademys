@@ -1,0 +1,266 @@
+{
+ "slug": "cni2-m6-n4",
+ "step_id": "2b57b1eb-c568-4974-ad0b-1442defd4086",
+ "materia": "Ciencias Naturales Integradas II",
+ "titulo": "Cuidarse: anticoncepción y prevención",
+ "sub": "Ciencias Naturales Integradas II · Misión 6 · Nivel 4",
+ "escenas": [
+  {
+   "t": "reto",
+   "voz": [
+    "Un reto. Un amigo asegura que la pastilla anticonceptiva protege de todas las infecciones.",
+    "¿Qué le responderías?",
+    "Que no: la pastilla evita embarazos, pero para las infecciones hace falta preservativo."
+   ],
+   "texto": "Un amigo dice que la pastilla protege de todas las infecciones. ¿Qué le respondés?",
+   "segundos": 8,
+   "respuesta": "No: solo el preservativo las previene",
+   "emoji": "💬",
+   "titulo": "PREVENCIÓN",
+   "sub": "dos cuidados distintos"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Decidir si tener hijos y cuándo es un derecho.",
+    "La *anticoncepción* reúne los métodos para evitar un embarazo que no se busca."
+   ],
+   "palabra": "Anticoncepción",
+   "texto": "Conjunto de métodos que permiten evitar un embarazo que no se busca",
+   "emoji": "🗓️"
+  },
+  {
+   "t": "bloques",
+   "voz": [
+    "Hay varios tipos.",
+    "Los de barrera impiden el encuentro, como el preservativo.",
+    "Los hormonales, como la pastilla o el implante, frenan la ovulación.",
+    "El DIU se coloca en el útero.",
+    "Y la anticoncepción de emergencia es para imprevistos, no de uso habitual."
+   ],
+   "titulo": "TIPOS DE MÉTODOS",
+   "items": [
+    {
+     "cab": "BARRERA",
+     "txt": "preservativo"
+    },
+    {
+     "cab": "HORMONAL",
+     "txt": "pastilla, implante"
+    },
+    {
+     "cab": "INTRAUTERINO",
+     "txt": "DIU"
+    },
+    {
+     "cab": "EMERGENCIA",
+     "txt": "uso excepcional"
+    }
+   ]
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Además del embarazo hay otro cuidado.",
+    "Las *ITS* incluyen el VIH, la sífilis y el virus del papiloma, y muchas no dan síntomas al principio."
+   ],
+   "palabra": "ITS",
+   "texto": "Infecciones que se transmiten principalmente por las relaciones sexuales",
+   "emoji": "🔬"
+  },
+  {
+   "t": "balanza",
+   "voz": [
+    "Usar preservativo de forma correcta, desde el principio de cada relación, reduce mucho el riesgo de infecciones y de embarazo.",
+    "Sumar otro método refuerza la protección contra el embarazo.",
+    "Juntos pesan más: es la doble protección."
+   ],
+   "izq": {
+    "cab": "UN MÉTODO",
+    "items": [
+     "un cuidado"
+    ]
+   },
+   "der": {
+    "cab": "DOBLE",
+    "items": [
+     "preservativo",
+     "otro método"
+    ]
+   },
+   "gana": "der"
+  },
+  {
+   "t": "historieta",
+   "voz": [
+    "En Argentina los centros de salud orientan y entregan métodos sin costo.",
+    "La consulta es reservada y hay pruebas para detectar VIH y sífilis.",
+    "Y la vacuna contra el papiloma está en el calendario a los once años."
+   ],
+   "titulo": "DÓNDE CONSULTAR",
+   "vinetas": [
+    {
+     "emojis": [
+      "🏥",
+      "🤝"
+     ],
+     "txt": "Atención gratuita",
+     "quien": "Salita"
+    },
+    {
+     "emojis": [
+      "🔒",
+      "🧪"
+     ],
+     "txt": "Reserva y testeos",
+     "quien": "Consulta"
+    },
+    {
+     "emojis": [
+      "💉",
+      "📅"
+     ],
+     "txt": "VPH a los 11",
+     "quien": "Calendario"
+    }
+   ]
+  },
+  {
+   "t": "dilema",
+   "voz": [
+    "Alguien te presiona para hacer algo que no querés.",
+    "Ceder por miedo no es estar de acuerdo.",
+    "Podés decir que no, en cualquier momento, y buscar a un adulto de confianza."
+   ],
+   "situacion": "Alguien te presiona para hacer algo que no querés.",
+   "emoji": "✋",
+   "a": {
+    "txt": "Ceder para no quedar mal",
+    "consecuencia": "No hay consentimiento",
+    "emoji": "⚠️"
+   },
+   "b": {
+    "txt": "Decir que no y pedir ayuda",
+    "consecuencia": "Tu decisión vale",
+    "emoji": "✅"
+   }
+  },
+  {
+   "t": "completa",
+   "voz": [
+    "Completá: el único método que además previene infecciones es uno de barrera.",
+    "¿Cuál es?",
+    "El preservativo."
+   ],
+   "antes": "Además del embarazo, previene infecciones el",
+   "despues": ".",
+   "opciones": [
+    "preservativo",
+    "implante",
+    "DIU"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "texto",
+   "voz": [
+    "Marquemos las partes de una idea importante.",
+    "El método: el preservativo.",
+    "La condición: usarlo desde el principio.",
+    "Y de qué protege: de embarazos y de infecciones."
+   ],
+   "oracion": "El preservativo usado desde el principio previene embarazos e infecciones",
+   "marcas": [
+    {
+     "desde": 0,
+     "hasta": 1,
+     "etiqueta": "método",
+     "color": "teal"
+    },
+    {
+     "desde": 3,
+     "hasta": 5,
+     "etiqueta": "condición",
+     "color": "coral"
+    },
+    {
+     "desde": 7,
+     "hasta": 9,
+     "etiqueta": "protege de",
+     "color": "sol"
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Volver a usar un preservativo.",
+    "Pensar que si no hay síntomas no hay infección.",
+    "Y confiar en las fechas del ciclo, que cambian demasiado."
+   ],
+   "items": [
+    {
+     "mal": "Reutilizar un preservativo",
+     "bien": "Se usa una sola vez"
+    },
+    {
+     "mal": "Creer que sin síntomas no hay ITS",
+     "bien": "Hay que hacerse la prueba"
+    },
+    {
+     "mal": "Confiar en contar los días",
+     "bien": "No es un método seguro"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Qué es la doble protección?",
+    "Usar preservativo junto con otro método."
+   ],
+   "pregunta": "¿Qué significa doble protección?",
+   "opciones": [
+    "Preservativo más otro método",
+    "Dos preservativos juntos",
+    "Dos pastillas por día"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos.",
+    "Hay distintos *métodos* anticonceptivos.",
+    "Contra las ITS, el preservativo.",
+    "La consulta en salud es gratuita.",
+    "Y el consentimiento siempre es necesario.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "MÉTODOS",
+     "varios tipos"
+    ],
+    [
+     "ITS",
+     "preservativo"
+    ],
+    [
+     "SALUD",
+     "consulta gratuita"
+    ],
+    [
+     "RESPETO",
+     "consentimiento"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

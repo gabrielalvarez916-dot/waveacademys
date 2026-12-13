@@ -1,0 +1,247 @@
+{
+ "slug": "cni2-m5-n3",
+ "step_id": "2e619cdc-a66b-4bea-868d-a00521795ab5",
+ "materia": "Ciencias Naturales Integradas II",
+ "titulo": "Enfermedades: las que se contagian y las que no",
+ "sub": "Ciencias Naturales Integradas II · Misión 5 · Nivel 3",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Uma cuenta que su abuelo tiene presión alta.",
+    "Le preguntan si puede contagiarse al visitarlo.",
+    "La respuesta es no.",
+    "Para saber por qué hay que separar dos grandes grupos de *enfermedades*."
+   ],
+   "contacto": {
+    "nombre": "Uma",
+    "emoji": "👧"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "Mi abuelo tiene presión alta."
+    },
+    {
+     "yo": true,
+     "txt": "¿Se contagia si voy a visitarlo?"
+    },
+    {
+     "yo": false,
+     "txt": "Mmm, no sé 😕"
+    }
+   ],
+   "titulo": "DOS GRUPOS",
+   "sub": "contagiosas y no contagiosas"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Algunas enfermedades las provoca un agente externo.",
+    "Una *enfermedad infecciosa* se debe a virus, bacterias, hongos o parásitos."
+   ],
+   "palabra": "Enfermedad infecciosa",
+   "texto": "La que causa un agente que entra al cuerpo y que puede pasar de un ser vivo a otro",
+   "emoji": "🦠"
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "Conozcamos a los agentes.",
+    "Los virus solo se multiplican dentro de una célula, como el de la gripe.",
+    "Las bacterias son células sencillas; algunas causan anginas.",
+    "Los hongos pueden afectar la piel.",
+    "Y algunos protozoos producen el mal de Chagas."
+   ],
+   "titulo": "CUATRO AGENTES",
+   "columnas": [
+    "Agente",
+    "Ejemplo"
+   ],
+   "filas": [
+    [
+     "Virus",
+     "gripe"
+    ],
+    [
+     "Bacteria",
+     "angina por estreptococo"
+    ],
+    [
+     "Hongo",
+     "pie de atleta"
+    ],
+    [
+     "Protozoo",
+     "mal de Chagas"
+    ]
+   ]
+  },
+  {
+   "t": "mazo",
+   "voz": [
+    "Hay varios caminos de contagio. Por el aire, al toser o estornudar.",
+    "Por contacto directo o por objetos compartidos.",
+    "Por agua o alimentos contaminados.",
+    "Y por vectores, como un mosquito que pica."
+   ],
+   "titulo": "CÓMO VIAJAN",
+   "items": [
+    "Aire",
+    "Contacto",
+    "Agua y comida",
+    "Vectores"
+   ]
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Otro grupo no pasa de persona a persona.",
+    "La *enfermedad no infecciosa* aparece por causas como la herencia, los hábitos o el ambiente, muchas veces combinadas."
+   ],
+   "palabra": "Enfermedad no infecciosa",
+   "texto": "La que no se transmite, y surge por herencia, hábitos, ambiente o funcionamiento del cuerpo",
+   "emoji": "🧬"
+  },
+  {
+   "t": "causas",
+   "voz": [
+    "En muchas no infecciosas hay factores de riesgo.",
+    "Moverse poco.",
+    "Comer con mucha sal.",
+    "El humo del tabaco.",
+    "Y los antecedentes de la familia, que no se eligen pero conviene conocer."
+   ],
+   "causa": {
+    "txt": "Riesgo",
+    "emoji": "⚖️"
+   },
+   "items": [
+    {
+     "txt": "poca actividad",
+     "emoji": "🛋️"
+    },
+    {
+     "txt": "mucha sal",
+     "emoji": "🧂"
+    },
+    {
+     "txt": "humo de tabaco",
+     "emoji": "🚬"
+    },
+    {
+     "txt": "antecedentes",
+     "emoji": "👪"
+    }
+   ]
+  },
+  {
+   "t": "dilema",
+   "voz": [
+    "Tenés un resfrío y alguien te ofrece un antibiótico que sobró.",
+    "Los antibióticos actúan contra bacterias, no contra virus.",
+    "Usarlos sin indicación favorece bacterias resistentes. Lo correcto es consultar."
+   ],
+   "situacion": "Tenés un resfrío común. ¿Pedís un antibiótico?",
+   "emoji": "🤧",
+   "a": {
+    "txt": "Tomar antibiótico",
+    "consecuencia": "No sirve contra virus",
+    "emoji": "⚠️"
+   },
+   "b": {
+    "txt": "Reposo y consulta",
+    "consecuencia": "Se trata según el caso",
+    "emoji": "✅"
+   }
+  },
+  {
+   "t": "pistas",
+   "voz": [
+    "Adiviná el grupo con pistas.",
+    "Primera: no se contagió de nadie.",
+    "Segunda: sube el azúcar en la sangre.",
+    "Tercera: se controla con hábitos y tratamiento.",
+    "Es la diabetes, una enfermedad no infecciosa."
+   ],
+   "problema": "¿De qué grupo es?",
+   "pistas": [
+    "No se contagió de nadie.",
+    "Sube el azúcar en la sangre.",
+    "Se controla con hábitos y tratamiento."
+   ],
+   "respuesta": "Diabetes: no infecciosa"
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres confusiones.",
+    "El resfrío lo provoca un virus, no la temperatura.",
+    "Los remedios recetados no se comparten.",
+    "Y heredar una predisposición no tiene nada que ver con contagiarse."
+   ],
+   "items": [
+    {
+     "mal": "Creer que el frío causa el resfrío",
+     "bien": "Lo causa un virus"
+    },
+    {
+     "mal": "Compartir remedios recetados",
+     "bien": "Cada receta es para una persona"
+    },
+    {
+     "mal": "Pensar que lo hereditario se contagia",
+     "bien": "Heredar no es contagiar"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Contra qué sirve un antibiótico?",
+    "Contra bacterias."
+   ],
+   "pregunta": "¿Contra qué actúan los antibióticos?",
+   "opciones": [
+    "Contra bacterias",
+    "Contra virus",
+    "Contra la herencia"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos.",
+    "Las *infecciosas* tienen un agente que puede pasar.",
+    "Viajan por varios caminos.",
+    "Las no infecciosas no se contagian.",
+    "Y en los dos casos conviene prevenir y consultar.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "INFECCIOSAS",
+     "tienen un agente"
+    ],
+    [
+     "CONTAGIO",
+     "aire, contacto, agua, vectores"
+    ],
+    [
+     "NO INFECCIOSAS",
+     "no se transmiten"
+    ],
+    [
+     "CUIDADO",
+     "consultar y prevenir"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

@@ -1,0 +1,291 @@
+{
+ "slug": "cni2-m6-n1",
+ "step_id": "8af43686-aeff-4eef-a2f3-2072aa7f4c13",
+ "materia": "Ciencias Naturales Integradas II",
+ "titulo": "Aparatos reproductores: órganos y funciones",
+ "sub": "Ciencias Naturales Integradas II · Misión 6 · Nivel 1",
+ "escenas": [
+  {
+   "t": "historia",
+   "voz": [
+    "Juan escucha muchos apodos para las partes íntimas y ya no sabe cuál es cuál.",
+    "En clase pide los nombres reales.",
+    "Conocerlos sirve para entenderse, cuidarse y poder contar si algo molesta. Vamos a verlos."
+   ],
+   "personaje": {
+    "nombre": "Juan",
+    "emoji": "🧑"
+   },
+   "lugar": "📚",
+   "lineas": [
+    "Juan escucha distintos apodos para las partes del cuerpo.",
+    "En clase pide los nombres correctos."
+   ],
+   "titulo": "CON SU NOMBRE",
+   "sub": "conocer para cuidarse"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "La reproducción humana necesita dos células especiales.",
+    "Los *gametos* son los óvulos y los espermatozoides; cada uno lleva la mitad de la información."
+   ],
+   "palabra": "Gametos",
+   "texto": "Células sexuales que aportan cada una la mitad de la información genética",
+   "emoji": "🧬"
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "Empecemos por el aparato femenino.",
+    "Los ovarios maduran óvulos y fabrican hormonas.",
+    "Las trompas de Falopio los conducen; allí puede ocurrir la fecundación.",
+    "El útero es un órgano muscular donde crece un embarazo.",
+    "Y la vagina lo comunica con el exterior."
+   ],
+   "titulo": "APARATO FEMENINO",
+   "columnas": [
+    "Órgano",
+    "Función"
+   ],
+   "filas": [
+    [
+     "Ovarios",
+     "maduran óvulos"
+    ],
+    [
+     "Trompas",
+     "conducen y unen"
+    ],
+    [
+     "Útero",
+     "aloja el embarazo"
+    ],
+    [
+     "Vagina",
+     "canal hacia afuera"
+    ]
+   ]
+  },
+  {
+   "t": "sistema",
+   "voz": [
+    "Ahora el aparato masculino.",
+    "Los testículos producen espermatozoides y testosterona.",
+    "En el epidídimo terminan de madurar y los conductos deferentes los transportan.",
+    "La próstata y las vesículas seminales agregan líquido. El resultado es el semen."
+   ],
+   "titulo": "APARATO MASCULINO",
+   "proceso": {
+    "txt": "Testículos y conductos",
+    "emoji": "⚙️"
+   },
+   "entradas": [
+    {
+     "tipo": "producen",
+     "txt": "espermatozoides"
+    },
+    {
+     "tipo": "aportan",
+     "txt": "líquido seminal"
+    }
+   ],
+   "salidas": [
+    {
+     "tipo": "resultado",
+     "txt": "semen"
+    }
+   ]
+  },
+  {
+   "t": "bloques",
+   "voz": [
+    "Por fuera también hay nombres precisos.",
+    "La vulva es el conjunto externo femenino, con labios y clítoris.",
+    "El pene es el órgano externo por donde salen la orina y el semen.",
+    "El escroto mantiene los testículos un poco más frescos que el resto del cuerpo."
+   ],
+   "titulo": "ÓRGANOS EXTERNOS",
+   "items": [
+    {
+     "cab": "VULVA",
+     "txt": "labios y clítoris"
+    },
+    {
+     "cab": "PENE",
+     "txt": "por él sale la orina y el semen"
+    },
+    {
+     "cab": "ESCROTO",
+     "txt": "mantiene frescos los testículos"
+    }
+   ]
+  },
+  {
+   "t": "venn",
+   "voz": [
+    "Ovarios y testículos se parecen en algo.",
+    "Los ovarios maduran óvulos y fabrican estrógenos.",
+    "Los testículos forman espermatozoides y fabrican testosterona.",
+    "Los dos producen gametos y hormonas, que en la pubertad disparan los cambios."
+   ],
+   "a": "Ovarios",
+   "b": "Testículos",
+   "itemsA": [
+    "óvulos",
+    "estrógenos"
+   ],
+   "itemsB": [
+    "espermatozoides",
+    "testosterona"
+   ],
+   "ambos": [
+    "gametos",
+    "hormonas"
+   ]
+  },
+  {
+   "t": "versus",
+   "voz": [
+    "Cada persona atraviesa la pubertad a su ritmo.",
+    "Algunas empiezan antes y otras después,",
+    "y las dos cosas suelen ser normales.",
+    "Si hay dudas, un profesional de la salud puede orientar."
+   ],
+   "titulo": "RITMOS DISTINTOS",
+   "a": {
+    "txt": "Antes",
+    "emoji": "🌱",
+    "datos": [
+     "normal"
+    ]
+   },
+   "b": {
+    "txt": "Después",
+    "emoji": "🌿",
+    "datos": [
+     "normal"
+    ]
+   },
+   "gana": "empate",
+   "veredicto": "Sin comparaciones"
+  },
+  {
+   "t": "quiz4",
+   "voz": [
+    "Pregunta de colores: ¿cuál de estas partes es un canal interno?",
+    "Mirá las cuatro opciones.",
+    "Es la vagina; la vulva, en cambio, está por fuera."
+   ],
+   "pregunta": "¿Cuál es un canal interno?",
+   "opciones": [
+    "Vagina",
+    "Vulva",
+    "Escroto",
+    "Clítoris"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "texto",
+   "voz": [
+    "Leamos una oración marcando sus partes.",
+    "Primero el órgano: los testículos.",
+    "Después su función: formar espermatozoides.",
+    "Y por último el lugar: dentro del escroto."
+   ],
+   "oracion": "Los testículos forman espermatozoides dentro del escroto",
+   "marcas": [
+    {
+     "desde": 0,
+     "hasta": 1,
+     "etiqueta": "órgano",
+     "color": "teal"
+    },
+    {
+     "desde": 2,
+     "hasta": 3,
+     "etiqueta": "función",
+     "color": "coral"
+    },
+    {
+     "desde": 4,
+     "hasta": 6,
+     "etiqueta": "lugar",
+     "color": "sol"
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores comunes.",
+    "No saber cómo se llama cada parte.",
+    "Compararse con los demás.",
+    "Y callarse ante un dolor por vergüenza: hablar con un adulto de confianza o un profesional es cuidarse."
+   ],
+   "items": [
+    {
+     "mal": "Usar apodos para todo",
+     "bien": "Los nombres reales evitan confusiones"
+    },
+    {
+     "mal": "Compararse con otros cuerpos",
+     "bien": "Cada cuerpo tiene su ritmo"
+    },
+    {
+     "mal": "Aguantar una molestia por vergüenza",
+     "bien": "Contarlo a un adulto de confianza"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Dónde terminan de madurar?",
+    "En el epidídimo."
+   ],
+   "pregunta": "¿Dónde maduran los espermatozoides antes de salir?",
+   "opciones": [
+    "En el epidídimo",
+    "En la próstata",
+    "En la uretra"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos.",
+    "Los *gametos* llevan media información.",
+    "Cada aparato tiene órganos con su tarea.",
+    "La pubertad llega a ritmos distintos.",
+    "Y nombrar bien ayuda a cuidarse.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "GAMETOS",
+     "óvulos y espermatozoides"
+    ],
+    [
+     "FEMENINO",
+     "ovarios, trompas, útero"
+    ],
+    [
+     "MASCULINO",
+     "testículos y conductos"
+    ],
+    [
+     "CUIDADO",
+     "nombres y confianza"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

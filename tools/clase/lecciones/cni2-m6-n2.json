@@ -1,0 +1,287 @@
+{
+ "slug": "cni2-m6-n2",
+ "step_id": "2b9b5c47-5fdc-4370-b2c8-16da427cfbe6",
+ "materia": "Ciencias Naturales Integradas II",
+ "titulo": "El ciclo menstrual y los espermatozoides",
+ "sub": "Ciencias Naturales Integradas II · Misión 6 · Nivel 2",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Mora cuenta que la menstruación se le atrasó una semana.",
+    "Hace poco que le viene y recién empieza a anotar.",
+    "En los primeros años es común que el *ciclo* sea irregular.",
+    "Veamos cómo funciona."
+   ],
+   "contacto": {
+    "nombre": "Mora",
+    "emoji": "👧"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "Se me atrasó la menstruación una semana."
+    },
+    {
+     "yo": true,
+     "txt": "¿Es la primera vez que anotás las fechas?"
+    },
+    {
+     "yo": false,
+     "txt": "Sí, recién empiezo 📅"
+    }
+   ],
+   "titulo": "UN CICLO",
+   "sub": "anotar para conocerse"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "No es solo el sangrado.",
+    "El *ciclo menstrual* incluye todos los cambios que ocurren entre una menstruación y la que sigue."
+   ],
+   "palabra": "Ciclo menstrual",
+   "texto": "Serie de cambios que se repiten en los ovarios y el útero, contados desde un primer día de sangrado hasta el siguiente",
+   "emoji": "📅"
+  },
+  {
+   "t": "ciclo",
+   "voz": [
+    "El ciclo tiene cuatro momentos.",
+    "En la menstruación se desprende la capa interna del útero.",
+    "En la fase folicular madura un óvulo y esa capa vuelve a crecer.",
+    "En la ovulación el óvulo sale del ovario.",
+    "En la fase lútea el útero queda preparado, y si no hay embarazo, todo recomienza."
+   ],
+   "titulo": "CUATRO MOMENTOS",
+   "items": [
+    "Menstruación",
+    "Folicular",
+    "Ovulación",
+    "Lútea"
+   ]
+  },
+  {
+   "t": "bloques",
+   "voz": [
+    "Las hormonas dan las órdenes.",
+    "La FSH, de la hipófisis, hace madurar folículos.",
+    "Un pico de LH provoca la ovulación.",
+    "La progesterona mantiene lista la capa del útero."
+   ],
+   "titulo": "LAS HORMONAS",
+   "items": [
+    {
+     "cab": "FSH",
+     "txt": "madura folículos"
+    },
+    {
+     "cab": "LH",
+     "txt": "provoca la ovulación"
+    },
+    {
+     "cab": "PROGESTERONA",
+     "txt": "sostiene la capa"
+    }
+   ]
+  },
+  {
+   "t": "datoloco",
+   "voz": [
+    "El ciclo se suele explicar con veintiocho días, pero ese número es un promedio.",
+    "En adultas puede ir de veintiuno a treinta y cinco, y en la adolescencia puede variar todavía más."
+   ],
+   "texto": "Veintiocho días es un promedio, no una obligación.",
+   "emoji": "🤯"
+  },
+  {
+   "t": "transforma",
+   "voz": [
+    "En los testículos la producción es continua desde la pubertad.",
+    "Cada célula inicial se divide varias veces.",
+    "Después cada una desarrolla una cola para nadar.",
+    "Termina de madurar en el epidídimo, y todo el proceso lleva más de dos meses."
+   ],
+   "titulo": "DE CÉLULA A ESPERMATOZOIDE",
+   "pasos": [
+    {
+     "txt": "Célula inicial"
+    },
+    {
+     "txt": "Se divide",
+     "nota": "quedan con media información"
+    },
+    {
+     "txt": "Gana cola",
+     "nota": "para nadar"
+    },
+    {
+     "txt": "Madura",
+     "nota": "en el epidídimo"
+    }
+   ]
+  },
+  {
+   "t": "balanza",
+   "voz": [
+    "Comparemos los gametos. Por lo general madura un óvulo en cada ciclo, y es una célula grande.",
+    "Los espermatozoides se fabrican de a millones y son diminutos.",
+    "En cantidad ganan de lejos, pero cada gameto aporta la misma parte: la mitad."
+   ],
+   "izq": {
+    "cab": "ÓVULO",
+    "items": [
+     "uno por ciclo"
+    ]
+   },
+   "der": {
+    "cab": "ESPERMA",
+    "items": [
+     "millones",
+     "muy pequeños",
+     "con cola"
+    ]
+   },
+   "gana": "der"
+  },
+  {
+   "t": "vof",
+   "voz": [
+    "Verdadero o falso: siempre se ovula el día catorce.",
+    "Falso: puede variar de una persona a otra y de un ciclo a otro,",
+    "por eso las fechas solas no sirven para cuidarse."
+   ],
+   "afirmacion": "El día de la ovulación es siempre el 14.",
+   "emoji": "🗓️",
+   "verdadero": false,
+   "explicacion": "Cambia según la persona y el ciclo."
+  },
+  {
+   "t": "escala",
+   "voz": [
+    "Ordenemos largos de ciclo que pueden ser habituales en adultas.",
+    "Veintiuno es de los más cortos. Veintiocho es el que suele usarse de ejemplo.",
+    "Treinta y cinco es de los más largos."
+   ],
+   "titulo": "DISTINTOS LARGOS",
+   "items": [
+    {
+     "txt": "21 días",
+     "emoji": "🔹",
+     "valor": 1
+    },
+    {
+     "txt": "28 días",
+     "emoji": "🔷",
+     "valor": 2
+    },
+    {
+     "txt": "35 días",
+     "emoji": "🟦",
+     "valor": 3
+    }
+   ]
+  },
+  {
+   "t": "texto",
+   "voz": [
+    "Marquemos una oración clave.",
+    "Primero, qué pasa: la ovulación.",
+    "Después, dónde ocurre: en el ovario.",
+    "Y por último, qué la provoca: un pico de LH."
+   ],
+   "oracion": "La ovulación ocurre en el ovario por un pico de LH",
+   "marcas": [
+    {
+     "desde": 0,
+     "hasta": 1,
+     "etiqueta": "qué pasa",
+     "color": "teal"
+    },
+    {
+     "desde": 3,
+     "hasta": 5,
+     "etiqueta": "dónde",
+     "color": "coral"
+    },
+    {
+     "desde": 7,
+     "hasta": 10,
+     "etiqueta": "por qué",
+     "color": "sol"
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Tratar la menstruación como una enfermedad.",
+    "Aguantar un dolor que no deja hacer las cosas, en lugar de consultar.",
+    "Y burlarse: cualquiera puede ayudar con respeto."
+   ],
+   "items": [
+    {
+     "mal": "Creer que menstruar es estar enferma",
+     "bien": "Es un proceso normal"
+    },
+    {
+     "mal": "Calmar un dolor fuerte sin consultar",
+     "bien": "Si impide la rutina, se consulta"
+    },
+    {
+     "mal": "Burlarse de una mancha",
+     "bien": "Se acompaña con respeto"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Qué hormona hace que salga el óvulo?",
+    "La LH."
+   ],
+   "pregunta": "¿Qué hormona dispara la ovulación?",
+   "opciones": [
+    "La LH",
+    "La insulina",
+    "La adrenalina"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos.",
+    "El *ciclo* va de una menstruación a la siguiente.",
+    "En la ovulación sale un óvulo.",
+    "Las hormonas lo coordinan.",
+    "Y los espermatozoides se producen todo el tiempo.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "CICLO",
+     "de sangrado a sangrado"
+    ],
+    [
+     "OVULACIÓN",
+     "sale un óvulo"
+    ],
+    [
+     "HORMONAS",
+     "FSH, LH y otras"
+    ],
+    [
+     "ESPERMA",
+     "producción continua"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

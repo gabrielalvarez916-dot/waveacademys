@@ -1,0 +1,1 @@
+"""Ciencias Naturales Integradas II · Misión 5 · Defensa y salud. Contenido escrito en tools/interactiva/rehacer/naturales2_5_6.py; este archivo solo identifica la misión para el control de clases."""
