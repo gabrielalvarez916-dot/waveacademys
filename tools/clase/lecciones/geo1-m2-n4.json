@@ -1,0 +1,218 @@
+{
+ "slug": "geo1-m2-n4",
+ "step_id": "aaa3da05-41a5-46a3-a304-78cae714955a",
+ "materia": "Geografía I",
+ "titulo": "Mapas actuales y disputas",
+ "sub": "Geografía I · Misión 2 · Nivel 4",
+ "escenas": [
+  {
+   "t": "noticia",
+   "voz": [
+    "Imaginemos una noticia:",
+    "dos países piden ayuda para resolver quién gobierna un territorio.",
+    "Cada uno lleva mapas, tratados y argumentos históricos."
+   ],
+   "cinta": "GINEBRA",
+   "titular": "Dos países piden mediación por un territorio",
+   "bajada": "Cada uno presenta mapas y documentos antiguos",
+   "emoji": "📜",
+   "titulo": "UN LUGAR",
+   "sub": "dos reclamos"
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "Cuatro razones habituales de una disputa.",
+    "Recursos como petróleo, agua o pesca.",
+    "Una posición clave para navegar o defenderse.",
+    "La historia que cada país cuenta sobre el lugar.",
+    "Y la población que vive allí, con sus propias preferencias."
+   ],
+   "titulo": "POR QUÉ SE DISCUTE",
+   "celdas": [
+    {
+     "cab": "RECURSOS",
+     "txt": "agua o pesca"
+    },
+    {
+     "cab": "POSICIÓN",
+     "txt": "paso clave"
+    },
+    {
+     "cab": "HISTORIA",
+     "txt": "viejos tratados"
+    },
+    {
+     "cab": "POBLACIÓN",
+     "txt": "qué quiere"
+    }
+   ]
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "Una cosa es quién administra de hecho un lugar.",
+    "Otra es quién sostiene que le corresponde por derecho.",
+    "Cuando no coinciden,",
+    "el mapa suele marcarlo con líneas punteadas."
+   ],
+   "a": {
+    "cab": "DE HECHO",
+    "texto": "Quién administra.",
+    "emoji": "🏛️"
+   },
+   "b": {
+    "cab": "DE DERECHO",
+    "texto": "Quién reclama.",
+    "emoji": "⚖️"
+   },
+   "signo": "≠",
+   "def": {
+    "cab": "CLAVE",
+    "texto": "Pueden no coincidir"
+   }
+  },
+  {
+   "t": "corrige",
+   "voz": [
+    "Corrijamos lecturas. La línea punteada no es un error,",
+    "suele avisar que hay una disputa.",
+    "Ningún mapa es del todo neutral, porque alguien elige qué mostrar.",
+    "Y un mismo lugar puede tener varios nombres según quién lo nombre."
+   ],
+   "titulo": "LEER UN MAPA",
+   "cambios": [
+    {
+     "antes": "línea punteada: error",
+     "despues": "línea en disputa",
+     "motivo": "Avisa un conflicto"
+    },
+    {
+     "antes": "un mapa es neutral",
+     "despues": "tiene un autor",
+     "motivo": "Elige qué mostrar"
+    },
+    {
+     "antes": "nombre único",
+     "despues": "varios nombres",
+     "motivo": "Según quién habla"
+    }
+   ]
+  },
+  {
+   "t": "flujo",
+   "voz": [
+    "Hay caminos sin violencia. Primero, los países pueden conversar de manera directa.",
+    "Si no avanzan, piden un mediador.",
+    "También pueden acudir a un tribunal internacional.",
+    "Y cumplir la decisión es lo que cierra el conflicto."
+   ],
+   "titulo": "VÍAS PACÍFICAS",
+   "items": [
+    "Diálogo directo",
+    "Un mediador ayuda",
+    "Un tribunal decide",
+    "Se cumple el fallo"
+   ]
+  },
+  {
+   "t": "quiz4",
+   "voz": [
+    "Elegí la respuesta. La región de Cachemira,",
+    "en el sur de Asia, está dividida y reclamada.",
+    "La disputan sobre todo India y Pakistán, y China también administra una parte."
+   ],
+   "pregunta": "¿Qué dos países disputan la región de Cachemira?",
+   "opciones": [
+    "India y Pakistán",
+    "Chile y Perú",
+    "España y Francia",
+    "Japón y Brasil"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "vof",
+   "voz": [
+    "Verdadero o falso: cuando un mapa dibuja un límite, el tema está cerrado. Pensalo.",
+    "Falso: cada país puede publicar mapas con su propio reclamo,",
+    "y por eso conviene comparar fuentes."
+   ],
+   "afirmacion": "Si un mapa dibuja un límite, ya no puede haber discusión.",
+   "emoji": "🗺️",
+   "verdadero": false,
+   "explicacion": "Otro mapa puede mostrarlo distinto."
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Informarse con un solo mapa.",
+    "Pensar que la fuerza es la única salida.",
+    "Y discutir un territorio sin preguntarse qué les pasa a quienes viven en él."
+   ],
+   "items": [
+    {
+     "mal": "Mirar una sola fuente",
+     "bien": "Comparar varias"
+    },
+    {
+     "mal": "Creer que todo se gana peleando",
+     "bien": "Hay vías pacíficas"
+    },
+    {
+     "mal": "Olvidar a los habitantes",
+     "bien": "También importan"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Qué avisa esa línea?",
+    "Una disputa."
+   ],
+   "pregunta": "¿Qué suele indicar una línea punteada en un mapa político?",
+   "opciones": [
+    "Un límite en disputa",
+    "Un río seco",
+    "Una ruta aérea"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos. Antes de practicar, la próxima vez que veas un mapa en las noticias, fijate si tiene líneas punteadas y quién lo publicó.",
+    "Las disputas tienen *varias* causas.",
+    "Administrar no es lo mismo que reclamar.",
+    "Cada mapa tiene autor.",
+    "Y hay salidas pacíficas.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "CAUSAS",
+     "varias"
+    ],
+    [
+     "HECHO",
+     "y derecho"
+    ],
+    [
+     "MAPAS",
+     "con autor"
+    ],
+    [
+     "PAZ",
+     "diálogo"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

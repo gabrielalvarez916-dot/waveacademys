@@ -1,0 +1,229 @@
+{
+ "slug": "geo1-m2-n2",
+ "step_id": "8d8362b9-8ea1-4cb1-9694-9c17992b1430",
+ "materia": "Geografía I",
+ "titulo": "Descolonización y países nuevos",
+ "sub": "Geografía I · Misión 2 · Nivel 2",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Sami quiere saber por qué en varios países africanos se habla francés.",
+    "Le contestan que es una huella de la época colonial.",
+    "Pregunta cuándo terminó.",
+    "Gran parte de ese proceso ocurrió después de 1945."
+   ],
+   "contacto": {
+    "nombre": "Sami",
+    "emoji": "🧑"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "¿Por qué en África se habla francés?"
+    },
+    {
+     "yo": true,
+     "txt": "Por la época colonial 🌍"
+    },
+    {
+     "yo": false,
+     "txt": "¿Y cuándo terminó?"
+    }
+   ],
+   "titulo": "PREGUNTAS",
+   "sub": "que abren la historia"
+  },
+  {
+   "t": "texto",
+   "voz": [
+    "Leamos una oración con atención.",
+    "Primero, quién actúa: las colonias.",
+    "Después, qué hacen: reclaman gobernarse.",
+    "Por último, frente a quién: las potencias que las dominaban."
+   ],
+   "oracion": "Las colonias reclamaron gobernarse sin depender de las potencias europeas",
+   "marcas": [
+    {
+     "desde": 0,
+     "hasta": 1,
+     "etiqueta": "quiénes",
+     "color": "teal"
+    },
+    {
+     "desde": 2,
+     "hasta": 3,
+     "etiqueta": "qué",
+     "color": "coral"
+    },
+    {
+     "desde": 8,
+     "hasta": 9,
+     "etiqueta": "frente a quién",
+     "color": "lila"
+    }
+   ]
+  },
+  {
+   "t": "dilema",
+   "voz": [
+    "Ponete en el lugar de una dirigente de una colonia.",
+    "Podés negociar con la potencia, con un avance lento pero menos violento.",
+    "O podés romper de golpe, con una libertad más rápida y el riesgo de una guerra larga."
+   ],
+   "situacion": "La potencia no quiere irse",
+   "emoji": "⏳",
+   "a": {
+    "txt": "Negociar",
+    "consecuencia": "Lento, con menos choques",
+    "emoji": "🤝"
+   },
+   "b": {
+    "txt": "Romper",
+    "consecuencia": "Rápido y peligroso",
+    "emoji": "🔥"
+   }
+  },
+  {
+   "t": "corrige",
+   "voz": [
+    "Corrijamos frases. Donde dice país descubierto,",
+    "mejor país habitado, porque ya vivían allí pueblos.",
+    "No recibieron la historia de afuera: ya la tenían.",
+    "Y no todo terminó con la independencia, porque quedan huellas económicas y culturales."
+   ],
+   "titulo": "MIRADAS QUE CAMBIAN",
+   "cambios": [
+    {
+     "antes": "país descubierto",
+     "despues": "país habitado",
+     "motivo": "Ya vivían pueblos"
+    },
+    {
+     "antes": "nos dieron historia",
+     "despues": "tenían historia",
+     "motivo": "Existía antes"
+    },
+    {
+     "antes": "todo terminó ya",
+     "despues": "quedan huellas",
+     "motivo": "Economía y lengua"
+    }
+   ]
+  },
+  {
+   "t": "quiz4",
+   "voz": [
+    "Elegí la respuesta.",
+    "¿Cuándo dejó la India de ser colonia británica?",
+    "Fue en 1947, y ese mismo año también nació Pakistán."
+   ],
+   "pregunta": "¿En qué año se independizó la India?",
+   "opciones": [
+    "1947",
+    "1914",
+    "1989",
+    "2001"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "ciclo",
+   "voz": [
+    "Muchas independencias siguieron un recorrido parecido. Crece el descontento.",
+    "Se organizan movimientos y partidos.",
+    "Se presiona con protestas o con armas.",
+    "Y el nuevo país debe construir su gobierno,",
+    "con problemas que abren otra etapa."
+   ],
+   "titulo": "UN RECORRIDO",
+   "items": [
+    "Descontento",
+    "Organización",
+    "Presión",
+    "Nuevo Estado"
+   ]
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "A este proceso lo llamamos *descolonización*.",
+    "Cambió el mapa de Asia y África, y sumó decenas de Estados nuevos en pocas décadas."
+   ],
+   "palabra": "Descolonización",
+   "texto": "Proceso por el cual las colonias dejaron de depender de las potencias y formaron Estados independientes",
+   "emoji": "🌅"
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Imaginar que todo pasó de una vez.",
+    "Suponer que siempre se logró sin violencia, cuando Argelia sufrió una guerra terrible.",
+    "Y contar la libertad como un regalo, sin quienes la pelearon."
+   ],
+   "items": [
+    {
+     "mal": "Creer que fue en un solo día",
+     "bien": "Duró décadas"
+    },
+    {
+     "mal": "Pensar que todas fueron pacíficas",
+     "bien": "Hubo guerras"
+    },
+    {
+     "mal": "Olvidar quiénes lucharon",
+     "bien": "Fueron los pueblos"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Dónde fue sobre todo?",
+    "En Asia y África."
+   ],
+   "pregunta": "¿En qué continentes nacieron muchos Estados tras 1945?",
+   "opciones": [
+    "Asia y África",
+    "Europa y Antártida",
+    "América del Norte"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos. Antes de practicar, mirá las etiquetas de algún producto y buscá su país de origen: muchos son Estados bastante jóvenes.",
+    "La India se independizó en *1947*.",
+    "En 1960 nacieron muchos países africanos.",
+    "Hubo caminos distintos.",
+    "Y quedan huellas.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "1947",
+     "India"
+    ],
+    [
+     "1960",
+     "año de África"
+    ],
+    [
+     "CAMINOS",
+     "distintos"
+    ],
+    [
+     "HUELLAS",
+     "que siguen"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

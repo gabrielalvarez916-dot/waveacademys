@@ -1,0 +1,250 @@
+{
+ "slug": "geo1-m1-n2",
+ "step_id": "c339571c-e1d3-4785-b2f4-48f8bfbbb9fb",
+ "materia": "Geografía I",
+ "titulo": "Estado y nación no son lo mismo",
+ "sub": "Geografía I · Misión 1 · Nivel 2",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Ale cree que Estado y nación son sinónimos.",
+    "Su amiga le dice que no siempre coinciden.",
+    "Ale se sorprende y pide una explicación.",
+    "Vamos a ver en qué se diferencian con casos reales."
+   ],
+   "contacto": {
+    "nombre": "Ale",
+    "emoji": "🧑"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "Estado y nación es lo mismo, ¿no?"
+    },
+    {
+     "yo": true,
+     "txt": "No siempre 🤔"
+    },
+    {
+     "yo": false,
+     "txt": "¿Cómo que no?"
+    }
+   ],
+   "titulo": "DOS PALABRAS",
+   "sub": "que se confunden"
+  },
+  {
+   "t": "venn",
+   "voz": [
+    "El Estado es una organización con gobierno y leyes.",
+    "La nación es un grupo que comparte identidad, historia o cultura.",
+    "Los dos pueden vincularse con un territorio,",
+    "aunque no de la misma manera."
+   ],
+   "a": "ESTADO",
+   "b": "NACIÓN",
+   "itemsA": [
+    "gobierno",
+    "leyes"
+   ],
+   "itemsB": [
+    "identidad",
+    "historia"
+   ],
+   "ambos": [
+    "territorio"
+   ]
+  },
+  {
+   "t": "clasificar",
+   "voz": [
+    "Ordenemos las ideas. El parlamento pertenece a la organización política.",
+    "Una lengua compartida suele unir a una nación. El ejército depende del Estado.",
+    "Las tradiciones forman parte de la identidad de un pueblo."
+   ],
+   "cajas": [
+    {
+     "cab": "ESTADO",
+     "emoji": "🏛️"
+    },
+    {
+     "cab": "NACIÓN",
+     "emoji": "🤝"
+    }
+   ],
+   "fichas": [
+    {
+     "txt": "Parlamento",
+     "caja": 0
+    },
+    {
+     "txt": "Lengua común",
+     "caja": 1
+    },
+    {
+     "txt": "Ejército",
+     "caja": 0
+    },
+    {
+     "txt": "Tradiciones",
+     "caja": 1
+    }
+   ]
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "Miremos un caso grande, el pueblo kurdo.",
+    "Son millones de personas con lengua y cultura en común.",
+    "Viven repartidos sobre todo entre Turquía, Irán, Irak y Siria.",
+    "No tienen un Estado propio que los reúna."
+   ],
+   "titulo": "EL PUEBLO KURDO",
+   "columnas": [
+    "Rasgo",
+    "Situación"
+   ],
+   "filas": [
+    [
+     "Cultura",
+     "compartida"
+    ],
+    [
+     "Vive en",
+     "varios países"
+    ],
+    [
+     "Estado",
+     "propio no tiene"
+    ]
+   ]
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "En Corea, una población con historia y lengua comunes quedó dividida en dos Estados.",
+    "En Suiza pasa al revés:",
+    "un solo Estado reúne comunidades que hablan lenguas distintas.",
+    "La nación y el Estado no siempre tienen los mismos bordes."
+   ],
+   "a": {
+    "cab": "COREA",
+    "texto": "Dos Estados.",
+    "emoji": "✌️"
+   },
+   "b": {
+    "cab": "SUIZA",
+    "texto": "Varias lenguas.",
+    "emoji": "🗣️"
+   },
+   "signo": "≠",
+   "def": {
+    "cab": "CLAVE",
+    "texto": "No siempre coinciden"
+   }
+  },
+  {
+   "t": "balanza",
+   "voz": [
+    "¿Qué une más a una nación? De un lado, compartir la lengua.",
+    "Del otro, sentirse parte de una historia y querer vivir juntos.",
+    "Muchos autores dan más peso a esa voluntad, porque hay naciones que hablan varios idiomas."
+   ],
+   "izq": {
+    "cab": "RASGOS",
+    "items": [
+     "lengua o religión"
+    ]
+   },
+   "der": {
+    "cab": "VOLUNTAD",
+    "items": [
+     "querer convivir"
+    ]
+   },
+   "gana": "der"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Hay países que lo dicen en su constitución. Un *Estado plurinacional* reconoce que en él conviven varios pueblos.",
+    "Bolivia adoptó ese nombre en 2009."
+   ],
+   "palabra": "Estado plurinacional",
+   "texto": "Estado que reconoce en sus leyes que dentro de él conviven varios pueblos o naciones con derechos propios",
+   "emoji": "🌈"
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Imaginar que toda nación tiene su propio país.",
+    "Suponer que en cada país hay una sola identidad.",
+    "Y reducir la nación al idioma, cuando también importa sentirse parte."
+   ],
+   "items": [
+    {
+     "mal": "Creer que cada nación tiene Estado",
+     "bien": "Muchas no lo tienen"
+    },
+    {
+     "mal": "Pensar que hay una sola por país",
+     "bien": "Puede haber varias"
+    },
+    {
+     "mal": "Decir que basta con la lengua",
+     "bien": "Cuenta la voluntad"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Quiénes no tienen Estado?",
+    "El pueblo kurdo."
+   ],
+   "pregunta": "¿Cuál es un ejemplo de nación sin Estado propio?",
+   "opciones": [
+    "El pueblo kurdo",
+    "La población de Japón",
+    "La ciudadanía de Chile"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos. Antes de practicar, pensá de qué grupos te sentís parte y cuáles de esas pertenencias no figuran en ningún mapa.",
+    "El *Estado* organiza.",
+    "La nación comparte identidad.",
+    "Hay naciones sin Estado.",
+    "Y países con varias.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "ESTADO",
+     "organización"
+    ],
+    [
+     "NACIÓN",
+     "identidad"
+    ],
+    [
+     "SIN ESTADO",
+     "kurdos"
+    ],
+    [
+     "VARIAS",
+     "en un país"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}
