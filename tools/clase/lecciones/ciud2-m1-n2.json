@@ -1,0 +1,257 @@
+{
+ "slug": "ciud2-m1-n2",
+ "step_id": "0b6326a4-2f3d-4d06-83aa-2d453c0516ab",
+ "materia": "Ciudadanía II",
+ "titulo": "Debate y votación en el parlamento",
+ "sub": "Ciudadanía II · Misión 1 · Nivel 2",
+ "escenas": [
+  {
+   "t": "historia",
+   "voz": [
+    "Lucía mira por internet una sesión que dura horas.",
+    "Se pregunta por qué no votan y listo.",
+    "El debate tiene un sentido: revisar el texto antes de decidir."
+   ],
+   "personaje": {
+    "nombre": "Lucía",
+    "emoji": "👩"
+   },
+   "lugar": "viendo la sesión por internet",
+   "lineas": [
+    "Discuten hace horas",
+    "¿Por qué no votan y listo?"
+   ],
+   "titulo": "UNA SESIÓN",
+   "sub": "larga y con muchas voces"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "El *debate parlamentario* es la discusión ordenada de un proyecto.",
+    "Cada representante expone argumentos antes de la votación."
+   ],
+   "palabra": "Debate parlamentario",
+   "texto": "Discusión ordenada en la que los representantes exponen argumentos sobre un proyecto antes de votarlo",
+   "emoji": "🗣️"
+  },
+  {
+   "t": "orden",
+   "voz": [
+    "Dentro de una cámara hay un recorrido. Primero, una comisión estudia el proyecto.",
+    "Después redacta un dictamen con su recomendación.",
+    "Luego se discute en el recinto, con todos. Por último se vota."
+   ],
+   "titulo": "EL CAMINO INTERNO",
+   "items": [
+    {
+     "txt": "Comisión",
+     "emoji": "🔍"
+    },
+    {
+     "txt": "Dictamen",
+     "emoji": "📑"
+    },
+    {
+     "txt": "Recinto",
+     "emoji": "🏛️"
+    },
+    {
+     "txt": "Votación",
+     "emoji": "✋"
+    }
+   ],
+   "relato": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "t": "comparar",
+   "voz": [
+    "El Congreso argentino tiene dos cámaras.",
+    "La de origen es la que recibe primero el proyecto.",
+    "La revisora lo estudia después.",
+    "Puede aprobarlo, cambiarlo o rechazarlo."
+   ],
+   "a": {
+    "cab": "CÁMARA DE ORIGEN",
+    "texto": "Donde empieza.",
+    "emoji": "1️⃣"
+   },
+   "b": {
+    "cab": "CÁMARA REVISORA",
+    "texto": "La que revisa.",
+    "emoji": "2️⃣"
+   },
+   "signo": "→",
+   "neutro": {
+    "voz": [
+     "Los parlamentos no son todos iguales.",
+     "Algunos países tienen una sola cámara, donde se discute y se aprueba.",
+     "Otros tienen dos, y una revisa lo que aprobó la otra.",
+     "Eso cambia el recorrido."
+    ],
+    "a": {
+     "cab": "UNA CÁMARA",
+     "texto": "Se discute allí.",
+     "emoji": "1️⃣"
+    },
+    "b": {
+     "cab": "DOS CÁMARAS",
+     "texto": "Una revisa a la otra.",
+     "emoji": "2️⃣"
+    },
+    "signo": "≠",
+    "def": {
+     "cab": "CLAVE",
+     "texto": "Según el país"
+    }
+   },
+   "def": {
+    "cab": "CLAVE",
+    "texto": "Dos miradas"
+   }
+  },
+  {
+   "t": "matriz",
+   "voz": [
+    "Para decidir hacen falta reglas.",
+    "El quórum es el mínimo de presentes para sesionar.",
+    "La mayoría simple es más votos a favor que en contra.",
+    "La mayoría absoluta supera la mitad de todos los miembros.",
+    "Y algunas leyes piden mayorías especiales."
+   ],
+   "titulo": "LAS REGLAS",
+   "celdas": [
+    {
+     "cab": "QUÓRUM",
+     "txt": "mínimo presente"
+    },
+    {
+     "cab": "SIMPLE",
+     "txt": "más a favor"
+    },
+    {
+     "cab": "ABSOLUTA",
+     "txt": "más de la mitad"
+    },
+    {
+     "cab": "ESPECIAL",
+     "txt": "exige más"
+    }
+   ]
+  },
+  {
+   "t": "corrige",
+   "voz": [
+    "Ajustemos tres ideas. Debatir no es pelear,",
+    "sino argumentar y escuchar.",
+    "La comisión no sanciona la ley: la recomienda al pleno.",
+    "Y la oposición no estorba, porque señala problemas y propone cambios."
+   ],
+   "titulo": "IDEAS PARA AFINAR",
+   "cambios": [
+    {
+     "antes": "debatir es pelear",
+     "despues": "es argumentar",
+     "motivo": "Se escuchan razones"
+    },
+    {
+     "antes": "la comisión aprueba la ley",
+     "despues": "la comisión recomienda",
+     "motivo": "Decide el pleno"
+    },
+    {
+     "antes": "oponerse no sirve",
+     "despues": "mejora el control",
+     "motivo": "Aporta otra mirada"
+    }
+   ]
+  },
+  {
+   "t": "vof",
+   "voz": [
+    "Verdadero o falso: con quórum el proyecto queda aprobado.",
+    "Es falso: el quórum solo permite empezar la sesión,",
+    "y después hace falta reunir los votos necesarios."
+   ],
+   "afirmacion": "Si hay quórum, el proyecto ya está aprobado.",
+   "emoji": "🧮",
+   "verdadero": false,
+   "explicacion": "El quórum solo permite sesionar."
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Contar votos de quienes no están.",
+    "Creer que la comisión es un trámite, cuando allí se escuchan especialistas.",
+    "Y pensar que el texto no admite cambios."
+   ],
+   "items": [
+    {
+     "mal": "Creer que vota quien no está",
+     "bien": "Se vota presente"
+    },
+    {
+     "mal": "Pensar que la comisión es inútil",
+     "bien": "Estudia en detalle"
+    },
+    {
+     "mal": "Suponer que no se puede cambiar",
+     "bien": "Se hacen enmiendas"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Qué significa?",
+    "El mínimo de presentes para sesionar."
+   ],
+   "pregunta": "¿Qué es el quórum?",
+   "opciones": [
+    "El mínimo de presentes para sesionar",
+    "La firma del presidente",
+    "El texto del proyecto"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos. Antes de practicar, pensá cómo se decide algo en tu curso y si escuchan argumentos antes de votar.",
+    "La *comisión* estudia.",
+    "El recinto debate el texto.",
+    "El quórum permite sesionar.",
+    "Y la mayoría aprueba, según la regla.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "COMISIÓN",
+     "estudia y dictamina"
+    ],
+    [
+     "RECINTO",
+     "debate"
+    ],
+    [
+     "QUÓRUM",
+     "para sesionar"
+    ],
+    [
+     "MAYORÍA",
+     "para aprobar"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

@@ -1,0 +1,376 @@
+{
+ "slug": "ciud2-m1-n3",
+ "step_id": "e67b6a97-790b-48c4-aa4c-19a96590af29",
+ "materia": "Ciudadanía II",
+ "titulo": "Veto y promulgación",
+ "sub": "Ciudadanía II · Misión 1 · Nivel 3",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Tomi cuenta que el Congreso aprobó un proyecto.",
+    "Su amiga festeja que ya rige.",
+    "Él le aclara que todavía falta algo.",
+    "El Poder Ejecutivo tiene que intervenir antes de que sea obligatorio."
+   ],
+   "contacto": {
+    "nombre": "Tomi",
+    "emoji": "🧑"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "El Congreso aprobó la ley"
+    },
+    {
+     "yo": true,
+     "txt": "Entonces ya rige 🎉"
+    },
+    {
+     "yo": false,
+     "txt": "Falta el Poder Ejecutivo"
+    }
+   ],
+   "titulo": "CASI LEY",
+   "sub": "todavía falta un paso",
+   "neutro": {
+    "voz": [
+     "Tomi cuenta que el parlamento aprobó un proyecto.",
+     "Su amiga festeja que ya rige.",
+     "Él le aclara que todavía falta algo.",
+     "En muchos países el jefe de Estado debe promulgarlo, y siempre hay que publicarlo."
+    ],
+    "contacto": {
+     "nombre": "Tomi",
+     "emoji": "🧑"
+    },
+    "mensajes": [
+     {
+      "yo": false,
+      "txt": "El parlamento aprobó la ley"
+     },
+     {
+      "yo": true,
+      "txt": "Entonces ya rige 🎉"
+     },
+     {
+      "yo": false,
+      "txt": "Falta que se publique"
+     }
+    ],
+    "titulo": "CASI LEY",
+    "sub": "todavía falta un paso"
+   }
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "La *promulgación* es el acto por el que la autoridad aprueba formalmente la ley sancionada.",
+    "Además, ordena que se cumpla."
+   ],
+   "palabra": "Promulgación",
+   "texto": "Acto por el que la autoridad competente aprueba formalmente una ley sancionada y ordena cumplirla",
+   "emoji": "✒️"
+  },
+  {
+   "t": "flujo",
+   "voz": [
+    "El recorrido sigue así. Primero el Congreso sanciona.",
+    "Después el Ejecutivo la promulga.",
+    "Luego se publica en el Boletín Oficial.",
+    "Y recién entonces entra en vigencia, en la fecha que la ley indique."
+   ],
+   "titulo": "DE LA SANCIÓN A LA CALLE",
+   "items": [
+    "Sanción",
+    "Ejecutivo",
+    "Boletín Oficial",
+    "Entra en vigencia"
+   ],
+   "neutro": {
+    "voz": [
+     "El recorrido suele seguir así. Primero el parlamento aprueba.",
+     "Después la autoridad competente la promulga.",
+     "Luego se publica en un diario oficial.",
+     "Y recién entonces entra en vigencia, en la fecha que la propia norma indique."
+    ],
+    "titulo": "DE LA APROBACIÓN A LA CALLE",
+    "items": [
+     "Aprobación",
+     "Promulgación",
+     "Publicación",
+     "Entra en vigencia"
+    ]
+   }
+  },
+  {
+   "t": "venn",
+   "voz": [
+    "El Ejecutivo puede no estar de acuerdo.",
+    "El veto total rechaza el proyecto entero.",
+    "El veto parcial objeta solo algunas partes.",
+    "En los dos casos explica sus objeciones al Congreso."
+   ],
+   "a": "VETO TOTAL",
+   "b": "VETO PARCIAL",
+   "itemsA": [
+    "rechaza todo",
+    "vuelve al Congreso"
+   ],
+   "itemsB": [
+    "objeta una parte",
+    "el resto puede salir"
+   ],
+   "ambos": [
+    "con objeciones"
+   ],
+   "neutro": {
+    "voz": [
+     "En muchos países el jefe de Estado puede oponerse.",
+     "El veto total rechaza el proyecto entero.",
+     "Algunos sistemas permiten objetar solo una parte.",
+     "Por lo general debe explicar sus razones al parlamento."
+    ],
+    "a": "VETO TOTAL",
+    "b": "VETO PARCIAL",
+    "itemsA": [
+     "rechaza todo",
+     "vuelve al parlamento"
+    ],
+    "itemsB": [
+     "objeta una parte",
+     "según el país"
+    ],
+    "ambos": [
+     "con objeciones"
+    ]
+   }
+  },
+  {
+   "t": "dato",
+   "voz": [
+    "Un dato de Argentina. El Ejecutivo tiene diez días útiles para decidir.",
+    "Si no dice nada en ese plazo, el proyecto se considera aprobado."
+   ],
+   "numero": "10",
+   "antes": "El Ejecutivo tiene",
+   "despues": "días útiles para aprobar o vetar; si no dice nada, se considera aprobado.",
+   "emoji": "⏳",
+   "neutro": {
+    "voz": [
+     "Un dato comparado. En varios países, para insistir frente a un veto hacen falta dos tercios de los votos.",
+     "Cada Constitución fija su propia regla."
+    ],
+    "numero": "2/3",
+    "antes": "En varios países hacen falta",
+    "despues": "de los votos para insistir frente a un veto.",
+    "emoji": "⚖️"
+   }
+  },
+  {
+   "t": "clasificar",
+   "voz": [
+    "Clasifiquemos. Un veto total devuelve el proyecto. La promulgación lo hace avanzar.",
+    "Un veto parcial también lo devuelve con observaciones.",
+    "Y el silencio del Ejecutivo, pasado el plazo, lo deja aprobado."
+   ],
+   "cajas": [
+    {
+     "cab": "VUELVE",
+     "emoji": "↩️"
+    },
+    {
+     "cab": "AVANZA",
+     "emoji": "➡️"
+    }
+   ],
+   "fichas": [
+    {
+     "txt": "Veto total",
+     "caja": 0
+    },
+    {
+     "txt": "Promulgación",
+     "caja": 1
+    },
+    {
+     "txt": "Veto parcial",
+     "caja": 0
+    },
+    {
+     "txt": "Silencio de 10 días",
+     "caja": 1
+    }
+   ],
+   "neutro": {
+    "voz": [
+     "Clasifiquemos. Un veto total devuelve el proyecto.",
+     "La promulgación lo hace avanzar. Las objeciones formales también lo devuelven.",
+     "Y la publicación oficial lo acerca a su vigencia."
+    ],
+    "cajas": [
+     {
+      "cab": "VUELVE",
+      "emoji": "↩️"
+     },
+     {
+      "cab": "AVANZA",
+      "emoji": "➡️"
+     }
+    ],
+    "fichas": [
+     {
+      "txt": "Veto total",
+      "caja": 0
+     },
+     {
+      "txt": "Promulgación",
+      "caja": 1
+     },
+     {
+      "txt": "Objeciones formales",
+      "caja": 0
+     },
+     {
+      "txt": "Publicación oficial",
+      "caja": 1
+     }
+    ]
+   }
+  },
+  {
+   "t": "tabla",
+   "voz": [
+    "Los poderes se controlan.",
+    "El Congreso puede insistir con dos tercios en cada cámara.",
+    "El Ejecutivo puede vetar, pero explica por qué.",
+    "Y los jueces pueden revisar si una ley respeta la Constitución al resolver un caso."
+   ],
+   "titulo": "PODER CONTRA PODER",
+   "columnas": [
+    "Poder",
+    "Puede",
+    "Límite"
+   ],
+   "filas": [
+    [
+     "Congreso",
+     "insistir",
+     "2/3"
+    ],
+    [
+     "Ejecutivo",
+     "vetar",
+     "debe explicar"
+    ],
+    [
+     "Judicial",
+     "revisar",
+     "en un caso"
+    ]
+   ],
+   "neutro": {
+    "voz": [
+     "Los poderes se controlan.",
+     "El parlamento puede insistir reuniendo más votos.",
+     "El Ejecutivo puede objetar, pero explica por qué.",
+     "Y en muchos países los jueces pueden revisar si una ley respeta la Constitución."
+    ],
+    "titulo": "PODER CONTRA PODER",
+    "columnas": [
+     "Poder",
+     "Puede",
+     "Límite"
+    ],
+    "filas": [
+     [
+      "Parlamento",
+      "insistir",
+      "más votos"
+     ],
+     [
+      "Ejecutivo",
+      "objetar",
+      "debe explicar"
+     ],
+     [
+      "Judicial",
+      "revisar",
+      "según el país"
+     ]
+    ]
+   }
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Imaginar que un veto cierra siempre el tema.",
+    "Creer que una ley obliga antes de publicarse.",
+    "Y pensar que se puede objetar sin dar razones."
+   ],
+   "items": [
+    {
+     "mal": "Creer que el veto es definitivo",
+     "bien": "Puede haber insistencia"
+    },
+    {
+     "mal": "Pensar que rige al aprobarse",
+     "bien": "Debe publicarse"
+    },
+    {
+     "mal": "Suponer que veta por capricho",
+     "bien": "Debe fundarlo"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Para qué sirve?",
+    "Para devolver el proyecto con objeciones."
+   ],
+   "pregunta": "¿Qué hace el veto?",
+   "opciones": [
+    "Devuelve el proyecto con objeciones",
+    "Publica la ley",
+    "Convoca elecciones"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos. Antes de practicar, pensá por qué conviene que ningún poder decida solo sobre una ley.",
+    "Promulgar es *aprobar*.",
+    "Vetar es objetar.",
+    "Insistir pide más votos.",
+    "Y publicar permite que la ley rija.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "PROMULGAR",
+     "aprobar"
+    ],
+    [
+     "VETAR",
+     "objetar"
+    ],
+    [
+     "INSISTIR",
+     "más votos"
+    ],
+    [
+     "PUBLICAR",
+     "para que rija"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}

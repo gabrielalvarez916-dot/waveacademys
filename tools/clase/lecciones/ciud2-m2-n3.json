@@ -1,0 +1,248 @@
+{
+ "slug": "ciud2-m2-n3",
+ "step_id": "b062845c-6a5c-4aed-9b84-e346a9c2649f",
+ "materia": "Ciudadanía II",
+ "titulo": "Derechos de las minorías",
+ "sub": "Ciudadanía II · Misión 2 · Nivel 3",
+ "escenas": [
+  {
+   "t": "chat",
+   "voz": [
+    "Ian cuenta que su compañera habla guaraní con su familia.",
+    "Su amiga le pregunta si lo usa en la escuela.",
+    "Él dice que a ella le gustaría.",
+    "Las minorías también tienen derecho a su lengua y su cultura."
+   ],
+   "contacto": {
+    "nombre": "Ian",
+    "emoji": "🧑"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "Mi compañera habla guaraní en casa"
+    },
+    {
+     "yo": true,
+     "txt": "¿Y en la escuela?"
+    },
+    {
+     "yo": false,
+     "txt": "Le gustaría usarlo también"
+    }
+   ],
+   "titulo": "VARIAS LENGUAS",
+   "sub": "en la misma aula"
+  },
+  {
+   "t": "definicion",
+   "voz": [
+    "Llamamos *minoría* a un grupo que comparte rasgos,",
+    "como la lengua o el origen, y tiene menos número o menos poder que el resto."
+   ],
+   "palabra": "Minoría",
+   "texto": "Grupo de personas que comparte rasgos como lengua, religión u origen y es menor en número o en poder que el resto",
+   "emoji": "👥"
+  },
+  {
+   "t": "dilema",
+   "voz": [
+    "Una escuela recibe estudiantes que hablan otra lengua.",
+    "Puede pedir que usen solo el idioma mayoritario, con el riesgo de que pierdan el suyo.",
+    "O puede sumar materiales en las dos lenguas, con más trabajo para organizarlo."
+   ],
+   "situacion": "Dos lenguas en el aula",
+   "emoji": "🏫",
+   "a": {
+    "txt": "Solo una",
+    "consecuencia": "Se pierde la otra",
+    "emoji": "🔇"
+   },
+   "b": {
+    "txt": "Las dos",
+    "consecuencia": "Más organización",
+    "emoji": "🗣️"
+   }
+  },
+  {
+   "t": "antesdespues",
+   "voz": [
+    "Hay dos caminos que se complementan. No discriminar es dar el mismo trato.",
+    "Las acciones propias suman apoyos para que quienes partieron en desventaja puedan ejercer sus derechos."
+   ],
+   "titulo": "DOS MANERAS DE PROTEGER",
+   "sub": "se complementan",
+   "antes": {
+    "cab": "NO DISCRIMINAR",
+    "txt": "Mismo trato.",
+    "emoji": "⚖️"
+   },
+   "despues": {
+    "cab": "ACCIONES PROPIAS",
+    "txt": "Apoyo extra.",
+    "emoji": "🤝"
+   }
+  },
+  {
+   "t": "corrige",
+   "voz": [
+    "Revisemos tres ideas. No son privilegios,",
+    "sino formas de alcanzar la igualdad.",
+    "La mayoría no puede quitar derechos básicos.",
+    "Y una minoría se define por su posición, no solo por la cantidad."
+   ],
+   "titulo": "MÁS PRECISIÓN",
+   "cambios": [
+    {
+     "antes": "derechos de minoría son privilegios",
+     "despues": "buscan igualdad",
+     "motivo": "Compensan barreras"
+    },
+    {
+     "antes": "la mayoría decide todo",
+     "despues": "hay derechos que no se votan",
+     "motivo": "Protegen a cada uno"
+    },
+    {
+     "antes": "minoría es siempre poca gente",
+     "despues": "también es poco poder",
+     "motivo": "Importa la posición"
+    }
+   ]
+  },
+  {
+   "t": "pistas",
+   "voz": [
+    "¿Qué grupo es? Primera pista,",
+    "ya vivía en el territorio antes de que se formara el Estado.",
+    "Segunda, tiene lenguas y saberes propios.",
+    "Tercera,",
+    "la Constitución argentina reconoce su preexistencia desde 1994."
+   ],
+   "problema": "¿Qué grupo es?",
+   "pistas": [
+    "Estaban antes",
+    "Lenguas propias",
+    "Reconocidos en 1994"
+   ],
+   "respuesta": "Los pueblos indígenas",
+   "neutro": {
+    "voz": [
+     "¿Qué grupo es? Primera pista,",
+     "ya vivía en el territorio antes de que se formara el Estado.",
+     "Segunda, tiene lenguas y saberes propios.",
+     "Tercera,",
+     "en 2007 las Naciones Unidas aprobaron una declaración sobre sus derechos."
+    ],
+    "problema": "¿Qué grupo es?",
+    "pistas": [
+     "Estaban antes",
+     "Lenguas propias",
+     "Declaración de 2007"
+    ],
+    "respuesta": "Los pueblos indígenas"
+   }
+  },
+  {
+   "t": "texto",
+   "voz": [
+    "Las personas con discapacidad también reclaman accesibilidad.",
+    "Primero, quién actúa: la escuela.",
+    "Después, la medida: una rampa.",
+    "Y por último, el objetivo de que todos puedan entrar."
+   ],
+   "oracion": "La escuela sumó una rampa para que todos puedan entrar",
+   "marcas": [
+    {
+     "desde": 0,
+     "hasta": 1,
+     "etiqueta": "quién",
+     "color": "coral"
+    },
+    {
+     "desde": 2,
+     "hasta": 4,
+     "etiqueta": "acción",
+     "color": "teal"
+    },
+    {
+     "desde": 7,
+     "hasta": 9,
+     "etiqueta": "para qué",
+     "color": "lila"
+    }
+   ]
+  },
+  {
+   "t": "errores",
+   "voz": [
+    "Tres errores.",
+    "Pensar que el tema es ajeno.",
+    "Decidir sobre un grupo sin escucharlo.",
+    "Y creer que todos sus integrantes opinan lo mismo."
+   ],
+   "items": [
+    {
+     "mal": "Creer que no afecta al resto",
+     "bien": "La convivencia es de todos"
+    },
+    {
+     "mal": "Hablar por el grupo sin preguntar",
+     "bien": "Hay que consultar"
+    },
+    {
+     "mal": "Suponer que todos piensan igual",
+     "bien": "Son personas distintas"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "voz": [
+    "Pregunta final.",
+    "¿Qué buscan?",
+    "Igualdad real."
+   ],
+   "pregunta": "¿Qué buscan los derechos de las minorías?",
+   "opciones": [
+    "Igualdad real para ejercer derechos",
+    "Quitar derechos a la mayoría",
+    "Que todos hablen igual"
+   ],
+   "correcta": 0
+  },
+  {
+   "t": "resumen",
+   "voz": [
+    "Repasemos. Antes de practicar, mirá tu escuela y pensá quién podría quedar afuera de una actividad y cómo evitarlo.",
+    "Una *minoría* tiene menos poder.",
+    "No se discrimina.",
+    "Los apoyos permiten participar.",
+    "Y hay que consultar.",
+    "¡A practicar!"
+   ],
+   "items": [
+    [
+     "MINORÍA",
+     "menos poder"
+    ],
+    [
+     "IGUAL TRATO",
+     "sin discriminar"
+    ],
+    [
+     "APOYOS",
+     "para participar"
+    ],
+    [
+     "ESCUCHAR",
+     "consultar"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   }
+  }
+ ]
+}
