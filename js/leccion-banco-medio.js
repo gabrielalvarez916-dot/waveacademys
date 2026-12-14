@@ -3795,6 +3795,105 @@
     elegir(el, api, function () { var a = QG3[N.rot(QG3.length, u)], g = a[2]; return { cons: 'NINA RESPONDIÓ LA CLAVE DE ' + (a[0] === 'TIBURÓN' || a[0] === 'SAPO' ? 'EL ' : 'LA ') + a[0] + '. ¿QUÉ ES?', html: '<div class="md-emo">' + a[1] + '</div>' + QGP3.slice(0, g + 1).map(function (q, i) { return card(q + ' ' + (i === g ? 'SÍ' : 'NO')); }).join(''), ops: ['🐟 UN PEZ', '🐸 UN ANFIBIO', '🦎 UN REPTIL'], ok: ['🐟 UN PEZ', '🐸 UN ANFIBIO', '🦎 UN REPTIL'][g], ayuda: 'BRANQUIAS: PEZ. PIEL HÚMEDA: ANFIBIO. PIEL SECA CON ESCAMAS: REPTIL.', bien: '¡SÍ! ' + ['UN PEZ', 'UN ANFIBIO', 'UN REPTIL'][g] + '.' }; });
   } };
 
+  // ================= NATURALES 3.º · misión 4: aves y mamíferos (VARIANTE: p.r === 'n' = alumnos de otros países) =================
+  function aveD4(k, on) { var col = function (i) { return on === i ? '#FF7043' : '#90CAF9'; }, s = '<svg viewBox="0 0 300 180" class="md-svg" style="max-width:300px"><rect width="300" height="180" rx="14" fill="#F1F8E9"/>';
+    s += '<ellipse cx="150" cy="95" rx="62" ry="40" fill="' + col(0) + '" stroke="#1565C0" stroke-width="3"/><circle cx="212" cy="62" r="24" fill="' + col(0) + '" stroke="#1565C0" stroke-width="3"/><circle cx="220" cy="56" r="4" fill="#000"/>';
+    if (k >= 1) for (var i = 0; i < 3; i++) s += '<path d="M' + (112 + i * 22) + ' 85 q10 12 20 0" fill="none" stroke="' + (on === 1 ? '#BF360C' : '#1565C0') + '" stroke-width="2.5"/>';
+    if (k >= 2) s += '<path d="M120 80 Q90 20 160 30 Q150 60 175 82 Z" fill="' + col(2) + '" stroke="#1565C0" stroke-width="3"/>';
+    if (k >= 3) s += '<path d="M234 58 L268 66 L234 72 Z" fill="' + (on === 3 ? '#FF7043' : '#FFB300') + '" stroke="#E65100" stroke-width="2"/>';
+    if (k >= 4) s += '<path d="M135 132 L130 165 M130 165 L120 170 M130 165 L140 170 M165 132 L170 165 M170 165 L160 170 M170 165 L180 170" stroke="' + (on === 4 ? '#FF7043' : '#E65100') + '" stroke-width="4" fill="none"/>';
+    return s + '</svg>'; }
+  var AVE4 = [['PLUMAS', 'TODO SU CUERPO ESTÁ CUBIERTO DE <b>PLUMAS</b>: LAS ABRIGAN', 'ABRIGAN SU CUERPO'], ['ALAS', 'EN LUGAR DE BRAZOS TIENEN DOS <b>ALAS</b>', 'EN LUGAR DE BRAZOS'], ['PICO', 'NO TIENEN DIENTES: COMEN CON SU <b>PICO</b>', 'COMEN CON ÉL, SIN DIENTES'], ['DOS PATAS', 'CAMINAN Y SE PARAN SOBRE <b>DOS PATAS</b>', 'SE PARAN SOBRE ELLAS']];
+  M.ave_partes = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: aveD4(0), txt: 'LAS <b>AVES</b> SON VERTEBRADOS. MIREMOS QUÉ TIENEN TODAS.' }];
+      AVE4.forEach(function (q, k) { P.push({ vis: aveD4(k + 1, k + 1), txt: (k + 1) + '. ' + q[1] + '.' }); });
+      P.push({ vis: aveD4(4) + card('🪶 SUS HUESOS SON HUECOS Y LIVIANOS'), txt: 'SUS HUESOS SON <b>LIVIANOS</b>: ESO LAS AYUDA A VOLAR.' });
+      P.push({ vis: '<div class="md-emo">🐧🐔</div>' + card('🐧 ALGUNAS AVES NO VUELAN'), txt: 'OJO: EL PINGÜINO NO VUELA Y LA GALLINA VUELA MUY POCO, PERO <b>SON AVES</b>.' }); return P; });
+  } };
+  M.ave_partes_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = AVE4[N.rot(AVE4.length, u)]; return { cons: 'PISTA: «' + q[2] + '». ¿QUÉ PARTE DEL AVE ES?', html: aveD4(4), ops: AVE4.map(function (x) { return x[0]; }), ok: q[0], ayuda: 'PLUMAS, ALAS, PICO Y DOS PATAS: PENSÁ PARA QUÉ SIRVE CADA UNA.', bien: '¡SÍ! ' + q[0] + '.' }; });
+  } };
+  var PIC4 = [['GORRIÓN', '🐦', 'CORTO Y FUERTE', 'SEMILLAS', 'PARA ROMPER SEMILLAS DURAS'], ['COLIBRÍ', '🐦', 'LARGO Y FINITO', 'NÉCTAR DE LAS FLORES', 'PARA METERLO ADENTRO DE LAS FLORES'], ['ÁGUILA', '🦅', 'CURVO CON GANCHO', 'CARNE', 'PARA CORTAR LA CARNE'], ['PATO', '🦆', 'ANCHO Y CHATO', 'PLANTITAS DEL AGUA', 'PARA COLAR EL AGUA']];
+  M.pico_comida = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('a', 'Ave', PIC4.map(function (x, i) { return [i, x[0]]; }), 0), function (o) { var a = PIC4[+(o.a || 0)] || PIC4[0];
+      return [{ vis: '<div class="md-emo">' + a[1] + '</div><p class="md-big">' + a[0] + '</p>', txt: 'LAS AVES NO TIENEN DIENTES. MIRÁ EL <b>PICO</b> DEL ' + a[0] + '.' },
+        { vis: '<div class="md-emo">' + a[1] + '</div>' + card('👄 PICO ' + a[2]), txt: 'SU PICO ES <b>' + a[2] + '</b>.' },
+        { vis: '<div class="md-emo">' + a[1] + '</div>' + card('👄 PICO ' + a[2]) + card('🍽️ COME ' + a[3]), txt: 'COME <b>' + a[3] + '</b>: ' + a[4] + '.' },
+        { vis: fila(PIC4.map(function (x) { return ficha(x[1], x[0] + ': ' + x[3], x === a ? 'on' : ''); }).join('')) + card('🔎 EL PICO DEPENDE DE LO QUE COME'), txt: 'CADA PICO SIRVE PARA <b>SU COMIDA</b>.' }]; });
+  } };
+  M.pico_comida_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var a = PIC4[N.rot(PIC4.length, u)]; return { cons: 'UN AVE TIENE EL PICO <b>' + a[2] + '</b>. ¿QUÉ COME?', html: '<div class="md-emo">🐦❔</div>', ops: mezclar(PIC4.map(function (x) { return x[3]; })), ok: a[3], ayuda: 'CORTO: SEMILLAS. LARGO: NÉCTAR. GANCHO: CARNE. CHATO: AGUA.', bien: '¡SÍ! ' + a[4] + '.' }; });
+  } };
+  var MAM4 = [['PERRO', '🐕', 'TIENE PELO EN TODO EL CUERPO'], ['VACA', '🐄', 'TIENE PELO CORTITO'], ['BALLENA', '🐋', 'VIVE EN EL MAR, PERO SALE A RESPIRAR AIRE'], ['MURCIÉLAGO', '🦇', 'VUELA, PERO TIENE PELO Y NO PLUMAS']];
+  var MRA4 = [['🦁', 'PELOS', 'SU CUERPO TIENE <b>PELOS</b>'], ['🍼', 'LECHE', 'SUS CRÍAS TOMAN <b>LECHE</b> DE LA MAMÁ'], ['🤰', 'NACEN DE LA PANZA', 'LAS CRÍAS SE FORMAN EN LA <b>PANZA</b> DE LA MAMÁ'], ['🫁', 'PULMONES', 'RESPIRAN AIRE CON <b>PULMONES</b>']];
+  M.mamifero_rasgos = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('a', 'Animal', MAM4.map(function (x, i) { return [i, x[1] + ' ' + x[0]]; }), 0), function (o) { var a = MAM4[+(o.a || 0)] || MAM4[0];
+      var P = [{ vis: '<div class="md-emo">' + a[1] + '</div>', txt: (a[0] === 'PERRO' || a[0] === 'MURCIÉLAGO' ? 'EL ' : 'LA ') + a[0] + ' ES UN <b>MAMÍFERO</b>. ' + a[2] + '.' }];
+      MRA4.forEach(function (q, k) { P.push({ vis: '<div class="md-emo">' + a[1] + '</div>' + fila(MRA4.slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')), txt: (k + 1) + '. ' + q[2] + '.' }); });
+      P.push({ vis: fila(MAM4.map(function (x) { return ficha(x[1], x[0]); }).join('')) + card('🍼 MAMÍFERO: SUS CRÍAS TOMAN LECHE'), txt: 'SE LLAMAN MAMÍFEROS PORQUE LAS CRÍAS <b>MAMAN</b> LECHE.' }); return P; });
+  } };
+  var MX4 = [['🐋 BALLENA', 0], ['🦇 MURCIÉLAGO', 0], ['🐬 DELFÍN', 0], ['🐄 VACA', 0], ['🐈 GATO', 0], ['🐒 MONO', 0], ['🦈 TIBURÓN', 1], ['🐧 PINGÜINO', 1], ['🐔 GALLINA', 1], ['🐸 RANA', 1], ['🦎 LAGARTO', 1], ['🦅 ÁGUILA', 1]];
+  M.mamifero_rasgos_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(MX4.filter(function (x) { return !x[1]; })).slice(0, 3).concat(mezclar(MX4.filter(function (x) { return x[1]; })).slice(0, 3)); return { tit: '¿ES UN MAMÍFERO? PENSÁ: ¿SUS CRÍAS TOMAN LECHE?', cajas: ['🍼 MAMÍFERO', '❌ NO ES MAMÍFERO'], items: mezclar(it).map(function (x, i) { return { v: 'm' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+  var CRI4 = [['VACA', '🐄', 'TERNERO', '🐮'], ['PERRO', '🐕', 'CACHORRO', '🐶'], ['CABALLO', '🐎', 'POTRILLO', '🐴'], ['OVEJA', '🐑', 'CORDERO', '🐑'], ['GATO', '🐈', 'GATITO', '🐱']];
+  M.cria_leche = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('a', 'Mamá', CRI4.map(function (x, i) { return [i, x[0]]; }), 0), function (o) { var a = CRI4[+(o.a || 0)] || CRI4[0];
+      return [{ vis: '<div class="md-emo">' + a[1] + '</div>', txt: 'LA CRÍA SE FORMA DENTRO DE LA PANZA DE LA MAMÁ.' },
+        { vis: '<div class="md-emo">' + a[1] + a[3] + '</div>' + card('👶 NACE ' + (a[2] === 'GATITO' ? 'EL ' : 'EL ') + a[2]), txt: 'NACE LA CRÍA: SE LLAMA <b>' + a[2] + '</b>.' },
+        { vis: '<div class="md-emo">' + a[1] + a[3] + '🍼</div>' + card('🍼 TOMA LECHE DE SU MAMÁ'), txt: 'AL PRINCIPIO SOLO TOMA <b>LECHE</b> DE SU MAMÁ: ASÍ CRECE.' },
+        { vis: '<div class="md-emo">' + a[1] + '🛡️' + a[3] + '</div>' + card('💛 SU MAMÁ LA CUIDA'), txt: 'LA MAMÁ LA <b>CUIDA</b> Y LA PROTEGE HASTA QUE PUEDE ARREGLARSE SOLA.' },
+        { vis: fila(CRI4.map(function (x) { return ficha(x[3], x[2], x === a ? 'on' : ''); }).join('')) + card('🍼 TODAS LAS CRÍAS DE MAMÍFERO TOMAN LECHE'), txt: 'CADA CRÍA TIENE SU NOMBRE, Y <b>TODAS</b> TOMAN LECHE.' }]; });
+  } };
+  M.cria_leche_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var a = CRI4[N.rot(CRI4.length, u)]; return { cons: '¿CÓMO SE LLAMA LA CRÍA DE ' + (a[0] === 'PERRO' || a[0] === 'GATO' || a[0] === 'CABALLO' ? 'EL ' : 'LA ') + a[0] + '?', html: '<div class="md-emo">' + a[1] + '🍼</div>', ops: mezclar([a[2]].concat(mezclar(CRI4.filter(function (x) { return x !== a; })).slice(0, 2).map(function (x) { return x[2]; }))), ok: a[2], ayuda: 'VACA: TERNERO. PERRO: CACHORRO. CABALLO: POTRILLO. OVEJA: CORDERO. GATO: GATITO.', bien: '¡SÍ! EL ' + a[2] + ' TOMA LECHE DE SU MAMÁ.' }; });
+  } };
+  var PEL4 = { a: [['YAGUARETÉ', '🐆', 'LA SELVA', 'TALAN LOS ÁRBOLES DE LA SELVA DONDE VIVE'], ['OSO HORMIGUERO', '🐾', 'LOS PASTIZALES Y LOS BOSQUES', 'QUEMAN LOS CAMPOS Y LO ATROPELLAN EN LAS RUTAS'], ['HUEMUL', '🦌', 'LAS MONTAÑAS DEL SUR', 'LO CAZAN Y LE QUITAN SU LUGAR'], ['CARDENAL AMARILLO', '🐦', 'LOS MONTES', 'LO ATRAPAN PARA VENDERLO EN JAULAS']],
+    n: [['JAGUAR', '🐆', 'LA SELVA', 'TALAN LOS ÁRBOLES DE LA SELVA DONDE VIVE'], ['OSO HORMIGUERO', '🐾', 'LOS PASTIZALES Y LOS BOSQUES', 'QUEMAN LOS CAMPOS Y LO ATROPELLAN EN LAS RUTAS'], ['CÓNDOR', '🦅', 'LAS MONTAÑAS', 'LO ENVENENAN Y LE QUITAN SU LUGAR'], ['GUACAMAYO', '🦜', 'LA SELVA', 'LO ATRAPAN PARA VENDERLO EN JAULAS']] };
+  var CAU4 = ['🪓 TALAN SU SELVA', '🔥 QUEMAN SU LUGAR', '🎯 LO CAZAN', '🪤 LO ATRAPAN PARA VENDERLO'];
+  M.peligro_causas = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var L = PEL4[p && p.r === 'n' ? 'n' : 'a'];
+    escena(el, sel('a', 'Animal', L.map(function (x, i) { return [i, x[0]]; }), 0), function (o) { var a = L[+(o.a || 0)] || L[0];
+      return [{ vis: '<div class="md-emo">' + a[1] + '</div><p class="md-big">' + a[0] + '</p>', txt: 'EL ' + a[0] + ' ES UN ANIMAL <b>EN PELIGRO</b>: QUEDAN MUY POCOS.' },
+        { vis: '<div class="md-emo">' + a[1] + '</div>' + card('🏞️ VIVE EN ' + a[2]), txt: 'VIVE EN <b>' + a[2] + '</b>.' },
+        { vis: '<div class="md-emo">' + a[1] + '⚠️</div>' + card('⚠️ ' + a[3]), txt: '¿POR QUÉ HAY POCOS? ' + a[3] + '.' },
+        { vis: fila(L.map(function (x) { return ficha(x[1], x[0], x === a ? 'on' : ''); }).join('')) + card('⚠️ LAS PERSONAS LOS PONEN EN PELIGRO… Y PUEDEN AYUDARLOS'), txt: 'CASI SIEMPRE, EL PELIGRO VIENE DE LO QUE HACEMOS <b>LAS PERSONAS</b>.' }]; });
+  } };
+  M.peligro_causas_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, Q = [['TALAN LOS ÁRBOLES DE LA SELVA', '🪓 TALAN SU SELVA'], ['HAY INCENDIOS EN EL CAMPO', '🔥 QUEMAN SU LUGAR'], ['SALEN CON ESCOPETAS A BUSCARLO', '🎯 LO CAZAN'], ['LO ENCIERRAN EN UNA JAULA PARA VENDERLO', '🪤 LO ATRAPAN PARA VENDERLO']];
+    elegir(el, api, function () { var q = Q[N.rot(Q.length, u)]; return { cons: '«' + q[0] + '». ¿QUÉ PELIGRO ES?', html: '<div class="md-emo">⚠️</div>', ops: CAU4, ok: q[1], ayuda: 'PENSÁ QUÉ LE HACEN AL ANIMAL O AL LUGAR DONDE VIVE.', bien: '¡SÍ! ' + q[1].slice(q[1].indexOf(' ') + 1) + '.' }; });
+  } };
+  var CUI4 = [['🏞️', 'PARQUES NACIONALES', 'LUGARES CUIDADOS DONDE NO SE PUEDE CAZAR NI TALAR'], ['🚫🎯', 'NO CAZAR', 'HAY LEYES QUE PROHÍBEN CAZAR ANIMALES EN PELIGRO'], ['🚫🪤', 'NO COMPRAR ANIMALES SILVESTRES', 'LOS ANIMALES DEL MONTE NO SON MASCOTAS'], ['🗑️', 'NO TIRAR BASURA', 'LA BASURA ENSUCIA SU LUGAR Y LOS LASTIMA']];
+  M.cuidar_fauna = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🐆💛</div>', txt: '¿CÓMO PODEMOS <b>AYUDAR</b> A LOS ANIMALES EN PELIGRO?' }];
+      CUI4.forEach(function (q, k) { P.push({ vis: fila(CUI4.slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')), txt: (k + 1) + '. <b>' + q[1] + '</b>: ' + q[2] + '.' }); });
+      P.push({ vis: fila(CUI4.map(function (x) { return ficha(x[0], x[1]); }).join('')) + card('🤝 TODOS PODEMOS CUIDAR A LOS ANIMALES'), txt: 'SI CUIDAMOS SU LUGAR, LOS ANIMALES <b>PUEDEN VOLVER A SER MÁS</b>.' }); return P; });
+  } };
+  var CX4 = [['🏞️ CREAR UN PARQUE NACIONAL', 0], ['🗑️ JUNTAR LA BASURA DEL CAMPO', 0], ['🌳 PLANTAR ÁRBOLES', 0], ['📢 CONTAR LO QUE APRENDISTE', 0], ['🪓 TALAR LA SELVA', 1], ['🔥 PRENDER FUEGO EN EL CAMPO', 1], ['🪤 COMPRAR UN PÁJARO SILVESTRE', 1], ['🎯 CAZAR ANIMALES', 1]];
+  M.cuidar_fauna_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(CX4.filter(function (x) { return !x[1]; })).slice(0, 3).concat(mezclar(CX4.filter(function (x) { return x[1]; })).slice(0, 3)); return { tit: '¿AYUDA O PERJUDICA A LOS ANIMALES?', cajas: ['💚 AYUDA', '⚠️ PERJUDICA'], items: mezclar(it).map(function (x, i) { return { v: 'c' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+  var CAM4 = [['🧥 CUBIERTA', 'PLUMAS', 'PELOS'], ['👄 BOCA', 'PICO', 'DIENTES'], ['👶 CRÍAS', 'NACEN DE UN HUEVO', 'NACEN DE LA PANZA Y TOMAN LECHE'], ['🫁 RESPIRAN', 'CON PULMONES', 'CON PULMONES']];
+  function camD4(k, on) { return '<table style="margin:0 auto;border-collapse:collapse;background:#fff;font-weight:800;font-size:13px"><tr><th style="border:3px solid #455A64;padding:5px;background:#C8E6C9"></th><th style="border:3px solid #455A64;padding:5px;background:#C8E6C9">🐦 AVES</th><th style="border:3px solid #455A64;padding:5px;background:#C8E6C9">🐕 MAMÍFEROS</th></tr>' + CAM4.map(function (r, i) { return '<tr' + (i === on ? ' style="background:#FFF59D"' : '') + '><td style="border:3px solid #455A64;padding:5px">' + r[0] + '</td><td style="border:3px solid #455A64;padding:5px">' + (i < k ? r[1] : '') + '</td><td style="border:3px solid #455A64;padding:5px">' + (i < k ? r[2] : '') + '</td></tr>'; }).join('') + '</table>'; }
+  M.comparo_am = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: camD4(0), txt: 'NINA COMPARA <b>AVES</b> Y <b>MAMÍFEROS</b> EN UN CUADRO.' }];
+      CAM4.forEach(function (r, k) { P.push({ vis: camD4(k + 1, k), txt: r[0].slice(r[0].indexOf(' ') + 1) + ': AVES, ' + r[1] + '; MAMÍFEROS, ' + r[2] + '.' + (r[1] === r[2] ? ' <b>¡IGUALES!</b>' : '') }); });
+      P.push({ vis: camD4(4) + card('🦴🌡️ LOS DOS: VERTEBRADOS Y DE CUERPO SIEMPRE CALENTITO'), txt: 'LOS DOS SON VERTEBRADOS Y MANTIENEN SU CUERPO <b>CALENTITO</b>, AUNQUE HAGA FRÍO.' }); return P; });
+  } };
+  var CMX4 = [['TIENE PLUMAS', 0], ['SUS CRÍAS TOMAN LECHE', 1], ['TIENE PICO Y NO TIENE DIENTES', 0], ['TIENE PELOS', 1], ['SUS CRÍAS NACEN DE UN HUEVO CON CÁSCARA', 0], ['SUS CRÍAS NACEN DE LA PANZA DE LA MAMÁ', 1]];
+  M.comparo_am_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = CMX4[N.rot(CMX4.length, u)]; return { cons: 'PISTA: «' + q[0] + '». ¿ES AVE O MAMÍFERO?', html: camD4(4), ops: ['🐦 AVE', '🐕 MAMÍFERO'], ok: q[1] ? '🐕 MAMÍFERO' : '🐦 AVE', ayuda: 'BUSCÁ LA PISTA EN EL CUADRO.', bien: '¡SÍ! ' + (q[1] ? 'MAMÍFERO' : 'AVE') + '.' }; });
+  } };
+  var RAR4 = [['MURCIÉLAGO', '🦇', 'VUELA COMO UN PÁJARO', 'TIENE PELOS Y SUS CRÍAS TOMAN LECHE', 1], ['PINGÜINO', '🐧', 'NADA Y NO VUELA', 'TIENE PLUMAS Y PONE HUEVOS', 0], ['BALLENA', '🐋', 'VIVE EN EL MAR COMO UN PEZ', 'RESPIRA AIRE Y SUS CRÍAS TOMAN LECHE', 1], ['DELFÍN', '🐬', 'NADA COMO UN PEZ', 'RESPIRA AIRE Y SUS CRÍAS TOMAN LECHE', 1], ['GALLINA', '🐔', 'CASI NO VUELA', 'TIENE PLUMAS Y PONE HUEVOS', 0]];
+  M.casos_raros = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('a', 'Animal', RAR4.map(function (x, i) { return [i, x[1] + ' ' + x[0]]; }), 0), function (o) { var a = RAR4[+(o.a || 0)] || RAR4[0];
+      return [{ vis: '<div class="md-emo">' + a[1] + '❔</div>', txt: '¡CUIDADO CON LAS TRAMPAS! ' + (/^(BALLENA|GALLINA)$/.test(a[0]) ? 'LA ' : 'EL ') + a[0] + ' ' + a[2] + '.' },
+        { vis: '<div class="md-emo">' + a[1] + '</div>' + card('🤔 ' + a[2] + '… ¿ENGAÑA?'), txt: 'LO QUE HACE PUEDE <b>ENGAÑARNOS</b>. NO ALCANZA CON MIRAR CÓMO SE MUEVE.' },
+        { vis: '<div class="md-emo">' + a[1] + '</div>' + card('🔎 ' + a[3]), txt: 'MIRAMOS CÓMO ES SU CUERPO Y SUS CRÍAS: ' + a[3] + '.' },
+        { vis: '<div class="md-emo">' + a[1] + '</div>' + card(a[4] ? '🍼 ES UN MAMÍFERO' : '🪶 ES UN AVE'), txt: '¡ES ' + (a[4] ? 'UN <b>MAMÍFERO</b>' : 'UN <b>AVE</b>') + '!' }]; });
+  } };
+  M.casos_raros_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var a = RAR4[N.rot(RAR4.length, u)]; return { cons: (/^(BALLENA|GALLINA)$/.test(a[0]) ? 'LA ' : 'EL ') + a[0] + ' ' + a[2] + ', PERO ' + a[3] + '. ¿QUÉ ES?', html: '<div class="md-emo">' + a[1] + '</div>', ops: ['🐦 AVE', '🐕 MAMÍFERO', '🐟 PEZ'], ok: a[4] ? '🐕 MAMÍFERO' : '🐦 AVE', ayuda: 'NO TE FIJES CÓMO SE MUEVE: MIRÁ SI TIENE PLUMAS O PELOS, Y SI SUS CRÍAS TOMAN LECHE.', bien: '¡SÍ! ES ' + (a[4] ? 'MAMÍFERO' : 'AVE') + '.' }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);

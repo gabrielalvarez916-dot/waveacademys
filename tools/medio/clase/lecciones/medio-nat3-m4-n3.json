@@ -1,0 +1,196 @@
+{
+ "slug": "medio-nat3-m4-n3",
+ "step_id": "6c4a5242-dcf5-46d2-9fd3-3087ed670b08",
+ "materia": "Ciencias Naturales 3",
+ "titulo": "Animales argentinos en peligro",
+ "sub": "Ciencias Naturales 3 · Misión 4 · Nivel 3",
+ "estilo": "primeros",
+ "escenas": [
+  {
+   "t": "noticia",
+   "cinta": "BUENA NOTICIA",
+   "titular": "¡Nacieron cachorros de yaguareté!",
+   "bajada": "En un parque nacional",
+   "emoji": "🐆",
+   "titulo": "ANIMALES",
+   "sub": "en peligro",
+   "voz": [
+    "¡Buena noticia! Nacieron cachorros de *yaguareté*.",
+    "Es un animal del que quedan muy pocos.",
+    "Hoy: animales argentinos *en peligro*."
+   ],
+   "neutro": {
+    "titular": "¡Nacieron cachorros de jaguar!",
+    "bajada": "En una reserva natural",
+    "voz": [
+     "¡Buena noticia! Nacieron cachorros de *jaguar*.",
+     "Es un animal del que quedan muy pocos.",
+     "Hoy: animales *en peligro*."
+    ]
+   }
+  },
+  {
+   "t": "definicion",
+   "palabra": "EN PELIGRO",
+   "texto": "Animal del que quedan muy pocos",
+   "emoji": "⚠️",
+   "voz": [
+    "Un animal *en peligro* es uno del que quedan pocos.",
+    "Si no lo cuidamos, puede *desaparecer*."
+   ]
+  },
+  {
+   "t": "matriz",
+   "titulo": "EN PELIGRO",
+   "celdas": [
+    {
+     "cab": "🐆 YAGUARETÉ",
+     "txt": "Selva"
+    },
+    {
+     "cab": "🦌 HUEMUL",
+     "txt": "Montañas"
+    },
+    {
+     "cab": "🐾 OSO HORMIGUERO",
+     "txt": "Pastizales"
+    },
+    {
+     "cab": "🐦 CARDENAL",
+     "txt": "Montes"
+    }
+   ],
+   "voz": [
+    "Conozcamos algunos animales en peligro.",
+    "El *yaguareté* vive en la selva.",
+    "El *huemul*, en las montañas.",
+    "El *oso hormiguero*, en los pastizales.",
+    "El *cardenal amarillo*, en los montes."
+   ],
+   "neutro": {
+    "celdas": [
+     {
+      "cab": "🐆 JAGUAR",
+      "txt": "Selva"
+     },
+     {
+      "cab": "🦅 CÓNDOR",
+      "txt": "Montañas"
+     },
+     {
+      "cab": "🐾 OSO HORMIGUERO",
+      "txt": "Pastizales"
+     },
+     {
+      "cab": "🦜 GUACAMAYO",
+      "txt": "Selva"
+     }
+    ],
+    "voz": [
+     "Conozcamos algunos animales en peligro.",
+     "El *jaguar* vive en la selva.",
+     "El *cóndor*, en las montañas.",
+     "El *oso hormiguero*, en los pastizales.",
+     "El *guacamayo*, en la selva."
+    ]
+   }
+  },
+  {
+   "t": "causas",
+   "causa": {
+    "txt": "Quedan pocos",
+    "emoji": "⚠️"
+   },
+   "items": [
+    "Talan sus bosques",
+    "Queman sus campos",
+    "Los cazan o los venden"
+   ],
+   "voz": [
+    "¿Por qué quedan tan pocos?",
+    "Talan los *bosques* donde viven.",
+    "Queman sus *campos*.",
+    "Y los *cazan* o los venden en jaulas."
+   ]
+  },
+  {
+   "t": "prediccion",
+   "pregunta": "Si cuidamos la selva, ¿qué pasa con el yaguareté?",
+   "a": {
+    "txt": "Vuelven a ser más",
+    "emoji": "📈"
+   },
+   "b": {
+    "txt": "Desaparecen igual",
+    "emoji": "📉"
+   },
+   "correcta": "a",
+   "resultado": "¡Vuelven a ser más!",
+   "voz": [
+    "Si cuidamos la selva, ¿qué pasa con el yaguareté?",
+    "¿Vuelven a ser más o desaparecen?",
+    "¡Vuelven a ser *más*! Como los cachorros de la noticia."
+   ],
+   "neutro": {
+    "pregunta": "Si cuidamos la selva, ¿qué pasa con el jaguar?",
+    "voz": [
+     "Si cuidamos la selva, ¿qué pasa con el jaguar?",
+     "¿Vuelven a ser más o desaparecen?",
+     "¡Vuelven a ser *más*! Como los cachorros de la noticia."
+    ]
+   }
+  },
+  {
+   "t": "pasos",
+   "titulo": "CÓMO AYUDAR",
+   "items": [
+    {
+     "txt": "Parques nacionales",
+     "emoji": "🏞️"
+    },
+    {
+     "txt": "No cazar",
+     "emoji": "🚫"
+    },
+    {
+     "txt": "No comprar animales silvestres",
+     "emoji": "🪤"
+    }
+   ],
+   "voz": [
+    "Todos podemos ayudar.",
+    "Los *parques nacionales* los protegen.",
+    "No hay que *cazarlos*.",
+    "Y no compramos animales *silvestres*."
+   ]
+  },
+  {
+   "t": "resumen",
+   "items": [
+    [
+     "EN PELIGRO",
+     "quedan pocos"
+    ],
+    [
+     "POR QUÉ",
+     "talar, quemar, cazar"
+    ],
+    [
+     "AYUDAR",
+     "cuidar su lugar"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   },
+   "voz": [
+    "Repasemos lo que aprendimos.",
+    "*En peligro*: quedan pocos.",
+    "Talar, quemar y cazar los ponen en *peligro*.",
+    "Cuidando su lugar, los *ayudamos*.",
+    "¡Muy bien! Ahora, *a practicar*."
+   ]
+  }
+ ]
+}
