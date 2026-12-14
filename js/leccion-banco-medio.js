@@ -3894,6 +3894,99 @@
     elegir(el, api, function () { var a = RAR4[N.rot(RAR4.length, u)]; return { cons: (/^(BALLENA|GALLINA)$/.test(a[0]) ? 'LA ' : 'EL ') + a[0] + ' ' + a[2] + ', PERO ' + a[3] + '. ¿QUÉ ES?', html: '<div class="md-emo">' + a[1] + '</div>', ops: ['🐦 AVE', '🐕 MAMÍFERO', '🐟 PEZ'], ok: a[4] ? '🐕 MAMÍFERO' : '🐦 AVE', ayuda: 'NO TE FIJES CÓMO SE MUEVE: MIRÁ SI TIENE PLUMAS O PELOS, Y SI SUS CRÍAS TOMAN LECHE.', bien: '¡SÍ! ES ' + (a[4] ? 'MAMÍFERO' : 'AVE') + '.' }; });
   } };
 
+  // ================= NATURALES 3.º · misión 5: invertebrados =================
+  function insD5(k, on) { var c = function (i) { return on === i ? '#FF7043' : '#6D4C41'; }, s = '<svg viewBox="0 0 300 170" class="md-svg" style="max-width:300px"><rect width="300" height="170" rx="14" fill="#FFF8E1"/>';
+    if (k >= 1) s += '<circle cx="70" cy="85" r="22" fill="' + c(1) + '"/><circle cx="62" cy="78" r="4" fill="#fff"/>';
+    if (k >= 2) s += '<ellipse cx="125" cy="85" rx="28" ry="20" fill="' + c(2) + '"/>';
+    if (k >= 3) s += '<ellipse cx="205" cy="85" rx="50" ry="32" fill="' + c(3) + '"/>';
+    if (k >= 4) s += '<path d="M110 100 L88 140 M125 104 L125 148 M140 100 L162 140 M110 70 L88 30 M125 66 L125 22 M140 70 L162 30" stroke="' + (on === 4 ? '#FF7043' : '#4E342E') + '" stroke-width="4" fill="none"/>';
+    if (k >= 5) s += '<path d="M58 66 Q40 30 20 28 M70 64 Q70 28 52 14" stroke="' + (on === 5 ? '#FF7043' : '#4E342E') + '" stroke-width="3.5" fill="none"/>';
+    return s + '</svg>'; }
+  var INS5 = [['CABEZA', 'ADELANTE: AHÍ ESTÁN LOS OJOS, LA BOCA Y LAS ANTENAS', 'ES LA PARTE DE ADELANTE, CON LOS OJOS'], ['TÓRAX', 'EN EL MEDIO: DE AHÍ SALEN LAS PATAS Y LAS ALAS', 'ES LA PARTE DEL MEDIO, DE DONDE SALEN LAS PATAS'], ['ABDOMEN', 'ATRÁS: ES LA PARTE MÁS GRANDE', 'ES LA PARTE DE ATRÁS, LA MÁS GRANDE'], ['6 PATAS', 'SEIS PATAS: TRES DE CADA LADO', 'SON SEIS, TRES DE CADA LADO'], ['2 ANTENAS', 'DOS ANTENAS PARA TOCAR Y OLER', 'SON DOS Y SIRVEN PARA TOCAR Y OLER']];
+  M.insecto_partes = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: insD5(0), txt: 'LOS <b>INSECTOS</b> SON INVERTEBRADOS. ARMEMOS UNA HORMIGA, PARTE POR PARTE.' }];
+      INS5.forEach(function (q, k) { P.push({ vis: insD5(k + 1, k + 1), txt: (k + 1) + '. <b>' + q[0] + '</b>: ' + q[1] + '.' }); });
+      P.push({ vis: insD5(5) + card('🐜 INSECTO: 3 PARTES, 6 PATAS Y 2 ANTENAS'), txt: 'NO TIENE HUESOS: SU CUERPO TIENE UNA <b>CUBIERTA DURA</b> POR FUERA.' }); return P; });
+  } };
+  M.insecto_partes_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = INS5[N.rot(INS5.length, u)]; return { cons: 'PISTA: «' + q[2] + '». ¿QUÉ PARTE DEL INSECTO ES?', html: insD5(5), ops: INS5.map(function (x) { return x[0]; }), ok: q[0], ayuda: 'CABEZA ADELANTE, TÓRAX EN EL MEDIO, ABDOMEN ATRÁS.', bien: '¡SÍ! ' + q[0] + '.' }; });
+  } };
+  var CNT5 = [['HORMIGA', '🐜', 6], ['ABEJA', '🐝', 6], ['MARIPOSA', '🦋', 6], ['ESCARABAJO', '🪲', 6], ['MOSCA', '🪰', 6], ['ARAÑA', '🕷️', 8], ['ESCORPIÓN', '🦂', 8], ['CIEMPIÉS', '🐛', 30]];
+  M.insecto_cuenta = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('a', 'Bicho', CNT5.map(function (x, i) { return [i, x[1] + ' ' + x[0]]; }), 0), function (o) { var a = CNT5[+(o.a || 0)] || CNT5[0], n = Math.min(a[2], 8), ins = a[2] === 6;
+      return [{ vis: '<div class="md-emo">' + a[1] + '</div>', txt: '¿' + (/^(ESCARABAJO|ESCORPIÓN|CIEMPIÉS)$/.test(a[0]) ? 'EL ' : 'LA ') + a[0] + ' ES UN INSECTO? NINA <b>CUENTA LAS PATAS</b>.' },
+        { vis: '<div class="md-emo">' + a[1] + '</div><div style="font-size:26px;text-align:center">' + new Array(n + 1).join('🦵') + (a[2] > 8 ? '…' : '') + '</div>', txt: 'CUENTA: TIENE <b>' + (a[2] > 8 ? 'MUCHÍSIMAS' : a[2]) + '</b> PATAS.' },
+        { vis: '<div class="md-emo">' + a[1] + '</div>' + card(ins ? '✅ 6 PATAS: ES INSECTO' : '❌ NO TIENE 6 PATAS: NO ES INSECTO'), txt: ins ? 'TIENE <b>SEIS</b>: ¡ES UN INSECTO!' : 'NO TIENE SEIS: <b>NO ES UN INSECTO</b>, AUNQUE SEA UN BICHITO.' },
+        { vis: fila(CNT5.map(function (x) { return ficha(x[1], x[2] === 6 ? 'INSECTO' : 'NO', x === a ? 'on' : ''); }).join('')) + card('🦵 INSECTO = 6 PATAS'), txt: 'LA PISTA MÁS FÁCIL: LOS INSECTOS TIENEN <b>6 PATAS</b>.' }]; });
+  } };
+  M.insecto_cuenta_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(CNT5.filter(function (x) { return x[2] === 6; })).slice(0, 3).concat(mezclar(CNT5.filter(function (x) { return x[2] !== 6; }))); return { tit: '¿ES UN INSECTO? CONTÁ LAS PATAS.', cajas: ['✅ INSECTO (6 PATAS)', '❌ NO ES INSECTO'], items: mezclar(it).map(function (x, i) { return { v: 'i' + i, t: x[1] + ' ' + x[0] + ': ' + (x[2] > 8 ? 'MUCHAS' : x[2]) + ' PATAS', c: x[2] === 6 ? 0 : 1 }; }) }; }); otro(el);
+  } };
+  var ARA5 = [['ARAÑA', '🕷️', [['🔵', 'CUERPO EN 2 PARTES'], ['🦵', '8 PATAS'], ['🚫', 'SIN ANTENAS NI ALAS'], ['🕸️', 'TEJE UNA TELA PARA ATRAPAR INSECTOS']]], ['ESCORPIÓN', '🦂', [['🔵', 'CUERPO EN 2 PARTES'], ['🦵', '8 PATAS'], ['🦀', 'DOS PINZAS ADELANTE'], ['⚠️', 'UN AGUIJÓN CON VENENO EN LA COLA']]]];
+  M.aracnido_partes = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('a', 'Arácnido', ARA5.map(function (x, i) { return [i, x[1] + ' ' + x[0]]; }), 0), function (o) { var a = ARA5[+(o.a || 0)] || ARA5[0];
+      var P = [{ vis: '<div class="md-emo">' + a[1] + '</div>', txt: (a[0] === 'ARAÑA' ? 'LA ' : 'EL ') + a[0] + ' ES UN <b>ARÁCNIDO</b>: UN INVERTEBRADO QUE NO ES INSECTO.' }];
+      a[2].forEach(function (q, k) { P.push({ vis: '<div class="md-emo">' + a[1] + '</div>' + fila(a[2].slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')), txt: (k + 1) + '. ' + q[1] + '.' }); });
+      P.push({ vis: '<div class="md-emo">' + a[1] + '🙅</div>' + card('⚠️ NO LOS TOQUES: AVISÁ A UN ADULTO'), txt: 'ALGUNOS SON <b>VENENOSOS</b>. SI VES UNO, NO LO TOQUES Y AVISÁ A UN ADULTO.' }); return P; });
+  } };
+  var ARX5 = [['TEJE UNA TELA PARA ATRAPAR INSECTOS', 'ARAÑA'], ['TIENE PINZAS ADELANTE', 'ESCORPIÓN'], ['TIENE UN AGUIJÓN EN LA COLA', 'ESCORPIÓN'], ['TIENE 6 PATAS Y 2 ANTENAS', 'HORMIGA'], ['TIENE 8 PATAS Y TEJE', 'ARAÑA'], ['TIENE 6 PATAS Y ALAS', 'HORMIGA']];
+  M.aracnido_partes_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = ARX5[N.rot(ARX5.length, u)]; return { cons: 'PISTA: «' + q[0] + '». ¿QUIÉN ES?', html: '<div class="md-emo">❔</div>', ops: ['🕷️ ARAÑA', '🦂 ESCORPIÓN', '🐜 HORMIGA'], ok: { 'ARAÑA': '🕷️ ARAÑA', 'ESCORPIÓN': '🦂 ESCORPIÓN', 'HORMIGA': '🐜 HORMIGA' }[q[1]], ayuda: 'TELA: ARAÑA. PINZAS Y AGUIJÓN: ESCORPIÓN. 6 PATAS: INSECTO.', bien: '¡SÍ! ' + q[1] + '.' }; });
+  } };
+  var IVA5 = [['🦵 PATAS', '6', '8'], ['🔵 PARTES DEL CUERPO', '3', '2'], ['📡 ANTENAS', 'SÍ, 2', 'NO'], ['🪽 ALAS', 'MUCHOS SÍ', 'NO']];
+  function ivaD5(k, on) { return '<table style="margin:0 auto;border-collapse:collapse;background:#fff;font-weight:800;font-size:14px"><tr><th style="border:3px solid #455A64;padding:5px;background:#FFE0B2"></th><th style="border:3px solid #455A64;padding:5px;background:#FFE0B2">🐜 INSECTOS</th><th style="border:3px solid #455A64;padding:5px;background:#FFE0B2">🕷️ ARÁCNIDOS</th></tr>' + IVA5.map(function (r, i) { return '<tr' + (i === on ? ' style="background:#FFF59D"' : '') + '><td style="border:3px solid #455A64;padding:5px">' + r[0] + '</td><td style="border:3px solid #455A64;padding:5px;text-align:center">' + (i < k ? r[1] : '') + '</td><td style="border:3px solid #455A64;padding:5px;text-align:center">' + (i < k ? r[2] : '') + '</td></tr>'; }).join('') + '</table>'; }
+  M.insecto_vs_aracnido = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: ivaD5(0), txt: 'PARECEN PARIENTES, PERO SON DISTINTOS. NINA LOS <b>COMPARA</b>.' }];
+      IVA5.forEach(function (r, k) { P.push({ vis: ivaD5(k + 1, k), txt: r[0].slice(r[0].indexOf(' ') + 1) + ': INSECTOS, <b>' + r[1] + '</b>; ARÁCNIDOS, <b>' + r[2] + '</b>.' }); });
+      P.push({ vis: ivaD5(4) + card('🔎 CONTÁ LAS PATAS: 6 O 8'), txt: 'LA PISTA MÁS RÁPIDA: <b>6 PATAS</b>, INSECTO; <b>8 PATAS</b>, ARÁCNIDO.' }); return P; });
+  } };
+  var IVX5 = [['TIENE 8 PATAS', 1], ['TIENE 2 ANTENAS', 0], ['SU CUERPO TIENE 3 PARTES', 0], ['NO TIENE ANTENAS', 1], ['TIENE 6 PATAS', 0], ['SU CUERPO TIENE 2 PARTES', 1]];
+  M.insecto_vs_aracnido_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = IVX5[N.rot(IVX5.length, u)]; return { cons: 'PISTA: «' + q[0] + '». ¿INSECTO O ARÁCNIDO?', html: ivaD5(4), ops: ['🐜 INSECTO', '🕷️ ARÁCNIDO'], ok: q[1] ? '🕷️ ARÁCNIDO' : '🐜 INSECTO', ayuda: 'BUSCÁ LA PISTA EN EL CUADRO.', bien: '¡SÍ! ' + (q[1] ? 'ARÁCNIDO' : 'INSECTO') + '.' }; });
+  } };
+  var BLA5 = [['CARACOL', '🐌', 'EN LA TIERRA HÚMEDA Y EN EL AGUA', 'BLANDO, CON UN CAPARAZÓN EN LA ESPALDA', 'SE ARRASTRA SOBRE SU PIE Y DEJA BABA'], ['BABOSA', '🐌', 'EN LA TIERRA HÚMEDA', 'BLANDO Y SIN CAPARAZÓN', 'SE ARRASTRA Y DEJA UN CAMINITO DE BABA'], ['LOMBRIZ', '🪱', 'DEBAJO DE LA TIERRA', 'LARGO, BLANDO Y HECHO DE ANILLOS', 'SE ESTIRA Y SE ACHICA PARA AVANZAR'], ['MEDUSA', '🪼', 'EN EL MAR', 'COMO GELATINA, CON TENTÁCULOS QUE PICAN', 'FLOTA Y SE DEJA LLEVAR POR EL AGUA']];
+  M.blandos_tres = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('a', 'Animal', BLA5.map(function (x, i) { return [i, x[0]]; }), 0), function (o) { var a = BLA5[+(o.a || 0)] || BLA5[0];
+      return [{ vis: '<div class="md-emo">' + a[1] + '</div><p class="md-big">' + a[0] + '</p>', txt: 'OTROS INVERTEBRADOS NO TIENEN PATAS: TIENEN EL <b>CUERPO BLANDO</b>.' },
+        { vis: '<div class="md-emo">' + a[1] + '</div>' + card('🏠 VIVE ' + a[2]), txt: '¿DÓNDE VIVE? <b>' + a[2] + '</b>.' },
+        { vis: '<div class="md-emo">' + a[1] + '</div>' + card('🏠 VIVE ' + a[2]) + card('🫧 ' + a[3]), txt: '¿CÓMO ES SU CUERPO? ' + a[3] + '.' },
+        { vis: '<div class="md-emo">' + a[1] + '</div>' + card('🏠 VIVE ' + a[2]) + card('🫧 ' + a[3]) + card('➡️ ' + a[4]), txt: '¿CÓMO SE MUEVE? ' + a[4] + '.' },
+        { vis: fila(BLA5.map(function (x) { return ficha(x[1], x[0], x === a ? 'on' : ''); }).join('')) + card('🫧 SIN HUESOS Y SIN PATAS'), txt: 'NINGUNO TIENE HUESOS NI PATAS: SON <b>INVERTEBRADOS DE CUERPO BLANDO</b>.' }]; });
+  } };
+  var BLX5 = [['LLEVA UN CAPARAZÓN EN LA ESPALDA', 'CARACOL'], ['ES BLANDA Y NO TIENE CAPARAZÓN', 'BABOSA'], ['VIVE DEBAJO DE LA TIERRA Y TIENE ANILLOS', 'LOMBRIZ'], ['VIVE EN EL MAR Y TIENE TENTÁCULOS QUE PICAN', 'MEDUSA'], ['PARECE GELATINA Y FLOTA', 'MEDUSA'], ['SE ESTIRA Y SE ACHICA PARA AVANZAR', 'LOMBRIZ']];
+  M.blandos_tres_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = BLX5[N.rot(BLX5.length, u)]; return { cons: 'PISTA: «' + q[0] + '». ¿QUIÉN ES?', html: '<div class="md-emo">❔</div>', ops: BLA5.map(function (x) { return x[0]; }), ok: q[1], ayuda: 'CARACOL: CAPARAZÓN. BABOSA: SIN CAPARAZÓN. LOMBRIZ: ANILLOS. MEDUSA: MAR Y TENTÁCULOS.', bien: '¡SÍ! ' + q[1] + '.' }; });
+  } };
+  var DV5 = [['🪼 MEDUSA', 0], ['🐙 PULPO', 0], ['🦀 CANGREJO', 0], ['⭐ ESTRELLA DE MAR', 0], ['🦐 CAMARÓN', 0], ['🪱 LOMBRIZ', 1], ['🐌 BABOSA', 1], ['🐜 HORMIGA', 1], ['🦋 MARIPOSA', 1], ['🕷️ ARAÑA', 1]];
+  function dvD5(it) { var z = function (k, t, bg) { return '<div style="flex:1;min-width:120px;border-radius:12px;background:' + bg + ';padding:5px;text-align:center"><div style="font-weight:900">' + t + '</div><div style="font-size:26px;min-height:34px">' + it.filter(function (x) { return x[1] === k; }).map(function (x) { return x[0].split(' ')[0]; }).join('') + '</div></div>'; }; return '<div style="display:flex;gap:6px">' + z(0, '🌊 AGUA', '#B3E5FC') + z(1, '🟫 TIERRA', '#D7CCC8') + '</div>'; }
+  M.donde_viven5 = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var L = [DV5[0], DV5[5], DV5[1], DV5[6], DV5[3], DV5[7]], P = [{ vis: dvD5([]), txt: 'LOS INVERTEBRADOS VIVEN EN TODOS LADOS. NINA LOS ORDENA POR <b>DÓNDE VIVEN</b>.' }];
+      [2, 4, 6].forEach(function (k) { P.push({ vis: dvD5(L.slice(0, k)), txt: L.slice(k - 2, k).map(function (x) { return x[0].slice(x[0].indexOf(' ') + 1) + ': <b>' + (x[1] ? 'TIERRA' : 'AGUA') + '</b>'; }).join(' · ') + '.' }); });
+      P.push({ vis: dvD5(L) + card('🌍 HAY INVERTEBRADOS EN EL AGUA Y EN LA TIERRA'), txt: 'SON LOS ANIMALES <b>MÁS NUMEROSOS</b> DEL PLANETA.' }); return P; });
+  } };
+  M.donde_viven5_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(DV5.filter(function (x) { return !x[1]; })).slice(0, 3).concat(mezclar(DV5.filter(function (x) { return x[1]; })).slice(0, 3)); return { tit: '¿DÓNDE VIVE?', cajas: ['🌊 AGUA', '🟫 TIERRA'], items: mezclar(it).map(function (x, i) { return { v: 'd' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+  var PAP5 = [['ABEJA', '🐝', 'LLEVA EL <b>POLEN</b> DE FLOR EN FLOR', 'ASÍ LAS FLORES SE CONVIERTEN EN FRUTOS', '🌸 LLEVA POLEN ENTRE LAS FLORES'], ['LOMBRIZ', '🪱', 'HACE TÚNELES Y DEJA LA TIERRA <b>RICA</b>', 'LAS PLANTAS CRECEN MEJOR', '🟫 MEJORA EL SUELO'], ['ARAÑA', '🕷️', 'ATRAPA <b>MOSQUITOS</b> Y MOSCAS EN SU TELA', 'HAY MENOS BICHOS MOLESTOS EN LA CASA', '🦟 COME MOSQUITOS'], ['ESCARABAJO', '🪲', 'COME <b>RESTOS</b> DE PLANTAS Y ANIMALES', 'EL SUELO QUEDA LIMPIO Y CON ABONO', '🍂 LIMPIA LOS RESTOS']];
+  M.papel_ambiente = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('a', 'Bicho', PAP5.map(function (x, i) { return [i, x[1] + ' ' + x[0]]; }), 0), function (o) { var a = PAP5[+(o.a || 0)] || PAP5[0];
+      return [{ vis: '<div class="md-emo">' + a[1] + '</div>', txt: 'PEQUEÑO, PERO MUY IMPORTANTE. ¿QUÉ <b>TRABAJO</b> HACE ' + (a[0] === 'ESCARABAJO' ? 'EL ' : 'LA ') + a[0] + '?' },
+        { vis: '<div class="md-emo">' + a[1] + '</div>' + card('🔧 ' + a[2].replace(/<\/?b>/g, '')), txt: a[2] + '.' },
+        { vis: '<div class="md-emo">' + a[1] + '➡️💚</div>' + card('💚 ' + a[3]), txt: '¿Y PARA QUÉ SIRVE? ' + a[3] + '.' },
+        { vis: fila(PAP5.map(function (x) { return ficha(x[1], x[4].slice(x[4].indexOf(' ') + 1), x === a ? 'on' : ''); }).join('')) + card('🌎 SIN INVERTEBRADOS, EL AMBIENTE NO FUNCIONA'), txt: 'CADA UNO CUMPLE UN <b>PAPEL</b> EN EL AMBIENTE.' }]; });
+  } };
+  M.papel_ambiente_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var a = PAP5[N.rot(PAP5.length, u)]; return { cons: '¿QUÉ TRABAJO HACE ' + (a[0] === 'ESCARABAJO' ? 'EL ' : 'LA ') + a[0] + ' EN EL AMBIENTE?', html: '<div class="md-emo">' + a[1] + '</div>', ops: mezclar(PAP5.map(function (x) { return x[4]; })), ok: a[4], ayuda: 'ABEJA: POLEN. LOMBRIZ: SUELO. ARAÑA: MOSQUITOS. ESCARABAJO: RESTOS.', bien: '¡SÍ! ' + a[3] + '.' }; });
+  } };
+  var SAB5 = [['🐝', 'LAS ABEJAS LLEVAN EL POLEN'], ['🌸', 'LAS FLORES SE CONVIERTEN EN FRUTOS'], ['🍎', 'HAY FRUTAS Y SEMILLAS'], ['🐦', 'ANIMALES Y PERSONAS TIENEN COMIDA']];
+  M.sin_abejas = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = SAB5.map(function (q, k) { return { vis: lineaP(SAB5, k), txt: (k + 1) + '. ' + q[1] + '.' }; });
+      P.push({ vis: lineaP(SAB5, 3) + card('❌🐝 SIN ABEJAS, LA CADENA SE CORTA'), txt: 'SI NO HUBIERA ABEJAS, HABRÍA <b>MENOS FRUTAS</b> Y MENOS COMIDA PARA TODOS.' }); return P; });
+  } };
+  M.sin_abejas_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    ordenar(el, api, function () { return { cons: 'ORDENÁ QUÉ PASA GRACIAS A LAS ABEJAS.', items: SAB5.map(function (x) { return x[0] + ' ' + x[1]; }), bien: '¡MUY BIEN! LAS ABEJAS AYUDAN A QUE HAYA COMIDA.' }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);

@@ -183,4 +183,6 @@ OK |= {'finales', 'mimí', 'egalo', 'rregalo', 'ganará', 'conté', 'enseñará'
 
 OK |= {'yacaré'}  # Ciencias Naturales 3 · Misión 3
 OK |= {'colibrí', 'nacionales'}  # Ciencias Naturales 3 · Misión 4
+MAPA.update({'sacudí': 'sacude'})  # Ciencias Naturales 3 · Misión 5
+OK |= {'ponérmelo'}  # Ciencias Naturales 3 · Misión 5
 OK -= set(MAPA)
