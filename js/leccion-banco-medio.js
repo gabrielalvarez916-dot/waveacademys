@@ -3698,6 +3698,103 @@
       return { cons: 'UN SER VIVO ESTÁ EN EL <b>GRUPO EQUIVOCADO</b>. ¿CUÁL ES?', html: cuadroN3(c, nn, 4, mal), ops: mezclar(nn.slice()).map(function (n) { return ANI3[n][0] + ' ' + n; }), ok: ANI3[mal][0] + ' ' + mal, ayuda: 'REVISÁ UNO POR UNO: ¿CUMPLE EL NOMBRE DE SU COLUMNA?', bien: '¡SÍ! ' + mal + ' VA EN ' + ANI3[mal][c[1]] + '.' }; });
   } };
 
+  // ================= NATURALES 3.º · misión 3: peces, anfibios y reptiles =================
+  function pezD3(k, on) { var c = function (i) { return on === i ? '#FF7043' : '#4FC3F7'; }, s = '<svg viewBox="0 0 300 170" class="md-svg" style="max-width:300px"><rect x="0" y="0" width="300" height="170" rx="14" fill="#E1F5FE"/>';
+    s += '<ellipse cx="140" cy="85" rx="85" ry="45" fill="' + c(0) + '" stroke="#0277BD" stroke-width="3"/><circle cx="90" cy="75" r="7" fill="#fff"/><circle cx="90" cy="75" r="3.5" fill="#000"/>';
+    if (k >= 1) for (var i = 0; i < 4; i++) for (var j = 0; j < 2; j++) s += '<path d="M' + (130 + i * 20) + ' ' + (70 + j * 22) + ' q10 10 0 20" fill="none" stroke="' + (on === 1 ? '#BF360C' : '#0277BD') + '" stroke-width="2.5"/>';
+    if (k >= 2) s += '<path d="M150 42 L175 15 L190 45 Z" fill="' + c(2) + '" stroke="#0277BD" stroke-width="3"/><path d="M140 125 L160 152 L175 122 Z" fill="' + c(2) + '" stroke="#0277BD" stroke-width="3"/><path d="M222 85 L270 50 L270 120 Z" fill="' + c(2) + '" stroke="#0277BD" stroke-width="3"/>';
+    if (k >= 3) s += '<path d="M108 62 q14 23 0 46" fill="none" stroke="' + (on === 3 ? '#C62828' : '#01579B') + '" stroke-width="' + (on === 3 ? 6 : 4) + '"/>';
+    return s + '</svg>'; }
+  var PPZ3 = [['🐟', 'CUERPO', 'ALARGADO Y LISO, PARA MOVERSE FÁCIL EN EL AGUA', 'TIENE FORMA ALARGADA PARA CORTAR EL AGUA'], ['🔷', 'ESCAMAS', 'PLAQUITAS QUE CUBREN Y PROTEGEN SU PIEL', 'SON PLAQUITAS QUE CUBREN LA PIEL'], ['🪭', 'ALETAS', 'LAS MUEVE PARA NADAR Y DOBLAR', 'LAS MUEVE PARA NADAR'], ['🫧', 'BRANQUIAS', 'ESTÁN A LOS COSTADOS DE LA CABEZA: SIRVEN PARA RESPIRAR', 'SIRVEN PARA RESPIRAR DENTRO DEL AGUA']];
+  M.pez_partes = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = PPZ3.map(function (q, k) { return { vis: pezD3(k, k), txt: (k + 1) + '. <b>' + q[1] + '</b>: ' + q[2] + '.' }; });
+      P.push({ vis: pezD3(3) + card('🐟 LOS PECES SON VERTEBRADOS QUE VIVEN EN EL AGUA'), txt: 'EL PEZ TIENE ESPINAS POR DENTRO: SON SUS <b>HUESOS</b>. ES UN VERTEBRADO.' }); return P; });
+  } };
+  M.pez_partes_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var k = N.rot(PPZ3.length, u), q = PPZ3[k]; return { cons: 'PISTA: «' + q[3] + '». ¿QUÉ PARTE DEL PEZ ES?', html: pezD3(3), ops: PPZ3.map(function (x) { return x[0] + ' ' + x[1]; }), ok: q[0] + ' ' + q[1], ayuda: 'CUERPO, ESCAMAS, ALETAS Y BRANQUIAS: PENSÁ PARA QUÉ SIRVE CADA UNA.', bien: '¡SÍ! ' + q[1] + '.' }; });
+  } };
+  function branqD3(k) { var s = '<svg viewBox="0 0 300 170" class="md-svg" style="max-width:300px"><rect x="0" y="0" width="300" height="170" rx="14" fill="#E1F5FE"/><ellipse cx="160" cy="85" rx="85" ry="45" fill="#4FC3F7" stroke="#0277BD" stroke-width="3"/><path d="M242 85 L285 55 L285 115 Z" fill="#4FC3F7" stroke="#0277BD" stroke-width="3"/><circle cx="105" cy="72" r="6" fill="#fff"/><circle cx="105" cy="72" r="3" fill="#000"/><path d="M128 62 q14 23 0 46" fill="none" stroke="#01579B" stroke-width="5"/>';
+    if (k >= 1) s += '<path d="M10 95 L72 95" stroke="#1565C0" stroke-width="5" marker-end="url(#fb3)"/><text x="14" y="85" font-size="12" font-weight="900" fill="#1565C0">AGUA</text>';
+    if (k >= 2) s += '<path d="M80 95 Q105 100 124 90" stroke="#1565C0" stroke-width="5" fill="none"/><circle cx="128" cy="85" r="16" fill="none" stroke="#FFB300" stroke-width="4"/>';
+    if (k >= 3) s += '<text x="132" y="45" font-size="22">🫧</text><text x="150" y="38" font-size="11" font-weight="900" fill="#E65100">TOMA EL OXÍGENO</text>';
+    if (k >= 4) s += '<path d="M138 108 Q150 140 180 152" stroke="#1565C0" stroke-width="5" fill="none" marker-end="url(#fb3)"/><text x="186" y="160" font-size="12" font-weight="900" fill="#1565C0">SALE</text>';
+    return s + '<defs><marker id="fb3" markerWidth="8" markerHeight="8" refX="5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#1565C0"/></marker></defs></svg>'; }
+  var BRQ3 = ['💧 EL AGUA ENTRA POR LA BOCA', '🫧 PASA POR LAS BRANQUIAS', '🟠 LAS BRANQUIAS TOMAN EL OXÍGENO', '↘️ EL AGUA SALE POR LOS COSTADOS'];
+  M.branquias_agua = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: branqD3(0), txt: 'LOS PECES NO SALEN A RESPIRAR AIRE. ¿CÓMO <b>RESPIRAN</b> DEBAJO DEL AGUA?' }];
+      BRQ3.forEach(function (q, k) { P.push({ vis: branqD3(k + 1), txt: (k + 1) + '. ' + q.slice(q.indexOf(' ') + 1) + '.' }); });
+      P.push({ vis: branqD3(4) + card('🫧 LAS BRANQUIAS SACAN EL OXÍGENO DEL AGUA'), txt: 'POR ESO, SI UN PEZ SALE DEL AGUA, <b>NO PUEDE RESPIRAR</b>.' }); return P; });
+  } };
+  M.branquias_agua_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    ordenar(el, api, function () { return { cons: 'ORDENÁ CÓMO RESPIRA EL PEZ.', items: BRQ3.slice(), bien: '¡MUY BIEN! ASÍ RESPIRA CON SUS BRANQUIAS.' }; });
+  } };
+  var MET3 = [['🥚', 'HUEVOS', 'LA RANA PONE MUCHOS HUEVOS EN EL AGUA, PEGADITOS COMO GELATINA'], ['〰️', 'RENACUAJO', 'NACE EL <b>RENACUAJO</b>: TIENE COLA, NO TIENE PATAS Y RESPIRA CON BRANQUIAS'], ['🦵', 'LE SALEN PATAS', 'LE CRECEN LAS <b>PATAS</b> DE ATRÁS Y DESPUÉS LAS DE ADELANTE'], ['🐸', 'RANITA', 'SE ACHICA LA COLA Y EMPIEZA A RESPIRAR CON <b>PULMONES</b>'], ['🐸', 'RANA ADULTA', 'YA NO TIENE COLA: SALTA EN LA TIERRA Y NADA EN EL AGUA']];
+  function metD3(k) { return '<div style="display:flex;gap:4px;justify-content:center;flex-wrap:wrap">' + MET3.slice(0, k + 1).map(function (q, j) { return '<div style="text-align:center;border:3px solid ' + (j === k ? '#FFB300' : '#81C784') + ';border-radius:10px;background:#F1F8E9;padding:3px 5px;min-width:60px"><div style="font-size:' + (j === 1 ? 22 : 18 + j * 4) + 'px">' + (j === 1 ? '⚫〰' : j === 2 ? '⚫〰🦵' : q[0]) + '</div><div style="font-size:11px;font-weight:900">' + q[1] + '</div></div>' + (j < k ? '<b style="align-self:center">→</b>' : ''); }).join('') + '</div>'; }
+  M.metamorfosis_rana = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = MET3.map(function (q, k) { return { vis: metD3(k), txt: (k + 1) + '. ' + q[2] + '.' }; });
+      P.push({ vis: metD3(4) + card('🔄 LA RANA CAMBIA MUCHO MIENTRAS CRECE'), txt: 'ESTE GRAN CAMBIO SE LLAMA <b>METAMORFOSIS</b>.' }); return P; });
+  } };
+  M.metamorfosis_rana_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var k = N.rot(4, u); return { cons: '¿QUÉ VIENE DESPUÉS DE <b>' + MET3[k][1] + '</b>?', html: metD3(k), ops: mezclar([MET3[k + 1]].concat(mezclar(MET3.filter(function (x, j) { return j !== k && j !== k + 1; })).slice(0, 2))).map(function (x) { return x[0] + ' ' + x[1]; }), ok: MET3[k + 1][0] + ' ' + MET3[k + 1][1], ayuda: 'HUEVOS → RENACUAJO → LE SALEN PATAS → RANITA → RANA ADULTA.', bien: '¡SÍ! ' + MET3[k + 1][1] + '.' }; });
+  } };
+  var DV3 = [['RENACUAJO', '〰️', 'EN EL AGUA', 'CON BRANQUIAS', 'CON COLA Y SIN PATAS'], ['RANA ADULTA', '🐸', 'EN EL AGUA Y EN LA TIERRA', 'CON PULMONES Y CON LA PIEL', 'CON 4 PATAS Y SIN COLA']];
+  M.doble_vida = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var col = function (k, n) { return '<div style="display:flex;gap:8px;justify-content:center">' + DV3.map(function (d) { return '<div style="flex:1;max-width:150px;border:3px solid #43A047;border-radius:12px;background:#E8F5E9;padding:5px;text-align:center"><div style="font-size:30px">' + d[1] + '</div><div style="font-weight:900;font-size:13px">' + d[0] + '</div>' + [['🏠', 2], ['🫁', 3], ['🦵', 4]].slice(0, n).map(function (x) { return '<div style="font-size:12px;font-weight:700;background:#fff;border-radius:6px;margin-top:3px;padding:2px">' + x[0] + ' ' + d[x[1]] + '</div>'; }).join('') + '</div>'; }).join('') + '</div>'; };
+      return [{ vis: col(0, 0), txt: 'LA RANA ES UN <b>ANFIBIO</b>. LA PALABRA QUIERE DECIR «DOBLE VIDA».' },
+        { vis: col(0, 1), txt: 'DÓNDE VIVE: EL RENACUAJO, <b>EN EL AGUA</b>; LA ADULTA, EN EL AGUA Y EN LA TIERRA.' },
+        { vis: col(0, 2), txt: 'CÓMO RESPIRA: EL RENACUAJO, CON <b>BRANQUIAS</b>; LA ADULTA, CON <b>PULMONES</b> Y CON SU PIEL.' },
+        { vis: col(0, 3), txt: 'CÓMO ES: EL RENACUAJO TIENE COLA; LA ADULTA TIENE CUATRO PATAS.' },
+        { vis: col(0, 3) + card('💧 SU PIEL ES HÚMEDA Y NO TIENE ESCAMAS'), txt: 'LOS ANFIBIOS TIENEN LA PIEL <b>HÚMEDA</b>: POR ESO VIVEN CERCA DEL AGUA.' }]; });
+  } };
+  M.doble_vida_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, Q = [[0, 2, '¿DÓNDE VIVE'], [0, 3, '¿CON QUÉ RESPIRA'], [1, 2, '¿DÓNDE VIVE'], [1, 3, '¿CON QUÉ RESPIRA'], [0, 4, '¿CÓMO ES'], [1, 4, '¿CÓMO ES']];
+    elegir(el, api, function () { var q = Q[N.rot(Q.length, u)], d = DV3[q[0]], o = DV3[1 - q[0]]; return { cons: q[2] + (q[0] ? ' LA RANA ADULTA' : ' EL RENACUAJO') + '?', html: '<div class="md-emo">' + d[1] + '</div>', ops: mezclar([d[q[1]], o[q[1]]]), ok: d[q[1]], ayuda: 'EL RENACUAJO VIVE COMO UN PEZ; LA ADULTA, EN EL AGUA Y EN LA TIERRA.', bien: '¡SÍ! ' + d[q[1]] + '.' }; });
+  } };
+  var REP3 = [['LAGARTO', '🦎', 'CAMINA CON SUS <b>PATAS CORTAS</b>, CASI ARRASTRANDO LA PANZA'], ['SERPIENTE', '🐍', 'NO TIENE PATAS: SE MUEVE <b>ARRASTRÁNDOSE</b>'], ['TORTUGA', '🐢', 'SU CUERPO ESTÁ PROTEGIDO POR UN <b>CAPARAZÓN</b> DURO'], ['YACARÉ', '🐊', 'NADA EN LOS RÍOS Y TAMBIÉN SALE A LA ORILLA']];
+  M.reptil_piel = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('r', 'Reptil', REP3.map(function (x, i) { return [i, x[1] + ' ' + x[0]]; }), 0), function (o) { var r = REP3[+(o.r || 0)] || REP3[0];
+      return [{ vis: '<div class="md-emo">' + r[1] + '</div>', txt: (r[0] === 'SERPIENTE' || r[0] === 'TORTUGA' ? 'LA ' : 'EL ') + r[0] + ' ES UN <b>REPTIL</b>. MIREMOS CÓMO ES.' },
+        { vis: '<div class="md-emo">' + r[1] + '</div>' + fila(ficha('🛡️', 'PIEL SECA CON ESCAMAS', 'on')), txt: 'SU PIEL ES <b>SECA</b> Y ESTÁ CUBIERTA DE <b>ESCAMAS</b> DURAS.' },
+        { vis: '<div class="md-emo">' + r[1] + '</div>' + fila(ficha('🛡️', 'PIEL SECA CON ESCAMAS') + ficha('🫁', 'PULMONES', 'on')), txt: 'RESPIRA AIRE CON <b>PULMONES</b>, AUNQUE ESTÉ EN EL AGUA.' },
+        { vis: '<div class="md-emo">' + r[1] + '</div>' + fila(ficha('🛡️', 'PIEL SECA CON ESCAMAS') + ficha('🫁', 'PULMONES') + ficha('🐾', 'CÓMO SE MUEVE', 'on')), txt: r[2] + '.' },
+        { vis: fila(REP3.map(function (x) { return ficha(x[1], x[0]); }).join('')) + card('🛡️ REPTILES: PIEL SECA CON ESCAMAS'), txt: 'LAGARTOS, SERPIENTES, TORTUGAS Y YACARÉS SON <b>REPTILES</b>: TODOS VERTEBRADOS.' }]; });
+  } };
+  var RX3 = [['🦎 LAGARTO', 0], ['🐍 SERPIENTE', 0], ['🐢 TORTUGA', 0], ['🐊 YACARÉ', 0], ['🦎 IGUANA', 0], ['🐸 RANA', 1], ['🐟 PEZ', 1], ['🐸 SAPO', 1], ['🐔 GALLINA', 1], ['🐠 MOJARRA', 1]];
+  M.reptil_piel_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(RX3.filter(function (x) { return !x[1]; })).slice(0, 3).concat(mezclar(RX3.filter(function (x) { return x[1]; })).slice(0, 3)); return { tit: '¿ES UN REPTIL? PENSÁ EN SU PIEL.', cajas: ['🛡️ REPTIL', '❌ NO ES REPTIL'], items: mezclar(it).map(function (x, i) { return { v: 'r' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+  var SOL3 = [['🌅', 'A LA MAÑANA HACE FRÍO', 'EL LAGARTO ESTÁ FRÍO Y SE MUEVE <b>LENTO</b>', '🐢 SE MUEVE LENTO'], ['☀️', 'SALE EL SOL', 'SE PONE AL <b>SOL</b> PARA CALENTAR SU CUERPO', '☀️ SE PONE AL SOL'], ['🏃', 'YA ESTÁ CALENTITO', 'AHORA SE MUEVE <b>RÁPIDO</b> Y SALE A BUSCAR COMIDA', '🏃 SE MUEVE RÁPIDO'], ['🌳', 'AL MEDIODÍA HACE MUCHO CALOR', 'BUSCA LA <b>SOMBRA</b> PARA NO CALENTARSE DEMASIADO', '🌳 BUSCA LA SOMBRA']];
+  M.reptil_sol = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🦎</div>', txt: 'LOS REPTILES NO PRODUCEN SU PROPIO CALOR: SU CUERPO ESTÁ <b>FRÍO O CALIENTE</b> SEGÚN EL LUGAR.' }];
+      SOL3.forEach(function (q, k) { P.push({ vis: fila(SOL3.slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')) + card('🦎 ' + q[2].replace(/<\/?b>/g, '')), txt: q[1] + ': ' + q[2] + '.' }); });
+      P.push({ vis: '<div class="md-emo">🐢🥚</div>' + card('🥚 PONEN HUEVOS CON CÁSCARA, EN LA TIERRA'), txt: 'Y PARA TENER CRÍAS, PONEN <b>HUEVOS CON CÁSCARA</b> ENTERRADOS EN LA TIERRA O LA ARENA.' }); return P; });
+  } };
+  M.reptil_sol_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = SOL3[N.rot(SOL3.length, u)]; return { cons: q[0] + ' ' + q[1] + '. ¿QUÉ HACE EL LAGARTO?', html: '<div class="md-emo">🦎</div>', ops: mezclar(SOL3.map(function (x) { return x[3]; })), ok: q[3], ayuda: 'SU CUERPO ESTÁ COMO EL LUGAR: CON FRÍO VA LENTO; PARA CALENTARSE, SOL; CON MUCHO CALOR, SOMBRA.', bien: '¡SÍ! ' + q[3].slice(q[3].indexOf(' ') + 1) + '.' }; });
+  } };
+  var CT3 = [['🐟', 'PECES', 'EN EL AGUA', 'BRANQUIAS', 'CON ESCAMAS'], ['🐸', 'ANFIBIOS', 'AGUA Y TIERRA', 'PULMONES Y PIEL', 'HÚMEDA, SIN ESCAMAS'], ['🦎', 'REPTILES', 'MÁS EN LA TIERRA', 'PULMONES', 'SECA, CON ESCAMAS']];
+  function ctD3(k, on) { var cab = ['', '🏠 VIVE', '🫁 RESPIRA', '🧴 PIEL']; return '<table style="margin:0 auto;border-collapse:collapse;background:#fff;font-weight:800;font-size:12px"><tr>' + cab.map(function (c) { return '<th style="border:3px solid #455A64;padding:4px 6px;background:#C8E6C9">' + c + '</th>'; }).join('') + '</tr>' + CT3.map(function (r, i) { return '<tr><td style="border:3px solid #455A64;padding:4px 6px;font-size:13px">' + r[0] + ' ' + r[1] + '</td>' + [2, 3, 4].map(function (c, j) { var n = j * 3 + i; return '<td style="border:3px solid #455A64;padding:4px 6px' + (n === on ? ';background:#FFF59D' : '') + '">' + (n < k ? r[c] : '') + '</td>'; }).join('') + '</tr>'; }).join('') + '</table>'; }
+  M.cuadro_tres = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: ctD3(0), txt: 'NINA ARMA UN <b>CUADRO</b> PARA COMPARAR LOS TRES GRUPOS.' }], C = ['DÓNDE VIVEN', 'CÓMO RESPIRAN', 'CÓMO ES SU PIEL'];
+      C.forEach(function (c, j) { P.push({ vis: ctD3(3 * j + 3, 3 * j + 1), txt: 'COLUMNA «' + c + '»: ' + CT3.map(function (r) { return r[1] + ', ' + r[2 + j]; }).join('; ') + '.' }); });
+      P.push({ vis: ctD3(9) + card('🔎 LA PIEL ES LA MEJOR PISTA PARA DIFERENCIARLOS'), txt: 'MIRANDO EL CUADRO SE VEN LAS <b>DIFERENCIAS</b> DE UN VISTAZO.' }); return P; });
+  } };
+  var CTX3 = [['RESPIRA CON BRANQUIAS TODA SU VIDA', 0], ['TIENE LA PIEL HÚMEDA Y SIN ESCAMAS', 1], ['TIENE LA PIEL SECA CON ESCAMAS DURAS', 2], ['DE CRÍA VIVE EN EL AGUA Y DE ADULTO SALTA EN LA TIERRA', 1], ['RESPIRA CON PULMONES Y TOMA SOL PARA CALENTARSE', 2], ['VIVE SIEMPRE EN EL AGUA Y TIENE ALETAS', 0]];
+  M.cuadro_tres_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = CTX3[N.rot(CTX3.length, u)]; return { cons: 'PISTA: «' + q[0] + '». ¿DE QUÉ GRUPO ES?', html: ctD3(9), ops: CT3.map(function (r) { return r[0] + ' ' + r[1]; }), ok: CT3[q[1]][0] + ' ' + CT3[q[1]][1], ayuda: 'BUSCÁ LA PISTA EN EL CUADRO.', bien: '¡SÍ! ' + CT3[q[1]][1] + '.' }; });
+  } };
+  var QG3 = [['TIBURÓN', '🦈', 0], ['SAPO', '🐸', 1], ['IGUANA', '🦎', 2], ['MOJARRA', '🐠', 0], ['TORTUGA', '🐢', 2]];
+  var QGP3 = ['¿RESPIRA CON BRANQUIAS?', '¿TIENE LA PIEL HÚMEDA?', '¿TIENE PIEL SECA CON ESCAMAS?'];
+  M.que_grupo3 = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('a', 'Animal', QG3.map(function (x, i) { return [i, x[1] + ' ' + x[0]]; }), 0), function (o) { var a = QG3[+(o.a || 0)] || QG3[0], g = a[2];
+      var P = [{ vis: '<div class="md-emo">' + a[1] + '</div>', txt: 'NINA ENCUENTRA ' + (a[0] === 'TIBURÓN' || a[0] === 'SAPO' ? 'UN ' : 'UNA ') + a[0] + '. ¿ES PEZ, ANFIBIO O REPTIL? USA UNA <b>CLAVE</b>.' }];
+      for (var i = 0; i <= g; i++) P.push({ vis: '<div class="md-emo">' + a[1] + '</div>' + card((i === g ? '✅ ' : '❌ ') + QGP3[i] + ' ' + (i === g ? 'SÍ' : 'NO')), txt: 'PREGUNTA ' + (i + 1) + ': ' + QGP3[i] + ' <b>' + (i === g ? 'SÍ' : 'NO') + '</b>.' });
+      P.push({ vis: '<div class="md-emo">' + a[1] + '</div>' + card('🔑 ES ' + ['UN PEZ', 'UN ANFIBIO', 'UN REPTIL'][g]), txt: '¡LISTO! ' + (a[0] === 'TIBURÓN' || a[0] === 'SAPO' ? 'EL ' : 'LA ') + a[0] + ' ES <b>' + ['UN PEZ', 'UN ANFIBIO', 'UN REPTIL'][g] + '</b>.' });
+      P.push({ vis: fila(CT3.map(function (r) { return ficha(r[0], r[1]); }).join('')) + card('🦴🥚 LOS TRES: VERTEBRADOS QUE PONEN HUEVOS'), txt: 'AUNQUE SON DISTINTOS, LOS TRES GRUPOS TIENEN <b>COLUMNA VERTEBRAL</b> Y PONEN <b>HUEVOS</b>.' }); return P; });
+  } };
+  M.que_grupo3_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var a = QG3[N.rot(QG3.length, u)], g = a[2]; return { cons: 'NINA RESPONDIÓ LA CLAVE DE ' + (a[0] === 'TIBURÓN' || a[0] === 'SAPO' ? 'EL ' : 'LA ') + a[0] + '. ¿QUÉ ES?', html: '<div class="md-emo">' + a[1] + '</div>' + QGP3.slice(0, g + 1).map(function (q, i) { return card(q + ' ' + (i === g ? 'SÍ' : 'NO')); }).join(''), ops: ['🐟 UN PEZ', '🐸 UN ANFIBIO', '🦎 UN REPTIL'], ok: ['🐟 UN PEZ', '🐸 UN ANFIBIO', '🦎 UN REPTIL'][g], ayuda: 'BRANQUIAS: PEZ. PIEL HÚMEDA: ANFIBIO. PIEL SECA CON ESCAMAS: REPTIL.', bien: '¡SÍ! ' + ['UN PEZ', 'UN ANFIBIO', 'UN REPTIL'][g] + '.' }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);

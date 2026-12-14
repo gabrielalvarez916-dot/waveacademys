@@ -1,0 +1,1735 @@
+{
+ "subject_id": "6d524570-8953-4105-9fc4-f937d67f13b3",
+ "tema": 3,
+ "estilo": "primeros",
+ "practica": "Práctica general: peces, anfibios y reptiles",
+ "examen_titulo": "Nivel jefe: peces, anfibios y reptiles",
+ "niveles": {
+  "1": {
+   "estilo": "primeros",
+   "objetivo": "Vas a conocer cómo son los peces y cómo respiran.",
+   "vas_a_ver": [
+    "Las partes del pez",
+    "Las escamas",
+    "Las branquias"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Cómo es un pez",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Peces",
+       "texto": "Vertebrados que viven siempre en el agua."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Su cuerpo es <b>alargado</b> y está cubierto de <b>escamas</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Nadan moviendo sus <b>aletas</b> y la cola."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Las partes del pez",
+       "texto": "Cada una sirve para algo.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Las branquias",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Branquias",
+       "texto": "Partes del pez que sacan el oxígeno del agua."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "El agua entra por la <b>boca</b> y pasa por las branquias."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Después sale por los <b>costados</b> de la cabeza."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Así respira",
+       "texto": "Siempre dentro del agua.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Para practicar",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Mirá las pistas. Las vas a usar en la carpeta."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "¿Qué parte es?",
+       "texto": "Pensá en cada una.",
+       "png_base64": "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"
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "La mojarra",
+    "planteo": "¿Cómo es este pez?",
+    "pasos": [
+     "Tiene escamas.",
+     "Nada con aletas.",
+     "Respira con branquias."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "Los peces respiran con…",
+    "pasos": [
+     "…___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "Tu pez",
+    "planteo": "Dibujá un pez y escribí el nombre de sus partes."
+   },
+   "tip": {
+    "titulo": "Mirá la cabeza",
+    "texto": "Las branquias están a los costados."
+   },
+   "ojo": [
+    "Los peces no respiran aire.",
+    "Fuera del agua, el pez no puede respirar."
+   ],
+   "resumen": [
+    {
+     "titulo": "Peces",
+     "texto": "Viven en el agua."
+    },
+    {
+     "titulo": "Escamas",
+     "texto": "Cubren su piel."
+    },
+    {
+     "titulo": "Branquias",
+     "texto": "Para respirar."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Oxígeno",
+     "significado": "Parte del aire y del agua que necesitamos para vivir."
+    },
+    {
+     "palabra": "Aleta",
+     "significado": "Parte del pez que sirve para nadar."
+    }
+   ],
+   "carpeta": [
+    "PISTA 1: «SIRVE PARA RESPIRAR EN EL AGUA». ¿QUÉ PARTE DEL PEZ ES?",
+    "PISTA 2: «PLAQUITAS QUE CUBREN LA PIEL». ¿QUÉ PARTE DEL PEZ ES?",
+    "DIBUJÁ UN PEZ Y ESCRIBÍ EL NOMBRE DE CUATRO PARTES.",
+    "LEO DICE QUE LOS PECES RESPIRAN CON PULMONES. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "BRANQUIAS",
+     "branquias",
+     "Branquias",
+     "LAS BRANQUIAS",
+     "las branquias",
+     "Las branquias"
+    ],
+    [
+     "ESCAMAS",
+     "escamas",
+     "Escamas",
+     "LAS ESCAMAS",
+     "las escamas",
+     "Las escamas"
+    ],
+    [
+     "MI DIBUJO"
+    ],
+    [
+     "NO",
+     "no",
+     "No"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "BRANQUIAS.",
+    "solo": "Tu pez.",
+    "carpeta": [
+     "LAS BRANQUIAS.",
+     "LAS ESCAMAS.",
+     "ESCAMAS, ALETAS, COLA Y BRANQUIAS.",
+     "NO: CON BRANQUIAS."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LAS PARTES DEL PEZ",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EL CUERPO DE LOS PECES ESTÁ HECHO PARA VIVIR SIEMPRE DENTRO DEL AGUA; CADA PARTE CUMPLE UNA TAREA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LAS ESCAMAS PROTEGEN.",
+         "LAS ALETAS SIRVEN PARA NADAR.",
+         "LAS BRANQUIAS, PARA RESPIRAR."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "pez_partes",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "pez_partes_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "RESPIRAR BAJO EL AGUA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LOS PECES NO SALEN A TOMAR AIRE: SACAN EL OXÍGENO DEL AGUA QUE PASA POR SUS BRANQUIAS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL AGUA ENTRA POR LA BOCA.",
+         "PASA POR LAS BRANQUIAS.",
+         "SALE POR LOS COSTADOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "branquias_agua",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "branquias_agua_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "PECES",
+      "definicion": "SON VERTEBRADOS QUE VIVEN SIEMPRE EN EL AGUA.",
+      "ejemplo": "LA MOJARRA Y EL TIBURÓN 🐟."
+     },
+     {
+      "concepto": "ESCAMAS",
+      "definicion": "SON PLAQUITAS QUE CUBREN Y PROTEGEN LA PIEL DEL PEZ.",
+      "ejemplo": "BRILLAN CON EL SOL 🔷."
+     },
+     {
+      "concepto": "BRANQUIAS",
+      "definicion": "SON LAS PARTES QUE SACAN EL OXÍGENO DEL AGUA.",
+      "ejemplo": "ESTÁN A LOS COSTADOS DE LA CABEZA 🫧."
+     }
+    ]
+   }
+  },
+  "2": {
+   "estilo": "primeros",
+   "objetivo": "Vas a conocer a los anfibios y cómo cambian al crecer.",
+   "vas_a_ver": [
+    "La metamorfosis",
+    "El renacuajo",
+    "La doble vida"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "La rana cambia",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Anfibios",
+       "texto": "Vertebrados que viven en el agua y en la tierra."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "La rana pone sus <b>huevos</b> en el agua."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Nace un <b>renacuajo</b>: tiene cola y no tiene patas."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Le salen patas, se achica la cola… ¡y es una rana!"
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Metamorfosis",
+       "texto": "Un gran cambio.",
+       "png_base64": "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27riWDeML7rSPlOBlM2D6HqHrvT6v6LLp1AOutKtrkpJQW8r2Ru64iI9CC660q7ykpTTAl1TssvXYuhyZ6iKrtgP6EZX8qHayW4U6UtdwseXQL+86rJDSgnfzIXoetfcZc5ajTp3GRuj3euKoQ1+XOt391tdJg0dfBddrmkW3VmKousPnaEzu2u6YuoZ3aaTLXlX1viDLpczuApudRl03XjcNegqnaGuuuL/rtdlc91SRdOfs0v5swMysutDuoyxp7YYnrUaJtW/OtOkWS5ObWXWixq9/J2urkyHtm6aueujrUZXu7Q3dcWlvj1wbo6khW+SpOqyrXnXjlDjztDTGd6iS9Rq9LYu4foD41HwY4jtUEllt2v68+JNn84Ej467kljFcdfE464a5PQ6dwk76CodiC1TVm70i+F0jBtOToSS6n09EHO59sUCl6zlEWUfvjmDElqcMO68oKLrD7pqejWdoW905fSyOfil9JUWMefGMOTstKPwg4pyLN6f4m3PGWrOGU7QVdPriq683OaZqpzd6w+tpfX1rH726JuT/G117dI2ZHyszFnVtFWckX8PoYYZkc/3mXjRS5qB+LuEH6pfUeeH61ht6mUyabp4TrjWM9HcHbawK6O74dTvTui0puJ617+J7KxfsK9A1zRyn+gVutajy+kdulaBsuUtHegCdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdAG6/t+69uhakP0Nur4L4rYmXYq4LahLTNEVq+eeuC1E7By2U3QJeo1lO439ZsPk9T+durIuquEipMompumKY2g2FrG1n14Lc3od8bWMranJtdlsY3p93yNsZlkp7GozmVQOg+i9UoKmYwZTQu2zrOmlMPnaf4cFON5kK9RDdSR4s7MXm1sJ+YmxeTNLbTcfYRsqKsyDEhsAAAAAAAAAAAAAAAAAAAAAWA1bqQ+HZ5iBp8NByw/J0ofnrzAnT4ebjckD4ZufZ33bOw1lyayYpTADtZIdtjfbejpoPs8wF7JMPjf4SraeNTGc2ViagA6TdcVhT5L4zY6OaTK135BpEMFbyNfhhuSiEi7zubynEPuJ6RWGPNNjLJdeenItPBC4hdqNydVQUwsXJJa27dSpi0ZjKQ5TJ68w4JmwLTl5oev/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"
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Doble vida",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "El renacuajo vive en el agua y respira con <b>branquias</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "La rana adulta respira con <b>pulmones</b> y con su piel."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Su piel es <b>húmeda</b> y no tiene escamas."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Anfibios",
+       "texto": "Viven cerca del agua.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Para practicar",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Mirá las tarjetas. Las vas a usar en la carpeta."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "La rana",
+       "texto": "Pensá en cada una.",
+       "png_base64": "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"
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "El sapo",
+    "planteo": "¿Por qué es anfibio?",
+    "pasos": [
+     "Nace en el agua.",
+     "De grande, vive en la tierra.",
+     "Su piel es húmeda."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "La cría de la rana se llama…",
+    "pasos": [
+     "…___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "Tu dibujo",
+    "planteo": "Dibujá cómo cambia la rana, del huevo al adulto."
+   },
+   "tip": {
+    "titulo": "Doble vida",
+    "texto": "Anfibio quiere decir doble vida."
+   },
+   "ojo": [
+    "El renacuajo no es un pez.",
+    "Los anfibios no tienen escamas."
+   ],
+   "resumen": [
+    {
+     "titulo": "Anfibios",
+     "texto": "Agua y tierra."
+    },
+    {
+     "titulo": "Renacuajo",
+     "texto": "La cría."
+    },
+    {
+     "titulo": "Piel",
+     "texto": "Húmeda."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Metamorfosis",
+     "significado": "Gran cambio del cuerpo al crecer."
+    },
+    {
+     "palabra": "Renacuajo",
+     "significado": "Cría de la rana o del sapo."
+    }
+   ],
+   "carpeta": [
+    "TARJETA 1: ¿CÓMO SE LLAMA LA CRÍA DE LA RANA, QUE TIENE COLA?",
+    "TARJETA 2: LA PIEL DEL SAPO, ¿ES HÚMEDA O TIENE ESCAMAS?",
+    "DIBUJÁ CÓMO CAMBIA LA RANA: HUEVO, RENACUAJO Y RANA.",
+    "LEO DICE QUE EL RENACUAJO ES UN PEZ. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "RENACUAJO",
+     "renacuajo",
+     "Renacuajo",
+     "EL RENACUAJO",
+     "el renacuajo",
+     "El renacuajo"
+    ],
+    [
+     "HÚMEDA",
+     "húmeda",
+     "Húmeda",
+     "HUMEDA",
+     "humeda",
+     "Humeda",
+     "ES HÚMEDA",
+     "es húmeda",
+     "Es húmeda",
+     "ES HUMEDA",
+     "es humeda",
+     "Es humeda"
+    ],
+    [
+     "MI DIBUJO"
+    ],
+    [
+     "NO",
+     "no",
+     "No"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "RENACUAJO.",
+    "solo": "Tu dibujo.",
+    "carpeta": [
+     "RENACUAJO.",
+     "HÚMEDA.",
+     "TU DIBUJO.",
+     "NO: ES UN ANFIBIO."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LA RANA CAMBIA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "MIENTRAS CRECE, LA RANA CAMBIA TANTO SU CUERPO QUE DE CRÍA PARECE OTRO ANIMAL."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "NACE DE UN HUEVO.",
+         "PRIMERO ES RENACUAJO.",
+         "DESPUÉS LE SALEN PATAS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "metamorfosis_rana",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "metamorfosis_rana_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "DOBLE VIDA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LOS ANFIBIOS PASAN UNA PARTE DE SU VIDA EN EL AGUA Y OTRA TAMBIÉN EN LA TIERRA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL RENACUAJO USA BRANQUIAS.",
+         "EL ADULTO USA PULMONES.",
+         "SU PIEL ES HÚMEDA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "doble_vida",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "doble_vida_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "ANFIBIOS",
+      "definicion": "SON VERTEBRADOS QUE VIVEN EN EL AGUA Y EN LA TIERRA.",
+      "ejemplo": "LA RANA Y EL SAPO 🐸."
+     },
+     {
+      "concepto": "RENACUAJO",
+      "definicion": "ES LA CRÍA DE LA RANA: TIENE COLA Y VIVE EN EL AGUA.",
+      "ejemplo": "NADA EN LA LAGUNA 〰️."
+     },
+     {
+      "concepto": "METAMORFOSIS",
+      "definicion": "ES EL GRAN CAMBIO DEL CUERPO MIENTRAS CRECE.",
+      "ejemplo": "DE RENACUAJO A RANA 🔄."
+     }
+    ]
+   }
+  },
+  "3": {
+   "estilo": "primeros",
+   "objetivo": "Vas a conocer a los reptiles y su piel.",
+   "vas_a_ver": [
+    "La piel con escamas",
+    "El sol",
+    "Los huevos"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Los reptiles",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Reptiles",
+       "texto": "Vertebrados con piel seca cubierta de escamas."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Respiran con <b>pulmones</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "El lagarto tiene patas cortas. La serpiente se <b>arrastra</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "La tortuga tiene un <b>caparazón</b>."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Reptiles",
+       "texto": "Piel seca con escamas.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Sol y huevos",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "A la mañana, el lagarto está frío y se mueve <b>lento</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Se pone al <b>sol</b> para calentarse."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Si hace mucho calor, busca la <b>sombra</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Ponen <b>huevos con cáscara</b> en la tierra o la arena."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "El día del lagarto",
+       "texto": "Según el calor.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Para practicar",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Mirá las tarjetas. Las vas a usar en la carpeta."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Los reptiles",
+       "texto": "Pensá en cada una.",
+       "png_base64": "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"
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "La serpiente",
+    "planteo": "¿Por qué es reptil?",
+    "pasos": [
+     "Piel seca con escamas.",
+     "Respira con pulmones.",
+     "Pone huevos."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "Para calentarse, el lagarto se pone al…",
+    "pasos": [
+     "…___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "Tu reptil",
+    "planteo": "Dibujá un reptil y escribí cómo es su piel."
+   },
+   "tip": {
+    "titulo": "Tocá con los ojos",
+    "texto": "La piel de un reptil es seca."
+   },
+   "ojo": [
+    "La serpiente es reptil aunque no tenga patas.",
+    "No tocamos animales que no conocemos."
+   ],
+   "resumen": [
+    {
+     "titulo": "Reptiles",
+     "texto": "Piel seca con escamas."
+    },
+    {
+     "titulo": "Sol",
+     "texto": "Para calentarse."
+    },
+    {
+     "titulo": "Huevos",
+     "texto": "Con cáscara."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Caparazón",
+     "significado": "Cubierta dura de la tortuga."
+    },
+    {
+     "palabra": "Yacaré",
+     "significado": "Reptil grande de nuestros ríos."
+    }
+   ],
+   "carpeta": [
+    "TARJETA 1: ¿CÓMO ES LA PIEL DEL LAGARTO?",
+    "TARJETA 2: LA TORTUGA, ¿PONE SUS HUEVOS EN EL AGUA O EN LA TIERRA?",
+    "ES DE MAÑANA Y HACE FRÍO. ¿QUÉ HACE EL LAGARTO PARA CALENTARSE?",
+    "LEO DICE QUE LA SERPIENTE NO ES REPTIL PORQUE NO TIENE PATAS. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "SECA CON ESCAMAS",
+     "seca con escamas",
+     "Seca con escamas",
+     "CON ESCAMAS",
+     "con escamas",
+     "Con escamas",
+     "ESCAMAS",
+     "escamas",
+     "Escamas",
+     "SECA",
+     "seca",
+     "Seca"
+    ],
+    [
+     "TIERRA",
+     "tierra",
+     "Tierra",
+     "EN LA TIERRA",
+     "en la tierra",
+     "En la tierra",
+     "EN LA ARENA",
+     "en la arena",
+     "En la arena",
+     "ARENA",
+     "arena",
+     "Arena"
+    ],
+    [
+     "SE PONE AL SOL",
+     "se pone al sol",
+     "Se pone al sol",
+     "TOMA SOL",
+     "toma sol",
+     "Toma sol",
+     "AL SOL",
+     "al sol",
+     "Al sol",
+     "SOL",
+     "sol",
+     "Sol"
+    ],
+    [
+     "NO",
+     "no",
+     "No"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "SOL.",
+    "solo": "Tu reptil.",
+    "carpeta": [
+     "SECA CON ESCAMAS.",
+     "EN LA TIERRA.",
+     "SE PONE AL SOL.",
+     "NO: TIENE PIEL SECA CON ESCAMAS."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "PIEL CON ESCAMAS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LOS REPTILES TIENEN LA PIEL SECA Y DURA, CUBIERTA DE ESCAMAS, Y RESPIRAN AIRE CON PULMONES."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL LAGARTO CAMINA.",
+         "LA SERPIENTE SE ARRASTRA.",
+         "LA TORTUGA TIENE CAPARAZÓN."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "reptil_piel",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "reptil_piel_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "SOL, SOMBRA Y HUEVOS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EL CUERPO DE UN REPTIL SE ENFRÍA O SE CALIENTA SEGÚN EL LUGAR, ASÍ QUE BUSCA EL SOL O LA SOMBRA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "CON FRÍO, SE MUEVE LENTO.",
+         "AL SOL, SE CALIENTA.",
+         "PONE HUEVOS CON CÁSCARA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "reptil_sol",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "reptil_sol_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "REPTILES",
+      "definicion": "SON VERTEBRADOS DE PIEL SECA CUBIERTA DE ESCAMAS.",
+      "ejemplo": "EL LAGARTO Y LA SERPIENTE 🦎."
+     },
+     {
+      "concepto": "CAPARAZÓN",
+      "definicion": "ES LA CUBIERTA DURA QUE PROTEGE A LA TORTUGA.",
+      "ejemplo": "SE ESCONDE ADENTRO 🐢."
+     },
+     {
+      "concepto": "TOMAR SOL",
+      "definicion": "LOS REPTILES SE PONEN AL SOL PARA CALENTAR SU CUERPO.",
+      "ejemplo": "EL LAGARTO SOBRE UNA PIEDRA ☀️."
+     }
+    ]
+   }
+  },
+  "4": {
+   "estilo": "primeros",
+   "objetivo": "Vas a comparar peces, anfibios y reptiles.",
+   "vas_a_ver": [
+    "El cuadro",
+    "Las diferencias",
+    "Lo que comparten"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Comparo",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Nina arma un <b>cuadro</b> con los tres grupos."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Peces: agua, branquias, escamas."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Anfibios: agua y tierra, piel <b>húmeda</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Reptiles: pulmones, piel <b>seca</b> con escamas."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Los tres grupos",
+       "texto": "Son distintos.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Lo que comparten",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Los tres tienen <b>columna vertebral</b>: son vertebrados."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Los tres ponen <b>huevos</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "La <b>piel</b> es la mejor pista para saber qué grupo es."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "En común",
+       "texto": "Los tres grupos.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Para practicar",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Mirá las pistas. Las vas a usar en la carpeta."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "¿Qué grupo es?",
+       "texto": "Pensá en cada una.",
+       "png_base64": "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"
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "El tiburón",
+    "planteo": "¿Qué grupo es?",
+    "pasos": [
+     "Vive en el agua.",
+     "Respira con branquias.",
+     "Es un pez."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "Los tres grupos tienen columna…",
+    "pasos": [
+     "…___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "Tu cuadro",
+    "planteo": "Armá un cuadro con un pez, un anfibio y un reptil."
+   },
+   "tip": {
+    "titulo": "Mirá la piel",
+    "texto": "Escamas, húmeda o seca: es la pista."
+   },
+   "ojo": [
+    "Solo los peces usan branquias toda la vida.",
+    "Los tres son vertebrados."
+   ],
+   "resumen": [
+    {
+     "titulo": "Peces",
+     "texto": "Branquias."
+    },
+    {
+     "titulo": "Anfibios",
+     "texto": "Piel húmeda."
+    },
+    {
+     "titulo": "Reptiles",
+     "texto": "Piel seca."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Comparar",
+     "significado": "Buscar en qué se parecen y en qué no."
+    },
+    {
+     "palabra": "Diferencia",
+     "significado": "Algo que los hace distintos."
+    }
+   ],
+   "carpeta": [
+    "PISTA 1: «PIEL HÚMEDA Y SIN ESCAMAS». ¿QUÉ GRUPO ES?",
+    "PISTA 2: ¿QUÉ TIENEN LOS TRES GRUPOS EN COMÚN?",
+    "ARMÁ UN CUADRO CON UN PEZ, UN ANFIBIO Y UN REPTIL: CÓMO RESPIRAN Y CÓMO ES SU PIEL.",
+    "LEO DICE QUE LOS TRES GRUPOS RESPIRAN CON BRANQUIAS. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "analizar",
+    "analizar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "ANFIBIOS",
+     "anfibios",
+     "Anfibios",
+     "ANFIBIO",
+     "anfibio",
+     "Anfibio",
+     "LOS ANFIBIOS",
+     "los anfibios",
+     "Los anfibios"
+    ],
+    [
+     "COLUMNA VERTEBRAL",
+     "columna vertebral",
+     "Columna vertebral",
+     "COLUMNA",
+     "columna",
+     "Columna",
+     "SON VERTEBRADOS",
+     "son vertebrados",
+     "Son vertebrados",
+     "VERTEBRADOS",
+     "vertebrados",
+     "Vertebrados",
+     "PONEN HUEVOS",
+     "ponen huevos",
+     "Ponen huevos",
+     "HUEVOS",
+     "huevos",
+     "Huevos",
+     "HUESOS",
+     "huesos",
+     "Huesos"
+    ],
+    [
+     "MI CUADRO"
+    ],
+    [
+     "NO",
+     "no",
+     "No"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "VERTEBRAL.",
+    "solo": "Tu cuadro.",
+    "carpeta": [
+     "LOS ANFIBIOS.",
+     "COLUMNA VERTEBRAL Y HUEVOS.",
+     "TU CUADRO.",
+     "NO: SOLO LOS PECES."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "EL CUADRO DE LOS TRES",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA COMPARAR LOS TRES GRUPOS, NINA ORDENA EN UN CUADRO DÓNDE VIVEN, CÓMO RESPIRAN Y CÓMO ES SU PIEL."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "PECES: BRANQUIAS.",
+         "ANFIBIOS: PIEL HÚMEDA.",
+         "REPTILES: PIEL SECA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "cuadro_tres",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "cuadro_tres_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "¿QUÉ GRUPO ES?",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "ANTE UN ANIMAL NUEVO, NINA USA UNA CLAVE CORTA CON PREGUNTAS SOBRE LA RESPIRACIÓN Y LA PIEL."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "¿BRANQUIAS? PEZ.",
+         "¿PIEL HÚMEDA? ANFIBIO.",
+         "¿PIEL SECA? REPTIL."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "que_grupo3",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "que_grupo3_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "COMPARAR",
+      "definicion": "ES BUSCAR EN QUÉ SE PARECEN Y EN QUÉ SON DISTINTOS.",
+      "ejemplo": "EL CUADRO DE LOS TRES GRUPOS 🔎."
+     },
+     {
+      "concepto": "LA PISTA DE LA PIEL",
+      "definicion": "CON ESCAMAS EN EL AGUA, HÚMEDA O SECA: CADA GRUPO TIENE LA SUYA.",
+      "ejemplo": "LA PIEL HÚMEDA DEL SAPO 💧."
+     },
+     {
+      "concepto": "EN COMÚN",
+      "definicion": "LOS TRES GRUPOS TIENEN COLUMNA VERTEBRAL Y PONEN HUEVOS.",
+      "ejemplo": "PEZ, RANA Y LAGARTO 🦴🥚."
+     }
+    ]
+   }
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA PARTE DEL PEZ CON PARA QUÉ SIRVE.",
+    "o": {
+     "izquierda": [
+      "🔷 ESCAMAS",
+      "🪭 ALETAS",
+      "🫧 BRANQUIAS"
+     ],
+     "derecha": [
+      "PROTEGEN LA PIEL",
+      "SIRVEN PARA NADAR",
+      "SIRVEN PARA RESPIRAR"
+     ]
+    },
+    "r": {
+     "pares": {
+      "🔷 ESCAMAS": "PROTEGEN LA PIEL",
+      "🪭 ALETAS": "SIRVEN PARA NADAR",
+      "🫧 BRANQUIAS": "SIRVEN PARA RESPIRAR"
+     }
+    },
+    "e": "CADA PARTE TIENE SU TAREA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ CÓMO RESPIRA EL PEZ.",
+    "o": [
+     "↘️ SALE POR LOS COSTADOS",
+     "💧 ENTRA POR LA BOCA",
+     "🫧 PASA POR LAS BRANQUIAS"
+    ],
+    "r": {
+     "orden": [
+      "💧 ENTRA POR LA BOCA",
+      "🫧 PASA POR LAS BRANQUIAS",
+      "↘️ SALE POR LOS COSTADOS"
+     ]
+    },
+    "e": "ASÍ TOMA EL OXÍGENO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[problema]] UN PEZ QUEDÓ FUERA DEL AGUA. ¿QUÉ LE PASA?",
+    "o": [
+     "NO PUEDE RESPIRAR",
+     "RESPIRA MEJOR",
+     "NO LE PASA NADA"
+    ],
+    "r": {
+     "correcta": "NO PUEDE RESPIRAR"
+    },
+    "e": "SUS BRANQUIAS NECESITAN AGUA.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LEO HABLÓ DE LOS PECES. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "TIENEN ESCAMAS",
+      "RESPIRAN CON PULMONES",
+      "NADAN CON ALETAS"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "RESPIRAN CON BRANQUIAS.",
+    "n": "error"
+   }
+  ],
+  "2": [
+   {
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ CÓMO CRECE LA RANA.",
+    "o": [
+     "🐸 RANA ADULTA",
+     "🥚 HUEVOS",
+     "🦵 LE SALEN PATAS",
+     "〰️ RENACUAJO"
+    ],
+    "r": {
+     "orden": [
+      "🥚 HUEVOS",
+      "〰️ RENACUAJO",
+      "🦵 LE SALEN PATAS",
+      "🐸 RANA ADULTA"
+     ]
+    },
+    "e": "ESE CAMBIO ES LA METAMORFOSIS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿RENACUAJO O RANA ADULTA?",
+    "o": {
+     "elementos": [
+      "TIENE COLA",
+      "RESPIRA CON BRANQUIAS",
+      "TIENE 4 PATAS",
+      "RESPIRA CON PULMONES"
+     ],
+     "categorias": [
+      "RENACUAJO",
+      "RANA ADULTA"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "TIENE COLA": "RENACUAJO",
+      "RESPIRA CON BRANQUIAS": "RENACUAJO",
+      "TIENE 4 PATAS": "RANA ADULTA",
+      "RESPIRA CON PULMONES": "RANA ADULTA"
+     }
+    },
+    "e": "CAMBIA MUCHO AL CRECER.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "LA CRÍA DE LA RANA SE LLAMA ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "RENACUAJO",
+       "renacuajo",
+       "Renacuajo"
+      ]
+     ]
+    },
+    "e": "TIENE COLA Y VIVE EN EL AGUA.",
+    "n": "recordar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LEO HABLÓ DE LOS ANFIBIOS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "LA RANA ES UN ANFIBIO",
+      "EL RENACUAJO ES UN PEZ",
+      "SU PIEL ES HÚMEDA"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "ES LA CRÍA DE LA RANA.",
+    "n": "error"
+   }
+  ],
+  "3": [
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿ES UN REPTIL?",
+    "o": {
+     "elementos": [
+      "🦎 LAGARTO",
+      "🐢 TORTUGA",
+      "🐸 SAPO",
+      "🐟 MOJARRA"
+     ],
+     "categorias": [
+      "SÍ",
+      "NO"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🦎 LAGARTO": "SÍ",
+      "🐢 TORTUGA": "SÍ",
+      "🐸 SAPO": "NO",
+      "🐟 MOJARRA": "NO"
+     }
+    },
+    "e": "MIRÁ SU PIEL.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] UNÍ CADA MOMENTO CON LO QUE HACE EL LAGARTO.",
+    "o": {
+     "izquierda": [
+      "🌅 HACE FRÍO",
+      "☀️ SALE EL SOL",
+      "🌳 HACE MUCHO CALOR"
+     ],
+     "derecha": [
+      "SE MUEVE LENTO",
+      "SE CALIENTA",
+      "BUSCA LA SOMBRA"
+     ]
+    },
+    "r": {
+     "pares": {
+      "🌅 HACE FRÍO": "SE MUEVE LENTO",
+      "☀️ SALE EL SOL": "SE CALIENTA",
+      "🌳 HACE MUCHO CALOR": "BUSCA LA SOMBRA"
+     }
+    },
+    "e": "SU CUERPO ESTÁ COMO EL LUGAR.",
+    "n": "analizar"
+   },
+   {
+    "t": "multi_select",
+    "p": "¿CÓMO SON LOS REPTILES? ELEGÍ TODOS.",
+    "o": [
+     "🛡️ PIEL SECA CON ESCAMAS",
+     "🫁 RESPIRAN CON PULMONES",
+     "🥚 PONEN HUEVOS CON CÁSCARA",
+     "🫧 RESPIRAN CON BRANQUIAS"
+    ],
+    "r": {
+     "correctas": [
+      "🛡️ PIEL SECA CON ESCAMAS",
+      "🫁 RESPIRAN CON PULMONES",
+      "🥚 PONEN HUEVOS CON CÁSCARA"
+     ]
+    },
+    "e": "COMO EL YACARÉ.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LEO HABLÓ DE LOS REPTILES. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EL LAGARTO TOMA SOL",
+      "LA SERPIENTE NO ES REPTIL",
+      "LA TORTUGA TIENE CAPARAZÓN"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "TIENE PIEL SECA CON ESCAMAS.",
+    "n": "error"
+   }
+  ],
+  "4": [
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA GRUPO CON SU PIEL.",
+    "o": {
+     "izquierda": [
+      "🐟 PECES",
+      "🐸 ANFIBIOS",
+      "🦎 REPTILES"
+     ],
+     "derecha": [
+      "CON ESCAMAS, EN EL AGUA",
+      "HÚMEDA, SIN ESCAMAS",
+      "SECA, CON ESCAMAS"
+     ]
+    },
+    "r": {
+     "pares": {
+      "🐟 PECES": "CON ESCAMAS, EN EL AGUA",
+      "🐸 ANFIBIOS": "HÚMEDA, SIN ESCAMAS",
+      "🦎 REPTILES": "SECA, CON ESCAMAS"
+     }
+    },
+    "e": "LA PIEL ES LA MEJOR PISTA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿QUÉ TIENEN EN COMÚN EL PEZ Y EL LAGARTO?",
+    "o": [
+     "COLUMNA VERTEBRAL",
+     "BRANQUIAS"
+    ],
+    "r": {
+     "correcta": "COLUMNA VERTEBRAL"
+    },
+    "e": "LOS DOS SON VERTEBRADOS.",
+    "n": "analizar"
+   },
+   {
+    "t": "classify",
+    "p": "¿PEZ, ANFIBIO O REPTIL?",
+    "o": {
+     "elementos": [
+      "🦈 TIBURÓN",
+      "🐸 SAPO",
+      "🦎 IGUANA",
+      "🐊 YACARÉ"
+     ],
+     "categorias": [
+      "PEZ",
+      "ANFIBIO",
+      "REPTIL"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🦈 TIBURÓN": "PEZ",
+      "🐸 SAPO": "ANFIBIO",
+      "🦎 IGUANA": "REPTIL",
+      "🐊 YACARÉ": "REPTIL"
+     }
+    },
+    "e": "MIRÁ LA PIEL Y CÓMO RESPIRA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "SOLO LOS ___ RESPIRAN CON BRANQUIAS TODA SU VIDA.",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "PECES",
+       "peces",
+       "Peces"
+      ]
+     ]
+    },
+    "e": "LOS OTROS USAN PULMONES DE ADULTOS.",
+    "n": "error"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] ¿CON QUÉ RESPIRAN LOS PECES?",
+    "o": [
+     "BRANQUIAS",
+     "PULMONES",
+     "ALETAS"
+    ],
+    "r": {
+     "correcta": "BRANQUIAS"
+    },
+    "e": "SACAN EL OXÍGENO DEL AGUA.",
+    "n": "recordar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:0,1,v,7;0,0,h,9;8,0,h,6;0,3,v,6]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) CUBREN LA PIEL DEL PEZ ___ 2) CRÍA DE LA RANA ___ 3) PIEL SECA CON ESCAMAS ___ 4) SIRVEN PARA NADAR ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "ESCAMAS",
+       "escamas"
+      ],
+      [
+       "RENACUAJO",
+       "renacuajo"
+      ],
+      [
+       "REPTIL",
+       "reptil"
+      ],
+      [
+       "ALETAS",
+       "aletas"
+      ]
+     ]
+    },
+    "e": "ESCAMAS, RENACUAJO, REPTIL Y ALETAS.",
+    "n": "recordar"
+   },
+   {
+    "t": "short_answer",
+    "p": "[[armar:SAPO:🐸]] ANFIBIO DE PIEL HÚMEDA, PARIENTE DE LA RANA. ES EL… ARMÁ LA PALABRA.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "SAPO",
+      "sapo",
+      "Sapo",
+      "EL SAPO",
+      "el sapo",
+      "El sapo"
+     ]
+    },
+    "e": "VIVE EN EL AGUA Y EN LA TIERRA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "¿POR QUÉ EL LAGARTO SE PONE AL SOL?",
+    "o": [
+     "PARA CALENTARSE",
+     "PARA RESPIRAR",
+     "PARA MOJARSE"
+    ],
+    "r": {
+     "correcta": "PARA CALENTARSE"
+    },
+    "e": "SU CUERPO ESTÁ COMO EL LUGAR.",
+    "n": "analizar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "¿PARA QUÉ SIRVEN LAS BRANQUIAS?",
+    "o": [
+     "PARA RESPIRAR",
+     "PARA NADAR",
+     "PARA COMER"
+    ],
+    "r": {
+     "correcta": "PARA RESPIRAR"
+    },
+    "e": "SACAN EL OXÍGENO DEL AGUA.",
+    "n": "recordar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "matching",
+    "p": "UNÍ CADA PARTE DEL PEZ.",
+    "o": {
+     "izquierda": [
+      "ESCAMAS",
+      "ALETAS",
+      "BRANQUIAS"
+     ],
+     "derecha": [
+      "PROTEGEN",
+      "NADAR",
+      "RESPIRAR"
+     ]
+    },
+    "r": {
+     "pares": {
+      "ESCAMAS": "PROTEGEN",
+      "ALETAS": "NADAR",
+      "BRANQUIAS": "RESPIRAR"
+     }
+    },
+    "e": "CADA PARTE CON SU TAREA.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "LEO DICE QUE LOS PECES RESPIRAN CON PULMONES. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, CON BRANQUIAS",
+     "SÍ, CON PULMONES",
+     "NO, CON LAS ALETAS"
+    ],
+    "r": {
+     "correcta": "NO, CON BRANQUIAS"
+    },
+    "e": "DENTRO DEL AGUA.",
+    "n": "error"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "ordering",
+    "p": "ORDENÁ CÓMO CRECE LA RANA.",
+    "o": [
+     "RANA ADULTA",
+     "HUEVOS",
+     "RENACUAJO"
+    ],
+    "r": {
+     "orden": [
+      "HUEVOS",
+      "RENACUAJO",
+      "RANA ADULTA"
+     ]
+    },
+    "e": "ES LA METAMORFOSIS.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "EL RENACUAJO, ¿CON QUÉ RESPIRA?",
+    "o": [
+     "CON BRANQUIAS",
+     "CON PULMONES",
+     "CON ESCAMAS"
+    ],
+    "r": {
+     "correcta": "CON BRANQUIAS"
+    },
+    "e": "VIVE EN EL AGUA.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "LEO DICE QUE EL RENACUAJO ES UN PEZ. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, ES UN ANFIBIO",
+     "SÍ, ES UN PEZ",
+     "NO, ES UN REPTIL"
+    ],
+    "r": {
+     "correcta": "NO, ES UN ANFIBIO"
+    },
+    "e": "ES LA CRÍA DE LA RANA.",
+    "n": "error"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "¿CÓMO ES LA PIEL DE LOS REPTILES?",
+    "o": [
+     "SECA CON ESCAMAS",
+     "HÚMEDA SIN ESCAMAS",
+     "CON PLUMAS SUAVES"
+    ],
+    "r": {
+     "correcta": "SECA CON ESCAMAS"
+    },
+    "e": "COMO EL LAGARTO.",
+    "n": "recordar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ: CON FRÍO, EL LAGARTO SE PONE AL ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "SOL",
+       "sol",
+       "Sol"
+      ]
+     ]
+    },
+    "e": "PARA CALENTARSE.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "LEO DICE QUE LA SERPIENTE NO ES REPTIL. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, ES UN REPTIL",
+     "SÍ, NO LO ES",
+     "NO, ES UN ANFIBIO"
+    ],
+    "r": {
+     "correcta": "NO, ES UN REPTIL"
+    },
+    "e": "TIENE PIEL SECA CON ESCAMAS.",
+    "n": "error"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "classify",
+    "p": "¿PEZ, ANFIBIO O REPTIL?",
+    "o": {
+     "elementos": [
+      "MOJARRA",
+      "RANA",
+      "TORTUGA"
+     ],
+     "categorias": [
+      "PEZ",
+      "ANFIBIO",
+      "REPTIL"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "MOJARRA": "PEZ",
+      "RANA": "ANFIBIO",
+      "TORTUGA": "REPTIL"
+     }
+    },
+    "e": "MIRÁ LA PIEL.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "PIEL HÚMEDA Y SIN ESCAMAS. ¿QUÉ GRUPO ES?",
+    "o": [
+     "ANFIBIOS",
+     "REPTILES",
+     "PECES"
+    ],
+    "r": {
+     "correcta": "ANFIBIOS"
+    },
+    "e": "COMO EL SAPO.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "¿QUÉ TIENEN EN COMÚN LOS TRES GRUPOS?",
+    "o": [
+     "COLUMNA VERTEBRAL",
+     "BRANQUIAS",
+     "PIEL HÚMEDA"
+    ],
+    "r": {
+     "correcta": "COLUMNA VERTEBRAL"
+    },
+    "e": "SON VERTEBRADOS.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "LEO DICE QUE LOS TRES RESPIRAN CON BRANQUIAS. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, SOLO LOS PECES",
+     "SÍ, LOS TRES",
+     "NO, NINGUNO"
+    ],
+    "r": {
+     "correcta": "NO, SOLO LOS PECES"
+    },
+    "e": "LOS OTROS, CON PULMONES.",
+    "n": "error"
+   }
+  ]
+ ],
+ "actualizar_preguntas": true
+}
