@@ -385,6 +385,14 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Naturales | `donde_viven5` / `donde_viven5_x` | 3.º m5: invertebrados | sí |
 | Naturales | `papel_ambiente` / `papel_ambiente_x` | 3.º m5: invertebrados | sí |
 | Naturales | `sin_abejas` / `sin_abejas_x` | 3.º m5: invertebrados | sí |
+| Naturales | `monte_seco` / `monte_seco_x` | 3.º m6: plantas de mi región | sí |
+| Naturales | `pastizal` / `pastizal_x` | 3.º m6: plantas de mi región | sí |
+| Naturales | `selva_pisos` / `selva_pisos_x` | 3.º m6: plantas de mi región | sí |
+| Naturales | `puna_frio` / `puna_frio_x` | 3.º m6: plantas de mi región | sí |
+| Naturales | `planta_uso` / `planta_uso_x` | 3.º m6: plantas de mi región | sí |
+| Naturales | `usos_cajas` / `usos_cajas_x` | 3.º m6: plantas de mi región | sí |
+| Naturales | `arbol_partes` / `arbol_partes_x` | 3.º m6: plantas de mi región | sí |
+| Naturales | `arbol_regala` / `arbol_regala_x` | 3.º m6: plantas de mi región | sí |
 | Naturales | `puntos_card` / `puntos_card_x` · `brujula_n` / `brujula_n_x` | Rosa de los vientos que se arma (sol que sale por el este y se esconde por el oeste); la brújula y su aguja al norte. Práctica: qué punto marca la flecha; preguntas de la brújula. |
 | Naturales | `sol_camino` / `sol_camino_x` · `truco_brazo` / `truco_brazo_x` | El camino del sol en el cielo (mañana, mediodía, tarde) y el truco del brazo (derecha al este). Práctica: dónde está el sol según la hora; qué punto queda adelante, atrás o a la izquierda. |
 | Sociales | `mp_producto` / `mp_producto_x` | Materia prima de la naturaleza que se transforma en producto (tomate, leche, trigo, madera, lana, naranja). Práctica: ¿materia prima o producto? |

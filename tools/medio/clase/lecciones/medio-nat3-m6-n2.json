@@ -1,0 +1,199 @@
+{
+ "slug": "medio-nat3-m6-n2",
+ "step_id": "63265382-92e5-4f7b-9505-1769767df387",
+ "materia": "Ciencias Naturales 3",
+ "titulo": "Plantas de la selva y la puna",
+ "sub": "Ciencias Naturales 3 · Misión 6 · Nivel 2",
+ "estilo": "primeros",
+ "escenas": [
+  {
+   "t": "noticia",
+   "cinta": "DESDE LA SELVA",
+   "titular": "¡Hay plantas en todos los pisos!",
+   "bajada": "Arriba, en el medio y abajo",
+   "emoji": "🌳",
+   "titulo": "LA SELVA",
+   "sub": "y la puna",
+   "voz": [
+    "¡Noticia desde la *selva*!",
+    "Hay plantas arriba, en el medio y abajo.",
+    "Hoy: plantas de la selva y de la *puna*."
+   ],
+   "neutro": {
+    "sub": "y la montaña alta",
+    "voz": [
+     "¡Noticia desde la *selva*!",
+     "Hay plantas arriba, en el medio y abajo.",
+     "Hoy: plantas de la selva y de la *montaña alta*."
+    ]
+   }
+  },
+  {
+   "t": "escala",
+   "titulo": "LOS PISOS DE LA SELVA",
+   "items": [
+    {
+     "txt": "Helecho",
+     "emoji": "🌿",
+     "valor": 1
+    },
+    {
+     "txt": "Enredadera",
+     "emoji": "🍃",
+     "valor": 15
+    },
+    {
+     "txt": "Árbol altísimo",
+     "emoji": "🌳",
+     "valor": 40
+    }
+   ],
+   "voz": [
+    "Abajo, en la sombra, el *helecho*.",
+    "En el medio, la *enredadera* que trepa.",
+    "Arriba de todo, el *árbol altísimo* que busca luz."
+   ]
+  },
+  {
+   "t": "definicion",
+   "palabra": "ENREDADERA",
+   "texto": "Planta que trepa enroscándose",
+   "emoji": "〰️",
+   "voz": [
+    "La *enredadera* se enrosca en los troncos.",
+    "Así *trepa* hasta la luz del sol."
+   ]
+  },
+  {
+   "t": "definicion",
+   "palabra": "PUNA",
+   "texto": "Lugar muy alto, frío y con viento",
+   "emoji": "🏔️",
+   "voz": [
+    "La *puna* está en lo alto de las montañas.",
+    "Hace *frío*, hay viento y poca agua."
+   ],
+   "neutro": {
+    "palabra": "MONTAÑA ALTA",
+    "voz": [
+     "En la *montaña alta* la vida es difícil.",
+     "Hace *frío*, hay viento y poca agua."
+    ]
+   }
+  },
+  {
+   "t": "matriz",
+   "titulo": "PROBLEMA Y TRUCO",
+   "celdas": [
+    {
+     "cab": "🥶 FRÍO",
+     "txt": "Bajitas"
+    },
+    {
+     "cab": "🌬️ VIENTO",
+     "txt": "En matas"
+    },
+    {
+     "cab": "💧 POCA AGUA",
+     "txt": "Hojas chiquitas"
+    },
+    {
+     "cab": "☀️ SOL FUERTE",
+     "txt": "Pelitos"
+    }
+   ],
+   "voz": [
+    "Cada problema tiene su truco.",
+    "Con *frío*, crecen bajitas.",
+    "Con *viento*, forman matas.",
+    "Con *poca agua*, hojas chiquitas.",
+    "Con *sol fuerte*, pelitos."
+   ]
+  },
+  {
+   "t": "vof",
+   "afirmacion": "En la puna hay árboles gigantes",
+   "emoji": "🏔️",
+   "verdadero": false,
+   "explicacion": "¡Las plantas son bajitas!",
+   "voz": [
+    "¿Verdadero o falso? En la puna hay árboles gigantes.",
+    "Pensá en el frío y el viento…",
+    "¡*Falso*! Las plantas son *bajitas*."
+   ],
+   "neutro": {
+    "afirmacion": "En la montaña alta hay árboles gigantes",
+    "voz": [
+     "¿Verdadero o falso? En la montaña alta hay árboles gigantes.",
+     "Pensá en el frío y el viento…",
+     "¡*Falso*! Las plantas son *bajitas*."
+    ]
+   }
+  },
+  {
+   "t": "pregunta",
+   "pregunta": "¿Qué hacen las enredaderas para llegar a la luz?",
+   "opciones": [
+    "TREPAN",
+    "SE ESCONDEN"
+   ],
+   "correcta": 0,
+   "voz": [
+    "Ahora vos: ¿cómo llega la enredadera a la luz?",
+    "Pensá en los troncos.",
+    "¡*Trepa* enroscándose!"
+   ]
+  },
+  {
+   "t": "resumen",
+   "items": [
+    [
+     "SELVA",
+     "plantas en pisos"
+    ],
+    [
+     "ENREDADERAS",
+     "trepan"
+    ],
+    [
+     "PUNA",
+     "plantas bajitas"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   },
+   "voz": [
+    "Repasemos lo que aprendimos.",
+    "En la *selva* hay plantas en pisos.",
+    "Las *enredaderas* trepan a la luz.",
+    "En la *puna*, las plantas son bajitas.",
+    "¡Muy bien! Ahora, *a practicar*."
+   ],
+   "neutro": {
+    "items": [
+     [
+      "SELVA",
+      "plantas en pisos"
+     ],
+     [
+      "ENREDADERAS",
+      "trepan"
+     ],
+     [
+      "MONTAÑA ALTA",
+      "plantas bajitas"
+     ]
+    ],
+    "voz": [
+     "Repasemos lo que aprendimos.",
+     "En la *selva* hay plantas en pisos.",
+     "Las *enredaderas* trepan a la luz.",
+     "En la *montaña alta*, las plantas son bajitas.",
+     "¡Muy bien! Ahora, *a practicar*."
+    ]
+   }
+  }
+ ]
+}

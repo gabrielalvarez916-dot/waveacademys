@@ -1,0 +1,1868 @@
+{
+ "subject_id": "6d524570-8953-4105-9fc4-f937d67f13b3",
+ "tema": 6,
+ "estilo": "primeros",
+ "practica": "Práctica general: plantas de mi región",
+ "examen_titulo": "Nivel jefe: plantas de mi región",
+ "niveles": {
+  "1": {
+   "estilo": "primeros",
+   "objetivo": "Vas a conocer plantas de lugares secos y de llanuras.",
+   "vas_a_ver": [
+    "Plantas que ahorran agua",
+    "Los pastos",
+    "Dos lugares distintos"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "El monte",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Monte",
+       "texto": "Lugar seco, con poca lluvia, arbustos y cactus.",
+       "neutro": {
+        "titulo": "Zona seca",
+        "texto": "Lugar con poca lluvia, arbustos y cactus."
+       }
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "El <b>cactus</b> guarda agua en su tallo gordo."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Tiene <b>espinas</b> en lugar de hojas: pierde menos agua."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "El <b>algarrobo</b> tiene raíces largas que buscan agua."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Plantas de lugares secos",
+       "texto": "Ahorran agua.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "La pampa",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Pampa",
+       "texto": "Llanura con buena tierra, lluvia y mucho pasto.",
+       "neutro": {
+        "titulo": "Llanura de pastos",
+        "texto": "Lugar plano con buena tierra, lluvia y mucho pasto."
+       }
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Crecen sobre todo <b>pastos</b>: plantas finitas y bajas."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Sus raíces forman una <b>red</b> que sostiene la tierra."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Hay pocos árboles. Los pastos alimentan a las vacas."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "En la llanura",
+       "texto": "Pastos por todos lados.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Para practicar",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Mirá las tarjetas. Las vas a usar en la carpeta."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "¿Qué sabés?",
+       "texto": "Pensá en cada una.",
+       "png_base64": "iVBORw0KGgoAAAANSUhEUgAAAa4AAAFSCAMAAACde8vKAAAAYFBMVEX////+/v7//fL7+O7t7uTj49rM2dHg1cvpy8O8wrymwb7/mYj/kYGhqqVbpKGPmZZHm5r/jnv/hnR9iohahoQfhYMSfn0PfXwOfHv/e2f/emZgcHBGWVs1S00pQEMkOz819L+1AAAUM0lEQVR42u2dC3ejKheG23BJsUOdKatzOaD5///yg81FUJPGdia2/d53rXOSKCDycNlst527OwiCIAiCIAiCIAiCIAiCIAiCIAiCIAiCIAiCoK+ue9l9//7yE/rnenn5/tTxd8GSTy+/oVvq+9ObifEnNN/t9dLdv21opZH1049S6J/LrzkJ2NP9m2m9PEl2gG4j0T39fCMv/kIDE214W8UF6GkzrpDtRaD9bq7ON/wvuXUqBK29pIOB+IbBhZlwF7GwDG00532WF9gY+02H3TZDI6x3aLidDMTNxkaHuXBHhantfuvSBUNjL1Hrb8T1C8225+K1yZT/7ocjmg24oCskt5qGwAVcEHABF3ABFwRcwAVcwAUBF3ABF3BBwAVcwAVcEHABF3ABFwRcwAVcwAUBF3ABF3BBwAVcwAVcEHABF3ABFwRcwAVcwAUBF3ABF3BBwAVcwAVcEHAB1x64uOqNMfpM1UxRSKH8p5plN43CWRG+9FUJU+HzAlhnrHO2X/mTSbL3Z/wplf+0HNd0QPO2ar1KB3T82Xeyrl6b6dPjsieSXT+rT0XG/zT+s5/hOjXqU6rTKRHomsL7tgA1pGyjmf29v6MtRQ6xqfsxp430VUkwxhJNOeBK/9BDmwa4FrjYUMC9gqsq/WQbXmqsTvEWRqxKhet00vMUlpfLNZk+Py6r1WVcriepdVyMTgZCJnyRpR3dq7hkYGKVONLAqZtTDDQgpBCyd4SLyBrJJXUvlXC5TtOlbcZl+94MpftRTazPZArTL2Bq8Mu4qlMruKKcPyGr8WrL7wu4QiLH8mVG0V5nyL/D2kQj1pRzLrGw6XPIJwISRnC6VCs7FciAa4mL+6HiZGnd87jYmMZJyj/1fjrTDIbAZOSl/JOccMk8kk3JZOOh47SE8upaXxyXixaYuBKXplYbcm8+j4sQsOm4beE0Y6E+n9BmXDr3jAmXjCuenqZkItj/X+BKklfistSlTe7Nl3G51VFc2lnnLYSpFrdUCZoEjaGRxFtcLNT32DA2f8/Y+FK4RCxM5jLP49IzXG6Jy2ardY7L1Jah4YcW1yHOlzWu/vw9frXJMFqGV06GfWo0lxaby6NrWB1d6iIuO42utDGTM1w8Llr/n6Nrm6lBdrWfwbLxcB7Xseyp5q0ps43ARVqh6tHnot1HTKWyZSM94dLRDqz7g/t7lvxXwlVvXqmBLxjywzQchmR6V2dMIWcTWjl5M0QxNZhdmBo8ZeenYg6KU7XT+EK43DDY9+AyjY9DXsTV54mMmrzeFumyrc1rYLEouKv2W9mQH8WEi3e0xz7mTKLO9OlxBeMr2lhGxn7tZrhGR7J5txl/mlVcYX8zKlKa37qmhL4ugBpxNLp3p9muiNER50/ZDGWkSmryWRCd4ouxlYdscEPlliLnSMkkv5DPMN/iCq5qZjPnXHAZVzUaRRwxXVNC5cTzyYRrfcPVgLenJmXjRRzUocaVh1dVubGbuZBDJzoA1xyXrYZJ/H4Jl3/6kiDYeWOy4kt36elK8dFbcWhw5eGVKze6vjwuEeUC8vAlcAlZFG7SfxzrXj6dPbaJ2ydUR3+Exezln1cUlKotYVEAU7rX3eq/ECJ132sl6idzPm1+ukUFi6mSuWzB54/z6kx4moynycAFXBBwARdwARcEXMAFXMD111zBNshHXmrRHImHw434z1UPsPAhnuPgSkSoyDkOJVzUDeMQwkOPtpE8aP9/ysfCb9qD89761CFkFLgue+5PjdNITEeGxi/UOpTMOPMM9qfmgYaYPGFStXGLanoKQJcPuI6TJxC4rsKVWvAqXMwuPI2ucTtWzX9Sr+NilWMYuF7Bpf1DjTEH8gmKgSaps7hMdLEyJnR67JKQpCdc1PxjLxiT/aA4lRav5CWWuChSLRSnzABcl3GNNKhcamyRjxxmTvJ63RqnSZAdC8DJd6+rh1E8+WJncQENLj15/RlwXYErIuiuw9WXWN066tOJktatRL28hsvywwGW4bW4cigMrV3RhDs7GdoFjY4A5FApthZGcQkXXXS0RnHguhJXigkTremximsZgxQDR3U6Lio0V+GankPaI3BdhUu/A5eID5bTxxtwselVLwlc106GtrEM5aXJsJ8vZjqdkCWGcwOuEO1k3KXX0oCrwUW2d3+dqWHmB11a77KJMaxEbFa4+hpXdTFh2t/AdRZXn0bENbjUzJSQ9S447AbMwnRscOk64snV1vu4zz75k+FiFOhMA+MaXDSaYhg70/08cFSlCN1omQsjF7hkWqNKuK6y8e3yYxVTDVxnvBpjWuYppDba1FEpDjr9rNqRIjpD3LwdfHOH9yBHRUFL+ZWDPlnmxrtL1AIX4fZnXR6lqiT+iy8cf3GfYRoN1RHRBMjX3b4KzjT1CKSQX96+8b2C6zicfYd8EMD1Kq7R5TnrOlw++nNIGyVJ9qCujMYYCR/dkD5AeumEmhz26e8v8N61AaLAtS7hxXllFTAxiTU/ZxspJpWOwZk8Jo0NPyXkqtOqRJTSldrYTq2O9e9Oa3g1IOACLuACLgi4gAu4gAsCLuACLuCCgAu4gAu4IOACLuACLgi4gAu4gAsCLuACLuCCgAu4gAu4oHeoA67PhktuwfXkMzC022fCJdFuOym0Pt+Ci2ZPtNtOevFL0f0WXOzX79/f0W77GYZPd3cbbY2fHC33OQzDOBs+oeX2EPdz4S+2DRf/6fPA2NhB7Gn7XBiH10/w2ofWC9+K696vXp4y1q/bwpIvv7evXDQdUsbf37Xk2DDfZM0S3VNs8+7+7g28aHyRfr5A/1o/c2P/ehMtPx92L7+hW+u7vHurePf0Ew14Q708yfu79+hedk9P36F/rqenp068jxUEQRAEQRAEQRAEQRAEQRAEQRAEQRAEQRB0S92zh8fHb8/QP9ePx8fHh8O7YPHH5/+gG+rPO4ixR7Tf7fX88LboNZ5H1vOPb4/Qv9a35z+pvR/v30zr+fEBLzTc7KWGh8c/b+TFAq0/YHVrYrQAPWzGFbI94+2u2+shDBO2dSr0o/IPaO2hMFAeN+IKjB/QdLu8QRmWoY3D61sYkWi63abDbasXCwMSDbeTubF5NsRcuKd+eCvvfqtdCENjT2ODbcWFZttz8eIbcT2j2T6NreENwx9oNuCCgAu4gAu4IOACLuACLgi4gAu4gAsCLuACLuCCgAu4gAu4IOACLuACLgi4gAu4gAsCLuACLuCCgAu4gAu4IOACLuACLgi4gAu4gAsCLuACrluISymA69PInhxwfRr1J8cxGX4Wsb7nH23t4uJt03OUkEd+87/rxnyV+bkTbIfr3ggX7+148hrMai3EMAyunR38kcFM2YeQ++SMrNLoIcpZzXKevinFhdOq+uEoofHfJP1/klukP8hY59GalgzTbqTjXTyufCYbVyAqOH4myVl9Yw0Okk6m7svrH7681Fa23wuXPGWtrqgi1K45QnjGxJa7kl3XuE5tqb3/YupCFJ0zdZGU3/gv0q/utYZFejWWk00fE1NtLJ3owrfYI/w3RYZDkZzXN96Boe+iPtEvbmvYEddgDN2nvQaXauD0RMSGPn0G1yl02gWu2CYZOuEa2AVcTXoW0o/+qjNcse84O+TLbsRFw5iPNS43nUinBhuuux8uq3L7jewKXJSwoA01pzuTfTfDZRnjRFMtcYUbHyfoQ+kBERcXXiGPDV/EPL2k0kMxyvJZ1WjCpNHXn8WlqdR6hdMTwP5U4RLxZhPZkKqn63ZmL1yp0nwxs6zjCg3nbLmfcX1M6txMNrbbHBfd+JQ34hp4xlXSmNX0ajb15qqOCUlMHzrfOi61Wt+BLhdG7lBuL9R7qnvfDsk9DfmAa7xiMqSGU2U+D3fWi/O4TLzXOS7iPUEPTeSoyDO42vTh8k7xtYumaYslcltw+e7gJ1vV9MZQMebSRB3vSrGPgEvPV5czuOhWQmu4ag0arBaruPgQB8IMl6DTXQ19ULQ0reOapY/Ly+hM23RmxlefwzWSuWdn9dUmFO/Pd02/MFR5lauxct0dcIXZfuCv4xKxB5tyB0NritUd3RhDNoFY4OqpMXmBHnCFhjJncM3TF0tm0Bdw9ZdNDTfHFYyu8B8ruOJtHkshfbmu2hUX0Vqdlme4YsOlbkc93WSj2p6xDPulIe+ikVcmJsIlA9l1XPP0fv+zsn14L65wbkgjjHCF/jGkvHH2UGWnoHbERSvt+iI6w5Vs57AgZzuSqbTRlmu4XHdY4JKpEQt0wkXDaxXXIn2ol4qbD3dxMlSXLMMFLtqj+Mkg48o16KtuITRNGasG1o1wmXN75AUu2lOPXuGzm+149Gwy1LpTYhqUpt0LpFIIesR1DOvCGq5F+noLyNdMDZ6s7xaXvGhq6Lifs4eCy1bXnY/FYS9cNFVPK4+QUrJzuEy9fQ3tcGwnyYVleFjBxYa6lK7gyqXPcS3Sc155Q3izx0go+rTtFhlw2adcwpUt9YRLNJt1fzw7C9mOuLgt21HaOE5W7LRRlFEsuhNyhwvJvFOQZ++PegVXLESkOSeXYidcYlzFtUgvx2ibqVmz5W0y02VLHSrs/Yp0k67MkrEmfIGLO2enJuhP1egKVdGDCT2Z9TtOhqrtQWu4in9umluoafo4xwyO/KoDu4yrjMmpg7O0IU240vCa41qkl2ROu+E095XQaja4anHR0fQei3VgWxuoxVVvVuK9Hcum1N+erq6rPwEuO61YMnbXyac6qsN1uMihxBroGRcfV3At08vKIckXM0W6DJtP3/1hGy5ZrVixx1T2rmV7+QzdpNBQxn/y2sk9ib7nc9Z/Px5EHx2qQ/P8xBu8zjVOp6kQ01XnwsU91nA8Ys21CP4+/7VPn2165q1CAuv6eaupWJ0KRXzmMdrUm8xUk2qAdM3PkEZQXXR13pTrjk6zz/s02Ttkb/8vrTBx7qo8eKsG0SZlf/O6DA///2r/cae3BlgcELh2ewXX2O68gGvDnMUYRhcEXMAFXMAFfThcfiPot7/W0J6yN1E67Vu5Kcq7UNmH3bIhv6GaTofsOnwh60ymI2UXOomlUpNj1n+rt7zh2k31qEazBz2ySaVm10p5RHXpWHedjobT5GkS6ZTIt1g/INdmUe4HwKWG2tvuZhGIlT8q+iBE8eiEJ8aVi8Zk70+f3Vz9PFCxRAmKHFUTL8guxCPw8bQMUVCNv2sRIScaJ8dQnFz5wVrxTat0W5WHq8Scsisfcd0Wl255uDZWcIFLDI23cQ0XBQZegSuefw1XvMLAtuDqmyjOqdmvwVVqrVZCUHfHRZVyWnCpXcbVK22zN5uepfSkMPuECCH/W3L/YHdMuFw8rYpv1ZzBFdP1rMSr8CtwubXn7q/gavMM5cdFXINS2lWU7TJOeX9crvJw13eSnxSLNraNHiekhSS472ata8osuYZLzF3+5nVcFAOwmJQu41Ipj6lxuddwlVHGyiQcXMfuI+Gi+h1n+OrQvBkutxLqOcMVIy1fxzVErq/gorgkO4VqX4OLqLiSJ1xooLt5FVcVeJnD2jbEhP57XHoWkZDvhKfGjLiK6cdn0TQlWC0ZhOH2wlNduYor2Zw5htBQI1/GRfG1TM8npYu4YkDkFJkQitC0FL+KqyqXcKszgZh74TJr07419ACpn1mGPQXCNI1bmxrHPBZMuOXzpobJuARxvYwrttcUbHgNrhhJKkoSIj4EeBdx+U4ZnpKlpzAxzjD2lg+OK8716rDERXPn4RVchOEKXAfiehmXneJe5LW4bKxMCRSkx9Y6tPsVlqGpwri6KhT2Y+BaBIy42QaksgxlgreI3I2neYmADRhWJ8NiQUZcxPUirhyjqdeMiTO4UsxxDIEvuIJJq6/ANU4BImHpUxu3XjdYu5rRThah1M1kODbLwkldNjUUNbJ51dSw1M72Iq68NNpZNS/h6qs8boo/VSGqfx53mMshQ14qim085hNDWGlPcytnV1x8vrVIHU+dalOjnWjsa7hCi43X4CKD5hKu5hU9dR0uNwsUzDE8bnpry+ab1hUuV99eE1upP86+y0wTgDQzQ94scclpmuS9PIeLz0NdzuDKwVLncLUxmvYqXLLJYyZcagKo02aT5d1lxpXfFuNjXYj7OLhiy9q+99HnrsIl0/CK3r2ovDr5aaIPIfIJV3wVh97FySuzXsWVilETrhSrO8NVCiQOijQ2k5KaUrmIK/2Kr7NUedgUIWcLLqLh4tu+VGqJVzOxYvGlLpKbbUx39hke3cJnWEIpTdvBw+hg5pzP0FW4qNue8xlWuFJ+tmpq2npImmZSUs1LzHVAI6vypAjJjEtO8ad6NtMVXGIs70mraej2H8gjn//qwokC7AquNLzmuKb3Z0bDz+KKx6/AFbmewaWqiUg1k9J5XPU0mb5nXHF4yeYm0nZligal4SUqy0actmy9bvF4kkntHbiyvNwQJ50jfWNyEivv7ehex5cJ+XRW1LnZLB6dSpMlTJ3J/CeyQg7Z/u2sUiCX0x/SYk26KtVxmYdXeY506eOUK99Edc91fShNfWGqOcPTZDxNBi7ggoALuIALuCDgAi7gAi4IuIALuIALAi7gAi7ggoALuIALuCDgAi7gAi4IuIALuIAL2gPXM5rt0+B6BK5Phus/NNueuPhWXBzttpNC67MtuGg4ot120rNfiu634GIe1yPabR/x0Ph3dxtNwz8MLfc5LI04G2J47SL2vHXp8rPhHz+8BNpuJ0Nj41wYh9czeO1D6w/biuvwI2R7xPp1WwlvNGxeuWg6DFOoB/aA/detFq2HxzBG/FR4f/cGXjFvYPb8A/rXev6Tm/tNtPx8+FBKgG6mH+LurWIP39B+t9Tz48P93XvkJ9THx2/QP5dv5gf+PlYQBEEQBEEQBEEQBEEQBEEQBEEQBEEQBEEQBEGfQf8DkbOt1FF8zy8AAAAASUVORK5CYII="
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "El cactus",
+    "planteo": "¿Cómo vive con poca agua?",
+    "pasos": [
+     "Guarda agua en el tallo.",
+     "Tiene espinas.",
+     "Raíces anchas."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "El cactus guarda agua en su…",
+    "pasos": [
+     "…___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "Tu dibujo",
+    "planteo": "Dibujá un cactus y un pasto. Escribí dónde vive cada uno."
+   },
+   "tip": {
+    "titulo": "Pensá en el agua",
+    "texto": "Cada planta se prepara para el agua que hay."
+   },
+   "ojo": [
+    "El cactus tiene espinas: no lo toques.",
+    "No todas las plantas necesitan mucha agua."
+   ],
+   "resumen": [
+    {
+     "titulo": "Lugar seco",
+     "texto": "Plantas que ahorran agua."
+    },
+    {
+     "titulo": "Llanura",
+     "texto": "Mucho pasto."
+    },
+    {
+     "titulo": "Raíces",
+     "texto": "Buscan agua."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Arbusto",
+     "significado": "Planta más chica que un árbol, con muchas ramas."
+    },
+    {
+     "palabra": "Llanura",
+     "significado": "Lugar grande y plano."
+    }
+   ],
+   "carpeta": [
+    "TARJETA 1: ¿PARA QUÉ LE SIRVE AL CACTUS EL TALLO GORDO?",
+    "TARJETA 2: ¿QUÉ PLANTAS CRECEN MÁS EN LA LLANURA?",
+    "DIBUJÁ UN CACTUS Y UN PASTO. ESCRIBÍ DÓNDE VIVE CADA UNO.",
+    "LEO DICE QUE TODAS LAS PLANTAS NECESITAN MUCHA AGUA. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "recordar",
+    "analizar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "GUARDAR AGUA",
+     "guardar agua",
+     "Guardar agua",
+     "PARA GUARDAR AGUA",
+     "para guardar agua",
+     "Para guardar agua",
+     "GUARDA AGUA",
+     "guarda agua",
+     "Guarda agua",
+     "AGUA",
+     "agua",
+     "Agua"
+    ],
+    [
+     "PASTOS",
+     "pastos",
+     "Pastos",
+     "LOS PASTOS",
+     "los pastos",
+     "Los pastos",
+     "PASTO",
+     "pasto",
+     "Pasto",
+     "EL PASTO",
+     "el pasto",
+     "El pasto"
+    ],
+    [
+     "MI DIBUJO"
+    ],
+    [
+     "NO",
+     "no",
+     "No"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "TALLO.",
+    "solo": "Tu dibujo.",
+    "carpeta": [
+     "PARA GUARDAR AGUA.",
+     "LOS PASTOS.",
+     "TU DIBUJO.",
+     "NO: EL CACTUS VIVE CON POCA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "PLANTAS DEL MONTE",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EN EL MONTE CASI NO LLUEVE, ASÍ QUE SUS PLANTAS TIENEN TRUCOS PARA NO QUEDARSE SIN AGUA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "ALGUNAS LA GUARDAN.",
+         "OTRAS LA BUSCAN HONDO.",
+         "OTRAS LA PIERDEN POCO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "monte_seco",
+       "p": {},
+       "neutro": {
+        "p": {
+         "r": "n"
+        }
+       }
+      },
+      "ejercicio": {
+       "motor": "monte_seco_x",
+       "p": {}
+      },
+      "neutro": {
+       "titulo": "PLANTAS DE LUGARES SECOS",
+       "explicacion": [
+        {
+         "tipo": "definicion",
+         "texto": "EN LAS ZONAS SECAS CASI NO LLUEVE, ASÍ QUE SUS PLANTAS TIENEN TRUCOS PARA NO QUEDARSE SIN AGUA."
+        },
+        {
+         "tipo": "lista",
+         "items": [
+          "ALGUNAS LA GUARDAN.",
+          "OTRAS LA BUSCAN HONDO.",
+          "OTRAS LA PIERDEN POCO."
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "titulo": "PLANTAS DE LA PAMPA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA PAMPA ES UNA LLANURA DONDE LLUEVE BASTANTE Y LA TIERRA ES FÉRTIL: AHÍ GANAN LOS PASTOS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "RAÍCES EN RED.",
+         "POCOS ÁRBOLES.",
+         "ALIMENTO DEL GANADO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "pastizal",
+       "p": {},
+       "neutro": {
+        "p": {
+         "r": "n"
+        }
+       }
+      },
+      "ejercicio": {
+       "motor": "pastizal_x",
+       "p": {},
+       "neutro": {
+        "p": {
+         "r": "n"
+        }
+       }
+      },
+      "neutro": {
+       "titulo": "PLANTAS DE LA LLANURA",
+       "explicacion": [
+        {
+         "tipo": "definicion",
+         "texto": "EN LAS LLANURAS DE PASTOS LLUEVE BASTANTE Y LA TIERRA ES FÉRTIL: AHÍ GANAN LOS PASTOS."
+        },
+        {
+         "tipo": "lista",
+         "items": [
+          "RAÍCES EN RED.",
+          "POCOS ÁRBOLES.",
+          "ALIMENTO DEL GANADO."
+         ]
+        }
+       ]
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "MONTE",
+      "definicion": "ES UN LUGAR SECO, CON POCA LLUVIA, ARBUSTOS Y CACTUS.",
+      "ejemplo": "EL CACTUS Y EL ALGARROBO 🌵.",
+      "neutro": {
+       "concepto": "ZONA SECA"
+      }
+     },
+     {
+      "concepto": "PAMPA",
+      "definicion": "ES UNA LLANURA CON LLUVIA, BUENA TIERRA Y MUCHOS PASTOS.",
+      "ejemplo": "LAS VACAS COMIENDO PASTO 🌾.",
+      "neutro": {
+       "concepto": "LLANURA DE PASTOS"
+      }
+     },
+     {
+      "concepto": "AHORRAR AGUA",
+      "definicion": "LAS PLANTAS DE LUGARES SECOS GUARDAN EL AGUA O LA PIERDEN POCO.",
+      "ejemplo": "EL TALLO GORDO DEL CACTUS 🫙."
+     }
+    ]
+   }
+  },
+  "2": {
+   "estilo": "primeros",
+   "objetivo": "Vas a conocer plantas de la selva y de la montaña.",
+   "vas_a_ver": [
+    "Los pisos de la selva",
+    "Plantas que trepan",
+    "Plantas del frío"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "La selva",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "En la <b>selva de Misiones</b> llueve muchísimo y hace calor.",
+       "neutro": {
+        "texto": "En la <b>selva</b> llueve muchísimo y hace calor."
+       }
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Los árboles altísimos buscan la <b>luz</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Las <b>enredaderas</b> trepan por los troncos."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Abajo, en la sombra, crecen los <b>helechos</b>."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Pisos de la selva",
+       "texto": "De arriba abajo.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "La puna",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Puna",
+       "texto": "Lugar muy alto, frío, con viento y poca agua.",
+       "neutro": {
+        "titulo": "Montaña alta",
+        "texto": "Lugar muy alto, frío, con viento y poca agua."
+       }
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Las plantas crecen <b>bajitas</b> y pegadas al suelo."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Forman <b>matas</b> redondas que el viento no arranca."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Tienen hojas chiquitas, a veces con pelitos."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Plantas del frío",
+       "texto": "Bajitas.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Para practicar",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Mirá las tarjetas. Las vas a usar en la carpeta."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "¿Qué sabés?",
+       "texto": "Pensá en cada una.",
+       "png_base64": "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"
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "La enredadera",
+    "planteo": "¿Cómo llega a la luz?",
+    "pasos": [
+     "Se enrosca en un tronco.",
+     "Trepa hacia arriba.",
+     "Llega al sol."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "En lo alto de la montaña, las plantas son…",
+    "pasos": [
+     "…___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "Tu dibujo",
+    "planteo": "Dibujá los pisos de la selva."
+   },
+   "tip": {
+    "titulo": "Pensá en la luz",
+    "texto": "En la selva todas buscan luz."
+   },
+   "ojo": [
+    "En lo alto casi no hay árboles.",
+    "La selva tiene plantas en todos los pisos."
+   ],
+   "resumen": [
+    {
+     "titulo": "Selva",
+     "texto": "Mucha lluvia."
+    },
+    {
+     "titulo": "Enredaderas",
+     "texto": "Trepan."
+    },
+    {
+     "titulo": "Montaña alta",
+     "texto": "Plantas bajitas."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Enredadera",
+     "significado": "Planta que trepa enroscándose."
+    },
+    {
+     "palabra": "Mata",
+     "significado": "Planta bajita y redonda."
+    }
+   ],
+   "carpeta": [
+    "TARJETA 1: ¿QUÉ HACEN LAS ENREDADERAS PARA LLEGAR A LA LUZ?",
+    "TARJETA 2: ¿CÓMO SON LAS PLANTAS DE LO ALTO DE LA MONTAÑA?",
+    "DIBUJÁ LOS PISOS DE LA SELVA: ARRIBA, EN EL MEDIO Y ABAJO.",
+    "LEO DICE QUE EN LO ALTO DE LA MONTAÑA HAY ÁRBOLES GIGANTES. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "TREPAN",
+     "trepan",
+     "Trepan",
+     "SE ENROSCAN",
+     "se enroscan",
+     "Se enroscan",
+     "TREPAN POR LOS TRONCOS",
+     "trepan por los troncos",
+     "Trepan por los troncos",
+     "SUBEN",
+     "suben",
+     "Suben",
+     "TREPAR",
+     "trepar",
+     "Trepar"
+    ],
+    [
+     "BAJITAS",
+     "bajitas",
+     "Bajitas",
+     "SON BAJITAS",
+     "son bajitas",
+     "Son bajitas",
+     "BAJAS",
+     "bajas",
+     "Bajas",
+     "PEGADAS AL SUELO",
+     "pegadas al suelo",
+     "Pegadas al suelo"
+    ],
+    [
+     "MI DIBUJO"
+    ],
+    [
+     "NO",
+     "no",
+     "No"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "BAJITAS.",
+    "solo": "Tu dibujo.",
+    "carpeta": [
+     "TREPAN.",
+     "BAJITAS.",
+     "TU DIBUJO.",
+     "NO: CASI NO HAY ÁRBOLES."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LOS PISOS DE LA SELVA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EN LA SELVA DE MISIONES LLUEVE MUCHÍSIMO; LAS PLANTAS SE ACOMODAN EN PISOS SEGÚN LA LUZ QUE NECESITAN."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "ARRIBA, ÁRBOLES GIGANTES.",
+         "TREPANDO, ENREDADERAS.",
+         "ABAJO, HELECHOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "selva_pisos",
+       "p": {},
+       "neutro": {
+        "p": {
+         "r": "n"
+        }
+       }
+      },
+      "ejercicio": {
+       "motor": "selva_pisos_x",
+       "p": {}
+      },
+      "neutro": {
+       "titulo": "LOS PISOS DE LA SELVA",
+       "explicacion": [
+        {
+         "tipo": "definicion",
+         "texto": "EN LA SELVA LLUEVE MUCHÍSIMO; LAS PLANTAS SE ACOMODAN EN PISOS SEGÚN LA LUZ QUE NECESITAN."
+        },
+        {
+         "tipo": "lista",
+         "items": [
+          "ARRIBA, ÁRBOLES GIGANTES.",
+          "TREPANDO, ENREDADERAS.",
+          "ABAJO, HELECHOS."
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "titulo": "PLANTAS DE LA PUNA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EN LA PUNA HACE FRÍO, SOPLA EL VIENTO Y HAY POCA AGUA: LAS PLANTAS TIENEN SUS TRUCOS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "CRECEN BAJITAS.",
+         "FORMAN MATAS.",
+         "TIENEN HOJAS CHIQUITAS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "puna_frio",
+       "p": {},
+       "neutro": {
+        "p": {
+         "r": "n"
+        }
+       }
+      },
+      "ejercicio": {
+       "motor": "puna_frio_x",
+       "p": {}
+      },
+      "neutro": {
+       "titulo": "PLANTAS DE LA MONTAÑA ALTA",
+       "explicacion": [
+        {
+         "tipo": "definicion",
+         "texto": "EN LO ALTO DE LAS MONTAÑAS HACE FRÍO, SOPLA EL VIENTO Y HAY POCA AGUA: LAS PLANTAS TIENEN SUS TRUCOS."
+        },
+        {
+         "tipo": "lista",
+         "items": [
+          "CRECEN BAJITAS.",
+          "FORMAN MATAS.",
+          "TIENEN HOJAS CHIQUITAS."
+         ]
+        }
+       ]
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "SELVA",
+      "definicion": "ES UN LUGAR CON MUCHA LLUVIA, CALOR Y PLANTAS EN PISOS.",
+      "ejemplo": "LOS HELECHOS EN LA SOMBRA 🌿."
+     },
+     {
+      "concepto": "ENREDADERA",
+      "definicion": "ES UNA PLANTA QUE TREPA ENROSCÁNDOSE PARA LLEGAR A LA LUZ.",
+      "ejemplo": "SUBE POR UN TRONCO 〰️."
+     },
+     {
+      "concepto": "PUNA",
+      "definicion": "ES UN LUGAR MUY ALTO, FRÍO Y CON VIENTO, DE PLANTAS BAJITAS.",
+      "ejemplo": "LAS MATAS PEGADAS AL SUELO 🏔️.",
+      "neutro": {
+       "concepto": "MONTAÑA ALTA"
+      }
+     }
+    ]
+   }
+  },
+  "3": {
+   "estilo": "primeros",
+   "objetivo": "Vas a descubrir cuántas cosas nos dan las plantas.",
+   "vas_a_ver": [
+    "Comida",
+    "Ropa y madera",
+    "Remedios caseros"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Comida",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Del <b>trigo</b> sale la harina, y de la harina, el pan."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Comemos frutas, verduras y granos como el <b>maíz</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Todo eso viene de plantas."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Del campo a la mesa",
+       "texto": "Paso a paso.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Ropa, madera y remedios",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Del <b>algodón</b> se hace hilo, y con el hilo, ropa."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "De los árboles sale la <b>madera</b> y el papel."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Con <b>manzanilla</b> o menta se hacen tés caseros."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Lo que nos dan",
+       "texto": "Cuatro grupos.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Para practicar",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Mirá las tarjetas. Las vas a usar en la carpeta."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "¿De qué planta?",
+       "texto": "Pensá en cada una.",
+       "png_base64": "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nvWmy1VfbszZSy93uyhM84rsylZDB0PR4TrbaoRzyEW7Oip1GnU1/PZvQplbP76dsYrWuO5TwsgXtdJVLu9ULG5xierRMtr933rL5QdySdO5ECn7/qHs4yriEbzcgVTyupdLtSB/eN2lum96jPnS6wnehDKFTwaRc64iPCzaG6b7E1+PvA4jK6OntVwLretXyjVX2XzlZgMfpqjsfjEJ1/n6pnq46jf2VLsEqu5PfD2g9fSS3UnYfV19uTOsty+eS1RXr2j3qcd86fX3cJXRqHfftGp+/nU0NQZy+W+hjJdKMeZm47u/Z9jmRkfZj/HIxA/r6DEVjm+PEs3pZOes7meic3D9Jc6+cji2PkdzMz49Ww2CCy6Ci+CCi+AiuOAiuAguuAguggsugovggovgIrjgYtjgIrjgggsuggsuuOAiuOCCCy6CCy644CK44IILLoILLriemOvleHxl2J6GKz8etwzbM3EdGbYpuUQql2DcJipP5fLTkXGbqM3xuJmncC0sV864TZNwgz+bJW4NPxi4J9lpVKsh02uaybVx+7w0LvFhpxebjak2GolrYTW9tnhNo7UVqVyLV/u0D9bDsVdCu2lIvnL55dB5WbAlU2y0PUb+2435MZ/Phnq5tq+/6dFtPurhHqRl18NlcwYarf+Ws6GJ5QvjN2bbfDmf3ZNdUPP85Rc9OjvMS3GfFRERERERERERERERERERERER0TP0P2MJgjEeQESWAAAAAElFTkSuQmCC"
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "La remera",
+    "planteo": "¿De dónde viene?",
+    "pasos": [
+     "Del algodón.",
+     "Se hace hilo.",
+     "Con el hilo, la remera."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "El papel se hace con la madera de los…",
+    "pasos": [
+     "…___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "Tu búsqueda",
+    "planteo": "Buscá en tu casa tres cosas que vengan de plantas."
+   },
+   "tip": {
+    "titulo": "Mirá a tu alrededor",
+    "texto": "Hay plantas escondidas en muchas cosas."
+   },
+   "ojo": [
+    "Los tés caseros los prepara un adulto.",
+    "El papel viene de los árboles."
+   ],
+   "resumen": [
+    {
+     "titulo": "Comida",
+     "texto": "Pan, frutas, verduras."
+    },
+    {
+     "titulo": "Ropa",
+     "texto": "Algodón."
+    },
+    {
+     "titulo": "Madera",
+     "texto": "Muebles y papel."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Harina",
+     "significado": "Polvo que sale de moler granos."
+    },
+    {
+     "palabra": "Algodón",
+     "significado": "Planta con motitas blancas para hacer hilo."
+    }
+   ],
+   "carpeta": [
+    "TARJETA 1: ¿DE QUÉ PLANTA SALE EL PAN?",
+    "TARJETA 2: ¿DE QUÉ PLANTA SALE LA REMERA?",
+    "BUSCÁ EN TU CASA TRES COSAS QUE VENGAN DE PLANTAS. ESCRIBILAS.",
+    "LEO DICE QUE EL PAPEL NO VIENE DE LAS PLANTAS. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "TRIGO",
+     "trigo",
+     "Trigo",
+     "DEL TRIGO",
+     "del trigo",
+     "Del trigo",
+     "EL TRIGO",
+     "el trigo",
+     "El trigo"
+    ],
+    [
+     "ALGODÓN",
+     "algodón",
+     "Algodón",
+     "ALGODON",
+     "algodon",
+     "Algodon",
+     "DEL ALGODÓN",
+     "del algodón",
+     "Del algodón",
+     "DEL ALGODON",
+     "del algodon",
+     "Del algodon"
+    ],
+    [
+     "MI LISTA"
+    ],
+    [
+     "NO",
+     "no",
+     "No"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "ÁRBOLES.",
+    "solo": "Tus tres cosas.",
+    "carpeta": [
+     "DEL TRIGO.",
+     "DEL ALGODÓN.",
+     "POR EJEMPLO: PAN, MESA, REMERA.",
+     "NO: VIENE DE LOS ÁRBOLES."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "DE LA PLANTA A TU CASA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "MUCHAS COSAS QUE USAMOS TODOS LOS DÍAS EMPEZARON SIENDO UNA PLANTA EN EL CAMPO O EN EL BOSQUE."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL PAN, DEL TRIGO.",
+         "LA REMERA, DEL ALGODÓN.",
+         "LA SILLA, DE UN ÁRBOL."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "planta_uso",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "planta_uso_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "CUATRO GRUPOS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "NINA ORDENA LO QUE NOS DAN LAS PLANTAS SEGÚN PARA QUÉ LO USAMOS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "COMIDA Y ROPA.",
+         "MADERA Y PAPEL.",
+         "REMEDIOS CASEROS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "usos_cajas",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "usos_cajas_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "ALIMENTO",
+      "definicion": "MUCHAS COMIDAS VIENEN DE PLANTAS: GRANOS, FRUTAS Y VERDURAS.",
+      "ejemplo": "EL PAN SALE DEL TRIGO 🍞."
+     },
+     {
+      "concepto": "FIBRA",
+      "definicion": "ES UN HILITO DE PLANTA CON EL QUE SE HACE ROPA.",
+      "ejemplo": "EL ALGODÓN 👕."
+     },
+     {
+      "concepto": "MADERA",
+      "definicion": "ES LO QUE SALE DEL TRONCO DE LOS ÁRBOLES: SIRVE PARA MUEBLES Y PAPEL.",
+      "ejemplo": "UNA SILLA 🪑."
+     }
+    ]
+   }
+  },
+  "4": {
+   "estilo": "primeros",
+   "objetivo": "Vas a conocer los árboles del barrio y cómo cuidarlos.",
+   "vas_a_ver": [
+    "Las partes del árbol",
+    "Lo que nos dan",
+    "Cómo cuidarlos"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Las partes del árbol",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Árbol",
+       "texto": "Planta grande con tronco de madera."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Tiene <b>raíces</b>, <b>tronco</b>, <b>ramas</b> y <b>copa</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "En las veredas hay jacarandás, tipas y palos borrachos.",
+       "neutro": {
+        "texto": "En las veredas hay jacarandás, pinos y otros árboles."
+       }
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "De abajo hacia arriba",
+       "texto": "Cuatro partes.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Lo que nos dan",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Nos dan <b>sombra</b> fresquita en verano."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Limpian el <b>aire</b> y son casa de pájaros."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Los cuidamos: los regamos y no les clavamos nada."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Regalos del árbol",
+       "texto": "Para todos.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Para practicar",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Mirá las tarjetas. Las vas a usar en la carpeta."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "El árbol",
+       "texto": "Pensá en cada una.",
+       "png_base64": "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"
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "El árbol de la plaza",
+    "planteo": "¿Qué nos da?",
+    "pasos": [
+     "Sombra.",
+     "Aire limpio.",
+     "Casa para los pájaros."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "La parte del árbol que lo sostiene es el…",
+    "pasos": [
+     "…___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "Tu árbol",
+    "planteo": "Elegí un árbol de tu barrio. Dibujalo con sus partes."
+   },
+   "tip": {
+    "titulo": "Mirá para arriba",
+    "texto": "La copa es la parte de las hojas."
+   },
+   "ojo": [
+    "No clavamos clavos en los árboles.",
+    "No arrancamos sus ramas."
+   ],
+   "resumen": [
+    {
+     "titulo": "Partes",
+     "texto": "Raíz, tronco, ramas, copa."
+    },
+    {
+     "titulo": "Regalos",
+     "texto": "Sombra y aire limpio."
+    },
+    {
+     "titulo": "Cuidado",
+     "texto": "Regar y no lastimar."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Copa",
+     "significado": "Parte de arriba del árbol, con hojas."
+    },
+    {
+     "palabra": "Vereda",
+     "significado": "Camino al costado de la calle."
+    }
+   ],
+   "carpeta": [
+    "TARJETA 1: ¿QUÉ PARTE DEL ÁRBOL TOMA EL AGUA?",
+    "TARJETA 2: ¿QUÉ NOS DAN LOS ÁRBOLES EN VERANO?",
+    "ELEGÍ UN ÁRBOL DE TU BARRIO Y DIBUJALO CON SUS PARTES.",
+    "LEO DICE QUE CLAVARLE CLAVOS A UN ÁRBOL NO LE HACE NADA. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
+   ],
+   "carpeta_nivel": [
+    "recordar",
+    "aplicar",
+    "analizar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "RAÍCES",
+     "raíces",
+     "Raíces",
+     "RAICES",
+     "raices",
+     "Raices",
+     "LAS RAÍCES",
+     "las raíces",
+     "Las raíces",
+     "LAS RAICES",
+     "las raices",
+     "Las raices",
+     "RAÍZ",
+     "raíz",
+     "Raíz",
+     "RAIZ",
+     "raiz",
+     "Raiz"
+    ],
+    [
+     "SOMBRA",
+     "sombra",
+     "Sombra",
+     "LA SOMBRA",
+     "la sombra",
+     "La sombra"
+    ],
+    [
+     "MI DIBUJO"
+    ],
+    [
+     "NO",
+     "no",
+     "No"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "TRONCO.",
+    "solo": "Tu árbol.",
+    "carpeta": [
+     "LAS RAÍCES.",
+     "SOMBRA.",
+     "TU DIBUJO.",
+     "NO: LO LASTIMA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LAS PARTES DEL ÁRBOL",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UN ÁRBOL ES UNA PLANTA GRANDE QUE TIENE UN TRONCO DE MADERA BIEN FIRME."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "ABAJO, LAS RAÍCES.",
+         "EN EL MEDIO, EL TRONCO.",
+         "ARRIBA, RAMAS Y COPA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "arbol_partes",
+       "p": {},
+       "neutro": {
+        "p": {
+         "r": "n"
+        }
+       }
+      },
+      "ejercicio": {
+       "motor": "arbol_partes_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "REGALOS Y CUIDADOS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LOS ÁRBOLES DEL BARRIO NOS AYUDAN TODOS LOS DÍAS; A CAMBIO, NOSOTROS LOS CUIDAMOS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "NOS DAN SOMBRA.",
+         "LIMPIAN EL AIRE.",
+         "LOS REGAMOS Y NO LOS LASTIMAMOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "arbol_regala",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "arbol_regala_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "ÁRBOL",
+      "definicion": "ES UNA PLANTA GRANDE CON UN TRONCO DE MADERA.",
+      "ejemplo": "EL JACARANDÁ DE LA VEREDA 🌳."
+     },
+     {
+      "concepto": "COPA",
+      "definicion": "ES LA PARTE DE ARRIBA DEL ÁRBOL, LLENA DE RAMAS Y HOJAS.",
+      "ejemplo": "DA SOMBRA EN VERANO 😎."
+     },
+     {
+      "concepto": "CUIDAR",
+      "definicion": "REGAMOS LOS ÁRBOLES Y NO LES CLAVAMOS NADA.",
+      "ejemplo": "UN ARBOLITO CON SU TUTOR 💚."
+     }
+    ]
+   }
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA TRUCO CON PARA QUÉ SIRVE.",
+    "o": {
+     "izquierda": [
+      "🫙 TALLO GORDO",
+      "📍 ESPINAS",
+      "⬇️ RAÍCES LARGAS"
+     ],
+     "derecha": [
+      "GUARDAR AGUA",
+      "PERDER MENOS AGUA",
+      "BUSCAR AGUA"
+     ]
+    },
+    "r": {
+     "pares": {
+      "🫙 TALLO GORDO": "GUARDAR AGUA",
+      "📍 ESPINAS": "PERDER MENOS AGUA",
+      "⬇️ RAÍCES LARGAS": "BUSCAR AGUA"
+     }
+    },
+    "e": "TODO ES PARA EL AGUA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿LUGAR SECO O LLANURA DE PASTOS?",
+    "o": {
+     "elementos": [
+      "🌵 CACTUS",
+      "🌳 ALGARROBO",
+      "🌾 PASTOS",
+      "🐄 VACAS PASTANDO"
+     ],
+     "categorias": [
+      "LUGAR SECO",
+      "LLANURA"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🌵 CACTUS": "LUGAR SECO",
+      "🌳 ALGARROBO": "LUGAR SECO",
+      "🌾 PASTOS": "LLANURA",
+      "🐄 VACAS PASTANDO": "LLANURA"
+     }
+    },
+    "e": "PENSÁ EN EL AGUA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿DÓNDE LLUEVE MÁS?",
+    "o": [
+     "EN LA LLANURA DE PASTOS",
+     "EN EL LUGAR SECO"
+    ],
+    "r": {
+     "correcta": "EN LA LLANURA DE PASTOS"
+    },
+    "e": "POR ESO HAY PASTOS.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LEO HABLÓ DE LAS PLANTAS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EL CACTUS GUARDA AGUA",
+      "TODAS LAS PLANTAS NECESITAN MUCHA AGUA",
+      "EN LA LLANURA HAY PASTOS"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "EL CACTUS VIVE CON POCA.",
+    "n": "error"
+   }
+  ],
+  "2": [
+   {
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ LOS PISOS DE LA SELVA, DE ABAJO HACIA ARRIBA.",
+    "o": [
+     "🌳 ÁRBOLES ALTÍSIMOS",
+     "🌿 HELECHOS",
+     "〰️ ENREDADERAS"
+    ],
+    "r": {
+     "orden": [
+      "🌿 HELECHOS",
+      "〰️ ENREDADERAS",
+      "🌳 ÁRBOLES ALTÍSIMOS"
+     ]
+    },
+    "e": "ARRIBA HAY MÁS LUZ.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[causas]] UNÍ CADA PROBLEMA DE LA MONTAÑA CON SU TRUCO.",
+    "o": {
+     "izquierda": [
+      "🥶 FRÍO",
+      "🌬️ VIENTO",
+      "💧 POCA AGUA"
+     ],
+     "derecha": [
+      "CRECEN BAJITAS",
+      "FORMAN MATAS",
+      "HOJAS CHIQUITAS"
+     ]
+    },
+    "r": {
+     "pares": {
+      "🥶 FRÍO": "CRECEN BAJITAS",
+      "🌬️ VIENTO": "FORMAN MATAS",
+      "💧 POCA AGUA": "HOJAS CHIQUITAS"
+     }
+    },
+    "e": "CADA PROBLEMA, SU TRUCO.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿DÓNDE HAY MÁS PLANTAS?",
+    "o": [
+     "EN LA SELVA",
+     "EN LO ALTO DE LA MONTAÑA"
+    ],
+    "r": {
+     "correcta": "EN LA SELVA"
+    },
+    "e": "LLUEVE MUCHÍSIMO.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LEO HABLÓ DE LAS PLANTAS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "LAS ENREDADERAS TREPAN",
+      "EN LO ALTO HAY ÁRBOLES GIGANTES",
+      "LOS HELECHOS VIVEN EN LA SOMBRA"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "LAS PLANTAS SON BAJITAS.",
+    "n": "error"
+   }
+  ],
+  "3": [
+   {
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ CÓMO SE HACE EL PAN.",
+    "o": [
+     "🍞 PAN",
+     "🌾 TRIGO",
+     "🥣 HARINA"
+    ],
+    "r": {
+     "orden": [
+      "🌾 TRIGO",
+      "🥣 HARINA",
+      "🍞 PAN"
+     ]
+    },
+    "e": "DEL CAMPO A LA MESA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA PLANTA CON LO QUE NOS DA.",
+    "o": {
+     "izquierda": [
+      "🌸 ALGODÓN",
+      "🌳 ÁRBOL",
+      "🌼 MANZANILLA"
+     ],
+     "derecha": [
+      "ROPA",
+      "MADERA",
+      "TÉ CASERO"
+     ]
+    },
+    "r": {
+     "pares": {
+      "🌸 ALGODÓN": "ROPA",
+      "🌳 ÁRBOL": "MADERA",
+      "🌼 MANZANILLA": "TÉ CASERO"
+     }
+    },
+    "e": "LAS PLANTAS NOS DAN MUCHO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿COMIDA O ROPA?",
+    "o": {
+     "elementos": [
+      "🍎 MANZANA",
+      "🍞 PAN",
+      "👕 REMERA",
+      "🧦 MEDIAS DE ALGODÓN"
+     ],
+     "categorias": [
+      "COMIDA",
+      "ROPA"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🍎 MANZANA": "COMIDA",
+      "🍞 PAN": "COMIDA",
+      "👕 REMERA": "ROPA",
+      "🧦 MEDIAS DE ALGODÓN": "ROPA"
+     }
+    },
+    "e": "TODO VIENE DE PLANTAS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LEO HABLÓ DE LAS PLANTAS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EL PAN SALE DEL TRIGO",
+      "EL PAPEL NO VIENE DE PLANTAS",
+      "LA REMERA SALE DEL ALGODÓN"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "VIENE DE LOS ÁRBOLES.",
+    "n": "error"
+   }
+  ],
+  "4": [
+   {
+    "t": "ordering",
+    "p": "[[linea]] ORDENÁ LAS PARTES DEL ÁRBOL, DE ABAJO HACIA ARRIBA.",
+    "o": [
+     "🍃 COPA",
+     "〰️ RAÍCES",
+     "🪵 TRONCO",
+     "🌿 RAMAS"
+    ],
+    "r": {
+     "orden": [
+      "〰️ RAÍCES",
+      "🪵 TRONCO",
+      "🌿 RAMAS",
+      "🍃 COPA"
+     ]
+    },
+    "e": "CUATRO PARTES.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[problema]] UN ARBOLITO DE LA VEREDA ESTÁ SECO EN VERANO. ¿QUÉ HACÉS?",
+    "o": [
+     "LO REGO",
+     "LE CLAVO UN CARTEL",
+     "LE ARRANCO LAS RAMAS"
+    ],
+    "r": {
+     "correcta": "LO REGO"
+    },
+    "e": "ASÍ LO CUIDAMOS.",
+    "n": "analizar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿CUIDA O LASTIMA AL ÁRBOL?",
+    "o": {
+     "elementos": [
+      "💧 REGARLO",
+      "🌱 PONERLE UN TUTOR",
+      "🔨 CLAVARLE UN CARTEL",
+      "✏️ RAYAR EL TRONCO"
+     ],
+     "categorias": [
+      "LO CUIDA",
+      "LO LASTIMA"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "💧 REGARLO": "LO CUIDA",
+      "🌱 PONERLE UN TUTOR": "LO CUIDA",
+      "🔨 CLAVARLE UN CARTEL": "LO LASTIMA",
+      "✏️ RAYAR EL TRONCO": "LO LASTIMA"
+     }
+    },
+    "e": "NOS DA SOMBRA: LO CUIDAMOS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "LEO DICE QUE CLAVARLE CLAVOS A UN ÁRBOL NO LE HACE NADA. ¡NO! LOS CLAVOS LO ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "LASTIMAN",
+       "lastiman",
+       "Lastiman"
+      ]
+     ]
+    },
+    "e": "POR ESO NO LE CLAVAMOS NADA.",
+    "n": "error"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] ¿QUÉ PLANTA TREPA EN LA SELVA?",
+    "o": [
+     "LA ENREDADERA",
+     "EL CACTUS",
+     "EL PASTO"
+    ],
+    "r": {
+     "correcta": "LA ENREDADERA"
+    },
+    "e": "BUSCA LA LUZ.",
+    "n": "recordar",
+    "neutro": {
+     "p": "[[escape]] ¿QUÉ PLANTA TREPA EN LA SELVA?"
+    }
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:5,0,h,6;4,1,v,6;5,3,v,5;0,5,v,6]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) GUARDA AGUA EN SU TALLO ___ 2) CRECEN EN LA LLANURA ___ 3) DE ÉL SALE EL PAN ___ 4) TOMAN EL AGUA DEL ÁRBOL ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "CACTUS",
+       "cactus"
+      ],
+      [
+       "PASTOS",
+       "pastos"
+      ],
+      [
+       "TRIGO",
+       "trigo"
+      ],
+      [
+       "RAICES",
+       "raices"
+      ]
+     ]
+    },
+    "e": "CACTUS, PASTOS, TRIGO Y RAÍCES.",
+    "n": "recordar"
+   },
+   {
+    "t": "short_answer",
+    "p": "[[armar:ARBOL:🌳]] PLANTA GRANDE CON TRONCO DE MADERA. ES EL… ARMÁ LA PALABRA.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "ARBOL",
+      "arbol",
+      "Arbol",
+      "ÁRBOL",
+      "árbol",
+      "Árbol",
+      "EL ÁRBOL",
+      "el árbol",
+      "El árbol",
+      "EL ARBOL",
+      "el arbol",
+      "El arbol"
+     ]
+    },
+    "e": "NOS DA SOMBRA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "¿POR QUÉ LAS PLANTAS DE LA MONTAÑA ALTA SON BAJITAS?",
+    "o": [
+     "POR EL FRÍO Y EL VIENTO",
+     "POR LA MUCHA LLUVIA",
+     "POR EL CALOR"
+    ],
+    "r": {
+     "correcta": "POR EL FRÍO Y EL VIENTO"
+    },
+    "e": "PEGADAS AL SUELO.",
+    "n": "analizar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "¿PARA QUÉ TIENE EL CACTUS EL TALLO GORDO?",
+    "o": [
+     "PARA GUARDAR AGUA",
+     "PARA DAR FRUTOS",
+     "PARA TREPAR"
+    ],
+    "r": {
+     "correcta": "PARA GUARDAR AGUA"
+    },
+    "e": "LLUEVE POCO.",
+    "n": "recordar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "matching",
+    "p": "UNÍ CADA LUGAR CON SUS PLANTAS.",
+    "o": {
+     "izquierda": [
+      "LUGAR SECO",
+      "LLANURA"
+     ],
+     "derecha": [
+      "CACTUS",
+      "PASTOS"
+     ]
+    },
+    "r": {
+     "pares": {
+      "LUGAR SECO": "CACTUS",
+      "LLANURA": "PASTOS"
+     }
+    },
+    "e": "CADA LUGAR, SUS PLANTAS.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "LEO DICE QUE TODAS LAS PLANTAS NECESITAN MUCHA AGUA. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, EL CACTUS NO",
+     "SÍ, TODAS IGUAL",
+     "NO, NINGUNA NECESITA"
+    ],
+    "r": {
+     "correcta": "NO, EL CACTUS NO"
+    },
+    "e": "VIVE CON POCA AGUA.",
+    "n": "error"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "ordering",
+    "p": "ORDENÁ LOS PISOS DE LA SELVA, DE ABAJO HACIA ARRIBA.",
+    "o": [
+     "ÁRBOLES",
+     "HELECHOS",
+     "ENREDADERAS"
+    ],
+    "r": {
+     "orden": [
+      "HELECHOS",
+      "ENREDADERAS",
+      "ÁRBOLES"
+     ]
+    },
+    "e": "ARRIBA HAY MÁS LUZ.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "¿POR QUÉ TREPAN LAS ENREDADERAS?",
+    "o": [
+     "PARA LLEGAR A LA LUZ",
+     "PARA ESCONDERSE",
+     "PARA TOMAR AGUA"
+    ],
+    "r": {
+     "correcta": "PARA LLEGAR A LA LUZ"
+    },
+    "e": "SE ENROSCAN.",
+    "n": "analizar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "LEO DICE QUE EN LO ALTO DE LA MONTAÑA HAY ÁRBOLES GIGANTES. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, SON BAJITAS",
+     "SÍ, ALTÍSIMOS",
+     "NO, NO HAY NADA"
+    ],
+    "r": {
+     "correcta": "NO, SON BAJITAS"
+    },
+    "e": "POR EL FRÍO Y EL VIENTO.",
+    "n": "error"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "classify",
+    "p": "¿COMIDA O ROPA?",
+    "o": {
+     "elementos": [
+      "PAN",
+      "MANZANA",
+      "REMERA",
+      "MEDIAS"
+     ],
+     "categorias": [
+      "COMIDA",
+      "ROPA"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "PAN": "COMIDA",
+      "MANZANA": "COMIDA",
+      "REMERA": "ROPA",
+      "MEDIAS": "ROPA"
+     }
+    },
+    "e": "TODO VIENE DE PLANTAS.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ: LA REMERA SE HACE CON ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "ALGODÓN",
+       "ALGODON",
+       "algodón",
+       "algodon"
+      ]
+     ]
+    },
+    "e": "SE HACE HILO.",
+    "n": "recordar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "LEO DICE QUE EL PAPEL NO VIENE DE LAS PLANTAS. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, DE LOS ÁRBOLES",
+     "SÍ, DE LAS PIEDRAS",
+     "NO, DEL AGUA"
+    ],
+    "r": {
+     "correcta": "NO, DE LOS ÁRBOLES"
+    },
+    "e": "DE LA MADERA.",
+    "n": "error"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "ordering",
+    "p": "ORDENÁ EL ÁRBOL, DE ABAJO HACIA ARRIBA.",
+    "o": [
+     "COPA",
+     "RAÍCES",
+     "TRONCO"
+    ],
+    "r": {
+     "orden": [
+      "RAÍCES",
+      "TRONCO",
+      "COPA"
+     ]
+    },
+    "e": "CON RAMAS EN EL MEDIO.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "¿QUÉ PARTE DEL ÁRBOL TOMA EL AGUA?",
+    "o": [
+     "LAS RAÍCES",
+     "LA COPA",
+     "LAS HOJAS"
+    ],
+    "r": {
+     "correcta": "LAS RAÍCES"
+    },
+    "e": "BAJO LA TIERRA.",
+    "n": "recordar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "¿QUÉ NOS DAN LOS ÁRBOLES?",
+    "o": [
+     "SOMBRA Y AIRE LIMPIO",
+     "BASURA Y HUMO",
+     "RUIDO Y CALOR"
+    ],
+    "r": {
+     "correcta": "SOMBRA Y AIRE LIMPIO"
+    },
+    "e": "Y CASA PARA PÁJAROS.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "LEO DICE QUE CLAVAR CLAVOS NO LASTIMA AL ÁRBOL. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, LO LASTIMA",
+     "SÍ, NO LE HACE NADA",
+     "NO, LO HACE CRECER"
+    ],
+    "r": {
+     "correcta": "NO, LO LASTIMA"
+    },
+    "e": "LO CUIDAMOS.",
+    "n": "error"
+   }
+  ]
+ ],
+ "actualizar_preguntas": true
+}

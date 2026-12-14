@@ -3987,6 +3987,105 @@
     ordenar(el, api, function () { return { cons: 'ORDENÁ QUÉ PASA GRACIAS A LAS ABEJAS.', items: SAB5.map(function (x) { return x[0] + ' ' + x[1]; }), bien: '¡MUY BIEN! LAS ABEJAS AYUDAN A QUE HAYA COMIDA.' }; });
   } };
 
+  // ================= NATURALES 3.º · misión 6: plantas de mi región (VARIANTE: p.r === 'n' = alumnos de otros países) =================
+  var MON6 = [['🌵', 'CACTUS', [['🫙', 'TALLO GORDO', 'GUARDA <b>AGUA</b> ADENTRO, COMO UNA BOTELLA'], ['📍', 'ESPINAS', 'EN LUGAR DE HOJAS: PIERDE MENOS AGUA'], ['〰️', 'RAÍCES ANCHAS', 'JUNTAN ENSEGUIDA EL AGUA DE LA LLUVIA']]], ['🌳', 'ALGARROBO', [['⬇️', 'RAÍCES MUY LARGAS', 'BAJAN HONDO A BUSCAR <b>AGUA</b>'], ['🍃', 'HOJAS CHIQUITAS', 'PIERDEN POCA AGUA CON EL SOL'], ['🫘', 'CHAUCHAS', 'SUS FRUTOS ALIMENTAN A ANIMALES Y PERSONAS']]], ['🌿', 'JARILLA', [['🍃', 'HOJAS CHIQUITAS', 'PIERDEN POCA AGUA'], ['✨', 'HOJAS PEGAJOSAS', 'UNA CAPITA LAS CUBRE Y GUARDA LA HUMEDAD'], ['🌼', 'FLORES AMARILLAS', 'FLORECE CUANDO LLUEVE']]]];
+  M.monte_seco = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var lug = p && p.r === 'n' ? 'LAS ZONAS SECAS' : 'EL MONTE';
+    escena(el, sel('a', 'Planta', MON6.map(function (x, i) { return [i, x[0] + ' ' + x[1]]; }), 0), function (o) { var a = MON6[+(o.a || 0)] || MON6[0];
+      var P = [{ vis: '<div class="md-emo">🏜️' + a[0] + '</div>', txt: 'EN ' + lug + ' LLUEVE POCO. ¿CÓMO HACE ' + (a[1] === 'JARILLA' ? 'LA ' : 'EL ') + a[1] + ' PARA VIVIR CON TAN POCA <b>AGUA</b>?' }];
+      a[2].forEach(function (q, k) { P.push({ vis: '<div class="md-emo">' + a[0] + '</div>' + fila(a[2].slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')), txt: (k + 1) + '. <b>' + q[1] + '</b>: ' + q[2] + '.' }); });
+      P.push({ vis: fila(MON6.map(function (x) { return ficha(x[0], x[1], x === a ? 'on' : ''); }).join('')) + card('💧 SU CUERPO ESTÁ PREPARADO PARA LA SEQUÍA'), txt: 'CADA PLANTA TIENE SU <b>TRUCO</b> PARA AHORRAR AGUA.' }); return P; });
+  } };
+  var MOX6 = [['TIENE EL TALLO GORDO', '🫙 GUARDAR AGUA'], ['TIENE ESPINAS EN LUGAR DE HOJAS', '🌞 PERDER MENOS AGUA'], ['SUS RAÍCES BAJAN MUY HONDO', '⬇️ BUSCAR AGUA'], ['TIENE HOJAS CHIQUITAS', '🌞 PERDER MENOS AGUA'], ['SUS RAÍCES SON ANCHAS', '⬇️ BUSCAR AGUA']];
+  M.monte_seco_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = MOX6[N.rot(MOX6.length, u)]; return { cons: 'UNA PLANTA DE UN LUGAR SECO <b>' + q[0] + '</b>. ¿PARA QUÉ LE SIRVE?', html: '<div class="md-emo">🌵</div>', ops: ['🫙 GUARDAR AGUA', '🌞 PERDER MENOS AGUA', '⬇️ BUSCAR AGUA'], ok: q[1], ayuda: 'TODO SIRVE PARA EL AGUA: GUARDARLA, NO PERDERLA O IR A BUSCARLA.', bien: '¡SÍ! PARA ' + q[1].slice(q[1].indexOf(' ') + 1) + '.' }; });
+  } };
+  function pastD6(k) { var s = '<svg viewBox="0 0 300 160" class="md-svg" style="max-width:300px"><rect width="300" height="160" rx="14" fill="#E3F2FD"/><rect y="100" width="300" height="60" fill="#AED581"/>';
+    if (k >= 1) s += '<text x="40" y="40" font-size="30">🌧️</text>';
+    if (k >= 2) for (var i = 0; i < 14; i++) s += '<path d="M' + (12 + i * 21) + ' 102 l4 -22 l3 22 l5 -18 l2 18" stroke="#33691E" stroke-width="2.5" fill="none"/>';
+    if (k >= 3) for (var j = 0; j < 14; j++) s += '<path d="M' + (17 + j * 21) + ' 104 l-3 20 M' + (17 + j * 21) + ' 104 l3 22 M' + (17 + j * 21) + ' 104 l0 26" stroke="#795548" stroke-width="1.5"/>';
+    if (k >= 4) s += '<text x="200" y="98" font-size="34">🐄</text><text x="245" y="98" font-size="26">🐑</text>';
+    return s + '</svg>'; }
+  M.pastizal = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var lug = p && p.r === 'n' ? 'UNA LLANURA DE PASTOS' : 'LA PAMPA';
+    escena(el, '', function () { return [{ vis: pastD6(0), txt: lug + ' ES UNA <b>LLANURA</b>: CASI TODO ES PLANO.' },
+      { vis: pastD6(1), txt: 'LLUEVE BASTANTE Y LA TIERRA ES <b>MUY BUENA</b>.' },
+      { vis: pastD6(2), txt: 'CRECEN SOBRE TODO <b>PASTOS</b>: PLANTAS FINITAS Y BAJAS.' },
+      { vis: pastD6(3), txt: 'SUS RAÍCES FINITAS FORMAN UNA <b>RED</b> QUE SOSTIENE LA TIERRA.' },
+      { vis: pastD6(4) + card('🌾 LOS PASTOS ALIMENTAN A VACAS Y OVEJAS'), txt: 'HAY POCOS ÁRBOLES. LOS PASTOS SON <b>ALIMENTO</b> DE MUCHOS ANIMALES.' }]; });
+  } };
+  var PSX6 = [['🌵 CACTUS CON ESPINAS', 0], ['🌳 ALGARROBO DE RAÍCES LARGAS', 0], ['🏜️ LLUEVE POCO', 0], ['🌿 HOJAS CHIQUITAS', 0], ['🌾 PASTOS FINITOS', 1], ['🌧️ LLUEVE BASTANTE', 1], ['🐄 VACAS COMIENDO PASTO', 1], ['🟫 TIERRA MUY BUENA', 1]];
+  M.pastizal_x = { tipo: 'ejercicio', render: function (el, p, api) { var n = p && p.r === 'n';
+    cajas(el, api, function () { var it = mezclar(PSX6.filter(function (x) { return !x[1]; })).slice(0, 3).concat(mezclar(PSX6.filter(function (x) { return x[1]; })).slice(0, 3)); return { tit: '¿ES DE ' + (n ? 'UNA ZONA SECA O DE UNA LLANURA DE PASTOS' : 'EL MONTE O DE LA PAMPA') + '?', cajas: n ? ['🏜️ ZONA SECA', '🌾 LLANURA DE PASTOS'] : ['🏜️ MONTE', '🌾 PAMPA'], items: mezclar(it).map(function (x, i) { return { v: 'p' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+  function selD6(k, on) { var b = function (i) { return on === i ? 'stroke="#FF6F00" stroke-width="4"' : ''; }, s = '<svg viewBox="0 0 300 190" class="md-svg" style="max-width:300px"><rect width="300" height="190" rx="14" fill="#E8F5E9"/><rect y="170" width="300" height="20" fill="#6D4C41"/>';
+    if (k >= 1) s += '<rect x="45" y="40" width="14" height="130" fill="#5D4037"/><ellipse cx="52" cy="38" rx="45" ry="22" fill="#2E7D32" ' + b(1) + '/><rect x="225" y="30" width="14" height="140" fill="#5D4037"/><ellipse cx="232" cy="28" rx="48" ry="22" fill="#2E7D32" ' + b(1) + '/>';
+    if (k >= 2) s += '<path d="M120 170 Q100 130 125 100 Q150 70 130 40" stroke="#558B2F" stroke-width="5" fill="none" ' + (on === 2 ? 'style="stroke:#FF6F00"' : '') + '/><text x="122" y="44" font-size="16">🍃</text><text x="104" y="110" font-size="16">🍃</text>';
+    if (k >= 3) s += '<text x="160" y="168" font-size="34" ' + (on === 3 ? 'style="filter:drop-shadow(0 0 4px #FF6F00)"' : '') + '>🌿</text><text x="190" y="168" font-size="28">🌿</text>';
+    if (k >= 4) s += '<text x="40" y="100" font-size="22">🌸</text>';
+    return s + '</svg>'; }
+  var SEL6 = [['🌳', 'ÁRBOLES ALTÍSIMOS', 'ARRIBA DE TODO, BUSCANDO LA <b>LUZ</b> DEL SOL'], ['〰️', 'ENREDADERAS', 'SE ENROSCAN EN LOS TRONCOS PARA <b>TREPAR</b> HACIA LA LUZ'], ['🌿', 'HELECHOS', 'ABAJO, EN LA <b>SOMBRA</b> HÚMEDA, CON HOJAS GRANDES'], ['🌸', 'ORQUÍDEAS', 'CRECEN <b>SOBRE</b> LAS RAMAS DE OTROS ÁRBOLES']];
+  M.selva_pisos = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var lug = p && p.r === 'n' ? 'LA SELVA' : 'LA SELVA DE MISIONES';
+    escena(el, '', function () { var P = [{ vis: selD6(0), txt: 'EN ' + lug + ' LLUEVE MUCHÍSIMO Y HACE CALOR: HAY <b>PLANTAS POR TODOS LADOS</b>.' }];
+      SEL6.forEach(function (q, k) { P.push({ vis: selD6(k + 1, k + 1), txt: (k + 1) + '. <b>' + q[1] + '</b>: ' + q[2] + '.' }); });
+      P.push({ vis: selD6(4) + card('☀️ TODAS COMPITEN POR LA LUZ'), txt: 'LA SELVA TIENE <b>PISOS</b>: CADA PLANTA SE ACOMODA SEGÚN CUÁNTA LUZ NECESITA.' }); return P; });
+  } };
+  var SLX6 = [['VIVE ABAJO, EN LA SOMBRA HÚMEDA', '🌿 HELECHO'], ['SE ENROSCA EN LOS TRONCOS PARA SUBIR', '〰️ ENREDADERA'], ['ES ALTÍSIMO Y LLEGA HASTA EL SOL', '🌳 ÁRBOL GIGANTE'], ['CRECE SOBRE LAS RAMAS DE OTRO ÁRBOL', '🌸 ORQUÍDEA']];
+  M.selva_pisos_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = SLX6[N.rot(SLX6.length, u)]; return { cons: 'EN LA SELVA, ¿QUÉ PLANTA <b>' + q[0] + '</b>?', html: selD6(4), ops: SLX6.map(function (x) { return x[1]; }), ok: q[1], ayuda: 'ARRIBA, LOS ÁRBOLES; TREPANDO, LAS ENREDADERAS; ABAJO, LOS HELECHOS.', bien: '¡SÍ! ' + q[1].slice(q[1].indexOf(' ') + 1) + '.' }; });
+  } };
+  var PUN6 = [['🥶', 'MUCHO FRÍO', 'CRECEN <b>BAJITAS</b>, PEGADAS AL SUELO TIBIO'], ['🌬️', 'MUCHO VIENTO', 'FORMAN <b>MATAS</b> REDONDAS QUE EL VIENTO NO ARRANCA'], ['💧', 'POCA AGUA', 'TIENEN HOJAS <b>CHIQUITAS</b> QUE PIERDEN POCA AGUA'], ['☀️', 'SOL MUY FUERTE', 'ALGUNAS TIENEN <b>PELITOS</b> QUE LAS PROTEGEN']];
+  M.puna_frio = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var lug = p && p.r === 'n' ? 'LAS MONTAÑAS MUY ALTAS' : 'LA PUNA, EN LO ALTO DE LAS MONTAÑAS';
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🏔️🌱</div>', txt: 'EN ' + lug + ', LA VIDA ES DIFÍCIL PARA LAS PLANTAS.' }];
+      PUN6.forEach(function (q, k) { P.push({ vis: fila(PUN6.slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')) + card('🌱 ' + q[2].replace(/<\/?b>/g, '')), txt: 'PROBLEMA: ' + q[1] + '. SOLUCIÓN: ' + q[2] + '.' }); });
+      P.push({ vis: '<div class="md-emo">🏔️🟢🟢</div>' + card('🌱 PLANTAS BAJITAS, EN MATAS Y CON HOJAS CHIQUITAS'), txt: 'POR ESO EN LO ALTO SE VEN <b>MATAS BAJITAS</b> Y CASI NO HAY ÁRBOLES.' }); return P; });
+  } };
+  M.puna_frio_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = PUN6[N.rot(PUN6.length, u)]; return { cons: 'EN LO ALTO DE LA MONTAÑA HAY <b>' + q[1] + '</b>. ¿QUÉ HACEN LAS PLANTAS?', html: '<div class="md-emo">🏔️' + q[0] + '</div>', ops: PUN6.map(function (x) { return x[2].replace(/<\/?b>/g, ''); }), ok: q[2].replace(/<\/?b>/g, ''), ayuda: 'FRÍO: BAJITAS. VIENTO: MATAS. POCA AGUA: HOJAS CHIQUITAS. SOL: PELITOS.', bien: '¡SÍ! ' + q[2].replace(/<\/?b>/g, '') + '.' }; });
+  } };
+  var USO6 = [['🌾', 'TRIGO', ['🌾 GRANOS', '🥣 HARINA', '🍞 PAN']], ['🌸', 'ALGODÓN', ['☁️ MOTITAS', '🧵 HILO', '👕 REMERA']], ['🌳', 'ÁRBOL', ['🪵 TRONCO', '🪚 TABLAS', '🪑 SILLA']], ['🌼', 'MANZANILLA', ['🌼 FLORES', '☀️ SECADAS', '🍵 TÉ']], ['🌽', 'MAÍZ', ['🌽 CHOCLOS', '🫘 GRANOS', '🍿 POCHOCLOS']]];
+  M.planta_uso = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('a', 'Planta', USO6.map(function (x, i) { return [i, x[0] + ' ' + x[1]]; }), 0), function (o) { var a = USO6[+(o.a || 0)] || USO6[0];
+      var P = [{ vis: '<div class="md-emo">' + a[0] + '</div><p class="md-big">' + a[1] + '</p>', txt: 'MUCHAS COSAS QUE USAMOS VIENEN DE LAS <b>PLANTAS</b>. MIRÁ ' + (a[1] === 'MANZANILLA' ? 'LA ' : 'EL ') + a[1] + '.' }];
+      a[2].forEach(function (s, k) { P.push({ vis: lineaP(a[2].map(function (x) { return [x.split(' ')[0], x.slice(x.indexOf(' ') + 1)]; }), k), txt: (k + 1) + '. ' + s.slice(s.indexOf(' ') + 1) + '.' }); });
+      P.push({ vis: lineaP(a[2].map(function (x) { return [x.split(' ')[0], x.slice(x.indexOf(' ') + 1)]; }), 2) + card(a[0] + ' → ' + a[2][2]), txt: (a[1] === 'MANZANILLA' ? 'DE LA ' : 'DEL ') + a[1] + ' SALE ' + a[2][2].slice(a[2][2].indexOf(' ') + 1) + '. ¡GRACIAS, <b>PLANTAS</b>!' }); return P; });
+  } };
+  M.planta_uso_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var a = USO6[N.rot(USO6.length, u)], f = a[2][2]; return { cons: '¿DE QUÉ PLANTA VIENE ' + f.slice(f.indexOf(' ') + 1) + '?', html: '<div class="md-emo">' + f.split(' ')[0] + '</div>', ops: mezclar([a].concat(mezclar(USO6.filter(function (x) { return x !== a; })).slice(0, 2))).map(function (x) { return x[0] + ' ' + x[1]; }), ok: a[0] + ' ' + a[1], ayuda: 'PAN: TRIGO. REMERA: ALGODÓN. SILLA: ÁRBOL. TÉ: MANZANILLA. POCHOCLOS: MAÍZ.', bien: '¡SÍ! ' + a[1] + '.' }; });
+  } };
+  var UC6 = [['🍎 MANZANA', 0], ['🍞 PAN', 0], ['🥗 LECHUGA', 0], ['👕 REMERA DE ALGODÓN', 1], ['🧶 HILO', 1], ['🪑 SILLA', 2], ['📄 PAPEL', 2], ['🚪 PUERTA', 2], ['🍵 TÉ DE MANZANILLA', 3], ['🌿 MENTA PARA LA PANZA', 3]];
+  M.usos_cajas = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var C = [['🍽️', 'COMIDA'], ['👕', 'ROPA'], ['🪵', 'MADERA Y PAPEL'], ['🍵', 'REMEDIOS CASEROS']], P = [{ vis: fila(C.map(function (c) { return ficha(c[0], c[1]); }).join('')), txt: 'NINA ORDENA LO QUE NOS DAN LAS PLANTAS EN <b>CUATRO GRUPOS</b>.' }];
+      C.forEach(function (c, k) { var e = UC6.filter(function (x) { return x[1] === k; }).map(function (x) { return x[0]; }); P.push({ vis: fila(C.map(function (d, j) { return ficha(d[0], d[1], j === k ? 'on' : ''); }).join('')) + card(e.join(' · ')), txt: '<b>' + c[1] + '</b>: ' + e.map(function (x) { return x.slice(x.indexOf(' ') + 1); }).join(', ') + '.' }); });
+      P.push({ vis: fila(C.map(function (c) { return ficha(c[0], c[1]); }).join('')) + card('🌱 SIN PLANTAS NO TENDRÍAMOS NADA DE ESTO'), txt: 'POR ESO LAS PLANTAS SON TAN <b>IMPORTANTES</b>.' }); return P; });
+  } };
+  M.usos_cajas_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = [0, 1, 2, 3].map(function (k) { return pick(UC6.filter(function (x) { return x[1] === k; })); }).concat(mezclar(UC6).slice(0, 2)).filter(function (x, i, a) { return a.indexOf(x) === i; }); return { tit: '¿PARA QUÉ USAMOS ESTA PLANTA?', cajas: ['🍽️ COMIDA', '👕 ROPA', '🪵 MADERA Y PAPEL', '🍵 REMEDIO'], items: mezclar(it).map(function (x, i) { return { v: 'u' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+  function arbD6(k, on) { var c = function (i, a, b) { return on === i ? '#FF7043' : (a || b); }, s = '<svg viewBox="0 0 300 200" class="md-svg" style="max-width:300px"><rect width="300" height="200" rx="14" fill="#E3F2FD"/><rect y="150" width="300" height="50" fill="#A1887F"/>';
+    if (k >= 1) s += '<path d="M150 150 L120 190 M150 150 L150 196 M150 150 L182 188 M150 150 L105 168 M150 150 L198 170" stroke="' + c(1, '#4E342E') + '" stroke-width="5"/>';
+    if (k >= 2) s += '<rect x="138" y="80" width="24" height="72" fill="' + c(2, '#6D4C41') + '"/>';
+    if (k >= 3) s += '<path d="M150 90 L110 60 M150 86 L190 56 M150 80 L150 46" stroke="' + c(3, '#5D4037') + '" stroke-width="6"/>';
+    if (k >= 4) s += '<ellipse cx="150" cy="52" rx="82" ry="42" fill="' + c(4, '#43A047') + '" opacity=".9"/><text x="120" y="45" font-size="16">🍃</text><text x="165" y="60" font-size="16">🍃</text>';
+    return s + '</svg>'; }
+  var ARB6 = [['RAÍCES', 'BAJO LA TIERRA: LO SOSTIENEN Y TOMAN EL AGUA', 'ESTÁN BAJO LA TIERRA Y TOMAN EL AGUA'], ['TRONCO', 'ES DURO Y DE MADERA: SOSTIENE TODO EL ÁRBOL', 'ES DURO, DE MADERA, Y SOSTIENE EL ÁRBOL'], ['RAMAS', 'SALEN DEL TRONCO Y SE ABREN PARA ARRIBA', 'SALEN DEL TRONCO HACIA LOS COSTADOS'], ['COPA', 'ES LA PARTE DE ARRIBA, LLENA DE HOJAS', 'ES LA PARTE DE ARRIBA, LLENA DE HOJAS']];
+  M.arbol_partes = { tipo: 'ejemplo', pasos: true, render: function (el, p) { var ej = p && p.r === 'n' ? 'UN JACARANDÁ O UN PINO' : 'UN JACARANDÁ, UN PALO BORRACHO O UNA TIPA';
+    escena(el, '', function () { var P = [{ vis: arbD6(0), txt: 'EN LAS VEREDAS Y LAS PLAZAS DEL BARRIO HAY ÁRBOLES, COMO ' + ej + '.' }];
+      ARB6.forEach(function (q, k) { P.push({ vis: arbD6(k + 1, k + 1), txt: (k + 1) + '. <b>' + q[0] + '</b>: ' + q[1] + '.' }); });
+      P.push({ vis: arbD6(4) + card('🌳 RAÍZ, TRONCO, RAMAS Y COPA'), txt: 'EL ÁRBOL ES UNA PLANTA <b>GRANDE</b> CON TRONCO DE MADERA.' }); return P; });
+  } };
+  M.arbol_partes_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = ARB6[N.rot(ARB6.length, u)]; return { cons: 'PISTA: «' + q[2] + '». ¿QUÉ PARTE DEL ÁRBOL ES?', html: arbD6(4), ops: ARB6.map(function (x) { return x[0]; }), ok: q[0], ayuda: 'DE ABAJO HACIA ARRIBA: RAÍCES, TRONCO, RAMAS Y COPA.', bien: '¡SÍ! ' + q[0] + '.' }; });
+  } };
+  var REG6 = [['😎', 'SOMBRA', 'NOS DAN <b>SOMBRA</b> FRESQUITA EN VERANO'], ['🫁', 'AIRE LIMPIO', 'LIMPIAN EL AIRE Y DAN <b>OXÍGENO</b>'], ['🐦', 'CASA', 'SON <b>CASA</b> DE PÁJAROS E INSECTOS'], ['🍊', 'FRUTOS', 'ALGUNOS NOS DAN <b>FRUTOS</b>']];
+  M.arbol_regala = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: arbD6(4), txt: '¿QUÉ NOS <b>REGALAN</b> LOS ÁRBOLES DEL BARRIO?' }];
+      REG6.forEach(function (q, k) { P.push({ vis: arbD6(4) + fila(REG6.slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')), txt: (k + 1) + '. ' + q[2] + '.' }); });
+      P.push({ vis: fila(REG6.map(function (x) { return ficha(x[0], x[1]); }).join('')) + card('💚 POR ESO LOS CUIDAMOS'), txt: 'LOS CUIDAMOS: LOS <b>REGAMOS</b>, NO LES CLAVAMOS NADA Y NO ARRANCAMOS SUS RAMAS.' }); return P; });
+  } };
+  var RGX6 = [['💧 REGARLO EN VERANO', 0], ['🌱 PLANTAR UN ARBOLITO', 0], ['🗑️ NO TIRAR BASURA AL PIE', 0], ['🛡️ PONERLE UN TUTOR AL ARBOLITO', 0], ['🔨 CLAVARLE CLAVOS', 1], ['🌿 ARRANCARLE LAS RAMAS', 1], ['✏️ RAYAR EL TRONCO', 1], ['🔥 PRENDER FUEGO CERCA', 1]];
+  M.arbol_regala_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(RGX6.filter(function (x) { return !x[1]; })).slice(0, 3).concat(mezclar(RGX6.filter(function (x) { return x[1]; })).slice(0, 3)); return { tit: '¿CUIDA O LASTIMA AL ÁRBOL?', cajas: ['💚 LO CUIDA', '⚠️ LO LASTIMA'], items: mezclar(it).map(function (x, i) { return { v: 'r' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);
