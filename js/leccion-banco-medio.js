@@ -4272,6 +4272,99 @@
     elegir(el, api, function () { var a = IN8[N.rot(IN8.length, u)], L = a.slice(2); return { cons: 'INGREDIENTES DE ' + a[1] + ': ' + L.map(function (x) { return x[1]; }).join(', ') + '. ¿QUÉ TIENE MÁS?', html: '<div class="md-emo">' + a[0] + '📝</div>', ops: mezclar(L.map(function (x) { return x[0] + ' ' + x[1]; })), ok: L[0][0] + ' ' + L[0][1], ayuda: 'EL PRIMERO DE LA LISTA ES EL QUE MÁS HAY.', bien: '¡SÍ! ' + L[0][1] + '.' }; });
   } };
 
+  // ================= NATURALES 3.º · misión 9: huesos y músculos =================
+  var HU9 = [['💀', 'EL CRÁNEO', 'EN LA CABEZA', 'PROTEGE EL <b>CEREBRO</b>', 'PROTEGE'], ['🦴', 'LAS COSTILLAS', 'EN EL PECHO', 'PROTEGEN EL <b>CORAZÓN</b> Y LOS PULMONES', 'PROTEGE'], ['🧍', 'LA COLUMNA', 'EN LA ESPALDA', 'NOS <b>SOSTIENE</b> DERECHOS', 'SOSTIENE'], ['🦵', 'EL FÉMUR', 'EN EL MUSLO', 'SOSTIENE EL CUERPO Y AYUDA A <b>CAMINAR</b>', 'SOSTIENE'], ['✋', 'LOS HUESOS DE LA MANO', 'EN LA MANO', 'NOS AYUDAN A <b>AGARRAR</b> COSAS', 'MUEVE']];
+  M.esqueleto_partes = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('h', 'Hueso', HU9.map(function (x, i) { return [i, x[1]]; }), 0), function (o) { var h = HU9[+(o.h || 0)] || HU9[0];
+      return [{ vis: '<div class="md-emo">🩻</div>', txt: 'ADENTRO DEL CUERPO TENEMOS MUCHOS <b>HUESOS</b>. JUNTOS FORMAN EL <b>ESQUELETO</b>.' },
+        { vis: '<div class="md-emo">' + h[0] + '</div><p class="md-big">' + h[1] + '</p>', txt: 'MIREMOS ' + h[1] + '.' },
+        { vis: '<div class="md-emo">' + h[0] + '</div>' + card('📍 ' + h[2]), txt: 'ESTÁ <b>' + h[2] + '</b>.' },
+        { vis: '<div class="md-emo">' + h[0] + '</div>' + card('💪 ' + h[3].replace(/<\/?b>/g, '')), txt: h[3] + '.' },
+        { vis: fila(HU9.map(function (x) { return ficha(x[0], x[1].replace(/^(EL|LA|LOS|LAS) /, ''), x === h ? 'on' : ''); }).join('')) + card('🦴 CADA HUESO TIENE SU TRABAJO'), txt: 'CADA HUESO TIENE UN <b>TRABAJO</b> DISTINTO.' }]; });
+  } };
+  M.esqueleto_partes_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var h = HU9[N.rot(HU9.length, u)]; return { cons: '¿QUÉ HUESO ' + h[3].replace(/<\/?b>/g, '').replace(/^PROTEGEN/, 'PROTEGE').replace(/^NOS AYUDAN/, 'NOS AYUDA') + '?', html: '<div class="md-emo">🩻❓</div>', ops: mezclar([h].concat(mezclar(HU9.filter(function (x) { return x !== h; })).slice(0, 2))).map(function (x) { return x[0] + ' ' + x[1]; }), ok: h[0] + ' ' + h[1], ayuda: 'PENSÁ DÓNDE ESTÁ CADA HUESO.', bien: '¡SÍ! ' + h[1] + '.' }; });
+  } };
+  var FU9 = [['🧍', 'SOSTENER', 'NOS <b>SOSTIENE</b>: SIN HUESOS NO PODRÍAMOS ESTAR PARADOS', 'ESTAR PARADOS SIN CAERNOS'], ['🛡️', 'PROTEGER', '<b>PROTEGE</b> LO DE ADENTRO: EL CEREBRO, EL CORAZÓN', 'CUIDAR EL CEREBRO DE LOS GOLPES'], ['🏃', 'MOVERNOS', 'NOS AYUDA A <b>MOVERNOS</b>, JUNTO CON LOS MÚSCULOS', 'CORRER Y SALTAR']];
+  M.esqueleto_funcion = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🩻</div>', txt: 'EL ESQUELETO HACE TRES <b>TRABAJOS</b> IMPORTANTES.' }];
+      FU9.forEach(function (f, k) { P.push({ vis: fila(FU9.slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')), txt: (k + 1) + '. ' + f[2] + '.' }); });
+      P.push({ vis: fila(FU9.map(function (x) { return ficha(x[0], x[1]); }).join('')) + card('🦴 SOSTENER · PROTEGER · MOVERNOS'), txt: 'SOSTENER, PROTEGER Y <b>MOVERNOS</b>.' }); return P; });
+  } };
+  M.esqueleto_funcion_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var k = N.rot(3, u); return { cons: 'EL ESQUELETO NOS AYUDA A <b>' + FU9[k][3] + '</b>. ¿QUÉ TRABAJO ES?', html: '<div class="md-emo">' + FU9[k][0] + '</div>', ops: FU9.map(function (x) { return x[0] + ' ' + x[1]; }), ok: FU9[k][0] + ' ' + FU9[k][1], ayuda: 'SOSTENER, PROTEGER O MOVERNOS.', bien: '¡SÍ! ' + FU9[k][1] + '.' }; });
+  } };
+  var AR9 = [['💪', 'EL CODO', 'EL BRAZO', 1], ['🦵', 'LA RODILLA', 'LA PIERNA', 1], ['🙆', 'EL HOMBRO', 'EL BRAZO', 0], ['🤚', 'LA MUÑECA', 'LA MANO', 0], ['🦶', 'EL TOBILLO', 'EL PIE', 0], ['☝️', 'LOS DEDOS', 'LOS DEDOS', 1], ['💀', 'EL CRÁNEO', 'LA CABEZA', 2]];
+  var ART9 = ['🔄 GIRA PARA TODOS LADOS', '🚪 SE DOBLA COMO UNA PUERTA', '🔒 NO SE MUEVE'];
+  M.articulacion_donde = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    var A = AR9.slice(0, 6);
+    escena(el, sel('a', 'Articulación', A.map(function (x, i) { return [i, x[1]]; }), 0), function (o) { var a = A[+(o.a || 0)] || A[0];
+      return [{ vis: '<div class="md-emo">🦴➕🦴</div>', txt: 'DONDE SE JUNTAN DOS HUESOS HAY UNA <b>ARTICULACIÓN</b>.' },
+        { vis: '<div class="md-emo">' + a[0] + '</div><p class="md-big">' + a[1] + '</p>', txt: 'POR EJEMPLO: <b>' + a[1] + '</b>.' },
+        { vis: '<div class="md-emo">🦴🔗🦴</div>' + card('🔗 ACÁ SE UNEN DOS HUESOS'), txt: 'EN ' + a[1] + ' SE UNEN DOS <b>HUESOS</b>.' },
+        { vis: '<div class="md-emo">' + a[0] + '</div>' + card('↪️ GRACIAS A ESTO SE MUEVE ' + a[2]), txt: 'GRACIAS A ' + a[1] + ' PODEMOS MOVER <b>' + a[2] + '</b>.' },
+        { vis: fila(A.map(function (x) { return ficha(x[0], x[1].replace(/^(EL|LA|LOS) /, ''), x === a ? 'on' : ''); }).join('')) + card('🔗 SIN ARTICULACIONES SERÍAMOS DUROS COMO UN PALO'), txt: 'SIN ARTICULACIONES NO PODRÍAMOS <b>DOBLARNOS</b>.' }]; });
+  } };
+  M.articulacion_donde_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, Q = [['DOBLAR EL BRAZO PARA COMER', 0], ['PATEAR UNA PELOTA', 1], ['SALUDAR MOVIENDO LA MANO', 3], ['LEVANTAR EL BRAZO BIEN ALTO', 2], ['PARARTE EN PUNTA DE PIE', 4]];
+    elegir(el, api, function () { var q = Q[N.rot(Q.length, u)], a = AR9[q[1]]; return { cons: 'PARA <b>' + q[0] + '</b>, ¿QUÉ ARTICULACIÓN USÁS?', html: '<div class="md-emo">' + a[0] + '</div>', ops: mezclar([a].concat(mezclar(AR9.slice(0, 5).filter(function (x) { return x !== a; })).slice(0, 2))).map(function (x) { return x[1]; }), ok: a[1], ayuda: 'PROBÁ HACER EL MOVIMIENTO Y MIRÁ QUÉ SE DOBLA.', bien: '¡SÍ! ' + a[1] + '.' }; });
+  } };
+  M.articulacion_tipo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🔗</div>', txt: 'NO TODAS LAS ARTICULACIONES SE MUEVEN <b>IGUAL</b>.' }];
+      ART9.forEach(function (t, k) { var ej = AR9.filter(function (x) { return x[3] === k; }); P.push({ vis: card(t) + fila(ej.map(function (x) { return ficha(x[0], x[1].replace(/^(EL|LA|LOS) /, '')); }).join('')), txt: [ 'EL HOMBRO <b>GIRA</b> PARA TODOS LADOS.', 'EL CODO Y LA RODILLA SE <b>DOBLAN</b> COMO UNA PUERTA.', 'LOS HUESOS DEL CRÁNEO ESTÁN UNIDOS Y <b>NO SE MUEVEN</b>.'][k] }); });
+      P.push({ vis: fila(ART9.map(function (t) { return ficha(t.split(' ')[0], t.slice(t.indexOf(' ') + 1)); }).join('')), txt: 'GIRAN, SE DOBLAN O <b>NO SE MUEVEN</b>.' }); return P; });
+  } };
+  M.articulacion_tipo_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = [mezclar(AR9.filter(function (x) { return x[3] === 0; })).slice(0, 2), mezclar(AR9.filter(function (x) { return x[3] === 1; })).slice(0, 2), AR9.filter(function (x) { return x[3] === 2; })].reduce(function (a, b) { return a.concat(b); }, []); return { tit: '¿CÓMO SE MUEVE?', cajas: ART9, items: mezclar(it).map(function (x, i) { return { v: 'a' + i, t: x[0] + ' ' + x[1], c: x[3] }; }) }; }); otro(el);
+  } };
+  var MU9 = [['💪', 'DOBLAR EL BRAZO', 'EL MÚSCULO DE ADELANTE DEL BRAZO', 'SE ACORTA Y <b>TIRA</b> DEL HUESO HACIA ARRIBA'], ['🙆', 'ESTIRAR EL BRAZO', 'EL MÚSCULO DE ATRÁS DEL BRAZO', 'SE ACORTA Y <b>TIRA</b> DEL HUESO HACIA ABAJO'], ['⚽', 'PATEAR', 'LOS MÚSCULOS DEL MUSLO', 'TIRAN DE LA PIERNA HACIA <b>ADELANTE</b>'], ['😁', 'SONREÍR', 'LOS MÚSCULOS DE LA CARA', 'TIRAN DE LA <b>BOCA</b> HACIA LOS COSTADOS'], ['😋', 'MASTICAR', 'LOS MÚSCULOS DE LA MANDÍBULA', 'SUBEN Y BAJAN LA <b>BOCA</b>']];
+  M.musculo_mover = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('m', 'Movimiento', MU9.map(function (x, i) { return [i, x[0] + ' ' + x[1]]; }), 0), function (o) { var m = MU9[+(o.m || 0)] || MU9[0];
+      return [{ vis: '<div class="md-emo">🦴❓</div>', txt: 'LOS HUESOS NO SE MUEVEN SOLOS. ¿QUIÉN LOS <b>MUEVE</b>?' },
+        { vis: '<div class="md-emo">' + m[0] + '</div><p class="md-big">' + m[1] + '</p>', txt: 'PENSEMOS EN ' + m[1] + '.' },
+        { vis: '<div class="md-emo">' + m[0] + '</div>' + card('💪 ' + m[2]), txt: 'TRABAJA <b>' + m[2] + '</b>.' },
+        { vis: '<div class="md-emo">💪 ➜ 🦴</div>' + card(m[3].replace(/<\/?b>/g, '')), txt: m[3] + '.' },
+        { vis: '<div class="md-emo">💪🤝🦴</div>' + card('💪 LOS MÚSCULOS TIRAN DE LOS HUESOS'), txt: 'LOS <b>MÚSCULOS</b> MUEVEN EL CUERPO TIRANDO DE LOS HUESOS.' }]; });
+  } };
+  M.musculo_mover_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var m = MU9[N.rot(MU9.length, u)]; return { cons: 'PARA <b>' + m[1] + '</b>, ¿QUÉ MÚSCULOS TRABAJAN?', html: '<div class="md-emo">' + m[0] + '</div>', ops: mezclar([m].concat(mezclar(MU9.filter(function (x) { return x !== m && x[2] !== m[2]; })).slice(0, 2))).map(function (x) { return x[2]; }), ok: m[2], ayuda: 'PROBÁ HACERLO Y TOCÁ QUÉ PARTE SE PONE DURA.', bien: '¡SÍ! ' + m[2] + '.' }; });
+  } };
+  var MV9 = [['🏃', 'LOS DE LAS PIERNAS', 0, 'CORRÉS CUANDO VOS QUERÉS'], ['✍️', 'LOS DE LA MANO', 0, 'ESCRIBÍS CUANDO VOS QUERÉS'], ['😁', 'LOS DE LA CARA', 0, 'SONREÍS CUANDO VOS QUERÉS'], ['❤️', 'EL CORAZÓN', 1, 'LATE SOLO, DE DÍA Y DE NOCHE'], ['🫁', 'LOS DE LA RESPIRACIÓN', 1, 'TRABAJAN SOLOS, AUNQUE DUERMAS'], ['🍽️', 'LOS DE LA PANZA', 1, 'MUEVEN LA COMIDA SIN QUE LO PIENSES']];
+  var MVC9 = ['🧠 LOS MANDO YO', '⚙️ TRABAJAN SOLOS'];
+  M.musculo_solo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('m', 'Músculo', MV9.map(function (x, i) { return [i, x[0] + ' ' + x[1].replace(/^(EL|LOS) (DE )?(LA |LAS |LOS )?/, '')]; }), 0), function (o) { var m = MV9[+(o.m || 0)] || MV9[0];
+      return [{ vis: '<div class="md-emo">🧠💪</div>', txt: 'ALGUNOS MÚSCULOS LOS MANDAMOS NOSOTROS. OTROS TRABAJAN <b>SOLOS</b>.' },
+        { vis: '<div class="md-emo">' + m[0] + '</div><p class="md-big">' + m[1] + '</p>', txt: 'MIREMOS ' + m[1] + '.' },
+        { vis: '<div class="md-emo">' + m[0] + '</div>' + card(m[3]), txt: m[3] + '.' },
+        { vis: '<div class="md-emo">' + m[0] + '</div>' + card(MVC9[m[2]]), txt: m[2] ? 'POR ESO <b>TRABAJA SOLO</b>: NO HACE FALTA PENSARLO.' : 'POR ESO <b>LO MANDÁS VOS</b>: VOS DECIDÍS CUÁNDO.' },
+        { vis: fila(MVC9.map(function (t, i) { return ficha(t.split(' ')[0], t.slice(t.indexOf(' ') + 1), i === m[2] ? 'on' : ''); }).join('')) + card('❤️ EL CORAZÓN ES UN MÚSCULO QUE NUNCA PARA'), txt: 'EL <b>CORAZÓN</b> ES UN MÚSCULO QUE TRABAJA SOLO.' }]; });
+  } };
+  M.musculo_solo_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(MV9.filter(function (x) { return !x[2]; })).slice(0, 3).concat(mezclar(MV9.filter(function (x) { return x[2]; })).slice(0, 3)); return { tit: '¿LOS MANDÁS VOS O TRABAJAN SOLOS?', cajas: MVC9, items: mezclar(it).map(function (x, i) { return { v: 'm' + i, t: x[0] + ' ' + x[1], c: x[2] }; }) }; }); otro(el);
+  } };
+  var PO9 = [['🪑', 'SENTADO EN LA SILLA', '🙇 ENCORVADO, CON LA ESPALDA DOBLADA', '🧍 ESPALDA DERECHA Y PIES EN EL PISO'], ['🎒', 'LA MOCHILA', '🎒 COLGADA DE UN SOLO HOMBRO', '🎒 CON LAS DOS TIRAS PUESTAS'], ['📦', 'LEVANTAR UNA CAJA', '🙇 DOBLANDO LA ESPALDA', '🏋️ DOBLANDO LAS RODILLAS'], ['📱', 'MIRAR LA TABLET', '🙇 CON LA CABEZA MUY AGACHADA', '🧍 CON LA PANTALLA A LA ALTURA DE LOS OJOS']];
+  M.postura_buena = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('s', 'Situación', PO9.map(function (x, i) { return [i, x[0] + ' ' + x[1]]; }), 0), function (o) { var s = PO9[+(o.s || 0)] || PO9[0];
+      return [{ vis: '<div class="md-emo">🧍</div>', txt: 'LA <b>POSTURA</b> ES LA FORMA EN QUE PONEMOS EL CUERPO.' },
+        { vis: '<div class="md-emo">' + s[0] + '</div><p class="md-big">' + s[1] + '</p>', txt: 'PENSEMOS EN ' + s[1] + '.' },
+        { vis: card('❌ ' + s[2]), txt: '❌ ASÍ NO: ' + s[2].slice(s[2].indexOf(' ') + 1) + '. LE HACE MAL A LA <b>ESPALDA</b>.' },
+        { vis: card('✅ ' + s[3]), txt: '✅ ASÍ SÍ: <b>' + s[3].slice(s[3].indexOf(' ') + 1) + '</b>.' },
+        { vis: card('❌ ' + s[2]) + card('✅ ' + s[3], 'on'), txt: 'UNA BUENA POSTURA CUIDA LOS <b>HUESOS</b> Y LOS MÚSCULOS.' }]; });
+  } };
+  M.postura_buena_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var s = PO9[N.rot(PO9.length, u)]; return { cons: s[1] + ': ¿CUÁL ES LA <b>BUENA POSTURA</b>?', html: '<div class="md-emo">' + s[0] + '</div>', ops: mezclar([s[2], s[3]]), ok: s[3], ayuda: 'LA BUENA POSTURA CUIDA LA ESPALDA.', bien: '¡SÍ! ASÍ SE CUIDA LA ESPALDA.' }; });
+  } };
+  var CH9 = [['🥛', 'TOMAR LECHE Y COMER QUESO', 0], ['⚽', 'JUGAR Y MOVERSE', 0], ['😴', 'DORMIR BIEN', 0], ['🪖', 'USAR CASCO EN LA BICI', 0], ['🛋️', 'ESTAR TODO EL DÍA QUIETO', 1], ['🎒', 'LLEVAR UNA MOCHILA MUY PESADA', 1], ['🙇', 'SENTARSE ENCORVADO', 1], ['🥤', 'TOMAR GASEOSA EN VEZ DE LECHE', 1]];
+  var CHC9 = ['💚 LOS CUIDA', '⚠️ LOS DAÑA'];
+  M.cuidar_huesos = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var B = CH9.filter(function (x) { return !x[2]; });
+      var P = [{ vis: '<div class="md-emo">🦴💪</div>', txt: 'LOS HUESOS Y LOS MÚSCULOS NOS ACOMPAÑAN TODA LA VIDA. HAY QUE <b>CUIDARLOS</b>.' }];
+      B.forEach(function (x, k) { P.push({ vis: fila(B.slice(0, k + 1).map(function (y, j) { return ficha(y[0], y[1], j === k ? 'on' : ''); }).join('')), txt: (k + 1) + '. <b>' + x[1] + '</b>.' }); });
+      P.push({ vis: fila(B.map(function (y) { return ficha(y[0], '✅'); }).join('')) + card('💪 MOVERSE, COMER BIEN Y DESCANSAR'), txt: 'MOVERSE, COMER BIEN Y <b>DESCANSAR</b>.' }); return P; });
+  } };
+  M.cuidar_huesos_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(CH9.filter(function (x) { return !x[2]; })).slice(0, 3).concat(mezclar(CH9.filter(function (x) { return x[2]; })).slice(0, 3)); return { tit: '¿CUIDA O DAÑA LOS HUESOS Y MÚSCULOS?', cajas: CHC9, items: mezclar(it).map(function (x, i) { return { v: 'h' + i, t: x[0] + ' ' + x[1], c: x[2] }; }) }; }); otro(el);
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);

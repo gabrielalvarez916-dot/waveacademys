@@ -1,0 +1,1676 @@
+{
+ "subject_id": "6d524570-8953-4105-9fc4-f937d67f13b3",
+ "tema": 9,
+ "estilo": "primeros",
+ "practica": "Práctica general: huesos y músculos",
+ "examen_titulo": "Nivel jefe: huesos y músculos",
+ "niveles": {
+  "1": {
+   "estilo": "primeros",
+   "objetivo": "Vas a conocer los huesos de tu cuerpo.",
+   "vas_a_ver": [
+    "El esqueleto",
+    "Algunos huesos",
+    "Para qué sirve"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "El esqueleto",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Esqueleto",
+       "texto": "Todos los huesos del cuerpo juntos."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Los huesos son <b>duros</b> y fuertes."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "El <b>cráneo</b> está en la cabeza."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Las <b>costillas</b> están en el pecho."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Algunos huesos",
+       "texto": "Cada uno en su lugar.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Para qué sirve",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "El esqueleto nos <b>sostiene</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "<b>Protege</b> el cerebro y el corazón."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Nos ayuda a <b>movernos</b>."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Tres trabajos",
+       "texto": "Del esqueleto.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Para practicar",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Mirá las tarjetas. Las vas a usar en la carpeta."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "¿Qué hueso es?",
+       "texto": "Pensá en cada una.",
+       "png_base64": "iVBORw0KGgoAAAANSUhEUgAAAa4AAAFSCAMAAACde8vKAAAAYFBMVEX////+/v7//fL59ezl59/r2c/D1c3fxr6zurSnsKqavLr/mIb/kYH/kH6TnZphop5LnZw3kpD/jnv/hnR/jIpvhIIfhYMSfn0OfHv/e2f/emZldXRPYWI4TU8qQUQkOz8WIv3WAAAObUlEQVR42u2d62KrqhaFE0EKyTqkbaDdPYp5/7c8XAUv6Y72NDarY/xZBidK5ueEKZCu3Q6CIAiCIAiCIAiCIAiCIAiCIAiCIAiCIAiCIOhv154dnl/e3qFv19vLy+lAvwSLnd7+ge6plwNZC4ue4L776+2wXxdaMbLeX56fT9B3y445EdjzfjWtlxMjFXQf0cPpfSUv8uYDEz68MzE/AJ0W43LVXij8d3cdHK+lGSJzsQVaW/F6XhFc6Ak3EXlZHl62yhtyjO3C67DslcuNd3DcRunG4mTjgL5wQ7mubb906EKisZVOSwcvVwFu23LwYktwPdtwhNseBpftPV/gtq3ElqaGwAVcEHABF3ABFwRcwAVcwAUBF3ABF3BBwAVcwAVcEHABF3ABFwRcwAVcwAUBF3ABF3BBwAVcwAVcEHABF3ABFwRcwAVcwAUBF3ABF3BBwAVcwAVcEHABF3ABFwRcwAVcwAUBF3ABF3BBwAVcwAVcWZQLIdiVewsvzuOfYubxc/lf4RAutVaClhWSSKoRPqSLKlch3JLm82UbhtWIu+d84/21OJmv49ta96aDO6WvxuJXm9j3l5ec/BRcpDEXJzl/Wl+SWu/MNn3sdPpb2tLEIl8iLwORyuQPoQbvr2EcAZbPN8WNTXmNijrrmebVTWqOHNahoU68T/hyIp/W9qMafbWJvS3S45LNccUG/SuuS8dKXPZLkoA7lxh6Ay5VnFVfxMW73JpPcMVvdxXXpaPVjH1VFxdsyA/B1Wr9Oa5WqaaL/nK4GqU9Nd57X3Muu0CQN1butHEHTcDV+uOmjz6jOBfK9LiCbSNHuEJpcxUXc/fs3LV0l3DlW3n3K6W9EYm44p1EbHkjhO8cVDVjT4wPW86b9Gj9gLHLNox/jkukGGABl8VE2ljFf0fhH8UuX4XFxz35PQ9KtCueVMZHtiNc+b8umMfVxoj2Y8z0Vq5prmEpsMUwgFVsbyqe2Lsnq/MDmbwMWrNxZngDLu8K3uPy31XELxKdXRxex+WMzKBfWY8rPUKDOlNc/aVuxNXbm+yW9rqHfiQu0g1xtdEzxfeg+REc45J9OtZOuhXfGYacjI5cn6vN4pJj0NM6l7Ku49LmOzlcmnERH8SJffF9prf6wbgkIbSJbffuFqJJD2r6rk5d/3CPceVMItkT7kUGqQafTTX0NVx6jH54q9BPC9mmDqJINdgg1ehENWPvGtYVHjIPgqv0W07kFRkiKvui67iSPesTuPW4mhtwhayRV5/iumgyY8+Ke7LHw+UThHb0bnJbdLV94pfsh7hivsZmM0O5KLraQZ3yvarMDFNn2EipzBQvqx44ujpjTKt5P+Zqofss8Laxiw2SORk6wzbjWpdqzI5do1Qj9G0hv7uSapBYbWz/qGOXGOXOPNTo0iO6MjNsvorrxsywH2ev4PIGfMb+ATJDGt8h/wVXn+HV/XsXNTe/d/mh4uu4fCNaGif8ruKiqZP+LLr4jL3sX+vEz3nvsmmtDu/3IuZp+gZcLIWXDrMazE8OpDeqMa4mj03+jbOVjHEzGbv0/KxG7Ki6PMlRzmoYyRnPsxrDOpeq6AGKsUulscvOiLTlpFVp7zkaaa/+g2Y1hhNtt+Lqw4sUs4iGVdUnmWG4UJlrjjLDbr5ZfDifVzzl4uqcYREtfbgUmWE7mrzU1Yx9xcx4hvRhcfXhRVTyWUOrG3BVwuTsknwNV8XaKzPyJa4QR5/gClnuxN4NDf3lyQ9Z7xosTvk1ITZa76pHy1C0P6rjepmyHZmsy1WivDxVLEKlhSUmte2PputdYr5ZNK9FlatmsYHhWnR6K9JfkYZqxZ14sTLHWbHeVdr7mVB/eU6xmozVZOACLgi4gAu4gAsCLuACLuCCgAu4gAu4IOACLuACLgi4gAu4gAsCLuACLuCCgAu4gAu4IOACLuACLgi4gAu4gAsCLuACLuCCgAu4gAu4IOACLuACLuhn4HqD27bExZbgegauDXVYiutkKxD47ZFwUfhtI3nvL8HlBzv4bSO92aFovwQXsbie4bdtRK3zT7vdwlzjHYPXgwxdu52rcoLnNgmuNxcqy3DRd4cYvtso0VjYF4bwegevu4s4Wm9kKa69ndiwlJHN33lCw7v9sFss6iv+83JgFDnHXeKKHk5v3ueH/W41L6f3N+i79d57exUt2x8e3v6B7q1nulsrcnh+hwPvqJcT2+++oj07nE7P0LfrdDoc6NdYQRAEQRAEQRAEQRAEQRAEQRAEQRAEQRAEQffUnjwdj3/O0Lfr9Xg81tWXYNXH83+hO+rj+LSaGDnCf/fXuV63e42kyDq//jlC363/nD+iv4/71bTOxxo/aLiX6qfjx0pelaP18QQf3vlnKH4AelqMy1U7I7DurycXJkt/jkc+XCU4bwO5QDkuxOUYoyfcpj90w9DC8PqD4Nq0O6yX9YUuIOG4jcJrcW9Yoy/cUK82y9svzQvRF26ZbJCluOC2hxm8LK4z3LbZ7MZSXDYxfIXbgAsCLuACLuCCgAu4gAu4IOACLuACLgi4gAu4gAsCLuACLuCCgAu4gAu4IOACLuACLgi4gAu4gAsCLuACLuCCgAu4gAu4IOACLuACLgi4gAu4gAsCLuACLuC6VZQr3baNpPNnpRXzh+6oL21cFdabMVvQaCXqcW1npwRLfx+JCm0NFZu1ELKUqEi8IylKZ5tEylp/Ny5+iepmvylzp1p/aA+MPyA61WkiY5UKLqysLLtUHK5NVCpoo53oLazb20uptqLxjjQXmtkmjQz+Zlwif1V+DVc4k5xBC7caH07yMouL52KPizS5oOP56mtwDZr0m3B1mhHCjYuVq7gMKXA5p3eSMWHSGeMLaiaarsTlDJUr1kb0MagY445LR4cWFpdUVu5c6w7EEJfykrNNcgZdNvibcTHaR4K5istHR/lweyq0C2ect3QwJ+UIaFKfFYqTuf3Yxhoji8Q0+nyA67Mm0W8Lq5+aGdaf4DLhWY4WOsehDIOI81Y788cWLR5T4JP5Fu7h6IjHZUYpzm24hk36fbh4jpAJLtdByd43Jo9y/jkPXr8YmyiOkPk+Lxf7ni/GUhcidGTxGa6Q+LHZJvnOMBv8/bioG37YNVzcP8vRN11OKIjzI82pRqfruaSza1iiJ3I/6ZiPLD7D1SckM00aGfz1uGjpyimuyj/LwTekzP/ccV1m7B0fpjGlF8t7tDFEhxYLcJVN+m24mLlGK/qGuUxuGl00Rpd/2+1ywtaLiMYEjHQ2ugqLC/0cV0j8+GyTiszwF3SGvBuHxRiXG3dU9E3hdRYzhvhJTd6T/VeVMSPUxdiVwjLObHT5mrelGsMm/apUw70om2tPZfSNe5ajT1Q/p+APm9GL1gz2SEDk4BMj/8rM6GZcRZN+Ey6fX+ds2k7htVNcVTOcVBB9YujwpEShHUZXwwMcHcyISeHlEhvPREcLtSK6iib9Ilw+OWsbLxJc3s3gonmKx88YNkLoNHdnuzajpRDtoG90A5TN7oVo0sjk57taKfzMoQk365yFvmHsaoPoXJNGBr9kztB77AquAMmMp/68d8hlPjMzuViPZoJj79uOLf4tM7zQuSaNDIArTiHFHkdGEJ2KvV0C0w3yaNkXR7uKpxJNhxaXZLEEF+1+Hy7KspzL3L+j0yGFY8UZwux0rOS542NiVJDW0nxx4UImhgUTC3dDmu4S7kiGTZw2aWSA1eQKq8nABVwQcAEXcAEXBFwQcAHXN0tprdXgjdaVRLmX13CkpIgGLJ9Os/Rcta1p/aJVJW15eOsW/ZFd/dLWoNii6naNGrdtlALXIuUJwJZPpgTpYCJIk9HslsqLoJc0L5wXW3Q/HS/Gs1bDKsC1Bldy/1Vc4by4/tnM4yp2l4ZlNFI8I8C1GJeScY1fFiVOJC7Ac55XUYRfLcn7l/x8rKC0Fu08Lr981jBaq3QLEQqo3W8KXMtx1WkXjt+Cawbz3x5XuX9DDLfCtWm5xYGZxdX2a9MyIlf5DgS4VuEKPZS8istvvSETXHS8j2OCq7AgceeN+ratTb8HV9q760u0CtvZMy6WBhqRNrsrRae7MzyuRqVd8WK47TvuwvEr3XahmhHgWo2LF9t5c17gcWntxrawv1QMMhE5/slEM/i5iYh4q7x/pIl76T0yhc5wLS4W42iKa/Cjr6W4Sot0THurlgDX16MrZIZ8gCv+rq/IDGnuQQe4tD/bTqNL9eMeS/tNJXCtw5V+gjKTarBia+gw1eCjXVLTVKPcY9qUfAhrt37xemBc/T7D+cxQlalGxuV/cyI/w+UtQgnthmkkBa6VuMIG6fSbyRlcvddH710q/+ChVrPvXSrtTyUpmmScS+RXftoJXJ/iMiaMIyH1CyVerHjvSqOUw9WF001i4AYzm7jPz2r4vb2dlsqkDlX6NF7qDmPXF+YM23pcwgtcKbzEZTjhV/wC/cqcYZ7QjelKMYlokBmuwmXSzvdruFJ4jXHZv34Ra7ifjc/OyNP0hxzipnvWdKO/CAFct7bY7bmsKRmV9HsxSb9Zk4SSYr8pLXaPSsH67Z9kvBHU1hVSDLaRcveisC0srCZXWE2GgAsCLuCCgAsCLuCCgAsCLuCCgAsCLuCCgAsCLuCCgAsCLuCCgAsCLuCCgAv6v+I6w20Pg+sIXA+G679w21Z6WoOLwG8byXt/CS4Xjk/w20Y626FovwQXsbiO8Ns28s7f7Ramhh/oDR9k6NrtnhBemwXXeenQZXvDDxteNXy3UaKxsC8M4XUGr21ofZCluKpXV+2I8evOb8g2abBJ+W6xfBdqgT2B2L0GrfroYsR2hfvdCl6hrmN2foW+W+eP5O5VtGx/+NRfAbqbXuvdWpGnP/DfPXU+1vvdV2Q71OPxD/Ttsm5++iIrCIIgCIIgCIIgCIIgCIIgCIIgCIIgCIIgCIKgR9D/AIkSqqorJQO2AAAAAElFTkSuQmCC"
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "Las costillas",
+    "planteo": "¿Qué hacen?",
+    "pasos": [
+     "Están en el pecho.",
+     "Rodean el corazón.",
+     "Lo protegen."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "Todos los huesos juntos forman el…",
+    "pasos": [
+     "…___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "Tu dibujo",
+    "planteo": "Dibujá tres huesos y escribí dónde están."
+   },
+   "tip": {
+    "titulo": "Tocá tus huesos",
+    "texto": "Tocá tu cabeza y tu pecho: ahí hay huesos."
+   },
+   "ojo": [
+    "Los huesos están adentro del cuerpo.",
+    "El cráneo cuida el cerebro."
+   ],
+   "resumen": [
+    {
+     "titulo": "Esqueleto",
+     "texto": "Todos los huesos."
+    },
+    {
+     "titulo": "Proteger",
+     "texto": "Cerebro y corazón."
+    },
+    {
+     "titulo": "Sostener",
+     "texto": "Estar parados."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Cráneo",
+     "significado": "Hueso de la cabeza."
+    },
+    {
+     "palabra": "Columna",
+     "significado": "Huesos de la espalda."
+    }
+   ],
+   "carpeta": [
+    "TARJETA 1: ¿QUÉ HUESO PROTEGE EL CEREBRO?",
+    "TARJETA 2: ¿QUÉ HUESO NOS SOSTIENE DERECHOS?",
+    "ESCRIBÍ LOS TRES TRABAJOS DEL ESQUELETO.",
+    "LEO DICE QUE LOS HUESOS SOLO SIRVEN PARA MOVERNOS. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "CRÁNEO",
+     "cráneo",
+     "Cráneo",
+     "CRANEO",
+     "craneo",
+     "Craneo",
+     "EL CRÁNEO",
+     "el cráneo",
+     "El cráneo",
+     "EL CRANEO",
+     "el craneo",
+     "El craneo"
+    ],
+    [
+     "COLUMNA",
+     "columna",
+     "Columna",
+     "LA COLUMNA",
+     "la columna",
+     "La columna"
+    ],
+    [
+     "MI RESPUESTA"
+    ],
+    [
+     "NO",
+     "no",
+     "No"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "ESQUELETO.",
+    "solo": "Tu dibujo.",
+    "carpeta": [
+     "EL CRÁNEO.",
+     "LA COLUMNA.",
+     "SOSTENER, PROTEGER Y MOVERNOS.",
+     "NO: TAMBIÉN SOSTIENEN Y PROTEGEN."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "MIS HUESOS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "ADENTRO DEL CUERPO HAY HUESOS DUROS. CADA UNO ESTÁ EN SU LUGAR Y TIENE SU TRABAJO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL CRÁNEO, EN LA CABEZA.",
+         "LAS COSTILLAS, EN EL PECHO.",
+         "EL FÉMUR, EN EL MUSLO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "esqueleto_partes",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "esqueleto_partes_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "TRES TRABAJOS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "SIN ESQUELETO SERÍAMOS BLANDITOS COMO UN MUÑECO DE TRAPO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "NOS MANTIENE PARADOS.",
+         "CUIDA LO QUE ESTÁ ADENTRO.",
+         "NOS AYUDA A MOVERNOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "esqueleto_funcion",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "esqueleto_funcion_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "ESQUELETO",
+      "definicion": "ES EL CONJUNTO DE TODOS LOS HUESOS DEL CUERPO.",
+      "ejemplo": "TENEMOS MÁS DE 200 HUESOS 🦴."
+     },
+     {
+      "concepto": "PROTEGER",
+      "definicion": "ALGUNOS HUESOS CUIDAN LAS PARTES DE ADENTRO.",
+      "ejemplo": "EL CRÁNEO CUIDA EL CEREBRO 💀."
+     },
+     {
+      "concepto": "SOSTENER",
+      "definicion": "LOS HUESOS NOS MANTIENEN DE PIE.",
+      "ejemplo": "LA COLUMNA EN LA ESPALDA 🧍."
+     }
+    ]
+   }
+  },
+  "2": {
+   "estilo": "primeros",
+   "objetivo": "Vas a descubrir dónde se doblan los huesos.",
+   "vas_a_ver": [
+    "Articulaciones",
+    "Dónde están",
+    "Cómo se mueven"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Articulaciones",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Articulación",
+       "texto": "Lugar donde se unen dos huesos."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Gracias a ellas podemos <b>doblarnos</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "El codo, la rodilla y el hombro son articulaciones."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Algunas articulaciones",
+       "texto": "En brazos y piernas.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Cómo se mueven",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "El <b>hombro</b> gira para todos lados."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "El <b>codo</b> se dobla como una puerta."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Los huesos del <b>cráneo</b> no se mueven."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Tres formas",
+       "texto": "De moverse.",
+       "png_base64": "iVBORw0KGgoAAAANSUhEUgAAAa4AAAHvCAMAAAA7L8thAAAAYFBMVEX////+/v7//fL9+vDs8u7i1tC3zc//pJSzurSIq8hsrqpfqKdqo97/mor/hnOTnZpmoNyCjoxbmts8lJhLkNlKkNkzkI0liIf/fGj/emZgcHA4TU8lPEAkOz8Tf34OfHvkXlQQAAAR5ElEQVR42u2da0OjuhZA25Kkqa8M6hmdQMf//y8veRIordK5FrVrfTi2FELYi51s0uO4WgEAAAAAAAAAAAAAAAAAAAAAwLms1wI+m/X/w5RQN79f/r7B5/P35Wkn/0XaWj1h6rK83IhzbcknwrdAku3OyzAVM+vl6fb2Bj6b26eUHU/ibFvdcFpt4DJ0hcLLmb6Es/WiiOGFjd04X7ezdd12R/0WxO/iKOdLzR0KXW5hawl2bjicWW64nGQkXITqdxf7ebPXujvkhRpjueFwN6/QcPMdgVuo3JhdbOwYCxekG9r+rudOXRQaS3Ezd/JyZTxT15K14axSvlsPeSFsS9Yac3X9JmzoAnShC13oAnShC13oAnShC13oAnShC13oAnShC13oAnShC13oAnShC13oAnShC13oAnShC13oAnShC13oAnShC13oAnShC13oAnShC13oAnShC13oAnShC13oAnShC13oguvSJU1tra219O+0MUbGn4642SP8lmPtpCO7i+1epX+lWxnfuChbEP0Bfj81PpdJG0TZTdeQkdetS9p2H7Hun2q23QsVf8bNOULGvz8WMHdEcFnnVzI10xj/70AL/yZ+1qbXdT5Xo90nVX7f1tVm2FBbiyvWpZp9j5jUtW+qQkgK9od06bZvxd8Momiw3h/q2rdqoGu/r4OtopuNuFpdPgxtNxAqXTcHuqwx3pCOO8dwfViXb73RUtdJTNDlG6yagS6rlHZbbNJlTO075zolfENGqrqNu1ynLheoJo5ulR4PhnogIUQ1fuwuqa5reVJXnXPBxMA7XW0IuPav8n512NTrcnu3cew1uZv61HD803X5eOiDHCl19fOQS4dG5vHJx1Cf0lX1rftU0kGXbXzAm+D+lC63j3fT9PeM7TtwdbpcfNrqpC6b72btA9XE8Wlal/UFXdSgitbrYMLrMq4d5YbJcjDU2jRpnCyyy81zOctiL5or1mVzTW3U9Nxlex2ykDSlq8cMI2sKXV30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"
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Para practicar",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Mirá las tarjetas. Las vas a usar en la carpeta."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "¿Qué articulación?",
+       "texto": "Pensá en cada una.",
+       "png_base64": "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"
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "La rodilla",
+    "planteo": "¿Qué hace?",
+    "pasos": [
+     "Une dos huesos de la pierna.",
+     "Se dobla como una puerta.",
+     "Nos deja patear."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "Donde se unen dos huesos hay una…",
+    "pasos": [
+     "…___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "Probalo",
+    "planteo": "Doblá tu brazo y escribí qué articulación usaste."
+   },
+   "tip": {
+    "titulo": "Probá moverte",
+    "texto": "Donde algo se dobla, hay una articulación."
+   },
+   "ojo": [
+    "No todas se mueven igual.",
+    "Las del cráneo no se mueven."
+   ],
+   "resumen": [
+    {
+     "titulo": "Articulación",
+     "texto": "Unión de dos huesos."
+    },
+    {
+     "titulo": "Moverse",
+     "texto": "Giran o se doblan."
+    },
+    {
+     "titulo": "Cráneo",
+     "texto": "No se mueve."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Doblar",
+     "significado": "Hacer que algo se curve."
+    },
+    {
+     "palabra": "Girar",
+     "significado": "Dar vueltas."
+    }
+   ],
+   "carpeta": [
+    "TARJETA 1: PARA PATEAR UNA PELOTA, ¿QUÉ ARTICULACIÓN USÁS?",
+    "TARJETA 2: PARA DOBLAR EL BRAZO, ¿QUÉ ARTICULACIÓN USÁS?",
+    "MOVÉ TU HOMBRO Y TU CODO. ¿EN QUÉ SE DIFERENCIAN?",
+    "LEO DICE QUE TODAS LAS ARTICULACIONES SE MUEVEN IGUAL. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "RODILLA",
+     "rodilla",
+     "Rodilla",
+     "LA RODILLA",
+     "la rodilla",
+     "La rodilla"
+    ],
+    [
+     "CODO",
+     "codo",
+     "Codo",
+     "EL CODO",
+     "el codo",
+     "El codo"
+    ],
+    [
+     "MI RESPUESTA"
+    ],
+    [
+     "NO",
+     "no",
+     "No"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "ARTICULACIÓN.",
+    "solo": "Tu respuesta.",
+    "carpeta": [
+     "LA RODILLA.",
+     "EL CODO.",
+     "EL HOMBRO GIRA; EL CODO SE DOBLA.",
+     "NO: UNAS GIRAN Y OTRAS SE DOBLAN."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "DONDE SE UNEN",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LOS HUESOS NO SE DOBLAN. NOS DOBLAMOS EN LOS LUGARES DONDE UN HUESO SE JUNTA CON OTRO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL CODO.",
+         "LA RODILLA.",
+         "EL HOMBRO Y LA MUÑECA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "articulacion_donde",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "articulacion_donde_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "¿GIRA O SE DOBLA?",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CADA ARTICULACIÓN TIENE SU FORMA DE MOVERSE. ALGUNAS, NI SIQUIERA SE MUEVEN."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL HOMBRO DA VUELTAS.",
+         "LA RODILLA VA Y VIENE.",
+         "EL CRÁNEO QUEDA QUIETO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "articulacion_tipo",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "articulacion_tipo_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "ARTICULACIÓN",
+      "definicion": "ES EL LUGAR DONDE SE JUNTAN DOS HUESOS.",
+      "ejemplo": "EL CODO 💪."
+     },
+     {
+      "concepto": "GIRAR",
+      "definicion": "ALGUNAS ARTICULACIONES SE MUEVEN PARA TODOS LADOS.",
+      "ejemplo": "EL HOMBRO 🔄."
+     },
+     {
+      "concepto": "DOBLAR",
+      "definicion": "OTRAS SE MUEVEN COMO UNA PUERTA, PARA UN SOLO LADO.",
+      "ejemplo": "LA RODILLA 🚪."
+     }
+    ]
+   }
+  },
+  "3": {
+   "estilo": "primeros",
+   "objetivo": "Vas a descubrir cómo se mueve el cuerpo.",
+   "vas_a_ver": [
+    "Los músculos",
+    "Tiran de los huesos",
+    "Músculos que trabajan solos"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Los músculos",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Músculos",
+       "texto": "Partes blandas que mueven el cuerpo."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Están pegados a los <b>huesos</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Se acortan y <b>tiran</b> del hueso."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Así doblamos el brazo."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Brazo que se dobla",
+       "texto": "El músculo tira.",
+       "png_base64": "iVBORw0KGgoAAAANSUhEUgAAAa4AAAHvCAMAAAA7L8thAAAAYFBMVEX////+/v7//fL++/Hx9vTs6uHN3Nrg0tHOwrmmvL13rqr/o5P/nI2bpKB5p9Nqo99fqKdmoNxbmtr/j37/g3D/fGh4iIpKkNkykI4OfHv/e2f/emZldXRRY2MySEskOz+DKM4VAAATD0lEQVR42u2dAXebLBRAkyJBmtJ1Tcu6Tc3//5cfIAiatJ3pGuu3e8/ZEo0ivivwJEmz2QAAAAAAAAAAAAAAAAAAAAAAwKVsK/h0tn/DVLW7fXn5Cdfg5UHvPiJtqzF1dWXyUls7ZC3BbXWZrWz84RY+mYeHh9Q6XqqLbb3onbiB61Dp25cLfcmw344YXtnYrY/7w2xdD96WJH5XR3tfu0u6Qmwt5etlZkLv26QmdEsg/Pg1L53f+l3IMZZrXnp2ovFA4JZBzk42NH3hgviubTs3LyTRWIrbubnhA0PXwoPXbF2EbTW6XO/5QtiWYjc3NUQXugBd6EIXugBd6EIXumBRXVLt7zzMU61B1/53BF3ogr+u67Dfo2stuqTTpNC1pswQXegCdKELXegCdKELXegCdKELXSucMzwcDk9el3s88Nns1czIe9CFLnT9zRn5fQHjF5/VQBe60AXoQhe60AXoAnShC9AF6EIXoAvQhS5AF6ALXYAuQBe6Pou66wyS1qJLdkdsrUeXbfmj2oxd6HoF0wwo31rcozy7TezzlH9u3RPhn4TPlWr3pG9jyrZd1zZWpyKkafwaW4uy7DoWp3KxAaFtv/W0An25rdXqTJULfE0afVqgFkV12sbI4lzc2diwom5GyHSk+ivpao8Dvl7+8USXPebVTXjunlT+MYTBuCc2PemxfbRMV67wCyG+2j1pisd0psPW7bgKeii3yVUYqjw9mU7kNGgosK/OsJ8J29S5ICuK2qfTFd2w7/p0hXYgj6/rKs++2G+I8zu6it2PXdls1PEPdanxyiL+3aQ6fUHlEc0ZXfF19cV0WROQb+sKV619Q5cPo5FCKtPmxtbWsnIr3tclu35rqcMTMT68VZUrtxl0FVWe1jNeK728TrsK6aZL1XHlKJsuvjocsQ59QHujQol+n/CkGq4L88V0Fdfoq7rcKblBoere0NXGq9i/mOLfj243Qr2rKwRKDnEuRqAmHagvNyyfy0d939X5SlTDmaVeVcWeLbd6f/HVsaurj0PNVX4aepK2K3vX9eiy4cxcTJvuDV1lUXqIf+RtXW2+ju14TJvqeU2Xj3poHnrotuvxq/HUwoVUZ13yvC5flLGnI+TSulrrMW/q8sO28lvXr+oKnUxnjRLngv6OLlmMErqIWerFuiaVG3T1Vbajavr1SqYyJ4WEUtpiS5N1mXEP2hWhkSq/9rVSjfZtXe6cbO17hld1qZSIdSHxaqbd/pu6VHFkdczdX2oMudwi1ehGEyz9ObSxHDNJ6sqrx/Y1Dp1g04x6zXFDa0KtY++6Kl0hGl7Aq7pudm2ZeF2gS5zVdaOGclvxui7THy8+hMdm2qOf6orZibw50RULsq90vUtnhvptXbGvk2/ouhG1abuUTDfTbuT9zlDmYaYbp+im6cvVo8xQT89EDY3spHWV+pqprq4+0RV6EdmvaVeXatQ3u5gkR11i2NSOmpEIg5s5jVfWlfyWukSXK2LORUjUbXHDcHq9hybpZyF8QbtRanEyILbF2KVCYp9u9LKu2FM2zdmQfH1d6fKNunL0U68niuvYxvjVk0Ppsl8aZYbNsCDacbsURW7XvKqrvAn2e4tu3BkXmWJd3Aa3o0MXukblmRXq0nlyYoiviBmG99ZYdVO2tmboZUSdMke/Q8qjx7rqFBZhJ5WwsVzzVusSXRlef6tk8myTSpbDjYVs43GTLpWz0kFXNSqv/Uq6uh4TdcXFeqpLSCkLXSG+rW26dDqtXzS2TSffZ4p+VReio4odwq2nzkdrYwbhEvR2ejlb3ytZ26Tm0YyrnG27GQpP1Fm16fBtMBCuki7UJnZ+SVfRvAZd4VLqy2vn3Hpdb84w6TqZjxvfKiZdRXfR9/ztdM4wz9n2wTCTwvVoUq9qRjOuZ7u5ZpwZFlaLATQ1WtmOU8g84xsb/aArN69BV9GEzZxbr6+ra5hwj+9j6Ji9pfsjFzAb17T97jotqptTXbm8yVue9VCurW5e0VV1uQMdng8FxlYo7ThvH3Tl5pV0yWJqXx5nTER9si6pBuR4UYy2GS2lgUUobUydh5mwrOvi1CZb9BukxWp8bB+t8uVJKaauzlY5blEs+A2qokBVpJfa1a8qji/Hz1I51bQ8wbvJvJuMLnQButCFLnQButCFLnQButCFLnQButCFLnQButCFLnQButCFLnQButCFLnQButCFLnQButCFLnQButCFLnQButCFLnQButCFrhWg5+p6cDsQtiV17ebqEsRtLbpu/Q7EbSF8Y5FzdPnB7pa4LYNwwX/ZztFV/STXWDQxvN1sZqaGPyWRW4TbuUPXZuNHuwcitwTShf5nNU+X7w1/8rNaC1A9zO8L++aFr4VszW1cm83Wj14/H3bcfV1Vlg5h15vZVGHHny+3eicrAZ9NJXc6tKyLbA2+4NpcZMv1hxph1+dBbi6l0g8YuyYvt7vt5iNsd/r29gE+ndtbrasNAAAAAAAAAAAAAAAAAAAAAKyGrdzfHZ6e4dN5Ohz2SnxIltw//YZrcthfbEzsCd/1eVKXfdJQxpb1fDjc7eGzcWNOFHa3vdiW70/5Ysi1voin9s8X+hJPoWHi6spfIw8D0H62Lr/bgW8nXx/lAv9r7tcapG9b2FoC31DuLmhce0K3SH94cLGfmc67XZ4Yt5brDtW8RIPGtWCCODvZCIIJ3EL4rm07d+gi0Vgy2ZAzdf1i6Fpy8Jql6841R8K2mlzD9Z4HwoYuQBe60IUuQBe60IUuWFQXkx4r0SXkfn94/v38xOc41qCr+DzbHb7WpOv3HcH9+rpcN+g+ZBV88TbLV9el9iK3Mt5zXksiL9GFLvgkXfvwAUaiuw5d8pnGtR5dyn+I/sB91zp0qWdsrUfX/hdzGqvRFb/Wgq1V6BLcIK9pRt5/ReKZz2SvaYr3+amHNramGXmm5NGFrr87I1/AEMZHa9CFLnQBugBd6AJ0AbrQBegCdKEL0AXoQhegC9CFLkAXoAtdgC744rr0iPpG+ge3XqY15R9XUX7N5MNxMm0nJ2t0LEmFcicI/6IYalDFR5n2r8fl9PtX2jpMPRxJ1MY21qh/R1d3LGluavd/6ys5rOv0sHHbbzM+m2HD1lSTNaEkfbqPC7R/tRpqIONjCHzaoS7r5ZeHupp4qaUVjUJXJkbnZtcvyld0uR3VJ+pS0wrZvKKr/xFdtnH4SLX+iRnp6qwNL3Vp27G9QlfTtMF7J/Maj/2orq4vx8SjN7rWpulrYML1oGvTpQP/K6mGzRJGutIl3sdVuLh0Xf/yWJffUJiyGXTF6PgRXcWxXE/cifhDaH4g89vbsDg8Q1eIqxji7i7tGNSprv51/9on6erGbchv1VX5wAJd8THGLJjS096wkNP2r4U1fUan3tRlwjZvd4Z9OTKW3tkhMbW5Sflmf6zRpY3JkZDhldAjivO6YgQnOcHrujLvpRp1akNBmUoXjykyVv3P64rZXbxuTb+RnVzJhS7Tx/mTdPW5RUDnplw2a3QN2XkfE9lvYN9vXX1GV7+pq9/m+AeZYV8Fadqsl9Z10hmaEJ9+gI8rjMlD/Ftj199PNfqJjdoecytn7JqkGqJNwbZl56U/ITNsy07PvqIrVzZkhmKo87FCV+oUVbyCR7MVf/u+KzUXkUaiiS47HkPz3ZZsue8aYt700Q7rbaAbTUSdn9WIY04jYjPIkxyv6gptpNF6GMzq8Y6tO76uaxOvnz7zaNKshkJXd5ObVzGy21Ee9uacoTeizzXKM7rCIcpJwSIz7NL8cllO2T3XN+jqhrtjK4u5XTUK/Jsz8rN0iSH+RpzRZYfuuIkVMd0kef1HdNUu4YtnLN1TXTzGZ3nRj0ZuYRjZ/SvuNZ3fherX9Li4q7yUMxQRXxyXJt3bV+79K3lSju6zQv9yU7y95d4Aa/6t97sAXegibOgCdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdKELXf83XU+EbTW67tC1sC45R9fe7SCI20LsL9EliduCusQcXb457onbMognNxRt5+gSv37/viNwyyB9W9lsZuYazwxey/WFap6uPb3hkn3hLzFPl3h2+yhit4Ct/fy+sG9ez/haxtaTmKtr6yY2nGXGr+vKUiHsajMbEXb8fdhLgbNrmBJS7Z9CzPfbzcW+PM9P8Nk8p2D/usiW6w/V02+4NndycylC3T0TwCty2Kvt5iNs5X6/v4NPx4VZiY+5AgAAAAAAAAAAAAAAAAAAAIBrsq1299++PcKn8/3b/f2u+pAsef/4A67Jt8uNVfeE7/o87i779FqVWpZrp/D5DB3Z/fZiW4+uP+XrBlf6UoPU3y711dva8eWTK38vOQxAerYuv9sjf6vh+k1Me19z843K74StJXz5hnI/U5d3rIndEoRhaGbz8mMeOcYy7HzSMLsvvCdwC6Ubs3vDIJjALTR6fXdZ3nZuXkiisRT3cwcvvwO3XKsZvJyuR8K2Gl0uMfxO2NAF6EIXutAF6EIXutAF6ELX+7qE2u8P7i/wuT8PxkTVCnQVf9CNeeA16fp9oH19eV2/7vZKqX3wxR/D/vK6ZP41AX4bYDWZoaJ1rUlX+GUAco0V6JJx7OJ3N1ah6y79EW1iuyJdz/zoxip0uT9VfvjFfdeaUg1JIr+qzND/Lhg/ebieGXn/mzb8ePlX15Xm4eVvdK1A1+HJTRm6H5t6ZuxahS5m5Feq6w5bX16X6wcP/t3kuz2TGnxWA9CFLkAXoAtdgC5AF7oAXYAudAG6AF3oAnQButAF6AJ0oQvQBV9Jl6wH/LcsVXw8u41KH4LbpRXFRxhFWFM+T8S9pDbWmNO/yiJqY63R8YViv2JLNanAqMTpmZS1HO8wLXZ9uvRxwLpF6x7NSdWGTdr+VyGatNxZOS6oXxTHkuBQpn3aelx43aXtQtld3q/4SQObDzhcTGpSojpXy9GvWKhcnX9DV3yxycttulib/PIZXaqbFDEOYV7/ji6/mZhojnuqc7Uc6bLDaa5aV9cGzFu6OmNM6x9FDERrm+6YAyKjvV5XGwkNwrU42YWWoUMRoxiGoozr1dqsK+4sxoF2texyvIP/zsQS66jrpJbloUS/e1etXFczjstZXW1SInMgRJu3Nj4Q7p86uRZUCrffU9gUzEg3NFClkq7Tz4nHaol6kBM0hxKb2MaDrjO1HNdm2uL+x7rENBDF1i6OXT3paurUlESOkpwErCv603d1xSukiU7q3K7rrEt0r+jyy/X4dFepq80Z1eudoVK1TeeaAtEMMfOxanygipYTzORhpcqRL5y2oTPMGVywOSSqp1dR3Reli0ba9C+qopbtmbFLhvXN2cthjanG7g9SjdD/hHO2tbY51bBBnC0DVIWGIIZr4ib3msX1bVLBRt6MUw17Vld1DD2uKUqMF4A6V0s9PpKJ//8zutQ4M4yJfGxXqlDRjynVEKlSV1uM/zlHr/9EV9igHkmPz9W5WupxO5axjf0fMkP1ZmdorW1TwpDvu0wepewQkpzMyaLHPd+6XJhtVBS2zpmhOatL5NbVFC9GXSe11KM7hjau3f0TqcYw7vhTbkyTb6JC76i1boY1+liEpS5GGnvm1keGHUNs30k1+rFL9ldZkULYnGqMaqlHRfgq2r9z67UGXWnjGAidrmNZ3hW3Q3KRh7Gcx4nu/OCRDvxeZtj0R5DH4aah6saZYTDaTnWJ4q56dCfxP9ZlxrrSdT3kCz2qTAqLm+FquD8rfKQpvz/TJYdWmPOYdCc36DLndNWjKupVj102kGY12n5Rj8cul1qbbtLNxJ6pj13YqRcY7o6ONhKvfDeV12fZo+uh9Wm82pnUWrq8oxrravthKVqqU4lDl6zO1XI4l2ZUxeZ/kBm248m55uyc4XgQ7+2o3L/I8HR8KZvxYWKjKPK18oDdZGr4dM6wqUZ3AHla6lwthwQ2t1rR/Y1br3XomqTIffMyxejtw1+f6rqp2yGZHA0czeRm6T1d7dDodTdOT9Xrtxsux5hkkmalupTJ+KjmpdwZymFVSsxNepvJr1V+MV2uvoBampKYY9S2aRtr5ElW6Na7F+L7UMV+xZaxWnr0/pXQocRUqbO1TFXINe5PWfNuMu8mowtdgC50oQtdgC50oQtdgC50oQtdgC50oQtdgC50oQtdgC50oQtdgC5AF7oAXYAudAG6AF3oAnQButAF6AJ0oQvQBehCF3xhXY+EbTW67tG1Ml0/BHFbky5J3BbCR7+aoyv4JW7LIB7dULSdo6tyuu4J3DJIH/zNZmZq+KMicusYujYb7XbRRG4Jqse5Q1ffGzJ6LTJy3c/vC/vm9YivZWzNbVyuefkm+UMzfl153Pr2Y/7IlX39uN9J7pev066q3f33PubbzcW+fKf4+B0+myHal9nabLb6B1yd77vNpVT6G/G7Jo/3u+3mI7gO9f7+G3w+9/f6g64AAAAAAAAAAAAAAAAAAAAAAADWwH8Glg3EUY/3tAAAAABJRU5ErkJggg=="
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Músculos que trabajan solos",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "A muchos músculos los <b>mandamos</b> nosotros."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Otros trabajan <b>solos</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "El <b>corazón</b> es un músculo que nunca para."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Dos tipos",
+       "texto": "Para pensar.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Para practicar",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Mirá las tarjetas. Las vas a usar en la carpeta."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "¿Qué pasa?",
+       "texto": "Pensá en cada una.",
+       "png_base64": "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"
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "Sonreír",
+    "planteo": "¿Qué músculos trabajan?",
+    "pasos": [
+     "Los de la cara.",
+     "Tiran de la boca.",
+     "¡Sonrisa!"
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "Los músculos tiran de los…",
+    "pasos": [
+     "…___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "Tu lista",
+    "planteo": "Escribí dos movimientos y qué músculos usás."
+   },
+   "tip": {
+    "titulo": "Tocá tu brazo",
+    "texto": "Doblá el brazo: el músculo se pone duro."
+   },
+   "ojo": [
+    "Los huesos no se mueven solos.",
+    "El corazón también es un músculo."
+   ],
+   "resumen": [
+    {
+     "titulo": "Músculos",
+     "texto": "Mueven el cuerpo."
+    },
+    {
+     "titulo": "Tiran",
+     "texto": "De los huesos."
+    },
+    {
+     "titulo": "Corazón",
+     "texto": "Trabaja solo."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Acortarse",
+     "significado": "Ponerse más corto."
+    },
+    {
+     "palabra": "Latir",
+     "significado": "Moverse el corazón."
+    }
+   ],
+   "carpeta": [
+    "TARJETA 1: ¿QUIÉN MUEVE LOS HUESOS?",
+    "TARJETA 2: EL CORAZÓN, ¿LO MANDÁS VOS O TRABAJA SOLO?",
+    "DOBLÁ EL BRAZO Y TOCÁ EL MÚSCULO. ¿QUÉ LE PASA?",
+    "LEO DICE QUE LOS HUESOS SE MUEVEN SOLOS. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
+   ],
+   "carpeta_nivel": [
+    "recordar",
+    "aplicar",
+    "analizar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "MÚSCULOS",
+     "músculos",
+     "Músculos",
+     "MUSCULOS",
+     "musculos",
+     "Musculos",
+     "LOS MÚSCULOS",
+     "los músculos",
+     "Los músculos",
+     "LOS MUSCULOS",
+     "los musculos",
+     "Los musculos"
+    ],
+    [
+     "SOLO",
+     "solo",
+     "Solo",
+     "TRABAJA SOLO",
+     "trabaja solo",
+     "Trabaja solo"
+    ],
+    [
+     "MI RESPUESTA"
+    ],
+    [
+     "NO",
+     "no",
+     "No"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "HUESOS.",
+    "solo": "Tu lista.",
+    "carpeta": [
+     "LOS MÚSCULOS.",
+     "TRABAJA SOLO.",
+     "SE PONE DURO Y SE ACORTA.",
+     "NO: LOS MUEVEN LOS MÚSCULOS."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "¿QUIÉN LOS MUEVE?",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LOS HUESOS SOLOS NO PUEDEN MOVERSE. LOS MÚSCULOS, PEGADOS A ELLOS, HACEN LA FUERZA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL MÚSCULO SE ACORTA.",
+         "TIRA DEL HUESO.",
+         "LA PARTE SE MUEVE."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "musculo_mover",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "musculo_mover_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "¿LO MANDO YO?",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CUANDO DECIDIMOS CORRER, MANDAMOS A LOS MÚSCULOS. PERO ALGUNOS NO ESPERAN ÓRDENES."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "PIERNAS Y MANOS: LOS MANDO.",
+         "CORAZÓN: NUNCA PARA.",
+         "RESPIRAR: AUNQUE DUERMA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "musculo_solo",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "musculo_solo_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "MÚSCULOS",
+      "definicion": "SON PARTES BLANDAS QUE MUEVEN EL CUERPO TIRANDO DE LOS HUESOS.",
+      "ejemplo": "EL MÚSCULO DEL BRAZO 💪."
+     },
+     {
+      "concepto": "LOS MANDO YO",
+      "definicion": "SON LOS MÚSCULOS QUE MOVEMOS CUANDO QUEREMOS.",
+      "ejemplo": "LOS DE LAS PIERNAS 🏃."
+     },
+     {
+      "concepto": "TRABAJAN SOLOS",
+      "definicion": "SON LOS QUE SE MUEVEN SIN QUE LO PENSEMOS.",
+      "ejemplo": "EL CORAZÓN ❤️."
+     }
+    ]
+   }
+  },
+  "4": {
+   "estilo": "primeros",
+   "objetivo": "Vas a aprender a cuidar tus huesos y músculos.",
+   "vas_a_ver": [
+    "La postura",
+    "La mochila",
+    "Hábitos que cuidan"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "La postura",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Postura",
+       "texto": "Forma en que ponemos el cuerpo."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Sentate con la espalda <b>derecha</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Usá la mochila con las <b>dos</b> tiras."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Para levantar algo, doblá las <b>rodillas</b>."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Buena postura",
+       "texto": "Para cuidar la espalda.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Hábitos que cuidan",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Tomar <b>leche</b> fortalece los huesos."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "<b>Moverse</b> fortalece los músculos."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "<b>Dormir</b> bien ayuda a crecer."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Para cuidarlos",
+       "texto": "Todos los días.",
+       "png_base64": "iVBORw0KGgoAAAANSUhEUgAAAzsAAACUCAMAAACDU8e7AAAAYFBMVEX//////f38/f78/f39/Pz6/P35+vn59PTn7fD23NjO3/DWy8q829qtw82HrtNrqsP/nY6RnZ98lqtRna9MkdlKkNk9lpXthHRMg4QQfXwOfHv/e2f/emZcbXA1S04kOz97pMioAAALmklEQVR42u2d65aiOhCFoRUIYEDUsZfjhH7/tzyEaxISFLvnDKb2/jUjyrLK+lIXAh0EEARBEARBEARBEARBEARBEARBEARBEARBEARBEARBEARBEARBEARBEARBEARBEARBEARtQvGhKM8eqywO8bO+2KdHv5Wm+2d9EWW88Fo8i74FDuPn22/vdTtz9tgXSXq8//Fe92OaPBEXh+Lyy3tdViyrs5RTEACnx4c/WGT2FMDp8UnDBymHEwCnx+fw8VrSuf4mpOti6kk+/xDScTH1MDLkSBXxN9C5lpwfvBXn5fUxPAM6n01H4LOG5LoEz4BOU9FkHmusSsv18CRtSN2KLPR9GhJmXW16jZfRuaeJ/77o8Tnul9G5HJjvrgg+WFeblqtnBqUMp7P/HuoC4iytLV2Hj48LGX+UdNa6DhcvFzLvGBettYeVn8rkUnzeUZnERxKeW2Y/mLbBFFLxxV7Cc3esFFmLDhlfRBKeC1ufdq5xQEbx1Z14jqTQaTLP3Z14ZCyVH4TiQpZtfF3dK9POISAkLhcLuy9kKKWUfJE62YlkKGWUfHGQeXZdySZLmJiSj2K5WjBXJN1DSr5oE0/iKtkupHzBpMWrSChktxOQkux4uLNko+WLoyvT8tWr8NurXJtpnYHkr5zLxZFaybawXJTUSrYXlgvZORPz0cHV8Hy6ChiCDY9sdxgtX2SvsEPNRy527mBHYycCO4uSjXNMy0dMjkcCx5gtpOWLRO4/srwekRsVdMOCci07xNaX2MHOXo7ZAnrs2GyOJTsBPXYua9nZgR2wA3bADtgBO2AH7IAdsAN2wA7YATtgB+yAHbADdsAO2AE7YAfsgB2wA3bADtgBO2AH7IAdsAN2wA7YATtgB+yAHbADdsAO2AE7YAfsgB2wA3bADtgBO2AH7IAdsAN2wA7YATtgB+z8v+zwqpX+YlYZUh+gmPBK1PVXLUTVP98q7t7E9HN2n2FLp9oYO/13TWZGzE1U/FCLU5XZ/ZfPHd0fSDbGTq78QDmzPGNnn0trG2OF9ldfc80q9cjwInO95IwSzt6EnepLShhAfRkSSnzV6uttdCTdf3LbOTP3qbbHTvcNu59OtP8eFhXTRMMPX3Wl0nCy2FoZbsg3xY7+7Wph/GHXPdd+9ewJq0T/0rQs58O7cuUNJ/1Qfxq+95CdvLYcIMgOr027FBbi4WCdONlRg2pz7MivrtYHTBhHuduq0GBn8oF4mp0mShLv2KmsB+ixM/ODxg6fx5jtI3zL7Khss9p5sHIeEeYL7GsFO6vDZPPs8CmpVydRk2WnmvxwqkTrCJUdYTN2HmX1ttkZbY8Ge5oOV9Q6+BarQsMJwwvVKna+2Huzk49i2vozVLX56Wl2zFO9NTu5Ud03fXSttkLWCBidsmNDwZdtjR3R/D7NBOTLykedd0OT/n/MZVVuLiDdaaL6MTtNk5Xk4qWSdmvsOBYnESsd85PssHeYUT/LTv/rnpR+OlFmar35RgSoTuGzMm8j7PRjwt7Auv2hk1qFZYyCava5XCPOTL786yl2xhXaL3bYvAG2N9Kes9P/0MI1C+o+yYy6THVK/DMNz99iZ6zSKoWV8cuGQgFL/VxkYUeMDhXTgrLMTiA8ZIe7fnFi7FTLWSPvrRdup0Tbzjvj2i8mR9T7WUVvfi601Gx8cGLeNUxk2OGDcvWqRexipxreLubsjKfi8duzI5Y7/apfYbgSG9bqpo43y86wPsgSo9btGLNmZV8mB6v67Cv6SqX9b/4MO/2EP/dlzqZm4cDFjnWgln1zfrJBdmbBpKnviZM+BkZAFEcz8TMXeP4iO1NuSeatu+IAt1U9O33iYfNc7GAnOXk2o1ZcRp6dUAumZkTdi6m+E1PVojm62dMyjHlFvGF2srE+Z/NKXVlE51YlOjvtClJ37+OP2JFu/NInE16xU1FnR1+IT6NhmVbnaxTZroRUcbBhdiZi8nlvNmPHZlXPTk9NS1D0iJ0pdljgIzsn6uzsF9lhU9HfV2/MumOMB8F7sJM9kXdsWyUGdtoz1b3HnmTnhXVla+xMW1uf6nfGd1tmBdOpYk/6HQc7qj9PWnFnLi3RltmZsg1bw45SiA7sTBd6WEAo71ivW9QhxRk1U/jQ1hC5Cb9W2Ok/1m6h0HzbdwbVuK3ltGV2qtEVu9msYDebsylWiRk7uVKHPGBHOU0c+Hh9J6fEzslyqDJNEhM72Zdrl+jklET8zOWdv8hOPLu+I8wLWF0mmlvFTXYCxdzHc7aoem2X+XvsKxAhCXZ0x3Dl2lZu/roKO+49lcr5+l0uYrdZdk7zfQWzO3MS43M9b8NF1IkdbnK4fH1HeLEXNLAWbeqSEHFv2eHaF1cvOuxqowWY2NnVFnbqyLGfbat7cuKTOihmRhWVq8WZ26qJnQ4q/iw77KWSduvsDJXrcI9kzGvhLTtMben1VMONcdDETm6dOPLZ7hXhyOD/np2I5eMdsfo4pO/f89o1GtF37wi9yK2jZ9mZ18TbZscYLc9m1F/6m5vbdzhv+7r19+98E6P/jZ0hy9bj4HD66mLmhz6Yeia4ZXdSZbkRim/6/p0B7eHWk7o1VufKbZXCTswYS4Kn2Xkp8WyenUB8/77Rt2FnfrfkWKzGwhJqmeWpBkrW1aKsr+2+mXj+LjvTqMuSTYdN5JpVww7rncGOWfU/YGdIdMwvdnaVz+wY9SV3X5GJT1Z2+GyX6DTpts4e+HbZqZRbLMynVExcua36BjvshVHb9tlprBT642F8Yic3NorrIVNpFzO5sDwhZr7Hc3KFHmX7+gduQP977NSV/iuxk2NThG6V2sd9g51XEs8/eT6bMNTebGG+KLRHconxSURdFZt07xlvIa7GE8ndtaa2y05lpo09H6/VVebXDvnQUzcPLegcYfphMp8Njq4Mv2cbYUcJg+YBaVloeXadsD1/qvvcyTiNhONk+7ErxWg1SvqA2+te4z4+FzRiWc6SIPDruaCZNRcwlmfMsX8mln5gQUDjuaD7f/er45m6G2Yn5mMaqQI8UzfAM3XBzsoR20/czQl2wA5RdvIA7IAdsLOenR+5rwbsgB1y7NQVC8AO2AE7q07b/u2MAH9/B+yAnQB/uwrsgB2wA3bADtgBO2AH7IAdsAN2wA7YATtgB+yAHbADdsAO2AE7YAfsgB2wA3bADtgBO2AH7IAdsAN2wA7YATtgB+yAHbADdsAO2AE7YAfsgB2wA3bADtgBO2AH7IAdsAN2wA7YcbMTE/ORg52wiaM/IT12Pi2vR0TZKdeyw+ixc7UduDeBlNDyRdqYfLStI5cmkCJavsgak4s1H7g2gZQR85GLnU+wM0qyE4Odh+xwWj7ijcln24FjE0gp2GlVNoFEbE09rGWnbAKppOWjc2Ny4WLnSMsXzuWiaAKJ2JoqTT6sgk02zqQa5OjmKlNTR+Psr/Z3FzvZ2sb57RXLMnVV6x/fqDU87WphHcvH5IYF7WoR/kwk+dDuXNZXMGdCiWd3dbU79Iq2cMHgYm31/+7lSLneYLkMU5oWFNLeg3sZpjQtOC7YKztnQtOCkL9gb3hu4SGSecIWnfPSOnxPqfiiRceVZz/kOnyhAs9Hi87qPMtubThlBCJml8mC7ffNWcen9zacKNATpi0692Sp/m/CiRHwxUcmF4pfl/UXtA4tPL9vJc9YvPNUzd+T5ufe0IVBZAfPn89jmib70FPFSZoeO0Pv6XLzLCOqyBiLPjxVzFhWXDpDX0myPTxEdFuc4ffwENF9sbnLupgiohfrU3amg875weC1K2Vo6PhgIM8KOugUrw7kw8OZRO65nQ/PNAIkcs/9mD7RCBQkck9Tl36nX4oP5fV681jXa3l4cmfwPj0ej3d/9dmY9+w8JMp4UV48Vlnw7COAIAiCIAiCIAiCIAiCIAiCIAiCIAiCIAiCIAiCIAiCIAiCIAiCIAiCIAiCIAiCIAiCIAiCoLfVf650kdNREqoRAAAAAElFTkSuQmCC"
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Para practicar",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Mirá las tarjetas. Las vas a usar en la carpeta."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "¿Cómo lo hago?",
+       "texto": "Pensá en cada una.",
+       "png_base64": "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"
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "En la silla",
+    "planteo": "¿Cómo me siento?",
+    "pasos": [
+     "Espalda derecha.",
+     "Pies en el piso.",
+     "Así cuido la columna."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "La mochila se lleva con las dos…",
+    "pasos": [
+     "…___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "Tu hábito",
+    "planteo": "Escribí algo que hacés para cuidar tus huesos."
+   },
+   "tip": {
+    "titulo": "Mirate al espejo",
+    "texto": "Fijate si tu espalda está derecha."
+   },
+   "ojo": [
+    "Una mochila muy pesada daña la espalda.",
+    "Estar quieto todo el día no ayuda."
+   ],
+   "resumen": [
+    {
+     "titulo": "Postura",
+     "texto": "Espalda derecha."
+    },
+    {
+     "titulo": "Mochila",
+     "texto": "Dos tiras."
+    },
+    {
+     "titulo": "Hábitos",
+     "texto": "Moverse, comer y dormir."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Encorvado",
+     "significado": "Con la espalda doblada."
+    },
+    {
+     "palabra": "Hábito",
+     "significado": "Algo que hacemos seguido."
+    }
+   ],
+   "carpeta": [
+    "TARJETA 1: ¿CÓMO SE LLEVA LA MOCHILA?",
+    "TARJETA 2: PARA LEVANTAR UNA CAJA, ¿QUÉ DOBLAMOS?",
+    "ESCRIBÍ ALGO QUE HACÉS PARA CUIDAR TUS HUESOS Y MÚSCULOS.",
+    "LEO DICE QUE SENTARSE ENCORVADO NO HACE NADA. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "CON LAS DOS TIRAS",
+     "con las dos tiras",
+     "Con las dos tiras",
+     "DOS TIRAS",
+     "dos tiras",
+     "Dos tiras",
+     "CON DOS TIRAS",
+     "con dos tiras",
+     "Con dos tiras"
+    ],
+    [
+     "RODILLAS",
+     "rodillas",
+     "Rodillas",
+     "LAS RODILLAS",
+     "las rodillas",
+     "Las rodillas"
+    ],
+    [
+     "MI RESPUESTA"
+    ],
+    [
+     "NO",
+     "no",
+     "No"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "TIRAS.",
+    "solo": "Tu hábito.",
+    "carpeta": [
+     "CON LAS DOS TIRAS.",
+     "LAS RODILLAS.",
+     "POR EJEMPLO: JUGAR.",
+     "NO: DAÑA LA ESPALDA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "MI POSTURA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA FORMA EN QUE NOS SENTAMOS Y CARGAMOS COSAS PUEDE CUIDAR O LASTIMAR LA ESPALDA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EN LA SILLA, DERECHO.",
+         "LA MOCHILA, CON LAS DOS TIRAS.",
+         "PARA LEVANTAR, DOBLAR RODILLAS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "postura_buena",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "postura_buena_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "CUIDO MI CUERPO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "ALGUNAS COSTUMBRES DE TODOS LOS DÍAS HACEN BIEN A HUESOS Y MÚSCULOS; OTRAS, NO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "BIEN: LECHE, JUEGO Y SUEÑO.",
+         "MAL: QUEDARSE QUIETO.",
+         "MAL: MOCHILA MUY PESADA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "cuidar_huesos",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "cuidar_huesos_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "POSTURA",
+      "definicion": "ES LA FORMA EN QUE PONEMOS EL CUERPO.",
+      "ejemplo": "ESPALDA DERECHA EN LA SILLA 🪑."
+     },
+     {
+      "concepto": "MOCHILA",
+      "definicion": "SE LLEVA CON LAS DOS TIRAS PARA REPARTIR EL PESO.",
+      "ejemplo": "UNA TIRA EN CADA HOMBRO 🎒."
+     },
+     {
+      "concepto": "HÁBITOS SANOS",
+      "definicion": "MOVERSE, COMER BIEN Y DORMIR CUIDAN HUESOS Y MÚSCULOS.",
+      "ejemplo": "JUGAR EN EL RECREO ⚽."
+     }
+    ]
+   }
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿PROTEGE O SOSTIENE?",
+    "o": {
+     "elementos": [
+      "💀 CRÁNEO",
+      "🦴 COSTILLAS",
+      "🧍 COLUMNA",
+      "🦵 FÉMUR"
+     ],
+     "categorias": [
+      "PROTEGE",
+      "SOSTIENE"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "💀 CRÁNEO": "PROTEGE",
+      "🦴 COSTILLAS": "PROTEGE",
+      "🧍 COLUMNA": "SOSTIENE",
+      "🦵 FÉMUR": "SOSTIENE"
+     }
+    },
+    "e": "EL CRÁNEO Y LAS COSTILLAS CUIDAN LO DE ADENTRO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA HUESO CON SU LUGAR.",
+    "o": {
+     "izquierda": [
+      "💀 CRÁNEO",
+      "🦴 COSTILLAS",
+      "🦵 FÉMUR"
+     ],
+     "derecha": [
+      "CABEZA",
+      "PECHO",
+      "MUSLO"
+     ]
+    },
+    "r": {
+     "pares": {
+      "💀 CRÁNEO": "CABEZA",
+      "🦴 COSTILLAS": "PECHO",
+      "🦵 FÉMUR": "MUSLO"
+     }
+    },
+    "e": "TOCÁ TU CUERPO.",
+    "n": "recordar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "SIN ESQUELETO, ¿QUÉ NOS PASARÍA?",
+    "o": [
+     "NO PODRÍAMOS ESTAR PARADOS",
+     "CRECERÍAMOS MÁS",
+     "NADA"
+    ],
+    "r": {
+     "correcta": "NO PODRÍAMOS ESTAR PARADOS"
+    },
+    "e": "NOS SOSTIENE.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LEO HABLÓ DE LOS HUESOS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EL CRÁNEO ESTÁ EN LA CABEZA",
+      "LOS HUESOS SOLO SIRVEN PARA MOVERNOS",
+      "LAS COSTILLAS PROTEGEN EL CORAZÓN"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "TAMBIÉN SOSTIENEN Y PROTEGEN.",
+    "n": "error"
+   }
+  ],
+  "2": [
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿CÓMO SE MUEVE?",
+    "o": {
+     "elementos": [
+      "🙆 HOMBRO",
+      "🦵 RODILLA",
+      "💪 CODO",
+      "💀 CRÁNEO"
+     ],
+     "categorias": [
+      "GIRA",
+      "SE DOBLA",
+      "NO SE MUEVE"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🙆 HOMBRO": "GIRA",
+      "🦵 RODILLA": "SE DOBLA",
+      "💪 CODO": "SE DOBLA",
+      "💀 CRÁNEO": "NO SE MUEVE"
+     }
+    },
+    "e": "PROBÁ CON TU CUERPO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[problema]] NINA SE ATA UNA REGLA AL BRAZO. ¿QUÉ NO PUEDE HACER?",
+    "o": [
+     "DOBLAR EL CODO",
+     "CAMINAR",
+     "MIRAR"
+    ],
+    "r": {
+     "correcta": "DOBLAR EL CODO"
+    },
+    "e": "LA REGLA NO DEJA MOVER LA ARTICULACIÓN.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "DONDE SE UNEN DOS HUESOS HAY UNA ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "ARTICULACIÓN",
+       "ARTICULACION",
+       "articulación",
+       "articulacion"
+      ]
+     ]
+    },
+    "e": "COMO EL CODO.",
+    "n": "recordar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LEO HABLÓ DE LAS ARTICULACIONES. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EL CODO SE DOBLA",
+      "TODAS SE MUEVEN IGUAL",
+      "EL HOMBRO GIRA"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "UNAS GIRAN Y OTRAS SE DOBLAN.",
+    "n": "error"
+   }
+  ],
+  "3": [
+   {
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ CÓMO SE DOBLA EL BRAZO.",
+    "o": [
+     "EL BRAZO SE DOBLA",
+     "EL MÚSCULO SE ACORTA",
+     "TIRA DEL HUESO"
+    ],
+    "r": {
+     "orden": [
+      "EL MÚSCULO SE ACORTA",
+      "TIRA DEL HUESO",
+      "EL BRAZO SE DOBLA"
+     ]
+    },
+    "e": "PRIMERO TRABAJA EL MÚSCULO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "¿QUÉ MÚSCULOS TRABAJAN SOLOS? ELEGÍ TODOS.",
+    "o": [
+     "❤️ CORAZÓN",
+     "🫁 LOS DE RESPIRAR",
+     "🏃 LOS DE LAS PIERNAS",
+     "✍️ LOS DE LA MANO"
+    ],
+    "r": {
+     "correctas": [
+      "❤️ CORAZÓN",
+      "🫁 LOS DE RESPIRAR"
+     ]
+    },
+    "e": "LAS PIERNAS Y LA MANO LAS MANDÁS VOS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿QUÉ ES BLANDO Y QUÉ ES DURO?",
+    "o": [
+     "MÚSCULO BLANDO, HUESO DURO",
+     "MÚSCULO DURO, HUESO BLANDO"
+    ],
+    "r": {
+     "correcta": "MÚSCULO BLANDO, HUESO DURO"
+    },
+    "e": "EL HUESO SOSTIENE; EL MÚSCULO TIRA.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LEO HABLÓ DE LOS MÚSCULOS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "LOS MÚSCULOS TIRAN DE LOS HUESOS",
+      "LOS HUESOS SE MUEVEN SOLOS",
+      "EL CORAZÓN ES UN MÚSCULO"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "LOS MUEVEN LOS MÚSCULOS.",
+    "n": "error"
+   }
+  ],
+  "4": [
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿CUIDA O DAÑA?",
+    "o": {
+     "elementos": [
+      "⚽ JUGAR",
+      "😴 DORMIR BIEN",
+      "🛋️ ESTAR QUIETO TODO EL DÍA",
+      "🙇 SENTARSE ENCORVADO"
+     ],
+     "categorias": [
+      "CUIDA",
+      "DAÑA"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "⚽ JUGAR": "CUIDA",
+      "😴 DORMIR BIEN": "CUIDA",
+      "🛋️ ESTAR QUIETO TODO EL DÍA": "DAÑA",
+      "🙇 SENTARSE ENCORVADO": "DAÑA"
+     }
+    },
+    "e": "MOVERSE Y DESCANSAR CUIDAN EL CUERPO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[linea]] ORDENÁ CÓMO SE LEVANTA UNA CAJA.",
+    "o": [
+     "SUBO CON LA ESPALDA DERECHA",
+     "DOBLO LAS RODILLAS",
+     "AGARRO LA CAJA CERCA"
+    ],
+    "r": {
+     "orden": [
+      "DOBLO LAS RODILLAS",
+      "AGARRO LA CAJA CERCA",
+      "SUBO CON LA ESPALDA DERECHA"
+     ]
+    },
+    "e": "PRIMERO LAS RODILLAS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[problema]] LEO LLEVA LA MOCHILA EN UN HOMBRO. ¿QUÉ LE CONVIENE?",
+    "o": [
+     "USAR LAS DOS TIRAS",
+     "CARGAR MÁS LIBROS",
+     "CAMBIAR DE ZAPATILLAS"
+    ],
+    "r": {
+     "correcta": "USAR LAS DOS TIRAS"
+    },
+    "e": "ASÍ EL PESO SE REPARTE.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "LEO DICE QUE SENTARSE ENCORVADO NO HACE NADA. ¡NO! DAÑA LA ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "ESPALDA",
+       "espalda",
+       "Espalda"
+      ]
+     ]
+    },
+    "e": "HAY QUE SENTARSE DERECHO.",
+    "n": "error"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] ¿QUÉ HUESO PROTEGE EL CORAZÓN?",
+    "o": [
+     "LAS COSTILLAS",
+     "EL FÉMUR",
+     "EL CRÁNEO"
+    ],
+    "r": {
+     "correcta": "LAS COSTILLAS"
+    },
+    "e": "ESTÁN EN EL PECHO.",
+    "n": "recordar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:4,0,h,9;3,8,v,4;2,1,v,7;0,3,v,7]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) TODOS LOS HUESOS JUNTOS ___ 2) ARTICULACIÓN DEL BRAZO ___ 3) TIRA DE LOS HUESOS ___ 4) FORMA DE PONER EL CUERPO ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "ESQUELETO",
+       "esqueleto"
+      ],
+      [
+       "CODO",
+       "codo"
+      ],
+      [
+       "MUSCULO",
+       "musculo"
+      ],
+      [
+       "POSTURA",
+       "postura"
+      ]
+     ]
+    },
+    "e": "ESQUELETO, CODO, MÚSCULO Y POSTURA.",
+    "n": "recordar"
+   },
+   {
+    "t": "short_answer",
+    "p": "[[armar:RODILLA:🦵]] ARTICULACIÓN DE LA PIERNA QUE USÁS PARA PATEAR. ES LA… ARMÁ LA PALABRA.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "RODILLA",
+      "rodilla",
+      "Rodilla",
+      "LA RODILLA",
+      "la rodilla",
+      "La rodilla"
+     ]
+    },
+    "e": "SE DOBLA COMO UNA PUERTA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "NINA CORRE EN EL RECREO. ¿QUÉ TRABAJA?",
+    "o": [
+     "MÚSCULOS Y HUESOS JUNTOS",
+     "SOLO LOS HUESOS DEL BRAZO",
+     "SOLO EL CORAZÓN QUE LATE"
+    ],
+    "r": {
+     "correcta": "MÚSCULOS Y HUESOS JUNTOS"
+    },
+    "e": "TODOS JUNTOS NOS MUEVEN.",
+    "n": "analizar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "¿QUÉ PROTEGE EL CRÁNEO?",
+    "o": [
+     "EL CEREBRO",
+     "EL CORAZÓN",
+     "LAS PIERNAS"
+    ],
+    "r": {
+     "correcta": "EL CEREBRO"
+    },
+    "e": "ESTÁ EN LA CABEZA.",
+    "n": "recordar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "matching",
+    "p": "UNÍ CADA HUESO CON SU TRABAJO.",
+    "o": {
+     "izquierda": [
+      "COSTILLAS",
+      "COLUMNA",
+      "FÉMUR"
+     ],
+     "derecha": [
+      "PROTEGEN EL CORAZÓN",
+      "NOS SOSTIENE",
+      "AYUDA A CAMINAR"
+     ]
+    },
+    "r": {
+     "pares": {
+      "COSTILLAS": "PROTEGEN EL CORAZÓN",
+      "COLUMNA": "NOS SOSTIENE",
+      "FÉMUR": "AYUDA A CAMINAR"
+     }
+    },
+    "e": "CADA HUESO TIENE SU TRABAJO.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "LEO DICE QUE LOS HUESOS SOLO SIRVEN PARA MOVERNOS. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, TAMBIÉN SOSTIENEN Y PROTEGEN",
+     "SÍ, SOLO PARA ESO",
+     "NO, NO SIRVEN PARA NADA"
+    ],
+    "r": {
+     "correcta": "NO, TAMBIÉN SOSTIENEN Y PROTEGEN"
+    },
+    "e": "TRES TRABAJOS.",
+    "n": "error"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "classify",
+    "p": "¿GIRA O SE DOBLA?",
+    "o": {
+     "elementos": [
+      "HOMBRO",
+      "MUÑECA",
+      "CODO",
+      "RODILLA"
+     ],
+     "categorias": [
+      "GIRA",
+      "SE DOBLA"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "HOMBRO": "GIRA",
+      "MUÑECA": "GIRA",
+      "CODO": "SE DOBLA",
+      "RODILLA": "SE DOBLA"
+     }
+    },
+    "e": "PROBÁ CON TU CUERPO.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "PARA SALUDAR MOVIENDO LA MANO, ¿QUÉ ARTICULACIÓN USÁS?",
+    "o": [
+     "LA MUÑECA",
+     "LA RODILLA",
+     "EL TOBILLO"
+    ],
+    "r": {
+     "correcta": "LA MUÑECA"
+    },
+    "e": "UNE LA MANO Y EL BRAZO.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "LEO DICE QUE LOS HUESOS DEL CRÁNEO GIRAN. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, NO SE MUEVEN",
+     "SÍ, GIRAN",
+     "NO, SE DOBLAN"
+    ],
+    "r": {
+     "correcta": "NO, NO SE MUEVEN"
+    },
+    "e": "ESTÁN UNIDOS.",
+    "n": "error"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "ordering",
+    "p": "ORDENÁ CÓMO SE DOBLA EL BRAZO.",
+    "o": [
+     "TIRA DEL HUESO",
+     "EL MÚSCULO SE ACORTA",
+     "EL BRAZO SE DOBLA"
+    ],
+    "r": {
+     "orden": [
+      "EL MÚSCULO SE ACORTA",
+      "TIRA DEL HUESO",
+      "EL BRAZO SE DOBLA"
+     ]
+    },
+    "e": "EL MÚSCULO HACE LA FUERZA.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "¿QUÉ MÚSCULO TRABAJA SOLO, DE DÍA Y DE NOCHE?",
+    "o": [
+     "EL CORAZÓN",
+     "LOS DE LA MANO",
+     "LOS DE LAS PIERNAS"
+    ],
+    "r": {
+     "correcta": "EL CORAZÓN"
+    },
+    "e": "NUNCA PARA.",
+    "n": "recordar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "fill_blank",
+    "p": "LOS MÚSCULOS MUEVEN EL CUERPO TIRANDO DE LOS ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "HUESOS",
+       "huesos",
+       "Huesos"
+      ]
+     ]
+    },
+    "e": "SE ACORTAN Y TIRAN.",
+    "n": "recordar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "¿CÓMO TE SENTÁS BIEN EN LA SILLA?",
+    "o": [
+     "CON LA ESPALDA DERECHA",
+     "CON LA ESPALDA DOBLADA",
+     "CON LOS PIES ARRIBA"
+    ],
+    "r": {
+     "correcta": "CON LA ESPALDA DERECHA"
+    },
+    "e": "ASÍ CUIDÁS LA COLUMNA.",
+    "n": "recordar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "PARA LEVANTAR UNA CAJA DEL PISO, ¿QUÉ DOBLÁS?",
+    "o": [
+     "LAS RODILLAS",
+     "LA ESPALDA",
+     "LOS CODOS"
+    ],
+    "r": {
+     "correcta": "LAS RODILLAS"
+    },
+    "e": "LA ESPALDA QUEDA DERECHA.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "¿QUÉ CUIDA LOS HUESOS Y LOS MÚSCULOS?",
+    "o": [
+     "JUGAR Y DORMIR BIEN",
+     "ESTAR QUIETO TODO EL DÍA",
+     "UNA MOCHILA MUY PESADA"
+    ],
+    "r": {
+     "correcta": "JUGAR Y DORMIR BIEN"
+    },
+    "e": "MOVERSE Y DESCANSAR.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "LEO DICE QUE SENTARSE ENCORVADO NO HACE NADA. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, DAÑA LA ESPALDA",
+     "SÍ, NO PASA NADA",
+     "NO, HACE CRECER MÁS"
+    ],
+    "r": {
+     "correcta": "NO, DAÑA LA ESPALDA"
+    },
+    "e": "MEJOR DERECHO.",
+    "n": "error"
+   }
+  ]
+ ],
+ "actualizar_preguntas": true
+}

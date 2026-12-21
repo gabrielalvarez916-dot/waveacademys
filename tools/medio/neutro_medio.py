@@ -187,4 +187,6 @@ MAPA.update({'sacudí': 'sacude'})  # Ciencias Naturales 3 · Misión 5
 OK |= {'ponérmelo'}  # Ciencias Naturales 3 · Misión 5
 OK |= {'tés', 'jacarandá', 'jacarandás', 'palos'}  # Ciencias Naturales 3 · Misión 6
 OK |= {'dibujé'}  # Ciencias Naturales 3 · Misión 7
+OK |= {'late'}  # Ciencias Naturales 3 · Misión 9
+MAPA.update({'mandás': 'mandas', 'mirate': 'mírate', 'probalo': 'pruébalo'})  # Ciencias Naturales 3 · Misión 9
 OK -= set(MAPA)
