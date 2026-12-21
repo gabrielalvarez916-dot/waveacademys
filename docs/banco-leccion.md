@@ -393,6 +393,14 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Naturales | `usos_cajas` / `usos_cajas_x` | 3.º m6: plantas de mi región | sí |
 | Naturales | `arbol_partes` / `arbol_partes_x` | 3.º m6: plantas de mi región | sí |
 | Naturales | `arbol_regala` / `arbol_regala_x` | 3.º m6: plantas de mi región | sí |
+| Naturales | `productor_consumidor` / `productor_consumidor_x` | 3.º m7: cadenas alimentarias | sí |
+| Naturales | `luz_alimento` / `luz_alimento_x` | 3.º m7: cadenas alimentarias | sí |
+| Naturales | `dieta_tipo` / `dieta_tipo_x` | 3.º m7: cadenas alimentarias | sí |
+| Naturales | `dientes_dieta` / `dientes_dieta_x` | 3.º m7: cadenas alimentarias | sí |
+| Naturales | `cadena_armar` / `cadena_armar_x` | 3.º m7: cadenas alimentarias | sí |
+| Naturales | `flecha_sentido` / `flecha_sentido_x` | 3.º m7: cadenas alimentarias | sí |
+| Naturales | `falta_eslabon` / `falta_eslabon_x` | 3.º m7: cadenas alimentarias | sí |
+| Naturales | `eslabon_cuidar` / `eslabon_cuidar_x` | 3.º m7: cadenas alimentarias | sí |
 | Naturales | `puntos_card` / `puntos_card_x` · `brujula_n` / `brujula_n_x` | Rosa de los vientos que se arma (sol que sale por el este y se esconde por el oeste); la brújula y su aguja al norte. Práctica: qué punto marca la flecha; preguntas de la brújula. |
 | Naturales | `sol_camino` / `sol_camino_x` · `truco_brazo` / `truco_brazo_x` | El camino del sol en el cielo (mañana, mediodía, tarde) y el truco del brazo (derecha al este). Práctica: dónde está el sol según la hora; qué punto queda adelante, atrás o a la izquierda. |
 | Sociales | `mp_producto` / `mp_producto_x` | Materia prima de la naturaleza que se transforma en producto (tomate, leche, trigo, madera, lana, naranja). Práctica: ¿materia prima o producto? |

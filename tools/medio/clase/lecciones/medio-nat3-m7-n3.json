@@ -1,0 +1,159 @@
+{
+ "slug": "medio-nat3-m7-n3",
+ "step_id": "6bcc0f18-f05b-457c-8966-a656c5e358b5",
+ "materia": "Ciencias Naturales 3",
+ "titulo": "Armo una cadena",
+ "sub": "Ciencias Naturales 3 · Misión 7 · Nivel 3",
+ "estilo": "primeros",
+ "escenas": [
+  {
+   "t": "chat",
+   "contacto": {
+    "nombre": "Leo",
+    "emoji": "👦"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "Dibujé: 🦊 ➜ 🐇 ➜ 🌾"
+    },
+    {
+     "yo": true,
+     "txt": "Mmm… ¿el zorro es comido por el conejo? 🤔"
+    },
+    {
+     "yo": false,
+     "txt": "¡Uy! Está al revés 😅"
+    }
+   ],
+   "titulo": "ARMO",
+   "sub": "una cadena",
+   "voz": [
+    "Leo dibujó una cadena con flechas.",
+    "Nina se ríe: ¿el conejo se come al zorro?",
+    "¡La dibujó *al revés*!",
+    "Hoy: armamos una *cadena*."
+   ]
+  },
+  {
+   "t": "definicion",
+   "palabra": "CADENA ALIMENTARIA",
+   "texto": "Muestra quién come a quién",
+   "emoji": "🔗",
+   "voz": [
+    "Una *cadena alimentaria* muestra quién come a quién.",
+    "Siempre empieza con un *productor*."
+   ]
+  },
+  {
+   "t": "flujo",
+   "titulo": "LA CADENA DEL CAMPO",
+   "items": [
+    "Pasto",
+    "Conejo",
+    "Zorro"
+   ],
+   "voz": [
+    "Empieza con el *pasto*.",
+    "El *conejo* come pasto.",
+    "Y el *zorro* come al conejo."
+   ]
+  },
+  {
+   "t": "errores",
+   "items": [
+    {
+     "mal": "Zorro ➜ conejo ➜ pasto",
+     "bien": "Pasto ➜ conejo ➜ zorro"
+    }
+   ],
+   "voz": [
+    "Ojo con las flechas.",
+    "Van del que *es comido* al que *come*."
+   ]
+  },
+  {
+   "t": "linea",
+   "titulo": "EN LA LAGUNA",
+   "eventos": [
+    {
+     "fecha": "1",
+     "txt": "Algas",
+     "emoji": "🌿"
+    },
+    {
+     "fecha": "2",
+     "txt": "Pez chico",
+     "emoji": "🐟"
+    },
+    {
+     "fecha": "3",
+     "txt": "Yacaré",
+     "emoji": "🐊"
+    }
+   ],
+   "voz": [
+    "Otra cadena: empieza con las *algas*.",
+    "El *pez chico* come algas.",
+    "El *yacaré* come al pez chico."
+   ]
+  },
+  {
+   "t": "memoria",
+   "titulo": "ESLABONES",
+   "items": [
+    "🍃 Hoja",
+    "🐛 Oruga",
+    "🐦 Pájaro"
+   ],
+   "falta": 1,
+   "voz": [
+    "Mirá esta cadena del jardín.",
+    "Ahora se tapan… ¿qué eslabón falta?",
+    "¡La *oruga*! Come la hoja y la come el pájaro."
+   ]
+  },
+  {
+   "t": "pregunta",
+   "pregunta": "¿Con qué empieza siempre una cadena?",
+   "opciones": [
+    "UN PRODUCTOR",
+    "UN CARNÍVORO"
+   ],
+   "correcta": 0,
+   "voz": [
+    "Ahora vos: ¿con qué empieza la cadena?",
+    "Pensá en las plantas.",
+    "¡Con un *productor*!"
+   ]
+  },
+  {
+   "t": "resumen",
+   "items": [
+    [
+     "CADENA",
+     "quién come a quién"
+    ],
+    [
+     "PRIMERO",
+     "un productor"
+    ],
+    [
+     "FLECHA",
+     "hacia el que come"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   },
+   "voz": [
+    "Repasemos lo que aprendimos.",
+    "La *cadena* muestra quién come a quién.",
+    "Empieza con un *productor*.",
+    "La *flecha* va hacia el que come.",
+    "¡Muy bien! Ahora, *a practicar*."
+   ]
+  }
+ ]
+}

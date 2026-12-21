@@ -4086,6 +4086,93 @@
     cajas(el, api, function () { var it = mezclar(RGX6.filter(function (x) { return !x[1]; })).slice(0, 3).concat(mezclar(RGX6.filter(function (x) { return x[1]; })).slice(0, 3)); return { tit: '¿CUIDA O LASTIMA AL ÁRBOL?', cajas: ['💚 LO CUIDA', '⚠️ LO LASTIMA'], items: mezclar(it).map(function (x, i) { return { v: 'r' + i, t: x[0], c: x[1] }; }) }; }); otro(el);
   } };
 
+  // ================= NATURALES 3.º · misión 7: cadenas alimentarias =================
+  var PC7 = [['🌾', 'PASTO', 0], ['🌳', 'ÁRBOL', 0], ['🥬', 'LECHUGA', 0], ['🌻', 'GIRASOL', 0], ['🐄', 'VACA', 1], ['🐇', 'CONEJO', 1], ['🦊', 'ZORRO', 1], ['🐦', 'PÁJARO', 1], ['🐛', 'ORUGA', 1], ['🧒', 'PERSONA', 1]];
+  M.productor_consumidor = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('a', 'Ser vivo', PC7.map(function (x, i) { return [i, x[0] + ' ' + x[1]]; }), 0), function (o) { var a = PC7[+(o.a || 0)] || PC7[0], pr = !a[2];
+      return [{ vis: '<div class="md-emo">' + a[0] + '</div><p class="md-big">' + a[1] + '</p>', txt: 'TODOS LOS SERES VIVOS NECESITAN <b>ALIMENTO</b>. ¿CÓMO LO CONSIGUE ' + (/^(PASTO|ÁRBOL|GIRASOL|CONEJO|ZORRO|PÁJARO)$/.test(a[1]) ? 'EL ' : 'LA ') + a[1] + '?' },
+        { vis: '<div class="md-emo">' + a[0] + '</div>' + card('☀️ ¿FABRICA SU COMIDA CON LA LUZ DEL SOL? ' + (pr ? 'SÍ' : 'NO')), txt: pr ? 'SÍ: LAS PLANTAS <b>FABRICAN</b> SU PROPIO ALIMENTO CON LA LUZ.' : 'NO: NO PUEDE FABRICAR SU ALIMENTO.' },
+        { vis: '<div class="md-emo">' + a[0] + '</div>' + card(pr ? '🌱 NO NECESITA COMER A OTROS' : '🍽️ COME A OTROS SERES VIVOS'), txt: pr ? 'NO NECESITA COMER A NADIE.' : 'TIENE QUE <b>COMER</b> PLANTAS U OTROS ANIMALES.' },
+        { vis: '<div class="md-emo">' + a[0] + '</div>' + card(pr ? '🌱 ES PRODUCTOR' : '🍽️ ES CONSUMIDOR'), txt: pr ? 'POR ESO ES UN <b>PRODUCTOR</b>.' : 'POR ESO ES UN <b>CONSUMIDOR</b>.' },
+        { vis: fila(PC7.slice(0, 2).concat(PC7.slice(4, 7)).map(function (x) { return ficha(x[0], x[2] ? 'CONSUMIDOR' : 'PRODUCTOR', x === a ? 'on' : ''); }).join('')) + card('🌱 PLANTAS: PRODUCTORES · 🍽️ ANIMALES: CONSUMIDORES'), txt: 'LAS <b>PLANTAS</b> PRODUCEN; LOS <b>ANIMALES</b> CONSUMEN.' }]; });
+  } };
+  M.productor_consumidor_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(PC7.filter(function (x) { return !x[2]; })).slice(0, 3).concat(mezclar(PC7.filter(function (x) { return x[2]; })).slice(0, 3)); return { tit: '¿PRODUCTOR O CONSUMIDOR?', cajas: ['🌱 PRODUCTOR', '🍽️ CONSUMIDOR'], items: mezclar(it).map(function (x, i) { return { v: 'c' + i, t: x[0] + ' ' + x[1], c: x[2] }; }) }; }); otro(el);
+  } };
+  var LA7 = [['☀️', 'LUZ DEL SOL', 'LA <b>LUZ</b> LLEGA A LAS HOJAS'], ['💧', 'AGUA', 'LAS RAÍCES TOMAN <b>AGUA</b> DE LA TIERRA'], ['💨', 'AIRE', 'LAS HOJAS TOMAN <b>AIRE</b>'], ['🍃', 'ALIMENTO', 'CON TODO ESO, LA HOJA FABRICA SU <b>ALIMENTO</b>']];
+  M.luz_alimento = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🌱</div>', txt: 'LA PLANTA NO COME COMO NOSOTROS. ¿CÓMO <b>FABRICA</b> SU ALIMENTO?' }];
+      LA7.forEach(function (q, k) { P.push({ vis: lineaP(LA7.map(function (x) { return [x[0], x[1]]; }), k), txt: (k + 1) + '. ' + q[2] + '.' }); });
+      P.push({ vis: '<div class="md-emo">☀️💧💨➡️🍃</div>' + card('🌱 LUZ + AGUA + AIRE = ALIMENTO'), txt: 'POR ESO UNA PLANTA SIN <b>LUZ</b> NO PUEDE VIVIR.' }); return P; });
+  } };
+  M.luz_alimento_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, Q = [0, 1, 2];
+    elegir(el, api, function () { var k = Q[N.rot(Q.length, u)], ya = LA7.slice(0, 3).filter(function (x, i) { return i !== k; }); return { cons: 'LA PLANTA YA TIENE ' + ya.map(function (x) { return x[1]; }).join(' Y ') + '. ¿QUÉ LE FALTA PARA FABRICAR SU ALIMENTO?', html: '<div class="md-emo">' + ya.map(function (x) { return x[0]; }).join('') + '❔</div>', ops: mezclar([LA7[k][0] + ' ' + LA7[k][1], '🍕 PIZZA', '🪨 PIEDRAS']), ok: LA7[k][0] + ' ' + LA7[k][1], ayuda: 'NECESITA LUZ, AGUA Y AIRE.', bien: '¡SÍ! ' + LA7[k][1] + '.' }; });
+  } };
+  var DT7 = [['🐄', 'VACA', 'PASTO', 0], ['🐇', 'CONEJO', 'ZANAHORIAS Y HOJAS', 0], ['🐑', 'OVEJA', 'PASTO', 0], ['🦁', 'LEÓN', 'OTROS ANIMALES', 1], ['🦊', 'ZORRO', 'CONEJOS Y RATONES', 1], ['🦅', 'ÁGUILA', 'PECES Y RATONES', 1], ['🐻', 'OSO', 'FRUTAS Y PECES', 2], ['🐷', 'CERDO', 'DE TODO', 2], ['🧒', 'PERSONA', 'VERDURAS Y CARNE', 2]];
+  var TIP7 = ['🌿 HERBÍVORO', '🥩 CARNÍVORO', '🍽️ OMNÍVORO'];
+  M.dieta_tipo = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('a', 'Animal', DT7.map(function (x, i) { return [i, x[0] + ' ' + x[1]]; }), 0), function (o) { var a = DT7[+(o.a || 0)] || DT7[0], d = ['SOLO COME <b>PLANTAS</b>', 'COME <b>OTROS ANIMALES</b>', 'COME <b>PLANTAS Y ANIMALES</b>'][a[3]];
+      return [{ vis: '<div class="md-emo">' + a[0] + '</div>', txt: 'LOS CONSUMIDORES NO COMEN TODOS LO MISMO. ¿QUÉ COME ' + (/^(LEÓN|ZORRO|ÁGUILA|OSO|CERDO|CONEJO)$/.test(a[1]) ? 'EL ' : 'LA ') + a[1] + '?' },
+        { vis: '<div class="md-emo">' + a[0] + '</div>' + card('🍽️ COME ' + a[2]), txt: 'COME ' + a[2] + '.' },
+        { vis: '<div class="md-emo">' + a[0] + '</div>' + card('🍽️ COME ' + a[2]), txt: 'O SEA: ' + d + '.' },
+        { vis: '<div class="md-emo">' + a[0] + '</div>' + card(TIP7[a[3]]), txt: 'ES UN <b>' + TIP7[a[3]].slice(TIP7[a[3]].indexOf(' ') + 1) + '</b>.' },
+        { vis: fila(TIP7.map(function (t, i) { return ficha(t.split(' ')[0], t.slice(t.indexOf(' ') + 1), i === a[3] ? 'on' : ''); }).join('')) + card('🌿 PLANTAS · 🥩 ANIMALES · 🍽️ DE TODO'), txt: 'HERBÍVORO: PLANTAS. CARNÍVORO: ANIMALES. <b>OMNÍVORO</b>: DE TODO.' }]; });
+  } };
+  M.dieta_tipo_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = [0, 1, 2].map(function (k) { return mezclar(DT7.filter(function (x) { return x[3] === k; })).slice(0, 2); }).reduce(function (a, b) { return a.concat(b); }, []); return { tit: '¿QUÉ COME? ELEGÍ SU GRUPO.', cajas: TIP7, items: mezclar(it).map(function (x, i) { return { v: 'd' + i, t: x[0] + ' ' + x[1] + ': ' + x[2], c: x[3] }; }) }; }); otro(el);
+  } };
+  var DD7 = [['🦷', 'DIENTES PLANOS', 'PARA <b>MOLER</b> PASTO Y HOJAS', 0, '🐄'], ['🔪', 'COLMILLOS FILOSOS', 'PARA <b>DESGARRAR</b> CARNE', 1, '🦁'], ['🦷🔪', 'DE LOS DOS TIPOS', 'PARA COMER <b>DE TODO</b>', 2, '🧒']];
+  M.dientes_dieta = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">😁</div>', txt: 'LOS <b>DIENTES</b> DE UN ANIMAL DAN UNA PISTA DE LO QUE COME.' }];
+      DD7.forEach(function (q, k) { P.push({ vis: '<div class="md-emo">' + q[4] + '</div>' + fila(DD7.slice(0, k + 1).map(function (x, j) { return ficha(x[0], x[1], j === k ? 'on' : ''); }).join('')), txt: q[4] + ' ' + q[1] + ': ' + q[2] + '. ES ' + TIP7[q[3]].slice(TIP7[q[3]].indexOf(' ') + 1) + '.' }); });
+      P.push({ vis: fila(DD7.map(function (x) { return ficha(x[4], TIP7[x[3]].slice(TIP7[x[3]].indexOf(' ') + 1)); }).join('')) + card('😁 MIRÁ TUS DIENTES: ¡TENÉS DE LOS DOS!'), txt: 'LAS PERSONAS TENEMOS DIENTES PLANOS Y COLMILLOS: SOMOS <b>OMNÍVOROS</b>.' }); return P; });
+  } };
+  M.dientes_dieta_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = DD7[N.rot(DD7.length, u)]; return { cons: 'UN ANIMAL TIENE <b>' + q[1] + '</b>. ¿QUÉ ES?', html: '<div class="md-emo">' + q[0] + '</div>', ops: TIP7, ok: TIP7[q[3]], ayuda: 'PLANOS: MUELE PLANTAS. FILOSOS: CARNE. LOS DOS: DE TODO.', bien: '¡SÍ! ' + TIP7[q[3]].slice(TIP7[q[3]].indexOf(' ') + 1) + '.' }; });
+  } };
+  var CAD7 = [['EL CAMPO', [['🌾', 'PASTO'], ['🐇', 'CONEJO'], ['🦊', 'ZORRO']]], ['LA LAGUNA', [['🌿', 'ALGAS'], ['🐟', 'PEZ CHICO'], ['🐊', 'YACARÉ']]], ['EL JARDÍN', [['🍃', 'HOJA'], ['🐛', 'ORUGA'], ['🐦', 'PÁJARO']]], ['EL MAR', [['🦐', 'KRILL'], ['🐟', 'PEZ'], ['🦭', 'FOCA']]]];
+  CAD7[3][1].unshift(['🌿', 'ALGAS']);
+  M.cadena_armar = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('c', 'Lugar', CAD7.map(function (x, i) { return [i, x[0]]; }), 0), function (o) { var c = CAD7[+(o.c || 0)] || CAD7[0], L = c[1];
+      var P = [{ vis: '<div class="md-emo">' + L.map(function (x) { return x[0]; }).join(' ') + '</div>', txt: 'EN ' + c[0] + ', NINA ARMA UNA <b>CADENA ALIMENTARIA</b>: QUIÉN COME A QUIÉN.' }];
+      L.forEach(function (x, k) { P.push({ vis: lineaP(L, k), txt: k === 0 ? '1. EMPIEZA CON UN <b>PRODUCTOR</b>: ' + x[1] + '.' : (k + 1) + '. ' + L[k - 1][1] + ' ES COMIDO POR <b>' + x[1] + '</b>.' }); });
+      P.push({ vis: lineaP(L, L.length - 1) + card('➡️ LA FLECHA VA DEL QUE ES COMIDO AL QUE COME'), txt: 'CADA SER VIVO ES UN <b>ESLABÓN</b> DE LA CADENA.' }); return P; });
+  } };
+  M.cadena_armar_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    ordenar(el, api, function () { var c = CAD7[N.rot(CAD7.length, u)]; return { cons: 'ORDENÁ LA CADENA DE ' + c[0] + ', EMPEZANDO POR EL PRODUCTOR.', items: c[1].map(function (x) { return x[0] + ' ' + x[1]; }), bien: '¡MUY BIEN! PRIMERO EL PRODUCTOR, DESPUÉS QUIEN LO COME.' }; });
+  } };
+  var FS7 = [['🌾', 'PASTO', '🐇', 'CONEJO'], ['🐇', 'CONEJO', '🦊', 'ZORRO'], ['🍃', 'HOJA', '🐛', 'ORUGA'], ['🐛', 'ORUGA', '🐦', 'PÁJARO'], ['🌿', 'ALGAS', '🐟', 'PEZ']];
+  M.flecha_sentido = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('a', 'Pareja', FS7.map(function (x, i) { return [i, x[1] + ' Y ' + x[3]]; }), 0), function (o) { var a = FS7[+(o.a || 0)] || FS7[0], fl = function (ok) { return '<div class="md-emo">' + (ok ? a[0] + ' ➡️ ' + a[2] : a[2] + ' ➡️ ' + a[0]) + '</div>'; };
+      return [{ vis: '<div class="md-emo">' + a[0] + '  ' + a[2] + '</div>', txt: '¿HACIA DÓNDE VA LA <b>FLECHA</b> ENTRE ' + a[1] + ' Y ' + a[3] + '?' },
+        { vis: '<div class="md-emo">' + a[2] + '🍽️' + a[0] + '</div>', txt: 'PRIMERO PENSAMOS: ¿QUIÉN COME A QUIÉN? ' + a[3] + ' COME ' + a[1] + '.' },
+        { vis: fl(1) + card('✅ ' + a[1] + ' ➡️ ' + a[3]), txt: 'LA FLECHA VA DEL QUE <b>ES COMIDO</b> AL QUE <b>COME</b>: ' + a[1] + ' ➡️ ' + a[3] + '.' },
+        { vis: fl(0) + card('❌ ESTA FLECHA ESTÁ AL REVÉS'), txt: 'SI LA DIBUJAMOS AL REVÉS, DIRÍA QUE ' + a[1] + ' COME ' + a[3] + '. ¡NO!' },
+        { vis: fl(1) + card('➡️ LA FLECHA MUESTRA HACIA DÓNDE VA EL ALIMENTO'), txt: 'LA FLECHA MUESTRA HACIA DÓNDE <b>PASA EL ALIMENTO</b>.' }]; });
+  } };
+  M.flecha_sentido_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var a = FS7[N.rot(FS7.length, u)], b = a[1] + ' ➡️ ' + a[3], m = a[3] + ' ➡️ ' + a[1]; return { cons: a[3] + ' COME ' + a[1] + '. ¿CÓMO VA LA FLECHA?', html: '<div class="md-emo">' + a[0] + ' ' + a[2] + '</div>', ops: mezclar([a[0] + ' ' + b, a[2] + ' ' + m]), ok: a[0] + ' ' + b, ayuda: 'LA FLECHA VA DEL QUE ES COMIDO AL QUE COME.', bien: '¡SÍ! ' + b + '.' }; });
+  } };
+  var FE7 = [['🌾', 'PASTO', [['🐇', 'LOS CONEJOS NO TIENEN QUÉ COMER'], ['🐇📉', 'HAY CADA VEZ MENOS CONEJOS'], ['🦊📉', 'LOS ZORROS TAMBIÉN PASAN HAMBRE']]], ['🐇', 'CONEJO', [['🌾📈', 'EL PASTO CRECE MUCHO'], ['🦊', 'LOS ZORROS NO TIENEN QUÉ COMER'], ['🦊📉', 'HAY CADA VEZ MENOS ZORROS']]], ['🦊', 'ZORRO', [['🐇📈', 'NADIE COME A LOS CONEJOS: HAY MUCHÍSIMOS'], ['🌾📉', 'LOS CONEJOS SE COMEN TODO EL PASTO'], ['🐇📉', 'SIN PASTO, LOS CONEJOS PASAN HAMBRE']]]];
+  M.falta_eslabon = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('f', 'Falta', FE7.map(function (x, i) { return [i, x[0] + ' ' + x[1]]; }), 0), function (o) { var f = FE7[+(o.f || 0)] || FE7[0], C = [['🌾', 'PASTO'], ['🐇', 'CONEJO'], ['🦊', 'ZORRO']].map(function (x) { return x[1] === f[1] ? ['❌', 'SIN ' + x[1]] : x; });
+      var P = [{ vis: lineaP([['🌾', 'PASTO'], ['🐇', 'CONEJO'], ['🦊', 'ZORRO']], 2), txt: 'ESTA ES LA CADENA DEL CAMPO. ¿QUÉ PASA SI FALTA UN <b>ESLABÓN</b>?' }, { vis: lineaP(C, 2) + card('❌ DESAPARECE ' + (f[1] === 'PASTO' ? 'EL PASTO' : 'EL ' + f[1])), txt: 'SUPONGAMOS QUE DESAPARECE ' + (f[1] === 'PASTO' ? 'EL PASTO' : 'EL ' + f[1]) + '…' }];
+      f[2].forEach(function (q, k) { P.push({ vis: lineaP(C, 2) + card(q[0] + ' ' + q[1]), txt: (k + 1) + '. ' + q[1] + '.' }); });
+      P.push({ vis: lineaP(C, 2) + card('🔗 SI FALTA UNO, CAMBIAN TODOS'), txt: 'EN UNA CADENA, TODOS <b>DEPENDEN</b> DE TODOS.' }); return P; });
+  } };
+  M.falta_eslabon_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, Q = [['EL PASTO', 'LOS CONEJOS NO TIENEN QUÉ COMER', ['HAY MÁS CONEJOS QUE NUNCA', 'NO CAMBIA NADA']], ['LOS ZORROS', 'HAY MUCHÍSIMOS CONEJOS', ['NO QUEDA NINGÚN CONEJO', 'NO CAMBIA NADA']], ['LOS CONEJOS', 'LOS ZORROS NO TIENEN QUÉ COMER', ['LOS ZORROS COMEN MÁS QUE NUNCA', 'NO CAMBIA NADA']]];
+    elegir(el, api, function () { var q = Q[N.rot(Q.length, u)]; return { cons: 'EN LA CADENA 🌾 ➡️ 🐇 ➡️ 🦊 DESAPARECEN <b>' + q[0] + '</b>. ¿QUÉ PASA?', html: '<div class="md-emo">❌</div>', ops: mezclar([q[1]].concat(q[2])), ok: q[1], ayuda: 'PENSÁ QUIÉN SE COMÍA AL QUE FALTA, Y A QUIÉN SE COMÍA ÉL.', bien: '¡SÍ! ' + q[1] + '.' }; });
+  } };
+  var EC7 = [['🔥', 'QUEMAR LOS PASTIZALES', 'SE QUEDAN SIN COMIDA LOS QUE COMEN PASTO'], ['🎯', 'CAZAR A LOS ZORROS', 'HAY DEMASIADOS CONEJOS Y SE ACABA EL PASTO'], ['🧪', 'TIRAR BASURA AL RÍO', 'MUEREN LAS ALGAS Y LOS PECES SE QUEDAN SIN COMIDA'], ['🪓', 'TALAR EL BOSQUE', 'LOS PÁJAROS Y LOS INSECTOS PIERDEN SU ALIMENTO']];
+  M.eslabon_cuidar = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🧑‍🌾🔗</div>', txt: 'A VECES, LAS <b>PERSONAS</b> ROMPEMOS UNA CADENA SIN DARNOS CUENTA.' }];
+      EC7.forEach(function (q, k) { P.push({ vis: '<div class="md-emo">' + q[0] + '</div>' + card(q[1] + ' ➡️ ' + q[2]), txt: 'SI ALGUIEN SALE A <b>' + q[1] + '</b>: ' + q[2] + '.' }); });
+      P.push({ vis: fila(EC7.map(function (x) { return ficha(x[0], '🚫'); }).join('')) + card('💚 CUIDANDO CADA ESLABÓN, CUIDAMOS TODA LA CADENA'), txt: 'POR ESO HAY QUE <b>CUIDAR</b> A TODOS LOS SERES VIVOS.' }); return P; });
+  } };
+  M.eslabon_cuidar_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var q = EC7[N.rot(EC7.length, u)]; return { cons: 'ALGUIEN DECIDE <b>' + q[1] + '</b>. ¿QUÉ PUEDE PASAR?', html: '<div class="md-emo">' + q[0] + '</div>', ops: mezclar([q[2]].concat(mezclar(EC7.filter(function (x) { return x !== q; })).slice(0, 2).map(function (x) { return x[2]; }))), ok: q[2], ayuda: 'PENSÁ QUÉ ESLABÓN SE ROMPE Y QUIÉN SE QUEDA SIN COMIDA.', bien: '¡SÍ! LA CADENA SE ROMPE.' }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);

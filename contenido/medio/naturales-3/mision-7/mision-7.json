@@ -1,0 +1,1728 @@
+{
+ "subject_id": "6d524570-8953-4105-9fc4-f937d67f13b3",
+ "tema": 7,
+ "estilo": "primeros",
+ "practica": "Práctica general: cadenas alimentarias",
+ "examen_titulo": "Nivel jefe: cadenas alimentarias",
+ "niveles": {
+  "1": {
+   "estilo": "primeros",
+   "objetivo": "Vas a descubrir quién fabrica su alimento y quién come a otros.",
+   "vas_a_ver": [
+    "Productores",
+    "Consumidores",
+    "La luz del sol"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Productores",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Productores",
+       "texto": "Seres vivos que fabrican su propio alimento."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Las <b>plantas</b> son productores."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Usan <b>luz</b> del sol, agua y aire para fabricar su alimento."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Lo que usa la planta",
+       "texto": "Para fabricar su alimento.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Consumidores",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Consumidores",
+       "texto": "Seres vivos que comen a otros seres vivos."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Los <b>animales</b> son consumidores."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "La vaca come pasto. El zorro come conejos."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Productor y consumidores",
+       "texto": "Uno fabrica, los otros comen.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Para practicar",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Mirá las tarjetas. Las vas a usar en la carpeta."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "¿Productor o consumidor?",
+       "texto": "Pensá en cada una.",
+       "png_base64": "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"
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "El árbol",
+    "planteo": "¿Es productor?",
+    "pasos": [
+     "Usa la luz del sol.",
+     "Fabrica su alimento.",
+     "Es productor."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "Los animales que comen a otros son…",
+    "pasos": [
+     "…___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "Tu lista",
+    "planteo": "Escribí dos productores y dos consumidores."
+   },
+   "tip": {
+    "titulo": "Pensá en la luz",
+    "texto": "Si fabrica su comida con luz, es productor."
+   },
+   "ojo": [
+    "Las personas también somos consumidores.",
+    "Sin luz, la planta no fabrica su alimento."
+   ],
+   "resumen": [
+    {
+     "titulo": "Productores",
+     "texto": "Las plantas."
+    },
+    {
+     "titulo": "Consumidores",
+     "texto": "Los animales."
+    },
+    {
+     "titulo": "Luz",
+     "texto": "Para fabricar alimento."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Fabricar",
+     "significado": "Hacer algo."
+    },
+    {
+     "palabra": "Alimento",
+     "significado": "Lo que un ser vivo necesita para vivir y crecer."
+    }
+   ],
+   "carpeta": [
+    "TARJETA 1: EL PASTO, ¿ES PRODUCTOR O CONSUMIDOR?",
+    "TARJETA 2: EL CONEJO, ¿ES PRODUCTOR O CONSUMIDOR?",
+    "¿QUÉ NECESITA UNA PLANTA PARA FABRICAR SU ALIMENTO? ESCRIBÍ TRES COSAS.",
+    "LEO DICE QUE LAS PLANTAS COMEN COMO LOS ANIMALES. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "PRODUCTOR",
+     "productor",
+     "Productor",
+     "ES PRODUCTOR",
+     "es productor",
+     "Es productor"
+    ],
+    [
+     "CONSUMIDOR",
+     "consumidor",
+     "Consumidor",
+     "ES CONSUMIDOR",
+     "es consumidor",
+     "Es consumidor"
+    ],
+    [
+     "MI RESPUESTA"
+    ],
+    [
+     "NO",
+     "no",
+     "No"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "CONSUMIDORES.",
+    "solo": "Tu lista.",
+    "carpeta": [
+     "PRODUCTOR.",
+     "CONSUMIDOR.",
+     "LUZ, AGUA Y AIRE.",
+     "NO: FABRICAN SU ALIMENTO."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "¿FABRICA O COME?",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "TODOS LOS SERES VIVOS NECESITAN ALIMENTO, PERO NO TODOS LO CONSIGUEN DE LA MISMA MANERA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "LAS PLANTAS LO FABRICAN.",
+         "LOS ANIMALES LO COMEN.",
+         "NOSOTROS TAMBIÉN COMEMOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "productor_consumidor",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "productor_consumidor_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "LA FÁBRICA VERDE",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LAS HOJAS DE LA PLANTA SON COMO UNA FÁBRICA: JUNTAN LO QUE NECESITAN Y PREPARAN SU COMIDA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "USAN LA LUZ DEL SOL.",
+         "TOMAN AGUA Y AIRE.",
+         "SIN LUZ, NO HAY ALIMENTO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "luz_alimento",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "luz_alimento_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "PRODUCTORES",
+      "definicion": "SON LOS SERES VIVOS QUE FABRICAN SU PROPIO ALIMENTO: LAS PLANTAS.",
+      "ejemplo": "EL PASTO Y EL ÁRBOL 🌱."
+     },
+     {
+      "concepto": "CONSUMIDORES",
+      "definicion": "SON LOS SERES VIVOS QUE COMEN A OTROS: LOS ANIMALES.",
+      "ejemplo": "LA VACA Y EL ZORRO 🍽️."
+     },
+     {
+      "concepto": "LUZ DEL SOL",
+      "definicion": "LA PLANTA LA NECESITA, CON AGUA Y AIRE, PARA FABRICAR SU ALIMENTO.",
+      "ejemplo": "LA PLANTA DE LA VENTANA ☀️."
+     }
+    ]
+   }
+  },
+  "2": {
+   "estilo": "primeros",
+   "objetivo": "Vas a clasificar a los animales según lo que comen.",
+   "vas_a_ver": [
+    "Herbívoros",
+    "Carnívoros",
+    "Omnívoros"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Tres grupos",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Herbívoros",
+       "texto": "Animales que comen solo plantas."
+      },
+      {
+       "tipo": "definicion",
+       "titulo": "Carnívoros",
+       "texto": "Animales que comen otros animales."
+      },
+      {
+       "tipo": "definicion",
+       "titulo": "Omnívoros",
+       "texto": "Animales que comen plantas y animales."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Lo que comen",
+       "texto": "Tres grupos.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Los dientes",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Los herbívoros tienen dientes <b>planos</b> para moler."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Los carnívoros tienen <b>colmillos</b> filosos."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Las personas tenemos de los dos: somos <b>omnívoros</b>."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Dientes",
+       "texto": "Dan pistas.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Para practicar",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Mirá las tarjetas. Las vas a usar en la carpeta."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "¿Qué es?",
+       "texto": "Pensá en cada una.",
+       "png_base64": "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"
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "El oso",
+    "planteo": "¿Qué es?",
+    "pasos": [
+     "Come frutas.",
+     "Come peces.",
+     "Es omnívoro."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "Los animales que comen solo plantas son…",
+    "pasos": [
+     "…___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "Tu lista",
+    "planteo": "Escribí un herbívoro, un carnívoro y un omnívoro."
+   },
+   "tip": {
+    "titulo": "Mirá los dientes",
+    "texto": "Los dientes cuentan qué come un animal."
+   },
+   "ojo": [
+    "Las personas somos omnívoras.",
+    "No todos los consumidores comen lo mismo."
+   ],
+   "resumen": [
+    {
+     "titulo": "Herbívoros",
+     "texto": "Plantas."
+    },
+    {
+     "titulo": "Carnívoros",
+     "texto": "Animales."
+    },
+    {
+     "titulo": "Omnívoros",
+     "texto": "De todo."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Colmillo",
+     "significado": "Diente filoso y puntiagudo."
+    },
+    {
+     "palabra": "Moler",
+     "significado": "Romper en pedacitos."
+    }
+   ],
+   "carpeta": [
+    "TARJETA 1: LA OVEJA COME SOLO PASTO. ¿QUÉ ES?",
+    "TARJETA 2: EL ZORRO COME CONEJOS. ¿QUÉ ES?",
+    "UN ANIMAL TIENE DIENTES PLANOS Y COLMILLOS. ¿QUÉ ES?",
+    "LEO DICE QUE LAS PERSONAS SOMOS CARNÍVORAS. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "HERBÍVORO",
+     "herbívoro",
+     "Herbívoro",
+     "HERBIVORO",
+     "herbivoro",
+     "Herbivoro",
+     "HERBÍVORA",
+     "herbívora",
+     "Herbívora",
+     "HERBIVORA",
+     "herbivora",
+     "Herbivora",
+     "ES HERBÍVORA",
+     "es herbívora",
+     "Es herbívora",
+     "ES HERBIVORA",
+     "es herbivora",
+     "Es herbivora"
+    ],
+    [
+     "CARNÍVORO",
+     "carnívoro",
+     "Carnívoro",
+     "CARNIVORO",
+     "carnivoro",
+     "Carnivoro",
+     "ES CARNÍVORO",
+     "es carnívoro",
+     "Es carnívoro",
+     "ES CARNIVORO",
+     "es carnivoro",
+     "Es carnivoro"
+    ],
+    [
+     "OMNÍVORO",
+     "omnívoro",
+     "Omnívoro",
+     "OMNIVORO",
+     "omnivoro",
+     "Omnivoro",
+     "ES OMNÍVORO",
+     "es omnívoro",
+     "Es omnívoro",
+     "ES OMNIVORO",
+     "es omnivoro",
+     "Es omnivoro"
+    ],
+    [
+     "NO",
+     "no",
+     "No"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "HERBÍVOROS.",
+    "solo": "Tu lista.",
+    "carpeta": [
+     "HERBÍVORA.",
+     "CARNÍVORO.",
+     "OMNÍVORO.",
+     "NO: SOMOS OMNÍVORAS."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "¿QUÉ COME CADA UNO?",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LOS CONSUMIDORES SE AGRUPAN SEGÚN LO QUE COMEN: SOLO PLANTAS, SOLO ANIMALES O DE TODO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "HERBÍVOROS: PLANTAS.",
+         "CARNÍVOROS: ANIMALES.",
+         "OMNÍVOROS: DE TODO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "dieta_tipo",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "dieta_tipo_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "LA PISTA DE LOS DIENTES",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "MIRANDO LA BOCA DE UN ANIMAL PODEMOS ADIVINAR QUÉ TIPO DE COMIDA PREFIERE."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "PLANOS PARA MOLER.",
+         "FILOSOS PARA DESGARRAR.",
+         "LOS DOS: COMEN DE TODO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "dientes_dieta",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "dientes_dieta_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "HERBÍVORO",
+      "definicion": "ES EL ANIMAL QUE COME SOLO PLANTAS.",
+      "ejemplo": "LA VACA 🐄."
+     },
+     {
+      "concepto": "CARNÍVORO",
+      "definicion": "ES EL ANIMAL QUE COME OTROS ANIMALES.",
+      "ejemplo": "EL LEÓN 🦁."
+     },
+     {
+      "concepto": "OMNÍVORO",
+      "definicion": "ES EL ANIMAL QUE COME PLANTAS Y ANIMALES.",
+      "ejemplo": "LAS PERSONAS Y EL OSO 🐻."
+     }
+    ]
+   }
+  },
+  "3": {
+   "estilo": "primeros",
+   "objetivo": "Vas a armar cadenas alimentarias con flechas.",
+   "vas_a_ver": [
+    "La cadena",
+    "Los eslabones",
+    "Las flechas"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "La cadena alimentaria",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Cadena alimentaria",
+       "texto": "Muestra quién come a quién."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Siempre empieza con un <b>productor</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Cada ser vivo de la cadena es un <b>eslabón</b>."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Una cadena",
+       "texto": "En el campo.",
+       "png_base64": "iVBORw0KGgoAAAANSUhEUgAAAa4AAAHvCAMAAAA7L8thAAAAYFBMVEX////+/v7//fL+/PH99uzv9vbo7Ofl29jzzMKz09m1w8P0qJl/q9JsrqtfqKdqo9//nI3/koKVn5uLl5NmoNxamtpKkNk3kpD/hnP/fGj/emZsfXs3TE8kOz8YgoAOfHsssC12AAAMyklEQVR42u2d23qiOhhAUWICAVuF2mrB9v3fcifhFJ1+Mzu0gPRb62KKCF78a/4DwUMUAQAAAAAAAAAAAAAAAAAAAADAWDY7mJzNT5japfu3j49PmJ6Pt7dcfkfaJn0jijM728uxtiSylhCW70bZSj+6JH162sPUPD112fG2G23rLVfxFuZBpvuPkb6kPfEtJYbzsttbX0/Bup6sLUn8ZkdbX2loKbRNC1tLkNtECRzobU5qQrcEsR05wsb5jTnlgxljuXKowwYN2+8I3EIDYvCwoamFC2JL2ya0dTFoLMU+tHnZMZ7WtWTzChrlbToStjXpeiNsS5GiC12ALkAXugBdgC50wap0iSQ7HA2C0K5AV/begq416Dqga126ztkBXWvRJYymBF1rmgzRhS5AF7rQhS5AF7rQhS5AF7rQtT5dibl3cra6uImyqhsoZBi64KeLoQ+6eK8GutCFLkAXutCFLkAXoAtdgC5AF7oAXYAudAG6AF3oAnQButAF6IJfrUsXLVr4e1R/gCorQ6nNHlHc0Hx3tyrs84VE1xwU1466cDtEbR9U7dOi6p9XW3m9wR6v+udLga45dTXx3+rGXRv88vpXXboeHlYCXbPoqoqirBsj222bLk2lE06LVrqozJPClr3KHuk29FbWLiuVdlZLdM2jy/x1kTf5YjOo7quhGizIrjvVvUyXe7Xsk1Shay5dLqvK5rG227LTdV/kPF11V0GbzRJdc+mK29DbP7LoNLhuVVeF/xOMgy4r8yrvtKNrcl1KNROebtKpqYjb7dDJrnUp/9Sl+8Nut9E1y2RYNd1IN5bU7SBfK3Q9lK5KNhddogl+2V8mt77Q9Ri6aoNZt4jboJsFi9K79DIp5maPbvC7611qGBLpXfNNhjetyrv0Ghypv0yGsTckomsmXbfLFma3rNSwMvWnrqLvaaU3JKJrJl3tEofFDfTWX10Wdk3jq97VrmqUzfOsasytqxpMVK64yS9qo6drq/w1wxhds+qyo0Md+5OerO7W6+90DQfUD9q4fpkupbVWX2zHZtveAhO6KO3trqEv2Se8LiV1WZXD3TJ0AbrQhS50AbrQhS50AbrQhS50AbrQhS50AbrQhS50AbrQhS50AbrQhS50AbrQhS50AboAXegCdAG60AXoAnShC9AF6EIXoAvQhS54TF1Pn58fhG0p9Ahdn4K4LUQeqmtvTlDEbSFsssgQXbZ65sRtGeIPMzlsQnTtPpk1FkOZ4O+jKHA0/JREbhH2oa0rimy3eyJySyBNLfzchena2XNSYjc/4i28FkaRnf0/NdGbPbfsWPixC9W1sZI/n1RMBOdMLW2rWmjncuXQ+fp826dKihimRkqln5ysTx1Fo33BzHyMsmXqYfpB8GbnSUZj2aVPGJuTtzzdRN9hI3W+f4LJ2e/zdBcBAAAAAAAAAAAAAAAAAAAAwGrYqOxwPF9gcs7nY5aIb8lKDud3mJNjNtqYOBC++Tkn495pqC7N+Zfj8QDTc+wq2WEz2tbZ1FM+GDLX50+Sw2WkL3F2icnnhWY2lllfWbAue9qZxJqfxPaf0HlDuJMI3gLYRDmMSK6E0C1SD20bCkyvI8m1aDlMgmvhgcAtlF7B1TChFi6IKW3nTWjrohYuOWwENS+z/HThkmvJ5qUCdZ0J22pmjSO6VqbrSNjQBehCF7rQBehCF7p+ny4WPVaiK1bmDW2X98v5wHsDVqArGd5ldWAdeE26uCm2Bl2XLDEF0fnirtjD68pEf1vmPSO6KxnkFbpWp4tiuBZdGe9FXJGu5EItXI8uZ+tIcq1DF7bWpMvZYk1jHbri5pKLFcNV6Go+BcuUsQ5d4mgneC64VqLLVULzxQIOcmwVuliSRxdMsiLvQQvjrTXoQhe6AF2ALnQBugBd6AJ0AbrQBegCdKEL0AXoQhegC9CFLkAX/GJdUpdVVWq57b6QpTCPC91+tkIWBuU2dVHobk+Dfajav1+8FLp+XlZ1bakaJ3X7sG4c6OEpu9P6ufbU7QHV3UuVAl2ToOqb2G+LwcW16HVd9f/QJYeXulYCXVPklgtxpbWu6i7217rQRd1JanTV8Z2uylF6umKXW6V5pSEf0fWz2NDWTWcSRfvYZYaovORpzXm66uElOl26z8JhC10/m1x9zWtLo32sbjZt7E2q1eJfuqzfcvhPUKHrx3EuvDZTeCbqxqSzUbtNvxhqhxp0CS+l9K1QdP0QxV0alN7jNlucDe2s/jlqFIMul6jSS1J0zaqr3XY2Ypdef9Xl9gpPl0DXUtll/63ln5OhvtPlZ1eMrjl7V+X1LtfJyr+OGvSumSZD/c/JsKmJNZPho1131d11l7votRfHvo1/X3cprrumX4MySxG69FY1dLs04bWmdsC4612VHA4QLvvMS5WsakzXvf7PmmHVJeL9ZHj1dPnLj2YuQdc0+fU/VuSrvpl9oav4YkW+YkV+OmGFLWvtPS3Ttew9K3PTSgz3u3R3u+v+flchbkaM7qW43/WgGD+POFeg62vKpvbF6FqPrkpu0bUKCtvltry1BtCFLnShC9CFLnShC9AF6EIXoAvQhS5AF6ALXYAuQBe6AF2ALnQBugBd6AJ0AbrQBegCdKEL0AXoQhegC35Y15mwrUbX4f39QthWoyszJ8TEbUFdIlSXIm4LkYXqculI3JYhPpvJYROiS1ze3w8EbhmUyZUsigJHw4sgcovVwiRMl62GGZFbAnG2qRKmy1bDC91ric51CK+FTXrha4HcsqUwNLmiaGO6l7FM/5o3tZLze3jncuXQ+Xo/ZonA2RymhEgyJ+s92USjfVkuZ5iaSx/sUbZMPUz6l4DZOIpoLCI5YGxOztnI1BpSLMmyA0xPZqaE77kCAAAAAAAAAAAAAAAAAAAAgDnZ7NL8+fkEk/PynOfp7luyZH56hTl5Hm9slxO++Tml4969JrvMMnkK09MXsnwz2tbJ1FM+bjDThxpk+jzW1+7kEpNva5gX6RpQGqzLnnaSxG/2FEutr9B5Q9qTsLWEL5soeaAu6zgldot83PUUnl6259G3liEN7l47m5AEbqFxI7gaUguX7F4vZsrbhM6FDBpLkYc2r5zWtXDzkoGTxomwrWbWMLpeCBu6AF3oQhe6AF3oQhe6AF3o+reuOMkOR/MNfOabKVmoenxdwvtCN75IdE268LUCXRdTBs3XHDbfG0t0H713ieHXBNC1mskwQdeadDVfUE90H1+XMr3rwO84rEXXoZkLD9hak64LP7qxCl12WePCddeaRg33Wzj8yNdqJkP7G4n8GvZ6VuStLn4N+9F1JcK7TCa7Hl3X8WKXDJPsQu9ahS5W5Feq64Ctx7+BkmT2ZvL5kPE787xXA9CFLkAXoAtdgC5AF7oAXYAudAG6AF3oAnQButAF6AJ0oQvQBb9al9I+zb5YFWVZaHl3iOreAdkdrbyvbBHanSPQNSnF1aNubNTtw6oRVvbPtzvq/vii1SOKdl9dCnTNqqv0Hqv7HfJGlxHY2Kqu90rRNQm6anAKys5fVRRlr8du1e0RRaerO8UJrdpzqsEguqZEOAWmF0m7UdqmpOpWT9mIjKvORd1ocofadqev7Ya3ha4JcSpq0SZXLfo6WQ+63GNfl0sq3f5tc6p60PT6XbqKvlFVrRuDbItdp6v0i6HZH3fa6iGlbHrVMbqmbWBDDesq4HbQYDVVWpc3o0ahdZdJou9hpoLabYmuSa+9vI7jZYqvq5361N0g78Z26enyt9E1Cc10sf23ru6iatDljhT3usiuKYfCqh0Kt3e9S3i9qyqra/9MPezQ2z9715XeNSFV35P8cdAbG9pRQ/dJVA8a3RDpjYMlk+FcQ+HQx4qbGtlNhvfXXaIbSwaRiuuuGYbCul3aqES7QlFq5VYOncdOV++iG+C7azQ30deFUm7lsBbomrQUDojb9b8mUTpdfXp1uvr0UvX9OiO6ZtK1FeVd5Htdqi16na5hCURWj73C+3uKYeHT1DFZ2MJY6ng4RPtb9kjZ3DcxNE6VO6dQ3O8CdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdAG60AXoAnShC9AF6EIXoAvQhS5AF6ALXYAuQBe64HF15a+vJ8K2Jl2vMXFbUJcM1SWJ20LY6O9CdLl0JG7LEJ9MK9qE6NoZXTmBWwZpgx9FgaPh647IrWPSoBouyO4U2rqaasiwsUjnysNrYZNeJ3wtYys0uUx62ZR8TelfM48Zz6/hnWvw9ZqnkuvlefJql+YvTcw30Whftii+wOT00R5nK4o26SvMzouMxrJLn4nfnJzydBN9B1NQ8/wZpic3Y8L3XAEAAAAAAAAAAAAAAAAAAAAAAKyB/wA1Y95nSNYxqAAAAABJRU5ErkJggg=="
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Las flechas",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "La flecha va del que <b>es comido</b> al que <b>come</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Pasto ➜ conejo: el conejo come pasto."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "La flecha muestra hacia dónde pasa el alimento."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Otra cadena",
+       "texto": "En el jardín.",
+       "png_base64": "iVBORw0KGgoAAAANSUhEUgAAAa4AAAHvCAMAAAA7L8thAAAAYFBMVEX////+/v7//fL+/PH99ezv9vbo7efl29jzy8Ky09mxwsT/pZSstK5+qtJsrqtfqKdqo9//nI3/koKVn5uMlpNmoNxamtpKkNk3kpD/hnP/fGj/emZPY2MkOz8YgoAOfHusSqb8AAAMtElEQVR42u2d23qisBpAtUSCAbVKxlaL7fu/5c6BQ+zM7L1jh0PatW6KIL341/cfCKirFQAAAAAAAAAAAAAAAAAAAAAAPMp6A6Oz/hemNtv96/v7B4zP++vrTn5F2lq9EsWJne3zR23lyJpF2OYhW9v3LkkPhz2MzeHQZcfr5mFbppxmTzAN+Xb//qCv3J74uiWG07LZW1+HaF0HaysnfpOjrK9tbCm0TQtbc1DZRIkc6G1OKkI3B5kdOeLG+bU55Z0ZY75yqOIGDdvvCNxMA2L0sKGohTNiS9s6tnUxaMzFPrZ52TGe1jVn84oa5W06EraUdL0StrnYxo6G6EIXoAtd6EIXoAtd6EIXzKpLFOXxZGCdKgVd5VuLILToQte/1nUpj+hKRZcwmgp0pTQZogtdgC50oQtdgC50oQtdgC50oSs9XYW5d3KxuuxNFJQlsyJPhqEL/nUxDEEXz2qgC13oAnShC13oAnQButAF6AJ0oQvQBehCF6AL0IUuQBegC12ALvgZumRd16rfqvq9uml0JduXlTnUfQd0bRHomof6drtp78RsNW4rb24t2nuxr1t10u2v0LUYXfI20OSfdGm/G11L0SVcbtVS6V7MoEu0GiW6FqKr6nUou6XudNld9lWNroXoavo9/eagy22lUQ2/ra7GTXvaWxBBrQsNul2526HbpEPXLLqCyaIdNPJgDAx11a4OqiH/0LUEXSLQJQJdfiML3oKu6YuhtjT/O7u6rqVTuPT6GaOGuA2d6XPv0m2ja1IYNn78ZJg1YeHM0bWY6y71FF6BtbrUXZ+r0bUEXT6HdFX5v8Gqhq2FOhz60bWANcM8qHmNGHTlQQlslr8Q9WNW5IXuC577jvvMF8UqSKl6+Zde3/N+l1LKp0neb5ntykz2tWqvrZS/zpLhG8y2QtfyELVO5ZYJuvwyYRp3TNDV6WoUz2okUgxNF1MZj9YAugBd6AJ0AbrQBegCdKEL0AXoQhegC9CFLkAXoAtdgC5AF7oAXYAudAG6AF3oQhe6AF3oQhe6AF3oQhe6AF3fWNc2Rtfh4+OdsM2FekDXR0bcZqIy0Zcxuvb2BOI2EzZZ8hhdtnruids8ZO9mcljH6Np8MGvMhrS5slpFjoYfOZGbhX3spLFa7cwpByI3B7mphR+bOF0be44idtMjXuNr4WplZ398zZBbdix838TqWlvJHwfJ1dekqaVsVYvtXK4cOl8fr/utzEUGY5Pnsjo4WXHrhZ98wcS8P2TL1EOfmTAph3z1KJvtAWNTYlrPevUV1lLt9gcYnf1+t92sAAAAAAAAAAAAAAAAAAAAACAZ1rI4ni5XGJ3L5VQW4kuyivLyBlNyKh82JkrCNz2X4rEnDeXVn389nY4ljI3pOa2w4/phWxdTT/lgyFSfPynK64O+xMUlJp8XmtiYa0BltC572oXEmp7C9p/YeUO4kwjeDNhEOT6QXAWhm6Ue2jYUmV4nk1z0rfnKYRFdC0sCN1N6RQ8bBbVwRkxpu6xjWxeDxpzDhojUReuatXlFfUHe0aQjYUtm1jihKzFdJ8KGLkAXutCFLkAXutD1/XSx6JGIrsw8e3i5vl3Ncxw4W76uYnjK6sg6cEq63o4Ed/m6rmUhC//QKHfFFq+rffSwRFdKg7x84xGB1HSRXanoKnkWMSFdxZVamI4uZ+tEcqWhC1sp6XK2WNNIQ1fmP9bCimESugQXyAnpEic7wWMrEV0ut8wXCziY5JPQxZI8umCMFfnw+wVoYTxagy50oQvQBehCF6AL0IUuQBegC12ALkAXugBdgC50AboAXegCdMH31iUrbVB5+7LyKNl+Gia3L9yWMlvyqdtrT6r7s9rzMnSNS65vLbWP9a1HO2HKbDXuSGO2qk8ntYf82243ha5xU6sZ9DTiXtdN/0WXDN5za/+RHs5A11gIZ0urSvfBdhvaRz//oy5vq6lUVTedLtHKy9E1IrUNsetHVbfV/s272va7Lh2UvbzNJ3v6UCzRNQ7NUMC6zU5b8zddTmT1h38kg1aGrjHmjD65fKI1gy7x12Lo8jD7/R813hm6xhs0gsirdm5wQ6LrSn8ZNTqvbrBvR/vaHaqWOmx8E10qGO1CXX6WqJ/+qEt3O5phGGxcKrocy9A1dXa1o9/Tf8+uQVfXtZqFXnp9895Vu1roIy//2rv8+K/bWbExhVEvtBp+p8mw/uNkqLvr5iED29zJhzle+XNEeNl8E+ia/rpLdON61tmR3azY9Ce1utSdrgpd465q1Erdr2rIrjiK7qq4VnW/QuhXNbTyZ+k2MT3LvPT6PmuGtz+tGcqnIL3y4C0yWM7tFxbzoQSKZS5EfZ8V+WGN1y/A97p8emXhWxr1+8JwI+8ut/TQDNE1jrBaN42uwvtdblv0W5nSujG3xLLPJ9VKfLoPJvu7Y+gCdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdAG60AXoAnShC9AF6Pohui6ELRldx7e3K2FLRldpTsiI24y6RKwuSdxmoozV5dKRuM1DdjGTwzpGl7i+vR0J3DxIkyvlahU5Gl4FkUtj0vDVsCRycyAuNlXidNlqeKV7zdG5yvha6NMLXzPklrUVm1yr1dp0L2OZ/jVtahWXt/jO5cqh8/V2KgvBBfMUpoQoSifrrVivHvZluV5gbK59sB+yZeph0f8LmIyTWD2KKI4Ym5JL+WBqDSlWlOURRqcszZTwNVcAAAAAAAAAAAAAAAAAAAAAMCXrzXb3/HyG0fn1vNttN1+Sle/OLzAlz48b2+wI3/Sct489vZZ3mWXyFManL2S79cO2zqae8nGDiT7UkG+fH/W1ObvE5MMn05K7BrSN1mVPO+fEb/IU21pfsfNGbk/C1hy+bKLsInVZx1tiN8vHXc/x6WV7Hn1rHrbR3WtjE5LAzTRuRFdDauGc3euXmfLWsXMhg8Zc7GKb147WNXPzyiMnjTNhS2bWMLp+ETZ0wf+BRBe6AF2ALnQBugBdP11XVhTHk/kGPvPNlCxULV+XCL7QjS9/TUkXvhLQdT0VhtJ/byzRXXrvEsMvq6ArmcmwQFdKuvwX1BPd5euSbe/idxyS0HX0c+ERWynpuvKjG0noKs2yxpXrrpRGDcEgn9RkaH8jkV/DTmdF3uri17CXrqsQwWUy2bV0Xadr6dYMr/SuJHSxIp+oriO2ln8DpSjtzeTLseR35nlWA9CFLkAXoAtdgC5AF7oAXYAudAG6AF3oAnQButAF6AJ0oWup6KaR6EpFV327SbIrFV3y1kiKIb0LXV9G1C1V953p0r0KXoTbtWpfqO60IBHzyjS9RqsMXaPpuvU0Xph2L1p5ld3fvrVxb2pd6OG01mBWf96DrjF1eV+Z365+05X7A+qzrnYuycI9FbpG1GWKmksdbatcq+43XW3y6EFXE5zmD2slq6Y3iK5xdIku/t3fPuCBrqY9IHpdOjgt772JJiig6BpJl8sqH/ZG9Vk06JJ2X90Xuk5XFfxtTaqg96FrJF21F2PDXrud2b0u60fJu5dddlXBa0vQ4tA1gi4pZdUWM18HdRfwXlfmtfZl0vcu7QqfaEulDkbICl1jT4ZGRJs+fTXsdbV7bA7W95OhFp2iOtBVo2tsXarXkXXtp9fV+ON591p/ulwju6bT1djFCLuskbmoG7qIV3eDn6Gb0l0xVHUT6mvHwYzeNf6oMQx1fdoEuqrwgB5GC9ldFAfjoLr7l+gaT1e4MuGyqNPV3B0QwyRYtwtT/mrLTpN5WBfRNaIuv8RRWdqYt7rcBFL1B6pBV34LyqaZFSt9Y1VjIl3BGob0ydLuCa6qPu/p0uupvh9a0DW6rnCk86Ng7axkw6qUPyEfdOW9HtVVzEXe3fweujJl6G5Q2e1OnTTbUviaKOyBp+BA7g8Pb/T/S9ZmdqwktydnQemFrq6j60/o8I4JupLQpQW60qBabCNC1xNPQqELXYAudKELXYAudKELXYAudKELXYAudKELXYAudKELXYAudKELXYAudKELXYAudKELXYAudKELXYAudKELXYCun842Vtfu5eVM2FLS9ZIRtxl15bG6cuI2Ezb6mxhdLh2J2zxkZ9OK1jG6NkbXjsDNQ26Dv1pFjoYvGyKXxqRBNZyRzTm2dflqyLAxS+faxddCn15nfM1jKza5THrZlHzZ0r8mHjOeX+I71+DrZbfNuV6eJq82290vH/P16mFftij+gtHpo/2yfcTWarXevsDk/MpXj7LZPhO/KTnvHkytwdhut3uG8dmZMeFrrgAAAAAAAAAAAAAAAAAAAAAAAFLgP+2B6U2uLTXhAAAAAElFTkSuQmCC"
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Para practicar",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Mirá las tarjetas. Las vas a usar en la carpeta."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "La cadena de la laguna",
+       "texto": "Pensá en cada una.",
+       "png_base64": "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"
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "El jardín",
+    "planteo": "¿Cómo es la cadena?",
+    "pasos": [
+     "Hoja.",
+     "La come la oruga.",
+     "Al final, el pájaro."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "La cadena siempre empieza con un…",
+    "pasos": [
+     "…___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "Tu cadena",
+    "planteo": "Dibujá una cadena con tres eslabones y sus flechas."
+   },
+   "tip": {
+    "titulo": "Empezá por la planta",
+    "texto": "El primer eslabón es un productor."
+   },
+   "ojo": [
+    "La flecha no va al revés.",
+    "Cada eslabón es un ser vivo."
+   ],
+   "resumen": [
+    {
+     "titulo": "Cadena",
+     "texto": "Quién come a quién."
+    },
+    {
+     "titulo": "Primero",
+     "texto": "Un productor."
+    },
+    {
+     "titulo": "Flecha",
+     "texto": "Hacia el que come."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Eslabón",
+     "significado": "Cada parte de una cadena."
+    },
+    {
+     "palabra": "Algas",
+     "significado": "Plantitas que viven en el agua."
+    }
+   ],
+   "carpeta": [
+    "TARJETA 1: ALGAS, PEZ CHICO Y YACARÉ. ¿CON QUÉ EMPIEZA LA CADENA?",
+    "TARJETA 2: ¿QUIÉN COME AL PEZ CHICO?",
+    "DIBUJÁ UNA CADENA CON TRES ESLABONES Y SUS FLECHAS.",
+    "LEO DICE QUE LA CADENA EMPIEZA CON EL YACARÉ. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "ALGAS",
+     "algas",
+     "Algas",
+     "LAS ALGAS",
+     "las algas",
+     "Las algas",
+     "CON LAS ALGAS",
+     "con las algas",
+     "Con las algas"
+    ],
+    [
+     "YACARÉ",
+     "yacaré",
+     "Yacaré",
+     "YACARE",
+     "yacare",
+     "Yacare",
+     "EL YACARÉ",
+     "el yacaré",
+     "El yacaré",
+     "EL YACARE",
+     "el yacare",
+     "El yacare"
+    ],
+    [
+     "MI CADENA"
+    ],
+    [
+     "NO",
+     "no",
+     "No"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "PRODUCTOR.",
+    "solo": "Tu cadena.",
+    "carpeta": [
+     "CON LAS ALGAS.",
+     "EL YACARÉ.",
+     "TU CADENA.",
+     "NO: EMPIEZA CON LAS ALGAS."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "PASO A PASO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA ARMAR UNA CADENA ALIMENTARIA SE PONE PRIMERO A UNA PLANTA Y DESPUÉS A QUIEN SE LA COME."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL PRIMER ESLABÓN ES UN PRODUCTOR.",
+         "DESPUÉS, QUIEN LO COME.",
+         "Y ASÍ SIGUE."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "cadena_armar",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "cadena_armar_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "HACIA DÓNDE VA LA FLECHA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "ENTRE DOS ESLABONES SE DIBUJA UNA FLECHA QUE INDICA HACIA DÓNDE VIAJA EL ALIMENTO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "SALE DEL QUE ES COMIDO.",
+         "LLEGA AL QUE COME.",
+         "AL REVÉS ESTÁ MAL."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "flecha_sentido",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "flecha_sentido_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "CADENA ALIMENTARIA",
+      "definicion": "ES UN DIBUJO QUE MUESTRA QUIÉN COME A QUIÉN.",
+      "ejemplo": "PASTO ➜ CONEJO ➜ ZORRO 🔗."
+     },
+     {
+      "concepto": "ESLABÓN",
+      "definicion": "ES CADA SER VIVO DE LA CADENA.",
+      "ejemplo": "LA ORUGA ES UN ESLABÓN 🐛."
+     },
+     {
+      "concepto": "FLECHA",
+      "definicion": "VA DEL SER VIVO QUE ES COMIDO AL QUE LO COME.",
+      "ejemplo": "HOJA ➜ ORUGA ➡️."
+     }
+    ]
+   }
+  },
+  "4": {
+   "estilo": "primeros",
+   "objetivo": "Vas a descubrir qué pasa si falta un eslabón.",
+   "vas_a_ver": [
+    "Si falta uno",
+    "Todos dependen",
+    "Cuidar la cadena"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Si falta un eslabón",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Cadena del campo: pasto, conejo y zorro."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Si falta el <b>pasto</b>, los conejos no tienen qué comer."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Si faltan los <b>zorros</b>, hay demasiados conejos."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Y los conejos se comen todo el pasto."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Si falta el pasto",
+       "texto": "Cambia todo.",
+       "png_base64": "iVBORw0KGgoAAAANSUhEUgAAAa4AAAHvCAMAAAA7L8thAAAAYFBMVEX////+/v7//fL8+vDt8u/h3Njtzsa1zdD/pJSvtrGDqs1srqpfqKdqo97/mor/hnOVn5tooNlbmtyDj4xSl8xLkNlKkNk1kY//fGj/emZldHRGWVssQkYkOz8Tf34OfHs9JHFHAAAQD0lEQVR42u2d6XrbqhZAbQuCcSYavpykICfv/5ZXTBKSh1M5N9ZJvdaPWtYA7l7esIWadLUCAAAAAAAAAAAAAAAAAAAAAIBLWTcCvpv1/8OUUPdvHx+f8P18vL3t5FekrdUbpq7s7F5caku+Eb4FhO2ai2ypj5KkDw/38N08PJTseBMX2+qG02YD16ErFD4u9CXChW+KGF7Z2H3w9TBb10O0TPyujgq+1NyhMExa2FqCXUiUmQV9yElGwkVoQskxb/Zad5d8UGMsNxzOGw1FmO8I3ELlxuxiQzEWLkgY2tZzpy4KjaUI0Zdzy3imrqXQcyevkI6E7cfUGp2uN8KGLkAXutCFLkAXutCFLkAXutCFLkAXutCFLkAXutCFLkAXutCFLkAXutCFLkAXutCFLkAXutCFLkAXutCFLkAXutCFLkAXutCFLkAXutCFLkAXutCFLkAXutCFLkAXutCFLkBXotHWOWeNir/DWRljVH41MuwR3YauztcmoWVpIL5tjrUnzQhRHdcNui5A+n3Gh7e227Ddq9nnjY3sNlx1QX/+3idhKr7Rx9rT+xHhfF2Oe42u+blVRf9AV4zvaV37Nvpycdsda+9Ql6neGnTNRcfvuVLa+iO63Ald1hjXZsOiTepE3Z5M7SnbEXS2YcPK5M9pqaNjha6ZmJxDwcuhrnDomC6VxexFFtSPhmawUOa20EBb5Z4Ls1bjSj6jawa2mnamutro6ZSuJusMcZdtib2ZtDfWpfb9t0MOm+iaNRjuve3LvFqXaYOYU7pyvNNhV2I/bW+sy1Qp5RefvX6gLtEXaqkUr3VpG4J7TJeWUoXXtsnppEvsm0l7Y12l9VKhWHRdXsg3U12hitBnKsNgyMcqI5wZr6/bE2d1WXRdeJvsh8J6pCv86c/osmk2cjlXUonRqLq9Q12uyi4Gw8uGxHjz6g90haSxR3T5DhcXPeLRbsHCjc4a2js/d2l0XTgmHtUVXtoTpUZKpbYaGltx2N5Yl6Qy/GJlmBbyTunKlcNJXeNlCx3ak2d0bfr7rljiOO675t8mO6N1qNmjpomu7OOkLpeWODrymFna80MhUetSqWhMx1uJrgtWNeoVwKmulF6ndMlUzPfDojxob6KrTsdWs2Y4+yP78fr6VFde5Tuhy0wKc3PQ3lTXcIJXrMhfVBWabvXVlIU+reOKRHntfPVb+S/ZvS81hayOhW1VtdcMHaQDfRUSj8vNBl2ALnShC12ALnShC12ALnShC12ALnShC12ALnShC12ALnShC12ALnShC12ALnShC12ALnShC12ALnShC12ALnShC12ALnShC12ALnShC13wH9D18Pn5Qdh+kq7PhrgtxK6Lvpyj6z5cQNwWIiSLmKMrpOOOuC1D89FVDus5usQHtcZiyC5X7lermaXhpyByi3A/t9JYrcJs90DkliCMbB9inq5wzacidgvMXG/zx8KUXh/4un5uhbJwbnKtVusg+fOBav66slQY1ebOXHE4jL4+3+6VFNwxf/8YKKTcPURZl9jqfcGV+bjIVjcepsyEq/IgVpci1APGrsnbTq5XX2Et1e7+Ab6d+/udEisAAAAAAAAAAAAAAAAAAAAA+DGs5fbp6fkdvp3n56ftXfMlWXfb599wTZ63FxtrtoRvAWF3l/1LQ/mern9/fnrawnfTzTlZ2HZ9sa3nbjzl5w2u9WMNd9v3C301zzExieGVjcUJaDtbV7jsmcS6Pndh/pn7r69FuAhbSxAS5emC5GIkXGY8DNPQzHL+meRadDi8m1dohPmOwC2UXrOLjTvGwgXphrbn9dypi7FwyWKjmanrnbAtOXnN+gV5T106ErYfU2ugC12ALnShC12ALnShC12ALnShC12ALnShC12ALnShC12ALnShC12ALnShC12ALnShC12ALnShC12ALnShC12ALnShC12ALnShC12ALnShC12ALnShC12ALnShC12ALnShC11wC7qkDqRtEbdFt6UHut/Z3IRXFU/JewKNMtZZI/umhO7eW6PEtA+hx2fKcKJRpZ2hdZVbP9L90Ed3rf6DTv9OXWYfkJNtv+/p3orw6mN0w4EUGd3mE1yOXb9jb0Y9NKYc8PFK6fLbNp0XW2/jIZe7b4fuu/0yHJ80ddipviFddrPpJZ3QlST0uuxwRhtTQw47RrrEuK2NrFy4Xle65l90NW7Y76MvPey4JV1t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"
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Cuidar la cadena",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Quemar pastizales o cazar animales rompe la cadena."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Tirar basura al río también daña a los peces."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Cuidando cada eslabón, cuidamos <b>toda</b> la cadena."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Para cuidar",
+       "texto": "Todos podemos.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Para practicar",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Mirá las tarjetas. Las vas a usar en la carpeta."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "¿Qué pasa?",
+       "texto": "Pensá en cada una.",
+       "png_base64": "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"
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "Sin zorros",
+    "planteo": "¿Qué pasa?",
+    "pasos": [
+     "Hay muchos conejos.",
+     "Se comen el pasto.",
+     "Después pasan hambre."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "En una cadena, todos dependen de…",
+    "pasos": [
+     "…___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "Tu idea",
+    "planteo": "Escribí una forma de cuidar una cadena alimentaria."
+   },
+   "tip": {
+    "titulo": "Seguí las flechas",
+    "texto": "Mirá quién se queda sin comida."
+   },
+   "ojo": [
+    "Si falta uno, cambian todos.",
+    "Cazar animales rompe la cadena."
+   ],
+   "resumen": [
+    {
+     "titulo": "Eslabón",
+     "texto": "Si falta, todo cambia."
+    },
+    {
+     "titulo": "Dependen",
+     "texto": "Unos de otros."
+    },
+    {
+     "titulo": "Cuidar",
+     "texto": "Cada ser vivo."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Depender",
+     "significado": "Necesitar de otro."
+    },
+    {
+     "palabra": "Pastizal",
+     "significado": "Lugar con mucho pasto."
+    }
+   ],
+   "carpeta": [
+    "TARJETA 1: SI FALTA EL PASTO, ¿QUÉ LES PASA A LOS CONEJOS?",
+    "TARJETA 2: SI FALTAN LOS ZORROS, ¿HAY MÁS O MENOS CONEJOS?",
+    "ESCRIBÍ UNA FORMA DE CUIDAR UNA CADENA ALIMENTARIA.",
+    "LEO DICE QUE SI FALTA UN ESLABÓN NO PASA NADA. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
+   ],
+   "carpeta_nivel": [
+    "analizar",
+    "analizar",
+    "analizar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "NO TIENEN QUÉ COMER",
+     "no tienen qué comer",
+     "No tienen qué comer",
+     "NO TIENEN QUE COMER",
+     "no tienen que comer",
+     "No tienen que comer",
+     "PASAN HAMBRE",
+     "pasan hambre",
+     "Pasan hambre",
+     "SE MUEREN",
+     "se mueren",
+     "Se mueren",
+     "HAY MENOS",
+     "hay menos",
+     "Hay menos"
+    ],
+    [
+     "MÁS",
+     "más",
+     "Más",
+     "MAS",
+     "mas",
+     "Mas",
+     "HAY MÁS",
+     "hay más",
+     "Hay más",
+     "HAY MAS",
+     "hay mas",
+     "Hay mas",
+     "MÁS CONEJOS",
+     "más conejos",
+     "Más conejos",
+     "MAS CONEJOS",
+     "mas conejos",
+     "Mas conejos"
+    ],
+    [
+     "MI IDEA"
+    ],
+    [
+     "NO",
+     "no",
+     "No"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "TODOS.",
+    "solo": "Tu idea.",
+    "carpeta": [
+     "NO TIENEN QUÉ COMER.",
+     "MÁS.",
+     "POR EJEMPLO: NO CAZAR.",
+     "NO: CAMBIAN TODOS."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "SI FALTA UNO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EN UNA CADENA, CADA SER VIVO NECESITA AL OTRO: SI DESAPARECE UNO, LOS DEMÁS TAMBIÉN CAMBIAN."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "SIN PASTO, POCOS CONEJOS.",
+         "SIN ZORROS, DEMASIADOS.",
+         "TODOS DEPENDEN."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "falta_eslabon",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "falta_eslabon_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "CUIDAR LA CADENA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "ALGUNAS COSAS QUE HACEMOS LAS PERSONAS PUEDEN ROMPER UNA CADENA SIN QUE NOS DEMOS CUENTA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "QUEMAR O TALAR.",
+         "CAZAR.",
+         "ENSUCIAR EL AGUA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "eslabon_cuidar",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "eslabon_cuidar_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "DEPENDER",
+      "definicion": "ES NECESITAR DE OTRO PARA VIVIR.",
+      "ejemplo": "EL ZORRO DEPENDE DEL CONEJO 🦊."
+     },
+     {
+      "concepto": "EQUILIBRIO",
+      "definicion": "ES CUANDO CADA ESLABÓN ESTÁ EN SU LUGAR Y LA CADENA FUNCIONA.",
+      "ejemplo": "NI MUCHOS NI POCOS CONEJOS ⚖️."
+     },
+     {
+      "concepto": "CUIDAR",
+      "definicion": "CUIDANDO CADA SER VIVO CUIDAMOS TODA LA CADENA.",
+      "ejemplo": "NO CAZAR NI ENSUCIAR 💚."
+     }
+    ]
+   }
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿PRODUCTOR O CONSUMIDOR?",
+    "o": {
+     "elementos": [
+      "🌾 PASTO",
+      "🌳 ÁRBOL",
+      "🐄 VACA",
+      "🦊 ZORRO"
+     ],
+     "categorias": [
+      "PRODUCTOR",
+      "CONSUMIDOR"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🌾 PASTO": "PRODUCTOR",
+      "🌳 ÁRBOL": "PRODUCTOR",
+      "🐄 VACA": "CONSUMIDOR",
+      "🦊 ZORRO": "CONSUMIDOR"
+     }
+    },
+    "e": "LAS PLANTAS FABRICAN SU ALIMENTO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "¿QUÉ NECESITA LA PLANTA PARA FABRICAR SU ALIMENTO? ELEGÍ TODOS.",
+    "o": [
+     "☀️ LUZ",
+     "💧 AGUA",
+     "💨 AIRE",
+     "🍕 PIZZA"
+    ],
+    "r": {
+     "correctas": [
+      "☀️ LUZ",
+      "💧 AGUA",
+      "💨 AIRE"
+     ]
+    },
+    "e": "NO COME COMO NOSOTROS.",
+    "n": "recordar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[problema]] NINA GUARDA UNA PLANTA EN UN ARMARIO OSCURO. ¿QUÉ PASA?",
+    "o": [
+     "NO PUEDE FABRICAR SU ALIMENTO",
+     "CRECE MÁS RÁPIDO",
+     "NO LE PASA NADA"
+    ],
+    "r": {
+     "correcta": "NO PUEDE FABRICAR SU ALIMENTO"
+    },
+    "e": "LE FALTA LA LUZ.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LEO HABLÓ DE PRODUCTORES. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EL PASTO ES PRODUCTOR",
+      "LAS PLANTAS COMEN COMO LOS ANIMALES",
+      "LA VACA ES CONSUMIDORA"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "FABRICAN SU ALIMENTO.",
+    "n": "error"
+   }
+  ],
+  "2": [
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA ANIMAL CON LO QUE ES.",
+    "o": {
+     "izquierda": [
+      "🐄 VACA",
+      "🦁 LEÓN",
+      "🐻 OSO"
+     ],
+     "derecha": [
+      "HERBÍVORO",
+      "CARNÍVORO",
+      "OMNÍVORO"
+     ]
+    },
+    "r": {
+     "pares": {
+      "🐄 VACA": "HERBÍVORO",
+      "🦁 LEÓN": "CARNÍVORO",
+      "🐻 OSO": "OMNÍVORO"
+     }
+    },
+    "e": "PENSÁ EN LO QUE COME.",
+    "n": "aplicar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿QUÉ DIENTES TIENE?",
+    "o": {
+     "elementos": [
+      "🐄 VACA",
+      "🐑 OVEJA",
+      "🦁 LEÓN",
+      "🦊 ZORRO"
+     ],
+     "categorias": [
+      "PLANOS",
+      "COLMILLOS"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🐄 VACA": "PLANOS",
+      "🐑 OVEJA": "PLANOS",
+      "🦁 LEÓN": "COLMILLOS",
+      "🦊 ZORRO": "COLMILLOS"
+     }
+    },
+    "e": "PLANOS PARA MOLER, COLMILLOS PARA DESGARRAR.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "LAS PERSONAS COMEMOS DE TODO: SOMOS ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "OMNÍVOROS",
+       "OMNIVOROS",
+       "omnívoros",
+       "omnivoros",
+       "OMNÍVORAS",
+       "OMNIVORAS"
+      ]
+     ]
+    },
+    "e": "TENEMOS DIENTES PLANOS Y COLMILLOS.",
+    "n": "recordar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LEO HABLÓ DE LO QUE COMEN. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "LA VACA ES HERBÍVORA",
+      "LAS PERSONAS SOMOS CARNÍVORAS",
+      "EL LEÓN ES CARNÍVORO"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "SOMOS OMNÍVORAS.",
+    "n": "error"
+   }
+  ],
+  "3": [
+   {
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ LA CADENA DEL CAMPO.",
+    "o": [
+     "🦊 ZORRO",
+     "🌾 PASTO",
+     "🐇 CONEJO"
+    ],
+    "r": {
+     "orden": [
+      "🌾 PASTO",
+      "🐇 CONEJO",
+      "🦊 ZORRO"
+     ]
+    },
+    "e": "EMPIEZA CON EL PRODUCTOR.",
+    "n": "aplicar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[linea]] ORDENÁ LA CADENA DEL JARDÍN.",
+    "o": [
+     "🐦 PÁJARO",
+     "🍃 HOJA",
+     "🐛 ORUGA"
+    ],
+    "r": {
+     "orden": [
+      "🍃 HOJA",
+      "🐛 ORUGA",
+      "🐦 PÁJARO"
+     ]
+    },
+    "e": "LA HOJA ES EL PRODUCTOR.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿CUÁL FLECHA ESTÁ BIEN?",
+    "o": [
+     "PASTO ➜ CONEJO",
+     "CONEJO ➜ PASTO"
+    ],
+    "r": {
+     "correcta": "PASTO ➜ CONEJO"
+    },
+    "e": "VA HACIA EL QUE COME.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LEO HABLÓ DE LAS CADENAS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EMPIEZA CON UN PRODUCTOR",
+      "LA CADENA EMPIEZA CON EL YACARÉ",
+      "CADA SER VIVO ES UN ESLABÓN"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "EMPIEZA CON LAS ALGAS.",
+    "n": "error"
+   }
+  ],
+  "4": [
+   {
+    "t": "matching",
+    "p": "[[causas]] UNÍ CADA CAMBIO CON LO QUE PASA.",
+    "o": {
+     "izquierda": [
+      "❌🌾 FALTA EL PASTO",
+      "❌🦊 FALTAN LOS ZORROS",
+      "🧪 SE ENSUCIA EL RÍO"
+     ],
+     "derecha": [
+      "LOS CONEJOS PASAN HAMBRE",
+      "HAY MUCHÍSIMOS CONEJOS",
+      "LOS PECES SE QUEDAN SIN COMIDA"
+     ]
+    },
+    "r": {
+     "pares": {
+      "❌🌾 FALTA EL PASTO": "LOS CONEJOS PASAN HAMBRE",
+      "❌🦊 FALTAN LOS ZORROS": "HAY MUCHÍSIMOS CONEJOS",
+      "🧪 SE ENSUCIA EL RÍO": "LOS PECES SE QUEDAN SIN COMIDA"
+     }
+    },
+    "e": "TODOS DEPENDEN.",
+    "n": "analizar"
+   },
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿CUIDA O ROMPE LA CADENA?",
+    "o": {
+     "elementos": [
+      "🌱 PLANTAR ÁRBOLES",
+      "🗑️ NO ENSUCIAR EL RÍO",
+      "🔥 QUEMAR PASTIZALES",
+      "🎯 CAZAR ZORROS"
+     ],
+     "categorias": [
+      "CUIDA",
+      "ROMPE"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🌱 PLANTAR ÁRBOLES": "CUIDA",
+      "🗑️ NO ENSUCIAR EL RÍO": "CUIDA",
+      "🔥 QUEMAR PASTIZALES": "ROMPE",
+      "🎯 CAZAR ZORROS": "ROMPE"
+     }
+    },
+    "e": "CUIDANDO CADA ESLABÓN, CUIDAMOS LA CADENA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[problema]] EN UN CAMPO NO QUEDAN ZORROS. ¿QUÉ PASA CON EL PASTO?",
+    "o": [
+     "SE LO COMEN TODO",
+     "CRECE MÁS",
+     "NO CAMBIA"
+    ],
+    "r": {
+     "correcta": "SE LO COMEN TODO"
+    },
+    "e": "HAY MUCHÍSIMOS CONEJOS.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "LEO DICE QUE SI FALTA UN ESLABÓN NO PASA NADA. ¡NO! EN UNA CADENA, TODOS ___ UNOS DE OTROS.",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "DEPENDEN",
+       "dependen",
+       "Dependen"
+      ]
+     ]
+    },
+    "e": "SI FALTA UNO, CAMBIAN TODOS.",
+    "n": "error"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] ¿CON QUÉ EMPIEZA UNA CADENA ALIMENTARIA?",
+    "o": [
+     "UN PRODUCTOR",
+     "UN CARNÍVORO",
+     "UN OMNÍVORO"
+    ],
+    "r": {
+     "correcta": "UN PRODUCTOR"
+    },
+    "e": "UNA PLANTA.",
+    "n": "recordar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:5,0,h,9;3,1,v,9;0,7,v,7;2,5,v,6]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) FABRICA SU ALIMENTO ___ 2) COME OTROS ANIMALES ___ 3) CADA SER VIVO DE LA CADENA ___ 4) VA HACIA EL QUE COME ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "PRODUCTOR",
+       "productor"
+      ],
+      [
+       "CARNIVORO",
+       "carnivoro"
+      ],
+      [
+       "ESLABON",
+       "eslabon"
+      ],
+      [
+       "FLECHA",
+       "flecha"
+      ]
+     ]
+    },
+    "e": "PRODUCTOR, CARNÍVORO, ESLABÓN Y FLECHA.",
+    "n": "recordar"
+   },
+   {
+    "t": "short_answer",
+    "p": "[[armar:PASTO:🌾]] PLANTA QUE COMEN LA VACA Y EL CONEJO. ES EL… ARMÁ LA PALABRA.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "PASTO",
+      "pasto",
+      "Pasto",
+      "EL PASTO",
+      "el pasto",
+      "El pasto"
+     ]
+    },
+    "e": "ES UN PRODUCTOR.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "HOJA ➜ ORUGA ➜ PÁJARO. SI FALTAN LAS ORUGAS, ¿QUÉ LE PASA AL PÁJARO?",
+    "o": [
+     "SE QUEDA SIN COMIDA",
+     "COME MÁS",
+     "NO LE PASA NADA"
+    ],
+    "r": {
+     "correcta": "SE QUEDA SIN COMIDA"
+    },
+    "e": "LA ORUGA ERA SU ALIMENTO.",
+    "n": "analizar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "¿QUÉ ES UN PRODUCTOR?",
+    "o": [
+     "FABRICA SU ALIMENTO",
+     "COME OTROS ANIMALES",
+     "COME DE TODO"
+    ],
+    "r": {
+     "correcta": "FABRICA SU ALIMENTO"
+    },
+    "e": "COMO LAS PLANTAS.",
+    "n": "recordar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "classify",
+    "p": "¿PRODUCTOR O CONSUMIDOR?",
+    "o": {
+     "elementos": [
+      "LECHUGA",
+      "ÁRBOL",
+      "CONEJO",
+      "PÁJARO"
+     ],
+     "categorias": [
+      "PRODUCTOR",
+      "CONSUMIDOR"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "LECHUGA": "PRODUCTOR",
+      "ÁRBOL": "PRODUCTOR",
+      "CONEJO": "CONSUMIDOR",
+      "PÁJARO": "CONSUMIDOR"
+     }
+    },
+    "e": "LAS PLANTAS FABRICAN.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "LEO DICE QUE LAS PLANTAS COMEN COMO LOS ANIMALES. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, FABRICAN SU ALIMENTO",
+     "SÍ, COMEN IGUAL",
+     "NO, NO NECESITAN NADA"
+    ],
+    "r": {
+     "correcta": "NO, FABRICAN SU ALIMENTO"
+    },
+    "e": "CON LUZ, AGUA Y AIRE.",
+    "n": "error"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "matching",
+    "p": "UNÍ CADA GRUPO CON LO QUE COME.",
+    "o": {
+     "izquierda": [
+      "HERBÍVORO",
+      "CARNÍVORO",
+      "OMNÍVORO"
+     ],
+     "derecha": [
+      "PLANTAS",
+      "ANIMALES",
+      "DE TODO"
+     ]
+    },
+    "r": {
+     "pares": {
+      "HERBÍVORO": "PLANTAS",
+      "CARNÍVORO": "ANIMALES",
+      "OMNÍVORO": "DE TODO"
+     }
+    },
+    "e": "TRES GRUPOS.",
+    "n": "recordar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "UN ANIMAL TIENE COLMILLOS FILOSOS. ¿QUÉ ES?",
+    "o": [
+     "CARNÍVORO",
+     "HERBÍVORO",
+     "PRODUCTOR"
+    ],
+    "r": {
+     "correcta": "CARNÍVORO"
+    },
+    "e": "DESGARRA CARNE.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "LEO DICE QUE LAS PERSONAS SOMOS CARNÍVORAS. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, SOMOS OMNÍVORAS",
+     "SÍ, SOLO CARNE",
+     "NO, SOLO PLANTAS"
+    ],
+    "r": {
+     "correcta": "NO, SOMOS OMNÍVORAS"
+    },
+    "e": "COMEMOS DE TODO.",
+    "n": "error"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "ordering",
+    "p": "ORDENÁ LA CADENA DE LA LAGUNA.",
+    "o": [
+     "YACARÉ",
+     "ALGAS",
+     "PEZ CHICO"
+    ],
+    "r": {
+     "orden": [
+      "ALGAS",
+      "PEZ CHICO",
+      "YACARÉ"
+     ]
+    },
+    "e": "EMPIEZA CON EL PRODUCTOR.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "PASTO ➜ CONEJO. ¿QUÉ QUIERE DECIR LA FLECHA?",
+    "o": [
+     "EL CONEJO COME PASTO",
+     "EL PASTO COME CONEJOS",
+     "NO SE COMEN"
+    ],
+    "r": {
+     "correcta": "EL CONEJO COME PASTO"
+    },
+    "e": "VA HACIA EL QUE COME.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "fill_blank",
+    "p": "COMPLETÁ: CADA SER VIVO DE LA CADENA ES UN ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "ESLABÓN",
+       "ESLABON",
+       "eslabón",
+       "eslabon"
+      ]
+     ]
+    },
+    "e": "COMO LA ORUGA.",
+    "n": "recordar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "SI FALTA EL PASTO, ¿QUÉ LES PASA A LOS CONEJOS?",
+    "o": [
+     "PASAN HAMBRE",
+     "COMEN MÁS",
+     "NO CAMBIA NADA"
+    ],
+    "r": {
+     "correcta": "PASAN HAMBRE"
+    },
+    "e": "NO TIENEN QUÉ COMER.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "SI FALTAN LOS ZORROS, ¿QUÉ PASA?",
+    "o": [
+     "HAY MUCHOS CONEJOS",
+     "HAY MÁS PASTO",
+     "NO PASA NADA"
+    ],
+    "r": {
+     "correcta": "HAY MUCHOS CONEJOS"
+    },
+    "e": "NADIE LOS COME.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "¿QUÉ ROMPE UNA CADENA ALIMENTARIA?",
+    "o": [
+     "CAZAR ANIMALES",
+     "PLANTAR ÁRBOLES",
+     "CUIDAR EL RÍO"
+    ],
+    "r": {
+     "correcta": "CAZAR ANIMALES"
+    },
+    "e": "FALTA UN ESLABÓN.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "LEO DICE QUE SI FALTA UN ESLABÓN NO PASA NADA. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, CAMBIAN TODOS",
+     "SÍ, NO PASA NADA",
+     "NO, SE ARREGLA SOLO"
+    ],
+    "r": {
+     "correcta": "NO, CAMBIAN TODOS"
+    },
+    "e": "TODOS DEPENDEN.",
+    "n": "error"
+   }
+  ]
+ ],
+ "actualizar_preguntas": true
+}
