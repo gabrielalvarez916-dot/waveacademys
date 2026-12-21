@@ -1,0 +1,137 @@
+{
+ "slug": "medio-nat3-m10-n4",
+ "step_id": "1ac5e3ab-a64b-425c-97bd-3b43e3373511",
+ "materia": "Ciencias Naturales 3",
+ "titulo": "Elijo materiales para una taza",
+ "sub": "Ciencias Naturales 3 · Misión 10 · Nivel 4",
+ "estilo": "primeros",
+ "escenas": [
+  {
+   "t": "historia",
+   "personaje": {
+    "nombre": "Nina",
+    "emoji": "👩‍🔬"
+   },
+   "lugar": "☕",
+   "lineas": [
+    "Nina quiere una taza nueva.",
+    "¿De qué material la hace?"
+   ],
+   "titulo": "ELIJO MATERIALES",
+   "sub": "para una taza",
+   "voz": [
+    "Nina quiere tomar *chocolate caliente*.",
+    "Va a diseñar su propia *taza*.",
+    "¿De qué material la hace?"
+   ]
+  },
+  {
+   "t": "pasos",
+   "titulo": "DISEÑO MI TAZA",
+   "items": [
+    {
+     "txt": "Pienso qué necesita",
+     "emoji": "❓"
+    },
+    {
+     "txt": "Elijo el material",
+     "emoji": "🧱"
+    },
+    {
+     "txt": "Le pongo manija",
+     "emoji": "✋"
+    },
+    {
+     "txt": "La pruebo",
+     "emoji": "🧪"
+    }
+   ],
+   "voz": [
+    "Nina sigue estos pasos.",
+    "Primero piensa qué *necesita* la taza.",
+    "Después elige el *material*.",
+    "Le pone una *manija*.",
+    "¡Y la *prueba*!"
+   ]
+  },
+  {
+   "t": "pistas",
+   "problema": "¿Qué material elige?",
+   "pistas": [
+    "No quema la mano",
+    "Aguanta lo caliente",
+    "Es de barro cocido"
+   ],
+   "respuesta": "¡La cerámica! 🍵",
+   "voz": [
+    "Un desafío: ¿qué material elige?",
+    "Pista uno: no quema la *mano*.",
+    "Pista dos: aguanta lo *caliente*.",
+    "Pista tres: es de *barro* cocido.",
+    "¡La *cerámica*!"
+   ]
+  },
+  {
+   "t": "dilema",
+   "situacion": "Leo quiere una taza de metal fino",
+   "emoji": "🥫",
+   "a": {
+    "txt": "Taza de metal fino",
+    "consecuencia": "¡Se quema la mano!",
+    "emoji": "😣"
+   },
+   "b": {
+    "txt": "Taza de cerámica",
+    "consecuencia": "Toma tranquilo",
+    "emoji": "😊"
+   },
+   "voz": [
+    "Leo quiere una taza de *metal* fino.",
+    "Con chocolate caliente, ¡se quemaría la mano!",
+    "Con *cerámica*, toma tranquilo."
+   ]
+  },
+  {
+   "t": "pregunta",
+   "pregunta": "Para una olla que hierve agua, ¿qué material?",
+   "opciones": [
+    "METAL",
+    "PAPEL"
+   ],
+   "correcta": 0,
+   "voz": [
+    "Ahora vos: ¿y para una *olla*?",
+    "Ahí sí queremos que pase el calor.",
+    "¡De *metal*!"
+   ]
+  },
+  {
+   "t": "resumen",
+   "items": [
+    [
+     "PENSAR",
+     "qué necesita"
+    ],
+    [
+     "ELEGIR",
+     "el mejor material"
+    ],
+    [
+     "PROBAR",
+     "antes de usar"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   },
+   "voz": [
+    "Repasemos lo que aprendimos.",
+    "Primero *pensamos* qué necesita el objeto.",
+    "Después *elegimos* el mejor material.",
+    "Y lo *probamos* antes de usarlo.",
+    "¡Muy bien! Ahora, *a practicar*."
+   ]
+  }
+ ]
+}

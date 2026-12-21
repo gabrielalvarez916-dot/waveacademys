@@ -4365,6 +4365,102 @@
     cajas(el, api, function () { var it = mezclar(CH9.filter(function (x) { return !x[2]; })).slice(0, 3).concat(mezclar(CH9.filter(function (x) { return x[2]; })).slice(0, 3)); return { tit: '¿CUIDA O DAÑA LOS HUESOS Y MÚSCULOS?', cajas: CHC9, items: mezclar(it).map(function (x, i) { return { v: 'h' + i, t: x[0] + ' ' + x[1], c: x[2] }; }) }; }); otro(el);
   } };
 
+  // ================= NATURALES 3.º · misión 10: calor y materiales =================
+  var CU10 = [['🥄', 'DE METAL', 1], ['🪵', 'DE MADERA', 0], ['🍴', 'DE PLÁSTICO', 0]];
+  M.conduce_cuchara = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('c', 'Cuchara', CU10.map(function (x, i) { return [i, x[0] + ' ' + x[1]]; }), 0), function (o) { var c = CU10[+(o.c || 0)] || CU10[0], si = c[2];
+      return [{ vis: '<div class="md-emo">🍲♨️</div>', txt: 'NINA PONE UNA CUCHARA ' + c[1] + ' EN LA SOPA CALIENTE.' },
+        { vis: '<div class="md-emo">🍲' + c[0] + '</div>' + card('⏳ ESPERA UN RATO'), txt: 'LA PUNTA QUEDA EN LA SOPA. NINA <b>ESPERA</b> UN RATO.' },
+        { vis: '<div class="md-emo">✋' + c[0] + '</div>' + card(si ? '🔥 ¡EL MANGO QUEMA!' : '🙂 EL MANGO SIGUE FRESCO'), txt: si ? 'TOCA EL MANGO: ¡ESTÁ <b>CALIENTE</b>!' : 'TOCA EL MANGO: SIGUE <b>FRESCO</b>.' },
+        { vis: '<div class="md-emo">🍲 ➜ ' + c[0] + (si ? ' ➜ 🔥' : ' ✋') + '</div>' + card(si ? '♨️ EL CALOR VIAJÓ POR LA CUCHARA' : '🛑 EL CALOR NO PASÓ'), txt: si ? 'EL CALOR <b>VIAJÓ</b> DE LA SOPA HASTA EL MANGO.' : 'EL CALOR CASI <b>NO PASA</b> POR ESTE MATERIAL.' },
+        { vis: fila(CU10.map(function (x) { return ficha(x[0], x[2] ? 'CONDUCE' : 'NO CONDUCE', x === c ? 'on' : ''); }).join('')) + card('🥄 EL METAL ES BUEN CONDUCTOR DEL CALOR'), txt: 'EL <b>METAL</b> CONDUCE EL CALOR; LA MADERA Y EL PLÁSTICO, NO.' }]; });
+  } };
+  M.conduce_cuchara_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, Q = [[0, 1], [0, 2], [1, 0], [2, 0]];
+    elegir(el, api, function () { var q = Q[N.rot(Q.length, u)], a = CU10[q[0]], b = CU10[q[1]], m = a[2] ? a : b; return { cons: 'NINA PONE UNA CUCHARA ' + a[1] + ' Y OTRA ' + b[1] + ' EN LA SOPA. ¿CUÁL SE CALIENTA HASTA EL MANGO?', html: '<div class="md-emo">🍲' + a[0] + b[0] + '</div>', ops: mezclar(['LA ' + a[1], 'LA ' + b[1]]), ok: 'LA ' + m[1], ayuda: 'EL METAL CONDUCE EL CALOR.', bien: '¡SÍ! LA ' + m[1] + '.' }; });
+  } };
+  var CO10 = [['🍳', 'SARTÉN DE HIERRO', 1], ['🥄', 'CUCHARA DE ACERO', 1], ['🫖', 'PAVA DE ALUMINIO', 1], ['🪙', 'MONEDA', 1], ['🪵', 'TABLA DE MADERA', 0], ['🧸', 'MUÑECO DE TELA', 0], ['🧶', 'OVILLO DE LANA', 0], ['🍴', 'TENEDOR DE PLÁSTICO', 0]];
+  var COC10 = ['🔥 BUEN CONDUCTOR', '🛑 MAL CONDUCTOR'];
+  M.conductor_lista = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var A = CO10.filter(function (x) { return x[2]; }), B = CO10.filter(function (x) { return !x[2]; });
+      return [{ vis: '<div class="md-emo">♨️➡️</div>', txt: 'EL CALOR PUEDE <b>VIAJAR</b> POR ADENTRO DE LOS MATERIALES.' },
+        { vis: card(COC10[0]), txt: 'SI EL CALOR PASA RÁPIDO, ES UN <b>BUEN CONDUCTOR</b>.' },
+        { vis: fila(A.map(function (x) { return ficha(x[0], x[1]); }).join('')) + card('🔩 LOS METALES'), txt: 'LOS <b>METALES</b> SON BUENOS CONDUCTORES: HIERRO, ACERO, ALUMINIO.' },
+        { vis: card(COC10[1]), txt: 'SI EL CALOR CASI NO PASA, ES UN <b>MAL CONDUCTOR</b>.' },
+        { vis: fila(B.map(function (x) { return ficha(x[0], x[1]); }).join('')) + card('🪵 MADERA, TELA, LANA Y PLÁSTICO'), txt: 'LA <b>MADERA</b>, LA TELA, LA LANA Y EL PLÁSTICO CONDUCEN MAL.' }]; });
+  } };
+  M.conductor_lista_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(CO10.filter(function (x) { return x[2]; })).slice(0, 3).concat(mezclar(CO10.filter(function (x) { return !x[2]; })).slice(0, 3)); return { tit: '¿EL CALOR PASA RÁPIDO?', cajas: COC10, items: mezclar(it).map(function (x, i) { return { v: 'c' + i, t: x[0] + ' ' + x[1], c: x[2] ? 0 : 1 }; }) }; }); otro(el);
+  } };
+  var MA10 = [['🍲', 'LA OLLA', 'METAL', 'PLÁSTICO'], ['🍳', 'LA SARTÉN', 'HIERRO', 'MADERA'], ['🫖', 'LA PAVA', 'ALUMINIO', 'PLÁSTICO'], ['🧤', 'LA AGARRADERA', 'TELA GRUESA', 'TELA GRUESA']];
+  M.aislante_mango = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    var A = MA10.slice(0, 3);
+    escena(el, sel('a', 'Objeto', A.map(function (x, i) { return [i, x[0] + ' ' + x[1].replace(/^LA /, '')]; }), 0), function (o) { var a = A[+(o.a || 0)] || A[0];
+      return [{ vis: '<div class="md-emo">' + a[0] + '🔥</div>', txt: a[1] + ' VA SOBRE EL FUEGO. ¿DE QUÉ ESTÁ HECHA?' },
+        { vis: '<div class="md-emo">' + a[0] + '</div>' + card('🔩 ' + a[2]), txt: 'ESTÁ HECHA DE <b>' + a[2] + '</b>: CONDUCE EL CALOR Y COCINA RÁPIDO.' },
+        { vis: '<div class="md-emo">✋' + a[0] + '</div>' + card('🛡️ MANGO DE ' + a[3]), txt: 'PERO SU <b>MANGO</b> ES DE ' + a[3] + '.' },
+        { vis: '<div class="md-emo">🔥 ➜ 🛑 ✋</div>' + card('🛡️ ' + a[3] + ': AISLANTE'), txt: 'EL ' + a[3] + ' NO DEJA PASAR EL CALOR: ES UN <b>AISLANTE</b>.' },
+        { vis: fila(['🪵 MADERA', '🍴 PLÁSTICO', '🧶 LANA', '📦 TELGOPOR'].map(function (x) { return ficha(x.split(' ')[0], x.split(' ')[1]); }).join('')) + card('🛡️ LOS AISLANTES NOS PROTEGEN DEL CALOR'), txt: 'GRACIAS AL AISLANTE NO NOS <b>QUEMAMOS</b> LA MANO.' }]; });
+  } };
+  M.aislante_mango_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, Q = [['EL MANGO DE UNA OLLA', '🪵 MADERA', ['🥄 ACERO', '🪙 COBRE']], ['UNA AGARRADERA PARA EL HORNO', '🧶 TELA GRUESA', ['🔩 HIERRO', '🫖 ALUMINIO']], ['UNA CAJA PARA LLEVAR HELADO', '📦 TELGOPOR', ['🔩 HIERRO', '🪙 COBRE']], ['EL MANGO DE UNA PAVA', '🍴 PLÁSTICO DURO', ['🥄 ACERO', '🫖 ALUMINIO']]];
+    elegir(el, api, function () { var q = Q[N.rot(Q.length, u)]; return { cons: '¿QUÉ MATERIAL CONVIENE PARA <b>' + q[0] + '</b>?', html: '<div class="md-emo">🛡️</div>', ops: mezclar([q[1]].concat(q[2])), ok: q[1], ayuda: 'BUSCÁ UN AISLANTE: NO DEJA PASAR EL CALOR.', bien: '¡SÍ! ' + q[1].slice(q[1].indexOf(' ') + 1) + ' ES AISLANTE.' }; });
+  } };
+  var HI10 = [['🧊', 'SIN ENVOLVER', 20], ['🧻', 'EN PAPEL DE ALUMINIO', 25], ['🧶', 'EN UNA BUFANDA DE LANA', 60]];
+  function barras10(n) { return '<div style="display:flex;align-items:flex-end;justify-content:center;gap:16px;height:150px;margin:6px 0">' + HI10.map(function (x, k) { return '<div style="text-align:center;width:74px"><div style="font-size:13px;font-weight:800">' + (k < n ? x[2] + ' MIN' : '') + '</div><div style="height:' + (k < n ? x[2] * 1.8 : 4) + 'px;background:' + (k < n ? '#5fa8d3' : '#ddd') + ';border-radius:6px 6px 0 0"></div><div style="font-size:26px">' + x[0] + '</div></div>'; }).join('') + '</div>'; }
+  M.hielo_envuelto = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🧊🧊🧊</div>', txt: 'NINA PRUEBA: TRES CUBITOS DE HIELO IGUALES. ¿CUÁL SE DERRITE <b>ÚLTIMO</b>?' }];
+      HI10.forEach(function (x, k) { P.push({ vis: barras10(k + 1), txt: (k + 1) + '. EL CUBITO ' + x[1] + ' TARDA <b>' + x[2] + ' MINUTOS</b>.' }); });
+      P.push({ vis: barras10(3) + card('🧶 LA LANA ES UN BUEN AISLANTE'), txt: 'LA <b>LANA</b> NO DEJA ENTRAR EL CALOR: EL HIELO DURA MÁS.' }); return P; });
+  } };
+  M.hielo_envuelto_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, Q = [['UN HELADO', '📦 EN UNA CAJA DE TELGOPOR', '🥄 EN UNA OLLA DE METAL'], ['UN CUBITO', '🧶 ENVUELTO EN LANA', '🧊 SIN ENVOLVER'], ['UNA BOTELLA FRÍA', '🧶 EN UNA FUNDA DE TELA GRUESA', '🫖 EN UNA LATA DE ALUMINIO']];
+    elegir(el, api, function () { var q = Q[N.rot(Q.length, u)]; return { cons: '¿DÓNDE SE MANTIENE FRÍO MÁS TIEMPO <b>' + q[0] + '</b>?', html: '<div class="md-emo">❄️⏳</div>', ops: mezclar([q[1], q[2]]), ok: q[1], ayuda: 'EL AISLANTE NO DEJA ENTRAR EL CALOR.', bien: '¡SÍ! EL AISLANTE LO CUIDA.' }; });
+  } };
+  var AB10 = [['🧥', 'LA CAMPERA'], ['🧣', 'LA BUFANDA'], ['🧤', 'LOS GUANTES'], ['🛏️', 'LA FRAZADA']];
+  M.abrigo_guarda = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('a', 'Abrigo', AB10.map(function (x, i) { return [i, x[0] + ' ' + x[1].replace(/^(LA|LOS) /, '')]; }), 0), function (o) { var a = AB10[+(o.a || 0)] || AB10[0], pl = /^LOS/.test(a[1]);
+      return [{ vis: '<div class="md-emo">' + a[0] + '❓🔥</div>', txt: '¿' + a[1] + ' NOS ' + (pl ? 'DAN' : 'DA') + ' CALOR? ¡PENSEMOS!' },
+        { vis: '<div class="md-emo">🧍♨️</div>' + card('♨️ EL CUERPO HACE SU CALOR'), txt: 'NUESTRO <b>CUERPO</b> FABRICA SU PROPIO CALOR.' },
+        { vis: '<div class="md-emo">🧍♨️ ➜ ❄️</div>' + card('💨 CON FRÍO, EL CALOR SE ESCAPA'), txt: 'CUANDO HACE FRÍO, ESE CALOR SE <b>ESCAPA</b> AL AIRE.' },
+        { vis: '<div class="md-emo">' + a[0] + '🧍♨️</div>' + card('🛡️ ' + a[1] + ' NO LO DEJA SALIR'), txt: a[1] + ' ES DE UN MATERIAL <b>AISLANTE</b>: NO DEJA ESCAPAR EL CALOR.' },
+        { vis: '<div class="md-emo">' + a[0] + '</div>' + card('🧶 EL ABRIGO NO DA CALOR: LO GUARDA'), txt: 'EL ABRIGO NO DA CALOR: <b>GUARDA</b> EL DEL CUERPO.' }]; });
+  } };
+  M.abrigo_guarda_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, Q = [['🧥', 'UNA CAMPERA ACOLCHADA', 'UNA REMERA FINITA'], ['🧣', 'UNA BUFANDA DE LANA', 'UN PAÑUELO DE SEDA FINA'], ['🧤', 'UNOS GUANTES DE LANA', 'LAS MANOS AL AIRE'], ['🛏️', 'UNA FRAZADA GRUESA', 'UNA SÁBANA FINITA']];
+    elegir(el, api, function () { var q = Q[N.rot(Q.length, u)]; return { cons: 'HACE MUCHO FRÍO. ¿QUÉ GUARDA MEJOR EL CALOR DEL CUERPO?', html: '<div class="md-emo">❄️' + q[0] + '</div>', ops: mezclar([q[1], q[2]]), ok: q[1], ayuda: 'LO GRUESO Y LA LANA NO DEJAN ESCAPAR EL CALOR.', bien: '¡SÍ! ' + q[1] + '.' }; });
+  } };
+  var EN10 = [['🧥', 'PONERSE UNA CAMPERA', 0], ['🧣', 'USAR BUFANDA', 0], ['🛏️', 'TAPARSE CON FRAZADA', 0], ['☕', 'TOMAR ALGO CALIENTE', 0], ['👕', 'USAR ROPA LIVIANA', 1], ['🌳', 'QUEDARSE A LA SOMBRA', 1], ['💧', 'TOMAR AGUA FRESCA', 1], ['🌬️', 'SOPLAR LA SOPA', 1]];
+  var ENC10 = ['🧥 PARA ABRIGARNOS', '🌬️ PARA REFRESCARNOS'];
+  M.enfriar_formas = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var A = EN10.filter(function (x) { return !x[2]; }), B = EN10.filter(function (x) { return x[2]; });
+      return [{ vis: '<div class="md-emo">❄️ 🧍 ☀️</div>', txt: 'A VECES QUEREMOS GUARDAR EL CALOR. OTRAS VECES, <b>SACARLO</b>.' },
+        { vis: fila(A.map(function (x) { return ficha(x[0], x[1]); }).join('')) + card(ENC10[0]), txt: 'CON FRÍO: ROPA GRUESA Y DE LANA PARA <b>GUARDAR</b> EL CALOR.' },
+        { vis: fila(B.slice(0, 3).map(function (x) { return ficha(x[0], x[1]); }).join('')) + card(ENC10[1]), txt: 'CON CALOR: ROPA LIVIANA, SOMBRA Y AGUA PARA <b>REFRESCARNOS</b>.' },
+        { vis: '<div class="md-emo">🍲🌬️</div>' + card('🌬️ AL SOPLAR, EL CALOR SE VA MÁS RÁPIDO'), txt: 'Y SI LA SOPA QUEMA, LA <b>SOPLAMOS</b> PARA QUE SE ENFRÍE.' },
+        { vis: fila(ENC10.map(function (t) { return ficha(t.split(' ')[0], t.slice(t.indexOf(' ') + 1)); }).join('')), txt: 'ELEGIMOS QUÉ HACER SEGÚN SI HACE <b>FRÍO</b> O CALOR.' }]; });
+  } };
+  M.enfriar_formas_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(EN10.filter(function (x) { return !x[2]; })).slice(0, 3).concat(mezclar(EN10.filter(function (x) { return x[2]; })).slice(0, 3)); return { tit: '¿PARA QUÉ SIRVE?', cajas: ENC10, items: mezclar(it).map(function (x, i) { return { v: 'e' + i, t: x[0] + ' ' + x[1], c: x[2] }; }) }; }); otro(el);
+  } };
+  var TZ10 = [['🍵', 'CERÁMICA', 'NO', 'SÍ', 'NO', 1], ['🥫', 'METAL', 'SÍ', 'SÍ', 'NO', 0], ['🥛', 'VIDRIO FINO', 'UN POCO', 'SÍ', 'SÍ', 0], ['🥤', 'PAPEL', 'NO', 'SE ABLANDA', 'NO', 0]];
+  M.taza_material = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('m', 'Material', TZ10.map(function (x, i) { return [i, x[0] + ' ' + x[1]]; }), 0), function (o) { var m = TZ10[+(o.m || 0)] || TZ10[0];
+      return [{ vis: '<div class="md-emo">☕❓</div>', txt: 'NINA QUIERE UNA TAZA PARA <b>CHOCOLATE CALIENTE</b>. ¿DE ' + m[1] + '?' },
+        { vis: '<div class="md-emo">' + m[0] + '♨️</div>' + card('🔥 ¿CONDUCE EL CALOR? ' + m[2]), txt: '1. ¿CONDUCE EL CALOR? <b>' + m[2] + '</b>.' + (m[2] === 'SÍ' ? ' ¡TE QUEMARÍAS LA MANO!' : '') },
+        { vis: '<div class="md-emo">' + m[0] + '💧</div>' + card('💧 ¿AGUANTA LO CALIENTE? ' + m[3]), txt: '2. ¿AGUANTA EL LÍQUIDO CALIENTE? <b>' + m[3] + '</b>.' },
+        { vis: '<div class="md-emo">' + m[0] + '💥</div>' + card('💥 ¿SE ROMPE FÁCIL? ' + m[4]), txt: '3. ¿SE ROMPE FÁCIL? <b>' + m[4] + '</b>.' },
+        { vis: '<div class="md-emo">' + m[0] + '</div>' + card(m[5] ? '✅ ¡SIRVE PARA LA TAZA!' : '❌ NO ES LA MEJOR PARA LA TAZA'), txt: m[5] ? 'LA <b>CERÁMICA</b> ES AISLANTE Y AGUANTA: ¡SIRVE!' : 'ESTE MATERIAL <b>NO</b> ES EL MEJOR PARA UNA TAZA CALIENTE.' }]; });
+  } };
+  M.taza_material_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, Q = [['UNA TAZA PARA TÉ CALIENTE', '🍵 CERÁMICA', ['🥫 METAL FINO', '🥤 PAPEL']], ['UNA OLLA PARA HERVIR AGUA', '🔩 METAL', ['🍵 CERÁMICA FINA', '🥤 PAPEL']], ['UN MANGO PARA LA SARTÉN', '🪵 MADERA', ['🔩 METAL', '🥛 VIDRIO']], ['UNA CONSERVADORA DE PLAYA', '📦 TELGOPOR', ['🔩 METAL', '🥤 PAPEL']]];
+    elegir(el, api, function () { var q = Q[N.rot(Q.length, u)]; return { cons: '¿QUÉ MATERIAL ELEGÍS PARA <b>' + q[0] + '</b>?', html: '<div class="md-emo">🤔</div>', ops: mezclar([q[1]].concat(q[2])), ok: q[1], ayuda: 'PENSÁ: ¿NECESITA CONDUCIR EL CALOR O FRENARLO?', bien: '¡SÍ! ' + q[1].slice(q[1].indexOf(' ') + 1) + '.' }; });
+  } };
+  var DI10 = [['❓', 'PIENSO QUÉ NECESITA', 'QUE NO ME QUEME LA MANO Y AGUANTE LO CALIENTE'], ['🧱', 'ELIJO EL MATERIAL', 'CERÁMICA: ES AISLANTE Y AGUANTA'], ['✋', 'LE PONGO MANIJA', 'ASÍ LA AGARRO LEJOS DEL LÍQUIDO'], ['🧪', 'LA PRUEBO', 'LE PONGO AGUA TIBIA Y TOCO EL COSTADO']];
+  M.taza_diseno = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">👩‍🔬☕</div>', txt: 'NINA <b>DISEÑA</b> SU PROPIA TAZA, PASO A PASO.' }];
+      DI10.forEach(function (x, k) { P.push({ vis: lineaP(DI10.map(function (y) { return [y[0], y[1]]; }), k), txt: (k + 1) + '. ' + x[1] + ': ' + x[2] + '.' }); });
+      P.push({ vis: '<div class="md-emo">☕✅</div>' + card('🧱 EL MATERIAL SE ELIGE SEGÚN PARA QUÉ SIRVE'), txt: 'CADA OBJETO SE HACE CON EL <b>MATERIAL</b> QUE MEJOR SIRVE.' }); return P; });
+  } };
+  M.taza_diseno_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    ordenar(el, api, function () { return { cons: 'ORDENÁ LOS PASOS PARA DISEÑAR LA TAZA.', items: DI10.map(function (x) { return x[0] + ' ' + x[1]; }), bien: '¡MUY BIEN! PENSAR, ELEGIR, ARMAR Y PROBAR.' }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);

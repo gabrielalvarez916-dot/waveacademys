@@ -417,6 +417,14 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Naturales | `musculo_solo` / `musculo_solo_x` | 3.º m9: huesos y músculos | sí |
 | Naturales | `postura_buena` / `postura_buena_x` | 3.º m9: huesos y músculos | sí |
 | Naturales | `cuidar_huesos` / `cuidar_huesos_x` | 3.º m9: huesos y músculos | sí |
+| Naturales | `conduce_cuchara` / `conduce_cuchara_x` | 3.º m10: calor y materiales | sí |
+| Naturales | `conductor_lista` / `conductor_lista_x` | 3.º m10: calor y materiales | sí |
+| Naturales | `aislante_mango` / `aislante_mango_x` | 3.º m10: calor y materiales | sí |
+| Naturales | `hielo_envuelto` / `hielo_envuelto_x` | 3.º m10: calor y materiales | sí |
+| Naturales | `abrigo_guarda` / `abrigo_guarda_x` | 3.º m10: calor y materiales | sí |
+| Naturales | `enfriar_formas` / `enfriar_formas_x` | 3.º m10: calor y materiales | sí |
+| Naturales | `taza_material` / `taza_material_x` | 3.º m10: calor y materiales | sí |
+| Naturales | `taza_diseno` / `taza_diseno_x` | 3.º m10: calor y materiales | sí |
 | Naturales | `puntos_card` / `puntos_card_x` · `brujula_n` / `brujula_n_x` | Rosa de los vientos que se arma (sol que sale por el este y se esconde por el oeste); la brújula y su aguja al norte. Práctica: qué punto marca la flecha; preguntas de la brújula. |
 | Naturales | `sol_camino` / `sol_camino_x` · `truco_brazo` / `truco_brazo_x` | El camino del sol en el cielo (mañana, mediodía, tarde) y el truco del brazo (derecha al este). Práctica: dónde está el sol según la hora; qué punto queda adelante, atrás o a la izquierda. |
 | Sociales | `mp_producto` / `mp_producto_x` | Materia prima de la naturaleza que se transforma en producto (tomate, leche, trigo, madera, lana, naranja). Práctica: ¿materia prima o producto? |

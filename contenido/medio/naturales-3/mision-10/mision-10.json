@@ -1,0 +1,1668 @@
+{
+ "subject_id": "6d524570-8953-4105-9fc4-f937d67f13b3",
+ "tema": 10,
+ "estilo": "primeros",
+ "practica": "Práctica general: calor y materiales",
+ "examen_titulo": "Nivel jefe: calor y materiales",
+ "niveles": {
+  "1": {
+   "estilo": "primeros",
+   "objetivo": "Vas a descubrir por qué materiales viaja el calor.",
+   "vas_a_ver": [
+    "El calor viaja",
+    "Buenos conductores",
+    "Malos conductores"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "El calor viaja",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Conductor del calor",
+       "texto": "Material por el que el calor pasa rápido."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Una cuchara de <b>metal</b> en la sopa se calienta toda."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Una cuchara de <b>madera</b> casi no se calienta."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Dos cucharas",
+       "texto": "En la misma sopa.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Conductores",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Los <b>metales</b> conducen bien el calor."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "La madera, la tela y el plástico conducen <b>mal</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Por eso las ollas son de metal."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Buenos conductores",
+       "texto": "Son metales.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Para practicar",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Mirá las tarjetas. Las vas a usar en la carpeta."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "¿Conduce?",
+       "texto": "Pensá en cada una.",
+       "png_base64": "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"
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "La sartén",
+    "planteo": "¿Por qué es de hierro?",
+    "pasos": [
+     "El hierro es metal.",
+     "Conduce bien el calor.",
+     "Cocina rápido."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "Los metales son buenos…",
+    "pasos": [
+     "…___ del calor."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "En tu cocina",
+    "planteo": "Escribí dos objetos de metal de tu cocina."
+   },
+   "tip": {
+    "titulo": "Cuidado",
+    "texto": "Nunca toques una olla caliente sin agarradera."
+   },
+   "ojo": [
+    "El metal se calienta rápido.",
+    "La madera casi no deja pasar el calor."
+   ],
+   "resumen": [
+    {
+     "titulo": "Calor",
+     "texto": "Viaja por los materiales."
+    },
+    {
+     "titulo": "Metales",
+     "texto": "Buenos conductores."
+    },
+    {
+     "titulo": "Madera",
+     "texto": "Mala conductora."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Conducir",
+     "significado": "Dejar pasar."
+    },
+    {
+     "palabra": "Metal",
+     "significado": "Material duro y brillante, como el hierro."
+    }
+   ],
+   "carpeta": [
+    "TARJETA 1: UNA CUCHARA DE METAL, ¿ES BUENA O MALA CONDUCTORA?",
+    "TARJETA 2: UNA TABLA DE MADERA, ¿ES BUENA O MALA CONDUCTORA?",
+    "¿POR QUÉ LAS OLLAS SE HACEN DE METAL?",
+    "LEO DICE QUE TODOS LOS MATERIALES CONDUCEN IGUAL EL CALOR. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "BUENA",
+     "buena",
+     "Buena",
+     "BUENA CONDUCTORA",
+     "buena conductora",
+     "Buena conductora",
+     "ES BUENA",
+     "es buena",
+     "Es buena"
+    ],
+    [
+     "MALA",
+     "mala",
+     "Mala",
+     "MALA CONDUCTORA",
+     "mala conductora",
+     "Mala conductora",
+     "ES MALA",
+     "es mala",
+     "Es mala"
+    ],
+    [
+     "MI RESPUESTA"
+    ],
+    [
+     "NO",
+     "no",
+     "No"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "CONDUCTORES.",
+    "solo": "Tu lista.",
+    "carpeta": [
+     "BUENA.",
+     "MALA.",
+     "PORQUE CONDUCE EL CALOR Y COCINA.",
+     "NO: EL METAL CONDUCE MEJOR."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LA CUCHARA EN LA SOPA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "SI DEJAMOS UNA CUCHARA EN LA SOPA, A VECES EL MANGO TERMINA CALIENTE. DEPENDE DE QUÉ ESTÁ HECHA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "METAL: SE CALIENTA TODA.",
+         "MADERA: SIGUE FRESCA.",
+         "PLÁSTICO: SIGUE FRESCA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "conduce_cuchara",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "conduce_cuchara_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "BUENOS Y MALOS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "ALGUNOS MATERIALES DEJAN QUE EL CALOR LOS RECORRA ENSEGUIDA; OTROS LO DEJAN CASI QUIETO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "HIERRO, ACERO, ALUMINIO: RÁPIDO.",
+         "MADERA Y TELA: LENTO.",
+         "LANA Y PLÁSTICO: LENTO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "conductor_lista",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "conductor_lista_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "CONDUCTOR DEL CALOR",
+      "definicion": "ES EL MATERIAL QUE DEJA PASAR EL CALOR RÁPIDO.",
+      "ejemplo": "LA CUCHARA DE METAL 🥄."
+     },
+     {
+      "concepto": "METALES",
+      "definicion": "SON MATERIALES COMO EL HIERRO: EL CALOR LOS RECORRE MUY RÁPIDO.",
+      "ejemplo": "LA OLLA Y LA SARTÉN 🍳."
+     },
+     {
+      "concepto": "MAL CONDUCTOR",
+      "definicion": "ES EL MATERIAL POR EL QUE EL CALOR CASI NO PASA.",
+      "ejemplo": "LA CUCHARA DE MADERA 🪵."
+     }
+    ]
+   }
+  },
+  "2": {
+   "estilo": "primeros",
+   "objetivo": "Vas a conocer los materiales que frenan el calor.",
+   "vas_a_ver": [
+    "Aislantes",
+    "Mangos y agarraderas",
+    "Mantener frío"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Aislantes",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Aislante",
+       "texto": "Material que no deja pasar el calor."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "La madera, el plástico, la lana y el <b>telgopor</b> son aislantes."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Las ollas tienen <b>mango</b> de plástico o madera."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Aislantes",
+       "texto": "Frenan el calor.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Mantener frío",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Nina envuelve un hielo en <b>lana</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Tarda mucho más en derretirse."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "La lana no deja <b>entrar</b> el calor."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Tres hielos",
+       "texto": "¿Cuál dura más?",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Para practicar",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Mirá las tarjetas. Las vas a usar en la carpeta."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "¿Qué conviene?",
+       "texto": "Pensá en cada una.",
+       "png_base64": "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"
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "La agarradera",
+    "planteo": "¿Por qué es de tela gruesa?",
+    "pasos": [
+     "La tela es aislante.",
+     "No deja pasar el calor.",
+     "No me quemo."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "Un material que no deja pasar el calor es…",
+    "pasos": [
+     "…___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "Tu lista",
+    "planteo": "Escribí dos objetos aislantes de tu casa."
+   },
+   "tip": {
+    "titulo": "Mirá los mangos",
+    "texto": "Casi siempre son de madera o plástico."
+   },
+   "ojo": [
+    "Un aislante sirve para el calor y para el frío.",
+    "La lana también conserva el hielo."
+   ],
+   "resumen": [
+    {
+     "titulo": "Aislante",
+     "texto": "Frena el calor."
+    },
+    {
+     "titulo": "Mangos",
+     "texto": "De madera o plástico."
+    },
+    {
+     "titulo": "Frío",
+     "texto": "El aislante lo conserva."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Telgopor",
+     "significado": "Material blanco y liviano de las cajas de helado."
+    },
+    {
+     "palabra": "Derretirse",
+     "significado": "Pasar de hielo a agua."
+    }
+   ],
+   "carpeta": [
+    "TARJETA 1: PARA EL MANGO DE UNA OLLA, ¿METAL O MADERA?",
+    "TARJETA 2: PARA LLEVAR HELADO, ¿CAJA DE TELGOPOR O DE METAL?",
+    "NOMBRÁ DOS AISLANTES QUE HAY EN TU CASA.",
+    "LEO DICE QUE LA LANA SOLO SIRVE PARA EL CALOR. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "MADERA",
+     "madera",
+     "Madera",
+     "DE MADERA",
+     "de madera",
+     "De madera"
+    ],
+    [
+     "TELGOPOR",
+     "telgopor",
+     "Telgopor",
+     "DE TELGOPOR",
+     "de telgopor",
+     "De telgopor",
+     "CAJA DE TELGOPOR",
+     "caja de telgopor",
+     "Caja de telgopor"
+    ],
+    [
+     "MI RESPUESTA"
+    ],
+    [
+     "NO",
+     "no",
+     "No"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "AISLANTE.",
+    "solo": "Tu lista.",
+    "carpeta": [
+     "MADERA.",
+     "TELGOPOR.",
+     "POR EJEMPLO: MANGO DE PLÁSTICO Y FRAZADA.",
+     "NO: TAMBIÉN CONSERVA EL FRÍO."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "¿POR QUÉ NO ME QUEMO?",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LA OLLA ES DE METAL, PERO EL MANGO NO: ESTÁ HECHO PARA QUE PODAMOS AGARRARLA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "MANGO DE MADERA.",
+         "MANGO DE PLÁSTICO.",
+         "AGARRADERA DE TELA GRUESA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "aislante_mango",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "aislante_mango_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "EL HIELO ABRIGADO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LO QUE FRENA EL CALOR TAMBIÉN AYUDA A QUE LAS COSAS FRÍAS SIGAN FRÍAS MÁS TIEMPO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "HIELO SUELTO: DURA POCO.",
+         "HIELO EN LANA: DURA MUCHO.",
+         "HELADO EN TELGOPOR: NO SE DERRITE."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "hielo_envuelto",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "hielo_envuelto_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "AISLANTE",
+      "definicion": "ES EL MATERIAL QUE NO DEJA PASAR EL CALOR.",
+      "ejemplo": "EL MANGO DE PLÁSTICO 🍴."
+     },
+     {
+      "concepto": "TELGOPOR",
+      "definicion": "ES UN AISLANTE LIVIANO PARA CONSERVAR LO FRÍO.",
+      "ejemplo": "LA CAJA DEL HELADO 📦."
+     },
+     {
+      "concepto": "LANA",
+      "definicion": "ES UN AISLANTE QUE SIRVE PARA EL CALOR Y PARA EL FRÍO.",
+      "ejemplo": "EL HIELO EN LA BUFANDA 🧶."
+     }
+    ]
+   }
+  },
+  "3": {
+   "estilo": "primeros",
+   "objetivo": "Vas a descubrir cómo funciona el abrigo.",
+   "vas_a_ver": [
+    "El calor del cuerpo",
+    "El abrigo guarda",
+    "Para refrescarnos"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "El abrigo",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "El <b>cuerpo</b> fabrica su propio calor."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Con frío, ese calor se escapa."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "La campera <b>no da</b> calor: lo guarda."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Ropa que abriga",
+       "texto": "Son aislantes.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Para refrescarnos",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Con calor usamos ropa <b>liviana</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Buscamos la <b>sombra</b> y tomamos agua."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Si la sopa quema, la <b>soplamos</b>."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Para el calor",
+       "texto": "Ideas.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Para practicar",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Mirá las tarjetas. Las vas a usar en la carpeta."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "¿Qué hago?",
+       "texto": "Pensá en cada una.",
+       "png_base64": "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l2xHI1xVVSWv6arTKCRruFRieBwQfsnQshecTXWNopmO/rafDesoUk+eAOZ12WFRD5Nf082Ph8ffM/T7CI74GDvVVXmEbav963b0RJN1ulZS5vHZ1iVsa95xO4f9EiPT57La9dOM09TZbXLfk79A7fYzM9XGntxC6+8iH3TJopC9Lr/L0t9o9pR7hi48c7piFqihElCjNTzrJjt9Uk+3CFNdchjyYpymfhckUOwmXfmErcfzcZumf9BVDINA/d1Hr0fS1QwpFVepaR0fp9V+Y72rxW6qq0xSqplsPOQX3xD0net890VdSUpNx8OjT4bFgA1nbn6K+cPudTymQvt+9apNYV0nb8ly9Ia6cm5mXo/3iXJz4iglhKpsV3F9zIc7ykJno9tV/qZ38zfKt8k/gPr7e+no+kH++nYEun7WV13XAl2ALnShC12ALnShC12ALnShC12ALnShC12ALnShC12ALnShC12ALnShC12ALnShC12ALkAXugBdgC50AboAXegCdAG6/n90nQjbw+g6ouvBdP0hbGvqEkt1CeK2Eselulw6EreVOJmlaLtE187oOhK3dRA2+JvNwtLwndnwQSoNPxuSXusk18nWect0iXeTXqxeaxUaC+dCn14nfK1j610s1bX7bU87sn7ded0yRcPilctNh3YKNcL2GLvXorU/2hwxU+F2c4Mvf651dvoNP83pPYb7JltmPtz3PcDd+M9+cyvCT6VwL07H/XbzHXb74/H4C34cE+b9N10BAAAAAAAAAAAAAAAAAAAAAAA8Av8F7CEcttIe5SIAAAAASUVORK5CYII="
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "La bufanda",
+    "planteo": "¿Qué hace?",
+    "pasos": [
+     "El cuello tiene calor.",
+     "La lana no lo deja salir.",
+     "Estoy calentito."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "El abrigo no da calor: lo…",
+    "pasos": [
+     "…___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "Tu ropa",
+    "planteo": "Escribí qué ropa usás en invierno y en verano."
+   },
+   "tip": {
+    "titulo": "Probalo",
+    "texto": "Tocá una campera guardada: está fría."
+   },
+   "ojo": [
+    "La campera sola no calienta.",
+    "Con calor, ropa liviana."
+   ],
+   "resumen": [
+    {
+     "titulo": "Cuerpo",
+     "texto": "Hace su calor."
+    },
+    {
+     "titulo": "Abrigo",
+     "texto": "Lo guarda."
+    },
+    {
+     "titulo": "Calor",
+     "texto": "Ropa liviana y sombra."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Abrigo",
+     "significado": "Ropa para el frío."
+    },
+    {
+     "palabra": "Liviano",
+     "significado": "Que pesa poco."
+    }
+   ],
+   "carpeta": [
+    "TARJETA 1: HACE MUCHO FRÍO: ¿CAMPERA O REMERA?",
+    "TARJETA 2: LA SOPA QUEMA: ¿QUÉ HACÉS?",
+    "TOCÁ UNA CAMPERA GUARDADA. ¿ESTÁ CALIENTE O FRÍA? ¿POR QUÉ?",
+    "LEO DICE QUE LA CAMPERA FABRICA CALOR. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "CAMPERA",
+     "campera",
+     "Campera",
+     "LA CAMPERA",
+     "la campera",
+     "La campera",
+     "UNA CAMPERA",
+     "una campera",
+     "Una campera"
+    ],
+    [
+     "SOPLAR",
+     "soplar",
+     "Soplar",
+     "LA SOPLO",
+     "la soplo",
+     "La soplo",
+     "SOPLARLA",
+     "soplarla",
+     "Soplarla",
+     "ESPERAR",
+     "esperar",
+     "Esperar"
+    ],
+    [
+     "MI RESPUESTA"
+    ],
+    [
+     "NO",
+     "no",
+     "No"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "GUARDA.",
+    "solo": "Tu ropa.",
+    "carpeta": [
+     "CAMPERA.",
+     "LA SOPLO.",
+     "FRÍA: NO FABRICA CALOR.",
+     "NO: GUARDA EL CALOR DEL CUERPO."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "MI ABRIGO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EN INVIERNO NOS PONEMOS CAMPERA. PERO, ¿DE DÓNDE SALE EL CALOR QUE SENTIMOS?"
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "DE NUESTRO CUERPO.",
+         "LA ROPA NO LO DEJA ESCAPAR.",
+         "LA CAMPERA SOLA ESTÁ FRÍA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "abrigo_guarda",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "abrigo_guarda_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "FRESQUITOS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "EN VERANO HACEMOS LO CONTRARIO: BUSCAMOS QUE EL CALOR SE VAYA DEL CUERPO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "ROPA LIVIANA.",
+         "SOMBRA Y AGUA.",
+         "SOPLAR LO QUE QUEMA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "enfriar_formas",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "enfriar_formas_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "CALOR DEL CUERPO",
+      "definicion": "NUESTRO CUERPO FABRICA SU PROPIO CALOR.",
+      "ejemplo": "POR ESO ESTAMOS TIBIOS 🧍."
+     },
+     {
+      "concepto": "ABRIGO",
+      "definicion": "ES ROPA AISLANTE QUE GUARDA EL CALOR DEL CUERPO.",
+      "ejemplo": "LA CAMPERA Y LA BUFANDA 🧥."
+     },
+     {
+      "concepto": "REFRESCARSE",
+      "definicion": "ES AYUDAR A QUE EL CALOR SE VAYA DEL CUERPO.",
+      "ejemplo": "QUEDARSE A LA SOMBRA 🌳."
+     }
+    ]
+   }
+  },
+  "4": {
+   "estilo": "primeros",
+   "objetivo": "Vas a elegir el mejor material para una taza.",
+   "vas_a_ver": [
+    "Qué necesita",
+    "Comparar materiales",
+    "Probar"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Qué necesita una taza",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Que no me <b>queme</b> la mano."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Que aguante lo <b>caliente</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Que no se rompa fácil."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Materiales",
+       "texto": "¿Cuál sirve?",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Diseñar paso a paso",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Primero pienso qué <b>necesita</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Después elijo el <b>material</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Le pongo manija y la <b>pruebo</b>."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Los pasos",
+       "texto": "De Nina.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Para practicar",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Mirá las tarjetas. Las vas a usar en la carpeta."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "¿Qué material?",
+       "texto": "Pensá en cada una.",
+       "png_base64": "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"
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "La taza",
+    "planteo": "¿De qué la hago?",
+    "pasos": [
+     "No tiene que quemar.",
+     "La cerámica es aislante.",
+     "Elijo cerámica."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "Para una taza caliente elijo…",
+    "pasos": [
+     "…___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "Tu diseño",
+    "planteo": "Dibujá tu taza y escribí de qué material es."
+   },
+   "tip": {
+    "titulo": "Pensá para qué",
+    "texto": "El material depende de para qué sirve el objeto."
+   },
+   "ojo": [
+    "Una taza de metal quema.",
+    "El papel se ablanda con lo caliente."
+   ],
+   "resumen": [
+    {
+     "titulo": "Necesita",
+     "texto": "No quemar y aguantar."
+    },
+    {
+     "titulo": "Material",
+     "texto": "Cerámica."
+    },
+    {
+     "titulo": "Probar",
+     "texto": "Antes de usar."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Cerámica",
+     "significado": "Material de barro cocido."
+    },
+    {
+     "palabra": "Diseñar",
+     "significado": "Pensar cómo hacer un objeto."
+    }
+   ],
+   "carpeta": [
+    "TARJETA 1: PARA UNA TAZA DE TÉ CALIENTE, ¿QUÉ MATERIAL ELEGÍS?",
+    "TARJETA 2: PARA UNA OLLA QUE HIERVE AGUA, ¿QUÉ MATERIAL ELEGÍS?",
+    "DIBUJÁ TU TAZA Y ESCRIBÍ DE QUÉ MATERIAL ES.",
+    "LEO QUIERE TOMAR TÉ EN UNA TAZA DE METAL FINO. ¿ES BUENA IDEA? ESCRIBÍ SÍ O NO."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "CERÁMICA",
+     "cerámica",
+     "Cerámica",
+     "CERAMICA",
+     "ceramica",
+     "Ceramica",
+     "DE CERÁMICA",
+     "de cerámica",
+     "De cerámica",
+     "DE CERAMICA",
+     "de ceramica",
+     "De ceramica"
+    ],
+    [
+     "METAL",
+     "metal",
+     "Metal",
+     "DE METAL",
+     "de metal",
+     "De metal"
+    ],
+    [
+     "MI DISEÑO"
+    ],
+    [
+     "NO",
+     "no",
+     "No"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "CERÁMICA.",
+    "solo": "Tu diseño.",
+    "carpeta": [
+     "CERÁMICA.",
+     "METAL.",
+     "TU DISEÑO.",
+     "NO: EL METAL QUEMA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "¿DE QUÉ LA HAGO?",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA ELEGIR UN MATERIAL, PRIMERO HAY QUE PENSAR PARA QUÉ VA A SERVIR EL OBJETO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "¿ME QUEMA LA MANO?",
+         "¿AGUANTA LO CALIENTE?",
+         "¿SE ROMPE FÁCIL?"
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "taza_material",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "taza_material_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "MI DISEÑO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "LOS INVENTORES NO HACEN LAS COSAS DE UNA. SIGUEN UNOS PASOS Y PRUEBAN SI FUNCIONA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "PIENSO Y ELIJO.",
+         "ARMO.",
+         "PRUEBO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "taza_diseno",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "taza_diseno_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "CERÁMICA",
+      "definicion": "ES BARRO COCIDO: AISLANTE Y RESISTENTE AL CALOR.",
+      "ejemplo": "LA TAZA DEL DESAYUNO 🍵."
+     },
+     {
+      "concepto": "ELEGIR MATERIAL",
+      "definicion": "ES BUSCAR EL QUE MEJOR SIRVE PARA ESE USO.",
+      "ejemplo": "METAL PARA LA OLLA, MADERA PARA EL MANGO 🍳."
+     },
+     {
+      "concepto": "PROBAR",
+      "definicion": "ES COMPROBAR SI EL OBJETO FUNCIONA ANTES DE USARLO.",
+      "ejemplo": "AGUA TIBIA EN LA TAZA 🧪."
+     }
+    ]
+   }
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿BUEN O MAL CONDUCTOR?",
+    "o": {
+     "elementos": [
+      "🍳 SARTÉN DE HIERRO",
+      "🪙 MONEDA",
+      "🪵 TABLA DE MADERA",
+      "🧶 OVILLO DE LANA"
+     ],
+     "categorias": [
+      "BUEN CONDUCTOR",
+      "MAL CONDUCTOR"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🍳 SARTÉN DE HIERRO": "BUEN CONDUCTOR",
+      "🪙 MONEDA": "BUEN CONDUCTOR",
+      "🪵 TABLA DE MADERA": "MAL CONDUCTOR",
+      "🧶 OVILLO DE LANA": "MAL CONDUCTOR"
+     }
+    },
+    "e": "LOS METALES CONDUCEN BIEN.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[problema]] NINA DEJA UNA CUCHARA DE ACERO EN EL TÉ. ¿QUÉ PASA CON EL MANGO?",
+    "o": [
+     "SE CALIENTA",
+     "SE ENFRÍA",
+     "NO CAMBIA"
+    ],
+    "r": {
+     "correcta": "SE CALIENTA"
+    },
+    "e": "EL ACERO ES METAL: CONDUCE.",
+    "n": "analizar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "LOS METALES SON BUENOS ___ DEL CALOR.",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "CONDUCTORES",
+       "conductores",
+       "Conductores"
+      ]
+     ]
+    },
+    "e": "EL CALOR PASA RÁPIDO.",
+    "n": "recordar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LEO HABLÓ DEL CALOR. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EL METAL CONDUCE EL CALOR",
+      "TODOS LOS MATERIALES CONDUCEN IGUAL",
+      "LA MADERA CONDUCE MAL"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "EL METAL CONDUCE MEJOR.",
+    "n": "error"
+   }
+  ],
+  "2": [
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA OBJETO CON SU MATERIAL AISLANTE.",
+    "o": {
+     "izquierda": [
+      "🍲 MANGO DE OLLA",
+      "🍦 CAJA DE HELADO",
+      "🧤 AGARRADERA"
+     ],
+     "derecha": [
+      "PLÁSTICO",
+      "TELGOPOR",
+      "TELA GRUESA"
+     ]
+    },
+    "r": {
+     "pares": {
+      "🍲 MANGO DE OLLA": "PLÁSTICO",
+      "🍦 CAJA DE HELADO": "TELGOPOR",
+      "🧤 AGARRADERA": "TELA GRUESA"
+     }
+    },
+    "e": "TODOS FRENAN EL CALOR.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] TRES HIELOS: SUELTO, EN ALUMINIO Y EN LANA. ¿CUÁL DURA MÁS?",
+    "o": [
+     "EN LANA",
+     "EN ALUMINIO",
+     "SUELTO"
+    ],
+    "r": {
+     "correcta": "EN LANA"
+    },
+    "e": "LA LANA ES AISLANTE.",
+    "n": "analizar"
+   },
+   {
+    "t": "multi_select",
+    "p": "¿CUÁLES SON AISLANTES? ELEGÍ TODOS.",
+    "o": [
+     "🪵 MADERA",
+     "📦 TELGOPOR",
+     "🔩 HIERRO",
+     "🪙 COBRE"
+    ],
+    "r": {
+     "correctas": [
+      "🪵 MADERA",
+      "📦 TELGOPOR"
+     ]
+    },
+    "e": "EL HIERRO Y EL COBRE SON METALES.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LEO HABLÓ DE LOS AISLANTES. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EL TELGOPOR ES AISLANTE",
+      "LA LANA SOLO SIRVE PARA EL CALOR",
+      "EL MANGO DE PLÁSTICO NO QUEMA"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "TAMBIÉN CONSERVA EL FRÍO.",
+    "n": "error"
+   }
+  ],
+  "3": [
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿PARA ABRIGARNOS O PARA REFRESCARNOS?",
+    "o": {
+     "elementos": [
+      "🧥 CAMPERA",
+      "🧣 BUFANDA",
+      "🌳 SOMBRA",
+      "👕 ROPA LIVIANA"
+     ],
+     "categorias": [
+      "ABRIGARNOS",
+      "REFRESCARNOS"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🧥 CAMPERA": "ABRIGARNOS",
+      "🧣 BUFANDA": "ABRIGARNOS",
+      "🌳 SOMBRA": "REFRESCARNOS",
+      "👕 ROPA LIVIANA": "REFRESCARNOS"
+     }
+    },
+    "e": "CON FRÍO GUARDAMOS EL CALOR.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[problema]] LA CAMPERA ESTUVO TODA LA NOCHE EN LA SILLA. ¿CÓMO ESTÁ?",
+    "o": [
+     "FRÍA",
+     "CALIENTE",
+     "TIBIA COMO EL CUERPO"
+    ],
+    "r": {
+     "correcta": "FRÍA"
+    },
+    "e": "SOLA NO FABRICA CALOR.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "LA SOPA QUEMA. ¿QUÉ HACÉS?",
+    "o": [
+     "LA SOPLO",
+     "LE PONGO UNA TAPA",
+     "LA ENVUELVO EN LANA"
+    ],
+    "r": {
+     "correcta": "LA SOPLO"
+    },
+    "e": "ASÍ EL CALOR SE VA MÁS RÁPIDO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LEO HABLÓ DEL ABRIGO. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EL CUERPO HACE SU CALOR",
+      "LA CAMPERA FABRICA CALOR",
+      "CON CALOR, ROPA LIVIANA"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "GUARDA EL CALOR DEL CUERPO.",
+    "n": "error"
+   }
+  ],
+  "4": [
+   {
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ CÓMO DISEÑA NINA SU TAZA.",
+    "o": [
+     "🧪 LA PRUEBO",
+     "❓ PIENSO QUÉ NECESITA",
+     "✋ LE PONGO MANIJA",
+     "🧱 ELIJO EL MATERIAL"
+    ],
+    "r": {
+     "orden": [
+      "❓ PIENSO QUÉ NECESITA",
+      "🧱 ELIJO EL MATERIAL",
+      "✋ LE PONGO MANIJA",
+      "🧪 LA PRUEBO"
+     ]
+    },
+    "e": "PRIMERO SE PIENSA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] PARA CHOCOLATE CALIENTE, ¿QUÉ TAZA ES MEJOR?",
+    "o": [
+     "DE CERÁMICA",
+     "DE METAL FINO",
+     "DE PAPEL"
+    ],
+    "r": {
+     "correcta": "DE CERÁMICA"
+    },
+    "e": "NO QUEMA Y AGUANTA.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "PARA UNA OLLA QUE HIERVE AGUA, ¿QUÉ MATERIAL?",
+    "o": [
+     "METAL",
+     "TELGOPOR",
+     "PAPEL"
+    ],
+    "r": {
+     "correcta": "METAL"
+    },
+    "e": "AHÍ QUEREMOS QUE PASE EL CALOR.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "LEO QUIERE TÉ EN TAZA DE METAL FINO. ¡NO! EL METAL CONDUCE EL CALOR Y ___ LA MANO.",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "QUEMA",
+       "quema",
+       "Quema"
+      ]
+     ]
+    },
+    "e": "MEJOR CERÁMICA.",
+    "n": "error"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] ¿QUÉ CUCHARA SE CALIENTA EN LA SOPA?",
+    "o": [
+     "LA DE METAL",
+     "LA DE MADERA",
+     "LA DE PLÁSTICO"
+    ],
+    "r": {
+     "correcta": "LA DE METAL"
+    },
+    "e": "CONDUCE EL CALOR.",
+    "n": "recordar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:0,0,v,5;3,0,h,8;3,3,v,4;0,4,v,4]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) BUEN CONDUCTOR ___ 2) NO DEJA PASAR EL CALOR ___ 3) ABRIGA Y CONSERVA EL FRIO ___ 4) LA DE NINA ES DE CERÁMICA ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "METAL",
+       "metal"
+      ],
+      [
+       "AISLANTE",
+       "aislante"
+      ],
+      [
+       "LANA",
+       "lana"
+      ],
+      [
+       "TAZA",
+       "taza"
+      ]
+     ]
+    },
+    "e": "METAL, AISLANTE, LANA Y TAZA.",
+    "n": "recordar"
+   },
+   {
+    "t": "short_answer",
+    "p": "[[armar:MANGO:🍳]] PARTE DE LA SARTÉN QUE SE HACE DE MADERA PARA NO QUEMARSE. ES EL… ARMÁ LA PALABRA.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "MANGO",
+      "mango",
+      "Mango",
+      "EL MANGO",
+      "el mango",
+      "El mango"
+     ]
+    },
+    "e": "LA MADERA ES AISLANTE.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "PARA UNA CONSERVADORA DE PLAYA, ¿QUÉ MATERIAL?",
+    "o": [
+     "TELGOPOR",
+     "METAL",
+     "PAPEL"
+    ],
+    "r": {
+     "correcta": "TELGOPOR"
+    },
+    "e": "ES AISLANTE: CONSERVA LO FRÍO.",
+    "n": "analizar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "¿QUÉ ES UN BUEN CONDUCTOR DEL CALOR?",
+    "o": [
+     "DEJA PASAR EL CALOR RÁPIDO",
+     "NO DEJA PASAR EL CALOR",
+     "ESTÁ SIEMPRE FRÍO"
+    ],
+    "r": {
+     "correcta": "DEJA PASAR EL CALOR RÁPIDO"
+    },
+    "e": "COMO EL METAL.",
+    "n": "recordar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "classify",
+    "p": "¿BUEN O MAL CONDUCTOR?",
+    "o": {
+     "elementos": [
+      "OLLA DE METAL",
+      "CUCHARA DE ACERO",
+      "TABLA DE MADERA",
+      "MUÑECO DE TELA"
+     ],
+     "categorias": [
+      "BUENO",
+      "MALO"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "OLLA DE METAL": "BUENO",
+      "CUCHARA DE ACERO": "BUENO",
+      "TABLA DE MADERA": "MALO",
+      "MUÑECO DE TELA": "MALO"
+     }
+    },
+    "e": "LOS METALES CONDUCEN BIEN.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "LEO DICE QUE TODOS LOS MATERIALES CONDUCEN IGUAL EL CALOR. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, EL METAL CONDUCE MEJOR",
+     "SÍ, TODOS IGUAL",
+     "NO, NINGUNO CONDUCE"
+    ],
+    "r": {
+     "correcta": "NO, EL METAL CONDUCE MEJOR"
+    },
+    "e": "LA MADERA CONDUCE MAL.",
+    "n": "error"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "¿POR QUÉ EL MANGO DE LA OLLA ES DE PLÁSTICO?",
+    "o": [
+     "PORQUE ES AISLANTE",
+     "PORQUE ES METAL",
+     "PORQUE ES MÁS LINDO"
+    ],
+    "r": {
+     "correcta": "PORQUE ES AISLANTE"
+    },
+    "e": "NO DEJA PASAR EL CALOR.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "matching",
+    "p": "UNÍ CADA OBJETO CON SU MATERIAL.",
+    "o": {
+     "izquierda": [
+      "CAJA DE HELADO",
+      "AGARRADERA",
+      "MANGO DE SARTÉN"
+     ],
+     "derecha": [
+      "TELGOPOR",
+      "TELA GRUESA",
+      "MADERA"
+     ]
+    },
+    "r": {
+     "pares": {
+      "CAJA DE HELADO": "TELGOPOR",
+      "AGARRADERA": "TELA GRUESA",
+      "MANGO DE SARTÉN": "MADERA"
+     }
+    },
+    "e": "TODOS SON AISLANTES.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "LEO DICE QUE LA LANA SOLO SIRVE PARA EL CALOR. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, TAMBIÉN CONSERVA EL FRÍO",
+     "SÍ, SOLO EL CALOR",
+     "NO, NO SIRVE PARA NADA"
+    ],
+    "r": {
+     "correcta": "NO, TAMBIÉN CONSERVA EL FRÍO"
+    },
+    "e": "EL HIELO EN LANA DURA MÁS.",
+    "n": "error"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "¿DE DÓNDE SALE EL CALOR QUE SENTIMOS CON CAMPERA?",
+    "o": [
+     "DE NUESTRO CUERPO",
+     "DE LA CAMPERA",
+     "DEL AIRE FRÍO"
+    ],
+    "r": {
+     "correcta": "DE NUESTRO CUERPO"
+    },
+    "e": "LA CAMPERA LO GUARDA.",
+    "n": "analizar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "classify",
+    "p": "¿PARA EL FRÍO O PARA EL CALOR?",
+    "o": {
+     "elementos": [
+      "BUFANDA",
+      "FRAZADA",
+      "SOMBRA",
+      "AGUA FRESCA"
+     ],
+     "categorias": [
+      "FRÍO",
+      "CALOR"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "BUFANDA": "FRÍO",
+      "FRAZADA": "FRÍO",
+      "SOMBRA": "CALOR",
+      "AGUA FRESCA": "CALOR"
+     }
+    },
+    "e": "ABRIGARSE O REFRESCARSE.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "fill_blank",
+    "p": "LA CAMPERA NO DA CALOR: LO ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "GUARDA",
+       "guarda",
+       "Guarda"
+      ]
+     ]
+    },
+    "e": "ES AISLANTE.",
+    "n": "recordar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "¿QUÉ MATERIAL ES MEJOR PARA UNA TAZA CALIENTE?",
+    "o": [
+     "CERÁMICA",
+     "METAL FINO",
+     "PAPEL"
+    ],
+    "r": {
+     "correcta": "CERÁMICA"
+    },
+    "e": "AISLA Y AGUANTA.",
+    "n": "recordar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "ordering",
+    "p": "ORDENÁ LOS PASOS PARA DISEÑAR UN OBJETO.",
+    "o": [
+     "PRUEBO",
+     "PIENSO QUÉ NECESITA",
+     "ELIJO EL MATERIAL"
+    ],
+    "r": {
+     "orden": [
+      "PIENSO QUÉ NECESITA",
+      "ELIJO EL MATERIAL",
+      "PRUEBO"
+     ]
+    },
+    "e": "PRIMERO SE PIENSA.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "PARA UNA OLLA QUE HIERVE AGUA, ¿QUÉ MATERIAL CONVIENE?",
+    "o": [
+     "METAL",
+     "TELGOPOR",
+     "LANA"
+    ],
+    "r": {
+     "correcta": "METAL"
+    },
+    "e": "ACÁ QUEREMOS QUE PASE EL CALOR.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "LEO QUIERE TÉ EN UNA TAZA DE METAL FINO. ¿ES BUENA IDEA?",
+    "o": [
+     "NO, SE QUEMA LA MANO",
+     "SÍ, ES LA MEJOR",
+     "NO, EL TÉ SE CONGELA"
+    ],
+    "r": {
+     "correcta": "NO, SE QUEMA LA MANO"
+    },
+    "e": "EL METAL CONDUCE EL CALOR.",
+    "n": "error"
+   }
+  ]
+ ],
+ "actualizar_preguntas": true
+}
