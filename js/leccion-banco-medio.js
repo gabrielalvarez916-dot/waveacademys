@@ -4173,6 +4173,105 @@
     elegir(el, api, function () { var q = EC7[N.rot(EC7.length, u)]; return { cons: 'ALGUIEN DECIDE <b>' + q[1] + '</b>. ¿QUÉ PUEDE PASAR?', html: '<div class="md-emo">' + q[0] + '</div>', ops: mezclar([q[2]].concat(mezclar(EC7.filter(function (x) { return x !== q; })).slice(0, 2).map(function (x) { return x[2]; }))), ok: q[2], ayuda: 'PENSÁ QUÉ ESLABÓN SE ROMPE Y QUIÉN SE QUEDA SIN COMIDA.', bien: '¡SÍ! LA CADENA SE ROMPE.' }; });
   } };
 
+  // ================= NATURALES 3.º · misión 8: alimentos y salud =================
+  var ORI8 = ['🌱 VEGETAL', '🐄 ANIMAL', '🧂 MINERAL'], ORX8 = ['VIENE DE UNA <b>PLANTA</b>', 'VIENE DE UN <b>ANIMAL</b>', 'NO VIENE DE UN SER VIVO: SALE DE LA <b>NATURALEZA</b>'];
+  var OA8 = [['🍎', 'LA', 'MANZANA', 0, 'DE UN ÁRBOL'], ['🥕', 'LA', 'ZANAHORIA', 0, 'DE UNA PLANTA DE LA HUERTA'], ['🍞', 'EL', 'PAN', 0, 'DEL TRIGO, QUE ES UNA PLANTA'], ['🥛', 'LA', 'LECHE', 1, 'DE LA VACA'], ['🥚', 'EL', 'HUEVO', 1, 'DE LA GALLINA'], ['🍯', 'LA', 'MIEL', 1, 'DE LAS ABEJAS'], ['💧', 'EL', 'AGUA', 2, 'DE RÍOS, LLUVIA Y NAPAS'], ['🧂', 'LA', 'SAL', 2, 'DEL MAR O DE LAS SALINAS']];
+  M.origen_alimento = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('a', 'Alimento', OA8.map(function (x, i) { return [i, x[0] + ' ' + x[2]]; }), 0), function (o) { var a = OA8[+(o.a || 0)] || OA8[0], t = ORI8[a[3]];
+      return [{ vis: '<div class="md-emo">' + a[0] + '</div><p class="md-big">' + a[2] + '</p>', txt: 'TODO LO QUE COMEMOS VIENE DE ALGÚN LUGAR. ¿DE DÓNDE VIENE ' + a[1] + ' ' + a[2] + '?' },
+        { vis: '<div class="md-emo">' + a[0] + '</div>' + card('📍 VIENE ' + a[4]), txt: 'VIENE <b>' + a[4] + '</b>.' },
+        { vis: '<div class="md-emo">' + a[0] + '</div>' + card(t), txt: ORX8[a[3]] + ': ES DE ORIGEN <b>' + t.slice(t.indexOf(' ') + 1) + '</b>.' },
+        { vis: fila(ORI8.map(function (x, i) { return ficha(x.split(' ')[0], x.slice(x.indexOf(' ') + 1), i === a[3] ? 'on' : ''); }).join('')) + card('🌱 PLANTAS · 🐄 ANIMALES · 🧂 NATURALEZA'), txt: 'LOS ALIMENTOS PUEDEN SER DE ORIGEN VEGETAL, ANIMAL O <b>MINERAL</b>.' }]; });
+  } };
+  M.origen_alimento_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = [0, 1, 2].map(function (k) { return mezclar(OA8.filter(function (x) { return x[3] === k; })).slice(0, 2); }).reduce(function (a, b) { return a.concat(b); }, []); return { tit: '¿DE DÓNDE VIENE CADA ALIMENTO?', cajas: ORI8, items: mezclar(it).map(function (x, i) { return { v: 'o' + i, t: x[0] + ' ' + x[2], c: x[3] }; }) }; }); otro(el);
+  } };
+  var CM8 = [['EL PAN', [['🌾', 'TRIGO', 'EN EL CAMPO SE COSECHA EL <b>TRIGO</b>'], ['⚙️', 'HARINA', 'EN EL MOLINO SE MUELE Y SE HACE <b>HARINA</b>'], ['🍞', 'PAN', 'EN LA PANADERÍA SE AMASA Y SE HORNEA EL <b>PAN</b>']]],
+    ['EL QUESO', [['🐄', 'VACA', 'EN EL TAMBO SE ORDEÑA A LA <b>VACA</b>'], ['🥛', 'LECHE', 'LA <b>LECHE</b> VIAJA A LA FÁBRICA'], ['🧀', 'QUESO', 'EN LA FÁBRICA SE HACE EL <b>QUESO</b>']]],
+    ['LA SALSA', [['🍅', 'TOMATES', 'EN LA HUERTA SE COSECHAN LOS <b>TOMATES</b>'], ['🔥', 'COCCIÓN', 'EN LA FÁBRICA SE <b>COCINAN</b>'], ['🥫', 'SALSA', 'SE GUARDA LA <b>SALSA</b> EN LATAS']]]];
+  M.del_campo_mesa = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('c', 'Alimento', CM8.map(function (x, i) { return [i, x[0]]; }), 0), function (o) { var c = CM8[+(o.c || 0)] || CM8[0], L = c[1];
+      var P = [{ vis: '<div class="md-emo">🚜 ➜ 🏭 ➜ 🛒</div>', txt: 'ANTES DE LLEGAR A LA MESA, ' + c[0] + ' HACE UN LARGO <b>VIAJE</b>.' }];
+      L.forEach(function (x, k) { P.push({ vis: lineaP(L, k), txt: (k + 1) + '. ' + x[2] + '.' }); });
+      P.push({ vis: lineaP(L, L.length - 1) + card('🚜 ➜ 🏭 ➜ 🛒 DEL CAMPO A LA MESA'), txt: 'DESPUÉS LO LLEVAN AL NEGOCIO Y LLEGA A NUESTRA <b>MESA</b>.' }); return P; });
+  } };
+  M.del_campo_mesa_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    ordenar(el, api, function () { var c = CM8[N.rot(CM8.length, u)]; return { cons: 'ORDENÁ EL VIAJE DE ' + c[0] + ', DESDE EL CAMPO.', items: c[1].map(function (x) { return x[0] + ' ' + x[1]; }), bien: '¡MUY BIEN! DEL CAMPO A LA MESA.' }; });
+  } };
+  var GR8 = ['🥦 FRUTAS Y VERDURAS', '🍞 CEREALES Y LEGUMBRES', '🥛 LÁCTEOS', '🍗 CARNES Y HUEVOS', '🍬 DULCES Y GRASAS'];
+  var GA8 = [['🍎', 'MANZANA', 0], ['🥕', 'ZANAHORIA', 0], ['🍌', 'BANANA', 0], ['🍚', 'ARROZ', 1], ['🍝', 'FIDEOS', 1], ['🍞', 'PAN', 1], ['🥛', 'LECHE', 2], ['🧀', 'QUESO', 2], ['🍗', 'POLLO', 3], ['🐟', 'PESCADO', 3], ['🥚', 'HUEVO', 3], ['🍬', 'CARAMELOS', 4], ['🍫', 'CHOCOLATE', 4], ['🧈', 'MANTECA', 4]];
+  function gnom8(k) { return GR8[k].slice(GR8[k].indexOf(' ') + 1); }
+  M.grupo_alimento = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('a', 'Alimento', GA8.map(function (x, i) { return [i, x[0] + ' ' + x[1]]; }), 0), function (o) { var a = GA8[+(o.a || 0)] || GA8[0];
+      return [{ vis: '<div class="md-emo">' + a[0] + '</div><p class="md-big">' + a[1] + '</p>', txt: 'LOS ALIMENTOS QUE SE PARECEN SE JUNTAN EN <b>GRUPOS</b>. ¿EN CUÁL VA ' + a[1] + '?' },
+        { vis: '<div class="md-emo">' + a[0] + ' ➜ ' + GR8[a[2]].split(' ')[0] + '</div>', txt: 'PENSAMOS QUÉ TIPO DE ALIMENTO ES Y BUSCAMOS SU GRUPO.' },
+        { vis: '<div class="md-emo">' + a[0] + '</div>' + card(GR8[a[2]]), txt: a[1] + ' VA EN EL GRUPO DE <b>' + gnom8(a[2]) + '</b>.' },
+        { vis: fila(GR8.map(function (x, i) { return ficha(x.split(' ')[0], gnom8(i), i === a[2] ? 'on' : ''); }).join('')) + card('🍽️ CINCO GRUPOS DE ALIMENTOS'), txt: 'HAY <b>CINCO</b> GRUPOS. CADA ALIMENTO VA EN UNO.' }]; });
+  } };
+  M.grupo_alimento_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var a = GA8[N.rot(GA8.length, u)], ot = mezclar([0, 1, 2, 3, 4].filter(function (k) { return k !== a[2]; })).slice(0, 2); return { cons: '¿EN QUÉ GRUPO VA <b>' + a[1] + '</b>?', html: '<div class="md-emo">' + a[0] + '</div>', ops: mezclar([GR8[a[2]], GR8[ot[0]], GR8[ot[1]]]), ok: GR8[a[2]], ayuda: 'PENSÁ: ¿ES FRUTA, CEREAL, LÁCTEO, CARNE O GOLOSINA?', bien: '¡SÍ! ' + gnom8(a[2]) + '.' }; });
+  } };
+  var PS8 = ['NOS AYUDAN A <b>NO ENFERMARNOS</b>', 'NOS DAN <b>ENERGÍA</b> PARA JUGAR', 'HACEN FUERTES LOS <b>HUESOS</b> Y LOS DIENTES', 'NOS AYUDAN A <b>CRECER</b>', 'SOLO <b>DE VEZ EN CUANDO</b>: TIENEN MUCHA AZÚCAR O GRASA'];
+  M.para_que_sirve = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var P = [{ vis: '<div class="md-emo">🍽️❓</div>', txt: 'CADA GRUPO DE ALIMENTOS LE DA ALGO DISTINTO A NUESTRO <b>CUERPO</b>.' }];
+      GR8.forEach(function (g, k) { P.push({ vis: fila(GR8.slice(0, k + 1).map(function (x, j) { return ficha(x.split(' ')[0], gnom8(j), j === k ? 'on' : ''); }).join('')) + card(g + ': ' + PS8[k].replace(/<\/?b>/g, '')), txt: gnom8(k) + ': ' + PS8[k] + '.' }); });
+      P.push({ vis: fila(GR8.slice(0, 4).map(function (x) { return ficha(x.split(' ')[0], '✅'); }).join('')) + card('💪 COMEMOS UN POCO DE CADA GRUPO'), txt: 'POR ESO CONVIENE COMER <b>VARIADO</b>.' }); return P; });
+  } };
+  M.para_que_sirve_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var k = N.rot(4, u), ot = mezclar([0, 1, 2, 3].filter(function (j) { return j !== k; })).slice(0, 2); return { cons: '¿QUÉ GRUPO ' + PS8[k].replace(/<\/?b>/g, '').replace(/^NOS AYUDAN|^NOS DAN|^HACEN/, function (m) { return { 'NOS AYUDAN': 'NOS AYUDA', 'NOS DAN': 'NOS DA', 'HACEN': 'HACE' }[m]; }) + '?', html: '<div class="md-emo">💪</div>', ops: mezclar([GR8[k], GR8[ot[0]], GR8[ot[1]]]), ok: GR8[k], ayuda: 'FRUTAS: SALUD. CEREALES: ENERGÍA. LÁCTEOS: HUESOS. CARNES: CRECER.', bien: '¡SÍ! ' + gnom8(k) + '.' }; });
+  } };
+  var PL8 = [['🥗', 'VERDURAS Y FRUTAS', '#7cc04b', 'LA <b>MITAD</b> DEL PLATO: VERDURAS Y FRUTAS', 50], ['🍚', 'CEREALES O LEGUMBRES', '#f4c542', 'UN <b>CUARTO</b>: CEREALES O LEGUMBRES', 25], ['🍗', 'CARNE O HUEVO', '#e8735a', 'EL OTRO <b>CUARTO</b>: CARNE, PESCADO O HUEVO', 25]];
+  var MEN8 = [['ALMUERZO', ['🥗 ENSALADA', '🍚 ARROZ', '🍗 POLLO']], ['CENA', ['🎃 ZAPALLO', '🍝 FIDEOS', '🥚 HUEVO']], ['OTRO DÍA', ['🥦 BRÓCOLI', '🥔 PURÉ', '🐟 PESCADO']]];
+  function plato8(n) { var g = [], a = 0; PL8.forEach(function (x, k) { var c = k < n ? x[2] : '#e6e6e6'; g.push(c + ' ' + a + '% ' + (a + x[4]) + '%'); a += x[4]; });
+    return '<div style="width:150px;height:150px;border-radius:50%;margin:6px auto;border:8px solid #fff;box-shadow:0 0 0 3px #ccc;background:conic-gradient(' + g.join(',') + ')"></div>'; }
+  M.plato_armar = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('m', 'Comida', MEN8.map(function (x, i) { return [i, x[0]]; }), 0), function (o) { var m = MEN8[+(o.m || 0)] || MEN8[0];
+      var P = [{ vis: plato8(0), txt: 'NINA ARMA UN <b>PLATO SALUDABLE</b> PARA ' + (m[0] === 'OTRO DÍA' ? 'OTRO DÍA' : 'LA ' + m[0]).replace('LA ALMUERZO', 'EL ALMUERZO') + '.' }];
+      PL8.forEach(function (x, k) { P.push({ vis: plato8(k + 1) + card(m[1][k]), txt: (k + 1) + '. ' + x[3] + ': ' + m[1][k].slice(m[1][k].indexOf(' ') + 1) + '.' }); });
+      P.push({ vis: plato8(3) + card('💧 Y PARA TOMAR, AGUA'), txt: 'PARA TOMAR, LO MEJOR ES EL <b>AGUA</b>.' }); return P; });
+  } };
+  M.plato_armar_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var k = N.rot(3, u), m = MEN8[Math.floor(Math.random() * MEN8.length)], ya = m[1].filter(function (x, j) { return j !== k; }); return { cons: 'EL PLATO TIENE ' + ya.map(function (x) { return x.slice(x.indexOf(' ') + 1); }).join(' Y ') + '. ¿QUÉ LE FALTA PARA SER SALUDABLE?', html: '<div class="md-emo">' + ya.map(function (x) { return x.split(' ')[0]; }).join('') + '❔</div>', ops: PL8.map(function (x) { return x[0] + ' ' + x[1]; }), ok: PL8[k][0] + ' ' + PL8[k][1], ayuda: 'MITAD VERDURAS, UN CUARTO CEREALES, UN CUARTO CARNE O HUEVO.', bien: '¡SÍ! ' + PL8[k][1] + '.' }; });
+  } };
+  var CV8 = [['🍎', 'FRUTA', 0], ['🥦', 'VERDURAS', 0], ['💧', 'AGUA', 0], ['🥛', 'LECHE', 0], ['🍞', 'PAN', 0], ['🍬', 'GOLOSINAS', 1], ['🥤', 'GASEOSA', 1], ['🍟', 'PAPAS FRITAS', 1], ['🍰', 'TORTA', 1], ['🍭', 'CHUPETÍN', 1]];
+  var CVC8 = ['📅 TODOS LOS DÍAS', '🎉 DE VEZ EN CUANDO'];
+  M.cada_dia = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, '', function () { var d = CV8.filter(function (x) { return !x[2]; }), v = CV8.filter(function (x) { return x[2]; });
+      return [{ vis: '<div class="md-emo">📅🎉</div>', txt: 'HAY ALIMENTOS PARA <b>TODOS LOS DÍAS</b> Y OTROS PARA DE VEZ EN CUANDO.' },
+        { vis: fila(d.map(function (x) { return ficha(x[0], x[1]); }).join('')) + card(CVC8[0]), txt: 'FRUTAS, VERDURAS, LECHE, PAN Y AGUA: <b>TODOS LOS DÍAS</b>.' },
+        { vis: fila(v.map(function (x) { return ficha(x[0], x[1]); }).join('')) + card(CVC8[1]), txt: 'GOLOSINAS, GASEOSA, TORTA Y PAPAS FRITAS: <b>DE VEZ EN CUANDO</b>.' },
+        { vis: '<div class="md-emo">🍬🍟 ➜ 🧂🍯🧈</div>' + card('TIENEN MUCHA AZÚCAR, GRASA O SAL'), txt: '¿POR QUÉ? TIENEN MUCHA <b>AZÚCAR</b>, GRASA O SAL.' },
+        { vis: '<div class="md-emo">🎂</div>' + card('🎉 UN CUMPLEAÑOS, SÍ. TODOS LOS DÍAS, NO'), txt: 'UNA TORTA EN UN CUMPLEAÑOS ESTÁ BIEN; TODOS LOS DÍAS, <b>NO</b>.' }]; });
+  } };
+  M.cada_dia_x = { tipo: 'ejercicio', render: function (el, p, api) {
+    cajas(el, api, function () { var it = mezclar(CV8.filter(function (x) { return !x[2]; })).slice(0, 3).concat(mezclar(CV8.filter(function (x) { return x[2]; })).slice(0, 3)); return { tit: '¿CUÁNDO CONVIENE COMERLO?', cajas: CVC8, items: mezclar(it).map(function (x, i) { return { v: 'v' + i, t: x[0] + ' ' + x[1], c: x[2] }; }) }; }); otro(el);
+  } };
+  function oct8(t) { return '<span style="display:inline-flex;align-items:center;justify-content:center;width:86px;height:86px;background:#111;color:#fff;font-size:11px;font-weight:800;text-align:center;line-height:1.15;padding:8px;box-sizing:border-box;margin:3px;clip-path:polygon(30% 0,70% 0,100% 30%,100% 70%,70% 100%,30% 100%,0 70%,0 30%)">' + t + '</span>'; }
+  var SE8 = [['🍪', 'LAS', 'GALLETITAS', ['AZÚCARES', 'GRASAS', 'CALORÍAS']], ['🥤', 'LA', 'GASEOSA', ['AZÚCARES', 'CALORÍAS']], ['🥔', 'LAS', 'PAPAS DE PAQUETE', ['SODIO', 'GRASAS', 'CALORÍAS']], ['🧃', 'EL', 'JUGO EN CAJA', ['AZÚCARES']], ['🥛', 'LA', 'LECHE', []], ['💧', 'EL', 'AGUA', []]];
+  var SEX8 = { 'AZÚCARES': 'TIENE MUCHA <b>AZÚCAR</b>', 'GRASAS': 'TIENE MUCHA <b>GRASA</b>', 'SODIO': 'TIENE MUCHA <b>SAL</b> (EL SODIO ES SAL)', 'CALORÍAS': 'TIENE MUCHAS <b>CALORÍAS</b>: ENERGÍA DE MÁS' };
+  function sellos8(s) { return s.length ? '<div class="md-fila">' + s.map(function (x) { return oct8('EXCESO EN ' + x); }).join('') + '</div>' : card('✅ SIN SELLOS'); }
+  M.etiqueta_sellos = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('a', 'Producto', SE8.map(function (x, i) { return [i, x[0] + ' ' + x[2]]; }), 0), function (o) { var a = SE8[+(o.a || 0)] || SE8[0], s = a[3];
+      var P = [{ vis: '<div class="md-emo">' + a[0] + '</div><p class="md-big">' + a[2] + '</p>', txt: 'EN EL SUPER, NINA MIRA EL PAQUETE DE ' + a[1] + ' ' + a[2] + '.' },
+        { vis: '<div class="md-emo">' + a[0] + '🔍</div>' + sellos8(s), txt: s.length ? 'BUSCA LOS <b>SELLOS NEGROS</b>: TIENE ' + s.length + '.' : 'BUSCA LOS <b>SELLOS NEGROS</b>: ¡NO TIENE NINGUNO!' }];
+      s.forEach(function (x) { P.push({ vis: oct8('EXCESO EN ' + x), txt: 'EXCESO EN ' + x + ': ' + SEX8[x] + '.' }); });
+      P.push({ vis: sellos8(s) + card(s.length ? '⚫ MÁS SELLOS: COMERLO DE VEZ EN CUANDO' : '✅ SIN SELLOS: PUEDE SER DE TODOS LOS DÍAS'), txt: 'CUANTOS MÁS SELLOS, MENOS SEGUIDO CONVIENE <b>COMERLO</b>.' }); return P; });
+  } };
+  M.etiqueta_sellos_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {}, Q = [[0, 4], [1, 5], [2, 3], [0, 3], [2, 4], [1, 3]];
+    elegir(el, api, function () { var q = Q[N.rot(Q.length, u)], a = SE8[q[0]], b = SE8[q[1]]; return { cons: '¿CUÁL TIENE <b>MENOS SELLOS</b> Y CONVIENE MÁS SEGUIDO?', html: '<div style="text-align:center"><b>' + a[0] + ' ' + a[2] + '</b>' + sellos8(a[3]) + '<b>' + b[0] + ' ' + b[2] + '</b>' + sellos8(b[3]) + '</div>', ops: mezclar([a[0] + ' ' + a[2], b[0] + ' ' + b[2]]), ok: b[0] + ' ' + b[2], ayuda: 'CONTÁ LOS SELLOS NEGROS DE CADA UNO.', bien: '¡SÍ! ' + b[2] + ' TIENE MENOS SELLOS.' }; });
+  } };
+  var IN8 = [['🧃', 'EL JUGO EN CAJA', ['💧', 'AGUA'], ['🍚', 'AZÚCAR'], ['🍊', 'JUGO DE NARANJA']], ['🥣', 'EL CEREAL DEL DESAYUNO', ['🍚', 'AZÚCAR'], ['🌽', 'MAÍZ'], ['🧂', 'SAL']], ['🍞', 'EL PAN', ['🌾', 'HARINA'], ['💧', 'AGUA'], ['🧂', 'SAL']], ['🥛', 'EL YOGUR', ['🥛', 'LECHE'], ['🍚', 'AZÚCAR'], ['🍓', 'FRUTILLA']]];
+  M.ingredientes_orden = { tipo: 'ejemplo', pasos: true, render: function (el, p) {
+    escena(el, sel('a', 'Producto', IN8.map(function (x, i) { return [i, x[0] + ' ' + x[1].replace(/^(EL|LA) /, '')]; }), 0), function (o) { var a = IN8[+(o.a || 0)] || IN8[0], L = a.slice(2);
+      var P = [{ vis: '<div class="md-emo">' + a[0] + '📝</div>', txt: 'ATRÁS DEL PAQUETE HAY UNA LISTA: LOS <b>INGREDIENTES</b>. DICE QUÉ TIENE ' + a[1] + '.' }];
+      L.forEach(function (x, k) { P.push({ vis: lineaP(L, k), txt: (k + 1) + '. ' + x[1] + '.' }); });
+      P.push({ vis: lineaP(L, 2) + card('🥇 EL PRIMERO ES EL QUE MÁS HAY'), txt: 'EL PRIMERO DE LA LISTA ES EL QUE <b>MÁS</b> HAY.' });
+      P.push({ vis: '<div class="md-emo">' + a[0] + ' = ' + L[0][0] + '</div>' + card('🥇 ' + L[0][1]), txt: 'ENTONCES ' + a[1] + ' TIENE MÁS <b>' + L[0][1] + '</b> QUE OTRA COSA.' }); return P; });
+  } };
+  M.ingredientes_orden_x = { tipo: 'ejercicio', render: function (el, p, api) { var u = {};
+    elegir(el, api, function () { var a = IN8[N.rot(IN8.length, u)], L = a.slice(2); return { cons: 'INGREDIENTES DE ' + a[1] + ': ' + L.map(function (x) { return x[1]; }).join(', ') + '. ¿QUÉ TIENE MÁS?', html: '<div class="md-emo">' + a[0] + '📝</div>', ops: mezclar(L.map(function (x) { return x[0] + ' ' + x[1]; })), ok: L[0][0] + ' ' + L[0][1], ayuda: 'EL PRIMERO DE LA LISTA ES EL QUE MÁS HAY.', bien: '¡SÍ! ' + L[0][1] + '.' }; });
+  } };
+
   // ================================================== SOCIALES ==================================================
   var LUG = [['CASA', '🏠', 1, 3], ['ESCUELA', '🏫', 3, 1], ['PLAZA', '🌳', 1, 1], ['HOSPITAL', '🏥', 4, 3], ['SUPERMERCADO', '🛒', 3, 3], ['BOMBEROS', '🚒', 3, 4], ['MUNICIPALIDAD', '🏛️', 1, 0], ['BIBLIOTECA', '📚', 0, 3]];
   function plano(o) { o = o || {}; var s = rc(0, 0, 330, 330, '#ECEFF1'); for (var i = 0; i < 5; i++) for (var j = 0; j < 5; j++) s += rc(14 + i * 62, 14 + j * 62, 50, 50, '#C8E6C9', null, 6);

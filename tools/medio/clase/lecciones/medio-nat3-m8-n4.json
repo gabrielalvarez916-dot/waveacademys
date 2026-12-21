@@ -1,0 +1,122 @@
+{
+ "slug": "medio-nat3-m8-n4",
+ "step_id": "e78a0bd4-98ca-455e-8d4f-f35576a451b5",
+ "materia": "Ciencias Naturales 3",
+ "titulo": "Leemos etiquetas",
+ "sub": "Ciencias Naturales 3 · Misión 8 · Nivel 4",
+ "estilo": "primeros",
+ "escenas": [
+  {
+   "t": "chat",
+   "contacto": {
+    "nombre": "Leo",
+    "emoji": "👦"
+   },
+   "mensajes": [
+    {
+     "yo": false,
+     "txt": "Estoy en el súper 🛒"
+    },
+    {
+     "yo": false,
+     "txt": "¿Qué son estos sellos negros? ⬛"
+    },
+    {
+     "yo": true,
+     "txt": "¡Te explico! Avisan algo 🔍"
+    }
+   ],
+   "titulo": "LEEMOS",
+   "sub": "etiquetas",
+   "voz": [
+    "Leo está en el *súper*.",
+    "Ve unos *sellos negros* en un paquete.",
+    "Hoy aprendemos a leer *etiquetas*."
+   ]
+  },
+  {
+   "t": "definicion",
+   "palabra": "SELLO",
+   "texto": "Avisa que tiene algo de más",
+   "emoji": "⬛",
+   "voz": [
+    "El *sello* negro avisa algo.",
+    "Dice que el alimento tiene algo *de más*."
+   ]
+  },
+  {
+   "t": "datoloco",
+   "texto": "Una botella de gaseosa puede tener cucharaditas de azúcar",
+   "emoji": "🥤",
+   "numero": 10,
+   "unidad": "o más",
+   "voz": [
+    "¿Sabías qué? Una gaseosa tiene mucha *azúcar*.",
+    "¡Diez cucharaditas o *más* en una botella!"
+   ]
+  },
+  {
+   "t": "dilema",
+   "situacion": "Leo elige la merienda",
+   "emoji": "🍪",
+   "a": {
+    "txt": "Galletitas con 3 sellos",
+    "consecuencia": "Mucha azúcar y grasa",
+    "emoji": "😟"
+   },
+   "b": {
+    "txt": "Una manzana",
+    "consecuencia": "Sin sellos: ¡a comer!",
+    "emoji": "😊"
+   },
+   "voz": [
+    "Leo elige la *merienda*.",
+    "Las galletitas tienen *tres* sellos.",
+    "La manzana no tiene *ninguno*.",
+    "¡Leo elige la *manzana*!"
+   ]
+  },
+  {
+   "t": "pregunta",
+   "pregunta": "Azúcar, maíz y sal: ¿qué tiene más?",
+   "opciones": [
+    "AZÚCAR",
+    "SAL"
+   ],
+   "correcta": 0,
+   "voz": [
+    "Ahora vos: mirá los *ingredientes*.",
+    "El primero es el que más hay.",
+    "¡Tiene más *azúcar*!"
+   ]
+  },
+  {
+   "t": "resumen",
+   "items": [
+    [
+     "SELLOS",
+     "avisan qué tiene de más"
+    ],
+    [
+     "INGREDIENTES",
+     "el primero, el que más hay"
+    ],
+    [
+     "ELEGIR",
+     "menos sellos"
+    ]
+   ],
+   "fin": {
+    "titulo": "¡CLASE TERMINADA!",
+    "sub": "Ahora, a practicar 🚀"
+   },
+   "voz": [
+    "Repasemos lo que aprendimos.",
+    "Los *sellos* avisan qué tiene de más.",
+    "El primer *ingrediente* es el que más hay.",
+    "Elegimos lo que tiene *menos* sellos.",
+    "¡Muy bien! Ahora, *a practicar*."
+   ]
+  }
+ ]
+}

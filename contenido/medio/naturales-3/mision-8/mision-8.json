@@ -1,0 +1,1694 @@
+{
+ "subject_id": "6d524570-8953-4105-9fc4-f937d67f13b3",
+ "tema": 8,
+ "estilo": "primeros",
+ "practica": "Práctica general: alimentos y salud",
+ "examen_titulo": "Nivel jefe: alimentos y salud",
+ "niveles": {
+  "1": {
+   "estilo": "primeros",
+   "objetivo": "Vas a descubrir de dónde vienen los alimentos.",
+   "vas_a_ver": [
+    "Origen vegetal",
+    "Origen animal",
+    "Origen mineral"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "¿De dónde vienen?",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Origen vegetal",
+       "texto": "Alimentos que vienen de las plantas."
+      },
+      {
+       "tipo": "definicion",
+       "titulo": "Origen animal",
+       "texto": "Alimentos que vienen de los animales."
+      },
+      {
+       "tipo": "definicion",
+       "titulo": "Origen mineral",
+       "texto": "Alimentos que no vienen de seres vivos."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Tres orígenes",
+       "texto": "Un ejemplo de cada uno.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Del campo a la mesa",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "El <b>trigo</b> crece en el campo."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "En el molino se hace <b>harina</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "En la panadería se hornea el <b>pan</b>."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "El viaje del pan",
+       "texto": "Paso a paso.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Para practicar",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Mirá las tarjetas. Las vas a usar en la carpeta."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "¿De dónde viene?",
+       "texto": "Pensá en cada una.",
+       "png_base64": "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"
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "El huevo",
+    "planteo": "¿De dónde viene?",
+    "pasos": [
+     "Lo pone la gallina.",
+     "La gallina es un animal.",
+     "Es de origen animal."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "La zanahoria viene de una planta. Es de origen…",
+    "pasos": [
+     "…___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "Tu lista",
+    "planteo": "Escribí un alimento de cada origen."
+   },
+   "tip": {
+    "titulo": "Preguntá",
+    "texto": "¿Viene de una planta, de un animal o de ninguno?"
+   },
+   "ojo": [
+    "El agua y la sal son de origen mineral.",
+    "La miel viene de las abejas."
+   ],
+   "resumen": [
+    {
+     "titulo": "Vegetal",
+     "texto": "De las plantas."
+    },
+    {
+     "titulo": "Animal",
+     "texto": "De los animales."
+    },
+    {
+     "titulo": "Mineral",
+     "texto": "Agua y sal."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Origen",
+     "significado": "Lugar de donde viene algo."
+    },
+    {
+     "palabra": "Molino",
+     "significado": "Lugar donde se muele el trigo."
+    }
+   ],
+   "carpeta": [
+    "TARJETA 1: LA LECHE, ¿DE QUÉ ORIGEN ES?",
+    "TARJETA 2: LA MANZANA, ¿DE QUÉ ORIGEN ES?",
+    "CONTÁ EL VIAJE DEL PAN, DESDE EL CAMPO HASTA TU MESA.",
+    "LEO DICE QUE TODOS LOS ALIMENTOS VIENEN DE LAS PLANTAS. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "ANIMAL",
+     "animal",
+     "Animal",
+     "ORIGEN ANIMAL",
+     "origen animal",
+     "Origen animal",
+     "DE ORIGEN ANIMAL",
+     "de origen animal",
+     "De origen animal"
+    ],
+    [
+     "VEGETAL",
+     "vegetal",
+     "Vegetal",
+     "ORIGEN VEGETAL",
+     "origen vegetal",
+     "Origen vegetal",
+     "DE ORIGEN VEGETAL",
+     "de origen vegetal",
+     "De origen vegetal"
+    ],
+    [
+     "MI RESPUESTA"
+    ],
+    [
+     "NO",
+     "no",
+     "No"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "VEGETAL.",
+    "solo": "Tu lista.",
+    "carpeta": [
+     "ANIMAL.",
+     "VEGETAL.",
+     "TRIGO, HARINA Y PAN.",
+     "NO: LA LECHE VIENE DE LA VACA."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "¿DE DÓNDE VIENE?",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CADA ALIMENTO VIENE DE ALGÚN LUGAR: DE UNA PLANTA, DE UN ANIMAL O DE LA NATURALEZA SIN VIDA."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "VEGETAL: DE LAS PLANTAS.",
+         "ANIMAL: DE LOS ANIMALES.",
+         "MINERAL: AGUA Y SAL."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "origen_alimento",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "origen_alimento_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "DEL CAMPO A LA MESA",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "MUCHOS ALIMENTOS HACEN UN VIAJE: SE COSECHAN, SE TRANSFORMAN Y LLEGAN AL NEGOCIO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EMPIEZA EN EL CAMPO O LA HUERTA.",
+         "SIGUE EN UNA FÁBRICA.",
+         "TERMINA EN LA MESA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "del_campo_mesa",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "del_campo_mesa_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "ORIGEN VEGETAL",
+      "definicion": "SON LOS ALIMENTOS QUE VIENEN DE LAS PLANTAS.",
+      "ejemplo": "LA MANZANA Y EL PAN 🍎."
+     },
+     {
+      "concepto": "ORIGEN ANIMAL",
+      "definicion": "SON LOS ALIMENTOS QUE VIENEN DE LOS ANIMALES.",
+      "ejemplo": "LA LECHE, EL HUEVO Y LA MIEL 🥚."
+     },
+     {
+      "concepto": "ORIGEN MINERAL",
+      "definicion": "SON LOS QUE NO VIENEN DE UN SER VIVO.",
+      "ejemplo": "EL AGUA Y LA SAL 🧂."
+     }
+    ]
+   }
+  },
+  "2": {
+   "estilo": "primeros",
+   "objetivo": "Vas a ordenar los alimentos en grupos.",
+   "vas_a_ver": [
+    "Cinco grupos",
+    "Para qué sirve cada uno",
+    "Comer variado"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Los grupos",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Grupos de alimentos",
+       "texto": "Alimentos parecidos que van juntos."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Frutas y verduras. Cereales y legumbres."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Lácteos. Carnes y huevos."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Y <b>dulces y grasas</b>: solo un poco."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Cinco grupos",
+       "texto": "Un ejemplo de cada uno.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Para qué sirven",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Las frutas y verduras nos cuidan de <b>enfermarnos</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Los cereales nos dan <b>energía</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Los lácteos fortalecen los <b>huesos</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Las carnes y huevos nos ayudan a <b>crecer</b>."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Cada grupo ayuda",
+       "texto": "Por eso comemos variado.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Para practicar",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Mirá las tarjetas. Las vas a usar en la carpeta."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "¿Qué grupo es?",
+       "texto": "Pensá en cada una.",
+       "png_base64": "iVBORw0KGgoAAAANSUhEUgAAAa4AAAFSCAMAAACde8vKAAAAYFBMVEX////+/v7//fLz8enc2c/mysOqxcKoqqRapKBLnZz/mIb/kYH/kYD/kH7/jn3/jntMk5D/inj/hnT/gG19iYdsg4EfhYMagoESfn0PfXwOfHv/e2f/emZfb281Sk0kOz87b+6qAAAI2UlEQVR42u2dYWPiKBBAVRA0vbttlWhrG/z///IgCYRYtRLXZL1774saA+nO6wwTbLuzGQAAAAAAAAAAAAAAAAAAAAAAwH+duVTr193+HR7Nbve6UuIuWWq1P8CYvK4GGxMrwjc+ezUfZEu2mfW+e12v4NG4NacVtp4PtrVz9XQB4yDaxWeAL+EH7hQxHNlYvQCtsnX5YTsSa3yUC/yHzC2FftHD1lS+1gOSi0o4TT30LUdmO++G7IncdOml8hoNv94RuInSK7vZUNTCCfGlbZ67dNFoTIWPvszU9UHYply8snSt3U0XYXuaXuMVXegCdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdKELXegCdKELXeiC/70uqR3ywj9DR/zfdfaPF+YwpYmTCHeaiuNluEaD7Aa4EfGvRQt3oDRT/W89z6JLVseaC38TvX3X48PsH8XlSY62mUb6p3G8F1x289S+TW9aJyseMAJdV3Qd79elu5OO5iZdpj/tQtjuQCXQdUVXZarruqqGi7pq41YrXQXv53XZOE9txyiljW101SPdgVpjha6rmOu6krfO6qpiSlStpvO6dE+waZ/6gSrmt7qS6ej6HbpksgK1TzN0xbPK5mnZPUXXIF2mbujUJV06uol2zusqm84waK26NtB2X4BKZkPXEF1tB3BNV5XMZK63GnaRvLT17YHo8rPJVYGuh+kySflqn/+oS8R5rewrEui6U1fT0Jlbs6u83hm2ZlVp47cB2TViq3Hz2nW6HyKazl+wdv1RnaG6oKvtMWTb0NAZ5uuSrlypIfddMdY2bfViaevrEmGnyTZvq2ic+67r+N3Y0K23lU2fqihrVKurfSn76VVp2e1q1N8Afp/DBpNlN7AplpVWUoXbanY1btZ17PVs53Qle33Hk72+73uGzeB0D1Au+nuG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"
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "La leche",
+    "planteo": "¿En qué grupo va?",
+    "pasos": [
+     "Viene de la vaca.",
+     "Es como el yogur y el queso.",
+     "Va en los lácteos."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "Los cereales nos dan…",
+    "pasos": [
+     "…___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "Tu lista",
+    "planteo": "Escribí un alimento de cada grupo."
+   },
+   "tip": {
+    "titulo": "Comer variado",
+    "texto": "Un poco de cada grupo, todos los días."
+   },
+   "ojo": [
+    "Los dulces no son para todos los días.",
+    "Cada grupo ayuda de una forma distinta."
+   ],
+   "resumen": [
+    {
+     "titulo": "Grupos",
+     "texto": "Alimentos parecidos."
+    },
+    {
+     "titulo": "Cinco",
+     "texto": "Grupos distintos."
+    },
+    {
+     "titulo": "Variado",
+     "texto": "Un poco de cada uno."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Lácteos",
+     "significado": "Leche, yogur y queso."
+    },
+    {
+     "palabra": "Legumbres",
+     "significado": "Lentejas, porotos y garbanzos."
+    }
+   ],
+   "carpeta": [
+    "TARJETA 1: EL QUESO, ¿EN QUÉ GRUPO VA?",
+    "TARJETA 2: EL ARROZ, ¿EN QUÉ GRUPO VA?",
+    "¿POR QUÉ CONVIENE COMER DE TODOS LOS GRUPOS?",
+    "LEO DICE QUE LOS DULCES SON PARA TODOS LOS DÍAS. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "LÁCTEOS",
+     "lácteos",
+     "Lácteos",
+     "LACTEOS",
+     "lacteos",
+     "Lacteos",
+     "EN LÁCTEOS",
+     "en lácteos",
+     "En lácteos",
+     "EN LACTEOS",
+     "en lacteos",
+     "En lacteos"
+    ],
+    [
+     "CEREALES",
+     "cereales",
+     "Cereales",
+     "CEREALES Y LEGUMBRES",
+     "cereales y legumbres",
+     "Cereales y legumbres",
+     "EN CEREALES",
+     "en cereales",
+     "En cereales"
+    ],
+    [
+     "MI RESPUESTA"
+    ],
+    [
+     "NO",
+     "no",
+     "No"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "ENERGÍA.",
+    "solo": "Tu lista.",
+    "carpeta": [
+     "LÁCTEOS.",
+     "CEREALES.",
+     "CADA GRUPO AYUDA DISTINTO.",
+     "NO: DE VEZ EN CUANDO."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "CADA UNO EN SU GRUPO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "PARA ORDENAR LO QUE COMEMOS, JUNTAMOS LOS ALIMENTOS QUE SE PARECEN."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "EL QUESO VA CON LA LECHE.",
+         "EL POLLO VA CON EL HUEVO.",
+         "EL CARAMELO VA CON LOS DULCES."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "grupo_alimento",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "grupo_alimento_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "¿PARA QUÉ SIRVE?",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "CADA GRUPO LE DA ALGO DISTINTO AL CUERPO. POR ESO CONVIENE COMER UN POCO DE CADA UNO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "ENERGÍA PARA JUGAR.",
+         "HUESOS FUERTES.",
+         "CRECER SANOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "para_que_sirve",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "para_que_sirve_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "GRUPOS DE ALIMENTOS",
+      "definicion": "SON CONJUNTOS DE ALIMENTOS PARECIDOS.",
+      "ejemplo": "LECHE, YOGUR Y QUESO: LÁCTEOS 🥛."
+     },
+     {
+      "concepto": "CEREALES",
+      "definicion": "NOS DAN ENERGÍA PARA MOVERNOS Y JUGAR.",
+      "ejemplo": "EL ARROZ Y LOS FIDEOS 🍚."
+     },
+     {
+      "concepto": "COMER VARIADO",
+      "definicion": "ES COMER UN POCO DE CADA GRUPO.",
+      "ejemplo": "FRUTA, PAN, LECHE Y HUEVO 🍽️."
+     }
+    ]
+   }
+  },
+  "3": {
+   "estilo": "primeros",
+   "objetivo": "Vas a armar un plato saludable.",
+   "vas_a_ver": [
+    "El plato",
+    "Todos los días",
+    "De vez en cuando"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Un plato saludable",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "La <b>mitad</b> del plato: verduras y frutas."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Un <b>cuarto</b>: cereales o legumbres."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "El otro <b>cuarto</b>: carne, pescado o huevo."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Para tomar: <b>agua</b>."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "El plato de Nina",
+       "texto": "Partes del plato.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "¿Cuándo?",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Todos los días",
+       "texto": "Frutas, verduras, leche, pan y agua."
+      },
+      {
+       "tipo": "definicion",
+       "titulo": "De vez en cuando",
+       "texto": "Golosinas, gaseosa, torta y papas fritas."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Tienen mucha <b>azúcar</b>, grasa o sal."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Dos grupos",
+       "texto": "Para pensar.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Para practicar",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Mirá las tarjetas. Las vas a usar en la carpeta."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "El plato",
+       "texto": "Pensá en cada una.",
+       "png_base64": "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"
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "La cena",
+    "planteo": "¿Cómo la armo?",
+    "pasos": [
+     "Mitad: zapallo.",
+     "Un cuarto: fideos.",
+     "Un cuarto: huevo."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "La mitad del plato es de verduras y…",
+    "pasos": [
+     "…___ ."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "Tu plato",
+    "planteo": "Dibujá tu plato saludable y ponele nombres."
+   },
+   "tip": {
+    "titulo": "Mirá los colores",
+    "texto": "Un plato con muchos colores es más variado."
+   },
+   "ojo": [
+    "La torta es de vez en cuando.",
+    "El agua es la mejor bebida."
+   ],
+   "resumen": [
+    {
+     "titulo": "Mitad",
+     "texto": "Verduras y frutas."
+    },
+    {
+     "titulo": "Cuartos",
+     "texto": "Cereales y carne."
+    },
+    {
+     "titulo": "Agua",
+     "texto": "Para tomar."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Saludable",
+     "significado": "Que hace bien al cuerpo."
+    },
+    {
+     "palabra": "Mitad",
+     "significado": "Una de dos partes iguales."
+    }
+   ],
+   "carpeta": [
+    "TARJETA 1: ¿QUÉ VA EN LA MITAD DEL PLATO?",
+    "TARJETA 2: ¿QUÉ CONVIENE TOMAR CON LA COMIDA?",
+    "DIBUJÁ TU PLATO SALUDABLE Y PONELE NOMBRE A CADA PARTE.",
+    "LEO DICE QUE UN PLATO CON SOLO FIDEOS ES SALUDABLE. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
+   ],
+   "carpeta_nivel": [
+    "recordar",
+    "recordar",
+    "analizar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "VERDURAS",
+     "verduras",
+     "Verduras",
+     "VERDURAS Y FRUTAS",
+     "verduras y frutas",
+     "Verduras y frutas",
+     "FRUTAS Y VERDURAS",
+     "frutas y verduras",
+     "Frutas y verduras"
+    ],
+    [
+     "AGUA",
+     "agua",
+     "Agua",
+     "EL AGUA",
+     "el agua",
+     "El agua"
+    ],
+    [
+     "MI PLATO"
+    ],
+    [
+     "NO",
+     "no",
+     "No"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "FRUTAS.",
+    "solo": "Tu plato.",
+    "carpeta": [
+     "VERDURAS Y FRUTAS.",
+     "AGUA.",
+     "TU PLATO.",
+     "NO: LE FALTAN VERDURAS Y CARNE."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "MI PLATO",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "UN PLATO SALUDABLE TIENE UN POCO DE CADA GRUPO Y CADA PARTE OCUPA SU LUGAR."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "MITAD: VERDURAS Y FRUTAS.",
+         "UN CUARTO: CEREALES.",
+         "UN CUARTO: CARNE O HUEVO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "plato_armar",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "plato_armar_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "¿TODOS LOS DÍAS?",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "ALGUNOS ALIMENTOS NOS HACEN BIEN SIEMPRE. OTROS CONVIENE COMERLOS SOLO DE VEZ EN CUANDO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "FRUTAS, VERDURAS Y AGUA: SIEMPRE.",
+         "GOLOSINAS Y GASEOSA: A VECES.",
+         "TIENEN MUCHA AZÚCAR O GRASA."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "cada_dia",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "cada_dia_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "PLATO SALUDABLE",
+      "definicion": "MITAD VERDURAS Y FRUTAS, UN CUARTO CEREALES Y UN CUARTO CARNE O HUEVO.",
+      "ejemplo": "ENSALADA, ARROZ Y POLLO 🥗."
+     },
+     {
+      "concepto": "AGUA",
+      "definicion": "ES LA MEJOR BEBIDA PARA ACOMPAÑAR LA COMIDA.",
+      "ejemplo": "UN VASO DE AGUA 💧."
+     },
+     {
+      "concepto": "DE VEZ EN CUANDO",
+      "definicion": "SON LOS ALIMENTOS CON MUCHA AZÚCAR, GRASA O SAL.",
+      "ejemplo": "LA TORTA DEL CUMPLEAÑOS 🎂."
+     }
+    ]
+   }
+  },
+  "4": {
+   "estilo": "primeros",
+   "objetivo": "Vas a leer las etiquetas de los alimentos.",
+   "vas_a_ver": [
+    "Los sellos negros",
+    "Los ingredientes",
+    "Elegir mejor"
+   ],
+   "secciones": [
+    {
+     "etapa": 1,
+     "titulo": "Los sellos negros",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Sello",
+       "texto": "Octógono negro que avisa que algo tiene de más."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Exceso en azúcares: mucha <b>azúcar</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Exceso en sodio: mucha <b>sal</b>."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Más sellos: comerlo <b>de vez en cuando</b>."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Los sellos",
+       "texto": "Están adelante del paquete.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 1,
+     "titulo": "Los ingredientes",
+     "bloques": [
+      {
+       "tipo": "definicion",
+       "titulo": "Ingredientes",
+       "texto": "Lista de lo que tiene un alimento."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Está atrás del paquete."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "El <b>primero</b> es el que más hay."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "Jugo en caja",
+       "texto": "Sus ingredientes.",
+       "png_base64": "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"
+      }
+     ]
+    },
+    {
+     "etapa": 2,
+     "titulo": "Para practicar",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Mirá las tarjetas. Las vas a usar en la carpeta."
+      },
+      {
+       "tipo": "imagen",
+       "imagen_tipo": "ilustracion",
+       "titulo": "¿Qué elijo?",
+       "texto": "Pensá en cada una.",
+       "png_base64": "iVBORw0KGgoAAAANSUhEUgAAAa4AAAFSCAMAAACde8vKAAAAYFBMVEX////+/v7//fL69+7s7eTv4dbN29PR0srix8C3vriiwL3/mYf/kYGdpqKMmZZapKBLnZw6k5L/jnv/hnR/i4lYiIYfhYMSfn0OfHv/e2f/emZldHRNYGE4TVApQEMkOz+FlivFAAASYklEQVR42u2ca3ubuhKFEyRQFFc4afQkO1sS/v//8uh+wdAYtzHbPWt9aIyBAeZFo5E07sMDBEEQBEEQBEEQBEEQBEEQBEEQBEEQBEEQBEHQ367H4fnl9f0D+na9v74en+lvwRqO7/9At9Tr9cToEe67vd6fH69rWrFlfby+vhyh75btcyKwl8erab0eB9JBtxF9Pn5cyYu++4YJH96YmO+AjptxudPeKfx3cz07XsPWUAhae/J6uaJxIRLuIvJqfb8xnbenvCPH2K95PW9LNFx/B8ftlG5sTjaeEQt3lAttj1u7LiQae+m4tfNyJ8Bte3Zem1L5F9sc4ba7wWWj5yvctpeGrakhcAEXBFzABVzABQEXcAEXcEHABVzABVwQcAEXcAEXBFzABVzABQEXcAEXcEHABVzABVwQcAEXcAEXBFzABVzABQEXcAEXcEHABVzABVwQcAEXcAEXBFzAdTtclI9SynH9gF4obbSSPP9vRtyeIFncENXnrnO28nFUZo31RjjdWeEda7/uk3meTTKptVZq5PP/TYmNyu6RPP6Pc4T7A0VfXZznmyL1E0v/RGN/f7jkycus0pTTKWqKLiTGbal4gLKfi2/driGfe8oy3XBqJLrR/is73n7twOvmhmR1SvMW6Wzbc+Qm3WZA4y8++V3uyApXvuQk7g6X+jUuaipf8uZx+2/CNRRwrvGelnGxqeyg7XEnTfLF5QouM9UXuaPWZaPMtIqL+FdY8p4yoRKVSHi8DNfoJTrq/zovSfdhiLgG/3U+0Hp+PBVHe1dPYqA9l0bMX6NpZHTgyuHy9DSnQ7hCxjX157jYyOyWe+rTeI+pxjouXjWqrg8cqD1cm3zKF7im1qApzXIsTJoDnWkHiaR7S2GXzmL4FC/knK9So/LNzMVAWqjPcFUm/jJcquqkkpw/hMyR5E/jcm+IFNmou7eFlMC0wZFWkS3ucl+ZwHQZV3vjfwMuMi08knt4yrKvvwqGIePjF+Ny9lifXxN3tUnP08IhdVkV46lqNSrY1NJ/PMNFGeNLb+Kd46LJKyxm4y4khsd0IYtcnmqMl+Ki4WZ0wpFTEc1nQdrMtnXV+hOufnKN7gwXi4kh+btw9W3eZZKXRXiH+TfgEuFgkYNdTtDrjmaOS8xw6Yir881rBdc9JvJft66+xWVCT85SLLksM2SX4tLBAC3+d8PfUxlEZX9PK62tbl2+sbLzYMjFqE5/Xd/lveseiQ5DzAWdo4yLjMl/fzbV6P0412pqRkVUtL0onQ2aWNWXqWA3ArdX0cupxli1yL8El8z5cRdxyXas+6dxjbV5ObsT0eY7VaJASqZII9iIyw3QpkVcw68mc+4ElzLGzIN8mNQJuMhU+1P/cVz1JIrPZZSgS2k3L50ZlXFsbdyFiYonpnAapzvqYXIJmneHi4fAM8VkW88c7BuTkULIwNS5SXEvHeKRd0+QCO6OWzyErLjVX4SL+RQwm+fuhEmNYtRt3xWnVrTdoyYXBcMshxSjSV1SwhVmOGtcblzAuZxm7feepnjTyzrH1QQ/07zk0d2qMWDqGcYqMzxdhqsKeTwPGBYyQ3uKaucMBzObXMzJijjDdWonh/8mXB1PM9/GLnp4v5KS5duo8ydx+ZZAyxDdtieRLj/NJ4yEaWfg09KBZl2DK8x7krbfCyfSu0vk7QA/yb+k9u/Z6MumvYIP6ejcNbljSdc3BoZ6i5QNRupz8pUTGhYuS+bmacy67fUXhrSDuzGWdxB/n2nGqtiibPZQ0SLFajJWk4ELuCDgAi7gAi4IuIALuP5vcdFRm8nWQgo/YOQqy00pCfuXVcVRStXlEYM/VY20KtS0s4BailkRBeG23NKUQs10uLUXpiTGeB13PUXTvjRzO6pqI11b5UPt7K2q7lPON8IMiTM9NA+YLt71Kh8VLhwvNv9W7o+LmWrir1mnGON8qWhmzQs8IudVlOPiCkd9DT10iyvzacZR5SnAsmocVj7m5ROsqjDkdbFj39xAntjtYs1PsxCj6vtm1ZR+KF+oFiRkPWG2Hy5iTlfiInq+AMWWF6SaQs2JfY1roi0uMV8yLhcz1Vwfr31vSIVLf4HL1PfMy3tQcMXloXFvXH56eyDEVlfq9LBKeLFf4xr97Colg0y+8vV5dkJwEE3Y8EsYmhPiiysM+RKXd1yFSy+VVrNSP8yaUmKzsMULLhYeTqjy7rBTTZiXKfmCi39RgX4rXGMhQGaz4d0vcfkIJfJBOrg1PQ+ZVbeEBYl+ar2+hstV2BZcvsJqmq/H+6KM0D5kWBbm+Xs1bzhu3Vs2kZxVNQMynsJrMmODS8VD2M64RF4UPlu8+DUuXt7HPoZ1vVySoksUkW0ftIzL+DsouNwtcTn3lcdi3Aq1fXGmXH4VqOgcO90Kv8kVWtlCb8pNuUCnS/0ij1WjtMLl3k3FLl+1/DZcPhBM5Uc3fq1c5axrHVft+VhnExaYVbVykcM+Oy/SXMXFfYVtweV8R/hZh+hr6t2X9h81JlzEu7g9mfsXq8ZF6ooO7sllwv5K2l8t4wr2TFnS2y0zTIuIU0jRx3Ypdh2XqnreeFSf0hYzkoUK0tQOyRe4Bl8CmD0eCuGIabu9gMtG18l1jSzjCr6nOXZ6F2tnSs5uXpNqo3o9PC7m4U1VLmM3x4sL2r4PF8k/0/JVE1fjcp8HPUu5mgrS2ed1XL7CNrtPlqbL57jc8crZGOta1CH/CbjcdQytcI318j6ti0UTLmdAZlyxdJJdXI39nbMaVMiSyfoau5A7kS+Doax6p3CU/fWQOZ3OK/+GKvR+FQwHX2GbcKVmNfdVwMXixcZZ2UyOnR6Xu8Gx4OLNgCJdKJadxlMHF5ETrvSq6Lb+fr9JqF7FNPXiVKOqnSRNpSbxtbHyvIJ0VgKdypsy8ILL9+zxyjx1prOhV+z4dch4Ei5RHe1jZ8DlYltO7FhbSOos2J/M+tdMFtIypKMmjU1VPETsO0xOf7fiYqXR8FhWQ+pf9nRNjY4qrpFtnJxIbTkGsbEtLl36mWTEFSvnx+r9b37TGXAlKywNA8f5+K0MveLd91MeafF5BeWOibwK83jpRb8YV3graZpicucoOSz9nI3l+YDxVNeGVj/GEolbxBV/SSvSBNSCryIu++a7UVrE1fjevyMRF8u4yKzMtyk+djbSyyYzLnX2I+k9x11GSanSDzz9XEWQincaN2PxWdziIaZMKpxqYl7ibOn5Q/kH13HHOB+k2z06zwGlFEEkXP5nCKFkqqkDTrg6SmmXcfkXJRwdqtsSruhyFm9mSvKBbuL+jPiLh4QrvCgmfJiCUXnh0Otbh8l1KeTYvpy/qBUMv+GNpw5de3DzTGRtRz3vqEmNK0xlitCGq3xuPMNV9vGmGjHWkSZcwxRxNeFySjWmVf1iDuVjxCXaskdDdsTVy1RDGRYjNuCy58b4HldQeMwK23FXXUGq58MWMk5NIWZOwEXAxaqJuqHx1RKu+rd38XPCFVrVOa66wj5E/ozLR2TTTtboy4Ze35rIMy54mtWglc42qw0Ss0B7aj2JMfDZF1UFKV8st2xNZNMkXJLE+2h35gO6dhedH53+TceT9onsrtrm/JJ0ZqJ8hdVkrCbDbcAFARdwARdwQcAFXMAFXBBwARdwARcEXMAFXMAFARdwARdwQcAFXMAFXBBwARdwARd0S1zvcNteet6K6wW4dsY1bMF1tCcQ+O2ecA3w205y3qdbcPnoCb/tpHfbFT1uwUUsrhf4bb/E8PjwsDE1/KDw3H0khiEaHuG5PURtLPwg23DRDyQb+4gct8fC0Lw+wGsfWu90K65H23tZyui/bpxmeLc/P2wW9Sf+8/o8UAyYb9Ku6PPx3fv8+fHhal5OH+/Qd+sje/sqWjYePr//A91ar8PDtaLPLx9w4A31fhweH35Hj8Pz8fgCfbuOx+Mz/T1WEARBEARBEARBEARBEARBEARBEARBEARB0C31SJ4Ohx9v0Lfr5+Fw6LvfgtUf3v6FbqjPw9PVxMgB/ru93vrrqtf61LLefv44QN+tH2+f0d+Hx6tpvR2e8IOGW6l/OnxeyYs4Wp9gdWtivgN62ozr4MMo/HdzPblmQraGQtsqP0FrD7mGctiIyzF+gut2+Vme64Y2Nq8frkXCdbuFw229F3ENEo7bKd3YHA0RC/fUT5vlPW7NC5Fo7JlskK244LY9O69+I643uO1ucNnE8CfctmeuAVx3hesJuIALAi7gAi7ggoALAi7ggoALAi7ggoALAi7ggoALAi7ggoALAi7ggoALAi7ggoALAi7ggoALAi7ggoALAi7ggoALAi7ggoALAi7ggoALAi7gAi7ggoALuIALuCDgAq7/BC6itKI3d5PWI3BdI3kyN/+/gIk+KQJcV4hPmt7+FZkkQTCE/tO4KB+l7XnG9WDWj1Y8Hj3Wsk2K2z8s7REpTnFnUnK6YKFj4Vwh2ErjYGfXiweSsbpGup6ob2hYvn97M/ZuBlKdmu301ef/Pi42nYKmcb1jcruD64dTLYtY2T/+aXt3UDhBmGSTn1voRD7d8MXrjdXR/sxT9DP3GyzeuDNg/5r6hpYMjtN8b7iDodjR94OrPOvKO0ZMtfcCXETNTTYWKlzZ9Qu4TmN1ZsQVDMttuPj5Xl0ucH+4FKeEmfjw3erzhkeiMsp9pbolXH6X5oxxNYlzCx6XFkJO0cIKLkMK2oCrP5UdBdcYb8g/wULC49iMbGBCpbY+nNm5H1w9K41suS9xQHQJHtWXZAnXMJUWEI0nC33GpRK2NVxTaAvaf4o3NkYzvMFVBbhpoesi5aWgtFuxo+8tMySruOjk2koJHvmJw0jrDNeYQK5ZSLjYr3Apv8+eZHS+McduyN5vcfFppedyD9aOMlyANayxc3e41m/aeVf4R2zj41RaToNLz8gmC1OyULeucQ0XN65js8ZFxsV8q9UpC2lwDWa17/VBUlVpKD+3c2+4iF55OYP7qe+QWJNN8m4ZlzmzNLPgg+A4qmm5r4m47D+ydy7NuKQ3LNL1alz+INmtvm4+1VSs3DHzFxF3iovqtTfdU9DplYxHm+roM1zTPOGL8StbyJnhJOlqIs9tBJ1kbAYel2/gpKPJuxUuos4C8FIiH1INGpp5X9u5L1z9Oq30FjpnxaGQb4mq6y5tXbUF0iTyul/HFUdcQ8aVcKv4OlS45GmtoYbXS6hAzD9AisEp97k7XGw98AfvSzvwL9FSNZ23rHGZpb5rbsEHQ+77pOUWEXCxOFRIuNxllTWjIraCay0pbGdKUgDX0U66z3vD5ZKqiX89io5NqiSFGZdMPbhO++niMLWkGCqGVLGOq9PlDwkxrEyHkAoXm1b73fncDM+Dt2jn/nAJF8tLZyO1rvNeOZ/FqJLCTMMPOBM379e4ssF5mopIoiUz5IkrtZeU57h4MBxxidNs9iLh6k3bnO0qWLMMpjjJQYGnMXg1q3KHk1B2BtSpj09VcLn0exJeynvFD4KNjuJxmkiPfnfJ/E5m5MLGG+HpVRZEwZXDJp1Nb0RchLGhy7j8wd6MDIdHXL4nPaUbEiGzkU0sNlJwf3HXd/k2ne3IYGeKp//3cfHZDF6LixdPDt49Zy95bUDWk0hxmrCyEN/jjCs1zBVc1TCAxKuXV4gmXO0kplzClTU2bcm/SKQO99O941KziVF2jqvjJk3pp8SB65T6sU7PLRRcvmGI0J3IL3DJs7HDGi42S3VkXh5w9yerDlOVlOZucFFe5DAx+7fka7zaGuznvud8doJb3bLTrCOvM+lB2K8EW7LQORMsb7PQSTUnZ8tdviFWfRcM0HAyaW5o8I3XtAnnUN3f3M7QOACryRcVepz4n7OmVpZlsPj/h2SW11GunE6b1majgOvPOJjzP1iXQ+tYDlwQcAEXBFwQcAEXBFwQcAEXBFwQcAEXBFwQcAEXBFwQcAEX3AZcEHABF3ABFwRcwAVcwAUBF3ABF3BBwAVcwAVcEHABF3ABF3QbXG9w2564+i24DsC1o56uwPUv3HZXuHr4bSc575MtuHxnB7/tpDfbFT1uwUUsrgP8tl+mcXh42JgafhJ47j66roeHJzSvvUTetnZdNhp+2uaFZGOvRGNjLAzN6w289qH1Sbbi6n660w7ov26cZtikYeMMVAyHLoRaYE9oYrfqtPqDayM2FD4+XMErnOuYvf2Evltvn8ndV9Gy8fApW4Bupp/9w7UiTz/gv1vq7fD0+PA7sgH1cPgBfbusm5/632MFQRAEQRAEQRAEQRAEQRAEQRAEQRAEQRAEQRB0D/ofNDctACOLds8AAAAASUVORK5CYII="
+      }
+     ]
+    }
+   ],
+   "ejemplo_completo": {
+    "titulo": "La gaseosa",
+    "planteo": "¿Qué dice su etiqueta?",
+    "pasos": [
+     "Tiene sellos negros.",
+     "Exceso en azúcares.",
+     "Es de vez en cuando."
+    ]
+   },
+   "ejemplo_incompleto": {
+    "titulo": "Completá",
+    "planteo": "El primer ingrediente es el que…",
+    "pasos": [
+     "…___ hay."
+    ]
+   },
+   "ejemplo_solo": {
+    "titulo": "En tu casa",
+    "planteo": "Buscá un paquete y contá sus sellos."
+   },
+   "tip": {
+    "titulo": "Contá los sellos",
+    "texto": "Menos sellos, mejor para todos los días."
+   },
+   "ojo": [
+    "El sodio es sal.",
+    "El agua y la leche no tienen sellos."
+   ],
+   "resumen": [
+    {
+     "titulo": "Sellos",
+     "texto": "Avisan qué tiene de más."
+    },
+    {
+     "titulo": "Ingredientes",
+     "texto": "El primero es el que más hay."
+    },
+    {
+     "titulo": "Elegir",
+     "texto": "Menos sellos."
+    }
+   ],
+   "glosario": [
+    {
+     "palabra": "Exceso",
+     "significado": "Demasiado, más de lo que hace bien."
+    },
+    {
+     "palabra": "Etiqueta",
+     "significado": "Lo que está escrito en el paquete."
+    }
+   ],
+   "carpeta": [
+    "TARJETA 1: GALLETITAS CON 3 SELLOS O UNA MANZANA: ¿CUÁL CONVIENE MÁS?",
+    "TARJETA 2: AZÚCAR, MAÍZ Y SAL: ¿QUÉ TIENE MÁS?",
+    "BUSCÁ UN PAQUETE EN TU CASA. ¿CUÁNTOS SELLOS TIENE?",
+    "LEO DICE QUE UN PRODUCTO CON MUCHOS SELLOS ES MÁS SANO. ¿TIENE RAZÓN? ESCRIBÍ SÍ O NO."
+   ],
+   "carpeta_nivel": [
+    "aplicar",
+    "aplicar",
+    "analizar",
+    "error"
+   ],
+   "respuestas_carpeta": [
+    [
+     "MANZANA",
+     "manzana",
+     "Manzana",
+     "LA MANZANA",
+     "la manzana",
+     "La manzana"
+    ],
+    [
+     "AZÚCAR",
+     "azúcar",
+     "Azúcar",
+     "AZUCAR",
+     "azucar",
+     "Azucar",
+     "MÁS AZÚCAR",
+     "más azúcar",
+     "Más azúcar",
+     "MAS AZUCAR",
+     "mas azucar",
+     "Mas azucar"
+    ],
+    [
+     "MI RESPUESTA"
+    ],
+    [
+     "NO",
+     "no",
+     "No"
+    ]
+   ],
+   "soluciones": {
+    "incompleto": "MÁS.",
+    "solo": "Tus sellos.",
+    "carpeta": [
+     "LA MANZANA.",
+     "AZÚCAR.",
+     "TU RESPUESTA.",
+     "NO: TIENE COSAS DE MÁS."
+    ]
+   },
+   "leccion": {
+    "temas": [
+     {
+      "titulo": "LOS SELLOS NEGROS",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "ALGUNOS PAQUETES TIENEN SELLOS NEGROS. CADA SELLO AVISA QUE EL ALIMENTO TIENE ALGO DE MÁS."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "AZÚCARES: MUCHA AZÚCAR.",
+         "SODIO: MUCHA SAL.",
+         "MÁS SELLOS: DE VEZ EN CUANDO."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "etiqueta_sellos",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "etiqueta_sellos_x",
+       "p": {}
+      }
+     },
+     {
+      "titulo": "LA LISTA DE INGREDIENTES",
+      "explicacion": [
+       {
+        "tipo": "definicion",
+        "texto": "ATRÁS DEL PAQUETE HAY UNA LISTA QUE DICE TODO LO QUE TIENE EL ALIMENTO."
+       },
+       {
+        "tipo": "lista",
+        "items": [
+         "SE LLAMA INGREDIENTES.",
+         "EL PRIMERO ES EL QUE MÁS HAY.",
+         "EL ÚLTIMO, EL QUE MENOS."
+        ]
+       }
+      ],
+      "ejemplo": {
+       "motor": "ingredientes_orden",
+       "p": {}
+      },
+      "ejercicio": {
+       "motor": "ingredientes_orden_x",
+       "p": {}
+      }
+     }
+    ],
+    "recuerda": [
+     {
+      "concepto": "SELLO",
+      "definicion": "ES UN OCTÓGONO NEGRO QUE AVISA QUE UN ALIMENTO TIENE ALGO DE MÁS.",
+      "ejemplo": "EXCESO EN AZÚCARES ⬛."
+     },
+     {
+      "concepto": "SODIO",
+      "definicion": "ES OTRA FORMA DE DECIR SAL.",
+      "ejemplo": "LAS PAPAS DE PAQUETE 🥔."
+     },
+     {
+      "concepto": "INGREDIENTES",
+      "definicion": "ES LA LISTA DE LO QUE TIENE UN ALIMENTO: EL PRIMERO ES EL QUE MÁS HAY.",
+      "ejemplo": "PAN: HARINA, AGUA, SAL 🍞."
+     }
+    ]
+   }
+  }
+ },
+ "act": {
+  "1": [
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿DE DÓNDE VIENE?",
+    "o": {
+     "elementos": [
+      "🍎 MANZANA",
+      "🥕 ZANAHORIA",
+      "🥚 HUEVO",
+      "🍯 MIEL",
+      "💧 AGUA",
+      "🧂 SAL"
+     ],
+     "categorias": [
+      "VEGETAL",
+      "ANIMAL",
+      "MINERAL"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🍎 MANZANA": "VEGETAL",
+      "🥕 ZANAHORIA": "VEGETAL",
+      "🥚 HUEVO": "ANIMAL",
+      "🍯 MIEL": "ANIMAL",
+      "💧 AGUA": "MINERAL",
+      "🧂 SAL": "MINERAL"
+     }
+    },
+    "e": "PLANTAS, ANIMALES O NATURALEZA SIN VIDA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "ordering",
+    "p": "[[etapas]] ORDENÁ EL VIAJE DEL PAN.",
+    "o": [
+     "🍞 PAN",
+     "🌾 TRIGO",
+     "⚙️ HARINA"
+    ],
+    "r": {
+     "orden": [
+      "🌾 TRIGO",
+      "⚙️ HARINA",
+      "🍞 PAN"
+     ]
+    },
+    "e": "DEL CAMPO A LA MESA.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "LA MIEL, ¿DE DÓNDE VIENE?",
+    "o": [
+     "DE LAS ABEJAS",
+     "DE UNA FLOR",
+     "DEL MAR"
+    ],
+    "r": {
+     "correcta": "DE LAS ABEJAS"
+    },
+    "e": "ES DE ORIGEN ANIMAL.",
+    "n": "recordar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LEO HABLÓ DE LOS ALIMENTOS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "LA MANZANA ES VEGETAL",
+      "TODOS LOS ALIMENTOS VIENEN DE LAS PLANTAS",
+      "LA SAL ES MINERAL"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "LA LECHE VIENE DE LA VACA.",
+    "n": "error"
+   }
+  ],
+  "2": [
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA ALIMENTO CON SU GRUPO.",
+    "o": {
+     "izquierda": [
+      "🧀 QUESO",
+      "🍝 FIDEOS",
+      "🐟 PESCADO"
+     ],
+     "derecha": [
+      "LÁCTEOS",
+      "CEREALES",
+      "CARNES Y HUEVOS"
+     ]
+    },
+    "r": {
+     "pares": {
+      "🧀 QUESO": "LÁCTEOS",
+      "🍝 FIDEOS": "CEREALES",
+      "🐟 PESCADO": "CARNES Y HUEVOS"
+     }
+    },
+    "e": "PENSÁ QUÉ TIPO DE ALIMENTO ES.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multi_select",
+    "p": "¿QUÉ ALIMENTOS SON FRUTAS O VERDURAS? ELEGÍ TODOS.",
+    "o": [
+     "🍌 BANANA",
+     "🥕 ZANAHORIA",
+     "🍞 PAN",
+     "🍬 CARAMELO"
+    ],
+    "r": {
+     "correctas": [
+      "🍌 BANANA",
+      "🥕 ZANAHORIA"
+     ]
+    },
+    "e": "EL PAN ES CEREAL; EL CARAMELO, DULCE.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "LOS LÁCTEOS HACEN FUERTES LOS ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "HUESOS",
+       "huesos",
+       "Huesos"
+      ]
+     ]
+    },
+    "e": "Y LOS DIENTES.",
+    "n": "recordar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LEO HABLÓ DE LOS GRUPOS. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "EL QUESO ES UN LÁCTEO",
+      "LOS DULCES SON PARA TODOS LOS DÍAS",
+      "EL ARROZ ES UN CEREAL"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "SON DE VEZ EN CUANDO.",
+    "n": "error"
+   }
+  ],
+  "3": [
+   {
+    "t": "classify",
+    "p": "[[esquema]] ¿CUÁNDO CONVIENE?",
+    "o": {
+     "elementos": [
+      "🍎 FRUTA",
+      "💧 AGUA",
+      "🥛 LECHE",
+      "🍬 GOLOSINAS",
+      "🥤 GASEOSA",
+      "🍰 TORTA"
+     ],
+     "categorias": [
+      "TODOS LOS DÍAS",
+      "DE VEZ EN CUANDO"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "🍎 FRUTA": "TODOS LOS DÍAS",
+      "💧 AGUA": "TODOS LOS DÍAS",
+      "🥛 LECHE": "TODOS LOS DÍAS",
+      "🍬 GOLOSINAS": "DE VEZ EN CUANDO",
+      "🥤 GASEOSA": "DE VEZ EN CUANDO",
+      "🍰 TORTA": "DE VEZ EN CUANDO"
+     }
+    },
+    "e": "LO QUE TIENE MUCHA AZÚCAR, DE VEZ EN CUANDO.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿CUÁL PLATO ES MÁS SALUDABLE?",
+    "o": [
+     "🥗🍚🍗 VERDURAS, ARROZ Y POLLO",
+     "🍟🌭 PAPAS FRITAS Y PANCHO"
+    ],
+    "r": {
+     "correcta": "🥗🍚🍗 VERDURAS, ARROZ Y POLLO"
+    },
+    "e": "TIENE UN POCO DE CADA GRUPO.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[problema]] EL PLATO DE NINA TIENE ARROZ Y POLLO. ¿QUÉ LE FALTA?",
+    "o": [
+     "VERDURAS",
+     "FIDEOS",
+     "GASEOSA"
+    ],
+    "r": {
+     "correcta": "VERDURAS"
+    },
+    "e": "VAN EN LA MITAD DEL PLATO.",
+    "n": "analizar"
+   },
+   {
+    "t": "tap_text",
+    "p": "[[error]] LEO HABLÓ DEL PLATO. TOCÁ EL ERROR.",
+    "o": {
+     "segmentos": [
+      "LA MITAD SON VERDURAS",
+      "LA GASEOSA ES LA MEJOR BEBIDA",
+      "UN CUARTO ES CARNE O HUEVO"
+     ],
+     "modo": "lineas"
+    },
+    "r": {
+     "tocar": [
+      1
+     ]
+    },
+    "e": "LO MEJOR ES EL AGUA.",
+    "n": "error"
+   }
+  ],
+  "4": [
+   {
+    "t": "matching",
+    "p": "[[memorama]] UNÍ CADA SELLO CON LO QUE AVISA.",
+    "o": {
+     "izquierda": [
+      "EXCESO EN AZÚCARES",
+      "EXCESO EN SODIO",
+      "EXCESO EN GRASAS"
+     ],
+     "derecha": [
+      "MUCHA AZÚCAR",
+      "MUCHA SAL",
+      "MUCHA GRASA"
+     ]
+    },
+    "r": {
+     "pares": {
+      "EXCESO EN AZÚCARES": "MUCHA AZÚCAR",
+      "EXCESO EN SODIO": "MUCHA SAL",
+      "EXCESO EN GRASAS": "MUCHA GRASA"
+     }
+    },
+    "e": "EL SODIO ES SAL.",
+    "n": "recordar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[problema]] UN JUGO DICE: AGUA, AZÚCAR, NARANJA. ¿QUÉ TIENE MÁS?",
+    "o": [
+     "AGUA",
+     "AZÚCAR",
+     "NARANJA"
+    ],
+    "r": {
+     "correcta": "AGUA"
+    },
+    "e": "EL PRIMERO ES EL QUE MÁS HAY.",
+    "n": "analizar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "[[comparar]] ¿CUÁL CONVIENE PARA TODOS LOS DÍAS?",
+    "o": [
+     "🥛 LECHE SIN SELLOS",
+     "🍪 GALLETITAS CON 3 SELLOS",
+     "🥤 GASEOSA CON 2 SELLOS"
+    ],
+    "r": {
+     "correcta": "🥛 LECHE SIN SELLOS"
+    },
+    "e": "MENOS SELLOS, MEJOR.",
+    "n": "aplicar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "LEO DICE QUE MUCHOS SELLOS ES MÁS SANO. ¡NO! CADA SELLO AVISA QUE TIENE ALGO DE ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "MÁS",
+       "MAS",
+       "más",
+       "mas"
+      ]
+     ]
+    },
+    "e": "MÁS SELLOS, MENOS SEGUIDO.",
+    "n": "error"
+   }
+  ],
+  "5": [
+   {
+    "t": "multiple_choice",
+    "p": "[[escape]] ¿QUÉ VA EN LA MITAD DEL PLATO?",
+    "o": [
+     "VERDURAS Y FRUTAS",
+     "CARNE",
+     "GOLOSINAS"
+    ],
+    "r": {
+     "correcta": "VERDURAS Y FRUTAS"
+    },
+    "e": "LA PARTE MÁS GRANDE.",
+    "n": "recordar"
+   },
+   {
+    "t": "fill_blank",
+    "p": "[[crucigrama:4,0,h,7;0,1,v,7;4,5,v,4;3,3,v,5]] COMPLETÁ EL CRUCIGRAMA CON LAS PISTAS. 1) VIENE DE LAS PLANTAS ___ 2) LECHE, YOGUR Y QUESO ___ 3) LA MEJOR BEBIDA ___ 4) OCTÓGONO NEGRO DEL PAQUETE ___",
+    "o": [],
+    "r": {
+     "huecos": [
+      [
+       "VEGETAL",
+       "vegetal"
+      ],
+      [
+       "LACTEOS",
+       "lacteos"
+      ],
+      [
+       "AGUA",
+       "agua"
+      ],
+      [
+       "SELLO",
+       "sello"
+      ]
+     ]
+    },
+    "e": "VEGETAL, LÁCTEOS, AGUA Y SELLO.",
+    "n": "recordar"
+   },
+   {
+    "t": "short_answer",
+    "p": "[[armar:HUEVO:🥚]] LO PONE LA GALLINA Y ES DE ORIGEN ANIMAL. ES EL… ARMÁ LA PALABRA.",
+    "o": {},
+    "r": {
+     "acepta": [
+      "HUEVO",
+      "huevo",
+      "Huevo",
+      "EL HUEVO",
+      "el huevo",
+      "El huevo"
+     ]
+    },
+    "e": "VA EN CARNES Y HUEVOS.",
+    "n": "aplicar"
+   },
+   {
+    "t": "multiple_choice",
+    "p": "UN CEREAL DICE: AZÚCAR, MAÍZ, SAL. ¿CONVIENE TODOS LOS DÍAS?",
+    "o": [
+     "NO, TIENE MÁS AZÚCAR",
+     "SÍ, ES MUY SANO",
+     "SÍ, NO TIENE NADA"
+    ],
+    "r": {
+     "correcta": "NO, TIENE MÁS AZÚCAR"
+    },
+    "e": "EL PRIMERO ES EL QUE MÁS HAY.",
+    "n": "analizar"
+   }
+  ]
+ },
+ "examen": [
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "¿DE QUÉ ORIGEN ES LA SAL?",
+    "o": [
+     "MINERAL",
+     "ANIMAL",
+     "VEGETAL"
+    ],
+    "r": {
+     "correcta": "MINERAL"
+    },
+    "e": "NO VIENE DE UN SER VIVO.",
+    "n": "recordar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "classify",
+    "p": "¿VEGETAL O ANIMAL?",
+    "o": {
+     "elementos": [
+      "LECHUGA",
+      "PAN",
+      "LECHE",
+      "HUEVO"
+     ],
+     "categorias": [
+      "VEGETAL",
+      "ANIMAL"
+     ]
+    },
+    "r": {
+     "categorias": {
+      "LECHUGA": "VEGETAL",
+      "PAN": "VEGETAL",
+      "LECHE": "ANIMAL",
+      "HUEVO": "ANIMAL"
+     }
+    },
+    "e": "PLANTAS O ANIMALES.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   1,
+   {
+    "t": "multiple_choice",
+    "p": "LEO DICE QUE TODOS LOS ALIMENTOS VIENEN DE LAS PLANTAS. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, HAY DE ORIGEN ANIMAL Y MINERAL",
+     "SÍ, TODOS",
+     "NO, TODOS SON ANIMALES"
+    ],
+    "r": {
+     "correcta": "NO, HAY DE ORIGEN ANIMAL Y MINERAL"
+    },
+    "e": "LA LECHE Y LA SAL.",
+    "n": "error"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "matching",
+    "p": "UNÍ CADA GRUPO CON LO QUE NOS DA.",
+    "o": {
+     "izquierda": [
+      "CEREALES",
+      "LÁCTEOS",
+      "CARNES Y HUEVOS"
+     ],
+     "derecha": [
+      "ENERGÍA",
+      "HUESOS FUERTES",
+      "CRECER"
+     ]
+    },
+    "r": {
+     "pares": {
+      "CEREALES": "ENERGÍA",
+      "LÁCTEOS": "HUESOS FUERTES",
+      "CARNES Y HUEVOS": "CRECER"
+     }
+    },
+    "e": "CADA GRUPO AYUDA DISTINTO.",
+    "n": "recordar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "EL YOGUR, ¿EN QUÉ GRUPO VA?",
+    "o": [
+     "LÁCTEOS",
+     "CEREALES",
+     "DULCES"
+    ],
+    "r": {
+     "correcta": "LÁCTEOS"
+    },
+    "e": "SE HACE CON LECHE.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   2,
+   {
+    "t": "multiple_choice",
+    "p": "LEO DICE QUE LOS DULCES SON PARA TODOS LOS DÍAS. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, DE VEZ EN CUANDO",
+     "SÍ, TODOS LOS DÍAS",
+     "NO, NUNCA SE COMEN"
+    ],
+    "r": {
+     "correcta": "NO, DE VEZ EN CUANDO"
+    },
+    "e": "TIENEN MUCHA AZÚCAR.",
+    "n": "error"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "ordering",
+    "p": "ORDENÁ DE LA PARTE MÁS GRANDE A LA MÁS CHICA DEL PLATO.",
+    "o": [
+     "ARROZ (UN CUARTO)",
+     "VERDURAS (LA MITAD)"
+    ],
+    "r": {
+     "orden": [
+      "VERDURAS (LA MITAD)",
+      "ARROZ (UN CUARTO)"
+     ]
+    },
+    "e": "LA MITAD ES MÁS QUE UN CUARTO.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "multiple_choice",
+    "p": "¿QUÉ ES MEJOR TOMAR CON LA COMIDA?",
+    "o": [
+     "AGUA",
+     "GASEOSA",
+     "JUGO EN POLVO"
+    ],
+    "r": {
+     "correcta": "AGUA"
+    },
+    "e": "NO TIENE AZÚCAR.",
+    "n": "recordar"
+   }
+  ],
+  [
+   3,
+   {
+    "t": "fill_blank",
+    "p": "LA TORTA ES PARA COMER DE VEZ EN ___ .",
+    "o": {},
+    "r": {
+     "huecos": [
+      [
+       "CUANDO",
+       "cuando",
+       "Cuando"
+      ]
+     ]
+    },
+    "e": "TIENE MUCHA AZÚCAR.",
+    "n": "recordar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "¿QUÉ AVISA EL SELLO EXCESO EN AZÚCARES?",
+    "o": [
+     "QUE TIENE MUCHA AZÚCAR",
+     "QUE NO TIENE AZÚCAR",
+     "QUE ES UNA FRUTA"
+    ],
+    "r": {
+     "correcta": "QUE TIENE MUCHA AZÚCAR"
+    },
+    "e": "AZÚCAR DE MÁS.",
+    "n": "recordar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "UN PAN DICE: HARINA, AGUA, SAL. ¿QUÉ TIENE MÁS?",
+    "o": [
+     "HARINA",
+     "SAL",
+     "AGUA"
+    ],
+    "r": {
+     "correcta": "HARINA"
+    },
+    "e": "EL PRIMERO ES EL QUE MÁS HAY.",
+    "n": "aplicar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "¿CUÁL CONVIENE MÁS SEGUIDO?",
+    "o": [
+     "UNA MANZANA SIN SELLOS",
+     "PAPAS DE PAQUETE CON 3 SELLOS",
+     "UNA GASEOSA CON 2 SELLOS"
+    ],
+    "r": {
+     "correcta": "UNA MANZANA SIN SELLOS"
+    },
+    "e": "MENOS SELLOS, MEJOR.",
+    "n": "analizar"
+   }
+  ],
+  [
+   4,
+   {
+    "t": "multiple_choice",
+    "p": "LEO DICE QUE MUCHOS SELLOS ES MÁS SANO. ¿TIENE RAZÓN?",
+    "o": [
+     "NO, TIENE COSAS DE MÁS",
+     "SÍ, ES MÁS SANO",
+     "NO, NO TIENE INGREDIENTES"
+    ],
+    "r": {
+     "correcta": "NO, TIENE COSAS DE MÁS"
+    },
+    "e": "CADA SELLO AVISA ALGO DE MÁS.",
+    "n": "error"
+   }
+  ]
+ ],
+ "actualizar_preguntas": true
+}

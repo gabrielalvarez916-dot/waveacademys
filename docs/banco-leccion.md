@@ -401,6 +401,14 @@ Para primaria, sobre todo de 1.º a 3.º: dibujos grandes y poco texto. Cada mot
 | Naturales | `flecha_sentido` / `flecha_sentido_x` | 3.º m7: cadenas alimentarias | sí |
 | Naturales | `falta_eslabon` / `falta_eslabon_x` | 3.º m7: cadenas alimentarias | sí |
 | Naturales | `eslabon_cuidar` / `eslabon_cuidar_x` | 3.º m7: cadenas alimentarias | sí |
+| Naturales | `origen_alimento` / `origen_alimento_x` | 3.º m8: alimentos y salud | sí |
+| Naturales | `del_campo_mesa` / `del_campo_mesa_x` | 3.º m8: alimentos y salud | sí |
+| Naturales | `grupo_alimento` / `grupo_alimento_x` | 3.º m8: alimentos y salud | sí |
+| Naturales | `para_que_sirve` / `para_que_sirve_x` | 3.º m8: alimentos y salud | sí |
+| Naturales | `plato_armar` / `plato_armar_x` | 3.º m8: alimentos y salud | sí |
+| Naturales | `cada_dia` / `cada_dia_x` | 3.º m8: alimentos y salud | sí |
+| Naturales | `etiqueta_sellos` / `etiqueta_sellos_x` | 3.º m8: alimentos y salud | sí |
+| Naturales | `ingredientes_orden` / `ingredientes_orden_x` | 3.º m8: alimentos y salud | sí |
 | Naturales | `puntos_card` / `puntos_card_x` · `brujula_n` / `brujula_n_x` | Rosa de los vientos que se arma (sol que sale por el este y se esconde por el oeste); la brújula y su aguja al norte. Práctica: qué punto marca la flecha; preguntas de la brújula. |
 | Naturales | `sol_camino` / `sol_camino_x` · `truco_brazo` / `truco_brazo_x` | El camino del sol en el cielo (mañana, mediodía, tarde) y el truco del brazo (derecha al este). Práctica: dónde está el sol según la hora; qué punto queda adelante, atrás o a la izquierda. |
 | Sociales | `mp_producto` / `mp_producto_x` | Materia prima de la naturaleza que se transforma en producto (tomate, leche, trigo, madera, lana, naranja). Práctica: ¿materia prima o producto? |
